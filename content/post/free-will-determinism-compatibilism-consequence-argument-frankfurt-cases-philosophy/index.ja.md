@@ -246,7 +246,7 @@ $$\text{「Sは別の行為もできた」} \quad \approx \quad \text{「もしS
 
 この膠着状態を打破し、20世紀後半の分析哲学に最大のパラダイムシフトをもたらしたのが、1969年にアメリカの哲学者<strong>ハリー・フランクファート（Harry G. Frankfurt）</strong>が発表したわずか10ページの論文<strong>『他行為可能性と道徳的責任（*Alternate Possibilities and Moral Responsibility*）』</strong>である。
 
-フランクファート以前、非両立論者も古典的両立論者も、ある一つの大前提だけは共通の公理として無批判に受け入れていた。それが<strong>「他行為可能性の原理（Principle of Alternate Possibilities: PAP）」</strong>である。
+他行為可能性の原理（PAP）は、哲学史上広く支持されてきたが、常に普遍的に受け入れられたわけではない。自由意志と決定論をめぐる論争では、1960年代ごろまで両側が前提とすることが多かった。フランクファートは1969年の論文でこの原理に異議を唱えた（<a href="https://plato.stanford.edu/entries/alternative-possibilities/">SEP: PAPの歴史と論争</a>）。
 
 $$\mathbf{PAP} \text{（他行為可能性の原理）}: \quad \text{行為者 } S \text{ が行為 } A \text{ について道徳的責任を負う} \implies S \text{ は } A \text{ 以外の行為をすることもできた（}\Diamond \neg A\text{）}$$
 

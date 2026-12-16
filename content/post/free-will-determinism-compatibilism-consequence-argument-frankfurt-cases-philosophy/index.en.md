@@ -267,7 +267,7 @@ Simple external-constraint accounts and conditional analyses face influential ob
 
 ### Harry Frankfurt's 1969 Challenge to the Principle of Alternate Possibilities (PAP)
 
-For over two millennia, virtually every participant in the free will debate—incompatibilists and classical compatibilists alike—accepted one foundational axiom as beyond question. In 1969, in a ten-page paper published in *The Journal of Philosophy* titled <strong>*"Alternate Possibilities and Moral Responsibility"</strong>*, <strong>Harry G. Frankfurt</strong> named this axiom the <strong>Principle of Alternate Possibilities (PAP)</strong>:
+The Principle of Alternate Possibilities (PAP) has had broad, though not universal, historical support. In debates about free will and determinism, it was commonly taken for granted by both sides until roughly the mid-twentieth century. In his 1969 paper *"Alternate Possibilities and Moral Responsibility,"* <strong>Harry G. Frankfurt</strong> challenged the principle (<a href="https://plato.stanford.edu/entries/alternative-possibilities/">SEP: PAP’s history and debate</a>):
 
 $$\mathbf{PAP}: \quad \text{An agent } S \text{ is morally responsible for performing action } A \text{ only if } S \text{ could have done otherwise } (\Diamond \neg A).$$
 

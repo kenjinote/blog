@@ -154,7 +154,7 @@ $$|\psi\rangle = c_1 |\text{放電：選擇行為 } A\rangle + c_2 |\text{不放
 
 ### 哈里·法蘭克福（1969）對「其他行動可能性原理（PAP）」的挑戰
 
-兩千年來，不相容論者與古典相容論者都預設了一條公理——<strong>採取其他行動可能性原理（Principle of Alternate Possibilities, PAP）</strong>：
+其他行動可能性原理（PAP）在哲學史上受到廣泛支持，但並非始終普遍接受。在自由意志與決定論的討論中，直到約20世紀中葉，雙方才常把它作為前提。哈里·法蘭克福於1969年發表論文，對這項原理提出挑戰（<a href="https://plato.stanford.edu/entries/alternative-possibilities/">SEP：PAP的歷史與爭論</a>）：
 
 $$\mathbf{PAP}: \quad \text{行動者 } S \text{ 對行為 } A \text{ 負有道德責任} \implies S \text{ 當時本可以採取其他行動 } (\Diamond \neg A).$$
 

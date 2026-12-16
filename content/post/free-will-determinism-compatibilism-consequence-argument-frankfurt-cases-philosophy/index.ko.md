@@ -147,7 +147,7 @@ $$|\psi\rangle = c_1 |\text{발화: 행위 } A\text{ 선택}\rangle + c_2 |\text
 
 ### 해리 프랑크푸르트(1969)가 제기한 타행위 가능성의 원리(PAP)에 대한 도전
 
-2000년 동안 양립불가능론자와 고전적 양립가능론자 모두가 공유했던 공리는 <strong>타행위 가능성의 원리(Principle of Alternate Possibilities, PAP)</strong>였다.
+타행위 가능성의 원리(PAP)는 철학사에서 널리 지지되었지만 보편적으로 받아들여진 것은 아니다. 자유의지와 결정론 논쟁에서는 20세기 중반 무렵까지 양측이 흔히 전제했다. <strong>해리 프랑크푸르트</strong>는 1969년 논문에서 이 원리에 이의를 제기했다(<a href="https://plato.stanford.edu/entries/alternative-possibilities/">SEP: PAP의 역사와 논쟁</a>).
 
 $$\mathbf{PAP}: \quad \text{행위자 } S\text{가 행위 } A\text{에 대해 도덕적 책임을 진다} \implies S\text{는 } A\text{ 이외의 행위를 할 수도 있었다 }(\Diamond \neg A).$$
 

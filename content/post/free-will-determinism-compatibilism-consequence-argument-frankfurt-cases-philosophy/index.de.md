@@ -128,7 +128,7 @@ Hobbes und Hume unterscheiden Freiheit von äußerem Zwang; Hume zufolge schlie�
 
 ### Harry Frankfurts Herausforderung des Prinzips der alternativen Möglichkeiten (PAP, 1969)
 
-Über zwei Jahrtausende galt das <strong>Prinzip der alternativen Möglichkeiten (Principle of Alternate Possibilities, PAP)</strong> als unantastbares Axiom:
+Das <strong>Prinzip der alternativen Möglichkeiten (PAP)</strong> fand in der Philosophiegeschichte breite, aber keine universelle Zustimmung. In den Debatten über Willensfreiheit und Determinismus wurde es bis etwa zur Mitte des 20. Jahrhunderts häufig von beiden Seiten vorausgesetzt. Harry Frankfurt stellte das Prinzip 1969 in seinem Aufsatz *„Alternate Possibilities and Moral Responsibility“* infrage (<a href="https://plato.stanford.edu/entries/alternative-possibilities/">SEP: Geschichte und Debatte des PAP</a>):
 
 $$\mathbf{PAP}: \quad \text{Ein Akteur } S \text{ ist für Handlung } A \text{ nur dann moralisch verantwortlich, wenn er auch anders hätte handeln können } (\Diamond \neg A).$$
 
