@@ -32,7 +32,7 @@ $$\Box \bigl( (P_0 \land L) \to P \bigr)$$
 
 di mana $\Box$ melambangkan keniscayaan metafisik (*«benar di semua dunia yang mungkin»*). Di setiap dunia yang mungkin yang memiliki masa lalu $P_0$ dan hukum alam $L$ yang sama persis dengan dunia aktual, tindakan $P$ yang sama pasti terjadi.
 
-### Taksonomi $2 \times 2$ Perdebatan Kehendak Bebas
+### Posisi Utama dalam Perdebatan Kehendak Bebas
 
 ```mermaid
 flowchart TD
@@ -41,7 +41,7 @@ flowchart TD
     Q1 -->|"Ya (Kompatibilisme)"| COMP["Determinisme Lunak / Kompatibilisme<br/>Hobbes, Hume, Frankfurt, Strawson, Fischer, Dennett"]
 
     Q2 -->|"Ya, Kehendak Bebas Ada & Determinisme Salah"| LIB["Libertarianisme Metafisik<br/>Chisholm, Kane, O'Connor"]
-    Q2 -->|"Tidak, Kehendak Bebas & Tanggung Jawab Ultimat Mustahil"| HARD["Determinisme Keras / Inkompatibilisme Keras<br/>Spinoza, Pereboom, Galen Strawson"]
+    Q2 -->|"Tidak, Kehendak Bebas & Tanggung Jawab Ultimat Mustahil"| HARD["Inkompatibilisme keras (jika determinisme benar: determinisme keras)<br/>Spinoza, Pereboom, Galen Strawson"]
 
     LIB --> LIB1["Libertarianisme Kausal-Peristiwa<br/>(Robert Kane: Self-Forming Actions / SFA)"]
     LIB --> LIB2["Libertarianisme Kausal-Agen<br/>(Chisholm & O'Connor: Kausalitas Substansi oleh Diri)"]
@@ -53,10 +53,13 @@ flowchart TD
 
 | Posisi Filosofis | Kompatibel dengan Determinisme? | Apakah Kehendak Bebas Ada? | Apakah Tanggung Jawab Moral Ultimat Ada? | Syarat Inti Kebebasan | Tokoh Utama |
 | :--- | :---: | :---: | :---: | :--- | :--- |
-| <strong>Inkompatibilisme Keras</strong><br/>(Hard Incompatibilism) | Tidak | Tidak | Tidak (Hukuman retributif tidak dapat dibenarkan) | Penyebab diri sendiri (*Causa Sui*), mustahil secara logis | Baruch Spinoza, Derk Pereboom, Galen Strawson |
+| <strong>Skeptisisme inkompatibilis atas kehendak bebas</strong><br/>(Hard Incompatibilism) | Tidak | Tidak | Tidak (Hukuman retributif tidak dapat dibenarkan) | Menolak anggapan bahwa indeterminisme saja menyediakan kendali yang diperlukan bagi kehendak bebas atau tanggung jawab ultim; kausalitas-diri adalah salah satu argumen, bukan definisinya. | Baruch Spinoza, Derk Pereboom, Galen Strawson |
 | <strong>Libertarianisme</strong><br/>(Libertarianism) | Tidak | Ya | Ya | Kemampuan indeterministik untuk bertindak lain & sumber ultimat | Roderick Chisholm, Robert Kane, Timothy O'Connor |
 | <strong>Kompatibilisme Klasik</strong><br/>(Classical Compatibilism) | Ya | Ya | Ya | Tidak adanya paksaan fisik eksternal; bertindak sesuai keinginan sendiri | Thomas Hobbes, John Locke, David Hume |
 | <strong>Kompatibilisme Kontemporer / Semikompatibilisme</strong> | Ya | Ya | Ya (Bergantung pada *urutan kausal aktual*) | Keselarasan keinginan orde ke-1 dan volisi orde ke-2 (Frankfurt); responsivitas-alasan (Fischer) | Harry Frankfurt, P.F. Strawson, John Martin Fischer, Daniel Dennett |
+
+Determinisme keras dan inkompatibilisme keras perlu dibedakan. Determinis keras menerima bahwa determinisme benar dan tidak cocok dengan kehendak bebas; inkompatibilis keras menolak kehendak bebas yang relevan atau tanggung jawab ultim baik determinisme benar maupun salah. Keduanya berkaitan dan dapat bertumpang tindih, tetapi bukan sinonim. (Lihat entri Stanford Encyclopedia tentang [Argumen bagi Inkompatibilisme](https://plato.stanford.edu/entries/incompatibilism-arguments/) dan [Kompatibilisme](https://plato.stanford.edu/entries/compatibilism/).)
+
 
 ---
 

@@ -32,7 +32,7 @@ $$\Box \bigl( (P_0 \land L) \to P \bigr)$$
 
 onde $\Box$ denota a necessidade metafísica (*«verdadeiro em todos os mundos possíveis»*). Em todo mundo possível que compartilhe exatamente o mesmo passado remoto $P_0$ e as mesmas leis naturais $L$ que o mundo atual, ocorre inexoravelmente a mesma ação $P$.
 
-### A taxonomia $2 \times 2$ do debate sobre o livre-arbítrio
+### Principais posições no debate sobre o livre-arbítrio
 
 ```mermaid
 flowchart TD
@@ -41,7 +41,7 @@ flowchart TD
     Q1 -->|"Sim (Compatibilismo)"| COMP["Determinismo brando / Compatibilismo<br/>Hobbes, Hume, Frankfurt, Strawson, Fischer, Dennett"]
 
     Q2 -->|"Sim, o livre-arbítrio existe e o determinismo é falso"| LIB["Libertarianismo metafísico<br/>Chisholm, Kane, O'Connor"]
-    Q2 -->|"Não, livre-arbítrio e responsabilidade última são impossíveis"| HARD["Determinismo rígido / Incompatibilismo rígido<br/>Spinoza, Pereboom, Galen Strawson"]
+    Q2 -->|"Não, livre-arbítrio e responsabilidade última são impossíveis"| HARD["Incompatibilismo rígido (se o determinismo for verdadeiro: determinismo rígido)<br/>Spinoza, Pereboom, Galen Strawson"]
 
     LIB --> LIB1["Libertarianismo causal de eventos<br/>(Robert Kane: Ações Autoformadoras / SFA)"]
     LIB --> LIB2["Libertarianismo causal do agente<br/>(Chisholm e O'Connor: Causalidade substancial do Eu)"]
@@ -53,10 +53,13 @@ flowchart TD
 
 | Posição Filosófica | Compatível com o determinismo? | Existe livre-arbítrio? | Existe responsabilidade moral última? | Condição central da liberdade | Filósofos representativos |
 | :--- | :---: | :---: | :---: | :--- | :--- |
-| <strong>Incompatibilismo rígido</strong><br/>(Hard Incompatibilism) | Não | Não | Não (A punição retributiva é injustificada) | Autocausalidade última (*Causa Sui*), logicamente impossível | Baruch Spinoza, Derk Pereboom, Galen Strawson |
+| <strong>Ceticismo incompatibilista sobre o livre-arbítrio</strong><br/>(Hard Incompatibilism) | Não | Não | Não (A punição retributiva é injustificada) | Nega que o indeterminismo, por si só, forneça o controle necessário ao livre-arbítrio ou à responsabilidade última; a autocausação é um argumento, não a definição da posição. | Baruch Spinoza, Derk Pereboom, Galen Strawson |
 | <strong>Libertarianismo</strong><br/>(Libertarianism) | Não | Sim | Sim | Possibilidade indeterminista de agir de outro modo e origem última | Roderick Chisholm, Robert Kane, Timothy O'Connor |
 | <strong>Compatibilismo clássico</strong><br/>(Classical Compatibilism) | Sim | Sim | Sim | Ausência de restrição ou coerção física externa; agir segundo os próprios desejos | Thomas Hobbes, John Locke, David Hume |
 | <strong>Compatibilismo contemporâneo / Semicompatibilismo</strong> | Sim | Sim | Sim (Baseada na *sequência causal atual*) | Harmonia entre desejos de 1.ª ordem e volições de 2.ª ordem (Frankfurt); responsividade a razões (Fischer) | Harry Frankfurt, P.F. Strawson, John Martin Fischer, Daniel Dennett |
+
+É importante distinguir determinismo rígido de incompatibilismo rígido: o determinista rígido aceita que o determinismo é verdadeiro e incompatível com o livre-arbítrio; o incompatibilista rígido nega o livre-arbítrio pertinente ou a responsabilidade última tanto se o determinismo for verdadeiro quanto se for falso. São posições relacionadas e parcialmente sobrepostas, mas não sinônimas. (Consulte as entradas da Stanford Encyclopedia sobre [argumentos a favor do incompatibilismo](https://plato.stanford.edu/entries/incompatibilism-arguments/) e [compatibilismo](https://plato.stanford.edu/entries/compatibilism/).)
+
 
 ---
 

@@ -36,14 +36,14 @@ $$\Box \bigl( (P_0 \land L) \to P \bigr)$$
 
 Here $\Box$ is the standard necessity operator of modal logic (*"in all metaphysically possible worlds"*). Thus, determinism states that in every possible world that shares the exact same remote past $P_0$ and the exact same laws of nature $L$ as the actual world, the exact same future $P$ must occur without exception. Every alternative branch of history is closed off by the past and the laws.
 
-### The Classical Trilemma and the $2 \times 2$ Taxonomy of the Free Will Debate
+### Major Positions in the Free-Will Debate
 
 This modal definition immediately generates the <strong>Classical Trilemma of Free Will</strong>:
 1. <strong>The Thesis of Causal Determinism</strong>: Every event, including human deliberation, choice, and bodily action, is causally necessitated by the remote past $P_0$ and the laws of nature $L$: $\Box((P_0 \land L) \to P)$.
 2. <strong>The Incompatibilist Thesis</strong>: If causal determinism is true, no human agent possesses <strong>free will</strong> (understood either as the *leeway ability to do otherwise* or as *ultimate causal sourcehood*).
 3. <strong>The Moral Responsibility Thesis</strong>: Human agents possess free will and are therefore genuinely <strong>morally responsible</strong> (deserving of praise, blame, resentment, gratitude, and legal punishment) for at least some of their actions.
 
-Depending on how philosophers resolve the tension among these three propositions, the landscape of the free will debate divides into two overarching camps—<strong>Incompatibilism</strong> and <strong>Compatibilism</strong>—and four foundational philosophical positions:
+Depending on how philosophers resolve the tension among these three propositions, the landscape of the free will debate divides into two overarching camps—<strong>Incompatibilism</strong> and <strong>Compatibilism</strong>—and several major philosophical positions:
 
 ```mermaid
 flowchart TD
@@ -52,7 +52,7 @@ flowchart TD
     Q1 -->|"Yes (Compatibilism)"| COMP["Compatibilism / Soft Determinism<br/>Hobbes, Hume, Frankfurt, Strawson, Fischer, Dennett"]
 
     Q2 -->|"Yes, Free Will Exists & Determinism Is False"| LIB["Libertarianism<br/>Chisholm, Kane, O'Connor, Taylor"]
-    Q2 -->|"No, Free Will & Ultimate Responsibility Are Impossible"| HARD["Hard Determinism / Hard Incompatibilism<br/>Spinoza, Holbach, Pereboom, Galen Strawson"]
+    Q2 -->|"No, Free Will & Ultimate Responsibility Are Impossible"| HARD["Hard incompatibilism (hard determinism when determinism is true)<br/>Spinoza, Holbach, Pereboom, Galen Strawson"]
 
     LIB --> LIB1["Event-Causal Libertarianism<br/>(Robert Kane: Self-Forming Actions / SFAs)"]
     LIB --> LIB2["Agent-Causal Libertarianism<br/>(Chisholm & O'Connor: Substance-Causation by the Self)"]
@@ -66,12 +66,15 @@ To orient our investigation, the following comparison table maps the architectur
 
 | Philosophical Position | Compatible with Determinism? | Do Humans Have Free Will? | Does Ultimate Moral Responsibility Exist? | Core Condition Required for Freedom / Agency | Key Proponents |
 | :--- | :---: | :---: | :---: | :--- | :--- |
-| <strong>Hard Determinism / Hard Incompatibilism</strong> | No (Incompatibilist) | No | No (Retributive desert is unjustified) | Ultimate self-origination (*Causa Sui*), which is logically and physically impossible | Baruch Spinoza, Derk Pereboom, Galen Strawson, Gregg Caruso |
+| <strong>Hard Incompatibilist Skepticism</strong><br/>(Hard Incompatibilism) | No (Incompatibilist) | No | No (Retributive desert is unjustified) | Denies that indeterminism alone supplies the control needed for free will or ultimate responsibility; self-origination is one argument, not the definition of the view. | Baruch Spinoza, Derk Pereboom, Galen Strawson, Gregg Caruso |
 | <strong>Event-Causal Libertarianism</strong> | No (Incompatibilist) | Yes | Yes | Indeterministic leeway during torn moral struggles (*Self-Forming Actions* / plural voluntary control) | Robert Kane, Laura Ekstrom, Randolph Clarke |
 | <strong>Agent-Causal Libertarianism</strong> | No (Incompatibilist) | Yes | Yes | Direct, uncaused substance-causation of intentions by the enduring rational self ($S \to A$) | Thomas Reid, Roderick Chisholm, Richard Taylor, Timothy O'Connor |
 | <strong>Classical Compatibilism (Soft Determinism)</strong> | Yes (Compatibilist) | Yes | Yes | Absence of external physical restraint or coercion; acting in accordance with one's own desires | Thomas Hobbes, John Locke, David Hume, G.E. Moore, A.J. Ayer |
 | <strong>Contemporary Mesh & Semicompatibilism</strong> | Yes (Compatibilist) | Yes | Yes (Grounded in the *Actual Sequence*) | Harmony between 1st-order desires and 2nd-order volitions (Frankfurt); moderate reasons-responsiveness (Fischer) | Harry Frankfurt, Gary Watson, John Martin Fischer, Daniel Dennett |
 | <strong>Strawsonian Expressivist Compatibilism</strong> | Yes (Compatibilist) | Yes | Yes (Internal to interpersonal life) | Participation in mutual human reactive attitudes (resentment, gratitude, forgiveness) | P.F. Strawson, R. Jay Wallace, Gary Watson, Michael McKenna |
+
+Hard determinism and hard incompatibilism are related but distinct. A hard determinist accepts that determinism is true and incompatible with free will; a hard incompatibilist denies the relevant free will or ultimate responsibility whether determinism is true or false. The views overlap in deterministic cases but are not synonyms. (See the Stanford Encyclopedia entries on [Arguments for Incompatibilism](https://plato.stanford.edu/entries/incompatibilism-arguments/) and [Compatibilism](https://plato.stanford.edu/entries/compatibilism/).)
+
 
 In the sections that follow, we will rigorously examine each stage of this dialectic: (1) Peter van Inwagen's modal formalization of the <strong>Consequence Argument</strong> for incompatibilism and the compatibilist replies of David Lewis and McKay & Johnson; (2) why quantum mechanics fails to provide an easy rescue for libertarian free will due to the <strong>Luck / Mind Argument</strong> and <strong>Galen Strawson's Basic Argument</strong>; (3) the <strong>Compatibilist Revolution</strong> inaugurated by David Hume and transformed in 1969 by <strong>Harry Frankfurt's counterexamples to the Principle of Alternate Possibilities (PAP)</strong>; and (4) <strong>Hierarchical Volitions</strong>, <strong>Reasons-Responsiveness</strong>, <strong>P.F. Strawson's Reactive Attitudes</strong>, and the neuroscientific controversy surrounding <strong>Benjamin Libet's Readiness Potential (RP)</strong> experiments.
 
