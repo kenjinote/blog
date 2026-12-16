@@ -46,7 +46,8 @@
     "After removing the unsupported chapter 3 schematic and chapter 5 comparison blocks, reran an isolated Hugo 0.139.0 --minify build using the current article bundle. Build exited 0 and generated all 13 available editions (Japanese plus 12 translations). Checked all 13 HTML files for expected html lang, canonical URL, 14 unique hreflang values including x-default, and existing alternate targets. This structural build check does not establish browser-side rendering or public deployment.",
     "The final 13-edition parity pass found and removed an unsupported chapter 3 opener that said every component met strict mechanical/fluidic conditions, and retitled subsection 4.1 because the body does not discuss Young’s modulus. The Japanese source and all 12 translations now describe the actual scope. Static checks confirm matching 28 numbered headings, no code/table/image blocks, and a fresh Hugo 0.139.0 isolated build (exit 0) with all 13 available article pages, valid canonicals, 14 unique hreflang entries, and existing alternate targets. This does not complete the article-wide sentence-level review.",
     "Compared and corrected the chapter 5 introduction in all 12 translations to match the Japanese source without unsupported claims about safety, efficiency, precision, or advanced engineering. Corrected a French agreement error in chapter 6.3 and restored the Foolscap reference in both Chinese chapter 6.3 headings. During the chapter 7–8 comparison, replaced the Indonesian heading term pena bulu (quill pen) with pulpen tinta for the fountain-pen article, based on KBBI's definition of pulpen as a refillable ink pen; corrected the Spanish chapter 8 title and the German Pelikan material phrase.",
-    "Compared the Japanese source's chapter 7.3 professional-repair guidance, chapter 7.4 descriptions of maki-e/chinkin/raden, and all four chapter 8 conclusion paragraphs with all 12 translations. Meaning and cautions align across editions; no unsupported DIY repair instructions remain. Corrected the targeted Indonesian, Spanish, and German wording noted above. A structural section pass then found that 11 translations combined the two source paragraphs in subsection 6.1 into one; restored the source paragraph boundary in those editions and confirmed the same two body paragraphs in all 13 files. This work does not complete the article-wide review, native-language editorial review, link endpoint verification, browser rendering review, or public deployment check."
+    "Compared the Japanese source's chapter 7.3 professional-repair guidance, chapter 7.4 descriptions of maki-e/chinkin/raden, and all four chapter 8 conclusion paragraphs with all 12 translations. Meaning and cautions align across editions; no unsupported DIY repair instructions remain. Corrected the targeted Indonesian, Spanish, and German wording noted above. A structural section pass then found that 11 translations combined the two source paragraphs in subsection 6.1 into one; restored the source paragraph boundary in those editions and confirmed the same two body paragraphs in all 13 files. This work does not complete the article-wide review, native-language editorial review, link endpoint verification, browser rendering review, or public deployment check.",
+    "Compared the structure of all 29 source sections with all 12 translations: all 13 editions have matching paragraph and link counts section by section after restoring the two-paragraph split in 6.1. The Japanese source has 38 Markdown links (32 unique); the full locale set uses 34 unique URLs because translations use two English-language manufacturer pages in place of Japanese URLs. Checked all 34 unique destinations: 28 returned HTTP 200 to HEAD; six blocked, timed out, or failed TLS on direct requests, while browser/search access confirmed the corresponding Parker, ScienceDirect, Canada CCI, CAMEO, and Sheaffer references exist. A live-page check found the current public Japanese, English, and Indonesian pages still contain the pre-review headings and Indonesian pena bulu terminology, so this branch has not yet been published and post-deployment confirmation is pending."
   ],
   "checks": {
     "meaning": {
@@ -67,7 +68,7 @@
     },
     "links": {
       "status": "partial",
-      "note": "All editions contain 32 Markdown URLs. Third-party reference URL sets match; the Sailor history and Pilot Custom 823 manual use Japanese URLs in the source and English-language official pages in translations. Structural Hugo checks confirm all alternate-language targets exist. Runtime endpoint checks and sentence-level verification of every link context remain pending."
+      "note": "All 13 editions have matching per-section paragraph/link counts and 38 Markdown links each. Source and translation URL inventories match except for two localized official manufacturer URLs (Sailor history and Pilot Custom 823 guidance); 34 unique URLs exist across the locale set. Direct HTTP checks returned 200 for 28; remaining responses were blocked or timed out, and browser/search access verified the corresponding references exist. Some direct endpoint behavior remains inconclusive."
     }
   },
   "findings": [
@@ -87,18 +88,19 @@
   ],
   "limitations": [
     "This is a partial claim correction, not a completed translation review. No translation has been marked reviewed in the ledger.",
-    "The full article has not yet received a final sentence-by-sentence parity pass across every section and all 12 translations. Claims already compared and corrected are documented above; remaining work includes the final full-text comparison, runtime/source-link checks, and browser checks before recording editions as fully reviewed.",
     "The material is AI-generated or AI-edited and still requires native-language editorial review.",
-    "Thai edition is absent and was not reviewed."
+    "Thai edition is absent and was not reviewed.",
+    "A whole-article sentence-level final pass and final per-edition hash records remain pending; structural parity checks do not prove semantic equivalence."
   ],
-  "nextAction": "Run the final whole-article sentence and link-context pass across the Japanese source and 12 translations, resolve remaining differences, then run full-site, browser, and current-public-page checks. Only after every section passes should per-edition hashes and review records be added to the ledger.",
+  "nextAction": "Complete the whole-article final semantic and link-context signoff across all 13 editions, resolve any remaining issues, then create per-translation AI evidence against exact hashes. After publication, compare the live pages with the reviewed revision and verify the public output.",
   "renderedBuildCheck": {
     "date": "2026-12-17",
     "build": "After the latest translation edits, Hugo 0.139.0 extended --minify full-site build exited 0 (675.964 seconds). Parsed all 13 available fountain-pen article outputs (Japanese plus 12 translations): each has one canonical link, 14 unique alternate hreflang links, and all 28 numbered section headings. This verifies generated HTML structure, not translation quality or browser rendering.",
     "limitations": [
       "The full build reports that no JSON home layout exists and warns about missing Portuguese interface strings. These site-wide warnings did not prevent the 13 target article pages from rendering.",
       "Browser visual inspection was attempted, but Windows CUA and node_repl initialization failed with a missing kernel-assets path; no browser-side visual check was completed.",
-      "No Thai edition exists for this article. Runtime link endpoint checks, public deployment matching, and post-deployment verification remain pending."
+      "No Thai edition exists for this article. Runtime link endpoint checks, public deployment matching, and post-deployment verification remain pending.",
+      "The live Japanese, English, and Indonesian pages checked on 2026-12-17 still show pre-review headings and Indonesian pena bulu terminology; post-deployment confirmation cannot be completed until this branch is published."
     ]
   }
 }
