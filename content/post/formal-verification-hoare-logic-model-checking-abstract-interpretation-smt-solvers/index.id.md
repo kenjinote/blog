@@ -112,7 +112,7 @@ $$\begin{aligned}
 Untuk loop, diperlukan invarian dan bukti inisialisasi, pemeliharaan, serta kondisi saat keluar; ini hanya membuktikan kebenaran parsial. Kebenaran total juga memerlukan ukuran yang menurun pada setiap iterasi menurut urutan well-founded. Dalam contoh Dafny berikut, `decreases high - low` menjalankan peran tersebut. Kewajiban bukti ini tidak membuat verifikasi semua program menjadi otomatis sepenuhnya.
 ### Kalkulus weakest precondition
 
-Kalkulus weakest precondition (wp) mengubah postkondisi $Q$ menjadi predikat paling lemah pada keadaan awal yang menjamin perintah $C$ berakhir dengan memenuhi $Q$. Contohnya: $\mathrm{wp}(\mathrm{skip},Q)=Q$, $\mathrm{wp}(x:=E,Q)=Q[E/x]$, dan $\mathrm{wp}(C_1;C_2,Q)=\mathrm{wp}(C_1,\mathrm{wp}(C_2,Q))$; pada percabangan, kewajiban tiap cabang yang dikondisikan oleh penjaganya digabungkan dengan konjungsi. Untuk loop, kondisi verifikasi mencakup inisialisasi dan pelestarian invarian serta kondisi keluar. Kebenaran total juga memerlukan ukuran yang menurun dalam urutan well-founded. Kewajiban ini menata pembuktian, tetapi tidak mengotomatiskan verifikasi lengkap semua program. [Dijkstra, EWD 472](https://www.cs.utexas.edu/~EWD/transcriptions/EWD04xx/EWD472.html)
+Kalkulus weakest precondition (wp) mengubah postkondisi $Q$ menjadi predikat paling lemah pada keadaan awal yang menjamin perintah $C$ berakhir dengan memenuhi $Q$.
 
 ### 2.2 Contoh: Menyusun Spesifikasi Binary Search dan Menelaah Kewajiban Buktinya di Dafny
 

@@ -115,7 +115,7 @@ $$\begin{aligned}
 Für Schleifen braucht man ein Invariant und Nachweise für Initialisierung, Erhaltung und die Bedingung beim Austritt; das zeigt nur partielle Korrektheit. Für totale Korrektheit muss zusätzlich ein Maß in einer wohlfundierten Ordnung bei jeder Iteration abnehmen. Im folgenden Dafny-Beispiel übernimmt `decreases high - low` diese Aufgabe. Daraus entstehen Beweispflichten, aber keine vollautomatische Verifikation beliebiger Programme.
 ### Berechnung der schwächsten Vorbedingung
 
-Die Berechnung der schwächsten Vorbedingung (wp) bildet eine Nachbedingung $Q$ auf das schwächste Prädikat über Anfangszuständen ab, das garantiert, dass der Befehl $C$ terminiert und $Q$ erfüllt. Es gilt etwa: $\mathrm{wp}(\mathrm{skip},Q)=Q$, $\mathrm{wp}(x:=E,Q)=Q[E/x]$ und $\mathrm{wp}(C_1;C_2,Q)=\mathrm{wp}(C_1,\mathrm{wp}(C_2,Q))$; bei einer Verzweigung werden die durch die jeweilige Bedingung bewachten Zweigpflichten konjugiert. Für Schleifen müssen die Beweispflichten Initialisierung, Erhaltung der Invariante und Austrittsbedingung abdecken. Totale Korrektheit erfordert zusätzlich ein Maß, das in einer wohlfundierten Ordnung abnimmt. Diese Pflichten strukturieren den Beweis, automatisieren aber nicht die vollständige Verifikation beliebiger Programme. [Dijkstra, EWD 472](https://www.cs.utexas.edu/~EWD/transcriptions/EWD04xx/EWD472.html)
+Die Berechnung der schwächsten Vorbedingung (wp) bildet eine Nachbedingung $Q$ auf das schwächste Prädikat über Anfangszuständen ab, das garantiert, dass der Befehl $C$ terminiert und $Q$ erfüllt.
 
 ### 2.2 Beispiel: Binärsuche in Dafny spezifizieren und Beweispflichten untersuchen
 

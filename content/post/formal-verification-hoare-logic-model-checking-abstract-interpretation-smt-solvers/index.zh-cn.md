@@ -116,7 +116,7 @@ $$\{P\}\; C \;\{Q\}$$
 
 1975年，戴克斯特拉进一步提出<strong>最弱前置条件演算（Weakest Precondition, $\text{wp}(C, Q)$）</strong>，将 $\{P\}\; C \;\{Q\}$ 的证明自动转化为纯数学<strong>验证条件（Verification Condition, VC）</strong>：$P \implies \text{wp}(C, Q)$。
 
-<strong>wp 规则简述。</strong> [EWD 472（1975年原文）](https://www.cs.utexas.edu/~EWD/transcriptions/EWD04xx/EWD472.html)计算从期望的后置条件 $Q$ 开始，向前面的语句倒推：
+<strong>wp 规则简述。</strong>
 
 $$\begin{aligned}
 \text{wp}(\text{skip},Q)&=Q\\
@@ -125,7 +125,7 @@ $$\begin{aligned}
 \text{wp}(\text{if }B\text{ then }C_1\text{ else }C_2,Q)&=(B\implies\text{wp}(C_1,Q))\land(\neg B\implies\text{wp}(C_2,Q))
 \end{aligned}$$
 
-验证循环时，需要给出不变式并证明其初始化、每轮保持以及退出时的条件；这些只证明部分正确性。要证明完全正确性，还要有一个按良基顺序逐轮严格下降的度量。下文 Dafny 示例中的 `decreases high - low` 就承担这一作用。这些验证条件并不意味着任意程序都能被全自动验证。
+
 ### 2.3 用 Dafny 说明二分查找的规格与证明条件
 
 说明：Dafny 的 `int` 表示无界数学整数，因此这个示例本身不能证明定宽机器整数不会溢出。要验证这一点，需要使用 `bv32` 等位向量类型或显式范围约束进行建模。证明只适用于写明的规格和假设。此示例用于说明；代码经过静态检查，但未在 Dafny 中运行。

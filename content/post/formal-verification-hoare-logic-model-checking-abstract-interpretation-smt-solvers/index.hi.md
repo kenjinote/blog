@@ -112,7 +112,7 @@ $$\begin{aligned}
 लूप के लिए एक invariant चाहिए; उसकी शुरुआत, हर iteration में बने रहना और बाहर निकलने पर शर्त सिद्ध करनी होती है। इससे केवल partial correctness मिलती है। Total correctness के लिए हर iteration में well-founded क्रम के अनुसार घटने वाला measure भी चाहिए। नीचे Dafny उदाहरण में `decreases high - low` यह भूमिका निभाता है। ये proof obligations बनाते हैं, पर हर प्रोग्राम का पूरी तरह automatic verification नहीं करते।
 ### Weakest precondition की गणना
 
-Weakest precondition (wp) की गणना बाद की शर्त $Q$ को आरंभिक अवस्था पर ऐसे सबसे कमजोर predicate में बदलती है जो गारंटी देता है कि command $C$ समाप्त होकर $Q$ को पूरा करेगा। उदाहरण के लिए: $\mathrm{wp}(\mathrm{skip},Q)=Q$, $\mathrm{wp}(x:=E,Q)=Q[E/x]$, और $\mathrm{wp}(C_1;C_2,Q)=\mathrm{wp}(C_1,\mathrm{wp}(C_2,Q))$; conditional में हर branch की guard के अधीन proof obligations का conjunction लिया जाता है। Loop के लिए verification conditions invariant की initialization और preservation तथा exit condition को कवर करती हैं। Total correctness के लिए well-founded order में घटता हुआ measure भी चाहिए। ये obligations proof को व्यवस्थित करते हैं, लेकिन किसी भी program का पूरा verification अपने-आप नहीं करते। [Dijkstra, EWD 472](https://www.cs.utexas.edu/~EWD/transcriptions/EWD04xx/EWD472.html)
+Weakest precondition (wp) की गणना बाद की शर्त $Q$ को आरंभिक अवस्था पर ऐसे सबसे कमजोर predicate में बदलती है जो गारंटी देता है कि command $C$ समाप्त होकर $Q$ को पूरा करेगा।
 
 ### 2.2 उदाहरण: Dafny में बाइनरी सर्च की विशिष्टता और प्रमाण दायित्व
 

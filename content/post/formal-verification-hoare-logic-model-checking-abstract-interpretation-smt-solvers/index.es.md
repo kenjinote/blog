@@ -112,7 +112,7 @@ $$\begin{aligned}
 Para razonar sobre bucles se necesita un invariante y verificar su inicialización, conservación y la condición al salir; esto prueba solo corrección parcial. La corrección total requiere además una medida que disminuya en cada iteración según un orden bien fundado. En el ejemplo siguiente de Dafny, `decreases high - low` cumple esa función. Así se obtienen obligaciones de prueba, pero no una verificación totalmente automática de cualquier programa.
 ### Cálculo de la precondición más débil
 
-El cálculo de la precondición más débil (wp) transforma una postcondición $Q$ en el predicado más débil sobre el estado inicial que garantiza que el comando $C$ termina y satisface $Q$. Por ejemplo: $\mathrm{wp}(\mathrm{skip},Q)=Q$, $\mathrm{wp}(x:=E,Q)=Q[E/x]$ y $\mathrm{wp}(C_1;C_2,Q)=\mathrm{wp}(C_1,\mathrm{wp}(C_2,Q))$; para una bifurcación se conjugan las obligaciones de cada rama, condicionadas por su guarda. En los bucles, las condiciones de verificación cubren la inicialización y preservación del invariante y la condición de salida. La corrección total requiere además una medida que disminuya en un orden bien fundado. Estas obligaciones organizan la prueba, pero no automatizan por completo la verificación de programas arbitrarios. [Dijkstra, EWD 472](https://www.cs.utexas.edu/~EWD/transcriptions/EWD04xx/EWD472.html)
+El cálculo de la precondición más débil (wp) transforma una postcondición $Q$ en el predicado más débil sobre el estado inicial que garantiza que el comando $C$ termina y satisface $Q$.
 
 ### 2.2 Ejemplo: especificar la búsqueda binaria y examinar sus obligaciones de prueba en Dafny
 

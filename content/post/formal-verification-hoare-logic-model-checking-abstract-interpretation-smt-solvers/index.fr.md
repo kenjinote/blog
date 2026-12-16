@@ -112,7 +112,7 @@ $$\begin{aligned}
 Pour une boucle, il faut un invariant et vérifier son initialisation, sa préservation et la condition à la sortie ; cela établit seulement la correction partielle. La correction totale exige aussi une mesure qui diminue à chaque itération selon un ordre bien fondé. Dans l’exemple Dafny ci-dessous, `decreases high - low` remplit ce rôle. Ces obligations ne rendent pas la vérification de tout programme entièrement automatique.
 ### Calcul de la précondition la plus faible
 
-Le calcul de la précondition la plus faible (wp) transforme une postcondition $Q$ en le prédicat le plus faible sur l’état initial qui garantit que la commande $C$ se termine en satisfaisant $Q$. On a notamment : $\mathrm{wp}(\mathrm{skip},Q)=Q$, $\mathrm{wp}(x:=E,Q)=Q[E/x]$ et $\mathrm{wp}(C_1;C_2,Q)=\mathrm{wp}(C_1,\mathrm{wp}(C_2,Q))$ ; pour une conditionnelle, on conjonct les obligations de chaque branche sous sa garde. Pour une boucle, les conditions de vérification couvrent l’initialisation et la préservation de l’invariant, ainsi que la condition de sortie. La correction totale exige aussi une mesure qui décroît selon un ordre bien fondé. Ces obligations structurent la preuve sans rendre automatique la vérification complète de tout programme. [Dijkstra, EWD 472](https://www.cs.utexas.edu/~EWD/transcriptions/EWD04xx/EWD472.html)
+Le calcul de la précondition la plus faible (wp) transforme une postcondition $Q$ en le prédicat le plus faible sur l’état initial qui garantit que la commande $C$ se termine en satisfaisant $Q$.
 
 ### 2.2 Exemple : spécifier une recherche dichotomique et examiner ses obligations de preuve avec Dafny
 

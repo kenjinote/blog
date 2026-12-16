@@ -112,7 +112,7 @@ $$\begin{aligned}
 Para um laço, é preciso um invariante e provas de inicialização, preservação e condição de saída; isso estabelece apenas correção parcial. A correção total também exige uma medida que diminua a cada iteração segundo uma ordem bem fundada. No exemplo Dafny a seguir, `decreases high - low` cumpre esse papel. Essas obrigações não tornam automática a verificação de qualquer programa.
 ### Cálculo da pré-condição mais fraca
 
-O cálculo da pré-condição mais fraca (wp) transforma uma pós-condição $Q$ no predicado mais fraco sobre o estado inicial que garante que o comando $C$ termina satisfazendo $Q$. Por exemplo: $\mathrm{wp}(\mathrm{skip},Q)=Q$, $\mathrm{wp}(x:=E,Q)=Q[E/x]$ e $\mathrm{wp}(C_1;C_2,Q)=\mathrm{wp}(C_1,\mathrm{wp}(C_2,Q))$; numa ramificação, conjugam-se as obrigações de cada ramo condicionadas pela respetiva guarda. Para ciclos, as condições de verificação cobrem a inicialização e a preservação do invariante e a condição de saída. A correção total também exige uma medida que diminua numa ordem bem fundada. Essas obrigações estruturam a prova, mas não automatizam a verificação completa de programas arbitrários. [Dijkstra, EWD 472](https://www.cs.utexas.edu/~EWD/transcriptions/EWD04xx/EWD472.html)
+O cálculo da pré-condição mais fraca (wp) transforma uma pós-condição $Q$ no predicado mais fraco sobre o estado inicial que garante que o comando $C$ termina satisfazendo $Q$.
 
 ### 2.2 Exemplo: especificação da busca binária e análise das obrigações de prova em Dafny
 

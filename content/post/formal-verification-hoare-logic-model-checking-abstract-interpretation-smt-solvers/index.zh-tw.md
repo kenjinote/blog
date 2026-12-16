@@ -116,7 +116,7 @@ $$\{P\}\; C \;\{Q\}$$
 
 1975年，戴克斯特拉進一步提出<strong>最弱前置條件演算（Weakest Precondition, $\text{wp}(C, Q)$）</strong>，將 $\{P\}\; C \;\{Q\}$ 的證明自動轉化為純數學<strong>驗證條件（Verification Condition, VC）</strong>：$P \implies \text{wp}(C, Q)$。
 
-<strong>wp 規則簡述。</strong> [EWD 472（1975年原文）](https://www.cs.utexas.edu/~EWD/transcriptions/EWD04xx/EWD472.html)計算從期望的後置條件 $Q$ 開始，往前面的敘述倒推：
+<strong>wp 規則簡述。</strong>
 
 $$\begin{aligned}
 \text{wp}(\text{skip},Q)&=Q\\
@@ -125,7 +125,7 @@ $$\begin{aligned}
 \text{wp}(\text{if }B\text{ then }C_1\text{ else }C_2,Q)&=(B\implies\text{wp}(C_1,Q))\land(\neg B\implies\text{wp}(C_2,Q))
 \end{aligned}$$
 
-驗證迴圈時，需要提供不變式並證明其初始化、每輪維持，以及離開迴圈時的條件；這些只能證明部分正確性。若要證明完全正確性，還需要一個依良基順序逐輪嚴格遞減的度量。下文 Dafny 範例中的 `decreases high - low` 就負責這項證明。這些驗證條件不代表任意程式都能全自動驗證。
+
 ### 2.3 用 Dafny 說明二分搜尋的規格與證明條件
 
 說明：Dafny 的 `int` 代表無界數學整數，因此這個範例本身不能證明定寬機器整數不會溢位。若要驗證這點，必須使用 `bv32` 等位元向量型別或明確的範圍限制建模。證明只適用於已寫明的規格與假設。此範例僅供說明；程式碼已做靜態檢視，但未在 Dafny 中執行。

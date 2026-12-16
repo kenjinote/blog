@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-16",
+  "article": "post/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers",
+  "reviewer": "Codex (AI)",
+  "reviewKind": "ai",
+  "scope": "First-pillar weakest-precondition material screened across all 13 existing editions, including core skip, assignment, sequencing and conditional rules, loop partial/total correctness, and EWD 472 attribution. This remains section-level review; the full article is not complete.",
+  "source": "index.ja.md",
+  "sourceReference": "https://www.cs.utexas.edu/~EWD/transcriptions/EWD04xx/EWD472.html",
+  "corrections": "Removed repeated weakest-precondition rule and loop summaries in 10 concise editions. In Arabic, German, Spanish, French, Hindi, Indonesian, Portuguese, and Russian, retained one short definition of wp’s termination guarantee while keeping the full rule list and loop explanation above. In simplified and traditional Chinese, removed a repeated end-of-section recap and kept the complete wp equation block. Korean keeps its second formula list because it adds the conditional wp rule absent from its earlier inline summary.",
+  "formulaChecks": {
+    "skip": "wp(skip,Q)=Q",
+    "assignment": "wp(x:=E,Q)=Q[E/x]",
+    "sequence": "wp(C1;C2,Q)=wp(C1,wp(C2,Q))",
+    "conditional": "wp(if B then C1 else C2,Q)=(B⇒wp(C1,Q))∧(¬B⇒wp(C2,Q))",
+    "loop": "Invariant proof establishes partial correctness; total correctness additionally requires body termination and a well-founded decreasing measure."
+  },
+  "editions": {
+    "ja": {
+      "file": "index.ja.md",
+      "sha256": "44323ca60bc9907f168978d41d6c21f64eae0bf456ce76681a8bc8cb9df09bd0"
+    },
+    "en": {
+      "file": "index.en.md",
+      "sha256": "93a0db425b96f24bf4f764a40e0a73a2997da403c79eefee49746d1ac4e8c935"
+    },
+    "ar": {
+      "file": "index.ar.md",
+      "sha256": "3d3216b7840a6906c30da7c4e79f121ccd0a2474562759c6a138d10d4b9bcc04"
+    },
+    "de": {
+      "file": "index.de.md",
+      "sha256": "b463c2e26a3de07a4c033a3667ff24dca5eec98d00e9174cf1beaaab8e007b05"
+    },
+    "es": {
+      "file": "index.es.md",
+      "sha256": "2669a239601a4cf97ee5ecb5c2bfbf24937a6271c454a611380eeb2a766d6bf4"
+    },
+    "fr": {
+      "file": "index.fr.md",
+      "sha256": "2b95b12a078be3e2ae22ce922743f45fe48db0496e4480e2544ced8a732fa5cb"
+    },
+    "hi": {
+      "file": "index.hi.md",
+      "sha256": "bc71b97c0e5980d0be6153ef87b0f0053d1dc9bda32778179ea3ed9d406805e3"
+    },
+    "id": {
+      "file": "index.id.md",
+      "sha256": "48b76fa2576f78d6f10734f0e4583d69b96e34122b7e143034cd6dfe923b8a31"
+    },
+    "ko": {
+      "file": "index.ko.md",
+      "sha256": "2fb355f1dd42f95ca628b0ed04583a948bd76563682941bec297a2e37aac5687"
+    },
+    "pt": {
+      "file": "index.pt.md",
+      "sha256": "bc42fe2bfb0c495f4c7e024b93e6b9fabeccc68451e51d58cc2a48e2e81c3dd8"
+    },
+    "ru": {
+      "file": "index.ru.md",
+      "sha256": "8cc95809f4a8a0bcb596005ac3f5c2ed320b44377a9e3c1cbae93aeb5324cf2c"
+    },
+    "zh-cn": {
+      "file": "index.zh-cn.md",
+      "sha256": "dded3c8674bf0e62d7e4180cec199060f3028b5e61a7d36468b17d37f2efb044"
+    },
+    "zh-tw": {
+      "file": "index.zh-tw.md",
+      "sha256": "bccd7a419f679bd978eac2808a4774b7c677a27be2f14a7bc1c70e4ffe53db2b"
+    }
+  },
+  "limitations": [
+    "No native-language human sign-off.",
+    "This does not complete full-article semantic review, code/link audit, sitewide integration, publication, or live verification."
+  ]
+}
