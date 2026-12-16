@@ -200,7 +200,7 @@ $$S_0 \subseteq \gamma(a^{\#}), \qquad F^{\#}(a^{\#}) \sqsubseteq^{\#} a^{\#} \q
 
 ```mermaid
 flowchart TD
-    subgraph Concrete["Domain Konkret C = P(Σ) (Tak Hingga / Undecidable)"]
+    subgraph Concrete["Domain Konkret C = P(Σ)"]
         S["Himpunan Keadaan Konkret S"] -->|"Transisi Konkret F"| FS["Keadaan Berikutnya F(S)"]
         LFP_C["Keadaan Eksak R_exact = lfp F"]
     end

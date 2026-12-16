@@ -205,7 +205,7 @@ $$S_0 \subseteq \gamma(a^{\#}), \qquad F^{\#}(a^{\#}) \sqsubseteq^{\#} a^{\#} \q
 
 ```mermaid
 flowchart TD
-    subgraph Concrete["구체 영역 C = P(Σ) (무한 상태 / 결정 불가능)"]
+    subgraph Concrete["구체 영역 C = P(Σ)"]
         S["구체 상태 집합 S"] -->|"구체 전이 함수 F"| FS["다음 상태 집합 F(S)"]
         LFP_C["실제 도달 가능 상태 R_exact = lfp F"]
     end

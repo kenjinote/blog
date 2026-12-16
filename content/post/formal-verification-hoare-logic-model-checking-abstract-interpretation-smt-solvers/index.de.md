@@ -204,7 +204,7 @@ $$S_0 \subseteq \gamma(a^{\#}), \qquad F^{\#}(a^{\#}) \sqsubseteq^{\#} a^{\#} \q
 
 ```mermaid
 flowchart TD
-    subgraph Concrete["Konkreter Bereich C = P(Σ) (Unendlich / Unentscheidbar)"]
+    subgraph Concrete["Konkreter Bereich C = P(Σ)"]
         S["Konkrete Zustandsmenge S"] -->|"Konkreter Übergang F"| FS["Folgezustände F(S)"]
         LFP_C["Erreichbare Zustände R_exact = lfp F"]
     end

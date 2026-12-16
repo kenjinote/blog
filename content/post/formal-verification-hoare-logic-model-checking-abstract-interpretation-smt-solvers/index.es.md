@@ -200,7 +200,7 @@ $$S_0 \subseteq \gamma(a^{\#}), \qquad F^{\#}(a^{\#}) \sqsubseteq^{\#} a^{\#} \q
 
 ```mermaid
 flowchart TD
-    subgraph Concrete["Dominio Concreto C = P(Σ) (Infinito / Indecidible)"]
+    subgraph Concrete["Dominio Concreto C = P(Σ)"]
         S["Conjunto de estados concretos S"] -->|"Transición concreta F"| FS["Estados siguientes F(S)"]
         LFP_C["Estados alcanzables exactos R_exact = lfp F"]
     end

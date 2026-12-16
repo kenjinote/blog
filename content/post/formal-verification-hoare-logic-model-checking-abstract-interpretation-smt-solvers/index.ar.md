@@ -200,7 +200,7 @@ $$S_0 \subseteq \gamma(a^{\#}), \qquad F^{\#}(a^{\#}) \sqsubseteq^{\#} a^{\#} \q
 
 ```mermaid
 flowchart TD
-    subgraph Concrete["المجال الملموس C = P(Σ) (لانهائي / غير قابل للحسم)"]
+    subgraph Concrete["المجال الملموس C = P(Σ)"]
         S["مجموعة الحالات الملموسة S"] -->|"الانتقال الملموس F"| FS["الحالات التالية F(S)"]
         LFP_C["الحالات الممكنة الدقيقة R_exact = lfp F"]
     end

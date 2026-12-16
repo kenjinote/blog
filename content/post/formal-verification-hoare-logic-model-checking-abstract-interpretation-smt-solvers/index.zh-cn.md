@@ -225,7 +225,7 @@ $$S_0 \subseteq \gamma(a^{\#}), \qquad F^{\#}(a^{\#}) \sqsubseteq^{\#} a^{\#} \q
 
 ```mermaid
 flowchart TD
-    subgraph Concrete["具体域 C = P(Σ) (无限状态 / 不可判定)"]
+    subgraph Concrete["具体域 C = P(Σ)"]
         S["具体状态集合 S"] -->|"具体状态转移 F"| FS["后继集合 F(S)"]
         LFP_C["真实可达状态集 R_exact = lfp F"]
     end

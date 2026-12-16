@@ -24,19 +24,19 @@
     "en"
   ],
   "currentHashesAtPartialReview": {
-    "index.ar.md": "467fd452e01b6dbb5011e3474d54af2e26194746bcaa61a9dc8f092a11781a31",
-    "index.de.md": "bdd8f9c8148ed57d668111a67a48aa49e40cd675a07041fb1b45ac0e4b986d62",
+    "index.ar.md": "e56bfef78118b042564f9853c912a918feacc45e961b02edc74d1e35c10e0264",
+    "index.de.md": "8b0bf7031c08f8eb36efc92676c230fd6e83282e38004206bd386b78d9908a1e",
     "index.en.md": "19ec5d07f1461bf6bb5a6bb63cc902b2425461d5f13692c7619619a3ca2f1f03",
-    "index.es.md": "e3e7ad9d97fb2d2ecdd221de1403522cd2a5070cb90de0e69db8f7511b3afaa7",
-    "index.fr.md": "d2f9a1062c4a9504db207e811a97cafd6014b7274aab62f71acd199b724dd2b6",
-    "index.hi.md": "1fca754db1c517107840fe3a2c3da9050175336b285ab02a07fe3bdefa3e6c76",
-    "index.id.md": "b56d30d19853aaa698db61e8ddd6206c8caff5b3a338022cf728b9b8ec7a1542",
+    "index.es.md": "4a78f2ae18d97819d51cf1dac607c84e2a518a4e730b4db934c72eb897146b5a",
+    "index.fr.md": "25a88e513ab88b27cdefaaa8fa42bfa216266868cd9b79532c122fa547478dd0",
+    "index.hi.md": "2608ef3bb33f1dcdd140a6402be6cbba5c5ac9c099778725bb4e2dacabdc15b8",
+    "index.id.md": "d4f7410c0f68b5af3c1c8f1de2f650f1bd1c7a2e3eb0531a6db694a1f3c680c2",
     "index.ja.md": "a688cb27fc89018bbba30b11f90709f198bb039d1af8e41fd551f07981b78428",
-    "index.ko.md": "7caf61479a2cdcd90d1676b5f11c83a47724adab20e9e83c1a0e3923cde445ff",
-    "index.pt.md": "5a2c63c2e2e81d1014e6a70520865b13f77c44f4281efb5d2295bf168e33690d",
-    "index.ru.md": "a0a48912f6d944747565cd3980473b5cc66c72ca184ed772ee10ceea722aa062",
-    "index.zh-cn.md": "8c52e6e2026ffb5a297761ffdfdd6deee6d4600d576734b30be986dbfa51f04f",
-    "index.zh-tw.md": "4bf0fd3d037014784bd62adf9d41f1fc859461c36d9c1fdcb45fdceb19d6ffda"
+    "index.ko.md": "a2706edb619d14745fb8058fd79303e1baf03a60ed8fce3284d6106285cb34dd",
+    "index.pt.md": "cbc23feedb8d0da606fc90d55e5255b2472d4fe9b445220a7a7f66c4faad5153",
+    "index.ru.md": "cb1766f2290bfd5da7d574744b35abbe061bd389930fe5a269e8acc112b31be8",
+    "index.zh-cn.md": "4a14d18a8885317789f3b6a57590ccc7775502b2e77c1d9430061f65dd095e09",
+    "index.zh-tw.md": "8b7739937b9f64d8308ccd10301166d0c72fb479c93d243136b78e540434679a"
   },
   "reviewedAreas": [
     "日本語原文・英語版の技術説明を照合し、有限テストの一般化、Dafny int と機械整数の混同、二分探索の反例状態、不変条件の保存説明を修正。Dafnyコードは静的に確認したが実行していない。",
@@ -144,7 +144,8 @@
     "2026-12-16: Article-only Hugo build completed successfully after the Arabic terminology correction (exit 0, 1.2 s); generated Arabic article HTML contains the corrected proof-term wording. Hugo also emitted existing missing search/archive layout and Portuguese translation-string warnings.",
     "2026-12-16: Compared comparison-table row 4 across JA and all 12 translations. The 11 translated rows had omitted Agda, F*, and the Project Everest TLS 1.3 record-layer example that are present in JA/EN. Added those examples in concise localized wording to all 11; kept the source’s scope limited to the record layer, based on the Project Everest source page. Article-wide translation review remains incomplete.",
     "2026-12-16: Checked the closing seL4 effort figures against the authors’ 2009 SOSP paper and the official Trustworthy Systems statistics. The paper reports about 20 person-years for proof effort (about 9 for research/frameworks/tools/libraries and 11 seL4-specific); the project statistics report about 25 person-years for design, documentation, implementation and verification overall. Added these scoped figures to the six condensed editions that omitted them and linked the primary paper in all 13 editions. This is a passage correction, not a full-edition review.",
-    "2026-12-16: Rechecked the CompCert/Csmith case summary in all editions against the PLDI 2011 author-hosted paper. Added the reported >325 previously unknown compiler bugs over three years to all 11 concise translations, retaining each edition’s qualification that Csmith found no wrong-code errors only in the then-current verified CompCert middle-end and that this test is not a general proof of compiler-wide defect absence. Moved the existing Csmith link to the CompCert claim. Static generated-page checks confirm one link and the count in each translated edition. Passage-level correction only; complete translation review remains pending."
+    "2026-12-16: Rechecked the CompCert/Csmith case summary in all editions against the PLDI 2011 author-hosted paper. Added the reported >325 previously unknown compiler bugs over three years to all 11 concise translations, retaining each edition’s qualification that Csmith found no wrong-code errors only in the then-current verified CompCert middle-end and that this test is not a general proof of compiler-wide defect absence. Moved the existing Csmith link to the CompCert claim. Static generated-page checks confirm one link and the count in each translated edition. Passage-level correction only; complete translation review remains pending.",
+    "2026-12-16: Compared the abstract-interpretation diagram in all 13 editions. The 11 concise translations had labeled the concrete powerset P(Σ) as “infinite / undecidable” without qualification, which is not true for every analyzed state space. Removed that blanket label while retaining the sound-overapproximation relation R ⊆ γ(a#). The concise editions use a richer transition-step diagram (5 edges) than JA/EN (3 edges); both express sound abstraction, but visual/diagram parity remains open."
   ],
   "checks": {
     "meaning": {
@@ -468,7 +469,8 @@
     "SPARK Adaの形式検証と航空交通管理用途を裏付けるAdaCore公式ガイドを比較表ツール名に13版すべて追加。GET 206、生成HTML13版でリンク出力を確認。",
     "モデル検査の自動化範囲を限定し、モデル/検査性質を与えた後の有限状態探索が自動であると全13版の比較表に明記。Spin公式マニュアルに基づく。",
     "Added the scoped seL4 proof-effort estimates to AR/ES/HI/ID/KO/PT and the official 2009 primary paper citation to all 13 editions; the paper distinguishes ~20 person-years of proof effort (including research/tooling) and ~11 seL4-specific, while the official project statistics give ~25 person-years overall.",
-    "Added the primary PLDI 2011 study’s >325 bugs / three-year result to all 11 condensed CompCert summaries and relocated its existing citation adjacent to the claim; verified the limited tested-component scope in all editions."
+    "Added the primary PLDI 2011 study’s >325 bugs / three-year result to all 11 condensed CompCert summaries and relocated its existing citation adjacent to the claim; verified the limited tested-component scope in all editions.",
+    "Removed the unqualified “infinite / undecidable” label from the abstract-interpretation concrete-domain diagram in AR/DE/ES/FR/HI/ID/KO/PT/RU/zh-CN/zh-TW; retained C=P(Σ) and the soundness relation."
   ],
   "sourceChecks": [
     {
@@ -1286,17 +1288,17 @@
   "nextAction": "Continue row-by-row comparison-table source audit and the remaining article-wide semantic, math, code, figure and link review. This progress remains partial and not ledger eligible.",
   "renderedBuildCheck": {
     "date": "2026-12-16",
-    "command": "hugo --contentDir .tmp-formal-review-content-20261216/content --destination .tmp-formal-review-public-20261216f --cacheDir <absolute task cache> --noBuildLock --minify --buildFuture --baseURL https://kenji.blog/",
+    "command": "hugo --contentDir .tmp-formal-review-content-20261216/content --destination .tmp-formal-review-public-20261216g --cacheDir <absolute task cache> --noBuildLock --minify --buildFuture --baseURL https://kenji.blog/",
     "hugoVersion": "v0.139.0 extended",
     "exitCode": 0,
-    "durationMs": 1155,
+    "durationMs": 1036,
     "generatedLocalizedArticlePages": 13,
-    "result": "Article-only Hugo build passed. Static checks confirmed each of the 11 condensed translations renders the >325 / three-year result and exactly one author-hosted Csmith source link.",
+    "result": "Article-only build passed. Static checks confirm the translated concrete-domain diagram renders with P(Σ) and no blanket parenthetical claim in all 11 affected pages.",
     "warnings": [
       "Article-only content root lacks search/archive/JSON home layouts.",
       "Theme has untranslated Portuguese UI strings."
     ],
-    "limitations": "Targeted passage/render checks only; all-edition paragraph alignment, math and diagrams, full link/navigation audit, visual browser review, full-site build, publication and post-publication verification remain pending."
+    "limitations": "No browser visual inspection; all-edition paragraph-level review, diagram parity/visual review, complete math/code/link checks, full-site build, publication and post-publication verification remain pending."
   },
   "browserVisualCheck": {
     "date": "2026-12-16",

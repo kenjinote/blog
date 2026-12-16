@@ -200,7 +200,7 @@ $$S_0 \subseteq \gamma(a^{\#}), \qquad F^{\#}(a^{\#}) \sqsubseteq^{\#} a^{\#} \q
 
 ```mermaid
 flowchart TD
-    subgraph Concrete["Конкретная область C = P(Σ) (Бесконечна / Неразрешима)"]
+    subgraph Concrete["Конкретная область C = P(Σ)"]
         S["Множество состояний S"] -->|"Конкретный переход F"| FS["Следующие состояния F(S)"]
         LFP_C["Достижимые состояния R_exact = lfp F"]
     end

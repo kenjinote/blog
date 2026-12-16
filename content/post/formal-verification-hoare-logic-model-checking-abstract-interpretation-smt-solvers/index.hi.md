@@ -200,7 +200,7 @@ $$S_0 \subseteq \gamma(a^{\#}), \qquad F^{\#}(a^{\#}) \sqsubseteq^{\#} a^{\#} \q
 
 ```mermaid
 flowchart TD
-    subgraph Concrete["मूर्त डोमेन C = P(Σ) (अनंत / अनिर्णयनीय)"]
+    subgraph Concrete["मूर्त डोमेन C = P(Σ)"]
         S["मूर्त अवस्था समुच्चय S"] -->|"मूर्त संक्रमण F"| FS["अगली अवस्थाएँ F(S)"]
         LFP_C["वास्तविक प्राप्य अवस्थाएँ R_exact = lfp F"]
     end
