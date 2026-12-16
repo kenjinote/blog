@@ -166,6 +166,21 @@
       "hreflangAnnotations": 14,
       "localeTargetsPresent": 13,
       "note": "The x-default alternate and ja alternate intentionally share the Japanese URL."
+    },
+    "frenchPage": {
+      "lang": "fr",
+      "httpStatus": 200,
+      "mathRendered": 58,
+      "mathErrors": 0,
+      "diagramsRendered": 2,
+      "diagramErrors": 0,
+      "duplicateIds": 0,
+      "pageErrors": [],
+      "externalUrls": 33,
+      "missingSourceExternalUrls": [],
+      "hreflangAnnotations": 14,
+      "localeTargetsPresent": 13,
+      "note": "The x-default alternate and ja alternate intentionally share the Japanese URL."
     }
   },
   "notes": [
@@ -173,6 +188,7 @@
     "Hugo emitted existing missing Portuguese UI translation-string warnings; build completed with exit code 0.",
     "This was an article-slice build; no full-site or live-site verification was performed.",
     "The German liveness/fairness and numerical-domain complexity repetitions were removed before the German slice build. The generated German page passed math, diagram, duplicate-ID, external-link and hreflang-target checks.",
-    "The Spanish liveness/fairness and numeric-domain complexity repetitions were removed, and the Ariane 5 breakup time was clarified as H0+39 seconds before the Spanish article-slice build. The page passed math, diagram, duplicate-ID, external-link and hreflang-target checks."
+    "The Spanish liveness/fairness and numeric-domain complexity repetitions were removed, and the Ariane 5 breakup time was clarified as H0+39 seconds before the Spanish article-slice build. The page passed math, diagram, duplicate-ID, external-link and hreflang-target checks.",
+    "The French liveness/fairness and numerical-domain complexity repetitions were removed before the French article-slice build. The page passed math, diagram, duplicate-ID, external-link and hreflang-target checks."
   ]
 }

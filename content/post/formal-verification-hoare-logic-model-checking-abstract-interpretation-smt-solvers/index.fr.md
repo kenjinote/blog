@@ -159,8 +159,6 @@ La vérification de modèles temporelle est issue des travaux indépendants de C
 2. <strong>Vivacité (Liveness — « Quelque chose de bon finit toujours par arriver »)</strong> : Absence de famine :
    $$\text{LTL} : \quad \mathbf{G}\, (\text{req}_1 \implies \mathbf{F}\, \text{crit}_1) \qquad \text{CTL} : \quad \mathbf{AG}\, (\text{req}_1 \implies \mathbf{AF}\, \text{crit}_1)$$
 
-Cette formule exprime une exigence de progression, mais ne garantit pas à elle seule que l’implémentation progresse. Si la progression dépend de l’ordonnancement, il faut préciser les hypothèses d’équité pour les actions concernées ; sans elles, le modèle peut autoriser le report indéfini d’un processus activable.
-
 Cette formule de vivacité exprime une exigence de progression dans le modèle, mais ne garantit pas à elle seule que l’implémentation progresse. Si le progrès dépend de l’ordonnanceur, il faut préciser dans le modèle les hypothèses d’équité pertinentes ; sinon, une exécution peut reporter indéfiniment un processus activable.
 
 ### 3.2 Automates de Büchi, BDDs, IC3 et le succès de TLA+ chez AWS
@@ -235,8 +233,6 @@ Les domaines numériques se distinguent par les relations qu’ils préservent e
 L’analyse statique approxime généralement par excès les états accessibles et peut produire de fausses alertes. Ses conclusions se limitent à la propriété, au modèle et aux hypothèses analysés. [Article sur le domaine des octogones](https://mine.perso.lip6.fr/publi/article-mine-HOSC06.pdf), [sur le coût des polyèdres convexes](https://doi.org/10.1016/j.entcs.2018.03.004)
 
 Pour analyser les boucles, on itère les états abstraits afin d’approcher un point fixe. L’<strong>opérateur widening (∇)</strong> accélère la convergence en extrapolant les suites croissantes et permet d’atteindre un post-point fixe sûr en un nombre fini d’étapes. Le narrowing peut améliorer la précision, mais le résultat dépend des opérateurs et de l’ordre d’itération ; en général, ce n’est pas le plus petit point fixe abstrait. [Article original de Cousot et Cousot (1977)](https://www.di.ens.fr/~cousot/COUSOTpapers/publications.www/CousotCousot-POPL-77-ACM-p238--252-1977.pdf)
-
-Les coûts diffèrent aussi : la fermeture standard d’une matrice de bornes différentielles (DBM) pour les octogones coûte $O(n^3)$ avec des contraintes rationnelles/réelles ; un traitement entier de haute précision peut atteindre $O(n^4)$ au pire cas ; les opérations sur les polyèdres convexes ont une complexité exponentielle au pire cas en fonction de la dimension. Le coût pratique dépend de la représentation et de l’opération.
 
 ## 5. Pilier 4 : Assistants de preuve (Coq / Rocq, Lean 4, Isabelle) et synthèse comparative
 
