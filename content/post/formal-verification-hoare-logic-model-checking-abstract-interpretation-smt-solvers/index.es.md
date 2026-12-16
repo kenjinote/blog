@@ -159,8 +159,6 @@ El model checking temporal surgió de trabajos independientes de Clarke y Emerso
 2. <strong>Vivacidad (Liveness — «Algo bueno acaba ocurriendo siempre»)</strong>: Ausencia de inanición:
    $$\text{LTL}: \quad \mathbf{G}\, (\text{req}_1 \implies \mathbf{F}\, \text{crit}_1) \qquad \text{CTL}: \quad \mathbf{AG}\, (\text{req}_1 \implies \mathbf{AF}\, \text{crit}_1)$$
 
-Esta fórmula expresa un requisito de progreso, pero por sí sola no garantiza que la implementación avance. Si el progreso depende de la planificación, hay que indicar las hipótesis de equidad para las acciones pertinentes; sin ellas, el modelo puede permitir que un proceso habilitado se posponga indefinidamente.
-
 Esta fórmula de vivacidad expresa un requisito de progreso dentro del modelo, pero no garantiza por sí sola que la implementación avance. Si el progreso depende del planificador, hay que indicar en el modelo los supuestos de equidad pertinentes; de lo contrario, una ejecución puede posponer indefinidamente un proceso habilitado.
 
 ### 3.2 Autómatas de Büchi, BDDs, IC3 y el éxito de TLA+ en AWS
@@ -186,7 +184,7 @@ La **verificación acotada de modelos (BMC)** despliega la relación de transici
 
 ### 4.1 4 de junio de 1996: El fallo del Ariane 5 Flight 501
 
-Según la comisión investigadora, la nave perdió la información de guiado y actitud unos 37 segundos después del encendido del motor principal (unos 30 segundos tras el despegue) y se desintegró por fuerzas aerodinámicas en H0+39. También se perdieron los cuatro satélites Cluster. El SRI de reserva falló en H0+36,7 segundos; unos 50 milisegundos después, falló por la misma causa el SRI activo. El ordenador de a bordo interpretó como datos de vuelo la información de diagnóstico que este transmitió y ordenó grandes movimientos de las toberas.
+Según la comisión investigadora, la nave perdió la información de guiado y actitud unos 37 segundos después del encendido del motor principal (unos 30 segundos tras el despegue) y se desintegró por fuerzas aerodinámicas en H0+39 segundos. También se perdieron los cuatro satélites Cluster. El SRI de reserva falló en H0+36,7 segundos; unos 50 milisegundos después, falló por la misma causa el SRI activo. El ordenador de a bordo interpretó como datos de vuelo la información de diagnóstico que este transmitió y ordenó grandes movimientos de las toberas.
 
 La secuencia y las conclusiones técnicas constan en el <a href="https://esamultimedia.esa.int/docs/esa-x-1819eng.pdf">informe original de la comisión investigadora de Ariane 501 (PDF en inglés)</a>. Según el informe, un módulo Ada de alineación heredado del Ariane 4 siguió activo unos 40 segundos después del despegue por un requisito anterior. Al convertir BH, un valor relacionado con la velocidad horizontal, de coma flotante de 64 bits a entero con signo de 16 bits, se superó el rango representable. Como la conversión no estaba protegida frente a un Operand Error, este provocó una excepción de software que detuvo el SRI.
 
@@ -235,8 +233,6 @@ Los dominios numéricos se distinguen por las relaciones que conservan entre var
 El análisis estático suele aproximar por exceso los estados alcanzables y puede generar falsas alarmas. Sus conclusiones se limitan a la propiedad, el modelo y los supuestos analizados. [Artículo sobre el dominio de octágonos](https://mine.perso.lip6.fr/publi/article-mine-HOSC06.pdf), [sobre el coste de los poliedros convexos](https://doi.org/10.1016/j.entcs.2018.03.004)
 
 En el análisis de bucles se iteran estados abstractos para aproximar un punto fijo. El <strong>operador widening (∇)</strong> acelera la convergencia extrapolando las secuencias crecientes y permite alcanzar en un número finito de pasos un postpunto fijo seguro. El narrowing puede mejorar la precisión, pero el resultado depende de los operadores y del orden de iteración, y en general no es el menor punto fijo abstracto. [Artículo original de Cousot y Cousot (1977)](https://www.di.ens.fr/~cousot/COUSOTpapers/publications.www/CousotCousot-POPL-77-ACM-p238--252-1977.pdf)
-
-También difieren los costes: el cierre estándar de una matriz de cotas diferenciales (DBM) para octágonos cuesta $O(n^3)$ con restricciones racionales/reales; el tratamiento entero de alta precisión puede llegar a $O(n^4)$ en el peor caso; las operaciones con poliedros convexos presentan complejidad exponencial en el peor caso respecto de la dimensión. El coste práctico depende de la representación y de la operación.
 
 ## 5. Pilar 4: Demostradores interactivos de teoremas (Coq / Lean 4 / Isabelle) y comparativa global
 
