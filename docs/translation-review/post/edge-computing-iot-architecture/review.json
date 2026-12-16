@@ -1,0 +1,464 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/edge-computing-iot-architecture/index.ar.md": {
+      "source": "post/edge-computing-iot-architecture/index.md",
+      "sourceHash": "ba30d69d2fd9aad99ef3240288a7af1b9642899d47afab35a291c4065e44db98",
+      "translationHash": "c75667ebf7df04d817d84f0ee726b5fc666bf6219e4dd8082af38a609412c3d9",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と対照。クラウド集中処理とエッジの位置づけ、データ量・遅延・帯域、プライバシー、階層構成、機器制約、Fog/TinyML、結論を確認。根拠のない一般化を原文・英語版で修正し、全訳に各用途依存の注意点を追加。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "IoT、エッジ/フォグ、MEC、TinyML、推論/学習、データレジデンシー等の対応を確認。エッジとフォグの境界に統一的定義がないことを補足。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式や数値導出はなし。車両データ量、遅延、電力、デバイス規模を一律の固定値として扱わず、条件依存と説明。Shannon定理は理論容量と現実のネットワーク挙動を区別。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。Mermaidの階層構造（端末→ゲートウェイ→クラウド、更新/制御の逆方向）を全13版で確認し、隔離Hugo生成HTMLを確認。ブラウザでの視覚的描画は未確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "全13版で共通する参考URL6件を確認。IETF RFC 9556、NIST fog model、EDPB越境移転、ITU-T/Arm/AWS edge AI資料を根拠として追加。隔離HTMLのcanonical/hreflang対応と全翻訳先解決を確認。全リンクの将来的到達性は保証しない。"
+        }
+      },
+      "summary": "エッジ計算の利点を必要条件に応じた選択肢として説明し、センサー量・レイテンシ・Shannon定理、GDPR越境移転、電力比較、Fog/Edge分類、TinyMLとウェイクワード、学習/推論配置、唯一の持続可能解という断定を修正または明示的に限定。全訳に各言語の適用条件ノートと共通参考資料を追加。",
+      "limitations": [
+        "AIによる校閲で、各言語のネイティブ話者による独立した自然さ・専門用語校閲は未実施。",
+        "Mermaid図のブラウザ視覚確認、実機のエネルギー計測、全外部URLの継続到達性は未確認。",
+        "サイト全体の本番ビルド、公開、公開後確認は未実施。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/edge-computing-iot-architecture/index.de.md": {
+      "source": "post/edge-computing-iot-architecture/index.md",
+      "sourceHash": "ba30d69d2fd9aad99ef3240288a7af1b9642899d47afab35a291c4065e44db98",
+      "translationHash": "5e03d69313de9556dd152bfa7dd2503826cb779d0936bd7228d3c25ec96ec742",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と対照。クラウド集中処理とエッジの位置づけ、データ量・遅延・帯域、プライバシー、階層構成、機器制約、Fog/TinyML、結論を確認。根拠のない一般化を原文・英語版で修正し、全訳に各用途依存の注意点を追加。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "IoT、エッジ/フォグ、MEC、TinyML、推論/学習、データレジデンシー等の対応を確認。エッジとフォグの境界に統一的定義がないことを補足。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式や数値導出はなし。車両データ量、遅延、電力、デバイス規模を一律の固定値として扱わず、条件依存と説明。Shannon定理は理論容量と現実のネットワーク挙動を区別。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。Mermaidの階層構造（端末→ゲートウェイ→クラウド、更新/制御の逆方向）を全13版で確認し、隔離Hugo生成HTMLを確認。ブラウザでの視覚的描画は未確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "全13版で共通する参考URL6件を確認。IETF RFC 9556、NIST fog model、EDPB越境移転、ITU-T/Arm/AWS edge AI資料を根拠として追加。隔離HTMLのcanonical/hreflang対応と全翻訳先解決を確認。全リンクの将来的到達性は保証しない。"
+        }
+      },
+      "summary": "エッジ計算の利点を必要条件に応じた選択肢として説明し、センサー量・レイテンシ・Shannon定理、GDPR越境移転、電力比較、Fog/Edge分類、TinyMLとウェイクワード、学習/推論配置、唯一の持続可能解という断定を修正または明示的に限定。全訳に各言語の適用条件ノートと共通参考資料を追加。",
+      "limitations": [
+        "AIによる校閲で、各言語のネイティブ話者による独立した自然さ・専門用語校閲は未実施。",
+        "Mermaid図のブラウザ視覚確認、実機のエネルギー計測、全外部URLの継続到達性は未確認。",
+        "サイト全体の本番ビルド、公開、公開後確認は未実施。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/edge-computing-iot-architecture/index.en.md": {
+      "source": "post/edge-computing-iot-architecture/index.md",
+      "sourceHash": "ba30d69d2fd9aad99ef3240288a7af1b9642899d47afab35a291c4065e44db98",
+      "translationHash": "9c61ecbc1e45dcb7192449ae180f681e0e0538e4a7d14e6c99bf8756986fbc38",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と対照。クラウド集中処理とエッジの位置づけ、データ量・遅延・帯域、プライバシー、階層構成、機器制約、Fog/TinyML、結論を確認。根拠のない一般化を原文・英語版で修正し、全訳に各用途依存の注意点を追加。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "IoT、エッジ/フォグ、MEC、TinyML、推論/学習、データレジデンシー等の対応を確認。エッジとフォグの境界に統一的定義がないことを補足。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式や数値導出はなし。車両データ量、遅延、電力、デバイス規模を一律の固定値として扱わず、条件依存と説明。Shannon定理は理論容量と現実のネットワーク挙動を区別。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。Mermaidの階層構造（端末→ゲートウェイ→クラウド、更新/制御の逆方向）を全13版で確認し、隔離Hugo生成HTMLを確認。ブラウザでの視覚的描画は未確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "全13版で共通する参考URL6件を確認。IETF RFC 9556、NIST fog model、EDPB越境移転、ITU-T/Arm/AWS edge AI資料を根拠として追加。隔離HTMLのcanonical/hreflang対応と全翻訳先解決を確認。全リンクの将来的到達性は保証しない。"
+        }
+      },
+      "summary": "エッジ計算の利点を必要条件に応じた選択肢として説明し、センサー量・レイテンシ・Shannon定理、GDPR越境移転、電力比較、Fog/Edge分類、TinyMLとウェイクワード、学習/推論配置、唯一の持続可能解という断定を修正または明示的に限定。全訳に各言語の適用条件ノートと共通参考資料を追加。",
+      "limitations": [
+        "AIによる校閲で、各言語のネイティブ話者による独立した自然さ・専門用語校閲は未実施。",
+        "Mermaid図のブラウザ視覚確認、実機のエネルギー計測、全外部URLの継続到達性は未確認。",
+        "サイト全体の本番ビルド、公開、公開後確認は未実施。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/edge-computing-iot-architecture/index.es.md": {
+      "source": "post/edge-computing-iot-architecture/index.md",
+      "sourceHash": "ba30d69d2fd9aad99ef3240288a7af1b9642899d47afab35a291c4065e44db98",
+      "translationHash": "4528886a684bca23fd02d5db4d83ad95b99b10566512bce6db9ddebb1cbf7ffd",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と対照。クラウド集中処理とエッジの位置づけ、データ量・遅延・帯域、プライバシー、階層構成、機器制約、Fog/TinyML、結論を確認。根拠のない一般化を原文・英語版で修正し、全訳に各用途依存の注意点を追加。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "IoT、エッジ/フォグ、MEC、TinyML、推論/学習、データレジデンシー等の対応を確認。エッジとフォグの境界に統一的定義がないことを補足。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式や数値導出はなし。車両データ量、遅延、電力、デバイス規模を一律の固定値として扱わず、条件依存と説明。Shannon定理は理論容量と現実のネットワーク挙動を区別。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。Mermaidの階層構造（端末→ゲートウェイ→クラウド、更新/制御の逆方向）を全13版で確認し、隔離Hugo生成HTMLを確認。ブラウザでの視覚的描画は未確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "全13版で共通する参考URL6件を確認。IETF RFC 9556、NIST fog model、EDPB越境移転、ITU-T/Arm/AWS edge AI資料を根拠として追加。隔離HTMLのcanonical/hreflang対応と全翻訳先解決を確認。全リンクの将来的到達性は保証しない。"
+        }
+      },
+      "summary": "エッジ計算の利点を必要条件に応じた選択肢として説明し、センサー量・レイテンシ・Shannon定理、GDPR越境移転、電力比較、Fog/Edge分類、TinyMLとウェイクワード、学習/推論配置、唯一の持続可能解という断定を修正または明示的に限定。全訳に各言語の適用条件ノートと共通参考資料を追加。",
+      "limitations": [
+        "AIによる校閲で、各言語のネイティブ話者による独立した自然さ・専門用語校閲は未実施。",
+        "Mermaid図のブラウザ視覚確認、実機のエネルギー計測、全外部URLの継続到達性は未確認。",
+        "サイト全体の本番ビルド、公開、公開後確認は未実施。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/edge-computing-iot-architecture/index.fr.md": {
+      "source": "post/edge-computing-iot-architecture/index.md",
+      "sourceHash": "ba30d69d2fd9aad99ef3240288a7af1b9642899d47afab35a291c4065e44db98",
+      "translationHash": "bb85cb817107362fcc87d7a6b3e03518187f4f791063f4e72ed71186d9d757b1",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と対照。クラウド集中処理とエッジの位置づけ、データ量・遅延・帯域、プライバシー、階層構成、機器制約、Fog/TinyML、結論を確認。根拠のない一般化を原文・英語版で修正し、全訳に各用途依存の注意点を追加。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "IoT、エッジ/フォグ、MEC、TinyML、推論/学習、データレジデンシー等の対応を確認。エッジとフォグの境界に統一的定義がないことを補足。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式や数値導出はなし。車両データ量、遅延、電力、デバイス規模を一律の固定値として扱わず、条件依存と説明。Shannon定理は理論容量と現実のネットワーク挙動を区別。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。Mermaidの階層構造（端末→ゲートウェイ→クラウド、更新/制御の逆方向）を全13版で確認し、隔離Hugo生成HTMLを確認。ブラウザでの視覚的描画は未確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "全13版で共通する参考URL6件を確認。IETF RFC 9556、NIST fog model、EDPB越境移転、ITU-T/Arm/AWS edge AI資料を根拠として追加。隔離HTMLのcanonical/hreflang対応と全翻訳先解決を確認。全リンクの将来的到達性は保証しない。"
+        }
+      },
+      "summary": "エッジ計算の利点を必要条件に応じた選択肢として説明し、センサー量・レイテンシ・Shannon定理、GDPR越境移転、電力比較、Fog/Edge分類、TinyMLとウェイクワード、学習/推論配置、唯一の持続可能解という断定を修正または明示的に限定。全訳に各言語の適用条件ノートと共通参考資料を追加。",
+      "limitations": [
+        "AIによる校閲で、各言語のネイティブ話者による独立した自然さ・専門用語校閲は未実施。",
+        "Mermaid図のブラウザ視覚確認、実機のエネルギー計測、全外部URLの継続到達性は未確認。",
+        "サイト全体の本番ビルド、公開、公開後確認は未実施。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/edge-computing-iot-architecture/index.hi.md": {
+      "source": "post/edge-computing-iot-architecture/index.md",
+      "sourceHash": "ba30d69d2fd9aad99ef3240288a7af1b9642899d47afab35a291c4065e44db98",
+      "translationHash": "8c805242fc9b9177b0f17c9f6ceb8fc76e2ee39ecea57ce73067f1e5cd670151",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と対照。クラウド集中処理とエッジの位置づけ、データ量・遅延・帯域、プライバシー、階層構成、機器制約、Fog/TinyML、結論を確認。根拠のない一般化を原文・英語版で修正し、全訳に各用途依存の注意点を追加。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "IoT、エッジ/フォグ、MEC、TinyML、推論/学習、データレジデンシー等の対応を確認。エッジとフォグの境界に統一的定義がないことを補足。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式や数値導出はなし。車両データ量、遅延、電力、デバイス規模を一律の固定値として扱わず、条件依存と説明。Shannon定理は理論容量と現実のネットワーク挙動を区別。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。Mermaidの階層構造（端末→ゲートウェイ→クラウド、更新/制御の逆方向）を全13版で確認し、隔離Hugo生成HTMLを確認。ブラウザでの視覚的描画は未確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "全13版で共通する参考URL6件を確認。IETF RFC 9556、NIST fog model、EDPB越境移転、ITU-T/Arm/AWS edge AI資料を根拠として追加。隔離HTMLのcanonical/hreflang対応と全翻訳先解決を確認。全リンクの将来的到達性は保証しない。"
+        }
+      },
+      "summary": "エッジ計算の利点を必要条件に応じた選択肢として説明し、センサー量・レイテンシ・Shannon定理、GDPR越境移転、電力比較、Fog/Edge分類、TinyMLとウェイクワード、学習/推論配置、唯一の持続可能解という断定を修正または明示的に限定。全訳に各言語の適用条件ノートと共通参考資料を追加。",
+      "limitations": [
+        "AIによる校閲で、各言語のネイティブ話者による独立した自然さ・専門用語校閲は未実施。",
+        "Mermaid図のブラウザ視覚確認、実機のエネルギー計測、全外部URLの継続到達性は未確認。",
+        "サイト全体の本番ビルド、公開、公開後確認は未実施。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/edge-computing-iot-architecture/index.id.md": {
+      "source": "post/edge-computing-iot-architecture/index.md",
+      "sourceHash": "ba30d69d2fd9aad99ef3240288a7af1b9642899d47afab35a291c4065e44db98",
+      "translationHash": "7e1198c5c3b6b49da58f2b427b3d6b04ffcc2b10fe1ac92aab049e348687ce0d",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と対照。クラウド集中処理とエッジの位置づけ、データ量・遅延・帯域、プライバシー、階層構成、機器制約、Fog/TinyML、結論を確認。根拠のない一般化を原文・英語版で修正し、全訳に各用途依存の注意点を追加。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "IoT、エッジ/フォグ、MEC、TinyML、推論/学習、データレジデンシー等の対応を確認。エッジとフォグの境界に統一的定義がないことを補足。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式や数値導出はなし。車両データ量、遅延、電力、デバイス規模を一律の固定値として扱わず、条件依存と説明。Shannon定理は理論容量と現実のネットワーク挙動を区別。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。Mermaidの階層構造（端末→ゲートウェイ→クラウド、更新/制御の逆方向）を全13版で確認し、隔離Hugo生成HTMLを確認。ブラウザでの視覚的描画は未確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "全13版で共通する参考URL6件を確認。IETF RFC 9556、NIST fog model、EDPB越境移転、ITU-T/Arm/AWS edge AI資料を根拠として追加。隔離HTMLのcanonical/hreflang対応と全翻訳先解決を確認。全リンクの将来的到達性は保証しない。"
+        }
+      },
+      "summary": "エッジ計算の利点を必要条件に応じた選択肢として説明し、センサー量・レイテンシ・Shannon定理、GDPR越境移転、電力比較、Fog/Edge分類、TinyMLとウェイクワード、学習/推論配置、唯一の持続可能解という断定を修正または明示的に限定。全訳に各言語の適用条件ノートと共通参考資料を追加。",
+      "limitations": [
+        "AIによる校閲で、各言語のネイティブ話者による独立した自然さ・専門用語校閲は未実施。",
+        "Mermaid図のブラウザ視覚確認、実機のエネルギー計測、全外部URLの継続到達性は未確認。",
+        "サイト全体の本番ビルド、公開、公開後確認は未実施。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/edge-computing-iot-architecture/index.ko.md": {
+      "source": "post/edge-computing-iot-architecture/index.md",
+      "sourceHash": "ba30d69d2fd9aad99ef3240288a7af1b9642899d47afab35a291c4065e44db98",
+      "translationHash": "c0b059c1d5e855e278d468bf3de969f5d10942f18ce982f9d6913b9fb3085c94",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と対照。クラウド集中処理とエッジの位置づけ、データ量・遅延・帯域、プライバシー、階層構成、機器制約、Fog/TinyML、結論を確認。根拠のない一般化を原文・英語版で修正し、全訳に各用途依存の注意点を追加。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "IoT、エッジ/フォグ、MEC、TinyML、推論/学習、データレジデンシー等の対応を確認。エッジとフォグの境界に統一的定義がないことを補足。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式や数値導出はなし。車両データ量、遅延、電力、デバイス規模を一律の固定値として扱わず、条件依存と説明。Shannon定理は理論容量と現実のネットワーク挙動を区別。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。Mermaidの階層構造（端末→ゲートウェイ→クラウド、更新/制御の逆方向）を全13版で確認し、隔離Hugo生成HTMLを確認。ブラウザでの視覚的描画は未確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "全13版で共通する参考URL6件を確認。IETF RFC 9556、NIST fog model、EDPB越境移転、ITU-T/Arm/AWS edge AI資料を根拠として追加。隔離HTMLのcanonical/hreflang対応と全翻訳先解決を確認。全リンクの将来的到達性は保証しない。"
+        }
+      },
+      "summary": "エッジ計算の利点を必要条件に応じた選択肢として説明し、センサー量・レイテンシ・Shannon定理、GDPR越境移転、電力比較、Fog/Edge分類、TinyMLとウェイクワード、学習/推論配置、唯一の持続可能解という断定を修正または明示的に限定。全訳に各言語の適用条件ノートと共通参考資料を追加。",
+      "limitations": [
+        "AIによる校閲で、各言語のネイティブ話者による独立した自然さ・専門用語校閲は未実施。",
+        "Mermaid図のブラウザ視覚確認、実機のエネルギー計測、全外部URLの継続到達性は未確認。",
+        "サイト全体の本番ビルド、公開、公開後確認は未実施。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/edge-computing-iot-architecture/index.pt.md": {
+      "source": "post/edge-computing-iot-architecture/index.md",
+      "sourceHash": "ba30d69d2fd9aad99ef3240288a7af1b9642899d47afab35a291c4065e44db98",
+      "translationHash": "4d5acec0b12202f9d73b4a85e4170d4fe515974dbbb55bb2bb39afd190471693",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と対照。クラウド集中処理とエッジの位置づけ、データ量・遅延・帯域、プライバシー、階層構成、機器制約、Fog/TinyML、結論を確認。根拠のない一般化を原文・英語版で修正し、全訳に各用途依存の注意点を追加。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "IoT、エッジ/フォグ、MEC、TinyML、推論/学習、データレジデンシー等の対応を確認。エッジとフォグの境界に統一的定義がないことを補足。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式や数値導出はなし。車両データ量、遅延、電力、デバイス規模を一律の固定値として扱わず、条件依存と説明。Shannon定理は理論容量と現実のネットワーク挙動を区別。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。Mermaidの階層構造（端末→ゲートウェイ→クラウド、更新/制御の逆方向）を全13版で確認し、隔離Hugo生成HTMLを確認。ブラウザでの視覚的描画は未確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "全13版で共通する参考URL6件を確認。IETF RFC 9556、NIST fog model、EDPB越境移転、ITU-T/Arm/AWS edge AI資料を根拠として追加。隔離HTMLのcanonical/hreflang対応と全翻訳先解決を確認。全リンクの将来的到達性は保証しない。"
+        }
+      },
+      "summary": "エッジ計算の利点を必要条件に応じた選択肢として説明し、センサー量・レイテンシ・Shannon定理、GDPR越境移転、電力比較、Fog/Edge分類、TinyMLとウェイクワード、学習/推論配置、唯一の持続可能解という断定を修正または明示的に限定。全訳に各言語の適用条件ノートと共通参考資料を追加。",
+      "limitations": [
+        "AIによる校閲で、各言語のネイティブ話者による独立した自然さ・専門用語校閲は未実施。",
+        "Mermaid図のブラウザ視覚確認、実機のエネルギー計測、全外部URLの継続到達性は未確認。",
+        "サイト全体の本番ビルド、公開、公開後確認は未実施。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/edge-computing-iot-architecture/index.ru.md": {
+      "source": "post/edge-computing-iot-architecture/index.md",
+      "sourceHash": "ba30d69d2fd9aad99ef3240288a7af1b9642899d47afab35a291c4065e44db98",
+      "translationHash": "7d91929647513e068c170d2bf260ee47c279607546cf1b2b1ec97598d66cd882",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と対照。クラウド集中処理とエッジの位置づけ、データ量・遅延・帯域、プライバシー、階層構成、機器制約、Fog/TinyML、結論を確認。根拠のない一般化を原文・英語版で修正し、全訳に各用途依存の注意点を追加。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "IoT、エッジ/フォグ、MEC、TinyML、推論/学習、データレジデンシー等の対応を確認。エッジとフォグの境界に統一的定義がないことを補足。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式や数値導出はなし。車両データ量、遅延、電力、デバイス規模を一律の固定値として扱わず、条件依存と説明。Shannon定理は理論容量と現実のネットワーク挙動を区別。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。Mermaidの階層構造（端末→ゲートウェイ→クラウド、更新/制御の逆方向）を全13版で確認し、隔離Hugo生成HTMLを確認。ブラウザでの視覚的描画は未確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "全13版で共通する参考URL6件を確認。IETF RFC 9556、NIST fog model、EDPB越境移転、ITU-T/Arm/AWS edge AI資料を根拠として追加。隔離HTMLのcanonical/hreflang対応と全翻訳先解決を確認。全リンクの将来的到達性は保証しない。"
+        }
+      },
+      "summary": "エッジ計算の利点を必要条件に応じた選択肢として説明し、センサー量・レイテンシ・Shannon定理、GDPR越境移転、電力比較、Fog/Edge分類、TinyMLとウェイクワード、学習/推論配置、唯一の持続可能解という断定を修正または明示的に限定。全訳に各言語の適用条件ノートと共通参考資料を追加。",
+      "limitations": [
+        "AIによる校閲で、各言語のネイティブ話者による独立した自然さ・専門用語校閲は未実施。",
+        "Mermaid図のブラウザ視覚確認、実機のエネルギー計測、全外部URLの継続到達性は未確認。",
+        "サイト全体の本番ビルド、公開、公開後確認は未実施。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/edge-computing-iot-architecture/index.zh-cn.md": {
+      "source": "post/edge-computing-iot-architecture/index.md",
+      "sourceHash": "ba30d69d2fd9aad99ef3240288a7af1b9642899d47afab35a291c4065e44db98",
+      "translationHash": "5ed4be3c8b7cb80635c362fd700ad506a0a0c299cfc3ac8030afec8b086e4132",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と対照。クラウド集中処理とエッジの位置づけ、データ量・遅延・帯域、プライバシー、階層構成、機器制約、Fog/TinyML、結論を確認。根拠のない一般化を原文・英語版で修正し、全訳に各用途依存の注意点を追加。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "IoT、エッジ/フォグ、MEC、TinyML、推論/学習、データレジデンシー等の対応を確認。エッジとフォグの境界に統一的定義がないことを補足。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式や数値導出はなし。車両データ量、遅延、電力、デバイス規模を一律の固定値として扱わず、条件依存と説明。Shannon定理は理論容量と現実のネットワーク挙動を区別。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。Mermaidの階層構造（端末→ゲートウェイ→クラウド、更新/制御の逆方向）を全13版で確認し、隔離Hugo生成HTMLを確認。ブラウザでの視覚的描画は未確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "全13版で共通する参考URL6件を確認。IETF RFC 9556、NIST fog model、EDPB越境移転、ITU-T/Arm/AWS edge AI資料を根拠として追加。隔離HTMLのcanonical/hreflang対応と全翻訳先解決を確認。全リンクの将来的到達性は保証しない。"
+        }
+      },
+      "summary": "エッジ計算の利点を必要条件に応じた選択肢として説明し、センサー量・レイテンシ・Shannon定理、GDPR越境移転、電力比較、Fog/Edge分類、TinyMLとウェイクワード、学習/推論配置、唯一の持続可能解という断定を修正または明示的に限定。全訳に各言語の適用条件ノートと共通参考資料を追加。",
+      "limitations": [
+        "AIによる校閲で、各言語のネイティブ話者による独立した自然さ・専門用語校閲は未実施。",
+        "Mermaid図のブラウザ視覚確認、実機のエネルギー計測、全外部URLの継続到達性は未確認。",
+        "サイト全体の本番ビルド、公開、公開後確認は未実施。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/edge-computing-iot-architecture/index.zh-tw.md": {
+      "source": "post/edge-computing-iot-architecture/index.md",
+      "sourceHash": "ba30d69d2fd9aad99ef3240288a7af1b9642899d47afab35a291c4065e44db98",
+      "translationHash": "56e8d1d75652cad55ea80de5678ebd818fb4367fc72627c8ae332064e3b96914",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と対照。クラウド集中処理とエッジの位置づけ、データ量・遅延・帯域、プライバシー、階層構成、機器制約、Fog/TinyML、結論を確認。根拠のない一般化を原文・英語版で修正し、全訳に各用途依存の注意点を追加。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "IoT、エッジ/フォグ、MEC、TinyML、推論/学習、データレジデンシー等の対応を確認。エッジとフォグの境界に統一的定義がないことを補足。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式や数値導出はなし。車両データ量、遅延、電力、デバイス規模を一律の固定値として扱わず、条件依存と説明。Shannon定理は理論容量と現実のネットワーク挙動を区別。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。Mermaidの階層構造（端末→ゲートウェイ→クラウド、更新/制御の逆方向）を全13版で確認し、隔離Hugo生成HTMLを確認。ブラウザでの視覚的描画は未確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "全13版で共通する参考URL6件を確認。IETF RFC 9556、NIST fog model、EDPB越境移転、ITU-T/Arm/AWS edge AI資料を根拠として追加。隔離HTMLのcanonical/hreflang対応と全翻訳先解決を確認。全リンクの将来的到達性は保証しない。"
+        }
+      },
+      "summary": "エッジ計算の利点を必要条件に応じた選択肢として説明し、センサー量・レイテンシ・Shannon定理、GDPR越境移転、電力比較、Fog/Edge分類、TinyMLとウェイクワード、学習/推論配置、唯一の持続可能解という断定を修正または明示的に限定。全訳に各言語の適用条件ノートと共通参考資料を追加。",
+      "limitations": [
+        "AIによる校閲で、各言語のネイティブ話者による独立した自然さ・専門用語校閲は未実施。",
+        "Mermaid図のブラウザ視覚確認、実機のエネルギー計測、全外部URLの継続到達性は未確認。",
+        "サイト全体の本番ビルド、公開、公開後確認は未実施。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    }
+  },
+  "build": {
+    "date": "2026-12-16",
+    "reviewer": "Codex (AI)",
+    "reviewKind": "ai",
+    "command": "hugo --contentDir <temporary content directory containing these five reviewed article bundles> --destination <temporary output> --minify --disableKinds home,section,taxonomy,term,RSS,sitemap,robotsTXT",
+    "hugoVersion": "0.139.0 extended windows/amd64",
+    "result": "success",
+    "generatedLocalizedArticlePages": 13,
+    "staticHtmlChecks": "All pages passed language, canonical, 14 unique hreflang and target, image-alt, duplicate-ID, and replacement-character checks.",
+    "evidence": "docs/translation-review/post/edge-computing-iot-architecture/render-2026-12-16.json",
+    "limitations": [
+      "Build contained five isolated article bundles; not a full production-site build.",
+      "No browser, assistive-technology, deployed-page, or post-publication review was performed."
+    ]
+  }
+}

@@ -56,16 +56,34 @@ Além disso, para evitar a transmissão direta da vibração do motor para o eix
 Para um trem, não é apenas importante andar; parar com segurança e precisão é a prioridade máxima. Os trens modernos param coordenando principalmente dois tipos de freios.
 
 ### Freio regenerativo (Freio elétrico)
-Se a eletricidade fluir através de um motor, ele se torna uma "força motriz", mas, inversamente, se for girado por uma força externa, ele se torna um "gerador". O freio regenerativo usa esse princípio.
-Ao aplicar os freios, o controle do inversor é alternado, e a força de rotação das rodas gira o motor para gerar eletricidade. Como é necessária grande energia (resistência) para gerar eletricidade, isso atua como força de frenagem. Além disso, a eletricidade gerada aqui é devolvida à catenária e reutilizada como força motriz para outros trens rodando nas proximidades. Isso alcança uma economia de energia significativa.
+
+Durante a frenagem, o motor de tração funciona como gerador. Seu torque eletromagnético se opõe à rotação, desacelerando o trem e convertendo energia cinética em eletricidade. Essa energia pode ser devolvida à rede e aproveitada se ela puder recebê-la; caso contrário, pode ser dissipada em resistores ou complementada por freios de atrito. A economia depende do trem e das condições de operação.
 
 ### Freio pneumático (Freio de fricção)
-Semelhante aos freios a disco de um carro, é um freio físico que para através do atrito, pressionando pastilhas de freio contra as rodas ou discos. Como os freios regenerativos perdem eficácia quando a velocidade cai drasticamente, o freio pneumático é ativado pouco antes de parar ou em emergências.
 
-Nos trens recentes, o "controle de atraso", no qual um computador calcula instantaneamente a proporção de freios regenerativos e pneumáticos e cria automaticamente a força de frenagem ideal, é comum.
+Freios de atrito desaceleram o trem ao pressionar pastilhas ou sapatas contra rodas ou discos. Alguns trens usam freios pneumáticos ou eletropneumáticos, mas os equipamentos variam conforme o veículo. A capacidade da frenagem elétrica em baixa velocidade e a forma de manter o trem parado também variam. Os freios de atrito complementam a frenagem elétrica quando necessário.
+
+Alguns trens combinam a frenagem elétrica e a de atrito conforme a força de frenagem solicitada e a capacidade regenerativa disponível. A estratégia de controle, a terminologia e a prioridade da regeneração variam conforme o veículo.
+
+## Variações conforme o sistema e a operação
+
+As descrições acima são exemplos, não regras universais. A tensão da linha e a captação de corrente variam conforme o país e o trajeto; há, por exemplo, 1,5 kV CC e 15 ou 25 kV CA. Em linhas CA, transformadores e conversores a bordo normalmente criam um elo CC antes de o inversor de tração alimentar o motor. O circuito exato depende do trem e do sistema de alimentação.
+
+A velocidade síncrona do campo de um motor de indução depende da frequência e do número de polos; o escorregamento do rotor também afeta a velocidade e o torque. O controle tensão/frequência é comum em determinada faixa de operação, mas não descreve por completo o controle de torque. Alguns trens usam dispositivos SiC; a adoção e a economia de energia dependem do veículo e do perfil de operação. Engrenagens e acoplamentos também variam. Projetos sem escovas reduzem a manutenção de escovas e comutadores, mas não tornam os equipamentos de tração isentos de manutenção. Não se deve presumir que GaN seja uma opção padrão em inversores de tração ferroviária.
+
+A devolução e o uso da energia regenerada dependem da capacidade da rede de recebê-la, de cargas próximas, de armazenamento ou de subestações reversíveis. Sem um destino para a energia, resistores podem dissipá-la como calor. A frenagem elétrica em baixa velocidade, sua combinação com freios de atrito e os equipamentos pneumáticos variam conforme o trem.
 
 ## Resumo
 
-Os trens que usamos casualmente operam graças à combinação de várias tecnologias avançadas: "coleta de corrente através de pantógrafos", "controle preciso de eletricidade usando inversores VVVF com semicondutores de potência", "conversão de energia através de motores CA de alta eficiência e engrenagens" e "freios regenerativos que não desperdiçam energia".
+Trens alimentados por linha aérea combinam captação de corrente, conversão de potência, motores de tração, engrenagens e freios elétricos e de atrito. A configuração varia conforme o trem e o trajeto; a quantidade de energia de frenagem que pode ser recuperada depende do sistema de alimentação e da operação.
 
 Essas tecnologias continuam a evoluir até hoje. Os engenheiros continuam seu desafio para realizar o sistema de transporte final: mais silencioso, mais confortável e com menor impacto ambiental.
+
+## References
+
+- [Federal Railroad Administration: Cost and Benefit Risk Framework for Modern Railway Electrification Options](https://railroads.dot.gov/sites/fra.dot.gov/files/2025-01/CB%20Framework%20Rail%20Electrification%20Options.pdf)
+- [JRTR: Railway Electric Power Feeding Systems](https://www.ejrcf.or.jp/jrtr/jrtr16/f48_technology.html)
+- [Control Strategies for Induction Motors in Railway Traction Applications](https://www.mdpi.com/1996-1073/13/3/700)
+- [IEEJ: Analysis of Energy-Saving Effect for Applying a SiC Switching Device to Inverters for Railway Vehicles Drives](https://doi.org/10.1541/ieejjia.22008551)
+- [UNECE: Innovation for Sustainable Inland Transport](https://unece.org/sites/default/files/2023-10/ECE-TRANS-SC.2-2023-10e%20%281%29.pdf)
+- [Toyo Denki: Driving Gear Unit/Coupling](https://www.toyodenki.co.jp/english/product/railway/gear.html)

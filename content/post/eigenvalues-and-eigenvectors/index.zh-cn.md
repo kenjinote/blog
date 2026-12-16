@@ -154,6 +154,8 @@ NumPy的 `np.linalg.eig` 函数返回的是标准化（长度为1）后的特征
 
 特征值和特征向量最重要的应用之一是 **矩阵的[对角化](/zh-cn/p/diagonalization-and-jordan-normal-form/)**。[对角化](/zh-cn/p/diagonalization-and-jordan-normal-form/)是指将一个复杂的矩阵 $A$ 利用一个容易计算的对角矩阵 $D$ 分解为如下形式：
 
+只有当$A$可对角化时，分解$A=PDP^{-1}$才成立；也就是说，$n\times n$矩阵必须有$n$个线性无关的特征向量。
+
 $$ A = P D P^{-1} $$
 
 其中，$P$ 是将特征向量作为列向量排列成的矩阵，而 $D$ 是以对应的特征值作为对角线元素的对角矩阵。
@@ -208,19 +210,25 @@ flowchart TD
 
 在互联网黎明期，将谷歌搜索引擎推向世界第一的正是 **PageRank** 算法。该算法将网页间的链接结构表示为一个巨大的矩阵，并将“被重要网页链接的网页也是重要的”这一思想用数学模型表达出来。
 
-令人惊讶的是，每个网页的“重要性得分”，恰恰就是这个巨大链接矩阵（或状态转移概率矩阵）中 **最大特征值 1 所对应的特征向量**。谷歌早期的系统，本质上就是一个用来求解具有数十亿维度的巨型矩阵特征向量的巨大迭代计算系统。
+在常见的PageRank表述中，PageRank是Google转移矩阵的平稳分布；该矩阵会处理没有出链的节点，并包含阻尼（随机跳转），因此不能仅由原始链接矩阵直接得到。PageRank向量是特征值1对应的概率特征向量，可以通过迭代近似计算。
 
 ### 3. 量子力学与物理系统
 
-在物理学世界中，尤其是在量子力学里，可观测的物理量（如能量、动量等）都被表示为“厄米算符（矩阵）”。而通过观测可能得到的测量值，正是该算符的 **特征值**，测量后系统的状态则会坍缩为对应的 **特征向量**（本征态）。
+在量子力学中，能量和动量等可观测量由厄米（自伴）算符表示。 在量子力学中，能量和动量等可观测量由厄米（自伴）算符表示。 对于具有离散谱的可观测量，理想投影测量的可能结果是其特征值。如果存在简并，测量后的状态属于相应的特征子空间，不一定是某一个特定的特征向量。有些可观测量还具有连续谱。
 
 著名的薛定谔方程：
 
 $$ \hat{H}\psi = E\psi $$
 
-这个方程无非就是哈密顿算符 $\hat{H}$（能量算符）的特征值问题。这里 $E$ 是能量特征值，$\psi$ 是波函数（本征态）。
+这是含时无关的薛定谔方程，是哈密顿算符$\hat{H}$的特征值问题。对于离散本征态，$E$是能量特征值，$\psi$是对应状态。完整的薛定谔方程还包括并非此特征值问题的含时形式。
 
-此外，在经典物理学中，如桥梁和建筑的振动分析、声学工程中，特征值对于表示“固有频率（共振频率）”不可或缺，而特征向量则表示“振型（晃动的形态）”。在设计时，必须进行特征值分析，以确保特定的固有频率不会与外部力（如风或地震）的频率重合，从而防止共振破坏。
+对于结构的无阻尼自由振动，通常求解$K\phi=\omega^2M\phi$这类广义特征值问题，其中$K$为刚度矩阵，$M$为质量矩阵。特征值是固有圆频率的平方，特征向量表示振型。实际频率与共振评估还取决于单位、阻尼和激励。
+
+## 概念范围与应用说明
+
+特征值和特征向量的存在与性质取决于向量空间是实数域还是复数域。矩阵只有在拥有与维数相同数量的线性无关特征向量时才能对角化。PCA 通常使用中心化数据的对称协方差矩阵；是否标准化取决于特征尺度。PageRank 是包含阻尼和悬挂节点处理的概率转移矩阵的稳态分布，而不是原始链接矩阵。
+
+在结果离散的理想投影测量中，可能结果是特征值；若存在简并，测量后的状态属于对应特征子空间，不一定是某一个特征向量。无阻尼结构自由振动通常求解 $K\phi=\omega^2 M\phi$，所以特征值是固有角频率的平方。NumPy 不保证特征值顺序，应将每个值与同一列的特征向量对应。
 
 ## 总结
 
@@ -230,3 +238,12 @@ $$ \hat{H}\psi = E\psi $$
 - **特征值**：代表该方向在变换后被拉伸或压缩了多少的缩放因子（重要度、能量、频率等）。
 
 掌握了这种直观的意象，你就会发现线性代数不仅仅是一堆计算规则，它是一门极其强大的语言，能够用简单的方式描述复杂的世界，并揭示其隐藏的结构。在学习更高级的数学或机器学习算法时，这些基础概念将成为你最可靠的武器。
+
+## 参考资料
+
+- [MIT OpenCourseWare: Diagonalization and powers of A](https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-22-diagonalization-and-powers-of-a/)
+- [NumPy: numpy.linalg.eig](https://numpy.org/doc/stable/reference/generated/numpy.linalg.eig.html)
+- [scikit-learn: PCA](https://scikit-learn.org/stable/modules/generated/sklearn.decomposition.PCA.html)
+- [Cornell: PageRank algorithm](https://pi.math.cornell.edu/~mec/Winter2009/RalucaRemus/Lecture3/lecture3.html)
+- [MIT OpenCourseWare: Frequencies and mode shapes](https://ocw.mit.edu/courses/res-2-002-finite-element-procedures-for-solids-and-structures-spring-2010/resources/lecture-12/)
+- [University of Glasgow: Introduction to Quantum Information](https://www.gla.ac.uk/media/Media_344957_smxx.pdf)

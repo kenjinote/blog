@@ -106,3 +106,20 @@ graph TD
 边缘计算并非旨在取代云，相反，它是最大化云价值不可或缺的合作伙伴。在边缘过滤大量低价值的原始数据，并在本地做出需要实时响应的决策；同时，云端负责提取长期的洞察并统筹全局系统。
 
 这种“责任分散”正是支撑着数千亿台设备连接的未来物联网社会的唯一可持续架构。在这个新时代，软件工程师和架构师亟需摆脱对云的过度依赖思维，培养设计在整个系统中优化数据流转和处理节点布局的视角。
+
+## 部署方式应由具体场景决定
+
+设备数量、车辆数据量和云端往返延迟都没有适用于所有场景的统一数值，它们取决于传感器设置、网络路径、压缩、拥塞和处理时间。Shannon 定理描述理想化假设下的信道理论容量，并不预测现实网络会崩溃。
+
+GDPR 对向 EEA 以外传输个人数据设定条件，但也有充分性决定、适当保障措施等机制，并非一概禁止跨境传输。本地存储也不会自动避免设备失窃或安全措施不足。无线通信与计算的能耗比较取决于设备、无线制式和工作周期。
+
+Edge 与 Fog 的定义边界会因框架而异。TinyML 的功耗取决于设备和模型，语音助手也不一定始终完全在设备端处理。训练和推理部署位置应按工作负载选择；有些系统更适合集中式云端。
+
+## 参考资料
+
+- [IETF RFC 9556: IoT Edge Challenges and Functions](https://www.rfc-editor.org/rfc/rfc9556.html)
+- [NIST SP 500-325: Fog Computing Conceptual Model](https://csrc.nist.gov/pubs/sp/500/325/final)
+- [European Data Protection Board: International data transfers](https://www.edpb.europa.eu/sme/be-compliant/international-data-transfers_en)
+- [ITU-T L.1341 (2025): Energy efficiency in intelligent IoT platforms](https://www.itu.int/epublications/publication/itu-t-l-1341-2025-12-functional-requirements-for-energy-efficiency-in-intelligent-internet-of-things-platforms)
+- [Arm Learning Paths: Edge AI overview](https://learn.arm.com/learning-paths/embedded-and-microcontrollers/edge/overview/)
+- [AWS: What is edge inference?](https://aws.amazon.com/what-is/edge-inference/)

@@ -106,3 +106,20 @@ La réponse à la question « Pourquoi ne pas envoyer toutes les données vers l
 L'edge computing n'est pas destiné à remplacer le cloud. Il s'agit plutôt d'un partenaire indispensable pour maximiser la valeur du cloud. D'énormes quantités de données brutes de faible valeur sont filtrées à la périphérie, et les décisions nécessitant une réactivité en temps réel sont prises localement. Le cloud est chargé de l'extraction d'informations à long terme et de l'orchestration de l'ensemble du système.
 
 Cette « distribution des responsabilités » est la seule architecture durable qui soutiendra la société IoT de demain, où des centaines de milliards d'appareils seront connectés. Il est fortement demandé aux ingénieurs logiciels et aux architectes de s'éloigner d'une réflexion centrée uniquement sur le cloud et d'adopter une perspective consistant à concevoir un flux de données et une répartition optimale des traitements dans l'ensemble du système.
+
+## Le déploiement dépend du cas d’usage
+
+Il n’existe pas de chiffres universels pour le nombre d’appareils, les volumes de données des véhicules ou la latence aller-retour vers le cloud : ils dépendent des capteurs, du réseau, de la compression, de la congestion et du traitement. Le théorème de Shannon décrit la capacité théorique d’un canal sous des hypothèses idéalisées ; il ne prédit pas l’effondrement des réseaux réels.
+
+Le RGPD encadre les transferts de données personnelles hors de l’EEE, mais prévoit des mécanismes tels que les décisions d’adéquation et des garanties appropriées ; il ne les interdit pas globalement. Le stockage local n’empêche pas automatiquement le vol d’un appareil ni une sécurité insuffisante. La consommation radio par rapport au calcul dépend de l’appareil, de la technologie radio et du cycle d’activité.
+
+Les frontières entre edge et fog varient selon les référentiels. La consommation de TinyML dépend de l’appareil et du modèle, et le traitement des assistants vocaux ne reste pas toujours entièrement local. L’emplacement de l’entraînement et de l’inférence doit suivre le besoin ; certains systèmes conviennent mieux à un cloud centralisé.
+
+## Références
+
+- [IETF RFC 9556: IoT Edge Challenges and Functions](https://www.rfc-editor.org/rfc/rfc9556.html)
+- [NIST SP 500-325: Fog Computing Conceptual Model](https://csrc.nist.gov/pubs/sp/500/325/final)
+- [European Data Protection Board: International data transfers](https://www.edpb.europa.eu/sme/be-compliant/international-data-transfers_en)
+- [ITU-T L.1341 (2025): Energy efficiency in intelligent IoT platforms](https://www.itu.int/epublications/publication/itu-t-l-1341-2025-12-functional-requirements-for-energy-efficiency-in-intelligent-internet-of-things-platforms)
+- [Arm Learning Paths: Edge AI overview](https://learn.arm.com/learning-paths/embedded-and-microcontrollers/edge/overview/)
+- [AWS: What is edge inference?](https://aws.amazon.com/what-is/edge-inference/)

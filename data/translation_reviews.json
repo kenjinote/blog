@@ -26545,6 +26545,606 @@
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/earth-composition-structure/review.json",
       "evidenceHash": "5e50aff8373c86cf5b39c5a15b51c8eaa020b4b2feff346ac753e61f4f31aff6"
+    },
+    "post/ebpf-linux-kernel-observability/index.ar.md": {
+      "source": "post/ebpf-linux-kernel-observability/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "ddeb68048d7c7294d6e1f6beefe5466597f6c1b73cff33b0bd59e81147e9df53",
+      "translationHash": "56c265e831fbe3df032bf2befd383a3a04b06e9d552f20f10cd0394627dc64b6",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/ebpf-linux-kernel-observability/review.json",
+      "evidenceHash": "c520c1cc9b086fdc621d67c5ec9e12118cd4b0c620fd8f4334021b24754437b3"
+    },
+    "post/ebpf-linux-kernel-observability/index.de.md": {
+      "source": "post/ebpf-linux-kernel-observability/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "ddeb68048d7c7294d6e1f6beefe5466597f6c1b73cff33b0bd59e81147e9df53",
+      "translationHash": "315e5ea418ebfc859caab0a6edb80167a66af3dd676828da0c88498cc380a0ad",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/ebpf-linux-kernel-observability/review.json",
+      "evidenceHash": "c520c1cc9b086fdc621d67c5ec9e12118cd4b0c620fd8f4334021b24754437b3"
+    },
+    "post/ebpf-linux-kernel-observability/index.en.md": {
+      "source": "post/ebpf-linux-kernel-observability/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "ddeb68048d7c7294d6e1f6beefe5466597f6c1b73cff33b0bd59e81147e9df53",
+      "translationHash": "956a65cb442238278b366d3f5ffcfdb75ac771f9909becc1ae0167e0644d2d02",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/ebpf-linux-kernel-observability/review.json",
+      "evidenceHash": "c520c1cc9b086fdc621d67c5ec9e12118cd4b0c620fd8f4334021b24754437b3"
+    },
+    "post/ebpf-linux-kernel-observability/index.es.md": {
+      "source": "post/ebpf-linux-kernel-observability/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "ddeb68048d7c7294d6e1f6beefe5466597f6c1b73cff33b0bd59e81147e9df53",
+      "translationHash": "84f82b0f9ff3e2bd947040d6f15e024657c72b4f0f8e56b41b2d542eda509f55",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/ebpf-linux-kernel-observability/review.json",
+      "evidenceHash": "c520c1cc9b086fdc621d67c5ec9e12118cd4b0c620fd8f4334021b24754437b3"
+    },
+    "post/ebpf-linux-kernel-observability/index.fr.md": {
+      "source": "post/ebpf-linux-kernel-observability/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "ddeb68048d7c7294d6e1f6beefe5466597f6c1b73cff33b0bd59e81147e9df53",
+      "translationHash": "7df9a55630f3c88b5abfb99d0da2f6d87d0b689fa47f5a854b8991c2461d3eed",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/ebpf-linux-kernel-observability/review.json",
+      "evidenceHash": "c520c1cc9b086fdc621d67c5ec9e12118cd4b0c620fd8f4334021b24754437b3"
+    },
+    "post/ebpf-linux-kernel-observability/index.hi.md": {
+      "source": "post/ebpf-linux-kernel-observability/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "ddeb68048d7c7294d6e1f6beefe5466597f6c1b73cff33b0bd59e81147e9df53",
+      "translationHash": "f2e80e565443ae043cf807f9ae8fba15840166d1a8e57fe121ff336d3528b030",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/ebpf-linux-kernel-observability/review.json",
+      "evidenceHash": "c520c1cc9b086fdc621d67c5ec9e12118cd4b0c620fd8f4334021b24754437b3"
+    },
+    "post/ebpf-linux-kernel-observability/index.id.md": {
+      "source": "post/ebpf-linux-kernel-observability/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "ddeb68048d7c7294d6e1f6beefe5466597f6c1b73cff33b0bd59e81147e9df53",
+      "translationHash": "91f4cd931d5dff1ef515cf48b8ab07d02aef528b059cba54724474d94869c406",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/ebpf-linux-kernel-observability/review.json",
+      "evidenceHash": "c520c1cc9b086fdc621d67c5ec9e12118cd4b0c620fd8f4334021b24754437b3"
+    },
+    "post/ebpf-linux-kernel-observability/index.ko.md": {
+      "source": "post/ebpf-linux-kernel-observability/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "ddeb68048d7c7294d6e1f6beefe5466597f6c1b73cff33b0bd59e81147e9df53",
+      "translationHash": "58a8cdee44d5ee211fbddadace86a96b341a1328080887b0f4818b205a8c1fd3",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/ebpf-linux-kernel-observability/review.json",
+      "evidenceHash": "c520c1cc9b086fdc621d67c5ec9e12118cd4b0c620fd8f4334021b24754437b3"
+    },
+    "post/ebpf-linux-kernel-observability/index.pt.md": {
+      "source": "post/ebpf-linux-kernel-observability/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "ddeb68048d7c7294d6e1f6beefe5466597f6c1b73cff33b0bd59e81147e9df53",
+      "translationHash": "04ab827e0a90ff38f425ed333659804bc9a886132ae6302b6ec9b1500d3d0665",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/ebpf-linux-kernel-observability/review.json",
+      "evidenceHash": "c520c1cc9b086fdc621d67c5ec9e12118cd4b0c620fd8f4334021b24754437b3"
+    },
+    "post/ebpf-linux-kernel-observability/index.ru.md": {
+      "source": "post/ebpf-linux-kernel-observability/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "ddeb68048d7c7294d6e1f6beefe5466597f6c1b73cff33b0bd59e81147e9df53",
+      "translationHash": "e4b55317d82246208e9238be97a32966e92047a5071cec024f16fcb98389d1e5",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/ebpf-linux-kernel-observability/review.json",
+      "evidenceHash": "c520c1cc9b086fdc621d67c5ec9e12118cd4b0c620fd8f4334021b24754437b3"
+    },
+    "post/ebpf-linux-kernel-observability/index.zh-cn.md": {
+      "source": "post/ebpf-linux-kernel-observability/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "ddeb68048d7c7294d6e1f6beefe5466597f6c1b73cff33b0bd59e81147e9df53",
+      "translationHash": "e5a8c1c440bfee7a420851e2a72dfbdf330b802061d562402cfdcd6656bbc9e0",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/ebpf-linux-kernel-observability/review.json",
+      "evidenceHash": "c520c1cc9b086fdc621d67c5ec9e12118cd4b0c620fd8f4334021b24754437b3"
+    },
+    "post/ebpf-linux-kernel-observability/index.zh-tw.md": {
+      "source": "post/ebpf-linux-kernel-observability/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "ddeb68048d7c7294d6e1f6beefe5466597f6c1b73cff33b0bd59e81147e9df53",
+      "translationHash": "5d3f0ae79913b14ce2fcc350a06612f770f5cdda60c26ea82f27076eb359c2c6",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/ebpf-linux-kernel-observability/review.json",
+      "evidenceHash": "c520c1cc9b086fdc621d67c5ec9e12118cd4b0c620fd8f4334021b24754437b3"
+    },
+    "post/edge-computing-iot-architecture/index.ar.md": {
+      "source": "post/edge-computing-iot-architecture/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "ba30d69d2fd9aad99ef3240288a7af1b9642899d47afab35a291c4065e44db98",
+      "translationHash": "c75667ebf7df04d817d84f0ee726b5fc666bf6219e4dd8082af38a609412c3d9",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/edge-computing-iot-architecture/review.json",
+      "evidenceHash": "e459fa379d17cf504a6edff580044e9c88d27702be2cd87fdaa721d2b18c5552"
+    },
+    "post/edge-computing-iot-architecture/index.de.md": {
+      "source": "post/edge-computing-iot-architecture/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "ba30d69d2fd9aad99ef3240288a7af1b9642899d47afab35a291c4065e44db98",
+      "translationHash": "5e03d69313de9556dd152bfa7dd2503826cb779d0936bd7228d3c25ec96ec742",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/edge-computing-iot-architecture/review.json",
+      "evidenceHash": "e459fa379d17cf504a6edff580044e9c88d27702be2cd87fdaa721d2b18c5552"
+    },
+    "post/edge-computing-iot-architecture/index.en.md": {
+      "source": "post/edge-computing-iot-architecture/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "ba30d69d2fd9aad99ef3240288a7af1b9642899d47afab35a291c4065e44db98",
+      "translationHash": "9c61ecbc1e45dcb7192449ae180f681e0e0538e4a7d14e6c99bf8756986fbc38",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/edge-computing-iot-architecture/review.json",
+      "evidenceHash": "e459fa379d17cf504a6edff580044e9c88d27702be2cd87fdaa721d2b18c5552"
+    },
+    "post/edge-computing-iot-architecture/index.es.md": {
+      "source": "post/edge-computing-iot-architecture/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "ba30d69d2fd9aad99ef3240288a7af1b9642899d47afab35a291c4065e44db98",
+      "translationHash": "4528886a684bca23fd02d5db4d83ad95b99b10566512bce6db9ddebb1cbf7ffd",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/edge-computing-iot-architecture/review.json",
+      "evidenceHash": "e459fa379d17cf504a6edff580044e9c88d27702be2cd87fdaa721d2b18c5552"
+    },
+    "post/edge-computing-iot-architecture/index.fr.md": {
+      "source": "post/edge-computing-iot-architecture/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "ba30d69d2fd9aad99ef3240288a7af1b9642899d47afab35a291c4065e44db98",
+      "translationHash": "bb85cb817107362fcc87d7a6b3e03518187f4f791063f4e72ed71186d9d757b1",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/edge-computing-iot-architecture/review.json",
+      "evidenceHash": "e459fa379d17cf504a6edff580044e9c88d27702be2cd87fdaa721d2b18c5552"
+    },
+    "post/edge-computing-iot-architecture/index.hi.md": {
+      "source": "post/edge-computing-iot-architecture/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "ba30d69d2fd9aad99ef3240288a7af1b9642899d47afab35a291c4065e44db98",
+      "translationHash": "8c805242fc9b9177b0f17c9f6ceb8fc76e2ee39ecea57ce73067f1e5cd670151",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/edge-computing-iot-architecture/review.json",
+      "evidenceHash": "e459fa379d17cf504a6edff580044e9c88d27702be2cd87fdaa721d2b18c5552"
+    },
+    "post/edge-computing-iot-architecture/index.id.md": {
+      "source": "post/edge-computing-iot-architecture/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "ba30d69d2fd9aad99ef3240288a7af1b9642899d47afab35a291c4065e44db98",
+      "translationHash": "7e1198c5c3b6b49da58f2b427b3d6b04ffcc2b10fe1ac92aab049e348687ce0d",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/edge-computing-iot-architecture/review.json",
+      "evidenceHash": "e459fa379d17cf504a6edff580044e9c88d27702be2cd87fdaa721d2b18c5552"
+    },
+    "post/edge-computing-iot-architecture/index.ko.md": {
+      "source": "post/edge-computing-iot-architecture/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "ba30d69d2fd9aad99ef3240288a7af1b9642899d47afab35a291c4065e44db98",
+      "translationHash": "c0b059c1d5e855e278d468bf3de969f5d10942f18ce982f9d6913b9fb3085c94",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/edge-computing-iot-architecture/review.json",
+      "evidenceHash": "e459fa379d17cf504a6edff580044e9c88d27702be2cd87fdaa721d2b18c5552"
+    },
+    "post/edge-computing-iot-architecture/index.pt.md": {
+      "source": "post/edge-computing-iot-architecture/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "ba30d69d2fd9aad99ef3240288a7af1b9642899d47afab35a291c4065e44db98",
+      "translationHash": "4d5acec0b12202f9d73b4a85e4170d4fe515974dbbb55bb2bb39afd190471693",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/edge-computing-iot-architecture/review.json",
+      "evidenceHash": "e459fa379d17cf504a6edff580044e9c88d27702be2cd87fdaa721d2b18c5552"
+    },
+    "post/edge-computing-iot-architecture/index.ru.md": {
+      "source": "post/edge-computing-iot-architecture/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "ba30d69d2fd9aad99ef3240288a7af1b9642899d47afab35a291c4065e44db98",
+      "translationHash": "7d91929647513e068c170d2bf260ee47c279607546cf1b2b1ec97598d66cd882",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/edge-computing-iot-architecture/review.json",
+      "evidenceHash": "e459fa379d17cf504a6edff580044e9c88d27702be2cd87fdaa721d2b18c5552"
+    },
+    "post/edge-computing-iot-architecture/index.zh-cn.md": {
+      "source": "post/edge-computing-iot-architecture/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "ba30d69d2fd9aad99ef3240288a7af1b9642899d47afab35a291c4065e44db98",
+      "translationHash": "5ed4be3c8b7cb80635c362fd700ad506a0a0c299cfc3ac8030afec8b086e4132",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/edge-computing-iot-architecture/review.json",
+      "evidenceHash": "e459fa379d17cf504a6edff580044e9c88d27702be2cd87fdaa721d2b18c5552"
+    },
+    "post/edge-computing-iot-architecture/index.zh-tw.md": {
+      "source": "post/edge-computing-iot-architecture/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "ba30d69d2fd9aad99ef3240288a7af1b9642899d47afab35a291c4065e44db98",
+      "translationHash": "56e8d1d75652cad55ea80de5678ebd818fb4367fc72627c8ae332064e3b96914",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/edge-computing-iot-architecture/review.json",
+      "evidenceHash": "e459fa379d17cf504a6edff580044e9c88d27702be2cd87fdaa721d2b18c5552"
+    },
+    "post/eigenvalues-and-eigenvectors/index.ar.md": {
+      "source": "post/eigenvalues-and-eigenvectors/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "410fb60c37e662c09da728207a7ec41475c0aae695cef453062474b44f645a7c",
+      "translationHash": "f3e9b8e15b57d909f597f65b8b59f995c48fddcc51b0620fef252319c48443df",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/eigenvalues-and-eigenvectors/review.json",
+      "evidenceHash": "e5e1e42799d953a9159aca155e1772e4b84fa72729022b4bf7921848fd99b34d"
+    },
+    "post/eigenvalues-and-eigenvectors/index.de.md": {
+      "source": "post/eigenvalues-and-eigenvectors/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "410fb60c37e662c09da728207a7ec41475c0aae695cef453062474b44f645a7c",
+      "translationHash": "40749802214fb9953022f257e525bc5e4ef96a60ea46379afb545d6a8bc6654f",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/eigenvalues-and-eigenvectors/review.json",
+      "evidenceHash": "e5e1e42799d953a9159aca155e1772e4b84fa72729022b4bf7921848fd99b34d"
+    },
+    "post/eigenvalues-and-eigenvectors/index.en.md": {
+      "source": "post/eigenvalues-and-eigenvectors/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "410fb60c37e662c09da728207a7ec41475c0aae695cef453062474b44f645a7c",
+      "translationHash": "56b1b6cab6446d3b70e6c08f708ea99bf89a8131cf6ec1c31174e4a185817f91",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/eigenvalues-and-eigenvectors/review.json",
+      "evidenceHash": "e5e1e42799d953a9159aca155e1772e4b84fa72729022b4bf7921848fd99b34d"
+    },
+    "post/eigenvalues-and-eigenvectors/index.es.md": {
+      "source": "post/eigenvalues-and-eigenvectors/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "410fb60c37e662c09da728207a7ec41475c0aae695cef453062474b44f645a7c",
+      "translationHash": "16b4df42d454c7e64e9e940c6bd44801de8e7d0a4d97b659d801f3e870d21ba1",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/eigenvalues-and-eigenvectors/review.json",
+      "evidenceHash": "e5e1e42799d953a9159aca155e1772e4b84fa72729022b4bf7921848fd99b34d"
+    },
+    "post/eigenvalues-and-eigenvectors/index.fr.md": {
+      "source": "post/eigenvalues-and-eigenvectors/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "410fb60c37e662c09da728207a7ec41475c0aae695cef453062474b44f645a7c",
+      "translationHash": "08a9449f4e12db9f9e51e39727c4c39a40c85042bc63aa7bb34c530c700dbaaa",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/eigenvalues-and-eigenvectors/review.json",
+      "evidenceHash": "e5e1e42799d953a9159aca155e1772e4b84fa72729022b4bf7921848fd99b34d"
+    },
+    "post/eigenvalues-and-eigenvectors/index.hi.md": {
+      "source": "post/eigenvalues-and-eigenvectors/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "410fb60c37e662c09da728207a7ec41475c0aae695cef453062474b44f645a7c",
+      "translationHash": "36935599b76f423064c1bb5bdb645e15f83bdcc29d19d7474c504129c5964286",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/eigenvalues-and-eigenvectors/review.json",
+      "evidenceHash": "e5e1e42799d953a9159aca155e1772e4b84fa72729022b4bf7921848fd99b34d"
+    },
+    "post/eigenvalues-and-eigenvectors/index.id.md": {
+      "source": "post/eigenvalues-and-eigenvectors/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "410fb60c37e662c09da728207a7ec41475c0aae695cef453062474b44f645a7c",
+      "translationHash": "1bc52455a50e551f86c2644ef79a71a55e2f0a4562c9525b1a1b6f4fd0b00ae0",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/eigenvalues-and-eigenvectors/review.json",
+      "evidenceHash": "e5e1e42799d953a9159aca155e1772e4b84fa72729022b4bf7921848fd99b34d"
+    },
+    "post/eigenvalues-and-eigenvectors/index.ko.md": {
+      "source": "post/eigenvalues-and-eigenvectors/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "410fb60c37e662c09da728207a7ec41475c0aae695cef453062474b44f645a7c",
+      "translationHash": "0a84ac3264785d16c5f60ab91c8287d64d2cee8ffeb201d98b6bc10d9b7bc1c8",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/eigenvalues-and-eigenvectors/review.json",
+      "evidenceHash": "e5e1e42799d953a9159aca155e1772e4b84fa72729022b4bf7921848fd99b34d"
+    },
+    "post/eigenvalues-and-eigenvectors/index.pt.md": {
+      "source": "post/eigenvalues-and-eigenvectors/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "410fb60c37e662c09da728207a7ec41475c0aae695cef453062474b44f645a7c",
+      "translationHash": "21d144754a73b7ac26bafea31deeb77f878f77836f4ff03622b2f8782e5f104b",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/eigenvalues-and-eigenvectors/review.json",
+      "evidenceHash": "e5e1e42799d953a9159aca155e1772e4b84fa72729022b4bf7921848fd99b34d"
+    },
+    "post/eigenvalues-and-eigenvectors/index.ru.md": {
+      "source": "post/eigenvalues-and-eigenvectors/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "410fb60c37e662c09da728207a7ec41475c0aae695cef453062474b44f645a7c",
+      "translationHash": "a923418f7854823fe89033e7da64daceb0e94071a9aa9c6ac7daaf0c63f9ae4f",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/eigenvalues-and-eigenvectors/review.json",
+      "evidenceHash": "e5e1e42799d953a9159aca155e1772e4b84fa72729022b4bf7921848fd99b34d"
+    },
+    "post/eigenvalues-and-eigenvectors/index.zh-cn.md": {
+      "source": "post/eigenvalues-and-eigenvectors/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "410fb60c37e662c09da728207a7ec41475c0aae695cef453062474b44f645a7c",
+      "translationHash": "9d23e50c843f9a6a49cd977efaf2e0a11d9877436e0e70380d72aaf0e31ce688",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/eigenvalues-and-eigenvectors/review.json",
+      "evidenceHash": "e5e1e42799d953a9159aca155e1772e4b84fa72729022b4bf7921848fd99b34d"
+    },
+    "post/eigenvalues-and-eigenvectors/index.zh-tw.md": {
+      "source": "post/eigenvalues-and-eigenvectors/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "410fb60c37e662c09da728207a7ec41475c0aae695cef453062474b44f645a7c",
+      "translationHash": "5167198ec52e369d690de00667f77cc4e635e8a7db5dd7b3fccbc0195bc26271",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/eigenvalues-and-eigenvectors/review.json",
+      "evidenceHash": "e5e1e42799d953a9159aca155e1772e4b84fa72729022b4bf7921848fd99b34d"
+    },
+    "post/electric-train-mechanism/index.ar.md": {
+      "source": "post/electric-train-mechanism/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "2415973bedbbf3f3fd5859cbe6989af389a4219d9dcfa5ad65660167b70b7812",
+      "translationHash": "e89ed44432aabdcbccdd7c5952ddac4339d4ecac9c864634dbbdffa3effcbf29",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/electric-train-mechanism/review.json",
+      "evidenceHash": "60e33074be2696596cfb4ddea0fee489ce393b245a60bb095effa7d2c6dedd07"
+    },
+    "post/electric-train-mechanism/index.de.md": {
+      "source": "post/electric-train-mechanism/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "2415973bedbbf3f3fd5859cbe6989af389a4219d9dcfa5ad65660167b70b7812",
+      "translationHash": "56733d7a481d9380abc58f36204e6248b2381e6639e8404a1f5b916c0a1b866c",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/electric-train-mechanism/review.json",
+      "evidenceHash": "60e33074be2696596cfb4ddea0fee489ce393b245a60bb095effa7d2c6dedd07"
+    },
+    "post/electric-train-mechanism/index.en.md": {
+      "source": "post/electric-train-mechanism/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "2415973bedbbf3f3fd5859cbe6989af389a4219d9dcfa5ad65660167b70b7812",
+      "translationHash": "3e136a8534c60cc0f7db5c23acff6bc139c2d89b09b0171eed99d78be6c7d8af",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/electric-train-mechanism/review.json",
+      "evidenceHash": "60e33074be2696596cfb4ddea0fee489ce393b245a60bb095effa7d2c6dedd07"
+    },
+    "post/electric-train-mechanism/index.es.md": {
+      "source": "post/electric-train-mechanism/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "2415973bedbbf3f3fd5859cbe6989af389a4219d9dcfa5ad65660167b70b7812",
+      "translationHash": "85bfaac957b436ce4e8d82fba15dd2c8b2e9e983ab4d5cd9f5524b40154ed770",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/electric-train-mechanism/review.json",
+      "evidenceHash": "60e33074be2696596cfb4ddea0fee489ce393b245a60bb095effa7d2c6dedd07"
+    },
+    "post/electric-train-mechanism/index.fr.md": {
+      "source": "post/electric-train-mechanism/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "2415973bedbbf3f3fd5859cbe6989af389a4219d9dcfa5ad65660167b70b7812",
+      "translationHash": "825f785355ad6d6200ab7938d096feb308d71cb225c3ec8eea389747b7a5752a",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/electric-train-mechanism/review.json",
+      "evidenceHash": "60e33074be2696596cfb4ddea0fee489ce393b245a60bb095effa7d2c6dedd07"
+    },
+    "post/electric-train-mechanism/index.hi.md": {
+      "source": "post/electric-train-mechanism/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "2415973bedbbf3f3fd5859cbe6989af389a4219d9dcfa5ad65660167b70b7812",
+      "translationHash": "436ca744a4962b1852a118309b3c169efbbc1e16e89d8f1625ea695b86b497e2",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/electric-train-mechanism/review.json",
+      "evidenceHash": "60e33074be2696596cfb4ddea0fee489ce393b245a60bb095effa7d2c6dedd07"
+    },
+    "post/electric-train-mechanism/index.id.md": {
+      "source": "post/electric-train-mechanism/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "2415973bedbbf3f3fd5859cbe6989af389a4219d9dcfa5ad65660167b70b7812",
+      "translationHash": "f91c0109b29dc6614ecfded47a2361adc290e9d15c63e0803a1b8ecf7aabea36",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/electric-train-mechanism/review.json",
+      "evidenceHash": "60e33074be2696596cfb4ddea0fee489ce393b245a60bb095effa7d2c6dedd07"
+    },
+    "post/electric-train-mechanism/index.ko.md": {
+      "source": "post/electric-train-mechanism/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "2415973bedbbf3f3fd5859cbe6989af389a4219d9dcfa5ad65660167b70b7812",
+      "translationHash": "c16dbeda9e4b0f9caf38560b757b1e15eba1c39e5174e479bbd79ebd94eef7af",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/electric-train-mechanism/review.json",
+      "evidenceHash": "60e33074be2696596cfb4ddea0fee489ce393b245a60bb095effa7d2c6dedd07"
+    },
+    "post/electric-train-mechanism/index.pt.md": {
+      "source": "post/electric-train-mechanism/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "2415973bedbbf3f3fd5859cbe6989af389a4219d9dcfa5ad65660167b70b7812",
+      "translationHash": "38e8990adef1da58b1406c9f1739e644aa6a895b32001dccfb6dbc7380d440c4",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/electric-train-mechanism/review.json",
+      "evidenceHash": "60e33074be2696596cfb4ddea0fee489ce393b245a60bb095effa7d2c6dedd07"
+    },
+    "post/electric-train-mechanism/index.ru.md": {
+      "source": "post/electric-train-mechanism/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "2415973bedbbf3f3fd5859cbe6989af389a4219d9dcfa5ad65660167b70b7812",
+      "translationHash": "6449d834f4e5ec0c7f9af6c47441de0a0724d5f81a184ab0d9b3ce2d34a13196",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/electric-train-mechanism/review.json",
+      "evidenceHash": "60e33074be2696596cfb4ddea0fee489ce393b245a60bb095effa7d2c6dedd07"
+    },
+    "post/electric-train-mechanism/index.zh-cn.md": {
+      "source": "post/electric-train-mechanism/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "2415973bedbbf3f3fd5859cbe6989af389a4219d9dcfa5ad65660167b70b7812",
+      "translationHash": "fa52f61486655e2cca42659854180f4c2b88371297cd86efcc295ea521f1ad79",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/electric-train-mechanism/review.json",
+      "evidenceHash": "60e33074be2696596cfb4ddea0fee489ce393b245a60bb095effa7d2c6dedd07"
+    },
+    "post/electric-train-mechanism/index.zh-tw.md": {
+      "source": "post/electric-train-mechanism/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "2415973bedbbf3f3fd5859cbe6989af389a4219d9dcfa5ad65660167b70b7812",
+      "translationHash": "197d532adb4a116a0d3f0c4ee4769106e02209488658e5af3b18c25ab737d3d9",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/electric-train-mechanism/review.json",
+      "evidenceHash": "60e33074be2696596cfb4ddea0fee489ce393b245a60bb095effa7d2c6dedd07"
+    },
+    "post/electron-microscopy-tem-sem-imaging-physics/index.es.md": {
+      "source": "post/electron-microscopy-tem-sem-imaging-physics/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "f55b51132bb01733f9feef6671797004d1519a5f9738521a7a3085daf2c7b82d",
+      "translationHash": "f726ef50c2c766aaa30b521226e046b03b1b36dff9531c5cd574dcf98c7be070",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/electron-microscopy-tem-sem-imaging-physics/review.json",
+      "evidenceHash": "c286213d36b34a2a38120689c9ac29f5b748db55778593d6f19b51c70ef79337"
+    },
+    "post/electron-microscopy-tem-sem-imaging-physics/index.en.md": {
+      "source": "post/electron-microscopy-tem-sem-imaging-physics/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "f55b51132bb01733f9feef6671797004d1519a5f9738521a7a3085daf2c7b82d",
+      "translationHash": "f2484adab5f4d0671de147a54276d025076fc701c33998e96bc922a2beee57d2",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/electron-microscopy-tem-sem-imaging-physics/review.json",
+      "evidenceHash": "c286213d36b34a2a38120689c9ac29f5b748db55778593d6f19b51c70ef79337"
+    },
+    "post/electron-microscopy-tem-sem-imaging-physics/index.fr.md": {
+      "source": "post/electron-microscopy-tem-sem-imaging-physics/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "f55b51132bb01733f9feef6671797004d1519a5f9738521a7a3085daf2c7b82d",
+      "translationHash": "ab7689878f856d0e85ce26585ecead306a865ea59386b46c8d857aee7608c23b",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/electron-microscopy-tem-sem-imaging-physics/review.json",
+      "evidenceHash": "c286213d36b34a2a38120689c9ac29f5b748db55778593d6f19b51c70ef79337"
+    },
+    "post/electron-microscopy-tem-sem-imaging-physics/index.de.md": {
+      "source": "post/electron-microscopy-tem-sem-imaging-physics/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "f55b51132bb01733f9feef6671797004d1519a5f9738521a7a3085daf2c7b82d",
+      "translationHash": "d4ea6b0a12d1c2b2a532bad8afdbeaf2f9fc92c375ba3ab700c573ceb659863c",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/electron-microscopy-tem-sem-imaging-physics/review.json",
+      "evidenceHash": "c286213d36b34a2a38120689c9ac29f5b748db55778593d6f19b51c70ef79337"
+    },
+    "post/electron-microscopy-tem-sem-imaging-physics/index.zh-cn.md": {
+      "source": "post/electron-microscopy-tem-sem-imaging-physics/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "f55b51132bb01733f9feef6671797004d1519a5f9738521a7a3085daf2c7b82d",
+      "translationHash": "af1217c649603a726c5eb86559385ca1a462fff044aa85fc711c3a1d526b16f4",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/electron-microscopy-tem-sem-imaging-physics/review.json",
+      "evidenceHash": "c286213d36b34a2a38120689c9ac29f5b748db55778593d6f19b51c70ef79337"
+    },
+    "post/electron-microscopy-tem-sem-imaging-physics/index.zh-tw.md": {
+      "source": "post/electron-microscopy-tem-sem-imaging-physics/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "f55b51132bb01733f9feef6671797004d1519a5f9738521a7a3085daf2c7b82d",
+      "translationHash": "31b08ba9c3e5c9dfc2835d9a5949c8d2ae0e403819f1238b0f90f25308557088",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/electron-microscopy-tem-sem-imaging-physics/review.json",
+      "evidenceHash": "c286213d36b34a2a38120689c9ac29f5b748db55778593d6f19b51c70ef79337"
+    },
+    "post/electron-microscopy-tem-sem-imaging-physics/index.ar.md": {
+      "source": "post/electron-microscopy-tem-sem-imaging-physics/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "f55b51132bb01733f9feef6671797004d1519a5f9738521a7a3085daf2c7b82d",
+      "translationHash": "0955ea8a921e7f0dcc5dea4cb2aafd5f55e6fa74776519d3eed8993f86a6f116",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/electron-microscopy-tem-sem-imaging-physics/review.json",
+      "evidenceHash": "c286213d36b34a2a38120689c9ac29f5b748db55778593d6f19b51c70ef79337"
+    },
+    "post/electron-microscopy-tem-sem-imaging-physics/index.ko.md": {
+      "source": "post/electron-microscopy-tem-sem-imaging-physics/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "f55b51132bb01733f9feef6671797004d1519a5f9738521a7a3085daf2c7b82d",
+      "translationHash": "6df4f4cf4b9d8108405cd446795f2cb66c58cca16202af6acfd405f5b537477a",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/electron-microscopy-tem-sem-imaging-physics/review.json",
+      "evidenceHash": "c286213d36b34a2a38120689c9ac29f5b748db55778593d6f19b51c70ef79337"
+    },
+    "post/electron-microscopy-tem-sem-imaging-physics/index.id.md": {
+      "source": "post/electron-microscopy-tem-sem-imaging-physics/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "f55b51132bb01733f9feef6671797004d1519a5f9738521a7a3085daf2c7b82d",
+      "translationHash": "5d04e1e5e9fabd089ff006fa554e6524e21cb6c5654a377be9cb2ceef3cf2632",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/electron-microscopy-tem-sem-imaging-physics/review.json",
+      "evidenceHash": "c286213d36b34a2a38120689c9ac29f5b748db55778593d6f19b51c70ef79337"
+    },
+    "post/electron-microscopy-tem-sem-imaging-physics/index.hi.md": {
+      "source": "post/electron-microscopy-tem-sem-imaging-physics/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "f55b51132bb01733f9feef6671797004d1519a5f9738521a7a3085daf2c7b82d",
+      "translationHash": "88ce53df5deb99be243bd3a57f3ca5b4aa8d68ba9a75effc7190352e86c1867b",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/electron-microscopy-tem-sem-imaging-physics/review.json",
+      "evidenceHash": "c286213d36b34a2a38120689c9ac29f5b748db55778593d6f19b51c70ef79337"
+    },
+    "post/electron-microscopy-tem-sem-imaging-physics/index.pt.md": {
+      "source": "post/electron-microscopy-tem-sem-imaging-physics/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "f55b51132bb01733f9feef6671797004d1519a5f9738521a7a3085daf2c7b82d",
+      "translationHash": "be1c7e7849ae08e70b46d67c7648f73e03ed54150f9e40a2c2e8f229f6b62abf",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/electron-microscopy-tem-sem-imaging-physics/review.json",
+      "evidenceHash": "c286213d36b34a2a38120689c9ac29f5b748db55778593d6f19b51c70ef79337"
+    },
+    "post/electron-microscopy-tem-sem-imaging-physics/index.ru.md": {
+      "source": "post/electron-microscopy-tem-sem-imaging-physics/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "f55b51132bb01733f9feef6671797004d1519a5f9738521a7a3085daf2c7b82d",
+      "translationHash": "d62ae8453b572e0ca3065474f677fd36ca4e8e40c4c4edd1364f0f83b9f08070",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/electron-microscopy-tem-sem-imaging-physics/review.json",
+      "evidenceHash": "c286213d36b34a2a38120689c9ac29f5b748db55778593d6f19b51c70ef79337"
     }
   }
 }

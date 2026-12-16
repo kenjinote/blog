@@ -1,0 +1,464 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/electron-microscopy-tem-sem-imaging-physics/index.es.md": {
+      "source": "post/electron-microscopy-tem-sem-imaging-physics/index.md",
+      "sourceHash": "f55b51132bb01733f9feef6671797004d1519a5f9738521a7a3085daf2c7b82d",
+      "translationHash": "f726ef50c2c766aaa30b521226e046b03b1b36dff9531c5cd574dcf98c7be070",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文全体とスペイン語版全体を節ごとに照合。従来版の複数箇所に意味を損なう語句置換・見出し欠落があったため、導入から結論までスペイン語本文を再構成し、13章節相当の主題と適用条件を保持。特にAbbe/Rayleighの違い、波長と実用分解能、SEM信号、TEMコントラスト、Cryo-EMの限界を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "電子顕微鏡、回折限界、電子源、電磁レンズ、球面/色収差、明視野/暗視野、HAADF-STEM、単粒子解析、ガラス化などの専門用語と略語の初出・文脈を確認。スペイン語の見出し階層を原文と照合。ネイティブ話者による校閲ではない。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "日本語原文とスペイン語版の表示数式18件を順序・数式文字列で比較して一致を確認。相対論補正波長、レンズ近似、収差式、CTF/Scherzer式を本文の記号説明・適用条件と照合。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "原文・スペイン語版に実行可能コードフェンスがないため、コード照合は該当なし。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "日本語原文とスペイン語版の参考URL集合6件が一致し、ローカル記事向けMarkdownリンクはないことを確認。隔離Hugo生成の全13言語HTMLでcanonical各1件、重複のないhreflang各14件、6つのユニーク参考URLの出力を確認。外部URLのライブ到達性は検査していない。"
+        }
+      },
+      "summary": "スペイン語版の意味が崩れた箇所と欠落・重複見出しを修正し、記事全体を日本語原文と照合した。表示数式18件、参照URL6件、章構成を確認。再翻訳は逐語訳ではなく、技術的な主張・条件・話題範囲を保持する形で文章を再構成した。",
+      "limitations": [
+        "校閲者はCodex (AI)。スペイン語ネイティブ話者および顕微鏡分野の専門家による独立校閲は未実施。",
+        "図版の視覚確認、外部URLのライブ到達性crawl、全サイトbuild、公開、公開後確認は未実施。",
+        "この証跡が対象とする翻訳はスペイン語版1件のみ。同記事の他11翻訳とサイト内の他記事は未確認・未記録。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/electron-microscopy-tem-sem-imaging-physics/index.en.md": {
+      "source": "post/electron-microscopy-tem-sem-imaging-physics/index.md",
+      "sourceHash": "f55b51132bb01733f9feef6671797004d1519a5f9738521a7a3085daf2c7b82d",
+      "translationHash": "f2484adab5f4d0671de147a54276d025076fc701c33998e96bc922a2beee57d2",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と英語版の本文全体を節ごとに照合。冒頭とメタデータの「光学限界を超えた/単一原子を可視化」という一般化を改め、Abbe/Rayleigh基準の条件、電子波長と実用分解能の違い、SEM/TEM/HAADF/Cryo-EM各手法の前提を明確化。欠落していた4.2、4.3、5.1見出しを復元し、英語本文の各節を対応させた。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "electron source, thermionic/field emission, spherical/chromatic aberration, secondary/backscattered electrons, bright/dark field, CTF, HAADF, vitrification, SPA等の用語・略語を確認。Scherzer theoremの適用条件とRose-Haider型correctorが一設計例であることを明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "日本語原文と英語版の表示数式18件を順序・数式文字列で比較し全件一致。波長・Abbe/Rayleigh値、球面収差の開口角依存、CTF/Scherzer式の本文説明と条件を確認。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "日本語原文・英語版に実行可能コードフェンスがないため、コード照合は該当なし。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "日本語原文と英語版の参考URL集合6件が一致し、ローカル記事向けMarkdownリンクはない。隔離Hugo buildで全13言語のHTMLを生成し、canonical各1件、重複のないhreflang各14件、参照URLを出力することを確認。外部URLのライブ到達性は検査していない。"
+        }
+      },
+      "summary": "英語版の誇張したタイトル・導入を修正し、本文の不正確な一般化と技術用語の不整合を是正。SEM信号の説明を補い、欠落見出しを復元。原文と英語版の本文全体を照合し、18数式・6参考URL・生成HTMLを検査した。",
+      "limitations": [
+        "校閲者はCodex (AI)。英語ネイティブ話者および顕微鏡分野の専門家による独立校閲は未実施。",
+        "図版の視覚確認、外部URLのライブ到達性crawl、全サイトbuild、公開、公開後確認は未実施。",
+        "この証跡の対象は英語版1件。スペイン語版以外の残り10翻訳、およびサイト内の他記事は未確認・未記録。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/electron-microscopy-tem-sem-imaging-physics/index.fr.md": {
+      "source": "post/electron-microscopy-tem-sem-imaging-physics/index.md",
+      "sourceHash": "f55b51132bb01733f9feef6671797004d1519a5f9738521a7a3085daf2c7b82d",
+      "translationHash": "ab7689878f856d0e85ce26585ecead306a865ea59386b46c8d857aee7608c23b",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文とフランス語版を章節ごとに照合。タイトル/導入の「光学限界を超える・単一原子を可視化」の一般化を修正し、Abbe/Rayleighの基準差、波長と実用分解能の違い、SEM/TEM/HAADF/Cryo-EMの条件と限界を明確化。欠落していた5.1と第6章見出しを復元。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "sources d’électrons、émission thermoïonique/à effet de champ、aberrations sphérique/chromatique、électrons secondaires/rétrodiffusés、champ clair/sombre、CTF、HAADF、vitrification、SPAの用語を確認し、翻訳調の過度な断定語を修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "日本語原文・フランス語版の表示数式18件を順序で照合。フランス語の小数点コンマを正規化すると全件一致。相対論的波長、Abbe/Rayleighの数値、収差・CTF/Scherzer式の適用条件を確認。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "原文・フランス語版に実行可能コードフェンスがないため、コード照合は該当なし。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "原文・フランス語版の参考URL集合6件が一致。隔離Hugo buildで13言語HTMLを生成し、canonical各1件、重複のないhreflang各14件を確認。外部URLのライブ到達性は検査していない。"
+        }
+      },
+      "summary": "誇張したタイトル/導入と技術的な一般化を修正。光学回折基準、SEMの相互作用・SE/BSE/EDS、収差とScherzer条件、TEM像・HAADF、Cryo-EMの限界を照合し、欠落見出しを復元。数式18件・参考URL6件・生成HTMLを確認。",
+      "limitations": [
+        "校閲者はCodex (AI)。フランス語ネイティブ話者と電子顕微鏡専門家による独立校閲は未実施。",
+        "図版の視覚確認、外部URLライブ到達性crawl、全サイトbuild、公開、公開後確認は未実施。",
+        "この証跡はフランス語版1件が対象。残り9翻訳およびサイト内の他記事は未確認・未記録。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/electron-microscopy-tem-sem-imaging-physics/index.de.md": {
+      "source": "post/electron-microscopy-tem-sem-imaging-physics/index.md",
+      "sourceHash": "f55b51132bb01733f9feef6671797004d1519a5f9738521a7a3085daf2c7b82d",
+      "translationHash": "d4ea6b0a12d1c2b2a532bad8afdbeaf2f9fc92c375ba3ab700c573ceb659863c",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文とドイツ語版の全文を節ごとに照合。光学回折限界と電子波長/実用分解能を区別し、Abbe/Rayleigh数値、Scherzer定理の適用範囲、SEM信号、TEM像、HAADF、収差補正、Cryo-EMの前提・限界を補正。欠落していた5.1見出しと第6章見出しを復元。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Elektronenquelle、thermische/Feldemission、sphärische/chromatische Aberration、Sekundär-/Rückstreuelektronen、Hell-/Dunkelfeld、CTF、HAADF、Vitrifikation、Einzelpartikelanalyse (SPA)を確認。英語略語とドイツ語用語の対応を整えた。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "日本語原文とドイツ語版の表示数式18件を順序・数式文字列で照合し一致を確認。Abbe/Rayleigh値、相対論的波長、収差、CTF/Scherzer式と各式の条件を確認。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "原文・ドイツ語版に実行可能コードフェンスがないため、コード照合は該当なし。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "原文・ドイツ語版の参考URL集合6件が一致し、隔離Hugo buildで全13言語HTMLのcanonical各1件、重複のないhreflang各14件を確認。外部URLのライブ到達性は検査していない。"
+        }
+      },
+      "summary": "単一原子の一般化を含むメタデータ/導入を修正し、Scherzer theorem、SEMの相互作用領域・SE/BSE・EDS、TEM/HAADF、収差補正とCryo-EMの不正確な一般化を是正。欠落見出しを復元し、18数式・6参照URL・生成HTMLを検査。",
+      "limitations": [
+        "校閲者はCodex (AI)。ドイツ語ネイティブ話者および電子顕微鏡専門家による独立校閲は未実施。",
+        "図版視覚確認、外部URLライブcrawl、全サイトbuild、公開、公開後確認は未実施。",
+        "この証跡はドイツ語版1件が対象。同記事の残り8翻訳とサイト内の他記事は未確認・未記録。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/electron-microscopy-tem-sem-imaging-physics/index.zh-cn.md": {
+      "source": "post/electron-microscopy-tem-sem-imaging-physics/index.md",
+      "sourceHash": "f55b51132bb01733f9feef6671797004d1519a5f9738521a7a3085daf2c7b82d",
+      "translationHash": "af1217c649603a726c5eb86559385ca1a462fff044aa85fc711c3a1d526b16f4",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と簡体字中国語版を全文・節ごとに照合。光学回折と電子顕微鏡の実分解能、電子波長の意味、Scherzer定理、SEMの相互作用領域/SE/BSE/EDS、TEMのBF/DF、HAADF、Cryo-EMを確認し、数値/条件の過度の一般化と未対応の見出しを修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "电子源、热电子发射、场发射、球面像差、色差、二次电子、背散射电子、明场/暗场、衬度传递函数、HAADF、玻璃态冰、单颗粒分析等の用語を確認。内容に合わない「完美/极致/绝对」等の見出し・表現を中立化。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "原文と簡体字中国語版の表示数式18件を順序・数式文字列で照合して一致を確認。相対論的電子波長、Abbe/Rayleigh値、収差、CTF/Scherzer式の説明と適用条件を確認。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "原文・簡体字中国語版に実行可能コードフェンスがないため、コード照合は該当なし。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "日本語原文と簡体字中国語版の参考URL集合6件が一致。隔離Hugo buildで全13言語ページを生成し、canonical各1件、重複のないhreflang各14件を確認。外部URLのライブ到達性は未検査。"
+        }
+      },
+      "summary": "タイトル・導入・結語の性能誇張を修正。Scherzer定理の適用範囲、SEM信号、EDS定量、TEM像・CTF、収差補正、Cryo-EMの条件を整え、欠落した5.1と第6章見出しを復元。18数式・6 URL・HTMLを検証。",
+      "limitations": [
+        "校閲者はCodex (AI)。中国語ネイティブ話者および顕微鏡専門家による独立校閲は未実施。",
+        "図版の視覚確認、外部URLライブcrawl、全サイトbuild、公開、公開後確認は未実施。",
+        "この記録は簡体字中国語版のみを対象とする。同記事の他7翻訳とサイト内の他記事は未確認・未記録。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/electron-microscopy-tem-sem-imaging-physics/index.zh-tw.md": {
+      "source": "post/electron-microscopy-tem-sem-imaging-physics/index.md",
+      "sourceHash": "f55b51132bb01733f9feef6671797004d1519a5f9738521a7a3085daf2c7b82d",
+      "translationHash": "31b08ba9c3e5c9dfc2835d9a5949c8d2ae0e403819f1238b0f90f25308557088",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と繁體字中文版を全文・節ごとに照合。光学回折限界と電子波長/実際解析度を区別し、Abbe/Rayleigh、Scherzer定理、SEM訊號、TEM明暗視野、HAADF、像差校正、Cryo-EM的前提與限制を確認。5.1および第6章見出しを補い、比喩・絶対表現と過度に一般化した説明を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "電子源、熱電子/場發射、球面像差/色差、二次/背向散射電子、明視野/暗視野、CTF、HAADF、玻璃態冰、單顆粒分析等の繁體字用語を確認し、「光源」誤用や過度な強調語を修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "原文と繁體字中文版の表示數式18件を順序・数式文字列で比較し一致を確認。Abbe/Rayleigh數値、相對論波長、像差とCTF/Scherzer式の説明・條件を照合。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "原文・繁體字中文版に執行可能程式碼區塊がないため，程式碼校閱不適用。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "日本語原文と繁體字中文版の參考URL集合6件が一致。記事内のローカル記事リンクなし。隔離Hugo buildで全13言語HTMLを生成し、canonical各1件・重複のないhreflang各14件を確認。外部URLのライブ到達性は未確認。"
+        }
+      },
+      "summary": "繁體字中文版的標題/簡介和結語中誇大的「突破光學限制、直接看到單一原子」說法已改正；更新SEM訊號、像差、TEM/HAADF、Cryo-EM的條件與限制，補回5.1及第6章標題。檢查18條顯示公式、6個參考URL及產生的HTML。",
+      "limitations": [
+        "校閱者為 Codex (AI)；尚未由繁體中文母語者或電子顯微鏡專家獨立校閱。",
+        "未檢視圖片視覺呈現，未即時爬取外部URL，未做全站建置、發布或發布後確認。",
+        "此證據只涵蓋繁體中文版本；同篇其餘6個未記錄翻譯與網站其他文章皆未確認。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/electron-microscopy-tem-sem-imaging-physics/index.ar.md": {
+      "source": "post/electron-microscopy-tem-sem-imaging-physics/index.md",
+      "sourceHash": "f55b51132bb01733f9feef6671797004d1519a5f9738521a7a3085daf2c7b82d",
+      "translationHash": "0955ea8a921e7f0dcc5dea4cb2aafd5f55e6fa74776519d3eed8993f86a6f116",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文とアラビア語版全体を節ごとに照合。光学回折と実分解能、Scherzer theoremの適用範囲、SEM信号、TEMの明暗視野、CTF、HAADF、収差補正およびCryo-EMを確認し、単一原子可視化などの性能誇張、原子配置に直結するHRTEM表現を修正。欠けていた5.1節と第6章見出しを追加。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "مصادر الإلكترونات، الانبعاث الحراري/الميداني، الانحراف الكروي/اللوني، الإلكترونات الثانوية/المرتدة، المجال الساطع/المظلم، CTF، HAADF، التزجيج، تحليل الجسيمات المفردة (SPA)を確認。適用条件と術語の対応を修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "日本語原文・アラビア語版の表示数式18件を順序・数式文字列で比較し全件一致。Abbe/Rayleigh数値、相対論波長、球面/色収差、CTF/Scherzer式と適用条件を確認。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "原文・アラビア語版に実行可能コードフェンスがないため、コード照合は該当なし。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "日本語原文とアラビア語版の参考URL集合6件が一致し、ローカル記事Markdownリンクなし。隔離Hugo buildで13言語HTMLのcanonical各1件・hreflang各14件（重複なし）を確認。外部URLのライブ到達性は未検査。"
+        }
+      },
+      "summary": "誇張したアラビア語メタデータ/導入と結語を修正し、Scherzer theorem、開口角、HRTEM解釈およびCryo-EMアルゴリズムの説明を条件付きにした。見出し5.1と第6章を補い、数式18件・参考URL6件・生成HTMLを確認。",
+      "limitations": [
+        "校閲者はCodex (AI)。アラビア語ネイティブ話者および電子顕微鏡専門家の独立校閲は未実施。",
+        "図版の視覚確認、外部URLライブcrawl、全サイトbuild、公開、公開後確認は未実施。",
+        "この記録はアラビア語版1件のみ。同記事の残り5未記録翻訳と他記事は未確認。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/electron-microscopy-tem-sem-imaging-physics/index.ko.md": {
+      "source": "post/electron-microscopy-tem-sem-imaging-physics/index.md",
+      "sourceHash": "f55b51132bb01733f9feef6671797004d1519a5f9738521a7a3085daf2c7b82d",
+      "translationHash": "6df4f4cf4b9d8108405cd446795f2cb66c58cca16202af6acfd405f5b537477a",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "일본어 원문과 한국어판을 절별로 대조. 단일 원자 가시화/광학 한계 돌파 표현을 바로잡고, 회절 기준, 전자 파장과 실제 분해능, 셸처 정리 적용 범위, TEM 명시야/암시야, HRTEM 영상 해석, 수차 보정 및 Cryo-EM의 조건을 확인·수정. 누락된 5.1절과 제6장 제목을 복원."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "전자원, 열전자/전계 방출, 구면/색수차, 2차/반사 전자, 명시야/암시야, CTF, HAADF, 유리화, 단일입자분석(SPA) 용어와 약어를 확인하고, 전자원을 광원으로 부르는 표현을 정리."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "일본어 원문과 한국어판의 표시 수식 18개를 순서와 수식 문자열로 비교해 모두 일치함을 확인. Abbe/Rayleigh 기준, 상대론적 파장, 수차식과 CTF/Scherzer 식의 설명 및 적용 조건을 점검."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "원문과 한국어판에 실행 가능한 코드 펜스가 없어 코드 대조는 해당 없음."
+        },
+        "links": {
+          "status": "checked",
+          "note": "일본어 원문과 한국어판의 참고 URL 6개 집합이 일치하고 내부 Markdown 링크가 없는 것을 확인. 격리 Hugo 빌드에서 13개 언어 HTML을 생성하고 canonical 각 1개, 중복 없는 hreflang 각 14개를 확인. 외부 URL 실시간 도달 여부는 검사하지 않음."
+        }
+      },
+      "summary": "한국어판 제목/소개/결론의 과장된 분해능 표현을 고치고, 셸처 정리와 HRTEM 해석의 조건을 명확히 했으며 TEM 명시야·암시야 절 및 제6장 제목을 복원. 18개 수식, 6개 참조 URL, 생성 HTML을 확인.",
+      "limitations": [
+        "검토자는 Codex (AI)이며 한국어 모어 화자 및 전자현미경 분야 전문가의 독립 검토는 없음.",
+        "그림 시각 검토, 외부 URL 라이브 확인, 전체 사이트 빌드, 게시 및 게시 후 확인은 미실시.",
+        "이 증거는 한국어판 1개만 대상으로 함. 같은 글의 미기록 4개 번역과 사이트의 다른 글은 미확인.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/electron-microscopy-tem-sem-imaging-physics/index.id.md": {
+      "source": "post/electron-microscopy-tem-sem-imaging-physics/index.md",
+      "sourceHash": "f55b51132bb01733f9feef6671797004d1519a5f9738521a7a3085daf2c7b82d",
+      "translationHash": "5d04e1e5e9fabd089ff006fa554e6524e21cb6c5654a377be9cb2ceef3cf2632",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文とインドネシア語版を節ごとに照合。光学限界を超える/単一原子を可視化するという誇張を修正し、実用分解能、Scherzer定理の範囲、HRTEM解釈、HAADF・収差補正・Cryo-EMの条件を明確化。欠けていた5.1節と第6章見出しを復元。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "sumber elektron、emisi termionik/medan、aberasi sferis/kromatik、elektron sekunder/hambur balik、medan terang/gelap、CTF、HAADF、vitrifikasi、analisis partikel tunggal (SPA)の訳語・略語を確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "日本語原文・インドネシア語版の表示数式18件を順序・数式文字列で比較し一致を確認。相対論波長、Abbe/Rayleigh、収差、CTF/Scherzer式および適用条件を照合。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "原文・インドネシア語版に実行可能コードフェンスがないためコード照合は該当なし。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "日本語原文とインドネシア語版の参考URL集合6件が一致。隔離Hugo buildで全13言語HTMLを生成し、canonical各1件・重複のないhreflang各14件を確認。外部URLライブ到達性は未確認。"
+        }
+      },
+      "summary": "インドネシア語版の単一原子性能主張を修正し、Scherzer theorem、開口角、HRTEM解釈、Rose-Haider設計、Cryo-EMアルゴリズムの一般化を改めた。5.1節と第6章タイトルを復元し、数式18件・参照URL6件・生成HTMLを確認。",
+      "limitations": [
+        "校閲者はCodex (AI)。インドネシア語母語話者および電子顕微鏡分野の専門家による独立校閲は未実施。",
+        "図版の視覚確認、外部URLライブcrawl、全サイトbuild、公開、公開後確認は未実施。",
+        "この記録はインドネシア語版1件を対象とする。同記事の残り3翻訳および他記事は未確認。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/electron-microscopy-tem-sem-imaging-physics/index.hi.md": {
+      "source": "post/electron-microscopy-tem-sem-imaging-physics/index.md",
+      "sourceHash": "f55b51132bb01733f9feef6671797004d1519a5f9738521a7a3085daf2c7b82d",
+      "translationHash": "88ce53df5deb99be243bd3a57f3ca5b4aa8d68ba9a75effc7190352e86c1867b",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文とヒンディー語版を全節で照合し、タイトル/導入/結論の性能誇張、Scherzer定理の適用範囲、SEM相互作用体積・SE/BSE/EDSの条件、明視野/暗視野、HRTEM画像解釈、Cryo-EMの条件を修正。重複していた5.1節を整理し、5.1と第6章見出しを整備。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "電子源、熱電子/電界放出、球面/色収差、二次/後方散乱電子、明視野/暗視野、CTF、HAADF、ビトリフィケーション、単粒子解析の訳語・略語を確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "表示数式18件を順序と式文字列で日本語原文と照合し一致。波長、Abbe/Rayleigh、収差、CTF/Scherzer式と適用条件を確認。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "日本語原文・対象翻訳に実行可能コードフェンスがないため、コード照合は該当なし。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "参考URL6件が原文と一致し、実行可能コードフェンスと内部Markdownリンクはなし。記事限定Hugoで13言語HTMLを生成し、canonical各1件、ユニークhreflang各14件を確認。multilingual検査は144ページで成功。外部URLのライブ到達性は未確認."
+        }
+      },
+      "summary": "ヒンディー語版を校閲して誇張・曖昧な技術説明を修正し、重複節を整理。表示数式18件、参考URL6件、隔離生成HTMLとhreflangを確認。",
+      "limitations": [
+        "校閲者はCodex (AI)。対象言語のネイティブ話者および電子顕微鏡分野専門家による独立校閲は未実施。",
+        "図版の視覚確認と外部URLのライブ到達性検査は未実施。隔離ビルドのみで、全サイトbuild、公開、公開後確認は未実施。",
+        "証跡はこの翻訳版と日本語原文の現在の版ハッシュにのみ対応。サイト内の他記事は未確認。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/electron-microscopy-tem-sem-imaging-physics/index.pt.md": {
+      "source": "post/electron-microscopy-tem-sem-imaging-physics/index.md",
+      "sourceHash": "f55b51132bb01733f9feef6671797004d1519a5f9738521a7a3085daf2c7b82d",
+      "translationHash": "be1c7e7849ae08e70b46d67c7648f73e03ed54150f9e40a2c2e8f229f6b62abf",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文とポルトガル語版を全節で照合し、タイトル/導入/結論の性能誇張、Scherzer定理の範囲、SEM信号の組成・幾何依存性、明視野/暗視野、HRTEM像と原子位置の関係、Cryo-EMの適用条件を修正。5.1節の重複を整理し、第6章見出しを追加。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "microscopia eletrônica、elétrons secundários/retroespalhados、campo claro/escuro、aberrações、CTF、HAADF、vitrificação、análise de partícula únicaの用語と略語を確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "表示数式18件を順序・式文字列で日本語原文と照合し一致。相対論補正波長、Abbe/Rayleigh、収差、CTF/Scherzer式と適用条件を確認。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "日本語原文・対象翻訳に実行可能コードフェンスがないため、コード照合は該当なし。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "参考URL6件が原文と一致し、実行可能コードフェンスと内部Markdownリンクはなし。記事限定Hugoで13言語HTMLを生成、canonical各1件・ユニークhreflang各14件。144ページmultilingual検査成功。外部URLライブ到達性は未確認."
+        }
+      },
+      "summary": "ポルトガル語版を校閲して技術的な適用条件を修正し、重複節を整理。表示数式18件、参考URL6件、隔離生成HTMLとhreflangを確認。",
+      "limitations": [
+        "校閲者はCodex (AI)。対象言語のネイティブ話者および電子顕微鏡分野専門家による独立校閲は未実施。",
+        "図版の視覚確認と外部URLのライブ到達性検査は未実施。隔離ビルドのみで、全サイトbuild、公開、公開後確認は未実施。",
+        "証跡はこの翻訳版と日本語原文の現在の版ハッシュにのみ対応。サイト内の他記事は未確認。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/electron-microscopy-tem-sem-imaging-physics/index.ru.md": {
+      "source": "post/electron-microscopy-tem-sem-imaging-physics/index.md",
+      "sourceHash": "f55b51132bb01733f9feef6671797004d1519a5f9738521a7a3085daf2c7b82d",
+      "translationHash": "d62ae8453b572e0ca3065474f677fd36ca4e8e40c4c4edd1364f0f83b9f08070",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文とロシア語版を全節で照合し、タイトル/導入/結論の性能誇張、Scherzer定理の範囲、SEM信号の組成・幾何依存性、明視野/暗視野、HRTEM像を原子位置の直接地図とみなす断定、Cryo-EMの適用条件を修正。5.1節の重複を整理し、第6章見出しを追加。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "электронный источник、вторичные/отраженные электроны、светлое/темное поле、аберрации、CTF、HAADF、витрификация、анализ одиночных частицの用語・略語を確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "表示数式18件を照合。ロシア語表記の単位[nм]を[nm]と正規化したうえで、全式が順序・内容で一致。Abbe/Rayleigh、相対論波長、収差、CTF/Scherzer式と条件を確認。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "日本語原文・対象翻訳に実行可能コードフェンスがないため、コード照合は該当なし。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "参考URL6件が原文と一致し、実行可能コードフェンスと内部Markdownリンクはなし。記事限定Hugoで13言語HTMLを生成、canonical各1件・ユニークhreflang各14件。144ページmultilingual検査成功。外部URLライブ到達性は未確認."
+        }
+      },
+      "summary": "ロシア語版を校閲し、SEM信号・CTF/HRTEMの誤解を招く断定と単一原子性能の誇張を修正。表示数式18件、参考URL6件、隔離生成HTMLとhreflangを確認。",
+      "limitations": [
+        "校閲者はCodex (AI)。対象言語のネイティブ話者および電子顕微鏡分野専門家による独立校閲は未実施。",
+        "図版の視覚確認と外部URLのライブ到達性検査は未実施。隔離ビルドのみで、全サイトbuild、公開、公開後確認は未実施。",
+        "証跡はこの翻訳版と日本語原文の現在の版ハッシュにのみ対応。サイト内の他記事は未確認。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    }
+  },
+  "build": {
+    "date": "2026-12-16",
+    "reviewer": "Codex (AI)",
+    "reviewKind": "ai",
+    "command": "hugo --contentDir <temporary content directory containing these five reviewed article bundles> --destination <temporary output> --minify --disableKinds home,section,taxonomy,term,RSS,sitemap,robotsTXT",
+    "hugoVersion": "0.139.0 extended windows/amd64",
+    "result": "success",
+    "generatedLocalizedArticlePages": 13,
+    "staticHtmlChecks": "All pages passed language, canonical, 14 unique hreflang and target, image-alt, duplicate-ID, and replacement-character checks.",
+    "evidence": "docs/translation-review/post/electron-microscopy-tem-sem-imaging-physics/render-2026-12-16.json",
+    "limitations": [
+      "Build contained five isolated article bundles; not a full production-site build.",
+      "No browser, assistive-technology, deployed-page, or post-publication review was performed."
+    ]
+  }
+}

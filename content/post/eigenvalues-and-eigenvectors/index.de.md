@@ -154,6 +154,8 @@ Die Funktion `np.linalg.eig` von NumPy gibt normalisierte Eigenvektoren (mit der
 
 Eine der wichtigsten Anwendungen von Eigenwerten und Eigenvektoren ist die **Matrixdiagonalisierung**. Die [Diagonalisierung](/de/p/diagonalization-and-jordan-normal-form/) ist der Prozess, eine komplexe Matrix $A$ unter Verwendung einer leicht berechenbaren Diagonalmatrix $D$ wie folgt zu zerlegen:
 
+Die Zerlegung $A=PDP^{-1}$ gilt nur, wenn $A$ diagonalisierbar ist, also bei einer Matrix der Größe $n\times n$ über $n$ linear unabhängige Eigenvektoren verfügt.
+
 $$ A = P D P^{-1} $$
 
 Hierbei ist $P$ eine Matrix, bei der die Eigenvektoren als Spaltenvektoren angeordnet sind, und $D$ ist eine Diagonalmatrix mit den entsprechenden Eigenwerten auf ihrer Diagonale.
@@ -208,19 +210,25 @@ flowchart TD
 
 In den Anfängen des Internets war der Algorithmus, der die Google-Suchmaschine an die Weltspitze brachte, **PageRank**. Er stellte die Linkstruktur zwischen Webseiten als eine massive Matrix dar und modellierte mathematisch die Idee, dass "Seiten, auf die von wichtigen Seiten verlinkt wird, ebenfalls wichtig sind".
 
-Erstaunlicherweise ist der "Wichtigkeitswert" jeder Webseite genau der **Eigenvektor, der dem größten Eigenwert von 1** für diese riesige Linkmatrix (oder Übergangswahrscheinlichkeitsmatrix) entspricht. Das ursprüngliche System von Google war eine massive iterative Berechnungsmaschine, die darauf abzielte, den Eigenvektor einer Matrix mit Milliarden von Dimensionen zu finden.
+In der üblichen PageRank-Formulierung ist PageRank die stationäre Verteilung der Google-Übergangsmatrix. Diese berücksichtigt hängende Knoten und enthält eine Dämpfung (Teleportation); die rohe Linkmatrix allein reicht nicht aus. Der PageRank-Vektor ist ein Wahrscheinlichkeits-Eigenvektor zum Eigenwert 1 und lässt sich iterativ annähern.
 
 ### 3. Quantenmechanik und physikalische Systeme
 
-In der Welt der Physik, insbesondere in der Quantenmechanik, werden beobachtbare physikalische Größen (wie Energie und Impuls) als "hermitesche Operatoren (Matrizen)" dargestellt. Und die durch Beobachtung ermittelten möglichen Messwerte sind die **Eigenwerte** dieses Operators, und der [Zustand](https://kenji.blog/de/p/state-management-history-redux-context-recoil-zustand/) des Systems nach der Messung wird zum entsprechenden **Eigenvektor** (Eigenzustand).
+In der Quantenmechanik werden Observablen wie Energie und Impuls durch hermitesche (selbstadjungierte) Operatoren dargestellt. Bei einer idealen Projektionsmessung einer Observablen mit diskretem Spektrum sind die möglichen Ergebnisse Eigenwerte. Bei Entartung liegt der Zustand nach der Messung im zugehörigen Eigenraum und muss kein einzelner Eigenvektor sein. Manche Observablen haben ein kontinuierliches Spektrum.
 
 Die berühmte Schrödinger-Gleichung:
 
 $$ \hat{H}\psi = E\psi $$
 
-Diese Gleichung ist nichts anderes als ein Eigenwertproblem für den Hamilton-Operator $\hat{H}$ (den Energieoperator). Hier ist $E$ der Energieeigenwert und $\psi$ ist die Wellenfunktion (Eigenzustand).
+Dies ist die zeitunabhängige Schrödinger-Gleichung und ein Eigenwertproblem des Hamiltonoperators $\hat{H}$. Für einen diskreten Eigenzustand ist $E$ der Energieeigenwert und $\psi$ der zugehörige Zustand. Die Schrödinger-Gleichung umfasst auch zeitabhängige Formen, die nicht einfach dieses Eigenwertproblem sind.
 
-Auch in der klassischen Physik, wie bei der Schwingungsanalyse von Brücken und Gebäuden oder in der Akustik, sind Eigenwerte unerlässlich, um "Eigenfrequenzen (Resonanzfrequenzen)" darzustellen, während Eigenvektoren "Schwingungsmoden (Formen des Schwankens)" darstellen. Während der Konstruktion wird eine Eigenwertanalyse durchgeführt, um sicherzustellen, dass bestimmte Eigenfrequenzen nicht mit den Frequenzen äußerer Kräfte (wie Wind oder Erdbeben) übereinstimmen, um ein Resonanzversagen zu verhindern.
+Für ungedämpfte freie Schwingungen einer Struktur löst man typischerweise ein verallgemeinertes Eigenwertproblem wie $K\phi=\omega^2M\phi$, mit Steifigkeitsmatrix $K$ und Massenmatrix $M$. Die Eigenwerte sind die Quadrate der natürlichen Kreisfrequenzen, die Eigenvektoren beschreiben die Schwingungsformen. Bei der Resonanzbewertung sind außerdem Einheiten, Dämpfung und Anregung zu berücksichtigen.
+
+## Geltungsbereich und Anwendungshinweise
+
+Existenz und Eigenschaften von Eigenwerten und Eigenvektoren hängen davon ab, ob der Vektorraum reell oder komplex ist. Eine Matrix ist nur dann diagonalisierbar, wenn sie so viele linear unabhängige Eigenvektoren wie ihre Dimension besitzt. PCA verwendet üblicherweise die symmetrische Kovarianzmatrix zentrierter Daten; ob Merkmale standardisiert werden, hängt von ihren Skalen ab. PageRank ist die stationäre Verteilung einer Wahrscheinlichkeits-Übergangsmatrix mit Dämpfung und Behandlung hängender Knoten, nicht der rohen Linkmatrix.
+
+Bei idealen Projektionsmessungen mit diskreten Ergebnissen sind die möglichen Ergebnisse Eigenwerte. Bei einem entarteten Ergebnis liegt der Zustand danach im zugehörigen Eigenraum und muss kein einzelner Eigenvektor sein. Für ungedämpfte Strukturschwingungen löst man typischerweise $K\phi=\omega^2 M\phi$; die Eigenwerte sind also quadrierte natürliche Kreisfrequenzen. NumPy garantiert keine Reihenfolge der Eigenwerte; ordne jeden Wert der gleich nummerierten Eigenvektorspalte zu.
 
 ## Fazit
 
@@ -230,3 +238,12 @@ Auf den ersten Blick mögen [Eigenwerte und Eigenvektoren](https://kenji.blog/de
 - **Eigenwert**: Der Skalierungsfaktor (Wichtigkeit, Energie, Frequenz usw.), der darstellt, wie sehr diese Richtung durch die Transformation gestreckt oder gestaucht wird.
 
 Wenn Sie dieses intuitive Bild im Hinterkopf behalten, werden Sie erkennen, dass die lineare Algebra nicht nur eine Liste von Berechnungsregeln ist, sondern eine extrem mächtige Sprache, um unsere komplexe Welt einfach zu beschreiben und ihre verborgenen Strukturen aufzudecken. Wenn Sie fortgeschrittenere Mathematik oder Algorithmen für maschinelles Lernen erlernen, werden diese grundlegenden Konzepte zu Ihren zuverlässigsten Waffen.
+
+## Quellen
+
+- [MIT OpenCourseWare: Diagonalization and powers of A](https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-22-diagonalization-and-powers-of-a/)
+- [NumPy: numpy.linalg.eig](https://numpy.org/doc/stable/reference/generated/numpy.linalg.eig.html)
+- [scikit-learn: PCA](https://scikit-learn.org/stable/modules/generated/sklearn.decomposition.PCA.html)
+- [Cornell: PageRank algorithm](https://pi.math.cornell.edu/~mec/Winter2009/RalucaRemus/Lecture3/lecture3.html)
+- [MIT OpenCourseWare: Frequencies and mode shapes](https://ocw.mit.edu/courses/res-2-002-finite-element-procedures-for-solids-and-structures-spring-2010/resources/lecture-12/)
+- [University of Glasgow: Introduction to Quantum Information](https://www.gla.ac.uk/media/Media_344957_smxx.pdf)

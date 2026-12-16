@@ -97,7 +97,7 @@ Escribir un programa eBPF desde cero en C e implementar el cargador requiere muc
 Por ejemplo, si desea monitorear los archivos que se están abriendo actualmente (llamada al sistema `openat`) en todo el sistema, puede lograrlo con un script de una línea como el siguiente utilizando bpftrace:
 
 ```bash
-sudo bpftrace -e 'tracepoint:syscalls:sys_enter_openat { printf("%s %s\n", comm, str(args->filename)); }'
+sudo bpftrace -e 'tracepoint:syscalls:sys_enter_openat { printf("%s %s\n", comm, str(args.filename)); }'
 ```
 Este script se compila internamente en un programa eBPF, se carga en el kernel y se ejecuta. El nombre del proceso (`comm`) y el nombre del archivo abierto se imprimen en tiempo real. El poder de eBPF es que este tipo de operación se puede realizar de forma segura sin un módulo del kernel.
 
@@ -125,8 +125,25 @@ En la actualidad, el ecosistema de eBPF se está expandiendo rápidamente. Grand
 - **Pixie:** Plataforma de observabilidad en Kubernetes para desarrolladores. Recopila automáticamente métricas, trazas y perfiles de aplicaciones sin modificar el código.
 - **Migración a Windows:** Bajo la Fundación eBPF, el proyecto "eBPF for Windows" está en marcha y se espera que en el futuro se convierta en una tecnología multiplataforma donde un programa eBPF común pueda ejecutarse no solo en Linux, sino también en el kernel de Windows.
 
+## Alcance práctico y limitaciones
+
+El Verifier mejora la seguridad al comprobar el programa según su tipo y versión del kernel, pero no evita absolutamente los fallos: siguen siendo posibles vulnerabilidades y errores de configuración, y los permisos varían según el hook. JIT depende de la configuración, la CPU y el tipo de programa; no siempre está habilitado. Puede usarse el intérprete y el rendimiento varía según la carga y la implementación. El acceso y la sincronización de los mapas también dependen de su tipo.
+
+kprobes tienen restricciones de conexión. Los tracepoints pueden cambiar entre versiones del kernel y no son una ABI estable, aunque suelen ser más mantenibles que las sondas de funciones internas. XDP ofrece modos nativo del controlador, genérico/SKB y descarga a hardware compatible, con capacidades y rendimiento distintos. Según el kernel y su configuración, Cilium puede implementar con eBPF partes del plano de datos, como el balanceo de servicios de Kubernetes; puede coexistir con iptables y no siempre sustituye todas sus reglas. Las funciones L7 pueden usar Envoy. eBPF for Windows es otra implementación, no garantiza que todos los programas Linux funcionen sin cambios.
+
 ## 7. Conclusión
 
 eBPF no es solo una función adicional, sino una tecnología de plataforma que cambia fundamentalmente la forma en que el kernel del sistema operativo interactúa con el espacio de usuario. Su capacidad para inyectar programas de forma dinámica sin comprometer la seguridad ni la estabilidad del kernel se ha convertido en una herramienta indispensable para el ajuste de rendimiento, la resolución detallada de problemas, el control avanzado de red y la implementación de seguridad Zero Trust.
 
 Con la evolución de las tecnologías cloud-native, el alcance de las aplicaciones de eBPF seguramente se ampliará aún más. Para los ingenieros interesados en los principios de funcionamiento profundo de Linux, aprender eBPF es una inversión muy valiosa que elevará su comprensión del sistema a un nivel superior.
+
+## Referencias
+
+- [Linux kernel: BPF verifier](https://docs.kernel.org/bpf/verifier.html)
+- [Linux kernel: BPF design Q&A](https://docs.kernel.org/6.18/bpf/bpf_design_QA.html)
+- [Linux kernel: BPF maps](https://docs.kernel.org/bpf/maps.html)
+- [bpftrace: file-open tracing example](https://github.com/bpftrace/bpftrace/blob/master/docs/tutorial_one_liners.md)
+- [Cilium: iptables usage](https://docs.cilium.io/en/stable/network/ebpf/iptables/)
+- [Cilium: Kubernetes without kube-proxy](https://docs.cilium.io/en/stable/network/kubernetes/kubeproxy-free/)
+- [Cilium: Envoy proxy](https://docs.cilium.io/en/stable/security/network/proxy/envoy/)
+- [eBPF for Windows](https://github.com/microsoft/ebpf-for-windows)

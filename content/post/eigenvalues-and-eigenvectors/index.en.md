@@ -12,7 +12,7 @@ tags: ["linear-algebra", "eigenvalue", "eigenvector", "math", "machine-learning"
 
 When learning linear algebra, the first hurdles many people face might be "matrix multiplication" or "determinants". However, beyond those lies the true source of linear algebra's immense power in modern science and engineering: **eigenvalues** and **eigenvectors**.
 
-From dimensionality reduction (PCA) in machine learning and the PageRank algorithm that powered Google's search engine, to the seismic design of buildings and the Schrödinger equation in quantum mechanics, eigenvalues and eigenvectors make an appearance everywhere. 
+From dimensionality reduction (PCA) and PageRank to structural vibration analysis and quantum mechanics, eigenvalues and eigenvectors are used in many fields. The matrices or operators and their interpretation differ by application.
 
 In this article, our goal is not just to follow the math formulas but to intuitively understand their "geometric meaning". We will comprehensively explain everything from practical calculation methods to real-world applications.
 
@@ -24,7 +24,7 @@ The operation $A\mathbf{v}$, where you multiply a vector $\mathbf{v}$ by a matri
 
 $$ \mathbf{v}' = A\mathbf{v} $$
 
-Generally, when you multiply a vector by a matrix, both its "direction" and "magnitude" change. However, no matter how the entire space is distorted, there may be special vectors whose **"direction does not change at all (or exactly reverses)"**. These are the **eigenvectors**. And the scale factor representing "how much it was stretched (or shrunk)" by the transformation is the **eigenvalue**.
+An eigenvector is nonzero and remains in the same one-dimensional subspace after transformation. Even a real matrix can have complex eigenvalues and eigenvectors, with no corresponding real eigenvector. The eigenvalue is the scale factor along the invariant line; a negative value reverses direction.
 
 Geometrically, when performing a linear transformation that stretches or rotates space, it is nothing more than the process of finding vectors that stay on the exact same line before and after the transformation.
 
@@ -148,11 +148,13 @@ print("Eigenvectors:\n", eigenvectors)
 #   [ 0.70710678  0.89442719]]
 ```
 
-NumPy's `np.linalg.eig` function returns normalized eigenvectors (with a length of 1). You can confirm they are scalar multiples of the vectors $\begin{pmatrix} 1 \\ 1 \end{pmatrix}$ and $\begin{pmatrix} 1 \\ -2 \end{pmatrix}$ we calculated by hand, meaning they point in the exact same directions.
+NumPy’s `np.linalg.eig` returns eigenvalues and a matrix whose columns are the corresponding normalized right eigenvectors. The order is not guaranteed, so pair each value with the column at the same index. Any nonzero scalar multiple spans the same eigenspace, so signs and scales may differ from a hand calculation.
 
 ## Matrix Diagonalization and Its Powerful Benefits
 
-One of the most important applications of eigenvalues and eigenvectors is **matrix [diagonalization](/en/p/diagonalization-and-jordan-normal-form/)**. [Diagonalization](/en/p/diagonalization-and-jordan-normal-form/) is the process of decomposing a complex matrix $A$ using an easily calculable diagonal matrix $D$ as follows:
+One of the most important applications of eigenvalues and eigenvectors is **matrix [diagonalization](/en/p/diagonalization-and-jordan-normal-form/)**. Diagonalization writes a matrix in terms of a diagonal matrix and an invertible eigenvector matrix when it has n linearly independent eigenvectors. Not every square matrix is diagonalizable. For this example,
+
+The factorization $A=PDP^{-1}$ holds only when $A$ is diagonalizable, meaning an $n\times n$ matrix has $n$ linearly independent eigenvectors.
 
 $$ A = P D P^{-1} $$
 
@@ -188,7 +190,7 @@ We have looked at the mathematical aspects so far, but these concepts serve as t
 
 In the fields of machine learning and data science, there is a technique called **Principal Component Analysis (PCA)** which compresses high-dimensional data (for example, image data with hundreds of pixels or large amounts of user behavior history) into a lower dimension that can be analyzed.
 
-In PCA, we calculate the eigenvalues and eigenvectors of the data's covariance matrix.
+In PCA, the usual procedure examines the covariance matrix of centered data, which is real symmetric. Its eigenvectors give principal directions and its eigenvalues give the variance along those directions. Components are selected in decreasing eigenvalue order. Feature scale affects the result, so whether to standardize features depends on the application.
 - **Eigenvector**: Represents the direction of the "new axis (principal component)" where the data's variance is maximized.
 - **Eigenvalue**: Represents the amount of variance (amount of information) of the data along that new axis.
 
@@ -208,19 +210,25 @@ flowchart TD
 
 During the dawn of the internet, the algorithm that propelled Google's search engine to the top of the world was **PageRank**. It represented the link structure between web pages as a massive matrix and mathematically modeled the idea that "pages linked from important pages are also important."
 
-Surprisingly, the "importance score" of each web page is precisely the **eigenvector corresponding to the largest eigenvalue of 1** for this giant link matrix (or transition probability matrix). Google's initial system was a massive iterative calculation engine dedicated to finding the eigenvector of a matrix with billions of dimensions.
+PageRank is the stationary distribution of a probability transition matrix (the Google matrix), adjusted to handle dangling nodes and include damping (teleportation); it is not simply the raw link matrix. Under this model, the PageRank vector is a probability eigenvector for eigenvalue 1 and can be approximated by iteration.
 
 ### 3. Quantum Mechanics and Physical Systems
 
-In the realm of physics, especially in quantum mechanics, observable physical quantities (such as energy and momentum) are represented as "Hermitian operators (matrices)". And the possible measurement values obtained by observation are the **eigenvalues** of that operator, and the state of the system after the measurement becomes the corresponding **eigenvector** (eigenstate).
+In the realm of physics, especially in quantum mechanics, observable physical quantities (such as energy and momentum) are represented as "Hermitian operators (matrices)". For an ideal projective measurement of an observable with a discrete spectrum, possible outcomes are its eigenvalues. With a degenerate eigenvalue, the post-measurement state lies in the corresponding eigenspace and need not be one particular eigenvector. Some observables have continuous spectra.
 
 The famous Schrödinger equation:
 
 $$ \hat{H}\psi = E\psi $$
 
-This equation is nothing more than an eigenvalue problem for the Hamiltonian $\hat{H}$ (the energy operator). Here, $E$ is the energy eigenvalue, and $\psi$ is the wave function (eigenstate).
+This is the time-independent Schrödinger equation, an eigenvalue problem for the Hamiltonian $\hat{H}$. For a discrete eigenstate, $E$ is the energy eigenvalue and $\psi$ is its state. The full Schrödinger equation also includes time-dependent forms that are not simply this eigenvalue problem.
 
-Also, in classical physics, such as vibration analysis of bridges and buildings, or in acoustics, eigenvalues are indispensable for representing "natural frequencies (resonance frequencies)", while eigenvectors represent "vibration modes (shapes of swaying)". During design, eigenvalue analysis is performed to ensure that specific natural frequencies do not match the frequencies of external forces (like wind or earthquakes) to prevent resonance failure.
+For undamped free vibration of a structure, one solves a generalized eigenvalue problem such as $K\phi=\omega^2M\phi$, with stiffness matrix $K$ and mass matrix $M$. The eigenvalues are squared natural angular frequencies, and eigenvectors are mode shapes. Frequency and resonance assessments also depend on units, damping, and forcing.
+
+## Scope and Application Notes
+
+The existence and properties of eigenvalues and eigenvectors depend on whether the vector space is real or complex. A matrix is diagonalizable only if it has as many linearly independent eigenvectors as its dimension. PCA usually uses the symmetric covariance matrix of centered data; whether to standardize depends on feature scales. PageRank is the stationary distribution of a probability transition matrix with damping and dangling-node handling, not the raw link matrix.
+
+For ideal projective measurements with discrete outcomes, results are eigenvalues, but a degenerate outcome leaves the state in its eigenspace and not necessarily in one eigenvector. Undamped structural vibration commonly solves $K\phi=\omega^2 M\phi$, so the eigenvalues are squared natural angular frequencies. NumPy does not guarantee eigenvalue order; match each value with the eigenvector in the same column.
 
 ## Conclusion
 
@@ -230,3 +238,12 @@ At first glance, eigenvalues and eigenvectors might seem like abstract mathemati
 - **Eigenvalue**: The scale factor (importance, energy, frequency, etc.) representing how much that direction is expanded or contracted by the transformation.
 
 By keeping this intuitive image in mind, you will come to see that linear algebra is not just a list of calculation rules, but an extremely powerful language for simply describing our complex world and uncovering its hidden structures. When learning more advanced mathematics or machine learning algorithms, these fundamental concepts will become your most reliable weapons.
+
+## References
+
+- [MIT OpenCourseWare: Diagonalization and powers of A](https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-22-diagonalization-and-powers-of-a/)
+- [NumPy: numpy.linalg.eig](https://numpy.org/doc/stable/reference/generated/numpy.linalg.eig.html)
+- [scikit-learn: PCA](https://scikit-learn.org/stable/modules/generated/sklearn.decomposition.PCA.html)
+- [Cornell: PageRank algorithm](https://pi.math.cornell.edu/~mec/Winter2009/RalucaRemus/Lecture3/lecture3.html)
+- [MIT OpenCourseWare: Frequencies and mode shapes](https://ocw.mit.edu/courses/res-2-002-finite-element-procedures-for-solids-and-structures-spring-2010/resources/lecture-12/)
+- [University of Glasgow: Introduction to Quantum Information](https://www.gla.ac.uk/media/Media_344957_smxx.pdf)

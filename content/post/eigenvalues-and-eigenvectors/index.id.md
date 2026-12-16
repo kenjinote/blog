@@ -154,6 +154,8 @@ Fungsi `np.linalg.eig` NumPy mengembalikan vektor eigen yang dinormalisasi (deng
 
 Salah satu aplikasi paling penting dari nilai eigen dan vektor eigen adalah **[diagonalisasi](/id/p/diagonalization-and-jordan-normal-form/) matriks**. [Diagonalisasi](/id/p/diagonalization-and-jordan-normal-form/) adalah proses mengurai matriks kompleks $A$ menggunakan matriks diagonal $D$ yang mudah dihitung sebagai berikut:
 
+Faktorisasi $A=PDP^{-1}$ hanya berlaku jika $A$ dapat didiagonalisasi, yaitu jika matriks $n\times n$ memiliki $n$ vektor eigen yang bebas linear.
+
 $$ A = P D P^{-1} $$
 
 Di sini, $P$ adalah matriks tempat vektor eigen disusun sebagai vektor kolom, dan $D$ adalah matriks diagonal dengan nilai eigen yang sesuai pada diagonalnya.
@@ -208,19 +210,25 @@ flowchart TD
 
 Di awal mula internet, algoritma yang mendorong mesin telusur Google ke puncak dunia adalah **PageRank**. Itu mewakili struktur tautan antar halaman web sebagai matriks besar dan secara matematis memodelkan gagasan bahwa "halaman yang ditautkan dari halaman penting juga penting."
 
-Secara mengejutkan, "skor penting" setiap halaman web tepatnya adalah **vektor eigen yang sesuai dengan nilai eigen terbesar 1** untuk matriks tautan raksasa (atau matriks probabilitas transisi) ini. Sistem awal Google adalah mesin perhitungan iteratif masif yang didedikasikan untuk menemukan vektor eigen matriks dengan miliaran dimensi.
+Dalam formulasi PageRank yang umum, hasilnya adalah distribusi stasioner dari matriks transisi Google, yang menangani simpul tanpa tautan keluar dan menyertakan damping (teleportasi). Hasil ini tidak diperoleh hanya dari matriks tautan mentah. Vektor PageRank adalah vektor eigen probabilitas untuk nilai eigen 1 dan dapat dihampiri dengan iterasi.
 
 ### 3. Mekanika Kuantum dan Sistem Fisika
 
-Di dunia fisika, terutama dalam mekanika kuantum, besaran fisika yang dapat diamati (seperti energi dan momentum) direpresentasikan sebagai "operator Hermitian (matriks)". Dan kemungkinan nilai pengukuran yang diperoleh melalui observasi adalah **nilai eigen** dari operator tersebut, dan keadaan sistem setelah pengukuran menjadi **vektor eigen** (keadaan eigen) yang sesuai.
+Dalam mekanika kuantum, observabel seperti energi dan momentum direpresentasikan oleh operator Hermitian (self-adjoint). Pada pengukuran proyektif ideal untuk observabel dengan spektrum diskret, hasil yang mungkin adalah nilai eigennya. Jika terjadi degenerasi, keadaan setelah pengukuran berada dalam eigenspace yang sesuai dan tidak harus berupa satu vektor eigen tertentu. Beberapa observabel juga memiliki spektrum kontinu.
 
 Persamaan Schrödinger yang terkenal:
 
 $$ \hat{H}\psi = E\psi $$
 
-Persamaan ini tidak lain adalah masalah nilai eigen untuk Hamiltonian $\hat{H}$ (operator energi). Di sini, $E$ adalah nilai eigen energi, dan $\psi$ adalah fungsi gelombang (keadaan eigen).
+Ini adalah persamaan Schrödinger tak bergantung waktu, yaitu masalah nilai eigen untuk Hamiltonian $\hat{H}$. Untuk keadaan eigen diskret, $E$ adalah nilai eigen energi dan $\psi$ adalah keadaan yang bersesuaian. Persamaan Schrödinger lengkap juga mencakup bentuk bergantung waktu yang bukan sekadar masalah nilai eigen ini.
 
-Selain itu, dalam fisika klasik, seperti analisis getaran jembatan dan bangunan, atau dalam akustik, nilai eigen sangat diperlukan untuk merepresentasikan "frekuensi alami (frekuensi resonansi)", sedangkan vektor eigen mewakili "mode getaran (bentuk ayunan)". Selama perancangan, analisis nilai eigen dilakukan untuk memastikan bahwa frekuensi alami tertentu tidak cocok dengan frekuensi gaya eksternal (seperti angin atau gempa bumi) untuk mencegah kegagalan resonansi.
+Untuk getaran bebas tak teredam pada suatu struktur, biasanya diselesaikan masalah nilai eigen tergeneralisasi seperti $K\phi=\omega^2M\phi$, dengan $K$ sebagai matriks kekakuan dan $M$ sebagai matriks massa. Nilai eigennya adalah kuadrat frekuensi sudut alami dan vektor eigennya menggambarkan bentuk modus. Penilaian frekuensi serta resonansi juga bergantung pada satuan, redaman, dan gaya eksitasi.
+
+## Cakupan dan Catatan Penerapan
+
+Keberadaan dan sifat nilai eigen serta vektor eigen bergantung pada apakah ruang vektornya real atau kompleks. Matriks hanya dapat didiagonalisasi jika memiliki sebanyak dimensinya vektor eigen yang bebas linear. PCA biasanya memakai matriks kovarians simetris dari data yang telah dipusatkan; standardisasi bergantung pada skala fitur. PageRank adalah distribusi stasioner dari matriks transisi probabilitas yang memakai damping dan penanganan dangling node, bukan matriks tautan mentah.
+
+Pada pengukuran proyektif ideal dengan hasil diskret, hasil yang mungkin adalah nilai eigen; jika terjadi degenerasi, keadaan setelah pengukuran berada dalam eigenspace terkait dan belum tentu satu vektor eigen tertentu. Getaran struktur bebas tanpa redaman umumnya menyelesaikan $K\phi=\omega^2 M\phi$, sehingga nilai eigennya adalah kuadrat frekuensi sudut alami. NumPy tidak menjamin urutan nilai eigen; cocokkan tiap nilai dengan kolom vektor eigen bernomor sama.
 
 ## Kesimpulan
 
@@ -230,3 +238,12 @@ Sekilas, nilai eigen dan vektor eigen mungkin tampak seperti teka-teki matematik
 - **Nilai eigen**: Faktor skala (kepentingan, energi, frekuensi, dll.) yang mewakili seberapa banyak arah itu ditarik atau disusutkan oleh transformasi.
 
 Dengan mengingat gambaran intuitif ini, Anda akan melihat bahwa aljabar linier bukan sekadar daftar aturan perhitungan, melainkan bahasa yang sangat kuat untuk menggambarkan dunia kita yang kompleks secara sederhana dan mengungkap strukturnya yang tersembunyi. Saat mempelajari matematika yang lebih maju atau algoritma pembelajaran mesin, konsep fundamental ini akan menjadi senjata Anda yang paling andal.
+
+## Referensi
+
+- [MIT OpenCourseWare: Diagonalization and powers of A](https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-22-diagonalization-and-powers-of-a/)
+- [NumPy: numpy.linalg.eig](https://numpy.org/doc/stable/reference/generated/numpy.linalg.eig.html)
+- [scikit-learn: PCA](https://scikit-learn.org/stable/modules/generated/sklearn.decomposition.PCA.html)
+- [Cornell: PageRank algorithm](https://pi.math.cornell.edu/~mec/Winter2009/RalucaRemus/Lecture3/lecture3.html)
+- [MIT OpenCourseWare: Frequencies and mode shapes](https://ocw.mit.edu/courses/res-2-002-finite-element-procedures-for-solids-and-structures-spring-2010/resources/lecture-12/)
+- [University of Glasgow: Introduction to Quantum Information](https://www.gla.ac.uk/media/Media_344957_smxx.pdf)

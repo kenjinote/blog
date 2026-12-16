@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "article": "post/eigenvalues-and-eigenvectors",
+  "status": "full_scope_ai_review_integrated_unpublished",
+  "updatedAt": "2026-12-16",
+  "reviewer": "Codex (AI)",
+  "source": "post/eigenvalues-and-eigenvectors/index.md",
+  "sourceHash": "410fb60c37e662c09da728207a7ec41475c0aae695cef453062474b44f645a7c",
+  "translationsAvailable": [
+    "post/eigenvalues-and-eigenvectors/index.ar.md",
+    "post/eigenvalues-and-eigenvectors/index.de.md",
+    "post/eigenvalues-and-eigenvectors/index.en.md",
+    "post/eigenvalues-and-eigenvectors/index.es.md",
+    "post/eigenvalues-and-eigenvectors/index.fr.md",
+    "post/eigenvalues-and-eigenvectors/index.hi.md",
+    "post/eigenvalues-and-eigenvectors/index.id.md",
+    "post/eigenvalues-and-eigenvectors/index.ko.md",
+    "post/eigenvalues-and-eigenvectors/index.pt.md",
+    "post/eigenvalues-and-eigenvectors/index.ru.md",
+    "post/eigenvalues-and-eigenvectors/index.zh-cn.md",
+    "post/eigenvalues-and-eigenvectors/index.zh-tw.md"
+  ],
+  "translationsReviewedByAI": [
+    "post/eigenvalues-and-eigenvectors/index.ar.md",
+    "post/eigenvalues-and-eigenvectors/index.de.md",
+    "post/eigenvalues-and-eigenvectors/index.en.md",
+    "post/eigenvalues-and-eigenvectors/index.es.md",
+    "post/eigenvalues-and-eigenvectors/index.fr.md",
+    "post/eigenvalues-and-eigenvectors/index.hi.md",
+    "post/eigenvalues-and-eigenvectors/index.id.md",
+    "post/eigenvalues-and-eigenvectors/index.ko.md",
+    "post/eigenvalues-and-eigenvectors/index.pt.md",
+    "post/eigenvalues-and-eigenvectors/index.ru.md",
+    "post/eigenvalues-and-eigenvectors/index.zh-cn.md",
+    "post/eigenvalues-and-eigenvectors/index.zh-tw.md"
+  ],
+  "translationsRecorded": [
+    "post/eigenvalues-and-eigenvectors/index.ar.md",
+    "post/eigenvalues-and-eigenvectors/index.de.md",
+    "post/eigenvalues-and-eigenvectors/index.en.md",
+    "post/eigenvalues-and-eigenvectors/index.es.md",
+    "post/eigenvalues-and-eigenvectors/index.fr.md",
+    "post/eigenvalues-and-eigenvectors/index.hi.md",
+    "post/eigenvalues-and-eigenvectors/index.id.md",
+    "post/eigenvalues-and-eigenvectors/index.ko.md",
+    "post/eigenvalues-and-eigenvectors/index.pt.md",
+    "post/eigenvalues-and-eigenvectors/index.ru.md",
+    "post/eigenvalues-and-eigenvectors/index.zh-cn.md",
+    "post/eigenvalues-and-eigenvectors/index.zh-tw.md"
+  ],
+  "evidence": "docs/translation-review/post/eigenvalues-and-eigenvectors/review.json",
+  "scope": "日本語原文と12翻訳の本文全体を比較し、意味・専門用語・20表示数式・Python例・Mermaidフェンス・内部リンクと共通参考資料を照合。",
+  "validation": [
+    "全13版の20表示数式が一致。Python例13件を実行し、固有値/固有ベクトル対応を確認。",
+    "内部リンクはすべて存在する翻訳先へ解決。参考URL6件が13版で一致。",
+    "隔離Hugo build成功。対象13 HTMLでcanonical各1件、hreflang各14件（重複なし、参照先解決）。",
+    "git diff --check通過。"
+  ],
+  "remaining": [
+    "ネイティブ話者校閲",
+    "Mermaid図のブラウザ視覚確認",
+    "外部リンク全件の到達性crawl",
+    "全サイト本番build",
+    "公開および公開後確認"
+  ],
+  "buildEvidence": "docs/translation-review/post/eigenvalues-and-eigenvectors/render-2026-12-16.json"
+}

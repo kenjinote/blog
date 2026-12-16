@@ -1,0 +1,66 @@
+{
+  "version": 1,
+  "article": "post/edge-computing-iot-architecture",
+  "status": "full_scope_ai_review_integrated_unpublished",
+  "updatedAt": "2026-12-16",
+  "reviewer": "Codex (AI)",
+  "source": "post/edge-computing-iot-architecture/index.md",
+  "sourceHash": "ba30d69d2fd9aad99ef3240288a7af1b9642899d47afab35a291c4065e44db98",
+  "translationsAvailable": [
+    "post/edge-computing-iot-architecture/index.ar.md",
+    "post/edge-computing-iot-architecture/index.de.md",
+    "post/edge-computing-iot-architecture/index.en.md",
+    "post/edge-computing-iot-architecture/index.es.md",
+    "post/edge-computing-iot-architecture/index.fr.md",
+    "post/edge-computing-iot-architecture/index.hi.md",
+    "post/edge-computing-iot-architecture/index.id.md",
+    "post/edge-computing-iot-architecture/index.ko.md",
+    "post/edge-computing-iot-architecture/index.pt.md",
+    "post/edge-computing-iot-architecture/index.ru.md",
+    "post/edge-computing-iot-architecture/index.zh-cn.md",
+    "post/edge-computing-iot-architecture/index.zh-tw.md"
+  ],
+  "translationsReviewedByAI": [
+    "post/edge-computing-iot-architecture/index.ar.md",
+    "post/edge-computing-iot-architecture/index.de.md",
+    "post/edge-computing-iot-architecture/index.en.md",
+    "post/edge-computing-iot-architecture/index.es.md",
+    "post/edge-computing-iot-architecture/index.fr.md",
+    "post/edge-computing-iot-architecture/index.hi.md",
+    "post/edge-computing-iot-architecture/index.id.md",
+    "post/edge-computing-iot-architecture/index.ko.md",
+    "post/edge-computing-iot-architecture/index.pt.md",
+    "post/edge-computing-iot-architecture/index.ru.md",
+    "post/edge-computing-iot-architecture/index.zh-cn.md",
+    "post/edge-computing-iot-architecture/index.zh-tw.md"
+  ],
+  "translationsRecorded": [
+    "post/edge-computing-iot-architecture/index.ar.md",
+    "post/edge-computing-iot-architecture/index.de.md",
+    "post/edge-computing-iot-architecture/index.en.md",
+    "post/edge-computing-iot-architecture/index.es.md",
+    "post/edge-computing-iot-architecture/index.fr.md",
+    "post/edge-computing-iot-architecture/index.hi.md",
+    "post/edge-computing-iot-architecture/index.id.md",
+    "post/edge-computing-iot-architecture/index.ko.md",
+    "post/edge-computing-iot-architecture/index.pt.md",
+    "post/edge-computing-iot-architecture/index.ru.md",
+    "post/edge-computing-iot-architecture/index.zh-cn.md",
+    "post/edge-computing-iot-architecture/index.zh-tw.md"
+  ],
+  "evidence": "docs/translation-review/post/edge-computing-iot-architecture/review.json",
+  "scope": "日本語原文と12翻訳の意味・用語・図・参考リンクを比較。代表的な不正確な一般化を修正し、全言語に適用範囲の注意書きを追加。",
+  "validation": [
+    "13版でH2=9/H3=6、Mermaid1点、参考URL6件同一を確認。",
+    "隔離Hugo production build成功。13ページでcanonical 1件/hreflang14件（重複なし、解決先存在）を確認。",
+    "git diff --check通過。"
+  ],
+  "remaining": [
+    "ネイティブ話者校閲",
+    "ブラウザでの図の視覚確認",
+    "全外部URLの網羅的到達性検査",
+    "全サイト本番build",
+    "公開・公開後確認"
+  ],
+  "buildEvidence": "docs/translation-review/post/edge-computing-iot-architecture/render-2026-12-16.json"
+}

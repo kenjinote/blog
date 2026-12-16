@@ -106,3 +106,20 @@ graph TD
 एज कंप्यूटिंग क्लाउड की जगह नहीं ले रहा है; बल्कि, क्लाउड के मूल्य को अधिकतम करने के लिए यह एक अनिवार्य भागीदार है। बड़ी मात्रा में कम मूल्य वाले कच्चे डेटा को एज पर फ़िल्टर किया जाता है, और रीयल-टाइम निर्णय स्थानीय रूप से लिए जाते हैं। फिर, क्लाउड दीर्घकालिक अंतर्दृष्टि (इनसाइट्स) निकालने और संपूर्ण सिस्टम को ऑर्केस्ट्रेट करने की जिम्मेदारी लेता है।
 
 यह 'जिम्मेदारियों का वितरण' एकमात्र ऐसा टिकाऊ (सस्टेनेबल) आर्किटेक्चर है जो भविष्य के उस IoT समाज का समर्थन करेगा जहाँ सैकड़ों अरबों उपकरण जुड़े होंगे। आने वाले युग में, सॉफ्टवेयर इंजीनियरों और आर्किटेक्ट्स के लिए यह अत्यधिक आवश्यक है कि वे क्लाउड-ओनली (केवल क्लाउड) मानसिकता से बाहर आएं और पूरे सिस्टम में इष्टतम डेटा प्रवाह और प्रोसेसिंग प्लेसमेंट को डिज़ाइन करने का दृष्टिकोण अपनाएं।
+
+## परिनियोजन उपयोग के मामले पर निर्भर है
+
+डिवाइसों की संख्या, वाहन-डेटा की मात्रा या cloud round-trip latency के लिए कोई सार्वभौमिक आँकड़ा नहीं है; ये sensor settings, network path, compression, congestion और processing पर निर्भर करते हैं। Shannon theorem आदर्शीकृत मान्यताओं के अंतर्गत channel की सैद्धांतिक क्षमता बताता है; यह वास्तविक नेटवर्क के ध्वस्त होने की भविष्यवाणी नहीं करता।
+
+GDPR EEA के बाहर व्यक्तिगत डेटा स्थानांतरण पर शर्तें लगाता है, लेकिन adequacy decisions और उचित safeguards जैसे उपाय उपलब्ध हैं; यह पूर्ण प्रतिबंध नहीं है। Local storage से device theft या कमजोर सुरक्षा अपने-आप नहीं रुकती। Wireless communication और computation की ऊर्जा तुलना device, radio और duty cycle पर निर्भर करती है।
+
+Edge और fog की परिभाषाएँ तथा सीमाएँ अलग frameworks में बदलती हैं। TinyML की ऊर्जा खपत device और model पर निर्भर है, और voice assistant का पूरा processing हमेशा device पर नहीं रहता। Training और inference कहाँ हों, यह workload के अनुसार तय करें; कुछ प्रणालियों के लिए centralized cloud बेहतर है।
+
+## संदर्भ
+
+- [IETF RFC 9556: IoT Edge Challenges and Functions](https://www.rfc-editor.org/rfc/rfc9556.html)
+- [NIST SP 500-325: Fog Computing Conceptual Model](https://csrc.nist.gov/pubs/sp/500/325/final)
+- [European Data Protection Board: International data transfers](https://www.edpb.europa.eu/sme/be-compliant/international-data-transfers_en)
+- [ITU-T L.1341 (2025): Energy efficiency in intelligent IoT platforms](https://www.itu.int/epublications/publication/itu-t-l-1341-2025-12-functional-requirements-for-energy-efficiency-in-intelligent-internet-of-things-platforms)
+- [Arm Learning Paths: Edge AI overview](https://learn.arm.com/learning-paths/embedded-and-microcontrollers/edge/overview/)
+- [AWS: What is edge inference?](https://aws.amazon.com/what-is/edge-inference/)

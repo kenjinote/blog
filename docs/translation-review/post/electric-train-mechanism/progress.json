@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "article": "post/electric-train-mechanism",
+  "status": "full_scope_ai_review_integrated_unpublished",
+  "updatedAt": "2026-12-16",
+  "reviewer": "Codex (AI)",
+  "source": "post/electric-train-mechanism/index.md",
+  "sourceHash": "2415973bedbbf3f3fd5859cbe6989af389a4219d9dcfa5ad65660167b70b7812",
+  "translationsAvailable": [
+    "post/electric-train-mechanism/index.ar.md",
+    "post/electric-train-mechanism/index.de.md",
+    "post/electric-train-mechanism/index.en.md",
+    "post/electric-train-mechanism/index.es.md",
+    "post/electric-train-mechanism/index.fr.md",
+    "post/electric-train-mechanism/index.hi.md",
+    "post/electric-train-mechanism/index.id.md",
+    "post/electric-train-mechanism/index.ko.md",
+    "post/electric-train-mechanism/index.pt.md",
+    "post/electric-train-mechanism/index.ru.md",
+    "post/electric-train-mechanism/index.zh-cn.md",
+    "post/electric-train-mechanism/index.zh-tw.md"
+  ],
+  "translationsReviewedByAI": [
+    "post/electric-train-mechanism/index.ar.md",
+    "post/electric-train-mechanism/index.de.md",
+    "post/electric-train-mechanism/index.en.md",
+    "post/electric-train-mechanism/index.es.md",
+    "post/electric-train-mechanism/index.fr.md",
+    "post/electric-train-mechanism/index.hi.md",
+    "post/electric-train-mechanism/index.id.md",
+    "post/electric-train-mechanism/index.ko.md",
+    "post/electric-train-mechanism/index.pt.md",
+    "post/electric-train-mechanism/index.ru.md",
+    "post/electric-train-mechanism/index.zh-cn.md",
+    "post/electric-train-mechanism/index.zh-tw.md"
+  ],
+  "translationsRecorded": [
+    "post/electric-train-mechanism/index.ar.md",
+    "post/electric-train-mechanism/index.de.md",
+    "post/electric-train-mechanism/index.en.md",
+    "post/electric-train-mechanism/index.es.md",
+    "post/electric-train-mechanism/index.fr.md",
+    "post/electric-train-mechanism/index.hi.md",
+    "post/electric-train-mechanism/index.id.md",
+    "post/electric-train-mechanism/index.ko.md",
+    "post/electric-train-mechanism/index.pt.md",
+    "post/electric-train-mechanism/index.ru.md",
+    "post/electric-train-mechanism/index.zh-cn.md",
+    "post/electric-train-mechanism/index.zh-tw.md"
+  ],
+  "evidence": "docs/translation-review/post/electric-train-mechanism/review.json",
+  "scope": "日本語原文と12翻訳の本文全体を比較。意味・用語・電力系統/車上変換・制動条件・Mermaid図・リンクを照合。",
+  "validation": [
+    "日本語/英語の主張を方式差と受電条件に即して修正し、全翻訳に同じ制限事項を追記。",
+    "ブレーキ段落を各言語で書き換え、回生の受電可否、抵抗器での散逸、摩擦制動との併用、ブレーキ方式の車両差を明記。",
+    "H2=7/H3=4、Mermaid1点、参考URL6件が13版で一致。git diff --check通過。",
+    "隔離Hugo build成功。対象13 HTMLでcanonical各1件、hreflang各14件（重複なし、参照先解決）。"
+  ],
+  "remaining": [
+    "ネイティブ話者校閲",
+    "Mermaid図のブラウザ視覚確認",
+    "外部URL全件の到達性crawl",
+    "全サイト本番build",
+    "公開および公開後確認"
+  ],
+  "buildEvidence": "docs/translation-review/post/electric-train-mechanism/render-2026-12-16.json"
+}

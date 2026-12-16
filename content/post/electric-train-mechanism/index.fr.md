@@ -56,16 +56,34 @@ De plus, afin de ne pas transmettre directement les vibrations du moteur à l'es
 Pour un train, il est non seulement important de rouler, mais surtout de s'arrêter de manière sûre et fiable. Les trains modernes s'arrêtent principalement en coordonnant deux types de freins.
 
 ### Frein par récupération (frein électrique)
-Si on applique de l'électricité à un moteur, il devient une "force motrice", mais à l'inverse, s'il est tourné par une force externe, il devient un "générateur". Le freinage par récupération utilise ce principe.
-Lors du freinage, la commande de l'onduleur est inversée et le moteur est tourné par la force de rotation des roues pour générer de l'électricité. Comme une grande énergie (résistance) est nécessaire pour produire de l'électricité, cela agit comme une force de freinage. De plus, l'électricité générée ici est renvoyée à la caténaire et réutilisée comme force motrice pour d'autres trains circulant à proximité. Cela permet de réaliser d'importantes économies d'énergie.
+
+Au freinage, le moteur de traction fonctionne comme un générateur. Son couple électromagnétique s’oppose à la rotation et ralentit le train, en convertissant une partie de l’énergie cinétique en électricité. Celle-ci peut être renvoyée au réseau et utilisée si celui-ci peut l’absorber ; sinon, elle peut être dissipée dans des résistances ou complétée par le freinage par friction. Les économies dépendent du train et de son exploitation.
 
 ### Frein pneumatique (frein à friction)
-À l'instar des freins à disque des automobiles, il s'agit d'un frein physique qui arrête le train par friction en pressant des mâchoires de frein contre les roues ou les disques. Les freins à récupération perdant leur efficacité lorsque la vitesse diminue drastiquement, ce frein pneumatique s'active juste avant l'arrêt ou en cas d'urgence.
 
-Dans les trains récents, un "contrôle retardé" est courant, où un ordinateur calcule instantanément le rapport entre le frein à récupération et le frein pneumatique pour créer automatiquement la force de freinage optimale.
+Les freins par friction ralentissent le train en pressant des plaquettes ou des sabots contre les roues ou les disques. Certains trains utilisent des freins pneumatiques ou électropneumatiques, mais l’équipement varie selon le véhicule. La capacité du freinage électrique à basse vitesse et le maintien à l’arrêt varient également. Les freins par friction complètent le freinage électrique si nécessaire.
+
+Certains trains coordonnent le freinage électrique et le freinage par friction selon la décélération demandée et la capacité de récupération disponible. La stratégie, la terminologie et la priorité donnée à la récupération dépendent du véhicule.
+
+## Variations selon le système et l’exploitation
+
+Les descriptions précédentes sont des exemples, pas des règles universelles. La tension de ligne et la captation du courant varient selon le pays et la ligne ; on trouve notamment 1,5 kV continu et 15 ou 25 kV alternatif. Sur une ligne alimentée en alternatif, des transformateurs et convertisseurs embarqués créent généralement un bus continu avant que l’onduleur de traction n’alimente le moteur. Le circuit exact dépend du train et de l’alimentation.
+
+La vitesse synchrone du champ d’un moteur asynchrone dépend de la fréquence et du nombre de pôles ; le glissement influe aussi sur la vitesse du rotor et le couple. Le contrôle tension/fréquence est courant dans une plage de fonctionnement, mais ne décrit pas à lui seul la commande du couple. Certains trains utilisent des composants SiC ; leur adoption et les économies dépendent du véhicule et de son cycle d’exploitation. Les engrenages et accouplements varient aussi. Les architectures sans balais réduisent l’entretien des balais et collecteurs, mais ne rendent pas l’équipement de traction sans entretien. Le GaN ne doit pas être considéré comme un choix standard des onduleurs de traction ferroviaire.
+
+La restitution et l’utilisation de l’énergie régénérée dépendent de la capacité du réseau à l’absorber, des charges proches, du stockage ou de sous-stations réversibles. Sans débouché, des résistances peuvent dissiper l’énergie en chaleur. Le freinage électrique à basse vitesse, son dosage avec les freins à friction et les équipements pneumatiques diffèrent selon les trains.
 
 ## Résumé
 
-Les trains que nous utilisons de manière occasionnelle fonctionnent grâce à la combinaison de plusieurs technologies de pointe : "captage de courant par pantographe", "contrôle précis de la puissance via un onduleur VVVF utilisant des semi-conducteurs de puissance", "conversion de puissance par un moteur à courant alternatif hautement efficace et des engrenages", et "freinage par récupération qui ne gaspille pas l'énergie".
+Les trains alimentés par ligne aérienne associent captage du courant, conversion de puissance, moteurs de traction, engrenages et freins électriques et par friction. Leur configuration varie selon le train et la ligne ; la quantité d’énergie de freinage récupérable dépend de l’alimentation et de l’exploitation.
 
 Ces technologies continuent d'évoluer aujourd'hui, et le défi des ingénieurs se poursuit vers la réalisation d'un système de transport ultime, plus silencieux, plus confortable et plus respectueux de l'environnement.
+
+## References
+
+- [Federal Railroad Administration: Cost and Benefit Risk Framework for Modern Railway Electrification Options](https://railroads.dot.gov/sites/fra.dot.gov/files/2025-01/CB%20Framework%20Rail%20Electrification%20Options.pdf)
+- [JRTR: Railway Electric Power Feeding Systems](https://www.ejrcf.or.jp/jrtr/jrtr16/f48_technology.html)
+- [Control Strategies for Induction Motors in Railway Traction Applications](https://www.mdpi.com/1996-1073/13/3/700)
+- [IEEJ: Analysis of Energy-Saving Effect for Applying a SiC Switching Device to Inverters for Railway Vehicles Drives](https://doi.org/10.1541/ieejjia.22008551)
+- [UNECE: Innovation for Sustainable Inland Transport](https://unece.org/sites/default/files/2023-10/ECE-TRANS-SC.2-2023-10e%20%281%29.pdf)
+- [Toyo Denki: Driving Gear Unit/Coupling](https://www.toyodenki.co.jp/english/product/railway/gear.html)

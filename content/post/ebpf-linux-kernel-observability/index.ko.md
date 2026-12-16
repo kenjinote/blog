@@ -97,7 +97,7 @@ eBPF 프로그램을 처음부터 C 언어로 작성하고 로더를 구현하�
 예를 들어, 시스템 전체에서 현재 열려 있는 파일(`openat` 시스템 콜)을 감시하고 싶을 경우, bpftrace를 사용하면 다음과 같은 1줄짜리 스크립트로 구현할 수 있습니다.
 
 ```bash
-sudo bpftrace -e 'tracepoint:syscalls:sys_enter_openat { printf("%s %s\n", comm, str(args->filename)); }'
+sudo bpftrace -e 'tracepoint:syscalls:sys_enter_openat { printf("%s %s\n", comm, str(args.filename)); }'
 ```
 이 스크립트는 내부적으로 eBPF 프로그램으로 컴파일되어 커널에 로드되고 실행됩니다. 프로세스 이름(`comm`)과 열려 있는 파일 이름이 실시간으로 출력됩니다. 이만한 조작을 커널 모듈 없이 안전하게 할 수 있는 것이 eBPF의 위력입니다.
 
@@ -125,8 +125,25 @@ DDoS 공격 방어나 초고속 로드 밸런서 개발에 이용되고 있습�
 - **Pixie:** 개발자를 위한 Kubernetes 옵저버빌리티 플랫폼. 코드를 변경하지 않고 애플리케이션의 메트릭, 트레이스, 프로필을 자동으로 수집합니다.
 - **Windows로의 이식:** eBPF Foundation 주도로 'eBPF for Windows' 프로젝트가 진행되고 있으며, 미래에는 Linux뿐만 아니라 Windows 커널 위에서도 공통된 eBPF 프로그램이 동작하는 크로스 플랫폼 기술이 될 것으로 기대되고 있습니다.
 
+## 실제 적용 범위와 한계
+
+Verifier는 프로그램 유형과 커널 버전의 규칙에 따라 프로그램을 검사해 안전성을 높이지만 시스템 장애를 절대적으로 막지는 않습니다. 커널 취약점과 설정 오류는 여전히 가능하고 필요한 권한도 hook에 따라 다릅니다. JIT는 커널 설정, CPU 지원, 프로그램 유형에 따라 달라 항상 활성화되는 것은 아닙니다. 인터프리터가 사용될 수 있으며 성능은 구현과 작업 부하에 따라 다릅니다. Map 접근과 동기화도 Map 종류에 따라 달라집니다.
+
+kprobes의 부착 위치에는 제한이 있습니다. Tracepoint도 커널 버전 사이에 바뀔 수 있어 안정된 ABI가 아니며, 내부 함수 probe보다 유지 관리가 쉬운 경우가 많아도 호환성을 확인해야 합니다. XDP는 네이티브 드라이버, generic/SKB, 지원 하드웨어 offload 모드를 제공하며 성능과 기능이 다릅니다. 커널과 설정에 따라 Cilium은 Kubernetes 서비스 로드 밸런싱 같은 datapath 일부를 eBPF로 처리할 수 있고 iptables와 공존할 수 있습니다. L7 기능에는 Envoy를 사용할 수 있습니다. eBPF for Windows는 별도 구현이며 모든 Linux 프로그램의 무수정 호환을 뜻하지 않습니다.
+
 ## 7. 요약
 
 eBPF는 단순한 기능 추가가 아니라, OS 커널과 사용자 공간의 관계를 근본부터 바꾸는 플랫폼 기술입니다. 커널의 안전성과 안정성을 해치지 않으면서 프로그램을 동적으로 주입할 수 있는 구조는 퍼포먼스 튜닝, 상세한 트러블슈팅, 고도의 네트워크 제어, 그리고 제로 트러스트 보안 구현에 있어 이제 없어서는 안 될 도구가 되었습니다.
 
 클라우드 네이티브 기술의 진화와 함께 eBPF의 응용 범위는 더욱 넓어질 것입니다. Linux의 깊은 동작 원리에 관심이 있는 엔지니어에게 eBPF를 배우는 것은 시스템에 대한 이해를 한 단계 더 높은 수준으로 끌어올리는 매우 의미 있는 투자가 될 것입니다.
+
+## 참고 자료
+
+- [Linux kernel: BPF verifier](https://docs.kernel.org/bpf/verifier.html)
+- [Linux kernel: BPF design Q&A](https://docs.kernel.org/6.18/bpf/bpf_design_QA.html)
+- [Linux kernel: BPF maps](https://docs.kernel.org/bpf/maps.html)
+- [bpftrace: file-open tracing example](https://github.com/bpftrace/bpftrace/blob/master/docs/tutorial_one_liners.md)
+- [Cilium: iptables usage](https://docs.cilium.io/en/stable/network/ebpf/iptables/)
+- [Cilium: Kubernetes without kube-proxy](https://docs.cilium.io/en/stable/network/kubernetes/kubeproxy-free/)
+- [Cilium: Envoy proxy](https://docs.cilium.io/en/stable/security/network/proxy/envoy/)
+- [eBPF for Windows](https://github.com/microsoft/ebpf-for-windows)

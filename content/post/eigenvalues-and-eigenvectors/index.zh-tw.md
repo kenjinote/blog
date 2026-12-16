@@ -154,9 +154,11 @@ NumPy的 `np.linalg.eig` 函式返回的是標準化（長度為1）後的特徵
 
 特徵值和特徵向量最重要的應用之一是 **矩陣的[對角化](/zh-tw/p/diagonalization-and-jordan-normal-form/)**。[對角化](/zh-tw/p/diagonalization-and-jordan-normal-form/)是指將一個複雜的矩陣 $A$ 利用一個容易計算的對角矩陣 $D$ 分解為如下形式：
 
+只有當$A$可對角化時，分解$A=PDP^{-1}$才成立；也就是說，$n\times n$矩陣必須有$n$個線性獨立的特徵向量。
+
 $$ A = P D P^{-1} $$
 
-其中，$P$ 是將特徵向量作為行向量排列成的矩陣，而 $D$ 是以對應的特徵值作為對角線元素的對角矩陣。
+其中，$P$ 是將特徵向量作為列向量排列成的矩陣，而 $D$ 是以對應的特徵值作為對角線元素的對角矩陣。
 
 使用之前的例子：
 
@@ -208,19 +210,25 @@ flowchart TD
 
 在網際網路黎明期，將Google搜尋引擎推向世界第一的正是 **PageRank** 演算法。該演算法將網頁間的連結結構表示為一個巨大的矩陣，並將「被重要網頁連結的網頁也是重要的」這一思想用數學模型表達出來。
 
-令人驚訝的是，每個網頁的「重要性分數」，恰恰就是這個巨大連結矩陣（或狀態轉移機率矩陣）中 **最大特徵值 1 所對應的特徵向量**。Google早期的系統，本質上就是一個用來求解具有數十億維度的巨型矩陣特徵向量的巨大迭代計算系統。
+在常見的PageRank表述中，PageRank是Google轉移矩陣的穩態分布；該矩陣會處理沒有外連結的節點，並包含阻尼（隨機跳轉），因此不能只由原始連結矩陣直接得出。PageRank向量是特徵值1對應的機率特徵向量，可以透過反覆計算近似求得。
 
 ### 3. 量子力學與物理系統
 
-在物理學世界中，尤其是在量子力學裡，可觀測的物理量（如能量、動量等）都被表示為「厄米算符（矩陣）」。而透過觀測可能得到的測量值，正是該算符的 **特徵值**，測量後系統的狀態則會塌縮為對應的 **特徵向量**（本徵態）。
+在量子力學中，能量和動量等可觀測量由厄米（自伴）算符表示。 對於具有離散譜的可觀測量，理想投影測量的可能結果是其特徵值。若存在簡併，測量後的狀態屬於相應的特徵子空間，不一定是某一個特定的特徵向量。有些可觀測量也具有連續譜。
 
 著名的薛丁格方程式：
 
 $$ \hat{H}\psi = E\psi $$
 
-這個方程式無非就是哈密頓算符 $\hat{H}$（能量算符）的特徵值問題。這裡 $E$ 是能量特徵值，$\psi$ 是波函數（本徵態）。
+這是與時間無關的薛丁格方程式，也是哈密頓算符$\hat{H}$的特徵值問題。對於離散本徵態，$E$是能量特徵值，$\psi$是對應的狀態。完整的薛丁格方程式還包括並非此特徵值問題的含時形式。
 
-此外，在古典物理學中，如橋樑和建築的振動分析、聲學工程中，特徵值對於表示「固有頻率（共振頻率）」不可或缺，而特徵向量則表示「振型（晃動的形態）」。在設計時，必須進行特徵值分析，以確保特定的固有頻率不會與外部力（如風或地震）的頻率重合，從而防止共振破壞。
+對於結構物的無阻尼自由振動，通常會求解$K\phi=\omega^2M\phi$這類廣義特徵值問題，其中$K$是剛度矩陣，$M$是質量矩陣。特徵值是固有角頻率的平方，特徵向量表示振動模態。實際的頻率與共振評估還需考慮單位、阻尼和激振力。
+
+## 概念範圍與應用說明
+
+特徵值與特徵向量的存在及性質，取決於向量空間是實數域還是複數域。矩陣只有在擁有與維度相同數量的線性獨立特徵向量時才能對角化。PCA 通常使用中心化資料的對稱共變異數矩陣；是否標準化則依特徵尺度決定。PageRank 是包含阻尼與懸掛節點處理的機率轉移矩陣之穩態分布，不是原始連結矩陣。
+
+在結果離散的理想投影測量中，可能結果是特徵值；若有簡併，測量後狀態屬於對應特徵子空間，不一定是某一個特徵向量。無阻尼結構自由振動通常求解 $K\phi=\omega^2 M\phi$，因此特徵值是固有角頻率的平方。NumPy 不保證特徵值順序，應將每個值與相同欄位的特徵向量配對。
 
 ## 總結
 
@@ -230,3 +238,12 @@ $$ \hat{H}\psi = E\psi $$
 - **特徵值**：代表該方向在變換後被拉伸或壓縮了多少的縮放因子（重要度、能量、頻率等）。
 
 掌握了這種直觀的意象，你就會發現線性代數不僅僅是一堆計算規則，它是一門極其強大的語言，能夠用簡單的方式描述複雜的世界，並揭示其隱藏的結構。在學習更高級的數學或機器學習演算法時，這些基礎概念將成為你最可靠的武器。
+
+## 參考資料
+
+- [MIT OpenCourseWare: Diagonalization and powers of A](https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-22-diagonalization-and-powers-of-a/)
+- [NumPy: numpy.linalg.eig](https://numpy.org/doc/stable/reference/generated/numpy.linalg.eig.html)
+- [scikit-learn: PCA](https://scikit-learn.org/stable/modules/generated/sklearn.decomposition.PCA.html)
+- [Cornell: PageRank algorithm](https://pi.math.cornell.edu/~mec/Winter2009/RalucaRemus/Lecture3/lecture3.html)
+- [MIT OpenCourseWare: Frequencies and mode shapes](https://ocw.mit.edu/courses/res-2-002-finite-element-procedures-for-solids-and-structures-spring-2010/resources/lecture-12/)
+- [University of Glasgow: Introduction to Quantum Information](https://www.gla.ac.uk/media/Media_344957_smxx.pdf)

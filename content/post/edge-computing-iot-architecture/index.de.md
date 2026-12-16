@@ -106,3 +106,20 @@ Die Antwort auf die Frage 'Warum sollte man nicht alle Daten in die Cloud senden
 Edge Computing ist kein Ersatz für die Cloud. Vielmehr ist es ein unverzichtbarer Partner zur Maximierung des Wertes der Cloud. Das Filtern großer Mengen minderwertiger Rohdaten am Edge und das Treffen lokaler Entscheidungen, die Echtzeitreaktionen erfordern. Und die Cloud ist verantwortlich für die Gewinnung langfristiger Erkenntnisse und die Orchestrierung des gesamten Systems.
 
 Diese 'Verteilung von Verantwortlichkeiten' ist die einzige nachhaltige Architektur, die die zukünftige IoT-Gesellschaft unterstützen wird, in der Hunderte von Milliarden von Geräten verbunden sind. Von Software-Ingenieuren und Architekten wird in der heutigen Zeit dringend gefordert, sich vom reinen Cloud-Denken zu lösen und die Perspektive zu entwickeln, den Datenfluss und die optimale Platzierung der Verarbeitung über das gesamte System hinweg zu entwerfen.
+
+## Der Einsatz hängt vom Anwendungsfall ab
+
+Für Geräteanzahl, Fahrzeugdatenmengen und Cloud-Round-Trip-Latenz gibt es keine universellen Werte; sie hängen von Sensoreinstellungen, Netzwerkpfad, Kompression, Auslastung und Verarbeitung ab. Shannons Theorem beschreibt die theoretische Kanalkapazität unter idealisierten Annahmen und sagt keinen Zusammenbruch realer Netze voraus.
+
+Die DSGVO stellt Bedingungen für Übermittlungen personenbezogener Daten außerhalb des EWR auf, erlaubt sie jedoch über Mechanismen wie Angemessenheitsbeschlüsse und geeignete Garantien; sie verbietet sie nicht pauschal. Lokale Speicherung verhindert weder Gerätediebstahl noch schlechte Sicherheitsmaßnahmen automatisch. Der Energiebedarf von Funk und Berechnung hängt von Gerät, Funktechnik und Taktung ab.
+
+Die Begriffe Edge und Fog sowie ihre Grenzen variieren je nach Rahmenwerk. Der TinyML-Energiebedarf hängt von Gerät und Modell ab, und Sprachassistenten verarbeiten nicht immer alles ausschließlich lokal. Trainings- und Inferenzort richten sich nach dem Workload; manche Systeme sind zentral in der Cloud besser aufgehoben.
+
+## Quellen
+
+- [IETF RFC 9556: IoT Edge Challenges and Functions](https://www.rfc-editor.org/rfc/rfc9556.html)
+- [NIST SP 500-325: Fog Computing Conceptual Model](https://csrc.nist.gov/pubs/sp/500/325/final)
+- [European Data Protection Board: International data transfers](https://www.edpb.europa.eu/sme/be-compliant/international-data-transfers_en)
+- [ITU-T L.1341 (2025): Energy efficiency in intelligent IoT platforms](https://www.itu.int/epublications/publication/itu-t-l-1341-2025-12-functional-requirements-for-energy-efficiency-in-intelligent-internet-of-things-platforms)
+- [Arm Learning Paths: Edge AI overview](https://learn.arm.com/learning-paths/embedded-and-microcontrollers/edge/overview/)
+- [AWS: What is edge inference?](https://aws.amazon.com/what-is/edge-inference/)
