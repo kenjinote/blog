@@ -293,20 +293,20 @@ $$I(\text{low}, \text{high}) \equiv (0 \le \text{low} \le \text{high} \le N) \la
 
 ### 2.5 SMTソルバー（Z3）と記号実行（Symbolic Execution）の内部エンジン
 
-DafnyやFrama-Cの裏側でこれらの論理式を自動的に証明している頭脳が、Microsoft Researchのレオナルド・デ・モウラ（Leonardo de Moura）とニコライ・ビョルナー（Nikolaj Bjørner）らが開発した <strong>Z3</strong> に代表される <strong>SMTソルバー（Satisfiability Modulo Theories Solver）</strong> である。
+多くのプログラム検証器や記号実行ツールは、<strong>SMTソルバー（Satisfiability Modulo Theories solver）</strong>を利用する。たとえばDafnyはBoogieを介してZ3で検証し、KLEEはソルバーチェーンを持ち、STPやZ3などのバックエンドを選べる。<strong>Z3</strong>と<strong>cvc5</strong>は別々のSMTソルバーであり、対応する理論や解法はそれぞれ異なる（[Dafnyの検証説明](https://dafny.org/dafny/VerificationOptimization/VerificationOptimization.html)、[KLEEのソルバーチェーン](https://klee-se.org/docs/solver-chain/)、[Programming Z3](https://z3prover.github.io/papers/programmingz3)、[cvc5ドキュメント](https://cvc5.github.io/docs/latest/)）。
 
-古典的なSATソルバーが命題論理変数（True / False）のみを扱うのに対し、SMTソルバーは<strong>一階述語論理に様々な背景理論（Modulo Theories）を組み合わせて充足可能性を判定する</strong>。
+ブールSATソルバーが命題論理式の充足可能性を調べるのに対し、SMTソルバーは<strong>対応する一階論理の背景理論</strong>に関する充足可能性を調べる。実用ソルバーの多くは、ブール探索と理論ごとの推論を<strong>DPLL(T)</strong>または<strong>CDCL(T)</strong>と呼ばれる構成で組み合わせるが、詳細はソルバーによって異なる。実用ソルバーがすべての理論・式を判定できるわけではなく、`unknown`やタイムアウトになる場合もある。
 
 - <strong>未解釈関数と等号の理論（EUF: Equality with Uninterpreted Functions）</strong>: $x = y \implies f(x) = f(y)$（Congruence Closure アルゴリズム）
-- <strong>線形実数・整数算術の理論（LRA / LIA: Linear Real / Integer Arithmetic）</strong>: シンプレックス法やプレスブルガー算術（Omegaテスト、Branch and Bound）
-- <strong>ビットベクトル理論（Bit-Vectors, $\mathcal{T}_{\text{BV}}$）</strong>: CPUの32ビット/64ビットレジスタと完全に同一のモジュロ算術（$2^{32}$ での折り返し、ビットシフト、XORなど）を1ビット単位で厳密にモデル化
+- <strong>線形実数・整数算術（LRA / LIA）</strong>: 数学的な実数または整数上の線形制約を表す。解法や対応する式の範囲はソルバーによって異なる。
+- <strong>固定幅ビットベクトル（$\mathcal{T}_{\text{BV}}$）</strong>: 32/64ビット加算、シフト、XOR、剰余的な折り返しなどを固定幅の演算として表す。プログラムの演算と幅を対応するビットベクトル意味論で符号化すれば、機械語の値の振る舞いをモデル化できる。
 - <strong>配列の理論（Theory of Arrays, $\mathcal{T}_{\text{A}}$）</strong>: マッカーシー（McCarthy）の Read-over-Write 公理：
   $$\begin{aligned}
   i = j &\implies \text{select}(\text{store}(a, i, v), j) = v \\
   i \neq j &\implies \text{select}(\text{store}(a, i, v), j) = \text{select}(a, j)
   \end{aligned}$$
 
-実用的なSMTソルバーは、たとえば <strong>DPLL(T)（CDCL(T)）</strong> の構成で、命題論理レベルを探索する <strong>CDCL（Conflict-Driven Clause Learning）SATソルバー</strong> と背景理論ごとのソルバーを連携させる。対応する理論や式には限界があり、ツールが `unknown` を返したり、時間切れになったりする場合もある。また、KLEEなどの<strong>記号実行（Symbolic Execution）</strong>エンジンでは、プログラムへの入力を具体的な数値（例：`x = 42`）ではなく記号（例：`x = \alpha`）として実行し、`if (2 * x + 10 == 50)` のような分岐に出会うたびに<strong>パス条件（Path Condition, PC）</strong> $\Phi$ を収集してZ3に問い合わせ、モデル化した範囲で実行経路を探索し、制約を満たす入力例の生成を試みる。経路数の増大などにより、すべての経路を網羅できるとは限らない。
+**記号実行**は、James C. Kingが1976年に論じた手法であり、具体的な入力値を一つ選ぶ代わりに記号値を使ってプログラムを実行する（[King, “Symbolic Execution and Program Testing”](https://doi.org/10.1145/360248.360252)）。条件分岐`if (cond)`では、実装は`cond`とその否定$\neg\text{cond}$で制約された状態を探索し、それぞれの条件をその状態の**パス条件（Path Condition, PC）**に加える。実行器は設定された制約ソルバーに問い合わせて実行不能な経路を除外でき、充足可能なモデルから探索済み経路を通る具体的なテスト入力を得られる。KLEEはソルバーバックエンドを選択でき、すべての問い合わせにZ3を使うわけではない（[KLEEの概要](https://github.com/klee/klee/blob/master/docs/overview)）。経路数や計算資源の制限があるため、すべての経路を探索できる保証はない。
 
 ---
 

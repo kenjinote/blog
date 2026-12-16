@@ -1,0 +1,101 @@
+{
+  "date": "2026-12-17",
+  "article": "post/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers",
+  "buildCommand": "hugo --contentDir <temporary content directory containing only the article bundle> --destination <temporary output> --minify --disableKinds home,section,taxonomy,term,RSS,sitemap,robotsTXT",
+  "exitCode": 0,
+  "generatedLocalizedArticlePages": 13,
+  "pages": [
+    {
+      "locale": "ja",
+      "route": "https://kenji.blog/p/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/",
+      "htmlLang": "ja",
+      "uniqueAlternateCount": 14,
+      "allAlternateTargetsExist": true
+    },
+    {
+      "locale": "en",
+      "route": "https://kenji.blog/en/p/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/",
+      "htmlLang": "en",
+      "uniqueAlternateCount": 14,
+      "allAlternateTargetsExist": true
+    },
+    {
+      "locale": "ar",
+      "route": "https://kenji.blog/ar/p/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/",
+      "htmlLang": "ar",
+      "uniqueAlternateCount": 14,
+      "allAlternateTargetsExist": true
+    },
+    {
+      "locale": "de",
+      "route": "https://kenji.blog/de/p/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/",
+      "htmlLang": "de",
+      "uniqueAlternateCount": 14,
+      "allAlternateTargetsExist": true
+    },
+    {
+      "locale": "es",
+      "route": "https://kenji.blog/es/p/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/",
+      "htmlLang": "es",
+      "uniqueAlternateCount": 14,
+      "allAlternateTargetsExist": true
+    },
+    {
+      "locale": "fr",
+      "route": "https://kenji.blog/fr/p/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/",
+      "htmlLang": "fr",
+      "uniqueAlternateCount": 14,
+      "allAlternateTargetsExist": true
+    },
+    {
+      "locale": "hi",
+      "route": "https://kenji.blog/hi/p/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/",
+      "htmlLang": "hi",
+      "uniqueAlternateCount": 14,
+      "allAlternateTargetsExist": true
+    },
+    {
+      "locale": "id",
+      "route": "https://kenji.blog/id/p/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/",
+      "htmlLang": "id",
+      "uniqueAlternateCount": 14,
+      "allAlternateTargetsExist": true
+    },
+    {
+      "locale": "ko",
+      "route": "https://kenji.blog/ko/p/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/",
+      "htmlLang": "ko",
+      "uniqueAlternateCount": 14,
+      "allAlternateTargetsExist": true
+    },
+    {
+      "locale": "pt",
+      "route": "https://kenji.blog/pt/p/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/",
+      "htmlLang": "pt",
+      "uniqueAlternateCount": 14,
+      "allAlternateTargetsExist": true
+    },
+    {
+      "locale": "ru",
+      "route": "https://kenji.blog/ru/p/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/",
+      "htmlLang": "ru",
+      "uniqueAlternateCount": 14,
+      "allAlternateTargetsExist": true
+    },
+    {
+      "locale": "zh-cn",
+      "route": "https://kenji.blog/zh-cn/p/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/",
+      "htmlLang": "zh-cn",
+      "uniqueAlternateCount": 14,
+      "allAlternateTargetsExist": true
+    },
+    {
+      "locale": "zh-tw",
+      "route": "https://kenji.blog/zh-tw/p/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/",
+      "htmlLang": "zh-tw",
+      "uniqueAlternateCount": 14,
+      "allAlternateTargetsExist": true
+    }
+  ],
+  "result": "All 13 localized routes rendered. Each route has the expected html lang and 14 unique hreflang links whose targets exist. English/Japanese reference links are present in rendered pages; section math delimiters were balanced in source."
+}
