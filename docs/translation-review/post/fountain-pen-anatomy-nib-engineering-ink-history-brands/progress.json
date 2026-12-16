@@ -38,16 +38,17 @@
     "Compared chapter 4 framing and subsection 4.3 in the Japanese source and all 12 translations. Replaced claims that gold universally dominates nibs and that width categories produce fixed results with model-dependent descriptions. Clarified that width labels vary, broad-edge grinds depend on orientation and strokes, and Sailor describes Naginata-Togi as broader at a low angle and finer upright; added Sailor’s product source in all editions. The rest of chapters 4.1–4.2 still needs full sentence-level and source review.",
     "Completed a sentence-level comparison of subsections 4.1–4.2 in the Japanese source and all 12 translations. Harmonized the explanation that karat marks indicate alloy gold content but do not alone determine writing feel, and that tipping material and finishing vary by product. Added Pilot’s primary description of its own alloy and wear-resistant hand-finished pen points, without generalizing Pilot specifications to other makers.",
     "Compared and corrected chapter 5 sections 5.1–5.4 in the Japanese source and all 12 translations. Limited the differential-piston claim to Pelikan’s 1929 product history; retained Pilot Custom 823 guidance from its manual; replaced unsupported vintage-filler superlatives and leak/dryness guarantees with sourced examples of the Sheaffer Snorkel, Parker Vacumatic, and safety-pen mechanism; removed unsupported ebonite/celluloid percentages, UV-protection, aging-time, and centuries-long durability claims. Added Pelikan, Sheaffer-history, Parker specialist, safety-pen patent, museum, conservation-institute, and Namiki references. The article remains under review.",
-    "Closed a cross-language maintenance mismatch in subsection 6.2. Replaced stale promotional text and repaired malformed Arabic/Hindi markup so the Japanese source and all 12 translations now give equivalent model-specific cleaning guidance: follow maker instructions, use water for routine rinsing where directed, avoid forceful disassembly and unapproved household chemicals, and use approved service for persistent deposits. Added Pilot’s official cleaning guidance in all 13 editions. Static checks confirm the heading sequence, balanced fences, and link syntax; this is not a native-language editorial review."
+    "Closed a cross-language maintenance mismatch in subsection 6.2. Replaced stale promotional text and repaired malformed Arabic/Hindi markup so the Japanese source and all 12 translations now give equivalent model-specific cleaning guidance: follow maker instructions, use water for routine rinsing where directed, avoid forceful disassembly and unapproved household chemicals, and use approved service for persistent deposits. Added Pilot’s official cleaning guidance in all 13 editions. Static checks confirm the heading sequence, balanced fences, and link syntax; this is not a native-language editorial review.",
+    "Recompared chapter 2.1–2.3 across the Japanese source and all 12 translations. Confirmed the disputed Waterman anecdote remains qualified, the 1884 patent is distinguished from a single-origin claim, Parker’s 1888 founding / 1894 Lucky Curve dates and bounded leak-reduction description are preserved, and Pelikan’s 1929 milestone is limited to its own first model using Kovacs’s patented differential-piston mechanism. Each edition contains the corresponding EBSCO, patent, Parker, and Pelikan sources; no edition is recorded as fully ledger-reviewed."
   ],
   "checks": {
     "meaning": {
       "status": "partial",
-      "note": "Corrected and sourced high-impact claims across the introduction and chapters 3–6, plus previously reviewed product history, nib care, craft, and brand sections. The full article still has not been compared sentence by sentence."
+      "note": "Corrected and sourced high-impact claims across the introduction and chapters 2–6, plus previously reviewed product history, nib care, craft, and brand sections. Full sentence-level comparison of the entire article remains pending."
     },
     "terminology": {
       "status": "partial",
-      "note": "Normalized terms for components, nib materials/grinds, filling systems, body materials, ink categories, and cleaning across reviewed sections. Full article terminology comparison remains pending."
+      "note": "Normalized terms for fountain-pen components, nib materials/grinds, filling systems, body materials, ink categories, cleaning, and chapter 2 inventions across reviewed sections. Full article terminology comparison remains pending."
     },
     "mathematics": {
       "status": "partial",
@@ -59,7 +60,7 @@
     },
     "links": {
       "status": "partial",
-      "note": "Reviewed sections include localized sources for Pilot cleaning and ink guidance, Pelikan, Sailor, Sheaffer history, Vacumatic, safety-pen patents, conservation materials, and Namiki. Remaining sections and full runtime link checks are pending."
+      "note": "Reviewed sections include localized sources for Waterman, Parker, Pelikan, Pilot, Sailor, Sheaffer history, Vacumatic, safety-pen patents, conservation materials, and Namiki. Remaining sections and runtime link checks are pending."
     }
   },
   "findings": [
@@ -77,11 +78,11 @@
   ],
   "limitations": [
     "This is a partial claim correction, not a completed translation review. No translation has been marked reviewed in the ledger.",
-    "The full article has not been compared sentence by sentence across the 13 editions. Chapter 2 and chapters 7–8, remaining diagrams, formulas, tables, historical claims, and links still need a full audit.",
+    "The full article has not been compared sentence by sentence across the 13 editions. Chapters 7–8 and remaining diagrams, formulas, tables, historical claims, and links still need a full audit.",
     "The material is AI-generated or AI-edited and still requires native-language editorial review.",
     "Thai edition is absent and was not reviewed."
   ],
-  "nextAction": "Continue the article-wide comparison with chapter 2 across the Japanese source and all 12 translations, then complete chapters 7–8 and audit remaining diagrams, equations, tables, claims, and links before recording any edition as reviewed.",
+  "nextAction": "Continue the article-wide comparison with chapter 7 across the Japanese source and all 12 translations, then review chapter 8 and audit remaining diagrams, equations, tables, claims, and links before recording any edition as reviewed.",
   "renderedBuildCheck": {
     "date": "2026-12-17",
     "build": "Earlier structural milestone: Hugo article-slice build exit 0 with 13 pages. Current static checks pass for matching numbered headings, balanced fenced blocks, and revised chapter 6 links; current edits have not had a rendered build.",
