@@ -502,7 +502,7 @@ The Astrée static analyzer, developed by a team at ENS, is designed to prove th
 
 ### 5.1 The Curry-Howard Isomorphism: Propositions as Types, Proofs as Programs
 
-When we need to prove arbitrary higher-order mathematical properties—such as *"An optimizing C compiler preserves the exact observable semantics of every input program"* or *"An operating system kernel enforces complete memory isolation between processes"*—we turn to <strong>Interactive Theorem Provers (Proof Assistants)</strong> such as <strong>Coq (Rocq)</strong>, <strong>Lean 4</strong>, and <strong>Isabelle/HOL</strong>.
+To construct machine-checked proofs of formalized system properties—for example, that a compiler preserves behavior under a specified semantics or that an OS kernel enforces a stated isolation policy—developers use <strong>Interactive Theorem Provers (Proof Assistants)</strong> such as <strong>Coq (Rocq)</strong>, <strong>Lean 4</strong>, and <strong>Isabelle/HOL</strong>.
 
 Coq/Rocq's core language is the <strong>Calculus of Inductive Constructions (CIC)</strong>, while Lean 4's kernel checks a version of the <strong>Calculus of Constructions with inductive types</strong>. Both use dependent type theory, where the Curry-Howard correspondence represents propositions as types and proofs as terms (<a href="https://rocq-prover.org/doc/V9.3.0/refman/language/cic.html">Rocq's CIC specification</a>; <a href="https://lean-lang.org/doc/reference/latest/Elaboration-and-Compilation/#the-kernel">Lean 4's kernel specification</a>).
 

@@ -26,12 +26,12 @@
   "currentHashesAtPartialReview": {
     "index.ar.md": "10e8c8af15051699acc940dcf88c00a10ef0b1c931d82b458251eda12557c444",
     "index.de.md": "e8aa4ca5c9afa2323dc3781d6567e7e17ccef8a7a349a2181216b6b78aac8e34",
-    "index.en.md": "cf3a9dad634db3453cc24e0f26f0df00ecf9e982e023eb836116d30f050a47b9",
+    "index.en.md": "a91d9f5fb833d5b4881df99e4303d907fb147783f94d2b7f1a8fddc0ad25ec2d",
     "index.es.md": "b51b9358895a5ca1a1720ea8d661bd93055c293107ebd78dd676555a59fdf4b9",
     "index.fr.md": "fd976b5747b602039ce68747bf4fb126ef31e8ff2a4ecac03061f1060c0cee5d",
     "index.hi.md": "10d9860f2aa876439b5ffc067eaecb7a868d3ba34d1cb84a2603eb8be6c82b89",
     "index.id.md": "7f9a576281add3de25bec36f8bb9a0ebaddc033e3380e96fc29d7e945824b7f0",
-    "index.ja.md": "67fa5383682c11ac019c5c374b9a6db76863794695bc95b23b5a0964934c84ed",
+    "index.ja.md": "5da5efdf5556ed37527da01645e2149b71371368c020f7458240d220209e0b8a",
     "index.ko.md": "6f5cfb2728562e357803498ed80e75bea94668580799c91bd5e119e68916c823",
     "index.pt.md": "a1197a7824f37c461f5ecc09b2367a24fe845ec0d11424244a594bb818455500",
     "index.ru.md": "64763287d1512fa67896e16ab96dd2b3ec6469a4c8910467c6684a31790dc069",
@@ -149,7 +149,9 @@
     "2026-12-16: Audited the Astrée/A340 result paragraph across all 13 editions against the official project page. The detailed body already includes the November 2003 result, 132,000 C lines, automatic absence-of-RTE claim, 1 h 20 / 2.8 GHz 32-bit / 300 MB figures, first documented zero-false-alarm scope, analyzed-program/assumption limitation, and later A380 extension; each edition links the official Astrée page. The comparative-table cell is intentionally concise, so no duplicated table text was retained. Passage-level review only.",
     "アリアン501調査委員会報告書の故障連鎖（3.1(e-i)、3.2、2.1）とESA発表を確認。H0+36.7秒に待機系、約50ms後に作動系SRIが停止し、作動系の診断情報をOBCが飛行データとして扱い、ノズル指令とH0+39秒の分解に至る流れ、BH変換のOperand Errorと変換保護欠如、離昇後にアライメント機能が残った背景を13版で再照合。11翻訳の出典紹介文がリンク挿入時に断片化していたため修復。JAの扇情的表現とENの曖昧なunhandled表現も除去。これは該当節の部分確認であり、全版の全文校閲完了とは扱わない。",
     "第4.2節を13版で比較。短縮11翻訳には、健全な到達可能状態の過大近似から指定した危険状態の到達不能性を導く条件がなく、安全性検査の結論が伝わりにくいため、抽象結果とモデル化された危険状態集合の交差が空ならモデル意味論・仮定の範囲で安全性を示すこと、およびモデル外の誤りは除外しないことを各言語で追記。原著者名・Galois接続、初期状態を含む具体/抽象不動点、健全なpost-fixpoint、wideningの非最小性、ASTRÉEのA340結果と限定を照合。これは節単位の部分確認であり、全記事・全版レビュー完了ではない。",
-    "第4.3節の詳細版JA/ENと短縮翻訳11版を比較し、区間が変数間関係を失う例、八角形領域の±x_i±x_j≤cとx=yからz=0を導く例、凸多面体の一般線形制約、健全な過大近似、widening/narrowingの限定、計算量の範囲を確認。Minéの原論文・博士論文、凸多面体コスト論文と照合し、13版に残る旧LIP6ホストの論文リンクを著者の現行ホストへ更新。翻訳11版は意図的な短縮構成であり、記事全文・全翻訳の完全校閲完了を意味しない。"
+    "第4.3節の詳細版JA/ENと短縮翻訳11版を比較し、区間が変数間関係を失う例、八角形領域の±x_i±x_j≤cとx=yからz=0を導く例、凸多面体の一般線形制約、健全な過大近似、widening/narrowingの限定、計算量の範囲を確認。Minéの原論文・博士論文、凸多面体コスト論文と照合し、13版に残る旧LIP6ホストの論文リンクを著者の現行ホストへ更新。翻訳11版は意図的な短縮構成であり、記事全文・全翻訳の完全校閲完了を意味しない。",
+    "証明支援系の13版横断用語を部分再確認。JA/ENと翻訳表で、Coq/Rocq・Leanの依存型/Curry–Howard・小さなカーネルでの証明項型検査、Isabelle/HOLのLCF系推論規則、保証対象の形式命題と仮定の区別を維持。Rocq 9.3・Lean Referenceを一次資料で再確認し、EN導入でコンパイラの意味保存や完全なメモリ隔離を無条件保証の例のように読める表現を、形式化された意味論/仕様に相対化した。CompCert/Csmith・seL4の範囲と20/25人年は既存の出典照合結果を保持。節/記事全体の完全校閲ではない。",
+    "結論の日本語版でAI支援の有用性説明・LLMの誤り・検証の独立確認・ツールの返却結果・信頼境界が複数段落に重複していたため、論点を保持した2段落に整理。LLM候補は独立検査が必要、検証結果は指定モデル/仕様/仮定と信頼基盤の範囲内という意味を維持。ENの過大に読めるシステム性質の例を仕様・意味論に相対化。全翻訳の結論全文比較と出力確認は未了。"
   ],
   "checks": {
     "meaning": {
@@ -847,6 +849,16 @@
         "https://www.lip6.fr/Antoine.Mine/these/these-color.pdf"
       ],
       "application": "Checked representative 4.3 explanations and tables across 13 editions for interval independence, octagonal pair constraints and x=y example, convex linear constraints, sound overapproximation, loop widening/narrowing, and qualified complexity claims. Replaced the stale Antoine Miné PDF URL in all editions with the author's currently served URL. The treatment intentionally summarizes the longer JA/EN sections in 11 translations; full article review remains incomplete."
+    },
+    {
+      "date": "2026-12-16",
+      "claim": "Rocq's official 9.3 reference identifies CIC as its underlying formal language and terms (including proof terms) as typed expressions. Lean's reference describes elaboration followed by checking the elaborator's output with the trusted kernel. Isabelle is a generic proof assistant; this source check does not independently document the internal LCF implementation.",
+      "sources": [
+        "https://rocq-prover.org/doc/V9.3.0/refman/language/cic.html",
+        "https://lean-lang.org/doc/reference/latest/Elaboration-and-Compilation/#the-kernel",
+        "https://isabelle.in.tum.de/"
+      ],
+      "application": "Reconfirmed the JA/EN contrast between Coq/Rocq and Lean kernel checking and Isabelle/HOL's LCF-style inference-rule architecture, already present in article text/table and official links. Revised EN's illustrative intro so it does not present exact compiler equivalence or complete isolation as an unconditional generic example. No full-edition review is claimed."
     }
   ],
   "limitations": [
@@ -1309,7 +1321,7 @@
     },
     "interpretation": "Structural signal only; missing headings do not prove omitted meaning because content may be consolidated under other headings. Full paragraph-level comparison remains required."
   },
-  "nextAction": "Continue article-wide edition-by-edition review; next compare section 5.1/5.2 proof-assistant claims, trust boundaries, and translated summaries against official Coq/Rocq, Lean, and Isabelle documentation. Keep the article partial and out of the ledger until full comparison and rendered checks are complete.",
+  "nextAction": "Continue article-wide edition-by-edition review; next examine the remaining translated conclusions and reference lists, then resume earlier sections for paragraph-level semantic coverage and rendered checks. Keep the article partial and out of the ledger until full comparison and rendered checks are complete.",
   "renderedBuildCheck": {
     "date": "2026-12-16",
     "command": "hugo --contentDir .tmp-formal-review-content-20261216/content --destination .tmp-formal-review-public-20261216g --cacheDir <absolute task cache> --noBuildLock --minify --buildFuture --baseURL https://kenji.blog/",
