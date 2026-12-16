@@ -1,0 +1,1291 @@
+{
+  "article": "post/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers",
+  "date": "2026-12-16",
+  "auditor": "Codex (AI)",
+  "status": "partial_content_corrections_all_editions_full_translation_review_render_and_link_checks_pending_not_ledger_eligible",
+  "source": "index.ja.md",
+  "existingTranslations": 12,
+  "locales": [
+    "ar",
+    "de",
+    "en",
+    "es",
+    "fr",
+    "hi",
+    "id",
+    "ko",
+    "pt",
+    "ru",
+    "zh-cn",
+    "zh-tw"
+  ],
+  "reviewedEditions": [
+    "ja",
+    "en"
+  ],
+  "currentHashesAtPartialReview": {
+    "index.ar.md": "da7bfff14fb006e52c7d3fe8e24843918761383fb91faecb0b98594bd8b542cf",
+    "index.de.md": "16b53cfb055d8defa125ca2d38dccd03f0a2fde8d3209f22073cc632688f7781",
+    "index.en.md": "b9ad6cf1867bfb40346dff42c04b71243c8133f0b43051e69db71b912271685f",
+    "index.es.md": "97376d8290b6b748a036bbc8ef8c1a2fa5aade6b0d634c3e06ca1943a33a6875",
+    "index.fr.md": "f5b93155be029fa90cffa47e5cfc44c1ad103ad98047f23a984e60f92cfa1c3c",
+    "index.hi.md": "cdf4aa560271b3c3ff2a0909ab76b866d8ad4056f2298accd565e79ce4150b5c",
+    "index.id.md": "fd1ef2206b31a13a553e767634cb5e825bd951ca147b47daa3b1af0da3259cfc",
+    "index.ja.md": "55b237544f5a24b7205e95de84449f9d493967f086eba61023681739eb107365",
+    "index.ko.md": "a792ea257b2833448fee6211c6290e5789501212702e527ad96a9fbaf9609d21",
+    "index.pt.md": "502fec7ee48a35fbb43ed4116f16f4cf690b07223558c8550798d7ee559592cc",
+    "index.ru.md": "45fad42aea4ae98dd4aedd0fd5838da6c01b90a195eaa71d8c4c654485873188",
+    "index.zh-cn.md": "dc54568e5a2a72f72a0265fd10ec724508a470d5235e573bd3a55a3823bf3153",
+    "index.zh-tw.md": "5d7cd9b5f743408cfe83c602221f72ef532a63439455bba6fd8e658b4e77bd76"
+  },
+  "reviewedAreas": [
+    "日本語原文・英語版の技術説明を照合し、有限テストの一般化、Dafny int と機械整数の混同、二分探索の反例状態、不変条件の保存説明を修正。Dafnyコードは静的に確認したが実行していない。",
+    "Dafnyコード例の説明を全13版で補正し、int が非有界の数学的整数であること、機械整数オーバーフローの証明にはビットベクトル等のモデルが必要なことを明記。",
+    "全13版のAriane 5事故の要約を一次資料に合わせ、37秒を主エンジン点火後・約30秒を離昇後として区別。待機系SRIが先に停止し、約50ミリ秒後に作動系も停止する順序に修正。",
+    "Dijkstraの引用元をEWD268 / Notes on Structured Programming、二分探索バグの報告をJoshua BlochのGoogle Research記事、Dafny公式の整数型資料、AWS TLA+論文、およびAriane 501 Inquiry Board報告・ESA発表で照合。",
+    "全13版に修正を反映したが、記事全体の言語間の完全な意味・用語・数式・コード・リンク照合は未完了。台帳には登録しない。",
+    "Astréeの一次資料・研究論文を確認し、A340での約132,000行Cコードに対する実行時エラー解析、1時間20分・指定環境、対象性質で誤警報ゼロという範囲に限定。A380への拡張開始時期も記載し、未裏付けの100万行・無誤警報の一般化を除去。",
+    "seL4の初期C実装対抽象仕様の証明範囲、約7,500行の証明対象、仮定されたコンパイラ・アセンブリ・ブート・ハードウェア、および後続の構成・プラットフォーム別の二進/安全性証明を照合。",
+    "AWS論文に合わせ、35高水準ステップの反例という報告に限定し、具体的な障害イベント列、テストでは発見不能という断定、モデルが本番の全振る舞いを網羅したという含意を全13版から除去。",
+    "EN/JAの証明カーネル、健全性、抽象解釈、定理証明比較表と記事タイトルを、形式化された性質・論理体系・仮定の範囲に限定して改訂。全翻訳の意味・用語・数式・コード・リンクの全文比較は継続中。",
+    "二分探索のDafny例（日本語・英語）を再照合。実際のコードにない配列長上限を導入していた証明説明を削除し、配列境界はDafnyの長さ条件から示す形に修正。停止性・不変条件保存の説明を5段階で揃えた。コードは両版とも静的確認のみで、Dafny検証を実行していない旨を明記。",
+    "SMTの説明を「任意の式を決定する」表現から対応理論の充足可能性を調べ、unknown/timeoutもあり得るという説明へ修正。記号実行も全経路網羅の保証ではなく、モデルとツールの範囲内で探索する表現に修正。",
+    "モデル検査節を照合し、時相論理をプログラム検証へ応用したPnueliの貢献、および安全性・活性分解を示したAlpern–Schneider 1985の結果に帰属を修正。AWS節からテスト/レビューで決して見つからないという未裏付けの比較主張を除去。",
+    "見出し構成を比較したところ、日本語原文は節1.1–6.1の詳細な構成を持つ一方、多くの翻訳は短い構成で、4.3/4.4、5.1/5.2、6などの見出しを含まない。各節に要約が含まれる可能性もあるため段落対応の確定は未了だが、全翻訳に相当量の短縮があるため、全段落照合・翻訳範囲の判断が必要。",
+    "CompCert（日本語・英語）を一次資料とCsmith PLDI 2011資料に照合。ソース/ターゲット意味論と生成動作の包含関係に保証を限定し、日本語の「完全一致」「絶対にバグを埋め込まない」と過大なテスト回数表現を修正。長い原文引用も出典付きの要約に置き換えた。",
+    "日本語のAI×形式検証節から幻覚ゼロ・絶対的審判という見出し/本文を除き、ツールの結果が形式化された性質・仮定・ツール機能に依存する説明へ修正。seL4証明工数はプロジェクト報告の約25人年に限定。",
+    "抽象解釈の到達可能性説明（JA/EN）を再構成し、F(S)=S0∪Post(S)で初期状態を含めること、健全な抽象遷移、初期状態を含む帰納的不動点a#からReach⊆γ(a#)を導くことを明示。Wideningの結果は一般に最小抽象不動点とは限らない点を反映。",
+    "JAのAriane例にあった根拠の示されないBH=[0,45000]と打上げ前1秒検出という数値主張を削除。ワイドニング/ナローイングの反復回数・厳密区間に関する一般化を修正。",
+    "同じ抽象的最小不動点の誤記を、EN/JAだけでなく残り11言語版の本文数式とMermaid図にも反映。各版で初期状態包含と健全なpost-fixpointを表す内容に更新。",
+    "seL4の工数を一次資料に照合し、初期機能正当性証明の約20人年と、設計・文書化・実装・検証を含む全体の約25人年を区別。日本語結論に原論文とプロジェクト統計へのリンクを追加。",
+    "結論の2020年代後半の歴史的転換点という時期依存・誇張表現を日本語・英語から削除し、AIによる候補生成は課題ごとに評価が必要という説明へ改訂。",
+    "中国語（簡体字・繁体字）の抽象解釈を「終極解薬」とする表現と、韓国語の理論がアリアン5問題を解決したとの誤解を招く記述を修正。韓国語・中国語のDafny節見出しも、形式化された証明範囲に合わせて修正。",
+    "停止性/Riceの定理（JA/ENおよび12翻訳の該当節）を追加照合。Riceを部分計算可能関数の非自明な外延的性質に限定し、実行時イベントの一律な例示を除去。ゼロ除算判定の停止性還元ではTMをデータとして安全に模擬し、ゼロ除算命令は停止時だけ到達する構成に変更。これはRice適用ではなく停止問題からの多対一帰着と明記し、対角線論法との混同を修正。全記事の段落照合・図/式/コード描画・全リンク検査は未了。",
+    "Riceの定理そのものと到達可能性問題の判定不能性を区別し、Riceが直接扱う部分計算可能関数の外延的性質と、停止問題への帰着で示す到達可能性・安全性の個別問題を分けた。JA/ENの説明・図、12翻訳の図および1.3節見出しを修正。ENの「bug-freeと同値」表現をモデル化した安全性へ限定し、JAの誤植も修正。",
+    "導入の停止性/Rice節・形式検証範囲を全13版で追加校正。Riceの定理を部分計算可能関数の非自明な外延的性質に限定し、実行イベントと到達可能性判定の一般化を修正。ゼロ除算還元を安全なTMデータ模擬に変更。",
+    "導入部の逸話を一次資料に照合し、二分探索の全テスト通過/数億台利用という未裏付け表現をJA/EN/KO/zh-cn/zh-twで修正。Blochが報告したJDK版の約9年未発見と、実際の検索境界条件に限定し、出典リンクを追加。",
+    "Dijkstra引用の誤った1969年NATO会議への帰属を、AR/DE/ES/FR/HI/ID/KO/PT/RU/zh-cn/zh-twで1970年Notes on Structured Programmingに修正し一次資料リンクを追加。",
+    "13版で形式検証がRiceを「突破」し、任意のバグが全経路でないと保証するような説明を修正。結論を明示されたモデル・性質・仮定に限定し、解析器のwarning/unknown/timeoutと人手による不変条件を記載。",
+    "第2章（ホーア三つ組、部分/全正当性、推論規則、最弱事前条件、Dafny例、SMT/記号実行）を全13版で照合。主要なHoare triple規則と二分探索の同じコード分岐・不変条件を維持していることを確認。翻訳版のDafny見出しが実行済み検証を暗示するものを仕様/証明条件の例に改め、全版でDafny未実行を明記。コードは静的確認のみ。",
+    "第3章の安全性/活性の例式とLTL/Büchi説明を全13版で部分照合。活性式の後に、実装の進行保証にはスケジューリングに関係する公平性仮定が必要となる場合があること、仮定を置かないモデルでは実行可能なプロセスが無期限に延期され得ることを追加。SPINの公式資料に沿い、Büchiオートマトン構成の説明をオートマトン理論的LTL検査の例として限定し、TLCが同じ処理手順を使うとの含意をJA/ENから除去。DE/KOの同種説明もSPIN例に限定。章全体、他節、翻訳完全性、出力レンダリング、リンクの網羅点検は未了。",
+    "第3.4節の日本語・英語本文を技術資料に照合。状態数の式は独立した選択肢を仮定する上界と明記し、3手法が状態爆発を克服したという断定を緩和。BMCは数値の裏付けがない百万変数・50–100ステップ性能例を削除し、式がちょうどk段後のBadを符号化すること、SAT結果は符号化した経路だけを扱い、完全性境界等なしに無界安全性を導けないことを明記。k帰納法は基底と帰納ステップ双方を条件化。IC3/PDRの「最強」「gold standard」「全自動で巨大不変条件を発見」表現を、安全性検査の手法で、反例または帰納的不変条件を返し、効果がモデル・性質に依存する説明へ修正。Bryant 1986、Biere et al. 1999、Bradley 2011の資料リンク追加。翻訳版はこの節の詳細説明がなく、要約表等に手法名がある範囲のみ確認。記事全体の全版意味照合、出力確認は引き続き未了。",
+    "AWS一次論文の第6頁と要約表を照合し、35高水準ステップはDynamoDBの複製・耐障害アルゴリズムで見つかった、データ損失につながり得る不具合の最短反例だと特定。35段階事例を記載する12版で、対象システムと「最短」の範囲を明確化し、本番全挙動やテスト不能を意味しないという既存の限定を維持。EN/JA見出しも対象に合わせた。DE版は同じ段落を持たず、AWS事例の35段階主張を含まない。",
+    "第4章冒頭のJA/EN導入を修正。根拠のない「100万行の飛行制御コードの全実行時エラーを人手介入なしに100%証明」という問いを、モデル・仮定・解析器が対応する選択された実行時安全性を静的解析する説明へ限定。アリアン5事故を形式検証の直接的必要性の証拠のように語る劇的な文を中立化。全13版の事故記述にESA公式ホストのAriane 501調査委員会報告書（英語PDF）へのローカライズした直接リンクを追加。技術的な故障経路の全文再照合、版間の段落対応とレンダリングは継続中。",
+    "第1.2節の判定不能性の説明を13版で修正。従来の「soundness=偽陰性ゼロ」「completeness=偽陽性ゼロ」という二値分類は、SAFE/BUGの出力・unknownの扱いが曖昧で、健全性/完全性の対応を誤解させるため削除。JA/ENは健全性をSAFE証明とモデル上の反例の正しさ、完全性を全ケースで確定結果を返しunknown/timeoutを残さないこととして定義し、任意のチューリング完全なプログラムに対して非自明な安全性を全自動・必ず終了で決定できないと説明。簡約版11言語も、全任意プログラムに決定的なSAFE/BUGを常時返すことが不可能で、実用ツールは対象を限定するか未解決を返すと表現。",
+    "第4.3節の詳細なJA/EN説明・比較表を技術資料と照合。凸多面体領域の計算量を一律のO(2^n)とする表記を除き、最悪時に次元に応じて指数的に増え得る一方、具体的コストは表現と演算に依存すると記載。比較表の計算量列は代表的演算の費用と明示。Octagonの閉包処理O(n^3)をMinéの資料に合わせ、範囲を一般の全操作ではなく標準閉包処理とした。`y := x; z := x-y`でoctagonがx=yを保持しz=0を導く関係を明示。Astréeの「精度・拡張性の黄金比」「中核」という広告的かつ根拠の弱い評を削り、領域間の表現力とコストの違いに置換。詳細な節があるJA/ENのみ修正、翻訳版の該当要約・比較表全体の照合は継続。",
+    "第5.1節のJA/EN詳細説明を公式資料と照合。Coq/Rocq・Leanの小さな信頼済みカーネルによる証明項の型検査と、Isabelle/HOLのLCF系推論規則による定理構築を区別。JAの「100%厳密」など保証を誇張する表現を除き、形式化された命題と信頼境界の範囲を明記。翻訳の5.1相当箇所、記事全体の段落照合、数式/コード、描画、リンク全件確認は継続。",
+    "第5章の比較図・比較表の「全方式で小さなカーネルが検査する」という一般化を全13版で修正し、Coq/Rocq・Leanのカーネル検査とIsabelle/HOLのLCF推論規則を区別。JA/ENの結びも同様に修正。KO/zh-cn/zh-twで形式検証器がLLMの幻覚を100%除去しゼロバグを実現するかのように述べていた結びを、候補生成と明示した形式仕様・仮定に対する検査へ限定。各節の全文校閲ではなく、これらの記述に限った修正・照合。",
+    "全13版のメタデータdescriptionを横断確認。KO/zh-cn/zh-twの「数学的確実性で欠陥を除去する」主張を削除し、形式検証が明示したモデル・仮定のもとで指定性質を検査するという範囲に修正。HIの「包括的分析」も実際の概説範囲に調整。他10版の概要も過剰な保証をうたっていないことを確認。",
+    "英語版の結びを再確認し、比較表では訂正済みだったのに残っていた「証明支援系一般の小さなカーネルが証明項を検査する」という記述を発見。Coq/Rocq・Leanのカーネル方式とIsabelle/HOLのLCF推論規則方式を明記して整合させた。",
+    "全13版のタイトルを意味の誇張という観点で照合。11版の「100%バグなしを証明」等の見出しを、実行せずに指定性質を検証するという範囲にそろえ、JA/ENも指定性質の語を明示。zh-cn/zh-twの本文で「危険状態に絶対入らない」「反例は100%再現可能」とした箇所を、明示された抽象モデル・仮定とモデル上の反例軌跡に限定。",
+    "JA/ENに詳しい第4.3節が翻訳11版で欠落またはごく短く統合され、領域間の精度・コスト比較が読者に伝わらない状態を確認。AR/DE/ES/FR/HI/ID/KO/PT/RU/zh-cn/zh-twに短縮版4.3を追加し、区間の独立境界、八角形の±x_i±x_j≤c制約とx=yからz=0を導く例、凸多面体の一般線形制約と次元依存の最悪指数コスト、健全な過近似・誤警報・結論の適用範囲を記載。各言語版にMinéとZaffanellaの出典リンクを追加。本文全体・専門用語の母語話者校閲・図表描画・全リンク検査は継続。",
+    "Dafnyの二分探索例を13版で静的に比較。コメントと空白を除いたDafnyコード本体は全13版で一致し、同じ事前条件・事後条件・不変条件・停止条件・二分探索分岐を記述している。公式Quick Referenceで比較演算の連鎖とforall構文、Termination資料でdecreasesによる停止証明、Referenceでintが非有界整数であることを確認。作業環境にDafnyコマンドまたはglobal dotnet toolはなく、コンパイル・証明検査は未実施。",
+    "Dafny二分探索例をDafny 4.11.0とZ3 4.12.1で実行検証。結果「2 verified, 0 errors」。Z3の公式GitHubリリースzipをSHA-256 CE2D658D007C4F5873D2279BD031D4E72500B388E1EF2D716BD5F86AF19B20D2で照合し、一時作業領域で実行。コード本体はコメント・空白を正規化すると13版で同一であるため、同じ検証結果が全13版のコードに適用される。",
+    "第2章のwp説明を原典EWD472およびDafnyの公式termination資料と照合。ENのループ用VCに初期化・不変条件保存・終了条件だけが列挙され、全正当性に必要な整礎な減少尺度が抜けている点を修正。JAの一般的な「自動的に完全還元」表現も、不変条件によるVC生成と停止性証明の必要性を明記する形に限定。短縮11翻訳にはwpのskip/代入/逐次合成/条件分岐の規則と、部分正当性・全正当性の差を補足し、Dijkstra原典へのリンクを全13版に追加。",
+    "第2.2節の13版横断確認で、HIとIDのランキング関数説明にロシア語「строго」が混入している翻訳誤りを発見し、それぞれ「सख्ती से」「secara ketat」に訂正。他言語版は対象記事本文の非ロシア語エディション全体をキリル文字で走査し、他の意図しない混入は検出されなかった。",
+    "全言語文字体系スキャンでwp出典ラベルに中国語「（1975年原文）」が9翻訳（AR/DE/ES/FR/HI/ID/KO/PT/RU）に誤混入していることを検出。各言語のラベルへ修正し、リンク先EWD472は維持。非ロシア版のキリル文字、アラビア語版以外のアラビア文字、ヒンディー語版以外のデーヴァナーガリー、韓国語以外のハングル、JA/中文版以外のCJK、JA以外の仮名を再走査し、意図しない混入がないことを確認。",
+    "第2.5節の概要が短縮版11言語でほぼ欠落していたため、SMTのSATエンジンと理論ソルバーのDPLL(T)/CDCL(T)連携、代表的な背景理論、検証条件の否定に対するsat/unsat/unknownの読み方、記号実行で分岐ごとに経路条件を追加して充足可能性を調べる流れ、経路数増加による網羅限界を追加。Z3の公式解説とKLEEの公式概要にリンク。",
+    "第3.4節の詳細はJA/ENで有界モデル検査（BMC）のSAT/UNSAT解釈、k-induction、IC3/PDRと適用範囲を確認。短縮11言語に対応する要約を追加し、BDDのサイズが変数順序等に依存する点、BMCのUNSATは指定深さまでに限る点、k-inductionで強い不変条件が必要な場合、IC3/PDRが主に安全性性質を扱い状態爆発を一般には解消しない点を記述。4資料リンクを追加。対象はこの要約段落のみで、各版全文の逐段落照合ではない。",
+    "Astrée/A340の事例を公式プロジェクトページとAirbus著者の論文2本で再照合。2003年11月・13万2千行の一次飛行制御Cコード・1時間20分/2.8GHz 32-bit PC/300MBという実績を確認し、主張は対象プログラムで定義された実行時エラー（RTE）不在の範囲と確認。JA/ENの詳述はこの範囲に限定。短縮版は4.2節へ統合され、性能数値の保持状況に差があるため、各版全文の照合は継続。",
+    "第5.2節の実用システム事例（CompCert/seL4）を全13版で照合。短縮11言語を含め、Csmith結果が検査対象のCompCert中間部に関する試験結果で一般的な無欠陥保証ではないこと、seL4初期証明がC実装と抽象仕様の対応を扱い約7,500行・コンパイラ/アセンブラ/ブートコード/ハードウェアの仮定を伴うこと、後続のバイナリ/セキュリティ証明が特定構成・プラットフォームに限られることを確認。対象段落の意味スコープは各版で保持されており、修正なし。これは節単位の照合で、版全体の校閲完了を意味しない。",
+    "第6章比較表の演繹的検証・モデル検査の要約セルを全13版で照合し、原文および複数短縮版にあった保証範囲の省略を修正。機能的性質は形式仕様・仮定に相対的であること、モデル検査の反例は解析モデル内のトレースで実装との対応を要すること、状態爆発が限界となることを明記。これは比較表の2行のみの修正であり、各版全文の校閲完了ではない。",
+    "比較表の残る2行も全13版で確認。抽象解釈は指定性質の安全な近似と誤警報可能性を、対話的証明はCoq/Rocq・Leanの小さなカーネルとIsabelle/HOLのLCF型推論規則の違い、明示仮定、証明コストを概ね正しく区別。比較表全体は確認したが、各版の本文・参考文献・描画を含む全面校閲ではない。",
+    "停止問題からゼロ除算可能性への帰着を示すPython風コード（JA/EN）を静的照合。シミュレータをデータ上で安全に進め、Mが停止した場合だけ最後のゼロ除算へ到達する論理を確認。コードは補助関数・構成時定数を省いた擬似コードであること、M/wが構成プログラムに埋め込まれdummy_inputは任意であることをコードコメントに追記。実行可能Pythonとしては検証していない。",
+    "日本語版第4.3節の区間解析例を静的確認し、Cフェンス内のwhile文が関数外にあり、そのままではC翻訳単位として無効な断片であることを検出。例の意図を保つためint main(void)内に配置し、正常終了return 0を追加。ENは同じループを本文中の断片として言及し、独立Cコードブロックは持たない。",
+    "日本語版第4.3節の区間乗算式について、無限端点の符号規則と区間演算における 0×(±∞)=0 の規約をMinéの講義資料と照合し、原文に前提と出典リンクを追記。数式の値は変更していない。これは日本語版の該当段落のみの確認・明確化であり、翻訳12版や記事全体の校閲完了を意味しない。",
+    "日本語・英語版第5.1節の依存型理論の基礎をRocq 9.3とLean 4の公式仕様で照合。Rocqの中核言語はCIC、Lean 4は帰納型等を含むCalculus of Constructionsの変種であると区別し、両方に同一のCICを帰属するよう読める日本語記述を修正。両言語版に各公式仕様のリンクを追加。第5.1節の該当説明のみの確認で、全文・翻訳12版の校閲完了ではない。",
+    "Section 5.1 Curry-Howard/type-theory wording compared across all 13 editions. JA/EN provide detailed explanations; the 11 condensed translations omitted the distinct Coq/Rocq CIC versus Lean 4 Calculus of Constructions variant distinction. Added concise localized statements to those 11 editions. Isabelle/HOL LCF trust distinction was already present in the comparison table. Passage-level work only, not full-edition review.",
+    "Compared the AI-assisted-proof conclusion with the EN/JA explanation and the short-edition endings. Eight condensed translations (AR/DE/ES/FR/HI/ID/PT/RU) omitted the shared point that AI proposals can be wrong and formal checking is limited to encoded properties and assumptions; added concise localized summaries after the comparison table. KO/zh-cn/zh-tw already expressed the basic limitation. This is passage-level alignment only; idiomatic native editorial review remains open.",
+    "Compared the automata-theoretic LTL/Buchi explanation in JA and EN with all 11 condensed translations. The SPIN-style negated-property automaton, synchronous product, and reachable accepting-cycle explanation were present in JA/EN/DE/KO/zh-cn/zh-tw, but absent from AR/ES/FR/HI/ID/PT/RU. Added concise localized explanations with the official SPIN reference in those seven editions. The text explicitly limits the example to this automata-theoretic approach and does not generalize it to TLC. Passage-level alignment only.",
+    "Compared the complete Astrée/A340 result paragraph in all 13 editions against the detailed JA/EN account and current project evidence. All editions preserve the November 2003 date, primary A340 fly-by-wire C program, 132,000-line scale, 1 h 20 min / 2.8 GHz 32-bit PC / 300 MB run, first zero-false-alarm result for safety-critical reactive software, RTE-only scope, and 2004 A380 extension. Localized numbers and terminology match; no correction was needed in this passage. This does not complete any edition review.",
+    "Compared section 4.3 interval/octagon/polyhedra summaries across all 13 editions. The shared relation example preserves x=y in octagons and derives z=0; interval abstraction loses that relation, and every edition correctly limits results to analyzed properties/models/assumptions. Found that the 11 condensed translations omitted widening convergence and precision limits, and also omitted its practical complexity contrast. Added localized widening/narrowing explanations and the standard octagon DBM-closure O(n^3) cost versus the convex-polyhedra exponential worst case in dimension, with the original 1977 widening paper citation; complexity evidence was checked against Miné (2006) and Zaffanella (2018).",
+    "Compared the weakest-precondition section in JA/EN with all 11 condensed editions. The short editions covered the binary-search example but omitted Dijkstra’s wp definition and command-transformer rules. Added localized summaries covering skip, assignment substitution, sequencing, guarded branching, loop invariant obligations, and the separate termination measure for total correctness; cited the original EWD 472 paper in all 11 additions. This is section-level AI translation and has not had native-language editorial or rendered-math review.",
+    "Compared the weakest-precondition section in JA/EN with all 11 condensed editions. The short editions covered the binary-search example but omitted Dijkstra’s wp definition and command-transformer rules. Added localized summaries covering skip, assignment substitution, sequencing, guarded branching, loop invariant obligations, and the separate termination measure for total correctness; linked the original EWD 472 paper in all 11 additions. This is section-level AI translation and has not had native-language editorial or rendered-math review.",
+    "Rechecked the current Dafny binary-search specification and code in all 13 editions. The sorted-array precondition, half-open interval, outside-interval exclusion invariant, midpoint update, postconditions, and decreases measure are aligned; after stripping localized comments and formatting, the control-flow/code semantics match. JA/EN contain the longer expanded proof discussion while the 11 concise editions preserve the essential specification and mathematical-int behavior caveat. No correction was needed; Dafny execution is claimed only where previously recorded verification evidence supports it.",
+    "Compared section 3.1 model-checking summaries in all 13 editions. The LTL safety and liveness formulas and their CTL counterparts match; every edition includes the limitation that liveness depends on scheduler fairness assumptions. JA/EN additionally define the total Kripke transition relation and infinite traces, while the translations present a shorter conceptual summary. No correction was needed in this passage.",
+    "Compared the DynamoDB AWS case-study result across the 13 editions against the cited 2014 AWS paper. Found that the German edition linked the paper but omitted the reported result. Added that the authors report three bugs in the DynamoDB replication/group-membership TLA+ model, with some counterexample traces requiring 35 steps, and bounded the claim to the examined model rather than production-wide behavior or test detectability. Verified that every edition now carries the 35-step detail and one AWS-paper URL. This remains passage-level AI translation; native German review and rendered-link review are pending.",
+    "Rechecked the Ariane 501 timeline in all 13 current editions: loss of guidance/attitude information about 37 seconds after main-engine ignition (about 30 seconds after lift-off), launcher breakup at H0+39 seconds, and the inquiry-board report link in each edition. ESA’s contemporaneous press release supports the 37-second/30-second timing; the original board report remains linked in all editions. No correction was needed in the timeline passage. Prior comparison notes document the same-cause SRI shutdown order (standby unit first, active unit about 50 ms later); full render/source-link resolution is still pending.",
+    "Rechecked the current Astrée/A340 case-study passages across all 13 editions. They preserve the November 2003 date, primary A340 fly-by-wire C program and 132,000-line size, reported 1 h 20 min run on a 2.8 GHz 32-bit PC with 300 MB, and scope the zero-false-alarm result to the analyzed run-time-error properties/model assumptions. Primary/author-hosted project and Airbus sources were checked in the earlier focused review; the current pass found no new discrepancy. No correction was needed.",
+    "Compared section 5.1 trust-boundary and Curry–Howard claims across all 13 editions against the current Rocq CIC documentation, Lean reference, and Isabelle documentation. The detailed JA/EN text correctly distinguishes dependent-type Curry–Howard in Coq/Rocq and Lean 4 from Isabelle/HOL’s LCF-style inference architecture. The 11 condensed editions’ opening sentences grouped all three under Curry–Howard; revised them to state that distinction and describe CompCert/seL4 as results within formal specifications. Verified each short edition’s text includes the LCF distinction. AI-drafted localization; native-language review and rendered table/link checks remain pending.",
+    "Performed a focused comparison of the AI/formal-verification takeaway in the current conclusions across 13 editions. The shared caveat that model outputs may be wrong and verification covers only the formalized property under assumptions is present in JA/EN and all 11 condensed editions; no unsupported claim of zero hallucinations or complete bug elimination was found in this passage. This was not a review of every conclusion sentence or every reference.",
+    "Checked the final four-approach comparison table in all 13 editions for row/column integrity and scope. All tables retain four approaches and six columns. Clarified the theorem-prover foundations row in every edition: Curry–Howard/dependent-type theory is mapped to Coq/Rocq and Lean 4, while Isabelle/HOL is mapped to HOL and LCF-style inference, avoiding an ambiguous blanket attribution. This does not verify every product example in the table or complete conclusion/reference review.",
+    "比較表のProject Everestを「TLS 1.3全体の検証済み」と読める記述から、一次資料で確認できるTLS 1.3記録層に限定し、公式記録ページへのリンクを日本語・英語に追加。ikOSのNASA表記もNASAの一次資料掲載と照合。比較表の他のツール例・用途の全件検証は未完了。",
+    "Compared the deductive-verification table examples AWS AuthV2 and Cedar against Amazon Science/AWS primary sources. Clarified in all 13 editions that AuthV2 is the Dafny-verified AWS authorization-engine replacement, while Cedar proves properties of Dafny models and differentially tests the Rust implementation; linked both primary sources. This distinguishes model proof from production-code testing and does not claim Cedar Rust itself is formally proved.",
+    "Compared the JA and EN reference lists against citations in their full text. JA listed Z3 but omitted the Csmith PLDI 2011 paper used by its compiler-testing discussion; EN listed Csmith but omitted the Z3 solver paper. Reconciled both lists to the same 11 entries, with DOI links for Csmith and Z3. Verified the Csmith bibliographic record with the Utah author-hosted publication page and DOI and the Z3 metadata with TACAS/DOI-indexed records. The 11 condensed translations use inline links and have no separate reference list; full citation coverage remains under review.",
+    "Compared the full JA/EN conclusion content: JA included the initial seL4 verification-effort figures (about 20 person-years for proof work and 25 person-years for design, documentation, implementation, and verification overall), which were absent from EN. Added the scoped figures and source links to EN. Verified the 20-year proof-effort breakdown in the original SOSP paper and the 25-year overall project figure in the seL4 team’s proof-statistics page. These are project-specific estimates, not general cost forecasts.",
+    "Refreshed the article external-link inventory after current citations: 35 unique URLs across 13 editions are now enumerated. Newly added Everest, AWS AuthV2, Cedar and Z3/Springer links returned HTTP 200/206 and were browser-opened. Direct automated access to the Csmith DOI returned HTTP 403, so the bibliography links the Utah author-hosted publication page and keeps the DOI as bibliographic text; that page is reachable. URL fragments, internal navigation and rendered-link behavior remain pending.",
+    "Extended the scoped seL4 effort comparison from JA/EN to all 11 concise editions: about 20 person-years for proof effort and about 25 person-years for total design/documentation/implementation/verification, explicitly marked as project-specific rather than a general estimate. Added the seL4 project-statistics link in every concise edition. These localized additions are AI drafts and need native-language editing; they do not establish full-edition translation equivalence.",
+    "Checked full-file evidence (not just footer) for all 13 editions: each now contains the scoped seL4 20/25 person-year figures and links the project statistics. JA/EN paragraphs distinguish proof effort from total project effort; 11 compact editions now include concise localized versions. New concise wording remains AI-drafted and awaits native-language review.",
+    "第4.2節のガロア接続・到達可能性の推論を全13版で照合。ガロア随伴、初期状態包含、健全な抽象遷移、post-fixpointから到達可能状態の過大近似を導く式と、モデル化した危険状態に限るSAFE結論を確認。全版の数式に未エスケープの上付き#がありLaTeX描画エラーになり得たため、13版すべてで^{\\#}に修正し、翻訳版のSHA-256を更新。ソース確認のみでHugo/ブラウザ描画は未確認。",
+    "導入第1.1節のDijkstra引用を全13版で照合。EWD 268原典の該当箇所には同じ英文と「samplingだけでは正しさを示せない」説明がある。引用の英文は全版で一致し、有限入力領域を全列挙できる例外も説明される。原典への本文内リンクがなかったJA/ENにEWD 268を追加。これは導入の一節だけの確認で、残りの入力空間数式・記事全体の校閲ではない。",
+    "導入第1.1節の入力空間・全列挙時間を全13版で数値照合。2個のint64入力は2^128通り、毎秒10^9件の仮定で約1.079×10^22年、宇宙年齢1.38×10^10年の約7800億倍となり、短縮版の1.08×10^22年は丸めとして一致。KOにあった有限入力例外を欠く一般化を修正。JA/HI/IDの時点依存「世界最速」主張を仮定上の毎秒10億件に改め、AR/DE/ES/FR/HI/ID/KO/PT/RU/zh-cn/zh-twの実行空間が必ず無限になるとの断定をモデルと仮定に依存する表現へ修正。AI翻訳のため母語校閲は未了。",
+    "第4.1節の事故原因を一次資料に照合。詳細版ではAriane 4由来のAda整列処理が旧要件のため離昇後約40秒継続し、水平速度に関連するBHの64-bit浮動小数点から16-bit符号付き整数への範囲外変換が未保護Operand Errorを起こした因果を確認。短縮版11言語では発生時刻と診断データ誤認はあったが原因連鎖が欠落していたため、各版に簡潔な原因説明を追加。AI翻訳で、母語話者の校閲とブラウザ描画は未了。",
+    "第2.1節のホーア三つ組を全13版で照合。全版で{P} C {Q}、部分正当性では停止時にQ、全正当性では有限ステップで停止してQを満たすという区別が維持され、ループ不変条件と整礎な変量の説明も一致。追加修正は不要。この確認は同節のみで、言語品質・描画・記事全体の確認を完了したとはしない。",
+    "第6節のカリー＝ハワード対応表をJA/ENで再照合。日本語だけ「型Pの項」を「停止するプログラム」と説明していたため、英語版と同じ「型Pを持つ項を構成し、型検査する」表現に修正。Lean公式教材の説明を確認。また両版の比較表でF*を囲むstrong終了タグがMarkdownエスケープで文字列化されていたため、HTML entityでアスタリスクを表し正常に描画されるよう修正。対象記事だけのHugo再生成とJA/EN HTML検査で確認。",
+    "コードフェンス棚卸しを全13版で更新。Java二分探索例とDafny仕様例は、行内コメントを除き空白を正規化した本文が13版で一致。翻訳コメントとインデント/改行以外に制御フロー差はない。Dafny検証は既存の実行記録を参照し、この比較では再実行していない。Python還元コードはJA/ENのみ、C区間解析断片はJAのみで、以前の静的確認範囲と一致。",
+    "生成記事のarticle-content範囲で外部リンクを版ごとに照合。各13版でソースに記載された全24–30リンクがHTMLに出力され、過不足なし。全リンクが35件の外部URL台帳内にある。ヘッダー・言語切替等の共通ページリンクは除外。これはリンク出力と台帳網羅性の確認で、クリック/リンク先再到達確認、フラグメント、内部リンク、ブラウザ視覚確認ではない。",
+    "13言語のMarkdownからコードフェンスを除外し、数式区切り（未エスケープ$、\\(\\)、\\[\\]）の開閉を静的検査。区切りの不一致0件。数学的内容とブラウザ描画は未完了。",
+    "Mermaid図2の抽象領域ラベルが本文の区間・八角形・凸多面体ではなく、11翻訳で楕円体になっていた誤りを修正。AR/DE/ES/FR/HI/ID/KO/PT/RU/zh-CN/zh-TWを本文の用語に統一。JA/ENの一般ラベルは維持。図の後不動点条件の説明も、JAの「不動点」を「後不動点」に、ARの同義表現を「後不動点」に修正。13版の図2構造と用語を静的に検査後、対象限定Hugoビルドを再実行し、13生成HTMLで誤ラベルなし・各ロケールの正しい表記ありを確認。ブラウザ上の図描画・読みやすさは未確認。",
+    "図1のモデル検査欄を再照合。有限状態Kripke構造という探索対象の範囲が10翻訳で図から抜けていたため明示し、BDD/SAT/IC3による状態空間探索の説明を維持。JAの到達可能状態表記を R から R_exact に統一。13版すべての図ラベルを静的照合し、数式区切り検査も再実施。Hugo v0.139.0 extended の記事限定ビルドは exit 0（872 ms）、生成HTML 13版に有限状態ラベルとJAの R_exact が反映された。視覚的な描画・母語話者確認は未実施。",
+    "第1.2節を13版で照合し、Riceの定理の対象（部分計算可能関数の非自明な外延的性質）と、実行時イベントへの直接適用の区別を補正。短縮11翻訳の「任意の非自明な安全性質が判定不能」という過剰一般化を削り、ゼロ除算の不決定性は個別の停止問題帰着で示すこと、ツールの一般的な決定不能性は対象範囲・未解決結果と関連づける表現に変更。SEPの既存出典を全11短縮版に追加。Hugo対象限定ビルド後、生成13ページすべてで出典リンクが本文に1件ずつ出ることを静的確認。英語・日本語の詳述は維持し、結論の一般化のみ厳密化。AI翻訳のため母語話者確認は未了。",
+    "第1.3節の図を全13版で確認し、KO図にだけあった「実到達状態集合はRiceの定理により計算不能」という誤った帰属を修正。任意プログラムの一般的な到達可能性・安全性の一部が停止問題への個別帰着で判定不能、という他版に沿った説明に統一。Hugo再ビルド後、韓国語の生成HTMLから旧帰属が消え、修正文言が反映されたことを確認。",
+    "第1.3節のZH-CN/zh-TWで過近似集合を「稍大／稍大な包絡集合」と限定していたため削除。健全性に必要なのはR_exactを包含することだけで、過近似の大きさを小さく保つ一般保証はない。2言語の生成HTMLに限定表現が残らず、修正文言が出力されることを確認。",
+    "Hoare代入公理・wpの Q[E/x] 説明を掲載する13版すべてに、束縛変数を必要に応じて改名して変数捕獲を避ける capture-avoiding substitution の条件を追加。全13版の記事限定Hugo出力に説明文が表示されることを静的確認。",
+    "SMT結果の説明を第2.5節で追加照合。短縮11版は、検証条件の否定がunsatなら符号化した理論・仮定の範囲で成立、satなら反例モデル、unknown/タイムアウトもあり得る、という対応を保持していることを静的に確認。EN/JAは詳細説明が別構成で、2.4の否定VC例と2.5のsolver limitationを照合。意味を逆転する差は見つからず、修正なし。数式・全節・母語話者レビューは継続。",
+    "第4.3節の八角形領域の計算量を一次論文（Miné, The Octagon Abstract Domain）と照合。DBM閉包のO(n^3)を有理数・実数制約に限定し、高精度な整数制約処理では最悪O(n^4)となり得る但し書きをJA/ENおよび短縮11翻訳へ反映。計算量を示す箇所（表と説明文）を13版で確認し、対象記事限定Hugoビルド後の生成HTML13ページにもO(n^3)/O(n^4)表現が出力されることを静的確認。 O(n^4)を最悪ケースとして述べるよう文言も全翻訳で揃えた。",
+    "対象記事の生成HTML13版で同一ページ内リンクを検査。273個のフラグメント参照がすべて一致するidを持ち、重複idなし。別記事への内部リンク・リンク先到達性は未検査。",
+    "独立節3.5の有無だけでは翻訳欠落と判断せず、ドイツ語版でAWSの35段階結果が3.2節に統合されていることを確認。一次論文の表はDynamoDB複製/グループメンバーシップ系の3件の不具合と、一部35段階の反例を報告しており、DE要約と一致。節構成差を本文欠落と混同しない。",
+    "第3.5節JA/ENにあった発表年の混同を一次書誌で訂正。2014年9月29日付は著者公開原稿の日付、Communications of the ACM掲載は2015年4月と分けて記載し、Amazon Scienceの公式書誌ページを追加。本文の過度な「世界中を驚かせた」/landmark表現も中立な説明へ変更。",
+    "最終比較表の抽象解釈行を13版で照合。JA/ENとアラビア語・中国語2版には「完備束」があったが、DE/ES/FR/HI/ID/KO/PT/RUの8短縮版は単なる「束」としており数学的な構造を弱めていた。POPL 1977のCousot–Cousot一次資料に合わせ、「完備」を8言語で補正し、生成HTML13版すべての用語を確認。短縮版はAIドラフトで、母語話者校閲は別途必要。",
+    "最終比較表行1・行4の訳語を全13版で照合。ID版のair traffic controlが「航空交通の案内役」と読める不自然なpemandu訳だったため、同記事内の既存用語kontrol lalu lintas udaraへ修正。AR版の行4が「seL4の文書化された仕様」としていたため、英・日・他翻訳と本文の証明範囲に合わせ「検証済みのseL4の性質」に修正。2箇所の生成HTMLで旧表現がなく修正文があることを確認。",
+    "比較表の演繹的検証行でSPARK Adaと航空交通管理の例をAdaCore公式SPARK User’s Guideに照合。同資料は契約/アスペクトによる形式検証とair-traffic management applicationsを明記。SPARK Adaの名称に全13版から同ガイドをリンクし、GET Range応答206を確認。",
+    "比較表のモデル検査行にある「完全自動」を一次資料に照合。Spin公式マニュアルはPromelaモデルとユーザー指定の不変条件/性質を入力とし、その後に状態空間を探索すると説明している。モデルや性質の指定まで自動と読めないよう「有限状態モデルと検査対象を指定した後の探索は自動」と13版で明確化し、公式マニュアルをリンク。GET Range 206。",
+    "2026-12-16: Arabic edition, theorem-prover comparison row: clarified that the small kernel checks proof terms (مصطلحات البراهين / proof terms), avoiding ambiguity that it checks tool limits. This is a localized terminology correction only; Arabic edition and all-edition translation review remain incomplete.",
+    "2026-12-16: Article-only Hugo build completed successfully after the Arabic terminology correction (exit 0, 1.2 s); generated Arabic article HTML contains the corrected proof-term wording. Hugo also emitted existing missing search/archive layout and Portuguese translation-string warnings.",
+    "2026-12-16: Compared comparison-table row 4 across JA and all 12 translations. The 11 translated rows had omitted Agda, F*, and the Project Everest TLS 1.3 record-layer example that are present in JA/EN. Added those examples in concise localized wording to all 11; kept the source’s scope limited to the record layer, based on the Project Everest source page. Article-wide translation review remains incomplete."
+  ],
+  "checks": {
+    "meaning": {
+      "status": "partial_review_and_known_corrections_all_editions",
+      "note": "第2章の主要なHoare定義/規則、wpとDafny例を全13版で部分照合。記事全体の段落・用語・数式・リンクの完全な照合は未了。 Chapter 3 liveness/fairness wording and Büchi/TLC scope were also corrected in all 13 editions; only these specific passages were checked. Detailed section 3.4 BMC/IC3 claims checked and corrected in JA/EN; other editions provide abbreviated summaries, not equivalent detailed coverage. The 35-step AWS result is integrated under section 3.2 in German rather than a separate section 3.5. Its summary that the DynamoDB replication/group-membership system had three reported bugs, with some counterexamples requiring 35 steps, matches the AWS paper table; this is a structural difference, not a missing claim. Section 4.1 JA/EN framing now limits abstract interpretation to selected supported properties; all editions link the original ESA inquiry report. Section 1.2 soundness/completeness labels were clarified in all 13 editions to distinguish valid SAFE/counterexample results from total classification and unresolved outcomes. Section 2 WP rules and loop partial-vs-total correctness distinction reviewed in all 13 editions; no full chapter alignment claim. Section 2.5 SMT architecture, result interpretation, symbolic path constraints, and path-growth limitation added to 11 short translations. Section 3.4 BDD/BMC/k-induction/IC3-PDR passage was source-checked in JA/EN and concise equivalent summaries were added in 11 shortened translations; this remains passage-level, not whole-edition proofreading. Astrée/A340 project figures and the RTE-only scope were rechecked against the official project page and Airbus-authored reports; detailed JA/EN wording is scoped, while condensed translations retain different levels of detail and still need full comparison. Section 5.2 CompCert/Csmith and seL4 case-study claims were compared across all 13 editions; condensed translations preserve the tested-component limitation, initial C-to-abstract-specification claim, trusted-component assumptions, and configuration scope of later proofs. Passage-level check only. Section 5.2 CompCert/seL4 short translations now link to the cited primary and official sources; no body-text scope change was made in this citation correction. The four-approach comparison table rows for deductive verification and model checking were tightened in all 13 editions: formal specification/assumption scope and model-relative counterexample traces are now explicit. Passage-level change only. The comparison-table rows for abstract interpretation and interactive theorem proving were also checked across all 13 editions; selected-property/false-alarm limits and the Coq/Rocq-Lean versus Isabelle/HOL trust distinction remain represented. Table-only coverage. Section 5.1 JA/EN now distinguish the Rocq CIC from Lean 4 core theory; this passage was checked against current official specifications. Section 5.1 theory terminology was compared across all 13 editions and aligned to current official Rocq/Lean references; this is passage-level only. Compared the final AI/formal-verification takeaway across the editions and added the missing limited-assurance summary in eight condensed translations; full-edition equivalence and native review remain pending. Compared the SPIN/Buchi procedure across all editions and added the omitted scoped summary to seven condensed translations; full-edition alignment and native review remain pending. Compared the Astrée/A340 result in all 13 editions against the official project page and Airbus-authored report; scope and performance details match, with no correction required in this passage. Section 4.3 was compared across all 13 editions; the interval/octagon relation example and result scope are consistent. Added the missing widening finite-convergence and non-least-fixpoint caveat to 11 concise translations with the 1977 primary paper. Section 1.1 testing-limit exception and concurrent execution-space scope compared across all 13 editions; KO absolute wording and 10 short-edition infinity overclaims corrected. Native-language review remains pending. Section 4.1 now includes the Inquiry Board’s initiating SRI failure mechanism in all 11 concise editions; full translation and native review remain pending. Section 2.1 Hoare-triple partial/total-correctness distinctions checked across all 13 editions; no meaning-changing discrepancy found in this passage. Mermaid図2の抽象領域ラベルが本文の区間・八角形・凸多面体ではなく、11翻訳で楕円体になっていた誤りを修正。AR/DE/ES/FR/HI/ID/KO/PT/RU/zh-CN/zh-TWを本文の用語に統一。JA/ENの一般ラベルは維持。図の後不動点条件の説明も、JAの「不動点」を「後不動点」に、ARの同義表現を「後不動点」に修正。13版の図2構造と用語を静的に検査後、対象限定Hugoビルドを再実行し、13生成HTMLで誤ラベルなし・各ロケールの正しい表記ありを確認。ブラウザ上の図描画・読みやすさは未確認。 図1のモデル検査欄を再照合。有限状態Kripke構造という探索対象の範囲が10翻訳で図から抜けていたため明示し、BDD/SAT/IC3による状態空間探索の説明を維持。JAの到達可能状態表記を R から R_exact に統一。13版すべての図ラベルを静的照合し、数式区切り検査も再実施。Hugo v0.139.0 extended の記事限定ビルドは exit 0（872 ms）、生成HTML 13版に有限状態ラベルとJAの R_exact が反映された。視覚的な描画・母語話者確認は未実施。 第1.2節を13版で照合し、Riceの定理の対象（部分計算可能関数の非自明な外延的性質）と、実行時イベントへの直接適用の区別を補正。短縮11翻訳の「任意の非自明な安全性質が判定不能」という過剰一般化を削り、ゼロ除算の不決定性は個別の停止問題帰着で示すこと、ツールの一般的な決定不能性は対象範囲・未解決結果と関連づける表現に変更。SEPの既存出典を全11短縮版に追加。Hugo対象限定ビルド後、生成13ページすべてで出典リンクが本文に1件ずつ出ることを静的確認。英語・日本語の詳述は維持し、結論の一般化のみ厳密化。AI翻訳のため母語話者確認は未了。 第1.3節の図を全13版で確認し、KO図にだけあった「実到達状態集合はRiceの定理により計算不能」という誤った帰属を修正。任意プログラムの一般的な到達可能性・安全性の一部が停止問題への個別帰着で判定不能、という他版に沿った説明に統一。Hugo再ビルド後、韓国語の生成HTMLから旧帰属が消え、修正文言が反映されたことを確認。 第1.3節のZH-CN/zh-TWで過近似集合を「稍大／稍大な包絡集合」と限定していたため削除。健全性に必要なのはR_exactを包含することだけで、過近似の大きさを小さく保つ一般保証はない。2言語の生成HTMLに限定表現が残らず、修正文言が出力されることを確認。 Hoare代入公理・wpの Q[E/x] 説明を掲載する13版すべてに、束縛変数を必要に応じて改名して変数捕獲を避ける capture-avoiding substitution の条件を追加。全13版の記事限定Hugo出力に説明文が表示されることを静的確認。 SMT結果の説明を第2.5節で追加照合。短縮11版は、検証条件の否定がunsatなら符号化した理論・仮定の範囲で成立、satなら反例モデル、unknown/タイムアウトもあり得る、という対応を保持していることを静的に確認。EN/JAは詳細説明が別構成で、2.4の否定VC例と2.5のsolver limitationを照合。意味を逆転する差は見つからず、修正なし。数式・全節・母語話者レビューは継続。 The JA/EN DynamoDB introduction previously called this a 2014 CACM publication; primary source shows the author-hosted manuscript is dated 2014-09-29, while Amazon Science lists the CACM article in 2015. Corrected both editions and linked the official publication record. The comparison-table abstract-interpretation row was reconciled across all 13 editions. Eight concise translations had dropped the qualifier “complete” from the lattice foundation; the 1977 primary source supports complete-lattice wording, now restored and checked in generated HTML. Comparison-table row 4 in Arabic incorrectly described seL4 as documented specifications rather than verified properties; corrected to match the row in other editions and the proof-scope discussion. Row 1 Indonesian air-traffic-control wording was corrected from “guide” to “control”. Checked the SPARK/air-traffic-management example against AdaCore’s official User’s Guide; it describes SPARK contracts for formal verification and lists air-traffic-management applications. Added this source link in all editions. Refined the model-checking table label “Fully Automatic”: SPIN documentation shows the user supplies a Promela model and properties, after which finite-state exploration is automated. All 13 editions now state this boundary and link the official manual."
+    },
+    "terminology": {
+      "status": "partial_review",
+      "note": "Rice extensional properties vs runtime traces and soundness scope were aligned in the audited introduction; whole-article terminology review pending. Section 4.3 JA/EN domain descriptions and precision/cost comparisons corrected; translated summaries still need full comparison. Section 2.2 corrected two stray Russian words in HI/ID; article-wide Cyrillic scan found no other unintended non-RU-script leakage. Localized the mistakenly Chinese EWD 472 anchor labels in AR/DE/ES/FR/HI/ID/KO/PT/RU; cross-script scan was repeated. Section 5.2 terms for CompCert semantic preservation/Csmith results and seL4 implementation refinement were compared across 13 editions; no scope-changing mistranslation found in this passage. Article-wide terminology review remains pending. Comparison-table wording now consistently distinguishes a modeled counterexample trace from a demonstrated implementation fault across all 13 editions. Clarified Calculus of Inductive Constructions (Rocq) versus Lean 4’s Calculus of Constructions variant with inductive types in JA/EN; full translation-wide terminology review is still pending. Added localized terminology for SRI alignment routine, BH, 64-bit floating-point to signed 16-bit conversion, representable range, and Operand Error in the concise editions; AI localization awaits native review. Mermaid図2の抽象領域ラベルが本文の区間・八角形・凸多面体ではなく、11翻訳で楕円体になっていた誤りを修正。AR/DE/ES/FR/HI/ID/KO/PT/RU/zh-CN/zh-TWを本文の用語に統一。JA/ENの一般ラベルは維持。図の後不動点条件の説明も、JAの「不動点」を「後不動点」に、ARの同義表現を「後不動点」に修正。13版の図2構造と用語を静的に検査後、対象限定Hugoビルドを再実行し、13生成HTMLで誤ラベルなし・各ロケールの正しい表記ありを確認。ブラウザ上の図描画・読みやすさは未確認。 図1のモデル検査欄を再照合。有限状態Kripke構造という探索対象の範囲が10翻訳で図から抜けていたため明示し、BDD/SAT/IC3による状態空間探索の説明を維持。JAの到達可能状態表記を R から R_exact に統一。13版すべての図ラベルを静的照合し、数式区切り検査も再実施。Hugo v0.139.0 extended の記事限定ビルドは exit 0（872 ms）、生成HTML 13版に有限状態ラベルとJAの R_exact が反映された。視覚的な描画・母語話者確認は未実施。 第1.2節を13版で照合し、Riceの定理の対象（部分計算可能関数の非自明な外延的性質）と、実行時イベントへの直接適用の区別を補正。短縮11翻訳の「任意の非自明な安全性質が判定不能」という過剰一般化を削り、ゼロ除算の不決定性は個別の停止問題帰着で示すこと、ツールの一般的な決定不能性は対象範囲・未解決結果と関連づける表現に変更。SEPの既存出典を全11短縮版に追加。Hugo対象限定ビルド後、生成13ページすべてで出典リンクが本文に1件ずつ出ることを静的確認。英語・日本語の詳述は維持し、結論の一般化のみ厳密化。AI翻訳のため母語話者確認は未了。 第1.3節の図を全13版で確認し、KO図にだけあった「実到達状態集合はRiceの定理により計算不能」という誤った帰属を修正。任意プログラムの一般的な到達可能性・安全性の一部が停止問題への個別帰着で判定不能、という他版に沿った説明に統一。Hugo再ビルド後、韓国語の生成HTMLから旧帰属が消え、修正文言が反映されたことを確認。 Hoare代入公理・wpの Q[E/x] 説明を掲載する13版すべてに、束縛変数を必要に応じて改名して変数捕獲を避ける capture-avoiding substitution の条件を追加。全13版の記事限定Hugo出力に説明文が表示されることを静的確認。 Added the mathematical qualifier “complete” to the abstract-interpretation table in DE/ES/FR/HI/ID/KO/PT/RU; localized terms were checked in all 13 generated editions. Native-language review remains outstanding. Corrected the Indonesian air-traffic-control term and the Arabic seL4 table example for consistent technical meaning."
+    },
+    "mathematics": {
+      "status": "partial_review",
+      "note": "Rice適用範囲、帰着構成、到達可能状態過大近似の説明を確認。全記事の式/図描画確認は未了。 Chapter 3 liveness formulas checked for presence in all 13 editions; full chapter mathematics review remains pending. Section 3.4 state-count upper bound and BMC depth formula reviewed in JA/EN; remaining equations and translated summaries not fully reviewed. Section 4.3 JA/EN convex-polyhedra worst-case statement and octagon DBM closure/example reviewed; all article formulae are not yet reviewed. Section 2 WP equations checked against Dijkstra EWD472; clarified that total correctness requires a well-founded termination measure in addition to invariant preservation. Section 2.5 SMT sat/unsat explanation was checked as a query to the negated verification condition; detailed theory formulas still need full cross-edition review. Section 3.4 BMC bound interpretation and k-induction base/step were checked in JA/EN; 11 localized summaries preserve these limits. Other formulas and diagrams remain pending. Japanese section 4.3 interval multiplication endpoint convention (sign rules and 0×±∞=0) checked against Miné lecture notes and clarified; only this source passage. Checked the Curry-Howard/type-theory foundation wording for section 5.1 in JA/EN; no formula changes. Full article and translation comparison remains pending. Section 4.2 Galois-adjunction/reachability argument compared in all 13 editions; fixed the unescaped LaTeX superscript # in 168 occurrences across all editions. Rendered output not yet checked. A Hugo 0.139.0 extended partial-content build generated 13 localized pages; rendered HTML contains 168 escaped markers and zero bare ^# markers. Browser-level formula rendering remains pending. Section 1.1 checked across 13 editions: 2^128 input pairs and the 10^9 tests/s time estimate agree; 1.08e22 in short editions is a rounded form of 1.079e22. 2026-12-16: JA/EN/AR/DE/ES/FR/HI/ID/KO/PT/RU/zh-CN/zh-TW の13原稿を対象に、コードフェンス内を除いて未エスケープの$数が偶数であること、\\( / \\) と \\[ / \\] の開閉数が一致することを静的走査で確認。区切り数の不一致は0件。これは区切りの形式検査のみで、数式の意味・翻訳の同値性・Hugo/ブラウザでの描画を完了した意味ではない。 Mermaid図2の抽象領域ラベルが本文の区間・八角形・凸多面体ではなく、11翻訳で楕円体になっていた誤りを修正。AR/DE/ES/FR/HI/ID/KO/PT/RU/zh-CN/zh-TWを本文の用語に統一。JA/ENの一般ラベルは維持。図の後不動点条件の説明も、JAの「不動点」を「後不動点」に、ARの同義表現を「後不動点」に修正。13版の図2構造と用語を静的に検査後、対象限定Hugoビルドを再実行し、13生成HTMLで誤ラベルなし・各ロケールの正しい表記ありを確認。ブラウザ上の図描画・読みやすさは未確認。 図1のモデル検査欄を再照合。有限状態Kripke構造という探索対象の範囲が10翻訳で図から抜けていたため明示し、BDD/SAT/IC3による状態空間探索の説明を維持。JAの到達可能状態表記を R から R_exact に統一。13版すべての図ラベルを静的照合し、数式区切り検査も再実施。Hugo v0.139.0 extended の記事限定ビルドは exit 0（872 ms）、生成HTML 13版に有限状態ラベルとJAの R_exact が反映された。視覚的な描画・母語話者確認は未実施。 第1.3節のZH-CN/zh-TWで過近似集合を「稍大／稍大な包絡集合」と限定していたため削除。健全性に必要なのはR_exactを包含することだけで、過近似の大きさを小さく保つ一般保証はない。2言語の生成HTMLに限定表現が残らず、修正文言が出力されることを確認。 Hoare代入公理・wpの Q[E/x] 説明を掲載する13版すべてに、束縛変数を必要に応じて改名して変数捕獲を避ける capture-avoiding substitution の条件を追加。全13版の記事限定Hugo出力に説明文が表示されることを静的確認。 SMT結果の説明を第2.5節で追加照合。短縮11版は、検証条件の否定がunsatなら符号化した理論・仮定の範囲で成立、satなら反例モデル、unknown/タイムアウトもあり得る、という対応を保持していることを静的に確認。EN/JAは詳細説明が別構成で、2.4の否定VC例と2.5のsolver limitationを照合。意味を逆転する差は見つからず、修正なし。数式・全節・母語話者レビューは継続。 The comparison-table abstract-interpretation foundation now states complete lattices in all 13 editions, checked against the 1977 Cousot–Cousot primary publication and rendered output."
+    },
+    "code": {
+      "status": "binary_search_example_verified_in_all_13_identical_code_bodies",
+      "note": "The shared Dafny example was extracted from the English edition and verified with Dafny 4.11.0 and Z3 4.12.1: “Dafny program verifier finished with 2 verified, 0 errors”. The whitespace/comment-normalized code bodies in all 13 editions are identical. Verification was run in an isolated temporary directory; no tool or solver files were retained in the repository after cleanup. The JA/EN Halting-to-zero-division construction was statically checked as a reduction and explicitly labeled schematic pseudocode; helper definitions are omitted and it was not run as executable Python. The Japanese interval-analysis C example was corrected from a file-scope while fragment to a complete main function; static inspection only, no compilation/test run. Latest normalized comparison (strip comments/whitespace) confirms the Java and Dafny code bodies are semantically identical across all 13 editions. This is source comparison only; no code was executed in this pass."
+    },
+    "links": {
+      "status": "38_unique_external_urls_inventory_and_rendered_body_parity_checked;same_page_fragments_and_13_article_translation_routes_passed;sitewide_shared_navigation_pending",
+      "note": "Dijkstra and Bloch primary-source links added and checked. Full link reachability and cross-edition link parity remain pending. The AWS paper URL was confirmed against the cited discussion and scope in the source. Added the same official ESA inquiry report PDF with localized anchor text in all 13 editions. Added Dijkstra EWD472 primary-source link to the WP explanation in all 13 editions; exhaustive link reachability/parity checks remain pending. Added official Z3 programming guide and KLEE overview links to section 2.5 in 11 editions; exhaustive link validation remains pending. Four section 3.4 research citations were added to the 11 localized summaries; URLs are present once in each file, but exhaustive link reachability and rendered-link checks remain pending. Reopened the official Astrée project page and two Airbus-authored reports for the A340 example; remaining article links have not been exhaustively checked. Added five direct technical references to the CompCert/Csmith/seL4 case-study paragraph in all 11 condensed translations; their presence and target parity are checked statically, but external reachability and rendered-link checks are still pending. The five new target pages (CompCert docs, Csmith PLDI 2011 page, seL4 2009 paper PDF, seL4 proof-scope page, and seL4 proof statistics) opened successfully on 2026-12-16. The Miné interval-arithmetic lecture PDF was opened and checked for the endpoint multiplication convention on 2026-12-16; other article links and rendered-link checks remain pending. Added and opened the current Rocq 9.3 CIC manual and Lean 4 kernel reference for the JA/EN section 5.1 distinction; article-wide link reachability remains pending. On 2026-12-16, crawled all 30 unique current external URLs across 13 editions using ranged GET: 25 returned HTTP 200/206; the five URLs with a Python TLS certificate-verification failure were individually opened successfully in browser. A dead Alpern-Schneider course-copy URL in EN (HTTP 404) was replaced by the Cornell-hosted original paper PDF. Evidence: docs/translation-review/post/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/links-current-2026-12-16.json. Fragment targets, internal links, and rendered navigation remain unverified. Added the SPIN LTL documentation link to DE/KO/zh-cn/zh-tw, bringing this section reference to 13/13 editions. Normalized the EN Csmith URL to match the canonical URL. The interim 30-URL crawl was superseded by the final report in links-current-2026-12-16.json (31 unique current URLs: 26 HTTP 200/206, five browser-confirmed TLS verification exceptions, and no HTTP errors). Final static check confirms the SPIN source URL appears once in each edition after adding the four missing anchors; the 30-URL report was regenerated from the repaired files. The refreshed 31-URL crawl includes the official Cousot-Cousot 1977 paper added to all 11 concise section 4.3 summaries. EWD 268 link is now present in all 13 editions; the existing 35-URL report already includes this URL. Inline link parity is checked, but no new crawl or browser check was performed in this slice. Current link inventory contains 35 unique raw URLs (30 returned HTTP 200/206; five TLS-verification exceptions were browser-confirmed in the recorded link report). This pass compared the article-content anchors in all 13 generated pages against each edition source: every source link rendered and every rendered article-body link appears in the 35-URL inventory. Header language-switch links are excluded. Target clicking, internal destinations, fragments and browser visual review remain pending. 第1.2節のRice/停止問題の出典を短縮11翻訳に追加。既存の35 URLのうち同一SEP URLを全13版に1つずつ配置し、生成HTML各版で1件を静的確認。既存のリンク到達報告を再利用（新規URLなし）；全リンククリック・内部遷移・フラグメント検査は継続。 記事限定Hugo生成HTMLの同一ページ内フラグメントを13版で検査。合計273件すべての#リンクが対応するidを持ち、重複idは0件。これはページ内アンカーのみの検査で、別ページ内部リンク・外部URLの到達性・ブラウザ遷移確認は未了。 現行の35 unique external URL reportと全13原稿から抽出したURL集合が完全一致。各言語原稿にある全外部URL（JA/EN各30、他は25–26）が対応する生成HTMLに含まれる。各生成ページの翻訳切替リンクは13言語すべての生成記事ページへ解決。記事限定ビルド内での検査であり、全サイト内ルートの検証ではない。 The new Amazon Science URL returns HTTP 200 and is in the updated all-edition URL inventory. AdaCore SPARK User’s Guide added to the deductive-verification row in all editions; HTTP GET with Range returned 206 and the URL renders in all 13 article pages. Added the official Spin Basic Manual link to the model-checking row across all editions; the HTTP GET Range response was 206 and generated HTML contains it in all 13 pages."
+    }
+  },
+  "verifiedCorrections": [
+    "Dafny int は非有界の数学的整数であり、提示コードがJavaの32ビットオーバーフローを直接検証したという説明を全版で修正。機械整数の検証にはbv32などのビットベクトル型または明示的な範囲モデルが要ると明記。",
+    "32ビット整数の反例を、ループ条件low<highを満たすlow=1,200,000,000、high=1,200,000,001に修正。",
+    "二分探索コードの不変条件保存説明にkey<a[mid]側の枝も追加。",
+    "Ariane 5事故の時間基準、SRI停止順序、待機/作動系の間隔、診断データを飛行データと誤認して大きなノズル指令が出た経緯を全版で修正。",
+    "有限テストに関する説明を、有限領域を全数検査できる例外を認める表現に修正。Dijkstraの引用を1970年のNotes on Structured Programmingに帰属。",
+    "二分探索バグの逸話から、全世界の機器・全テストが通過したという裏付けのない断定を除き、Blochの報告内容に限定。",
+    "AstréeのAirbus実績をA380 100万行・誤警報ゼロという誤解を招く記述から、一次資料が裏付けるA340の約132,000行Cコードと対象RTE解析に限定した記述へ修正。",
+    "seL4実績を仕様・実装・環境を無条件に保証する表現から、初期のC実装対抽象仕様の証明と明示された仮定、後続の個別構成/プラットフォーム証明の範囲へ修正。",
+    "AWSの35ステップ事例を論文の高水準反例トレースの報告範囲に限定し、具体的な障害列や手動/ランダムテストでは決して見つからないという未裏付けの断定を全13版で修正。",
+    "EN/JAの定理証明・抽象解釈・健全性における無条件なゼロバグ保証を、モデル化された性質と仮定に関する保証へ限定。",
+    "AWS 35ステップ事例の段落に全13版で原論文リンクを付与し、読者が元の報告範囲を確認できるようにした。",
+    "二分探索証明例の配列境界説明から、コードの事前条件に存在しないN≤MAX_INTを外し、0≤mid<a.LengthをDafnyの探索範囲不変条件から説明。",
+    "日本語・英語の二分探索節で、例示値をZ3の実行結果として装うミリ秒単位の主張を除去し、SMT実行を行っていないことを明示。",
+    "英語版に初期化条件を追加し、二分探索の証明条件を日本語版と同じ初期化・境界・保存・停止・終了後条件の順序で提示。",
+    "Pnueli 1977を時相論理のプログラム検証への応用として表現し、安全性と活性の分解結果をAlpernとSchneiderの研究に帰属。",
+    "英語・日本語のAWS紹介からレビュー/テストでは発見不能という断定を除き、設計時に形式モデルで不具合を発見したという論文の報告範囲に修正。",
+    "CompCertの意味保存を、生成コードの振る舞いが形式化されたソース意味論の許容範囲に含まれるという関係として説明。「振る舞いが完全一致」「全ツールチェーンに欠陥がない」との誤解を訂正。",
+    "Csmithの325件超の報告と当時のCompCert検証済みミドルエンドのテスト結果を、研究が対象にした版・コンポーネントの範囲に限定。40語超の直接引用を削除して出典付きで要約。",
+    "形式検証を幻覚ゼロのソフトウェア工学と呼ぶ過大な見出しを改め、証明支援・SMT・静的解析の結果と限界を区別。",
+    "抽象変換器の最小不動点をWideningで計算するという混同を改め、Wideningは有限回のsound post-fixpoint計算を助けるが、結果は最小抽象不動点とは限らないと全13版で修正。初期状態を変換器に含め、健全性条件のもとで到達可能状態がpost-fixpointの具体化に含まれる式へ修正。",
+    "裏付けのないAriane 5の具体的BH区間値・解析所要時間を日本語から除き、一般的な区間解析の説明へ変更。",
+    "ワイドニングとナローイングが常に厳密な区間へ2〜3ステップで収束するという日本語/英語の断定を、解析設定により結果と精度が変わる説明に修正。",
+    "seL4の初期証明工数を約20人年、プロジェクト全体の設計・文書化・実装・検証を約25人年として区別し、25人年を証明だけの工数とする誤りを修正。",
+    "韓国語・簡体字・繁体字のアリアン5と抽象解釈の説明で、抽象解釈が事故の原因または確実な解決策と誤読され得る表現を改訂。",
+    "韓国語・簡体字・繁体字の二分探索節見出しから100%無欠陥の保証を暗示する表現を除き、仕様と証明条件の範囲を示す見出しへ変更。",
+    "Riceの定理を部分計算可能関数の非自明な外延的性質に限定し、実行トレースの性質と区別。JA/ENのゼロ除算による停止性還元を、TMを安全に1ステップずつデータとして模擬する形にして、還元と対角線論法を区別。残り10翻訳にも定理の適用範囲を反映し、簡体字・繁体字の実行時イベントをRiceの定理の例とする記述を修正。",
+    "Riceの定理を、部分計算可能関数の非自明な外延的性質に限定し、一般到達可能性の判定不能性は停止問題からの帰着として説明。実用解析器の対象モデル、性質、停止性や精度への依存を明示し、モデル全体にバグがないとの含意を除去。",
+    "二分探索の実装逸話から、全世界の機器・全テストが通過したという未裏付けの主張を除去。Blochが報告したJDK実装の約9年後に実プログラム障害が報告された範囲に限定し、関連する5版に原資料リンクを追加。",
+    "Dijkstraのテストに関する引用の誤った1969年NATOソフトウェア工学会議への帰属を修正し、Notes on Structured Programming (1970) に帰属。誤りのあった11翻訳にEWD268一次資料リンクを追加。",
+    "Riceの定理を部分計算可能関数の非自明な外延的性質に限定。一般到達可能性の判定不能性は停止問題からの帰着として説明。形式検証は任意のバグの不存在を保証せず、モデル化された性質と仮定に範囲が限られることを全13版で反映。",
+    "第2章のDafny二分探索節で、未実行なのに検証済みと受け取られ得たAR/DE/ES/FR/HI/ID/PT/RU見出しを仕様・証明条件の例とする見出しへ修正。JA/EN/KO/ZH-CN/ZH-TWも同じ範囲にそろえ、13版すべてに例が静的レビューのみでDafny実行をしていない旨を記録。",
+    {
+      "date": "2026-12-16",
+      "scope": "Chapter 3 liveness formula and automata-theoretic LTL explanation in all 13 editions; focused comparison only, not full-edition review",
+      "correction": "Added scheduling/fairness caveat after the req1 -> eventually crit1 formula in every edition; narrowed JA/EN/DE/KO Büchi algorithm wording to an automata-theoretic LTL approach illustrated by SPIN, linked official SPIN documentation in JA/EN.",
+      "unresolved": "CTL formula/model semantics, the rest of chapter 3 and full article, all mathematical/code/link/diagram correspondence, rendered output and publication checks remain pending."
+    },
+    {
+      "date": "2026-12-16",
+      "scope": "Detailed section 3.4 comparison in Japanese and English; translated editions contain condensed summaries only",
+      "correction": "Qualified the state-count equation as an unconstrained combinatorial upper bound; reframed BDD/BMC/IC3 as complementary techniques rather than solutions to state explosion; corrected BMC trace-depth semantics and bounded nature, removed unsupported solver-size/depth claims, stated k-induction base and step obligations, scoped IC3/PDR claims to safety and model-dependent outcomes. Added links to Bryant (1986), Biere et al. (1999), Bradley (2011).",
+      "unresolved": "Other locales do not include this detailed section; their model-checking summaries and table entries require full meaning/link review. The rest of all editions, rendering, publication and post-publication checks remain pending."
+    },
+    {
+      "date": "2026-12-16",
+      "scope": "AWS 35-step case paragraph in 12 editions (JA, EN, AR, ES, FR, HI, ID, KO, PT, RU, zh-cn, zh-tw); German edition lacks this detailed paragraph",
+      "correction": "Specified that the reported shortest 35-high-level-step counterexample concerns a data-loss bug in the DynamoDB replication/fault-tolerance algorithm, not an unspecified AWS algorithm. Retained explicit limits to the model and assumptions and removed any implication about complete production coverage or testing impossibility. Updated JA/EN heading scope.",
+      "source": "https://lamport.azurewebsites.net/tla/formal-methods-amazon.pdf (pp. 6–7 and summary table, p. 2)"
+    },
+    {
+      "date": "2026-12-16",
+      "scope": "Section 4.1 introduction in JA/EN; source link in all 13 editions",
+      "correction": "Removed an unsupported universal 1-million-line/all-runtime-crashes/no-human-intervention framing. Recast abstract interpretation as an approach for selected supported properties under adequate models and assumptions; made the Ariane 5 connection descriptive rather than suggesting the accident proves abstract interpretation would have prevented it. Added localized links in all editions to the official ESA-hosted Inquiry Board report PDF.",
+      "source": "https://esamultimedia.esa.int/docs/esa-x-1819eng.pdf"
+    },
+    {
+      "date": "2026-12-16",
+      "scope": "Section 1.2 impossibility summary in all 13 editions",
+      "correction": "Removed ambiguous/misleading equivalences of soundness with zero false negatives and completeness with zero false positives. JA/EN now define soundness and completeness for definitive safety verification and explicitly account for unknown/timeouts; condensed translations state the undecidability consequence without confusing false-positive/false-negative labels.",
+      "source": "https://plato.stanford.edu/archives/sum2025/entries/recursive-functions/index.html#Undecidability"
+    },
+    {
+      "date": "2026-12-16",
+      "scope": "Detailed section 4.3 prose and numerical-domain comparison table in JA/EN",
+      "correction": "Removed the overly specific universal O(2^n) polyhedra complexity claim and qualified exponential worst-case growth by dimension, representation, and operation. Labeled the table costs as illustrative; scoped O(n^3) to standard octagon DBM closure; explained why the octagon preserves x=y through y:=x and yields z=0 after z:=x-y. Removed unsupported claims that octagons are the precision/scalability “sweet spot” or Astrée’s core.",
+      "sources": [
+        "https://doi.org/10.1016/j.entcs.2018.03.004",
+        "https://perso.lip6.fr/Antoine.Mine/publi/article-mine-HOSC06.pdf"
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "scope": "Section 5.1 detailed JA/EN kernel and trusted-base explanation",
+      "correction": "Distinguished Coq/Rocq and Lean proof-term checking by small trusted kernels from Isabelle/HOL’s LCF-style construction of theorem values through trusted inference rules. Removed JA wording that implied “100% strict” unconditional correctness; stated that assurance is limited to formalized propositions and depends on the kernel or inference rules, logic, axioms, definitions, and admitted assumptions.",
+      "source": "https://rocq-prover.org/about; https://lean-lang.org/doc/reference/latest/; https://isabelle.in.tum.de/"
+    },
+    {
+      "date": "2026-12-16",
+      "scope": "Section 5 summary diagrams and comparison rows in all 13 editions; JA/EN conclusion; KO/zh-cn/zh-tw conclusion",
+      "correction": "Replaced wording that generalized a small proof-checking kernel to every theorem prover. The diagram/table summaries now distinguish Coq/Rocq and Lean kernel checking from Isabelle/HOL’s LCF-style trusted inference rules. Removed claims that formal tools filter LLM hallucinations 100% or yield zero-bug software; the localized conclusions now state that AI may suggest candidates and formal tools check only formalized claims and assumptions.",
+      "source": "https://rocq-prover.org/about; https://lean-lang.org/doc/reference/latest/; https://isabelle.in.tum.de/; https://isabelle.in.tum.de/website-Isabelle2023/dist/library/Doc/Intro/intro.pdf"
+    },
+    {
+      "date": "2026-12-16",
+      "scope": "Front-matter descriptions in all 13 editions",
+      "correction": "Removed the KO and zh-cn/zh-tw description claims that formal verification eliminates software defects with mathematical certainty, and replaced them with a scoped description of checking specified properties under explicit models and assumptions. Replaced HI “comprehensive analysis” framing with a scope-accurate introduction. Checked the other 10 descriptions for similar guarantees.",
+      "source": "Article scope is established by the corrected undecidability, verification-assumption, and formalized-property explanations; see the section 1.2 and section 5 source checks in this record."
+    },
+    {
+      "date": "2026-12-16",
+      "scope": "English section 5 conclusion paragraph",
+      "correction": "Replaced the remaining generic claim that every proof assistant uses a small trusted kernel with the system-specific distinction already used in the corrected table: Coq/Rocq and Lean check proof terms with small trusted kernels; Isabelle/HOL constructs theorem values through trusted LCF-style inference rules. Clarified the dependent trust assumptions.",
+      "source": "https://rocq-prover.org/about; https://lean-lang.org/doc/reference/latest/; https://isabelle.in.tum.de/; https://isabelle.in.tum.de/website-Isabelle2023/dist/library/Doc/Intro/intro.pdf"
+    },
+    {
+      "date": "2026-12-16",
+      "scope": "Titles in all 13 editions; section 1 safety conclusion and section 3.2 counterexample description in zh-cn/zh-tw",
+      "correction": "Replaced titles that implied a proof of complete bug absence with wording about verifying specified properties. In JA/EN the title was also made explicit about the property scope. The Chinese safety conclusion now states the result only for the analyzed bad-state set under the stated model and assumptions; the counterexample description now says the trace is in the model and that replay in an implementation depends on model correspondence.",
+      "source": "The scope follows the article’s formal over-approximation implication and model-checking construction; see the corrected formulas and the prior section 1/3 source checks in this record."
+    },
+    {
+      "date": "2026-12-16",
+      "scope": "Section 4.3 concise translation summaries in ar/de/es/fr/hi/id/ko/pt/ru/zh-cn/zh-tw",
+      "correction": "Added the numerical abstract-domain content missing from the condensed translations: variable-wise interval bounds and lost relations; octagonal constraints ±x_i±x_j≤c, the y:=x then z:=x−y example, and O(n^3) scoped to standard DBM closure; general linear constraints for convex polyhedra and dimension-dependent exponential worst-case cost; sound over-approximation, possible false alarms, and property/model/assumption scope. Linked Miné’s octagon paper and Zaffanella’s convex-polyhedra cost discussion in each edition.",
+      "sources": [
+        "https://perso.lip6.fr/Antoine.Mine/publi/article-mine-HOSC06.pdf",
+        "https://doi.org/10.1016/j.entcs.2018.03.004"
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "scope": "Section 2 weakest-precondition explanation in all 13 editions",
+      "correction": "Added the standard wp rules for skip, assignment substitution, sequencing, and conditionals to the condensed translations. Clarified that loop invariants yield initialization, preservation, and exit obligations for partial correctness, while total correctness additionally requires a decreasing well-founded termination measure. Added the missing termination obligation to the detailed EN list and narrowed the JA claim about automatic reduction. Linked Dijkstra’s 1975 EWD 472 source in all editions.",
+      "sources": [
+        "https://www.cs.utexas.edu/~EWD/transcriptions/EWD04xx/EWD472.html",
+        "https://dafny.org/dafny/OnlineTutorial/Termination",
+        "https://dafny.org/dafny/DafnyRef/out/DafnyRef.pdf#page=155"
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "scope": "Section 2.2 Hindi and Indonesian editions; Cyrillic-script scan across other non-Russian editions",
+      "correction": "Replaced the stray Russian word “строго” with Hindi “सख्ती से” and Indonesian “secara ketat” in the ranking-function description. Scanned the article editions other than Russian for Cyrillic-script leakage; no other hits were found.",
+      "source": "Direct cross-edition source comparison against the corresponding JA/EN statement that the ranking measure strictly decreases on each iteration."
+    },
+    {
+      "date": "2026-12-16",
+      "scope": "EWD 472 anchor labels in ar/de/es/fr/hi/id/ko/pt/ru",
+      "correction": "Translated the citation label “EWD 472（1975年原文）” into each edition’s language, removing unintended Chinese text from the nine non-Chinese translations. Target URL unchanged. A script-block scan across all 13 article editions found no other unintended cross-script leakage in the checked scripts.",
+      "source": "https://www.cs.utexas.edu/~EWD/transcriptions/EWD04xx/EWD472.html"
+    },
+    {
+      "date": "2026-12-16",
+      "scope": "Section 2.5 concise SMT/symbolic-execution summaries in ar/de/es/fr/hi/id/ko/pt/ru/zh-cn/zh-tw",
+      "correction": "Added the SAT-plus-theory-solver architecture (DPLL(T)/CDCL(T)), examples of supported theories, how sat/unsat/unknown relate to a verification condition’s negation, and symbolic execution’s path-condition queries and path-growth limit. Added official Z3 and KLEE documentation links in all 11 condensed translations.",
+      "sources": [
+        "https://z3prover.github.io/papers/programmingz3",
+        "https://github.com/klee/klee/blob/master/docs/overview"
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "scope": "Section 3.4 concise summaries in ar/de/es/fr/hi/id/ko/pt/ru/zh-cn/zh-tw",
+      "correction": "Added localized summaries of BDD size sensitivity, BMC bounded SAT/UNSAT meaning, k-induction base/step and possible need for strengthening invariants, and IC3/PDR safety-property scope and limitations. Added four research references in each of the 11 condensed editions.",
+      "sources": [
+        "https://people.eecs.berkeley.edu/~russell/classes/cs289/f04/readings/Bryant%3A1986.pdf",
+        "https://ix.cs.uoregon.edu/~michal/Classes/04u/fsv/readings/Biere-BMC.pdf",
+        "https://www.di.ens.fr/~pouzet/cours/mpri/bib/sheeran-FMCAD00.pdf",
+        "https://theory.stanford.edu/~arbrad/papers/IC3.pdf"
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "scope": "Section 5.2 CompCert/Csmith and seL4 case-study citation links in ar/de/es/fr/hi/id/ko/pt/ru/zh-cn/zh-tw",
+      "correction": "Added localized links to the CompCert official development, the PLDI 2011 Csmith study, the 2009 seL4 verification paper, the current proof-scope page, and the project proof statistics. The linked English/Japanese passages already carried sources; the short translated case-study paragraphs did not.",
+      "sources": [
+        "https://compcert.org/doc/",
+        "https://www.flux.utah.edu/paper/yang-pldi11/",
+        "https://sel4.systems/Research/pdfs/sel4-formal-verification-os-kernel.pdf",
+        "https://sel4.org/Verification/proofs.html",
+        "https://trustworthy.systems/projects/OLD/l4.verified/numbers"
+      ],
+      "linkCheck": "All five target pages opened successfully on 2026-12-16; static occurrence counts are one of each target in every affected case paragraph. Rendered-link behavior and other article links remain unverified."
+    },
+    {
+      "date": "2026-12-16",
+      "scope": "Comparison-table rows 1 (deductive verification) and 2 (model checking) in all 13 editions",
+      "correction": "Explicitly scoped deductive-verification claims to specified functional properties relative to a formal specification and assumptions, noting the common need for loop invariants. Scoped model-checking counterexample traces to the analyzed model and noted that their relevance to an implementation depends on model correspondence; retained state explosion as a limitation.",
+      "source": "Cross-edition consistency correction against the article’s detailed sections 2 and 3. No new guarantee was introduced."
+    },
+    {
+      "date": "2026-12-16",
+      "scope": "Halting-problem reduction Python-like code fence in ja/en",
+      "correction": "Marked the illustrative code as schematic pseudocode, stated that simulator helpers are omitted and M/w are fixed into the constructed program, and clarified that dummy_input is arbitrary. The reduction logic itself was not changed.",
+      "sources": [
+        "https://plato.stanford.edu/archives/sum2025/entries/recursive-functions/index.html#Undecidability"
+      ],
+      "application": "Static logic review only; no Python execution because the helper functions are intentionally omitted."
+    },
+    {
+      "date": "2026-12-16",
+      "scope": "Japanese section 4.3 interval-analysis C example",
+      "correction": "Wrapped the loop in int main(void) and added return 0 so the fenced example is a valid standalone C program; the interval-analysis behavior is unchanged.",
+      "application": "Static language-structure review only; no compilation or test was run."
+    },
+    "区間乗算式の端点に ±∞ を含む場合の演算規約が未記載だったため、符号規則と 0×(±∞)=0 を原文に追記し、Minéの区間抽象演算講義資料へリンク。式は維持。",
+    "Coq/RocqとLean 4の基礎理論を同じCICとしてひとまとめに読める説明を修正。RocqのCICとLean 4の帰納型を備えたCalculus of Constructions変種を区別し、依存型理論とCurry–Howard対応の共通点を明記。公式Rocq/Lean資料へのリンクを日本語・英語に追加。",
+    {
+      "date": "2026-12-16",
+      "scope": "Section 5.1, all 13 editions",
+      "claim": "Coq/Rocq core uses the Calculus of Inductive Constructions (CIC); Lean 4 checks a Calculus of Constructions variant with inductive types. Both are dependent type theories. The comparison table separately distinguishes Isabelle/HOL LCF-style trust architecture.",
+      "sources": [
+        "https://rocq-prover.org/doc/V9.3.0/refman/language/cic.html",
+        "https://lean-lang.org/doc/reference/latest/Elaboration-and-Compilation/#the-kernel"
+      ],
+      "result": "Compared JA/EN detailed passages with opening summaries in all 11 condensed translations. Added concise localized distinctions and official source links to those 11 editions. Full-edition review, rendered-page checks, exhaustive link checks, and native-language editorial review remain pending."
+    },
+    {
+      "date": "2026-12-16",
+      "scope": "AI/formal-verification conclusion across all 13 editions",
+      "claim": "AI may propose code, invariants, and proof strategies but can err. Formal verification supports only the encoded property under stated assumptions; assistance does not remove the need to review specifications and assumptions.",
+      "sources": [],
+      "result": "Compared conclusions across the 13 current editions. Added the missing concise takeaway to AR/DE/ES/FR/HI/ID/PT/RU. No new external technical claim was introduced; native-language editorial review and rendered checks remain pending."
+    },
+    {
+      "date": "2026-12-16",
+      "scope": "Section 3 automata-theoretic LTL checking, all 13 editions",
+      "claim": "For the SPIN-illustrated automata-theoretic approach, construct a Buchi automaton for the negated LTL property, form its synchronous product with the system model, and search for a reachable accepting cycle; such a cycle gives an infinite counterexample trace in the model.",
+      "sources": [
+        "https://spinroot.com/spin/Man/ltl.html"
+      ],
+      "result": "Compared all 13 section 3 passages. Added concise localized explanations and the SPIN documentation link to AR/ES/FR/HI/ID/PT/RU. The current addition does not claim the same procedure for TLC. Native-language review, rendering, and exhaustive link checks remain pending."
+    },
+    {
+      "date": "2026-12-16",
+      "scope": "English section 3.2 citation",
+      "claim": "The Alpern-Schneider 1985 paper link in the English edition returned HTTP 404.",
+      "sources": [
+        "https://www.cs.cornell.edu/fbs/publications/DefLiveness.pdf"
+      ],
+      "result": "Replaced the dead NYU course-copy URL with the author-affiliated Cornell-hosted five-page paper PDF. Opened the replacement and confirmed its title, authors, journal, date, and result."
+    },
+    {
+      "date": "2026-12-16",
+      "scope": "Section 3 automata-theoretic LTL citation parity",
+      "claim": "DE, KO, zh-cn, and zh-tw already described the SPIN-style Buchi procedure but did not link the SPIN documentation; EN also used a noncanonical Csmith URL variant.",
+      "sources": [
+        "https://spinroot.com/spin/Man/ltl.html",
+        "https://www.flux.utah.edu/paper/yang-pldi11/"
+      ],
+      "result": "Added the official SPIN LTL reference to the four existing method summaries. Normalized the English Csmith link to the same canonical trailing-slash URL used in the other editions."
+    },
+    {
+      "date": "2026-12-16",
+      "scope": "Section 4.3 widening/narrowing coverage, all 13 editions",
+      "claim": "Widening accelerates abstract iteration by extrapolating increasing chains, yielding stabilization at a sound post-fixpoint after finitely many steps under the widening construction. Narrowing can improve precision but does not generally guarantee the least abstract fixpoint; results depend on operators and iteration schedule.",
+      "sources": [
+        "https://www.di.ens.fr/~cousot/COUSOTpapers/publications.www/CousotCousot-POPL-77-ACM-p238--252-1977.pdf"
+      ],
+      "result": "Checked the original Cousot-Cousot 1977 paper and the detailed JA/EN derivation. Added the omitted convergence and precision summary plus primary-source link to AR/DE/ES/FR/HI/ID/KO/PT/RU/zh-cn/zh-tw. Other section 4.3 relationships and scope are consistent across all editions. Native-language review, rendered math, and full-edition review remain pending."
+    },
+    {
+      "date": "2026-12-16",
+      "scope": "Section 4.2 LaTeX notation, all 13 editions",
+      "claim": "The abstract-domain superscript marker was written as a bare # in LaTeX math (e.g. a^# and F^#), which is invalid LaTeX and may prevent math rendering. The semantic content of the Galois connection and reachability argument was compared across all editions.",
+      "sources": [],
+      "result": "Escaped the marker consistently as ^{\\#} in all 13 editions (168 occurrences). The formula chain retains the adjunction, sound abstract transfer, initial-state inclusion, post-fixpoint, reachable-state overapproximation, and model-scoped bad-state exclusion. Updated current source/translation SHA-256 hashes. Hugo rendering, native-language review, and full-edition review remain pending."
+    },
+    {
+      "date": "2026-12-16",
+      "scope": "Section 1.1 Dijkstra quotation source, JA/EN",
+      "claim": "The exact English quotation appeared in all 13 editions. JA/EN had no inline link beside the quotation, while the other 11 editions linked EWD 268. The original archive reproduces the quotation and the preceding point about correctness by sampling.",
+      "sources": [
+        "https://www.cs.utexas.edu/~EWD/transcriptions/EWD02xx/EWD268.html"
+      ],
+      "result": "Added a direct link to the EWD 268 primary source in JA and EN. The adjacent explanation retains the finite-domain exhaustive-testing exception; this passage-level fix does not complete article review."
+    },
+    {
+      "date": "2026-12-16",
+      "scope": "Section 1.1 finite-testing example, all 13 editions",
+      "claim": "Checked the two-int64 input count (2^128), the assumed 10^9 tests/s, the resulting 1.079e22 years, the 1.38e10-year universe-age comparison (~780 billion), and cross-edition rounding. The Korean edition incorrectly said finite testing can never prove correctness, omitting exhaustive testing of a finite domain. Hindi and Indonesian called the assumed machine the world’s fastest; Japanese had the same time-sensitive superlative. Ten condensed translations described concurrent execution paths as necessarily diverging to infinity.",
+      "sources": [
+        "https://www.cs.utexas.edu/~EWD/transcriptions/EWD02xx/EWD268.html"
+      ],
+      "result": "Restored the finite-domain exhaustive-testing exception in KO; removed time-sensitive fastest-supercomputer wording from JA/HI/ID; reframed execution-space growth in all 11 concise translations as potentially unbounded or infinite depending on the model and assumptions. Arithmetic matches the detailed editions; 1.08e22 in short editions is rounded. AI localization requires native-language review."
+    },
+    {
+      "date": "2026-12-16",
+      "scope": "Section 4.1 Ariane 501 failure mechanism, 11 concise editions",
+      "claim": "The short editions gave the SRI shutdown sequence and OBC misinterpretation but omitted the documented initiating mechanism. The Inquiry Board report states that an inherited Ariane 4 alignment routine continued about 40 seconds after lift-off; converting horizontal-bias BH from 64-bit floating point to signed 16-bit integer exceeded the representable range and raised an unprotected Operand Error.",
+      "sources": [
+        "https://esamultimedia.esa.int/docs/esa-x-1819eng.pdf",
+        "https://www.esa.int/media-advisories/news-media/media/media-advisories/n-33-1996-ariane-501-presentation-of-inquiry-board-report"
+      ],
+      "result": "Added the scoped causal chain to AR/DE/ES/FR/HI/ID/KO/PT/RU/zh-cn/zh-tw before the existing primary-report link. The edits preserve the existing localized timing, SRI order, and OBC response. This is AI-drafted localization and needs native-language review."
+    },
+    {
+      "date": "2026-12-16",
+      "scope": "Section 6 Curry–Howard table and F* display, JA/EN",
+      "claim": "The JA mapping table called a proof term a “terminating program,” which was stronger than EN’s standard propositions-as-types wording. The JA and EN tool lists used <strong>F\\</strong>*; generated HTML escaped the closing tag and displayed malformed markup.",
+      "sources": [
+        "https://lean-lang.org/theorem_proving_in_lean4/Propositions-and-Proofs/"
+      ],
+      "result": "Reworded JA to “construct a term of type P and type-check it,” consistent with the Lean reference’s account of propositions as types and proofs as terms. Replaced the malformed F* markup with an HTML asterisk entity in JA/EN. Targeted Hugo build generated all pages; HTML checks show <strong>F*</strong> and the revised Japanese wording."
+    },
+    "数値抽象領域図の誤訳「楕円体」を11翻訳から除き、本文どおりの「凸多面体」に修正。JA/AR図の F#(a#) ⊑# a# 条件も「固定点」ではなく「後不動点」と明示。Hugo生成HTML 13版で反映を静的確認。",
+    "図1のモデル検査説明で10翻訳に欠けていた有限状態Kripkeモデルの範囲を明記し、JAのR記法をR_exactへ統一。13版のソース・生成HTMLを静的確認。",
+    "Riceの定理を任意の安全性質全般へ拡張していた短縮版11言語を修正。Riceの extensional property の対象と runtime event の区別を明記し、イベント固有の不決定性には停止問題からの個別帰着が必要と説明。SEP参照リンクを全13版に配置し、生成HTMLで各1件確認。",
+    "KOの到達可能状態図からRice定理への誤った帰属を削除し、停止問題への個別帰着という正しい範囲に修正。対象ページの生成HTMLで旧文言なし・新文言ありを確認。",
+    "ZH-CN/zh-TW 1.3節から over-approximation が「少し大きい」とする未裏付けの精度制約を削除。Hugo出力2ページで旧表現なし・修正文言ありを確認。",
+    "全13版の代入公理・wp説明に捕獲回避置換（必要時の束縛変数改名）を追記し、生成HTML全13版で反映を確認。",
+    "第4.3節の八角形DBM閉包計算量を一次資料の数値領域別説明に合わせ、O(n^3)は有理数/実数制約、高精度な整数制約処理は最悪O(n^4)となり得ると全13版で明記。記事限定生成HTML13版で修正後の計算量が出力されることを確認。",
+    "JA/ENのAWS論文を「2014年にCACM掲載」とした誤記を修正。一次原稿の日付と2015年4月のCACM掲載を区別し、公式Amazon Science書誌（HTTP 200）をリンク。",
+    "最終比較表のAbstract Interpretation行で欠落していたcomplete latticeの「complete」をDE/ES/FR/HI/ID/KO/PT/RUの8翻訳に反映。一次資料と13言語の生成HTMLを確認。",
+    "比較表の演繹的検証行：IDのpemandu lalu lintas udaraをair traffic controlに対応するkontrol lalu lintas udaraに修正。",
+    "比較表の対話的定理証明行：ARの「seL4の文書化された仕様」を「検証済みのseL4の性質」に修正し、他版および本文の意味に整合。",
+    "SPARK Adaの形式検証と航空交通管理用途を裏付けるAdaCore公式ガイドを比較表ツール名に13版すべて追加。GET 206、生成HTML13版でリンク出力を確認。",
+    "モデル検査の自動化範囲を限定し、モデル/検査性質を与えた後の有限状態探索が自動であると全13版の比較表に明記。Spin公式マニュアルに基づく。"
+  ],
+  "sourceChecks": [
+    {
+      "title": "Dijkstra archive: Structured programming (EWD268)",
+      "url": "https://www.cs.utexas.edu/~EWD/transcriptions/EWD02xx/EWD268.html"
+    },
+    {
+      "title": "Dafny official documentation: integer and bit-vector types",
+      "url": "https://dafny.org/dafny/VerificationOptimization/VerificationOptimization"
+    },
+    {
+      "title": "AWS formal methods paper by Newcombe et al.",
+      "url": "https://lamport.azurewebsites.net/tla/formal-methods-amazon.pdf"
+    },
+    {
+      "title": "Ariane 501 Inquiry Board report",
+      "url": "https://www.aldebaran.cz/bulletin/2024_13/esa-x-1819eng.pdf"
+    },
+    {
+      "title": "ESA announcement summarizing Ariane 501 inquiry report",
+      "url": "https://www.esa.int/nl/media-advisories/news-media/media/media-advisories/n-33-1996-ariane-501-presentation-of-inquiry-board-report"
+    },
+    {
+      "title": "Joshua Bloch, Google Research Blog (2006)",
+      "url": "https://research.google/blog/extra-extra-read-all-about-it-nearly-all-binary-searches-and-mergesorts-are-broken/?m=1"
+    },
+    {
+      "title": "Astrée project overview (official)",
+      "url": "https://www.astree.ens.fr/"
+    },
+    {
+      "title": "Astrée from Research to Industry (Delmas & Souyris)",
+      "url": "https://www.di.ens.fr/~delmas/papers/sas07.pdf"
+    },
+    {
+      "title": "Experimental Assessment of Astrée",
+      "url": "https://www.di.ens.fr/~delmas/papers/safecomp07.pdf"
+    },
+    {
+      "title": "seL4 2009 verification paper",
+      "url": "https://www.read.seas.harvard.edu/~kohler/class/cs260r-s17/klein10sel4.pdf"
+    },
+    {
+      "title": "seL4 proof statistics",
+      "url": "https://trustworthy.systems/projects/OLD/l4.verified/numbers"
+    },
+    {
+      "title": "seL4 verification scope",
+      "url": "https://sel4.org/Verification/proofs.html"
+    },
+    {
+      "title": "Alpern & Schneider (1985), Defining Liveness",
+      "url": "https://cs.nyu.edu/~apanda/classes/fa22/papers/alpern85defining.pdf"
+    },
+    {
+      "title": "Pnueli (1977), The Temporal Logic of Programs",
+      "url": "https://users.cs.utah.edu/~tch/notes/PSSAT/IR/SAT/pnueli_temporal_1977.pdf"
+    },
+    {
+      "title": "Csmith PLDI 2011 study",
+      "url": "https://www.flux.utah.edu/paper/yang-pldi11/"
+    },
+    {
+      "title": "CompCert commented Coq/Rocq development",
+      "url": "https://compcert.org/doc/"
+    },
+    {
+      "title": "CompCert user manual",
+      "url": "https://compcert.org/man/manual001.html"
+    },
+    {
+      "title": "Cousot & Cousot, Theories, Solvers and Abstract Interpretation",
+      "url": "https://www.di.ens.fr/~cousot/publications.www/CousotCousotMauborgne-JACM-59-6-32p-2012.pdf"
+    },
+    {
+      "title": "Klein et al. (2009), seL4: Formal Verification of an OS Kernel",
+      "url": "https://sel4.systems/Research/pdfs/sel4-formal-verification-os-kernel.pdf"
+    },
+    {
+      "title": "Stanford Encyclopedia of Philosophy: Recursive Functions, §3.2 (Rice’s theorem and index sets)",
+      "url": "https://plato.stanford.edu/archives/sum2025/entries/recursive-functions/index.html#Undecidability",
+      "checked": "2026-12-16",
+      "scope": "非自明なindex setのRice定理、部分計算可能関数の外延的性質、全域性と定数0関数の例を照合。"
+    },
+    {
+      "title": "Bloch, Joshua: Extra, Extra - Nearly All Binary Searches and Mergesorts are Broken (Google Research, 2006)",
+      "url": "https://research.google/blog/extra-extra-read-all-about-it-nearly-all-binary-searches-and-mergesorts-are-broken/",
+      "checked": "2026-12-16",
+      "scope": "JDK版binary search bug was reported after breaking a program, after about nine years; no universal all-devices/all-tests claim."
+    },
+    {
+      "title": "Dijkstra archive: Structured programming (EWD268)",
+      "url": "https://www.cs.utexas.edu/~EWD/transcriptions/EWD02xx/EWD268.html",
+      "checked": "2026-12-16",
+      "scope": "Testing maxim source and EWD268; corrected false attribution to 1969 NATO software engineering conference."
+    },
+    {
+      "date": "2026-12-16",
+      "claim": "TLA+ fairness assumptions constrain behaviors by requiring continuously enabled actions to eventually execute; SPIN documents LTL translation into never claims encoding Büchi acceptance conditions.",
+      "sources": [
+        "https://lamport.azurewebsites.net/tla/c-manual.pdf#page=56",
+        "https://spinroot.com/spin/Man/ltl.html"
+      ],
+      "application": "Used only to clarify that liveness formulas alone do not entail scheduler progress and to scope the Büchi construction to an automata-theoretic LTL checker such as SPIN; no claim is made that fairness is always required or that TLC uses this exact pipeline."
+    },
+    {
+      "date": "2026-12-16",
+      "claim": "BMC encodes paths of bounded length k and satisfiability yields a counterexample at the checked bound; an UNSAT result does not by itself prove unbounded safety without a completeness argument. Bradley IC3 incrementally generates inductive clauses over approximate reachability information and returns an inductive strengthening or a counterexample trace. Bryant 1986 describes graph representations/algorithms for Boolean functions and warns typical compactness is not a worst-case guarantee.",
+      "sources": [
+        "https://ix.cs.uoregon.edu/~michal/Classes/04u/fsv/readings/Biere-BMC.pdf",
+        "https://theory.stanford.edu/~arbrad/papers/IC3.pdf",
+        "https://people.eecs.berkeley.edu/~russell/classes/cs289/f04/readings/Bryant%3A1986.pdf"
+      ],
+      "application": "Corrected only the detailed JA/EN section 3.4 claims; did not assert general solver performance or that any method removes state explosion."
+    },
+    {
+      "date": "2026-12-16",
+      "claim": "The AWS paper describes a DynamoDB replication/fault-tolerance algorithm and reports a bug that could lead to data loss; its shortest error trace contained 35 high-level steps. The summary table lists the DynamoDB replication/group-membership system and reports three bugs, some requiring 35-step traces.",
+      "sources": [
+        "https://lamport.azurewebsites.net/tla/formal-methods-amazon.pdf"
+      ],
+      "application": "Replaced generic attribution to an AWS fault-tolerant algorithm in the 12 editions that contained the 35-step claim; no expanded exposition was inserted into the shorter German edition."
+    },
+    {
+      "date": "2026-12-16",
+      "claim": "The official Ariane 501 Inquiry Board report is hosted on ESA multimedia; ESA’s contemporaneous summary attributes the loss of guidance and attitude information to 37 seconds after main engine ignition (30 seconds after lift-off).",
+      "sources": [
+        "https://esamultimedia.esa.int/docs/esa-x-1819eng.pdf",
+        "https://www.esa.int/media-advisories/news-media/media/media-advisories/n-33-1996-ariane-501-presentation-of-inquiry-board-report"
+      ],
+      "application": "Linked the original report from the 4.1 accident narrative in each edition and narrowed JA/EN framing to avoid implying that abstract interpretation establishes absence of all runtime errors or that this theory necessarily would have prevented the accident."
+    },
+    {
+      "date": "2026-12-16",
+      "claim": "For arbitrary programs, undecidable properties cannot be decided by an always-terminating procedure; a useful verifier must limit the program/property class, provide only one-sided guarantees, or leave cases unresolved.",
+      "sources": [
+        "https://plato.stanford.edu/archives/sum2025/entries/recursive-functions/index.html#Undecidability"
+      ],
+      "application": "Clarified the verifier contract and output semantics in section 1.2; removed misassigned false-positive/false-negative labels."
+    },
+    {
+      "date": "2026-12-16",
+      "claim": "Convex-polyhedra abstract interpretation has worst-case exponential complexity in dimension, with costs depending on representation conversion and operations. Antoine Miné’s octagon-domain work describes DBM representation and graph-based operators with O(n^3) costs.",
+      "sources": [
+        "https://doi.org/10.1016/j.entcs.2018.03.004",
+        "https://perso.lip6.fr/Antoine.Mine/publi/article-mine-HOSC06.pdf"
+      ],
+      "application": "Used qualitative worst-case scaling instead of an unsupported fixed O(2^n) bound; restricted octagon complexity statement to standard closure."
+    },
+    {
+      "date": "2026-12-16",
+      "claim": "Rocq (formerly Coq) and Lean check proof terms with trusted kernels; Isabelle/HOL follows an LCF-style architecture in which theorem values are constructed using trusted inference rules.",
+      "sources": [
+        "https://rocq-prover.org/about",
+        "https://lean-lang.org/doc/reference/latest/",
+        "https://isabelle.in.tum.de/",
+        "https://isabelle.in.tum.de/website-Isabelle2023/dist/library/Doc/Intro/intro.pdf"
+      ],
+      "application": "Scoped the section 5.1 trust-boundary explanation in the detailed JA and EN editions. This source check does not constitute full-edition review."
+    },
+    {
+      "date": "2026-12-16",
+      "claim": "The trust mechanism differs across proof assistants: Coq/Rocq and Lean check proof terms with trusted kernels, whereas Isabelle/HOL uses an LCF-style trusted inference architecture. Formal verification checks encoded statements under encoded assumptions and is not a general proof of defect-free software.",
+      "sources": [
+        "https://rocq-prover.org/about",
+        "https://lean-lang.org/doc/reference/latest/",
+        "https://isabelle.in.tum.de/",
+        "https://isabelle.in.tum.de/website-Isabelle2023/dist/library/Doc/Intro/intro.pdf"
+      ],
+      "application": "Corrected the section 5 comparison diagram/table in all 13 editions; corrected the detailed JA/EN conclusion and the overclaiming KO/zh-cn/zh-tw conclusion. Not a complete review of those editions."
+    },
+    {
+      "date": "2026-12-16",
+      "claim": "The proof-assistant trust-boundary distinction also applies in the article conclusion: Coq/Rocq and Lean use trusted kernels to check proof terms, while Isabelle/HOL follows an LCF-style trusted inference architecture.",
+      "sources": [
+        "https://rocq-prover.org/about",
+        "https://lean-lang.org/doc/reference/latest/",
+        "https://isabelle.in.tum.de/",
+        "https://isabelle.in.tum.de/website-Isabelle2023/dist/library/Doc/Intro/intro.pdf"
+      ],
+      "application": "Corrected the remaining generalization in the detailed English conclusion to match the reviewed section 5 table and JA conclusion."
+    },
+    {
+      "date": "2026-12-16",
+      "claim": "The interval domain records per-variable bounds and can lose relational constraints; the octagon domain uses constraints of the form ±x_i±x_j≤c and standard DBM closure is cubic; convex-polyhedra analysis has exponential worst-case complexity, while practical costs depend on representation and operations.",
+      "sources": [
+        "https://perso.lip6.fr/Antoine.Mine/publi/article-mine-HOSC06.pdf",
+        "https://doi.org/10.1016/j.entcs.2018.03.004",
+        "https://arxiv.org/abs/cs/0703084"
+      ],
+      "application": "Added concise translated summaries of JA/EN section 4.3 to all 11 existing non-JA/non-EN editions. The summary labels the cubic cost as standard DBM closure and the exponential bound as worst-case and dimension-dependent."
+    },
+    {
+      "date": "2026-12-16",
+      "claim": "Dafny supports chained comparison expressions and forall quantifiers; decreases annotations express a strictly decreasing well-founded termination measure; its int type denotes unbounded mathematical integers, unlike bounded bit-vector types.",
+      "sources": [
+        "https://dafny.org/dafny/QuickReference",
+        "https://dafny.org/dafny/OnlineTutorial/Termination",
+        "https://dafny.org/dafny/DafnyRef/DafnyRef.html"
+      ],
+      "application": "Statically checked the shared binary-search example in all 13 editions against these language semantics. Whitespace/comment-normalized code bodies match. No Dafny CLI or global Dafny dotnet tool is installed, so no compilation or proof verification is claimed."
+    },
+    {
+      "date": "2026-12-16",
+      "claim": "The binary-search specification and loop proof obligations are accepted by Dafny; the code uses Dafny mathematical int rather than fixed-width machine integers.",
+      "sources": [
+        "https://dafny.org/dafny/QuickReference",
+        "https://dafny.org/dafny/OnlineTutorial/Termination",
+        "https://dafny.org/dafny/DafnyRef/DafnyRef.html",
+        "https://github.com/Z3Prover/z3/releases/tag/z3-4.12.1"
+      ],
+      "application": "Ran the English code block through Dafny 4.11.0 with Z3 4.12.1 (2 verified, 0 errors); whitespace/comment-normalized code bodies are identical in the 13 article editions. Z3 release archive SHA-256 verified as CE2D658D007C4F5873D2279BD031D4E72500B388E1EF2D716BD5F86AF19B20D2."
+    },
+    {
+      "date": "2026-12-16",
+      "claim": "Dijkstra’s guarded-command calculus includes reasoning about repetition and termination; a loop invariant supports partial-correctness obligations, while total correctness also needs a variant/decreases measure that decreases in a well-founded order.",
+      "sources": [
+        "https://www.cs.utexas.edu/~EWD/transcriptions/EWD04xx/EWD472.html",
+        "https://dafny.org/dafny/OnlineTutorial/Termination",
+        "https://dafny.org/dafny/DafnyRef/out/DafnyRef.pdf#page=155"
+      ],
+      "application": "Corrected the detailed EN/JA wp explanation and added concise localized wp rules and loop-correctness distinctions to the 11 condensed translations."
+    },
+    {
+      "date": "2026-12-16",
+      "claim": "Mainstream SMT solvers combine Boolean SAT search with theory solvers (DPLL(T)/CDCL(T)); symbolic execution forks states at symbolic branches, accumulates path constraints, and uses a solver to test path feasibility or derive inputs. Path growth limits exhaustive path exploration.",
+      "sources": [
+        "https://z3prover.github.io/papers/programmingz3",
+        "https://github.com/klee/klee/blob/master/docs/overview",
+        "https://www.usenix.org/legacy/events/osdi08/tech/full_papers/cadar/cadar_html/index.html"
+      ],
+      "application": "Added concise localized explanations of the solver architecture and symbolic-execution workflow to 11 shortened translations of section 2.5; source limitations on unsupported/unknown results were retained."
+    },
+    {
+      "date": "2026-12-16",
+      "claim": "BDD representation size depends on the Boolean function and variable ordering; bounded model checking searches for counterexamples up to a chosen depth and UNSAT alone excludes only encoded paths to that bound; k-induction combines a bounded base with an induction step; IC3/PDR is a SAT-based property-directed method for safety properties.",
+      "sources": [
+        "https://people.eecs.berkeley.edu/~russell/classes/cs289/f04/readings/Bryant%3A1986.pdf",
+        "https://ix.cs.uoregon.edu/~michal/Classes/04u/fsv/readings/Biere-BMC.pdf",
+        "https://www.di.ens.fr/~pouzet/cours/mpri/bib/sheeran-FMCAD00.pdf",
+        "https://theory.stanford.edu/~arbrad/papers/IC3.pdf"
+      ],
+      "application": "Checked the detailed JA/EN section and added concise corresponding summaries and citations to the 11 abbreviated translations. This is passage-level source checking, not full-edition review."
+    },
+    {
+      "date": "2026-12-16",
+      "claim": "The Astrée project reports that in November 2003 it automatically proved the absence of run-time errors in the 132,000-line C primary fly-by-wire flight-control program of the Airbus A340; the reported run took 1 hour 20 minutes on a 2.8 GHz 32-bit PC using 300 MB. The zero-false-alarm result is scoped to the analyzed program and the defined RTE property, not all software defects.",
+      "sources": [
+        "https://www.astree.ens.fr/",
+        "https://www.di.ens.fr/~delmas/papers/sas07.pdf",
+        "https://www.di.ens.fr/~delmas/papers/safecomp07.pdf"
+      ],
+      "application": "Rechecked the official project page and two Airbus-authored research reports. The detailed JA/EN exposition uses this scoped interpretation. Condensed translation editions merge this case into section 4.2 and vary in which performance details they retain; a full edition-by-edition comparison remains pending."
+    },
+    {
+      "date": "2026-12-16",
+      "scope": "Section 5.1 JA/EN terminology and source attribution: Rocq’s Calculus of Inductive Constructions and Lean 4’s Calculus of Constructions variant with inductive types.",
+      "sources": [
+        "https://rocq-prover.org/doc/V9.3.0/refman/language/cic.html",
+        "https://lean-lang.org/doc/reference/latest/Elaboration-and-Compilation/#the-kernel"
+      ],
+      "result": "Official current references opened; the distinction is supported. This is passage-level source validation only."
+    },
+    {
+      "date": "2026-12-16",
+      "scope": "Section 5.1 type-theory statements",
+      "sources": [
+        "https://rocq-prover.org/doc/V9.3.0/refman/language/cic.html",
+        "https://lean-lang.org/doc/reference/latest/Elaboration-and-Compilation/#the-kernel"
+      ],
+      "result": "Official references were checked against JA/EN wording; the same supported distinction is now stated in all 11 condensed translations."
+    },
+    {
+      "date": "2026-12-16",
+      "scope": "SPIN automata-theoretic LTL passage",
+      "sources": [
+        "https://spinroot.com/spin/Man/ltl.html"
+      ],
+      "result": "Official SPIN LTL documentation linked from JA/EN and used for the seven localized summaries; claim scope remains the automata-theoretic approach illustrated by SPIN."
+    },
+    {
+      "date": "2026-12-16",
+      "scope": "Article-wide external URL reachability",
+      "sources": [
+        "https://www.cs.cornell.edu/fbs/publications/DefLiveness.pdf"
+      ],
+      "result": "Inventoried 31 unique URLs across all 13 editions. 26 returned HTTP 200 or 206 to ranged GET; five Python TLS certificate failures were individually opened successfully in browser. Replaced one former 404 link. Current unique external URL reachability passed; fragments, internal anchors, and rendered navigation still need checks."
+    },
+    {
+      "date": "2026-12-16",
+      "scope": "Section 3 SPIN citation parity across 13 editions",
+      "sources": [
+        "https://spinroot.com/spin/Man/ltl.html"
+      ],
+      "result": "The official SPIN LTL reference is now present exactly once in all 13 Markdown editions."
+    },
+    {
+      "date": "2026-12-16",
+      "scope": "Astrée/A340 section 4.4 and condensed translation equivalents, 13 editions",
+      "sources": [
+        "https://www.astree.ens.fr/",
+        "https://www.di.ens.fr/~delmas/papers/sas07.pdf"
+      ],
+      "result": "The official Astrée project page confirms the November 2003 automatic analysis, 132,000 lines of primary A340 flight-control C, 1h20 on a 2.8GHz 32-bit PC with 300MB, A380 extension from January 2004, and that zero false alarms for RTE proof on the A340 was the first attained in safety-critical reactive software. All 13 article passages preserve those limits; no correction was required."
+    },
+    {
+      "date": "2026-12-16",
+      "scope": "Section 4.3 widening and narrowing",
+      "sources": [
+        "https://www.di.ens.fr/~cousot/COUSOTpapers/publications.www/CousotCousot-POPL-77-ACM-p238--252-1977.pdf"
+      ],
+      "result": "The primary paper defines widening as an upper-bound operator whose iterated chains stabilize, and its interval example shows a coarse post-fixpoint and later narrowing. It explicitly treats approximations as approximate, not generally least/exact."
+    },
+    {
+      "date": "2026-12-16",
+      "scope": "Cousot-Cousot 1977 source-link reachability",
+      "sources": [
+        "https://www.di.ens.fr/~cousot/COUSOTpapers/publications.www/CousotCousot-POPL-77-ACM-p238--252-1977.pdf"
+      ],
+      "result": "Official author-hosted primary paper opened in browser; included in the regenerated all-edition 31-URL ranged GET crawl (HTTP 200/206)."
+    },
+    {
+      "title": "The Octagon Abstract Domain, Antoine Miné (primary paper; complexity discussion for rational/real and integer constraints)",
+      "url": "https://perso.lip6.fr/Antoine.Mine/publi/article-mine-HOSC06.pdf"
+    },
+    {
+      "title": "Amazon Science publication record for Newcombe et al.; confirms Communications of the ACM publication year 2015",
+      "url": "https://www.amazon.science/publications/how-amazon-web-services-uses-formal-methods"
+    },
+    {
+      "title": "Cousot & Cousot, POPL 1977 primary publication page; abstract interpretation uses complete-lattice models",
+      "url": "https://cs.nyu.edu/~pcousot/COUSOTpapers/POPL77.shtml"
+    },
+    {
+      "title": "AdaCore SPARK User’s Guide: formal verification and air-traffic-management application domain",
+      "url": "https://docs.adacore.com/spark2014-docs/html/ug/en/introduction.html"
+    },
+    {
+      "title": "Spin Basic Manual: users supply a Promela model and system properties; Spin then explores the finite state space",
+      "url": "https://spinroot.com/spin/Man/Manual.html"
+    }
+  ],
+  "limitations": [
+    "AI review only; no native-speaker or subject-matter expert confirmation.",
+    "All 12 translations received targeted corrections for the identified claims, but the full article has not been compared paragraph by paragraph in every language; the review ledger remains unregistered.",
+    "The binary-search example was verified with Dafny 4.11.0 and Z3 4.12.1, with identical code bodies across the 13 editions. This verifies that example only; the rest of the article code and rendered code blocks remain under review.",
+    "No complete article render, all-link crawl, full-site build, publication, or post-publication check performed.",
+    "前回以降、EN/JAを中心に事実主張をさらに校正し、AWSの事例段落は全12翻訳にも修正を反映した。翻訳の章・段落単位の完全な対応確認、全数式/コード/図の監査は未完了であり、全翻訳を校閲済みとは扱わない。",
+    "抽象解釈の主要な固定点説明は全13版で修正したが、全翻訳本文の段落単位での網羅性・用語統一・数式とリンクの全件確認は未了。見出し構成に差があり、要約統合か内容欠落かの個別確認が必要。",
+    "今回の追加校閲はJA/ENと一部翻訳の既知主張に限る。12翻訳すべての全文段落照合、母語話者確認、描画・リンク全件検査、サイト統合ビルド・公開後確認は未完了。",
+    "Chapter 3 work is passage-level only. No full language-edition semantic review, compilation/render verification, exhaustive link check, publication, or post-publication verification has been completed for this article.",
+    "Section 3.4 detailed correction covers JA/EN only because other editions omit the corresponding exposition. No full all-edition paragraph alignment, rendered diagram/page review, exhaustive link check, publication, or post-publication verification has been completed.",
+    "Section 4.1 causal narrative is not re-audited end-to-end in every language in this pass; adding the primary report link does not constitute full fact-by-fact or rendering verification.",
+    "Section 1.2 correction is scoped to the undecidability summary; no whole-article all-edition review or rendered-output check has been completed.",
+    "Section 4.3 detailed technical review covers JA/EN; translated condensed tables and all remaining formulas/links/diagrams have not received full-edition review or rendering checks.",
+    "Section 5.1 kernel/trust-boundary correction was made and source-checked in detailed JA/EN only; translated editions’ corresponding passages, whole-edition alignment, rendered output, and exhaustive link checking remain pending.",
+    "The section 5 diagram/table trust-boundary wording was corrected in all 13 editions, and a specific AI overclaim was corrected in KO/zh-cn/zh-tw. These are passage-level corrections only; the entire section and article have not been compared paragraph by paragraph, and rendering and exhaustive link checks remain pending.",
+    "Front-matter descriptions were checked in all 13 editions for overclaiming; this is a metadata-only check and does not complete full translation review.",
+    "The English conclusion paragraph received a focused consistency correction; this does not complete whole-edition comparison or rendered-page verification.",
+    "The cross-edition title check and two Chinese passage corrections are passage-level work; translated body text still needs full paragraph-by-paragraph comparison and rendered review.",
+    "Section 4.3 summaries were added to the 11 condensed translations, but this is not a paragraph-by-paragraph full translation of the detailed source section. Other omitted source sections, full-edition semantics, rendered equations/tables, and exhaustive link checks remain pending.",
+    "The wp rules and loop termination distinction were reviewed in all 13 editions, but this remains passage-level work; full chapter paragraph alignment, all formulas, and rendered math review remain pending.",
+    "The section 2.5 SMT/symbolic-execution summaries were added to 11 condensed translations; detailed theory-specific lists and formulas remain only in JA/EN, and the entire chapter has not received full parallel-edition review.",
+    "The section 3.4 additions in 11 translations are concise summaries, not full translations of the detailed JA/EN exposition. Their four citations were checked for correct URL placement/count, but no exhaustive HTTP link crawl or rendered-link check was performed.",
+    "Section 5.2 reference links were added to the 11 condensed editions; static URL presence does not replace a full external-link crawl or browser/rendered-link check.",
+    "Section 5.1 was compared across all 13 editions and concise statements with official links were added to 11 condensed translations. This does not establish full-article equivalence. Native-language editorial review, current render/build inspection, and exhaustive link verification remain pending.",
+    "Added localized AI/formal-verification conclusion summaries to eight condensed editions after passage comparison. They are AI-drafted and have not had native-language editorial review; this is not full-article translation review.",
+    "Section 3 automata-theoretic summary was aligned in seven concise translations; these are AI-drafted translations and have not received native-language editorial review. The work does not complete any full-edition audit.",
+    "The external-link crawl covered every unique raw HTTP(S) URL in the 13 Markdown editions. Hash fragments and same-site links were not individually verified, and rendered navigation has not been checked.",
+    "Added SPIN documentation links to the four editions that described the automata method without a source URL; this makes that passage citation parity 13/13 but does not establish article-wide citation parity.",
+    "The section 4.3 localized widening and complexity additions are AI-drafted and need native-language editorial review; rendered formulas/citations and the complete editions remain unchecked. The 1977 and octagon complexity claims were checked against primary/author-hosted sources; the convex-polyhedra worst-case claim was checked against the published paper abstract and author preprint. No full-edition review or ledger eligibility is claimed.",
+    "The new weakest-precondition summaries in 11 condensed editions are AI-drafted. Native-language editorial review, rendered equation review, whole-edition comparison, and complete rendered-link checks remain pending; no edition is marked reviewed.",
+    "The new weakest-precondition summaries in 11 condensed editions are AI-drafted. Native-language editorial review, rendered equation review, whole-edition comparison, and complete rendered-link checks remain pending; no edition is marked reviewed.",
+    "Sections 2.4 and 3.1 received focused cross-edition comparison only. The translations remain AI-drafted and have not had native-language editorial review; these checks do not complete any edition or verify rendered math/navigation.",
+    "Section 3.2 AWS case-study wording in German is AI-drafted and needs native-language editorial review; the other language passages were checked for the key reported result and citation parity, not fully re-edited or rendered.",
+    "Section 4.1 now compares the JA/EN technical causal chain against the Inquiry Board report and adds concise cause summaries to 11 translations. Those localization additions remain AI drafts requiring native-language review; rendered-link and browser visual checks are pending.",
+    "The current Astrée recheck covered the stated headline result and scope, not the full abstract-interpretation exposition, full source resolution, or rendered math/links. No full-edition review is claimed.",
+    "The 11 localized section 5 introductions were corrected for the Curry–Howard/LCF distinction but remain AI-drafted and require native-language editorial review; this does not complete any edition.",
+    "The conclusion review now compares JA/EN body claims and seL4 effort references, and all 11 concise editions carry an AI-assistance caveat plus the project-scoped seL4 effort figures with a source link. Native-language editing of the 11 new sentences, complete conclusion-to-conclusion alignment, broader inline-citation coverage, and bibliography policy for concise editions remain pending.",
+    "The comparison-table pass focused on structure and theorem-prover foundation mapping; all tool names, example claims, translations, and supporting citations have not yet received a full row-by-row source audit or rendered-table review.",
+    "The current external-link inventory covers 38 unique raw URLs and exactly matches the 13 edition sources; reachability evidence is recorded per URL. Same-page fragments, article translation routes, and source-to-rendered body URL presence were checked. Shared-site routes such as author/privacy, exhaustive cross-page navigation, full-site build, publication, and post-publication checks remain pending.",
+    "記事限定ビルドでは全サイトの共通ルートまでは検査できない。記事からの /author/ と各ロケールの /privacy/ は一時content rootに含めていないため、生成先に不在でも実サイト上の欠損とは判定していない。全サイト統合ビルドまたは公開ページでの確認が必要。"
+  ],
+  "editedAcrossEditions": [
+    "ja",
+    "en",
+    "ar",
+    "de",
+    "es",
+    "fr",
+    "hi",
+    "id",
+    "ko",
+    "pt",
+    "ru",
+    "zh-cn",
+    "zh-tw"
+  ],
+  "headingCoverageSnapshot": {
+    "source": "ja",
+    "sourceNumberedHeadings": [
+      "1",
+      "1.1",
+      "1.2",
+      "1.3",
+      "2",
+      "2.1",
+      "2.2",
+      "2.3",
+      "2.4",
+      "2.5",
+      "3",
+      "3.1",
+      "3.2",
+      "3.3",
+      "3.4",
+      "3.5",
+      "4",
+      "4.1",
+      "4.2",
+      "4.3",
+      "4.4",
+      "5",
+      "5.1",
+      "5.2",
+      "6"
+    ],
+    "translations": {
+      "en": {
+        "numberedHeadingsPresent": [
+          "1",
+          "1.1",
+          "1.2",
+          "1.3",
+          "2",
+          "2.1",
+          "2.2",
+          "2.3",
+          "2.4",
+          "2.5",
+          "3",
+          "3.1",
+          "3.2",
+          "3.3",
+          "3.4",
+          "3.5",
+          "4",
+          "4.1",
+          "4.2",
+          "4.3",
+          "4.4",
+          "5",
+          "5.1",
+          "5.2",
+          "6"
+        ],
+        "sourceHeadingsNotPresent": []
+      },
+      "ar": {
+        "numberedHeadingsPresent": [
+          "1",
+          "1.1",
+          "1.2",
+          "1.3",
+          "2",
+          "2.1",
+          "2.2",
+          "3",
+          "3.1",
+          "3.2",
+          "4",
+          "4.1",
+          "4.2",
+          "4.3",
+          "5"
+        ],
+        "sourceHeadingsNotPresent": [
+          "2.3",
+          "2.4",
+          "2.5",
+          "3.3",
+          "3.4",
+          "3.5",
+          "4.4",
+          "5.1",
+          "5.2",
+          "6"
+        ]
+      },
+      "de": {
+        "numberedHeadingsPresent": [
+          "1",
+          "1.1",
+          "1.2",
+          "1.3",
+          "2",
+          "2.1",
+          "2.2",
+          "3",
+          "3.1",
+          "3.2",
+          "4",
+          "4.1",
+          "4.2",
+          "4.3",
+          "5"
+        ],
+        "sourceHeadingsNotPresent": [
+          "2.3",
+          "2.4",
+          "2.5",
+          "3.3",
+          "3.4",
+          "3.5",
+          "4.4",
+          "5.1",
+          "5.2",
+          "6"
+        ]
+      },
+      "es": {
+        "numberedHeadingsPresent": [
+          "1",
+          "1.1",
+          "1.2",
+          "1.3",
+          "2",
+          "2.1",
+          "2.2",
+          "3",
+          "3.1",
+          "3.2",
+          "4",
+          "4.1",
+          "4.2",
+          "4.3",
+          "5"
+        ],
+        "sourceHeadingsNotPresent": [
+          "2.3",
+          "2.4",
+          "2.5",
+          "3.3",
+          "3.4",
+          "3.5",
+          "4.4",
+          "5.1",
+          "5.2",
+          "6"
+        ]
+      },
+      "fr": {
+        "numberedHeadingsPresent": [
+          "1",
+          "1.1",
+          "1.2",
+          "1.3",
+          "2",
+          "2.1",
+          "2.2",
+          "3",
+          "3.1",
+          "3.2",
+          "4",
+          "4.1",
+          "4.2",
+          "4.3",
+          "5"
+        ],
+        "sourceHeadingsNotPresent": [
+          "2.3",
+          "2.4",
+          "2.5",
+          "3.3",
+          "3.4",
+          "3.5",
+          "4.4",
+          "5.1",
+          "5.2",
+          "6"
+        ]
+      },
+      "hi": {
+        "numberedHeadingsPresent": [
+          "1",
+          "1.1",
+          "1.2",
+          "1.3",
+          "2",
+          "2.1",
+          "2.2",
+          "3",
+          "3.1",
+          "3.2",
+          "4",
+          "4.1",
+          "4.2",
+          "4.3",
+          "5"
+        ],
+        "sourceHeadingsNotPresent": [
+          "2.3",
+          "2.4",
+          "2.5",
+          "3.3",
+          "3.4",
+          "3.5",
+          "4.4",
+          "5.1",
+          "5.2",
+          "6"
+        ]
+      },
+      "id": {
+        "numberedHeadingsPresent": [
+          "1",
+          "1.1",
+          "1.2",
+          "1.3",
+          "2",
+          "2.1",
+          "2.2",
+          "3",
+          "3.1",
+          "3.2",
+          "4",
+          "4.1",
+          "4.2",
+          "4.3",
+          "5"
+        ],
+        "sourceHeadingsNotPresent": [
+          "2.3",
+          "2.4",
+          "2.5",
+          "3.3",
+          "3.4",
+          "3.5",
+          "4.4",
+          "5.1",
+          "5.2",
+          "6"
+        ]
+      },
+      "ko": {
+        "numberedHeadingsPresent": [
+          "1",
+          "1.1",
+          "1.2",
+          "1.3",
+          "2",
+          "2.1",
+          "2.2",
+          "2.3",
+          "3",
+          "3.1",
+          "3.2",
+          "4",
+          "4.1",
+          "4.2",
+          "4.3",
+          "5"
+        ],
+        "sourceHeadingsNotPresent": [
+          "2.4",
+          "2.5",
+          "3.3",
+          "3.4",
+          "3.5",
+          "4.4",
+          "5.1",
+          "5.2",
+          "6"
+        ]
+      },
+      "pt": {
+        "numberedHeadingsPresent": [
+          "1",
+          "1.1",
+          "1.2",
+          "1.3",
+          "2",
+          "2.1",
+          "2.2",
+          "3",
+          "3.1",
+          "3.2",
+          "4",
+          "4.1",
+          "4.2",
+          "4.3",
+          "5"
+        ],
+        "sourceHeadingsNotPresent": [
+          "2.3",
+          "2.4",
+          "2.5",
+          "3.3",
+          "3.4",
+          "3.5",
+          "4.4",
+          "5.1",
+          "5.2",
+          "6"
+        ]
+      },
+      "ru": {
+        "numberedHeadingsPresent": [
+          "1",
+          "1.1",
+          "1.2",
+          "1.3",
+          "2",
+          "2.1",
+          "2.2",
+          "3",
+          "3.1",
+          "3.2",
+          "4",
+          "4.1",
+          "4.2",
+          "4.3",
+          "5"
+        ],
+        "sourceHeadingsNotPresent": [
+          "2.3",
+          "2.4",
+          "2.5",
+          "3.3",
+          "3.4",
+          "3.5",
+          "4.4",
+          "5.1",
+          "5.2",
+          "6"
+        ]
+      },
+      "zh-cn": {
+        "numberedHeadingsPresent": [
+          "1",
+          "1.1",
+          "1.2",
+          "1.3",
+          "2",
+          "2.1",
+          "2.2",
+          "2.3",
+          "3",
+          "3.1",
+          "3.2",
+          "4",
+          "4.1",
+          "4.2",
+          "4.3",
+          "5"
+        ],
+        "sourceHeadingsNotPresent": [
+          "2.4",
+          "2.5",
+          "3.3",
+          "3.4",
+          "3.5",
+          "4.4",
+          "5.1",
+          "5.2",
+          "6"
+        ]
+      },
+      "zh-tw": {
+        "numberedHeadingsPresent": [
+          "1",
+          "1.1",
+          "1.2",
+          "1.3",
+          "2",
+          "2.1",
+          "2.2",
+          "2.3",
+          "3",
+          "3.1",
+          "3.2",
+          "4",
+          "4.1",
+          "4.2",
+          "4.3",
+          "5"
+        ],
+        "sourceHeadingsNotPresent": [
+          "2.4",
+          "2.5",
+          "3.3",
+          "3.4",
+          "3.5",
+          "4.4",
+          "5.1",
+          "5.2",
+          "6"
+        ]
+      }
+    },
+    "interpretation": "Structural signal only; missing headings do not prove omitted meaning because content may be consolidated under other headings. Full paragraph-level comparison remains required."
+  },
+  "nextAction": "Continue row-by-row comparison-table source audit and the remaining article-wide semantic, math, code, figure and link review. This progress remains partial and not ledger eligible.",
+  "renderedBuildCheck": {
+    "date": "2026-12-16",
+    "command": "hugo --contentDir .tmp-formal-review-content-20261216/content --destination .tmp-formal-review-public-20261216d --cacheDir <absolute task cache> --noBuildLock --minify --buildFuture --baseURL https://kenji.blog/",
+    "hugoVersion": "v0.139.0 extended",
+    "exitCode": 0,
+    "durationMs": 1096,
+    "generatedLocalizedArticlePages": 13,
+    "result": "Rendered all 13 edition pages after the row 4 parity correction. Static checks confirm Agda, F*, and the Project Everest record-layer link are present in each generated article page, with the link appearing once per page.",
+    "warnings": [
+      "Article-only content root has no search/archive/JSON home layouts.",
+      "Theme has untranslated Portuguese UI strings."
+    ],
+    "limitations": "Article-only build and table-cell static checks only; full article semantics, full external/internal link crawl, diagrams, browser rendering, full-site build, publication, and post-publication checks remain pending."
+  },
+  "browserVisualCheck": {
+    "date": "2026-12-16",
+    "status": "pending_runtime_initialization_failure",
+    "attempt": "Tried initializing the Windows browser inspection runtime twice and after a kernel reset. node_repl returned “failed to write kernel assets: path not found (os error 3)” before listing apps or opening a page. No browser actions occurred. Attempted a fresh read-only desktop/browser inventory with cua.getState() for the local preview; initialization failed before listing browser surfaces because kernel assets could not be written (path not found, OS error 3). No browser navigation or visual inspection occurred.",
+    "requiredFollowUp": "Retry in a working browser runtime. Static HTML link/anchor and page-generation checks are recorded separately and do not substitute for visual rendering."
+  }
+}

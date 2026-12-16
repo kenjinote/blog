@@ -1,6 +1,6 @@
 ---
-title: "一行代码都不运行，为什么能证明程序“绝对没有Bug”？形式化验证与模型检测的科学"
-description: "从戴克斯特拉的至理名言与莱斯不可判定性定理出发，深入解析弗洛伊德-霍尔逻辑、Z3 SMT求解器、时序逻辑与模型检测（TLA+）、阿丽亚娜5号火箭爆炸催生的抽象解释理论（伽罗瓦连接），以及交互式定理证明（Coq/Lean 4/CompCert/seL4）如何以数学确定性消除软件缺陷。"
+title: "不运行程序，如何验证它满足指定性质？形式化验证与模型检测"
+description: "本文介绍戴克斯特拉的格言、莱斯不可判定性定理、弗洛伊德-霍尔逻辑、Z3 SMT 求解器、时序逻辑与模型检测（TLA+）、阿丽亚娜 5 号事故、抽象解释和交互式定理证明，并说明形式化验证如何在明确的模型与假设下检查指定性质及其能力边界。"
 slug: "formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers"
 date: "2026-10-18T08:00:00+09:00"
 image: "eyecatch.jpg"
@@ -20,7 +20,7 @@ draft: false
 
 ### 1.1 戴克斯特拉的不朽名言与输入空间的指数级爆炸
 
-1969年，图灵奖得主、结构化编程先驱<strong>艾兹格·戴克斯特拉（Edsger W. Dijkstra）</strong>在北约（NATO）软件工程会议上留下了一句震撼计算机科学史的至理名言：
+图灵奖得主、结构化编程先驱<strong>艾兹格·戴克斯特拉（Edsger W. Dijkstra）</strong>在1970年发表的*Notes on Structured Programming*中写下了这句有关测试的名言。[原文来源（EWD 268）](https://www.cs.utexas.edu/~EWD/transcriptions/EWD02xx/EWD268.html)
 
 > <strong>"Program testing can be used to show the presence of bugs, but never to show their absence!"</strong>
 > （程序测试可以用来证明Bug的<strong>存在</strong>，但绝不能用来证明Bug的<strong>不存在</strong>！）
@@ -29,7 +29,7 @@ draft: false
 
 $$N_{\text{inputs}} = 2^{64} \times 2^{64} = 2^{128} \approx 3.4028 \times 10^{38}$$
 
-即使动用每秒执行10亿次（$10^9$次）测试的超级计算机，穷举这一个简单函数的全部输入也需要约 <strong>$1.08 \times 10^{22}$ 年</strong>——相当于宇宙年龄（约 $1.38 \times 10^{10}$ 年）的7800亿倍！如果再加上堆内存指针、网络数据包乱序以及多线程调度的非确定性交错（Interleaving），执行路径的数量将直接发散至<strong>无穷大（$\infty$）</strong>。
+即使动用每秒执行10亿次（$10^9$次）测试的超级计算机，穷举这一个简单函数的全部输入也需要约 <strong>$1.08 \times 10^{22}$ 年</strong>——相当于宇宙年龄（约 $1.38 \times 10^{10}$ 年）的7800亿倍！如果再加上堆内存指针、网络数据包乱序以及多线程调度的非确定性交错（Interleaving），执行空间可能无界或无限，具体取决于模型和假设。
 
 2006年，Google工程师<strong>约书亚·布洛赫（Joshua Bloch）</strong>揭露了潜伏在Java标准库（`java.util.Arrays.binarySearch`）中长达<strong>9年</strong>的<strong>二分查找整数溢出Bug</strong>：
 
@@ -48,7 +48,7 @@ public static int binarySearch(int[] a, int key) {
 }
 ```
 
-当数组长度很大且搜索区间位于后半段，使得 `low + high` 超过32位有符号整数上限 $2^{31}-1 = 2,147,483,647$ 时，加法会发生补码溢出变成负数，立即引发 `ArrayIndexOutOfBoundsException` 崩溃。全球数亿台设备运行了9年、通过了无数测试，却从未在测试中触发这一边界条件。
+Bloch的报告称，JDK版本中的这个缺陷直到造成实际程序故障并被报告，才在约<strong>9年</strong>后被发现。当数组足够大，使 `low + high` 超过32位有符号整数上限 $2^{31}-1 = 2,147,483,647$ 时，加法会发生补码溢出而变成负数，导致 `ArrayIndexOutOfBoundsException`。如果测试没有覆盖相应的数组规模和搜索区间，就可能漏掉这个边界问题。[Bloch的报告](https://research.google/blog/extra-extra-read-all-about-it-nearly-all-binary-searches-and-mergesorts-are-broken/)
 
 ### 1.2 图灵停机问题（1936）与莱斯定理（1953）
 
@@ -56,32 +56,34 @@ public static int binarySearch(int[] a, int key) {
 
 <strong>阿兰·图灵的停机问题（Halting Problem, 1936）</strong>与<strong>亨利·戈登·莱斯的莱斯定理（Rice's Theorem, 1953）</strong>给出了否定回答：
 
-$$\text{定理（Rice, 1953）：图灵完备语言中，可计算函数的任何非平凡语义性质 } \mathcal{S} \text{ 都是不可判定的（Undecidable）。}$$
+$$\text{定理（Rice, 1953）：部分可计算函数的任何非平凡外延性质 } \mathcal{S} \text{ 都不可判定。}$$
 
-“不发生除零错误”、“不发生整数溢出”、“不解引用空指针”全部属于非平凡语义性质。这意味着，没有任何验证工具能够同时满足以下三点：<strong>（1）全自动终止</strong>、<strong>（2）可靠性（Soundness：无漏报/零假阴性）</strong>、<strong>（3）完备性（Completeness：无误报/零假阳性）</strong>。
+([Stanford Encyclopedia of Philosophy: Recursive Functions, §3.2](https://plato.stanford.edu/archives/sum2025/entries/recursive-functions/index.html#Undecidability))
 
-### 1.3 形式化验证如何突破莱斯定理？可靠性优先与过近似（Over-Approximation）
+Rice定理适用于程序所计算的部分函数的非平凡外延性质；它不会直接判定除以零等运行时事件。某个具体运行时事件的不可判定性需要单独证明，例如像上文那样从停机问题归约而来。因此，对任意的图灵完备程序，不存在一种能总是终止并准确判定所有这类性质或事件的通用程序。实用工具会限制支持的程序、模型或属性，或将部分情况留作未决。
 
-<strong>形式化验证（Formal Verification）</strong>之所以能证明航天飞控软件、操作系统内核与密码库“100%绝无Bug”，是因为它<strong>绝对坚守可靠性（Soundness：只要判定为SAFE，则在所有 $\infty$ 条路径上100%安全）</strong>，并战略性地放弃完全自动化（引入交互式定理证明或人工循环不变式）或放弃完备性（计算<strong>可靠的过近似集合 Sound Over-Approximation</strong>）。
+### 1.3 面对不可判定性，形式化验证能证明什么
+
+形式化验证并没有消除不可判定性的边界；它是在明确的模型和假设范围内证明指定性质。如果可靠分析证明过近似集合不包含模型化的危险状态，结论也仅适用于该模型中的这项性质，并不代表程序不存在任何其他缺陷。有些方法需要人工提供循环不变式，分析工具也可能返回警告、`unknown`或超时，而不是证明。
 
 ```mermaid
 flowchart TD
-    A["程序 P 的真实可达状态集合 R_exact (莱斯定理证明其精确计算不可判定)"] --> B["形式化验证的四大核心支柱"]
+    A["任意程序的一般可达性与安全性问题（部分问题可通过停机问题归约证明不可判定）"] --> B["形式化验证的四大核心支柱"]
     B --> C["支柱 1: 演绎验证 (Floyd-Hoare逻辑与SMT)"]
     B --> D["支柱 2: 模型检测 (时序逻辑与TLA+)"]
     B --> E["支柱 3: 抽象解释 (伽罗瓦连接与Astrée)"]
     B --> F["支柱 4: 交互式定理证明 (Coq / Lean 4 / Isabelle)"]
     C --> C1["标注循环不变式 I，由 Z3 SMT求解器自动证明验证条件 (VC)"]
-    D --> D1["构建有限状态 Kripke 模型 M，利用 BDD / SAT 遍历 10^20 状态空间"]
+    D --> D1["将系统建模为有限状态 Kripke 结构 M，用 BDD/SAT/IC3 符号化探索状态空间"]
     E --> E1["自动计算可靠过近似 R_exact ⊆ γ(a#)，证明 γ(a#) ∩ Bad = ∅"]
-    F --> F1["基于柯里-霍华德同构，由微型可信内核校验高阶数学证明项"]
+    F --> F1["根据系统不同，形式证明由可信内核或推理规则检查"]
 ```
 
-设程序 $P$ 的真实可达状态集为 $\mathcal{R}_{\text{exact}}$，危险状态集为 $\mathcal{B}$。验证器通过构造一个稍大的过近似包络集合 $\mathcal{R}_{\text{approx}} \supseteq \mathcal{R}_{\text{exact}}$，只要证明：
+设程序 $P$ 的真实可达状态集为 $\mathcal{R}_{\text{exact}}$，危险状态集为 $\mathcal{B}$。验证器通过构造一个过近似包络集合 $\mathcal{R}_{\text{approx}} \supseteq \mathcal{R}_{\text{exact}}$，只要证明：
 
 $$\mathcal{R}_{\text{approx}} \cap \mathcal{B} = \emptyset \implies \mathcal{R}_{\text{exact}} \cap \mathcal{B} = \emptyset$$
 
-即可在不运行程序一次的情况下，从数学上100%保证程序永远不会进入任何危险状态！
+因此，只要可靠地分析所得过近似集合，并证明它与模型定义的危险状态集不相交，就能在给定模型和假设下得出：程序不会进入该危险状态集；这一结论不需要运行程序，但也不超出所分析的性质。
 
 ---
 
@@ -97,13 +99,17 @@ $$\{P\}\; C \;\{Q\}$$
 - <strong>部分正确性（Partial Correctness）</strong>：若初始状态满足 $P$，且 $C$ <strong>如果终止</strong>，则终止状态必满足 $Q$。
 - <strong>完全正确性（Total Correctness）</strong>：若初始状态满足 $P$，则 $C$ <strong>必然在有限步内终止</strong>，且终止状态满足 $Q$。
 
+### 最弱前置条件演算
+
+最弱前置条件（wp）演算把后置条件 $Q$ 转换为初始状态上的最弱谓词，并保证命令 $C$ 终止且满足 $Q$。例如：$\mathrm{wp}(\mathrm{skip},Q)=Q$、$\mathrm{wp}(x:=E,Q)=Q[E/x]$、$\mathrm{wp}(C_1;C_2,Q)=\mathrm{wp}(C_1,\mathrm{wp}(C_2,Q))$；条件分支则将各分支在其守卫下的证明义务合取。循环的验证条件包括不变式的初始化与保持，以及退出条件。完全正确性还需要一个在良基序中递减的度量。这些义务有助于组织证明，但不能自动完成任意程序的完整验证。[Dijkstra，EWD 472](https://www.cs.utexas.edu/~EWD/transcriptions/EWD04xx/EWD472.html)
+
 ### 2.2 霍尔逻辑的核心推理规则与循环不变式（Loop Invariant）
 
 霍尔逻辑将程序语法映射为形式推理规则：
 
 1. <strong>赋值公理（Assignment Axiom）</strong>：
    $$\frac{}{\{Q[E/x]\}\; x := E \;\{Q\}}$$
-   要使赋值 $x := E$ 后满足 $Q$，赋值前必须满足将 $Q$ 中所有自由变量 $x$ 替换为 $E$ 后的逻辑式 $Q[E/x]$。
+   要使赋值 $x := E$ 后满足 $Q$，赋值前必须满足将 $Q$ 中所有自由变量 $x$ 替换为 $E$ 后的逻辑式 $Q[E/x]$；替换时须避免变量捕获，必要时先重命名量词绑定的变量。
 2. <strong>顺序复合与条件分支规则</strong>：
    $$\frac{\{P\}\; C_1 \;\{R\} \qquad \{R\}\; C_2 \;\{Q\}}{\{P\}\; C_1 ; C_2 \;\{Q\}}, \qquad \frac{\{P \land B\}\; C_1 \;\{Q\} \qquad \{P \land \neg B\}\; C_2 \;\{Q\}}{\{P\}\; \text{if } B \text{ then } C_1 \text{ else } C_2 \;\{Q\}}$$
 3. <strong>While循环规则（部分正确性与完全正确性）</strong>：
@@ -112,9 +118,19 @@ $$\{P\}\; C \;\{Q\}$$
 
 1975年，戴克斯特拉进一步提出<strong>最弱前置条件演算（Weakest Precondition, $\text{wp}(C, Q)$）</strong>，将 $\{P\}\; C \;\{Q\}$ 的证明自动转化为纯数学<strong>验证条件（Verification Condition, VC）</strong>：$P \implies \text{wp}(C, Q)$。
 
-### 2.3 使用 Dafny 与 Z3 SMT求解器证明二分查找100%无Bug
+<strong>wp 规则简述。</strong> [EWD 472（1975年原文）](https://www.cs.utexas.edu/~EWD/transcriptions/EWD04xx/EWD472.html)计算从期望的后置条件 $Q$ 开始，向前面的语句倒推：
 
-在 <strong>Dafny</strong>、<strong>Frama-C</strong> 或 <strong>SPARK Ada</strong> 中，当我们把二分查找的中点计算修复为 `mid := low + (high - low) / 2` 并标注循环不变式与秩函数后，底层的 <strong>Z3 SMT求解器</strong>（基于DPLL(T)架构，融合未解释函数EUF、线性整数算术LIA、位向量理论Bit-Vectors与数组理论Arrays）会在几毫秒内自动完成全部数学证明：
+$$\begin{aligned}
+\text{wp}(\text{skip},Q)&=Q\\
+\text{wp}(x:=E,Q)&=Q[E/x]\\
+\text{wp}(C_1;C_2,Q)&=\text{wp}(C_1,\text{wp}(C_2,Q))\\
+\text{wp}(\text{if }B\text{ then }C_1\text{ else }C_2,Q)&=(B\implies\text{wp}(C_1,Q))\land(\neg B\implies\text{wp}(C_2,Q))
+\end{aligned}$$
+
+验证循环时，需要给出不变式并证明其初始化、每轮保持以及退出时的条件；这些只证明部分正确性。要证明完全正确性，还要有一个按良基顺序逐轮严格下降的度量。下文 Dafny 示例中的 `decreases high - low` 就承担这一作用。这些验证条件并不意味着任意程序都能被全自动验证。
+### 2.3 用 Dafny 说明二分查找的规格与证明条件
+
+说明：Dafny 的 `int` 表示无界数学整数，因此这个示例本身不能证明定宽机器整数不会溢出。要验证这一点，需要使用 `bv32` 等位向量类型或显式范围约束进行建模。证明只适用于写明的规格和假设。此示例用于说明；代码经过静态检查，但未在 Dafny 中运行。
 
 ```dafny
 method BinarySearch(a: array<int>, key: int) returns (index: int)
@@ -129,7 +145,7 @@ method BinarySearch(a: array<int>, key: int) returns (index: int)
     invariant forall i :: 0 <= i < a.Length && !(low <= i < high) ==> a[i] != key
     decreases high - low
   {
-    var mid := low + (high - low) / 2; // Z3 严格证明：绝不溢出且 0 <= mid < a.Length
+    var mid := low + (high - low) / 2; // Dafny int 是数学整数；机器整数溢出需单独建模。
     if a[mid] < key { low := mid + 1; }
     else if key < a[mid] { high := mid; }
     else { return mid; }
@@ -141,6 +157,12 @@ method BinarySearch(a: array<int>, key: int) returns (index: int)
 当循环退出时，不变式 $0 \le \text{low} \le \text{high}$ 与循环条件否定 $\neg(\text{low} < \text{high})$ 结合，立即导出 $\text{low} = \text{high}$，半开区间 $[\text{low}, \text{high})$ 坍缩为空集 $\emptyset$，从而直接证明整个数组中都不存在 `key`！
 
 ---
+
+### SMT 求解器与符号执行
+
+SMT 求解器在布尔 SAT 搜索上结合受支持的背景理论，例如线性算术、未解释函数的等式、定宽位向量和数组。在 DPLL(T)/CDCL(T) 架构中，SAT 引擎与这些理论各自的求解器协同工作。如果验证条件的否定不可满足（`unsat`），则该条件在编码的理论和假设下成立；`sat` 会给出反例模型。求解器也可能返回 `unknown` 或超时。
+
+**符号执行**使用符号输入而不是某个具体输入。遇到分支时，工具把分支条件或其否定加入路径条件，并询问 SMT 求解器该路径是否可满足。这样可以为已探索的路径生成具体测试输入。不过路径数可能迅速增长，因此不能保证遍历所有路径。[Z3 文档](https://z3prover.github.io/papers/programmingz3)、[KLEE 概览](https://github.com/klee/klee/blob/master/docs/overview)
 
 ## 3. 第二支柱：模型检测与时序逻辑 —— 并发与分布式系统的全状态空间探索
 
@@ -155,37 +177,51 @@ method BinarySearch(a: array<int>, key: int) returns (index: int)
 2. <strong>活性（Liveness — “好事最终一定会发生”）</strong>：例如进程请求锁后最终一定能获得锁（无饥饿性）：
    $$\text{LTL}: \quad \mathbf{G}\, (\text{req}_1 \implies \mathbf{F}\, \text{crit}_1) \qquad \text{CTL}: \quad \mathbf{AG}\, (\text{req}_1 \implies \mathbf{AF}\, \text{crit}_1)$$
 
+该公式表达了进展要求，但本身不能保证实现一定取得进展。如果进展依赖调度，应明确相关动作的公平性假设；否则，模型可能允许一个始终可执行的进程被无限期推迟。
+
 ### 3.2 比奇自动机（Büchi Automata）、符号模型检测（BDD/IC3）与AWS TLA+实践
 
-LTL模型检测器（如SPIN）将性质否定 $\neg \varphi$ 转化为接受无限字的<strong>比奇自动机（Büchi Automaton）</strong> $A_{\neg \varphi}$，并通过检验同步乘积自动机是否为空集：
+LTL模型检测器（如<a href="https://spinroot.com/spin/Man/ltl.html">SPIN</a>）将性质否定 $\neg \varphi$ 转化为接受无限字的<strong>比奇自动机（Büchi Automaton）</strong> $A_{\neg \varphi}$，并通过检验同步乘积自动机是否为空集：
 
 $$\mathcal{L}(M \times A_{\neg \varphi}) = \emptyset$$
 
-来验证系统。一旦发现可达的接受强连通分量（套索形环 Lasso），工具就会输出一条<strong>100%可复现的Bug反例轨迹（Counterexample Trace）</strong>。
+来验证系统。一旦找到可达的接受强连通分量（形成套索的循环），工具会给出一条模型中的反例轨迹。该轨迹是否能在实际实现中重现，取决于模型与实现的对应关系。
 
-为了克服并发系统的<strong>状态空间爆炸问题（State Explosion Problem）</strong>，<strong>布莱恩特（Bryant, 1986）</strong>与<strong>麦克米伦（McMillan, 1990）</strong>利用<strong>有序二叉决策图（ROBDD）</strong>实现了<strong>符号模型检测（Symbolic Model Checking）</strong>，一举验证了超过 $10^{20}$ 个状态的硬件电路；而<strong>有界模型检测（BMC）</strong>与 <strong>IC3 / PDR（Property Directed Reachability）</strong> 则进一步结合SAT求解器实现了超大规模工业验证。
+符号模型检测可以用 BDD 等表示状态集合和转移关系，并在不逐个枚举状态的情况下计算可达性。表示的大小高度依赖模型结构和变量顺序：有些问题中 BDD 很紧凑，另一些问题中则可能急剧膨胀。因此不存在通用的状态数量上限或性能保证。
 
-在工业界，<strong>Amazon Web Services (AWS)</strong> 团队在设计 <strong>S3</strong> 和 <strong>DynamoDB</strong> 时广泛采用 <strong>TLA+（TLC模型检测器）</strong>，在编写任何生产代码之前，成功捕获了一个需要<strong>35步特定网络故障、延迟与主节点切换交错</strong>才能触发的致命数据丢失Bug——这是人工评审与混沌测试永远不可能发现的深层缺陷。
+对于 DynamoDB 的复制与容错算法，[AWS 论文](https://lamport.azurewebsites.net/tla/formal-methods-amazon.pdf)报告了一个可能导致数据丢失的错误；展示该错误的最短反例轨迹包含 35 个高层步骤。这是模型及其假设下的一条轨迹，并不表示生产环境的所有行为都已建模，也不表示测试无法发现该错误。
 
 ---
 
+### 状态空间增长：BDD、BMC、k归纳与IC3/PDR
+
+进程和变量增加时，可能状态数会迅速增长。**二元决策图（BDD）**用布尔函数表示状态集合；表示有时可以很紧凑，但大小高度取决于模型结构和变量顺序，也可能急剧膨胀。
+
+**有界模型检测（BMC）**将转移关系展开到界限 $k$，并用 SAT 检查该范围内是否存在到达错误状态的路径。`sat` 会给出反例路径；`unsat` 只排除截至 $k$ 所编码的路径。若要证明无界安全性，还需要完备性界限或其他证明论证。**k归纳法**结合前 $k$ 步的基例和归纳步骤：任意连续 $k$ 个安全状态都应推出下一状态安全；有时还需要更强的不变式。
+
+**IC3/PDR**面向安全性检查，通过 SAT 查询逐步学习归纳子句，可能得到归纳不变式或反例路径。这些方法相互补充，但一般都不能消除状态空间爆炸。[BDD论文](https://people.eecs.berkeley.edu/~russell/classes/cs289/f04/readings/Bryant%3A1986.pdf)、[BMC论文](https://ix.cs.uoregon.edu/~michal/Classes/04u/fsv/readings/Biere-BMC.pdf)、[SAT归纳论文](https://www.di.ens.fr/~pouzet/cours/mpri/bib/sheeran-FMCAD00.pdf)、[IC3/PDR](https://theory.stanford.edu/~arbrad/papers/IC3.pdf)
+
 ## 4. 第三支柱：抽象解释（Abstract Interpretation）与阿丽亚娜5号火箭爆炸的惨痛教训
 
-### 4.1 1996年6月4日：价值3.7亿美元的阿丽亚娜5号为何在升空37秒后自毁？
+### 4.1 1996年6月4日：阿丽亚娜5号 Flight 501 事故
 
-1996年6月4日，欧洲航天局（ESA）的<strong>阿丽亚娜5号（Ariane 5）</strong>火箭首飞（Flight 501）在升空仅<strong>37秒</strong>后偏离航线并凌空爆炸，损失高达<strong>3.7亿美元</strong>。事故原因震惊世界：惯性基准系统（SRI）直接复用了阿丽亚娜4号的Ada代码，其中一行指令将表示水平速度偏差的64位浮点数 `BH` 强制转换为<strong>16位有符号整数（范围 $-32,768 \sim +32,767$）</strong>。由于阿丽亚娜5号推力远超前代，升空37秒后 `BH` 突破了 $32,767$，触发未捕获的硬件算术溢出异常（Operand Error），导致主备双机在72毫秒内相继停机，并将错误诊断位模式发给主飞控计算机（OBC），被误认为极端姿态倾角而将喷管打到极限，导致火箭解体。
+调查委员会报告指出，主发动机点火约37秒后（离地约30秒后），飞行器失去了制导和姿态信息，并在H0+39秒时因空气动力载荷而解体；搭载的4颗Cluster卫星也一并损失。备用SRI先在H0+36.7秒停止，约50毫秒后，工作中的SRI因同一原因停止。机载计算机把工作SRI发出的诊断信息误当作飞行数据，进而向喷管发出大幅修正指令。
 
-### 4.2 库索夫妇的抽象解释（1977）、伽罗瓦连接与空客A380的零误报奇迹
+事故经过和技术结论见调查报告指出，继承自阿丽亚娜4号的Ada对准模块因沿用旧要求，在离地后仍运行约40秒。将与水平速度有关的BH值从64位浮点数转换为16位有符号整数时，数值超出可表示范围，触发了未受保护的Operand Error，导致SRI停止。
 
-法国计算机科学家<strong>帕特里克·库索（Patrick Cousot）</strong>与<strong>拉迪亚·库索（Radhia Cousot）</strong>早在1977年提出的<strong>抽象解释（Abstract Interpretation）</strong>理论为此提供了终极解药。
+<a href="https://esamultimedia.esa.int/docs/esa-x-1819eng.pdf">Ariane 501 调查委员会原始报告（英文 PDF）</a>。
+
+### 4.2 抽象解释（1977）与 Astrée 在空客 A340 上的已记录成果
+
+法国计算机科学家<strong>帕特里克·库索（Patrick Cousot）</strong>与<strong>拉迪亚·库索（Radhia Cousot）</strong>在1977年提出的<strong>抽象解释（Abstract Interpretation）</strong>早于阿丽亚娜5号事故。它为可靠地过近似程序行为的静态分析提供了数学基础；在模型和假设适当时，可用于证明指定的运行时安全属性。仅凭这套理论，不能断言某个分析器必然会发现阿丽亚娜5号的特定故障。
 
 抽象解释在<strong>具体域</strong> $(\mathcal{C}, \subseteq) = (\mathcal{P}(\Sigma), \subseteq)$ 与<strong>抽象域</strong> $(\mathcal{A}, \sqsubseteq^\#)$（如区间域 Intervals $[a,b]$、八边形域 Octagons $\pm x \pm y \le c$、凸多面体域 Polyhedra）之间建立<strong>伽罗瓦连接（Galois Connection）</strong>：
 
 $$(\mathcal{C}, \subseteq) \underset{\alpha}{\overset{\gamma}{\leftrightarrows}} (\mathcal{A}, \sqsubseteq^\#) \quad \text{满足} \quad \alpha(S) \sqsubseteq^\# a^\# \iff S \subseteq \gamma(a^\#)$$
 
-只要抽象转移函数 $F^\#$ 满足局部可靠性条件 $\alpha(F(\gamma(a^\#))) \sqsubseteq^\# F^\#(a^\#)$，配合加速循环收敛的<strong>加宽算子（Widening Operator $\nabla$）</strong>，抽象最小不动点 $\text{lfp}\, F^\#$ 就必然可靠地包络全部真实可达状态：
+为了描述可达性，令 $S_0$ 为初始状态集合，$\operatorname{Post}(S)$ 为从 $S$ 经过一步可达的后继状态集合。定义 $F(S)=S_0 \cup \operatorname{Post}(S)$；其最小不动点就是所有可达状态。如果抽象变换是可靠的，且 $a^{\#}$ 包含初始状态并满足 $F^{\#}(a^{\#}) \sqsubseteq^{\#} a^{\#}$，那么 $a^{\#}$ 就包含所有可达状态。加宽算子可以帮助在有限步内求得这样的可靠后不动点，但结果不一定是最小抽象不动点；精度取决于抽象域和分析配置。
 
-$$\mathcal{R}_{\text{exact}} = \text{lfp}\, F \subseteq \gamma(\text{lfp}\, F^\#)$$
+$$S_0 \subseteq \gamma(a^{\#}), \qquad F^{\#}(a^{\#}) \sqsubseteq^{\#} a^{\#} \quad\Longrightarrow\quad \mathcal{R}_{\text{exact}} = \operatorname{lfp} F \subseteq \gamma(a^{\#})$$
 
 ```mermaid
 flowchart TD
@@ -193,30 +229,50 @@ flowchart TD
         S["具体状态集合 S"] -->|"具体状态转移 F"| FS["后继集合 F(S)"]
         LFP_C["真实可达状态集 R_exact = lfp F"]
     end
-    subgraph Abstract["抽象域 A (区间域 / 八边形域 / 椭球域)"]
+    subgraph Abstract["抽象域 A (区间域 / 八边形域 / 凸多面体域)"]
         A_elem["抽象状态 a#"] -->|"抽象转移函数 F#"| FA["抽象后继 F#(a#)"]
-        LFP_A["抽象不动点 lfp F# (通过加宽算子 ∇ 快速收敛)"]
+        LFP_A["可靠的抽象后不动点 a#（可用加宽算子 ∇ 求得）"]
     end
     S -->|"抽象化函数 α(S)"| A_elem
     FA -->|"具体化函数 γ(F#(a#)) ⊇ F(S)"| FS
-    LFP_A -->|"100% 可靠保证: R_exact ⊆ γ(lfp F#)"| LFP_C
+    LFP_A -->|"可靠的过近似：R_exact ⊆ γ(a#)"| LFP_C
 ```
 
-库索团队开发的静态分析器 <strong>Astrée</strong> 结合区间域、八边形域、二阶数字滤波器<strong>椭球抽象域（Ellipsoid Domain）</strong>与浮点舍入误差域，对<strong>空客A380（Airbus A380）近100万行C语言电传飞控软件</strong>进行了全自动形式化分析，以<strong>零误报（Zero False Alarms）</strong>数学证明了该软件在任何飞行条件下<strong>绝不会发生任何整数/浮点溢出、除零、数组越界或非法指针解引用</strong>！
+静态分析器 <strong>Astrée</strong>旨在证明受支持的 C 程序中不存在指定的运行时错误。根据项目记录，2003年11月，Astrée 自动分析了空客 A340 主飞控系统的 Fly-by-Wire 软件（132,000 行 C 代码），并证明不存在运行时错误。在一台 2.8 GHz、32 位、内存 300 MB 的电脑上，分析耗时 1 小时 20 分钟。这是安全关键反应式软件首次实现零误报的公开记录。该结论仅适用于所分析的运行时错误、程序及模型假设，并不表示软件不存在所有类型的缺陷。2004年起，Astrée 也扩展用于分析 A380 系列的电传飞控代码。[Astrée 项目概览](https://www.astree.ens.fr/)
 
 ---
 
-## 5. 终极保障：交互式定理证明（Coq / Lean 4 / Isabelle）与四大支柱全景对比
+### 4.3 数值抽象域：区间、八边形与凸多面体
 
-当需要证明任意高阶数学性质时，基于<strong>柯里-霍华德同构（Curry-Howard Isomorphism：命题即类型，证明即程序）</strong>的交互式定理证明器（<strong>Coq / Rocq</strong>、<strong>Lean 4</strong>、<strong>Isabelle/HOL</strong>）创造了两大工业奇迹：
-1. <strong>CompCert（Xavier Leroy, INRIA）</strong>：在Coq中完整证明语义保持定理的C语言优化编译器。在约翰·雷格尔（John Regehr）团队著名的 <strong>Csmith</strong> 模糊测试实验中，GCC和LLVM被测出超过325个错误编译Bug，而<strong>CompCert被验证的中间端是唯一一个零Bug的编译器</strong>！
-2. <strong>seL4（Gerwin Klein et al.）</strong>：在Isabelle/HOL中完成从C源码到ARM/RISC-V机器码二进制级别完全功能正确性与机密性证明的微内核操作系统。
+数值抽象域的区别在于能够保留哪些变量关系。**区间域**分别跟踪每个变量的上下界，结构简单，但通常无法保留 $x=y$ 这样的关系。**八边形域**表示 $\pm x_i \pm x_j \le c$ 形式的约束。因此执行 `y := x` 后，它可以保留 $x=y$，并从 `z := x - y` 推出 $z=0$。**凸多面体域**可表示一般线性不等式，因而能表达更丰富的关系。
+
+| 抽象域 | 约束形式 | 主要取舍 |
+| :--- | :--- | :--- |
+| 区间 | $l_i \le x_i \le u_i$ | 计算成本较低；会丢失变量间关系 |
+| 八边形 | $\pm x_i \pm x_j \le c$ | 保留成对关系；标准 DBM 闭包处理有理数/实数约束时成本为 $O(n^3)$；高精度整数处理在最坏情况下可能达到 $O(n^4)$ |
+| 凸多面体 | 一般线性不等式 | 表达能力强；最坏情况下成本可能随维数、表示方式和操作呈指数增长 |
+
+静态分析通常对可达状态进行可靠的过近似，因此可能产生误报。结论仅适用于所分析的性质、模型和假设。[八边形域论文](https://perso.lip6.fr/Antoine.Mine/publi/article-mine-HOSC06.pdf)、[凸多面体成本讨论](https://doi.org/10.1016/j.entcs.2018.03.004)
+
+循环分析通常通过迭代抽象状态来近似不动点。<strong>加宽算子（widening，∇）</strong>通过外推递增序列加速收敛，使计算在有限步内到达可靠的后不动点。缩窄可能改善精度，但结果取决于算子和迭代顺序，通常不能保证是最小抽象不动点。[Cousot 与 Cousot 1977 年原论文](https://www.di.ens.fr/~cousot/COUSOTpapers/publications.www/CousotCousot-POPL-77-ACM-p238--252-1977.pdf)
+
+计算成本也不同：八边形域的标准差分界矩阵（DBM）闭包运算处理有理数/实数约束时耗时为 $O(n^3)$；高精度整数处理在最坏情况下可能达到 $O(n^4)$；凸多面体运算在最坏情况下具有关于维数的指数复杂度。实际成本取决于表示方式和具体运算。
+
+## 5. 交互式定理证明与已验证软件系统
+
+Curry-Howard 对应直接适用于 Coq/Rocq、Lean 4 这类依值类型系统：命题对应类型，证明对应项（term）。而 Isabelle/HOL 采用 LCF 风格的推理架构。下文的 CompCert 和 seL4 案例展示了在形式化规约范围内证明的性质。
+
+Coq/Rocq 的核心语言是 <strong>Calculus of Inductive Constructions（CIC）</strong>；Lean 4 内核检查的是加入归纳类型的 <strong>Calculus of Constructions</strong> 变体。两者都基于依赖类型论（<a href="https://rocq-prover.org/doc/V9.3.0/refman/language/cic.html">Rocq 规范</a>；<a href="https://lean-lang.org/doc/reference/latest/Elaboration-and-Compilation/#the-kernel">Lean 内核参考</a>）。
+1. <strong>CompCert（Xavier Leroy, INRIA）</strong>：在 Coq 中验证的 C 编译器。Csmith 测试（PLDI 2011）没有在 CompCert 经验证的中端发现错误代码生成问题，而在 GCC 和 LLVM 中发现了问题。这是针对受测部分的测试结果，并非不存在所有缺陷的一般保证。
+2. <strong>seL4（Gerwin Klein 等）</strong>：最初的证明表明，经验证的 C 实现符合抽象规格。当时证明覆盖约 7,500 行 C，并假设编译器、汇编、启动代码和硬件正确。后来针对特定配置和平台补充了二进制正确性与安全性证明；这些结果不能一概套用于所有 seL4 构建版本。 [CompCert 文档](https://compcert.org/doc/), [Csmith 研究（PLDI 2011）](https://www.flux.utah.edu/paper/yang-pldi11/), [seL4 2009 年论文](https://sel4.systems/Research/pdfs/sel4-formal-verification-os-kernel.pdf), [验证范围](https://sel4.org/Verification/proofs.html), [证明统计](https://trustworthy.systems/projects/OLD/l4.verified/numbers)
 
 | 验证范式 | 数学基础 | 代表工具与语言 | 自动化程度 | 工业界标杆应用 | 核心优势与折中 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| <strong>1. 演绎验证</strong> | 霍尔逻辑、最弱前置条件 $\text{wp}$、SMT求解器 | <strong>Dafny</strong>, <strong>Frama-C</strong>, <strong>SPARK Ada</strong>, <strong>Verus</strong>, <strong>Z3</strong> | 半自动（人工/AI提供不变式，SMT自动证明） | 密码学库、航空管制系统、AWS Cedar权限引擎 | 直接在源码上证明深度功能正确性；需构造循环不变式。 |
-| <strong>2. 模型检测</strong> | Kripke结构、时序逻辑 (LTL/CTL)、比奇自动机、BDD | <strong>TLA+ (TLC)</strong>, <strong>SPIN</strong>, <strong>NuSMV</strong>, <strong>CBMC</strong> | 全自动（针对有限状态抽象模型） | <strong>AWS S3 / DynamoDB</strong>、Paxos/Raft协议、CPU电路 | 自动生成并发系统深层Bug的具体反例轨迹；面临状态爆炸。 |
-| <strong>3. 抽象解释</strong> | 完备格、伽罗瓦连接 $(\alpha,\gamma)$、加宽算子 $\nabla$ | <strong>Astrée</strong>, <strong>Polyspace</strong>, <strong>Infer</strong> (Meta) | 全自动（自动推导循环不变式） | <strong>空客A380/A350飞控软件</strong>、车载嵌入式C代码 | 直接扩展至百万行级C代码，100%证明无运行时崩溃。 |
-| <strong>4. 交互式定理证明</strong> | 柯里-霍华德同构、依值类型论 / 高阶逻辑 | <strong>Coq (Rocq)</strong>, <strong>Lean 4</strong>, <strong>Isabelle/HOL</strong> | 交互式（人工 + 策略 + AI协同） | <strong>CompCert</strong> C编译器、<strong>seL4</strong> 操作系统微内核 | 表达力无上限，微型内核保障100%数学确定性；证明成本最高。 |
+| <strong>1. 演绎验证</strong> | 霍尔逻辑、最弱前置条件 $\text{wp}$、SMT求解器 | <strong>Dafny</strong>, <strong>Frama-C</strong>, <strong><a href="https://docs.adacore.com/spark2014-docs/html/ug/en/introduction.html">SPARK Ada</a></strong>, <strong>Verus</strong>, <strong>Z3</strong> | 半自动（人工/AI提供不变式，SMT自动证明） | 密码学、航空管制、<a href="https://www.amazon.science/publications/formally-verified-cloud-scale-authorization">AWS AuthV2（用Dafny验证）</a>与<a href="https://www.amazon.science/blog/how-we-built-cedar-with-automated-reasoning-and-differential-testing">Cedar</a>（Dafny模型经过证明，Rust实现经差分测试） | 可相对于形式化规格证明指定的功能属性；结论取决于该规格及其假设，通常还需要构造循环不变式。 |
+| <strong>2. 模型检测</strong> | Kripke结构、时序逻辑 (LTL/CTL)、比奇自动机、BDD | <strong>TLA+ (TLC)</strong>, <strong>SPIN</strong>, <strong>NuSMV</strong>, <strong>CBMC</strong> | 给定有限状态模型和待检性质后，状态空间探索会自动进行（<a href="https://spinroot.com/spin/Man/Manual.html">SPIN官方手册</a>） | <strong>AWS S3 / DynamoDB</strong>、Paxos/Raft协议、CPU电路 | 可在所分析的模型中生成具体反例轨迹；它是否对应实现中的实际情况取决于模型与实现的对应关系，状态空间爆炸仍是限制。 |
+| <strong>3. 抽象解释</strong> | 完备格、伽罗瓦连接与不动点近似 | <strong>Astrée</strong>, <strong>Polyspace</strong>, <strong>Infer</strong> | 对支持的属性可自动分析；仍需检查假设和告警 | Astrée 对空客 A340 飞控的分析；之后扩展到 A380 | 面向大型程序中的指定安全属性；过近似可能产生误报。 |
+| <strong>4. 交互式定理证明</strong> | Coq/Rocq 与 Lean 4：Curry-Howard 对应／依值类型论<br>Isabelle/HOL：高阶逻辑（HOL）／LCF 风格推理 | <strong>Coq (Rocq)</strong>, <strong>Lean 4</strong>, <strong>Isabelle/HOL</strong>, <strong>Agda</strong>, <strong>F&#42;</strong> | Coq/Rocq 和 Lean 用小型内核检查证明项；Isabelle/HOL 则采用 LCF 风格的可信推理规则 | CompCert、seL4 的已验证属性，以及 <a href="https://project-everest.github.io/record/">Project Everest 的 TLS 1.3 记录层</a> | 在明确假设下保证指定属性；证明成本较高。 |
 
-今天，<strong>大语言模型（LLM）与形式化验证器（Lean 4 / Dafny / Z3）的深度融合（Vericoding）</strong>正在开启软件工程的新纪元：AI负责高速生成代码与循环不变式猜想，形式化验证器作为绝对不会产生“幻觉”的数学裁判进行严格校验——人类终于迎来了真正“零Bug”的高可靠软件时代。
+大语言模型（LLM）可以提出代码、不变式和证明策略的候选方案，但输出可能有误。形式化验证器只针对形式化命题及其假设检查结果，并不能保证不存在所有缺陷。
+
+seL4最初的功能正确性验证约耗费20人年证明工作；项目报告称，设计、文档、实现和验证总计约25人年。这是该项目的实际数据，不是通用工时估算。[seL4验证统计](https://trustworthy.systems/projects/OLD/l4.verified/numbers)
