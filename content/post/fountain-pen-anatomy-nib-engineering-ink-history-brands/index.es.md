@@ -291,51 +291,11 @@ El material empleado en el cuerpo de la estilografica determina el calor tactil,
 
 La tinta de estilografica es una formulacion coloidal equilibrada que combina tintes organicos, agentes tensoactivos y procesos de oxidorreduccion.
 
-```
-[Las tres grandes familias de tintas para estilografica]
-
-1. Tinta con base de colorante soluble (Dye-based Ink):
-   - Tintes organicos solubilizados integralmente en medio acuoso.
-   - Virtudes: No atascan los conductos; se lavan comodamente con agua corriente; infinita variedad tonal.
-   - Limitaciones: Nula resistencia al agua; degradacion cromatica frente a la radiacion ultravioleta.
-
-2. Tinta pigmentada impermeable (ej. Platinum Carbon Ink, Sailor Kiwaguro):
-   - Dispersiones coloidales de nanoparticulas de negro de humo o pigmentos sinteticos estabilizados.
-   - Virtudes: Insolubilidad absoluta al agua y disolventes; nitidez sin sangrado; duracion documental de siglos.
-   - Atencion: Si llega a deshidratarse por completo en el alimentador, su resolubilizacion resulta laboriosa.
-
-3. Tinta ferrogalica clasica (Iron Gall Ink / Azul-Negro):
-   - La tinta quimica secular de los manuscritos medievales, formulada con taninos vegetales y sales de hierro.
-```
+Las tintas para estilográfica varían según el producto. Las tintas de colorante contienen colorantes disueltos, mientras que las pigmentadas contienen partículas dispersas. Ambas pueden dejar depósitos o causar problemas de flujo en ciertas condiciones; ninguna garantiza que nunca obstruya ni que siempre se elimine solo con agua. Siga las instrucciones del fabricante de la tinta y de la pluma, especialmente con tintas pigmentadas y ferrogálicas.
 
 ### 6.1 Quimica de oxidacion de la tinta ferrogalica
 
-El tradicional tono "Azul-Negro" nace de macerar extractos de agallas vegetales (acidos tanico y galico) con sulfato ferroso ($FeSO_4$).
-
-```
-[Proceso de oxidorreduccion y fijacion molecular de la tinta ferrogalica]
-
-[En el tintero acido (pH entre 1,5 y 2,5)]
-  - Los iones ferrosos (Fe2+) y el acido galico forman un complejo incoloro soluble en agua.
-  - Se adiciona un colorante azul acido soluble para hacer visible el trazo de inmediato.
-  --> Apariencia inicial sobre el papel: Azul brillante y vivo.
-                     |
-                     v Deposito sobre celulosa; contacto con el oxigeno del aire (O2)
-[Oxidacion atmosferica progresiva]
-  - 4 Fe2+  +  O2  +  4 H+  -->  4 Fe3+  +  2 H2O
-  - Los iones ferricos (Fe3+) forman enlaces quelantes muy fuertes con el acido galico!
-  - Fe3+ + Acido Galico / Taninos --> [Complejo de galato ferrico] (Polimero negro insoluble)
-                     |
-                     v Horas a dias posteriores
-[Fijacion quimica permanente]
-  - El complejo insoluble precipita dentro de las fibras de celulosa y forma puentes de hidrogeno duraderos.
-  --> Transicion irreversible de azul celeste a un azul-negro azabache permanente!
-  --> Inmune al agua, al alcohol, a disolventes y a la exposicion solar.
-```
-
-Este proceso libera como subproducto acido sulfurico ($H_2SO_4$). En los legajos historicos medievales, este acido corroia las fibras de papel tras siglos de archivo ("quemadura de tinta"). Las formulaciones contemporaneas neutralizan la acidez para no deteriorar los plumines dorados y ofrecer una durabilidad documental intachable.
-
----
+Las tintas ferrogálicas tradicionales suelen combinar taninos vegetales con sales de hierro, a menudo sulfato ferroso; algunas recetas históricas también incluyen aglutinantes como goma arábiga. La composición y los aditivos varían según la época, el lugar y el fabricante, por lo que una sola reacción o valor de pH no describe todas las tintas. Los estudios de conservación de documentos históricos señalan tanto la hidrólisis ácida como la oxidación catalizada por hierro entre los factores que deterioran el papel. Estos resultados se refieren a tintas históricas sobre papel y no demuestran que todas las tintas ferrogálicas modernas para estilográfica tengan la misma composición o corroan cualquier plumín. Consulte las recomendaciones de compatibilidad y limpieza de los fabricantes. [Real Sociedad de Química](https://edu.rsc.org/feature/paper-conservation/2020204.article); [investigación de conservación de la Biblioteca del Congreso](https://www.loc.gov/loc/lcib/0806/conservation.html).
 
 ### 6.2 Limpieza y mantenimiento habitual
 

@@ -291,51 +291,11 @@ O material empregado no corpo define o calor ao toque, o centro de gravidade e a
 
 A tinta para caneta-tinteiro e uma composicao coloidal meticulosamente dosada que concilia corantes soluveis, substâncias tensoativas e reacoes redox.
 
-```
-[As tres grandes familias de tintas para caneta-tinteiro]
-
-1. Tinta a base de corantes soluveis (Dye-based Ink):
-   - Corantes organicos inteiramente dissolvidos em meio aquoso.
-   - Meritos: Jamais entope o alimentador; lavavel com facilidade em agua pura; paleta de matizes ilimitada.
-   - Demeritos: Fragilidade a agua; suscetivel a perda de cor sob a luz solar.
-
-2. Tinta pigmentada impermeavel (ex. Platinum Carbon Ink, Sailor Kiwaguro):
-   - Dispersao coloidal de nanoparticulas de negro de fumo ou pigmentos organicos estabilizados.
-   - Meritos: Inalteravel perante agua e solventes; traco firme sem dispersao; permanencia secular em arquivos.
-   - Cuidados: Se secar por completo no alimentador, sua remocao torna-se complexa.
-
-3. Tinta ferrogalica tradicional (Iron Gall Ink / Azul-Preto):
-   - A veneravel tinta quimica dos manuscritos medievais europeus, mesclando extratos tânicos a sais de ferro.
-```
+As tintas para caneta-tinteiro variam conforme o produto. As tintas corantes contêm corantes dissolvidos, enquanto as pigmentadas contêm partículas dispersas. Ambas podem deixar resíduos ou causar problemas de fluxo em certas condições; nenhuma tem garantia de nunca entupir ou de sempre sair apenas com água. Siga as instruções do fabricante da tinta e da caneta, sobretudo para tintas pigmentadas e ferrogálicas.
 
 ### 6.1 Quimica de oxidacao da tinta ferrogalica
 
-A tonalidade "Azul-Preto" clássica e obtida atraves da maceracao de acidos galico e tânico colhidos em galhas de plantas, adicionados a sulfato ferroso ($FeSO_4$).
-
-```
-[Reacao redox e mecanismo de fixacao da tinta ferrogalica tradicional]
-
-[No frasco acido (pH 1,5 a 2,5)]
-  - Os ions ferrosos (Fe2+) e o acido galico constituem um complexo soluvel e incolor.
-  - Adiciona-se um corante azul acido temporario para conceder visibilidade imediata ao traco.
-  --> Tonalidade imediata no papel: Azul claro e vibrante.
-                     |
-                     v Aplicacao na folha; exposicao ao oxigênio do ar (O2)
-[Oxidacao atmosferica]
-  - 4 Fe2+  +  O2  +  4 H+  -->  4 Fe3+  +  2 H2O
-  - Os ions ferricos (Fe3+) estabelecem fortes ligacoes quelantes com o acido galico!
-  - Fe3+ + Acido Galico / Taninos --> [Complexo de galato ferrico] (Polimero preto insoluvel)
-                     |
-                     v Passadas horas a dias
-[Fixacao molecular irreversivel]
-  - O precipitado preto penetra e vincula-se as fibras de celulose por ligacoes de hidrogênio.
-  --> Mudanca definitiva de azul para um preto-azulado denso e indelevel!
-  --> Resiste a agua, alcoois, solventes e desbotamento por raios UV.
-```
-
-Como subproduto dessa combinacao libera-se acido sulfurico ($H_2SO_4$). Nos alfarrabios seculares, esse acido acabava por desintegrar a celulose do papel ("queimadura de tinta"). As tintas ferrogalicas atuais moderam a acidez, entregando durabilidade documental sem agredir as penas de ouro.
-
----
+As tintas ferrogálicas tradicionais geralmente combinam taninos vegetais com sais de ferro, frequentemente sulfato ferroso; receitas históricas também podem incluir aglutinantes como goma-arábica. A composição e os aditivos variam conforme época, local e fabricante, portanto uma única reação ou valor de pH não se aplica a todas as tintas. Pesquisas de conservação de documentos históricos apontam a hidrólise ácida e a oxidação catalisada pelo ferro como fatores de degradação do papel. Esses resultados dizem respeito a tintas históricas sobre papel e não demonstram que toda tinta ferrogálica moderna para canetas tenha a mesma composição ou corroa qualquer pena. Consulte as orientações de compatibilidade e limpeza dos fabricantes. [Royal Society of Chemistry](https://edu.rsc.org/feature/paper-conservation/2020204.article); [pesquisa de conservação da Library of Congress](https://www.loc.gov/loc/lcib/0806/conservation.html).
 
 ### 6.2 Limpeza e manutenção de rotina
 

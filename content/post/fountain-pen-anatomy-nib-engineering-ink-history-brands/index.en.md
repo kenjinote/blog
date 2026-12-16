@@ -294,52 +294,13 @@ The material chosen for a pen's barrel dictates its tactile temperature, ergonom
 
 Fountain pen ink is an engineered colloidal suspension combining dye chemistry, surfactant interface mechanics, and redox reactions.
 
-```
-[The Three Primary Classifications of Fountain Pen Ink]
-
-1. Water-Based Dye Ink:
-   - Water-soluble organic dyestuffs completely dissolved in aqueous solution.
-   - Merits: Completely non-clogging; easily rinsed out with clean water; infinite chromatic spectrum.
-   - Demerits: Low water resistance; vulnerable to ultraviolet photolysis and fading.
-
-2. Water-Based Pigment Ink (e.g., Platinum Carbon Ink, Sailor Kiwaguro):
-   - Insoluble nano-particulate carbon black or organic pigments stabilized by surfactant dispersants.
-   - Merits: Impervious to water and solvents; centuries of archival durability; crisp edges with zero feathering.
-   - Caution: If allowed to desiccate completely inside the feed, redissolving the binder matrix is difficult.
-
-3. Historic Iron Gall Ink (Blue-Black):
-   - The venerable chemical ink of medieval European manuscripts, blending botanical tannins with iron salts.
-```
+Fountain pen inks vary by product. Dye inks contain dissolved colorants, while pigment inks contain dispersed particles. Either type can leave deposits or cause flow problems under some conditions, so neither is guaranteed never to clog or always to rinse out with water alone. Follow the ink and pen makers’ instructions, especially for pigment and iron gall inks.
 
 ### 6.1 Oxidation Chemistry of Iron Gall Ink
 
-Traditional "Blue-Black" ink relies on botanical gall extracts (tannic and gallic acids) compounded with ferrous sulfate ($FeSO_4$).
+Traditional iron gall inks commonly combine plant-derived tannins with iron salts, often ferrous sulfate; historical recipes may also use a binder such as gum arabic. Formulas and additives vary by period, place, and maker, so a single reaction scheme or pH value should not be applied to every ink.
 
-```
-[Redox Reaction and Fixation Chemistry of Classical Iron Gall Ink]
-
-[Inside the Acidic Ink Bottle (pH 1.5 to 2.5)]
-  - Ferrous ions (Fe2+) and gallic acid form a colorless, water-soluble coordination complex.
-  - Temporary water-soluble blue acid dye is added to provide immediate contrast upon writing.
-  --> Initial Stroke Appearance: Brilliant clear blue.
-                     |
-                     v Deposited on paper; exposed to atmospheric oxygen (O2)
-[Atmospheric Redox Reaction]
-  - 4 Fe2+  +  O2  +  4 H+  -->  4 Fe3+  +  2 H2O
-  - Trivalent ferric ions (Fe3+) coordinate strongly with gallic/tannic acid!
-  - Fe3+ + Tannic / Gallic Acid --> [Ferric Tannate / Gallate Complex] (Insoluble black polymer)
-                     |
-                     v Elapsed time: hours to days
-[Permanent Chemical Fixation]
-  - As black ferric gallate complexes precipitate within cellulose fibers,
-    they form persistent hydrogen and covalent networks.
-  --> Irreversible transition from bright blue to dark, permanent blue-black!
-  --> Unaffected by water immersion, alcohol washes, or ultraviolet bleaching.
-```
-
-A byproduct of this reaction is free sulfuric acid ($H_2SO_4$). On ancient parchments, excess acid degraded paper cellulose fibers over centuries ("ink burn"). Modern iron gall inks balance acidity carefully, delivering archival permanence while remaining gentle on gold nibs.
-
----
+Conservation research on historical documents identifies both acid hydrolysis and iron-catalyzed oxidation as contributors to paper deterioration. Those findings concern historic ink on paper and do not establish that every modern fountain-pen iron gall ink has the same composition or corrodes every nib. Check the ink and pen makers’ guidance for compatibility and cleaning. [Royal Society of Chemistry overview](https://edu.rsc.org/feature/paper-conservation/2020204.article); [Library of Congress conservation research](https://www.loc.gov/loc/lcib/0806/conservation.html).
 
 ### 6.2 Cleaning and routine maintenance
 

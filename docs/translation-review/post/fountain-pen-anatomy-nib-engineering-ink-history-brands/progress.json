@@ -24,20 +24,22 @@
     "Repaired eight single-backtick code-fence delimiters in the Japanese source and added the missing horizontal rule before chapter 7. After removing the unsupported nib-property/process blocks and replacing the maintenance code block with safe prose, all 13 editions have matching heading-number sequences and 24 balanced fenced code delimiters.",
     "Checked Platinum Slip & Seal performance against the manufacturer description; clarified that the approximately two-year capped-storage claim is manufacturer-stated and condition-dependent, and removed blanket pigment-ink compatibility claims. Added the manufacturer link in the Japanese and English sections; other editions have localized bounded descriptions but still need link parity checking.",
     "Checked Pilot Custom 823 filling, pressure warnings, airplane-use warning, and Tsuwairo pigment-ink incompatibility against Pilot instructions. Replaced the former guaranteed-flight-leak-proof claim with localized manufacturer-guidance summaries and links in all 13 editions.",
-    "Removed unsupported universal karat-based nib modulus/yield-strength figures and detailed tipping-alloy/process specifications in all 13 editions. Replaced them with model- and manufacturer-dependent explanations; corrected duplicated 3.3 headings and removed unsupported plunger-capacity figures."
+    "Removed unsupported universal karat-based nib modulus/yield-strength figures and detailed tipping-alloy/process specifications in all 13 editions. Replaced them with model- and manufacturer-dependent explanations; corrected duplicated 3.3 headings and removed unsupported plunger-capacity figures.",
+    "Reviewed the ink-type overview and iron-gall section against conservation-science references. Replaced universal clogging, fixed-pH, single-reaction, permanent-waterproofing, and nib-corrosion claims with qualified product-specific guidance and a distinction between historical paper degradation and modern fountain-pen inks. Localized the corrections and references in all 13 editions.",
+    "Rechecked numbered heading sequences and fenced code block balance after the corrections: all 13 editions have the same 28 numbered headings and 20 balanced fence delimiters."
   ],
   "checks": {
     "meaning": {
       "status": "partial",
-      "note": "Confirmed and corrected the named high-impact claims in all editions; the complete article-level meaning comparison remains pending."
+      "note": "Confirmed and corrected named high-impact claims in all editions, plus ink chemistry and ink-care overview. The complete article-level meaning comparison remains pending."
     },
     "terminology": {
       "status": "partial",
-      "note": "Normalized key corrections concerning tipping, gold karat, Slip & Seal, and Pilot Custom 823. Full terminology comparison remains pending."
+      "note": "Normalized key corrections concerning nib tipping, gold karat, Slip & Seal, Pilot Custom 823, dye/pigment inks, and iron-gall ink. Full terminology comparison remains pending."
     },
     "mathematics": {
       "status": "partial",
-      "note": "Removed unsupported Young’s-modulus/yield-strength table and generic plunger capacity figures. Remaining article equations, units, calculations, and chemical claims have not been fully verified."
+      "note": "Removed unsupported Young’s-modulus/yield-strength figures, generic plunger capacity claims, and the oversimplified iron-gall reaction scheme. Remaining article equations, units, calculations, and chemical claims have not been fully verified."
     },
     "code": {
       "status": "partial",
@@ -45,7 +47,7 @@
     },
     "links": {
       "status": "partial",
-      "note": "Added and checked source links for Waterman patent, Platinum Slip & Seal, and Pilot Custom 823 in the editions where inserted. Link parity and the rest of the article’s sources remain to be audited."
+      "note": "Added source links for the Waterman patent, Platinum Slip & Seal, Pilot Custom 823, Royal Society of Chemistry, and Library of Congress. Key new sources are linked in all editions; the full article’s links and their translation parity remain unaudited."
     }
   },
   "findings": [
@@ -53,21 +55,23 @@
     "Several historical, materials-science and pen-care claims need source verification before any edition can be recorded as fully reviewed, including the Waterman ink-blot origin story, nib stiffness versus gold karat, two-year cap-seal performance claims, pigment/iron-gall ink cleaning advice, and Pilot Custom 823 handling claims.",
     "Pilot warns that pressure changes can cause ink to leak or gush and says not to use the Custom 823 on an airplane; the earlier claim of guaranteed leak immunity directly contradicted the manual.",
     "The article’s universal nib-property figures and detailed tipping composition/manufacturing specifications lacked support and depended on alloy, geometry, manufacturer, and period; these were removed across all 13 editions.",
-    "The manufacturer-stated Slip & Seal storage performance is conditional; repeated absolute or unconditional brand-showcase wording was removed."
+    "The manufacturer-stated Slip & Seal storage performance is conditional; repeated absolute or unconditional brand-showcase wording was removed.",
+    "The ink overview treated dye ink as guaranteed not to clog and pigment ink as universally waterproof; such outcomes depend on product formulation and use.",
+    "The iron-gall chemistry section conflated variable historical recipes and document-conservation findings with all modern fountain-pen inks; fixed pH, corrosion, and permanence claims were removed."
   ],
   "limitations": [
     "This is a partial claim correction, not a completed translation review. No translation has been marked reviewed in the ledger.",
-    "Meaning and wording have not yet been compared sentence by sentence across the full 13 editions. Remaining history, chemistry, maintenance, paper, brand claims, tables, formulas, links, and localization need review.",
+    "Meaning and wording have not yet been compared sentence by sentence across the full 13 editions. Remaining history, the detailed paper discussion, other brand and materials claims, tables, formulas, links, and localization still need review.",
     "The material is AI-generated or AI-edited and still requires native-language editorial review.",
     "Thai edition is absent and was not reviewed."
   ],
-  "nextAction": "Continue source verification and sentence-level comparison through every section in Japanese and all 12 extant translations; resolve every finding and localize citations, audit formulas/tables/code/links, then run article-only render and link checks before per-edition evidence is recorded.",
+  "nextAction": "Continue source verification and sentence-level comparison through the remaining article sections in Japanese and all 12 extant translations; resolve findings and localize citations, audit formulas/tables/code/links, then run article-only rendering and link checks before per-edition evidence is recorded.",
   "renderedBuildCheck": {
     "date": "2026-12-17",
-    "build": "Earlier structural milestone: Hugo article-slice build exit 0 with 13 pages. The current copy edits have only had static heading-number and Markdown-fence parity checks; no new rendered build has been run.",
+    "build": "Earlier structural milestone: Hugo article-slice build exit 0 with 13 pages. Current structural parity check passes (28 numbered headings and 20 balanced fenced blocks in all editions); current edits have not yet had a rendered build.",
     "limitations": [
       "No browser visual inspection or runtime link check yet.",
-      "A successful earlier build does not establish current rendering, translation equivalence, or source accuracy."
+      "Static parity checks and the earlier build do not establish full translation equivalence or source accuracy."
     ]
   }
 }

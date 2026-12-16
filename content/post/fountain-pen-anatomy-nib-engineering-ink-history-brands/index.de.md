@@ -290,51 +290,11 @@ Der Werkstoff des Schafts praegt Haptik, Temperatur und Schwerpunktbalance:
 
 Fuellfedertinte ist eine hochentwickelte kolloidale Dispersion, die Farbstoffchemie, Grenzflaechenphysik und Redoxreaktionen vereint.
 
-```
-[Die drei Hauptklassen von Fuellfedertinten]
-
-1. Tinte auf Farbstoffbasis (Dye-based Ink):
-   - Wasserloesliche organische Farbstoffe in rein waessriger Loesung.
-   - Vorzuege: Verstopft niemals; laesst sich mit reinem Wasser rueckstandsfrei spuelen; grenzenlose Farbpalette.
-   - Nachteile: Geringe Wasserfestigkeit; zersetzt sich rasch unter UV-Licht.
-
-2. Pigmentierte Tinte (z. B. Platinum Carbon Ink, Sailor Kiwaguro):
-   - Unloeslicher Nanokohlenstoff oder Pigmente, stabilisiert durch Netzmittel.
-   - Vorzuege: Vollkommen wasserfest und UV-bestaendig; gestochen scharfe Raender; dokumentenecht ueber Jahrhunderte.
-   - Vorsicht: Trocknet sie im Tintenleiter komplett ein, ist sie nur schwer wieder anzuloesen.
-
-3. Klassische Eisengallustinte (Iron Gall Ink / Blau-Schwarz):
-   - Die ehrwuerdige chemische Schrifttinte des europaeischen Mittelalters aus Pflanzengallen und Eisensalzen.
-```
+Tinten für Füllhalter unterscheiden sich je nach Produkt. Farbstofftinten enthalten gelöste Farbstoffe, Pigmenttinten verteilte Partikel. Beide können unter bestimmten Bedingungen Ablagerungen oder Durchflussprobleme verursachen; keine Tinte ist garantiert verstopfungsfrei oder stets allein mit Wasser entfernbar. Beachten Sie besonders bei Pigment- und Eisengallustinte die Hinweise des Tinten- und Füllhalterherstellers.
 
 ### 6.1 Oxidationschemie der Eisengallustinte
 
-Die klassische "Blauschwarz"-Tinte entsteht durch Extraktion von Gallus- und Gerbsaeuren aus Pflanzengallen, kombiniert mit Eisen(II)-sulfat ($FeSO_4$).
-
-```
-[Redoxreaktion und Fixierungsmechanismus klassischer Eisengallustinte]
-
-[Im sauren Tintenglas (pH 1,5 bis 2,5)]
-  - Zweiwertige Eisen-Ionen (Fe2+) und Gallussaeure bilden einen farblosen, loeslichen Komplex.
-  - Ein blauer Saeurefarbstoff wird beigemischt, um beim Schreiben sofortigen Kontrast zu gewaehren.
-  --> Frisch aufgetragen: Helles, leuchtendes Blau.
-                     |
-                     v Auftrag auf Papier; Kontakt mit Luftsauerstoff (O2)
-[Oxidationsprozess an der Luft]
-  - 4 Fe2+  +  O2  +  4 H+  -->  4 Fe3+  +  2 H2O
-  - Dreiwertige Eisen-Ionen (Fe3+) koordinieren extrem stabil mit der Gallussaeure!
-  - Fe3+ + Gallussaeure / Tannin --> [Eisen(III)-gallat-Komplex] (Unloesliches schwarzes Polymer)
-                     |
-                     v Vergangene Zeit: Stunden bis Tage
-[Vollstaendige chemische Verankerung]
-  - Der schwarze Komplex faellt tief zwischen den Zellulosefasern aus und bildet Wasserstoffbruecken.
-  --> Unumkehrbarer Farbumschlag von Blau zu tiefem, unausloeschlichem Blauschwarz!
-  --> Absolut wischfest, loesungsmittelbestaendig und faelschungssicher.
-```
-
-Als Nebenprodukt entsteht freie Schwefelsaeure ($H_2SO_4$). Auf historischem Papier fuehrte dies ueber Jahrhunderte zum gefuerchteten "Tintenfrass" (Saeurehydrolyse). Moderne Eisengallustinten werden saeurearm modifiziert, um Goldfedern zu schonen und maximale Dokumentenechtheit zu garantieren.
-
----
+Traditionelle Eisengallustinten verbinden meist pflanzliche Gerbstoffe mit Eisensalzen, häufig Eisen(II)-sulfat; historische Rezepturen können auch Bindemittel wie Gummi arabicum enthalten. Zusammensetzung und Zusätze unterscheiden sich nach Zeit, Ort und Hersteller, daher gilt keine einzelne Reaktionsgleichung oder pH-Angabe für alle Tinten. In der Papierkonservierung gelten sowohl Säurehydrolyse als auch eisenkatalysierte Oxidation als Ursachen für Schäden an historischen Dokumenten. Diese Erkenntnisse betreffen historische Tinte auf Papier und belegen nicht, dass jede moderne Eisengallustinte dieselbe Zusammensetzung hat oder jede Feder korrodiert. Beachten Sie die Kompatibilitäts- und Reinigungshinweise der Hersteller. [Royal Society of Chemistry](https://edu.rsc.org/feature/paper-conservation/2020204.article); [Konservierungsforschung der Library of Congress](https://www.loc.gov/loc/lcib/0806/conservation.html).
 
 ### 6.2 Reinigung und regelmäßige Pflege
 

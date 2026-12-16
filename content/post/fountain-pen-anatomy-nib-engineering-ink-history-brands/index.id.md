@@ -297,52 +297,11 @@ Material bodi pena (barrel) menentukan distribusi titik berat, kehangatan sentuh
 
 Tinta pena bulu bukanlah sekadar air berwarna, melainkan larutan mikrofluida terkayasa yang memadukan kimia zat warna organik, kimia antarmuka koloid, dan reaksi reduksi-oksidasi.
 
-```
-[Klasifikasi Tiga Aliran Utama Tinta Pena Bulu]
-
-1. Tinta Pewarna Berbasis Air (Dye-based Ink):
-   - Molekul pewarna organik larut sepenuhnya dalam air deionisasi murni.
-   - Kelebihan: Sangat lancar, tidak menyumbat celah mikro feed, dan mudah dibersihkan hanya dengan air biasa. Spektrum warna tak terbatas.
-   - Kekurangan: Ketahanan air rendah; tulisan mudah luntur jika terkena air dan memudar di bawah paparan sinar matahari.
-
-2. Tinta Pigmen Berbasis Air (Pigment-based Ink / contoh: Platinum Carbon, Sailor Kiwaguro):
-   - Partikel karbon hitam nano atau pigmen organik yang didispersikan secara merata menggunakan surfaktan polimer.
-   - Kelebihan: Ketahanan air dan ketahanan cahaya mutlak. Tahan berabad-abad tanpa luntur, sempurna untuk dokumen hukum dan kearsipan penting.
-   - Perhatian: Jika dibiarkan mengering total di dalam feed, partikel koloid sulit dilarutkan kembali dengan air murni, sehingga membutuhkan penggunaan rutin.
-
-3. Tinta Besi Empedu Klasik (Iron Gall Ink / Blue-Black):
-   - Tinta kimiawi bersejarah yang digunakan sejak manuskrip perkamen abad pertengahan Eropa, memadukan tanin nabati dengan garam besi.
-```
+Tinta untuk pena fountain berbeda menurut produknya. Tinta dye mengandung pewarna terlarut, sedangkan tinta pigmen mengandung partikel yang terdispersi. Keduanya dapat meninggalkan endapan atau mengganggu aliran dalam kondisi tertentu; tidak ada jaminan bahwa tinta tak akan menyumbat atau selalu bersih hanya dengan air. Ikuti petunjuk produsen tinta dan pena, terutama untuk tinta pigmen dan iron-gall.
 
 ### 6.1 Kimia Oksidasi Tinta Besi Empedu (Iron Gall)
 
-Zat di balik tinta "Blue-Black" resmi klasik adalah kompleks besi empedu. Tinta ini diracik dari asam tanat dan asam galat yang diekstraksi dari puru pohon ek (gall nut) yang dicampur dengan fero sulfat ($FeSO_4$).
-
-```
-[Persamaan Reaksi Kimia Penuaan dan Pengikatan Tinta Besi Empedu]
-
-[Di dalam Botol Asam Tertutup (pH Ekstrem 1,5 hingga 2,5)]
-  - Ion fero bivalen (Fe2+) dan asam galat membentuk kompleks larut air tanpa warna.
-  - Pewarna asam biru sementara ditambahkan agar tulisan dapat langsung terbaca dengan jelas saat digoreskan.
-  ──> Saat Baru Dituliskan: Tampak berwarna biru terang yang segar.
-           │
-           ▼ Dituliskan di atas kertas, terpapar oksigen bebas (O2) di udara
-[Terjadinya Reaksi Redoks Atmosfer]
-  - 4 Fe2+  +  O2  +  4 H+  ──>  4 Fe3+  +  2 H2O
-  - Ion feri trivalen (Fe3+) yang reaktif membentuk ikatan kelat kuat dengan asam galat!
-  - Fe3+ + Asam Galat/Tanat ──> [Kompleks Feri Galat/Tanat] (Polimer organologam hitam tak larut)
-           │
-           ▼ Setelah beberapa jam hingga beberapa hari
-[Fiksasi Kimia Permanen]
-  - Endapan kompleks feri galat hitam pekat mengendap dari balik warna biru awal,
-    terikat erat pada serat selulosa melalui ikatan hidrogen dan kovalen koordinasi.
-  ──> Warna berubah permanen dari "biru terang" menjadi "hitam pekat kebiruan (Blue-Black)"!
-  ──> Tidak terhapus oleh air, alkohol, maupun pelarut organik; menghasilkan arsip permanen anti-pemalsuan.
-```
-
-Namun, reaksi ini menghasilkan asam sulfat bebas ($H_2SO_4$) sebagai produk sampingan. Jika mata pena terbuat dari baja biasa, asam akan merusak dan melubangi logam dalam sekejap—inilah alasan mengapa mata pena emas menjadi kebutuhan mutlak. Pada dokumen kuno berabad-abad lalu, kelebihan asam sulfat bahkan dapat membakar serat kertas (*ink burn*). Tinta besi empedu modern telah dirancang dengan penyangga pH untuk menyeimbangkan keasaman, menghasilkan arsip abadi yang aman bagi nib emas dan kertas.
-
----
+Tinta iron-gall tradisional umumnya memadukan tanin tumbuhan dengan garam besi, sering kali ferrous sulfate; resep historis juga dapat memakai pengikat seperti gom arab. Komposisi dan bahan tambahannya berbeda menurut masa, tempat, dan pembuat, sehingga satu persamaan reaksi atau nilai pH tidak berlaku untuk semua tinta. Riset konservasi dokumen bersejarah mengidentifikasi hidrolisis asam dan oksidasi yang dikatalisis besi sebagai faktor kerusakan kertas. Temuan ini membahas tinta historis pada kertas dan tidak membuktikan bahwa semua tinta iron-gall modern untuk fountain pen memiliki komposisi sama atau mengorosi semua nib. Periksa panduan kompatibilitas dan pembersihan dari produsen tinta dan pena. [Royal Society of Chemistry](https://edu.rsc.org/feature/paper-conservation/2020204.article); [riset konservasi Library of Congress](https://www.loc.gov/loc/lcib/0806/conservation.html).
 
 ### 6.2 Pembersihan dan perawatan rutin
 

@@ -291,51 +291,11 @@ Le choix du materiau du corps conditionne l'equilibre de gravite, la temperature
 
 L'encre pour stylo-plume est une formulation colloidale complexe qui associe chimie organique, tensioactifs de surface et processus redox.
 
-```
-[Les trois grandes familles d'encres pour stylo-plume]
-
-1. Encres aqueuses a colorants solubles (Dye-based Ink) :
-   - Colorants organiques de synthese totalement dissous dans l'eau.
-   - Points forts : Ne bouchent jamais les conduits ; rinçage aise a l'eau claire ; gamme de nuances infinie.
-   - Faiblesses : Nulle resistance a l'eau ; decoloration sous les ultraviolets.
-
-2. Encres aqueuses pigmentaires (ex. Platinum Carbon Ink, Sailor Kiwaguro) :
-   - Particules nanometriques de noir de carbone ou pigments de synthese stabilises en dispersion.
-   - Points forts : Resistance absolue a l'eau et aux solvants ; resistance aux rayons UV ; parfaite nettete sans bavure.
-   - Attention : Si l'encre vient a dessecher totalement dans le conduit, son redilution est difficile.
-
-3. Encres ferrogalliques classiques (Iron Gall Ink / Bleu-Noir) :
-   - L'encre historique pluriseculaire des manuscrits medievaux, a base de tanins vegetaux et de sels ferreux.
-```
+Les encres pour stylo-plume varient selon le produit. Les encres à colorant contiennent des colorants dissous, tandis que les encres pigmentaires contiennent des particules dispersées. Les deux peuvent laisser des dépôts ou perturber le débit dans certaines conditions ; aucune n’est garantie incolmatable ni toujours lavable à l’eau seule. Suivez les instructions du fabricant de l’encre et du stylo, en particulier pour les encres pigmentaires et ferro-galliques.
 
 ### 6.1 Chimie d'oxydation de l'encre ferrogallique
 
-La celebre teinte "Bleu-Noir" traditionnelle repose sur l'extraction d'acides gallique et tannique a partir de galles vegetales, maries au sulfate de fer(II) ($FeSO_4$).
-
-```
-[Mecanisme redox et processus de polymerisation de l'encre ferrogallique]
-
-[Dans le flacon d'encre acide (pH 1,5 a 2,5)]
-  - Les ions ferreux (Fe2+) et l'acide gallique forment un complexe soluble et incolore.
-  - Un colorant bleu acide soluble est incorpore pour rendre le trace immediatement visible.
-  --> Aspect immediat a l'ecriture : Bleu franc et lumineux.
-                     |
-                     v Depose sur le papier ; contact avec l'oxygene de l'air (O2)
-[Oxydation atmospherique]
-  - 4 Fe2+  +  O2  +  4 H+  -->  4 Fe3+  +  2 H2O
-  - Les ions ferriques (Fe3+) forment des liaisons de chelation puissantes avec l'acide gallique !
-  - Fe3+ + Acide gallique / tanins --> [Complexe gallate ferrique] (Polymère noir insoluble)
-                     |
-                     v Heures et jours suivants
-[Fixation chimique definitive]
-  - Le precipite noir s'infiltre et se greffe intimement aux fibres de cellulose par ponts hydrogène.
-  --> Transformation irreversible : le bleu vif vire a un bleu-noir profond et indelebile !
-  --> Insensible aux immersions dans l'eau, aux solvants et au rayonnement solaire.
-```
-
-Cette reaction genere de l'acide sulfurique libre ($H_2SO_4$). Sur les parchemins anciens, ce phenomène provoquait avec les siècles la "brûlure d'encre" (hydrolyse acide de la cellulose). Les formulations modernes ont attenue cette acidite pour proteger les plumes d'or et delivrer une conservation documentaire sans risque.
-
----
+Les encres ferro-galliques traditionnelles associent généralement des tanins végétaux à des sels de fer, souvent du sulfate ferreux ; certaines recettes historiques utilisent aussi un liant comme la gomme arabique. Les formules et additifs varient selon l’époque, le lieu et le fabricant : une équation ou une valeur de pH unique ne convient donc pas à toutes les encres. Les recherches en conservation du papier historique identifient l’hydrolyse acide et l’oxydation catalysée par le fer comme facteurs de dégradation. Ces résultats concernent des encres historiques sur papier et ne prouvent pas que toutes les encres ferro-galliques modernes pour stylo-plume ont la même composition ou corrodent toute plume. Consultez les consignes de compatibilité et de nettoyage des fabricants. [Royal Society of Chemistry](https://edu.rsc.org/feature/paper-conservation/2020204.article) ; [recherches de conservation de la Library of Congress](https://www.loc.gov/loc/lcib/0806/conservation.html).
 
 ### 6.2 Nettoyage et entretien courant
 
