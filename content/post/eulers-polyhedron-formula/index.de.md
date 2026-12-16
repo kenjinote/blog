@@ -10,6 +10,7 @@ tags:
   - "Geometrie"
   - "Euler"
   - "Polyeder"
+lastmod: "2026-12-13"
 ---
 
 ## Einleitung: Einer der Schönsten Sätze der Mathematik
@@ -19,6 +20,8 @@ In der Welt der Mathematik gibt es einige magische Formeln, die erstaunliche Ver
 Die Formel ist schlichtweg diese:
 
 $$V - E + F = 2$$
+
+Für eine endliche polyedrische Zerlegung einer zusammenhängenden, geschlossenen, zur Kugel homöomorphen Fläche (insbesondere eines konvexen Polyeders) gilt $V-E+F=2$.
 
 Hierbei repräsentiert jeder Buchstabe ein Element eines Polyeders:
 - **$V$** (Vertices/Ecken): Anzahl der Ecken
@@ -45,7 +48,7 @@ Tatsächlich, egal welches reguläre Polyeder wir wählen, das Ergebnis ist wund
 
 ## Ein Intuitiver Beweis des Eulerschen Satzes
 
-Warum ist das Ergebnis immer gleich **$2$**? Schauen wir uns einen intuitiven Beweis des französischen Mathematikers [Augustin-Louis Cauchy](https://kenji.blog/de/p/cauchy/) (1811) an. Dieser Beweis verfolgt einen bahnbrechenden Ansatz, indem er einen 3D-Körper in einen „planaren Graphen“ transformiert.
+Warum ist das Ergebnis immer gleich **$2$**? Betrachten wir einen anschaulichen Beweis des französischen Mathematikers [Augustin-Louis Cauchy](https://kenji.blog/de/p/cauchy/). Er stellte ihn im Februar 1811 vor; die Arbeit erschien 1813. Der Beweis überführt einen 3D-Körper in einen planaren Graphen.
 
 ### Schritt 1: Den Körper auf eine Ebene drücken
 
@@ -89,16 +92,7 @@ flowchart TD
 
 ## Das Geheime Manuskript von [Descartes](https://kenji.blog/de/p/descartes/): Eine Weitere Entdeckungsgeschichte
 
-Tatsächlich hatte der französische Philosoph und Mathematiker [René Descartes](https://kenji.blog/de/p/descartes/) etwa ein Jahrhundert bevor Euler diesen Satz veröffentlichte, im Wesentlichen den gleichen Satz aufgestellt.
-[Descartes](https://kenji.blog/de/p/descartes/) konzentrierte sich auf das Konzept des „Winkeldefekts“ an den Ecken eines Polyeders.
-Die Summe der Winkel, die an einer einzigen Ecke zusammentreffen, beträgt auf einer Ebene $360^\circ$, aber an der Ecke eines Körpers ist sie immer kleiner als $360^\circ$. Dieser Fehlbetrag zu $360^\circ$ wird „Winkeldefekt“ genannt.
-
-[Descartes](https://kenji.blog/de/p/descartes/) entdeckte einen bemerkenswerten Satz: „Wenn man die Winkeldefekte aller Ecken addiert, wird die Summe für jedes Polyeder immer $720^\circ$ betragen.“
-Als Formel ausgedrückt sieht dies so aus:
-
-$$ \sum (\text{Winkeldefekt}) = 720^\circ $$
-
-Dieser Satz ist mathematisch vollkommen äquivalent zur Eulerschen Formel $V - E + F = 2$. Jedoch veröffentlichte [Descartes](https://kenji.blog/de/p/descartes/) diese Entdeckung nie, sondern hielt sie in einem verschlüsselten Manuskript verborgen. Nach seinem Tod wurde das Manuskript von Leibniz entschlüsselt, wurde aber nicht weithin bekannt. Folglich wurde diese großartige Eigenschaft von Euler wiederentdeckt und ging als die „Eulersche Formel“ in die Geschichte ein.
+Descartes behandelte Winkelfehler in einem unveröffentlichten Manuskript, den um 1623 verfassten *Progymnasmata de solidorum elementis*. Leibniz schrieb 1676 einen Teil davon aus einem damals von Claude Clerselier verwahrten Manuskript ab. Das Werk blieb unveröffentlicht; die Abschrift wurde unter Leibniz’ Papieren wiedergefunden und 1860 publiziert. Bei konvexen Polyedern beträgt die Summe der Winkelfehler $720^\circ$ und ist zu $V-E+F=2$ äquivalent. Es war ein wichtiger Vorläufer, doch das Manuskript war nicht verschlüsselt und Leibniz entschlüsselte es nicht.
 
 ## Die Geburt der Topologie: „Gummituch-Geometrie“
 
@@ -113,6 +107,8 @@ Was passiert nun mit dem Wert von $V - E + F$ bei einem Polyeder mit einem „Lo
 Tatsächlich ändert sich dieser Wert mit zunehmender Anzahl von Löchern (Geschlecht: $g$).
 
 Die allgemeine Formel wird wie folgt erweitert:
+
+Für eine zusammenhängende, geschlossene, orientierbare Fläche vom Geschlecht $g$ ist die Euler-Charakteristik $2-2g$.
 
 $$V - E + F = 2 - 2g$$
 
@@ -139,6 +135,8 @@ Durch die Verallgemeinerung der Elemente eines Polyeders betrachteten sie die al
 
 $$ \chi = k_0 - k_1 + k_2 - k_3 + \dots + (-1)^n k_n $$
 
+Bei einem endlichen Zellkomplex ist die Euler-Poincaré-Formel die alternierende Summe der Zellzahlen und zugleich der Betti-Zahlen.
+
 Hierbei repräsentiert $k_i$ die Anzahl der $i$-dimensionalen Elemente.
 [Poincaré](https://kenji.blog/de/p/poincare/) bewies, dass dieses $\chi$ tief mit topologischen Invarianten verbunden ist, die als „Betti-Zahlen“ bezeichnet werden.
 Anschaulich gesprochen repräsentiert die Betti-Zahl $b_i$ „die Anzahl der $i$-dimensionalen Löcher“.
@@ -152,7 +150,7 @@ Diese Entdeckung bewies, dass der kombinatorische Ansatz des „Zählens von Ele
 Die Konzepte der Topologie, die mit der einfachen Gleichung $V - E + F = 2$ begannen, werden heute über die Mathematik hinaus in verschiedenen wissenschaftlichen Bereichen angewandt.
 
 ### 1. Fullerene ($C_{60}$) und Chemie
-Das „Fulleren“ ist ein Molekül, bei dem sich Kohlenstoffatome in Form eines Fußballs verbinden. Chemiker nutzten den Eulerschen Satz, um theoretisch zu beweisen, dass „man ohne 12 Fünfecke kein geschlossenes sphärisches Molekül erzeugen kann.“
+Bei einem klassischen Fullerengerüst, dessen Flächen nur Fünf- und Sechsecke sind und an dessen jedem Knoten drei Kanten zusammentreffen, folgt aus der Euler-Formel, dass es genau 12 Fünfecke gibt.
 
 ### 2. Netzwerktheorie und Graphentheorie
 Die moderne Gesellschaft ist voll von „Netzwerken“, wie z. B. Internet-Routing und Verkehrsnetzdesign. Die Eulersche Formel dient als Grundlage, um zu bestimmen, ob diese Netzwerke auf einer Ebene ohne Überschneidungen gezeichnet werden können. Sie ist auch unverzichtbar für den Beweis des „Vier-Farben-Satzes“.
@@ -167,3 +165,10 @@ In jüngster Zeit gewinnt in der KI und beim maschinellen Lernen eine Methode zu
 Eine Gleichung aus Subtraktion und Addition, die selbst ein Kind berechnen kann, beginnt bei den Platonischen Körpern, verbindet Kaffeetassen und Donuts und reicht bis zur hochmodernen Datenwissenschaft. Genau diese Tatsache ist der größte Charme der Mathematik.
 
 Egal, wie sich die Formen der Objekte, die wir täglich sehen, verändern mögen, es gibt eine „Essenz“, die sich niemals ändert. Der Eulersche Polyedersatz erzählt uns von solch schönen Wahrheiten über mehr als 300 Jahre Geschichte hinweg.
+
+## Quellen
+
+- [Cauchy, *Recherches sur les polyèdres* (English translation; read in 1811, published in 1813)](https://www.steelpillow.com/polyhedra/StelFacet/Cauchy1813EngTrans.pdf)
+- [Stanford Encyclopedia of Philosophy, “Descartes’ Mathematics”](https://plato.stanford.edu/archives/fall2022/entries/descartes-mathematics/) and [Bibliothèque nationale de France manuscript record](https://catalogue.bnf.fr/ark:/12148/cb12067962d)
+- [Allen Hatcher, *Algebraic Topology*](https://fanye.scholars.harvard.edu/sites/g/files/omnuum10216/files/fanye/files/algebraic_topology_by_allen_hatcher.pdf)
+- [Max Planck Institute, Euler’s formula and fullerenes](https://www2.fkf.mpg.de/andersen/fullerene/euler.html)

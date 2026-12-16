@@ -3,6 +3,7 @@ title: "Leonhard Euler: The Giant of Mathematics, His Life and Achievements"
 description: "Leonhard Euler, one of the greatest mathematicians in history. A detailed exploration of his dramatic life and immeasurable contributions to mathematics, physics, and astronomy."
 slug: "euler"
 date: "2026-09-20T19:10:00+09:00"
+lastmod: 2026-12-13
 image: "eyecatch.jpg"
 categories: ["mathematics", "biography"]
 tags: ["Euler", "History of Mathematics", "Genius", "Physics"]
@@ -20,7 +21,7 @@ Euler was born on April 15, 1707, in Basel, Switzerland. His father, Paul Euler,
 
 Euler's mathematical talent stood out from early childhood. Upon entering the University of Basel, he initially studied philosophy and theology, but he soon caught the eye of Johann Bernoulli, Jacob's younger brother. Johann was one of the greatest mathematicians in Europe at the time, and he immediately recognized Euler's extraordinary talent.
 
-Thanks to Johann Bernoulli's strong persuasion, Paul allowed his son to pursue mathematics instead of theology. This was the moment a great giant was born in the mathematical world. Had he proceeded with theology at that time, the development of modern science and technology might have been delayed by centuries.
+Thanks to Johann Bernoulli's strong persuasion, Paul allowed his son to pursue mathematics instead of theology. This decision allowed Euler to pursue the subject that would shape his career.
 
 ## 2. Success in St. Petersburg and Berlin
 
@@ -46,11 +47,11 @@ flowchart TD
 
 ## 3. Blindness and Extraordinary Memory
 
-An essential part of Euler's life story is his battle with declining eyesight. Around 1738, he suffered from a severe fever and almost completely lost vision in his right eye. However, it is said that he viewed this misfortune positively, remarking that it would mean fewer distractions and allow him to concentrate better on mathematics.
+Euler’s autobiographical account dates his eyesight problems to 1738 and links them to eye strain from his cartographic work. By 1740, he had lost most of the sight in his right eye.
 
-Tragically, after returning to St. Petersburg in 1766, he lost sight in his left eye as well due to a cataract. Though completely plunged into darkness, Euler's mathematical productivity did not decline.
+After returning to St. Petersburg in 1766, an illness left him almost entirely blind. A cataract operation in 1771 restored his sight for a few days, but he then became totally blind.
 
-He possessed an extraordinary memory and mental calculation ability. He memorized complex formulas and vast amounts of astronomical data regarding the orbits of the moon and the sun, dictating them to scribes so he could continue producing new papers almost weekly even after going blind. It is said that the papers written during this period account for nearly half of his entire body of work.
+Euler continued working with help from his sons, colleagues, and assistants, discussing ideas and dictating manuscripts. Historians note that he produced nearly half of his total output after returning to St. Petersburg, when his sight was severely impaired.
 
 ## 4. Mathematical Achievements that Changed History
 
@@ -89,16 +90,16 @@ graph TD
     B -->|"Bridge 7"| D
 ```
 
-He mathematically proved that for a path to cross every bridge exactly once (an Eulerian path to exist), the number of landmasses with an odd number of bridges connected to them (odd nodes) must be exactly 0 or 2. In the case of Königsberg, all the landmasses were odd nodes, demonstrating that the task was impossible.
+A connected graph has an open route using every edge exactly once if and only if it has 0 or 2 odd-degree vertices; a closed route returning to its start requires every vertex to have even degree. All four Königsberg landmasses have odd degree, so neither kind of route can cross all seven bridges exactly once.
 
 This discovery was groundbreaking, laying the foundation for modern **[graph theory](/en/p/graph-theory-dijkstra-a-star/)** and **topology**.
 
-### 4.3 [Euler's Identity](https://kenji.blog/en/p/eulers-identity/)
+### 4.3 [Euler's Identity](/en/p/eulers-identity/)
 
 Often praised as the "most beautiful formula" in mathematics is **[Euler's Identity](https://kenji.blog/en/p/eulers-identity/)**.
 
 $$
-e^{i\pi} + 1 = 0 \quad (\text{[Euler's Identity](https://kenji.blog/en/p/eulers-identity/)})
+e^{i\pi} + 1 = 0
 $$
 
 This short equation elegantly connects five deeply important mathematical constants:
@@ -136,3 +137,8 @@ In the math textbooks we study today, Euler's breath can be felt everywhere. Wit
 [Leonhard Euler](https://kenji.blog/en/p/euler/) was not just a calculating genius; he possessed extraordinary intuition and insight, allowing him to discern the essential structures within complex phenomena and express them as beautiful formulas and concepts.
 
 Even in the desperate situation of losing his eyesight, Euler never lost his passion for mathematics, continuing to soar through the universe of the mind with incredible memory and concentration. The beautiful formulas and theorems he left behind will forever shine as the intellectual property of humanity. His life teaches us how incredibly powerful and noble the human spirit can be.
+
+## Selected sources
+
+- [Euler biography, MacTutor History of Mathematics](https://mathshistory.st-andrews.ac.uk/Biographies/Euler/)
+- [Euler circuits and paths, OpenStax](https://openstax.org/books/contemporary-mathematics/pages/12-5-euler-circuits)

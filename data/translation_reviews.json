@@ -27145,6 +27145,606 @@
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/electron-microscopy-tem-sem-imaging-physics/review.json",
       "evidenceHash": "c286213d36b34a2a38120689c9ac29f5b748db55778593d6f19b51c70ef79337"
+    },
+    "post/elevator-safety-engineering-traction-control-skyscraper-guide/index.ar.md": {
+      "source": "post/elevator-safety-engineering-traction-control-skyscraper-guide/index.ja.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "daa63a683dcb58d655d782442b337d9821aed53333b988f275f9060178f0d350",
+      "translationHash": "f9f98f01c039ad42de2f90391344aa1e05552ce6e918c4d48662c4e46e2152ed",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/elevator-safety-engineering-traction-control-skyscraper-guide/review.json",
+      "evidenceHash": "4be500fda4fddae1252409467ce35a715da5862e07d405f1065d0a8ce24eb15e"
+    },
+    "post/elevator-safety-engineering-traction-control-skyscraper-guide/index.de.md": {
+      "source": "post/elevator-safety-engineering-traction-control-skyscraper-guide/index.ja.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "daa63a683dcb58d655d782442b337d9821aed53333b988f275f9060178f0d350",
+      "translationHash": "533058250009bc159e9e91f2838c33563694ad9d93f200a56dbbdc83fc614d8b",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/elevator-safety-engineering-traction-control-skyscraper-guide/review.json",
+      "evidenceHash": "4be500fda4fddae1252409467ce35a715da5862e07d405f1065d0a8ce24eb15e"
+    },
+    "post/elevator-safety-engineering-traction-control-skyscraper-guide/index.ko.md": {
+      "source": "post/elevator-safety-engineering-traction-control-skyscraper-guide/index.ja.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "daa63a683dcb58d655d782442b337d9821aed53333b988f275f9060178f0d350",
+      "translationHash": "9919ceba95c92937fee0d99c343797062e32e814e2e7b0c9d4ca1356561e1849",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/elevator-safety-engineering-traction-control-skyscraper-guide/review.json",
+      "evidenceHash": "4be500fda4fddae1252409467ce35a715da5862e07d405f1065d0a8ce24eb15e"
+    },
+    "post/elevator-safety-engineering-traction-control-skyscraper-guide/index.en.md": {
+      "source": "post/elevator-safety-engineering-traction-control-skyscraper-guide/index.ja.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "daa63a683dcb58d655d782442b337d9821aed53333b988f275f9060178f0d350",
+      "translationHash": "b93acc88c64faf8f82e398562cbe9aba8d25e5bb277c5913c190a40ebbaa760d",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/elevator-safety-engineering-traction-control-skyscraper-guide/review.json",
+      "evidenceHash": "4be500fda4fddae1252409467ce35a715da5862e07d405f1065d0a8ce24eb15e"
+    },
+    "post/elevator-safety-engineering-traction-control-skyscraper-guide/index.es.md": {
+      "source": "post/elevator-safety-engineering-traction-control-skyscraper-guide/index.ja.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "daa63a683dcb58d655d782442b337d9821aed53333b988f275f9060178f0d350",
+      "translationHash": "feaa798a972c026d4fc09b78f348183a073afe842ec71195d709c69b68978ddf",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/elevator-safety-engineering-traction-control-skyscraper-guide/review.json",
+      "evidenceHash": "4be500fda4fddae1252409467ce35a715da5862e07d405f1065d0a8ce24eb15e"
+    },
+    "post/elevator-safety-engineering-traction-control-skyscraper-guide/index.fr.md": {
+      "source": "post/elevator-safety-engineering-traction-control-skyscraper-guide/index.ja.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "daa63a683dcb58d655d782442b337d9821aed53333b988f275f9060178f0d350",
+      "translationHash": "f152bfaa65ba0d71fbe303af175a3348be6c4bdb775e58bea892eca2f7ac7214",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/elevator-safety-engineering-traction-control-skyscraper-guide/review.json",
+      "evidenceHash": "4be500fda4fddae1252409467ce35a715da5862e07d405f1065d0a8ce24eb15e"
+    },
+    "post/elevator-safety-engineering-traction-control-skyscraper-guide/index.hi.md": {
+      "source": "post/elevator-safety-engineering-traction-control-skyscraper-guide/index.ja.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "daa63a683dcb58d655d782442b337d9821aed53333b988f275f9060178f0d350",
+      "translationHash": "5877daced9946d6f5bde756f78b6e503e2bac59f04e9a10e831b56a99ca0c289",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/elevator-safety-engineering-traction-control-skyscraper-guide/review.json",
+      "evidenceHash": "4be500fda4fddae1252409467ce35a715da5862e07d405f1065d0a8ce24eb15e"
+    },
+    "post/elevator-safety-engineering-traction-control-skyscraper-guide/index.id.md": {
+      "source": "post/elevator-safety-engineering-traction-control-skyscraper-guide/index.ja.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "daa63a683dcb58d655d782442b337d9821aed53333b988f275f9060178f0d350",
+      "translationHash": "c40023de84bf0ce62c7d3555a0bc3e0f8f928b93b85144610dc9cd9fa89c930a",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/elevator-safety-engineering-traction-control-skyscraper-guide/review.json",
+      "evidenceHash": "4be500fda4fddae1252409467ce35a715da5862e07d405f1065d0a8ce24eb15e"
+    },
+    "post/elevator-safety-engineering-traction-control-skyscraper-guide/index.pt.md": {
+      "source": "post/elevator-safety-engineering-traction-control-skyscraper-guide/index.ja.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "daa63a683dcb58d655d782442b337d9821aed53333b988f275f9060178f0d350",
+      "translationHash": "7283603c2c6ec4ca415dae3170ecdca36265f1505027061877af62420d9e5da0",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/elevator-safety-engineering-traction-control-skyscraper-guide/review.json",
+      "evidenceHash": "4be500fda4fddae1252409467ce35a715da5862e07d405f1065d0a8ce24eb15e"
+    },
+    "post/elevator-safety-engineering-traction-control-skyscraper-guide/index.ru.md": {
+      "source": "post/elevator-safety-engineering-traction-control-skyscraper-guide/index.ja.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "daa63a683dcb58d655d782442b337d9821aed53333b988f275f9060178f0d350",
+      "translationHash": "61b8096d4e3524968eb39c91db7488526b5fb0dc24a0cc6667c1d08d11ce542a",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/elevator-safety-engineering-traction-control-skyscraper-guide/review.json",
+      "evidenceHash": "4be500fda4fddae1252409467ce35a715da5862e07d405f1065d0a8ce24eb15e"
+    },
+    "post/elevator-safety-engineering-traction-control-skyscraper-guide/index.zh-cn.md": {
+      "source": "post/elevator-safety-engineering-traction-control-skyscraper-guide/index.ja.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "daa63a683dcb58d655d782442b337d9821aed53333b988f275f9060178f0d350",
+      "translationHash": "e3be2525b09f4f4a269a9e35f3e39ea48439e6a446500b40980bcdbd51609b0c",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/elevator-safety-engineering-traction-control-skyscraper-guide/review.json",
+      "evidenceHash": "4be500fda4fddae1252409467ce35a715da5862e07d405f1065d0a8ce24eb15e"
+    },
+    "post/elevator-safety-engineering-traction-control-skyscraper-guide/index.zh-tw.md": {
+      "source": "post/elevator-safety-engineering-traction-control-skyscraper-guide/index.ja.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "daa63a683dcb58d655d782442b337d9821aed53333b988f275f9060178f0d350",
+      "translationHash": "9ac7b0f6e61577bc37d7d3250cce11025de00b532c43d9fef862a41b61b80a79",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/elevator-safety-engineering-traction-control-skyscraper-guide/review.json",
+      "evidenceHash": "4be500fda4fddae1252409467ce35a715da5862e07d405f1065d0a8ce24eb15e"
+    },
+    "post/emulator-architecture-interpreter-jit-dynamic-recompilation-cycle-accuracy/index.fr.md": {
+      "source": "post/emulator-architecture-interpreter-jit-dynamic-recompilation-cycle-accuracy/index.ja.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "c29af27579a5c43959914407f6c35e81daccc94ac7d451828394576549964cb2",
+      "translationHash": "e17b94faad2038479f16dfef5fdb5db903a8fa7aa671a5dfc1ec982bb5d97449",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/emulator-architecture-interpreter-jit-dynamic-recompilation-cycle-accuracy/review.json",
+      "evidenceHash": "f1318d7ca8fe6b531e46a8ba1708b7c10f4bd1c81efcf384ec8b4eb2526a971d"
+    },
+    "post/emulator-architecture-interpreter-jit-dynamic-recompilation-cycle-accuracy/index.ar.md": {
+      "source": "post/emulator-architecture-interpreter-jit-dynamic-recompilation-cycle-accuracy/index.ja.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "c29af27579a5c43959914407f6c35e81daccc94ac7d451828394576549964cb2",
+      "translationHash": "caf6df04f7166e9494704231ea35b73a08a750aedf69b04601e9ff474111da91",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/emulator-architecture-interpreter-jit-dynamic-recompilation-cycle-accuracy/review.json",
+      "evidenceHash": "f1318d7ca8fe6b531e46a8ba1708b7c10f4bd1c81efcf384ec8b4eb2526a971d"
+    },
+    "post/emulator-architecture-interpreter-jit-dynamic-recompilation-cycle-accuracy/index.es.md": {
+      "source": "post/emulator-architecture-interpreter-jit-dynamic-recompilation-cycle-accuracy/index.ja.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "c29af27579a5c43959914407f6c35e81daccc94ac7d451828394576549964cb2",
+      "translationHash": "8301809120fddc1345ab624811b6572cb824792848ebcb6d3c7ebe26ceff42a9",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/emulator-architecture-interpreter-jit-dynamic-recompilation-cycle-accuracy/review.json",
+      "evidenceHash": "f1318d7ca8fe6b531e46a8ba1708b7c10f4bd1c81efcf384ec8b4eb2526a971d"
+    },
+    "post/emulator-architecture-interpreter-jit-dynamic-recompilation-cycle-accuracy/index.ko.md": {
+      "source": "post/emulator-architecture-interpreter-jit-dynamic-recompilation-cycle-accuracy/index.ja.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "c29af27579a5c43959914407f6c35e81daccc94ac7d451828394576549964cb2",
+      "translationHash": "13cb16c01776ecaf41a8df4dd8d5634f801bc9182fa5f71cfc45a731b95f2038",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/emulator-architecture-interpreter-jit-dynamic-recompilation-cycle-accuracy/review.json",
+      "evidenceHash": "f1318d7ca8fe6b531e46a8ba1708b7c10f4bd1c81efcf384ec8b4eb2526a971d"
+    },
+    "post/emulator-architecture-interpreter-jit-dynamic-recompilation-cycle-accuracy/index.zh-cn.md": {
+      "source": "post/emulator-architecture-interpreter-jit-dynamic-recompilation-cycle-accuracy/index.ja.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "c29af27579a5c43959914407f6c35e81daccc94ac7d451828394576549964cb2",
+      "translationHash": "6872f71a5d6c3ceedaa7e29dfe82accf9f8ab34d15856e1887c201bcc5fcaff8",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/emulator-architecture-interpreter-jit-dynamic-recompilation-cycle-accuracy/review.json",
+      "evidenceHash": "f1318d7ca8fe6b531e46a8ba1708b7c10f4bd1c81efcf384ec8b4eb2526a971d"
+    },
+    "post/emulator-architecture-interpreter-jit-dynamic-recompilation-cycle-accuracy/index.en.md": {
+      "source": "post/emulator-architecture-interpreter-jit-dynamic-recompilation-cycle-accuracy/index.ja.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "c29af27579a5c43959914407f6c35e81daccc94ac7d451828394576549964cb2",
+      "translationHash": "776ae62267c659eb322beb5faf58ba15d9daac6dde5ec6123304ea7761f8cc40",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/emulator-architecture-interpreter-jit-dynamic-recompilation-cycle-accuracy/review.json",
+      "evidenceHash": "f1318d7ca8fe6b531e46a8ba1708b7c10f4bd1c81efcf384ec8b4eb2526a971d"
+    },
+    "post/emulator-architecture-interpreter-jit-dynamic-recompilation-cycle-accuracy/index.de.md": {
+      "source": "post/emulator-architecture-interpreter-jit-dynamic-recompilation-cycle-accuracy/index.ja.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "c29af27579a5c43959914407f6c35e81daccc94ac7d451828394576549964cb2",
+      "translationHash": "63806ddfe1b391ee9e71ae409290f64fe323d493bf12b8c1b35f9c98ea1d6242",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/emulator-architecture-interpreter-jit-dynamic-recompilation-cycle-accuracy/review.json",
+      "evidenceHash": "f1318d7ca8fe6b531e46a8ba1708b7c10f4bd1c81efcf384ec8b4eb2526a971d"
+    },
+    "post/emulator-architecture-interpreter-jit-dynamic-recompilation-cycle-accuracy/index.hi.md": {
+      "source": "post/emulator-architecture-interpreter-jit-dynamic-recompilation-cycle-accuracy/index.ja.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "c29af27579a5c43959914407f6c35e81daccc94ac7d451828394576549964cb2",
+      "translationHash": "55d1bc0af79b87118a5cef7a11f87e426fda016de7b5299e30d69a14d3eaff6b",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/emulator-architecture-interpreter-jit-dynamic-recompilation-cycle-accuracy/review.json",
+      "evidenceHash": "f1318d7ca8fe6b531e46a8ba1708b7c10f4bd1c81efcf384ec8b4eb2526a971d"
+    },
+    "post/emulator-architecture-interpreter-jit-dynamic-recompilation-cycle-accuracy/index.pt.md": {
+      "source": "post/emulator-architecture-interpreter-jit-dynamic-recompilation-cycle-accuracy/index.ja.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "c29af27579a5c43959914407f6c35e81daccc94ac7d451828394576549964cb2",
+      "translationHash": "e2bdb3ace2c0a98d094f85a491f7d825779dc9ea077f2a4136a419fee838e5bf",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/emulator-architecture-interpreter-jit-dynamic-recompilation-cycle-accuracy/review.json",
+      "evidenceHash": "f1318d7ca8fe6b531e46a8ba1708b7c10f4bd1c81efcf384ec8b4eb2526a971d"
+    },
+    "post/emulator-architecture-interpreter-jit-dynamic-recompilation-cycle-accuracy/index.ru.md": {
+      "source": "post/emulator-architecture-interpreter-jit-dynamic-recompilation-cycle-accuracy/index.ja.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "c29af27579a5c43959914407f6c35e81daccc94ac7d451828394576549964cb2",
+      "translationHash": "c794a828d1e02015cce06daf9a7c8d602d993a69b1daa3c76013b3b38c532b36",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/emulator-architecture-interpreter-jit-dynamic-recompilation-cycle-accuracy/review.json",
+      "evidenceHash": "f1318d7ca8fe6b531e46a8ba1708b7c10f4bd1c81efcf384ec8b4eb2526a971d"
+    },
+    "post/emulator-architecture-interpreter-jit-dynamic-recompilation-cycle-accuracy/index.id.md": {
+      "source": "post/emulator-architecture-interpreter-jit-dynamic-recompilation-cycle-accuracy/index.ja.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "c29af27579a5c43959914407f6c35e81daccc94ac7d451828394576549964cb2",
+      "translationHash": "770cf000ab3e30ab3474664bf375cf9be3cc62a95d3df2d14f14c4aa1f42b6fe",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/emulator-architecture-interpreter-jit-dynamic-recompilation-cycle-accuracy/review.json",
+      "evidenceHash": "f1318d7ca8fe6b531e46a8ba1708b7c10f4bd1c81efcf384ec8b4eb2526a971d"
+    },
+    "post/emulator-architecture-interpreter-jit-dynamic-recompilation-cycle-accuracy/index.zh-tw.md": {
+      "source": "post/emulator-architecture-interpreter-jit-dynamic-recompilation-cycle-accuracy/index.ja.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "c29af27579a5c43959914407f6c35e81daccc94ac7d451828394576549964cb2",
+      "translationHash": "999acf9054d6a723491a3cc1c05c38bc2b3c0860242149fec5084dfcf0c01769",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/emulator-architecture-interpreter-jit-dynamic-recompilation-cycle-accuracy/review.json",
+      "evidenceHash": "f1318d7ca8fe6b531e46a8ba1708b7c10f4bd1c81efcf384ec8b4eb2526a971d"
+    },
+    "post/euler/index.en.md": {
+      "source": "post/euler/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "9e9fc71e1874a5d3d3430579c69e6cd60354b4fb07dbb9de79a12117739b8f8a",
+      "translationHash": "ef42d59ea7690238e0643edc76663a92626034274ce643706a5807a43c2e7bf8",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/euler/review.json",
+      "evidenceHash": "c9216a4188c5f6e29c006ae4fd125ec994f6f2133ed0b55611b071112c514fa0"
+    },
+    "post/euler/index.ar.md": {
+      "source": "post/euler/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "9e9fc71e1874a5d3d3430579c69e6cd60354b4fb07dbb9de79a12117739b8f8a",
+      "translationHash": "0b5a991012624683af57d6759837d3020b9a05523eb25cbc2532e838cee45755",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/euler/review.json",
+      "evidenceHash": "c9216a4188c5f6e29c006ae4fd125ec994f6f2133ed0b55611b071112c514fa0"
+    },
+    "post/euler/index.de.md": {
+      "source": "post/euler/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "9e9fc71e1874a5d3d3430579c69e6cd60354b4fb07dbb9de79a12117739b8f8a",
+      "translationHash": "a30d101049fa1ead92f19d3bdca2f5a9d05289f0ca1dd80bd71f97784e7c5e34",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/euler/review.json",
+      "evidenceHash": "c9216a4188c5f6e29c006ae4fd125ec994f6f2133ed0b55611b071112c514fa0"
+    },
+    "post/euler/index.es.md": {
+      "source": "post/euler/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "9e9fc71e1874a5d3d3430579c69e6cd60354b4fb07dbb9de79a12117739b8f8a",
+      "translationHash": "a128a11748c8cd96e20b5c65bc4874ac98bd9e278b581b3f6c684dea11a50552",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/euler/review.json",
+      "evidenceHash": "c9216a4188c5f6e29c006ae4fd125ec994f6f2133ed0b55611b071112c514fa0"
+    },
+    "post/euler/index.fr.md": {
+      "source": "post/euler/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "9e9fc71e1874a5d3d3430579c69e6cd60354b4fb07dbb9de79a12117739b8f8a",
+      "translationHash": "3cdf706c01d254e68a35eee62eac887e0edf1cdf93028270177d55284a834823",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/euler/review.json",
+      "evidenceHash": "c9216a4188c5f6e29c006ae4fd125ec994f6f2133ed0b55611b071112c514fa0"
+    },
+    "post/euler/index.hi.md": {
+      "source": "post/euler/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "9e9fc71e1874a5d3d3430579c69e6cd60354b4fb07dbb9de79a12117739b8f8a",
+      "translationHash": "3c4c108984aa57e9a8c7ab1c0e1c9739fe5fde4905ca282ab31f51a0bc2b9121",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/euler/review.json",
+      "evidenceHash": "c9216a4188c5f6e29c006ae4fd125ec994f6f2133ed0b55611b071112c514fa0"
+    },
+    "post/euler/index.id.md": {
+      "source": "post/euler/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "9e9fc71e1874a5d3d3430579c69e6cd60354b4fb07dbb9de79a12117739b8f8a",
+      "translationHash": "8cf3f3b57eb3bc0a9b4efa7e1057a5438b4ce86fc4e477527bf3dcc15c4a1112",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/euler/review.json",
+      "evidenceHash": "c9216a4188c5f6e29c006ae4fd125ec994f6f2133ed0b55611b071112c514fa0"
+    },
+    "post/euler/index.ko.md": {
+      "source": "post/euler/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "9e9fc71e1874a5d3d3430579c69e6cd60354b4fb07dbb9de79a12117739b8f8a",
+      "translationHash": "43e227f3b10bdc2f8c7f6867545dda4a6170be07bb4b95a7401b5e747ee4ae16",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/euler/review.json",
+      "evidenceHash": "c9216a4188c5f6e29c006ae4fd125ec994f6f2133ed0b55611b071112c514fa0"
+    },
+    "post/euler/index.pt.md": {
+      "source": "post/euler/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "9e9fc71e1874a5d3d3430579c69e6cd60354b4fb07dbb9de79a12117739b8f8a",
+      "translationHash": "a0aeadb746af6f63ba75603c6af0e87f5337c314d526f865a38a08c8be73b0bb",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/euler/review.json",
+      "evidenceHash": "c9216a4188c5f6e29c006ae4fd125ec994f6f2133ed0b55611b071112c514fa0"
+    },
+    "post/euler/index.ru.md": {
+      "source": "post/euler/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "9e9fc71e1874a5d3d3430579c69e6cd60354b4fb07dbb9de79a12117739b8f8a",
+      "translationHash": "4c660e3881b378b5e4be218fa4e1ad7fe968c13ca9ea24ed7fa5e9f29793b837",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/euler/review.json",
+      "evidenceHash": "c9216a4188c5f6e29c006ae4fd125ec994f6f2133ed0b55611b071112c514fa0"
+    },
+    "post/euler/index.zh-cn.md": {
+      "source": "post/euler/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "9e9fc71e1874a5d3d3430579c69e6cd60354b4fb07dbb9de79a12117739b8f8a",
+      "translationHash": "f8722aedd60b35912907cab92ddef99843967669d401c97c3706c1cdb7ed2c19",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/euler/review.json",
+      "evidenceHash": "c9216a4188c5f6e29c006ae4fd125ec994f6f2133ed0b55611b071112c514fa0"
+    },
+    "post/euler/index.zh-tw.md": {
+      "source": "post/euler/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "9e9fc71e1874a5d3d3430579c69e6cd60354b4fb07dbb9de79a12117739b8f8a",
+      "translationHash": "3e7e41cb0f9da30a200441b857bcef5659ad97c0da6e651fb0f1ca1b780e675c",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/euler/review.json",
+      "evidenceHash": "c9216a4188c5f6e29c006ae4fd125ec994f6f2133ed0b55611b071112c514fa0"
+    },
+    "post/eulers-polyhedron-formula/index.en.md": {
+      "source": "post/eulers-polyhedron-formula/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "dd66ade7b56f44172567a604d3affc233419393a6771994d35d19308889ba263",
+      "translationHash": "d57e71c68f829e38951692494ca0a119c4b62d333761eee3900576ef6674534b",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/eulers-polyhedron-formula/review.json",
+      "evidenceHash": "907f654039e6b7ef5b4fc0e79f8dae733667183daf78b46286bd03cf93cef219"
+    },
+    "post/eulers-polyhedron-formula/index.ar.md": {
+      "source": "post/eulers-polyhedron-formula/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "dd66ade7b56f44172567a604d3affc233419393a6771994d35d19308889ba263",
+      "translationHash": "d38b554a9099895a4c8423a8a157c09cce751a56e70be00cd2af74c2b0b2e475",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/eulers-polyhedron-formula/review.json",
+      "evidenceHash": "907f654039e6b7ef5b4fc0e79f8dae733667183daf78b46286bd03cf93cef219"
+    },
+    "post/eulers-polyhedron-formula/index.de.md": {
+      "source": "post/eulers-polyhedron-formula/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "dd66ade7b56f44172567a604d3affc233419393a6771994d35d19308889ba263",
+      "translationHash": "761c763dcdf2b4b6d590961593b1095d15222388aa4cbd986668f6429354b6c4",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/eulers-polyhedron-formula/review.json",
+      "evidenceHash": "907f654039e6b7ef5b4fc0e79f8dae733667183daf78b46286bd03cf93cef219"
+    },
+    "post/eulers-polyhedron-formula/index.es.md": {
+      "source": "post/eulers-polyhedron-formula/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "dd66ade7b56f44172567a604d3affc233419393a6771994d35d19308889ba263",
+      "translationHash": "63ce04cd66e252b61b2fcce56d3692df30d6b89a51f1ced960850964f5d4320d",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/eulers-polyhedron-formula/review.json",
+      "evidenceHash": "907f654039e6b7ef5b4fc0e79f8dae733667183daf78b46286bd03cf93cef219"
+    },
+    "post/eulers-polyhedron-formula/index.fr.md": {
+      "source": "post/eulers-polyhedron-formula/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "dd66ade7b56f44172567a604d3affc233419393a6771994d35d19308889ba263",
+      "translationHash": "8cd3e0a6a0952d9f6586fc9b60254b6082546bfcf7b658b6d92e42b93a6a517b",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/eulers-polyhedron-formula/review.json",
+      "evidenceHash": "907f654039e6b7ef5b4fc0e79f8dae733667183daf78b46286bd03cf93cef219"
+    },
+    "post/eulers-polyhedron-formula/index.hi.md": {
+      "source": "post/eulers-polyhedron-formula/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "dd66ade7b56f44172567a604d3affc233419393a6771994d35d19308889ba263",
+      "translationHash": "43fe31f157fa0462e9d26783c8e527454eb173ac2f65283dd83ae558ebb4011c",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/eulers-polyhedron-formula/review.json",
+      "evidenceHash": "907f654039e6b7ef5b4fc0e79f8dae733667183daf78b46286bd03cf93cef219"
+    },
+    "post/eulers-polyhedron-formula/index.id.md": {
+      "source": "post/eulers-polyhedron-formula/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "dd66ade7b56f44172567a604d3affc233419393a6771994d35d19308889ba263",
+      "translationHash": "6fb9535f21b046286f9ca4dd9ca68b93459b3cece55964e4a37f16f36a73bee5",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/eulers-polyhedron-formula/review.json",
+      "evidenceHash": "907f654039e6b7ef5b4fc0e79f8dae733667183daf78b46286bd03cf93cef219"
+    },
+    "post/eulers-polyhedron-formula/index.ko.md": {
+      "source": "post/eulers-polyhedron-formula/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "dd66ade7b56f44172567a604d3affc233419393a6771994d35d19308889ba263",
+      "translationHash": "c465ca2a06720610d8a9a7d0de477f0d74b208ffc96f0a6a9a8037938cdc43ba",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/eulers-polyhedron-formula/review.json",
+      "evidenceHash": "907f654039e6b7ef5b4fc0e79f8dae733667183daf78b46286bd03cf93cef219"
+    },
+    "post/eulers-polyhedron-formula/index.pt.md": {
+      "source": "post/eulers-polyhedron-formula/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "dd66ade7b56f44172567a604d3affc233419393a6771994d35d19308889ba263",
+      "translationHash": "fd958d3e94b85050826670684ef771f5df5f320fa24be4f2b8d51e8136ad3397",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/eulers-polyhedron-formula/review.json",
+      "evidenceHash": "907f654039e6b7ef5b4fc0e79f8dae733667183daf78b46286bd03cf93cef219"
+    },
+    "post/eulers-polyhedron-formula/index.ru.md": {
+      "source": "post/eulers-polyhedron-formula/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "dd66ade7b56f44172567a604d3affc233419393a6771994d35d19308889ba263",
+      "translationHash": "38b62dc4b8277b0616e552ee1133c35b6a34b26e7ddf321b17ecd3376c65b8fc",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/eulers-polyhedron-formula/review.json",
+      "evidenceHash": "907f654039e6b7ef5b4fc0e79f8dae733667183daf78b46286bd03cf93cef219"
+    },
+    "post/eulers-polyhedron-formula/index.zh-cn.md": {
+      "source": "post/eulers-polyhedron-formula/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "dd66ade7b56f44172567a604d3affc233419393a6771994d35d19308889ba263",
+      "translationHash": "bde9d78ec6faa7aefea339e8b50361794002bf0301a9e42c739cfd3b93050b8e",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/eulers-polyhedron-formula/review.json",
+      "evidenceHash": "907f654039e6b7ef5b4fc0e79f8dae733667183daf78b46286bd03cf93cef219"
+    },
+    "post/eulers-polyhedron-formula/index.zh-tw.md": {
+      "source": "post/eulers-polyhedron-formula/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "dd66ade7b56f44172567a604d3affc233419393a6771994d35d19308889ba263",
+      "translationHash": "901aa4439760028d543c2416e20a51bdbfcf55768f7f3e51a5e8f3967e3b40a1",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/eulers-polyhedron-formula/review.json",
+      "evidenceHash": "907f654039e6b7ef5b4fc0e79f8dae733667183daf78b46286bd03cf93cef219"
+    },
+    "post/event-driven-architecture-message-queue-kafka-rabbitmq/index.en.md": {
+      "source": "post/event-driven-architecture-message-queue-kafka-rabbitmq/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "c2f89251ed031759baf97c1e83bf282281cf6556b39cc16de124f94a7e22f45f",
+      "translationHash": "1036131e7852a4573cd40f35acacc707c4ca0f2c90f3f695d4f17cf4b9262e7e",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/event-driven-architecture-message-queue-kafka-rabbitmq/review.json",
+      "evidenceHash": "c04694113123b06b6cf9c01d4ecd9e9e5c78d217cc04dcbe4156e74e81b680bd"
+    },
+    "post/event-driven-architecture-message-queue-kafka-rabbitmq/index.ar.md": {
+      "source": "post/event-driven-architecture-message-queue-kafka-rabbitmq/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "c2f89251ed031759baf97c1e83bf282281cf6556b39cc16de124f94a7e22f45f",
+      "translationHash": "a0e3ec46fafd6558409388455b6d4a98307965c93861810d783cfa1e64d72d34",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/event-driven-architecture-message-queue-kafka-rabbitmq/review.json",
+      "evidenceHash": "c04694113123b06b6cf9c01d4ecd9e9e5c78d217cc04dcbe4156e74e81b680bd"
+    },
+    "post/event-driven-architecture-message-queue-kafka-rabbitmq/index.de.md": {
+      "source": "post/event-driven-architecture-message-queue-kafka-rabbitmq/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "c2f89251ed031759baf97c1e83bf282281cf6556b39cc16de124f94a7e22f45f",
+      "translationHash": "15c3c08250052eccd2ac9ef270dbf221f8273a93a8e342f898392a9c02440abb",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/event-driven-architecture-message-queue-kafka-rabbitmq/review.json",
+      "evidenceHash": "c04694113123b06b6cf9c01d4ecd9e9e5c78d217cc04dcbe4156e74e81b680bd"
+    },
+    "post/event-driven-architecture-message-queue-kafka-rabbitmq/index.es.md": {
+      "source": "post/event-driven-architecture-message-queue-kafka-rabbitmq/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "c2f89251ed031759baf97c1e83bf282281cf6556b39cc16de124f94a7e22f45f",
+      "translationHash": "0ed61f1b57f74100eb641bf4042c9bcabb18d5c9edaa9cb88c73cf7dce77354e",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/event-driven-architecture-message-queue-kafka-rabbitmq/review.json",
+      "evidenceHash": "c04694113123b06b6cf9c01d4ecd9e9e5c78d217cc04dcbe4156e74e81b680bd"
+    },
+    "post/event-driven-architecture-message-queue-kafka-rabbitmq/index.fr.md": {
+      "source": "post/event-driven-architecture-message-queue-kafka-rabbitmq/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "c2f89251ed031759baf97c1e83bf282281cf6556b39cc16de124f94a7e22f45f",
+      "translationHash": "585621fe0fd11e00ee9d7c8d6beaac81b6324842568af4abe46274d260177bb7",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/event-driven-architecture-message-queue-kafka-rabbitmq/review.json",
+      "evidenceHash": "c04694113123b06b6cf9c01d4ecd9e9e5c78d217cc04dcbe4156e74e81b680bd"
+    },
+    "post/event-driven-architecture-message-queue-kafka-rabbitmq/index.hi.md": {
+      "source": "post/event-driven-architecture-message-queue-kafka-rabbitmq/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "c2f89251ed031759baf97c1e83bf282281cf6556b39cc16de124f94a7e22f45f",
+      "translationHash": "96d5aaf43f50f605e888bf832e6c6cb2047a69f54d07dc071a9c07746a284af8",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/event-driven-architecture-message-queue-kafka-rabbitmq/review.json",
+      "evidenceHash": "c04694113123b06b6cf9c01d4ecd9e9e5c78d217cc04dcbe4156e74e81b680bd"
+    },
+    "post/event-driven-architecture-message-queue-kafka-rabbitmq/index.id.md": {
+      "source": "post/event-driven-architecture-message-queue-kafka-rabbitmq/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "c2f89251ed031759baf97c1e83bf282281cf6556b39cc16de124f94a7e22f45f",
+      "translationHash": "5b2966623f904ee3bd7fac0c69952f8dedf5ca007e909e22575d0e5ccc7f8515",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/event-driven-architecture-message-queue-kafka-rabbitmq/review.json",
+      "evidenceHash": "c04694113123b06b6cf9c01d4ecd9e9e5c78d217cc04dcbe4156e74e81b680bd"
+    },
+    "post/event-driven-architecture-message-queue-kafka-rabbitmq/index.ko.md": {
+      "source": "post/event-driven-architecture-message-queue-kafka-rabbitmq/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "c2f89251ed031759baf97c1e83bf282281cf6556b39cc16de124f94a7e22f45f",
+      "translationHash": "f353cb7b3a468982d7fa2cf027e8ac5da1c7ce6326dac114a63ac7d349fe7482",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/event-driven-architecture-message-queue-kafka-rabbitmq/review.json",
+      "evidenceHash": "c04694113123b06b6cf9c01d4ecd9e9e5c78d217cc04dcbe4156e74e81b680bd"
+    },
+    "post/event-driven-architecture-message-queue-kafka-rabbitmq/index.pt.md": {
+      "source": "post/event-driven-architecture-message-queue-kafka-rabbitmq/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "c2f89251ed031759baf97c1e83bf282281cf6556b39cc16de124f94a7e22f45f",
+      "translationHash": "c80fca13bca72be9d53d907eb8bf2e4190c352710b3e8a08f94d34c4c051b958",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/event-driven-architecture-message-queue-kafka-rabbitmq/review.json",
+      "evidenceHash": "c04694113123b06b6cf9c01d4ecd9e9e5c78d217cc04dcbe4156e74e81b680bd"
+    },
+    "post/event-driven-architecture-message-queue-kafka-rabbitmq/index.ru.md": {
+      "source": "post/event-driven-architecture-message-queue-kafka-rabbitmq/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "c2f89251ed031759baf97c1e83bf282281cf6556b39cc16de124f94a7e22f45f",
+      "translationHash": "f183c094843c44f36d0fdbc64bfd056107ca24d04adc3a87d853ed3ebb3ac6e7",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/event-driven-architecture-message-queue-kafka-rabbitmq/review.json",
+      "evidenceHash": "c04694113123b06b6cf9c01d4ecd9e9e5c78d217cc04dcbe4156e74e81b680bd"
+    },
+    "post/event-driven-architecture-message-queue-kafka-rabbitmq/index.zh-cn.md": {
+      "source": "post/event-driven-architecture-message-queue-kafka-rabbitmq/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "c2f89251ed031759baf97c1e83bf282281cf6556b39cc16de124f94a7e22f45f",
+      "translationHash": "b0c59d44b2f275ba5e255c03c8bee1cc40f26f3d70edbd91997318dbd45d4e1e",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/event-driven-architecture-message-queue-kafka-rabbitmq/review.json",
+      "evidenceHash": "c04694113123b06b6cf9c01d4ecd9e9e5c78d217cc04dcbe4156e74e81b680bd"
+    },
+    "post/event-driven-architecture-message-queue-kafka-rabbitmq/index.zh-tw.md": {
+      "source": "post/event-driven-architecture-message-queue-kafka-rabbitmq/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "c2f89251ed031759baf97c1e83bf282281cf6556b39cc16de124f94a7e22f45f",
+      "translationHash": "79521f531efca54f213c53993d3a623f28877a752abf62c38d966a7afc996d7d",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/event-driven-architecture-message-queue-kafka-rabbitmq/review.json",
+      "evidenceHash": "c04694113123b06b6cf9c01d4ecd9e9e5c78d217cc04dcbe4156e74e81b680bd"
     }
   }
 }

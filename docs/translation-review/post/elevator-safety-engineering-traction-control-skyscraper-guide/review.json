@@ -1,0 +1,464 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/elevator-safety-engineering-traction-control-skyscraper-guide/index.ar.md": {
+      "source": "post/elevator-safety-engineering-traction-control-skyscraper-guide/index.ja.md",
+      "sourceHash": "daa63a683dcb58d655d782442b337d9821aed53333b988f275f9060178f0d350",
+      "translationHash": "f9f98f01c039ad42de2f90391344aa1e05552ce6e918c4d48662c4e46e2152ed",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と英語版を参照し、アラビア語版の全26見出し・本文全体を照合。安全性の絶対断定、未根拠の事故率、ロープ本数・単一ロープ保証、速度・改善率の一律値、圧力制御・振動性能の保証を除去。オーチス実演1854年、緩衝器、行先階予約、MRL/MULTI、宇宙エレベーターの適用範囲を現在の原文に反映。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "標準アラビア語で、مصعد جر（トラクション式）、ثقل الموازنة（つり合いおもり）、وسائل التعليق（懸架手段）、مكبح الآلة（機械ブレーキ）、جهاز مراقبة السرعة（調速機）、مكابح الأمان（非常止め）、مخمدات قاع البئر（底部緩衝器）、التحكم الجماعي（群管理）などの用語と文脈を確認。ネイティブ話者の独立校閲ではない。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "日本語原文の表示数式5件と順序・式内容を照合。カウンターウェイト式の0.4–0.5は0.40–0.50と桁数のみ異なり同値。オイラーの理想張力比、エネルギー収支、群管理の目的関数、抗力式を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "8コードフェンスの内容を確認。実行可能コード例はなく、Mermaid図と荷重状態の説明例をアラビア語化。記事限定production Hugo生成は成功。ただしMermaidのクライアント側SVG視覚レンダリング確認は未実施。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "日本語原文・アラビア語版の参考URL集合11件が完全一致。記事限定production HTMLに11 URLすべてが出力されることを確認。13言語ページでhtml lang、canonical各1件、重複のないhreflang各14件。アラビア語ページはdir=rtl。全外部URLのライブ到達性は検査していない。"
+        }
+      },
+      "summary": "アラビア語版を原文の全節に対応する構成へ改稿し、誇張された安全・性能主張を訂正。数式5件・8コードフェンス・参考URL11件・13言語の生成HTMLを照合。",
+      "limitations": [
+        "校閲者はCodex (AI)。アラビア語ネイティブ話者および昇降機専門家による独立校閲は未実施。",
+        "Mermaid図のブラウザ上の視覚確認、全外部URLのライブcrawl、公開、公開後確認は未実施。",
+        "この証跡はアラビア語版のみを対象とする。同記事の残る翻訳11版とサイト内の他記事は未確認・未記録。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/elevator-safety-engineering-traction-control-skyscraper-guide/index.de.md": {
+      "source": "post/elevator-safety-engineering-traction-control-skyscraper-guide/index.ja.md",
+      "sourceHash": "daa63a683dcb58d655d782442b337d9821aed53333b988f275f9060178f0d350",
+      "translationHash": "533058250009bc159e9e91f2838c33563694ad9d93f200a56dbbdc83fc614d8b",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と現行英語版を参照し、ドイツ語版の全26見出し・本文全体を節ごとに照合。オーチスの実演年を1854年に訂正し、全ロープ切断時の絶対安全、ロープ安全率の単一ロープ保証、固定の過速度・減速度、群管理の改善率、圧力制御・振動の一律性能、MULTI/宇宙エレベーターの商用状態などの誇張を除去。MRLを含む全章を構成し直した。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "標準ドイツ語で Treibscheibenaufzug, Tragmittel, Gegengewicht, Maschinenbremse, Geschwindigkeitsbegrenzer, Fangvorrichtung, Schachtgrubenpuffer, Gruppensteuerung, Zielrufsystem, maschinenraumlos などの技術用語・区別を確認。専門家・ネイティブ話者による独立校閲は未実施。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "日本語原文の表示数式5件と順序・式内容を照合。カウンターウェイト式の小数桁だけが0.4–0.5と0.40–0.50で異なり同値。理想トラクション式、緩衝器のエネルギー収支、群管理の例示関数、空気抵抗式を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "8コードフェンスを確認。Mermaid図7件と簡単な荷重例1件をドイツ語化し、記事限定Hugo生成を通した。実行可能コード例はない。Mermaidのブラウザ側SVG視覚確認は未実施。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "日本語原文とドイツ語版の11ユニーク参考URLが一致し、生成HTMLにすべて含まれることを確認。13言語ページでhtml lang、HTTPS canonical各1件、重複のないhreflang各14件。アラビア語RTLもビルドで確認。全外部URLのライブ到達性は検査していない。"
+        }
+      },
+      "summary": "ドイツ語版を全26節にわたって原文と照合・改稿。数式5件・コードフェンス8件・参考URL11件と記事限定Hugo出力を確認。",
+      "limitations": [
+        "校閲者はCodex (AI)。ドイツ語ネイティブ話者、昇降機技術者による独立校閲は未実施。",
+        "Mermaidのブラウザ上の視覚確認、全URLのライブcrawl、公開、公開後確認は未実施。",
+        "この証跡はドイツ語版のみを対象とする。同記事の残る翻訳10版とサイト内の他記事は未確認。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/elevator-safety-engineering-traction-control-skyscraper-guide/index.ko.md": {
+      "source": "post/elevator-safety-engineering-traction-control-skyscraper-guide/index.ja.md",
+      "sourceHash": "daa63a683dcb58d655d782442b337d9821aed53333b988f275f9060178f0d350",
+      "translationHash": "9919ceba95c92937fee0d99c343797062e32e814e2e7b0c9d4ca1356561e1849",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文の全26見出しと各節を照合。1853年としていたオーチス実演を1854年に修正し、絶対的な落下防止、ロープ安全率の単一ロープ保証、固定の過速度・減速度、AI配車と一律の改善率、気圧・振動性能、MULTIの商用状態、宇宙エレベーターの実現性に関する断定を取り除き、適用条件と限界を反映。高速設備の表と結論も原文に合わせた。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "한국어 기술 문맥でトラクション식、카、균형추、주 로프/현수 수단、권상기、기계 브레이크、조속기、비상정지장치、피트 완충기、군관리、행선층 예약などの用語を一貫させた。韓国語ネイティブ話者・昇降機専門家の独立校閲は未実施。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "日本語原文の表示数式5件を順序・内容で照合。カウンターウェイト式、理想トラクション限界、バッファのエネルギー収支、例示的な群管理評価関数、空気抵抗式を確認。係数0.4–0.5は原文と同値。記事HTMLに数式記号が出力されたことも確認し、ブラウザでのKaTeX視覚描画は未確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "8コードフェンス（Mermaid図6件と説明用テキスト2件）の意味・ノード・フローを確認し、誤った固定値や安全保証を削除。実行可能なプログラムコードはない。記事限定production Hugo buildが成功。Mermaid図のブラウザ上の視覚描画は未確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "日本語原文・韓国語版の参考URL集合11件が完全一致し、記事HTMLに出力されることを確認。記事限定生成の13言語ページでhtml langが言語と一致、canonical各1件、head内hreflang各14件（x-defaultを含む）を確認。外部URLのライブ到達性は検査していない。"
+        }
+      },
+      "summary": "韓国語版を現在の日本語原文に沿って全節改稿し、技術的な適用条件と限界を反映。26見出し、5数式、8コードフェンス、11参考URLを照合。13言語ページの記事限定Hugo生成を確認。",
+      "limitations": [
+        "校閲者はCodex (AI)。韓国語ネイティブ話者と昇降機技術者による独立校閲は未実施。",
+        "Mermaid/数式のブラウザ視覚確認、全外部URLライブ検査、公開と公開後確認は未実施。",
+        "この記録は韓国語版1件のみを対象とする。同記事の英語・es/fr/hi/id/pt/ru/zh-cn/zh-tw版、Thai版の欠落、および他記事は未確認。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/elevator-safety-engineering-traction-control-skyscraper-guide/index.en.md": {
+      "source": "post/elevator-safety-engineering-traction-control-skyscraper-guide/index.ja.md",
+      "sourceHash": "daa63a683dcb58d655d782442b337d9821aed53333b988f275f9060178f0d350",
+      "translationHash": "b93acc88c64faf8f82e398562cbe9aba8d25e5bb277c5913c190a40ebbaa760d",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文の全26見出し・全節と照合して改稿。モーターはカを持ち上げない/5分の1の出力で足りる、回生電力は常に建物へ戻る、過速度・群管理の固定しきい値、高速機の騒音/フェアリング/圧力装置の一律説明などを修正。高速設備表と結論を原文に合わせ、条件付きの説明に統一。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "English technical usage checked for traction elevator, car, counterweight, suspension means, traction sheave, governor, machine brake, safety gear, pit buffer, group dispatch, destination dispatch, and machine-room-less (MRL). Independent review by an elevator specialist or English-language editor was not performed."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "All five displayed equations match the source in order and mathematical content. The counterweight ratio is written 0.40–0.50 rather than 0.4–0.5, which is numerically equivalent. Clarified that e is the base of the natural logarithm; the capstan equation and buffer energy balance are presented as idealized examples, and group-dispatch weights are illustrative."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Reviewed all eight code fences: six Mermaid diagrams and two explanatory text blocks. Removed unsupported fixed safety thresholds and machine configurations; labels now indicate equipment-dependent behavior. Article-only production Hugo build succeeded. Mermaid visual rendering in a browser was not checked."
+        },
+        "links": {
+          "status": "checked",
+          "note": "The English and Japanese source contain the same set of 11 unique reference URLs. All 11 appear in the generated English article HTML. Article-only production build generated 13 language pages; each page has matching html lang, exactly one canonical, and 14 unique hreflang links in head. Live reachability of every external URL was not tested."
+        }
+      },
+      "summary": "Fully reviewed and corrected the English version against the current Japanese source. Matched 26 headings, five displayed equations, eight code fences, and 11 reference URLs. Verified article-only production Hugo output for all 13 language pages.",
+      "limitations": [
+        "Reviewer was Codex (AI); independent native English editorial review and elevator-engineering expert review remain outstanding.",
+        "Mermaid diagrams and rendered mathematics were not visually inspected in a browser; external URL live checks were not run. Publication and post-publication verification have not occurred.",
+        "This record covers only the English translation of this article. Eight other available translations and all other articles remain unreviewed; Thai is unavailable.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/elevator-safety-engineering-traction-control-skyscraper-guide/index.es.md": {
+      "source": "post/elevator-safety-engineering-traction-control-skyscraper-guide/index.ja.md",
+      "sourceHash": "daa63a683dcb58d655d782442b337d9821aed53333b988f275f9060178f0d350",
+      "translationHash": "feaa798a972c026d4fc09b78f348183a073afe842ec71195d709c69b68978ddf",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "全26見出しを日本語原文と照合し、13見出ししかなかった短縮版を原文の全章構成に再編。1853年としていたオーチス実演を1854年に訂正し、絶対的な落下防止、単一ロープで満載かごを支えられるという説明、固定の過速度/減速度、群管理の改善率、圧力/振動制御の保証、MULTI/宇宙エレベーターの実現性に関する誇張を除去。欠けていた保護装置の各節、群管理の評価関数と行先階入力、高速走行の3節、MRL、参考資料を復元。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "スペイン語の昇降機文脈で ascensor, cabina, contrapeso, medios de suspensión, polea tractora, limitador de velocidad, freno de máquina, paracaídas, amortiguador del foso, control de grupo, selección de destino, MRL などを一貫させた。スペイン語ネイティブ編集者と昇降機専門家による独立校閲は未実施。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "日本語原文の表示数式5件を順序と式内容で照合。カウンターウェイト式は0.40–0.50と桁数を揃えた同値表記。理想トラクション限界、緩衝器のエネルギー収支、例示的群管理評価関数、空気抵抗式を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "8コードフェンス（Mermaid図6件、荷重例と溝形状の説明コードブロック2件）の意味とノード/フローを照合。誤った固定値と安全保証を削除。記事限定production Hugo build成功。ブラウザ上のMermaid/数式の視覚描画は未確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "日本語原文とスペイン語版のユニーク参考URL11件が完全一致。記事限定生成HTMLに11件すべて出力されることを確認。13言語ページでhtml langが各言語と一致、canonical各1件、head内hreflangは14件すべて一意。外部URLのライブ到達性は検査していない。"
+        }
+      },
+      "summary": "スペイン語短縮版を日本語原文の全章に対応する形へ改稿。誤った歴史年、安全保証、根拠のない固定性能値を修正し、全26見出し、5数式、8コードフェンス、11参考URLを照合。13言語ページの記事限定Hugo生成も確認。",
+      "limitations": [
+        "校閲者はCodex (AI)。スペイン語ネイティブ話者・昇降機技術者による独立校閲は未実施。",
+        "図表と数式のブラウザ視覚確認、全外部URLのライブ検査、公開と公開後確認は未実施。",
+        "この記録はスペイン語版1件のみを対象とする。同記事の他の7翻訳とサイト内他記事は未確認。タイ語版は存在しない。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/elevator-safety-engineering-traction-control-skyscraper-guide/index.fr.md": {
+      "source": "post/elevator-safety-engineering-traction-control-skyscraper-guide/index.ja.md",
+      "sourceHash": "daa63a683dcb58d655d782442b337d9821aed53333b988f275f9060178f0d350",
+      "translationHash": "f152bfaa65ba0d71fbe303af175a3348be6c4bdb775e58bea892eca2f7ac7214",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文の全26見出しと全節を照合し、13見出しの旧短縮版を全章構成に改稿。オーチス実演年1854年、装置の役割と限界、現代設備の条件を反映。絶対安全、単一ロープ保証、固定の作動速度/減速度、群管理の特定AIや改善率、高速機の一律の気密/圧力/制振装備、MULTIの商用化、宇宙エレベーターの実現性を断定する記述を修正。欠落していた保護装置、群管理、行先階予約、高速走行の3節、MRLと参考資料を追加。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "フランス語の昇降機用語として ascenseur à traction, cabine, contrepoids, organes de suspension, poulie de traction, limiteur de vitesse, frein de machine, parachute, amortisseur en fond de fosse, commande de groupe, saisie de la destination, MRL を文脈に合わせて統一。フランス語ネイティブ編集者と昇降機技術者による独立校閲は未実施。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "日本語原文の表示数式5件の順序と内容を照合。カウンターウェイト係数は0.40–0.50表記で同値。理想化されたEuler/Capstan張力比、緩衝器のエネルギー収支、模式的な群管理目的関数、空気抵抗式を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "8コードフェンス（Mermaid図6件と説明用テキスト2件）の意味とフローを確認し、過剰な固定値と安全保証を除去。記事限定production Hugo build成功。Mermaidと数式のブラウザ視覚確認は未実施。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "日本語原文とフランス語版のユニーク参考URL11件が完全一致し、生成されたフランス語HTMLに11件すべて含まれることを確認。13言語ページでhtml lang一致、canonical各1件、head内hreflang各14件すべて一意。外部URLのライブ到達性は未検査。"
+        }
+      },
+      "summary": "フランス語版を日本語原文全体に対応する構成へ改稿し、誤った年・安全保証・未裏付けの性能値を修正。26見出し、5表示数式、8コードフェンス、11参考URLと13言語の記事限定Hugo出力を確認。",
+      "limitations": [
+        "校閲者はCodex (AI)。フランス語ネイティブ話者と昇降機技術者による独立校閲は未実施。",
+        "図・数式のブラウザ視覚確認、外部URLの全件ライブ検査、公開と公開後確認は未実施。",
+        "この証跡はフランス語版1件のみを対象とする。同記事の他の6翻訳および他記事は未確認。Thai版は存在しない。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/elevator-safety-engineering-traction-control-skyscraper-guide/index.hi.md": {
+      "source": "post/elevator-safety-engineering-traction-control-skyscraper-guide/index.ja.md",
+      "sourceHash": "daa63a683dcb58d655d782442b337d9821aed53333b988f275f9060178f0d350",
+      "translationHash": "5877daced9946d6f5bde756f78b6e503e2bac59f04e9a10e831b56a99ca0c289",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文の全26見出しと本文を照合。13見出しの短縮版を全章へ拡充し、オーチス実演年を1854年に修正。落下しないという絶対断定、ロープ一本の保証、安全率/過速度/減速度の固定値、群管理のAIと改善率、気圧・振動の一律制御保証、MULTIや宇宙エレベーターの商用/実現性に関する誇張を除去。欠落していた保護装置、群管理の関数と行先入力、高速運転3節、MRLと参考資料を復元。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "हिंदी पाठ में ट्रैक्शन लिफ्ट、कार/केबिन、काउंटरवेट、सस्पेंशन साधन、ट्रैक्शन शीव、गवर्नर、मशीन ब्रेक、सेफ्टी गियर、पिट बफर、समूह नियंत्रण、गंतव्य चयन जैसे तकनीकी शब्दों का प्रयोग और संदर्भ जाँचा। हिंदी के स्वतंत्र मूल-भाषी संपादक या लिफ्ट विशेषज्ञ से समीक्षा नहीं हुई।"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "原文の表示数式5件の順序・内容を照合。カウンターウェイト係数は0.40–0.50で桁を揃えた同値表記。理想トラクション式、緩衝器のエネルギー収支、例示的な群管理評価関数、空気抵抗式を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "8コードフェンス（Mermaid図6件と説明用テキスト2件）のノード、流れと意味を確認。設備依存性を示し、根拠のない安全・性能の固定値を削除。記事限定production Hugo build成功。ブラウザ上での図/数式の視覚確認は未実施。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "日本語原文とヒンディー語版の11ユニーク参考URLが一致。生成されたヒンディー語HTMLに11件すべて出力されることを確認。13言語ページでhtml lang一致、canonical各1件、head hreflang14件すべて一意。外部URLのライブ到達性は未検査。"
+        }
+      },
+      "summary": "ヒンディー語短縮版を日本語原文の全章に対応するよう改稿し、安全・性能の誇張を修正。26見出し、5数式、8コードフェンス、11参考URLを確認し、13言語の記事限定Hugo出力を検証。",
+      "limitations": [
+        "校閲者はCodex (AI)。独立したヒンディー語ネイティブ編集と昇降機技術者によるレビューは未実施。",
+        "ブラウザでの図・数式の視覚確認、全外部URLのライブ検査、公開後確認は未実施。",
+        "この記録はヒンディー語版だけを対象とする。同記事の他の5翻訳とサイト内の他記事は未確認。Thai版は存在しない。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/elevator-safety-engineering-traction-control-skyscraper-guide/index.id.md": {
+      "source": "post/elevator-safety-engineering-traction-control-skyscraper-guide/index.ja.md",
+      "sourceHash": "daa63a683dcb58d655d782442b337d9821aed53333b988f275f9060178f0d350",
+      "translationHash": "c40023de84bf0ce62c7d3555a0bc3e0f8f928b93b85144610dc9cd9fa89c930a",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文の全26見出しと全節を照合し、13見出しの短縮版を完全な章構成に改稿。オーチス実演年を1854年に修正。絶対的な落下安全、単一ロープ保証、固定の安全率/作動速度/減速度、群管理のAIと改善率、圧力/振動制御の一律性能、MULTI/宇宙エレベーターの実現性に関する誇張を除去。欠落していた保護装置、群管理、行先入力、高速運転3節、MRL、結論、参考資料を追加。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Bahasa Indonesiaで lift, kabin, penyeimbang, sarana suspensi, puli traksi, governor, rem mesin, rem pengaman, buffer pit, kendali grup, input tujuan, MRL を文脈に応じて統一。インドネシア語ネイティブ編集者と昇降機専門家による独立校閲は未実施。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "原文の表示数式5件を順序と内容で照合。カウンターウェイト式は0.40–0.50で桁数のみ異なる同値表記。理想トラクション限界、緩衝器のエネルギー収支、群管理の模式評価関数、空気抵抗式を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "8コードフェンス（Mermaid図6件、説明用コードブロック2件）の意味、ノードとフローを確認。設備依存の条件を明記し、過剰な安全/性能保証を除去。記事限定production Hugo build成功。ブラウザでの図と数式の視覚確認は未実施。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "日本語原文とインドネシア語版の参考URL集合11件が一致し、11件すべてが生成HTMLに含まれることを確認。13言語ページでhtml lang一致、canonical各1件、head hreflang14件すべて一意。全外部URLのライブ到達性は未検査。"
+        }
+      },
+      "summary": "インドネシア語版を短縮状態から原文全体に対応する構成へ改稿し、事実誤認・絶対安全表現・未裏付けの性能数値を修正。26見出し、5数式、8コードフェンス、11参考URL、13言語の記事限定Hugo出力を照合。",
+      "limitations": [
+        "校閲者はCodex (AI)。インドネシア語ネイティブ話者や昇降機技術者による独立校閲は未実施。",
+        "Mermaidと数式のブラウザ視覚確認、外部URLライブ検査、公開と公開後確認は未実施。",
+        "この記録はインドネシア語版のみを対象とする。同記事の他の4翻訳と全ての他記事は未確認。Thai版は存在しない。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/elevator-safety-engineering-traction-control-skyscraper-guide/index.pt.md": {
+      "source": "post/elevator-safety-engineering-traction-control-skyscraper-guide/index.ja.md",
+      "sourceHash": "daa63a683dcb58d655d782442b337d9821aed53333b988f275f9060178f0d350",
+      "translationHash": "7283603c2c6ec4ca415dae3170ecdca36265f1505027061877af62420d9e5da0",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文の全26見出し・本文を節ごとに照合し、ポルトガル語版を全体改稿。1853年の誤記を訂正、絶対的な「落下しない」等の安全断定、単一ロープ保証、固定の速度・減速度・AI改善率、圧力/振動性能保証、MULTI商用化の誇張を修正。省略されていたブレーキ、群管理、MRL、高速運転条件などを復元。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ポルトガル語（ブラジル）でelevador, cabine, contrapeso, meios de suspensão, polia de tração, limitador de velocidade, freio da máquina, freio de segurança, amortecedor no fundo do poço, controle de grupo, seleção de destino, MRLの技術用語と用法を確認。ネイティブ話者/昇降機専門家の独立校閲は未実施。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "原文の表示数式5件を順序・式内容で照合。カウンターウェイト係数0.40–0.50、理想張力比、バッファのエネルギー収支、群管理例示目的関数、抗力式が対応。ブラウザでのKaTeX視覚描画は未確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "8コードフェンス（Mermaid 6件、説明用テキスト2件）の構成と意味を確認。実行可能プログラムコードは含まない。記事限定Hugo production build成功。Mermaidのブラウザ上SVG視覚確認は未実施。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "原文とポルトガル語版の参考URL集合11件が一致し、生成ポルトガル語HTMLに全URLが出力されることを確認。13言語ページすべてでhtml lang一致、canonical各1件、hreflang各14件かつ重複なし。外部URLのライブ到達性は未検査。"
+        }
+      },
+      "summary": "ポルトガル語版を原文の全26節に対応させて改稿。5数式・8コードフェンス・11参考URLを照合し、記事限定Hugo生成と13言語HTMLの言語/SEO属性を検査。",
+      "limitations": [
+        "校閲者はCodex (AI)。ポルトガル語ネイティブ話者および昇降機専門家による独立校閲は未実施。",
+        "Mermaid/数式のブラウザ視覚確認、全URLライブ到達性、公開、公開後確認は未実施。",
+        "この記録はポルトガル語版のみを対象とする。同記事のロシア語・中国語簡体字・繁体字版およびサイト内の他記事は未確認。Thai版は存在しない。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/elevator-safety-engineering-traction-control-skyscraper-guide/index.ru.md": {
+      "source": "post/elevator-safety-engineering-traction-control-skyscraper-guide/index.ja.md",
+      "sourceHash": "daa63a683dcb58d655d782442b337d9821aed53333b988f275f9060178f0d350",
+      "translationHash": "61b8096d4e3524968eb39c91db7488526b5fb0dc24a0cc6667c1d08d11ce542a",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文の全26見出し・本文を節ごとに照合し、ロシア語の13見出し短縮版を完全構成に拡張。誤った1853年、落下しない等の絶対保証、単一ロープでの安全保証、70km/hを一般化した表題、固定速度・停止性能・群管理改善率・MULTI商用化の誇張を修正し、原文にある機械ブレーキ、調速機、緩衝器、群管理、行先階予約、高速運転条件と限界を反映。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ロシア語でтяговый лифт, кабина, противовес, средства подвески, тяговый шкив, машинный тормоз, ограничитель скорости, ловитель, буфер в приямке, групповое управление, регистрация этажа назначения, MRLなどの用語と区別を確認。ネイティブ話者・昇降機専門家の独立校閲は未実施。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "原文の表示数式5件と順序を照合。 противовес式、Eulerの張力比、緩衝器エネルギー収支、模式的な群管理目的関数、空気抵抗式の内容を確認。ブラウザ上の数式視覚描画は未確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "コードフェンス8件（Mermaid 6件、説明テキスト2件）の意味・構造を確認。実行可能プログラムコードなし。記事限定production Hugo build成功。Mermaidのブラウザ上SVG視覚確認は未実施。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "原文とロシア語版の参考URL集合11件が一致し、生成ロシア語HTMLに全URLが出力されることを確認。13言語ページでhtml lang一致、canonical各1件、14件のhreflangが重複なく出力。外部URLのライブ到達性は未検査。"
+        }
+      },
+      "summary": "ロシア語の短縮版を原文全26節に合わせて全面拡張・修正。5数式、8コードフェンス、11参考URLと記事限定Hugo生成HTMLを照合。",
+      "limitations": [
+        "校閲者はCodex (AI)。ロシア語ネイティブ話者と昇降機専門家による独立校閲は未実施。",
+        "Mermaid/数式のブラウザ視覚確認、外部URLライブ到達性、公開、公開後確認は未実施。",
+        "この記録はロシア語版のみを対象とする。同記事の中国語簡体字・繁体字版およびサイト内他記事は未確認。Thai版は存在しない。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/elevator-safety-engineering-traction-control-skyscraper-guide/index.zh-cn.md": {
+      "source": "post/elevator-safety-engineering-traction-control-skyscraper-guide/index.ja.md",
+      "sourceHash": "daa63a683dcb58d655d782442b337d9821aed53333b988f275f9060178f0d350",
+      "translationHash": "e3be2525b09f4f4a269a9e35f3e39ea48439e6a446500b40980bcdbd51609b0c",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "逐节对照日文原文全部26个标题与正文，将简体中文旧稿改写为完整对应版本。修正1853年误记、电梯绝不坠落等绝对安全断言、单根绳索安全保证、固定速度/性能数据、群控AI效益与MULTI商业状态等夸大说法，补齐制动、缓冲器、群控、高速运行条件与限制。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "核对简体中文术语与用法：曳引式电梯、轿厢、对重、悬挂装置、曳引轮、机械制动器、限速器、安全钳、底坑缓冲器、群控、目的楼层预约及MRL/MULTI。未进行中文母语者或电梯专家独立校对。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "对照日文原文检查5个显示公式及顺序：对重示例、欧拉张力比、缓冲器能量关系、群控示意目标函数、空气阻力公式。浏览器中的公式视觉呈现未检查。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "检查8个围栏代码块（6个Mermaid图和2个说明文本）的含义与结构；无可执行程序代码。文章限定Hugo production build成功。未在浏览器检查Mermaid SVG视觉呈现。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "与日文原文比对，参考URL集合11项完全一致，全部出现在对应生成HTML。13个语言页面均检查html lang一致、canonical各1项、hreflang各14项且无重复。未检查外部URL实时可达性。"
+        }
+      },
+      "summary": "简体中文旧译文全面改写并与日文原文逐节核对；检查26个标题、5个公式、8个代码块、11个参考URL及文章限定生成HTML。",
+      "limitations": [
+        "审校者为Codex (AI)。未进行中文母语者或电梯专业人员的独立校对。",
+        "未进行Mermaid/公式浏览器视觉检查、外部URL实时检查、发布及发布后验证。",
+        "本记录仅涵盖本篇的简体中文版本；网站其他文章未核对。Thai版本不存在，未计为已审校。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/elevator-safety-engineering-traction-control-skyscraper-guide/index.zh-tw.md": {
+      "source": "post/elevator-safety-engineering-traction-control-skyscraper-guide/index.ja.md",
+      "sourceHash": "daa63a683dcb58d655d782442b337d9821aed53333b988f275f9060178f0d350",
+      "translationHash": "9ac7b0f6e61577bc37d7d3250cce11025de00b532c43d9fef862a41b61b80a79",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "逐節對照日文原文全部26個標題與正文，將繁體中文舊稿改寫為完整對應版本。修正1853年誤記、電梯絕不墜落等絕對安全斷言、單根鋼索安全保證、固定速度/性能數據、群控AI效益與MULTI商用狀態等誇大說法，補全制動、緩衝器、群控、高速運行條件與限制。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "繁體中文术语与用法：曳引式电梯、轿厢、对重、悬挂装置、曳引轮、机械制动器、限速器、安全钳、底坑缓冲器、群控、目的楼层预约及MRL/MULTI。繁体版由简体定稿经OpenCC s2tw转换，并人工核对技术文意和章节。未进行母语者或电梯专家独立校对。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "对照日文原文检查5个显示公式及顺序：对重示例、欧拉张力比、缓冲器能量关系、群控示意目标函数、空气阻力公式。浏览器中的公式视觉呈现未检查。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "检查8个围栏代码块（6个Mermaid图和2个说明文本）的含义与结构；无可执行程序代码。文章限定Hugo production build成功。未在浏览器检查Mermaid SVG视觉呈现。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "与日文原文比对，参考URL集合11项完全一致，全部出现在对应生成HTML。13个语言页面均检查html lang一致、canonical各1项、hreflang各14项且无重复。未检查外部URL实时可达性。"
+        }
+      },
+      "summary": "繁體中文旧译文全面改写并与日文原文逐节核对；检查26个标题、5个公式、8个代码块、11个参考URL及文章限定生成HTML。",
+      "limitations": [
+        "审校者为Codex (AI)。未进行中文母语者或电梯专业人员的独立校对。",
+        "未进行Mermaid/公式浏览器视觉检查、外部URL实时检查、发布及发布后验证。",
+        "本记录仅涵盖本篇的繁體中文版本；网站其他文章未核对。Thai版本不存在，未计为已审校。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    }
+  },
+  "build": {
+    "date": "2026-12-16",
+    "reviewer": "Codex (AI)",
+    "reviewKind": "ai",
+    "command": "hugo --contentDir <temporary content directory containing these five reviewed article bundles> --destination <temporary output> --minify --disableKinds home,section,taxonomy,term,RSS,sitemap,robotsTXT",
+    "hugoVersion": "0.139.0 extended windows/amd64",
+    "result": "success",
+    "generatedLocalizedArticlePages": 13,
+    "staticHtmlChecks": "All pages passed language, canonical, 14 unique hreflang and target, image-alt, duplicate-ID, and replacement-character checks.",
+    "evidence": "docs/translation-review/post/elevator-safety-engineering-traction-control-skyscraper-guide/render-2026-12-16.json",
+    "limitations": [
+      "Build contained five isolated article bundles; not a full production-site build.",
+      "No browser, assistive-technology, deployed-page, or post-publication review was performed."
+    ]
+  }
+}

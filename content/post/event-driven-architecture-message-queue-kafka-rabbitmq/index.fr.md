@@ -18,14 +18,14 @@ tags:
 
 # 1. Invitation à l'architecture orientée événements
 
-Les systèmes logiciels modernes ont une ampleur et une complexité sans précédent. L'[architecture microservices](/fr/p/microservices-architecture-bff-api-gateway/) devenant la norme, la manière de concevoir la communication entre les services est un élément crucial qui détermine les performances, la disponibilité et la maintenabilité de l'ensemble du système. Dans ce contexte, l' ** architecture orientée événements ** (Event-Driven Architecture : EDA) s'est solidement établie comme un paradigme puissant pour réduire le couplage entre les systèmes et atteindre une grande évolutivité.
+Les systèmes logiciels modernes ont une ampleur et une complexité sans précédent. L'[architecture microservices](/fr/p/microservices-architecture-bff-api-gateway/) devenant la norme, la manière de concevoir la communication entre les services est un élément crucial qui détermine les performances, la disponibilité et la maintenabilité de l'ensemble du système. Dans ce contexte, l'**architecture orientée événements** (Event-Driven Architecture : EDA) s'est solidement établie comme un paradigme puissant pour réduire le couplage entre les systèmes et atteindre une grande évolutivité.
 
 # 2. Les défis de la communication synchrone (REST / gRPC)
 
-L'approche la plus intuitive pour la communication inter-services dans un système distribué est la ** communication synchrone ** via des API REST avec requêtes/réponses HTTP ou via gRPC, plus rapide. Cependant, la communication synchrone présente plusieurs défis inhérents.
+L'approche la plus intuitive pour la communication inter-services dans un [système distribué](/fr/p/cap-theorem-distributed-systems-tradeoff/) est la **communication synchrone** via des API REST avec requêtes/réponses HTTP ou via gRPC comme autre option RPC. Cependant, la communication synchrone présente plusieurs défis inhérents.
 
 ## 2.1 Couplage fort et pannes en cascade
-Dans la communication synchrone, l'appelant (client) et l'appelé (serveur) sont fortement couplés temporellement. Le client doit attendre que le serveur réponde. Si le serveur tombe en panne ou si la réponse est retardée sous une forte charge, l'impact se propage au client. Si cela se produit en chaîne, cela risque de provoquer des ** pannes en cascade ** qui font tomber l'ensemble du système.
+Dans la communication synchrone, l'appelant (client) et l'appelé (serveur) sont fortement couplés temporellement. Le client doit attendre que le serveur réponde. Si le serveur tombe en panne ou si la réponse est retardée sous une forte charge, l'impact se propage au client. Si cela se produit en chaîne, cela risque de provoquer des **pannes en cascade** qui font tomber l'ensemble du système.
 
 ## 2.2 Accumulation de latence
 Dans les traitements transactionnels où plusieurs services sont appelés séquentiellement, la latence de chaque appel s'additionne. Par exemple, si le traitement d'une commande appelle de manière synchrone trois services : "vérification des stocks", "traitement du paiement" et "organisation de la livraison", la somme des temps de réponse de chaque service devient le temps d'attente de l'utilisateur.
@@ -35,11 +35,11 @@ Lorsqu'un pic de trafic temporaire (trafic en rafale) se produit, il est diffici
 
 # 3. Bases de l'architecture orientée événements (EDA)
 
-Pour surmonter ces défis, l' ** architecture orientée événements ** a fait son apparition. Dans l'EDA, les changements d'état du système sont représentés comme des "événements" et échangés de manière asynchrone entre les composants.
+Pour surmonter ces défis, l' **architecture orientée événements** a fait son apparition. Dans l'EDA, les changements d'état du système sont représentés comme des "événements" et échangés de manière asynchrone entre les composants.
 
 ## 3.1 Modèle Éditeur-Abonné (Pub/Sub)
 
-Au cœur de l'EDA se trouve le ** modèle Éditeur-Abonné ** (Pub/Sub). Dans ce modèle, il y a un "courtier de messages" (message broker) qui agit comme intermédiaire entre celui qui génère les événements (l'éditeur/publisher) et celui qui les consomme (l'abonné/subscriber). L'éditeur n'a qu'à envoyer les événements au courtier, sans avoir besoin de savoir qui les recevra. De même, l'abonné n'a qu'à recevoir les événements qui l'intéressent du courtier, sans avoir besoin de savoir qui les a publiés.
+Au cœur de l'EDA se trouve le **modèle Éditeur-Abonné** (Pub/Sub). Dans ce modèle, il y a un "courtier de messages" (message broker) qui agit comme intermédiaire entre celui qui génère les événements (l'éditeur/publisher) et celui qui les consomme (l'abonné/subscriber). L'éditeur n'a qu'à envoyer les événements au courtier, sans avoir besoin de savoir qui les recevra. De même, l'abonné n'a qu'à recevoir les événements qui l'intéressent du courtier, sans avoir besoin de savoir qui les a publiés.
 
 ```mermaid
 flowchart LR
@@ -50,36 +50,38 @@ flowchart LR
     B --> S3["Abonné Z"]
 ```
 
+Un broker ou une file peut mettre temporairement les messages en mémoire tampon pour absorber les pics de trafic, dans les limites de capacité et de contrôle de flux. La saturation de la file et les pannes en aval restent à gérer.
+
 ## 3.2 Modèle de l'Event Sourcing
 
-Un modèle de conception important lié à l'EDA est l' ** Event Sourcing **. Dans les applications traditionnelles basées sur le CRUD, seul "l'état actuel" des données est stocké dans la base de données. En revanche, avec l'Event Sourcing, toutes les opérations qui modifient l'état du système sont stockées sous forme d'une "séquence d'événements" immuable.
+Un modèle de conception important lié à l'EDA est l' **Event Sourcing**. Dans les applications traditionnelles basées sur le CRUD, seul "l'état actuel" des données est stocké dans la base de données. En revanche, avec l'Event Sourcing, toutes les opérations qui modifient l'état du système sont stockées sous forme d'une "séquence d'événements" immuable.
 
-Si l'état actuel est nécessaire, il est reconstruit en rejouant les événements passés dans l'ordre depuis le début. Cela fournit non seulement une piste d'audit complète, mais permet également de restaurer l'état du système à n'importe quel moment dans le passé. De plus, il est très compatible avec le modèle CQRS (Command Query Responsibility Segregation) qui sépare le modèle de lecture et le modèle d'écriture.
+Si l'état actuel est nécessaire, il est reconstruit en rejouant les événements conservés dans l'ordre. Cela peut fournir un historique d'audit et permettre de reconstruire des états antérieurs tant que les événements nécessaires sont disponibles. Il faut planifier l'évolution du schéma, le coût du rejeu et la politique de rétention. Event Sourcing peut être associé à CQRS (Command Query Responsibility Segregation), qui sépare les modèles de lecture et d'écriture, mais ces deux modèles sont indépendants.
 
 # 4. Files d'attente de messages et Streaming : RabbitMQ et Kafka
 
-En tant que middleware pour réaliser la distribution asynchrone d'événements, deux types se sont historiquement développés : les files d'attente de messages et les plateformes de streaming d'événements. Ici, nous comparerons leurs représentants, ** RabbitMQ ** et ** Apache Kafka **, et approfondirons leurs différences architecturales.
+En tant que middleware pour réaliser la distribution asynchrone d'événements, deux types se sont historiquement développés : les files d'attente de messages et les plateformes de streaming d'événements. Ici, nous comparerons leurs représentants, **RabbitMQ** et **Apache Kafka**, et approfondirons leurs différences architecturales.
 
 ## 4.1 RabbitMQ : File d'attente de messages traditionnelle et robuste
 
 RabbitMQ est un courtier de messages très éprouvé conçu sur la base d'AMQP (Advanced Message Queuing Protocol).
 
 ### 4.1.1 Flexibilité du routage (Exchange et Queue)
-La plus grande caractéristique de RabbitMQ est que ses fonctionnalités de routage de messages sont très riches. L'éditeur n'envoie pas le message directement à la file d'attente, mais l'envoie à un composant appelé ** Exchange **. L'Exchange distribue le message à la file d'attente appropriée selon des règles prédéfinies (bindings).
+La plus grande caractéristique de RabbitMQ est que ses fonctionnalités de routage de messages sont très riches. L'éditeur n'envoie pas le message directement à la file d'attente, mais l'envoie à un composant appelé **Exchange**. L'Exchange distribue le message à la file d'attente appropriée selon des règles prédéfinies (bindings).
 
-- ** Direct Exchange ** : Transfère lorsque la clé de routage du message correspond exactement à la clé de liaison de la file d'attente.
-- ** Topic Exchange ** : Transfère basé sur une correspondance de motif flexible utilisant des caractères génériques.
-- ** Fanout Exchange ** : Diffuse inconditionnellement à toutes les files d'attente liées.
+- **Direct Exchange** : Transfère lorsque la clé de routage du message correspond exactement à la clé de liaison de la file d'attente.
+- **Topic Exchange** : Transfère basé sur une correspondance de motif flexible utilisant des caractères génériques.
+- **Fanout Exchange** : Diffuse inconditionnellement à toutes les files d'attente liées.
 
 ### 4.1.2 Cycle de vie des messages et gestion d'état
-RabbitMQ a pour philosophie "Smart Broker, Dumb Consumer". Le courtier est responsable de la gestion de l'état du message, comme l'accusé de réception (ACK) de la livraison du message et les nouvelles tentatives en cas d'erreur (routage vers la Dead Letter Queue). Lorsqu'un message est traité avec succès par un consommateur et qu'un ACK est renvoyé, ce message est supprimé de la file d'attente.
+RabbitMQ propose des accusés de réception (ACK) et des options de nouvelle tentative, par exemple le routage vers une Dead Letter Queue. Avec les accusés manuels, le consommateur envoie un ACK après le traitement et le message peut alors être supprimé de la file. Si la connexion est interrompue avant l'ACK, le message peut être livré de nouveau et traité plusieurs fois. La durabilité dépend aussi des réglages de la file, du message et des confirmations du producteur.
 
 ## 4.2 Apache Kafka : Streaming d'événements distribué
 
-Kafka a été initialement développé par LinkedIn et conçu pour traiter des données de journaux à grande échelle à très grande vitesse et avec un débit élevé. Il a un paradigme architectural complètement différent de RabbitMQ.
+Le développement de Kafka a commencé chez LinkedIn comme plateforme distribuée de streaming d'événements. Son modèle architectural diffère de celui de RabbitMQ.
 
 ### 4.2.1 Structure distribuée via Topics et Partitions
-Dans Kafka, les messages (événements) sont classés en catégories logiques appelées ** Topics **. Et pour réaliser l'évolutivité, un topic est physiquement divisé en plusieurs ** Partitions **. Chaque partition est conservée sur le disque sous la forme d'un fichier journal ordonné et immuable, en mode ajout uniquement (Commit Log).
+Dans Kafka, les messages (événements) sont classés en catégories logiques appelées **Topics**. Et pour réaliser l'évolutivité, un topic est physiquement divisé en plusieurs **Partitions**. Chaque partition est conservée sur le disque sous la forme d'un fichier journal ordonné et immuable, en mode ajout uniquement (Commit Log).
 
 ```mermaid
 flowchart TD
@@ -102,14 +104,15 @@ flowchart TD
 ```
 
 ### 4.2.2 Offset et "Dumb Broker, Smart Consumer"
-Kafka ne gère pas l'état des messages. Même si un message est lu par un consommateur, il n'est pas immédiatement supprimé et reste sur le disque jusqu'à l'expiration de la période de rétention (Retention Period) configurée. C'est le consommateur qui gère l' ** offset ** qui indique jusqu'où il a lu dans la partition. Grâce à ce modèle "Dumb Broker, Smart Consumer", Kafka réduit la surcharge du courtier au minimum et atteint un débit étonnant de millions de messages par seconde.
+Kafka ne supprime pas un message dès qu'un consommateur le lit. Les enregistrements restent disponibles selon la politique de rétention configurée. Le consommateur gère l'**offset**, qui indique jusqu'où il a lu une partition ; un groupe de consommateurs peut valider ses offsets dans Kafka. Les enregistrements conservés dépendent de la rétention par durée ou taille et de la compaction. Ce modèle réduit certaines tâches de gestion côté broker, mais le débit réel dépend de la taille des messages, de la configuration, du matériel, de la réplication, des exigences de durabilité et de la charge ; aucun chiffre fixe ne vaut pour tous les systèmes.
+
 
 ## 4.3 Comparaison et cas d'utilisation de RabbitMQ et Kafka
 
-- ** Cas d'utilisation appropriés pour RabbitMQ ** :
+- **Cas d'utilisation appropriés pour RabbitMQ** :
   Lorsqu'un routage complexe est nécessaire, des files d'attente de travaux nécessitant un traitement fiable et une gestion des ACK par message (ex : tâches d'envoi d'e-mails, traitements d'images lourds, gestion des tâches dans les flux de commandes).
-- ** Cas d'utilisation appropriés pour Kafka ** :
-  Systèmes nécessitant le traitement de grandes quantités de données avec un débit élevé et la possibilité de rejouer les événements ultérieurement, tels que l'agrégation de logs, le suivi du comportement des utilisateurs, le traitement de flux, et les magasins d'événements pour l'Event Sourcing.
+- **Cas d'utilisation appropriés pour Kafka** :
+  Systèmes qui traitent de grandes quantités de données et doivent relire les événements dans la période de rétention, comme l'agrégation de journaux, le suivi du comportement des utilisateurs, le traitement de flux et les magasins d'événements pour Event Sourcing. La rétention et la compaction doivent être configurées selon le besoin de rejouer les événements historiques.
 
 # 5. Exemples d'implémentation : Code pour RabbitMQ et Kafka
 
@@ -123,21 +126,23 @@ const amqp = require('amqplib');
 
 async function send() {
     const connection = await amqp.connect('amqp://localhost');
-    const channel = await connection.createChannel();
+    const channel = await connection.createConfirmChannel();
     const queue = 'task_queue';
     
     await channel.assertQueue(queue, { durable: true });
     const msg = 'Bonjour RabbitMQ !';
     
     channel.sendToQueue(queue, Buffer.from(msg), { persistent: true });
+    await channel.waitForConfirms();
     console.log(" [x] Envoyé '%s'", msg);
     
-    setTimeout(() => { connection.close(); process.exit(0) }, 500);
+    await channel.close();
+    await connection.close();
 }
 send();
 ```
 
-### Consommateur (consumer.js)
+### Consommateur (consumer.js) — RabbitMQ
 ```javascript
 const amqp = require('amqplib');
 
@@ -151,6 +156,7 @@ async function receive() {
     
     console.log(" [*] En attente de messages dans %s.", queue);
     channel.consume(queue, (msg) => {
+        if (msg === null) return;
         console.log(" [x] Reçu '%s'", msg.content.toString());
         setTimeout(() => {
             console.log(" [x] Terminé");
@@ -218,7 +224,7 @@ run();
 
 # 6. Conclusion
 
-L'architecture orientée événements est une méthode puissante pour garder les systèmes flexibles et évolutifs. En tant que courtiers de messages au cœur de celle-ci, RabbitMQ et Kafka ont des philosophies de conception différentes. Choisir la technologie appropriée en fonction des exigences du projet (comme RabbitMQ pour la flexibilité du routage et la gestion fiable de l'état, ou Kafka pour un débit écrasant, la persistance des données et la rejouabilité) est la clé pour construire un système distribué réussi.
+Une architecture orientée événements peut réduire le couplage direct entre composants, mais ajoute des difficultés liées aux erreurs asynchrones, aux doublons et à l’observabilité. RabbitMQ propose un routage flexible et des accusés de réception par message ; Kafka propose un journal d’événements distribué qui peut être relu dans les limites de sa rétention. Le choix dépend des besoins du système et des compromis propres aux [systèmes distribués](/fr/p/cap-theorem-distributed-systems-tradeoff/).
 
 # 7. Modèles de conception avancés et opérations dans l'architecture orientée événements
 
@@ -226,30 +232,37 @@ Lorsque l'architecture orientée événements est introduite dans les systèmes 
 
 ## 7.1 [Transaction](https://kenji.blog/fr/p/rdbms-transaction-acid-isolation-level-lock/)s distribuées avec le modèle Saga
 
-Dans une [architecture microservices](/fr/p/microservices-architecture-bff-api-gateway/), gérer les transactions couvrant plusieurs services avec des validations à deux phases synchrones (2PC) entraîne une diminution de la disponibilité et des performances. Le ** modèle Saga ** est utilisé comme une alternative à cela.
+La validation en deux phases (2PC) et Saga présentent des compromis différents. Un 2PC synchrone entre plusieurs services peut affecter la disponibilité et les performances selon le système ; Saga est une option pour coordonner des workflows asynchrones.
 
-Dans le modèle Saga, une transaction distribuée est représentée comme une séquence de transactions locales. Chaque service exécute une transaction locale et, une fois terminée, publie un événement pour déclencher l'étape suivante. Si une étape échoue, il publie un événement pour exécuter une "transaction de compensation" (Compensating Transaction) afin d'annuler les transactions déjà terminées.
+Dans le modèle Saga, un workflow distribué est représenté comme une séquence de transactions locales. Chaque service exécute une transaction locale et, une fois terminée, publie un événement pour déclencher l'étape suivante. Si une étape échoue, une action de compensation peut contrebalancer les effets des étapes précédentes ; elle ne les annule pas nécessairement au sens strict.
 
 Les Sagas peuvent être de type "Orchestration", où un contrôleur central dicte les étapes, ou "Chorégraphie", où chaque service s'abonne de manière autonome aux événements et agit. Dans une EDA utilisant un bus d'événements comme Kafka, une saga chorégraphiée peut être implémentée très naturellement.
 
+
 ## 7.2 Modèle Outbox et Idempotence
 
-Lorsqu'un service met à jour sa propre base de données et publie simultanément un événement sur Kafka ou RabbitMQ, il est nécessaire d'effectuer "la mise à jour de la base de données et la publication de l'événement" de manière atomique. Si le processus plante après la mise à jour de la base de données et que la publication de l'événement échoue, il y aura une incohérence dans tout le système.
+Lorsqu'un service met à jour sa base de données et doit aussi publier un événement vers Kafka ou RabbitMQ, l'écriture en base et la publication vers le broker sont généralement deux opérations distinctes. Une transaction locale ne les rend pas atomiques, sauf si un protocole de transaction distribuée est explicitement utilisé. Un arrêt entre les deux opérations peut donc créer une incohérence.
 
-Le ** modèle Transactional Outbox ** résout ce problème. Le service écrit un enregistrement de l'événement à envoyer dans une table "Outbox" (boîte d'envoi) au sein de la même transaction de base de données que la mise à jour de données d'origine. Ensuite, un processus d'arrière-plan distinct (ex : un outil CDC comme Debezium) surveille la table Outbox et livre l'événement de manière fiable au courtier de messages (livraison "At-Least-Once").
+Le **modèle Transactional Outbox** aide à traiter ce problème. Le service écrit l'événement dans une table Outbox au sein de la même transaction de base de données que la mise à jour principale. Un processus d'arrière-plan distinct (par exemple un outil CDC comme Debezium) lit ensuite l'enregistrement et tente de le transférer au broker. La garantie de livraison dépend du traitement des nouvelles tentatives, des confirmations du producteur et des doublons.
 
-Par conséquent, il est essentiel de concevoir le côté consommateur qui reçoit l'événement de manière à ce qu'il ait la propriété d' ** idempotence ** (Idempotency), c'est-à-dire que le résultat reste le même même si le même événement est reçu plusieurs fois.
+Par conséquent, il est essentiel de concevoir le côté consommateur qui reçoit l'événement de manière à ce qu'il ait la propriété d' **idempotence** (Idempotency), c'est-à-dire que le résultat reste le même même si le même événement est reçu plusieurs fois.
+
 
 ## 7.3 Architecture détaillée de Kafka : Le secret de ses performances
 
-Nous explorerons plus en profondeur d'un point de vue technique pourquoi Kafka peut atteindre des performances aussi élevées par rapport aux courtiers traditionnels comme RabbitMQ.
+Voyons quelques mécanismes qui peuvent influer sur le débit de Kafka.
 
 ### 7.3.1 Technologie Zero-Copy et Cache de pages
-Kafka utilise l'optimisation "zero-copy" au niveau de l'OS (l'appel système `sendfile` sous Linux) pour le transfert de données du disque vers le réseau. Cela permet aux données d'être envoyées directement au socket réseau sans être copiées de l'espace noyau vers l'espace utilisateur. De plus, Kafka exploite au maximum le cache de pages de l'OS plutôt que la mémoire de la JVM, ce qui permet un accès séquentiel rapide même pour des données massives.
+Selon le système d'exploitation et le chemin de transfert, Kafka peut utiliser des optimisations zero-copy telles que l'appel système Linux `sendfile`. Le cache de pages du système peut aussi favoriser les lectures séquentielles. Les optimisations disponibles et leur effet dépendent de la plateforme et de la configuration.
 
 ### 7.3.2 Traitement par lots et compression des messages
-Le producteur Kafka n'envoie pas les messages un par un, mais les envoie au courtier sous forme de lots. De plus, en compressant l'ensemble du lot avec LZ4 ou Snappy, il réduit considérablement la bande passante du réseau et l'utilisation du disque.
+Les producteurs Kafka peuvent regrouper les messages en lots et les compresser avec des algorithmes tels que LZ4 ou Snappy. Cela peut réduire l'usage du réseau et du stockage ; l'effet dépend de la taille des messages, de la configuration et de la charge.
 
-## 7.4 Assurer l'Observabilité (Observability)
+## 7.4 File de messages en échec (DLQ)
 
-Dans les systèmes où les processus asynchrones sont enchaînés, le dépannage en cas de panne devient extrêmement difficile. Afin de suivre dans quelle file d'attente un message est bloqué ou quel service a rencontré une erreur, l'introduction du ** traçage distribué ** (Distributed Tracing, comme OpenTelemetry, Jaeger) est essentielle. Attribuer un `traceId` unique à chaque message et le lier aux logs et aux métriques pour construire une infrastructure qui visualise le flux d'événements est une bonne pratique pour les opérations EDA.
+Les messages dont le traitement échoue à répétition peuvent être dirigés vers une DLQ après un nombre de tentatives et des délais configurés. Les conditions dépendent du broker et de sa configuration. Des alertes, une enquête et une procédure de retraitement sûre restent nécessaires.
+
+
+## 7.5 Assurer l'Observabilité (Observability)
+
+Dans les systèmes où les traitements asynchrones s'enchaînent, il peut être difficile de localiser les retards et les erreurs. Le **traçage distribué** (par exemple avec OpenTelemetry) aide à relier les composants à l'aide du contexte de trace. Un contexte peut couvrir plusieurs messages ; l'identifiant de trace ne remplace donc pas l'identifiant métier d'un événement. Il convient de combiner le traçage avec les journaux, les métriques et les alertes.

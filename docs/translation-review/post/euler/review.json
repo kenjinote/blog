@@ -1,0 +1,495 @@
+{
+  "version": 1,
+  "article": "post/euler",
+  "reviewer": "Codex (AI)",
+  "reviewedAt": "2026-12-13",
+  "source": "post/euler/index.md",
+  "sourceHash": "9e9fc71e1874a5d3d3430579c69e6cd60354b4fb07dbb9de79a12117739b8f8a",
+  "translations": [
+    "en",
+    "ar",
+    "de",
+    "es",
+    "fr",
+    "hi",
+    "id",
+    "ko",
+    "pt",
+    "ru",
+    "zh-cn",
+    "zh-tw"
+  ],
+  "reviews": {
+    "post/euler/index.en.md": {
+      "source": "post/euler/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "9e9fc71e1874a5d3d3430579c69e6cd60354b4fb07dbb9de79a12117739b8f8a",
+      "translationHash": "ef42d59ea7690238e0643edc76663a92626034274ce643706a5807a43c2e7bf8",
+      "reviewKind": "ai",
+      "summary": "Reviewed the complete translation against the current Japanese article. Corrected the Euler trail/circuit condition, updated the eyesight chronology, removed an unsupported historical counterfactual, and cleaned a Markdown link embedded inside the Euler identity math expression. Added source links and the Euler identity article link in each locale.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared each locale with the Japanese source and corrected the eyesight chronology; toned down an unsupported counterfactual. The bridge text now distinguishes an open Euler trail from a closed Euler circuit."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Euler trail/circuit, vertex degree, Basel problem and historical terminology in all translations."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the Basel sum and Euler identity formulas and the odd-degree conditions. Closed route requires all even degrees; an open route requires 0 or 2 odd-degree vertices in a connected graph. Königsberg has four odd-degree vertices."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No programming samples. Both Mermaid diagrams were retained and rendered in each locale output."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked internal destination bundles/locales and linked the Euler identity heading in all locale pages. Added MacTutor biography and OpenStax graph-theory references; both source pages were opened."
+        }
+      },
+      "limitations": [
+        "AI review; no human native-speaker review recorded.",
+        "Historical details were checked against MacTutor; no specialist biography review was requested.",
+        "Mathematical statements were checked for internal correctness and sourced; this is not a peer review of Euler’s original proof.",
+        "Local isolated build passed; full site rebuild, publication and live verification remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/euler/index.ar.md": {
+      "source": "post/euler/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "9e9fc71e1874a5d3d3430579c69e6cd60354b4fb07dbb9de79a12117739b8f8a",
+      "translationHash": "0b5a991012624683af57d6759837d3020b9a05523eb25cbc2532e838cee45755",
+      "reviewKind": "ai",
+      "summary": "Reviewed the complete translation against the current Japanese article. Corrected the Euler trail/circuit condition, updated the eyesight chronology, removed an unsupported historical counterfactual, and cleaned a Markdown link embedded inside the Euler identity math expression. Added source links and the Euler identity article link in each locale.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared each locale with the Japanese source and corrected the eyesight chronology; toned down an unsupported counterfactual. The bridge text now distinguishes an open Euler trail from a closed Euler circuit."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Euler trail/circuit, vertex degree, Basel problem and historical terminology in all translations."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the Basel sum and Euler identity formulas and the odd-degree conditions. Closed route requires all even degrees; an open route requires 0 or 2 odd-degree vertices in a connected graph. Königsberg has four odd-degree vertices."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No programming samples. Both Mermaid diagrams were retained and rendered in each locale output."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked internal destination bundles/locales and linked the Euler identity heading in all locale pages. Added MacTutor biography and OpenStax graph-theory references; both source pages were opened."
+        }
+      },
+      "limitations": [
+        "AI review; no human native-speaker review recorded.",
+        "Historical details were checked against MacTutor; no specialist biography review was requested.",
+        "Mathematical statements were checked for internal correctness and sourced; this is not a peer review of Euler’s original proof.",
+        "Local isolated build passed; full site rebuild, publication and live verification remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/euler/index.de.md": {
+      "source": "post/euler/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "9e9fc71e1874a5d3d3430579c69e6cd60354b4fb07dbb9de79a12117739b8f8a",
+      "translationHash": "a30d101049fa1ead92f19d3bdca2f5a9d05289f0ca1dd80bd71f97784e7c5e34",
+      "reviewKind": "ai",
+      "summary": "Reviewed the complete translation against the current Japanese article. Corrected the Euler trail/circuit condition, updated the eyesight chronology, removed an unsupported historical counterfactual, and cleaned a Markdown link embedded inside the Euler identity math expression. Added source links and the Euler identity article link in each locale.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared each locale with the Japanese source and corrected the eyesight chronology; toned down an unsupported counterfactual. The bridge text now distinguishes an open Euler trail from a closed Euler circuit."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Euler trail/circuit, vertex degree, Basel problem and historical terminology in all translations."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the Basel sum and Euler identity formulas and the odd-degree conditions. Closed route requires all even degrees; an open route requires 0 or 2 odd-degree vertices in a connected graph. Königsberg has four odd-degree vertices."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No programming samples. Both Mermaid diagrams were retained and rendered in each locale output."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked internal destination bundles/locales and linked the Euler identity heading in all locale pages. Added MacTutor biography and OpenStax graph-theory references; both source pages were opened."
+        }
+      },
+      "limitations": [
+        "AI review; no human native-speaker review recorded.",
+        "Historical details were checked against MacTutor; no specialist biography review was requested.",
+        "Mathematical statements were checked for internal correctness and sourced; this is not a peer review of Euler’s original proof.",
+        "Local isolated build passed; full site rebuild, publication and live verification remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/euler/index.es.md": {
+      "source": "post/euler/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "9e9fc71e1874a5d3d3430579c69e6cd60354b4fb07dbb9de79a12117739b8f8a",
+      "translationHash": "a128a11748c8cd96e20b5c65bc4874ac98bd9e278b581b3f6c684dea11a50552",
+      "reviewKind": "ai",
+      "summary": "Reviewed the complete translation against the current Japanese article. Corrected the Euler trail/circuit condition, updated the eyesight chronology, removed an unsupported historical counterfactual, and cleaned a Markdown link embedded inside the Euler identity math expression. Added source links and the Euler identity article link in each locale.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared each locale with the Japanese source and corrected the eyesight chronology; toned down an unsupported counterfactual. The bridge text now distinguishes an open Euler trail from a closed Euler circuit."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Euler trail/circuit, vertex degree, Basel problem and historical terminology in all translations."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the Basel sum and Euler identity formulas and the odd-degree conditions. Closed route requires all even degrees; an open route requires 0 or 2 odd-degree vertices in a connected graph. Königsberg has four odd-degree vertices."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No programming samples. Both Mermaid diagrams were retained and rendered in each locale output."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked internal destination bundles/locales and linked the Euler identity heading in all locale pages. Added MacTutor biography and OpenStax graph-theory references; both source pages were opened."
+        }
+      },
+      "limitations": [
+        "AI review; no human native-speaker review recorded.",
+        "Historical details were checked against MacTutor; no specialist biography review was requested.",
+        "Mathematical statements were checked for internal correctness and sourced; this is not a peer review of Euler’s original proof.",
+        "Local isolated build passed; full site rebuild, publication and live verification remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/euler/index.fr.md": {
+      "source": "post/euler/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "9e9fc71e1874a5d3d3430579c69e6cd60354b4fb07dbb9de79a12117739b8f8a",
+      "translationHash": "3cdf706c01d254e68a35eee62eac887e0edf1cdf93028270177d55284a834823",
+      "reviewKind": "ai",
+      "summary": "Reviewed the complete translation against the current Japanese article. Corrected the Euler trail/circuit condition, updated the eyesight chronology, removed an unsupported historical counterfactual, and cleaned a Markdown link embedded inside the Euler identity math expression. Added source links and the Euler identity article link in each locale.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared each locale with the Japanese source and corrected the eyesight chronology; toned down an unsupported counterfactual. The bridge text now distinguishes an open Euler trail from a closed Euler circuit."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Euler trail/circuit, vertex degree, Basel problem and historical terminology in all translations."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the Basel sum and Euler identity formulas and the odd-degree conditions. Closed route requires all even degrees; an open route requires 0 or 2 odd-degree vertices in a connected graph. Königsberg has four odd-degree vertices."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No programming samples. Both Mermaid diagrams were retained and rendered in each locale output."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked internal destination bundles/locales and linked the Euler identity heading in all locale pages. Added MacTutor biography and OpenStax graph-theory references; both source pages were opened."
+        }
+      },
+      "limitations": [
+        "AI review; no human native-speaker review recorded.",
+        "Historical details were checked against MacTutor; no specialist biography review was requested.",
+        "Mathematical statements were checked for internal correctness and sourced; this is not a peer review of Euler’s original proof.",
+        "Local isolated build passed; full site rebuild, publication and live verification remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/euler/index.hi.md": {
+      "source": "post/euler/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "9e9fc71e1874a5d3d3430579c69e6cd60354b4fb07dbb9de79a12117739b8f8a",
+      "translationHash": "3c4c108984aa57e9a8c7ab1c0e1c9739fe5fde4905ca282ab31f51a0bc2b9121",
+      "reviewKind": "ai",
+      "summary": "Reviewed the complete translation against the current Japanese article. Corrected the Euler trail/circuit condition, updated the eyesight chronology, removed an unsupported historical counterfactual, and cleaned a Markdown link embedded inside the Euler identity math expression. Added source links and the Euler identity article link in each locale.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared each locale with the Japanese source and corrected the eyesight chronology; toned down an unsupported counterfactual. The bridge text now distinguishes an open Euler trail from a closed Euler circuit."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Euler trail/circuit, vertex degree, Basel problem and historical terminology in all translations."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the Basel sum and Euler identity formulas and the odd-degree conditions. Closed route requires all even degrees; an open route requires 0 or 2 odd-degree vertices in a connected graph. Königsberg has four odd-degree vertices."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No programming samples. Both Mermaid diagrams were retained and rendered in each locale output."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked internal destination bundles/locales and linked the Euler identity heading in all locale pages. Added MacTutor biography and OpenStax graph-theory references; both source pages were opened."
+        }
+      },
+      "limitations": [
+        "AI review; no human native-speaker review recorded.",
+        "Historical details were checked against MacTutor; no specialist biography review was requested.",
+        "Mathematical statements were checked for internal correctness and sourced; this is not a peer review of Euler’s original proof.",
+        "Local isolated build passed; full site rebuild, publication and live verification remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/euler/index.id.md": {
+      "source": "post/euler/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "9e9fc71e1874a5d3d3430579c69e6cd60354b4fb07dbb9de79a12117739b8f8a",
+      "translationHash": "8cf3f3b57eb3bc0a9b4efa7e1057a5438b4ce86fc4e477527bf3dcc15c4a1112",
+      "reviewKind": "ai",
+      "summary": "Reviewed the complete translation against the current Japanese article. Corrected the Euler trail/circuit condition, updated the eyesight chronology, removed an unsupported historical counterfactual, and cleaned a Markdown link embedded inside the Euler identity math expression. Added source links and the Euler identity article link in each locale.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared each locale with the Japanese source and corrected the eyesight chronology; toned down an unsupported counterfactual. The bridge text now distinguishes an open Euler trail from a closed Euler circuit."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Euler trail/circuit, vertex degree, Basel problem and historical terminology in all translations."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the Basel sum and Euler identity formulas and the odd-degree conditions. Closed route requires all even degrees; an open route requires 0 or 2 odd-degree vertices in a connected graph. Königsberg has four odd-degree vertices."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No programming samples. Both Mermaid diagrams were retained and rendered in each locale output."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked internal destination bundles/locales and linked the Euler identity heading in all locale pages. Added MacTutor biography and OpenStax graph-theory references; both source pages were opened."
+        }
+      },
+      "limitations": [
+        "AI review; no human native-speaker review recorded.",
+        "Historical details were checked against MacTutor; no specialist biography review was requested.",
+        "Mathematical statements were checked for internal correctness and sourced; this is not a peer review of Euler’s original proof.",
+        "Local isolated build passed; full site rebuild, publication and live verification remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/euler/index.ko.md": {
+      "source": "post/euler/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "9e9fc71e1874a5d3d3430579c69e6cd60354b4fb07dbb9de79a12117739b8f8a",
+      "translationHash": "43e227f3b10bdc2f8c7f6867545dda4a6170be07bb4b95a7401b5e747ee4ae16",
+      "reviewKind": "ai",
+      "summary": "Reviewed the complete translation against the current Japanese article. Corrected the Euler trail/circuit condition, updated the eyesight chronology, removed an unsupported historical counterfactual, and cleaned a Markdown link embedded inside the Euler identity math expression. Added source links and the Euler identity article link in each locale.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared each locale with the Japanese source and corrected the eyesight chronology; toned down an unsupported counterfactual. The bridge text now distinguishes an open Euler trail from a closed Euler circuit."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Euler trail/circuit, vertex degree, Basel problem and historical terminology in all translations."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the Basel sum and Euler identity formulas and the odd-degree conditions. Closed route requires all even degrees; an open route requires 0 or 2 odd-degree vertices in a connected graph. Königsberg has four odd-degree vertices."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No programming samples. Both Mermaid diagrams were retained and rendered in each locale output."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked internal destination bundles/locales and linked the Euler identity heading in all locale pages. Added MacTutor biography and OpenStax graph-theory references; both source pages were opened."
+        }
+      },
+      "limitations": [
+        "AI review; no human native-speaker review recorded.",
+        "Historical details were checked against MacTutor; no specialist biography review was requested.",
+        "Mathematical statements were checked for internal correctness and sourced; this is not a peer review of Euler’s original proof.",
+        "Local isolated build passed; full site rebuild, publication and live verification remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/euler/index.pt.md": {
+      "source": "post/euler/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "9e9fc71e1874a5d3d3430579c69e6cd60354b4fb07dbb9de79a12117739b8f8a",
+      "translationHash": "a0aeadb746af6f63ba75603c6af0e87f5337c314d526f865a38a08c8be73b0bb",
+      "reviewKind": "ai",
+      "summary": "Reviewed the complete translation against the current Japanese article. Corrected the Euler trail/circuit condition, updated the eyesight chronology, removed an unsupported historical counterfactual, and cleaned a Markdown link embedded inside the Euler identity math expression. Added source links and the Euler identity article link in each locale.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared each locale with the Japanese source and corrected the eyesight chronology; toned down an unsupported counterfactual. The bridge text now distinguishes an open Euler trail from a closed Euler circuit."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Euler trail/circuit, vertex degree, Basel problem and historical terminology in all translations."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the Basel sum and Euler identity formulas and the odd-degree conditions. Closed route requires all even degrees; an open route requires 0 or 2 odd-degree vertices in a connected graph. Königsberg has four odd-degree vertices."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No programming samples. Both Mermaid diagrams were retained and rendered in each locale output."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked internal destination bundles/locales and linked the Euler identity heading in all locale pages. Added MacTutor biography and OpenStax graph-theory references; both source pages were opened."
+        }
+      },
+      "limitations": [
+        "AI review; no human native-speaker review recorded.",
+        "Historical details were checked against MacTutor; no specialist biography review was requested.",
+        "Mathematical statements were checked for internal correctness and sourced; this is not a peer review of Euler’s original proof.",
+        "Local isolated build passed; full site rebuild, publication and live verification remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/euler/index.ru.md": {
+      "source": "post/euler/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "9e9fc71e1874a5d3d3430579c69e6cd60354b4fb07dbb9de79a12117739b8f8a",
+      "translationHash": "4c660e3881b378b5e4be218fa4e1ad7fe968c13ca9ea24ed7fa5e9f29793b837",
+      "reviewKind": "ai",
+      "summary": "Reviewed the complete translation against the current Japanese article. Corrected the Euler trail/circuit condition, updated the eyesight chronology, removed an unsupported historical counterfactual, and cleaned a Markdown link embedded inside the Euler identity math expression. Added source links and the Euler identity article link in each locale.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared each locale with the Japanese source and corrected the eyesight chronology; toned down an unsupported counterfactual. The bridge text now distinguishes an open Euler trail from a closed Euler circuit."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Euler trail/circuit, vertex degree, Basel problem and historical terminology in all translations."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the Basel sum and Euler identity formulas and the odd-degree conditions. Closed route requires all even degrees; an open route requires 0 or 2 odd-degree vertices in a connected graph. Königsberg has four odd-degree vertices."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No programming samples. Both Mermaid diagrams were retained and rendered in each locale output."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked internal destination bundles/locales and linked the Euler identity heading in all locale pages. Added MacTutor biography and OpenStax graph-theory references; both source pages were opened."
+        }
+      },
+      "limitations": [
+        "AI review; no human native-speaker review recorded.",
+        "Historical details were checked against MacTutor; no specialist biography review was requested.",
+        "Mathematical statements were checked for internal correctness and sourced; this is not a peer review of Euler’s original proof.",
+        "Local isolated build passed; full site rebuild, publication and live verification remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/euler/index.zh-cn.md": {
+      "source": "post/euler/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "9e9fc71e1874a5d3d3430579c69e6cd60354b4fb07dbb9de79a12117739b8f8a",
+      "translationHash": "f8722aedd60b35912907cab92ddef99843967669d401c97c3706c1cdb7ed2c19",
+      "reviewKind": "ai",
+      "summary": "Reviewed the complete translation against the current Japanese article. Corrected the Euler trail/circuit condition, updated the eyesight chronology, removed an unsupported historical counterfactual, and cleaned a Markdown link embedded inside the Euler identity math expression. Added source links and the Euler identity article link in each locale.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared each locale with the Japanese source and corrected the eyesight chronology; toned down an unsupported counterfactual. The bridge text now distinguishes an open Euler trail from a closed Euler circuit."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Euler trail/circuit, vertex degree, Basel problem and historical terminology in all translations."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the Basel sum and Euler identity formulas and the odd-degree conditions. Closed route requires all even degrees; an open route requires 0 or 2 odd-degree vertices in a connected graph. Königsberg has four odd-degree vertices."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No programming samples. Both Mermaid diagrams were retained and rendered in each locale output."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked internal destination bundles/locales and linked the Euler identity heading in all locale pages. Added MacTutor biography and OpenStax graph-theory references; both source pages were opened."
+        }
+      },
+      "limitations": [
+        "AI review; no human native-speaker review recorded.",
+        "Historical details were checked against MacTutor; no specialist biography review was requested.",
+        "Mathematical statements were checked for internal correctness and sourced; this is not a peer review of Euler’s original proof.",
+        "Local isolated build passed; full site rebuild, publication and live verification remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/euler/index.zh-tw.md": {
+      "source": "post/euler/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "9e9fc71e1874a5d3d3430579c69e6cd60354b4fb07dbb9de79a12117739b8f8a",
+      "translationHash": "3e7e41cb0f9da30a200441b857bcef5659ad97c0da6e651fb0f1ca1b780e675c",
+      "reviewKind": "ai",
+      "summary": "Reviewed the complete translation against the current Japanese article. Corrected the Euler trail/circuit condition, updated the eyesight chronology, removed an unsupported historical counterfactual, and cleaned a Markdown link embedded inside the Euler identity math expression. Added source links and the Euler identity article link in each locale.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared each locale with the Japanese source and corrected the eyesight chronology; toned down an unsupported counterfactual. The bridge text now distinguishes an open Euler trail from a closed Euler circuit."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Euler trail/circuit, vertex degree, Basel problem and historical terminology in all translations."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the Basel sum and Euler identity formulas and the odd-degree conditions. Closed route requires all even degrees; an open route requires 0 or 2 odd-degree vertices in a connected graph. Königsberg has four odd-degree vertices."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No programming samples. Both Mermaid diagrams were retained and rendered in each locale output."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked internal destination bundles/locales and linked the Euler identity heading in all locale pages. Added MacTutor biography and OpenStax graph-theory references; both source pages were opened."
+        }
+      },
+      "limitations": [
+        "AI review; no human native-speaker review recorded.",
+        "Historical details were checked against MacTutor; no specialist biography review was requested.",
+        "Mathematical statements were checked for internal correctness and sourced; this is not a peer review of Euler’s original proof.",
+        "Local isolated build passed; full site rebuild, publication and live verification remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    }
+  },
+  "build": {
+    "date": "2026-12-16",
+    "reviewer": "Codex (AI)",
+    "reviewKind": "ai",
+    "command": "hugo --contentDir <temporary content directory containing these five reviewed article bundles> --destination <temporary output> --minify --disableKinds home,section,taxonomy,term,RSS,sitemap,robotsTXT",
+    "hugoVersion": "0.139.0 extended windows/amd64",
+    "result": "success",
+    "generatedLocalizedArticlePages": 13,
+    "staticHtmlChecks": "All pages passed language, canonical, 14 unique hreflang and target, image-alt, duplicate-ID, and replacement-character checks.",
+    "evidence": "docs/translation-review/post/euler/render-2026-12-16.json",
+    "limitations": [
+      "Build contained five isolated article bundles; not a full production-site build.",
+      "No browser, assistive-technology, deployed-page, or post-publication review was performed."
+    ]
+  }
+}

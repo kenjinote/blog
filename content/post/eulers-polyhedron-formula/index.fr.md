@@ -10,6 +10,7 @@ tags:
   - "Géométrie"
   - "Euler"
   - "Polyèdre"
+lastmod: "2026-12-13"
 ---
 
 ## Introduction : L'un des Plus Beaux Théorèmes des Mathématiques
@@ -19,6 +20,8 @@ Dans le monde des mathématiques, il existe quelques formules magiques qui rév�
 La formule est tout simplement ceci :
 
 $$V - E + F = 2$$
+
+Pour une décomposition polyédrique finie d’une surface connexe, fermée et homéomorphe à la sphère (notamment un polyèdre convexe), on a $V-E+F=2$.
 
 Ici, chaque lettre représente un élément d'un polyèdre :
 - **$V$** (Vertices/Sommets) : Nombre de sommets
@@ -45,7 +48,7 @@ En effet, quel que soit le polyèdre régulier que nous choisissons, le résulta
 
 ## Une Démonstration Intuitive de la Formule d'Euler
 
-Pourquoi est-ce toujours égal à **$2$** ? Regardons une démonstration intuitive par le mathématicien français [Augustin-Louis Cauchy](https://kenji.blog/fr/p/cauchy/) (1811). Cette démonstration adopte une approche révolutionnaire en transformant un solide 3D en un "graphe plan".
+Pourquoi est-ce toujours égal à **$2$** ? Regardons une démonstration intuitive du mathématicien français [Augustin-Louis Cauchy](https://kenji.blog/fr/p/cauchy/). Il l’a présentée en février 1811 et l’article a été publié en 1813. La démonstration transforme un solide 3D en graphe plan.
 
 ### Étape 1 : Aplatir le Solide sur un Plan
 
@@ -89,16 +92,7 @@ flowchart TD
 
 ## Le Manuscrit Secret de [Descartes](https://kenji.blog/fr/p/descartes/) : Une Autre Histoire de Découverte
 
-En fait, environ un siècle avant la publication de ce théorème par Euler, le philosophe et mathématicien français [René Descartes](https://kenji.blog/fr/p/descartes/) avait atteint essentiellement le même résultat.
-[Descartes](https://kenji.blog/fr/p/descartes/) s'était concentré sur le concept de "défaut angulaire" aux sommets d'un polyèdre.
-La somme des angles se rejoignant en un seul sommet est de $360^\circ$ sur un plan, mais au sommet d'un solide, elle est toujours inférieure à $360^\circ$. Ce manque par rapport à $360^\circ$ est appelé le "défaut angulaire".
-
-[Descartes](https://kenji.blog/fr/p/descartes/) a découvert un théorème étonnant : "Si vous additionnez les défauts angulaires de tous les sommets, le total sera toujours de $720^\circ$ pour n'importe quel polyèdre."
-Exprimé sous forme de formule :
-
-$$ \sum (\text{Défaut angulaire}) = 720^\circ $$
-
-Ce théorème est mathématiquement parfaitement équivalent à la formule d'Euler $V - E + F = 2$. Cependant, [Descartes](https://kenji.blog/fr/p/descartes/) n'a jamais publié cette découverte, la gardant cachée dans un manuscrit crypté. Après sa mort, le manuscrit a été déchiffré par Leibniz mais n'est pas devenu largement connu. Par conséquent, cette grande propriété a été redécouverte par Euler et est passée à la postérité sous le nom de "Formule d'Euler".
+Descartes a étudié les défauts angulaires dans un manuscrit inédit, *Progymnasmata de solidorum elementis*, rédigé vers 1623. En 1676, Leibniz en a copié une partie à partir d’un manuscrit alors conservé par Claude Clerselier. L’ouvrage est resté inédit ; la copie a été retrouvée parmi les papiers de Leibniz et publiée en 1860. Pour les polyèdres convexes, la somme des défauts angulaires vaut $720^\circ$, ce qui équivaut à $V-E+F=2$. C’est un précurseur important, mais le manuscrit n’était pas chiffré et Leibniz ne l’a pas décrypté.
 
 ## La Naissance de la Topologie : "Géométrie de la Feuille de Caoutchouc"
 
@@ -113,6 +107,8 @@ Alors, qu'arrive-t-il à la valeur de $V - E + F$ dans le cas d'un polyèdre ave
 En fait, cette valeur change à mesure que le nombre de trous (genre : $g$) augmente.
 
 La formule générale se développe comme suit :
+
+Pour une surface connexe, fermée et orientable de genre $g$, la caractéristique d’Euler vaut $2-2g$.
 
 $$V - E + F = 2 - 2g$$
 
@@ -139,6 +135,8 @@ En généralisant les éléments d'un polyèdre, ils ont considéré la somme al
 
 $$ \chi = k_0 - k_1 + k_2 - k_3 + \dots + (-1)^n k_n $$
 
+Pour un complexe cellulaire fini, la formule d’Euler–Poincaré est la somme alternée du nombre de cellules, égale aussi à celle des nombres de Betti.
+
 Ici, $k_i$ représente le nombre d'éléments de dimension $i$.
 [Poincaré](https://kenji.blog/fr/p/poincare/) a prouvé que ce $\chi$ est profondément lié aux invariants topologiques appelés "Nombres de Betti".
 Intuitivement, le nombre de Betti $b_i$ représente "le nombre de trous de dimension $i$".
@@ -152,7 +150,7 @@ Cette découverte a prouvé que l'approche combinatoire consistant à "compter l
 Les concepts de topologie, qui ont commencé avec la simple équation $V - E + F = 2$, sont aujourd'hui appliqués au-delà des mathématiques dans divers domaines scientifiques.
 
 ### 1. Fullerènes ($C_{60}$) et Chimie
-Le "fullerène" est une molécule dans laquelle des atomes de carbone se lient en forme de ballon de football. Les chimistes ont utilisé le théorème d'Euler pour prouver théoriquement qu'il "est impossible de créer une molécule sphérique fermée sans 12 pentagones".
+Dans une cage de fullerène classique dont les faces sont uniquement des pentagones et des hexagones, avec trois arêtes à chaque sommet, la formule d’Euler implique qu’il y a exactement 12 pentagones.
 
 ### 2. Théorie des Réseaux et Théorie des Graphes
 La société moderne est remplie de "réseaux", tels que le routage internet et la conception de réseaux de transport. La formule d'Euler sert de base pour déterminer si ces réseaux peuvent être dessinés sur un plan sans se croiser. Elle est également indispensable pour prouver le "Théorème des quatre couleurs".
@@ -167,3 +165,10 @@ Récemment, l'analyse de la "forme" du big data utilisant des techniques topolog
 Une équation de soustraction et d'addition que même un enfant peut calculer part des solides de Platon, relie les tasses de café aux beignets, et atteint l'avant-garde de la science des données. C'est exactement le plus grand charme des mathématiques.
 
 Peu importe comment les formes des objets que nous voyons changent, il existe une "essence" qui ne change jamais. La formule des polyèdres d'Euler nous raconte ces belles vérités à travers plus de 300 ans d'histoire.
+
+## Références
+
+- [Cauchy, *Recherches sur les polyèdres* (English translation; read in 1811, published in 1813)](https://www.steelpillow.com/polyhedra/StelFacet/Cauchy1813EngTrans.pdf)
+- [Stanford Encyclopedia of Philosophy, “Descartes’ Mathematics”](https://plato.stanford.edu/archives/fall2022/entries/descartes-mathematics/) and [Bibliothèque nationale de France manuscript record](https://catalogue.bnf.fr/ark:/12148/cb12067962d)
+- [Allen Hatcher, *Algebraic Topology*](https://fanye.scholars.harvard.edu/sites/g/files/omnuum10216/files/fanye/files/algebraic_topology_by_allen_hatcher.pdf)
+- [Max Planck Institute, Euler’s formula and fullerenes](https://www2.fkf.mpg.de/andersen/fullerene/euler.html)

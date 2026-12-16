@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "article": "post/event-driven-architecture-message-queue-kafka-rabbitmq",
+  "source": "post/event-driven-architecture-message-queue-kafka-rabbitmq/index.md",
+  "sourceHash": "c2f89251ed031759baf97c1e83bf282281cf6556b39cc16de124f94a7e22f45f",
+  "status": "full_scope_ai_review_integrated_unpublished",
+  "updatedAt": "2026-12-16",
+  "reviewer": "Codex (AI)",
+  "translationsAvailable": [
+    "content/post/event-driven-architecture-message-queue-kafka-rabbitmq/index.en.md",
+    "content/post/event-driven-architecture-message-queue-kafka-rabbitmq/index.zh-cn.md",
+    "content/post/event-driven-architecture-message-queue-kafka-rabbitmq/index.es.md",
+    "content/post/event-driven-architecture-message-queue-kafka-rabbitmq/index.ko.md",
+    "content/post/event-driven-architecture-message-queue-kafka-rabbitmq/index.pt.md",
+    "content/post/event-driven-architecture-message-queue-kafka-rabbitmq/index.zh-tw.md",
+    "content/post/event-driven-architecture-message-queue-kafka-rabbitmq/index.hi.md",
+    "content/post/event-driven-architecture-message-queue-kafka-rabbitmq/index.fr.md",
+    "content/post/event-driven-architecture-message-queue-kafka-rabbitmq/index.de.md",
+    "content/post/event-driven-architecture-message-queue-kafka-rabbitmq/index.ar.md",
+    "content/post/event-driven-architecture-message-queue-kafka-rabbitmq/index.ru.md",
+    "content/post/event-driven-architecture-message-queue-kafka-rabbitmq/index.id.md"
+  ],
+  "translationsReviewed": [
+    "content/post/event-driven-architecture-message-queue-kafka-rabbitmq/index.en.md",
+    "content/post/event-driven-architecture-message-queue-kafka-rabbitmq/index.ar.md",
+    "content/post/event-driven-architecture-message-queue-kafka-rabbitmq/index.de.md",
+    "content/post/event-driven-architecture-message-queue-kafka-rabbitmq/index.es.md",
+    "content/post/event-driven-architecture-message-queue-kafka-rabbitmq/index.fr.md",
+    "content/post/event-driven-architecture-message-queue-kafka-rabbitmq/index.hi.md",
+    "content/post/event-driven-architecture-message-queue-kafka-rabbitmq/index.id.md",
+    "content/post/event-driven-architecture-message-queue-kafka-rabbitmq/index.ko.md",
+    "content/post/event-driven-architecture-message-queue-kafka-rabbitmq/index.pt.md",
+    "content/post/event-driven-architecture-message-queue-kafka-rabbitmq/index.ru.md",
+    "content/post/event-driven-architecture-message-queue-kafka-rabbitmq/index.zh-cn.md",
+    "content/post/event-driven-architecture-message-queue-kafka-rabbitmq/index.zh-tw.md"
+  ],
+  "reviewedTranslationCount": 12,
+  "remaining": [],
+  "partialWork": {
+    "scopeNote": "All 12 available translations were read in full, compared with the Japanese source, corrected where verified issues were found, and recorded against exact normalized source and translation hashes. Reviewer is AI (Codex); no unchecked edition is marked reviewed.",
+    "findings": "Resolved misleading or broken Kafka offset/throughput explanations, unsupported Event Sourcing replay claims, Outbox atomicity contradictions, Saga rollback wording, Kafka performance absolutes, tracing duplication/identity confusion, RabbitMQ ACK/redelivery oversimplification, and duplicated prose. All 12 localized editions are recorded as reviewed. The translated section hierarchy remains more expanded than the Japanese source; this is disclosed in each evidence limitation.",
+    "renderCheck": "Not run yet. Production multilingual build, site-wide validation, publication, and post-publication verification remain outstanding."
+  },
+  "translationsRead": [
+    "content/post/event-driven-architecture-message-queue-kafka-rabbitmq/index.en.md",
+    "content/post/event-driven-architecture-message-queue-kafka-rabbitmq/index.ar.md",
+    "content/post/event-driven-architecture-message-queue-kafka-rabbitmq/index.de.md",
+    "content/post/event-driven-architecture-message-queue-kafka-rabbitmq/index.es.md",
+    "content/post/event-driven-architecture-message-queue-kafka-rabbitmq/index.fr.md",
+    "content/post/event-driven-architecture-message-queue-kafka-rabbitmq/index.hi.md",
+    "content/post/event-driven-architecture-message-queue-kafka-rabbitmq/index.id.md",
+    "content/post/event-driven-architecture-message-queue-kafka-rabbitmq/index.ko.md",
+    "content/post/event-driven-architecture-message-queue-kafka-rabbitmq/index.pt.md",
+    "content/post/event-driven-architecture-message-queue-kafka-rabbitmq/index.ru.md",
+    "content/post/event-driven-architecture-message-queue-kafka-rabbitmq/index.zh-cn.md",
+    "content/post/event-driven-architecture-message-queue-kafka-rabbitmq/index.zh-tw.md"
+  ],
+  "reviewEvidence": "docs/translation-review/post/event-driven-architecture-message-queue-kafka-rabbitmq/review.json",
+  "buildEvidence": "docs/translation-review/post/event-driven-architecture-message-queue-kafka-rabbitmq/render-2026-12-16.json"
+}

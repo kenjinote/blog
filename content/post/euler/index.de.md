@@ -3,6 +3,7 @@ title: "Leonhard Euler: Der Gigant der Mathematik, sein Leben und seine Errungen
 description: "Leonhard Euler, einer der größten Mathematiker der Geschichte. Eine detaillierte Erklärung seines dramatischen Lebens und seiner unermesslichen Beiträge zu Mathematik, Physik und Astronomie."
 slug: "euler"
 date: "2026-09-20T19:10:00+09:00"
+lastmod: 2026-12-13
 image: "eyecatch.jpg"
 categories: ["mathematics", "biography"]
 tags: ["Euler", "Geschichte der Mathematik", "Genie", "Physik"]
@@ -20,7 +21,7 @@ Euler wurde am 15. April 1707 in Basel, Schweiz, geboren. Sein Vater, Paul Euler
 
 Eulers mathematisches Talent stach schon in früher Kindheit hervor. Nach seiner Immatrikulation an der Universität Basel studierte er zunächst Philosophie und Theologie, fiel aber bald Johann Bernoulli, dem jüngeren Bruder von Jacob, auf. Johann war zu dieser Zeit einer der größten Mathematiker Europas und erkannte sofort Eulers außergewöhnliches Talent.
 
-Dank Johann Bernoullis starker Überzeugungskraft erlaubte Paul seinem Sohn, anstelle der Theologie die Mathematik zu verfolgen. Dies war der Moment, in dem ein großer Gigant in der mathematischen Welt geboren wurde. Wäre er damals den Weg der Theologie weitergegangen, hätte sich die Entwicklung der modernen Wissenschaft und Technologie vielleicht um Jahrhunderte verzögert.
+Dank Johann Bernoullis starker Überzeugungskraft erlaubte Paul seinem Sohn, anstelle der Theologie die Mathematik zu verfolgen. Diese Entscheidung ermöglichte Euler, Mathematik zu seinem Lebenswerk zu machen.
 
 ## 2. Erfolg in St. Petersburg und Berlin
 
@@ -46,11 +47,11 @@ flowchart TD
 
 ## 3. Erblindung und außergewöhnliches Gedächtnis
 
-Ein wesentlicher Teil von Eulers Lebensgeschichte ist sein Kampf mit der nachlassenden Sehkraft. Um 1738 litt er an schwerem Fieber und verlor fast vollständig das Augenlicht auf seinem rechten Auge. Es wird jedoch berichtet, dass er dieses Unglück positiv sah und anmerkte, dass dies weniger Ablenkungen bedeuten würde und er sich besser auf die Mathematik konzentrieren könne.
+Euler zufolge begannen seine Sehprobleme 1738; in seinen Aufzeichnungen brachte er sie mit der Überanstrengung bei kartografischen Arbeiten in Verbindung. Bis 1740 hatte er auf dem rechten Auge den größten Teil seines Sehvermögens verloren.
 
-Tragischerweise verlor er nach seiner Rückkehr nach St. Petersburg im Jahr 1766 durch einen Grauen Star auch das Augenlicht auf dem linken Auge. Obwohl er völlig im Dunkeln tappte, nahm Eulers mathematische Produktivität nicht ab.
+Nach seiner Rückkehr nach St. Petersburg im Jahr 1766 verschlechterte eine Krankheit sein Sehvermögen stark. Eine Kataraktoperation im Jahr 1771 stellte es für einige Tage wieder her; danach erblindete er vollständig.
 
-Er besaß ein außergewöhnliches Gedächtnis und die Fähigkeit zum Kopfrechnen. Er merkte sich komplexe Formeln und riesige Mengen astronomischer Daten über die Umlaufbahnen von Mond und Sonne und diktierte sie seinen Schreibern, sodass er selbst nach seiner Erblindung fast wöchentlich neue Arbeiten verfassen konnte. Es heißt, dass die in dieser Zeit geschriebenen Arbeiten fast die Hälfte seines gesamten Werks ausmachen.
+Euler arbeitete mit Unterstützung seiner Söhne, Kollegen und Assistenten weiter, diskutierte Ideen und diktierte Manuskripte. Etwa die Hälfte seines Gesamtwerks entstand nach seiner Rückkehr nach St. Petersburg, als sein Sehvermögen stark eingeschränkt war.
 
 ## 4. Mathematische Errungenschaften, die die Geschichte veränderten
 
@@ -89,16 +90,16 @@ graph TD
     B -->|"Brücke 7"| D
 ```
 
-Er bewies mathematisch, dass für die Existenz eines Pfades, der jede Brücke genau einmal überquert (ein sogenannter Eulerweg), die Anzahl der Landmassen mit einer ungeraden Anzahl von angeschlossenen Brücken (ungerade Knoten) genau 0 oder 2 sein muss. Im Fall von Königsberg waren alle Landmassen ungerade Knoten, was bewies, dass die Aufgabe unmöglich war.
+In einem zusammenhängenden Graphen gibt es einen offenen Weg über jede Kante genau einmal genau dann, wenn 0 oder 2 Knoten ungeraden Grades vorliegen; ein geschlossener Weg zurück zum Start erfordert nur gerade Knotengrade. Alle vier Landmassen Königsbergs haben ungeraden Grad, daher ist weder ein offener noch ein geschlossener Weg möglich.
 
 Diese Entdeckung war bahnbrechend und legte den Grundstein für die moderne **[Graphentheorie](/de/p/graph-theory-dijkstra-a-star/)** und **Topologie**.
 
-### 4.3 Die Eulersche Identität
+### 4.3 [Eulersche Identität](/de/p/eulers-identity/)
 
 Oft als die „schönste Formel“ der Mathematik gepriesen, ist die **[Eulersche Identität](/de/p/eulers-identity/)**.
 
 $$
-e^{i\pi} + 1 = 0 \quad (\text{Eulersche Identität})
+e^{i\pi} + 1 = 0
 $$
 
 Diese kurze Gleichung verbindet auf elegante Weise fünf zutiefst wichtige mathematische Konstanten:
@@ -136,3 +137,8 @@ In den Mathe-Lehrbüchern, die wir heute studieren, ist Eulers Atem überall zu 
 [Leonhard Euler](https://kenji.blog/de/p/euler/) war nicht nur ein Rechengenie; er besaß eine außergewöhnliche Intuition und Einsicht, die es ihm ermöglichte, die wesentlichen Strukturen innerhalb komplexer Phänomene zu erkennen und sie als wunderschöne Formeln und Konzepte auszudrücken.
 
 Selbst in der verzweifelten Situation, sein Augenlicht zu verlieren, verlor Euler nie seine Leidenschaft für die Mathematik und flog mit unglaublichem Gedächtnis und Konzentration weiter durch das Universum des Geistes. Die wunderschönen Formeln und Theoreme, die er hinterlassen hat, werden für immer als intellektuelles Eigentum der Menschheit erstrahlen. Sein Leben lehrt uns, wie unglaublich kraftvoll und edel der menschliche Geist sein kann.
+
+## Ausgewählte Quellen
+
+- [Euler-Biografie, MacTutor History of Mathematics](https://mathshistory.st-andrews.ac.uk/Biographies/Euler/)
+- [Eulerkreise und Eulerwege, OpenStax](https://openstax.org/books/contemporary-mathematics/pages/12-5-euler-circuits)

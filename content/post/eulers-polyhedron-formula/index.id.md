@@ -10,6 +10,7 @@ tags:
   - "Geometri"
   - "Euler"
   - "Polyhedron"
+lastmod: "2026-12-13"
 ---
 
 ## Pendahuluan: Salah Satu Teorema Paling Indah dalam Matematika
@@ -19,6 +20,8 @@ Di dunia matematika, terdapat beberapa rumus ajaib yang mengungkapkan hubungan m
 Rumusnya sangat sederhana:
 
 $$V - E + F = 2$$
+
+Untuk dekomposisi polihedral berhingga dari permukaan terhubung dan tertutup yang homeomorfik dengan bola (khususnya polihedron konveks), berlaku $V-E+F=2$.
 
 Di sini, setiap huruf mewakili elemen dari sebuah polyhedron (bangun ruang):
 - **$V$** (Vertices): Jumlah titik sudut (verteks)
@@ -45,7 +48,7 @@ Memang benar, tidak peduli polyhedron beraturan mana yang kita pilih, hasilnya s
 
 ## Pembuktian Intuitif dari Rumus Euler
 
-Mengapa hasilnya selalu sama dengan **$2$**? Mari kita lihat pembuktian intuitif oleh matematikawan Prancis [Augustin-Louis Cauchy](https://kenji.blog/id/p/cauchy/) (1811). Bukti ini mengambil pendekatan revolusioner dengan mengubah bentuk padat 3D menjadi "graf planar".
+Mengapa hasilnya selalu sama dengan **$2$**? Mari kita lihat pembuktian intuitif dari matematikawan Prancis [Augustin-Louis Cauchy](https://kenji.blog/id/p/cauchy/). Ia mempresentasikannya pada Februari 1811 dan makalahnya terbit pada 1813. Bukti ini mengubah bangun 3D menjadi graf planar.
 
 ### Langkah 1: Meratakan Bangun Ruang ke Bidang Datar
 
@@ -89,16 +92,7 @@ flowchart TD
 
 ## Manuskrip Rahasia [Descartes](https://kenji.blog/id/p/descartes/): Kisah Penemuan Lain
 
-Sebenarnya, sekitar satu abad sebelum Euler menerbitkan teorema ini, filsuf dan matematikawan Prancis [René Descartes](https://kenji.blog/id/p/descartes/) telah mencapai teorema yang pada dasarnya sama.
-[Descartes](https://kenji.blog/id/p/descartes/) berfokus pada konsep "cacat sudut" (angular defect) pada titik-titik sudut sebuah polyhedron.
-Jumlah sudut yang bertemu pada satu titik sudut adalah $360^\circ$ pada bidang datar, tetapi pada titik sudut bangun ruang, jumlahnya selalu kurang dari $360^\circ$. Kekurangan dari $360^\circ$ ini disebut "cacat sudut".
-
-[Descartes](https://kenji.blog/id/p/descartes/) menemukan teorema yang luar biasa: "Jika Anda menjumlahkan cacat sudut dari semua titik sudut, hasilnya akan selalu $720^\circ$ untuk polyhedron apa pun."
-Dinyatakan dalam rumus, bentuknya seperti ini:
-
-$$ \sum (\text{Cacat sudut}) = 720^\circ $$
-
-Teorema ini secara matematis sepenuhnya setara dengan rumus Euler $V - E + F = 2$. Akan tetapi, [Descartes](https://kenji.blog/id/p/descartes/) tidak pernah menerbitkan penemuan ini dan menyembunyikannya dalam sebuah manuskrip terenkripsi. Setelah kematiannya, manuskrip tersebut diuraikan oleh Leibniz tetapi tidak dikenal secara luas. Akibatnya, sifat hebat ini ditemukan kembali oleh Euler dan tercatat dalam sejarah sebagai "Rumus Euler".
+Descartes membahas cacat sudut dalam manuskrip yang tidak diterbitkan, *Progymnasmata de solidorum elementis*, yang ditulis sekitar 1623. Pada 1676, Leibniz menyalin sebagian manuskrip yang saat itu disimpan Claude Clerselier. Karya itu tidak diterbitkan; salinannya ditemukan kembali di antara makalah Leibniz dan diterbitkan pada 1860. Pada polihedron konveks, jumlah cacat sudut adalah $720^\circ$, setara dengan $V-E+F=2$. Ini merupakan pendahulu penting, tetapi tidak tepat menyebut manuskrip itu terenkripsi atau mengatakan Leibniz menguraikannya.
 
 ## Kelahiran Topologi: "Geometri Lembaran Karet"
 
@@ -113,6 +107,8 @@ Lantas, apa yang terjadi pada nilai $V - E + F$ untuk polyhedron yang memiliki "
 Sebenarnya, nilai ini berubah seiring dengan bertambahnya jumlah lubang (genus: $g$).
 
 Rumus umumnya dikembangkan sebagai berikut:
+
+Pada permukaan terhubung, tertutup, dan berorientasi dengan genus $g$, karakteristik Euler adalah $2-2g$.
 
 $$V - E + F = 2 - 2g$$
 
@@ -138,6 +134,8 @@ Dari akhir abad ke-19 hingga abad ke-20, para matematikawan, termasuk [Henri Poi
 Dengan menggeneralisasi elemen-elemen dari polyhedron, mereka mempertimbangkan jumlah bolak-balik dari jumlah elemen dalam bentuk $n$-dimensi.
 
 $$ \chi = k_0 - k_1 + k_2 - k_3 + \dots + (-1)^n k_n $$
+
+Untuk kompleks sel berhingga, rumus Euler–Poincaré adalah jumlah sel berselang-seling dan juga sama dengan jumlah bilangan Betti berselang-seling.
 
 Di sini, $k_i$ mewakili jumlah elemen berdimensi $i$.
 [Poincaré](https://kenji.blog/id/p/poincare/) membuktikan bahwa nilai $\chi$ ini sangat terkait erat dengan invarian topologi yang disebut "Bilangan Betti".
@@ -167,3 +165,10 @@ Yang baru-baru ini mendapat perhatian dalam AI dan pembelajaran mesin adalah met
 Persamaan pengurangan dan penambahan yang bahkan dapat dihitung oleh seorang anak kecil bermula dari bangun ruang Platonis, menghubungkan cangkir kopi dan donat, hingga mencapai sains data mutakhir. Fakta inilah yang menjadi daya tarik terbesar dari matematika.
 
 Tidak peduli bagaimana bentuk benda-benda yang kita lihat setiap hari berubah, terdapat "esensi" yang tidak pernah berubah. Rumus polyhedron Euler menceritakan kebenaran indah tersebut melintasi sejarah lebih dari 300 tahun.
+
+## Sumber
+
+- [Cauchy, *Recherches sur les polyèdres* (English translation; read in 1811, published in 1813)](https://www.steelpillow.com/polyhedra/StelFacet/Cauchy1813EngTrans.pdf)
+- [Stanford Encyclopedia of Philosophy, “Descartes’ Mathematics”](https://plato.stanford.edu/archives/fall2022/entries/descartes-mathematics/) and [Bibliothèque nationale de France manuscript record](https://catalogue.bnf.fr/ark:/12148/cb12067962d)
+- [Allen Hatcher, *Algebraic Topology*](https://fanye.scholars.harvard.edu/sites/g/files/omnuum10216/files/fanye/files/algebraic_topology_by_allen_hatcher.pdf)
+- [Max Planck Institute, Euler’s formula and fullerenes](https://www2.fkf.mpg.de/andersen/fullerene/euler.html)

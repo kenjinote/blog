@@ -1,7 +1,8 @@
 ---
 title: "Mengapa Konsol Game Lama Dapat Direkreasi dengan Perangkat Lunak: Arsitektur Emulator — Interpreter, JIT Dynarec, Fastmem, dan Akurasi Siklus"
-description: "Bagaimana konsol silikon khusus seperti NES, SNES, PlayStation 2, dan GameCube dapat berjalan presisi hingga level bit pada prosesor x86-64 dan ARM64 modern? Dari Mesin Turing Universal hingga penalti prediksi percabangan, kompilasi dinamis JIT (Dynarec) dengan eliminasi flag mati, jebakan MMU Fastmem, dan sinkronisasi korutin akurat-siklus."
+description: "Gambaran umum emulasi konsol, mulai dari interpreter dan kompilasi ulang JIT hingga pemetaan memori dan sinkronisasi chip, termasuk kompromi antara akurasi, kompatibilitas, dan kinerja."
 slug: "emulator-architecture-interpreter-jit-dynamic-recompilation-cycle-accuracy"
+lastmod: "2026-12-12"
 date: "2026-10-14T12:00:00+09:00"
 image: "eyecatch.jpg"
 categories:
@@ -15,110 +16,199 @@ tags:
 math: true
 draft: false
 ---
+## 1. Dari silikon ke model: mesin Turing dan keadaan digital
 
-## 1. Dari Silikon ke Matematika: Mesin Turing Universal dan Isomorfisme FSM
+NES, SNES, PlayStation 2, dan GameCube menggabungkan CPU dengan memori dan chip khusus. Emulator meniru perilaku yang dapat diamati dari sistem tersebut agar perangkat lunak yang dibuat untuknya dapat dijalankan di komputer lain. Tingkat kompatibilitas dan ketepatan waktu bergantung pada implementasi.
 
-Nintendo Entertainment System (1983), Super Nintendo (1990), PlayStation 2 (2000), dan GameCube (2001) bukanlah komputer pribadi serbaguna, melainkan <strong>kumpulan sirkuit terpadu khusus (ASIC dan chip LSI kustom)</strong>. Namun saat ini, tanpa memiliki satu keping pun silikon asli tersebut, kita dapat menjalankan ROM game komersialnya di PC atau ponsel pintar berprosesor x86-64 maupun ARM64 dengan ketepatan mutlak hingga ke level bit. Disiplin rekayasa perangkat lunak yang memungkinkan keajaiban ini adalah <strong>emulasi perangkat keras (Hardware Emulation)</strong>.
+### 1.1 Mesin Turing universal dan komputabilitas
 
-Bagaimana sebuah program perangkat lunak pada arsitektur yang sama sekali berbeda dapat meniru perilaku fisik jutaan transistor dan osilator kristal? Landasan matematisnya berasal dari teorema paling fundamental dalam ilmu komputer yang dibuktikan oleh <strong>Alan Turing</strong> pada tahun 1936: <strong>Mesin Turing Universal (UTM)</strong>:
+Mesin Turing universal dapat menyimulasikan perhitungan mesin lain berdasarkan deskripsi mesin dan masukan. Alan Turing membahas model ini dalam makalah 1936 [“On Computable Numbers, with an Application to the Entscheidungsproblem”](https://cs.stanford.edu/people/trevisan/cs172-07/turing36.pdf). Secara skematis:
 
 $$U(\langle M \rangle, x) = M(x)$$
 
-Dipadukan dengan <strong>Tesis Church-Turing</strong>, persamaan ini membuktikan bahwa jika $M$ adalah perangkat keras fisik konsol, $\langle M \rangle$ adalah kode sumber emulator yang mengenkode aturan logika sirkuit $M$, dan $x$ adalah data ROM beserta input stik kendali, maka setiap komputer host Turing-complete $U$ yang menjalankan $\langle M \rangle$ pasti menghasilkan urutan status dan keluaran audiovisual $M(x)$ yang identik dengan konsol aslinya.
+Ini adalah hasil teoretis tentang komputabilitas, bukan bukti bahwa emulator tertentu mereproduksi seluruh perilaku perangkat keras atau selalu memenuhi batas waktu nyata.
 
-Dari sudut pandang rangkaian logika digital, setiap sirkuit digital sinkron yang digerakkan oleh detak мастер (CPU, PPU grafis, APU audio) secara matematis dapat direduksi menjadi <strong>Mesin Status Hingga Deterministik (Deterministic Finite State Machine, FSM)</strong>. Misalkan $S_t \in \mathcal{S}$ adalah vektor status keseluruhan yang mencakup semua register, flag, VRAM, dan WRAM pada siklus detak diskrit $t$, serta $I_t \in \mathcal{I}$ adalah vektor input eksternal. Di antara siklus $t$ dan $t+1$, jaringan gerbang logika kombinasional menghitung dua fungsi matematika murni:
+### 1.2 Rangkaian digital sebagai sistem keadaan
 
-$$S_{t+1} = \delta(S_t, I_t), \qquad O_t = \lambda(S_t, I_t)$$
+Model digital abstrak dapat menggambarkan logika sinkron melalui keadaan, masukan, aturan transisi, dan keluaran. Jika $S_t$ adalah keadaan pada langkah $t$ dan $I_t$ adalah masukan, kita dapat menulis:
 
-di mana $\delta$ adalah fungsi transisi status dan $\lambda$ adalah fungsi keluaran yang menghasilkan piksel RGB serta sampel audio PCM. Aljabar Boolean yang diwujudkan secara fisik oleh tegangan listrik ($0\,\text{V}$ dan $3,3\,\text{V}/5\,\text{V}$) pada transistor CMOS <strong>isomorfik secara matematis</strong> dengan operasi bitwise (`&`, `|`, `^`, `~`, `<<`) yang dieksekusi CPU host pada variabel `uint32_t` dan `uint64_t`.
+$$S_{t+1} = \delta(S_t, I_t)$$
+$$O_t = \lambda(S_t, I_t)$$
 
-Oleh karena itu, tantangan terbesar dalam emulasi bukanlah *komputabilitas*, melainkan <strong>kompleksitas komputasi di bawah tenggat waktu nyata (Real-Time) yang ketat</strong>. Pada Super Nintendo NTSC dengan kristal master $21,477272\,\text{MHz}$, satu bingkai (frame) terdiri dari $262$ garis pindai (scanline) yang masing-masing berdurasi $1364$ siklus master:
+Model ini menjelaskan logika diskret. Model tersebut tidak dengan sendirinya mencakup tegangan listrik, penundaan fisik, atau semua detail pewaktuan chip.
 
-$$f_{\text{frame}} = \frac{21.477.272\,\text{Hz}}{262 \times 1364} \approx 60,0988\,\text{Hz} \implies T_{\text{frame}} \approx 16,639\,\text{ms}$$
+### 1.3 Ketepatan waktu nyata
 
-Pada perangkat keras fisik, jutaan gerbang logika mengevaluasi $\delta(S_t, I_t)$ <strong>secara paralel spasial</strong> pada setiap nanodetik, sedangkan emulator harus melakukan serialisasi paralelisme masif tersebut menjadi aliran instruksi sekuensial dan menyelesaikan seluruh $357.368$ siklus bingkai dalam waktu <strong>kurang dari $16,639\,\text{milidetik}$</strong>.
+Sebagai perkiraan, frekuensi master NTSC SNES sekitar $21.477272\,\text{MHz}$. Perhitungan sederhana dengan 262 baris dan 1364 siklus master per baris menghasilkan sekitar 60,1 bingkai per detik, atau 16,64 ms per bingkai. Mode video, baris tambahan, DMA, dan domain clock independen membuat jadwal nyata lebih rumit. Emulator juga harus memperhitungkan penjadwalan, audio, dan buffering di komputer host.
 
 ---
 
-## 2. Dasar Emulasi CPU: Dari Interpreter Switch hingga Rekompilasi Dinamis (JIT / Dynarec)
+## 2. Dasar emulasi CPU: interpreter dan kompilasi JIT
 
-### 2.1 Interpreter Switch Klasik dan Penalti Prediksi Percabangan
+### 2.1 Interpreter switch
 
-Cara paling lugas untuk mengemulasikan CPU tamu (Guest) adalah meniru siklus <strong>Fetch $\to$ Decode $\to$ Execute</strong> di dalam perulangan `while` yang memuat pernyataan `switch (opcode)` berukuran besar.
+Interpreter sederhana mengambil instruksi tamu, mendekode opcode, lalu menjalankan handler yang sesuai di dalam loop `while` dan `switch`. Contoh C berikut hanya ilustrasi; sebagian besar instruksi dan sinkronisasi bus dihilangkan.
 
-Meskipun sederhana, struktur ini mengalami hambatan mikroarsitektur yang parah pada CPU superskalar modern: seluruh blok `switch` dikompilasi menjadi satu instruksi lompatan tidak langsung (`jmp *[rax + rdx*8]`). Karena opcode tamu terus berubah secara dinamis, <strong>prediktor percabangan tidak langsung (BTB)</strong> pada CPU host terus-menerus salah menebak target lompatan, memaksa pengosongan (flush) pipa instruksi 14–20 tahap dan membuang puluhan siklus pada setiap instruksi. Teknik <strong>Direct Threaded Code</strong> menggunakan ekstensi alamat label (`goto *dispatch_table[opcode]`) menyebarkan lompatan tidak langsung ke akhir setiap handler opcode, namun masih menyisakan beban dekode satu per satu.
+```c
+void cpu_run_timeslice(CPUState *cpu) {
+    while (cpu->cycles_remaining > 0) {
+        uint8_t opcode = bus_read8(cpu, cpu->pc++);
+        switch (opcode) {
+        case 0xA9: /* LDA #imm */
+            cpu->a = bus_read8(cpu, cpu->pc++);
+            cpu->flag_z = (cpu->a == 0);
+            cpu->flag_n = (cpu->a & 0x80) != 0;
+            cpu->cycles_remaining -= 2;
+            break;
+        case 0x4C: /* JMP abs */
+            cpu->pc = bus_read16(cpu, cpu->pc);
+            cpu->cycles_remaining -= 3;
+            break;
+        default:
+            cpu_raise_illegal_opcode(cpu, opcode);
+            return;
+        }
+    }
+}
+```
 
-### 2.2 Translasi Biner Dinamis (JIT / Dynarec) dan Eliminasi Flag Mati
+Biaya interpreter ditentukan compiler, host, instruksi tamu, dan cara akses memori. Karena itu, tidak ada satu angka biaya atau penalti cabang yang berlaku untuk semua emulator.
 
-Untuk menembus batas performa tersebut, emulator modern berkinerja tinggi (<strong>Dolphin</strong>, <strong>PCSX2</strong>, <strong>RPCS3</strong>, <strong>QEMU TCG</strong>, <strong>Apple Rosetta 2</strong>) menerapkan <strong>kompilasi Just-In-Time / Rekompilasi Dinamis (Dynarec)</strong>: menerjemahkan satu <strong>blok dasar (Basic Block)</strong> kode mesin tamu sekaligus menjadi kode mesin asli host (x86-64 / ARM64) saat runtime dan mengeksekusinya langsung dari cache kode.
+### 2.2 Threaded code
+
+Pada compiler yang mendukungnya, direct threaded code dapat memakai alamat label dan `goto` tak langsung untuk memilih handler. Teknik ini mengubah bentuk dispatch, tetapi tetap bergantung pada compiler dan arsitektur, serta tidak menghapus biaya decode dan sinkronisasi.
+
+### 2.3 JIT dan blok dasar
+
+Dynamic binary translation (DBT/JIT) menerjemahkan blok dasar kode tamu menjadi kode host saat program berjalan. Banyak sistem menggunakan representasi antara, tetapi arsitektur tahap, strategi cache, serta optimasinya berbeda-beda.
 
 ```mermaid
 flowchart TD
-    G["Blok Dasar Kode Mesin Tamu (MIPS / PowerPC / 65816)"] --> L["1. Pengangkatan ke SSA IR (Instruction Lifting)<br/>Dekomposisi opcode tamu menjadi representasi menengah bebas-arsitektur"]
-    L --> O["2. Tahap Optimasi IR (Optimization Passes)<br/>Propagasi konstanta dan eliminasi flag mati (Dead-Flag Elision)"]
-    O --> R["3. Alokasi Register (Register Allocation)<br/>Pemetaan Linear Scan dari register tamu ke register fisik CPU host"]
-    R --> E["4. Emisi Kode & Perantaian Blok (Block Chaining)<br/>Penulisan ke memori eksekusi dan penambalan langsung lompatan jmp asli"]
-    E --> X["5. Eksekusi Asli Berkecepatan Penuh pada CPU Host<br/>Jebakan proteksi halaman menangkap kode pemodifikasi-diri (SMC)"]
+    G["Instruksi tamu"] --> D["Dekode dan bentuk blok"]
+    D --> I["Representasi antara, jika dipakai"]
+    I --> O["Optimasi yang aman untuk sistem"]
+    O --> N["Emisi kode host dan cache"]
+    N --> X["Eksekusi; invalidasi saat kode berubah"]
 ```
 
-Optimasi utama pada mesin Dynarec meliputi:
-1. <strong>Eliminasi Flag Mati (Dead-Flag Elision)</strong>: Instruksi aritmetika tamu selalu memperbarui flag status (Z, N, C, V), padahal sebagian besar langsung ditimpa oleh instruksi berikutnya tanpa pernah dibaca. Melalui analisis keaktifan (Liveness Analysis) mundur pada IR SSA, JIT mampu membuang lebih dari $80\,\%$ perhitungan flag yang sia-sia.
-2. <strong>Alokasi Register Fisik</strong>: Algoritma Linear Scan menempatkan register tamu yang paling sering dipakai langsung di dalam register perangkat keras CPU host, menghilangkan akses baca/tulis berulang ke struktur `CPUState` di RAM.
-3. <strong>Perantaian Blok (Block Chaining)</strong>: Ketika blok terkompilasi A melompat ke blok terkompilasi B, JIT menambal instruksi `jmp` di akhir blok A agar langsung menuju alamat memori asli blok B tanpa kembali ke perulangan dispatcher C++.
-4. <strong>Deteksi Kode Pemodifikasi-Diri (SMC)</strong>: Saat game menulis ulang kodenya sendiri di RAM, emulator menangkap penulisan tersebut melalui mask perangkat lunak atau proteksi halaman baca-saja (`mprotect` / `VirtualProtect`) dan segera membatalkan (invalidate) blok JIT yang usang.
-
-| Kriteria Evaluasi | Interpreter Switch | Interpreter Threaded | Rekompilator Dinamis (JIT / Dynarec) |
-| :--- | :--- | :--- | :--- |
-| <strong>Biaya per Instruksi Tamu</strong> | $20 \sim 80+$ instruksi host | $12 \sim 35$ instruksi host | <strong>$1 \sim 4$ instruksi asli host</strong> |
-| <strong>Prediksi Percabangan</strong> | Sangat buruk (satu titik macet BTB) | Sedang (lompatan tersebar) | <strong>Sangat baik (lompatan langsung & chaining)</strong> |
-| <strong>Eliminasi Flag Mati</strong> | Mustahil (tanpa konteks antar-opcode) | Sangat terbatas | <strong>Lengkap (analisis global pada SSA IR)</strong> |
-| <strong>Kompleksitas & Portabilitas</strong> | Sangat mudah, C/Rust standar portabel | Butuh ekstensi kompiler | <strong>Sangat tinggi (butuh backend tiap arsitektur)</strong> |
-| <strong>Kendali Akurasi Siklus</strong> | Sangat mudah (bisa berhenti tiap siklus) | Mudah | <strong>Sulit (siklus dihitung per batas blok)</strong> |
-
----
-
-## 3. Bus Memori dan Fastmem: Membajak MMU Perangkat Keras Host
-
-Pada konsol game, CPU mengendalikan chip video, audio, dan DMA dengan membaca serta menulis ke register <strong>Memory-Mapped I/O (MMIO)</strong>. Memeriksa setiap akses memori dengan percabangan `if-else` perangkat lunak untuk membedakan RAM dan MMIO akan menghancurkan kecepatan JIT.
-
-Teknik <strong>Fastmem</strong> mengatasi masalah ini dengan memanfaatkan Unit Manajemen Memori (MMU) perangkat keras dari sistem operasi host 64-bit:
-1. Emulator memesan ruang memori virtual berdampingan di ruang alamat 64-bit host sebesar seluruh ruang alamat tamu (misalnya <strong>$4\,\text{GB}$ melalui `mmap` / `VirtualAlloc`</strong> untuk konsol 32-bit) dan menyimpan pointer dasarnya di satu register host (`rbx`).
-2. Area RAM fisik beserta cerminannya dipetakan dengan izin baca dan tulis (`PROT_READ | PROT_WRITE`).
-3. Semua halaman yang mewakili <strong>register perangkat keras MMIO</strong> sengaja diatur tanpa izin akses (<strong>`PROT_NONE` / `PAGE_NOACCESS`</strong>).
-
-Dengan demikian, kompiler JIT dapat menerjemahkan setiap pembacaan memori tamu menjadi <strong>satu instruksi mesin asli tunggal</strong>:
+Contoh flag aritmetika: implementasi harus menghasilkan flag yang sama dengan CPU tamu. Jika flag tertentu tidak dibaca sebelum ditimpa, compiler dapat menghapus perhitungan tersebut bila analisis dan semantik instruksi menjaminnya. Penghematan bergantung pada kode dan desain JIT; persentase tetap tidak dapat diasumsikan.
 
 ```nasm
-; rbx = basis arena virtual 4 GB, edi = alamat tamu 32-bit
-mov eax, dword ptr [rbx + rdi]   ; Translasi alamat & baca dalam 1 instruksi!
+; Skema konseptual: hasil dan flag tamu harus tetap sesuai
+add eax, ecx
+; hitung atau tunda flag tamu sesuai kebutuhan berikutnya
 ```
 
-* <strong>Jalur Cepat ($99,9\,\%$ akses RAM biasa)</strong>: MMU dan TLB fisik prosesor host menyelesaikan pembacaan dalam 3–4 siklus dengan beban perangkat lunak nol.
-* <strong>Jalur Lambat ($0,1\,\%$ akses MMIO)</strong>: Saat menyentuh halaman `PROT_NONE`, MMU host langsung memicu page fault perangkat keras (`SIGSEGV` di POSIX atau eksepsi ter-vektor `STATUS_ACCESS_VIOLATION` di Windows). Penangan sinyal emulator menangkap jebakan tersebut, mendekode instruksi, memanggil fungsi C++ `mmio_read/write()`, mengisi register tujuan, dan memajukan penunjuk instruksi `RIP`.
+### 2.4 Cache kode dan instruksi yang berubah
+
+JIT dapat menyimpan nilai sementara di register host atau menghubungkan blok hasil kompilasi. Perilaku ini bergantung pada backend dan kebijakan runtime. Kode tamu yang menulis ke halaman berisi kode dapat memerlukan invalidasi cache; mekanisme yang dipakai berbeda-beda. Perangkat keras tamu dan host juga dapat memiliki aturan konsistensi cache yang berbeda.
+
+### 2.5 Perbandingan pendekatan
+
+| Aspek | Interpreter | Threaded interpreter | JIT/DBT |
+|---|---|---|---|
+| Dispatch | Loop dan pemilih opcode | Dispatch melalui label, jika didukung | Kode host untuk blok yang diterjemahkan |
+| Portabilitas | Dapat memakai C standar | Bergantung ekstensi compiler | Membutuhkan backend atau runtime yang sesuai |
+| Optimasi lintas instruksi | Biasanya terbatas | Bergantung implementasi | Dapat dilakukan pada blok atau cakupan yang lebih luas |
+| Ketepatan waktu | Kontrol granular mungkin lebih mudah | Bergantung desain | Batas blok dapat memengaruhi granularitas sinkronisasi |
 
 ---
 
-## 4. Akurasi Siklus (Cycle Accuracy) dan Sinkronisasi Korutin Multi-Chip
+## 3. Bus memori, MMIO, dan Fastmem
 
-Mengapa mendiang arsitek emulator legendaris <strong>Near (byuu)</strong> pernah menyatakan bahwa <strong>mengemulasikan Super Nintendo berkecepatan $3,58\,\text{MHz}$ dengan akurasi siklus 100% membutuhkan CPU desktop modern berkecepatan $3\,\text{GHz}$</strong>?
+### 3.1 Peta memori dan perangkat
 
-Emulator lawas <strong>berbasis scanline</strong> menjalankan CPU selama satu garis penuh ($228$ siklus) terlebih dahulu, baru kemudian menyuruh PPU menggambar seluruh 256 piksel garis tersebut sekaligus. Namun, banyak game memodifikasi register grafis (palet warna, guliran layar, atau matriks Mode 7) <strong>tepat di tengah penggambaran garis pindai (Mid-Scanline)</strong> melalui CPU atau HDMA. Tanpa sinkronisasi tepat pada siklus pikselnya, tampilan akan rusak atau macet.
+CPU konsol dapat membaca RAM serta register perangkat yang dipetakan ke alamat memori (MMIO). Bus mengarahkan akses ke komponen yang tepat; sebuah alamat tidak selalu menunjuk ke byte RAM biasa. Contoh skematis:
 
-```mermaid
-flowchart TD
-    subgraph Inaccurate["Emulasi Berbasis Scanline (Cepat tetapi gagal pada efek raster tengah-baris)"]
-        S1["1. CPU mengeksekusi 228 siklus sekaligus<br/>(mengubah register palet pada siklus ke-112)"] --> S2["2. PPU merender seluruh 256 piksel baris sesudahnya<br/>(keliru menerapkan palet baru sejak piksel ke-0!)"]
-    end
-
-    subgraph CycleAcc["Sinkronisasi Korutin Akurat-Siklus (Cycle-Accurate Catch-up)"]
-        C1["1. CPU berjalan tepat hingga siklus t = 112<br/>lalu menulis ke register MMIO palet PPU"] --> C2["2. Beralih seketika ke korutin PPU<br/>PPU mengejar waktu (Catch-up) merender piksel 0 hingga 111"]
-        C2 --> C3["3. Palet baru diterapkan tepat pada siklus t = 112<br/>PPU merender piksel 112 hingga 255 tanpa cacat sedikit pun"]
-    end
+```c
+uint8_t bus_read8(CPUState *cpu, uint32_t address) {
+    if (is_ram(address)) return ram_read(address);
+    if (is_mmio(address)) return device_read(address);
+    return handle_unmapped_read(address);
+}
 ```
 
-Dalam emulator akurat-siklus seperti <strong>bsnes / higan / Ares</strong>, CPU, PPU, SMP, dan DSP berjalan sebagai <strong>korutin kooperatif ruang pengguna (`libco`)</strong> yang independen. Setiap kali sebuah chip melakukan aksi yang dapat diamati chip lain, `co_switch()` mengalihkan konteks hanya dalam ~10 instruksi assembly agar chip target mengejar (Catch-up) waktu detak master saat itu.
+Detail seperti alamat cermin, ukuran akses, efek samping register, dan waktu akses bergantung pada konsol.
 
-Selain itu, rekayasa emulasi modern juga menjawab tiga tantangan mutakhir:
-* <strong>Floating-Point Non-IEEE-754</strong>: Emotion Engine dan unit vektor PS2 tidak mengenal `Inf` maupun `NaN` serta langsung mengubah angka denormal menjadi nol, sehingga PCSX2 harus menerapkan masking dan penjepitan SIMD agar fisika game tidak meledak.
-* <strong>Run-Ahead untuk Eliminasi Latensi Input</strong>: Dengan menghitung $N$ bingkai ke depan secara diam-diam di latar belakang menggunakan penyimpanan status (Savestates) super cepat di RAM, emulator melompati penundaan buffer internal game dan memberikan respons yang bahkan lebih cepat daripada konsol asli di TV tabung (CRT).
-* <strong>FPGA dan Pelestarian Warisan Digital</strong>: Bersama rekreasi gerbang logika berbasis <strong>FPGA (MiSTer)</strong> dalam Verilog/VHDL, kode sumber emulator presisi berfungsi sebagai <strong>dokumentasi perangkat keras yang dapat dieksekusi</strong>, menyelamatkan sejarah seni interaktif manusia dari kerusakan fisik chip silikon abad ke-20 yang tak terhindarkan.
+### 3.3 Semantik perangkat
+
+Pembacaan atau penulisan MMIO dapat menghapus flag, memulai DMA, atau mengubah keadaan perangkat; itu bukan akses byte biasa. Emulator perlu mengikuti dokumentasi dan hasil pengujian saat menangani efek tersebut.
+
+### 3.2 Fastmem
+
+Fastmem adalah keluarga teknik yang menggunakan pemetaan alamat host untuk mengurangi pemeriksaan perangkat lunak pada akses tertentu. Penerapan dapat memetakan sebagian RAM, memakai tabel, atau memakai mekanisme proteksi dan penanganan fault. Tidak semua emulator memesan ruang virtual sebesar 4 GB, dan halaman MMIO tidak selalu ditangani dengan cara yang sama.
+
+```nasm
+; Skema saja: aman hanya jika pemetaan dan pemeriksaan alamat telah disiapkan
+mov eax, dword ptr [rbx + rdi]
+```
+
+Akses cepat tetap melibatkan translasi alamat dan cache prosesor. Jika akses memicu fault, handler perlu mengidentifikasi instruksi dan operasi, lalu menjalankan semantik perangkat yang benar. Desain ini memiliki batasan platform dan keamanan memori.
+
+---
+
+## 4. Sinkronisasi chip dan ketepatan siklus
+
+### 4.1 Domain clock SNES
+
+SNES memiliki CPU utama, PPU, subsistem audio, DMA, dan komponen lain dengan hubungan clock tertentu. Emulator dapat menyelaraskan komponen pada instruksi, event, scanline, atau granularitas yang lebih halus. Pilihan tersebut merupakan kompromi implementasi.
+
+### 4.2 Efek raster
+
+Game dapat mengubah register video ketika frame sedang dirender. Jika model emulator memperbarui layar dalam potongan besar, perubahan di tengah baris mungkin perlu dimodelkan secara khusus agar keluaran sesuai perangkat. Waktu dan detail efek bergantung pada register dan game.
+
+```mermaid
+flowchart LR
+    A["CPU menulis register video"] --> B["Sinkronkan perangkat terkait"]
+    B --> C["Terapkan perubahan pada titik model yang sesuai"]
+    C --> D["Render sisa keluaran"]
+```
+
+### 4.3 Event dan coroutine
+
+Sebagian emulator memakai event, scheduler, atau coroutine untuk mengoordinasikan perangkat. `libco` merupakan salah satu pustaka coroutine yang digunakan proyek tertentu; implementasi lain memiliki desain berbeda. Panggilan seperti `co_switch()` bukan ukuran biaya tetap untuk semua platform.
+
+### 4.4 Penjadwalan dan perpindahan konteks
+
+Scheduler menentukan kapan CPU tamu dan perangkat lain berjalan. Ukuran potongan waktu yang dipilih memengaruhi respons terhadap event; tidak ada satu granularitas yang cocok untuk semua konsol dan game. Coroutine adalah salah satu cara mengatur alur, bukan jaminan akurasi dengan sendirinya.
+
+Near menjelaskan kompromi akurasi dan kinerja dalam tulisan [Ars Technica tahun 2011](https://arstechnica.com/gaming/2011/08/accuracy-takes-power-one-mans-3ghz-quest-to-build-a-perfect-snes-emulator/). Angka yang dilaporkan di sana menggambarkan perangkat lunak dan beban kerja pada masa itu, bukan syarat universal.
+
+---
+
+## 5. Perilaku numerik dan Run-Ahead
+
+### 5.1 Floating point PlayStation 2
+
+Emotion Engine dan vector unit PlayStation 2 memiliki perilaku numerik yang perlu diteliti ketika kompatibilitas akurat dibutuhkan. Perilaku kasus khusus dan implementasi emulasi dapat berbeda antarunit serta versi perangkat lunak. Jangan mengasumsikan bahwa semua nilai khusus IEEE 754 diperlakukan sama tanpa merujuk spesifikasi dan pengujian.
+
+### 5.2 Run-Ahead
+
+Run-Ahead menjalankan simulasi ke depan dan memakai state save untuk mengurangi sebagian latensi permainan, jika game, emulator, dan konfigurasi memungkinkan. Ini dapat menambah beban CPU dan tidak selalu memperbaiki latensi; hasilnya tergantung buffering game dan sistem.
+
+Secara sederhana, prediksi untuk dua langkah dapat ditulis:
+
+$$S'_{T-1} = \delta(S_{T-2}, I_{\text{new}}), \quad S'_T = \delta(S'_{T-1}, I_{\text{new}})$$
+
+Persamaan ini hanya skema. Implementasi nyata perlu menyimpan dan memulihkan state, serta menangani efek samping.
+
+---
+
+## 6. FPGA dan pelestarian digital
+
+### 6.1 Emulasi perangkat lunak dan FPGA
+
+Emulator perangkat lunak memodelkan perilaku sistem dengan kode yang dijalankan CPU host. FPGA dapat dikonfigurasi untuk merealisasikan logika digital paralel, tetapi kesetiaan hasil bergantung pada desain inti, dokumentasi, dan pengujian. FPGA bukan jaminan otomatis bahwa setiap perilaku perangkat asli telah direproduksi.
+
+### 6.2 Kode sebagai dokumentasi teknis
+
+Kode emulator, pengujian, rekaman perilaku, dan dokumentasi perangkat keras dapat membantu pelestarian sistem digital. Semuanya perlu dipelihara dan dibandingkan dengan bukti yang tersedia; kode saja tidak menjamin pelestarian lengkap.
+
+### 6.3 Referensi teknis
+
+- [Makalah Alan Turing (1936)](https://cs.stanford.edu/people/trevisan/cs172-07/turing36.pdf)
+- [Dolphin Emulator](https://dolphin-emu.org/)
+- [Dokumentasi konfigurasi PCSX2](https://pcsx2.net/docs/)
+- [Near tentang akurasi emulasi SNES](https://arstechnica.com/gaming/2011/08/accuracy-takes-power-one-mans-3ghz-quest-to-build-a-perfect-snes-emulator/)
+- [libco](https://github.com/ares-emulator/libco)
+- [RetroArch: Latensi dan Run-Ahead](https://docs.libretro.com/guides/runahead/)

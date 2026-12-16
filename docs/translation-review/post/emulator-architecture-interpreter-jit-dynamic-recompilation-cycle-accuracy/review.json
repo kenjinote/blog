@@ -1,0 +1,495 @@
+{
+  "version": 1,
+  "article": "post/emulator-architecture-interpreter-jit-dynamic-recompilation-cycle-accuracy",
+  "reviewer": "Codex (AI)",
+  "reviewedAt": "2026-12-13",
+  "source": "post/emulator-architecture-interpreter-jit-dynamic-recompilation-cycle-accuracy/index.ja.md",
+  "sourceHash": "c29af27579a5c43959914407f6c35e81daccc94ac7d451828394576549964cb2",
+  "translations": [
+    "en",
+    "ar",
+    "de",
+    "es",
+    "fr",
+    "hi",
+    "id",
+    "ko",
+    "pt",
+    "ru",
+    "zh-cn",
+    "zh-tw"
+  ],
+  "reviews": {
+    "post/emulator-architecture-interpreter-jit-dynamic-recompilation-cycle-accuracy/index.fr.md": {
+      "source": "post/emulator-architecture-interpreter-jit-dynamic-recompilation-cycle-accuracy/index.ja.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "c29af27579a5c43959914407f6c35e81daccc94ac7d451828394576549964cb2",
+      "translationHash": "e17b94faad2038479f16dfef5fdb5db903a8fa7aa671a5dfc1ec982bb5d97449",
+      "reviewKind": "ai",
+      "summary": "Compared the full French article with the current Japanese source, aligned all six chapters and twenty subsections, and corrected omissions and unsupported claims about interpreter performance, Fastmem, SNES timing, PS2 floating-point behavior, coroutine cost, Run-Ahead, and preservation. Added or clarified translated code and diagrams.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the article’s six chapters and all twenty subsections with the Japanese source. The earlier French text lacked major sections and included material overclaims; the revised translation now covers the full structure and scopes engineering behavior to each implementation."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Turing machine, finite-state machine, interpreter, direct-threaded code, JIT/DBT, SSA, dead-flag elision, self-modifying code, MMIO, software TLB, Fastmem, cycle accuracy, coroutine, Run-Ahead and FPGA usage in context."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the universal-machine relation, state-transition/output functions, qualified SNES frame-rate estimate, device clock statements, and Run-Ahead state recurrence. Timing numbers are presented as estimates or implementation-dependent where appropriate."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Reviewed the switch-interpreter and direct-threaded examples, the schematic guest-memory dispatch and Fastmem access, and both Mermaid diagrams. The French examples are explicitly labeled as abbreviated or schematic where they are not complete compilable programs."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Validated all internal kenji.blog post targets in the French file against repository bundles. Added/retained links to Turing’s paper, Ertl and Gregg, Ars Technica, SNESdev, Near’s Air Strike Patrol discussion, libco, PS2TEK, PCSX2 and Libretro. Near, Libretro, PS2TEK and libco pages were opened; SNESdev’s timing page was unavailable to direct fetch, but its search result confirmed 1364-master-clock normal scanlines and a short-scanline exception."
+        }
+      },
+      "limitations": [
+        "AI review only; no human native-speaker review is recorded.",
+        "This French entry does not review the other eleven translations; they remain unreviewed until checked individually.",
+        "Fastmem, JIT and cycle-accuracy details vary by emulator and host platform; the article describes common approaches rather than one universal implementation.",
+        "The SNESdev timing page could not be opened directly by the browsing tool; its indexed result was checked.",
+        "The isolated Hugo build passed; full-site build, publication and live-page verification remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/emulator-architecture-interpreter-jit-dynamic-recompilation-cycle-accuracy/index.ar.md": {
+      "source": "post/emulator-architecture-interpreter-jit-dynamic-recompilation-cycle-accuracy/index.ja.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "c29af27579a5c43959914407f6c35e81daccc94ac7d451828394576549964cb2",
+      "translationHash": "caf6df04f7166e9494704231ea35b73a08a750aedf69b04601e9ff474111da91",
+      "reviewKind": "ai",
+      "summary": "Compared the complete Arabic article with the Japanese source, aligned all six chapters and twenty subsections, and corrected overstatements about emulator compatibility, frame timing, Fastmem, coroutine cost and Run-Ahead. Added the omitted DBT, memory, device-timing, FPGA and preservation sections, plus code examples and diagrams.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all six chapters and twenty subsections with the Japanese source. Rebuilt the abbreviated four-chapter translation so the full article scope is represented; corrected claims that emulation is bit-perfect and that Run-Ahead always beats original hardware."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Arabic terminology for hardware emulation, finite-state machine, interpreter, direct-threaded code, JIT/DBT, SSA, MMIO, TLB, Fastmem, cycle accuracy, coroutine, Run-Ahead and FPGA. Replaced a misleading Arabic rendering of emulation with محاكاة."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the universal-machine relation, state transition/output functions, qualified SNES frame estimate, clock-domain explanation and Run-Ahead state recurrence. The 1364-master-cycle line is described as the usual case with exceptions, not a fixed length for every scanline."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Reviewed Switch and direct-threaded C examples, schematic memory dispatch, Fastmem assembly sketch and both Mermaid diagrams. Examples that are not complete programs are explicitly labeled as illustrative."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked internal kenji.blog post targets; none are present in this article. Added/retained references to Turing’s paper, Ertl and Gregg, Ars Technica, SNESdev timing, Near’s Air Strike Patrol article, libco, PS2TEK, PCSX2 and Libretro. Near, Libretro, PS2TEK and libco pages were opened. SNESdev direct fetch failed, but its indexed result confirms 1364-clock normal scanlines and a short-line exception."
+        }
+      },
+      "limitations": [
+        "AI review only; no human native-speaker review is recorded.",
+        "The other ten translations remain unreviewed and are not represented as current by this entry.",
+        "JIT, Fastmem and cycle timing vary by emulator and host; statements describe common approaches with implementation-dependent caveats.",
+        "The SNESdev timing page was unavailable to direct browser fetch; its indexed result was checked.",
+        "The isolated Hugo build passed; a full-site build, publication and live-page verification remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/emulator-architecture-interpreter-jit-dynamic-recompilation-cycle-accuracy/index.es.md": {
+      "source": "post/emulator-architecture-interpreter-jit-dynamic-recompilation-cycle-accuracy/index.ja.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "c29af27579a5c43959914407f6c35e81daccc94ac7d451828394576549964cb2",
+      "translationHash": "8301809120fddc1345ab624811b6572cb824792848ebcb6d3c7ebe26ceff42a9",
+      "reviewKind": "ai",
+      "summary": "Compared the complete Spanish article with the Japanese source. Restored the universal-machine and state-transition equations, added the missing technique comparison table, and clarified the illustrative Run-Ahead recurrence and discarded intermediate output. Checked all six chapters and twenty subsections, terminology, code examples, diagrams, and references.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full Spanish text with all six source chapters and twenty subsections. Restored missing equations and the CPU/memory/synchronization comparison table; confirmed that the translated technical claims remain qualified where behavior depends on the emulator or host."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Spanish usage for máquina de Turing universal, máquina de estados finitos, intérprete, threaded code, JIT/DBT, SSA, Fastmem, MMIO, sincronización por ciclos, corrutinas, Run-Ahead and FPGA."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the universal-machine equation, state transition and output functions, SNES nominal clock/frame-rate estimate, and Run-Ahead two-frame recurrence against the Japanese source. The SNES timing figures are explicitly approximate; generated HTML contains the equation output."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all eight fenced blocks, including the C interpreter and bus sketches, direct-threaded example, NASM flag/Fastmem examples, and two Mermaid diagrams. Reduced examples are labeled illustrative or schematic where applicable; the rendered page contains both diagrams."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all nine external reference destinations and their linked topics with the Japanese source; the Turing paper reference is included. No internal post links occur in the Spanish article. Generated HTML has one canonical and 14 hreflang entries; the multilingual validator passed for all 143 pages in the isolated build."
+        }
+      },
+      "limitations": [
+        "AI review only; no human native-speaker or emulator-specialist review is recorded.",
+        "This entry covers only the Spanish translation of this article; the other ten translations remain unreviewed.",
+        "JIT, Fastmem, hardware timing and floating-point behavior vary by implementation; examples and summaries do not describe every emulator.",
+        "The isolated minified Hugo build and multilingual validator passed. A full-site build, publication and live-page verification remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/emulator-architecture-interpreter-jit-dynamic-recompilation-cycle-accuracy/index.ko.md": {
+      "source": "post/emulator-architecture-interpreter-jit-dynamic-recompilation-cycle-accuracy/index.ja.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "c29af27579a5c43959914407f6c35e81daccc94ac7d451828394576549964cb2",
+      "translationHash": "13cb16c01776ecaf41a8df4dd8d5634f801bc9182fa5f71cfc45a731b95f2038",
+      "reviewKind": "ai",
+      "summary": "Compared the complete Korean article with the Japanese source. Restored the universal-machine and state-transition equations, added the missing technique comparison table, and clarified the illustrative Run-Ahead recurrence and intermediate output handling. Checked all six chapters and twenty subsections, technical terms, code, diagrams and references.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full Korean article with all six source chapters and twenty subsections. Added the missing formulas and CPU/memory/synchronization comparison table; checked that claims about emulation fidelity and implementation-dependent behavior remain qualified."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Korean terminology for universal Turing machine, finite-state machine, interpreter, threaded code, JIT/DBT, SSA, Fastmem, MMIO, cycle accuracy, coroutine, Run-Ahead and FPGA."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the universal-machine relation, state transition/output equations, approximate SNES frame estimate and Run-Ahead two-frame recurrence against the Japanese source. The added formulas are rendered in the isolated Hugo output."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all eight fenced blocks, including interpreter and memory C examples, threaded dispatch, NASM examples, and both Mermaid diagrams. Explanatory code remains marked as abbreviated or schematic; generated HTML contains both diagrams."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all nine external link targets and linked topics with the Japanese source, including Turing, Ertl/Gregg, SNES timing, Near, PS2TEK, PCSX2 and Libretro references; no internal post links occur. Isolated build output has one canonical and 14 hreflang links; multilingual validation passed across 143 pages."
+        }
+      },
+      "limitations": [
+        "AI review only; no human native-speaker or emulator-specialist review is recorded.",
+        "This record covers only the Korean translation of this article; the other ten translations remain unreviewed.",
+        "Emulator performance and hardware behavior vary by software, host and implementation; examples are explanatory rather than universal specifications.",
+        "The isolated minified Hugo build and multilingual validator passed. Full-site build, publication and live-page verification remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/emulator-architecture-interpreter-jit-dynamic-recompilation-cycle-accuracy/index.zh-cn.md": {
+      "source": "post/emulator-architecture-interpreter-jit-dynamic-recompilation-cycle-accuracy/index.ja.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "c29af27579a5c43959914407f6c35e81daccc94ac7d451828394576549964cb2",
+      "translationHash": "6872f71a5d6c3ceedaa7e29dfe82accf9f8ab34d15856e1887c201bcc5fcaff8",
+      "reviewKind": "ai",
+      "summary": "Compared the complete Simplified Chinese article with the Japanese source. Qualified the PS2 floating-point example, added the missing Run-Ahead state recurrence and technique comparison table, and restored the Turing paper reference. Checked all six chapters and twenty subsections, formulas, code, diagrams and links.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all six chapters and twenty subsections with the Japanese source. Restored the missing CPU/memory/synchronization comparison table and the Run-Ahead recurrence; the translation retains implementation-dependent caveats."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Simplified Chinese terms for universal Turing machine, finite-state machine, interpreter, threaded code, JIT/DBT, SSA, Fastmem, MMIO, cycle accuracy, coroutine, Run-Ahead and FPGA."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the universal-machine relation, state transition/output functions, SNES frame-rate estimate and Run-Ahead recurrence. Corrected the PS2 exponent-pattern phrasing to avoid implying one universal EE/VU format."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all eight fenced blocks including the interpreter, threaded dispatch, DBT diagrams, flag examples, memory dispatch, Fastmem and scanline synchronization diagram. The isolated minified Hugo output contains both Mermaid diagrams and formulas."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all nine external destinations and linked topics with the Japanese source and restored the Turing paper link; no internal post links occur. Isolated output has one canonical and 14 hreflang links; multilingual validation passed across 143 pages."
+        }
+      },
+      "limitations": [
+        "AI review only; no human native-speaker or emulator-specialist review is recorded.",
+        "This record covers only the Simplified Chinese translation; the other ten translations remain unreviewed.",
+        "PS2, JIT, Fastmem and device-timing behavior varies by unit, instruction and implementation; the text uses qualified examples.",
+        "The isolated minified Hugo build and multilingual validator passed. Full-site build, publication and live-page verification remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/emulator-architecture-interpreter-jit-dynamic-recompilation-cycle-accuracy/index.en.md": {
+      "source": "post/emulator-architecture-interpreter-jit-dynamic-recompilation-cycle-accuracy/index.ja.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "c29af27579a5c43959914407f6c35e81daccc94ac7d451828394576549964cb2",
+      "translationHash": "776ae62267c659eb322beb5faf58ba15d9daac6dde5ec6123304ea7761f8cc40",
+      "reviewKind": "ai",
+      "summary": "Compared the complete English translation with the Japanese source. Removed unsupported numerical performance claims and invented Rosetta hardware details; rewrote JIT block/register handling, self-modifying code, Fastmem and SNES timing/synchronization as implementation-dependent. Checked all six chapters and twenty subsections, equations, code, diagrams and references.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all six chapters and twenty subsections with the Japanese source. Corrected unsupported assertions about universal JIT mechanisms, one-instruction Fastmem, once-only MMIO faults, fixed cycle costs, scanline races, and Rosetta 2."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked English usage for universal Turing machine, finite-state machine, interpreter, direct-threaded code, JIT/DBT, SSA, dead-flag elision, SMC, software TLB, Fastmem, MMIO, cycle timing, coroutines, Run-Ahead and FPGA."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the universal-machine relation, state transition/output functions, SNES frame-rate estimate, clock figures and Run-Ahead recurrence. The frame-rate calculation is explicitly approximate; unsupported fixed instruction and switching-cost figures were removed."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Reviewed all eight fenced blocks: interpreter and computed-goto C examples, JIT flag-elision sketches, illustrative MMIO dispatch and Fastmem assembly, and two Mermaid diagrams. Incomplete code is labeled schematic; removed the claim that every MMIO access faults at most once."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked all 11 unique external destinations against the article topics. Opened Turing, Ertl/Gregg, Ars Technica, Apple Rosetta, PS2TEK, PCSX2, Near Air Strike Patrol, libco, and Libretro; Apple Developer loaded, while SNESdev direct fetch was unavailable and its indexed timing result was checked. There are no internal post links. Isolated output has one canonical and 14 hreflang links; multilingual validation passed for 143 pages."
+        }
+      },
+      "limitations": [
+        "AI review only; no human native-speaker or emulator-specialist review is recorded.",
+        "This entry covers only the English translation of this article; six other translations remain unreviewed.",
+        "The SNESdev timing page could not be fetched directly; its indexed result and prior timing evidence were checked.",
+        "JIT, Fastmem and hardware timing vary by guest, host, operating system and emulator design; this translation describes common approaches rather than one universal implementation.",
+        "The isolated minified Hugo build and multilingual validator passed. A full-site build, publication and live-page verification remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/emulator-architecture-interpreter-jit-dynamic-recompilation-cycle-accuracy/index.de.md": {
+      "source": "post/emulator-architecture-interpreter-jit-dynamic-recompilation-cycle-accuracy/index.ja.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "c29af27579a5c43959914407f6c35e81daccc94ac7d451828394576549964cb2",
+      "translationHash": "63806ddfe1b391ee9e71ae409290f64fe323d493bf12b8c1b35f9c98ea1d6242",
+      "reviewKind": "ai",
+      "summary": "Rebuilt the abbreviated German translation to cover the Japanese source in all six chapters and twenty subsections. Removed unsupported bit-perfect, fixed-cost, Fastmem, 228-cycle scanline, PS2 floating-point, Run-Ahead and coroutine claims. Added source-aligned formulas, code examples, diagrams and comparison table.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the German article with all six source chapters and twenty subsections. Restored omitted CPU interpreter, DBT, memory, SNES device timing, FPGA and preservation material; the former four-chapter translation is now complete in structure."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked German usage for universelle Turingmaschine, endliche Zustandsmaschine, Interpreter, Threaded Code, JIT/DBT, SSA, MMIO, Fastmem, Zyklusgenauigkeit, Coroutinen, Run-Ahead and FPGA."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the universal-machine equation, state-transition and output functions, qualified SNES frame estimate and Run-Ahead recurrence. SNES scanline timing is described as 1364 clocks in many lines with exceptions, not a fixed 228-cycle line."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Reviewed all eight fenced blocks: Switch interpreter, schematic GCC/Clang computed-goto, JIT flag-elision sketches, MMIO dispatch, Fastmem access and two Mermaid diagrams. Incomplete code and diagrams are labeled as schematic."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked all nine external references against their topics in the Japanese source: Turing, Ertl/Gregg, Ars Technica, SNESdev, Near, libco, PS2TEK, PCSX2 and Libretro. No internal post links occur. The isolated page renders as de with one canonical, 14 hreflang links and two Mermaid diagrams; multilingual validation passed for 143 pages."
+        }
+      },
+      "limitations": [
+        "AI review only; no human native-speaker or emulator-specialist review is recorded.",
+        "This record covers only the German translation; five other translations remain unreviewed.",
+        "The SNESdev timing page could not be fetched directly by the browser tool; its indexed result and earlier timing evidence were checked.",
+        "The isolated minified Hugo build and multilingual validator passed. A full-site build, publication and live-page verification remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/emulator-architecture-interpreter-jit-dynamic-recompilation-cycle-accuracy/index.hi.md": {
+      "source": "post/emulator-architecture-interpreter-jit-dynamic-recompilation-cycle-accuracy/index.ja.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "c29af27579a5c43959914407f6c35e81daccc94ac7d451828394576549964cb2",
+      "translationHash": "55d1bc0af79b87118a5cef7a11f87e426fda016de7b5299e30d69a14d3eaff6b",
+      "reviewKind": "ai",
+      "summary": "Rebuilt the abbreviated Hindi translation to cover all six source chapters and twenty subsections. Removed the bit-perfect, fixed branch-cost, 228-cycle scanline, universal 4 GB Fastmem, fixed performance-percentage, fixed coroutine-cost, and Run-Ahead-superiority claims. Added source-aligned formulas, examples, diagrams and a comparison table.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the Hindi article against all six Japanese source chapters and twenty subsections. Restored CPU interpreter, JIT, memory, SNES device timing, FPGA and preservation topics; expanded the previous four-chapter version."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Hindi and standard technical usage for universal Turing machine, finite-state machine, interpreter, threaded code, JIT/DBT, SSA, MMIO, Fastmem, cycle accuracy, coroutine, Run-Ahead and FPGA."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the universal-machine relation, state transition/output functions, approximate SNES frame-rate figures and two-frame Run-Ahead recurrence. Scanline timing is stated as 1364 master clocks for many lines with exceptions, not 228 cycles for each line."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Reviewed all eight fenced blocks: Switch and computed-goto C examples, JIT flag-elision sketches, MMIO dispatch, Fastmem assembly and two Mermaid diagrams. Abbreviated examples are labeled schematic."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all nine external reference URLs with the Japanese source: Turing, Ertl/Gregg, Ars Technica, SNESdev, Near, libco, PS2TEK, PCSX2 and Libretro. No internal post links occur. Isolated output renders as hi with one canonical, 14 hreflang links and two Mermaid diagrams; multilingual validation passed for 143 pages."
+        }
+      },
+      "limitations": [
+        "AI review only; no human native-speaker or emulator-specialist review is recorded.",
+        "This record covers only the Hindi translation; four other translations remain unreviewed.",
+        "The SNESdev timing page could not be fetched directly by the browser tool; its indexed result and previously checked timing evidence were used.",
+        "The isolated minified Hugo build and multilingual validator passed. A full-site build, publication and live-page verification remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/emulator-architecture-interpreter-jit-dynamic-recompilation-cycle-accuracy/index.pt.md": {
+      "source": "post/emulator-architecture-interpreter-jit-dynamic-recompilation-cycle-accuracy/index.ja.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "c29af27579a5c43959914407f6c35e81daccc94ac7d451828394576549964cb2",
+      "translationHash": "e2bdb3ace2c0a98d094f85a491f7d825779dc9ea077f2a4136a419fee838e5bf",
+      "reviewKind": "ai",
+      "summary": "Rebuilt the abbreviated Portuguese translation to match the source in all six chapters and twenty subsections. Removed bit-perfect claims and unsupported branch, Fastmem, 228-cycle scanline, fixed coroutine-cost and Run-Ahead-superiority claims. Added source-aligned formulas, examples, diagrams and comparison table.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the Portuguese article against all six Japanese source chapters and twenty subsections. Restored interpreter, JIT, memory, SNES timing, FPGA and preservation sections; expanded the previous four-chapter version."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Portuguese and standard technical usage for máquina de Turing universal, máquina de estados finitos, interpretador, threaded code, JIT/DBT, SSA, MMIO, Fastmem, precisão de ciclo, corrotina, Run-Ahead and FPGA."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the universal-machine relation, state transition/output functions, approximate SNES frame estimate, independent audio clock and Run-Ahead recurrence. Scanline timing is qualified as 1364 master clocks for many lines with exceptions, not 228 cycles per line."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Reviewed all eight fenced blocks: Switch and computed-goto C examples, JIT flag-elision sketches, MMIO dispatch, Fastmem assembly and two Mermaid diagrams. Reduced examples are labeled schematic."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all nine external links with their source topics: Turing, Ertl/Gregg, Ars Technica, SNESdev, Near, libco, PS2TEK, PCSX2 and Libretro. No internal post links occur. The isolated output renders as pt with one canonical, 14 hreflang links and two Mermaid diagrams; multilingual validation passed for 143 pages."
+        }
+      },
+      "limitations": [
+        "AI review only; no human native-speaker or emulator-specialist review is recorded.",
+        "This record covers only the Portuguese translation; three other translations remain unreviewed.",
+        "The SNESdev timing page could not be fetched directly by the browser tool; its indexed result and earlier timing evidence were checked.",
+        "The isolated minified Hugo build and multilingual validator passed. A full-site build, publication and live-page verification remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/emulator-architecture-interpreter-jit-dynamic-recompilation-cycle-accuracy/index.ru.md": {
+      "source": "post/emulator-architecture-interpreter-jit-dynamic-recompilation-cycle-accuracy/index.ja.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "c29af27579a5c43959914407f6c35e81daccc94ac7d451828394576549964cb2",
+      "translationHash": "c794a828d1e02015cce06daf9a7c8d602d993a69b1daa3c76013b3b38c532b36",
+      "reviewKind": "ai",
+      "summary": "Reviewed the complete Russian article against all six Japanese source chapters and twenty subsections. Replaced unsupported fixed costs and timing claims in interpreter/JIT, Fastmem, SNES synchronization, PS2 floating point and Run-Ahead with scoped explanations.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all six chapters and twenty subsections with the Japanese source; restored the complete CPU, memory, synchronization, numerical behavior and preservation discussion."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Russian terms for interpreter, threaded code, JIT/DBT, SSA, MMIO, Fastmem, cycle accuracy, coroutine, Run-Ahead and FPGA."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the universal-machine and state-transition equations, qualified SNES timing estimates and the Run-Ahead recurrence. Removed fixed timing claims."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Reviewed eight code and diagram blocks, including interpreter, threaded dispatch, JIT, Fastmem, MMIO and synchronization. Examples are schematic, not drop-in emulator code."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the article references for Turing, emulator projects, SNES timing and synchronization. Rendered route has lang=ru, one canonical, 14 hreflang and two Mermaid diagrams; isolated build and 143-page multilingual validation passed."
+        }
+      },
+      "limitations": [
+        "AI-only translation review; no native-language reviewer or emulator hardware specialist confirmed the wording.",
+        "Performance and timing examples are schematic and implementation-dependent; illustrative code is not a complete or tested emulator.",
+        "Review evidence covers this Japanese and translation file revision; it does not certify future source updates or a live deployment.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/emulator-architecture-interpreter-jit-dynamic-recompilation-cycle-accuracy/index.id.md": {
+      "source": "post/emulator-architecture-interpreter-jit-dynamic-recompilation-cycle-accuracy/index.ja.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "c29af27579a5c43959914407f6c35e81daccc94ac7d451828394576549964cb2",
+      "translationHash": "770cf000ab3e30ab3474664bf375cf9be3cc62a95d3df2d14f14c4aa1f42b6fe",
+      "reviewKind": "ai",
+      "summary": "Rebuilt the Indonesian translation to cover the full Japanese article across six chapters and twenty subsections. Removed unsupported claims about bit-perfect emulation, fixed branch and instruction costs, universal 4 GB Fastmem, fixed SNES line timing, coroutine cost, PS2 floating point and Run-Ahead. Added scoped models, examples, diagrams, comparison and references.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all six chapters and twenty subsections with the Japanese source; restored material on interpreter dispatch, JIT, device memory semantics, SNES synchronization, numerical behavior, FPGA and preservation."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Indonesian usage for interpreter, threaded code, JIT/DBT, blok dasar, Fastmem, MMIO, sinkronisasi, floating point, Run-Ahead, FPGA and coroutine."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the universal-machine and state-transition equations, qualified SNES frame-rate estimate, and described Run-Ahead recurrence as schematic. Removed unsupported fixed-cycle claims."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Reviewed all six fenced blocks: switch interpreter, JIT flow, flag sketch, MMIO dispatch, Fastmem access and synchronization diagram. Code is explicitly illustrative and not a complete emulator."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked six external destinations for Turing, Dolphin, PCSX2, the Near/Ars Technica account, libco and RetroArch Run-Ahead. No internal article links occur. Rendered route has lang=id, one canonical, 14 hreflang, two Mermaid diagrams; isolated Hugo build and 143-page multilingual validation passed."
+        }
+      },
+      "limitations": [
+        "AI-only translation review; no native-language reviewer or emulator hardware specialist confirmed the wording.",
+        "Performance and timing examples are schematic and implementation-dependent; illustrative code is not a complete or tested emulator.",
+        "Review evidence covers this Japanese and translation file revision; it does not certify future source updates or a live deployment.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/emulator-architecture-interpreter-jit-dynamic-recompilation-cycle-accuracy/index.zh-tw.md": {
+      "source": "post/emulator-architecture-interpreter-jit-dynamic-recompilation-cycle-accuracy/index.ja.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "c29af27579a5c43959914407f6c35e81daccc94ac7d451828394576549964cb2",
+      "translationHash": "999acf9054d6a723491a3cc1c05c38bc2b3c0860242149fec5084dfcf0c01769",
+      "reviewKind": "ai",
+      "summary": "重整繁體中文譯文，使其涵蓋日文原文的六章與二十個小節。修正位元完全一致、固定分支成本、通用 4 GB Fastmem、固定 SNES 掃描線時序、協程成本、PS2 浮點數和 Run-Ahead 等缺乏根據的說法，並補上模型、程式範例、圖表、比較與參考資料。",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "逐章對照日文原文的六章和二十個小節，補足直譯器、JIT、裝置記憶體語意、SNES 同步、數值行為、FPGA 與保存等內容。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "檢查直譯器、threaded code、JIT/DBT、基本區塊、Fastmem、MMIO、同步、浮點數、Run-Ahead、FPGA 和 coroutine 等繁體中文術語。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "檢查通用圖靈機與狀態轉移公式，將 SNES 幀率標為估算，並把 Run-Ahead 遞迴式說明為示意。移除沒有根據的固定週期數。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "檢查六個程式碼區塊：switch 直譯器、JIT 流程圖、旗標示意、MMIO 分派、Fastmem 存取及同步圖。已說明程式碼僅供示意，並非完整模擬器。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "檢查圖靈論文、Dolphin、PCSX2、Near/Ars Technica、libco 和 RetroArch Run-Ahead 六個外部連結。沒有站內文章連結。渲染頁面 lang=zh-tw、canonical 一個、hreflang 14 個、Mermaid 圖兩個；Hugo 單篇建置及 143 頁多語檢查通過。"
+        }
+      },
+      "limitations": [
+        "AI-only translation review; no native-language reviewer or emulator hardware specialist confirmed the wording.",
+        "Performance and timing examples are schematic and implementation-dependent; illustrative code is not a complete or tested emulator.",
+        "Review evidence covers this Japanese and translation file revision; it does not certify future source updates or a live deployment.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    }
+  },
+  "build": {
+    "date": "2026-12-16",
+    "reviewer": "Codex (AI)",
+    "reviewKind": "ai",
+    "command": "hugo --contentDir <temporary content directory containing these five reviewed article bundles> --destination <temporary output> --minify --disableKinds home,section,taxonomy,term,RSS,sitemap,robotsTXT",
+    "hugoVersion": "0.139.0 extended windows/amd64",
+    "result": "success",
+    "generatedLocalizedArticlePages": 13,
+    "staticHtmlChecks": "All pages passed language, canonical, 14 unique hreflang and target, image-alt, duplicate-ID, and replacement-character checks.",
+    "evidence": "docs/translation-review/post/emulator-architecture-interpreter-jit-dynamic-recompilation-cycle-accuracy/render-2026-12-16.json",
+    "limitations": [
+      "Build contained five isolated article bundles; not a full production-site build.",
+      "No browser, assistive-technology, deployed-page, or post-publication review was performed."
+    ]
+  }
+}

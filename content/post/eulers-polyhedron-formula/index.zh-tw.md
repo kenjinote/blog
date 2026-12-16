@@ -10,6 +10,7 @@ tags:
   - "幾何學"
   - "尤拉"
   - "多面體"
+lastmod: "2026-12-13"
 ---
 
 ## 引言：數學中最美的定理之一
@@ -19,6 +20,8 @@ tags:
 這個公式非常簡單：
 
 $$V - E + F = 2$$
+
+對於與球面同胚的連通閉曲面上的有限多面體剖分（特別是凸多面體），有 $V-E+F=2$。
 
 在這裡，每個字母代表多面體的一個元素：
 - **$V$** (Vertices)：頂點的數量
@@ -45,7 +48,7 @@ $$V - E + F = 2$$
 
 ## 尤拉公式的直觀證明
 
-為什麼結果總是 **$2$** 呢？讓我們來看看法國數學家[奧古斯丁-路易·柯西](https://kenji.blog/zh-tw/p/cauchy/)（[Augustin-Louis Cauchy](https://kenji.blog/zh-tw/p/cauchy/)）在1811年提出的直觀證明。這個證明採用了一種突破性的方法，將三維立體轉換為「二維平面上的圖」。
+為什麼結果總是 **$2$** 呢？讓我們看看法國數學家[奧古斯丁-路易·柯西](https://kenji.blog/zh-tw/p/cauchy/)的直觀證明。柯西於1811年2月宣讀了這項證明，論文於1813年發表。證明將三維立體轉化為平面圖。
 
 ### 步驟1：將立體壓平到平面上
 
@@ -89,16 +92,7 @@ flowchart TD
 
 ## 笛卡兒的秘密手稿：另一個發現的故事
 
-其實，在尤拉發表這個定理的大約一個世紀前，法國哲學家兼數學家[勒內·笛卡兒](https://kenji.blog/zh-tw/p/descartes/)（[René Descartes](https://kenji.blog/zh-tw/p/descartes/)）就已經得出了本質上相同的定理。
-笛卡兒關注的是多面體頂點處的「角虧」概念。
-匯聚在單一頂點處的所有面的角度總和，在平面上是 $360^\circ$，但在立體的頂點上總是小於 $360^\circ$。與 $360^\circ$ 相比所缺少的這一部份被稱為「角虧」。
-
-笛卡兒發現了一個驚人的定理：「如果將所有頂點的角虧加起來，任何多面體的總和永遠是 $720^\circ$。」
-用數學公式表示如下：
-
-$$ \sum (\text{角虧}) = 720^\circ $$
-
-這個定理在數學上與尤拉公式 $V - E + F = 2$ 是完全等價的。然而，笛卡兒從未公開發表這一發現，而是將其隱藏在一份加密的手稿中。他去世後，這份手稿被萊布尼茲破譯，但並未被廣泛知曉。因此，這一偉大的性質後來由尤拉重新發現，並以「尤拉公式」之名載入史冊。
+笛卡兒在約1623年寫成的未刊手稿《Progymnasmata de solidorum elementis》中討論了角虧。1676年，萊布尼茲從當時由克洛德·克萊爾瑟利耶保管的手稿中抄錄了部分內容。該著作當時未出版；這份抄本後來在萊布尼茲的遺稿中重新發現，並於1860年出版。對於凸多面體，角虧總和為 $720^\circ$，這與 $V-E+F=2$ 等價。這是重要的先行成果，但稱手稿經過加密或萊布尼茲曾將其破譯並不準確。
 
 ## 拓樸學的誕生：「橡皮帶幾何學」
 
@@ -113,6 +107,8 @@ $$ \sum (\text{角虧}) = 720^\circ $$
 事實上，隨著洞的數量（虧格：$g$）增加，這個值也會隨之改變。
 
 一般的公式被擴展為如下形式：
+
+對於虧格為 $g$ 的連通、閉、可定向曲面，尤拉示性數為 $2-2g$。
 
 $$V - E + F = 2 - 2g$$
 
@@ -139,6 +135,8 @@ flowchart LR
 
 $$ \chi = k_0 - k_1 + k_2 - k_3 + \dots + (-1)^n k_n $$
 
+對於有限胞腔複形，尤拉–龐加萊公式是胞腔數的交錯和，也等於貝蒂數的交錯和。
+
 這裡，$k_i$ 代表 $i$ 維元素的數量。
 龐加萊證明了這個 $\chi$ 與被稱為「貝蒂數（Betti numbers）」的拓樸不變量密切相關。
 直觀地說，貝蒂數 $b_i$ 代表了「 $i$ 維洞的數量」。
@@ -152,7 +150,7 @@ $$ \chi = b_0 - b_1 + b_2 - b_3 + \dots $$
 始於 $V - E + F = 2$ 這一簡單公式的拓樸學概念，如今已超越了數學的範疇，被廣泛應用於各種科學領域。
 
 ### 1. 富勒烯（ $C_{60}$ ）與化學
-「富勒烯」是一種碳原子結合成足球形狀的分子。化學家們利用尤拉定理，在理論上證明了「如果沒有12個五邊形，就不可能製造出閉合的球狀分子」這一事實。
+對於經典富勒烯籠狀結構，若其面僅由五邊形和六邊形組成且每個頂點連接三條邊，則由尤拉公式可得五邊形恰有12個。
 
 ### 2. 網絡理論與圖論
 現代社會充滿了各種「網絡」，如網際網路路由和交通網絡設計。尤拉公式是判斷這些網絡能否在平面上不交叉地繪製出來的基礎。同時，它在「[四色定理](https://kenji.blog/zh-tw/p/four-color-theorem/)」的證明中也是不可或缺的。
@@ -167,3 +165,10 @@ $$ \chi = b_0 - b_1 + b_2 - b_3 + \dots $$
 這個連小學生都會算的加減法公式，從柏拉圖立體出發，連接了咖啡杯與甜甜圈，並最終觸及了最前沿的資料科學。這一事實，正是數學這門學科最大的魅力所在。
 
 無論我們日常所見物體的形狀如何改變，總存在著某種絕不改變的「本質」。[尤拉多面體定理](https://kenji.blog/zh-tw/p/eulers-polyhedron-formula/)，跨越了300多年的時光，正向我們訴說著這樣美麗的真理。
+
+## 參考資料
+
+- [Cauchy, *Recherches sur les polyèdres* (English translation; read in 1811, published in 1813)](https://www.steelpillow.com/polyhedra/StelFacet/Cauchy1813EngTrans.pdf)
+- [Stanford Encyclopedia of Philosophy, “Descartes’ Mathematics”](https://plato.stanford.edu/archives/fall2022/entries/descartes-mathematics/) and [Bibliothèque nationale de France manuscript record](https://catalogue.bnf.fr/ark:/12148/cb12067962d)
+- [Allen Hatcher, *Algebraic Topology*](https://fanye.scholars.harvard.edu/sites/g/files/omnuum10216/files/fanye/files/algebraic_topology_by_allen_hatcher.pdf)
+- [Max Planck Institute, Euler’s formula and fullerenes](https://www2.fkf.mpg.de/andersen/fullerene/euler.html)

@@ -1,6 +1,6 @@
 ---
-title: "Wie Aufzüge die Menschheit sicher transportieren: Maschinenbau und Regelungstechnik der vertikalen Metropolen——Gegengewichte, Treibscheibenantriebe, Fangvorrichtungen, KI-Gruppensteuerung und aerodynamische Hochgeschwindigkeitskontrolle"
-description: "Warum stürzt ein Aufzug niemals ab, selbst wenn sämtliche Tragseile reißen? Von Elisha Otis' waghalsigem Experiment im Jahr 1853 über Eulers Seilreibungsmechanik, mechanische Geschwindigkeitsbegrenzer und progressive Keilfangvorrichtungen bis hin zu KI-gestützter Gruppensteuerung und Atmosphärendruckregelung bei über 70 km/h: Die definitive Gesamtschau des vertikalen Transports."
+title: "Wie Aufzüge funktionieren: Antrieb, Bremsen, Gruppensteuerung und Hochgeschwindigkeitsfahrt"
+description: "Grundlagen von Treibscheibenaufzügen, Schutzsystemen, Gruppensteuerung und Hochgeschwindigkeitsfahrt – mit den Grenzen der jeweiligen Ausführungen."
 date: 2026-10-12T00:00:00+09:00
 image: "eyecatch.jpg"
 slug: "elevator-safety-engineering-traction-control-skyscraper-guide"
@@ -18,25 +18,19 @@ tags:
 math: true
 ---
 
-## Einleitung: Die Maschine, die den Menschen in die Vertikale befreite
+## Einleitung: Wie Aufzüge funktionieren und Risiken begrenzen
 
-Jeden Morgen drücken hunderte Millionen Menschen in den Foyers moderner Bürokomplexe und Wohntürme auf der ganzen Welt auf einen Ruftaster. Wenn die Schachttüren lautlos aufgleiten, steigen sie ohne das geringste Zögern ein. Während sie für einige Dutzend Sekunden in der geschlossenen Metallkabine auf ihr Smartphone blicken, trotzen sie der Erdanziehung und werden dutzende oder hunderte Meter in den Himmel befördert.
+Aufzüge nutzen mehrere mechanische, elektrische und regelungstechnische Systeme. Prüfungen und Wartung tragen ebenfalls dazu bei, Risiken zu begrenzen. Kabinenaufbau, Lüftung und Schutzeinrichtungen unterscheiden sich je nach Produkt und Anlage.
 
-Im modernen Alltag gibt es kaum eine andere Maschine, der Menschen ihre physische Unversehrtheit mit einem derart bedingungslosen Urvertrauen anvertrauen. Kaum jemand verschwendet einen Gedanken an das Schreckensszenario, dass der Kabinenboden wegbricht oder alle tragenden Stahlseile gleichzeitig reißen könnten. In der heutigen Zivilisation gilt der Aufzug als **„das Verkehrsmittel, das niemals abstürzt“**.
+Tragmittel, Maschinenbremse, Übergeschwindigkeitserkennung, Fangvorrichtung und Endhaltestellenschutz erfüllen unterschiedliche Aufgaben. Keine Maschine ist ausfallfrei; die Sicherheit hängt von geeigneter Planung, Montage, Prüfung, Wartung und den jeweils geltenden Anforderungen ab.
 
-Statistisch betrachtet ist der Aufzug **das sicherste Passagiertransportmittel der Welt**. Obwohl er täglich astronomische Passagierzahlen befördert – weit mehr als die Zivilluftfahrt und der Hochgeschwindigkeits-Schienenverkehr zusammen –, liegt die Todesrate durch mechanischen freien Fall praktisch bei Null (statistisch seltener als ein mehrfacher Hauptgewinn im Lotto).
-
-Dreht man das Rad der Geschichte jedoch um nur 170 Jahre zurück, galt diese Maschine als lebensgefährliches Hebezeug, dessen Seile jederzeit reißen und die Insassen zerschmettern konnten. Die historische Bauhöhe städtischer Gebäude verharrte damals bei maximal fünf bis sechs Stockwerken – der physischen Grenze des Treppensteigens zu Fuß. Das Haupthindernis für Wolkenkratzer war nicht der Mangel an Baustahl, sondern **das Fehlen jeglicher Technologie für den sicheren vertikalen Personentransport**.
-
-Erst die Erfindung der Absturzsicherung befreite die menschlichen Städte aus ihrer zweidimensionalen Flächenausdehnung und ermöglichte die vertikale Metropole – die Skylines von New York, Hongkong, Tokio und Dubai.
-
-In dieser Abhandlung untersuchen wir lückenlos die mechanischen, dynamischen und regelungstechnischen Grundlagen des Aufzugbaus: wie Gegengewichte die Schwerkraft austricksen, wie Eulers Seilreibungsgleichung Treibscheiben beherrscht, wie rein mechanische Fliehkraftbegrenzer abstürzende Kabinen ohne Strom abfangen und wie aerodynamische Druckkapseln bei über 70 km/h das Barotrauma der Passagiere verhindern.
+Ein statistischer Vergleich von Aufzugsunfällen mit anderen Verkehrsmitteln erfordert einheitliche Definitionen, Zeiträume, Gebiete und Bezugsgrößen. Deshalb nennen wir keine unbelegten Ranglisten oder Wahrscheinlichkeiten, sondern erläutern Aufgaben und Grenzen der Schutzeinrichtungen. Diese Einrichtungen haben zur Verbreitung von Personenaufzügen beigetragen; auch Bau-, Energie-, Steuerungs-, Brandschutz- und Regelungsentwicklungen waren dafür wichtig.
 
 ```mermaid
 flowchart TD
     subgraph ElevatorStructure["Grundlegende mechanische Architektur eines Treibscheibenaufzugs"]
         direction TB
-        MachineRoom["Maschinenraum / Schachtkopf<br/>Permanentmagnet-Synchronmotor (PMSM) & elektromagnetische Federdruckbremse"]
+        MachineRoom["Maschinenraum oder Schachtkopf<br/>Antrieb und Maschinenbremse"]
         TractionSheave["Treibscheibe (Antriebsscheibe)"]
         Governor["Mechanischer Geschwindigkeitsbegrenzer (Governor)"]
         
@@ -44,7 +38,7 @@ flowchart TD
         MachineRoom -.-> Governor
         
         TractionSheave -->|Tragseile (Mehrere hochfeste Stahldrahtseile)| Car["Fahrkorb (Kabine)<br/>Fahrkorbrahmen, Kabinenkörper, Türantrieb & Lastwiegeeinrichtung"]
-        TractionSheave -->|Gegenseite der Tragseile| CWT["Gegengewicht (Counterweight)<br/>Eigengewicht Kabine ＋ 45% Nennlast"]
+        TractionSheave -->|Gegenseite der Tragseile| CWT["Gegengewicht (Counterweight)<br/>Leerkabinenmasse plus einen Anteil der Nennlast"]
         
         Governor -.->|Begrenzerseil| SafetyGear["Fangvorrichtung (Safety Gear)<br/>Keil-Klemmsystem an den Führungsschienen"]
         SafetyGear -.-> Car
@@ -65,339 +59,235 @@ flowchart TD
 
 ---
 
-## Kapitel 1: Der historische Wendepunkt – Elisha Otis’ todesmutiges Experiment
+## Kapitel 1: Elisha Otis und die Geschichte der Aufzugsicherheit
 
-Die Idee, Lasten vertikal zu heben, reicht bis in die Antike zurück: Archimedes konstruierte bereits im 3. Jahrhundert v. Chr. Flaschenzüge und Seilwinden. Im Mittelalter nutzten Bergwerke und Festungen wasser- oder dampfbetriebene Hebebühnen.
+### 1.1 Die Vorführung im Crystal Palace 1854
 
-All diese frühen Konstruktionen waren jedoch hochriskante Güteraufzüge, die an einfachen Hanfseilen oder groben Ketten hingen. Riss ein Seil, stürzte die Plattform mit Erdbeschleunigung $g$ in die Tiefe. Bergleute sprachen Stoßgebete, bevor sie einen Förderschacht betraten.
+Der US-amerikanische Erfinder Elisha Graves Otis entwickelte eine Sicherheitsvorrichtung, die eine Hebeplattform bei nachlassender Zugseilspannung an den Führungsschienen stoppen sollte. Die Library of Congress und die Smithsonian Institution datieren seine öffentliche Vorführung im Crystal Palace in New York auf das Jahr 1854. Die Ausstellung wurde 1853 eröffnet; Eröffnungs- und Vorführungsjahr sind zu unterscheiden.
 
-### 1.1 Die New Yorker Weltausstellung 1853: Das legendäre Kappungsexperiment
-
-Der Mann, der dieser Todesangst ein Ende setzte und das Zeitalter der Wolkenkratzer einläutete, war der amerikanische Erfinder **Elisha Graves Otis**.
-
-Auf der Industrieausstellung im New Yorker Crystal Palace ließ Otis 1853 ein offenes Schachtgerüst von fast 12 Metern Höhe errichten. Vor Tausenden Schaulustigen bestieg Otis selbst im Zylinder und Gehrock die hölzerne Hebebühne.
-
-Die Plattform wurde von einer Dampfmaschine bis unter das Hallendach gezogen. Am höchsten Punkt angekommen, gab Otis seinem Assistenten ein Zeichen und rief mit lauter Stimme:
-
-**„Kappen Sie das Seil!“**
-
-Der Assistent schwang eine Breitaxt und durchtrennte das einzige tragende Hauptseil mit einem einzigen Hieb. Ein Schrei gellte durch die Menge. Nach den Gesetzen der Schwerkraft hätte die Plattform augenblicklich zerschellen müssen.
-
-Doch die Plattform sackte nur wenige Zentimeter ab und verharrte **mit einem scharfen metallischen Krachen regungslos in der Luft**.
-
-Otis lüftete gelassen seinen Zylinder und rief der erstarrten Menge zu:
-> **„All safe, gentlemen, all safe!“ (Alles sicher, meine Herren, alles sicher!)**
-
-In diesem Moment war das fatale Stigma „Aufzug = tödlicher Absturz“ gebrochen.
+Berichte über die Vorführung beschreiben, dass Otis auf der Plattform stand und das Tragseil durchtrennen ließ. Seine frühe Vorrichtung nutzte die Änderung der Seilspannung, um einen Mechanismus auszulösen. Aufbau und Betriebsbedingungen unterschieden sich von modernen Geschwindigkeitsbegrenzern und Fangvorrichtungen.
 
 ```mermaid
 flowchart TD
-    subgraph OtisSafetySystem["Funktionsprinzip der Otis-Sicherheitsbremse (1853)"]
-        direction TB
-        NormalState["Normalbetrieb<br/>Seilzugspannung zieht obenliegende Blattfeder nach oben elastisch krumm"]
-        RopeBreak["Seilbruch-Ereignis!<br/>Tragseilspannung fällt schlagartig auf Null (T = 0)"]
-        SpringAction["Federkraft-Entspannung<br/>Gehärtete Stahlblattfeder schnellt horizontal gerade"]
-        PawlEngage["Sperrklinken schnellen beidseitig heraus<br/>Greifen formschlüssig in verzahnte Schacht-Führungsschienen ein"]
-        MechanicalLock["Vollständige mechanische Verriegelung<br/>Fallenergie innerhalb weniger Zentimeter mechanisch abgefangen"]
-        
-        NormalState --> RopeBreak
-        RopeBreak --> SpringAction
-        SpringAction --> PawlEngage
-        PawlEngage --> MechanicalLock
+    subgraph OtisSafetySystem["Funktionsprinzip von Otis' früher Sicherheitsvorrichtung (1854)"]
+        NormalState["Normalbetrieb<br/>Die Seilspannung hält die Feder gespannt"]
+        RopeFault["Die Seilspannung fällt weg"]
+        SpringAction["Die Feder kehrt in Richtung Ruhelage zurück"]
+        PawlEngage["Sperrstücke greifen in die Führungsschienen"]
+        Stop["Die Plattform wird entsprechend der Konstruktion abgebremst"]
+        NormalState --> RopeFault --> SpringAction --> PawlEngage --> Stop
     end
-    
-    style RopeBreak fill:#ffebee,stroke:#b71c1c,stroke-width:2px
-    style MechanicalLock fill:#e8f5e9,stroke:#2e7d32,stroke-width:2px
 ```
 
-### 1.2 Blattfeder und Klinke: Die Wiege des Fail-Safe-Prinzips
+### 1.2 Aufbau der frühen Sicherheitsvorrichtung
 
-Das Geniale an Otis' Sicherheitsbremse war ihre radikale Schlichtheit und kompromisslose Ausrichtung auf das **Fail-Safe-Prinzip** (Ausfallsicherheit).
+Die National Academies beschreiben eine Blattfeder, die im Normalbetrieb durch das Tragseil gespannt wurde. Bei nachlassender Seilspannung bewegte sie sich zurück; an ihren Enden befestigte Schuhe griffen in Aussparungen der Führungsschienen. Diese historische Vorrichtung war für die damaligen Hebeplattformen ausgelegt und beschreibt nicht alle modernen Aufzugsschutzsysteme.
 
-Am oberen Träger des Fahrkorbrahmens war eine gewölbte **Stahl-Blattfeder** montiert:
-1. **Normalzustand**: Solange das Seil die Kabine zog, hielt die Seilspannung die Blattfeder gespannt nach oben gekrümmt. Die Sperrklinken an den Federenden blieben eingezogen.
-2. **Seilriss**: Sobald das Seil riss und die Zugkraft erlosch ($T = 0$), entlud sich die gespeicherte Federenergie schlagartig. Die Feder schnellte horizontal flach.
-3. **Formschlüssige Blockade**: Die Sperrklinken wurden nach außen getrieben und krallten sich unumkehrbar in die Zahnstangen der Führungsschienen.
+Moderne Aufzüge verbinden Einrichtungen mit unterschiedlichen Aufgaben, etwa Maschinenbremsen, Übergeschwindigkeitserkennung, Sicherheitskreise, Fangvorrichtungen und Endhaltestellenschutz. Anordnung und Zusammenwirken unterscheiden sich nach Produkt und geltenden Vorschriften.
 
-Das System benötigte weder Strom noch Sensoren. **Der physische Verlust der Aufhängung war selbst die Triebkraft, die die Notbremse aktivierte.**
+## Kapitel 2: Mechanik des Treibscheibenaufzugs
 
----
+### 2.1 Das Gegengewicht
 
-## Kapitel 2: Mechanik der Balance – Der Treibscheibenaufzug
+Bei einem Treibscheibenaufzug laufen die Tragmittel über die Treibscheibe und verbinden die Kabine mit einem Gegengewicht. Der Massenunterschied verändert sich mit der Fahrgastlast.
 
-Praktisch alle modernen Hochhausaufzüge arbeiten nach dem **Treibscheibenprinzip (Traction Elevator)**.
+Ein Hersteller nennt als typischen Richtwert ein Gegengewicht aus der Leerkabinenmasse zuzüglich eines Anteils der Nennlast, häufig etwa 40–50 %. Das ist ein produktabhängiger Richtwert und keine allgemeingültige Vorgabe:
 
-Dabei gilt es, ein weit verbreitetes Missverständnis aufzuklären: **Der Elektromotor hebt keineswegs das Gesamtgewicht der Kabine.**
+$$M_{\text{cwt}} = M_{\text{car}} + \alpha \cdot Q \quad (\alpha \approx 0.40 \sim 0.50)$$
 
-### 2.1 Die Kunst des Gegengewichts (Counterweight)
-
-Stellen Sie sich einen klassischen Ziehbrunnen vor. Wenn an beiden Enden eines Seils zwei gleich schwere Eimer hängen, halten sie sich im Gleichgewicht; ein minimaler Fingertipp genügt, um sie zu bewegen.
-
-Beim Treibscheibenaufzug läuft das Tragseil über eine motorgetriebene Scheibe (Treibscheibe) und ist auf der Gegenseite mit einem schweren **Gegengewicht (Counterweight)** verbunden.
-
-Das Gegengewicht $M_{\text{cwt}}$ ist jedoch nicht exakt gleich dem Leergewicht der Kabine $M_{\text{car}}$. Da die Kabine Passagiere transportiert, wird das Gegengewicht auf **das Kabinengewicht plus 40 % bis 50 % der Nennlast $Q$** ausgelegt. Dieser Faktor heißt **Überbalancegrad ($\alpha$)**:
-
-$$M_{\text{cwt}} = M_{\text{car}} + \alpha \cdot Q \quad (\alpha \approx 0{,}40 \sim 0{,}50)$$
-
-```
-[Lastregime eines Treibscheibenaufzugs]
-1. Leere Kabine (0 % Last):
-   [Kabine: Mcar] < [Gegengewicht: Mcar + 0,45Q]  ==> Gegengewicht ist schwerer (Motor rekuperiert bei Aufwärtsfahrt)
-2. Auslegungs-Gleichgewicht (45 % Last):
-   [Kabine: Mcar + 0,45Q] == [Gegengewicht: Mcar + 0,45Q]  ==> Perfektes Gleichgewicht (Netto-Hublast nahezu null!)
-3. Voll besetzte Kabine (100 % Last):
-   [Kabine: Mcar + Q] > [Gegengewicht: Mcar + 0,45Q]  ==> Kabine ist schwerer (Motor rekuperiert bei Abwärtsfahrt)
+```text
+[Vereinfachtes Beispiel für die Massenverhältnisse]
+1. Leere Kabine: In diesem Beispiel ist das Gegengewicht schwerer.
+2. Am gewählten Ausgleichspunkt: Beide Massen können etwa gleich sein.
+3. Bei höherer Fahrgastlast: Die Kabine wird schwerer.
 ```
 
-Da ein Büroaufzug im Tagesdurchschnitt mit etwa 30 % bis 50 % Last betrieben wird, befindet sich das System meist in nahezu vollkommener Schwerkraftbalance. Der Antriebsmotor muss lediglich **die Lastdifferenz, die Trägheitskräfte beim Beschleunigen sowie minimale Reibungskräfte** überwinden.
+Die Motorlast hängt weiterhin von Fahrgastmasse, Fahrtrichtung, Beschleunigung, Reibung und Antriebssystem ab. Gleiche Massen bedeuten daher nicht, dass im Betrieb keine Energie benötigt wird.
 
-### 2.2 Eulersche Seilreibungsformel und Treibscheibennuten
+### 2.2 Eulersche Seilreibung und Treibscheibennuten
 
-Die Stahlseile sind nicht mit Schrauben an der Treibscheibe fixiert; sie liegen lediglich kraftschlüssig in Rillen auf dem Scheibenkranz.
-
-Dass Stahlseile unter tonnenschwerer Last nicht durchrutschen, liegt an der **Eulerschen Seilreibungsformel** (Capstan-Gleichung). Für ein Seil mit dem Umschlingungswinkel $\theta$ (im Bogenmaß) gilt für das Grenzverhältnis der Seilkräfte $T_1$ und $T_2$:
+Tragseile oder Riemen liegen in Nuten der Treibscheibe. In einem idealisierten Reibungsmodell beschreibt die folgende Beziehung die Grenzbedingung vor dem Gleiten: $T_1$ ist die größere, $T_2$ die kleinere Seilkraft.
 
 $$\frac{T_1}{T_2} \le e^{\mu' \theta}$$
 
-Hierbei ist $e$ die Eulersche Zahl ($\approx 2{,}718$), $\theta$ der Umschlingungswinkel und $\mu'$ der **äquivalente (scheinbare) Reibungskoeffizient**, der durch die Rillengeometrie maßgeblich beeinflusst wird.
+Dabei bezeichnet $\theta$ den Umschlingungswinkel. Der scheinbare Reibungskoeffizient $\mu'$ kann von der Nutgeometrie beeinflusst werden. Die tatsächlichen Traktionseigenschaften hängen unter anderem von Seil oder Riemen, Nut, Verschleiß, Verunreinigung, Umschlingungswinkel und Betriebsbedingungen ab. Die ideale Beziehung allein weist weder die Eignung einer Anlage nach noch garantiert sie Gleitfreiheit.
 
-Auf ebener Fläche beträgt die Reibung $\mu$ zwischen gefettetem Stahlseil und Gusseisen nur etwa $0{,}09 \sim 0{,}15$. Um die Kraftübertragung zu vervielfachen, werden spezielle Rillenprofile in die Treibscheibe geschnitten:
+Zu den in vereinfachten Darstellungen gezeigten Nutformen gehören Rundnuten, unterschnittene Nuten (Undercut) und V-Nuten. Die Form beeinflusst Kontakt und Verschleiß, verhindert aber nicht unter allen Bedingungen ein Gleiten.
 
-```
-[Geometrien der Treibscheibenrillen]
-1. Halbrundrille:
-   Seil liegt im Rillenboden. Geringe Reibung, aber seilschonend.
-2. Unterschnittene Halbrundrille (Undercut):
-   Der Rillenboden ist freigedreht; das Seil wird an zwei Flanken keilförmig eingeklemmt.
-3. Keilrille (V-Groove):
-   Spitze V-Form (Keilwinkel gamma = 35° bis 40°). Maximaler Keileffekt.
-```
+### 2.3 Tragmittel und Sicherheitsfaktoren
 
-Bei einer unterschnittenen Rille berechnet sich der wirksame Reibungskoeffizient $\mu'$ wie folgt:
+Personenaufzüge verwenden mehrere Stahldrahtseile oder andere zugelassene Tragmittel. Auswahl und Zahl hängen von Last, Geschwindigkeit, Anlagenanordnung und geltenden Vorschriften ab; eine universelle Seilzahl gibt es nicht.
 
-$$\mu' = \mu \cdot \frac{4 \left(\cos\frac{\gamma}{2} - \sin\frac{\beta}{2}\right)}{\pi - \beta - \sin\beta + \sin\gamma}$$
+Ein Sicherheitsfaktor bezieht sich auf festgelegte Lasten und Bedingungen. Er bedeutet nicht, dass ein einziges verbleibendes Seil eine voll beladene Kabine garantiert sicher trägt. Mindestzahlen, Durchmesser, Sicherheitsfaktoren und Prüfregeln unterscheiden sich je nach Rechtsgebiet und Auslegung. Maßgeblich sind die geltenden Vorschriften und Herstellerangaben.
 
-Durch den Keileffekt steigt der scheinbare Reibungskoeffizient $\mu'$ auf **das Drei- bis Fünffache ($\mu' \approx 0{,}40 \sim 0{,}60$)**. Damit steigt $e^{\mu' \theta}$ auf Werte von 5 bis über 10, wodurch ein Durchrutschen der Seile selbst bei extremen Verzögerungen ausgeschlossen ist.
+Mehrere Tragmittel sind Teil der Redundanz, machen einen gleichzeitigen Ausfall aber nicht unmöglich. Spannungsausgleich und Prüfverfahren unterscheiden sich ebenfalls. Weitere Schutzeinrichtungen decken Bedingungen wie Übergeschwindigkeit ab.
 
-### 2.3 Mehrfache Redundanz und Sicherheitsfaktoren
+## Kapitel 3: Schutzeinrichtungen von Aufzügen
 
-In Hollywoodfilmen reißen Aufzugseile nacheinander mit dramatischem Echo. Im realen Maschinenbau ist dies **physikalisch und regulatorisch ausgeschlossen**.
-
-Moderne Aufzüge werden von **mindestens 3 bis 8, in Wolkenkratzern oft mehr als 10 parallelen Spezialdrahtseilen** getragen. Internationale Normen (wie EN 81 und ASME A17.1) schreiben einen **Sicherheitsfaktor von mindestens 10 bis 12** vor.
-
-Ein Sicherheitsbeiwert von 10 bedeutet: Selbst wenn 9 von 10 Seilen gleichzeitig versagten, könnte **ein einziges verbleibendes Seil die vollbesetzte Kabine noch sicher halten**.
-
----
-
-## Kapitel 3: Das mehrstufige Festungswerk der Sicherheitssysteme
-
-Selbst wenn in einem extremen Katastrophenszenario sämtliche Tragseile durchtrennt würden: **Die Kabine kann niemals ungebremst abstürzen.**
+Die Reaktion eines Aufzugs auf eine Störung der Aufhängung hängt von der Art des Fehlers, der Systemauslegung und dem Zustand der Schutzeinrichtungen ab. Keine einzelne Einrichtung und keine Kombination garantiert Schutz vor jedem Fehlerszenario.
 
 ```mermaid
 flowchart TD
-    subgraph SafetyCascade["Mehrstufige Fail-Safe-Notbremskaskade"]
-        direction TB
-        Normal["Normaler Fahrbetrieb"]
-        
-        AbnormalSpeed{"Überdrehzahl detektiert<br/>(Fliehkraft-Geschwindigkeitsbegrenzer)"}
-        Normal -->|Freier Fall / unkontrollierte Beschleunigung| AbnormalSpeed
-        
-        Over115["Elektrische Abschaltung (115% bis 120% Nennspeed)"]
-        AbnormalSpeed --> Over115
-        Over115 --> CutPower["Sicherheitskreis unterbrochen<br/>(Motor stromlos & Federdruckbremse fällt ein)"]
-        
-        BrakeSuccess{"Hat Betriebsbremse Fahrkorb gestoppt?"}
-        CutPower --> BrakeSuccess
-        BrakeSuccess -->|Normaler Halt| Stop1["Sicherer Stillstand"]
-        
-        BrakeSuccess -->|Seilbruch / Fall beschleunigt weiter| Over140["Mechanische Auslösung (130% bis 140% Nennspeed)"]
-        Over140 --> GovTrip["Begrenzerklinke blockiert Begrenzerseil mechanisch"]
-        
-        GovTrip --> SafetyPull["Zuggestänge unter Fahrkorbboden wird angehoben"]
-        SafetyPull --> WedgeEngage["Fangkeile verkrallen sich in T-Führungsschienen"]
-        WedgeEngage --> RailClamp["Massive Reibungsklemmung stoppt Kabine binnen weniger Meter!"]
-        RailClamp --> FinalStop["Mechanische Blockade schwebend im Schacht"]
+    subgraph SafetySystem["Schutzfunktionen (Anordnung abhängig vom System)"]
+        Fault["Ungewöhnlicher Betriebszustand"]
+        Monitor["Überwachung von Geschwindigkeit und Betrieb"]
+        Brake["Reaktion von Steuerung und Maschinenbremse"]
+        Governor["Geschwindigkeitsbegrenzer kann bei seinem Auslösekriterium arbeiten"]
+        Gear["Die Fangvorrichtung kann je nach Auslegung ausgelöst werden"]
+        Rails["Die Fangvorrichtung wirkt auf die Führungsschienen"]
+        Buffer["Puffer schützen bei festgelegten Endlagenbedingungen"]
+        Fault --> Monitor --> Brake
+        Monitor -.-> Governor --> Gear --> Rails
+        Fault -.-> Buffer
     end
-    
-    style AbnormalSpeed fill:#fff3e0,stroke:#e65100,stroke-width:2px
-    style WedgeEngage fill:#ffebee,stroke:#b71c1c,stroke-width:2px
-    style FinalStop fill:#e8f5e9,stroke:#2e7d32,stroke-width:2px
 ```
 
-### 3.1 Die elektromagnetische Federdruckbremse
+### 3.1 Maschinenbremse und Stromausfall
 
-Die Betriebsbremse des Aufzugs funktioniert nach dem Prinzip „stromlos geschlossen“. **Massive Druckfedern pressen die Bremsbacken permanent mit enormer Kraft gegen die Bremsscheibe.** Nur wenn Strom durch die Elektromagnete fließt, wird die Federkraft überwunden und die Bremse gelüftet. Fällt der Strom aus, fällt die Bremse sofort mechanisch ein.
+Die Maschinenbremse hilft, die Kabine anzuhalten und zu halten. Viele Ausführungen legen die Bremse mit Federn an und lösen sie elektrisch; Aufbau, Steuerung und Betriebsbedingungen unterscheiden sich jedoch nach Produkt und Vorschrift.
 
-### 3.2 Der mechanische Geschwindigkeitsbegrenzer (Governor)
+Eine bei Stromausfall einfallende Bremse ist ein mögliches Fail-safe-Auslegungsprinzip. Daraus folgt nicht, dass die Bremse allein jeden Fehler, jede Last und jede Geschwindigkeit beherrscht. Bremsweg und Haltevermögen hängen von Auslegung, Last und Wartungszustand ab.
 
-Unabhängig von jeglicher Elektrik überwacht ein rein mechanischer **Fliehkraftbegrenzer** die Fahrgeschwindigkeit. Bei Überschreiten von 115 % schaltet er die Steuerung stromlos; bei 130–140 % blockiert er das mitlaufende Begrenzerseil formschlüssig.
+### 3.2 Geschwindigkeitsbegrenzer und Übergeschwindigkeit
 
-### 3.3 Die progressive Fangvorrichtung (Safety Gear)
+Ein Geschwindigkeitsbegrenzer überwacht die Kabinengeschwindigkeit und kann bei seiner festgelegten Übergeschwindigkeitsbedingung einen Sicherheitskreis oder die Fangvorrichtung auslösen. Manche mechanischen Begrenzer verwenden ein eigenes Seil oder einen mit der Kabine gekoppelten Mechanismus.
 
-Das gestoppte Begrenzerseil zieht das Betätigungsgestänge der **Fangvorrichtung** unter der Kabine nach oben. Gehärtete Keile klemmen sich an den massiven Stahl-Führungsschienen fest.
+Erkennungsverfahren, Auslösegeschwindigkeit und Stoppablauf hängen von Anlage und Vorschriften ab. Mechanische Fliehkraftmechanismen können mit elektrischer Übergeschwindigkeitserkennung kombiniert werden. Ein Begrenzer allein verhindert nicht jedes Absturz- oder Fehlerszenario, sondern wirkt mit weiteren Bremsen und Schutzvorrichtungen zusammen.
 
-Die Verzögerung wird durch Tellerfederpakete auf physiologisch unbedenkliche Werte von **$0{,}2g$ bis $1{,}0g$** begrenzt:
+### 3.3 Fangvorrichtung
 
-$$M \cdot a_{\text{stop}} = F_{\text{friction}} - M g \implies a_{\text{stop}} = \frac{F_{\text{friction}}}{M} - g$$
+Wenn die festgelegte Übergeschwindigkeitsbedingung erreicht ist, kann der Begrenzer über ein Seil oder einen Mechanismus die Fangvorrichtung an der Kabine aktivieren. Diese übt Bremskraft auf die Führungsschienen aus, um die Kabine zu verzögern und anzuhalten.
 
-Die Passagiere spüren ein kräftiges Bremsen wie bei einer Vollbremsung im Auto, und die Kabine kommt nach wenigen Metern im Schacht sicher zum Stillstand.
+Fangvorrichtungen unterscheiden sich hinsichtlich Auslösegeschwindigkeit und Verzögerungsverhalten. Bezeichnungen, Geschwindigkeitsbereiche und Prüfbedingungen hängen von Produkt, Rechtsgebiet und Vorschrift ab. Auswahl und Prüfung müssen den Angaben für zugelassene Geräte und den geltenden Anforderungen entsprechen. Ein Stopp garantiert keine Verletzungsfreiheit; Weg und Folgen hängen von Geschwindigkeit, Last, Gerät und Wartungszustand ab.
 
-### 3.4 Schachtgrubenpuffer (Buffer)
+### 3.4 Schachtgrubenpuffer
 
-Als letzte strukturelle Schutzbarriere stehen am Schachtboden schwere **Hydraulikölpuffer**. Sie dämpfen einen Aufprall durch gesteuerte Flüssigkeitsdrosselung elastisch ab:
+Puffer sind für festgelegte Überfahrbedingungen vorgesehen, wenn Kabine oder Gegengewicht einen Puffer am Schachtboden erreichen. Sie sind Schutzvorrichtungen für die Endlage, keine normalen Bremseinrichtungen und keine Garantie gegen Verletzungen. Es gibt unter anderem Feder- und Ölpuffer; die Auswahl richtet sich nach Anlage, Nenngeschwindigkeit, Einbau und Vorschriften.
+
+In einer vereinfachten Energiebilanz lässt sich die über einen Hub $S$ aufgenommene Arbeit eines Hydraulikpuffers so darstellen:
 
 $$E_k = \frac{1}{2} M v^2 = \int_0^S F_{\text{hydraulic}}(x) \, dx$$
 
----
+## Kapitel 4: Gruppensteuerung und Zielruf
 
-## Kapitel 4: Evolution des Gehirns – Von Relais zu KI-Gruppensteuerungen
+In Gebäuden mit mehreren Aufzügen verteilt eine Gruppensteuerung die Rufe auf die Kabinen. Algorithmen und Optimierungsverfahren unterscheiden sich je nach System.
 
 ```mermaid
 flowchart LR
-    subgraph ControlEvolution["Generationen der Aufzugs-Gruppensteuerung"]
-        direction LR
-        Gen1["Gen 1 (1900-1950)<br/>Handsteuerung durch Aufzugführer"]
-        Gen2["Gen 2 (1960-1970)<br/>Relais-Gruppensteuerung<br/>Feste Zoneneinteilung"]
-        Gen3["Gen 3 (1980-1990)<br/>Mikroprozessoren<br/>Fuzzy-Logik & Neuronale Netze"]
-        Gen4["Gen 4 (ab 2000)<br/>Zielwahlsteuerung<br/>(Destination Dispatch)"]
-        Gen5["Gen 5 (Aktuell)<br/>Digitale Zwillinge & Deep RL<br/>Dynamische Verkehrsfluss-KI"]
-        
-        Gen1 --> Gen2
-        Gen2 --> Gen3
-        Gen3 --> Gen4
-        Gen4 --> Gen5
+    subgraph ControlEvolution["Beispiele für Aufzugssteuerungen"]
+        Gen1["Handsteuerung und Kabinenschalter"] --> Gen2["Relaissteuerung"]
+        Gen2 --> Gen3["Mikroprozessorsteuerung"]
+        Gen3 --> Gen4["Zielrufsysteme"]
+        Gen4 --> Gen5["Produktspezifische Gruppensteuerung"]
     end
-    
-    style Gen4 fill:#e1f5fe,stroke:#0288d1,stroke-width:2px
-    style Gen5 fill:#e8f5e9,stroke:#2e7d32,stroke-width:2px
 ```
 
-### 4.1 Mathematische Optimierung moderner Gruppensteuerungen
+### 4.1 Vereinfachtes Beispiel einer Bewertungsfunktion
 
-In einer Gruppe von 8 Aufzügen minimiert ein zentraler Optimierungsalgorithmus in Echtzeit eine multikriterielle Bewertungsfunktion:
+Ein hypothetisches System kann Wartezeit, Fahrzeit, das Risiko langen Wartens und Energieverbrauch gegeneinander abwägen. Eine vereinfachte Kostenfunktion veranschaulicht das:
 
-$$J(k) = \min_{k} \left[ w_1 \cdot T_{\text{wait}}(k) + w_2 \cdot T_{\text{ride}}(k) + w_3 \cdot P_{\text{long}}(k) + w_4 \cdot E_{\text{energy}}(k) \right]$$
+$$J(k) = w_1 T_{\text{wait}}(k) + w_2 T_{\text{ride}}(k) + w_3 P_{\text{long}}(k) + w_4 E_{\text{energy}}(k), \qquad k^* = \arg\min_k J(k)$$
 
-### 4.2 Die Revolution der Zielwahlsteuerung (Destination Dispatch)
+Dabei bezeichnet $k$ eine mögliche Kabine, $T_{\text{wait}}$ die erwartete Wartezeit, $T_{\text{ride}}$ den Einfluss auf die Fahrzeit, $P_{\text{long}}$ einen beispielhaften Term für das Risiko langen Wartens und $E_{\text{energy}}$ den Energieverbrauch. Die Gewichte $w_i$ bestimmen im Beispiel die Bedeutung der Faktoren. Die Funktion beschreibt kein bestimmtes Produkt; Zielfunktion, Gewichte und Algorithmen hängen von Hersteller, Anlage und Verkehrsaufkommen ab.
 
-Bei der **Zielrufsteuerung** wählt der Fahrgast sein Zielstockwerk bereits am Terminal im Foyer aus, bevor er die Kabine betritt.
+### 4.2 Zielrufsysteme
+
+In manchen Gebäuden geben Fahrgäste ihr Zielstockwerk vor dem Einsteigen ein. Das System kann Fahrgäste mit ähnlichen Zielen derselben Kabine zuordnen.
 
 ```mermaid
 flowchart TD
-    subgraph DestinationDispatch["Zielrufsteuerung (DDS) Passagier-Clustering"]
-        direction TB
-        PassengerArrival["Passagier scannt Ausweis / wählt Ziel 42 am Terminal"]
-        TerminalDispatch["Zentrale KI errechnet optimale Bündelung"]
-        ScreenDisplay["Terminal zeigt an: 'Bitte Aufzug C benutzen'"]
-        
-        Grouping["Bündelung nach Zielzonen<br/>(Aufzug A: Stock 10-15 | Aufzug B: 20-30 | Aufzug C: 40-50)"]
-        
-        PassengerArrival --> TerminalDispatch
-        TerminalDispatch --> ScreenDisplay
-        TerminalDispatch --> Grouping
-        
-        Boarding["Keine Taster in der Kabine<br/>Zwischenhalte drastisch minimiert"]
-        Grouping --> Boarding
-        
-        ResultBenefit["Systemnutzen:<br/>+30% bis +50% Förderleistung im Peak<br/>20% bis 30% schnellere Fahrzeit"]
-        Boarding --> ResultBenefit
-    end
-    
-    style TerminalDispatch fill:#e1f5fe,stroke:#0288d1,stroke-width:2px
-    style ResultBenefit fill:#e8f5e9,stroke:#2e7d32,stroke-width:2px
+    Passenger["Fahrgast gibt das Zielstockwerk ein"] --> Controller["Steuerung berücksichtigt Rufe und Kabinenzustände"]
+    Controller --> Assignment["Das System weist eine Kabine zu"]
+    Assignment --> Board["Fahrgast steigt in die zugewiesene Kabine"]
+    Board --> Outcome["Wartezeit und Halte hängen von Gebäude und Verkehr ab"]
 ```
 
-Passagiere mit ähnlichen Zielen werden in derselben Kabine gebündelt. Die Zwischenhalte halbieren sich, und die Förderkapazität steigt um 30 % bis 50 %.
+So erhält die Steuerung die Zielinformation vor dem Einsteigen; bei anderen Systemen wählen Fahrgäste ihr Ziel erst in der Kabine. Auswirkungen auf Wartezeit, Fahrzeit und Förderleistung hängen von Gebäudehöhe, Nachfrage, Kabinenzahl, Einstellung und Vergleichsmethode ab. Eine allgemeingültige Verbesserungsquote lässt sich daraus nicht ableiten.
 
----
+## Kapitel 5: Technische Herausforderungen bei Hochgeschwindigkeitsaufzügen
 
-## Kapitel 5: Physik jenseits von 70 km/h in Megatürmen
+Bei Hochgeschwindigkeitsanlagen sind Geschwindigkeit, Förderleistung, Fahrkomfort, Anlagenkonfiguration und Betriebsbedingungen gemeinsam zu betrachten.
 
-| Gebäude (Stadt) | Jahr | Nennspeed | km/h | Förderhöhe |
+| Anlagenbeispiel | Veröffentlichungsjahr | Nenngeschwindigkeit | Umrechnung | Quelle |
 | :--- | :--- | :--- | :--- | :--- |
-| **Sunshine 60 (Tokio)** | 1978 | 600 m/min | 36,0 km/h | ~240 m |
-| **Yokohama Landmark Tower** | 1993 | 750 m/min | 45,0 km/h | ~290 m |
-| **Taipei 101 (Taipeh)** | 2004 | 1.010 m/min | 60,6 km/h | ~382 m |
-| **Shanghai Tower (Shanghai)** | 2016 | 1.230 m/min | 73,8 km/h | ~578 m |
-| **Guangzhou CTF Finance Centre** | 2019 | 1.260 m/min | **75,6 km/h** | ~500 m |
+| Guangzhou CTF Finance Centre | 2019 | 1.260 m/min | 75,6 km/h | [Hitachi](https://www.hitachi.com/en/press/articles/2019/09/0927/) |
 
-### 5.1 Kolbeneffekt und aerodynamische Verkleidung
+Hitachi berichtete 2019 für einen Aufzug im Guangzhou CTF Finance Centre eine Nenngeschwindigkeit von 1.260 Metern pro Minute (21 m/s beziehungsweise 75,6 km/h). Dies ist ein Wert für eine bestimmte Anlage und keine typische Betriebsgeschwindigkeit.
 
-Bei 75 km/h erzeugt die Kabine im Schacht einen extremen Überdruck vor sich und ein Vakuum hinter sich. Aerodynamische Bug- und Heckverkleidungen reduzieren den Luftwiderstand $F_{\text{aero}} \propto v^2$ drastisch.
+### 5.1 Kolbeneffekt und Luftwiderstand
+
+Bewegt sich eine Kabine schnell durch den Schacht, verdrängt sie die Luft zwischen Kabine und Schachtwand. Druckänderungen und Luftwiderstand hängen von Schacht- und Kabinenform, Lüftung und Geschwindigkeit ab. Dieser Effekt wird häufig als Kolbeneffekt bezeichnet.
+
+Ein vereinfachtes Modell für den Luftwiderstand lautet:
+
+$$F_{\text{aero}} = \frac{1}{2} C_d \cdot \rho_{\text{air}} \cdot A_{\text{frontal}} \cdot v^2$$
+
+Bei Hochgeschwindigkeitsaufzügen werden Kabine, Schacht, Lüftung, Druckregelung und Führung entsprechend ausgelegt. Verkleidungen und andere Maßnahmen sind produktspezifisch und nicht bei jedem schnellen Aufzug vorhanden.
 
 ```mermaid
 flowchart TD
-    subgraph UltraHighSpeed["Hochgeschwindigkeitstechnologie (>70 km/h)"]
-        direction TB
-        subgraph AeroAcoustic["Aerodynamik & Druckregelung"]
-            UpperFairing["Obere aerodynamische Bugverkleidung"]
-            Cabin["Hermetisch dichte Druckkabine"]
-            AtmoPump["Aktives Atmosphärendruck-Gebläse<br/>(Begrenzt dp/dt unter Ohrenschmerzgrenze)"]
-            LowerFairing["Untere Strömungsverkleidung"]
-        end
-        
-        subgraph VibrationControl["Aktive Schwingungsdämpfung"]
-            AccelSensor["3-Achs-Beschleunigungssensoren"]
-            Controller["Aktive Führungsschuh-Regelung"]
-            Actuator["Elektromagnetische Tauchspulen-Aktoren<br/>(Gegenphasige Kompensation von Querschwingungen)"]
-        end
-        
-        AeroAcoustic --- VibrationControl
+    subgraph HighSpeed["Auslegungsbereiche bei schnellen Aufzügen"]
+        Aero["Luftwiderstand und Druck<br/>Kabinenform, Schacht und Lüftung"]
+        Pressure["Druckänderungen<br/>bei manchen Produkten"]
+        Guide["Führung und Schwingungsminderung<br/>je nach Ausführung"]
+        Ride["Fahrkomfort"]
+        Aero --> Ride
+        Pressure --> Ride
+        Guide --> Ride
     end
-    
-    style UpperFairing fill:#e1f5fe,stroke:#0288d1,stroke-width:2px
-    style AtmoPump fill:#fff3e0,stroke:#e65100,stroke-width:2px
-    style Actuator fill:#e8f5e9,stroke:#2e7d32,stroke-width:2px
 ```
 
-### 5.2 Aktive Luftdruckregelung und aktive Rollenführung
+### 5.2 Umgang mit Druckänderungen
 
-Ein Druckausgleichsgebläse regelt den Kabineninnendruck stufenlos mit maximal **1,5 hPa/s**, um Schmerzen am Trommelfell zu verhindern. Aktive elektromagnetische Führungsrollen kompensieren Schienenunebenheiten in Millisekunden, sodass eine aufrecht stehende Münze während der gesamten Fahrt nicht umfällt.
+Bei schneller vertikaler Fahrt können manche Fahrgäste Druckänderungen wahrnehmen. Diese hängen unter anderem von Höhenunterschied, Fahrzeit, Lüftung und Kabinenabdichtung ab.
 
----
+Einige schnelle Aufzüge nutzen eine abgedichtete Kabine oder Druckregelung, um Beschwerden zu verringern. Ausführung und Regelbereich sind produktspezifisch; eine vollständige Vermeidung von Beschwerden ist nicht garantiert.
 
-## Kapitel 6: Die Zukunft – MULTI und Weltraumlift
+### 5.3 Schwingungsminderung
 
-### 6.1 Maschinenraumlose Aufzüge (MRL)
+Schienenzustand, Luftströmung im Schacht und Kabinenbau beeinflussen den Fahrkomfort bei hohen Geschwindigkeiten. Manche Anlagen verwenden Rollenführungen oder aktive Systeme zur Schwingungsminderung. Die Wirkung hängt von Schienenausrichtung, Luftströmung, Kabinenstruktur, Geschwindigkeit und Einstellung ab. Anekdoten wie eine während der Fahrt aufrecht stehende Münze sind keine allgemeine Leistungszusage.
 
-Permanentmagnetmotoren ermöglichen kompakte Antriebe, die vollständig im Schachtkopf integriert werden können.
+## Kapitel 6: Aktuelle Entwicklungen und Zukunftskonzepte
 
-### 6.2 Seillose Linearmotor-Systeme (MULTI)
+### 6.1 Maschinenraumlose Aufzüge
 
-Das seillose System MULTI nutzt Linearmotoren und ermöglicht den Umlauf mehrerer Kabinen in einem Schachtkreislauf.
+Bei maschinenraumlosen Aufzügen befinden sich Antriebs- und Steuerungskomponenten je nach Produkt im oder am Schacht statt in einem separaten Maschinenraum. Auslegung, Tragfähigkeit, Geschwindigkeit und benötigter Gebäuderaum unterscheiden sich; diese Bauart beseitigt nicht zwangsläufig alle Einrichtungen auf dem Dach.
+
+### 6.2 MULTI: ein Konzept für seillose Mehrkabinenaufzüge
+
+Herkömmliche Aufzüge verwenden üblicherweise Tragmittel. MULTI ist ein Entwicklungskonzept für mehrere seillose Kabinen. TK Elevator beschrieb Linearmotoren und vertikale sowie horizontale Fahrbewegungen. Unternehmensmaterial nennt Entwicklungs- und Testanlagen; das ist von einer breiten kommerziellen Nutzung in normalen Gebäuden zu unterscheiden.
 
 ```mermaid
 flowchart LR
-    subgraph MultiSystem["Seilloses Linearmotor-Umlaufsystem (MULTI)"]
+    subgraph MultiSystem["Konzept von MULTI für vertikale und horizontale Fahrten"]
         direction TB
-        Shaft1["Aufwärtsschacht<br/>(Linearmotorantrieb)"]
-        ExchangerTop["Kopf-Weiche<br/>(Schienen schwenken 90° horizontal)"]
-        Shaft2["Abwärtsschacht<br/>(Linearmotorantrieb)"]
-        ExchangerBottom["Gruben-Weiche<br/>(Schienen schwenken 90° horizontal)"]
-        
-        Car1["Kabine #1 (aufwärts)"] --> Shaft1
-        Car2["Kabine #2 (aufwärts)"] --> Shaft1
-        Shaft1 --> ExchangerTop
-        ExchangerTop --> Shaft2
-        Car3["Kabine #3 (abwärts)"] --> Shaft2
-        Car4["Kabine #4 (abwärts)"] --> Shaft2
-        Shaft2 --> ExchangerBottom
-        ExchangerBottom --> Shaft1
+        Up["Aufwärtsstrecke"] --> Top["Gedachter horizontaler Übergang"] --> Down["Abwärtsstrecke"] --> Bottom["Gedachter horizontaler Übergang"] --> Up
+        Cars["Mehrere Kabinen und Linearmotoren im Konzept"] -.-> Up
     end
-    
-    style Shaft1 fill:#e1f5fe,stroke:#0288d1,stroke-width:2px
-    style Shaft2 fill:#fff3e0,stroke:#e65100,stroke-width:2px
-    style ExchangerTop fill:#e8f5e9,stroke:#2e7d32,stroke-width:2px
 ```
 
-### 6.3 Der Weltraumlift (Space Elevator)
+Die Grafik veranschaulicht das veröffentlichte Konzept, nicht einen in jedem Gebäude betriebenen oder allgemein kommerziell verbreiteten Aufzug.
 
-Ein Seil aus Kohlenstoffnanoröhren bis in den geostationären Orbit (36.000 km) bildet die logische Vollendung der vertikalen Transporttechnik.
+### 6.3 Das Konzept eines Weltraumaufzugs
 
----
+Ein Weltraumaufzug ist ein Forschungskonzept. Es setzt ein Seil von der Erdoberfläche bis über die geostationäre Umlaufbahn sowie Kletterfahrzeuge und Lösungen für Betriebs- und Umweltprobleme voraus. Kohlenstoffnanoröhren und andere Materialien wurden als Kandidaten untersucht; ein Seil mit erforderlicher Festigkeit und Qualität wurde jedoch nicht in praktisch nutzbarer Länge und Produktionsmenge hergestellt. Belastbare Bau- oder Transportkosten stehen ebenfalls nicht fest.
 
-## Fazit: Die ingenieurtechnische Würde des vertikalen Transports
+## Fazit: Aufzüge, Sicherheit und die gebaute Umwelt
 
-Der Aufzug vereint 2000 Jahre Ingenieurskunst: von antiken Flaschenzügen über Elisha Otis' Fangbremse und Eulers Reibungslehre bis zu KI-Steuerungen und Raumfahrt-Aerodynamik.
+Aufzüge verbinden mechanische, elektrische und regelungstechnische Systeme, um Personen und Güter in Gebäuden zu bewegen. Ihre Entwicklung beruhte unter anderem auf Fortschritten bei Tragmitteln, Antrieben, Bremsen und automatischer Steuerung.
 
-Ohne Aufzüge gäbe es keine modernen Metropolen. Sie ermöglichen das vertikale Verdichten menschlichen Lebens und Wirtschaftens. In der unerschütterlichen Verlässlichkeit der Millionen täglichen Fahrten liegt der stolzeste Triumph des modernen Maschinenbaus.
+Aufzüge unterstützen die Nutzung hoher Gebäude. Stadtentwicklung hängt zugleich von Verkehr, Flächennutzung, Bauwesen, Energie und Politik ab. Sicherer Betrieb erfordert eine geeignete Auslegung, Montage, Prüfung, Wartung und die Einhaltung der für die jeweilige Anlage geltenden Anforderungen. Schutzeinrichtungen senken Risiken unter festgelegten Bedingungen, schließen Fehler oder Verletzungen aber nicht aus.
+
+## Quellen
+
+- [Library of Congress: Otis' Vorführung im Crystal Palace 1854](https://www.loc.gov/item/today-in-history/september-20/)
+- [National Academies: Geschichte und Funktionsweise von Otis' Sicherheitsvorrichtung](https://www.nationalacademies.org/read/24906/chapter/19)
+- [Smithsonian: Frühe Aufzugsentwicklung und Otis' Vorführung 1854](https://www.govinfo.gov/content/pkg/GOVPUB-SI-PURL-gpo20744/pdf/GOVPUB-SI-PURL-gpo20744.pdf)
+- [Otis: Sicherheitssysteme für Hochhausaufzüge](https://www.otis.com/tools-resources/high-rise-safety-systems)
+- [TK Elevator: Gegengewichte](https://www.tkelevator.com/us/tools/classroom-on-demand/counterweights.html)
+- [ASME: Sicherheitscode für Aufzüge und Fahrtreppen A17.1](https://www.asme.org/codes-standards/find-codes-standards/safety-code-for-elevators-and-escalators/2022)
+- [Hitachi: Nenngeschwindigkeit des Aufzugs im Guangzhou CTF Finance Centre](https://www.hitachi.com/en/press/articles/2019/09/0927/)
+- [Toshiba: Druckregelung bei Hochgeschwindigkeitsaufzügen](https://www.toshiba-elevator.co.jp/elv/infoeng/technology/fastest/tec02.html)
+- [TK Elevator: Ankündigung des MULTI-Konzepts](https://www.tkelevator.com/global-en/newsroom/press-releases/thyssenkrupp-makes-the-future-a-reality-inauguration-of-the-worlds-first-rope-less-horizontal-vertical-elevator-system-multi-119755.html)
+- [NASA NTRS: Schlüsseltechnologien für Weltraumaufzugssysteme](https://ntrs.nasa.gov/citations/20060000015)
+- [J-STAGE: Gruppensteuerung mit Eingabe des Zielstocks](https://www.jstage.jst.go.jp/article/ieejeiss/124/7/124_7_1471/_article/-char/en)

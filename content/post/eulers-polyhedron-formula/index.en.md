@@ -10,6 +10,7 @@ tags:
   - "Geometry"
   - "Euler"
   - "Polyhedron"
+lastmod: "2026-12-13"
 ---
 
 ## Introduction: One of the Most Beautiful Theorems in Mathematics
@@ -19,6 +20,8 @@ In the world of mathematics, there are a few magical formulas that reveal astoni
 The formula is simply this:
 
 $$V - E + F = 2$$
+
+For a finite polyhedral decomposition of a connected closed surface homeomorphic to a sphere (in particular, a convex polyhedron), $V-E+F=2$.
 
 Here, each letter represents an element of a polyhedron:
 - **$V$** (Vertices): Number of vertices
@@ -45,7 +48,7 @@ Indeed, no matter which regular polyhedron we choose, the result is splendidly *
 
 ## An Intuitive Proof of Euler's Formula
 
-Why does it always equal **$2$**? Let's look at an intuitive proof by the French mathematician [Augustin-Louis Cauchy](https://kenji.blog/en/p/cauchy/) (1811). This proof takes a groundbreaking approach by transforming a 3D solid into a "graph on a 2D plane."
+Why does it always equal **$2$**? Let’s look at an intuitive proof by the French mathematician [Augustin-Louis Cauchy](https://kenji.blog/en/p/cauchy/), presented in February 1811 and published in 1813. This proof transforms a 3D solid into a planar graph.
 
 ### Step 1: Flattening the Solid onto a Plane
 
@@ -89,16 +92,7 @@ flowchart TD
 
 ## [Descartes](https://kenji.blog/en/p/descartes/)' Secret Manuscript: Another Tale of Discovery
 
-Actually, about a century before Euler published this theorem, the French philosopher and mathematician [René Descartes](https://kenji.blog/en/p/descartes/) had reached essentially the same theorem.
-[Descartes](https://kenji.blog/en/p/descartes/) focused on the concept of "angular defect" at the vertices of a polyhedron.
-The sum of the angles meeting at a single vertex is $360^\circ$ on a flat plane, but at the vertex of a solid, it is always less than $360^\circ$. This shortfall from $360^\circ$ is called the "angular defect."
-
-[Descartes](https://kenji.blog/en/p/descartes/) discovered a remarkable theorem: "If you add up the angular defects of all vertices, it will always be $720^\circ$ for any polyhedron."
-Expressed as a formula, it looks like this:
-
-$$ \sum (\text{Angular defect}) = 720^\circ $$
-
-This theorem is mathematically perfectly equivalent to Euler's formula $V - E + F = 2$. However, [Descartes](https://kenji.blog/en/p/descartes/) never published this discovery, keeping it hidden in an encrypted manuscript. After his death, the manuscript was deciphered by Leibniz but didn't become widely known. Consequently, this great property was rediscovered by Euler and went down in history as "Euler's formula."
+Descartes wrote about angular defects in an unpublished manuscript, *Progymnasmata de solidorum elementis*, composed around 1623. Leibniz copied part of it in 1676 from a manuscript then held by Claude Clerselier; the work remained unpublished, and the manuscript was rediscovered among Leibniz’s papers and published in 1860. For convex polyhedra, the sum of the angular defects is $720^\circ$, equivalent to $V-E+F=2$. This is a meaningful precursor, but it is inaccurate to say the manuscript was encrypted or that Leibniz deciphered it.
 
 ## The Birth of Topology: "Rubber-Sheet Geometry"
 
@@ -113,6 +107,8 @@ So, what happens to the value of $V - E + F$ in the case of a polyhedron with a 
 Actually, this value changes as the number of holes (genus: $g$) increases.
 
 The general formula is expanded as follows:
+
+For a connected, closed, orientable surface of genus $g$, its Euler characteristic is $2-2g$.
 
 $$V - E + F = 2 - 2g$$
 
@@ -139,6 +135,8 @@ By generalizing the elements of a polyhedron, they considered the alternating su
 
 $$ \chi = k_0 - k_1 + k_2 - k_3 + \dots + (-1)^n k_n $$
 
+For a finite cell complex, the Euler–Poincaré formula is the alternating sum of its cell counts and also of its Betti numbers.
+
 Here, $k_i$ represents the number of $i$-dimensional elements.
 [Poincaré](https://kenji.blog/en/p/poincare/) proved that this $\chi$ is deeply connected to topological invariants called "Betti numbers."
 Intuitively, the Betti number $b_i$ represents "the number of $i$-dimensional holes."
@@ -152,7 +150,7 @@ This discovery proved that the combinatoric approach of "counting elements" perf
 The concepts of topology, which began with the simple equation $V - E + F = 2$, are now applied beyond mathematics in various scientific fields.
 
 ### 1. Fullerenes ($C_{60}$) and Chemistry
-The "fullerene" is a molecule in which carbon atoms bond in a soccer-ball shape. Chemists used Euler's theorem to theoretically prove the fact that "you cannot create a closed spherical molecule without 12 pentagons."
+For a classical fullerene cage made only of pentagonal and hexagonal faces, with three edges meeting at every vertex, Euler’s formula implies that there are exactly 12 pentagons.
 
 ### 2. Network Theory and [Graph Theory](https://kenji.blog/en/p/graph-theory-dijkstra-a-star/)
 Modern society is filled with "networks," such as internet routing and transportation network design. Euler's formula serves as the foundation for determining whether these networks can be drawn on a plane without intersecting. It is also indispensable in proving the "[Four Color Theorem](https://kenji.blog/en/p/four-color-theorem/)."
@@ -167,3 +165,10 @@ Recently gaining attention in AI and machine learning is a method of analyzing t
 An equation of subtraction and addition that even a child can calculate starts from Platonic solids, connects coffee cups and doughnuts, and reaches all the way to cutting-edge data science. This very fact is the greatest charm of mathematics.
 
 No matter how the shapes of the objects we see change, there exists an "essence" that never changes. Euler's polyhedron formula speaks to us of such beautiful truths across more than 300 years of time.
+
+## Sources
+
+- [Cauchy, *Recherches sur les polyèdres* (English translation; read in 1811, published in 1813)](https://www.steelpillow.com/polyhedra/StelFacet/Cauchy1813EngTrans.pdf)
+- [Stanford Encyclopedia of Philosophy, “Descartes’ Mathematics”](https://plato.stanford.edu/archives/fall2022/entries/descartes-mathematics/) and [Bibliothèque nationale de France manuscript record](https://catalogue.bnf.fr/ark:/12148/cb12067962d)
+- [Allen Hatcher, *Algebraic Topology*](https://fanye.scholars.harvard.edu/sites/g/files/omnuum10216/files/fanye/files/algebraic_topology_by_allen_hatcher.pdf)
+- [Max Planck Institute, Euler’s formula and fullerenes](https://www2.fkf.mpg.de/andersen/fullerene/euler.html)
