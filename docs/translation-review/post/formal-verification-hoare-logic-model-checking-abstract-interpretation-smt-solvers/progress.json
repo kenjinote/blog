@@ -2,7 +2,7 @@
   "article": "post/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers",
   "date": "2026-12-17",
   "auditor": "Codex (AI)",
-  "status": "all_13_editions_full_editions_reviewed_sitewide_review_publication_live_verification_pending",
+  "status": "partial_passage_reviews_only_full_edition_audit_pending",
   "source": "index.ja.md",
   "existingTranslations": 12,
   "locales": [
@@ -19,25 +19,10 @@
     "zh-cn",
     "zh-tw"
   ],
-  "reviewedEditions": [
-    "ja",
-    "en",
-    "ar",
-    "de",
-    "es",
-    "fr",
-    "hi",
-    "id",
-    "ko",
-    "pt",
-    "ru",
-    "zh-cn",
-    "zh-tw"
-  ],
   "currentHashesAtPartialReview": {
     "index.ar.md": "58ff8d48a641fbf3e750f52522d17e57c178d7c2016f9fa5497b5fb00b83b80d",
     "index.de.md": "5acc9b2d2eb5eb4732b3edd2e104d0ab222d0ce374025fede480b350f94f50ff",
-    "index.en.md": "b2ab9e5a769986991b14145c8073eba1ea8e4ec6a7e12cd02eb4e64699263b3d",
+    "index.en.md": "2206ad9425716329185a9f46d687955df717f0ebefa09331d0fd3c0e870334d8",
     "index.es.md": "726ff122e4a209b290cf8802eee751d52dbcefdddd8d7c34b05c0951c9f4d857",
     "index.fr.md": "740f746cb96f85e556ccf4b45ff1a5964093c807b0627b5a4498f63922900dc5",
     "index.hi.md": "4d2e4a3d690d90530d81ca58465385d1c7731d9c2232c4af6042b0e077921217",
@@ -183,7 +168,8 @@
     "2026-12-16: §4.3のID版で「convex polyhedra」を「politop cembung」（凸多胞体）としていた箇所を確認。一般の凸多面体は非有界集合も含むため、本文・図・表・出典説明の3表記を既存の「polihedra cembung」に修正。Minéの一次資料はpolyhedra domainをinterval/octagonより高コストの領域として区別し、Zaffanella論文もdomain of convex polyhedraと記載。生成ID HTMLで旧語がなく新語があることを確認。",
     "2026-12-16: Compared the four-approach comparison table in all 13 editions row by row for the six-column structure, scope/limitations, named examples, and five primary references. All locales retain the four approaches and linked references. In EN and zh-CN, changed the automation cell from attributing invariant provision to “AI” to accurately stating that users supply invariants and SMT proves verification conditions; AI assistance remains qualified separately in the EN conclusion.",
     "2026-12-16: Removed duplicated seL4 person-year conclusion paragraphs from ES, HI, ID, KO, and PT; retained each edition’s detailed paragraph covering the ~20 person-years of proof work, ~25 person-years for the whole project, project-specific scope, and references. Confirmed exactly one corresponding pair of figures remains in each affected conclusion.",
-    "2026-12-16: Completed a section 1.1 comparison across all 13 editions. Checked Dijkstra attribution/source, the finite-domain exhaustive-testing qualification, the 2^128 input count and exhaustive-time estimate, Joshua Bloch’s binary-search overflow case, the 32-bit boundary/exception, Java sample, and both primary links. Moved the finite-domain qualification before the example in AR/DE/ES/FR/HI/ID/PT/RU; rewrote the combined test-scope introduction in zh-CN/zh-TW to state the exception before the example. No code or math was changed."
+    "2026-12-16: Completed a section 1.1 comparison across all 13 editions. Checked Dijkstra attribution/source, the finite-domain exhaustive-testing qualification, the 2^128 input count and exhaustive-time estimate, Joshua Bloch’s binary-search overflow case, the 32-bit boundary/exception, Java sample, and both primary links. Moved the finite-domain qualification before the example in AR/DE/ES/FR/HI/ID/PT/RU; rewrote the combined test-scope introduction in zh-CN/zh-TW to state the exception before the example. No code or math was changed.",
+    "2026-12-17: Continued paragraph and formula comparison of the EN edition with JA. Corrections are limited to sections 2.3, 2.4, 4.1, 4.3, and 5.2; these passages are not evidence that the entire English edition or any other translation is complete."
   ],
   "checks": {
     "meaning": {
@@ -516,7 +502,10 @@
     "Corrected ID terminology for convex polyhedra from the narrower “politop” (polytope) to “polihedra cembung” throughout the §4.3 heading, diagram/table, and references.",
     "2026-12-16: Removed unsupported AI-as-invariant-provider attribution from the EN and zh-CN comparison tables; retained the user-supplied-invariant and SMT verification-condition distinction.",
     "Removed a duplicate seL4 person-year paragraph from ES, HI, ID, KO, and PT, retaining the fuller scoped explanation and sources.",
-    "Reordered the finite-input-domain exception before the 64-bit input-space example in eight concise translations; clarified the same condition before the example in Simplified and Traditional Chinese."
+    "Reordered the finite-input-domain exception before the 64-bit input-space example in eight concise translations; clarified the same condition before the example in Simplified and Traditional Chinese.",
+    "2026-12-17: EN section 4.1 now preserves the source report detail that the inherited Ariane 4 alignment routine remained active about 40 seconds after Ariane 5 lift-off; the Inquiry Board report states the SRI entered Flight Mode at H0−3 seconds and the routine stayed active 50 seconds after Flight Mode began.",
+    "2026-12-17: EN section 4.3 restored the source interval multiplication equation, its signed infinite-endpoint convention, the concretization example, machine-integer range-analysis scope, and the widening example progression. The equation and 0×±∞ convention were checked against Antoine Miné’s lecture notes.",
+    "2026-12-17: EN sections 2.3–2.4 restored the general wp verification condition and binary-search loop-invariant equation; section 5.2 now states CompCert’s defined C subset and multi-architecture target scope. These are source-alignment corrections; the English edition remains under full review."
   ],
   "sourceChecks": [
     {
@@ -970,7 +959,9 @@
     "The current external-link inventory covers 38 unique raw URLs and exactly matches the 13 edition sources; reachability evidence is recorded per URL. Same-page fragments, article translation routes, and source-to-rendered body URL presence were checked. Shared-site routes such as author/privacy, exhaustive cross-page navigation, full-site build, publication, and post-publication checks remain pending.",
     "記事限定ビルドでは全サイトの共通ルートまでは検査できない。記事からの /author/ と各ロケールの /privacy/ は一時content rootに含めていないため、生成先に不在でも実サイト上の欠損とは判定していない。全サイト統合ビルドまたは公開ページでの確認が必要。",
     "The comparison table audit is complete for this pass, but it does not complete the full article translation review; several localized editions are concise summaries, and all other sections still require full comparison.",
-    "This pass covers section 1.1 only. Other sections still require full source-to-translation comparison, and AI-only review has not been confirmed by native-language editors."
+    "This pass covers section 1.1 only. Other sections still require full source-to-translation comparison, and AI-only review has not been confirmed by native-language editors.",
+    "2026-12-17 continuation: English source-alignment corrections were made in sections 2.3, 2.4, 4.1, 4.3, and 5.2. The full English edition is still not audited paragraph by paragraph; updated full-page math/diagram rendering and all-link review remain pending.",
+    "2026-12-17 continuation: the updated bundle rendered in an article-slice Hugo build and browser check (13 pages, zero recorded failures); this does not verify the full site or complete translation semantics."
   ],
   "editedAcrossEditions": [
     "ja",
@@ -1391,7 +1382,7 @@
     },
     "interpretation": "Structural signal only; missing headings do not prove omitted meaning because content may be consolidated under other headings. Full paragraph-level comparison remains required."
   },
-  "nextAction": "The priority article now has full-edition AI reviews recorded for all 13 available editions. Continue the sitewide review queue, then complete a full-site build, publication and post-publication live verification.",
+  "nextAction": "Continue the full article audit. The existing 11 translation records are explicitly scope-incomplete; the English edition is not yet recorded, Thai has no translation file, and no edition should be treated as fully reviewed until paragraph-level comparison, terminology, math, code, links, and required render checks are complete.",
   "renderedBuildCheck": {
     "date": "2026-12-16",
     "command": "hugo --contentDir <temporary content directory containing the article bundle> --destination <temporary output> --minify --disableKinds home,section,taxonomy,term,RSS,sitemap,robotsTXT",
@@ -1406,5 +1397,34 @@
     "status": "pending_runtime_initialization_failure",
     "attempt": "Tried initializing the Windows browser inspection runtime twice and after a kernel reset. node_repl returned “failed to write kernel assets: path not found (os error 3)” before listing apps or opening a page. No browser actions occurred. Attempted a fresh read-only desktop/browser inventory with cua.getState() for the local preview; initialization failed before listing browser surfaces because kernel assets could not be written (path not found, OS error 3). No browser navigation or visual inspection occurred.",
     "requiredFollowUp": "Retry in a working browser runtime. Static HTML link/anchor and page-generation checks are recorded separately and do not substitute for visual rendering."
-  }
+  },
+  "partialReviewEditions": [
+    "ja",
+    "en",
+    "ar",
+    "de",
+    "es",
+    "fr",
+    "hi",
+    "id",
+    "ko",
+    "pt",
+    "ru",
+    "zh-cn",
+    "zh-tw"
+  ],
+  "renderedBuildChecks": [
+    {
+      "date": "2026-12-17",
+      "evidence": "docs/translation-review/post/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/continuation-render-2026-12-17.json",
+      "build": "Hugo article-slice build exit 0; all 13 available locale pages generated.",
+      "browser": "13/13 pages HTTP 200; 2 Mermaid diagrams each; 0 KaTeX errors, 0 Mermaid errors, 0 duplicate IDs, 0 page errors.",
+      "limitations": [
+        "Isolated article-bundle build only; no full-site integration build or deployment check.",
+        "This verifies rendering, not full translation equivalence or external link reachability.",
+        "Thai translation file is absent; the 13 checked pages are Japanese plus 12 existing translation files.",
+        "Native-language editorial review remains pending."
+      ]
+    }
+  ]
 }

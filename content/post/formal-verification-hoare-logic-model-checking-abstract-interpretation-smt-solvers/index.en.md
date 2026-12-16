@@ -218,6 +218,10 @@ For a loop with guard $B$, body $S$, invariant $I$, precondition $P$, and postco
 3. <strong>Exit (Postcondition)</strong>: $(I \land \neg B) \implies Q$
 4. <strong>Termination (for total correctness)</strong>: under $I \land B$, a well-founded measure decreases on every execution of $S$.
 
+For a command $C$ with precondition $P$ and desired postcondition $Q$, the verification condition is $P \implies \text{wp}(C, Q)$. Loop invariants and termination measures generate additional obligations; an SMT solver can help check them but does not make arbitrary verification automatic.
+
+$$\text{VC} : \quad P \implies \text{wp}(C, Q)$$
+
 ### 2.4 Walkthrough: Specifying Binary Search and Its Proof Obligations in Dafny
 
 Let us apply Floyd-Hoare logic and weakest preconditions to Joshua Bloch's binary search bug from Section 1.1. Tools such as <strong>Dafny</strong>, <strong>Frama-C</strong>, <strong>SPARK</strong>, and <strong>Verus</strong> can generate and check proof obligations, but the arithmetic model, supported solver theories, annotations, and degree of automation depend on the tool and configuration. The example below is an explicit signed 32-bit safety model, not a claim that every tool inserts or automatically discharges this obligation.
@@ -271,7 +275,11 @@ method BinarySearch(a: array<int>, key: int) returns (index: int)
 }
 ```
 
-The example illustrates proof obligations for the stated specification and Dafny’s mathematical-integer model; it was reviewed statically but not run through Dafny. The proof depends on the stated sortedness precondition and the implementation shown. We can organize the obligations as follows:
+The example illustrates proof obligations for the stated specification and Dafny’s mathematical-integer model; it was reviewed statically but not run through Dafny. The proof depends on the stated sortedness precondition and the implementation shown. The loop invariant is the conjunction:
+
+$$I(\text{low}, \text{high}) \equiv (0 \le \text{low} \le \text{high} \le N) \land \left(\forall k \in [0, N),\; k \notin [\text{low}, \text{high}) \implies a[k] \neq \text{key}\right)$$
+
+We can organize the obligations as follows:
 1. <strong>Initialization</strong>: Before the loop, $\text{low}=0$ and $\text{high}=N$. The bounds invariant holds. The interval outside $[0,N)$ contains no array indices, so the exclusion invariant holds vacuously.
 2. <strong>Search bounds and array safety</strong>: Inside the loop body, $I_1 \land (\text{low} < \text{high})$ holds. Because Dafny `int` is mathematical, fixed-width overflow does not arise in this example. Integer division gives $0 \le \lfloor(\text{high} - \text{low})/2\rfloor < \text{high} - \text{low}$, which implies:
      $$0 \le \text{low} \le \underbrace{\text{low} + \left\lfloor\frac{\text{high} - \text{low}}{2}\right\rfloor}_{\text{mid}} < \text{high} \le a.\text{Length}$$
@@ -417,6 +425,8 @@ The inquiry report describes the following chain of technical events:
 6. The inquiry board reports that the standby SRI failed at H0+36.7 seconds and the active SRI, running identical software, failed for the same reason about 50 milliseconds later.
 7. The active SRI then transmitted diagnostic information on the bus. The On-Board Computer (OBC) misinterpreted it as flight data and used it to calculate a correction for an attitude deviation that had not occurred. It commanded large nozzle movements, and the resulting rapid attitude change led to the launcher's breakup.
 
+The alignment function that triggered the overflow was no longer needed after lift-off. An inherited Ariane 4 requirement kept it active for 50 seconds after the SRIs entered Flight Mode; on Ariane 5, that meant it continued running for about 40 seconds after lift-off.
+
 The event sequence and technical findings are documented in the <a href="https://esamultimedia.esa.int/docs/esa-x-1819eng.pdf">original Ariane 501 Inquiry Board report (English PDF)</a>.
 
 ### 4.2 Patrick & Radhia Cousot's Abstract Interpretation (1977) and Galois Connections
@@ -468,15 +478,36 @@ flowchart TD
 
 ### 4.3 Numerical Abstract Domains (Intervals, Octagons, Polyhedra) and Widening ($\nabla$)
 
-The choice of abstract domain $\mathcal{A}$ governs the balance between <strong>precision</strong> (eliminating false alarms) and <strong>computational complexity</strong>:
+The choice of abstract domain $\mathcal{A}$ governs the balance between <strong>precision</strong> (how much it can reduce false alarms) and <strong>analysis cost</strong>, which varies with the program, implementation, and configuration:
 
 1. <strong>The Interval Domain ($\text{Intervals}$, Cousot & Cousot 1976)</strong>:
-   Approximates each variable $x_i$ independently by a bounding interval $[l_i, u_i]$ with $l_i, u_i \in \mathbb{Z} \cup \{-\infty, +\infty\}$. For example, $\alpha(\{1, 5, 10\}) = [1, 10]$. Interval arithmetic computes:
+   Approximates each variable $x_i$ independently by a bounding interval $[l_i, u_i]$ with $l_i, u_i \in \mathbb{Z} \cup \{-\infty, +\infty\}$. For example, $S = \{1, 5, 6, 10\}$ is abstracted to the smallest interval that fills its gaps:
+
+$$\alpha(S) = [1, 10], \qquad \gamma([1, 10]) = \{1, 2, 3, 4, 5, 6, 7, 8, 9, 10\}$$
+
+Interval arithmetic computes:
    $$\begin{aligned}
    [a, b] +^\# [c, d] &= [a + c,\; b + d] \\
-   [a, b] -^\# [c, d] &= [a - d,\; b - c]
+   [a, b] -^\# [c, d] &= [a - d,\; b - c] \\
+   [a, b] \times^\# [c, d] &= [\min(ac, ad, bc, bd),\; \max(ac, ad, bc, bd)]
    \end{aligned}$$
-   To prevent loops like `while (x < 1000000) x++;` from requiring $1,000,000$ iterations to converge, Cousot & Cousot introduced the <strong>Widening Operator ($\nabla$)</strong>, which extrapolates unstable bounds directly to $\pm\infty$:
+   For multiplication, finite endpoints use ordinary multiplication; infinite endpoints follow sign rules, with $0 \times (+\infty) = 0 \times (-\infty) = 0$ ([Miné's interval-arithmetic lecture notes](https://www.di.ens.fr/~rival/semverif-2014/sem-10-ia.pdf)).
+
+   Interval analysis tracks bounds for each variable and can report when a computed range exceeds the safe range of a machine integer type. Establishing bounds for a specific Ariane 5 input requires an analysis configured with the implementation, input range, and numerical model. No measured Ariane 5 analysis result or run time is claimed here.
+
+   For example, consider this loop:
+
+   ```c
+   int main(void) {
+       int x = 0;
+       while (x < 1000000) {
+           x = x + 1;
+       }
+       return 0;
+   }
+   ```
+
+   A naive iteration from $I_0 = [0, 0]$ gives $I_1 = [0, 0] \sqcup^\# [1, 1] = [0, 1]$, then $I_2 = [0, 2]$, and continues growing. Reaching a stable interval by iteration alone can take many steps. Cousot & Cousot introduced the <strong>Widening Operator ($\nabla$)</strong> to extrapolate growing bounds directly to $\pm\infty$:
    $$[a, b] \nabla [c, d] = \Big[\text{if } c < a \text{ then } -\infty \text{ else } a, \quad \text{if } d > b \text{ then } +\infty \text{ else } b\Big]$$
    A widening can make this analysis converge to a finite post-fixpoint without iterating one million times. A narrowing strategy may recover a tighter interval for this example, but the result and number of iterations depend on the transfer functions, widening/narrowing choices, and iteration schedule; neither exactness nor a fixed iteration count is guaranteed in general.
 2. <strong>The <a href="https://mine.perso.lip6.fr/publi/article-mine-HOSC06.pdf">Octagon Domain</a> (Antoine Miné)</strong>:
@@ -525,7 +556,7 @@ Coq/Rocq's core language is the <strong>Calculus of Inductive Constructions (CIC
 Two well-known projects demonstrate that formal verification has been applied to substantial software systems:
 
 1. <strong>CompCert — A C Compiler with a Machine-Checked Semantic-Preservation Proof (Xavier Leroy et al., INRIA)</strong>:
-   Even if you verify your C source code, a bug in `gcc` or `clang` can silently miscompile your code into buggy machine assembly. <strong>Xavier Leroy</strong> and collaborators developed <strong>CompCert</strong> in Coq/Rocq. Its machine-checked <strong>semantic-preservation theorem</strong> states, at a high level, that when compilation succeeds, generated-code behaviors are included among the behaviors allowed by the formal source semantics. The result is scoped to CompCert C, the modeled source and target semantics, and the verified compiler implementation; it does not certify the entire toolchain or execution environment. [CompCert development](https://compcert.org/doc/), [user manual](https://compcert.org/man/manual001.html):
+   Even if you verify your C source code, a bug in `gcc` or `clang` can silently miscompile your code into buggy machine assembly. <strong>Xavier Leroy</strong> and collaborators developed <strong>CompCert</strong> in Coq/Rocq, an optimizing compiler for a large, formally defined subset of C that targets several architectures. Its machine-checked <strong>semantic-preservation theorem</strong> states, at a high level, that when compilation succeeds, generated-code behaviors are included among the behaviors allowed by the formal source semantics. The result is scoped to CompCert C, the modeled source and target semantics, and the verified compiler implementation; it does not certify the entire toolchain or execution environment. [CompCert development](https://compcert.org/doc/), [user manual](https://compcert.org/man/manual001.html):
    $$\forall S, C.\; \text{Compile}(S) = \text{OK}(C) \implies \text{Behaviors}(C) \subseteq \text{Behaviors}(S)$$
    The 2011 Csmith study reported more than 325 previously unknown compiler bugs over a three-year testing effort. Among the compilers tested, the authors reported that Csmith could not find wrong-code errors in the then-current verified middle-end of CompCert. This is a result for the versions and components tested, not a general guarantee about every compiler component or build. [PLDI 2011 paper and materials](https://www.flux.utah.edu/paper/yang-pldi11/).
 2. <strong>seL4 — A Verified OS Microkernel (Gerwin Klein et al., NICTA / UNSW, 2009)</strong>:
