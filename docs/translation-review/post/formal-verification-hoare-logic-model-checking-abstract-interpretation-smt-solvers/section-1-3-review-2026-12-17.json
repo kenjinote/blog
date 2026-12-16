@@ -1,0 +1,82 @@
+{
+  "date": "2026-12-17",
+  "article": "post/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers",
+  "section": "1.3",
+  "reviewer": "Codex (AI)",
+  "reviewKind": "ai",
+  "scope": "Section 1.3 on decidability limits and sound over-approximation, checked in all 13 editions. Compared model/property scoping, the reachability/bad-state equations and implication, soundness interpretation, false-positive explanation, and strategy diagram labels.",
+  "sources": [
+    "https://plato.stanford.edu/archives/sum2025/entries/recursive-functions/index.html#Undecidability",
+    "https://www.di.ens.fr/~cousot/COUSOTpapers/publications.www/CousotCousot-POPL-77-ACM-p238--252-1977.pdf"
+  ],
+  "corrections": "No correction was required. Claims consistently concern the modeled semantics and specified properties, not arbitrary bugs or every execution environment.",
+  "checks": {
+    "meaning": "Each edition states that undecidability does not preclude proofs about a specified model/property; a sound over-approximation disjoint from modeled bad states implies exact reachable states are also safe. A non-empty abstract overlap may be a real violation or a spurious alarm.",
+    "terminology": "Checked undecidability, soundness, over-approximation, exact/abstract reachable states, and modeled bad-state terms.",
+    "mathematics": "Compared R_exact ⊆ R_approx and R_approx ∩ B = ∅ ⇒ R_exact ∩ B = ∅ across editions; the flowchart condition is appropriately scoped to the analysis.",
+    "code": {
+      "status": "not_applicable",
+      "note": "This section contains no executable example."
+    },
+    "links": "Checked section citations and the local cross-reference to the later abstract-interpretation treatment."
+  },
+  "editions": {
+    "ja": {
+      "file": "index.ja.md",
+      "sha256": "587e3c1c3ef583596b286e90c002a30255bba9f0a6e9318dc2c0b4fee7d55af5"
+    },
+    "en": {
+      "file": "index.en.md",
+      "sha256": "015d593884c9cc1482680f13f652882b67f1555e2dc3b8679de2a56ea19fa169"
+    },
+    "ar": {
+      "file": "index.ar.md",
+      "sha256": "75f5fae2fb0a11a68795105e36b15a356a8edac20ecb522ce90617316bf59ddf"
+    },
+    "de": {
+      "file": "index.de.md",
+      "sha256": "006d6e8fa36da8f56db6a4f7388115bdda7a411079aa13d41aac30179eefb7b7"
+    },
+    "es": {
+      "file": "index.es.md",
+      "sha256": "8b7b02fcd42b396c0511101b0417cab57e2f0436072c4430c852796f7d078304"
+    },
+    "fr": {
+      "file": "index.fr.md",
+      "sha256": "5c5cc1a9b37ac1594559143596a7b01c2765bcf136449d6f54234a452c11884e"
+    },
+    "hi": {
+      "file": "index.hi.md",
+      "sha256": "2e869dcc15b5eed48a1c7726ebf6ea2ff49b576416fed1862253b881b789f5d8"
+    },
+    "id": {
+      "file": "index.id.md",
+      "sha256": "ab70340881c68fcf3e788254c6fc408ae579d55efe30d388b60865f3d3315467"
+    },
+    "ko": {
+      "file": "index.ko.md",
+      "sha256": "d15ef0c180c0296c85f1dd2e42fdbd43eca20004ae086504f9a576c4b95818ec"
+    },
+    "pt": {
+      "file": "index.pt.md",
+      "sha256": "5cc13c2412e6bac671a7b01cd78829562741f12af9de13d033e93a09e00a8d8f"
+    },
+    "ru": {
+      "file": "index.ru.md",
+      "sha256": "0f49eb0947df7f4033eb823191e2f19355adf6b8e3d253392ad6e55f02e507e7"
+    },
+    "zh-cn": {
+      "file": "index.zh-cn.md",
+      "sha256": "d27ad75981cdb76a0bd7426f718c6d2d1c64eb1502375a2c287611b819850205"
+    },
+    "zh-tw": {
+      "file": "index.zh-tw.md",
+      "sha256": "8946525be47c7163d4e5c99dc2805a119c4ec997b94252488f8e284d9a5539b8"
+    }
+  },
+  "limitations": [
+    "AI review only; no native-language human sign-off.",
+    "This is a section-level comparison; remaining article claims and the rest of the site are still under review.",
+    "Publication and live verification remain pending."
+  ]
+}
