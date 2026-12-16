@@ -106,11 +106,11 @@ Können quantenmechanische Wahrscheinlichkeiten nach der <strong>Bornschen Regel
 
 ### Das Zufallsargument (The Luck / Mind Argument)
 
-Wenn Ihre Entscheidung zwischen einer moralischen Pflicht $A$ und einem Verbrechen $B$ durch einen <strong>unverursachten, rein zufälligen Quantensprung</strong> in einem Ionenkanal Ihres präfrontalen Kortex entschieden wird, dann haben <strong>nicht Sie</strong> die Entscheidung rational kontrolliert – sondern der blinde Zufall eines subatomaren Würfelwurfs! Wie <strong>Peter van Inwagens Rollback-Argument (2000)</strong> und <strong>Alfred Meles Cross-World Luck (2006)</strong> zeigen: Wenn Gott das Universum 1.000-mal an den Punkt eine Millisekunde vor der Wahl zurückspult und der Akteur bei exakt identischer Charakter-, Motiv- und Bewusstseinslage 500-mal lügt und 500-mal die Wahrheit sagt, dann ist der Unterschied zwischen beiden Welten bloßes <strong>Zufallsglück (Luck)</strong>, das moralische Verantwortung untergräbt.
+Der Einwand des Glücksarguments lautet: Wenn eine indeterministische Entscheidung allein durch Zufall zwischen zwei Optionen festgelegt wird, scheint die Kontrolle des Akteurs zu fehlen. Ein Gedankenexperiment mit wiederholten Durchläufen fragt, ob gleichartige vorherige Bedingungen bei unterschiedlichen Entscheidungen Kontrolle erklären können; gleiche Wahrscheinlichkeiten garantieren jedoch weder exakt 500 Ergebnisse je Option noch beweisen sie, dass der Unterschied „bloßes Glück“ ist. Libertarische Antworten und Einwände dagegen bleiben umstritten ([SEP](https://plato.stanford.edu/entries/incompatibilism-theories/)).
 
 ### Libertarische Modelle und Galen Strawsons Basisargument (1994)
 
-Libertarier antworten darauf entweder mit <strong>Robert Kanes „Self-Forming Actions“ (SFAs)</strong> (bei inneren moralischen Zerrissenheitskonflikten bemüht sich der Akteur aktiv um beide Optionen zugleich, sodass er das Ergebnis in jedem Fall intentional bejaht) oder mit der <strong>Akteurskausalität (Agent-Causation)</strong> von <strong>Roderick Chisholm</strong> und <strong>Timothy O'Connor</strong> (die Person als Substanz startet als „unbewegter Beweger“ eine neue Kausalkette $S \xrightarrow{\text{agent-causes}} A$).
+Libertarier verweisen etwa auf Robert Kanes <strong>Self-Forming Actions (SFAs)</strong>: In manchen Konfliktsituationen soll eine unbestimmte Willensanstrengung an der Wahl mitwirken, ohne sie festzulegen. Kane änderte seine frühere Erklärung gleichzeitiger doppelter Anstrengungen 2024 zu zeitlich aufeinanderfolgenden Anstrengungen. Ob dies den Einwand des Zufalls entkräftet, bleibt umstritten ([SEP](https://plato.stanford.edu/entries/incompatibilism-theories/)). Andere vertreten die <strong>Akteurskausalität</strong> von Chisholm und O’Connor ($S \xrightarrow{\text{agent-causes}} A$).
 
 Doch <strong>Galen Strawson</strong> bewies 1994 mit seinem <strong>Basisargument (The Basic Argument)</strong>, dass letzte moralische Verantwortung unabhängig von Determinismus oder Indeterminismus <strong>logisch unmöglich</strong> ist:
 1. Man tut, was man tut ($A$), aufgrund dessen, wie man geistig und charakterlich beschaffen ist ($M_1$).
@@ -120,6 +120,8 @@ Doch <strong>Galen Strawson</strong> bewies 1994 mit seinem <strong>Basisargumen
 
 ---
 
+
+**Reichweite dieses Abschnitts:** Das quanten-neuronale Beispiel ist hypothetisch und keine etablierte Erklärung dafür, wie Entscheidungen im Gehirn entstehen. Das Zufallsargument stellt eine wichtige Frage nach der Kontrolle bei indeterministischen Entscheidungen; seine Schlussfolgerung ist umstritten, und es gibt libertarische Antworten. Strawsons Basisargument betrifft die „letztgültige“ moralische Verantwortung und entscheidet nicht jede Bedeutung von Verantwortung. Siehe die [SEP-Diskussion zu Willensfreiheit und Zufall](https://plato.stanford.edu/entries/freewill/) sowie [Kritik und Antworten zu Strawson](https://plato.stanford.edu/entries/skepticism-moral-responsibility/).
 ## 4. Die kompatibilistische Revolution: Von Hume zu Harry Frankfurts Gegenbeispielen
 
 Für <strong>Thomas Hobbes</strong> und <strong>David Hume</strong> (*Eine Untersuchung über den menschlichen Verstand*, 1748, Abschnitt VIII) ist der Gegensatz zu Freiheit nicht kausale Notwendigkeit, sondern <strong>äußerer Zwang (Ketten, Gefängnis, Bedrohung)</strong>. Mehr noch: Nur wenn eine Tat kausal aus dem beständigen Charakter einer Person hervorgeht, kann die Person für sie verantwortlich gemacht werden!

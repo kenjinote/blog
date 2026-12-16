@@ -110,7 +110,7 @@ Si tu decisión moral entre denunciar un delito ($A$) o aceptar un soborno ($B$)
 
 ### Modelos libertarios y el Argumento Básico de Galen Strawson (1994)
 
-Los libertarios responden mediante las <strong>Acciones Autoformadoras (Self-Forming Actions, SFA)</strong> de <strong>Robert Kane (1996)</strong> (en decisiones desgarradas, el agente realiza un esfuerzo dual de voluntad hacia ambas opciones en redes neuronales caóticas, respaldando cualquiera de los resultados) o mediante la <strong>Causalidad del Agente (Agent-Causation)</strong> de <strong>Roderick Chisholm</strong> y <strong>Timothy O'Connor</strong> ($S \xrightarrow{\text{agent-causes}} A$).
+Los libertarios responden, por ejemplo, con las <strong>acciones autoformadoras (SFA)</strong> de Robert Kane: en algunos conflictos, un esfuerzo de voluntad indeterminado contribuiría a la elección sin determinarla. Kane revisó en 2024 su antigua propuesta de esfuerzos simultáneos y pasó a describir esfuerzos sucesivos durante la deliberación; si esto responde a la objeción de la suerte sigue en discusión ([SEP](https://plato.stanford.edu/entries/incompatibilism-theories/)). Otros defienden la <strong>causalidad del agente</strong> de Chisholm y O’Connor ($S \xrightarrow{\text{agent-causes}} A$).
 
 No obstante, <strong>Galen Strawson</strong> demostró en 1994 con su <strong>Argumento Básico (The Basic Argument)</strong> que la responsabilidad moral última es <strong>lógicamente imposible</strong>, sea el universo determinista o indeterminista:
 1. Cuando actúas ($A$), haces lo que haces debido a cómo eres mental y caracterológicamente ($M_1$).
@@ -119,6 +119,8 @@ No obstante, <strong>Galen Strawson</strong> demostró en 1994 con su <strong>Ar
 
 ---
 
+
+**Alcance de esta sección:** El ejemplo cuántico-neuronal es hipotético; no es una explicación demostrada de cómo se producen las decisiones en el cerebro. El argumento de la suerte plantea un desafío importante sobre el control en las decisiones indeterministas, pero su conclusión es discutida y existen respuestas libertarias. El argumento básico de Strawson trata la responsabilidad moral «última» y no resuelve todos los sentidos de responsabilidad. Véanse el [análisis de la SEP sobre libre albedrío y suerte](https://plato.stanford.edu/entries/freewill/) y las [críticas y respuestas a Strawson](https://plato.stanford.edu/entries/skepticism-moral-responsibility/).
 ## 4. La revolución compatibilista: De Hume a los casos de Harry Frankfurt
 
 Para <strong>Thomas Hobbes</strong> y <strong>David Hume</strong> (*Investigación sobre el entendimiento humano*, 1748, Sección VIII), la libertad no se opone a la necesidad causal, sino a la <strong>coacción externa (cadenas, prisión, amenazas)</strong>. Más aún: ¡solo cuando un acto brota causalmente del carácter duradero y los motivos del agente podemos atribuirle responsabilidad moral!

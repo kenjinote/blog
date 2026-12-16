@@ -123,11 +123,11 @@ $$|\psi\rangle = c_1 |\text{발화: 행위 } A\text{ 선택}\rangle + c_2 |\text
 ### '운의 논증 / 마인드 논증(The Luck / Mind Argument)': 우연은 자유가 아니다
 
 만약 당신이 도덕적 결단을 내리는 마지막 순간, 당신의 성격·신념·가치관·숙고로도 $A$와 $B$가 결정되지 않고 전두엽 뉴런의 <strong>원인 없는 순수 확률적 양자 점프(주사위 굴리기)</strong>에 의해 결과가 결정된다면, 그것은 당신이 이성적으로 통제한 것이 아니라 <strong>맹목적인 우연(Blind Chance)</strong>이 결정한 것이다!
-* <strong>판 인바겐의 '되감기 논증(Rollback Argument, 2000)'과 알프레드 밀(Alfred Mele, 2006)의 '가능세계 간 운(Cross-world Luck)'</strong>: 신이 우주의 시간을 결단 1밀리초 전으로 되감아 똑같은 초기 조건에서 1,000번 재생했을 때, 500번은 진실을 말하고 500번은 거짓말을 한다면, 진실을 말한 1회차의 앨리스와 거짓말을 한 2회차의 앨리스 사이에는 결단 직전까지 원자 하나까지 아무런 차이가 없다. 그 차이는 순전히 <strong>운(Luck)</strong>일 뿐이며, 순수한 운에 도덕적 책임을 물을 수는 없다.
+* <strong>판 인바겐의 되감기 논증(Rollback Argument, 2000)과 앨프리드 멜의 교차 세계 운(Cross-World Luck, 2006)</strong>: 반복 재생 사고실험은 선택 전 조건이 같거나 최대한 비슷한 세계들에서 결과가 달라질 때, 그 차이를 행위자의 통제로 설명할 수 있는지 묻는다. 같은 확률이라도 1,000회에서 결과가 정확히 500회씩 나온다고 보장하지 않으며, 사례만으로 그 차이가 순전히 운이라고 확정되지는 않는다. 이에 대한 자유의지론자들의 답변도 논쟁 중이다([SEP](https://plato.stanford.edu/entries/incompatibilism-theories/)).
 
 ### 자유의지론의 대응과 갤런 스트로슨의 '기본 논증(Basic Argument)'
 
-1. <strong>로버트 케인(Robert Kane, 1996)의 '자기형성적 행위(Self-Forming Actions, SFAs)'</strong>: 도덕적 의무와 개인적 야망이 격렬하게 갈등할 때 뇌의 두 신경망이 비평형 열역학적 카오스 상태에 빠져 양자 불확정성을 증폭시킨다. 행위자는 두 목표 모두를 위해 동시에 능동적인 의지적 노력(Dual efforts of will)을 기울이고 있으므로, 어느 쪽이 승리하든 행위자 자신의 이유에 기반한 자발적 행위(<strong>복수 자발적 통제 / Plural Voluntary Control</strong>)가 된다.
+1. <strong>로버트 케인(Robert Kane)의 자기형성적 행위(SFA)</strong>: 일부 동기 갈등에서 불확정적인 의지의 노력이 선택에 기여하지만 선택을 결정하지 않는다는 설명이다. 케인은 2024년에 동시적 이중 노력에 관한 종전의 답변을 숙고 과정에서 서로 다른 시점에 노력이 이어지는 설명으로 수정했다. 이것이 운 논증에 답하는지는 여전히 논쟁 중이다([SEP](https://plato.stanford.edu/entries/incompatibilism-theories/)).
 2. <strong>치점과 오코너(Chisholm & O'Connor)의 '행위자 인과(Agent-Causation)'</strong>: 사건이 사건을 일으키는 사건인과($E_1 \to E_2$)와 별개로, 실체로서의 자아 $S$가 '움직여지지 않는 제1동자(Prime Mover Unmoved)'로서 새로운 인과 사슬을 직접 기동한다($S \xrightarrow{\text{agent-causes}} A$).
 
 그러나 영국의 철학자 <strong>갤런 스트로슨(Galen Strawson, 1994)</strong>은 <strong>'기본 논증(The Basic Argument)'</strong>을 통해 결정론 여부와 무관하게 궁극적 도덕적 책임은 <strong>논리적으로 불가능</strong>함을 증명했다.
@@ -139,6 +139,8 @@ $$|\psi\rangle = c_1 |\text{발화: 행위 } A\text{ 선택}\rangle + c_2 |\text
 
 ---
 
+
+**이 절의 범위:** 양자와 뇌를 연결한 사례는 사고실험이며, 뇌에서 선택이 일어나는 방식에 관해 입증된 설명이 아니다. 운 논증은 비결정적 선택에서 통제가 가능한지 중요한 문제를 제기하지만, 결론은 논쟁 중이고 자유의지론자의 응답도 있다. 스트로슨의 기본 논증은 “궁극적” 도덕적 책임을 겨냥하며 책임의 모든 의미를 결정하지 않는다. [자유의지와 운에 관한 SEP 논의](https://plato.stanford.edu/entries/freewill/) 및 [스트로슨 논증에 대한 비판과 응답](https://plato.stanford.edu/entries/skepticism-moral-responsibility/)을 참조하라.
 ## 4. 양립가능론의 혁명: 홉스·흄에서 프랑크푸르트 사례까지
 
 <strong>데이비드 흄(David Hume, 1748)</strong>은 『인간 지성 탐구』 제8장에서 자유와 대립하는 것은 인과적 필연성이 아니라 감옥의 사슬이나 협박 같은 <strong>'외적 강제(Coercion)'</strong>라고 역설했다. 오히려 행위가 행위자의 지속적인 성격과 동기에서 인과적으로 산출되어야만 도덕적 비난과 칭찬이 가능하다. 그러나 고전적 양립가능론은 외적 구속이 없는데도 부자유스러운 <strong>내적 강박(약물 중독자, 도벽 환자)</strong>을 설명하기 어려웠다.

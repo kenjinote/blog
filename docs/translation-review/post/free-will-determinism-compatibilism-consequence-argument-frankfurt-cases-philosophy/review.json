@@ -3,8 +3,8 @@
   "article": "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.ja.md",
   "reviewedAt": "2026-12-17",
   "reviewer": "Codex (AI)",
-  "sourceHash": "4e702a2a47c94dee90ef94d70757e290c6c8eea23d0e5d9b272fd41d8bca1731",
-  "scope": "Section 1 opening/brain-atom estimate and position-taxonomy passage; section 2 Rule Beta proof and objections; section 5 neuroscience subsection only. All records intentionally scope-incomplete.",
+  "sourceHash": "d16f6adacca970c582a0c96d36de18d0d072e434f0a7e806a5ac67d7035072f5",
+  "scope": "Section 1 opening/brain-atom estimate and position taxonomy; section 2 modal proof and selected objections; selected section 3 passages on quantum interpretation, Bell/Kochen–Specker scope, luck argument, Kane SFA, rollback thought experiment and Strawson Basic Argument; section 5 neuroscience subsection. All 12 translations remain scope-incomplete pending review of the rest of the article.",
   "translations": [
     "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.ar.md",
     "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.de.md",
@@ -24,456 +24,444 @@
       "source": "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.ja.md",
       "reviewedAt": "2026-12-17",
       "reviewer": "Codex (AI)",
-      "sourceHash": "4e702a2a47c94dee90ef94d70757e290c6c8eea23d0e5d9b272fd41d8bca1731",
-      "translationHash": "6897fe2bd2cfd1ee447066cf461cf843fa4383b2c82b94cf1314dcd103cbe0c2",
+      "sourceHash": "d16f6adacca970c582a0c96d36de18d0d072e434f0a7e806a5ac67d7035072f5",
+      "translationHash": "228d1442baade8044af94a5aa85c0f65652c91db9564e26e28239cef736cca60",
       "reviewKind": "ai",
       "scopeIncomplete": true,
-      "summary": "Partial AI review: section 1 opening/position taxonomy, section 2 modal derivation and Rule Beta objections, and section 5 neuroscience subsection. Other article sections and the remainder of these editions are pending.",
+      "summary": "Partial AI review: section 1 opening/position taxonomy, section 2 modal proof and selected objections, selected section 3 quantum/luck/Kane/Strawson passages, and section 5 neuroscience. The rest of the article is not reviewed.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the section 2 definition of N, Rules alpha/beta, seven-step derivation, and Lewis/McKay–Johnson objections with the Japanese source and SEP. Clarified that the McKay–Johnson counterexample challenges the original N plus Rule beta, not every version of the Consequence Argument. The rest of the article remains unaudited."
+          "note": "Compared the stated section 3 quantum-to-free-will inference, rollback/cross-world luck examples, Kane self-forming-action account, and Strawson Basic Argument with the Japanese source and current SEP discussions. Removed unsupported certainty and clarified that the arguments are contested; only the named passages are covered."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked terminology for fixity of past/laws, transfer of powerlessness, agglomeration, and the distinction between the original N/Rule beta and proposed repairs N* and beta2. Native-speaker review remains pending."
+          "note": "Qualified local and noncontextual hidden-variable claims; distinguished indeterminism from control, Kane’s indeterminate efforts from a proven neural mechanism, and ultimate moral responsibility from all senses of responsibility. Native-language review remains pending."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Checked the section 2 symbolic definitions and all seven proof steps against SEP; verified that each of the 13 editions contains seven numbered derivation rows. Equations elsewhere remain unaudited."
+          "note": "Checked the section 3 state superposition normalization and conditional Born-rule probabilities. The 50/50 numbers are now explicitly illustrative rather than a measured neural probability; the remaining equations in the article have not been audited."
         },
         "code": {
-          "status": "not_applicable",
-          "note": "Section 2 contains no executable code. Other article diagrams and code remain outside this reviewed scope."
+          "status": "checked",
+          "note": "Previously checked the section 1 position-map Mermaid source. Sections 2 and 3 have no executable code; the rest of the article’s diagrams/code remain unaudited."
         },
         "links": {
           "status": "checked",
-          "note": "Added and checked the linked SEP overview supporting the Rule alpha/beta presentation, McKay–Johnson agglomeration counterexample, and N*/beta2 repair discussion. Other links remain unaudited."
+          "note": "Added SEP references for Bell and Kochen–Specker theorem scope, quantum determinism, libertarian theories/luck responses, and criticisms/replies to Strawson. The slice build rendered both philosophical overview links in all 13 editions; other article links remain unaudited."
         }
       },
       "limitations": [
-        "This is a partial AI review of section 1 opening/position taxonomy, section 2 modal proof and selected objections, and section 5 neuroscience subsection. Article and translation review is incomplete; ledger status remains scope-incomplete.",
-        "No native-speaker proofreading was performed. Translation prose outside the specified passages and all other article sections remain unreviewed.",
-        "The section 2 seven-step argument and cited SEP discussion were checked textually. Browser visual review of math rendering and the full article diagrams, publication, and post-publication confirmation remain pending.",
-        "A Hugo 0.139 minified content-slice build succeeded for all 13 editions; 13 rendered article pages contained the SEP reference link. Browser visual review of math rendering and diagrams, publication, and post-publication confirmation remain pending."
+        "Partial AI-only review. It covers the section 1 opening/position map, section 2 proof and selected replies, selected section 3 passages, and section 5 neuroscience subsection; it does not cover the rest of the article.",
+        "The quantum-neural scenario remains a hypothetical thought experiment, not an empirical neuroscience claim. AI-drafted translations have not had native-speaker or subject-matter expert sign-off.",
+        "A Hugo 0.139 minified article-slice build generated all 13 editions; all 13 rendered pages included the new SEP references. No full-site build, browser visual/accessibility review, deployment, or post-publication check was completed."
       ]
     },
     "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.de.md": {
       "source": "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.ja.md",
       "reviewedAt": "2026-12-17",
       "reviewer": "Codex (AI)",
-      "sourceHash": "4e702a2a47c94dee90ef94d70757e290c6c8eea23d0e5d9b272fd41d8bca1731",
-      "translationHash": "8b99ef07b22b6846d442999f921ad7a2d1ddb6fc85ed845dfe0ca17124dec096",
+      "sourceHash": "d16f6adacca970c582a0c96d36de18d0d072e434f0a7e806a5ac67d7035072f5",
+      "translationHash": "29cb30c01cbe121b47d024f640273c56571c2e7cfa4022264c4b4e991173ec60",
       "reviewKind": "ai",
       "scopeIncomplete": true,
-      "summary": "Partial AI review: section 1 opening/position taxonomy, section 2 modal derivation and Rule Beta objections, and section 5 neuroscience subsection. Other article sections and the remainder of these editions are pending.",
+      "summary": "Partial AI review: section 1 opening/position taxonomy, section 2 modal proof and selected objections, selected section 3 quantum/luck/Kane/Strawson passages, and section 5 neuroscience. The rest of the article is not reviewed.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the section 2 definition of N, Rules alpha/beta, seven-step derivation, and Lewis/McKay–Johnson objections with the Japanese source and SEP. Clarified that the McKay–Johnson counterexample challenges the original N plus Rule beta, not every version of the Consequence Argument. The rest of the article remains unaudited."
+          "note": "Compared the stated section 3 quantum-to-free-will inference, rollback/cross-world luck examples, Kane self-forming-action account, and Strawson Basic Argument with the Japanese source and current SEP discussions. Removed unsupported certainty and clarified that the arguments are contested; only the named passages are covered."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked terminology for fixity of past/laws, transfer of powerlessness, agglomeration, and the distinction between the original N/Rule beta and proposed repairs N* and beta2. Native-speaker review remains pending."
+          "note": "Qualified local and noncontextual hidden-variable claims; distinguished indeterminism from control, Kane’s indeterminate efforts from a proven neural mechanism, and ultimate moral responsibility from all senses of responsibility. Native-language review remains pending."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Checked the section 2 symbolic definitions and all seven proof steps against SEP; verified that each of the 13 editions contains seven numbered derivation rows. Equations elsewhere remain unaudited."
+          "note": "Checked the section 3 state superposition normalization and conditional Born-rule probabilities. The 50/50 numbers are now explicitly illustrative rather than a measured neural probability; the remaining equations in the article have not been audited."
         },
         "code": {
-          "status": "not_applicable",
-          "note": "Section 2 contains no executable code. Other article diagrams and code remain outside this reviewed scope."
+          "status": "checked",
+          "note": "Previously checked the section 1 position-map Mermaid source. Sections 2 and 3 have no executable code; the rest of the article’s diagrams/code remain unaudited."
         },
         "links": {
           "status": "checked",
-          "note": "Added and checked the linked SEP overview supporting the Rule alpha/beta presentation, McKay–Johnson agglomeration counterexample, and N*/beta2 repair discussion. Other links remain unaudited."
+          "note": "Added SEP references for Bell and Kochen–Specker theorem scope, quantum determinism, libertarian theories/luck responses, and criticisms/replies to Strawson. The slice build rendered both philosophical overview links in all 13 editions; other article links remain unaudited."
         }
       },
       "limitations": [
-        "This is a partial AI review of section 1 opening/position taxonomy, section 2 modal proof and selected objections, and section 5 neuroscience subsection. Article and translation review is incomplete; ledger status remains scope-incomplete.",
-        "No native-speaker proofreading was performed. Translation prose outside the specified passages and all other article sections remain unreviewed.",
-        "The section 2 seven-step argument and cited SEP discussion were checked textually. Browser visual review of math rendering and the full article diagrams, publication, and post-publication confirmation remain pending.",
-        "A Hugo 0.139 minified content-slice build succeeded for all 13 editions; 13 rendered article pages contained the SEP reference link. Browser visual review of math rendering and diagrams, publication, and post-publication confirmation remain pending."
+        "Partial AI-only review. It covers the section 1 opening/position map, section 2 proof and selected replies, selected section 3 passages, and section 5 neuroscience subsection; it does not cover the rest of the article.",
+        "The quantum-neural scenario remains a hypothetical thought experiment, not an empirical neuroscience claim. AI-drafted translations have not had native-speaker or subject-matter expert sign-off.",
+        "A Hugo 0.139 minified article-slice build generated all 13 editions; all 13 rendered pages included the new SEP references. No full-site build, browser visual/accessibility review, deployment, or post-publication check was completed."
       ]
     },
     "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.en.md": {
       "source": "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.ja.md",
       "reviewedAt": "2026-12-17",
       "reviewer": "Codex (AI)",
-      "sourceHash": "4e702a2a47c94dee90ef94d70757e290c6c8eea23d0e5d9b272fd41d8bca1731",
-      "translationHash": "e0e9df1f224e12cab1aeaa47971f9d749c496b783952b3b193317ed5aabd52e9",
+      "sourceHash": "d16f6adacca970c582a0c96d36de18d0d072e434f0a7e806a5ac67d7035072f5",
+      "translationHash": "5333ab92d9eedab40d61189c2ed815c710523bfc32c6bacb3088a0b4b0c16795",
       "reviewKind": "ai",
       "scopeIncomplete": true,
-      "summary": "Partial AI review: section 1 opening/position taxonomy, section 2 modal derivation and Rule Beta objections, and section 5 neuroscience subsection. Other article sections and the remainder of these editions are pending.",
+      "summary": "Partial AI review: section 1 opening/position taxonomy, section 2 modal proof and selected objections, selected section 3 quantum/luck/Kane/Strawson passages, and section 5 neuroscience. The rest of the article is not reviewed.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the section 2 definition of N, Rules alpha/beta, seven-step derivation, and Lewis/McKay–Johnson objections with the Japanese source and SEP. Clarified that the McKay–Johnson counterexample challenges the original N plus Rule beta, not every version of the Consequence Argument. The rest of the article remains unaudited."
+          "note": "Compared the stated section 3 quantum-to-free-will inference, rollback/cross-world luck examples, Kane self-forming-action account, and Strawson Basic Argument with the Japanese source and current SEP discussions. Removed unsupported certainty and clarified that the arguments are contested; only the named passages are covered."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked terminology for fixity of past/laws, transfer of powerlessness, agglomeration, and the distinction between the original N/Rule beta and proposed repairs N* and beta2. Native-speaker review remains pending."
+          "note": "Qualified local and noncontextual hidden-variable claims; distinguished indeterminism from control, Kane’s indeterminate efforts from a proven neural mechanism, and ultimate moral responsibility from all senses of responsibility. Native-language review remains pending."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Checked the section 2 symbolic definitions and all seven proof steps against SEP; verified that each of the 13 editions contains seven numbered derivation rows. Equations elsewhere remain unaudited."
+          "note": "Checked the section 3 state superposition normalization and conditional Born-rule probabilities. The 50/50 numbers are now explicitly illustrative rather than a measured neural probability; the remaining equations in the article have not been audited."
         },
         "code": {
-          "status": "not_applicable",
-          "note": "Section 2 contains no executable code. Other article diagrams and code remain outside this reviewed scope."
+          "status": "checked",
+          "note": "Previously checked the section 1 position-map Mermaid source. Sections 2 and 3 have no executable code; the rest of the article’s diagrams/code remain unaudited."
         },
         "links": {
           "status": "checked",
-          "note": "Added and checked the linked SEP overview supporting the Rule alpha/beta presentation, McKay–Johnson agglomeration counterexample, and N*/beta2 repair discussion. Other links remain unaudited."
+          "note": "Added SEP references for Bell and Kochen–Specker theorem scope, quantum determinism, libertarian theories/luck responses, and criticisms/replies to Strawson. The slice build rendered both philosophical overview links in all 13 editions; other article links remain unaudited."
         }
       },
       "limitations": [
-        "This is a partial AI review of section 1 opening/position taxonomy, section 2 modal proof and selected objections, and section 5 neuroscience subsection. Article and translation review is incomplete; ledger status remains scope-incomplete.",
-        "No native-speaker proofreading was performed. Translation prose outside the specified passages and all other article sections remain unreviewed.",
-        "The section 2 seven-step argument and cited SEP discussion were checked textually. Browser visual review of math rendering and the full article diagrams, publication, and post-publication confirmation remain pending.",
-        "A Hugo 0.139 minified content-slice build succeeded for all 13 editions; 13 rendered article pages contained the SEP reference link. Browser visual review of math rendering and diagrams, publication, and post-publication confirmation remain pending."
+        "Partial AI-only review. It covers the section 1 opening/position map, section 2 proof and selected replies, selected section 3 passages, and section 5 neuroscience subsection; it does not cover the rest of the article.",
+        "The quantum-neural scenario remains a hypothetical thought experiment, not an empirical neuroscience claim. AI-drafted translations have not had native-speaker or subject-matter expert sign-off.",
+        "A Hugo 0.139 minified article-slice build generated all 13 editions; all 13 rendered pages included the new SEP references. No full-site build, browser visual/accessibility review, deployment, or post-publication check was completed."
       ]
     },
     "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.es.md": {
       "source": "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.ja.md",
       "reviewedAt": "2026-12-17",
       "reviewer": "Codex (AI)",
-      "sourceHash": "4e702a2a47c94dee90ef94d70757e290c6c8eea23d0e5d9b272fd41d8bca1731",
-      "translationHash": "b4fdf1ec9d97a8574fcbcacdb3360f535bda142980c8849698b8664584f644b0",
+      "sourceHash": "d16f6adacca970c582a0c96d36de18d0d072e434f0a7e806a5ac67d7035072f5",
+      "translationHash": "dfcff56cb50be0cfe93ee04b1db85cc6a2f3ba7b6d8bacf3851e85b521b5825f",
       "reviewKind": "ai",
       "scopeIncomplete": true,
-      "summary": "Partial AI review: section 1 opening/position taxonomy, section 2 modal derivation and Rule Beta objections, and section 5 neuroscience subsection. Other article sections and the remainder of these editions are pending.",
+      "summary": "Partial AI review: section 1 opening/position taxonomy, section 2 modal proof and selected objections, selected section 3 quantum/luck/Kane/Strawson passages, and section 5 neuroscience. The rest of the article is not reviewed.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the section 2 definition of N, Rules alpha/beta, seven-step derivation, and Lewis/McKay–Johnson objections with the Japanese source and SEP. Clarified that the McKay–Johnson counterexample challenges the original N plus Rule beta, not every version of the Consequence Argument. The rest of the article remains unaudited."
+          "note": "Compared the stated section 3 quantum-to-free-will inference, rollback/cross-world luck examples, Kane self-forming-action account, and Strawson Basic Argument with the Japanese source and current SEP discussions. Removed unsupported certainty and clarified that the arguments are contested; only the named passages are covered."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked terminology for fixity of past/laws, transfer of powerlessness, agglomeration, and the distinction between the original N/Rule beta and proposed repairs N* and beta2. Native-speaker review remains pending."
+          "note": "Qualified local and noncontextual hidden-variable claims; distinguished indeterminism from control, Kane’s indeterminate efforts from a proven neural mechanism, and ultimate moral responsibility from all senses of responsibility. Native-language review remains pending."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Checked the section 2 symbolic definitions and all seven proof steps against SEP; verified that each of the 13 editions contains seven numbered derivation rows. Equations elsewhere remain unaudited."
+          "note": "Checked the section 3 state superposition normalization and conditional Born-rule probabilities. The 50/50 numbers are now explicitly illustrative rather than a measured neural probability; the remaining equations in the article have not been audited."
         },
         "code": {
-          "status": "not_applicable",
-          "note": "Section 2 contains no executable code. Other article diagrams and code remain outside this reviewed scope."
+          "status": "checked",
+          "note": "Previously checked the section 1 position-map Mermaid source. Sections 2 and 3 have no executable code; the rest of the article’s diagrams/code remain unaudited."
         },
         "links": {
           "status": "checked",
-          "note": "Added and checked the linked SEP overview supporting the Rule alpha/beta presentation, McKay–Johnson agglomeration counterexample, and N*/beta2 repair discussion. Other links remain unaudited."
+          "note": "Added SEP references for Bell and Kochen–Specker theorem scope, quantum determinism, libertarian theories/luck responses, and criticisms/replies to Strawson. The slice build rendered both philosophical overview links in all 13 editions; other article links remain unaudited."
         }
       },
       "limitations": [
-        "This is a partial AI review of section 1 opening/position taxonomy, section 2 modal proof and selected objections, and section 5 neuroscience subsection. Article and translation review is incomplete; ledger status remains scope-incomplete.",
-        "No native-speaker proofreading was performed. Translation prose outside the specified passages and all other article sections remain unreviewed.",
-        "The section 2 seven-step argument and cited SEP discussion were checked textually. Browser visual review of math rendering and the full article diagrams, publication, and post-publication confirmation remain pending.",
-        "A Hugo 0.139 minified content-slice build succeeded for all 13 editions; 13 rendered article pages contained the SEP reference link. Browser visual review of math rendering and diagrams, publication, and post-publication confirmation remain pending."
+        "Partial AI-only review. It covers the section 1 opening/position map, section 2 proof and selected replies, selected section 3 passages, and section 5 neuroscience subsection; it does not cover the rest of the article.",
+        "The quantum-neural scenario remains a hypothetical thought experiment, not an empirical neuroscience claim. AI-drafted translations have not had native-speaker or subject-matter expert sign-off.",
+        "A Hugo 0.139 minified article-slice build generated all 13 editions; all 13 rendered pages included the new SEP references. No full-site build, browser visual/accessibility review, deployment, or post-publication check was completed."
       ]
     },
     "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.fr.md": {
       "source": "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.ja.md",
       "reviewedAt": "2026-12-17",
       "reviewer": "Codex (AI)",
-      "sourceHash": "4e702a2a47c94dee90ef94d70757e290c6c8eea23d0e5d9b272fd41d8bca1731",
-      "translationHash": "19cabc8283eb27b142c215e68e563f68b0982ef4cdce2dbefe5889e3aa11c4dd",
+      "sourceHash": "d16f6adacca970c582a0c96d36de18d0d072e434f0a7e806a5ac67d7035072f5",
+      "translationHash": "d76e6ae3d34cca4988e6e0dcc157f2b863f7c829fe1aff4f5ad9e24f1ee81bd5",
       "reviewKind": "ai",
       "scopeIncomplete": true,
-      "summary": "Partial AI review: section 1 opening/position taxonomy, section 2 modal derivation and Rule Beta objections, and section 5 neuroscience subsection. Other article sections and the remainder of these editions are pending.",
+      "summary": "Partial AI review: section 1 opening/position taxonomy, section 2 modal proof and selected objections, selected section 3 quantum/luck/Kane/Strawson passages, and section 5 neuroscience. The rest of the article is not reviewed.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the section 2 definition of N, Rules alpha/beta, seven-step derivation, and Lewis/McKay–Johnson objections with the Japanese source and SEP. Clarified that the McKay–Johnson counterexample challenges the original N plus Rule beta, not every version of the Consequence Argument. The rest of the article remains unaudited."
+          "note": "Compared the stated section 3 quantum-to-free-will inference, rollback/cross-world luck examples, Kane self-forming-action account, and Strawson Basic Argument with the Japanese source and current SEP discussions. Removed unsupported certainty and clarified that the arguments are contested; only the named passages are covered."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked terminology for fixity of past/laws, transfer of powerlessness, agglomeration, and the distinction between the original N/Rule beta and proposed repairs N* and beta2. Native-speaker review remains pending."
+          "note": "Qualified local and noncontextual hidden-variable claims; distinguished indeterminism from control, Kane’s indeterminate efforts from a proven neural mechanism, and ultimate moral responsibility from all senses of responsibility. Native-language review remains pending."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Checked the section 2 symbolic definitions and all seven proof steps against SEP; verified that each of the 13 editions contains seven numbered derivation rows. Equations elsewhere remain unaudited."
+          "note": "Checked the section 3 state superposition normalization and conditional Born-rule probabilities. The 50/50 numbers are now explicitly illustrative rather than a measured neural probability; the remaining equations in the article have not been audited."
         },
         "code": {
-          "status": "not_applicable",
-          "note": "Section 2 contains no executable code. Other article diagrams and code remain outside this reviewed scope."
+          "status": "checked",
+          "note": "Previously checked the section 1 position-map Mermaid source. Sections 2 and 3 have no executable code; the rest of the article’s diagrams/code remain unaudited."
         },
         "links": {
           "status": "checked",
-          "note": "Added and checked the linked SEP overview supporting the Rule alpha/beta presentation, McKay–Johnson agglomeration counterexample, and N*/beta2 repair discussion. Other links remain unaudited."
+          "note": "Added SEP references for Bell and Kochen–Specker theorem scope, quantum determinism, libertarian theories/luck responses, and criticisms/replies to Strawson. The slice build rendered both philosophical overview links in all 13 editions; other article links remain unaudited."
         }
       },
       "limitations": [
-        "This is a partial AI review of section 1 opening/position taxonomy, section 2 modal proof and selected objections, and section 5 neuroscience subsection. Article and translation review is incomplete; ledger status remains scope-incomplete.",
-        "No native-speaker proofreading was performed. Translation prose outside the specified passages and all other article sections remain unreviewed.",
-        "The section 2 seven-step argument and cited SEP discussion were checked textually. Browser visual review of math rendering and the full article diagrams, publication, and post-publication confirmation remain pending.",
-        "A Hugo 0.139 minified content-slice build succeeded for all 13 editions; 13 rendered article pages contained the SEP reference link. Browser visual review of math rendering and diagrams, publication, and post-publication confirmation remain pending."
+        "Partial AI-only review. It covers the section 1 opening/position map, section 2 proof and selected replies, selected section 3 passages, and section 5 neuroscience subsection; it does not cover the rest of the article.",
+        "The quantum-neural scenario remains a hypothetical thought experiment, not an empirical neuroscience claim. AI-drafted translations have not had native-speaker or subject-matter expert sign-off.",
+        "A Hugo 0.139 minified article-slice build generated all 13 editions; all 13 rendered pages included the new SEP references. No full-site build, browser visual/accessibility review, deployment, or post-publication check was completed."
       ]
     },
     "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.hi.md": {
       "source": "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.ja.md",
       "reviewedAt": "2026-12-17",
       "reviewer": "Codex (AI)",
-      "sourceHash": "4e702a2a47c94dee90ef94d70757e290c6c8eea23d0e5d9b272fd41d8bca1731",
-      "translationHash": "34455991efac1633c9a83ad42e2eb6ce72bc1eef99222a7abe763997ac12db50",
+      "sourceHash": "d16f6adacca970c582a0c96d36de18d0d072e434f0a7e806a5ac67d7035072f5",
+      "translationHash": "0af569494c7efca4292b96e28f2444fda2da8e0166450014befdd644304bc700",
       "reviewKind": "ai",
       "scopeIncomplete": true,
-      "summary": "Partial AI review: section 1 opening/position taxonomy, section 2 modal derivation and Rule Beta objections, and section 5 neuroscience subsection. Other article sections and the remainder of these editions are pending.",
+      "summary": "Partial AI review: section 1 opening/position taxonomy, section 2 modal proof and selected objections, selected section 3 quantum/luck/Kane/Strawson passages, and section 5 neuroscience. The rest of the article is not reviewed.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the section 2 definition of N, Rules alpha/beta, seven-step derivation, and Lewis/McKay–Johnson objections with the Japanese source and SEP. Clarified that the McKay–Johnson counterexample challenges the original N plus Rule beta, not every version of the Consequence Argument. The rest of the article remains unaudited."
+          "note": "Compared the stated section 3 quantum-to-free-will inference, rollback/cross-world luck examples, Kane self-forming-action account, and Strawson Basic Argument with the Japanese source and current SEP discussions. Removed unsupported certainty and clarified that the arguments are contested; only the named passages are covered."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked terminology for fixity of past/laws, transfer of powerlessness, agglomeration, and the distinction between the original N/Rule beta and proposed repairs N* and beta2. Native-speaker review remains pending."
+          "note": "Qualified local and noncontextual hidden-variable claims; distinguished indeterminism from control, Kane’s indeterminate efforts from a proven neural mechanism, and ultimate moral responsibility from all senses of responsibility. Native-language review remains pending."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Checked the section 2 symbolic definitions and all seven proof steps against SEP; verified that each of the 13 editions contains seven numbered derivation rows. Equations elsewhere remain unaudited."
+          "note": "Checked the section 3 state superposition normalization and conditional Born-rule probabilities. The 50/50 numbers are now explicitly illustrative rather than a measured neural probability; the remaining equations in the article have not been audited."
         },
         "code": {
-          "status": "not_applicable",
-          "note": "Section 2 contains no executable code. Other article diagrams and code remain outside this reviewed scope."
+          "status": "checked",
+          "note": "Previously checked the section 1 position-map Mermaid source. Sections 2 and 3 have no executable code; the rest of the article’s diagrams/code remain unaudited."
         },
         "links": {
           "status": "checked",
-          "note": "Added and checked the linked SEP overview supporting the Rule alpha/beta presentation, McKay–Johnson agglomeration counterexample, and N*/beta2 repair discussion. Other links remain unaudited."
+          "note": "Added SEP references for Bell and Kochen–Specker theorem scope, quantum determinism, libertarian theories/luck responses, and criticisms/replies to Strawson. The slice build rendered both philosophical overview links in all 13 editions; other article links remain unaudited."
         }
       },
       "limitations": [
-        "This is a partial AI review of section 1 opening/position taxonomy, section 2 modal proof and selected objections, and section 5 neuroscience subsection. Article and translation review is incomplete; ledger status remains scope-incomplete.",
-        "No native-speaker proofreading was performed. Translation prose outside the specified passages and all other article sections remain unreviewed.",
-        "The section 2 seven-step argument and cited SEP discussion were checked textually. Browser visual review of math rendering and the full article diagrams, publication, and post-publication confirmation remain pending.",
-        "A Hugo 0.139 minified content-slice build succeeded for all 13 editions; 13 rendered article pages contained the SEP reference link. Browser visual review of math rendering and diagrams, publication, and post-publication confirmation remain pending."
+        "Partial AI-only review. It covers the section 1 opening/position map, section 2 proof and selected replies, selected section 3 passages, and section 5 neuroscience subsection; it does not cover the rest of the article.",
+        "The quantum-neural scenario remains a hypothetical thought experiment, not an empirical neuroscience claim. AI-drafted translations have not had native-speaker or subject-matter expert sign-off.",
+        "A Hugo 0.139 minified article-slice build generated all 13 editions; all 13 rendered pages included the new SEP references. No full-site build, browser visual/accessibility review, deployment, or post-publication check was completed."
       ]
     },
     "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.id.md": {
       "source": "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.ja.md",
       "reviewedAt": "2026-12-17",
       "reviewer": "Codex (AI)",
-      "sourceHash": "4e702a2a47c94dee90ef94d70757e290c6c8eea23d0e5d9b272fd41d8bca1731",
-      "translationHash": "83ddbd875cfe7f1e6405b56ca05bad88d9780e1304fd426f56a426684d26b53b",
+      "sourceHash": "d16f6adacca970c582a0c96d36de18d0d072e434f0a7e806a5ac67d7035072f5",
+      "translationHash": "8f20b17996ba785c3c4f1f5ba2076e575c9e555c67c7a9d1fc9a60fce514da47",
       "reviewKind": "ai",
       "scopeIncomplete": true,
-      "summary": "Partial AI review: section 1 opening/position taxonomy, section 2 modal derivation and Rule Beta objections, and section 5 neuroscience subsection. Other article sections and the remainder of these editions are pending.",
+      "summary": "Partial AI review: section 1 opening/position taxonomy, section 2 modal proof and selected objections, selected section 3 quantum/luck/Kane/Strawson passages, and section 5 neuroscience. The rest of the article is not reviewed.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the section 2 definition of N, Rules alpha/beta, seven-step derivation, and Lewis/McKay–Johnson objections with the Japanese source and SEP. Clarified that the McKay–Johnson counterexample challenges the original N plus Rule beta, not every version of the Consequence Argument. The rest of the article remains unaudited."
+          "note": "Compared the stated section 3 quantum-to-free-will inference, rollback/cross-world luck examples, Kane self-forming-action account, and Strawson Basic Argument with the Japanese source and current SEP discussions. Removed unsupported certainty and clarified that the arguments are contested; only the named passages are covered."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked terminology for fixity of past/laws, transfer of powerlessness, agglomeration, and the distinction between the original N/Rule beta and proposed repairs N* and beta2. Native-speaker review remains pending."
+          "note": "Qualified local and noncontextual hidden-variable claims; distinguished indeterminism from control, Kane’s indeterminate efforts from a proven neural mechanism, and ultimate moral responsibility from all senses of responsibility. Native-language review remains pending."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Checked the section 2 symbolic definitions and all seven proof steps against SEP; verified that each of the 13 editions contains seven numbered derivation rows. Equations elsewhere remain unaudited."
+          "note": "Checked the section 3 state superposition normalization and conditional Born-rule probabilities. The 50/50 numbers are now explicitly illustrative rather than a measured neural probability; the remaining equations in the article have not been audited."
         },
         "code": {
-          "status": "not_applicable",
-          "note": "Section 2 contains no executable code. Other article diagrams and code remain outside this reviewed scope."
+          "status": "checked",
+          "note": "Previously checked the section 1 position-map Mermaid source. Sections 2 and 3 have no executable code; the rest of the article’s diagrams/code remain unaudited."
         },
         "links": {
           "status": "checked",
-          "note": "Added and checked the linked SEP overview supporting the Rule alpha/beta presentation, McKay–Johnson agglomeration counterexample, and N*/beta2 repair discussion. Other links remain unaudited."
+          "note": "Added SEP references for Bell and Kochen–Specker theorem scope, quantum determinism, libertarian theories/luck responses, and criticisms/replies to Strawson. The slice build rendered both philosophical overview links in all 13 editions; other article links remain unaudited."
         }
       },
       "limitations": [
-        "This is a partial AI review of section 1 opening/position taxonomy, section 2 modal proof and selected objections, and section 5 neuroscience subsection. Article and translation review is incomplete; ledger status remains scope-incomplete.",
-        "No native-speaker proofreading was performed. Translation prose outside the specified passages and all other article sections remain unreviewed.",
-        "The section 2 seven-step argument and cited SEP discussion were checked textually. Browser visual review of math rendering and the full article diagrams, publication, and post-publication confirmation remain pending.",
-        "A Hugo 0.139 minified content-slice build succeeded for all 13 editions; 13 rendered article pages contained the SEP reference link. Browser visual review of math rendering and diagrams, publication, and post-publication confirmation remain pending."
+        "Partial AI-only review. It covers the section 1 opening/position map, section 2 proof and selected replies, selected section 3 passages, and section 5 neuroscience subsection; it does not cover the rest of the article.",
+        "The quantum-neural scenario remains a hypothetical thought experiment, not an empirical neuroscience claim. AI-drafted translations have not had native-speaker or subject-matter expert sign-off.",
+        "A Hugo 0.139 minified article-slice build generated all 13 editions; all 13 rendered pages included the new SEP references. No full-site build, browser visual/accessibility review, deployment, or post-publication check was completed."
       ]
     },
     "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.ko.md": {
       "source": "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.ja.md",
       "reviewedAt": "2026-12-17",
       "reviewer": "Codex (AI)",
-      "sourceHash": "4e702a2a47c94dee90ef94d70757e290c6c8eea23d0e5d9b272fd41d8bca1731",
-      "translationHash": "2834d81b96465c278b1f1a5c6800618d003e89125b6cd573d60b95a56d7bcb16",
+      "sourceHash": "d16f6adacca970c582a0c96d36de18d0d072e434f0a7e806a5ac67d7035072f5",
+      "translationHash": "dd5ec8fc161006f1aab06416eaba69da3c3c543d9c79a1288422aa982da21b1d",
       "reviewKind": "ai",
       "scopeIncomplete": true,
-      "summary": "Partial AI review: section 1 opening/position taxonomy, section 2 modal derivation and Rule Beta objections, and section 5 neuroscience subsection. Other article sections and the remainder of these editions are pending.",
+      "summary": "Partial AI review: section 1 opening/position taxonomy, section 2 modal proof and selected objections, selected section 3 quantum/luck/Kane/Strawson passages, and section 5 neuroscience. The rest of the article is not reviewed.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the section 2 definition of N, Rules alpha/beta, seven-step derivation, and Lewis/McKay–Johnson objections with the Japanese source and SEP. Clarified that the McKay–Johnson counterexample challenges the original N plus Rule beta, not every version of the Consequence Argument. The rest of the article remains unaudited."
+          "note": "Compared the stated section 3 quantum-to-free-will inference, rollback/cross-world luck examples, Kane self-forming-action account, and Strawson Basic Argument with the Japanese source and current SEP discussions. Removed unsupported certainty and clarified that the arguments are contested; only the named passages are covered."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked terminology for fixity of past/laws, transfer of powerlessness, agglomeration, and the distinction between the original N/Rule beta and proposed repairs N* and beta2. Native-speaker review remains pending."
+          "note": "Qualified local and noncontextual hidden-variable claims; distinguished indeterminism from control, Kane’s indeterminate efforts from a proven neural mechanism, and ultimate moral responsibility from all senses of responsibility. Native-language review remains pending."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Checked the section 2 symbolic definitions and all seven proof steps against SEP; verified that each of the 13 editions contains seven numbered derivation rows. Equations elsewhere remain unaudited."
+          "note": "Checked the section 3 state superposition normalization and conditional Born-rule probabilities. The 50/50 numbers are now explicitly illustrative rather than a measured neural probability; the remaining equations in the article have not been audited."
         },
         "code": {
-          "status": "not_applicable",
-          "note": "Section 2 contains no executable code. Other article diagrams and code remain outside this reviewed scope."
+          "status": "checked",
+          "note": "Previously checked the section 1 position-map Mermaid source. Sections 2 and 3 have no executable code; the rest of the article’s diagrams/code remain unaudited."
         },
         "links": {
           "status": "checked",
-          "note": "Added and checked the linked SEP overview supporting the Rule alpha/beta presentation, McKay–Johnson agglomeration counterexample, and N*/beta2 repair discussion. Other links remain unaudited."
+          "note": "Added SEP references for Bell and Kochen–Specker theorem scope, quantum determinism, libertarian theories/luck responses, and criticisms/replies to Strawson. The slice build rendered both philosophical overview links in all 13 editions; other article links remain unaudited."
         }
       },
       "limitations": [
-        "This is a partial AI review of section 1 opening/position taxonomy, section 2 modal proof and selected objections, and section 5 neuroscience subsection. Article and translation review is incomplete; ledger status remains scope-incomplete.",
-        "No native-speaker proofreading was performed. Translation prose outside the specified passages and all other article sections remain unreviewed.",
-        "The section 2 seven-step argument and cited SEP discussion were checked textually. Browser visual review of math rendering and the full article diagrams, publication, and post-publication confirmation remain pending.",
-        "A Hugo 0.139 minified content-slice build succeeded for all 13 editions; 13 rendered article pages contained the SEP reference link. Browser visual review of math rendering and diagrams, publication, and post-publication confirmation remain pending."
+        "Partial AI-only review. It covers the section 1 opening/position map, section 2 proof and selected replies, selected section 3 passages, and section 5 neuroscience subsection; it does not cover the rest of the article.",
+        "The quantum-neural scenario remains a hypothetical thought experiment, not an empirical neuroscience claim. AI-drafted translations have not had native-speaker or subject-matter expert sign-off.",
+        "A Hugo 0.139 minified article-slice build generated all 13 editions; all 13 rendered pages included the new SEP references. No full-site build, browser visual/accessibility review, deployment, or post-publication check was completed."
       ]
     },
     "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.pt.md": {
       "source": "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.ja.md",
       "reviewedAt": "2026-12-17",
       "reviewer": "Codex (AI)",
-      "sourceHash": "4e702a2a47c94dee90ef94d70757e290c6c8eea23d0e5d9b272fd41d8bca1731",
-      "translationHash": "42a492bc4fc54d8948af5b429745e416434dc10ae4c85d6f670b73b0e98bf318",
+      "sourceHash": "d16f6adacca970c582a0c96d36de18d0d072e434f0a7e806a5ac67d7035072f5",
+      "translationHash": "209d3485a4ac21815013cb5b05d300e4ac5450eec14e049e78532050ff21d31d",
       "reviewKind": "ai",
       "scopeIncomplete": true,
-      "summary": "Partial AI review: section 1 opening/position taxonomy, section 2 modal derivation and Rule Beta objections, and section 5 neuroscience subsection. Other article sections and the remainder of these editions are pending.",
+      "summary": "Partial AI review: section 1 opening/position taxonomy, section 2 modal proof and selected objections, selected section 3 quantum/luck/Kane/Strawson passages, and section 5 neuroscience. The rest of the article is not reviewed.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the section 2 definition of N, Rules alpha/beta, seven-step derivation, and Lewis/McKay–Johnson objections with the Japanese source and SEP. Clarified that the McKay–Johnson counterexample challenges the original N plus Rule beta, not every version of the Consequence Argument. The rest of the article remains unaudited."
+          "note": "Compared the stated section 3 quantum-to-free-will inference, rollback/cross-world luck examples, Kane self-forming-action account, and Strawson Basic Argument with the Japanese source and current SEP discussions. Removed unsupported certainty and clarified that the arguments are contested; only the named passages are covered."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked terminology for fixity of past/laws, transfer of powerlessness, agglomeration, and the distinction between the original N/Rule beta and proposed repairs N* and beta2. Native-speaker review remains pending."
+          "note": "Qualified local and noncontextual hidden-variable claims; distinguished indeterminism from control, Kane’s indeterminate efforts from a proven neural mechanism, and ultimate moral responsibility from all senses of responsibility. Native-language review remains pending."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Checked the section 2 symbolic definitions and all seven proof steps against SEP; verified that each of the 13 editions contains seven numbered derivation rows. Equations elsewhere remain unaudited."
+          "note": "Checked the section 3 state superposition normalization and conditional Born-rule probabilities. The 50/50 numbers are now explicitly illustrative rather than a measured neural probability; the remaining equations in the article have not been audited."
         },
         "code": {
-          "status": "not_applicable",
-          "note": "Section 2 contains no executable code. Other article diagrams and code remain outside this reviewed scope."
+          "status": "checked",
+          "note": "Previously checked the section 1 position-map Mermaid source. Sections 2 and 3 have no executable code; the rest of the article’s diagrams/code remain unaudited."
         },
         "links": {
           "status": "checked",
-          "note": "Added and checked the linked SEP overview supporting the Rule alpha/beta presentation, McKay–Johnson agglomeration counterexample, and N*/beta2 repair discussion. Other links remain unaudited."
+          "note": "Added SEP references for Bell and Kochen–Specker theorem scope, quantum determinism, libertarian theories/luck responses, and criticisms/replies to Strawson. The slice build rendered both philosophical overview links in all 13 editions; other article links remain unaudited."
         }
       },
       "limitations": [
-        "This is a partial AI review of section 1 opening/position taxonomy, section 2 modal proof and selected objections, and section 5 neuroscience subsection. Article and translation review is incomplete; ledger status remains scope-incomplete.",
-        "No native-speaker proofreading was performed. Translation prose outside the specified passages and all other article sections remain unreviewed.",
-        "The section 2 seven-step argument and cited SEP discussion were checked textually. Browser visual review of math rendering and the full article diagrams, publication, and post-publication confirmation remain pending.",
-        "A Hugo 0.139 minified content-slice build succeeded for all 13 editions; 13 rendered article pages contained the SEP reference link. Browser visual review of math rendering and diagrams, publication, and post-publication confirmation remain pending."
+        "Partial AI-only review. It covers the section 1 opening/position map, section 2 proof and selected replies, selected section 3 passages, and section 5 neuroscience subsection; it does not cover the rest of the article.",
+        "The quantum-neural scenario remains a hypothetical thought experiment, not an empirical neuroscience claim. AI-drafted translations have not had native-speaker or subject-matter expert sign-off.",
+        "A Hugo 0.139 minified article-slice build generated all 13 editions; all 13 rendered pages included the new SEP references. No full-site build, browser visual/accessibility review, deployment, or post-publication check was completed."
       ]
     },
     "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.ru.md": {
       "source": "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.ja.md",
       "reviewedAt": "2026-12-17",
       "reviewer": "Codex (AI)",
-      "sourceHash": "4e702a2a47c94dee90ef94d70757e290c6c8eea23d0e5d9b272fd41d8bca1731",
-      "translationHash": "251059ced98952f1e1a7c67c2da0f7ae4fc52911e2becbad56047b412b6287a7",
+      "sourceHash": "d16f6adacca970c582a0c96d36de18d0d072e434f0a7e806a5ac67d7035072f5",
+      "translationHash": "59715dd1c4b3bca33e10bb2ff99d63c2bb18a06809ac547f643bd8936f0c324b",
       "reviewKind": "ai",
       "scopeIncomplete": true,
-      "summary": "Partial AI review: section 1 opening/position taxonomy, section 2 modal derivation and Rule Beta objections, and section 5 neuroscience subsection. Other article sections and the remainder of these editions are pending.",
+      "summary": "Partial AI review: section 1 opening/position taxonomy, section 2 modal proof and selected objections, selected section 3 quantum/luck/Kane/Strawson passages, and section 5 neuroscience. The rest of the article is not reviewed.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the section 2 definition of N, Rules alpha/beta, seven-step derivation, and Lewis/McKay–Johnson objections with the Japanese source and SEP. Clarified that the McKay–Johnson counterexample challenges the original N plus Rule beta, not every version of the Consequence Argument. The rest of the article remains unaudited."
+          "note": "Compared the stated section 3 quantum-to-free-will inference, rollback/cross-world luck examples, Kane self-forming-action account, and Strawson Basic Argument with the Japanese source and current SEP discussions. Removed unsupported certainty and clarified that the arguments are contested; only the named passages are covered."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked terminology for fixity of past/laws, transfer of powerlessness, agglomeration, and the distinction between the original N/Rule beta and proposed repairs N* and beta2. Native-speaker review remains pending."
+          "note": "Qualified local and noncontextual hidden-variable claims; distinguished indeterminism from control, Kane’s indeterminate efforts from a proven neural mechanism, and ultimate moral responsibility from all senses of responsibility. Native-language review remains pending."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Checked the section 2 symbolic definitions and all seven proof steps against SEP; verified that each of the 13 editions contains seven numbered derivation rows. Equations elsewhere remain unaudited."
+          "note": "Checked the section 3 state superposition normalization and conditional Born-rule probabilities. The 50/50 numbers are now explicitly illustrative rather than a measured neural probability; the remaining equations in the article have not been audited."
         },
         "code": {
-          "status": "not_applicable",
-          "note": "Section 2 contains no executable code. Other article diagrams and code remain outside this reviewed scope."
+          "status": "checked",
+          "note": "Previously checked the section 1 position-map Mermaid source. Sections 2 and 3 have no executable code; the rest of the article’s diagrams/code remain unaudited."
         },
         "links": {
           "status": "checked",
-          "note": "Added and checked the linked SEP overview supporting the Rule alpha/beta presentation, McKay–Johnson agglomeration counterexample, and N*/beta2 repair discussion. Other links remain unaudited."
+          "note": "Added SEP references for Bell and Kochen–Specker theorem scope, quantum determinism, libertarian theories/luck responses, and criticisms/replies to Strawson. The slice build rendered both philosophical overview links in all 13 editions; other article links remain unaudited."
         }
       },
       "limitations": [
-        "This is a partial AI review of section 1 opening/position taxonomy, section 2 modal proof and selected objections, and section 5 neuroscience subsection. Article and translation review is incomplete; ledger status remains scope-incomplete.",
-        "No native-speaker proofreading was performed. Translation prose outside the specified passages and all other article sections remain unreviewed.",
-        "The section 2 seven-step argument and cited SEP discussion were checked textually. Browser visual review of math rendering and the full article diagrams, publication, and post-publication confirmation remain pending.",
-        "A Hugo 0.139 minified content-slice build succeeded for all 13 editions; 13 rendered article pages contained the SEP reference link. Browser visual review of math rendering and diagrams, publication, and post-publication confirmation remain pending."
+        "Partial AI-only review. It covers the section 1 opening/position map, section 2 proof and selected replies, selected section 3 passages, and section 5 neuroscience subsection; it does not cover the rest of the article.",
+        "The quantum-neural scenario remains a hypothetical thought experiment, not an empirical neuroscience claim. AI-drafted translations have not had native-speaker or subject-matter expert sign-off.",
+        "A Hugo 0.139 minified article-slice build generated all 13 editions; all 13 rendered pages included the new SEP references. No full-site build, browser visual/accessibility review, deployment, or post-publication check was completed."
       ]
     },
     "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.zh-cn.md": {
       "source": "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.ja.md",
       "reviewedAt": "2026-12-17",
       "reviewer": "Codex (AI)",
-      "sourceHash": "4e702a2a47c94dee90ef94d70757e290c6c8eea23d0e5d9b272fd41d8bca1731",
-      "translationHash": "e1dc8ea8b89eaa4e9bc33cfb356de56bf72e812dc8d43866af383104cca27817",
+      "sourceHash": "d16f6adacca970c582a0c96d36de18d0d072e434f0a7e806a5ac67d7035072f5",
+      "translationHash": "f15e846ee8479f65d3c03de00e366b425a41292a5f73b0d705898fcb0908c2d2",
       "reviewKind": "ai",
       "scopeIncomplete": true,
-      "summary": "Partial AI review: section 1 opening/position taxonomy, section 2 modal derivation and Rule Beta objections, and section 5 neuroscience subsection. Other article sections and the remainder of these editions are pending.",
+      "summary": "Partial AI review: section 1 opening/position taxonomy, section 2 modal proof and selected objections, selected section 3 quantum/luck/Kane/Strawson passages, and section 5 neuroscience. The rest of the article is not reviewed.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the section 2 definition of N, Rules alpha/beta, seven-step derivation, and Lewis/McKay–Johnson objections with the Japanese source and SEP. Clarified that the McKay–Johnson counterexample challenges the original N plus Rule beta, not every version of the Consequence Argument. The rest of the article remains unaudited."
+          "note": "Compared the stated section 3 quantum-to-free-will inference, rollback/cross-world luck examples, Kane self-forming-action account, and Strawson Basic Argument with the Japanese source and current SEP discussions. Removed unsupported certainty and clarified that the arguments are contested; only the named passages are covered."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked terminology for fixity of past/laws, transfer of powerlessness, agglomeration, and the distinction between the original N/Rule beta and proposed repairs N* and beta2. Native-speaker review remains pending."
+          "note": "Qualified local and noncontextual hidden-variable claims; distinguished indeterminism from control, Kane’s indeterminate efforts from a proven neural mechanism, and ultimate moral responsibility from all senses of responsibility. Native-language review remains pending."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Checked the section 2 symbolic definitions and all seven proof steps against SEP; verified that each of the 13 editions contains seven numbered derivation rows. Equations elsewhere remain unaudited."
+          "note": "Checked the section 3 state superposition normalization and conditional Born-rule probabilities. The 50/50 numbers are now explicitly illustrative rather than a measured neural probability; the remaining equations in the article have not been audited."
         },
         "code": {
-          "status": "not_applicable",
-          "note": "Section 2 contains no executable code. Other article diagrams and code remain outside this reviewed scope."
+          "status": "checked",
+          "note": "Previously checked the section 1 position-map Mermaid source. Sections 2 and 3 have no executable code; the rest of the article’s diagrams/code remain unaudited."
         },
         "links": {
           "status": "checked",
-          "note": "Added and checked the linked SEP overview supporting the Rule alpha/beta presentation, McKay–Johnson agglomeration counterexample, and N*/beta2 repair discussion. Other links remain unaudited."
+          "note": "Added SEP references for Bell and Kochen–Specker theorem scope, quantum determinism, libertarian theories/luck responses, and criticisms/replies to Strawson. The slice build rendered both philosophical overview links in all 13 editions; other article links remain unaudited."
         }
       },
       "limitations": [
-        "This is a partial AI review of section 1 opening/position taxonomy, section 2 modal proof and selected objections, and section 5 neuroscience subsection. Article and translation review is incomplete; ledger status remains scope-incomplete.",
-        "No native-speaker proofreading was performed. Translation prose outside the specified passages and all other article sections remain unreviewed.",
-        "The section 2 seven-step argument and cited SEP discussion were checked textually. Browser visual review of math rendering and the full article diagrams, publication, and post-publication confirmation remain pending.",
-        "A Hugo 0.139 minified content-slice build succeeded for all 13 editions; 13 rendered article pages contained the SEP reference link. Browser visual review of math rendering and diagrams, publication, and post-publication confirmation remain pending."
+        "Partial AI-only review. It covers the section 1 opening/position map, section 2 proof and selected replies, selected section 3 passages, and section 5 neuroscience subsection; it does not cover the rest of the article.",
+        "The quantum-neural scenario remains a hypothetical thought experiment, not an empirical neuroscience claim. AI-drafted translations have not had native-speaker or subject-matter expert sign-off.",
+        "A Hugo 0.139 minified article-slice build generated all 13 editions; all 13 rendered pages included the new SEP references. No full-site build, browser visual/accessibility review, deployment, or post-publication check was completed."
       ]
     },
     "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.zh-tw.md": {
       "source": "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.ja.md",
       "reviewedAt": "2026-12-17",
       "reviewer": "Codex (AI)",
-      "sourceHash": "4e702a2a47c94dee90ef94d70757e290c6c8eea23d0e5d9b272fd41d8bca1731",
-      "translationHash": "411ce83849d380c2a2eed1f202f8c1dc7f5e18272e147c17f8867d48a9c46dfd",
+      "sourceHash": "d16f6adacca970c582a0c96d36de18d0d072e434f0a7e806a5ac67d7035072f5",
+      "translationHash": "d7016dbc780ee313e4bc31c620327c7b0baa8393d87922b900dfeeb0775ad8ef",
       "reviewKind": "ai",
       "scopeIncomplete": true,
-      "summary": "Partial AI review: section 1 opening/position taxonomy, section 2 modal derivation and Rule Beta objections, and section 5 neuroscience subsection. Other article sections and the remainder of these editions are pending.",
+      "summary": "Partial AI review: section 1 opening/position taxonomy, section 2 modal proof and selected objections, selected section 3 quantum/luck/Kane/Strawson passages, and section 5 neuroscience. The rest of the article is not reviewed.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the section 2 definition of N, Rules alpha/beta, seven-step derivation, and Lewis/McKay–Johnson objections with the Japanese source and SEP. Clarified that the McKay–Johnson counterexample challenges the original N plus Rule beta, not every version of the Consequence Argument. The rest of the article remains unaudited."
+          "note": "Compared the stated section 3 quantum-to-free-will inference, rollback/cross-world luck examples, Kane self-forming-action account, and Strawson Basic Argument with the Japanese source and current SEP discussions. Removed unsupported certainty and clarified that the arguments are contested; only the named passages are covered."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked terminology for fixity of past/laws, transfer of powerlessness, agglomeration, and the distinction between the original N/Rule beta and proposed repairs N* and beta2. Native-speaker review remains pending."
+          "note": "Qualified local and noncontextual hidden-variable claims; distinguished indeterminism from control, Kane’s indeterminate efforts from a proven neural mechanism, and ultimate moral responsibility from all senses of responsibility. Native-language review remains pending."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Checked the section 2 symbolic definitions and all seven proof steps against SEP; verified that each of the 13 editions contains seven numbered derivation rows. Equations elsewhere remain unaudited."
+          "note": "Checked the section 3 state superposition normalization and conditional Born-rule probabilities. The 50/50 numbers are now explicitly illustrative rather than a measured neural probability; the remaining equations in the article have not been audited."
         },
         "code": {
-          "status": "not_applicable",
-          "note": "Section 2 contains no executable code. Other article diagrams and code remain outside this reviewed scope."
+          "status": "checked",
+          "note": "Previously checked the section 1 position-map Mermaid source. Sections 2 and 3 have no executable code; the rest of the article’s diagrams/code remain unaudited."
         },
         "links": {
           "status": "checked",
-          "note": "Added and checked the linked SEP overview supporting the Rule alpha/beta presentation, McKay–Johnson agglomeration counterexample, and N*/beta2 repair discussion. Other links remain unaudited."
+          "note": "Added SEP references for Bell and Kochen–Specker theorem scope, quantum determinism, libertarian theories/luck responses, and criticisms/replies to Strawson. The slice build rendered both philosophical overview links in all 13 editions; other article links remain unaudited."
         }
       },
       "limitations": [
-        "This is a partial AI review of section 1 opening/position taxonomy, section 2 modal proof and selected objections, and section 5 neuroscience subsection. Article and translation review is incomplete; ledger status remains scope-incomplete.",
-        "No native-speaker proofreading was performed. Translation prose outside the specified passages and all other article sections remain unreviewed.",
-        "The section 2 seven-step argument and cited SEP discussion were checked textually. Browser visual review of math rendering and the full article diagrams, publication, and post-publication confirmation remain pending.",
-        "A Hugo 0.139 minified content-slice build succeeded for all 13 editions; 13 rendered article pages contained the SEP reference link. Browser visual review of math rendering and diagrams, publication, and post-publication confirmation remain pending."
+        "Partial AI-only review. It covers the section 1 opening/position map, section 2 proof and selected replies, selected section 3 passages, and section 5 neuroscience subsection; it does not cover the rest of the article.",
+        "The quantum-neural scenario remains a hypothetical thought experiment, not an empirical neuroscience claim. AI-drafted translations have not had native-speaker or subject-matter expert sign-off.",
+        "A Hugo 0.139 minified article-slice build generated all 13 editions; all 13 rendered pages included the new SEP references. No full-site build, browser visual/accessibility review, deployment, or post-publication check was completed."
       ]
     }
   },
@@ -484,6 +472,12 @@
     "Browser visual review, publication, and post-publication confirmation."
   ],
   "references": [
+    "https://plato.stanford.edu/entries/bell-theorem/",
+    "https://plato.stanford.edu/entries/kochen-specker/",
+    "https://plato.stanford.edu/entries/determinism-causal/",
+    "https://plato.stanford.edu/entries/freewill/",
+    "https://plato.stanford.edu/entries/incompatibilism-theories/",
+    "https://plato.stanford.edu/entries/skepticism-moral-responsibility/",
     "https://plato.stanford.edu/entries/incompatibilism-arguments/"
   ]
 }

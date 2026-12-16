@@ -110,7 +110,7 @@ Jika keputusan moral Anda antara melaporkan korupsi ($A$) atau menerima suap ($B
 
 ### Model Libertarian dan Argumen Dasar Galen Strawson (1994)
 
-Kaum libertarian merespons melalui <strong>Tindakan Pembentuk-Diri (Self-Forming Actions, SFA)</strong> dari <strong>Robert Kane (1996)</strong> (dalam konflik batin yang hebat, agen melakukan upaya kehendak ganda menuju kedua opsi dalam jaringan saraf kaotik sehingga mendukung hasil mana pun yang menang) atau melalui <strong>Kausalitas Agen (Agent-Causation)</strong> dari <strong>Roderick Chisholm</strong> dan <strong>Timothy O'Connor</strong> ($S \xrightarrow{\text{agent-causes}} A$).
+Salah satu jawaban libertarian adalah <strong>Self-Forming Actions (SFA)</strong> Robert Kane: dalam konflik tertentu, usaha kehendak yang indeterminat ikut berperan dalam pilihan tanpa menentukannya. Pada 2024, Kane merevisi jawaban lamanya tentang dua usaha simultan menjadi usaha-usaha yang berlangsung bergantian seiring deliberasi. Apakah revisi ini menjawab keberatan tentang keberuntungan masih diperdebatkan ([SEP](https://plato.stanford.edu/entries/incompatibilism-theories/)). Jawaban lain mengajukan <strong>Kausalitas Agen</strong> Chisholm dan O’Connor ($S \xrightarrow{\text{agent-causes}} A$).
 
 Namun, <strong>Galen Strawson</strong> membuktikan pada tahun 1994 melalui <strong>Argumen Dasar (The Basic Argument)</strong> bahwa tanggung jawab moral ultimat <strong>mustahil secara logis</strong>, baik alam semesta bersifat deterministik maupun indeterministik:
 1. Ketika Anda melakukan tindakan $A$, Anda melakukannya karena kondisi mental dan karakter Anda saat itu ($M_1$).
@@ -119,6 +119,8 @@ Namun, <strong>Galen Strawson</strong> membuktikan pada tahun 1994 melalui <stro
 
 ---
 
+
+**Cakupan bagian ini:** Contoh kuantum-neural bersifat hipotetis, bukan penjelasan yang telah terbukti tentang bagaimana pilihan terjadi di otak. Argumen keberuntungan mengajukan tantangan penting mengenai kendali dalam pilihan yang tidak ditentukan, tetapi kesimpulannya diperdebatkan dan ada jawaban libertarian. Argumen Dasar Strawson menyasar tanggung jawab moral “ultimate”, bukan semua pengertian tanggung jawab. Lihat [pembahasan SEP tentang kehendak bebas dan keberuntungan](https://plato.stanford.edu/entries/freewill/) serta [kritik dan jawaban atas Strawson](https://plato.stanford.edu/entries/skepticism-moral-responsibility/).
 ## 4. Revolusi Kompatibilis: Dari Hume hingga Kasus Harry Frankfurt
 
 Bagi <strong>Thomas Hobbes</strong> dan <strong>David Hume</strong> (*An Enquiry Concerning Human Understanding*, 1748, Bagian VIII), kebebasan tidak bertentangan dengan keniscayaan kausal, melainkan dengan <strong>paksaan eksternal (rantai, penjara, ancaman)</strong>. Lebih jauh lagi: hanya ketika suatu tindakan mengalir secara kausal dari karakter dan motif agen yang menetap, barulah kita dapat meminta pertanggungjawaban moral darinya!

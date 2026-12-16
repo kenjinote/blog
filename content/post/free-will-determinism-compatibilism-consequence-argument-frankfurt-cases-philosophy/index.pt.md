@@ -110,7 +110,7 @@ Se a sua decisão moral entre denunciar uma fraude ($A$) ou aceitar um suborno (
 
 ### Modelos libertários e o Argumento Básico de Galen Strawson (1994)
 
-Os libertários respondem por meio das <strong>Ações Autoformadoras (Self-Forming Actions, SFA)</strong> de <strong>Robert Kane (1996)</strong> (em decisões dilaceradas, o agente realiza um esforço duplo de vontade em direção a ambas as opções em redes neurais caóticas, endossando qualquer um dos resultados) ou por meio da <strong>Causalidade do Agente (Agent-Causation)</strong> de <strong>Roderick Chisholm</strong> e <strong>Timothy O'Connor</strong> ($S \xrightarrow{\text{agent-causes}} A$).
+Uma resposta libertária são as <strong>ações autoformadoras (SFA)</strong> de Robert Kane: em alguns conflitos, um esforço de vontade indeterminado contribuiria para a escolha sem determiná-la. Em 2024, Kane revisou sua antiga resposta de dois esforços simultâneos para propor esforços sucessivos durante a deliberação. Se isso responde à objeção da sorte continua em debate ([SEP](https://plato.stanford.edu/entries/incompatibilism-theories/)). Outra resposta é a <strong>causalidade do agente</strong> de Chisholm e O’Connor ($S \xrightarrow{\text{agent-causes}} A$).
 
 Não obstante, <strong>Galen Strawson</strong> demonstrou em 1994 com seu <strong>Argumento Básico (The Basic Argument)</strong> que a responsabilidade moral última é <strong>logicamente impossível</strong>, seja o universo determinista ou indeterminista:
 1. Quando você age ($A$), faz o que faz devido ao modo como é mental e caracterologicamente ($M_1$).
@@ -119,6 +119,8 @@ Não obstante, <strong>Galen Strawson</strong> demonstrou em 1994 com seu <stron
 
 ---
 
+
+**Escopo desta seção:** O exemplo quântico-neural é hipotético, não uma explicação estabelecida de como as escolhas ocorrem no cérebro. O Argumento da Sorte apresenta um desafio importante sobre o controle em escolhas indeterministas, mas sua conclusão é debatida e há respostas libertárias. O Argumento Básico de Strawson trata da responsabilidade moral “última” e não decide todos os sentidos de responsabilidade. Consulte a [discussão da SEP sobre livre-arbítrio e sorte](https://plato.stanford.edu/entries/freewill/) e as [críticas e respostas a Strawson](https://plato.stanford.edu/entries/skepticism-moral-responsibility/).
 ## 4. A revolução compatibilista: De Hume aos casos de Harry Frankfurt
 
 Para <strong>Thomas Hobbes</strong> e <strong>David Hume</strong> (*Investigação sobre o entendimento humano*, 1748, Seção VIII), a liberdade não se opõe à necessidade causal, mas à <strong>coerção externa (correntes, prisão, ameaças)</strong>. Mais ainda: somente quando um ato brota causalmente do caráter duradouro e dos motivos do agente podemos atribuir-lhe responsabilidade moral!

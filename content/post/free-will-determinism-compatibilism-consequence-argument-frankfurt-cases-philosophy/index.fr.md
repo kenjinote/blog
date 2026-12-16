@@ -110,7 +110,7 @@ Si votre décision morale entre dénoncer une fraude ($A$) et accepter un pot-de
 
 ### Modèles libertariens et l'Argument de Base de Galen Strawson (1994)
 
-Face à ce défi, <strong>Robert Kane (1996)</strong> propose les <strong>Actions Auto-Formatrices (Self-Forming Actions, SFA)</strong> (lors d'un conflit intérieur déchirant, deux réseaux neuronaux chaotiques amplifient l'indéterminisme quantique, mais l'agent déploie un double effort de volonté vers les deux options, endossant le résultat quel qu'il soit), tandis que <strong>Roderick Chisholm</strong> et <strong>Timothy O'Connor</strong> défendent la <strong>causalité de l'agent (Agent-Causation)</strong> ($S \xrightarrow{\text{agent-causes}} A$).
+Les libertariens invoquent notamment les <strong>actions auto-formatrices (SFA)</strong> de Robert Kane : dans certains conflits, un effort de volonté indéterminé contribuerait au choix sans le déterminer. En 2024, Kane a révisé son ancienne réponse fondée sur deux efforts simultanés pour proposer des efforts successifs au cours de la délibération. La question de savoir si cela répond à l’objection de la chance reste débattue ([SEP](https://plato.stanford.edu/entries/incompatibilism-theories/)). D’autres défendent la <strong>causalité de l’agent</strong> de Chisholm et O’Connor ($S \xrightarrow{\text{agent-causes}} A$).
 
 Toutefois, <strong>Galen Strawson</strong> a démontré en 1994 avec son <strong>Argument de Base (The Basic Argument)</strong> que la responsabilité morale ultime est <strong>logiquement impossible</strong>, que le déterminisme soit vrai ou faux :
 1. Lorsque vous agissez ($A$), vous faites ce que vous faites en raison de ce que vous êtes mentalement et caractériellement ($M_1$).
@@ -119,6 +119,8 @@ Toutefois, <strong>Galen Strawson</strong> a démontré en 1994 avec son <strong
 
 ---
 
+
+**Portée de cette section :** L’exemple quantique-neuronal est hypothétique ; il ne constitue pas une explication établie de la production des choix dans le cerveau. L’argument de la chance soulève une difficulté importante concernant le contrôle dans les choix indéterministes, mais sa conclusion est contestée et reçoit des réponses libertariennes. L’argument de base de Strawson vise la responsabilité morale « ultime » et ne tranche pas tous les sens de la responsabilité. Voir la [discussion de la SEP sur le libre arbitre et la chance](https://plato.stanford.edu/entries/freewill/) et les [critiques et réponses à Strawson](https://plato.stanford.edu/entries/skepticism-moral-responsibility/).
 ## 4. La révolution compatibiliste : De Hume aux cas de Harry Frankfurt
 
 Pour <strong>Thomas Hobbes</strong> et <strong>David Hume</strong> (*Enquête sur l'entendement humain*, 1748, Section VIII), la liberté ne s'oppose pas à la nécessité causale, mais à la <strong>contrainte extérieure (chaînes, prison, coercition)</strong>. Mieux encore : seule une action causée par le caractère durable et les motifs d'une personne permet de lui imputer une responsabilité morale !
