@@ -24,7 +24,7 @@
     "en"
   ],
   "currentHashesAtPartialReview": {
-    "index.ar.md": "10e8c8af15051699acc940dcf88c00a10ef0b1c931d82b458251eda12557c444",
+    "index.ar.md": "88df7cb7d4ed99328e2fcdde96745e1b17fb8acd5c30aebc1fe8a3376752d358",
     "index.de.md": "e8aa4ca5c9afa2323dc3781d6567e7e17ccef8a7a349a2181216b6b78aac8e34",
     "index.en.md": "a91d9f5fb833d5b4881df99e4303d907fb147783f94d2b7f1a8fddc0ad25ec2d",
     "index.es.md": "b51b9358895a5ca1a1720ea8d661bd93055c293107ebd78dd676555a59fdf4b9",
@@ -151,7 +151,8 @@
     "第4.2節を13版で比較。短縮11翻訳には、健全な到達可能状態の過大近似から指定した危険状態の到達不能性を導く条件がなく、安全性検査の結論が伝わりにくいため、抽象結果とモデル化された危険状態集合の交差が空ならモデル意味論・仮定の範囲で安全性を示すこと、およびモデル外の誤りは除外しないことを各言語で追記。原著者名・Galois接続、初期状態を含む具体/抽象不動点、健全なpost-fixpoint、wideningの非最小性、ASTRÉEのA340結果と限定を照合。これは節単位の部分確認であり、全記事・全版レビュー完了ではない。",
     "第4.3節の詳細版JA/ENと短縮翻訳11版を比較し、区間が変数間関係を失う例、八角形領域の±x_i±x_j≤cとx=yからz=0を導く例、凸多面体の一般線形制約、健全な過大近似、widening/narrowingの限定、計算量の範囲を確認。Minéの原論文・博士論文、凸多面体コスト論文と照合し、13版に残る旧LIP6ホストの論文リンクを著者の現行ホストへ更新。翻訳11版は意図的な短縮構成であり、記事全文・全翻訳の完全校閲完了を意味しない。",
     "証明支援系の13版横断用語を部分再確認。JA/ENと翻訳表で、Coq/Rocq・Leanの依存型/Curry–Howard・小さなカーネルでの証明項型検査、Isabelle/HOLのLCF系推論規則、保証対象の形式命題と仮定の区別を維持。Rocq 9.3・Lean Referenceを一次資料で再確認し、EN導入でコンパイラの意味保存や完全なメモリ隔離を無条件保証の例のように読める表現を、形式化された意味論/仕様に相対化した。CompCert/Csmith・seL4の範囲と20/25人年は既存の出典照合結果を保持。節/記事全体の完全校閲ではない。",
-    "結論の日本語版でAI支援の有用性説明・LLMの誤り・検証の独立確認・ツールの返却結果・信頼境界が複数段落に重複していたため、論点を保持した2段落に整理。LLM候補は独立検査が必要、検証結果は指定モデル/仕様/仮定と信頼基盤の範囲内という意味を維持。ENの過大に読めるシステム性質の例を仕様・意味論に相対化。全翻訳の結論全文比較と出力確認は未了。"
+    "結論の日本語版でAI支援の有用性説明・LLMの誤り・検証の独立確認・ツールの返却結果・信頼境界が複数段落に重複していたため、論点を保持した2段落に整理。LLM候補は独立検査が必要、検証結果は指定モデル/仕様/仮定と信頼基盤の範囲内という意味を維持。ENの過大に読めるシステム性質の例を仕様・意味論に相対化。全翻訳の結論全文比較と出力確認は未了。",
+    "結論・参考リンクの13版横断チェックで、アラビア語版にseL4の約20/25人年を同じ節内で二重掲載していたため、研究・証明ツール・ライブラリの内訳を含む詳しい段落を残して重複を削除。ほかの翻訳では同じ数値説明は各1回であり、LLMの候補出力は誤り得ること、検証結果は形式化された性質・前提・信頼境界に限定される説明を確認。参考文献一覧はJA/ENに限られ、短縮翻訳は節中リンクを用いる構成。全本文・すべてのリンク確認は未完了。"
   ],
   "checks": {
     "meaning": {
@@ -1321,7 +1322,7 @@
     },
     "interpretation": "Structural signal only; missing headings do not prove omitted meaning because content may be consolidated under other headings. Full paragraph-level comparison remains required."
   },
-  "nextAction": "Continue article-wide edition-by-edition review; next examine the remaining translated conclusions and reference lists, then resume earlier sections for paragraph-level semantic coverage and rendered checks. Keep the article partial and out of the ledger until full comparison and rendered checks are complete.",
+  "nextAction": "Resume full article review at sections 1–2 across all editions, comparing the undecidability/Rice explanations, Hoare rules, weakest preconditions, Dafny examples, and localized terminology. Then continue remaining sections, links, and rendered checks. Keep the article partial and out of the ledger until all checks are complete.",
   "renderedBuildCheck": {
     "date": "2026-12-16",
     "command": "hugo --contentDir .tmp-formal-review-content-20261216/content --destination .tmp-formal-review-public-20261216g --cacheDir <absolute task cache> --noBuildLock --minify --buildFuture --baseURL https://kenji.blog/",
