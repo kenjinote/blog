@@ -163,7 +163,9 @@
     "2026-12-16: 第2.1節を13版で照合。ホーア三つ組の部分/全正当性、代入置換、wp(skip/assignment/sequence/conditional)、ループ不変条件とランキング関数の役割を確認。Dijkstra EWD 472の定義ではwpは指定後条件を満たす正常終了を保証する最弱事前条件であり、代入置換では対象変数の出現を式で置き換える。ES/FR/PT版の「束縛変数の捕獲を避ける」という曖昧な表現を「Eの自由変数が束縛変数に捕獲されない」と明確化。確認はこの節の意味・技術説明に限り、記事全体や翻訳全体の完了を示さない。出典: https://www.cs.utexas.edu/~EWD/transcriptions/EWD04xx/EWD472.html",
     "2026-12-16: 明示的な2.2見出しがあるJA/EN/KO/ZH-CN版の代入・合成・分岐・帰結・while規則を比較。EN/JAの7つの表示数式は対応し、部分/全正当性の区別、well-founded ranking条件、$Q[E/x]$置換例に矛盾なし。KO/ZH-CN版の短縮説明も確認し、ZH-TWおよび他の短縮版では同内容が別の節に統合されている可能性があるため節間対応は未確認。出典のEWD 472はwpが正常終了を保証し、代入では対象変数の出現を置換すると定義することを確認。本文変更なし。この確認範囲は13版の全文校閲完了を意味しない。",
     "2026-12-16: 全13版を対象にwp(skip)、wp(x:=E)、逐次合成、if/elseのガード付き論理積の表示式を検索し照合。短縮11版（AR/DE/ES/FR/HI/ID/KO/PT/RU/ZH-CN/ZH-TW）の式は記号まで一致。JA/ENでは同じ話題が別構成で記述されるため、対応するwp計算段落の対応付けと残りの文章照合は未完了。Dijkstra一次資料ではwpの意味が正常終了を含むことを確認。",
-    "2026-12-16: JA/ENの§2.3をEWD 472と照合。Dijkstraのwpは正常終了して事後条件を満たす状態を保証する変換器であるため、ループ不変条件の保存を部分正当性として示す条件は wp(S,I) でなくHoare三つ組 {I∧B} S {I} とした。全正当性には各本体実行の停止と整礎順序での減少が必要と明記。JA/EN双方の説明を修正し、英語導入にあった「1975」重複も除去。更新はJA/ENの該当節に限定し、短縮版11言語では同じwp保存式を使っていないことを検索で確認。出典: https://www.cs.utexas.edu/~EWD/transcriptions/EWD04xx/EWD472.html (wp定義・代入と逐次合成の意味)"
+    "2026-12-16: JA/ENの§2.3をEWD 472と照合。Dijkstraのwpは正常終了して事後条件を満たす状態を保証する変換器であるため、ループ不変条件の保存を部分正当性として示す条件は wp(S,I) でなくHoare三つ組 {I∧B} S {I} とした。全正当性には各本体実行の停止と整礎順序での減少が必要と明記。JA/EN双方の説明を修正し、英語導入にあった「1975」重複も除去。更新はJA/ENの該当節に限定し、短縮版11言語では同じwp保存式を使っていないことを検索で確認。出典: https://www.cs.utexas.edu/~EWD/transcriptions/EWD04xx/EWD472.html (wp定義・代入と逐次合成の意味)",
+    "2026-12-16: Astrée/A340の段落を13版で照合（JA/ENは§4.4、短縮版は4.2等に統合）。2003年11月、A340主飛行制御Fly-by-Wireの132,000行C、RTEの自動解析、2.8 GHz/32-bit/300 MB環境で1時間20分、ゼロ誤警報、および2004年以降のA380対象拡張を公式Astréeプロジェクト資料と比較。各版とも結論を特定RTE・解析プログラム・仮定に限定し、全欠陥不存在を意味しないと明記。翻訳間で数値・範囲の矛盾は見つからず、本文修正不要。これは当該事例段落のみの確認。出典: https://www.astree.ens.fr/",
+    "2026-12-16: 参考文献欄をJA/ENで比較。両版の11項目は著者・書誌情報・順序が一致し、Yang et al. とZ3論文への明示リンクも一致。短縮11版には独立した参考文献欄がなく、出典リンクが本文に散在するため、それらの出典網羅性は未確認。今回は書誌の外部事実検証は行っていない。"
   ],
   "checks": {
     "meaning": {
@@ -1341,7 +1343,7 @@
     },
     "interpretation": "Structural signal only; missing headings do not prove omitted meaning because content may be consolidated under other headings. Full paragraph-level comparison remains required."
   },
-  "nextAction": "全13版で記事の残りの節・段落・数式・コードと翻訳対応を順に照合し、差分を修正してハッシュを更新する。リンク先本文と引用整合性、Hugo生成HTML、言語間リンク・hreflang、公開後の実ページも確認する。この記事全体の校閲・確認完了までは完了台帳へ登録しない。",
+  "nextAction": "詳細版本文と短縮版要約の段落対応を続ける。未照合の本文・結び・参考文献・図表注記を言語ごとに確認し、修正のたびにハッシュと生成ページを検証する。全対象の確認が済むまで完了台帳へ登録しない。",
   "renderedBuildCheck": {
     "date": "2026-12-16",
     "command": "hugo --contentDir .tmp-formal-review-content-20261216/content --destination .tmp-formal-review-public-20261216i --cacheDir <absolute task cache> --noBuildLock --minify --buildFuture --baseURL https://kenji.blog/",
