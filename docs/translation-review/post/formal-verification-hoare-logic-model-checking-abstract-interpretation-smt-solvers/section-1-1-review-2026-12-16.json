@@ -1,0 +1,170 @@
+{
+  "date": "2026-12-16",
+  "article": "post/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers",
+  "reviewer": "Codex (AI)",
+  "reviewKind": "ai",
+  "scope": "Section 1.1 only; full article remains partial.",
+  "locales": {
+    "ja": {
+      "file": "index.ja.md",
+      "sha256": "9deb3cfc3d105a74595905e46ee1c2a072cccf90b42ac64affda9f102d7c0b70",
+      "checks": {
+        "finite-domain caveat precedes example": true,
+        "input cardinality 2^128": true,
+        "time estimate and age ratio": true,
+        "binary-search overflow and exception": true,
+        "Java sample present": true,
+        "Dijkstra and Bloch sources present": true
+      }
+    },
+    "en": {
+      "file": "index.en.md",
+      "sha256": "b2ab9e5a769986991b14145c8073eba1ea8e4ec6a7e12cd02eb4e64699263b3d",
+      "checks": {
+        "finite-domain caveat precedes example": true,
+        "input cardinality 2^128": true,
+        "time estimate and age ratio": true,
+        "binary-search overflow and exception": true,
+        "Java sample present": true,
+        "Dijkstra and Bloch sources present": true
+      }
+    },
+    "ar": {
+      "file": "index.ar.md",
+      "sha256": "234919af532246c028b98442608eff59c0b0c19595ba629bbfbca5edd78578e3",
+      "checks": {
+        "finite-domain caveat precedes example": true,
+        "input cardinality 2^128": true,
+        "time estimate and age ratio": true,
+        "binary-search overflow and exception": true,
+        "Java sample present": true,
+        "Dijkstra and Bloch sources present": true
+      }
+    },
+    "de": {
+      "file": "index.de.md",
+      "sha256": "77ec28fee4bfc23441050905554d12b05c96855e8fef706f78282fc85caf90b3",
+      "checks": {
+        "finite-domain caveat precedes example": true,
+        "input cardinality 2^128": true,
+        "time estimate and age ratio": true,
+        "binary-search overflow and exception": true,
+        "Java sample present": true,
+        "Dijkstra and Bloch sources present": true
+      }
+    },
+    "es": {
+      "file": "index.es.md",
+      "sha256": "f9cf58b6cc2390a050f680df25c364227e515b79738ba8f2852911da0fb8c0dd",
+      "checks": {
+        "finite-domain caveat precedes example": true,
+        "input cardinality 2^128": true,
+        "time estimate and age ratio": true,
+        "binary-search overflow and exception": true,
+        "Java sample present": true,
+        "Dijkstra and Bloch sources present": true
+      }
+    },
+    "fr": {
+      "file": "index.fr.md",
+      "sha256": "c0fa0c607e17b83706835ef8f8ae3d9aaad4a32598b294b26f75718b2e09bebc",
+      "checks": {
+        "finite-domain caveat precedes example": true,
+        "input cardinality 2^128": true,
+        "time estimate and age ratio": true,
+        "binary-search overflow and exception": true,
+        "Java sample present": true,
+        "Dijkstra and Bloch sources present": true
+      }
+    },
+    "hi": {
+      "file": "index.hi.md",
+      "sha256": "dd784d769210c168c159ebb125e981508c6efd7b76fa026883ae620afbe768ec",
+      "checks": {
+        "finite-domain caveat precedes example": true,
+        "input cardinality 2^128": true,
+        "time estimate and age ratio": true,
+        "binary-search overflow and exception": true,
+        "Java sample present": true,
+        "Dijkstra and Bloch sources present": true
+      }
+    },
+    "id": {
+      "file": "index.id.md",
+      "sha256": "0ee3471238792d108d2770ae2dbfdbd0f9298de8bf25b714e0bacdc69a78b2e2",
+      "checks": {
+        "finite-domain caveat precedes example": true,
+        "input cardinality 2^128": true,
+        "time estimate and age ratio": true,
+        "binary-search overflow and exception": true,
+        "Java sample present": true,
+        "Dijkstra and Bloch sources present": true
+      }
+    },
+    "ko": {
+      "file": "index.ko.md",
+      "sha256": "2fb355f1dd42f95ca628b0ed04583a948bd76563682941bec297a2e37aac5687",
+      "checks": {
+        "finite-domain caveat precedes example": true,
+        "input cardinality 2^128": true,
+        "time estimate and age ratio": true,
+        "binary-search overflow and exception": true,
+        "Java sample present": true,
+        "Dijkstra and Bloch sources present": true
+      }
+    },
+    "pt": {
+      "file": "index.pt.md",
+      "sha256": "a4f36cbc150407d509312b51ed79707cf4c4b497dfb0d142856e96d3c7c50779",
+      "checks": {
+        "finite-domain caveat precedes example": true,
+        "input cardinality 2^128": true,
+        "time estimate and age ratio": true,
+        "binary-search overflow and exception": true,
+        "Java sample present": true,
+        "Dijkstra and Bloch sources present": true
+      }
+    },
+    "ru": {
+      "file": "index.ru.md",
+      "sha256": "8f80d87ac6cccc5cb0f37e8aa0c1cfad1cfc3c33f12faecba2bd57a449cdf98b",
+      "checks": {
+        "finite-domain caveat precedes example": true,
+        "input cardinality 2^128": true,
+        "time estimate and age ratio": true,
+        "binary-search overflow and exception": true,
+        "Java sample present": true,
+        "Dijkstra and Bloch sources present": true
+      }
+    },
+    "zh-cn": {
+      "file": "index.zh-cn.md",
+      "sha256": "d54ac6c107ce212982eeeca7d88d9750b349a4dfafdf581eb5fb153b5e3b0679",
+      "checks": {
+        "finite-domain caveat precedes example": true,
+        "input cardinality 2^128": true,
+        "time estimate and age ratio": true,
+        "binary-search overflow and exception": true,
+        "Java sample present": true,
+        "Dijkstra and Bloch sources present": true
+      }
+    },
+    "zh-tw": {
+      "file": "index.zh-tw.md",
+      "sha256": "708eca6a5fd80fadec2aa6c4f1b8fa06def124b539c36c4b87d3207d217d3b8f",
+      "checks": {
+        "finite-domain caveat precedes example": true,
+        "input cardinality 2^128": true,
+        "time estimate and age ratio": true,
+        "binary-search overflow and exception": true,
+        "Java sample present": true,
+        "Dijkstra and Bloch sources present": true
+      }
+    }
+  },
+  "summary": "Confirmed the main mathematical example, overflow mechanism, sample code and two primary references in all 13 editions. Reordered the finite-domain caveat in ten concise translations.",
+  "limitations": [
+    "No native-language human review.",
+    "This does not complete the article review, full external-link validation, browser review, publication, or live verification."
+  ]
+}

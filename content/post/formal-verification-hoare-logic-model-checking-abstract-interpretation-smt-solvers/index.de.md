@@ -25,9 +25,10 @@ In seinen 1970 veröffentlichten *Notes on Structured Programming* schrieb der T
 > <strong>"Program testing can be used to show the presence of bugs, but never to show their absence!"</strong>
 > (Programmtests können dazu benutzt werden, die Anwesenheit von Fehlern zu zeigen, aber niemals deren Abwesenheit!)
 
+Endliche Tests können eine Eigenschaft für einen endlichen Eingabebereich belegen, wenn alle Fälle geprüft werden. Eine bestandene, nicht vollständige Stichprobe beweist dagegen im Allgemeinen nicht die Korrektheit für alle Eingaben.
+
 Selbst eine elementare Funktion `f(x, y)`, die lediglich zwei vorzeichenbehaftete 64-Bit-Ganzzahlen (`int64_t`) entgegennimmt, besitzt eine astronomische Anzahl möglicher Eingabepaare:
 
-Endliche Tests können eine Eigenschaft für einen endlichen Eingabebereich belegen, wenn alle Fälle geprüft werden. Eine bestandene, nicht vollständige Stichprobe beweist dagegen im Allgemeinen nicht die Korrektheit für alle Eingaben.
 $$N_{\text{inputs}} = 2^{64} \times 2^{64} = 2^{128} \approx 3{,}4028 \times 10^{38}$$
 
 Würde ein Supercomputer <strong>eine Milliarde ($10^9$) Tests pro Sekunde</strong> ausführen, dauerte der vollständige Test aller Eingaben rund <strong>$1{,}08 \times 10^{22}$ Jahre</strong> – das 780-Milliarden-Fache des Alters unseres Universums! Kommen dynamischer Heap-Speicher, Netzwerkverzögerungen und nichtdeterministische Thread-Verschränkungen (Interleavings) hinzu, können die Ausführungsräume je nach Modell und Annahmen unbeschränkt oder unendlich sein.

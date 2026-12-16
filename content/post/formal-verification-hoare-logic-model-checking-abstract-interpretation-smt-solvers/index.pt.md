@@ -25,9 +25,10 @@ Em *Notes on Structured Programming*, publicado em 1970, o vencedor do Prêmio T
 > <strong>"Program testing can be used to show the presence of bugs, but never to show their absence!"</strong>
 > (O teste de programas pode ser usado para mostrar a presença de bugs, mas nunca para mostrar a sua ausência!)
 
+Testes finitos podem demonstrar uma propriedade para um domínio de entrada finito se todos os casos forem verificados. Passar em uma amostra não exaustiva, porém, em geral não prova a correção para todas as entradas.
+
 Considere uma simples função pura `f(x, y)` que recebe dois inteiros com sinal de 64 bits (`int64_t`). O número total de pares de entrada possíveis é:
 
-Testes finitos podem demonstrar uma propriedade para um domínio de entrada finito se todos os casos forem verificados. Passar em uma amostra não exaustiva, porém, em geral não prova a correção para todas as entradas.
 $$N_{\text{inputs}} = 2^{64} \times 2^{64} = 2^{128} \approx 3,4028 \times 10^{38}$$
 
 Mesmo que um supercomputador executasse <strong>um bilhão ($10^9$) de testes por segundo</strong>, testar todas as entradas levaria cerca de <strong>$1,08 \times 10^{22}$ anos</strong> — 780 bilhões de vezes a idade do universo! Quando adicionamos alocação dinâmica de memória, pacotes de rede e entrelaçamentos (interleavings) não determinísticos de threads, o espaço de execuções pode ser ilimitado ou infinito, dependendo do modelo e das hipóteses.

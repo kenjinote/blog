@@ -25,9 +25,10 @@ Dalam *Notes on Structured Programming* yang terbit pada 1970, peraih Turing Awa
 > <strong>"Program testing can be used to show the presence of bugs, but never to show their absence!"</strong>
 > (Pengujian program dapat digunakan untuk menunjukkan <strong>keberadaan</strong> bug, tetapi tidak pernah bisa menunjukkan <strong>ketiadaannya</strong>!)
 
+Pengujian terbatas dapat membuktikan suatu properti pada domain masukan yang terbatas jika semua kasus di dalamnya diperiksa. Namun, lolosnya sampel yang tidak menyeluruh umumnya tidak membuktikan kebenaran program untuk semua masukan.
+
 Bayangkan sebuah fungsi murni sederhana `f(x, y)` yang menerima dua bilangan bulat bertanda 64-bit (`int64_t`). Jumlah total pasangan input yang mungkin adalah:
 
-Pengujian terbatas dapat membuktikan suatu properti pada domain masukan yang terbatas jika semua kasus di dalamnya diperiksa. Namun, lolosnya sampel yang tidak menyeluruh umumnya tidak membuktikan kebenaran program untuk semua masukan.
 $$N_{\text{inputs}} = 2^{64} \times 2^{64} = 2^{128} \approx 3,4028 \times 10^{38}$$
 
 Bahkan jika sebuah superkomputer mengeksekusi <strong>satu miliar ($10^9$) kasus uji per detik</strong>, waktu yang dibutuhkan untuk menguji seluruh kombinasi input adalah sekitar <strong>$1,08 \times 10^{22}$ tahun</strong> — 780 miliar kali usia alam semesta! Dengan memori heap dinamis, paket jaringan, dan penjadwalan multithread non-deterministik (interleaving), ruang eksekusi dapat tak berbatas atau tak hingga, bergantung pada model dan asumsinya.

@@ -25,9 +25,10 @@ Dans ses *Notes on Structured Programming*, publiées en 1970, le lauréat du pr
 > <strong>"Program testing can be used to show the presence of bugs, but never to show their absence!"</strong>
 > (Les tests de programmes peuvent servir à montrer la présence de bugs, mais jamais leur absence !)
 
+Des tests finis peuvent établir une propriété sur un domaine d’entrée fini si tous les cas sont vérifiés. Réussir un échantillon non exhaustif ne prouve généralement pas la correction pour toutes les entrées.
+
 Prenons une simple fonction pure `f(x, y)` acceptant deux entiers signés de 64 bits (`int64_t`). Le nombre total de paires d'entrées possibles est :
 
-Des tests finis peuvent établir une propriété sur un domaine d’entrée fini si tous les cas sont vérifiés. Réussir un échantillon non exhaustif ne prouve généralement pas la correction pour toutes les entrées.
 $$N_{\text{inputs}} = 2^{64} \times 2^{64} = 2^{128} \approx 3,4028 \times 10^{38}$$
 
 Même avec un supercalculateur testant <strong>un milliard ($10^9$) de cas par seconde</strong>, il faudrait environ <strong>$1,08 \times 10^{22}$ années</strong> — soit 780 milliards de fois l'âge de l'univers — pour épuiser toutes les entrées de cette unique fonction ! En présence d'allocations dynamiques sur le tas, de paquets réseau et d'entrelacements (interleavings) non déterministes de threads, l’espace des exécutions peut être non borné ou infini selon le modèle et ses hypothèses.
