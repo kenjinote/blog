@@ -1,0 +1,95 @@
+{
+  "date": "2026-12-16",
+  "article": "post/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers",
+  "reviewer": "Codex (AI)",
+  "reviewKind": "ai",
+  "scope": "Section 2.2: screened all 13 existing editions for the arithmetic example; detailed mathematical-semantics review and correction in Japanese and English only. Full article review remains partial.",
+  "sourceLocale": "ja",
+  "finding": "The assignment example x := x + 1 derived x > 4 for postcondition x > 5 without stating its arithmetic model. The equivalence is valid over unbounded mathematical integers; in wraparound fixed-width arithmetic, x > 4 alone is not sufficient.",
+  "correction": "Added an explicit mathematical-integer assumption and a caveat that overflow semantics must be modeled, with x > 4 insufficient when arithmetic wraps.",
+  "editions": {
+    "ja": {
+      "file": "index.ja.md",
+      "sha256": "44323ca60bc9907f168978d41d6c21f64eae0bf456ce76681a8bc8cb9df09bd0",
+      "section2_2Sha256": "bc4eb0191e9abced894eeb496d9f33fad1b110269cf196f48eb40588b1fe8d3a",
+      "arithmeticExamplePresent": true
+    },
+    "en": {
+      "file": "index.en.md",
+      "sha256": "93a0db425b96f24bf4f764a40e0a73a2997da403c79eefee49746d1ac4e8c935",
+      "section2_2Sha256": "e9671888ed4d7c7c5e6f5b165fd05cad25ebdb4d6c34aff78b9751994ea7c8cf",
+      "arithmeticExamplePresent": true
+    },
+    "ar": {
+      "file": "index.ar.md",
+      "sha256": "234919af532246c028b98442608eff59c0b0c19595ba629bbfbca5edd78578e3",
+      "section2_2Sha256": "879f099994a7b4392cf7abc21edf82961a91dff06b58854a63ff0bc084baa5ab",
+      "arithmeticExamplePresent": false
+    },
+    "de": {
+      "file": "index.de.md",
+      "sha256": "77ec28fee4bfc23441050905554d12b05c96855e8fef706f78282fc85caf90b3",
+      "section2_2Sha256": "4d80703d1dbe4ec273576f2e4952d6d0388246ffaf3789b07afd5241256c88c6",
+      "arithmeticExamplePresent": false
+    },
+    "es": {
+      "file": "index.es.md",
+      "sha256": "f9cf58b6cc2390a050f680df25c364227e515b79738ba8f2852911da0fb8c0dd",
+      "section2_2Sha256": "19a050ae325a9bcfd482c4f842da86935ae056921c797d7854f7fec3bd027c37",
+      "arithmeticExamplePresent": false
+    },
+    "fr": {
+      "file": "index.fr.md",
+      "sha256": "c0fa0c607e17b83706835ef8f8ae3d9aaad4a32598b294b26f75718b2e09bebc",
+      "section2_2Sha256": "f86d7cb880533d5272f9db00d880060957de39bded4919d2d73fc171dbf56f33",
+      "arithmeticExamplePresent": false
+    },
+    "hi": {
+      "file": "index.hi.md",
+      "sha256": "dd784d769210c168c159ebb125e981508c6efd7b76fa026883ae620afbe768ec",
+      "section2_2Sha256": "fbde01398990d0797fe6ac828a8c1a60229f0eb3031d4c41fd485b7115a14262",
+      "arithmeticExamplePresent": false
+    },
+    "id": {
+      "file": "index.id.md",
+      "sha256": "0ee3471238792d108d2770ae2dbfdbd0f9298de8bf25b714e0bacdc69a78b2e2",
+      "section2_2Sha256": "e0d1df5077b0e575948147d08c6fc55638a0ea8f4dc7137619cb73714df1d4e0",
+      "arithmeticExamplePresent": false
+    },
+    "ko": {
+      "file": "index.ko.md",
+      "sha256": "2fb355f1dd42f95ca628b0ed04583a948bd76563682941bec297a2e37aac5687",
+      "section2_2Sha256": "6926fdb751f588981db4fc63ebb56aa5184849e6f9e765b263da8b477df4843e",
+      "arithmeticExamplePresent": false
+    },
+    "pt": {
+      "file": "index.pt.md",
+      "sha256": "a4f36cbc150407d509312b51ed79707cf4c4b497dfb0d142856e96d3c7c50779",
+      "section2_2Sha256": "d833bcd871ca2753dce24532d17e1f391bdfb743a18aeff9b33b0f44ced78ea1",
+      "arithmeticExamplePresent": false
+    },
+    "ru": {
+      "file": "index.ru.md",
+      "sha256": "8f80d87ac6cccc5cb0f37e8aa0c1cfad1cfc3c33f12faecba2bd57a449cdf98b",
+      "section2_2Sha256": "d48e35610e7cec2b8f34d5f88a24d4113d55b523025350db9e348edd357d3f98",
+      "arithmeticExamplePresent": false
+    },
+    "zh-cn": {
+      "file": "index.zh-cn.md",
+      "sha256": "338c0dcdb6c4950952669641da6349e6663da2888253c5097f352da6d4902162",
+      "section2_2Sha256": "05223fb4548b179cadfbbe1676518a8b297730310587b480e1c1339b14a7e507",
+      "arithmeticExamplePresent": false
+    },
+    "zh-tw": {
+      "file": "index.zh-tw.md",
+      "sha256": "e040c3f978831af8ec9f4996fb3473732b1736c382fd35158e5994b51c046d8b",
+      "section2_2Sha256": "c8580bfb35bb9c6142a2cdd88e9beb0d42144329540dc6f1bc8c874194f0c7d8",
+      "arithmeticExamplePresent": false
+    }
+  },
+  "limitations": [
+    "The 11 concise editions do not contain this arithmetic example and were not fully reviewed in this pass.",
+    "No native-language human sign-off.",
+    "No full-article verification, production build, publication, or live-site check is claimed."
+  ]
+}

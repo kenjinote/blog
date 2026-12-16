@@ -165,7 +165,9 @@ Why does the rule work backward rather than forward? Consider the statement `x :
 
 $$Q[x+1 / x] \equiv (x + 1 > 5) \iff (x > 4)$$
 
-Thus $\{\,x > 4\,\}\; x := x + 1 \;\{\,x > 5\,\}$ is exact and loses zero information!
+This equivalence assumes unbounded mathematical integers. With fixed-width integers, overflow behavior must be part of the program model; in a wraparound model, the precondition $x > 4$ alone does not guarantee the postcondition.
+
+Thus $\{\,x > 4\,\}\; x := x + 1 \;\{\,x > 5\,\}$ is exact and loses zero information under mathematical integer arithmetic.
 
 #### 2. Sequential Composition and Conditional Branching
 
