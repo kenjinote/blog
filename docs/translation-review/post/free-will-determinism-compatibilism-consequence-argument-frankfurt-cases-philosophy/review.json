@@ -4,7 +4,7 @@
   "reviewedAt": "2026-12-17",
   "reviewer": "Codex (AI)",
   "sourceHash": "d16f6adacca970c582a0c96d36de18d0d072e434f0a7e806a5ac67d7035072f5",
-  "scope": "Section 1 opening/brain-atom estimate and position taxonomy; section 2 modal proof and selected objections; selected section 3 passages on quantum interpretation, Bell/Kochen–Specker scope, luck argument, Kane SFA, rollback thought experiment and Strawson Basic Argument; section 5 neuroscience subsection. All 12 translations remain scope-incomplete pending review of the rest of the article.",
+  "scope": "Section 1 opening/brain-atom estimate and position taxonomy; section 2 modal proof and selected objections; selected section 3 passages on quantum interpretation, Bell/Kochen–Specker scope, luck argument, Kane SFA, rollback thought experiment and Strawson Basic Argument; section 4 selected PAP/Frankfurt claims and section 5 neuroscience subsection. Section 4 translations received a caveat; the summaries still need claim-by-claim review. All 12 translations remain scope-incomplete pending review of the rest of the article.",
   "translations": [
     "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.ar.md",
     "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.de.md",
@@ -24,444 +24,456 @@
       "source": "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.ja.md",
       "reviewedAt": "2026-12-17",
       "reviewer": "Codex (AI)",
-      "sourceHash": "d16f6adacca970c582a0c96d36de18d0d072e434f0a7e806a5ac67d7035072f5",
-      "translationHash": "228d1442baade8044af94a5aa85c0f65652c91db9564e26e28239cef736cca60",
+      "sourceHash": "ccec0fd501cfbbf55177ed9bf1a375e337076c9fb921012b56f7578fc1b3fabe",
+      "translationHash": "d2f547e37a3069009e2e6720b72d287f67157b557edbb09114bbd8fb59d095cf",
       "reviewKind": "ai",
       "scopeIncomplete": true,
-      "summary": "Partial AI review: section 1 opening/position taxonomy, section 2 modal proof and selected objections, selected section 3 quantum/luck/Kane/Strawson passages, and section 5 neuroscience. The rest of the article is not reviewed.",
+      "summary": "Partial AI review: sections 1–3 selected passages, section 4 selected PAP/Frankfurt claims and translated caveat, and section 5 neuroscience subsection. Section 4 summaries and the rest of the article remain unaudited.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the stated section 3 quantum-to-free-will inference, rollback/cross-world luck examples, Kane self-forming-action account, and Strawson Basic Argument with the Japanese source and current SEP discussions. Removed unsupported certainty and clarified that the arguments are contested; only the named passages are covered."
+          "note": "Compared the stated section 3 quantum-to-free-will inference, rollback/cross-world luck examples, Kane self-forming-action account, and Strawson Basic Argument with the Japanese source and current SEP discussions. Removed unsupported certainty and clarified that the arguments are contested; only the named passages are covered. For section 4, compared the PAP claim with the current SEP overview; qualified the Japanese source and full English summary and added a caveat in all 13 editions. The translated summaries still need claim-by-claim correction."
         },
         "terminology": {
           "status": "checked",
-          "note": "Qualified local and noncontextual hidden-variable claims; distinguished indeterminism from control, Kane’s indeterminate efforts from a proven neural mechanism, and ultimate moral responsibility from all senses of responsibility. Native-language review remains pending."
+          "note": "Qualified local and noncontextual hidden-variable claims; distinguished indeterminism from control, Kane’s indeterminate efforts from a proven neural mechanism, and ultimate moral responsibility from all senses of responsibility. Native-language review remains pending. Section 4 uses PAP/Frankfurt as a debated counterexample rather than a settled refutation; other section 4 terminology remains unaudited."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Checked the section 3 state superposition normalization and conditional Born-rule probabilities. The 50/50 numbers are now explicitly illustrative rather than a measured neural probability; the remaining equations in the article have not been audited."
+          "note": "Checked the section 3 state superposition normalization and conditional Born-rule probabilities. The 50/50 numbers are now explicitly illustrative rather than a measured neural probability; the remaining equations in the article have not been audited. Section 4 equations and diagrams, including the modal notation and scenario flowcharts, remain unaudited."
         },
         "code": {
           "status": "checked",
-          "note": "Previously checked the section 1 position-map Mermaid source. Sections 2 and 3 have no executable code; the rest of the article’s diagrams/code remain unaudited."
+          "note": "Previously checked the section 1 position-map Mermaid source. Sections 2 and 3 have no executable code; the rest of the article’s diagrams/code remain unaudited. The section 4 Mermaid diagrams remain unaudited."
         },
         "links": {
           "status": "checked",
-          "note": "Added SEP references for Bell and Kochen–Specker theorem scope, quantum determinism, libertarian theories/luck responses, and criticisms/replies to Strawson. The slice build rendered both philosophical overview links in all 13 editions; other article links remain unaudited."
+          "note": "Added SEP references for Bell and Kochen–Specker theorem scope, quantum determinism, libertarian theories/luck responses, and criticisms/replies to Strawson. The slice build rendered both philosophical overview links in all 13 editions; other article links remain unaudited. Added the SEP overview on PAP and Frankfurt-style cases in all 13 editions; other links remain unaudited."
         }
       },
       "limitations": [
-        "Partial AI-only review. It covers the section 1 opening/position map, section 2 proof and selected replies, selected section 3 passages, and section 5 neuroscience subsection; it does not cover the rest of the article.",
+        "Partial AI-only review. It covers sections 1–3 selected passages, section 4 selected PAP/Frankfurt claims and caveat, and the section 5 neuroscience subsection; it does not cover the rest of the article.",
         "The quantum-neural scenario remains a hypothetical thought experiment, not an empirical neuroscience claim. AI-drafted translations have not had native-speaker or subject-matter expert sign-off.",
-        "A Hugo 0.139 minified article-slice build generated all 13 editions; all 13 rendered pages included the new SEP references. No full-site build, browser visual/accessibility review, deployment, or post-publication check was completed."
+        "A Hugo 0.139 minified article-slice build generated all 13 editions; all 13 rendered pages included the new SEP references. No full-site build, browser visual/accessibility review, deployment, or post-publication check was completed.",
+        "Section 4 translated summaries still need claim-by-claim correction; equations, diagrams, and other section 4 arguments remain unaudited. AI translations await native-speaker review."
       ]
     },
     "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.de.md": {
       "source": "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.ja.md",
       "reviewedAt": "2026-12-17",
       "reviewer": "Codex (AI)",
-      "sourceHash": "d16f6adacca970c582a0c96d36de18d0d072e434f0a7e806a5ac67d7035072f5",
-      "translationHash": "29cb30c01cbe121b47d024f640273c56571c2e7cfa4022264c4b4e991173ec60",
+      "sourceHash": "ccec0fd501cfbbf55177ed9bf1a375e337076c9fb921012b56f7578fc1b3fabe",
+      "translationHash": "d30de43956fb517396abdb38c09bcef5ddd817827b9af699e64479cfbd7e4221",
       "reviewKind": "ai",
       "scopeIncomplete": true,
-      "summary": "Partial AI review: section 1 opening/position taxonomy, section 2 modal proof and selected objections, selected section 3 quantum/luck/Kane/Strawson passages, and section 5 neuroscience. The rest of the article is not reviewed.",
+      "summary": "Partial AI review: sections 1–3 selected passages, section 4 selected PAP/Frankfurt claims and translated caveat, and section 5 neuroscience subsection. Section 4 summaries and the rest of the article remain unaudited.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the stated section 3 quantum-to-free-will inference, rollback/cross-world luck examples, Kane self-forming-action account, and Strawson Basic Argument with the Japanese source and current SEP discussions. Removed unsupported certainty and clarified that the arguments are contested; only the named passages are covered."
+          "note": "Compared the stated section 3 quantum-to-free-will inference, rollback/cross-world luck examples, Kane self-forming-action account, and Strawson Basic Argument with the Japanese source and current SEP discussions. Removed unsupported certainty and clarified that the arguments are contested; only the named passages are covered. For section 4, compared the PAP claim with the current SEP overview; qualified the Japanese source and full English summary and added a caveat in all 13 editions. The translated summaries still need claim-by-claim correction."
         },
         "terminology": {
           "status": "checked",
-          "note": "Qualified local and noncontextual hidden-variable claims; distinguished indeterminism from control, Kane’s indeterminate efforts from a proven neural mechanism, and ultimate moral responsibility from all senses of responsibility. Native-language review remains pending."
+          "note": "Qualified local and noncontextual hidden-variable claims; distinguished indeterminism from control, Kane’s indeterminate efforts from a proven neural mechanism, and ultimate moral responsibility from all senses of responsibility. Native-language review remains pending. Section 4 uses PAP/Frankfurt as a debated counterexample rather than a settled refutation; other section 4 terminology remains unaudited."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Checked the section 3 state superposition normalization and conditional Born-rule probabilities. The 50/50 numbers are now explicitly illustrative rather than a measured neural probability; the remaining equations in the article have not been audited."
+          "note": "Checked the section 3 state superposition normalization and conditional Born-rule probabilities. The 50/50 numbers are now explicitly illustrative rather than a measured neural probability; the remaining equations in the article have not been audited. Section 4 equations and diagrams, including the modal notation and scenario flowcharts, remain unaudited."
         },
         "code": {
           "status": "checked",
-          "note": "Previously checked the section 1 position-map Mermaid source. Sections 2 and 3 have no executable code; the rest of the article’s diagrams/code remain unaudited."
+          "note": "Previously checked the section 1 position-map Mermaid source. Sections 2 and 3 have no executable code; the rest of the article’s diagrams/code remain unaudited. The section 4 Mermaid diagrams remain unaudited."
         },
         "links": {
           "status": "checked",
-          "note": "Added SEP references for Bell and Kochen–Specker theorem scope, quantum determinism, libertarian theories/luck responses, and criticisms/replies to Strawson. The slice build rendered both philosophical overview links in all 13 editions; other article links remain unaudited."
+          "note": "Added SEP references for Bell and Kochen–Specker theorem scope, quantum determinism, libertarian theories/luck responses, and criticisms/replies to Strawson. The slice build rendered both philosophical overview links in all 13 editions; other article links remain unaudited. Added the SEP overview on PAP and Frankfurt-style cases in all 13 editions; other links remain unaudited."
         }
       },
       "limitations": [
-        "Partial AI-only review. It covers the section 1 opening/position map, section 2 proof and selected replies, selected section 3 passages, and section 5 neuroscience subsection; it does not cover the rest of the article.",
+        "Partial AI-only review. It covers sections 1–3 selected passages, section 4 selected PAP/Frankfurt claims and caveat, and the section 5 neuroscience subsection; it does not cover the rest of the article.",
         "The quantum-neural scenario remains a hypothetical thought experiment, not an empirical neuroscience claim. AI-drafted translations have not had native-speaker or subject-matter expert sign-off.",
-        "A Hugo 0.139 minified article-slice build generated all 13 editions; all 13 rendered pages included the new SEP references. No full-site build, browser visual/accessibility review, deployment, or post-publication check was completed."
+        "A Hugo 0.139 minified article-slice build generated all 13 editions; all 13 rendered pages included the new SEP references. No full-site build, browser visual/accessibility review, deployment, or post-publication check was completed.",
+        "Section 4 translated summaries still need claim-by-claim correction; equations, diagrams, and other section 4 arguments remain unaudited. AI translations await native-speaker review."
       ]
     },
     "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.en.md": {
       "source": "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.ja.md",
       "reviewedAt": "2026-12-17",
       "reviewer": "Codex (AI)",
-      "sourceHash": "d16f6adacca970c582a0c96d36de18d0d072e434f0a7e806a5ac67d7035072f5",
-      "translationHash": "5333ab92d9eedab40d61189c2ed815c710523bfc32c6bacb3088a0b4b0c16795",
+      "sourceHash": "ccec0fd501cfbbf55177ed9bf1a375e337076c9fb921012b56f7578fc1b3fabe",
+      "translationHash": "a08f331f5d3d5114099c6ab84bb5b91299d849bee4e97ccb178ac868ab97e4be",
       "reviewKind": "ai",
       "scopeIncomplete": true,
-      "summary": "Partial AI review: section 1 opening/position taxonomy, section 2 modal proof and selected objections, selected section 3 quantum/luck/Kane/Strawson passages, and section 5 neuroscience. The rest of the article is not reviewed.",
+      "summary": "Partial AI review: sections 1–3 selected passages, section 4 selected PAP/Frankfurt claims and translated caveat, and section 5 neuroscience subsection. Section 4 summaries and the rest of the article remain unaudited.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the stated section 3 quantum-to-free-will inference, rollback/cross-world luck examples, Kane self-forming-action account, and Strawson Basic Argument with the Japanese source and current SEP discussions. Removed unsupported certainty and clarified that the arguments are contested; only the named passages are covered."
+          "note": "Compared the stated section 3 quantum-to-free-will inference, rollback/cross-world luck examples, Kane self-forming-action account, and Strawson Basic Argument with the Japanese source and current SEP discussions. Removed unsupported certainty and clarified that the arguments are contested; only the named passages are covered. For section 4, compared the PAP claim with the current SEP overview; qualified the Japanese source and full English summary and added a caveat in all 13 editions. The translated summaries still need claim-by-claim correction."
         },
         "terminology": {
           "status": "checked",
-          "note": "Qualified local and noncontextual hidden-variable claims; distinguished indeterminism from control, Kane’s indeterminate efforts from a proven neural mechanism, and ultimate moral responsibility from all senses of responsibility. Native-language review remains pending."
+          "note": "Qualified local and noncontextual hidden-variable claims; distinguished indeterminism from control, Kane’s indeterminate efforts from a proven neural mechanism, and ultimate moral responsibility from all senses of responsibility. Native-language review remains pending. Section 4 uses PAP/Frankfurt as a debated counterexample rather than a settled refutation; other section 4 terminology remains unaudited."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Checked the section 3 state superposition normalization and conditional Born-rule probabilities. The 50/50 numbers are now explicitly illustrative rather than a measured neural probability; the remaining equations in the article have not been audited."
+          "note": "Checked the section 3 state superposition normalization and conditional Born-rule probabilities. The 50/50 numbers are now explicitly illustrative rather than a measured neural probability; the remaining equations in the article have not been audited. Section 4 equations and diagrams, including the modal notation and scenario flowcharts, remain unaudited."
         },
         "code": {
           "status": "checked",
-          "note": "Previously checked the section 1 position-map Mermaid source. Sections 2 and 3 have no executable code; the rest of the article’s diagrams/code remain unaudited."
+          "note": "Previously checked the section 1 position-map Mermaid source. Sections 2 and 3 have no executable code; the rest of the article’s diagrams/code remain unaudited. The section 4 Mermaid diagrams remain unaudited."
         },
         "links": {
           "status": "checked",
-          "note": "Added SEP references for Bell and Kochen–Specker theorem scope, quantum determinism, libertarian theories/luck responses, and criticisms/replies to Strawson. The slice build rendered both philosophical overview links in all 13 editions; other article links remain unaudited."
+          "note": "Added SEP references for Bell and Kochen–Specker theorem scope, quantum determinism, libertarian theories/luck responses, and criticisms/replies to Strawson. The slice build rendered both philosophical overview links in all 13 editions; other article links remain unaudited. Added the SEP overview on PAP and Frankfurt-style cases in all 13 editions; other links remain unaudited."
         }
       },
       "limitations": [
-        "Partial AI-only review. It covers the section 1 opening/position map, section 2 proof and selected replies, selected section 3 passages, and section 5 neuroscience subsection; it does not cover the rest of the article.",
+        "Partial AI-only review. It covers sections 1–3 selected passages, section 4 selected PAP/Frankfurt claims and caveat, and the section 5 neuroscience subsection; it does not cover the rest of the article.",
         "The quantum-neural scenario remains a hypothetical thought experiment, not an empirical neuroscience claim. AI-drafted translations have not had native-speaker or subject-matter expert sign-off.",
-        "A Hugo 0.139 minified article-slice build generated all 13 editions; all 13 rendered pages included the new SEP references. No full-site build, browser visual/accessibility review, deployment, or post-publication check was completed."
+        "A Hugo 0.139 minified article-slice build generated all 13 editions; all 13 rendered pages included the new SEP references. No full-site build, browser visual/accessibility review, deployment, or post-publication check was completed.",
+        "Section 4 translated summaries still need claim-by-claim correction; equations, diagrams, and other section 4 arguments remain unaudited. AI translations await native-speaker review."
       ]
     },
     "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.es.md": {
       "source": "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.ja.md",
       "reviewedAt": "2026-12-17",
       "reviewer": "Codex (AI)",
-      "sourceHash": "d16f6adacca970c582a0c96d36de18d0d072e434f0a7e806a5ac67d7035072f5",
-      "translationHash": "dfcff56cb50be0cfe93ee04b1db85cc6a2f3ba7b6d8bacf3851e85b521b5825f",
+      "sourceHash": "ccec0fd501cfbbf55177ed9bf1a375e337076c9fb921012b56f7578fc1b3fabe",
+      "translationHash": "2b5cdf45782932d09218fc222d8efe6578897049dd037b8492e4487da9104fe4",
       "reviewKind": "ai",
       "scopeIncomplete": true,
-      "summary": "Partial AI review: section 1 opening/position taxonomy, section 2 modal proof and selected objections, selected section 3 quantum/luck/Kane/Strawson passages, and section 5 neuroscience. The rest of the article is not reviewed.",
+      "summary": "Partial AI review: sections 1–3 selected passages, section 4 selected PAP/Frankfurt claims and translated caveat, and section 5 neuroscience subsection. Section 4 summaries and the rest of the article remain unaudited.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the stated section 3 quantum-to-free-will inference, rollback/cross-world luck examples, Kane self-forming-action account, and Strawson Basic Argument with the Japanese source and current SEP discussions. Removed unsupported certainty and clarified that the arguments are contested; only the named passages are covered."
+          "note": "Compared the stated section 3 quantum-to-free-will inference, rollback/cross-world luck examples, Kane self-forming-action account, and Strawson Basic Argument with the Japanese source and current SEP discussions. Removed unsupported certainty and clarified that the arguments are contested; only the named passages are covered. For section 4, compared the PAP claim with the current SEP overview; qualified the Japanese source and full English summary and added a caveat in all 13 editions. The translated summaries still need claim-by-claim correction."
         },
         "terminology": {
           "status": "checked",
-          "note": "Qualified local and noncontextual hidden-variable claims; distinguished indeterminism from control, Kane’s indeterminate efforts from a proven neural mechanism, and ultimate moral responsibility from all senses of responsibility. Native-language review remains pending."
+          "note": "Qualified local and noncontextual hidden-variable claims; distinguished indeterminism from control, Kane’s indeterminate efforts from a proven neural mechanism, and ultimate moral responsibility from all senses of responsibility. Native-language review remains pending. Section 4 uses PAP/Frankfurt as a debated counterexample rather than a settled refutation; other section 4 terminology remains unaudited."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Checked the section 3 state superposition normalization and conditional Born-rule probabilities. The 50/50 numbers are now explicitly illustrative rather than a measured neural probability; the remaining equations in the article have not been audited."
+          "note": "Checked the section 3 state superposition normalization and conditional Born-rule probabilities. The 50/50 numbers are now explicitly illustrative rather than a measured neural probability; the remaining equations in the article have not been audited. Section 4 equations and diagrams, including the modal notation and scenario flowcharts, remain unaudited."
         },
         "code": {
           "status": "checked",
-          "note": "Previously checked the section 1 position-map Mermaid source. Sections 2 and 3 have no executable code; the rest of the article’s diagrams/code remain unaudited."
+          "note": "Previously checked the section 1 position-map Mermaid source. Sections 2 and 3 have no executable code; the rest of the article’s diagrams/code remain unaudited. The section 4 Mermaid diagrams remain unaudited."
         },
         "links": {
           "status": "checked",
-          "note": "Added SEP references for Bell and Kochen–Specker theorem scope, quantum determinism, libertarian theories/luck responses, and criticisms/replies to Strawson. The slice build rendered both philosophical overview links in all 13 editions; other article links remain unaudited."
+          "note": "Added SEP references for Bell and Kochen–Specker theorem scope, quantum determinism, libertarian theories/luck responses, and criticisms/replies to Strawson. The slice build rendered both philosophical overview links in all 13 editions; other article links remain unaudited. Added the SEP overview on PAP and Frankfurt-style cases in all 13 editions; other links remain unaudited."
         }
       },
       "limitations": [
-        "Partial AI-only review. It covers the section 1 opening/position map, section 2 proof and selected replies, selected section 3 passages, and section 5 neuroscience subsection; it does not cover the rest of the article.",
+        "Partial AI-only review. It covers sections 1–3 selected passages, section 4 selected PAP/Frankfurt claims and caveat, and the section 5 neuroscience subsection; it does not cover the rest of the article.",
         "The quantum-neural scenario remains a hypothetical thought experiment, not an empirical neuroscience claim. AI-drafted translations have not had native-speaker or subject-matter expert sign-off.",
-        "A Hugo 0.139 minified article-slice build generated all 13 editions; all 13 rendered pages included the new SEP references. No full-site build, browser visual/accessibility review, deployment, or post-publication check was completed."
+        "A Hugo 0.139 minified article-slice build generated all 13 editions; all 13 rendered pages included the new SEP references. No full-site build, browser visual/accessibility review, deployment, or post-publication check was completed.",
+        "Section 4 translated summaries still need claim-by-claim correction; equations, diagrams, and other section 4 arguments remain unaudited. AI translations await native-speaker review."
       ]
     },
     "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.fr.md": {
       "source": "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.ja.md",
       "reviewedAt": "2026-12-17",
       "reviewer": "Codex (AI)",
-      "sourceHash": "d16f6adacca970c582a0c96d36de18d0d072e434f0a7e806a5ac67d7035072f5",
-      "translationHash": "d76e6ae3d34cca4988e6e0dcc157f2b863f7c829fe1aff4f5ad9e24f1ee81bd5",
+      "sourceHash": "ccec0fd501cfbbf55177ed9bf1a375e337076c9fb921012b56f7578fc1b3fabe",
+      "translationHash": "0caceb2687be378b4915672362ce1a27e0da072a1fcd46a6a13a5249ccc39bd7",
       "reviewKind": "ai",
       "scopeIncomplete": true,
-      "summary": "Partial AI review: section 1 opening/position taxonomy, section 2 modal proof and selected objections, selected section 3 quantum/luck/Kane/Strawson passages, and section 5 neuroscience. The rest of the article is not reviewed.",
+      "summary": "Partial AI review: sections 1–3 selected passages, section 4 selected PAP/Frankfurt claims and translated caveat, and section 5 neuroscience subsection. Section 4 summaries and the rest of the article remain unaudited.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the stated section 3 quantum-to-free-will inference, rollback/cross-world luck examples, Kane self-forming-action account, and Strawson Basic Argument with the Japanese source and current SEP discussions. Removed unsupported certainty and clarified that the arguments are contested; only the named passages are covered."
+          "note": "Compared the stated section 3 quantum-to-free-will inference, rollback/cross-world luck examples, Kane self-forming-action account, and Strawson Basic Argument with the Japanese source and current SEP discussions. Removed unsupported certainty and clarified that the arguments are contested; only the named passages are covered. For section 4, compared the PAP claim with the current SEP overview; qualified the Japanese source and full English summary and added a caveat in all 13 editions. The translated summaries still need claim-by-claim correction."
         },
         "terminology": {
           "status": "checked",
-          "note": "Qualified local and noncontextual hidden-variable claims; distinguished indeterminism from control, Kane’s indeterminate efforts from a proven neural mechanism, and ultimate moral responsibility from all senses of responsibility. Native-language review remains pending."
+          "note": "Qualified local and noncontextual hidden-variable claims; distinguished indeterminism from control, Kane’s indeterminate efforts from a proven neural mechanism, and ultimate moral responsibility from all senses of responsibility. Native-language review remains pending. Section 4 uses PAP/Frankfurt as a debated counterexample rather than a settled refutation; other section 4 terminology remains unaudited."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Checked the section 3 state superposition normalization and conditional Born-rule probabilities. The 50/50 numbers are now explicitly illustrative rather than a measured neural probability; the remaining equations in the article have not been audited."
+          "note": "Checked the section 3 state superposition normalization and conditional Born-rule probabilities. The 50/50 numbers are now explicitly illustrative rather than a measured neural probability; the remaining equations in the article have not been audited. Section 4 equations and diagrams, including the modal notation and scenario flowcharts, remain unaudited."
         },
         "code": {
           "status": "checked",
-          "note": "Previously checked the section 1 position-map Mermaid source. Sections 2 and 3 have no executable code; the rest of the article’s diagrams/code remain unaudited."
+          "note": "Previously checked the section 1 position-map Mermaid source. Sections 2 and 3 have no executable code; the rest of the article’s diagrams/code remain unaudited. The section 4 Mermaid diagrams remain unaudited."
         },
         "links": {
           "status": "checked",
-          "note": "Added SEP references for Bell and Kochen–Specker theorem scope, quantum determinism, libertarian theories/luck responses, and criticisms/replies to Strawson. The slice build rendered both philosophical overview links in all 13 editions; other article links remain unaudited."
+          "note": "Added SEP references for Bell and Kochen–Specker theorem scope, quantum determinism, libertarian theories/luck responses, and criticisms/replies to Strawson. The slice build rendered both philosophical overview links in all 13 editions; other article links remain unaudited. Added the SEP overview on PAP and Frankfurt-style cases in all 13 editions; other links remain unaudited."
         }
       },
       "limitations": [
-        "Partial AI-only review. It covers the section 1 opening/position map, section 2 proof and selected replies, selected section 3 passages, and section 5 neuroscience subsection; it does not cover the rest of the article.",
+        "Partial AI-only review. It covers sections 1–3 selected passages, section 4 selected PAP/Frankfurt claims and caveat, and the section 5 neuroscience subsection; it does not cover the rest of the article.",
         "The quantum-neural scenario remains a hypothetical thought experiment, not an empirical neuroscience claim. AI-drafted translations have not had native-speaker or subject-matter expert sign-off.",
-        "A Hugo 0.139 minified article-slice build generated all 13 editions; all 13 rendered pages included the new SEP references. No full-site build, browser visual/accessibility review, deployment, or post-publication check was completed."
+        "A Hugo 0.139 minified article-slice build generated all 13 editions; all 13 rendered pages included the new SEP references. No full-site build, browser visual/accessibility review, deployment, or post-publication check was completed.",
+        "Section 4 translated summaries still need claim-by-claim correction; equations, diagrams, and other section 4 arguments remain unaudited. AI translations await native-speaker review."
       ]
     },
     "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.hi.md": {
       "source": "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.ja.md",
       "reviewedAt": "2026-12-17",
       "reviewer": "Codex (AI)",
-      "sourceHash": "d16f6adacca970c582a0c96d36de18d0d072e434f0a7e806a5ac67d7035072f5",
-      "translationHash": "0af569494c7efca4292b96e28f2444fda2da8e0166450014befdd644304bc700",
+      "sourceHash": "ccec0fd501cfbbf55177ed9bf1a375e337076c9fb921012b56f7578fc1b3fabe",
+      "translationHash": "dd56318c69cd933aa0039ab15f669d7adb59da0b970abf080b9b3567c26a278c",
       "reviewKind": "ai",
       "scopeIncomplete": true,
-      "summary": "Partial AI review: section 1 opening/position taxonomy, section 2 modal proof and selected objections, selected section 3 quantum/luck/Kane/Strawson passages, and section 5 neuroscience. The rest of the article is not reviewed.",
+      "summary": "Partial AI review: sections 1–3 selected passages, section 4 selected PAP/Frankfurt claims and translated caveat, and section 5 neuroscience subsection. Section 4 summaries and the rest of the article remain unaudited.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the stated section 3 quantum-to-free-will inference, rollback/cross-world luck examples, Kane self-forming-action account, and Strawson Basic Argument with the Japanese source and current SEP discussions. Removed unsupported certainty and clarified that the arguments are contested; only the named passages are covered."
+          "note": "Compared the stated section 3 quantum-to-free-will inference, rollback/cross-world luck examples, Kane self-forming-action account, and Strawson Basic Argument with the Japanese source and current SEP discussions. Removed unsupported certainty and clarified that the arguments are contested; only the named passages are covered. For section 4, compared the PAP claim with the current SEP overview; qualified the Japanese source and full English summary and added a caveat in all 13 editions. The translated summaries still need claim-by-claim correction."
         },
         "terminology": {
           "status": "checked",
-          "note": "Qualified local and noncontextual hidden-variable claims; distinguished indeterminism from control, Kane’s indeterminate efforts from a proven neural mechanism, and ultimate moral responsibility from all senses of responsibility. Native-language review remains pending."
+          "note": "Qualified local and noncontextual hidden-variable claims; distinguished indeterminism from control, Kane’s indeterminate efforts from a proven neural mechanism, and ultimate moral responsibility from all senses of responsibility. Native-language review remains pending. Section 4 uses PAP/Frankfurt as a debated counterexample rather than a settled refutation; other section 4 terminology remains unaudited."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Checked the section 3 state superposition normalization and conditional Born-rule probabilities. The 50/50 numbers are now explicitly illustrative rather than a measured neural probability; the remaining equations in the article have not been audited."
+          "note": "Checked the section 3 state superposition normalization and conditional Born-rule probabilities. The 50/50 numbers are now explicitly illustrative rather than a measured neural probability; the remaining equations in the article have not been audited. Section 4 equations and diagrams, including the modal notation and scenario flowcharts, remain unaudited."
         },
         "code": {
           "status": "checked",
-          "note": "Previously checked the section 1 position-map Mermaid source. Sections 2 and 3 have no executable code; the rest of the article’s diagrams/code remain unaudited."
+          "note": "Previously checked the section 1 position-map Mermaid source. Sections 2 and 3 have no executable code; the rest of the article’s diagrams/code remain unaudited. The section 4 Mermaid diagrams remain unaudited."
         },
         "links": {
           "status": "checked",
-          "note": "Added SEP references for Bell and Kochen–Specker theorem scope, quantum determinism, libertarian theories/luck responses, and criticisms/replies to Strawson. The slice build rendered both philosophical overview links in all 13 editions; other article links remain unaudited."
+          "note": "Added SEP references for Bell and Kochen–Specker theorem scope, quantum determinism, libertarian theories/luck responses, and criticisms/replies to Strawson. The slice build rendered both philosophical overview links in all 13 editions; other article links remain unaudited. Added the SEP overview on PAP and Frankfurt-style cases in all 13 editions; other links remain unaudited."
         }
       },
       "limitations": [
-        "Partial AI-only review. It covers the section 1 opening/position map, section 2 proof and selected replies, selected section 3 passages, and section 5 neuroscience subsection; it does not cover the rest of the article.",
+        "Partial AI-only review. It covers sections 1–3 selected passages, section 4 selected PAP/Frankfurt claims and caveat, and the section 5 neuroscience subsection; it does not cover the rest of the article.",
         "The quantum-neural scenario remains a hypothetical thought experiment, not an empirical neuroscience claim. AI-drafted translations have not had native-speaker or subject-matter expert sign-off.",
-        "A Hugo 0.139 minified article-slice build generated all 13 editions; all 13 rendered pages included the new SEP references. No full-site build, browser visual/accessibility review, deployment, or post-publication check was completed."
+        "A Hugo 0.139 minified article-slice build generated all 13 editions; all 13 rendered pages included the new SEP references. No full-site build, browser visual/accessibility review, deployment, or post-publication check was completed.",
+        "Section 4 translated summaries still need claim-by-claim correction; equations, diagrams, and other section 4 arguments remain unaudited. AI translations await native-speaker review."
       ]
     },
     "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.id.md": {
       "source": "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.ja.md",
       "reviewedAt": "2026-12-17",
       "reviewer": "Codex (AI)",
-      "sourceHash": "d16f6adacca970c582a0c96d36de18d0d072e434f0a7e806a5ac67d7035072f5",
-      "translationHash": "8f20b17996ba785c3c4f1f5ba2076e575c9e555c67c7a9d1fc9a60fce514da47",
+      "sourceHash": "ccec0fd501cfbbf55177ed9bf1a375e337076c9fb921012b56f7578fc1b3fabe",
+      "translationHash": "b5cee1ccbdc5b2a3b26d44f0c006d17071709bc50f3f55706fc8cfdcb8eac7cd",
       "reviewKind": "ai",
       "scopeIncomplete": true,
-      "summary": "Partial AI review: section 1 opening/position taxonomy, section 2 modal proof and selected objections, selected section 3 quantum/luck/Kane/Strawson passages, and section 5 neuroscience. The rest of the article is not reviewed.",
+      "summary": "Partial AI review: sections 1–3 selected passages, section 4 selected PAP/Frankfurt claims and translated caveat, and section 5 neuroscience subsection. Section 4 summaries and the rest of the article remain unaudited.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the stated section 3 quantum-to-free-will inference, rollback/cross-world luck examples, Kane self-forming-action account, and Strawson Basic Argument with the Japanese source and current SEP discussions. Removed unsupported certainty and clarified that the arguments are contested; only the named passages are covered."
+          "note": "Compared the stated section 3 quantum-to-free-will inference, rollback/cross-world luck examples, Kane self-forming-action account, and Strawson Basic Argument with the Japanese source and current SEP discussions. Removed unsupported certainty and clarified that the arguments are contested; only the named passages are covered. For section 4, compared the PAP claim with the current SEP overview; qualified the Japanese source and full English summary and added a caveat in all 13 editions. The translated summaries still need claim-by-claim correction."
         },
         "terminology": {
           "status": "checked",
-          "note": "Qualified local and noncontextual hidden-variable claims; distinguished indeterminism from control, Kane’s indeterminate efforts from a proven neural mechanism, and ultimate moral responsibility from all senses of responsibility. Native-language review remains pending."
+          "note": "Qualified local and noncontextual hidden-variable claims; distinguished indeterminism from control, Kane’s indeterminate efforts from a proven neural mechanism, and ultimate moral responsibility from all senses of responsibility. Native-language review remains pending. Section 4 uses PAP/Frankfurt as a debated counterexample rather than a settled refutation; other section 4 terminology remains unaudited."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Checked the section 3 state superposition normalization and conditional Born-rule probabilities. The 50/50 numbers are now explicitly illustrative rather than a measured neural probability; the remaining equations in the article have not been audited."
+          "note": "Checked the section 3 state superposition normalization and conditional Born-rule probabilities. The 50/50 numbers are now explicitly illustrative rather than a measured neural probability; the remaining equations in the article have not been audited. Section 4 equations and diagrams, including the modal notation and scenario flowcharts, remain unaudited."
         },
         "code": {
           "status": "checked",
-          "note": "Previously checked the section 1 position-map Mermaid source. Sections 2 and 3 have no executable code; the rest of the article’s diagrams/code remain unaudited."
+          "note": "Previously checked the section 1 position-map Mermaid source. Sections 2 and 3 have no executable code; the rest of the article’s diagrams/code remain unaudited. The section 4 Mermaid diagrams remain unaudited."
         },
         "links": {
           "status": "checked",
-          "note": "Added SEP references for Bell and Kochen–Specker theorem scope, quantum determinism, libertarian theories/luck responses, and criticisms/replies to Strawson. The slice build rendered both philosophical overview links in all 13 editions; other article links remain unaudited."
+          "note": "Added SEP references for Bell and Kochen–Specker theorem scope, quantum determinism, libertarian theories/luck responses, and criticisms/replies to Strawson. The slice build rendered both philosophical overview links in all 13 editions; other article links remain unaudited. Added the SEP overview on PAP and Frankfurt-style cases in all 13 editions; other links remain unaudited."
         }
       },
       "limitations": [
-        "Partial AI-only review. It covers the section 1 opening/position map, section 2 proof and selected replies, selected section 3 passages, and section 5 neuroscience subsection; it does not cover the rest of the article.",
+        "Partial AI-only review. It covers sections 1–3 selected passages, section 4 selected PAP/Frankfurt claims and caveat, and the section 5 neuroscience subsection; it does not cover the rest of the article.",
         "The quantum-neural scenario remains a hypothetical thought experiment, not an empirical neuroscience claim. AI-drafted translations have not had native-speaker or subject-matter expert sign-off.",
-        "A Hugo 0.139 minified article-slice build generated all 13 editions; all 13 rendered pages included the new SEP references. No full-site build, browser visual/accessibility review, deployment, or post-publication check was completed."
+        "A Hugo 0.139 minified article-slice build generated all 13 editions; all 13 rendered pages included the new SEP references. No full-site build, browser visual/accessibility review, deployment, or post-publication check was completed.",
+        "Section 4 translated summaries still need claim-by-claim correction; equations, diagrams, and other section 4 arguments remain unaudited. AI translations await native-speaker review."
       ]
     },
     "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.ko.md": {
       "source": "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.ja.md",
       "reviewedAt": "2026-12-17",
       "reviewer": "Codex (AI)",
-      "sourceHash": "d16f6adacca970c582a0c96d36de18d0d072e434f0a7e806a5ac67d7035072f5",
-      "translationHash": "dd5ec8fc161006f1aab06416eaba69da3c3c543d9c79a1288422aa982da21b1d",
+      "sourceHash": "ccec0fd501cfbbf55177ed9bf1a375e337076c9fb921012b56f7578fc1b3fabe",
+      "translationHash": "f3fce7e60e2c7be3d1b3fe3e2a56d99caa94eb248facd466f70ef5a0d9fc7dd6",
       "reviewKind": "ai",
       "scopeIncomplete": true,
-      "summary": "Partial AI review: section 1 opening/position taxonomy, section 2 modal proof and selected objections, selected section 3 quantum/luck/Kane/Strawson passages, and section 5 neuroscience. The rest of the article is not reviewed.",
+      "summary": "Partial AI review: sections 1–3 selected passages, section 4 selected PAP/Frankfurt claims and translated caveat, and section 5 neuroscience subsection. Section 4 summaries and the rest of the article remain unaudited.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the stated section 3 quantum-to-free-will inference, rollback/cross-world luck examples, Kane self-forming-action account, and Strawson Basic Argument with the Japanese source and current SEP discussions. Removed unsupported certainty and clarified that the arguments are contested; only the named passages are covered."
+          "note": "Compared the stated section 3 quantum-to-free-will inference, rollback/cross-world luck examples, Kane self-forming-action account, and Strawson Basic Argument with the Japanese source and current SEP discussions. Removed unsupported certainty and clarified that the arguments are contested; only the named passages are covered. For section 4, compared the PAP claim with the current SEP overview; qualified the Japanese source and full English summary and added a caveat in all 13 editions. The translated summaries still need claim-by-claim correction."
         },
         "terminology": {
           "status": "checked",
-          "note": "Qualified local and noncontextual hidden-variable claims; distinguished indeterminism from control, Kane’s indeterminate efforts from a proven neural mechanism, and ultimate moral responsibility from all senses of responsibility. Native-language review remains pending."
+          "note": "Qualified local and noncontextual hidden-variable claims; distinguished indeterminism from control, Kane’s indeterminate efforts from a proven neural mechanism, and ultimate moral responsibility from all senses of responsibility. Native-language review remains pending. Section 4 uses PAP/Frankfurt as a debated counterexample rather than a settled refutation; other section 4 terminology remains unaudited."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Checked the section 3 state superposition normalization and conditional Born-rule probabilities. The 50/50 numbers are now explicitly illustrative rather than a measured neural probability; the remaining equations in the article have not been audited."
+          "note": "Checked the section 3 state superposition normalization and conditional Born-rule probabilities. The 50/50 numbers are now explicitly illustrative rather than a measured neural probability; the remaining equations in the article have not been audited. Section 4 equations and diagrams, including the modal notation and scenario flowcharts, remain unaudited."
         },
         "code": {
           "status": "checked",
-          "note": "Previously checked the section 1 position-map Mermaid source. Sections 2 and 3 have no executable code; the rest of the article’s diagrams/code remain unaudited."
+          "note": "Previously checked the section 1 position-map Mermaid source. Sections 2 and 3 have no executable code; the rest of the article’s diagrams/code remain unaudited. The section 4 Mermaid diagrams remain unaudited."
         },
         "links": {
           "status": "checked",
-          "note": "Added SEP references for Bell and Kochen–Specker theorem scope, quantum determinism, libertarian theories/luck responses, and criticisms/replies to Strawson. The slice build rendered both philosophical overview links in all 13 editions; other article links remain unaudited."
+          "note": "Added SEP references for Bell and Kochen–Specker theorem scope, quantum determinism, libertarian theories/luck responses, and criticisms/replies to Strawson. The slice build rendered both philosophical overview links in all 13 editions; other article links remain unaudited. Added the SEP overview on PAP and Frankfurt-style cases in all 13 editions; other links remain unaudited."
         }
       },
       "limitations": [
-        "Partial AI-only review. It covers the section 1 opening/position map, section 2 proof and selected replies, selected section 3 passages, and section 5 neuroscience subsection; it does not cover the rest of the article.",
+        "Partial AI-only review. It covers sections 1–3 selected passages, section 4 selected PAP/Frankfurt claims and caveat, and the section 5 neuroscience subsection; it does not cover the rest of the article.",
         "The quantum-neural scenario remains a hypothetical thought experiment, not an empirical neuroscience claim. AI-drafted translations have not had native-speaker or subject-matter expert sign-off.",
-        "A Hugo 0.139 minified article-slice build generated all 13 editions; all 13 rendered pages included the new SEP references. No full-site build, browser visual/accessibility review, deployment, or post-publication check was completed."
+        "A Hugo 0.139 minified article-slice build generated all 13 editions; all 13 rendered pages included the new SEP references. No full-site build, browser visual/accessibility review, deployment, or post-publication check was completed.",
+        "Section 4 translated summaries still need claim-by-claim correction; equations, diagrams, and other section 4 arguments remain unaudited. AI translations await native-speaker review."
       ]
     },
     "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.pt.md": {
       "source": "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.ja.md",
       "reviewedAt": "2026-12-17",
       "reviewer": "Codex (AI)",
-      "sourceHash": "d16f6adacca970c582a0c96d36de18d0d072e434f0a7e806a5ac67d7035072f5",
-      "translationHash": "209d3485a4ac21815013cb5b05d300e4ac5450eec14e049e78532050ff21d31d",
+      "sourceHash": "ccec0fd501cfbbf55177ed9bf1a375e337076c9fb921012b56f7578fc1b3fabe",
+      "translationHash": "03def8f34a1cec2ec73f9c60792d1275a8328d531322d75cdba970a4b7050c85",
       "reviewKind": "ai",
       "scopeIncomplete": true,
-      "summary": "Partial AI review: section 1 opening/position taxonomy, section 2 modal proof and selected objections, selected section 3 quantum/luck/Kane/Strawson passages, and section 5 neuroscience. The rest of the article is not reviewed.",
+      "summary": "Partial AI review: sections 1–3 selected passages, section 4 selected PAP/Frankfurt claims and translated caveat, and section 5 neuroscience subsection. Section 4 summaries and the rest of the article remain unaudited.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the stated section 3 quantum-to-free-will inference, rollback/cross-world luck examples, Kane self-forming-action account, and Strawson Basic Argument with the Japanese source and current SEP discussions. Removed unsupported certainty and clarified that the arguments are contested; only the named passages are covered."
+          "note": "Compared the stated section 3 quantum-to-free-will inference, rollback/cross-world luck examples, Kane self-forming-action account, and Strawson Basic Argument with the Japanese source and current SEP discussions. Removed unsupported certainty and clarified that the arguments are contested; only the named passages are covered. For section 4, compared the PAP claim with the current SEP overview; qualified the Japanese source and full English summary and added a caveat in all 13 editions. The translated summaries still need claim-by-claim correction."
         },
         "terminology": {
           "status": "checked",
-          "note": "Qualified local and noncontextual hidden-variable claims; distinguished indeterminism from control, Kane’s indeterminate efforts from a proven neural mechanism, and ultimate moral responsibility from all senses of responsibility. Native-language review remains pending."
+          "note": "Qualified local and noncontextual hidden-variable claims; distinguished indeterminism from control, Kane’s indeterminate efforts from a proven neural mechanism, and ultimate moral responsibility from all senses of responsibility. Native-language review remains pending. Section 4 uses PAP/Frankfurt as a debated counterexample rather than a settled refutation; other section 4 terminology remains unaudited."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Checked the section 3 state superposition normalization and conditional Born-rule probabilities. The 50/50 numbers are now explicitly illustrative rather than a measured neural probability; the remaining equations in the article have not been audited."
+          "note": "Checked the section 3 state superposition normalization and conditional Born-rule probabilities. The 50/50 numbers are now explicitly illustrative rather than a measured neural probability; the remaining equations in the article have not been audited. Section 4 equations and diagrams, including the modal notation and scenario flowcharts, remain unaudited."
         },
         "code": {
           "status": "checked",
-          "note": "Previously checked the section 1 position-map Mermaid source. Sections 2 and 3 have no executable code; the rest of the article’s diagrams/code remain unaudited."
+          "note": "Previously checked the section 1 position-map Mermaid source. Sections 2 and 3 have no executable code; the rest of the article’s diagrams/code remain unaudited. The section 4 Mermaid diagrams remain unaudited."
         },
         "links": {
           "status": "checked",
-          "note": "Added SEP references for Bell and Kochen–Specker theorem scope, quantum determinism, libertarian theories/luck responses, and criticisms/replies to Strawson. The slice build rendered both philosophical overview links in all 13 editions; other article links remain unaudited."
+          "note": "Added SEP references for Bell and Kochen–Specker theorem scope, quantum determinism, libertarian theories/luck responses, and criticisms/replies to Strawson. The slice build rendered both philosophical overview links in all 13 editions; other article links remain unaudited. Added the SEP overview on PAP and Frankfurt-style cases in all 13 editions; other links remain unaudited."
         }
       },
       "limitations": [
-        "Partial AI-only review. It covers the section 1 opening/position map, section 2 proof and selected replies, selected section 3 passages, and section 5 neuroscience subsection; it does not cover the rest of the article.",
+        "Partial AI-only review. It covers sections 1–3 selected passages, section 4 selected PAP/Frankfurt claims and caveat, and the section 5 neuroscience subsection; it does not cover the rest of the article.",
         "The quantum-neural scenario remains a hypothetical thought experiment, not an empirical neuroscience claim. AI-drafted translations have not had native-speaker or subject-matter expert sign-off.",
-        "A Hugo 0.139 minified article-slice build generated all 13 editions; all 13 rendered pages included the new SEP references. No full-site build, browser visual/accessibility review, deployment, or post-publication check was completed."
+        "A Hugo 0.139 minified article-slice build generated all 13 editions; all 13 rendered pages included the new SEP references. No full-site build, browser visual/accessibility review, deployment, or post-publication check was completed.",
+        "Section 4 translated summaries still need claim-by-claim correction; equations, diagrams, and other section 4 arguments remain unaudited. AI translations await native-speaker review."
       ]
     },
     "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.ru.md": {
       "source": "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.ja.md",
       "reviewedAt": "2026-12-17",
       "reviewer": "Codex (AI)",
-      "sourceHash": "d16f6adacca970c582a0c96d36de18d0d072e434f0a7e806a5ac67d7035072f5",
-      "translationHash": "59715dd1c4b3bca33e10bb2ff99d63c2bb18a06809ac547f643bd8936f0c324b",
+      "sourceHash": "ccec0fd501cfbbf55177ed9bf1a375e337076c9fb921012b56f7578fc1b3fabe",
+      "translationHash": "0f1a87d1fa02e35fa2d252eae66d97d7102a932b5b07cbe97e5830c61fa3d5b5",
       "reviewKind": "ai",
       "scopeIncomplete": true,
-      "summary": "Partial AI review: section 1 opening/position taxonomy, section 2 modal proof and selected objections, selected section 3 quantum/luck/Kane/Strawson passages, and section 5 neuroscience. The rest of the article is not reviewed.",
+      "summary": "Partial AI review: sections 1–3 selected passages, section 4 selected PAP/Frankfurt claims and translated caveat, and section 5 neuroscience subsection. Section 4 summaries and the rest of the article remain unaudited.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the stated section 3 quantum-to-free-will inference, rollback/cross-world luck examples, Kane self-forming-action account, and Strawson Basic Argument with the Japanese source and current SEP discussions. Removed unsupported certainty and clarified that the arguments are contested; only the named passages are covered."
+          "note": "Compared the stated section 3 quantum-to-free-will inference, rollback/cross-world luck examples, Kane self-forming-action account, and Strawson Basic Argument with the Japanese source and current SEP discussions. Removed unsupported certainty and clarified that the arguments are contested; only the named passages are covered. For section 4, compared the PAP claim with the current SEP overview; qualified the Japanese source and full English summary and added a caveat in all 13 editions. The translated summaries still need claim-by-claim correction."
         },
         "terminology": {
           "status": "checked",
-          "note": "Qualified local and noncontextual hidden-variable claims; distinguished indeterminism from control, Kane’s indeterminate efforts from a proven neural mechanism, and ultimate moral responsibility from all senses of responsibility. Native-language review remains pending."
+          "note": "Qualified local and noncontextual hidden-variable claims; distinguished indeterminism from control, Kane’s indeterminate efforts from a proven neural mechanism, and ultimate moral responsibility from all senses of responsibility. Native-language review remains pending. Section 4 uses PAP/Frankfurt as a debated counterexample rather than a settled refutation; other section 4 terminology remains unaudited."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Checked the section 3 state superposition normalization and conditional Born-rule probabilities. The 50/50 numbers are now explicitly illustrative rather than a measured neural probability; the remaining equations in the article have not been audited."
+          "note": "Checked the section 3 state superposition normalization and conditional Born-rule probabilities. The 50/50 numbers are now explicitly illustrative rather than a measured neural probability; the remaining equations in the article have not been audited. Section 4 equations and diagrams, including the modal notation and scenario flowcharts, remain unaudited."
         },
         "code": {
           "status": "checked",
-          "note": "Previously checked the section 1 position-map Mermaid source. Sections 2 and 3 have no executable code; the rest of the article’s diagrams/code remain unaudited."
+          "note": "Previously checked the section 1 position-map Mermaid source. Sections 2 and 3 have no executable code; the rest of the article’s diagrams/code remain unaudited. The section 4 Mermaid diagrams remain unaudited."
         },
         "links": {
           "status": "checked",
-          "note": "Added SEP references for Bell and Kochen–Specker theorem scope, quantum determinism, libertarian theories/luck responses, and criticisms/replies to Strawson. The slice build rendered both philosophical overview links in all 13 editions; other article links remain unaudited."
+          "note": "Added SEP references for Bell and Kochen–Specker theorem scope, quantum determinism, libertarian theories/luck responses, and criticisms/replies to Strawson. The slice build rendered both philosophical overview links in all 13 editions; other article links remain unaudited. Added the SEP overview on PAP and Frankfurt-style cases in all 13 editions; other links remain unaudited."
         }
       },
       "limitations": [
-        "Partial AI-only review. It covers the section 1 opening/position map, section 2 proof and selected replies, selected section 3 passages, and section 5 neuroscience subsection; it does not cover the rest of the article.",
+        "Partial AI-only review. It covers sections 1–3 selected passages, section 4 selected PAP/Frankfurt claims and caveat, and the section 5 neuroscience subsection; it does not cover the rest of the article.",
         "The quantum-neural scenario remains a hypothetical thought experiment, not an empirical neuroscience claim. AI-drafted translations have not had native-speaker or subject-matter expert sign-off.",
-        "A Hugo 0.139 minified article-slice build generated all 13 editions; all 13 rendered pages included the new SEP references. No full-site build, browser visual/accessibility review, deployment, or post-publication check was completed."
+        "A Hugo 0.139 minified article-slice build generated all 13 editions; all 13 rendered pages included the new SEP references. No full-site build, browser visual/accessibility review, deployment, or post-publication check was completed.",
+        "Section 4 translated summaries still need claim-by-claim correction; equations, diagrams, and other section 4 arguments remain unaudited. AI translations await native-speaker review."
       ]
     },
     "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.zh-cn.md": {
       "source": "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.ja.md",
       "reviewedAt": "2026-12-17",
       "reviewer": "Codex (AI)",
-      "sourceHash": "d16f6adacca970c582a0c96d36de18d0d072e434f0a7e806a5ac67d7035072f5",
-      "translationHash": "f15e846ee8479f65d3c03de00e366b425a41292a5f73b0d705898fcb0908c2d2",
+      "sourceHash": "ccec0fd501cfbbf55177ed9bf1a375e337076c9fb921012b56f7578fc1b3fabe",
+      "translationHash": "a04b1ec502178fdbcba8ffaf62e9d6fb1dfc935af80fdcf98343c46a73bea10a",
       "reviewKind": "ai",
       "scopeIncomplete": true,
-      "summary": "Partial AI review: section 1 opening/position taxonomy, section 2 modal proof and selected objections, selected section 3 quantum/luck/Kane/Strawson passages, and section 5 neuroscience. The rest of the article is not reviewed.",
+      "summary": "Partial AI review: sections 1–3 selected passages, section 4 selected PAP/Frankfurt claims and translated caveat, and section 5 neuroscience subsection. Section 4 summaries and the rest of the article remain unaudited.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the stated section 3 quantum-to-free-will inference, rollback/cross-world luck examples, Kane self-forming-action account, and Strawson Basic Argument with the Japanese source and current SEP discussions. Removed unsupported certainty and clarified that the arguments are contested; only the named passages are covered."
+          "note": "Compared the stated section 3 quantum-to-free-will inference, rollback/cross-world luck examples, Kane self-forming-action account, and Strawson Basic Argument with the Japanese source and current SEP discussions. Removed unsupported certainty and clarified that the arguments are contested; only the named passages are covered. For section 4, compared the PAP claim with the current SEP overview; qualified the Japanese source and full English summary and added a caveat in all 13 editions. The translated summaries still need claim-by-claim correction."
         },
         "terminology": {
           "status": "checked",
-          "note": "Qualified local and noncontextual hidden-variable claims; distinguished indeterminism from control, Kane’s indeterminate efforts from a proven neural mechanism, and ultimate moral responsibility from all senses of responsibility. Native-language review remains pending."
+          "note": "Qualified local and noncontextual hidden-variable claims; distinguished indeterminism from control, Kane’s indeterminate efforts from a proven neural mechanism, and ultimate moral responsibility from all senses of responsibility. Native-language review remains pending. Section 4 uses PAP/Frankfurt as a debated counterexample rather than a settled refutation; other section 4 terminology remains unaudited."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Checked the section 3 state superposition normalization and conditional Born-rule probabilities. The 50/50 numbers are now explicitly illustrative rather than a measured neural probability; the remaining equations in the article have not been audited."
+          "note": "Checked the section 3 state superposition normalization and conditional Born-rule probabilities. The 50/50 numbers are now explicitly illustrative rather than a measured neural probability; the remaining equations in the article have not been audited. Section 4 equations and diagrams, including the modal notation and scenario flowcharts, remain unaudited."
         },
         "code": {
           "status": "checked",
-          "note": "Previously checked the section 1 position-map Mermaid source. Sections 2 and 3 have no executable code; the rest of the article’s diagrams/code remain unaudited."
+          "note": "Previously checked the section 1 position-map Mermaid source. Sections 2 and 3 have no executable code; the rest of the article’s diagrams/code remain unaudited. The section 4 Mermaid diagrams remain unaudited."
         },
         "links": {
           "status": "checked",
-          "note": "Added SEP references for Bell and Kochen–Specker theorem scope, quantum determinism, libertarian theories/luck responses, and criticisms/replies to Strawson. The slice build rendered both philosophical overview links in all 13 editions; other article links remain unaudited."
+          "note": "Added SEP references for Bell and Kochen–Specker theorem scope, quantum determinism, libertarian theories/luck responses, and criticisms/replies to Strawson. The slice build rendered both philosophical overview links in all 13 editions; other article links remain unaudited. Added the SEP overview on PAP and Frankfurt-style cases in all 13 editions; other links remain unaudited."
         }
       },
       "limitations": [
-        "Partial AI-only review. It covers the section 1 opening/position map, section 2 proof and selected replies, selected section 3 passages, and section 5 neuroscience subsection; it does not cover the rest of the article.",
+        "Partial AI-only review. It covers sections 1–3 selected passages, section 4 selected PAP/Frankfurt claims and caveat, and the section 5 neuroscience subsection; it does not cover the rest of the article.",
         "The quantum-neural scenario remains a hypothetical thought experiment, not an empirical neuroscience claim. AI-drafted translations have not had native-speaker or subject-matter expert sign-off.",
-        "A Hugo 0.139 minified article-slice build generated all 13 editions; all 13 rendered pages included the new SEP references. No full-site build, browser visual/accessibility review, deployment, or post-publication check was completed."
+        "A Hugo 0.139 minified article-slice build generated all 13 editions; all 13 rendered pages included the new SEP references. No full-site build, browser visual/accessibility review, deployment, or post-publication check was completed.",
+        "Section 4 translated summaries still need claim-by-claim correction; equations, diagrams, and other section 4 arguments remain unaudited. AI translations await native-speaker review."
       ]
     },
     "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.zh-tw.md": {
       "source": "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.ja.md",
       "reviewedAt": "2026-12-17",
       "reviewer": "Codex (AI)",
-      "sourceHash": "d16f6adacca970c582a0c96d36de18d0d072e434f0a7e806a5ac67d7035072f5",
-      "translationHash": "d7016dbc780ee313e4bc31c620327c7b0baa8393d87922b900dfeeb0775ad8ef",
+      "sourceHash": "ccec0fd501cfbbf55177ed9bf1a375e337076c9fb921012b56f7578fc1b3fabe",
+      "translationHash": "369808f4a2ec0f642494c1cb86dcd61915588b74df97fb612d729740d213d8f4",
       "reviewKind": "ai",
       "scopeIncomplete": true,
-      "summary": "Partial AI review: section 1 opening/position taxonomy, section 2 modal proof and selected objections, selected section 3 quantum/luck/Kane/Strawson passages, and section 5 neuroscience. The rest of the article is not reviewed.",
+      "summary": "Partial AI review: sections 1–3 selected passages, section 4 selected PAP/Frankfurt claims and translated caveat, and section 5 neuroscience subsection. Section 4 summaries and the rest of the article remain unaudited.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the stated section 3 quantum-to-free-will inference, rollback/cross-world luck examples, Kane self-forming-action account, and Strawson Basic Argument with the Japanese source and current SEP discussions. Removed unsupported certainty and clarified that the arguments are contested; only the named passages are covered."
+          "note": "Compared the stated section 3 quantum-to-free-will inference, rollback/cross-world luck examples, Kane self-forming-action account, and Strawson Basic Argument with the Japanese source and current SEP discussions. Removed unsupported certainty and clarified that the arguments are contested; only the named passages are covered. For section 4, compared the PAP claim with the current SEP overview; qualified the Japanese source and full English summary and added a caveat in all 13 editions. The translated summaries still need claim-by-claim correction."
         },
         "terminology": {
           "status": "checked",
-          "note": "Qualified local and noncontextual hidden-variable claims; distinguished indeterminism from control, Kane’s indeterminate efforts from a proven neural mechanism, and ultimate moral responsibility from all senses of responsibility. Native-language review remains pending."
+          "note": "Qualified local and noncontextual hidden-variable claims; distinguished indeterminism from control, Kane’s indeterminate efforts from a proven neural mechanism, and ultimate moral responsibility from all senses of responsibility. Native-language review remains pending. Section 4 uses PAP/Frankfurt as a debated counterexample rather than a settled refutation; other section 4 terminology remains unaudited."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Checked the section 3 state superposition normalization and conditional Born-rule probabilities. The 50/50 numbers are now explicitly illustrative rather than a measured neural probability; the remaining equations in the article have not been audited."
+          "note": "Checked the section 3 state superposition normalization and conditional Born-rule probabilities. The 50/50 numbers are now explicitly illustrative rather than a measured neural probability; the remaining equations in the article have not been audited. Section 4 equations and diagrams, including the modal notation and scenario flowcharts, remain unaudited."
         },
         "code": {
           "status": "checked",
-          "note": "Previously checked the section 1 position-map Mermaid source. Sections 2 and 3 have no executable code; the rest of the article’s diagrams/code remain unaudited."
+          "note": "Previously checked the section 1 position-map Mermaid source. Sections 2 and 3 have no executable code; the rest of the article’s diagrams/code remain unaudited. The section 4 Mermaid diagrams remain unaudited."
         },
         "links": {
           "status": "checked",
-          "note": "Added SEP references for Bell and Kochen–Specker theorem scope, quantum determinism, libertarian theories/luck responses, and criticisms/replies to Strawson. The slice build rendered both philosophical overview links in all 13 editions; other article links remain unaudited."
+          "note": "Added SEP references for Bell and Kochen–Specker theorem scope, quantum determinism, libertarian theories/luck responses, and criticisms/replies to Strawson. The slice build rendered both philosophical overview links in all 13 editions; other article links remain unaudited. Added the SEP overview on PAP and Frankfurt-style cases in all 13 editions; other links remain unaudited."
         }
       },
       "limitations": [
-        "Partial AI-only review. It covers the section 1 opening/position map, section 2 proof and selected replies, selected section 3 passages, and section 5 neuroscience subsection; it does not cover the rest of the article.",
+        "Partial AI-only review. It covers sections 1–3 selected passages, section 4 selected PAP/Frankfurt claims and caveat, and the section 5 neuroscience subsection; it does not cover the rest of the article.",
         "The quantum-neural scenario remains a hypothetical thought experiment, not an empirical neuroscience claim. AI-drafted translations have not had native-speaker or subject-matter expert sign-off.",
-        "A Hugo 0.139 minified article-slice build generated all 13 editions; all 13 rendered pages included the new SEP references. No full-site build, browser visual/accessibility review, deployment, or post-publication check was completed."
+        "A Hugo 0.139 minified article-slice build generated all 13 editions; all 13 rendered pages included the new SEP references. No full-site build, browser visual/accessibility review, deployment, or post-publication check was completed.",
+        "Section 4 translated summaries still need claim-by-claim correction; equations, diagrams, and other section 4 arguments remain unaudited. AI translations await native-speaker review."
       ]
     }
   },
@@ -478,6 +490,7 @@
     "https://plato.stanford.edu/entries/freewill/",
     "https://plato.stanford.edu/entries/incompatibilism-theories/",
     "https://plato.stanford.edu/entries/skepticism-moral-responsibility/",
-    "https://plato.stanford.edu/entries/incompatibilism-arguments/"
+    "https://plato.stanford.edu/entries/incompatibilism-arguments/",
+    "https://plato.stanford.edu/entries/alternative-possibilities/"
   ]
 }

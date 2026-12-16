@@ -265,7 +265,7 @@ Yet Classical Compatibilism suffered from two severe vulnerabilities:
 1. <strong>J.L. Austin's (*"Ifs and Cans"*, 1956) and Keith Lehrer's Refutation of the Conditional Analysis</strong>: Suppose a person suffers from a paralyzing pathological phobia of snakes, or has been subjected to deep hypnotic brainwashing, such that it is psychologically impossible for her to *choose* to touch a snake. It is still true that *if* she were to choose to touch the snake, her hand would move and touch it (no external chains hold her hand back). Yet because she <strong>cannot choose</strong> to touch it, she is plainly not free to touch it! The conditional $({\text{Choose } \neg A} \;\square\!\to\; \neg A)$ can be true even when the agent is completely unable to fulfill the antecedent.
 2. <strong>The Problem of Internal Compulsion</strong>: A severe heroin addict, a kleptomaniac, or an obsessive-compulsive hand-washer is not locked in external chains or threatened by a gunman; when they take the drug or steal an item, they are acting on their strongest current desire. Classical compatibilism lacked the psychological depth to explain why an unwilling addict acting on an irresistible internal urge is *unfree*, whereas a reflective rational agent acting on her considered values is *free*.
 
-### Harry Frankfurt's 1969 Copernican Revolution: Refuting the Principle of Alternate Possibilities (PAP)
+### Harry Frankfurt's 1969 Challenge to the Principle of Alternate Possibilities (PAP)
 
 For over two millennia, virtually every participant in the free will debate—incompatibilists and classical compatibilists alike—accepted one foundational axiom as beyond question. In 1969, in a ten-page paper published in *The Journal of Philosophy* titled <strong>*"Alternate Possibilities and Moral Responsibility"</strong>*, <strong>Harry G. Frankfurt</strong> named this axiom the <strong>Principle of Alternate Possibilities (PAP)</strong>:
 
@@ -275,7 +275,7 @@ Look back at the entire debate up to 1969:
 * Incompatibilists argued: (1) PAP is true; (2) Determinism eliminates alternate possibilities ($\neg \Diamond \neg A$); (3) Therefore, determinism eliminates moral responsibility.
 * Classical compatibilists argued: (1) PAP is true; (2) Determinism does *not* eliminate alternate possibilities (when analyzed conditionally); (3) Therefore, moral responsibility survives.
 
-Frankfurt executed a breathtaking philosophical masterstroke: instead of defending a fragile conditional analysis of "could have done otherwise," <strong>he proved that PAP itself is false!</strong> An agent can be 100% morally responsible for an action even when she literally had <strong>zero possibility of doing otherwise</strong>.
+Frankfurt executed a breathtaking philosophical masterstroke: instead of defending a fragile conditional analysis of "could have done otherwise," <strong>he argued that Frankfurt-style cases challenge PAP</strong>: an agent might be responsible even when she could not have done otherwise, if the case succeeds. Whether it does is disputed.
 
 #### The Classic Frankfurt-Style Case: Black and Jones
 
@@ -299,7 +299,7 @@ flowchart TD
     ACT --> VOTE_ACT["Jones Votes for Candidate X Entirely for His Own<br/>Endorsed Reasons (1st-Order & 2nd-Order Mesh)"]
     CF -.-> VOTE_CF["Jones Is Forced by the Chip to Vote for Candidate X"]
 
-    VOTE_ACT --> RESP["Philosophical Conclusion:<br/>1. Could Jones have done otherwise? NO (Votes X in all branches).<br/>2. Is Jones morally responsible? YES (100%).<br/>Therefore, PAP Is FALSE! Responsibility depends ONLY on the Actual Sequence."]
+    VOTE_ACT --> RESP["Philosophical Conclusion:<br/>1. Could Jones have done otherwise? NO (Votes X in all branches).<br/>2. Is Jones morally responsible? Frankfurt’s case says YES.<br/>The case is intended to challenge PAP; its success is debated."]
 ```
 
 Now evaluate the two decisive questions about this scenario:
@@ -307,12 +307,12 @@ Now evaluate the two decisive questions about this scenario:
 1. <strong>Could Jones have done otherwise than vote for Candidate $X$?</strong>
    <strong>No!</strong> In the actual sequence, he votes for $X$ on his own. In every counterfactual sequence in which he even begins to incline toward voting for $Y$, Black's chip immediately fires and forces him to vote for $X$. Across the entire space of accessible counterfactual possibilities, Jones votes for $X$. He has <strong>no alternate possibilities</strong> ($\neg \Diamond \neg X$).
 2. <strong>Is Jones morally responsible (deserving of praise or blame) for voting for Candidate $X$?</strong>
-   <strong>Unquestionably YES!</strong> Why? Because Black's chip never activated! It sat in Jones's skull as inert as a grain of sand. Everything that actually caused Jones to vote for $X$ was his own ordinary, rational deliberation, his own desires, and his own endorsed values. Everything happened in the exact same way it would have happened if Black and his chip had never existed at all. Imagine Jones trying to excuse himself after the election by pleading: *"You can't blame me for voting for $X$! Even though I voted for $X$ gladly for my own selfish reasons without knowing about Black, there was an inactive chip in my head that *would* have forced me if I hadn't!"* Such an excuse is manifestly absurd.
+   <strong>Frankfurt’s intended answer is yes, though the intuition is disputed.</strong> Why? Because Black's chip never activated! It sat in Jones's skull as inert as a grain of sand. Everything that actually caused Jones to vote for $X$ was his own ordinary, rational deliberation, his own desires, and his own endorsed values. Everything happened in the exact same way it would have happened if Black and his chip had never existed at all. Imagine Jones trying to excuse himself after the election by pleading: *"You can't blame me for voting for $X$! Even though I voted for $X$ gladly for my own selfish reasons without knowing about Black, there was an inactive chip in my head that *would* have forced me if I hadn't!"* Such an excuse is manifestly absurd.
 
 The philosophical shockwave of Frankfurt's discovery transformed contemporary metaphysics and ethics:
-* <strong>PAP is false</strong>: Moral responsibility does not require the leeway ability to do otherwise ($\Diamond \neg A$).
-* <strong>Sourcehood / Actual-Sequence Primacy</strong>: What matters for moral responsibility is <strong>never</strong> what would have happened in non-actual, counterfactual possible worlds; what matters is <strong>solely how the action was actually produced in the real world (the Actual Causal Sequence)</strong>!
-* <strong>Defanging Causal Determinism</strong>: Even if causal determinism (like van Inwagen's Consequence Argument) closes off alternative counterfactual branches of history, closing off unused counterfactual branches is no more relevant to your moral responsibility in the actual world than Black's dormant chip! So long as your action in the actual sequence flows through your own rational, self-endorsed psychological architecture, you act freely and responsibly.
+* <strong>Frankfurt’s challenge to PAP</strong>: If the cases succeed, moral responsibility may not require the leeway ability to do otherwise ($\Diamond \neg A$).
+* <strong>Sourcehood / Actual-Sequence Primacy</strong>: Frankfurt-style cases direct attention to how an action is actually produced, but whether that settles responsibility without alternatives is disputed.
+* <strong>Implications for causal determinism</strong>: Frankfurt-style cases are used to argue that the absence of alternatives may not by itself settle responsibility. Whether this response answers incompatibilist arguments, including the Consequence Argument, remains disputed.
 
 ### The Incompatibilist "Dilemma Defense" and John Martin Fischer's Semicompatibilism
 
@@ -334,6 +334,9 @@ Compatibilists met the Dilemma Defense with remarkable ingenuity:
    * <strong>Regulative Control</strong>: The dual power to do $A$ or to do $\neg A$ (which causal determinism may well rule out via the Consequence Argument).
    * <strong>Guidance Control</strong>: The actual-sequence power to guide one's behavior intentionally through one's own reasons-responsive mechanism (which is fully compatible with causal determinism).
    Fischer's <strong>Semicompatibilism</strong> holds that moral responsibility is completely compatible with causal determinism *even if* causal determinism rules out the regulative ability to do otherwise.
+
+
+<strong>Qualification:</strong> Frankfurt-style cases were proposed as counterexamples to PAP, but whether they truly eliminate alternatives and whether responsibility survives in those conditions remain disputed. The cases alone do not establish that PAP is false or that responsibility depends only on the actual causal sequence. The <a href="https://plato.stanford.edu/entries/alternative-possibilities/">Stanford Encyclopedia of Philosophy overview of PAP</a> surveys the objections and replies.
 
 ---
 

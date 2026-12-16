@@ -171,6 +171,9 @@ flowchart TD
 
 존스는 어떤 가능세계에서도 $X$ 이외에 투표할 수 없었으나(타행위 가능성 부재), 칩이 전혀 작동하지 않고 오직 자신의 숙고로 투표했으므로 <strong>100% 도덕적 책임</strong>을 진다! 즉, 도덕적 책임에 본질적인 것은 반사실적 세계의 대안 가능성이 아니라 <strong>현실의 인과 계열(Actual Causal Sequence)</strong>이다! (양립불가능론자들의 '딜레마 방어'에 맞서 더크 페레붐의 '탈세 사례'와 존 마틴 피셔의 <strong>반양립가능론 / Semicompatibilism</strong>은 이 결론을 더욱 정교하게 방어했다.)
 
+
+<strong>유의점:</strong> 프랑크푸르트 사례는 PAP의 반례로 제시되었지만, 대안 가능성을 실제로 배제하는지와 그런 조건에서도 책임이 성립하는지는 논쟁 중이다. 이 사례만으로 PAP가 거짓이라거나 책임이 실제 인과 과정에만 달려 있다고 확정할 수는 없다. <a href="https://plato.stanford.edu/entries/alternative-possibilities/">Stanford Encyclopedia of Philosophy</a>에서 여러 반론과 답변을 정리한다.
+
 ---
 
 ## 5. 위계적 의지, 이유 반응성, 반응적 태도, 그리고 신경과학의 도전

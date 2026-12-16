@@ -146,6 +146,9 @@ flowchart TD
 
 Meskipun Jones tidak memiliki kemungkinan untuk bertindak lain ($\neg \Diamond \neg X$), ia tetap <strong>100% bertanggung jawab secara moral</strong> karena cip tersebut tidak berperan apa pun dalam <strong>urutan kausal aktual</strong>. Atas dasar ini, <strong>John Martin Fischer</strong> merumuskan <strong>semikompatibilisme</strong> (membedakan *kontrol regulatif* dari *kontrol pemandu / Guidance Control*).
 
+
+<strong>Catatan:</strong> Kasus Frankfurt diajukan sebagai contoh tandingan terhadap PAP, tetapi apakah kasus itu benar-benar meniadakan kemungkinan alternatif dan apakah tanggung jawab tetap ada dalam kondisi tersebut masih diperdebatkan. Kasus itu sendiri tidak membuktikan bahwa PAP salah atau bahwa tanggung jawab hanya bergantung pada urutan kausal aktual. <a href="https://plato.stanford.edu/entries/alternative-possibilities/">Stanford Encyclopedia of Philosophy</a> merangkum keberatan dan jawabannya.
+
 ---
 
 ## 5. Volisi Hierarkis, Responsivitas-Alasan, Sikap Reaktif, dan Neurosains

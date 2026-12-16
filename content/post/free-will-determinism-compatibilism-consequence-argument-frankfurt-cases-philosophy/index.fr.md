@@ -146,6 +146,9 @@ flowchart TD
 
 Bien que Jones n'ait eu aucune possibilité d'agir autrement ($\neg \Diamond \neg X$), il est <strong>100 % moralement responsable</strong> parce que la puce n'a joué aucun rôle dans la <strong>séquence causale actuelle</strong> ! C'est le fondement du <strong>semi-compatibilisme</strong> de <strong>John Martin Fischer</strong>.
 
+
+<strong>Nuance :</strong> Les cas de Frankfurt ont été proposés comme contre-exemples au PAP, mais la question de savoir s’ils excluent réellement les possibilités alternatives et si la responsabilité subsiste dans ces conditions reste débattue. À eux seuls, ils n’établissent ni la fausseté du PAP ni une théorie où la responsabilité dépend uniquement de la séquence causale effective. La <a href="https://plato.stanford.edu/entries/alternative-possibilities/">Stanford Encyclopedia of Philosophy</a> présente les objections et les réponses.
+
 ---
 
 ## 5. Volitions hiérarchiques, réceptivité aux raisons, attitudes réactives et neurosciences

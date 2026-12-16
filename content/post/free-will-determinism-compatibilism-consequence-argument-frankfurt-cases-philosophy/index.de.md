@@ -151,6 +151,9 @@ flowchart TD
 
 Jones konnte nicht anders handeln ($\neg \Diamond \neg X$), ist aber dennoch zu 100 % moralisch verantwortlich, weil der Chip in der <strong>aktualen Kausalsequenz</strong> keinerlei Rolle spielte! Darauf aufbauend entwickelte <strong>John Martin Fischer</strong> seinen <strong>Semikompatibilismus</strong>, der zwischen *regulativer Kontrolle* (Andershandelnkönnen) und *Steuerungskontrolle (Guidance Control)* unterscheidet.
 
+
+<strong>Einordnung:</strong> Frankfurt-Fälle wurden als Gegenbeispiele zum PAP vorgeschlagen. Ob sie alternative Handlungsmöglichkeiten tatsächlich ausschließen und ob unter diesen Bedingungen Verantwortung besteht, ist umstritten. Allein daraus folgt weder, dass das PAP widerlegt ist, noch dass Verantwortung nur von der tatsächlichen Kausalsequenz abhängt. Die <a href="https://plato.stanford.edu/entries/alternative-possibilities/">Stanford Encyclopedia of Philosophy</a> stellt Einwände und Antworten dar.
+
 ---
 
 ## 5. Hierarchische Volitionen, Gründe-Responsivität, reaktive Einstellungen und Neurowissenschaft

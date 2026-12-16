@@ -146,6 +146,9 @@ flowchart TD
 
 Aunque Jones no tenía ninguna posibilidad de hacer otra cosa ($\neg \Diamond \neg X$), es <strong>100 % moralmente responsable</strong> porque el chip no desempeñó ningún papel en la <strong>secuencia causal actual</strong>. Sobre esta base, <strong>John Martin Fischer</strong> formuló su <strong>semicompatibilismo</strong> (distinguiendo el *control regulativo* del *control de guía / Guidance Control*).
 
+
+<strong>Matiz:</strong> Los casos de Frankfurt se propusieron como contraejemplos al PAP, pero sigue siendo controvertido si realmente excluyen las alternativas y si, en esas condiciones, persiste la responsabilidad. Por sí solos no demuestran que el PAP sea falso ni que la responsabilidad dependa únicamente de la secuencia causal efectiva. La <a href="https://plato.stanford.edu/entries/alternative-possibilities/">Stanford Encyclopedia of Philosophy</a> resume las objeciones y respuestas.
+
 ---
 
 ## 5. Voliciones jerárquicas, sensibilidad a razones, actitudes reactivas y neurociencia
