@@ -48,7 +48,7 @@ public static int binarySearch(int[] a, int key) {
 }
 ```
 
-Bloch에 따르면 JDK 버전의 이 버그는 실제 프로그램에서 장애를 일으켜 보고되기까지 약 <strong>9년</strong> 동안 발견되지 않았다. 배열이 충분히 커서 `low + high`가 32비트 정수 최댓값($2^{31}-1 = 2,147,483,647$)을 넘으면 합이 음수로 오버플로되어 `ArrayIndexOutOfBoundsException`이 발생한다. 이 사례는 해당 배열 크기와 검색 구간을 시험하지 않으면 경계 버그를 놓칠 수 있음을 보여준다. [Bloch의 보고](https://research.google/blog/extra-extra-read-all-about-it-nearly-all-binary-searches-and-mergesorts-are-broken/)
+Bloch에 따르면 JDK 버전의 이 버그는 실제 프로그램에서 장애를 일으켜 보고되기까지 약 <strong>9년</strong> 동안 발견되지 않았다. 배열이 충분히 커서 `low + high`가 32비트 정수 최댓값($2^{31}-1 = 2,147,483,647$)을 넘으면 Java의 덧셈 결과는 음수로 오버플로되어 되돌아가며, 덧셈 자체가 예외를 던지지는 않는다. 다만 음수가 된 `mid`로 `a[mid]`에 접근하면 `ArrayIndexOutOfBoundsException`이 발생할 수 있다. 이 사례는 해당 배열 크기와 검색 구간을 시험하지 않으면 경계 버그를 놓칠 수 있음을 보여준다. [Bloch의 보고](https://research.google/blog/extra-extra-read-all-about-it-nearly-all-binary-searches-and-mergesorts-are-broken/) ([Java 언어 명세 §4.2.2](https://docs.oracle.com/javase/specs/jls/se17/html/jls-4.html#jls-4.2.2))
 
 ### 1.2 튜링의 정지 문제(1936)와 라이스의 정리(1953)
 

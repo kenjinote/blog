@@ -50,7 +50,7 @@ public static int binarySearch(int[] a, int key) {
 }
 ```
 
-जब बड़े ऐरे में `low + high` का योग 32-बिट पूर्णांक की अधिकतम सीमा ($2^{31} - 1 = 2,147,483,647$) को पार करता है, तो वह ओवरफ्लो होकर ऋणात्मक हो जाता है और तुरंत `ArrayIndexOutOfBoundsException` से क्रैश हो जाता है। [[Bloch की मूल 2006 रिपोर्ट]](https://research.google/blog/extra-extra-read-all-about-it-nearly-all-binary-searches-and-mergesorts-are-broken/)
+जब बड़े ऐरे में `low + high` का योग 32-बिट signed पूर्णांक की अधिकतम सीमा ($2^{31} - 1 = 2,147,483,647$) को पार करता है, तो Java में योग ऋणात्मक मान पर wrap हो जाता है; जोड़ने की क्रिया स्वयं exception नहीं फेंकती। लेकिन ऋणात्मक `mid` के कारण `a[mid]` ऐरे एक्सेस पर `ArrayIndexOutOfBoundsException` हो सकता है। [[Bloch की मूल 2006 रिपोर्ट]](https://research.google/blog/extra-extra-read-all-about-it-nearly-all-binary-searches-and-mergesorts-are-broken/) ([Java Language Specification, §4.2.2](https://docs.oracle.com/javase/specs/jls/se17/html/jls-4.html#jls-4.2.2))
 
 ### 1.2 ट्यूरिंग की हॉल्टिंग समस्या (1936) और राइस का प्रमेय (1953)
 

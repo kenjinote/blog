@@ -50,7 +50,7 @@ public static int binarySearch(int[] a, int key) {
 }
 ```
 
-عندما يتجاوز المجموع `low + high` الحد الأقصى لعدد صحيح بطول 32 بت ($2^{31} - 1 = 2,147,483,647$)، يتحول الناتج إلى عدد سالب، مما يؤدي فوراً إلى انهيار البرنامج بالاستثناء `ArrayIndexOutOfBoundsException`. [[تقرير بلوخ الأصلي (2006)]](https://research.google/blog/extra-extra-read-all-about-it-nearly-all-binary-searches-and-mergesorts-are-broken/)
+عندما يتجاوز المجموع `low + high` الحد الأقصى لعدد صحيح موقّع بطول 32 بت ($2^{31} - 1 = 2,147,483,647$)، تلتف نتيجة الجمع في Java إلى <strong>عدد سالب</strong>؛ ولا تؤدي عملية الجمع نفسها إلى استثناء. لكن قيمة `mid` السالبة قد تجعل الوصول إلى المصفوفة عبر `a[mid]` يرمي `ArrayIndexOutOfBoundsException`. [[تقرير بلوخ الأصلي (2006)]](https://research.google/blog/extra-extra-read-all-about-it-nearly-all-binary-searches-and-mergesorts-are-broken/) ([مواصفة لغة Java، §4.2.2](https://docs.oracle.com/javase/specs/jls/se17/html/jls-4.html#jls-4.2.2))
 
 ### 1.2 مسألة التوقف لتورينغ (1936) ومبرهنة رايس (1953)
 

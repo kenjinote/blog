@@ -57,7 +57,7 @@ public static int binarySearch(int[] a, int key) {
 }
 ```
 
-When the array is large enough for `low + high` to exceed the maximum value of a 32-bit signed integer ($2^{31} - 1 = 2,147,483,647$), the addition wraps into a <strong>negative number</strong> via two's-complement overflow. Then `mid` becomes negative and `a[mid]` causes an `ArrayIndexOutOfBoundsException`. This illustrates how a test suite that does not exercise arrays and search ranges at the relevant boundary can miss the bug.
+When the array is large enough for `low + high` to exceed the maximum value of a 32-bit signed integer ($2^{31} - 1 = 2,147,483,647$), Java wraps the sum into a <strong>negative number</strong> via two's-complement overflow; the addition itself does not throw. The resulting negative `mid` can make `a[mid]` throw an `ArrayIndexOutOfBoundsException`. This illustrates how a test suite that does not exercise arrays and search ranges at the relevant boundary can miss the bug ([Java Language Specification, §4.2.2](https://docs.oracle.com/javase/specs/jls/se17/html/jls-4.html#jls-4.2.2)).
 
 ### 1.2 Turing's Halting Problem (1936) and Rice's Theorem (1953)
 
@@ -220,9 +220,9 @@ For a loop with guard $B$, body $S$, invariant $I$, precondition $P$, and postco
 
 ### 2.4 Walkthrough: Specifying Binary Search and Its Proof Obligations in Dafny
 
-Let us apply Floyd-Hoare logic and weakest preconditions directly to Joshua Bloch's binary search bug from Section 1.1, and see how modern deductive verification languages—such as <strong>Dafny</strong> (Microsoft Research), <strong>Frama-C</strong> (for C), <strong>SPARK Ada</strong>, and <strong>Verus</strong> (for Rust)—discharge these proofs automatically via the <strong>Z3 SMT Solver</strong>.
+Let us apply Floyd-Hoare logic and weakest preconditions to Joshua Bloch's binary search bug from Section 1.1. Tools such as <strong>Dafny</strong>, <strong>Frama-C</strong>, <strong>SPARK</strong>, and <strong>Verus</strong> can generate and check proof obligations, but the arithmetic model, supported solver theories, annotations, and degree of automation depend on the tool and configuration. The example below is an explicit signed 32-bit safety model, not a claim that every tool inserts or automatically discharges this obligation.
 
-When a verification compiler analyzes the buggy statement `mid := (low + high) / 2` over 32-bit signed two's-complement integers (where $\text{MAX\_INT} = 2^{31} - 1$), it automatically injects an implicit safety precondition requiring that every arithmetic operation stays within hardware bounds:
+For the buggy statement `mid := (low + high) / 2`, suppose we require the signed 32-bit addition to preserve the corresponding mathematical sum, where $\text{MAX\_INT} = 2^{31} - 1$. Under the inclusive-loop bounds shown in Section 1.1, one resulting no-overflow obligation is:
 
 $$\text{VC}_{\text{overflow}} : \quad (0 \le \text{low} \le \text{high} < \text{len} \le \text{MAX\_INT}) \implies (\text{low} + \text{high} \le \text{MAX\_INT})$$
 
@@ -230,7 +230,7 @@ To test whether $\text{VC}_{\text{overflow}}$ is universally valid, a verifier c
 
 $$\text{Counterexample}: \quad \text{len} = 1,600,000,000, \quad \text{low} = 1,200,000,000, \quad \text{high} = 1,200,000,001$$
 
-This is a loop state satisfying $0 \le low < high < len$, with $\text{low} + \text{high} = 2,400,000,001 > 2,147,483,647$, so the addition overflows a 32-bit signed integer.
+This is a loop state satisfying $0 \le low < high < len$, with $\text{low} + \text{high} = 2,400,000,001 > 2,147,483,647$, so the mathematical sum cannot be represented as a signed 32-bit value. In Java, integer overflow wraps to a value represented by the low-order bits; the addition itself does not throw. Here the wrapped midpoint can become negative, and the subsequent array access can throw `ArrayIndexOutOfBoundsException` ([Java Language Specification, §4.2.2](https://docs.oracle.com/javase/specs/jls/se17/html/jls-4.html#jls-4.2.2)).
 
 For binary search, computing the midpoint as `low + (high - low) / 2` avoids the `low + high` overflow under the usual range invariants. The following Dafny example gives the search specification and loop invariants. Dafny's `int` is an unbounded mathematical integer, so this example does not model Java's 32-bit arithmetic. To verify machine-integer overflow, use a bit-vector type such as `bv32` or explicit range constraints. This snippet was reviewed statically and was not run through Dafny here:
 

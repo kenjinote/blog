@@ -50,7 +50,7 @@ public static int binarySearch(int[] a, int key) {
 }
 ```
 
-Quando a soma `low + high` ultrapassa o limite máximo de um inteiro de 32 bits ($2^{31} - 1 = 2.147.483.647$), ocorre um overflow em complemento de dois para um número negativo, disparando `ArrayIndexOutOfBoundsException`. [[relato original de Bloch (2006)]](https://research.google/blog/extra-extra-read-all-about-it-nearly-all-binary-searches-and-mergesorts-are-broken/)
+Quando a soma `low + high` ultrapassa o limite de um inteiro com sinal de 32 bits ($2^{31} - 1 = 2.147.483.647$), o Java faz o resultado da soma retornar a um valor negativo em complemento de dois; a adição em si não lança uma exceção. Porém, esse `mid` negativo pode fazer o acesso `a[mid]` lançar `ArrayIndexOutOfBoundsException`. [[relato original de Bloch (2006)]](https://research.google/blog/extra-extra-read-all-about-it-nearly-all-binary-searches-and-mergesorts-are-broken/) ([Especificação da Linguagem Java, §4.2.2](https://docs.oracle.com/javase/specs/jls/se17/html/jls-4.html#jls-4.2.2))
 
 ### 1.2 O Problema da Parada de Turing (1936) e o Teorema de Rice (1953)
 

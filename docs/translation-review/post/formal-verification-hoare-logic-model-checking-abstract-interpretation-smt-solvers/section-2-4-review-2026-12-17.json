@@ -1,0 +1,83 @@
+{
+  "date": "2026-12-17",
+  "article": "post/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers",
+  "reviewer": "Codex (AI)",
+  "reviewKind": "ai",
+  "scope": "Targeted cross-edition correction of the Java binary-search integer-overflow explanation in the opening example across all 13 existing editions. Also reviewed the detailed weakest-precondition overflow model and Dafny model boundary in the Japanese and English §2.4. This is not a full-article review and does not mark any edition complete.",
+  "sources": [
+    "https://docs.oracle.com/javase/specs/jls/se17/html/jls-4.html#jls-4.2.2",
+    "https://research.google/blog/extra-extra-read-all-about-it-nearly-all-binary-searches-and-mergesorts-are-broken/"
+  ],
+  "corrections": "Clarified in all editions that Java signed integer overflow wraps to the low-order-bit value and the addition itself does not throw; the resulting negative midpoint can cause a later array access to throw ArrayIndexOutOfBoundsException. In Japanese and English §2.4, reframed the overflow VC as an explicit signed 32-bit no-overflow model, qualified tool automation by tool/configuration, and distinguished Java machine integers from Dafny mathematical integers. The counterexample values satisfy the stated inclusive-loop bounds and violate the no-overflow condition.",
+  "checked": {
+    "counterexample": {
+      "length": 1600000000,
+      "low": 1200000000,
+      "high": 1200000001,
+      "sum": 2400000001,
+      "maxInt32": 2147483647,
+      "bounds": "0 <= low < high < len <= MAX_INT"
+    },
+    "javaSemantics": "JLS §4.2.2 states integer operators do not indicate overflow and the result is represented by low-order bits.",
+    "codeExecution": "The Dafny example remains statically reviewed; no Dafny compile/verification or solver execution is claimed."
+  },
+  "editions": {
+    "ja": {
+      "file": "index.ja.md",
+      "sha256": "197ee1a3aebc60c8a8c1895f5ebce6647203017c520930996ad0981e463daa96"
+    },
+    "en": {
+      "file": "index.en.md",
+      "sha256": "8ae32455e22d88018885c3460b3781af91eb2cdf860d04231ed581a2eadcfbfc"
+    },
+    "ar": {
+      "file": "index.ar.md",
+      "sha256": "27d2fe053e883c81ccedb50e338e126575d348ed3fcc3ada3514c864c5647849"
+    },
+    "de": {
+      "file": "index.de.md",
+      "sha256": "56ad9cac17f22fe18794786c4621eaab7d9be438e2ba65b57277334b7bfef722"
+    },
+    "es": {
+      "file": "index.es.md",
+      "sha256": "0682120e1474e4904566b9fce78ac9d1623d0cd5a1dcc82f840ebb5387d682de"
+    },
+    "fr": {
+      "file": "index.fr.md",
+      "sha256": "4dd4d181911936cdb1b82bb960426c7eb78a9bdaed1dad6f5b6b61644fa7ccde"
+    },
+    "hi": {
+      "file": "index.hi.md",
+      "sha256": "5c5493d1309ee68d0fd6e1801e62bf837a6dab3b2ee9713ab670ee45c440bb4f"
+    },
+    "id": {
+      "file": "index.id.md",
+      "sha256": "1598b142c20057d163e6f55cf61d53520707111df6162e5559df2cfe134725e2"
+    },
+    "ko": {
+      "file": "index.ko.md",
+      "sha256": "361800bd9eab303144ed80590ee788b0bdc03db066d62b45c4a9c4bb63f2dcc6"
+    },
+    "pt": {
+      "file": "index.pt.md",
+      "sha256": "f420422e7d127de827f3b6a4d386086dcbd8111091598b6c7757bc4bb2a6832c"
+    },
+    "ru": {
+      "file": "index.ru.md",
+      "sha256": "95ba8644b80e58328d6a8dcc82add79bf8a28ac0238bbd536cce2a844785aa5a"
+    },
+    "zh-cn": {
+      "file": "index.zh-cn.md",
+      "sha256": "03cdefe7794facaf8fd2755cd04cb974ab234222fc5f6d8a6ce608951a25a887"
+    },
+    "zh-tw": {
+      "file": "index.zh-tw.md",
+      "sha256": "7c8b6480efcec9d639990b60612ef85ab818a62519977624728e0ead4f397321"
+    }
+  },
+  "limitations": [
+    "AI review only; no native-language human sign-off.",
+    "Only the identified overflow explanation was screened across Arabic, German, English, Spanish, French, Hindi, Indonesian, Japanese, Korean, Portuguese, Russian, Simplified Chinese, and Traditional Chinese; the remaining translation text, code, formulas, links, and article sections have not received complete review.",
+    "Full-article review, integration, publication, and live verification remain pending."
+  ]
+}

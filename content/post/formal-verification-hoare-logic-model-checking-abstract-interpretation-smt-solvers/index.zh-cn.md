@@ -48,7 +48,7 @@ public static int binarySearch(int[] a, int key) {
 }
 ```
 
-Bloch的报告称，JDK版本中的这个缺陷直到造成实际程序故障并被报告，才在约<strong>9年</strong>后被发现。当数组足够大，使 `low + high` 超过32位有符号整数上限 $2^{31}-1 = 2,147,483,647$ 时，加法会发生补码溢出而变成负数，导致 `ArrayIndexOutOfBoundsException`。如果测试没有覆盖相应的数组规模和搜索区间，就可能漏掉这个边界问题。[Bloch的报告](https://research.google/blog/extra-extra-read-all-about-it-nearly-all-binary-searches-and-mergesorts-are-broken/)
+Bloch的报告称，JDK版本中的这个缺陷直到造成实际程序故障并被报告，才在约<strong>9年</strong>后被发现。当数组足够大，使 `low + high` 超过32位有符号整数上限 $2^{31}-1 = 2,147,483,647$ 时，Java中的加法结果会按补码回绕为负数；加法本身不会抛出异常。但负数的 `mid` 可能使后续的数组访问 `a[mid]` 抛出 `ArrayIndexOutOfBoundsException`。如果测试没有覆盖相应的数组规模和搜索区间，就可能漏掉这个边界问题。[Bloch的报告](https://research.google/blog/extra-extra-read-all-about-it-nearly-all-binary-searches-and-mergesorts-are-broken/)（[Java语言规范 §4.2.2](https://docs.oracle.com/javase/specs/jls/se17/html/jls-4.html#jls-4.2.2)）
 
 ### 1.2 图灵停机问题（1936）与莱斯定理（1953）
 

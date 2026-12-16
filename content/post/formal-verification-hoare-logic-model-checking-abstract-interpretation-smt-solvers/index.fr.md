@@ -50,7 +50,7 @@ public static int binarySearch(int[] a, int key) {
 }
 ```
 
-Lorsque la somme `low + high` dépasse $2^{31} - 1 = 2\,147\,483\,647$, l'addition déborde en un nombre négatif en complément à deux, provoquant immédiatement une exception `ArrayIndexOutOfBoundsException`. [[rapport original de Bloch (2006)]](https://research.google/blog/extra-extra-read-all-about-it-nearly-all-binary-searches-and-mergesorts-are-broken/)
+Lorsque la somme `low + high` dépasse la limite d'un entier signé sur 32 bits, Java replie le résultat en complément à deux vers un nombre négatif ; l'addition elle-même ne déclenche pas d'exception. En revanche, ce `mid` négatif peut provoquer une exception `ArrayIndexOutOfBoundsException` lors de l'accès `a[mid]`. [[rapport original de Bloch (2006)]](https://research.google/blog/extra-extra-read-all-about-it-nearly-all-binary-searches-and-mergesorts-are-broken/) ([Spécification du langage Java, §4.2.2](https://docs.oracle.com/javase/specs/jls/se17/html/jls-4.html#jls-4.2.2))
 
 ### 1.2 Le problème de l'arrêt de Turing (1936) et le théorème de Rice (1953)
 

@@ -50,7 +50,7 @@ public static int binarySearch(int[] a, int key) {
 }
 ```
 
-Ketika ukuran array sangat besar sehingga `low + high` melampaui batas maksimum integer 32-bit ($2^{31} - 1 = 2.147.483.647$), penjumlahan tersebut meluap (overflow) menjadi bilangan negatif dan langsung memicu `ArrayIndexOutOfBoundsException`. [[laporan asli Bloch tahun 2006]](https://research.google/blog/extra-extra-read-all-about-it-nearly-all-binary-searches-and-mergesorts-are-broken/)
+Ketika `low + high` melampaui batas maksimum integer bertanda 32-bit ($2^{31} - 1 = 2.147.483.647$), Java membungkus hasil penjumlahan menjadi bilangan negatif; operasi penjumlahannya sendiri tidak melempar exception. Namun, nilai `mid` yang negatif dapat menyebabkan akses array `a[mid]` melempar `ArrayIndexOutOfBoundsException`. [[laporan asli Bloch tahun 2006]](https://research.google/blog/extra-extra-read-all-about-it-nearly-all-binary-searches-and-mergesorts-are-broken/) ([Java Language Specification, §4.2.2](https://docs.oracle.com/javase/specs/jls/se17/html/jls-4.html#jls-4.2.2))
 
 ### 1.2 Masalah Pemberhentian Turing (1936) dan Teorema Rice (1953)
 

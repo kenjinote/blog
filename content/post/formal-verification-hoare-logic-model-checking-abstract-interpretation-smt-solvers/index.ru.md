@@ -50,7 +50,7 @@ public static int binarySearch(int[] a, int key) {
 }
 ```
 
-Когда сумма `low + high` превышает максимум 32-битного знакового целого ($2^{31} - 1 = 2\,147\,483\,647$), в дополнительном коде происходит переполнение в отрицательную область, вызывая `ArrayIndexOutOfBoundsException`. [[первичный отчёт Блоха за 2006 год]](https://research.google/blog/extra-extra-read-all-about-it-nearly-all-binary-searches-and-mergesorts-are-broken/)
+Когда сумма `low + high` превышает максимум 32-битного знакового целого ($2^{31} - 1 = 2\,147\,483\,647$), в Java результат сложения циклически переходит в отрицательную область дополнительного кода; само сложение не вызывает исключение. Однако отрицательное значение `mid` может привести к `ArrayIndexOutOfBoundsException` при обращении `a[mid]`. [[первичный отчёт Блоха за 2006 год]](https://research.google/blog/extra-extra-read-all-about-it-nearly-all-binary-searches-and-mergesorts-are-broken/) ([Спецификация языка Java, §4.2.2](https://docs.oracle.com/javase/specs/jls/se17/html/jls-4.html#jls-4.2.2))
 
 ### 1.2 Проблема остановки Тьюринга (1936) и теорема Райса (1953)
 

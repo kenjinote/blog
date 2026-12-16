@@ -50,7 +50,7 @@ public static int binarySearch(int[] a, int key) {
 }
 ```
 
-Sobald die Summe `low + high` bei großen Arrays das Maximum einer vorzeichenbehafteten 32-Bit-Ganzzahl ($2^{31} - 1 = 2.147.483.647$) überschreitet, läuft die Addition im Zweierkomplement in eine negative Zahl über und löst sofort eine `ArrayIndexOutOfBoundsException` aus. [[Blochs Originalbericht von 2006]](https://research.google/blog/extra-extra-read-all-about-it-nearly-all-binary-searches-and-mergesorts-are-broken/)
+Sobald die Summe `low + high` bei großen Arrays das Maximum einer vorzeichenbehafteten 32-Bit-Ganzzahl ($2^{31} - 1 = 2.147.483.647$) überschreitet, läuft das Additionsergebnis in Java im Zweierkomplement in eine negative Zahl über; die Addition selbst löst keine Ausnahme aus. Der negative Wert von `mid` kann jedoch beim Zugriff `a[mid]` eine `ArrayIndexOutOfBoundsException` auslösen. [[Blochs Originalbericht von 2006]](https://research.google/blog/extra-extra-read-all-about-it-nearly-all-binary-searches-and-mergesorts-are-broken/) ([Java Language Specification, §4.2.2](https://docs.oracle.com/javase/specs/jls/se17/html/jls-4.html#jls-4.2.2))
 
 ### 1.2 Das Halteproblem von Turing (1936) und der Satz von Rice (1953)
 

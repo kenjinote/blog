@@ -48,7 +48,7 @@ public static int binarySearch(int[] a, int key) {
 }
 ```
 
-Bloch的報告指出，JDK版本中的這項缺陷直到造成實際程式故障並被回報，約<strong>9年</strong>後才被發現。當陣列夠大，使 `low + high` 超過32位元有號整數上限 $2^{31}-1 = 2,147,483,647$ 時，加法會發生二補數溢位而變成負數，導致 `ArrayIndexOutOfBoundsException`。若測試沒有涵蓋相應的陣列規模與搜尋區間，就可能漏掉這個邊界問題。[Bloch的報告](https://research.google/blog/extra-extra-read-all-about-it-nearly-all-binary-searches-and-mergesorts-are-broken/)
+Bloch的報告指出，JDK版本中的這項缺陷直到造成實際程式故障並被回報，約<strong>9年</strong>後才被發現。當陣列夠大，使 `low + high` 超過32位元有號整數上限 $2^{31}-1 = 2,147,483,647$ 時，Java中的加法結果會依二補數規則回繞成負數；加法本身不會擲出例外。不過，負數的 `mid` 可能使後續的陣列存取 `a[mid]` 擲出 `ArrayIndexOutOfBoundsException`。若測試沒有涵蓋相應的陣列規模與搜尋區間，就可能漏掉這個邊界問題。[Bloch的報告](https://research.google/blog/extra-extra-read-all-about-it-nearly-all-binary-searches-and-mergesorts-are-broken/)（[Java語言規範 §4.2.2](https://docs.oracle.com/javase/specs/jls/se17/html/jls-4.html#jls-4.2.2)）
 
 ### 1.2 圖靈停機問題（1936）與萊斯定理（1953）
 
