@@ -1,0 +1,486 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/history-of-unicode-encoding/index.en.md": {
+      "source": "post/history-of-unicode-encoding/index.md",
+      "sourceHash": "189e520a5bc0d003cbb80cade44dc0625034260a85595fefdf370311a5196d4c",
+      "translationHash": "3668878100cae8a1a1b85afd63a9d47f70715120753acff39109867a9131e057",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the localized history and explanations against Japanese, especially ASCII capacity, legacy encodings, the Shift_JIS-to-Windows-1252 mojibake example, Unicode code space, UTF-8 synchronization, UTF-16 surrogate pairs and ZWJ emoji. Checked that both Mermaid examples preserve the same flow."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked locale terms for code point vs encoded character count, code unit vs code point, grapheme cluster, decoder, mojibake, self-synchronization and ZWJ against the technical context."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical formulas or quantitative derivations are present; numeric code-space and emoji-history facts were independently checked against Unicode references."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "There are no executable code samples. The two Mermaid diagrams were structurally compared across editions under meaning review."
+        },
+        "links": {
+          "status": "checked",
+          "note": "All eight reference links match Japanese in every edition and were opened: Unicode FAQ, Rob Pike UTF-8 history, UTS #51, UAX #29, RFC 3629 and MDN String.length (two in-text references are repeated in the bibliography)."
+        }
+      },
+      "summary": "Completed a full-scope AI comparison of the en edition against Japanese. Technical concepts, examples and historical facts align with the references; no verified locale-specific defect was found.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-speaking editor has signed off.",
+        "Historical claims and technical definitions were checked against the cited references, but this is not a formal standards conformance audit.",
+        "Rendered HTML was structurally checked, but no browser visual, assistive-technology or deployed-page review was completed.",
+        "The work is staged on D: and has not been integrated into C: or published."
+      ]
+    },
+    "post/history-of-unicode-encoding/index.zh-cn.md": {
+      "source": "post/history-of-unicode-encoding/index.md",
+      "sourceHash": "189e520a5bc0d003cbb80cade44dc0625034260a85595fefdf370311a5196d4c",
+      "translationHash": "ae00e97d7df06d8315e5f32c76f5a40abc321ea770d4bdaaea527764273cd1e3",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the localized history and explanations against Japanese, especially ASCII capacity, legacy encodings, the Shift_JIS-to-Windows-1252 mojibake example, Unicode code space, UTF-8 synchronization, UTF-16 surrogate pairs and ZWJ emoji. Checked that both Mermaid examples preserve the same flow."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked locale terms for code point vs encoded character count, code unit vs code point, grapheme cluster, decoder, mojibake, self-synchronization and ZWJ against the technical context."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical formulas or quantitative derivations are present; numeric code-space and emoji-history facts were independently checked against Unicode references."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "There are no executable code samples. The two Mermaid diagrams were structurally compared across editions under meaning review."
+        },
+        "links": {
+          "status": "checked",
+          "note": "All eight reference links match Japanese in every edition and were opened: Unicode FAQ, Rob Pike UTF-8 history, UTS #51, UAX #29, RFC 3629 and MDN String.length (two in-text references are repeated in the bibliography)."
+        }
+      },
+      "summary": "Completed a full-scope AI comparison of the zh-cn edition against Japanese. Technical concepts, examples and historical facts align with the references; no verified locale-specific defect was found.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-speaking editor has signed off.",
+        "Historical claims and technical definitions were checked against the cited references, but this is not a formal standards conformance audit.",
+        "Rendered HTML was structurally checked, but no browser visual, assistive-technology or deployed-page review was completed.",
+        "The work is staged on D: and has not been integrated into C: or published."
+      ]
+    },
+    "post/history-of-unicode-encoding/index.es.md": {
+      "source": "post/history-of-unicode-encoding/index.md",
+      "sourceHash": "189e520a5bc0d003cbb80cade44dc0625034260a85595fefdf370311a5196d4c",
+      "translationHash": "da3f91791445137bc6017ac527dad09bd63ca8377cc496f887fdd14d983dada8",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the localized history and explanations against Japanese, especially ASCII capacity, legacy encodings, the Shift_JIS-to-Windows-1252 mojibake example, Unicode code space, UTF-8 synchronization, UTF-16 surrogate pairs and ZWJ emoji. Checked that both Mermaid examples preserve the same flow."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked locale terms for code point vs encoded character count, code unit vs code point, grapheme cluster, decoder, mojibake, self-synchronization and ZWJ against the technical context."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical formulas or quantitative derivations are present; numeric code-space and emoji-history facts were independently checked against Unicode references."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "There are no executable code samples. The two Mermaid diagrams were structurally compared across editions under meaning review."
+        },
+        "links": {
+          "status": "checked",
+          "note": "All eight reference links match Japanese in every edition and were opened: Unicode FAQ, Rob Pike UTF-8 history, UTS #51, UAX #29, RFC 3629 and MDN String.length (two in-text references are repeated in the bibliography)."
+        }
+      },
+      "summary": "Completed a full-scope AI comparison of the es edition against Japanese. Technical concepts, examples and historical facts align with the references; no verified locale-specific defect was found.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-speaking editor has signed off.",
+        "Historical claims and technical definitions were checked against the cited references, but this is not a formal standards conformance audit.",
+        "Rendered HTML was structurally checked, but no browser visual, assistive-technology or deployed-page review was completed.",
+        "The work is staged on D: and has not been integrated into C: or published."
+      ]
+    },
+    "post/history-of-unicode-encoding/index.ko.md": {
+      "source": "post/history-of-unicode-encoding/index.md",
+      "sourceHash": "189e520a5bc0d003cbb80cade44dc0625034260a85595fefdf370311a5196d4c",
+      "translationHash": "45fb5c6b993004381c884b8622fd8c7a67fe9931ccf0f6114e531423f1bef4ab",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the localized history and explanations against Japanese, especially ASCII capacity, legacy encodings, the Shift_JIS-to-Windows-1252 mojibake example, Unicode code space, UTF-8 synchronization, UTF-16 surrogate pairs and ZWJ emoji. Checked that both Mermaid examples preserve the same flow."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked locale terms for code point vs encoded character count, code unit vs code point, grapheme cluster, decoder, mojibake, self-synchronization and ZWJ against the technical context."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical formulas or quantitative derivations are present; numeric code-space and emoji-history facts were independently checked against Unicode references."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "There are no executable code samples. The two Mermaid diagrams were structurally compared across editions under meaning review."
+        },
+        "links": {
+          "status": "checked",
+          "note": "All eight reference links match Japanese in every edition and were opened: Unicode FAQ, Rob Pike UTF-8 history, UTS #51, UAX #29, RFC 3629 and MDN String.length (two in-text references are repeated in the bibliography)."
+        }
+      },
+      "summary": "Completed a full-scope AI comparison of the ko edition against Japanese. Technical concepts, examples and historical facts align with the references; no verified locale-specific defect was found.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-speaking editor has signed off.",
+        "Historical claims and technical definitions were checked against the cited references, but this is not a formal standards conformance audit.",
+        "Rendered HTML was structurally checked, but no browser visual, assistive-technology or deployed-page review was completed.",
+        "The work is staged on D: and has not been integrated into C: or published."
+      ]
+    },
+    "post/history-of-unicode-encoding/index.pt.md": {
+      "source": "post/history-of-unicode-encoding/index.md",
+      "sourceHash": "189e520a5bc0d003cbb80cade44dc0625034260a85595fefdf370311a5196d4c",
+      "translationHash": "368dbfba1919a69b56fd8a401c166f96a7f9f072d94f276252a18017b2378f9c",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the localized history and explanations against Japanese, especially ASCII capacity, legacy encodings, the Shift_JIS-to-Windows-1252 mojibake example, Unicode code space, UTF-8 synchronization, UTF-16 surrogate pairs and ZWJ emoji. Checked that both Mermaid examples preserve the same flow."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked locale terms for code point vs encoded character count, code unit vs code point, grapheme cluster, decoder, mojibake, self-synchronization and ZWJ against the technical context."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical formulas or quantitative derivations are present; numeric code-space and emoji-history facts were independently checked against Unicode references."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "There are no executable code samples. The two Mermaid diagrams were structurally compared across editions under meaning review."
+        },
+        "links": {
+          "status": "checked",
+          "note": "All eight reference links match Japanese in every edition and were opened: Unicode FAQ, Rob Pike UTF-8 history, UTS #51, UAX #29, RFC 3629 and MDN String.length (two in-text references are repeated in the bibliography)."
+        }
+      },
+      "summary": "Completed a full-scope AI comparison of the pt edition against Japanese. Technical concepts, examples and historical facts align with the references; no verified locale-specific defect was found.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-speaking editor has signed off.",
+        "Historical claims and technical definitions were checked against the cited references, but this is not a formal standards conformance audit.",
+        "Rendered HTML was structurally checked, but no browser visual, assistive-technology or deployed-page review was completed.",
+        "The work is staged on D: and has not been integrated into C: or published."
+      ]
+    },
+    "post/history-of-unicode-encoding/index.th.md": {
+      "source": "post/history-of-unicode-encoding/index.md",
+      "sourceHash": "189e520a5bc0d003cbb80cade44dc0625034260a85595fefdf370311a5196d4c",
+      "translationHash": "6abcbd0fcd8b9bb85aee52ae423f6b27d496de6d30c0efed008de5f98a7e1fcb",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the localized history and explanations against Japanese, especially ASCII capacity, legacy encodings, the Shift_JIS-to-Windows-1252 mojibake example, Unicode code space, UTF-8 synchronization, UTF-16 surrogate pairs and ZWJ emoji. Checked that both Mermaid examples preserve the same flow."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked locale terms for code point vs encoded character count, code unit vs code point, grapheme cluster, decoder, mojibake, self-synchronization and ZWJ against the technical context."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical formulas or quantitative derivations are present; numeric code-space and emoji-history facts were independently checked against Unicode references."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "There are no executable code samples. The two Mermaid diagrams were structurally compared across editions under meaning review."
+        },
+        "links": {
+          "status": "checked",
+          "note": "All eight reference links match Japanese in every edition and were opened: Unicode FAQ, Rob Pike UTF-8 history, UTS #51, UAX #29, RFC 3629 and MDN String.length (two in-text references are repeated in the bibliography)."
+        }
+      },
+      "summary": "Completed a full-scope AI comparison of the th edition against Japanese. Technical concepts, examples and historical facts align with the references; no verified locale-specific defect was found.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-speaking editor has signed off.",
+        "Historical claims and technical definitions were checked against the cited references, but this is not a formal standards conformance audit.",
+        "Rendered HTML was structurally checked, but no browser visual, assistive-technology or deployed-page review was completed.",
+        "The work is staged on D: and has not been integrated into C: or published."
+      ]
+    },
+    "post/history-of-unicode-encoding/index.zh-tw.md": {
+      "source": "post/history-of-unicode-encoding/index.md",
+      "sourceHash": "189e520a5bc0d003cbb80cade44dc0625034260a85595fefdf370311a5196d4c",
+      "translationHash": "6e07f82f8d41153d9ab04bc3480138255498664f414f9f95918a27dec95284ca",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the localized history and explanations against Japanese, especially ASCII capacity, legacy encodings, the Shift_JIS-to-Windows-1252 mojibake example, Unicode code space, UTF-8 synchronization, UTF-16 surrogate pairs and ZWJ emoji. Checked that both Mermaid examples preserve the same flow."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked locale terms for code point vs encoded character count, code unit vs code point, grapheme cluster, decoder, mojibake, self-synchronization and ZWJ against the technical context."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical formulas or quantitative derivations are present; numeric code-space and emoji-history facts were independently checked against Unicode references."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "There are no executable code samples. The two Mermaid diagrams were structurally compared across editions under meaning review."
+        },
+        "links": {
+          "status": "checked",
+          "note": "All eight reference links match Japanese in every edition and were opened: Unicode FAQ, Rob Pike UTF-8 history, UTS #51, UAX #29, RFC 3629 and MDN String.length (two in-text references are repeated in the bibliography)."
+        }
+      },
+      "summary": "Completed a full-scope AI comparison of the zh-tw edition against Japanese. Technical concepts, examples and historical facts align with the references; no verified locale-specific defect was found.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-speaking editor has signed off.",
+        "Historical claims and technical definitions were checked against the cited references, but this is not a formal standards conformance audit.",
+        "Rendered HTML was structurally checked, but no browser visual, assistive-technology or deployed-page review was completed.",
+        "The work is staged on D: and has not been integrated into C: or published."
+      ]
+    },
+    "post/history-of-unicode-encoding/index.hi.md": {
+      "source": "post/history-of-unicode-encoding/index.md",
+      "sourceHash": "189e520a5bc0d003cbb80cade44dc0625034260a85595fefdf370311a5196d4c",
+      "translationHash": "8e193fb349c7b23ee245c47e5fc3f9c6ac63ad6d46eabe5838f02b2ce0035e92",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the localized history and explanations against Japanese, especially ASCII capacity, legacy encodings, the Shift_JIS-to-Windows-1252 mojibake example, Unicode code space, UTF-8 synchronization, UTF-16 surrogate pairs and ZWJ emoji. Checked that both Mermaid examples preserve the same flow."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked locale terms for code point vs encoded character count, code unit vs code point, grapheme cluster, decoder, mojibake, self-synchronization and ZWJ against the technical context."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical formulas or quantitative derivations are present; numeric code-space and emoji-history facts were independently checked against Unicode references."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "There are no executable code samples. The two Mermaid diagrams were structurally compared across editions under meaning review."
+        },
+        "links": {
+          "status": "checked",
+          "note": "All eight reference links match Japanese in every edition and were opened: Unicode FAQ, Rob Pike UTF-8 history, UTS #51, UAX #29, RFC 3629 and MDN String.length (two in-text references are repeated in the bibliography)."
+        }
+      },
+      "summary": "Completed a full-scope AI comparison of the hi edition against Japanese. Technical concepts, examples and historical facts align with the references; no verified locale-specific defect was found.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-speaking editor has signed off.",
+        "Historical claims and technical definitions were checked against the cited references, but this is not a formal standards conformance audit.",
+        "Rendered HTML was structurally checked, but no browser visual, assistive-technology or deployed-page review was completed.",
+        "The work is staged on D: and has not been integrated into C: or published."
+      ]
+    },
+    "post/history-of-unicode-encoding/index.fr.md": {
+      "source": "post/history-of-unicode-encoding/index.md",
+      "sourceHash": "189e520a5bc0d003cbb80cade44dc0625034260a85595fefdf370311a5196d4c",
+      "translationHash": "da66eb5d3a39523229c64f75c3a08e41896ceeaac1d50fd8c3259ce4094815ef",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the localized history and explanations against Japanese, especially ASCII capacity, legacy encodings, the Shift_JIS-to-Windows-1252 mojibake example, Unicode code space, UTF-8 synchronization, UTF-16 surrogate pairs and ZWJ emoji. Checked that both Mermaid examples preserve the same flow."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked locale terms for code point vs encoded character count, code unit vs code point, grapheme cluster, decoder, mojibake, self-synchronization and ZWJ against the technical context."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical formulas or quantitative derivations are present; numeric code-space and emoji-history facts were independently checked against Unicode references."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "There are no executable code samples. The two Mermaid diagrams were structurally compared across editions under meaning review."
+        },
+        "links": {
+          "status": "checked",
+          "note": "All eight reference links match Japanese in every edition and were opened: Unicode FAQ, Rob Pike UTF-8 history, UTS #51, UAX #29, RFC 3629 and MDN String.length (two in-text references are repeated in the bibliography)."
+        }
+      },
+      "summary": "Completed a full-scope AI comparison of the fr edition against Japanese. Technical concepts, examples and historical facts align with the references; no verified locale-specific defect was found.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-speaking editor has signed off.",
+        "Historical claims and technical definitions were checked against the cited references, but this is not a formal standards conformance audit.",
+        "Rendered HTML was structurally checked, but no browser visual, assistive-technology or deployed-page review was completed.",
+        "The work is staged on D: and has not been integrated into C: or published."
+      ]
+    },
+    "post/history-of-unicode-encoding/index.de.md": {
+      "source": "post/history-of-unicode-encoding/index.md",
+      "sourceHash": "189e520a5bc0d003cbb80cade44dc0625034260a85595fefdf370311a5196d4c",
+      "translationHash": "20f679bf99fb8f88b2a90a467a9813cb2dbd37a22402fc9d033e5c4129843e24",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the localized history and explanations against Japanese, especially ASCII capacity, legacy encodings, the Shift_JIS-to-Windows-1252 mojibake example, Unicode code space, UTF-8 synchronization, UTF-16 surrogate pairs and ZWJ emoji. Checked that both Mermaid examples preserve the same flow."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked locale terms for code point vs encoded character count, code unit vs code point, grapheme cluster, decoder, mojibake, self-synchronization and ZWJ against the technical context."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical formulas or quantitative derivations are present; numeric code-space and emoji-history facts were independently checked against Unicode references."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "There are no executable code samples. The two Mermaid diagrams were structurally compared across editions under meaning review."
+        },
+        "links": {
+          "status": "checked",
+          "note": "All eight reference links match Japanese in every edition and were opened: Unicode FAQ, Rob Pike UTF-8 history, UTS #51, UAX #29, RFC 3629 and MDN String.length (two in-text references are repeated in the bibliography)."
+        }
+      },
+      "summary": "Completed a full-scope AI comparison of the de edition against Japanese. Technical concepts, examples and historical facts align with the references; no verified locale-specific defect was found.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-speaking editor has signed off.",
+        "Historical claims and technical definitions were checked against the cited references, but this is not a formal standards conformance audit.",
+        "Rendered HTML was structurally checked, but no browser visual, assistive-technology or deployed-page review was completed.",
+        "The work is staged on D: and has not been integrated into C: or published."
+      ]
+    },
+    "post/history-of-unicode-encoding/index.ar.md": {
+      "source": "post/history-of-unicode-encoding/index.md",
+      "sourceHash": "189e520a5bc0d003cbb80cade44dc0625034260a85595fefdf370311a5196d4c",
+      "translationHash": "744a39c2ae4b42b87184114a39c7f4206a72d6026c49777c7ab4d3872a8be47c",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the localized history and explanations against Japanese, especially ASCII capacity, legacy encodings, the Shift_JIS-to-Windows-1252 mojibake example, Unicode code space, UTF-8 synchronization, UTF-16 surrogate pairs and ZWJ emoji. Checked that both Mermaid examples preserve the same flow."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked locale terms for code point vs encoded character count, code unit vs code point, grapheme cluster, decoder, mojibake, self-synchronization and ZWJ against the technical context. Rechecked the current term for the decoding method in context."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical formulas or quantitative derivations are present; numeric code-space and emoji-history facts were independently checked against Unicode references."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "There are no executable code samples. The two Mermaid diagrams were structurally compared across editions under meaning review."
+        },
+        "links": {
+          "status": "checked",
+          "note": "All eight reference links match Japanese in every edition and were opened: Unicode FAQ, Rob Pike UTF-8 history, UTS #51, UAX #29, RFC 3629 and MDN String.length (two in-text references are repeated in the bibliography)."
+        }
+      },
+      "summary": "Revalidated the current Arabic wording in the Shift_JIS-to-Windows-1252 explanation; the Arabic phrase now accurately describes the decoding method used.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-speaking editor has signed off.",
+        "Historical claims and technical definitions were checked against the cited references, but this is not a formal standards conformance audit.",
+        "Rendered HTML was structurally checked, but no browser visual, assistive-technology or deployed-page review was completed.",
+        "The work is staged on D: and has not been integrated into C: or published."
+      ]
+    },
+    "post/history-of-unicode-encoding/index.ru.md": {
+      "source": "post/history-of-unicode-encoding/index.md",
+      "sourceHash": "189e520a5bc0d003cbb80cade44dc0625034260a85595fefdf370311a5196d4c",
+      "translationHash": "04180ecf270c3ae1c6dd26fe20420ccf953af218c51850ac2879b40eaf66f8d7",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the localized history and explanations against Japanese, especially ASCII capacity, legacy encodings, the Shift_JIS-to-Windows-1252 mojibake example, Unicode code space, UTF-8 synchronization, UTF-16 surrogate pairs and ZWJ emoji. Checked that both Mermaid examples preserve the same flow."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked locale terms for code point vs encoded character count, code unit vs code point, grapheme cluster, decoder, mojibake, self-synchronization and ZWJ against the technical context."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical formulas or quantitative derivations are present; numeric code-space and emoji-history facts were independently checked against Unicode references."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "There are no executable code samples. The two Mermaid diagrams were structurally compared across editions under meaning review."
+        },
+        "links": {
+          "status": "checked",
+          "note": "All eight reference links match Japanese in every edition and were opened: Unicode FAQ, Rob Pike UTF-8 history, UTS #51, UAX #29, RFC 3629 and MDN String.length (two in-text references are repeated in the bibliography)."
+        }
+      },
+      "summary": "Completed a full-scope AI comparison of the ru edition against Japanese. Technical concepts, examples and historical facts align with the references; no verified locale-specific defect was found.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-speaking editor has signed off.",
+        "Historical claims and technical definitions were checked against the cited references, but this is not a formal standards conformance audit.",
+        "Rendered HTML was structurally checked, but no browser visual, assistive-technology or deployed-page review was completed.",
+        "The work is staged on D: and has not been integrated into C: or published."
+      ]
+    },
+    "post/history-of-unicode-encoding/index.id.md": {
+      "source": "post/history-of-unicode-encoding/index.md",
+      "sourceHash": "189e520a5bc0d003cbb80cade44dc0625034260a85595fefdf370311a5196d4c",
+      "translationHash": "6ddf2611a49c651cd5b58d5cae2df5b06276a6a471dd3e6657c0171c72457e52",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the localized history and explanations against Japanese, especially ASCII capacity, legacy encodings, the Shift_JIS-to-Windows-1252 mojibake example, Unicode code space, UTF-8 synchronization, UTF-16 surrogate pairs and ZWJ emoji. Checked that both Mermaid examples preserve the same flow."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked locale terms for code point vs encoded character count, code unit vs code point, grapheme cluster, decoder, mojibake, self-synchronization and ZWJ against the technical context."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical formulas or quantitative derivations are present; numeric code-space and emoji-history facts were independently checked against Unicode references."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "There are no executable code samples. The two Mermaid diagrams were structurally compared across editions under meaning review."
+        },
+        "links": {
+          "status": "checked",
+          "note": "All eight reference links match Japanese in every edition and were opened: Unicode FAQ, Rob Pike UTF-8 history, UTS #51, UAX #29, RFC 3629 and MDN String.length (two in-text references are repeated in the bibliography)."
+        }
+      },
+      "summary": "Completed a full-scope AI comparison of the id edition against Japanese. Technical concepts, examples and historical facts align with the references; no verified locale-specific defect was found.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-speaking editor has signed off.",
+        "Historical claims and technical definitions were checked against the cited references, but this is not a formal standards conformance audit.",
+        "Rendered HTML was structurally checked, but no browser visual, assistive-technology or deployed-page review was completed.",
+        "The work is staged on D: and has not been integrated into C: or published."
+      ]
+    }
+  }
+}

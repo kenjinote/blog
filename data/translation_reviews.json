@@ -158,33 +158,33 @@
     },
     "post/history-of-unicode-encoding/index.en.md": {
       "source": "post/history-of-unicode-encoding/index.md",
-      "reviewedAt": "2026-11-23",
+      "reviewedAt": "2026-12-15",
       "reviewer": "Codex (AI)",
       "sourceHash": "189e520a5bc0d003cbb80cade44dc0625034260a85595fefdf370311a5196d4c",
       "translationHash": "3668878100cae8a1a1b85afd63a9d47f70715120753acff39109867a9131e057",
       "reviewKind": "ai",
-      "evidence": "docs/translation-review/batch-066.json",
-      "evidenceHash": "11c8edac64ba8a4cf6f451c009866396361b345357b24420e7f517d589994b54"
+      "evidence": "docs/translation-review/post/history-of-unicode-encoding/review.json",
+      "evidenceHash": "a2ce11bf851808f0c5de64ccbd2861cba87a9185b4242e259682fdb2ab09fe6b"
     },
     "post/history-of-unicode-encoding/index.zh-cn.md": {
       "source": "post/history-of-unicode-encoding/index.md",
-      "reviewedAt": "2026-11-23",
+      "reviewedAt": "2026-12-15",
       "reviewer": "Codex (AI)",
       "sourceHash": "189e520a5bc0d003cbb80cade44dc0625034260a85595fefdf370311a5196d4c",
       "translationHash": "ae00e97d7df06d8315e5f32c76f5a40abc321ea770d4bdaaea527764273cd1e3",
       "reviewKind": "ai",
-      "evidence": "docs/translation-review/batch-066.json",
-      "evidenceHash": "41eab1c436c69be08b5351fb95e40a02f0aa40f83d93c0dadb7e5321b777d480"
+      "evidence": "docs/translation-review/post/history-of-unicode-encoding/review.json",
+      "evidenceHash": "a2ce11bf851808f0c5de64ccbd2861cba87a9185b4242e259682fdb2ab09fe6b"
     },
     "post/history-of-unicode-encoding/index.zh-tw.md": {
       "source": "post/history-of-unicode-encoding/index.md",
-      "reviewedAt": "2026-11-23",
+      "reviewedAt": "2026-12-15",
       "reviewer": "Codex (AI)",
       "sourceHash": "189e520a5bc0d003cbb80cade44dc0625034260a85595fefdf370311a5196d4c",
       "translationHash": "6e07f82f8d41153d9ab04bc3480138255498664f414f9f95918a27dec95284ca",
       "reviewKind": "ai",
-      "evidence": "docs/translation-review/batch-066.json",
-      "evidenceHash": "9773d5db3268d37f25892c69b7c2007d31b6704d357fed18348d79902df4066b"
+      "evidence": "docs/translation-review/post/history-of-unicode-encoding/review.json",
+      "evidenceHash": "a2ce11bf851808f0c5de64ccbd2861cba87a9185b4242e259682fdb2ab09fe6b"
     },
     "post/cross-site-scripting-xss-csrf-security/index.es.md": {
       "source": "post/cross-site-scripting-xss-csrf-security/index.md",
@@ -278,93 +278,93 @@
     },
     "post/history-of-unicode-encoding/index.es.md": {
       "source": "post/history-of-unicode-encoding/index.md",
-      "reviewedAt": "2026-11-23",
+      "reviewedAt": "2026-12-15",
       "reviewer": "Codex (AI)",
       "sourceHash": "189e520a5bc0d003cbb80cade44dc0625034260a85595fefdf370311a5196d4c",
       "translationHash": "da3f91791445137bc6017ac527dad09bd63ca8377cc496f887fdd14d983dada8",
       "reviewKind": "ai",
-      "evidence": "docs/translation-review/batch-066.json",
-      "evidenceHash": "57e72fe2f288a27a43c926e464cd7f3e6389758039678b2daf93c0b35c259d4d"
+      "evidence": "docs/translation-review/post/history-of-unicode-encoding/review.json",
+      "evidenceHash": "a2ce11bf851808f0c5de64ccbd2861cba87a9185b4242e259682fdb2ab09fe6b"
     },
     "post/history-of-unicode-encoding/index.ko.md": {
       "source": "post/history-of-unicode-encoding/index.md",
-      "reviewedAt": "2026-11-23",
+      "reviewedAt": "2026-12-15",
       "reviewer": "Codex (AI)",
       "sourceHash": "189e520a5bc0d003cbb80cade44dc0625034260a85595fefdf370311a5196d4c",
       "translationHash": "45fb5c6b993004381c884b8622fd8c7a67fe9931ccf0f6114e531423f1bef4ab",
       "reviewKind": "ai",
-      "evidence": "docs/translation-review/batch-066.json",
-      "evidenceHash": "3999ce8f3de7ea84932c1f8e1395aebd99ef8257b21223eac36a35d228489ceb"
+      "evidence": "docs/translation-review/post/history-of-unicode-encoding/review.json",
+      "evidenceHash": "a2ce11bf851808f0c5de64ccbd2861cba87a9185b4242e259682fdb2ab09fe6b"
     },
     "post/history-of-unicode-encoding/index.pt.md": {
       "source": "post/history-of-unicode-encoding/index.md",
-      "reviewedAt": "2026-11-23",
+      "reviewedAt": "2026-12-15",
       "reviewer": "Codex (AI)",
       "sourceHash": "189e520a5bc0d003cbb80cade44dc0625034260a85595fefdf370311a5196d4c",
       "translationHash": "368dbfba1919a69b56fd8a401c166f96a7f9f072d94f276252a18017b2378f9c",
       "reviewKind": "ai",
-      "evidence": "docs/translation-review/batch-066.json",
-      "evidenceHash": "a4c4e5b7b6482a70eab3967eacdc6938de344bff02865b14741bb21007865251"
+      "evidence": "docs/translation-review/post/history-of-unicode-encoding/review.json",
+      "evidenceHash": "a2ce11bf851808f0c5de64ccbd2861cba87a9185b4242e259682fdb2ab09fe6b"
     },
     "post/history-of-unicode-encoding/index.hi.md": {
       "source": "post/history-of-unicode-encoding/index.md",
-      "reviewedAt": "2026-11-23",
+      "reviewedAt": "2026-12-15",
       "reviewer": "Codex (AI)",
       "sourceHash": "189e520a5bc0d003cbb80cade44dc0625034260a85595fefdf370311a5196d4c",
       "translationHash": "8e193fb349c7b23ee245c47e5fc3f9c6ac63ad6d46eabe5838f02b2ce0035e92",
       "reviewKind": "ai",
-      "evidence": "docs/translation-review/batch-066.json",
-      "evidenceHash": "4c34cc016a5d6ae530bf09c75621ad1bb457e4ddc14ab38132dc152bdae058aa"
+      "evidence": "docs/translation-review/post/history-of-unicode-encoding/review.json",
+      "evidenceHash": "a2ce11bf851808f0c5de64ccbd2861cba87a9185b4242e259682fdb2ab09fe6b"
     },
     "post/history-of-unicode-encoding/index.fr.md": {
       "source": "post/history-of-unicode-encoding/index.md",
-      "reviewedAt": "2026-11-23",
+      "reviewedAt": "2026-12-15",
       "reviewer": "Codex (AI)",
       "sourceHash": "189e520a5bc0d003cbb80cade44dc0625034260a85595fefdf370311a5196d4c",
       "translationHash": "da66eb5d3a39523229c64f75c3a08e41896ceeaac1d50fd8c3259ce4094815ef",
       "reviewKind": "ai",
-      "evidence": "docs/translation-review/batch-066.json",
-      "evidenceHash": "3f2cb540143da2c83f38c252b8159fae05db2e12f1b69ef683549838cd0d7c9c"
+      "evidence": "docs/translation-review/post/history-of-unicode-encoding/review.json",
+      "evidenceHash": "a2ce11bf851808f0c5de64ccbd2861cba87a9185b4242e259682fdb2ab09fe6b"
     },
     "post/history-of-unicode-encoding/index.de.md": {
       "source": "post/history-of-unicode-encoding/index.md",
-      "reviewedAt": "2026-11-23",
+      "reviewedAt": "2026-12-15",
       "reviewer": "Codex (AI)",
       "sourceHash": "189e520a5bc0d003cbb80cade44dc0625034260a85595fefdf370311a5196d4c",
       "translationHash": "20f679bf99fb8f88b2a90a467a9813cb2dbd37a22402fc9d033e5c4129843e24",
       "reviewKind": "ai",
-      "evidence": "docs/translation-review/batch-066.json",
-      "evidenceHash": "fea4d156ad71c54c0f673a5cdc56a3bda92165a7fb352dac8d1c87e3a29273c3"
+      "evidence": "docs/translation-review/post/history-of-unicode-encoding/review.json",
+      "evidenceHash": "a2ce11bf851808f0c5de64ccbd2861cba87a9185b4242e259682fdb2ab09fe6b"
     },
     "post/history-of-unicode-encoding/index.ar.md": {
       "source": "post/history-of-unicode-encoding/index.md",
-      "reviewedAt": "2026-11-23",
+      "reviewedAt": "2026-12-16",
       "reviewer": "Codex (AI)",
       "sourceHash": "189e520a5bc0d003cbb80cade44dc0625034260a85595fefdf370311a5196d4c",
-      "translationHash": "510c3ca3a199a1ded2b030751b822d039b7a601de28e5794801441ef83f86715",
+      "translationHash": "744a39c2ae4b42b87184114a39c7f4206a72d6026c49777c7ab4d3872a8be47c",
       "reviewKind": "ai",
-      "evidence": "docs/translation-review/batch-066.json",
-      "evidenceHash": "13598bfbff08e9c88beec14b8ad8ab58b54019d4fc71ed11c0340f86c210e481"
+      "evidence": "docs/translation-review/post/history-of-unicode-encoding/review.json",
+      "evidenceHash": "a2ce11bf851808f0c5de64ccbd2861cba87a9185b4242e259682fdb2ab09fe6b"
     },
     "post/history-of-unicode-encoding/index.ru.md": {
       "source": "post/history-of-unicode-encoding/index.md",
-      "reviewedAt": "2026-11-23",
+      "reviewedAt": "2026-12-15",
       "reviewer": "Codex (AI)",
       "sourceHash": "189e520a5bc0d003cbb80cade44dc0625034260a85595fefdf370311a5196d4c",
       "translationHash": "04180ecf270c3ae1c6dd26fe20420ccf953af218c51850ac2879b40eaf66f8d7",
       "reviewKind": "ai",
-      "evidence": "docs/translation-review/batch-066.json",
-      "evidenceHash": "810f62cfb5c2dbb4624911a64ec88e721eaf94d2009e347d52240b14f970ae86"
+      "evidence": "docs/translation-review/post/history-of-unicode-encoding/review.json",
+      "evidenceHash": "a2ce11bf851808f0c5de64ccbd2861cba87a9185b4242e259682fdb2ab09fe6b"
     },
     "post/history-of-unicode-encoding/index.id.md": {
       "source": "post/history-of-unicode-encoding/index.md",
-      "reviewedAt": "2026-11-23",
+      "reviewedAt": "2026-12-15",
       "reviewer": "Codex (AI)",
       "sourceHash": "189e520a5bc0d003cbb80cade44dc0625034260a85595fefdf370311a5196d4c",
       "translationHash": "6ddf2611a49c651cd5b58d5cae2df5b06276a6a471dd3e6657c0171c72457e52",
       "reviewKind": "ai",
-      "evidence": "docs/translation-review/batch-066.json",
-      "evidenceHash": "5a7e69b7784c3cb8208d5b07862cd876ddd471bc2913b48cc43efb267ad67085"
+      "evidence": "docs/translation-review/post/history-of-unicode-encoding/review.json",
+      "evidenceHash": "a2ce11bf851808f0c5de64ccbd2861cba87a9185b4242e259682fdb2ab09fe6b"
     },
     "post/law-of-large-numbers/index.en.md": {
       "source": "post/law-of-large-numbers/index.md",
@@ -24245,6 +24245,16 @@
       "reviewKind": "ai",
       "evidence": "docs/translation-review/batch-209.json",
       "evidenceHash": "7e2dfba7dfee545612777e2d37c382590dc09b6e8e53c728252b6b128c34a031"
+    },
+    "post/history-of-unicode-encoding/index.th.md": {
+      "source": "post/history-of-unicode-encoding/index.md",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "189e520a5bc0d003cbb80cade44dc0625034260a85595fefdf370311a5196d4c",
+      "translationHash": "6abcbd0fcd8b9bb85aee52ae423f6b27d496de6d30c0efed008de5f98a7e1fcb",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/history-of-unicode-encoding/review.json",
+      "evidenceHash": "a2ce11bf851808f0c5de64ccbd2861cba87a9185b4242e259682fdb2ab09fe6b"
     }
   }
 }

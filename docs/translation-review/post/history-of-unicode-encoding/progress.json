@@ -1,0 +1,233 @@
+{
+  "version": 1,
+  "article": "post/history-of-unicode-encoding",
+  "updatedAt": "2026-12-16",
+  "reviewer": "Codex (AI)",
+  "kind": "ai",
+  "status": "full_scope_ai_review_complete_pending_integration_publication",
+  "source": {
+    "file": "post/history-of-unicode-encoding/index.md",
+    "hash": "189e520a5bc0d003cbb80cade44dc0625034260a85595fefdf370311a5196d4c",
+    "editions": 1
+  },
+  "translations": {
+    "post/history-of-unicode-encoding/index.ar.md": {
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "189e520a5bc0d003cbb80cade44dc0625034260a85595fefdf370311a5196d4c",
+      "translationHash": "744a39c2ae4b42b87184114a39c7f4206a72d6026c49777c7ab4d3872a8be47c",
+      "checks": {
+        "meaning": "checked",
+        "terminology": "checked",
+        "mathematics": "not_applicable",
+        "code": "not_applicable",
+        "links": "checked"
+      }
+    },
+    "post/history-of-unicode-encoding/index.de.md": {
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "189e520a5bc0d003cbb80cade44dc0625034260a85595fefdf370311a5196d4c",
+      "translationHash": "20f679bf99fb8f88b2a90a467a9813cb2dbd37a22402fc9d033e5c4129843e24",
+      "checks": {
+        "meaning": "checked",
+        "terminology": "checked",
+        "mathematics": "not_applicable",
+        "code": "not_applicable",
+        "links": "checked"
+      }
+    },
+    "post/history-of-unicode-encoding/index.en.md": {
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "189e520a5bc0d003cbb80cade44dc0625034260a85595fefdf370311a5196d4c",
+      "translationHash": "3668878100cae8a1a1b85afd63a9d47f70715120753acff39109867a9131e057",
+      "checks": {
+        "meaning": "checked",
+        "terminology": "checked",
+        "mathematics": "not_applicable",
+        "code": "not_applicable",
+        "links": "checked"
+      }
+    },
+    "post/history-of-unicode-encoding/index.es.md": {
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "189e520a5bc0d003cbb80cade44dc0625034260a85595fefdf370311a5196d4c",
+      "translationHash": "da3f91791445137bc6017ac527dad09bd63ca8377cc496f887fdd14d983dada8",
+      "checks": {
+        "meaning": "checked",
+        "terminology": "checked",
+        "mathematics": "not_applicable",
+        "code": "not_applicable",
+        "links": "checked"
+      }
+    },
+    "post/history-of-unicode-encoding/index.fr.md": {
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "189e520a5bc0d003cbb80cade44dc0625034260a85595fefdf370311a5196d4c",
+      "translationHash": "da66eb5d3a39523229c64f75c3a08e41896ceeaac1d50fd8c3259ce4094815ef",
+      "checks": {
+        "meaning": "checked",
+        "terminology": "checked",
+        "mathematics": "not_applicable",
+        "code": "not_applicable",
+        "links": "checked"
+      }
+    },
+    "post/history-of-unicode-encoding/index.hi.md": {
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "189e520a5bc0d003cbb80cade44dc0625034260a85595fefdf370311a5196d4c",
+      "translationHash": "8e193fb349c7b23ee245c47e5fc3f9c6ac63ad6d46eabe5838f02b2ce0035e92",
+      "checks": {
+        "meaning": "checked",
+        "terminology": "checked",
+        "mathematics": "not_applicable",
+        "code": "not_applicable",
+        "links": "checked"
+      }
+    },
+    "post/history-of-unicode-encoding/index.id.md": {
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "189e520a5bc0d003cbb80cade44dc0625034260a85595fefdf370311a5196d4c",
+      "translationHash": "6ddf2611a49c651cd5b58d5cae2df5b06276a6a471dd3e6657c0171c72457e52",
+      "checks": {
+        "meaning": "checked",
+        "terminology": "checked",
+        "mathematics": "not_applicable",
+        "code": "not_applicable",
+        "links": "checked"
+      }
+    },
+    "post/history-of-unicode-encoding/index.ko.md": {
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "189e520a5bc0d003cbb80cade44dc0625034260a85595fefdf370311a5196d4c",
+      "translationHash": "45fb5c6b993004381c884b8622fd8c7a67fe9931ccf0f6114e531423f1bef4ab",
+      "checks": {
+        "meaning": "checked",
+        "terminology": "checked",
+        "mathematics": "not_applicable",
+        "code": "not_applicable",
+        "links": "checked"
+      }
+    },
+    "post/history-of-unicode-encoding/index.pt.md": {
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "189e520a5bc0d003cbb80cade44dc0625034260a85595fefdf370311a5196d4c",
+      "translationHash": "368dbfba1919a69b56fd8a401c166f96a7f9f072d94f276252a18017b2378f9c",
+      "checks": {
+        "meaning": "checked",
+        "terminology": "checked",
+        "mathematics": "not_applicable",
+        "code": "not_applicable",
+        "links": "checked"
+      }
+    },
+    "post/history-of-unicode-encoding/index.ru.md": {
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "189e520a5bc0d003cbb80cade44dc0625034260a85595fefdf370311a5196d4c",
+      "translationHash": "04180ecf270c3ae1c6dd26fe20420ccf953af218c51850ac2879b40eaf66f8d7",
+      "checks": {
+        "meaning": "checked",
+        "terminology": "checked",
+        "mathematics": "not_applicable",
+        "code": "not_applicable",
+        "links": "checked"
+      }
+    },
+    "post/history-of-unicode-encoding/index.th.md": {
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "189e520a5bc0d003cbb80cade44dc0625034260a85595fefdf370311a5196d4c",
+      "translationHash": "6abcbd0fcd8b9bb85aee52ae423f6b27d496de6d30c0efed008de5f98a7e1fcb",
+      "checks": {
+        "meaning": "checked",
+        "terminology": "checked",
+        "mathematics": "not_applicable",
+        "code": "not_applicable",
+        "links": "checked"
+      }
+    },
+    "post/history-of-unicode-encoding/index.zh-cn.md": {
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "189e520a5bc0d003cbb80cade44dc0625034260a85595fefdf370311a5196d4c",
+      "translationHash": "ae00e97d7df06d8315e5f32c76f5a40abc321ea770d4bdaaea527764273cd1e3",
+      "checks": {
+        "meaning": "checked",
+        "terminology": "checked",
+        "mathematics": "not_applicable",
+        "code": "not_applicable",
+        "links": "checked"
+      }
+    },
+    "post/history-of-unicode-encoding/index.zh-tw.md": {
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "189e520a5bc0d003cbb80cade44dc0625034260a85595fefdf370311a5196d4c",
+      "translationHash": "6e07f82f8d41153d9ab04bc3480138255498664f414f9f95918a27dec95284ca",
+      "checks": {
+        "meaning": "checked",
+        "terminology": "checked",
+        "mathematics": "not_applicable",
+        "code": "not_applicable",
+        "links": "checked"
+      }
+    }
+  },
+  "scope": {
+    "editions": 14,
+    "translations": 13,
+    "checks": [
+      "meaning",
+      "terminology",
+      "mathematics",
+      "code",
+      "links"
+    ],
+    "displayEquations": 0,
+    "executableCode": "not_applicable",
+    "mermaidDiagrams": 2,
+    "references": 8
+  },
+  "findings": [
+    "Confirmed Unicode range U+0000–U+10FFFF (1,114,112 code-space positions) and clarified this is not the assigned-character count.",
+    "Confirmed the 722-carrier-emoji historical set: 114 were present by Unicode 5.2, and 608 were added in Unicode 6.0 in 2010.",
+    "Confirmed JavaScript String.length counts UTF-16 code units; a ZWJ sequence may be one extended grapheme cluster despite multiple code points.",
+    "Corrected Arabic wording from a mistaken noun to the proper phrase for the decoding method; advanced that edition’s lastmod date."
+  ],
+  "sources": [
+    "Unicode FAQ UTF-8/UTF-16/UTF-32/BOM: https://www.unicode.org/faq/utf_bom.html",
+    "Rob Pike UTF-8 history: https://www.cl.cam.ac.uk/~mgk25/ucs/utf-8-history.txt",
+    "Unicode Technical Standard #51: https://unicode.org/reports/tr51/",
+    "Unicode Standard Annex #29: https://unicode.org/reports/tr29/",
+    "IETF RFC 3629: https://www.rfc-editor.org/rfc/rfc3629.html",
+    "MDN String.length: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/length"
+  ],
+  "build": {
+    "command": "hugo --contentDir .tmp/unicode-content-20261216/content --destination .tmp/unicode-content-20261216/public",
+    "hugoVersion": "v0.139.0 extended",
+    "exitCode": 0,
+    "generatedLocalizedArticlePages": 14,
+    "staticHtmlChecks": "All 14 article pages generated; the revised Arabic phrase appears in its rendered page and no replacement character was found.",
+    "notes": [
+      "Article-only staged build warns about absent search, archives and JSON home layouts.",
+      "Portuguese theme translation warnings remain.",
+      "No browser visual, assistive-technology or deployed-page review was performed."
+    ]
+  },
+  "integration": {
+    "status": "current_workspace_changes_pending_commit_and_push",
+    "note": "Arabic wording and refreshed review hashes are in C:\\work\\kenji.blog; not published."
+  },
+  "publication": {
+    "status": "not_published",
+    "postPublicationChecks": "Pending integration, release and deployment."
+  }
+}
