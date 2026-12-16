@@ -16,7 +16,7 @@ math: true
 draft: false
 ---
 
-## 1. Die Grenzen des Testens und die Unentscheidbarkeit: Warum 1.000.000 bestandene Tests nichts beweisen
+## 1. Grenzen des Testens und Unentscheidbarkeit: Warum 1.000.000 bestandene Tests allein die Korrektheit nicht beweisen
 
 ### 1.1 Dijkstras unsterblicher Leitsatz und die Explosion des Eingaberaums
 
@@ -27,6 +27,7 @@ In seinen 1970 veröffentlichten *Notes on Structured Programming* schrieb der T
 
 Selbst eine elementare Funktion `f(x, y)`, die lediglich zwei vorzeichenbehaftete 64-Bit-Ganzzahlen (`int64_t`) entgegennimmt, besitzt eine astronomische Anzahl möglicher Eingabepaare:
 
+Endliche Tests können eine Eigenschaft für einen endlichen Eingabebereich belegen, wenn alle Fälle geprüft werden. Eine bestandene, nicht vollständige Stichprobe beweist dagegen im Allgemeinen nicht die Korrektheit für alle Eingaben.
 $$N_{\text{inputs}} = 2^{64} \times 2^{64} = 2^{128} \approx 3{,}4028 \times 10^{38}$$
 
 Würde ein Supercomputer <strong>eine Milliarde ($10^9$) Tests pro Sekunde</strong> ausführen, dauerte der vollständige Test aller Eingaben rund <strong>$1{,}08 \times 10^{22}$ Jahre</strong> – das 780-Milliarden-Fache des Alters unseres Universums! Kommen dynamischer Heap-Speicher, Netzwerkverzögerungen und nichtdeterministische Thread-Verschränkungen (Interleavings) hinzu, können die Ausführungsräume je nach Modell und Annahmen unbeschränkt oder unendlich sein.
@@ -48,7 +49,7 @@ public static int binarySearch(int[] a, int key) {
 }
 ```
 
-Sobald die Summe `low + high` bei großen Arrays das Maximum einer vorzeichenbehafteten 32-Bit-Ganzzahl ($2^{31} - 1 = 2.147.483.647$) überschreitet, läuft die Addition im Zweierkomplement in eine negative Zahl über und löst sofort eine `ArrayIndexOutOfBoundsException` aus.
+Sobald die Summe `low + high` bei großen Arrays das Maximum einer vorzeichenbehafteten 32-Bit-Ganzzahl ($2^{31} - 1 = 2.147.483.647$) überschreitet, läuft die Addition im Zweierkomplement in eine negative Zahl über und löst sofort eine `ArrayIndexOutOfBoundsException` aus. [[Blochs Originalbericht von 2006]](https://research.google/blog/extra-extra-read-all-about-it-nearly-all-binary-searches-and-mergesorts-are-broken/)
 
 ### 1.2 Das Halteproblem von Turing (1936) und der Satz von Rice (1953)
 

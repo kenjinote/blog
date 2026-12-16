@@ -16,7 +16,7 @@ math: true
 draft: false
 ---
 
-## 1. Os limites dos testes e a barreira da indecidibilidade: por que passar em 1.000.000 de testes não prova nada
+## 1. Limites dos testes e indecidibilidade: por que passar em 1.000.000 de testes não basta para provar a correção
 
 ### 1.1 A máxima imortal de Dijkstra e a explosão combinatória
 
@@ -27,6 +27,7 @@ Em *Notes on Structured Programming*, publicado em 1970, o vencedor do Prêmio T
 
 Considere uma simples função pura `f(x, y)` que recebe dois inteiros com sinal de 64 bits (`int64_t`). O número total de pares de entrada possíveis é:
 
+Testes finitos podem demonstrar uma propriedade para um domínio de entrada finito se todos os casos forem verificados. Passar em uma amostra não exaustiva, porém, em geral não prova a correção para todas as entradas.
 $$N_{\text{inputs}} = 2^{64} \times 2^{64} = 2^{128} \approx 3,4028 \times 10^{38}$$
 
 Mesmo que um supercomputador executasse <strong>um bilhão ($10^9$) de testes por segundo</strong>, testar todas as entradas levaria cerca de <strong>$1,08 \times 10^{22}$ anos</strong> — 780 bilhões de vezes a idade do universo! Quando adicionamos alocação dinâmica de memória, pacotes de rede e entrelaçamentos (interleavings) não determinísticos de threads, o espaço de execuções pode ser ilimitado ou infinito, dependendo do modelo e das hipóteses.
@@ -48,7 +49,7 @@ public static int binarySearch(int[] a, int key) {
 }
 ```
 
-Quando a soma `low + high` ultrapassa o limite máximo de um inteiro de 32 bits ($2^{31} - 1 = 2.147.483.647$), ocorre um overflow em complemento de dois para um número negativo, disparando `ArrayIndexOutOfBoundsException`.
+Quando a soma `low + high` ultrapassa o limite máximo de um inteiro de 32 bits ($2^{31} - 1 = 2.147.483.647$), ocorre um overflow em complemento de dois para um número negativo, disparando `ArrayIndexOutOfBoundsException`. [[relato original de Bloch (2006)]](https://research.google/blog/extra-extra-read-all-about-it-nearly-all-binary-searches-and-mergesorts-are-broken/)
 
 ### 1.2 O Problema da Parada de Turing (1936) e o Teorema de Rice (1953)
 

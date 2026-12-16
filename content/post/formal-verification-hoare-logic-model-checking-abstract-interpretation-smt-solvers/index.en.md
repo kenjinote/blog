@@ -16,7 +16,7 @@ math: true
 draft: false
 ---
 
-## 1. The Limits of Testing and the Wall of Undecidability: Why Passing 1,000,000 Tests Proves Nothing
+## 1. The Limits of Testing and Undecidability: Why 1,000,000 Passing Tests Alone Do Not Prove Correctness
 
 ### 1.1 Dijkstra's Immortal Maxim and the Combinatorial Explosion of Input Spaces
 

@@ -16,7 +16,7 @@ math: true
 draft: false
 ---
 
-## 1. Los límites del testing y el muro de la indecidibilidad: por qué pasar 1.000.000 de pruebas no demuestra nada
+## 1. Límites de las pruebas e indecidibilidad: por qué 1.000.000 de pruebas superadas no bastan para demostrar la corrección
 
 ### 1.1 La máxima inmortal de Dijkstra y la explosión combinatoria
 
@@ -27,6 +27,7 @@ En sus *Notes on Structured Programming*, publicadas en 1970, el ganador del Pre
 
 Consideremos una función pura elemental `f(x, y)` que recibe dos enteros con signo de 64 bits (`int64_t`). El número total de entradas posibles es:
 
+Las pruebas finitas pueden demostrar una propiedad para un dominio de entrada finito si se comprueban todos sus casos. Superar una muestra no exhaustiva no demuestra, en general, la corrección para todas las entradas.
 $$N_{\text{inputs}} = 2^{64} \times 2^{64} = 2^{128} \approx 3,4028 \times 10^{38}$$
 
 Incluso con una supercomputadora capaz de ejecutar <strong>mil millones ($10^9$) de pruebas por segundo</strong>, probar todas las combinaciones llevaría <strong>$1,08 \times 10^{22}$ años</strong>, ¡unas 780 mil millones de veces la edad del universo! Si añadimos memoria dinámica, red e intercalaciones (interleavings) no deterministas de hilos concurrentes, el espacio de ejecuciones puede ser no acotado o infinito, según el modelo y sus supuestos.
@@ -48,7 +49,7 @@ public static int binarySearch(int[] a, int key) {
 }
 ```
 
-Cuando `low + high` supera el máximo de un entero con signo de 32 bits ($2^{31} - 1 = 2.147.483.647$), la suma se desborda hacia un valor negativo en complemento a dos y lanza `ArrayIndexOutOfBoundsException`.
+Cuando `low + high` supera el máximo de un entero con signo de 32 bits ($2^{31} - 1 = 2.147.483.647$), la suma se desborda hacia un valor negativo en complemento a dos y lanza `ArrayIndexOutOfBoundsException`. [[informe original de Bloch (2006)]](https://research.google/blog/extra-extra-read-all-about-it-nearly-all-binary-searches-and-mergesorts-are-broken/)
 
 ### 1.2 El problema de la parada de Turing (1936) y el teorema de Rice (1953)
 

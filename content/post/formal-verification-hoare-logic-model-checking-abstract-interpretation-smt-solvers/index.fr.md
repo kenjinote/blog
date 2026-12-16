@@ -16,7 +16,7 @@ math: true
 draft: false
 ---
 
-## 1. Les limites des tests et le mur de l'indécidabilité : pourquoi 1 000 000 de tests réussis ne prouvent rien
+## 1. Limites des tests et indécidabilité : pourquoi réussir 1 000 000 de tests ne suffit pas à prouver la correction
 
 ### 1.1 L'aphorisme immortel de Dijkstra et l'explosion combinatoire
 
@@ -27,6 +27,7 @@ Dans ses *Notes on Structured Programming*, publiées en 1970, le lauréat du pr
 
 Prenons une simple fonction pure `f(x, y)` acceptant deux entiers signés de 64 bits (`int64_t`). Le nombre total de paires d'entrées possibles est :
 
+Des tests finis peuvent établir une propriété sur un domaine d’entrée fini si tous les cas sont vérifiés. Réussir un échantillon non exhaustif ne prouve généralement pas la correction pour toutes les entrées.
 $$N_{\text{inputs}} = 2^{64} \times 2^{64} = 2^{128} \approx 3,4028 \times 10^{38}$$
 
 Même avec un supercalculateur testant <strong>un milliard ($10^9$) de cas par seconde</strong>, il faudrait environ <strong>$1,08 \times 10^{22}$ années</strong> — soit 780 milliards de fois l'âge de l'univers — pour épuiser toutes les entrées de cette unique fonction ! En présence d'allocations dynamiques sur le tas, de paquets réseau et d'entrelacements (interleavings) non déterministes de threads, l’espace des exécutions peut être non borné ou infini selon le modèle et ses hypothèses.
@@ -48,7 +49,7 @@ public static int binarySearch(int[] a, int key) {
 }
 ```
 
-Lorsque la somme `low + high` dépasse $2^{31} - 1 = 2\,147\,483\,647$, l'addition déborde en un nombre négatif en complément à deux, provoquant immédiatement une exception `ArrayIndexOutOfBoundsException`.
+Lorsque la somme `low + high` dépasse $2^{31} - 1 = 2\,147\,483\,647$, l'addition déborde en un nombre négatif en complément à deux, provoquant immédiatement une exception `ArrayIndexOutOfBoundsException`. [[rapport original de Bloch (2006)]](https://research.google/blog/extra-extra-read-all-about-it-nearly-all-binary-searches-and-mergesorts-are-broken/)
 
 ### 1.2 Le problème de l'arrêt de Turing (1936) et le théorème de Rice (1953)
 

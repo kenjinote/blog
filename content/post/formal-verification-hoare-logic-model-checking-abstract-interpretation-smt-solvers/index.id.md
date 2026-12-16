@@ -16,7 +16,7 @@ math: true
 draft: false
 ---
 
-## 1. Batas Pengujian (Testing) dan Dinding Ketidakpastian: Mengapa Lulus 1.000.000 Tes Tidak Membuktikan Apa Pun
+## 1. Batas pengujian dan ketakterputusan: mengapa 1.000.000 tes yang lolos saja tidak membuktikan kebenaran program
 
 ### 1.1 Maksim Abadi Dijkstra dan Ledakan Kombinatorial Ruang Input
 
@@ -27,6 +27,7 @@ Dalam *Notes on Structured Programming* yang terbit pada 1970, peraih Turing Awa
 
 Bayangkan sebuah fungsi murni sederhana `f(x, y)` yang menerima dua bilangan bulat bertanda 64-bit (`int64_t`). Jumlah total pasangan input yang mungkin adalah:
 
+Pengujian terbatas dapat membuktikan suatu properti pada domain masukan yang terbatas jika semua kasus di dalamnya diperiksa. Namun, lolosnya sampel yang tidak menyeluruh umumnya tidak membuktikan kebenaran program untuk semua masukan.
 $$N_{\text{inputs}} = 2^{64} \times 2^{64} = 2^{128} \approx 3,4028 \times 10^{38}$$
 
 Bahkan jika sebuah superkomputer mengeksekusi <strong>satu miliar ($10^9$) kasus uji per detik</strong>, waktu yang dibutuhkan untuk menguji seluruh kombinasi input adalah sekitar <strong>$1,08 \times 10^{22}$ tahun</strong> — 780 miliar kali usia alam semesta! Dengan memori heap dinamis, paket jaringan, dan penjadwalan multithread non-deterministik (interleaving), ruang eksekusi dapat tak berbatas atau tak hingga, bergantung pada model dan asumsinya.
@@ -48,7 +49,7 @@ public static int binarySearch(int[] a, int key) {
 }
 ```
 
-Ketika ukuran array sangat besar sehingga `low + high` melampaui batas maksimum integer 32-bit ($2^{31} - 1 = 2.147.483.647$), penjumlahan tersebut meluap (overflow) menjadi bilangan negatif dan langsung memicu `ArrayIndexOutOfBoundsException`.
+Ketika ukuran array sangat besar sehingga `low + high` melampaui batas maksimum integer 32-bit ($2^{31} - 1 = 2.147.483.647$), penjumlahan tersebut meluap (overflow) menjadi bilangan negatif dan langsung memicu `ArrayIndexOutOfBoundsException`. [[laporan asli Bloch tahun 2006]](https://research.google/blog/extra-extra-read-all-about-it-nearly-all-binary-searches-and-mergesorts-are-broken/)
 
 ### 1.2 Masalah Pemberhentian Turing (1936) dan Teorema Rice (1953)
 
