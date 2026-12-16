@@ -15,9 +15,11 @@
     "Section 4 detailed Black/Jones setup and actual-sequence argument in JA/EN: changed the categorical “all possible scenarios” and “proof” language to describe Frankfurt’s intended inference and record that both the exclusion of alternatives and responsibility judgment are disputed.",
     "Section 4 classical compatibilism: revised Hume/necessity/character summaries in all 13 editions to distinguish Hume’s argument from an uncontested general thesis and cited the SEP’s competing interpretations. In JA/EN, checked and revised the historical framing of conditional analyses (including Hume/Ayer/Moore), the representative conditional, objections involving compulsion, and the limits of external-constraint accounts against the SEP Compatibilism entry.",
     "Section 4 PAP historical framing in JA, EN, DE, KO, ZH-CN, and ZH-TW: replaced the unsupported universal two-millennia claim with SEP’s qualified account of broad but non-universal historical support and common use as a premise in free-will/determinism debates until the mid-twentieth century.",
-    "Section 4 detailed PAP/Frankfurt Black/Jones passage: in JA/EN, clarified that the chip-and-signal scenario is a schematic variant rather than a verbatim reconstruction, separated it from Frankfurt’s hierarchical Mesh theory, and stated Frankfurt’s intended responsibility inference while retaining the dispute over excluding alternatives and responsibility. The corresponding detailed-passage alignment in the other 11 translations remains pending; their summaries/diagrams retain only the previously reviewed caveats."
+    "Section 4 detailed PAP/Frankfurt Black/Jones passage: in JA/EN, clarified that the chip-and-signal scenario is a schematic variant rather than a verbatim reconstruction, separated it from Frankfurt’s hierarchical Mesh theory, and stated Frankfurt’s intended responsibility inference while retaining the dispute over excluding alternatives and responsibility. The corresponding detailed-passage alignment in the other 11 translations remains pending; their summaries/diagrams retain only the previously reviewed caveats.",
+    "Section 5 philosophical pillars in JA/EN: distinguished Frankfurt’s hierarchical account of freedom of the will from a settled verdict on moral responsibility; separated Pereboom’s Four-Case Argument from related manipulation arguments; qualified Fischer–Ravizza’s regular receptivity, weak reactivity, and ownership conditions; narrowed Strawson’s claims about the reactive attitudes; and described Dennett’s determinism/fatalism distinction as a compatibilist argument. Cited current SEP overviews. Other translations have not yet been aligned to these detailed revisions."
   ],
   "pending": [
+    "Align the revised section 5 philosophical-pillar claims with the other 11 translations; only JA/EN detailed passages were checked.",
     "Continue section 4 review: audit the remaining classical arguments, Locke example, and other Black/Jones claims across every existing edition, plus remaining equations, diagrams, and links.",
     "Native-speaker and subject-matter expert review.",
     "Browser visual/accessibility review of math and Mermaid rendering.",
@@ -31,11 +33,11 @@
     "The dilemma-defense/Pereboom passage was directly audited only in Japanese and English, the editions containing the detailed exposition. Other editions are abbreviated and still need a full comparison of their own section 4 content. This AI review is not native-speaker or expert sign-off.",
     "The classical compatibilism review covered the selected Hume summary in all 13 editions and the detailed conditional-analysis discussion in JA/EN only. Other historical claims and examples in section 4 remain unaudited; no native-speaker/expert sign-off has been obtained."
   ],
-  "sourceHash": "a4771211f19205b4900ec15fcb5df78184696c9914568b773711500d2125251e",
+  "sourceHash": "b764e9e522482ac003efe4260cfa9505f56ee210cb7b8f7cad72db910452dcfa",
   "translationHashes": {
     "index.ar.md": "804b1cd95174f66cbad2af88ae5dc97b5bffee6539cded072d0c6d8231970a0f",
     "index.de.md": "a944d17326167db830c18b78c65b87f26fb321f02d90dc8f08cde205bf053818",
-    "index.en.md": "7c6b2854c16dc3ac5e4f47f6f742bab49698783bc4938e88d912705f9c808a24",
+    "index.en.md": "9b778f5095b6caeb28ff9b570d444d241ef6f28be916470970fa3947820c953a",
     "index.es.md": "25a712724d7e4b5a663758ecf472ac5ca89869643b1332b34b72fa904173bcbf",
     "index.fr.md": "7469fbed1e1b8e0ec3c2f8c76e483093871ccb3ee9af2cb8d421eab6417e5c14",
     "index.hi.md": "b309ba4fcb70743a70b2087fb00c4680fa54b55325eda90f2c93cfce4cc5f03d",
