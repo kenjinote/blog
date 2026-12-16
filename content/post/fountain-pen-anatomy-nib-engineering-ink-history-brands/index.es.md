@@ -92,9 +92,7 @@ Las etiquetas EF, F, M y B no siguen un estándar idéntico entre fabricantes y 
 ---
 
 ## 5. Arquitectura mecanica de los sistemas de carga de tinta
-
-A lo largo de decadas se concibieron multiples soluciones para repostar y albergar tinta con eficacia y limpieza.
-
+A lo largo del tiempo se han desarrollado distintos mecanismos para llenar de tinta el depósito de las plumas estilográficas.
 
 ### 5.1 Funcionamiento de los sistemas de pistón
 

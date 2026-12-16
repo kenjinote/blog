@@ -92,9 +92,7 @@ Width labels such as EF, F, M, and B are not fully standardized across manufactu
 ---
 
 ## 5. Mechanical Architecture of Ink Filling Systems
-
-Over a century of development, diverse filling mechanisms were created to transport liquid into the reservoir safely and efficiently.
-
+Fountain pens have used various methods to draw ink into their reservoirs over time.
 
 ### 5.1 How piston fillers work
 

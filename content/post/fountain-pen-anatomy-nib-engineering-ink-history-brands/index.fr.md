@@ -92,9 +92,7 @@ Les indications EF, F, M et B ne sont pas entièrement normalisées entre fabric
 ---
 
 ## 5. Architecture mecanique des systemes de remplissage d'encre
-
-Plus d'un siècle d'inventions a engendre des procedes ingenieux pour aspirer et conserver le liquide dans le corps de l'instrument.
-
+Au fil du temps, différents mécanismes ont été conçus pour remplir le réservoir des stylos-plume.
 
 ### 5.1 Fonctionnement des stylos à piston
 
@@ -140,7 +138,7 @@ Suivez les consignes de nettoyage propres au stylo et à l’encre. Pilot recomm
 
 ### 6.3 Physique et ingenierie des papiers pour plume : Tomoe River et papier Foolscap
 
-Tomoe River FP existe en un grammage de 52 g/m². La faible grammage ne détermine pas à elle seule le comportement à l’écriture : transparence, traversée de l’encre et effilochage dépendent de la version du papier, de l’encre et du stylo. « Foolscap » a désigné historiquement des noms et formats de papier ; les produits actuels portant ce nom varient selon le fabricant. Tsubame Note présente son « Tsubame Neutral Foolscap » comme un papier d’écriture sans colorants fluorescents. Voir la [fiche produit Tomoe River FP de SAKAE Technical Paper](https://www.sakaetp.co.jp/pdf/2025_11.pdf) et les [informations papier de Tsubame Note](https://www.tsubamenote.co.jp/).
+Tomoe River FP existe en un grammage de 52 g/m². Le faible grammage ne détermine pas à lui seul le comportement à l’écriture : transparence, traversée de l’encre et effilochage dépendent de la version du papier, de l’encre et du stylo. « Foolscap » a désigné historiquement des noms et formats de papier ; les produits actuels portant ce nom varient selon le fabricant. Tsubame Note présente son « Tsubame Neutral Foolscap » comme un papier d’écriture sans colorants fluorescents. Voir la [fiche produit Tomoe River FP de SAKAE Technical Paper](https://www.sakaetp.co.jp/pdf/2025_11.pdf) et les [informations papier de Tsubame Note](https://www.tsubamenote.co.jp/).
 
 ---
 

@@ -92,9 +92,7 @@ As indicações EF, F, M e B não são totalmente padronizadas entre fabricantes
 ---
 
 ## 5. Arquitetura mecanica dos sistemas de abastecimento de tinta
-
-Mais de cem anos de experimentacao suscitaram uma rica variedade de engenhos para carregar e estocar o liquido no interior do corpo.
-
+Ao longo do tempo, foram desenvolvidos diversos mecanismos para levar tinta ao reservatório das canetas-tinteiro.
 
 ### 5.1 Como funcionam as canetas de pistão
 

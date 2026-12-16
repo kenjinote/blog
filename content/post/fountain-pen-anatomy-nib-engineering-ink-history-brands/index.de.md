@@ -92,9 +92,7 @@ Breitenangaben wie EF, F, M und B sind hersteller- und modellübergreifend nicht
 ---
 
 ## 5. Mechanische Konstruktion der Tintenfuellsysteme
-
-Im Laufe von ueber hundert Jahren wurden unterschiedliche Verfahren ersonnen, um Tinte sauber und verlustfrei aufzunehmen.
-
+Im Laufe der Zeit wurden verschiedene Mechanismen entwickelt, um Tinte in den Füllhalter zu füllen.
 
 ### 5.1 Funktionsweise von Kolbenfüllern
 

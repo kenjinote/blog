@@ -92,9 +92,7 @@ Label lebar seperti EF, F, M, dan B tidak sepenuhnya seragam di antara produsen 
 ---
 
 ## 5. Arsitektur Mekanis Sistem Pengisian Tinta
-
-Sepanjang sejarah evolusi pena bulu, beragam mekanisme mekanis canggih diciptakan untuk menyedot dan menampung tinta cair dengan aman.
-
+Seiring waktu, berbagai mekanisme dikembangkan untuk mengisi tinta ke dalam reservoir pena.
 
 ### 5.1 Cara kerja pena piston
 
