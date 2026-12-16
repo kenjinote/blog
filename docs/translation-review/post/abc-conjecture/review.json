@@ -1,0 +1,468 @@
+{
+  "version": 1,
+  "article": "post/abc-conjecture",
+  "reviewer": "Codex (AI)",
+  "reviewedAt": "2026-12-13",
+  "source": "post/abc-conjecture/index.md",
+  "sourceHash": "d6d4f96368db3a429fdf7ce0d1b77f2891515e0343550837409217cf5b44833b",
+  "translations": [
+    "en",
+    "ar",
+    "de",
+    "es",
+    "fr",
+    "hi",
+    "id",
+    "ko",
+    "pt",
+    "ru",
+    "zh-cn",
+    "zh-tw"
+  ],
+  "reviews": {
+    "post/abc-conjecture/index.en.md": {
+      "source": "post/abc-conjecture/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "d6d4f96368db3a429fdf7ce0d1b77f2891515e0343550837409217cf5b44833b",
+      "translationHash": "549149ead27f3ec99df9ec9a3e33585375cef6320f2bbb8bccf4a205e61d80b1",
+      "reviewKind": "ai",
+      "summary": "Reviewed the full translation against the current Japanese source, including meaning, terminology, mathematical formulas, code-like notation and references. Added a dated account of the 2026-12-07 announcement, separating the announced claim from the statement-only archive and the unresolved IUT dispute.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared each section with the Japanese source: ABC inequality, IUT publication and dispute, conditional implication to Fermat, and the December 2026 announcement. The new section distinguishes the claim from what the released archive establishes."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked terminology for radical, pairwise coprimality, number fields, IUT/PRIMS, theorem statements and proof placeholders. Names and dates are retained."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked formulas and surrounding claims. Each translation preserves the ABC inequality and Fermat implication; inline segmentation varies by language."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No code blocks are present. The inline Lean sorry placeholder is correctly described as standing in place of a proof."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared seven external destinations across all locales, including the two December 2026 sources and five existing references. The Waterloo analysis was opened. The archive URL itself was not retrievable through the browser; archive claims are attributed to the independent analysis."
+        }
+      },
+      "limitations": [
+        "AI review; no native-speaker human review is recorded.",
+        "No independent mathematical proof-check was performed.",
+        "The linked Lean archive could not be opened directly in the browser; its statement-only contents are described using Michael Rubinstein’s independent University of Waterloo account.",
+        "Site build, publication and post-publication checks remain pending."
+      ]
+    },
+    "post/abc-conjecture/index.ar.md": {
+      "source": "post/abc-conjecture/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "d6d4f96368db3a429fdf7ce0d1b77f2891515e0343550837409217cf5b44833b",
+      "translationHash": "c04c044d9cd79788172620553b8e9fc521881079ad404e83cb1abf0f4c9d9cd9",
+      "reviewKind": "ai",
+      "summary": "Reviewed the full translation against the current Japanese source, including meaning, terminology, mathematical formulas, code-like notation and references. Added a dated account of the 2026-12-07 announcement, separating the announced claim from the statement-only archive and the unresolved IUT dispute.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared each section with the Japanese source: ABC inequality, IUT publication and dispute, conditional implication to Fermat, and the December 2026 announcement. The new section distinguishes the claim from what the released archive establishes."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked terminology for radical, pairwise coprimality, number fields, IUT/PRIMS, theorem statements and proof placeholders. Names and dates are retained."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked formulas and surrounding claims. Each translation preserves the ABC inequality and Fermat implication; inline segmentation varies by language."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No code blocks are present. The inline Lean sorry placeholder is correctly described as standing in place of a proof."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared seven external destinations across all locales, including the two December 2026 sources and five existing references. The Waterloo analysis was opened. The archive URL itself was not retrievable through the browser; archive claims are attributed to the independent analysis."
+        }
+      },
+      "limitations": [
+        "AI review; no native-speaker human review is recorded.",
+        "No independent mathematical proof-check was performed.",
+        "The linked Lean archive could not be opened directly in the browser; its statement-only contents are described using Michael Rubinstein’s independent University of Waterloo account.",
+        "Site build, publication and post-publication checks remain pending."
+      ]
+    },
+    "post/abc-conjecture/index.de.md": {
+      "source": "post/abc-conjecture/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "d6d4f96368db3a429fdf7ce0d1b77f2891515e0343550837409217cf5b44833b",
+      "translationHash": "bb7d71b07771aef6b17e46e46043038027bf6c366fae49298f5d933cf59123dd",
+      "reviewKind": "ai",
+      "summary": "Reviewed the full translation against the current Japanese source, including meaning, terminology, mathematical formulas, code-like notation and references. Added a dated account of the 2026-12-07 announcement, separating the announced claim from the statement-only archive and the unresolved IUT dispute.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared each section with the Japanese source: ABC inequality, IUT publication and dispute, conditional implication to Fermat, and the December 2026 announcement. The new section distinguishes the claim from what the released archive establishes."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked terminology for radical, pairwise coprimality, number fields, IUT/PRIMS, theorem statements and proof placeholders. Names and dates are retained."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked formulas and surrounding claims. Each translation preserves the ABC inequality and Fermat implication; inline segmentation varies by language."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No code blocks are present. The inline Lean sorry placeholder is correctly described as standing in place of a proof."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared seven external destinations across all locales, including the two December 2026 sources and five existing references. The Waterloo analysis was opened. The archive URL itself was not retrievable through the browser; archive claims are attributed to the independent analysis."
+        }
+      },
+      "limitations": [
+        "AI review; no native-speaker human review is recorded.",
+        "No independent mathematical proof-check was performed.",
+        "The linked Lean archive could not be opened directly in the browser; its statement-only contents are described using Michael Rubinstein’s independent University of Waterloo account.",
+        "Site build, publication and post-publication checks remain pending."
+      ]
+    },
+    "post/abc-conjecture/index.es.md": {
+      "source": "post/abc-conjecture/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "d6d4f96368db3a429fdf7ce0d1b77f2891515e0343550837409217cf5b44833b",
+      "translationHash": "885edc0339c2a01afb04f92cb73ef15116904227c1abe23d16709ede1463dddf",
+      "reviewKind": "ai",
+      "summary": "Reviewed the full translation against the current Japanese source, including meaning, terminology, mathematical formulas, code-like notation and references. Added a dated account of the 2026-12-07 announcement, separating the announced claim from the statement-only archive and the unresolved IUT dispute.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared each section with the Japanese source: ABC inequality, IUT publication and dispute, conditional implication to Fermat, and the December 2026 announcement. The new section distinguishes the claim from what the released archive establishes."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked terminology for radical, pairwise coprimality, number fields, IUT/PRIMS, theorem statements and proof placeholders. Names and dates are retained."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked formulas and surrounding claims. Each translation preserves the ABC inequality and Fermat implication; inline segmentation varies by language."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No code blocks are present. The inline Lean sorry placeholder is correctly described as standing in place of a proof."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared seven external destinations across all locales, including the two December 2026 sources and five existing references. The Waterloo analysis was opened. The archive URL itself was not retrievable through the browser; archive claims are attributed to the independent analysis."
+        }
+      },
+      "limitations": [
+        "AI review; no native-speaker human review is recorded.",
+        "No independent mathematical proof-check was performed.",
+        "The linked Lean archive could not be opened directly in the browser; its statement-only contents are described using Michael Rubinstein’s independent University of Waterloo account.",
+        "Site build, publication and post-publication checks remain pending."
+      ]
+    },
+    "post/abc-conjecture/index.fr.md": {
+      "source": "post/abc-conjecture/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "d6d4f96368db3a429fdf7ce0d1b77f2891515e0343550837409217cf5b44833b",
+      "translationHash": "18964f5f4bf8bbb35bd35a35a4907ac97971217792c2eec901f9c02813c4e9cb",
+      "reviewKind": "ai",
+      "summary": "Reviewed the full translation against the current Japanese source, including meaning, terminology, mathematical formulas, code-like notation and references. Added a dated account of the 2026-12-07 announcement, separating the announced claim from the statement-only archive and the unresolved IUT dispute.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared each section with the Japanese source: ABC inequality, IUT publication and dispute, conditional implication to Fermat, and the December 2026 announcement. The new section distinguishes the claim from what the released archive establishes."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked terminology for radical, pairwise coprimality, number fields, IUT/PRIMS, theorem statements and proof placeholders. Names and dates are retained."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked formulas and surrounding claims. Each translation preserves the ABC inequality and Fermat implication; inline segmentation varies by language."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No code blocks are present. The inline Lean sorry placeholder is correctly described as standing in place of a proof."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared seven external destinations across all locales, including the two December 2026 sources and five existing references. The Waterloo analysis was opened. The archive URL itself was not retrievable through the browser; archive claims are attributed to the independent analysis."
+        }
+      },
+      "limitations": [
+        "AI review; no native-speaker human review is recorded.",
+        "No independent mathematical proof-check was performed.",
+        "The linked Lean archive could not be opened directly in the browser; its statement-only contents are described using Michael Rubinstein’s independent University of Waterloo account.",
+        "Site build, publication and post-publication checks remain pending."
+      ]
+    },
+    "post/abc-conjecture/index.hi.md": {
+      "source": "post/abc-conjecture/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "d6d4f96368db3a429fdf7ce0d1b77f2891515e0343550837409217cf5b44833b",
+      "translationHash": "ea5d8e7f99c58b6800be120f016d88c09667a4ccccd0f4dc89756356c47962b4",
+      "reviewKind": "ai",
+      "summary": "Reviewed the full translation against the current Japanese source, including meaning, terminology, mathematical formulas, code-like notation and references. Added a dated account of the 2026-12-07 announcement, separating the announced claim from the statement-only archive and the unresolved IUT dispute.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared each section with the Japanese source: ABC inequality, IUT publication and dispute, conditional implication to Fermat, and the December 2026 announcement. The new section distinguishes the claim from what the released archive establishes."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked terminology for radical, pairwise coprimality, number fields, IUT/PRIMS, theorem statements and proof placeholders. Names and dates are retained."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked formulas and surrounding claims. Each translation preserves the ABC inequality and Fermat implication; inline segmentation varies by language."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No code blocks are present. The inline Lean sorry placeholder is correctly described as standing in place of a proof."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared seven external destinations across all locales, including the two December 2026 sources and five existing references. The Waterloo analysis was opened. The archive URL itself was not retrievable through the browser; archive claims are attributed to the independent analysis."
+        }
+      },
+      "limitations": [
+        "AI review; no native-speaker human review is recorded.",
+        "No independent mathematical proof-check was performed.",
+        "The linked Lean archive could not be opened directly in the browser; its statement-only contents are described using Michael Rubinstein’s independent University of Waterloo account.",
+        "Site build, publication and post-publication checks remain pending."
+      ]
+    },
+    "post/abc-conjecture/index.id.md": {
+      "source": "post/abc-conjecture/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "d6d4f96368db3a429fdf7ce0d1b77f2891515e0343550837409217cf5b44833b",
+      "translationHash": "aebc3854c3dfb2121fc85ae6b9ad2f9d103f826a4e7d7079da257390e9e5d90b",
+      "reviewKind": "ai",
+      "summary": "Reviewed the full translation against the current Japanese source, including meaning, terminology, mathematical formulas, code-like notation and references. Added a dated account of the 2026-12-07 announcement, separating the announced claim from the statement-only archive and the unresolved IUT dispute.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared each section with the Japanese source: ABC inequality, IUT publication and dispute, conditional implication to Fermat, and the December 2026 announcement. The new section distinguishes the claim from what the released archive establishes."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked terminology for radical, pairwise coprimality, number fields, IUT/PRIMS, theorem statements and proof placeholders. Names and dates are retained."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked formulas and surrounding claims. Each translation preserves the ABC inequality and Fermat implication; inline segmentation varies by language."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No code blocks are present. The inline Lean sorry placeholder is correctly described as standing in place of a proof."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared seven external destinations across all locales, including the two December 2026 sources and five existing references. The Waterloo analysis was opened. The archive URL itself was not retrievable through the browser; archive claims are attributed to the independent analysis."
+        }
+      },
+      "limitations": [
+        "AI review; no native-speaker human review is recorded.",
+        "No independent mathematical proof-check was performed.",
+        "The linked Lean archive could not be opened directly in the browser; its statement-only contents are described using Michael Rubinstein’s independent University of Waterloo account.",
+        "Site build, publication and post-publication checks remain pending."
+      ]
+    },
+    "post/abc-conjecture/index.ko.md": {
+      "source": "post/abc-conjecture/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "d6d4f96368db3a429fdf7ce0d1b77f2891515e0343550837409217cf5b44833b",
+      "translationHash": "e7974728a4b9f33ab7bb08ab536ba97fed1648aff4ad5df524a440433b47fe61",
+      "reviewKind": "ai",
+      "summary": "Reviewed the full translation against the current Japanese source, including meaning, terminology, mathematical formulas, code-like notation and references. Added a dated account of the 2026-12-07 announcement, separating the announced claim from the statement-only archive and the unresolved IUT dispute.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared each section with the Japanese source: ABC inequality, IUT publication and dispute, conditional implication to Fermat, and the December 2026 announcement. The new section distinguishes the claim from what the released archive establishes."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked terminology for radical, pairwise coprimality, number fields, IUT/PRIMS, theorem statements and proof placeholders. Names and dates are retained."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked formulas and surrounding claims. Each translation preserves the ABC inequality and Fermat implication; inline segmentation varies by language."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No code blocks are present. The inline Lean sorry placeholder is correctly described as standing in place of a proof."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared seven external destinations across all locales, including the two December 2026 sources and five existing references. The Waterloo analysis was opened. The archive URL itself was not retrievable through the browser; archive claims are attributed to the independent analysis."
+        }
+      },
+      "limitations": [
+        "AI review; no native-speaker human review is recorded.",
+        "No independent mathematical proof-check was performed.",
+        "The linked Lean archive could not be opened directly in the browser; its statement-only contents are described using Michael Rubinstein’s independent University of Waterloo account.",
+        "Site build, publication and post-publication checks remain pending."
+      ]
+    },
+    "post/abc-conjecture/index.pt.md": {
+      "source": "post/abc-conjecture/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "d6d4f96368db3a429fdf7ce0d1b77f2891515e0343550837409217cf5b44833b",
+      "translationHash": "e05bc48cff776b3872a7e5d22a9404c22dd6575118fa53d5c51e0e44720cb41b",
+      "reviewKind": "ai",
+      "summary": "Reviewed the full translation against the current Japanese source, including meaning, terminology, mathematical formulas, code-like notation and references. Added a dated account of the 2026-12-07 announcement, separating the announced claim from the statement-only archive and the unresolved IUT dispute.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared each section with the Japanese source: ABC inequality, IUT publication and dispute, conditional implication to Fermat, and the December 2026 announcement. The new section distinguishes the claim from what the released archive establishes."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked terminology for radical, pairwise coprimality, number fields, IUT/PRIMS, theorem statements and proof placeholders. Names and dates are retained."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked formulas and surrounding claims. Each translation preserves the ABC inequality and Fermat implication; inline segmentation varies by language."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No code blocks are present. The inline Lean sorry placeholder is correctly described as standing in place of a proof."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared seven external destinations across all locales, including the two December 2026 sources and five existing references. The Waterloo analysis was opened. The archive URL itself was not retrievable through the browser; archive claims are attributed to the independent analysis."
+        }
+      },
+      "limitations": [
+        "AI review; no native-speaker human review is recorded.",
+        "No independent mathematical proof-check was performed.",
+        "The linked Lean archive could not be opened directly in the browser; its statement-only contents are described using Michael Rubinstein’s independent University of Waterloo account.",
+        "Site build, publication and post-publication checks remain pending."
+      ]
+    },
+    "post/abc-conjecture/index.ru.md": {
+      "source": "post/abc-conjecture/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "d6d4f96368db3a429fdf7ce0d1b77f2891515e0343550837409217cf5b44833b",
+      "translationHash": "59c916e5afc583f1a0a119657778cf6d5cb252e4e65ed6e243600467f31b37c0",
+      "reviewKind": "ai",
+      "summary": "Reviewed the full translation against the current Japanese source, including meaning, terminology, mathematical formulas, code-like notation and references. Added a dated account of the 2026-12-07 announcement, separating the announced claim from the statement-only archive and the unresolved IUT dispute.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared each section with the Japanese source: ABC inequality, IUT publication and dispute, conditional implication to Fermat, and the December 2026 announcement. The new section distinguishes the claim from what the released archive establishes."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked terminology for radical, pairwise coprimality, number fields, IUT/PRIMS, theorem statements and proof placeholders. Names and dates are retained."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked formulas and surrounding claims. Each translation preserves the ABC inequality and Fermat implication; inline segmentation varies by language."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No code blocks are present. The inline Lean sorry placeholder is correctly described as standing in place of a proof."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared seven external destinations across all locales, including the two December 2026 sources and five existing references. The Waterloo analysis was opened. The archive URL itself was not retrievable through the browser; archive claims are attributed to the independent analysis."
+        }
+      },
+      "limitations": [
+        "AI review; no native-speaker human review is recorded.",
+        "No independent mathematical proof-check was performed.",
+        "The linked Lean archive could not be opened directly in the browser; its statement-only contents are described using Michael Rubinstein’s independent University of Waterloo account.",
+        "Site build, publication and post-publication checks remain pending."
+      ]
+    },
+    "post/abc-conjecture/index.zh-cn.md": {
+      "source": "post/abc-conjecture/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "d6d4f96368db3a429fdf7ce0d1b77f2891515e0343550837409217cf5b44833b",
+      "translationHash": "880d8e62cbd0c3803a30e5401cf35810794a9c80af63269ffecd17b834b3db23",
+      "reviewKind": "ai",
+      "summary": "Reviewed the full translation against the current Japanese source, including meaning, terminology, mathematical formulas, code-like notation and references. Added a dated account of the 2026-12-07 announcement, separating the announced claim from the statement-only archive and the unresolved IUT dispute.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared each section with the Japanese source: ABC inequality, IUT publication and dispute, conditional implication to Fermat, and the December 2026 announcement. The new section distinguishes the claim from what the released archive establishes."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked terminology for radical, pairwise coprimality, number fields, IUT/PRIMS, theorem statements and proof placeholders. Names and dates are retained."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked formulas and surrounding claims. Each translation preserves the ABC inequality and Fermat implication; inline segmentation varies by language."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No code blocks are present. The inline Lean sorry placeholder is correctly described as standing in place of a proof."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared seven external destinations across all locales, including the two December 2026 sources and five existing references. The Waterloo analysis was opened. The archive URL itself was not retrievable through the browser; archive claims are attributed to the independent analysis."
+        }
+      },
+      "limitations": [
+        "AI review; no native-speaker human review is recorded.",
+        "No independent mathematical proof-check was performed.",
+        "The linked Lean archive could not be opened directly in the browser; its statement-only contents are described using Michael Rubinstein’s independent University of Waterloo account.",
+        "Site build, publication and post-publication checks remain pending."
+      ]
+    },
+    "post/abc-conjecture/index.zh-tw.md": {
+      "source": "post/abc-conjecture/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "d6d4f96368db3a429fdf7ce0d1b77f2891515e0343550837409217cf5b44833b",
+      "translationHash": "643fd879cdc842a1d3ecf7ff05d779c52869f1cc6d3eebb16d2ed587867d23bf",
+      "reviewKind": "ai",
+      "summary": "Reviewed the full translation against the current Japanese source, including meaning, terminology, mathematical formulas, code-like notation and references. Added a dated account of the 2026-12-07 announcement, separating the announced claim from the statement-only archive and the unresolved IUT dispute.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared each section with the Japanese source: ABC inequality, IUT publication and dispute, conditional implication to Fermat, and the December 2026 announcement. The new section distinguishes the claim from what the released archive establishes."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked terminology for radical, pairwise coprimality, number fields, IUT/PRIMS, theorem statements and proof placeholders. Names and dates are retained."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked formulas and surrounding claims. Each translation preserves the ABC inequality and Fermat implication; inline segmentation varies by language."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No code blocks are present. The inline Lean sorry placeholder is correctly described as standing in place of a proof."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared seven external destinations across all locales, including the two December 2026 sources and five existing references. The Waterloo analysis was opened. The archive URL itself was not retrievable through the browser; archive claims are attributed to the independent analysis."
+        }
+      },
+      "limitations": [
+        "AI review; no native-speaker human review is recorded.",
+        "No independent mathematical proof-check was performed.",
+        "The linked Lean archive could not be opened directly in the browser; its statement-only contents are described using Michael Rubinstein’s independent University of Waterloo account.",
+        "Site build, publication and post-publication checks remain pending."
+      ]
+    }
+  }
+}

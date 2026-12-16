@@ -25,9 +25,10 @@ Em *Notes on Structured Programming*, publicado em 1970, o vencedor do Prêmio T
 > <strong>"Program testing can be used to show the presence of bugs, but never to show their absence!"</strong>
 > (O teste de programas pode ser usado para mostrar a presença de bugs, mas nunca para mostrar a sua ausência!)
 
+Testes finitos podem demonstrar uma propriedade para um domínio de entrada finito se todos os casos forem verificados. Passar em uma amostra não exaustiva, porém, em geral não prova a correção para todas as entradas.
+
 Considere uma simples função pura `f(x, y)` que recebe dois inteiros com sinal de 64 bits (`int64_t`). O número total de pares de entrada possíveis é:
 
-Testes finitos podem demonstrar uma propriedade para um domínio de entrada finito se todos os casos forem verificados. Passar em uma amostra não exaustiva, porém, em geral não prova a correção para todas as entradas.
 $$N_{\text{inputs}} = 2^{64} \times 2^{64} = 2^{128} \approx 3,4028 \times 10^{38}$$
 
 Mesmo que um supercomputador executasse <strong>um bilhão ($10^9$) de testes por segundo</strong>, testar todas as entradas levaria cerca de <strong>$1,08 \times 10^{22}$ anos</strong> — 780 bilhões de vezes a idade do universo! Quando adicionamos alocação dinâmica de memória, pacotes de rede e entrelaçamentos (interleavings) não determinísticos de threads, o espaço de execuções pode ser ilimitado ou infinito, dependendo do modelo e das hipóteses.
@@ -49,7 +50,7 @@ public static int binarySearch(int[] a, int key) {
 }
 ```
 
-Quando a soma `low + high` ultrapassa o limite máximo de um inteiro de 32 bits ($2^{31} - 1 = 2.147.483.647$), ocorre um overflow em complemento de dois para um número negativo, disparando `ArrayIndexOutOfBoundsException`. [[relato original de Bloch (2006)]](https://research.google/blog/extra-extra-read-all-about-it-nearly-all-binary-searches-and-mergesorts-are-broken/)
+Quando a soma `low + high` ultrapassa o limite de um inteiro com sinal de 32 bits ($2^{31} - 1 = 2.147.483.647$), o Java faz o resultado da soma retornar a um valor negativo em complemento de dois; a adição em si não lança uma exceção. Porém, esse `mid` negativo pode fazer o acesso `a[mid]` lançar `ArrayIndexOutOfBoundsException`. [[relato original de Bloch (2006)]](https://research.google/blog/extra-extra-read-all-about-it-nearly-all-binary-searches-and-mergesorts-are-broken/) ([Especificação da Linguagem Java, §4.2.2](https://docs.oracle.com/javase/specs/jls/se17/html/jls-4.html#jls-4.2.2))
 
 ### 1.2 O Problema da Parada de Turing (1936) e o Teorema de Rice (1953)
 
@@ -111,7 +112,7 @@ $$\begin{aligned}
 Para um laço, é preciso um invariante e provas de inicialização, preservação e condição de saída; isso estabelece apenas correção parcial. A correção total também exige uma medida que diminua a cada iteração segundo uma ordem bem fundada. No exemplo Dafny a seguir, `decreases high - low` cumpre esse papel. Essas obrigações não tornam automática a verificação de qualquer programa.
 ### Cálculo da pré-condição mais fraca
 
-O cálculo da pré-condição mais fraca (wp) transforma uma pós-condição $Q$ no predicado mais fraco sobre o estado inicial que garante que o comando $C$ termina satisfazendo $Q$. Por exemplo: $\mathrm{wp}(\mathrm{skip},Q)=Q$, $\mathrm{wp}(x:=E,Q)=Q[E/x]$ e $\mathrm{wp}(C_1;C_2,Q)=\mathrm{wp}(C_1,\mathrm{wp}(C_2,Q))$; numa ramificação, conjugam-se as obrigações de cada ramo condicionadas pela respetiva guarda. Para ciclos, as condições de verificação cobrem a inicialização e a preservação do invariante e a condição de saída. A correção total também exige uma medida que diminua numa ordem bem fundada. Essas obrigações estruturam a prova, mas não automatizam a verificação completa de programas arbitrários. [Dijkstra, EWD 472](https://www.cs.utexas.edu/~EWD/transcriptions/EWD04xx/EWD472.html)
+O cálculo da pré-condição mais fraca (wp) transforma uma pós-condição $Q$ no predicado mais fraco sobre o estado inicial que garante que o comando $C$ termina satisfazendo $Q$.
 
 ### 2.2 Exemplo: especificação da busca binária e análise das obrigações de prova em Dafny
 
@@ -151,14 +152,15 @@ Na **execução simbólica**, a ferramenta usa entradas simbólicas. Em cada des
 
 ### 3.1 Estruturas de Kripke e Lógica Temporal LTL / CTL
 
-Em 1981, <strong>Clarke</strong>, <strong>Emerson</strong> e <strong>Sifakis</strong> (Prêmio Turing 2007) criaram o <strong>Model Checking</strong>, enquanto <strong>Leslie Lamport</strong> (Prêmio Turing 2013) desenvolveu o <strong>TLA+</strong>. O sistema concorrente é modelado como uma <strong>estrutura de Kripke</strong> $M = (S, S_0, R, L)$ e especificado em <strong>LTL</strong> ou <strong>CTL</strong>:
+A verificação temporal de modelos surgiu de trabalhos independentes de Clarke e Emerson (1981) e de Queille e Sifakis (1982). Clarke, Emerson e Sifakis dividiram o Prêmio Turing de 2007 por suas contribuições ao desenvolvimento da técnica. Leslie Lamport desenvolveu TLA+ e recebeu o Prêmio Turing de 2013 por suas contribuições a sistemas distribuídos e concorrentes. O sistema costuma ser representado por um modelo de estados finito ou uma abstração finita, e suas propriedades são expressas em LTL ou CTL. Os resultados valem para o modelo e as hipóteses codificadas. ([Clarke and Lerda, 2007](https://www.cs.cmu.edu/~flerda/publications/clarke07model.pdf); [ACM award announcement](https://www.acm.org/binaries/content/assets/press_releases/turing-award-13b.pdf))
 
 1. <strong>Segurança (Safety — "Nada de ruim acontece jamais")</strong>: Exclusão mútua:
    $$\text{LTL}: \quad \mathbf{G}\, \neg (\text{crit}_1 \land \text{crit}_2) \qquad \text{CTL}: \quad \mathbf{AG}\, \neg (\text{crit}_1 \land \text{crit}_2)$$
 2. <strong>Vivacidade (Liveness — "Algo bom eventualmente acontece")</strong>: Ausência de inanição (Starvation Freedom):
    $$\text{LTL}: \quad \mathbf{G}\, (\text{req}_1 \implies \mathbf{F}\, \text{crit}_1) \qquad \text{CTL}: \quad \mathbf{AG}\, (\text{req}_1 \implies \mathbf{AF}\, \text{crit}_1)$$
 
-Esta fórmula expressa um requisito de progresso, mas não garante por si só que a implementação progrida. Se o progresso depender do escalonamento, especifique as hipóteses de justiça para as ações relevantes; sem elas, o modelo pode permitir que um processo habilitado seja adiado indefinidamente.
+
+Esta fórmula de vivacidade expressa um requisito de progresso no modelo, mas não garante por si só que a implementação avance. Se o progresso depender do escalonador, declare no modelo as hipóteses de justiça pertinentes; sem elas, uma execução pode adiar indefinidamente um processo habilitado.
 
 ### 3.2 Autômatos de Büchi, BDDs, IC3 e o Sucesso do TLA+ na AWS
 
@@ -233,7 +235,6 @@ A análise estática geralmente usa uma sobreaproximação segura dos estados al
 
 Na análise de laços, os estados abstratos são iterados para aproximar um ponto fixo. O <strong>operador widening (∇)</strong> acelera a convergência extrapolando sequências crescentes e permite alcançar um pós-ponto fixo seguro em um número finito de etapas. O narrowing pode aumentar a precisão, mas o resultado depende dos operadores e da ordem de iteração e, em geral, não é o menor ponto fixo abstrato. [Artigo original de Cousot e Cousot (1977)](https://www.di.ens.fr/~cousot/COUSOTpapers/publications.www/CousotCousot-POPL-77-ACM-p238--252-1977.pdf)
 
-Os custos também diferem: o fecho padrão de uma matriz de limites diferenciais (DBM) para octógonos custa $O(n^3)$ com restrições racionais/reais; o tratamento inteiro de alta precisão pode chegar a $O(n^4)$ no pior caso; operações com poliedros convexos têm complexidade exponencial no pior caso em função da dimensão. O custo prático depende da representação e da operação.
 
 ## 5. Pilar 4: Provadores Interativos de Teoremas (Coq / Lean 4 / Isabelle) e Comparação Global
 
@@ -251,7 +252,5 @@ A linguagem central do Coq/Rocq é o <strong>Calculus of Inductive Constructions
 | <strong>4. Prova interativa de teoremas</strong> | Coq/Rocq e Lean 4: Curry-Howard / teoria dos tipos dependentes<br>Isabelle/HOL: lógica de ordem superior (HOL) / inferência ao estilo LCF | <strong>Coq (Rocq)</strong>, <strong>Lean 4</strong>, <strong>Isabelle/HOL</strong>, <strong>Agda</strong>, <strong>F&#42;</strong> | Coq/Rocq e Lean verificam termos com núcleos pequenos; Isabelle/HOL segue o modelo LCF, com regras de inferência confiáveis | CompCert, propriedades verificadas do seL4 e a <a href="https://project-everest.github.io/record/">camada de registro TLS 1.3 (Project Everest)</a> | Garante propriedades especificadas sob hipóteses; exige alto esforço de prova. |
 
 Modelos de linguagem podem sugerir código, invariantes e estratégias de prova, mas suas respostas podem conter erros. As ferramentas de verificação conferem apenas a propriedade formalizada sob as hipóteses declaradas; a assistência de IA não substitui a revisão da especificação, das hipóteses e da base de confiança.
-
-A verificação inicial da correção funcional do seL4 exigiu cerca de 20 pessoas-ano de trabalho de prova; o projeto relata cerca de 25 pessoas-ano no total para projeto, documentação, implementação e verificação. São números específicos desse projeto, não uma estimativa geral. [Estatísticas de verificação do seL4](https://trustworthy.systems/projects/OLD/l4.verified/numbers)
 
 A prova inicial de correção funcional do seL4 exigiu cerca de 20 pessoas-ano, incluindo pesquisa e o desenvolvimento de frameworks, ferramentas de prova, automação e bibliotecas. A equipe do seL4 relata cerca de 25 pessoas-ano para o projeto como um todo, incluindo projeto, documentação, implementação e verificação. São dados históricos desse projeto, não uma estimativa geral. [Artigo original do seL4 de 2009](https://trustworthy.systems/publications/nicta_full_text/3783.pdf), [estatísticas da prova](https://trustworthy.systems/projects/OLD/l4.verified/numbers)

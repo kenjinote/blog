@@ -1,0 +1,68 @@
+{
+  "version": 1,
+  "article": "post/electron-microscopy-tem-sem-imaging-physics",
+  "status": "full_scope_ai_review_integrated_unpublished",
+  "updatedAt": "2026-12-16",
+  "reviewer": "Codex (AI)",
+  "source": "post/electron-microscopy-tem-sem-imaging-physics/index.md",
+  "sourceHash": "f55b51132bb01733f9feef6671797004d1519a5f9738521a7a3085daf2c7b82d",
+  "translationsAvailable": [
+    "post/electron-microscopy-tem-sem-imaging-physics/index.ar.md",
+    "post/electron-microscopy-tem-sem-imaging-physics/index.de.md",
+    "post/electron-microscopy-tem-sem-imaging-physics/index.en.md",
+    "post/electron-microscopy-tem-sem-imaging-physics/index.es.md",
+    "post/electron-microscopy-tem-sem-imaging-physics/index.fr.md",
+    "post/electron-microscopy-tem-sem-imaging-physics/index.hi.md",
+    "post/electron-microscopy-tem-sem-imaging-physics/index.id.md",
+    "post/electron-microscopy-tem-sem-imaging-physics/index.ko.md",
+    "post/electron-microscopy-tem-sem-imaging-physics/index.pt.md",
+    "post/electron-microscopy-tem-sem-imaging-physics/index.ru.md",
+    "post/electron-microscopy-tem-sem-imaging-physics/index.zh-cn.md",
+    "post/electron-microscopy-tem-sem-imaging-physics/index.zh-tw.md"
+  ],
+  "translationsReviewedByAI": [
+    "post/electron-microscopy-tem-sem-imaging-physics/index.en.md",
+    "post/electron-microscopy-tem-sem-imaging-physics/index.es.md",
+    "post/electron-microscopy-tem-sem-imaging-physics/index.fr.md",
+    "post/electron-microscopy-tem-sem-imaging-physics/index.de.md",
+    "post/electron-microscopy-tem-sem-imaging-physics/index.zh-cn.md",
+    "post/electron-microscopy-tem-sem-imaging-physics/index.zh-tw.md",
+    "post/electron-microscopy-tem-sem-imaging-physics/index.ar.md",
+    "post/electron-microscopy-tem-sem-imaging-physics/index.ko.md",
+    "post/electron-microscopy-tem-sem-imaging-physics/index.id.md",
+    "post/electron-microscopy-tem-sem-imaging-physics/index.hi.md",
+    "post/electron-microscopy-tem-sem-imaging-physics/index.pt.md",
+    "post/electron-microscopy-tem-sem-imaging-physics/index.ru.md"
+  ],
+  "translationsRecorded": [
+    "post/electron-microscopy-tem-sem-imaging-physics/index.en.md",
+    "post/electron-microscopy-tem-sem-imaging-physics/index.es.md",
+    "post/electron-microscopy-tem-sem-imaging-physics/index.fr.md",
+    "post/electron-microscopy-tem-sem-imaging-physics/index.de.md",
+    "post/electron-microscopy-tem-sem-imaging-physics/index.zh-cn.md",
+    "post/electron-microscopy-tem-sem-imaging-physics/index.zh-tw.md",
+    "post/electron-microscopy-tem-sem-imaging-physics/index.ar.md",
+    "post/electron-microscopy-tem-sem-imaging-physics/index.ko.md",
+    "post/electron-microscopy-tem-sem-imaging-physics/index.id.md",
+    "post/electron-microscopy-tem-sem-imaging-physics/index.hi.md",
+    "post/electron-microscopy-tem-sem-imaging-physics/index.pt.md",
+    "post/electron-microscopy-tem-sem-imaging-physics/index.ru.md"
+  ],
+  "evidence": "docs/translation-review/post/electron-microscopy-tem-sem-imaging-physics/review.json",
+  "scope": "日本語原文と全12翻訳を個別に全文照合。意味・専門用語・18表示数式・コード有無・参考URLと生成HTMLを確認し、性能の誇張や技術説明の過度な一般化、見出し欠落/重複を修正。AI校閲記録は12翻訳のみ。ネイティブ話者確認ではない。",
+  "validation": [
+    "英語/独語/西語/簡体字/繁体字/アラビア語/韓国語/インドネシア語は数式18件が原文と順序・文字列で一致。仏語は小数点コンマを正規化して18件一致。9翻訳とも実行可能コードなし。",
+    "共通参考URL6件が日本語原文および9翻訳で一致。",
+    "記事限定Hugo build成功。13言語HTMLでcanonical各1件、hreflang各14件（重複なし）を確認。",
+    "英語・西語・仏語・独語・簡体字・繁体字・アラビア語・韓国語・インドネシア語の9版のみCodex (AI)・2026-12-12として版ハッシュ付き証跡・台帳へ登録。",
+    "ヒンディー語・ポルトガル語・ロシア語版も表示数式18件、参考URL6件を原文と照合。ロシア語の数式中の単位[nм]は[nm]と表記差を正規化して式内容一致を確認。コードフェンスなし。",
+    "最終記事限定production Hugo build成功。対象の13言語HTMLでcanonical各1件、hreflang各14件・重複なしを確認。scripts/check_multilingual.py が144ページで成功。",
+    "12翻訳版をCodex (AI)、2026-12-12として版ハッシュ付き証跡・台帳へ登録。"
+  ],
+  "remaining": [
+    "ネイティブ話者および顕微鏡専門家による独立確認、図版の視覚確認、外部URLライブcrawl。",
+    "サイト内の他記事・翻訳は未確認。優先順位に沿って校閲・修正・証跡記録を続ける。",
+    "全校閲後の全サイトbuild、公開承認・公開、公開後確認。"
+  ],
+  "buildEvidence": "docs/translation-review/post/electron-microscopy-tem-sem-imaging-physics/render-2026-12-16.json"
+}

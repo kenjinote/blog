@@ -1,0 +1,516 @@
+{
+  "version": 1,
+  "article": "post/design-patterns-modern-practices",
+  "source": "post/design-patterns-modern-practices/index.md",
+  "sourceHash": "19c2a46fd1413bf8da7d5923bb038ef6007d50b08a59b96101407b5a84ec71e9",
+  "reviewedAt": "2026-12-12",
+  "reviewer": "Codex (AI)",
+  "reviewKind": "ai",
+  "reviews": {
+    "post/design-patterns-modern-practices/index.en.md": {
+      "source": "post/design-patterns-modern-practices/index.md",
+      "sourceHash": "19c2a46fd1413bf8da7d5923bb038ef6007d50b08a59b96101407b5a84ec71e9",
+      "translationHash": "74b204ccad0470cb9d9870ee86c27132ca4540fb9bc84f46a58548cbf59e2197",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translated article against the Japanese source, including the historical context of GoF, Strategy and Command tradeoffs, Observer, Visitor versus closed ADTs, class-based Singleton versus DI-managed scope, functional abstractions and monads, and the modern Decorator distinction. Corrected overgeneralizations and preserved the source meaning in this language."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked language-specific usage and consistency for GoF, Strategy, Command, Observer, Visitor, algebraic data types, pattern matching, Singleton, dependency injection, Monad, Maybe/Option, Either/Result, bind, Decorator and first-class functions. This is AI terminology review; native-speaker review is not recorded."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all three displayed monad type signatures with the Japanese source and checked their type shapes. Removed the unsupported O(C × I) complexity assertion in all editions. The signatures are identical across all 13 editions; no mathematical notation is localized in a way that changes its meaning."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared Java and TypeScript examples and inspected Rust and Kotlin examples. Replaced the undefined Kotlin coroutine receiver with a runBlocking CoroutineScope, explicit Flow/coroutines imports, a scoped observer and cancellation; placed the Rust let expression in fn main and added output. Hugo rendered 12 code blocks on this locale page. Code was inspected, not compiled or executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked all internal article links in this locale: the 11 distinct target article bundles exist and each has the matching locale edition, so the localized /{locale}/p/{slug}/ routes have content targets. Hugo generated the locale article route and alternate links. External links and heading-fragment resolution were not independently probed."
+        }
+      },
+      "summary": "Full AI review of post/design-patterns-modern-practices/index.en.md against the current Japanese source, covering the complete article prose, localized terminology, all formulas, code examples, diagrams and internal links. Confirmed after corrections and recorded exact normalized file hashes.",
+      "limitations": [
+        "Reviewer is Codex (AI); native-speaker proofreading for this language remains outstanding.",
+        "Kotlin depends on kotlinx-coroutines-core and Rust/Kotlin/Java/TypeScript examples were not compiled or executed in this review.",
+        "Mermaid diagrams were checked for source structure and generated as Mermaid containers by Hugo, but were not browser-rendered.",
+        "Internal route targets were checked against repository bundles and locale files; external HTTP targets and heading fragments were not independently probed.",
+        "The isolated Hugo build omits unrelated whole-site Search, Archives and JSON-home layouts and reports existing Portuguese theme-string warnings. Full-site build, publication and post-publication checks remain outstanding.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/design-patterns-modern-practices/index.de.md": {
+      "source": "post/design-patterns-modern-practices/index.md",
+      "sourceHash": "19c2a46fd1413bf8da7d5923bb038ef6007d50b08a59b96101407b5a84ec71e9",
+      "translationHash": "baddca3b01a059f7a5ceba55b1bbf9f6681b997d9bcf7222568c64d34b2adfed",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translated article against the Japanese source, including the historical context of GoF, Strategy and Command tradeoffs, Observer, Visitor versus closed ADTs, class-based Singleton versus DI-managed scope, functional abstractions and monads, and the modern Decorator distinction. Corrected overgeneralizations and preserved the source meaning in this language."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked language-specific usage and consistency for GoF, Strategy, Command, Observer, Visitor, algebraic data types, pattern matching, Singleton, dependency injection, Monad, Maybe/Option, Either/Result, bind, Decorator and first-class functions. This is AI terminology review; native-speaker review is not recorded."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all three displayed monad type signatures with the Japanese source and checked their type shapes. Removed the unsupported O(C × I) complexity assertion in all editions. The signatures are identical across all 13 editions; no mathematical notation is localized in a way that changes its meaning."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared Java and TypeScript examples and inspected Rust and Kotlin examples. Replaced the undefined Kotlin coroutine receiver with a runBlocking CoroutineScope, explicit Flow/coroutines imports, a scoped observer and cancellation; placed the Rust let expression in fn main and added output. Hugo rendered 12 code blocks on this locale page. Code was inspected, not compiled or executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked all internal article links in this locale: the 11 distinct target article bundles exist and each has the matching locale edition, so the localized /{locale}/p/{slug}/ routes have content targets. Hugo generated the locale article route and alternate links. External links and heading-fragment resolution were not independently probed."
+        }
+      },
+      "summary": "Full AI review of post/design-patterns-modern-practices/index.de.md against the current Japanese source, covering the complete article prose, localized terminology, all formulas, code examples, diagrams and internal links. Confirmed after corrections and recorded exact normalized file hashes.",
+      "limitations": [
+        "Reviewer is Codex (AI); native-speaker proofreading for this language remains outstanding.",
+        "Kotlin depends on kotlinx-coroutines-core and Rust/Kotlin/Java/TypeScript examples were not compiled or executed in this review.",
+        "Mermaid diagrams were checked for source structure and generated as Mermaid containers by Hugo, but were not browser-rendered.",
+        "Internal route targets were checked against repository bundles and locale files; external HTTP targets and heading fragments were not independently probed.",
+        "The isolated Hugo build omits unrelated whole-site Search, Archives and JSON-home layouts and reports existing Portuguese theme-string warnings. Full-site build, publication and post-publication checks remain outstanding.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/design-patterns-modern-practices/index.fr.md": {
+      "source": "post/design-patterns-modern-practices/index.md",
+      "sourceHash": "19c2a46fd1413bf8da7d5923bb038ef6007d50b08a59b96101407b5a84ec71e9",
+      "translationHash": "4d64ccbc9e0efaaa79d10f80bc8c6fe0888258648c8d96dbc1037602f17eea09",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translated article against the Japanese source, including the historical context of GoF, Strategy and Command tradeoffs, Observer, Visitor versus closed ADTs, class-based Singleton versus DI-managed scope, functional abstractions and monads, and the modern Decorator distinction. Corrected overgeneralizations and preserved the source meaning in this language."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked language-specific usage and consistency for GoF, Strategy, Command, Observer, Visitor, algebraic data types, pattern matching, Singleton, dependency injection, Monad, Maybe/Option, Either/Result, bind, Decorator and first-class functions. This is AI terminology review; native-speaker review is not recorded."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all three displayed monad type signatures with the Japanese source and checked their type shapes. Removed the unsupported O(C × I) complexity assertion in all editions. The signatures are identical across all 13 editions; no mathematical notation is localized in a way that changes its meaning."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared Java and TypeScript examples and inspected Rust and Kotlin examples. Replaced the undefined Kotlin coroutine receiver with a runBlocking CoroutineScope, explicit Flow/coroutines imports, a scoped observer and cancellation; placed the Rust let expression in fn main and added output. Hugo rendered 12 code blocks on this locale page. Code was inspected, not compiled or executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked all internal article links in this locale: the 11 distinct target article bundles exist and each has the matching locale edition, so the localized /{locale}/p/{slug}/ routes have content targets. Hugo generated the locale article route and alternate links. External links and heading-fragment resolution were not independently probed."
+        }
+      },
+      "summary": "Full AI review of post/design-patterns-modern-practices/index.fr.md against the current Japanese source, covering the complete article prose, localized terminology, all formulas, code examples, diagrams and internal links. Confirmed after corrections and recorded exact normalized file hashes.",
+      "limitations": [
+        "Reviewer is Codex (AI); native-speaker proofreading for this language remains outstanding.",
+        "Kotlin depends on kotlinx-coroutines-core and Rust/Kotlin/Java/TypeScript examples were not compiled or executed in this review.",
+        "Mermaid diagrams were checked for source structure and generated as Mermaid containers by Hugo, but were not browser-rendered.",
+        "Internal route targets were checked against repository bundles and locale files; external HTTP targets and heading fragments were not independently probed.",
+        "The isolated Hugo build omits unrelated whole-site Search, Archives and JSON-home layouts and reports existing Portuguese theme-string warnings. Full-site build, publication and post-publication checks remain outstanding.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/design-patterns-modern-practices/index.es.md": {
+      "source": "post/design-patterns-modern-practices/index.md",
+      "sourceHash": "19c2a46fd1413bf8da7d5923bb038ef6007d50b08a59b96101407b5a84ec71e9",
+      "translationHash": "70fae555cf4ce382849dfaa4025a0c11bb03969402463e8dc37d7a76bf075e5b",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translated article against the Japanese source, including the historical context of GoF, Strategy and Command tradeoffs, Observer, Visitor versus closed ADTs, class-based Singleton versus DI-managed scope, functional abstractions and monads, and the modern Decorator distinction. Corrected overgeneralizations and preserved the source meaning in this language."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked language-specific usage and consistency for GoF, Strategy, Command, Observer, Visitor, algebraic data types, pattern matching, Singleton, dependency injection, Monad, Maybe/Option, Either/Result, bind, Decorator and first-class functions. This is AI terminology review; native-speaker review is not recorded."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all three displayed monad type signatures with the Japanese source and checked their type shapes. Removed the unsupported O(C × I) complexity assertion in all editions. The signatures are identical across all 13 editions; no mathematical notation is localized in a way that changes its meaning."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared Java and TypeScript examples and inspected Rust and Kotlin examples. Replaced the undefined Kotlin coroutine receiver with a runBlocking CoroutineScope, explicit Flow/coroutines imports, a scoped observer and cancellation; placed the Rust let expression in fn main and added output. Hugo rendered 12 code blocks on this locale page. Code was inspected, not compiled or executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked all internal article links in this locale: the 11 distinct target article bundles exist and each has the matching locale edition, so the localized /{locale}/p/{slug}/ routes have content targets. Hugo generated the locale article route and alternate links. External links and heading-fragment resolution were not independently probed."
+        }
+      },
+      "summary": "Full AI review of post/design-patterns-modern-practices/index.es.md against the current Japanese source, covering the complete article prose, localized terminology, all formulas, code examples, diagrams and internal links. Confirmed after corrections and recorded exact normalized file hashes.",
+      "limitations": [
+        "Reviewer is Codex (AI); native-speaker proofreading for this language remains outstanding.",
+        "Kotlin depends on kotlinx-coroutines-core and Rust/Kotlin/Java/TypeScript examples were not compiled or executed in this review.",
+        "Mermaid diagrams were checked for source structure and generated as Mermaid containers by Hugo, but were not browser-rendered.",
+        "Internal route targets were checked against repository bundles and locale files; external HTTP targets and heading fragments were not independently probed.",
+        "The isolated Hugo build omits unrelated whole-site Search, Archives and JSON-home layouts and reports existing Portuguese theme-string warnings. Full-site build, publication and post-publication checks remain outstanding.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/design-patterns-modern-practices/index.pt.md": {
+      "source": "post/design-patterns-modern-practices/index.md",
+      "sourceHash": "19c2a46fd1413bf8da7d5923bb038ef6007d50b08a59b96101407b5a84ec71e9",
+      "translationHash": "d203a9643bc4ebfed4012814aabb94923b66eebace1f8a863d746a639845e375",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translated article against the Japanese source, including the historical context of GoF, Strategy and Command tradeoffs, Observer, Visitor versus closed ADTs, class-based Singleton versus DI-managed scope, functional abstractions and monads, and the modern Decorator distinction. Corrected overgeneralizations and preserved the source meaning in this language."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked language-specific usage and consistency for GoF, Strategy, Command, Observer, Visitor, algebraic data types, pattern matching, Singleton, dependency injection, Monad, Maybe/Option, Either/Result, bind, Decorator and first-class functions. This is AI terminology review; native-speaker review is not recorded."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all three displayed monad type signatures with the Japanese source and checked their type shapes. Removed the unsupported O(C × I) complexity assertion in all editions. The signatures are identical across all 13 editions; no mathematical notation is localized in a way that changes its meaning."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared Java and TypeScript examples and inspected Rust and Kotlin examples. Replaced the undefined Kotlin coroutine receiver with a runBlocking CoroutineScope, explicit Flow/coroutines imports, a scoped observer and cancellation; placed the Rust let expression in fn main and added output. Hugo rendered 12 code blocks on this locale page. Code was inspected, not compiled or executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked all internal article links in this locale: the 11 distinct target article bundles exist and each has the matching locale edition, so the localized /{locale}/p/{slug}/ routes have content targets. Hugo generated the locale article route and alternate links. External links and heading-fragment resolution were not independently probed."
+        }
+      },
+      "summary": "Full AI review of post/design-patterns-modern-practices/index.pt.md against the current Japanese source, covering the complete article prose, localized terminology, all formulas, code examples, diagrams and internal links. Confirmed after corrections and recorded exact normalized file hashes.",
+      "limitations": [
+        "Reviewer is Codex (AI); native-speaker proofreading for this language remains outstanding.",
+        "Kotlin depends on kotlinx-coroutines-core and Rust/Kotlin/Java/TypeScript examples were not compiled or executed in this review.",
+        "Mermaid diagrams were checked for source structure and generated as Mermaid containers by Hugo, but were not browser-rendered.",
+        "Internal route targets were checked against repository bundles and locale files; external HTTP targets and heading fragments were not independently probed.",
+        "The isolated Hugo build omits unrelated whole-site Search, Archives and JSON-home layouts and reports existing Portuguese theme-string warnings. Full-site build, publication and post-publication checks remain outstanding.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/design-patterns-modern-practices/index.zh-cn.md": {
+      "source": "post/design-patterns-modern-practices/index.md",
+      "sourceHash": "19c2a46fd1413bf8da7d5923bb038ef6007d50b08a59b96101407b5a84ec71e9",
+      "translationHash": "be34bb5c2d7742d4f4bd0871306ee1e39be2307f770ba1c603cee8cef92807bd",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translated article against the Japanese source, including the historical context of GoF, Strategy and Command tradeoffs, Observer, Visitor versus closed ADTs, class-based Singleton versus DI-managed scope, functional abstractions and monads, and the modern Decorator distinction. Corrected overgeneralizations and preserved the source meaning in this language."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked language-specific usage and consistency for GoF, Strategy, Command, Observer, Visitor, algebraic data types, pattern matching, Singleton, dependency injection, Monad, Maybe/Option, Either/Result, bind, Decorator and first-class functions. This is AI terminology review; native-speaker review is not recorded."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all three displayed monad type signatures with the Japanese source and checked their type shapes. Removed the unsupported O(C × I) complexity assertion in all editions. The signatures are identical across all 13 editions; no mathematical notation is localized in a way that changes its meaning."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared Java and TypeScript examples and inspected Rust and Kotlin examples. Replaced the undefined Kotlin coroutine receiver with a runBlocking CoroutineScope, explicit Flow/coroutines imports, a scoped observer and cancellation; placed the Rust let expression in fn main and added output. Hugo rendered 12 code blocks on this locale page. Code was inspected, not compiled or executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked all internal article links in this locale: the 11 distinct target article bundles exist and each has the matching locale edition, so the localized /{locale}/p/{slug}/ routes have content targets. Hugo generated the locale article route and alternate links. External links and heading-fragment resolution were not independently probed."
+        }
+      },
+      "summary": "Full AI review of post/design-patterns-modern-practices/index.zh-cn.md against the current Japanese source, covering the complete article prose, localized terminology, all formulas, code examples, diagrams and internal links. Confirmed after corrections and recorded exact normalized file hashes.",
+      "limitations": [
+        "Reviewer is Codex (AI); native-speaker proofreading for this language remains outstanding.",
+        "Kotlin depends on kotlinx-coroutines-core and Rust/Kotlin/Java/TypeScript examples were not compiled or executed in this review.",
+        "Mermaid diagrams were checked for source structure and generated as Mermaid containers by Hugo, but were not browser-rendered.",
+        "Internal route targets were checked against repository bundles and locale files; external HTTP targets and heading fragments were not independently probed.",
+        "The isolated Hugo build omits unrelated whole-site Search, Archives and JSON-home layouts and reports existing Portuguese theme-string warnings. Full-site build, publication and post-publication checks remain outstanding.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/design-patterns-modern-practices/index.ko.md": {
+      "source": "post/design-patterns-modern-practices/index.md",
+      "sourceHash": "19c2a46fd1413bf8da7d5923bb038ef6007d50b08a59b96101407b5a84ec71e9",
+      "translationHash": "d22352ef1cb3f8424318ff3cb2b680ca14e8c3f2426a28575a23e93c38dbae48",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translated article against the Japanese source, including the historical context of GoF, Strategy and Command tradeoffs, Observer, Visitor versus closed ADTs, class-based Singleton versus DI-managed scope, functional abstractions and monads, and the modern Decorator distinction. Corrected overgeneralizations and preserved the source meaning in this language."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked language-specific usage and consistency for GoF, Strategy, Command, Observer, Visitor, algebraic data types, pattern matching, Singleton, dependency injection, Monad, Maybe/Option, Either/Result, bind, Decorator and first-class functions. This is AI terminology review; native-speaker review is not recorded."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all three displayed monad type signatures with the Japanese source and checked their type shapes. Removed the unsupported O(C × I) complexity assertion in all editions. The signatures are identical across all 13 editions; no mathematical notation is localized in a way that changes its meaning."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared Java and TypeScript examples and inspected Rust and Kotlin examples. Replaced the undefined Kotlin coroutine receiver with a runBlocking CoroutineScope, explicit Flow/coroutines imports, a scoped observer and cancellation; placed the Rust let expression in fn main and added output. Hugo rendered 12 code blocks on this locale page. Code was inspected, not compiled or executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked all internal article links in this locale: the 11 distinct target article bundles exist and each has the matching locale edition, so the localized /{locale}/p/{slug}/ routes have content targets. Hugo generated the locale article route and alternate links. External links and heading-fragment resolution were not independently probed."
+        }
+      },
+      "summary": "Full AI review of post/design-patterns-modern-practices/index.ko.md against the current Japanese source, covering the complete article prose, localized terminology, all formulas, code examples, diagrams and internal links. Confirmed after corrections and recorded exact normalized file hashes.",
+      "limitations": [
+        "Reviewer is Codex (AI); native-speaker proofreading for this language remains outstanding.",
+        "Kotlin depends on kotlinx-coroutines-core and Rust/Kotlin/Java/TypeScript examples were not compiled or executed in this review.",
+        "Mermaid diagrams were checked for source structure and generated as Mermaid containers by Hugo, but were not browser-rendered.",
+        "Internal route targets were checked against repository bundles and locale files; external HTTP targets and heading fragments were not independently probed.",
+        "The isolated Hugo build omits unrelated whole-site Search, Archives and JSON-home layouts and reports existing Portuguese theme-string warnings. Full-site build, publication and post-publication checks remain outstanding.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/design-patterns-modern-practices/index.ar.md": {
+      "source": "post/design-patterns-modern-practices/index.md",
+      "sourceHash": "19c2a46fd1413bf8da7d5923bb038ef6007d50b08a59b96101407b5a84ec71e9",
+      "translationHash": "6cb52184624da28f36e6de80b68f92a7ff30360acfeea018b54cb08c126d0698",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translated article against the Japanese source, including the historical context of GoF, Strategy and Command tradeoffs, Observer, Visitor versus closed ADTs, class-based Singleton versus DI-managed scope, functional abstractions and monads, and the modern Decorator distinction. Corrected overgeneralizations and preserved the source meaning in this language."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked language-specific usage and consistency for GoF, Strategy, Command, Observer, Visitor, algebraic data types, pattern matching, Singleton, dependency injection, Monad, Maybe/Option, Either/Result, bind, Decorator and first-class functions. This is AI terminology review; native-speaker review is not recorded."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all three displayed monad type signatures with the Japanese source and checked their type shapes. Removed the unsupported O(C × I) complexity assertion in all editions. The signatures are identical across all 13 editions; no mathematical notation is localized in a way that changes its meaning."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared Java and TypeScript examples and inspected Rust and Kotlin examples. Replaced the undefined Kotlin coroutine receiver with a runBlocking CoroutineScope, explicit Flow/coroutines imports, a scoped observer and cancellation; placed the Rust let expression in fn main and added output. Hugo rendered 12 code blocks on this locale page. Code was inspected, not compiled or executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked all internal article links in this locale: the 11 distinct target article bundles exist and each has the matching locale edition, so the localized /{locale}/p/{slug}/ routes have content targets. Hugo generated the locale article route and alternate links. External links and heading-fragment resolution were not independently probed."
+        }
+      },
+      "summary": "Full AI review of post/design-patterns-modern-practices/index.ar.md against the current Japanese source, covering the complete article prose, localized terminology, all formulas, code examples, diagrams and internal links. Confirmed after corrections and recorded exact normalized file hashes.",
+      "limitations": [
+        "Reviewer is Codex (AI); native-speaker proofreading for this language remains outstanding.",
+        "Kotlin depends on kotlinx-coroutines-core and Rust/Kotlin/Java/TypeScript examples were not compiled or executed in this review.",
+        "Mermaid diagrams were checked for source structure and generated as Mermaid containers by Hugo, but were not browser-rendered.",
+        "Internal route targets were checked against repository bundles and locale files; external HTTP targets and heading fragments were not independently probed.",
+        "The isolated Hugo build omits unrelated whole-site Search, Archives and JSON-home layouts and reports existing Portuguese theme-string warnings. Full-site build, publication and post-publication checks remain outstanding.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/design-patterns-modern-practices/index.zh-tw.md": {
+      "source": "post/design-patterns-modern-practices/index.md",
+      "sourceHash": "19c2a46fd1413bf8da7d5923bb038ef6007d50b08a59b96101407b5a84ec71e9",
+      "translationHash": "b6e91b31181aaf2147df467b448e40679200a9fad021db3738017930942a86bd",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translated article against the Japanese source, including the historical context of GoF, Strategy and Command tradeoffs, Observer, Visitor versus closed ADTs, class-based Singleton versus DI-managed scope, functional abstractions and monads, and the modern Decorator distinction. Corrected overgeneralizations and preserved the source meaning in this language."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked language-specific usage and consistency for GoF, Strategy, Command, Observer, Visitor, algebraic data types, pattern matching, Singleton, dependency injection, Monad, Maybe/Option, Either/Result, bind, Decorator and first-class functions. This is AI terminology review; native-speaker review is not recorded."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all three displayed monad type signatures with the Japanese source and checked their type shapes. Removed the unsupported O(C × I) complexity assertion in all editions. The signatures are identical across all 13 editions; no mathematical notation is localized in a way that changes its meaning."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared Java and TypeScript examples and inspected Rust and Kotlin examples. Replaced the undefined Kotlin coroutine receiver with a runBlocking CoroutineScope, explicit Flow/coroutines imports, a scoped observer and cancellation; placed the Rust let expression in fn main and added output. Hugo rendered 12 code blocks on this locale page. Code was inspected, not compiled or executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked all internal article links in this locale: the 11 distinct target article bundles exist and each has the matching locale edition, so the localized /{locale}/p/{slug}/ routes have content targets. Hugo generated the locale article route and alternate links. External links and heading-fragment resolution were not independently probed."
+        }
+      },
+      "summary": "Full AI review of post/design-patterns-modern-practices/index.zh-tw.md against the current Japanese source, covering the complete article prose, localized terminology, all formulas, code examples, diagrams and internal links. Confirmed after corrections and recorded exact normalized file hashes.",
+      "limitations": [
+        "Reviewer is Codex (AI); native-speaker proofreading for this language remains outstanding.",
+        "Kotlin depends on kotlinx-coroutines-core and Rust/Kotlin/Java/TypeScript examples were not compiled or executed in this review.",
+        "Mermaid diagrams were checked for source structure and generated as Mermaid containers by Hugo, but were not browser-rendered.",
+        "Internal route targets were checked against repository bundles and locale files; external HTTP targets and heading fragments were not independently probed.",
+        "The isolated Hugo build omits unrelated whole-site Search, Archives and JSON-home layouts and reports existing Portuguese theme-string warnings. Full-site build, publication and post-publication checks remain outstanding.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/design-patterns-modern-practices/index.id.md": {
+      "source": "post/design-patterns-modern-practices/index.md",
+      "sourceHash": "19c2a46fd1413bf8da7d5923bb038ef6007d50b08a59b96101407b5a84ec71e9",
+      "translationHash": "5343e62cf7e846257229c6361b808625c89e4504ffe1fa8a72d1242e36546075",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translated article against the Japanese source, including the historical context of GoF, Strategy and Command tradeoffs, Observer, Visitor versus closed ADTs, class-based Singleton versus DI-managed scope, functional abstractions and monads, and the modern Decorator distinction. Corrected overgeneralizations and preserved the source meaning in this language."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked language-specific usage and consistency for GoF, Strategy, Command, Observer, Visitor, algebraic data types, pattern matching, Singleton, dependency injection, Monad, Maybe/Option, Either/Result, bind, Decorator and first-class functions. This is AI terminology review; native-speaker review is not recorded."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all three displayed monad type signatures with the Japanese source and checked their type shapes. Removed the unsupported O(C × I) complexity assertion in all editions. The signatures are identical across all 13 editions; no mathematical notation is localized in a way that changes its meaning."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared Java and TypeScript examples and inspected Rust and Kotlin examples. Replaced the undefined Kotlin coroutine receiver with a runBlocking CoroutineScope, explicit Flow/coroutines imports, a scoped observer and cancellation; placed the Rust let expression in fn main and added output. Hugo rendered 12 code blocks on this locale page. Code was inspected, not compiled or executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked all internal article links in this locale: the 11 distinct target article bundles exist and each has the matching locale edition, so the localized /{locale}/p/{slug}/ routes have content targets. Hugo generated the locale article route and alternate links. External links and heading-fragment resolution were not independently probed."
+        }
+      },
+      "summary": "Full AI review of post/design-patterns-modern-practices/index.id.md against the current Japanese source, covering the complete article prose, localized terminology, all formulas, code examples, diagrams and internal links. Confirmed after corrections and recorded exact normalized file hashes.",
+      "limitations": [
+        "Reviewer is Codex (AI); native-speaker proofreading for this language remains outstanding.",
+        "Kotlin depends on kotlinx-coroutines-core and Rust/Kotlin/Java/TypeScript examples were not compiled or executed in this review.",
+        "Mermaid diagrams were checked for source structure and generated as Mermaid containers by Hugo, but were not browser-rendered.",
+        "Internal route targets were checked against repository bundles and locale files; external HTTP targets and heading fragments were not independently probed.",
+        "The isolated Hugo build omits unrelated whole-site Search, Archives and JSON-home layouts and reports existing Portuguese theme-string warnings. Full-site build, publication and post-publication checks remain outstanding.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/design-patterns-modern-practices/index.hi.md": {
+      "source": "post/design-patterns-modern-practices/index.md",
+      "sourceHash": "19c2a46fd1413bf8da7d5923bb038ef6007d50b08a59b96101407b5a84ec71e9",
+      "translationHash": "1d3f325702aa0f1103980804eb62e57445e4a7bc4fdea7e9c49f4d1183dca75d",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translated article against the Japanese source, including the historical context of GoF, Strategy and Command tradeoffs, Observer, Visitor versus closed ADTs, class-based Singleton versus DI-managed scope, functional abstractions and monads, and the modern Decorator distinction. Corrected overgeneralizations and preserved the source meaning in this language."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked language-specific usage and consistency for GoF, Strategy, Command, Observer, Visitor, algebraic data types, pattern matching, Singleton, dependency injection, Monad, Maybe/Option, Either/Result, bind, Decorator and first-class functions. This is AI terminology review; native-speaker review is not recorded."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all three displayed monad type signatures with the Japanese source and checked their type shapes. Removed the unsupported O(C × I) complexity assertion in all editions. The signatures are identical across all 13 editions; no mathematical notation is localized in a way that changes its meaning."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared Java and TypeScript examples and inspected Rust and Kotlin examples. Replaced the undefined Kotlin coroutine receiver with a runBlocking CoroutineScope, explicit Flow/coroutines imports, a scoped observer and cancellation; placed the Rust let expression in fn main and added output. Hugo rendered 12 code blocks on this locale page. Code was inspected, not compiled or executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked all internal article links in this locale: the 11 distinct target article bundles exist and each has the matching locale edition, so the localized /{locale}/p/{slug}/ routes have content targets. Hugo generated the locale article route and alternate links. External links and heading-fragment resolution were not independently probed."
+        }
+      },
+      "summary": "Full AI review of post/design-patterns-modern-practices/index.hi.md against the current Japanese source, covering the complete article prose, localized terminology, all formulas, code examples, diagrams and internal links. Confirmed after corrections and recorded exact normalized file hashes.",
+      "limitations": [
+        "Reviewer is Codex (AI); native-speaker proofreading for this language remains outstanding.",
+        "Kotlin depends on kotlinx-coroutines-core and Rust/Kotlin/Java/TypeScript examples were not compiled or executed in this review.",
+        "Mermaid diagrams were checked for source structure and generated as Mermaid containers by Hugo, but were not browser-rendered.",
+        "Internal route targets were checked against repository bundles and locale files; external HTTP targets and heading fragments were not independently probed.",
+        "The isolated Hugo build omits unrelated whole-site Search, Archives and JSON-home layouts and reports existing Portuguese theme-string warnings. Full-site build, publication and post-publication checks remain outstanding.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/design-patterns-modern-practices/index.ru.md": {
+      "source": "post/design-patterns-modern-practices/index.md",
+      "sourceHash": "19c2a46fd1413bf8da7d5923bb038ef6007d50b08a59b96101407b5a84ec71e9",
+      "translationHash": "9b9eb405062929a15d398def02225a145812f8b19158ecee8f041486d235d42b",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translated article against the Japanese source, including the historical context of GoF, Strategy and Command tradeoffs, Observer, Visitor versus closed ADTs, class-based Singleton versus DI-managed scope, functional abstractions and monads, and the modern Decorator distinction. Corrected overgeneralizations and preserved the source meaning in this language."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked language-specific usage and consistency for GoF, Strategy, Command, Observer, Visitor, algebraic data types, pattern matching, Singleton, dependency injection, Monad, Maybe/Option, Either/Result, bind, Decorator and first-class functions. This is AI terminology review; native-speaker review is not recorded."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all three displayed monad type signatures with the Japanese source and checked their type shapes. Removed the unsupported O(C × I) complexity assertion in all editions. The signatures are identical across all 13 editions; no mathematical notation is localized in a way that changes its meaning."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared Java and TypeScript examples and inspected Rust and Kotlin examples. Replaced the undefined Kotlin coroutine receiver with a runBlocking CoroutineScope, explicit Flow/coroutines imports, a scoped observer and cancellation; placed the Rust let expression in fn main and added output. Hugo rendered 12 code blocks on this locale page. Code was inspected, not compiled or executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked all internal article links in this locale: the 11 distinct target article bundles exist and each has the matching locale edition, so the localized /{locale}/p/{slug}/ routes have content targets. Hugo generated the locale article route and alternate links. External links and heading-fragment resolution were not independently probed."
+        }
+      },
+      "summary": "Full AI review of post/design-patterns-modern-practices/index.ru.md against the current Japanese source, covering the complete article prose, localized terminology, all formulas, code examples, diagrams and internal links. Confirmed after corrections and recorded exact normalized file hashes.",
+      "limitations": [
+        "Reviewer is Codex (AI); native-speaker proofreading for this language remains outstanding.",
+        "Kotlin depends on kotlinx-coroutines-core and Rust/Kotlin/Java/TypeScript examples were not compiled or executed in this review.",
+        "Mermaid diagrams were checked for source structure and generated as Mermaid containers by Hugo, but were not browser-rendered.",
+        "Internal route targets were checked against repository bundles and locale files; external HTTP targets and heading fragments were not independently probed.",
+        "The isolated Hugo build omits unrelated whole-site Search, Archives and JSON-home layouts and reports existing Portuguese theme-string warnings. Full-site build, publication and post-publication checks remain outstanding.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    }
+  },
+  "sources": [
+    {
+      "title": "Kotlin Coroutines overview",
+      "url": "https://kotlinlang.org/docs/coroutines-overview.html"
+    },
+    {
+      "title": "Kotlin StateFlow API",
+      "url": "https://kotlinlang.org/api/kotlinx.coroutines/kotlinx-coroutines-core/kotlinx.coroutines.flow/-state-flow/"
+    },
+    {
+      "title": "The Rust Programming Language: Functions",
+      "url": "https://doc.rust-lang.org/book/ch03-03-how-functions-work.html"
+    },
+    {
+      "title": "TypeScript decorators",
+      "url": "https://www.typescriptlang.org/docs/handbook/decorators.html"
+    },
+    {
+      "title": "Lean reference: Monads",
+      "url": "https://lean-lang.org/doc/reference/latest/Functors___-Monads-and--do--Notation/"
+    }
+  ],
+  "build": {
+    "date": "2026-12-16",
+    "reviewer": "Codex (AI)",
+    "reviewKind": "ai",
+    "command": "hugo --contentDir <temporary content directory containing these five reviewed article bundles> --destination <temporary output> --minify --disableKinds home,section,taxonomy,term,RSS,sitemap,robotsTXT",
+    "hugoVersion": "0.139.0 extended windows/amd64",
+    "result": "success",
+    "generatedLocalizedArticlePages": 13,
+    "staticHtmlChecks": "All pages passed language, canonical, 14 unique hreflang and target, image-alt, duplicate-ID, and replacement-character checks.",
+    "evidence": "docs/translation-review/post/design-patterns-modern-practices/render-2026-12-16.json",
+    "limitations": [
+      "Build contained five isolated article bundles; not a full production-site build.",
+      "No browser, assistive-technology, deployed-page, or post-publication review was performed."
+    ]
+  }
+}

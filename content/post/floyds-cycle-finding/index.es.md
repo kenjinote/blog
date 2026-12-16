@@ -1,6 +1,5 @@
 ---
 title: "Algoritmo de detección de ciclos de Floyd (El algoritmo de la liebre y la tortuga)"
-date: "2026-09-24T19:44:38+09:00"
 image: "eyecatch.jpg"
 date: 2026-09-14T00:00:00+09:00
 description: "Explicamos en detalle el famoso 'Algoritmo de detección de ciclos de Floyd' (Algoritmo de la liebre y la tortuga) para detectar ciclos en listas o grafos, con diagramas, fórmulas matemáticas e implementaciones en C++ y Rust."
@@ -17,13 +16,13 @@ slug: "floyds-cycle-finding"
 
 En ciencias de la computación, es extremadamente importante detectar si una estructura de datos contiene "ciclos" inesperados para evitar, entre otras cosas, bucles infinitos. Uno de los métodos más elegantes para resolver este problema es el **Algoritmo de detección de ciclos de Floyd** (Floyd's cycle-finding algorithm).
 
-Este algoritmo utiliza dos punteros que se mueven a diferentes velocidades (a menudo llamados seudónimamente "liebre" y "tortuga"), por lo que también es ampliamente conocido como el **Algoritmo de la liebre y la tortuga** (Tortoise and Hare Algorithm).
+Este algoritmo utiliza [dos punteros](https://kenji.blog/es/p/c-language-pointers-memory-management-stack-heap/) que se mueven a diferentes velocidades (a menudo llamados seudónimamente "liebre" y "tortuga"), por lo que también es ampliamente conocido como el **Algoritmo de la liebre y la tortuga** (Tortoise and Hare Algorithm).
 
 En este artículo, explicaremos en detalle desde el funcionamiento de este algoritmo hasta su contexto matemático, pasando por ejemplos concretos de implementación en C++ y [Rust](https://kenji.blog/es/p/webassembly-wasm-current-future/).
 
 ## ¿Qué es la detección de ciclos?
 
-En una lista enlazada simple (Singly Linked List) o en un grafo de transición de estados, cuando al seguir los nodos se llega de nuevo a un nodo visitado anteriormente, a esta estructura se le llama **ciclo**.
+En una lista enlazada simple (Singly Linked List) o en un [grafo de transición de estados](https://kenji.blog/es/p/tree-graph-data-structures-search-dfs-bfs-dijkstra/), cuando al seguir los nodos se llega de nuevo a un nodo visitado anteriormente, a esta estructura se le llama **ciclo**.
 
 Por ejemplo, consideremos la siguiente lista enlazada.
 
@@ -90,7 +89,7 @@ Por lo tanto, la longitud total del ciclo es $C = y + z$.
 Cuando la tortuga y la liebre colisionan, la distancia recorrida por cada una es la siguiente:
 
 - Distancia de la tortuga: $d_T = x + y$
-- Distancia de la liebre: $d_H = x + y + kC$ (donde $k$ es el número de vueltas que dio la liebre al ciclo)
+- Distancia de la liebre: $d_H = x + y + kC$ (donde $k \ge 1$ cuenta cuántas longitudes completas del ciclo ha recorrido la liebre de más que la tortuga)
 
 Dado que la liebre se mueve al doble de velocidad que la tortuga, se cumple la siguiente ecuación:
 
@@ -303,9 +302,9 @@ fn main() {
 
 Este algoritmo tiene unas características de rendimiento excelentes.
 
-- **Complejidad de tiempo**: $O(N)$
-  La liebre se mueve un máximo de $N$ pasos hasta entrar al ciclo, y una vez en el ciclo, se mueve un máximo de longitud del ciclo $C$ pasos hasta alcanzar a la tortuga. Puesto que $C \le N$, el número total de pasos se mantiene en tiempo lineal.
-- **Complejidad de espacio**: $O(1)$
+- **Complejidad de tiempo**: [$O(N)$](https://kenji.blog/es/p/time-space-complexity-big-o-notation-examples/)
+  Sea $\mu$ el número de nodos anteriores a la entrada del ciclo y $C$ la longitud del ciclo; por tanto, el número total de nodos es $N = \mu + C$. La tortuga llega al ciclo en un máximo de $\mu$ iteraciones, momento en que la liebre ya también está dentro. Una vez que ambos punteros están en el ciclo, su distancia relativa se reduce en un nodo por iteración, por lo que se encuentran en un máximo de $C$ iteraciones adicionales. Así, la colisión ocurre en un máximo de $\mu + C = N$ iteraciones y el tiempo es $O(N)$.
+- **Complejidad de espacio**: [$O(1)$](https://kenji.blog/es/p/time-space-complexity-big-o-notation-examples/)
   No es necesario recordar los nodos visitados utilizando un conjunto hash, basta con mantener únicamente dos variables de puntero, por lo que la memoria adicional requerida es de espacio constante.
 
 ## Otros ejemplos de aplicación
@@ -313,7 +312,7 @@ Este algoritmo tiene unas características de rendimiento excelentes.
 El algoritmo de detección de ciclos de Floyd no se utiliza únicamente para detectar ciclos en listas enlazadas, sino que se aplica a diversos algoritmos.
 
 1. **Algoritmo $\rho$ (rho) de Pollard para la factorización**:
-   Es un algoritmo que encuentra eficientemente los factores primos de números compuestos enormes aprovechando que la secuencia de salida de un generador de números aleatorios entra en un ciclo. Es un poderoso algoritmo de factorización utilizado también en el campo de la criptografía.
+   El método rho de Pollard itera una función módulo $n$ y genera así una secuencia en un espacio de estados finito que acaba siendo periódica. Combina la detección del ciclo con el cálculo del máximo común divisor entre $n$ y la diferencia de dos términos de la secuencia para encontrar un factor no trivial de un número compuesto. Para detectar el ciclo puede utilizarse el método de Floyd ([Wolfram MathWorld](https://mathworld.wolfram.com/PollardRhoFactorizationMethod.html)).
 2. **Detección de números duplicados (Find the Duplicate Number)**:
    Por ejemplo, supongamos que hay un arreglo con $N+1$ elementos, donde el valor de cada elemento está en el rango de $1$ a $N$. Según el principio del palomar, al menos un número está duplicado. Al tratar los elementos del arreglo como "punteros al siguiente índice", se puede aplicar a la técnica de encontrar la duplicación de elementos como el punto de inicio de un ciclo, manteniendo el espacio del arreglo en $O(1)$. Este es un problema de entrevista de programación muy común en plataformas como LeetCode.
    Específicamente, dado un arreglo `nums`, se define la transición de estados como `next_node = nums[current_node]`. La existencia de un valor duplicado significa que hay transiciones al mismo valor (es decir, el mismo nodo siguiente) desde múltiples índices diferentes, lo que forma la entrada al ciclo. Por lo tanto, al aplicar el algoritmo de la liebre y la tortuga tal cual, se puede identificar el valor duplicado (punto de inicio del ciclo) con una complejidad de tiempo de $O(N)$ y de espacio de $O(1)$.

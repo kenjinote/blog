@@ -1,0 +1,161 @@
+{
+  "version": 1,
+  "article": "post/floyds-cycle-finding",
+  "updatedAt": "2026-12-16",
+  "reviewer": "Codex (AI)",
+  "kind": "ai",
+  "status": "full_scope_ai_review_integrated_unpublished",
+  "source": {
+    "file": "post/floyds-cycle-finding/index.md",
+    "hash": "424079edafedece9aa8d2fcce586799e9898f24251170821c9796ad1e59ea93c"
+  },
+  "translations": {
+    "post/floyds-cycle-finding/index.ar.md": {
+      "hash": "23917fd1618cc2aae6b795c434a8ed431d74cdc479dc6c97bb41ff65dd842b2b",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "kind": "ai",
+      "status": "checked",
+      "note": "Corrected the cycle sequence arrows to 3 → 4 → 5 → 3; aligned links and technical corrections."
+    },
+    "post/floyds-cycle-finding/index.de.md": {
+      "hash": "b5e0f8fc420581ebeb6ca6e42e8976f88ea8c056abf0d456e5c761312dfea58b",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "kind": "ai",
+      "status": "checked",
+      "note": "Removed false links from the compound Zustand transition word; linked the state-transition graph to its proper article."
+    },
+    "post/floyds-cycle-finding/index.en.md": {
+      "hash": "6c7b70c23544b849ae19fcaf0f12ecc1798fba3f0f383bcd2dd62a44f4c97437",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "kind": "ai",
+      "status": "checked",
+      "note": "Replaced a Japanese Rust collision comment with an English comment; aligned technical corrections."
+    },
+    "post/floyds-cycle-finding/index.es.md": {
+      "hash": "34744d89768721dd872a37099296ae1f6b7e58d3210749f7bc37c1501307c4a9",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "kind": "ai",
+      "status": "checked",
+      "note": "Aligned this translation with the corrected Japanese source and localized internal article links."
+    },
+    "post/floyds-cycle-finding/index.fr.md": {
+      "hash": "00449b701372bf2f4ddb7c1eb2e8f09c5a962f8ae66047293ee748e5e7ee79d5",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "kind": "ai",
+      "status": "checked",
+      "note": "Aligned this translation with the corrected Japanese source and localized internal article links."
+    },
+    "post/floyds-cycle-finding/index.hi.md": {
+      "hash": "80e90ead0f3e4a5145f6021d97753c70623f2170d0faad1d1e2271fe34267082",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "kind": "ai",
+      "status": "checked",
+      "note": "Aligned this translation with the corrected Japanese source and localized internal article links."
+    },
+    "post/floyds-cycle-finding/index.id.md": {
+      "hash": "7bd7fff84eae866ff371d197b762df2154852911f17f2ea4b5f50f03e73ee50c",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "kind": "ai",
+      "status": "checked",
+      "note": "Aligned this translation with the corrected Japanese source and localized internal article links."
+    },
+    "post/floyds-cycle-finding/index.ko.md": {
+      "hash": "6a7345d97130348d1b5087eabc2e9e6dd21ad650f9f44da10f209406174cc7ea",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "kind": "ai",
+      "status": "checked",
+      "note": "Fixed malformed Markdown bold spans; aligned links and technical corrections."
+    },
+    "post/floyds-cycle-finding/index.pt.md": {
+      "hash": "fb3849ed65cb1ac65a8edf961bf074dfa824bcae594267ac08782af1ee27e25e",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "kind": "ai",
+      "status": "checked",
+      "note": "Aligned this translation with the corrected Japanese source and localized internal article links."
+    },
+    "post/floyds-cycle-finding/index.ru.md": {
+      "hash": "e4bc6f7d3460bf53c945666bb7c2b0c39ce02012ba7f2d338d93370116d364ad",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "kind": "ai",
+      "status": "checked",
+      "note": "Aligned this translation with the corrected Japanese source and localized internal article links."
+    },
+    "post/floyds-cycle-finding/index.zh-cn.md": {
+      "hash": "6ea334caa756df43d09a22d38d2118ad980df24930a1538e4254e981b8935c8a",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "kind": "ai",
+      "status": "checked",
+      "note": "Aligned this translation with the corrected Japanese source and localized internal article links."
+    },
+    "post/floyds-cycle-finding/index.zh-tw.md": {
+      "hash": "838f6ed3d795d0c233ff29772ab78ce3742b4a10b385308eed918fc2ddc412f7",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "kind": "ai",
+      "status": "checked",
+      "note": "Aligned this translation with the corrected Japanese source and localized internal article links."
+    }
+  },
+  "scope": {
+    "editions": 13,
+    "translations": 12,
+    "checks": [
+      "meaning",
+      "terminology",
+      "mathematics",
+      "code",
+      "links"
+    ],
+    "displayEquations": 7,
+    "codeSamples": [
+      "C++",
+      "Rust"
+    ],
+    "internalLinkTargetsPerLocale": 5
+  },
+  "findings": [
+    "Corrected the C++ sample’s overwritten next pointers, leak, and invalid dereference in all 13 editions.",
+    "Corrected the complexity proof: after at most μ iterations both pointers are in the cycle, then meet within at most C further iterations; total ≤ μ+C=N.",
+    "Clarified k as a positive integer counting extra full cycle lengths the Hare travels beyond the Tortoise.",
+    "Replaced the inaccurate random-number-generator explanation of Pollard rho with iterative modular sequence, cycle detection, and gcd factor checks; added Wolfram MathWorld source.",
+    "Corrected reversed cycle arrows in Arabic; removed false German Zustand links; normalized malformed Korean bold markup; aligned localized internal references."
+  ],
+  "build": {
+    "command": "hugo --minify [isolated 13-locale article build]",
+    "hugoVersion": "0.139.0",
+    "exitCode": 0,
+    "generatedLocalizedArticlePages": 13,
+    "staticHtmlChecks": {
+      "viewportPresent": 13,
+      "duplicateIds": 0,
+      "imagesMissingAlt": 0,
+      "replacementCharacters": 0,
+      "missingLocalizedInternalTargets": 0
+    },
+    "notes": [
+      "Seven display equations and C++/Rust code logic match across all editions.",
+      "Portuguese theme i18n warnings remain.",
+      "Browser visual inspection and runtime code execution were not performed."
+    ]
+  },
+  "integration": {
+    "status": "staged_on_D_not_integrated",
+    "reason": "C: had 0 bytes free at the last verified check; patch application is deferred until workspace storage is available."
+  },
+  "publication": {
+    "status": "not_published",
+    "postPublicationChecks": "pending"
+  },
+  "buildEvidence": "docs/translation-review/post/floyds-cycle-finding/render-2026-12-16.json"
+}

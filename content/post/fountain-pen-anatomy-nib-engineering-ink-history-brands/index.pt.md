@@ -17,534 +17,175 @@ image: "eyecatch.jpg"
 ---
 
 
-## 1. Introducao: O microcosmo de tinta, gravidade e capilaridade
+## 1. Introdução: tinta, pena e papel
 
-A caneta-tinteiro transcende a condicao de mero instrumento de escrita para se consolidar como o objeto mais sensual e filosofico ja moldado pelas maos humanas. No exato instante em que a ponta metalica toca a folha de papel, sem exigir qualquer forca para baixo, a tensao superficial da tinta liquida e as forcas capilares das fibras vegetais atraem um fluido denso e lustroso que desliza sem resistencia sobre a superficie. Sua sensacao de escrita e frequentemente comparada a "uma lâmina afiada deslizando suavemente sobre o gelo polido" ou "a caricia sutil de uma pluma sobre a pele".
+Uma caneta-tinteiro armazena tinta no corpo e a conduz pela pena até o papel. A sensação ao escrever e a largura do traço dependem do desenho da pena, do ângulo e da pressão, da tinta, do papel e da combinação desses fatores. Em geral, não é preciso pressionar com força, mas a resposta varia de uma pena para outra.
 
-No interior de uma caneta-tinteiro, forcas hidrodinâmicas antagonicas--pressao atmosferica, gravidade, capilaridade e tensao superficial liquida--coexistem em um equilibrio dinamico extremamente refinado. Se o ar penetrar com excessiva rapidez no reservatorio, a tinta extravasa descontroladamente em gotas volumosas ("borroes" ou "burping"). Se a admissao de ar for bloqueada, o fluxo de tinta cessa de imediato, deixando apenas riscos claros e secos na pagina. Sustentar esse equilibrio bifasico microscopico ao longo de decadas sem qualquer componente mecânico movel, dependendo exclusivamente dos microcanais estacionarios do "alimentador" e da "pena", representa um dos pontos culminantes da engenharia de precisao.
+Durante a escrita, o fluxo de tinta e o retorno de ar pelo alimentador atuam em conjunto. A capilaridade participa desse processo, mas os detalhes dependem do projeto. [Explicação da Pilot sobre o alimentador](https://www.pilot.co.jp/media/knowledge/008.html).
 
-```
-[Componentes essenciais da caneta-tinteiro e suas funcoes]
+Os principais componentes são a pena, o alimentador, a seção de apoio, o corpo com reservatório e a tampa. Materiais, canais, vedação e sistemas de abastecimento variam conforme o modelo.
 
-1. Pena (Nib):
-   - Forjada em ligas de ouro 14K, 18K, 21K ou aco inoxidavel.
-   - Estrutura em viga elastica que absorve a pressao de escrita e se abre elasticamente para modular o traco.
-   - Soldada no vertice com uma esfera microscopica de liga ultradura de metais nobres (osmio, iridio, rutenio, tungstênio).
-
-2. Alimentador (Feed):
-   - Usinado em ebonite (borracha vulcanizada dura) ou moldado por injecao em polimero termoplastico ABS.
-   - Integra um canal capilar central para a tinta e dezenas de aletas transversais coletoras (brânquias) que amortecem surtos de pressao e temperatura.
-
-3. Secao de empunhadura (Grip Section):
-   - Regiao ergonomica sustentada pelos dedos do utilizador. Aloja a pena e o alimentador em ajuste justo sob pressao.
-
-4. Corpo (Barril / Barrel):
-   - Estrutura exterior que envolve o reservatorio de tinta, o mecanismo de embolo ou o cartucho/conversor. Confeccionado em celuloide, ebonite, resina nobre ou metais preciosos.
-
-5. Tampa e sistema hermetico:
-   - Evita a evaporacao do solvente aquoso durante as pausas na escrita. Utiliza tampas internas com mola, como o mecanismo "Slip & Seal" da Platinum.
-
-6. Sistema de abastecimento:
-   - Cartuchos descartaveis, conversores de pistao, mecanismos de embolo com rosca diferencial, embolos de succao por vacuo plunger ou enchimento direto por conta-gotas.
-```
-
-Uma caneta-tinteiro transforma-se organicamente em resposta ao ângulo de escrita, a pressao exercida, a velocidade do traco e a composicao fisico-quimica da tinta e do papel. Ao longo de anos de uso intimo, o ponto microscopico de liga nobre desgasta-se e pole-se contra o papel, adaptando-se com fidelidade a fisionomia motora de seu dono. Essa metamorfose organica ("aging") molda uma peca personalizada e insubstituivel, sem similar entre os artigos descartaveis modernos.
-
-Este tratado disseca com rigor cientifico e contexto historico todos os aspectos da caneta-tinteiro: a genealogia de suas patentes pioneiras, a metalurgia e elasticidade aplicadas as penas de ouro, a dinâmica de fluidos dos alimentadores, a cinetica quimica das tintas ferrogalicas e os modelos lendarios das tradicionais manufaturas europeias (Montblanc, Pelikan, Parker) e japonesas (Sailor, Pilot, Platinum).
+A condição da pena pode mudar com o uso prolongado, mas o desgaste e seus efeitos dependem da caneta e do modo de uso. Este artigo aborda história, mecanismos, tinta e cuidados, além de alguns modelos e fabricantes.
 
 ---
 
 ## 2. Historia da invencao e genealogia das inovacoes tecnologicas
 
-### 2.1 A tragédia de Lewis Edson Waterman e o "alimentador de tres fissuras"
+### 2.1 Lewis Edson Waterman e a patente de alimentação capilar de 1884
 
-O advento da moderna caneta-tinteiro nasceu de um constrangedor fracasso nos negocios.
-Em 1883, **Lewis Edson Waterman**, corretor de seguros na cidade de Nova York, preparava-se para firmar uma substancial apolice com um cliente de grande porte. No momento crucial da assinatura, Waterman ofereceu ao cliente uma caneta com reservatorio entao considerada de ponta. Naquele instante fatidico, o instrumento falhou: um borrão macico de tinta jorrou sobre o contrato, arruinando o documento legal. Enquanto Waterman corria desesperadamente ao seu escritorio para redigir uma segunda via, um corretor concorrente interveio e assegurou a assinatura.
+É muito repetida a história de que Waterman começou a inventar sua caneta depois que um vazamento de tinta arruinou um contrato comercial. Não foram identificadas provas contemporâneas que confirmem o episódio, portanto ele não deve ser apresentado como fato comprovado. A [biografia da EBSCO](https://www.ebsco.com/research-starters/history/lewis-waterman) também o trata como uma anedota controversa.
 
-Marcado por esse revés, Waterman decidiu criar um instrumento de escrita confiavel que jamais vazasse ou falhasse.
-
-```
-[O impasse hidraulico enfrentado por Waterman e sua solucao]
-
-  [Falhas das primeiras canetas com reservatorio]
-  - A tinta fluia impulsionada unicamente por uma gravidade sem controle.
-  - Sem um canal dedicado a reposicao de ar, criava-se um vacuo negativo
-    no interior do tubo que interrompia bruscamente o fluxo.
-  - Quando o calor das maos aquecia o ar confinado no barril, a expansao termica
-    expelia subitamente a tinta na forma de pingos destruidores.
-           |
-           v
-  [A inovacao patenteada por Waterman em 1884: "The Three-Fissure Feed"]
-  - Abertura de tres sulcos capilares paralelos, finos como fios de cabelo, em um alimentador de ebonite.
-  - [Dinâmica capilar bifasica em contracorrente]:
-    1. A tinta liquida desce espontaneamente em direcao a pena por capilaridade e tensao superficial.
-    2. Simultaneamente, bolhas de ar sobem por ranhuras vizinhas em direcao ao reservatorio.
-    --> Estabelecia-se pela primeira vez o equilibrio autorregulado de troca ar-liquido!
-```
-
-Com a patente de 1884, Waterman assentou a base hidraulica de todas as canetas-tinteiro que se seguiriam. Celebrado como o "pai da caneta-tinteiro moderna", fundou uma companhia de alcance internacional.
+Uma fonte primária verificável é a patente norte-americana nº 293.545 de Waterman, intitulada “Fountain-Pen”. Concedida em 12 de fevereiro de 1884, ela descreve e ilustra um alimentador projetado para regular o fluxo de tinta. Consulte o [texto da patente](https://patents.google.com/patent/US293545A/en). Essa melhoria contribuiu para o desenvolvimento das canetas-tinteiro práticas; os mecanismos modernos não descendem todos de uma única invenção.
 
 ### 2.2 O "Lucky Curve" de George Safford Parker
 
-Em 1888, em Janesville, Wisconsin, o instrutor de telegrafia **George Safford Parker** fundou a Parker Pen Company sob o lema: "Construa uma caneta melhor e as pessoas a comprarao". Ciente de que os cavalheiros manchavam habitualmente seus coletes ao retirar as canetas do bolso, Parker patenteou em 1894 o seu celebre alimentador curvo **"Lucky Curve"**.
-
-```
-[Mecanismo de drenagem capilar anti-vazamento Lucky Curve da Parker]
-
-[Alimentador reto tradicional]
-  - Quando guardada na vertical no bolso, restava tinta estagnada nas ranhuras do alimentador.
-  - O calor do corpo expandia o ar do barril, empurrando essa tinta residuaria para o interior da tampa.
-           |
-           v
-[Alimentador curvo Lucky Curve]
-  - A cauda do alimentador de ebonite curvava-se em pescoco de cisne, encostando
-    na parede interna da câmara do reservatorio.
-  - Ao colocar a caneta em pe, a atracao capilar sugava a tinta acumulada de volta para o barril (drenagem capilar).
-  --> Nascia uma caneta de seguranca limpa para o homem em movimento!
-```
-
-Essa inovacao propulsou a expansao da Parker, culminando na decada de 1920 no lancamento da monumental "Duofold" em celuloide Permanite vermelho-coral, icone estetico da Era do Jazz.
+George Safford Parker fundou sua empresa de canetas em 1888 e patenteou o alimentador Lucky Curve em 1894. Seu formato curvo foi projetado para devolver o excesso de tinta ao corpo e reduzir vazamentos. A Parker descreve o sistema como uma forma de recolher a tinta excedente do alimentador durante o armazenamento; isso não garante ausência total de vazamentos. [História da Parker](https://www.parkerpen.com/legacy.html).
 
 ### 2.3 A Pelikan e o mecanismo de embolo com rosca diferencial de Theodor Kovacs
 
-Ate o final dos anos 1920, o abastecimento de tinta dependia de conta-gotas manuais ou de sacos internos de latex espremidos por alavancas de metal. Esses sacos de borracha deterioravam-se, endureciam e rompiam em poucos anos sob o ataque dos acidos da tinta, alem de oferecerem uma capacidade de armazenamento reduzida.
-
-Em 1929, a tradicional casa quimica e de tintas de Hannover, **Pelikan**, adquiriu a patente do engenheiro hungaro **Theodor Kovacs** e lancou a primeira caneta-tinteiro dotada de **"mecanismo de embolo com rosca diferencial"**.
-
-Esse mecanismo empregava um eixo com dois passos de rosca helicoidais de inclinacao desigual. Uma rotacao minima do botao traseiro acionava o embolo vedante em um curso longo dentro do cilindro. Ao dispensar o saco de latex e transformar todo o barril no proprio tanque, a Pelikan multiplicou por duas a tres vezes a autonomia de tinta, garantindo durabilidade e estanqueidade exemplares. Essa concepcao estrutural serviu de modelo direto para as linhas Pelikan Souveran e Montblanc Meisterstuck.
+A Pelikan informa que adquiriu a patente do mecanismo de pistão diferencial do engenheiro húngaro Theodor Kovacs e lançou em 1929 sua primeira caneta-tinteiro com esse sistema. Foi um marco na história de produtos da Pelikan, mas não significa que tenha sido o primeiro mecanismo de enchimento por pistão de qualquer tipo. A descrição se limita ao que a fabricante documenta. [Relatório de 90 anos da Pelikan](https://www.pelikan.com/images/assets/picb/Annual_Report_2019_Part_1.pdf?download=).
 
 ---
 
 ## 3. Anatomia e arquitetura fisica da caneta-tinteiro
 
-Todos os componentes de uma caneta-tinteiro sao concebidos para cumprir rigorosos parâmetros mecânicos e hidrodinâmicos.
-
-```
-[Arquitetura em corte transversal longitudinal de uma caneta-tinteiro]
-
-         [Pena / Nib]
-          /----------\  <-- Ponto de escrita (Liga ultradura de iridio)
-         /   Respiro  \
-        /     ( )      \  Fenda capilar (Slit)
-       /       |        \
-       |       |        |
--------+----------------+------- [Secao de empunhadura]
-  |   [Alimentador / Feed] |
-  | Canal central + Aletas |
--------+----------------+-------
-       | Reservatorio   | [Corpo / Barril]
-       | (Câmara de pistao|
-       |  / Conversor)  |
-       |                |
-       | Vedacao embolo |
-       +----------------+
-       | Rosca diferenc.| [Botao traseiro de giro]
-```
 
 ### 3.1 Geometria da pena: dinâmica dos fluidos da fenda e do respiro
 
-A pena e estampada a partir de uma chapa metalica delgada e conformada em uma curvatura em abobada. Essa configuracao arqueada confere rigidez estrutural a flexao sobre uma folha metalica de espessura microscopica.
-
-1. **A Fenda capilar (Slit)**:
-   - A incisao central longitudinal que se estende do orificio de respiro ate o vertice apresenta um afunilamento continuo (tapering), reduzindo-se a dezenas de micrômetros na ponta extrema.
-   - Conforme a equacao de Young-Laplace ($P_c = \frac{2\gamma \cos\theta}{r}$), a pressao capilar intensifica-se a medida que a distância diminui. A tinta e assim aspirada com forca em direcao ao ponto mais estreito da ponta, assegurando deposicao estavel no instante do contato com as fibras do papel.
-
-2. **O Respiro (Breather Hole)**:
-   - Orificio circular, acoracoado ou em fenda de fechadura na raiz da incisao capilar.
-   - **Alivio de concentracoes de tensao**: Quando a escrita afasta lateralmente os gavioes da pena, concentram-se tensoes de tracao criticas no fundo do corte. A curva suave do orificio distribui as forcas de cisalhamento, evitando microfraturas por fadiga mecânica.
-   - **Ventilacao neumatica**: Garante a entrada suave de bolhas de ar para o interior do canal do alimentador, restabelecendo a pressao hidrostatica.
+A fenda conecta o alimentador à ponta. O fluxo depende da geometria das duas peças e de propriedades da tinta como tensão superficial, viscosidade e molhabilidade; a equação capilar, sozinha, não estabelece um padrão universal em direção à ponta. A abertura na base costuma ser chamada de orifício respirador, mas sua forma e função variam e ela não é necessariamente a única via de ar. [Estudo de fluidos](https://www.sciencedirect.com/science/article/pii/S0021979720305877).
 
 ### 3.2 Estrutura lamelar do alimentador e amortecimento de pressao
 
-A parte inferior e as laterais do alimentador exibem dezenas de aletas transversais estreitas (brânquias coletoras). Essa estrutura funciona como um **condensador (amortecedor) hidraulico**.
+O alimentador combina canais de tinta com caminhos de retorno de ar ao reservatório. Aletas ou ranhuras podem reter temporariamente o excesso em alguns projetos, mas forma e capacidade variam e elas não evitam todo vazamento. Siga as instruções do fabricante diante de mudanças de temperatura ou pressão. [Patente de aletas coletoras](https://patents.google.com/patent/US3532436A/en); [patente sobre vazamento por pressão](https://patents.google.com/patent/US3606556A). A ebonite é uma borracha dura usada em alguns alimentadores; o material sozinho não determina molhabilidade ou fluxo.
 
-```
-[Acao amortecedora das aletas do alimentador sob variacoes termicas e barometricas]
+### 3.3 O mecanismo Slip & Seal da Platinum
 
-[Estado de equilibrio e repouso]
-  - A tinta desloca-se exclusivamente pelo canal central para a pena. As aletas contem ar.
-           |
-           v
-[Aumento termico (calor da mao) ou queda de pressao (altitude / cabine de aviao)]
-  - O ar aprisionado no barril expande-se termicamente (Lei de Charles: V e proporcional a T).
-  - A massa gasosa empurra com forca o excesso de tinta em direcao a saida!
-           |
-           v
-[Captura capilar defensiva]
-  - Antes que a tinta goteje para fora da pena,
-    os estreitos espacos capilares entre as aletas retêm o liquido de imediato!
-           |
-           v
-[Retomada da escrita ou retorno termico]
-  - Ao escrever, a tinta retida nas aletas e consumida prioritariamente,
-    liberando novamente os espacos para o ar.
-```
+A tinta pode secar durante o armazenamento, mas o tempo depende da caneta, da tinta e das condições de conservação. A Platinum descreve o Slip & Seal da #3776 Century como um mecanismo de vedação na tampa rosqueável, projetado para reduzir o ressecamento. [Descrição do fabricante](https://www.platinum-pen.co.jp/en/slipseal/1000/).
 
-Nas canetas de altissima linhagem, a **ebonite (borracha natural vulcanizada com enxofre)** permanece como a escolha indiscutivel. Apresenta uma molhabilidade de superficie (ângulo de contato liquido $\theta$ baixissimo) consideravelmente superior aos polimeros plasticos, impedindo a quebra do menisco de tinta.
 
-### 3.3 O mecanismo "Slip & Seal" da Platinum: termodinâmica de hermeticidade absoluta
+Quando a caneta está tampada, uma tampa interna envolve a seção e melhora a vedação ao redor do bico, ajudando a retardar o ressecamento da tinta. A Platinum informa que o mecanismo da #3776 Century foi projetado para manter a tinta utilizável após cerca de dois anos com a caneta tampada. Trata-se de uma condição de desempenho declarada pelo fabricante; o resultado depende do armazenamento, da tinta e do estado da caneta.
 
-O calcanhar de Aquiles das canetas-tinteiro residia na evaporacao paulatina da agua da tinta dentro da tampa apos semanas de repouso, solidificando residuos secos que bloqueavam o canal capilar. Mesmo tampas de rosca comuns permitem trocas gasosas atraves de seus filetes.
-
-A Platinum Pen contornou esse obstaculo em 2011 no seu modelo consagrado "#3776 Century" ao patentear o **"Slip & Seal Mechanism"**.
-
-```
-[Diagrama em corte transversal do mecanismo Slip & Seal]
-
-  Chassi externo da tampa
-  +-----------------------------------------------+
-  |   [Mola helicoidal de compressao]             |
-  |   \/\/\/\/\/\/\/\/\/\/\/\                     |
-  |   +-----------------------------------------+ |
-  |   | Tampa interna de resina maleavel        | |
-  |   | +-------------------------------------+ | |
-  |   | | [Câmara selada hermeticamente]      | | |
-  |   | |  A borda da secao encosta no labio  | | |
-  |   | |  sob a forca elastica da mola!      | | |
-  |   +--+----v-----------------------------v---+ |
-  |           [Bisel conico da secao]             |
-  +-----------------------------------------------+
-```
-
-Ao atarraxar a tampa, uma tampa interna flutuante de polimero suave toca a face anterior da secao de empunhadura. O aperto subsequente comprime a mola helicoidal, exercendo uma forca axial regular que conforma uma barreira estanque.
-
-Com essa solucao, **a evaporacao da tinta e restrita a uma fracao minima apos 24 meses de armazenamento**. A caneta inicia o traco sem qualquer hesitacao. Essa conquista tornou viavel o uso sem sobressaltos de tintas permanentes a base de nanoparticulas de carbono.
+Essa informação não garante compatibilidade com todas as tintas, inclusive as pigmentadas, nem impede que a tinta seque em qualquer condição. Consulte as instruções da caneta antes de escolher a tinta. [Descrição da Platinum](https://www.platinum-pen.co.jp/en/slipseal/1000/).
 
 ---
 
 ## 4. Metalurgia e mecanica elastica da pena
 
-A pena constitui a alma da caneta-tinteiro. As ligas de ouro ostentam soberania incontestavel ha mais de cem anos por conta de virtudes metalurgicas especificas.
+As penas podem ser feitas, entre outros materiais, de ligas de ouro e aço inoxidável. A sensação ao escrever e a durabilidade também dependem da geometria, da fabricação e do uso. As seções seguintes apresentam materiais e formatos de lapidação em termos gerais, considerando as diferenças entre modelos.
 
-### 4.1 Metalurgia das ligas de ouro (14K, 18K, 21K) e dinâmica do modulo de Young
+### 4.1 Ligas de ouro (14K, 18K, 21K) e características da pena
 
-O ouro puro (24K) e maleavel demais para suportar as forcas ciclicas do traco. A industria emprega ligas ternarias: 14 quilates (58,5% Au), 18 quilates (75,0% Au) e 21 quilates (87,5% Au), balanceadas com prata (Ag) e cobre (Cu).
+As marcações 14K, 18K e 21K indicam o teor de ouro de uma liga, mas não determinam sozinhas a rigidez, a flexibilidade ou a sensação ao escrever. Esses fatores também dependem dos demais elementos da liga, da espessura, da geometria, do tratamento térmico e do projeto. Uma pena de ouro continua sendo uma peça de liga. A Pilot descreve as ligas usadas em suas próprias penas; esses dados não devem ser generalizados para produtos de outros fabricantes. [Explicação da Pilot](https://www.pilot-custom.jp/en/feature/penpoint.html).
 
-```
-[Quadro comparativo de propriedades fisicas e mecanicas de metais de pena]
+### 4.2 Materiais e acabamento da ponta
 
-+-----------------+-------------+---------------------+--------------------+-------------------------------------------+
-| Material        | Teor de Ouro| Modulo Young (GPa)  | Limite Escoam.(MPa)| Sensacao de escrita e dinâmica elástica   |
-+-----------------+-------------+---------------------+--------------------+-------------------------------------------+
-| Aco Inoxidavel  |    0,0%     |      aprox. 200     |     300 - 600      | Muito rigido; sem flexao; toque estrito   |
-+-----------------+-------------+---------------------+--------------------+-------------------------------------------+
-| Ouro 14 Quilates|    58,5%    |      aprox. 110     |     450 - 650      | Razao aurea entre elasticidade e firmeza  |
-+-----------------+-------------+---------------------+--------------------+-------------------------------------------+
-| Ouro 18 Quilates|    75,0%    |      aprox. 95      |     350 - 500      | Toque macio e aveludado; padrao europeu   |
-+-----------------+-------------+---------------------+--------------------+-------------------------------------------+
-| Ouro 21 Quilates|    87,5%    |      aprox. 80      |     250 - 400      | Elasticidade suprema; responde ao fôlego  |
-+-----------------+-------------+---------------------+--------------------+-------------------------------------------+
-```
+Uma ponta dura é fixada na extremidade que toca o papel para reduzir o desgaste. Materiais e acabamento variam conforme o fabricante e o produto, e os detalhes divulgados podem ser limitados. A Pilot informa que usa uma liga resistente ao desgaste em seus próprios pontos e os finaliza à mão. É um exemplo do processo da Pilot, não uma especificação para outros produtos. [Explicação da Pilot](https://www.pilot-custom.jp/en/feature/penpoint.html).
 
-1. **Insolubilidade e resistencia a corrosao acida**:
-   - As tintas ferrogalicas convencionais caracterizam-se por marcante acidez (pH entre 1,5 e 2,5). Metais ferrosos ou ligas de latao sofrem oxidacao e dissolucao em poucas semanas.
-   - O ouro ostenta baixo potencial de ionizacao, preservando sua integridade fisica durante seculos de imersao em tintas quimicas ativas.
+### 4.3 Larguras e formatos de pena
 
-2. **Modulo de Young e memoria elastica (springback)**:
-   - Ao passo que o aco exibe um modulo de Young em torno de 200 GPa, as ligas de ouro situam-se entre 80 e 110 GPa. Para uma mesma espessura, **uma pena de ouro curva-se com metade da rigidez de uma pena de aco**.
-   - Gracas a processos de laminacao a frio e envelhecimento por precipitacao termica (tempera metalurgica), a estrutura cristalina ancora suas discordâncias, atingindo um alto limite de escoamento que impede deformacoes plasticas residuais.
+As indicações EF, F, M e B não são totalmente padronizadas entre fabricantes e linhas. O traço e o sombreamento também dependem da geometria da ponta, da tinta, do papel, do ângulo e da direção do movimento.
 
-### 4.2 Ponto de escrita em liga ultradura e lapidacao manual artesanal
-
-Se o ouro cru entrasse em atrito direto com as fibras abrasivas da folha, desgastar-se-ia em poucos meses. Por essa razao, solda-se na ponta uma microesfera de liga nobre ultradura, conhecida como **"Ponto de escrita" (Tipping Pellet)**.
-
-```
-[Sequência de forjamento e acabamento do ponto de liga dura]
-
-1. Metalurgia do po de metais refratarios (Liga Osmiridio / Rutenio):
-   - Combina osmio (Os), iridio (Ir), rutenio (Ru) e tungstênio (W).
-   - Ostenta dureza Mohs de 6,5 a 7,0, entregando resistencia ao desgaste compativel com o corindon e inércia quimica absoluta.
-
-2. Soldagem por resistencia eletrica de alta frequencia:
-   - A pastilha microscopica (0,5 a 1,5 mm de diâmetro) e unida a chapa de ouro por descarga eletrica pulsada em milissegundos.
-
-3. Fenda realizada com disco diamantado ultrafino:
-   - Uma lâmina circular impregnada de diamante (com espessura de dezenas de micras) cinde a pastilha soldada e o corpo de ouro simultaneamente.
-
-4. Lapidacao manual e polimento especializado:
-   - Mestres afinadores (pen doctors) modelam a esfera sobre pratos giratorios de cobre lubrificados com pastas diamantadas, quebrando arestas ate constituir esferas ou paraboloides impecaveis.
-```
-
-### 4.3 Graduacoes de pena (EF a BB) e formatos de lapidacao: Stub e Naginata-Togi
-
-A geometria da ponta estabelece a textura do traco no papel:
-
-- **Extra Fina / Fina (EF / F)**: Microesfera calibrada. Ideal para ideogramas condensados, formulismos matematicos e agendas de bolso.
-- **Media / Larga / Dupla Larga (M / B / BB)**: Superficie de contato espessa, menor pressao sobre o papel. Realca o sombreamento tonal das tintas ("shading").
-- **Stub e Italica**: Desbastadas em formato de formão plano retangular. Entregam linhas horizontais esguias e verticais encorpadas sem exigir forca da mão.
-- **Naginata-Togi (A lapidacao insigne da Sailor)**: Inspirada na lâmina arqueada de uma espada tradicional japonesa (*naginata*). A largura da linha varia gradualmente de acordo com o ângulo de inclinacao: posicao ereta produz tracos capilares finos; ângulo inclinado alarga o traco com exuberância. Replica com graca as modulacoes dos pinceis orientais (*tome*, *hane*, *harai*).
+- **EF / F**: indicam larguras finas, mas o traço real varia conforme o produto.
+- **Stub / Italic**: lapidações de borda larga que podem criar variação conforme a orientação da pena e a direção do traço. A borda e o resultado dependem da lapidação.
+- **Naginata-Togi**: pena especial da Sailor. Segundo a fabricante, tende a produzir traços mais largos em ângulo baixo e mais finos quando mantida ereta; foi projetada para expressar os traços dos kanji. [Descrição do produto Sailor](https://en.sailor.co.jp/product/10-7121/).
 
 ---
 
 ## 5. Arquitetura mecanica dos sistemas de abastecimento de tinta
+Ao longo do tempo, foram desenvolvidos diversos mecanismos para levar tinta ao reservatório das canetas-tinteiro.
 
-Mais de cem anos de experimentacao suscitaram uma rica variedade de engenhos para carregar e estocar o liquido no interior do corpo.
+### 5.1 Como funcionam as canetas de pistão
 
-```
-[Painel comparativo dos principais sistemas de succao de tinta]
-
-+--------------------+---------------+--------------------+---------------------------------------------------+
-| Sistema            | Capacidade    | Manutencao         | Aspectos tecnicos e apreciacao funcional          |
-+--------------------+---------------+--------------------+---------------------------------------------------+
-| Cartucho descartav.| Pequena(0,8-1)| Extremamente facil | Tubo polimerico simples; otimo para locomocao     |
-+--------------------+---------------+--------------------+---------------------------------------------------+
-| Conversor rotativo | Pequena(0,5-8)| Facil              | Embolo de rosca acoplavel a haste do cartucho     |
-+--------------------+---------------+--------------------+---------------------------------------------------+
-| Pistao integrado   | Alta (1,5-2ml)| Moderada           | Rosca diferencial embutida no corpo; Souveran/149 |
-+--------------------+---------------+--------------------+---------------------------------------------------+
-| Plunger a vacuo    | Ampla (2-3ml) | Conjunto complexo  | Movimento rapido de haste sob vacuo; carga veloz  |
-+--------------------+---------------+--------------------+---------------------------------------------------+
-| Conta-gotas direto | Enorme (3-5ml)| Requer prudência   | Tinta gotejada diretamente no chassi; alta carga  |
-+--------------------+---------------+--------------------+---------------------------------------------------+
-```
-
-### 5.1 Mecanica de rosca diferencial em canetas a pistao
-
-O mecanismo de pistao desenvolvido pela Pelikan e pela Montblanc funciona a partir de um engenhoso sistema de fusos com passos de rosca dispares.
-Ao girar o botao traseiro no sentido anti-horario, a rosca interna impulsiona a cabeca do pistao para frente, expelindo o ar residual. Ao mergulhar a pena no vidro de tinta e girar o manipulo no sentido horario, o embolo retrocede gerando uma intensa forca de succao que suga a tinta pelos canais do alimentador. O acabamento dos aneis vedantes e do cano confere uma acao macia, sem folgas ou irregularidades.
+Uma caneta de pistão altera o volume do reservatório ao mover um êmbolo para aspirar tinta. O procedimento varia conforme o modelo. A Pelikan afirma que lançou em 1929 sua primeira caneta com mecanismo de pistão diferencial patenteado; esse dado de sua história não deve ser generalizado para todos os fabricantes ou sistemas. [Fonte da Pelikan](https://www.pelikan.com/images/assets/picb/Annual_Report_2019_Part_1.pdf?download=).
 
 ### 5.2 Sistema plunger a vacuo da Pilot (Custom 823)
 
-Adotado no modelo de prestígio "Custom 823" da Pilot, o dispositivo plunger a vacuo sintetiza os principios da aerodinâmica e mecânica dos fluidos.
+O manual do Pilot Custom 823 orienta puxar a haste do êmbolo e empurrá-la de volta para aspirar tinta, apertando a tampa traseira após o enchimento e quando a caneta não estiver em uso. A Pilot alerta que mudanças de pressão podem causar vazamento ou jato de tinta e orienta não usar a caneta em aviões. A tinta pigmentada Tsuwairo da Pilot também não é compatível com este modelo. Siga o manual atual; não presuma capacidade fixa nem proteção garantida contra vazamentos. [Manual Pilot](https://www.pilot.co.jp/support/warranty/en/fountain/custom823.html).
 
-1. Desrosqueia-se o botao traseiro e puxa-se a haste de aco inoxidavel totalmente para tras.
-2. Ao empurrar a haste para frente, o vedante conico de borracha comprime o ar dianteiro ao mesmo tempo em que desenvolve um alto vacuo na câmara estanque traseira.
-3. No momento em que o embolo atinge o fim de curso frontal (onde a parede interna do barril alarga sutilmente), o selo desfaz-se repentinamente por uma canaleta de descarga.
-4. **Com um silvo hidraulico caracteristico ("whoosh"), a pressao atmosferica impulsiona mais de 2 mililitros de tinta para dentro do barril em um instante!**
+---
 
-Ao atarraxar por completo o botao traseiro, uma valvula de borracha na ponta da haste veda o orificio de comunicacao com o alimentador. Esse bloqueio previne qualquer vazamento motivado por mudancas de pressao em voos internacionais.
+### 5.3 Exemplos de mecanismos antigos de abastecimento
+
+No início e em meados do século XX, foram comercializados diversos mecanismos de abastecimento. Os exemplos abaixo são específicos de certos modelos; construção e operação variavam.
+
+- **Sheaffer Snorkel (1952)**: usava um tubo extensível para abastecer sem mergulhar a pena na tinta. [História da Sheaffer](https://www.pens.co.uk/pen2paper/wp-content/uploads/2014/09/A-History-of-the-Sheaffer-Pen-Corporation.pdf).
+- **Parker Vacumatic**: utilizava um sistema de enchimento por diafragma. Alguns modelos tinham uma janela para observar o nível de tinta. [Referência Vacumatic](https://www.parkercollector.com/vacumatic/lockdown.shtml).
+- **Canetas de segurança**: alguns modelos recolhiam a pena para dentro do corpo ao guardar. Os mecanismos e vedantes variavam e não garantiam sempre evitar secagem ou vazamentos. [Exemplo de patente](https://patents.google.com/patent/US1505262A/en).
+
+### 5.4 Materiais do corpo: ebonite, celuloide e laca
+
+O material do corpo pode influenciar peso, toque e aparência; equilíbrio e durabilidade também dependem da forma, do acabamento, do armazenamento e do uso.
+
+- **Ebonite (borracha dura)**: borracha endurecida por vulcanização. Aparência e cuidados variam conforme o produto e o acabamento. [Orientações do Canadian Conservation Institute](https://www.canada.ca/en/conservation-institute/services/conservation-preservation-publications/canadian-conservation-institute-notes/care-rubber-plastic.html).
+- **Celuloide**: material à base de nitrato de celulose, geralmente plastificado com cânfora. É altamente inflamável; objetos antigos requerem cuidados e armazenamento adequados. [Orientação do Canadian Conservation Institute](https://www.canada.ca/en/conservation-institute/services/conservation-preservation-publications/canadian-conservation-institute-notes/display-storage-objects-cellulose-nitrate.html).
+- **Laca urushi**: usada como acabamento decorativo em algumas canetas. Técnicas e camadas variam; não se deve afirmar que bloqueia totalmente os raios UV nem que garante vida útil fixa. [Técnicas da Namiki](https://www.pilot-namiki.com/en/technique/).
 
 ---
 
 ## 6. Propriedades quimicas das tintas para caneta-tinteiro
 
-A tinta para caneta-tinteiro e uma composicao coloidal meticulosamente dosada que concilia corantes soluveis, substâncias tensoativas e reacoes redox.
+As tintas para caneta-tinteiro variam conforme o produto quanto a corantes, aditivos, canetas compatíveis e cuidados necessários. Este capítulo apresenta tipos comuns de tinta e pontos a verificar durante o uso.
 
-```
-[As tres grandes familias de tintas para caneta-tinteiro]
-
-1. Tinta a base de corantes soluveis (Dye-based Ink):
-   - Corantes organicos inteiramente dissolvidos em meio aquoso.
-   - Meritos: Jamais entope o alimentador; lavavel com facilidade em agua pura; paleta de matizes ilimitada.
-   - Demeritos: Fragilidade a agua; suscetivel a perda de cor sob a luz solar.
-
-2. Tinta pigmentada impermeavel (ex. Platinum Carbon Ink, Sailor Kiwaguro):
-   - Dispersao coloidal de nanoparticulas de negro de fumo ou pigmentos organicos estabilizados.
-   - Meritos: Inalteravel perante agua e solventes; traco firme sem dispersao; permanencia secular em arquivos.
-   - Cuidados: Se secar por completo no alimentador, sua remocao torna-se complexa.
-
-3. Tinta ferrogalica tradicional (Iron Gall Ink / Azul-Preto):
-   - A veneravel tinta quimica dos manuscritos medievais europeus, mesclando extratos tânicos a sais de ferro.
-```
+As tintas para caneta-tinteiro variam conforme o produto. As tintas corantes contêm corantes dissolvidos, enquanto as pigmentadas contêm partículas dispersas. Ambas podem deixar resíduos ou causar problemas de fluxo em certas condições; nenhuma tem garantia de nunca entupir ou de sempre sair apenas com água. Siga as instruções do fabricante da tinta e da caneta, sobretudo para tintas pigmentadas e ferrogálicas.
 
 ### 6.1 Quimica de oxidacao da tinta ferrogalica
 
-A tonalidade "Azul-Preto" clássica e obtida atraves da maceracao de acidos galico e tânico colhidos em galhas de plantas, adicionados a sulfato ferroso ($FeSO_4$).
+As tintas ferrogálicas tradicionais geralmente combinam taninos vegetais com sais de ferro, frequentemente sulfato ferroso; receitas históricas também podem incluir aglutinantes como goma-arábica. A composição e os aditivos variam conforme época, local e fabricante, portanto uma única reação ou valor de pH não se aplica a todas as tintas.
 
-```
-[Reacao redox e mecanismo de fixacao da tinta ferrogalica tradicional]
+Pesquisas de conservação de documentos históricos apontam a hidrólise ácida e a oxidação catalisada pelo ferro como fatores de degradação do papel. Esses resultados dizem respeito a tintas históricas sobre papel e não demonstram que toda tinta ferrogálica moderna para canetas tenha a mesma composição ou corroa qualquer pena. Consulte as orientações de compatibilidade e limpeza dos fabricantes. [Royal Society of Chemistry](https://edu.rsc.org/feature/paper-conservation/2020204.article); [pesquisa de conservação da Library of Congress](https://www.loc.gov/loc/lcib/0806/conservation.html).
 
-[No frasco acido (pH 1,5 a 2,5)]
-  - Os ions ferrosos (Fe2+) e o acido galico constituem um complexo soluvel e incolor.
-  - Adiciona-se um corante azul acido temporario para conceder visibilidade imediata ao traco.
-  --> Tonalidade imediata no papel: Azul claro e vibrante.
-                     |
-                     v Aplicacao na folha; exposicao ao oxigênio do ar (O2)
-[Oxidacao atmosferica]
-  - 4 Fe2+  +  O2  +  4 H+  -->  4 Fe3+  +  2 H2O
-  - Os ions ferricos (Fe3+) estabelecem fortes ligacoes quelantes com o acido galico!
-  - Fe3+ + Acido Galico / Taninos --> [Complexo de galato ferrico] (Polimero preto insoluvel)
-                     |
-                     v Passadas horas a dias
-[Fixacao molecular irreversivel]
-  - O precipitado preto penetra e vincula-se as fibras de celulose por ligacoes de hidrogênio.
-  --> Mudanca definitiva de azul para um preto-azulado denso e indelevel!
-  --> Resiste a agua, alcoois, solventes e desbotamento por raios UV.
-```
+### 6.2 Limpeza e manutenção de rotina
 
-Como subproduto dessa combinacao libera-se acido sulfurico ($H_2SO_4$). Nos alfarrabios seculares, esse acido acabava por desintegrar a celulose do papel ("queimadura de tinta"). As tintas ferrogalicas atuais moderam a acidez, entregando durabilidade documental sem agredir as penas de ouro.
+Siga as instruções de limpeza específicas da caneta e da tinta. A Pilot recomenda lavagem com água na manutenção habitual e alerta para não retirar a pena e o alimentador da seção nem usar álcool na superfície. Para tintas pigmentadas e ferrogálicas, consulte as instruções do produto; não use vitamina C, amônia ou limpadores ácidos/alcalinos caseiros, a menos que o fabricante recomende expressamente. Se os resíduos persistirem, use um produto aprovado para o modelo ou procure a assistência do fabricante. [Orientações de cuidado da Pilot](https://www.pilot.co.jp/support/fountain/1122817726639.html).
 
----
+### 6.3 Fisica e engenharia de papeis para escrita: Tomoe River e papel Foolscap
 
-## 5.5 Singular evolucao mecanica e engenharia de materiais das canetas vintage
-
-A chamada "Era de Ouro da Caneta-Tinteiro" (entre os anos 1920 e 1950) gerou refinamentos mecânicos de extrema engenhosidade, raros nos processos produtivos simplificados de hoje.
-
-```
-[Dispositivos historicos de alimentacao da Era Dourada]
-
-1. Sheaffer Snorkel Filler (1952):
-   - Obstaculo: O mergulho da pena e da boquilha no vidro de tinta manchava a secao, obrigando a limpeza com lenco.
-   - Estrutura: Girando-se o manipulo traseiro, um tubinho delgado de aco ("snorkel") projetava-se para fora do alimentador como o periscopio de um submarino.
-   - Dinâmica: Apenas o topo do tubo encostava na tinta. Ao comprimir o pistao neumatico Touchdown, a tinta era aspirada ao saco interno sem sujar a pena ou a secao. Ao retrair o botao, o tubo recolhia-se.
-   - Classificacao: A complicacao mecânica mais rebuscada na cronologia da escrita.
-
-2. Parker Vacumatic (decada de 1930):
-   - Excluiu os sacos de borracha comuns em favor de um diafragma elastico acionado por botão de pressao com o polegar.
-   - Ciclos sucessivos de vacuo aspiravam a tinta gradualmente para o interior do barril.
-   - Manufaturada em faixas de celuloide alternando camadas peroladas e transparentes, exibindo o nivel de tinta sob inspiracao Art Deco.
-
-3. Caneta de Seguranca (Safety Pen / Inicio do seculo XX):
-   - Ao fechar a tampa, um parafuso helicoidal retraia a pena para dentro do reservatorio liquido lacrado.
-   - Para escrever, girava-se o botão posterior, projetando e travando a pena a frente.
-   - Por permanecer submersa na tinta, a ponta nunca secava, enquanto anéis de vedacao barravam vazamentos.
-```
-
-### 5.6 Quimica e envelhecimento dos materiais de corpo: ebonite, celuloide e laca Urushi
-
-O material empregado no corpo define o calor ao toque, o centro de gravidade e a conservacao visual do objeto:
-
-- **Ebonite (Borracha vulcanizada dura)**:
-  - Sintetizada pela combinacao de borracha natural com 30% a 40% de enxofre em cozimento prolongado. O polimero termofixo mais antigo produzido pelo homem.
-  - Confere um toque acetinado e confortavel. Entretanto, a radiacao solar oxida o enxofre ("queimadura de ebonite"), conferindo tons esverdeados ou achocolatados a superficie.
-  - Os artesaos japoneses conceberam o acabamento **"Roiro Urushi"**, aplicando multiplos estratos de seiva purificada que protegem a ebonite dos raios solares e asseguram sobrevida plurissecular.
-
-- **Celuloide**:
-  - Polimero termoplastico resultante da mistura de nitrocelulose com cânfora sob pressao intensa.
-  - Oferece brilhos nacarados de fascinante profundidade, padroes de tartaruga e efeitos marmorizados singulares.
-  - Exige periodos de maturacao de meses ou anos para dispersar solventes volateis. Raro e combustivel, e admirado por sua nobreza tátil.
-
----
-
-## 6.5 Quimica da manutencao e fisica papeleira
-
-Preservar uma caneta-tinteiro funcional por toda a existencia pressupoe compreender as interfaces entre fluido, metal e papel.
-
-```
-[Dinamica dos residuos quimicos e metodos de higienizacao]
-
-1. Cristais secos de tintas a base de corantes:
-   - O solvente aquoso evapora-se e os pigmentos cristalizados entopem os sulcos do alimentador.
-   - Solucao: Imersao do bloco da pena em agua morna desmineralizada durante a noite; os cristais dissolvem-se integralmente.
-
-2. Crostas endurecidas de tinta ferrogalica:
-   - Os complexos de galato ferrico insolúveis nao cedem a agua pura.
-   - Solucao quimica: Lavagem com agente redutor suave (solucao aquosa diluida de acido ascorbico / vitamina C). O acido ascorbico converte o Fe3+ insoluvel de volta ao estado soluvel Fe2+, desobstruindo os canais sem corrosao.
-
-3. Agregados polimerizados de tinta pigmentada:
-   - Particulas microscopicas de carbono aglutinam-se em pelicula tenaz.
-   - Solucao quimica: Uso de agentes de limpeza alcalinos munidos de tensoativos anionicos e amonia diluida para desagregar os polimeros.
-```
-
-### 6.6 Fisica e engenharia de papeis para escrita: Tomoe River e papel Foolscap
-
-A qualidade do traco so atinge sua expressao plena quando encontra o papel adequado.
-
-- **Papel Tomoe River (Japao)**:
-  - Mesmo com uma gramatura delgada de somente 52 g/m², uma prensagem densa sob rolos mecanicos de alta pressao e tratamentos de colagem superficial bloqueiam o vazamento ("bleed-through") e a ramificacao lateral ("feathering").
-  - Ao nao absorver a tinta para o interior de sua massa, preserva o liquido na superficie, revelando saturacao de cores, contrastes de tom ("shading") e reflexos metalicos irisados ("sheen").
-
-- **Papel Foolscap (ex. Tsubame Note, OK Foolscap)**:
-  - Folha tradicional concebida sob os moldes historicos britânicos de papel de oficio.
-  - Possui um tom marfim que descansa a vista, marca d'agua vergê suave e uma leve aspereza superficial que assegura resposta tátil sem fadiga em redacoes prolongadas.
+Tomoe River FP está disponível na gramatura de 52 g/m². A baixa gramatura, por si só, não determina o comportamento da escrita: transparência, passagem de tinta e espalhamento dependem da versão do papel e da combinação com tinta e caneta. “Foolscap” foi usado historicamente para nomes e formatos de papel; os produtos atuais com esse nome variam conforme o fabricante. A Tsubame Note descreve seu “Tsubame Neutral Foolscap” como papel para escrita sem corantes fluorescentes. Consulte a [ficha do Tomoe River FP da SAKAE Technical Paper](https://www.sakaetp.co.jp/pdf/2025_11.pdf) e as [informações de papel da Tsubame Note](https://www.tsubamenote.co.jp/).
 
 ---
 
 ## 7. Grandes casas e manufaturas historicas mundiais e japonesas
 
-No ultimo seculo, um rol seleto de marcas imortalizou-se atraves de seu rigor construtivo e sensibilidade artesanal.
+Este capítulo apresenta exemplos selecionados de fabricantes europeus, norte-americanos e japoneses. As especificações e a disponibilidade variam conforme o modelo, a geração e o mercado; os exemplos não formam um ranking.
 
-```
-[Casas de destaque e modelos emblematicos mundiais e japoneses]
+### 7.1 Fabricantes europeus e norte-americanos selecionados
 
-+--------------------+-----------+---------------------------+-------------------------------------------------------+
-| Manufatura         | Origem    | Modelo insigne            | Tracos historicos e expressao tecnica                 |
-+--------------------+-----------+---------------------------+-------------------------------------------------------+
-| Montblanc          | Alemanha  | Meisterstuck 149          | Estrela branca, monumental pena 18K bicolor           |
-+--------------------+-----------+---------------------------+-------------------------------------------------------+
-| Pelikan            | Alemanha  | Souveran M800 / M1000     | Fuste listrado de acetato celulose, embolo de latao   |
-+--------------------+-----------+---------------------------+-------------------------------------------------------+
-| Parker             | GB / EUA  | Duofold Centennial        | Heranca Big Red, pena 18K As de espadas, clipe flecha |
-+--------------------+-----------+---------------------------+-------------------------------------------------------+
-| Sailor             | Japao     | Profit 21 / King of Pens  | Primeira pena de ouro nipo, liga 21K, Naginata-Togi  |
-+--------------------+-----------+---------------------------+-------------------------------------------------------+
-| Pilot (Namiki)     | Japao     | Custom 845 / Capless      | Ebonite laqueada Urushi, arte Maki-e, pena retratil   |
-+--------------------+-----------+---------------------------+-------------------------------------------------------+
-| Platinum           | Japao     | #3776 Century             | Vedacao Slip & Seal, orificio respiro Monte Fuji      |
-+--------------------+-----------+---------------------------+-------------------------------------------------------+
-```
+1. **Montblanc — Meisterstück 149**: A linha Meisterstück surgiu em 1924, e o modelo 149 foi incluído em 1952. A estrela branca é o emblema da marca e representa o cume nevado do Mont Blanc; “4810” refere-se à altura da montanha na descrição da marca. O 149 é a maior caneta-tinteiro da coleção Meisterstück atual. [História e coleção da Montblanc](https://www.montblanc.com/en-us/discover/edit/meisterstuck-100-years.html).
 
-### 7.1 As tres grandes marcas globais: prestigio absoluto
+2. **Pelikan — Souverän M800**: Em 1929, a Pelikan lançou sua primeira caneta-tinteiro com sistema patenteado de enchimento por pistão. A M800 é um de seus modelos com pistão, e o corpo listrado usa material celulósico à base de algodão. Os materiais e a janela indicadora de tinta podem variar conforme o período de produção. [Catálogo de instrumentos de escrita Pelikan](https://www.pelikan.com/images/assets/catalogs/fine-writing-instruments-current-catalog-en.pdf).
 
-1. **Montblanc -- "Meisterstuck 149"**:
-   - Apresentada em 1924, a colecao "Meisterstuck" ("Obra-Prima") figura no topo da alta escrita. O modelo "149" marcou presenca na ratificacao de concordatas internacionais e tratados de soberania historicos.
-   - A estrela branca de seis pontas representa os cumes nevados do Mont Blanc, e o algarismo "4810" gravado na pena indica sua altitude em metros. Seu chassi de resina preciosa e a monumental pena bicolor de ouro 18K asseguram uma imponência inigualavel.
-
-2. **Pelikan -- "Souveran M800"**:
-   - "Souveran" exprime a nocao de autoridade soberana. As tradicionais listras verdes derivam de lâminas torneadas de acetato de celulose de algodao.
-   - O modelo M800 abriga componentes de latao usinado em seu mecanismo de embolo, balanceando perfeitamente o centro de gravidade posterior. Conjugado a uma pena precisa de ouro 18K, e reverenciado por literatos e mestres da caligrafia como o auge da praticidade cotidiana.
-
-3. **Parker -- "Duofold"**:
-   - Adotada por Sir Arthur Conan Doyle para escrever as historias de Sherlock Holmes e empunhada pelo general Douglas MacArthur na assinatura da rendicao do Japao em 1945. Esculpida em blocos de acrilico solido e armada com a pena 18K do As de Espadas, representa a elegancia e a sobriedade anglo-saxônica.
-
-### 7.2 Os tres grandes fabricantes japoneses e sua virtuosidade artesanal
-
-1. **Sailor Pen -- A flexibilidade do ouro 21K e o Naginata-Togi**:
-   - Estabelecida em 1911 em Kure, prefeitura de Hiroshima, sendo a mais antiga casa de canetas do Japao.
-   - Enquanto o cenario global mantem-se no 14K ou 18K, a Sailor funde suas proprias **penas em ouro 21 quilates** (87,5% de pureza). Esse teor acentuado proporciona uma maleabilidade elastica que capta as menores modulacoes de pressao do punho.
-   - O aclamado mestre artesao **Nobuyoshi Nagahara** concebeu a lapidacao "Naginata-Togi" e sofisticadas penas com lâminas sobrepostas ("Cross Point", "King Eagle"), objetos cobicados em todo o mundo.
-
-2. **Pilot Corporation -- Concorrencia global e lideranca cientifica**:
-   - Fundada em 1918 por Ryosuke Namiki e Masao Wada, oficiais da marinha mercante.
-   - As linhas "Custom 845" e "Custom Urushi" destacam corpos em ebonite banhados em **laca natural Roiro-Urushi**. Sua divisao nobre **Namiki** da vida a reliquias Maki-e presentes nos acervos dos museus mais prestigiosos do mundo.
-   - A Pilot introduziu a linha "Elabo" (Falcon) com ponta alongada para tracos flexiveis e, em 1963, inventou a **"Capless" (Vanishing Point)**, cujo obturador interno hermetico viabiliza uma caneta-tinteiro acionada por botao de pressao sem tampa externa.
-
-3. **Platinum Pen -- Coesao de tecnologia funcional e raizes tradicionais**:
-   - Fundada em 1919. Seu modelo de proa "#3776 Century", batizado em alusao a altitude do Monte Fuji, foi criado em parceira com o escritor Haruo Umeda visando ao aprimoramento da escrita nipônica.
-   - O mecanismo "Slip & Seal" permite que a caneta escreva de pronto mesmo apos dois anos de repouso. A casa e consagrada tambem por suas penas ultrafinas "Ultra Extra Fine" (UEF) e modelos confeccionados em cedro milenar Yakusugi.
+3. **Parker — Duofold**: Lançada em 1921, a Duofold ficou conhecida pela versão “Big Red”, em tom laranja-avermelhado vivo. Segundo a história da Parker, Douglas MacArthur usou a Duofold de sua esposa para assinar a rendição japonesa em 1945. Materiais e penas variam entre gerações. [História da Parker](https://www.parkerpen.co.uk/parker-history.html).
 
 ---
 
-## 7.5 Tecnicas de microajuste de penas e o apogeu da arte Maki-e
+### 7.2 Principais fabricantes japoneses e exemplos
 
-Uma caneta-tinteiro nobre nao encerra seu desenvolvimento ao sair das maquinas de montagem. Um especialista em afinacao ("pen doctor" ou nibmeister) personaliza a geometria da ponta de acordo com o porte da mao, ângulo de inclinacao, pressao e velocidade do utilizador.
+1. **Sailor Pen**: Fundada como Sakata Manufacturing em Kure, Hiroshima, em 1911, a empresa começou a fabricar canetas-tinteiro no Japão. Os modelos atuais incluem penas de ouro 21K e a afiação Naginata-Togi, cuja largura do traço varia com o ângulo de escrita. São características de modelos específicos; o teor de ouro, por si só, não prevê flexibilidade nem risco de alergia. [História da Sailor](https://en.sailor.co.jp/company/our-history/); [modelo Naginata-Togi](https://en.sailor.co.jp/product/10-7121/).
 
-```
-[Roteiro de diagnostico e afinacao do Pen Doctor]
+2. **Pilot**: Fundada em 1918, lançou a primeira caneta-tinteiro sem tampa em 1963. O modelo inicial funcionava por rotação; uma versão com acionamento por pressão veio em 1964. Os modelos Capless atuais cobrem a pena com um obturador quando retraída. [História da Pilot](https://www.pilot.co.jp/100th/en/history/); [história da Capless](https://www.pilot.co.jp/promotion/pilot_fine_writing/lineup/capless_history.html).
 
-1. Avaliacao tridimensional sob lente optica de ampliacao (15x a 30x):
-   - Alinhamento dos gavioes: Um desvio vertical de poucos micrômetros entre os gavioes provoca atrito aspero contra o papel. O afinador corrige a planicidade empregando alicates protegidos de latao.
-   - Geometria da fenda: Inspecao sob feixe de luz para certificar a convergência em direcao a ponta. Fenda excessivamente aberta causa falhas na partida; gavioes colados impedem o fluxo de tinta.
+3. **Platinum Pen**: O #3776 foi desenvolvido com o escritor e colecionador de canetas Haruo Umeda como uma “caneta-tinteiro ideal” e lançado em 1978. Em 2011, foi reformulado como #3776 Century com o mecanismo Slip & Seal. Recursos e disponibilidade variam conforme a geração e o mercado. [História do #3776 da Platinum](https://www.platinum-pen.co.jp/cms/wp-content/uploads/2022/06/81733498b9cc25b89ecec6207c3e5469.pdf).
 
-2. Regulagem hidrocinetica da vazao:
-   - Aumentar o fluxo: Afastam-se suavemente os ombros da pena para relaxar a raiz da fenda. Insere-se uma lâmina fina de latao (0,02 mm) para calibrar a abertura.
-   - Reduzir o fluxo: Desmonta-se a pena do alimentador e cruzam-se delicadamente os gavioes para dentro para diminuir o espaco capilar.
+---
 
-3. Micropolimento de assentamento ("sweet spot"):
-   - Utilizam-se filmes de lapidacao em mylar com deposicao de oxido de aluminio (graos entre 0,5 e 0,1 micra).
-   - Esbocam-se tracos suaves em formato de oito no ângulo natural de empunhadura do cliente, suavizando rebarbas ate estabelecer um ponto de contato ("sweet spot") macio e fluido.
-```
+### 7.3 Problemas na pena e reparo profissional
 
-### 7.6 Artesanato tradicional japones e canetas-tinteiro: Maki-e, Chinkin e Raden
+Uma escrita irregular pode resultar do desalinhamento das pontas, do posicionamento entre pena e alimentador, de resíduos, danos ou incompatibilidade da tinta. A inspeção e o ajuste dependem do tipo e do estado da pena. Dobrar as pontas, alargar a fenda com ferramentas ou lixar a extremidade pode danificar a caneta ou afetar a garantia; procure o fabricante ou um reparador qualificado. A Pilot recomenda que o usuário não repare componentes de precisão por conta própria e oferece serviço de reparo. [Serviço de reparo Pilot](https://www.pilot.co.jp/service/repair_receipt/index.html); [orientações de cuidados e garantia](https://www.pilot.co.jp/support/warranty/en/fountain/custom823.html).
 
-As canetas lapidadas por Namiki, Sailor e Platinum representam a harmonia perfeita entre o instrumento funcional ocidental e a tradicao milenar da laca asiatica.
+---
 
-```
-[Modalidades consagradas da arte Maki-e aplicadas a canetas-tinteiro]
+### 7.4 Artesanato tradicional japones e canetas-tinteiro: Maki-e, Chinkin e Raden
 
-1. Togidashi Maki-e (Maki-e polido e nivelado):
-   - Os desenhos sao delineados com laca Urushi fresca e aspergidos com po fino de ouro e prata.
-   - Aplica-se uma cobertura geral de laca preta em todo o corpo. Apos a secagem, desgasta-se a superficie com carvao vegetal ate fazer ressurgir a imagem metalica totalmente plana e lustrosa.
-
-2. Taka Maki-e (Maki-e tridimensional em alto-relevo):
-   - Os contornos do desenho sao erguidos estruturalmente com "sabi-urushi" (massa de laca, po de carvao e pedra de amolar pulverizada).
-   - O po de ouro e depositado sobre o relevo, dando forma a escamas de dragao ou cascas de pinheiro com presenca tátil marcante.
-
-3. Raden (Marchetaria de madreperola) e Chinkin (Incisao com preenchimento a ouro):
-   - Raden: Fragmentos nacarados de conchas de abalone sao desbastados a menos de 0,1 mm e incrustados na laca, irradiando reflexos de arco-iris.
-   - Chinkin: Buris pontiagudos esculpem sulcos minuciosos na laca endurecida, nos quais se prensa folha e po de ouro, tracando filamentos mais delgados que um fio de cabelo.
-```
-
-A execucao de uma unica caneta Maki-e demanda dezenas a mais de uma centena de etapas sucessivas de laqueamento, repouso em câmaras de cura umida (com 70% a 80% de umidade relativa, onde a enzima lacase catalisa a polimerizacao do urushiol) e polimento com carvao, demandando de seis meses a um ano de dedicacao.
+A decoração tradicional em laca inclui técnicas distintas. No maki-e, desenha-se com laca, polvilha-se pó metálico e repetem-se camadas e polimentos. O chinkin grava a superfície laqueada e preenche os sulcos com laca e folha ou pó de ouro. No raden, finas peças de concha são inseridas na laca e polidas. Os processos variam conforme a obra e o artista. [Guia de técnicas Namiki](https://www.pilot-namiki.com/en/technique/); [processo chinkin](https://www.pilot-namiki.com/en/technique/chinkin.html).
 
 ---
 
 ## 8. Conclusao: Por que amamos a caneta-tinteiro na era digital
 
-Em um mundo regido pela agilidade dos teclados e pela frieza das telas touch, a caneta-tinteiro--que demanda cuidados para recarregar, lavagens cuidadosas e uma postura atenta--poderia soar a um olhar desatento como um anacronismo ultrapassado.
+Teclados e celulares facilitam digitar e compartilhar textos rapidamente. A caneta-tinteiro oferece outra forma de escrever à mão no papel, percebendo o peso do instrumento e o movimento da pena.
 
-No entanto, e nessa deliberada lentidao que repousa seu encanto eterno.
+A velocidade e a sensação ao escrever variam conforme a caneta, a tinta, o papel e quem escreve. A caneta-tinteiro também precisa ser reabastecida e limpa periodicamente.
 
-Escrever com uma caneta-tinteiro convida-nos a abrandar o turbilhao dos pensamentos para alinha-los ao compasso da mao. Presenciar a tinta liquida emanar da pena dourada, banhar as fibras da pagina e oxidar-se ao longo de breves segundos para firmar sua tonalidade definitiva e um tributo a passagem do tempo--um elo tátil que o universo digital jamais alcancara.
+Com cuidados adequados, alguns modelos podem ser usados por muitos anos, mas durabilidade e possibilidade de reparo dependem do modelo e de seu estado. A pena não necessariamente se adapta a toda pessoa, nem a caneta é sempre passada entre gerações.
 
-Zelosamente mantida, uma caneta-tinteiro ultrapassa decadas, adaptando sua ponta aos habitos de seu dono para tornar-se uma fiel companheira de vida, transmitida atraves das geracoes. Nesse pequeno artefato de ouro, ebonite e canais capilares permanece viva a uniao entre engenharia, tradicao material e a busca humana pela expressao da beleza.
+A caneta-tinteiro reúne materiais, alimentação de tinta e projeto da pena. Escolher um modelo adequado e cuidar dele conforme as instruções do fabricante pode tornar agradável o uso cotidiano.

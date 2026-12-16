@@ -1,0 +1,680 @@
+{
+  "version": 1,
+  "article": "post/fractal-dimension-hausdorff-measure",
+  "status": "full_scope_ai_review_integrated_unpublished",
+  "updatedAt": "2026-12-16",
+  "reviewer": "Codex (AI)",
+  "scope": {
+    "source": {
+      "file": "content/post/fractal-dimension-hausdorff-measure/index.md",
+      "normalizedSha256": "06b556729401524f423f5d4e409e6d60a1b9aceab2cdcb6c2dbafe3e1d9c1dee",
+      "edits": [
+        "Clarified that the Richardson empirical relation is finite-scale",
+        "Cited Richardson's 1961 publication from Mandelbrot's 1967 references",
+        "Scoped D≈1.25 to Mandelbrot's estimate for Britain's west coast",
+        "Clarified that Hausdorff dimension predates Mandelbrot"
+      ],
+      "additionalCorrections": [
+        "海岸線のRichardson経験則を有限尺度の近似とし、Richardson掲載情報・D≈1.25の対象・Hausdorff次元の由来を明確化。",
+        "ミニ・マンデルブロ構造の自己相似性を全境界・全尺度へ一般化する表現を限定。",
+        "乱流を普遍的な厳密フラクタルとせず、多尺度モデルとして記述。",
+        "銀河分布の単一D≈1.2–2.0一般化を修正し、均質性への遷移と尺度依存を明記。",
+        "肺・血管網の自己相似性を有限範囲の近似とし、無限表面積・単一の最適解との断定を除去。",
+        "Rényiの名表記を修正し、一次論文・宇宙論調査・肺の文献を追加。",
+        "Hausdorff測度の臨界次元では値が0・有限正値・無限大のいずれにもなりうると明記。",
+        "ボックス次元を下極限・上極限で定義し、極限が一致しない場合を区別。Hausdorff次元との不等式も修正。",
+        "情報次元を定義する極限が存在する条件を明記。",
+        "ボックスカウントのN(ε)が集合と交わる格子ボックス数であることを13版で明示。",
+        "パッキング次元の1982年導入、互いに素な球による構成、Hausdorff・上ボックス次元との関係を修正し出典を追加。",
+        "標準ブラウン運動の標本路が確率1で連続・至る所微分不可能である条件を明記。",
+        "ボックス計数対象とパッキング次元の形式的構成・原典を全版で同期。",
+        "全19数式の式構造を原文・12訳で比較。確認した差分は自然言語ラベルの翻訳差で、記号・演算・条件の差は見つからず。",
+        "相似次元とハウスドルフ次元が一致する条件（開集合条件）を追記し、Hutchinson (1981) の原典を参考文献に追加。",
+        "Hausdorff外測度のCarathéodory可測性について、すべてのBorel集合が可測でBorel σ代数への制限が可算加法的となる表現に修正。δを減らすと縮小するのは許容被覆の族であると明確化。",
+        "数値計算の難しさを「一般集合では直接計算が難しい場合がある」と限定し、全被覆に対するinfimumと極限が理由であると明記。",
+        "日本語版で欠落していたRényi一般化次元の説明を翻訳版に合わせて補い、Hentschel & Procaccia (1983)を全版の参考文献に追加。",
+        "ボックスカウント次元の標準式を有界集合に適用することを全版で明記。",
+        "Julia集合を充填Julia集合の境界として定義し、二次族でMandelbrot集合と充填Julia集合の連結性が同値となることを全版で明記。",
+        "Shishikura次元2の意味を精密化し、平面充填・正面積を含意しないと全版で明記。",
+        "Shishikura次元2の意味を精密化し、平面充填・正面積を含意しないと全版で明記。",
+        "ブラウン運動のHausdorff次元2を面積の広がりと誤解させる文を全版で置き換え。",
+        "第6章の導入を原文に合わせ、フラクタル幾何学の応用を自然界全体への過度な一般化から限定。",
+        "ブラウン運動の次元と面積を混同させる重複説明を整理。",
+        "肺フラクタル論文の著者・誌名・巻号・ページをPubMed書誌情報に合わせ全版で訂正。",
+        "序論・第1章を原文と全12訳で全文照合し、韓国語のtree branching誤訳を修正。",
+        "8言語で欠落していた海岸線計測の尺度・地図・定義の併記要件を補完。"
+      ]
+    },
+    "translations": {
+      "ar": {
+        "file": "content/post/fractal-dimension-hausdorff-measure/index.ar.md",
+        "normalizedSha256": "bda217396aa507cc0fafbfce3b0fb28c2266538cfb063e4f7db7489c8b0879e0",
+        "status": "full content checked; translation review ledger current",
+        "evidence": "docs/translation-review/post/fractal-dimension-hausdorff-measure/review.json"
+      },
+      "hi": {
+        "file": "content/post/fractal-dimension-hausdorff-measure/index.hi.md",
+        "normalizedSha256": "f548f84ff735889905149f89bc0fb3a99141934262e9ee9c9e2dab5c8fc10259",
+        "status": "full content checked; translation review ledger current",
+        "additionalCorrections": [
+          "Chapter 3: clarified infimum, admissible covers, and Borel measurability.",
+          "Chapter 3: corrected the technical description of infimum and direct numerical computation."
+        ],
+        "evidence": "docs/translation-review/post/fractal-dimension-hausdorff-measure/review.json"
+      },
+      "id": {
+        "file": "content/post/fractal-dimension-hausdorff-measure/index.id.md",
+        "normalizedSha256": "cb3edbd343b00ecd368347941562977c0fb9129aa983f4473eaf67d500e3e024",
+        "status": "full content checked; translation review ledger current",
+        "evidence": "docs/translation-review/post/fractal-dimension-hausdorff-measure/review.json"
+      },
+      "ko": {
+        "file": "content/post/fractal-dimension-hausdorff-measure/index.ko.md",
+        "normalizedSha256": "ab9162f333ad877d9c521c40583651198221cb7fc6c675c8ec334e3143823ffe",
+        "status": "full content checked; translation review ledger current",
+        "evidence": "docs/translation-review/post/fractal-dimension-hausdorff-measure/review.json"
+      },
+      "en": {
+        "file": "content/post/fractal-dimension-hausdorff-measure/index.en.md",
+        "normalizedSha256": "cf29aa6beff9b3f16aaebce53e500fc046904cc983df8f83720eb00ded2f93a5",
+        "status": "full content checked; translation review ledger current",
+        "evidence": "docs/translation-review/post/fractal-dimension-hausdorff-measure/review.json"
+      },
+      "de": {
+        "file": "content/post/fractal-dimension-hausdorff-measure/index.de.md",
+        "normalizedSha256": "c0b122fe36c637e02a385fa0fbf0319767ed3fde8749a2ce0ed2172a5506ce72",
+        "status": "full content checked; translation review ledger current",
+        "evidence": "docs/translation-review/post/fractal-dimension-hausdorff-measure/review.json"
+      },
+      "es": {
+        "file": "content/post/fractal-dimension-hausdorff-measure/index.es.md",
+        "normalizedSha256": "cf1f7611df3a4ad8f0cb7afe77e7744b2a0bdd86c119c69153f71b8d39735e83",
+        "status": "full content checked; translation review ledger current",
+        "additionalCorrections": [
+          "Sierpinski gasket was mislabeled as the carpet; changed to the Sierpinski triangle/gasket.",
+          "Chapter 3: corrected infimum translated as “límite inferior”; clarified admissible covers and Borel measurability.",
+          "Chapter 3: corrected the technical description of infimum and direct numerical computation."
+        ],
+        "evidence": "docs/translation-review/post/fractal-dimension-hausdorff-measure/review.json"
+      },
+      "fr": {
+        "file": "content/post/fractal-dimension-hausdorff-measure/index.fr.md",
+        "normalizedSha256": "79153689e7edbaa363b499fb4356ce08ff13dbb75478abb02c05f41d57ba47f4",
+        "status": "full content checked; translation review ledger current",
+        "additionalCorrections": [
+          "Chapter 3: corrected the technical description of infimum and direct numerical computation."
+        ],
+        "evidence": "docs/translation-review/post/fractal-dimension-hausdorff-measure/review.json"
+      },
+      "pt": {
+        "file": "content/post/fractal-dimension-hausdorff-measure/index.pt.md",
+        "normalizedSha256": "64232ee23b1962356c826dae9b9b34d37a6ceac05f80ae54e65bb40c44c81e34",
+        "status": "full content checked; translation review ledger current",
+        "evidence": "docs/translation-review/post/fractal-dimension-hausdorff-measure/review.json"
+      },
+      "ru": {
+        "file": "content/post/fractal-dimension-hausdorff-measure/index.ru.md",
+        "normalizedSha256": "9b75dc1188a1e1ae23b99e7bebff79c1f82a59bc537ae662b7a426cdc1db6529",
+        "status": "full content checked; translation review ledger current",
+        "additionalCorrections": [
+          "Sierpinski gasket was mislabeled as the carpet; changed to the Sierpinski triangle/gasket."
+        ],
+        "evidence": "docs/translation-review/post/fractal-dimension-hausdorff-measure/review.json"
+      },
+      "zh-cn": {
+        "file": "content/post/fractal-dimension-hausdorff-measure/index.zh-cn.md",
+        "normalizedSha256": "8986d8852fd9e2798814b5c647e4375a55f5e6ef9b2e341e8e7f1801388c4a7a",
+        "status": "full content checked; translation review ledger current",
+        "additionalCorrections": [
+          "Packing dimension の見出し「计箱维数」を「填充维数」に修正。",
+          "Shishikura の見出し「志村定理」を「宍仓光弘定理」に修正。",
+          "統一Packing dimension/measureの訳語を「填充维数/填充测度」とし、「极其非常」を整理。"
+        ],
+        "evidence": "docs/translation-review/post/fractal-dimension-hausdorff-measure/review.json"
+      },
+      "zh-tw": {
+        "file": "content/post/fractal-dimension-hausdorff-measure/index.zh-tw.md",
+        "normalizedSha256": "2adbe5ee4fc78dcf849ec32278b059be39f97ac1366da44d64e5c00b1a5366fc",
+        "status": "full content checked; translation review ledger current",
+        "additionalCorrections": [
+          "Shishikura の見出し「志村定理」を「宍倉光廣定理」に修正。"
+        ],
+        "evidence": "docs/translation-review/post/fractal-dimension-hausdorff-measure/review.json"
+      }
+    }
+  },
+  "limitations": [
+    "全6章・序論・結論・参考文献を日本語原文と既存12翻訳で全文校閲済み。これはAIによる内容校閲で、母語話者・専門家による独立校閲ではない。",
+    "サイト全体ビルド、描画・画像を含む生成HTMLの確認、公開、公開後確認は未完了。",
+    "PubMedと2件のDOI解決ページは直接ブラウザーから開けなかったため、検索インデックス上のPubMed・出版社・機関書誌情報で照合した。"
+  ],
+  "next": [
+    "The Japanese source and all 12 translations match their full-scope AI review hashes; no article content audit gap remains at these versions. Continue with other not-yet-audited articles, then complete a successful full-site build, publication, and post-publication checks."
+  ],
+  "partialAuditLog": [
+    {
+      "date": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "editions": [
+        "ja",
+        "ar",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "hi",
+        "id",
+        "ko",
+        "pt",
+        "ru",
+        "zh-cn",
+        "zh-tw"
+      ],
+      "checkedScope": [
+        "Introduction and Chapter 1 prose, headings, Richardson formula, and cross-edition alignment."
+      ],
+      "findings": [
+        "No additional semantic or mathematical mismatch was found in the checked section. Existing edits narrowing empirical claims remain synchronized.",
+        "Previously found simplified/traditional Chinese terminology/name heading defects were corrected and their hashes refreshed."
+      ],
+      "notChecked": [
+        "Chapters 2–6, full reference/link validation for each edition, and rendered output. This is partial work and creates no completed-review ledger entry."
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "editions": [
+        "ja",
+        "ar",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "hi",
+        "id",
+        "ko",
+        "pt",
+        "ru",
+        "zh-cn",
+        "zh-tw"
+      ],
+      "checkedScope": [
+        "Chapter 2 similarity-dimension equations and the equality condition with Hausdorff dimension."
+      ],
+      "findings": [
+        "Added the open set condition qualification and Hutchinson (1981) reference in all 13 editions."
+      ],
+      "notChecked": [
+        "Remaining Chapter 2 prose/examples, Chapters 3–6, all link destinations, and rendered output. This is partial work and creates no completed-review ledger entry."
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "editions": [
+        "es",
+        "ru"
+      ],
+      "checkedScope": [
+        "Chapter 2 Sierpinski example heading and described construction."
+      ],
+      "findings": [
+        "Corrected both headings that named the Sierpinski carpet although the text describes the three-copy triangular gasket."
+      ],
+      "notChecked": [
+        "Remaining Chapter 2 full prose review in every locale and Chapters 3–6. These edits do not complete review of either edition."
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "editions": [
+        "ja",
+        "ar",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "hi",
+        "id",
+        "ko",
+        "pt",
+        "ru",
+        "zh-cn",
+        "zh-tw"
+      ],
+      "checkedScope": [
+        "Full Chapter 2 prose, headings, similarity-dimension equations, Cantor/Koch/Sierpinski examples, and cross-edition alignment."
+      ],
+      "findings": [
+        "Corrected Spanish and Russian headings that named the Sierpinski carpet while the text described the triangular gasket.",
+        "The similarity-dimension formula and its open-set-condition qualification are consistent across all editions. No further semantic or mathematical mismatch was found in this chapter."
+      ],
+      "notChecked": [
+        "Chapters 3–6, complete article-wide reference/link audit, and rendered output. Article and edition review records remain incomplete."
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "editions": [
+        "ja",
+        "ar",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "hi",
+        "id",
+        "ko",
+        "pt",
+        "ru",
+        "zh-cn",
+        "zh-tw"
+      ],
+      "checkedScope": [
+        "Chapter 3 infimum/monotonicity explanation and Borel measurability statement, in all 13 editions."
+      ],
+      "findings": [
+        "Clarified that the family of admissible covers shrinks as δ decreases, making the infimum non-decreasing.",
+        "Clarified that every Borel set is Carathéodory-measurable for Hausdorff outer measure; restricting the measure to the Borel sigma-algebra gives a countably additive measure.",
+        "Corrected Spanish infimum terminology and Hindi wording."
+      ],
+      "notChecked": [
+        "Remaining Chapter 3 translation details and Chapters 4–6. Article-wide review, full link audit, and rendered output remain pending."
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "editions": [
+        "ja",
+        "ar",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "hi",
+        "id",
+        "ko",
+        "pt",
+        "ru",
+        "zh-cn",
+        "zh-tw"
+      ],
+      "checkedScope": [
+        "Chapter 4 opening paragraph explaining computational limits."
+      ],
+      "findings": [
+        "Qualified the statement: direct computation of the Hausdorff definition can be difficult for general sets because it uses an infimum over admissible covers followed by a limit.",
+        "Corrected Spanish, French, and Hindi infimum terminology."
+      ],
+      "notChecked": [
+        "Remaining Chapter 3 translation details and Chapters 4–6."
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "editions": [
+        "ja",
+        "ar",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "hi",
+        "id",
+        "ko",
+        "pt",
+        "ru",
+        "zh-cn",
+        "zh-tw"
+      ],
+      "checkedScope": [
+        "Full Chapter 3 prose, definitions, equations, terminology, and source/translation alignment."
+      ],
+      "findings": [
+        "Clarified the shrinking family of admissible covers and the resulting monotonicity of the infimum.",
+        "Rewrote the Borel measurability statement accurately in all editions.",
+        "Corrected infimum terminology and computational-limit explanation, including Spanish/French/Hindi mistranslations.",
+        "No further semantic or mathematical mismatch was identified in Chapter 3 during this comparison."
+      ],
+      "notChecked": [
+        "Reference destinations, Chapters 4–6, and rendered output. Article editions remain unreviewed as a whole."
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "editions": [
+        "ja",
+        "ar",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "hi",
+        "id",
+        "ko",
+        "pt",
+        "ru",
+        "zh-cn",
+        "zh-tw"
+      ],
+      "checkedScope": [
+        "Chapter 4 Rényi/generalized-dimension paragraph and packing-dimension terminology in Simplified Chinese."
+      ],
+      "findings": [
+        "Filled a Japanese source omission so its explanation of generalized dimensions aligns with the 12 translations.",
+        "Added the Hentschel–Procaccia (1983) primary reference to all 13 editions.",
+        "Unified Simplified Chinese packing-dimension/measure terminology and removed a duplicated intensifier."
+      ],
+      "notChecked": [
+        "Remaining Chapter 4 prose in all editions and Chapters 5–6."
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "editions": [
+        "ja",
+        "ar",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "hi",
+        "id",
+        "ko",
+        "pt",
+        "ru",
+        "zh-cn",
+        "zh-tw"
+      ],
+      "checkedScope": [
+        "Chapter 4 standard box-counting definition and bounded-set assumption."
+      ],
+      "findings": [
+        "Added the bounded-set assumption to the standard grid-counting definition across all editions."
+      ],
+      "notChecked": [
+        "Remaining Chapter 4 locale prose, Chapters 5–6, and link destinations."
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "editions": [
+        "ja",
+        "ar",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "hi",
+        "id",
+        "ko",
+        "pt",
+        "ru",
+        "zh-cn",
+        "zh-tw"
+      ],
+      "checkedScope": [
+        "Full Chapter 4 prose, equations, notation, examples, Rényi explanation, packing-dimension construction, and source/translation alignment."
+      ],
+      "findings": [
+        "Clarified bounded-set scope for the standard box-counting definition.",
+        "Restored the missing Japanese Rényi/generalized-dimension explanation and added Hentschel–Procaccia (1983) to all reference lists.",
+        "Standardized Simplified Chinese packing-dimension terminology and removed a duplicated word.",
+        "No further mathematical mismatch was found in the chapter after checking the lower/upper box dimensions, information-dimension limit, and packing-dimension inequality."
+      ],
+      "notChecked": [
+        "Reference destinations as a whole, Chapters 5–6, and rendered output. Editions remain unreviewed as a whole."
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "editions": [
+        "ja",
+        "ar",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "hi",
+        "id",
+        "ko",
+        "pt",
+        "ru",
+        "zh-cn",
+        "zh-tw"
+      ],
+      "checkedScope": [
+        "Chapter 5 definitions of the filled Julia set, Julia set, and Mandelbrot set, across all 13 editions."
+      ],
+      "findings": [
+        "Clarified that the filled Julia set consists of points with bounded orbits and the Julia set is its boundary.",
+        "Clarified that, for the quadratic family, c lies in the Mandelbrot set exactly when the filled Julia set is connected."
+      ],
+      "notChecked": [
+        "Remaining Chapter 5 content, Chapter 6, reference destinations, and rendered output."
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "editions": [
+        "ja",
+        "ar",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "hi",
+        "id",
+        "ko",
+        "pt",
+        "ru",
+        "zh-cn",
+        "zh-tw"
+      ],
+      "checkedScope": [
+        "Chapter 5: the interpretation immediately following Shishikura’s theorem on the Mandelbrot boundary Hausdorff dimension."
+      ],
+      "findings": [
+        "Replaced wording that inferred space-filling behavior from Hausdorff dimension 2. Clarified that the result states full ambient Hausdorff dimension and does not establish positive planar Lebesgue measure; positivity remains open."
+      ],
+      "notChecked": [
+        "The rest of Chapter 5, including all remaining prose and references; all Chapter 6 content other than the Brownian-dimension explanation; reference destinations and rendered output. Editions remain unreviewed as a whole."
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "editions": [
+        "ja",
+        "ar",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "hi",
+        "id",
+        "ko",
+        "pt",
+        "ru",
+        "zh-cn",
+        "zh-tw"
+      ],
+      "checkedScope": [
+        "Chapter 6: Brownian motion formula and the explanatory paragraph immediately following it."
+      ],
+      "findings": [
+        "Replaced wording that equated Hausdorff dimension 2 with areal extent. Clarified that dimension 2 matches the ambient plane dimension and does not imply positive area. Checked the planar Brownian path dimension/zero-area facts against mathematical literature."
+      ],
+      "notChecked": [
+        "Chapter 6 turbulence, cosmology, and branching-network content; other parts of the Brownian subsection beyond the recorded formula/explanation; reference destinations and rendered output. Editions remain unreviewed as a whole."
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "editions": [
+        "ja",
+        "ar",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "hi",
+        "id",
+        "ko",
+        "pt",
+        "ru",
+        "zh-cn",
+        "zh-tw"
+      ],
+      "checkedScope": [
+        "Chapter 5: quadratic recurrence, bounded-orbit definition of the Mandelbrot set, filled Julia set, Julia set boundary, and connectedness-locus statement."
+      ],
+      "findings": [
+        "Compared the recurrence and set definitions across all 13 editions; mathematical conditions and formulas align."
+      ],
+      "notChecked": [
+        "The remaining Chapter 5 explanation and citations; Chapter 6 content other than previously recorded Brownian explanation and limited inspection; reference destinations and rendered output. Editions remain unreviewed as a whole."
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "editions": [
+        "ja",
+        "ar",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "hi",
+        "id",
+        "ko",
+        "pt",
+        "ru",
+        "zh-cn",
+        "zh-tw"
+      ],
+      "checkedScope": [
+        "Full Chapter 6 prose and Brownian-motion formula across all existing editions: turbulence, Brownian sample paths, scale-dependent galaxy clustering and large-scale homogeneity, and biological branching networks."
+      ],
+      "findings": [
+        "Compared all sections with the Japanese source. Replaced translated introductory overclaims with scope-matched statements about fractal models describing forms and scale dependence. Removed a redundant pre-formula Brownian explanation and corrected the post-formula claim so Hausdorff dimension 2 is not confused with positive area. The turbulence, cosmology, and branching-network qualifications were aligned across editions; no other material mismatch was identified in this chapter."
+      ],
+      "notChecked": [
+        "Article link destinations, rendered figures/layout, and the rest of Chapters 1–5 outside their individually recorded partial scopes. Editions remain unreviewed as a whole."
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "editions": [
+        "ja",
+        "ar",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "hi",
+        "id",
+        "ko",
+        "pt",
+        "ru",
+        "zh-cn",
+        "zh-tw"
+      ],
+      "checkedScope": [
+        "Full Chapter 5: complex quadratic recurrence, Mandelbrot set critical-orbit definition, filled Julia set and Julia boundary, connectedness locus, and Shishikura boundary-dimension result."
+      ],
+      "findings": [
+        "Compared prose and equations across all 13 editions; definitions and conditions align. Clarified that Hausdorff dimension 2 does not imply positive area or space-filling."
+      ],
+      "notChecked": [
+        "Rendered figures/layout. Chapters 1–4 and Chapter 6 are documented separately; editions remain unreviewed as a whole."
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "editions": [
+        "ja",
+        "ar",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "hi",
+        "id",
+        "ko",
+        "pt",
+        "ru",
+        "zh-cn",
+        "zh-tw"
+      ],
+      "checkedScope": [
+        "All eight bibliography entries, bibliographic metadata, and reference URL parity across the source and all 12 translations."
+      ],
+      "findings": [
+        "All editions contain the same eight reference URLs. Corrected the lung paper citation in all editions: the authors are T. R. Nelson, B. J. West, and A. L. Goldberger; the journal is Experientia 46(3), 251–254 (1990), not Weibel/FASEB Journal. Metadata was checked against PubMed. Direct browser access was blocked for PubMed and two DOI resolver pages; search-indexed publisher and institutional records confirmed the bibliographic metadata for the blocked records."
+      ],
+      "notChecked": [
+        "Whether every link renders successfully from the built site; rendered pages and publication. Article prose outside individually recorded section scopes; editions remain unreviewed as a whole."
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "editions": [
+        "ja",
+        "ar",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "hi",
+        "id",
+        "ko",
+        "pt",
+        "ru",
+        "zh-cn",
+        "zh-tw"
+      ],
+      "checkedScope": [
+        "Full introduction and Chapter 1 prose/equation across the Japanese source and all 12 existing translations."
+      ],
+      "findings": [
+        "Compared coastline measurement examples, Richardson empirical relation, scale qualifications, estimated west-Britain value, and explanatory terminology across all editions. Corrected Korean “tree pruning” to “tree branching structure”. Restored the source guidance in eight translations that measurements report the scale, map, and coastline definition. No equation mismatch found."
+      ],
+      "notChecked": [
+        "Build/rendering, visual inspection, and publication; see the reference-link audit separately."
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "scope": "Isolated Hugo build of coastline-paradox and fractal-dimension-hausdorff-measure bundles; all 13 localized article HTML files for this article responded HTTP 200, 9 article-body H2 each, and zero replacement characters.",
+      "finding": "This build does not resolve the contradictory audit-scope note or complete visual/client-side rendering checks.",
+      "status": "build_passed_article_review_and_publication_still_open"
+    }
+  ],
+  "auditedAt": "2026-12-14",
+  "auditor": "Codex (AI)",
+  "siteChecks": {
+    "contentAudit": "Resolved the former record conflict: all six chapters, introduction, conclusion and references are covered by the current full-scope review evidence; source and all 12 translation hashes match the evidence in review.json. The current article has no unresolved content-review item recorded.",
+    "editionLedger": "All 12 existing translation review records current against the source and translation hashes; 12/12 match. Japanese source reviewed as the baseline; no human-language-editor sign-off.",
+    "build": "Article-only Hugo build passed with 13 localized pages (2026-12-14); all 13 loaded over local HTTP with status 200.",
+    "renderedPageAndImageInspection": "Edge/Playwright checked all 13 pages: 111–119 KaTeX nodes per page, zero KaTeX errors, zero Mermaid diagrams (none in source), zero page JavaScript errors and no replacement characters. Captured and visually inspected the first 1365×900 viewport for every locale; no clipping or layout defect observed there. Full-height page inspection and deployed-site checks remain pending.",
+    "publication": "pending",
+    "postPublicationVerification": "pending"
+  },
+  "buildEvidence": "docs/translation-review/post/fractal-dimension-hausdorff-measure/render-2026-12-16.json"
+}

@@ -1,0 +1,138 @@
+{
+  "date": "2026-12-16",
+  "article": "post/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers",
+  "reviewer": "Codex (AI)",
+  "reviewKind": "ai",
+  "scope": "Section 1.2 screening across all 13 editions; detailed correction and rendered-page validation in zh-cn and zh-tw. This is passage-level work; article remains partial.",
+  "sourceOfTheoremFormulation": "https://plato.stanford.edu/archives/sum2025/entries/recursive-functions/index.html#Undecidability",
+  "issue": "zh-cn and zh-tw repeated an introductory sentence immediately before the Rice theorem formula after already stating that the two undecidability results give a negative answer.",
+  "correction": "Removed only the repeated introductory sentence; retained the question, Rice theorem, citation, and runtime-event qualification.",
+  "locales": {
+    "ja": {
+      "file": "index.ja.md",
+      "sha256": "af45fa80b45b2a4808760f04bf77e6d9f0e2dc3f33d5ce9cf6a994b5e658f96b",
+      "section": "1.2",
+      "sectionSha256": "efb2b02832576e91fe5f93d019760e9e48d17cce5151a16679962c3287d60060",
+      "rice_theorem_and_SEP_reference_present": true,
+      "verified_section_claim": "Rice applies to non-trivial extensional properties of partial computable functions; runtime events such as division by zero require a separate formalization/reduction."
+    },
+    "en": {
+      "file": "index.en.md",
+      "sha256": "a6b9d11cc6d85ddfe40a52781f8681b93e9352b389fc5840ebef92f56cce9f4e",
+      "section": "1.2",
+      "sectionSha256": "888257bf8481db003ebbd104ea21437855008dec79d5e927e11cbdc0e8a9fbac",
+      "rice_theorem_and_SEP_reference_present": true,
+      "verified_section_claim": "Rice applies to non-trivial extensional properties of partial computable functions; runtime events such as division by zero require a separate formalization/reduction."
+    },
+    "ar": {
+      "file": "index.ar.md",
+      "sha256": "3412f8e50546740ba34f86fa5c217067c35594f502540f2ae6677d8a32029e19",
+      "section": "1.2",
+      "sectionSha256": "665f13ea447268a23b34c574fb60b781079645e137bec6e2c8c197baf6283941",
+      "rice_theorem_and_SEP_reference_present": true,
+      "verified_section_claim": "Rice applies to non-trivial extensional properties of partial computable functions; runtime events such as division by zero require a separate formalization/reduction."
+    },
+    "de": {
+      "file": "index.de.md",
+      "sha256": "7ec5661c67f2fdd70129ecea2705e4da18feecf4d49a5e30d6feef59c19c9d50",
+      "section": "1.2",
+      "sectionSha256": "ce9598caea3226e6630337cbfac99fea73450f7fc8398172603b5778578c540b",
+      "rice_theorem_and_SEP_reference_present": true,
+      "verified_section_claim": "Rice applies to non-trivial extensional properties of partial computable functions; runtime events such as division by zero require a separate formalization/reduction."
+    },
+    "es": {
+      "file": "index.es.md",
+      "sha256": "f5581e63e304c132a9965863e00278513bb89ad84fc43cc18248162517d0a7ca",
+      "section": "1.2",
+      "sectionSha256": "20c3a7d871199595b65509bbbc24be305aac6e372eb85aedf9f7f444f66cab4c",
+      "rice_theorem_and_SEP_reference_present": true,
+      "verified_section_claim": "Rice applies to non-trivial extensional properties of partial computable functions; runtime events such as division by zero require a separate formalization/reduction."
+    },
+    "fr": {
+      "file": "index.fr.md",
+      "sha256": "8bf1c086bee14f11f9ce70408849867a8e1663a4b1602423a04f069776a0c0f1",
+      "section": "1.2",
+      "sectionSha256": "18eb45c2325846e8208b71c41f0a6efd28865d79bca41a4b43adb11169ad3371",
+      "rice_theorem_and_SEP_reference_present": true,
+      "verified_section_claim": "Rice applies to non-trivial extensional properties of partial computable functions; runtime events such as division by zero require a separate formalization/reduction."
+    },
+    "hi": {
+      "file": "index.hi.md",
+      "sha256": "aba2a029e9e0b2999fb89d9fc060e525068452c8fcdf406302c28a99e01ff1e2",
+      "section": "1.2",
+      "sectionSha256": "2eb054dd0e20b727bacf3ebe87c4eb56dc77695f895ee21b60a397b167cfef63",
+      "rice_theorem_and_SEP_reference_present": true,
+      "verified_section_claim": "Rice applies to non-trivial extensional properties of partial computable functions; runtime events such as division by zero require a separate formalization/reduction."
+    },
+    "id": {
+      "file": "index.id.md",
+      "sha256": "f2b5dd3c19d5276359502eb7fc5af99c298d6ab0450c12ee25704cc4b7769572",
+      "section": "1.2",
+      "sectionSha256": "0571254b400bb1dd66c00a85e0a01449119a00c111a095d8ab1c86145cb9cf3d",
+      "rice_theorem_and_SEP_reference_present": true,
+      "verified_section_claim": "Rice applies to non-trivial extensional properties of partial computable functions; runtime events such as division by zero require a separate formalization/reduction."
+    },
+    "ko": {
+      "file": "index.ko.md",
+      "sha256": "28b0ad747aba1c5a8f2c2754e5ee04a7f35a58b193b4362c51603485a3c2c5ae",
+      "section": "1.2",
+      "sectionSha256": "166a69cd87e815f833028c30602483724a0d1a5e43a2c51a0872739d3face971",
+      "rice_theorem_and_SEP_reference_present": true,
+      "verified_section_claim": "Rice applies to non-trivial extensional properties of partial computable functions; runtime events such as division by zero require a separate formalization/reduction."
+    },
+    "pt": {
+      "file": "index.pt.md",
+      "sha256": "0457e76a7816bf3ca2d2a915483ad91d1e7422fe76edcae092dbb2dac6359a13",
+      "section": "1.2",
+      "sectionSha256": "16a8154e96223572110ff54bd595c797b4a6c4b4dab0e3b3e29d871d9aecdbd2",
+      "rice_theorem_and_SEP_reference_present": true,
+      "verified_section_claim": "Rice applies to non-trivial extensional properties of partial computable functions; runtime events such as division by zero require a separate formalization/reduction."
+    },
+    "ru": {
+      "file": "index.ru.md",
+      "sha256": "1265d5f5ae71c24e85df37b5e8db4bb25045b088dc53056c91d5139ea6ba7934",
+      "section": "1.2",
+      "sectionSha256": "a4760dc389c22c111d70a4c6aaece6fd3da07221830dce1eee83f2ce0cc989b6",
+      "rice_theorem_and_SEP_reference_present": true,
+      "verified_section_claim": "Rice applies to non-trivial extensional properties of partial computable functions; runtime events such as division by zero require a separate formalization/reduction."
+    },
+    "zh-cn": {
+      "file": "index.zh-cn.md",
+      "sha256": "48d0fd3a25bce591cf2dbad7f335e9b8066d06499e9a9b895842468622655e1a",
+      "section": "1.2",
+      "sectionSha256": "bbf7d6f64a79c1a574440be16857453aab98dcb1efb1b49804685d06c42cee1c",
+      "rice_theorem_and_SEP_reference_present": true,
+      "verified_section_claim": "Rice applies to non-trivial extensional properties of partial computable functions; runtime events such as division by zero require a separate formalization/reduction.",
+      "duplicate_heading_statement_removed": true,
+      "rendered_page_checked": true,
+      "pageLang": "zh-cn",
+      "duplicate_statement_absent_in_render": true
+    },
+    "zh-tw": {
+      "file": "index.zh-tw.md",
+      "sha256": "a88b0379d47ebd1028695627d1ab6d330d26d71270af55743e20bdb295dce5df",
+      "section": "1.2",
+      "sectionSha256": "3209d6226d9b4ccdb54ecd220c1a134542cc66a3fdd89482d312ff356c092259",
+      "rice_theorem_and_SEP_reference_present": true,
+      "verified_section_claim": "Rice applies to non-trivial extensional properties of partial computable functions; runtime events such as division by zero require a separate formalization/reduction.",
+      "duplicate_heading_statement_removed": true,
+      "rendered_page_checked": true,
+      "pageLang": "zh-tw",
+      "duplicate_statement_absent_in_render": true
+    }
+  },
+  "build": {
+    "command": "hugo --contentDir <temporary content directory containing only the article bundle> --destination <temporary output> --minify --disableKinds home,section,taxonomy,term,RSS,sitemap,robotsTXT",
+    "exitCode": 0,
+    "generatedHtmlFiles": 28,
+    "localizedArticlePages": 14,
+    "verifiedRenderedLocales": [
+      "zh-cn",
+      "zh-tw"
+    ]
+  },
+  "limitations": [
+    "No native-language human sign-off.",
+    "No full article semantic review, sitewide build, publication, or live-site verification is claimed."
+  ]
+}

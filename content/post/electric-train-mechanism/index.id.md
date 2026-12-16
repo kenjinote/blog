@@ -56,16 +56,34 @@ Selain itu, untuk mencegah transmisi getaran motor secara langsung ke poros roda
 Bagi sebuah kereta api, tidak hanya berlari, tetapi berhenti dengan aman dan andal adalah hal yang paling penting. Kereta api modern terutama mengoordinasikan dua jenis rem untuk berhenti.
 
 ### Rem Regeneratif (Rem Listrik)
-Jika aliran listrik dialirkan ke motor, motor tersebut menjadi "tenaga penggerak", namun sebaliknya, jika motor diputar oleh gaya dari luar, ia akan menjadi "generator". Rem regeneratif menggunakan prinsip ini.
-Saat mengerem, kontrol inverter dialihkan, dan motor diputar oleh gaya rotasi roda untuk menghasilkan listrik. Karena energi yang besar (hambatan) diperlukan untuk menghasilkan listrik, hal ini bertindak sebagai gaya pengereman. Terlebih lagi, listrik yang dihasilkan di sini dikembalikan ke kabel lintas atas dan digunakan kembali sebagai tenaga penggerak untuk kereta lain yang melaju di dekatnya. Hal ini menghasilkan penghematan energi yang signifikan.
+
+Saat mengerem, motor traksi bekerja sebagai generator. Torsi elektromagnetiknya melawan putaran sehingga memperlambat kereta dan mengubah energi kinetik menjadi energi listrik. Energi ini dapat dikembalikan ke jaringan dan digunakan jika jaringan mampu menerimanya; jika tidak, energi dapat dibuang sebagai panas melalui resistor atau dilengkapi dengan rem gesek. Penghematan energi bergantung pada kereta dan kondisi operasi.
 
 ### Rem Udara (Rem Gesekan)
-Sama seperti rem cakram pada mobil, ini adalah rem fisik yang berhenti melalui gesekan dengan menekan sepatu rem ke roda atau cakram. Karena rem regeneratif kehilangan keefektifannya saat kecepatan turun drastis, rem udara ini aktif tepat sebelum kereta berhenti atau dalam keadaan darurat.
 
-Pada kereta api masa kini, "kontrol penundaan" adalah hal yang umum, di mana komputer secara instan menghitung rasio rem regeneratif dan rem udara lalu secara otomatis menciptakan gaya pengereman yang optimal.
+Rem gesek memperlambat kereta dengan menekan bantalan atau sepatu rem ke roda atau cakram. Sebagian kereta menggunakan rem pneumatik atau elektropneumatik, tetapi perlengkapannya berbeda menurut kendaraan. Kemampuan pengereman listrik pada kecepatan rendah dan cara menahan kereta saat berhenti juga beragam. Rem gesek melengkapi rem listrik bila diperlukan.
+
+Sebagian kereta memadukan pengereman listrik dan gesek sesuai gaya pengereman yang diminta serta kapasitas regenerasi yang tersedia. Strategi kendali, istilah, dan prioritas regenerasi berbeda menurut kendaraan.
+
+## Perbedaan sistem dan kondisi operasi
+
+Uraian di atas adalah contoh, bukan aturan universal untuk semua kereta. Tegangan jalur dan cara pengambilan arus berbeda menurut negara dan rute; contohnya 1,5 kV DC serta 15 atau 25 kV AC. Pada jalur AC, transformator dan konverter di kereta biasanya membentuk DC link sebelum inverter traksi memasok motor. Susunan rangkaian sebenarnya bergantung pada kereta dan sistem catu daya.
+
+Kecepatan sinkron medan pada motor induksi bergantung pada frekuensi dan jumlah kutub; slip rotor juga memengaruhi kecepatan dan torsi. Kendali tegangan/frekuensi adalah metode umum pada rentang operasi tertentu, bukan uraian lengkap tentang kendali torsi. Sebagian kereta memakai perangkat SiC, tetapi penerapan dan penghematan energinya bergantung pada kendaraan dan pola operasi. Susunan roda gigi serta kopling juga beragam. Desain tanpa sikat mengurangi perawatan sikat dan komutator, tetapi tidak membuat peralatan traksi bebas perawatan. GaN tidak dapat diasumsikan sebagai pilihan standar untuk inverter traksi kereta.
+
+Pengembalian dan pemanfaatan energi regeneratif bergantung pada kemampuan jaringan menerima daya, beban kereta lain di sekitar, penyimpanan, atau gardu yang dapat mengalirkan daya balik. Jika tidak ada penerima, resistor dapat membuang energi sebagai panas. Kemampuan rem listrik pada kecepatan rendah, pencampuran dengan rem gesek, serta perangkat rem pneumatik berbeda menurut kereta.
 
 ## Kesimpulan
 
-Kereta api yang biasa kita gunakan digerakkan oleh kombinasi berbagai teknologi canggih: "pengumpulan arus menggunakan pantograf", "kontrol daya presisi oleh inverter VVVF menggunakan semikonduktor daya", "konversi daya menggunakan motor AC berefisiensi tinggi dan roda gigi", serta "rem regeneratif yang tidak membuang-buang energi".
+Kereta yang mendapat daya dari kabel atas menggabungkan pengambilan arus, konversi daya, motor traksi, roda gigi, serta rem listrik dan gesek. Susunannya berbeda menurut kereta dan rute; jumlah energi pengereman yang dapat dipulihkan bergantung pada sistem catu daya dan kondisi operasi.
 
 Teknologi-teknologi ini masih terus berkembang saat ini, dan tantangan bagi para insinyur terus berlanjut menuju perwujudan sistem transportasi mutakhir yang lebih senyap, lebih nyaman, dan lebih ramah lingkungan.
+
+## References
+
+- [Federal Railroad Administration: Cost and Benefit Risk Framework for Modern Railway Electrification Options](https://railroads.dot.gov/sites/fra.dot.gov/files/2025-01/CB%20Framework%20Rail%20Electrification%20Options.pdf)
+- [JRTR: Railway Electric Power Feeding Systems](https://www.ejrcf.or.jp/jrtr/jrtr16/f48_technology.html)
+- [Control Strategies for Induction Motors in Railway Traction Applications](https://www.mdpi.com/1996-1073/13/3/700)
+- [IEEJ: Analysis of Energy-Saving Effect for Applying a SiC Switching Device to Inverters for Railway Vehicles Drives](https://doi.org/10.1541/ieejjia.22008551)
+- [UNECE: Innovation for Sustainable Inland Transport](https://unece.org/sites/default/files/2023-10/ECE-TRANS-SC.2-2023-10e%20%281%29.pdf)
+- [Toyo Denki: Driving Gear Unit/Coupling](https://www.toyodenki.co.jp/english/product/railway/gear.html)

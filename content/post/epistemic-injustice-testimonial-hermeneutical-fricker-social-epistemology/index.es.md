@@ -74,7 +74,7 @@ Como argumentó el filósofo <strong>José Medina</strong> en <em>The Epistemolo
 
 ## Capítulo 3: Modelo formal bayesiano del descuento de credibilidad
 
-Podemos formalizar con precisión matemática el déficit y el exceso de credibilidad mediante la <strong>actualización bayesiana de creencias (Bayesian Belief Updating)</strong>.
+Para ilustrar cómo un juicio de credibilidad sesgado podría afectar a una actualización de creencias, podemos usar un ejemplo bayesiano. La interpolación con $\delta_{\text{bias}}$ que sigue es una formalización didáctica propuesta aquí; no es una fórmula de Fricker ni una medida empírica del prejuicio real.
 
 Supongamos que un oyente asigna una probabilidad a priori $P(H) \in (0, 1)$ a una proposición $H$ (por ejemplo: «La paciente sufre un infarto agudo» o «El acusado es inocente»). El hablante $S$ aporta el testimonio $E_S$ a favor de $H$. Según el teorema de Bayes, la probabilidad a posteriori viene dada por:
 
@@ -91,13 +91,13 @@ $$\hat{\Lambda}_S(\delta_{\text{bias}}) = \frac{(1 - \delta_{\text{bias}}) c_S +
 De esta formulación se desprenden tres consecuencias fundamentales:
 * Cuando $\delta_{\text{bias}} = 0$ (sin prejuicios), $\hat{\Lambda}_S(0) = \frac{c_S}{f_S} = \Lambda_S$: la actualización de creencias es justa y racional.
 * Cuando $0 < \delta_{\text{bias}} < 1$ y $c_S > f_S$, se cumple estrictamente $\hat{\Lambda}_S(\delta_{\text{bias}}) < \Lambda_S$, lo que provoca una creencia a posteriori inferior a la debida: $\hat{P}(H \mid E_S) < P^*(H \mid E_S)$. La diferencia $\Delta C_S = \Lambda_S - \hat{\Lambda}_S(\delta_{\text{bias}}) > 0$ cuantifica el <strong>déficit de credibilidad</strong>.
-* Cuando $\delta_{\text{bias}} \to 1$ (prejuicio absoluto, como en el jurado de <em>Matar a un ruiseñor</em>), $\hat{\Lambda}_S(1) = 1$, de modo que $\hat{P}(H \mid E_S) = P(H)$: el testimonio sufre una <strong>anulación epistémica total (Epistemic Nullification)</strong>.
+* En este modelo ilustrativo, $\hat{\Lambda}_S(1)=f_S/c_S=1/\Lambda_S$; la evidencia puede incluso invertir su dirección. La actualización neutral, $\hat{\Lambda}_S=1$, aparece cuando $\delta_{\text{bias}}=1/2$. Estos valores describen los supuestos de la fórmula, no una escala empírica del prejuicio.
 
 Expresado en logaritmo de probabilidades (Log-Odds) tras $T$ testimonios:
 
 $$\log \frac{P_T(H)}{1 - P_T(H)} = \log \frac{P_0(H)}{1 - P_0(H)} + \sum_{t=1}^{T} w_{S_t} \log \Lambda_{S_t}$$
 
-Cuando los pesos identitarios de los grupos marginados se deprimen sistemáticamente ($w_M \ll 1$) y los de los privilegiados se amplifican ($w_P > 1$), el acervo de conocimiento público converge inevitablemente hacia los sesgos de la élite dominante.
+Si, en un modelo de agregación, se asignan pesos sistemáticamente menores a los testimonios de grupos marginados ($w_M \ll 1$) y mayores a los de grupos privilegiados ($w_P > 1$), el resultado colectivo puede desplazarse hacia las perspectivas privilegiadas. La dirección y magnitud del efecto dependen de los supuestos y de los datos del modelo.
 
 ---
 
@@ -115,7 +115,7 @@ Cuando Herbert Greenleaf trata las deducciones de Marge únicamente como «sínt
 
 ### 4.2 Daños secundarios, silenciamiento (Quieting) y asfixia testimonial (Smothering)
 
-Los daños secundarios abarcan perjuicios <strong>prácticos</strong> (condenas injustas, negligencia médica letal, exclusión laboral) y <strong>epistémicos</strong>: la erosión continua de la <strong>confianza epistémica (Epistemic Confidence)</strong> hace que la víctima dude de sus propias creencias justificadas y llegue a <strong>perder conocimientos que realmente poseía</strong>.
+Los daños secundarios abarcan perjuicios <strong>prácticos</strong> (condenas injustas, negligencia médica letal, exclusión laboral) y <strong>epistémicos</strong>: la erosión continua de la <strong>confianza epistémica (Epistemic Confidence)</strong> puede hacer que la víctima dude de sus propias creencias justificadas y le dificulte participar como sujeto de conocimiento.
 
 La filósofa feminista negra estadounidense <strong>Kristie Dotson</strong> (2011) identificó dos mecanismos adicionales de violencia epistémica:
 1. <strong>Silenciamiento testimonial (Testimonial Quieting)</strong>: El público, dominado por «imágenes de control» estereotipadas (Controlling Images, según Patricia Hill Collins), ni siquiera llega a reconocer a la hablante como sujeto cognoscente.
@@ -152,37 +152,62 @@ flowchart TD
 
 ### 5.2 Carmita Wood y el nacimiento del concepto de «acoso sexual»
 
-El caso paradigmático expuesto por Fricker es el de <strong>Carmita Wood</strong> en 1975. Empleada administrativa en el departamento de física nuclear de la Universidad de Cornell, Wood soportó durante años tocamientos no deseados, insinuaciones obscenas y acorralamientos por parte de un prestigioso profesor. Aquejada de graves dolores crónicos por el estrés, acabó renunciando a su puesto. Pero cuando acudió a solicitar el subsidio de desempleo y tuvo que especificar en el formulario la causa de su baja, se topó con un vacío conceptual absoluto: en el inglés y el derecho estadounidense de 1975 solo existían términos como «coqueteo de oficina (flirting)» o el delito extremo de «violación», pero <strong>ninguna palabra para nombrar el hostigamiento sexual sistemático en el trabajo</strong>. Tuvo que anotar «motivos personales» y su solicitud fue denegada.
+El caso paradigmático expuesto por Fricker es el de <strong>Carmita Wood</strong> en 1975. Empleada administrativa en el departamento de física nuclear de la Universidad de Cornell, Wood soportó durante años tocamientos no deseados, insinuaciones obscenas y acorralamientos por parte de un prestigioso profesor. Aquejada de graves dolores crónicos por el estrés, acabó renunciando a su puesto. Pero cuando acudió a solicitar el subsidio de desempleo y tuvo que especificar en el formulario la causa de su baja, se topó con un vacío conceptual absoluto: en 1975, «acoso sexual» aún no era una categoría ampliamente establecida en el debate público y laboral que permitiera nombrar esas experiencias. La historia no implica que antes no existieran palabras o denuncias relacionadas con la conducta. Tuvo que anotar «motivos personales» y su solicitud fue denegada.
 
-Fue al integrarse en un grupo feminista de concienciación (<em>Consciousness-Raising Group</em>) impulsado por <strong>Lin Farley</strong> cuando Wood y otras mujeres descubrieron que compartían el mismo calvario y acuñaron colectivamente un nuevo concepto: <strong>«acoso sexual» (Sexual Harassment)</strong>. Colmar aquella laguna hermenéutica permitió comprender y combatir legalmente la violencia sufrida, tal como ocurrió con términos como «depresión posparto», «gaslighting», «microagresión» o «neurodiversidad».
+En un grupo feminista de concienciación (<em>Consciousness-Raising Group</em>) impulsado por <strong>Lin Farley</strong>, Wood y otras mujeres reconocieron que compartían experiencias y ayudaron a consolidar una categoría pública para nombrarlas: <strong>«acoso sexual» (Sexual Harassment)</strong>. Colmar aquella laguna hermenéutica permitió comprender y combatir legalmente la violencia sufrida, tal como ocurrió con términos como «depresión posparto», «gaslighting», «microagresión» o «neurodiversidad».
 
-### 5.3 Ignorancia hermenéutica deliberada (Willful Hermeneutical Ignorance)
+### 5.3 Wendy Sanford y la depresión posparto
+
+En la década de 1970, <strong>Wendy Sanford</strong> describió la depresión grave que experimentó después del parto. La expectativa de que la maternidad debía ser siempre feliz dificultaba reconocer y comunicar esa experiencia. Los grupos de concienciación ayudaron a las mujeres a compartir sus relatos y a desarrollar un vocabulario público para hablar de la depresión posparto. El ejemplo ilustra una laguna en los recursos colectivos; no significa que las personas afectadas carecieran por completo de palabras o comprensión en sus propias comunidades.
+
+### 5.4 Ignorancia hermenéutica deliberada (Willful Hermeneutical Ignorance)
 
 Como han señalado <strong>Gaile Pohlhaus Jr.</strong> (2012) y Kristie Dotson, los grupos marginados suelen desarrollar dentro de sus propias comunidades ricos recursos conceptuales alternativos. El problema radica a menudo en que los grupos dominantes <strong>se niegan activamente a aprender, reconocer o adoptar las herramientas conceptuales ya creadas por los oprimidos</strong>, fenómeno que Pohlhaus denomina <strong>ignorancia hermenéutica deliberada (Willful Hermeneutical Ignorance)</strong> y Dotson llama <strong>injusticia contributiva (Contributory Injustice)</strong>.
 
 ---
 
-## Capítulo 6: Fronteras contemporáneas: Medicina clínica e Inteligencia Artificial (IA)
+## Capítulo 6: Aplicaciones contemporáneas en medicina, organizaciones e IA
 
-| Dimensión | Injusticia testimonial | Injusticia hermenéutica | Ignorancia hermenéutica deliberada / Contributiva |
+| Dimensión | Injusticia testimonial | Injusticia hermenéutica | Ignorancia hermenéutica deliberada / injusticia contributiva |
 | :--- | :--- | :--- | :--- |
-| <strong>Nivel operativo</strong> | Intercambio discursivo y evaluación de pruebas | Repertorio colectivo de conceptos y lenguaje | Exclusión de poder entre sistemas conceptuales |
-| <strong>Causa directa</strong> | Prejuicio identitario negativo en el oyente ($\delta_{\text{bias}} > 0$) | Exclusión de las prácticas generadoras de sentido | Negativa privilegiada a adoptar conceptos minoritarios |
-| <strong>Mecanismo clave</strong> | Déficit ($\hat{\Lambda}_S < \Lambda_S$) y exceso de credibilidad | Laguna hermenéutica (Hermeneutical Lacuna) | Defensa cognitiva y monopolio epistémico |
-| <strong>Casos típicos</strong> | Marge Sherwood, Tom Robinson, desdén del dolor médico | Carmita Wood antes del término «acoso sexual» (1975) | Negación del racismo estructural o síndromes crónicos |
-| <strong>Vías de corrección</strong> | Conciencia crítica reflexiva, virtud testimonial | Grupos de concienciación, innovación conceptual | Humildad epistémica, reforma institucional y de LLM |
+| <strong>Nivel</strong> | Intercambio y evaluación de pruebas | Recursos colectivos de conceptos y lenguaje | Asimetría entre sistemas conceptuales |
+| <strong>Causa posible</strong> | Prejuicio identitario negativo en quien escucha ($\delta_{\text{bias}}>0$) | Exclusión de prácticas que generan significado | Rechazo a reconocer conceptos creados por grupos marginados |
+| <strong>Mecanismo</strong> | Déficit o exceso de credibilidad | Laguna hermenéutica | Defensa cognitiva y monopolio de la interpretación |
+| <strong>Ejemplos</strong> | Marge Sherwood, Tom Robinson y relatos de pacientes | Carmita Wood antes de que «acoso sexual» se estableciera ampliamente en el debate público | Desatender deliberadamente recursos conceptuales de grupos marginados |
+| <strong>Posibles respuestas</strong> | Examinar críticamente los juicios de credibilidad | Escucha y creación colectiva de conceptos | Humildad epistémica y reformas institucionales |
 
 ### 6.1 Injusticia epistémica en la medicina clínica y la psiquiatría
 
-Las investigaciones de <strong>Havi Carel</strong> e Ian James Kidd han demostrado cómo el sistema sanitario reproduce ambas injusticias:
-* <strong>Descuento sistemático del testimonio del paciente</strong>: Los informes de dolor agudo de mujeres, minorías raciales o pacientes con enfermedades crónicas invisibles (endometriosis, fibromialgia, COVID persistente) son descartados con mucha mayor frecuencia como «ansiedad» o «exageración» que los de pacientes varones blancos.
-* <strong>Alienación hermenéutica</strong>: Las escalas biomédicas estandarizadas suelen silenciar la experiencia fenomenológica subjetiva del enfermo.
+Los trabajos de <strong>Havi Carel</strong> e Ian James Kidd analizan cómo pueden surgir injusticias epistémicas en la atención sanitaria. Las asimetrías de conocimiento y poder entre pacientes y profesionales pueden hacer que algunos relatos de dolor o enfermedad no se tomen en serio. Los prejuicios de género o raciales pueden intervenir, pero sus efectos dependen de la afección, el contexto asistencial y el diseño de los estudios. Las afirmaciones concretas sobre analgésicos, diagnósticos erróneos o demoras requieren respaldo de investigaciones clínicas. Las categorías biomédicas estandarizadas también pueden dejar poco espacio para el relato vivido de una enfermedad.
 
-### 6.2 Injusticia epistémica algorítmica en los Grandes Modelos de Lenguaje (LLM)
+### 6.2 Gobernanza organizacional y límites de la «seguridad psicológica»
 
-En la era de la inteligencia artificial generativa, la injusticia epistémica se codifica en los <strong>grandes modelos de lenguaje (LLM)</strong> y en los sistemas automatizados de decisión:
-1. <strong>Injusticia testimonial automatizada</strong>: Los algoritmos de triaje médico, riesgo crediticio o evaluación judicial entrenados con datos históricos sesgados asignan automáticamente menor peso de credibilidad a las declaraciones de colectivos vulnerables.
-2. <strong>Borrado hermenéutico algorítmico</strong>: Dado que los corpus de entrenamiento y el alineamiento (RLHF) de los LLM están masivamente dominados por el inglés y los marcos conceptuales hegemónicos occidentales, las lenguas indígenas, las epistemologías del Sur Global y las vivencias minoritarias quedan relegadas a la periferia del espacio de incrustación (Embedding Space), amenazando con imponer una homogeneización hermenéutica digital a escala planetaria.
+Invitar a las personas empleadas a hablar no garantiza que sus aportaciones se escuchen ni que se actúe en consecuencia. Las diferencias de estatus, el temor a represalias y los formularios que no reflejan la experiencia cotidiana pueden mantener el silencio. Las organizaciones pueden revisar cómo se registran, derivan, investigan y responden las denuncias, además de ofrecer vías de recurso y protección frente a represalias. La seguridad psicológica puede ayudar, pero por sí sola no elimina las relaciones de poder ni la injusticia epistémica.
+
+### 6.3 Injusticia epistémica algorítmica: cuestiones para los grandes modelos de lenguaje
+
+La investigación empieza a aplicar el marco de la injusticia epistémica a sistemas de aprendizaje automático y grandes modelos de lenguaje (LLM). Son riesgos que conviene evaluar; no se afirma que aparezcan de igual forma en todos los sistemas:
+
+1. <strong>Datos y posible marginación hermenéutica</strong>: los corpus varían según idioma, fuentes y métodos de recopilación. Una representación limitada de ciertas lenguas, dialectos o comunidades puede influir en el rendimiento y las respuestas. Hay que evaluar el sistema concreto antes de generalizar.
+2. <strong>Evaluación automatizada de credibilidad</strong>: los sistemas de puntuación que usan etiquetas históricas o variables indirectas pueden reproducir o agravar algunas desigualdades. El efecto depende de su finalidad, datos, despliegue y auditoría.
+
+## Capítulo 7: Prácticas e instituciones para la justicia epistémica
+
+Responder a la injusticia epistémica requiere atención individual y procedimientos institucionales. Estas medidas son propuestas que deben evaluarse en su contexto, no soluciones universales.
+
+### 7.1 Justicia testimonial: revisar los juicios de credibilidad
+
+La virtud de justicia testimonial invita a preguntarse si la confianza o la duda se basan en las pruebas disponibles o si están influidas por prejuicios sobre la identidad social de quien habla. No exige aceptar cualquier afirmación sin examinarla; exige que los estereotipos no sustituyan la evaluación de razones y pruebas.
+
+### 7.2 Justicia hermenéutica: escuchar experiencias difíciles de nombrar
+
+Cuando a alguien le cuesta describir lo que vive, quien escucha puede preguntar qué palabras le resultan inadecuadas y qué le ayudaría a hacer comprensible su experiencia. Los espacios de diálogo deberían permitir que las personas afectadas participen en la creación y revisión de las categorías compartidas.
+
+### 7.3 Diseño institucional: dar seguimiento a los testimonios
+
+La anonimización puede reducir algunos sesgos en una evaluación, pero no corrige la exclusión previa ni es adecuada en todas las situaciones. En una reunión, atribuir una idea a quien la propuso puede evitar que otra persona se apropie de ella. Los procedimientos también deberían indicar quién examina y responde a cada denuncia y cómo se protege a quien la presenta.
+
+**Para ampliar:** [Miranda Fricker, *Epistemic Injustice*](https://academic.oup.com/book/32817); [Kristie Dotson, “Tracking Epistemic Violence”](https://doi.org/10.1111/j.1527-2001.2011.01177.x); [José Medina, “The Relevance of Credibility Excess”](https://doi.org/10.1080/02691728.2010.534568); [Havi Carel e Ian James Kidd sobre injusticia epistémica en la atención sanitaria](https://doi.org/10.1007/s11019-014-9560-2); [Elizabeth Anderson sobre justicia epistémica en las instituciones](https://doi.org/10.1080/02691728.2011.652211).
 
 ---
 

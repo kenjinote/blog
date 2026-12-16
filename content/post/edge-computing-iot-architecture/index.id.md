@@ -106,3 +106,20 @@ Jawaban atas pertanyaan "mengapa Anda tidak boleh mengirim semua data ke cloud" 
 Komputasi edge tidak menggantikan cloud. Sebaliknya, ia adalah mitra esensial untuk memaksimalkan nilai cloud. Memfilter sejumlah besar data mentah bernilai rendah di edge dan membuat keputusan yang membutuhkan tindakan real-time secara lokal. Kemudian, cloud bertanggung jawab untuk mengekstraksi wawasan (insights) jangka panjang dan mengatur (orchestrate) keseluruhan sistem.
 
 "Pemisahan tanggung jawab" inilah satu-satunya arsitektur berkelanjutan yang akan mendukung masyarakat IoT masa depan di mana ratusan miliar perangkat terhubung. Insinyur perangkat lunak dan arsitek dituntut untuk membebaskan diri dari pola pikir yang hanya berpusat pada cloud dan memiliki perspektif untuk merancang aliran data yang melintasi seluruh sistem dan penempatan pemrosesan yang optimal di era mendatang ini.
+
+## Penerapan Bergantung pada Kasus Penggunaan
+
+Tidak ada angka universal untuk jumlah perangkat, volume data kendaraan, atau latensi pulang-pergi ke cloud; nilainya bergantung pada sensor, jalur jaringan, kompresi, kepadatan trafik, dan pemrosesan. Teorema Shannon menjelaskan kapasitas teoretis kanal berdasarkan asumsi ideal, bukan memprediksi jaringan nyata akan kolaps.
+
+GDPR menetapkan syarat untuk transfer data pribadi ke luar EEA, tetapi menyediakan mekanisme seperti keputusan kecukupan dan perlindungan yang sesuai; GDPR bukan larangan menyeluruh. Penyimpanan lokal juga tidak otomatis mencegah pencurian perangkat atau keamanan yang lemah. Perbandingan energi komunikasi nirkabel dan komputasi bergantung pada perangkat, radio, dan siklus kerja.
+
+Batas istilah edge dan fog berbeda antar kerangka. Konsumsi daya TinyML bergantung pada perangkat dan model, dan pemrosesan asisten suara tidak selalu sepenuhnya berlangsung di perangkat. Penempatan training dan inference mengikuti beban kerja; sebagian sistem lebih cocok memakai cloud terpusat.
+
+## Referensi
+
+- [IETF RFC 9556: IoT Edge Challenges and Functions](https://www.rfc-editor.org/rfc/rfc9556.html)
+- [NIST SP 500-325: Fog Computing Conceptual Model](https://csrc.nist.gov/pubs/sp/500/325/final)
+- [European Data Protection Board: International data transfers](https://www.edpb.europa.eu/sme/be-compliant/international-data-transfers_en)
+- [ITU-T L.1341 (2025): Energy efficiency in intelligent IoT platforms](https://www.itu.int/epublications/publication/itu-t-l-1341-2025-12-functional-requirements-for-energy-efficiency-in-intelligent-internet-of-things-platforms)
+- [Arm Learning Paths: Edge AI overview](https://learn.arm.com/learning-paths/embedded-and-microcontrollers/edge/overview/)
+- [AWS: What is edge inference?](https://aws.amazon.com/what-is/edge-inference/)

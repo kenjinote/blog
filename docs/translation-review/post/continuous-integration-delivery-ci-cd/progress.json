@@ -1,0 +1,148 @@
+{
+  "status": "full_scope_ai_review_integrated_unpublished",
+  "checkedAt": "2026-11-30",
+  "reviewer": "Codex (AI)",
+  "reviewLedgerUpdated": true,
+  "article": "post/continuous-integration-delivery-ci-cd",
+  "sourceLocale": "ja",
+  "source": {
+    "path": "content/post/continuous-integration-delivery-ci-cd/index.md",
+    "bytes": 11614,
+    "sha256": "e8965fd4fc2199781fee4775a3c52545f5f056d24ffa980161b4544f41d2e607",
+    "headings": 8,
+    "markdownLinks": 5,
+    "codeBlocks": 3,
+    "mathEquations": 0
+  },
+  "locales": {
+    "en": {
+      "path": "content/post/continuous-integration-delivery-ci-cd/index.en.md",
+      "bytes": 9268,
+      "sha256": "ea0b0afd086f9f361d73fca50167c74fe3ca70bae3377f15d323907cda7b1187",
+      "headings": 8,
+      "markdownLinks": 5,
+      "codeBlocks": 3,
+      "mathEquations": 0,
+      "reviewStatus": "current"
+    },
+    "zh-cn": {
+      "path": "content/post/continuous-integration-delivery-ci-cd/index.zh-cn.md",
+      "bytes": 8350,
+      "sha256": "c2368ada11b8e2ea1c44595427d1cfa13fde682677531a85a7273e7e2482bb6e",
+      "headings": 8,
+      "markdownLinks": 5,
+      "codeBlocks": 3,
+      "mathEquations": 0,
+      "reviewStatus": "current"
+    },
+    "es": {
+      "path": "content/post/continuous-integration-delivery-ci-cd/index.es.md",
+      "bytes": 10764,
+      "sha256": "ae99c5c808db0141b4629af6597142995449eacc43f86c65c422a2d31ad7e2b3",
+      "headings": 8,
+      "markdownLinks": 5,
+      "codeBlocks": 3,
+      "mathEquations": 0,
+      "reviewStatus": "current"
+    },
+    "ko": {
+      "path": "content/post/continuous-integration-delivery-ci-cd/index.ko.md",
+      "bytes": 10760,
+      "sha256": "658cd5ba88b157564a1b084f6a8e2a4bf94db124ce4b07376b9987b9007cc630",
+      "headings": 8,
+      "markdownLinks": 5,
+      "codeBlocks": 3,
+      "mathEquations": 0,
+      "reviewStatus": "current"
+    },
+    "pt": {
+      "path": "content/post/continuous-integration-delivery-ci-cd/index.pt.md",
+      "bytes": 10463,
+      "sha256": "4c9847d94273f01c331fc4c9e6f65808ca8f48db3f26fc7c79abdbe9a49eab61",
+      "headings": 8,
+      "markdownLinks": 5,
+      "codeBlocks": 3,
+      "mathEquations": 0,
+      "reviewStatus": "current"
+    },
+    "zh-tw": {
+      "path": "content/post/continuous-integration-delivery-ci-cd/index.zh-tw.md",
+      "bytes": 8463,
+      "sha256": "114b1d44a5bb1cc87aadc53f80cbb8d0c3c54de6a6b660aae1b122c282ade230",
+      "headings": 8,
+      "markdownLinks": 5,
+      "codeBlocks": 3,
+      "mathEquations": 0,
+      "reviewStatus": "current"
+    },
+    "hi": {
+      "path": "content/post/continuous-integration-delivery-ci-cd/index.hi.md",
+      "bytes": 20768,
+      "sha256": "a1daf5f2cf78656cf50b5556e9c0693bd93a7bc4c392872a7d7480d2f11edf04",
+      "headings": 8,
+      "markdownLinks": 5,
+      "codeBlocks": 3,
+      "mathEquations": 0,
+      "reviewStatus": "current"
+    },
+    "fr": {
+      "path": "content/post/continuous-integration-delivery-ci-cd/index.fr.md",
+      "bytes": 11250,
+      "sha256": "a9dac7b898c09df78bf1ca728691d37cc4ad85fada3c5b8d10c5d9e5cb7f7a93",
+      "headings": 8,
+      "markdownLinks": 5,
+      "codeBlocks": 3,
+      "mathEquations": 0,
+      "reviewStatus": "current"
+    },
+    "de": {
+      "path": "content/post/continuous-integration-delivery-ci-cd/index.de.md",
+      "bytes": 10457,
+      "sha256": "2a5e4e7eacb395c8a2d77984d0470efe8055116418c725001de325fcad5b398b",
+      "headings": 8,
+      "markdownLinks": 5,
+      "codeBlocks": 3,
+      "mathEquations": 0,
+      "reviewStatus": "current"
+    },
+    "ar": {
+      "path": "content/post/continuous-integration-delivery-ci-cd/index.ar.md",
+      "bytes": 13337,
+      "sha256": "0f980ef83d47aa17f67a749b153ebbe1840563cb3524b083e9a186dcdfe82ef3",
+      "headings": 8,
+      "markdownLinks": 5,
+      "codeBlocks": 3,
+      "mathEquations": 0,
+      "reviewStatus": "current"
+    },
+    "ru": {
+      "path": "content/post/continuous-integration-delivery-ci-cd/index.ru.md",
+      "bytes": 16493,
+      "sha256": "b71625600fc72ee954d06b5d058689c2a1d58b41261514095cbb819064ceafa3",
+      "headings": 8,
+      "markdownLinks": 5,
+      "codeBlocks": 3,
+      "mathEquations": 0,
+      "reviewStatus": "current"
+    },
+    "id": {
+      "path": "content/post/continuous-integration-delivery-ci-cd/index.id.md",
+      "bytes": 9976,
+      "sha256": "13b26c9feacf78eb8e35bb427af4e6473d54f816c3c831cc2367460bddf9933b",
+      "headings": 8,
+      "markdownLinks": 5,
+      "codeBlocks": 3,
+      "mathEquations": 0,
+      "reviewStatus": "current"
+    }
+  },
+  "notes": [
+    "The Japanese source and all 12 extant translations (English, Simplified Chinese, Spanish, Korean, Portuguese, Traditional Chinese, Hindi, French, German, Arabic, Russian, Indonesian) were corrected and compared in full. Thai is absent.",
+    "The article-slice Hugo build generated all 13 article routes. All passed language, canonical, 14 unique hreflang, alternate-target, Mermaid-source, duplicate-ID, and replacement-character checks. The three diagrams were preserved in generated HTML but not client-side rendered or visually inspected."
+  ],
+  "updatedAt": "2026-12-16",
+  "buildEvidence": "docs/translation-review/post/continuous-integration-delivery-ci-cd/render-2026-12-16.json",
+  "remaining": [
+    "A full production-site build, native-speaker review, Mermaid visual review, publication, and post-publication live verification remain outstanding."
+  ]
+}

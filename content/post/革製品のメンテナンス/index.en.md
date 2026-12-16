@@ -1,52 +1,52 @@
 ---
-title: 'For Beginners: Recommended Maintenance Products and Care Methods for Leather Goods'
-date: "2026-09-24T19:44:38+09:00"
+title: "Leather care products I tried: notes on four items"
 slug: "Leather Goodsのメンテナンス"
 date: 2024-10-30T00:31:46+09:00
 tags: ["Leather Products", "Hobbies"]
 draft: false
 image: "img.webp"
 categories: ["lifestyle-miscellaneous"]
-description: 'For leather goods maintenance beginners, we introduce recommended care products that were actually great purchases, such as M.MOWBRAY Delicate Cream and Collonil Supreme Cream. These are care techniques to make your precious leather items last longer.'
+description: "Personal notes on four leather-care products I bought, with purchase-time prices and material-use cautions."
 ---
-
-Recently, I have become interested in leather products and have been purchasing various items. Along with this, I've developed an interest in the maintenance of leather products and have gathered some related items, which I would like to introduce.
+These are personal notes on products I tried. Prices are approximate amounts paid in October 2024, not current prices. Leather types and finishes vary; check the maker’s instructions and test a small amount on an inconspicuous area first.
 
 # Recently Purchased Leather Product Maintenance Items
 
 ## M.MOWBRAY DELICATE CREAM
-![image1.JPEG](image1.webp)
 
-Price: Around 1,320 yen
+![M.MOWBRAY Delicate Cream](image1.webp)
 
-This cream provides nourishment, moisture, and flexibility.
-It doesn't add gloss, but it is suitable for leather that requires a lot of moisture and hydration.
-It doesn't have an unpleasant smell, but it does have a slight scent.
-Since it's colorless, I think it's highly versatile. Because it's a light and smooth cream, it might be good to use a bit more of it compared to other creams.
+**Approx. price paid (Oct 2024, JPY): 1,320**
+
+The colorless cream spread easily and left a relatively matte finish for me. The maker describes it as providing moisture, suppleness, and a natural finish. Apply a small, thin amount; using more is not necessarily better.
 
 ## Collonil 1909 Supreme Creme de Luxe
-![image3.JPEG](image3.webp)
 
-Price: Around 1,777 yen
+![Collonil 1909 Crème de Luxe](image2.webp)
 
-This is a famous, standard, and all-purpose cream that is less likely to cause stains. It is a moisturizing cream that restores the color of the leather.
-It gives a slight gloss. It is white and seems to also offer water-repellent effects.
+**Approx. price paid (Oct 2024, JPY): 1,777**
+
+The maker describes 1909 Crème de Luxe as a care cream with waxes and oils. My colorless version gave a slight shine. I have not verified water-repellent performance, so I do not treat it as waterproofing. Color refreshing depends on the color variant.
 
 ## M.MOWBRAY SHOE CREAM (Black)
-![image2.JPEG](image2.webp)
 
-Price: Around 1,000 yen
+![M.MOWBRAY black shoe cream](image3.webp)
 
-A cream for shoes. It contains wax, oils, and organic solvents.
-It restores the color of the leather and adds gloss. Since it's black, apply it to black leather.
-I use it for my suit shoes.
+**Approx. price paid (Oct 2024, JPY): 1,000**
+
+I use the black shoe cream on black smooth-leather dress shoes. It is for shoe color care and shine. Match the shade to the shoe, avoid other leather goods, and test it in a hidden area first.
 
 ## M.MOWBRAY STAIN REMOVER
 
-Price: Around 700 yen
+![M.MOWBRAY Stain Remover](image4.webp)
 
-![image4.JPEG](image4.webp)
+**Approx. price paid (Oct 2024, JPY): 700**
 
-This came with a brush I bought.
-A water-based cleaner for shoes. It removes dirt from leather.
-Soak a cloth generously with it and gently rub the leather to remove the dirt.
+The maker describes this as a water-based shoe cleaner and advises against using it on bags or wallets. Shake well, put only a little on a cloth, test an inconspicuous area, and wipe gently. Do not soak the leather.
+
+## Manufacturer product information
+
+- [M.MOWBRAY Delicate Cream](https://m-mowbray.com/m-mowbray-delicate-cream-lp/)
+- [Collonil 1909 product line](https://www.collonil.com/en/product-world/collonil-1909/)
+- [M.MOWBRAY Shoe Cream Jar](https://shop.m-mowbray.com/SHOP/2024.html)
+- [M.MOWBRAY Stain Remover](https://shop.m-mowbray.com/SHOP/3022.html)

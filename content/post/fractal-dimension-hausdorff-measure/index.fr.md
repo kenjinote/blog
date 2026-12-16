@@ -24,17 +24,17 @@ Il existe une question célèbre symbolisant l'aube de la géométrie fractale :
 
 À première vue, cette question semble n'être qu'un problème d'arpentage. Cependant, un profond paradoxe s'y cachait. Supposons que nous voulions mesurer la longueur du littoral en l'approchant avec une règle d'une certaine longueur (par exemple, une longueur de $\eta = 100 \text{ km}$). Que se passe-t-il avec la longueur totale mesurée si nous réduisons la longueur de la règle ($\eta = 10 \text{ km}, 1 \text{ km}, 1 \text{ m}, \dots$) ? S'il s'agit d'une courbe lisse (comme un cercle ou une parabole), la mesure converge vers une certaine valeur finie au fur et à mesure que la règle devient plus petite. C'est la définition classique de la longueur d'une courbe (longueur d'arc).
 
-Cependant, ce n'est pas le cas pour un véritable littoral. Plus la règle est petite, plus on prend en compte les petites criques et les irrégularités des rochers qui passaient auparavant inaperçues, et la longueur du littoral augmente indéfiniment. En d'autres termes, à la limite où l'échelle de mesure $\eta$ s'approche de $0$, la longueur de la côte $L(\eta)$ diverge vers l'infini.
+La précision de mesure d’un littoral réel dépend de la résolution de la carte et du relief décrit. Une règle plus courte peut inclure des baies et des irrégularités plus petites, ce qui augmente la mesure. La relation empirique n’est étayée que sur une plage finie d’échelles.
 
 ### L'effet Richardson
 
-Ce phénomène avait été découvert de manière empirique par le météorologue Lewis Fry Richardson. Richardson a mesuré les longueurs des frontières et des côtes de divers pays à différentes échelles et a découvert que la loi de puissance suivante était vérifiée entre l'échelle de mesure $\eta$ et la longueur mesurée $L(\eta)$ :
+Cette dépendance à l’échelle est associée aux mesures empiriques du météorologue Lewis Fry Richardson. Il a mesuré des frontières et des côtes à différentes échelles ; Mandelbrot a repris ces résultats dans son article de 1967. Sa bibliographie cite le travail correspondant de Richardson dans *General Systems Yearbook* 6 (1961).
 
 $$ L(\eta) \propto \eta^{1-D} $$
 
-Ici, $D$ est une constante et plus le littoral est complexe, plus la valeur de $D$ est grande. Bien que Richardson lui-même ait traité ce $D$ comme une constante empirique, Mandelbrot lui a donné une interprétation mathématique profonde. Il a considéré que ce $D$ représentait la « dimension » de l'objet.
+Dans cette loi de puissance empirique, $D$ est un exposant estimé à partir des mesures. Mandelbrot l’a interprété comme une dimension fractale sur une plage d’échelles appropriée ; cela ne signifie pas qu’une dimension fixe s’applique à toutes les échelles.
 
-Dans le cas d'une courbe lisse en 1 dimension, on a $D=1$, et $L(\eta) \propto \eta^0 = 1$, la longueur converge vers une valeur constante. Cependant, dans le cas d'une frontière extrêmement complexe comme la côte de la Grande-Bretagne, on a $D \approx 1.25$, et comme $1 - D = -0.25 < 0$, alors $L(\eta) \to \infty$ lorsque $\eta \to 0$. Cette dimension réelle supérieure à $1$ et inférieure à $2$ fut la première ébauche de la « dimension fractale ».
+Dans le modèle d’une courbe lisse, $D=1$ et la longueur ne dépend pas de l’échelle. À partir des données de Richardson, Mandelbrot a estimé $D \approx 1{,}25$ pour la côte ouest de la Grande-Bretagne. Prolongé mathématiquement jusqu’à $\eta \to 0$, le modèle fait diverger la longueur lorsque $D>1$, mais la loi empirique n’a pas été mesurée jusqu’à cette limite. Les littoraux réels ont des échelles caractéristiques minimale et maximale déterminées par le relief et les matériaux. Il faut donc préciser, avec toute mesure, l’échelle, la carte et la définition du littoral utilisées.
 
 ---
 
@@ -62,6 +62,8 @@ $$ d = \frac{\log N}{\log r} $$
 Cette définition étendue aux figures autosimilaires qui n'ont pas de dimension entière est la « dimension de similitude ».
 
 $$ D_s = \frac{\log N}{\log(1/r)} $$
+
+Pour un ensemble auto-similaire engendré par des similitudes, sa dimension de similitude est égale à sa dimension de Hausdorff lorsque la condition de l’ouvert est satisfaite.
 
 Ici, $r$ est le taux de réduction ($0 < r < 1$), et $N$ est le nombre de pièces nécessaires pour recouvrir entièrement la figure d'origine en utilisant cette figure réduite. (Si $r$ est le taux de réduction, le dénominateur est $\log(1/r)$. Dans l'exemple précédent, $r$ était utilisé comme multiplicateur, faites donc attention à la définition des symboles).
 
@@ -100,7 +102,7 @@ La surface (mesure de Lebesgue en 2D) est de 0, mais la longueur 1D est infinie.
 
 ## Chapitre 3 : Définitions rigoureuses de la mesure extérieure de Hausdorff et de la dimension de Hausdorff
 
-La dimension de similitude est intuitive et facile à calculer, mais elle ne s'applique qu'aux figures ayant une « autosimilarité stricte ». Pour déterminer la dimension des fractales naturelles ou d'ensembles mathématiquement complexes (ensembles où l'autosimilarité est brisée), nous avons besoin d'une définition stricte et universelle basée sur l'analyse réelle et la théorie de la mesure. C'est la « dimension de Hausdorff » (Hausdorff Dimension).
+La dimension de similitude est intuitive et facile à calculer, mais ne s’applique qu’aux figures strictement autosimilaires. Felix Hausdorff a établi en 1918 un cadre fondé sur la théorie de la mesure pour des dimensions plus générales. Mandelbrot n’a pas introduit la dimension de Hausdorff ; son article de 1967 a contribué à faire connaître les fractales et la loi d’échelle de Richardson.
 
 En 1918, Felix Hausdorff a étendu la méthode de la théorie de la mesure de Carathéodory et a défini la mesure extérieure de dimension $d$ pour tout nombre réel non négatif $d$.
 
@@ -116,11 +118,11 @@ Fixons un nombre réel non négatif $d \geq 0$. Pour tout $\delta$-recouvrement 
 
 $$ \mathcal{H}_\delta^d(E) = \inf \left\{ \sum_{i=1}^\infty (\operatorname{diam} U_i)^d \mathrel{\Big|} \{U_i\} \text{ est un } \delta\text{-recouvrement de } E \right\} $$
 
-À mesure que $\delta$ diminue, les conditions de recouvrement deviennent plus strictes, l'ensemble des infimums se rétrécit et $\mathcal{H}_\delta^d(E)$ devient monotone croissante. Par conséquent, la limite lorsque $\delta \to 0$ existe (y compris $\infty$).
+Lorsque $\delta$ diminue, la famille des recouvrements admissibles se réduit. Par conséquent, $\mathcal{H}_\delta^d(E)$ ne diminue pas et la limite lorsque $\delta \to 0$ existe (y compris $\infty$).
 
 $$ \mathcal{H}^d(E) = \lim_{\delta \to 0} \mathcal{H}_\delta^d(E) = \sup_{\delta > 0} \mathcal{H}_\delta^d(E) $$
 
-Ce $\mathcal{H}^d(E)$ est appelé la **mesure de Hausdorff de dimension $d$**. Du point de vue de la théorie de la mesure, il s'agit d'une mesure extérieure complète de Borel (satisfaisant la condition de Carathéodory), qui devient une véritable mesure satisfaisant l'additivité dénombrable sur la famille des ensembles de Borel.
+Ce $\mathcal{H}^d(E)$ est appelé la **mesure de Hausdorff de dimension $d$**. Tout ensemble borélien est mesurable au sens de Carathéodory pour la mesure extérieure de Hausdorff. Sa restriction à la tribu borélienne est donc une mesure σ-additive.
 
 Dans le cas où la dimension est un entier $d = n$, $\mathcal{H}^n(E)$ diffère de la mesure de Lebesgue classique de dimension $n$ seulement par un multiple constant (elles correspondent parfaitement si la constante de normalisation est ajustée).
 
@@ -132,7 +134,7 @@ $$ \sum (\operatorname{diam} U_i)^s = \sum (\operatorname{diam} U_i)^{s-d} (\ope
 Lorsque $\delta \to 0$, $\delta^{s-d} \to 0$, de sorte que $\mathcal{H}^s(E) = 0$.
 Inversement, si $\mathcal{H}^s(E) > 0$, alors pour tout $d < s$, $\mathcal{H}^d(E) = \infty$.
 
-En d'autres termes, à mesure que l'on augmente $d$ depuis $0$, $\mathcal{H}^d(E)$ est toujours de $\infty$ jusqu'à un certain point critique, après quoi il devient toujours $0$, montrant un « saut » extrême. Cette valeur critique de $d$ est définie comme la **dimension de Hausdorff** (Hausdorff Dimension).
+Si $d < \dim_H(E)$, alors $\mathcal{H}^d(E)=\infty$ ; si $d > \dim_H(E)$, alors $\mathcal{H}^d(E)=0$. Au seuil $d=\dim_H(E)$, la mesure dépend de l’ensemble et peut être nulle, finie et positive, ou infinie.
 
 $$ \dim_H(E) = \inf \{ d \geq 0 \mid \mathcal{H}^d(E) = 0 \} = \sup \{ d \geq 0 \mid \mathcal{H}^d(E) = \infty \} $$
 
@@ -142,15 +144,20 @@ La beauté écrasante de cette définition réside dans le fait que la dimension
 
 ## Chapitre 4 : Dimension de comptage de boîtes (dimension de capacité), dimension d'information et dimension d'emballage
 
-Bien que la dimension de Hausdorff soit le concept mathématiquement le plus sophistiqué, il n'est pas adapté aux calculs numériques ou à l'analyse de données expérimentales (car il nécessite de trouver la limite inférieure à partir d'un nombre infini de modèles de recouvrement, puis de prendre la limite). Par conséquent, des définitions de dimension fractale plus calculables sont utilisées en mathématiques appliquées et en physique.
+Comme la définition fait intervenir l’infimum sur tous les recouvrements admissibles, puis une limite, le calcul direct peut être difficile pour un ensemble général. En mathématiques appliquées et en physique, on utilise donc souvent des grandeurs plus faciles à estimer à partir des données, comme la dimension de comptage de boîtes.
 
 ### Dimension de comptage de boîtes (dimension de capacité, Box-counting Dimension)
 
-Divisons l'espace en une grille avec des côtés de longueur $\varepsilon$, et soit $N(\varepsilon)$ le nombre de boîtes (points de grille) qui coupent l'ensemble cible $E$. Alors, la dimension de comptage de boîtes $\dim_B(E)$ est définie comme suit :
+Découpons l’espace en boîtes de grille de côté $\varepsilon$ et notons $N(\varepsilon)$ le nombre de boîtes qui rencontrent l’ensemble $E$.
 
-$$ \dim_B(E) = \lim_{\varepsilon \to 0} \frac{\log N(\varepsilon)}{-\log \varepsilon} $$
+Nous utilisons ici la définition standard de la dimension de comptage de boîtes pour un ensemble borné $E$.
+Les dimensions de boîte inférieure et supérieure sont définies à l’aide des limites inférieure et supérieure correspondantes :
 
-Cette définition est très pratique et constitue la base des algorithmes (méthode de couverture) pour estimer la dimension fractale dans l'analyse d'images. Cependant, elle présente également des défauts mathématiques. Par exemple, la dimension de comptage de boîtes de l'ensemble des nombres rationnels $\mathbb{Q} \cap [0,1]$ est de $1$, mais la dimension de Hausdorff est de $0$ puisqu'il s'agit d'un ensemble dénombrable. En général, on a $\dim_H(E) \leq \dim_B(E)$.
+$$ \underline{\dim}_B(E) = \liminf_{\varepsilon \to 0} \frac{\log N(\varepsilon)}{-\log \varepsilon}, \qquad \overline{\dim}_B(E) = \limsup_{\varepsilon \to 0} \frac{\log N(\varepsilon)}{-\log \varepsilon} $$
+
+Si ces limites coïncident, leur valeur commune est la dimension de boîte. Sinon, il faut distinguer les dimensions inférieure et supérieure.
+
+Cette définition est très pratique et constitue la base des algorithmes (méthode de couverture) pour estimer la dimension fractale dans l'analyse d'images. Cependant, elle présente également des défauts mathématiques. Par exemple, la dimension de comptage de boîtes de l'ensemble des nombres rationnels $\mathbb{Q} \cap [0,1]$ est de $1$, mais la dimension de Hausdorff est de $0$ puisqu'il s'agit d'un ensemble dénombrable. En général, on a $\dim_H(E) \leq \underline{\dim}_B(E) \leq \overline{\dim}_B(E)$.
 
 ### Dimension d'information (Information Dimension) et dimensions généralisées
 
@@ -158,12 +165,14 @@ Si l'ensemble fractal a une distribution non uniforme, il ne suffit pas de simpl
 
 $$ D_1 = \lim_{\varepsilon \to 0} \frac{\sum P_i \log P_i}{\log \varepsilon} $$
 
+La dimension d’information $D_1$ est définie lorsque cette limite existe ; sinon, on distingue les dimensions d’information inférieure et supérieure.
+
 De plus, la théorie des « multifractales » (fractales multiples) basée sur l'entropie étendue d'Alfréd Rényi conduit au concept de dimensions généralisées (dimensions de Rényi) $D_q$.
 
 ### Dimension d'emballage (Packing Dimension)
 
-Introduite par Tricot dans les années 1980, la dimension d'emballage $\dim_P(E)$ est un concept dual à la dimension de Hausdorff. Alors que la dimension de Hausdorff adopte une approche de « recouvrement de l'ensemble », la dimension d'emballage adopte une approche « d'emballage de sphères dans l'ensemble ».
-Strictement parlant, la relation $\dim_H(E) \leq \dim_P(E) \leq \dim_{\overline{B}}(E)$ (dimension supérieure de comptage de boîtes) est vérifiée, et c'est un outil très puissant dans l'analyse probabiliste des ensembles.
+Tricot et Taylor ont introduit la dimension de packing en 1982 comme pendant de la dimension de Hausdorff. Sa construction formelle commence par des sommes de packing sur des petites boules disjointes centrées dans $E$, puis définit la mesure de packing par régularisation extérieure à l’aide de recouvrements. « Empiler des boules dans l’ensemble » donne une intuition de cette construction.
+Pour tout ensemble, $\dim_H(E) \leq \dim_P(E) \leq \overline{\dim}_B(E)$.
 
 ---
 
@@ -181,11 +190,11 @@ L'ensemble des paramètres $c$ pour lesquels cette suite ne diverge pas lorsque 
 
 $$ \mathcal{M} = \left\{ c \in \mathbb{C} \mathrel{\Big|} \sup_{n} |z_n| < \infty, \text{ avec } z_0 = 0 \right\} $$
 
-D'autre part, en fixant $c$ et en modifiant la valeur initiale $z_0$, la frontière de l'ensemble des valeurs initiales pour lesquelles la suite reste bornée est appelée l'**ensemble de Julia** (Julia set). L'ensemble de Mandelbrot fonctionne comme un catalogue d'un nombre infini d'ensembles de Julia (l'espace des paramètres de connexité).
+Pour $c$ fixé, l’ensemble des valeurs initiales dont les orbites sont bornées est l’ensemble de Julia rempli $K_c$, et sa frontière $J_c=\partial K_c$ est l’ensemble de Julia. Dans cette famille quadratique, $c \in \mathcal{M}$ si et seulement si $K_c$ est connexe. L’ensemble de Mandelbrot est donc le lieu des paramètres qui classe la connexité des ensembles de Julia remplis.
 
-### Le théorème de Shishikura sur la dimension de Hausdorff de la frontière
+### Théorème de Shishikura : dimension du bord de Mandelbrot
 
-La frontière de l'ensemble de Mandelbrot $\partial \mathcal{M}$ possède une structure fractale d'une complexité inimaginable. Quel que soit le grossissement, des copies infiniment petites de l'ensemble de Mandelbrot (mini-Mandelbrot) continuent d'apparaître, reliées par d'innombrables filaments.
+Le bord de l’ensemble de Mandelbrot est complexe. En agrandissant certaines zones, on peut trouver de petites copies qui lui ressemblent. Le même motif n’apparaît toutefois ni en tout point du bord ni à toute échelle : il ne s’agit pas d’une autosimilarité exacte partout.
 
 Quelle est la « complexité » de cette frontière mathématiquement ? En 1998, le mathématicien japonais Mitsuhiro Shishikura a prouvé un théorème monumental en dynamique complexe.
 
@@ -193,38 +202,44 @@ Quelle est la « complexité » de cette frontière mathématiquement ? En 1998,
 La dimension de Hausdorff de la frontière de l'ensemble de Mandelbrot $\partial \mathcal{M}$ est exactement de $2$.
 $$ \dim_H(\partial \mathcal{M}) = 2 $$
 
-Malgré le fait qu'il s'agisse d'une simple « ligne » de frontière (unidimensionnelle) sur un plan (bidimensionnel), le fait que sa dimension de Hausdorff atteigne $2$, c'est-à-dire la dimension de l'espace lui-même, signifie que $\partial \mathcal{M}$ ondule, se plie et possède d'innombrables structures microscopiques remplissant l'espace à l'extrême sur le plan complexe. Cependant, la question de savoir si sa mesure de Lebesgue bidimensionnelle (surface) est positive reste un problème d'une grande difficulté non résolu dans les mathématiques modernes.
+Le théorème de Shishikura établit que le bord de Mandelbrot est de dimension de Hausdorff $2$, soit la dimension du plan. Cela témoigne de sa complexité géométrique, mais ne signifie ni que le bord ait une aire positive ni qu’il remplisse le plan. La question de savoir si sa mesure de Lebesgue bidimensionnelle (aire) est positive reste ouverte.
 
 ---
 
 ## Chapitre 6 : Les fractales dans la physique et la nature
 
-La géométrie fractale et la dimension de Hausdorff ont dépassé le cadre des mathématiques pures et ont eu un impact perturbateur sur toutes les sciences naturelles telles que la physique, la biologie et la cosmologie. Il semble que la nature ait choisi la géométrie fractale plutôt que la géométrie euclidienne.
+La géométrie fractale et la dimension de Hausdorff servent en physique, en biologie, en cosmologie et dans d’autres domaines à décrire des formes complexes et leur dépendance à l’échelle. De nombreuses structures naturelles peuvent être approchées par des modèles fractals sur certains intervalles.
 
 ### Turbulence et dynamique des fluides
 
-La « turbulence », phénomène le plus difficile en dynamique des fluides, a une structure fractale. Selon la théorie de la cascade d'énergie (par Richardson et Kolmogorov), les grands tourbillons dans les turbulences s'effondrent en tourbillons plus petits, qui s'effondrent à leur tour, répétant ce processus de manière autosimilaire. Le calcul de la dimension fractale de la région où se produit la dissipation d'énergie (structure de dissipation) est l'une des approches pour résoudre mathématiquement les équations de Navier-Stokes.
+Les tourbillons et les transferts d’énergie dans la turbulence couvrent plusieurs échelles. La cascade de Richardson–Kolmogorov est l’un des modèles décrivant ce comportement. Toute turbulence n’est pas un fractal exact, même si certains écoulements ou structures dissipatives sont étudiés comme fractals sur des plages d’échelles finies. Cette analyse décrit la structure de l’écoulement ; elle ne résout pas à elle seule les équations de Navier–Stokes.
 
 ### Trajectoire du mouvement brownien $D=2$
 
-Le « mouvement brownien » (processus de Wiener) est le phénomène par lequel des particules microscopiques se déplacent de manière irrégulière dans un liquide ou un gaz. Lorsque la trajectoire de cette particule est tracée dans l'espace, elle est infiniment dentelée et non dérivable partout.
-Étonnamment, la dimension de Hausdorff de la trajectoire du mouvement brownien standard dans un espace à $n \geq 2$ dimensions est strictement de $2$ avec une probabilité de 1.
+Le mouvement brownien (processus de Wiener) modélise le déplacement irrégulier de particules dans un liquide ou un gaz. Une trajectoire brownienne standard est presque sûrement continue partout et dérivable nulle part.
 $$ \dim_H(\text{Brownian path}) = 2 \quad \text{almost surely} $$
-Cela montre que bien qu'il s'agisse d'une courbe générée par un paramètre temporel unidimensionnel, elle explore l'espace de manière si dense qu'elle s'étend sur une zone d'espace bidimensionnel.
+Une dimension de Hausdorff égale à 2 signifie que la trajectoire atteint la dimension du plan ambiant. Cela ne signifie pas qu’elle possède une aire positive.
 
-### La structure à grande échelle des galaxies (Cosmologie)
-
-En regardant le ciel nocturne, les étoiles semblent dispersées au hasard, mais la cartographie tridimensionnelle de la distribution des galaxies à grande échelle dans l'univers (comme le Sloan Digital Sky Survey) révèle la « structure à grande échelle de l'univers » composée de superamas filamenteux et de vides immenses. L'analyse de la fonction de corrélation de cette distribution de la matière suggère qu'elle a une autosimilarité avec une dimension fractale $D \approx 1.2$ à $2.0$ à certaines échelles. L'auto-organisation de la matière due à la gravité crée des fractales.
+À petite échelle, les galaxies se regroupent en amas et en filaments, et leur distribution peut présenter une dépendance d’échelle de type fractal. Certaines campagnes d’observation trouvent aussi une transition vers l’homogénéité à grande échelle, autour de 70–100 $h^{-1}$ Mpc dans certaines analyses. Cette transition dépend de l’échantillon et de la méthode ; décrire tout l’Univers comme un seul fractal de dimension $D \approx 1{,}2$–$2{,}0$ est donc trompeur.
 
 ### Réseaux de transport optimaux des alvéoles et des vaisseaux sanguins
 
-Les fractales sont également omniprésentes dans le domaine de la biologie. Les poumons humains (structure de ramification des bronches), le système cardiovasculaire et le réseau neuronal du cerveau ont tous une structure fractale.
-Pourquoi la sélection naturelle a-t-elle choisi les fractales ? Parce que c'est la solution optimale pour « emballer une surface infinie dans un volume fini (espace) ». En se ramifiant de manière fractale, les bronches maximisent la surface d'échange d'oxygène tout en maintenant constant le volume pulmonaire, et minimisent la perte d'énergie nécessaire pour acheminer le sang dans les moindres recoins des cellules du corps. Le mécanisme d'optimisation de la vie correspond parfaitement aux lois de la dimension fractale mathématique.
+Certaines structures biologiques ramifiées, comme les voies respiratoires et les vaisseaux sanguins, peuvent être approchées par des lois d’échelle fractales sur des plages finies. L’autosimilarité ne vaut que pour un nombre limité de générations et de longueurs ; la taille des organes et les tissus en fixent les limites.
+Les ramifications peuvent faciliter les échanges et le transport de matière dans un espace limité. La surface d’un poumon réel est finie ; cela ne signifie pas que la sélection naturelle ait choisi un fractal mathématique idéal ou créé une surface infinie.
 
-## Conclusion : Continuité des dimensions et nouvelle vision de la nature
+## Conclusion : décrire les dimensions avec précision
 
-Les « dimensions entières » que nous a données la géométrie euclidienne constituaient un modèle approximatif extrêmement utile pour que le cerveau humain simplifie et comprenne le monde. Cependant, les « fractales » et les « dimensions de Hausdorff » nées du développement de la théorie de la mesure et de l'intuition de Mandelbrot ont prouvé que la dimension ne prend pas des valeurs discrètes de $0, 1, 2, 3$, mais peut exister sous forme d'un continuum de nombres réels.
+Les dimensions réelles sont utiles pour décrire la géométrie de certains ensembles. Des exemples comme l’ensemble de Cantor et la courbe de Koch montrent que la dimension peut s’écarter de l’intuition euclidienne. Dans les applications naturelles, la dimension fractale dépend du modèle et de la plage de mesure.
 
-La dimension de Hausdorff est la jauge ultime pour quantifier la « rugosité », les « détails infinis » et « l'ordre caché dans le chaos » sous-jacents dans la nature. Des côtes, des arbres, de la foudre, de la structure de l'univers à la structure de notre propre corps, on peut dire que la fractale est le langage de conception universel de l'univers.
+La dimension de Hausdorff quantifie la structure géométrique et l’irrégularité. Pour l’appliquer aux littoraux, aux arbres ou à la turbulence, il faut préciser la grandeur mesurée, sa définition et l’échelle d’observation.
 
-Le fait que la théorie de la mesure (mesure extérieure de Hausdorff), summum de l'abstraction mathématique, décrive avec autant de précision la réalité du monde physique, nous donne une forte impression de la correspondance mystérieuse qui existe entre les mathématiques et les sciences naturelles. La géométrie fractale a fondamentalement changé notre façon de voir le monde.
+## Références
+
+- [Benoit B. Mandelbrot, “How Long Is the Coast of Britain? Statistical Self-Similarity and Fractional Dimension,” *Science* 156 (1967), 636–638](https://doi.org/10.1126/science.156.3775.636)
+- [Mitsuhiro Shishikura, “The Hausdorff Dimension of the Boundary of the Mandelbrot Set and Julia Sets,” *Annals of Mathematics* 147 (1998)](https://arxiv.org/abs/math/9201282)
+- [The WiggleZ Dark Energy Survey: the transition to large-scale cosmic homogeneity, *MNRAS* 425 (2012)](https://academic.oup.com/mnras/article/425/1/116/996621)
+- [T. R. Nelson, B. J. West, and A. L. Goldberger, “The fractal lung: universal and species-related scaling patterns,” *Experientia* 46, no. 3 (1990), 251–254](https://pubmed.ncbi.nlm.nih.gov/2311717/)
+- [Wolfram MathWorld: Coastline Paradox](https://mathworld.wolfram.com/CoastlineParadox.html)
+- [Kenneth Falconer, “A Selective Survey of Projections,” section “Packing measure and dimension”](https://people.maths.bris.ac.uk/~matmj/falconer.pdf)
+- [John E. Hutchinson, “Fractals and Self-Similarity,” *Indiana University Mathematics Journal* 30 (1981), 713–747](https://doi.org/10.1512/iumj.1981.30.30055)
+- [H. G. E. Hentschel and I. Procaccia, “The infinite number of generalized dimensions of fractals and strange attractors,” *Physica D* 8 (1983), 435–444](https://doi.org/10.1016/0167-2789(83)90235-X)

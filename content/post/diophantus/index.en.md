@@ -1,6 +1,5 @@
 ---
 title: "Diophantus: The Father of Algebra and His Great Legacy"
-date: "2026-09-24T19:44:38+09:00"
 description: "A detailed explanation of the life of the ancient Greek mathematician Diophantus, his masterpiece 'Arithmetica', Diophantine equations, and the mystery hidden in his epitaph."
 slug: "diophantus"
 date: 2026-09-20T18:40:00+09:00
@@ -17,30 +16,30 @@ tags:
 
 ## 1. Introduction
 
-In the history of mathematics, there is a figure known as the "Father of Algebra". That figure is **[Diophantus](https://kenji.blog/en/p/diophantus/)** (Diophantus of Alexandria), who was active in ancient Alexandria. His major work, *Arithmetica*, had a profound influence on later mathematicians in the Islamic world and mathematicians in Renaissance Europe. In particular, "[Fermat's Last Theorem](/en/p/fermats-last-theorem/)", which [Pierre de Fermat](https://kenji.blog/en/p/fermat/) wrote in the margins of *Arithmetica*, is extremely famous.
+Diophantus, sometimes called the father of algebra, was an ancient mathematician active in Alexandria. His *Arithmetica* influenced later mathematics in the Islamic world and Renaissance Europe. Fermat’s famous marginal note in the book concerned a claim later known as Fermat’s Last Theorem.
 
-In this article, we will delve into the life of [Diophantus](https://kenji.blog/en/p/diophantus/), his mathematical achievements, the details of his masterpiece *Arithmetica*, and the "Diophantine equations" that bear his name. Furthermore, we will also unravel the mystery of his "epitaph", from which his lifespan can be deduced.
+This article covers Diophantus’s context, the *Arithmetica*, and the equations named after him. It also examines a later mathematical poem often called his “epitaph.” Solving its riddle gives 84, but that answer is not historical evidence of Diophantus’s actual lifespan.
 
 ## 2. [Diophantus](https://kenji.blog/en/p/diophantus/)'s Life and Historical Background
 
 ### 2.1 A Life Shrouded in Mystery
 
-There are almost no accurate records remaining regarding when [Diophantus](https://kenji.blog/en/p/diophantus/) was born or when he died. Generally, it is believed that he was active in Alexandria, Egypt around the 3rd century AD (between 200 and 284 AD). From the dates of figures he mentions (such as Hypsicles), we know it was after 150 BC, and since Theon of Alexandria (4th century AD) mentions [Diophantus](https://kenji.blog/en/p/diophantus/), it is certain to be before 364 AD. Modern historians estimate that he flourished around the year 250 AD.
+Almost no contemporary records establish when Diophantus was born or died. He is commonly placed in third-century CE Alexandria, but the chronology is disputed; “200–284” is a conjectural estimate, not a documented lifespan. References to Hypsicles and Theon provide broad chronological clues, not precise dates. [MacTutor’s biography](https://mathshistory.st-andrews.ac.uk/Biographies/Diophantus/) explains this uncertainty.
 
 ### 2.2 Hellenistic Culture and Alexandria
 
-At the time, Alexandria was the center of Hellenistic culture and learning, boasting a massive library (the Library of Alexandria) and serving as a nexus of knowledge where many scholars gathered. In this city where knowledge from Greece, Egypt, Babylonia, and even India intersected, [Diophantus](https://kenji.blog/en/p/diophantus/) is thought to have had access to a vast mathematical heritage of the past. Unlike the geometric tradition established by great Greek mathematicians like [Euclid](/en/p/euclid/), Archimedes, and Apollonius, some theories suggest that [Diophantus](https://kenji.blog/en/p/diophantus/) was strongly influenced by the algebraic approach of Babylonia.
+Alexandria was an important center of scholarship from the Hellenistic period into Roman times. However, no surviving evidence shows that Diophantus used the Great Library or identifies the scholars and texts he studied. Babylonian influence is one proposal discussed by historians, not an established fact about his education.
 
 ```mermaid
 timeline
     title "Historical Timeline Related to Diophantus"
     "3rd Century BC" : "Euclid writes 'Elements'"
     "3rd Century AD" : "Diophantus is active in Alexandria" : "Writes his major work 'Arithmetica'"
-    "Late 4th Century AD" : "Hypatia writes commentary on 'Arithmetica'"
+    "Late 4th century" : "Hypatia is later credited with a commentary; attribution is debated"
     "7th Century AD" : "Islamic conquest of Alexandria"
     "9th Century AD" : "Translations into Arabic progress"
     "17th Century AD" : "Fermat reads the Latin translation of 'Arithmetica'"
-    "1995" : "Andrew Wiles proves Fermat's Last Theorem"
+    "1993–1995" : "Wiles announces, corrects, and publishes the proof with Taylor"
 ```
 
 ## 3. The Impact of His Masterpiece *Arithmetica*
@@ -49,20 +48,19 @@ timeline
 
 ### 3.1 The Dawn of Symbolic Algebra
 
-The groundbreaking aspect of *Arithmetica* is its use of **symbols** to represent unknowns, their powers (squares, cubes, etc.), and operations (addition, subtraction, equality, etc.). In Greek mathematics before him (such as [Euclid](https://kenji.blog/en/p/euclid/)), mathematical problems were mainly described using geometric figures and explained in words (this is called rhetorical algebra). However, [Diophantus](https://kenji.blog/en/p/diophantus/) made it possible to handle more abstract and complex equations by symbolizing mathematical expressions (a transitional phase called syncopated algebra).
+In the *Arithmetica*, Diophantus used abbreviated signs for the unknown, its powers, and operations. His sign for the unknown served a role similar to modern $x$, but it was not the letter $x$ or a fully modern symbolic algebra. This notation is commonly called syncopated algebra.
 
-He used a special symbol (equivalent to the modern $x$) to represent an unknown, and gave unique notations to constant terms and the reciprocals of unknowns.
+Modern illustrative example (not a historical equation from Diophantus):
 
 $$
-\text{Example of [Diophantus](https://kenji.blog/en/p/diophantus/)'s polynomial (modern notation):} \\
 3x^3 - 2x^2 + 5x - 1 = 0
 $$
 
 ### 3.2 Problems Addressed and Rational Solutions
 
-*Arithmetica* contains about 130 problems concerning systems of linear equations, quadratic equations, and even higher-degree equations. A major feature of these problems is that, unlike modern mathematicians who seek real or complex solutions, he mainly sought **rational solutions (positive fractions or integers)**. The concepts of negative numbers, zero, and irrational numbers were not yet fully established at the time, and he did not recognize them as solutions. To him, "numbers" meant positive rational numbers.
+The *Arithmetica* contains problems with determinate and indeterminate equations. Counts vary with the text and how problems are grouped; about 130 indeterminate problems is a commonly cited estimate. See [MacTutor’s discussion](https://mathshistory.st-andrews.ac.uk/Biographies/Diophantus/). Diophantus mainly sought positive rational solutions. He did not accept negative answers in this framework, but the ancient treatment of zero and irrational numbers should not be equated with modern number systems.
 
-For example, when [Diophantus](https://kenji.blog/en/p/diophantus/) encountered an equation like $4x + 20 = 4$, he dismissed it as "absurd" because its solution would be a negative number ($x = -4$).
+For illustration, the modern equation $4x+20=4$ has the solution $x=-4$. This is not a documented problem from Diophantus; it only illustrates why a negative answer falls outside the positive rational solutions usually sought in the *Arithmetica*.
 
 ## 4. Diophantine Equations
 
@@ -76,7 +74,7 @@ $$
 ax + by = c \quad (a, b, c \text{ are integers})
 $$
 
-A necessary and sufficient condition for this equation to have an integer solution $(x, y)$ is that the greatest common divisor of $a$ and $b$, $\gcd(a, b)$, divides $c$ (Bézout's identity).
+Assume $a$ and $b$ are not both zero. A necessary and sufficient condition for this equation to have an integer solution $(x, y)$ is that the greatest common divisor of $a$ and $b$, $\gcd(a, b)$, divides $c$ (Bézout's identity).
 
 **Example:**
 Consider the equation $4x + 6y = 8$.
@@ -92,13 +90,11 @@ $$
 x^2 + y^2 = z^2
 $$
 
-A set of positive integers $(x, y, z)$ that satisfies this equation is called a **Pythagorean triple**. Famous examples include $(3, 4, 5)$ and $(5, 12, 13)$. In Book II, Problem 8 of *Arithmetica*, [Diophantus](https://kenji.blog/en/p/diophantus/) addresses the problem of dividing a given square number into the sum of two squares (e.g., finding rational numbers $x, y$ such that $16 = x^2 + y^2$).
-
-In the margin next to this problem, [Pierre de Fermat](https://kenji.blog/en/p/fermat/), a 17th-century French judge and amateur mathematician, left the following note:
+A set of positive integers $(x, y, z)$ satisfying this equation is called a **Pythagorean triple**; $(3,4,5)$ and $(5,12,13)$ are familiar examples. Book II, Problem 8 of the *Arithmetica* asks how to divide a square into two squares. Fermat’s famous marginal note appears in Bachet’s edition beside this problem.
 
 > "It is impossible to separate a cube into two cubes, or a fourth power into two fourth powers, or in general, any power higher than the second, into two like powers. I have discovered a truly marvelous proof of this, which this margin is too narrow to contain."
 
-This is the famous **[Fermat's Last Theorem](https://kenji.blog/en/p/fermats-last-theorem/)** (that $x^n + y^n = z^n \ (n \ge 3)$ has no positive integer solutions). This theorem continued to reject the challenges of genius mathematicians around the world for about 350 years after it was proposed, until it was finally proved by [Andrew Wiles](/en/p/wiles/) in 1995. Without [Diophantus](https://kenji.blog/en/p/diophantus/)'s book, this great drama might never have occurred.
+This is the famous **[Fermat’s Last Theorem](https://kenji.blog/en/p/fermats-last-theorem/)**: for $n>2$, $x^n+y^n=z^n$ has no positive integer solutions. [Andrew Wiles](/en/p/wiles/) announced a proof in 1993; after a gap was found, he and Richard Taylor completed the correction, which was published in 1995. More than 350 years passed between Fermat’s note and the published proof.
 
 ```mermaid
 graph TD
@@ -112,7 +108,7 @@ graph TD
 
 ## 5. [Diophantus](https://kenji.blog/en/p/diophantus/)'s Epitaph
 
-The most interesting, and perhaps the only specific clue for understanding [Diophantus](https://kenji.blog/en/p/diophantus/)'s life, is the algebraic puzzle said to have been carved on his tombstone. This was recorded in the *Greek Anthology* compiled by Metrodorus around the 5th century, and it allows one to derive [Diophantus](https://kenji.blog/en/p/diophantus/)'s lifespan by solving a linear equation.
+The so-called “epitaph of Diophantus” is not reliable evidence about his actual tomb or lifespan. It is a later mathematical poem about age, transmitted as Greek Anthology 14.126 and traditionally associated with Metrodorus. The main compilation of the Greek Anthology known today was made by Constantine Cephalas around 900. [A scholarly study of the poem](https://www.cambridge.org/core/books/poetry-and-number-in-graecoroman-antiquity/arithmetical-poems-in-ap-14/7E6F138C7C2FA3AFCF9C61F2428F2D3B) treats it as a later poetic work, not a text by Diophantus.
 
 ### 5.1 The Content of the Epitaph
 
@@ -161,7 +157,7 @@ $$
 x = 84
 $$
 
-Therefore, we can see that [Diophantus](https://kenji.blog/en/p/diophantus/) died at the age of **84**. Considering the average life expectancy of the time, he lived a very long life. The timeline of his life is as follows:
+In the poem, Diophantus dies at **84**. This is the answer implied by the poem, not evidence about his actual life. The ages implied by its conditions are as follows:
 
 - Boyhood: $84 \times \frac{1}{6} = 14$ years (ages 0-14)
 - Youth: $84 \times \frac{1}{12} = 7$ years (ages 14-21)
@@ -173,9 +169,9 @@ Therefore, we can see that [Diophantus](https://kenji.blog/en/p/diophantus/) die
 
 ## 6. Influence on Later Generations and Legacy
 
-[Diophantus](https://kenji.blog/en/p/diophantus/)'s works were temporarily lost to the Western European world with the decline of the Roman Empire. However, they were carefully preserved and studied in the Eastern Roman (Byzantine) Empire and the Islamic world. At the end of the 4th century, Hypatia of Alexandria is said to have written a commentary on *Arithmetica*.
+Diophantus’s works were preserved and studied in the Byzantine world and the Islamic world. The later *Suda* associates Hypatia with a commentary on the *Arithmetica*, but that attribution is debated and no such commentary survives. It should not be presented as a confirmed fact.
 
-In particular, 9th-century mathematicians in Baghdad translated *Arithmetica* into Arabic, greatly contributing to the development of Islamic algebra. Islamic mathematicians like Al-Karaji adopted and further developed [Diophantus](https://kenji.blog/en/p/diophantus/)'s methods.
+Four books of the *Arithmetica* survive in a medieval Arabic translation: Books IV–VII. The translation is attributed to Qusṭā ibn Lūqā, though scholars discuss how the surviving manuscript transmits that translation. See this [modern critical study](https://api.pageplace.de/preview/DT0400.9781351694971_A43413058/preview-9781351694971_A43413058.pdf#page=27).
 
 In the 16th century, as Greek classics were rediscovered in Renaissance Europe, *Arithmetica* was translated into Latin. A bilingual Greek and Latin edition published by [Claude Gaspard Bachet](https://kenji.blog/en/p/bachet/) de Méziriac in 1621 became widely read. It was this Bachet edition of *Arithmetica* that [Fermat](https://kenji.blog/en/p/fermat/) studied carefully, which triggered the opening of a new door in mathematics.
 
@@ -183,6 +179,6 @@ The theory of Diophantine equations was subsequently deeply studied by giants su
 
 ## 7. Conclusion
 
-[Diophantus](https://kenji.blog/en/p/diophantus/) was a pioneer who laid the foundations of modern algebra by using symbols for mathematical expressions and dealing with unknowns. The *Arithmetica* he left behind was not merely a collection of puzzles or calculation problems, but contained deep insights into the properties of numbers. The problems he presented have continued to fascinate mathematicians across millennia and have been a driving force that greatly moved the history of mathematics.
+Diophantus was an important ancient pioneer in solving equations with abbreviated notation for unknowns and operations. The *Arithmetica* influenced the later development of number theory and algebra.
 
-His epitaph, which quietly tells the story of an 84-year life through formulas, teaches us the universal beauty of mathematics and the pursuit of timeless truth. [Diophantus](https://kenji.blog/en/p/diophantus/) can truly be called a great figure who laid the first cornerstone of the magnificent edifice of algebra.
+The answer “84” comes from solving the conditions in a later poem. It is not historical evidence that Diophantus himself lived to age 84.

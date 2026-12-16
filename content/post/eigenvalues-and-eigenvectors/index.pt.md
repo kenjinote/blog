@@ -154,6 +154,8 @@ A função `np.linalg.eig` da biblioteca NumPy retorna autovetores normalizados 
 
 Uma das aplicações mais importantes de autovalores e autovetores é a **[diagonalização](/pt/p/diagonalization-and-jordan-normal-form/) de matrizes**. A [diagonalização](/pt/p/diagonalization-and-jordan-normal-form/) é o processo de decompor uma matriz complexa $A$ usando uma matriz diagonal $D$ facilmente calculável, da seguinte forma:
 
+A fatoração $A=PDP^{-1}$ só vale quando $A$ é diagonalizável, isto é, quando uma matriz $n\times n$ possui $n$ autovetores linearmente independentes.
+
 $$ A = P D P^{-1} $$
 
 Aqui, $P$ é uma matriz onde os autovetores estão dispostos como vetores coluna, e $D$ é uma matriz diagonal com os autovalores correspondentes em sua diagonal.
@@ -208,19 +210,25 @@ flowchart TD
 
 Nos primórdios da internet, o algoritmo que impulsionou o mecanismo de busca do Google para o topo do mundo foi o **PageRank**. Ele representou a estrutura de links entre páginas da web como uma matriz enorme e modelou matematicamente a ideia de que "páginas vinculadas a partir de páginas importantes também são importantes".
 
-Surpreendentemente, a "pontuação de importância" de cada página da web é precisamente o **autovetor correspondente ao maior autovalor de 1** para esta matriz gigante de links (ou matriz de probabilidade de transição). O sistema inicial do Google era um enorme motor de cálculo iterativo dedicado a encontrar o autovetor de uma matriz com bilhões de dimensões.
+Na formulação usual do PageRank, o resultado é a distribuição estacionária da matriz de transição do Google, que trata nós sem links de saída e inclui amortecimento (teletransporte). Ele não é obtido simplesmente da matriz bruta de links. O vetor PageRank é um autovetor de probabilidade associado ao autovalor 1 e pode ser aproximado por iteração.
 
 ### 3. Mecânica Quântica e Sistemas Físicos
 
-No mundo da física, especialmente na mecânica quântica, grandezas físicas observáveis (como energia e momento) são representadas por "operadores hermitianos (matrizes)". E os valores de medição possíveis obtidos por observação são os **autovalores** daquele operador, e o estado do sistema após a medição se torna o **autovetor** (autoestado) correspondente.
+Na mecânica quântica, observáveis como energia e momento são representados por operadores hermitianos (autoadjuntos). Em uma medição projetiva ideal de um observável com espectro discreto, os resultados possíveis são seus autovalores. Em caso de degenerescência, o estado após a medição pertence ao subespaço próprio correspondente e não precisa ser um único autovetor. Alguns observáveis também têm espectro contínuo.
 
 A famosa equação de Schrödinger:
 
 $$ \hat{H}\psi = E\psi $$
 
-Essa equação nada mais é do que um problema de autovalor para o Hamiltoniano $\hat{H}$ (o operador de energia). Aqui, $E$ é o autovalor de energia e $\psi$ é a função de onda (autoestado).
+Esta é a equação de Schrödinger independente do tempo, um problema de autovalor para o Hamiltoniano $\hat{H}$. Para um autoestado discreto, $E$ é o autovalor de energia e $\psi$ é o estado correspondente. A equação de Schrödinger completa também inclui formas dependentes do tempo que não são apenas este problema de autovalor.
 
-Além disso, na física clássica, como na análise de vibração de pontes e edifícios, ou na acústica, os autovalores são indispensáveis para representar "frequências naturais (frequências de ressonância)", enquanto os autovetores representam "modos de vibração (formas de oscilação)". Durante o projeto, uma análise de autovalores é realizada para garantir que frequências naturais específicas não correspondam às frequências de forças externas (como vento ou terremotos) para evitar falhas por ressonância.
+Para vibrações livres não amortecidas de uma estrutura, costuma-se resolver um problema generalizado de autovalor como $K\phi=\omega^2M\phi$, em que $K$ é a matriz de rigidez e $M$ a matriz de massa. Os autovalores são os quadrados das frequências angulares naturais, e os autovetores descrevem os modos de vibração. A avaliação de frequência e ressonância também depende das unidades, do amortecimento e da excitação.
+
+## Escopo e notas de aplicação
+
+A existência e as propriedades dos autovalores e autovetores dependem de o espaço vetorial ser real ou complexo. Uma matriz só é diagonalizável se possuir tantos autovetores linearmente independentes quanto sua dimensão. A PCA normalmente usa a matriz de covariância simétrica de dados centralizados; a padronização depende da escala das características. PageRank é a distribuição estacionária de uma matriz de transição probabilística com amortecimento e tratamento de nós sem saída, não a matriz bruta de links.
+
+Em medições projetivas ideais com resultados discretos, os resultados possíveis são autovalores; em caso de degenerescência, o estado após a medição pertence ao autoespaço correspondente e não precisa ser um único autovetor. Vibrações estruturais livres sem amortecimento geralmente resolvem $K\phi=\omega^2 M\phi$, portanto os autovalores são os quadrados das frequências angulares naturais. NumPy não garante a ordem dos autovalores; associe cada valor à coluna do autovetor de mesmo índice.
 
 ## Conclusão
 
@@ -230,3 +238,12 @@ Além disso, na física clássica, como na análise de vibração de pontes e ed
 - **Autovalor**: O fator de escala (importância, energia, frequência, etc.) que representa o quanto essa direção é esticada ou encolhida pela transformação.
 
 Tendo em mente essa imagem intuitiva, você verá que a álgebra linear não é apenas uma lista de regras de cálculo, mas uma linguagem extremamente poderosa para descrever de forma simples o nosso mundo complexo e revelar suas estruturas ocultas. Ao aprender matemática mais avançada ou algoritmos de aprendizado de máquina, esses conceitos fundamentais se tornarão suas armas mais confiáveis.
+
+## Referências
+
+- [MIT OpenCourseWare: Diagonalization and powers of A](https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-22-diagonalization-and-powers-of-a/)
+- [NumPy: numpy.linalg.eig](https://numpy.org/doc/stable/reference/generated/numpy.linalg.eig.html)
+- [scikit-learn: PCA](https://scikit-learn.org/stable/modules/generated/sklearn.decomposition.PCA.html)
+- [Cornell: PageRank algorithm](https://pi.math.cornell.edu/~mec/Winter2009/RalucaRemus/Lecture3/lecture3.html)
+- [MIT OpenCourseWare: Frequencies and mode shapes](https://ocw.mit.edu/courses/res-2-002-finite-element-procedures-for-solids-and-structures-spring-2010/resources/lecture-12/)
+- [University of Glasgow: Introduction to Quantum Information](https://www.gla.ac.uk/media/Media_344957_smxx.pdf)

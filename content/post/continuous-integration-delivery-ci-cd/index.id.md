@@ -16,7 +16,7 @@ Deployment manual ini adalah contoh utama dari "toil" (upaya berulang yang tidak
 
 ## Bab 1: Extreme Programming (XP) dan Lahirnya Continuous Integration
 
-Dalam sejarah rekayasa perangkat lunak, konsep Continuous Integration (CI) didefinisikan secara jelas pada akhir 1990-an dalam "Extreme Programming (XP)" yang diusulkan oleh Kent Beck dan rekan-rekannya.
+Continuous Integration (CI) adalah praktik pengembangan yang mengintegrasikan perubahan secara sering dan memvalidasinya setiap kali melalui build dan pengujian. Extreme Programming (XP), yang dikemukakan Kent Beck dan lainnya pada akhir 1990-an, adalah contoh penting yang membantu memopulerkan dan memformalkan praktik ini bagi tim. Sejarah CI tidak hanya berasal dari XP.
 
 Pada saat itu, pendekatan "Big Bang Integration" sangat umum di lapangan. Setiap pengembang akan menulis kode secara independen selama berminggu-minggu hingga berbulan-bulan, lalu mencoba menggabungkan (mengintegrasikan) semua kode pada akhirnya. Namun, hampir setiap saat, "badai konflik merge" akan terjadi. Mereka membuang banyak waktu hanya untuk mengidentifikasi perubahan siapa yang menyebabkan sistem rusak.
 
@@ -24,7 +24,7 @@ XP mencoba memecahkan masalah ini dengan "sering menggabungkan". Pengembang meng
 
 ## Bab 2: Demokratisasi Otomatisasi dengan Hudson (Jenkins)
 
-Pada pertengahan 2000-an, muncullah pahlawan yang mempopulerkan konsep CI dari segelintir tim progresif ke lokasi pengembangan di seluruh dunia. Itu adalah "Hudson", yang kemudian dikenal sebagai "Jenkins".
+Pada pertengahan 2000-an, "Hudson", yang kemudian dikenal sebagai "Jenkins", mulai banyak digunakan untuk mengotomatiskan CI.
 
 Dikembangkan oleh Kohsuke Kawaguchi, Hudson mendapatkan popularitas luar biasa sebagai server CI sumber terbuka berbasis Java. Yang membuat Jenkins revolusioner adalah ekosistem plugin-nya yang kuat. Ia dapat berintegrasi dengan lancar dengan berbagai alat, mulai dari sistem kontrol versi (Subversion atau Git), alat kompilasi (Ant, Maven, Gradle), kerangka pengujian, hingga alat notifikasi (email atau Slack).
 
@@ -38,7 +38,7 @@ graph TD
     E -- "Gagal" --> G["Notifikasi Error"]
 ```
 
-Jenkins merampas peran spesifik yang melekat pada "paman tukang build" dari para insinyur dan mendemokratisasi proses CI/CD. Tim mulai memperhatikan kualitas kode demi mempertahankan "bola biru (sukses)" di dasbor, dan budaya untuk segera memperbaiki begitu "bola merah (gagal)" muncul menjadi tertanam.
+Jenkins menghubungkan beragam alat melalui plugin dan memudahkan tim menerapkan build serta pengujian otomatis. Berbagi hasil build juga membantu tim mendeteksi dan memperbaiki kegagalan lebih awal.
 
 Namun, Jenkins juga memiliki tantangan. Pemeliharaan operasi server diperlukan, dan seringkali terjebak dalam "neraka plugin" di mana ketergantungan plugin menjadi rumit. Selain itu, konfigurasi sering dilakukan melalui GUI, yang dirasa kurang memadai dari perspektif Infrastructure as Code (Infrastruktur sebagai Kode).
 
@@ -46,17 +46,17 @@ Namun, Jenkins juga memiliki tantangan. Pemeliharaan operasi server diperlukan, 
 
 Pada tahun 2013, dengan munculnya Docker, paradigma pengembangan perangkat lunak berubah drastis. Alasan lama "ini berjalan di mesin saya" (It works on my machine) menjadi masa lalu berkat teknologi kontainer.
 
-Perpaduan antara CI/CD dan teknologi kontainer secara eksponensial meningkatkan keandalan pengiriman. Dengan memaketkan aplikasi beserta dependensinya (pustaka, runtime, dll.) ke dalam citra kontainer (container image), perbedaan lingkungan antara lingkungan pengembangan, pengujian, dan produksi benar-benar dihilangkan.
+Penggunaan CI/CD bersama kontainer dapat membantu menyelaraskan lingkungan dan meningkatkan reproduktibilitas delivery. Mengemas aplikasi, pustaka, dan runtime ke dalam image tidak menghilangkan semua perbedaan kernel host, perangkat keras, konfigurasi, atau layanan eksternal. Kontainer saja tidak dapat sepenuhnya menghapus perbedaan antara lingkungan pengembangan, pengujian, dan produksi.
 
-Sejak era ini, hasil akhir dari proses CI bergeser dari "file yang dapat dieksekusi" ke "citra kontainer". Citra yang dibuat didorong (push) ke registri kontainer, dan proses CD (Continuous Delivery) mengambil alih untuk mendistribusikannya ke masing-masing lingkungan.
+Tim yang menggunakan kontainer dapat membuat image kontainer sebagai artefak CI selain file yang dapat dieksekusi. Image dapat disimpan di registri, lalu didistribusikan dan di-deploy ke berbagai lingkungan melalui proses CD. Artefak dan prosedur rilis berbeda-beda menurut proyek.
 
-## Bab 4: GitHub Actions dan Kebangkitan CI/CD Tanpa Server (Serverless)
+## Bab 4: GitHub Actions dan Runner CI/CD Terkelola
 
-Layanan CI/CD berbasis cloud muncul untuk memecahkan masalah manajemen infrastruktur yang dihadapi Jenkins. Travis CI dan CircleCI memelopori hal ini, kemudian "GitHub Actions" yang disediakan oleh GitHub sendiri menetapkan dirinya sebagai standar de facto industri.
+Layanan CI/CD berbasis cloud seperti Travis CI dan CircleCI berkembang sebagai pilihan untuk mengurangi beban pengelolaan server Jenkins; kemudian GitHub juga menyediakan GitHub Actions. Pilihan layanan bergantung pada platform pengembangan yang ada, kebutuhan, biaya, dan model operasi.
 
-Keuntungan terbesar dari GitHub Actions adalah platform CI/CD terintegrasi penuh dengan lokasi kode di-host. Cukup dengan menempatkan file YAML (definisi alur kerja) di direktori `.github/workflows` dalam repositori, berbagai otomatisasi dapat diwujudkan.
+GitHub Actions memungkinkan definisi workflow yang merespons peristiwa di repositori GitHub. Workflow biasanya disimpan sebagai file YAML di `.github/workflows`. Job dapat berjalan pada runner yang di-host GitHub atau dikelola sendiri; izin, akses jaringan, dan pengelolaan lingkungan bergantung pada konfigurasi.
 
-Karena tanpa server (serverless), tim pengembang tidak perlu khawatir tentang penambalan (patching) atau penskalaan server CI. Selain itu, berkat konsep langkah (step) yang dapat digunakan kembali yang disebut "Actions", pipeline kompleks dapat dibangun layaknya menyusun blok mainan dengan menggabungkan tindakan yang tak terhitung jumlahnya dari komunitas open source.
+Runner yang di-host GitHub mengurangi kebutuhan tim untuk memelihara host runner sendiri. Jika menggunakan runner yang dikelola sendiri, tim tetap bertanggung jawab atas host dan keamanannya. Actions yang dapat digunakan kembali bisa digabungkan ke dalam pipeline, tetapi izin dan keandalan Actions pihak ketiga juga perlu dinilai.
 
 ```mermaid
 graph LR
@@ -66,17 +66,17 @@ graph LR
     D -- "Merge" --> E["Build Kontainer Produksi"]
 ```
 
-## Bab 5: GitOps — Bentuk Akhir melalui Pendekatan Pull
+## Bab 5: GitOps — Pengelolaan Keadaan dengan Pendekatan Pull
 
-Evolusi CI/CD akhirnya mencapai paradigma kuat yang disebut "GitOps". Diusulkan oleh Weaveworks, GitOps adalah pendekatan yang "menjadikan repositori Git sebagai satu-satunya sumber kebenaran (Single Source of Truth) dari sistem".
+GitOps adalah praktik operasi yang mendeklarasikan keadaan yang diinginkan dari sistem terkelola, mengambilnya dari sumber berversi melalui agen, lalu terus-menerus merekonsiliasikannya dengan keadaan aktual. OpenGitOps menjelaskan prinsipnya sebagai deklaratif, berversi dan tidak berubah, diambil secara otomatis, serta direkonsiliasi terus-menerus. Repositori Git dapat menjadi sumber keadaan yang diinginkan untuk sumber daya terkelola; ini tidak berarti semua fakta sistem atau rahasia harus disimpan dalam satu repositori Git.
 
-Alat CD konvensional (seperti Jenkins), sebagai perpanjangan dari pipeline CI, mengambil pendekatan "Push" di mana perintah deployment didorong ke lingkungan eksternal (seperti cluster Kubernetes) setelah proses build selesai. Namun, dalam tipe "Push" ini, alat CI perlu memiliki hak istimewa yang kuat ke lingkungan produksi, yang menimbulkan risiko keamanan. Selain itu, jika konfigurasi lingkungan produksi diubah secara manual, muncul masalah terjadinya penyimpangan (drift) antara pengaturan di Git dan keadaan aktual.
+Deployment tanpa agen GitOps dapat menerapkan perubahan ke lingkungan sasaran dari pipeline CI/CD. Pipeline tersebut mungkin memiliki kredensial untuk lingkungan itu, sehingga izinnya perlu dikelola. Dalam model apa pun, perubahan manual pada produksi dapat menyebabkan drift antara konfigurasi yang dideklarasikan dan keadaan aktual.
 
-Di sisi lain, alat GitOps seperti ArgoCD dan Flux mengadopsi pendekatan "Pull".
+Alat seperti Argo CD dan Flux dapat menerapkan model pull, dengan agen yang mengambil dan merekonsiliasi keadaan yang diinginkan.
 
-1. **Definisi Deklaratif**: Seluruh keadaan (Desired State) yang diinginkan dari infrastruktur dan aplikasi disimpan di Git sebagai manifes Kubernetes atau grafik Helm.
-2. **Sinkronisasi Otomatis**: Agen GitOps (seperti ArgoCD) yang beroperasi di dalam cluster secara teratur memantau (Pull) repositori Git.
-3. **Penyembuhan Diri (Self-healing)**: Jika terdapat perbedaan antara definisi di Git dan status cluster yang sebenarnya, agen akan secara otomatis mendeteksinya dan memperbaiki (menyinkronkan) status cluster agar sesuai dengan definisi di Git.
+1. **Definisi deklaratif**: Deklarasikan keadaan yang diinginkan dari infrastruktur dan aplikasi terkelola menggunakan manifest Kubernetes, chart Helm, atau konfigurasi serupa.
+2. **Pengambilan otomatis**: Agen GitOps mengambil keadaan yang diinginkan dari sumber seperti repositori Git. Frekuensi pengambilan dan metode notifikasi bergantung pada konfigurasi alat.
+3. **Rekonsiliasi berkelanjutan**: Jika keadaan yang dideklarasikan berbeda dari keadaan aktual, agen mendeteksi perbedaan dan mencoba menyinkronkan menuju keadaan yang diinginkan sesuai kebijakan yang dikonfigurasi. Sinkronisasi dapat gagal atau memerlukan persetujuan maupun konfigurasi tambahan.
 
 ```mermaid
 graph TD
@@ -88,12 +88,20 @@ graph TD
     E -- "Penyembuhan Diri" --> F
 ```
 
-Melalui GitOps, deployment sekadar menjadi "komit dan merge di Git". Bahkan jika terjadi kegagalan, cukup melakukan `git revert` ke komit sebelumnya di Git, dan sistem akan langsung dikembalikan ke kondisi aman sebelumnya.
+Dengan GitOps, tim dapat meninjau dan mencatat perubahan keadaan yang diinginkan di Git, lalu men-deploy melalui rekonsiliasi agen. Untuk membatalkan perubahan, konfigurasi yang diinginkan dapat dikembalikan ke keadaan terdahulu di Git dan disinkronkan ulang. Penerapan tidak selalu langsung terjadi; kesalahan sinkronisasi atau perubahan basis data dapat membuat Git revert saja tidak cukup untuk pemulihan yang aman.
 
 ## Kesimpulan: Untuk Menjadikan Rilis "Membosankan"
 
-Deployment tidak lagi menjadi acara besar yang penuh teror. Dalam praktik CI/CD modern yang sangat baik dan GitOps, rilis harus menjadi "tugas harian yang sangat membosankan, semengalir air".
+Praktik CI/CD dan GitOps yang matang bertujuan membuat rilis lebih dapat diprediksi melalui prosedur yang dapat diverifikasi dan diulang.
 
-Berawal dari unggahan FTP manual, filosofi XP, ekosistem plugin Jenkins, portabilitas Docker, tanpa server GitHub Actions, dan kontrol otonom GitOps yang dibawa oleh ArgoCD. Jalur evolusi panjang ini pada akhirnya merupakan sejarah tentang "membiarkan manusia fokus pada pekerjaan yang benar-benar kreatif".
+Dari unggahan FTP manual dan praktik XP hingga plugin Jenkins, standardisasi lingkungan dengan Docker, runner GitHub Actions yang dikelola, dan rekonsiliasi berkelanjutan oleh agen GitOps, perubahan ini merupakan bagian dari upaya mengurangi pekerjaan manual dan membantu pengembang berfokus pada pekerjaan bernilai.
 
-Teknologi akan terus berevolusi. Namun, ide dasar CI/CD, yaitu "menghilangkan toil melalui otomatisasi dan mempercepat siklus pengiriman nilai", tidak akan pernah berubah untuk selama-lamanya.
+Teknologi dan praktik operasi akan terus berubah. Mengotomatiskan pekerjaan berulang dan menyampaikan nilai sambil memeriksa kualitas tetap menjadi gagasan berguna saat merancang CI/CD.
+
+## Referensi
+
+- [Docker Docs: Continuous integration with Docker](https://docs.docker.com/build/ci/)
+- [GitHub Docs: Understanding GitHub Actions](https://docs.github.com/en/actions/get-started/understand-github-actions)
+- [GitHub Docs: Self-hosted runners reference](https://docs.github.com/en/actions/reference/runners/self-hosted-runners)
+- [OpenGitOps: GitOps Principles](https://opengitops.dev/)
+- [Argo CD: Automated Sync Policy](https://argo-cd.readthedocs.io/en/stable/user-guide/auto_sync/)

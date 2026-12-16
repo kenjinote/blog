@@ -19,7 +19,6 @@ image: eyecatch.jpg
 Die Erde, die sich unter unseren Füßen erstreckt, mag auf den ersten Blick wie ein stiller Felsbrocken erscheinen, doch ihr Inneres ist eine dynamische chemische Fabrik, die ständig in Bewegung ist. Seit ihrer Entstehung vor etwa 4,6 Milliarden Jahren hat sich die Erde über einen unvorstellbaren Zeitraum hinweg zu ihrer heutigen Form entwickelt.
 
 In diesem Artikel werfen wir einen Blick auf die elementare Zusammensetzung der gesamten Erde und gehen der Frage auf den Grund, wie die dreischichtige Struktur aus Kruste, Mantel und Kern (äußerer und innerer Kern) entstanden ist und aus welchen Bestandteilen sie jeweils besteht. Von der Geburt des Sterns über die Differenzierung der Materie bis hin zur Entstehung der reichen Erdoberfläche, auf der wir leben, wollen wir die Entstehungsgeschichte unseres Planeten aus der Perspektive der Chemie entschlüsseln.
-
 ## Die elementare Zusammensetzung der gesamten Erde: Die Großen Vier (Big Four)
 
 Wenn wir die Erde in einem riesigen Mixer zerkleinern und ihre Bestandteile analysieren könnten, welches Ergebnis würden wir erhalten? Tatsächlich ist die Anzahl der Elemente, aus denen die Erde besteht, gar nicht so groß. Der Großteil der Masse wird von nur vier Elementen eingenommen.
@@ -31,17 +30,16 @@ Wenn wir die Erde in einem riesigen Mixer zerkleinern und ihre Bestandteile anal
 
 Diese vier Elemente allein machen **mehr als 90%** der Gesamtmasse der Erde aus. Die restlichen rund 10% bestehen aus Spurenelementen wie Schwefel (2,9%), Nickel (1,8%), Calcium (1,5%) und Aluminium (1,4%).
 
+
+Diese Anteile sind Modellschätzungen aus Meteoriten, Seismologie und geochemischen Randbedingungen; die gesamte Erde lässt sich nicht direkt beproben, und die Mengen leichter Elemente im Kern sind unsicher.
+
 ### Warum gibt es so viel Eisen und Sauerstoff?
 
-Der Grund, warum Eisen das häufigste Element auf der gesamten Erde ist, geht auf die Entstehungsgeschichte des Sonnensystems zurück. Bei den Kernfusionsreaktionen im Inneren von Sternen besitzt Eisen den stabilsten Atomkern. Daher war das Material, das durch Supernova-Explosionen im Weltraum verteilt wurde, reich an Eisen. Als sich die Erde bildete, sammelten sich diese eisenhaltigen Planetesimale an, was dazu führte, dass große Mengen an Eisen auf der Erde vorhanden sind.
-
-Sauerstoff hingegen ist das dritthäufigste Element im Universum. Da er sich leicht mit gesteinsbildenden Elementen wie Silizium, Magnesium und Eisen verbindet, wurde er in großen Mengen als Oxide (Gesteine) gebunden.
+Angaben zur Elementverteilung der gesamten Erde sind Modellschätzungen aus Meteoriten, Seismologie, Experimenten und geochemischen Randbedingungen; die Erde lässt sich nicht vollständig beproben. Eisen entsteht durch stellare Nukleosynthese und explosive Sternereignisse. Bei der Differentiation sammelte sich ein großer Anteil im Erdkern. Das liegt nicht einfach daran, dass Eisen den „stabilsten Atomkern“ hat.
 
 ## Die Struktur der Erde: Die Geschichte der Differenzierung
 
-Die frühe Erde befand sich durch die Hitze von Planetesimal-Einschlägen und die Zerfallswärme radioaktiver Isotope in einem geschmolzenen "Magmaozean"-Zustand. In diesem heißen, flüssigen Zustand fand ein Phänomen statt, das "**gravitative Differenzierung**" genannt wird.
-
-Schwere Materialien (hauptsächlich Eisen und Nickel) sanken ab, um das Zentrum (den Kern) der Erde zu bilden, während leichtere Materialien (wie Silikate) aufstiegen, um den Mantel und die Kruste zu bilden. Durch diese Differenzierung entstand die heutige Schalenstruktur der Erde.
+Akkretionsimpakte und radioaktiver Zerfall erhitzten die junge Erde; umfangreiches Schmelzen und Magmaozeane gehören zu führenden Entstehungsmodellen. Bei der Differentiation sank eisenreiches Metall ab, während Silikatmaterial darüber blieb. Das geschah in mehreren Prozessen, nicht durch ein einziges einfaches Absinken.
 
 ```mermaid
 graph TD
@@ -52,7 +50,6 @@ graph TD
 ```
 
 Lassen Sie uns nun jede Schicht genauer betrachten.
-
 ## Der Kern: Die riesige Eisenkugel im Zentrum der Erde
 
 Der Kern befindet sich im Zentrum der Erde, in einer Tiefe von etwa 2.900 km bis 6.371 km unter der Erdoberfläche. Der Kern macht etwa 32% der Gesamtmasse der Erde aus und besteht hauptsächlich aus einer Legierung aus Eisen und Nickel.
@@ -61,16 +58,11 @@ Der Kern wird weiter in zwei Teile unterteilt: den **äußeren Kern** und den **
 
 ### Äußerer Kern (Outer Core)
 
-Der äußere Kern befindet sich in einer Tiefe von etwa 2.900 km bis 5.150 km. Die Temperatur ist extrem hoch (etwa 4.000 bis 5.000°C), weshalb Eisen und Nickel in einem geschmolzenen, **flüssigen** Zustand vorliegen.
-
-Man geht davon aus, dass die Konvektion des flüssigen Metalls im äußeren Kern das Magnetfeld der Erde (Geomagnetismus) erzeugt (Dynamotheorie). Dieses Magnetfeld spielt eine äußerst wichtige Rolle, da es das Leben auf der Erde vor schädlicher kosmischer Strahlung und dem Sonnenwind schützt. Außerdem wird geschätzt, dass neben Eisen und Nickel auch etwa 10% leichtere Elemente wie Schwefel, Sauerstoff und Silizium im äußeren Kern gelöst sind.
+Bewegung der flüssigen, eisenreichen Legierung, Auftrieb durch Wärme- und Zusammensetzungsunterschiede sowie die Erdrotation wirken gemeinsam im Geodynamo, der das Magnetfeld erzeugt. Die Magnetosphäre lenkt viele geladene Teilchen, darunter einen Großteil des Sonnenwinds, ab; auch die Atmosphäre schirmt Strahlung wesentlich ab. Leichte Elemente im Kern und ihre Anteile sind modellabhängig und unsicher.
 
 ### Innerer Kern (Inner Core)
 
-Der innerer Kern reicht von einer Tiefe von etwa 5.150 km bis zum Erdmittelpunkt (6.371 km). Obwohl die Temperatur noch höher ist als im äußeren Kern (etwa 5.000 bis 6.000°C, vergleichbar mit der Oberflächentemperatur der Sonne), bleibt er in einem **festen** Zustand.
-
-Das liegt daran, dass der Druck zur Mitte hin drastisch ansteigt (etwa 3,3 bis 3,6 Millionen Atmosphären) und der Schmelzpunkt von Eisen unter ultrahohen Druckbedingungen steigt. Man nimmt an, dass auch heute noch, während die Erde insgesamt abkühlt, das flüssige Eisen des äußeren Kerns allmählich erstarrt und der innere Kern mit einer Geschwindigkeit von etwa 1 mm pro Jahr weiter wächst.
-
+Der innere Kern ist heiß, doch die eisenreiche Legierung ist wegen des viel höheren Drucks im Erdzentrum fest. Er wächst vermutlich, wenn Material aus dem äußeren Kern beim Abkühlen der Erde kristallisiert. Schätzungen zu Alter und Wachstumsrate unterscheiden sich je nach Modell; 1 mm pro Jahr ist kein fest gemessener Wert.
 ## Der Mantel: Die riesige Gesteinsschicht, die den größten Teil der Erde ausmacht
 
 Unterhalb der Erdkruste erstreckt sich in einer Tiefe von einigen Dutzend bis etwa 2.900 km der Mantel. Der Mantel ist die größte Schicht der Erde und macht etwa 84% ihres Volumens sowie rund 67% ihrer Masse aus.
@@ -79,10 +71,7 @@ Es ist ein weit verbreitetes Missverständnis, dass der Mantel ein Meer aus gesc
 
 ### Mantelkonvektion: Eine gewaltige Bewegung
 
-Obwohl der Mantel fest ist, fließt er auf langen geologischen Zeitskalen von Zehntausenden bis Hunderten von Millionen Jahren langsam wie zäher Sirup (plastische Verformung). Um die im Erdinneren vorhandene Wärme (Wärme aus dem Kern und Zerfallswärme radioaktiver Elemente) an die Oberfläche abzugeben, durchläuft der Mantel eine riesige Konvektionsbewegung.
-
-Diese Mantelkonvektion ist die treibende Kraft, die die Erdplatten (Gesteinsplatten) an der Oberfläche bewegt, und die grundlegende Ursache für tektonische Aktivitäten wie Erdbeben, Vulkanismus und Gebirgsbildung.
-
+Der feste Silikatmantel verformt sich und konvektiert über geologische Zeiträume und transportiert dabei Wärme. Platten und Mantel bilden ein gekoppeltes System: Slab Pull, gravitationsbedingtes Gleiten von Rücken und Mantelströmung können beitragen. Einzelne Erdbeben und Vulkane lassen sich nicht allein auf Mantelkonvektion zurückführen.
 ## Die Kruste: Die dünne Schale, auf der wir leben
 
 Die äußerste, dünne Schicht, die die Erdoberfläche bedeckt, ist die "Kruste". Im Verhältnis zum Radius der Erde (etwa 6.371 km) ist die Kruste nur 5 bis 70 km dick. Verglichen mit einem Apfel ist diese Schicht dünner als dessen Schale.
@@ -95,16 +84,21 @@ Die Kruste kann grob in zwei Typen unterteilt werden.
 
 ### Kontinentale Kruste
 
-Dies ist der Teil, der das Fundament der Landmassen bildet, auf denen wir leben. Ihre durchschnittliche Dicke beträgt etwa 30 bis 40 km (an dicken Stellen wie dem tibetischen Plateau bis zu 70 km). Ihr Hauptbestandteil sind Silikatgesteine wie Granit. Da sie reich an Silizium (Si) und Aluminium (Al) ist, wird sie auch "**Sial (SiAl)**" genannt. Mit etwa 2,7 g/cm³ ist ihre Dichte relativ gering.
+Die kontinentale Kruste ist sehr vielfältig. Sie ist im Mittel etwa 30–40 km dick und unter manchen Gebirgen noch mächtiger; sie enthält viele granitische Gesteine und hat eine mittlere Dichte von etwa 2,7 g/cm³. „Sial“ ist eine ältere beschreibende Bezeichnung, keine übliche moderne Krustenkategorie.
 
 ### Ozeanische Kruste
 
-Dies ist die Kruste, die den Meeresboden bildet. Sie ist mit etwa 5 bis 10 km eher dünn und besteht hauptsächlich aus Basalt. Weil sie reich an Silizium (Si) und Magnesium (Mg) ist, wird sie auch "**Sima (SiMa)**" genannt. Da sie mehr Eisen und Magnesium enthält als die kontinentale Kruste, ist ihre Dichte mit etwa 3,0 g/cm³ höher.
-
+Die ozeanische Kruste besteht überwiegend aus basaltischen und gabbroischen Gesteinen. In typischen Ozeanbecken ist sie im Mittel etwa 6–7 km dick, lokal mit Abweichungen, und hat eine mittlere Dichte von ungefähr 3,0 g/cm³. Sie ist meist dichter als kontinentale Kruste. „Sima“ ist ebenfalls eine ältere Bezeichnung.
 ## Schlusswort: Das wundersame Gleichgewicht, das Leben fördert
 
-Die Erde beruht auf einem faszinierenden Gleichgewicht: einem starken Magnetfeld, das durch den Eisenkern erzeugt wird, aktiver Tektonik durch den fließenden Mantel und einer Kruste, in der sich vielfältige Elemente konzentrieren.
+Schichten und Gesamtzusammensetzung der Erde werden aus Seismologie, Gesteinsproben, Hochdruckexperimenten und Meteoritenvergleichen erschlossen. Geodynamo, Wärmetransport im Mantel und Krustenbewegungen gehören zu einem gekoppelten Erdsystem; weder Magnetfeld noch Plattenbewegung erklären oder garantieren für sich allein Leben.
 
-Wäre weniger Eisen vorhanden und gäbe es kein Magnetfeld, wäre das Leben wahrscheinlich durch kosmische Strahlung verbrannt worden. Gäbe es keine Mantelkonvektion und tektonische Aktivitäten, würden Nährstoffe nicht zirkulieren, und die Evolution des Lebens wäre möglicherweise stagniert.
 
-Unter dem Boden, auf den wir so selbstverständlich treten, verbergen sich eine unvorstellbare Geschichte von 4,6 Milliarden Jahren sowie das Drama des Universums. Die innere Struktur der Erde zu verstehen, ist ein entscheidender Schlüssel, um zu begreifen, warum wir auf diesem Planeten leben können.
+## References
+
+- [McDonough & Sun (1995), The Composition of the Earth](https://www.geol.umd.edu/~mcdonoug/KITP%20Website%20for%20Bill/papers/Earth_Models/McDonough_Sun_%28CG_95%29.pdf)
+- [NASA: Facts About Earth](https://science.nasa.gov/earth/facts/)
+- [NASA: Earth’s Magnetosphere](https://science.nasa.gov/science-research/earth-science/earths-magnetosphere-protecting-our-planet-from-harmful-space-energy/)
+- [Nature Reviews Earth & Environment: Light elements in Earth’s core](https://www.nature.com/articles/s43017-021-00203-6)
+- [USGS: Inside the Earth](https://pubs.usgs.gov/gip/dynamic/inside.html)
+- [Rudnick & Gao (2003), Composition of the Continental Crust](https://doi.org/10.1016/B0-08-043751-6/03016-4)

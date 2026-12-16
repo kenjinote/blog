@@ -26,13 +26,13 @@ In this article, we will dig deep into where GoF patterns stand in modern softwa
 
 Design patterns are **"general solutions to commonly occurring problems within a given context."** Many of the problems GoF tried to solve were actually workarounds (suboptimal solutions) to compensate for the "lack of language features at the time."
 
-For example, in languages without first-class functions, patterns like `Strategy` and `Command` were necessary to encapsulate behavior as objects. However, in modern languages where functions can be passed directly, these patterns are nothing more than redundant boilerplate. For instance, when there are $C$ classes and $I$ interfaces, the traditional GoF complexity can be expressed as $\mathcal{O}(C \times I)$, but this is drastically reduced with a functional approach.
+With first-class functions, a simple Strategy can often be passed as a function. A Command may still be an object when it must carry state, be queued or serialized, or support undo. Boilerplate depends on language and requirements; there is no general complexity formula such as O(C × I) for GoF patterns.
 
 ## 3. Modern Re-evaluation and Alternatives of GoF Patterns
 
 Here, we take a look at some of the most representative GoF patterns and see how they are being replaced in modern languages (TypeScript, Kotlin, [Rust](https://kenji.blog/en/p/webassembly-wasm-current-future/), etc.).
 
-### 3.1. Strategy Pattern: Ousted by First-Class Functions
+### 3.1. Strategy Pattern: Often Simplified by First-Class Functions
 
 The `Strategy` pattern defines a family of algorithms, encapsulates each one, and makes them interchangeable.
 
@@ -67,7 +67,7 @@ class ShoppingCart {
 
 **Modern Approach (TypeScript / Functional)**
 
-In modern languages, simply passing the function itself as an argument (higher-order functions) solves the problem. Interface and class hierarchies are unnecessary.
+For a simple Strategy, passing a function is often enough. Classes and interfaces remain useful when a strategy needs state, multiple operations, or an explicit type.
 
 ```typescript
 // A type alias is sufficient
@@ -109,7 +109,9 @@ In the **Traditional GoF Approach**, it required a clunky implementation of regi
 **Modern Approach (Kotlin Flow)**
 
 ```kotlin
-// Reactive state management using Flow
+import kotlinx.coroutines.*
+import kotlinx.coroutines.flow.*
+
 class WeatherStation {
     private val _temperature = MutableStateFlow(0.0)
     val temperature: StateFlow<Double> = _temperature.asStateFlow()
@@ -119,21 +121,25 @@ class WeatherStation {
     }
 }
 
-// The monitoring side (Observer)
-coroutineScope.launch {
-    weatherStation.temperature.collect { temp ->
-        println("Temperature updated: $temp")
+fun main() = runBlocking {
+    val weatherStation = WeatherStation()
+    val observer = launch {
+        weatherStation.temperature.collect { temp ->
+            println("Temperature updated: $temp")
+        }
     }
+    weatherStation.updateTemperature(20.0)
+    observer.cancelAndJoin()
 }
 ```
 
-Since asynchronous streams are supported at the language level, there is no need to build your own notification mechanism.
+Libraries such as Kotlin Flow and platform stream APIs can provide notification mechanisms, so applications often do not need to implement them from scratch. Support varies by language and library.
 
-### 3.3. Visitor Pattern: Pattern Matching and Algebraic Data Types (ADT)
+### 3.3. Visitor Pattern: When ADTs and Pattern Matching Fit
 
 The `Visitor` pattern is for separating data structures from the operations performed on them, but it had the issue of being highly complex and counter-intuitive to implement (requiring double dispatch).
 
-Nowadays, languages equipped with **Algebraic Data Types (ADT)** and **Pattern Matching** ([Rust](https://kenji.blog/en/p/webassembly-wasm-current-future/), Kotlin, Swift, Scala, etc.) elegantly solve this problem.
+Algebraic data types and pattern matching can replace Visitor for a closed set of data variants. They make it easier to check every variant when adding an operation; Visitor can make it easier to add operations without changing data types. Choose based on which side of the design is expected to grow.
 
 **Modern Approach ([Rust](https://kenji.blog/en/p/programming-languages-history-paradigm-evolution/) Enums and Pattern Matching)**
 
@@ -153,11 +159,11 @@ fn calculate_area(shape: &Shape) -> f64 {
 }
 ```
 
-Thus, the chain of `accept` and `visit` methods becomes completely unnecessary, making the intent of the code clear. Safety is also drastically improved because the compiler checks for exhaustiveness (whether all cases are handled).
+With a closed set of variants, pattern matching can avoid the `accept`/`visit` double-dispatch chain. Exhaustiveness checks help only when the compiler can enumerate all variants.
 
-### 3.4. Singleton Pattern: The Worst Anti-Pattern?
+### 3.4. Class-Based Singletons and DI Container Scopes
 
-The `Singleton` pattern creates global state, makes testing difficult, and is a breeding ground for bugs in multi-threaded environments, so it is now often considered an **anti-pattern**.
+A class-based Singleton with a global access point such as `getInstance()` can hide dependencies and make testing harder. A shared instance is not automatically an anti-pattern; risks depend on how access and lifetime are managed.
 
 In modern best practices, lifecycle management is handled using **Dependency Injection (DI)**.
 
@@ -169,17 +175,17 @@ graph TD
     E["Service B"] -->|"Depends on"| B
 ```
 
-Because DI containers like Spring Framework ([Java](https://kenji.blog/en/p/programming-languages-history-paradigm-evolution/)), NestJS (TypeScript), and Dagger/Hilt (Android) manage the creation and destruction of instances, you shouldn't write Singleton logic (`getInstance()` and `private constructor`) in the class itself.
+DI containers such as Spring, NestJS, and Dagger/Hilt can manage a shared instance with a Singleton scope. This differs from a class providing its own global Singleton access point. Consider thread safety for shared objects when concurrent access is possible.
 
 ## 4. Design Patterns in [Functional Programming](https://kenji.blog/en/p/oop-vs-fp-vs-dop/)
 
-The functional programming world has "patterns" of a different dimension than GoF. These are backed by mathematical Category Theory.
+Functional programming also has reusable design abstractions. Some, such as monads, have foundations in category theory, but not every functional pattern comes from category theory. Here we focus on how these abstractions compose computations in programs.
 
 ### 4.1. Controlling Side Effects with Monads
 
-While GoF patterns premise "state mutation," the functional approach confines side effects (exceptions, asynchronous processing, potential Nulls) within the type system.
+`Maybe`/`Option` can represent absence, while `Either`/`Result` can represent success or failure. A monadic `bind` composes computations that carry such a context. This is not a one-to-one replacement for Null Object or exception handling, and types alone do not contain every side effect.
 
-For example, the Null Object pattern and exception handling are replaced by monads like `Maybe` (Optional) and `Either` (Result).
+For example, `Maybe` (or `Option`) represents a missing value, while `Either` (or `Result`) represents one of two outcomes, often a value or an error. Used as monads, they let us chain computations that account for absence or failure.
 
 $$
 f: A \rightarrow M[B]
@@ -203,7 +209,10 @@ fn divide(numerator: f64, denominator: f64) -> Result<f64, String> {
 }
 
 // Composition of error handling (flatMap / and_then)
-let result = divide(10.0, 2.0).and_then(|res| divide(res, 2.0));
+fn main() {
+    let result = divide(10.0, 2.0).and_then(|res| divide(res, 2.0));
+    println!("{result:?}");
+}
 ```
 
 ## 5. GoF Patterns That Survived or Evolved Today
@@ -212,7 +221,7 @@ Not all GoF patterns have died out. Patterns active at architectural boundaries 
 
 1. **Facade**: The concept of providing a simple interface to a complex subsystem has scaled up as an [API Gateway](https://kenji.blog/en/p/microservices-architecture-bff-api-gateway/) (BFF: [Backend for Frontend](https://kenji.blog/en/p/microservices-architecture-bff-api-gateway/)) in microservices architecture.
 2. **Adapter**: It is the keystone for keeping the system loosely coupled, acting as an integration with external systems or as "ports and adapters" in clean and hexagonal architectures.
-3. **Decorator**: In Python and TypeScript, it has been sublimated into a language feature as annotation-based metaprogramming `@Decorator`.
+3. **Decorator**: The GoF Decorator wraps an object to add behavior. Python decorators and TypeScript `@` decorators are language features that wrap or transform functions or classes. They share an idea, but are not the same implementation pattern.
 
 ## 6. Conclusion: Embracing the Paradigm Shift
 

@@ -1,0 +1,144 @@
+{
+  "status": "full_scope_ai_review_integrated_unpublished",
+  "checkedAt": "2026-11-28",
+  "reviewer": "Codex (AI)",
+  "reviewLedgerUpdated": true,
+  "article": "post/conways-game-of-life",
+  "sourceLocale": "ja",
+  "source": {
+    "path": "post/conways-game-of-life/index.md",
+    "bytes": 8070,
+    "sha256": "9a3acedf3bd752f5053e5465f0e9d571456f137d012d8f672b88d19b3ffeccb1",
+    "headings": 12,
+    "markdownLinks": 5,
+    "codeBlocks": 2,
+    "mathBlocks": 2
+  },
+  "locales": {
+    "ar": {
+      "path": "post/conways-game-of-life/index.ar.md",
+      "bytes": 9033,
+      "sha256": "ac22f58060705c43cb06cb0e8f66e155a192a10f592c112dfb1788b879bfdc3d",
+      "headings": 12,
+      "markdownLinks": 4,
+      "codeBlocks": 2,
+      "mathBlocks": 2
+    },
+    "de": {
+      "path": "post/conways-game-of-life/index.de.md",
+      "bytes": 7655,
+      "sha256": "0b698ac15669593a12f312e9cfd661343352ac72fa310fe77bbd434991a707aa",
+      "headings": 12,
+      "markdownLinks": 4,
+      "codeBlocks": 2,
+      "mathBlocks": 2
+    },
+    "en": {
+      "path": "post/conways-game-of-life/index.en.md",
+      "bytes": 6808,
+      "sha256": "18c47653b9a602a5580a27a9e28e94df5cab3ef9b3229ff3ddefd8a8da012c84",
+      "headings": 12,
+      "markdownLinks": 4,
+      "codeBlocks": 2,
+      "mathBlocks": 2
+    },
+    "es": {
+      "path": "post/conways-game-of-life/index.es.md",
+      "bytes": 7666,
+      "sha256": "0d454e9ed260e4de38b113c9460ddb345939f6fb7a384e4e05874fa16c9a2763",
+      "headings": 12,
+      "markdownLinks": 4,
+      "codeBlocks": 2,
+      "mathBlocks": 2
+    },
+    "fr": {
+      "path": "post/conways-game-of-life/index.fr.md",
+      "bytes": 7823,
+      "sha256": "de3261aecc5fcdca41d2a7e553c7d7466ed44057ed29a0466bc2a1ea9604a7ca",
+      "headings": 12,
+      "markdownLinks": 4,
+      "codeBlocks": 2,
+      "mathBlocks": 2
+    },
+    "hi": {
+      "path": "post/conways-game-of-life/index.hi.md",
+      "bytes": 13483,
+      "sha256": "4df60b6bb64b93f3ba8719cac50ac282a83d335c1d2f5a22c4b06cf42f962672",
+      "headings": 12,
+      "markdownLinks": 4,
+      "codeBlocks": 2,
+      "mathBlocks": 2
+    },
+    "id": {
+      "path": "post/conways-game-of-life/index.id.md",
+      "bytes": 7199,
+      "sha256": "99357f455fe4fc008b144386480e512beac883285d09be391186b0a88467194c",
+      "headings": 12,
+      "markdownLinks": 4,
+      "codeBlocks": 2,
+      "mathBlocks": 2
+    },
+    "ko": {
+      "path": "post/conways-game-of-life/index.ko.md",
+      "bytes": 7642,
+      "sha256": "67eda7cbfb15e2e2eed79e8bc2fdd5898645f91a15f69d87574bf1d3c65ed449",
+      "headings": 12,
+      "markdownLinks": 4,
+      "codeBlocks": 2,
+      "mathBlocks": 2
+    },
+    "pt": {
+      "path": "post/conways-game-of-life/index.pt.md",
+      "bytes": 7388,
+      "sha256": "72bb633178f8f2c79440ff7539ebfc7fad3a66d2e559633ad54948100ad16ed5",
+      "headings": 12,
+      "markdownLinks": 4,
+      "codeBlocks": 2,
+      "mathBlocks": 2
+    },
+    "ru": {
+      "path": "post/conways-game-of-life/index.ru.md",
+      "bytes": 11203,
+      "sha256": "a8b6ec544b5ee26123c062f5d6bebb53fa10c032e09cafadb54e803aa0cab103",
+      "headings": 12,
+      "markdownLinks": 4,
+      "codeBlocks": 2,
+      "mathBlocks": 2
+    },
+    "zh-cn": {
+      "path": "post/conways-game-of-life/index.zh-cn.md",
+      "bytes": 6441,
+      "sha256": "c89b5aeb3ed4db5cce3ac994f1d1cfea88f1154342b949ee6acb413803fc9835",
+      "headings": 12,
+      "markdownLinks": 4,
+      "codeBlocks": 2,
+      "mathBlocks": 2
+    },
+    "zh-tw": {
+      "path": "post/conways-game-of-life/index.zh-tw.md",
+      "bytes": 6450,
+      "sha256": "edc289b07717729c5ff480cbb610a24a6d6826593878c7f94df7a0acd421f490",
+      "headings": 12,
+      "markdownLinks": 4,
+      "codeBlocks": 2,
+      "mathBlocks": 2
+    }
+  },
+  "missingLocales": [
+    "th"
+  ],
+  "completedScope": [
+    "Full article and translation comparison for meaning, terminology, equations, Mermaid/Python code, references, internal routes, and local image across Japanese and all 12 extant translation files.",
+    "Corrected the cell/grid definition across locales; clarified simultaneous updates, unbounded versus finite models, toroidal boundaries, and the limits of the finite-board computation claim.",
+    "Confirmed formulas, displayed-code counts, reference counts, and current revision hashes."
+  ],
+  "remaining": [
+    "Thai translation is absent and unreviewed.",
+    "Site build and publication review are pending.",
+    "No public deployment or post-publication check has occurred."
+  ],
+  "buildAndPublicationCheck": "pending",
+  "updatedAt": "2026-12-16",
+  "buildEvidence": "docs/translation-review/post/conways-game-of-life/render-2026-12-16.json",
+  "sourceHash": "9a3acedf3bd752f5053e5465f0e9d571456f137d012d8f672b88d19b3ffeccb1"
+}

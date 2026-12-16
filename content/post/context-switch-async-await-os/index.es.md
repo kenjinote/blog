@@ -10,19 +10,19 @@ image: eyecatch.jpg
 
 En el desarrollo de software moderno, el rendimiento y la escalabilidad son temas importantes inseparables. Especialmente en servidores web de alto tráfico y sistemas que manejan comunicación en tiempo real, "cuán eficientemente se procesan las solicitudes" determina la vida o muerte del sistema.
 
-Para abordar este problema, muchos de los lenguajes de programación modernos ofrecen sintaxis de procesamiento asíncrono como `async` / `await`. Sin embargo, ¿por qué es necesario el procesamiento asíncrono? ¿Por qué el modelo simple tradicional de "asignar un hilo por cada solicitud" tiene sus límites?
+Una forma de abordar este problema es usar sintaxis de procesamiento asíncrono como `async` / `await`, disponible en muchos lenguajes modernos. Asignar un hilo por conexión puede ser adecuado en algunos casos; pero, al crecer el número de conexiones y los tiempos de espera, los recursos destinados a hilos y memoria pueden convertirse en un problema, y otros modelos de concurrencia pueden resultar útiles.
 
 La respuesta está profundamente arraigada en el mecanismo y costo del "cambio de contexto" (context switch) a nivel del kernel del sistema operativo (SO), así como en las restricciones de la arquitectura del hardware. En este artículo, exploraremos a fondo desde los mecanismos de gestión de procesos e hilos del SO, pasando por los costos de hardware del cambio de contexto, el problema C10K, la arquitectura orientada a eventos (epoll/kqueue), hasta los mecanismos de corrutinas en el espacio de usuario y `async/await`.
 
 ## 1. Fundamentos de la gestión de procesos e hilos del SO
 
 ### 1.1 ¿Qué es un proceso?
-Un proceso es una instancia de un programa en ejecución y es la unidad básica a la que el SO asigna recursos. Un proceso tiene un espacio de memoria independiente (espacio de direcciones virtuales) y está aislado de otros procesos. Para gestionar los procesos, el SO mantiene una estructura de datos llamada **PCB (Process Control Block)** en el espacio del kernel. En el PCB se registran el ID del proceso, el estado de los registros, información de gestión de memoria (como punteros a tablas de páginas), descriptores de archivos abiertos, etc.
+Un proceso es una unidad del sistema operativo para gestionar un programa en ejecución, sus recursos y su estado de ejecución. Muchos sistemas operativos asignan un espacio de direcciones virtuales a cada proceso, aunque los procesos también pueden compartir regiones mediante mecanismos como la memoria compartida. Las estructuras y los nombres internos dependen de la implementación; PCB es un modelo conceptual, y no siempre es exacto decir que el proceso posee un único conjunto de registros. Linux representa principalmente los procesos e hilos ejecutables como tareas gestionadas con estructuras como `task_struct`.
 
 ### 1.2 La aparición de los hilos y la reducción de peso
-En los primeros sistemas operativos, para realizar procesamiento concurrente era necesario crear múltiples procesos (`fork`). Sin embargo, dado que los procesos tienen espacios de memoria completamente independientes, los costos de creación y la sobrecarga (overhead) de la comunicación entre procesos (IPC) eran problemas importantes.
+Los hilos permiten organizar varios flujos de ejecución dentro de un proceso. Algunos sistemas operativos usan `fork` para crear procesos, pero la concurrencia no siempre ha requerido usar procesos exclusivamente. El costo relativo de crear y cambiar entre procesos e hilos depende del sistema operativo, la implementación y la carga de trabajo.
 
-Así fue como surgieron los **hilos (threads)**. Los hilos también se conocen como "procesos ligeros (Lightweight Processes)" y comparten el espacio de memoria (heap, segmento de datos, segmento de código) con otros hilos dentro del mismo proceso. Sin embargo, cada hilo tiene su propio contexto de ejecución, es decir, **una pila (stack) específica del hilo** y un **conjunto de registros (como el contador de programa)**. La información de gestión del hilo se mantiene en el kernel como **TCB (Thread Control Block)**.
+Los hilos de un mismo proceso suelen compartir el espacio de direcciones virtuales y regiones como el heap. Cada hilo tiene su propia pila y estado de ejecución, incluida la posición de instrucción y los registros. La forma de representar y gestionar los hilos depende de cada sistema operativo; TCB es un término conceptual, no el nombre universal de una estructura del kernel.
 
 ```mermaid
 graph TD
@@ -43,19 +43,18 @@ Al compartir memoria, los costos de creación de hilos y de comunicación se red
 
 En un SO multitarea, para dar la ilusión de que se están ejecutando simultáneamente múltiples hilos en un número limitado de núcleos de CPU, los hilos en ejecución se cambian rápidamente en porciones de tiempo (time slicing). Además, cuando un hilo espera (se bloquea) la finalización de E/S de disco o comunicación de red, el SO realiza un cambio para ceder la CPU a otro hilo. A este trabajo de cambio se le llama **cambio de contexto (Context Switch)**.
 
-El cambio de contexto de ninguna manera es gratis. Su costo va más allá del simple overhead de procesamiento de software y tiene un gran impacto en la arquitectura de caché del hardware.
+El cambio de contexto tiene un costo, pero su magnitud depende de la CPU, el sistema operativo y la carga de trabajo. Además de guardar y restaurar el estado, el coste medido también depende de la planificación, la sincronización y la localidad de caché.
 
 ### 2.1 Guardado y restauración de registros y estados
-Cuando ocurre un cambio de contexto, la CPU guarda el estado de los registros (contador de programa, puntero de pila, registros de propósito general, etc.) del hilo actualmente en ejecución en el TCB de ese hilo o en la pila del kernel. Luego, carga (restaura) el estado de los registros desde el TCB del hilo que se va a ejecutar a continuación. Solo esto ya cuesta desde decenas hasta cientos de ciclos.
+Al cambiar de hilo, el kernel conserva el estado del procesador necesario para reanudar la ejecución interrumpida y restaura el estado del siguiente hilo. Los detalles y el estado que se guarda varían según la CPU, el sistema operativo y el tipo de cambio, por lo que no hay una cantidad fija de ciclos que describa el costo. La entrada y salida del kernel, la planificación, la sincronización y la localidad de caché también afectan las mediciones.
 
-### 2.2 Vaciado del TLB (Translation Lookaside Buffer)
-En el caso del cambio de contexto entre procesos, se produce un costo aún mayor. Se trata del **vaciado del TLB (TLB flush)**. El TLB es una memoria ultra rápida dentro de la CPU que almacena en caché los resultados de la traducción de direcciones virtuales a direcciones físicas.
-Cuando el proceso cambia, el espacio de direcciones virtuales también cambia, por lo que las entradas del TLB del proceso anterior se vuelven inválidas. Por lo tanto, el SO debe vaciar (borrar) el TLB, y justo después de que el nuevo proceso reanuda su ejecución, es necesario consultar la tabla de páginas en memoria (page walk) para la traducción de direcciones cada vez, lo que provoca una grave caída del rendimiento.
+### 2.2 Gestión del TLB (Translation Lookaside Buffer)
+El TLB almacena en caché traducciones de direcciones virtuales. Al cambiar a otro espacio de direcciones es necesario gestionarlo, pero no necesariamente se borran todas las entradas cada vez. Funciones de hardware como PCID y optimizaciones del sistema operativo pueden etiquetar las entradas para reutilizarlas o invalidar solo ciertos rangos. Un fallo del TLB puede requerir recorrer la tabla de páginas, pero no todas las traducciones tras un cambio de proceso requieren hacerlo.
 
-### 2.3 Contaminación e invalidación de la caché de la CPU (L1/L2/L3)
-Incluso en los cambios de contexto entre hilos (incluso dentro del mismo proceso), ocurre la **contaminación de la caché (cache pollution)**. El hilo recién programado expulsa los datos que el hilo anterior dejó en la caché y comienza a cargar sus propios datos en ella. Esto provoca frecuentes fallos de caché (cache misses) y aumenta la latencia de acceso a la memoria.
+### 2.3 Caché de CPU y localidad de datos
+El cambio de hilo no invalida por sí mismo la caché de la CPU. Sin embargo, si el siguiente hilo usa datos diferentes, la competencia por la capacidad de la caché o una menor localidad pueden aumentar los fallos de caché. El efecto depende de la CPU, la ubicación de los hilos, los conjuntos de datos y la carga de trabajo.
 
-De esta manera, el mayor costo del cambio de contexto no es el "tiempo de procesamiento para guardar y restaurar", sino "la disminución indirecta del rendimiento debido al reinicio de los mecanismos de optimización del pipeline de la CPU, como la caché y el TLB".
+Por tanto, los cambios de contexto tienen costos directos, como guardar y restaurar el estado, y también pueden tener costos indirectos si empeora la localidad de caché o del TLB. Para determinar cuál predomina hay que medir el entorno y la carga de trabajo concretos.
 
 ## 3. El problema C10K y los límites del "Hilo por Conexión"
 
@@ -74,13 +73,13 @@ void handle_connection(int socket) {
 }
 ```
 
-Sin embargo, a medida que entramos en la década de los 2000 y el número de conexiones simultáneas alcanzó los 10,000 (10K), este modelo colapsó. Este es el famoso **problema C10K (10,000 Client Problem)**.
+Al aumentar el número de conexiones, asignar un hilo del sistema operativo a cada una puede hacer que recursos como el espacio de direcciones de las pilas, la planificación y la sincronización se conviertan en un problema. Este desafío de diseño se conoce como el **problema C10K**. No existe un umbral universal en el que 10.000 conexiones necesariamente fallen; el resultado depende del sistema operativo, la configuración, la actividad de las conexiones y el uso de memoria.
 
 ### Razón del límite 1: Agotamiento de la memoria
-Cuando se crea un hilo del SO, se le asigna un área de pila (stack) propia para cada hilo (normalmente, unos pocos MB por defecto en Linux). Si se crean 10,000 hilos para procesar 10,000 conexiones, solo para las pilas se necesitarán decenas de GB de memoria. Era un tamaño poco realista para el hardware de la época.
+Los hilos del sistema operativo suelen necesitar espacio de direcciones virtuales para la pila y otros recursos de gestión. Los valores predeterminados varían según el sistema operativo, el runtime y la configuración; el espacio virtual reservado no necesariamente ocupa la misma cantidad de memoria física residente. No se puede deducir que se necesiten decenas de GB solo a partir del número de conexiones: hay que revisar el uso real de las pilas y la configuración.
 
 ### Razón del límite 2: Tormenta de cambios de contexto
-¿Qué sucede cuando existen de miles a decenas de miles de hilos que repiten el ciclo de bloquearse y despertarse esperando la finalización de E/S de red? El planificador del kernel tiene un aumento en la sobrecarga para buscar qué hilo ejecutar a continuación, y además se producen frecuentes fallos de caché debido a los cambios de contexto mencionados anteriormente. Como resultado, la mayor parte del tiempo de la CPU se desperdicia en "cambio de hilos (procesamiento del kernel)" en lugar del "procesamiento real".
+Con cargas en las que muchos hilos pasan a estar ejecutables con frecuencia, la planificación, los cambios de hilo y la localidad de los datos pueden afectar el rendimiento. Pero tener muchos hilos dormidos mientras esperan E/S no significa por sí solo que la mayor parte del tiempo de CPU se consuma en cambios. Hay que medir la carga para identificar el cuello de botella real.
 
 ## 4. Arquitectura orientada a eventos y E/S no bloqueante
 
@@ -97,11 +96,10 @@ Por lo tanto, el kernel del SO proporcionó llamadas al sistema avanzadas para l
 - BSD/macOS: **`kqueue`**
 - Windows: **IOCP (I/O Completion Ports)**
 
-Los antiguos `select` y `poll` funcionaban pasando cada vez al kernel la lista de todos los descriptores de archivos (FD) a monitorear, y el kernel los escaneaba en O(N).
-En contraste, `epoll` mantiene una tabla de eventos dentro del kernel y solo devuelve a la aplicación la lista de los FD donde ocurrieron eventos de E/S, por lo que funciona en O(1) (para ser exactos, en proporción al número de eventos ocurridos).
+Con `select` y `poll`, el llamador proporciona el conjunto de descriptores vigilados en cada llamada y examina los resultados, lo que puede añadir trabajo cuando el conjunto es grande. Linux `epoll` mantiene en el kernel una lista de interés y otra de descriptores listos, e informa de los que están listos; resulta adecuado para conjuntos grandes de descriptores. No es preciso describir todo `epoll` como O(1): los costos dependen de la operación, los registros y la cantidad de eventos procesados.
 
 ### 4.3 El nacimiento del bucle de eventos
-Con esto, se hizo posible manejar eficientemente decenas de miles de conexiones con un solo hilo (o un pequeño número de hilos igual al número de núcleos de la CPU). Este es el **bucle de eventos (Event Loop)**.
+La combinación de notificaciones de eventos y E/S no bloqueante puede permitir que unos pocos hilos gestionen muchas conexiones. Un bucle de eventos espera las notificaciones y ejecuta las tareas correspondientes. El número adecuado de hilos y la capacidad de conexiones dependen de la carga de trabajo y del runtime.
 
 ```mermaid
 graph TD
@@ -111,7 +109,7 @@ graph TD
     Execute -- "Emitir E/S no bloqueante" --> Start
 ```
 
-El bucle de eventos simplemente repite el ciclo de "preguntar al SO por eventos" → "ejecutar los procesos (callbacks) correspondientes a los eventos ocurridos". Esto permitió eliminar los pesados cambios de contexto a nivel del SO y utilizar los recursos de la CPU al límite.
+Un bucle de eventos colabora con los mecanismos de notificación del sistema operativo para procesar eventos. Esto puede evitar dedicar un hilo a cada conexión, pero no elimina las llamadas al sistema, la planificación ni los cambios de contexto del sistema operativo. Tampoco se busca llevar la CPU al límite: el diseño permite gestionar conexiones inactivas con menos recursos de ejecución.
 
 ## 5. Corrutinas en el espacio de usuario y async/await
 
@@ -122,56 +120,55 @@ Cada vez que se realizaba una operación de E/S, era necesario registrar una fun
 ### 5.1 Traslado de corrutinas y cambios de contexto al espacio de usuario
 Para resolver esta complejidad mientras se mantenía el rendimiento, se popularizó el concepto de "**Corrutinas (Coroutine)**" o "**Hilos Verdes (Green Thread)**". Un ejemplo representativo son las Goroutines del lenguaje Go.
 
-Estos son "hilos ligeros gestionados en el espacio de usuario (lado del programa)" que se ejecutan sobre los hilos del kernel del SO.
-Cuando una corrutina espera por E/S, en lugar de devolver el control al kernel (bloquear), el **planificador del espacio de usuario (runtime)** guarda el estado de ejecución de esa corrutina y cambia a otra corrutina.
+Las goroutines de Go son un ejemplo de cómo un runtime puede asignar muchas unidades lógicas de ejecución a un conjunto menor de hilos del sistema operativo. El tratamiento de la E/S bloqueante depende del runtime y de la API: el runtime puede ejecutar otra unidad, el hilo del sistema operativo puede bloquearse o se puede usar notificación de eventos. La planificación en espacio de usuario puede evitar cambios del planificador del kernel en algunos casos, pero no siempre evita las llamadas al sistema o los cambios de contexto del sistema operativo. Los costos deben medirse para la implementación y el entorno concretos, no expresarse como un número fijo de nanosegundos.
 
-Este cambio en el espacio de usuario no involucra el cambio de contexto del SO, ni la transición a un modo privilegiado (llamada al sistema) o el vaciado del TLB, por lo que se completa con un costo extremadamente bajo, de unos pocos a unas decenas de nanosegundos.
-
-### 5.2 La magia de async/await: Conversión a máquina de estados por el compilador
+### 5.2 async/await: Suspensión y reanudación del trabajo asíncrono
 Además, muchos lenguajes modernos (C#, JavaScript/TypeScript, Python, Rust, etc.) introdujeron `async` y `await`, integrando este procesamiento asíncrono como sintaxis del lenguaje.
 
-El verdadero poder de `async/await` reside en que **"el compilador transforma en segundo plano el código escrito de forma síncrona (de arriba hacia abajo) para los humanos, en una máquina de estados (state machine) y la integra con el bucle de eventos"**.
+La sintaxis `async/await` facilita expresar los puntos de suspensión y reanudación del código asíncrono. Las transformaciones del compilador, los modelos Future/Promise y la planificación del runtime dependen de cada implementación. Usar una función asíncrona no garantiza por sí solo un bucle de eventos concreto ni el uso de `epoll`.
 
-Cuando aparece la palabra clave `await`, el hilo en realidad no se detiene allí.
-1. El estado de la función actual (variables locales, etc.) se guarda en un objeto en el heap (como un Future o Promise).
-2. El proceso de E/S se registra en el bucle de eventos (o epoll).
-3. La ejecución de la función se interrumpe temporalmente (`yield`), y el control vuelve al bucle de eventos o al invocador.
-4. Cuando finaliza la E/S, el bucle de eventos lo detecta y reanuda (`resume`) la ejecución de la función desde el estado guardado.
+Si el Future o Promise que se espera aún no está listo, la función asíncrona puede suspenderse y devolver el control al planificador de su runtime. La forma de guardar el estado y de notificar que terminó la E/S varía según el lenguaje y el runtime. En Rust, si `poll` de un Future devuelve `Pending`, el executor programa otra llamada a `poll` más adelante. Si el Future ya está listo, `await` puede no suspender la ejecución.
 
 ```rust
-// Imagen del procesamiento asíncrono en Rust
+// Ejemplo conceptual de async en Rust; para ejecutarlo se necesitan los tipos, traits y executor adecuados
 async fn fetch_data() -> Result<Data, Error> {
     // Iniciar conexión de red asincrónicamente
     let mut stream = TcpStream::connect("example.com").await?; 
-    // En el .await anterior, la función en realidad se interrumpe y vuelve al bucle de eventos.
-    // Una vez que se establece la conexión, la ejecución se reanuda desde aquí.
+    // Si el Future devuelve Pending, la función puede suspenderse; el executor volverá a hacer poll más adelante.
     
     let mut buffer = Vec::new();
-    // Lectura de datos. Esto también es asíncrono y no bloquea.
+    // Este ejemplo usa una API de lectura asíncrona; await por sí solo no garantiza que todas las API sean no bloqueantes.
     stream.read_to_end(&mut buffer).await?;
     
     Ok(parse(buffer))
 }
 ```
 
-En lenguajes como Rust, que promueven abstracciones de costo cero, las funciones `async` se transforman completamente en tiempo de compilación en máquinas de estado basadas en `enum` que mantienen estados. Incluso las asignaciones dinámicas de memoria se minimizan, logrando un rendimiento extremo.
+En Rust, una `async fn` devuelve un Future y el compilador genera un tipo anónimo que conserva su estado. El costo real depende de dónde se almacena el Future, las decisiones de asignación, el executor y la implementación de E/S; no siempre se elimina o minimiza la asignación dinámica.
 
 ## 6. Desafíos del procesamiento asíncrono: "El color de las funciones (What Color is Your Function?)"
 
 `async/await` es poderoso, pero no es una bala de plata. El desafío arquitectónico más conocido es el "problema de la coloración de funciones".
 
-Para hacer `await` dentro de una función asíncrona (digamos, una función roja), la función que la llama también debe ser una función asíncrona (roja). No se puede llamar a una función asíncrona directamente desde una función síncrona (función azul) y esperar el resultado.
-Esto provoca el problema de que toda la base de código se divide en el "mundo síncrono" y el "mundo asíncrono".
+En algunos lenguajes, para esperar una operación asíncrona la función que la llama también debe ser asíncrona (el problema de la coloración de funciones); para cruzar a una API síncrona puede hacer falta un puente explícito, como iniciar un executor. Las reglas y soluciones concretas dependen del lenguaje y del runtime.
 
-Además, si se ejecuta un procesamiento ligado a la CPU (CPU bound, intensivo en cálculo) durante mucho tiempo dentro de una función `async`, se puede bloquear el propio bucle de eventos, deteniendo todas las demás tareas asíncronas (Starvation) y causando un riesgo de errores graves. En el mundo asíncrono, se permite "bloquearse a la espera de E/S", pero está estrictamente prohibido "monopolizar el bucle con cálculos de CPU".
+En un executor con planificación cooperativa, el trabajo intensivo de CPU que no cede el control durante mucho tiempo puede retrasar otras tareas en el mismo hilo de ejecución. Puede trasladarse a un pool de hilos separado o dividirse en partes que cedan el control. El tratamiento de la E/S bloqueante también depende del executor; no es una regla universal para todos los entornos asíncronos.
 
 ## 7. Conclusión
 
-Detrás de la sintaxis concisa de `async` / `await` que usamos casualmente, hay décadas de historia de optimización en ciencias de la computación.
+`async` / `await` es una de varias formas de organizar operaciones con mucha latencia. El rendimiento depende del sistema operativo, el lenguaje, el runtime, la implementación de E/S y la carga de trabajo.
 
-- Para evitar los **costosos cambios de contexto de hardware** (vaciado del TLB, fallos de caché).
+- Para reducir, en algunos casos, los recursos de pila y planificación que requiere asignar un hilo del sistema operativo a cada conexión.
 - Para conservar los **recursos de memoria (pilas de hilos)** que se agotan.
-- Para aprovechar el poder de **epoll/kqueue** del kernel.
+- Algunos runtimes usan mecanismos de notificación del sistema operativo como **epoll/kqueue/IOCP**.
 - Y para **liberar a los desarrolladores** de la complejidad de los callbacks asíncronos.
 
-Nacido de los límites de la gestión de procesos e hilos del SO, evolucionado hacia la arquitectura orientada a eventos, y abstraído con el poder de los compiladores, el resultado es el `async/await` moderno. Al comprender estos profundos mecanismos, serás capaz de diseñar sistemas más seguros, escalables y con un mayor rendimiento.
+`async/await` es un diseño que combina notificaciones de E/S del sistema operativo, planificación del runtime y funciones del lenguaje. Comprender sus mecanismos y límites, y medir la carga de trabajo objetivo, ayuda a elegir un modelo de concurrencia adecuado.
+
+## Referencias
+
+- [Manual de Linux: epoll(7)](https://man7.org/linux/man-pages/man7/epoll.7.html)
+- [Documentación del kernel de Linux: caché y TLB](https://www.kernel.org/doc/html/latest/core-api/cachetlb.html)
+- [Documentación del kernel de Linux: aislamiento de tablas de páginas y PCID](https://www.kernel.org/doc/html/v5.18/x86/pti.html)
+- [Referencia de Rust: expresiones await](https://doc.rust-lang.org/reference/expressions/await-expr.html)
+- [Go: Effective Go, goroutines](https://go.dev/doc/effective_go)

@@ -1,6 +1,5 @@
 ---
-title: "René Descartes: Bapak Filsafat Modern dan Pendiri Geometri Analitik"
-date: "2026-09-24T19:44:38+09:00"
+title: "René Descartes: Bapak filsafat modern dan pelopor geometri analitik"
 description: "René Descartes terkenal dengan 'Aku berpikir, maka aku ada'. Kami mengeksplorasi kehidupannya yang luar biasa dan kelahiran geometri analitik yang merevolusi sejarah matematika."
 slug: "descartes"
 date: 2026-09-20T18:50:00+09:00
@@ -17,7 +16,7 @@ tags:
 
 [René Descartes](https://kenji.blog/id/p/descartes/) (1596-1650) adalah seorang filsuf, matematikawan, dan ilmuwan Prancis. Ia meninggalkan ungkapan terkenal "Aku berpikir, maka aku ada (Cogito, ergo sum)" dan secara luas dikenal sebagai bapak filsafat modern. Namun, peran yang dimainkannya dalam sejarah matematika sama besarnya dengan pencapaian filosofisnya.
 
-Pencapaian matematika terbesar [Descartes](https://kenji.blog/id/p/descartes/) adalah penciptaan **geometri analitik**, yang menggabungkan aljabar dan geometri. Dalam artikel ini, kami akan menjelaskan secara rinci tentang episode-episode kehidupannya dan revolusi yang dibawanya ke dunia matematika.
+Salah satu sumbangan matematika penting [Descartes](https://kenji.blog/id/p/descartes/) adalah turut mengembangkan geometri analitik, yang menggunakan metode aljabar untuk menyelesaikan masalah geometri. Pierre de Fermat juga memberikan sumbangan penting secara independen. Artikel ini membahas kehidupan Descartes dan perubahan yang dibawa karyanya bagi matematika.
 
 ## 2. Kehidupan [Descartes](https://kenji.blog/id/p/descartes/): Seorang Pengembara Pemikiran
 
@@ -43,9 +42,9 @@ flowchart TD
 
 "Diskursus tentang Metode", yang diterbitkan secara anonim oleh [Descartes](https://kenji.blog/id/p/descartes/) pada tahun 1637, disertai dengan tiga esai. Salah satunya adalah "Geometri" (La Géométrie). Dalam karya ini, ia menyajikan ide terobosan yang menulis ulang sejarah matematika.
 
-### Penemuan Sistem Koordinat
+### Menghubungkan aljabar dan geometri
 
-Dalam matematika hingga saat itu, "aljabar" yang berurusan dengan rumus dan "geometri" yang berurusan dengan bentuk dianggap sebagai bidang yang sama sekali terpisah. [Descartes](https://kenji.blog/id/p/descartes/) menemukan bahwa dengan menggambar dua garis bilangan ortogonal (sumbu $x$ dan sumbu $y$) pada sebuah bidang, setiap titik pada bidang dapat direpresentasikan sebagai sepasang dua angka $(x, y)$. Inilah yang saat ini kita sebut sebagai **sistem koordinat Kartesius**.
+Dalam *La Géométrie* (1637), Descartes membantu menghubungkan aljabar dan geometri dengan memperlakukan panjang secara aljabar serta mengembangkan metode aljabar untuk menyelesaikan masalah geometri. Namun, buku tersebut tidak menyajikan bidang koordinat modern yang kita kenal, yakni dua sumbu tegak lurus tetap yang memberikan pasangan $(x, y)$ kepada setiap titik. Descartes, Pierre de Fermat, dan para matematikawan sesudahnya berkontribusi pada perkembangan metode koordinat; kemudian metode itu dinamai koordinat Kartesius untuk menghormati Descartes.
 
 Hal ini memungkinkan untuk mengekspresikan bentuk geometris (seperti garis, lingkaran, dan parabola) sebagai persamaan aljabar dan menyelesaikannya dengan perhitungan. Misalnya, sebuah lingkaran dengan jari-jari $r$ yang berpusat di titik asal dinyatakan dengan persamaan berikut:
 
@@ -65,12 +64,12 @@ $$
 
 ## 4. Dampak pada Filsafat dan Sains
 
-Geometri analitik [Descartes](https://kenji.blog/id/p/descartes/) menjadi fondasi yang sangat diperlukan untuk perkembangan matematika dan fisika selanjutnya. Dapat dikatakan bahwa penciptaan kalkulus oleh [Isaac Newton](/id/p/newton/) dan [Gottfried Leibniz](https://kenji.blog/id/p/leibniz/) hanya mungkin terjadi karena panggung yang disediakan oleh sistem koordinat Kartesius.
+Pendekatan aljabar Descartes menjadi bagian penting dari landasan bagi perkembangan matematika dan fisika selanjutnya. Perkembangan kalkulus oleh Newton dan Leibniz bertumpu pada banyak kemajuan matematika, sehingga tidak tepat jika hanya dikaitkan dengan sistem koordinat Kartesius.
 
 Selain itu, "keraguan metodologis" miliknya dalam filsafat, sebuah pendekatan untuk menemukan kebenaran yang pasti setelah meragukan segalanya, menetapkan semangat rasionalisme yang berfungsi sebagai dasar penyelidikan ilmiah.
 
 ## 5. Kesimpulan
 
-[Descartes](https://kenji.blog/id/p/descartes/) adalah seorang pria yang sangat menyukai pemikiran sehingga ada sebuah anekdot bahwa ia tetap berada di tempat tidur hingga larut pagi mengamati pergerakan lalat di langit-langit. (Menurut satu teori, mencoba mengekspresikan pergerakan lalat ini mengarah pada ide sistem koordinat).
+Sebuah kisah populer yang muncul kemudian menyebutkan bahwa Descartes, saat mengamati lalat dari tempat tidur, mencoba menyatakan posisinya dengan angka dan lalu mendapat gagasan tentang sistem koordinat. Tidak ada bukti sejarah yang memastikan kisah asal-usul ini, sehingga sebaiknya diperlakukan sebagai legenda, bukan fakta terdokumentasi.
 
-Kehidupan dan pemikiran [René Descartes](https://kenji.blog/id/p/descartes/) terus memberi kita banyak inspirasi hingga hari ini, melampaui batas-batas disiplin akademik. Ketika kita menganggap bahwa grafik komputer saat ini, AI, dan semua jenis teknologi ilmiah beroperasi pada sistem koordinat yang ditinggalkannya, kita dapat menyadari kehebatannya sekali lagi.
+Kehidupan dan pemikiran [René Descartes](https://kenji.blog/id/p/descartes/) terus menginspirasi orang lintas disiplin hingga kini. Metode koordinat yang dipakai dalam grafika komputer dan sains saat ini berkembang dari waktu ke waktu melalui karya Descartes dan banyak matematikawan lainnya.

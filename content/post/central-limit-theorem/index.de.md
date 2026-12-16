@@ -2,7 +2,7 @@
 title: "Zentraler Grenzwertsatz: Bedingungen und Normalapproximation des Stichprobenmittelwerts"
 description: "Eine detaillierte Erklärung des zentralen Grenzwertsatzes, eines der wichtigsten Theoreme der Statistik, vom intuitiven Verständnis über den mathematischen Beweis bis hin zur Simulation mit Python."
 date: 2026-09-14T13:20:38+09:00
-lastmod: 2026-11-24T00:00:00+09:00
+lastmod: 2026-12-16T00:00:00+09:00
 image: "eyecatch.jpg"
 categories: ["mathematics", "statistics"]
 tags: ["Zentraler Grenzwertsatz", "Wahrscheinlichkeit", "Datenwissenschaft", "Python"]
@@ -43,10 +43,10 @@ Um visuell zu verstehen, wie der zentrale Grenzwertsatz funktioniert, ist hier e
 
 ```mermaid
 graph TD
-    A["Verteilung der Grundgesamtheit (muss nicht normal sein)"] --> B["Wiederholt Stichproben mit Umfang n ziehen"]
-    B --> C["Den Mittelwert jeder Stichprobe berechnen"]
-    C --> D["Die Verteilung vieler Stichprobenmittelwerte betrachten"]
-    D --> E["Mit wachsendem n nähert sich die standardisierte Verteilung der Standardnormalverteilung"]
+    A["i.i.d.-Grundgesamtheit (endliche Varianz; nicht zwingend normal)"] --> B["Stichproben der Größe n"]
+    B --> C["Stichprobenmittel berechnen"]
+    C --> D["Stichprobenmittel standardisieren"]
+    D --> E["Verteilung von Zₙ → N(0,1)"]
 ```
 
 ## 4. Simulation mit Python
@@ -120,9 +120,9 @@ Die Geschichte des zentralen Grenzwertsatzes ist tief verwurzelt und geht auf Ab
 
 ### Anhang 2: Anwendungsbedingungen und die Bedeutung des Theorems
 
-In der in diesem Text behandelten Grundform ist es erforderlich, dass $X_1,\ldots,X_n$ unabhängig und identisch verteilt sind, mit einem endlichen Mittelwert $\mu$ und einer endlichen, positiven Varianz $0<\sigma^2<\infty$. Bitte verstehen Sie die Erklärung "jede Verteilung" im Rahmen dieser Bedingungen. Was sich einer Normalverteilung nähert, ist die Verteilung der standardisierten Summe oder des Stichprobenmittelwerts, und die Verteilung der einzelnen Beobachtungen ändert sich nicht.
+Die i.i.d.-Annahmen mit endlichem Mittelwert $\mu$ und endlicher positiver Varianz $0<\sigma^2<\infty$ sind hinreichende Bedingungen für die hier behandelte Grundform. Unter zusätzlichen Bedingungen gelten auch allgemeinere Fassungen des zentralen Grenzwertsatzes, darunter Ergebnisse für unabhängige, nicht identisch verteilte Variablen.
 
-### Anhang 3: Standardfehler und das Gesetz der großen Zahlen
+### Anhang 3: Standardfehler und [das Gesetz der großen Zahlen](/de/p/law-of-large-numbers/)
 
 Aufgrund der Unabhängigkeit ergeben sich Erwartungswert und Varianz des Stichprobenmittelwerts wie folgt. Der Standardfehler ist die Standardabweichung des Stichprobenmittelwerts, nicht die der einzelnen Beobachtungen.
 
@@ -130,7 +130,8 @@ $$
 E[\bar X_n]=\mu,\qquad \operatorname{Var}(\bar X_n)=\frac{\sigma^2}{n},\qquad \operatorname{SE}(\bar X_n)=\frac{\sigma}{\sqrt n}.
 $$
 
-Eine Vervierfachung des Stichprobenumfangs halbiert den Standardfehler. [Das Gesetz der großen Zahlen](https://kenji.blog/de/p/law-of-large-numbers/) besagt, dass sich der Stichprobenmittelwert $\mu$ nähert, und der zentrale Grenzwertsatz beschreibt die Form der Verteilung, indem die Schwankung darum mit $\sqrt{n}$ multipliziert wird.
+Das Gesetz der großen Zahlen besagt, dass der Stichprobenmittelwert in Wahrscheinlichkeit gegen $\mu$ konvergiert. Der zentrale Grenzwertsatz beschreibt die Verteilungsform der Abweichungen davon nach der Skalierung mit $\sqrt{n}$.
+
 
 ### Anhang 4: Ergänzender Beweis mittels charakteristischer Funktionen
 
@@ -155,3 +156,5 @@ Die [Cauchy](https://kenji.blog/de/p/cauchy/)-Verteilung hat weder einen endlich
 ## Quellen
 
 - [MIT 18.05: Central Limit Theorem and the Law of Large Numbers](https://math.mit.edu/~dav/05.dir/class6-prep.pdf)
+
+- J. W. Lindeberg, „Eine neue Herleitung des Exponentialgesetzes in der Wahrscheinlichkeitsrechnung“, *Mathematische Zeitschrift* 15 (1922), 211–225. [DOI](https://doi.org/10.1007/BF01494395)

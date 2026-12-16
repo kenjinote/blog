@@ -97,7 +97,7 @@ Writing eBPF programs in C from scratch and implementing a loader is very time-c
 For instance, if you want to monitor currently opened files (`openat` system call) across the entire system, you can achieve this with a single-line script using bpftrace like the following:
 
 ```bash
-sudo bpftrace -e 'tracepoint:syscalls:sys_enter_openat { printf("%s %s\n", comm, str(args->filename)); }'
+sudo bpftrace -e 'tracepoint:syscalls:sys_enter_openat { printf("%s %s\n", comm, str(args.filename)); }'
 ```
 This script is internally compiled into an eBPF program, loaded into the kernel, and executed. The process name (`comm`) and the opened file name are output in real-time. The power of eBPF lies in being able to perform such operations safely without a kernel module.
 
@@ -125,8 +125,25 @@ Currently, the eBPF ecosystem is expanding rapidly. Tech giants like Google, Met
 - **Pixie:** A Kubernetes observability platform for developers. It automatically collects application metrics, traces, and profiles without changing any code.
 - **Porting to Windows:** The "eBPF for Windows" project is underway under the eBPF Foundation, and it is expected to become a cross-platform technology where common eBPF programs will run not only on Linux but also on the Windows kernel in the future.
 
+## Practical Scope and Limitations
+
+The verifier improves safety by checking a program against the rules for its program type and kernel version. It does not absolutely prevent system failures: kernel vulnerabilities and configuration mistakes remain possible, and required privileges vary by hook. JIT depends on kernel configuration, CPU support, and program type; it is not always enabled. The interpreter may be used instead, and performance varies by workload and implementation. Map access and synchronization also depend on map type.
+
+kprobes have attachment restrictions. Tracepoints can change across kernel versions, so they are not a stable ABI; they are often more maintainable than probes on internal functions, but compatibility still needs checking. XDP has native-driver, generic/SKB, and supported hardware-offload modes with different capabilities and performance. Depending on kernel features and configuration, Cilium can implement parts of a datapath, such as Kubernetes service load balancing, in eBPF; it can coexist with iptables and does not always replace every rule. L7 features can use Envoy. eBPF for Windows is a separate implementation, not a promise that all Linux programs run unchanged on Windows.
+
 ## 7. Conclusion
 
 eBPF is not just a feature addition; it is a platform technology that fundamentally changes the relationship between the OS kernel and user space. The ability to dynamically inject programs without compromising kernel safety and stability has now made it an indispensable tool for performance tuning, detailed troubleshooting, advanced network control, and implementing zero-trust security.
 
 Along with the evolution of cloud-native technologies, the application range of eBPF will surely expand even further. For engineers interested in the deep working principles of Linux, learning eBPF should be a highly meaningful investment that elevates their understanding of systems to a higher level.
+
+## References
+
+- [Linux kernel: BPF verifier](https://docs.kernel.org/bpf/verifier.html)
+- [Linux kernel: BPF design Q&A](https://docs.kernel.org/6.18/bpf/bpf_design_QA.html)
+- [Linux kernel: BPF maps](https://docs.kernel.org/bpf/maps.html)
+- [bpftrace: file-open tracing example](https://github.com/bpftrace/bpftrace/blob/master/docs/tutorial_one_liners.md)
+- [Cilium: iptables usage](https://docs.cilium.io/en/stable/network/ebpf/iptables/)
+- [Cilium: Kubernetes without kube-proxy](https://docs.cilium.io/en/stable/network/kubernetes/kubeproxy-free/)
+- [Cilium: Envoy proxy](https://docs.cilium.io/en/stable/security/network/proxy/envoy/)
+- [eBPF for Windows](https://github.com/microsoft/ebpf-for-windows)

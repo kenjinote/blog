@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-17",
+  "article": "post/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers",
+  "section": "2.1",
+  "buildCommand": "hugo --contentDir <temporary content directory containing only the article bundle> --destination <temporary output> --minify --disableKinds home,section,taxonomy,term,RSS,sitemap,robotsTXT",
+  "exitCode": 0,
+  "generatedLocalizedArticlePages": 13,
+  "pages": [
+    {
+      "locale": "ar",
+      "route": "ar/p/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/index.html",
+      "uniqueAlternateCount": 14,
+      "allAlternateTargetsExist": true,
+      "sectionAnchorPresent": true
+    },
+    {
+      "locale": "de",
+      "route": "de/p/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/index.html",
+      "uniqueAlternateCount": 14,
+      "allAlternateTargetsExist": true,
+      "sectionAnchorPresent": true
+    },
+    {
+      "locale": "en",
+      "route": "en/p/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/index.html",
+      "uniqueAlternateCount": 14,
+      "allAlternateTargetsExist": true,
+      "sectionAnchorPresent": true
+    },
+    {
+      "locale": "es",
+      "route": "es/p/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/index.html",
+      "uniqueAlternateCount": 14,
+      "allAlternateTargetsExist": true,
+      "sectionAnchorPresent": true
+    },
+    {
+      "locale": "fr",
+      "route": "fr/p/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/index.html",
+      "uniqueAlternateCount": 14,
+      "allAlternateTargetsExist": true,
+      "sectionAnchorPresent": true
+    },
+    {
+      "locale": "hi",
+      "route": "hi/p/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/index.html",
+      "uniqueAlternateCount": 14,
+      "allAlternateTargetsExist": true,
+      "sectionAnchorPresent": true
+    },
+    {
+      "locale": "id",
+      "route": "id/p/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/index.html",
+      "uniqueAlternateCount": 14,
+      "allAlternateTargetsExist": true,
+      "sectionAnchorPresent": true
+    },
+    {
+      "locale": "ko",
+      "route": "ko/p/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/index.html",
+      "uniqueAlternateCount": 14,
+      "allAlternateTargetsExist": true,
+      "sectionAnchorPresent": true
+    },
+    {
+      "locale": "ja",
+      "route": "p/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/index.html",
+      "uniqueAlternateCount": 14,
+      "allAlternateTargetsExist": true,
+      "sectionAnchorPresent": true
+    },
+    {
+      "locale": "pt",
+      "route": "pt/p/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/index.html",
+      "uniqueAlternateCount": 14,
+      "allAlternateTargetsExist": true,
+      "sectionAnchorPresent": true
+    },
+    {
+      "locale": "ru",
+      "route": "ru/p/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/index.html",
+      "uniqueAlternateCount": 14,
+      "allAlternateTargetsExist": true,
+      "sectionAnchorPresent": true
+    },
+    {
+      "locale": "zh-cn",
+      "route": "zh-cn/p/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/index.html",
+      "uniqueAlternateCount": 14,
+      "allAlternateTargetsExist": true,
+      "sectionAnchorPresent": true
+    },
+    {
+      "locale": "zh-tw",
+      "route": "zh-tw/p/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/index.html",
+      "uniqueAlternateCount": 14,
+      "allAlternateTargetsExist": true,
+      "sectionAnchorPresent": true
+    }
+  ],
+  "notes": [
+    "Hugo emitted existing missing Portuguese UI translation-string warnings; build completed with exit code 0.",
+    "This was an article-slice build; no full-site or live-site verification was performed."
+  ]
+}

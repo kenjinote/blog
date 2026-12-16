@@ -1,0 +1,80 @@
+{
+  "date": "2026-12-17",
+  "article": "post/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers",
+  "reviewer": "Codex (AI)",
+  "reviewKind": "ai",
+  "scope": "Section 2.5 screened across all 13 existing editions for the definitions of SMT/SAT, background theories, DPLL(T)/CDCL(T), solver outcomes, symbolic execution, path conditions, and generated test inputs. Detailed Japanese and English passages were aligned with the concise explanations in the other editions and authoritative documentation. This is section-level review only; it does not complete this article or any edition.",
+  "sources": [
+    "https://dafny.org/dafny/VerificationOptimization/VerificationOptimization.html",
+    "https://klee-se.org/docs/solver-chain/",
+    "https://github.com/klee/klee/blob/master/docs/overview",
+    "https://z3prover.github.io/papers/programmingz3",
+    "https://cvc5.github.io/docs/latest/",
+    "https://doi.org/10.1145/360248.360252"
+  ],
+  "corrections": "Qualified solver architecture and arithmetic procedures by solver, replaced the claim that every symbolic-execution branch queries Z3 with solver-backend and implementation-dependent behavior, and stated that satisfying models can yield concrete tests only for explored paths. Clarified that Dafny uses Boogie/Z3 and KLEE supports configurable STP/Z3 backends. Simplified linear arithmetic and bit-vector descriptions so they do not imply one universal procedure or an exact model of every CPU operation. The other 11 translation editions already state these limitations concisely and were left unchanged.",
+  "checks": {
+    "backendExamples": "Dafny docs describe Boogie/Z3; KLEE docs describe a configurable solver chain and STP/Z3 backends.",
+    "symbolicExecution": "King 1976 supports use of symbolic values and branch/path constraints; modern implementations and solver choices vary.",
+    "verificationScope": "No Z3/KLEE/Frama-C code execution or proof run is claimed."
+  },
+  "editions": {
+    "ja": {
+      "file": "index.ja.md",
+      "sha256": "07559ec8d4f47203f44a5e745158cd8d4350493c2d7dbce8633f77f958335a40"
+    },
+    "en": {
+      "file": "index.en.md",
+      "sha256": "0ef2af63c19f9d39181f799cfceab87b2940ebe0bbeb899ee2af3d7a9dbdf538"
+    },
+    "ar": {
+      "file": "index.ar.md",
+      "sha256": "27d2fe053e883c81ccedb50e338e126575d348ed3fcc3ada3514c864c5647849"
+    },
+    "de": {
+      "file": "index.de.md",
+      "sha256": "56ad9cac17f22fe18794786c4621eaab7d9be438e2ba65b57277334b7bfef722"
+    },
+    "es": {
+      "file": "index.es.md",
+      "sha256": "0682120e1474e4904566b9fce78ac9d1623d0cd5a1dcc82f840ebb5387d682de"
+    },
+    "fr": {
+      "file": "index.fr.md",
+      "sha256": "4dd4d181911936cdb1b82bb960426c7eb78a9bdaed1dad6f5b6b61644fa7ccde"
+    },
+    "hi": {
+      "file": "index.hi.md",
+      "sha256": "5c5493d1309ee68d0fd6e1801e62bf837a6dab3b2ee9713ab670ee45c440bb4f"
+    },
+    "id": {
+      "file": "index.id.md",
+      "sha256": "1598b142c20057d163e6f55cf61d53520707111df6162e5559df2cfe134725e2"
+    },
+    "ko": {
+      "file": "index.ko.md",
+      "sha256": "361800bd9eab303144ed80590ee788b0bdc03db066d62b45c4a9c4bb63f2dcc6"
+    },
+    "pt": {
+      "file": "index.pt.md",
+      "sha256": "f420422e7d127de827f3b6a4d386086dcbd8111091598b6c7757bc4bb2a6832c"
+    },
+    "ru": {
+      "file": "index.ru.md",
+      "sha256": "95ba8644b80e58328d6a8dcc82add79bf8a28ac0238bbd536cce2a844785aa5a"
+    },
+    "zh-cn": {
+      "file": "index.zh-cn.md",
+      "sha256": "03cdefe7794facaf8fd2755cd04cb974ab234222fc5f6d8a6ce608951a25a887"
+    },
+    "zh-tw": {
+      "file": "index.zh-tw.md",
+      "sha256": "7c8b6480efcec9d639990b60612ef85ab818a62519977624728e0ead4f397321"
+    }
+  },
+  "limitations": [
+    "AI review only; no native-language human sign-off.",
+    "Review covers the concepts in section 2.5 only; other prose, equations, code, citations, and sections of the article have not all been audited.",
+    "Full-article integration, publication, and live verification remain pending."
+  ]
+}

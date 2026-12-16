@@ -15,13 +15,9 @@ tags:
 
 ## Introduction
 
-One of the most famous theorems in mathematics, and one with the most numerous proofs, is the **Pythagorean Theorem**. This theorem, which describes the relationship between the three sides of a right-angled triangle, is named after the ancient Greek philosopher [Pythagoras](https://kenji.blog/en/p/pythagoras/), although it was known in Babylon, China, and elsewhere well before his time.
+The Pythagorean theorem relates the side lengths of a right triangle. [Babylonian records](https://plato.stanford.edu/archives/sum2022/entries/pythagoras/) include examples of integer triples now called Pythagorean triples, but we do not know who first formulated or proved the general relationship. Euclid’s *Elements* I.47 is a surviving systematic ancient proof.
 
-The assertion of the theorem is very simple. When the length of the hypotenuse of a right-angled triangle is $c$, and the lengths of the other two sides are $a$ and $b$, the following relationship holds:
-
-$$ a^2 + b^2 = c^2 $$
-
-Surprisingly, there are hundreds of different ways to prove this seemingly simple mathematical formula. In this article, we will explore the depths of this theorem from diverse perspectives, ranging from classical geometrical proofs and algebraic approaches to a proof by an American president and an intuitive proof by a young Albert Einstein.
+This article presents Euclid’s area proof, a similar-triangles proof, James Garfield’s trapezoid proof, and a reconstruction inspired by Einstein’s recollection. The number of known proofs depends on how variants are counted, so “hundreds” is not a definitive total.
 
 ```mermaid
 graph TD
@@ -43,9 +39,9 @@ The ancient Greek mathematician [Euclid](https://kenji.blog/en/p/euclid/) provid
 
 Draw three squares, each using one of the sides of the right-angled triangle as a side. The proof uses the congruence of triangles and the equivalence of areas to show that the area of the largest square (the one on the hypotenuse $c$) is equal to the sum of the areas of the other two squares (on sides $a$ and $b$).
 
-1. Drop a perpendicular from the right-angled vertex to the hypotenuse, dividing the square on the hypotenuse into two rectangles.
-2. Prove that the area of the small square $a^2$ is equal to the area of one of the divided rectangles using shear mapping (area-preserving transformations).
-3. Similarly, show that the area of the medium square $b^2$ is equal to the area of the other rectangle.
+1. Draw a line through the right-angle vertex parallel to a side of the square on the hypotenuse. This divides that square into two parallelograms.
+2. In Euclid’s proof, congruent triangles are used to show that the small square $a^2$ has the same area as the corresponding parallelogram.
+3. Similarly, the medium square $b^2$ has the same area as the other parallelogram.
 4. As a result, $a^2 + b^2$ exactly matches the area of the large square $c^2$.
 
 Although this method looks complex due to the numerous auxiliary lines, it is a profoundly beautiful proof completed entirely through pure geometry.
@@ -93,9 +89,9 @@ Thus, the theorem is proven. This approach brilliantly demonstrates the fusion o
 
 ## 3. President James A. Garfield's Proof
 
-Surprisingly, James A. Garfield, the 20th President of the United States, proved this theorem using his own unique approach in 1876. He utilized the **area of a trapezoid**.
+James A. Garfield was a politician who later became the 20th president of the United States. In 1876, while he was a congressman, a proof by him using two calculations of a trapezoid’s area was published. The setup and calculations are as follows. See the [Mathematical Association of America’s account](https://old.maa.org/press/periodicals/convergence/mathematical-treasure-james-a-garfields-proof-of-the-pythagorean-theorem).
 
-### Approach Using a Trapezoid
+Garfield arranges two congruent right triangles inside a trapezoid so that they enclose a right isosceles triangle whose legs are the hypotenuses $c$. The parallel sides of the trapezoid have lengths $a$ and $b$, and its height is $a+b$.
 
 Place two congruent right-angled triangles (with side lengths $a, b, c$) in a straight line along a single axis, and connect their vertices to form a trapezoid.
 
@@ -125,43 +121,32 @@ Garfield's proof, created by someone who was both a politician and a mathematica
 
 ---
 
-## 4. Albert Einstein's Proof by Dimensional Analysis
+## 4. Einstein's Proof, Reconstructed with Similarity and Area Ratios
 
-Albert Einstein, the greatest physicist of the 20th century, is also said to have proven the Pythagorean theorem in his own way during his childhood. His approach used the concept of **dimensional analysis**, a highly intuitive method characteristic of a physicist.
+### From Similarity to an Area Ratio
 
-### Idea of Dimensional Analysis
+In autobiographical notes, Einstein recalled that at about age twelve he independently found a “proof” of the Pythagorean theorem using similar triangles. He did not leave the proof itself in writing. The argument below is a common reconstruction using similarity and area ratios, not a verified copy of Einstein’s original proof. See [this discussion of the reconstruction](https://www.newyorker.com/tech/annals-of-technology/einsteins-first-proof-pythagorean-theorem).
 
-The area $E$ of any right-angled triangle is proportional to the square of its hypotenuse length $c$. This is because area has the dimension of "length squared," and once the shape (angles) of the triangle is determined, its size is uniquely defined by the square of a single length parameter (here, the hypotenuse).
+Drop an altitude from the right-angle vertex of a right triangle to its hypotenuse. This divides the original triangle into two smaller right triangles, and all three triangles are similar.
 
-Therefore, the area $E$ can be expressed using an unknown proportionality constant $m$ as follows:
+For similar triangles, the ratio of a triangle’s area to the area of the square on its hypotenuse is the same. Call this positive ratio $f$. The areas of the triangles whose hypotenuses are $c$, $a$, and $b$ are then $fc^2$, $fa^2$, and $fb^2$.
 
-$$ E = m \cdot c^2 $$
+The area of the original triangle is the sum of the areas of the two smaller triangles, so
 
-Now, similar to the proof using similarity mentioned earlier, drop a perpendicular from the right-angled vertex to the hypotenuse to divide the original triangle into two smaller right-angled triangles. Because these smaller triangles are similar to the original one, their hypotenuses are $a$ and $b$ respectively.
+$$
+fc^2=fa^2+fb^2
+$$
 
-Thus, the areas $E_a$ and $E_b$ of these two smaller triangles can also be expressed using the same proportionality constant $m$:
+Dividing by $f$ gives
 
-$$ E_a = m \cdot a^2 $$
-$$ E_b = m \cdot b^2 $$
+$$
+c^2=a^2+b^2
+$$
 
-Since the area of the original large triangle is equal to the sum of the areas of the two smaller triangles:
-
-$$ E = E_a + E_b $$
-
-Substituting the previous equations into this gives:
-
-$$ m \cdot c^2 = m \cdot a^2 + m \cdot b^2 $$
-
-Dividing both sides by the common constant $m$ yields the relationship:
-
-$$ c^2 = a^2 + b^2 $$
-
-This proof was not derived by playing around with formulas, but from an **intuition of physical dimensions**, offering a glimpse into Einstein's extraordinary genius.
+The argument uses the common area ratio for similar triangles and additivity of area; dimensional analysis alone would not establish that ratio.
 
 ---
 
 ## Conclusion
 
-The Pythagorean theorem is not merely a mathematical formula to be memorized. It is a wonderful example of the essence of mathematics, which can be approached from **various perspectives**, including geometrical puzzles, the manipulation of algebraic equations, and even the physical concept of dimensions.
-
-Beyond the four proofs introduced here, there are countless approaches around the world, such as a proof by Leonardo da Vinci and proofs using origami. By all means, try exploring new methods of proof on your own. The world of mathematics is always full of new discoveries.
+The Pythagorean theorem can be proved with different ideas, including square areas, similar triangles, and comparing areas in a trapezoid. The Einstein section is a reconstruction inspired by his recollection, not a surviving original proof by him. The number of proofs depends on how variants are counted. Comparing them shows how one relationship can be seen from different mathematical perspectives.

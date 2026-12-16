@@ -1,99 +1,80 @@
 ---
 title: 'Windowsアプリ開発者必見！MSIXに自己証明書をつけてローカルインストールする方法'
-date: "2026-09-24T19:44:38+09:00"
 slug: "msixに自己証明書をつけてインストールできるようにする"
 date: 2025-08-30T04:18:04+09:00
+lastmod: "2026-12-15"
 tags: ["msix", "自己証明書", "インストール"]
 draft: false
 image: "img.webp"
 categories: ["it-technology"]
-description: 'Windowsアプリのテスト配布に便利なMSIXパッケージ向けに、商用証明書を使わず自己証明書を作成・付与して、ローカル環境へインストール可能にする具体的な手順をPowerShellのコマンド付きでわかりやすく解説します。'
+description: '開発・テスト端末にMSIXをローカルインストールするため、自己署名証明書を作成し、正しく信頼・署名する手順をPowerShellとSignToolで説明します。'
 ---
 
 # msixに自己証明書をつけてインストールできるようにする
 
-Windows でアプリを配布する際、 **MSIX パッケージ** を利用すると、インストールや更新の仕組みが統一され便利です。しかし、MSIX には「必ず署名された証明書」が必要という制約があります。
-企業や個人で開発したアプリをテスト配布したいときに、「商用コードサイニング証明書を購入するのは大げさすぎる」という場面もあるでしょう。
-
-そこで役立つのが **自己証明書（Self-Signed Certificate）** です。この記事では、MSIX に自己証明書をつけてローカル環境でインストールできるようにする手順をまとめます。
+MSIXパッケージをインストールするには有効な署名が必要です。開発・テストでは自己署名証明書を使えますが、Publisher名をマニフェストと一致させ、各テスト端末で証明書を信頼させる必要があります。自己署名は一般公開用ではありません。
 
 ---
 
 ## 1. 自己証明書を作成する
 
-まず PowerShell を管理者モードで起動し、以下のコマンドを実行します。
+開発・テスト用の証明書を作ります。`CN=MyPublisher`は例です。`AppxManifest.xml`の`Identity Publisher`属性と完全一致する値に置き換えてください。コード署名用EKUを持つ証明書を現在のユーザーの証明書ストアに作成します。自己署名証明書は開発・テスト用途に限ってください。
 
 ```powershell
-// 自己証明書の作成
-New-SelfSignedCertificate -Type CodeSigningCert -Subject "CN=035A9AAC-915B-4CE1-AE39-1A101BED42F5" -CertStoreLocation Cert:\CurrentUser\My -NotAfter (Get-Date).AddYears(10) -KeyUsage DigitalSignature -FriendlyName "kenjinote"
+$cert = New-SelfSignedCertificate -Type Custom -Subject "CN=MyPublisher" `
+  -KeyUsage DigitalSignature `
+  -TextExtension @("2.5.29.37={text}1.3.6.1.5.5.7.3.3", "2.5.29.19={text}") `
+  -CertStoreLocation "Cert:\CurrentUser\My" `
+  -FriendlyName "MyApp Development Signing"
 ```
 
-ここで作成されるのは「コード署名用」の証明書です。
+## 2. 公開証明書（CER）を書き出す
 
-* `-FriendlyName` でわかりやすい名前を付けておくと後から探しやすいです。
-* `-NotAfter` で有効期限を調整できます。今回は 10 年に設定しています。
-
----
-
-## 2. PFX ファイルをエクスポートする
-
-作成した証明書を PFX 形式でエクスポートして、`signtool` で利用できるようにします。
+署名に使う証明書の公開部分を`.cer`として書き出します。このファイルには秘密鍵は含まれません。
 
 ```powershell
-// pfxの作成
-$cert = Get-ChildItem Cert:\CurrentUser\My | Where-Object { $_.FriendlyName -eq "kenjinote" }
-$password = ConvertTo-SecureString -String "password" -Force -AsPlainText
-Export-PfxCertificate -Cert $cert -FilePath "D:\pfx\cert.pfx" -Password $password
+Export-Certificate -Cert $cert -FilePath .\devcert.cer
 ```
 
-このとき設定したパスワード（例では `password`）は、後の署名操作で必要になります。
+## 3. テスト端末で証明書を信頼する
 
----
-
-## 3. 自己証明書を信頼できるルート証明機関にインストールする
-
-作成した証明書は、そのままでは Windows に信頼されません。インストールするには、`certmgr.msc` から **\[信頼されたルート証明機関] → \[証明書]** にインポートする必要があります。
-
-エクスポートした証明書（`.cer` や `.pfx`）をインポートすれば、対象 PC 上では信頼された証明書として扱われます。
-これにより、MSIX を署名しても「信頼されていない証明書」という警告が出なくなります。
-
----
-
-## 4. インストーラ（MSIX）に署名をつける
-
-最後に、作成した PFX 証明書を使って MSIX に署名します。`signtool` は Visual Studio や Windows SDK に含まれています。
+インストールする各テスト端末で、管理者としてPowerShellを開き、公開証明書をローカルコンピューターの`TrustedPeople`ストアに登録します。自己署名証明書を「信頼されたルート証明機関」に入れないでください。ルートCAでない証明書をそこへ登録すると、端末の信頼範囲を不必要に広げます。
 
 ```powershell
-// インストーラに署名をつける
-signtool sign /fd SHA256 /f "D:\pfx\cert.pfx" /p "password" "C:\installer\installer.msix"
+Import-Certificate -FilePath .\devcert.cer `
+  -CertStoreLocation "Cert:\LocalMachine\TrustedPeople"
 ```
 
-* `/fd SHA256` は署名アルゴリズムを指定しています。
-* `/f` で PFX ファイルを指定し、`/p` でパスワードを渡します。
-* 最後に MSIX ファイルのパスを指定してください。
-* signtool のパスが通っていない場合は、フルパスで指定してください。私の環境では以下の場所にありました。
+## 4. MSIXに署名して検証する
 
+手順1と同じPowerShellセッションで、Windows SDKの`SignTool`に証明書ストア内のサムプリントを渡して署名し、続けて署名を検証します。コマンドが見つからない場合は、Windows KitsのSDKバージョン別フォルダーから`SignTool.exe`をフルパスで実行します。`/fd SHA256`はパッケージのハッシュ方式に合わせます。通常のMSIXではSHA256が使われます。署名者の名前とパッケージのPublisherも一致している必要があります。
+
+```powershell
+# Keep this PowerShell session open from step 1.
+signtool sign /fd SHA256 /sha1 $cert.Thumbprint .\MyApp.msix
+signtool verify /pa /v .\MyApp.msix
 ```
-"C:\Program Files (x86)\Microsoft Visual Studio\Shared\NuGetPackages\microsoft.windows.sdk.buildtools\10.0.26100.1742\bin\10.0.26100.0\x64\signtool.exe"
+
+## 5. ローカルにMSIXをインストールする
+
+証明書を信頼済みにした後、エクスプローラーで`.msix`をダブルクリックするか、次のコマンドを実行します。Windows 10 バージョン2004以降とWindows 11では、署名済みの非Store MSIXは通常そのままインストールできます。古いWindows 10や管理対象端末では、サイドローディングが設定や組織ポリシーで制限されることがあります。`Add-AppxPackage`は現在のユーザーにインストールします。
+
+```powershell
+Add-AppxPackage -Path .\MyApp.msix
 ```
 
-これで署名が完了し、対象 PC でインストール可能な MSIX が完成します。
+## 6. まとめ
 
----
+自己署名証明書は管理下の開発・テスト端末でのみ使い、配布先には公開証明書（CER）だけを渡してください。秘密鍵やPFXを配布しないでください。一般向け配布ではMicrosoft Storeの署名、Azure Artifact Signing、または対象端末が信頼する発行元の署名方式を利用します。
 
-## まとめ
+## 7. 参考資料
 
-* **New-SelfSignedCertificate** で自己証明書を作成する
-* **Export-PfxCertificate** で PFX をエクスポートする
-* **信頼されたルート証明機関** に証明書をインストールする
-* **signtool** で MSIX に署名する
-
-この流れを押さえれば、商用証明書を買わずにローカル環境で動作確認やテスト配布が可能になります。
-もちろん実際の商用配布では[認証](https://kenji.blog/p/oauth2-oidc-authentication-authorization-difference/)局発行の証明書が必須ですが、開発・検証段階ではこの手法がとても便利です。
-
----
-
-👉 今回は installer.msix を例にしましたが、同じ手順で自作アプリにも適用できます。
+- [Microsoft Learn: Sign your MSIX package](https://learn.microsoft.com/en-us/windows/msix/package/sign-msix-package-guide)
+- [Microsoft Learn: MSIX troubleshooting guide](https://learn.microsoft.com/en-us/windows/msix/msix-troubleshooting-guide)
+- [Microsoft Learn: Sign an app package using SignTool](https://learn.microsoft.com/en-us/windows/msix/package/sign-app-package-using-signtool)
+- [Microsoft Learn: Code signing options for Windows app developers](https://learn.microsoft.com/windows/apps/package-and-deploy/code-signing-options)
+- [Microsoft Learn: MSIX on Windows 10 and Windows 11](https://learn.microsoft.com/en-us/windows/apps/package-and-deploy/msix-windows10-windows11)
+- [Microsoft Learn: Add-AppxPackage](https://learn.microsoft.com/en-us/powershell/module/appx/add-appxpackage?view=windows-11)
 
 ---
 

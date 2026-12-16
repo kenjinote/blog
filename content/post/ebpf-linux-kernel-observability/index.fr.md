@@ -97,7 +97,7 @@ eBPF utilise principalement les mécanismes suivants pour accrocher (hook) les �
 Par exemple, si vous souhaitez surveiller les fichiers actuellement ouverts dans l'ensemble du système (appel système `openat`), vous pouvez le faire avec un script d'une seule ligne en utilisant bpftrace, comme ceci :
 
 ```bash
-sudo bpftrace -e 'tracepoint:syscalls:sys_enter_openat { printf("%s %s\n", comm, str(args->filename)); }'
+sudo bpftrace -e 'tracepoint:syscalls:sys_enter_openat { printf("%s %s\n", comm, str(args.filename)); }'
 ```
 Ce script est compilé en interne en un programme eBPF, puis chargé dans le noyau et exécuté. Le nom du processus (`comm`) et le nom du fichier ouvert sont affichés en temps réel. La puissance d'eBPF réside dans sa capacité à effectuer ce type d'opérations en toute sécurité, sans module du noyau.
 
@@ -125,8 +125,25 @@ Aujourd'hui, l'écosystème eBPF connaît une expansion rapide. Des géants de l
 - **Pixie :** Une plateforme d'observabilité Kubernetes pour les développeurs. Elle collecte automatiquement les métriques, traces et profils des applications sans modifier le code.
 - **Portage vers Windows :** Sous l'égide de l'eBPF Foundation, le projet « eBPF for Windows » est en cours. À l'avenir, on s'attend à ce qu'il devienne une technologie multiplateforme permettant aux programmes eBPF communs de s'exécuter non seulement sur Linux, mais aussi sur le noyau Windows.
 
+## Portée pratique et limites
+
+Le Verifier renforce la sécurité en vérifiant le programme selon son type et la version du noyau, mais ne prévient pas absolument les pannes : vulnérabilités et erreurs de configuration restent possibles, et les privilèges requis varient selon le hook. Le JIT dépend de la configuration, du processeur et du type de programme ; il n’est pas toujours activé. L’interpréteur peut être utilisé et les performances varient selon la charge et l’implémentation. L’accès et la synchronisation des Maps dépendent aussi de leur type.
+
+Les kprobes ont des points d’attache limités. Les tracepoints peuvent changer entre versions du noyau et ne constituent pas une ABI stable, même s’ils sont souvent plus faciles à maintenir que les sondes de fonctions internes. XDP propose des modes natif du pilote, générique/SKB et déchargement matériel pris en charge, aux capacités et performances différentes. Selon le noyau et sa configuration, Cilium peut implémenter en eBPF certaines parties du datapath, comme l’équilibrage des services Kubernetes ; il peut coexister avec iptables. Les fonctions L7 peuvent utiliser Envoy. eBPF for Windows est distinct et ne garantit pas l’exécution inchangée de tous les programmes Linux.
+
 ## 7. Résumé
 
 eBPF n'est pas simplement un ajout de fonctionnalité, mais une technologie de plateforme qui modifie fondamentalement la façon dont le noyau de l'OS et l'espace utilisateur interagissent. Ce mécanisme permettant d'injecter dynamiquement des programmes sans compromettre la sécurité et la stabilité du noyau est désormais un outil indispensable pour l'optimisation des performances, le dépannage détaillé, le contrôle réseau avancé et la mise en œuvre de la sécurité Zero Trust.
 
 Avec l'évolution des technologies cloud natives, le champ d'application d'eBPF va certainement continuer à s'élargir. Pour les ingénieurs intéressés par les principes de fonctionnement profonds de Linux, apprendre eBPF sera un investissement très précieux qui portera leur compréhension du système à un niveau supérieur.
+
+## Références
+
+- [Linux kernel: BPF verifier](https://docs.kernel.org/bpf/verifier.html)
+- [Linux kernel: BPF design Q&A](https://docs.kernel.org/6.18/bpf/bpf_design_QA.html)
+- [Linux kernel: BPF maps](https://docs.kernel.org/bpf/maps.html)
+- [bpftrace: file-open tracing example](https://github.com/bpftrace/bpftrace/blob/master/docs/tutorial_one_liners.md)
+- [Cilium: iptables usage](https://docs.cilium.io/en/stable/network/ebpf/iptables/)
+- [Cilium: Kubernetes without kube-proxy](https://docs.cilium.io/en/stable/network/kubernetes/kubeproxy-free/)
+- [Cilium: Envoy proxy](https://docs.cilium.io/en/stable/security/network/proxy/envoy/)
+- [eBPF for Windows](https://github.com/microsoft/ebpf-for-windows)

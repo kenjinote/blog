@@ -56,16 +56,34 @@ VVVF 的意思是「可變電壓、可變頻率」。變流器是一種將直流
 對於電車來說，不僅要能跑，安全可靠地停下來才是最重要的。現代電車主要透過協同兩種煞車來停車。
 
 ### 再生制軔（電氣煞車）
-如果通電，馬達就是「動力機」，反之，如果被外力帶動旋轉，它就成了「發電機」。再生制軔就是利用了這個原理。
-煞車時，切換變流器的控制，利用車輪的旋轉力帶動馬達轉動來發電。因為發電需要消耗很大的能量（阻力），這就起到了煞車力的作用。而且，這裡發出的電會被送回架空線，作為附近行駛的其他電車的動力被重新利用。這就實現了大幅度的節能。
+
+煞車時，牽引馬達會作為發電機運作，其電磁轉矩會抵抗旋轉，使列車減速並將部分動能轉換為電能。若供電網路能夠受納，電能便可回送並加以利用；否則可能透過電阻器轉為熱能，或由摩擦煞車補足。節能效果取決於車輛與運轉條件。
 
 ### 氣軔（摩擦煞車）
-與汽車的碟煞一樣，這是透過將煞車塊壓向車輪或煞車盤，利用摩擦力使列車停下的物理煞車。因為當速度降得非常低時再生制軔會失去作用，所以在停車前夕或緊急情況下會啟動這種氣軔。
 
-在最近的電車中，電腦瞬間計算再生制軔與氣軔的比例並自動產生最佳煞車力的「延遲控制」已經非常普遍。
+摩擦煞車透過將煞車來令片或煞車塊壓向車輪或煞車盤來使列車減速。部分列車採用氣軔或電空氣軔，但設備依車型而異。低速時電氣煞車的能力及列車停妥後的保持方式也各不相同；必要時由摩擦煞車補足電氣煞車。
+
+部分列車會依照制動力需求與可用的再生能力協調電氣煞車和摩擦煞車。具體控制策略、術語及再生制動的優先程度因車型而異。
+
+## 系統與運轉條件的差異
+
+以上描述是代表性例子，並非適用於所有列車的通則。線路電壓和集電方式因國家與路線而異，例如1.5 kV直流、15或25 kV交流。交流供電路線上的車輛通常透過車載變壓器與變流器形成直流母線，再由牽引逆變器供電給馬達。實際主電路取決於車輛與供電系統。
+
+感應馬達旋轉磁場的同步轉速取決於頻率與極數；轉子滑差也會影響轉速和轉矩。電壓/頻率控制是在特定運轉範圍常見的方法，並不能完整描述轉矩控制。部分列車採用SiC元件，但普及程度和節能效果取決於車輛與運轉條件。齒輪和聯軸器配置也因車而異。 無刷設計可減少電刷與整流子相關的維護，但不代表牽引設備免維護。也不能假設GaN是鐵路牽引逆變器的標準選擇。
+
+再生電能能否回送並被利用，取決於供電網路的受納能力、附近負載、儲能設備或可逆變電所。沒有可用負載時，系統可能透過電阻器將能量轉為熱。低速電煞車能力、電煞車與摩擦煞車的配合方式，以及氣軔設備都因車型而異。
 
 ## 總結
 
-我們平時不經意間乘坐的電車，是透過「集電弓集電」、「使用功率半導體的 VVVF 變流器進行精密電力控制」、「高效交流馬達與齒輪進行動力轉換」以及「不浪費能量的再生制軔」等多種先進技術組合在一起才得以運行的。
+由架空接觸網供電的列車結合集電、功率變換、牽引馬達、齒輪，以及電氣煞車與摩擦煞車。具體配置因車型和路線而異，可回收的煞車能量也取決於供電系統與運轉條件。
 
 這些技術至今仍在不斷發展，為了實現更安靜、乘坐更舒適、對環境影響更小的終極運輸系統，工程師們的挑戰仍在繼續。
+
+## References
+
+- [Federal Railroad Administration: Cost and Benefit Risk Framework for Modern Railway Electrification Options](https://railroads.dot.gov/sites/fra.dot.gov/files/2025-01/CB%20Framework%20Rail%20Electrification%20Options.pdf)
+- [JRTR: Railway Electric Power Feeding Systems](https://www.ejrcf.or.jp/jrtr/jrtr16/f48_technology.html)
+- [Control Strategies for Induction Motors in Railway Traction Applications](https://www.mdpi.com/1996-1073/13/3/700)
+- [IEEJ: Analysis of Energy-Saving Effect for Applying a SiC Switching Device to Inverters for Railway Vehicles Drives](https://doi.org/10.1541/ieejjia.22008551)
+- [UNECE: Innovation for Sustainable Inland Transport](https://unece.org/sites/default/files/2023-10/ECE-TRANS-SC.2-2023-10e%20%281%29.pdf)
+- [Toyo Denki: Driving Gear Unit/Coupling](https://www.toyodenki.co.jp/english/product/railway/gear.html)

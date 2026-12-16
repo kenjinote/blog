@@ -1,8 +1,9 @@
 ---
 title: "如何设计一副任意两张都恰好只有一个共同图案的卡牌？走进有限几何的世界"
-description: "深入解析全球畅销桌游《Dobble（Spot It! / 嗒宝）》背后的有限射影平面 PG(2,q)、法诺平面（Fano Plane）、伽罗瓦域上的齐次坐标、欧拉三十六军官问题、Bruck-Ryser-Chowla 定理，以及利用 Cray-1 超级计算机完成的 10 阶不存在性证明与 12 阶未解之谜。"
+description: "Dobble 与有限射影平面的数学：法诺平面、有限域、组合设计、6 阶与 10 阶射影平面的不存在性证明，以及 12 阶平面的开放问题。"
 slug: "finite-projective-planes-fano-plane-combinatorial-design-dobble-mathematics"
 date: "2026-10-14T12:00:00+09:00"
+lastmod: "2026-12-15"
 image: "eyecatch.jpg"
 categories:
   - "数学"
@@ -20,7 +21,7 @@ draft: false
 
 任何玩过几局的人都会产生一种强烈的数学震撼：<strong>无论你从整副牌中任意抽出哪两张卡牌，它们之间必定存在共同的图案，而且永远恰好只有 1 个共同图案！</strong>既不会出现毫无交集的情况，也绝不会出现两个以上图案重复的情况。整副牌中的每一对卡牌，都被唯一的一座桥梁精确地连接在一起。
 
-在这个看似简单的玩具铁盒里，封印着 19 至 20 世纪纯粹数学的结晶——<strong>有限射影几何（Finite Projective Geometry）</strong>、<strong>伽罗瓦域（有限域 $\mathbb{F}_q$）</strong>以及<strong>组合设计理论（Combinatorial Design Theory）</strong>。更令人惊叹的是，一旦我们将这个问题稍微推广：“如果每张卡牌上印 $k$ 个图案，能否造出同样的卡牌组？”，我们就会立刻撞上<strong>莱昂哈德·欧拉（Leonhard Euler）在 1782 年提出的“三十六军官问题”</strong>、<strong>Bruck-Ryser-Chowla 定理</strong>、<strong>1989 年 Cray-1 超级计算机耗时 2,000 小时才攻克的“10 阶射影平面不存在性证明”</strong>，以及当代离散数学最著名的未解之谜之一：<strong>12 阶有限射影平面（每张卡 13 个图案、共 157 张卡）究竟是否存在？</strong>
+这个简单的游戏展现了<strong>有限射影几何</strong>、<strong>有限域（$\mathbb{F}_q$）</strong>与<strong>组合设计理论</strong>之间的联系。研究完整射影平面的构造，会遇到欧拉三十六军官问题、Bruck-Ryser-Chowla 定理、10 阶射影平面的不存在性证明，以及 12 阶平面至今仍未解决的存在问题。
 
 ---
 
@@ -28,15 +29,15 @@ draft: false
 
 让我们先用数学家的眼光审视市售版《Dobble》的规格。打开铁盒，里面共有 <strong>55 张卡牌</strong>，每张卡牌印有 <strong>8 个不同的图案</strong>。
 
-假设你是一名游戏设计师，试图凭直觉手工拼凑出这样一副卡牌：每张卡画 8 个图案，且任意两张卡恰好共享 1 个图案。当你尝试画到第 10 张左右时，就会立刻陷入严重的组合爆炸与逻辑死胡同。事实上，正如我们稍后将严格证明的那样，每张卡 8 个图案所对应的自然图案总数是 57 种。从 57 种图案中任选 8 个的组合数高达：
+下文构造的 7 阶完整射影平面使用 57 种图案。但“两张卡恰好共享一个图案”这一规则本身并不能推出图案总数为 57。从这 57 种图案中任选 8 种所形成的候选卡牌数为:
 
 $$\binom{57}{8} = \frac{57 \times 56 \times 55 \times 54 \times 53 \times 52 \times 51 \times 50}{8!} = 1,652,411,475$$
 
-在超过 <strong>16.5 亿种</strong>候选卡牌中，靠暴力搜索（Brute Force）找出满足两两唯一相交的最大卡组是完全不可能的。由此，我们面临<strong>三大核心数学之谜</strong>：
+候选卡牌超过 <strong>16.5 亿种</strong>。从中挑选出两两满足唯一匹配条件的卡组是一个组合搜索问题；代数构造可以直接给出完整结构。由此，我们面临<strong>三大核心数学之谜</strong>：
 
-1. <strong>第一之谜（最大卡牌数与缺失的 2 张卡）</strong>：当每张卡包含 $k = 8$ 个图案时，数学上最多能造出多少张卡？理论极限其实是 <strong>57 张卡</strong>（共使用 <strong>57 种图案</strong>）。那么，为什么市售的《Dobble》铁盒里只有 <strong>55 张卡</strong>，少掉的 2 张卡去哪儿了？
+1. <strong>第一之谜（7 阶完整射影平面）</strong>：它包含<strong>57 张卡和 57 种图案</strong>。查阅的资料没有说明市售盒装产品为何只有 55 张。
 2. <strong>第二之谜（代数构造蓝图）</strong>：如何不靠任何试错，利用纯粹的代数算法一次性写出全部 57 张卡牌的图案分配方案？
-3. <strong>第三之谜（被数学法则禁止的图案数）</strong>：如果改变每张卡的图案数 $k$，我们可以完美造出 $k = 3$（7 张卡）、$k = 4$（13 张卡）、$k = 5$（21 张卡）、$k = 6$（31 张卡）以及 $k = 8$（57 张卡）的卡牌组。然而，夹在中间的 <strong>$k = 7$（每张卡 7 个图案、43 张卡）</strong>以及 <strong>$k = 11$（每张卡 11 个图案、111 张卡）</strong>，却是全宇宙任何天才或超级计算机都<strong>绝对无法造出来</strong>的！为什么大自然唯独禁止了这些数字？
+3. <strong>第三之谜（完整射影平面的存在性）</strong>：为什么 2、3、4、5、7 阶射影平面存在，而 6 阶与 10 阶射影平面已被证明不存在？这些结果针对完整射影平面，并不意味着所有满足“任意两张卡恰有一个共同图案”的卡牌集合都不存在。
 
 解开这三大谜团的钥匙，源于文艺复兴时期的透视绘画与<strong>射影几何学（Projective Geometry）</strong>。
 
@@ -130,7 +131,7 @@ $$|\mathcal{P}| = \underbrace{1}_{\text{基准点 } P_0} + \underbrace{(n + 1)}_
 
 由对偶原理，直线的总数 $|\mathcal{L}|$ 同样为 $n^2 + n + 1$。$\blacksquare$
 
-将《Dobble》的 $k = 8$（每张卡 8 个图案）代入公式，立刻得到阶数 $n = k - 1 = 7$，以及理论最大卡牌数（和图案总数）：
+若将每张卡有 $k = 8$ 个图案的完整射影平面模型代入公式，可得阶数 $n = k - 1 = 7$；该完整平面含有以下数量的卡牌与图案：
 
 $$N = 7^2 + 7 + 1 = 49 + 7 + 1 = 57 \text{ 张卡（57 种图案）}$$
 
@@ -139,7 +140,11 @@ $$N = 7^2 + 7 + 1 = 49 + 7 + 1 = 57 \text{ 张卡（57 种图案）}$$
 当 $n = 2$ 时，我们得到世界上最小的有限射影平面——1892 年由意大利数学家<strong>吉诺·法诺（Gino Fano, 1871–1952）</strong>发现的<strong>法诺平面（Fano Plane, $PG(2, 2)$）</strong>。其中每张卡有 $k = 2 + 1 = 3$ 个图案，共有 $N = 2^2 + 2 + 1 = 7$ 张卡和 7 个图案。
 
 我们可以通过两种优美的方法构造这 7 张卡：
+#### 方法 A：三维二进制非零向量 $\mathbb{F}_2^3 \setminus \{\mathbf{0}\}$
+
 1. <strong>二进制非零向量法（$\mathbb{F}_2^3 \setminus \{\mathbf{0}\}$）</strong>：取二元域 $\mathbb{F}_2 = \{0, 1\}$ 上的 7 个非零三位二进制向量 $(0,0,1)$ 至 $(1,1,1)$ 作为 7 个点。规定三个点 $\{u, v, w\}$ 共线（构成一张卡）当且仅当它们的按位异或和为零：$u \oplus v \oplus w = (0,0,0)$。
+#### 方法 B：模 7 的循环差集 $\{1,2,4\}$
+
 2. <strong>循环差集法（Cyclic Difference Set）</strong>：将 7 个图案编号为 $\{0, 1, 2, 3, 4, 5, 6\} \pmod 7$。取第 0 张卡为 $\ell_0 = \{1, 2, 4\}$。由于 $\{1, 2, 4\}$ 中任意两数之差 $\pmod 7$ 恰好遍历 $\{1, 2, 3, 4, 5, 6\}$ 各一次（完美差集），只需将 $\ell_0$ 依次加 $+i \pmod 7$（$i = 0, \dots, 6$），即可生成全部 7 张卡：
 
 | 卡牌编号 | 循环平移 $\ell_i = \{1+i, 2+i, 4+i\} \pmod 7$ | 卡牌上的 3 个图案 | 在经典法诺平面图中的几何形态 |
@@ -173,10 +178,16 @@ $$|\mathcal{P}| = \frac{q^3 - 1}{q - 1} = q^2 + q + 1$$
 
 同样，齐次线性方程 $ax + by + cz = 0$（$[a:b:c] \neq [0:0:0]$）的解集构成一条<strong>射影直线 $\ell_{[a:b:c]}$</strong>。由格拉斯曼维数公式 $\dim(W_1 \cap W_2) = 2 + 2 - 3 = 1$，任意两条不同直线（二维子空间）必相交于唯一一个点（一维子空间）。
 
+### 4.3 位数 7 的完整构造
+
 对于《Dobble》（$q = 7$，$\mathbb{F}_7 = \{0, 1, 2, 3, 4, 5, 6\} \pmod 7$），57 个图案和 57 张卡牌可以精确地分为三组：
+#### 57 个图案（点）
+
 - <strong>57 个图案（点）</strong>：
   1. <strong>49 个普通网格点</strong>：$P_{x,y} = [x : y : 1]$，其中 $x, y \in \{0, \dots, 6\}$。
   2. <strong>8 个无穷远点</strong>：代表 7 种斜率的 $I_m = [1 : m : 0]$（$m \in \{0, \dots, 6\}$），以及代表竖直方向的 $I_\infty = [0 : 1 : 0]$。
+#### 57 张卡牌（直线）
+
 - <strong>57 张卡牌（直线）</strong>：
   1. <strong>49 张斜线与水平线卡 $L_{m,b}$</strong>：对应方程 $y \equiv mx + b \pmod 7$ 上的 7 个网格点，外加第 8 个图案——无穷远点 $I_m$。
   2. <strong>7 张竖直线卡 $V_c$</strong>：对应方程 $x \equiv c \pmod 7$ 上的 7 个网格点，外加第 8 个图案——无穷远点 $I_\infty$。
@@ -184,16 +195,22 @@ $$|\mathcal{P}| = \frac{q^3 - 1}{q - 1} = q^2 + q + 1$$
 
 （或者根据 <strong>Singer 定理 (1938)</strong>，取模 57 的循环差集 $D = \{0, 1, 3, 13, 32, 36, 43, 52\} \pmod{57}$，依次加 $+1 \pmod{57}$ 即可一行代码生成全部 57 张 Dobble 卡牌！）
 
+### 4.4 为什么市售盒装只有 55 张卡？
+
 <strong>为什么市售版《Dobble》只有 55 张卡而不是 57 张？</strong>
-从 57 张完整射影平面卡牌中任意抽走 2 张卡后，剩下的 55 张卡依然完美满足公理 P2（任意两张卡仍恰好共享 1 个图案）。厂商之所以减去 2 张卡，是因为 $57 = 3 \times 19$ 在印刷厂大型模切纸版（Die-cut sheet）上难以排版，而 $55 = 5 \times 11$（或两副牌 $110 = 10 \times 11$）能完美契合矩形印刷网格，同时也更方便在多人迷你游戏中均分卡牌。
+仅凭这里查阅的资料，无法确认市售产品采用 55 张卡的原因。从 57 条直线中任意删去两条，剩余直线仍然两两恰好交于一点；但这不能证明商业产品就是这样制作的。
 
 ---
 
 ## 第五章：组合设计、欧拉三十六军官问题、Bruck-Ryser-Chowla 定理与 10 阶、12 阶前沿
 
-### 5.1 均衡不完全区组设计（BIBD）、正交拉丁方（MOLS）与 $n = 6$ 的崩塌
+### 5.1 均衡不完全区组设计（BIBD）与费希尔不等式
 
 在<strong>罗纳德·费希尔（Ronald Fisher）</strong>开创的组合设计理论中，有限射影平面等价于参数为 $\lambda = 1, k = n+1, v = b = n^2+n+1$ 的<strong>对称均衡不完全区组设计（Symmetric BIBD）</strong>，也即<strong>施泰纳系统 $S(2, n+1, n^2+n+1)$</strong>，它达到了<strong>费希尔不等式（$b \ge v$）</strong>的等号极限。
+
+对一般 BIBD，设点数为 $v$、区组数为 $b$、每点所在区组数为 $r$、每个区组含 $k$ 个点、每对点共同出现于 $\lambda$ 个区组。双重计数给出 $vr=bk$ 和 $r(k-1)=\lambda(v-1)$；关联矩阵满足 $MM^\top=(r-\lambda)I+\lambda J$。非平凡情形下该矩阵秩为 $v$，而 $M$ 是 $v\times b$ 矩阵，因此 $b\ge v$。射影平面取等号：$r=k=n+1$，$v=b=n^2+n+1$，$\lambda=1$。
+
+### 5.2 正交拉丁方与欧拉三十六军官问题
 
 1938 年，数学家<strong>博斯（R. C. Bose）</strong>证明了一条连接射影几何与拉丁方的核心等价定理：
 
@@ -201,9 +218,9 @@ $$|\mathcal{P}| = \frac{q^3 - 1}{q - 1} = q^2 + q + 1$$
 > $n$ 阶有限射影平面存在，<strong>当且仅当存在 $n - 1$ 个 $n$ 阶两两正交拉丁方（Mutually Orthogonal Latin Squares, MOLS）</strong>。
 
 现在考察第一个非素数幂阶数：<strong>$n = 6$（每张卡 $k = 7$ 个图案，共 $N = 6^2 + 6 + 1 = 43$ 张卡）</strong>。
-如果 $6$ 阶射影平面存在，就必须存在 $6 - 1 = 5$ 个两两正交的 $6 \times 6$ 拉丁方。然而，早在 1782 年，<strong>莱昂哈德·欧拉</strong>就提出了著名的<strong>“三十六军官问题”</strong>：能否将来自 6 个军团、6 种军阶的 36 名军官排成 $6 \times 6$ 方阵，使每行每列都不重复？这等价于寻找<strong>仅仅 2 个</strong>正交的 6 阶拉丁方。1900 年，法国数学家<strong>加斯顿·塔里（Gaston Tarry）</strong>穷举了全部 9,408 种标准 6 阶拉丁方，严格证明了<strong>连 2 个正交的 6 阶拉丁方都不存在，更不用说 5 个了！</strong>因此，每张卡 7 个图案的 43 张《Dobble》在数学上<strong>绝对不可能存在</strong>。
+如果 $6$ 阶射影平面存在，就必须存在 5 个两两正交的 $6 \times 6$ 拉丁方。欧拉的<strong>三十六军官问题</strong>只要求找到两个正交的 6 阶拉丁方；法国数学家<strong>加斯顿·塔里（Gaston Tarry）</strong>于 1900 年证明这样的两个方阵也不存在。因此 6 阶射影平面不存在。这不等于所有每卡 7 个图案、共 43 张卡的集合都不可能存在。
 
-### 5.2 Bruck-Ryser-Chowla 定理（1949）与 Cray-1 超算对 $n = 10$ 的终结（1989）
+### 5.3 Bruck-Ryser-Chowla 定理（1949）
 
 1949 年，Richard Bruck、Herbert Ryser 与 Sarvadaman Chowla 利用关联矩阵方程 $M M^\top = n I_N + J_N$ 上的有理二次型理论（Hasse-Minkowski 定理与拉格朗日四平方和定理），证明了震撼数学界的非存在性定理：
 
@@ -216,24 +233,26 @@ $$|\mathcal{P}| = \frac{q^3 - 1}{q - 1} = q^2 + q + 1$$
 - <strong>$n = 14$</strong>：$14 \equiv 2 \pmod 4$，且 $14 = 2 \times 7 \neq a^2 + b^2$，故<strong>不存在</strong>！
 - <strong>$n = 21, 22, 30, 33, \dots$</strong>：全部同理直接排除！
 
-然而，对于下一个非素数幂 <strong>$n = 10$（每张卡 11 个图案、共 111 张卡）</strong>，虽然 $10 \equiv 2 \pmod 4$，但恰好有：
+### 5.4 10 阶平面的不存在性与 12 阶的开放问题
+
+然而对于 <strong>$n = 10$</strong>，虽然 $10 \equiv 2 \pmod 4$，但恰好有：
 
 $$10 = 1^2 + 3^2 = 1 + 9$$
 
-它竟然通过了 Bruck-Ryser-Chowla 定理的检验！为了解决 $n = 10$ 是否存在的世纪难题，MacWilliams、Sloane 与 Thompson（1970）将 $111 \times 111$ 关联矩阵的行向量转化为二元线性纠错码 $\mathcal{C} \subset \mathbb{F}_2^{111}$。随后，加拿大康考迪亚大学的<strong>林永康（Clement W. H. Lam）</strong>、Larry Thiel 与 Stanley Swiercz 团队在<strong>Cray-1A 超级计算机上连续运行了约 2,000 小时</strong>，于 1989 年彻底证明了权重为 12、15、16 的码字均不存在，从而宣告：<strong>10 阶有限射影平面不存在！</strong>
+因此 Bruck-Ryser-Chowla 条件本身无法排除该阶数。Lam、Thiel 和 Swiercz 于 1989 年发表的搜索得出 10 阶射影平面不存在的结论。其计算机搜索部分检验了相关二元码中重量为 19 的配置；较早的重量已分别于 1973、1983 和 1986 年排除。2021 年的 SAT 研究提供了可由第三方检查的证书，同时指出 1989 年搜索与 2011 年独立验证的部分候选计数存在差异。作者也明确说明，整体论证并非完全形式化证明，因为部分基础理论结果和脚本尚未经过形式化验证。该结论针对射影平面，并不表示任意 111 张卡的集合都不存在。
 
-而当我们来到 <strong>$n = 12$（每张卡 13 个图案、共 157 张卡）</strong>时，由于 $12 \equiv 0 \pmod 4$ 绕过了 Bruck-Ryser-Chowla 定理，且其搜索空间远超人类所有超级计算机的极限，<strong>“12 阶有限射影平面是否存在”至今仍是当代数学最重大的未解之谜（素数幂猜想 PPC 的最前线）！</strong>
+而 <strong>$n = 12$</strong> 满足 $12 \equiv 0 \pmod 4$，因此 Bruck-Ryser-Chowla 的必要条件不适用于此情形。12 阶射影平面是否存在仍是开放问题；这并不证明任意每张含 13 种图案、共 157 张卡的集合都不可能。
 
 ```mermaid
 flowchart TD
-    Start["目标: 每张卡印 k = n + 1 个图案<br/>能否造出 N = n^2 + n + 1 张卡的满配 Dobble（n 阶射影平面）？"]
+    Start["问题：是否存在 n 阶有限射影平面？<br/>(每条直线有 k = n + 1 个点；点与直线各有 N = n^2 + n + 1 个)"]
     CheckPP{"阶数 n 是否为素数幂？<br/>n = p^r (p 为素数, r >= 1)"}
     ConstructGF["【确定存在 (YES)】<br/>利用伽罗瓦域 F_q 上的齐次坐标构造 PG(2, q)！<br/>例: n=2 (7张), n=3 (13张), n=4 (21张), n=5 (31张),<br/>n=7 (Dobble 57张), n=8 (73张), n=9 (91张)"]
     CheckBRC{"n mod 4 是否等于 1 或 2？"}
     CheckSumSq{"n 能否写成两个整数平方和？<br/>n = a^2 + b^2"}
-    RejectBRC["【确定不存在 (NO)】<br/>由 Bruck-Ryser-Chowla 定理 (1949) 直接排除！<br/>例: n=6 (7图案·43张 / 欧拉36军官·Tarry 1900),<br/>n=14 (15图案·211张), n=21, 22, 30..."]
+    RejectBRC["【不存在该阶射影平面】<br/>由 Bruck-Ryser-Chowla 排除。<br/>例如：n=6 (Tarry 也排除), n=14, 21, 22, 30..."]
     Case10{"是否 n = 10？<br/>(10 = 1^2 + 3^2)"}
-    Reject10["【确定不存在 (NO)】<br/>纠错码理论 + Cray-1 超算 2,000 小时穷举证明不存在！<br/>(Clement Lam 等, 1989 / 11图案·111张不可能)"]
+    Reject10["【不存在该阶射影平面】<br/>Lam、Thiel、Swiercz (1989)；SAT 证书发表于 2021 年。<br/>不代表任意 111 张卡的集合都不存在。"]
     OpenProblem["【当代数学未解之谜 (OPEN)】<br/>素数幂猜想 (PPC) 的最前线！<br/>最小未解阶数: n = 12 (13图案·157张),<br/>以及 n = 15, 18, 20, 24, 26..."]
 
     Start --> CheckPP
@@ -247,20 +266,34 @@ flowchart TD
     CheckBRC -- "否 (n ≡ 0, 3 mod 4: n = 12, 15...)" --> OpenProblem
 ```
 
-### 5.3 $n = 2 \sim 14$ 阶有限射影平面（广义 Dobble 卡组）完整分类表
+### 5.5 $n = 2 \sim 14$ 阶有限射影平面的已知状况
 
-| 阶数 $n$ | 每卡图案数 $k = n+1$ | 最大卡牌与图案总数 $N = n^2+n+1$ | 是否存在？ | 数学结构与存在/不存在性证明依据 |
+| 阶数 $n$ | 每条直线上的点数 $k = n+1$ | 点与直线数 $N = n^2+n+1$ | 射影平面是否存在？ | 数学结构与存在/不存在性证明依据 |
 | :---: | :---: | :---: | :---: | :--- |
 | <strong>$n = 2$</strong> | $3$ | <strong>$7$</strong> | <strong>存在（唯一）</strong> | 素数 $2$：最小射影平面<strong>“法诺平面 $PG(2, 2)$”</strong> |
 | <strong>$n = 3$</strong> | $4$ | <strong>$13$</strong> | <strong>存在（唯一）</strong> | 素数 $3$：$\mathbb{F}_3$ 上的射影平面 $PG(2, 3)$ |
 | <strong>$n = 4$</strong> | $5$ | <strong>$21$</strong> | <strong>存在（唯一）</strong> | 素数幂 $2^2$：扩域 $\mathbb{F}_4$ 上的 $PG(2, 4)$ |
 | <strong>$n = 5$</strong> | $6$ | <strong>$31$</strong> | <strong>存在（唯一）</strong> | 素数 $5$：$\mathbb{F}_5$ 上的 $PG(2, 5)$ |
-| <strong>$n = 6$</strong> | $7$ | $43$ | <strong>不存在（不可能）</strong> | $6 \equiv 2 \pmod 4$ 且 $6 \neq a^2+b^2$。<strong>欧拉 36 军官问题 / Tarry (1900) / Bruck-Ryser (1949)</strong> |
+| <strong>$n = 6$</strong> | $7$ | $43$ | <strong>不存在该阶平面</strong> | $6 \equiv 2 \pmod 4$ 且 $6 \neq a^2+b^2$。<strong>欧拉 36 军官问题 / Tarry (1900) / Bruck-Ryser (1949)</strong> |
 | <strong>$n = 7$</strong> | <strong>$8$</strong> | <strong>$57$</strong> | <strong>存在（唯一）</strong> | 素数 $7$：$\mathbb{F}_7$ 上的 $PG(2, 7)$。<strong>市售《Dobble / 嗒宝》（铁盒内含 55 张）</strong> |
 | <strong>$n = 8$</strong> | $9$ | <strong>$73$</strong> | <strong>存在（唯一）</strong> | 素数幂 $2^3$：扩域 $\mathbb{F}_8$ 上的 $PG(2, 8)$ |
 | <strong>$n = 9$</strong> | $10$ | <strong>$91$</strong> | <strong>存在（共 4 种）</strong> | 素数幂 $3^2$：$PG(2, 9)$ 及 3 种非笛沙格平面（Hall 平面、对偶 Hall、Hughes 平面） |
-| <strong>$n = 10$</strong> | $11$ | $111$ | <strong>不存在（不可能）</strong> | 满足 $10 = 1^2+3^2$，但由 <strong>Lam 等人 (1989) 用 Cray-1 超算耗时 2,000 小时证明不存在</strong> |
+| <strong>$n = 10$</strong> | $11$ | $111$ | <strong>不存在该阶平面</strong> | 满足 $10 = 1^2+3^2$，仍由 Lam 等人 (1989) 排除；SAT 证书发表于 2021 年。 |
 | <strong>$n = 11$</strong> | $12$ | <strong>$133$</strong> | <strong>存在</strong> | 素数 $11$：$\mathbb{F}_{11}$ 上的 $PG(2, 11)$ |
 | <strong>$n = 12$</strong> | $13$ | $157$ | <strong>【未解之谜】</strong> | $12 \equiv 0 \pmod 4$ 不适用定理 5.2。<strong>人类面临的最小未解阶数！</strong> |
 | <strong>$n = 13$</strong> | $14$ | <strong>$183$</strong> | <strong>存在</strong> | 素数 $13$：$\mathbb{F}_{13}$ 上的 $PG(2, 13)$ |
 | <strong>$n = 14$</strong> | $15$ | $211$ | <strong>不存在（不可能）</strong> | $14 \equiv 2 \pmod 4$ 且 $14 \neq a^2+b^2$。由 <strong>Bruck-Ryser-Chowla 定理排除</strong> |
+
+表中的不存在性结论针对完整射影平面，并不排除任意满足“每两张卡恰有一个共同图案”规则的卡牌集合。
+
+## 结语：玩具盒中的普遍数学
+
+Dobble 的配对规则把一款简单的游戏与有限射影几何、组合设计联系起来。7 阶完整构造给出 57 张卡的对称结构，而市售盒装只有 55 张；在缺少产品资料时，不能断定它只是从完整平面中删去两张卡。计数公式、有限域构造和不存在性定理展示了纸牌谜题如何引向离散数学的深层问题。
+
+## 参考文献
+
+- J.-C. Canonne, M. Fratu, L. Vermeiren, and E. Cartignies, “Spot It! Mathematics through computer vision”, *J3eA* 21:2028 (2022), [DOI](https://doi.org/10.1051/j3ea/20222028).
+- C. W. H. Lam, L. Thiel, S. Swiercz, “The non-existence of finite projective planes of order 10”, *Canadian Journal of Mathematics* (1989), [DOI](https://doi.org/10.4153/CJM-1989-049-4).
+- A. Bright et al., “A SAT-Based Resolution of Lam’s Problem”, *AAAI* (2021), [论文](https://cdn.aaai.org/ojs/16483/16483-13-19977-1-2-20210518.pdf)及[证书](https://zenodo.org/records/4310317)。
+- D. Betten, “The problem of Euler/Tarry revisited”, Beiträge zur Algebra und Geometrie / Contributions to Algebra and Geometry 62, 815–821 (2021), [DOI](https://doi.org/10.1007/s13366-020-00547-y).
+- University of Chicago, [有限射影平面讲义](https://people.cs.uchicago.edu/~laci/DMmaxi.pdf).

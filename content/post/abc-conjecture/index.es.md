@@ -1,7 +1,7 @@
 ---
 title: "La conjetura abc y la teoría IUT: una demostración reivindicada y un debate abierto"
 date: "2026-09-14T13:00:00+09:00"
-lastmod: 2026-11-23
+lastmod: 2026-12-13
 slug: "abc-conjecture"
 image: "eyecatch.jpg"
 categories: ["mathematics", "science"]
@@ -36,11 +36,17 @@ En un informe de 2018, Peter Scholze y Jakob Stix sostuvieron que hay una laguna
 
 Por tanto, una explicación cuidadosa distingue tres hechos: los artículos de IUT se publicaron en PRIMS; Mochizuki afirma que prueban abc; y los matemáticos no han resuelto su desacuerdo sobre el argumento central. No es adecuado presentar la conjetura abc como un teorema ampliamente aceptado.
 
+## Un nuevo anuncio en diciembre de 2026
+
+El 7 de diciembre de 2026, el matemático Levent Alpöge anunció que él y un colaborador no identificado habían obtenido resultados de teoría de números, incluida una forma de la conjetura abc sobre cuerpos numéricos, con uso intensivo de Claude. Dijo que las demostraciones se publicarían más adelante. Sin embargo, el archivo adjunto contiene 41 ficheros de Lean con enunciados de teoremas, y las demostraciones se sustituyen por `sorry`. El análisis independiente de Michael Rubinstein, de la Universidad de Waterloo, explica que el archivo no contiene pruebas ni acredita las afirmaciones. Lo publicado hasta esta revisión no permite afirmar que abc esté resuelta; el anuncio es distinto de la controversia sobre IUT.
+
 ## Relación con el último teorema de Fermat
 
 Si abc fuera cierta, implicaría el último teorema de Fermat: no existen soluciones enteras positivas de $x^n+y^n=z^n$ para $n\ge3$. Es una consecuencia condicional, no significa que el teorema de Fermat siga sin demostrarse: Andrew Wiles y otros ya lo probaron.
 
 Supongamos que existiera una solución $x,y,z$ coprima dos a dos. Para todo entero positivo $k$, $(x^{nk},y^{nk},z^{nk})$ también sería un triple coprimo cuya suma cumple la ecuación. Su radical seguiría siendo el mismo, $\operatorname{rad}(x^{nk}y^{nk}z^{nk})=\operatorname{rad}(xyz)$, mientras que $z^{nk}$ crecería sin límite. Así se obtendrían infinitos triples que violarían la cota abc para cualquier $\varepsilon>0$ fijo, una contradicción.
+
+[Archivo de enunciados Lean (Levent Alpöge)](https://alpo.ge/statements_only.tar.gz); [Análisis independiente (Michael O. Rubinstein, Universidad de Waterloo)](https://www.math.uwaterloo.ca/~mrubinst/alpoge_41_statements/)
 
 ## Fuentes
 

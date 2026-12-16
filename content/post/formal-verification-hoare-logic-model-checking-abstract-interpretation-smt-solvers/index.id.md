@@ -25,9 +25,10 @@ Dalam *Notes on Structured Programming* yang terbit pada 1970, peraih Turing Awa
 > <strong>"Program testing can be used to show the presence of bugs, but never to show their absence!"</strong>
 > (Pengujian program dapat digunakan untuk menunjukkan <strong>keberadaan</strong> bug, tetapi tidak pernah bisa menunjukkan <strong>ketiadaannya</strong>!)
 
+Pengujian terbatas dapat membuktikan suatu properti pada domain masukan yang terbatas jika semua kasus di dalamnya diperiksa. Namun, lolosnya sampel yang tidak menyeluruh umumnya tidak membuktikan kebenaran program untuk semua masukan.
+
 Bayangkan sebuah fungsi murni sederhana `f(x, y)` yang menerima dua bilangan bulat bertanda 64-bit (`int64_t`). Jumlah total pasangan input yang mungkin adalah:
 
-Pengujian terbatas dapat membuktikan suatu properti pada domain masukan yang terbatas jika semua kasus di dalamnya diperiksa. Namun, lolosnya sampel yang tidak menyeluruh umumnya tidak membuktikan kebenaran program untuk semua masukan.
 $$N_{\text{inputs}} = 2^{64} \times 2^{64} = 2^{128} \approx 3,4028 \times 10^{38}$$
 
 Bahkan jika sebuah superkomputer mengeksekusi <strong>satu miliar ($10^9$) kasus uji per detik</strong>, waktu yang dibutuhkan untuk menguji seluruh kombinasi input adalah sekitar <strong>$1,08 \times 10^{22}$ tahun</strong> — 780 miliar kali usia alam semesta! Dengan memori heap dinamis, paket jaringan, dan penjadwalan multithread non-deterministik (interleaving), ruang eksekusi dapat tak berbatas atau tak hingga, bergantung pada model dan asumsinya.
@@ -49,7 +50,7 @@ public static int binarySearch(int[] a, int key) {
 }
 ```
 
-Ketika ukuran array sangat besar sehingga `low + high` melampaui batas maksimum integer 32-bit ($2^{31} - 1 = 2.147.483.647$), penjumlahan tersebut meluap (overflow) menjadi bilangan negatif dan langsung memicu `ArrayIndexOutOfBoundsException`. [[laporan asli Bloch tahun 2006]](https://research.google/blog/extra-extra-read-all-about-it-nearly-all-binary-searches-and-mergesorts-are-broken/)
+Ketika `low + high` melampaui batas maksimum integer bertanda 32-bit ($2^{31} - 1 = 2.147.483.647$), Java membungkus hasil penjumlahan menjadi bilangan negatif; operasi penjumlahannya sendiri tidak melempar exception. Namun, nilai `mid` yang negatif dapat menyebabkan akses array `a[mid]` melempar `ArrayIndexOutOfBoundsException`. [[laporan asli Bloch tahun 2006]](https://research.google/blog/extra-extra-read-all-about-it-nearly-all-binary-searches-and-mergesorts-are-broken/) ([Java Language Specification, §4.2.2](https://docs.oracle.com/javase/specs/jls/se17/html/jls-4.html#jls-4.2.2))
 
 ### 1.2 Masalah Pemberhentian Turing (1936) dan Teorema Rice (1953)
 
@@ -111,7 +112,7 @@ $$\begin{aligned}
 Untuk loop, diperlukan invarian dan bukti inisialisasi, pemeliharaan, serta kondisi saat keluar; ini hanya membuktikan kebenaran parsial. Kebenaran total juga memerlukan ukuran yang menurun pada setiap iterasi menurut urutan well-founded. Dalam contoh Dafny berikut, `decreases high - low` menjalankan peran tersebut. Kewajiban bukti ini tidak membuat verifikasi semua program menjadi otomatis sepenuhnya.
 ### Kalkulus weakest precondition
 
-Kalkulus weakest precondition (wp) mengubah postkondisi $Q$ menjadi predikat paling lemah pada keadaan awal yang menjamin perintah $C$ berakhir dengan memenuhi $Q$. Contohnya: $\mathrm{wp}(\mathrm{skip},Q)=Q$, $\mathrm{wp}(x:=E,Q)=Q[E/x]$, dan $\mathrm{wp}(C_1;C_2,Q)=\mathrm{wp}(C_1,\mathrm{wp}(C_2,Q))$; pada percabangan, kewajiban tiap cabang yang dikondisikan oleh penjaganya digabungkan dengan konjungsi. Untuk loop, kondisi verifikasi mencakup inisialisasi dan pelestarian invarian serta kondisi keluar. Kebenaran total juga memerlukan ukuran yang menurun dalam urutan well-founded. Kewajiban ini menata pembuktian, tetapi tidak mengotomatiskan verifikasi lengkap semua program. [Dijkstra, EWD 472](https://www.cs.utexas.edu/~EWD/transcriptions/EWD04xx/EWD472.html)
+Kalkulus weakest precondition (wp) mengubah postkondisi $Q$ menjadi predikat paling lemah pada keadaan awal yang menjamin perintah $C$ berakhir dengan memenuhi $Q$.
 
 ### 2.2 Contoh: Menyusun Spesifikasi Binary Search dan Menelaah Kewajiban Buktinya di Dafny
 
@@ -151,14 +152,15 @@ Dalam **eksekusi simbolik**, alat memakai masukan simbolik. Pada setiap percaban
 
 ### 3.1 Struktur Kripke dan Logika Temporal LTL / CTL
 
-Pada tahun 1981, <strong>Clarke</strong>, <strong>Emerson</strong>, dan <strong>Sifakis</strong> (Turing Award 2007) menciptakan <strong>Model Checking</strong>, sementara <strong>Leslie Lamport</strong> (Turing Award 2013) mengembangkan <strong>TLA+</strong>. Sistem konkuren dimodelkan sebagai <strong>Struktur Kripke</strong> $M = (S, S_0, R, L)$ dan dispesifikasikan menggunakan <strong>LTL</strong> atau <strong>CTL</strong>:
+Model checking temporal berkembang dari karya independen Clarke dan Emerson (1981), serta Queille dan Sifakis (1982). Clarke, Emerson, dan Sifakis berbagi Turing Award 2007 atas kontribusi mereka dalam mengembangkan teknik ini. Leslie Lamport mengembangkan TLA+ dan menerima Turing Award 2013 atas kontribusinya pada sistem terdistribusi dan konkuren. Sistem biasanya direpresentasikan sebagai model berhingga atau abstraksi berhingga, lalu propertinya dinyatakan dalam LTL atau CTL. Hasil pemeriksaan berlaku pada model dan asumsi yang dikodekan. ([Clarke and Lerda, 2007](https://www.cs.cmu.edu/~flerda/publications/clarke07model.pdf); [ACM award announcement](https://www.acm.org/binaries/content/assets/press_releases/turing-award-13b.pdf))
 
 1. <strong>Keselamatan (Safety — "Hal buruk tidak pernah terjadi")</strong>: Mutual exclusion:
    $$\text{LTL}: \quad \mathbf{G}\, \neg (\text{crit}_1 \land \text{crit}_2) \qquad \text{CTL}: \quad \mathbf{AG}\, \neg (\text{crit}_1 \land \text{crit}_2)$$
 2. <strong>Kehidupan (Liveness — "Hal baik pada akhirnya pasti terjadi")</strong>: Bebas kelaparan (Starvation Freedom):
    $$\text{LTL}: \quad \mathbf{G}\, (\text{req}_1 \implies \mathbf{F}\, \text{crit}_1) \qquad \text{CTL}: \quad \mathbf{AG}\, (\text{req}_1 \implies \mathbf{AF}\, \text{crit}_1)$$
 
-Rumus ini menyatakan persyaratan kemajuan, tetapi tidak dengan sendirinya menjamin implementasi benar-benar maju. Jika kemajuan bergantung pada penjadwalan, nyatakan asumsi keadilan untuk aksi terkait; tanpanya, model dapat mengizinkan proses yang selalu dapat dijalankan untuk ditunda tanpa batas.
+
+Rumus liveness ini menyatakan persyaratan kemajuan dalam model, tetapi tidak dengan sendirinya menjamin implementasi akan maju. Jika kemajuan bergantung pada penjadwal, nyatakan asumsi fairness yang relevan di dalam model; tanpa asumsi itu, suatu proses yang siap dijalankan dapat terus ditunda.
 
 ### 3.2 Automata Büchi, BDD, IC3, dan Kesuksesan TLA+ di AWS
 
@@ -233,7 +235,6 @@ Analisis statis umumnya memakai overaproksimasi aman atas keadaan yang dapat dic
 
 Analisis loop mengiterasi keadaan abstrak untuk mendekati titik tetap. <strong>Operator widening (∇)</strong> mempercepat konvergensi dengan mengekstrapolasi rantai yang terus meningkat, sehingga tercapai post-fixpoint yang sound dalam jumlah langkah terbatas. Narrowing dapat memperbaiki presisi, tetapi hasilnya bergantung pada operator dan urutan iterasi, dan umumnya bukan titik tetap abstrak terkecil. [Makalah asli Cousot dan Cousot (1977)](https://www.di.ens.fr/~cousot/COUSOTpapers/publications.www/CousotCousot-POPL-77-ACM-p238--252-1977.pdf)
 
-Biayanya juga berbeda: penutupan standar Difference Bound Matrix (DBM) untuk domain oktagon memerlukan waktu $O(n^3)$ untuk kendala rasional/riil; penanganan bilangan bulat berpresisi tinggi dapat mencapai $O(n^4)$ dalam kasus terburuk; operasi pada polihedra cembung memiliki kompleksitas eksponensial dalam kasus terburuk terhadap dimensinya. Biaya praktis bergantung pada representasi dan operasinya.
 
 ## 5. Pilar 4: Pembukti Teorema Interaktif (Coq / Lean 4 / Isabelle) dan Perbandingan Lengkap
 
@@ -251,7 +252,5 @@ Bahasa inti Coq/Rocq adalah <strong>Calculus of Inductive Constructions (CIC)</s
 | <strong>4. Pembuktian Teorema Interaktif</strong> | Coq/Rocq dan Lean 4: korespondensi Curry-Howard / teori tipe dependen<br>Isabelle/HOL: logika orde lebih tinggi (HOL) / inferensi bergaya LCF | <strong>Coq (Rocq)</strong>, <strong>Lean 4</strong>, <strong>Isabelle/HOL</strong>, <strong>Agda</strong>, <strong>F&#42;</strong> | Coq/Rocq dan Lean memeriksa proof term dengan kernel kecil; Isabelle/HOL memakai aturan inferensi tepercaya bergaya LCF | CompCert, properti seL4 yang diverifikasi, dan <a href="https://project-everest.github.io/record/">lapisan record TLS 1.3 (Project Everest)</a> | Menjamin properti yang dispesifikasikan dengan asumsi tertentu; biaya pembuktian tinggi. |
 
 Model bahasa besar dapat mengusulkan kode, invarian, dan strategi pembuktian, tetapi hasilnya bisa keliru. Alat verifikasi hanya memeriksa properti yang diformalkan berdasarkan asumsi yang dinyatakan; bantuan AI tidak menggantikan peninjauan spesifikasi, asumsi, dan dasar kepercayaan.
-
-Verifikasi kebenaran fungsional awal seL4 memerlukan sekitar 20 tahun-orang untuk pembuktian; proyek tersebut melaporkan sekitar 25 tahun-orang untuk keseluruhan desain, dokumentasi, implementasi, dan verifikasi. Angka ini khusus untuk proyek tersebut, bukan perkiraan umum. [Statistik verifikasi seL4](https://trustworthy.systems/projects/OLD/l4.verified/numbers)
 
 Pembuktian awal kebenaran fungsional seL4 memerlukan sekitar 20 tahun-orang; angka ini mencakup riset serta pengembangan kerangka kerja, alat pembuktian, otomasi, dan pustaka. Tim seL4 melaporkan sekitar 25 tahun-orang untuk keseluruhan proyek, termasuk desain, dokumentasi, implementasi, dan verifikasi. Ini adalah angka historis proyek tersebut, bukan estimasi umum. [Makalah asli seL4 tahun 2009](https://trustworthy.systems/publications/nicta_full_text/3783.pdf), [statistik pembuktian](https://trustworthy.systems/projects/OLD/l4.verified/numbers)

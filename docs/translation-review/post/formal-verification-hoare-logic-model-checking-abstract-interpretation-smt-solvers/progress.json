@@ -1,8 +1,8 @@
 {
   "article": "post/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers",
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "auditor": "Codex (AI)",
-  "status": "partial_content_corrections_all_editions_full_translation_review_render_and_link_checks_pending_not_ledger_eligible",
+  "status": "all_12_existing_translations_full_edition_ai_reviewed_thai_missing_sitewide_and_live_checks_pending",
   "source": "index.ja.md",
   "existingTranslations": 12,
   "locales": [
@@ -19,24 +19,20 @@
     "zh-cn",
     "zh-tw"
   ],
-  "reviewedEditions": [
-    "ja",
-    "en"
-  ],
   "currentHashesAtPartialReview": {
-    "index.ar.md": "f6db7535d5757d9f32b59ca653812319148752cbc116efd512ec57d612201ed2",
-    "index.de.md": "16a5be8a04be753b20d1d97e89e0ba9b491c7a1a4f48a11dbc99c1cf4290031a",
-    "index.en.md": "562f04e81b81bb4ebaafe74827205c55f54858ee5cacea238d487a90585d9b16",
-    "index.es.md": "5cceb21a503cda1f595d63ec46aeee5698c730f8d55945fc32a51073c962bc1b",
-    "index.fr.md": "3877d319d8544729752d8dbeda6548b0034f96042fb8c1c77fb5d74a3c45ba8b",
-    "index.hi.md": "add88d8dff4f3ce0095e51be9728561c6e71c212423c4373969fcf262665c531",
-    "index.id.md": "3af18176ff39a3d2bf80c9e8ddad95f342d017e388969c2741d326c66ac8a4f9",
-    "index.ja.md": "af45fa80b45b2a4808760f04bf77e6d9f0e2dc3f33d5ce9cf6a994b5e658f96b",
-    "index.ko.md": "92d64f438592e3e649f8f5bbbb0121c216a3d59ab9d80a6f9779fba082fc3e06",
-    "index.pt.md": "44aafe08237ee36d909393f425544e0e73a949d726bb54c07c7dd06abb6c99a9",
-    "index.ru.md": "a9ead7375f1361cec4acf011bc96dcf8e3593158d90498ec75f4b51e4a336b07",
-    "index.zh-cn.md": "94aa2876dd5db2b08c5de0b63f64ba2cbbf58fc49ccee8889c0beae5db492634",
-    "index.zh-tw.md": "1b946b294d1b31db8e4f72efcecd2020042264c9381187ea2497dfa3cc3392be"
+    "index.ar.md": "58ff8d48a641fbf3e750f52522d17e57c178d7c2016f9fa5497b5fb00b83b80d",
+    "index.de.md": "5acc9b2d2eb5eb4732b3edd2e104d0ab222d0ce374025fede480b350f94f50ff",
+    "index.en.md": "2206ad9425716329185a9f46d687955df717f0ebefa09331d0fd3c0e870334d8",
+    "index.es.md": "726ff122e4a209b290cf8802eee751d52dbcefdddd8d7c34b05c0951c9f4d857",
+    "index.fr.md": "740f746cb96f85e556ccf4b45ff1a5964093c807b0627b5a4498f63922900dc5",
+    "index.hi.md": "4d2e4a3d690d90530d81ca58465385d1c7731d9c2232c4af6042b0e077921217",
+    "index.id.md": "d7dc9d9abdc5d14d5ec4f19a2212edfdfbd6adfa1453d2d5351df667812c3f02",
+    "index.ja.md": "9deb3cfc3d105a74595905e46ee1c2a072cccf90b42ac64affda9f102d7c0b70",
+    "index.ko.md": "ff2dbcb81c167fc0e3b44fb76a08c328599b907ae6ff19c4632ebdd1a37258e8",
+    "index.pt.md": "f5e92fa2ecf83f4af2e827b99414094d26df2a5c47b4b5c44de0e7889712a37b",
+    "index.ru.md": "2da28fc6c32f283f4a4cb4138664ad1d6a8d9131f9c026e7e858b656cd4e057c",
+    "index.zh-cn.md": "02251ad17558815ea4947a436fea71e8e1dc450222caf1ee2f4973e798789c96",
+    "index.zh-tw.md": "4b3974eac0ae7b9b8d8dd883fb40be351c0f15ff2bfdebaf48d9f0334898f9ab"
   },
   "reviewedAreas": [
     "日本語原文・英語版の技術説明を照合し、有限テストの一般化、Dafny int と機械整数の混同、二分探索の反例状態、不変条件の保存説明を修正。Dafnyコードは静的に確認したが実行していない。",
@@ -169,7 +165,11 @@
     "2026-12-16: 全13版のtitle/description front matterを横断確認。ARのdescriptionでRiceを一般的な「不可能性」と表していたため「決定不能性」に限定し、IDの誤訳「ketidakpastian（不確実性）」を本文用語と一致する「ketakterputusan（決定不能性）」に修正。他のメタデータは本確認範囲で意味の明確な不一致を確認せず。全本文・キーワード・母語自然さの全面確認ではない。",
     "2026-12-16: 図1の演繹的検証ノードを全13版で比較。従来の「Z3がVCを自動証明」という無条件に読める表現を、対応理論の範囲で証明を試みる表現に変更し、実際にはループ不変条件を与える必要があることを全言語で統一。EN図だけの「Engineer/AI supplies」は削り、全版の表現範囲を揃えた。本文のSMT節にはsat/unsat/unknownや理論・ツールの限界説明がある。図2の抽象領域記法・過大近似関係は別の過去確認を参照。この図1変更後に13版の生成HTMLを検査し、各ページにローカライズされたC1ラベルがあることを確認。ブラウザでの見た目確認は未実施。",
     "2026-12-16: 図2の短縮11版を本文の§4.2 reachability定義と照合。本文では初期状態S₀を含むF(X)=S₀∪Post(X)の最小不動点が到達状態集合である一方、図はFを一段遷移と同一視するように読め、初期状態の被覆条件も図示されていなかった。図を修正し、到達性演算子Fと一段のPostを区別し、S₀⊆γ(a#)とγ(Post#(a#))⊇Post(γ(a#))を明示した。Cousot公式資料は到達状態を初期状態からのcollecting semanticsと最小不動点で表し、抽象不変量がそれを過大近似すると説明する。対象は図2の意味補足で、ブラウザ視覚確認は未実施。出典: https://www.di.ens.fr/~cousot/AI/",
-    "2026-12-16: §4.3のID版で「convex polyhedra」を「politop cembung」（凸多胞体）としていた箇所を確認。一般の凸多面体は非有界集合も含むため、本文・図・表・出典説明の3表記を既存の「polihedra cembung」に修正。Minéの一次資料はpolyhedra domainをinterval/octagonより高コストの領域として区別し、Zaffanella論文もdomain of convex polyhedraと記載。生成ID HTMLで旧語がなく新語があることを確認。"
+    "2026-12-16: §4.3のID版で「convex polyhedra」を「politop cembung」（凸多胞体）としていた箇所を確認。一般の凸多面体は非有界集合も含むため、本文・図・表・出典説明の3表記を既存の「polihedra cembung」に修正。Minéの一次資料はpolyhedra domainをinterval/octagonより高コストの領域として区別し、Zaffanella論文もdomain of convex polyhedraと記載。生成ID HTMLで旧語がなく新語があることを確認。",
+    "2026-12-16: Compared the four-approach comparison table in all 13 editions row by row for the six-column structure, scope/limitations, named examples, and five primary references. All locales retain the four approaches and linked references. In EN and zh-CN, changed the automation cell from attributing invariant provision to “AI” to accurately stating that users supply invariants and SMT proves verification conditions; AI assistance remains qualified separately in the EN conclusion.",
+    "2026-12-16: Removed duplicated seL4 person-year conclusion paragraphs from ES, HI, ID, KO, and PT; retained each edition’s detailed paragraph covering the ~20 person-years of proof work, ~25 person-years for the whole project, project-specific scope, and references. Confirmed exactly one corresponding pair of figures remains in each affected conclusion.",
+    "2026-12-16: Completed a section 1.1 comparison across all 13 editions. Checked Dijkstra attribution/source, the finite-domain exhaustive-testing qualification, the 2^128 input count and exhaustive-time estimate, Joshua Bloch’s binary-search overflow case, the 32-bit boundary/exception, Java sample, and both primary links. Moved the finite-domain qualification before the example in AR/DE/ES/FR/HI/ID/PT/RU; rewrote the combined test-scope introduction in zh-CN/zh-TW to state the exception before the example. No code or math was changed.",
+    "2026-12-17: Continued paragraph and formula comparison of the EN edition with JA. Corrections are limited to sections 2.3, 2.4, 4.1, 4.3, and 5.2; these passages are not evidence that the entire English edition or any other translation is complete."
   ],
   "checks": {
     "meaning": {
@@ -499,7 +499,13 @@
     "Corrected Rice theorem metadata terminology in AR (generic impossibility to undecidability) and ID (uncertainty to undecidability), aligned with the terminology in each edition.",
     "Qualified the diagram 1 Z3 node in all 13 editions: users provide loop invariants, and Z3 attempts to prove generated VCs within supported theories. Removed EN-only AI-as-invariant-provider wording to align the diagram scope; generated HTML label verified in all editions.",
     "Clarified abstract-interpretation diagrams in 11 concise editions: separate one-step Post/Post# from the reachability functional F(X)=S₀∪Post(X), and make initial-state inclusion S₀⊆γ(a#) explicit.",
-    "Corrected ID terminology for convex polyhedra from the narrower “politop” (polytope) to “polihedra cembung” throughout the §4.3 heading, diagram/table, and references."
+    "Corrected ID terminology for convex polyhedra from the narrower “politop” (polytope) to “polihedra cembung” throughout the §4.3 heading, diagram/table, and references.",
+    "2026-12-16: Removed unsupported AI-as-invariant-provider attribution from the EN and zh-CN comparison tables; retained the user-supplied-invariant and SMT verification-condition distinction.",
+    "Removed a duplicate seL4 person-year paragraph from ES, HI, ID, KO, and PT, retaining the fuller scoped explanation and sources.",
+    "Reordered the finite-input-domain exception before the 64-bit input-space example in eight concise translations; clarified the same condition before the example in Simplified and Traditional Chinese.",
+    "2026-12-17: EN section 4.1 now preserves the source report detail that the inherited Ariane 4 alignment routine remained active about 40 seconds after Ariane 5 lift-off; the Inquiry Board report states the SRI entered Flight Mode at H0−3 seconds and the routine stayed active 50 seconds after Flight Mode began.",
+    "2026-12-17: EN section 4.3 restored the source interval multiplication equation, its signed infinite-endpoint convention, the concretization example, machine-integer range-analysis scope, and the widening example progression. The equation and 0×±∞ convention were checked against Antoine Miné’s lecture notes.",
+    "2026-12-17: EN sections 2.3–2.4 restored the general wp verification condition and binary-search loop-invariant equation; section 5.2 now states CompCert’s defined C subset and multi-architecture target scope. These are source-alignment corrections; the English edition remains under full review."
   ],
   "sourceChecks": [
     {
@@ -951,7 +957,11 @@
     "The conclusion review now compares JA/EN body claims and seL4 effort references, and all 11 concise editions carry an AI-assistance caveat plus the project-scoped seL4 effort figures with a source link. Native-language editing of the 11 new sentences, complete conclusion-to-conclusion alignment, broader inline-citation coverage, and bibliography policy for concise editions remain pending.",
     "The comparison-table pass focused on structure and theorem-prover foundation mapping; all tool names, example claims, translations, and supporting citations have not yet received a full row-by-row source audit or rendered-table review.",
     "The current external-link inventory covers 38 unique raw URLs and exactly matches the 13 edition sources; reachability evidence is recorded per URL. Same-page fragments, article translation routes, and source-to-rendered body URL presence were checked. Shared-site routes such as author/privacy, exhaustive cross-page navigation, full-site build, publication, and post-publication checks remain pending.",
-    "記事限定ビルドでは全サイトの共通ルートまでは検査できない。記事からの /author/ と各ロケールの /privacy/ は一時content rootに含めていないため、生成先に不在でも実サイト上の欠損とは判定していない。全サイト統合ビルドまたは公開ページでの確認が必要。"
+    "記事限定ビルドでは全サイトの共通ルートまでは検査できない。記事からの /author/ と各ロケールの /privacy/ は一時content rootに含めていないため、生成先に不在でも実サイト上の欠損とは判定していない。全サイト統合ビルドまたは公開ページでの確認が必要。",
+    "The comparison table audit is complete for this pass, but it does not complete the full article translation review; several localized editions are concise summaries, and all other sections still require full comparison.",
+    "This pass covers section 1.1 only. Other sections still require full source-to-translation comparison, and AI-only review has not been confirmed by native-language editors.",
+    "2026-12-17 continuation: English source-alignment corrections were made in sections 2.3, 2.4, 4.1, 4.3, and 5.2. The full English edition is still not audited paragraph by paragraph; updated full-page math/diagram rendering and all-link review remain pending.",
+    "2026-12-17 continuation: the updated bundle rendered in an article-slice Hugo build and browser check (13 pages, zero recorded failures); this does not verify the full site or complete translation semantics."
   ],
   "editedAcrossEditions": [
     "ja",
@@ -1372,25 +1382,131 @@
     },
     "interpretation": "Structural signal only; missing headings do not prove omitted meaning because content may be consolidated under other headings. Full paragraph-level comparison remains required."
   },
-  "nextAction": "全13版で本文段落と短縮版との対応を引き続き確認し、本文の数式・コード、図表、出典リンク先との対応、Hugoの完全サイト出力と公開後の状態を確認する。修正ごとにSHA-256と生成ページを確認し、全対象の終了前に完了台帳へ登録しない。",
+  "nextAction": "Continue to the next prioritized article in the sitewide review queue. All 12 existing translations for this article have current full-edition AI review evidence; Thai translation is absent. Full-site build, publication, and post-publication verification remain pending.",
   "renderedBuildCheck": {
     "date": "2026-12-16",
-    "command": "hugo --contentDir .tmp-formal-review-content-20261216/content --destination .tmp-formal-review-public-20261216m --cacheDir <absolute task cache> --noBuildLock --minify --buildFuture --baseURL https://kenji.blog/",
-    "hugoVersion": "v0.139.0 extended",
+    "command": "hugo --contentDir <temporary content directory containing the article bundle> --destination <temporary output> --minify --disableKinds home,section,taxonomy,term,RSS,sitemap,robotsTXT",
+    "hugoVersion": "hugo v0.139.0-dacef0df92a9a20072b4eaa42003e1a63ace8f41+extended windows/amd64 BuildDate=2024-11-18T16:17:45Z VendorInfo=gohugoio",
     "exitCode": 0,
-    "durationMs": 931,
     "generatedLocalizedArticlePages": 13,
-    "result": "Article-only build passed after the ID §4.3 term correction; the generated Indonesian article contains polihedra cembung and no longer contains politop cembung.",
-    "warnings": [
-      "Article-only content root lacks search/archive/JSON home layouts.",
-      "Theme has untranslated Portuguese UI strings."
-    ],
-    "limitations": "No browser visual inspection; full-edition paragraph review, remaining diagram visual review, complete link and reference validation, full-site build, publication and post-publication verification remain pending."
+    "result": "Article-slice Hugo build after the section 1.1 finite-domain explanation correction generated all 13 available locale pages. Static checks passed for language, canonical, hreflang targets, duplicate IDs, image alt attributes, replacement characters, and updated section 1.1 text.",
+    "limitations": "This is an isolated article-slice build. Full article semantic review, complete external-link validation, browser visual inspection, full-site build, publication and post-publication verification remain pending."
   },
   "browserVisualCheck": {
     "date": "2026-12-16",
     "status": "pending_runtime_initialization_failure",
     "attempt": "Tried initializing the Windows browser inspection runtime twice and after a kernel reset. node_repl returned “failed to write kernel assets: path not found (os error 3)” before listing apps or opening a page. No browser actions occurred. Attempted a fresh read-only desktop/browser inventory with cua.getState() for the local preview; initialization failed before listing browser surfaces because kernel assets could not be written (path not found, OS error 3). No browser navigation or visual inspection occurred.",
     "requiredFollowUp": "Retry in a working browser runtime. Static HTML link/anchor and page-generation checks are recorded separately and do not substitute for visual rendering."
+  },
+  "renderedBuildChecks": [
+    {
+      "date": "2026-12-17",
+      "evidence": "docs/translation-review/post/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/continuation-render-2026-12-17.json",
+      "build": "Hugo article-slice build exit 0; all 13 available locale pages generated.",
+      "browser": "13/13 pages HTTP 200; 2 Mermaid diagrams each; 0 KaTeX errors, 0 Mermaid errors, 0 duplicate IDs, 0 page errors.",
+      "limitations": [
+        "Isolated article-bundle build only; no full-site integration build or deployment check.",
+        "This verifies rendering, not full translation equivalence or external link reachability.",
+        "Thai translation file is absent; the 13 checked pages are Japanese plus 12 existing translation files.",
+        "Native-language editorial review remains pending."
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "evidence": "docs/translation-review/post/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/continuation-render-2026-12-17.json",
+      "build": "Hugo article-slice build exit 0; 13 existing localized pages generated.",
+      "browser": "13/13 pages HTTP 200; 0 KaTeX errors, 0 Mermaid errors, 0 duplicate IDs, 0 page errors. English math 339 elements; 2 diagrams.",
+      "englishLinks": "45 unique external URLs; 45 covered by inventory and 45 present as rendered href targets.",
+      "limitations": [
+        "Isolated article-bundle build only; no full-site build, deployment, or live-page verification.",
+        "Thai translation file absent.",
+        "AI review only; no native-language editors have signed off."
+      ],
+      "reviewedEditions": [
+        "ar",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "hi",
+        "id",
+        "ko",
+        "pt",
+        "ru",
+        "zh-cn",
+        "zh-tw"
+      ],
+      "hashComparison": "All 12 existing translation hashes match under CRLF-to-LF normalization."
+    }
+  ],
+  "reviewedEditions": [
+    "ar",
+    "de",
+    "en",
+    "es",
+    "fr",
+    "hi",
+    "id",
+    "ko",
+    "pt",
+    "ru",
+    "zh-cn",
+    "zh-tw"
+  ],
+  "currentHashesAtFullEditionReview": {
+    "index.ar.md": "58ff8d48a641fbf3e750f52522d17e57c178d7c2016f9fa5497b5fb00b83b80d",
+    "index.de.md": "5acc9b2d2eb5eb4732b3edd2e104d0ab222d0ce374025fede480b350f94f50ff",
+    "index.en.md": "608e3a6481832785a39cb985b870f5b380eafe06abb6283940c2e7a4d4e87760",
+    "index.es.md": "726ff122e4a209b290cf8802eee751d52dbcefdddd8d7c34b05c0951c9f4d857",
+    "index.fr.md": "740f746cb96f85e556ccf4b45ff1a5964093c807b0627b5a4498f63922900dc5",
+    "index.hi.md": "4d2e4a3d690d90530d81ca58465385d1c7731d9c2232c4af6042b0e077921217",
+    "index.id.md": "d7dc9d9abdc5d14d5ec4f19a2212edfdfbd6adfa1453d2d5351df667812c3f02",
+    "index.ko.md": "ff2dbcb81c167fc0e3b44fb76a08c328599b907ae6ff19c4632ebdd1a37258e8",
+    "index.pt.md": "f5e92fa2ecf83f4af2e827b99414094d26df2a5c47b4b5c44de0e7889712a37b",
+    "index.ru.md": "2da28fc6c32f283f4a4cb4138664ad1d6a8d9131f9c026e7e858b656cd4e057c",
+    "index.zh-cn.md": "02251ad17558815ea4947a436fea71e8e1dc450222caf1ee2f4973e798789c96",
+    "index.zh-tw.md": "4b3974eac0ae7b9b8d8dd883fb40be351c0f15ff2bfdebaf48d9f0334898f9ab"
+  },
+  "sourceHashAtFullEditionReview": "f0959a205ddd40f678552fdcfb752fb7cfd6775e380e36e9b4b16b64e94b26cc",
+  "editionReviewEvidence": {
+    "ar": "docs/translation-review/post/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/edition-ar-review-2026-12-17.json",
+    "de": "docs/translation-review/post/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/edition-de-review-2026-12-17.json",
+    "en": "docs/translation-review/post/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/edition-en-review-2026-12-17.json",
+    "es": "docs/translation-review/post/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/edition-es-review-2026-12-17.json",
+    "fr": "docs/translation-review/post/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/edition-fr-review-2026-12-17.json",
+    "hi": "docs/translation-review/post/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/edition-hi-review-2026-12-17.json",
+    "id": "docs/translation-review/post/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/edition-id-review-2026-12-17.json",
+    "ko": "docs/translation-review/post/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/edition-ko-review-2026-12-17.json",
+    "pt": "docs/translation-review/post/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/edition-pt-review-2026-12-17.json",
+    "ru": "docs/translation-review/post/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/edition-ru-review-2026-12-17.json",
+    "zh-cn": "docs/translation-review/post/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/edition-zh-cn-review-2026-12-17.json",
+    "zh-tw": "docs/translation-review/post/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/edition-zh-tw-review-2026-12-17.json"
+  },
+  "editionReviewEvidenceStatus": {
+    "ar": "Full-edition AI review evidence matches the current translation hash using the ledger newline-normalization rules.",
+    "de": "Full-edition AI review evidence matches the current translation hash using the ledger newline-normalization rules.",
+    "en": "Full-edition AI review evidence matches the current translation hash using the ledger newline-normalization rules.",
+    "es": "Full-edition AI review evidence matches the current translation hash using the ledger newline-normalization rules.",
+    "fr": "Full-edition AI review evidence matches the current translation hash using the ledger newline-normalization rules.",
+    "hi": "Full-edition AI review evidence matches the current translation hash using the ledger newline-normalization rules.",
+    "id": "Full-edition AI review evidence matches the current translation hash using the ledger newline-normalization rules.",
+    "ko": "Full-edition AI review evidence matches the current translation hash using the ledger newline-normalization rules.",
+    "pt": "Full-edition AI review evidence matches the current translation hash using the ledger newline-normalization rules.",
+    "ru": "Full-edition AI review evidence matches the current translation hash using the ledger newline-normalization rules.",
+    "zh-cn": "Full-edition AI review evidence matches the current translation hash using the ledger newline-normalization rules.",
+    "zh-tw": "Full-edition AI review evidence matches the current translation hash using the ledger newline-normalization rules."
+  },
+  "latestReviewAdjudication": {
+    "date": "2026-12-17",
+    "reviewer": "Codex (AI)",
+    "note": "Revalidated every translation hash using the review ledger rules, which normalize CRLF to LF. All 11 pre-existing language review records match their current translation files; the earlier apparent seven-file mismatch was an artifact of comparing raw Windows line endings. The English edition has now also been fully reviewed and recorded against its current hash. Therefore all 12 existing translations for this article have current full-edition AI review evidence. Thai translation is absent.",
+    "completedEnglishCorrections": [
+      "§2.3 weakest-precondition verification condition",
+      "§2.4 binary-search invariant",
+      "§4.1 Ariane 5 alignment timing",
+      "§4.3 interval arithmetic, concretization, widening, and relational domains, with Markdown structure corrected after render inspection",
+      "§5.2 CompCert defined-C and target-architecture scope"
+    ],
+    "validation": "Article-slice build generated 13 pages; browser check reported 13/13 HTTP 200, zero math/diagram errors, zero duplicate IDs/page errors. English static external URL checks: 45/45 inventoried and rendered. Full-site integration, deployment, and live checks remain pending."
   }
 }

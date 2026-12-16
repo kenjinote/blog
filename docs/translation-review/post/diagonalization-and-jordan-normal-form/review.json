@@ -1,0 +1,540 @@
+{
+  "version": 1,
+  "article": "post/diagonalization-and-jordan-normal-form",
+  "source": "post/diagonalization-and-jordan-normal-form/index.md",
+  "sourceHash": "818baf81e3a9c604f899621d1c22c8ad555d24efbb065089b9f47325da37a515",
+  "reviewedAt": "2026-12-12",
+  "reviewer": "Codex (AI)",
+  "reviewKind": "ai",
+  "reviews": {
+    "post/diagonalization-and-jordan-normal-form/index.en.md": {
+      "source": "post/diagonalization-and-jordan-normal-form/index.md",
+      "sourceHash": "818baf81e3a9c604f899621d1c22c8ad555d24efbb065089b9f47325da37a515",
+      "translationHash": "8c8975978e5e837ffaff9c826b4ac04b2ab77e752be5ecbf9fd82ea0756b76f1",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translation against the Japanese source, including diagonalization criteria and worked eigenvalue/eigenvector examples, generalized eigenvectors and Jordan chains, matrix exponentials, Cayley–Hamilton/minimal-polynomial criteria, SVD, Markov and dynamical systems, quantum mechanics, control theory and numerical computation. Corrected field assumptions and overstatements in the source and this edition."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the translated terminology for similarity and basis change, eigenvalue and eigenvector, algebraic/geometric multiplicity, defective matrix, Jordan block and generalized eigenvector, characteristic/minimal polynomial, unitary/orthogonal, SVD, controllability, observability and Schur decomposition. AI language review; native-speaker proof is not recorded."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the 3x3 worked matrix: characteristic polynomial -(lambda-2)^2(lambda-9), the two independent eigenvectors for lambda=2 and one for lambda=9 satisfy the equations and yield the stated diagonal form. Checked the 2x2 defective example, generalized eigenvector chain, Jordan-block exponential, matrix exponential identities, minimal-polynomial criterion over a splitting field, SVD dimensions and field-dependent unitary/orthogonal wording, and the displayed LTI state-space equations. The English and Simplified Chinese editions include one additional explanatory minimal-polynomial equation; it is equivalent and correct."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the complete Python/SciPy example and ran Python AST syntax parsing on the source and these three editions. Clarified that the input matrix has real entries and that output=complex returns unitary Z and upper-triangular T; corrected the numerical Schur explanation. The example was not executed, and NumPy/SciPy runtime behavior was not tested."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked all internal post links in this edition: 3 unique target bundles exist and each has this language edition. Same-locale route targets are available. External HTTP requests and heading-fragment resolution were not probed."
+        }
+      },
+      "summary": "Full AI comparison of post/diagonalization-and-jordan-normal-form/index.en.md with the current Japanese source. All prose sections, formulas, worked examples, Python code, Mermaid topology and localized internal links were inspected; corrections and exact normalized file hashes are recorded.",
+      "limitations": [
+        "Reviewer is Codex (AI); native-language proofreading remains outstanding.",
+        "The Python example was syntax-parsed but not executed; numerical output was not checked.",
+        "Mermaid source structure was retained and Hugo emitted two diagram containers; browser-side rendering was not checked.",
+        "Internal links were checked against repository bundles and locale files; external requests and fragment targets were not independently probed.",
+        "The isolated Hugo build omits whole-site Search, Archives and JSON-home layouts and reports missing Portuguese theme strings. Full-site build, publication and post-publication checks remain outstanding.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/diagonalization-and-jordan-normal-form/index.es.md": {
+      "source": "post/diagonalization-and-jordan-normal-form/index.md",
+      "sourceHash": "818baf81e3a9c604f899621d1c22c8ad555d24efbb065089b9f47325da37a515",
+      "translationHash": "110810ec2532d4108cdfc9a860559872c6dcd421ab3c67467e1f8e2857ddd838",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translation against the Japanese source, including diagonalization criteria and worked eigenvalue/eigenvector examples, generalized eigenvectors and Jordan chains, matrix exponentials, Cayley–Hamilton/minimal-polynomial criteria, SVD, Markov and dynamical systems, quantum mechanics, control theory and numerical computation. Corrected field assumptions and overstatements in the source and this edition."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the translated terminology for similarity and basis change, eigenvalue and eigenvector, algebraic/geometric multiplicity, defective matrix, Jordan block and generalized eigenvector, characteristic/minimal polynomial, unitary/orthogonal, SVD, controllability, observability and Schur decomposition. AI language review; native-speaker proof is not recorded."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the 3x3 worked matrix: characteristic polynomial -(lambda-2)^2(lambda-9), the two independent eigenvectors for lambda=2 and one for lambda=9 satisfy the equations and yield the stated diagonal form. Checked the 2x2 defective example, generalized eigenvector chain, Jordan-block exponential, matrix exponential identities, minimal-polynomial criterion over a splitting field, SVD dimensions and field-dependent unitary/orthogonal wording, and the displayed LTI state-space equations. The English and Simplified Chinese editions include one additional explanatory minimal-polynomial equation; it is equivalent and correct."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the complete Python/SciPy example and ran Python AST syntax parsing on the source and these three editions. Clarified that the input matrix has real entries and that output=complex returns unitary Z and upper-triangular T; corrected the numerical Schur explanation. The example was not executed, and NumPy/SciPy runtime behavior was not tested."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked all internal post links in this edition: 2 unique target bundles exist and each has this language edition. Same-locale route targets are available. External HTTP requests and heading-fragment resolution were not probed."
+        }
+      },
+      "summary": "Full AI comparison of post/diagonalization-and-jordan-normal-form/index.es.md with the current Japanese source. All prose sections, formulas, worked examples, Python code, Mermaid topology and localized internal links were inspected; corrections and exact normalized file hashes are recorded.",
+      "limitations": [
+        "Reviewer is Codex (AI); native-language proofreading remains outstanding.",
+        "The Python example was syntax-parsed but not executed; numerical output was not checked.",
+        "Mermaid source structure was retained and Hugo emitted two diagram containers; browser-side rendering was not checked.",
+        "Internal links were checked against repository bundles and locale files; external requests and fragment targets were not independently probed.",
+        "The isolated Hugo build omits whole-site Search, Archives and JSON-home layouts and reports missing Portuguese theme strings. Full-site build, publication and post-publication checks remain outstanding.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/diagonalization-and-jordan-normal-form/index.zh-cn.md": {
+      "source": "post/diagonalization-and-jordan-normal-form/index.md",
+      "sourceHash": "818baf81e3a9c604f899621d1c22c8ad555d24efbb065089b9f47325da37a515",
+      "translationHash": "8b8ad85ff06c3e2265300161ea7dabc7f12d48d48b2d06473ba8ec1eed2aed32",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translation against the Japanese source, including diagonalization criteria and worked eigenvalue/eigenvector examples, generalized eigenvectors and Jordan chains, matrix exponentials, Cayley–Hamilton/minimal-polynomial criteria, SVD, Markov and dynamical systems, quantum mechanics, control theory and numerical computation. Corrected field assumptions and overstatements in the source and this edition."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the translated terminology for similarity and basis change, eigenvalue and eigenvector, algebraic/geometric multiplicity, defective matrix, Jordan block and generalized eigenvector, characteristic/minimal polynomial, unitary/orthogonal, SVD, controllability, observability and Schur decomposition. AI language review; native-speaker proof is not recorded."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the 3x3 worked matrix: characteristic polynomial -(lambda-2)^2(lambda-9), the two independent eigenvectors for lambda=2 and one for lambda=9 satisfy the equations and yield the stated diagonal form. Checked the 2x2 defective example, generalized eigenvector chain, Jordan-block exponential, matrix exponential identities, minimal-polynomial criterion over a splitting field, SVD dimensions and field-dependent unitary/orthogonal wording, and the displayed LTI state-space equations. The English and Simplified Chinese editions include one additional explanatory minimal-polynomial equation; it is equivalent and correct."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the complete Python/SciPy example and ran Python AST syntax parsing on the source and these three editions. Clarified that the input matrix has real entries and that output=complex returns unitary Z and upper-triangular T; corrected the numerical Schur explanation. The example was not executed, and NumPy/SciPy runtime behavior was not tested."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked all internal post links in this edition: 4 unique target bundles exist and each has this language edition. Same-locale route targets are available. External HTTP requests and heading-fragment resolution were not probed."
+        }
+      },
+      "summary": "Full AI comparison of post/diagonalization-and-jordan-normal-form/index.zh-cn.md with the current Japanese source. All prose sections, formulas, worked examples, Python code, Mermaid topology and localized internal links were inspected; corrections and exact normalized file hashes are recorded.",
+      "limitations": [
+        "Reviewer is Codex (AI); native-language proofreading remains outstanding.",
+        "The Python example was syntax-parsed but not executed; numerical output was not checked.",
+        "Mermaid source structure was retained and Hugo emitted two diagram containers; browser-side rendering was not checked.",
+        "Internal links were checked against repository bundles and locale files; external requests and fragment targets were not independently probed.",
+        "The isolated Hugo build omits whole-site Search, Archives and JSON-home layouts and reports missing Portuguese theme strings. Full-site build, publication and post-publication checks remain outstanding.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/diagonalization-and-jordan-normal-form/index.de.md": {
+      "source": "post/diagonalization-and-jordan-normal-form/index.md",
+      "sourceHash": "818baf81e3a9c604f899621d1c22c8ad555d24efbb065089b9f47325da37a515",
+      "translationHash": "b6a9b6bcdc897e0cf7b72b573080424d2ea68d6a161ef2c578a425580bfac1ae",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the completed German article with the Japanese source and the complete English edition, including the diagonalization example, defective 2x2 matrix, generalized eigenvectors/Jordan chain, matrix exponential, minimal-polynomial criterion, SVD, Markov behavior, quantum mechanics, control theory and Schur example. Restored omitted sections and formulas, and corrected the shared mathematical overstatements."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked German terms for Eigenwert, Eigenvektor, algebraische/geometrische Vielfachheit, defekte Matrix, Jordankette, verallgemeinerter Eigenvektor, Minimalpolynom, unitär/orthogonal, Steuerbarkeit/Beobachtbarkeit and Schur-Zerlegung. AI language review; native-speaker proofreading is not recorded."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified the characteristic polynomial and eigenvectors for the 3x3 example, eigenspace dimension of the defective 2x2 example, generalized eigenvector chain, Jordan-block exponential, minimal-polynomial condition over a splitting field, SVD dimensions, matrix-power relation and LTI equations. The German edition has 19 display blocks versus 20 in Japanese because it does not repeat the same 2x2 matrix display a second time; the matrix and its derivation are present and correct."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the Python/SciPy listing and ran Python AST syntax parsing. Clarified real-valued input and complex Schur output: Z is unitary and T upper triangular. The sample was not executed and runtime output was not verified."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked all internal links in the German edition; each distinct target article bundle has an index.de.md translation. External HTTP responses and heading fragments were not probed."
+        }
+      },
+      "summary": "Full AI review of the completed German edition against the current Japanese source. Exact normalized source and translation hashes are recorded after restoring the omitted material.",
+      "limitations": [
+        "Reviewer is Codex (AI); German native-speaker proofreading remains outstanding.",
+        "Python/SciPy code was syntax-parsed but not executed.",
+        "Mermaid structure was checked in the source and Hugo output, but the diagrams were not browser-rendered.",
+        "External HTTP targets and heading fragments were not independently probed.",
+        "Full-site build, publication and post-publication checks remain outstanding.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/diagonalization-and-jordan-normal-form/index.fr.md": {
+      "source": "post/diagonalization-and-jordan-normal-form/index.md",
+      "sourceHash": "818baf81e3a9c604f899621d1c22c8ad555d24efbb065089b9f47325da37a515",
+      "translationHash": "9f6d26978fa6ee0226ad0f4ce7870c640a65469814fe846a694e0e371ee816eb",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the completed French article against the Japanese source and complete English edition, including diagonalization, both worked examples, Jordan chains and derivation, matrix exponential, minimal polynomial, SVD, Markov/dynamical systems, quantum mechanics, control theory and Python/Schur computation. Restored omitted sections and corrected the same mathematical overstatements."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked French terms for valeurs/vecteurs propres, multiplicités algébrique/géométrique, matrice défective, forme/bloc/chaîne de Jordan, polynôme minimal, unitaire/orthogonal, contrôlabilité, observabilité and décomposition de Schur. AI language review; native-speaker proof is not recorded."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the 3x3 characteristic polynomial and eigenvectors, the defective 2x2 eigenspace, generalized eigenvector chain, Jordan-block exponential, minimal-polynomial criterion over a splitting field, SVD dimensions, matrix-power formula and LTI equations. This edition has 19 display blocks rather than 20 because it does not repeat the same 2x2 B matrix display in the Jordan derivation section; the matrix and derivation are present and correct."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the Python/SciPy code and ran Python AST syntax parsing. Clarified the real-valued input matrix and complex Schur output; for output=complex, Z is unitary and T upper triangular. The example was not run."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked all internal French post links; each target bundle has an index.fr.md translation. External HTTP responses and heading fragments were not independently probed."
+        }
+      },
+      "summary": "Full AI review of the completed French edition against the current Japanese source, with exact normalized file hashes recorded.",
+      "limitations": [
+        "Reviewer is Codex (AI); native French proofreading remains outstanding.",
+        "The Python/SciPy example was syntax-parsed but not executed.",
+        "Mermaid source was checked and Hugo emitted diagram containers, but browser-side rendering was not verified.",
+        "External requests and heading-fragment targets were not independently probed.",
+        "Full-site build, publication and post-publication checks remain outstanding.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/diagonalization-and-jordan-normal-form/index.pt.md": {
+      "source": "post/diagonalization-and-jordan-normal-form/index.md",
+      "sourceHash": "818baf81e3a9c604f899621d1c22c8ad555d24efbb065089b9f47325da37a515",
+      "translationHash": "bea25f4c2a87798e539cc889fac8e25ce4505417a10461df986bf54d90404cdb",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Portuguese edition against the Japanese source and complete English edition, including the diagonalization calculation, defective matrix, Jordan blocks and chains, matrix exponential, minimal polynomial, SVD, Markov processes, quantum mechanics, control theory and numerical example. Restored omitted sections and corrected overstatements."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Portuguese terminology for autovalores/autovetores, multiplicidade algébrica/geométrica, matriz defectiva, cadeia de Jordan, polinômio mínimo, unitária/ortogonal, controlabilidade, observabilidade and decomposição de Schur. AI language review; native-speaker proofreading is not recorded."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified the 3x3 characteristic polynomial and eigenvectors, defective 2x2 eigenspace, Jordan-chain relations, matrix exponential and Jordan block formula, minimal-polynomial criterion over a splitting field, SVD dimensions, matrix-power identity and LTI equations. The Portuguese edition uses inline notation for the eigenspace calculation and does not repeat the 2x2 matrix display; the equivalent content is present."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the Python/SciPy listing and ran Python AST syntax parsing. Clarified real-valued input and complex Schur output: Z is unitary and T is upper triangular. The example was not executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked all internal Portuguese post links; each distinct target bundle has an index.pt.md translation. External HTTP responses and heading fragments were not independently probed."
+        }
+      },
+      "summary": "Full AI review of the completed Portuguese edition against the current Japanese source; exact normalized version hashes are recorded.",
+      "limitations": [
+        "Reviewer is Codex (AI); native Portuguese proofreading remains outstanding.",
+        "Python/SciPy code was syntax-parsed but not executed.",
+        "Mermaid structures were checked and rendered into Hugo diagram containers, but browser-side rendering was not verified.",
+        "External HTTP responses and heading fragments were not independently probed.",
+        "Full-site build, publication and post-publication checks remain outstanding.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/diagonalization-and-jordan-normal-form/index.ar.md": {
+      "source": "post/diagonalization-and-jordan-normal-form/index.md",
+      "sourceHash": "818baf81e3a9c604f899621d1c22c8ad555d24efbb065089b9f47325da37a515",
+      "translationHash": "d7ea53e8883ac08a76f336f8884181776a2cab42c608f53d452d1bee54bdaf78",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the now-complete edition section by section with the current Japanese source and the complete English edition: basis change and diagonalization criterion, worked 3x3 eigenvalue/eigenvector calculation, defective 2x2 example, Jordan form and chain, matrix exponential, Cayley–Hamilton/minimal polynomial, SVD, discrete dynamics/PageRank, quantum mechanics, LTI control and the SciPy example. Restored the omitted material and corrected field assumptions and mathematical overstatements."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked locale terminology for القيم والمتجهات الذاتية، التعدد الجبري والهندسي، المتجهات الذاتية المعممة، كتل وسلاسل جوردان، كثير الحدود الأدنى، الوحدوية/التعامد، قابلية التحكم والملاحظة، وتحليل Schur. AI language review only; native-speaker proofreading is not recorded."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the determinant factorization -(lambda-2)^2(lambda-9), the three displayed eigenvectors and diagonal form, geometric multiplicity of the defective matrix, generalized eigenvector equations/Jordan chain, Jordan-block exponential, diagonalizability criterion over a splitting field, exponent/largest Jordan-block relationship, rectangular SVD factors, matrix-power identity and state-space equations. Equivalent inline calculations and avoiding repeated displays were accepted where no mathematical content was lost."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the Python/SciPy example against the source; Python AST syntax parsing passed for the Japanese source and all 12 translations. The real input matrix and complex Schur convention (unitary Z, upper-triangular T) are described correctly. The example was not executed; runtime output is unverified."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked localized internal Markdown routes in the article against same-locale content files; all resolved. External HTTP responses and heading fragments were not independently probed."
+        }
+      },
+      "summary": "Full AI review of the completed edition against the current Japanese source; the exact normalized source and translation hashes are recorded.",
+      "limitations": [
+        "Reviewer is Codex (AI); native-speaker proofreading remains outstanding.",
+        "Python/SciPy example passed AST syntax parsing only and was not executed.",
+        "Mermaid source and generated containers were checked, but browser-side diagram rendering was not verified.",
+        "External HTTP targets and heading fragments were not independently probed.",
+        "Publication and post-publication checks remain outstanding.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/diagonalization-and-jordan-normal-form/index.hi.md": {
+      "source": "post/diagonalization-and-jordan-normal-form/index.md",
+      "sourceHash": "818baf81e3a9c604f899621d1c22c8ad555d24efbb065089b9f47325da37a515",
+      "translationHash": "0dd9b0e24a9ba81a67ed385b71966fd91783177bf78d8a475632d59245737d4a",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the now-complete edition section by section with the current Japanese source and the complete English edition: basis change and diagonalization criterion, worked 3x3 eigenvalue/eigenvector calculation, defective 2x2 example, Jordan form and chain, matrix exponential, Cayley–Hamilton/minimal polynomial, SVD, discrete dynamics/PageRank, quantum mechanics, LTI control and the SciPy example. Restored the omitted material and corrected field assumptions and mathematical overstatements."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked locale terminology for आइगेनमान और आइगेनवेक्टर, बीजीय/ज्यामितीय बहुलता, सामान्यीकृत आइगेनवेक्टर, जॉर्डन ब्लॉक/श्रृंखला, न्यूनतम बहुपद, यूनिटरी/ऑर्थोगोनल, नियंत्रणीयता/प्रेक्षणीयता और Schur अपघटन. AI language review only; native-speaker proofreading is not recorded."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the determinant factorization -(lambda-2)^2(lambda-9), the three displayed eigenvectors and diagonal form, geometric multiplicity of the defective matrix, generalized eigenvector equations/Jordan chain, Jordan-block exponential, diagonalizability criterion over a splitting field, exponent/largest Jordan-block relationship, rectangular SVD factors, matrix-power identity and state-space equations. Equivalent inline calculations and avoiding repeated displays were accepted where no mathematical content was lost."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the Python/SciPy example against the source; Python AST syntax parsing passed for the Japanese source and all 12 translations. The real input matrix and complex Schur convention (unitary Z, upper-triangular T) are described correctly. The example was not executed; runtime output is unverified."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked localized internal Markdown routes in the article against same-locale content files; all resolved. External HTTP responses and heading fragments were not independently probed."
+        }
+      },
+      "summary": "Full AI review of the completed edition against the current Japanese source; the exact normalized source and translation hashes are recorded.",
+      "limitations": [
+        "Reviewer is Codex (AI); native-speaker proofreading remains outstanding.",
+        "Python/SciPy example passed AST syntax parsing only and was not executed.",
+        "Mermaid source and generated containers were checked, but browser-side diagram rendering was not verified.",
+        "External HTTP targets and heading fragments were not independently probed.",
+        "Publication and post-publication checks remain outstanding.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/diagonalization-and-jordan-normal-form/index.id.md": {
+      "source": "post/diagonalization-and-jordan-normal-form/index.md",
+      "sourceHash": "818baf81e3a9c604f899621d1c22c8ad555d24efbb065089b9f47325da37a515",
+      "translationHash": "dd89bb52b0d2493a97a18aeca75ab39a1030133ab56f778f0f6fd10682bb21ce",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the now-complete edition section by section with the current Japanese source and the complete English edition: basis change and diagonalization criterion, worked 3x3 eigenvalue/eigenvector calculation, defective 2x2 example, Jordan form and chain, matrix exponential, Cayley–Hamilton/minimal polynomial, SVD, discrete dynamics/PageRank, quantum mechanics, LTI control and the SciPy example. Restored the omitted material and corrected field assumptions and mathematical overstatements."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked locale terminology for nilai dan vektor eigen, multiplisitas aljabar/geometrik, vektor eigen tergeneralisasi, blok/rantai Jordan, polinomial minimal, uniter/ortogonal, keterkendalian/keteramatan, serta dekomposisi Schur. AI language review only; native-speaker proofreading is not recorded."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the determinant factorization -(lambda-2)^2(lambda-9), the three displayed eigenvectors and diagonal form, geometric multiplicity of the defective matrix, generalized eigenvector equations/Jordan chain, Jordan-block exponential, diagonalizability criterion over a splitting field, exponent/largest Jordan-block relationship, rectangular SVD factors, matrix-power identity and state-space equations. Equivalent inline calculations and avoiding repeated displays were accepted where no mathematical content was lost."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the Python/SciPy example against the source; Python AST syntax parsing passed for the Japanese source and all 12 translations. The real input matrix and complex Schur convention (unitary Z, upper-triangular T) are described correctly. The example was not executed; runtime output is unverified."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked localized internal Markdown routes in the article against same-locale content files; all resolved. External HTTP responses and heading fragments were not independently probed."
+        }
+      },
+      "summary": "Full AI review of the completed edition against the current Japanese source; the exact normalized source and translation hashes are recorded.",
+      "limitations": [
+        "Reviewer is Codex (AI); native-speaker proofreading remains outstanding.",
+        "Python/SciPy example passed AST syntax parsing only and was not executed.",
+        "Mermaid source and generated containers were checked, but browser-side diagram rendering was not verified.",
+        "External HTTP targets and heading fragments were not independently probed.",
+        "Publication and post-publication checks remain outstanding.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/diagonalization-and-jordan-normal-form/index.ko.md": {
+      "source": "post/diagonalization-and-jordan-normal-form/index.md",
+      "sourceHash": "818baf81e3a9c604f899621d1c22c8ad555d24efbb065089b9f47325da37a515",
+      "translationHash": "4c596fd29c1876b1111cbdb3da3e9f05f6314f8d89ce5601387c71ffc9ecde69",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the now-complete edition section by section with the current Japanese source and the complete English edition: basis change and diagonalization criterion, worked 3x3 eigenvalue/eigenvector calculation, defective 2x2 example, Jordan form and chain, matrix exponential, Cayley–Hamilton/minimal polynomial, SVD, discrete dynamics/PageRank, quantum mechanics, LTI control and the SciPy example. Restored the omitted material and corrected field assumptions and mathematical overstatements."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked locale terminology for 고유값·고유벡터, 대수적·기하적 중복도, 일반화 고유벡터, 조르당 블록·사슬, 최소다항식, 유니터리·직교, 가제어성·가관측성, Schur 분해. AI language review only; native-speaker proofreading is not recorded."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the determinant factorization -(lambda-2)^2(lambda-9), the three displayed eigenvectors and diagonal form, geometric multiplicity of the defective matrix, generalized eigenvector equations/Jordan chain, Jordan-block exponential, diagonalizability criterion over a splitting field, exponent/largest Jordan-block relationship, rectangular SVD factors, matrix-power identity and state-space equations. Equivalent inline calculations and avoiding repeated displays were accepted where no mathematical content was lost."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the Python/SciPy example against the source; Python AST syntax parsing passed for the Japanese source and all 12 translations. The real input matrix and complex Schur convention (unitary Z, upper-triangular T) are described correctly. The example was not executed; runtime output is unverified."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked localized internal Markdown routes in the article against same-locale content files; all resolved. External HTTP responses and heading fragments were not independently probed."
+        }
+      },
+      "summary": "Full AI review of the completed edition against the current Japanese source; the exact normalized source and translation hashes are recorded.",
+      "limitations": [
+        "Reviewer is Codex (AI); native-speaker proofreading remains outstanding.",
+        "Python/SciPy example passed AST syntax parsing only and was not executed.",
+        "Mermaid source and generated containers were checked, but browser-side diagram rendering was not verified.",
+        "External HTTP targets and heading fragments were not independently probed.",
+        "Publication and post-publication checks remain outstanding.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/diagonalization-and-jordan-normal-form/index.ru.md": {
+      "source": "post/diagonalization-and-jordan-normal-form/index.md",
+      "sourceHash": "818baf81e3a9c604f899621d1c22c8ad555d24efbb065089b9f47325da37a515",
+      "translationHash": "0572966c8c6071c80495d2b1fdda118ad3851ea36de69e242ba5e06b8e38bb07",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the now-complete edition section by section with the current Japanese source and the complete English edition: basis change and diagonalization criterion, worked 3x3 eigenvalue/eigenvector calculation, defective 2x2 example, Jordan form and chain, matrix exponential, Cayley–Hamilton/minimal polynomial, SVD, discrete dynamics/PageRank, quantum mechanics, LTI control and the SciPy example. Restored the omitted material and corrected field assumptions and mathematical overstatements."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked locale terminology for собственные значения/векторы, алгебраическая и геометрическая кратности, присоединённые векторы, жордановы блоки/цепочки, минимальный многочлен, унитарность/ортогональность, управляемость/наблюдаемость и разложение Шура. AI language review only; native-speaker proofreading is not recorded."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the determinant factorization -(lambda-2)^2(lambda-9), the three displayed eigenvectors and diagonal form, geometric multiplicity of the defective matrix, generalized eigenvector equations/Jordan chain, Jordan-block exponential, diagonalizability criterion over a splitting field, exponent/largest Jordan-block relationship, rectangular SVD factors, matrix-power identity and state-space equations. Equivalent inline calculations and avoiding repeated displays were accepted where no mathematical content was lost."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the Python/SciPy example against the source; Python AST syntax parsing passed for the Japanese source and all 12 translations. The real input matrix and complex Schur convention (unitary Z, upper-triangular T) are described correctly. The example was not executed; runtime output is unverified."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked localized internal Markdown routes in the article against same-locale content files; all resolved. External HTTP responses and heading fragments were not independently probed."
+        }
+      },
+      "summary": "Full AI review of the completed edition against the current Japanese source; the exact normalized source and translation hashes are recorded.",
+      "limitations": [
+        "Reviewer is Codex (AI); native-speaker proofreading remains outstanding.",
+        "Python/SciPy example passed AST syntax parsing only and was not executed.",
+        "Mermaid source and generated containers were checked, but browser-side diagram rendering was not verified.",
+        "External HTTP targets and heading fragments were not independently probed.",
+        "Publication and post-publication checks remain outstanding.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/diagonalization-and-jordan-normal-form/index.zh-tw.md": {
+      "source": "post/diagonalization-and-jordan-normal-form/index.md",
+      "sourceHash": "818baf81e3a9c604f899621d1c22c8ad555d24efbb065089b9f47325da37a515",
+      "translationHash": "aa98332215c3b4d5c6e25f1da48eb66237b0f22a3fcc30244dfcbf3062752127",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the now-complete edition section by section with the current Japanese source and the complete English edition: basis change and diagonalization criterion, worked 3x3 eigenvalue/eigenvector calculation, defective 2x2 example, Jordan form and chain, matrix exponential, Cayley–Hamilton/minimal polynomial, SVD, discrete dynamics/PageRank, quantum mechanics, LTI control and the SciPy example. Restored the omitted material and corrected field assumptions and mathematical overstatements."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked locale terminology for 特徵值／特徵向量、代數／幾何重數、廣義特徵向量、喬丹區塊／鏈、最小多項式、酉／正交、可控性／可觀測性及 Schur 分解。 AI language review only; native-speaker proofreading is not recorded."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the determinant factorization -(lambda-2)^2(lambda-9), the three displayed eigenvectors and diagonal form, geometric multiplicity of the defective matrix, generalized eigenvector equations/Jordan chain, Jordan-block exponential, diagonalizability criterion over a splitting field, exponent/largest Jordan-block relationship, rectangular SVD factors, matrix-power identity and state-space equations. Equivalent inline calculations and avoiding repeated displays were accepted where no mathematical content was lost."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the Python/SciPy example against the source; Python AST syntax parsing passed for the Japanese source and all 12 translations. The real input matrix and complex Schur convention (unitary Z, upper-triangular T) are described correctly. The example was not executed; runtime output is unverified."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked localized internal Markdown routes in the article against same-locale content files; all resolved. External HTTP responses and heading fragments were not independently probed."
+        }
+      },
+      "summary": "Full AI review of the completed edition against the current Japanese source; the exact normalized source and translation hashes are recorded.",
+      "limitations": [
+        "Reviewer is Codex (AI); native-speaker proofreading remains outstanding.",
+        "Python/SciPy example passed AST syntax parsing only and was not executed.",
+        "Mermaid source and generated containers were checked, but browser-side diagram rendering was not verified.",
+        "External HTTP targets and heading fragments were not independently probed.",
+        "Publication and post-publication checks remain outstanding.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    }
+  },
+  "sources": [
+    {
+      "title": "Jordan Canonical Form, Columbia Linear Algebra",
+      "url": "https://www.math.columbia.edu/department/pinkham/HCP_LinearAlgebra.pdf#page=205"
+    },
+    {
+      "title": "SciPy Schur decomposition reference",
+      "url": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.linalg.schur.html"
+    },
+    {
+      "title": "SciPy linear algebra tutorial",
+      "url": "https://docs.scipy.org/doc/scipy/tutorial/linalg.html"
+    }
+  ],
+  "translationsReviewed": [
+    "post/diagonalization-and-jordan-normal-form/index.en.md",
+    "post/diagonalization-and-jordan-normal-form/index.es.md",
+    "post/diagonalization-and-jordan-normal-form/index.zh-cn.md",
+    "post/diagonalization-and-jordan-normal-form/index.de.md",
+    "post/diagonalization-and-jordan-normal-form/index.fr.md",
+    "post/diagonalization-and-jordan-normal-form/index.pt.md",
+    "post/diagonalization-and-jordan-normal-form/index.ar.md",
+    "post/diagonalization-and-jordan-normal-form/index.hi.md",
+    "post/diagonalization-and-jordan-normal-form/index.id.md",
+    "post/diagonalization-and-jordan-normal-form/index.ko.md",
+    "post/diagonalization-and-jordan-normal-form/index.ru.md",
+    "post/diagonalization-and-jordan-normal-form/index.zh-tw.md"
+  ],
+  "reviewedTranslationCount": 12,
+  "findings": [
+    "Clarified the splitting-field assumption for Jordan form and the square-free minimal-polynomial criterion; stated the eigenvalue-specific exponent/largest-block relationship.",
+    "Corrected field-dependent SVD factors/dimensions, qualified PageRank claims, and retained coupling within defective Jordan chains in control systems.",
+    "Corrected the SciPy complex-Schur explanation and the real-valued example matrix.",
+    "Completed the previously abbreviated Arabic, Hindi, Indonesian, Korean, Russian and Traditional Chinese editions before recording them as reviewed."
+  ],
+  "generatedOutput": {
+    "evidence": "docs/translation-review/post/diagonalization-and-jordan-normal-form/render-2026-12-12.json",
+    "result": "Full-site Hugo v0.139 extended build succeeded in a temporary destination. All 13 locale article pages passed html lang, one canonical, 14 unique head hreflang values, two Mermaid containers and one Python block checks. Python AST syntax and localized internal Markdown routes passed for the source and all 12 translations.",
+    "warnings": "The full-site build reported no JSON home layout and missing Portuguese theme UI strings. No deployment was performed."
+  },
+  "remaining": [
+    "Native-speaker proofreading for all twelve translations.",
+    "Python/SciPy example runtime execution (AST syntax parsing passed).",
+    "External HTTP responses and heading fragments were not independently probed.",
+    "Deployment and post-publication checks; no publication was performed."
+  ],
+  "build": {
+    "date": "2026-12-16",
+    "reviewer": "Codex (AI)",
+    "reviewKind": "ai",
+    "command": "hugo --contentDir <temporary content directory containing these five reviewed article bundles> --destination <temporary output> --minify --disableKinds home,section,taxonomy,term,RSS,sitemap,robotsTXT",
+    "hugoVersion": "0.139.0 extended windows/amd64",
+    "result": "success",
+    "generatedLocalizedArticlePages": 13,
+    "staticHtmlChecks": "All pages passed language, canonical, 14 unique hreflang and target, image-alt, duplicate-ID, and replacement-character checks.",
+    "evidence": "docs/translation-review/post/diagonalization-and-jordan-normal-form/render-2026-12-16.json",
+    "limitations": [
+      "Build contained five isolated article bundles; not a full production-site build.",
+      "No browser, assistive-technology, deployed-page, or post-publication review was performed."
+    ]
+  }
+}

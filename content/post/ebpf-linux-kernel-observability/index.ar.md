@@ -97,7 +97,7 @@ graph TD
 على سبيل المثال، إذا كنت ترغب في مراقبة الملفات التي يتم فتحها حالياً في النظام بأكمله (استدعاء النظام `openat`)، يمكنك تحقيق ذلك بسطر واحد من السكربت باستخدام bpftrace.
 
 ```bash
-sudo bpftrace -e 'tracepoint:syscalls:sys_enter_openat { printf("%s %s\n", comm, str(args->filename)); }'
+sudo bpftrace -e 'tracepoint:syscalls:sys_enter_openat { printf("%s %s\n", comm, str(args.filename)); }'
 ```
 يتم تجميع هذا السكربت داخلياً إلى برنامج eBPF، وتحميله في النواة وتنفيذه. سيتم إخراج اسم العملية (`comm`) واسم الملف المفتوح في الوقت الفعلي. القدرة على القيام بهذا المستوى من العمليات بأمان دون الحاجة إلى وحدة نواة يوضح قوة eBPF.
 
@@ -125,8 +125,25 @@ sudo bpftrace -e 'tracepoint:syscalls:sys_enter_openat { printf("%s %s\n", comm,
 - **Pixie:** منصة قابلة للمراقبة (observability) في Kubernetes موجهة للمطورين. تقوم تلقائياً بجمع المقاييس (metrics)، والتتبعات (traces)، والملفات الشخصية (profiles) للتطبيقات دون تعديل الكود.
 - **المنفذ إلى نظام Windows:** تحت رعاية مؤسسة eBPF Foundation، يجري العمل على مشروع "eBPF for Windows"، ومن المتوقع أن تصبح في المستقبل تقنية عابرة للمنصات (cross-platform) حيث يمكن تشغيل برامج eBPF المشتركة ليس فقط على لينكس ولكن أيضاً على نواة نظام Windows.
 
+## النطاق العملي والقيود
+
+يعزز Verifier السلامة بفحص البرنامج وفق قواعد نوعه وإصدار النواة، لكنه لا يضمن منع أعطال النظام مطلقاً؛ فثغرات النواة وأخطاء الإعداد تظل ممكنة، كما تختلف الصلاحيات بحسب نقطة الربط. يعتمد توفر JIT على الإعداد والمعالج ونوع البرنامج، وقد يستخدم المفسر بدلاً منه؛ ويتغير الأداء بحسب التنفيذ والحمل. كما تختلف الخرائط في الوصول والتحديث المتزامن والمزامنة.
+
+توجد قيود على مواضع kprobes، ويمكن أن تتغير tracepoints بين إصدارات النواة، لذا فهي ليست ABI ثابتة رغم أنها غالباً أسهل صيانة من ربط الدوال الداخلية. لـXDP أوضاع مشغل أصلي وعام/SKB وتفريغ إلى عتاد مدعوم، بقدرات وأداء مختلفين. يمكن لـCilium، وفق إمكانات النواة وإعدادها، تنفيذ أجزاء من مسار البيانات مثل موازنة خدمات Kubernetes باستخدام eBPF؛ وقد يعمل بالتوازي مع iptables ولا يستبدل دائماً كل قواعدها. قد تستخدم ميزات L7 وكيلاً من Envoy. وeBPF for Windows تنفيذ مستقل لا يعني تشغيل كل برامج Linux دون تعديل.
+
 ## 7. الخلاصة
 
 eBPF ليست مجرد ميزة إضافية، بل هي تقنية منصة تُغيّر بشكل جذري كيفية تفاعل مساحة المستخدم مع نواة نظام التشغيل. آلية حقن البرامج ديناميكياً دون المساس بأمان واستقرار النواة أصبحت الآن أداة لا غنى عنها لتحسين الأداء، استكشاف الأخطاء وإصلاحها بشكل مفصل، التحكم المتقدم في الشبكات، وتنفيذ أمان انعدام الثقة (zero-trust security).
 
 مع تطور التقنيات السحابية الأصلية، من المتوقع أن يزداد نطاق تطبيقات eBPF بشكل أكبر. بالنسبة للمهندسين المهتمين بمبادئ التشغيل العميقة للينكس، يُعد تعلم eBPF استثماراً مجزياً للغاية سيرتقي بفهمهم للنظام إلى مستوى أعلى بكثير.
+
+## المراجع
+
+- [Linux kernel: BPF verifier](https://docs.kernel.org/bpf/verifier.html)
+- [Linux kernel: BPF design Q&A](https://docs.kernel.org/6.18/bpf/bpf_design_QA.html)
+- [Linux kernel: BPF maps](https://docs.kernel.org/bpf/maps.html)
+- [bpftrace: file-open tracing example](https://github.com/bpftrace/bpftrace/blob/master/docs/tutorial_one_liners.md)
+- [Cilium: iptables usage](https://docs.cilium.io/en/stable/network/ebpf/iptables/)
+- [Cilium: Kubernetes without kube-proxy](https://docs.cilium.io/en/stable/network/kubernetes/kubeproxy-free/)
+- [Cilium: Envoy proxy](https://docs.cilium.io/en/stable/security/network/proxy/envoy/)
+- [eBPF for Windows](https://github.com/microsoft/ebpf-for-windows)

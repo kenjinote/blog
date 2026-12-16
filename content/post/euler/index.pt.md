@@ -3,6 +3,7 @@ title: "Leonhard Euler: O Gigante da Matemática, sua Vida e seu Legado"
 description: "Leonhard Euler, um dos maiores matemáticos da história. Uma exploração detalhada de sua vida dramática e de suas incomensuráveis contribuições à matemática, à física e à astronomia."
 slug: "euler"
 date: "2026-09-20T19:10:00+09:00"
+lastmod: 2026-12-13
 image: "eyecatch.jpg"
 categories: ["mathematics", "biography"]
 tags: ["Euler", "História da Matemática", "Gênio", "Física"]
@@ -20,7 +21,7 @@ Euler nasceu em 15 de abril de 1707, em Basileia, Suíça. Seu pai, Paul Euler, 
 
 O talento matemático de Euler se destacou desde a infância. Ao entrar na Universidade de Basileia, ele inicialmente estudou filosofia e teologia, mas logo chamou a atenção de Johann Bernoulli, irmão mais novo de Jacob. Johann era um dos maiores matemáticos da Europa na época e reconheceu imediatamente o talento extraordinário de Euler.
 
-Graças à forte persuasão de Johann Bernoulli, Paul permitiu que seu filho buscasse a matemática em vez da teologia. Este foi o momento em que um grande gigante nasceu no mundo matemático. Se ele tivesse prosseguido com a teologia naquela época, o desenvolvimento da ciência e tecnologia modernas poderia ter sido atrasado em séculos.
+Graças à forte persuasão de Johann Bernoulli, Paul permitiu que seu filho buscasse a matemática em vez da teologia. Essa decisão permitiu que Euler se dedicasse à área que definiria sua carreira.
 
 ## 2. Sucesso em São Petersburgo e Berlim
 
@@ -46,11 +47,11 @@ flowchart TD
 
 ## 3. Cegueira e Memória Extraordinária
 
-Uma parte essencial da história de vida de Euler é sua batalha contra a perda de visão. Por volta de 1738, ele sofreu de uma febre severa e perdeu quase completamente a visão do olho direito. No entanto, diz-se que ele viu esse infortúnio de forma positiva, observando que isso significaria menos distrações e permitiria que ele se concentrasse melhor na matemática.
+Em seu relato autobiográfico, Euler situa o início dos problemas de visão em 1738 e os associa ao esforço ocular causado por seu trabalho de cartografia. Em 1740, ele já havia perdido a maior parte da visão do olho direito.
 
-Tragicamente, após retornar a São Petersburgo em 1766, ele também perdeu a visão do olho esquerdo devido a uma catarata. Embora completamente imerso na escuridão, a produtividade matemática de Euler não diminuiu.
+Após retornar a São Petersburgo em 1766, uma doença agravou muito sua visão. Uma cirurgia de catarata em 1771 a restaurou por alguns dias, mas depois ele ficou totalmente cego.
 
-Ele possuía uma memória e uma habilidade de cálculo mental extraordinárias. Ele memorizava fórmulas complexas e grandes quantidades de dados astronômicos relativos às órbitas da lua e do sol, ditando-os a escribas para que pudesse continuar produzindo novos artigos quase semanalmente, mesmo depois de ficar cego. Diz-se que os artigos escritos durante esse período representam quase metade de todo o seu trabalho.
+Euler continuou trabalhando com a ajuda dos filhos, colegas e assistentes, discutindo ideias e ditando manuscritos. Historiadores observam que ele produziu quase metade de sua obra depois de voltar a São Petersburgo, quando sua visão estava bastante comprometida.
 
 ## 4. Conquistas Matemáticas que Mudaram a História
 
@@ -89,16 +90,16 @@ graph TD
     B -->|"Ponte 7"| D
 ```
 
-Ele provou matematicamente que para que exista um caminho que atravesse cada ponte exatamente uma vez (um caminho euleriano), o número de massas de terra com um número ímpar de pontes conectadas a elas (nós ímpares) deve ser exatamente 0 ou 2. No caso de Königsberg, todas as massas de terra eram nós ímpares, demonstrando que a tarefa era impossível.
+Em um grafo conexo, existe um percurso aberto que usa cada aresta uma vez se, e somente se, há 0 ou 2 vértices de grau ímpar; um percurso fechado que retorna ao início exige todos os graus pares. As quatro regiões de Königsberg tinham grau ímpar, portanto ambos os percursos eram impossíveis.
 
 Essa descoberta foi inovadora, estabelecendo a base da **[teoria dos grafos](/pt/p/graph-theory-dijkstra-a-star/)** e da **topologia** modernas.
 
-### 4.3 A Identidade de Euler
+### 4.3 [Identidade de Euler](/pt/p/eulers-identity/)
 
 Frequentemente aclamada como a "fórmula mais bela" da matemática está a **[Identidade de Euler](/pt/p/eulers-identity/)**.
 
 $$
-e^{i\pi} + 1 = 0 \quad (\text{Identidade de Euler})
+e^{i\pi} + 1 = 0
 $$
 
 Essa equação curta conecta elegantemente cinco constantes matemáticas profundamente importantes:
@@ -136,3 +137,8 @@ Nos livros de matemática que estudamos hoje, a respiração de Euler pode ser s
 [Leonhard Euler](https://kenji.blog/pt/p/euler/) não era apenas um gênio calculista; ele possuía intuição e perspicácia extraordinárias, o que lhe permitia discernir as estruturas essenciais dentro de fenômenos complexos e expressá-las como belas fórmulas e conceitos.
 
 Mesmo na situação desesperadora de perder a visão, Euler nunca perdeu sua paixão pela matemática, continuando a voar pelo universo da mente com uma memória e concentração incríveis. As belas fórmulas e teoremas que ele deixou brilharão para sempre como propriedade intelectual da humanidade. Sua vida nos ensina como o espírito humano pode ser incrivelmente poderoso e nobre.
+
+## Fontes selecionadas
+
+- [Biografia de Euler, MacTutor History of Mathematics](https://mathshistory.st-andrews.ac.uk/Biographies/Euler/)
+- [Circuitos e percursos de Euler, OpenStax](https://openstax.org/books/contemporary-mathematics/pages/12-5-euler-circuits)

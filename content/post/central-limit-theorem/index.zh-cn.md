@@ -2,7 +2,7 @@
 title: "中心极限定理（CLT）：样本均值趋近正态分布的条件与原理"
 description: "详细讲解统计学中最重要的定理之一——中心极限定理，从直观理解到数学证明，再到使用Python进行模拟验证。"
 date: 2026-09-14T13:20:38+09:00
-lastmod: 2026-11-24T00:00:00+09:00
+lastmod: 2026-12-16T00:00:00+09:00
 image: "eyecatch.jpg"
 categories: ["mathematics", "statistics"]
 tags: ["中心极限定理", "概率论", "数据科学", "Python"]
@@ -43,10 +43,10 @@ $$
 
 ```mermaid
 graph TD
-    A["总体分布（不必是正态分布）"] --> B["反复抽取容量为 n 的样本"]
-    B --> C["计算每个样本的均值"]
-    C --> D["观察多个样本均值的分布"]
-    D --> E["随着 n 增大，标准化后的分布趋近标准正态分布"]
+    A["i.i.d.总体（有限方差；不必服从正态分布）"] --> B["抽取容量为n的样本"]
+    B --> C["计算样本均值"]
+    C --> D["标准化样本均值"]
+    D --> E["Zₙ 的分布 → N(0,1)"]
 ```
 
 ## 4. 使用Python进行模拟
@@ -120,9 +120,9 @@ plt.show()
 
 ### 附录 2：适用条件与定理的含义
 
-在本文探讨的基本形式中，要求 $X_1,\ldots,X_n$ 独立同分布，且具有有限均值 $\mu$ 和有限正方差 $0<\sigma^2<\infty$。请在这一条件的范围内理解“无论什么分布”的说法。趋近于正态分布的是标准化后的和或样本均值的分布，而不是各个观测值的分布发生了改变。
+本文讨论的基本形式中，独立同分布、有限均值 $\mu$ 以及有限正方差 $0<\sigma^2<\infty$ 是一组充分条件。在附加条件下，中心极限定理还有更一般的形式，例如适用于独立但不同分布的随机变量。
 
-### 附录 3：标准误与大数定律
+### 附录 3：标准误与[大数定律](/zh-cn/p/law-of-large-numbers/)
 
 由独立性可知，样本均值的期望与方差如下。标准误是样本均值的标准差，不是单个观测值的标准差。
 
@@ -130,7 +130,8 @@ $$
 E[\bar X_n]=\mu,\qquad \operatorname{Var}(\bar X_n)=\frac{\sigma^2}{n},\qquad \operatorname{SE}(\bar X_n)=\frac{\sigma}{\sqrt n}.
 $$
 
-将样本量增加至4倍，标准误将减半。[大数定律](/zh-cn/p/law-of-large-numbers/)阐述了样本均值趋近于 $\mu$，而中心极限定理则描述了其周围的波动放大 $\sqrt{n}$ 倍后的分布形状。
+大数定律说明样本均值依概率收敛到 $\mu$。中心极限定理则描述偏离该值的波动在乘以 $\sqrt{n}$ 缩放后所呈现的分布形状。
+
 
 ### 附录 4：基于特征函数证明的补充
 
@@ -155,3 +156,6 @@ $$
 ## 参考资料
 
 - [MIT 18.05: Central Limit Theorem and the Law of Large Numbers](https://math.mit.edu/~dav/05.dir/class6-prep.pdf)
+
+
+- J. W. Lindeberg, “Eine neue Herleitung des Exponentialgesetzes in der Wahrscheinlichkeitsrechnung,” *Mathematische Zeitschrift* 15 (1922), 211–225. [DOI](https://doi.org/10.1007/BF01494395)

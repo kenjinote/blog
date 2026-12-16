@@ -106,3 +106,20 @@ La respuesta a la pregunta '¿Por qué no se deben enviar todos los datos a la n
 El edge computing no reemplaza a la nube. Por el contrario, es un socio indispensable para maximizar el valor de la nube. El borde filtra grandes cantidades de datos sin procesar de bajo valor y toma decisiones que requieren inmediatez a nivel local. Mientras tanto, la nube se encarga de extraer información a largo plazo y orquestar todo el sistema.
 
 Esta 'distribución de responsabilidades' es la única arquitectura sostenible que apoyará a la futura sociedad de IoT, conectando cientos de miles de millones de dispositivos. A medida que avanzamos, los ingenieros y arquitectos de software deben alejarse de la mentalidad centrada exclusivamente en la nube y adoptar una perspectiva de diseño para el flujo de datos y la ubicación óptima del procesamiento en todo el sistema.
+
+## La implementación depende del caso de uso
+
+No hay cifras universales para el número de dispositivos, los datos de los vehículos ni la latencia de ida y vuelta a la nube: dependen de los sensores, la ruta de red, la compresión, la congestión y el procesamiento. El teorema de Shannon describe la capacidad teórica de un canal bajo supuestos idealizados; no predice el colapso de las redes reales.
+
+El RGPD impone condiciones a las transferencias de datos personales fuera del EEE, pero existen mecanismos como decisiones de adecuación y garantías apropiadas; no es una prohibición general. El almacenamiento local tampoco evita automáticamente el robo de dispositivos ni una seguridad deficiente. El consumo energético de la comunicación inalámbrica frente al cálculo depende del dispositivo, la radio y el ciclo de trabajo.
+
+Los límites entre edge y fog varían según el marco utilizado. El consumo de TinyML depende del modelo y el dispositivo, y el procesamiento de asistentes de voz no siempre permanece por completo en el dispositivo. La ubicación del entrenamiento y la inferencia debe ajustarse a la carga; algunos sistemas funcionan mejor centralizados en la nube.
+
+## Referencias
+
+- [IETF RFC 9556: IoT Edge Challenges and Functions](https://www.rfc-editor.org/rfc/rfc9556.html)
+- [NIST SP 500-325: Fog Computing Conceptual Model](https://csrc.nist.gov/pubs/sp/500/325/final)
+- [European Data Protection Board: International data transfers](https://www.edpb.europa.eu/sme/be-compliant/international-data-transfers_en)
+- [ITU-T L.1341 (2025): Energy efficiency in intelligent IoT platforms](https://www.itu.int/epublications/publication/itu-t-l-1341-2025-12-functional-requirements-for-energy-efficiency-in-intelligent-internet-of-things-platforms)
+- [Arm Learning Paths: Edge AI overview](https://learn.arm.com/learning-paths/embedded-and-microcontrollers/edge/overview/)
+- [AWS: What is edge inference?](https://aws.amazon.com/what-is/edge-inference/)

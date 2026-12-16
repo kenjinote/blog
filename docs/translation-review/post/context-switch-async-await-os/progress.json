@@ -1,0 +1,148 @@
+{
+  "status": "full_scope_ai_review_integrated_unpublished",
+  "checkedAt": "2026-11-30",
+  "reviewer": "Codex (AI)",
+  "reviewLedgerUpdated": true,
+  "article": "post/context-switch-async-await-os",
+  "sourceLocale": "ja",
+  "source": {
+    "path": "content/post/context-switch-async-await-os/index.md",
+    "bytes": 18291,
+    "sha256": "938aa43cded7efbed09708e24fafc161ae89358da882ccfd923d095afe4d24c7",
+    "headings": 20,
+    "markdownLinks": 5,
+    "codeBlocks": 4,
+    "mathEquations": 0
+  },
+  "locales": {
+    "en": {
+      "path": "post/context-switch-async-await-os/index.en.md",
+      "bytes": 14282,
+      "sha256": "9318d40515ff5133067f44147dc08f59d2b52f26131c24a7bed060fb43e70c1f",
+      "headings": 20,
+      "markdownLinks": 5,
+      "codeBlocks": 4,
+      "mathEquations": 0,
+      "reviewStatus": "current"
+    },
+    "zh-cn": {
+      "path": "post/context-switch-async-await-os/index.zh-cn.md",
+      "bytes": 13092,
+      "sha256": "07f7e1dc3654b8d17d5cbd783f8c763b1eea487646dde778e9174a236fa83ba5",
+      "headings": 20,
+      "markdownLinks": 5,
+      "codeBlocks": 4,
+      "mathEquations": 0,
+      "reviewStatus": "current"
+    },
+    "es": {
+      "path": "post/context-switch-async-await-os/index.es.md",
+      "bytes": 16946,
+      "sha256": "6aba293809dac14f56c00763db431b9cdba1dc035f800b6b02512a70aec1484e",
+      "headings": 20,
+      "markdownLinks": 5,
+      "codeBlocks": 4,
+      "mathEquations": 0,
+      "reviewStatus": "current"
+    },
+    "ko": {
+      "path": "post/context-switch-async-await-os/index.ko.md",
+      "bytes": 16953,
+      "sha256": "9395a3cb76dc0c6b3507d19ed19065040db8e1b8025496714e8d2b17919232fe",
+      "headings": 20,
+      "markdownLinks": 5,
+      "codeBlocks": 4,
+      "mathEquations": 0,
+      "reviewStatus": "current"
+    },
+    "pt": {
+      "path": "post/context-switch-async-await-os/index.pt.md",
+      "bytes": 16745,
+      "sha256": "b69666e85d4612e5f31334e20e8e3c7314a7a2c65c078063f4bdc99dcc64cd1e",
+      "headings": 20,
+      "markdownLinks": 5,
+      "codeBlocks": 4,
+      "mathEquations": 0,
+      "reviewStatus": "current"
+    },
+    "zh-tw": {
+      "path": "post/context-switch-async-await-os/index.zh-tw.md",
+      "bytes": 13313,
+      "sha256": "91729fbef12972a9103ed3bbf931b9febd5081cfd7959aedcbb7103e2ae23440",
+      "headings": 20,
+      "markdownLinks": 5,
+      "codeBlocks": 4,
+      "mathEquations": 0,
+      "reviewStatus": "current"
+    },
+    "hi": {
+      "path": "post/context-switch-async-await-os/index.hi.md",
+      "bytes": 33140,
+      "sha256": "835a99576cd8e51ae1aec14dc7a1af8c8242b248c62efa8f2062ee3cd1c5818b",
+      "headings": 20,
+      "markdownLinks": 5,
+      "codeBlocks": 4,
+      "mathEquations": 0,
+      "reviewStatus": "current"
+    },
+    "fr": {
+      "path": "post/context-switch-async-await-os/index.fr.md",
+      "bytes": 17978,
+      "sha256": "92f46ad4164c3644996becd7da2b21c88249ad15399705405fa3ba157009480e",
+      "headings": 20,
+      "markdownLinks": 5,
+      "codeBlocks": 4,
+      "mathEquations": 0,
+      "reviewStatus": "current"
+    },
+    "de": {
+      "path": "post/context-switch-async-await-os/index.de.md",
+      "bytes": 17671,
+      "sha256": "9761d3776e796cc14f808f80b38daed7689139becb550dac83cd959b2ad574db",
+      "headings": 20,
+      "markdownLinks": 5,
+      "codeBlocks": 4,
+      "mathEquations": 0,
+      "reviewStatus": "current"
+    },
+    "ar": {
+      "path": "content/post/context-switch-async-await-os/index.ar.md",
+      "bytes": 21213,
+      "sha256": "0cf99a1faff2d8d68180e136e0be6b047e614fbf69153b6ad85860d5ccf3c493",
+      "headings": 20,
+      "markdownLinks": 5,
+      "codeBlocks": 4,
+      "mathEquations": 0,
+      "reviewStatus": "current"
+    },
+    "id": {
+      "path": "content/post/context-switch-async-await-os/index.id.md",
+      "bytes": 15095,
+      "sha256": "34043847c763885009cb1c78e28f0b22c7d1cb1cb13f7b75c5d759c396070e9e",
+      "headings": 20,
+      "markdownLinks": 5,
+      "codeBlocks": 4,
+      "mathEquations": 0,
+      "reviewStatus": "current"
+    },
+    "ru": {
+      "path": "content/post/context-switch-async-await-os/index.ru.md",
+      "bytes": 26000,
+      "sha256": "8b7c50905dde50e9ff19ac7ac7e93531ed369b768c9206a0b3fdae49c60bae65",
+      "headings": 20,
+      "markdownLinks": 5,
+      "codeBlocks": 4,
+      "mathEquations": 0,
+      "reviewStatus": "current"
+    }
+  },
+  "notes": [
+    "The Japanese source and all 12 extant translations were corrected and compared in full. Thai is absent.",
+    "The article-slice Hugo build generated all 13 article routes. All passed language, canonical, 14 unique hreflang, alternate-target, four code-example and two Mermaid-source, duplicate-ID, and replacement-character checks. Mermaid diagrams were preserved in generated HTML but not client-side rendered or visually inspected."
+  ],
+  "updatedAt": "2026-12-16",
+  "buildEvidence": "docs/translation-review/post/context-switch-async-await-os/render-2026-12-16.json",
+  "remaining": [
+    "A full production-site build, native-speaker review, Mermaid visual review, publication, and post-publication live verification remain outstanding."
+  ]
+}

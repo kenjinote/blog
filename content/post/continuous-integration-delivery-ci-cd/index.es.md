@@ -16,7 +16,7 @@ Este despliegue manual era el máximo ejemplo del llamado "toil" (esfuerzo repet
 
 ## Capítulo 1: Programación Extrema (XP) y el nacimiento de la Integración Continua
 
-En la historia de la ingeniería de software, el concepto de Integración Continua (Continuous Integration: CI) se definió claramente en la "Programación Extrema (XP)", propuesta por Kent Beck y otros a finales de los años 90.
+La Integración Continua (Continuous Integration: CI) es una práctica de desarrollo que integra cambios con frecuencia y los valida con compilaciones y pruebas. La Programación Extrema (XP), propuesta por Kent Beck y otros a finales de los años 90, es un ejemplo destacado que ayudó a popularizar y formalizar esta práctica para los equipos. La historia de CI no puede atribuirse únicamente a XP.
 
 En el entorno de desarrollo de aquella época, la técnica predominante era la llamada "Integración Big Bang". Cada desarrollador escribía código de forma independiente durante semanas o meses, y al final intentaban combinar (integrar) todo el código a la vez. Sin embargo, en ese momento siempre se desataba una "tormenta de conflictos de fusión". Se perdía una enorme cantidad de tiempo solo en identificar el cambio de quién había provocado la ruptura del sistema.
 
@@ -24,7 +24,7 @@ XP intentó resolver este problema integrando con frecuencia. Los desarrolladore
 
 ## Capítulo 2: La democratización de la automatización gracias a Hudson (Jenkins)
 
-A mediados de la década del 2000, surgió un protagonista que popularizó el concepto de CI desde unos pocos equipos de vanguardia hacia los entornos de desarrollo de todo el mundo. Ese fue "Hudson", que más tarde se conocería como "Jenkins".
+A mediados de la década del 2000, "Hudson", más tarde conocido como "Jenkins", empezó a utilizarse ampliamente como herramienta para automatizar CI.
 
 Desarrollado por Kohsuke Kawaguchi, Hudson ganó una popularidad explosiva como servidor de CI de código abierto basado en Java. Lo que hizo revolucionario a Jenkins fue su poderoso ecosistema de plugins. Permitía integrar sin problemas todo tipo de herramientas: sistemas de control de versiones (Subversion, Git), herramientas de construcción (Ant, Maven, Gradle), marcos de pruebas y herramientas de notificación (como correo electrónico y Slack).
 
@@ -38,7 +38,7 @@ graph TD
     E -- "Fallo" --> G["Notificación de error"]
 ```
 
-Jenkins arrebató a los ingenieros el rol personalista del "tío de las builds" y democratizó el proceso de CI/CD. Los equipos comenzaron a preocuparse por la calidad del código para mantener la "bola azul (éxito)" en el panel de control, y se arraigó la cultura de arreglar de inmediato si aparecía una "bola roja (fallo)".
+Jenkins conectó numerosas herramientas mediante plugins y facilitó que los equipos adoptaran builds y pruebas automatizadas. Compartir los resultados también ayudó a detectar y corregir los fallos antes.
 
 Sin embargo, Jenkins también tenía sus desafíos. Requería mantenimiento operativo del servidor, y era fácil caer en el "infierno de los plugins" debido a la complejidad de sus dependencias. Además, la configuración se hacía frecuentemente a través de una interfaz gráfica (GUI), lo cual era insuficiente desde el punto de vista de la infraestructura como código (Infrastructure as Code).
 
@@ -46,17 +46,17 @@ Sin embargo, Jenkins también tenía sus desafíos. Requería mantenimiento oper
 
 En 2013, con la aparición de Docker, el paradigma del desarrollo de software cambió drásticamente. La antigua excusa de "en mi máquina funcionaba (It works on my machine)" pasó a ser historia gracias a la tecnología de contenedores.
 
-La fusión de CI/CD y la tecnología de contenedores aumentó drásticamente la fiabilidad de las entregas. Al empaquetar la aplicación y todas sus dependencias (bibliotecas, tiempo de ejecución, etc.) en una imagen de contenedor, se eliminaron por completo las diferencias de entorno entre el entorno de desarrollo, el entorno de pruebas y el entorno de producción.
+La combinación de CI/CD y contenedores puede facilitar la alineación de los entornos y mejorar la reproducibilidad de las entregas. Empaquetar una aplicación, sus bibliotecas y sus runtimes en una imagen no elimina todas las diferencias del kernel anfitrión, el hardware, la configuración ni los servicios externos. Los contenedores por sí solos no eliminan por completo las diferencias entre desarrollo, pruebas y producción.
 
-Desde esa era, el artefacto final del proceso de CI pasó de ser un "archivo ejecutable" a una "imagen de contenedor". La imagen construida se enviaba a un registro de contenedores, y el proceso de CD (Entrega Continua) tomaba el relevo para desplegarla en cada entorno.
+Los equipos que usan contenedores pueden crear imágenes como artefactos de CI además de archivos ejecutables. Pueden guardar las imágenes en un registro y usar un proceso de CD para distribuirlas y desplegarlas en distintos entornos. Los artefactos y procedimientos varían según el proyecto.
 
-## Capítulo 4: El auge de GitHub Actions y CI/CD Serverless
+## Capítulo 4: GitHub Actions y los runners gestionados de CI/CD
 
-Los servicios de CI/CD basados en la nube surgieron para resolver los problemas de gestión de infraestructura que tenía Jenkins. Travis CI y CircleCI fueron pioneros, y posteriormente "GitHub Actions", proporcionado por el propio GitHub, se estableció como el estándar de facto en la industria.
+Los servicios de CI/CD en la nube, como Travis CI y CircleCI, se extendieron como alternativas para reducir el trabajo de administrar servidores Jenkins, y más adelante GitHub presentó GitHub Actions. La elección depende de la plataforma de desarrollo existente, los requisitos, los costes y el modelo operativo del equipo.
 
-La mayor ventaja de GitHub Actions es que el lugar donde se aloja el código y la plataforma de CI/CD están completamente integrados. Con solo colocar un archivo YAML (definición de flujo de trabajo) en el directorio `.github/workflows` del repositorio, se logra cualquier tipo de automatización.
+GitHub Actions permite definir flujos de trabajo que responden a eventos del repositorio. Normalmente, estos se guardan como archivos YAML en `.github/workflows`. Los trabajos pueden ejecutarse en runners alojados por GitHub o autogestionados; los permisos, el acceso a la red y la gestión del entorno dependen de la configuración.
 
-Al ser serverless, los equipos de desarrollo no tienen que preocuparse por aplicar parches o escalar el servidor de CI. Además, gracias al concepto de "Actions", que son pasos reutilizables, se hizo posible construir complejas canalizaciones (pipelines) como si fuera un juego de bloques, combinando innumerables acciones creadas por la comunidad de código abierto.
+Los runners alojados por GitHub reducen la necesidad de mantener hosts propios. Con runners autogestionados, el equipo sigue gestionando los equipos y su seguridad. Se pueden combinar Actions reutilizables, pero también hay que valorar los permisos y la fiabilidad de las Actions de terceros.
 
 ```mermaid
 graph LR
@@ -66,17 +66,17 @@ graph LR
     D -- "Fusión" --> E["Construcción de contenedor de producción"]
 ```
 
-## Capítulo 5: GitOps — La forma definitiva mediante el enfoque basado en "Pull"
+## Capítulo 5: GitOps — Gestión del estado con un enfoque pull
 
-La evolución de CI/CD finalmente alcanzó un paradigma poderoso llamado "GitOps". GitOps, propuesto por Weaveworks, es un enfoque que hace que "el repositorio Git sea la única fuente de verdad fiable (Single Source of Truth) del sistema".
+GitOps es una práctica operativa que declara el estado deseado de los sistemas administrados, lo obtiene mediante agentes desde una fuente versionada y lo reconcilia continuamente con el estado real. OpenGitOps describe sus principios como declarativo, versionado e inmutable, obtenido automáticamente y reconciliado de forma continua. Un repositorio Git puede ser la fuente del estado deseado de los recursos gestionados; esto no significa que todos los datos o secretos del sistema deban estar en un solo repositorio.
 
-Las herramientas de CD tradicionales (como Jenkins), como extensión del pipeline de CI, adoptaban un enfoque de empuje ("Push"), donde enviaban comandos de despliegue a entornos externos (como clústeres de Kubernetes) después de completar la construcción. Sin embargo, en este modelo "Push", la herramienta de CI necesitaba tener privilegios elevados en el entorno de producción, lo que suponía un riesgo de seguridad. Además, si la configuración del entorno de producción se cambiaba manualmente, se producía una discrepancia (drift) entre la configuración en Git y el estado real.
+Los despliegues sin un agente GitOps pueden aplicar cambios al entorno de destino desde un pipeline de CI/CD. Ese pipeline puede tener credenciales para el entorno, por lo que es necesario gestionar sus permisos. Con cualquier modelo, los cambios manuales en producción pueden generar drift entre la configuración declarada y el estado real.
 
-Frente a esto, las herramientas de GitOps como ArgoCD o Flux adoptan un enfoque de extracción ("Pull").
+Herramientas como Argo CD y Flux pueden implementar un modelo pull en el que los agentes obtienen y reconcilian el estado deseado.
 
-1. **Definición declarativa**: Todo el estado deseado (Desired State) de la infraestructura y las aplicaciones se guarda en Git como manifiestos de Kubernetes o gráficos de Helm.
-2. **Sincronización automática**: Un agente de GitOps (como ArgoCD) que se ejecuta dentro del clúster supervisa (Pull) periódicamente el repositorio Git.
-3. **Auto-reparación**: Si hay una diferencia entre la definición en Git y el estado real del clúster, el agente lo detecta automáticamente y corrige (sincroniza) el estado del clúster para que coincida con la definición de Git.
+1. **Definición declarativa**: Declara el estado deseado de la infraestructura y las aplicaciones gestionadas mediante manifiestos de Kubernetes, gráficos de Helm u otras configuraciones.
+2. **Obtención automática**: Un agente GitOps obtiene el estado deseado de una fuente como un repositorio Git. La frecuencia de consulta y el método de notificación dependen de la configuración de la herramienta.
+3. **Reconciliación continua**: Si el estado declarado y el real difieren, el agente detecta la diferencia e intenta sincronizar hacia el estado deseado según la política configurada. La sincronización puede fallar o requerir aprobación o configuración adicional.
 
 ```mermaid
 graph TD
@@ -88,12 +88,20 @@ graph TD
     E -- "Auto-reparación" --> F
 ```
 
-Con GitOps, el despliegue se convirtió simplemente en un "commit y merge en Git". Incluso si ocurre un fallo, con solo hacer un `git revert` al commit anterior en Git, el sistema retrocede instantáneamente a un estado anterior seguro.
+Con GitOps, los equipos pueden revisar y registrar en Git los cambios del estado deseado y desplegarlos mediante la reconciliación de agentes. Para revertir un cambio, pueden restaurar en Git la configuración deseada a un estado anterior y sincronizar de nuevo. El cambio puede no ser inmediato y los errores de sincronización o las modificaciones en bases de datos pueden impedir una recuperación segura con solo revertir Git.
 
 ## Conclusión: Para que los lanzamientos sean "aburridos"
 
-Los despliegues ya no son grandes eventos llenos de terror. En la excelente práctica moderna de CI/CD y GitOps, los lanzamientos deben ser "rutinas extremadamente aburridas y tan naturales como el flujo del agua".
+Las prácticas maduras de CI/CD y GitOps buscan que los lanzamientos sean más previsibles mediante procedimientos verificables y reproducibles.
 
-Comenzando con la subida manual por FTP, la filosofía de XP, el ecosistema de plugins de Jenkins, la portabilidad de Docker, la adopción serverless de GitHub Actions y el control autónomo de GitOps impulsado por ArgoCD. Esta larga trayectoria de evolución ha sido toda una historia para "permitir que los humanos se concentren en el trabajo verdaderamente creativo".
+Desde las subidas manuales por FTP y las prácticas XP hasta los plugins de Jenkins, la estandarización de entornos con Docker, los runners gestionados de GitHub Actions y la reconciliación continua de agentes GitOps, estos cambios forman parte del esfuerzo por reducir el trabajo manual y ayudar a los desarrolladores a centrarse en tareas valiosas.
 
-La tecnología seguirá evolucionando. Sin embargo, la idea fundamental de CI/CD de "eliminar el toil mediante la automatización y acelerar el ciclo de entrega de valor" nunca cambiará.
+La tecnología y las prácticas operativas seguirán cambiando. Automatizar tareas repetitivas y entregar valor comprobando la calidad siguen siendo ideas útiles al diseñar CI/CD.
+
+## Referencias
+
+- [Docker Docs: Continuous integration with Docker](https://docs.docker.com/build/ci/)
+- [GitHub Docs: Understanding GitHub Actions](https://docs.github.com/en/actions/get-started/understand-github-actions)
+- [GitHub Docs: Self-hosted runners reference](https://docs.github.com/en/actions/reference/runners/self-hosted-runners)
+- [OpenGitOps: GitOps Principles](https://opengitops.dev/)
+- [Argo CD: Automated Sync Policy](https://argo-cd.readthedocs.io/en/stable/user-guide/auto_sync/)

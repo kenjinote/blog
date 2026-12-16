@@ -1,0 +1,495 @@
+{
+  "version": 1,
+  "article": "post/eulers-polyhedron-formula",
+  "reviewer": "Codex (AI)",
+  "reviewedAt": "2026-12-13",
+  "source": "post/eulers-polyhedron-formula/index.md",
+  "sourceHash": "dd66ade7b56f44172567a604d3affc233419393a6771994d35d19308889ba263",
+  "translations": [
+    "en",
+    "ar",
+    "de",
+    "es",
+    "fr",
+    "hi",
+    "id",
+    "ko",
+    "pt",
+    "ru",
+    "zh-cn",
+    "zh-tw"
+  ],
+  "reviews": {
+    "post/eulers-polyhedron-formula/index.en.md": {
+      "source": "post/eulers-polyhedron-formula/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "dd66ade7b56f44172567a604d3affc233419393a6771994d35d19308889ba263",
+      "translationHash": "d57e71c68f829e38951692494ca0a119c4b62d333761eee3900576ef6674534b",
+      "reviewKind": "ai",
+      "summary": "Compared the complete locale article with the Japanese source. Corrected the scope of Euler’s formula and the genus/Euler–Poincaré formulas, clarified Cauchy’s presentation and publication dates, replaced inaccurate claims about Descartes’ unpublished manuscript, qualified the fullerene result, and fixed malformed internal links.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all article sections in this locale with the Japanese source, including the proof outline, history, topology applications and conclusion. Updated the historical account of Descartes and the Cauchy chronology."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked polyhedron, angular defect, Euler characteristic, genus, orientability, finite cell complex, Betti number and fullerene terminology against the mathematical statements and references."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified the sphere case V−E+F=2, the connected closed orientable genus-g formula χ=2−2g, the finite-cell-complex Euler–Poincaré statement, the 720° angular-defect result for convex polyhedra, and exactly 12 pentagons under the stated fullerene assumptions."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No programming code is included. Both Mermaid diagrams were retained in the rendered article; formula source expressions remain present for the site math renderer."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked internal kenji.blog post targets against content bundles across the locale files. Removed false sorting-algorithm links in Spanish and Portuguese triangle headings and an unrelated Japanese graph link. Added direct references for Cauchy, Descartes, finite complexes and fullerenes."
+        }
+      },
+      "limitations": [
+        "AI review; no human native-speaker or specialist review is recorded.",
+        "Historical claims were checked against the linked Stanford Encyclopedia, BnF catalog and Cauchy paper translation; this is not a peer-reviewed historical study.",
+        "Mathematical claims were checked against cited references and explicit assumptions; this is not a specialist peer review.",
+        "Isolated Hugo build passed for these 13 pages. Full-site build, publication and live-page verification remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/eulers-polyhedron-formula/index.ar.md": {
+      "source": "post/eulers-polyhedron-formula/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "dd66ade7b56f44172567a604d3affc233419393a6771994d35d19308889ba263",
+      "translationHash": "d38b554a9099895a4c8423a8a157c09cce751a56e70be00cd2af74c2b0b2e475",
+      "reviewKind": "ai",
+      "summary": "Compared the complete locale article with the Japanese source. Corrected the scope of Euler’s formula and the genus/Euler–Poincaré formulas, clarified Cauchy’s presentation and publication dates, replaced inaccurate claims about Descartes’ unpublished manuscript, qualified the fullerene result, and fixed malformed internal links.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all article sections in this locale with the Japanese source, including the proof outline, history, topology applications and conclusion. Updated the historical account of Descartes and the Cauchy chronology."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked polyhedron, angular defect, Euler characteristic, genus, orientability, finite cell complex, Betti number and fullerene terminology against the mathematical statements and references."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified the sphere case V−E+F=2, the connected closed orientable genus-g formula χ=2−2g, the finite-cell-complex Euler–Poincaré statement, the 720° angular-defect result for convex polyhedra, and exactly 12 pentagons under the stated fullerene assumptions."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No programming code is included. Both Mermaid diagrams were retained in the rendered article; formula source expressions remain present for the site math renderer."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked internal kenji.blog post targets against content bundles across the locale files. Removed false sorting-algorithm links in Spanish and Portuguese triangle headings and an unrelated Japanese graph link. Added direct references for Cauchy, Descartes, finite complexes and fullerenes."
+        }
+      },
+      "limitations": [
+        "AI review; no human native-speaker or specialist review is recorded.",
+        "Historical claims were checked against the linked Stanford Encyclopedia, BnF catalog and Cauchy paper translation; this is not a peer-reviewed historical study.",
+        "Mathematical claims were checked against cited references and explicit assumptions; this is not a specialist peer review.",
+        "Isolated Hugo build passed for these 13 pages. Full-site build, publication and live-page verification remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/eulers-polyhedron-formula/index.de.md": {
+      "source": "post/eulers-polyhedron-formula/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "dd66ade7b56f44172567a604d3affc233419393a6771994d35d19308889ba263",
+      "translationHash": "761c763dcdf2b4b6d590961593b1095d15222388aa4cbd986668f6429354b6c4",
+      "reviewKind": "ai",
+      "summary": "Compared the complete locale article with the Japanese source. Corrected the scope of Euler’s formula and the genus/Euler–Poincaré formulas, clarified Cauchy’s presentation and publication dates, replaced inaccurate claims about Descartes’ unpublished manuscript, qualified the fullerene result, and fixed malformed internal links.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all article sections in this locale with the Japanese source, including the proof outline, history, topology applications and conclusion. Updated the historical account of Descartes and the Cauchy chronology."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked polyhedron, angular defect, Euler characteristic, genus, orientability, finite cell complex, Betti number and fullerene terminology against the mathematical statements and references."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified the sphere case V−E+F=2, the connected closed orientable genus-g formula χ=2−2g, the finite-cell-complex Euler–Poincaré statement, the 720° angular-defect result for convex polyhedra, and exactly 12 pentagons under the stated fullerene assumptions."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No programming code is included. Both Mermaid diagrams were retained in the rendered article; formula source expressions remain present for the site math renderer."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked internal kenji.blog post targets against content bundles across the locale files. Removed false sorting-algorithm links in Spanish and Portuguese triangle headings and an unrelated Japanese graph link. Added direct references for Cauchy, Descartes, finite complexes and fullerenes."
+        }
+      },
+      "limitations": [
+        "AI review; no human native-speaker or specialist review is recorded.",
+        "Historical claims were checked against the linked Stanford Encyclopedia, BnF catalog and Cauchy paper translation; this is not a peer-reviewed historical study.",
+        "Mathematical claims were checked against cited references and explicit assumptions; this is not a specialist peer review.",
+        "Isolated Hugo build passed for these 13 pages. Full-site build, publication and live-page verification remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/eulers-polyhedron-formula/index.es.md": {
+      "source": "post/eulers-polyhedron-formula/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "dd66ade7b56f44172567a604d3affc233419393a6771994d35d19308889ba263",
+      "translationHash": "63ce04cd66e252b61b2fcce56d3692df30d6b89a51f1ced960850964f5d4320d",
+      "reviewKind": "ai",
+      "summary": "Compared the complete locale article with the Japanese source. Corrected the scope of Euler’s formula and the genus/Euler–Poincaré formulas, clarified Cauchy’s presentation and publication dates, replaced inaccurate claims about Descartes’ unpublished manuscript, qualified the fullerene result, and fixed malformed internal links.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all article sections in this locale with the Japanese source, including the proof outline, history, topology applications and conclusion. Updated the historical account of Descartes and the Cauchy chronology."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked polyhedron, angular defect, Euler characteristic, genus, orientability, finite cell complex, Betti number and fullerene terminology against the mathematical statements and references."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified the sphere case V−E+F=2, the connected closed orientable genus-g formula χ=2−2g, the finite-cell-complex Euler–Poincaré statement, the 720° angular-defect result for convex polyhedra, and exactly 12 pentagons under the stated fullerene assumptions."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No programming code is included. Both Mermaid diagrams were retained in the rendered article; formula source expressions remain present for the site math renderer."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked internal kenji.blog post targets against content bundles across the locale files. Removed false sorting-algorithm links in Spanish and Portuguese triangle headings and an unrelated Japanese graph link. Added direct references for Cauchy, Descartes, finite complexes and fullerenes."
+        }
+      },
+      "limitations": [
+        "AI review; no human native-speaker or specialist review is recorded.",
+        "Historical claims were checked against the linked Stanford Encyclopedia, BnF catalog and Cauchy paper translation; this is not a peer-reviewed historical study.",
+        "Mathematical claims were checked against cited references and explicit assumptions; this is not a specialist peer review.",
+        "Isolated Hugo build passed for these 13 pages. Full-site build, publication and live-page verification remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/eulers-polyhedron-formula/index.fr.md": {
+      "source": "post/eulers-polyhedron-formula/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "dd66ade7b56f44172567a604d3affc233419393a6771994d35d19308889ba263",
+      "translationHash": "8cd3e0a6a0952d9f6586fc9b60254b6082546bfcf7b658b6d92e42b93a6a517b",
+      "reviewKind": "ai",
+      "summary": "Compared the complete locale article with the Japanese source. Corrected the scope of Euler’s formula and the genus/Euler–Poincaré formulas, clarified Cauchy’s presentation and publication dates, replaced inaccurate claims about Descartes’ unpublished manuscript, qualified the fullerene result, and fixed malformed internal links.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all article sections in this locale with the Japanese source, including the proof outline, history, topology applications and conclusion. Updated the historical account of Descartes and the Cauchy chronology."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked polyhedron, angular defect, Euler characteristic, genus, orientability, finite cell complex, Betti number and fullerene terminology against the mathematical statements and references."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified the sphere case V−E+F=2, the connected closed orientable genus-g formula χ=2−2g, the finite-cell-complex Euler–Poincaré statement, the 720° angular-defect result for convex polyhedra, and exactly 12 pentagons under the stated fullerene assumptions."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No programming code is included. Both Mermaid diagrams were retained in the rendered article; formula source expressions remain present for the site math renderer."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked internal kenji.blog post targets against content bundles across the locale files. Removed false sorting-algorithm links in Spanish and Portuguese triangle headings and an unrelated Japanese graph link. Added direct references for Cauchy, Descartes, finite complexes and fullerenes."
+        }
+      },
+      "limitations": [
+        "AI review; no human native-speaker or specialist review is recorded.",
+        "Historical claims were checked against the linked Stanford Encyclopedia, BnF catalog and Cauchy paper translation; this is not a peer-reviewed historical study.",
+        "Mathematical claims were checked against cited references and explicit assumptions; this is not a specialist peer review.",
+        "Isolated Hugo build passed for these 13 pages. Full-site build, publication and live-page verification remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/eulers-polyhedron-formula/index.hi.md": {
+      "source": "post/eulers-polyhedron-formula/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "dd66ade7b56f44172567a604d3affc233419393a6771994d35d19308889ba263",
+      "translationHash": "43fe31f157fa0462e9d26783c8e527454eb173ac2f65283dd83ae558ebb4011c",
+      "reviewKind": "ai",
+      "summary": "Compared the complete locale article with the Japanese source. Corrected the scope of Euler’s formula and the genus/Euler–Poincaré formulas, clarified Cauchy’s presentation and publication dates, replaced inaccurate claims about Descartes’ unpublished manuscript, qualified the fullerene result, and fixed malformed internal links.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all article sections in this locale with the Japanese source, including the proof outline, history, topology applications and conclusion. Updated the historical account of Descartes and the Cauchy chronology."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked polyhedron, angular defect, Euler characteristic, genus, orientability, finite cell complex, Betti number and fullerene terminology against the mathematical statements and references."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified the sphere case V−E+F=2, the connected closed orientable genus-g formula χ=2−2g, the finite-cell-complex Euler–Poincaré statement, the 720° angular-defect result for convex polyhedra, and exactly 12 pentagons under the stated fullerene assumptions."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No programming code is included. Both Mermaid diagrams were retained in the rendered article; formula source expressions remain present for the site math renderer."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked internal kenji.blog post targets against content bundles across the locale files. Removed false sorting-algorithm links in Spanish and Portuguese triangle headings and an unrelated Japanese graph link. Added direct references for Cauchy, Descartes, finite complexes and fullerenes."
+        }
+      },
+      "limitations": [
+        "AI review; no human native-speaker or specialist review is recorded.",
+        "Historical claims were checked against the linked Stanford Encyclopedia, BnF catalog and Cauchy paper translation; this is not a peer-reviewed historical study.",
+        "Mathematical claims were checked against cited references and explicit assumptions; this is not a specialist peer review.",
+        "Isolated Hugo build passed for these 13 pages. Full-site build, publication and live-page verification remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/eulers-polyhedron-formula/index.id.md": {
+      "source": "post/eulers-polyhedron-formula/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "dd66ade7b56f44172567a604d3affc233419393a6771994d35d19308889ba263",
+      "translationHash": "6fb9535f21b046286f9ca4dd9ca68b93459b3cece55964e4a37f16f36a73bee5",
+      "reviewKind": "ai",
+      "summary": "Compared the complete locale article with the Japanese source. Corrected the scope of Euler’s formula and the genus/Euler–Poincaré formulas, clarified Cauchy’s presentation and publication dates, replaced inaccurate claims about Descartes’ unpublished manuscript, qualified the fullerene result, and fixed malformed internal links.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all article sections in this locale with the Japanese source, including the proof outline, history, topology applications and conclusion. Updated the historical account of Descartes and the Cauchy chronology."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked polyhedron, angular defect, Euler characteristic, genus, orientability, finite cell complex, Betti number and fullerene terminology against the mathematical statements and references."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified the sphere case V−E+F=2, the connected closed orientable genus-g formula χ=2−2g, the finite-cell-complex Euler–Poincaré statement, the 720° angular-defect result for convex polyhedra, and exactly 12 pentagons under the stated fullerene assumptions."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No programming code is included. Both Mermaid diagrams were retained in the rendered article; formula source expressions remain present for the site math renderer."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked internal kenji.blog post targets against content bundles across the locale files. Removed false sorting-algorithm links in Spanish and Portuguese triangle headings and an unrelated Japanese graph link. Added direct references for Cauchy, Descartes, finite complexes and fullerenes."
+        }
+      },
+      "limitations": [
+        "AI review; no human native-speaker or specialist review is recorded.",
+        "Historical claims were checked against the linked Stanford Encyclopedia, BnF catalog and Cauchy paper translation; this is not a peer-reviewed historical study.",
+        "Mathematical claims were checked against cited references and explicit assumptions; this is not a specialist peer review.",
+        "Isolated Hugo build passed for these 13 pages. Full-site build, publication and live-page verification remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/eulers-polyhedron-formula/index.ko.md": {
+      "source": "post/eulers-polyhedron-formula/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "dd66ade7b56f44172567a604d3affc233419393a6771994d35d19308889ba263",
+      "translationHash": "c465ca2a06720610d8a9a7d0de477f0d74b208ffc96f0a6a9a8037938cdc43ba",
+      "reviewKind": "ai",
+      "summary": "Compared the complete locale article with the Japanese source. Corrected the scope of Euler’s formula and the genus/Euler–Poincaré formulas, clarified Cauchy’s presentation and publication dates, replaced inaccurate claims about Descartes’ unpublished manuscript, qualified the fullerene result, and fixed malformed internal links.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all article sections in this locale with the Japanese source, including the proof outline, history, topology applications and conclusion. Updated the historical account of Descartes and the Cauchy chronology."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked polyhedron, angular defect, Euler characteristic, genus, orientability, finite cell complex, Betti number and fullerene terminology against the mathematical statements and references."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified the sphere case V−E+F=2, the connected closed orientable genus-g formula χ=2−2g, the finite-cell-complex Euler–Poincaré statement, the 720° angular-defect result for convex polyhedra, and exactly 12 pentagons under the stated fullerene assumptions."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No programming code is included. Both Mermaid diagrams were retained in the rendered article; formula source expressions remain present for the site math renderer."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked internal kenji.blog post targets against content bundles across the locale files. Removed false sorting-algorithm links in Spanish and Portuguese triangle headings and an unrelated Japanese graph link. Added direct references for Cauchy, Descartes, finite complexes and fullerenes."
+        }
+      },
+      "limitations": [
+        "AI review; no human native-speaker or specialist review is recorded.",
+        "Historical claims were checked against the linked Stanford Encyclopedia, BnF catalog and Cauchy paper translation; this is not a peer-reviewed historical study.",
+        "Mathematical claims were checked against cited references and explicit assumptions; this is not a specialist peer review.",
+        "Isolated Hugo build passed for these 13 pages. Full-site build, publication and live-page verification remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/eulers-polyhedron-formula/index.pt.md": {
+      "source": "post/eulers-polyhedron-formula/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "dd66ade7b56f44172567a604d3affc233419393a6771994d35d19308889ba263",
+      "translationHash": "fd958d3e94b85050826670684ef771f5df5f320fa24be4f2b8d51e8136ad3397",
+      "reviewKind": "ai",
+      "summary": "Compared the complete locale article with the Japanese source. Corrected the scope of Euler’s formula and the genus/Euler–Poincaré formulas, clarified Cauchy’s presentation and publication dates, replaced inaccurate claims about Descartes’ unpublished manuscript, qualified the fullerene result, and fixed malformed internal links.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all article sections in this locale with the Japanese source, including the proof outline, history, topology applications and conclusion. Updated the historical account of Descartes and the Cauchy chronology."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked polyhedron, angular defect, Euler characteristic, genus, orientability, finite cell complex, Betti number and fullerene terminology against the mathematical statements and references."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified the sphere case V−E+F=2, the connected closed orientable genus-g formula χ=2−2g, the finite-cell-complex Euler–Poincaré statement, the 720° angular-defect result for convex polyhedra, and exactly 12 pentagons under the stated fullerene assumptions."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No programming code is included. Both Mermaid diagrams were retained in the rendered article; formula source expressions remain present for the site math renderer."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked internal kenji.blog post targets against content bundles across the locale files. Removed false sorting-algorithm links in Spanish and Portuguese triangle headings and an unrelated Japanese graph link. Added direct references for Cauchy, Descartes, finite complexes and fullerenes."
+        }
+      },
+      "limitations": [
+        "AI review; no human native-speaker or specialist review is recorded.",
+        "Historical claims were checked against the linked Stanford Encyclopedia, BnF catalog and Cauchy paper translation; this is not a peer-reviewed historical study.",
+        "Mathematical claims were checked against cited references and explicit assumptions; this is not a specialist peer review.",
+        "Isolated Hugo build passed for these 13 pages. Full-site build, publication and live-page verification remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/eulers-polyhedron-formula/index.ru.md": {
+      "source": "post/eulers-polyhedron-formula/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "dd66ade7b56f44172567a604d3affc233419393a6771994d35d19308889ba263",
+      "translationHash": "38b62dc4b8277b0616e552ee1133c35b6a34b26e7ddf321b17ecd3376c65b8fc",
+      "reviewKind": "ai",
+      "summary": "Compared the complete locale article with the Japanese source. Corrected the scope of Euler’s formula and the genus/Euler–Poincaré formulas, clarified Cauchy’s presentation and publication dates, replaced inaccurate claims about Descartes’ unpublished manuscript, qualified the fullerene result, and fixed malformed internal links.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all article sections in this locale with the Japanese source, including the proof outline, history, topology applications and conclusion. Updated the historical account of Descartes and the Cauchy chronology."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked polyhedron, angular defect, Euler characteristic, genus, orientability, finite cell complex, Betti number and fullerene terminology against the mathematical statements and references."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified the sphere case V−E+F=2, the connected closed orientable genus-g formula χ=2−2g, the finite-cell-complex Euler–Poincaré statement, the 720° angular-defect result for convex polyhedra, and exactly 12 pentagons under the stated fullerene assumptions."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No programming code is included. Both Mermaid diagrams were retained in the rendered article; formula source expressions remain present for the site math renderer."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked internal kenji.blog post targets against content bundles across the locale files. Removed false sorting-algorithm links in Spanish and Portuguese triangle headings and an unrelated Japanese graph link. Added direct references for Cauchy, Descartes, finite complexes and fullerenes."
+        }
+      },
+      "limitations": [
+        "AI review; no human native-speaker or specialist review is recorded.",
+        "Historical claims were checked against the linked Stanford Encyclopedia, BnF catalog and Cauchy paper translation; this is not a peer-reviewed historical study.",
+        "Mathematical claims were checked against cited references and explicit assumptions; this is not a specialist peer review.",
+        "Isolated Hugo build passed for these 13 pages. Full-site build, publication and live-page verification remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/eulers-polyhedron-formula/index.zh-cn.md": {
+      "source": "post/eulers-polyhedron-formula/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "dd66ade7b56f44172567a604d3affc233419393a6771994d35d19308889ba263",
+      "translationHash": "bde9d78ec6faa7aefea339e8b50361794002bf0301a9e42c739cfd3b93050b8e",
+      "reviewKind": "ai",
+      "summary": "Compared the complete locale article with the Japanese source. Corrected the scope of Euler’s formula and the genus/Euler–Poincaré formulas, clarified Cauchy’s presentation and publication dates, replaced inaccurate claims about Descartes’ unpublished manuscript, qualified the fullerene result, and fixed malformed internal links.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all article sections in this locale with the Japanese source, including the proof outline, history, topology applications and conclusion. Updated the historical account of Descartes and the Cauchy chronology."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked polyhedron, angular defect, Euler characteristic, genus, orientability, finite cell complex, Betti number and fullerene terminology against the mathematical statements and references."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified the sphere case V−E+F=2, the connected closed orientable genus-g formula χ=2−2g, the finite-cell-complex Euler–Poincaré statement, the 720° angular-defect result for convex polyhedra, and exactly 12 pentagons under the stated fullerene assumptions."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No programming code is included. Both Mermaid diagrams were retained in the rendered article; formula source expressions remain present for the site math renderer."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked internal kenji.blog post targets against content bundles across the locale files. Removed false sorting-algorithm links in Spanish and Portuguese triangle headings and an unrelated Japanese graph link. Added direct references for Cauchy, Descartes, finite complexes and fullerenes."
+        }
+      },
+      "limitations": [
+        "AI review; no human native-speaker or specialist review is recorded.",
+        "Historical claims were checked against the linked Stanford Encyclopedia, BnF catalog and Cauchy paper translation; this is not a peer-reviewed historical study.",
+        "Mathematical claims were checked against cited references and explicit assumptions; this is not a specialist peer review.",
+        "Isolated Hugo build passed for these 13 pages. Full-site build, publication and live-page verification remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/eulers-polyhedron-formula/index.zh-tw.md": {
+      "source": "post/eulers-polyhedron-formula/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "dd66ade7b56f44172567a604d3affc233419393a6771994d35d19308889ba263",
+      "translationHash": "901aa4439760028d543c2416e20a51bdbfcf55768f7f3e51a5e8f3967e3b40a1",
+      "reviewKind": "ai",
+      "summary": "Compared the complete locale article with the Japanese source. Corrected the scope of Euler’s formula and the genus/Euler–Poincaré formulas, clarified Cauchy’s presentation and publication dates, replaced inaccurate claims about Descartes’ unpublished manuscript, qualified the fullerene result, and fixed malformed internal links.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all article sections in this locale with the Japanese source, including the proof outline, history, topology applications and conclusion. Updated the historical account of Descartes and the Cauchy chronology."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked polyhedron, angular defect, Euler characteristic, genus, orientability, finite cell complex, Betti number and fullerene terminology against the mathematical statements and references."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified the sphere case V−E+F=2, the connected closed orientable genus-g formula χ=2−2g, the finite-cell-complex Euler–Poincaré statement, the 720° angular-defect result for convex polyhedra, and exactly 12 pentagons under the stated fullerene assumptions."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No programming code is included. Both Mermaid diagrams were retained in the rendered article; formula source expressions remain present for the site math renderer."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked internal kenji.blog post targets against content bundles across the locale files. Removed false sorting-algorithm links in Spanish and Portuguese triangle headings and an unrelated Japanese graph link. Added direct references for Cauchy, Descartes, finite complexes and fullerenes."
+        }
+      },
+      "limitations": [
+        "AI review; no human native-speaker or specialist review is recorded.",
+        "Historical claims were checked against the linked Stanford Encyclopedia, BnF catalog and Cauchy paper translation; this is not a peer-reviewed historical study.",
+        "Mathematical claims were checked against cited references and explicit assumptions; this is not a specialist peer review.",
+        "Isolated Hugo build passed for these 13 pages. Full-site build, publication and live-page verification remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    }
+  },
+  "build": {
+    "date": "2026-12-16",
+    "reviewer": "Codex (AI)",
+    "reviewKind": "ai",
+    "command": "hugo --contentDir <temporary content directory containing these five reviewed article bundles> --destination <temporary output> --minify --disableKinds home,section,taxonomy,term,RSS,sitemap,robotsTXT",
+    "hugoVersion": "0.139.0 extended windows/amd64",
+    "result": "success",
+    "generatedLocalizedArticlePages": 13,
+    "staticHtmlChecks": "All pages passed language, canonical, 14 unique hreflang and target, image-alt, duplicate-ID, and replacement-character checks.",
+    "evidence": "docs/translation-review/post/eulers-polyhedron-formula/render-2026-12-16.json",
+    "limitations": [
+      "Build contained five isolated article bundles; not a full production-site build.",
+      "No browser, assistive-technology, deployed-page, or post-publication review was performed."
+    ]
+  }
+}

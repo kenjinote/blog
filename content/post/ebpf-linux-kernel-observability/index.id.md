@@ -97,7 +97,7 @@ Menulis program eBPF dari awal dengan bahasa C dan mengimplementasikan loader me
 Misalnya, jika Anda ingin memantau file yang sedang dibuka (system call `openat`) di seluruh sistem, Anda dapat mewujudkannya dengan skrip 1 baris berikut menggunakan bpftrace.
 
 ```bash
-sudo bpftrace -e 'tracepoint:syscalls:sys_enter_openat { printf("%s %s\n", comm, str(args->filename)); }'
+sudo bpftrace -e 'tracepoint:syscalls:sys_enter_openat { printf("%s %s\n", comm, str(args.filename)); }'
 ```
 Skrip ini dikompilasi ke program eBPF secara internal, dimuat ke kernel, dan dieksekusi. Nama proses (`comm`) dan nama file yang dibuka akan dicetak secara real-time. Kemampuan melakukan operasi sebanyak ini secara aman tanpa modul kernel adalah kehebatan eBPF.
 
@@ -125,8 +125,25 @@ Saat ini, ekosistem eBPF berkembang sangat pesat. Perusahaan teknologi raksasa s
 - **Pixie:** Platform observabilitas Kubernetes untuk pengembang. Ia mengumpulkan metrik, jejak (traces), dan profil aplikasi secara otomatis tanpa perlu mengubah kode.
 - **Porting ke Windows:** Di bawah eBPF Foundation, proyek "eBPF for Windows" sedang berlangsung. Di masa depan, eBPF diharapkan menjadi teknologi lintas platform di mana program eBPF yang sama dapat berjalan tidak hanya di Linux tetapi juga di atas kernel Windows.
 
+## Cakupan Praktis dan Batasan
+
+Verifier meningkatkan keamanan dengan memeriksa program menurut jenis program dan versi kernel, tetapi tidak menjamin sistem bebas dari kegagalan: kerentanan kernel dan kesalahan konfigurasi tetap mungkin, sementara hak akses bergantung pada hook. JIT bergantung pada konfigurasi, CPU, dan jenis program; tidak selalu aktif. Interpreter dapat digunakan dan kinerja bergantung pada beban serta implementasi. Cara akses dan sinkronisasi Map juga bergantung pada jenisnya.
+
+kprobes memiliki batas titik pemasangan. Tracepoint dapat berubah antarversi kernel sehingga bukan ABI stabil, walaupun biasanya lebih mudah dipelihara daripada probe pada fungsi internal. XDP memiliki mode driver native, generic/SKB, dan hardware-offload yang didukung, dengan kemampuan dan kinerja berbeda. Bergantung pada kernel dan konfigurasi, Cilium dapat menerapkan sebagian datapath—misalnya load balancing layanan Kubernetes—dengan eBPF; iptables dapat tetap berjalan bersamanya. Fitur L7 dapat memakai Envoy. eBPF for Windows adalah implementasi terpisah dan tidak menjamin semua program Linux berjalan tanpa perubahan.
+
 ## 7. Kesimpulan
 
 eBPF bukanlah sekadar penambahan fitur, melainkan teknologi platform yang secara mendasar mengubah cara berinteraksi antara kernel OS dan ruang pengguna. Mekanisme untuk menyuntikkan program secara dinamis tanpa mengorbankan keamanan dan stabilitas kernel kini telah menjadi alat yang sangat diperlukan dalam implementasi penyesuaian kinerja, pemecahan masalah terperinci, kontrol jaringan tingkat lanjut, dan keamanan Zero Trust.
 
 Seiring dengan evolusi teknologi cloud-native, cakupan aplikasi eBPF tentu akan semakin meluas. Bagi para insinyur yang tertarik dengan prinsip kerja mendalam Linux, mempelajari eBPF pasti akan menjadi investasi yang sangat berharga untuk meningkatkan pemahaman terhadap sistem ke tingkat yang jauh lebih tinggi.
+
+## Referensi
+
+- [Linux kernel: BPF verifier](https://docs.kernel.org/bpf/verifier.html)
+- [Linux kernel: BPF design Q&A](https://docs.kernel.org/6.18/bpf/bpf_design_QA.html)
+- [Linux kernel: BPF maps](https://docs.kernel.org/bpf/maps.html)
+- [bpftrace: file-open tracing example](https://github.com/bpftrace/bpftrace/blob/master/docs/tutorial_one_liners.md)
+- [Cilium: iptables usage](https://docs.cilium.io/en/stable/network/ebpf/iptables/)
+- [Cilium: Kubernetes without kube-proxy](https://docs.cilium.io/en/stable/network/kubernetes/kubeproxy-free/)
+- [Cilium: Envoy proxy](https://docs.cilium.io/en/stable/security/network/proxy/envoy/)
+- [eBPF for Windows](https://github.com/microsoft/ebpf-for-windows)

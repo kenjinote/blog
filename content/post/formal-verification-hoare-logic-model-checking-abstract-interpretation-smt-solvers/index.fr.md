@@ -25,9 +25,10 @@ Dans ses *Notes on Structured Programming*, publiées en 1970, le lauréat du pr
 > <strong>"Program testing can be used to show the presence of bugs, but never to show their absence!"</strong>
 > (Les tests de programmes peuvent servir à montrer la présence de bugs, mais jamais leur absence !)
 
+Des tests finis peuvent établir une propriété sur un domaine d’entrée fini si tous les cas sont vérifiés. Réussir un échantillon non exhaustif ne prouve généralement pas la correction pour toutes les entrées.
+
 Prenons une simple fonction pure `f(x, y)` acceptant deux entiers signés de 64 bits (`int64_t`). Le nombre total de paires d'entrées possibles est :
 
-Des tests finis peuvent établir une propriété sur un domaine d’entrée fini si tous les cas sont vérifiés. Réussir un échantillon non exhaustif ne prouve généralement pas la correction pour toutes les entrées.
 $$N_{\text{inputs}} = 2^{64} \times 2^{64} = 2^{128} \approx 3,4028 \times 10^{38}$$
 
 Même avec un supercalculateur testant <strong>un milliard ($10^9$) de cas par seconde</strong>, il faudrait environ <strong>$1,08 \times 10^{22}$ années</strong> — soit 780 milliards de fois l'âge de l'univers — pour épuiser toutes les entrées de cette unique fonction ! En présence d'allocations dynamiques sur le tas, de paquets réseau et d'entrelacements (interleavings) non déterministes de threads, l’espace des exécutions peut être non borné ou infini selon le modèle et ses hypothèses.
@@ -49,7 +50,7 @@ public static int binarySearch(int[] a, int key) {
 }
 ```
 
-Lorsque la somme `low + high` dépasse $2^{31} - 1 = 2\,147\,483\,647$, l'addition déborde en un nombre négatif en complément à deux, provoquant immédiatement une exception `ArrayIndexOutOfBoundsException`. [[rapport original de Bloch (2006)]](https://research.google/blog/extra-extra-read-all-about-it-nearly-all-binary-searches-and-mergesorts-are-broken/)
+Lorsque la somme `low + high` dépasse la limite d'un entier signé sur 32 bits, Java replie le résultat en complément à deux vers un nombre négatif ; l'addition elle-même ne déclenche pas d'exception. En revanche, ce `mid` négatif peut provoquer une exception `ArrayIndexOutOfBoundsException` lors de l'accès `a[mid]`. [[rapport original de Bloch (2006)]](https://research.google/blog/extra-extra-read-all-about-it-nearly-all-binary-searches-and-mergesorts-are-broken/) ([Spécification du langage Java, §4.2.2](https://docs.oracle.com/javase/specs/jls/se17/html/jls-4.html#jls-4.2.2))
 
 ### 1.2 Le problème de l'arrêt de Turing (1936) et le théorème de Rice (1953)
 
@@ -111,7 +112,7 @@ $$\begin{aligned}
 Pour une boucle, il faut un invariant et vérifier son initialisation, sa préservation et la condition à la sortie ; cela établit seulement la correction partielle. La correction totale exige aussi une mesure qui diminue à chaque itération selon un ordre bien fondé. Dans l’exemple Dafny ci-dessous, `decreases high - low` remplit ce rôle. Ces obligations ne rendent pas la vérification de tout programme entièrement automatique.
 ### Calcul de la précondition la plus faible
 
-Le calcul de la précondition la plus faible (wp) transforme une postcondition $Q$ en le prédicat le plus faible sur l’état initial qui garantit que la commande $C$ se termine en satisfaisant $Q$. On a notamment : $\mathrm{wp}(\mathrm{skip},Q)=Q$, $\mathrm{wp}(x:=E,Q)=Q[E/x]$ et $\mathrm{wp}(C_1;C_2,Q)=\mathrm{wp}(C_1,\mathrm{wp}(C_2,Q))$ ; pour une conditionnelle, on conjonct les obligations de chaque branche sous sa garde. Pour une boucle, les conditions de vérification couvrent l’initialisation et la préservation de l’invariant, ainsi que la condition de sortie. La correction totale exige aussi une mesure qui décroît selon un ordre bien fondé. Ces obligations structurent la preuve sans rendre automatique la vérification complète de tout programme. [Dijkstra, EWD 472](https://www.cs.utexas.edu/~EWD/transcriptions/EWD04xx/EWD472.html)
+Le calcul de la précondition la plus faible (wp) transforme une postcondition $Q$ en le prédicat le plus faible sur l’état initial qui garantit que la commande $C$ se termine en satisfaisant $Q$.
 
 ### 2.2 Exemple : spécifier une recherche dichotomique et examiner ses obligations de preuve avec Dafny
 
@@ -151,14 +152,14 @@ En **exécution symbolique**, l’outil utilise des entrées symboliques. À cha
 
 ### 3.1 Structures de Kripke et logiques temporelles LTL / CTL
 
-En 1981, <strong>Edmund M. Clarke</strong>, <strong>E. Allen Emerson</strong> et <strong>Joseph Sifakis</strong> (prix Turing 2007) inventèrent le <strong>Model Checking</strong>, tandis que <strong>Leslie Lamport</strong> (prix Turing 2013) créa <strong>TLA+</strong>. Le système concurrent est modélisé par une <strong>structure de Kripke</strong> $M = (S, S_0, R, L)$, et ses propriétés temporelles sont exprimées en <strong>LTL</strong> ou <strong>CTL</strong> :
+La vérification de modèles temporelle est issue des travaux indépendants de Clarke et Emerson (1981), puis de Queille et Sifakis (1982). Clarke, Emerson et Sifakis ont partagé le prix Turing 2007 pour leurs contributions au développement de cette technique. Leslie Lamport a développé TLA+ et reçu le prix Turing 2013 pour ses contributions aux systèmes distribués et concurrents. Le système est généralement représenté par un modèle fini ou une abstraction finie, et ses propriétés sont exprimées en LTL ou CTL. Les résultats ne concernent que le modèle et les hypothèses encodés. ([Clarke and Lerda, 2007](https://www.cs.cmu.edu/~flerda/publications/clarke07model.pdf); [ACM award announcement](https://www.acm.org/binaries/content/assets/press_releases/turing-award-13b.pdf))
 
 1. <strong>Sûreté (Safety — « Rien de mauvais n'arrive jamais »)</strong> : Exclusion mutuelle :
    $$\text{LTL} : \quad \mathbf{G}\, \neg (\text{crit}_1 \land \text{crit}_2) \qquad \text{CTL} : \quad \mathbf{AG}\, \neg (\text{crit}_1 \land \text{crit}_2)$$
 2. <strong>Vivacité (Liveness — « Quelque chose de bon finit toujours par arriver »)</strong> : Absence de famine :
    $$\text{LTL} : \quad \mathbf{G}\, (\text{req}_1 \implies \mathbf{F}\, \text{crit}_1) \qquad \text{CTL} : \quad \mathbf{AG}\, (\text{req}_1 \implies \mathbf{AF}\, \text{crit}_1)$$
 
-Cette formule exprime une exigence de progression, mais ne garantit pas à elle seule que l’implémentation progresse. Si la progression dépend de l’ordonnancement, il faut préciser les hypothèses d’équité pour les actions concernées ; sans elles, le modèle peut autoriser le report indéfini d’un processus activable.
+Cette formule de vivacité exprime une exigence de progression dans le modèle, mais ne garantit pas à elle seule que l’implémentation progresse. Si le progrès dépend de l’ordonnanceur, il faut préciser dans le modèle les hypothèses d’équité pertinentes ; sinon, une exécution peut reporter indéfiniment un processus activable.
 
 ### 3.2 Automates de Büchi, BDDs, IC3 et le succès de TLA+ chez AWS
 
@@ -232,8 +233,6 @@ Les domaines numériques se distinguent par les relations qu’ils préservent e
 L’analyse statique approxime généralement par excès les états accessibles et peut produire de fausses alertes. Ses conclusions se limitent à la propriété, au modèle et aux hypothèses analysés. [Article sur le domaine des octogones](https://mine.perso.lip6.fr/publi/article-mine-HOSC06.pdf), [sur le coût des polyèdres convexes](https://doi.org/10.1016/j.entcs.2018.03.004)
 
 Pour analyser les boucles, on itère les états abstraits afin d’approcher un point fixe. L’<strong>opérateur widening (∇)</strong> accélère la convergence en extrapolant les suites croissantes et permet d’atteindre un post-point fixe sûr en un nombre fini d’étapes. Le narrowing peut améliorer la précision, mais le résultat dépend des opérateurs et de l’ordre d’itération ; en général, ce n’est pas le plus petit point fixe abstrait. [Article original de Cousot et Cousot (1977)](https://www.di.ens.fr/~cousot/COUSOTpapers/publications.www/CousotCousot-POPL-77-ACM-p238--252-1977.pdf)
-
-Les coûts diffèrent aussi : la fermeture standard d’une matrice de bornes différentielles (DBM) pour les octogones coûte $O(n^3)$ avec des contraintes rationnelles/réelles ; un traitement entier de haute précision peut atteindre $O(n^4)$ au pire cas ; les opérations sur les polyèdres convexes ont une complexité exponentielle au pire cas en fonction de la dimension. Le coût pratique dépend de la représentation et de l’opération.
 
 ## 5. Pilier 4 : Assistants de preuve (Coq / Rocq, Lean 4, Isabelle) et synthèse comparative
 

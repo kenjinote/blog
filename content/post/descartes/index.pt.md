@@ -1,6 +1,5 @@
 ---
-title: "René Descartes: Pai da filosofia moderna e fundador da geometria analítica"
-date: "2026-09-24T19:44:38+09:00"
+title: "René Descartes: pai da filosofia moderna e pioneiro da geometria analítica"
 description: "René Descartes é famoso por 'Penso, logo existo'. Exploramos sua vida extraordinária e o nascimento da geometria analítica que revolucionou a história da matemática."
 slug: "descartes"
 date: 2026-09-20T18:50:00+09:00
@@ -17,7 +16,7 @@ tags:
 
 [René Descartes](https://kenji.blog/pt/p/descartes/) (1596-1650) foi um filósofo, matemático e cientista francês. Ele deixou a famosa frase "Penso, logo existo (Cogito, ergo sum)" e é amplamente conhecido como o pai da filosofia moderna. No entanto, o papel que ele desempenhou na história da matemática foi tão imenso quanto suas conquistas filosóficas.
 
-A maior conquista matemática de [Descartes](https://kenji.blog/pt/p/descartes/) foi a criação da **geometria analítica**, que fundiu álgebra e geometria. Neste artigo, explicaremos em detalhes os episódios de sua vida e a revolução que ele trouxe ao mundo da matemática.
+Uma das principais contribuições matemáticas de [Descartes](https://kenji.blog/pt/p/descartes/) foi ajudar a desenvolver a geometria analítica, que usa métodos algébricos para resolver problemas geométricos. Pierre de Fermat também fez contribuições importantes de forma independente. Este artigo apresenta a vida de Descartes e as mudanças que seu trabalho trouxe à matemática.
 
 ## 2. A Vida de [Descartes](https://kenji.blog/pt/p/descartes/): Um Viajante do Pensamento
 
@@ -43,9 +42,9 @@ flowchart TD
 
 O "Discurso do Método", publicado anonimamente por [Descartes](https://kenji.blog/pt/p/descartes/) em 1637, foi acompanhado por três ensaios. Um deles foi a "Geometria" (La Géométrie). Nesta obra, ele apresentou uma ideia inovadora que reescreveu a história da matemática.
 
-### Invenção do Sistema de Coordenadas
+### A aproximação entre álgebra e geometria
 
-Na matemática até então, a "álgebra" lidando com fórmulas e a "geometria" lidando com formas eram consideradas campos inteiramente separados. [Descartes](https://kenji.blog/pt/p/descartes/) descobriu que, ao desenhar duas linhas numéricas ortogonais (o eixo $x$ e o eixo $y$) em um plano, qualquer ponto no plano poderia ser representado como um par de dois números $(x, y)$. Isso é o que chamamos atualmente de **sistema de coordenadas cartesianas**.
+Em *La Géométrie* (1637), Descartes ajudou a aproximar a álgebra e a geometria ao tratar comprimentos algebricamente e desenvolver métodos algébricos para resolver problemas geométricos. A obra, porém, não apresenta o plano de coordenadas moderno que conhecemos, no qual dois eixos perpendiculares fixos associam um par $(x, y)$ a cada ponto. Descartes, Pierre de Fermat e matemáticos posteriores contribuíram para o desenvolvimento dos métodos de coordenadas, que mais tarde receberam o nome de coordenadas cartesianas em homenagem a Descartes.
 
 Isso tornou possível expressar formas geométricas (como linhas, círculos e parábolas) como equações algébricas e resolvê-las por cálculo. Por exemplo, um círculo de raio $r$ centrado na origem é expresso pela seguinte equação:
 
@@ -65,12 +64,12 @@ $$
 
 ## 4. Impacto na Filosofia e na Ciência
 
-A geometria analítica de [Descartes](https://kenji.blog/pt/p/descartes/) tornou-se uma base indispensável para o desenvolvimento subsequente da matemática e da física. Pode-se dizer que a criação do cálculo por [Isaac Newton](/pt/p/newton/) e [Gottfried Leibniz](https://kenji.blog/pt/p/leibniz/) só foi possível por causa do cenário fornecido pelo sistema de coordenadas cartesianas.
+A abordagem algébrica de Descartes tornou-se parte importante dos fundamentos da matemática e da física posteriores. O desenvolvimento do cálculo por Newton e Leibniz baseou-se em muitos avanços matemáticos e não deve ser atribuído apenas ao sistema de coordenadas cartesianas.
 
 Além disso, sua "dúvida metódica" na filosofia, uma abordagem para encontrar verdades certas depois de duvidar de tudo, estabeleceu o espírito do racionalismo que serve de base para a investigação científica.
 
 ## 5. Conclusão
 
-[Descartes](https://kenji.blog/pt/p/descartes/) foi um homem que amava tanto o pensamento que permanece uma anedota de que ele ficava na cama até o final da manhã observando o movimento de uma mosca no teto. (De acordo com uma teoria, tentar expressar o movimento desta mosca levou à ideia do sistema de coordenadas).
+Uma história popular posterior conta que Descartes, ao observar uma mosca enquanto estava deitado na cama, tentou descrever numericamente sua posição e assim concebeu o sistema de coordenadas. Não há evidências históricas que confirmem essa origem; o mais adequado é tratá-la como uma lenda, não como um fato documentado.
 
-A vida e o pensamento de [René Descartes](https://kenji.blog/pt/p/descartes/) continuam a nos dar muita inspiração hoje, transcendendo as fronteiras das disciplinas acadêmicas. Quando consideramos que os gráficos de computador, a IA e todos os tipos de tecnologia científica de hoje operam no sistema de coordenadas que ele deixou para trás, podemos mais uma vez perceber sua grandeza.
+A vida e o pensamento de [René Descartes](https://kenji.blog/pt/p/descartes/) continuam inspirando pessoas de diferentes áreas. Os métodos de coordenadas usados hoje em computação gráfica e na ciência se desenvolveram ao longo do tempo com o trabalho de Descartes e de muitos outros matemáticos.

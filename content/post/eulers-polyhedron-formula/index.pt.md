@@ -10,6 +10,7 @@ tags:
   - "Geometria"
   - "Euler"
   - "Poliedro"
+lastmod: "2026-12-13"
 ---
 
 ## Introdução: Um dos Teoremas Mais Belos da Matemática
@@ -19,6 +20,8 @@ No mundo da matemática, existem algumas fórmulas mágicas que revelam conexõe
 A fórmula é simplesmente esta:
 
 $$V - E + F = 2$$
+
+Para uma decomposição poliédrica finita de uma superfície conexa, fechada e homeomorfa à esfera (em particular, um poliedro convexo), vale $V-E+F=2$.
 
 Aqui, cada letra representa um elemento do poliedro:
 - **$V$** (Vértices): Número de vértices
@@ -45,7 +48,7 @@ De fato, independentemente de qual poliedro regular escolhamos, o resultado é e
 
 ## Uma Demonstração Intuitiva da Fórmula de Euler
 
-Por que é sempre igual a **$2$**? Vejamos uma demonstração intuitiva pelo matemático francês [Augustin-Louis Cauchy](https://kenji.blog/pt/p/cauchy/) (1811). Esta demonstração adota uma abordagem revolucionária ao transformar um sólido 3D em um "grafo planar".
+Por que é sempre igual a **$2$**? Vejamos uma demonstração intuitiva do matemático francês [Augustin-Louis Cauchy](https://kenji.blog/pt/p/cauchy/). Foi apresentada em fevereiro de 1811 e publicada em 1813. A demonstração transforma um sólido 3D num grafo planar.
 
 ### Passo 1: Achatando o Sólido em um Plano
 
@@ -59,7 +62,7 @@ Desenhe diagonais para dividir cada polígono no grafo planar em triângulos.
 Desenhar uma diagonal adiciona 1 aresta ($E$) e 1 face ($F$).
 Portanto, $V - (E + 1) + (F + 1) = V - E + F$, mantendo inalterado o valor da fórmula.
 
-### Passo 3: Removendo [Tri](https://kenji.blog/pt/p/sorting-algorithms/)ângulos do Exterior
+### Passo 3: Removendo Triângulos do Exterior
 
 Quando todas as faces forem triângulos, comece a removê-las uma por uma a partir do exterior.
 Ao removê-las, um dos dois padrões a seguir ocorrerá:
@@ -67,7 +70,7 @@ Ao removê-las, um dos dois padrões a seguir ocorrerá:
 1. **Remover uma aresta exterior**: 1 aresta ($E$) é perdida, e 1 face ($F$) é perdida. O valor da fórmula permanece inalterado.
 2. **Remover duas arestas exteriores e o vértice entre elas**: 1 vértice ($V$) é perdido, 2 arestas ($E$) são perdidas, e 1 face ($F$) é perdida. $(V - 1) - (E - 2) + (F - 1) = V - E + F$, de modo que o valor também permanece inalterado.
 
-### Passo 4: O Último [Tri](https://kenji.blog/pt/p/sorting-algorithms/)ângulo
+### Passo 4: O Último Triângulo
 
 Ao repetir esta operação, restará apenas um único triângulo.
 Este triângulo tem 3 vértices, 3 arestas e 1 face.
@@ -89,16 +92,7 @@ flowchart TD
 
 ## O Manuscrito Secreto de [Descartes](https://kenji.blog/pt/p/descartes/): Outra História de Descoberta
 
-Na verdade, cerca de um século antes de Euler publicar este teorema, o filósofo e matemático francês [René Descartes](https://kenji.blog/pt/p/descartes/) já havia chegado essencialmente ao mesmo resultado.
-[Descartes](https://kenji.blog/pt/p/descartes/) concentrou-se no conceito de "defeito angular" nos vértices de um poliedro.
-A soma dos ângulos que se encontram em um único vértice é de $360^\circ$ em um plano, mas no vértice de um sólido, é sempre menor que $360^\circ$. A essa diferença para chegar a $360^\circ$ dá-se o nome de "defeito angular".
-
-[Descartes](https://kenji.blog/pt/p/descartes/) descobriu um teorema surpreendente: "Se você somar os defeitos angulares de todos os vértices, o total será sempre de $720^\circ$ para qualquer poliedro."
-Expresso como uma fórmula:
-
-$$ \sum (\text{Defeito angular}) = 720^\circ $$
-
-Este teorema é matematicamente equivalente à fórmula de Euler $V - E + F = 2$. No entanto, [Descartes](https://kenji.blog/pt/p/descartes/) nunca publicou esta descoberta, mantendo-a oculta num manuscrito encriptado. Após a sua morte, o manuscrito foi decifrado por Leibniz, mas não se tornou amplamente conhecido. Consequentemente, esta grande propriedade foi redescoberta por Euler e passou à história como a "Fórmula de Euler".
+Descartes tratou dos defeitos angulares num manuscrito inédito, *Progymnasmata de solidorum elementis*, escrito por volta de 1623. Em 1676, Leibniz copiou parte de um manuscrito então guardado por Claude Clerselier. A obra não foi publicada; a cópia foi redescoberta entre os papéis de Leibniz e publicada em 1860. Nos poliedros convexos, a soma dos defeitos angulares é $720^\circ$, equivalente a $V-E+F=2$. Foi um antecedente importante, mas é incorreto dizer que o manuscrito estava cifrado ou que Leibniz o decifrou.
 
 ## O Nascimento da Topologia: "Geometria da Folha de Borracha"
 
@@ -113,6 +107,8 @@ Então, o que acontece ao valor de $V - E + F$ no caso de um poliedro com um "bu
 Na verdade, este valor muda à medida que o número de buracos (género: $g$) aumenta.
 
 A fórmula geral expande-se da seguinte forma:
+
+Numa superfície conexa, fechada e orientável de género $g$, a característica de Euler é $2-2g$.
 
 $$V - E + F = 2 - 2g$$
 
@@ -139,6 +135,8 @@ Ao generalizar os elementos de um poliedro, consideraram a soma alternada do nú
 
 $$ \chi = k_0 - k_1 + k_2 - k_3 + \dots + (-1)^n k_n $$
 
+Num complexo celular finito, a fórmula de Euler–Poincaré é a soma alternada das células e também dos números de Betti.
+
 Aqui, $k_i$ representa o número de elementos de $i$-dimensões.
 [Poincaré](https://kenji.blog/pt/p/poincare/) provou que este $\chi$ está profundamente ligado a invariantes topológicas chamadas "Números de Betti".
 Intuitivamente, o número de Betti $b_i$ representa "o número de buracos de $i$-dimensões".
@@ -152,7 +150,7 @@ Esta descoberta provou que a abordagem combinatória de "contar elementos" coinc
 Os conceitos de topologia, que começaram com a simples equação $V - E + F = 2$, aplicam-se hoje para além da matemática em vários campos científicos.
 
 ### 1. Fulerenos ($C_{60}$) e a Química
-O "fulereno" é uma molécula em que os átomos de carbono se unem sob a forma de uma bola de futebol. Os químicos utilizaram o teorema de Euler para provar teoricamente o facto de que "não se pode criar uma molécula esférica fechada sem 12 pentágonos".
+Numa gaiola clássica de fulereno formada apenas por faces pentagonais e hexagonais, com três arestas em cada vértice, a fórmula de Euler implica que existem exatamente 12 pentágonos.
 
 ### 2. Teoria de Redes e Teoria de Grafos
 A sociedade moderna está repleta de "redes", como o encaminhamento da internet e a conceção de redes de transportes. A fórmula de Euler serve de base para determinar se estas redes podem ser desenhadas num plano sem interseções. É também indispensável para provar o "Teorema das quatro cores".
@@ -167,3 +165,10 @@ Recentemente, despertou interesse na IA e na aprendizagem automática um método
 Uma equação de subtração e adição que até uma criança pode calcular parte dos sólidos platónicos, liga chávenas de café e donuts, e chega até à vanguarda da ciência de dados. Este mesmo facto é o maior encanto da matemática.
 
 Não importa como mudem as formas dos objetos que vemos diariamente, existe uma "essência" que nunca muda. O teorema dos poliedros de Euler fala-nos de tão belas verdades através de mais de 300 anos de história.
+
+## Fontes
+
+- [Cauchy, *Recherches sur les polyèdres* (English translation; read in 1811, published in 1813)](https://www.steelpillow.com/polyhedra/StelFacet/Cauchy1813EngTrans.pdf)
+- [Stanford Encyclopedia of Philosophy, “Descartes’ Mathematics”](https://plato.stanford.edu/archives/fall2022/entries/descartes-mathematics/) and [Bibliothèque nationale de France manuscript record](https://catalogue.bnf.fr/ark:/12148/cb12067962d)
+- [Allen Hatcher, *Algebraic Topology*](https://fanye.scholars.harvard.edu/sites/g/files/omnuum10216/files/fanye/files/algebraic_topology_by_allen_hatcher.pdf)
+- [Max Planck Institute, Euler’s formula and fullerenes](https://www2.fkf.mpg.de/andersen/fullerene/euler.html)

@@ -1,9 +1,8 @@
 ---
-title: "The Doomsday Argument: The 'Time Limit of Human Extinction' Derived by Probability Theory"
-date: "2026-09-24T19:44:38+09:00"
+title: "The Doomsday Argument: Can Birth Rank Tell Us Humanity’s Future?"
 image: "eyecatch.jpg"
 date: 2026-09-14T00:00:51+09:00
-description: "Where are we in the history of humanity? We explain the 'Doomsday Argument,' which probabilistically predicts the timing of human extinction using the Copernican principle and Bayesian inference, with formulas and diagrams."
+description: "An explanation of the Doomsday Argument, Bayesian and delta-t reasoning, and the assumptions and objections behind claims drawn from observer birth rank."
 categories: ["probability-theory", "thought-experiment", "philosophy"]
 tags: ["Bayesian Inference", "Doomsday Argument", "Doomsday Argument", "Mathematics"]
 slug: "doomsday-argument"
@@ -13,24 +12,23 @@ slug: "doomsday-argument"
 
 When will humanity go extinct? This question has long been treated as a theme in religion, philosophy, and science fiction. However, since the 1980s, researchers have emerged who attempted a mathematical approach to this question using **Probability Theory** and **Bayesian Inference**. That is the **Doomsday Argument**, which we will introduce this time.
 
-[The Doomsday Argument](https://kenji.blog/en/p/doomsday-argument/) was first proposed by the physicist Brandon Carter, and later refined by the philosopher John Leslie, astrophysicist J. Richard Gott, and Nick Bostrom among others. The astonishing point of this argument is that it derives an extremely pessimistic prediction about the survival period of humanity based solely on "principles of probability" and "statistical inference," without using complex climate change models, nuclear war simulations, or asteroid collision probabilities.
+The Doomsday Argument is associated with work by Brandon Carter and John Leslie and developed as an observer-selection argument about birth rank. It infers claims about humanity’s future population from our observed rank, but its conclusion depends on how observers are sampled, which reference class is used, and what priors are assigned. Gott’s delta-t argument is related, but it is a distinct argument based on temporal position.
 
 In this article, we will explain in detail what kind of logical structure this **Doomsday Argument** has, starting from the underlying Copernican principle, through mathematical formulas using Bayesian inference, and even discussing counterarguments and its significance in modern times, incorporating diagrams.
 
-## 2. The Underlying Philosophy: The Copernican Principle and the Anthropic Principle
+## 2. Background: The Copernican Principle and Observer Selection
 
-The key to deeply understanding the Doomsday Argument is the **Copernican Principle**. This is an empirical rule stating that "we are not special observers in the universe," and is one of the fundamental prerequisites in astronomy.
+One relevant background idea is the **Copernican Principle**: in cosmology, no location is treated as privileged on sufficiently large scales. Birth-rank reasoning does not follow from that principle alone; it also requires assumptions about how observers are sampled and grouped.
 
-Looking back at history, the Earth was not the center of the universe (heliocentrism), the solar system was not the center of the Milky Way galaxy, and our galaxy was not the center of the universe. Humanity has always advanced science by accepting the fact that "we are not in a special position."
+The heliocentric model placed Earth among the planets orbiting the Sun, and modern cosmology does not assume a privileged location on sufficiently large scales. These ideas motivate care when reasoning about an observer’s position and selection effects.
 
-[The Doomsday Argument](https://kenji.blog/en/p/doomsday-argument/) extends this Copernican Principle not only to "space" but also to "time" and "birth order."
-In other words, it considers that "the fact that you were born in this era, at a specific rank in the entire history of humanity, is by no means special, but merely a random result."
+The Doomsday Argument combines non-privileged-location intuitions with an observer-selection assumption about time or birth rank. In effect, it treats oneself as if randomly sampled from a specified reference class. This assumption is debated and is not identical to the Copernican Principle itself.
 
-Suppose humanity flourishes for billions of years to come, and trillions or quadrillions of humans are born. In that case, the probability of "you" being born as one of the approximately 100 billion people born up to now would be extremely low. Probabilistically, it is more reasonable to think that "the total number of humanity is not that large, and you were born in a very average middle stage" than to think that you are "a very rare early human in human history." This is also a type of Observation Selection Effect.
+The Population Reference Bureau estimated that about 117 billion members of our species had been born through 2022, based on assumptions about past population and birth rates. The calculations below use $n \approx 1.17 \times 10^{11}$ as an illustration; this is not an exact count of any individual’s birth rank.
 
-## 3. John Leslie's Urn Thought Experiment
+## 3. An Urn Analogy for Birth Rank
 
-The philosopher John Leslie devised an "Urn Thought Experiment" to explain this intuitive reasoning clearly.
+The following urn example is a schematic analogy for the likelihood comparison based on birth rank.
 
 There is one urn in front of you whose contents cannot be seen. You know that this urn is **one of the following**:
 
@@ -39,19 +37,19 @@ There is one urn in front of you whose contents cannot be seen. You know that th
 
 You randomly draw one ball from the urn. The number written on that ball was **"7"**.
 
-Now, is this urn the "Small Urn" or the "Large Urn"? Intuitively thinking, since the probability of drawing the very small number 7 out of 10 balls (10%) is much higher than the probability of drawing it by chance out of 1000 balls (0.1%), it is rational for us to infer that **"This is the Small Urn."**
+If the prior probabilities of the two urns are equal, the likelihood of this observation is $1/10$ for the small urn and $1/1000$ for the large urn. Under this setup the posterior favors the small urn. The conclusion also depends on the prior odds and the sampling procedure.
 
 Let's apply this to human history:
 
-*   Ball number = Your birth order (assumed to be about the 100 billionth)
-*   Small Urn = Humanity will go extinct before long, and the total population is small (e.g., 200 billion people)
+*   Ball number = Your birth order (assumed to be about the 117 billionth)
+*   Small Urn = The hypothesis with fewer total births (e.g., 200 billion)
 *   Large Urn = Humanity will build an interstellar civilization, and the total population will be enormous (e.g., 20 trillion people)
 
-The observational fact that you possess the relatively small rank of "100 billionth" serves as strong evidence supporting the hypothesis that "the total population of humanity is small."
+In this example, given equal prior odds and uniform sampling, the rank of "117 billionth" supports the hypothesis with fewer total births.
 
 ```mermaid
 graph TD
-    subgraph "Leslie's Urn Thought Experiment"
+    subgraph "Urn Analogy"
         A["Draw 1 Ball"] -->|"Number was '7'"| B{"What is the Urn?"}
         B -->|"Assume Prior Probabilities are Equal"| C["Hypothesis 1: Urn with 10 Balls"]
         B -->|"Assume Prior Probabilities are Equal"| D["Hypothesis 2: Urn with 1000 Balls"]
@@ -62,7 +60,7 @@ graph TD
 
 ## 4. Mathematical Formulation Using Bayesian Inference
 
-Let's formulate this intuition strictly mathematically using **Bayesian Inference**. [Bayes' Theorem](https://kenji.blog/en/p/bayes-theorem/) is a theorem that shows how to update the probability of a certain hypothesis (posterior probability) when new evidence (observation data) is obtained.
+Here we calculate a simple finite model using **Bayesian inference** and make its assumptions explicit. It is not a model that directly measures the real-world probability of human extinction. [Bayes' Theorem](https://kenji.blog/en/p/bayes-theorem/) is a theorem that shows how to update the probability of a certain hypothesis (posterior probability) when new evidence (observation data) is obtained.
 
 $$ P(H|E) = \frac{P(E|H) \cdot P(H)}{P(E)} $$
 
@@ -74,17 +72,17 @@ Here, each variable has the following meaning:
 *   $P(H|E)$ : Posterior probability (the probability of the hypothesis after considering the evidence)
 
 Let the total number of humanity be $N$, and your birth order be $n$.
-For simplicity, we consider that there are only 2 competing hypotheses.
+For illustration, we use only two competing hypotheses and assign a fixed total number of births to each.
 
-*   $H_{DOOM}$ (Extinction Scenario): Humanity goes extinct early. Total population $N_{DOOM} = 2 \times 10^{11}$ (200 billion people)
-*   $H_{BOOM}$ (Prosperity Scenario): Humanity prospers for a long time. Total population $N_{BOOM} = 2 \times 10^{13}$ (20 trillion people)
+*   $H_{DOOM}$ (Extinction Scenario): Total births are $N_{DOOM} = 2 \times 10^{11}$ (200 billion)
+*   $H_{BOOM}$ (Prosperity Scenario): Total births are $N_{BOOM} = 2 \times 10^{13}$ (20 trillion)
 
-The evidence $E$ is the fact that "your birth order $n$ is about $1 \times 10^{11}$ (100 billion)."
+The evidence $E$ is the fact that "your birth order $n$ is about $1.17 \times 10^{11}$ (117 billion)."
 
-We assume the prior probabilities before obtaining information are equal.
+For illustration, this example assigns equal prior probabilities; they are not empirically established values.
 $$ P(H_{DOOM}) = P(H_{BOOM}) = 0.5 $$
 
-Next, we calculate the likelihood $P(E|H)$ under each hypothesis. Based on the Copernican Principle, we assume that you are chosen with equal probability (uniform distribution) from all humans from the past to the future (principle of indifference).
+Next we calculate the likelihood under each hypothesis. In this example, following a Self-Sampling Assumption (SSA), an observer is treated as equally likely to be selected from everyone in the specified reference class. This sampling rule is a premise of the argument; it is not fixed by the Copernican Principle alone.
 
 $$ P(n | H_{DOOM}) = \frac{1}{N_{DOOM}} = \frac{1}{2 \times 10^{11}} $$
 $$ P(n | H_{BOOM}) = \frac{1}{N_{BOOM}} = \frac{1}{2 \times 10^{13}} $$
@@ -105,29 +103,28 @@ Multiply both sides by $2 \times 10^{11}$:
 
 $$ P(H_{DOOM} | n) = \frac{1}{1 + \frac{2 \times 10^{11}}{2 \times 10^{13}}} = \frac{1}{1 + \frac{1}{100}} = \frac{1}{1.01} \approx 0.9901 $$
 
-Surprisingly, the probability of **"Early Extinction ($H_{DOOM}$)"**, which was 50% in prior probability, has jumped to **about 99%** by performing a Bayesian update using one's own birth order as evidence. The remaining 1% is the probability of the prosperity scenario. This is the mathematical essence of the Doomsday Argument, and an astonishing conclusion that runs counter to intuition.
+In this finite model, the posterior probability of $H_{DOOM}$ is about 99% after conditioning on the stated birth-rank observation. This is a conditional calculation given the two chosen hypotheses, equal priors, reference class, and uniform sampling rule. It is not empirical evidence that human extinction has a 99% chance or will occur by a particular date.
 
 ```mermaid
 pie
-    title Prior Probability (Before Observation)
-    "H_DOOM (Early Extinction)" : 50
-    "H_BOOM (Long Prosperity)" : 50
+    title Prior Probability (Before Observation; Illustrative Model)
+    "H_DOOM (Smaller Total-Birth Hypothesis)" : 50
+    "H_BOOM (Larger Total-Birth Hypothesis)" : 50
 ```
 ```mermaid
 pie
-    title Posterior Probability (After Evidence n=100 Billion)
-    "H_DOOM (Early Extinction)" : 99
-    "H_BOOM (Long Prosperity)" : 1
+    title Posterior Probability (After Conditioning on n; Under These Assumptions)
+    "H_DOOM (Smaller Total-Birth Hypothesis)" : 99
+    "H_BOOM (Larger Total-Birth Hypothesis)" : 1
 ```
 
 ## 5. J. Richard Gott's Delta-t Argument
 
-The physicist J. Richard Gott derived a similar conclusion from a slightly different approach. When he visited the Berlin Wall in 1969, he suddenly wondered, "How much longer will this wall exist?"
+Physicist J. Richard Gott presented a delta-t argument distinct from birth-rank reasoning: it assumes the observation time is a random position within an object’s total duration. His Berlin Wall example considers a visit in 1969 and the wall’s remaining lifetime.
 
 He assumed that he did not visit at a "special" timing in the wall's history, but at a random timing (uniform distribution). Let the past survival period of the wall be $t_{past}$ and the future survival period be $t_{future}$. The total survival period of the wall is $t_{total} = t_{past} + t_{future}$.
 
-He sought the probability that the point in time he visited was not within the first or last 2.5% of the entire $t_{total}$ (in other words, a 95% confidence interval).
-If you are in the middle 95% period, the following inequality holds:
+If the visit time is assumed to be uniform across the object’s full duration, being in the middle 95% implies the following range. It is a 95% interval under that random-time model, not a 95% probability claim independent of its assumptions.
 
 $$ 0.025 \leq \frac{t_{past}}{t_{past} + t_{future}} \leq 0.975 $$
 
@@ -135,23 +132,23 @@ Solving this for $t_{future}$ yields the following:
 
 $$ \frac{1}{39} t_{past} \leq t_{future} \leq 39 \cdot t_{past} $$
 
-Since 8 years had passed since the construction of the Berlin Wall at the time in 1969 ($t_{past} = 8$), Gott predicted that the future survival period of the wall would be "between 0.2 years and 312 years" with a 95% probability. Amazingly, the wall fell 20 years later in 1989, beautifully falling within the range of his prediction.
+With $t_{past}=8$ years for the Berlin Wall, the model gives a 95% interval of about 0.2 to 312 years for its remaining duration. The wall fell 20 years later, in 1989. This retrospective example does not establish the method’s general accuracy or calibration.
 
-Let's apply this **Delta-t Argument** to the survival period of humanity.
-Suppose it has been about 200,000 years since modern humans (Homo sapiens) emerged ($t_{past} = 200,000$ years).
+Applying this **delta-t argument** to the duration of Homo sapiens under the same uniform-time assumption gives the following illustration.
+The Smithsonian describes Homo sapiens as having lived since at least about 300,000 years ago. For this simplified example, let  $t_{past} \approx 300{,}000$ years; the date is an estimate based on fossil evidence.
 Applying the formula from earlier results in the following calculation:
 
-$$ \frac{200,000}{39} \leq t_{future} \leq 39 \times 200,000 $$
-$$ 5,128 \text{ years} \leq t_{future} \leq 7,800,000 \text{ years} $$
+$$ \frac{300,000}{39} \leq t_{future} \leq 39 \times 300,000 $$
+$$ 7,692 \text{ years (approx.)} \leq t_{future} \leq 11,700,000 \text{ years} $$
 
-In other words, the conclusion is drawn that there is a 95% probability that humanity **"will go extinct within the next 5,000 to 7.8 million years."** According to this statistical inference, the probability of humanity continuing to prosper for hundreds of millions or billions of years is extremely low. From the scale of the universe, a period of 7.8 million years is but a fleeting moment.
+Under these assumptions, the result is a model-dependent 95% interval for the remaining duration of Homo sapiens. It should not be read as a definitive probability that humans will actually go extinct within that interval, or as a prediction about all possible forms of future intelligent life.
 
 ```mermaid
 graph LR
-    subgraph "Gott's 95% Confidence Interval"
-        A["Past t_past"] ---|"2.5%"| B["Observation Point"]
-        B ---|"95% Period"| C["Future t_future"]
-        C ---|"2.5%"| D["End Point"]
+    subgraph "95% interval under uniform-time assumption"
+        A["Start of duration"] -. "First 2.5% excluded" .-> B["Lower bound for t_past"]
+        B -->|"Central 95% range for observation time"| C["Upper bound for t_past"]
+        C -. "Last 2.5% excluded" .-> D["End of duration"]
     end
 ```
 
@@ -162,17 +159,17 @@ While it is such a simple and powerful argument, naturally, criticisms and count
 There are mainly two standpoints.
 
 ### Self-Sampling Assumption (SSA)
-This is the standpoint adopted by supporters of the Doomsday Argument. It is the idea that "one should consider oneself as having been randomly selected from all actually existing observers." Based on this, as mentioned above, "the smaller the total population, the higher the probability that one is at their current rank," making the Doomsday Argument valid.
+In outline, SSA treats oneself as if randomly selected from the observers in a specified reference class. This allows the birth-rank likelihood comparison, but both the sampling rule and the choice of reference class are disputed.
 
 ### Self-Indication Assumption (SIA)
-On the other hand, **SIA** serves as a strong counterargument to the Doomsday Argument. SIA asserts that "one should consider oneself as having been randomly selected from all **possible** observers, and therefore, the hypothesis with more observers gives a higher probability that one exists in the first place."
+**SIA** is a self-locating principle under which the evidence that one exists favors, other things equal, hypotheses containing more observers. It should not be reduced to the simple claim that one is sampled from a set of all “possible observers.”
 
 Expressed as a formula, it considers that the prior probability when adopting SIA should be corrected proportionally to the total population $N$ in each hypothesis.
 
 $$ P_{SIA}(H_{BOOM}) \propto N_{BOOM} \times P(H_{BOOM}) $$
 $$ P_{SIA}(H_{DOOM}) \propto N_{DOOM} \times P(H_{DOOM}) $$
 
-If we incorporate this into the Bayesian update formula from earlier, the penalty for the large-population hypothesis ($H_{BOOM}$) (low likelihood) and the bonus for the prior probability (the larger the population, the higher the probability that you exist) perfectly cancel each other out. As a result, it leads to the conclusion that the relative probabilities of $H_{DOOM}$ and $H_{BOOM}$ do not change at all before and after knowing the birth order $n$. If SIA is correct, the Doomsday Argument is logically nullified. However, SIA also possesses other paradoxes, such as "the probability breaking down when assuming an infinite population," and the debate is not fully settled.
+In this finite model, weighting the prior by $N$ and using the same uniform-rank likelihood cancels the population-size factor, so the birth rank no longer changes the relative probabilities. That is a result of this model. There remain disputes over whether to adopt SIA or SSA and how to handle infinite reference classes.
 
 ## 7. The Reference Class Problem
 
@@ -184,21 +181,25 @@ In the calculations so far, we counted ourselves as "one of all the 'human being
 *   In the future, when humanity evolves into "posthumans" through genetic engineering or cybernetization, should they be included in the count?
 *   Are extraterrestrial life forms or highly conscious artificial intelligences (AI) included in the reference class as "observers"?
 
-If super-advanced AI or posthumans are not included in the reference class (separated as a different group), then what the Doomsday Argument suggests is not the "complete extinction of humanity," but merely the "end of the current form of Homo sapiens (transition via evolution into a new species)." A weakness of this argument is that the calculation results and their implications change fundamentally depending on how the reference class is set.
+The birth rank and interpretation of the model can change with the reference class. Whether future posthumans or artificial intelligences belong to the same class is part of the debate; choosing a class alone does not determine whether the outcome is total extinction or a transition to another form.
 
 ```mermaid
 graph TD
     subgraph "Difference Due to Reference Class Setting"
-        A["What do we count ourselves as?"] -->|"Only Homo Sapiens"| B["N = 100 Billion\n(High Probability of Early Extinction)"]
-        A -->|"All Conscious Beings"| C["Universe-scale N\n(Conclusion Changes Greatly)"]
+        A["What do we count ourselves as?"] -->|"Only Homo Sapiens"| B["Birth rank n ≈ 117 billion\n(Homo sapiens only)"]
+        A -->|"All Conscious Beings"| C["Different N\n(Different reference class)"]
         A -->|"Modern Humans + Posthumans"| D["N = Enormous\n(Possibility of Evolution)"]
     end
 ```
 
-## 8. Conclusion: How Should We Face the Doomsday Argument?
+## 8. Assumptions, scope, and sources
 
-At first glance, the Doomsday Argument might seem like just wordplay or a mathematical trick. However, among modern philosophers like Nick Bostrom and institutions studying Existential Risk like the Future of Humanity Institute at Oxford University, this argument continues to be debated seriously.
+- The roughly 99% value follows only in a finite model with two hypotheses, equal priors, and uniform birth-rank sampling. Changing the priors, reference class, or observer-selection rule can change the result. It is not a measured real-world probability of extinction.
+- Gott’s delta-t argument is related to, but distinct from, the Doomsday Argument. It assumes a uniform observation time within an object’s duration; its 95% interval is conditional on that model. The Berlin Wall example is one retrospective case within the interval, not proof of calibration.
+- The Population Reference Bureau’s estimate of about 117 billion births through 2022 depends on assumptions. The evidence that Homo sapiens has existed for at least about 300,000 years is based on fossils. The rounded rank and duration values here are illustrative, not exact individual ranks or forecasts.
 
-This is because the Doomsday Argument serves as a powerful warning against **"unconditionally believing that humanity will continue to prosper infinitely into the future."** The threat of nuclear weapons, runaway artificial intelligence, artificial pandemics via synthetic biology, or climate change—humanity has more means to destroy itself now than ever before.
+[Nick Bostrom’s Doomsday Argument FAQ](https://anthropic-principle.com/faq/) · [J. Richard Gott, “Implications of the Copernican principle for our future prospects” (Nature, 1993)](https://doi.org/10.1038/363315a0) · [Population Reference Bureau: How Many People Have Ever Lived?](https://www.prb.org/news/how-many-people-have-ever-lived-on-earth/) · [Smithsonian: Homo sapiens](https://humanorigins.si.edu/evidence/human-fossils/species/homo-sapiens)
 
-What the Copernican Principle teaches us is the cold hard fact that **"there is no guarantee that the present is a special era that will last forever."** Rather than dismissing this as a mere mathematical paradox, the Doomsday Argument still holds unfading value as an inspiration to re-recognize the vulnerability of the species called humanity and to take action to increase the probability of our survival even a little. We must continue our efforts to increase the number "N" in the future with our own hands, and overturn the prediction of the Doomsday Argument.
+## 9. Conclusion: How Should We Face the Doomsday Argument?
+
+The Doomsday Argument is a debate in probability theory and philosophy about observation selection and self-location. It does not establish a forecast of human extinction; its value is in examining the assumptions behind self-locating inference. Specific existential risks require separate, evidence-based assessment.

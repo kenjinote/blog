@@ -2,7 +2,7 @@
 title: "중심극한정리: 표본평균이 정규분포에 가까워지는 조건과 원리"
 description: "통계학에서 가장 중요한 정리 중 하나인 중심극한정리에 대해, 직관적인 이해부터 수학적 증명, 그리고 Python을 이용한 시뮬레이션까지 상세히 해설합니다."
 date: 2026-09-14T13:20:38+09:00
-lastmod: 2026-11-24T00:00:00+09:00
+lastmod: 2026-12-16T00:00:00+09:00
 image: "eyecatch.jpg"
 categories: ["mathematics", "statistics"]
 tags: ["중심극한정리", "확률", "데이터 과학", "Python"]
@@ -43,10 +43,10 @@ $$
 
 ```mermaid
 graph TD
-    A["모집단 분포(정규분포가 아니어도 됨)"] --> B["크기 n인 표본을 반복해서 추출"]
-    B --> C["각 표본의 평균 계산"]
-    C --> D["여러 표본평균의 분포 확인"]
-    D --> E["n이 커지면 표준화한 분포가 표준정규분포에 가까워짐"]
+    A["i.i.d. 모집단 (유한한 분산; 정규분포일 필요 없음)"] --> B["크기 n인 표본 추출"]
+    B --> C["표본평균 계산"]
+    C --> D["표본평균 표준화"]
+    D --> E["Zₙ의 분포 → N(0,1)"]
 ```
 
 ## 4. Python을 이용한 시뮬레이션
@@ -120,9 +120,9 @@ plt.show()
 
 ### 부록 2: 적용 조건과 정리의 의미
 
-본문에서 다루는 기본 형태에서는 $X_1,\ldots,X_n$ 이 독립동일분포이고, 유한한 평균 $\mu$ 와 유한하고 양수인 분산 $0<\sigma^2<\infty$ 를 가질 것이 요구됩니다. '어떤 분포든'이라는 설명은 이 조건의 범위 내에서 이해해 주십시오. 정규분포에 가까워지는 것은 표준화된 합이나 표본평균의 분포이며, 개별 관측값의 분포가 변하는 것은 아닙니다.
+여기서 다루는 기본형에서는 유한한 평균 $\mu$와 유한한 양의 분산 $0<\sigma^2<\infty$을 가진 i.i.d. 가정이 충분조건입니다. 추가 조건을 만족하면 독립이지만 동일 분포가 아닌 변수에 대한 결과 등 중심극한정리의 더 일반적인 형태도 성립합니다.
 
-### 부록 3: 표준오차와 대수의 법칙
+### 부록 3: 표준오차와 [대수의 법칙](/ko/p/law-of-large-numbers/)
 
 독립성에 의해 표본평균의 기댓값과 분산은 다음과 같습니다. 표준오차는 표본평균의 표준편차이며, 개별 관측값의 표준편차와는 다릅니다.
 
@@ -130,7 +130,8 @@ $$
 E[\bar X_n]=\mu,\qquad \operatorname{Var}(\bar X_n)=\frac{\sigma^2}{n},\qquad \operatorname{SE}(\bar X_n)=\frac{\sigma}{\sqrt n}.
 $$
 
-표본 수를 4배로 늘리면 표준오차는 절반이 됩니다. [대수의 법칙](/ko/p/law-of-large-numbers/)은 표본평균이 $\mu$ 에 가까워짐을 말하고, 중심극한정리는 그 주위의 변동을 $\sqrt{n}$ 배 한 분포의 형태를 말합니다.
+대수의 법칙은 표본평균이 확률수렴으로 $\mu$에 가까워진다고 말합니다. 중심극한정리는 그 주위의 변동을 $\sqrt{n}$배로 스케일했을 때 분포의 형태를 설명합니다.
+
 
 ### 부록 4: 특성함수에 의한 증명 보충
 
@@ -155,3 +156,6 @@ $$
 ## 참고 자료
 
 - [MIT 18.05: Central Limit Theorem and the Law of Large Numbers](https://math.mit.edu/~dav/05.dir/class6-prep.pdf)
+
+
+- J. W. Lindeberg, “Eine neue Herleitung des Exponentialgesetzes in der Wahrscheinlichkeitsrechnung,” *Mathematische Zeitschrift* 15 (1922), 211–225. [DOI](https://doi.org/10.1007/BF01494395)

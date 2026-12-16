@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "article": "post/deepfake_literacy",
+  "source": "post/deepfake_literacy/index.md",
+  "sourceHash": "19eb971fbab23fa30f42481881e3d95088fe56cd588c981b70745cf0bfbb0b8b",
+  "status": "full_scope_ai_review_integrated_unpublished",
+  "reviewedAt": "2026-12-02",
+  "reviewer": "Codex (AI)",
+  "translationsReviewed": [
+    "post/deepfake_literacy/index.en.md",
+    "post/deepfake_literacy/index.zh-cn.md",
+    "post/deepfake_literacy/index.es.md",
+    "post/deepfake_literacy/index.ko.md",
+    "post/deepfake_literacy/index.pt.md",
+    "post/deepfake_literacy/index.zh-tw.md",
+    "post/deepfake_literacy/index.hi.md",
+    "post/deepfake_literacy/index.fr.md",
+    "post/deepfake_literacy/index.de.md",
+    "post/deepfake_literacy/index.ar.md",
+    "post/deepfake_literacy/index.ru.md",
+    "post/deepfake_literacy/index.id.md"
+  ],
+  "reviewedTranslationCount": 12,
+  "reviewEvidence": "docs/translation-review/post/deepfake_literacy/review.json",
+  "scope": [
+    "Full meaning comparison for the introduction, six numbered sections, conclusion, and references",
+    "Terminology: GAN, diffusion models, DCT, rPPG, C2PA, Content Credentials",
+    "Four display-math expressions",
+    "Two Python examples (syntax, logic, limitations) and three Mermaid diagrams",
+    "Four external reference targets and localized internal article links",
+    "Hugo output of 13 available locale article pages"
+  ],
+  "remaining": [
+    "Independent native-speaker and subject-matter review",
+    "Live external-link availability",
+    "Browser visual inspection",
+    "Full-site Hugo build; the isolated full-site process was stopped after the 13 target pages were generated and checked",
+    "Publication and post-publication verification",
+    "Review of all other article bundles; Thai is absent for this article"
+  ],
+  "translationHashes": {
+    "en": "312188bd898cf518d067c0ed280379b1289ce57e3cd6e39432ab3fbad99d52c4",
+    "zh-cn": "eb3e21da2782281cdadc204bd7a2d758ea5fefb2bbc2e867190ae0ffbf363d4a",
+    "es": "4434bf2d5aa6004a7bc9f5984934879a2a785160fe268fe7f678b0786569149f",
+    "ko": "ad6a2417822a884290e80ff4a48bf47864fe9920387da21b01787a521afdc038",
+    "pt": "27259aace9464e6d83efe3ab11452a610ad625cd3774146d0e42fed44bcd8b0f",
+    "zh-tw": "386eb94ecb2154877430ece9ae42114fbf532bfe211837afa268fa05f9f07a4e",
+    "hi": "6aebae3808371e4b141aed5a520b59725e3f18823349549b8f14cafdb31e330b",
+    "fr": "552cb6a2bb612e4f99b7d46ea7802056f23f667857b6adb73a9de6151dadc59e",
+    "de": "be48fcafd131b4ec513db59a7764ece8ba9b46b56c3a54dcb3ba3f426a4c9a97",
+    "ar": "edd4c47b2f1930ac08f6a1c01a23e3eebf1ab3aa0acff5f5c06b8e9c8c9f24a1",
+    "ru": "ba14a51b4780ca0fcadec71ec7e023167b8b60e9601b03a0910ef51c9fd3c966",
+    "id": "72d2550ef9a64aa601ac7161a1c340a0956fc403230748dbbd473d50002f7507"
+  },
+  "updatedAt": "2026-12-16",
+  "buildEvidence": "docs/translation-review/post/deepfake_literacy/render-2026-12-16.json"
+}

@@ -1,7 +1,8 @@
 ---
 title: "Por que consoles antigos podem ser recriados via software: Arquitetura de emuladores — Interpretadores, JIT Dynarec, Fastmem e precisão de ciclo"
-description: "Como consoles formados por chips LSI customizados como NES, SNES, PlayStation 2 e GameCube rodam com precisão de bits em CPUs x86-64 e ARM64 modernas? Da Máquina Universal de Turing às penalidades de predição de desvio, tradução binária dinâmica JIT (Dynarec) com eliminação de flags mortas, armadilhas MMU Fastmem e sincronização de corrotinas com precisão de ciclo."
+description: "Uma visão geral da emulação de consoles, de interpretadores e recompilação JIT ao mapeamento de memória e à sincronização entre chips, abordando o equilíbrio entre precisão, compatibilidade e desempenho."
 slug: "emulator-architecture-interpreter-jit-dynamic-recompilation-cycle-accuracy"
+lastmod: "2026-12-13"
 date: "2026-10-14T12:00:00+09:00"
 image: "eyecatch.jpg"
 categories:
@@ -16,109 +17,264 @@ math: true
 draft: false
 ---
 
-## 1. Do silício à matemática: A Máquina de Turing Universal e o isomorfismo de FSM
+## 1. Do silício à matemática: a máquina de Turing universal e os modelos de estados finitos
 
-O Nintendo Entertainment System (1983), o Super Nintendo (1990), o PlayStation 2 (2000) e o GameCube (2001) não eram computadores de uso geral, mas sim <strong>conjuntos altamente especializados de circuitos integrados sob medida (ASICs e chips LSI customizados)</strong>. Ainda assim, hoje conseguimos executar suas imagens ROM originais em PCs e smartphones equipados com processadores x86-64 ou ARM64 com fidelidade exata de bits. A disciplina da ciência da computação que torna isso possível é a <strong>emulação de hardware</strong>.
+Consoles como NES, SNES, PlayStation 2 e GameCube combinam processadores, memória e dispositivos especializados. Um emulador pode modelar parte do comportamento observável desses sistemas em outro computador e executar software criado para eles. Compatibilidade, temporização e fidelidade dependem da implementação e das configurações.
 
-Como um programa de software rodando em uma arquitetura completamente diferente consegue reproduzir o comportamento físico de milhões de transistores e osciladores de quartzo? O fundamento teórico vem do teorema primordial provado por <strong>Alan Turing</strong> em 1936: a <strong>Máquina de Turing Universal (UTM)</strong>:
+### 1.1 Máquina de Turing universal e computabilidade
+
+Uma máquina de Turing universal consegue simular o cálculo de outra máquina a partir da descrição e dos dados de entrada dela. Alan Turing apresentou esse modelo no artigo de 1936 [“On Computable Numbers, with an Application to the Entscheidungsproblem”](https://cs.stanford.edu/people/trevisan/cs172-07/turing36.pdf). A relação pode ser representada de forma esquemática:
 
 $$U(\langle M \rangle, x) = M(x)$$
 
-Combinada com a <strong>Tese de Church-Turing</strong>, essa equação garante que, se $M$ representa o hardware físico de um console, $\langle M \rangle$ o código-fonte do emulador descrevendo as regras lógicas exatas dos circuitos de $M$, e $x$ os dados da ROM somados aos comandos do controle, qualquer computador hospedeiro (Host) Turing-completo $U$ executando $\langle M \rangle$ produzirá exatamente a mesma sequência de estados e saídas audiovisuais $M(x)$ que o console original.
+Isso demonstra uma possibilidade teórica, não que um emulador específico represente corretamente todos os comportamentos relevantes do hardware ou cumpra prazos de tempo real. Essas questões exigem análise, medições e testes.
 
-Sob a ótica de circuitos digitais, qualquer circuito lógico síncrono guiado por um clock mestre (CPU, PPU de vídeo, APU de áudio) reduz-se matematicamente a uma <strong>Máquina de Estados Finitos Determinística (FSM)</strong>. Seja $S_t \in \mathcal{S}$ o vetor de estado global reunindo todos os registradores, flags, VRAM e WRAM no pulso de clock discreto $t$, e $I_t \in \mathcal{I}$ o vetor de entrada externa. Entre os pulsos $t$ e $t+1$, a rede de portas lógicas combinacionais calcula duas funções matemáticas puras:
+### 1.2 Circuitos digitais como máquinas de estados finitos
 
-$$S_{t+1} = \delta(S_t, I_t), \qquad O_t = \lambda(S_t, I_t)$$
+Em um modelo digital abstrato, registradores e lógica síncrona podem ser descritos por estados discretos, entradas e regras de transição e saída. Se $S_t$ representa o estado do sistema no instante $t$ e $I_t$ a entrada, podemos escrever:
 
-onde $\delta$ é a função de transição de estado e $\lambda$ é a função de saída que gera pixels RGB e amostras de áudio PCM. A álgebra booleana implementada fisicamente por tensões elétricas ($0\,\text{V}$ vs. $3,3\,\text{V}/5\,\text{V}$) em transistores CMOS é <strong>matematicamente isomorfa</strong> às operações bit a bit (`&`, `|`, `^`, `~`, `<<`) que uma CPU hospedeira executa sobre variáveis `uint32_t` e `uint64_t`.
+$$S_{t+1} = \delta(S_t, I_t)$$
+$$O_t = \lambda(S_t, I_t)$$
 
-Portanto, a grande barreira da emulação não é a *computabilidade*, mas a <strong>complexidade computacional sob uma restrição rígida de tempo real</strong>. Em um Super Nintendo NTSC com cristal mestre de $21,477272\,\text{MHz}$, cada quadro de vídeo possui $262$ linhas de varredura (scanlines) de $1364$ ciclos mestres:
+Esse modelo descreve o comportamento lógico. Ele não significa que o emulador reproduza temporização, sinais elétricos ou todos os efeitos físicos do hardware.
 
-$$f_{\text{frame}} = \frac{21.477.272\,\text{Hz}}{262 \times 1364} \approx 60,0988\,\text{Hz} \implies T_{\text{frame}} \approx 16,639\,\text{ms}$$
+### 1.3 Emulação e prazos de tempo real
 
-Enquanto no hardware físico milhões de portas lógicas avaliam $\delta(S_t, I_t)$ <strong>simultaneamente em paralelo espacial</strong> a cada nanossegundo, um emulador precisa serializar todo esse paralelismo em instruções sequenciais e concluir os $357.368$ ciclos do quadro em <strong>menos de $16,639\,\text{milissegundos}$</strong>.
+Para dar uma escala aproximada, o clock mestre nominal do SNES NTSC é de cerca de $21.477272\,\text{MHz}$. Uma estimativa simplificada com 262 linhas e 1364 clocks mestres por linha resulta em aproximadamente 60,1 quadros por segundo, ou 16,64 ms por quadro. O comprimento das linhas, o modo de vídeo, o DMA e os clocks independentes dos dispositivos alteram a temporização real; essa conta não vale exatamente para todos os quadros. O emulador precisa atualizar seu modelo a tempo para manter áudio e vídeo fluidos. Bufferização, escalonamento e desempenho do computador hospedeiro também influenciam.
 
 ---
 
-## 2. Fundamentos de emulação de CPU: Do interpretador Switch à recompilação dinâmica (JIT / Dynarec)
+## 2. Fundamentos da emulação de CPU: interpretadores Switch e código threaded
 
-### 2.1 O interpretador Switch clássico e a penalidade de predição de desvio
+### 2.1 Interpretador clássico de busca, decodificação e execução
 
-A abordagem mais direta para emular uma CPU convidada (Guest) é reproduzir seu ciclo <strong>Fetch $\to$ Decode $\to$ Execute</strong> dentro de um laço `while` contendo um grande `switch (opcode)`.
+Um interpretador pode buscar uma instrução convidada, decodificar seu opcode e executar o handler correspondente dentro de um laço `while` com `switch`. O exemplo em C abaixo é reduzido: omite a maioria das instruções, exceções e detalhes de temporização do barramento.
 
-Embora simples, essa estrutura sofre um severo gargalo microarquitetural em CPUs superescalares modernas: todo o `switch` é compilado em uma única instrução de salto indireto (`jmp *[rax + rdx*8]`). Como os opcodes convidados mudam a todo instante, o <strong>preditor de desvios indiretos (BTB)</strong> da CPU hospedeira erra continuamente nesse ponto, esvaziando (flush) seu pipeline de 14 a 20 estágios e desperdiçando dezenas de ciclos a cada instrução. O uso de <strong>Direct Threaded Code</strong> via endereços de rótulos (`goto *dispatch_table[opcode]`) espalha os saltos indiretos pelo final de cada handler, melhorando a predição, mas não elimina o custo de decodificação individual.
+```c
+void cpu_run_timeslice(CPUState *cpu) {
+    while (cpu->cycles_remaining > 0) {
+        uint8_t opcode = bus_read8(cpu, cpu->pc++);
+        switch (opcode) {
+        case 0xA9: /* LDA #imm: carrega valor imediato */
+            cpu->a = bus_read8(cpu, cpu->pc++);
+            cpu->flag_z = (cpu->a == 0);
+            cpu->flag_n = (cpu->a & 0x80) != 0;
+            cpu->cycles_remaining -= 2;
+            break;
+        case 0x4C: /* JMP abs: salto absoluto */
+            cpu->pc = bus_read16(cpu, cpu->pc);
+            cpu->cycles_remaining -= 3;
+            break;
+        default:
+            cpu_raise_illegal_opcode(cpu, opcode);
+            return;
+        }
+    }
+}
+```
 
-### 2.2 Tradução binária dinâmica (JIT / Dynarec) e eliminação de flags mortas
+Um interpretador Switch costuma ser simples de implementar e depurar. O compilador pode transformar um `switch` denso em uma tabela de saltos com uma ramificação indireta, mas o código gerado depende do compilador, das opções e dos casos. A penalidade de uma previsão incorreta varia conforme o processador hospedeiro e o programa convidado; não há um custo fixo por instrução.
 
-Para superar esse limite, emuladores modernos de alto desempenho (<strong>Dolphin</strong>, <strong>PCSX2</strong>, <strong>RPCS3</strong>, <strong>QEMU TCG</strong>, <strong>Apple Rosetta 2</strong>) utilizam <strong>compilação Just-In-Time / Recompilação Dinâmica (Dynarec)</strong>: traduzem blocos básicos inteiros de código de máquina convidado para código nativo do hospedeiro (x86-64 / ARM64) em tempo de execução e os executam diretamente a partir de um cache de código.
+### 2.2 Previsão de ramificações indiretas
+
+Uma ramificação indireta pode escolher entre vários handlers. A qualidade da previsão depende do projeto do processador, do código gerado e da carga executada. Uma previsão incorreta desperdiça parte do trabalho especulativo, mas a frequência e o custo precisam ser medidos em cada caso.
+
+### 2.3 Direct Threaded Code e interpretadores Tail Call
+
+GCC e Clang oferecem extensões como “labels as values” (`&&label` e `goto *expr`). Com elas, um handler pode saltar diretamente para o próximo, em vez de voltar ao início do laço `switch`. O compilador pode manter esses pontos de despacho separados ou combiná-los. O exemplo a seguir é esquemático e não inclui a tabela completa de opcodes nem o tratamento de erros.
+
+```c
+/* Exemplo esquemático para GCC/Clang; handlers foram omitidos. */
+void cpu_run_threaded(CPUState *cpu) {
+    static const void *dispatch[256] = {
+        [0xA9] = &&op_lda, [0x4C] = &&op_jmp
+    };
+#define DISPATCH() do { \
+    if (cpu->cycles_remaining <= 0) return; \
+    uint8_t op = bus_read8(cpu, cpu->pc++); \
+    goto *dispatch[op]; \
+} while (0)
+    DISPATCH();
+op_lda:
+    cpu->a = bus_read8(cpu, cpu->pc++);
+    cpu->cycles_remaining -= 2;
+    DISPATCH();
+op_jmp:
+    cpu->pc = bus_read16(cpu, cpu->pc);
+    cpu->cycles_remaining -= 3;
+    DISPATCH();
+}
+```
+
+Um interpretador threaded ainda busca e decodifica cada instrução convidada. Um JIT pode reutilizar blocos traduzidos, mas acrescenta custos de compilação, cache e invalidação. Um interpretador Tail Call também é uma opção; depende do compilador e das assinaturas das funções e não garante mais desempenho. Para medições sobre interpretadores e previsão de desvios, consulte [Ertl e Gregg](https://jilp.org/vol5/v5paper12.pdf).
+
+---
+
+## 3. Tradução binária dinâmica (DBT / JIT Dynarec)
+
+Emuladores e sistemas de tradução usam tradução binária dinâmica para executar código convidado em um computador com outra arquitetura. Ela também é chamada de recompilação dinâmica, Dynarec ou compilação Just-in-Time (JIT). Algumas implementações combinam JIT e interpretação.
+
+### 3.1 Fluxo de recompilação JIT
+
+Quando o contador de programa convidado chega a um bloco ainda não traduzido, um JIT pode traduzi-lo e guardar o código hospedeiro gerado em um cache. O bloco pode ser reutilizado enquanto continuar válido. O diagrama mostra um fluxo comum, de forma simplificada.
 
 ```mermaid
 flowchart TD
-    G["Bloco básico de código convidado (MIPS / PowerPC / 65816)"] --> L["1. Elevação para IR SSA (Instruction Lifting)<br/>Decomposição dos opcodes convidados em representação intermediária"]
-    L --> O["2. Passos de otimização IR (Optimization Passes)<br/>Propagação de constantes e eliminação de flags mortas (DFE)"]
-    O --> R["3. Alocação de registradores (Register Allocation)<br/>Mapeamento Linear Scan de registradores convidados para registradores físicos"]
-    R --> E["4. Emissão de código e encadeamento (Block Chaining)<br/>Gravação em páginas executáveis e patch direto de saltos jmp nativos"]
-    E --> X["5. Execução nativa em velocidade total na CPU host<br/>Armadilha de proteção de página captura código automodificável (SMC)"]
+    A["Contador de programa convidado"] --> B{"Há bloco válido no cache JIT?"}
+    B -- "Sim" --> C["Executar código hospedeiro traduzido"]
+    B -- "Não" --> D["Decodificar instruções convidadas e formar bloco"]
+    D --> E["Converter operações para representação intermediária"]
+    E --> F["Otimizar respeitando a semântica convidada"]
+    F --> G["Selecionar instruções hospedeiras e alocar registradores"]
+    G --> H["Gerar e armazenar código traduzido"]
+    H --> C
+    C --> I["Atualizar ciclos, eventos e interrupções"]
 ```
 
-As principais otimizações de um motor Dynarec incluem:
-1. <strong>Eliminação de flags mortas (Dead-Flag Elision)</strong>: Instruções aritméticas atualizam constantemente as flags de status (Z, N, C, V), mas a maioria é sobrescrita pela instrução seguinte sem nunca ser lida. Por meio de análise de vivacidade (Liveness Analysis) na IR SSA, o JIT elimina mais de $80\,\%$ dos cálculos de flags redundantes.
-2. <strong>Alocação física de registradores</strong>: Um alocador Linear Scan mantém os registradores convidados mais acessados diretamente nos registradores de hardware da CPU hospedeira, evitando leituras e escritas na estrutura `CPUState` na RAM.
-3. <strong>Encadeamento de blocos (Block Chaining)</strong>: Quando um bloco compilado A salta para um bloco já compilado B, o JIT altera a instrução `jmp` final de A para apontar diretamente para o endereço nativo de B, contornando o loop despachante em C++.
-4. <strong>Detecção de código automodificável (SMC)</strong>: Quando o jogo sobrescreve seu próprio código na RAM, o emulador intercepta a escrita via máscaras de software ou proteção de página somente leitura (`mprotect` / `VirtualProtect`) e invalida imediatamente os blocos JIT afetados.
+### 3.2 Blocos básicos e representação intermediária SSA
 
-| Critério de avaliação | Interpretador Switch | Interpretador Threaded | Recompilador dinâmico (JIT / Dynarec) |
-| :--- | :--- | :--- | :--- |
-| <strong>Custo por instrução convidada</strong> | $20 \sim 80+$ instruções host | $12 \sim 35$ instruções host | <strong>$1 \sim 4$ instruções nativas host</strong> |
-| <strong>Predição de desvios</strong> | Muito ruim (gargalo único no BTB) | Média (saltos indiretos distribuídos) | <strong>Excelente (saltos diretos nativos e chaining)</strong> |
-| <strong>Eliminação de flags mortas</strong> | Impossível (sem visão entre opcodes) | Muito limitada | <strong>Completa (análise global sobre IR SSA)</strong> |
-| <strong>Complexidade e portabilidade</strong> | Muito simples, C/Rust padrão portável | Requer extensões do compilador | <strong>Muito alta (exige backend por arquitetura)</strong> |
-| <strong>Controle de precisão de ciclo</strong> | Muito fácil (interrompível a cada ciclo) | Fácil | <strong>Difícil (contagem agrupada nas bordas do bloco)</strong> |
+Alguns JITs convertem as instruções convidadas para uma representação intermediária antes de gerar código hospedeiro. A forma Static Single Assignment (SSA) facilita a análise de dependências e certas otimizações. Efeitos implícitos do processador convidado, como flags e acessos à memória, precisam ser preservados quando forem observáveis.
 
----
+### 3.3 Eliminação de flags que não serão usadas
 
-## 3. Barramento de memória e Fastmem: Sequestrando a MMU de hardware do hospedeiro
-
-Em um console, a CPU controla vídeo, áudio e DMA lendo e escrevendo em registradores de <strong>E/S mapeada em memória (MMIO)</strong>. Verificar via software (`if-else`) em cada acesso à memória se o endereço pertence à RAM ou ao MMIO destruiria o desempenho do JIT.
-
-A técnica <strong>Fastmem</strong> resolve esse gargalo utilizando a Unidade de Gerenciamento de Memória (MMU) de hardware do sistema operacional hospedeiro de 64 bits:
-1. O emulador reserva no espaço virtual de 64 bits do hospedeiro uma arena contígua do tamanho exato do espaço de endereçamento convidado (por exemplo, <strong>$4\,\text{GB}$ via `mmap` / `VirtualAlloc`</strong> para um console de 32 bits) e mantém seu ponteiro base em um registrador hospedeiro (`rbx`).
-2. As regiões de RAM física e seus espelhos são mapeadas com permissões de leitura e escrita (`PROT_READ | PROT_WRITE`).
-3. Todas as páginas correspondentes a <strong>registradores MMIO de hardware</strong> são marcadas propositalmente sem permissão de acesso (<strong>`PROT_NONE` / `PAGE_NOACCESS`</strong>).
-
-Dessa forma, o compilador JIT traduz qualquer leitura de memória convidada em <strong>uma única instrução de máquina nativa</strong>:
+Se uma instrução altera flags que são sobrescritas antes de serem lidas, o compilador pode omitir parte desse cálculo. O que pode ser removido depende da sequência de instruções e da implementação; não há uma porcentagem universal. Neste exemplo esquemático, as flags das duas primeiras operações não são usadas, e o desvio verifica apenas se o último resultado é zero.
 
 ```nasm
-; rbx = base da arena virtual de 4 GB, edi = endereço convidado de 32 bits
-mov eax, dword ptr [rbx + rdi]   ; Tradução e leitura em 1 única instrução!
+; Sequência esquemática de instruções convidadas
+ADDS r0, r1, #4      ; flags são sobrescritas antes da leitura
+ADDS r2, r3, r0      ; estas flags também são sobrescritas
+SUBS r4, r2, #1      ; o desvio seguinte consulta somente Z
+BNE  loop_target
 ```
 
-* <strong>Caminho rápido ($99,9\,\%$ dos acessos à RAM)</strong>: A MMU e o TLB físicos do processador hospedeiro resolvem o acesso em 3–4 ciclos com sobrecarga de software zero.
-* <strong>Caminho lento ($0,1\,\%$ dos acessos a MMIO)</strong>: Ao tocar uma página `PROT_NONE`, a MMU hospedeira dispara uma falha de página por hardware (`SIGSEGV` no POSIX ou exceção vetorizada `STATUS_ACCESS_VIOLATION` no Windows). O tratador de sinais do emulador intercepta a falha, decodifica a instrução, chama a função C++ `mmio_read/write()`, atualiza o registrador de destino e avança o ponteiro de instrução `RIP`.
+```c
+/* Pseudocódigo: antes e depois da análise de vivacidade */
+r0 = add_with_flags(r1, 4, &flags);  /* flags não usadas neste exemplo */
+r2 = add_with_flags(r3, r0, &flags);
+r4 = sub_with_flags(r2, 1, &flags);
+if (!flags.z) goto loop_target;
+
+/* Forma simplificada possível; o código real depende do backend. */
+r0 = r1 + 4;
+r2 = r3 + r0;
+r4 = r2 - 1;
+if (r4 != 0) goto loop_target;
+```
+
+### 3.4 Alocação de registradores e encadeamento de blocos
+
+Um backend JIT pode manter valores convidados usados com frequência em registradores hospedeiros durante um bloco traduzido. Quando os registradores não bastam ou um valor precisa sobreviver fora do bloco, ele pode ser enviado à memória. A estratégia depende das arquiteturas convidada e hospedeira e da implementação do JIT.
+
+Alguns JITs encadeiam blocos traduzidos para alcançar um sucessor conhecido sem voltar ao dispatcher central em toda transição. Alvos de desvio dinâmicos ainda podem exigir uma busca. O encadeamento precisa considerar alterações no código, eventos e interrupções.
+
+### 3.5 Código automodificável e coerência de cache
+
+Se o software convidado altera instruções já traduzidas, o emulador precisa detectar a mudança e invalidar ou atualizar os blocos afetados. Pode observar escritas no código, tratar instruções convidadas de gerenciamento de cache, usar proteção de memória ou verificar o código traduzido. A estratégia depende das regras de cache convidadas, do sistema hospedeiro e do projeto do JIT.
 
 ---
 
-## 4. Precisão de ciclo (Cycle Accuracy) e sincronização de corrotinas
+## 4. Sistemas de memória e Fastmem
 
-Por que o lendário desenvolvedor de emuladores <strong>Near (byuu)</strong> afirmou que <strong>emular um Super Nintendo de apenas $3,58\,\text{MHz}$ com 100% de precisão de ciclo exigia uma CPU moderna de $3\,\text{GHz}$</strong>?
+### 4.1 Mapas de memória e E/S mapeada em memória
 
-Emuladores antigos <strong>baseados em scanlines</strong> executavam a CPU por uma linha inteira ($228$ ciclos) antes de a PPU desenhar os 256 pixels daquela linha de uma só vez. Contudo, muitos jogos alteram registradores gráficos (paletas, rolagem ou matrizes do Mode 7) <strong>exatamente no meio do desenho de uma linha (Mid-Scanline)</strong> via CPU ou HDMA. Sem sincronização no ciclo exato do pixel, ocorrem falhas gráficas ou travamentos.
+O espaço de endereços de um console pode conter RAM, espelhos, ROM e registradores de E/S mapeada em memória (MMIO). Uma escrita em MMIO pode iniciar um DMA ou mudar o estado de um dispositivo, em vez de guardar um byte na RAM. O exemplo abaixo mostra uma estratégia de despacho simplificada; os endereços e regras de erro variam conforme o sistema.
+
+```c
+void bus_write32(System *sys, uint32_t addr, uint32_t value) {
+    if (addr < RAM_END) {
+        ram_write32(sys, addr, value);
+    } else if (is_mmio(addr)) {
+        mmio_dispatch_write(sys, addr, value);
+    } else if (is_read_only_rom(addr)) {
+        return; /* política ilustrativa para esta ROM */
+    } else {
+        cpu_raise_bus_error(sys->cpu, addr);
+    }
+}
+```
+
+As verificações de software podem acrescentar trabalho ao caminho da memória. O custo depende do mapa, do padrão de acesso, do hospedeiro e da implementação.
+
+### 4.2 Fastmem
+
+Alguns emuladores usam a memória virtual do computador hospedeiro para encurtar determinados acessos comuns à RAM. Fastmem não tem uma implementação única nem exige sempre reservar uma região contígua de 4 GB. Tamanho e organização das regiões, espelhos, proteção e tratamento de MMIO variam por projeto e plataforma.
+
+Um acesso JIT a uma região de RAM mapeada poderia se parecer com o exemplo abaixo; ele não representa todas as implementações:
+
+```nasm
+; Base e mapeamento do endereço convidado dependem do JIT
+mov eax, dword ptr [rbx + rdi]   ; caminho rápido esquemático para RAM
+```
+
+Fastmem pode reduzir algumas verificações de endereço feitas por software. Acesso à memória e casos especiais como MMIO, regiões não mapeadas e falhas de proteção ainda precisam ser tratados.
+
+---
+
+## 5. Concorrência, temporização e precisão de ciclo
+
+Em um [artigo da Ars Technica de 2011](https://arstechnica.com/gaming/2011/08/accuracy-takes-power-one-mans-3ghz-quest-to-build-a-perfect-snes-emulator/), Near, desenvolvedor do bsnes, relatou que a versão do emulador voltada à precisão exigia cerca de 2–3 GHz de processamento hospedeiro, dependendo do jogo. É uma observação sobre uma época, implementação e carga de trabalho específicas, não um requisito mínimo geral.
+
+### 5.1 Dispositivos e domínios de clock do SNES
+
+O SNES tem vários dispositivos e domínios de clock. O clock mestre NTSC é nominalmente de cerca de $21.477272\,\text{MHz}$. A CPU Ricoh 5A22, o controlador DMA/HDMA e as duas PPUs participam das operações de barramento e vídeo. O subsistema de áudio SPC700/S-DSP usa uma fonte de clock independente, nominalmente de $24.576\,\text{MHz}$; alguns cartuchos incluem chips como SA-1 ou Super FX. Uma única frequência de CPU não descreve toda a temporização. Consulte as [notas de temporização do SNESdev](https://snes.nesdev.org/wiki/Timing).
+
+### 5.2 Efeitos raster e renderização por scanline
+
+Muitas linhas NTSC do SNES têm 1364 clocks mestres, mas há exceções. Um renderizador por scanline pode avançar a CPU durante uma linha e então desenhá-la de uma só vez. Se um registrador muda e retorna ao valor anterior antes da renderização, o efeito intermediário pode se perder.
+
+Um exemplo documentado é [Air Strike Patrol](https://archive.ares-emu.net/near.sh/articles/emulation/state-of-emulation-iii.html). Interrupções temporizadas alteram brevemente o registrador de brilho por algumas linhas para desenhar a sombra da aeronave. Se o emulador só observa o registrador no fim da linha, pode deixar passar a mudança. O diagrama é esquemático e não indica clocks ou pixels exatos.
 
 ```mermaid
 flowchart TD
-    subgraph Inaccurate["Emulação por Scanline (Rápida, mas falha em efeitos raster no meio da linha)"]
-        S1["1. A CPU executa 228 ciclos seguidos<br/>(altera um registrador de paleta no ciclo 112)"] --> S2["2. A PPU renderiza depois os 256 pixels da linha<br/>(aplica erroneamente a nova paleta desde o pixel 0!)"]
+    subgraph Coarse["Agrupamento por scanline: aproximação"]
+        A["CPU avança enquanto o brilho muda por instantes"] --> B["PPU desenha no fim com o estado observado"]
+        B --> C["O efeito intermediário pode ser perdido"]
     end
-
-    subgraph CycleAcc["Sincronização de corrotinas com precisão de ciclo (Catch-up)"]
-        C1["1. A CPU executa até o ciclo exato t = 112<br/>e escreve no registrador MMIO de paleta da PPU"] --> C2["2. Troca imediata para a corrotina da PPU<br/>A PPU alcança o tempo (Catch-up) renderizando os pixels 0 a 111"]
-        C2 --> C3["3. A nova paleta entra em vigor exatamente em t = 112<br/>A PPU renderiza os pixels 112 a 255 com fidelidade absoluta"]
+    subgraph Fine["Sincronização mais detalhada entre dispositivos"]
+        D["CPU escreve em um registrador de vídeo"] --> E["Emulador sincroniza o trabalho pendente da PPU"]
+        E --> F["Emulação continua com o novo valor"]
     end
 ```
 
-Em emuladores precisos ao ciclo como <strong>bsnes / higan / Ares</strong>, CPU, PPU, SMP e DSP rodam como <strong>corrotinas cooperativas em espaço de usuário (`libco`)</strong>. Sempre que um chip realiza uma operação observável por outro, `co_switch()` alterna o contexto em cerca de 10 instruções assembly para que o chip alvo alcance exatamente o clock mestre atual.
+### 5.3 Sincronização com eventos e corrotinas
 
-Além disso, a engenharia moderna de emulação enfrenta três fronteiras avançadas:
-* <strong>Ponto flutuante não IEEE-754</strong>: O Emotion Engine e as unidades vetoriais do PS2 não possuem `Inf` nem `NaN` e zeram números denormais, exigindo que o PCSX2 aplique máscaras e saturação SIMD para evitar explosões na física dos jogos.
-* <strong>Run-Ahead para eliminação de latência</strong>: Ao simular silenciosamente $N$ quadros à frente em segundo plano com salvamentos de estado (Savestates) ultrarrápidos na RAM, o emulador pula o atraso do buffer interno do próprio jogo, respondendo mais rápido que o console original em uma TV de tubo (CRT).
-* <strong>FPGA e preservação do patrimônio digital</strong>: Ao lado da reconstrução de portas lógicas em hardware via <strong>FPGA (MiSTer)</strong> em Verilog/VHDL, o código-fonte de emuladores precisos funciona como <strong>documentação de hardware executável</strong>, preservando a história da arte digital contra a inevitável degradação física dos chips de silício originais.
+Os modelos de CPU, PPU, DMA e áudio podem ser coordenados com um escalonador de eventos ou corrotinas cooperativas como [libco](https://bsnes.org/articles/cooperative-threading). O escalonador pode avançar um dispositivo quando ele precisa sincronizar com outro. Granularidade, custo de troca e fidelidade dependem da implementação. Dispositivos com clocks independentes, como o áudio do SNES, também exigem modelar as relações de clock e os pontos de sincronização.
+
+| Área | Técnica | Ideia central | Observações |
+| :--- | :--- | :--- | :--- |
+| Execução de CPU | Interpretador Switch | Busca, decodifica e executa instruções em um laço | Estrutura simples; temporização depende do modelo |
+| Execução de CPU | Threaded code / tail call | Despacha de um handler de opcode para outro | Efeito depende do compilador, hospedeiro e carga |
+| Execução de CPU | JIT / Dynarec | Traduz blocos convidados e reutiliza código hospedeiro | Exige backend, cache, invalidação e gestão de eventos |
+| CPU / sistema operacional | HLE | Substitui partes de BIOS, OS ou DSP por rotinas hospedeiras | Pode diferir do comportamento de baixo nível |
+| Memória | Despacho de barramento por software | Encaminha acessos a RAM, ROM ou MMIO | Custo e precisão dependem do mapa e da implementação |
+| Memória | Fastmem | Usa memória virtual hospedeira em alguns caminhos | MMIO, proteção e exceções exigem tratamento próprio |
+| Sincronização | Agrupamento por scanline | Agrupa o avanço de CPU e PPU em intervalos | Pode perder mudanças dentro da linha |
+| Sincronização | Eventos / granularidade fina | Avança dispositivos em clocks ou eventos escolhidos | Representa interações mais detalhadas; custo depende do modelo |
+
+---
+
+## 6. Ponto flutuante, Run-Ahead, FPGA e preservação digital
+
+### 6.1 Comportamento de ponto flutuante do PlayStation 2
+
+A Emotion Engine e as unidades vetoriais VU0/VU1 do PlayStation 2 não seguem IEEE 754 em todos os detalhes. Alguns padrões de bits que IEEE 754 usa para `Inf` e `NaN` podem ter outra interpretação nas unidades do PS2. Overflow, valores não normalizados e arredondamento variam conforme a unidade e a instrução. Consulte a [referência técnica do PS2](https://israpps.github.io/ps2tek/) e a [implementação e configurações do PCSX2](https://github.com/PCSX2/pcsx2/blob/master/pcsx2/Config.h).
+
+Ao traduzir instruções de ponto flutuante convidadas para operações hospedeiras, o emulador precisa considerar a semântica convidada. A mesma entrada pode gerar outro resultado no hospedeiro. O PCSX2 tem opções de comportamento EE/VU e correções específicas por jogo; isso não significa que todas as operações usem o mesmo caminho.
+
+### 6.2 Run-Ahead e latência interna do jogo
+
+Alguns jogos levam um ou mais quadros para mostrar uma entrada depois de lê-la. Run-Ahead usa estados salvos e simulação futura configurável para compensar parte dessa latência interna. O efeito depende do jogo e das opções, e aumenta a carga no hospedeiro. Não há garantia de reduzir toda a latência entre controle e tela nem de superar sempre o console original. Consulte a [documentação do Run-Ahead do Libretro](https://docs.libretro.com/guides/runahead/).
+
+Um exemplo simplificado com dois quadros de latência pode ser escrito assim:
+
+$$S'_{T-1} = \delta(S_{T-2}, I_{\text{new}}), \quad S'_T = \delta(S'_{T-1}, I_{\text{new}})$$
+
+Nesse esquema, as saídas intermediárias são descartadas. O tratamento real do estado e da saída varia por implementação.
+
+### 6.3 FPGA e emulação por software
+
+Uma FPGA tem blocos lógicos configuráveis e conexões reconfiguráveis; seus núcleos podem ser descritos em Verilog ou VHDL. Projetos como o MiSTer FPGA e dispositivos comerciais como o Analogue Pocket usam essa abordagem. A implementação em FPGA não corresponde automaticamente ao hardware original. Projetos de FPGA e emuladores de software dependem de modelos, medições e validação.
+
+### 6.4 Preservação digital
+
+Documentação de hardware, imagens verificadas de software, informações de direitos e leitores utilizáveis ajudam a preservar o patrimônio digital. Mídias e componentes eletrônicos podem falhar de maneiras diferentes. Um emulador permite executar certos programas em outros sistemas, mas o código-fonte sozinho não preserva todos os comportamentos do hardware.

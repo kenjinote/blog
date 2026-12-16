@@ -1,0 +1,452 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/dotnetコマンドで.gitignoreを生成する/index.ar.md": {
+      "source": "post/dotnetコマンドで.gitignoreを生成する/index.md",
+      "sourceHash": "f1dd99d2d1dd0c53d6fc325e36b7bcce0166646d640fea82788e8ecfc45a55d4",
+      "translationHash": "1d1548190743b4e4340f83d30393445379c917700761d0c66569b03e8e60c7a6",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "導入条件、.NET 10 LTS推奨と.NET 6サポート終了、生成手順、既存ファイル保護、SDK版で出力が変わる点を日本語原文と照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "SDK、LTS、.gitignore、WinGet、--dry-run/--forceの技術用語・識別子を原文と公式資料に照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式・数値計算はない。バージョン・終了コード・サイズの記載は実機確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "dotnet new gitignore、--dry-run、--force、dotnet --list-sdksと.NET 10.0.401の出力例を確認。既存ファイル時の終了コード73と保護挙動を一時ディレクトリで検証。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "公式Microsoft Learn/.NET参照先3件と本文の対応を照合。URLは言語別ページを確認。内部記事リンクなし。"
+        }
+      },
+      "summary": "日本語原文とこの翻訳の全節・コード・参考資料を照合し、現行.NET SDKでの手順、既存.gitignoreの保護、SDKごとのテンプレート差を反映。",
+      "limitations": [
+        "校閲者はCodex (AI)。ネイティブ話者による自然さ・地域用語の校閲は未実施。",
+        "外部確認は公式参照先3件に限り、専門家の人手レビューは行っていない。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/dotnetコマンドで.gitignoreを生成する/index.de.md": {
+      "source": "post/dotnetコマンドで.gitignoreを生成する/index.md",
+      "sourceHash": "f1dd99d2d1dd0c53d6fc325e36b7bcce0166646d640fea82788e8ecfc45a55d4",
+      "translationHash": "e986115481bf18834818fa2412415ae18d4b5d218d6cdfd0e7c91e78f902dd1a",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "導入条件、.NET 10 LTS推奨と.NET 6サポート終了、生成手順、既存ファイル保護、SDK版で出力が変わる点を日本語原文と照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "SDK、LTS、.gitignore、WinGet、--dry-run/--forceの技術用語・識別子を原文と公式資料に照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式・数値計算はない。バージョン・終了コード・サイズの記載は実機確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "dotnet new gitignore、--dry-run、--force、dotnet --list-sdksと.NET 10.0.401の出力例を確認。既存ファイル時の終了コード73と保護挙動を一時ディレクトリで検証。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "公式Microsoft Learn/.NET参照先3件と本文の対応を照合。URLは言語別ページを確認。内部記事リンクなし。"
+        }
+      },
+      "summary": "日本語原文とこの翻訳の全節・コード・参考資料を照合し、現行.NET SDKでの手順、既存.gitignoreの保護、SDKごとのテンプレート差を反映。",
+      "limitations": [
+        "校閲者はCodex (AI)。ネイティブ話者による自然さ・地域用語の校閲は未実施。",
+        "外部確認は公式参照先3件に限り、専門家の人手レビューは行っていない。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/dotnetコマンドで.gitignoreを生成する/index.en.md": {
+      "source": "post/dotnetコマンドで.gitignoreを生成する/index.md",
+      "sourceHash": "f1dd99d2d1dd0c53d6fc325e36b7bcce0166646d640fea82788e8ecfc45a55d4",
+      "translationHash": "92d8525f2958aa98cb6fec9fc0d46b171fc6137b931e8d67851f10241bff4729",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "導入条件、.NET 10 LTS推奨と.NET 6サポート終了、生成手順、既存ファイル保護、SDK版で出力が変わる点を日本語原文と照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "SDK、LTS、.gitignore、WinGet、--dry-run/--forceの技術用語・識別子を原文と公式資料に照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式・数値計算はない。バージョン・終了コード・サイズの記載は実機確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "dotnet new gitignore、--dry-run、--force、dotnet --list-sdksと.NET 10.0.401の出力例を確認。既存ファイル時の終了コード73と保護挙動を一時ディレクトリで検証。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "公式Microsoft Learn/.NET参照先3件と本文の対応を照合。URLは言語別ページを確認。内部記事リンクなし。"
+        }
+      },
+      "summary": "日本語原文とこの翻訳の全節・コード・参考資料を照合し、現行.NET SDKでの手順、既存.gitignoreの保護、SDKごとのテンプレート差を反映。",
+      "limitations": [
+        "校閲者はCodex (AI)。ネイティブ話者による自然さ・地域用語の校閲は未実施。",
+        "外部確認は公式参照先3件に限り、専門家の人手レビューは行っていない。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/dotnetコマンドで.gitignoreを生成する/index.es.md": {
+      "source": "post/dotnetコマンドで.gitignoreを生成する/index.md",
+      "sourceHash": "f1dd99d2d1dd0c53d6fc325e36b7bcce0166646d640fea82788e8ecfc45a55d4",
+      "translationHash": "fab00f99dc32c51d4d0a508f8979fbb6520f50ea261ad8da1ecc04ab96cfb362",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "導入条件、.NET 10 LTS推奨と.NET 6サポート終了、生成手順、既存ファイル保護、SDK版で出力が変わる点を日本語原文と照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "SDK、LTS、.gitignore、WinGet、--dry-run/--forceの技術用語・識別子を原文と公式資料に照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式・数値計算はない。バージョン・終了コード・サイズの記載は実機確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "dotnet new gitignore、--dry-run、--force、dotnet --list-sdksと.NET 10.0.401の出力例を確認。既存ファイル時の終了コード73と保護挙動を一時ディレクトリで検証。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "公式Microsoft Learn/.NET参照先3件と本文の対応を照合。URLは言語別ページを確認。内部記事リンクなし。"
+        }
+      },
+      "summary": "日本語原文とこの翻訳の全節・コード・参考資料を照合し、現行.NET SDKでの手順、既存.gitignoreの保護、SDKごとのテンプレート差を反映。",
+      "limitations": [
+        "校閲者はCodex (AI)。ネイティブ話者による自然さ・地域用語の校閲は未実施。",
+        "外部確認は公式参照先3件に限り、専門家の人手レビューは行っていない。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/dotnetコマンドで.gitignoreを生成する/index.fr.md": {
+      "source": "post/dotnetコマンドで.gitignoreを生成する/index.md",
+      "sourceHash": "f1dd99d2d1dd0c53d6fc325e36b7bcce0166646d640fea82788e8ecfc45a55d4",
+      "translationHash": "355be721a80736ade33c75326199663b1346592b5e8a15b437f2791c5c1010f3",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "導入条件、.NET 10 LTS推奨と.NET 6サポート終了、生成手順、既存ファイル保護、SDK版で出力が変わる点を日本語原文と照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "SDK、LTS、.gitignore、WinGet、--dry-run/--forceの技術用語・識別子を原文と公式資料に照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式・数値計算はない。バージョン・終了コード・サイズの記載は実機確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "dotnet new gitignore、--dry-run、--force、dotnet --list-sdksと.NET 10.0.401の出力例を確認。既存ファイル時の終了コード73と保護挙動を一時ディレクトリで検証。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "公式Microsoft Learn/.NET参照先3件と本文の対応を照合。URLは言語別ページを確認。内部記事リンクなし。"
+        }
+      },
+      "summary": "日本語原文とこの翻訳の全節・コード・参考資料を照合し、現行.NET SDKでの手順、既存.gitignoreの保護、SDKごとのテンプレート差を反映。",
+      "limitations": [
+        "校閲者はCodex (AI)。ネイティブ話者による自然さ・地域用語の校閲は未実施。",
+        "外部確認は公式参照先3件に限り、専門家の人手レビューは行っていない。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/dotnetコマンドで.gitignoreを生成する/index.hi.md": {
+      "source": "post/dotnetコマンドで.gitignoreを生成する/index.md",
+      "sourceHash": "f1dd99d2d1dd0c53d6fc325e36b7bcce0166646d640fea82788e8ecfc45a55d4",
+      "translationHash": "af6a9877747f060575e4e81d4efc21e20e06f918e0ede801a8fb2e998eeb2e71",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "導入条件、.NET 10 LTS推奨と.NET 6サポート終了、生成手順、既存ファイル保護、SDK版で出力が変わる点を日本語原文と照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "SDK、LTS、.gitignore、WinGet、--dry-run/--forceの技術用語・識別子を原文と公式資料に照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式・数値計算はない。バージョン・終了コード・サイズの記載は実機確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "dotnet new gitignore、--dry-run、--force、dotnet --list-sdksと.NET 10.0.401の出力例を確認。既存ファイル時の終了コード73と保護挙動を一時ディレクトリで検証。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "公式Microsoft Learn/.NET参照先3件と本文の対応を照合。URLは言語別ページを確認。内部記事リンクなし。"
+        }
+      },
+      "summary": "日本語原文とこの翻訳の全節・コード・参考資料を照合し、現行.NET SDKでの手順、既存.gitignoreの保護、SDKごとのテンプレート差を反映。",
+      "limitations": [
+        "校閲者はCodex (AI)。ネイティブ話者による自然さ・地域用語の校閲は未実施。",
+        "外部確認は公式参照先3件に限り、専門家の人手レビューは行っていない。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/dotnetコマンドで.gitignoreを生成する/index.id.md": {
+      "source": "post/dotnetコマンドで.gitignoreを生成する/index.md",
+      "sourceHash": "f1dd99d2d1dd0c53d6fc325e36b7bcce0166646d640fea82788e8ecfc45a55d4",
+      "translationHash": "6e4044d96e08935a969f27bc460d1c29a4ced5fa5df6554c03b3cf3f18502cb2",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "導入条件、.NET 10 LTS推奨と.NET 6サポート終了、生成手順、既存ファイル保護、SDK版で出力が変わる点を日本語原文と照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "SDK、LTS、.gitignore、WinGet、--dry-run/--forceの技術用語・識別子を原文と公式資料に照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式・数値計算はない。バージョン・終了コード・サイズの記載は実機確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "dotnet new gitignore、--dry-run、--force、dotnet --list-sdksと.NET 10.0.401の出力例を確認。既存ファイル時の終了コード73と保護挙動を一時ディレクトリで検証。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "公式Microsoft Learn/.NET参照先3件と本文の対応を照合。URLは言語別ページを確認。内部記事リンクなし。"
+        }
+      },
+      "summary": "日本語原文とこの翻訳の全節・コード・参考資料を照合し、現行.NET SDKでの手順、既存.gitignoreの保護、SDKごとのテンプレート差を反映。",
+      "limitations": [
+        "校閲者はCodex (AI)。ネイティブ話者による自然さ・地域用語の校閲は未実施。",
+        "外部確認は公式参照先3件に限り、専門家の人手レビューは行っていない。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/dotnetコマンドで.gitignoreを生成する/index.ko.md": {
+      "source": "post/dotnetコマンドで.gitignoreを生成する/index.md",
+      "sourceHash": "f1dd99d2d1dd0c53d6fc325e36b7bcce0166646d640fea82788e8ecfc45a55d4",
+      "translationHash": "03f7b3dd53fdaf267a399a3aa3089a1422e31c4516ce406a96b7ef29bcd750ae",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "導入条件、.NET 10 LTS推奨と.NET 6サポート終了、生成手順、既存ファイル保護、SDK版で出力が変わる点を日本語原文と照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "SDK、LTS、.gitignore、WinGet、--dry-run/--forceの技術用語・識別子を原文と公式資料に照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式・数値計算はない。バージョン・終了コード・サイズの記載は実機確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "dotnet new gitignore、--dry-run、--force、dotnet --list-sdksと.NET 10.0.401の出力例を確認。既存ファイル時の終了コード73と保護挙動を一時ディレクトリで検証。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "公式Microsoft Learn/.NET参照先3件と本文の対応を照合。URLは言語別ページを確認。内部記事リンクなし。"
+        }
+      },
+      "summary": "日本語原文とこの翻訳の全節・コード・参考資料を照合し、現行.NET SDKでの手順、既存.gitignoreの保護、SDKごとのテンプレート差を反映。",
+      "limitations": [
+        "校閲者はCodex (AI)。ネイティブ話者による自然さ・地域用語の校閲は未実施。",
+        "外部確認は公式参照先3件に限り、専門家の人手レビューは行っていない。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/dotnetコマンドで.gitignoreを生成する/index.pt.md": {
+      "source": "post/dotnetコマンドで.gitignoreを生成する/index.md",
+      "sourceHash": "f1dd99d2d1dd0c53d6fc325e36b7bcce0166646d640fea82788e8ecfc45a55d4",
+      "translationHash": "7cdac115debae47b7df2de262cb7d392b599487172533c898eda71735b4714e4",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "導入条件、.NET 10 LTS推奨と.NET 6サポート終了、生成手順、既存ファイル保護、SDK版で出力が変わる点を日本語原文と照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "SDK、LTS、.gitignore、WinGet、--dry-run/--forceの技術用語・識別子を原文と公式資料に照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式・数値計算はない。バージョン・終了コード・サイズの記載は実機確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "dotnet new gitignore、--dry-run、--force、dotnet --list-sdksと.NET 10.0.401の出力例を確認。既存ファイル時の終了コード73と保護挙動を一時ディレクトリで検証。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "公式Microsoft Learn/.NET参照先3件と本文の対応を照合。URLは言語別ページを確認。内部記事リンクなし。"
+        }
+      },
+      "summary": "日本語原文とこの翻訳の全節・コード・参考資料を照合し、現行.NET SDKでの手順、既存.gitignoreの保護、SDKごとのテンプレート差を反映。",
+      "limitations": [
+        "校閲者はCodex (AI)。ネイティブ話者による自然さ・地域用語の校閲は未実施。",
+        "外部確認は公式参照先3件に限り、専門家の人手レビューは行っていない。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/dotnetコマンドで.gitignoreを生成する/index.ru.md": {
+      "source": "post/dotnetコマンドで.gitignoreを生成する/index.md",
+      "sourceHash": "f1dd99d2d1dd0c53d6fc325e36b7bcce0166646d640fea82788e8ecfc45a55d4",
+      "translationHash": "912d391aa150745eb2fddadb767bfb2d3d41091c15e0a15892c878b917e7ff79",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "導入条件、.NET 10 LTS推奨と.NET 6サポート終了、生成手順、既存ファイル保護、SDK版で出力が変わる点を日本語原文と照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "SDK、LTS、.gitignore、WinGet、--dry-run/--forceの技術用語・識別子を原文と公式資料に照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式・数値計算はない。バージョン・終了コード・サイズの記載は実機確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "dotnet new gitignore、--dry-run、--force、dotnet --list-sdksと.NET 10.0.401の出力例を確認。既存ファイル時の終了コード73と保護挙動を一時ディレクトリで検証。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "公式Microsoft Learn/.NET参照先3件と本文の対応を照合。URLは言語別ページを確認。内部記事リンクなし。"
+        }
+      },
+      "summary": "日本語原文とこの翻訳の全節・コード・参考資料を照合し、現行.NET SDKでの手順、既存.gitignoreの保護、SDKごとのテンプレート差を反映。",
+      "limitations": [
+        "校閲者はCodex (AI)。ネイティブ話者による自然さ・地域用語の校閲は未実施。",
+        "外部確認は公式参照先3件に限り、専門家の人手レビューは行っていない。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/dotnetコマンドで.gitignoreを生成する/index.zh-cn.md": {
+      "source": "post/dotnetコマンドで.gitignoreを生成する/index.md",
+      "sourceHash": "f1dd99d2d1dd0c53d6fc325e36b7bcce0166646d640fea82788e8ecfc45a55d4",
+      "translationHash": "7a4d7a1aa6714d0a0a1ed75a71ccf8e664f7a33c90823ccb930c219a7198f0c4",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "導入条件、.NET 10 LTS推奨と.NET 6サポート終了、生成手順、既存ファイル保護、SDK版で出力が変わる点を日本語原文と照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "SDK、LTS、.gitignore、WinGet、--dry-run/--forceの技術用語・識別子を原文と公式資料に照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式・数値計算はない。バージョン・終了コード・サイズの記載は実機確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "dotnet new gitignore、--dry-run、--force、dotnet --list-sdksと.NET 10.0.401の出力例を確認。既存ファイル時の終了コード73と保護挙動を一時ディレクトリで検証。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "公式Microsoft Learn/.NET参照先3件と本文の対応を照合。URLは言語別ページを確認。内部記事リンクなし。"
+        }
+      },
+      "summary": "日本語原文とこの翻訳の全節・コード・参考資料を照合し、現行.NET SDKでの手順、既存.gitignoreの保護、SDKごとのテンプレート差を反映。",
+      "limitations": [
+        "校閲者はCodex (AI)。ネイティブ話者による自然さ・地域用語の校閲は未実施。",
+        "外部確認は公式参照先3件に限り、専門家の人手レビューは行っていない。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/dotnetコマンドで.gitignoreを生成する/index.zh-tw.md": {
+      "source": "post/dotnetコマンドで.gitignoreを生成する/index.md",
+      "sourceHash": "f1dd99d2d1dd0c53d6fc325e36b7bcce0166646d640fea82788e8ecfc45a55d4",
+      "translationHash": "abbaac893d76f23e5a95c8cde708852b27f59c037385de2c9e6e72cc27b9803b",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "導入条件、.NET 10 LTS推奨と.NET 6サポート終了、生成手順、既存ファイル保護、SDK版で出力が変わる点を日本語原文と照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "SDK、LTS、.gitignore、WinGet、--dry-run/--forceの技術用語・識別子を原文と公式資料に照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式・数値計算はない。バージョン・終了コード・サイズの記載は実機確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "dotnet new gitignore、--dry-run、--force、dotnet --list-sdksと.NET 10.0.401の出力例を確認。既存ファイル時の終了コード73と保護挙動を一時ディレクトリで検証。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "公式Microsoft Learn/.NET参照先3件と本文の対応を照合。URLは言語別ページを確認。内部記事リンクなし。"
+        }
+      },
+      "summary": "日本語原文とこの翻訳の全節・コード・参考資料を照合し、現行.NET SDKでの手順、既存.gitignoreの保護、SDKごとのテンプレート差を反映。",
+      "limitations": [
+        "校閲者はCodex (AI)。ネイティブ話者による自然さ・地域用語の校閲は未実施。",
+        "外部確認は公式参照先3件に限り、専門家の人手レビューは行っていない。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    }
+  },
+  "build": {
+    "date": "2026-12-16",
+    "reviewer": "Codex (AI)",
+    "reviewKind": "ai",
+    "command": "hugo --contentDir <temporary content directory containing these five reviewed article bundles> --destination <temporary output> --minify --disableKinds home,section,taxonomy,term,RSS,sitemap,robotsTXT",
+    "hugoVersion": "hugo v0.139.0-dacef0df92a9a20072b4eaa42003e1a63ace8f41+extended windows/amd64 BuildDate=2024-11-18T16:17:45Z VendorInfo=gohugoio",
+    "result": "success",
+    "generatedLocalizedArticlePages": 13,
+    "staticHtmlChecks": "All 13 pages passed language, canonical, 14 unique hreflang and target, image-alt, duplicate-ID, and replacement-character checks.",
+    "evidence": "docs/translation-review/post/dotnetコマンドで.gitignoreを生成する/render-2026-12-16.json",
+    "limitations": [
+      "This isolated article-slice build does not validate the complete production site, JavaScript behavior, visual rendering, accessibility with assistive technology, publication, or live pages.",
+      "Portuguese theme translation warnings are unrelated theme UI strings and were not validated here."
+    ]
+  }
+}

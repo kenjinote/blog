@@ -10,7 +10,7 @@ image: eyecatch.jpg
 
 ## 引言：为什么仅仅依靠“容器”是不够的？
 
-在现代软件开发中，以Docker为代表的容器技术已成为不可或缺的存在。容器通过将应用程序及其依赖项打包到一个镜像中，解决了长期存在的“在开发环境中能运行但在生产环境中无法运行”的难题，并带来了压倒性的“可移植性”。
+容器将应用及其依赖打包成镜像，有助于复现运行环境。但它们无法消除主机内核或外部服务等差异，也不能保证开发和生产环境中的行为完全相同。
 
 然而，随着系统的发展并开始采用微服务架构，就需要运营和管理成百上千的容器。此时面临的是如下所示的集群管理挑战：
 
@@ -26,9 +26,9 @@ image: eyecatch.jpg
 
 ## Kubernetes的起源：Google内部系统“Borg”
 
-Kubernetes压倒性的成熟度和可扩展性源于Google的内部系统“Borg”。为了支撑拥有数十亿用户的搜索引擎、Gmail、YouTube等服务，Google每周都会启动并管理数十亿个容器。Kubernetes正是基于其核心Borg的设计思想和运营经验，作为开源项目从零开始重新设计的产物。
+Kubernetes借鉴了Google内部集群管理系统Borg的实践经验，并于2014年以开源项目形式发布。它既不是公开版Borg，也不是对Borg的简单重写。常见的“每周启动数十亿个容器”说法没有清晰的统计范围和口径，因此本文不采用这一数字。
 
-Borg的开发者们带入Kubernetes的最重要的范式之一，就是“声明式API (Declarative API)”和“协调循环 (Reconciliation Loop)”的概念。
+Borg和Omega的运维经验构成了Kubernetes发展背景的一部分。在Kubernetes中，用户通过API对象声明期望状态，控制器则持续调整观测到的状态，使其逐步接近期望状态。
 
 ### 声明式API (Desired State) 的设计理念
 
@@ -46,62 +46,67 @@ Kubernetes主要由两个核心部分构成：**控制平面 (Control Plane)** �
 
 ```mermaid
 graph TD
-    subgraph Control_Plane ["Control Plane (Master)"]
+    subgraph Control_Plane ["Control Plane"]
         API["kube-apiserver"]
-        ETCD["etcd (Key-Value Store)"]
+        ETCD["etcd (API data store)"]
         SCHED["kube-scheduler"]
         CM["kube-controller-manager"]
-        API -- "Read/Write" --> ETCD
+        API -- "Read/Write API data" --> ETCD
         API -- "Watch" --> SCHED
         API -- "Watch" --> CM
     end
 
     subgraph Worker_Node_1 ["Worker Node 1"]
         KLET1["kubelet"]
-        KPRX1["kube-proxy"]
-        POD1["Pod (Containers)"]
-        KLET1 -- "Manage" --> POD1
+        CRI1["CRI runtime"]
+        PROXY1["kube-proxy or network equivalent"]
+        POD1["Pod"]
+        API -- "Pod spec / status" --> KLET1
+        KLET1 -- "CRI" --> CRI1
+        CRI1 --> POD1
+        API -- "Service / EndpointSlice state" --> PROXY1
     end
 
     subgraph Worker_Node_2 ["Worker Node 2"]
         KLET2["kubelet"]
-        KPRX2["kube-proxy"]
-        POD2["Pod (Containers)"]
-        KLET2 -- "Manage" --> POD2
+        CRI2["CRI runtime"]
+        PROXY2["kube-proxy or network equivalent"]
+        POD2["Pod"]
+        API -- "Pod spec / status" --> KLET2
+        KLET2 -- "CRI" --> CRI2
+        CRI2 --> POD2
+        API -- "Service / EndpointSlice state" --> PROXY2
     end
-
-    API -- "Communicate" --> KLET1
-    API -- "Communicate" --> KLET2
 ```
 
 ### 控制平面 (Control Plane)：集群的大脑
 
-控制平面是负责控制整个集群的组件群。通常，为了保证高可用性，它会由多台服务器组成。
+Control Plane由提供和保存集群API状态、并通过控制循环协调工作负载的组件组成。学习或小型集群可以使用单个Control Plane节点；高可用部署则可将这些组件分布到多个节点。
 
 #### 1. kube-apiserver
-它是Kubernetes所有通信的入口。来自用户的kubectl命令（API请求）以及内部组件之间的通信，都将经过此API Server。它负责身份验证、授权、验证请求的有效性，并对后面提到的etcd进行数据的读写操作。
+该组件提供Kubernetes API。kubectl和集群组件通过API请求读取和更改集群对象。API Server负责身份验证、授权和请求校验，并将API数据持久化到etcd。
 
 #### 2. etcd
-它是一个分布式且高可用的键值存储。它是唯一一个持久保存Kubernetes集群“所有状态（元数据、配置信息、运行状态）”的数据库。etcd数据的丢失意味着集群的死亡，因此需要进行严格的备份。
+用于保存Kubernetes API持久化数据的一致性、高可用键值存储。Secret数据默认不会在etcd中加密；应启用静态数据加密、使用最小权限RBAC，并保护etcd备份。
 
 #### 3. kube-scheduler
-它负责检测新创建的（尚未决定分配到哪个节点上的）Pod，并根据各工作节点的资源状况（CPU、内存、磁盘等）以及用户指定的约束条件（例如希望将该Pod分配到配备GPU的节点，或与特定的Pod分配到不同的节点等）进行计算，为其分配最合适的节点。
+kube-scheduler会监视尚未分配节点的Pod。它根据资源请求和调度约束筛选节点，对可行候选项进行评分并选出一个节点；这并不意味着它保证找到数学意义上的“最优”节点。
 
 #### 4. kube-controller-manager
-它是监视集群内状态并填补期望状态与当前状态之间差异（运行协调循环）的各类控制器的集合体。例如，它包括Node Controller（检测节点宕机）、ReplicaSet Controller（维持指定数量的Pod处于运行状态）、Endpoint Controller（关联Service与Pod）等。
+kube-controller-manager运行多个控制器，例如Node Controller、ReplicaSet Controller，以及维护Service与Pod端点数据的EndpointSlice Controller。控制器通过API Server让观测到的状态逐步接近期望状态。
 
 ### 工作节点 (Worker Node)：工作负载的执行环境
 
 工作节点是实际运行应用程序容器 (Pod) 的服务器。
 
 #### 1. kubelet
-它是在各节点上运行的“代理”。它从API Server接收指令，并命令容器运行时启动或停止容器。此外，它还执行容器的健康检查（Liveness Probe和Readiness Probe），并定期向API Server报告其自身节点的状态以及正在运行的Pod的状态。
+每个节点上的代理会协调Pod规范与实际运行的容器。它通过CRI与运行时通信，并向API Server报告节点和Pod状态。它也会执行探针：liveness探针失败可能导致容器重启；readiness探针失败则会使其退出Service流量转发目标。
 
 #### 2. kube-proxy
-它是在各节点上运行的网络代理，在网络层面上实现了Kubernetes中“Service”这一抽象概念。它通过操作iptables或IPVS等，将来自集群内外的流量路由并负载均衡到合适的Pod。
+kube-proxy在每个节点管理规则，将发往Service虚拟IP的流量转发到相应端点；它可以使用iptables或nftables。并非每个集群都必须运行kube-proxy，提供等效功能的网络实现可以替代它。IPVS模式已在Kubernetes 1.35中弃用。
 
 #### 3. Container Runtime
-它是实际运行容器进程的软件。早期使用的是Docker (dockershim)，但现在标准使用符合CRI (Container Runtime Interface) 规范的 containerd 或 CRI-O 等。
+kubelet通过Container Runtime Interface（CRI）与containerd或CRI-O等运行时通信，以运行Pod中的容器。Kubernetes内置的dockershim已在v1.24中移除。若要使用Docker Engine作为运行时，可选择兼容CRI的适配器cri-dockerd。
 
 ---
 
@@ -114,20 +119,29 @@ graph TD
 
 一个Pod内可以包含一个或多个容器。同一个Pod内的容器群共享以下内容：
 - **网络命名空间 (Network Namespace)**：相同的IP地址和端口空间（可以通过localhost相互通信）
-- **存储卷 (Storage Volumes)**：挂载相同的磁盘卷，实现文件共享
+- **存储卷（Storage Volumes）**：如果在Pod规范中定义Volume，并将它挂载到每个需要它的容器，Pod内的容器就可以共享数据。Volume不会自动挂载到所有容器。
 
 ### Sidecar 模式 (Sidecar Pattern)
 
 Pod概念带来的最大好处之一，就是实现了**Sidecar模式**等容器设计模式。
 在不修改主要应用程序容器的情况下，可以将执行辅助作用（如日志转发、流量加密及代理、数据同步等）的“Sidecar容器”附加到同一个Pod中。
 
-例如，在服务网格（如Istio）中，Envoy代理作为Sidecar被注入到所有的Pod中，应用程序本身无需感知，即可实现高级流量控制和双向TLS加密。
+在Service Mesh的sidecar模式中，可以向Pod加入Envoy等代理，在不修改应用代码的情况下管理流量或提供双向TLS。并非所有Service Mesh都必须使用sidecar，也存在无sidecar的设计。
 
 ---
 
+## 官方文档
+
+- [Kubernetes 架构](https://kubernetes.io/docs/concepts/architecture/)
+- [控制器](https://kubernetes.io/docs/concepts/architecture/controller/)
+- [Pod](https://kubernetes.io/docs/concepts/workloads/pods/)
+- [容器运行时](https://kubernetes.io/docs/setup/production-environment/container-runtimes/)
+- [Secret 最佳实践](https://kubernetes.io/docs/concepts/security/secrets-good-practices/)
+- [Service 与代理](https://kubernetes.io/docs/reference/networking/virtual-ips/)
+- [Borg 与 Kubernetes](https://kubernetes.io/blog/2015/04/borg-predecessor-to-kubernetes/)
+
 ## 总结：基础设施的抽象与生态系统
 
-Kubernetes已经超越了单纯的容器管理工具，演变成为抽象了整个云基础设施的“云原生时代的操作系统”。无论底层基础架构是AWS、GCP还是本地部署 (On-premises)，开发者都可以通过通用的Kubernetes API来操作基础设施。
 
-以Kubernetes为中心，已经形成了一个庞大的生态系统，例如使用Helm进行包管理，使用ArgoCD或Flux实现GitOps，以及使用Prometheus进行监控等。
-虽然它的学习曲线绝对不算平缓，但只要理解了源于Borg的稳健架构和声明式的设计理念，它必将成为稳定运营大规模复杂系统的强有力武器。
+Kubernetes是以声明方式管理容器化工作负载的平台。统一API有助于在不同环境间迁移工作负载，但无法消除存储、网络、身份和运维方面的差异。可移植性还取决于云厂商专属功能和系统设计。
+Helm、Argo CD或Flux、Prometheus等工具构成了广泛的生态。Kubernetes也带来学习和运维成本，应结合工作负载的规模与需求判断是否适用。

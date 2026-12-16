@@ -25,9 +25,10 @@ draft: false
 > <strong>"Program testing can be used to show the presence of bugs, but never to show their absence!"</strong>
 > (प्रोग्राम टेस्टिंग का उपयोग बग्स की <strong>उपस्थिति</strong> दिखाने के लिए तो किया जा सकता है, लेकिन उनकी <strong>अनुपस्थिति</strong> साबित करने के लिए कभी नहीं!)
 
+यदि किसी सीमित इनपुट डोमेन के सभी मामलों की जाँच हो, तो सीमित परीक्षण उस डोमेन के लिए किसी गुण को सिद्ध कर सकते हैं। लेकिन कुछ चुने हुए परीक्षण पास होना सामान्यतः सभी इनपुट के लिए प्रोग्राम की शुद्धता सिद्ध नहीं करता।
+
 एक अत्यंत सरल फ़ंक्शन `f(x, y)` की कल्पना करें जो दो 64-बिट पूर्णांक (`int64_t`) लेता है। इसके कुल संभावित इनपुट जोड़ों की संख्या है:
 
-यदि किसी सीमित इनपुट डोमेन के सभी मामलों की जाँच हो, तो सीमित परीक्षण उस डोमेन के लिए किसी गुण को सिद्ध कर सकते हैं। लेकिन कुछ चुने हुए परीक्षण पास होना सामान्यतः सभी इनपुट के लिए प्रोग्राम की शुद्धता सिद्ध नहीं करता।
 $$N_{\text{inputs}} = 2^{64} \times 2^{64} = 2^{128} \approx 3.4028 \times 10^{38}$$
 
 यदि कोई सुपरकंप्यूटर <strong>प्रति सेकंड एक अरब ($10^9$) टेस्ट</strong> चलाए, तो सभी इनपुट जांचने में लगभग <strong>$1.08 \times 10^{22}$ वर्ष</strong> लगेंगे — जो ब्रह्मांड की आयु का लगभग 780 अरब गुना है! डायनेमिक मेमोरी, नेटवर्क पैकेट और मल्टीथ्रेडिंग जोड़ने पर, मॉडल और मान्यताओं के अनुसार निष्पादन-अंतरिक्ष असीमित या अनंत हो सकता है।
@@ -49,17 +50,17 @@ public static int binarySearch(int[] a, int key) {
 }
 ```
 
-जब बड़े ऐरे में `low + high` का योग 32-बिट पूर्णांक की अधिकतम सीमा ($2^{31} - 1 = 2,147,483,647$) को पार करता है, तो वह ओवरफ्लो होकर ऋणात्मक हो जाता है और तुरंत `ArrayIndexOutOfBoundsException` से क्रैश हो जाता है। [[Bloch की मूल 2006 रिपोर्ट]](https://research.google/blog/extra-extra-read-all-about-it-nearly-all-binary-searches-and-mergesorts-are-broken/)
+जब बड़े ऐरे में `low + high` का योग 32-बिट signed पूर्णांक की अधिकतम सीमा ($2^{31} - 1 = 2,147,483,647$) को पार करता है, तो Java में योग ऋणात्मक मान पर wrap हो जाता है; जोड़ने की क्रिया स्वयं exception नहीं फेंकती। लेकिन ऋणात्मक `mid` के कारण `a[mid]` ऐरे एक्सेस पर `ArrayIndexOutOfBoundsException` हो सकता है। [[Bloch की मूल 2006 रिपोर्ट]](https://research.google/blog/extra-extra-read-all-about-it-nearly-all-binary-searches-and-mergesorts-are-broken/) ([Java Language Specification, §4.2.2](https://docs.oracle.com/javase/specs/jls/se17/html/jls-4.html#jls-4.2.2))
 
 ### 1.2 ट्यूरिंग की हॉल्टिंग समस्या (1936) और राइस का प्रमेय (1953)
 
-कोई सामान्य विश्लेषक हर प्रोग्राम $P$ और इनपुट के लिए यह निर्णय क्यों नहीं कर सकता कि प्रोग्राम रुकेगा या नहीं? हॉल्टिंग समस्या ऐसी सटीक विधि को असंभव ठहराती है जो सभी प्रोग्रामों और इनपुट के लिए हमेशा समाप्त हो। राइस का प्रमेय इस सीमा को प्रोग्रामों द्वारा गणना किए गए आंशिक फलनों के गैर-तुच्छ बाह्य गुणों तक बढ़ाता है:
+कोई सामान्य विश्लेषक हर प्रोग्राम $P$ और इनपुट के लिए यह निर्णय क्यों नहीं कर सकता कि प्रोग्राम रुकेगा या नहीं? हॉल्टिंग समस्या ऐसी सटीक विधि को असंभव ठहराती है जो सभी प्रोग्रामों और इनपुट के लिए हमेशा समाप्त हो। राइस का प्रमेय इस सीमा को प्रोग्रामों द्वारा गणना किए गए आंशिक फलनों के गैर-तुच्छ extensional गुणों तक बढ़ाता है—अर्थात ऐसे गुण जो केवल गणना किए गए फलन पर निर्भर करते हैं:
 
-$$\text{प्रमेय (Rice, 1953): आंशिक रूप से गणनीय फलनों का प्रत्येक गैर-तुच्छ बाह्य गुण } \mathcal{S} \text{ अनिर्णयनीय होता है।}$$
+$$\text{प्रमेय (Rice, 1953): partial computable फलनों का प्रत्येक गैर-तुच्छ extensional गुण } \mathcal{S} \text{ अनिर्णेय है।}$$
 
 ([Stanford Encyclopedia of Philosophy: Recursive Functions, §3.2](https://plato.stanford.edu/archives/sum2025/entries/recursive-functions/index.html#Undecidability))
 
-राइस का प्रमेय प्रोग्राम द्वारा गणना किए गए आंशिक फलन के गैर-तुच्छ बाह्य गुणों पर लागू होता है; यह शून्य से भाग जैसी रनटाइम घटनाओं का सीधे निर्णय नहीं करता। किसी खास घटना की अनिर्णयता सिद्ध करने के लिए अलग औपचारिक निरूपण और reduction चाहिए। सामान्य विश्लेषक सभी Turing-complete प्रोग्रामों के लिए सभी हॉल्टिंग प्रश्नों और ऐसे गुणों का निर्णय नहीं कर सकता। व्यावहारिक उपकरण दायरा सीमित करते हैं या कुछ मामलों को अनिर्णीत छोड़ते हैं.
+राइस का प्रमेय प्रोग्राम द्वारा गणना किए गए आंशिक फलन के गैर-तुच्छ extensional गुणों पर लागू होता है; यह शून्य से भाग जैसी रनटाइम घटनाओं का सीधे निर्णय नहीं करता। किसी खास घटना की अनिर्णयता सिद्ध करने के लिए अलग औपचारिक निरूपण और reduction चाहिए। सामान्य विश्लेषक सभी Turing-complete प्रोग्रामों के लिए सभी हॉल्टिंग प्रश्नों और ऐसे गुणों का निर्णय नहीं कर सकता। व्यावहारिक उपकरण दायरा सीमित करते हैं या कुछ मामलों को अनिर्णीत छोड़ते हैं.
 
 ### 1.3 अनिर्णयता के बावजूद औपचारिक सत्यापन क्या सिद्ध कर सकता है
 
@@ -111,7 +112,7 @@ $$\begin{aligned}
 लूप के लिए एक invariant चाहिए; उसकी शुरुआत, हर iteration में बने रहना और बाहर निकलने पर शर्त सिद्ध करनी होती है। इससे केवल partial correctness मिलती है। Total correctness के लिए हर iteration में well-founded क्रम के अनुसार घटने वाला measure भी चाहिए। नीचे Dafny उदाहरण में `decreases high - low` यह भूमिका निभाता है। ये proof obligations बनाते हैं, पर हर प्रोग्राम का पूरी तरह automatic verification नहीं करते।
 ### Weakest precondition की गणना
 
-Weakest precondition (wp) की गणना बाद की शर्त $Q$ को आरंभिक अवस्था पर ऐसे सबसे कमजोर predicate में बदलती है जो गारंटी देता है कि command $C$ समाप्त होकर $Q$ को पूरा करेगा। उदाहरण के लिए: $\mathrm{wp}(\mathrm{skip},Q)=Q$, $\mathrm{wp}(x:=E,Q)=Q[E/x]$, और $\mathrm{wp}(C_1;C_2,Q)=\mathrm{wp}(C_1,\mathrm{wp}(C_2,Q))$; conditional में हर branch की guard के अधीन proof obligations का conjunction लिया जाता है। Loop के लिए verification conditions invariant की initialization और preservation तथा exit condition को कवर करती हैं। Total correctness के लिए well-founded order में घटता हुआ measure भी चाहिए। ये obligations proof को व्यवस्थित करते हैं, लेकिन किसी भी program का पूरा verification अपने-आप नहीं करते। [Dijkstra, EWD 472](https://www.cs.utexas.edu/~EWD/transcriptions/EWD04xx/EWD472.html)
+Weakest precondition (wp) की गणना बाद की शर्त $Q$ को आरंभिक अवस्था पर ऐसे सबसे कमजोर predicate में बदलती है जो गारंटी देता है कि command $C$ समाप्त होकर $Q$ को पूरा करेगा।
 
 ### 2.2 उदाहरण: Dafny में बाइनरी सर्च की विशिष्टता और प्रमाण दायित्व
 
@@ -151,14 +152,15 @@ SMT सॉल्वर Boolean SAT खोज को समर्थित पृ
 
 ### 3.1 क्रिप्के संरचना (Kripke Structure) और LTL / CTL
 
-1981 में <strong>क्लार्क</strong>, <strong>एमर्सन</strong> और <strong>सिफाकिस</strong> (2007 ट्यूरिंग पुरस्कार) ने <strong>मॉडल चेकिंग</strong> का आविष्कार किया, और <strong>लेस्ली लैम्पॉर्ट</strong> (2013 ट्यूरिंग पुरस्कार) ने <strong>TLA+</strong> विकसित किया। सिस्टम को <strong>क्रिप्के संरचना</strong> $M = (S, S_0, R, L)$ के रूप में मॉडल किया जाता है और इसके गुणों को <strong>LTL</strong> या <strong>CTL</strong> में लिखा जाता है:
+समय-संबंधी मॉडल चेकिंग की शुरुआत Clarke और Emerson के स्वतंत्र 1981 के काम तथा Queille और Sifakis के 1982 के स्वतंत्र काम से हुई। Clarke, Emerson और Sifakis को मॉडल चेकिंग विकसित करने में योगदान के लिए 2007 का ट्यूरिंग पुरस्कार मिला। Leslie Lamport ने TLA+ विकसित किया और वितरित तथा समवर्ती प्रणालियों में योगदान के लिए 2013 का ट्यूरिंग पुरस्कार प्राप्त किया। सिस्टम को आम तौर पर सीमित अवस्था वाले मॉडल या सीमित अमूर्तन के रूप में दर्शाया जाता है और गुण LTL या CTL में लिखे जाते हैं। निष्कर्ष मॉडल में शामिल व्यवहारों और मान्यताओं तक सीमित होते हैं। ([Clarke and Lerda, 2007](https://www.cs.cmu.edu/~flerda/publications/clarke07model.pdf); [ACM award announcement](https://www.acm.org/binaries/content/assets/press_releases/turing-award-13b.pdf))
 
 1. <strong>सुरक्षा (Safety — "कुछ भी बुरा कभी नहीं होता")</strong>: म्यूचुअल एक्सक्लूजन:
    $$\text{LTL}: \quad \mathbf{G}\, \neg (\text{crit}_1 \land \text{crit}_2) \qquad \text{CTL}: \quad \mathbf{AG}\, \neg (\text{crit}_1 \land \text{crit}_2)$$
 2. <strong>सजीवता (Liveness — "कुछ अच्छा अंततः अवश्य होता है")</strong>: स्टार्वेशन से मुक्ति:
    $$\text{LTL}: \quad \mathbf{G}\, (\text{req}_1 \implies \mathbf{F}\, \text{crit}_1) \qquad \text{CTL}: \quad \mathbf{AG}\, (\text{req}_1 \implies \mathbf{AF}\, \text{crit}_1)$$
 
-यह सूत्र प्रगति की आवश्यकता बताता है, लेकिन अपने आप यह गारंटी नहीं देता कि कार्यान्वयन आगे बढ़ेगा। यदि प्रगति शेड्यूलिंग पर निर्भर है, तो संबंधित क्रियाओं के लिए निष्पक्षता की धारणाएँ स्पष्ट करें; इनके बिना मॉडल किसी सक्षम प्रक्रिया को अनिश्चितकाल तक टालने दे सकता है।
+
+यह liveness सूत्र मॉडल में प्रगति की आवश्यकता बताता है, लेकिन अपने-आप implementation की प्रगति की गारंटी नहीं देता। यदि प्रगति scheduler पर निर्भर है, तो संबंधित fairness assumptions मॉडल में स्पष्ट करें; इनके बिना कोई सक्षम प्रक्रिया अनिश्चित समय तक टाली जा सकती है।
 
 ### 3.2 बुची ऑटोमेटा, BDDs, IC3 और AWS में TLA+ की सफलता
 
@@ -233,7 +235,6 @@ flowchart TD
 
 लूप विश्लेषण में स्थिर-बिंदु का सन्निकटन पाने के लिए abstract states को बार-बार iterate किया जाता है। <strong>Widening operator (∇)</strong> बढ़ती शृंखलाओं का extrapolation करके convergence तेज़ करता है और सीमित चरणों में एक sound post-fixpoint तक पहुँचने देता है। Narrowing सटीकता सुधार सकता है, लेकिन परिणाम operators और iteration schedule पर निर्भर करता है और सामान्यतः सबसे छोटा abstract fixed point नहीं होता। [Cousot और Cousot का मूल शोधपत्र (1977)](https://www.di.ens.fr/~cousot/COUSOTpapers/publications.www/CousotCousot-POPL-77-ACM-p238--252-1977.pdf)
 
-लागत भी अलग होती है: octagon domain में standard Difference Bound Matrix (DBM) closure की समय-जटिलता परिमेय/वास्तविक constraints के लिए $O(n^3)$ है; उच्च-सटीकता वाले integer handling में यह worst case में $O(n^4)$ तक हो सकती है; convex polyhedra operations की worst-case complexity dimension के साथ exponential होती है। वास्तविक लागत representation और operation पर निर्भर करती है।
 
 ## 5. स्तंभ 4: इंटरएक्टिव थ्योरम प्रूविंग (Coq / Lean 4 / Isabelle) और तुलनात्मक सारांश
 
@@ -251,7 +252,5 @@ Coq/Rocq की मुख्य भाषा <strong>Calculus of Inductive Const
 | <strong>4. इंटरएक्टिव प्रमेय-प्रमाण</strong> | Coq/Rocq और Lean 4: Curry–Howard correspondence / dependent type theory<br>Isabelle/HOL: higher-order logic (HOL) / LCF-style inference | <strong>Coq (Rocq)</strong>, <strong>Lean 4</strong>, <strong>Isabelle/HOL</strong>, <strong>Agda</strong>, <strong>F&#42;</strong> | Coq/Rocq और Lean छोटे kernel से proof terms जाँचते हैं; Isabelle/HOL भरोसेमंद LCF inference rules का उपयोग करता है | CompCert, seL4 के सत्यापित गुण, और <a href="https://project-everest.github.io/record/">TLS 1.3 record layer (Project Everest)</a> | मान्यताओं के अंतर्गत निर्दिष्ट गुण की गारंटी; प्रमाण-लेखन में अधिक श्रम। |
 
 बड़े भाषा मॉडल कोड, invariants और proof tactics सुझा सकते हैं, लेकिन उनके उत्तर गलत हो सकते हैं। औपचारिक सत्यापन उपकरण केवल बताई गई मान्यताओं के अंतर्गत formalized गुण की जाँच करते हैं; इसलिए AI सहायता specification, मान्यताओं और trust base की समीक्षा का स्थान नहीं लेती।
-
-seL4 के प्रारंभिक कार्यात्मक-सहीपन सत्यापन में प्रमाण-कार्य पर लगभग 20 व्यक्ति-वर्ष लगे; परियोजना के अनुसार डिज़ाइन, दस्तावेज़ीकरण, कार्यान्वयन और सत्यापन का कुल प्रयास लगभग 25 व्यक्ति-वर्ष था। ये उसी परियोजना के आँकड़े हैं, सामान्य प्रयास-अनुमान नहीं। [seL4 सत्यापन आँकड़े](https://trustworthy.systems/projects/OLD/l4.verified/numbers)
 
 seL4 के शुरुआती functional-correctness proof में लगभग 20 person-years लगे; इसमें शोध और frameworks, proof tools, automation तथा libraries का विकास शामिल था। seL4 टीम ने design, documentation, implementation और verification समेत पूरे project के लिए लगभग 25 person-years बताए। ये उस परियोजना के ऐतिहासिक आँकड़े हैं, सामान्य अनुमान नहीं। [seL4 का 2009 का मूल शोधपत्र](https://trustworthy.systems/publications/nicta_full_text/3783.pdf), [प्रमाण के आँकड़े](https://trustworthy.systems/projects/OLD/l4.verified/numbers)

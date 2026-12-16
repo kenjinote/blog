@@ -1,0 +1,464 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/electric-train-mechanism/index.ar.md": {
+      "source": "post/electric-train-mechanism/index.md",
+      "sourceHash": "2415973bedbbf3f3fd5859cbe6989af389a4219d9dcfa5ad65660167b70b7812",
+      "translationHash": "e89ed44432aabdcbccdd7c5952ddac4339d4ecac9c864634dbbdffa3effcbf29",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文を全体まで読み、12翻訳の説明を比較。架線電圧/車上主回路の路線差、電動機とVVVF制御、歯車/継手、回生電力の受電可能性、摩擦/空気ブレーキとの協調を確認。不正確な発電/回生/ブレーキ説明を原文・英語および各翻訳で修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "架線/接触線、パンタグラフ、主変換装置、誘導/同期電動機、すべり、回生・抵抗・摩擦ブレーキ、ブレーキブレンディングを確認。WN/TDは一部車両の継手例と限定。複数翻訳の「遅れ込め制御」直訳を車両固有の電気/摩擦ブレーキ協調へ修正。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式や数値計算例はなし。ギア比による回転速度とトルクの交換関係、誘導電動機の同期速度とすべり、発電機の反作用トルクを概念上照合し、適用条件を説明。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。Mermaid図1点のフェンス構造を全13版で確認。図の経路表現は隔離Hugo HTMLにレンダリングされた。ブラウザでの視覚検査は未実施。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "全13版で共通する参考資料URL6件を確認。FRA electrification report、JRTR catenary system、誘導モーター制御論文、SiC牽引インバータ研究、UNECE braking-energy report、Toyo Denki gear/coupling資料。隔離Hugoで対象HTML13ページのcanonical各1件、hreflang14件（重複なし、参照先解決）を確認。外部URL全件crawlは未実施。"
+        }
+      },
+      "summary": "技術説明を路線・車両条件に合わせて修正。供電方式/電圧と車上変換、誘導電動機のすべりとトルク、SiC/GaNの採用範囲、ギア/継手、回生電力の受け皿、摩擦・空気ブレーキの方式差を明記。翻訳本文の回生制動とブレーキ協調説明および結論も修正。",
+      "limitations": [
+        "AIによる校閲で、ネイティブ話者による独立した自然さ・用語確認は未実施。",
+        "Mermaid図のブラウザ視覚確認、外部URL全件の到達性crawlは未実施。",
+        "記事だけの隔離Hugo buildであり、全サイトbuild、公開、公開後確認は未実施。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/electric-train-mechanism/index.de.md": {
+      "source": "post/electric-train-mechanism/index.md",
+      "sourceHash": "2415973bedbbf3f3fd5859cbe6989af389a4219d9dcfa5ad65660167b70b7812",
+      "translationHash": "56733d7a481d9380abc58f36204e6248b2381e6639e8404a1f5b916c0a1b866c",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文を全体まで読み、12翻訳の説明を比較。架線電圧/車上主回路の路線差、電動機とVVVF制御、歯車/継手、回生電力の受電可能性、摩擦/空気ブレーキとの協調を確認。不正確な発電/回生/ブレーキ説明を原文・英語および各翻訳で修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "架線/接触線、パンタグラフ、主変換装置、誘導/同期電動機、すべり、回生・抵抗・摩擦ブレーキ、ブレーキブレンディングを確認。WN/TDは一部車両の継手例と限定。複数翻訳の「遅れ込め制御」直訳を車両固有の電気/摩擦ブレーキ協調へ修正。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式や数値計算例はなし。ギア比による回転速度とトルクの交換関係、誘導電動機の同期速度とすべり、発電機の反作用トルクを概念上照合し、適用条件を説明。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。Mermaid図1点のフェンス構造を全13版で確認。図の経路表現は隔離Hugo HTMLにレンダリングされた。ブラウザでの視覚検査は未実施。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "全13版で共通する参考資料URL6件を確認。FRA electrification report、JRTR catenary system、誘導モーター制御論文、SiC牽引インバータ研究、UNECE braking-energy report、Toyo Denki gear/coupling資料。隔離Hugoで対象HTML13ページのcanonical各1件、hreflang14件（重複なし、参照先解決）を確認。外部URL全件crawlは未実施。"
+        }
+      },
+      "summary": "技術説明を路線・車両条件に合わせて修正。供電方式/電圧と車上変換、誘導電動機のすべりとトルク、SiC/GaNの採用範囲、ギア/継手、回生電力の受け皿、摩擦・空気ブレーキの方式差を明記。翻訳本文の回生制動とブレーキ協調説明および結論も修正。",
+      "limitations": [
+        "AIによる校閲で、ネイティブ話者による独立した自然さ・用語確認は未実施。",
+        "Mermaid図のブラウザ視覚確認、外部URL全件の到達性crawlは未実施。",
+        "記事だけの隔離Hugo buildであり、全サイトbuild、公開、公開後確認は未実施。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/electric-train-mechanism/index.en.md": {
+      "source": "post/electric-train-mechanism/index.md",
+      "sourceHash": "2415973bedbbf3f3fd5859cbe6989af389a4219d9dcfa5ad65660167b70b7812",
+      "translationHash": "3e136a8534c60cc0f7db5c23acff6bc139c2d89b09b0171eed99d78be6c7d8af",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文を全体まで読み、12翻訳の説明を比較。架線電圧/車上主回路の路線差、電動機とVVVF制御、歯車/継手、回生電力の受電可能性、摩擦/空気ブレーキとの協調を確認。不正確な発電/回生/ブレーキ説明を原文・英語および各翻訳で修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "架線/接触線、パンタグラフ、主変換装置、誘導/同期電動機、すべり、回生・抵抗・摩擦ブレーキ、ブレーキブレンディングを確認。WN/TDは一部車両の継手例と限定。複数翻訳の「遅れ込め制御」直訳を車両固有の電気/摩擦ブレーキ協調へ修正。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式や数値計算例はなし。ギア比による回転速度とトルクの交換関係、誘導電動機の同期速度とすべり、発電機の反作用トルクを概念上照合し、適用条件を説明。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。Mermaid図1点のフェンス構造を全13版で確認。図の経路表現は隔離Hugo HTMLにレンダリングされた。ブラウザでの視覚検査は未実施。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "全13版で共通する参考資料URL6件を確認。FRA electrification report、JRTR catenary system、誘導モーター制御論文、SiC牽引インバータ研究、UNECE braking-energy report、Toyo Denki gear/coupling資料。隔離Hugoで対象HTML13ページのcanonical各1件、hreflang14件（重複なし、参照先解決）を確認。外部URL全件crawlは未実施。"
+        }
+      },
+      "summary": "技術説明を路線・車両条件に合わせて修正。供電方式/電圧と車上変換、誘導電動機のすべりとトルク、SiC/GaNの採用範囲、ギア/継手、回生電力の受け皿、摩擦・空気ブレーキの方式差を明記。翻訳本文の回生制動とブレーキ協調説明および結論も修正。",
+      "limitations": [
+        "AIによる校閲で、ネイティブ話者による独立した自然さ・用語確認は未実施。",
+        "Mermaid図のブラウザ視覚確認、外部URL全件の到達性crawlは未実施。",
+        "記事だけの隔離Hugo buildであり、全サイトbuild、公開、公開後確認は未実施。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/electric-train-mechanism/index.es.md": {
+      "source": "post/electric-train-mechanism/index.md",
+      "sourceHash": "2415973bedbbf3f3fd5859cbe6989af389a4219d9dcfa5ad65660167b70b7812",
+      "translationHash": "85bfaac957b436ce4e8d82fba15dd2c8b2e9e983ab4d5cd9f5524b40154ed770",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文を全体まで読み、12翻訳の説明を比較。架線電圧/車上主回路の路線差、電動機とVVVF制御、歯車/継手、回生電力の受電可能性、摩擦/空気ブレーキとの協調を確認。不正確な発電/回生/ブレーキ説明を原文・英語および各翻訳で修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "架線/接触線、パンタグラフ、主変換装置、誘導/同期電動機、すべり、回生・抵抗・摩擦ブレーキ、ブレーキブレンディングを確認。WN/TDは一部車両の継手例と限定。複数翻訳の「遅れ込め制御」直訳を車両固有の電気/摩擦ブレーキ協調へ修正。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式や数値計算例はなし。ギア比による回転速度とトルクの交換関係、誘導電動機の同期速度とすべり、発電機の反作用トルクを概念上照合し、適用条件を説明。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。Mermaid図1点のフェンス構造を全13版で確認。図の経路表現は隔離Hugo HTMLにレンダリングされた。ブラウザでの視覚検査は未実施。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "全13版で共通する参考資料URL6件を確認。FRA electrification report、JRTR catenary system、誘導モーター制御論文、SiC牽引インバータ研究、UNECE braking-energy report、Toyo Denki gear/coupling資料。隔離Hugoで対象HTML13ページのcanonical各1件、hreflang14件（重複なし、参照先解決）を確認。外部URL全件crawlは未実施。"
+        }
+      },
+      "summary": "技術説明を路線・車両条件に合わせて修正。供電方式/電圧と車上変換、誘導電動機のすべりとトルク、SiC/GaNの採用範囲、ギア/継手、回生電力の受け皿、摩擦・空気ブレーキの方式差を明記。翻訳本文の回生制動とブレーキ協調説明および結論も修正。",
+      "limitations": [
+        "AIによる校閲で、ネイティブ話者による独立した自然さ・用語確認は未実施。",
+        "Mermaid図のブラウザ視覚確認、外部URL全件の到達性crawlは未実施。",
+        "記事だけの隔離Hugo buildであり、全サイトbuild、公開、公開後確認は未実施。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/electric-train-mechanism/index.fr.md": {
+      "source": "post/electric-train-mechanism/index.md",
+      "sourceHash": "2415973bedbbf3f3fd5859cbe6989af389a4219d9dcfa5ad65660167b70b7812",
+      "translationHash": "825f785355ad6d6200ab7938d096feb308d71cb225c3ec8eea389747b7a5752a",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文を全体まで読み、12翻訳の説明を比較。架線電圧/車上主回路の路線差、電動機とVVVF制御、歯車/継手、回生電力の受電可能性、摩擦/空気ブレーキとの協調を確認。不正確な発電/回生/ブレーキ説明を原文・英語および各翻訳で修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "架線/接触線、パンタグラフ、主変換装置、誘導/同期電動機、すべり、回生・抵抗・摩擦ブレーキ、ブレーキブレンディングを確認。WN/TDは一部車両の継手例と限定。複数翻訳の「遅れ込め制御」直訳を車両固有の電気/摩擦ブレーキ協調へ修正。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式や数値計算例はなし。ギア比による回転速度とトルクの交換関係、誘導電動機の同期速度とすべり、発電機の反作用トルクを概念上照合し、適用条件を説明。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。Mermaid図1点のフェンス構造を全13版で確認。図の経路表現は隔離Hugo HTMLにレンダリングされた。ブラウザでの視覚検査は未実施。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "全13版で共通する参考資料URL6件を確認。FRA electrification report、JRTR catenary system、誘導モーター制御論文、SiC牽引インバータ研究、UNECE braking-energy report、Toyo Denki gear/coupling資料。隔離Hugoで対象HTML13ページのcanonical各1件、hreflang14件（重複なし、参照先解決）を確認。外部URL全件crawlは未実施。"
+        }
+      },
+      "summary": "技術説明を路線・車両条件に合わせて修正。供電方式/電圧と車上変換、誘導電動機のすべりとトルク、SiC/GaNの採用範囲、ギア/継手、回生電力の受け皿、摩擦・空気ブレーキの方式差を明記。翻訳本文の回生制動とブレーキ協調説明および結論も修正。",
+      "limitations": [
+        "AIによる校閲で、ネイティブ話者による独立した自然さ・用語確認は未実施。",
+        "Mermaid図のブラウザ視覚確認、外部URL全件の到達性crawlは未実施。",
+        "記事だけの隔離Hugo buildであり、全サイトbuild、公開、公開後確認は未実施。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/electric-train-mechanism/index.hi.md": {
+      "source": "post/electric-train-mechanism/index.md",
+      "sourceHash": "2415973bedbbf3f3fd5859cbe6989af389a4219d9dcfa5ad65660167b70b7812",
+      "translationHash": "436ca744a4962b1852a118309b3c169efbbc1e16e89d8f1625ea695b86b497e2",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文を全体まで読み、12翻訳の説明を比較。架線電圧/車上主回路の路線差、電動機とVVVF制御、歯車/継手、回生電力の受電可能性、摩擦/空気ブレーキとの協調を確認。不正確な発電/回生/ブレーキ説明を原文・英語および各翻訳で修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "架線/接触線、パンタグラフ、主変換装置、誘導/同期電動機、すべり、回生・抵抗・摩擦ブレーキ、ブレーキブレンディングを確認。WN/TDは一部車両の継手例と限定。複数翻訳の「遅れ込め制御」直訳を車両固有の電気/摩擦ブレーキ協調へ修正。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式や数値計算例はなし。ギア比による回転速度とトルクの交換関係、誘導電動機の同期速度とすべり、発電機の反作用トルクを概念上照合し、適用条件を説明。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。Mermaid図1点のフェンス構造を全13版で確認。図の経路表現は隔離Hugo HTMLにレンダリングされた。ブラウザでの視覚検査は未実施。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "全13版で共通する参考資料URL6件を確認。FRA electrification report、JRTR catenary system、誘導モーター制御論文、SiC牽引インバータ研究、UNECE braking-energy report、Toyo Denki gear/coupling資料。隔離Hugoで対象HTML13ページのcanonical各1件、hreflang14件（重複なし、参照先解決）を確認。外部URL全件crawlは未実施。"
+        }
+      },
+      "summary": "技術説明を路線・車両条件に合わせて修正。供電方式/電圧と車上変換、誘導電動機のすべりとトルク、SiC/GaNの採用範囲、ギア/継手、回生電力の受け皿、摩擦・空気ブレーキの方式差を明記。翻訳本文の回生制動とブレーキ協調説明および結論も修正。",
+      "limitations": [
+        "AIによる校閲で、ネイティブ話者による独立した自然さ・用語確認は未実施。",
+        "Mermaid図のブラウザ視覚確認、外部URL全件の到達性crawlは未実施。",
+        "記事だけの隔離Hugo buildであり、全サイトbuild、公開、公開後確認は未実施。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/electric-train-mechanism/index.id.md": {
+      "source": "post/electric-train-mechanism/index.md",
+      "sourceHash": "2415973bedbbf3f3fd5859cbe6989af389a4219d9dcfa5ad65660167b70b7812",
+      "translationHash": "f91c0109b29dc6614ecfded47a2361adc290e9d15c63e0803a1b8ecf7aabea36",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文を全体まで読み、12翻訳の説明を比較。架線電圧/車上主回路の路線差、電動機とVVVF制御、歯車/継手、回生電力の受電可能性、摩擦/空気ブレーキとの協調を確認。不正確な発電/回生/ブレーキ説明を原文・英語および各翻訳で修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "架線/接触線、パンタグラフ、主変換装置、誘導/同期電動機、すべり、回生・抵抗・摩擦ブレーキ、ブレーキブレンディングを確認。WN/TDは一部車両の継手例と限定。複数翻訳の「遅れ込め制御」直訳を車両固有の電気/摩擦ブレーキ協調へ修正。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式や数値計算例はなし。ギア比による回転速度とトルクの交換関係、誘導電動機の同期速度とすべり、発電機の反作用トルクを概念上照合し、適用条件を説明。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。Mermaid図1点のフェンス構造を全13版で確認。図の経路表現は隔離Hugo HTMLにレンダリングされた。ブラウザでの視覚検査は未実施。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "全13版で共通する参考資料URL6件を確認。FRA electrification report、JRTR catenary system、誘導モーター制御論文、SiC牽引インバータ研究、UNECE braking-energy report、Toyo Denki gear/coupling資料。隔離Hugoで対象HTML13ページのcanonical各1件、hreflang14件（重複なし、参照先解決）を確認。外部URL全件crawlは未実施。"
+        }
+      },
+      "summary": "技術説明を路線・車両条件に合わせて修正。供電方式/電圧と車上変換、誘導電動機のすべりとトルク、SiC/GaNの採用範囲、ギア/継手、回生電力の受け皿、摩擦・空気ブレーキの方式差を明記。翻訳本文の回生制動とブレーキ協調説明および結論も修正。",
+      "limitations": [
+        "AIによる校閲で、ネイティブ話者による独立した自然さ・用語確認は未実施。",
+        "Mermaid図のブラウザ視覚確認、外部URL全件の到達性crawlは未実施。",
+        "記事だけの隔離Hugo buildであり、全サイトbuild、公開、公開後確認は未実施。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/electric-train-mechanism/index.ko.md": {
+      "source": "post/electric-train-mechanism/index.md",
+      "sourceHash": "2415973bedbbf3f3fd5859cbe6989af389a4219d9dcfa5ad65660167b70b7812",
+      "translationHash": "c16dbeda9e4b0f9caf38560b757b1e15eba1c39e5174e479bbd79ebd94eef7af",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文を全体まで読み、12翻訳の説明を比較。架線電圧/車上主回路の路線差、電動機とVVVF制御、歯車/継手、回生電力の受電可能性、摩擦/空気ブレーキとの協調を確認。不正確な発電/回生/ブレーキ説明を原文・英語および各翻訳で修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "架線/接触線、パンタグラフ、主変換装置、誘導/同期電動機、すべり、回生・抵抗・摩擦ブレーキ、ブレーキブレンディングを確認。WN/TDは一部車両の継手例と限定。複数翻訳の「遅れ込め制御」直訳を車両固有の電気/摩擦ブレーキ協調へ修正。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式や数値計算例はなし。ギア比による回転速度とトルクの交換関係、誘導電動機の同期速度とすべり、発電機の反作用トルクを概念上照合し、適用条件を説明。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。Mermaid図1点のフェンス構造を全13版で確認。図の経路表現は隔離Hugo HTMLにレンダリングされた。ブラウザでの視覚検査は未実施。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "全13版で共通する参考資料URL6件を確認。FRA electrification report、JRTR catenary system、誘導モーター制御論文、SiC牽引インバータ研究、UNECE braking-energy report、Toyo Denki gear/coupling資料。隔離Hugoで対象HTML13ページのcanonical各1件、hreflang14件（重複なし、参照先解決）を確認。外部URL全件crawlは未実施。"
+        }
+      },
+      "summary": "技術説明を路線・車両条件に合わせて修正。供電方式/電圧と車上変換、誘導電動機のすべりとトルク、SiC/GaNの採用範囲、ギア/継手、回生電力の受け皿、摩擦・空気ブレーキの方式差を明記。翻訳本文の回生制動とブレーキ協調説明および結論も修正。",
+      "limitations": [
+        "AIによる校閲で、ネイティブ話者による独立した自然さ・用語確認は未実施。",
+        "Mermaid図のブラウザ視覚確認、外部URL全件の到達性crawlは未実施。",
+        "記事だけの隔離Hugo buildであり、全サイトbuild、公開、公開後確認は未実施。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/electric-train-mechanism/index.pt.md": {
+      "source": "post/electric-train-mechanism/index.md",
+      "sourceHash": "2415973bedbbf3f3fd5859cbe6989af389a4219d9dcfa5ad65660167b70b7812",
+      "translationHash": "38e8990adef1da58b1406c9f1739e644aa6a895b32001dccfb6dbc7380d440c4",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文を全体まで読み、12翻訳の説明を比較。架線電圧/車上主回路の路線差、電動機とVVVF制御、歯車/継手、回生電力の受電可能性、摩擦/空気ブレーキとの協調を確認。不正確な発電/回生/ブレーキ説明を原文・英語および各翻訳で修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "架線/接触線、パンタグラフ、主変換装置、誘導/同期電動機、すべり、回生・抵抗・摩擦ブレーキ、ブレーキブレンディングを確認。WN/TDは一部車両の継手例と限定。複数翻訳の「遅れ込め制御」直訳を車両固有の電気/摩擦ブレーキ協調へ修正。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式や数値計算例はなし。ギア比による回転速度とトルクの交換関係、誘導電動機の同期速度とすべり、発電機の反作用トルクを概念上照合し、適用条件を説明。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。Mermaid図1点のフェンス構造を全13版で確認。図の経路表現は隔離Hugo HTMLにレンダリングされた。ブラウザでの視覚検査は未実施。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "全13版で共通する参考資料URL6件を確認。FRA electrification report、JRTR catenary system、誘導モーター制御論文、SiC牽引インバータ研究、UNECE braking-energy report、Toyo Denki gear/coupling資料。隔離Hugoで対象HTML13ページのcanonical各1件、hreflang14件（重複なし、参照先解決）を確認。外部URL全件crawlは未実施。"
+        }
+      },
+      "summary": "技術説明を路線・車両条件に合わせて修正。供電方式/電圧と車上変換、誘導電動機のすべりとトルク、SiC/GaNの採用範囲、ギア/継手、回生電力の受け皿、摩擦・空気ブレーキの方式差を明記。翻訳本文の回生制動とブレーキ協調説明および結論も修正。",
+      "limitations": [
+        "AIによる校閲で、ネイティブ話者による独立した自然さ・用語確認は未実施。",
+        "Mermaid図のブラウザ視覚確認、外部URL全件の到達性crawlは未実施。",
+        "記事だけの隔離Hugo buildであり、全サイトbuild、公開、公開後確認は未実施。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/electric-train-mechanism/index.ru.md": {
+      "source": "post/electric-train-mechanism/index.md",
+      "sourceHash": "2415973bedbbf3f3fd5859cbe6989af389a4219d9dcfa5ad65660167b70b7812",
+      "translationHash": "6449d834f4e5ec0c7f9af6c47441de0a0724d5f81a184ab0d9b3ce2d34a13196",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文を全体まで読み、12翻訳の説明を比較。架線電圧/車上主回路の路線差、電動機とVVVF制御、歯車/継手、回生電力の受電可能性、摩擦/空気ブレーキとの協調を確認。不正確な発電/回生/ブレーキ説明を原文・英語および各翻訳で修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "架線/接触線、パンタグラフ、主変換装置、誘導/同期電動機、すべり、回生・抵抗・摩擦ブレーキ、ブレーキブレンディングを確認。WN/TDは一部車両の継手例と限定。複数翻訳の「遅れ込め制御」直訳を車両固有の電気/摩擦ブレーキ協調へ修正。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式や数値計算例はなし。ギア比による回転速度とトルクの交換関係、誘導電動機の同期速度とすべり、発電機の反作用トルクを概念上照合し、適用条件を説明。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。Mermaid図1点のフェンス構造を全13版で確認。図の経路表現は隔離Hugo HTMLにレンダリングされた。ブラウザでの視覚検査は未実施。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "全13版で共通する参考資料URL6件を確認。FRA electrification report、JRTR catenary system、誘導モーター制御論文、SiC牽引インバータ研究、UNECE braking-energy report、Toyo Denki gear/coupling資料。隔離Hugoで対象HTML13ページのcanonical各1件、hreflang14件（重複なし、参照先解決）を確認。外部URL全件crawlは未実施。"
+        }
+      },
+      "summary": "技術説明を路線・車両条件に合わせて修正。供電方式/電圧と車上変換、誘導電動機のすべりとトルク、SiC/GaNの採用範囲、ギア/継手、回生電力の受け皿、摩擦・空気ブレーキの方式差を明記。翻訳本文の回生制動とブレーキ協調説明および結論も修正。",
+      "limitations": [
+        "AIによる校閲で、ネイティブ話者による独立した自然さ・用語確認は未実施。",
+        "Mermaid図のブラウザ視覚確認、外部URL全件の到達性crawlは未実施。",
+        "記事だけの隔離Hugo buildであり、全サイトbuild、公開、公開後確認は未実施。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/electric-train-mechanism/index.zh-cn.md": {
+      "source": "post/electric-train-mechanism/index.md",
+      "sourceHash": "2415973bedbbf3f3fd5859cbe6989af389a4219d9dcfa5ad65660167b70b7812",
+      "translationHash": "fa52f61486655e2cca42659854180f4c2b88371297cd86efcc295ea521f1ad79",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文を全体まで読み、12翻訳の説明を比較。架線電圧/車上主回路の路線差、電動機とVVVF制御、歯車/継手、回生電力の受電可能性、摩擦/空気ブレーキとの協調を確認。不正確な発電/回生/ブレーキ説明を原文・英語および各翻訳で修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "架線/接触線、パンタグラフ、主変換装置、誘導/同期電動機、すべり、回生・抵抗・摩擦ブレーキ、ブレーキブレンディングを確認。WN/TDは一部車両の継手例と限定。複数翻訳の「遅れ込め制御」直訳を車両固有の電気/摩擦ブレーキ協調へ修正。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式や数値計算例はなし。ギア比による回転速度とトルクの交換関係、誘導電動機の同期速度とすべり、発電機の反作用トルクを概念上照合し、適用条件を説明。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。Mermaid図1点のフェンス構造を全13版で確認。図の経路表現は隔離Hugo HTMLにレンダリングされた。ブラウザでの視覚検査は未実施。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "全13版で共通する参考資料URL6件を確認。FRA electrification report、JRTR catenary system、誘導モーター制御論文、SiC牽引インバータ研究、UNECE braking-energy report、Toyo Denki gear/coupling資料。隔離Hugoで対象HTML13ページのcanonical各1件、hreflang14件（重複なし、参照先解決）を確認。外部URL全件crawlは未実施。"
+        }
+      },
+      "summary": "技術説明を路線・車両条件に合わせて修正。供電方式/電圧と車上変換、誘導電動機のすべりとトルク、SiC/GaNの採用範囲、ギア/継手、回生電力の受け皿、摩擦・空気ブレーキの方式差を明記。翻訳本文の回生制動とブレーキ協調説明および結論も修正。",
+      "limitations": [
+        "AIによる校閲で、ネイティブ話者による独立した自然さ・用語確認は未実施。",
+        "Mermaid図のブラウザ視覚確認、外部URL全件の到達性crawlは未実施。",
+        "記事だけの隔離Hugo buildであり、全サイトbuild、公開、公開後確認は未実施。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/electric-train-mechanism/index.zh-tw.md": {
+      "source": "post/electric-train-mechanism/index.md",
+      "sourceHash": "2415973bedbbf3f3fd5859cbe6989af389a4219d9dcfa5ad65660167b70b7812",
+      "translationHash": "197d532adb4a116a0d3f0c4ee4769106e02209488658e5af3b18c25ab737d3d9",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文を全体まで読み、12翻訳の説明を比較。架線電圧/車上主回路の路線差、電動機とVVVF制御、歯車/継手、回生電力の受電可能性、摩擦/空気ブレーキとの協調を確認。不正確な発電/回生/ブレーキ説明を原文・英語および各翻訳で修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "架線/接触線、パンタグラフ、主変換装置、誘導/同期電動機、すべり、回生・抵抗・摩擦ブレーキ、ブレーキブレンディングを確認。WN/TDは一部車両の継手例と限定。複数翻訳の「遅れ込め制御」直訳を車両固有の電気/摩擦ブレーキ協調へ修正。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式や数値計算例はなし。ギア比による回転速度とトルクの交換関係、誘導電動機の同期速度とすべり、発電機の反作用トルクを概念上照合し、適用条件を説明。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。Mermaid図1点のフェンス構造を全13版で確認。図の経路表現は隔離Hugo HTMLにレンダリングされた。ブラウザでの視覚検査は未実施。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "全13版で共通する参考資料URL6件を確認。FRA electrification report、JRTR catenary system、誘導モーター制御論文、SiC牽引インバータ研究、UNECE braking-energy report、Toyo Denki gear/coupling資料。隔離Hugoで対象HTML13ページのcanonical各1件、hreflang14件（重複なし、参照先解決）を確認。外部URL全件crawlは未実施。"
+        }
+      },
+      "summary": "技術説明を路線・車両条件に合わせて修正。供電方式/電圧と車上変換、誘導電動機のすべりとトルク、SiC/GaNの採用範囲、ギア/継手、回生電力の受け皿、摩擦・空気ブレーキの方式差を明記。翻訳本文の回生制動とブレーキ協調説明および結論も修正。",
+      "limitations": [
+        "AIによる校閲で、ネイティブ話者による独立した自然さ・用語確認は未実施。",
+        "Mermaid図のブラウザ視覚確認、外部URL全件の到達性crawlは未実施。",
+        "記事だけの隔離Hugo buildであり、全サイトbuild、公開、公開後確認は未実施。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    }
+  },
+  "build": {
+    "date": "2026-12-16",
+    "reviewer": "Codex (AI)",
+    "reviewKind": "ai",
+    "command": "hugo --contentDir <temporary content directory containing these five reviewed article bundles> --destination <temporary output> --minify --disableKinds home,section,taxonomy,term,RSS,sitemap,robotsTXT",
+    "hugoVersion": "0.139.0 extended windows/amd64",
+    "result": "success",
+    "generatedLocalizedArticlePages": 13,
+    "staticHtmlChecks": "All pages passed language, canonical, 14 unique hreflang and target, image-alt, duplicate-ID, and replacement-character checks.",
+    "evidence": "docs/translation-review/post/electric-train-mechanism/render-2026-12-16.json",
+    "limitations": [
+      "Build contained five isolated article bundles; not a full production-site build.",
+      "No browser, assistive-technology, deployed-page, or post-publication review was performed."
+    ]
+  }
+}

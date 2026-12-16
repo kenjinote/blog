@@ -1,0 +1,377 @@
+{
+  "date": "2026-12-17",
+  "article": "post/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers",
+  "method": "Current source URL inventory extracted from all 13 article editions. Previous 39-link snapshot was checked by GET Range on 2026-12-16; 10 additional current URLs were checked on 2026-12-17. HTTP 200/202/206 are response statuses, not assertions that a page’s full content was reviewed. One DOI landing request returned 403; crossref-derived bibliographic record was inspected and matched.",
+  "uniqueCurrentUrls": 48,
+  "statusCounts": {
+    "200": 19,
+    "202": 1,
+    "206": 27,
+    "403": 1
+  },
+  "replacedOrRemoved": {
+    "url": "https://perso.lip6.fr/Antoine.Mine/publi/article-mine-HOSC06.pdf",
+    "reason": "Article now links to canonical author-hosted HOSC 2006 paper URL; current URL returned HTTP 206 application/pdf."
+  },
+  "browserConfirmed": [
+    "https://doi.org/10.1145/360248.360252 (bibliographic identity verified through Crossref-derived metadata; DOI request itself was blocked)",
+    "https://doi.org/10.1109/SFCS.1977.32 (resolved by GET to IEEE Xplore; status 202)",
+    "https://www.amazon.science/publications/how-amazon-web-services-uses-formal-methods",
+    "https://www.flux.utah.edu/paper/yang-pldi11/",
+    "https://trustworthy.systems/projects/OLD/l4.verified/numbers"
+  ],
+  "urls": [
+    {
+      "url": "https://compcert.org/doc/",
+      "status": 206,
+      "finalUrl": "https://compcert.org/doc/",
+      "result": "reachable",
+      "method": "GET Range bytes=0-1023 on 2026-12-16; see previous audit for details"
+    },
+    {
+      "url": "https://compcert.org/man/manual001.html",
+      "status": 206,
+      "finalUrl": "https://compcert.org/man/manual001.html",
+      "result": "reachable",
+      "method": "GET Range bytes=0-1023 on 2026-12-16; see previous audit for details"
+    },
+    {
+      "status": 206,
+      "finalUrl": "https://cvc5.github.io/docs/latest/",
+      "type": "text/html",
+      "url": "https://cvc5.github.io/docs/latest/",
+      "method": "GET Range bytes=0-0 on 2026-12-17; bibliography browser confirmation where noted"
+    },
+    {
+      "status": 206,
+      "finalUrl": "https://dafny.org/dafny/VerificationOptimization/VerificationOptimization.html",
+      "type": "text/html",
+      "url": "https://dafny.org/dafny/VerificationOptimization/VerificationOptimization.html",
+      "method": "GET Range bytes=0-0 on 2026-12-17; bibliography browser confirmation where noted"
+    },
+    {
+      "url": "https://docs.adacore.com/spark2014-docs/html/ug/en/introduction.html",
+      "status": 206,
+      "finalUrl": "https://docs.adacore.com/spark2014-docs/html/ug/en/introduction.html",
+      "result": "reachable; AdaCore guide confirms SPARK formal verification and air-traffic-management application domain",
+      "method": "GET Range bytes=0-1023 on 2026-12-16; see previous audit for details"
+    },
+    {
+      "status": 200,
+      "finalUrl": "https://docs.oracle.com/javase/specs/jls/se17/html/jls-4.html#jls-4.2.2",
+      "type": "text/html",
+      "url": "https://docs.oracle.com/javase/specs/jls/se17/html/jls-4.html#jls-4.2.2",
+      "method": "GET Range bytes=0-0 on 2026-12-17; bibliography browser confirmation where noted"
+    },
+    {
+      "url": "https://doi.org/10.1007/978-3-540-78800-3_24",
+      "status": 200,
+      "finalUrl": "https://link.springer.com/10.1007/978-3-540-78800-3_24",
+      "result": "reachable; Springer TACAS 2008 Z3 citation metadata",
+      "method": "GET Range bytes=0-1023 on 2026-12-16; see previous audit for details"
+    },
+    {
+      "status": 200,
+      "finalUrl": "https://linkinghub.elsevier.com/retrieve/pii/0020019085900560",
+      "type": "text/html",
+      "url": "https://doi.org/10.1016/0020-0190(85)90056-0",
+      "method": "GET Range bytes=0-0 on 2026-12-17; bibliography browser confirmation where noted"
+    },
+    {
+      "url": "https://doi.org/10.1016/j.entcs.2018.03.004",
+      "status": 200,
+      "finalUrl": "https://linkinghub.elsevier.com/retrieve/pii/S1571066118300069",
+      "result": "reachable",
+      "method": "GET Range bytes=0-1023 on 2026-12-16; see previous audit for details"
+    },
+    {
+      "status": 202,
+      "finalUrl": "https://ieeexplore.ieee.org/document/4567924/",
+      "type": "text/html",
+      "url": "https://doi.org/10.1109/SFCS.1977.32",
+      "method": "GET Range bytes=0-0 on 2026-12-17; bibliography browser confirmation where noted"
+    },
+    {
+      "status": 403,
+      "finalUrl": "https://doi.org/10.1145/360248.360252",
+      "type": "text/html",
+      "result": "Automated GET blocked. Browser search/open bibliographic record (Crossref metadata) confirms King, 1976, Communications of the ACM 19(7), 385–394 and this DOI; direct landing access remains server-restricted.",
+      "url": "https://doi.org/10.1145/360248.360252",
+      "method": "GET Range bytes=0-0 on 2026-12-17; bibliography browser confirmation where noted"
+    },
+    {
+      "url": "https://esamultimedia.esa.int/docs/esa-x-1819eng.pdf",
+      "status": 206,
+      "finalUrl": "https://esamultimedia.esa.int/docs/esa-x-1819eng.pdf",
+      "result": "reachable",
+      "method": "GET Range bytes=0-1023 on 2026-12-16; see previous audit for details"
+    },
+    {
+      "url": "https://github.com/klee/klee/blob/master/docs/overview",
+      "status": 206,
+      "finalUrl": "https://github.com/klee/klee/blob/master/docs/overview",
+      "result": "reachable",
+      "method": "GET Range bytes=0-1023 on 2026-12-16; see previous audit for details"
+    },
+    {
+      "url": "https://isabelle.in.tum.de/",
+      "status": 206,
+      "finalUrl": "https://isabelle.in.tum.de/",
+      "result": "reachable",
+      "method": "GET Range bytes=0-1023 on 2026-12-16; see previous audit for details"
+    },
+    {
+      "url": "https://ix.cs.uoregon.edu/~michal/Classes/04u/fsv/readings/Biere-BMC.pdf",
+      "status": 206,
+      "finalUrl": "https://ix.cs.uoregon.edu/~michal/Classes/04u/fsv/readings/Biere-BMC.pdf",
+      "result": "reachable",
+      "method": "GET Range bytes=0-1023 on 2026-12-16; see previous audit for details"
+    },
+    {
+      "status": 206,
+      "finalUrl": "https://klee-se.org/docs/solver-chain/",
+      "type": "text/html",
+      "url": "https://klee-se.org/docs/solver-chain/",
+      "method": "GET Range bytes=0-0 on 2026-12-17; bibliography browser confirmation where noted"
+    },
+    {
+      "url": "https://lamport.azurewebsites.net/tla/formal-methods-amazon.pdf",
+      "status": 206,
+      "finalUrl": "https://lamport.azurewebsites.net/tla/formal-methods-amazon.pdf",
+      "result": "reachable",
+      "method": "GET Range bytes=0-1023 on 2026-12-16; see previous audit for details"
+    },
+    {
+      "url": "https://lean-lang.org/doc/reference/latest/",
+      "status": 206,
+      "finalUrl": "https://lean-lang.org/doc/reference/latest/",
+      "result": "reachable_get_range",
+      "detail": "HTTP GET with Range: bytes=0-0 via PowerShell Invoke-WebRequest; checked 2026-12-16",
+      "method": "GET Range bytes=0-1023 on 2026-12-16; see previous audit for details"
+    },
+    {
+      "url": "https://lean-lang.org/doc/reference/latest/Elaboration-and-Compilation/#the-kernel",
+      "status": 206,
+      "finalUrl": "https://lean-lang.org/doc/reference/latest/Elaboration-and-Compilation/#the-kernel",
+      "result": "reachable_get_range",
+      "detail": "HTTP GET with Range: bytes=0-0 via PowerShell Invoke-WebRequest; checked 2026-12-16",
+      "method": "GET Range bytes=0-1023 on 2026-12-16; see previous audit for details"
+    },
+    {
+      "status": 206,
+      "finalUrl": "https://mine.perso.lip6.fr/publi/article-mine-HOSC06.pdf",
+      "type": "application/pdf",
+      "url": "https://mine.perso.lip6.fr/publi/article-mine-HOSC06.pdf",
+      "method": "GET Range bytes=0-0 on 2026-12-17; bibliography browser confirmation where noted"
+    },
+    {
+      "url": "https://people.eecs.berkeley.edu/~russell/classes/cs289/f04/readings/Bryant%3A1986.pdf",
+      "status": 206,
+      "finalUrl": "https://people.eecs.berkeley.edu/~russell/classes/cs289/f04/readings/Bryant%3A1986.pdf",
+      "result": "reachable",
+      "method": "GET Range bytes=0-1023 on 2026-12-16; see previous audit for details"
+    },
+    {
+      "url": "https://plato.stanford.edu/archives/sum2025/entries/recursive-functions/index.html#Undecidability",
+      "status": 200,
+      "finalUrl": "https://plato.stanford.edu/archives/sum2025/entries/recursive-functions/index.html#Undecidability",
+      "result": "reachable",
+      "method": "GET Range bytes=0-1023 on 2026-12-16; see previous audit for details"
+    },
+    {
+      "url": "https://project-everest.github.io/record/",
+      "status": 206,
+      "finalUrl": "https://project-everest.github.io/record/",
+      "result": "reachable; browser page identifies TLS 1.3 record-layer paper and verified code scope",
+      "method": "GET Range bytes=0-1023 on 2026-12-16; see previous audit for details"
+    },
+    {
+      "url": "https://research.google/blog/extra-extra-read-all-about-it-nearly-all-binary-searches-and-mergesorts-are-broken/",
+      "status": 200,
+      "finalUrl": "https://research.google/blog/extra-extra-read-all-about-it-nearly-all-binary-searches-and-mergesorts-are-broken/",
+      "result": "reachable",
+      "method": "GET Range bytes=0-1023 on 2026-12-16; see previous audit for details"
+    },
+    {
+      "url": "https://rocq-prover.org/",
+      "status": 200,
+      "finalUrl": "https://rocq-prover.org/",
+      "result": "reachable",
+      "method": "GET Range bytes=0-1023 on 2026-12-16; see previous audit for details"
+    },
+    {
+      "url": "https://rocq-prover.org/doc/V9.3.0/refman/language/cic.html",
+      "status": 200,
+      "finalUrl": "https://rocq-prover.org/doc/V9.3.0/refman/language/cic.html",
+      "result": "reachable",
+      "method": "GET Range bytes=0-1023 on 2026-12-16; see previous audit for details"
+    },
+    {
+      "url": "https://sel4.org/Verification/proofs.html",
+      "status": 200,
+      "finalUrl": "https://sel4.org/Verification/proofs.html",
+      "result": "reachable_get_range",
+      "detail": "HTTP GET with Range: bytes=0-0 via PowerShell Invoke-WebRequest; checked 2026-12-16",
+      "method": "GET Range bytes=0-1023 on 2026-12-16; see previous audit for details"
+    },
+    {
+      "url": "https://sel4.systems/Research/pdfs/sel4-formal-verification-os-kernel.pdf",
+      "status": 200,
+      "finalUrl": "https://sel4.systems/Research/pdfs/sel4-formal-verification-os-kernel.pdf",
+      "result": "reachable_get_range",
+      "detail": "HTTP GET with Range: bytes=0-0 via PowerShell Invoke-WebRequest; checked 2026-12-16",
+      "method": "GET Range bytes=0-1023 on 2026-12-16; see previous audit for details"
+    },
+    {
+      "url": "https://spinroot.com/spin/Man/Manual.html",
+      "status": 206,
+      "finalUrl": "https://spinroot.com/spin/Man/Manual.html",
+      "result": "reachable; SPIN manual confirms user-supplied Promela model/properties and automated finite-state exploration",
+      "method": "GET Range bytes=0-1023 on 2026-12-16; see previous audit for details"
+    },
+    {
+      "url": "https://spinroot.com/spin/Man/ltl.html",
+      "status": 206,
+      "finalUrl": "https://spinroot.com/spin/Man/ltl.html",
+      "result": "reachable",
+      "method": "GET Range bytes=0-1023 on 2026-12-16; see previous audit for details"
+    },
+    {
+      "url": "https://theory.stanford.edu/~arbrad/papers/IC3.pdf",
+      "status": 206,
+      "finalUrl": "https://theory.stanford.edu/~arbrad/papers/IC3.pdf",
+      "result": "reachable",
+      "method": "GET Range bytes=0-1023 on 2026-12-16; see previous audit for details"
+    },
+    {
+      "url": "https://trustworthy.systems/projects/OLD/l4.verified/numbers",
+      "status": 200,
+      "finalUrl": "https://trustworthy.systems/projects/OLD/l4.verified/numbers",
+      "result": "reachable_get_range",
+      "detail": "HTTP GET with Range: bytes=0-0 via PowerShell Invoke-WebRequest; checked 2026-12-16",
+      "method": "GET Range bytes=0-1023 on 2026-12-16; see previous audit for details"
+    },
+    {
+      "url": "https://trustworthy.systems/publications/nicta_full_text/3783.pdf",
+      "status": 206,
+      "finalUrl": "https://trustworthy.systems/publications/nicta_full_text/3783.pdf",
+      "result": "reachable; GET Range returned HTTP 206 and application/pdf. Official 2009 SOSP paper inspected; section 5.1 reports ~20 person-years total proof effort, including ~9 for research/frameworks/tools/libraries and 11 for the seL4-specific proof.",
+      "method": "GET Range bytes=0-1023 on 2026-12-16; see previous audit for details"
+    },
+    {
+      "status": 206,
+      "finalUrl": "https://www.acm.org/binaries/content/assets/press_releases/turing-award-13b.pdf",
+      "type": "application/pdf",
+      "url": "https://www.acm.org/binaries/content/assets/press_releases/turing-award-13b.pdf",
+      "method": "GET Range bytes=0-0 on 2026-12-17; bibliography browser confirmation where noted"
+    },
+    {
+      "url": "https://www.amazon.science/blog/how-we-built-cedar-with-automated-reasoning-and-differential-testing",
+      "status": 200,
+      "finalUrl": "https://www.amazon.science/blog/how-we-built-cedar-with-automated-reasoning-and-differential-testing",
+      "result": "reachable; Amazon Science Cedar verification-guided development source",
+      "method": "GET Range bytes=0-1023 on 2026-12-16; see previous audit for details"
+    },
+    {
+      "url": "https://www.amazon.science/publications/formally-verified-cloud-scale-authorization",
+      "status": 200,
+      "finalUrl": "https://www.amazon.science/publications/formally-verified-cloud-scale-authorization",
+      "result": "reachable; Amazon Science AuthV2/Dafny paper page",
+      "method": "GET Range bytes=0-1023 on 2026-12-16; see previous audit for details"
+    },
+    {
+      "url": "https://www.amazon.science/publications/how-amazon-web-services-uses-formal-methods",
+      "status": 200,
+      "finalUrl": "https://www.amazon.science/publications/how-amazon-web-services-uses-formal-methods",
+      "result": "reachable; Amazon Science record confirms the CACM publication year 2015",
+      "method": "GET Range bytes=0-1023 on 2026-12-16; see previous audit for details"
+    },
+    {
+      "url": "https://www.astree.ens.fr/",
+      "status": 200,
+      "finalUrl": "https://www.astree.ens.fr/",
+      "result": "reachable",
+      "method": "GET Range bytes=0-1023 on 2026-12-16; see previous audit for details"
+    },
+    {
+      "status": 206,
+      "finalUrl": "https://www.cs.cmu.edu/~flerda/publications/clarke07model.pdf",
+      "type": "application/pdf",
+      "url": "https://www.cs.cmu.edu/~flerda/publications/clarke07model.pdf",
+      "method": "GET Range bytes=0-0 on 2026-12-17; bibliography browser confirmation where noted"
+    },
+    {
+      "url": "https://www.cs.cornell.edu/fbs/publications/DefLiveness.pdf",
+      "status": 206,
+      "finalUrl": "https://www.cs.cornell.edu/fbs/publications/DefLiveness.pdf",
+      "result": "reachable",
+      "method": "GET Range bytes=0-1023 on 2026-12-16; see previous audit for details"
+    },
+    {
+      "url": "https://www.cs.utexas.edu/~EWD/transcriptions/EWD02xx/EWD268.html",
+      "status": 206,
+      "finalUrl": "https://www.cs.utexas.edu/~EWD/transcriptions/EWD02xx/EWD268.html",
+      "result": "reachable",
+      "method": "GET Range bytes=0-1023 on 2026-12-16; see previous audit for details"
+    },
+    {
+      "url": "https://www.cs.utexas.edu/~EWD/transcriptions/EWD04xx/EWD472.html",
+      "status": 206,
+      "finalUrl": "https://www.cs.utexas.edu/~EWD/transcriptions/EWD04xx/EWD472.html",
+      "result": "reachable",
+      "method": "GET Range bytes=0-1023 on 2026-12-16; see previous audit for details"
+    },
+    {
+      "url": "https://www.di.ens.fr/~cousot/COUSOTpapers/publications.www/CousotCousot-POPL-77-ACM-p238--252-1977.pdf",
+      "status": 200,
+      "finalUrl": "https://www.di.ens.fr/~cousot/COUSOTpapers/publications.www/CousotCousot-POPL-77-ACM-p238--252-1977.pdf",
+      "result": "reachable",
+      "method": "GET Range bytes=0-1023 on 2026-12-16; see previous audit for details"
+    },
+    {
+      "url": "https://www.di.ens.fr/~cousot/publications.www/CousotCousotMauborgne-JACM-59-6-32p-2012.pdf",
+      "status": 200,
+      "finalUrl": "https://www.di.ens.fr/~cousot/publications.www/CousotCousotMauborgne-JACM-59-6-32p-2012.pdf",
+      "result": "reachable",
+      "method": "GET Range bytes=0-1023 on 2026-12-16; see previous audit for details"
+    },
+    {
+      "url": "https://www.di.ens.fr/~pouzet/cours/mpri/bib/sheeran-FMCAD00.pdf",
+      "status": 200,
+      "finalUrl": "https://www.di.ens.fr/~pouzet/cours/mpri/bib/sheeran-FMCAD00.pdf",
+      "result": "reachable",
+      "method": "GET Range bytes=0-1023 on 2026-12-16; see previous audit for details"
+    },
+    {
+      "url": "https://www.di.ens.fr/~rival/semverif-2014/sem-10-ia.pdf",
+      "status": 200,
+      "finalUrl": "https://www.di.ens.fr/~rival/semverif-2014/sem-10-ia.pdf",
+      "result": "reachable",
+      "method": "GET Range bytes=0-1023 on 2026-12-16; see previous audit for details"
+    },
+    {
+      "url": "https://www.flux.utah.edu/paper/yang-pldi11/",
+      "status": 206,
+      "finalUrl": "https://www.flux.utah.edu/paper/yang-pldi11/",
+      "result": "reachable",
+      "method": "GET Range bytes=0-1023 on 2026-12-16; see previous audit for details"
+    },
+    {
+      "url": "https://z3prover.github.io/papers/programmingz3",
+      "status": 206,
+      "finalUrl": "https://z3prover.github.io/papers/programmingz3",
+      "result": "reachable",
+      "method": "GET Range bytes=0-1023 on 2026-12-16; see previous audit for details"
+    }
+  ],
+  "scopeNote": "The two detailed editions (Japanese and English) each contain an 11-item bibliography. The other 11 concise editions use inline citations rather than a separate bibliography. This checks the bibliography structure and URL targets; exact claim verification remains documented in the topic-level section reviews.",
+  "sourceMarkupFixes": [
+    {
+      "edition": "ja",
+      "url": "https://doi.org/10.1016/0020-0190(85)90056-0",
+      "issue": "The unescaped parentheses in the Markdown destination caused the generated Japanese article to omit the link target.",
+      "fix": "Wrapped the destination in angle brackets. No citation metadata or claim text changed.",
+      "verification": "After rebuilding, the rendered Japanese page contains the DOI href; all source external URLs are present in all 13 generated pages. See references-render-2026-12-17.json."
+    }
+  ]
+}

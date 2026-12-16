@@ -162,7 +162,9 @@ $$\frac{}{\{Q[E/x]\}\; x := E \;\{Q\}} \quad (\text{Assignment})$$
 
 $$Q[x+1 / x] \equiv (x + 1 > 5) \iff (x > 4)$$
 
-である！ 実際、実行前に $x > 4$ が成り立っていれば、`x := x + 1` を実行した直後には確実に $x > 5$ が成り立つ。このように、事後条件 $Q$ から逆算して代入前の条件 $Q[E/x]$ を導くことで、一切の情報損失なく最も一般的な事前条件が得られるのである。
+この同値変形は、整数を数学的な無限精度整数として扱うことを前提とする。固定幅整数ではオーバーフローの挙動もプログラムモデルに含める必要があり、折り返し演算（wraparound）が起こり得る場合、事前条件 $x > 4$ だけでは事後条件を保証できない。
+
+数学的整数のモデルでは、実行前に $x > 4$ が成り立てば、`x := x + 1` の実行直後に確実に $x > 5$ が成り立つ。このように事後条件 $Q$ から代入前の条件 $Q[E/x]$ を導くことで、最も弱い十分な事前条件が得られる。
 
 #### ② 順次結合規則（Rule of Composition）
 
@@ -222,7 +224,7 @@ $$\text{VC} : \quad P \implies \text{wp}(C, Q)$$
 
 第1節の二分探索バグを念頭に、ここではDafny風の仕様例と証明条件を追う。以下のコードは静的に確認したが、Dafnyでコンパイル・検証していない。記述した仕様、ソート済みという事前条件、およびDafnyの数学的整数モデルの範囲で議論する。
 
-まず、バグのある行 `mid := (low + high) / 2` に対して、32ビット符号付き整数（範囲 $[-2^{31}, 2^{31}-1]$、最大値 $\text{MAX\_INT} = 2^{31}-1$）における<strong>「実行時エラーが起きないための暗黙の安全性条件（Safety Precondition）」</strong>を $\text{wp}$ で書き下すと、加算演算 `+` がオーバーフローしないという検証条件（VC）が生成される。
+まず、バグのある行 `mid := (low + high) / 2` を考える。検証ツールは証明条件を生成・検査できるが、算術モデル、対応するソルバーの理論、注釈、どこまで自動化されるかはツールと設定によって異なる。以下は、32ビット符号付き整数（範囲 $[-2^{31}, 2^{31}-1]$、最大値 $\text{MAX\_INT} = 2^{31}-1$）で数学的な加算結果を保つと仮定した明示的な安全性モデルであり、どのツールもこの条件を暗黙に追加して自動証明するという意味ではない。第1.1節の二分探索の区間条件のもとで、オーバーフローが起きないための条件の一つは次のとおりである。
 
 $$\text{VC}_{\text{overflow}} : \quad (0 \le \text{low} \le \text{high} < \text{len} \le \text{MAX\_INT}) \implies (\text{low} + \text{high} \le \text{MAX\_INT})$$
 
@@ -232,7 +234,7 @@ SMTソルバー（Z3など）は、この検証条件 $\text{VC}_{\text{overflow
 
 $$\text{Counterexample}: \quad \text{len} = 1,600,000,000, \quad \text{low} = 1,200,000,000, \quad \text{high} = 1,200,000,001$$
 
-この値は $0 \le low < high < len$ を満たすループ内状態の例であり、$\text{low} + \text{high} = 2,400,000,001 > 2,147,483,647 (\text{MAX\_INT})$ となる。したがって32ビット符号付き整数では加算がオーバーフローする。
+この値は $0 \le low < high < len$ を満たすループ内状態の例であり、$\text{low} + \text{high} = 2,400,000,001 > 2,147,483,647 (\text{MAX\_INT})$ となるため、数学的な和を32ビット符号付き整数で表せない。Javaの整数オーバーフローは下位ビットに基づく値へ折り返し、加算そのものは例外を投げない。この例では折り返した中点が負になり、その後の配列アクセスで `ArrayIndexOutOfBoundsException` が起こり得る（[Java言語仕様 §4.2.2](https://docs.oracle.com/javase/specs/jls/se17/html/jls-4.html#jls-4.2.2)）。
 
 二分探索の中央値を `low + (high - low) / 2` と書けば、32ビット符号付き整数であっても、通常の探索範囲の前提のもとで `low + high` の加算オーバーフローを避けられる。以下は探索の仕様と不変条件を示すDafnyの例である。Dafnyの `int` は数学的な整数であり、この例自体はJavaの32ビット演算をモデル化していない。機械整数のオーバーフローまで証明するには、`bv32` などのビットベクトル型または明示的な範囲制約が必要である。
 
@@ -291,20 +293,20 @@ $$I(\text{low}, \text{high}) \equiv (0 \le \text{low} \le \text{high} \le N) \la
 
 ### 2.5 SMTソルバー（Z3）と記号実行（Symbolic Execution）の内部エンジン
 
-DafnyやFrama-Cの裏側でこれらの論理式を自動的に証明している頭脳が、Microsoft Researchのレオナルド・デ・モウラ（Leonardo de Moura）とニコライ・ビョルナー（Nikolaj Bjørner）らが開発した <strong>Z3</strong> に代表される <strong>SMTソルバー（Satisfiability Modulo Theories Solver）</strong> である。
+多くのプログラム検証器や記号実行ツールは、<strong>SMTソルバー（Satisfiability Modulo Theories solver）</strong>を利用する。たとえばDafnyはBoogieを介してZ3で検証し、KLEEはソルバーチェーンを持ち、STPやZ3などのバックエンドを選べる。<strong>Z3</strong>と<strong>cvc5</strong>は別々のSMTソルバーであり、対応する理論や解法はそれぞれ異なる（[Dafnyの検証説明](https://dafny.org/dafny/VerificationOptimization/VerificationOptimization.html)、[KLEEのソルバーチェーン](https://klee-se.org/docs/solver-chain/)、[Programming Z3](https://z3prover.github.io/papers/programmingz3)、[cvc5ドキュメント](https://cvc5.github.io/docs/latest/)）。
 
-古典的なSATソルバーが命題論理変数（True / False）のみを扱うのに対し、SMTソルバーは<strong>一階述語論理に様々な背景理論（Modulo Theories）を組み合わせて充足可能性を判定する</strong>。
+ブールSATソルバーが命題論理式の充足可能性を調べるのに対し、SMTソルバーは<strong>対応する一階論理の背景理論</strong>に関する充足可能性を調べる。実用ソルバーの多くは、ブール探索と理論ごとの推論を<strong>DPLL(T)</strong>または<strong>CDCL(T)</strong>と呼ばれる構成で組み合わせるが、詳細はソルバーによって異なる。実用ソルバーがすべての理論・式を判定できるわけではなく、`unknown`やタイムアウトになる場合もある。
 
 - <strong>未解釈関数と等号の理論（EUF: Equality with Uninterpreted Functions）</strong>: $x = y \implies f(x) = f(y)$（Congruence Closure アルゴリズム）
-- <strong>線形実数・整数算術の理論（LRA / LIA: Linear Real / Integer Arithmetic）</strong>: シンプレックス法やプレスブルガー算術（Omegaテスト、Branch and Bound）
-- <strong>ビットベクトル理論（Bit-Vectors, $\mathcal{T}_{\text{BV}}$）</strong>: CPUの32ビット/64ビットレジスタと完全に同一のモジュロ算術（$2^{32}$ での折り返し、ビットシフト、XORなど）を1ビット単位で厳密にモデル化
+- <strong>線形実数・整数算術（LRA / LIA）</strong>: 数学的な実数または整数上の線形制約を表す。解法や対応する式の範囲はソルバーによって異なる。
+- <strong>固定幅ビットベクトル（$\mathcal{T}_{\text{BV}}$）</strong>: 32/64ビット加算、シフト、XOR、剰余的な折り返しなどを固定幅の演算として表す。プログラムの演算と幅を対応するビットベクトル意味論で符号化すれば、機械語の値の振る舞いをモデル化できる。
 - <strong>配列の理論（Theory of Arrays, $\mathcal{T}_{\text{A}}$）</strong>: マッカーシー（McCarthy）の Read-over-Write 公理：
   $$\begin{aligned}
   i = j &\implies \text{select}(\text{store}(a, i, v), j) = v \\
   i \neq j &\implies \text{select}(\text{store}(a, i, v), j) = \text{select}(a, j)
   \end{aligned}$$
 
-実用的なSMTソルバーは、たとえば <strong>DPLL(T)（CDCL(T)）</strong> の構成で、命題論理レベルを探索する <strong>CDCL（Conflict-Driven Clause Learning）SATソルバー</strong> と背景理論ごとのソルバーを連携させる。対応する理論や式には限界があり、ツールが `unknown` を返したり、時間切れになったりする場合もある。また、KLEEなどの<strong>記号実行（Symbolic Execution）</strong>エンジンでは、プログラムへの入力を具体的な数値（例：`x = 42`）ではなく記号（例：`x = \alpha`）として実行し、`if (2 * x + 10 == 50)` のような分岐に出会うたびに<strong>パス条件（Path Condition, PC）</strong> $\Phi$ を収集してZ3に問い合わせ、モデル化した範囲で実行経路を探索し、制約を満たす入力例の生成を試みる。経路数の増大などにより、すべての経路を網羅できるとは限らない。
+**記号実行**は、James C. Kingが1976年に論じた手法であり、具体的な入力値を一つ選ぶ代わりに記号値を使ってプログラムを実行する（[King, “Symbolic Execution and Program Testing”](https://doi.org/10.1145/360248.360252)）。条件分岐`if (cond)`では、実装は`cond`とその否定$\neg\text{cond}$で制約された状態を探索し、それぞれの条件をその状態の**パス条件（Path Condition, PC）**に加える。実行器は設定された制約ソルバーに問い合わせて実行不能な経路を除外でき、充足可能なモデルから探索済み経路を通る具体的なテスト入力を得られる。KLEEはソルバーバックエンドを選択でき、すべての問い合わせにZ3を使うわけではない（[KLEEの概要](https://github.com/klee/klee/blob/master/docs/overview)）。経路数や計算資源の制限があるため、すべての経路を探索できる保証はない。
 
 ---
 
@@ -312,24 +314,24 @@ DafnyやFrama-Cの裏側でこれらの論理式を自動的に証明してい�
 
 ### 3.1 並行・分散システムの悪夢とクリプキ構造（Kripke Structure）
 
-第1の柱であるホーア論理は、入力を受け取って出力を返して終了する「逐次プログラム（Sequential Program）」には絶大な威力を発揮する。しかし、OSの排他制御（Mutex）、CPUのキャッシュコヒーレンシプロトコル、あるいはAmazon S3やDynamoDBのような<strong>並行・分散システム（Concurrent & Distributed Systems）</strong>では事情が一変する。
+ホーア論理は、計算の前後で成り立つ条件を記述するのによく使われる。一方、OSの排他制御、CPUのキャッシュコヒーレンシプロトコル、Amazon S3やDynamoDBのような分散サービスの多くは、時間とともに相互作用する<strong>並行・分散システム</strong>である。
 
-これらのシステムはそもそも「終了して事後条件を満たす」ことを目的としておらず、24時間365日動き続ける<strong>リアクティブシステム（Reactive System）</strong>である。さらに、複数のスレッドやサーバーが非決定的なタイミングでメッセージを送受信したりクラッシュしたりするため、「ある1つの時点の状態」ではなく、<strong>「時間の経過に伴う状態の無限の遷移列（Execution Trace）」</strong>そのものに対して正しさを記述しなければならない。
+多くは継続的に外部とやり取りする<strong>リアクティブシステム</strong>であり、正しさは最終的な戻り値だけでなく、スレッドやメッセージのさまざまな順序を含む状態遷移列について考える必要がある。
 
-この問題を解決し、2007年にチューリング賞を受賞したのが、<strong>エドムンド・クラーク（Edmund M. Clarke）</strong>、<strong>アラン・エマーソン（E. Allen Emerson）</strong>、<strong>ジョセフ・シファキス（Joseph Sifakis）</strong>らが1981年に独立に創始した<strong>モデル検査（Model Checking）</strong>であり、また分散システムの形式仕様記述言語 <strong>TLA+（Temporal Logic of Actions）</strong> を築き上げた<strong>レスリー・ランポート（Leslie Lamport、2013年チューリング賞）</strong>である。
+時間論理を使うモデル検査は、<strong>エドムンド・クラーク（Edmund M. Clarke）</strong>と<strong>アラン・エマーソン（E. Allen Emerson）</strong>の1981年の研究、および<strong>ジャン＝ピエール・ケイユ（Jean-Pierre Queille）</strong>と<strong>ジョセフ・シファキス（Joseph Sifakis）</strong>による独立した1982年の研究から発展した。クラーク、エマーソン、シファキスはモデル検査の発展への貢献により2007年にチューリング賞を受賞した。<strong>レスリー・ランポート</strong>は形式仕様記述言語<strong>TLA+（Temporal Logic of Actions）</strong>を開発し、分散・並行システムへの貢献により2013年に同賞を受賞した（[ClarkeとLerda, 2007](https://www.cs.cmu.edu/~flerda/publications/clarke07model.pdf)、[ACMの受賞発表](https://www.acm.org/binaries/content/assets/press_releases/turing-award-13b.pdf)）。
 
-モデル検査では、まず検証対象のシステムを<strong>クリプキ構造（Kripke Structure）</strong>と呼ばれる状態遷移グラフ $M = (S, S_0, R, L)$ として数学的にモデル化する。
+有限状態モデル検査では、検証対象を<strong>クリプキ構造（Kripke Structure）</strong>と呼ばれる有限の状態遷移モデル $M = (S, S_0, R, L)$、またはその有限抽象として表す。検証結果は符号化した状態・遷移・仮定についてのものであり、モデルから省かれた振る舞いまで保証するものではない。
 
 $$M = (S, S_0, R, L)$$
 
 - $S$: システムが取り得る状態の集合（多くの場合、有限集合）
 - $S_0 \subseteq S$: 初期状態の集合
-- $R \subseteq S \times S$: <strong>全域的な遷移関係（Total Transition Relation）</strong>。すなわち任意の $s \in S$ に対して必ず $(s, s') \in R$ となる次の状態 $s'$ が少なくとも1つ存在する（停止状態も自分自身への自己ループ $(s, s) \in R$ として表現する）。
+- $R \subseteq S \times S$: ここで使う無限実行列の意味論における<strong>全域的な遷移関係（Total Transition Relation）</strong>。任意の $s \in S$ から少なくとも1つの次状態 $s'$ へ遷移できる。停止状態・デッドロック状態は自己ループ $(s, s)$ を加えて扱える。
 - $L : S \to 2^{AP}$: 各状態 $s \in S$ に対して、その状態で真となる<strong>原子命題（Atomic Propositions, $AP$）</strong>の集合を割り当てるラベル付け関数。
 
 ### 3.2 時相論理（Temporal Logic）：LTLとCTLによる安全性と活性の定式化
 
-アーミル・プヌーエリ（Amir Pnueli、1996年チューリング賞）は1977年、プログラムの時間的な振る舞いの仕様化・検証に<strong>時相論理（Temporal Logic）</strong>を応用する研究を発表した。時相論理には、時間の流れを「1本の直線的な無限の未来」として捉える <strong>LTL（Linear Temporal Logic：線形時相論理）</strong> と、「各状態から枝分かれする無限の木構造」として捉える <strong>CTL（Computation Tree Logic：計算木論理）</strong> の2大体系がある。
+アーミル・プヌーエリ（Amir Pnueli、1996年チューリング賞）は1977年、プログラムの時間的な振る舞いを仕様化する<strong>時相論理（Temporal Logic）</strong>の研究を発表した（[“The Temporal Logic of Programs”](https://doi.org/10.1109/SFCS.1977.32)）。時相論理には、時間の流れを「1本の直線的な無限の未来」として捉える <strong>LTL（Linear Temporal Logic：線形時相論理）</strong> と、「各状態から枝分かれする無限の木構造」として捉える <strong>CTL（Computation Tree Logic：計算木論理）</strong> の2大体系がある。
 
 時相論理では、通常の論理演算子（$\land, \lor, \neg, \implies$）に加えて、次の<strong>時相演算子（Temporal Operators）</strong>を用いる。
 
@@ -340,7 +342,7 @@ $$M = (S, S_0, R, L)$$
 
 CTLではさらに、これらの時相演算子の直前に<strong>経路量化子（Path Quantifiers）</strong>である <strong>$\mathbf{A}$（All paths：その状態から出るすべての可能な実行経路において）</strong> または <strong>$\mathbf{E}$（Exists a path：その状態から出る少なくとも1本の実行経路において）</strong> を組み合わせる（例：$\mathbf{AG}\,\varphi, \mathbf{EF}\,\varphi, \mathbf{AF}\,\varphi$）。
 
-AlpernとSchneiderの古典的な結果は、任意の性質を<strong>安全性（Safety）</strong>と<strong>活性（Liveness）</strong>の性質の共通部分として表せることを示す。
+AlpernとSchneiderの古典的な結果は、無限実行列上の任意の性質を<strong>安全性（Safety）</strong>と<strong>活性（Liveness）</strong>の性質の共通部分として表せることを示す（[Alpern and Schneider, “Defining Liveness”](<https://doi.org/10.1016/0020-0190(85)90056-0>)）。
 
 #### ① 安全性（Safety Property）：「悪いことは決して起きない（Nothing bad ever happens）」
 
@@ -358,7 +360,7 @@ $$\text{LTL}: \quad \mathbf{G}\, (\text{req}_1 \implies \mathbf{F}\, \text{crit}
 
 この式は進行性の要求を表すもので、それだけで実装の進行を保証するものではない。進行がスケジューリングに依存する場合は、関係するアクションにどの公平性仮定を置くかをモデルに明記する。仮定がなければ、実行可能なプロセスが無期限に選ばれない経路をモデルが許すことがある。
 
-また、CTL特有の強力な表現として、<strong>「どの状態に陥ったとしても、そこから初期状態（リセット状態 $\text{reset}$）へと復帰できる経路が少なくとも1本は残されている（デッドエンドが存在しない）」</strong>という性質は、$\mathbf{AG}$ と $\mathbf{EF}$ を組み合わせて次のようにエレガントに記述できる（この性質はLTLでは記述できない）。
+また、CTL特有の表現として、<strong>「どの到達可能状態からも、初期状態として指定したリセット状態 $\text{reset}$ へ到達する経路が少なくとも1本ある」</strong>という回復可能性は、$\mathbf{AG}$ と $\mathbf{EF}$ を組み合わせて次のように記述できる（この性質はLTLでは記述できない）。
 
 $$\text{CTL}: \quad \mathbf{AG}\,(\mathbf{EF}\,\text{reset})$$
 
@@ -366,14 +368,14 @@ $$\text{CTL}: \quad \mathbf{AG}\,(\mathbf{EF}\,\text{reset})$$
 
 では、SPINのようなオートマトン理論的LTLモデル検査器は、$M \models \varphi$（クリプキ構造 $M$ のすべての初期状態からの無限実行経路がLTL論理式 $\varphi$ を満たすこと）をどう自動判定するのか？ ここでは、<a href="https://spinroot.com/spin/Man/ltl.html">SPINの公式資料</a>にも示されるオートマトン理論的アプローチを説明する。
 
-1. 無限語（$\omega$-word、無限に続く状態列）を受理する有限オートマトンである<strong>ビュヒ・オートマトン（Büchi Automaton）</strong>を用いる。ビュヒ・オートマトンは、「受理状態集合 $F$ に属する状態を<strong>無限回（Infinitely Often）</strong>通過する無限経路」を受理する。
+1. 無限語（$\omega$-word、無限に続く状態列）を入力とする有限オートマトンである<strong>ビュヒ・オートマトン（Büchi Automaton）</strong>を用いる。オートマトンは、その入力列に対して受理状態集合 $F$ の状態を<strong>無限回</strong>訪れる実行経路が少なくとも1本あるとき、その列を受理する。
 2. 証明したい仕様 $\varphi$ の<strong>否定 $\neg \varphi$</strong>（すなわち「仕様に違反する振る舞い」）を受理するビュヒ・オートマトン $A_{\neg \varphi}$ を機械的に構築する。
 3. システムのクリプキ構造 $M$ と、違反オートマトン $A_{\neg \varphi}$ の<strong>同期積オートマトン（Synchronous Product）</strong> $M \times A_{\neg \varphi}$ を構成する。
 4. 判定問題は、<strong>「積オートマトン $M \times A_{\neg \varphi}$ が受理する無限語が空集合（Empty）であるか？」</strong>というグラフ理論の閉路探索問題に完全に帰着する！
 
 $$\mathcal{L}(M) \subseteq \mathcal{L}(\varphi) \iff \mathcal{L}(M) \cap \mathcal{L}(\neg \varphi) = \emptyset \iff \mathcal{L}(M \times A_{\neg \varphi}) = \emptyset$$
 
-もし $M \times A_{\neg \varphi}$ の中に、初期状態から到達可能でかつ受理状態を含む<strong>強連結成分（SCC: Strongly Connected Component / 投げ縄型サイクル Lasso）</strong>が見つかれば、そこに至る経路とサイクルを出力する。モデル上の違反を示す<strong>反例トレース（Counterexample Trace）</strong>として、その状態列と遷移を確認できる（アルゴリズム的にはロバート・タージャンの強連結成分分解や、Nested Depth-First Search (NDFS) によって状態数に対して線形時間 $O(|M| \cdot 2^{|\varphi|})$ で解ける）。
+もし積の中に、初期状態から到達可能で、受理状態を無限回通るサイクルを含む<strong>強連結成分（SCC: Strongly Connected Component）</strong>があれば、初期状態からそのサイクルまでの有限経路と、繰り返し可能なサイクルからなる<strong>投げ縄型経路（Lasso）</strong>を構成できる。これはモデル内の仕様違反を示す<strong>反例トレース（Counterexample Trace）</strong>であり、実装上で再現できるかはモデルと実装の対応に依存する。タージャンの強連結成分分解やNested Depth-First Search (NDFS) などを使えば、積グラフの大きさに対して線形時間で探索できる。標準的なLTLからビュヒ・オートマトンへの変換では、積グラフの大きさはモデルの大きさに対して式の長さに指数的に増える。
 
 ### 3.4 状態爆発問題（State Explosion Problem）と記号モデル検査（BDD・BMC・IC3）
 

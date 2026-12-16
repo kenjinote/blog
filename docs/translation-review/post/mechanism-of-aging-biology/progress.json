@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "bundle": "content/post/mechanism-of-aging-biology",
+  "source": "content/post/mechanism-of-aging-biology/index.md",
+  "sourceHash": "e0dd86e6086b8a1ced372584aa27676cd7a04d3deb47c706dd9f884a08c397bd",
+  "reviewer": "Codex (AI)",
+  "reviewedAt": "2026-12-17",
+  "editions": {
+    "en": {
+      "path": "content/post/mechanism-of-aging-biology/index.en.md",
+      "status": "ai_reviewed_current",
+      "translationHash": "3bbda994748f97bdce9ab80690129aba33e1f297a561c00a95c01f93b4c8652d"
+    },
+    "ar": {
+      "path": "content/post/mechanism-of-aging-biology/index.ar.md",
+      "status": "ai_reviewed_current",
+      "translationHash": "bab086e61aec49b5132903d54e41c30b4b76e956f2292ed67f79b40d35754207"
+    },
+    "de": {
+      "path": "content/post/mechanism-of-aging-biology/index.de.md",
+      "status": "ai_reviewed_current",
+      "translationHash": "57cfecb48cde56ddbe5960ab3b909db29748a74505768bfbef7df20cdfd17f1b"
+    },
+    "es": {
+      "path": "content/post/mechanism-of-aging-biology/index.es.md",
+      "status": "ai_reviewed_current",
+      "translationHash": "f5f096477c0b7375b17cc426f455a85eabf3771e915e5d7e5c4f737026e745f4"
+    },
+    "fr": {
+      "path": "content/post/mechanism-of-aging-biology/index.fr.md",
+      "status": "ai_reviewed_current",
+      "translationHash": "35c8b37d0824d6214fe03fed209029864757d8a1aa088099bdba4565e55eacb7"
+    },
+    "hi": {
+      "path": "content/post/mechanism-of-aging-biology/index.hi.md",
+      "status": "ai_reviewed_current",
+      "translationHash": "0728c5328f1b33d48298af170af26de7742ad577676aec53cda066b037f28e7d"
+    },
+    "id": {
+      "path": "content/post/mechanism-of-aging-biology/index.id.md",
+      "status": "ai_reviewed_current",
+      "translationHash": "9b18f3e068b44f4378f61c46e5b0fe9b15a51fddf2745961123d3ce0cb95c72c"
+    },
+    "ko": {
+      "path": "content/post/mechanism-of-aging-biology/index.ko.md",
+      "status": "ai_reviewed_current",
+      "translationHash": "28012050a9a7542d53d224e636696615930969079cf44fa4b76eb1559339f2eb"
+    },
+    "pt": {
+      "path": "content/post/mechanism-of-aging-biology/index.pt.md",
+      "status": "ai_reviewed_current",
+      "translationHash": "08f43350d48813f232cf1c52372674ae26cdae079d6478962c3e59e85a3378d7"
+    },
+    "ru": {
+      "path": "content/post/mechanism-of-aging-biology/index.ru.md",
+      "status": "ai_reviewed_current",
+      "translationHash": "bee4d13353e854768f38f1196843efc5bcee4f7e3afd6808a073ca97c7b77808"
+    },
+    "zh-cn": {
+      "path": "content/post/mechanism-of-aging-biology/index.zh-cn.md",
+      "status": "ai_reviewed_current",
+      "translationHash": "01ab1ae6986362c183758bb469433f1e26afae428afeae46bdff9f648249d7fe"
+    },
+    "zh-tw": {
+      "path": "content/post/mechanism-of-aging-biology/index.zh-tw.md",
+      "status": "ai_reviewed_current",
+      "translationHash": "8cefb89877c305ff4b6bb383db050eb1dd37d98f97703b218488733e1bbaf5e1"
+    }
+  },
+  "sourceEdition": "Japanese source corrected; no translation-ledger row is used for the source itself.",
+  "renderedPages": 13,
+  "renderFailures": 0,
+  "mathErrors": 0,
+  "diagramErrors": 0,
+  "nativeReviewPending": true,
+  "publicationVerificationPending": true,
+  "ledgerCheck": {
+    "result": "passed",
+    "current": 8308,
+    "missing": 1081,
+    "unreviewed": 4729,
+    "checkedAt": "2026-12-17"
+  },
+  "buildWarnings": [
+    "The article-slice build emitted existing Portuguese theme-label warnings and slice-only missing search/archive/home JSON layouts; the 13 article pages still rendered successfully."
+  ],
+  "textualReviewComplete": true
+}

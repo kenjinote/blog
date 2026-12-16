@@ -24,7 +24,7 @@ En este artículo, profundizaremos en la posición de los patrones GoF en el des
 
 Un patrón de diseño es **"una solución general a un problema que ocurre con frecuencia en un contexto específico"**. Muchos de los problemas que GoF intentó resolver eran, de hecho, soluciones alternativas (workarounds) para compensar la "falta de características de los lenguajes en ese momento".
 
-Por ejemplo, en lenguajes donde no existen funciones de primera clase (First-class functions), se requerían patrones como `Strategy` o `Command` para encapsular el comportamiento como un objeto. Sin embargo, en los lenguajes modernos donde las funciones se pueden pasar directamente, estos patrones no son más que código repetitivo (boilerplate) redundante. Por ejemplo, con un número de clases $C$ y un número de interfaces $I$, la complejidad tradicional de GoF se puede expresar como $\mathcal{O}(C \times I)$, pero en el enfoque funcional esto se reduce drásticamente.
+Con funciones de primera clase, una Strategy sencilla puede pasarse como función. Un Command puede seguir siendo un objeto si debe conservar estado, ponerse en cola o serializarse, o permitir deshacer operaciones. El código repetitivo depende del lenguaje y los requisitos; no existe una fórmula general de complejidad como O(C × I) para los patrones GoF.
 
 ## 3. Reevaluación moderna de los patrones GoF y alternativas
 
@@ -34,7 +34,7 @@ Aquí tomaremos algunos patrones GoF representativos y veremos cómo han sido re
 
 El patrón `Strategy` define una familia de algoritmos, los encapsula individualmente y los hace intercambiables.
 
-**Enfoque tradicional estilo GoF (estilo [Java](https://kenji.blog/es/p/programming-languages-history-paradigm-evolution/))**
+Para una Strategy sencilla, a menudo basta con pasar una función. Las clases y las interfaces siguen siendo útiles si la estrategia necesita estado, varias operaciones o un tipo explícito.
 
 ```java
 // Definición de la interfaz
@@ -104,10 +104,12 @@ sequenceDiagram
 
 En el **enfoque tradicional estilo GoF**, se requería una implementación engorrosa de registrar el Observer en el Subject y ejecutar un bucle para llamar al método `update()`.
 
-**Enfoque moderno (Kotlin Flow)**
+Bibliotecas como Kotlin Flow y las API de flujos de cada plataforma pueden proporcionar mecanismos de notificación, por lo que muchas aplicaciones no necesitan implementarlos desde cero. El soporte depende del lenguaje y sus bibliotecas.
 
 ```kotlin
-// Gestión de estado reactiva usando Flow
+import kotlinx.coroutines.*
+import kotlinx.coroutines.flow.*
+
 class WeatherStation {
     private val _temperature = MutableStateFlow(0.0)
     val temperature: StateFlow<Double> = _temperature.asStateFlow()
@@ -117,11 +119,15 @@ class WeatherStation {
     }
 }
 
-// Lado del observador (Observer)
-coroutineScope.launch {
-    weatherStation.temperature.collect { temp ->
-        println("Temperature updated: $temp")
+fun main() = runBlocking {
+    val weatherStation = WeatherStation()
+    val observer = launch {
+        weatherStation.temperature.collect { temp ->
+            println("Temperature updated: $temp")
+        }
     }
+    weatherStation.updateTemperature(20.0)
+    observer.cancelAndJoin()
 }
 ```
 
@@ -131,9 +137,9 @@ Dado que los flujos (streams) asíncronos son compatibles a nivel del lenguaje, 
 
 El patrón `Visitor` es un patrón para separar una estructura de datos del procesamiento que se realiza en ella, pero tenía el problema de que su implementación era extremadamente compleja y contraintuitiva (requería despacho doble).
 
-En la actualidad, utilizando lenguajes ([Rust](https://kenji.blog/es/p/webassembly-wasm-current-future/), Kotlin, Swift, Scala, etc.) equipados con **Tipos de Datos Algebraicos (ADT)** y **Pattern Matching**, este problema se resuelve de manera elegante.
+Los tipos algebraicos y la coincidencia de patrones pueden sustituir a Visitor cuando el conjunto de variantes está cerrado. Facilitan comprobar que se contemplan todas las variantes al añadir una; Visitor suele facilitar añadir operaciones sin cambiar los tipos. La elección depende de qué parte del diseño vaya a crecer.
 
-**Enfoque moderno (Tipos enumerados y Pattern Matching en [Rust](https://kenji.blog/es/p/programming-languages-history-paradigm-evolution/))**
+Con un conjunto cerrado de variantes, la coincidencia de patrones puede evitar la cadena de doble despacho `accept`/`visit`. Las comprobaciones de exhaustividad ayudan cuando el compilador puede enumerar todas las variantes.
 
 ```rust
 // Tipos de datos algebraicos (Enum con variantes)
@@ -155,7 +161,7 @@ De esta manera, el encadenamiento de métodos `accept` y `visit` es completament
 
 ### 3.4. Patrón Singleton: ¿El peor antipatrón?
 
-El patrón `Singleton` a menudo se considera un **antipatrón** en la actualidad porque crea estado global, dificulta las pruebas y se convierte en un nido de errores en entornos multihilo.
+Un Singleton basado en una clase con un punto de acceso global como `getInstance()` puede ocultar dependencias y dificultar las pruebas. Compartir una instancia no es automáticamente un antipatrón; el riesgo depende del acceso y del ciclo de vida.
 
 En las mejores prácticas modernas, el ciclo de vida se gestiona utilizando **Inyección de Dependencias (Dependency Injection: DI)**.
 
@@ -167,17 +173,17 @@ graph TD
     E["Servicio B"] -->|"Depende de"| B
 ```
 
-Dado que los contenedores DI como Spring Framework ([Java](https://kenji.blog/es/p/programming-languages-history-paradigm-evolution/)), NestJS (TypeScript) y Dagger/Hilt (Android) gestionan la creación y destrucción de instancias, no se debe escribir la lógica Singleton (como `getInstance()` o un `private constructor`) en la propia clase.
+Los contenedores de DI como Spring, NestJS y Dagger/Hilt pueden gestionar una instancia compartida con alcance Singleton. Esto difiere de una clase que ofrece su propio punto de acceso global. La seguridad ante accesos concurrentes también depende de los requisitos.
 
 ## 4. Patrones de Diseño en la Programación Funcional
 
-En el mundo de la programación funcional, existen "patrones" de una dimensión diferente a la de GoF. Estos están respaldados por la Teoría de Categorías matemática (Category Theory).
+La programación funcional también cuenta con abstracciones de diseño reutilizables. Algunas, como las mónadas, tienen raíces en la teoría de categorías, pero no todos los patrones funcionales derivan de ella. Aquí nos centramos en cómo componer cálculos en programas.
 
 ### 4.1. Control de efectos secundarios mediante [Monad](https://kenji.blog/es/p/functional-programming-concepts-pure-functions-monads/) (Mónada)
 
-Mientras que los patrones de GoF asumen la "mutación del estado", el enfoque funcional confina los efectos secundarios (excepciones, procesamiento asíncrono, posibilidad de Null) al sistema de tipos.
+`Maybe`/`Option` puede representar la ausencia de un valor y `Either`/`Result`, un resultado correcto o erróneo. `bind` permite encadenar cálculos que llevan ese contexto. No sustituye uno a uno al patrón Null Object ni al manejo de excepciones, ni encapsula todos los efectos secundarios en los tipos.
 
-Por ejemplo, el patrón de objeto nulo y el manejo de excepciones son reemplazados por mónadas como `Maybe` (Optional) y `Either` (Result).
+`Maybe` (u `Option`) representa un valor ausente; `Either` (o `Result`), uno de dos resultados, a menudo un valor o un error. Como mónadas, permiten encadenar cálculos que tienen en cuenta la ausencia o el fallo.
 
 $$
 f: A \rightarrow M[B]
@@ -201,7 +207,10 @@ fn divide(numerator: f64, denominator: f64) -> Result<f64, String> {
 }
 
 // Composición del manejo de errores (flatMap / and_then)
-let result = divide(10.0, 2.0).and_then(|res| divide(res, 2.0));
+fn main() {
+    let result = divide(10.0, 2.0).and_then(|res| divide(res, 2.0));
+    println!("{result:?}");
+}
 ```
 
 ## 5. Patrones GoF que sobreviven o han evolucionado hoy en día
@@ -210,7 +219,7 @@ No todos los patrones de GoF han muerto. Los patrones que desempeñan un papel e
 
 1. **Facade (Fachada)**: El concepto de proporcionar una interfaz simple para un subsistema complejo se ha ampliado como [API Gateway](https://kenji.blog/es/p/microservices-architecture-bff-api-gateway/) (BFF: [Backend for Frontend](https://kenji.blog/es/p/microservices-architecture-bff-api-gateway/)) en la arquitectura de microservicios.
 2. **Adapter (Adaptador)**: Sirve como eje para mantener sistemas débilmente acoplados, en la integración con sistemas externos y como "puertos y adaptadores" en la Arquitectura Limpia (Clean Architecture) o Arquitectura Hexagonal.
-3. **Decorator (Decorador)**: En Python y TypeScript, se ha sublimado en una característica del lenguaje como metaprogramación basada en anotaciones `@Decorator`.
+3. **Decorator**: El Decorator de GoF envuelve un objeto para añadir comportamiento. Los decoradores `@` de Python y TypeScript son funciones del lenguaje que envuelven o transforman funciones y clases. La idea es similar, pero los mecanismos no son idénticos.
 
 ## 6. Conclusión: Aceptando el cambio de paradigma
 
@@ -220,10 +229,10 @@ Los diseños que antes requerían docenas de líneas de jerarquía de clases aho
 
 Las mejores prácticas modernas son las siguientes:
 
-- **Composición sobre herencia (esta es una verdad universal de GoF)**
-- **Funciones en lugar de clases (aprovechamiento de las funciones de primera clase)**
-- **Pattern matching y ADT en lugar del patrón Visitor**
-- **Contenedores DI en lugar de Singleton**
+- **Composición en lugar de herencia**, cuando reduce el acoplamiento entre responsabilidades
+- **Funciones en lugar de clases Strategy de una sola operación**, si no hacen falta estado ni varias operaciones
+- **ADT y coincidencia de patrones para variantes cerradas**; Visitor encaja con tipos estables y operaciones cambiantes
+- **Gestión del ciclo de vida mediante DI en lugar de clases Singleton globales autogestionadas**
 - **Inmutabilidad (Immutability) y funciones puras en lugar de la mutación del estado**
 
 Los patrones de diseño no están muertos. Simplemente se han transformado en una forma más refinada con la evolución de los lenguajes de programación.

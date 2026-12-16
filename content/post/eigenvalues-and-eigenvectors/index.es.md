@@ -154,6 +154,8 @@ La función `np.linalg.eig` de NumPy devuelve vectores propios normalizados (con
 
 Una de las aplicaciones más importantes de los valores propios y vectores propios es la **diagonalización de matrices**. La diagonalización es el proceso de descomponer una matriz compleja $A$ utilizando una matriz diagonal $D$ fácilmente calculable de la siguiente manera:
 
+La factorización $A=PDP^{-1}$ solo se cumple si $A$ es diagonalizable, es decir, si una matriz $n\times n$ tiene $n$ vectores propios linealmente independientes.
+
 $$ A = P D P^{-1} $$
 
 Aquí, $P$ es una matriz donde los vectores propios están dispuestos como vectores columna, y $D$ es una matriz diagonal con los valores propios correspondientes en su diagonal.
@@ -208,19 +210,25 @@ flowchart TD
 
 En los albores de Internet, el algoritmo que impulsó al motor de búsqueda de Google al número uno del mundo fue **PageRank**. Representaba la estructura de enlaces entre páginas web como una matriz enorme y modelaba matemáticamente la idea de que "las páginas enlazadas desde páginas importantes también son importantes".
 
-Sorprendentemente, la "puntuación de importancia" de cada página web es precisamente el **vector propio correspondiente al valor propio más grande de 1** para esta matriz de enlaces gigante (o matriz de probabilidad de transición). El sistema inicial de Google era un enorme motor de cálculo iterativo dedicado a buscar el vector propio de una matriz con miles de millones de dimensiones.
+En la formulación habitual de PageRank, el resultado es la distribución estacionaria de la matriz de transición de Google, que incorpora el tratamiento de los nodos sin enlaces salientes y el amortiguamiento (teletransporte). No se obtiene simplemente de la matriz de enlaces sin procesar. El vector PageRank es un autovector de probabilidad asociado al autovalor 1 y puede aproximarse por iteración.
 
 ### 3. Mecánica cuántica y sistemas físicos
 
-En el mundo de la física, especialmente en la mecánica cuántica, las cantidades físicas observables (como la energía y el momento) se representan como "operadores hermitianos (matrices)". Y los posibles valores de medición obtenidos por observación son los **valores propios** de ese operador, y el estado del sistema después de la medición se convierte en el **vector propio** correspondiente (estado propio).
+En mecánica cuántica, los observables, como la energía y el momento, se representan mediante operadores hermíticos (autoadjuntos). En una medición proyectiva ideal de un observable con espectro discreto, los resultados posibles son sus valores propios. Si hay degeneración, el estado posterior pertenece al subespacio propio correspondiente y no tiene por qué ser un único vector propio. Algunos observables también tienen espectro continuo.
 
 La famosa ecuación de Schrödinger:
 
 $$ \hat{H}\psi = E\psi $$
 
-Esta ecuación no es más que un problema de valor propio para el Hamiltoniano $\hat{H}$ (el operador de energía). Aquí, $E$ es el valor propio de la energía, y $\psi$ es la función de onda (estado propio).
+Esta es la ecuación de Schrödinger independiente del tiempo y plantea un problema de valores propios para el Hamiltoniano $\hat{H}$. Para un estado propio discreto, $E$ es el valor propio de energía y $\psi$ el estado correspondiente. La ecuación de Schrödinger completa también incluye formas dependientes del tiempo que no son simplemente este problema de valores propios.
 
-También, en la física clásica, como el análisis de vibración de puentes y edificios, o en acústica, los valores propios son indispensables para representar "frecuencias naturales (frecuencias de resonancia)", mientras que los vectores propios representan "modos de vibración (formas de balanceo)". Durante el diseño, se realiza un análisis de valores propios para asegurar que las frecuencias naturales específicas no coincidan con las frecuencias de fuerzas externas (como el viento o los terremotos) para prevenir fallas por resonancia.
+Para las vibraciones libres no amortiguadas de una estructura, se resuelve normalmente un problema generalizado de valores propios como $K\phi=\omega^2M\phi$, donde $K$ es la matriz de rigidez y $M$ la matriz de masa. Los valores propios son los cuadrados de las frecuencias angulares naturales y los vectores propios representan las formas modales. La evaluación de frecuencias y resonancia también depende de las unidades, el amortiguamiento y la excitación.
+
+## Alcance y notas de aplicación
+
+La existencia y las propiedades de los valores y vectores propios dependen de si el espacio vectorial es real o complejo. Una matriz solo es diagonalizable si tiene tantos vectores propios linealmente independientes como su dimensión. PCA suele usar la matriz de covarianza simétrica de datos centrados; la estandarización depende de las escalas de las características. PageRank es la distribución estacionaria de una matriz de transición probabilística con amortiguación y tratamiento de nodos colgantes, no la matriz de enlaces sin procesar.
+
+En mediciones proyectivas ideales con resultados discretos, los resultados posibles son valores propios; si hay degeneración, el estado posterior pertenece al subespacio propio correspondiente y no tiene por qué ser un único vector propio. En vibraciones estructurales sin amortiguamiento suele resolverse $K\phi=\omega^2 M\phi$, por lo que los valores propios son los cuadrados de las frecuencias angulares naturales. NumPy no garantiza el orden de los valores: empareja cada uno con la columna de vector propio en la misma posición.
 
 ## Conclusión
 
@@ -230,3 +238,12 @@ A primera vista, los valores propios y los vectores propios pueden parecer acert
 - **Valor propio**: El factor de escala (importancia, energía, frecuencia, etc.) que representa cuánto se estira o reduce esa dirección por la transformación.
 
 Teniendo en mente esta imagen intuitiva, verá que el álgebra lineal no es solo una lista de reglas de cálculo, sino un lenguaje extremadamente poderoso para describir simplemente nuestro complejo mundo y descubrir sus estructuras ocultas. Al aprender matemáticas más avanzadas o algoritmos de aprendizaje automático, estos conceptos fundamentales se convertirán en sus armas más confiables.
+
+## Referencias
+
+- [MIT OpenCourseWare: Diagonalization and powers of A](https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-22-diagonalization-and-powers-of-a/)
+- [NumPy: numpy.linalg.eig](https://numpy.org/doc/stable/reference/generated/numpy.linalg.eig.html)
+- [scikit-learn: PCA](https://scikit-learn.org/stable/modules/generated/sklearn.decomposition.PCA.html)
+- [Cornell: PageRank algorithm](https://pi.math.cornell.edu/~mec/Winter2009/RalucaRemus/Lecture3/lecture3.html)
+- [MIT OpenCourseWare: Frequencies and mode shapes](https://ocw.mit.edu/courses/res-2-002-finite-element-procedures-for-solids-and-structures-spring-2010/resources/lecture-12/)
+- [University of Glasgow: Introduction to Quantum Information](https://www.gla.ac.uk/media/Media_344957_smxx.pdf)

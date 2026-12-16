@@ -1,0 +1,476 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/euclidean-algorithm/index.ar.md": {
+      "source": "post/euclidean-algorithm/index.md",
+      "sourceHash": "c833d73aad9dc8d5cd7416040e7e92390f09aa3aa4f6c75ecdf3148b2e02075a",
+      "translationHash": "4abc798ce431f763ebdf576363394e8add74b876532646a21b3df6c45e874c14",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full article sections, historical qualification, Euclidean reduction explanation, worked divisions, complexity discussion, Bézout identity and RSA application with the Japanese source. Added the same zero-input qualification in all editions; corrected an Indonesian conjunction and removed the duplicate Arabic RSA-condition paragraph."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terms for greatest common divisor, quotient and remainder, common measure, Lamé’s theorem, Bézout identity, extended Euclidean algorithm, modular inverse and Euler totient. Reviewer is AI; idiom and terminology still need a native-language editor."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked both display equations and the inline identities: gcd(a,b)=gcd(b,r), the common-divisor proof, the 1071/1029 divisions yielding 21, Lamé’s at-most-five-digits bound, ax+by=gcd(a,b), the sample ext_gcd(111,30) coefficients (3,−11), and ed ≡ 1 mod φ(N). Clarified that O(log(min(a,b))) assumes positive inputs; a zero input exits in at most one loop iteration."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Reviewed two Python examples and one C++ recursive implementation across all editions. Parsed Python code to compare its abstract syntax after removing translated docstrings and comments; both Python programs match across locales. Normalized C++ logic is identical in all editions. Runtime execution/compiler checks were not performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Aligned the five internal target slugs across locales (Lamé, complexity, Fibonacci, Euler, and RSA), verifying that each language target file exists. Added missing localized links for complexity, Fibonacci and Euler, plus Hindi RSA; checked Clay’s Book VII proposition, cppreference std::gcd documentation, and Wolfram MathWorld’s Lamé statement by opening the linked sources. Deployed URL and post-publication checks remain pending."
+        }
+      },
+      "summary": "Completed a full-scope AI alignment review of this locale against the Japanese source. Checked the division invariant, proof, worked example, Lamé bound, extended GCD and RSA inverse. Clarified the zero-input complexity edge case, aligned missing localized links, corrected the Indonesian conjunction and removed a redundant Arabic sentence. Hugo rendered the staged article in all 13 locales. This is AI review evidence, not native-editor approval.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-speaker/editor sign-off is recorded.",
+        "Rendered HTML was structurally checked, but no browser visual inspection or assistive-technology review was completed; the computer-use runtime could not initialize.",
+        "The edits and ledger records are staged on D: and are not integrated into the shared C: workspace, which has 0 bytes free. Nothing has been published; deployed-page and post-publication checks remain open.",
+        "The Hugo build emitted Portuguese theme translation warnings for toggleMenu, darkMode, article.tableOfContents, article.readingTime, article.lastUpdatedOn, footer.builtWith and footer.designedBy.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/euclidean-algorithm/index.de.md": {
+      "source": "post/euclidean-algorithm/index.md",
+      "sourceHash": "c833d73aad9dc8d5cd7416040e7e92390f09aa3aa4f6c75ecdf3148b2e02075a",
+      "translationHash": "5ecc6664bbd5323b47e3f1df15cdfd25c17df8a3ed4a51099bffa18799916fd6",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full article sections, historical qualification, Euclidean reduction explanation, worked divisions, complexity discussion, Bézout identity and RSA application with the Japanese source. Added the same zero-input qualification in all editions; corrected an Indonesian conjunction and removed the duplicate Arabic RSA-condition paragraph."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terms for greatest common divisor, quotient and remainder, common measure, Lamé’s theorem, Bézout identity, extended Euclidean algorithm, modular inverse and Euler totient. Reviewer is AI; idiom and terminology still need a native-language editor."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked both display equations and the inline identities: gcd(a,b)=gcd(b,r), the common-divisor proof, the 1071/1029 divisions yielding 21, Lamé’s at-most-five-digits bound, ax+by=gcd(a,b), the sample ext_gcd(111,30) coefficients (3,−11), and ed ≡ 1 mod φ(N). Clarified that O(log(min(a,b))) assumes positive inputs; a zero input exits in at most one loop iteration."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Reviewed two Python examples and one C++ recursive implementation across all editions. Parsed Python code to compare its abstract syntax after removing translated docstrings and comments; both Python programs match across locales. Normalized C++ logic is identical in all editions. Runtime execution/compiler checks were not performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Aligned the five internal target slugs across locales (Lamé, complexity, Fibonacci, Euler, and RSA), verifying that each language target file exists. Added missing localized links for complexity, Fibonacci and Euler, plus Hindi RSA; checked Clay’s Book VII proposition, cppreference std::gcd documentation, and Wolfram MathWorld’s Lamé statement by opening the linked sources. Deployed URL and post-publication checks remain pending."
+        }
+      },
+      "summary": "Completed a full-scope AI alignment review of this locale against the Japanese source. Checked the division invariant, proof, worked example, Lamé bound, extended GCD and RSA inverse. Clarified the zero-input complexity edge case, aligned missing localized links, corrected the Indonesian conjunction and removed a redundant Arabic sentence. Hugo rendered the staged article in all 13 locales. This is AI review evidence, not native-editor approval.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-speaker/editor sign-off is recorded.",
+        "Rendered HTML was structurally checked, but no browser visual inspection or assistive-technology review was completed; the computer-use runtime could not initialize.",
+        "The edits and ledger records are staged on D: and are not integrated into the shared C: workspace, which has 0 bytes free. Nothing has been published; deployed-page and post-publication checks remain open.",
+        "The Hugo build emitted Portuguese theme translation warnings for toggleMenu, darkMode, article.tableOfContents, article.readingTime, article.lastUpdatedOn, footer.builtWith and footer.designedBy.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/euclidean-algorithm/index.en.md": {
+      "source": "post/euclidean-algorithm/index.md",
+      "sourceHash": "c833d73aad9dc8d5cd7416040e7e92390f09aa3aa4f6c75ecdf3148b2e02075a",
+      "translationHash": "6f6fc189274ef170bbaa984d73b5ad9f9360346973859fbf12c8268552c2dd6e",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full article sections, historical qualification, Euclidean reduction explanation, worked divisions, complexity discussion, Bézout identity and RSA application with the Japanese source. Added the same zero-input qualification in all editions; corrected an Indonesian conjunction and removed the duplicate Arabic RSA-condition paragraph."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terms for greatest common divisor, quotient and remainder, common measure, Lamé’s theorem, Bézout identity, extended Euclidean algorithm, modular inverse and Euler totient. Reviewer is AI; idiom and terminology still need a native-language editor."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked both display equations and the inline identities: gcd(a,b)=gcd(b,r), the common-divisor proof, the 1071/1029 divisions yielding 21, Lamé’s at-most-five-digits bound, ax+by=gcd(a,b), the sample ext_gcd(111,30) coefficients (3,−11), and ed ≡ 1 mod φ(N). Clarified that O(log(min(a,b))) assumes positive inputs; a zero input exits in at most one loop iteration."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Reviewed two Python examples and one C++ recursive implementation across all editions. Parsed Python code to compare its abstract syntax after removing translated docstrings and comments; both Python programs match across locales. Normalized C++ logic is identical in all editions. Runtime execution/compiler checks were not performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Aligned the five internal target slugs across locales (Lamé, complexity, Fibonacci, Euler, and RSA), verifying that each language target file exists. Added missing localized links for complexity, Fibonacci and Euler, plus Hindi RSA; checked Clay’s Book VII proposition, cppreference std::gcd documentation, and Wolfram MathWorld’s Lamé statement by opening the linked sources. Deployed URL and post-publication checks remain pending."
+        }
+      },
+      "summary": "Completed a full-scope AI alignment review of this locale against the Japanese source. Checked the division invariant, proof, worked example, Lamé bound, extended GCD and RSA inverse. Clarified the zero-input complexity edge case, aligned missing localized links, corrected the Indonesian conjunction and removed a redundant Arabic sentence. Hugo rendered the staged article in all 13 locales. This is AI review evidence, not native-editor approval.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-speaker/editor sign-off is recorded.",
+        "Rendered HTML was structurally checked, but no browser visual inspection or assistive-technology review was completed; the computer-use runtime could not initialize.",
+        "The edits and ledger records are staged on D: and are not integrated into the shared C: workspace, which has 0 bytes free. Nothing has been published; deployed-page and post-publication checks remain open.",
+        "The Hugo build emitted Portuguese theme translation warnings for toggleMenu, darkMode, article.tableOfContents, article.readingTime, article.lastUpdatedOn, footer.builtWith and footer.designedBy.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/euclidean-algorithm/index.es.md": {
+      "source": "post/euclidean-algorithm/index.md",
+      "sourceHash": "c833d73aad9dc8d5cd7416040e7e92390f09aa3aa4f6c75ecdf3148b2e02075a",
+      "translationHash": "dd7312f1f5e848472c9ee91222710894873788d8eb8bfadd7d48ed23d41d3cb0",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full article sections, historical qualification, Euclidean reduction explanation, worked divisions, complexity discussion, Bézout identity and RSA application with the Japanese source. Added the same zero-input qualification in all editions; corrected an Indonesian conjunction and removed the duplicate Arabic RSA-condition paragraph."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terms for greatest common divisor, quotient and remainder, common measure, Lamé’s theorem, Bézout identity, extended Euclidean algorithm, modular inverse and Euler totient. Reviewer is AI; idiom and terminology still need a native-language editor."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked both display equations and the inline identities: gcd(a,b)=gcd(b,r), the common-divisor proof, the 1071/1029 divisions yielding 21, Lamé’s at-most-five-digits bound, ax+by=gcd(a,b), the sample ext_gcd(111,30) coefficients (3,−11), and ed ≡ 1 mod φ(N). Clarified that O(log(min(a,b))) assumes positive inputs; a zero input exits in at most one loop iteration."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Reviewed two Python examples and one C++ recursive implementation across all editions. Parsed Python code to compare its abstract syntax after removing translated docstrings and comments; both Python programs match across locales. Normalized C++ logic is identical in all editions. Runtime execution/compiler checks were not performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Aligned the five internal target slugs across locales (Lamé, complexity, Fibonacci, Euler, and RSA), verifying that each language target file exists. Added missing localized links for complexity, Fibonacci and Euler, plus Hindi RSA; checked Clay’s Book VII proposition, cppreference std::gcd documentation, and Wolfram MathWorld’s Lamé statement by opening the linked sources. Deployed URL and post-publication checks remain pending."
+        }
+      },
+      "summary": "Completed a full-scope AI alignment review of this locale against the Japanese source. Checked the division invariant, proof, worked example, Lamé bound, extended GCD and RSA inverse. Clarified the zero-input complexity edge case, aligned missing localized links, corrected the Indonesian conjunction and removed a redundant Arabic sentence. Hugo rendered the staged article in all 13 locales. This is AI review evidence, not native-editor approval.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-speaker/editor sign-off is recorded.",
+        "Rendered HTML was structurally checked, but no browser visual inspection or assistive-technology review was completed; the computer-use runtime could not initialize.",
+        "The edits and ledger records are staged on D: and are not integrated into the shared C: workspace, which has 0 bytes free. Nothing has been published; deployed-page and post-publication checks remain open.",
+        "The Hugo build emitted Portuguese theme translation warnings for toggleMenu, darkMode, article.tableOfContents, article.readingTime, article.lastUpdatedOn, footer.builtWith and footer.designedBy.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/euclidean-algorithm/index.fr.md": {
+      "source": "post/euclidean-algorithm/index.md",
+      "sourceHash": "c833d73aad9dc8d5cd7416040e7e92390f09aa3aa4f6c75ecdf3148b2e02075a",
+      "translationHash": "8b5e97ea69ad1cfd1e2e0caff536620e6e1eee36a790749af79a799d33239621",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full article sections, historical qualification, Euclidean reduction explanation, worked divisions, complexity discussion, Bézout identity and RSA application with the Japanese source. Added the same zero-input qualification in all editions; corrected an Indonesian conjunction and removed the duplicate Arabic RSA-condition paragraph."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terms for greatest common divisor, quotient and remainder, common measure, Lamé’s theorem, Bézout identity, extended Euclidean algorithm, modular inverse and Euler totient. Reviewer is AI; idiom and terminology still need a native-language editor."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked both display equations and the inline identities: gcd(a,b)=gcd(b,r), the common-divisor proof, the 1071/1029 divisions yielding 21, Lamé’s at-most-five-digits bound, ax+by=gcd(a,b), the sample ext_gcd(111,30) coefficients (3,−11), and ed ≡ 1 mod φ(N). Clarified that O(log(min(a,b))) assumes positive inputs; a zero input exits in at most one loop iteration."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Reviewed two Python examples and one C++ recursive implementation across all editions. Parsed Python code to compare its abstract syntax after removing translated docstrings and comments; both Python programs match across locales. Normalized C++ logic is identical in all editions. Runtime execution/compiler checks were not performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Aligned the five internal target slugs across locales (Lamé, complexity, Fibonacci, Euler, and RSA), verifying that each language target file exists. Added missing localized links for complexity, Fibonacci and Euler, plus Hindi RSA; checked Clay’s Book VII proposition, cppreference std::gcd documentation, and Wolfram MathWorld’s Lamé statement by opening the linked sources. Deployed URL and post-publication checks remain pending."
+        }
+      },
+      "summary": "Completed a full-scope AI alignment review of this locale against the Japanese source. Checked the division invariant, proof, worked example, Lamé bound, extended GCD and RSA inverse. Clarified the zero-input complexity edge case, aligned missing localized links, corrected the Indonesian conjunction and removed a redundant Arabic sentence. Hugo rendered the staged article in all 13 locales. This is AI review evidence, not native-editor approval.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-speaker/editor sign-off is recorded.",
+        "Rendered HTML was structurally checked, but no browser visual inspection or assistive-technology review was completed; the computer-use runtime could not initialize.",
+        "The edits and ledger records are staged on D: and are not integrated into the shared C: workspace, which has 0 bytes free. Nothing has been published; deployed-page and post-publication checks remain open.",
+        "The Hugo build emitted Portuguese theme translation warnings for toggleMenu, darkMode, article.tableOfContents, article.readingTime, article.lastUpdatedOn, footer.builtWith and footer.designedBy.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/euclidean-algorithm/index.hi.md": {
+      "source": "post/euclidean-algorithm/index.md",
+      "sourceHash": "c833d73aad9dc8d5cd7416040e7e92390f09aa3aa4f6c75ecdf3148b2e02075a",
+      "translationHash": "9e84dcffd45fecd3be4ebe5f7bc290517fd2bf884918875e0bb5e051554af3c1",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full article sections, historical qualification, Euclidean reduction explanation, worked divisions, complexity discussion, Bézout identity and RSA application with the Japanese source. Added the same zero-input qualification in all editions; corrected an Indonesian conjunction and removed the duplicate Arabic RSA-condition paragraph."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terms for greatest common divisor, quotient and remainder, common measure, Lamé’s theorem, Bézout identity, extended Euclidean algorithm, modular inverse and Euler totient. Reviewer is AI; idiom and terminology still need a native-language editor."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked both display equations and the inline identities: gcd(a,b)=gcd(b,r), the common-divisor proof, the 1071/1029 divisions yielding 21, Lamé’s at-most-five-digits bound, ax+by=gcd(a,b), the sample ext_gcd(111,30) coefficients (3,−11), and ed ≡ 1 mod φ(N). Clarified that O(log(min(a,b))) assumes positive inputs; a zero input exits in at most one loop iteration."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Reviewed two Python examples and one C++ recursive implementation across all editions. Parsed Python code to compare its abstract syntax after removing translated docstrings and comments; both Python programs match across locales. Normalized C++ logic is identical in all editions. Runtime execution/compiler checks were not performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Aligned the five internal target slugs across locales (Lamé, complexity, Fibonacci, Euler, and RSA), verifying that each language target file exists. Added missing localized links for complexity, Fibonacci and Euler, plus Hindi RSA; checked Clay’s Book VII proposition, cppreference std::gcd documentation, and Wolfram MathWorld’s Lamé statement by opening the linked sources. Deployed URL and post-publication checks remain pending."
+        }
+      },
+      "summary": "Completed a full-scope AI alignment review of this locale against the Japanese source. Checked the division invariant, proof, worked example, Lamé bound, extended GCD and RSA inverse. Clarified the zero-input complexity edge case, aligned missing localized links, corrected the Indonesian conjunction and removed a redundant Arabic sentence. Hugo rendered the staged article in all 13 locales. This is AI review evidence, not native-editor approval.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-speaker/editor sign-off is recorded.",
+        "Rendered HTML was structurally checked, but no browser visual inspection or assistive-technology review was completed; the computer-use runtime could not initialize.",
+        "The edits and ledger records are staged on D: and are not integrated into the shared C: workspace, which has 0 bytes free. Nothing has been published; deployed-page and post-publication checks remain open.",
+        "The Hugo build emitted Portuguese theme translation warnings for toggleMenu, darkMode, article.tableOfContents, article.readingTime, article.lastUpdatedOn, footer.builtWith and footer.designedBy.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/euclidean-algorithm/index.id.md": {
+      "source": "post/euclidean-algorithm/index.md",
+      "sourceHash": "c833d73aad9dc8d5cd7416040e7e92390f09aa3aa4f6c75ecdf3148b2e02075a",
+      "translationHash": "30a4cb2fbb9ba0140aa1deb7cd741218b717375169500f435c8688b3fd5a444b",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full article sections, historical qualification, Euclidean reduction explanation, worked divisions, complexity discussion, Bézout identity and RSA application with the Japanese source. Added the same zero-input qualification in all editions; corrected an Indonesian conjunction and removed the duplicate Arabic RSA-condition paragraph."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terms for greatest common divisor, quotient and remainder, common measure, Lamé’s theorem, Bézout identity, extended Euclidean algorithm, modular inverse and Euler totient. Reviewer is AI; idiom and terminology still need a native-language editor."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked both display equations and the inline identities: gcd(a,b)=gcd(b,r), the common-divisor proof, the 1071/1029 divisions yielding 21, Lamé’s at-most-five-digits bound, ax+by=gcd(a,b), the sample ext_gcd(111,30) coefficients (3,−11), and ed ≡ 1 mod φ(N). Clarified that O(log(min(a,b))) assumes positive inputs; a zero input exits in at most one loop iteration."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Reviewed two Python examples and one C++ recursive implementation across all editions. Parsed Python code to compare its abstract syntax after removing translated docstrings and comments; both Python programs match across locales. Normalized C++ logic is identical in all editions. Runtime execution/compiler checks were not performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Aligned the five internal target slugs across locales (Lamé, complexity, Fibonacci, Euler, and RSA), verifying that each language target file exists. Added missing localized links for complexity, Fibonacci and Euler, plus Hindi RSA; checked Clay’s Book VII proposition, cppreference std::gcd documentation, and Wolfram MathWorld’s Lamé statement by opening the linked sources. Deployed URL and post-publication checks remain pending."
+        }
+      },
+      "summary": "Completed a full-scope AI alignment review of this locale against the Japanese source. Checked the division invariant, proof, worked example, Lamé bound, extended GCD and RSA inverse. Clarified the zero-input complexity edge case, aligned missing localized links, corrected the Indonesian conjunction and removed a redundant Arabic sentence. Hugo rendered the staged article in all 13 locales. This is AI review evidence, not native-editor approval.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-speaker/editor sign-off is recorded.",
+        "Rendered HTML was structurally checked, but no browser visual inspection or assistive-technology review was completed; the computer-use runtime could not initialize.",
+        "The edits and ledger records are staged on D: and are not integrated into the shared C: workspace, which has 0 bytes free. Nothing has been published; deployed-page and post-publication checks remain open.",
+        "The Hugo build emitted Portuguese theme translation warnings for toggleMenu, darkMode, article.tableOfContents, article.readingTime, article.lastUpdatedOn, footer.builtWith and footer.designedBy.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/euclidean-algorithm/index.ko.md": {
+      "source": "post/euclidean-algorithm/index.md",
+      "sourceHash": "c833d73aad9dc8d5cd7416040e7e92390f09aa3aa4f6c75ecdf3148b2e02075a",
+      "translationHash": "7083b4d3d9f2ed85a34db83736e0e5ef82a6194cd1941666b674615ba7739272",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full article sections, historical qualification, Euclidean reduction explanation, worked divisions, complexity discussion, Bézout identity and RSA application with the Japanese source. Added the same zero-input qualification in all editions; corrected an Indonesian conjunction and removed the duplicate Arabic RSA-condition paragraph."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terms for greatest common divisor, quotient and remainder, common measure, Lamé’s theorem, Bézout identity, extended Euclidean algorithm, modular inverse and Euler totient. Reviewer is AI; idiom and terminology still need a native-language editor."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked both display equations and the inline identities: gcd(a,b)=gcd(b,r), the common-divisor proof, the 1071/1029 divisions yielding 21, Lamé’s at-most-five-digits bound, ax+by=gcd(a,b), the sample ext_gcd(111,30) coefficients (3,−11), and ed ≡ 1 mod φ(N). Clarified that O(log(min(a,b))) assumes positive inputs; a zero input exits in at most one loop iteration."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Reviewed two Python examples and one C++ recursive implementation across all editions. Parsed Python code to compare its abstract syntax after removing translated docstrings and comments; both Python programs match across locales. Normalized C++ logic is identical in all editions. Runtime execution/compiler checks were not performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Aligned the five internal target slugs across locales (Lamé, complexity, Fibonacci, Euler, and RSA), verifying that each language target file exists. Added missing localized links for complexity, Fibonacci and Euler, plus Hindi RSA; checked Clay’s Book VII proposition, cppreference std::gcd documentation, and Wolfram MathWorld’s Lamé statement by opening the linked sources. Deployed URL and post-publication checks remain pending."
+        }
+      },
+      "summary": "Completed a full-scope AI alignment review of this locale against the Japanese source. Checked the division invariant, proof, worked example, Lamé bound, extended GCD and RSA inverse. Clarified the zero-input complexity edge case, aligned missing localized links, corrected the Indonesian conjunction and removed a redundant Arabic sentence. Hugo rendered the staged article in all 13 locales. This is AI review evidence, not native-editor approval.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-speaker/editor sign-off is recorded.",
+        "Rendered HTML was structurally checked, but no browser visual inspection or assistive-technology review was completed; the computer-use runtime could not initialize.",
+        "The edits and ledger records are staged on D: and are not integrated into the shared C: workspace, which has 0 bytes free. Nothing has been published; deployed-page and post-publication checks remain open.",
+        "The Hugo build emitted Portuguese theme translation warnings for toggleMenu, darkMode, article.tableOfContents, article.readingTime, article.lastUpdatedOn, footer.builtWith and footer.designedBy.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/euclidean-algorithm/index.pt.md": {
+      "source": "post/euclidean-algorithm/index.md",
+      "sourceHash": "c833d73aad9dc8d5cd7416040e7e92390f09aa3aa4f6c75ecdf3148b2e02075a",
+      "translationHash": "f8157b988f74ee28f7056953a889f8880d8e9f130086ff60aeb8fa8a6794df72",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full article sections, historical qualification, Euclidean reduction explanation, worked divisions, complexity discussion, Bézout identity and RSA application with the Japanese source. Added the same zero-input qualification in all editions; corrected an Indonesian conjunction and removed the duplicate Arabic RSA-condition paragraph."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terms for greatest common divisor, quotient and remainder, common measure, Lamé’s theorem, Bézout identity, extended Euclidean algorithm, modular inverse and Euler totient. Reviewer is AI; idiom and terminology still need a native-language editor."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked both display equations and the inline identities: gcd(a,b)=gcd(b,r), the common-divisor proof, the 1071/1029 divisions yielding 21, Lamé’s at-most-five-digits bound, ax+by=gcd(a,b), the sample ext_gcd(111,30) coefficients (3,−11), and ed ≡ 1 mod φ(N). Clarified that O(log(min(a,b))) assumes positive inputs; a zero input exits in at most one loop iteration."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Reviewed two Python examples and one C++ recursive implementation across all editions. Parsed Python code to compare its abstract syntax after removing translated docstrings and comments; both Python programs match across locales. Normalized C++ logic is identical in all editions. Runtime execution/compiler checks were not performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Aligned the five internal target slugs across locales (Lamé, complexity, Fibonacci, Euler, and RSA), verifying that each language target file exists. Added missing localized links for complexity, Fibonacci and Euler, plus Hindi RSA; checked Clay’s Book VII proposition, cppreference std::gcd documentation, and Wolfram MathWorld’s Lamé statement by opening the linked sources. Deployed URL and post-publication checks remain pending."
+        }
+      },
+      "summary": "Completed a full-scope AI alignment review of this locale against the Japanese source. Checked the division invariant, proof, worked example, Lamé bound, extended GCD and RSA inverse. Clarified the zero-input complexity edge case, aligned missing localized links, corrected the Indonesian conjunction and removed a redundant Arabic sentence. Hugo rendered the staged article in all 13 locales. This is AI review evidence, not native-editor approval.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-speaker/editor sign-off is recorded.",
+        "Rendered HTML was structurally checked, but no browser visual inspection or assistive-technology review was completed; the computer-use runtime could not initialize.",
+        "The edits and ledger records are staged on D: and are not integrated into the shared C: workspace, which has 0 bytes free. Nothing has been published; deployed-page and post-publication checks remain open.",
+        "The Hugo build emitted Portuguese theme translation warnings for toggleMenu, darkMode, article.tableOfContents, article.readingTime, article.lastUpdatedOn, footer.builtWith and footer.designedBy.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/euclidean-algorithm/index.ru.md": {
+      "source": "post/euclidean-algorithm/index.md",
+      "sourceHash": "c833d73aad9dc8d5cd7416040e7e92390f09aa3aa4f6c75ecdf3148b2e02075a",
+      "translationHash": "547ef65e715e58a7ee551e661c36cdd6b957e17f2458c565e8639a25060cc2b7",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full article sections, historical qualification, Euclidean reduction explanation, worked divisions, complexity discussion, Bézout identity and RSA application with the Japanese source. Added the same zero-input qualification in all editions; corrected an Indonesian conjunction and removed the duplicate Arabic RSA-condition paragraph."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terms for greatest common divisor, quotient and remainder, common measure, Lamé’s theorem, Bézout identity, extended Euclidean algorithm, modular inverse and Euler totient. Reviewer is AI; idiom and terminology still need a native-language editor."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked both display equations and the inline identities: gcd(a,b)=gcd(b,r), the common-divisor proof, the 1071/1029 divisions yielding 21, Lamé’s at-most-five-digits bound, ax+by=gcd(a,b), the sample ext_gcd(111,30) coefficients (3,−11), and ed ≡ 1 mod φ(N). Clarified that O(log(min(a,b))) assumes positive inputs; a zero input exits in at most one loop iteration."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Reviewed two Python examples and one C++ recursive implementation across all editions. Parsed Python code to compare its abstract syntax after removing translated docstrings and comments; both Python programs match across locales. Normalized C++ logic is identical in all editions. Runtime execution/compiler checks were not performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Aligned the five internal target slugs across locales (Lamé, complexity, Fibonacci, Euler, and RSA), verifying that each language target file exists. Added missing localized links for complexity, Fibonacci and Euler, plus Hindi RSA; checked Clay’s Book VII proposition, cppreference std::gcd documentation, and Wolfram MathWorld’s Lamé statement by opening the linked sources. Deployed URL and post-publication checks remain pending."
+        }
+      },
+      "summary": "Completed a full-scope AI alignment review of this locale against the Japanese source. Checked the division invariant, proof, worked example, Lamé bound, extended GCD and RSA inverse. Clarified the zero-input complexity edge case, aligned missing localized links, corrected the Indonesian conjunction and removed a redundant Arabic sentence. Hugo rendered the staged article in all 13 locales. This is AI review evidence, not native-editor approval.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-speaker/editor sign-off is recorded.",
+        "Rendered HTML was structurally checked, but no browser visual inspection or assistive-technology review was completed; the computer-use runtime could not initialize.",
+        "The edits and ledger records are staged on D: and are not integrated into the shared C: workspace, which has 0 bytes free. Nothing has been published; deployed-page and post-publication checks remain open.",
+        "The Hugo build emitted Portuguese theme translation warnings for toggleMenu, darkMode, article.tableOfContents, article.readingTime, article.lastUpdatedOn, footer.builtWith and footer.designedBy.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/euclidean-algorithm/index.zh-cn.md": {
+      "source": "post/euclidean-algorithm/index.md",
+      "sourceHash": "c833d73aad9dc8d5cd7416040e7e92390f09aa3aa4f6c75ecdf3148b2e02075a",
+      "translationHash": "11a653f3930a6a4584fbad79217b448d5191ec7d47a1021435435250bd7515e2",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full article sections, historical qualification, Euclidean reduction explanation, worked divisions, complexity discussion, Bézout identity and RSA application with the Japanese source. Added the same zero-input qualification in all editions; corrected an Indonesian conjunction and removed the duplicate Arabic RSA-condition paragraph."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terms for greatest common divisor, quotient and remainder, common measure, Lamé’s theorem, Bézout identity, extended Euclidean algorithm, modular inverse and Euler totient. Reviewer is AI; idiom and terminology still need a native-language editor."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked both display equations and the inline identities: gcd(a,b)=gcd(b,r), the common-divisor proof, the 1071/1029 divisions yielding 21, Lamé’s at-most-five-digits bound, ax+by=gcd(a,b), the sample ext_gcd(111,30) coefficients (3,−11), and ed ≡ 1 mod φ(N). Clarified that O(log(min(a,b))) assumes positive inputs; a zero input exits in at most one loop iteration."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Reviewed two Python examples and one C++ recursive implementation across all editions. Parsed Python code to compare its abstract syntax after removing translated docstrings and comments; both Python programs match across locales. Normalized C++ logic is identical in all editions. Runtime execution/compiler checks were not performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Aligned the five internal target slugs across locales (Lamé, complexity, Fibonacci, Euler, and RSA), verifying that each language target file exists. Added missing localized links for complexity, Fibonacci and Euler, plus Hindi RSA; checked Clay’s Book VII proposition, cppreference std::gcd documentation, and Wolfram MathWorld’s Lamé statement by opening the linked sources. Deployed URL and post-publication checks remain pending."
+        }
+      },
+      "summary": "Completed a full-scope AI alignment review of this locale against the Japanese source. Checked the division invariant, proof, worked example, Lamé bound, extended GCD and RSA inverse. Clarified the zero-input complexity edge case, aligned missing localized links, corrected the Indonesian conjunction and removed a redundant Arabic sentence. Hugo rendered the staged article in all 13 locales. This is AI review evidence, not native-editor approval.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-speaker/editor sign-off is recorded.",
+        "Rendered HTML was structurally checked, but no browser visual inspection or assistive-technology review was completed; the computer-use runtime could not initialize.",
+        "The edits and ledger records are staged on D: and are not integrated into the shared C: workspace, which has 0 bytes free. Nothing has been published; deployed-page and post-publication checks remain open.",
+        "The Hugo build emitted Portuguese theme translation warnings for toggleMenu, darkMode, article.tableOfContents, article.readingTime, article.lastUpdatedOn, footer.builtWith and footer.designedBy.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/euclidean-algorithm/index.zh-tw.md": {
+      "source": "post/euclidean-algorithm/index.md",
+      "sourceHash": "c833d73aad9dc8d5cd7416040e7e92390f09aa3aa4f6c75ecdf3148b2e02075a",
+      "translationHash": "42997c6c4f1d99dcc74371ca01cbe164efbec120a5e0d6d75c31f57139cb790f",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full article sections, historical qualification, Euclidean reduction explanation, worked divisions, complexity discussion, Bézout identity and RSA application with the Japanese source. Added the same zero-input qualification in all editions; corrected an Indonesian conjunction and removed the duplicate Arabic RSA-condition paragraph."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terms for greatest common divisor, quotient and remainder, common measure, Lamé’s theorem, Bézout identity, extended Euclidean algorithm, modular inverse and Euler totient. Reviewer is AI; idiom and terminology still need a native-language editor."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked both display equations and the inline identities: gcd(a,b)=gcd(b,r), the common-divisor proof, the 1071/1029 divisions yielding 21, Lamé’s at-most-five-digits bound, ax+by=gcd(a,b), the sample ext_gcd(111,30) coefficients (3,−11), and ed ≡ 1 mod φ(N). Clarified that O(log(min(a,b))) assumes positive inputs; a zero input exits in at most one loop iteration."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Reviewed two Python examples and one C++ recursive implementation across all editions. Parsed Python code to compare its abstract syntax after removing translated docstrings and comments; both Python programs match across locales. Normalized C++ logic is identical in all editions. Runtime execution/compiler checks were not performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Aligned the five internal target slugs across locales (Lamé, complexity, Fibonacci, Euler, and RSA), verifying that each language target file exists. Added missing localized links for complexity, Fibonacci and Euler, plus Hindi RSA; checked Clay’s Book VII proposition, cppreference std::gcd documentation, and Wolfram MathWorld’s Lamé statement by opening the linked sources. Deployed URL and post-publication checks remain pending."
+        }
+      },
+      "summary": "Completed a full-scope AI alignment review of this locale against the Japanese source. Checked the division invariant, proof, worked example, Lamé bound, extended GCD and RSA inverse. Clarified the zero-input complexity edge case, aligned missing localized links, corrected the Indonesian conjunction and removed a redundant Arabic sentence. Hugo rendered the staged article in all 13 locales. This is AI review evidence, not native-editor approval.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-speaker/editor sign-off is recorded.",
+        "Rendered HTML was structurally checked, but no browser visual inspection or assistive-technology review was completed; the computer-use runtime could not initialize.",
+        "The edits and ledger records are staged on D: and are not integrated into the shared C: workspace, which has 0 bytes free. Nothing has been published; deployed-page and post-publication checks remain open.",
+        "The Hugo build emitted Portuguese theme translation warnings for toggleMenu, darkMode, article.tableOfContents, article.readingTime, article.lastUpdatedOn, footer.builtWith and footer.designedBy.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    }
+  },
+  "build": {
+    "date": "2026-12-16",
+    "reviewer": "Codex (AI)",
+    "reviewKind": "ai",
+    "command": "hugo --contentDir <temporary content directory containing these five reviewed article bundles> --destination <temporary output> --minify --disableKinds home,section,taxonomy,term,RSS,sitemap,robotsTXT",
+    "hugoVersion": "0.139.0 extended windows/amd64",
+    "result": "success",
+    "generatedLocalizedArticlePages": 13,
+    "staticHtmlChecks": "All pages passed language, canonical, 14 unique hreflang and target, image-alt, duplicate-ID, and replacement-character checks.",
+    "evidence": "docs/translation-review/post/euclidean-algorithm/render-2026-12-16.json",
+    "limitations": [
+      "Build contained five isolated article bundles; not a full production-site build.",
+      "No browser, assistive-technology, deployed-page, or post-publication review was performed."
+    ]
+  }
+}

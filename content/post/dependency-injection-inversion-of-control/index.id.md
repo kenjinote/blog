@@ -68,7 +68,7 @@ graph TD
 
     subgraph IoC["Pembalikan Kendali (IoC)"]
         Container["IoC Container"] -- "1. Buat Class B dan injeksikan" --> A2["Class A"]
-        Container -- "2. Buat Class A" --> Container
+        Container -- "2. Buat Class A" --> A2["Class A"]
         A2 -- "3. Pemanggilan Metode" --> B2["Class B (Telah Diinjeksi)"]
     end
 ```
@@ -99,8 +99,8 @@ public class OrderService {
 ```
 
 **Keuntungan:**
-- Memastikan bahwa dependensi yang wajib telah terpenuhi (argumen selalu dibutuhkan saat instansiasi).
-- Bidang (field) dapat diatur menjadi `final` (tidak dapat diubah/immutable), sehingga menjadi *thread-safe* dan mencegah perubahan status yang tidak disengaja.
+- Dependensi wajib dapat dinyatakan sebagai parameter konstruktor sehingga jelas saat objek dibuat. Jika nilai seperti `null` harus ditolak, validasikan di konstruktor.
+- Dependensi dapat disimpan dalam field `final` agar tidak dapat ditetapkan ulang setelah konstruksi. Ini menjaga referensi tetap stabil, tetapi `final` saja tidak membuat kelas maupun dependensinya *thread-safe*.
 - Saat pengujian, kita cukup memberikan objek *mock* langsung ke konstruktor, sehingga pengujian menjadi sangat mudah.
 
 ### 2. Setter Injection (Injeksi Setter)
@@ -131,7 +131,7 @@ Untuk aplikasi skala kecil, pengembang dapat membuat objek secara manual di dala
 
 Di sinilah peran "Kontainer DI (Kontainer IoC)" muncul.
 
-Kontainer DI adalah infrastruktur yang secara otomatis mengelola seluruh "siklus hidup" objek di seluruh aplikasi (sering disebut *Bean*), mulai dari pembuatan objek, penyelesaian dependensi, hingga penghancuran objek.
+Kontainer DI mengelola pembuatan objek, penyelesaian dependensi, dan tugas siklus hidup yang didukungnya. Cakupannya bergantung pada kontainer dan scope. Misalnya, Spring tidak otomatis menjalankan callback penghancuran untuk bean Prototype; kode klien perlu melepaskan sumber daya bila diperlukan.
 
 ### DI Dinamis dan Siklus Hidup dalam Spring Framework
 
@@ -154,7 +154,7 @@ public class OrderService {
 **Manajemen Cakupan (Scope):**
 Kontainer DI juga mengelola umur (scope) dari sebuah objek.
 - **Singleton (Default):** Hanya satu instans yang dibuat dalam kontainer, dan instans ini dibagikan untuk semua permintaan. Sangat efisien dalam penggunaan memori.
-- **Prototype:** Instans baru dibuat setiap kali diinjeksikan. Digunakan untuk objek yang *stateful* (memiliki status).
+- **Prototype:** Kontainer membuat instans baru setiap kali Bean diminta. Namun, jika Bean tersebut langsung diinjeksikan ke Singleton, injeksi hanya terjadi sekali saat Singleton dibuat; pemanggilan berikutnya tidak otomatis menerima instans baru. Gunakan scope ini ketika pemanggil memerlukan instans baru pada setiap permintaan, termasuk untuk komponen *stateful*.
 - **Request / Session:** Dalam aplikasi Web, instans dibuat dan dikelola pada tingkat permintaan HTTP atau tingkat sesi.
 
 ### DI Waktu Kompilasi (Compile-time) oleh Dagger (Pengembangan Android, dll.)

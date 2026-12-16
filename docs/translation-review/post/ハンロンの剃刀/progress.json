@@ -1,0 +1,240 @@
+{
+  "version": 1,
+  "article": "post/ハンロンの剃刀",
+  "updatedAt": "2026-12-16",
+  "reviewer": "Codex (AI)",
+  "kind": "ai",
+  "status": "full_scope_ai_review_integrated_unpublished",
+  "source": "post/ハンロンの剃刀/index.md",
+  "translations": {
+    "post/ハンロンの剃刀/index.ar.md": {
+      "sha256": "d58840258d1ef5627be808c4e356b580f1461b6164ccb6c7993050a8eae5cc78",
+      "reviewedAt": "2026-12-15",
+      "checks": {
+        "meaning": "checked",
+        "terminology": "checked",
+        "mathematics": "not_applicable",
+        "code": "not_applicable",
+        "links": "checked"
+      }
+    },
+    "post/ハンロンの剃刀/index.de.md": {
+      "sha256": "0da5e54b0cbbdcff509475b071599ff2521684083607f0ed9cc3e06dd1d63a9f",
+      "reviewedAt": "2026-12-15",
+      "checks": {
+        "meaning": "checked",
+        "terminology": "checked",
+        "mathematics": "not_applicable",
+        "code": "not_applicable",
+        "links": "checked"
+      }
+    },
+    "post/ハンロンの剃刀/index.en.md": {
+      "sha256": "1b4ad8b46a24435a80dfa274e0d55bd90c291bd1433a6f1cd3c76a90f8b78779",
+      "reviewedAt": "2026-12-15",
+      "checks": {
+        "meaning": "checked",
+        "terminology": "checked",
+        "mathematics": "not_applicable",
+        "code": "not_applicable",
+        "links": "checked"
+      }
+    },
+    "post/ハンロンの剃刀/index.es.md": {
+      "sha256": "a44ea9f58d03af3505e693b32a80d1eaf2cfb68709c6332cc76c2ed1791b7f32",
+      "reviewedAt": "2026-12-15",
+      "checks": {
+        "meaning": "checked",
+        "terminology": "checked",
+        "mathematics": "not_applicable",
+        "code": "not_applicable",
+        "links": "checked"
+      }
+    },
+    "post/ハンロンの剃刀/index.fr.md": {
+      "sha256": "da25a72e6f1637ac5e11584aba097ad3c403269b763bbac766154166212f5ea0",
+      "reviewedAt": "2026-12-15",
+      "checks": {
+        "meaning": "checked",
+        "terminology": "checked",
+        "mathematics": "not_applicable",
+        "code": "not_applicable",
+        "links": "checked"
+      }
+    },
+    "post/ハンロンの剃刀/index.hi.md": {
+      "sha256": "afd4d47b3eed92d934f6ed9ab8cba66f6775a64e67b1b260a5b742a88b9faf61",
+      "reviewedAt": "2026-12-15",
+      "checks": {
+        "meaning": "checked",
+        "terminology": "checked",
+        "mathematics": "not_applicable",
+        "code": "not_applicable",
+        "links": "checked"
+      }
+    },
+    "post/ハンロンの剃刀/index.id.md": {
+      "sha256": "8e67df02efd7802ab0cc2d12d43efca1efd8b6a27865e4af85c096fb43cf3053",
+      "reviewedAt": "2026-12-15",
+      "checks": {
+        "meaning": "checked",
+        "terminology": "checked",
+        "mathematics": "not_applicable",
+        "code": "not_applicable",
+        "links": "checked"
+      }
+    },
+    "post/ハンロンの剃刀/index.ko.md": {
+      "sha256": "0b5214c8723ec2d96bf49ba85e495a4a8c7d9fd1894dead5d2460cab279e834d",
+      "reviewedAt": "2026-12-15",
+      "checks": {
+        "meaning": "checked",
+        "terminology": "checked",
+        "mathematics": "not_applicable",
+        "code": "not_applicable",
+        "links": "checked"
+      }
+    },
+    "post/ハンロンの剃刀/index.pt.md": {
+      "sha256": "5155778d8b6beb1d1d1cb422c68a03641d518bb4680ce6016fd9982f79343579",
+      "reviewedAt": "2026-12-15",
+      "checks": {
+        "meaning": "checked",
+        "terminology": "checked",
+        "mathematics": "not_applicable",
+        "code": "not_applicable",
+        "links": "checked"
+      }
+    },
+    "post/ハンロンの剃刀/index.ru.md": {
+      "sha256": "3b2d80d0efdbf1f34a3d35ca869a957a9f3fdc810606c2c9947e171cad6a6110",
+      "reviewedAt": "2026-12-15",
+      "checks": {
+        "meaning": "checked",
+        "terminology": "checked",
+        "mathematics": "not_applicable",
+        "code": "not_applicable",
+        "links": "checked"
+      }
+    },
+    "post/ハンロンの剃刀/index.zh-cn.md": {
+      "sha256": "9a3643f78ddd8e6cb30d6cd3c5cb31f5a121141136454e69139a1728a7061a8e",
+      "reviewedAt": "2026-12-15",
+      "checks": {
+        "meaning": "checked",
+        "terminology": "checked",
+        "mathematics": "not_applicable",
+        "code": "not_applicable",
+        "links": "checked"
+      }
+    },
+    "post/ハンロンの剃刀/index.zh-tw.md": {
+      "sha256": "3ab0d97407ccdb9383ad45adf083b022eb595c49d3e207864d3a341d88c920c7",
+      "reviewedAt": "2026-12-15",
+      "checks": {
+        "meaning": "checked",
+        "terminology": "checked",
+        "mathematics": "not_applicable",
+        "code": "not_applicable",
+        "links": "checked"
+      }
+    }
+  },
+  "scope": {
+    "editions": 13,
+    "translations": 12,
+    "checks": [
+      "meaning",
+      "terminology",
+      "mathematics",
+      "code",
+      "links"
+    ],
+    "references": 1
+  },
+  "findings": [
+    "Replaced an inaccurate Japanese gloss that inverted the canonical meaning.",
+    "Qualified the origin: Quote Investigator found a close wording under Hanlon’s Razor in Arthur Bloch’s 1980 compilation, while thematically similar earlier formulations exist, including Heinlein (1941).",
+    "Presented the razor as a fallible heuristic for considering explanations rather than a rule or proof; explicitly stated that it does not excuse harm or dismiss repeated conduct/evidence.",
+    "Removed unsupported general psychological claims and unrelated calls for comments."
+  ],
+  "sources": [
+    "https://quoteinvestigator.com/2016/12/30/not-malice/"
+  ],
+  "build": {
+    "command": "Hugo --minify using staged contentDir and audit config override; unrelated global kinds disabled",
+    "hugoVersion": "v0.139.0 extended",
+    "exitCode": 0,
+    "generatedLocalizedArticlePages": 13,
+    "staticHtmlChecks": "All 13 Hanlon article pages passed viewport, duplicate ID, image alt, replacement-character and rendered-source presence checks in the cumulative build.",
+    "cumulativeArticlePages": 133,
+    "notes": [
+      "Cumulative staged build generated 133 article HTML pages across ten article bundles; not a full production build.",
+      "Portuguese theme i18n warnings persist for eight theme labels.",
+      "No browser visual, assistive-technology or deployed-page review was performed."
+    ]
+  },
+  "integration": {
+    "status": "not_integrated",
+    "reason": "This article and evidence are staged on D: only."
+  },
+  "publication": {
+    "status": "not_published",
+    "postPublicationChecks": "Pending integration, release and deployment."
+  },
+  "limitations": [
+    "AI-only review; native-language editorial sign-off remains pending.",
+    "No browser visual, assistive-technology or deployed-page review was performed.",
+    "Sitewide audit remains incomplete."
+  ],
+  "sourceHash": "2cc4463aab2733a92b6633f05868d06b34b8ebf252fabaa8dffc42a3e84ff15b",
+  "translationsAvailable": [
+    "content/post/ハンロンの剃刀/index.ar.md",
+    "content/post/ハンロンの剃刀/index.de.md",
+    "content/post/ハンロンの剃刀/index.en.md",
+    "content/post/ハンロンの剃刀/index.es.md",
+    "content/post/ハンロンの剃刀/index.fr.md",
+    "content/post/ハンロンの剃刀/index.hi.md",
+    "content/post/ハンロンの剃刀/index.id.md",
+    "content/post/ハンロンの剃刀/index.ko.md",
+    "content/post/ハンロンの剃刀/index.pt.md",
+    "content/post/ハンロンの剃刀/index.ru.md",
+    "content/post/ハンロンの剃刀/index.zh-cn.md",
+    "content/post/ハンロンの剃刀/index.zh-tw.md"
+  ],
+  "translationsRead": [
+    "content/post/ハンロンの剃刀/index.ar.md",
+    "content/post/ハンロンの剃刀/index.de.md",
+    "content/post/ハンロンの剃刀/index.en.md",
+    "content/post/ハンロンの剃刀/index.es.md",
+    "content/post/ハンロンの剃刀/index.fr.md",
+    "content/post/ハンロンの剃刀/index.hi.md",
+    "content/post/ハンロンの剃刀/index.id.md",
+    "content/post/ハンロンの剃刀/index.ko.md",
+    "content/post/ハンロンの剃刀/index.pt.md",
+    "content/post/ハンロンの剃刀/index.ru.md",
+    "content/post/ハンロンの剃刀/index.zh-cn.md",
+    "content/post/ハンロンの剃刀/index.zh-tw.md"
+  ],
+  "translationsReviewed": [
+    "content/post/ハンロンの剃刀/index.ar.md",
+    "content/post/ハンロンの剃刀/index.de.md",
+    "content/post/ハンロンの剃刀/index.en.md",
+    "content/post/ハンロンの剃刀/index.es.md",
+    "content/post/ハンロンの剃刀/index.fr.md",
+    "content/post/ハンロンの剃刀/index.hi.md",
+    "content/post/ハンロンの剃刀/index.id.md",
+    "content/post/ハンロンの剃刀/index.ko.md",
+    "content/post/ハンロンの剃刀/index.pt.md",
+    "content/post/ハンロンの剃刀/index.ru.md",
+    "content/post/ハンロンの剃刀/index.zh-cn.md",
+    "content/post/ハンロンの剃刀/index.zh-tw.md"
+  ],
+  "reviewedTranslationCount": 12,
+  "remaining": [],
+  "reviewEvidence": "docs/translation-review/post/ハンロンの剃刀/review.json",
+  "buildEvidence": "docs/translation-review/post/ハンロンの剃刀/render-2026-12-16.json",
+  "partialWork": {
+    "renderCheck": "Isolated article-slice Hugo build passed for all 13 available language pages. Full production build, visual or assistive-technology review, publication and live verification remain outstanding."
+  }
+}

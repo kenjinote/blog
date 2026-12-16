@@ -97,7 +97,7 @@ eBPFプログラムをゼロからC言語で書き、ローダーを実装する
 例えば、システム全体で現在開かれているファイル（`openat`システムコール）を監視したい場合、bpftraceを使うと以下のような1行のスクリプトで実現できます。
 
 ```bash
-sudo bpftrace -e 'tracepoint:syscalls:sys_enter_openat { printf("%s %s\n", comm, str(args->filename)); }'
+sudo bpftrace -e 'tracepoint:syscalls:sys_enter_openat { printf("%s %s\n", comm, str(args.filename)); }'
 ```
 このスクリプトは、内部でeBPFプログラムにコンパイルされ、カーネルにロードされて実行されます。プロセス名（`comm`）と開かれたファイル名がリアルタイムに出力されます。これだけの操作をカーネルモジュールなしで安全に行えるのがeBPFの威力です。
 
@@ -125,8 +125,25 @@ DDoS攻撃の防御や、超高速なロードバランサの開発に利用さ�
 - **Pixie:** 開発者向けのKubernetesオブザーバビリティプラットフォーム。コードを変更せずにアプリケーションのメトリクス、トレース、プロファイルを自動的に収集します。
 - **Windowsへの移植:** eBPF Foundationのもと、「eBPF for Windows」プロジェクトが進行しており、将来的にはLinuxだけでなくWindowsカーネル上でも共通のeBPFプログラムが動くクロスプラットフォームな技術になることが期待されています。
 
+## 追記：適用範囲と注意点
+
+eBPFの安全性は、Verifierが対象プログラム種別・カーネル版ごとの制約を検査することで高められます。ただし、カーネル脆弱性や設定不備まで含めてシステム障害を絶対に防ぐ保証ではなく、必要な権限もフックにより異なります。JITは設定・CPU・プログラム種別に依存し、常に有効ではありません。インタープリタが使われる場合もあり、性能は実装と負荷で変わります。Mapsも種類ごとにアクセス、並行更新、同期の性質が異なります。
+
+kprobesの接続先には制約があり、tracepointもカーネル間で変更されるため安定ABIではありません。内部関数probeより安定した観測点になりやすいものの、互換性確認は必要です。XDPにはドライバー、汎用/SKB、対応機器でのオフロード各モードがあり、性能と機能が異なります。Ciliumは設定とカーネル機能に応じてサービス負荷分散など一部のデータパスをeBPFで実装できますが、iptablesと併用する場合もあり、常に全置換するわけではありません。L7機能はEnvoyを使う構成があります。eBPF for Windowsは別実装で、全Linuxプログラムの無変更互換を意味しません。
+
 ## 7. まとめ
 
 eBPFは、単なる機能追加ではなく、OSカーネルとユーザー空間との関わり方を根本から変えるプラットフォーム技術です。カーネルの安全性と安定性を損なうことなく、プログラムを動的に注入できる仕組みは、パフォーマンスチューニング、詳細なトラブルシューティング、高度なネットワーク制御、そしてゼロトラストセキュリティの実装において、今や欠かせないツールとなっています。
 
 クラウドネイティブ技術の進化とともに、eBPFの応用範囲はさらに広がっていくことでしょう。Linuxの深い動作原理に興味があるエンジニアにとって、eBPFを学ぶことは、システムへの理解を一段高いレベルへと引き上げる非常に有意義な投資となるはずです。
+
+## 参考資料
+
+- [Linux kernel: BPF verifier](https://docs.kernel.org/bpf/verifier.html)
+- [Linux kernel: BPF design Q&A](https://docs.kernel.org/6.18/bpf/bpf_design_QA.html)
+- [Linux kernel: BPF maps](https://docs.kernel.org/bpf/maps.html)
+- [bpftrace: file-open tracing example](https://github.com/bpftrace/bpftrace/blob/master/docs/tutorial_one_liners.md)
+- [Cilium: iptables usage](https://docs.cilium.io/en/stable/network/ebpf/iptables/)
+- [Cilium: Kubernetes without kube-proxy](https://docs.cilium.io/en/stable/network/kubernetes/kubeproxy-free/)
+- [Cilium: Envoy proxy](https://docs.cilium.io/en/stable/security/network/proxy/envoy/)
+- [eBPF for Windows](https://github.com/microsoft/ebpf-for-windows)

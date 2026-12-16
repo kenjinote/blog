@@ -1,0 +1,488 @@
+{
+  "version": 1,
+  "article": "post/epistemic-injustice-testimonial-hermeneutical-fricker-social-epistemology",
+  "reviewer": "Codex (AI)",
+  "reviewedAt": "2026-12-13",
+  "source": "post/epistemic-injustice-testimonial-hermeneutical-fricker-social-epistemology/index.ja.md",
+  "sourceHash": "fcd0ef0185843bb66b951afa1bbd652de1bee6aee442ae67db8189e631e0b9c0",
+  "translations": [
+    "en",
+    "ar",
+    "de",
+    "es",
+    "fr",
+    "hi",
+    "id",
+    "ko",
+    "pt",
+    "ru",
+    "zh-cn",
+    "zh-tw"
+  ],
+  "reviews": {
+    "post/epistemic-injustice-testimonial-hermeneutical-fricker-social-epistemology/index.zh-cn.md": {
+      "source": "post/epistemic-injustice-testimonial-hermeneutical-fricker-social-epistemology/index.ja.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "fcd0ef0185843bb66b951afa1bbd652de1bee6aee442ae67db8189e631e0b9c0",
+      "translationHash": "a16b4c15df3b29c452fa91f0b83bd17832fd49cdd345a88d405b857195bb2e22",
+      "reviewKind": "ai",
+      "summary": "Compared the complete Simplified Chinese article with the Japanese source. Added the omitted postpartum-depression case, organizational governance and corrective practices. Scoped unsupported clinical and LLM generalizations; checked the restored Japanese notation against the Chinese Bayesian equations and added scholarly references.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Checked the article’s overview, identity power, testimonial injustice and cases, Bayesian distortion model, primary/secondary harms, Dotson’s quieting/smothering, hermeneutical marginalization and examples, healthcare/organizational/AI applications, corrective virtues, institutional design and conclusion. Restored Wendy Sanford and organizational governance content."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Chinese terms for epistemic injustice, testimonial injustice, credibility deficit/excess, hermeneutical injustice/marginalization, testimonial quieting/smothering, epistemic objectification, epistemic justice and institutional design against the source and primary references."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared Bayes theorem, likelihood ratio, prejudice-discounted likelihood ratio and weighted log-odds aggregation with the source. Corrected broken LaTeX control characters in the Japanese source and English translation; Chinese equations already had valid commands. The model is identified as an illustrative formalization, not an empirical measurement."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code occurs in this article. Reviewed the Mermaid concept diagram and checked that labels reflect the described distinctions; no code sample was presented as a validated decision model."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked linked destinations and bibliography for Fricker, Dotson, Medina, Carel/Kidd and Anderson. The isolated six-locale Hugo build has one canonical and seven unique hreflang links per page; five KaTeX occurrences; 87 pages passed multilingual validation."
+        }
+      },
+      "limitations": [
+        "AI-only review; no native Simplified Chinese scholar or feminist/social epistemology specialist confirmed wording.",
+        "Bayesian formulas are illustrative, not validated empirical measures of prejudice; clinical and algorithmic claims remain contextual.",
+        "The translation uses a concise subset of source equations; displayed equations were checked against restored Japanese notation.",
+        "Other seven translation locales and live publication remain unreviewed.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/epistemic-injustice-testimonial-hermeneutical-fricker-social-epistemology/index.zh-tw.md": {
+      "source": "post/epistemic-injustice-testimonial-hermeneutical-fricker-social-epistemology/index.ja.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "fcd0ef0185843bb66b951afa1bbd652de1bee6aee442ae67db8189e631e0b9c0",
+      "translationHash": "cdb398f8733957f01d78d6acecc5c624ec0d54ded52be28c15049ac798db376c",
+      "reviewKind": "ai",
+      "summary": "逐段對照繁體中文全文與日文原文，補上產後憂鬱案例、組織治理討論及實踐建議。收斂臨床與大型語言模型的概括性主張，依修復後的日文符號核對繁中貝氏公式，並補入學術參考資料。",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "檢查全文的概述、身份權力、證言不正義與案例、貝氏扭曲模型、主要／次要傷害、Dotson 的靜默與窒息、詮釋學邊緣化及案例、醫療／組織／AI 應用、矯正德性、制度設計和結論。補回 Wendy Sanford 案例和組織治理內容。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "核對認識不正義、證言不正義、可信度赤字／過剩、詮釋學不正義／邊緣化、證言靜默／窒息、認識論客體化、認識正義和制度設計等術語。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "對照貝氏定理、似然比、偏見折算後的似然比與加權對數勝算公式。修復日文原文和英文譯文中損壞的 LaTeX 指令；繁中公式原本可正確解析。模型標示為示意性形式化，並非經驗測量結果。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "文章沒有可執行程式碼。檢視 Mermaid 概念圖，確認標籤與文中區分一致；沒有把圖示或公式描述成經驗驗證的決策模型。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "核對 Fricker、Dotson、Medina、Carel/Kidd、Anderson 的連結目標與書目資料。六語隔離 Hugo 建置中，各頁有一個 canonical、七個唯一 hreflang（六種語言加 x-default）及五處 KaTeX 標記；87 頁多語檢查通過。"
+        }
+      },
+      "limitations": [
+        "AI-only review; no native Traditional Chinese scholar or feminist/social epistemology specialist confirmed wording.",
+        "Bayesian formulas are illustrative, not validated empirical measures of prejudice; clinical and algorithmic claims remain contextual.",
+        "The translation uses a concise subset of source equations; displayed equations were checked against restored Japanese notation.",
+        "Other seven translation locales and live publication remain unreviewed.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/epistemic-injustice-testimonial-hermeneutical-fricker-social-epistemology/index.en.md": {
+      "source": "post/epistemic-injustice-testimonial-hermeneutical-fricker-social-epistemology/index.ja.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "fcd0ef0185843bb66b951afa1bbd652de1bee6aee442ae67db8189e631e0b9c0",
+      "translationHash": "340e4b33675c0ecddbe5192baf00a38ce83637be55bc5a49d6d2b57b5b13d0ea",
+      "reviewKind": "ai",
+      "summary": "Compared the complete English article with the current Japanese source. Repaired malformed LaTeX and clarified the Bayesian interpolation and weighted aggregation as illustrative models. Scoped claims about clinical disparities, AI training data, organization-level effects, testimonial harm, and the historical status of “sexual harassment”; added references.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Checked the overview and all nine numbered sections: social and identity power, credibility deficits/excesses, literary cases, Bayesian model, primary/secondary harms, Dotson’s silencing practices, hermeneutical injustice and historical cases, medical/organizational/AI applications, corrective virtues, institutional design and conclusion. The reference section is supplementary."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked epistemic injustice, testimonial and hermeneutical injustice, credibility deficit/excess, identity power, testimonial quieting/smothering, hermeneutical marginalization, epistemic objectification, and epistemic justice against the source and cited scholarship."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the posterior, likelihood ratio, prejudice interpolation, derivative, weighted log-odds and corrective-weight equations. Repaired broken fraction, negation, text, and right-bracket commands; clarified assumptions and the model’s illustrative status. No equation is represented as an empirically validated measure."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code occurs. Reviewed the two Mermaid diagrams for consistency with the surrounding explanations."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked linked destinations and bibliographic accuracy for Fricker, Dotson, Medina, Carel/Kidd and Anderson. In an isolated six-locale Hugo build, the English page has one canonical link, seven unique hreflang links (six locales plus x-default), five KaTeX markup occurrences and Mermaid source; 87 generated pages passed multilingual validation."
+        }
+      },
+      "limitations": [
+        "AI-only review; no native English-language scholar or feminist/social epistemology specialist confirmed wording.",
+        "Bayesian equations are illustrative formalizations, not validated empirical models of actual credibility judgments.",
+        "Some source equations are omitted from the English presentation; displayed equations were checked. Clinical and algorithmic literature does not establish every broad example, so claims were scoped.",
+        "This record covers only the listed Japanese and English revisions; ten other locales and live publication remain unreviewed.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/epistemic-injustice-testimonial-hermeneutical-fricker-social-epistemology/index.de.md": {
+      "source": "post/epistemic-injustice-testimonial-hermeneutical-fricker-social-epistemology/index.ja.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "fcd0ef0185843bb66b951afa1bbd652de1bee6aee442ae67db8189e631e0b9c0",
+      "translationHash": "f37c1beaf11cb20ba33c2b623e32a8bfb45d418688e4f36b3794b3788e416a9d",
+      "reviewKind": "ai",
+      "summary": "Compared the complete German article with the Japanese source. Added the previously omitted Wendy Sanford/postpartum-depression case, organizational governance and institutional remedies. Scoped clinical and LLM claims, clarified the historical status of the term sexual harassment, repaired list formatting, and added scholarly references.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full article structure and prose against the Japanese source: identity/social power, credibility deficit/excess, literary cases, Bayesian example, primary/secondary harm, Dotson’s quieting/smothering, hermeneutical marginalization and historical examples, healthcare, organizational governance, AI systems, remedies and conclusion. Added missing substantive examples and practice sections."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked translations of epistemic/testimonial/hermeneutical injustice, credibility deficit/excess, identity power, quieting/smothering, hermeneutical marginalization, willful hermeneutical ignorance, epistemic objectification and corrective virtues against the source and cited literature."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked displayed Bayes, likelihood-ratio, prejudice-discount and weighted aggregation equations and explanations. Source models are identified as illustrative, not empirical measures; these locales present a concise subset of the Japanese source equations."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code occurs. Checked the comparison table and inline mathematical notation; there are no Mermaid diagrams in these translations."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked linked destinations and bibliographic details for Fricker, Dotson, Medina, Carel/Kidd and Anderson. Isolated six-locale Hugo build produced one canonical and seven unique hreflang links (six locales plus x-default) per article; 87 pages passed multilingual validation."
+        }
+      },
+      "limitations": [
+        "AI-only review; no native-language academic editor or feminist/social epistemology specialist confirmed wording.",
+        "Only displayed equations were checked; these translations omit some source equations and use a concise presentation.",
+        "Cited scholarship supports the framework but does not validate the article’s toy Bayesian model as a measure of real-world prejudice.",
+        "Seven other translation locales and live publication remain unreviewed.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/epistemic-injustice-testimonial-hermeneutical-fricker-social-epistemology/index.fr.md": {
+      "source": "post/epistemic-injustice-testimonial-hermeneutical-fricker-social-epistemology/index.ja.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "fcd0ef0185843bb66b951afa1bbd652de1bee6aee442ae67db8189e631e0b9c0",
+      "translationHash": "d57456861dc197d458a7b5ef36c9eea5a0b91694adaf712bfd9e64674064c09f",
+      "reviewKind": "ai",
+      "summary": "Compared the complete French article with the Japanese source. Added the previously omitted Wendy Sanford/postpartum-depression case, organizational governance and institutional remedies. Scoped clinical and LLM claims, clarified the historical status of the term sexual harassment, repaired list formatting, and added scholarly references.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full article structure and prose against the Japanese source: identity/social power, credibility deficit/excess, literary cases, Bayesian example, primary/secondary harm, Dotson’s quieting/smothering, hermeneutical marginalization and historical examples, healthcare, organizational governance, AI systems, remedies and conclusion. Added missing substantive examples and practice sections."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked translations of epistemic/testimonial/hermeneutical injustice, credibility deficit/excess, identity power, quieting/smothering, hermeneutical marginalization, willful hermeneutical ignorance, epistemic objectification and corrective virtues against the source and cited literature."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked displayed Bayes, likelihood-ratio, prejudice-discount and weighted aggregation equations and explanations. Source models are identified as illustrative, not empirical measures; these locales present a concise subset of the Japanese source equations."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code occurs. Checked the comparison table and inline mathematical notation; there are no Mermaid diagrams in these translations."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked linked destinations and bibliographic details for Fricker, Dotson, Medina, Carel/Kidd and Anderson. Isolated six-locale Hugo build produced one canonical and seven unique hreflang links (six locales plus x-default) per article; 87 pages passed multilingual validation."
+        }
+      },
+      "limitations": [
+        "AI-only review; no native-language academic editor or feminist/social epistemology specialist confirmed wording.",
+        "Only displayed equations were checked; these translations omit some source equations and use a concise presentation.",
+        "Cited scholarship supports the framework but does not validate the article’s toy Bayesian model as a measure of real-world prejudice.",
+        "Seven other translation locales and live publication remain unreviewed.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/epistemic-injustice-testimonial-hermeneutical-fricker-social-epistemology/index.es.md": {
+      "source": "post/epistemic-injustice-testimonial-hermeneutical-fricker-social-epistemology/index.ja.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "fcd0ef0185843bb66b951afa1bbd652de1bee6aee442ae67db8189e631e0b9c0",
+      "translationHash": "122a6c99b86fd396123a78cf08992e17307d284c1f4de70dc23dcc027de950b5",
+      "reviewKind": "ai",
+      "summary": "Compared the complete Spanish article with the Japanese source. Corrected the Bayesian interpolation endpoint: at δ=1 the displayed likelihood ratio is f/c, while neutral updating occurs at δ=1/2. Labeled the equation illustrative, qualified an unsupported aggregation conclusion and healthcare/LLM claims, refined the Carmita Wood history, and added Wendy Sanford, organizational governance, institutional remedies and references.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Checked the complete Spanish text against the Japanese source, including identity/social power, credibility deficits and excesses, literary cases, Bayesian model, primary/secondary harms, Dotson’s concepts, hermeneutical gaps, Carmita Wood, Wendy Sanford, healthcare, organizations, AI, corrective virtues, institutional design and conclusion. Added the missing postpartum example and chapters on governance and remedies."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the Spanish renderings of epistemic, testimonial and hermeneutical injustice; credibility deficit/excess; identity power; epistemic objectification; testimonial quieting/smothering; hermeneutical marginalization; contributory injustice; and corrective virtues against the source and references."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked Bayes’ theorem, likelihood ratio, the prejudice interpolation and weighted log-odds model. Fixed the false claim that δ→1 yields likelihood ratio 1; the formula yields f/c, and it yields neutral updating at δ=1/2. The toy interpolation is now explicitly distinguished from Fricker’s account and empirical measurement."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code occurs. Checked the Mermaid conceptual diagram and the comparative table against the article’s distinctions; it is not presented as a validated decision tool."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the five reference links and bibliographic details for Fricker, Dotson, Medina, Carel/Kidd and Anderson. The seven-locale isolated Hugo build has one canonical and eight unique alternate hreflang links (seven locales plus x-default); 95 generated pages passed multilingual validation."
+        }
+      },
+      "limitations": [
+        "AI-only review; no native Spanish-language philosopher or specialist in feminist/social epistemology confirmed idiom or interpretation.",
+        "The Bayesian interpolation is an illustrative toy model, not Fricker’s formula or a validated measure of real prejudice. Clinical and algorithmic examples are contextual and system-dependent.",
+        "This record covers only the listed Japanese and Spanish revisions; the other six available translation locales and live publication remain unreviewed.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/epistemic-injustice-testimonial-hermeneutical-fricker-social-epistemology/index.hi.md": {
+      "source": "post/epistemic-injustice-testimonial-hermeneutical-fricker-social-epistemology/index.ja.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "fcd0ef0185843bb66b951afa1bbd652de1bee6aee442ae67db8189e631e0b9c0",
+      "translationHash": "c0aa47bf7e04c7c393267fc7a8b21fcc9fac2927c79988f60a7a254592f25fe1",
+      "reviewKind": "ai",
+      "summary": "Compared the complete Hindi article with the Japanese source. Corrected the Bayesian interpolation endpoint (δ=1 yields f/c; neutral updating is at δ=1/2), marked the toy model as illustrative, and scoped claims about aggregation, Carmita Wood, clinical care, and AI. Added Wendy Sanford/postpartum depression, organizational governance, institutional remedies, and references.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full Hindi article against the source: social/identity power, testimonial and hermeneutical injustice, credibility model, literary cases, primary/secondary harms, Dotson’s concepts, Carmita Wood, Wendy Sanford, healthcare, organizations, AI, corrective practices, institutional design and conclusion. Added the omitted postpartum case, governance and remedy sections."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Hindi renderings of epistemic, testimonial and hermeneutical injustice; credibility deficit/excess; identity power; epistemic objectification; quieting/smothering; hermeneutical marginalization; contributory injustice; and corrective virtues against source usage."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked Bayes theorem, likelihood ratio, prejudice interpolation and weighted log-odds model. Fixed the false δ→1 likelihood ratio of 1: the formula gives f/c, and neutral updating occurs at δ=1/2. The interpolation is now explicitly a didactic model, not Fricker’s equation or an empirical prejudice measure."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code occurs. Checked the Mermaid concept diagram, comparison table and inline notation for consistency; none is presented as a validated decision system."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked five scholarly reference destinations and bibliography for Fricker, Dotson, Medina, Carel/Kidd and Anderson. The eight-locale isolated Hugo build has one canonical and nine unique alternate hreflang links (eight locales plus x-default); 103 generated pages passed multilingual validation."
+        }
+      },
+      "limitations": [
+        "AI-only review; no native Hindi academic editor or feminist/social epistemology specialist confirmed idiom and interpretation.",
+        "The Bayesian interpolation is illustrative, not Fricker’s formula or an empirical measure of real prejudice. Clinical and algorithmic examples are context-dependent.",
+        "This record covers only these Japanese and Hindi revisions; the other five available translation locales and live publication remain unreviewed.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/epistemic-injustice-testimonial-hermeneutical-fricker-social-epistemology/index.id.md": {
+      "source": "post/epistemic-injustice-testimonial-hermeneutical-fricker-social-epistemology/index.ja.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "fcd0ef0185843bb66b951afa1bbd652de1bee6aee442ae67db8189e631e0b9c0",
+      "translationHash": "d4e8798b402a7bb21b08be383653445190150d45fa26e851cc3ea30dc7edd0a1",
+      "reviewKind": "ai",
+      "summary": "Compared the full Indonesian article with the Japanese source. Corrected the Bayesian interpolation endpoint (δ=1 gives f/c; neutral updating is at δ=1/2), marked the model illustrative, and qualified the Carmita Wood history, collective-aggregation and medical/LLM claims. Added Wendy Sanford, organizational governance, institutional remedies and references.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full Indonesian text with the source: identity/social power, credibility deficits/excesses, literary cases, Bayesian model, primary/secondary harms, Dotson, hermeneutical marginalization, Carmita Wood, Wendy Sanford, medicine, organizations, AI, remedies and conclusion. Added the omitted postpartum example, organization section and institutional practices."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Indonesian terminology for epistemic/testimonial/hermeneutical injustice, credibility deficit/excess, identity power, epistemic objectification, quieting/smothering, hermeneutical marginalization, contributory injustice, and corrective virtues."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked Bayes theorem, likelihood ratio, the prejudice interpolation and weighted log-odds equation. Fixed the false δ→1 claim: displayed formula yields f/c; neutral updating occurs at δ=1/2. Explicitly identified this as an illustrative model, not Fricker’s formula or an empirical prejudice scale."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code occurs. Checked the Mermaid concept diagram, comparison table and inline notation against the prose; none is presented as a validated decision model."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the five scholarly link destinations and bibliographic details for Fricker, Dotson, Medina, Carel/Kidd and Anderson. The nine-locale isolated Hugo build has one canonical and ten unique alternate hreflang links (nine locales plus x-default); 111 generated pages passed multilingual validation."
+        }
+      },
+      "limitations": [
+        "AI-only review; no native Indonesian academic editor or feminist/social epistemology specialist confirmed idiom and interpretation.",
+        "The Bayesian interpolation is an illustrative pedagogical model, not Fricker’s formula or an empirical prejudice measure; clinical and algorithmic examples are context-dependent.",
+        "This record covers only these Japanese and Indonesian revisions; the other four available translation locales and live publication remain unreviewed.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/epistemic-injustice-testimonial-hermeneutical-fricker-social-epistemology/index.pt.md": {
+      "source": "post/epistemic-injustice-testimonial-hermeneutical-fricker-social-epistemology/index.ja.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "fcd0ef0185843bb66b951afa1bbd652de1bee6aee442ae67db8189e631e0b9c0",
+      "translationHash": "c5fc52b752dbecebc41469b8241416370237c420fe867b4b9a628b02dac872c1",
+      "reviewKind": "ai",
+      "summary": "Compared the complete Portuguese article with the Japanese source. Corrected the Bayesian endpoint (δ=1 yields f/c; neutral updating is at δ=1/2), identified the interpolation as illustrative, and qualified aggregation, medical/LLM and Carmita Wood claims. Added Wendy Sanford, organizational governance, institutional remedies and scholarly references.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the whole Portuguese article with the Japanese source: social and identity power, credibility deficits/excesses, literary cases, Bayesian model, primary/secondary harms, Dotson, hermeneutical marginalization, Carmita Wood, Wendy Sanford, healthcare, organizations, AI, remedies and conclusion. Added the missing postpartum example, governance and practice sections."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Portuguese terminology for epistemic, testimonial and hermeneutical injustice; credibility deficit/excess; identity power; epistemic objectification; testimonial quieting/smothering; hermeneutical marginalization; contributory injustice; and corrective virtues."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked Bayes theorem, likelihood ratio, the prejudice interpolation and weighted log-odds equation. Corrected the erroneous δ→1 claim: the formula gives f/c, while neutral updating is at δ=1/2. The interpolation is explicitly illustrative and not an empirical prejudice measure."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code occurs. Checked the Mermaid concept diagram, comparative table and inline notation against the explanations; none is represented as a validated decision system."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked five reference destinations and bibliographic details for Fricker, Dotson, Medina, Carel/Kidd and Anderson. Ten-locale isolated Hugo build has one canonical and eleven unique alternate hreflang links (ten locales plus x-default); 119 pages passed multilingual validation."
+        }
+      },
+      "limitations": [
+        "AI-only review; no native Portuguese-language scholar or feminist/social epistemology specialist confirmed idiom and interpretation.",
+        "The Bayesian interpolation is an illustrative model, not Fricker’s equation or an empirical measure of real prejudice; clinical and algorithmic examples are contextual.",
+        "This record covers only these Japanese and Portuguese revisions; the other three available translation locales and live publication remain unreviewed.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/epistemic-injustice-testimonial-hermeneutical-fricker-social-epistemology/index.ko.md": {
+      "source": "post/epistemic-injustice-testimonial-hermeneutical-fricker-social-epistemology/index.ja.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "fcd0ef0185843bb66b951afa1bbd652de1bee6aee442ae67db8189e631e0b9c0",
+      "translationHash": "7fae1fa40179755857370087e5c7445ff28a89b6ab69db6adfdce5bdb9b06db1",
+      "reviewKind": "ai",
+      "summary": "Compared the full Korean article with the Japanese source. Corrected the Bayesian model’s δ=1 endpoint, marked the interpolation illustrative, and qualified claims about knowledge loss, Carmita Wood, healthcare and LLMs. Added Wendy Sanford, organizational governance, institutional practices and scholarly references.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Korean article with the Japanese source: identity/social power, testimonial and hermeneutical injustice, literary cases, Bayesian model, primary/secondary harms, Dotson, Carmita Wood, Wendy Sanford, clinical care, organizations, AI, corrective practices and conclusion. Added the postpartum example and omitted governance/remedy sections."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Korean terminology for epistemic/testimonial/hermeneutical injustice, credibility deficit/excess, identity power, epistemic objectification, quieting/smothering, hermeneutical marginalization, contributory injustice and corrective virtues."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked Bayes theorem, likelihood ratio, prejudice interpolation and weighted log-odds equation. Corrected the false δ→1 likelihood ratio of 1: it equals f/c; neutral updating occurs at δ=1/2. The interpolation is explicitly a didactic model, not Fricker’s formula or an empirical measure."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code occurs. Checked the Mermaid concept diagram, comparison table and inline mathematical notation against the article; none is presented as an empirically validated decision model."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked reference destinations and bibliographic details for Fricker, Dotson, Medina, Carel/Kidd and Anderson. Eleven-locale isolated Hugo build has one canonical and twelve unique alternate hreflang links (11 locales plus x-default); 127 generated pages passed multilingual validation."
+        }
+      },
+      "limitations": [
+        "AI-only review; no native Korean-language editor or feminist/social epistemology specialist confirmed idiom and interpretation.",
+        "The Bayesian interpolation is a didactic model, not Fricker’s equation or an empirical measure of real prejudice. Medical and algorithmic effects depend on context and system.",
+        "This record covers only these Japanese and Korean revisions; the other two available translation locales and live publication remain unreviewed.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/epistemic-injustice-testimonial-hermeneutical-fricker-social-epistemology/index.ar.md": {
+      "source": "post/epistemic-injustice-testimonial-hermeneutical-fricker-social-epistemology/index.ja.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "fcd0ef0185843bb66b951afa1bbd652de1bee6aee442ae67db8189e631e0b9c0",
+      "translationHash": "6a3621658d5a1dd3e5480ccecd964b5c73cb0b36d6c28f2da0057da83e94a8f4",
+      "reviewKind": "ai",
+      "summary": "Compared the complete Arabic article with the Japanese source. Corrected the Bayesian interpolation endpoint (δ=1 yields f/c; neutral updating is at δ=1/2), identified the model as illustrative, and qualified the Carmita Wood history, aggregation, clinical and LLM claims. Added Wendy Sanford, organizational governance, institutional remedies and scholarly references.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full translation with the Japanese source across social and identity power, testimonial and hermeneutical injustice, the literary cases, Bayesian example, primary/secondary harms, Dotson, Carmita Wood, Wendy Sanford, healthcare, organizations, AI, corrective practices and conclusion. Added the omitted postpartum case, governance and institutional-remedy material."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the target-language terms for epistemic/testimonial/hermeneutical injustice, credibility deficit/excess, identity power, epistemic objectification, quieting/smothering, hermeneutical marginalization, contributory injustice and corrective virtues."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked Bayes theorem, likelihood ratio, prejudice interpolation and weighted log-odds equation. Corrected the false δ→1 claim: the displayed formula yields f/c; neutral updating occurs at δ=1/2. The interpolation is identified as illustrative, not Fricker’s formula or an empirical measure of prejudice."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code occurs. Checked the Mermaid concept diagram, comparative table and inline notation for consistency; none is presented as a validated decision model."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the five reference destinations and bibliographic details for Fricker, Dotson, Medina, Carel/Kidd and Anderson. Full 13-locale isolated Hugo build has one canonical and 14 unique alternate hreflang links (13 locales plus x-default) per page; 143 generated pages passed multilingual validation."
+        }
+      },
+      "limitations": [
+        "AI-only review; no native-language academic editor or feminist/social epistemology specialist confirmed idiom and interpretation.",
+        "The Bayesian interpolation is an illustrative model, not Fricker’s formula or an empirical measure of real prejudice. Clinical and algorithmic effects depend on context and system.",
+        "This record covers only these Japanese and Arabic file revisions; live publication remains unreviewed.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/epistemic-injustice-testimonial-hermeneutical-fricker-social-epistemology/index.ru.md": {
+      "source": "post/epistemic-injustice-testimonial-hermeneutical-fricker-social-epistemology/index.ja.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "fcd0ef0185843bb66b951afa1bbd652de1bee6aee442ae67db8189e631e0b9c0",
+      "translationHash": "f3a02eea85fc63540f683851800a20b10e911d48b848139186af6d0a1a2b8250",
+      "reviewKind": "ai",
+      "summary": "Compared the complete Russian article with the Japanese source. Corrected the Bayesian interpolation endpoint (δ=1 yields f/c; neutral updating is at δ=1/2), identified the model as illustrative, and qualified the Carmita Wood history, aggregation, clinical and LLM claims. Added Wendy Sanford, organizational governance, institutional remedies and scholarly references.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full translation with the Japanese source across social and identity power, testimonial and hermeneutical injustice, the literary cases, Bayesian example, primary/secondary harms, Dotson, Carmita Wood, Wendy Sanford, healthcare, organizations, AI, corrective practices and conclusion. Added the omitted postpartum case, governance and institutional-remedy material."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the target-language terms for epistemic/testimonial/hermeneutical injustice, credibility deficit/excess, identity power, epistemic objectification, quieting/smothering, hermeneutical marginalization, contributory injustice and corrective virtues."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked Bayes theorem, likelihood ratio, prejudice interpolation and weighted log-odds equation. Corrected the false δ→1 claim: the displayed formula yields f/c; neutral updating occurs at δ=1/2. The interpolation is identified as illustrative, not Fricker’s formula or an empirical measure of prejudice."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code occurs. Checked the Mermaid concept diagram, comparative table and inline notation for consistency; none is presented as a validated decision model."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the five reference destinations and bibliographic details for Fricker, Dotson, Medina, Carel/Kidd and Anderson. Full 13-locale isolated Hugo build has one canonical and 14 unique alternate hreflang links (13 locales plus x-default) per page; 143 generated pages passed multilingual validation."
+        }
+      },
+      "limitations": [
+        "AI-only review; no native-language academic editor or feminist/social epistemology specialist confirmed idiom and interpretation.",
+        "The Bayesian interpolation is an illustrative model, not Fricker’s formula or an empirical measure of real prejudice. Clinical and algorithmic effects depend on context and system.",
+        "This record covers only these Japanese and Russian file revisions; live publication remains unreviewed.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    }
+  },
+  "build": {
+    "date": "2026-12-16",
+    "reviewer": "Codex (AI)",
+    "reviewKind": "ai",
+    "command": "hugo --contentDir <temporary content directory containing these five reviewed article bundles> --destination <temporary output> --minify --disableKinds home,section,taxonomy,term,RSS,sitemap,robotsTXT",
+    "hugoVersion": "0.139.0 extended windows/amd64",
+    "result": "success",
+    "generatedLocalizedArticlePages": 13,
+    "staticHtmlChecks": "All pages passed language, canonical, 14 unique hreflang and target, image-alt, duplicate-ID, and replacement-character checks.",
+    "evidence": "docs/translation-review/post/epistemic-injustice-testimonial-hermeneutical-fricker-social-epistemology/render-2026-12-16.json",
+    "limitations": [
+      "Build contained five isolated article bundles; not a full production-site build.",
+      "No browser, assistive-technology, deployed-page, or post-publication review was performed."
+    ]
+  }
+}

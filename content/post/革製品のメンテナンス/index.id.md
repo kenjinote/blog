@@ -1,53 +1,52 @@
 ---
-title: 'Untuk Pemula: Produk Perawatan dan Cara Perawatan Rekomendasi untuk Produk Kulit'
-date: "2026-09-24T19:44:38+09:00"
+title: "Produk perawatan kulit yang saya coba: catatan empat barang"
 slug: "Produk Kulitのメンテナンス"
 date: 2024-10-30T00:31:46+09:00
 tags: ["Produk Kulit", "Hobi"]
-draft: fales
+draft: false
 image: "img.webp"
 categories: ["lifestyle-miscellaneous"]
-description: 'Kami akan memperkenalkan perlengkapan perawatan produk kulit (leather) yang direkomendasikan untuk dibeli seperti Krim Supreme Collonil maupun Krim Delikat M.Mowbray bagi para pemula yang baru pertama kali merawat produk dari bahan kulit. Ini merupakan tips pemeliharaan agar barang-barang berbahan kulit yang berharga milik Anda dapat bertahan lama.'
+description: "Catatan pribadi tentang empat produk perawatan kulit yang saya beli, termasuk harga saat pembelian dan perhatian terhadap kecocokan bahan."
 ---
-
-Baru-baru ini, saya mulai tertarik dengan produk kulit dan telah membeli berbagai barang. Seiring dengan itu, minat saya terhadap perawatan produk kulit juga tumbuh, dan saya telah mengumpulkan beberapa produk terkait yang ingin saya perkenalkan.
+Ini adalah catatan pribadi tentang produk yang saya coba. Harga merupakan perkiraan saat pembelian pada Oktober 2024, bukan harga saat ini. Jenis dan lapisan kulit berbeda-beda; periksa petunjuk produsen dan uji sedikit produk di bagian yang tidak terlihat terlebih dahulu.
 
 # Produk Perawatan Kulit yang Baru Saja Dibeli
 
 ## M.MOWBRAY DELICATE CREAM
-![image1.JPEG](image1.webp)
 
-Harga: sekitar 1.320 yen
+![M.MOWBRAY Delicate Cream](image1.webp)
 
-Krim ini memberikan nutrisi, kelembapan, dan efek fleksibilitas.
-Tidak memberikan kilau, tetapi cocok untuk kulit yang membutuhkan banyak kelembapan.
-Baunya tidak menyengat, meski ada sedikit aroma.
-Karena tidak berwarna, saya rasa krim ini sangat serbaguna. Karena teksturnya yang ringan,
-mungkin lebih baik menggunakan sedikit lebih banyak dibandingkan krim lainnya.
+**Perkiraan harga saat dibeli (Oktober 2024, JPY): 1,320**
+
+Krim tanpa warna yang saya coba mudah diratakan dan menurut pengalaman saya menghasilkan tampilan agak matte. Produsen menyebutnya memberi kelembapan dan kelenturan. Oleskan tipis dan sedikit saja; memakai lebih banyak belum tentu lebih baik.
 
 ## Collonil 1909 Supreme Creme de Luxe
-![image3.JPEG](image3.webp)
 
-Harga: sekitar 1.777 yen
+![Collonil 1909 Crème de Luxe](image2.webp)
 
-Krim yang terkenal, standar, dan serbaguna yang tidak mudah meninggalkan noda. Krim ini memperbaiki warna kulit dan membuatnya lembap.
-Memberikan sedikit kilau. Berwarna putih dan tampaknya juga memiliki efek menolak air.
+**Perkiraan harga saat dibeli (Oktober 2024, JPY): 1,777**
+
+Menurut produsen, 1909 Crème de Luxe adalah krim perawatan yang mengandung lilin dan minyak. Varian tanpa warna yang saya pakai memberi sedikit kilau. Saya belum memverifikasi ketahanan airnya, jadi tidak menganggapnya sebagai produk waterproofing. Efek penyegaran warna bergantung pada variannya.
 
 ## M.MOWBRAY SHOE CREAM (Hitam)
-![image2.JPEG](image2.webp)
 
-Harga: sekitar 1.000 yen
+![M.MOWBRAY black shoe cream](image3.webp)
 
-Krim untuk sepatu. Mengandung lilin, minyak, dan pelarut organik.
-Memperbaiki warna kulit dan memberikan kilau. Karena berwarna hitam, ini digunakan untuk kulit hitam.
-Saya menggunakannya untuk sepatu jas saya.
+**Perkiraan harga saat dibeli (Oktober 2024, JPY): 1,000**
+
+Saya memakai krim sepatu hitam pada sepatu formal hitam berbahan kulit halus. Produk ini untuk perawatan warna dan kilau sepatu. Pilih warna yang sesuai, jangan gunakan pada barang kulit lain, dan uji dahulu di bagian tersembunyi.
 
 ## M.MOWBRAY STAIN REMOVER
 
-Harga: sekitar 700 yen
+![M.MOWBRAY Stain Remover](image4.webp)
 
-![image4.JPEG](image4.webp)
+**Perkiraan harga saat dibeli (Oktober 2024, JPY): 700**
 
-Ini adalah produk yang didapat saat saya membeli sikat.
-Pembersih sepatu berbahan dasar air. Menghilangkan kotoran dari kulit.
-Basahi kain secukupnya dan gosok kulit dengan lembut untuk mengangkat kotoran.
+Produsen menyebutnya pembersih berbasis air untuk sepatu dan tidak menyarankan pemakaian pada tas atau dompet. Kocok botol, gunakan sedikit pada kain, uji di bagian tersembunyi, lalu usap perlahan. Jangan membasahi kulit secara berlebihan.
+
+## Informasi produk dari produsen
+
+- [M.MOWBRAY Delicate Cream](https://m-mowbray.com/m-mowbray-delicate-cream-lp/)
+- [Lini Collonil 1909](https://www.collonil.com/en/product-world/collonil-1909/)
+- [M.MOWBRAY Shoe Cream Jar](https://shop.m-mowbray.com/SHOP/2024.html)
+- [M.MOWBRAY Stain Remover](https://shop.m-mowbray.com/SHOP/3022.html)

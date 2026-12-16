@@ -1,0 +1,481 @@
+{
+  "version": 1,
+  "article": "post/deep-learning-neural-network-mechanism",
+  "reviews": {
+    "post/deep-learning-neural-network-mechanism/index.en.md": {
+      "source": "post/deep-learning-neural-network-mechanism/index.md",
+      "sourceHash": "8e084d1e5970812e8bee9e69d69376c9653366e20b28166ee39ce3aeb4e0bb40",
+      "translationHash": "b63c0a8a64580c7843f930341ef29895d0bd73467dea1371dc9a81b1c8e1eb2c",
+      "reviewedAt": "2026-12-02",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the complete translation against the Japanese source. Corrected overclaims about human-like understanding and neural-network behavior; checked terminology, the ReLU expression, Mermaid diagram, and the shared bibliography. Rebuilt the article in Hugo for every available locale.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Japanese source and full translation compared section by section; corrected anthropomorphic framing and the overstated Transformer heading/intro, then aligned the full opening and technical claims."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Core terms for perceptron, backpropagation, activations, manifold hypothesis, CNN, RNN/LSTM, Transformer, scaling laws and hardware were compared in context."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "The ReLU expression and claims about gradients, optimization, manifold hypothesis and scaling relationships were compared; no unsupported guarantee was retained."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code is included. Mermaid CNN diagram source was compared in all translations and browser-rendered in Japanese and Arabic."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Nine bibliography targets were compared across the bundle and appeared in generated pages. Live HTTP availability was not checked."
+        }
+      },
+      "limitations": [
+        "AI reviewer (Codex); no independent native-speaker human review.",
+        "External reference URLs were not checked for live availability.",
+        "Browser visual QA covered Japanese and Arabic; isolated Hugo output was checked in all 13 available locales.",
+        "No publication or post-publication verification has been performed.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/deep-learning-neural-network-mechanism/index.zh-cn.md": {
+      "source": "post/deep-learning-neural-network-mechanism/index.md",
+      "sourceHash": "8e084d1e5970812e8bee9e69d69376c9653366e20b28166ee39ce3aeb4e0bb40",
+      "translationHash": "d06dd83c44f1fa708d5ca5192c6ba3ed76aa829158d862b5a0595b399535aea1",
+      "reviewedAt": "2026-12-02",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the complete translation against the Japanese source. Corrected overclaims about human-like understanding and neural-network behavior; checked terminology, the ReLU expression, Mermaid diagram, and the shared bibliography. Rebuilt the article in Hugo for every available locale.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Japanese source and full translation compared section by section; corrected anthropomorphic framing and the overstated Transformer heading/intro, then aligned the full opening and technical claims."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Core terms for perceptron, backpropagation, activations, manifold hypothesis, CNN, RNN/LSTM, Transformer, scaling laws and hardware were compared in context."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "The ReLU expression and claims about gradients, optimization, manifold hypothesis and scaling relationships were compared; no unsupported guarantee was retained."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code is included. Mermaid CNN diagram source was compared in all translations and browser-rendered in Japanese and Arabic."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Nine bibliography targets were compared across the bundle and appeared in generated pages. Live HTTP availability was not checked."
+        }
+      },
+      "limitations": [
+        "AI reviewer (Codex); no independent native-speaker human review.",
+        "External reference URLs were not checked for live availability.",
+        "Browser visual QA covered Japanese and Arabic; isolated Hugo output was checked in all 13 available locales.",
+        "No publication or post-publication verification has been performed.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/deep-learning-neural-network-mechanism/index.es.md": {
+      "source": "post/deep-learning-neural-network-mechanism/index.md",
+      "sourceHash": "8e084d1e5970812e8bee9e69d69376c9653366e20b28166ee39ce3aeb4e0bb40",
+      "translationHash": "a776ad937cdd837227852b72c43027f26de7c11c164796343a1829bcff6790c0",
+      "reviewedAt": "2026-12-02",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the complete translation against the Japanese source. Corrected overclaims about human-like understanding and neural-network behavior; checked terminology, the ReLU expression, Mermaid diagram, and the shared bibliography. Rebuilt the article in Hugo for every available locale.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Japanese source and full translation compared section by section; corrected anthropomorphic framing and the overstated Transformer heading/intro, then aligned the full opening and technical claims."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Core terms for perceptron, backpropagation, activations, manifold hypothesis, CNN, RNN/LSTM, Transformer, scaling laws and hardware were compared in context."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "The ReLU expression and claims about gradients, optimization, manifold hypothesis and scaling relationships were compared; no unsupported guarantee was retained."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code is included. Mermaid CNN diagram source was compared in all translations and browser-rendered in Japanese and Arabic."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Nine bibliography targets were compared across the bundle and appeared in generated pages. Live HTTP availability was not checked."
+        }
+      },
+      "limitations": [
+        "AI reviewer (Codex); no independent native-speaker human review.",
+        "External reference URLs were not checked for live availability.",
+        "Browser visual QA covered Japanese and Arabic; isolated Hugo output was checked in all 13 available locales.",
+        "No publication or post-publication verification has been performed.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/deep-learning-neural-network-mechanism/index.ko.md": {
+      "source": "post/deep-learning-neural-network-mechanism/index.md",
+      "sourceHash": "8e084d1e5970812e8bee9e69d69376c9653366e20b28166ee39ce3aeb4e0bb40",
+      "translationHash": "3dddb2b361e42e7b2a230ffc1fcd4be446f434c837e582e0e29931c9c22d528c",
+      "reviewedAt": "2026-12-02",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the complete translation against the Japanese source. Corrected overclaims about human-like understanding and neural-network behavior; checked terminology, the ReLU expression, Mermaid diagram, and the shared bibliography. Rebuilt the article in Hugo for every available locale.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Japanese source and full translation compared section by section; corrected anthropomorphic framing and the overstated Transformer heading/intro, then aligned the full opening and technical claims."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Core terms for perceptron, backpropagation, activations, manifold hypothesis, CNN, RNN/LSTM, Transformer, scaling laws and hardware were compared in context."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "The ReLU expression and claims about gradients, optimization, manifold hypothesis and scaling relationships were compared; no unsupported guarantee was retained."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code is included. Mermaid CNN diagram source was compared in all translations and browser-rendered in Japanese and Arabic."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Nine bibliography targets were compared across the bundle and appeared in generated pages. Live HTTP availability was not checked."
+        }
+      },
+      "limitations": [
+        "AI reviewer (Codex); no independent native-speaker human review.",
+        "External reference URLs were not checked for live availability.",
+        "Browser visual QA covered Japanese and Arabic; isolated Hugo output was checked in all 13 available locales.",
+        "No publication or post-publication verification has been performed.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/deep-learning-neural-network-mechanism/index.pt.md": {
+      "source": "post/deep-learning-neural-network-mechanism/index.md",
+      "sourceHash": "8e084d1e5970812e8bee9e69d69376c9653366e20b28166ee39ce3aeb4e0bb40",
+      "translationHash": "e22263af3f2dc71e56af728c859e4069f6529dffc1e1db42c652dd70e419abde",
+      "reviewedAt": "2026-12-02",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the complete translation against the Japanese source. Corrected overclaims about human-like understanding and neural-network behavior; checked terminology, the ReLU expression, Mermaid diagram, and the shared bibliography. Rebuilt the article in Hugo for every available locale.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Japanese source and full translation compared section by section; corrected anthropomorphic framing and the overstated Transformer heading/intro, then aligned the full opening and technical claims."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Core terms for perceptron, backpropagation, activations, manifold hypothesis, CNN, RNN/LSTM, Transformer, scaling laws and hardware were compared in context."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "The ReLU expression and claims about gradients, optimization, manifold hypothesis and scaling relationships were compared; no unsupported guarantee was retained."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code is included. Mermaid CNN diagram source was compared in all translations and browser-rendered in Japanese and Arabic."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Nine bibliography targets were compared across the bundle and appeared in generated pages. Live HTTP availability was not checked."
+        }
+      },
+      "limitations": [
+        "AI reviewer (Codex); no independent native-speaker human review.",
+        "External reference URLs were not checked for live availability.",
+        "Browser visual QA covered Japanese and Arabic; isolated Hugo output was checked in all 13 available locales.",
+        "No publication or post-publication verification has been performed.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/deep-learning-neural-network-mechanism/index.zh-tw.md": {
+      "source": "post/deep-learning-neural-network-mechanism/index.md",
+      "sourceHash": "8e084d1e5970812e8bee9e69d69376c9653366e20b28166ee39ce3aeb4e0bb40",
+      "translationHash": "d51246cb6b70b77ade09563ba9ca23c1e12120bc1fe47f8ff016afe0ed5d625b",
+      "reviewedAt": "2026-12-02",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the complete translation against the Japanese source. Corrected overclaims about human-like understanding and neural-network behavior; checked terminology, the ReLU expression, Mermaid diagram, and the shared bibliography. Rebuilt the article in Hugo for every available locale.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Japanese source and full translation compared section by section; corrected anthropomorphic framing and the overstated Transformer heading/intro, then aligned the full opening and technical claims."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Core terms for perceptron, backpropagation, activations, manifold hypothesis, CNN, RNN/LSTM, Transformer, scaling laws and hardware were compared in context."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "The ReLU expression and claims about gradients, optimization, manifold hypothesis and scaling relationships were compared; no unsupported guarantee was retained."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code is included. Mermaid CNN diagram source was compared in all translations and browser-rendered in Japanese and Arabic."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Nine bibliography targets were compared across the bundle and appeared in generated pages. Live HTTP availability was not checked."
+        }
+      },
+      "limitations": [
+        "AI reviewer (Codex); no independent native-speaker human review.",
+        "External reference URLs were not checked for live availability.",
+        "Browser visual QA covered Japanese and Arabic; isolated Hugo output was checked in all 13 available locales.",
+        "No publication or post-publication verification has been performed.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/deep-learning-neural-network-mechanism/index.hi.md": {
+      "source": "post/deep-learning-neural-network-mechanism/index.md",
+      "sourceHash": "8e084d1e5970812e8bee9e69d69376c9653366e20b28166ee39ce3aeb4e0bb40",
+      "translationHash": "c336f14ca8ee92431808583645e0a41964ffaf2639ae133f48507cb2a69450b4",
+      "reviewedAt": "2026-12-02",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the complete translation against the Japanese source. Corrected overclaims about human-like understanding and neural-network behavior; checked terminology, the ReLU expression, Mermaid diagram, and the shared bibliography. Rebuilt the article in Hugo for every available locale.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Japanese source and full translation compared section by section; corrected anthropomorphic framing and the overstated Transformer heading/intro, then aligned the full opening and technical claims."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Core terms for perceptron, backpropagation, activations, manifold hypothesis, CNN, RNN/LSTM, Transformer, scaling laws and hardware were compared in context."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "The ReLU expression and claims about gradients, optimization, manifold hypothesis and scaling relationships were compared; no unsupported guarantee was retained."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code is included. Mermaid CNN diagram source was compared in all translations and browser-rendered in Japanese and Arabic."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Nine bibliography targets were compared across the bundle and appeared in generated pages. Live HTTP availability was not checked."
+        }
+      },
+      "limitations": [
+        "AI reviewer (Codex); no independent native-speaker human review.",
+        "External reference URLs were not checked for live availability.",
+        "Browser visual QA covered Japanese and Arabic; isolated Hugo output was checked in all 13 available locales.",
+        "No publication or post-publication verification has been performed.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/deep-learning-neural-network-mechanism/index.fr.md": {
+      "source": "post/deep-learning-neural-network-mechanism/index.md",
+      "sourceHash": "8e084d1e5970812e8bee9e69d69376c9653366e20b28166ee39ce3aeb4e0bb40",
+      "translationHash": "2af808ce2039457cfd0c6875be79ce2c4b047ae42cf70bdf8a2f48657ec992b9",
+      "reviewedAt": "2026-12-02",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the complete translation against the Japanese source. Corrected overclaims about human-like understanding and neural-network behavior; checked terminology, the ReLU expression, Mermaid diagram, and the shared bibliography. Rebuilt the article in Hugo for every available locale.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Japanese source and full translation compared section by section; corrected anthropomorphic framing and the overstated Transformer heading/intro, then aligned the full opening and technical claims."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Core terms for perceptron, backpropagation, activations, manifold hypothesis, CNN, RNN/LSTM, Transformer, scaling laws and hardware were compared in context."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "The ReLU expression and claims about gradients, optimization, manifold hypothesis and scaling relationships were compared; no unsupported guarantee was retained."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code is included. Mermaid CNN diagram source was compared in all translations and browser-rendered in Japanese and Arabic."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Nine bibliography targets were compared across the bundle and appeared in generated pages. Live HTTP availability was not checked."
+        }
+      },
+      "limitations": [
+        "AI reviewer (Codex); no independent native-speaker human review.",
+        "External reference URLs were not checked for live availability.",
+        "Browser visual QA covered Japanese and Arabic; isolated Hugo output was checked in all 13 available locales.",
+        "No publication or post-publication verification has been performed.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/deep-learning-neural-network-mechanism/index.de.md": {
+      "source": "post/deep-learning-neural-network-mechanism/index.md",
+      "sourceHash": "8e084d1e5970812e8bee9e69d69376c9653366e20b28166ee39ce3aeb4e0bb40",
+      "translationHash": "bd336dbc3524c29701efb608a71477b82d572b9569dc7d29d5d86e57eec903de",
+      "reviewedAt": "2026-12-02",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the complete translation against the Japanese source. Corrected overclaims about human-like understanding and neural-network behavior; checked terminology, the ReLU expression, Mermaid diagram, and the shared bibliography. Rebuilt the article in Hugo for every available locale.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Japanese source and full translation compared section by section; corrected anthropomorphic framing and the overstated Transformer heading/intro, then aligned the full opening and technical claims."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Core terms for perceptron, backpropagation, activations, manifold hypothesis, CNN, RNN/LSTM, Transformer, scaling laws and hardware were compared in context."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "The ReLU expression and claims about gradients, optimization, manifold hypothesis and scaling relationships were compared; no unsupported guarantee was retained."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code is included. Mermaid CNN diagram source was compared in all translations and browser-rendered in Japanese and Arabic."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Nine bibliography targets were compared across the bundle and appeared in generated pages. Live HTTP availability was not checked."
+        }
+      },
+      "limitations": [
+        "AI reviewer (Codex); no independent native-speaker human review.",
+        "External reference URLs were not checked for live availability.",
+        "Browser visual QA covered Japanese and Arabic; isolated Hugo output was checked in all 13 available locales.",
+        "No publication or post-publication verification has been performed.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/deep-learning-neural-network-mechanism/index.ar.md": {
+      "source": "post/deep-learning-neural-network-mechanism/index.md",
+      "sourceHash": "8e084d1e5970812e8bee9e69d69376c9653366e20b28166ee39ce3aeb4e0bb40",
+      "translationHash": "6056c71af9d12bad5a2f17bfb70b4b56286eaa376277d5fa1acfb19c0f4fdf9c",
+      "reviewedAt": "2026-12-02",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the complete translation against the Japanese source. Corrected overclaims about human-like understanding and neural-network behavior; checked terminology, the ReLU expression, Mermaid diagram, and the shared bibliography. Rebuilt the article in Hugo for every available locale.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Japanese source and full translation compared section by section; corrected anthropomorphic framing and the overstated Transformer heading/intro, then aligned the full opening and technical claims."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Core terms for perceptron, backpropagation, activations, manifold hypothesis, CNN, RNN/LSTM, Transformer, scaling laws and hardware were compared in context."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "The ReLU expression and claims about gradients, optimization, manifold hypothesis and scaling relationships were compared; no unsupported guarantee was retained."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code is included. Mermaid CNN diagram source was compared in all translations and browser-rendered in Japanese and Arabic."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Nine bibliography targets were compared across the bundle and appeared in generated pages. Live HTTP availability was not checked."
+        }
+      },
+      "limitations": [
+        "AI reviewer (Codex); no independent native-speaker human review.",
+        "External reference URLs were not checked for live availability.",
+        "Browser visual QA covered Japanese and Arabic; isolated Hugo output was checked in all 13 available locales.",
+        "No publication or post-publication verification has been performed.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/deep-learning-neural-network-mechanism/index.ru.md": {
+      "source": "post/deep-learning-neural-network-mechanism/index.md",
+      "sourceHash": "8e084d1e5970812e8bee9e69d69376c9653366e20b28166ee39ce3aeb4e0bb40",
+      "translationHash": "20a661c512fb1220395bd74a6459a3b60a7af3c126f0c3c9359d92c2d80d8869",
+      "reviewedAt": "2026-12-02",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the complete translation against the Japanese source. Corrected overclaims about human-like understanding and neural-network behavior; checked terminology, the ReLU expression, Mermaid diagram, and the shared bibliography. Rebuilt the article in Hugo for every available locale.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Japanese source and full translation compared section by section; corrected anthropomorphic framing and the overstated Transformer heading/intro, then aligned the full opening and technical claims."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Core terms for perceptron, backpropagation, activations, manifold hypothesis, CNN, RNN/LSTM, Transformer, scaling laws and hardware were compared in context."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "The ReLU expression and claims about gradients, optimization, manifold hypothesis and scaling relationships were compared; no unsupported guarantee was retained."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code is included. Mermaid CNN diagram source was compared in all translations and browser-rendered in Japanese and Arabic."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Nine bibliography targets were compared across the bundle and appeared in generated pages. Live HTTP availability was not checked."
+        }
+      },
+      "limitations": [
+        "AI reviewer (Codex); no independent native-speaker human review.",
+        "External reference URLs were not checked for live availability.",
+        "Browser visual QA covered Japanese and Arabic; isolated Hugo output was checked in all 13 available locales.",
+        "No publication or post-publication verification has been performed.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/deep-learning-neural-network-mechanism/index.id.md": {
+      "source": "post/deep-learning-neural-network-mechanism/index.md",
+      "sourceHash": "8e084d1e5970812e8bee9e69d69376c9653366e20b28166ee39ce3aeb4e0bb40",
+      "translationHash": "a53096783cbc49bfe1a8195e2d998173cddfdc97934cb766dba8a9e9d16c268f",
+      "reviewedAt": "2026-12-02",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the complete translation against the Japanese source. Corrected overclaims about human-like understanding and neural-network behavior; checked terminology, the ReLU expression, Mermaid diagram, and the shared bibliography. Rebuilt the article in Hugo for every available locale.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Japanese source and full translation compared section by section; corrected anthropomorphic framing and the overstated Transformer heading/intro, then aligned the full opening and technical claims."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Core terms for perceptron, backpropagation, activations, manifold hypothesis, CNN, RNN/LSTM, Transformer, scaling laws and hardware were compared in context."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "The ReLU expression and claims about gradients, optimization, manifold hypothesis and scaling relationships were compared; no unsupported guarantee was retained."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code is included. Mermaid CNN diagram source was compared in all translations and browser-rendered in Japanese and Arabic."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Nine bibliography targets were compared across the bundle and appeared in generated pages. Live HTTP availability was not checked."
+        }
+      },
+      "limitations": [
+        "AI reviewer (Codex); no independent native-speaker human review.",
+        "External reference URLs were not checked for live availability.",
+        "Browser visual QA covered Japanese and Arabic; isolated Hugo output was checked in all 13 available locales.",
+        "No publication or post-publication verification has been performed.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    }
+  },
+  "build": {
+    "date": "2026-12-16",
+    "reviewer": "Codex (AI)",
+    "reviewKind": "ai",
+    "command": "hugo --contentDir <temporary content directory containing these five reviewed article bundles> --destination <temporary output> --minify --disableKinds home,section,taxonomy,term,RSS,sitemap,robotsTXT",
+    "hugoVersion": "0.139.0 extended windows/amd64",
+    "result": "success",
+    "generatedLocalizedArticlePages": 13,
+    "staticHtmlChecks": "All localized routes passed language and canonical checks, unique hreflang links with local targets, image alt attributes, duplicate-ID checks, and replacement-character checks.",
+    "evidence": "docs/translation-review/post/deep-learning-neural-network-mechanism/render-2026-12-16.json",
+    "limitations": [
+      "Build contained five isolated article bundles; not a full production-site build.",
+      "No browser, assistive-technology, deployed-page, or post-publication review was performed."
+    ]
+  },
+  "source": {
+    "file": "post/deep-learning-neural-network-mechanism/index.md",
+    "sha256": "8e084d1e5970812e8bee9e69d69376c9653366e20b28166ee39ce3aeb4e0bb40"
+  }
+}

@@ -1,7 +1,7 @@
 ---
 title: "La conjecture abc et IUT : une preuve revendiquée et un débat toujours ouvert"
 date: "2026-09-14T13:00:00+09:00"
-lastmod: 2026-11-23
+lastmod: 2026-12-13
 slug: "abc-conjecture"
 image: "eyecatch.jpg"
 categories: ["mathematics", "science"]
@@ -36,11 +36,17 @@ Dans un rapport de 2018, Peter Scholze et Jakob Stix ont soutenu qu’une étape
 
 Une présentation prudente distingue donc trois points : les articles d’IUT ont été publiés dans PRIMS ; Mochizuki affirme qu’ils démontrent abc ; le désaccord des mathématiciens sur l’argument central n’est pas résolu. Il serait trompeur de présenter la conjecture abc comme un théorème largement établi.
 
+## Une nouvelle annonce en décembre 2026
+
+Le 7 décembre 2026, le mathématicien Levent Alpöge a annoncé avec un collègue anonyme des résultats en théorie des nombres, dont une forme de la conjecture abc sur les corps de nombres, en utilisant largement Claude. Les preuves seraient publiées ultérieurement. L’archive jointe contient toutefois 41 fichiers Lean avec de simples énoncés, les preuves étant remplacées par `sorry`. L’analyse indépendante des fichiers par Michael Rubinstein, de l’Université de Waterloo, précise que l’archive ne contient aucune preuve et n’établit pas les affirmations. Les documents publiés à la date de cette vérification ne permettent donc pas de présenter abc comme résolue; cette annonce est distincte de la controverse sur IUT.
+
 ## Lien avec le dernier théorème de Fermat
 
 Si elle est vraie, la conjecture abc impliquerait le dernier théorème de Fermat : l’équation $x^n+y^n=z^n$ n’a pas de solution en entiers positifs pour $n\ge3$. C’est une conséquence conditionnelle, et non l’affirmation que le théorème de Fermat n’a pas été démontré : Andrew Wiles et d’autres l’ont déjà prouvé.
 
 Supposons qu’une solution $x,y,z$ première entre eux deux à deux existe. Pour tout entier positif $k$, $(x^{nk},y^{nk},z^{nk})$ serait également un triplet d’addition premier entre eux. Son radical resterait fixe, $\operatorname{rad}(x^{nk}y^{nk}z^{nk})=\operatorname{rad}(xyz)$, tandis que $z^{nk}$ croîtrait sans borne. On obtiendrait ainsi une infinité de triplets qui violeraient la borne abc pour tout $\varepsilon>0$ fixé, ce qui est contradictoire.
+
+[Archive des énoncés Lean (Levent Alpöge)](https://alpo.ge/statements_only.tar.gz); [Analyse indépendante (Michael O. Rubinstein, Université de Waterloo)](https://www.math.uwaterloo.ca/~mrubinst/alpoge_41_statements/)
 
 ## Références
 

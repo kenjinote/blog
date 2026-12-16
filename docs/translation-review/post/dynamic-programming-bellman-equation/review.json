@@ -1,0 +1,464 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/dynamic-programming-bellman-equation/index.en.md": {
+      "source": "post/dynamic-programming-bellman-equation/index.md",
+      "sourceHash": "942b6ee440e6aed2755ba55bad199c1aa23793e174751022d586bd743007b5fe",
+      "translationHash": "95c53b0bfb89d38bd3b38da4017a27ac9b8896d516c2eef45da9b2eda665f0c4",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文の全8節と対照。DPの適用範囲、Bellmanの逸話が回想であること、knapsack 0-1の各条件、有限/無限期間、最適性式と固定方策の期待式、Value IterationとQ-learningの違いを確認。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "dynamic programming/DP、memoization、tabulation、0-1 knapsack、optimal substructure、MDP、state/action/reward/discount、Bellman expectation/optimality、value iteration/Q-learningの訳語と同一概念の対応を確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "4つの表示数式を全13版で照合。ナップサックの基底条件とc<w_i分岐、O(nW)と擬多項式性、決定論的/確率的Bellman式、固定方策との区別、Q更新式を確認。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行可能コード・コードブロック・Mermaidは含まれない。記号式はmathematicsとして照合。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "INFORMS/Bellman回想論文、University of Maryland knapsack講義資料、MIT OpenCourseWareの3参考URLを各版で照合。13版のURL集合が一致。内部リンクなし。記事単位Hugo HTMLで14件の一意hreflangと全ロケール遷移先を確認。"
+        }
+      },
+      "summary": "動的計画法、0-1ナップサック、Bellman方程式、価値反復/Q-learningの原文と翻訳を照合し、条件・式・適用範囲の曖昧さを修正。",
+      "limitations": [
+        "校閲者はCodex (AI)。各言語のネイティブ話者による自然さ・専門用語の校閲は未実施。",
+        "参考資料3件を確認したが、外部リンク先の全ページcrawl・全主張の独立再検証は行っていない。",
+        "記事単体のHugo buildとHTML言語リンクを確認。サイト全体の本番build、公開および公開後確認は未実施.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/dynamic-programming-bellman-equation/index.zh-cn.md": {
+      "source": "post/dynamic-programming-bellman-equation/index.md",
+      "sourceHash": "942b6ee440e6aed2755ba55bad199c1aa23793e174751022d586bd743007b5fe",
+      "translationHash": "12070ead82e91606958e39c6061b35345eb94f03c1a12a453db35f88bb042f5d",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文の全8節と対照。DPの適用範囲、Bellmanの逸話が回想であること、knapsack 0-1の各条件、有限/無限期間、最適性式と固定方策の期待式、Value IterationとQ-learningの違いを確認。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "dynamic programming/DP、memoization、tabulation、0-1 knapsack、optimal substructure、MDP、state/action/reward/discount、Bellman expectation/optimality、value iteration/Q-learningの訳語と同一概念の対応を確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "4つの表示数式を全13版で照合。ナップサックの基底条件とc<w_i分岐、O(nW)と擬多項式性、決定論的/確率的Bellman式、固定方策との区別、Q更新式を確認。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行可能コード・コードブロック・Mermaidは含まれない。記号式はmathematicsとして照合。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "INFORMS/Bellman回想論文、University of Maryland knapsack講義資料、MIT OpenCourseWareの3参考URLを各版で照合。13版のURL集合が一致。内部リンクなし。記事単位Hugo HTMLで14件の一意hreflangと全ロケール遷移先を確認。"
+        }
+      },
+      "summary": "動的計画法、0-1ナップサック、Bellman方程式、価値反復/Q-learningの原文と翻訳を照合し、条件・式・適用範囲の曖昧さを修正。",
+      "limitations": [
+        "校閲者はCodex (AI)。各言語のネイティブ話者による自然さ・専門用語の校閲は未実施。",
+        "参考資料3件を確認したが、外部リンク先の全ページcrawl・全主張の独立再検証は行っていない。",
+        "記事単体のHugo buildとHTML言語リンクを確認。サイト全体の本番build、公開および公開後確認は未実施.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/dynamic-programming-bellman-equation/index.es.md": {
+      "source": "post/dynamic-programming-bellman-equation/index.md",
+      "sourceHash": "942b6ee440e6aed2755ba55bad199c1aa23793e174751022d586bd743007b5fe",
+      "translationHash": "6972ce6c2d02a0a59837a84fcc6cc002195aa9bc68f29c9a76dbb13bcb5ba1ab",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文の全8節と対照。DPの適用範囲、Bellmanの逸話が回想であること、knapsack 0-1の各条件、有限/無限期間、最適性式と固定方策の期待式、Value IterationとQ-learningの違いを確認。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "dynamic programming/DP、memoization、tabulation、0-1 knapsack、optimal substructure、MDP、state/action/reward/discount、Bellman expectation/optimality、value iteration/Q-learningの訳語と同一概念の対応を確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "4つの表示数式を全13版で照合。ナップサックの基底条件とc<w_i分岐、O(nW)と擬多項式性、決定論的/確率的Bellman式、固定方策との区別、Q更新式を確認。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行可能コード・コードブロック・Mermaidは含まれない。記号式はmathematicsとして照合。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "INFORMS/Bellman回想論文、University of Maryland knapsack講義資料、MIT OpenCourseWareの3参考URLを各版で照合。13版のURL集合が一致。内部リンクなし。記事単位Hugo HTMLで14件の一意hreflangと全ロケール遷移先を確認。"
+        }
+      },
+      "summary": "動的計画法、0-1ナップサック、Bellman方程式、価値反復/Q-learningの原文と翻訳を照合し、条件・式・適用範囲の曖昧さを修正。",
+      "limitations": [
+        "校閲者はCodex (AI)。各言語のネイティブ話者による自然さ・専門用語の校閲は未実施。",
+        "参考資料3件を確認したが、外部リンク先の全ページcrawl・全主張の独立再検証は行っていない。",
+        "記事単体のHugo buildとHTML言語リンクを確認。サイト全体の本番build、公開および公開後確認は未実施.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/dynamic-programming-bellman-equation/index.ko.md": {
+      "source": "post/dynamic-programming-bellman-equation/index.md",
+      "sourceHash": "942b6ee440e6aed2755ba55bad199c1aa23793e174751022d586bd743007b5fe",
+      "translationHash": "f7e94125435289735476f2b1641e3dc55d897a35cf3d8538510593c98918eaf0",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文の全8節と対照。DPの適用範囲、Bellmanの逸話が回想であること、knapsack 0-1の各条件、有限/無限期間、最適性式と固定方策の期待式、Value IterationとQ-learningの違いを確認。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "dynamic programming/DP、memoization、tabulation、0-1 knapsack、optimal substructure、MDP、state/action/reward/discount、Bellman expectation/optimality、value iteration/Q-learningの訳語と同一概念の対応を確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "4つの表示数式を全13版で照合。ナップサックの基底条件とc<w_i分岐、O(nW)と擬多項式性、決定論的/確率的Bellman式、固定方策との区別、Q更新式を確認。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行可能コード・コードブロック・Mermaidは含まれない。記号式はmathematicsとして照合。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "INFORMS/Bellman回想論文、University of Maryland knapsack講義資料、MIT OpenCourseWareの3参考URLを各版で照合。13版のURL集合が一致。内部リンクなし。記事単位Hugo HTMLで14件の一意hreflangと全ロケール遷移先を確認。"
+        }
+      },
+      "summary": "動的計画法、0-1ナップサック、Bellman方程式、価値反復/Q-learningの原文と翻訳を照合し、条件・式・適用範囲の曖昧さを修正。",
+      "limitations": [
+        "校閲者はCodex (AI)。各言語のネイティブ話者による自然さ・専門用語の校閲は未実施。",
+        "参考資料3件を確認したが、外部リンク先の全ページcrawl・全主張の独立再検証は行っていない。",
+        "記事単体のHugo buildとHTML言語リンクを確認。サイト全体の本番build、公開および公開後確認は未実施.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/dynamic-programming-bellman-equation/index.pt.md": {
+      "source": "post/dynamic-programming-bellman-equation/index.md",
+      "sourceHash": "942b6ee440e6aed2755ba55bad199c1aa23793e174751022d586bd743007b5fe",
+      "translationHash": "f07a1089ec852ea87ea53996ac6cb3fd96d845cde948fc2bc347092f1fa6b6bf",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文の全8節と対照。DPの適用範囲、Bellmanの逸話が回想であること、knapsack 0-1の各条件、有限/無限期間、最適性式と固定方策の期待式、Value IterationとQ-learningの違いを確認。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "dynamic programming/DP、memoization、tabulation、0-1 knapsack、optimal substructure、MDP、state/action/reward/discount、Bellman expectation/optimality、value iteration/Q-learningの訳語と同一概念の対応を確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "4つの表示数式を全13版で照合。ナップサックの基底条件とc<w_i分岐、O(nW)と擬多項式性、決定論的/確率的Bellman式、固定方策との区別、Q更新式を確認。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行可能コード・コードブロック・Mermaidは含まれない。記号式はmathematicsとして照合。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "INFORMS/Bellman回想論文、University of Maryland knapsack講義資料、MIT OpenCourseWareの3参考URLを各版で照合。13版のURL集合が一致。内部リンクなし。記事単位Hugo HTMLで14件の一意hreflangと全ロケール遷移先を確認。"
+        }
+      },
+      "summary": "動的計画法、0-1ナップサック、Bellman方程式、価値反復/Q-learningの原文と翻訳を照合し、条件・式・適用範囲の曖昧さを修正。",
+      "limitations": [
+        "校閲者はCodex (AI)。各言語のネイティブ話者による自然さ・専門用語の校閲は未実施。",
+        "参考資料3件を確認したが、外部リンク先の全ページcrawl・全主張の独立再検証は行っていない。",
+        "記事単体のHugo buildとHTML言語リンクを確認。サイト全体の本番build、公開および公開後確認は未実施.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/dynamic-programming-bellman-equation/index.zh-tw.md": {
+      "source": "post/dynamic-programming-bellman-equation/index.md",
+      "sourceHash": "942b6ee440e6aed2755ba55bad199c1aa23793e174751022d586bd743007b5fe",
+      "translationHash": "aff5be174cf09437792f04d2331c5e70d974215f3af13c051e25af60b59a34ef",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文の全8節と対照。DPの適用範囲、Bellmanの逸話が回想であること、knapsack 0-1の各条件、有限/無限期間、最適性式と固定方策の期待式、Value IterationとQ-learningの違いを確認。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "dynamic programming/DP、memoization、tabulation、0-1 knapsack、optimal substructure、MDP、state/action/reward/discount、Bellman expectation/optimality、value iteration/Q-learningの訳語と同一概念の対応を確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "4つの表示数式を全13版で照合。ナップサックの基底条件とc<w_i分岐、O(nW)と擬多項式性、決定論的/確率的Bellman式、固定方策との区別、Q更新式を確認。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行可能コード・コードブロック・Mermaidは含まれない。記号式はmathematicsとして照合。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "INFORMS/Bellman回想論文、University of Maryland knapsack講義資料、MIT OpenCourseWareの3参考URLを各版で照合。13版のURL集合が一致。内部リンクなし。記事単位Hugo HTMLで14件の一意hreflangと全ロケール遷移先を確認。"
+        }
+      },
+      "summary": "動的計画法、0-1ナップサック、Bellman方程式、価値反復/Q-learningの原文と翻訳を照合し、条件・式・適用範囲の曖昧さを修正。",
+      "limitations": [
+        "校閲者はCodex (AI)。各言語のネイティブ話者による自然さ・専門用語の校閲は未実施。",
+        "参考資料3件を確認したが、外部リンク先の全ページcrawl・全主張の独立再検証は行っていない。",
+        "記事単体のHugo buildとHTML言語リンクを確認。サイト全体の本番build、公開および公開後確認は未実施.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/dynamic-programming-bellman-equation/index.hi.md": {
+      "source": "post/dynamic-programming-bellman-equation/index.md",
+      "sourceHash": "942b6ee440e6aed2755ba55bad199c1aa23793e174751022d586bd743007b5fe",
+      "translationHash": "3c740e894f48f6277726f514fecdb6db6e7f62ff9b1d5905af296b0017622341",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文の全8節と対照。DPの適用範囲、Bellmanの逸話が回想であること、knapsack 0-1の各条件、有限/無限期間、最適性式と固定方策の期待式、Value IterationとQ-learningの違いを確認。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "dynamic programming/DP、memoization、tabulation、0-1 knapsack、optimal substructure、MDP、state/action/reward/discount、Bellman expectation/optimality、value iteration/Q-learningの訳語と同一概念の対応を確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "4つの表示数式を全13版で照合。ナップサックの基底条件とc<w_i分岐、O(nW)と擬多項式性、決定論的/確率的Bellman式、固定方策との区別、Q更新式を確認。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行可能コード・コードブロック・Mermaidは含まれない。記号式はmathematicsとして照合。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "INFORMS/Bellman回想論文、University of Maryland knapsack講義資料、MIT OpenCourseWareの3参考URLを各版で照合。13版のURL集合が一致。内部リンクなし。記事単位Hugo HTMLで14件の一意hreflangと全ロケール遷移先を確認。"
+        }
+      },
+      "summary": "動的計画法、0-1ナップサック、Bellman方程式、価値反復/Q-learningの原文と翻訳を照合し、条件・式・適用範囲の曖昧さを修正。",
+      "limitations": [
+        "校閲者はCodex (AI)。各言語のネイティブ話者による自然さ・専門用語の校閲は未実施。",
+        "参考資料3件を確認したが、外部リンク先の全ページcrawl・全主張の独立再検証は行っていない。",
+        "記事単体のHugo buildとHTML言語リンクを確認。サイト全体の本番build、公開および公開後確認は未実施.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/dynamic-programming-bellman-equation/index.fr.md": {
+      "source": "post/dynamic-programming-bellman-equation/index.md",
+      "sourceHash": "942b6ee440e6aed2755ba55bad199c1aa23793e174751022d586bd743007b5fe",
+      "translationHash": "8c24d9df890298955eeeeef8f96ff8543699f97d09bbfc7a4130414bfcfe3f19",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文の全8節と対照。DPの適用範囲、Bellmanの逸話が回想であること、knapsack 0-1の各条件、有限/無限期間、最適性式と固定方策の期待式、Value IterationとQ-learningの違いを確認。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "dynamic programming/DP、memoization、tabulation、0-1 knapsack、optimal substructure、MDP、state/action/reward/discount、Bellman expectation/optimality、value iteration/Q-learningの訳語と同一概念の対応を確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "4つの表示数式を全13版で照合。ナップサックの基底条件とc<w_i分岐、O(nW)と擬多項式性、決定論的/確率的Bellman式、固定方策との区別、Q更新式を確認。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行可能コード・コードブロック・Mermaidは含まれない。記号式はmathematicsとして照合。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "INFORMS/Bellman回想論文、University of Maryland knapsack講義資料、MIT OpenCourseWareの3参考URLを各版で照合。13版のURL集合が一致。内部リンクなし。記事単位Hugo HTMLで14件の一意hreflangと全ロケール遷移先を確認。"
+        }
+      },
+      "summary": "動的計画法、0-1ナップサック、Bellman方程式、価値反復/Q-learningの原文と翻訳を照合し、条件・式・適用範囲の曖昧さを修正。",
+      "limitations": [
+        "校閲者はCodex (AI)。各言語のネイティブ話者による自然さ・専門用語の校閲は未実施。",
+        "参考資料3件を確認したが、外部リンク先の全ページcrawl・全主張の独立再検証は行っていない。",
+        "記事単体のHugo buildとHTML言語リンクを確認。サイト全体の本番build、公開および公開後確認は未実施.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/dynamic-programming-bellman-equation/index.de.md": {
+      "source": "post/dynamic-programming-bellman-equation/index.md",
+      "sourceHash": "942b6ee440e6aed2755ba55bad199c1aa23793e174751022d586bd743007b5fe",
+      "translationHash": "ee8c27361ec6afb8565edf7938259102f52058a89b91f9da4ed0c3d690902dad",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文の全8節と対照。DPの適用範囲、Bellmanの逸話が回想であること、knapsack 0-1の各条件、有限/無限期間、最適性式と固定方策の期待式、Value IterationとQ-learningの違いを確認。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "dynamic programming/DP、memoization、tabulation、0-1 knapsack、optimal substructure、MDP、state/action/reward/discount、Bellman expectation/optimality、value iteration/Q-learningの訳語と同一概念の対応を確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "4つの表示数式を全13版で照合。ナップサックの基底条件とc<w_i分岐、O(nW)と擬多項式性、決定論的/確率的Bellman式、固定方策との区別、Q更新式を確認。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行可能コード・コードブロック・Mermaidは含まれない。記号式はmathematicsとして照合。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "INFORMS/Bellman回想論文、University of Maryland knapsack講義資料、MIT OpenCourseWareの3参考URLを各版で照合。13版のURL集合が一致。内部リンクなし。記事単位Hugo HTMLで14件の一意hreflangと全ロケール遷移先を確認。"
+        }
+      },
+      "summary": "動的計画法、0-1ナップサック、Bellman方程式、価値反復/Q-learningの原文と翻訳を照合し、条件・式・適用範囲の曖昧さを修正。",
+      "limitations": [
+        "校閲者はCodex (AI)。各言語のネイティブ話者による自然さ・専門用語の校閲は未実施。",
+        "参考資料3件を確認したが、外部リンク先の全ページcrawl・全主張の独立再検証は行っていない。",
+        "記事単体のHugo buildとHTML言語リンクを確認。サイト全体の本番build、公開および公開後確認は未実施.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/dynamic-programming-bellman-equation/index.ar.md": {
+      "source": "post/dynamic-programming-bellman-equation/index.md",
+      "sourceHash": "942b6ee440e6aed2755ba55bad199c1aa23793e174751022d586bd743007b5fe",
+      "translationHash": "90d7e7906b503b340d2643e72609a3fb5fa8635fa3b524094a76826322710956",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文の全8節と対照。DPの適用範囲、Bellmanの逸話が回想であること、knapsack 0-1の各条件、有限/無限期間、最適性式と固定方策の期待式、Value IterationとQ-learningの違いを確認。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "dynamic programming/DP、memoization、tabulation、0-1 knapsack、optimal substructure、MDP、state/action/reward/discount、Bellman expectation/optimality、value iteration/Q-learningの訳語と同一概念の対応を確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "4つの表示数式を全13版で照合。ナップサックの基底条件とc<w_i分岐、O(nW)と擬多項式性、決定論的/確率的Bellman式、固定方策との区別、Q更新式を確認。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行可能コード・コードブロック・Mermaidは含まれない。記号式はmathematicsとして照合。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "INFORMS/Bellman回想論文、University of Maryland knapsack講義資料、MIT OpenCourseWareの3参考URLを各版で照合。13版のURL集合が一致。内部リンクなし。記事単位Hugo HTMLで14件の一意hreflangと全ロケール遷移先を確認。"
+        }
+      },
+      "summary": "動的計画法、0-1ナップサック、Bellman方程式、価値反復/Q-learningの原文と翻訳を照合し、条件・式・適用範囲の曖昧さを修正。",
+      "limitations": [
+        "校閲者はCodex (AI)。各言語のネイティブ話者による自然さ・専門用語の校閲は未実施。",
+        "参考資料3件を確認したが、外部リンク先の全ページcrawl・全主張の独立再検証は行っていない。",
+        "記事単体のHugo buildとHTML言語リンクを確認。サイト全体の本番build、公開および公開後確認は未実施.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/dynamic-programming-bellman-equation/index.ru.md": {
+      "source": "post/dynamic-programming-bellman-equation/index.md",
+      "sourceHash": "942b6ee440e6aed2755ba55bad199c1aa23793e174751022d586bd743007b5fe",
+      "translationHash": "640ae0b19e71e3a35d0b295118f3d504ef11bf31ac7aac80f4e020c65dd8fcb7",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文の全8節と対照。DPの適用範囲、Bellmanの逸話が回想であること、knapsack 0-1の各条件、有限/無限期間、最適性式と固定方策の期待式、Value IterationとQ-learningの違いを確認。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "dynamic programming/DP、memoization、tabulation、0-1 knapsack、optimal substructure、MDP、state/action/reward/discount、Bellman expectation/optimality、value iteration/Q-learningの訳語と同一概念の対応を確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "4つの表示数式を全13版で照合。ナップサックの基底条件とc<w_i分岐、O(nW)と擬多項式性、決定論的/確率的Bellman式、固定方策との区別、Q更新式を確認。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行可能コード・コードブロック・Mermaidは含まれない。記号式はmathematicsとして照合。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "INFORMS/Bellman回想論文、University of Maryland knapsack講義資料、MIT OpenCourseWareの3参考URLを各版で照合。13版のURL集合が一致。内部リンクなし。記事単位Hugo HTMLで14件の一意hreflangと全ロケール遷移先を確認。"
+        }
+      },
+      "summary": "動的計画法、0-1ナップサック、Bellman方程式、価値反復/Q-learningの原文と翻訳を照合し、条件・式・適用範囲の曖昧さを修正。",
+      "limitations": [
+        "校閲者はCodex (AI)。各言語のネイティブ話者による自然さ・専門用語の校閲は未実施。",
+        "参考資料3件を確認したが、外部リンク先の全ページcrawl・全主張の独立再検証は行っていない。",
+        "記事単体のHugo buildとHTML言語リンクを確認。サイト全体の本番build、公開および公開後確認は未実施.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/dynamic-programming-bellman-equation/index.id.md": {
+      "source": "post/dynamic-programming-bellman-equation/index.md",
+      "sourceHash": "942b6ee440e6aed2755ba55bad199c1aa23793e174751022d586bd743007b5fe",
+      "translationHash": "5587a6ddc3a7e36d1f46acc2fa00846cc025e7fddd2b9e4fc2f8fc9af754a620",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文の全8節と対照。DPの適用範囲、Bellmanの逸話が回想であること、knapsack 0-1の各条件、有限/無限期間、最適性式と固定方策の期待式、Value IterationとQ-learningの違いを確認。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "dynamic programming/DP、memoization、tabulation、0-1 knapsack、optimal substructure、MDP、state/action/reward/discount、Bellman expectation/optimality、value iteration/Q-learningの訳語と同一概念の対応を確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "4つの表示数式を全13版で照合。ナップサックの基底条件とc<w_i分岐、O(nW)と擬多項式性、決定論的/確率的Bellman式、固定方策との区別、Q更新式を確認。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行可能コード・コードブロック・Mermaidは含まれない。記号式はmathematicsとして照合。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "INFORMS/Bellman回想論文、University of Maryland knapsack講義資料、MIT OpenCourseWareの3参考URLを各版で照合。13版のURL集合が一致。内部リンクなし。記事単位Hugo HTMLで14件の一意hreflangと全ロケール遷移先を確認。"
+        }
+      },
+      "summary": "動的計画法、0-1ナップサック、Bellman方程式、価値反復/Q-learningの原文と翻訳を照合し、条件・式・適用範囲の曖昧さを修正。",
+      "limitations": [
+        "校閲者はCodex (AI)。各言語のネイティブ話者による自然さ・専門用語の校閲は未実施。",
+        "参考資料3件を確認したが、外部リンク先の全ページcrawl・全主張の独立再検証は行っていない。",
+        "記事単体のHugo buildとHTML言語リンクを確認。サイト全体の本番build、公開および公開後確認は未実施.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    }
+  },
+  "build": {
+    "date": "2026-12-16",
+    "reviewer": "Codex (AI)",
+    "reviewKind": "ai",
+    "command": "hugo --contentDir <temporary content directory containing these five reviewed article bundles> --destination <temporary output> --minify --disableKinds home,section,taxonomy,term,RSS,sitemap,robotsTXT",
+    "hugoVersion": "0.139.0 extended windows/amd64",
+    "result": "success",
+    "generatedLocalizedArticlePages": 13,
+    "staticHtmlChecks": "All pages passed language, canonical, 14 unique hreflang and target, image-alt, duplicate-ID, and replacement-character checks.",
+    "evidence": "docs/translation-review/post/dynamic-programming-bellman-equation/render-2026-12-16.json",
+    "limitations": [
+      "Build contained five isolated article bundles; not a full production-site build.",
+      "No browser, assistive-technology, deployed-page, or post-publication review was performed."
+    ]
+  }
+}

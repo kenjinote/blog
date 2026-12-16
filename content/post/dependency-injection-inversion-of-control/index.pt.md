@@ -68,7 +68,7 @@ graph TD
 
     subgraph IoC["Inversão de Controle (IoC)"]
         Container["Contêiner IoC"] -- "1. Cria Classe B e injeta" --> A2["Classe A"]
-        Container -- "2. Cria Classe A" --> Container
+        Container -- "2. Cria Classe A" --> A2["Classe A"]
         A2 -- "3. Chama método" --> B2["Classe B (Injetada)"]
     end
 ```
@@ -99,8 +99,8 @@ public class OrderService {
 ```
 
 **Vantagens:**
-- Garante que as dependências necessárias sejam satisfeitas (os argumentos são sempre necessários na instanciação).
-- Como os campos podem ser `final` (imutáveis), tornam-se thread-safe, prevenindo mudanças de estado indesejadas.
+- As dependências obrigatórias podem ser expressas como parâmetros do construtor, ficando explícitas na criação do objeto. Se valores como `null` precisarem ser rejeitados, valide-os no construtor.
+- As dependências podem ser armazenadas em campos `final`, impedindo que sejam reatribuídas após a construção. Isso estabiliza as referências, mas `final`, por si só, não torna a classe nem suas dependências thread-safe.
 - No teste, basta passar objetos mock diretamente para o construtor, tornando o teste extremamente fácil.
 
 ### 2. Injeção por Setter (Setter Injection)
@@ -131,7 +131,7 @@ Para aplicações de pequena escala, os próprios desenvolvedores podem instanci
 
 É aí que entra o "Contêiner DI (Contêiner IoC)".
 
-O Contêiner DI é uma infraestrutura que gerencia automaticamente o "ciclo de vida completo" dos objetos (frequentemente chamados de Beans) em toda a aplicação, desde a criação, resolução de dependências, até a destruição.
+O contêiner DI gerencia a criação de objetos, a resolução de dependências e as tarefas de ciclo de vida que oferece. O alcance depende do contêiner e do escopo. Por exemplo, o Spring não executa automaticamente callbacks de destruição para beans Prototype; o código cliente deve liberar recursos quando necessário.
 
 ### Injeção Dinâmica (DI) e Ciclo de Vida no Spring Framework
 
@@ -154,7 +154,7 @@ public class OrderService {
 **Gerenciamento de Escopo:**
 O contêiner DI também gerencia a vida útil (escopo) dos objetos.
 - **Singleton (Padrão):** Cria uma única instância no contêiner, que é compartilhada por todas as solicitações. Eficiente em termos de memória.
-- **Prototype:** Uma nova instância é criada a cada vez que for injetada. Usada para objetos com estado (stateful).
+- **Prototype:** O contêiner cria uma nova instância a cada solicitação do bean. Porém, se ele for injetado diretamente em um singleton, isso ocorre apenas uma vez, quando o singleton é criado; chamadas posteriores não recebem automaticamente uma nova instância. Use esse escopo quando quem solicita precisar de uma instância nova a cada vez, inclusive para componentes com estado.
 - **Request / Session:** Em aplicações web, gerencia instâncias criadas e mantidas por solicitação HTTP ou sessão.
 
 ### Injeção de Dependência (DI) em Tempo de Compilação com Dagger

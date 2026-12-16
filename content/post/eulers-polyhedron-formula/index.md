@@ -11,6 +11,7 @@ tags:
   - "幾何学"
   - "オイラー"
   - "多面体"
+lastmod: "2026-12-13"
 ---
 
 ## はじめに：最も美しい数学の定理の一つ
@@ -20,6 +21,8 @@ tags:
 公式はたったこれだけです。
 
 $$V - E + F = 2$$
+
+連結で閉じた多面体曲面が球面と同相である場合（特に凸多面体）、$V-E+F=2$ です。
 
 ここで、それぞれのアルファベットは多面体の要素を表しています。
 - **$V$** (Vertices)：頂点の数
@@ -46,7 +49,7 @@ $$V - E + F = 2$$
 
 ## [オイラー](https://kenji.blog/p/euler/)の多面体定理の直感的な証明
 
-なぜ常に **$2$** になるのでしょうか？フランスの数学者[オーギュスタン＝ルイ・コーシー](https://kenji.blog/p/cauchy/)（Augustin-Louis Cauchy）による直感的な証明（1811年）を見てみましょう。この証明は、立体を「平面上の[グラフ](https://kenji.blog/p/tree-graph-data-structures-search-dfs-bfs-dijkstra/)」に変換するという画期的なアプローチをとります。
+なぜ常に **$2$** になるのでしょうか？フランスの数学者[オーギュスタン＝ルイ・コーシー](https://kenji.blog/p/cauchy/)による直感的な証明を見てみましょう。コーシーは1811年2月に発表し、論文は1813年に刊行されました。この証明は立体を平面グラフに変換します。
 
 ### ステップ1：立体を平面に押しつぶす
 
@@ -90,16 +93,7 @@ flowchart TD
 
 ## [デカルト](https://kenji.blog/p/descartes/)の秘密の手稿：もう一つの発見の物語
 
-実は、[オイラー](https://kenji.blog/p/euler/)がこの定理を発表する約1世紀前、フランスの哲学者であり数学者でもあった[ルネ・デカルト](/p/descartes/)（[René Descartes](https://kenji.blog/p/descartes/)）が、本質的に同じ定理に到達していました。
-[デカルト](https://kenji.blog/p/descartes/)は、多面体の頂点における「不足角」という概念に注目しました。
-一つの頂点に集まる面の角度の合計は、平面であれば $360^\circ$ になりますが、立体の頂点では必ず $360^\circ$ よりも小さくなります。この $360^\circ$ からの不足分を「不足角」と呼びます。
-
-[デカルト](https://kenji.blog/p/descartes/)は、「すべての頂点の不足角を足し合わせると、どんな多面体でも必ず $720^\circ$ になる」という驚くべき定理を発見しました。
-これを数式で表すと、次のようになります。
-
-$$ \sum (\text{不足角}) = 720^\circ $$
-
-この定理は、[オイラー](https://kenji.blog/p/euler/)の公式 $V - E + F = 2$ と数学的に全く等価です。しかしデカルトはこの発見を出版せず、暗号化された手稿の中に隠していました。彼の死後、その手稿はライプニッツによって解読されましたが、世間に広く知られることはありませんでした。そのため、この偉大な性質はオイラーによって再発見され、「[オイラー](https://kenji.blog/p/euler/)の公式」として歴史に名を刻むことになったのです。
+デカルトは、1623年ごろに書かれた未刊の手稿 *Progymnasmata de solidorum elementis* で、多面体の不足角を論じています。ライプニッツは1676年、クロード・クレルスリエが所蔵していた手稿からその一部を書き写しました。この著作は公刊されず、ライプニッツの遺稿から写本が見つかり、1860年に出版されました。凸多面体では不足角の総和は $720^\circ$ となり、$V-E+F=2$ と同値です。重要な先行成果ですが、手稿が暗号化されていた、あるいはライプニッツが解読したという説明は正確ではありません。
 
 ## トポロジー（位相幾何学）の誕生：「やわらかい幾何学」
 
@@ -114,6 +108,8 @@ $$ \sum (\text{不足角}) = 720^\circ $$
 実は、穴の数（種数：$g$）が増えるごとに、この値は変わっていきます。
 
 一般的な公式は次のように拡張されます。
+
+連結で閉じた向き付け可能な曲面の種数を $g$ とすると、そのオイラー標数は $2-2g$ です。
 
 $$V - E + F = 2 - 2g$$
 
@@ -140,6 +136,8 @@ flowchart LR
 
 $$ \chi = k_0 - k_1 + k_2 - k_3 + \dots + (-1)^n k_n $$
 
+有限なセル複体では、オイラー・ポアンカレの公式はセル数の交代和であり、ベッチ数の交代和にも等しくなります。
+
 ここで、$k_i$ は $i$ 次元の要素の数を表します。
 [ポアンカレ](https://kenji.blog/p/poincare/)は、この $\chi$ が、図形の「ベッチ数（Betti numbers）」と呼ばれる位相的普遍量と深く結びついていることを証明しました。
 ベッチ数 $b_i$ は、直感的には「 $i$ 次元の穴の数」を表します。
@@ -153,7 +151,7 @@ $$ \chi = b_0 - b_1 + b_2 - b_3 + \dots $$
 $V - E + F = 2$ というシンプルな式から始まったトポロジーの考え方は、現在では数学にとどまらず、さまざまな科学分野で応用されています。
 
 ### 1. フラーレン（ $C_{60}$ ）と化学
-炭素原子がサッカーボール状に結合した分子「フラーレン」。化学者たちは、[オイラー](https://kenji.blog/p/euler/)の定理を用いることで、「12個の五角形がなければ、閉じた球状の分子は作れない」という事実を理論的に証明しました。
+五角形と六角形だけで面ができ、各頂点に辺が3本集まる標準的なフラーレンかご分子では、オイラーの公式から五角形がちょうど12個と分かります。
 
 ### 2. ネットワーク理論と[グラフ理論](https://kenji.blog/p/graph-theory-dijkstra-a-star/)
 インターネットのルーティングや交通網の設計など、現代社会は「ネットワーク」で溢れています。これらのネットワークを平面に交差なく描けるかを判定する際にも、[オイラー](https://kenji.blog/p/euler/)の公式が基礎となっています。また、「[四色定理](https://kenji.blog/p/four-color-theorem/)」の証明にも不可欠です。
@@ -168,3 +166,10 @@ $V - E + F = 2$ というシンプルな式から始まったトポロジーの�
 小学生でも計算できる引き算と足し算の式が、プラトンの立体から始まり、コーヒーカップとドーナツをつなぎ、最先端のデータサイエンスにまで届いている。この事実こそが、数学という学問の最大の魅力です。
 
 私たちが普段目にする物の形がどのように変わろうとも、決して変わることのない「本質」が存在する。[オイラー](https://kenji.blog/p/euler/)の多面体定理は、そんな美しい真理を、300年以上の時を超えて私たちに語りかけています。
+
+## 参考資料
+
+- [Cauchy, *Recherches sur les polyèdres* (English translation; read in 1811, published in 1813)](https://www.steelpillow.com/polyhedra/StelFacet/Cauchy1813EngTrans.pdf)
+- [Stanford Encyclopedia of Philosophy, “Descartes’ Mathematics”](https://plato.stanford.edu/archives/fall2022/entries/descartes-mathematics/) and [Bibliothèque nationale de France manuscript record](https://catalogue.bnf.fr/ark:/12148/cb12067962d)
+- [Allen Hatcher, *Algebraic Topology*](https://fanye.scholars.harvard.edu/sites/g/files/omnuum10216/files/fanye/files/algebraic_topology_by_allen_hatcher.pdf)
+- [Max Planck Institute, Euler’s formula and fullerenes](https://www2.fkf.mpg.de/andersen/fullerene/euler.html)

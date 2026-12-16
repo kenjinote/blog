@@ -154,6 +154,8 @@ La fonction `np.linalg.eig` de NumPy renvoie des vecteurs propres normalisés (a
 
 L'une des applications les plus importantes des valeurs propres et des vecteurs propres est la **diagonalisation de matrice**. La diagonalisation est le processus de décomposition d'une matrice complexe $A$ à l'aide d'une matrice diagonale $D$ facilement calculable comme suit :
 
+La factorisation $A=PDP^{-1}$ n’est valable que si $A$ est diagonalisable, c’est-à-dire si une matrice $n\times n$ possède $n$ vecteurs propres linéairement indépendants.
+
 $$ A = P D P^{-1} $$
 
 Ici, $P$ est une matrice où les vecteurs propres sont disposés sous forme de vecteurs colonnes, et $D$ est une matrice diagonale avec les valeurs propres correspondantes sur sa diagonale.
@@ -208,19 +210,25 @@ flowchart TD
 
 À l'aube d'Internet, l'algorithme qui a propulsé le moteur de recherche de Google au premier rang mondial était le **PageRank**. Il représentait la structure des liens entre les pages web sous la forme d'une énorme matrice et modélisait mathématiquement l'idée selon laquelle "les pages liées depuis des pages importantes sont elles-mêmes importantes".
 
-Étonnamment, le "score d'importance" de chaque page web est précisément le **vecteur propre correspondant à la plus grande valeur propre de 1** pour cette matrice de liens géante (ou matrice de probabilité de transition). Le système initial de Google était un énorme moteur de calcul itératif dédié à la recherche du vecteur propre d'une matrice ayant des milliards de dimensions.
+Dans la formulation usuelle de PageRank, le résultat est la distribution stationnaire de la matrice de transition de Google, qui traite les nœuds sans lien sortant et inclut un amortissement (téléportation). Il ne se déduit pas simplement de la matrice brute des liens. Le vecteur PageRank est un vecteur propre probabiliste associé à la valeur propre 1 et peut être approché par itération.
 
 ### 3. Mécanique quantique et systèmes physiques
 
-Dans le monde de la physique, en particulier en mécanique quantique, les grandeurs physiques observables (telles que l'énergie et la quantité de mouvement) sont représentées par des "opérateurs hermitiens (matrices)". Et les valeurs de mesure possibles obtenues par observation sont les **valeurs propres** de cet opérateur, et l'état du système après la mesure devient le **vecteur propre** (état propre) correspondant.
+En mécanique quantique, les observables, comme l’énergie et la quantité de mouvement, sont représentés par des opérateurs hermitiens (auto-adjoints). Lors d’une mesure projective idéale d’une observable à spectre discret, les résultats possibles sont ses valeurs propres. En cas de dégénérescence, l’état après la mesure appartient au sous-espace propre correspondant et n’est pas nécessairement un vecteur propre unique. Certaines observables ont aussi un spectre continu.
 
 La célèbre équation de Schrödinger :
 
 $$ \hat{H}\psi = E\psi $$
 
-Cette équation n'est rien d'autre qu'un problème de valeurs propres pour le Hamiltonien $\hat{H}$ (l'opérateur d'énergie). Ici, $E$ est la valeur propre de l'énergie, et $\psi$ est la fonction d'onde (état propre).
+Il s’agit de l’équation de Schrödinger indépendante du temps, un problème de valeurs propres pour le Hamiltonien $\hat{H}$. Pour un état propre discret, $E$ est la valeur propre d’énergie et $\psi$ l’état correspondant. L’équation de Schrödinger complète comprend aussi des formes dépendant du temps qui ne se réduisent pas à ce problème de valeurs propres.
 
-Aussi, en physique classique, comme l'analyse vibratoire des ponts et des bâtiments, ou en acoustique, les valeurs propres sont indispensables pour représenter les "fréquences naturelles (fréquences de résonance)", tandis que les vecteurs propres représentent les "modes de vibration (formes de balancement)". Lors de la conception, une analyse des valeurs propres est effectuée pour s'assurer que les fréquences naturelles spécifiques ne correspondent pas aux fréquences des forces externes (comme le vent ou les tremblements de terre) pour empêcher une défaillance par résonance.
+Pour les vibrations libres non amorties d’une structure, on résout généralement un problème généralisé de valeurs propres tel que $K\phi=\omega^2M\phi$, où $K$ est la matrice de rigidité et $M$ la matrice de masse. Les valeurs propres sont les carrés des pulsations propres et les vecteurs propres décrivent les modes. L’évaluation des fréquences et de la résonance dépend aussi des unités, de l’amortissement et des forces excitatrices.
+
+## Portée et notes d’application
+
+L’existence et les propriétés des valeurs et vecteurs propres dépendent du choix d’un espace réel ou complexe. Une matrice est diagonalisable seulement si elle possède autant de vecteurs propres linéairement indépendants que sa dimension. La PCA utilise généralement la matrice de covariance symétrique des données centrées ; la standardisation dépend de l’échelle des variables. PageRank est la distribution stationnaire d’une matrice de transition probabiliste avec amortissement et traitement des nœuds pendants, et non la matrice brute des liens.
+
+Dans une mesure projective idéale à résultats discrets, les résultats possibles sont des valeurs propres ; en cas de dégénérescence, l’état après mesure appartient au sous-espace propre correspondant, sans être nécessairement un vecteur propre unique. Pour les vibrations structurelles libres non amorties, on résout généralement $K\phi=\omega^2 M\phi$ : les valeurs propres sont donc les carrés des pulsations propres. NumPy ne garantit pas l’ordre des valeurs ; associez chacune à la colonne de vecteur propre portant le même indice.
 
 ## Conclusion
 
@@ -230,3 +238,12 @@ Aussi, en physique classique, comme l'analyse vibratoire des ponts et des bâtim
 - **Valeur propre** : Le facteur d'échelle (importance, énergie, fréquence, etc.) représentant de combien cette direction est étirée ou rétrécie par la transformation.
 
 En gardant cette image intuitive à l'esprit, vous en viendrez à voir que l'algèbre linéaire n'est pas seulement une liste de règles de calcul, mais un langage extrêmement puissant pour décrire simplement notre monde complexe et découvrir ses structures cachées. Lors de l'apprentissage de mathématiques plus avancées ou d'algorithmes d'apprentissage automatique, ces concepts fondamentaux deviendront vos armes les plus fiables.
+
+## Références
+
+- [MIT OpenCourseWare: Diagonalization and powers of A](https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-22-diagonalization-and-powers-of-a/)
+- [NumPy: numpy.linalg.eig](https://numpy.org/doc/stable/reference/generated/numpy.linalg.eig.html)
+- [scikit-learn: PCA](https://scikit-learn.org/stable/modules/generated/sklearn.decomposition.PCA.html)
+- [Cornell: PageRank algorithm](https://pi.math.cornell.edu/~mec/Winter2009/RalucaRemus/Lecture3/lecture3.html)
+- [MIT OpenCourseWare: Frequencies and mode shapes](https://ocw.mit.edu/courses/res-2-002-finite-element-procedures-for-solids-and-structures-spring-2010/resources/lecture-12/)
+- [University of Glasgow: Introduction to Quantum Information](https://www.gla.ac.uk/media/Media_344957_smxx.pdf)

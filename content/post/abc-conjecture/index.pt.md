@@ -1,7 +1,7 @@
 ---
 title: "A Conjectura ABC e a IUT: uma prova reivindicada e um debate em aberto"
 date: "2026-09-14T13:00:00+09:00"
-lastmod: 2026-11-23
+lastmod: 2026-12-13
 slug: "abc-conjecture"
 image: "eyecatch.jpg"
 categories: ["mathematics", "science"]
@@ -36,11 +36,17 @@ Em um relatório de 2018, Peter Scholze e Jakob Stix argumentaram que existe uma
 
 Uma explicação cuidadosa distingue, portanto, três pontos: os artigos da IUT foram publicados na PRIMS; Mochizuki afirma que eles provam ABC; e a divergência dos matemáticos sobre o argumento central não foi resolvida. Não é adequado apresentar a conjectura ABC como um teorema amplamente estabelecido.
 
+## Um novo anúncio em dezembro de 2026
+
+Em 7 de dezembro de 2026, o matemático Levent Alpöge anunciou resultados em teoria dos números com um colaborador não identificado, incluindo uma forma da conjectura abc sobre corpos numéricos, com uso intenso do Claude. As provas seriam divulgadas depois. O arquivo anexo contém, porém, 41 arquivos Lean apenas com enunciados; as provas foram substituídas por `sorry`. A análise independente de Michael Rubinstein, da Universidade de Waterloo, explica que o arquivo não contém provas nem demonstra as alegações. O material disponível até esta revisão não permite afirmar que abc foi resolvida; o anúncio é separado da controvérsia sobre IUT.
+
 ## Relação com o Último Teorema de Fermat
 
 Se for verdadeira, a conjectura ABC implica o Último Teorema de Fermat: não há soluções inteiras positivas para $x^n+y^n=z^n$ quando $n\ge3$. Trata-se de uma consequência condicional, não de afirmar que o teorema de Fermat continua sem prova; Andrew Wiles e outros já o demonstraram.
 
 Suponha que existisse uma solução $x,y,z$ coprima dois a dois. Para todo inteiro positivo $k$, $(x^{nk},y^{nk},z^{nk})$ também seria um triplo de soma coprimo. Seu radical permaneceria constante, $\operatorname{rad}(x^{nk}y^{nk}z^{nk})=\operatorname{rad}(xyz)$, enquanto $z^{nk}$ cresceria sem limite. Assim, haveria infinitos triplos que violariam a cota ABC para qualquer $\varepsilon>0$ fixo, uma contradição.
+
+[Arquivo de enunciados Lean (Levent Alpöge)](https://alpo.ge/statements_only.tar.gz); [Análise independente (Michael O. Rubinstein, Universidade de Waterloo)](https://www.math.uwaterloo.ca/~mrubinst/alpoge_41_statements/)
 
 ## Referências
 

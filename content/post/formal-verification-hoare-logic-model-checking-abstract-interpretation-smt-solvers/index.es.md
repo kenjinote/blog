@@ -25,9 +25,10 @@ En sus *Notes on Structured Programming*, publicadas en 1970, el ganador del Pre
 > <strong>"Program testing can be used to show the presence of bugs, but never to show their absence!"</strong>
 > (¡Las pruebas de programas pueden usarse para mostrar la presencia de errores, pero nunca para mostrar su ausencia!)
 
+Las pruebas finitas pueden demostrar una propiedad para un dominio de entrada finito si se comprueban todos sus casos. Superar una muestra no exhaustiva no demuestra, en general, la corrección para todas las entradas.
+
 Consideremos una función pura elemental `f(x, y)` que recibe dos enteros con signo de 64 bits (`int64_t`). El número total de entradas posibles es:
 
-Las pruebas finitas pueden demostrar una propiedad para un dominio de entrada finito si se comprueban todos sus casos. Superar una muestra no exhaustiva no demuestra, en general, la corrección para todas las entradas.
 $$N_{\text{inputs}} = 2^{64} \times 2^{64} = 2^{128} \approx 3,4028 \times 10^{38}$$
 
 Incluso con una supercomputadora capaz de ejecutar <strong>mil millones ($10^9$) de pruebas por segundo</strong>, probar todas las combinaciones llevaría <strong>$1,08 \times 10^{22}$ años</strong>, ¡unas 780 mil millones de veces la edad del universo! Si añadimos memoria dinámica, red e intercalaciones (interleavings) no deterministas de hilos concurrentes, el espacio de ejecuciones puede ser no acotado o infinito, según el modelo y sus supuestos.
@@ -49,7 +50,7 @@ public static int binarySearch(int[] a, int key) {
 }
 ```
 
-Cuando `low + high` supera el máximo de un entero con signo de 32 bits ($2^{31} - 1 = 2.147.483.647$), la suma se desborda hacia un valor negativo en complemento a dos y lanza `ArrayIndexOutOfBoundsException`. [[informe original de Bloch (2006)]](https://research.google/blog/extra-extra-read-all-about-it-nearly-all-binary-searches-and-mergesorts-are-broken/)
+Cuando `low + high` supera el máximo de un entero con signo de 32 bits ($2^{31} - 1 = 2.147.483.647$), Java envuelve la suma y produce un valor negativo en complemento a dos; la suma en sí no lanza una excepción. Sin embargo, el `mid` negativo puede hacer que el acceso `a[mid]` lance `ArrayIndexOutOfBoundsException`. [[informe original de Bloch (2006)]](https://research.google/blog/extra-extra-read-all-about-it-nearly-all-binary-searches-and-mergesorts-are-broken/) ([Especificación del lenguaje Java, §4.2.2](https://docs.oracle.com/javase/specs/jls/se17/html/jls-4.html#jls-4.2.2))
 
 ### 1.2 El problema de la parada de Turing (1936) y el teorema de Rice (1953)
 
@@ -111,7 +112,7 @@ $$\begin{aligned}
 Para razonar sobre bucles se necesita un invariante y verificar su inicialización, conservación y la condición al salir; esto prueba solo corrección parcial. La corrección total requiere además una medida que disminuya en cada iteración según un orden bien fundado. En el ejemplo siguiente de Dafny, `decreases high - low` cumple esa función. Así se obtienen obligaciones de prueba, pero no una verificación totalmente automática de cualquier programa.
 ### Cálculo de la precondición más débil
 
-El cálculo de la precondición más débil (wp) transforma una postcondición $Q$ en el predicado más débil sobre el estado inicial que garantiza que el comando $C$ termina y satisface $Q$. Por ejemplo: $\mathrm{wp}(\mathrm{skip},Q)=Q$, $\mathrm{wp}(x:=E,Q)=Q[E/x]$ y $\mathrm{wp}(C_1;C_2,Q)=\mathrm{wp}(C_1,\mathrm{wp}(C_2,Q))$; para una bifurcación se conjugan las obligaciones de cada rama, condicionadas por su guarda. En los bucles, las condiciones de verificación cubren la inicialización y preservación del invariante y la condición de salida. La corrección total requiere además una medida que disminuya en un orden bien fundado. Estas obligaciones organizan la prueba, pero no automatizan por completo la verificación de programas arbitrarios. [Dijkstra, EWD 472](https://www.cs.utexas.edu/~EWD/transcriptions/EWD04xx/EWD472.html)
+El cálculo de la precondición más débil (wp) transforma una postcondición $Q$ en el predicado más débil sobre el estado inicial que garantiza que el comando $C$ termina y satisface $Q$.
 
 ### 2.2 Ejemplo: especificar la búsqueda binaria y examinar sus obligaciones de prueba en Dafny
 
@@ -151,14 +152,14 @@ En la **ejecución simbólica**, la herramienta usa entradas simbólicas. En cad
 
 ### 3.1 Estructuras de Kripke y lógica temporal LTL / CTL
 
-En 1981, <strong>Clarke</strong>, <strong>Emerson</strong> y <strong>Sifakis</strong> (Premio Turing 2007) crearon el <strong>Model Checking</strong>, mientras <strong>Leslie Lamport</strong> (Premio Turing 2013) desarrolló <strong>TLA+</strong>. El sistema se modela como una <strong>estructura de Kripke</strong> $M = (S, S_0, R, L)$ y sus propiedades se especifican en <strong>LTL</strong> o <strong>CTL</strong>:
+El model checking temporal surgió de trabajos independientes de Clarke y Emerson (1981) y de Queille y Sifakis (1982). Clarke, Emerson y Sifakis compartieron el Premio Turing de 2007 por sus aportaciones al desarrollo de esta técnica. Leslie Lamport desarrolló TLA+ y recibió el Premio Turing de 2013 por sus contribuciones a los sistemas distribuidos y concurrentes. El sistema suele representarse mediante un modelo finito de estados o una abstracción finita, y sus propiedades se expresan en LTL o CTL. Los resultados se limitan al modelo y a los supuestos codificados. ([Clarke and Lerda, 2007](https://www.cs.cmu.edu/~flerda/publications/clarke07model.pdf); [ACM award announcement](https://www.acm.org/binaries/content/assets/press_releases/turing-award-13b.pdf))
 
 1. <strong>Seguridad (Safety — «Nada malo ocurre jamás»)</strong>: Exclusión mutua:
    $$\text{LTL}: \quad \mathbf{G}\, \neg (\text{crit}_1 \land \text{crit}_2) \qquad \text{CTL}: \quad \mathbf{AG}\, \neg (\text{crit}_1 \land \text{crit}_2)$$
 2. <strong>Vivacidad (Liveness — «Algo bueno acaba ocurriendo siempre»)</strong>: Ausencia de inanición:
    $$\text{LTL}: \quad \mathbf{G}\, (\text{req}_1 \implies \mathbf{F}\, \text{crit}_1) \qquad \text{CTL}: \quad \mathbf{AG}\, (\text{req}_1 \implies \mathbf{AF}\, \text{crit}_1)$$
 
-Esta fórmula expresa un requisito de progreso, pero por sí sola no garantiza que la implementación avance. Si el progreso depende de la planificación, hay que indicar las hipótesis de equidad para las acciones pertinentes; sin ellas, el modelo puede permitir que un proceso habilitado se posponga indefinidamente.
+Esta fórmula de vivacidad expresa un requisito de progreso dentro del modelo, pero no garantiza por sí sola que la implementación avance. Si el progreso depende del planificador, hay que indicar en el modelo los supuestos de equidad pertinentes; de lo contrario, una ejecución puede posponer indefinidamente un proceso habilitado.
 
 ### 3.2 Autómatas de Büchi, BDDs, IC3 y el éxito de TLA+ en AWS
 
@@ -183,7 +184,7 @@ La **verificación acotada de modelos (BMC)** despliega la relación de transici
 
 ### 4.1 4 de junio de 1996: El fallo del Ariane 5 Flight 501
 
-Según la comisión investigadora, la nave perdió la información de guiado y actitud unos 37 segundos después del encendido del motor principal (unos 30 segundos tras el despegue) y se desintegró por fuerzas aerodinámicas en H0+39. También se perdieron los cuatro satélites Cluster. El SRI de reserva falló en H0+36,7 segundos; unos 50 milisegundos después, falló por la misma causa el SRI activo. El ordenador de a bordo interpretó como datos de vuelo la información de diagnóstico que este transmitió y ordenó grandes movimientos de las toberas.
+Según la comisión investigadora, la nave perdió la información de guiado y actitud unos 37 segundos después del encendido del motor principal (unos 30 segundos tras el despegue) y se desintegró por fuerzas aerodinámicas en H0+39 segundos. También se perdieron los cuatro satélites Cluster. El SRI de reserva falló en H0+36,7 segundos; unos 50 milisegundos después, falló por la misma causa el SRI activo. El ordenador de a bordo interpretó como datos de vuelo la información de diagnóstico que este transmitió y ordenó grandes movimientos de las toberas.
 
 La secuencia y las conclusiones técnicas constan en el <a href="https://esamultimedia.esa.int/docs/esa-x-1819eng.pdf">informe original de la comisión investigadora de Ariane 501 (PDF en inglés)</a>. Según el informe, un módulo Ada de alineación heredado del Ariane 4 siguió activo unos 40 segundos después del despegue por un requisito anterior. Al convertir BH, un valor relacionado con la velocidad horizontal, de coma flotante de 64 bits a entero con signo de 16 bits, se superó el rango representable. Como la conversión no estaba protegida frente a un Operand Error, este provocó una excepción de software que detuvo el SRI.
 
@@ -233,8 +234,6 @@ El análisis estático suele aproximar por exceso los estados alcanzables y pued
 
 En el análisis de bucles se iteran estados abstractos para aproximar un punto fijo. El <strong>operador widening (∇)</strong> acelera la convergencia extrapolando las secuencias crecientes y permite alcanzar en un número finito de pasos un postpunto fijo seguro. El narrowing puede mejorar la precisión, pero el resultado depende de los operadores y del orden de iteración, y en general no es el menor punto fijo abstracto. [Artículo original de Cousot y Cousot (1977)](https://www.di.ens.fr/~cousot/COUSOTpapers/publications.www/CousotCousot-POPL-77-ACM-p238--252-1977.pdf)
 
-También difieren los costes: el cierre estándar de una matriz de cotas diferenciales (DBM) para octágonos cuesta $O(n^3)$ con restricciones racionales/reales; el tratamiento entero de alta precisión puede llegar a $O(n^4)$ en el peor caso; las operaciones con poliedros convexos presentan complejidad exponencial en el peor caso respecto de la dimensión. El coste práctico depende de la representación y de la operación.
-
 ## 5. Pilar 4: Demostradores interactivos de teoremas (Coq / Lean 4 / Isabelle) y comparativa global
 
 El principio de Curry-Howard se aplica directamente a sistemas de tipos dependientes como Coq/Rocq y Lean 4: las proposiciones corresponden a tipos y las pruebas a términos. Isabelle/HOL, en cambio, sigue una arquitectura de inferencia de estilo LCF. Los casos de CompCert y seL4 que siguen muestran propiedades demostradas dentro de especificaciones formalizadas.
@@ -251,7 +250,5 @@ El lenguaje central de Coq/Rocq es el <strong>Calculus of Inductive Construction
 | <strong>4. Prueba interactiva de teoremas</strong> | Coq/Rocq y Lean 4: Curry-Howard / teoría de tipos dependientes<br>Isabelle/HOL: lógica de orden superior (HOL) / inferencia de estilo LCF | <strong>Coq (Rocq)</strong>, <strong>Lean 4</strong>, <strong>Isabelle/HOL</strong>, <strong>Agda</strong>, <strong>F&#42;</strong> | Coq/Rocq y Lean comprueban términos con núcleos pequeños; Isabelle/HOL usa reglas de inferencia de confianza al estilo LCF | CompCert, propiedades verificadas de seL4 y la <a href="https://project-everest.github.io/record/">capa de registros TLS 1.3 (Project Everest)</a> | Garantiza propiedades especificadas bajo supuestos; requiere un alto esfuerzo de prueba. |
 
 Los modelos de lenguaje pueden proponer código, invariantes y estrategias de prueba, pero sus resultados pueden contener errores. Las herramientas de verificación comprueban solo la propiedad formalizada bajo los supuestos indicados; la ayuda de IA no sustituye la revisión de la especificación, los supuestos y la base de confianza.
-
-La verificación inicial de corrección funcional de seL4 requirió unos 20 años-persona de trabajo de prueba; el proyecto cifra en unos 25 años-persona el total de diseño, documentación, implementación y verificación. Son datos de ese proyecto, no una estimación general del esfuerzo. [Estadísticas de verificación de seL4](https://trustworthy.systems/projects/OLD/l4.verified/numbers)
 
 La prueba inicial de corrección funcional de seL4 requirió unas 20 personas-año; esta cifra incluye investigación y el desarrollo de marcos, herramientas de prueba, automatización y bibliotecas. El equipo de seL4 informó de unas 25 personas-año para el proyecto completo, incluido el diseño, la documentación, la implementación y la verificación. Son cifras históricas del proyecto, no una estimación general. [Artículo original de seL4 de 2009](https://trustworthy.systems/publications/nicta_full_text/3783.pdf), [estadísticas de la prueba](https://trustworthy.systems/projects/OLD/l4.verified/numbers)

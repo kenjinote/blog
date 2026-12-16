@@ -1,0 +1,495 @@
+{
+  "version": 1,
+  "article": "post/network-vpn",
+  "reviewer": "Codex (AI)",
+  "reviewedAt": "2026-12-13",
+  "source": "post/network-vpn/index.md",
+  "sourceHash": "08cf01653d8e43ab51fc578cdd55ba74bf8237adb3e5db4a7f9a3befa8d3eb36",
+  "translations": [
+    "en",
+    "ar",
+    "de",
+    "es",
+    "fr",
+    "hi",
+    "id",
+    "ko",
+    "pt",
+    "ru",
+    "zh-cn",
+    "zh-tw"
+  ],
+  "reviews": {
+    "post/network-vpn/index.en.md": {
+      "source": "post/network-vpn/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "08cf01653d8e43ab51fc578cdd55ba74bf8237adb3e5db4a7f9a3befa8d3eb36",
+      "translationHash": "2980d9683d0810628f9351dd2ed53e770651ab1456b1e2228d10d7cd9a1de616",
+      "reviewKind": "ai",
+      "summary": "Read the complete en edition and compared its meaning, VPN terminology, protocol descriptions, security caveats, diagram, and references with the Japanese source. Corrected overclaims about public Wi-Fi interception, tunnel visibility, encapsulation and traffic metadata, VPN-provider visibility, protocol rankings, dedicated-line costs, and VPN as a standalone security measure; added matched authoritative references.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translation with the revised Japanese source. Clarified that HTTPS commonly encrypts web content on public Wi-Fi; a VPN protects a link to its server rather than making all traffic invisible; the VPN provider and network observers may see relevant endpoints or metadata; and VPNs do not replace endpoint security or access controls."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the localized terms and distinctions for VPN, tunnel, encapsulation, encryption, HTTPS, IPsec, OpenVPN, WireGuard, remote access, site-to-site networking, metadata, MFA, least privilege, and network segmentation."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations, numerical performance claims, or calculations are present in the source or translation."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code samples are present. Checked the Mermaid network diagram source and labels against the corrected explanation; it was not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added and checked localized links to FTC public-Wi-Fi guidance, the CISA guide on VPN limitations, and the WireGuard protocol documentation. No internal article links are used."
+        }
+      },
+      "limitations": [
+        "AI-only review; no native-language editor or network-security specialist independently confirmed idiom or technical interpretation.",
+        "Diagram checked as Mermaid source but not rendered; code examples are absent.",
+        "External references were checked against the reviewed passages, but no carrier/provider-specific VPN configuration or threat model was audited.",
+        "Production multilingual build, publication, and post-publication page verification remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/network-vpn/index.ar.md": {
+      "source": "post/network-vpn/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "08cf01653d8e43ab51fc578cdd55ba74bf8237adb3e5db4a7f9a3befa8d3eb36",
+      "translationHash": "c9f6c39dc0c4140acde43c6fe26df97b9a6530b4302e9045eddac1fe32473e8c",
+      "reviewKind": "ai",
+      "summary": "Read the complete ar edition and compared its meaning, VPN terminology, protocol descriptions, security caveats, diagram, and references with the Japanese source. Corrected overclaims about public Wi-Fi interception, tunnel visibility, encapsulation and traffic metadata, VPN-provider visibility, protocol rankings, dedicated-line costs, and VPN as a standalone security measure; added matched authoritative references.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translation with the revised Japanese source. Clarified that HTTPS commonly encrypts web content on public Wi-Fi; a VPN protects a link to its server rather than making all traffic invisible; the VPN provider and network observers may see relevant endpoints or metadata; and VPNs do not replace endpoint security or access controls."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the localized terms and distinctions for VPN, tunnel, encapsulation, encryption, HTTPS, IPsec, OpenVPN, WireGuard, remote access, site-to-site networking, metadata, MFA, least privilege, and network segmentation."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations, numerical performance claims, or calculations are present in the source or translation."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code samples are present. Checked the Mermaid network diagram source and labels against the corrected explanation; it was not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added and checked localized links to FTC public-Wi-Fi guidance, the CISA guide on VPN limitations, and the WireGuard protocol documentation. No internal article links are used."
+        }
+      },
+      "limitations": [
+        "AI-only review; no native-language editor or network-security specialist independently confirmed idiom or technical interpretation.",
+        "Diagram checked as Mermaid source but not rendered; code examples are absent.",
+        "External references were checked against the reviewed passages, but no carrier/provider-specific VPN configuration or threat model was audited.",
+        "Production multilingual build, publication, and post-publication page verification remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/network-vpn/index.de.md": {
+      "source": "post/network-vpn/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "08cf01653d8e43ab51fc578cdd55ba74bf8237adb3e5db4a7f9a3befa8d3eb36",
+      "translationHash": "cc1d1afcc869c540a188edd3af306e57fbcea4083ea8a550c524e41ecdd6dd0b",
+      "reviewKind": "ai",
+      "summary": "Read the complete de edition and compared its meaning, VPN terminology, protocol descriptions, security caveats, diagram, and references with the Japanese source. Corrected overclaims about public Wi-Fi interception, tunnel visibility, encapsulation and traffic metadata, VPN-provider visibility, protocol rankings, dedicated-line costs, and VPN as a standalone security measure; added matched authoritative references.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translation with the revised Japanese source. Clarified that HTTPS commonly encrypts web content on public Wi-Fi; a VPN protects a link to its server rather than making all traffic invisible; the VPN provider and network observers may see relevant endpoints or metadata; and VPNs do not replace endpoint security or access controls."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the localized terms and distinctions for VPN, tunnel, encapsulation, encryption, HTTPS, IPsec, OpenVPN, WireGuard, remote access, site-to-site networking, metadata, MFA, least privilege, and network segmentation."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations, numerical performance claims, or calculations are present in the source or translation."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code samples are present. Checked the Mermaid network diagram source and labels against the corrected explanation; it was not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added and checked localized links to FTC public-Wi-Fi guidance, the CISA guide on VPN limitations, and the WireGuard protocol documentation. No internal article links are used."
+        }
+      },
+      "limitations": [
+        "AI-only review; no native-language editor or network-security specialist independently confirmed idiom or technical interpretation.",
+        "Diagram checked as Mermaid source but not rendered; code examples are absent.",
+        "External references were checked against the reviewed passages, but no carrier/provider-specific VPN configuration or threat model was audited.",
+        "Production multilingual build, publication, and post-publication page verification remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/network-vpn/index.es.md": {
+      "source": "post/network-vpn/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "08cf01653d8e43ab51fc578cdd55ba74bf8237adb3e5db4a7f9a3befa8d3eb36",
+      "translationHash": "8d3dc46445d536c1d4f50ecac49a97c195a8a6f35208da930d5d80d382ce175e",
+      "reviewKind": "ai",
+      "summary": "Read the complete es edition and compared its meaning, VPN terminology, protocol descriptions, security caveats, diagram, and references with the Japanese source. Corrected overclaims about public Wi-Fi interception, tunnel visibility, encapsulation and traffic metadata, VPN-provider visibility, protocol rankings, dedicated-line costs, and VPN as a standalone security measure; added matched authoritative references.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translation with the revised Japanese source. Clarified that HTTPS commonly encrypts web content on public Wi-Fi; a VPN protects a link to its server rather than making all traffic invisible; the VPN provider and network observers may see relevant endpoints or metadata; and VPNs do not replace endpoint security or access controls."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the localized terms and distinctions for VPN, tunnel, encapsulation, encryption, HTTPS, IPsec, OpenVPN, WireGuard, remote access, site-to-site networking, metadata, MFA, least privilege, and network segmentation."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations, numerical performance claims, or calculations are present in the source or translation."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code samples are present. Checked the Mermaid network diagram source and labels against the corrected explanation; it was not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added and checked localized links to FTC public-Wi-Fi guidance, the CISA guide on VPN limitations, and the WireGuard protocol documentation. No internal article links are used."
+        }
+      },
+      "limitations": [
+        "AI-only review; no native-language editor or network-security specialist independently confirmed idiom or technical interpretation.",
+        "Diagram checked as Mermaid source but not rendered; code examples are absent.",
+        "External references were checked against the reviewed passages, but no carrier/provider-specific VPN configuration or threat model was audited.",
+        "Production multilingual build, publication, and post-publication page verification remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/network-vpn/index.fr.md": {
+      "source": "post/network-vpn/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "08cf01653d8e43ab51fc578cdd55ba74bf8237adb3e5db4a7f9a3befa8d3eb36",
+      "translationHash": "53d66b4dc8ba2e7808a73df493407b43258a63471864fded24448cf05dc453dd",
+      "reviewKind": "ai",
+      "summary": "Read the complete fr edition and compared its meaning, VPN terminology, protocol descriptions, security caveats, diagram, and references with the Japanese source. Corrected overclaims about public Wi-Fi interception, tunnel visibility, encapsulation and traffic metadata, VPN-provider visibility, protocol rankings, dedicated-line costs, and VPN as a standalone security measure; added matched authoritative references.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translation with the revised Japanese source. Clarified that HTTPS commonly encrypts web content on public Wi-Fi; a VPN protects a link to its server rather than making all traffic invisible; the VPN provider and network observers may see relevant endpoints or metadata; and VPNs do not replace endpoint security or access controls."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the localized terms and distinctions for VPN, tunnel, encapsulation, encryption, HTTPS, IPsec, OpenVPN, WireGuard, remote access, site-to-site networking, metadata, MFA, least privilege, and network segmentation."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations, numerical performance claims, or calculations are present in the source or translation."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code samples are present. Checked the Mermaid network diagram source and labels against the corrected explanation; it was not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added and checked localized links to FTC public-Wi-Fi guidance, the CISA guide on VPN limitations, and the WireGuard protocol documentation. No internal article links are used."
+        }
+      },
+      "limitations": [
+        "AI-only review; no native-language editor or network-security specialist independently confirmed idiom or technical interpretation.",
+        "Diagram checked as Mermaid source but not rendered; code examples are absent.",
+        "External references were checked against the reviewed passages, but no carrier/provider-specific VPN configuration or threat model was audited.",
+        "Production multilingual build, publication, and post-publication page verification remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/network-vpn/index.hi.md": {
+      "source": "post/network-vpn/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "08cf01653d8e43ab51fc578cdd55ba74bf8237adb3e5db4a7f9a3befa8d3eb36",
+      "translationHash": "2040182fecbab10874dee63abb452cf68b389c9ba190b683f26ede9bfcae7027",
+      "reviewKind": "ai",
+      "summary": "Read the complete hi edition and compared its meaning, VPN terminology, protocol descriptions, security caveats, diagram, and references with the Japanese source. Corrected overclaims about public Wi-Fi interception, tunnel visibility, encapsulation and traffic metadata, VPN-provider visibility, protocol rankings, dedicated-line costs, and VPN as a standalone security measure; added matched authoritative references.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translation with the revised Japanese source. Clarified that HTTPS commonly encrypts web content on public Wi-Fi; a VPN protects a link to its server rather than making all traffic invisible; the VPN provider and network observers may see relevant endpoints or metadata; and VPNs do not replace endpoint security or access controls."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the localized terms and distinctions for VPN, tunnel, encapsulation, encryption, HTTPS, IPsec, OpenVPN, WireGuard, remote access, site-to-site networking, metadata, MFA, least privilege, and network segmentation."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations, numerical performance claims, or calculations are present in the source or translation."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code samples are present. Checked the Mermaid network diagram source and labels against the corrected explanation; it was not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added and checked localized links to FTC public-Wi-Fi guidance, the CISA guide on VPN limitations, and the WireGuard protocol documentation. No internal article links are used."
+        }
+      },
+      "limitations": [
+        "AI-only review; no native-language editor or network-security specialist independently confirmed idiom or technical interpretation.",
+        "Diagram checked as Mermaid source but not rendered; code examples are absent.",
+        "External references were checked against the reviewed passages, but no carrier/provider-specific VPN configuration or threat model was audited.",
+        "Production multilingual build, publication, and post-publication page verification remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/network-vpn/index.id.md": {
+      "source": "post/network-vpn/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "08cf01653d8e43ab51fc578cdd55ba74bf8237adb3e5db4a7f9a3befa8d3eb36",
+      "translationHash": "f90adcbcf3b6f7ae115820a1d1b764c7a0299106750c6305deaae37548a7a35c",
+      "reviewKind": "ai",
+      "summary": "Read the complete id edition and compared its meaning, VPN terminology, protocol descriptions, security caveats, diagram, and references with the Japanese source. Corrected overclaims about public Wi-Fi interception, tunnel visibility, encapsulation and traffic metadata, VPN-provider visibility, protocol rankings, dedicated-line costs, and VPN as a standalone security measure; added matched authoritative references.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translation with the revised Japanese source. Clarified that HTTPS commonly encrypts web content on public Wi-Fi; a VPN protects a link to its server rather than making all traffic invisible; the VPN provider and network observers may see relevant endpoints or metadata; and VPNs do not replace endpoint security or access controls."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the localized terms and distinctions for VPN, tunnel, encapsulation, encryption, HTTPS, IPsec, OpenVPN, WireGuard, remote access, site-to-site networking, metadata, MFA, least privilege, and network segmentation."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations, numerical performance claims, or calculations are present in the source or translation."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code samples are present. Checked the Mermaid network diagram source and labels against the corrected explanation; it was not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added and checked localized links to FTC public-Wi-Fi guidance, the CISA guide on VPN limitations, and the WireGuard protocol documentation. No internal article links are used."
+        }
+      },
+      "limitations": [
+        "AI-only review; no native-language editor or network-security specialist independently confirmed idiom or technical interpretation.",
+        "Diagram checked as Mermaid source but not rendered; code examples are absent.",
+        "External references were checked against the reviewed passages, but no carrier/provider-specific VPN configuration or threat model was audited.",
+        "Production multilingual build, publication, and post-publication page verification remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/network-vpn/index.ko.md": {
+      "source": "post/network-vpn/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "08cf01653d8e43ab51fc578cdd55ba74bf8237adb3e5db4a7f9a3befa8d3eb36",
+      "translationHash": "30770725ac0ec493534309802dc6fe6f5a401308492f926815ff09bb905d8a24",
+      "reviewKind": "ai",
+      "summary": "Read the complete ko edition and compared its meaning, VPN terminology, protocol descriptions, security caveats, diagram, and references with the Japanese source. Corrected overclaims about public Wi-Fi interception, tunnel visibility, encapsulation and traffic metadata, VPN-provider visibility, protocol rankings, dedicated-line costs, and VPN as a standalone security measure; added matched authoritative references.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translation with the revised Japanese source. Clarified that HTTPS commonly encrypts web content on public Wi-Fi; a VPN protects a link to its server rather than making all traffic invisible; the VPN provider and network observers may see relevant endpoints or metadata; and VPNs do not replace endpoint security or access controls."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the localized terms and distinctions for VPN, tunnel, encapsulation, encryption, HTTPS, IPsec, OpenVPN, WireGuard, remote access, site-to-site networking, metadata, MFA, least privilege, and network segmentation."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations, numerical performance claims, or calculations are present in the source or translation."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code samples are present. Checked the Mermaid network diagram source and labels against the corrected explanation; it was not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added and checked localized links to FTC public-Wi-Fi guidance, the CISA guide on VPN limitations, and the WireGuard protocol documentation. No internal article links are used."
+        }
+      },
+      "limitations": [
+        "AI-only review; no native-language editor or network-security specialist independently confirmed idiom or technical interpretation.",
+        "Diagram checked as Mermaid source but not rendered; code examples are absent.",
+        "External references were checked against the reviewed passages, but no carrier/provider-specific VPN configuration or threat model was audited.",
+        "Production multilingual build, publication, and post-publication page verification remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/network-vpn/index.pt.md": {
+      "source": "post/network-vpn/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "08cf01653d8e43ab51fc578cdd55ba74bf8237adb3e5db4a7f9a3befa8d3eb36",
+      "translationHash": "45b3dded16259d6e54dcbcdea5c5d7bae0dd0eda45e07f24c718e3d1ee0f4f9f",
+      "reviewKind": "ai",
+      "summary": "Read the complete pt edition and compared its meaning, VPN terminology, protocol descriptions, security caveats, diagram, and references with the Japanese source. Corrected overclaims about public Wi-Fi interception, tunnel visibility, encapsulation and traffic metadata, VPN-provider visibility, protocol rankings, dedicated-line costs, and VPN as a standalone security measure; added matched authoritative references.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translation with the revised Japanese source. Clarified that HTTPS commonly encrypts web content on public Wi-Fi; a VPN protects a link to its server rather than making all traffic invisible; the VPN provider and network observers may see relevant endpoints or metadata; and VPNs do not replace endpoint security or access controls."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the localized terms and distinctions for VPN, tunnel, encapsulation, encryption, HTTPS, IPsec, OpenVPN, WireGuard, remote access, site-to-site networking, metadata, MFA, least privilege, and network segmentation."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations, numerical performance claims, or calculations are present in the source or translation."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code samples are present. Checked the Mermaid network diagram source and labels against the corrected explanation; it was not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added and checked localized links to FTC public-Wi-Fi guidance, the CISA guide on VPN limitations, and the WireGuard protocol documentation. No internal article links are used."
+        }
+      },
+      "limitations": [
+        "AI-only review; no native-language editor or network-security specialist independently confirmed idiom or technical interpretation.",
+        "Diagram checked as Mermaid source but not rendered; code examples are absent.",
+        "External references were checked against the reviewed passages, but no carrier/provider-specific VPN configuration or threat model was audited.",
+        "Production multilingual build, publication, and post-publication page verification remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/network-vpn/index.ru.md": {
+      "source": "post/network-vpn/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "08cf01653d8e43ab51fc578cdd55ba74bf8237adb3e5db4a7f9a3befa8d3eb36",
+      "translationHash": "c2e5c8951ea159e30588bce0e0e27e73b7a4404a2573ea14a993ead666f4638f",
+      "reviewKind": "ai",
+      "summary": "Read the complete ru edition and compared its meaning, VPN terminology, protocol descriptions, security caveats, diagram, and references with the Japanese source. Corrected overclaims about public Wi-Fi interception, tunnel visibility, encapsulation and traffic metadata, VPN-provider visibility, protocol rankings, dedicated-line costs, and VPN as a standalone security measure; added matched authoritative references.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translation with the revised Japanese source. Clarified that HTTPS commonly encrypts web content on public Wi-Fi; a VPN protects a link to its server rather than making all traffic invisible; the VPN provider and network observers may see relevant endpoints or metadata; and VPNs do not replace endpoint security or access controls."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the localized terms and distinctions for VPN, tunnel, encapsulation, encryption, HTTPS, IPsec, OpenVPN, WireGuard, remote access, site-to-site networking, metadata, MFA, least privilege, and network segmentation."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations, numerical performance claims, or calculations are present in the source or translation."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code samples are present. Checked the Mermaid network diagram source and labels against the corrected explanation; it was not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added and checked localized links to FTC public-Wi-Fi guidance, the CISA guide on VPN limitations, and the WireGuard protocol documentation. No internal article links are used."
+        }
+      },
+      "limitations": [
+        "AI-only review; no native-language editor or network-security specialist independently confirmed idiom or technical interpretation.",
+        "Diagram checked as Mermaid source but not rendered; code examples are absent.",
+        "External references were checked against the reviewed passages, but no carrier/provider-specific VPN configuration or threat model was audited.",
+        "Production multilingual build, publication, and post-publication page verification remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/network-vpn/index.zh-cn.md": {
+      "source": "post/network-vpn/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "08cf01653d8e43ab51fc578cdd55ba74bf8237adb3e5db4a7f9a3befa8d3eb36",
+      "translationHash": "e7de229352edb5dbd273b5de08200320bfd9aeb4a946b44588ae1223b096c2e4",
+      "reviewKind": "ai",
+      "summary": "Read the complete zh-cn edition and compared its meaning, VPN terminology, protocol descriptions, security caveats, diagram, and references with the Japanese source. Corrected overclaims about public Wi-Fi interception, tunnel visibility, encapsulation and traffic metadata, VPN-provider visibility, protocol rankings, dedicated-line costs, and VPN as a standalone security measure; added matched authoritative references.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translation with the revised Japanese source. Clarified that HTTPS commonly encrypts web content on public Wi-Fi; a VPN protects a link to its server rather than making all traffic invisible; the VPN provider and network observers may see relevant endpoints or metadata; and VPNs do not replace endpoint security or access controls."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the localized terms and distinctions for VPN, tunnel, encapsulation, encryption, HTTPS, IPsec, OpenVPN, WireGuard, remote access, site-to-site networking, metadata, MFA, least privilege, and network segmentation."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations, numerical performance claims, or calculations are present in the source or translation."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code samples are present. Checked the Mermaid network diagram source and labels against the corrected explanation; it was not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added and checked localized links to FTC public-Wi-Fi guidance, the CISA guide on VPN limitations, and the WireGuard protocol documentation. No internal article links are used."
+        }
+      },
+      "limitations": [
+        "AI-only review; no native-language editor or network-security specialist independently confirmed idiom or technical interpretation.",
+        "Diagram checked as Mermaid source but not rendered; code examples are absent.",
+        "External references were checked against the reviewed passages, but no carrier/provider-specific VPN configuration or threat model was audited.",
+        "Production multilingual build, publication, and post-publication page verification remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/network-vpn/index.zh-tw.md": {
+      "source": "post/network-vpn/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "08cf01653d8e43ab51fc578cdd55ba74bf8237adb3e5db4a7f9a3befa8d3eb36",
+      "translationHash": "3f87345e2d8cefc2088daf6057d059e6c58361012c6da28f0f5cf805845bfb83",
+      "reviewKind": "ai",
+      "summary": "Read the complete zh-tw edition and compared its meaning, VPN terminology, protocol descriptions, security caveats, diagram, and references with the Japanese source. Corrected overclaims about public Wi-Fi interception, tunnel visibility, encapsulation and traffic metadata, VPN-provider visibility, protocol rankings, dedicated-line costs, and VPN as a standalone security measure; added matched authoritative references.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translation with the revised Japanese source. Clarified that HTTPS commonly encrypts web content on public Wi-Fi; a VPN protects a link to its server rather than making all traffic invisible; the VPN provider and network observers may see relevant endpoints or metadata; and VPNs do not replace endpoint security or access controls."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the localized terms and distinctions for VPN, tunnel, encapsulation, encryption, HTTPS, IPsec, OpenVPN, WireGuard, remote access, site-to-site networking, metadata, MFA, least privilege, and network segmentation."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations, numerical performance claims, or calculations are present in the source or translation."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code samples are present. Checked the Mermaid network diagram source and labels against the corrected explanation; it was not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added and checked localized links to FTC public-Wi-Fi guidance, the CISA guide on VPN limitations, and the WireGuard protocol documentation. No internal article links are used."
+        }
+      },
+      "limitations": [
+        "AI-only review; no native-language editor or network-security specialist independently confirmed idiom or technical interpretation.",
+        "Diagram checked as Mermaid source but not rendered; code examples are absent.",
+        "External references were checked against the reviewed passages, but no carrier/provider-specific VPN configuration or threat model was audited.",
+        "Production multilingual build, publication, and post-publication page verification remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    }
+  },
+  "build": {
+    "date": "2026-12-16",
+    "reviewer": "Codex (AI)",
+    "reviewKind": "ai",
+    "command": "hugo --contentDir <temporary content directory containing these five reviewed article bundles> --destination <temporary output> --minify --disableKinds home,section,taxonomy,term,RSS,sitemap,robotsTXT",
+    "hugoVersion": "hugo v0.139.0-dacef0df92a9a20072b4eaa42003e1a63ace8f41+extended windows/amd64 BuildDate=2024-11-18T16:17:45Z VendorInfo=gohugoio",
+    "result": "success",
+    "generatedLocalizedArticlePages": 13,
+    "staticHtmlChecks": "All 13 pages passed language, canonical, 14 unique hreflang and target, image-alt, duplicate-ID, and replacement-character checks.",
+    "evidence": "docs/translation-review/post/network-vpn/render-2026-12-16.json",
+    "limitations": [
+      "This isolated article-slice build does not validate the complete production site, JavaScript behavior, visual rendering, accessibility with assistive technology, publication, or live pages.",
+      "Portuguese theme translation warnings, if emitted by Hugo, are unrelated theme UI strings and were not validated here."
+    ]
+  }
+}

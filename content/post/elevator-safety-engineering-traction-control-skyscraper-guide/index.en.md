@@ -1,6 +1,6 @@
 ---
-title: "How Elevators Safely Transport Humanity: The Machines and Controls that Enabled Vertical Cities—Counterweights, Traction Hoists, Safety Gears, Group Dispatch AI, and Ultra-High-Speed Aerodynamics"
-description: "Why do elevators never plummet even if hoist ropes sever? From Elisha Otis's death-defying 1853 demonstration and Euler's belt friction mechanics to centrifugal speed governors, progressive wedge safeties, group supervisory AI, and 75 km/h aerodynamic atmospheric control, explore the definitive engineering marvels underpinning modern skyscrapers."
+title: "Elevator Safety and How It Works: Traction, Braking, Dispatch, and High-Speed Travel"
+description: "From Otis’s 1854 safety-device demonstration to counterweights, braking, overspeed protection, group dispatch, and high-speed operation: how elevators work and where designs differ."
 date: 2026-10-12T00:00:00+09:00
 image: "eyecatch.jpg"
 slug: "elevator-safety-engineering-traction-control-skyscraper-guide"
@@ -18,33 +18,29 @@ tags:
 math: true
 ---
 
-## Introduction: The Machine that Liberated Humanity Vertically
+## Introduction: How elevators manage risk
 
-Every morning in office towers and high-rise residences around the globe, billions of people press a call button, step inside when the doors slide open, and surrender themselves without a second thought. For several dozen seconds, while casually glancing at their smartphones inside an enclosed metal cab, they defy gravity, transported hundreds of meters into the sky.
+Elevators rely on multiple mechanical, electrical, and control functions, together with inspection and maintenance, to manage risk. Car construction and ventilation vary by equipment and installation.
 
-In everyday modern life, there is virtually no other machine to which humans entrust their physical existence with such unconditional faith. Almost nobody contemplates the nightmare of the floor dropping out from beneath their feet or every supporting cable snapping in unison. This unshakeable peace of mind exists because modern civilization views the elevator as an **"unfailable vessel that never drops."**
+Suspension means, machine brakes, overspeed detection, safety gear, and terminal protection serve different roles. No machine is guaranteed to be failure-free; safety depends on appropriate design, installation, inspection, maintenance, and the applicable code.
 
-Statistically, elevators stand as the **safest mode of passenger transportation in the world**. Transporting an astronomical volume of passengers daily—dwarfing commercial aviation and high-speed rail combined—the fatality rate from free-fall mechanical failures is virtually zero (statistically rarer than winning the national lottery consecutive times).
+Comparing elevator accidents with other forms of transport requires consistent definitions, periods, jurisdictions, and exposure data. This article avoids unsupported rankings and focuses on what the protective systems do and what their limits are.
 
-Yet, rewinding history by merely 170 years reveals a dramatically different reality. Hoisting platforms were terrifying contraptions where ropes could snap at any second, dashing occupants to pieces. Riding one was considered suicidal folly. The historical ceiling of urban architecture was capped at five or six stories—the physical limit of human stair climbing—not because builders lacked structural steel, but because **humanity possessed no safe method for vertical human transit**.
-
-The invention of the elevator safety brake was the true catalyst that liberated human civilization from two-dimensional sprawl into three-dimensional vertical metropolises, giving birth to the iconic skylines of New York, Hong Kong, Tokyo, and Dubai.
-
-This treatise explores the foundational mechanics and modern masterworks of elevator engineering: how counterweights balance gravity, how Euler's friction equations govern traction sheaves, how purely mechanical governors arrest falling cars without external power, how AI algorithms orchestrate traffic, and how aerodynamic cabins conquer atmospheric pressure at over 70 km/h.
+Elevator safety devices helped make passenger elevators practical, but the growth of tall buildings also depended on structural, power, control, fire-safety, and regulatory developments. The sections below introduce traction elevators, friction drive, braking and overspeed protection, group dispatch, and challenges associated with high-speed travel. Values and configurations vary by product, building, and jurisdiction. For design or safety decisions, consult the manufacturer documentation and applicable local requirements.
 
 ```mermaid
 flowchart TD
     subgraph ElevatorStructure["Basic Mechanical Architecture of a Traction Elevator"]
         direction TB
-        MachineRoom["Machine Room / Hoistway Overhead<br/>Permanent Magnet Synchronous Motor (PMSM) & Disc Brake"]
+        MachineRoom["Machine room or hoistway overhead<br/>Permanent-magnet synchronous motor (PMSM) and brake"]
         TractionSheave["Traction Sheave (Drive Sheave)"]
-        Governor["Mechanical Over-Speed Governor"]
+        Governor["Governor (where fitted)"]
         
         MachineRoom --> TractionSheave
         MachineRoom -.-> Governor
         
-        TractionSheave -->|Hoist Ropes (Multiple Steel Wire Ropes)| Car["Car Frame & Enclosed Passenger Cab<br/>Door Operator & Load Weighing"]
-        TractionSheave -->|Hoist Ropes (Counterbalance Side)| CWT["Counterweight Frame<br/>Self-Weight + 45% Rated Capacity"]
+        TractionSheave -->|Suspension means (configuration varies)| Car["Car frame and passenger cab<br/>Door operator"]
+        TractionSheave -->|Counterbalance side| CWT["Counterweight frame<br/>Car mass plus a design-dependent portion of rated load"]
         
         Governor -.->|Governor Steel Wire Cable| SafetyGear["Safety Gear (Under-Car Safety Clamps)<br/>Wedge-Based Rail Braking System"]
         SafetyGear -.-> Car
@@ -65,175 +61,118 @@ flowchart TD
 
 ---
 
-## Chapter 1: The Historical Pivot from Terror to Trust—Elisha Otis's Daring Experiment
+## Chapter 1: Elisha Otis's safety device and elevator history
 
-The concept of lifting heavy objects vertically traces back millennia to Archimedes' compound pulley and capstan windlasses in ancient Greece (circa 3rd century BCE). Throughout the Middle Ages, mining shafts, castle ramparts, and Industrial Revolution coal pits utilized waterwheels and steam winches to haul platforms.
+### 1.1 The 1854 demonstration at the Crystal Palace
 
-However, all of these early hoists were perilous freight platforms suspended by hemp ropes or crude iron chains. When a rope frayed and snapped, the platform plunged under gravitational acceleration $g$, instantly killing or maiming anyone aboard. Miners routinely said their prayers before stepping onto a hoist cage.
+Elisha Graves Otis designed a safety device intended to stop a lifting platform on its guide rails if its hoisting rope failed. Records from the Library of Congress and the Smithsonian identify Otis's public demonstration at the New York Crystal Palace exposition in 1854. The exposition opened in 1853; that opening date should not be confused with the demonstration date.
 
-### 1.1 The 1853 New York World's Fair: The Legendary Severance Demonstration
+Accounts of the demonstration describe Otis riding the platform and having its hoisting rope cut. His early safety device used a change in rope tension to engage a mechanism. It differed in design and operating conditions from modern governors and safety gear.
 
-The man who shattered this perpetual fear and laid the foundation of modern high-rise civilization was an American inventor named **Elisha Graves Otis**.
+### 1.2 How the early safety device worked
 
-In 1853, at the Exhibition of the Industry of All Nations hosted inside the Crystal Palace in New York, Otis constructed an open elevator hoistway frame rising nearly 12 meters into the air. Dressed in a frock coat and top hat, Otis stepped onto the elevated wooden hoisting platform himself.
+The National Academies describes Otis's early device as a leaf spring held in tension by the hoisting rope. If the rope lost tension, the spring returned toward its unloaded shape and shoes at its ends engaged notches in the guide rails. This historical mechanism was designed for the hoisting platforms of its time; it is not a description of all modern elevator protection systems.
 
-The platform was hoisted toward the rafters by a steam engine before thousands of breathless onlookers. Reaching the peak of the tower, Otis signaled his assistant below and delivered a startling command:
+Modern elevators combine devices with different roles, such as machine brakes, overspeed detection, safety circuits, safety gear, and terminal protection. Their configuration and interaction vary by product and applicable code.
 
-**"Cut the rope!"**
+## Chapter 2: Traction elevator mechanics
 
-With a swing of a broadaxe, the assistant severed the single heavy hemp rope suspending the platform. A collective gasp echoed through the pavilion. Under Isaac Newton's laws of universal gravitation, the platform should have instantly accelerated downward and smashed against the pavilion floor.
+Traction is widely used in passenger elevators, particularly in taller buildings, though elevator systems and applications vary.
 
-Instead, after falling just a few inches with a sharp metallic crack, **the platform froze solidly in mid-air**.
+In a traction elevator, the motor moves the car and counterweight through suspension means over a traction sheave. The counterweight reduces the difference in gravitational load, but the drive still handles that imbalance as well as acceleration, friction, and other system loads.
 
-Unfazed and tipping his hat to the stunned assembly, Otis proclaimed:
-> **"All safe, gentlemen, all safe!"**
+### 2.1 Counterweights and load balance
 
-In that singular demonstration, the fatal equation of "lift = plummeting terror" was broken forever.
+As a simplified analogy, consider two masses suspended across a pulley. A counterweight balances part of the car's load, reducing the gravitational difference the drive must handle.
 
-```mermaid
-flowchart TD
-    subgraph OtisSafetySystem["Elisha Otis Safety Brake Mechanism (1853)"]
-        direction TB
-        NormalState["Normal Hoisting State<br/>Hoist rope tension pulls overhead Leaf Spring upward into arched tension"]
-        RopeBreak["Rope Severance Event!<br/>Suspension cable tension drops instantaneously (T = 0)"]
-        SpringAction["Elastic Recovery of Leaf Spring<br/>Heavy-duty tempered leaf spring snaps flat horizontally"]
-        PawlEngage["Ratchet Pawls Protrude at Both Ends<br/>Toothed guide rail catches engage instantaneously"]
-        MechanicalLock["Positive Mechanical Lockout<br/>Gravitational kinetic energy arrested within inches"]
-        
-        NormalState --> RopeBreak
-        RopeBreak --> SpringAction
-        SpringAction --> PawlEngage
-        PawlEngage --> MechanicalLock
-    end
-    
-    style RopeBreak fill:#ffebee,stroke:#b71c1c,stroke-width:2px
-    style MechanicalLock fill:#e8f5e9,stroke:#2e7d32,stroke-width:2px
-```
+A traction elevator uses suspension means that pass over a drive sheave and connect the car to a **counterweight frame**. The arrangement varies by product.
 
-### 1.2 Leaf Springs and Ratchets: The Birth of Fail-Safe Engineering
-
-The brilliance of Otis's safety brake lay in its pure mechanical simplicity and uncompromising fail-safe design philosophy.
-
-At the crown of the elevator car frame sat a curved, tempered **leaf spring**:
-1. **Normal Operation**: As long as the hoisting cable pulled the car upward, the tension pulled the leaf spring into a flexed, bowed bow shape. In this taut condition, the heavy ratchet pawls attached to both spring tips were retracted inward, completely clear of the vertical wooden frame.
-2. **Rope Severance**: The instant the hoisting cable severed, tension vanished ($T = 0$). The stored elastic potential energy inside the leaf spring was released in fractions of a second, causing it to snap straight horizontally.
-3. **Instant Mechanical Lockout**: As the spring straightened, the steel pawls were forced outward into serrated iron ratchet racks lining both sides of the hoistway, locking the platform mechanically to the guide rails.
-
-No electrical sensors, no external energy, and no human reaction were required. **The physical phenomenon of losing suspension was itself the mechanical trigger that engaged the brake.** This fail-to-safety principle remains the foundational dogma of vertical transportation engineering today.
-
----
-
-## Chapter 2: A Symphony of Physics and Mechanics—The Traction Elevator
-
-Almost all modern passenger and high-rise elevators operate on the **traction principle**.
-
-To comprehend traction mechanics, one must confront a truth that runs counter to popular intuition: **the electric motor does not lift the weight of the elevator cab.**
-
-### 2.1 Counterweight Mechanics: The Art of Perfect Equilibrium
-
-Consider a traditional balanced well with two buckets. When two equal masses are suspended across a pulley, they counterbalance each other like a seesaw; a slight push from a child's finger is sufficient to move them up and down.
-
-A traction elevator works identically. The steel wire ropes anchored to the car travel over an overhead traction drive sheave and connect on the opposite side to a **counterweight frame**.
-
-Is the counterweight mass $M_{\text{cwt}}$ set identically to the empty car mass $M_{\text{car}}$? No. Elevators carry fluctuating passenger loads, ranging from empty to maximum capacity. In elevator design, the counterweight is sized to balance **the empty car mass plus 40% to 50% of the rated passenger payload $Q$**. This fraction is defined as the **overbalance factor ($\alpha$)**:
+Is the counterweight mass $M_{\text{cwt}}$ set identically to the empty car mass $M_{\text{car}}$? No. Elevators carry fluctuating passenger loads, ranging from empty to maximum capacity. Some manufacturers describe a typical counterweight as the empty car mass plus a portion of rated passenger load (often about 40–50%). This overbalance factor ($\alpha$) is product-dependent, not a universal value:
 
 $$M_{\text{cwt}} = M_{\text{car}} + \alpha \cdot Q \quad (\alpha \approx 0.40 \sim 0.50)$$
 
 ```
 [Load Balance Regimes in a Traction System]
-1. Empty Car (0% Load):
-   [Car: Mcar] < [CWT: Mcar + 0.45Q]  ==> Counterweight is heavier (Motor regenerates power on ascent)
-2. Design Equilibrium Load (45% Load):
-   [Car: Mcar + 0.45Q] == [CWT: Mcar + 0.45Q]  ==> Perfect balance (Net motor lifting torque is virtually zero!)
-3. Fully Loaded Car (100% Load):
-   [Car: Mcar + Q] > [CWT: Mcar + 0.45Q]  ==> Car is heavier (Motor regenerates power on descent)
+1. Empty car: the counterweight may be heavier.
+2. At a design balance load: car and counterweight masses may be equal in a simplified example.
+3. Fully loaded car: the car may be heavier.
 ```
 
-In real-world commercial operations, average car occupancy hovers between 30% and 50%. Consequently, the elevator operates near perfect gravitational equilibrium most of the day.
+Counterweight sizing depends on rated load and product design. The range above is an example, not a universal rule. Actual drive load also depends on passenger load, travel direction, acceleration, rope mass, friction, and auxiliary equipment.
 
-The electric hoisting machine does not lift the dead weight of several tons. It merely overcomes **the net unbalance between car and counterweight, system inertia during acceleration, and minor mechanical friction**. Without a counterweight, a 2,000 kg car would require an enormous industrial motor; with counterweighting, an energy-efficient drive one-fifth that size achieves superior acceleration.
+The counterweight reduces the gravitational load difference between the car and counterweight, but it does not eliminate motor load. Required drive power depends on the masses, speed, acceleration, efficiency, and friction of the installation.
 
-Furthermore, when the heavier side descends under gravity, modern traction systems employ **regenerative variable-frequency drives (VFDs)**, converting the kinetic descent energy back into clean AC electricity to power building lights and HVAC systems.
+Depending on the load and direction of travel, a drive may operate regeneratively. Recovered energy may be used within the installation or returned through power-conversion equipment; the availability and effect of regeneration depend on the equipment and building electrical system.
 
 ### 2.2 Euler's Belt Friction Equation and Traction Sheaves
 
 The steel suspension ropes of an elevator are not bolted or pinned to the drive sheave. They simply rest within grooves on the rim of the spinning traction wheel.
 
-Why do wire ropes bearing dozens of metric tons not slip freely over the steel wheel during aggressive acceleration and emergency braking?
+How does friction between the ropes and sheave transmit motion without slipping under the specified operating conditions?
 
 The physics governing this grip is defined by **Euler's Belt Friction Equation** (the Capstan equation). For a rope wrapping around a sheave with an angle of contact $\theta$ (in radians), the maximum ratio between the tension on the tight side ($T_1$) and the slack side ($T_2$) before slip occurs is given by:
 
 $$\frac{T_1}{T_2} \le e^{\mu' \theta}$$
 
 Where:
-- $e$ is Euler's constant ($\approx 2.718$),
+- $e$ is the base of the natural logarithm ($\approx 2.718$),
 - $\theta$ is the contact wrap angle ($\theta = \pi \approx 3.14\ \text{rad}$ for single wrap; up to $2\pi$ for double wrap systems),
 - $\mu'$ is the **apparent (effective) coefficient of friction**, determined by groove geometry.
 
-On a flat surface, the base friction coefficient $\mu$ between lubricated steel wire rope and cast iron is a modest $0.09 \sim 0.15$. Under this low grip, the maximum allowable tension ratio would barely reach $1.3 \sim 1.6$, leading to disastrous rope slippage whenever passenger loads shifted.
+Friction depends on surface materials, lubrication, condition, and contact geometry, so a single coefficient does not apply to every elevator. Sheave grooves are designed with both traction and wear in mind.
 
-To multiply friction, the rim of the traction sheave is machined with engineered groove profiles:
+Traction-sheave grooves use different profiles, each of which affects rope contact, traction, and wear:
 
 ```
 [Evolution of Sheave Groove Profiles]
 1. Round Groove:
-   The rope sits snugly on a semicircular bottom. Low friction; minimal rope wear.
+   The rope contacts a rounded groove. Contact and wear depend on the materials and design.
 2. Undercut Groove:
    The bottom of the groove is relieved (undercut), pinching the rope against two lateral contact ridges.
 3. V-Groove:
-   A sharp V-shaped wedge (included angle gamma = 35° to 40°). Extreme wedging force multiplies grip.
+   A V-shaped groove. The effect of wedging depends on contact geometry and design.
 ```
 
-In an undercut groove, the effective friction coefficient $\mu'$ is derived from the groove undercut angle $\beta$ and groove opening angle $\gamma$:
+Groove geometry affects traction, but an effective friction coefficient cannot be assigned from one universal formula or range. Applicable design methods and manufacturer specifications account for the rope or belt, groove, wear, contamination, wrap angle, and operating conditions. The ideal capstan relation above does not by itself certify an installation against slip.
 
-$$\mu' = \mu \cdot \frac{4 \left(\cos\frac{\gamma}{2} - \sin\frac{\beta}{2}\right)}{\pi - \beta - \sin\beta + \sin\gamma}$$
+### 2.3 Suspension means and safety factors
 
-Through this mechanical wedging action, the apparent friction coefficient $\mu'$ is magnified **three to fivefold ($\mu' \approx 0.40 \sim 0.60$)**. As a result, the value of $e^{\mu' \theta}$ climbs to between $5$ and $10+$, guaranteeing that even under maximum passenger loads and high deceleration rates, the ropes adhere tenaciously to the sheave without slippage.
+Passenger elevators use multiple wire ropes or other approved suspension means selected for the equipment, load, speed, arrangement, and applicable code. The number of ropes is not universal.
 
-### 2.3 Multiple High-Tensile Steel Wire Ropes and Excessive Safety Factors
+A suspension-rope safety factor is defined against specified loading conditions. It does not mean that one remaining rope is guaranteed to carry a fully loaded car safely. Minimum numbers, diameters, factors of safety, and inspection rules differ by jurisdiction and design. Designers and maintainers must follow the applicable code and manufacturer instructions.
 
-In cinematic thrillers, elevator cables snap one by one with twanging drama, sending the cab hurtling to the basement. In certified mechanical reality, this scenario is **an engineering impossibility**.
-
-Modern elevators suspend the cab and counterweight using **a minimum of 3 to 8—and in high-rise towers, 10 or more—parallel high-carbon steel wire ropes**. Each rope consists of independent strands wound around an independent core, fabricated from ultra-high-tensile steel wires.
-
-Under international safety standards (such as ASME A17.1, EN 81, and JIS A 4302), elevator suspension ropes must maintain a **minimum safety factor of 10 to 12**.
-
-A safety factor of 10 means: **Even if 9 out of 10 parallel ropes were magically severed at the same millisecond, the single remaining steel wire rope possesses sufficient structural tensile strength to support the fully loaded elevator without snapping.**
-
-To ensure no single rope bears disproportionate strain, equalizing springs or hydraulic tension equalizers are mounted at the rope terminations. In modern maintenance protocols, complete multi-rope severance is virtually unknown.
+Multiple suspension members provide redundancy, but they do not make simultaneous failure impossible. Equalizers and inspection procedures also vary among installations. Other protective devices address conditions such as overspeed and are described next.
 
 ---
 
-## Chapter 3: The Multi-Layered Fortress of Fail-Safe Safety Systems
+## Chapter 3: Elevator protective devices
 
-Let us entertain an extreme hypothetical: what if an unprecedented disaster—such as structural structural collapse from a seismic event or an explosion—somehow severed all suspension ropes simultaneously?
-
-What happens to the cab? The definitive answer: **It still cannot free-fall.** The elevator hoistway is designed as a cascading fortress of independent, purely mechanical safety systems.
+What happens after a suspension fault depends on the fault, system design, and condition of its protective devices. No single device or combination guarantees protection against every failure scenario.
 
 ```mermaid
 flowchart TD
-    subgraph SafetyCascade["Cascading Multi-Tiered Elevator Emergency Arrest Sequence"]
+    subgraph SafetyCascade["Elevator protection functions (configuration varies)"]
         direction TB
         Normal["Normal Cruising Operation"]
         
-        AbnormalSpeed{"Abnormal Velocity Detected<br/>(Purely Mechanical Centrifugal Governor)"}
-        Normal -->|Catastrophic Acceleration / Free Fall| AbnormalSpeed
+        AbnormalSpeed{"Specified abnormal speed or condition detected<br/>(detection method varies)"}
+        Normal -->|If an abnormal condition is detected| AbnormalSpeed
         
-        Over115["Electrical Trip Point (115% to 120% Rated Speed)"]
+        Over115["A monitored condition reaches its specified limit"]
         AbnormalSpeed --> Over115
-        Over115 --> CutPower["Safety Circuit Interrupt<br/>(Motor Power Cut & Spring Brake Slammed Shut)"]
+        Over115 --> CutPower["Control or safety circuit initiates its specified response"]
         
         BrakeSuccess{"Did Machine Brake Arrest Car?"}
         CutPower --> BrakeSuccess
         BrakeSuccess -->|Normal Deceleration| Stop1["Controlled Stop Achieved"]
         
-        BrakeSuccess -->|Total Rope Failure / Free Fall Continues| Over140["Mechanical Trip Point (130% to 140% Rated Speed)"]
-        Over140 --> GovTrip["Governor Jaw Jams Governor Cable Mechanically"]
+        BrakeSuccess -->|Another protective condition is reached| Over140["Governor or other device operates at its specified condition"]
+        Over140 --> GovTrip["Protective mechanism engages under specified conditions"]
         
-        GovTrip --> SafetyPull["Safety Pull Rod Triggered Under Car Frame"]
-        SafetyPull --> WedgeEngage["Safety Gear Wedges Bite Guide Rails"]
-        WedgeEngage --> RailClamp["Massive Frictional Clamping Force on Solid Steel T-Rails"]
-        RailClamp --> FinalStop["Total Mechanical Lockout in Mid-Air!"]
+        GovTrip --> SafetyPull["A rope or mechanism activates safety gear (design dependent)"]
+        SafetyPull --> WedgeEngage["Safety gear applies force to guide rails"]
+        WedgeEngage --> RailClamp["Braking force is applied to the guide rails"]
+        RailClamp --> FinalStop["Stopping outcome depends on speed, load, and equipment"]
     end
     
     style AbnormalSpeed fill:#fff3e0,stroke:#e65100,stroke-width:2px
@@ -241,74 +180,53 @@ flowchart TD
     style FinalStop fill:#e8f5e9,stroke:#2e7d32,stroke-width:2px
 ```
 
-### 3.1 The Electromagnetic Brake: The Epitome of Fail-to-Safety
+### 3.1 Machine brake and power-loss behavior
 
-The primary service brake on an elevator hoisting machine operates on the exact opposite principle of an automobile brake. In a car, you push the pedal to apply hydraulic pressure and force the brake pads against the rotor.
+A machine brake helps stop and hold the elevator car. Many designs apply braking force with springs and use electrical power to release the brake, but brake configuration, control, and operating conditions vary by product and code.
 
-In an elevator hoisting machine: **heavy-duty compression coil springs permanently force brake shoes against the drum or disc with massive mechanical clamping pressure.**
+Applying a brake when power is lost is one fail-safe design approach. It does not mean that the brake alone can handle every fault, load, or speed. Stopping distance and holding capability depend on equipment design, load, and maintenance condition.
 
-Only when electric current energizes the electromagnetic coils does magnetic attraction pull the brake shoes back, compressing the springs and freeing the drive shaft to spin.
+### 3.2 Governor and overspeed detection
 
-If electrical power is cut—whether by a citywide blackout, a severed cable, an earthquake sensor, or a tripped safety switch—the electromagnetic field collapses instantly. **The physical springs instantly slam the brake shoes against the drive shaft, locking it mechanically.** Power is required to move; loss of power guarantees an immediate mechanical halt.
+A governor monitors car speed and triggers a safety circuit or safety gear when its specified overspeed condition is reached. Some mechanical governors use a dedicated rope or mechanism linked to the car.
 
-### 3.2 The Centrifugal Speed Governor: The Independent Mechanical Eye
+Detection method, trip speed, and stopping sequence vary by equipment and applicable code. Mechanical centrifugal mechanisms may be combined with electrical overspeed detection. A governor does not independently prevent every fall or failure scenario; it works with other brakes and protective devices.
 
-If the machine brake fails or all ropes part, how is over-speed detected? Not by microprocessors or software, but by an autonomous, unpowered mechanical device: the **centrifugal speed governor**.
+### 3.3 Safety gear
 
-Mounted at the top of the hoistway, the governor sheave is looped by a dedicated, continuous steel wire cable anchored to the elevator car frame. As the car ascends and descends, the governor wheel spins in exact synchronization.
+When the governor detects the specified overspeed, its rope or mechanism can activate safety gear on the car. The gear applies braking force to the guide rails to slow and stop the car.
 
-Inside the governor, calibrated flyweights pivot against precision springs. As car speed accelerates beyond nominal limits, centrifugal force overcomes the spring resistance, swinging the flyweights radially outward:
+Safety-gear types have different operating-speed and deceleration characteristics. Names, speed limits, and test conditions vary by code, jurisdiction, and product. Selection and inspection must follow certified equipment specifications and applicable requirements.
 
-1. **Electrical Overspeed Switch (115%–120% of rated speed)**:
-   The flyweights tip an electrical limit switch, severing the building safety loop, cutting drive motor power, and dropping the machine brake.
-2. **Mechanical Trip Jaws (130%–140% of rated speed)**:
-   If the car continues to accelerate toward terminal velocity, the flyweights push further out, engaging hardened steel trip latches. A heavy clamping jaw locks the governor cable in place.
+Stopping performance is evaluated under specified safety tests, but the device does not guarantee that occupants will be uninjured. Stopping distance and passenger effects depend on speed, load, equipment, and maintenance condition.
 
-### 3.3 Safety Gear: Hardened Wedges Biting Solid Steel Rails
+### 3.4 Pit buffers
 
-The moment the governor cable is locked by the overhead jaw, the falling car attempts to pull away from the frozen cable. This creates tremendous relative tension, pulling up a heavy activation linkage mounted beneath the car safety plank.
+Pit buffers are intended to address specified overtravel conditions when a car or counterweight reaches a buffer at the bottom of the hoistway. They are terminal protective devices, not normal stopping devices or a guarantee against injury.
 
-This linkage engages the **Safety Gear (Car Safeties)**:
-- **Instantaneous Safeties**: Used in low-speed elevators (under 0.75 m/s or 45 m/min). Knurled rollers or steep wedges slam into the rails, locking the car almost instantly.
-- **Progressive Safeties (Flexible Guide Clamps)**: Mandatory on medium- and high-speed elevators. Precision-machined alloy wedges slide upward along inclined housings, squeezing the thick web of the solid steel T-guide rails.
+Spring and oil buffers are among the available designs. Selection depends on the equipment, rated speed, installation, and applicable code.
 
-Progressive safeties are designed to **decelerate the car smoothly without subjecting human occupants to lethal gravitational forces**.
-
-If a car plummeting at 50 km/h were halted instantaneously, the shock deceleration would exceed dozens of $g$'s, causing traumatic bodily injury or death.
-
-Progressive safety wedges are spring-loaded with calibrated Belleville washer stacks. As the wedges squeeze the rail, they slide along the rail face under controlled mechanical yielding, generating a **constant frictional braking resistance $F_{\text{friction}}$**:
-
-$$M \cdot a_{\text{stop}} = F_{\text{friction}} - M g \implies a_{\text{stop}} = \frac{F_{\text{friction}}}{M} - g$$
-
-Under ASME A17.1 and EN 81 safety codes, the average arrest deceleration must fall strictly between **$0.2g$ and $1.0g$**. The experience feels like aggressive automotive braking, bringing the car to a safe, controlled standstill suspended securely in mid-air within a few meters.
-
-### 3.4 Pit Buffers: The Ultimate Structural Shock Absorber
-
-As the absolute final defensive barrier at the base of the elevator shaft, heavy-duty **buffers** stand anchored to the reinforced concrete pit floor.
-
-Low-speed lifts employ heavy coil spring buffers. High-speed systems deploy **hydraulic oil buffers**, functioning like oversized aircraft landing gear shock struts.
-
-When the car strikes the buffer piston, hydraulic oil is forced through variable metering orifices under extreme pressure, converting the car's kinetic energy $E_k$ into dissipated thermal energy:
+In a simplified energy balance for a hydraulic buffer, the work absorbed over a stroke $S$ can be represented as:
 
 $$E_k = \frac{1}{2} M v^2 = \int_0^S F_{\text{hydraulic}}(x) \, dx$$
 
-Over the calibrated piston stroke length $S$, the buffer brings the cab to a survivable stop without structural collapse.
+A buffer absorbs energy over a specified stroke under defined test conditions. Its presence does not guarantee an injury-free stop; the result depends on car speed, load, equipment, and installation.
 
 ---
 
-## Chapter 4: The Evolution of the Brain—From Relays to AI Group Supervisory Control
+## Chapter 4: Elevator group dispatch and destination entry
 
-Elevator engineering is not limited to mechanical robustness. As skyscrapers grew taller and multi-car elevator banks became standard, optimizing passenger throughput and minimizing wait times evolved into a sophisticated discipline of **applied mathematics, control theory, and artificial intelligence**.
+In buildings with multiple elevators, group supervisory control assigns calls among cars. Algorithms and optimization methods vary by system.
 
 ```mermaid
 flowchart LR
     subgraph ControlEvolution["Generational Evolution of Elevator Group Control Systems"]
         direction LR
-        Gen1["Gen 1 (1900-1950s)<br/>Manual Attendant<br/>Car Switch Control"]
-        Gen2["Gen 2 (1960-1970s)<br/>Relay Logic Bank<br/>Fixed Sector Dispatching"]
-        Gen3["Gen 3 (1980-1990s)<br/>Microprocessor Control<br/>Fuzzy Logic & Neural Networks"]
-        Gen4["Gen 4 (2000s-Present)<br/>Destination Dispatch Systems<br/>(Passenger Clustering)"]
-        Gen5["Gen 5 (Next-Gen AI)<br/>Digital Twins & Deep RL<br/>Predictive Traffic Routing"]
+        Gen1["Earlier systems<br/>Attendant operation and car switches"]
+        Gen2["Relay-based group control<br/>Some fixed-zone dispatch"]
+        Gen3["Microprocessor-based control"]
+        Gen4["Destination-entry systems"]
+        Gen5["Recent systems<br/>Product-specific group control and destination entry"]
         
         Gen1 --> Gen2
         Gen2 --> Gen3
@@ -322,103 +240,76 @@ flowchart LR
 
 ### 4.1 Mathematical Optimization of Group Supervisory Dispatching
 
-Imagine an 8-car elevator bank in a 50-story commercial office building. Random hall calls (Up and Down buttons) are registered across dozens of floors. Which car should be dispatched to which call?
+For example, a building with several elevator cars must assign calls from different floors. The best assignment depends on current car positions, traffic, and the system objective.
 
-A naive "nearest car" assignment algorithm creates the **bunching phenomenon**: multiple cars cluster together on the same floors, leaving other floors suffering intolerable wait times ("long waits" exceeding 60–90 seconds).
+A simple nearest-car assignment can cause cars to cluster in some traffic patterns, but the effect and the mitigation depend on the building and controller.
 
-Modern group supervisory controllers optimize multi-objective cost evaluation functions in real time (every few milliseconds):
+A simplified multi-objective cost function can illustrate one way to reason about assignment:
 
-$$J(k) = \min_{k} \left[ w_1 \cdot T_{\text{wait}}(k) + w_2 \cdot T_{\text{ride}}(k) + w_3 \cdot P_{\text{long}}(k) + w_4 \cdot E_{\text{energy}}(k) \right]$$
+$$J(k) = w_1 T_{\text{wait}}(k) + w_2 T_{\text{ride}}(k) + w_3 P_{\text{long}}(k) + w_4 E_{\text{energy}}(k), \qquad k^* = \arg\min_k J(k)$$
 
 Where:
 - $T_{\text{wait}}(k)$: Predicted waiting time for the passenger if assigned to car $k$
 - $T_{\text{ride}}(k)$: Additional transit time imposed on passengers already aboard car $k$
-- $P_{\text{long}}(k)$: Exponential penalty function for wait times exceeding acceptable thresholds (e.g., > 45 seconds)
+- $P_{\text{long}}(k)$: An example term representing the risk of a long wait
 - $E_{\text{energy}}(k)$: Power consumption incurred by the motor run
-- $w_1, w_2, w_3, w_4$: Dynamically adjusted weighting coefficients reflecting prevailing building traffic patterns
+- $w_1, w_2, w_3, w_4$: Example weighting coefficients that may reflect operating objectives and traffic conditions
 
-During the morning up-peak, the system shifts priorities to maximize car filling at the ground lobby. During midday, it balances waiting time across all floors. During low-traffic periods, it parks surplus cars on standby to cut electrical consumption.
+The equation is a schematic example of considering waiting time, ride time, long-wait risk, and energy. Actual objective functions, weights, and optimization algorithms vary by manufacturer, installation, and traffic conditions; a particular AI method is not necessarily used.
 
-### 4.2 The Destination Dispatch System (DDS) Revolution
+### 4.2 Destination dispatch systems
 
-The most dramatic advancement in commercial elevator management over the past two decades is the **Destination Dispatch System (DDS)**.
+Some buildings use a destination dispatch system. Passengers enter their destination before boarding, and the controller can assign passengers with nearby destinations to the same car.
 
-In conventional elevators, a passenger presses "Up" at the landing, enters the car, and then selects their destination floor on the internal car operating panel. The central controller operates blind; it has no prior knowledge of where the waiting crowd intends to go.
-
-In a Destination Dispatch architecture, passengers **enter their destination floor before boarding**, using touchscreen kiosks or RFID badge readers at turnstiles.
+This approach gives the controller destination information earlier than a conventional arrangement in which passengers select a floor after boarding. Effects on waiting time, ride time, and throughput depend on building height, traffic demand, fleet size, system configuration, and the comparison method; a universal improvement percentage cannot be inferred.
 
 ```mermaid
 flowchart TD
-    subgraph DestinationDispatch["Destination Dispatch System (DDS) Passenger Clustering Logic"]
-        direction TB
-        PassengerArrival["Passenger Badges Through Turnstile / Kiosk<br/>(Destination Floor 42 Pre-Registered)"]
-        TerminalDispatch["Central Dispatch Engine Calculates Optimal Allocation"]
-        ScreenDisplay["Kiosk Screen Instantly Displays: 'Proceed to Car C'"]
-        
-        Grouping["Intelligent Passenger Clustering<br/>Group passengers by target floor zones<br/>(e.g., Car A: Fl 10-15 | Car B: Fl 20-30 | Car C: Fl 40-50)"]
-        
-        PassengerArrival --> TerminalDispatch
-        TerminalDispatch --> ScreenDisplay
-        TerminalDispatch --> Grouping
-        
-        Boarding["Passengers Board Designated Cab<br/>Zero Destination Buttons Inside Cab<br/>Intermediate Stops Eliminated"]
-        Grouping --> Boarding
-        
-        ResultBenefit["System Performance Gains:<br/>+30% to +50% Peak Handling Capacity<br/>20% to 30% Reduction in Transit Time<br/>Reduced Thermal & Electrical Consumption"]
-        Boarding --> ResultBenefit
-    end
-    
-    style TerminalDispatch fill:#e1f5fe,stroke:#0288d1,stroke-width:2px
-    style ResultBenefit fill:#e8f5e9,stroke:#2e7d32,stroke-width:2px
+    Passenger["Passenger enters a destination"] --> Controller["Controller considers registered calls and car states"]
+    Controller --> Assignment["System assigns a car"]
+    Assignment --> Board["Passenger boards the assigned car"]
+    Board --> Outcome["Stops and waiting time depend on system and traffic conditions"]
 ```
 
-By knowing every passenger's final destination in advance, the control algorithm **clusters passengers bound for the same or contiguous floors into the same car**.
+## Chapter 5: Engineering challenges in high-speed elevators
 
-Instead of stopping at 10 consecutive floors, a car operates as an express shuttle to a specific upper zone. Total round-trip cycle times plummet, expanding peak transport capacity by 30% to 50% without adding a single physical hoistway.
+High-speed elevator installations must account for speed, passenger capacity, ride quality, equipment configuration, and operating conditions.
 
----
-
-## Chapter 5: Conquering the Physical Limits of Supertall Skyscrapers—The 75 km/h Realm
-
-The era of mega-tall skyscrapers (exceeding 500 to 600 meters) pushed elevator engineering into the domain of aerospace technology.
-
-| Building Name (City) | Year | Rated Velocity | Speed (km/h) | Vertical Travel |
+| Building (City) | Completion year | Rated maximum speed | Speed (km/h) | Travel distance |
 | :--- | :--- | :--- | :--- | :--- |
-| **Sunshine 60 (Tokyo)** | 1978 | 600 m/min | 36.0 km/h | ~240 m |
-| **Yokohama Landmark Tower (Yokohama)** | 1993 | 750 m/min | 45.0 km/h | ~290 m |
-| **Taipei 101 (Taipei)** | 2004 | 1,010 m/min | 60.6 km/h | ~382 m |
-| **Shanghai Tower (Shanghai)** | 2016 | 1,230 m/min | 73.8 km/h | ~578 m |
-| **Guangzhou CTF Finance Centre (Guangzhou)** | 2019 | 1,260 m/min | **75.6 km/h** | ~500 m |
+| **Sunshine 60 (Tokyo)** | 1978 | 600 m/min | 36.0 km/h | About 240 m |
+| **Yokohama Landmark Tower (Yokohama)** | 1993 | 750 m/min | 45.0 km/h | About 290 m |
+| **Taipei 101 (Taipei)** | 2004 | 1,010 m/min | 60.6 km/h | About 382 m |
+| **Shanghai Tower (Shanghai)** | 2016 | 1,230 m/min | 73.8 km/h | About 578 m |
+| **Guangzhou CTF Finance Centre (Guangzhou)** | 2019 | 1,260 m/min | 75.6 km/h | About 500 m |
 
-At 1,260 meters per minute (21 m/s, or 75.6 km/h), elevators travel faster than urban vehicular traffic. Operating at such extreme vertical velocities introduced profound aerodynamic and physiological challenges.
+The table lists examples of installations with different buildings and operating conditions. Hitachi reported in 2019 that an elevator installed at Guangzhou CTF Finance Centre had a rated speed of 1,260 meters per minute (21 m/s, or 75.6 km/h). This is a value for a specific installation, not a typical operating speed or a claim about the current world record ([Hitachi](https://www.hitachi.com/en/press/articles/2019/09/0927/)).
 
 ### 5.1 The Piston Effect and Aerodynamic Shells
 
-When a massive box travels at 75 km/h through a tight concrete shaft, it mimics a syringe piston: air ahead of the car is violently compressed, while a powerful vacuum forms behind it. This is the **piston effect**.
+As a car moves quickly through a hoistway, it displaces air between the car and the shaft. The resulting pressure changes and aerodynamic drag depend on the shaft and car geometry, ventilation, and speed. This is commonly called the **piston effect**.
 
 Aerodynamic drag force increases **with the square of velocity ($v^2$)**:
 
 $$F_{\text{aero}} = \frac{1}{2} C_d \cdot \rho_{\text{air}} \cdot A_{\text{frontal}} \cdot v^2$$
 
-Unmitigated, this creates deafening aerodynamic roar, rattles hoistway doors, and consumes immense motor wattage.
-
-High-speed elevators resolve this by attaching **streamlined aerodynamic fairings (nose cones)** to the roof and underside of the car. Optimized via Computational Fluid Dynamics (CFD), these aerodynamic cowlings smoothly channel air currents around the cab, slashing drag coefficients and acoustic noise.
+High-speed installations account for aerodynamic drag, noise, and vibration through the design of the car and hoistway, ventilation or pressure management, and guidance systems. Specific measures, including streamlined fairings, vary by product; not every high-speed elevator uses the same arrangement.
 
 ```mermaid
 flowchart TD
-    subgraph UltraHighSpeed["Frontier Engineering of Ultra-High-Speed Elevators (>70 km/h)"]
+    subgraph UltraHighSpeed["High-speed elevator design considerations (vary by product)"]
         direction TB
         subgraph AeroAcoustic["Aerodynamics & Pressure Management"]
-            UpperFairing["Upper Aerodynamic Nose Cone Fairing"]
-            Cabin["Hermetically Sealed Double-Wall Passenger Shell"]
-            AtmoPump["Atmospheric Active Pressure Regulation Blower<br/>(Controls dP/dt Below Ear-Pain Threshold)"]
-            LowerFairing["Lower Flow-Conditioning Fairing"]
+            UpperFairing["Aerodynamic measures<br/>(design varies)"]
+            Cabin["Car and hoistway geometry"]
+            AtmoPump["Pressure control<br/>(where fitted; range varies)"]
+            LowerFairing["Ventilation and airflow management"]
         end
         
         subgraph VibrationControl["Active Vibration Cancellation"]
-            AccelSensor["Tri-Axial Micro-Accelerometer Sensor Array"]
-            Controller["DSP Active Guide Roller Controller"]
-            Actuator["Electromagnetic Voice-Coil Actuators<br/>(Instantaneous Anti-Phase Counter-Force)"]
+            AccelSensor["Vibration sensing<br/>(where fitted)"]
+            Controller["Guide or roller control<br/>(design varies)"]
+            Actuator["Active damping components<br/>(where fitted)"]
         end
         
         AeroAcoustic --- VibrationControl
@@ -429,35 +320,33 @@ flowchart TD
     style Actuator fill:#e8f5e9,stroke:#2e7d32,stroke-width:2px
 ```
 
-### 5.2 Active Atmospheric Pressure Regulation: Eliminating Ear Pain
+### 5.2 Managing pressure changes during high-speed travel
 
-Ascending 500 meters in 30 seconds causes external barometric pressure to drop by 50 to 60 hPa. Without intervention, this pressure differential forces the human eardrum outward, causing painful barotrauma (ear popping).
+In a tall building, rapid vertical travel can create a pressure difference between the car and its surroundings that may contribute to ear discomfort. The actual difference depends on elevation, travel time, car ventilation, and sealing.
 
-Ultra-high-speed cabs are constructed as **hermetically sealed pressurized shells**, similar to commercial aircraft. Integrated computer-controlled blowers dynamically pressurize and vent the cabin air, keeping the rate of cabin pressure change strictly below **1.5 hPa/sec**. Passengers ascend to observation decks without uncomfortable ear fullness.
+Some high-speed elevators use cabin sealing or pressure control to reduce discomfort associated with pressure changes. The design and control range are product-specific and cannot guarantee that symptoms will be prevented.
 
-### 5.3 Active Guide Rollers: Standing a Coin on Edge at 75 km/h
+### 5.3 Vibration reduction in high-speed elevators
 
-At 75 km/h, microscopic rail joint misalignments and wind turbulence induce subtle lateral vibrations.
+At high speeds, rail condition, airflow in the hoistway, and car structure can affect ride quality.
 
-Modern supertall elevators incorporate **active mass damping and active guide rollers**. Accelerometers detect millimetric horizontal deflections; digital signal processors instantly command electromagnetic voice-coil actuators to apply opposite forces in milliseconds, canceling out vibration. The ride is so astonishingly smooth that a coin stood upright on the cabin floor remains balanced throughout the high-speed run.
+Some high-speed elevators use active guide or roller systems to reduce vibration. Results depend on rail alignment, airflow, car structure, speed, and tuning; anecdotes such as a coin remaining upright should not be treated as a general performance guarantee.
 
 ---
 
-## Chapter 6: Future Horizons—From Ropeless Linear Systems to Space Elevators
+## Chapter 6: Current developments and future concepts
 
-Elevator engineering is currently undergoing its most transformative paradigm shift since 1853: the elimination of the suspension rope itself.
+Ropeless multi-car systems are a distinct development area alongside conventional rope-based elevators.
 
 ### 6.1 Machine-Room-Less (MRL) Elevators
 
-Historically, elevators required bulky rooftop penthouses to house heavy traction machines. The invention of compact **Permanent Magnet Synchronous Motors (PMSMs)** in the late 1990s allowed hoisting machines to shrink dramatically.
+Machine-room-less (MRL) installations place some drive and control equipment within or adjacent to the hoistway rather than in a separate machine room. Layout, capacity, speed, travel distance, and required building space vary by product and installation; MRL does not mean every rooftop installation is eliminated.
 
-In **Machine-Room-Less (MRL)** installations, the gearless drive and control cabinet fit directly inside the hoistway overhead or sidewall, eliminating unsightly rooftop structures and reducing architectural constraints.
+### 6.2 MULTI: a ropeless multi-car concept
 
-### 6.2 The Ropeless Revolution: Linear Motors and MULTI
+In conventional rope-based systems, operation is generally organized around one car per hoistway. MULTI is a distinct development concept intended to circulate multiple ropeless cars.
 
-The fundamental bottleneck of conventional elevators is that **only one car can occupy a hoistway at any time**. In supertall skyscrapers, elevator shafts consume up to 40% of prime floor space.
-
-To solve this, systems such as TK Elevator's **MULTI** eliminate cables entirely, adopting linear induction motors:
+TK Elevator’s MULTI is a proposed ropeless system using linear motors to move multiple cars. Public materials describe development and test facilities; it should be distinguished from a system widely deployed in ordinary buildings.
 
 ```mermaid
 flowchart LR
@@ -483,20 +372,30 @@ flowchart LR
     style ExchangerTop fill:#e8f5e9,stroke:#2e7d32,stroke-width:2px
 ```
 
-Operating like a vertical metro, multiple autonomous cars continuously loop up one shaft and down another, switching shafts via rotating track exchangers. Cars can even travel horizontally across skybridges connecting adjacent towers.
+TK Elevator has described MULTI as a concept for circulating multiple ropeless cars, with horizontal transfers in addition to vertical travel. Public descriptions and test installations should not be read as evidence of general commercial deployment; the diagram below illustrates the announced concept.
 
-### 6.3 The Ultimate Frontier: The Orbital Space Elevator
+### 6.3 The space elevator concept
 
-The ultimate culmination of vertical transportation is the **Space Elevator**: a continuous tether anchored from Earth's equator to a counterweight past geostationary orbit (36,000 km altitude).
-
-With the discovery of carbon nanotubes possessing sufficient theoretical tensile strength, space elevators moved from science fiction to genuine feasibility studies. Lifting payloads to orbit using electrical drive rollers at a fraction of rocket propulsion costs represents the grandest projection of elevator engineering.
+An Earth space elevator remains a conceptual research topic involving a tether extending from the surface beyond geostationary orbit, climbers, and environmental and operational challenges. Carbon nanotubes and other materials have been investigated as candidates, but a tether with the required strength and quality has not been manufactured at practical length and scale. Construction cost and payload price are not established estimates.
 
 ---
 
-## Conclusion: The Dignity of the Machine that Lifts Humanity
+## Conclusion: Elevators, safety, and the built environment
 
-The modern elevator is a 2,000-year convergence of engineering triumphs: Archimedean pulleys, Industrial Revolution steam hoists, Elisha Otis's fail-safe spring, Euler's traction friction, AI supervisory dispatchers, and aerospace active damping.
+Elevators combine mechanical, electrical, and control systems to move people and goods through buildings. Their development has depended on many engineering advances, including safer suspension systems, traction drives, brakes, and automatic controls.
 
-Without the elevator, contemporary cities could not exist. Global metropolitan centers would sprawl outward horizontally, paving over farmland and natural habitats while trapping populations in grueling commutes. The vertical density that drives global commerce, culture, and environmental efficiency is entirely sustained by the quiet assurance that humanity can be lifted safely into the sky.
+Elevators support the use of tall buildings, while urban form also depends on transport, land use, construction, energy, and policy. Safe operation relies on appropriate design, installation, inspection, maintenance, and compliance with the requirements that apply to each installation. Protective devices reduce risk under specified conditions; they do not make failure or injury impossible.
 
-Every day, millions of elevators complete billions of trips without failure, silently defying gravity. In that absolute, unassuming reliability rests the profound dignity of mechanical engineering.
+## References
+
+- [Library of Congress: Otis demonstration at the Crystal Palace in May 1854](https://www.loc.gov/item/today-in-history/september-20/)
+- [National Academies: The history and mechanism of Otis's safety device](https://www.nationalacademies.org/read/24906/chapter/19)
+- [Smithsonian: Early development of elevators and Otis's 1854 demonstration](https://www.govinfo.gov/content/pkg/GOVPUB-SI-PURL-gpo20744/pdf/GOVPUB-SI-PURL-gpo20744.pdf)
+- [Otis: High-Rise Elevator Safety Systems](https://www.otis.com/tools-resources/high-rise-safety-systems)
+- [TK Elevator: Counterweights](https://www.tkelevator.com/us/tools/classroom-on-demand/counterweights.html)
+- [ASME: A17.1 Safety Code for Elevators and Escalators](https://www.asme.org/codes-standards/find-codes-standards/safety-code-for-elevators-and-escalators/2022)
+- [Hitachi: Guangzhou CTF elevator rated at 1,260 m/min](https://www.hitachi.com/en/press/articles/2019/09/0927/)
+- [Toshiba: Ultra-high-speed elevator pressure-control technology](https://www.toshiba-elevator.co.jp/elv/infoeng/technology/fastest/tec02.html)
+- [TK Elevator: MULTI system announcement](https://www.tkelevator.com/global-en/newsroom/press-releases/thyssenkrupp-makes-the-future-a-reality-inauguration-of-the-worlds-first-rope-less-horizontal-vertical-elevator-system-multi-119755.html)
+- [NASA NTRS: Critical Technologies for Future Space Elevator Systems](https://ntrs.nasa.gov/citations/20060000015)
+- [J-STAGE: Elevator group control with destination call entry](https://www.jstage.jst.go.jp/article/ieejeiss/124/7/124_7_1471/_article/-char/en)

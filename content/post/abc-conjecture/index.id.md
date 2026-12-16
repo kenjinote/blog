@@ -1,7 +1,7 @@
 ---
 title: "Konjektur ABC dan IUT: Klaim Pembuktian dan Perdebatan yang Berlanjut"
 date: "2026-09-14T13:00:00+09:00"
-lastmod: 2026-11-23
+lastmod: 2026-12-13
 slug: "abc-conjecture"
 image: "eyecatch.jpg"
 categories: ["mathematics", "science"]
@@ -36,11 +36,17 @@ Dalam laporan tahun 2018, Peter Scholze dan Jakob Stix berpendapat bahwa ada cel
 
 Karena itu, penjelasan yang cermat membedakan tiga hal: makalah IUT terbit di PRIMS; Mochizuki mengklaim makalah tersebut membuktikan ABC; dan perbedaan pendapat matematikawan mengenai argumen intinya belum terselesaikan. Tidak tepat menyebut konjektur ABC sebagai teorema yang telah diterima luas.
 
+## Pengumuman baru pada Desember 2026
+
+Pada 7 Desember 2026, matematikawan Levent Alpöge mengumumkan hasil teori bilangan bersama seorang rekan anonim, termasuk suatu bentuk konjektur abc atas medan bilangan, dengan penggunaan Claude secara intensif. Bukti dijanjikan akan dirilis kemudian. Namun, 41 berkas Lean yang menyertai pengumuman hanya memuat pernyataan teorema; buktinya diganti `sorry`. Ulasan independen Michael Rubinstein dari University of Waterloo menjelaskan bahwa arsip itu tidak berisi bukti dan tidak membuktikan klaim tersebut. Materi hingga tanggal peninjauan ini tidak mendukung klaim bahwa abc telah terpecahkan; pengumuman ini terpisah dari kontroversi IUT.
+
 ## Hubungan dengan Teorema Terakhir Fermat
 
 Jika konjektur ABC benar, Teorema Terakhir Fermat akan mengikutinya: tidak ada solusi bilangan bulat positif untuk $x^n+y^n=z^n$ ketika $n\ge3$. Ini adalah implikasi bersyarat, bukan berarti teorema Fermat belum terbukti; Andrew Wiles dan lainnya telah membuktikannya.
 
 Andaikan ada solusi $x,y,z$ yang saling koprima berpasangan. Untuk setiap bilangan bulat positif $k$, $(x^{nk},y^{nk},z^{nk})$ juga merupakan tripel penjumlahan yang saling koprima. Radikalnya tetap, $\operatorname{rad}(x^{nk}y^{nk}z^{nk})=\operatorname{rad}(xyz)$, sedangkan $z^{nk}$ tumbuh tanpa batas. Akibatnya, akan ada tak terhingga banyak tripel yang melanggar batas ABC untuk setiap $\varepsilon>0$ tetap—sebuah kontradiksi.
+
+[Arsip pernyataan Lean (Levent Alpöge)](https://alpo.ge/statements_only.tar.gz); [Ulasan independen (Michael O. Rubinstein, University of Waterloo)](https://www.math.uwaterloo.ca/~mrubinst/alpoge_41_statements/)
 
 ## Rujukan
 

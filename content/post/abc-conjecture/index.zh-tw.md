@@ -1,7 +1,7 @@
 ---
 title: "ABC 猜想與 IUT：一項證明主張及其持續的爭論"
 date: "2026-09-14T13:00:00+09:00"
-lastmod: 2026-11-23
+lastmod: 2026-12-13
 slug: "abc-conjecture"
 image: "eyecatch.jpg"
 categories: ["mathematics", "science"]
@@ -36,11 +36,17 @@ $$c\le K_\varepsilon\operatorname{rad}(abc)^{1+\varepsilon}.$$
 
 謹慎的說明應區分三件事：IUT 論文已在 PRIMS 發表；望月聲稱論文證明了 ABC 猜想；數學家對核心論證的歧見尚未解決。將 ABC 猜想說成已普遍確立的定理並不準確。
 
+## 2026 年 12 月的新聲明
+
+2026 年 12 月 7 日，數學家 Levent Alpöge 宣布，他與一位未具名合作者取得了數論成果，包括數域上的一種 ABC 猜想形式，並大量使用 Claude；證明將於日後公布。但隨附的 41 個 Lean 檔案只有定理陳述，證明均由 `sorry` 取代。滑鐵盧大學 Michael Rubinstein 的獨立解讀指出，檔案沒有證明，不能證實這些主張。截至本次審閱日期，公開資料不足以說明 ABC 猜想已經解決；該聲明與上文的 IUT 爭議不同。
+
 ## 與費馬最後定理的關係
 
 若 ABC 猜想成立，就能推出費馬最後定理：當 $n\ge3$ 時，方程式 $x^n+y^n=z^n$ 沒有正整數解。這是條件式推論，不表示費馬最後定理仍未證明；安德魯·懷爾斯等人早已證明該定理。
 
 假設存在兩兩互質的正整數解 $x,y,z$。那麼對每個正整數 $k$，$(x^{nk},y^{nk},z^{nk})$ 也是符合加法關係的互質三元組。其根基固定不變：$\operatorname{rad}(x^{nk}y^{nk}z^{nk})=\operatorname{rad}(xyz)$，但 $z^{nk}$ 會無限增大。因此會有無限多個三元組違反任意固定 $\varepsilon>0$ 對應的 ABC 上界，導致矛盾。
+
+[Lean 定理陳述檔案（Levent Alpöge）](https://alpo.ge/statements_only.tar.gz)；[獨立解讀（Michael O. Rubinstein，滑鐵盧大學）](https://www.math.uwaterloo.ca/~mrubinst/alpoge_41_statements/)
 
 ## 參考資料
 

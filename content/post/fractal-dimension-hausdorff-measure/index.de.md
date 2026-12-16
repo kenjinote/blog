@@ -24,17 +24,17 @@ Es gibt eine berühmte Frage, die den Beginn der fraktalen Geometrie symbolisier
 
 Auf den ersten Blick scheint diese Frage ein einfaches Vermessungsproblem zu sein. Jedoch verbarg sich darin ein tiefes Paradoxon. Angenommen, wir nähern uns der Länge der Küstenlinie an, indem wir ein Lineal bestimmter Länge (z. B. Länge $\eta = 100 \text{ km}$) verwenden. Wenn wir die Länge des Lineals schrittweise verkleinern ($\eta = 10 \text{ km}, 1 \text{ km}, 1 \text{ m}, \dots$), was passiert dann mit der gemessenen Gesamtlänge? Bei einer glatten Kurve (wie einem Kreis oder einer Parabel) nähert sie sich mit immer kleiner werdendem Lineal einem bestimmten, endlichen Wert an. Dies ist die klassische Definition der Länge einer Kurve (Bogenlänge).
 
-Bei einer echten Küstenlinie ist dies jedoch nicht der Fall. Je kleiner das Lineal wird, desto mehr kleine Buchten und Felsunebenheiten, die zuvor zwischen den Enden des Lineals verborgen geblieben waren, werden nun gemessen, und die Länge der Küstenlinie wächst ins Unendliche. Das bedeutet, dass im Grenzwert, wenn der Maßstab $\eta$ gegen $0$ geht, die Länge der Küstenlinie $L(\eta)$ gegen unendlich divergiert.
+Wie genau eine reale Küste gemessen werden kann, hängt von der Kartenauflösung und dem beschriebenen Gelände ab. Kürzere Messstrecken erfassen kleinere Buchten und Unebenheiten, wodurch der Messwert steigen kann. Der empirische Zusammenhang ist nur für einen endlichen Maßstabsbereich belegt.
 
 ### Der Richardson-Effekt
 
-Dieses Phänomen wurde empirisch vom Meteorologen Lewis Fry Richardson entdeckt. Richardson maß die Längen von Landesgrenzen und Küstenlinien verschiedener Länder in unterschiedlichen Maßstäben und stellte fest, dass zwischen dem Maßstab $\eta$ und der gemessenen Länge $L(\eta)$ folgendes Potenzgesetz gilt:
+Dieser Maßstabseffekt ist aus den empirischen Messungen des Meteorologen Lewis Fry Richardson bekannt. Er maß Grenzen und Küstenlinien in verschiedenen Maßstäben; Mandelbrot erörterte diese Ergebnisse 1967. Im Literaturverzeichnis seiner Arbeit wird Richardsons einschlägige Veröffentlichung im *General Systems Yearbook* 6 (1961) genannt.
 
 $$ L(\eta) \propto \eta^{1-D} $$
 
-Hier ist $D$ eine Konstante, und je komplexer die Küstenlinie ist, desto größer ist der Wert von $D$. Richardson selbst betrachtete dieses $D$ als empirische Konstante, aber Mandelbrot gab ihm eine tiefgreifende mathematische Interpretation. Er erkannte, dass genau dieses $D$ die "Dimension" des Objekts darstellt.
+In diesem empirischen Potenzgesetz ist $D$ ein aus Messdaten geschätzter Exponent. Mandelbrot deutete ihn innerhalb eines geeigneten Maßstabsbereichs als fraktale Dimension; das bedeutet nicht, dass eine feste Dimension für alle Maßstäbe gilt.
 
-Für eine glatte 1-dimensionale Kurve ist $D=1$, und die Länge konvergiert gegen einen konstanten Wert mit $L(\eta) \propto \eta^0 = 1$. Bei extrem komplexen Rändern wie der Küste Großbritanniens ist jedoch $D \approx 1.25$. Da dann $1 - D = -0.25 < 0$ ist, folgt, dass $L(\eta) \to \infty$ für $\eta \to 0$. Diese reelle Dimension, die größer als $1$ und kleiner als $2$ ist, war der erste Ursprung der "fraktalen Dimension".
+Im Modell einer glatten Kurve gilt $D=1$ und die Länge ist maßstabsunabhängig. Auf Grundlage von Richardsons Daten schätzte Mandelbrot für die Westküste Großbritanniens $D \approx 1{,}25$. Mathematisch bis $\eta \to 0$ fortgesetzt, divergiert die Länge bei $D>1$; empirisch wurde das Gesetz jedoch nicht bis zu diesem Grenzwert bestätigt. Reale Küsten haben durch Gelände und Material bedingte untere und obere charakteristische Maßstäbe. Messergebnisse sollten deshalb immer zusammen mit dem verwendeten Maßstab, der Karte und der Definition der Küstenlinie angegeben werden.
 
 ---
 
@@ -62,6 +62,8 @@ $$ d = \frac{\log N}{\log r} $$
 Erweitert man diese Definition auf selbstähnliche Figuren, die keine ganzzahlige Dimension haben, so erhält man die "Ähnlichkeitsdimension".
 
 $$ D_s = \frac{\log N}{\log(1/r)} $$
+
+Erfüllt eine selbstähnliche Menge, die von Ähnlichkeitsabbildungen erzeugt wird, die Offenbedingung, so stimmt ihre Ähnlichkeitsdimension mit der Hausdorff-Dimension überein.
 
 Hier ist $r$ der Skalierungsfaktor ($0 < r < 1$) und $N$ die Anzahl der Teile, die erforderlich ist, um die ursprüngliche Figur mit der verkleinerten Form vollständig zu überdecken. (Wenn $r$ der Verkleinerungsfaktor ist, wird der Nenner zu $\log(1/r)$. Im vorherigen Beispiel wurde $r$ als Multiplikator verwendet, beachten Sie daher die Definition der Symbole).
 
@@ -100,7 +102,7 @@ Die Fläche (das 2-dimensionale Lebesgue-Maß) ist 0, aber die 1-dimensionale L�
 
 ## Kapitel 3: Das äußere Hausdorff-Maß und die strenge Definition der Hausdorff-Dimension
 
-Die Ähnlichkeitsdimension ist intuitiv und leicht zu berechnen, kann aber nur auf Figuren mit "strenger Selbstähnlichkeit" angewendet werden. Um die Dimension natürlicher Fraktale oder mathematisch komplexer Mengen (Mengen, bei denen die Selbstähnlichkeit gestört ist) zu bestimmen, ist eine strenge und universelle Definition der Dimension auf Basis der reellen Analysis und Maßtheorie erforderlich. Dies ist die "Hausdorff-Dimension" (Hausdorff Dimension).
+Die Ähnlichkeitsdimension ist anschaulich und leicht zu berechnen, gilt aber nur für streng selbstähnliche Figuren. Felix Hausdorff entwickelte 1918 einen maßtheoretischen Rahmen für allgemeinere Dimensionsbegriffe. Die Hausdorff-Dimension wurde nicht von Mandelbrot eingeführt; seine Arbeit von 1967 machte Fraktale und Richardsons Skalengesetz bekannter.
 
 1918 erweiterte Felix Hausdorff den maßtheoretischen Ansatz von Carathéodory und definierte ein $d$-dimensionales äußeres Maß für jede nicht-negative reelle Zahl $d$.
 
@@ -116,11 +118,11 @@ Wir fixieren eine nicht-negative reelle Zahl $d \geq 0$. Für jede beliebige $\d
 
 $$ \mathcal{H}_\delta^d(E) = \inf \left\{ \sum_{i=1}^\infty (\operatorname{diam} U_i)^d \mathrel{\Big|} \{U_i\} \text{ ist eine } \delta\text{-Überdeckung von } E \right\} $$
 
-Wenn $\delta$ kleiner wird, werden die Bedingungen für die Überdeckung strenger, was bedeutet, dass die Menge, über die das Infimum gebildet wird, kleiner wird. Daher ist $\mathcal{H}_\delta^d(E)$ monoton wachsend (nicht abnehmend). Folglich existiert der Grenzwert für $\delta \to 0$ (einschließlich $\infty$).
+Wenn $\delta$ kleiner wird, wird die Familie der zulässigen Überdeckungen kleiner. Daher nimmt $\mathcal{H}_\delta^d(E)$ nicht ab, und der Grenzwert für $\delta \to 0$ existiert (einschließlich $\infty$).
 
 $$ \mathcal{H}^d(E) = \lim_{\delta \to 0} \mathcal{H}_\delta^d(E) = \sup_{\delta > 0} \mathcal{H}_\delta^d(E) $$
 
-Dieses $\mathcal{H}^d(E)$ wird als **$d$-dimensionales Hausdorff-Maß** bezeichnet. Maßtheoretisch gesehen handelt es sich hierbei um ein äußeres Maß, das die Borel-Regularität besitzt (es erfüllt die Carathéodory-Bedingung) und auf der Familie der Borel-Mengen ein echtes Maß mit abzählbarer Additivität ist.
+Dieses $\mathcal{H}^d(E)$ wird als **$d$-dimensionales Hausdorff-Maß** bezeichnet. Jede Borel-Menge ist bezüglich des Hausdorffschen äußeren Maßes im Sinne von Carathéodory messbar. Daher ist seine Einschränkung auf die Borel-σ-Algebra ein abzählbar additives Maß.
 
 Im Falle einer ganzzahligen Dimension $d = n$ unterscheidet sich $\mathcal{H}^n(E)$ vom üblichen $n$-dimensionalen Lebesgue-Maß nur um eine Konstante (sie stimmen bei Anpassung der Normierungskonstante exakt überein).
 
@@ -132,7 +134,7 @@ $$ \sum (\operatorname{diam} U_i)^s = \sum (\operatorname{diam} U_i)^{s-d} (\ope
 Wenn $\delta \to 0$, geht auch $\delta^{s-d} \to 0$, sodass $\mathcal{H}^s(E) = 0$ wird.
 Umgekehrt, wenn $\mathcal{H}^s(E) > 0$, dann ist $\mathcal{H}^d(E) = \infty$ für jedes $d < s$.
 
-Das bedeutet: Wenn man $d$ von $0$ an erhöht, ist $\mathcal{H}^d(E)$ bis zu einem bestimmten kritischen Punkt immer $\infty$, und sobald dieser kritische Punkt überschritten ist, wird es immer $0$. Dies zeigt einen extremen "Sprung". Dieser kritische Wert von $d$ wird als **Hausdorff-Dimension** definiert.
+Für $d < \dim_H(E)$ gilt $\mathcal{H}^d(E)=\infty$, für $d > \dim_H(E)$ gilt $\mathcal{H}^d(E)=0$. Beim kritischen Wert $d=\dim_H(E)$ hängt das Maß von der Menge ab und kann null, endlich positiv oder unendlich sein.
 
 $$ \dim_H(E) = \inf \{ d \geq 0 \mid \mathcal{H}^d(E) = 0 \} = \sup \{ d \geq 0 \mid \mathcal{H}^d(E) = \infty \} $$
 
@@ -142,15 +144,20 @@ Die überwältigende Schönheit dieser Definition liegt darin, dass, selbst wenn
 
 ## Kapitel 4: Box-Counting-Dimension (Kapazitätsdimension), Informationsdimension und Packing-Dimension
 
-Die Hausdorff-Dimension ist mathematisch das eleganteste Konzept, eignet sich jedoch nicht für numerische Berechnungen oder die Analyse experimenteller Daten (da es notwendig ist, das Infimum aus unendlichen Überdeckungsmustern zu finden und dann den Grenzwert zu bilden). Daher werden in der angewandten Mathematik und Physik leichter berechenbare Definitionen der fraktalen Dimension verwendet.
+Da die Definition das Infimum über alle zulässigen Überdeckungen und anschließend einen Grenzwert erfordert, ist die direkte Berechnung für eine allgemeine Menge oft schwierig. In angewandter Mathematik und Physik verwendet man deshalb häufig leichter schätzbare Größen wie die Box-Dimension.
 
 ### Box-Counting-Dimension (Kapazitätsdimension, Box-counting Dimension)
 
-Wir unterteilen den Raum in ein Gitter mit der Seitenlänge $\varepsilon$ und bezeichnen die Anzahl der Boxen (Gitterzellen), die sich mit der Zielmenge $E$ überschneiden, mit $N(\varepsilon)$. Dann wird die Box-Counting-Dimension $\dim_B(E)$ wie folgt definiert:
+Teile den Raum in Gitterboxen der Seitenlänge $\varepsilon$ und bezeichne mit $N(\varepsilon)$ die Zahl der Boxen, die die Menge $E$ schneiden.
 
-$$ \dim_B(E) = \lim_{\varepsilon \to 0} \frac{\log N(\varepsilon)}{-\log \varepsilon} $$
+Hier verwenden wir die Standarddefinition der Box-Dimension für eine beschränkte Menge $E$.
+Die untere und obere Box-Dimension werden mit dem jeweiligen unteren und oberen Grenzwert definiert:
 
-Diese Definition ist äußerst praktisch und bildet die Grundlage für Algorithmen (Coverage-Methoden) zur Schätzung fraktaler Dimensionen, z. B. in der Bildanalyse. Es gibt jedoch auch mathematische Nachteile. Zum Beispiel ist die Box-Counting-Dimension der Menge der rationalen Zahlen $\mathbb{Q} \cap [0,1]$ gleich $1$, aber die Hausdorff-Dimension ist $0$, da es sich um eine abzählbare Menge handelt. Im Allgemeinen gilt $\dim_H(E) \leq \dim_B(E)$.
+$$ \underline{\dim}_B(E) = \liminf_{\varepsilon \to 0} \frac{\log N(\varepsilon)}{-\log \varepsilon}, \qquad \overline{\dim}_B(E) = \limsup_{\varepsilon \to 0} \frac{\log N(\varepsilon)}{-\log \varepsilon} $$
+
+Sind diese Grenzwerte gleich, heißt ihr gemeinsamer Wert Box-Dimension. Andernfalls müssen untere und obere Dimension unterschieden werden.
+
+Diese Definition ist äußerst praktisch und bildet die Grundlage für Algorithmen (Coverage-Methoden) zur Schätzung fraktaler Dimensionen, z. B. in der Bildanalyse. Es gibt jedoch auch mathematische Nachteile. Zum Beispiel ist die Box-Counting-Dimension der Menge der rationalen Zahlen $\mathbb{Q} \cap [0,1]$ gleich $1$, aber die Hausdorff-Dimension ist $0$, da es sich um eine abzählbare Menge handelt. Im Allgemeinen gilt $\dim_H(E) \leq \underline{\dim}_B(E) \leq \overline{\dim}_B(E)$.
 
 ### Informationsdimension (Information Dimension) und verallgemeinerte Dimensionen
 
@@ -158,12 +165,14 @@ Wenn eine fraktale Menge eine ungleichmäßige Verteilung aufweist, reicht es ni
 
 $$ D_1 = \lim_{\varepsilon \to 0} \frac{\sum P_i \log P_i}{\log \varepsilon} $$
 
+Die Informationsdimension $D_1$ ist definiert, wenn dieser Grenzwert existiert; andernfalls unterscheidet man untere und obere Informationsdimension.
+
 Darüber hinaus entwickelt sich dies in der Theorie der "Multifraktale", die auf der erweiterten Entropie von Alfréd Rényi basiert, zum Konzept der verallgemeinerten Dimensionen (Rényi-Dimension) $D_q$.
 
 ### Packing-Dimension (Packing Dimension)
 
-Die in den 1980er Jahren von Tricot eingeführte Packing-Dimension $\dim_P(E)$ ist ein Konzept, das dual zur Hausdorff-Dimension ist. Während die Hausdorff-Dimension einen Ansatz wählt, bei dem "die Menge überdeckt wird", wählt die Packing-Dimension einen Ansatz, bei dem "Kugeln in die Menge gepackt werden".
-Streng genommen gilt die Beziehung $\dim_H(E) \leq \dim_P(E) \leq \dim_{\overline{B}}(E)$ (obere Box-Counting-Dimension), und sie stellt ein sehr mächtiges Werkzeug in der probabilistischen Analyse von Mengen dar.
+Die Packungsdimension führten Tricot und Taylor 1982 als Gegenstück zur Hausdorff-Dimension ein. Formal beginnt die Konstruktion mit Packungssummen über disjunkte kleine Kugeln mit Mittelpunkten in $E$; daraus wird die Packungsdimension durch eine äußere Regularisierung über Überdeckungen gewonnen. „Kugeln in die Menge packen“ ist eine anschauliche Vorstellung dieses Verfahrens.
+Für jede Menge gilt $\dim_H(E) \leq \dim_P(E) \leq \overline{\dim}_B(E)$.
 
 ---
 
@@ -181,11 +190,11 @@ Die Menge der Parameter $c$, für die diese Folge bei $n \to \infty$ nicht diver
 
 $$ \mathcal{M} = \left\{ c \in \mathbb{C} \mathrel{\Big|} \sup_{n} |z_n| < \infty, \text{ wobei } z_0 = 0 \right\} $$
 
-Wenn man andererseits $c$ fixiert und den Anfangswert $z_0$ variiert, wird die Menge (deren Rand) von Anfangswerten, für die die Folge beschränkt bleibt, als **Julia-Menge (Julia set)** bezeichnet. Die Mandelbrot-Menge fungiert gewissermaßen als Katalog (ein Parameterraum der Zusammenhänge) für die unzähligen existierenden Julia-Mengen.
+Für festes $c$ heißt die Menge aller Anfangswerte mit beschränkten Bahnen die gefüllte Julia-Menge $K_c$; ihr Rand $J_c=\partial K_c$ ist die Julia-Menge. In dieser quadratischen Familie gilt $c \in \mathcal{M}$ genau dann, wenn $K_c$ zusammenhängend ist. Die Mandelbrot-Menge ist somit der Parameterraum für die Zusammenhangseigenschaft der gefüllten Julia-Mengen.
 
-### Der Satz von Shishikura über die Hausdorff-Dimension des Randes
+### Shishikuras Satz: Dimension des Mandelbrot-Randes
 
-Der Rand der Mandelbrot-Menge $\partial \mathcal{M}$ besitzt eine unvorstellbar komplexe fraktale Struktur. Egal, wie stark man hineinzoomt, es tauchen immer wieder winzige, unendlich verkleinerte Kopien der Mandelbrot-Menge (Mini-Mandelbrots) auf, die durch zahllose Filamente verbunden sind.
+Der Rand der Mandelbrot-Menge ist komplex. Bei geeigneter Wahl des Ausschnitts sind beim Vergrößern kleine Kopien zu erkennen, die der Menge ähneln. Dasselbe Muster tritt jedoch nicht an jedem Randpunkt und auf jeder Skala auf; vollständige Selbstähnlichkeit besteht nicht.
 
 Wie groß ist diese "Komplexität" der Randlinie mathematisch gesehen? Im Jahr 1998 bewies der japanische Mathematiker Mitsuhiro Shishikura einen monumentalen Satz in der komplexen Dynamik.
 
@@ -193,38 +202,44 @@ Wie groß ist diese "Komplexität" der Randlinie mathematisch gesehen? Im Jahr 1
 Die Hausdorff-Dimension des Randes der Mandelbrot-Menge $\partial \mathcal{M}$ ist exakt $2$.
 $$ \dim_H(\partial \mathcal{M}) = 2 $$
 
-Die Tatsache, dass seine Hausdorff-Dimension genau $2$ erreicht – also die Dimension des Raumes selbst –, obwohl es sich lediglich um eine "Linie" (etwas 1-dimensionales) handelt, die eine Grenze in einer Ebene (2-dimensional) zieht, bedeutet, dass $\partial \mathcal{M}$ in der komplexen Ebene so extrem gewellt und gefaltet ist und so unzählig viele feine Strukturen aufweist, dass es den Raum fast vollständig ausfüllt. Ob jedoch das 2-dimensionale Lebesgue-Maß (Fläche) davon positiv ist, bleibt eines der großen ungelösten Probleme der modernen Mathematik.
+Shishikuras Satz besagt, dass die Hausdorff-Dimension des Mandelbrot-Randes $2$ beträgt, also der Dimension der Ebene entspricht. Das zeigt seine geometrische Komplexität, bedeutet aber weder, dass der Rand eine positive Fläche hat, noch dass er die Ebene ausfüllt. Ob sein zweidimensionales Lebesgue-Maß (Fläche) positiv ist, bleibt offen.
 
 ---
 
 ## Kapitel 6: Fraktale in der Physik und der Natur
 
-Die fraktale Geometrie und die Hausdorff-Dimension haben die Grenzen der reinen Mathematik überschritten und übten einen disruptiven Einfluss auf alle Naturwissenschaften wie die Physik, die Biologie und die Kosmologie aus. Es scheint, als hätte die Natur die fraktale Geometrie anstelle der euklidischen Geometrie gewählt.
+Fraktale Geometrie und die Hausdorff-Dimension dienen in Physik, Biologie und Kosmologie dazu, komplexe Formen und Skalenabhängigkeiten zu beschreiben. Viele Strukturen in der Natur lassen sich über bestimmte Bereiche hinweg durch fraktale Modelle annähern.
 
 ### Turbulenz (Turbulence) und Fluiddynamik
 
-Die "Turbulenz", das am schwersten zu verstehende Phänomen in der Fluiddynamik, besitzt eine fraktale Struktur. Nach der Energiekaskaden-Theorie (von Richardson und Kolmogorow) zerfallen große Wirbel in einer turbulenten Strömung in kleinere Wirbel, welche dann selbst wieder zerfallen – ein Prozess, der sich selbstähnlich wiederholt. Die Berechnung der fraktalen Dimension des Bereichs, in dem die Energiedissipation stattfindet (die dissipative Struktur), ist einer der Ansätze zur mathematischen Klärung der Navier-Stokes-Gleichungen.
+Wirbel und Energietransport in turbulenten Strömungen umfassen mehrere Skalen. Die Richardson-Kolmogorow-Kaskade ist ein Modell für dieses Verhalten. Turbulenz ist nicht allgemein ein exaktes Fraktal; bestimmte Strömungen und Dissipationsstrukturen werden jedoch über endliche Skalenbereiche fraktalähnlich untersucht. Das beschreibt die Strömungsstruktur, löst aber nicht die Navier-Stokes-Gleichungen.
 
 ### Der Pfad der Brownschen Bewegung $D=2$
 
-Die "Brownsche Bewegung" (Wiener-Prozess) ist das Phänomen, bei dem sich winzige Partikel in einer Flüssigkeit oder einem Gas unregelmäßig bewegen. Wenn man die Bahn eines solchen Partikels im Raum aufzeichnet, ist diese unendlich gezackt und nirgends differenzierbar.
-Erstaunlicherweise beträgt die Hausdorff-Dimension der Bahn der Standard-Brownschen Bewegung in einem $n \geq 2$-dimensionalen Raum mit der Wahrscheinlichkeit 1 exakt $2$.
+Die Brownsche Bewegung (Wiener-Prozess) modelliert die unregelmäßige Bewegung von Teilchen in Flüssigkeiten oder Gasen. Ein Pfad der standardmäßigen Brownschen Bewegung ist fast sicher überall stetig und nirgends differenzierbar.
 $$ \dim_H(\text{Brownian path}) = 2 \quad \text{fast sicher} $$
-Dies zeigt, dass die Kurve, obwohl sie aus einem 1-dimensionalen Zeitparameter erzeugt wird, den Raum so dicht erkundet, dass sie die flächenmäßige Ausdehnung eines 2-dimensionalen Raumes besitzt.
+Die Hausdorff-Dimension 2 bedeutet, dass die Bahn die Dimension der umgebenden Ebene erreicht. Das bedeutet nicht, dass sie eine positive Fläche hat.
 
-### Die großräumige Struktur von Galaxien (Kosmologie)
-
-Wenn wir in den Nachthimmel blicken, scheinen die Sterne zufällig verstreut zu sein. Kartiert man jedoch die Verteilung von Galaxien im Universum auf großen Skalen in 3D (wie z. B. beim Sloan Digital Sky Survey), so zeigt sich die "großräumige Struktur des Universums", bestehend aus filamentartigen Superhaufen und riesigen Leerräumen (Voids). Die Analyse der Korrelationsfunktion dieser Materieverteilung legt nahe, dass sie auf einer bestimmten Skala eine Selbstähnlichkeit mit einer fraktalen Dimension von $D \approx 1.2$ bis $2.0$ aufweist. Die durch Schwerkraft bedingte Selbstorganisation der Materie bringt Fraktale hervor.
+Auf kleinen Skalen sammeln sich Galaxien in Gruppen und Filamenten; ihre Verteilung kann fraktalähnliche Skalenabhängigkeit zeigen. Einige Galaxiendurchmusterungen finden außerdem auf großen Skalen einen Übergang zur Homogenität, in bestimmten Analysen bei etwa 70–100 $h^{-1}$ Mpc. Der Übergang hängt von Stichprobe und Methode ab. Das gesamte Universum als ein Fraktal mit $D \approx 1{,}2$–$2{,}0$ zu beschreiben, ist daher irreführend.
 
 ### Optimale Transportnetzwerke in Alveolen und Blutgefäßen
 
-Auch in der Biologie sind Fraktale allgegenwärtig. Die Lunge (die Verzweigungsstruktur der Bronchien), das Herz-Kreislauf-System und die neuronalen Netzwerke im Gehirn des Menschen besitzen eine fraktale Struktur.
-Warum hat die natürliche Auslese das Fraktal gewählt? Es ist die optimale Lösung, um "eine unendliche Oberfläche in einem endlichen Volumen (Raum) unterzubringen". Durch die fraktale Verzweigung der Bronchien bleibt das Lungenvolumen konstant, während die Oberfläche für den Sauerstoffaustausch maximiert wird und gleichzeitig der Energieverlust beim Transport des Blutes zu den Zellen in allen Ecken des Körpers minimiert wird. Der Optimierungsmechanismus des Lebens stimmt perfekt mit den Gesetzen der fraktalen Dimensionen aus der Mathematik überein.
+Einige verzweigte biologische Strukturen wie Atemwege und Blutgefäße lassen sich über endliche Bereiche durch fraktale Skalengesetze annähern. Selbstähnlichkeit gilt nur über begrenzte Generationen und Längen; Organgröße und Gewebe setzen Grenzen.
+Verzweigungen können Stoffaustausch und Transport in begrenztem Raum effizient unterstützen. Die Oberfläche einer realen Lunge ist endlich; daraus folgt weder, dass die Evolution ein ideales mathematisches Fraktal gewählt hat, noch dass eine unendliche Oberfläche entsteht.
 
-## Fazit: Die Kontinuität der Dimensionen und ein neues Naturverständnis
+## Schluss: Dimensionen sorgfältig einordnen
 
-Die "ganzzahligen Dimensionen", die uns die euklidische Geometrie geliefert hat, waren ein äußerst nützliches Näherungsmodell für den menschlichen Verstand, um die Welt vereinfacht zu verstehen. Die durch die Entwicklung der Maßtheorie und Mandelbrots Intuition hervorgebrachten "Fraktale" und die "Hausdorff-Dimension" haben jedoch bewiesen, dass Dimensionen nicht nur diskrete Werte von $0, 1, 2, 3$ annehmen, sondern als Kontinuum reeller Zahlen existieren können.
+Reelle Dimensionen sind nützlich, um die Geometrie bestimmter Mengen zu beschreiben. Beispiele wie die Cantor-Menge und die Koch-Kurve zeigen, dass Dimension von der euklidischen Anschauung abweichen kann. In Naturanwendungen ist die fraktale Dimension eine modellabhängige Beschreibung für einen bestimmten Messbereich.
 
-Die Hausdorff-Dimension ist das ultimative Maß, um die in der Natur verborgene "Rauheit", die "unendlichen Details" und die "Ordnung im Chaos" zu quantifizieren. Von Küstenlinien, Bäumen, Blitzen über die Struktur des Universums bis hin zur Beschaffenheit unseres eigenen Körpers – Fraktale sind gewissermaßen die universelle Designsprache des Universums.
+Die Hausdorff-Dimension quantifiziert geometrische Struktur und Rauheit. Bei Küstenlinien, Bäumen oder Turbulenz sollten Messgröße, Definition und Beobachtungsskala genannt werden.
 
-Die Tatsache, dass die Maßtheorie (das äußere Hausdorff-Maß) als abstraktes Extrem der Mathematik die Realität der physikalischen Welt derart präzise beschreibt, macht uns die mysteriöse Korrespondenz zwischen Mathematik und Naturwissenschaften eindrucksvoll bewusst. Die fraktale Geometrie hat die Art und Weise, wie wir die Welt betrachten, von Grund auf verändert.
+## Quellen
+
+- [Benoit B. Mandelbrot, “How Long Is the Coast of Britain? Statistical Self-Similarity and Fractional Dimension,” *Science* 156 (1967), 636–638](https://doi.org/10.1126/science.156.3775.636)
+- [Mitsuhiro Shishikura, “The Hausdorff Dimension of the Boundary of the Mandelbrot Set and Julia Sets,” *Annals of Mathematics* 147 (1998)](https://arxiv.org/abs/math/9201282)
+- [The WiggleZ Dark Energy Survey: the transition to large-scale cosmic homogeneity, *MNRAS* 425 (2012)](https://academic.oup.com/mnras/article/425/1/116/996621)
+- [T. R. Nelson, B. J. West, and A. L. Goldberger, “The fractal lung: universal and species-related scaling patterns,” *Experientia* 46, no. 3 (1990), 251–254](https://pubmed.ncbi.nlm.nih.gov/2311717/)
+- [Wolfram MathWorld: Coastline Paradox](https://mathworld.wolfram.com/CoastlineParadox.html)
+- [Kenneth Falconer, “A Selective Survey of Projections,” section “Packing measure and dimension”](https://people.maths.bris.ac.uk/~matmj/falconer.pdf)
+- [John E. Hutchinson, “Fractals and Self-Similarity,” *Indiana University Mathematics Journal* 30 (1981), 713–747](https://doi.org/10.1512/iumj.1981.30.30055)
+- [H. G. E. Hentschel and I. Procaccia, “The infinite number of generalized dimensions of fractals and strange attractors,” *Physica D* 8 (1983), 435–444](https://doi.org/10.1016/0167-2789(83)90235-X)

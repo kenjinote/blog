@@ -106,3 +106,20 @@ IoT 디바이스의 대부분은 저렴하고 소비 전력이 낮은 마이크�
 엣지 컴퓨팅은 클라우드를 대체하는 것이 아닙니다. 오히려 클라우드의 가치를 극대화하기 위한 필수불가결한 파트너입니다. 가치가 낮은 대량의 원시 데이터를 엣지에서 필터링하고, 실시간성이 요구되는 판단을 로컬에서 내립니다. 그리고 장기적인 인사이트 도출이나 시스템 전체의 오케스트레이션은 클라우드가 담당합니다.
 
 이러한 "책임의 분산"이야말로 수천억 개의 디바이스가 연결될 미래의 IoT 사회를 지탱하는 유일한 지속 가능한 아키텍처입니다. 소프트웨어 엔지니어나 아키텍트는 클라우드 일변도의 사고에서 벗어나, 시스템 전체에 걸친 데이터의 흐름과 처리의 최적 배치를 설계하는 시각을 갖는 것이 앞으로의 시대에서 강력히 요구됩니다.
+
+## 배포 방식은 사용 사례에 따라 달라집니다
+
+디바이스 수, 차량 데이터량, 클라우드 왕복 지연에는 보편적인 단일 수치가 없습니다. 센서 설정, 네트워크 경로, 압축, 혼잡, 처리 시간에 따라 달라집니다. Shannon 정리는 이상적인 가정 아래 채널의 이론적 용량을 설명하며 실제 네트워크 붕괴를 예측하지 않습니다.
+
+GDPR은 EEA 밖으로의 개인정보 이전에 조건을 두지만 적정성 결정과 적절한 보호조치 같은 방법이 있으며, 국외 이전을 일괄 금지하지 않습니다. 로컬 저장만으로 기기 도난이나 취약한 보안이 자동으로 방지되지는 않습니다. 무선 통신과 연산의 전력 비교는 기기, 무선 방식, duty cycle에 따라 다릅니다.
+
+Edge와 fog의 용어와 경계는 기준에 따라 다릅니다. TinyML 전력은 기기와 모델에 따라 다르고 음성 비서 처리가 항상 전부 기기 안에서 끝나는 것은 아닙니다. 학습과 추론 위치는 workload에 맞춰 정하며, 일부 시스템은 중앙 클라우드가 더 적합할 수 있습니다.
+
+## 참고 자료
+
+- [IETF RFC 9556: IoT Edge Challenges and Functions](https://www.rfc-editor.org/rfc/rfc9556.html)
+- [NIST SP 500-325: Fog Computing Conceptual Model](https://csrc.nist.gov/pubs/sp/500/325/final)
+- [European Data Protection Board: International data transfers](https://www.edpb.europa.eu/sme/be-compliant/international-data-transfers_en)
+- [ITU-T L.1341 (2025): Energy efficiency in intelligent IoT platforms](https://www.itu.int/epublications/publication/itu-t-l-1341-2025-12-functional-requirements-for-energy-efficiency-in-intelligent-internet-of-things-platforms)
+- [Arm Learning Paths: Edge AI overview](https://learn.arm.com/learning-paths/embedded-and-microcontrollers/edge/overview/)
+- [AWS: What is edge inference?](https://aws.amazon.com/what-is/edge-inference/)

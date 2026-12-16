@@ -1,6 +1,6 @@
 ---
 title: "Cara Kerja Lokomotif Uap: Simbol Revolusi Industri"
-description: "Bagaimana batu bara dan air memutar roda besi raksasa."
+description: "Cara kerja bersama ketel, silinder, roda penggerak, dan mekanisme katup pada lokomotif uap."
 slug: steam-locomotive-mechanism
 categories: ["technology", "history"]
 tags: ["tech", "history", "steam-engine", "locomotive"]
@@ -8,11 +8,10 @@ date: 2026-10-01T21:47:14+09:00
 image: eyecatch.jpg
 ---
 
-Lokomotif uap adalah simbol Revolusi Industri yang secara fundamental mengubah sejarah manusia, mewakili puncak termodinamika dan teknik mesin. Pada artikel ini, kami membedah proses dari pembakaran batu bara hingga putaran roda besar.
+Lokomotif uap mengubah energi kimia bahan bakar menjadi panas dan tekanan uap, lalu memakai piston dan batang penghubung untuk memutar roda. Artikel ini menjelaskan secara ringkas ketel pipa api dan mesin uap bolak-balik yang umum. Rancangan berbeda menurut lokomotif dan zamannya.
 
 ## 1. Pertukaran Panas di Boiler: Kelahiran Energi
-Jantung lokomotif uap adalah boiler. Batu bara dibakar di kotak api, dan gas pembakaran bersuhu tinggi yang dihasilkan bergerak melalui tabung api yang panjang dan sempit menuju kotak asap. Tabung api dikelilingi oleh air, yang mendidih melalui pertukaran panas, menjadi uap jenuh bertekanan tinggi. Melewati superheater mengubahnya menjadi uap super panas yang lebih padat energi.
-
+Bahan bakar dibakar di kotak api; gas panas melewati pipa ketel dan memanaskan air. Pada lokomotif yang memakai superheater, uap jenuh dipanaskan lagi; tidak semua lokomotif memilikinya.
 ```mermaid
 graph TD
     A["Batu Bara dan Udara"] -- "Pembakaran" --> B["Kotak Api (Panas)"]
@@ -22,10 +21,15 @@ graph TD
 ```
 
 ## 2. Silinder dan Piston: Dari Tekanan ke Gerakan Bolak-balik
-Uap bertekanan tinggi yang dihasilkan dikirim ke dalam silinder melalui katup throttle. Di dalam silinder, uap secara bergantian disuntikkan melalui port uap, dengan keras mendorong piston bolak-balik. Uap yang mengembang dibuang melalui cerobong asap. Efek draf ini selanjutnya mendorong pembakaran di kotak api, menciptakan sistem yang mandiri.
+Katup regulator dan mekanisme katup memasukkan uap bergantian ke kedua sisi silinder. Uap buang melewati pipa buang dan pipa sembur ke kotak asap lalu cerobong. Semburan ini menurunkan tekanan di kotak asap dan menarik udara melalui kisi, kotak api, serta pipa ketel untuk membantu pembakaran. Lokomotif tetap membutuhkan bahan bakar dan air, jadi keseluruhan mesin bukan sistem yang sepenuhnya mandiri.
 
 ## 3. Mekanisme Engkol: Dari Gerakan Bolak-balik ke Putar
-Gerakan bolak-balik linier dari piston ditransmisikan ke batang utama melalui batang piston dan crosshead. Batang utama terhubung ke crankpin pada roda penggerak, di mana gerakan bolak-balik diubah menjadi gerakan putar yang halus. Batang samping menghubungkan beberapa roda penggerak bersama-sama, menghasilkan upaya traksi yang sangat besar.
+Batang piston dan crosshead meneruskan gerak ke batang penggerak, yang memutar pin engkol pada roda penggerak. Batang kopel menghubungkan beberapa roda. Pada lokomotif multi-silinder, fase engkol biasanya dibuat berselisih untuk mengurangi putaran tidak rata dan pengaruh titik mati. Gaya tarik di rel juga dibatasi oleh daya lekat roda dan rel.
 
-## 4. Roda Gigi Katup Walschaerts: Mekanisme Utama
-Roda gigi katup secara tepat mengontrol waktu masuk dan keluarnya uap. "Roda gigi katup Walschaerts" yang banyak digunakan menggunakan engkol balik dan tautan ekspansi untuk menyesuaikan jumlah dan waktu uap yang memasuki silinder (cutoff) dengan mulus. Ini menyeimbangkan torsi tinggi saat startup dengan efisiensi pada kecepatan tinggi, dan memungkinkan peralihan antara maju dan mundur. Pergerakan batang-batang yang terkait erat ini adalah puncak dari keindahan mekanis.\n
+## 4. Mekanisme katup Walschaerts: mengatur aliran uap
+Mekanisme katup Walschaerts (juga disebut Heusinger di Britania) memakai bagian seperti engkol balik, batang eksentrik, dan link ekspansi untuk mengatur pemasukan, pembuangan, serta cut-off uap. Tuas pembalik mengatur cut-off dan arah maju atau mundur. Cut-off panjang dapat dipakai saat mulai berjalan atau membawa beban berat, dan yang lebih pendek saat melaju; setelan yang tepat bergantung pada lokomotif dan kondisi, bukan jaminan efisiensi tertentu.
+
+## Bacaan lanjutan
+
+- [Thermal Engineering Laboratory: The Walschaert System (aliran uap dan mekanisme katup)](https://mech.sliet.ac.in/files/2025/03/Thermal-Engineering-Lab-PCME-211.pdf)
+- [Locomotive Engine Running and Management: Draft Appliances (tarikan dari uap buang)](https://www.catskillarchive.com/rrextra/chapt23.Html)

@@ -1,0 +1,464 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/dynamic-programming-dp-introduction-knapsack-fibonacci/index.en.md": {
+      "source": "post/dynamic-programming-dp-introduction-knapsack-fibonacci/index.md",
+      "sourceHash": "e16cae3121b18a077e57aaeff2ada3a0fe9db9acce4cf24ee004b4fa9fd2e561",
+      "translationHash": "664f5116c9680fd676ca1a79383732720ccd1d0c9309616d842b14485ed7a4cf",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "全本文を原文と対照。DPの典型的性質、トップダウン/ボトムアップ、Fibonacci、0-1ナップサック、編集距離、メモリ削減、適用限界と学習要点を確認。矛盾した貪欲法例と翻訳だけに重複していたPart 40を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "dynamic programming/DP、memoization/tabulation、optimal substructure/overlapping subproblems、0-1 knapsack、Levenshtein/edit distance、state/base case/transition、pseudo-polynomial timeの訳と概念対応を確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Fibonacci再帰、ナップサックの容量分岐・基底値・降順1次元更新、編集距離の挿入/削除/置換と空文字列境界、O(NW)擬多項式性を確認。英語版の壊れたLaTeX制御文字も修復。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版すべてのPythonコードブロックを抽出して構文コンパイル。Fibonacci各方式でn=10の55、2次元/1次元ナップサックで代表例の最適値6を確認。MermaidはF(5)の再帰呼び出し図として確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "MIT OCW Lecture 19 PDFとUniversity of Marylandのアルゴリズム講義PDFをブラウズして参照先を確認。13版で同一参考資料2件。ドイツ語の存在しない内部リンクを平文に修正、繁体字の内部リンク5件は対象ページの存在を確認。隔離HTMLで全13言語のcanonical/hreflangと全遷移先を検査。"
+        }
+      },
+      "summary": "日本語原文と全12翻訳を照合し、問題設定・数式・コード・重複節・言語リンクを修正。",
+      "limitations": [
+        "校閲者はCodex (AI)。各翻訳の自然さ・地域用語・教育文体についてネイティブ話者の校閲は未実施。",
+        "外部2資料を確認したが、全リンク先の全節を網羅検証したものではない。",
+        "記事単体のHugo本番モードbuildとHTMLを検査。サイト全体build、公開、公開後の確認は未実施。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/dynamic-programming-dp-introduction-knapsack-fibonacci/index.zh-cn.md": {
+      "source": "post/dynamic-programming-dp-introduction-knapsack-fibonacci/index.md",
+      "sourceHash": "e16cae3121b18a077e57aaeff2ada3a0fe9db9acce4cf24ee004b4fa9fd2e561",
+      "translationHash": "a5a7db4bcf85bb04ac93036bdbb1111481b7a3a20958977009004894e12f5b86",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "全本文を原文と対照。DPの典型的性質、トップダウン/ボトムアップ、Fibonacci、0-1ナップサック、編集距離、メモリ削減、適用限界と学習要点を確認。矛盾した貪欲法例と翻訳だけに重複していたPart 40を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "dynamic programming/DP、memoization/tabulation、optimal substructure/overlapping subproblems、0-1 knapsack、Levenshtein/edit distance、state/base case/transition、pseudo-polynomial timeの訳と概念対応を確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Fibonacci再帰、ナップサックの容量分岐・基底値・降順1次元更新、編集距離の挿入/削除/置換と空文字列境界、O(NW)擬多項式性を確認。英語版の壊れたLaTeX制御文字も修復。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版すべてのPythonコードブロックを抽出して構文コンパイル。Fibonacci各方式でn=10の55、2次元/1次元ナップサックで代表例の最適値6を確認。MermaidはF(5)の再帰呼び出し図として確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "MIT OCW Lecture 19 PDFとUniversity of Marylandのアルゴリズム講義PDFをブラウズして参照先を確認。13版で同一参考資料2件。ドイツ語の存在しない内部リンクを平文に修正、繁体字の内部リンク5件は対象ページの存在を確認。隔離HTMLで全13言語のcanonical/hreflangと全遷移先を検査。"
+        }
+      },
+      "summary": "日本語原文と全12翻訳を照合し、問題設定・数式・コード・重複節・言語リンクを修正。",
+      "limitations": [
+        "校閲者はCodex (AI)。各翻訳の自然さ・地域用語・教育文体についてネイティブ話者の校閲は未実施。",
+        "外部2資料を確認したが、全リンク先の全節を網羅検証したものではない。",
+        "記事単体のHugo本番モードbuildとHTMLを検査。サイト全体build、公開、公開後の確認は未実施。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/dynamic-programming-dp-introduction-knapsack-fibonacci/index.es.md": {
+      "source": "post/dynamic-programming-dp-introduction-knapsack-fibonacci/index.md",
+      "sourceHash": "e16cae3121b18a077e57aaeff2ada3a0fe9db9acce4cf24ee004b4fa9fd2e561",
+      "translationHash": "7af06ee8612717bc63fc1ca82375c0473b8b6c5931730c32a081edf1baf4cc3a",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "全本文を原文と対照。DPの典型的性質、トップダウン/ボトムアップ、Fibonacci、0-1ナップサック、編集距離、メモリ削減、適用限界と学習要点を確認。矛盾した貪欲法例と翻訳だけに重複していたPart 40を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "dynamic programming/DP、memoization/tabulation、optimal substructure/overlapping subproblems、0-1 knapsack、Levenshtein/edit distance、state/base case/transition、pseudo-polynomial timeの訳と概念対応を確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Fibonacci再帰、ナップサックの容量分岐・基底値・降順1次元更新、編集距離の挿入/削除/置換と空文字列境界、O(NW)擬多項式性を確認。英語版の壊れたLaTeX制御文字も修復。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版すべてのPythonコードブロックを抽出して構文コンパイル。Fibonacci各方式でn=10の55、2次元/1次元ナップサックで代表例の最適値6を確認。MermaidはF(5)の再帰呼び出し図として確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "MIT OCW Lecture 19 PDFとUniversity of Marylandのアルゴリズム講義PDFをブラウズして参照先を確認。13版で同一参考資料2件。ドイツ語の存在しない内部リンクを平文に修正、繁体字の内部リンク5件は対象ページの存在を確認。隔離HTMLで全13言語のcanonical/hreflangと全遷移先を検査。"
+        }
+      },
+      "summary": "日本語原文と全12翻訳を照合し、問題設定・数式・コード・重複節・言語リンクを修正。",
+      "limitations": [
+        "校閲者はCodex (AI)。各翻訳の自然さ・地域用語・教育文体についてネイティブ話者の校閲は未実施。",
+        "外部2資料を確認したが、全リンク先の全節を網羅検証したものではない。",
+        "記事単体のHugo本番モードbuildとHTMLを検査。サイト全体build、公開、公開後の確認は未実施。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/dynamic-programming-dp-introduction-knapsack-fibonacci/index.ko.md": {
+      "source": "post/dynamic-programming-dp-introduction-knapsack-fibonacci/index.md",
+      "sourceHash": "e16cae3121b18a077e57aaeff2ada3a0fe9db9acce4cf24ee004b4fa9fd2e561",
+      "translationHash": "f8948f16631b33a3c6e20a5f2655c990c153700bbbdfd9a4a14814eea62a59c5",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "全本文を原文と対照。DPの典型的性質、トップダウン/ボトムアップ、Fibonacci、0-1ナップサック、編集距離、メモリ削減、適用限界と学習要点を確認。矛盾した貪欲法例と翻訳だけに重複していたPart 40を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "dynamic programming/DP、memoization/tabulation、optimal substructure/overlapping subproblems、0-1 knapsack、Levenshtein/edit distance、state/base case/transition、pseudo-polynomial timeの訳と概念対応を確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Fibonacci再帰、ナップサックの容量分岐・基底値・降順1次元更新、編集距離の挿入/削除/置換と空文字列境界、O(NW)擬多項式性を確認。英語版の壊れたLaTeX制御文字も修復。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版すべてのPythonコードブロックを抽出して構文コンパイル。Fibonacci各方式でn=10の55、2次元/1次元ナップサックで代表例の最適値6を確認。MermaidはF(5)の再帰呼び出し図として確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "MIT OCW Lecture 19 PDFとUniversity of Marylandのアルゴリズム講義PDFをブラウズして参照先を確認。13版で同一参考資料2件。ドイツ語の存在しない内部リンクを平文に修正、繁体字の内部リンク5件は対象ページの存在を確認。隔離HTMLで全13言語のcanonical/hreflangと全遷移先を検査。"
+        }
+      },
+      "summary": "日本語原文と全12翻訳を照合し、問題設定・数式・コード・重複節・言語リンクを修正。",
+      "limitations": [
+        "校閲者はCodex (AI)。各翻訳の自然さ・地域用語・教育文体についてネイティブ話者の校閲は未実施。",
+        "外部2資料を確認したが、全リンク先の全節を網羅検証したものではない。",
+        "記事単体のHugo本番モードbuildとHTMLを検査。サイト全体build、公開、公開後の確認は未実施。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/dynamic-programming-dp-introduction-knapsack-fibonacci/index.pt.md": {
+      "source": "post/dynamic-programming-dp-introduction-knapsack-fibonacci/index.md",
+      "sourceHash": "e16cae3121b18a077e57aaeff2ada3a0fe9db9acce4cf24ee004b4fa9fd2e561",
+      "translationHash": "93b1ea265eada9409c6dfd35e1dbdaf74eb6dd7825c270e0cc2b06deb1d71c6b",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "全本文を原文と対照。DPの典型的性質、トップダウン/ボトムアップ、Fibonacci、0-1ナップサック、編集距離、メモリ削減、適用限界と学習要点を確認。矛盾した貪欲法例と翻訳だけに重複していたPart 40を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "dynamic programming/DP、memoization/tabulation、optimal substructure/overlapping subproblems、0-1 knapsack、Levenshtein/edit distance、state/base case/transition、pseudo-polynomial timeの訳と概念対応を確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Fibonacci再帰、ナップサックの容量分岐・基底値・降順1次元更新、編集距離の挿入/削除/置換と空文字列境界、O(NW)擬多項式性を確認。英語版の壊れたLaTeX制御文字も修復。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版すべてのPythonコードブロックを抽出して構文コンパイル。Fibonacci各方式でn=10の55、2次元/1次元ナップサックで代表例の最適値6を確認。MermaidはF(5)の再帰呼び出し図として確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "MIT OCW Lecture 19 PDFとUniversity of Marylandのアルゴリズム講義PDFをブラウズして参照先を確認。13版で同一参考資料2件。ドイツ語の存在しない内部リンクを平文に修正、繁体字の内部リンク5件は対象ページの存在を確認。隔離HTMLで全13言語のcanonical/hreflangと全遷移先を検査。"
+        }
+      },
+      "summary": "日本語原文と全12翻訳を照合し、問題設定・数式・コード・重複節・言語リンクを修正。",
+      "limitations": [
+        "校閲者はCodex (AI)。各翻訳の自然さ・地域用語・教育文体についてネイティブ話者の校閲は未実施。",
+        "外部2資料を確認したが、全リンク先の全節を網羅検証したものではない。",
+        "記事単体のHugo本番モードbuildとHTMLを検査。サイト全体build、公開、公開後の確認は未実施。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/dynamic-programming-dp-introduction-knapsack-fibonacci/index.zh-tw.md": {
+      "source": "post/dynamic-programming-dp-introduction-knapsack-fibonacci/index.md",
+      "sourceHash": "e16cae3121b18a077e57aaeff2ada3a0fe9db9acce4cf24ee004b4fa9fd2e561",
+      "translationHash": "5db292fa68df76398882afc8bd9e75e471e51a4751fecb58ca273d5f429720e7",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "全本文を原文と対照。DPの典型的性質、トップダウン/ボトムアップ、Fibonacci、0-1ナップサック、編集距離、メモリ削減、適用限界と学習要点を確認。矛盾した貪欲法例と翻訳だけに重複していたPart 40を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "dynamic programming/DP、memoization/tabulation、optimal substructure/overlapping subproblems、0-1 knapsack、Levenshtein/edit distance、state/base case/transition、pseudo-polynomial timeの訳と概念対応を確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Fibonacci再帰、ナップサックの容量分岐・基底値・降順1次元更新、編集距離の挿入/削除/置換と空文字列境界、O(NW)擬多項式性を確認。英語版の壊れたLaTeX制御文字も修復。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版すべてのPythonコードブロックを抽出して構文コンパイル。Fibonacci各方式でn=10の55、2次元/1次元ナップサックで代表例の最適値6を確認。MermaidはF(5)の再帰呼び出し図として確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "MIT OCW Lecture 19 PDFとUniversity of Marylandのアルゴリズム講義PDFをブラウズして参照先を確認。13版で同一参考資料2件。ドイツ語の存在しない内部リンクを平文に修正、繁体字の内部リンク5件は対象ページの存在を確認。隔離HTMLで全13言語のcanonical/hreflangと全遷移先を検査。"
+        }
+      },
+      "summary": "日本語原文と全12翻訳を照合し、問題設定・数式・コード・重複節・言語リンクを修正。",
+      "limitations": [
+        "校閲者はCodex (AI)。各翻訳の自然さ・地域用語・教育文体についてネイティブ話者の校閲は未実施。",
+        "外部2資料を確認したが、全リンク先の全節を網羅検証したものではない。",
+        "記事単体のHugo本番モードbuildとHTMLを検査。サイト全体build、公開、公開後の確認は未実施。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/dynamic-programming-dp-introduction-knapsack-fibonacci/index.hi.md": {
+      "source": "post/dynamic-programming-dp-introduction-knapsack-fibonacci/index.md",
+      "sourceHash": "e16cae3121b18a077e57aaeff2ada3a0fe9db9acce4cf24ee004b4fa9fd2e561",
+      "translationHash": "522c15f2aa0f5f8c830d5ab10d311ec58a6d7fda4896c70f52c296ba046087d3",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "全本文を原文と対照。DPの典型的性質、トップダウン/ボトムアップ、Fibonacci、0-1ナップサック、編集距離、メモリ削減、適用限界と学習要点を確認。矛盾した貪欲法例と翻訳だけに重複していたPart 40を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "dynamic programming/DP、memoization/tabulation、optimal substructure/overlapping subproblems、0-1 knapsack、Levenshtein/edit distance、state/base case/transition、pseudo-polynomial timeの訳と概念対応を確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Fibonacci再帰、ナップサックの容量分岐・基底値・降順1次元更新、編集距離の挿入/削除/置換と空文字列境界、O(NW)擬多項式性を確認。英語版の壊れたLaTeX制御文字も修復。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版すべてのPythonコードブロックを抽出して構文コンパイル。Fibonacci各方式でn=10の55、2次元/1次元ナップサックで代表例の最適値6を確認。MermaidはF(5)の再帰呼び出し図として確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "MIT OCW Lecture 19 PDFとUniversity of Marylandのアルゴリズム講義PDFをブラウズして参照先を確認。13版で同一参考資料2件。ドイツ語の存在しない内部リンクを平文に修正、繁体字の内部リンク5件は対象ページの存在を確認。隔離HTMLで全13言語のcanonical/hreflangと全遷移先を検査。"
+        }
+      },
+      "summary": "日本語原文と全12翻訳を照合し、問題設定・数式・コード・重複節・言語リンクを修正。",
+      "limitations": [
+        "校閲者はCodex (AI)。各翻訳の自然さ・地域用語・教育文体についてネイティブ話者の校閲は未実施。",
+        "外部2資料を確認したが、全リンク先の全節を網羅検証したものではない。",
+        "記事単体のHugo本番モードbuildとHTMLを検査。サイト全体build、公開、公開後の確認は未実施。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/dynamic-programming-dp-introduction-knapsack-fibonacci/index.fr.md": {
+      "source": "post/dynamic-programming-dp-introduction-knapsack-fibonacci/index.md",
+      "sourceHash": "e16cae3121b18a077e57aaeff2ada3a0fe9db9acce4cf24ee004b4fa9fd2e561",
+      "translationHash": "45fa11a292bf401b189a1cb46aa2e6fc18602c45591f4ed0acfc0013fb5bcee6",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "全本文を原文と対照。DPの典型的性質、トップダウン/ボトムアップ、Fibonacci、0-1ナップサック、編集距離、メモリ削減、適用限界と学習要点を確認。矛盾した貪欲法例と翻訳だけに重複していたPart 40を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "dynamic programming/DP、memoization/tabulation、optimal substructure/overlapping subproblems、0-1 knapsack、Levenshtein/edit distance、state/base case/transition、pseudo-polynomial timeの訳と概念対応を確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Fibonacci再帰、ナップサックの容量分岐・基底値・降順1次元更新、編集距離の挿入/削除/置換と空文字列境界、O(NW)擬多項式性を確認。英語版の壊れたLaTeX制御文字も修復。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版すべてのPythonコードブロックを抽出して構文コンパイル。Fibonacci各方式でn=10の55、2次元/1次元ナップサックで代表例の最適値6を確認。MermaidはF(5)の再帰呼び出し図として確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "MIT OCW Lecture 19 PDFとUniversity of Marylandのアルゴリズム講義PDFをブラウズして参照先を確認。13版で同一参考資料2件。ドイツ語の存在しない内部リンクを平文に修正、繁体字の内部リンク5件は対象ページの存在を確認。隔離HTMLで全13言語のcanonical/hreflangと全遷移先を検査。"
+        }
+      },
+      "summary": "日本語原文と全12翻訳を照合し、問題設定・数式・コード・重複節・言語リンクを修正。",
+      "limitations": [
+        "校閲者はCodex (AI)。各翻訳の自然さ・地域用語・教育文体についてネイティブ話者の校閲は未実施。",
+        "外部2資料を確認したが、全リンク先の全節を網羅検証したものではない。",
+        "記事単体のHugo本番モードbuildとHTMLを検査。サイト全体build、公開、公開後の確認は未実施。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/dynamic-programming-dp-introduction-knapsack-fibonacci/index.de.md": {
+      "source": "post/dynamic-programming-dp-introduction-knapsack-fibonacci/index.md",
+      "sourceHash": "e16cae3121b18a077e57aaeff2ada3a0fe9db9acce4cf24ee004b4fa9fd2e561",
+      "translationHash": "5d941f1854dba113fd113e58a848ecaba9c8ba467a111f287e48091432d36f48",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "全本文を原文と対照。DPの典型的性質、トップダウン/ボトムアップ、Fibonacci、0-1ナップサック、編集距離、メモリ削減、適用限界と学習要点を確認。矛盾した貪欲法例と翻訳だけに重複していたPart 40を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "dynamic programming/DP、memoization/tabulation、optimal substructure/overlapping subproblems、0-1 knapsack、Levenshtein/edit distance、state/base case/transition、pseudo-polynomial timeの訳と概念対応を確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Fibonacci再帰、ナップサックの容量分岐・基底値・降順1次元更新、編集距離の挿入/削除/置換と空文字列境界、O(NW)擬多項式性を確認。英語版の壊れたLaTeX制御文字も修復。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版すべてのPythonコードブロックを抽出して構文コンパイル。Fibonacci各方式でn=10の55、2次元/1次元ナップサックで代表例の最適値6を確認。MermaidはF(5)の再帰呼び出し図として確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "MIT OCW Lecture 19 PDFとUniversity of Marylandのアルゴリズム講義PDFをブラウズして参照先を確認。13版で同一参考資料2件。ドイツ語の存在しない内部リンクを平文に修正、繁体字の内部リンク5件は対象ページの存在を確認。隔離HTMLで全13言語のcanonical/hreflangと全遷移先を検査。"
+        }
+      },
+      "summary": "日本語原文と全12翻訳を照合し、問題設定・数式・コード・重複節・言語リンクを修正。",
+      "limitations": [
+        "校閲者はCodex (AI)。各翻訳の自然さ・地域用語・教育文体についてネイティブ話者の校閲は未実施。",
+        "外部2資料を確認したが、全リンク先の全節を網羅検証したものではない。",
+        "記事単体のHugo本番モードbuildとHTMLを検査。サイト全体build、公開、公開後の確認は未実施。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/dynamic-programming-dp-introduction-knapsack-fibonacci/index.ar.md": {
+      "source": "post/dynamic-programming-dp-introduction-knapsack-fibonacci/index.md",
+      "sourceHash": "e16cae3121b18a077e57aaeff2ada3a0fe9db9acce4cf24ee004b4fa9fd2e561",
+      "translationHash": "a86709fe54835057994e726721dd9e7695c53ed5dcedeb19c51443dca5eefb73",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "全本文を原文と対照。DPの典型的性質、トップダウン/ボトムアップ、Fibonacci、0-1ナップサック、編集距離、メモリ削減、適用限界と学習要点を確認。矛盾した貪欲法例と翻訳だけに重複していたPart 40を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "dynamic programming/DP、memoization/tabulation、optimal substructure/overlapping subproblems、0-1 knapsack、Levenshtein/edit distance、state/base case/transition、pseudo-polynomial timeの訳と概念対応を確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Fibonacci再帰、ナップサックの容量分岐・基底値・降順1次元更新、編集距離の挿入/削除/置換と空文字列境界、O(NW)擬多項式性を確認。英語版の壊れたLaTeX制御文字も修復。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版すべてのPythonコードブロックを抽出して構文コンパイル。Fibonacci各方式でn=10の55、2次元/1次元ナップサックで代表例の最適値6を確認。MermaidはF(5)の再帰呼び出し図として確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "MIT OCW Lecture 19 PDFとUniversity of Marylandのアルゴリズム講義PDFをブラウズして参照先を確認。13版で同一参考資料2件。ドイツ語の存在しない内部リンクを平文に修正、繁体字の内部リンク5件は対象ページの存在を確認。隔離HTMLで全13言語のcanonical/hreflangと全遷移先を検査。"
+        }
+      },
+      "summary": "日本語原文と全12翻訳を照合し、問題設定・数式・コード・重複節・言語リンクを修正。",
+      "limitations": [
+        "校閲者はCodex (AI)。各翻訳の自然さ・地域用語・教育文体についてネイティブ話者の校閲は未実施。",
+        "外部2資料を確認したが、全リンク先の全節を網羅検証したものではない。",
+        "記事単体のHugo本番モードbuildとHTMLを検査。サイト全体build、公開、公開後の確認は未実施。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/dynamic-programming-dp-introduction-knapsack-fibonacci/index.ru.md": {
+      "source": "post/dynamic-programming-dp-introduction-knapsack-fibonacci/index.md",
+      "sourceHash": "e16cae3121b18a077e57aaeff2ada3a0fe9db9acce4cf24ee004b4fa9fd2e561",
+      "translationHash": "297277ac28d009fd3fcec7f94699f93c592f8102de9804090825ceef0f5c2c98",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "全本文を原文と対照。DPの典型的性質、トップダウン/ボトムアップ、Fibonacci、0-1ナップサック、編集距離、メモリ削減、適用限界と学習要点を確認。矛盾した貪欲法例と翻訳だけに重複していたPart 40を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "dynamic programming/DP、memoization/tabulation、optimal substructure/overlapping subproblems、0-1 knapsack、Levenshtein/edit distance、state/base case/transition、pseudo-polynomial timeの訳と概念対応を確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Fibonacci再帰、ナップサックの容量分岐・基底値・降順1次元更新、編集距離の挿入/削除/置換と空文字列境界、O(NW)擬多項式性を確認。英語版の壊れたLaTeX制御文字も修復。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版すべてのPythonコードブロックを抽出して構文コンパイル。Fibonacci各方式でn=10の55、2次元/1次元ナップサックで代表例の最適値6を確認。MermaidはF(5)の再帰呼び出し図として確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "MIT OCW Lecture 19 PDFとUniversity of Marylandのアルゴリズム講義PDFをブラウズして参照先を確認。13版で同一参考資料2件。ドイツ語の存在しない内部リンクを平文に修正、繁体字の内部リンク5件は対象ページの存在を確認。隔離HTMLで全13言語のcanonical/hreflangと全遷移先を検査。"
+        }
+      },
+      "summary": "日本語原文と全12翻訳を照合し、問題設定・数式・コード・重複節・言語リンクを修正。",
+      "limitations": [
+        "校閲者はCodex (AI)。各翻訳の自然さ・地域用語・教育文体についてネイティブ話者の校閲は未実施。",
+        "外部2資料を確認したが、全リンク先の全節を網羅検証したものではない。",
+        "記事単体のHugo本番モードbuildとHTMLを検査。サイト全体build、公開、公開後の確認は未実施。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/dynamic-programming-dp-introduction-knapsack-fibonacci/index.id.md": {
+      "source": "post/dynamic-programming-dp-introduction-knapsack-fibonacci/index.md",
+      "sourceHash": "e16cae3121b18a077e57aaeff2ada3a0fe9db9acce4cf24ee004b4fa9fd2e561",
+      "translationHash": "8d709fb2d2948dd9267c98e018f7071e72054c953324a0a2b7420cd37c22b978",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "全本文を原文と対照。DPの典型的性質、トップダウン/ボトムアップ、Fibonacci、0-1ナップサック、編集距離、メモリ削減、適用限界と学習要点を確認。矛盾した貪欲法例と翻訳だけに重複していたPart 40を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "dynamic programming/DP、memoization/tabulation、optimal substructure/overlapping subproblems、0-1 knapsack、Levenshtein/edit distance、state/base case/transition、pseudo-polynomial timeの訳と概念対応を確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Fibonacci再帰、ナップサックの容量分岐・基底値・降順1次元更新、編集距離の挿入/削除/置換と空文字列境界、O(NW)擬多項式性を確認。英語版の壊れたLaTeX制御文字も修復。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版すべてのPythonコードブロックを抽出して構文コンパイル。Fibonacci各方式でn=10の55、2次元/1次元ナップサックで代表例の最適値6を確認。MermaidはF(5)の再帰呼び出し図として確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "MIT OCW Lecture 19 PDFとUniversity of Marylandのアルゴリズム講義PDFをブラウズして参照先を確認。13版で同一参考資料2件。ドイツ語の存在しない内部リンクを平文に修正、繁体字の内部リンク5件は対象ページの存在を確認。隔離HTMLで全13言語のcanonical/hreflangと全遷移先を検査。"
+        }
+      },
+      "summary": "日本語原文と全12翻訳を照合し、問題設定・数式・コード・重複節・言語リンクを修正。",
+      "limitations": [
+        "校閲者はCodex (AI)。各翻訳の自然さ・地域用語・教育文体についてネイティブ話者の校閲は未実施。",
+        "外部2資料を確認したが、全リンク先の全節を網羅検証したものではない。",
+        "記事単体のHugo本番モードbuildとHTMLを検査。サイト全体build、公開、公開後の確認は未実施。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    }
+  },
+  "build": {
+    "date": "2026-12-16",
+    "reviewer": "Codex (AI)",
+    "reviewKind": "ai",
+    "command": "hugo --contentDir <temporary content directory containing these five reviewed article bundles> --destination <temporary output> --minify --disableKinds home,section,taxonomy,term,RSS,sitemap,robotsTXT",
+    "hugoVersion": "0.139.0 extended windows/amd64",
+    "result": "success",
+    "generatedLocalizedArticlePages": 13,
+    "staticHtmlChecks": "All pages passed language, canonical, 14 unique hreflang and target, image-alt, duplicate-ID, and replacement-character checks.",
+    "evidence": "docs/translation-review/post/dynamic-programming-dp-introduction-knapsack-fibonacci/render-2026-12-16.json",
+    "limitations": [
+      "Build contained five isolated article bundles; not a full production-site build.",
+      "No browser, assistive-technology, deployed-page, or post-publication review was performed."
+    ]
+  }
+}

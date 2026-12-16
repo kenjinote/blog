@@ -1,58 +1,41 @@
 ---
-title: 'Geben Sie der Kritik nicht nach! Tipps für ein starkes Leben aus Einsteins Zitaten'
-date: "2026-09-24T19:44:38+09:00"
+title: "Ein Spruch über Kritik, der Einstein oft fälschlich zugeschrieben wird"
 slug: "EinsteinのZitat"
 date: 2024-08-24T18:38:47+09:00
 tags: ["Einstein", "Zitate", "Philosophie", "Wissenschaft", "Physik"]
 draft: false
 image: "Solvay_conference_1927.webp"
 categories: ["math-cryptography-quantum"]
-description: 'Wir stellen tiefe Zitate von Einstein vor. Wir erläutern die Lehre, wie man weiterhin stark an sich selbst glaubt und sich nicht von den Bewertungen oder der Kritik anderer beeinflussen lässt. Voller Tipps, die im modernen Alltag, wie am Arbeitsplatz und in sozialen Medien, angewendet werden können.'
+description: "Ein Spruch über gute Taten und Kritik wird häufig mit Einstein verbunden, doch ein verlässlicher Beleg für diese Zuschreibung fehlt. Wir prüfen die dokumentierte Überlieferung und betrachten die Aussage davon getrennt."
 ---
 
-Hallo!
+## 1. Einleitung: Die Quelle eines bekannten Spruchs prüfen
 
-Heute möchte ich über Zitate von Einstein sprechen.
+Eindrucksvolle Sätze werden im Internet oft berühmten Personen zugeschrieben. Hier geht es um einen Spruch, nach dem gute Taten übersehen würden, während ein einzelner Fehler Kritik auslöst. Wir unterscheiden zwischen belegbarer Überlieferung und der möglichen Ermutigung durch den Gedanken.
 
----
+## 2. „Die Welt kritisiert einen einzigen Fehler“
 
-## Schätzt die Welt deine guten Taten nicht?
+> „Die Welt übersieht vielleicht eine Million guter Taten, kritisiert aber einen einzigen Fehler. Lass dich nicht entmutigen und erhebe dich über Spott und Kritik.“
+>
+> — Quelle ungeklärt; im Internet als Einstein-Zitat verbreitet
 
-```
-Die Welt wird niemals die Millionen von guten Dingen bewerten, die du tust.
-Aber sie werden die eine falsche Sache kritisieren, die du tust...
-Aber lass dich nicht entmutigen.
-"Erhebe dich immer über all das Lachen und die Kritik. Bleib stark."
+Es ist keine verlässliche Quelle bekannt, die bestätigt, dass Einstein diesen Wortlaut gesagt hat. Eine sehr ähnliche Formulierung steht im südafrikanischen Parlamentsprotokoll von 2016. Das belegt, dass sie dort verwendet wurde, nicht aber ihren Ursprung oder Urheber.
 
-- Albert Einstein
-```
+Eine verwandte Geschichte, nach der Einstein absichtlich einen Fehler im Einmaleins gemacht habe, um etwas über Kritik zu lehren, wurde von AAP FactCheck anhand von Quellen und Expertenaussagen als Fehlzuschreibung bewertet. Diese Prüfung ermittelt nicht das erste Auftreten des hier zitierten genauen Wortlauts. Wir stellen ihn daher als nicht zugeordneten Spruch und nicht als Aussage Einsteins dar.
 
-Dies sind Worte, die angeblich von Einstein gesprochen wurden. Sie weisen scharfsinnig auf die Härte der Gesellschaft hin, die wir jeden Tag spüren, und auf die Voreingenommenheit in den Bewertungen der Menschen.
+## 3. Trotzdem wieder aufstehen
 
----
+Auch ohne bekannten Urheber kann man den Satz als Erinnerung verstehen, den eigenen Wert nicht von einem einzelnen Fehler oder Spott abhängig zu machen. Das ist eine mögliche Deutung des Spruchs, keine belegte Lehre einer historischen Person.
 
-## Dennoch, steh weiter auf
+## 4. Die Aussage im Alltag nutzen
 
-"Erhebe dich immer über all das Lachen und die Kritik. Bleib stark."
+Im Beruf können kleine Fehler manchmal mehr Aufmerksamkeit erhalten als anhaltende Bemühungen. Im Internet werden Äußerungen mitunter aus dem Zusammenhang gerissen. Es kann helfen, die Berechtigung der Kritik zu prüfen, nützliche Rückmeldungen anzunehmen und nicht das ganze Selbstbild an einem Fehler festzumachen.
 
-Diese folgenden Worte können als Einsteins Antwort auf die oben erwähnte harte Realität angesehen werden. Sie lehren uns, wie wichtig es ist, Kritik oder Spott nicht nachzugeben und mit dem Glauben an uns selbst weiter voranzuschreiten.
+## 5. Fazit
 
----
+Der Ursprung des Spruchs und seine Zuschreibung an Einstein sind nicht belegt. Bei einem ermutigenden Zitat sollte man die Aussage selbst von den Belegen zu ihrer Urheberschaft unterscheiden.
 
-## Einsteins Lehren im Alltag anwenden
+## Quellen
 
-Dieses Zitat ist eng mit unserem täglichen Leben verbunden. Zum Beispiel kann es Zeiten geben, in denen deine Bemühungen bei der Arbeit nicht anerkannt werden und nur triviale Fehler auffallen. Darüber hinaus können deine Aussagen in den sozialen Medien aus dem Zusammenhang gerissen und kritisiert werden.
-
-In solchen Momenten versuche dich an Einsteins Worte zu erinnern. Es ist wichtig, an seinen eigenen Überzeugungen festzuhalten, anstatt sich über die Bewertungen anderer zu freuen oder traurig zu sein.
-
----
-
-## Fazit
-
-Dieses Zitat von Einstein lehrt uns, wie wichtig es ist, "zu leben, indem wir an uns selbst glauben, ohne von den Bewertungen anderer beeinflusst zu werden". Lasst uns den Mut haben, dem Weg zu folgen, an den wir glauben, ohne Kritik oder Spott zu erliegen.
-
-Zum Schluss noch einmal Einsteins Worte.
-
-> **"Erhebe dich immer über all das Lachen und die Kritik. Bleib stark."**
-
-Ich hoffe, diese Worte finden Resonanz in deinem Herzen und inspirieren dich, einen positiven Schritt nach vorne zu machen.
+- [AAP FactCheck: Die Einstein zugeschriebene Geschichte zum Einmaleins ist nicht belegt](https://prod-ss.aap.com.au/factcheck/story-about-einsteins-maths-mistake-doesnt-add-up/)
+- [Südafrikanisches Parlamentsprotokoll vom 10. November 2016, relevante Passage](https://www.parliament.gov.za/storage/app/media/Docs/hansard/39e34924-40e0-4691-a0bd-5fc23329c04a.pdf#page=96)

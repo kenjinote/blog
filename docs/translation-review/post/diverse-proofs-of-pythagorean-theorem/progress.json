@@ -1,0 +1,77 @@
+{
+  "version": 1,
+  "article": "post/diverse-proofs-of-pythagorean-theorem",
+  "status": "full_scope_ai_review_integrated_unpublished",
+  "updatedAt": "2026-12-16",
+  "reviewer": "Codex (AI)",
+  "source": "post/diverse-proofs-of-pythagorean-theorem/index.md",
+  "sourceHash": "c85b6ad4007de6b121219eee69153f96efb94608866135fc7091ce112f17a384",
+  "translationsAvailable": [
+    "post/diverse-proofs-of-pythagorean-theorem/index.ar.md",
+    "post/diverse-proofs-of-pythagorean-theorem/index.de.md",
+    "post/diverse-proofs-of-pythagorean-theorem/index.en.md",
+    "post/diverse-proofs-of-pythagorean-theorem/index.es.md",
+    "post/diverse-proofs-of-pythagorean-theorem/index.fr.md",
+    "post/diverse-proofs-of-pythagorean-theorem/index.hi.md",
+    "post/diverse-proofs-of-pythagorean-theorem/index.id.md",
+    "post/diverse-proofs-of-pythagorean-theorem/index.ko.md",
+    "post/diverse-proofs-of-pythagorean-theorem/index.pt.md",
+    "post/diverse-proofs-of-pythagorean-theorem/index.ru.md",
+    "post/diverse-proofs-of-pythagorean-theorem/index.zh-cn.md",
+    "post/diverse-proofs-of-pythagorean-theorem/index.zh-tw.md"
+  ],
+  "translationsReviewed": [
+    "post/diverse-proofs-of-pythagorean-theorem/index.ar.md",
+    "post/diverse-proofs-of-pythagorean-theorem/index.de.md",
+    "post/diverse-proofs-of-pythagorean-theorem/index.en.md",
+    "post/diverse-proofs-of-pythagorean-theorem/index.es.md",
+    "post/diverse-proofs-of-pythagorean-theorem/index.fr.md",
+    "post/diverse-proofs-of-pythagorean-theorem/index.hi.md",
+    "post/diverse-proofs-of-pythagorean-theorem/index.id.md",
+    "post/diverse-proofs-of-pythagorean-theorem/index.ko.md",
+    "post/diverse-proofs-of-pythagorean-theorem/index.pt.md",
+    "post/diverse-proofs-of-pythagorean-theorem/index.ru.md",
+    "post/diverse-proofs-of-pythagorean-theorem/index.zh-cn.md",
+    "post/diverse-proofs-of-pythagorean-theorem/index.zh-tw.md"
+  ],
+  "editedCandidates": {
+    "post/diverse-proofs-of-pythagorean-theorem/index.md": "c85b6ad4007de6b121219eee69153f96efb94608866135fc7091ce112f17a384",
+    "post/diverse-proofs-of-pythagorean-theorem/index.ar.md": "eac0d8f9305f84c2f5e1e440c307ded03ad53ecc8fe3948512d0191db5b3e003",
+    "post/diverse-proofs-of-pythagorean-theorem/index.de.md": "1d41ccfbd17b59b666ef4a9692be07cf5d84696b6b1e7d6aaf64599efc253f6c",
+    "post/diverse-proofs-of-pythagorean-theorem/index.en.md": "9c0943fcc00de20686ceebf56d4c76565215ea8a2d68eda97b6e4ecf6ff41f9a",
+    "post/diverse-proofs-of-pythagorean-theorem/index.es.md": "c7e86fb4fe1c8d42890a1454ebc83bb729044c8365d6d4a4a1b44bcd1a786cb7",
+    "post/diverse-proofs-of-pythagorean-theorem/index.fr.md": "229384f00d232252dc9e76acf38bd61a261ec1825e02baffc86262391e480fae",
+    "post/diverse-proofs-of-pythagorean-theorem/index.hi.md": "db5e8a819aa2b7d4db57bde5dcce0f6d528dda31f941c5be8cb91240a5ff7053",
+    "post/diverse-proofs-of-pythagorean-theorem/index.id.md": "6668f3216a8847d47e888a92390be510be8d4928e138d6316e28032ba5b07f50",
+    "post/diverse-proofs-of-pythagorean-theorem/index.ko.md": "4b65cca62118617c553c287e9aa4069a94fd2af0d7d5fed61d00c54b7226936c",
+    "post/diverse-proofs-of-pythagorean-theorem/index.pt.md": "437bf738b40afd41ed9781538eed2d80f54725ce20e8cf833cafb5d80c5e937c",
+    "post/diverse-proofs-of-pythagorean-theorem/index.ru.md": "da334b6c818fb98246c36e875ce86a877e8edce9d592f745ed1047e33dd483e2",
+    "post/diverse-proofs-of-pythagorean-theorem/index.zh-cn.md": "5d9b012d713289639bb107d669fcd829e2e8ab05c0477aa4285cfc9b99bd21b6",
+    "post/diverse-proofs-of-pythagorean-theorem/index.zh-tw.md": "67e2f2426e969e90d9ecd57ef6b0ae27da6297030d0125ac25cc0297c13d69e5"
+  },
+  "findings": [
+    "The previous Euclid I.47 explanation incorrectly said that an altitude to the hypotenuse cuts the square into two rectangles; the correct construction uses a parallel line through the right-angle vertex to partition the square into two parallelograms.",
+    "The Garfield configuration description was ambiguous; it now specifies the two congruent right triangles, the intervening right isosceles triangle with legs c, and the trapezoid’s parallel sides a,b and height a+b.",
+    "The Einstein section is labelled as a standard reconstruction inspired by his recollection; no original written proof is claimed.",
+    "The introduction now qualifies attribution of the general theorem and links the Babylonian-history claim to the Stanford Encyclopedia of Philosophy.",
+    "Removed a malformed Portuguese internal link that had split the word “Triângulos”."
+  ],
+  "sources": [
+    "https://plato.stanford.edu/archives/sum2022/entries/pythagoras/",
+    "https://old.maa.org/press/periodicals/convergence/mathematical-treasure-james-a-garfields-proof-of-the-pythagorean-theorem",
+    "https://www.newyorker.com/tech/annals-of-technology/einsteins-first-proof-pythagorean-theorem"
+  ],
+  "generatedOutput": {
+    "evidence": "docs/translation-review/post/diverse-proofs-of-pythagorean-theorem/render-2026-12-12.json",
+    "result": "Isolated Hugo v0.139.0 extended build rendered all 13 locale article pages in 692 ms. Each page has matching html lang, exactly one canonical, 14 unique hreflang alternates and two Mermaid containers. All internal article-link targets in this article were matched to available repository bundles. Garfield’s 3-4-5 area calculation and 3²+4²=5² were independently evaluated.",
+    "warnings": "Existing missing search/archive/home JSON layouts and Portuguese theme UI translation warnings were emitted in the isolated build. A full-site build, browser-side diagram render, native proofreading, deployment and public verification remain outstanding."
+  },
+  "remaining": [
+    "Native-speaker proofreading of all 12 AI-reviewed translations.",
+    "Exhaustive external URL and fragment checks; browser-side Mermaid rendering.",
+    "Full-site build and any required site-wide validation.",
+    "Deployment and post-publication checks."
+  ],
+  "reviewedTranslationCount": 12,
+  "buildEvidence": "docs/translation-review/post/diverse-proofs-of-pythagorean-theorem/render-2026-12-16.json"
+}

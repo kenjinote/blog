@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-17",
+  "article": "post/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers",
+  "reviewer": "Codex (AI)",
+  "reviewKind": "ai",
+  "scope": "Section 3.1 screened and corrected across all 13 existing editions: the history of temporal model checking, attribution of the 2007 and 2013 Turing Awards, finite-state-model scope, and the infinite-path convention for total transition relations where the definition is explicit. Compared the English and Japanese detailed definitions with all 11 concise editions. This is a section-level review only.",
+  "sources": [
+    "https://www.cs.cmu.edu/~flerda/publications/clarke07model.pdf",
+    "https://www.acm.org/binaries/content/assets/press_releases/turing-award-13b.pdf",
+    "https://www.csc.kth.se/~karlm/sofrel/SNA-TR-2007-P2-04.pdf"
+  ],
+  "corrections": "Replaced the inaccurate claim that Clarke, Emerson, and Sifakis independently introduced model checking together in 1981. The passage now distinguishes Clarke/Emerson (1981) and independent Queille/Sifakis work (1982), states the 2007 award contribution accurately, and separates Lamport’s TLA+ work from the 2013 award citation. Clarified that finite-state model-checking conclusions concern the encoded finite model/abstraction and assumptions, and qualified totality/self-loop completion as the infinite-path convention used in the formal definition.",
+  "checks": {
+    "history": "Clarke and Lerda (2007) overview documents independent Clarke/Emerson 1981 and Queille/Sifakis 1982 work. ACM 2013 announcement states Lamport received the award for contributions to distributed systems and describes TLA+.",
+    "formalModel": "Kripke structure uses a total transition relation for infinite-path temporal semantics; a deadlock may be completed with a self-loop under that convention.",
+    "formulas": "Mutual exclusion: LTL G !(crit1 and crit2), CTL AG !(crit1 and crit2); request response/no starvation: LTL G(req1 -> F crit1), CTL AG(req1 -> AF crit1). Delimiters checked in all editions."
+  },
+  "editions": {
+    "ja": {
+      "file": "index.ja.md",
+      "sha256": "ea01225d1ccf933b394390af564a7a77c98ed72d12c394f20b416245361c7a68"
+    },
+    "en": {
+      "file": "index.en.md",
+      "sha256": "842bb57ad69bd48293712d62b19e0c2e121c17d0d2735cd2e505ed4261c372fd"
+    },
+    "ar": {
+      "file": "index.ar.md",
+      "sha256": "b5ed8fd96f178ff8eaf198db94e6460849d51cbb6fdfe5ee752716258958990b"
+    },
+    "de": {
+      "file": "index.de.md",
+      "sha256": "13350162ea6f7ea3c547acbaac0532e1bb89235bb103e2137d43a7fa98a12321"
+    },
+    "es": {
+      "file": "index.es.md",
+      "sha256": "d24a33f6f7aabc62b8a505e1961b2e22f6202296c59167bce3af1454980330d0"
+    },
+    "fr": {
+      "file": "index.fr.md",
+      "sha256": "00c6ed7a55e85d238dfc3a819494d035542f25cc324228870c3c801d4b5ceb99"
+    },
+    "hi": {
+      "file": "index.hi.md",
+      "sha256": "7ae8e7b8943099e25834d979a6ee1354ffba2f81c590e68a65df9572be41e9fb"
+    },
+    "id": {
+      "file": "index.id.md",
+      "sha256": "5a7b1efa380a5702f5e8bb704015a29ebb36bd6c1f3defb99e163ad61e4d7be6"
+    },
+    "ko": {
+      "file": "index.ko.md",
+      "sha256": "31c3b1e9668554b7506be6d4f6d70a76efd8119d28538ceae83a0787a2a0fdcb"
+    },
+    "pt": {
+      "file": "index.pt.md",
+      "sha256": "09bc55370705b70a42ab957efc9088c9ff9b281669813ddbdd6f62b4eac3e867"
+    },
+    "ru": {
+      "file": "index.ru.md",
+      "sha256": "7b79ef4445b68d6a375db30fa5cf83eb62e5d1c959ecce2bf059dd5a9fe80dc8"
+    },
+    "zh-cn": {
+      "file": "index.zh-cn.md",
+      "sha256": "88b5833a2be66de36158742a329a626e7150cbc269bb2db0198fce00a58da09c"
+    },
+    "zh-tw": {
+      "file": "index.zh-tw.md",
+      "sha256": "a86175c9f5c43179cd888cd74b37c8903b652b3033d8503c9a852e8f4f6fa0d8"
+    }
+  },
+  "limitations": [
+    "AI review only; no native-language human sign-off.",
+    "Review covers section 3.1 only; remaining sections, site integration, publication, and live verification remain outstanding."
+  ]
+}

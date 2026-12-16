@@ -2,7 +2,7 @@
 title: "Teorema do limite central: condições e aproximação normal da média amostral"
 description: "Uma explicação detalhada do Teorema do Limite Central, um dos teoremas mais importantes na estatística, desde a compreensão intuitiva até a prova matemática e a simulação usando Python."
 date: 2026-09-14T13:20:38+09:00
-lastmod: 2026-11-24T00:00:00+09:00
+lastmod: 2026-12-16T00:00:00+09:00
 image: "eyecatch.jpg"
 categories: ["mathematics", "statistics"]
 tags: ["Teorema do Limite Central", "Probabilidade", "Ciência de Dados", "Python"]
@@ -43,10 +43,10 @@ Para entender visualmente como o Teorema do Limite Central funciona, aqui está 
 
 ```mermaid
 graph TD
-    A["Distribuição da população (não precisa ser normal)"] --> B["Extrair repetidamente amostras de tamanho n"]
-    B --> C["Calcular a média de cada amostra"]
-    C --> D["Examinar a distribuição de muitas médias amostrais"]
-    D --> E["À medida que n aumenta, a distribuição padronizada se aproxima da normal padrão"]
+    A["População i.i.d. (variância finita; não necessariamente normal)"] --> B["Amostras de tamanho n"]
+    B --> C["Calcular médias amostrais"]
+    C --> D["Padronizar as médias amostrais"]
+    D --> E["Distribuição de Zₙ → N(0,1)"]
 ```
 
 ## 4. Simulação com Python
@@ -120,7 +120,7 @@ A história do Teorema do Limite Central é profunda, originando-se de Abraham d
 
 ### Apêndice 2: Condições de Aplicação e o Significado do Teorema
 
-Na forma básica discutida neste texto, é necessário que $X_1,\ldots,X_n$ sejam independentes e identicamente distribuídas, com uma média finita $\mu$ e uma variância positiva finita $0<\sigma^2<\infty$. Por favor, compreenda a explicação "qualquer distribuição" dentro do escopo dessas condições. O que se aproxima de uma distribuição normal é a distribuição da soma padronizada ou da média amostral, e a distribuição das observações individuais não muda.
+As hipóteses i.i.d., com média finita $\mu$ e variância finita e positiva $0<\sigma^2<\infty$, são condições suficientes para a forma básica discutida aqui. Sob condições adicionais, o teorema do limite central também possui versões mais gerais, inclusive para variáveis independentes que não são identicamente distribuídas.
 
 ### Apêndice 3: Erro Padrão e a [Lei dos Grandes Números](https://kenji.blog/pt/p/law-of-large-numbers/)
 
@@ -130,7 +130,8 @@ $$
 E[\bar X_n]=\mu,\qquad \operatorname{Var}(\bar X_n)=\frac{\sigma^2}{n},\qquad \operatorname{SE}(\bar X_n)=\frac{\sigma}{\sqrt n}.
 $$
 
-Quadruplicar o tamanho da amostra reduz pela metade o erro padrão. A lei dos grandes números afirma que a média da amostra se aproxima de $\mu$, e o Teorema do Limite Central descreve a forma da distribuição multiplicando a flutuação ao seu redor por $\sqrt{n}$.
+A lei dos grandes números afirma que a média amostral converge em probabilidade para $\mu$. O teorema do limite central descreve a forma da distribuição das flutuações ao redor desse valor após a escala por $\sqrt{n}$.
+
 
 ### Apêndice 4: Prova Suplementar Usando Funções Características
 
@@ -155,3 +156,6 @@ A distribuição de [Cauchy](https://kenji.blog/pt/p/cauchy/) não possui nem m�
 ## Referências
 
 - [MIT 18.05: Central Limit Theorem and the Law of Large Numbers](https://math.mit.edu/~dav/05.dir/class6-prep.pdf)
+
+
+- J. W. Lindeberg, “Eine neue Herleitung des Exponentialgesetzes in der Wahrscheinlichkeitsrechnung,” *Mathematische Zeitschrift* 15 (1922), 211–225. [DOI](https://doi.org/10.1007/BF01494395)

@@ -22,7 +22,7 @@ Modern software systems are unprecedented in scale and complexity. As microservi
 
 # 2. Challenges of Synchronous Communication (REST / gRPC)
 
-The most intuitive approach to inter-service communication in [distributed systems](/en/p/cap-theorem-distributed-systems-tradeoff/) is **synchronous communication**, such as REST APIs using HTTP requests/responses or the faster gRPC. However, synchronous communication has several inherent challenges.
+The most intuitive approach to inter-service communication in [distributed systems](/en/p/cap-theorem-distributed-systems-tradeoff/) is **synchronous communication**, such as REST APIs using HTTP requests/responses or gRPC as another RPC option. However, synchronous communication has several inherent challenges.
 
 ## 2.1 Tight Coupling and Cascading Failures
 In synchronous communication, the caller (client) and the callee (server) are strongly coupled in time. The client must wait until the server returns a response, and if the server experiences a failure or delays responding due to high load, the impact ripples through to the client. If this occurs in a chain reaction, there is a danger of causing **cascading failures** that take down the entire system.
@@ -50,15 +50,17 @@ flowchart LR
     B["Message Broker"] --> S3["Subscriber Z"]
 ```
 
+A broker or queue can temporarily buffer messages to absorb traffic spikes, subject to capacity and flow-control limits. Queue saturation and downstream failures still need to be handled.
+
 ## 3.2 Event Sourcing Pattern
 
 An important design pattern related to EDA is **Event Sourcing**. In traditional CRUD-based applications, only the "current state" of the data is saved in the database. In contrast, with event sourcing, all operations that change the state of the system are saved as an immutable "sequence of events."
 
-When the current state is needed, it is reconstructed by replaying past events in order from the beginning. This not only provides a complete audit log but also makes it possible to restore the system's state at any given point in the past. It also works exceptionally well with the CQRS (Command Query Responsibility Segregation) pattern, which separates the read and write models.
+When the current state is needed, it is reconstructed by replaying retained events in order. This can provide an audit history and allow earlier states to be rebuilt while the required events remain available. Schema evolution, replay cost, and retention policy need to be planned. Event Sourcing can be combined with CQRS (Command Query Responsibility Segregation), which separates read and write models, but the two are independent patterns.
 
 # 4. Message Queues and Streaming: RabbitMQ and Kafka
 
-Historically, two types of middleware have developed to realize asynchronous event delivery: message queues and event streaming platforms. Here, we compare the representative of each, **RabbitMQ** and **Apache Kafka**, and dive deep into their architectural differences.
+Historically, two types of middleware have developed to realize asynchronous event delivery: message queues and event streaming platforms. Here, we compare representative systems, **RabbitMQ** and **Apache Kafka**, and examine their architectural differences.
 
 ## 4.1 RabbitMQ: A Traditional and Robust Message Queue
 
@@ -72,7 +74,7 @@ RabbitMQ's greatest feature is its extremely rich message routing capabilities. 
 - **Fanout Exchange**: Unconditionally broadcasts to all bound queues.
 
 ### 4.1.2 Message Lifecycle and State Management
-RabbitMQ embraces a "smart broker, dumb consumer" philosophy. The broker is responsible for managing the state of messages, such as delivery acknowledgments (ACK) and retries on errors (routing to a Dead Letter Queue). Once a message is successfully processed by a consumer and an ACK is returned, the message is deleted from the queue.
+RabbitMQ provides delivery acknowledgements (ACKs) and retry options, for example by routing to a Dead Letter Queue. With manual acknowledgements, a consumer sends an ACK after processing and the message can then be removed from the queue. If the connection closes before the ACK, the message may be redelivered and processed more than once. Durability also depends on queue and message settings and publisher confirms.
 
 ## 4.2 Apache Kafka: Distributed Event Streaming
 
@@ -102,14 +104,15 @@ flowchart TD
 ```
 
 ### 4.2.2 Offsets and the "Dumb Broker, Smart Consumer" Model
-Kafka does not manage the state of messages. Even when a message is read by a consumer, it is not immediately deleted but remains on disk until the configured Retention Period expires. The consumer manages the **Offset**, which indicates how far it has read in the partition. With this "dumb broker, smart consumer" model, Kafka minimizes broker overhead and achieves an astonishing throughput of millions of messages per second.
+Kafka does not delete a message as soon as a consumer reads it. Records remain available according to the configured retention policy. The consumer manages the **Offset**, which indicates how far it has read a partition; a consumer group can commit offsets to Kafka. Which records remain available depends on time- or size-based retention and compaction settings. This model reduces some broker-side bookkeeping, but actual throughput depends on message size, configuration, hardware, replication, durability requirements, and workload; no fixed figure applies to every system.
+
 
 ## 4.3 Comparison and Use Cases for RabbitMQ and Kafka
 
 - **RabbitMQ Suitable Use Cases**:
   When complex routing is required, or for job queues that need reliable processing and ACK management per message (e.g., email sending tasks, heavy image processing, task management in order flows).
 - **Kafka Suitable Use Cases**:
-  Systems that need to process large amounts of data at high throughput and replay events later, such as log aggregation, user behavior tracking, stream processing, and event stores for event sourcing.
+  Systems that need to process large amounts of data and reread events within the retention window, such as log aggregation, user behavior tracking, stream processing, and event stores for Event Sourcing. Retention and compaction must be configured for the required historical replay.
 
 # 5. Implementation Examples: RabbitMQ and Kafka Code
 
@@ -123,21 +126,23 @@ const amqp = require('amqplib');
 
 async function send() {
     const connection = await amqp.connect('amqp://localhost');
-    const channel = await connection.createChannel();
+    const channel = await connection.createConfirmChannel();
     const queue = 'task_queue';
     
     await channel.assertQueue(queue, { durable: true });
     const msg = 'Hello RabbitMQ!';
     
     channel.sendToQueue(queue, Buffer.from(msg), { persistent: true });
+    await channel.waitForConfirms();
     console.log(" [x] Sent '%s'", msg);
     
-    setTimeout(() => { connection.close(); process.exit(0) }, 500);
+    await channel.close();
+    await connection.close();
 }
 send();
 ```
 
-### Consumer (consumer.js)
+### Consumer (consumer.js) — RabbitMQ
 ```javascript
 const amqp = require('amqplib');
 
@@ -151,6 +156,7 @@ async function receive() {
     
     console.log(" [*] Waiting for messages in %s.", queue);
     channel.consume(queue, (msg) => {
+        if (msg === null) return;
         console.log(" [x] Received '%s'", msg.content.toString());
         setTimeout(() => {
             console.log(" [x] Done");
@@ -218,7 +224,7 @@ run();
 
 # 6. Conclusion
 
-Event-driven architecture is a powerful method for keeping systems flexible and scalable. As the message brokers that play a central role, RabbitMQ and Kafka each have different design philosophies. Selecting the appropriate technology to match your project requirements—RabbitMQ for routing flexibility and reliable [state management](/en/p/state-management-history-redux-context-recoil-zustand/), or Kafka for overwhelming throughput and data persistence/replayability—is the key to building a successful distributed system.
+Event-driven architecture can reduce direct coupling between components, but it adds work around asynchronous failures, duplicates, and observability. RabbitMQ offers flexible routing and per-message acknowledgements; Kafka offers a distributed event log that can be reread within its retention settings. Choose based on the system’s requirements and the trade-offs of [distributed systems](/en/p/cap-theorem-distributed-systems-tradeoff/).
 
 # 7. Advanced Design Patterns and Operations in Event-Driven Architecture
 
@@ -226,30 +232,38 @@ When introducing event-driven architecture to an actual enterprise system, new c
 
 ## 7.1 Distributed [Transaction](https://kenji.blog/en/p/rdbms-transaction-acid-isolation-level-lock/)s via the Saga Pattern
 
-In a microservice architecture, managing a transaction across multiple services with a synchronous two-phase commit (2PC) leads to reduced availability and performance. The **Saga pattern** is used as an alternative approach.
+Two-phase commit (2PC) and Saga have different trade-offs. A synchronous 2PC across services can affect availability and performance depending on the system; Saga is one option for coordinating asynchronous workflows.
 
-In the Saga pattern, a distributed transaction is represented as a sequence of local transactions. Each service executes a local transaction and, upon completion, publishes an event to trigger the next step. If a step fails, it publishes an event to execute a "compensating transaction" to undo the already completed transactions.
+In the Saga pattern, a distributed workflow is represented as a sequence of local transactions. Each service executes a local transaction and, upon completion, publishes an event to trigger the next step. If a step fails, a compensating action may offset the effects of earlier steps; it does not necessarily reverse them literally.
 
 Sagas come in two flavors: an "orchestration" type where a central controller dictates the steps, and a "choreography" type where each service autonomously subscribes to events and acts. In an EDA using an event bus like Kafka, a choreographed saga can be implemented very naturally.
 
+
 ## 7.2 Outbox Pattern and Idempotency
 
-When a service updates its own database and simultaneously publishes an event to Kafka or RabbitMQ, the "database update and event publication" must be performed atomically. If the process crashes after the database update but the event publication fails, inconsistencies occur across the system.
+When a service updates its own database and also needs to publish an event to Kafka or RabbitMQ, the database write and broker publish are normally separate operations. A local transaction does not make both atomic unless a distributed transaction protocol is explicitly used. If the process crashes between the steps, inconsistency can result.
 
-The **Transactional Outbox Pattern** solves this. The service writes a record of the event to be sent into an "Outbox" table within the same database transaction as the primary data update. Subsequently, another background process (e.g., a CDC tool like Debezium) monitors the Outbox table and reliably delivers the event to the message broker (At-Least-Once Delivery).
+The **Transactional Outbox Pattern** helps address this. The service writes an event record to an Outbox table within the same database transaction as the primary data update. A separate background process (for example, a CDC tool such as Debezium) reads the record and attempts to transfer it to the broker. The delivery guarantee depends on how retries, publisher confirms, and duplicates are handled.
 
 Consequently, it is essential to design the consuming side that receives the events to have the property of producing the same result even if the same event is received multiple times, namely **idempotency**.
 
+The desired delivery guarantee depends on correct retries, publisher confirmations, and duplicate handling; the same event may arrive more than once.
+
 ## 7.3 Kafka's Detailed Architecture: The Secret to Performance
 
-Let's explore the technical depths of why Kafka can achieve such high performance compared to traditional brokers like RabbitMQ.
+Let's look at some mechanisms that can affect Kafka's throughput.
 
 ### 7.3.1 Zero-Copy Technology and Page Cache
-Kafka uses an OS-level "zero-copy" optimization (the `sendfile` system call in Linux) for data transfer from disk to network. This allows data to be sent directly to the network socket without being copied from kernel space to user space. Furthermore, Kafka maximizes the use of the OS page cache rather than the JVM memory, achieving high-speed sequential access even for massive datasets.
+Depending on the operating system and transfer path, Kafka can use OS-level zero-copy optimizations such as the Linux `sendfile` system call. The operating system's page cache can also support sequential reads. Which optimizations apply, and their effect, depends on the platform and configuration.
 
 ### 7.3.2 Message Batching and Compression
-Kafka producers do not send messages one by one but rather batch them together and send them to the broker. Additionally, compressing the entire batch using algorithms like LZ4 or Snappy drastically reduces network bandwidth and disk usage.
+Kafka producers can batch messages and compress batches with algorithms such as LZ4 or Snappy. This can reduce network and storage use; the effect depends on message size, configuration, and workload.
 
-## 7.4 Ensuring Observability
+## 7.4 Dead Letter Queue (DLQ)
 
-In systems where [asynchronous processing](/en/p/event-driven-architecture-async/) is chained, troubleshooting during a failure becomes extremely difficult. To track which queue a message is stuck in or which service encountered an error, introducing **distributed tracing** (e.g., OpenTelemetry, Jaeger) is mandatory. The best practice for operating an EDA is to construct a foundation that visualizes the flow of events by assigning a unique `traceId` to each message and linking it with logs and metrics.
+Messages that repeatedly fail processing can be routed to a DLQ after configured retry counts and delays. The conditions depend on the broker and its configuration. Alerting, investigation, and a safe replay procedure are still needed.
+
+
+## 7.5 Ensuring Observability
+
+In systems with chained asynchronous processing, locating delays and errors can be difficult. **Distributed tracing** (for example, with OpenTelemetry) helps connect components through trace context. A trace context can span multiple messages, so a trace ID is not a substitute for a business event ID. Combine tracing with logs, metrics, and alerts.

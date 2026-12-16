@@ -130,7 +130,7 @@ Esto da $x_2 = 0$, lo que significa que el vector propio es solo un múltiplo es
 
 ## Teoría de la forma canónica de Jordan
 
-La **forma canónica de Jordan** responde a la necesidad de transformar incluso las matrices no diagonalizables en la forma más simple posible.
+Sobre los complejos (o cuando el polinomio característico se descompone sobre el cuerpo base), la **forma canónica de Jordan** proporciona una forma estándar similar a cualquier matriz, incluidas las que no son diagonalizables.
 
 ### Definición de bloques de Jordan
 
@@ -219,22 +219,22 @@ Esto explica por qué aparecen términos seculares como $te^{\lambda t}$ y $t^2e
 
 Para comprender mejor, consideramos polinomios de matrices. Toda matriz $A$ satisface su polinomio característico $p(\lambda) = \det(\lambda I - A)$, o sea $p(A) = 0$. Esto es el **[Teorema de Cayley-Hamilton](https://kenji.blog/es/p/cayley-hamilton-theorem/)**.
 
-El polinomio mónico de menor grado tal que $A$ es la matriz nula es el **polinomio mínimo** $m(\lambda)$. Si $m(\lambda)$ se factoriza en términos lineales sin raíces repetidas:
+El polinomio mónico de menor grado que satisface $m(A)=0$ es el **polinomio mínimo** $m(\lambda)$. Cuando el polinomio característico se descompone sobre el cuerpo base, $A$ es diagonalizable si y solo si $m(\lambda)$ es producto de factores lineales distintos. En la forma de Jordan, el exponente de $(\lambda-\lambda_i)$ en $m(\lambda)$ coincide con el tamaño del mayor bloque para el valor propio $\lambda_i$. Por ejemplo:
 $$
 m(\lambda) = (\lambda - \lambda_1)(\lambda - \lambda_2)\cdots(\lambda - \lambda_k)
 $$
-la matriz es diagonalizable. Si tiene raíces repetidas, no lo es, y su grado coincide con el mayor bloque de Jordan.
+El criterio de factores distintos permite decidir si la matriz es diagonalizable sobre el cuerpo indicado.
 
 ## Diferencia con la [Descomposición en Valores Singulares (SVD)](https://kenji.blog/es/p/singular-value-decomposition/)
 
 Similar es la **[Descomposición en Valores Singulares (SVD)](https://kenji.blog/es/p/singular-value-decomposition/)**.
 La diagonalización $A = PDP^{-1}$ aplica solo a matrices cuadradas y es útil para iteraciones y exponenciales.
-La [SVD](/es/p/singular-value-decomposition/) $A = U \Sigma V^*$ aplica a cualquier matriz $m \times n$. Aquí $U$ y $V$ son matrices unitarias. Descompone transformaciones en "rotación", "escalamiento" y "rotación", útil en compresión de datos.
+La [SVD](/es/p/singular-value-decomposition/) $A = U \Sigma V^*$ se aplica a cualquier matriz $m \times n$. Sobre los complejos, $U$ y $V$ son unitarias y $\Sigma$ es rectangular, con valores singulares no negativos en la diagonal; para matrices reales, los factores son ortogonales y $V^*=V^T$. La SVD combina cambios de base unitarios (ortogonales en el caso real) y escalado; se usa en compresión de datos y pseudoinversas.
 
 ```mermaid
 graph LR
     A["Matriz arbitraria $A$"] -->|"SVD"| B["$U \Sigma V^*$"]
-    B -->|"Siempre descomponible con matrices ortogonales"| C["Análisis y compresión de datos"]
+    B -->|"Unitarias en complejos; ortogonales en reales"| C["Análisis y compresión de datos"]
     D["Matriz cuadrada $A$"] -->|"Diagonalización"| E["$P D P^{-1}$"]
     E -->|"Ideal para cálculos iterativos"| F["Sistemas dinámicos y ec. diferenciales"]
 ```
@@ -242,7 +242,7 @@ graph LR
 ## Aplicaciones a sistemas dinámicos y cadenas de Markov
 
 Un ejemplo fuerte son los sistemas dinámicos. Si el estado es $\mathbf{x}_{k+1} = A \mathbf{x}_k$, tras $k$ pasos tenemos $\mathbf{x}_k = A^k \mathbf{x}_0$.
-Si $A = P D P^{-1}$, entonces $A^k = P D^k P^{-1}$, facilitando analizar el estado cuando $k \to \infty$. Conceptos vitales para analizar redes, como el algoritmo PageRank de Google.
+Si $A = P D P^{-1}$, entonces $A^k = P D^k P^{-1}$. Las magnitudes de los valores propios y las multiplicidades de los situados en el círculo unidad ayudan a estudiar el comportamiento a largo plazo. PageRank es un proceso estocástico donde pueden ser útiles el análisis de valores propios y la iteración, pero su implementación no requiere diagonalizar la matriz.
 
 ## Significado en la Mecánica Cuántica
 
@@ -258,7 +258,7 @@ $$
 $$
 \mathbf{y} = C\mathbf{x} + D\mathbf{u}
 $$
-Diagonalizar la matriz $A$ descompone el sistema en partes independientes, permitiendo evaluar qué entrada afecta a qué modo (**controlabilidad**) y qué modo se observa (**observabilidad**).
+Si $A$ es diagonalizable, un cambio de base expresa el sistema en modos independientes. Para un sistema defectivo expresado en forma de Jordan, persiste el acoplamiento dentro de cada cadena de Jordan. Estas representaciones modales ayudan a estudiar qué entradas afectan a cada modo (**controlabilidad**) y qué modos se observan en la salida (**observabilidad**).
 
 ## Cálculo numérico y programación
 
@@ -268,7 +268,7 @@ Con computadoras, usamos librerías. Aquí un ejemplo en Python:
 import numpy as np
 from scipy.linalg import schur, eigvals
 
-# Definir matriz compleja
+# Definir una matriz real de 4x4
 A = np.array([[5, 4, 2, 1],
               [0, 1, -1, -1],
               [-1, -1, 3, 0],
@@ -279,7 +279,8 @@ eigenvalues = eigvals(A)
 print("Valores propios:", eigenvalues)
 
 # Ejecutar descomposición de Schur
-# En cálculo numérico, Schur es preferible por estabilidad
+# En la forma de Schur compleja, Z es unitaria y T es triangular superior.
+# En cálculo numérico suele preferirse Schur a calcular la forma de Jordan.
 T, Z = schur(A, output='complex')
 print("Matriz triangular superior T:")
 print(np.round(T, 4))

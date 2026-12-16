@@ -2,7 +2,7 @@
 title: "Epistemische Ungerechtigkeit (Epistemic Injustice): Zeugnisungerechtigkeit und hermeneutische Ungerechtigkeit in der Sozialen Epistemologie"
 description: "Eine systematische Analyse von Miranda Frickers Theorie der epistemischen Ungerechtigkeit: Identitätsmacht, negative identitätsbezogene Vorurteile, bayesianische Modelle des Glaubwürdigkeitsdefizits, epistemische Objektivierung, Testimonial Smothering sowie hermeneutische Ungerechtigkeit in Medizin und KI."
 slug: "epistemic-injustice-testimonial-hermeneutical-fricker-social-epistemology"
-date: "2026-10-14T02:00:00+09:00"
+\1\nlastmod: "2026-12-13"
 featured: true
 image: "eyecatch.jpg"
 categories:
@@ -156,7 +156,11 @@ Das paradigmatische Beispiel Frickers stammt aus dem Jahr 1975: <strong>Carmita 
 
 Erst als Wood sich einer feministischen <em>Consciousness-Raising</em>-Gruppe unter Leitung von <strong>Lin Farley</strong> anschloss und die Frauen erkannten, dass sie alle dieselbe Erfahrung teilten, schufen sie gemeinsam ein neues Wort: <strong>„Sexuelle Belästigung“ (Sexual Harassment)</strong>. Die Schließung dieser hermeneutischen Lücke verwandelte ein vermeintlich „privates Unbehagen“ in einen juristisch und politisch bekämpfbaren Tatbestand. Ähnliche hermeneutische Durchbrüche zeigen sich bei Begriffen wie „postpartale Depression“, „Gaslighting“, „Mikroaggression“ oder „Neurodiversität“.
 
-### 5.3 Willentliche hermeneutische Ignoranz (Willful Hermeneutical Ignorance)
+### 5.3 Wendy Sanford und postpartale Depression
+
+Fricker greift auch Wendy Sanfords autobiografischen Bericht auf, um zu zeigen, wie ein gemeinsamer Begriff das Verständnis einer Erfahrung verändern kann. Nach der Geburt ihres Kindes erlebte Sanford eine Depression und deutete ihren Zustand zunächst als persönliches Versagen. In einer Gesprächsgruppe zur Frauengesundheit begegnete sie dem Begriff „postpartale Depression“ und damit einem anderen Deutungsrahmen. Das Beispiel veranschaulicht, warum Benennung wichtig sein kann; es ist für sich genommen weder eine klinische Diagnose noch ein allgemeiner Kausalnachweis.
+
+### 5.4 Willentliche hermeneutische Ignoranz (Willful Hermeneutical Ignorance)
 
 Wie <strong>Gaile Pohlhaus Jr.</strong> (2012) und Kristie Dotson gezeigt haben, verfügen marginalisierte Gemeinschaften intern oft längst über präzise Begriffe für ihre Erfahrungen (etwa in der Schwarzen Bürgerrechtsbewegung oder der Queer- und Disability-Theorie). Das Unrecht besteht dann nicht im absoluten Fehlen eines Begriffs, sondern darin, dass privilegierte Akteure sich <strong>aktiv weigern, die von Marginalisierten geschaffenen hermeneutischen Ressourcen anzuerkennen oder zu erlernen</strong>. Pohlhaus nennt dies <strong>willentliche hermeneutische Ignoranz (Willful Hermeneutical Ignorance)</strong>, Dotson spricht von <strong>kontributiver Ungerechtigkeit (Contributory Injustice)</strong>.
 
@@ -169,20 +173,44 @@ Wie <strong>Gaile Pohlhaus Jr.</strong> (2012) und Kristie Dotson gezeigt haben,
 | <strong>Ebene</strong> | Interpersoneller Diskurs & Evidenzbewertung | Kollektives Vokabular, Kategorien & Deutungsrahmen | Machtasymmetrie zwischen verschiedenen Begriffssystemen |
 | <strong>Ursache</strong> | Negatives Identitätsvorurteil beim Hörer ($\delta_{\text{bias}} > 0$) | Ausschluss aus sinnstiftenden Institutionen | Aktive Weigerung Privilegierter, neue Begriffe zu übernehmen |
 | <strong>Mechanismus</strong> | Glaubwürdigkeitsdefizit ($\hat{\Lambda}_S < \Lambda_S$) & -überschuss | Hermeneutische Lücke (Hermeneutical Lacuna) | Kognitive Abwehr und Monopolisierung des Diskurses |
-| <strong>Fallbeispiele</strong> | Marge Sherwood, Tom Robinson, Schmerzabwertung | Carmita Wood vor Prägung von „Sexual Harassment“ (1975) | Leugnung von strukturellem Rassismus oder Long COVID |
+| <strong>Fallbeispiele</strong> | Marge Sherwood, Tom Robinson, Schmerzabwertung | Carmita Wood, bevor sich „Sexual Harassment“ als Begriff im öffentlichen Diskurs etabliert hatte (1975) | Leugnung von strukturellem Rassismus oder Long COVID |
 | <strong>Korrektur</strong> | Reflexives Bewusstsein, Tugend der Zeugnisgerechtigkeit | Consciousness-Raising, Begriffsinnovation | Epistemische Demut, Reform von Institutionen & KI-Korpora |
 
 ### 6.1 Epistemische Ungerechtigkeit in der klinischen Medizin und Psychiatrie
 
-Die Philosophin <strong>Havi Carel</strong> und Ian James Kidd haben nachgewiesen, wie stark das Gesundheitswesen von epistemischer Ungerechtigkeit geprägt ist:
-* <strong>Systematische Abwertung von Patientenaussagen</strong>: Schmerzberichte von Frauen, ethnischen Minderheiten oder Menschen mit chronischen Multisystemerkrankungen (wie Endometriose, ME/CFS oder Long COVID) werden in Notaufnahmen signifikant häufiger als „psychosomatisch“, „hysterisch“ oder „übertrieben“ eingestuft als identische Berichte weißer Männer.
-* <strong>Hermeneutische Entfremdung</strong>: Standardisierte medizinische Schmerzskalen und bürokratische Diagnosemanuale lassen oft keinen Raum für die gelebte Phänomenologie der Krankheit, wodurch Patientinnen und Patienten sprachlich marginalisiert werden.
+Die Philosophin <strong>Havi Carel</strong> und Ian James Kidd untersuchen, wie epistemische Ungerechtigkeit in der Gesundheitsversorgung auftreten kann:
+* <strong>Epistemische Ungerechtigkeit im Gesundheitswesen</strong>: Wissens- und Machtasymmetrien zwischen medizinischem Personal und Patientinnen und Patienten können dazu führen, dass Berichte über Schmerzen oder Krankheit nicht ernst genommen werden. Vorurteile aufgrund von Geschlecht oder ethnischer Zugehörigkeit können eine Rolle spielen; konkrete Auswirkungen hängen jedoch von Erkrankung, Versorgungskontext und Studiendesign ab. Präzise Aussagen zu Schmerzmitteln, Fehldiagnosen oder Diagnoseverzögerungen benötigen klinische Belege.
 
-### 6.2 Algorithmische epistemische Ungerechtigkeit in Großen Sprachmodellen (LLMs)
+* <strong>Hermeneutische Entfremdung</strong>: Standardisierte medizinische Schmerzskalen und bürokratische Diagnosemanuale können wenig Raum für die gelebte Phänomenologie der Krankheit lassen, wodurch Patientinnen und Patienten sprachlich marginalisiert werden.
 
-Im Zeitalter der Künstlichen Intelligenz werden beide Formen der Ungerechtigkeit in neuronale Netze und <strong>Large Language Models (LLMs)</strong> eingeschrieben:
-1. <strong>Automatisierte Zeugnisungerechtigkeit</strong>: Wenn Algorithmen im Gesundheitswesen, bei der Kreditvergabe oder im Justizsystem auf historisch verzerrten Daten trainiert werden, weisen sie Selbstauskünften marginalisierter Gruppen automatisch geringere Gewichtungen zu.
-2. <strong>Algorithmische hermeneutische Auslöschung</strong>: Da die Trainingskorpora und das Alignment (RLHF) großer Sprachmodelle überwiegend von englischsprachigen, westlichen und hegemonialen Diskursen dominiert werden, werden indigene Sprachen, lokale Wissenssysteme des Globalen Südens und subkulturelle Deutungsrahmen im hochdimensionalen Embedding-Raum an den Rand gedrängt. Wenn LLMs zur universellen Wissensschnittstelle der Menschheit werden, droht eine <strong>digitale hermeneutische Homogenisierung</strong>.
+### 6.2 Organisatorische Steuerung und die Grenzen psychologischer Sicherheit
+
+Die Aufforderung, offen zu sprechen, garantiert nicht, dass Hinweise ernst genommen oder weiterverfolgt werden. Statusunterschiede, Angst vor Vergeltung und Formulare, die Erfahrungen aus der Praxis nicht erfassen, können das Schweigen begünstigen. Organisationen können prüfen, wie Meldungen dokumentiert, weitergeleitet, untersucht und beantwortet werden, und klare Beschwerdewege sowie Schutz vor Vergeltung vorsehen. Psychologische Sicherheit kann helfen, beseitigt Machtgefälle und epistemische Ungerechtigkeit aber nicht automatisch.
+
+### 6.3 Algorithmische epistemische Ungerechtigkeit: Fragen zu großen Sprachmodellen
+
+Forschende wenden den Rahmen epistemischer Ungerechtigkeit zunehmend auf maschinelle Lernsysteme und große Sprachmodelle an. Dabei handelt es sich um Risiken, die geprüft werden müssen, nicht um Wirkungen, die bei allen Modellen gleich auftreten:
+
+1. <strong>Trainingsdaten und mögliche hermeneutische Marginalisierung</strong>: Korpora unterscheiden sich nach Sprache, Quelle und Erhebungsmethode. Eine geringe Repräsentation bestimmter Sprachen, Dialekte oder Gemeinschaften kann Leistung und Antworten beeinflussen. Allgemeine Schlüsse erfordern eine Prüfung des jeweiligen Systems.
+2. <strong>Automatisierte Glaubwürdigkeitsbewertung</strong>: Bewertungssysteme, die historische Kennzeichnungen oder Ersatzvariablen nutzen, können bestimmte Ungleichheiten reproduzieren oder verstärken. Die Auswirkungen hängen von Zweck, Daten, Einsatz und Prüfung des jeweiligen Systems ab.
+
+## Kapitel 7: Praktiken und Institutionen für epistemische Gerechtigkeit
+
+Epistemischer Ungerechtigkeit lässt sich nur mit persönlicher Aufmerksamkeit und institutionellen Verfahren begegnen. Die folgenden Vorschläge müssen im jeweiligen Kontext geprüft werden; sie sind keine universellen Lösungen.
+
+### 7.1 Zeugnisgerechtigkeit: Glaubwürdigkeitsurteile überprüfen
+
+Die Tugend der Zeugnisgerechtigkeit lädt die zuhörende Person dazu ein, zu prüfen, ob ihr spontanes Vertrauen oder Misstrauen auf den vorliegenden Gründen beruht oder von Vorurteilen über die soziale Identität der sprechenden Person beeinflusst wird. Das heißt nicht, jede Aussage ungeprüft zu glauben. Vielmehr sollen Stereotype nicht die Bewertung von Gründen und Belegen ersetzen.
+
+### 7.2 Hermeneutische Gerechtigkeit: Noch schwer benennbare Erfahrungen anhören
+
+Wenn jemand eine Erfahrung nur schwer beschreiben kann, kann die zuhörende Person nachfragen, welche Begriffe unpassend wirken und was helfen würde, das Erlebte verständlich zu machen. Gesprächsräume sollten Betroffenen ermöglichen, an der Entwicklung und Revision gemeinsamer Deutungsmuster mitzuwirken.
+
+### 7.3 Institutionelle Gestaltung: Aussagen nachverfolgen und beantworten
+
+Anonyme Verfahren können bestimmte Vorurteile bei Bewertungen verringern, beseitigen aber nicht den Ausschluss vor der Auswahl und passen nicht zu jeder Situation. In Besprechungen kann das Wiederholen einer Idee mit klarer Nennung der Urheberin oder des Urhebers verhindern, dass ein Beitrag übergangen oder jemand anderem zugeschrieben wird. Verfahren sollten außerdem festlegen, wer Meldungen prüft und beantwortet und wie meldende Personen vor Vergeltung geschützt werden.
+
+**Weiterführende Literatur:** [Miranda Fricker, *Epistemic Injustice*](https://academic.oup.com/book/32817); [Kristie Dotson, “Tracking Epistemic Violence”](https://doi.org/10.1111/j.1527-2001.2011.01177.x); [José Medina, “The Relevance of Credibility Excess”](https://doi.org/10.1080/02691728.2010.534568); [Havi Carel und Ian James Kidd zu epistemischer Ungerechtigkeit im Gesundheitswesen](https://doi.org/10.1007/s11019-014-9560-2); [Elizabeth Anderson zu epistemischer Gerechtigkeit in Institutionen](https://doi.org/10.1080/02691728.2011.652211).
 
 ---
 

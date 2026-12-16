@@ -1,0 +1,246 @@
+{
+  "version": 1,
+  "article": "post/msixに自己証明書をつけてインストールできるようにする",
+  "updatedAt": "2026-12-16",
+  "reviewer": "Codex (AI)",
+  "kind": "ai",
+  "status": "full_scope_ai_review_integrated_unpublished",
+  "source": "post/msixに自己証明書をつけてインストールできるようにする/index.md",
+  "translations": {
+    "post/msixに自己証明書をつけてインストールできるようにする/index.ar.md": {
+      "sha256": "0d30625496684fdf864702b3accbfac8936eef49f581d8cb061e2469d39fbca9",
+      "reviewedAt": "2026-12-15",
+      "checks": {
+        "meaning": "checked",
+        "terminology": "checked",
+        "mathematics": "not_applicable",
+        "code": "checked",
+        "links": "checked"
+      }
+    },
+    "post/msixに自己証明書をつけてインストールできるようにする/index.de.md": {
+      "sha256": "b9e0171d2d840b52edc4215e5dd8f8537a59ed6e11d8c7104d88b73183961184",
+      "reviewedAt": "2026-12-15",
+      "checks": {
+        "meaning": "checked",
+        "terminology": "checked",
+        "mathematics": "not_applicable",
+        "code": "checked",
+        "links": "checked"
+      }
+    },
+    "post/msixに自己証明書をつけてインストールできるようにする/index.en.md": {
+      "sha256": "92c5b83a2f36b941071398d17402e97442e1abd84fe6b2fd3e42fd7423e347eb",
+      "reviewedAt": "2026-12-15",
+      "checks": {
+        "meaning": "checked",
+        "terminology": "checked",
+        "mathematics": "not_applicable",
+        "code": "checked",
+        "links": "checked"
+      }
+    },
+    "post/msixに自己証明書をつけてインストールできるようにする/index.es.md": {
+      "sha256": "d9864e93dca81ca80d37f6aa7df1bb1bf2907acc2b5e99f9690e294d8c707420",
+      "reviewedAt": "2026-12-15",
+      "checks": {
+        "meaning": "checked",
+        "terminology": "checked",
+        "mathematics": "not_applicable",
+        "code": "checked",
+        "links": "checked"
+      }
+    },
+    "post/msixに自己証明書をつけてインストールできるようにする/index.fr.md": {
+      "sha256": "69369a4fd8421e3f60ca1cceae27350cb0a9e592f68fe26050358e38e4eaf0be",
+      "reviewedAt": "2026-12-15",
+      "checks": {
+        "meaning": "checked",
+        "terminology": "checked",
+        "mathematics": "not_applicable",
+        "code": "checked",
+        "links": "checked"
+      }
+    },
+    "post/msixに自己証明書をつけてインストールできるようにする/index.hi.md": {
+      "sha256": "d1cc54e2c3fd2f13761970053c7c33b0564e560c58befdb057be28b5850fe3e9",
+      "reviewedAt": "2026-12-15",
+      "checks": {
+        "meaning": "checked",
+        "terminology": "checked",
+        "mathematics": "not_applicable",
+        "code": "checked",
+        "links": "checked"
+      }
+    },
+    "post/msixに自己証明書をつけてインストールできるようにする/index.id.md": {
+      "sha256": "4731c629e8c74c1b1fa9a845e01474139194951b70d4a489c2eaeeedfaa9a547",
+      "reviewedAt": "2026-12-15",
+      "checks": {
+        "meaning": "checked",
+        "terminology": "checked",
+        "mathematics": "not_applicable",
+        "code": "checked",
+        "links": "checked"
+      }
+    },
+    "post/msixに自己証明書をつけてインストールできるようにする/index.ko.md": {
+      "sha256": "15e834d5579d672fbc1201d5e6840b50c930f3c4effa4c28a7f3124419efbd68",
+      "reviewedAt": "2026-12-15",
+      "checks": {
+        "meaning": "checked",
+        "terminology": "checked",
+        "mathematics": "not_applicable",
+        "code": "checked",
+        "links": "checked"
+      }
+    },
+    "post/msixに自己証明書をつけてインストールできるようにする/index.pt.md": {
+      "sha256": "4e94afea2c1752fbec893c9fbf5cef317575bc4e79a892b9ecddf85a235afe0e",
+      "reviewedAt": "2026-12-15",
+      "checks": {
+        "meaning": "checked",
+        "terminology": "checked",
+        "mathematics": "not_applicable",
+        "code": "checked",
+        "links": "checked"
+      }
+    },
+    "post/msixに自己証明書をつけてインストールできるようにする/index.ru.md": {
+      "sha256": "cd415def718ae9f3e9ac140e0a16af5d195f5855f586d1cb12a56555c5aa0082",
+      "reviewedAt": "2026-12-15",
+      "checks": {
+        "meaning": "checked",
+        "terminology": "checked",
+        "mathematics": "not_applicable",
+        "code": "checked",
+        "links": "checked"
+      }
+    },
+    "post/msixに自己証明書をつけてインストールできるようにする/index.zh-cn.md": {
+      "sha256": "d33609c5c7579205f29bb6a32d1c156bdac859067ee3895c905ee08ad9e4853c",
+      "reviewedAt": "2026-12-15",
+      "checks": {
+        "meaning": "checked",
+        "terminology": "checked",
+        "mathematics": "not_applicable",
+        "code": "checked",
+        "links": "checked"
+      }
+    },
+    "post/msixに自己証明書をつけてインストールできるようにする/index.zh-tw.md": {
+      "sha256": "6720dff08ad91b8de52803025465e3275072d34daceebe59ddc7ac88fd8cf29a",
+      "reviewedAt": "2026-12-15",
+      "checks": {
+        "meaning": "checked",
+        "terminology": "checked",
+        "mathematics": "not_applicable",
+        "code": "checked",
+        "links": "checked"
+      }
+    }
+  },
+  "scope": {
+    "editions": 13,
+    "translations": 12,
+    "checks": [
+      "meaning",
+      "terminology",
+      "mathematics",
+      "code",
+      "links"
+    ],
+    "powershellCodeBlocks": 5,
+    "references": 6
+  },
+  "findings": [
+    "Replaced Trust Root Certification Authorities installation advice with Local Computer TrustedPeople; warned against placing a non-root self-signed signer in the root store.",
+    "Made the certificate subject match the MSIX manifest Publisher exactly and used a code-signing EKU.",
+    "Removed the hardcoded PFX password, private-key export and invalid // comments; the signing example selects the certificate by thumbprint.",
+    "Added SignTool verification, Add-AppxPackage installation scope, current Windows sideloading guidance and production-vs-test limits."
+  ],
+  "sources": [
+    "https://learn.microsoft.com/en-us/windows/msix/package/sign-msix-package-guide",
+    "https://learn.microsoft.com/en-us/windows/msix/msix-troubleshooting-guide",
+    "https://learn.microsoft.com/en-us/windows/msix/package/sign-app-package-using-signtool",
+    "https://learn.microsoft.com/windows/apps/package-and-deploy/code-signing-options",
+    "https://learn.microsoft.com/en-us/windows/apps/package-and-deploy/msix-windows10-windows11",
+    "https://learn.microsoft.com/en-us/powershell/module/appx/add-appxpackage?view=windows-11"
+  ],
+  "build": {
+    "command": "Hugo --minify using staged contentDir and audit config override; unrelated global kinds disabled",
+    "hugoVersion": "v0.139.0 extended",
+    "exitCode": 0,
+    "generatedLocalizedArticlePages": 13,
+    "staticHtmlChecks": "All 13 localized MSIX article HTML pages passed viewport metadata, duplicate ID, image alt, replacement-character and corrected-instruction presence checks in the cumulative build.",
+    "cumulativeArticlePages": 107,
+    "notes": [
+      "Cumulative staged build generated 107 article HTML pages across eight article bundles; this was not a full production build.",
+      "Portuguese theme i18n warnings persist for toggleMenu, darkMode, tableOfContents, readingTime, lastUpdatedOn, relatedContent and footer labels.",
+      "No browser visual, assistive-technology or deployed-page review was performed."
+    ]
+  },
+  "integration": {
+    "status": "not_integrated",
+    "reason": "This article and its evidence are staged on D: only."
+  },
+  "publication": {
+    "status": "not_published",
+    "postPublicationChecks": "Pending integration, release and deployment."
+  },
+  "limitations": [
+    "AI-only review; native-language sign-off is pending.",
+    "PowerShell commands were not executed and no certificate store was changed.",
+    "Sitewide review is incomplete."
+  ],
+  "sourceHash": "8c19573536e027b4291827923986bdb4239ee817649339b41cc1e66e61df44af",
+  "translationsAvailable": [
+    "content/post/msixに自己証明書をつけてインストールできるようにする/index.ar.md",
+    "content/post/msixに自己証明書をつけてインストールできるようにする/index.de.md",
+    "content/post/msixに自己証明書をつけてインストールできるようにする/index.en.md",
+    "content/post/msixに自己証明書をつけてインストールできるようにする/index.es.md",
+    "content/post/msixに自己証明書をつけてインストールできるようにする/index.fr.md",
+    "content/post/msixに自己証明書をつけてインストールできるようにする/index.hi.md",
+    "content/post/msixに自己証明書をつけてインストールできるようにする/index.id.md",
+    "content/post/msixに自己証明書をつけてインストールできるようにする/index.ko.md",
+    "content/post/msixに自己証明書をつけてインストールできるようにする/index.pt.md",
+    "content/post/msixに自己証明書をつけてインストールできるようにする/index.ru.md",
+    "content/post/msixに自己証明書をつけてインストールできるようにする/index.zh-cn.md",
+    "content/post/msixに自己証明書をつけてインストールできるようにする/index.zh-tw.md"
+  ],
+  "translationsRead": [
+    "content/post/msixに自己証明書をつけてインストールできるようにする/index.ar.md",
+    "content/post/msixに自己証明書をつけてインストールできるようにする/index.de.md",
+    "content/post/msixに自己証明書をつけてインストールできるようにする/index.en.md",
+    "content/post/msixに自己証明書をつけてインストールできるようにする/index.es.md",
+    "content/post/msixに自己証明書をつけてインストールできるようにする/index.fr.md",
+    "content/post/msixに自己証明書をつけてインストールできるようにする/index.hi.md",
+    "content/post/msixに自己証明書をつけてインストールできるようにする/index.id.md",
+    "content/post/msixに自己証明書をつけてインストールできるようにする/index.ko.md",
+    "content/post/msixに自己証明書をつけてインストールできるようにする/index.pt.md",
+    "content/post/msixに自己証明書をつけてインストールできるようにする/index.ru.md",
+    "content/post/msixに自己証明書をつけてインストールできるようにする/index.zh-cn.md",
+    "content/post/msixに自己証明書をつけてインストールできるようにする/index.zh-tw.md"
+  ],
+  "translationsReviewed": [
+    "content/post/msixに自己証明書をつけてインストールできるようにする/index.ar.md",
+    "content/post/msixに自己証明書をつけてインストールできるようにする/index.de.md",
+    "content/post/msixに自己証明書をつけてインストールできるようにする/index.en.md",
+    "content/post/msixに自己証明書をつけてインストールできるようにする/index.es.md",
+    "content/post/msixに自己証明書をつけてインストールできるようにする/index.fr.md",
+    "content/post/msixに自己証明書をつけてインストールできるようにする/index.hi.md",
+    "content/post/msixに自己証明書をつけてインストールできるようにする/index.id.md",
+    "content/post/msixに自己証明書をつけてインストールできるようにする/index.ko.md",
+    "content/post/msixに自己証明書をつけてインストールできるようにする/index.pt.md",
+    "content/post/msixに自己証明書をつけてインストールできるようにする/index.ru.md",
+    "content/post/msixに自己証明書をつけてインストールできるようにする/index.zh-cn.md",
+    "content/post/msixに自己証明書をつけてインストールできるようにする/index.zh-tw.md"
+  ],
+  "reviewedTranslationCount": 12,
+  "remaining": [],
+  "reviewEvidence": "docs/translation-review/post/msixに自己証明書をつけてインストールできるようにする/review.json",
+  "buildEvidence": "docs/translation-review/post/msixに自己証明書をつけてインストールできるようにする/render-2026-12-16.json",
+  "partialWork": {
+    "renderCheck": "Isolated article-slice Hugo build passed for all 13 available language pages. Full production build, visual or assistive-technology review, publication and live verification remain outstanding."
+  }
+}

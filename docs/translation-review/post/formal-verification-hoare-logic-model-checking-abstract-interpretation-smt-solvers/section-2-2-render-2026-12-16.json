@@ -1,0 +1,127 @@
+{
+  "date": "2026-12-16",
+  "article": "post/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers",
+  "buildCommand": "hugo --contentDir <temporary content directory containing only the article bundle> --destination <temporary output> --minify --disableKinds home,section,taxonomy,term,RSS,sitemap,robotsTXT",
+  "exitCode": 0,
+  "generatedLocalizedArticlePages": 13,
+  "pages": [
+    {
+      "locale": "zh-tw",
+      "route": "https://kenji.blog/zh-tw/p/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/",
+      "htmlLang": "zh-tw",
+      "alternateCount": 14,
+      "uniqueAlternates": true,
+      "allAlternateTargetsExist": true,
+      "overflowAssumptionRendered": false
+    },
+    {
+      "locale": "zh-cn",
+      "route": "https://kenji.blog/zh-cn/p/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/",
+      "htmlLang": "zh-cn",
+      "alternateCount": 14,
+      "uniqueAlternates": true,
+      "allAlternateTargetsExist": true,
+      "overflowAssumptionRendered": false
+    },
+    {
+      "locale": "ru",
+      "route": "https://kenji.blog/ru/p/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/",
+      "htmlLang": "ru",
+      "alternateCount": 14,
+      "uniqueAlternates": true,
+      "allAlternateTargetsExist": true,
+      "overflowAssumptionRendered": false
+    },
+    {
+      "locale": "pt",
+      "route": "https://kenji.blog/pt/p/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/",
+      "htmlLang": "pt",
+      "alternateCount": 14,
+      "uniqueAlternates": true,
+      "allAlternateTargetsExist": true,
+      "overflowAssumptionRendered": false
+    },
+    {
+      "locale": "ja",
+      "route": "https://kenji.blog/p/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/",
+      "htmlLang": "ja",
+      "alternateCount": 14,
+      "uniqueAlternates": true,
+      "allAlternateTargetsExist": true,
+      "overflowAssumptionRendered": true
+    },
+    {
+      "locale": "ko",
+      "route": "https://kenji.blog/ko/p/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/",
+      "htmlLang": "ko",
+      "alternateCount": 14,
+      "uniqueAlternates": true,
+      "allAlternateTargetsExist": true,
+      "overflowAssumptionRendered": false
+    },
+    {
+      "locale": "id",
+      "route": "https://kenji.blog/id/p/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/",
+      "htmlLang": "id",
+      "alternateCount": 14,
+      "uniqueAlternates": true,
+      "allAlternateTargetsExist": true,
+      "overflowAssumptionRendered": false
+    },
+    {
+      "locale": "hi",
+      "route": "https://kenji.blog/hi/p/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/",
+      "htmlLang": "hi",
+      "alternateCount": 14,
+      "uniqueAlternates": true,
+      "allAlternateTargetsExist": true,
+      "overflowAssumptionRendered": false
+    },
+    {
+      "locale": "fr",
+      "route": "https://kenji.blog/fr/p/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/",
+      "htmlLang": "fr",
+      "alternateCount": 14,
+      "uniqueAlternates": true,
+      "allAlternateTargetsExist": true,
+      "overflowAssumptionRendered": false
+    },
+    {
+      "locale": "es",
+      "route": "https://kenji.blog/es/p/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/",
+      "htmlLang": "es",
+      "alternateCount": 14,
+      "uniqueAlternates": true,
+      "allAlternateTargetsExist": true,
+      "overflowAssumptionRendered": false
+    },
+    {
+      "locale": "en",
+      "route": "https://kenji.blog/en/p/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/",
+      "htmlLang": "en",
+      "alternateCount": 14,
+      "uniqueAlternates": true,
+      "allAlternateTargetsExist": true,
+      "overflowAssumptionRendered": true
+    },
+    {
+      "locale": "de",
+      "route": "https://kenji.blog/de/p/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/",
+      "htmlLang": "de",
+      "alternateCount": 14,
+      "uniqueAlternates": true,
+      "allAlternateTargetsExist": true,
+      "overflowAssumptionRendered": false
+    },
+    {
+      "locale": "ar",
+      "route": "https://kenji.blog/ar/p/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/",
+      "htmlLang": "ar",
+      "alternateCount": 14,
+      "uniqueAlternates": true,
+      "allAlternateTargetsExist": true,
+      "overflowAssumptionRendered": false
+    }
+  ],
+  "result": "All 13 existing locale pages have the expected language, 14 unique alternates (including x-default), existing alternate targets, and the corrected assumption rendered in ja/en."
+}

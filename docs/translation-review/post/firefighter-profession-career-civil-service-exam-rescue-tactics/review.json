@@ -1,0 +1,480 @@
+{
+  "version": 1,
+  "article": "post/firefighter-profession-career-civil-service-exam-rescue-tactics",
+  "reviewer": "Codex (AI)",
+  "reviewedAt": "2026-12-15",
+  "scope": "Full Japanese-source alignment review of sections 1–7 and references for all 12 existing translations: meaning, terminology, quantitative details/units, diagram/code and links. Staged on D:; not yet integrated into the repository. Each review includes hashes and explicit limitations.",
+  "reviews": {
+    "post/firefighter-profession-career-civil-service-exam-rescue-tactics/index.en.md": {
+      "source": "post/firefighter-profession-career-civil-service-exam-rescue-tactics/index.md",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "sourceHash": "de47773859f6e963c89a7b6717b5168e6b2111cc685282e364139ee9ec2cc86d",
+      "translationHash": "e3a4cc4e84b220a397b9c8d2809c7e33a96884b7221943dec23b524d118ba404",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete existing edition against Japanese sections 1–7 and references: scope, jurisdiction-specific organization and powers, mutual aid, dispatch, fire/rescue/EMS/prevention, fire science/PPE/command/mental health, recruitment, academy/career and conclusion. No material meaning mismatch remains in the examined text."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked legal roles, local/career fire-service terminology, mutual aid, dispatch, EMS/ELST, fire behavior, PPE/SCBA, hiring, training and ranks against the Japanese source; localized equivalents were retained where appropriate."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared quantitative claims, dates, conditions and units, including 2025 staffing/team counts, water vaporization at approximately 100°C and standard pressure, EMS staffing and the nine standard ranks. No equation derivation requires symbolic proof."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the single fenced fire-tetrahedron ASCII diagram, oxidizer context and labels; this article contains no runnable code."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared citation placement and the full 21-URL set across all editions. All 14 bibliography sources have in-context links in the staged text; only a subset of source claims received independent external verification, as detailed in progress.json."
+        }
+      },
+      "summary": "AI full-scope alignment comparison of this translation against the current Japanese source. Prior section-specific corrections and matching citations are present in the D: staged edition; no material cross-language mismatch was found in the reviewed text.",
+      "limitations": [
+        "AI review only; native-language/editor and subject-matter sign-off pending.",
+        "Visual browser and screen-reader reviews pending; the staged build has static HTML checks only.",
+        "Not all 21 sources were exhaustively revalidated; per-article progress records the inspected sources and the water-property table extraction limitation.",
+        "Staged on D: and not yet integrated into C:\\work\\kenji.blog; publication and post-publication checks remain open.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/firefighter-profession-career-civil-service-exam-rescue-tactics/index.zh-cn.md": {
+      "source": "post/firefighter-profession-career-civil-service-exam-rescue-tactics/index.md",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "sourceHash": "de47773859f6e963c89a7b6717b5168e6b2111cc685282e364139ee9ec2cc86d",
+      "translationHash": "349dd0b84ace3a924e76cc27ff8076126079241ae712f58d3ff2e9205154f8d0",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete existing edition against Japanese sections 1–7 and references: scope, jurisdiction-specific organization and powers, mutual aid, dispatch, fire/rescue/EMS/prevention, fire science/PPE/command/mental health, recruitment, academy/career and conclusion. No material meaning mismatch remains in the examined text."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked legal roles, local/career fire-service terminology, mutual aid, dispatch, EMS/ELST, fire behavior, PPE/SCBA, hiring, training and ranks against the Japanese source; localized equivalents were retained where appropriate."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared quantitative claims, dates, conditions and units, including 2025 staffing/team counts, water vaporization at approximately 100°C and standard pressure, EMS staffing and the nine standard ranks. No equation derivation requires symbolic proof."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the single fenced fire-tetrahedron ASCII diagram, oxidizer context and labels; this article contains no runnable code."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared citation placement and the full 21-URL set across all editions. All 14 bibliography sources have in-context links in the staged text; only a subset of source claims received independent external verification, as detailed in progress.json."
+        }
+      },
+      "summary": "AI full-scope alignment comparison of this translation against the current Japanese source. Prior section-specific corrections and matching citations are present in the D: staged edition; no material cross-language mismatch was found in the reviewed text.",
+      "limitations": [
+        "AI review only; native-language/editor and subject-matter sign-off pending.",
+        "Visual browser and screen-reader reviews pending; the staged build has static HTML checks only.",
+        "Not all 21 sources were exhaustively revalidated; per-article progress records the inspected sources and the water-property table extraction limitation.",
+        "Staged on D: and not yet integrated into C:\\work\\kenji.blog; publication and post-publication checks remain open.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/firefighter-profession-career-civil-service-exam-rescue-tactics/index.es.md": {
+      "source": "post/firefighter-profession-career-civil-service-exam-rescue-tactics/index.md",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "sourceHash": "de47773859f6e963c89a7b6717b5168e6b2111cc685282e364139ee9ec2cc86d",
+      "translationHash": "36bf805a5099e14f3992317c83c0080be509c40657b4682d31b5396d42f7d254",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete existing edition against Japanese sections 1–7 and references: scope, jurisdiction-specific organization and powers, mutual aid, dispatch, fire/rescue/EMS/prevention, fire science/PPE/command/mental health, recruitment, academy/career and conclusion. No material meaning mismatch remains in the examined text."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked legal roles, local/career fire-service terminology, mutual aid, dispatch, EMS/ELST, fire behavior, PPE/SCBA, hiring, training and ranks against the Japanese source; localized equivalents were retained where appropriate."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared quantitative claims, dates, conditions and units, including 2025 staffing/team counts, water vaporization at approximately 100°C and standard pressure, EMS staffing and the nine standard ranks. No equation derivation requires symbolic proof."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the single fenced fire-tetrahedron ASCII diagram, oxidizer context and labels; this article contains no runnable code."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared citation placement and the full 21-URL set across all editions. All 14 bibliography sources have in-context links in the staged text; only a subset of source claims received independent external verification, as detailed in progress.json."
+        }
+      },
+      "summary": "AI full-scope alignment comparison of this translation against the current Japanese source. Prior section-specific corrections and matching citations are present in the D: staged edition; no material cross-language mismatch was found in the reviewed text.",
+      "limitations": [
+        "AI review only; native-language/editor and subject-matter sign-off pending.",
+        "Visual browser and screen-reader reviews pending; the staged build has static HTML checks only.",
+        "Not all 21 sources were exhaustively revalidated; per-article progress records the inspected sources and the water-property table extraction limitation.",
+        "Staged on D: and not yet integrated into C:\\work\\kenji.blog; publication and post-publication checks remain open.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/firefighter-profession-career-civil-service-exam-rescue-tactics/index.ko.md": {
+      "source": "post/firefighter-profession-career-civil-service-exam-rescue-tactics/index.md",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "sourceHash": "de47773859f6e963c89a7b6717b5168e6b2111cc685282e364139ee9ec2cc86d",
+      "translationHash": "eca24762fe3bc0dc6575ab94ac2bb1330dfb0610ee0e9b12fae5f99511889e00",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete existing edition against Japanese sections 1–7 and references: scope, jurisdiction-specific organization and powers, mutual aid, dispatch, fire/rescue/EMS/prevention, fire science/PPE/command/mental health, recruitment, academy/career and conclusion. No material meaning mismatch remains in the examined text."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked legal roles, local/career fire-service terminology, mutual aid, dispatch, EMS/ELST, fire behavior, PPE/SCBA, hiring, training and ranks against the Japanese source; localized equivalents were retained where appropriate."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared quantitative claims, dates, conditions and units, including 2025 staffing/team counts, water vaporization at approximately 100°C and standard pressure, EMS staffing and the nine standard ranks. No equation derivation requires symbolic proof."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the single fenced fire-tetrahedron ASCII diagram, oxidizer context and labels; this article contains no runnable code."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared citation placement and the full 21-URL set across all editions. All 14 bibliography sources have in-context links in the staged text; only a subset of source claims received independent external verification, as detailed in progress.json."
+        }
+      },
+      "summary": "AI full-scope alignment comparison of this translation against the current Japanese source. Prior section-specific corrections and matching citations are present in the D: staged edition; no material cross-language mismatch was found in the reviewed text.",
+      "limitations": [
+        "AI review only; native-language/editor and subject-matter sign-off pending.",
+        "Visual browser and screen-reader reviews pending; the staged build has static HTML checks only.",
+        "Not all 21 sources were exhaustively revalidated; per-article progress records the inspected sources and the water-property table extraction limitation.",
+        "Staged on D: and not yet integrated into C:\\work\\kenji.blog; publication and post-publication checks remain open.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/firefighter-profession-career-civil-service-exam-rescue-tactics/index.pt.md": {
+      "source": "post/firefighter-profession-career-civil-service-exam-rescue-tactics/index.md",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "sourceHash": "de47773859f6e963c89a7b6717b5168e6b2111cc685282e364139ee9ec2cc86d",
+      "translationHash": "5d3f4cb3707fcc33d9fc4ab0c9c72d7569c1396426849192d90a51f46f3c12b8",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete existing edition against Japanese sections 1–7 and references: scope, jurisdiction-specific organization and powers, mutual aid, dispatch, fire/rescue/EMS/prevention, fire science/PPE/command/mental health, recruitment, academy/career and conclusion. No material meaning mismatch remains in the examined text."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked legal roles, local/career fire-service terminology, mutual aid, dispatch, EMS/ELST, fire behavior, PPE/SCBA, hiring, training and ranks against the Japanese source; localized equivalents were retained where appropriate."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared quantitative claims, dates, conditions and units, including 2025 staffing/team counts, water vaporization at approximately 100°C and standard pressure, EMS staffing and the nine standard ranks. No equation derivation requires symbolic proof."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the single fenced fire-tetrahedron ASCII diagram, oxidizer context and labels; this article contains no runnable code."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared citation placement and the full 21-URL set across all editions. All 14 bibliography sources have in-context links in the staged text; only a subset of source claims received independent external verification, as detailed in progress.json."
+        }
+      },
+      "summary": "AI full-scope alignment comparison of this translation against the current Japanese source. Prior section-specific corrections and matching citations are present in the D: staged edition; no material cross-language mismatch was found in the reviewed text.",
+      "limitations": [
+        "AI review only; native-language/editor and subject-matter sign-off pending.",
+        "Visual browser and screen-reader reviews pending; the staged build has static HTML checks only.",
+        "Not all 21 sources were exhaustively revalidated; per-article progress records the inspected sources and the water-property table extraction limitation.",
+        "Staged on D: and not yet integrated into C:\\work\\kenji.blog; publication and post-publication checks remain open.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/firefighter-profession-career-civil-service-exam-rescue-tactics/index.zh-tw.md": {
+      "source": "post/firefighter-profession-career-civil-service-exam-rescue-tactics/index.md",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "sourceHash": "de47773859f6e963c89a7b6717b5168e6b2111cc685282e364139ee9ec2cc86d",
+      "translationHash": "a81775c6bfae2b0da99d4e37b407f884148652e869e96cd573ea63fab5dbe7f8",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete existing edition against Japanese sections 1–7 and references: scope, jurisdiction-specific organization and powers, mutual aid, dispatch, fire/rescue/EMS/prevention, fire science/PPE/command/mental health, recruitment, academy/career and conclusion. No material meaning mismatch remains in the examined text."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked legal roles, local/career fire-service terminology, mutual aid, dispatch, EMS/ELST, fire behavior, PPE/SCBA, hiring, training and ranks against the Japanese source; localized equivalents were retained where appropriate."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared quantitative claims, dates, conditions and units, including 2025 staffing/team counts, water vaporization at approximately 100°C and standard pressure, EMS staffing and the nine standard ranks. No equation derivation requires symbolic proof."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the single fenced fire-tetrahedron ASCII diagram, oxidizer context and labels; this article contains no runnable code."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared citation placement and the full 21-URL set across all editions. All 14 bibliography sources have in-context links in the staged text; only a subset of source claims received independent external verification, as detailed in progress.json."
+        }
+      },
+      "summary": "AI full-scope alignment comparison of this translation against the current Japanese source. Prior section-specific corrections and matching citations are present in the D: staged edition; no material cross-language mismatch was found in the reviewed text.",
+      "limitations": [
+        "AI review only; native-language/editor and subject-matter sign-off pending.",
+        "Visual browser and screen-reader reviews pending; the staged build has static HTML checks only.",
+        "Not all 21 sources were exhaustively revalidated; per-article progress records the inspected sources and the water-property table extraction limitation.",
+        "Staged on D: and not yet integrated into C:\\work\\kenji.blog; publication and post-publication checks remain open.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/firefighter-profession-career-civil-service-exam-rescue-tactics/index.hi.md": {
+      "source": "post/firefighter-profession-career-civil-service-exam-rescue-tactics/index.md",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "sourceHash": "de47773859f6e963c89a7b6717b5168e6b2111cc685282e364139ee9ec2cc86d",
+      "translationHash": "4f2dca044513fcc34e7d9b0c1e6ef2712b7c7ce266baec644fedcb7b7bb1fb05",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete existing edition against Japanese sections 1–7 and references: scope, jurisdiction-specific organization and powers, mutual aid, dispatch, fire/rescue/EMS/prevention, fire science/PPE/command/mental health, recruitment, academy/career and conclusion. No material meaning mismatch remains in the examined text."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked legal roles, local/career fire-service terminology, mutual aid, dispatch, EMS/ELST, fire behavior, PPE/SCBA, hiring, training and ranks against the Japanese source; localized equivalents were retained where appropriate."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared quantitative claims, dates, conditions and units, including 2025 staffing/team counts, water vaporization at approximately 100°C and standard pressure, EMS staffing and the nine standard ranks. No equation derivation requires symbolic proof."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the single fenced fire-tetrahedron ASCII diagram, oxidizer context and labels; this article contains no runnable code."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared citation placement and the full 21-URL set across all editions. All 14 bibliography sources have in-context links in the staged text; only a subset of source claims received independent external verification, as detailed in progress.json."
+        }
+      },
+      "summary": "AI full-scope alignment comparison of this translation against the current Japanese source. Prior section-specific corrections and matching citations are present in the D: staged edition; no material cross-language mismatch was found in the reviewed text.",
+      "limitations": [
+        "AI review only; native-language/editor and subject-matter sign-off pending.",
+        "Visual browser and screen-reader reviews pending; the staged build has static HTML checks only.",
+        "Not all 21 sources were exhaustively revalidated; per-article progress records the inspected sources and the water-property table extraction limitation.",
+        "Staged on D: and not yet integrated into C:\\work\\kenji.blog; publication and post-publication checks remain open.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/firefighter-profession-career-civil-service-exam-rescue-tactics/index.fr.md": {
+      "source": "post/firefighter-profession-career-civil-service-exam-rescue-tactics/index.md",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "sourceHash": "de47773859f6e963c89a7b6717b5168e6b2111cc685282e364139ee9ec2cc86d",
+      "translationHash": "dd1a6d68e4ca9c97face8a2aa2f0e0ca17e8012522dabdda3082d8ee6a3cc096",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete existing edition against Japanese sections 1–7 and references: scope, jurisdiction-specific organization and powers, mutual aid, dispatch, fire/rescue/EMS/prevention, fire science/PPE/command/mental health, recruitment, academy/career and conclusion. No material meaning mismatch remains in the examined text."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked legal roles, local/career fire-service terminology, mutual aid, dispatch, EMS/ELST, fire behavior, PPE/SCBA, hiring, training and ranks against the Japanese source; localized equivalents were retained where appropriate."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared quantitative claims, dates, conditions and units, including 2025 staffing/team counts, water vaporization at approximately 100°C and standard pressure, EMS staffing and the nine standard ranks. No equation derivation requires symbolic proof."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the single fenced fire-tetrahedron ASCII diagram, oxidizer context and labels; this article contains no runnable code."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared citation placement and the full 21-URL set across all editions. All 14 bibliography sources have in-context links in the staged text; only a subset of source claims received independent external verification, as detailed in progress.json."
+        }
+      },
+      "summary": "AI full-scope alignment comparison of this translation against the current Japanese source. Prior section-specific corrections and matching citations are present in the D: staged edition; no material cross-language mismatch was found in the reviewed text.",
+      "limitations": [
+        "AI review only; native-language/editor and subject-matter sign-off pending.",
+        "Visual browser and screen-reader reviews pending; the staged build has static HTML checks only.",
+        "Not all 21 sources were exhaustively revalidated; per-article progress records the inspected sources and the water-property table extraction limitation.",
+        "Staged on D: and not yet integrated into C:\\work\\kenji.blog; publication and post-publication checks remain open.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/firefighter-profession-career-civil-service-exam-rescue-tactics/index.de.md": {
+      "source": "post/firefighter-profession-career-civil-service-exam-rescue-tactics/index.md",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "sourceHash": "de47773859f6e963c89a7b6717b5168e6b2111cc685282e364139ee9ec2cc86d",
+      "translationHash": "13e49733f8b3e510decd9f6727cd76be909975d17f2d1236ef5ab2c50f9a573c",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete existing edition against Japanese sections 1–7 and references: scope, jurisdiction-specific organization and powers, mutual aid, dispatch, fire/rescue/EMS/prevention, fire science/PPE/command/mental health, recruitment, academy/career and conclusion. No material meaning mismatch remains in the examined text."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked legal roles, local/career fire-service terminology, mutual aid, dispatch, EMS/ELST, fire behavior, PPE/SCBA, hiring, training and ranks against the Japanese source; localized equivalents were retained where appropriate."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared quantitative claims, dates, conditions and units, including 2025 staffing/team counts, water vaporization at approximately 100°C and standard pressure, EMS staffing and the nine standard ranks. No equation derivation requires symbolic proof."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the single fenced fire-tetrahedron ASCII diagram, oxidizer context and labels; this article contains no runnable code."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared citation placement and the full 21-URL set across all editions. All 14 bibliography sources have in-context links in the staged text; only a subset of source claims received independent external verification, as detailed in progress.json."
+        }
+      },
+      "summary": "AI full-scope alignment comparison of this translation against the current Japanese source. Prior section-specific corrections and matching citations are present in the D: staged edition; no material cross-language mismatch was found in the reviewed text.",
+      "limitations": [
+        "AI review only; native-language/editor and subject-matter sign-off pending.",
+        "Visual browser and screen-reader reviews pending; the staged build has static HTML checks only.",
+        "Not all 21 sources were exhaustively revalidated; per-article progress records the inspected sources and the water-property table extraction limitation.",
+        "Staged on D: and not yet integrated into C:\\work\\kenji.blog; publication and post-publication checks remain open.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/firefighter-profession-career-civil-service-exam-rescue-tactics/index.ar.md": {
+      "source": "post/firefighter-profession-career-civil-service-exam-rescue-tactics/index.md",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "sourceHash": "de47773859f6e963c89a7b6717b5168e6b2111cc685282e364139ee9ec2cc86d",
+      "translationHash": "ebb824b28cfbfbcb58e746ae4ff72aa254eb24fce24860632c37289a94e80694",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete existing edition against Japanese sections 1–7 and references: scope, jurisdiction-specific organization and powers, mutual aid, dispatch, fire/rescue/EMS/prevention, fire science/PPE/command/mental health, recruitment, academy/career and conclusion. No material meaning mismatch remains in the examined text."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked legal roles, local/career fire-service terminology, mutual aid, dispatch, EMS/ELST, fire behavior, PPE/SCBA, hiring, training and ranks against the Japanese source; localized equivalents were retained where appropriate."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared quantitative claims, dates, conditions and units, including 2025 staffing/team counts, water vaporization at approximately 100°C and standard pressure, EMS staffing and the nine standard ranks. No equation derivation requires symbolic proof."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the single fenced fire-tetrahedron ASCII diagram, oxidizer context and labels; this article contains no runnable code."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared citation placement and the full 21-URL set across all editions. All 14 bibliography sources have in-context links in the staged text; only a subset of source claims received independent external verification, as detailed in progress.json."
+        }
+      },
+      "summary": "AI full-scope alignment comparison of this translation against the current Japanese source. Prior section-specific corrections and matching citations are present in the D: staged edition; no material cross-language mismatch was found in the reviewed text.",
+      "limitations": [
+        "AI review only; native-language/editor and subject-matter sign-off pending.",
+        "Visual browser and screen-reader reviews pending; the staged build has static HTML checks only.",
+        "Not all 21 sources were exhaustively revalidated; per-article progress records the inspected sources and the water-property table extraction limitation.",
+        "Staged on D: and not yet integrated into C:\\work\\kenji.blog; publication and post-publication checks remain open.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/firefighter-profession-career-civil-service-exam-rescue-tactics/index.ru.md": {
+      "source": "post/firefighter-profession-career-civil-service-exam-rescue-tactics/index.md",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "sourceHash": "de47773859f6e963c89a7b6717b5168e6b2111cc685282e364139ee9ec2cc86d",
+      "translationHash": "63de0e37a87edfe2e11ebb7d0d51091ce99aeaad592bb1d06011cabe7fd507cd",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete existing edition against Japanese sections 1–7 and references: scope, jurisdiction-specific organization and powers, mutual aid, dispatch, fire/rescue/EMS/prevention, fire science/PPE/command/mental health, recruitment, academy/career and conclusion. No material meaning mismatch remains in the examined text."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked legal roles, local/career fire-service terminology, mutual aid, dispatch, EMS/ELST, fire behavior, PPE/SCBA, hiring, training and ranks against the Japanese source; localized equivalents were retained where appropriate."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared quantitative claims, dates, conditions and units, including 2025 staffing/team counts, water vaporization at approximately 100°C and standard pressure, EMS staffing and the nine standard ranks. No equation derivation requires symbolic proof."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the single fenced fire-tetrahedron ASCII diagram, oxidizer context and labels; this article contains no runnable code."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared citation placement and the full 21-URL set across all editions. All 14 bibliography sources have in-context links in the staged text; only a subset of source claims received independent external verification, as detailed in progress.json."
+        }
+      },
+      "summary": "AI full-scope alignment comparison of this translation against the current Japanese source. Prior section-specific corrections and matching citations are present in the D: staged edition; no material cross-language mismatch was found in the reviewed text.",
+      "limitations": [
+        "AI review only; native-language/editor and subject-matter sign-off pending.",
+        "Visual browser and screen-reader reviews pending; the staged build has static HTML checks only.",
+        "Not all 21 sources were exhaustively revalidated; per-article progress records the inspected sources and the water-property table extraction limitation.",
+        "Staged on D: and not yet integrated into C:\\work\\kenji.blog; publication and post-publication checks remain open.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/firefighter-profession-career-civil-service-exam-rescue-tactics/index.id.md": {
+      "source": "post/firefighter-profession-career-civil-service-exam-rescue-tactics/index.md",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "sourceHash": "de47773859f6e963c89a7b6717b5168e6b2111cc685282e364139ee9ec2cc86d",
+      "translationHash": "138ca9d7934a40c296f3d2f7742e76ea1e45404d4148433e143b7597ebf685b1",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete existing edition against Japanese sections 1–7 and references: scope, jurisdiction-specific organization and powers, mutual aid, dispatch, fire/rescue/EMS/prevention, fire science/PPE/command/mental health, recruitment, academy/career and conclusion. No material meaning mismatch remains in the examined text."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked legal roles, local/career fire-service terminology, mutual aid, dispatch, EMS/ELST, fire behavior, PPE/SCBA, hiring, training and ranks against the Japanese source; localized equivalents were retained where appropriate."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared quantitative claims, dates, conditions and units, including 2025 staffing/team counts, water vaporization at approximately 100°C and standard pressure, EMS staffing and the nine standard ranks. No equation derivation requires symbolic proof."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the single fenced fire-tetrahedron ASCII diagram, oxidizer context and labels; this article contains no runnable code."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared citation placement and the full 21-URL set across all editions. All 14 bibliography sources have in-context links in the staged text; only a subset of source claims received independent external verification, as detailed in progress.json."
+        }
+      },
+      "summary": "AI full-scope alignment comparison of this translation against the current Japanese source. Prior section-specific corrections and matching citations are present in the D: staged edition; no material cross-language mismatch was found in the reviewed text.",
+      "limitations": [
+        "AI review only; native-language/editor and subject-matter sign-off pending.",
+        "Visual browser and screen-reader reviews pending; the staged build has static HTML checks only.",
+        "Not all 21 sources were exhaustively revalidated; per-article progress records the inspected sources and the water-property table extraction limitation.",
+        "Staged on D: and not yet integrated into C:\\work\\kenji.blog; publication and post-publication checks remain open.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    }
+  },
+  "build": {
+    "date": "2026-12-16",
+    "reviewer": "Codex (AI)",
+    "reviewKind": "ai",
+    "command": "hugo --contentDir <temporary content directory containing these five reviewed article bundles> --destination <temporary output> --minify --disableKinds home,section,taxonomy,term,RSS,sitemap,robotsTXT",
+    "hugoVersion": "0.139.0 extended windows/amd64",
+    "result": "success",
+    "generatedLocalizedArticlePages": 13,
+    "staticHtmlChecks": "All pages passed language, canonical, 14 unique hreflang and target, image-alt, duplicate-ID, and replacement-character checks.",
+    "evidence": "docs/translation-review/post/firefighter-profession-career-civil-service-exam-rescue-tactics/render-2026-12-16.json",
+    "limitations": [
+      "Build contained five isolated article bundles; not a full production-site build.",
+      "No browser, assistive-technology, deployed-page, or post-publication review was performed."
+    ]
+  }
+}

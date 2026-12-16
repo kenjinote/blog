@@ -1,30 +1,32 @@
 ---
-title: "The Euclidean Algorithm: Fast GCD Calculation and Humanity's Oldest Algorithm from Antiquity"
-date: "2026-09-24T19:44:38+09:00"
+title: "The Euclidean Algorithm: An Efficient Method for Finding the GCD"
 description: "A comprehensive guide to the Euclidean Algorithm for calculating the Greatest Common Divisor (GCD), covering its mechanics, implementation, complexity, Lamé's theorem, the Extended Euclidean Algorithm, and its applications in RSA cryptography."
 slug: "euclidean-algorithm"
 date: 2026-09-20T15:00:00+09:00
+lastmod: 2026-12-13T00:00:00+09:00
 image: "eyecatch.jpg"
 categories: ["mathematics"]
 tags: ["algorithm", "math", "python", "cpp", "gcd", "cryptography"]
 ---
 
-# What is the [Euclide](https://kenji.blog/en/p/euclid/)an Algorithm?
+# What is the Euclidean Algorithm?
 
-The **[Euclide](https://kenji.blog/en/p/euclid/)an algorithm** is an efficient method for computing the greatest common divisor (GCD) of two natural numbers (or integers). Described around 300 BC by the ancient Greek mathematician [Euclid](https://kenji.blog/en/p/euclid/) in Book VII of his mathematical treatise "Elements," it is widely known as one of the "oldest algorithms in humanity."
+The Euclidean algorithm is an iterative method for finding the greatest common divisor (GCD) of two nonnegative integers, excluding the pair (0, 0). Book VII, Propositions 1–2 of the *Elements* describe repeated common-measure procedures. The modern quotient-and-remainder form expresses the same basic idea, but the method's precise origin and whether Euclid invented it are uncertain. See [Book VII, Proposition 2](https://www.claymath.org/library/historical/euclid/files/elem.7.2.html).
 
-The most naive way to find the GCD is to find the prime factorization of both numbers and multiply the common prime factors. However, as the numbers grow larger, the computational complexity of prime factorization becomes enormous, making it difficult to solve in a realistic timeframe. On the other hand, by using the **[Euclide](https://kenji.blog/en/p/euclid/)an algorithm**, it is possible to calculate the GCD extremely quickly, even for massive numbers spanning thousands of digits.
+The method uses repeated division with remainder; it does not require factoring either input. It computes GCDs efficiently even for large integers. Its step count is logarithmic in the input values; this counts division steps, not the cost of each arbitrary-precision division.
 
 ## Basic Theorem and Mechanics
 
 Let $\gcd(a, b)$ denote the greatest common divisor of two natural numbers $a$ and $b$ (where $a \ge b$).
-The [Euclide](https://kenji.blog/en/p/euclid/)an algorithm is based on the following simple theorem:
+The Euclidean algorithm is based on the following simple theorem:
 
 $$
 a = bq + r \implies \gcd(a, b) = \gcd(b, r)
 $$
 
 In other words, it utilizes the property: "When $a$ is divided by $b$, with quotient $q$ and remainder $r$, the GCD of $a$ and $b$ is equal to the GCD of $b$ and $r$."
+
+In this formula, assume $a\ge b>0$, let $q$ be the quotient, and choose the remainder $r$ with $0\le r<b$. If $b=0$, stop and return $a$.
 
 ### Proof of the Theorem
 
@@ -40,7 +42,7 @@ Why does $\gcd(a, b) = \gcd(b, r)$ hold true? Let's prove it briefly.
 
 ## Algorithm Flowchart
 
-By taking advantage of this property, the [Euclide](https://kenji.blog/en/p/euclid/)an algorithm repeatedly performs division until the remainder reaches $0$.
+By taking advantage of this property, the Euclidean algorithm repeatedly performs division until the remainder reaches $0$.
 
 ```mermaid
 flowchart TD
@@ -67,6 +69,8 @@ The last divisor left, $21$, is the greatest common divisor of $1071$ and $1029$
 
 In Python, there are methods using recursive functions and methods using `while` loops. The loop method is faster because it lacks the overhead of function calls.
 
+The recursive version is useful for learning, but Python limits recursion depth; use the loop version for very large inputs.
+
 ```python
 def gcd_loop(a: int, b: int) -> int:
     """
@@ -89,7 +93,7 @@ print(gcd_loop(1071, 1029))  # Output: 21
 
 ### Implementation in C++
 
-In C++17 and later, `std::gcd` is standardized in the `<numeric>` header, but if you were to implement it yourself, it would look like this:
+In C++17 and later, `std::gcd` is standardized in the `<numeric>` header, but if you were to implement it yourself, it would look like this: [cppreference](https://en.cppreference.com/w/cpp/numeric/gcd).
 
 ```cpp
 #include <iostream>
@@ -110,24 +114,28 @@ int main() {
 
 ## Time Complexity and [Lamé](https://kenji.blog/en/p/lame/)'s Theorem
 
-How fast is the [Euclide](https://kenji.blog/en/p/euclid/)an algorithm? Regarding its computational complexity, **Lamé's theorem**, proven by the French mathematician [Gabriel Lamé](https://kenji.blog/en/p/lame/) in 1844, is well known.
+How fast is the Euclidean algorithm? Regarding its computational complexity, **Lamé's theorem**, proven by the French mathematician [Gabriel Lamé](https://kenji.blog/en/p/lame/) in 1844, is well known.
 
 > **[Lamé](https://kenji.blog/en/p/lame/)'s Theorem**
-> The number of division steps required to apply the [Euclide](https://kenji.blog/en/p/euclid/)an algorithm to two natural numbers $a, b$ ($a > b$) is at most $5$ times the number of digits in the decimal representation of $b$.
+> The number of division steps required to apply the Euclidean algorithm to two natural numbers $a, b$ ($a > b$) is at most $5$ times the number of digits in the decimal representation of $b$. [Statement](https://mathworld.wolfram.com/LamesTheorem.html).
 
-As a result, the time complexity of the algorithm is $O(\log(\min(a, b)))$.
+As a result, the time complexity of the algorithm is [$O(\log(\min(a, b)))$](https://kenji.blog/en/p/time-space-complexity-big-o-notation-examples/).
+
+This logarithmic bound assumes both inputs are positive. If one input is zero, the loop terminates after at most one iteration.
+
+This is a bound on the number of divisions; with arbitrary-precision integers, the cost of each division also grows with the input length.
 
 The worst-case scenario (where the number of divisions is maximized) occurs when two consecutive numbers of the [Fibonacci](https://kenji.blog/en/p/fibonacci/) sequence are provided. For example, in the process of finding the GCD of $F_{n+2}$ and $F_{n+1}$, the quotient is always $1$, continuously transitioning to smaller [Fibonacci](https://kenji.blog/en/p/fibonacci/) numbers.
 
-## Extended [Euclide](https://kenji.blog/en/p/euclid/)an Algorithm
+## Extended Euclidean Algorithm
 
-An extension of the algorithm to find integers $x, y$ that satisfy the following Bézout's identity, in addition to finding the greatest common divisor, is called the **Extended [Euclide](https://kenji.blog/en/p/euclid/)an algorithm**.
+An extension of the algorithm to find integers $x, y$ that satisfy the following Bézout's identity, in addition to finding the greatest common divisor, is called the **Extended Euclidean algorithm**.
 
 $$
 ax + by = \gcd(a, b)
 $$
 
-### Implementation of the Extended [Euclide](https://kenji.blog/en/p/euclid/)an Algorithm
+### Implementation of the Extended Euclidean Algorithm
 
 In the process of returning from recursive calls, we backtrack to calculate the coefficients $x$ and $y$.
 
@@ -151,12 +159,14 @@ print(f"gcd: {g}, x: {x}, y: {y}")
 # Check: 111 * 3 + 30 * (-11) = 333 - 330 = 3
 ```
 
-## Applications in Modern Society ([RSA](https://kenji.blog/en/p/modern-cryptography-public-key-hash-signature/) [Crypto](https://kenji.blog/en/p/cryptocurrency-and-bitcoin/)graphy, etc.)
+## Applications in Modern Society ([RSA](https://kenji.blog/en/p/modern-cryptography-public-key-hash-signature/) Cryptography, etc.)
 
-The Extended [Euclide](https://kenji.blog/en/p/euclid/)an algorithm is not just a math puzzle, but an essential technology supporting modern internet society.
-A prime example is **[RSA](https://kenji.blog/en/p/modern-cryptography-public-key-hash-signature/) cryptography**. In the key generation process of RSA encryption, it is necessary to find a private key $d$ (modular inverse) that satisfies $e d \equiv 1 \pmod{\phi(N)}$ for a given number $e$ and Euler's totient function $\phi(N)$.
-Because this can be rearranged into the form $ed + k\phi(N) = 1$, we can use the Extended [Euclide](https://kenji.blog/en/p/euclid/)an algorithm to compute $d$ at extremely high speeds.
+The Extended Euclidean algorithm is not just a math puzzle, but an essential technology supporting modern internet society.
+A prime example is **[RSA](https://kenji.blog/en/p/modern-cryptography-public-key-hash-signature/) cryptography**. In the key generation process of RSA encryption, it is necessary to find a private key $d$ (modular inverse) that satisfies $e d \equiv 1 \pmod{\phi(N)}$ for a given number $e$ and [Euler's totient function](https://kenji.blog/en/p/euler/) $\phi(N)$.
+
+In RSA key generation, $e$ is chosen so that $\gcd(e, \phi(N))=1$; this condition guarantees that the modular inverse $d$ exists.
+Because this can be rearranged into the form $ed + k\phi(N) = 1$, we can use the Extended Euclidean algorithm to compute $d$ at extremely high speeds.
 
 ## Conclusion
 
-Despite being discovered long ago in the BC era, the [Euclide](https://kenji.blog/en/p/euclid/)an algorithm continues to underpin the foundation of modern computer science due to its streamlined logic and high computational efficiency. Although it is often the first topic encountered when studying algorithms, it is packed with mathematical beauty and practicality behind the scenes.
+Book VII of the *Elements* preserves an ancient common-measure procedure related to this method. Today, the algorithm remains a practical way to compute GCDs, and its extended form helps find modular inverses used in RSA.

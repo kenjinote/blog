@@ -1,0 +1,512 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/アインシュタインの名言/index.ar.md": {
+      "source": "post/アインシュタインの名言/index.md",
+      "sourceHash": "0d69d5a084160b8b56abe686a845b10804a18c2d36341ef4aa25502eb7e6e456",
+      "translationHash": "61b52094a8c2aaae63199ba423727716c450eafdeccc160185834607f4f930f2",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "記事全体と日本語原文を照合。名言としてアインシュタインに断定帰属していた従来表現を、出典未確認として書き換えた。南アフリカ国会の2016年記録には近い文言があるが、起源を示すものではないことを明記。AAP FactCheckが関連する九九の逸話を誤帰属と判定した点と、同検証が本稿の正確な文言の初出を特定していない点を区別した。各言語で5本文節、批判への向き合い方、作者不詳の留保、結論の論旨を確認。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "各言語のAlbert Einstein表記、誤帰属・出典未確認、格言、嘲笑/批判の語彙を点検。名言見出しや引用署名が作者を断定しないよう修正。独立したネイティブ校閲は未実施。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "記事に数式・定量計算はない。数値付きの歴史的主張は該当せず。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コード、コードフェンス、図表は含まれない。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "原文と各翻訳の参考リンク2件（AAP FactCheck、南アフリカ国会議事録）を照合。記事限定Hugo出力で13言語すべてに2リンクが出力され、各ページのhtml lang、canonical 1件、hreflang 14件（x-default含む、重複なし）を確認。外部リンクの長期到達性は保証しない。"
+        }
+      },
+      "summary": "アインシュタインに誤帰属されていた格言を出典未確認として明示し、近似文言の記録と関連逸話のファクトチェックを区別。二つの参照URLと13言語の生成HTMLを確認。",
+      "limitations": [
+        "校閲者はCodex (AI)。各言語ネイティブ話者による独立校閲は未実施。",
+        "格言の正確な初出・作者は特定できていない。AAP FactCheckの検証対象は関連する九九の逸話であり、ここに載せた正確な文言自体の初出を特定したものではない。",
+        "公開および公開後確認は未実施。Thai翻訳は存在せず、サイト内の他記事はこの証跡の対象外。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ],
+      "referencesConsulted": [
+        "https://prod-ss.aap.com.au/factcheck/story-about-einsteins-maths-mistake-doesnt-add-up/",
+        "https://www.parliament.gov.za/storage/app/media/Docs/hansard/39e34924-40e0-4691-a0bd-5fc23329c04a.pdf#page=96"
+      ]
+    },
+    "post/アインシュタインの名言/index.de.md": {
+      "source": "post/アインシュタインの名言/index.md",
+      "sourceHash": "0d69d5a084160b8b56abe686a845b10804a18c2d36341ef4aa25502eb7e6e456",
+      "translationHash": "e26749799a6337f66d01c93862e9e4085e7221c8036bfad0db018cb1e9340c94",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "記事全体と日本語原文を照合。名言としてアインシュタインに断定帰属していた従来表現を、出典未確認として書き換えた。南アフリカ国会の2016年記録には近い文言があるが、起源を示すものではないことを明記。AAP FactCheckが関連する九九の逸話を誤帰属と判定した点と、同検証が本稿の正確な文言の初出を特定していない点を区別した。各言語で5本文節、批判への向き合い方、作者不詳の留保、結論の論旨を確認。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "各言語のAlbert Einstein表記、誤帰属・出典未確認、格言、嘲笑/批判の語彙を点検。名言見出しや引用署名が作者を断定しないよう修正。独立したネイティブ校閲は未実施。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "記事に数式・定量計算はない。数値付きの歴史的主張は該当せず。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コード、コードフェンス、図表は含まれない。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "原文と各翻訳の参考リンク2件（AAP FactCheck、南アフリカ国会議事録）を照合。記事限定Hugo出力で13言語すべてに2リンクが出力され、各ページのhtml lang、canonical 1件、hreflang 14件（x-default含む、重複なし）を確認。外部リンクの長期到達性は保証しない。"
+        }
+      },
+      "summary": "アインシュタインに誤帰属されていた格言を出典未確認として明示し、近似文言の記録と関連逸話のファクトチェックを区別。二つの参照URLと13言語の生成HTMLを確認。",
+      "limitations": [
+        "校閲者はCodex (AI)。各言語ネイティブ話者による独立校閲は未実施。",
+        "格言の正確な初出・作者は特定できていない。AAP FactCheckの検証対象は関連する九九の逸話であり、ここに載せた正確な文言自体の初出を特定したものではない。",
+        "公開および公開後確認は未実施。Thai翻訳は存在せず、サイト内の他記事はこの証跡の対象外。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ],
+      "referencesConsulted": [
+        "https://prod-ss.aap.com.au/factcheck/story-about-einsteins-maths-mistake-doesnt-add-up/",
+        "https://www.parliament.gov.za/storage/app/media/Docs/hansard/39e34924-40e0-4691-a0bd-5fc23329c04a.pdf#page=96"
+      ]
+    },
+    "post/アインシュタインの名言/index.en.md": {
+      "source": "post/アインシュタインの名言/index.md",
+      "sourceHash": "0d69d5a084160b8b56abe686a845b10804a18c2d36341ef4aa25502eb7e6e456",
+      "translationHash": "5b4d6950f3c0fa20a629be8781d07636b1e679fe3ce696925ad99718cab1981f",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "記事全体と日本語原文を照合。名言としてアインシュタインに断定帰属していた従来表現を、出典未確認として書き換えた。南アフリカ国会の2016年記録には近い文言があるが、起源を示すものではないことを明記。AAP FactCheckが関連する九九の逸話を誤帰属と判定した点と、同検証が本稿の正確な文言の初出を特定していない点を区別した。各言語で5本文節、批判への向き合い方、作者不詳の留保、結論の論旨を確認。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "各言語のAlbert Einstein表記、誤帰属・出典未確認、格言、嘲笑/批判の語彙を点検。名言見出しや引用署名が作者を断定しないよう修正。独立したネイティブ校閲は未実施。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "記事に数式・定量計算はない。数値付きの歴史的主張は該当せず。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コード、コードフェンス、図表は含まれない。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "原文と各翻訳の参考リンク2件（AAP FactCheck、南アフリカ国会議事録）を照合。記事限定Hugo出力で13言語すべてに2リンクが出力され、各ページのhtml lang、canonical 1件、hreflang 14件（x-default含む、重複なし）を確認。外部リンクの長期到達性は保証しない。"
+        }
+      },
+      "summary": "アインシュタインに誤帰属されていた格言を出典未確認として明示し、近似文言の記録と関連逸話のファクトチェックを区別。二つの参照URLと13言語の生成HTMLを確認。",
+      "limitations": [
+        "校閲者はCodex (AI)。各言語ネイティブ話者による独立校閲は未実施。",
+        "格言の正確な初出・作者は特定できていない。AAP FactCheckの検証対象は関連する九九の逸話であり、ここに載せた正確な文言自体の初出を特定したものではない。",
+        "公開および公開後確認は未実施。Thai翻訳は存在せず、サイト内の他記事はこの証跡の対象外。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ],
+      "referencesConsulted": [
+        "https://prod-ss.aap.com.au/factcheck/story-about-einsteins-maths-mistake-doesnt-add-up/",
+        "https://www.parliament.gov.za/storage/app/media/Docs/hansard/39e34924-40e0-4691-a0bd-5fc23329c04a.pdf#page=96"
+      ]
+    },
+    "post/アインシュタインの名言/index.es.md": {
+      "source": "post/アインシュタインの名言/index.md",
+      "sourceHash": "0d69d5a084160b8b56abe686a845b10804a18c2d36341ef4aa25502eb7e6e456",
+      "translationHash": "c8f1c0e8c6a97b332316f0ae2c3cbc527b2232655ad883bb631e4697da621fce",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "記事全体と日本語原文を照合。名言としてアインシュタインに断定帰属していた従来表現を、出典未確認として書き換えた。南アフリカ国会の2016年記録には近い文言があるが、起源を示すものではないことを明記。AAP FactCheckが関連する九九の逸話を誤帰属と判定した点と、同検証が本稿の正確な文言の初出を特定していない点を区別した。各言語で5本文節、批判への向き合い方、作者不詳の留保、結論の論旨を確認。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "各言語のAlbert Einstein表記、誤帰属・出典未確認、格言、嘲笑/批判の語彙を点検。名言見出しや引用署名が作者を断定しないよう修正。独立したネイティブ校閲は未実施。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "記事に数式・定量計算はない。数値付きの歴史的主張は該当せず。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コード、コードフェンス、図表は含まれない。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "原文と各翻訳の参考リンク2件（AAP FactCheck、南アフリカ国会議事録）を照合。記事限定Hugo出力で13言語すべてに2リンクが出力され、各ページのhtml lang、canonical 1件、hreflang 14件（x-default含む、重複なし）を確認。外部リンクの長期到達性は保証しない。"
+        }
+      },
+      "summary": "アインシュタインに誤帰属されていた格言を出典未確認として明示し、近似文言の記録と関連逸話のファクトチェックを区別。二つの参照URLと13言語の生成HTMLを確認。",
+      "limitations": [
+        "校閲者はCodex (AI)。各言語ネイティブ話者による独立校閲は未実施。",
+        "格言の正確な初出・作者は特定できていない。AAP FactCheckの検証対象は関連する九九の逸話であり、ここに載せた正確な文言自体の初出を特定したものではない。",
+        "公開および公開後確認は未実施。Thai翻訳は存在せず、サイト内の他記事はこの証跡の対象外。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ],
+      "referencesConsulted": [
+        "https://prod-ss.aap.com.au/factcheck/story-about-einsteins-maths-mistake-doesnt-add-up/",
+        "https://www.parliament.gov.za/storage/app/media/Docs/hansard/39e34924-40e0-4691-a0bd-5fc23329c04a.pdf#page=96"
+      ]
+    },
+    "post/アインシュタインの名言/index.fr.md": {
+      "source": "post/アインシュタインの名言/index.md",
+      "sourceHash": "0d69d5a084160b8b56abe686a845b10804a18c2d36341ef4aa25502eb7e6e456",
+      "translationHash": "247ae80305ced980f5de93c9dabacf8daa62e3b0c530f16c6768cc07ce14d631",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "記事全体と日本語原文を照合。名言としてアインシュタインに断定帰属していた従来表現を、出典未確認として書き換えた。南アフリカ国会の2016年記録には近い文言があるが、起源を示すものではないことを明記。AAP FactCheckが関連する九九の逸話を誤帰属と判定した点と、同検証が本稿の正確な文言の初出を特定していない点を区別した。各言語で5本文節、批判への向き合い方、作者不詳の留保、結論の論旨を確認。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "各言語のAlbert Einstein表記、誤帰属・出典未確認、格言、嘲笑/批判の語彙を点検。名言見出しや引用署名が作者を断定しないよう修正。独立したネイティブ校閲は未実施。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "記事に数式・定量計算はない。数値付きの歴史的主張は該当せず。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コード、コードフェンス、図表は含まれない。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "原文と各翻訳の参考リンク2件（AAP FactCheck、南アフリカ国会議事録）を照合。記事限定Hugo出力で13言語すべてに2リンクが出力され、各ページのhtml lang、canonical 1件、hreflang 14件（x-default含む、重複なし）を確認。外部リンクの長期到達性は保証しない。"
+        }
+      },
+      "summary": "アインシュタインに誤帰属されていた格言を出典未確認として明示し、近似文言の記録と関連逸話のファクトチェックを区別。二つの参照URLと13言語の生成HTMLを確認。",
+      "limitations": [
+        "校閲者はCodex (AI)。各言語ネイティブ話者による独立校閲は未実施。",
+        "格言の正確な初出・作者は特定できていない。AAP FactCheckの検証対象は関連する九九の逸話であり、ここに載せた正確な文言自体の初出を特定したものではない。",
+        "公開および公開後確認は未実施。Thai翻訳は存在せず、サイト内の他記事はこの証跡の対象外。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ],
+      "referencesConsulted": [
+        "https://prod-ss.aap.com.au/factcheck/story-about-einsteins-maths-mistake-doesnt-add-up/",
+        "https://www.parliament.gov.za/storage/app/media/Docs/hansard/39e34924-40e0-4691-a0bd-5fc23329c04a.pdf#page=96"
+      ]
+    },
+    "post/アインシュタインの名言/index.hi.md": {
+      "source": "post/アインシュタインの名言/index.md",
+      "sourceHash": "0d69d5a084160b8b56abe686a845b10804a18c2d36341ef4aa25502eb7e6e456",
+      "translationHash": "11e81737dc0c612f554d5cd2ba3e61c4e0ca83bd269b19c4bb5f06059d09773d",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "記事全体と日本語原文を照合。名言としてアインシュタインに断定帰属していた従来表現を、出典未確認として書き換えた。南アフリカ国会の2016年記録には近い文言があるが、起源を示すものではないことを明記。AAP FactCheckが関連する九九の逸話を誤帰属と判定した点と、同検証が本稿の正確な文言の初出を特定していない点を区別した。各言語で5本文節、批判への向き合い方、作者不詳の留保、結論の論旨を確認。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "各言語のAlbert Einstein表記、誤帰属・出典未確認、格言、嘲笑/批判の語彙を点検。名言見出しや引用署名が作者を断定しないよう修正。独立したネイティブ校閲は未実施。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "記事に数式・定量計算はない。数値付きの歴史的主張は該当せず。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コード、コードフェンス、図表は含まれない。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "原文と各翻訳の参考リンク2件（AAP FactCheck、南アフリカ国会議事録）を照合。記事限定Hugo出力で13言語すべてに2リンクが出力され、各ページのhtml lang、canonical 1件、hreflang 14件（x-default含む、重複なし）を確認。外部リンクの長期到達性は保証しない。"
+        }
+      },
+      "summary": "アインシュタインに誤帰属されていた格言を出典未確認として明示し、近似文言の記録と関連逸話のファクトチェックを区別。二つの参照URLと13言語の生成HTMLを確認。",
+      "limitations": [
+        "校閲者はCodex (AI)。各言語ネイティブ話者による独立校閲は未実施。",
+        "格言の正確な初出・作者は特定できていない。AAP FactCheckの検証対象は関連する九九の逸話であり、ここに載せた正確な文言自体の初出を特定したものではない。",
+        "公開および公開後確認は未実施。Thai翻訳は存在せず、サイト内の他記事はこの証跡の対象外。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ],
+      "referencesConsulted": [
+        "https://prod-ss.aap.com.au/factcheck/story-about-einsteins-maths-mistake-doesnt-add-up/",
+        "https://www.parliament.gov.za/storage/app/media/Docs/hansard/39e34924-40e0-4691-a0bd-5fc23329c04a.pdf#page=96"
+      ]
+    },
+    "post/アインシュタインの名言/index.id.md": {
+      "source": "post/アインシュタインの名言/index.md",
+      "sourceHash": "0d69d5a084160b8b56abe686a845b10804a18c2d36341ef4aa25502eb7e6e456",
+      "translationHash": "5905c97cd262343208cbb8fce247b9177ba5887513202688cdd02c44d594146e",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "記事全体と日本語原文を照合。名言としてアインシュタインに断定帰属していた従来表現を、出典未確認として書き換えた。南アフリカ国会の2016年記録には近い文言があるが、起源を示すものではないことを明記。AAP FactCheckが関連する九九の逸話を誤帰属と判定した点と、同検証が本稿の正確な文言の初出を特定していない点を区別した。各言語で5本文節、批判への向き合い方、作者不詳の留保、結論の論旨を確認。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "各言語のAlbert Einstein表記、誤帰属・出典未確認、格言、嘲笑/批判の語彙を点検。名言見出しや引用署名が作者を断定しないよう修正。独立したネイティブ校閲は未実施。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "記事に数式・定量計算はない。数値付きの歴史的主張は該当せず。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コード、コードフェンス、図表は含まれない。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "原文と各翻訳の参考リンク2件（AAP FactCheck、南アフリカ国会議事録）を照合。記事限定Hugo出力で13言語すべてに2リンクが出力され、各ページのhtml lang、canonical 1件、hreflang 14件（x-default含む、重複なし）を確認。外部リンクの長期到達性は保証しない。"
+        }
+      },
+      "summary": "アインシュタインに誤帰属されていた格言を出典未確認として明示し、近似文言の記録と関連逸話のファクトチェックを区別。二つの参照URLと13言語の生成HTMLを確認。",
+      "limitations": [
+        "校閲者はCodex (AI)。各言語ネイティブ話者による独立校閲は未実施。",
+        "格言の正確な初出・作者は特定できていない。AAP FactCheckの検証対象は関連する九九の逸話であり、ここに載せた正確な文言自体の初出を特定したものではない。",
+        "公開および公開後確認は未実施。Thai翻訳は存在せず、サイト内の他記事はこの証跡の対象外。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ],
+      "referencesConsulted": [
+        "https://prod-ss.aap.com.au/factcheck/story-about-einsteins-maths-mistake-doesnt-add-up/",
+        "https://www.parliament.gov.za/storage/app/media/Docs/hansard/39e34924-40e0-4691-a0bd-5fc23329c04a.pdf#page=96"
+      ]
+    },
+    "post/アインシュタインの名言/index.ko.md": {
+      "source": "post/アインシュタインの名言/index.md",
+      "sourceHash": "0d69d5a084160b8b56abe686a845b10804a18c2d36341ef4aa25502eb7e6e456",
+      "translationHash": "a09b49d4dffe73caa207a2f3891269b214196ef612e7183124d9a8714d501538",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "記事全体と日本語原文を照合。名言としてアインシュタインに断定帰属していた従来表現を、出典未確認として書き換えた。南アフリカ国会の2016年記録には近い文言があるが、起源を示すものではないことを明記。AAP FactCheckが関連する九九の逸話を誤帰属と判定した点と、同検証が本稿の正確な文言の初出を特定していない点を区別した。各言語で5本文節、批判への向き合い方、作者不詳の留保、結論の論旨を確認。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "各言語のAlbert Einstein表記、誤帰属・出典未確認、格言、嘲笑/批判の語彙を点検。名言見出しや引用署名が作者を断定しないよう修正。独立したネイティブ校閲は未実施。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "記事に数式・定量計算はない。数値付きの歴史的主張は該当せず。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コード、コードフェンス、図表は含まれない。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "原文と各翻訳の参考リンク2件（AAP FactCheck、南アフリカ国会議事録）を照合。記事限定Hugo出力で13言語すべてに2リンクが出力され、各ページのhtml lang、canonical 1件、hreflang 14件（x-default含む、重複なし）を確認。外部リンクの長期到達性は保証しない。"
+        }
+      },
+      "summary": "アインシュタインに誤帰属されていた格言を出典未確認として明示し、近似文言の記録と関連逸話のファクトチェックを区別。二つの参照URLと13言語の生成HTMLを確認。",
+      "limitations": [
+        "校閲者はCodex (AI)。各言語ネイティブ話者による独立校閲は未実施。",
+        "格言の正確な初出・作者は特定できていない。AAP FactCheckの検証対象は関連する九九の逸話であり、ここに載せた正確な文言自体の初出を特定したものではない。",
+        "公開および公開後確認は未実施。Thai翻訳は存在せず、サイト内の他記事はこの証跡の対象外。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ],
+      "referencesConsulted": [
+        "https://prod-ss.aap.com.au/factcheck/story-about-einsteins-maths-mistake-doesnt-add-up/",
+        "https://www.parliament.gov.za/storage/app/media/Docs/hansard/39e34924-40e0-4691-a0bd-5fc23329c04a.pdf#page=96"
+      ]
+    },
+    "post/アインシュタインの名言/index.pt.md": {
+      "source": "post/アインシュタインの名言/index.md",
+      "sourceHash": "0d69d5a084160b8b56abe686a845b10804a18c2d36341ef4aa25502eb7e6e456",
+      "translationHash": "50d7b2ac84ce6fad428b6e32e8f57efa5564f85ecef2a1200c039746831f84a1",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "記事全体と日本語原文を照合。名言としてアインシュタインに断定帰属していた従来表現を、出典未確認として書き換えた。南アフリカ国会の2016年記録には近い文言があるが、起源を示すものではないことを明記。AAP FactCheckが関連する九九の逸話を誤帰属と判定した点と、同検証が本稿の正確な文言の初出を特定していない点を区別した。各言語で5本文節、批判への向き合い方、作者不詳の留保、結論の論旨を確認。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "各言語のAlbert Einstein表記、誤帰属・出典未確認、格言、嘲笑/批判の語彙を点検。名言見出しや引用署名が作者を断定しないよう修正。独立したネイティブ校閲は未実施。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "記事に数式・定量計算はない。数値付きの歴史的主張は該当せず。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コード、コードフェンス、図表は含まれない。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "原文と各翻訳の参考リンク2件（AAP FactCheck、南アフリカ国会議事録）を照合。記事限定Hugo出力で13言語すべてに2リンクが出力され、各ページのhtml lang、canonical 1件、hreflang 14件（x-default含む、重複なし）を確認。外部リンクの長期到達性は保証しない。"
+        }
+      },
+      "summary": "アインシュタインに誤帰属されていた格言を出典未確認として明示し、近似文言の記録と関連逸話のファクトチェックを区別。二つの参照URLと13言語の生成HTMLを確認。",
+      "limitations": [
+        "校閲者はCodex (AI)。各言語ネイティブ話者による独立校閲は未実施。",
+        "格言の正確な初出・作者は特定できていない。AAP FactCheckの検証対象は関連する九九の逸話であり、ここに載せた正確な文言自体の初出を特定したものではない。",
+        "公開および公開後確認は未実施。Thai翻訳は存在せず、サイト内の他記事はこの証跡の対象外。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ],
+      "referencesConsulted": [
+        "https://prod-ss.aap.com.au/factcheck/story-about-einsteins-maths-mistake-doesnt-add-up/",
+        "https://www.parliament.gov.za/storage/app/media/Docs/hansard/39e34924-40e0-4691-a0bd-5fc23329c04a.pdf#page=96"
+      ]
+    },
+    "post/アインシュタインの名言/index.ru.md": {
+      "source": "post/アインシュタインの名言/index.md",
+      "sourceHash": "0d69d5a084160b8b56abe686a845b10804a18c2d36341ef4aa25502eb7e6e456",
+      "translationHash": "3bd11c747762a78c52c2546d63f760a21aed06fb469881f6ed7f2dced34a8655",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "記事全体と日本語原文を照合。名言としてアインシュタインに断定帰属していた従来表現を、出典未確認として書き換えた。南アフリカ国会の2016年記録には近い文言があるが、起源を示すものではないことを明記。AAP FactCheckが関連する九九の逸話を誤帰属と判定した点と、同検証が本稿の正確な文言の初出を特定していない点を区別した。各言語で5本文節、批判への向き合い方、作者不詳の留保、結論の論旨を確認。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "各言語のAlbert Einstein表記、誤帰属・出典未確認、格言、嘲笑/批判の語彙を点検。名言見出しや引用署名が作者を断定しないよう修正。独立したネイティブ校閲は未実施。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "記事に数式・定量計算はない。数値付きの歴史的主張は該当せず。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コード、コードフェンス、図表は含まれない。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "原文と各翻訳の参考リンク2件（AAP FactCheck、南アフリカ国会議事録）を照合。記事限定Hugo出力で13言語すべてに2リンクが出力され、各ページのhtml lang、canonical 1件、hreflang 14件（x-default含む、重複なし）を確認。外部リンクの長期到達性は保証しない。"
+        }
+      },
+      "summary": "アインシュタインに誤帰属されていた格言を出典未確認として明示し、近似文言の記録と関連逸話のファクトチェックを区別。二つの参照URLと13言語の生成HTMLを確認。",
+      "limitations": [
+        "校閲者はCodex (AI)。各言語ネイティブ話者による独立校閲は未実施。",
+        "格言の正確な初出・作者は特定できていない。AAP FactCheckの検証対象は関連する九九の逸話であり、ここに載せた正確な文言自体の初出を特定したものではない。",
+        "公開および公開後確認は未実施。Thai翻訳は存在せず、サイト内の他記事はこの証跡の対象外。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ],
+      "referencesConsulted": [
+        "https://prod-ss.aap.com.au/factcheck/story-about-einsteins-maths-mistake-doesnt-add-up/",
+        "https://www.parliament.gov.za/storage/app/media/Docs/hansard/39e34924-40e0-4691-a0bd-5fc23329c04a.pdf#page=96"
+      ]
+    },
+    "post/アインシュタインの名言/index.zh-cn.md": {
+      "source": "post/アインシュタインの名言/index.md",
+      "sourceHash": "0d69d5a084160b8b56abe686a845b10804a18c2d36341ef4aa25502eb7e6e456",
+      "translationHash": "e8db85caad8955aadb6f2cf690eb4f73cdde4f9aefb2c19734754792795ba741",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "記事全体と日本語原文を照合。名言としてアインシュタインに断定帰属していた従来表現を、出典未確認として書き換えた。南アフリカ国会の2016年記録には近い文言があるが、起源を示すものではないことを明記。AAP FactCheckが関連する九九の逸話を誤帰属と判定した点と、同検証が本稿の正確な文言の初出を特定していない点を区別した。各言語で5本文節、批判への向き合い方、作者不詳の留保、結論の論旨を確認。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "各言語のAlbert Einstein表記、誤帰属・出典未確認、格言、嘲笑/批判の語彙を点検。名言見出しや引用署名が作者を断定しないよう修正。独立したネイティブ校閲は未実施。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "記事に数式・定量計算はない。数値付きの歴史的主張は該当せず。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コード、コードフェンス、図表は含まれない。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "原文と各翻訳の参考リンク2件（AAP FactCheck、南アフリカ国会議事録）を照合。記事限定Hugo出力で13言語すべてに2リンクが出力され、各ページのhtml lang、canonical 1件、hreflang 14件（x-default含む、重複なし）を確認。外部リンクの長期到達性は保証しない。"
+        }
+      },
+      "summary": "アインシュタインに誤帰属されていた格言を出典未確認として明示し、近似文言の記録と関連逸話のファクトチェックを区別。二つの参照URLと13言語の生成HTMLを確認。",
+      "limitations": [
+        "校閲者はCodex (AI)。各言語ネイティブ話者による独立校閲は未実施。",
+        "格言の正確な初出・作者は特定できていない。AAP FactCheckの検証対象は関連する九九の逸話であり、ここに載せた正確な文言自体の初出を特定したものではない。",
+        "公開および公開後確認は未実施。Thai翻訳は存在せず、サイト内の他記事はこの証跡の対象外。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ],
+      "referencesConsulted": [
+        "https://prod-ss.aap.com.au/factcheck/story-about-einsteins-maths-mistake-doesnt-add-up/",
+        "https://www.parliament.gov.za/storage/app/media/Docs/hansard/39e34924-40e0-4691-a0bd-5fc23329c04a.pdf#page=96"
+      ]
+    },
+    "post/アインシュタインの名言/index.zh-tw.md": {
+      "source": "post/アインシュタインの名言/index.md",
+      "sourceHash": "0d69d5a084160b8b56abe686a845b10804a18c2d36341ef4aa25502eb7e6e456",
+      "translationHash": "9fa22365a939edb9acbbc8c1a42eeebe6dd2936b835be609c9038ffda0a75622",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "記事全体と日本語原文を照合。名言としてアインシュタインに断定帰属していた従来表現を、出典未確認として書き換えた。南アフリカ国会の2016年記録には近い文言があるが、起源を示すものではないことを明記。AAP FactCheckが関連する九九の逸話を誤帰属と判定した点と、同検証が本稿の正確な文言の初出を特定していない点を区別した。各言語で5本文節、批判への向き合い方、作者不詳の留保、結論の論旨を確認。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "各言語のAlbert Einstein表記、誤帰属・出典未確認、格言、嘲笑/批判の語彙を点検。名言見出しや引用署名が作者を断定しないよう修正。独立したネイティブ校閲は未実施。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "記事に数式・定量計算はない。数値付きの歴史的主張は該当せず。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コード、コードフェンス、図表は含まれない。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "原文と各翻訳の参考リンク2件（AAP FactCheck、南アフリカ国会議事録）を照合。記事限定Hugo出力で13言語すべてに2リンクが出力され、各ページのhtml lang、canonical 1件、hreflang 14件（x-default含む、重複なし）を確認。外部リンクの長期到達性は保証しない。"
+        }
+      },
+      "summary": "アインシュタインに誤帰属されていた格言を出典未確認として明示し、近似文言の記録と関連逸話のファクトチェックを区別。二つの参照URLと13言語の生成HTMLを確認。",
+      "limitations": [
+        "校閲者はCodex (AI)。各言語ネイティブ話者による独立校閲は未実施。",
+        "格言の正確な初出・作者は特定できていない。AAP FactCheckの検証対象は関連する九九の逸話であり、ここに載せた正確な文言自体の初出を特定したものではない。",
+        "公開および公開後確認は未実施。Thai翻訳は存在せず、サイト内の他記事はこの証跡の対象外。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ],
+      "referencesConsulted": [
+        "https://prod-ss.aap.com.au/factcheck/story-about-einsteins-maths-mistake-doesnt-add-up/",
+        "https://www.parliament.gov.za/storage/app/media/Docs/hansard/39e34924-40e0-4691-a0bd-5fc23329c04a.pdf#page=96"
+      ]
+    }
+  },
+  "build": {
+    "date": "2026-12-16",
+    "reviewer": "Codex (AI)",
+    "reviewKind": "ai",
+    "command": "hugo --contentDir <temporary content directory containing these five reviewed article bundles> --destination <temporary output> --minify --disableKinds home,section,taxonomy,term,RSS,sitemap,robotsTXT",
+    "hugoVersion": "hugo v0.139.0-dacef0df92a9a20072b4eaa42003e1a63ace8f41+extended windows/amd64 BuildDate=2024-11-18T16:17:45Z VendorInfo=gohugoio",
+    "result": "success",
+    "generatedLocalizedArticlePages": 13,
+    "staticHtmlChecks": "All 13 pages passed language, canonical, 14 unique hreflang and target, image-alt, duplicate-ID, and replacement-character checks.",
+    "evidence": "docs/translation-review/post/アインシュタインの名言/render-2026-12-16.json",
+    "limitations": [
+      "This isolated article-slice build does not validate the complete production site, JavaScript behavior, visual rendering, accessibility with assistive technology, publication, or live pages.",
+      "Portuguese theme translation warnings are unrelated theme UI strings and were not validated here."
+    ]
+  }
+}

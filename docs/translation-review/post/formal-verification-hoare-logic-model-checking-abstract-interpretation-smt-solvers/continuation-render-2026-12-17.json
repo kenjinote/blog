@@ -1,0 +1,183 @@
+{
+  "date": "2026-12-17",
+  "scope": "post/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers",
+  "reviewedFile": "content/post/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/index.en.md",
+  "hugoVersion": "v0.139.0-dacef0df92a9a20072b4eaa42003e1a63ace8f41+extended windows/amd64",
+  "command": "hugo --contentDir <temporary article-only content root> --destination <temporary public> --minify --disableKinds home,section,taxonomy,term,RSS,sitemap,robotsTXT",
+  "buildExitCode": 0,
+  "browserCheck": "scripts/check_reviewed_article_render.py <public> formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers <report> --equations -1 --diagrams 2",
+  "pagesChecked": 13,
+  "failed": 0,
+  "pages": [
+    {
+      "language": "ar",
+      "path": "ar/p/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/index.html",
+      "httpStatus": 200,
+      "mermaidDiagrams": 2,
+      "renderedMathElements": 56,
+      "mathErrors": 0,
+      "diagramErrors": 0,
+      "duplicateIds": 0,
+      "pageErrors": []
+    },
+    {
+      "language": "de",
+      "path": "de/p/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/index.html",
+      "httpStatus": 200,
+      "mermaidDiagrams": 2,
+      "renderedMathElements": 59,
+      "mathErrors": 0,
+      "diagramErrors": 0,
+      "duplicateIds": 0,
+      "pageErrors": []
+    },
+    {
+      "language": "en",
+      "path": "en/p/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/index.html",
+      "httpStatus": 200,
+      "mermaidDiagrams": 2,
+      "renderedMathElements": 339,
+      "mathErrors": 0,
+      "diagramErrors": 0,
+      "duplicateIds": 0,
+      "pageErrors": []
+    },
+    {
+      "language": "es",
+      "path": "es/p/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/index.html",
+      "httpStatus": 200,
+      "mermaidDiagrams": 2,
+      "renderedMathElements": 55,
+      "mathErrors": 0,
+      "diagramErrors": 0,
+      "duplicateIds": 0,
+      "pageErrors": []
+    },
+    {
+      "language": "fr",
+      "path": "fr/p/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/index.html",
+      "httpStatus": 200,
+      "mermaidDiagrams": 2,
+      "renderedMathElements": 58,
+      "mathErrors": 0,
+      "diagramErrors": 0,
+      "duplicateIds": 0,
+      "pageErrors": []
+    },
+    {
+      "language": "hi",
+      "path": "hi/p/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/index.html",
+      "httpStatus": 200,
+      "mermaidDiagrams": 2,
+      "renderedMathElements": 56,
+      "mathErrors": 0,
+      "diagramErrors": 0,
+      "duplicateIds": 0,
+      "pageErrors": []
+    },
+    {
+      "language": "id",
+      "path": "id/p/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/index.html",
+      "httpStatus": 200,
+      "mermaidDiagrams": 2,
+      "renderedMathElements": 56,
+      "mathErrors": 0,
+      "diagramErrors": 0,
+      "duplicateIds": 0,
+      "pageErrors": []
+    },
+    {
+      "language": "ko",
+      "path": "ko/p/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/index.html",
+      "httpStatus": 200,
+      "mermaidDiagrams": 2,
+      "renderedMathElements": 62,
+      "mathErrors": 0,
+      "diagramErrors": 0,
+      "duplicateIds": 0,
+      "pageErrors": []
+    },
+    {
+      "language": "ja",
+      "path": "p/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/index.html",
+      "httpStatus": 200,
+      "mermaidDiagrams": 2,
+      "renderedMathElements": 315,
+      "mathErrors": 0,
+      "diagramErrors": 0,
+      "duplicateIds": 0,
+      "pageErrors": []
+    },
+    {
+      "language": "pt",
+      "path": "pt/p/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/index.html",
+      "httpStatus": 200,
+      "mermaidDiagrams": 2,
+      "renderedMathElements": 57,
+      "mathErrors": 0,
+      "diagramErrors": 0,
+      "duplicateIds": 0,
+      "pageErrors": []
+    },
+    {
+      "language": "ru",
+      "path": "ru/p/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/index.html",
+      "httpStatus": 200,
+      "mermaidDiagrams": 2,
+      "renderedMathElements": 56,
+      "mathErrors": 0,
+      "diagramErrors": 0,
+      "duplicateIds": 0,
+      "pageErrors": []
+    },
+    {
+      "language": "zh-cn",
+      "path": "zh-cn/p/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/index.html",
+      "httpStatus": 200,
+      "mermaidDiagrams": 2,
+      "renderedMathElements": 83,
+      "mathErrors": 0,
+      "diagramErrors": 0,
+      "duplicateIds": 0,
+      "pageErrors": []
+    },
+    {
+      "language": "zh-tw",
+      "path": "zh-tw/p/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/index.html",
+      "httpStatus": 200,
+      "mermaidDiagrams": 2,
+      "renderedMathElements": 83,
+      "mathErrors": 0,
+      "diagramErrors": 0,
+      "duplicateIds": 0,
+      "pageErrors": []
+    }
+  ],
+  "englishStaticChecks": {
+    "externalUrlsInMarkdown": 45,
+    "urlsCoveredByCurrentInventory": 45,
+    "renderedExternalHrefTargets": 45,
+    "section43ContentProbesMissing": [],
+    "codeFenceLanguages": {
+      "java": 1,
+      "python": 1,
+      "dafny": 1,
+      "c": 1
+    },
+    "normalizedCodeBodiesMatchJapaneseSource": {
+      "java": true,
+      "python": true,
+      "dafny": true,
+      "c": true
+    }
+  },
+  "warnings": [
+    "Portuguese theme UI lacks existing translated strings: toggleMenu, darkMode, notFound.title, notFound.subtitle, footer.builtWith, footer.designedBy, article.tableOfContents, article.readingTime. Article pages generated successfully."
+  ],
+  "limitations": [
+    "Article-slice build only; no full-site integration build, deployment, or live-page verification.",
+    "Rendering verifies output and syntax, not translation meaning or source accuracy.",
+    "Thai translation file is absent.",
+    "No native-language editor or subject-matter expert sign-off."
+  ]
+}

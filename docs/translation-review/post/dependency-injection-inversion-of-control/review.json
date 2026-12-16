@@ -1,0 +1,476 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/dependency-injection-inversion-of-control/index.en.md": {
+      "source": "post/dependency-injection-inversion-of-control/index.md",
+      "sourceHash": "e9662385535130e02f8cc0073e8e8093c351576f6e67dfc9c0eae94791067cfe",
+      "translationHash": "e05e47046779564a9c06bb1632f069fe06acf775af5760123fef73505e07d063",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete English article with the Japanese source: motivation, hard-coded dependency examples, IoC/Hollywood principle, constructor/setter/interface injection, Spring and Dagger scopes, architecture implications, and conclusion. The meaning tracks the source; the thread-safety, null-argument, prototype-scope and lifecycle overclaims were corrected in both source and translation before recording."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked IoC, DI, coupling, OCP, Hollywood Principle, constructor/setter/interface injection, Pure/Poor Man's DI, bean scopes, Spring and Dagger terminology. AI editorial review only; no native-English reviewer."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical formulas or quantitative claims in the article."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all four Java examples; executable code is equivalent across source and English after excluding localized comments. Checked Mermaid node/edge topology and corrected the Class A creation edge. Code was not executed and Mermaid was not browser-rendered."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "The article body has no Markdown internal or external links to validate."
+        }
+      },
+      "summary": "Completed full AI review of the current English article against the current Japanese source, including its corrected claims and all code/diagram structure. This record covers English only.",
+      "limitations": [
+        "Codex (AI) review; native-language review remains outstanding.",
+        "Java examples were compared but not executed; Mermaid was structurally checked but not browser-rendered.",
+        "Other eleven translation files remain unreviewed at full article scope.",
+        "Full-site build, publication and post-publication checks remain outstanding.",
+        "Article-slice build and static route checks passed; a full production build, visual or assistive-technology review, publication, and live verification remain outstanding."
+      ]
+    },
+    "post/dependency-injection-inversion-of-control/index.de.md": {
+      "source": "post/dependency-injection-inversion-of-control/index.md",
+      "sourceHash": "e9662385535130e02f8cc0073e8e8093c351576f6e67dfc9c0eae94791067cfe",
+      "translationHash": "242c8e0a67c75445d8ddeb0ebbc7ee0f71826de66ba7fd361a29b1fc1ae42f6a",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete German article with the Japanese source across the motivation, concrete coupling/testing examples, IoC and Hollywood analogy, all three injection patterns, container lifecycle, Spring/Dagger, scopes, architecture implications and conclusion. Meaning and scope are preserved; corrected the shared thread-safety, constructor-null, prototype-scope, lifecycle and diagram errors in this revision. Rechecked the current wording that explicitly identifies the real dependencies as the objects instantiated in the constructor."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Kopplungsgrad/Tight Coupling, OCP, IoC, DI, Constructor-/Setter-/Interface-Injection, Pure DI/Poor Man's DI, Bean, Scope, Spring, Dagger, Reflection and Testability terminology. AI review only; no native German review."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical formulas or quantitative claims in the article."
+        },
+        "code": {
+          "status": "checked",
+          "note": "All four Java samples match the source semantically after excluding localized comments. Mermaid node and edge topology matches the corrected source; all 13 generated configured-locale pages contain four Java blocks and one Mermaid block. Code was not executed and the diagram was not browser-rendered."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "No Markdown internal or external links appear in the article body."
+        }
+      },
+      "summary": "Full AI review of the German translation against the current Japanese source; compared all article sections, terminology, four Java examples and the Mermaid flow. Recorded only the exact current German version. The reviewed German wording also disambiguates that real dependencies, not test doubles, are constructed internally.",
+      "limitations": [
+        "Codex (AI) review; native-speaker review remains outstanding.",
+        "Java examples were not executed; Mermaid was structurally checked but not browser-rendered.",
+        "Ten translation files remain unreviewed at full article scope.",
+        "Full-site build, publication and post-publication verification remain outstanding.",
+        "Article-slice build and static route checks passed; a full production build, visual or assistive-technology review, publication, and live verification remain outstanding."
+      ]
+    },
+    "post/dependency-injection-inversion-of-control/index.fr.md": {
+      "source": "post/dependency-injection-inversion-of-control/index.md",
+      "sourceHash": "e9662385535130e02f8cc0073e8e8093c351576f6e67dfc9c0eae94791067cfe",
+      "translationHash": "b2b2ff11084c3a5a7ba7b70a2e5952915d816cf9b0068a737b659f65c482fb0c",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full French article with the Japanese source: coupling/testing example, IoC and Hollywood analogy, all injection styles, DI container, Spring/Dagger and scopes, architecture outcomes and conclusion. The meaning and distinctions are preserved. Current version includes the five cross-locale technical and diagram corrections."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked couplage, IoC/DI, injection par constructeur/mutateur/interface, conteneur DI, Bean, scope, Spring, Dagger, Reflection, TDD/CI terms. Some established English technical labels are retained. AI review only; no native French editor."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical formulas or quantitative claims."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all four Java examples; executable statements match the Japanese source after excluding localized comments. Mermaid topology matches the corrected graph. Generated pages contain four Java blocks and one diagram. Code was not executed and the diagram was not browser-rendered."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "No Markdown internal or external links appear in the article body."
+        }
+      },
+      "summary": "Full AI review of the current French translation against the current Japanese source, including terminology, all code and the corrected Mermaid diagram. Evidence is tied to the current file hashes.",
+      "limitations": [
+        "Codex (AI) review; native French proofreading remains outstanding.",
+        "Java was not executed; Mermaid was structurally checked but not browser-rendered.",
+        "Nine translation files remain unreviewed at full article scope.",
+        "Full-site build, publication and post-publication verification remain outstanding.",
+        "Article-slice build and static route checks passed; a full production build, visual or assistive-technology review, publication, and live verification remain outstanding."
+      ]
+    },
+    "post/dependency-injection-inversion-of-control/index.es.md": {
+      "source": "post/dependency-injection-inversion-of-control/index.md",
+      "sourceHash": "e9662385535130e02f8cc0073e8e8093c351576f6e67dfc9c0eae94791067cfe",
+      "translationHash": "efe7effcc40e6bc6e84c3f05147d30e25d7876fd45586bc16295dd8907919740",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Spanish translation to the Japanese source across all sections, examples, IoC analogy, injection patterns, scopes, framework explanations, architecture outcomes and conclusion. Meaning and qualifications are preserved; the current revision includes the five cross-locale corrections."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked acoplamiento, IoC/DI, inyección por constructor/setter/interfaz, contenedor DI, Bean, ámbitos, Spring, Dagger, Reflection, CI/TDD and test terms. Standard English identifiers are retained where appropriate. AI review only; no native Spanish editor."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical formulas or quantitative claims in this article."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared four Java code samples; code statements match after excluding localized comments. Mermaid topology matches the corrected Japanese source. Generated HTML contains four Java blocks and the diagram. Code not executed; diagram not browser-rendered."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "No Markdown internal or external links in the article body."
+        }
+      },
+      "summary": "Full AI review of the current Spanish translation against the current Japanese source, including all code and diagram structure. Exact source and translation hashes are recorded.",
+      "limitations": [
+        "Codex (AI) review; native Spanish proofreading remains outstanding.",
+        "Java examples were not executed; Mermaid was structurally checked but not browser-rendered.",
+        "Eight translations remain unreviewed at full article scope.",
+        "Full-site build, publication and post-publication verification remain outstanding.",
+        "Article-slice build and static route checks passed; a full production build, visual or assistive-technology review, publication, and live verification remain outstanding."
+      ]
+    },
+    "post/dependency-injection-inversion-of-control/index.pt.md": {
+      "source": "post/dependency-injection-inversion-of-control/index.md",
+      "sourceHash": "e9662385535130e02f8cc0073e8e8093c351576f6e67dfc9c0eae94791067cfe",
+      "translationHash": "ab54bfae87f3225819a1ac532f8a36a7f29cdc826a59a4d3563ca737602e4a9a",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Portuguese article with the Japanese source across the examples, Hollywood analogy, injection variants, Spring/Dagger and scopes, architecture sections and conclusion. The distinctions and qualifications are preserved; the five cross-locale corrections are included. Corrected one remaining Mermaid label from “Class A” to “Classe A”."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked acoplamento, IoC/DI, injeção por construtor/setter/interface, contêiner DI, Bean, escopo, Spring, Dagger, Reflection, CI/TDD and testing terms. AI review only; no native Portuguese editor."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical formulas or quantitative claims in the article."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all four Java samples; code statements match the source after excluding localized comments. Mermaid node/edge topology matches the corrected source, with node labels localized to Portuguese. Generated HTML contains four Java blocks and one Mermaid block. Examples were not executed; diagram not browser-rendered."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "No Markdown internal or external links in the article body."
+        }
+      },
+      "summary": "Full AI review of the current Portuguese translation against the Japanese source, including terminology, code samples and the corrected/localized diagram. Recorded against exact current file hashes.",
+      "limitations": [
+        "Codex (AI) review; native Portuguese proofreading remains outstanding.",
+        "Java was not executed; Mermaid was checked structurally, not browser-rendered.",
+        "Seven translations remain unreviewed at full article scope.",
+        "Full-site build, publication and post-publication verification remain outstanding.",
+        "Article-slice build and static route checks passed; a full production build, visual or assistive-technology review, publication, and live verification remain outstanding."
+      ]
+    },
+    "post/dependency-injection-inversion-of-control/index.zh-cn.md": {
+      "source": "post/dependency-injection-inversion-of-control/index.md",
+      "sourceHash": "e9662385535130e02f8cc0073e8e8093c351576f6e67dfc9c0eae94791067cfe",
+      "translationHash": "9141aa60396891d72bf0c946751ce7e434e6689f2d029cbb54cd3b6c5521ab51",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all sections of the Simplified Chinese article to the current Japanese source, including examples, Hollywood analogy, injection types, Spring/Dagger scopes, architecture implications and conclusion. Distinctions and qualifications are retained; the five corrected source claims/diagram are reflected."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked 控制反转/依赖注入, 耦合, 开闭原则, 构造函数/Setter/接口注入, DI容器, Bean, 作用域, Spring, Dagger and testing terms. AI review only; no native Simplified Chinese editor."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No formulas or quantitative claims."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared four Java examples; statements match after excluding localized comments. Mermaid node/edge topology matches corrected source. Generated page contains four Java blocks and one diagram; examples not executed and diagram not browser-rendered."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "No Markdown internal or external links in article body."
+        }
+      },
+      "summary": "Full AI review of the current Simplified Chinese article against the current Japanese source; code, terminology and corrected diagram included. Exact version hashes recorded.",
+      "limitations": [
+        "Codex (AI) review; native Simplified Chinese review remains outstanding.",
+        "Java not executed; Mermaid structurally inspected but not browser-rendered.",
+        "Six translation files remain unreviewed at full article scope.",
+        "Full-site build, publication and post-publication verification remain outstanding.",
+        "Article-slice build and static route checks passed; a full production build, visual or assistive-technology review, publication, and live verification remain outstanding."
+      ]
+    },
+    "post/dependency-injection-inversion-of-control/index.ko.md": {
+      "source": "post/dependency-injection-inversion-of-control/index.md",
+      "sourceHash": "e9662385535130e02f8cc0073e8e8093c351576f6e67dfc9c0eae94791067cfe",
+      "translationHash": "d68bbeaac5bf5387d31e40e2740fc7abbf52913b037caf595d20cbf50eab410c",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all Korean article sections to the current Japanese source: concrete coupling/testing issue, IoC/Hollywood principle, the three injection styles, container and scopes, Spring/Dagger, architecture implications and conclusion. Content tracks the source and includes all five corrections."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked 제어의 역전, 의존성 주입, 결합도, 개방-폐쇄 원칙, 생성자/세터/인터페이스 주입, DI 컨테이너, Bean, 스코프, Spring, Dagger and testing terms. AI review only; native Korean proofreading remains outstanding."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical formulas or quantitative claims."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all four Java samples; executable statements match after excluding translated comments. Mermaid node/edge topology matches the corrected source. Generated HTML has four Java blocks and one diagram; code not run, diagram not browser-rendered."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "No Markdown internal or external links in the article body."
+        }
+      },
+      "summary": "Full AI review of the current Korean translation against the Japanese source, including terminology, code and Mermaid topology, with exact current hashes.",
+      "limitations": [
+        "Codex (AI) review; native Korean proofreading remains outstanding.",
+        "Java samples were not executed; diagram was not browser-rendered.",
+        "Five translations remain unreviewed at full article scope.",
+        "Full-site build, publication and post-publication verification remain outstanding.",
+        "Article-slice build and static route checks passed; a full production build, visual or assistive-technology review, publication, and live verification remain outstanding."
+      ]
+    },
+    "post/dependency-injection-inversion-of-control/index.ar.md": {
+      "source": "post/dependency-injection-inversion-of-control/index.md",
+      "sourceHash": "e9662385535130e02f8cc0073e8e8093c351576f6e67dfc9c0eae94791067cfe",
+      "translationHash": "57c5f6e4934d56afae04b7391a74da199d83b89140caac0c9307e416ac331ca9",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full Arabic article with Japanese: coupling and testing example, IoC/Hollywood analogy, injection approaches, container/lifecycle, Spring/Dagger scopes, architecture and conclusion. Corrected the clone-vs-instantiation mistranslation and an unrelated Hebrew word; all five technical/source corrections are included."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Arabic terms for coupling, control inversion, dependency injection, constructor/setter/interface injection, containers, Bean/Singleton/Prototype, scopes, Reflection, Spring and Dagger. Replaced copy/clone wording with instance/creation terms. AI review only; no native Arabic editor."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical formulas or quantitative claims."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared four Java code samples; executable statements match the source after excluding comments. Mermaid node/edge topology matches the corrected graph. Generated Arabic page uses lang=ar and dir=rtl and contains four Java blocks and one diagram. No code execution or browser diagram rendering."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "No Markdown internal or external links in article body."
+        }
+      },
+      "summary": "Full AI review of the current Arabic translation against the current Japanese source, including repaired terminology, all code and diagram structure, and the RTL generated page. Exact hashes recorded.",
+      "limitations": [
+        "Codex (AI) review; native Arabic proofreading remains outstanding.",
+        "Java examples were not executed; Mermaid was structurally checked but not browser-rendered.",
+        "Four translation files remain unreviewed at full article scope.",
+        "Full-site build, publication and post-publication verification remain outstanding.",
+        "Article-slice build and static route checks passed; a full production build, visual or assistive-technology review, publication, and live verification remain outstanding."
+      ]
+    },
+    "post/dependency-injection-inversion-of-control/index.zh-tw.md": {
+      "source": "post/dependency-injection-inversion-of-control/index.md",
+      "sourceHash": "e9662385535130e02f8cc0073e8e8093c351576f6e67dfc9c0eae94791067cfe",
+      "translationHash": "c2bd879e137bd723d5ec0d432b51be342b63fd5aefd36b1314bdf2069818935b",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Traditional Chinese article with the Japanese source: coupling/testing example, IoC/Hollywood principle, three injection forms, container lifecycle, Spring/Dagger scopes, architecture sections and conclusion. Corrected all five shared technical/diagram claims and localized an inconsistent Class A diagram label."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked 控制反轉/依賴注入, 緊密耦合, 開閉原則, 建構子/Setter/介面注入, DI 容器, Bean, 範疇, Spring, Dagger, 反射 and test terms; Traditional Chinese forms are used consistently. AI review only; no native Taiwan/HK editor."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No formulas or quantitative claims."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all four Java samples; executable statements match after excluding localized comments. Mermaid node/edge topology matches corrected source; Class A label is consistent in Traditional Chinese. Generated output contains four Java blocks and one diagram; examples not executed and diagram not browser-rendered."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "No Markdown internal or external links in article body."
+        }
+      },
+      "summary": "Full AI review of the current Traditional Chinese translation against the Japanese source, including terminology, code and diagram structure; exact source/translation hashes recorded.",
+      "limitations": [
+        "Codex (AI) review; native Traditional Chinese proofreading remains outstanding.",
+        "Java not executed; Mermaid not browser-rendered.",
+        "Three translation files remain unreviewed at full article scope.",
+        "Full-site build, publication and post-publication verification remain outstanding.",
+        "Article-slice build and static route checks passed; a full production build, visual or assistive-technology review, publication, and live verification remain outstanding."
+      ]
+    },
+    "post/dependency-injection-inversion-of-control/index.id.md": {
+      "source": "post/dependency-injection-inversion-of-control/index.md",
+      "sourceHash": "e9662385535130e02f8cc0073e8e8093c351576f6e67dfc9c0eae94791067cfe",
+      "translationHash": "010dc4f56da212c6e4955f4a43ba3fc4450192ec0dd830fe6438d43edd3d8da8",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full Indonesian translation with the Japanese source across coupling/testing, IoC and Hollywood analogy, injection types, DI containers/scopes, Spring/Dagger, architecture implications and conclusion. The qualifications and current five corrections are present."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked pembalikan kendali, injeksi dependensi, keterikatan, prinsip terbuka-tertutup, injeksi konstruktor/Setter/antarmuka, kontainer DI, Bean, scope, Spring, Dagger, and test vocabulary. AI review only; native Indonesian editing remains outstanding."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No formulas or quantitative claims."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all four Java samples; executable statements align after excluding translated comments. Mermaid node and edge topology matches the corrected source. Generated HTML has four Java blocks and one diagram; no execution or browser rendering."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "No Markdown internal or external links in the article body."
+        }
+      },
+      "summary": "Full AI review of the Indonesian article against the current Japanese source, including terminology and code/diagram structure. Review is tied to the current hashes.",
+      "limitations": [
+        "Codex (AI) review; native Indonesian proofreading remains outstanding.",
+        "Java samples not executed; Mermaid not browser-rendered.",
+        "Two translations remain unreviewed at full article scope.",
+        "Full-site build, publication and post-publication verification remain outstanding.",
+        "Article-slice build and static route checks passed; a full production build, visual or assistive-technology review, publication, and live verification remain outstanding."
+      ]
+    },
+    "post/dependency-injection-inversion-of-control/index.hi.md": {
+      "source": "post/dependency-injection-inversion-of-control/index.md",
+      "sourceHash": "e9662385535130e02f8cc0073e8e8093c351576f6e67dfc9c0eae94791067cfe",
+      "translationHash": "867849cc0be943b2550b94939c3f5910140568d26c058d77da5213f1af228ffc",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all Hindi sections with the Japanese source: coupling/testing example, IoC/Hollywood principle, three injection types, container lifecycle, Spring/Dagger scopes, architecture and conclusion. All five technical/diagram corrections are included. Corrected a stray Bengali word in the Spring paragraph to Hindi."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked निर्भरता/डिपेंडेंसी, IoC/DI, constructor/Setter/Interface injection, कंटेनर, Bean, scope, Spring, Dagger, Reflection and test terms; technical English names are retained where conventional. AI review only; no native Hindi editor."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No formulas or quantitative claims."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all four Java samples; executable statements match after excluding localized comments. Mermaid graph topology matches the corrected source. Generated Hindi page is ltr and contains four Java blocks and one diagram. Code not executed and diagram not browser-rendered."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "No Markdown internal or external links in article body."
+        }
+      },
+      "summary": "Full AI review of the current Hindi translation against the Japanese source, including correction of a stray Bengali-script word and exact version hashes.",
+      "limitations": [
+        "Codex (AI) review; native Hindi proofreading remains outstanding.",
+        "Java examples not executed; Mermaid structurally checked but not browser-rendered.",
+        "One translation remains unreviewed at full article scope (Russian).",
+        "Full-site build, publication and post-publication verification remain outstanding.",
+        "Article-slice build and static route checks passed; a full production build, visual or assistive-technology review, publication, and live verification remain outstanding."
+      ]
+    },
+    "post/dependency-injection-inversion-of-control/index.ru.md": {
+      "source": "post/dependency-injection-inversion-of-control/index.md",
+      "sourceHash": "e9662385535130e02f8cc0073e8e8093c351576f6e67dfc9c0eae94791067cfe",
+      "translationHash": "aee37d1f021151fb9bd468be08b5ab12fb4274344502333ad073aff1cc875578",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Russian translation against the current Japanese source, including rationale and hard-coded dependency examples, OCP/testing claims, IoC/Hollywood analogy, all three injection methods, DI container lifecycle, Spring scopes, Dagger compile-time generation, architecture implications and conclusion. Meaning and qualifications track the source; clarified that real dependencies are constructed internally and corrected the remaining untranslated Mermaid node label."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Russian terminology for связность/coupling, OCP, инверсия контроля/IoC, внедрение зависимостей/DI, constructor/setter/interface injection, Pure DI/Poor Man’s DI, container, Bean, Singleton/Prototype/Request/Session scope, Reflection, Spring, Dagger, mocks/stubs, CI and TDD. AI linguistic review only; native Russian proofreading is outstanding."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no mathematical formulas or quantitative derivations."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all four Java examples with the Japanese source; executable statements and identifiers match, with only comments localized. Checked Mermaid nodes and edge directions against the source and corrected the remaining Class A label to Класс A. Java was not executed and Mermaid was not browser-rendered."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "The article body contains no Markdown links to validate."
+        }
+      },
+      "summary": "Completed full AI review of the exact current Russian translation against the current Japanese source, covering meaning, terminology, all code examples and Mermaid structure. Exact source and translation hashes are recorded.",
+      "limitations": [
+        "Codex (AI) review; native Russian proofreading remains outstanding.",
+        "Java samples were compared but not executed; Mermaid was structurally checked but not browser-rendered.",
+        "Full-site build, publication and post-publication checks remain outstanding.",
+        "Article-slice build and static route checks passed; a full production build, visual or assistive-technology review, publication, and live verification remain outstanding."
+      ]
+    }
+  },
+  "build": {
+    "date": "2026-12-16",
+    "reviewer": "Codex (AI)",
+    "reviewKind": "ai",
+    "command": "hugo --contentDir <temporary article-only content directory> --destination <temporary output> --minify --disableKinds home,section,taxonomy,term,RSS,sitemap,robotsTXT",
+    "hugoVersion": "0.139.0 extended windows/amd64",
+    "result": "success",
+    "generatedLocalizedArticlePages": 13,
+    "staticHtmlChecks": "All 13 pages passed language, canonical, 14 unique hreflang and target, Java-code-block and Mermaid-source, duplicate-ID, and replacement-character checks.",
+    "evidence": "docs/translation-review/post/dependency-injection-inversion-of-control/render-2026-12-16.json",
+    "limitations": [
+      "Isolated article-slice build; not a full production-site build.",
+      "Mermaid block is present but not client-side rendered or visually inspected.",
+      "No browser, assistive-technology, deployed-page, or post-publication review performed."
+    ]
+  }
+}

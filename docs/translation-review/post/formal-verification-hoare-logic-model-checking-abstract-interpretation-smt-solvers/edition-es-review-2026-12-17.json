@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/index.es.md": {
+      "source": "post/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/index.ja.md",
+      "reviewedAt": "2026-12-17",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "sourceHash": "f0959a205ddd40f678552fdcfb752fb7cfd6775e380e36e9b4b16b64e94b26cc",
+      "translationHash": "726ff122e4a209b290cf8802eee751d52dbcefdddd8d7c34b05c0951c9f4d857",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the full Spanish edition against the Japanese source and topic-level evidence: finite-testing scope; Halting/Rice limits; sound over-approximation; Hoare/wp and termination; Dafny binary search; SMT/symbolic execution; finite-model assumptions, LTL/CTL and fairness; SPIN/Büchi, BDD/BMC/k-induction/IC3; DynamoDB; Ariane 5; abstract interpretation/Astrée; numerical domains; Coq/Rocq, Lean, Isabelle, CompCert and seL4; comparison and AI conclusion. The Spanish edition is concise; key claims and limitations present were checked."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Spanish technical terms and labels for corrección parcial/total, precondición más débil, función variante, solucionadores SMT, estructura de Kripke, seguridad/vivacidad, autómata de Büchi, verificación acotada, conexión de Galois, widening/narrowing, tipos dependientes and proof kernels."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the 2^128 input-space arithmetic and 1.08×10^22 year estimate, Rice scope, safety implication, Hoare/wp rules, binary-search invariants and decreases measure, LTL/CTL formulas, Buechi-product condition, bounded-model-checking scope, abstract interpretation Galois/post-fixpoint conditions, domain costs and case-study numbers with the Japanese source/topic records. Spanish browser rendering produced 55 KaTeX expressions without errors."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Java and Dafny executable token sequences match the English/Japanese detailed editions after comments/formatting are ignored. The concise Spanish edition omits the optional Python simulation and separate C example. Examples were checked statically and not executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "The Spanish source has 33 unique external URLs; all render as href targets. All 13 locale alternate URLs resolve in the article-slice build. There are 14 hreflang annotations including x-default; x-default and ja point to the same Japanese URL."
+        }
+      },
+      "summary": "Completed a full-edition AI comparison of the current Spanish translation against Japanese and the article topic-level records. Removed a repeated liveness/fairness qualification and repeated numerical-domain complexity paragraph; clarified the Ariane 5 breakup timestamp as H0+39 seconds. Verified formulas, Java/Dafny tokens, citation targets, and the generated Spanish page. This concise edition does not claim structural parity.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native Spanish editor has signed off.",
+        "Java and Dafny examples were compared statically but not executed.",
+        "The Spanish edition is concise and omits the optional Python simulation and separate C example; source structure and detail are condensed.",
+        "Local article-slice rendering and href checks passed; full-site build, deployment and live-site verification remain pending.",
+        "The sitewide review queue remains in progress."
+      ]
+    }
+  }
+}

@@ -12,9 +12,9 @@ image: eyecatch.jpg
 
 En el desarrollo de software moderno, las bases de datos son indispensables. Entre ellas, "SQLite" es sin duda uno de los motores de bases de datos más utilizados en el mundo, presente en todo tipo de aplicaciones, desde aplicaciones para teléfonos inteligentes hasta sistemas integrados, navegadores web e incluso pequeños servidores web.
 
-La característica más importante de SQLite, como su nombre indica, es que es "ligera (Lite)" y, sobre todo, su arquitectura que consiste en "**almacenar todos los datos en un solo archivo**". A diferencia de las bases de datos cliente-servidor como MySQL o PostgreSQL, SQLite funciona como una biblioteca que se ejecuta directamente dentro del proceso de la aplicación.
+SQLite es una biblioteca que se ejecuta en el proceso de la aplicación, en lugar de funcionar como un servidor de bases de datos independiente. La base de datos principal suele almacenarse en un archivo, pero mientras está abierta también pueden usarse archivos auxiliares, como el journal de reversión o el WAL. Este modelo operativo difiere del de sistemas cliente-servidor como MySQL y PostgreSQL.
 
-Sin embargo, a pesar de su simple estructura de archivo único, SQLite soporta transacciones con propiedades ACID completas (Atomicidad, Consistencia, Aislamiento, Durabilidad). Incluso cuando múltiples procesos acceden al mismo tiempo, los datos no se corrompen.
+SQLite admite transacciones ACID y coordina las conexiones concurrentes cuando se usa con ajustes compatibles y sistemas de archivos locales. La concurrencia disponible y la durabilidad ante un corte eléctrico dependen del modo de journal, la sincronización, el VFS y el sistema de archivos.
 
 En este artículo, profundizaremos en la estructura interna de SQLite (B-tree, WAL y mecanismos de bloqueo) y explicaremos desde una perspectiva práctica cómo se logra esta magia.
 
@@ -28,14 +28,15 @@ Para el sistema operativo, el archivo de datos de SQLite es solo un archivo bina
 
 Todo el archivo está indexado por números de página que comienzan en 1. La página 1 es una página especial que contiene la información del encabezado de la base de datos (versión, tamaño de página, codificación, etc.) y el nodo raíz de una tabla especial (`sqlite_schema`) que almacena la información del esquema de la base de datos.
 
-Cada página tiene una de las siguientes funciones:
-- **Páginas B-tree**: Almacenan los datos de las tablas o los datos de los índices.
-- **Páginas de lista libre (freelist)**: Páginas que han sido eliminadas y ahora son espacio libre.
-- **Páginas de mapa de punteros**: Páginas para rastrear el movimiento de las páginas (cuando ciertas funciones están habilitadas).
+Las páginas cumplen distintas funciones en el archivo de base de datos, entre ellas:
+- **Páginas B-tree**: almacenan claves y registros de tablas o índices.
+- **Páginas de desbordamiento (overflow)**: guardan partes de registros o claves grandes que no caben en una página B-tree.
+- **Páginas de lista libre (freelist)**: administran páginas que pueden reutilizarse tras una eliminación.
+- **Páginas de mapa de punteros**: siguen referencias entre páginas para funciones relacionadas con auto-vacuum.
 
 ### Gestión de datos con B-tree
 
-SQLite utiliza la estructura de datos **B-tree (Árbol B)** para buscar, insertar y eliminar datos de manera eficiente. Específicamente, utiliza "B+tree" (que almacena datos solo en los nodos hoja) para los datos de las tablas, y "B-tree" (que también almacena claves en los nodos internos) para los datos de los índices.
+SQLite utiliza **árboles B** organizados por páginas tanto para las tablas como para los índices. En un árbol B de tabla, los datos de las filas se guardan en las páginas hoja; las páginas internas contienen punteros a páginas hijas y claves enteras que guían la búsqueda. En un árbol B de índice, las claves se almacenan tanto en páginas hoja como internas.
 
 ```mermaid
 graph TD
@@ -47,7 +48,7 @@ graph TD
     Internal2 --> Leaf4["Página hoja (Datos 31-40)"]
 ```
 
-Gracias a esta estructura jerárquica, incluso si existen millones de registros, se puede llegar a los datos deseados con solo unas pocas operaciones de E/S de disco (lecturas de página). Esta sofisticada estructura de árbol está mapeada dentro de un solo archivo.
+Como la altura de un árbol B aumenta de forma logarítmica con la cantidad de datos, las búsquedas pueden requerir un número limitado de páginas incluso en tablas grandes. El número real de lecturas de disco depende de la altura del árbol, la caché, el tamaño de página y la búsqueda concreta.
 
 ---
 
@@ -55,26 +56,26 @@ Gracias a esta estructura jerárquica, incluso si existen millones de registros,
 
 Una de las tareas más importantes de una base de datos es la "resistencia a fallos (crashes)". Es necesario evitar que los datos queden en un estado inconsistente incluso si ocurre un corte de energía o el sistema operativo se congela a mitad de una escritura de datos.
 
-Históricamente, SQLite utilizaba un método llamado "Rollback Journal", pero hoy en día el modo principal es "**WAL (Write-Ahead Logging)**", que ofrece un excelente rendimiento y concurrencia.
+SQLite ofrece dos modos de journal: el journal de reversión y WAL. WAL se incorporó en SQLite 3.7.0 y mejora la concurrencia entre lectores y escritores, con limitaciones y compensaciones que dependen del entorno y la carga de trabajo.
 
 ### El método antiguo: Rollback Journal
 
 En el método Rollback Journal, antes de modificar los datos, el "estado anterior a la modificación" de las páginas que van a cambiar se copia en otro archivo (el archivo journal).
 Si una transacción falla o hay un colapso, en el próximo inicio se usa este archivo journal para "revertir (rollback)" los cambios y recuperar la consistencia.
 
-La mayor desventaja de este método era que "mientras la operación de escritura está en curso, otros procesos ni siquiera pueden leer (se bloquea toda la base de datos)".
+Con el journal de reversión, otras conexiones pueden seguir leyendo mientras quien escribe mantiene un bloqueo RESERVED. Para aplicar los cambios al archivo principal, el escritor necesita un bloqueo EXCLUSIVE, que impide temporalmente el acceso de otras conexiones. Si páginas salen de la caché antes del commit, este bloqueo puede mantenerse hasta que termine la transacción.
 
 ### El método nuevo: WAL (Write-Ahead Logging)
 
-El modo WAL, introducido a partir de la versión 3.7.0 de SQLite, mejoró drásticamente este problema de concurrencia.
+El modo WAL, introducido en SQLite 3.7.0, mejoró la concurrencia entre lectura y escritura.
 
-En el modo WAL, las páginas modificadas no se escriben directamente en el archivo original de la base de datos, sino que **se añaden (append) al final de otro archivo (el archivo .wal)**.
+En el modo WAL, las páginas modificadas no se escriben directamente en el archivo original de la base de datos, sino que se añaden a un archivo auxiliar separado, cuyo nombre normalmente se forma agregando «-wal» al nombre del archivo de la base de datos.
 
 ```mermaid
 sequenceDiagram
     participant App as Aplicación
     participant DB as Archivo db
-    participant WAL as Archivo .wal
+    participant WAL as Archivo db-wal
     
     App->>WAL: Inicio de transacción
     App->>WAL: Añadir página modificada (Write)
@@ -85,10 +86,10 @@ sequenceDiagram
 ```
 
 **Ventajas de WAL:**
-1. **Mejora en la concurrencia**: Dado que la operación de escritura se realiza añadiendo al archivo `.wal`, no bloquea las "operaciones de lectura" que consultan el archivo de base de datos original. Es decir, **una escritura y múltiples lecturas pueden proceder simultáneamente**.
-2. **Mejora en el rendimiento**: Al realizar anexos secuenciales (continuos) en lugar de sobrescribir en ubicaciones aleatorias del disco, el rendimiento de E/S del disco es mucho mayor.
+1. **Mejora en la concurrencia**: Las escrituras se añaden al archivo `-wal`, por lo que un escritor y varios lectores pueden trabajar a la vez. WAL sigue permitiendo un solo escritor simultáneo y normalmente requiere que todas las conexiones estén en el mismo host, ya que usa memoria compartida; no debe usarse con bases de datos en sistemas de archivos de red.
+2. **Comportamiento de escritura**: Las escrituras en WAL son principalmente anexos secuenciales y pueden ser más rápidas que con el journal de reversión en algunas cargas de trabajo. El rendimiento de lectura también depende del tamaño del WAL y de los checkpoints.
 
-Los cambios acumulados en el archivo WAL se reescriben en el archivo de base de datos original cuando alcanzan un cierto tamaño o cuando se ejecuta explícitamente un comando. Este proceso se llama "**Checkpoint**" (punto de control).
+Un «**checkpoint**» copia los cambios acumulados en el WAL al archivo principal de la base de datos. Normalmente se ejecutan checkpoints automáticos cuando el WAL alcanza 1.000 páginas, aunque la configuración o los checkpoints explícitos pueden cambiar el momento. Las transacciones de lectura largas pueden impedir que avance un checkpoint y mantener grande el WAL.
 
 ---
 
@@ -98,7 +99,7 @@ Cuando múltiples procesos (o hilos) acceden simultáneamente a SQLite, que es d
 
 ### Estados de bloqueo de SQLite
 
-Una conexión a la base de datos de SQLite asume uno de los siguientes cinco estados de bloqueo:
+En el modo de journal de reversión, los bloqueos de archivos del sistema operativo usan estos cinco estados para proteger el archivo principal de la base de datos. En modo WAL, el mecanismo de concurrencia es distinto.
 
 1. **UNLOCKED (Desbloqueado)**: La conexión no está accediendo a la base de datos.
 2. **SHARED (Bloqueo compartido)**: Un bloqueo para leer datos. Múltiples conexiones pueden obtener un bloqueo SHARED simultáneamente (se permite la lectura concurrente).
@@ -108,11 +109,11 @@ Una conexión a la base de datos de SQLite asume uno de los siguientes cinco est
 
 ### Escalada de bloqueos
 
-Al iniciar una transacción y leer/escribir datos, SQLite eleva automáticamente (escala) estos estados de bloqueo de forma gradual.
+Con una transacción diferida (DEFERRED), que es el comportamiento predeterminado, `BEGIN` no adquiere por sí solo un bloqueo en el modo de journal de reversión. La primera lectura adquiere SHARED y la primera escritura, RESERVED. SQLite puede necesitar PENDING y luego EXCLUSIVE cuando deba escribir páginas en la base principal o confirmar los cambios. Si páginas salen de la caché, esto puede ocurrir antes del commit. Esta descripción de cinco estados no se aplica directamente al modo WAL.
 
-- Al ejecutar un `SELECT`, obtiene un bloqueo **SHARED**.
-- Al intentar ejecutar un `INSERT` o `UPDATE`, primero obtiene un bloqueo **RESERVED**.
-- En la etapa en que la transacción se confirma (commit) y los cambios se reflejan en el archivo, pasa por **PENDING** e intenta obtener un bloqueo **EXCLUSIVE**.
+- La primera sentencia `SELECT` de una transacción diferida adquiere un bloqueo **SHARED** en el modo de journal de reversión.
+- La primera sentencia de escritura de una transacción diferida adquiere un bloqueo **RESERVED** en el modo de journal de reversión.
+- Cuando hay que escribir páginas en el archivo principal, SQLite intenta adquirir **EXCLUSIVE** pasando por **PENDING**. Si páginas salen de la caché, esto puede ocurrir antes del commit.
 
 Si otro proceso mantiene un bloqueo SHARED durante mucho tiempo, el proceso de escritura no podrá obtener el bloqueo EXCLUSIVE y se producirá un error `SQLITE_BUSY` (la base de datos está bloqueada).
 
@@ -124,7 +125,7 @@ En el desarrollo de aplicaciones, la forma más sencilla y efectiva de lidiar co
 PRAGMA busy_timeout = 5000; -- Esperar 5000 milisegundos (5 segundos)
 ```
 
-Al configurarlo, si no se puede obtener el bloqueo, en lugar de devolver un error de inmediato, seguirá reintentándolo durante el tiempo especificado. Al configurar un tiempo de espera adecuado, se pueden evitar casi todos los errores en casos de acceso concurrente de pequeña a mediana escala.
+Para los conflictos de bloqueo que gestiona el busy handler, SQLite espera y reintenta hasta que vence el tiempo de espera. Si el conflicto continúa, devuelve `SQLITE_BUSY`; el timeout no evita todos los errores de bloqueo. La aplicación debe determinar qué operaciones se pueden reintentar con seguridad.
 
 ---
 
@@ -133,28 +134,28 @@ Al configurarlo, si no se puede obtener el bloqueo, en lugar de devolver un erro
 Una vez comprendida la estructura interna de SQLite, presentamos algunas configuraciones prácticas (PRAGMA) para maximizar el rendimiento y la seguridad de su aplicación.
 
 ### 1. Habilitación del modo WAL
-Como se mencionó anteriormente, es indispensable si hay acceso concurrente.
+WAL es una opción cuando varias conexiones necesitan leer y escribir concurrentemente. Tiene limitaciones, como el uso desde un mismo host, y no permite varios escritores simultáneos.
 ```sql
 PRAGMA journal_mode = WAL;
 ```
 
 ### 2. Optimización del modo de sincronización
-Cuando se combina con el modo WAL, incluso si se reduce el modo de sincronización a `NORMAL`, el riesgo de corrupción de datos es extremadamente bajo, y el rendimiento de escritura mejora drásticamente.
+En modo WAL, `NORMAL` puede mejorar el rendimiento de escritura al evitar una sincronización en cada transacción. La base de datos se mantiene consistente, pero los commits recientes pueden perderse tras un fallo del sistema operativo o un corte eléctrico (menor durabilidad). Compárelo con `FULL` según los requisitos de la aplicación.
 ```sql
 PRAGMA synchronous = NORMAL;
 ```
 
 ### 3. Aumento de la memoria caché
-Aumentar el número de páginas que SQLite puede almacenar en la caché RAM reduce las E/S de disco. (El valor predeterminado es de 2000 páginas)
+Ajuste el límite de la caché de páginas según la carga de trabajo y la memoria disponible. Un valor predeterminado sugerido habitual ronda los 2.000.000 bytes (unos 2 MB), no una cantidad fija de 2.000 páginas. `cache_size` se aplica a la conexión actual.
 ```sql
--- Al especificar un tamaño de caché con un valor negativo, se establece en KB. Lo siguiente equivale a 64MB.
-PRAGMA cache_size = -64000; 
+-- Un valor negativo establece el límite en KiB. El siguiente ejemplo equivale a unos 64 MiB.
+PRAGMA cache_size = -65536; -- Límite aproximado para esta conexión
 ```
 
 ### 4. Lecturas más rápidas con mmap
-Al habilitar la E/S mapeada en memoria (mmap), se utiliza el mecanismo de memoria virtual del sistema operativo para acceder directamente al archivo, lo que acelera las lecturas.
+La E/S mapeada en memoria (mmap) lee la base de datos mediante la memoria virtual del sistema operativo. Su efecto depende de la plataforma y de la carga de trabajo, así que no siempre acelera las lecturas. Las compilaciones y la configuración de SQLite imponen límites; mida el beneficio antes de activarla.
 ```sql
-PRAGMA mmap_size = 30000000000;
+PRAGMA mmap_size = 268435456; -- Ejemplo: máximo de 256 MiB, sujeto a los límites del entorno
 ```
 
 ---
@@ -165,4 +166,12 @@ Detrás de su apariencia extremadamente simple de ser un "archivo único", SQLit
 
 La idea de que "es ligero, por lo tanto no se puede usar para propósitos serios" es un gran malentendido. Comprendiendo correctamente su arquitectura interna y realizando las configuraciones adecuadas (como habilitar el modo WAL y configurar el tiempo de espera), SQLite ofrecerá un rendimiento y una estabilidad sorprendentes.
 
-La próxima vez que elija una base de datos para su proyecto, esta "base de datos más utilizada del mundo" bien podría ser la opción más lógica.
+Para aplicaciones en un solo host o sistemas integrados, SQLite puede ser una opción sensata para su próximo proyecto.
+
+## Referencias
+
+- [SQLite Database File Format](https://www.sqlite.org/fileformat.html)
+- [Write-Ahead Logging](https://www.sqlite.org/wal.html)
+- [File Locking And Concurrency](https://www.sqlite.org/lockingv3.html)
+- [PRAGMA Statements](https://www.sqlite.org/pragma.html)
+- [Memory-Mapped I/O](https://www.sqlite.org/mmap.html)

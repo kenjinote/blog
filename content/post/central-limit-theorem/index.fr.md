@@ -2,7 +2,7 @@
 title: "Théorème central limite : conditions et approximation normale de la moyenne empirique"
 description: "Une explication détaillée du Théorème Central Limite, l'un des théorèmes les plus importants en statistiques, de la compréhension intuitive à la preuve mathématique et la simulation avec Python."
 date: 2026-09-14T13:20:38+09:00
-lastmod: 2026-11-24T00:00:00+09:00
+lastmod: 2026-12-16T00:00:00+09:00
 image: "eyecatch.jpg"
 categories: ["mathematics", "statistics"]
 tags: ["Théorème Central Limite", "Probabilités", "Science des Données", "Python"]
@@ -43,10 +43,10 @@ Pour comprendre visuellement comment fonctionne le Théorème Central Limite, vo
 
 ```mermaid
 graph TD
-    A["Distribution de la population (pas nécessairement normale)"] --> B["Prélever plusieurs fois un échantillon de taille n"]
-    B --> C["Calculer la moyenne de chaque échantillon"]
-    C --> D["Examiner la distribution de nombreuses moyennes empiriques"]
-    D --> E["Quand n augmente, la distribution standardisée tend vers la loi normale centrée réduite"]
+    A["Population i.i.d. (variance finie ; pas nécessairement normale)"] --> B["Échantillons de taille n"]
+    B --> C["Calculer les moyennes"]
+    C --> D["Standardiser les moyennes échantillonnales"]
+    D --> E["Loi de Zₙ → N(0,1)"]
 ```
 
 ## 4. Simulation avec Python
@@ -120,9 +120,9 @@ L'histoire du Théorème Central Limite est profonde, trouvant son origine avec 
 
 ### Annexe 2 : Conditions d'Application et Signification du Théorème
 
-Dans la forme de base discutée dans ce texte, il est requis que $X_1,\ldots,X_n$ soient indépendantes et identiquement distribuées, avec une moyenne finie $\mu$ et une variance positive finie $0<\sigma^2<\infty$. Veuillez comprendre l'explication "n'importe quelle distribution" dans le cadre de ces conditions. Ce qui s'approche d'une distribution normale, c'est la distribution de la somme standardisée ou de la moyenne empirique, et la distribution des observations individuelles ne change pas.
+Les hypothèses i.i.d., avec une moyenne finie $\mu$ et une variance finie strictement positive $0<\sigma^2<\infty$, sont suffisantes pour la forme élémentaire étudiée ici. Sous des conditions supplémentaires, le théorème central limite admet aussi des formes plus générales, notamment pour des variables indépendantes non identiquement distribuées.
 
-### Annexe 3 : Erreur-type et Loi des Grands Nombres
+### Annexe 3 : Erreur-type et [Loi des Grands Nombres](/fr/p/law-of-large-numbers/)
 
 En raison de l'indépendance, l'espérance et la variance de la moyenne empirique sont les suivantes. L’erreur-type est l’écart type de la moyenne empirique, et non celui des observations individuelles.
 
@@ -130,7 +130,8 @@ $$
 E[\bar X_n]=\mu,\qquad \operatorname{Var}(\bar X_n)=\frac{\sigma^2}{n},\qquad \operatorname{SE}(\bar X_n)=\frac{\sigma}{\sqrt n}.
 $$
 
-Multiplier par quatre la taille de l’échantillon réduit de moitié l'erreur-type. [La loi des grands nombres](https://kenji.blog/fr/p/law-of-large-numbers/) stipule que la moyenne empirique s'approche de $\mu$, et le Théorème Central Limite décrit la forme de la distribution en multipliant la fluctuation autour d'elle par $\sqrt{n}$.
+La loi des grands nombres affirme que la moyenne empirique converge en probabilité vers $\mu$. Le théorème central limite décrit la forme de la distribution des fluctuations autour de cette valeur après multiplication par $\sqrt{n}$.
+
 
 ### Annexe 4 : Preuve Supplémentaire Utilisant des Fonctions Caractéristiques
 
@@ -155,3 +156,6 @@ La distribution de [Cauchy](https://kenji.blog/fr/p/cauchy/) n'a ni moyenne fini
 ## Références
 
 - [MIT 18.05: Central Limit Theorem and the Law of Large Numbers](https://math.mit.edu/~dav/05.dir/class6-prep.pdf)
+
+
+- J. W. Lindeberg, “Eine neue Herleitung des Exponentialgesetzes in der Wahrscheinlichkeitsrechnung,” *Mathematische Zeitschrift* 15 (1922), 211–225. [DOI](https://doi.org/10.1007/BF01494395)

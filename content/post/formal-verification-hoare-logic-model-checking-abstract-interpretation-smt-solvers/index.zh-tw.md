@@ -25,9 +25,8 @@ draft: false
 > <strong>"Program testing can be used to show the presence of bugs, but never to show their absence!"</strong>
 > （程式測試可以用來證明Bug的<strong>存在</strong>，但絕不能用來證明Bug的<strong>不存在</strong>！）
 
-在現代軟體工程中，單元測試、整合測試與模糊測試（Fuzzing）構成了品質保障的基石。然而，從嚴格的數學角度來看，任何有限次數的動態測試都無法窮盡程式的全部可能行為。考慮一個僅接收兩個64位元有號整數 `(x, y)` 的純函數，其可能的輸入組合總數高達：
+在現代軟體工程中，單元測試、整合測試與模糊測試（Fuzzing）很常見。有限測試通常無法窮盡程式的所有可能行為，也一般不能證明程式對所有輸入都正確；若輸入域有限且所有情況均已檢查，則可以證明程式在該輸入域內符合指定性質。為量化窮舉測試的成本，考慮一個只接收兩個64位元有號整數 `(x, y)` 的純函數，其可能的輸入組合總數為：
 
-若已窮舉檢查有限輸入域中的所有情況，有限測試可以證明程式在該輸入域內符合某項性質。但通過非窮舉的樣本測試，通常不能證明程式對所有輸入都正確。
 $$N_{\text{inputs}} = 2^{64} \times 2^{64} = 2^{128} \approx 3.4028 \times 10^{38}$$
 
 即使動用每秒執行10億次（$10^9$次）測試的超級電腦，窮舉這一個簡單函數的全部輸入也需要約 <strong>$1.08 \times 10^{22}$ 年</strong>——相當於宇宙年齡（約 $1.38 \times 10^{10}$ 年）的7800億倍！如果再加上堆積記憶體指標、網路封包亂序以及多執行緒排程的非確定性交錯（Interleaving），執行空間可能無界或無限，具體取決於模型和假設。
@@ -49,13 +48,11 @@ public static int binarySearch(int[] a, int key) {
 }
 ```
 
-Bloch的報告指出，JDK版本中的這項缺陷直到造成實際程式故障並被回報，約<strong>9年</strong>後才被發現。當陣列夠大，使 `low + high` 超過32位元有號整數上限 $2^{31}-1 = 2,147,483,647$ 時，加法會發生二補數溢位而變成負數，導致 `ArrayIndexOutOfBoundsException`。若測試沒有涵蓋相應的陣列規模與搜尋區間，就可能漏掉這個邊界問題。[Bloch的報告](https://research.google/blog/extra-extra-read-all-about-it-nearly-all-binary-searches-and-mergesorts-are-broken/)
+Bloch的報告指出，JDK版本中的這項缺陷直到造成實際程式故障並被回報，約<strong>9年</strong>後才被發現。當陣列夠大，使 `low + high` 超過32位元有號整數上限 $2^{31}-1 = 2,147,483,647$ 時，Java中的加法結果會依二補數規則回繞成負數；加法本身不會擲出例外。不過，負數的 `mid` 可能使後續的陣列存取 `a[mid]` 擲出 `ArrayIndexOutOfBoundsException`。若測試沒有涵蓋相應的陣列規模與搜尋區間，就可能漏掉這個邊界問題。[Bloch的報告](https://research.google/blog/extra-extra-read-all-about-it-nearly-all-binary-searches-and-mergesorts-are-broken/)（[Java語言規範 §4.2.2](https://docs.oracle.com/javase/specs/jls/se17/html/jls-4.html#jls-4.2.2)）
 
 ### 1.2 圖靈停機問題（1936）與萊斯定理（1953）
 
 為何通用分析器不能對每個程式 $P$ 和每個輸入都判定程式是否會終止？停機問題排除了對所有程式與輸入都永遠終止並給出正確答案的判定器。萊斯定理將此限制推廣至程式所計算部分函數的非平凡外延性質：
-
-<strong>艾倫·圖靈的停機問題（Halting Problem, 1936）</strong>與<strong>亨利·戈登·萊斯的萊斯定理（Rice's Theorem, 1953）</strong>給出了否定回答：
 
 $$\text{定理（Rice, 1953）：部分可計算函數的任何非平凡外延性質 } \mathcal{S} \text{ 都不可判定。}$$
 
@@ -119,7 +116,7 @@ $$\{P\}\; C \;\{Q\}$$
 
 1975年，戴克斯特拉進一步提出<strong>最弱前置條件演算（Weakest Precondition, $\text{wp}(C, Q)$）</strong>，將 $\{P\}\; C \;\{Q\}$ 的證明自動轉化為純數學<strong>驗證條件（Verification Condition, VC）</strong>：$P \implies \text{wp}(C, Q)$。
 
-<strong>wp 規則簡述。</strong> [EWD 472（1975年原文）](https://www.cs.utexas.edu/~EWD/transcriptions/EWD04xx/EWD472.html)計算從期望的後置條件 $Q$ 開始，往前面的敘述倒推：
+<strong>wp 規則簡述。</strong>
 
 $$\begin{aligned}
 \text{wp}(\text{skip},Q)&=Q\\
@@ -128,7 +125,7 @@ $$\begin{aligned}
 \text{wp}(\text{if }B\text{ then }C_1\text{ else }C_2,Q)&=(B\implies\text{wp}(C_1,Q))\land(\neg B\implies\text{wp}(C_2,Q))
 \end{aligned}$$
 
-驗證迴圈時，需要提供不變式並證明其初始化、每輪維持，以及離開迴圈時的條件；這些只能證明部分正確性。若要證明完全正確性，還需要一個依良基順序逐輪嚴格遞減的度量。下文 Dafny 範例中的 `decreases high - low` 就負責這項證明。這些驗證條件不代表任意程式都能全自動驗證。
+
 ### 2.3 用 Dafny 說明二分搜尋的規格與證明條件
 
 說明：Dafny 的 `int` 代表無界數學整數，因此這個範例本身不能證明定寬機器整數不會溢位。若要驗證這點，必須使用 `bv32` 等位元向量型別或明確的範圍限制建模。證明只適用於已寫明的規格與假設。此範例僅供說明；程式碼已做靜態檢視，但未在 Dafny 中執行。
@@ -169,7 +166,7 @@ SMT 求解器在布林 SAT 搜尋上結合受支援的背景理論，例如線�
 
 ### 3.1 克里普克結構（Kripke Structure）與時序邏輯（LTL / CTL）
 
-對於作業系統鎖、CPU快取一致性協定以及Amazon S3、DynamoDB等24小時執行的<strong>並行與分散式反應式系統（Reactive Systems）</strong>，2007年圖靈獎得主<strong>克拉克（Clarke）</strong>、<strong>愛默生（Emerson）</strong>、<strong>希法基斯（Sifakis）</strong>創立了<strong>模型檢測（Model Checking, 1981）</strong>，2013年圖靈獎得主<strong>萊斯利·蘭伯特（Leslie Lamport）</strong>創立了 <strong>TLA+</strong>。
+時序模型檢測源自兩組獨立研究：Clarke 與 Emerson 於1981年的工作，以及 Queille 與 Sifakis 於1982年的工作。Clarke、Emerson 和 Sifakis 因推動模型檢測的發展共同獲得2007年圖靈獎。Leslie Lamport 開發了 TLA+，並因對分散式與並行系統的貢獻獲得2013年圖靈獎。系統通常表示為有限狀態模型或有限抽象，其性質以 LTL 或 CTL 描述。驗證結論僅適用於模型中編碼的行為與假設。 ([Clarke and Lerda, 2007](https://www.cs.cmu.edu/~flerda/publications/clarke07model.pdf); [ACM award announcement](https://www.acm.org/binaries/content/assets/press_releases/turing-award-13b.pdf))
 
 系統被建模為克里普克結構 $M = (S, S_0, R, L)$。利用阿米爾·普努埃利（Amir Pnueli）引入的<strong>線性時序邏輯（LTL）</strong>與<strong>計算樹邏輯（CTL）</strong>，我們可以精確刻畫系統的兩類核心屬性：
 
@@ -178,7 +175,8 @@ SMT 求解器在布林 SAT 搜尋上結合受支援的背景理論，例如線�
 2. <strong>活性（Liveness — 「好事最終一定會發生」）</strong>：例如行程請求鎖後最終一定能獲得鎖（無飢餓性）：
    $$\text{LTL}: \quad \mathbf{G}\, (\text{req}_1 \implies \mathbf{F}\, \text{crit}_1) \qquad \text{CTL}: \quad \mathbf{AG}\, (\text{req}_1 \implies \mathbf{AF}\, \text{crit}_1)$$
 
-此公式表達進展要求，但本身不能保證實作一定會推進。如果進展取決於排程，應明確列出相關動作的公平性假設；否則，模型可能允許一個持續可執行的程序被無限期延後。
+
+這個活性公式表達模型中的進展要求，但本身無法保證實作一定取得進展。如果進展取決於排程器，應在模型中寫明相關的公平性假設；否則，模型可能允許某個已就緒程序被無限期延後。
 
 ### 3.2 比奇自動機（Büchi Automata）、符號模型檢測（BDD/IC3）與AWS TLA+實踐
 
@@ -258,7 +256,6 @@ flowchart TD
 
 迴圈分析通常透過反覆計算抽象狀態來近似不動點。<strong>加寬運算子（widening，∇）</strong>藉由外推遞增序列加速收斂，使計算在有限步內到達可靠的後不動點。縮窄可能改善精度，但結果取決於運算子與迭代順序，通常不能保證是最小抽象不動點。[Cousot 與 Cousot 1977 年原論文](https://www.di.ens.fr/~cousot/COUSOTpapers/publications.www/CousotCousot-POPL-77-ACM-p238--252-1977.pdf)
 
-計算成本也不同：八邊形域的標準差分界矩陣（DBM）閉包運算處理有理數/實數限制時耗時為 $O(n^3)$；高精度整數處理在最壞情況下可能達到 $O(n^4)$；凸多面體運算在最壞情況下具有關於維度的指數複雜度。實際成本取決於表示方式與具體運算。
 
 ## 5. 互動式定理證明與已驗證軟體系統
 

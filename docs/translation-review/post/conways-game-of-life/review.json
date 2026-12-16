@@ -1,0 +1,484 @@
+{
+  "version": 1,
+  "article": "post/conways-game-of-life",
+  "sourceLocale": "ja",
+  "reviewedAt": "2026-11-28",
+  "reviewer": "Codex (AI)",
+  "reviews": {
+    "post/conways-game-of-life/index.ar.md": {
+      "source": "post/conways-game-of-life/index.md",
+      "sourceHash": "9a3acedf3bd752f5053e5465f0e9d571456f137d012d8f672b88d19b3ffeccb1",
+      "translationHash": "ac22f58060705c43cb06cb0e8f66e155a192a10f592c112dfb1788b879bfdc3d",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete Japanese source and all 12 extant translations. Aligned the origin and 1970 public introduction, four rules, named patterns, infinite-grid computation claim, and the finite-board distinction."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized use of cell, unbounded two-dimensional grid, Moore neighborhood, generation, still life, oscillator, spaceship, glider, toroidal boundary, and Turing completeness; corrected cases that called the grid itself a cell."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared both display equations in all locales: the eight-neighbor sum excludes the center cell; the transition function implements birth at N=3 and survival for live cells at N=2 or N=3. Confirmed simultaneous updates and bounded-board qualification."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the Mermaid rule diagram and translated Python example in all locale files. The example reads neighbor counts from the old grid, writes into a copied grid, wraps indices modulo N (toroidal boundaries), then updates the grid. Referenced NumPy random.choice and Matplotlib FuncAnimation documentation."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the four localized external references against Martin Gardner’s 1970 column, the formally verified Game of Life circuits paper, and the NumPy and Matplotlib API references; checked the Japanese Turing article link and local eyecatch file. Removed article self-links."
+        }
+      },
+      "summary": "Clarified the cell-versus-grid definition throughout all locales, identified Conway as the designer and Gardner as the 1970 public introducer, stated simultaneous updates, distinguished the unbounded Turing-complete model from a finite board, and documented the 50×50 toroidal Python example. Removed self-links and aligned citations.",
+      "limitations": [
+        "AI review by Codex; no independent native-speaker or cellular-automata specialist sign-off is claimed.",
+        "Applies only to the exact Japanese source and translation hashes recorded in this evidence file.",
+        "Thai translation is absent and remains unreviewed.",
+        "Build, deployment, and post-publication checks remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/conways-game-of-life/index.de.md": {
+      "source": "post/conways-game-of-life/index.md",
+      "sourceHash": "9a3acedf3bd752f5053e5465f0e9d571456f137d012d8f672b88d19b3ffeccb1",
+      "translationHash": "0b698ac15669593a12f312e9cfd661343352ac72fa310fe77bbd434991a707aa",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete Japanese source and all 12 extant translations. Aligned the origin and 1970 public introduction, four rules, named patterns, infinite-grid computation claim, and the finite-board distinction."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized use of cell, unbounded two-dimensional grid, Moore neighborhood, generation, still life, oscillator, spaceship, glider, toroidal boundary, and Turing completeness; corrected cases that called the grid itself a cell."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared both display equations in all locales: the eight-neighbor sum excludes the center cell; the transition function implements birth at N=3 and survival for live cells at N=2 or N=3. Confirmed simultaneous updates and bounded-board qualification."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the Mermaid rule diagram and translated Python example in all locale files. The example reads neighbor counts from the old grid, writes into a copied grid, wraps indices modulo N (toroidal boundaries), then updates the grid. Referenced NumPy random.choice and Matplotlib FuncAnimation documentation."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the four localized external references against Martin Gardner’s 1970 column, the formally verified Game of Life circuits paper, and the NumPy and Matplotlib API references; checked the Japanese Turing article link and local eyecatch file. Removed article self-links."
+        }
+      },
+      "summary": "Clarified the cell-versus-grid definition throughout all locales, identified Conway as the designer and Gardner as the 1970 public introducer, stated simultaneous updates, distinguished the unbounded Turing-complete model from a finite board, and documented the 50×50 toroidal Python example. Removed self-links and aligned citations.",
+      "limitations": [
+        "AI review by Codex; no independent native-speaker or cellular-automata specialist sign-off is claimed.",
+        "Applies only to the exact Japanese source and translation hashes recorded in this evidence file.",
+        "Thai translation is absent and remains unreviewed.",
+        "Build, deployment, and post-publication checks remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/conways-game-of-life/index.en.md": {
+      "source": "post/conways-game-of-life/index.md",
+      "sourceHash": "9a3acedf3bd752f5053e5465f0e9d571456f137d012d8f672b88d19b3ffeccb1",
+      "translationHash": "18c47653b9a602a5580a27a9e28e94df5cab3ef9b3229ff3ddefd8a8da012c84",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete Japanese source and all 12 extant translations. Aligned the origin and 1970 public introduction, four rules, named patterns, infinite-grid computation claim, and the finite-board distinction."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized use of cell, unbounded two-dimensional grid, Moore neighborhood, generation, still life, oscillator, spaceship, glider, toroidal boundary, and Turing completeness; corrected cases that called the grid itself a cell."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared both display equations in all locales: the eight-neighbor sum excludes the center cell; the transition function implements birth at N=3 and survival for live cells at N=2 or N=3. Confirmed simultaneous updates and bounded-board qualification."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the Mermaid rule diagram and translated Python example in all locale files. The example reads neighbor counts from the old grid, writes into a copied grid, wraps indices modulo N (toroidal boundaries), then updates the grid. Referenced NumPy random.choice and Matplotlib FuncAnimation documentation."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the four localized external references against Martin Gardner’s 1970 column, the formally verified Game of Life circuits paper, and the NumPy and Matplotlib API references; checked the Japanese Turing article link and local eyecatch file. Removed article self-links."
+        }
+      },
+      "summary": "Clarified the cell-versus-grid definition throughout all locales, identified Conway as the designer and Gardner as the 1970 public introducer, stated simultaneous updates, distinguished the unbounded Turing-complete model from a finite board, and documented the 50×50 toroidal Python example. Removed self-links and aligned citations.",
+      "limitations": [
+        "AI review by Codex; no independent native-speaker or cellular-automata specialist sign-off is claimed.",
+        "Applies only to the exact Japanese source and translation hashes recorded in this evidence file.",
+        "Thai translation is absent and remains unreviewed.",
+        "Build, deployment, and post-publication checks remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/conways-game-of-life/index.es.md": {
+      "source": "post/conways-game-of-life/index.md",
+      "sourceHash": "9a3acedf3bd752f5053e5465f0e9d571456f137d012d8f672b88d19b3ffeccb1",
+      "translationHash": "0d454e9ed260e4de38b113c9460ddb345939f6fb7a384e4e05874fa16c9a2763",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete Japanese source and all 12 extant translations. Aligned the origin and 1970 public introduction, four rules, named patterns, infinite-grid computation claim, and the finite-board distinction."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized use of cell, unbounded two-dimensional grid, Moore neighborhood, generation, still life, oscillator, spaceship, glider, toroidal boundary, and Turing completeness; corrected cases that called the grid itself a cell."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared both display equations in all locales: the eight-neighbor sum excludes the center cell; the transition function implements birth at N=3 and survival for live cells at N=2 or N=3. Confirmed simultaneous updates and bounded-board qualification."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the Mermaid rule diagram and translated Python example in all locale files. The example reads neighbor counts from the old grid, writes into a copied grid, wraps indices modulo N (toroidal boundaries), then updates the grid. Referenced NumPy random.choice and Matplotlib FuncAnimation documentation."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the four localized external references against Martin Gardner’s 1970 column, the formally verified Game of Life circuits paper, and the NumPy and Matplotlib API references; checked the Japanese Turing article link and local eyecatch file. Removed article self-links."
+        }
+      },
+      "summary": "Clarified the cell-versus-grid definition throughout all locales, identified Conway as the designer and Gardner as the 1970 public introducer, stated simultaneous updates, distinguished the unbounded Turing-complete model from a finite board, and documented the 50×50 toroidal Python example. Removed self-links and aligned citations.",
+      "limitations": [
+        "AI review by Codex; no independent native-speaker or cellular-automata specialist sign-off is claimed.",
+        "Applies only to the exact Japanese source and translation hashes recorded in this evidence file.",
+        "Thai translation is absent and remains unreviewed.",
+        "Build, deployment, and post-publication checks remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/conways-game-of-life/index.fr.md": {
+      "source": "post/conways-game-of-life/index.md",
+      "sourceHash": "9a3acedf3bd752f5053e5465f0e9d571456f137d012d8f672b88d19b3ffeccb1",
+      "translationHash": "de3261aecc5fcdca41d2a7e553c7d7466ed44057ed29a0466bc2a1ea9604a7ca",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete Japanese source and all 12 extant translations. Aligned the origin and 1970 public introduction, four rules, named patterns, infinite-grid computation claim, and the finite-board distinction."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized use of cell, unbounded two-dimensional grid, Moore neighborhood, generation, still life, oscillator, spaceship, glider, toroidal boundary, and Turing completeness; corrected cases that called the grid itself a cell."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared both display equations in all locales: the eight-neighbor sum excludes the center cell; the transition function implements birth at N=3 and survival for live cells at N=2 or N=3. Confirmed simultaneous updates and bounded-board qualification."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the Mermaid rule diagram and translated Python example in all locale files. The example reads neighbor counts from the old grid, writes into a copied grid, wraps indices modulo N (toroidal boundaries), then updates the grid. Referenced NumPy random.choice and Matplotlib FuncAnimation documentation."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the four localized external references against Martin Gardner’s 1970 column, the formally verified Game of Life circuits paper, and the NumPy and Matplotlib API references; checked the Japanese Turing article link and local eyecatch file. Removed article self-links."
+        }
+      },
+      "summary": "Clarified the cell-versus-grid definition throughout all locales, identified Conway as the designer and Gardner as the 1970 public introducer, stated simultaneous updates, distinguished the unbounded Turing-complete model from a finite board, and documented the 50×50 toroidal Python example. Removed self-links and aligned citations.",
+      "limitations": [
+        "AI review by Codex; no independent native-speaker or cellular-automata specialist sign-off is claimed.",
+        "Applies only to the exact Japanese source and translation hashes recorded in this evidence file.",
+        "Thai translation is absent and remains unreviewed.",
+        "Build, deployment, and post-publication checks remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/conways-game-of-life/index.hi.md": {
+      "source": "post/conways-game-of-life/index.md",
+      "sourceHash": "9a3acedf3bd752f5053e5465f0e9d571456f137d012d8f672b88d19b3ffeccb1",
+      "translationHash": "4df60b6bb64b93f3ba8719cac50ac282a83d335c1d2f5a22c4b06cf42f962672",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete Japanese source and all 12 extant translations. Aligned the origin and 1970 public introduction, four rules, named patterns, infinite-grid computation claim, and the finite-board distinction."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized use of cell, unbounded two-dimensional grid, Moore neighborhood, generation, still life, oscillator, spaceship, glider, toroidal boundary, and Turing completeness; corrected cases that called the grid itself a cell."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared both display equations in all locales: the eight-neighbor sum excludes the center cell; the transition function implements birth at N=3 and survival for live cells at N=2 or N=3. Confirmed simultaneous updates and bounded-board qualification."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the Mermaid rule diagram and translated Python example in all locale files. The example reads neighbor counts from the old grid, writes into a copied grid, wraps indices modulo N (toroidal boundaries), then updates the grid. Referenced NumPy random.choice and Matplotlib FuncAnimation documentation."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the four localized external references against Martin Gardner’s 1970 column, the formally verified Game of Life circuits paper, and the NumPy and Matplotlib API references; checked the Japanese Turing article link and local eyecatch file. Removed article self-links."
+        }
+      },
+      "summary": "Clarified the cell-versus-grid definition throughout all locales, identified Conway as the designer and Gardner as the 1970 public introducer, stated simultaneous updates, distinguished the unbounded Turing-complete model from a finite board, and documented the 50×50 toroidal Python example. Removed self-links and aligned citations.",
+      "limitations": [
+        "AI review by Codex; no independent native-speaker or cellular-automata specialist sign-off is claimed.",
+        "Applies only to the exact Japanese source and translation hashes recorded in this evidence file.",
+        "Thai translation is absent and remains unreviewed.",
+        "Build, deployment, and post-publication checks remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/conways-game-of-life/index.id.md": {
+      "source": "post/conways-game-of-life/index.md",
+      "sourceHash": "9a3acedf3bd752f5053e5465f0e9d571456f137d012d8f672b88d19b3ffeccb1",
+      "translationHash": "99357f455fe4fc008b144386480e512beac883285d09be391186b0a88467194c",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete Japanese source and all 12 extant translations. Aligned the origin and 1970 public introduction, four rules, named patterns, infinite-grid computation claim, and the finite-board distinction."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized use of cell, unbounded two-dimensional grid, Moore neighborhood, generation, still life, oscillator, spaceship, glider, toroidal boundary, and Turing completeness; corrected cases that called the grid itself a cell."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared both display equations in all locales: the eight-neighbor sum excludes the center cell; the transition function implements birth at N=3 and survival for live cells at N=2 or N=3. Confirmed simultaneous updates and bounded-board qualification."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the Mermaid rule diagram and translated Python example in all locale files. The example reads neighbor counts from the old grid, writes into a copied grid, wraps indices modulo N (toroidal boundaries), then updates the grid. Referenced NumPy random.choice and Matplotlib FuncAnimation documentation."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the four localized external references against Martin Gardner’s 1970 column, the formally verified Game of Life circuits paper, and the NumPy and Matplotlib API references; checked the Japanese Turing article link and local eyecatch file. Removed article self-links."
+        }
+      },
+      "summary": "Clarified the cell-versus-grid definition throughout all locales, identified Conway as the designer and Gardner as the 1970 public introducer, stated simultaneous updates, distinguished the unbounded Turing-complete model from a finite board, and documented the 50×50 toroidal Python example. Removed self-links and aligned citations.",
+      "limitations": [
+        "AI review by Codex; no independent native-speaker or cellular-automata specialist sign-off is claimed.",
+        "Applies only to the exact Japanese source and translation hashes recorded in this evidence file.",
+        "Thai translation is absent and remains unreviewed.",
+        "Build, deployment, and post-publication checks remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/conways-game-of-life/index.ko.md": {
+      "source": "post/conways-game-of-life/index.md",
+      "sourceHash": "9a3acedf3bd752f5053e5465f0e9d571456f137d012d8f672b88d19b3ffeccb1",
+      "translationHash": "67eda7cbfb15e2e2eed79e8bc2fdd5898645f91a15f69d87574bf1d3c65ed449",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete Japanese source and all 12 extant translations. Aligned the origin and 1970 public introduction, four rules, named patterns, infinite-grid computation claim, and the finite-board distinction."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized use of cell, unbounded two-dimensional grid, Moore neighborhood, generation, still life, oscillator, spaceship, glider, toroidal boundary, and Turing completeness; corrected cases that called the grid itself a cell."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared both display equations in all locales: the eight-neighbor sum excludes the center cell; the transition function implements birth at N=3 and survival for live cells at N=2 or N=3. Confirmed simultaneous updates and bounded-board qualification."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the Mermaid rule diagram and translated Python example in all locale files. The example reads neighbor counts from the old grid, writes into a copied grid, wraps indices modulo N (toroidal boundaries), then updates the grid. Referenced NumPy random.choice and Matplotlib FuncAnimation documentation."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the four localized external references against Martin Gardner’s 1970 column, the formally verified Game of Life circuits paper, and the NumPy and Matplotlib API references; checked the Japanese Turing article link and local eyecatch file. Removed article self-links."
+        }
+      },
+      "summary": "Clarified the cell-versus-grid definition throughout all locales, identified Conway as the designer and Gardner as the 1970 public introducer, stated simultaneous updates, distinguished the unbounded Turing-complete model from a finite board, and documented the 50×50 toroidal Python example. Removed self-links and aligned citations.",
+      "limitations": [
+        "AI review by Codex; no independent native-speaker or cellular-automata specialist sign-off is claimed.",
+        "Applies only to the exact Japanese source and translation hashes recorded in this evidence file.",
+        "Thai translation is absent and remains unreviewed.",
+        "Build, deployment, and post-publication checks remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/conways-game-of-life/index.pt.md": {
+      "source": "post/conways-game-of-life/index.md",
+      "sourceHash": "9a3acedf3bd752f5053e5465f0e9d571456f137d012d8f672b88d19b3ffeccb1",
+      "translationHash": "72bb633178f8f2c79440ff7539ebfc7fad3a66d2e559633ad54948100ad16ed5",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete Japanese source and all 12 extant translations. Aligned the origin and 1970 public introduction, four rules, named patterns, infinite-grid computation claim, and the finite-board distinction."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized use of cell, unbounded two-dimensional grid, Moore neighborhood, generation, still life, oscillator, spaceship, glider, toroidal boundary, and Turing completeness; corrected cases that called the grid itself a cell."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared both display equations in all locales: the eight-neighbor sum excludes the center cell; the transition function implements birth at N=3 and survival for live cells at N=2 or N=3. Confirmed simultaneous updates and bounded-board qualification."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the Mermaid rule diagram and translated Python example in all locale files. The example reads neighbor counts from the old grid, writes into a copied grid, wraps indices modulo N (toroidal boundaries), then updates the grid. Referenced NumPy random.choice and Matplotlib FuncAnimation documentation."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the four localized external references against Martin Gardner’s 1970 column, the formally verified Game of Life circuits paper, and the NumPy and Matplotlib API references; checked the Japanese Turing article link and local eyecatch file. Removed article self-links."
+        }
+      },
+      "summary": "Clarified the cell-versus-grid definition throughout all locales, identified Conway as the designer and Gardner as the 1970 public introducer, stated simultaneous updates, distinguished the unbounded Turing-complete model from a finite board, and documented the 50×50 toroidal Python example. Removed self-links and aligned citations.",
+      "limitations": [
+        "AI review by Codex; no independent native-speaker or cellular-automata specialist sign-off is claimed.",
+        "Applies only to the exact Japanese source and translation hashes recorded in this evidence file.",
+        "Thai translation is absent and remains unreviewed.",
+        "Build, deployment, and post-publication checks remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/conways-game-of-life/index.ru.md": {
+      "source": "post/conways-game-of-life/index.md",
+      "sourceHash": "9a3acedf3bd752f5053e5465f0e9d571456f137d012d8f672b88d19b3ffeccb1",
+      "translationHash": "a8b6ec544b5ee26123c062f5d6bebb53fa10c032e09cafadb54e803aa0cab103",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete Japanese source and all 12 extant translations. Aligned the origin and 1970 public introduction, four rules, named patterns, infinite-grid computation claim, and the finite-board distinction."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized use of cell, unbounded two-dimensional grid, Moore neighborhood, generation, still life, oscillator, spaceship, glider, toroidal boundary, and Turing completeness; corrected cases that called the grid itself a cell."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared both display equations in all locales: the eight-neighbor sum excludes the center cell; the transition function implements birth at N=3 and survival for live cells at N=2 or N=3. Confirmed simultaneous updates and bounded-board qualification."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the Mermaid rule diagram and translated Python example in all locale files. The example reads neighbor counts from the old grid, writes into a copied grid, wraps indices modulo N (toroidal boundaries), then updates the grid. Referenced NumPy random.choice and Matplotlib FuncAnimation documentation."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the four localized external references against Martin Gardner’s 1970 column, the formally verified Game of Life circuits paper, and the NumPy and Matplotlib API references; checked the Japanese Turing article link and local eyecatch file. Removed article self-links."
+        }
+      },
+      "summary": "Clarified the cell-versus-grid definition throughout all locales, identified Conway as the designer and Gardner as the 1970 public introducer, stated simultaneous updates, distinguished the unbounded Turing-complete model from a finite board, and documented the 50×50 toroidal Python example. Removed self-links and aligned citations.",
+      "limitations": [
+        "AI review by Codex; no independent native-speaker or cellular-automata specialist sign-off is claimed.",
+        "Applies only to the exact Japanese source and translation hashes recorded in this evidence file.",
+        "Thai translation is absent and remains unreviewed.",
+        "Build, deployment, and post-publication checks remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/conways-game-of-life/index.zh-cn.md": {
+      "source": "post/conways-game-of-life/index.md",
+      "sourceHash": "9a3acedf3bd752f5053e5465f0e9d571456f137d012d8f672b88d19b3ffeccb1",
+      "translationHash": "c89b5aeb3ed4db5cce3ac994f1d1cfea88f1154342b949ee6acb413803fc9835",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete Japanese source and all 12 extant translations. Aligned the origin and 1970 public introduction, four rules, named patterns, infinite-grid computation claim, and the finite-board distinction."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized use of cell, unbounded two-dimensional grid, Moore neighborhood, generation, still life, oscillator, spaceship, glider, toroidal boundary, and Turing completeness; corrected cases that called the grid itself a cell."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared both display equations in all locales: the eight-neighbor sum excludes the center cell; the transition function implements birth at N=3 and survival for live cells at N=2 or N=3. Confirmed simultaneous updates and bounded-board qualification."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the Mermaid rule diagram and translated Python example in all locale files. The example reads neighbor counts from the old grid, writes into a copied grid, wraps indices modulo N (toroidal boundaries), then updates the grid. Referenced NumPy random.choice and Matplotlib FuncAnimation documentation."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the four localized external references against Martin Gardner’s 1970 column, the formally verified Game of Life circuits paper, and the NumPy and Matplotlib API references; checked the Japanese Turing article link and local eyecatch file. Removed article self-links."
+        }
+      },
+      "summary": "Clarified the cell-versus-grid definition throughout all locales, identified Conway as the designer and Gardner as the 1970 public introducer, stated simultaneous updates, distinguished the unbounded Turing-complete model from a finite board, and documented the 50×50 toroidal Python example. Removed self-links and aligned citations.",
+      "limitations": [
+        "AI review by Codex; no independent native-speaker or cellular-automata specialist sign-off is claimed.",
+        "Applies only to the exact Japanese source and translation hashes recorded in this evidence file.",
+        "Thai translation is absent and remains unreviewed.",
+        "Build, deployment, and post-publication checks remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/conways-game-of-life/index.zh-tw.md": {
+      "source": "post/conways-game-of-life/index.md",
+      "sourceHash": "9a3acedf3bd752f5053e5465f0e9d571456f137d012d8f672b88d19b3ffeccb1",
+      "translationHash": "edc289b07717729c5ff480cbb610a24a6d6826593878c7f94df7a0acd421f490",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete Japanese source and all 12 extant translations. Aligned the origin and 1970 public introduction, four rules, named patterns, infinite-grid computation claim, and the finite-board distinction."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized use of cell, unbounded two-dimensional grid, Moore neighborhood, generation, still life, oscillator, spaceship, glider, toroidal boundary, and Turing completeness; corrected cases that called the grid itself a cell."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared both display equations in all locales: the eight-neighbor sum excludes the center cell; the transition function implements birth at N=3 and survival for live cells at N=2 or N=3. Confirmed simultaneous updates and bounded-board qualification."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the Mermaid rule diagram and translated Python example in all locale files. The example reads neighbor counts from the old grid, writes into a copied grid, wraps indices modulo N (toroidal boundaries), then updates the grid. Referenced NumPy random.choice and Matplotlib FuncAnimation documentation."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the four localized external references against Martin Gardner’s 1970 column, the formally verified Game of Life circuits paper, and the NumPy and Matplotlib API references; checked the Japanese Turing article link and local eyecatch file. Removed article self-links."
+        }
+      },
+      "summary": "Clarified the cell-versus-grid definition throughout all locales, identified Conway as the designer and Gardner as the 1970 public introducer, stated simultaneous updates, distinguished the unbounded Turing-complete model from a finite board, and documented the 50×50 toroidal Python example. Removed self-links and aligned citations.",
+      "limitations": [
+        "AI review by Codex; no independent native-speaker or cellular-automata specialist sign-off is claimed.",
+        "Applies only to the exact Japanese source and translation hashes recorded in this evidence file.",
+        "Thai translation is absent and remains unreviewed.",
+        "Build, deployment, and post-publication checks remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    }
+  },
+  "build": {
+    "date": "2026-12-16",
+    "reviewer": "Codex (AI)",
+    "reviewKind": "ai",
+    "command": "hugo --contentDir <temporary content directory containing these five reviewed article bundles> --destination <temporary output> --minify --disableKinds home,section,taxonomy,term,RSS,sitemap,robotsTXT",
+    "hugoVersion": "0.139.0 extended windows/amd64",
+    "result": "success",
+    "generatedLocalizedArticlePages": 13,
+    "staticHtmlChecks": "All localized routes passed language and canonical checks, unique hreflang links with local targets, image alt attributes, duplicate-ID checks, and replacement-character checks.",
+    "evidence": "docs/translation-review/post/conways-game-of-life/render-2026-12-16.json",
+    "limitations": [
+      "Build contained five isolated article bundles; not a full production-site build.",
+      "No browser, assistive-technology, deployed-page, or post-publication review was performed."
+    ]
+  },
+  "source": {
+    "file": "post/conways-game-of-life/index.md",
+    "sha256": "9a3acedf3bd752f5053e5465f0e9d571456f137d012d8f672b88d19b3ffeccb1"
+  }
+}

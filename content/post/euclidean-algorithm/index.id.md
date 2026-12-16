@@ -1,30 +1,32 @@
 ---
-title: "Algoritma Euclidean: Perhitungan GCD Cepat dan Algoritma Tertua Umat Manusia dari Zaman Kuno"
-date: "2026-09-24T19:44:38+09:00"
+title: "Algoritma Euclidean: cara efisien menghitung FPB"
 description: "Panduan komprehensif tentang Algoritma Euclidean untuk menghitung Faktor Persekutuan Terbesar (FPB), mencakup mekanika, implementasi, kompleksitas, teorema Lamé, Algoritma Euclidean Diperluas, dan aplikasinya dalam kriptografi RSA."
 slug: "euclidean-algorithm"
 date: 2026-09-20T15:00:00+09:00
+lastmod: 2026-12-13T00:00:00+09:00
 image: "eyecatch.jpg"
 categories: ["mathematics"]
 tags: ["algorithm", "math", "python", "cpp", "gcd", "cryptography"]
 ---
 
-# Apa itu [Algoritma Euclidean](https://kenji.blog/id/p/euclidean-algorithm/)?
+# Apa itu Algoritma Euclidean?
 
-**[Algoritma Euclidean](https://kenji.blog/id/p/euclidean-algorithm/)** (Euclidean algorithm) adalah metode yang efisien untuk menghitung Faktor Persekutuan Terbesar (FPB) dari dua bilangan asli (atau bilangan bulat). Dijelaskan sekitar tahun 300 SM oleh matematikawan Yunani kuno [Euclid](https://kenji.blog/id/p/euclid/) dalam Buku VII dari risalah matematikanya "Elements", ini secara luas dikenal sebagai salah satu "algoritma tertua umat manusia."
+Algoritma Euclidean adalah metode iteratif untuk mencari Faktor Persekutuan Terbesar (FPB) dari dua bilangan bulat nonnegatif, dengan mengecualikan pasangan (0, 0). Proposisi 1–2 Buku VII *Elements* menjelaskan prosedur berulang untuk mencari ukuran bersama. Bentuk modern dengan hasil bagi dan sisa menyatakan gagasan dasar yang sama, tetapi asal-usul tepat metode ini dan apakah Euclid yang menciptakannya tidak diketahui dengan pasti. Lihat [Proposisi 2 Buku VII](https://www.claymath.org/library/historical/euclid/files/elem.7.2.html).
 
-Cara paling naif untuk menemukan FPB adalah dengan menemukan faktorisasi prima dari kedua bilangan dan mengalikan faktor prima persekutuannya. Namun, seiring bertambahnya bilangan, kompleksitas komputasi dari faktorisasi prima itu sendiri menjadi sangat besar, sehingga sulit untuk dipecahkan dalam kerangka waktu yang realistis. Di sisi lain, dengan menggunakan **[Algoritma Euclidean](https://kenji.blog/id/p/euclidean-algorithm/)** , dimungkinkan untuk menghitung FPB dengan sangat cepat, bahkan untuk bilangan masif yang mencakup ribuan digit.
+Metode ini mengulang pembagian dan pengambilan sisa; faktorisasi prima kedua bilangan tidak diperlukan. FPB bilangan bulat besar pun dapat dihitung secara efisien. Jumlah langkahnya tumbuh secara logaritmik terhadap nilai masukan; ini menghitung langkah pembagian, bukan biaya setiap pembagian bilangan berpresisi arbitrer.
 
 ## Teorema Dasar dan Mekanika
 
 Misalkan $\gcd(a, b)$ menyatakan faktor persekutuan terbesar dari dua bilangan asli $a$ dan $b$ (di mana $a \ge b$).
-[Algoritma Euclidean](https://kenji.blog/id/p/euclidean-algorithm/) didasarkan pada teorema sederhana berikut:
+Algoritma Euclidean didasarkan pada teorema sederhana berikut:
 
 $$
 a = bq + r \implies \gcd(a, b) = \gcd(b, r)
 $$
 
-Dengan kata lain, ini memanfaatkan properti: "Ketika $a$ dibagi $b$ , dengan hasil bagi $q$ dan sisa $r$ , FPB dari $a$ e $b$ sama dengan FPB dari $b$ dan $r$ ."
+Dengan kata lain, ini memanfaatkan properti: "Ketika $a$ dibagi $b$ , dengan hasil bagi $q$ dan sisa $r$ , FPB dari $a$ dan $b$ sama dengan FPB dari $b$ dan $r$ ."
+
+Pada rumus ini, anggap $a\ge b>0$, dengan $q$ sebagai hasil bagi dan sisa $r$ memenuhi $0\le r<b$. Jika $b=0$, algoritma berhenti dan mengembalikan $a$.
 
 ### Bukti Teorema
 
@@ -40,7 +42,7 @@ Mengapa $\gcd(a, b) = \gcd(b, r)$ berlaku? Mari kita buktikan secara singkat.
 
 ## Diagram Alir Algoritma
 
-Dengan memanfaatkan properti ini, algoritma [Euclide](https://kenji.blog/id/p/euclid/)an berulang kali melakukan pembagian hingga sisanya mencapai $0$ .
+Dengan memanfaatkan properti ini, algoritma Euclidean berulang kali melakukan pembagian hingga sisanya mencapai $0$ .
 
 ```mermaid
 flowchart TD
@@ -67,6 +69,8 @@ Pembagi terakhir yang tersisa, $21$ , adalah faktor persekutuan terbesar dari $1
 
 Dalam Python, ada metode yang menggunakan fungsi rekursif dan metode yang menggunakan perulangan `while` . Metode perulangan lebih cepat karena tidak ada overhead dari pemanggilan fungsi.
 
+Versi rekursif berguna untuk belajar, tetapi Python membatasi kedalaman rekursi; gunakan versi perulangan untuk masukan yang sangat besar.
+
 ```python
 def gcd_loop(a: int, b: int) -> int:
     """
@@ -89,7 +93,7 @@ print(gcd_loop(1071, 1029))  # Output: 21
 
 ### Implementasi dalam C++
 
-Dalam C++17 dan versi lebih baru, `std::gcd` distandarisasi di header `<numeric>` , tetapi jika Anda mengimplementasikannya sendiri, akan terlihat seperti ini:
+Dalam C++17 dan versi lebih baru, `std::gcd` distandarisasi di header `<numeric>` , tetapi jika Anda mengimplementasikannya sendiri, akan terlihat seperti ini: [cppreference](https://en.cppreference.com/w/cpp/numeric/gcd).
 
 ```cpp
 #include <iostream>
@@ -110,24 +114,28 @@ int main() {
 
 ## Kompleksitas Waktu dan Teorema [Lamé](https://kenji.blog/id/p/lame/)
 
-Seberapa cepat algoritma [Euclide](https://kenji.blog/id/p/euclid/)an? Mengenai kompleksitas komputasinya, **teorema Lamé** (Lamé's theorem), yang dibuktikan oleh matematikawan Prancis [Gabriel Lamé](https://kenji.blog/id/p/lame/) pada tahun 1844, sangat terkenal.
+Seberapa cepat algoritma Euclidean? Mengenai kompleksitas komputasinya, **teorema Lamé** (Lamé's theorem), yang dibuktikan oleh matematikawan Prancis [Gabriel Lamé](https://kenji.blog/id/p/lame/) pada tahun 1844, sangat terkenal.
 
 > **Teorema [Lamé](https://kenji.blog/id/p/lame/)**
-> Jumlah langkah pembagian yang diperlukan untuk menerapkan algoritma [Euclide](https://kenji.blog/id/p/euclid/)an ke dua bilangan asli $a, b$ ($a > b$) paling banyak $5$ kali jumlah digit representasi desimal dari $b$ .
+> Jumlah langkah pembagian yang diperlukan untuk menerapkan algoritma Euclidean ke dua bilangan asli $a, b$ ($a > b$) paling banyak $5$ kali jumlah digit representasi desimal dari $b$ . [Statement](https://mathworld.wolfram.com/LamesTheorem.html).
 
-Sebagai hasil, kompleksitas waktu algoritma adalah $O(\log(\min(a, b)))$ .
+Sebagai hasil, kompleksitas waktu algoritma adalah [$O(\log(\min(a, b)))$](https://kenji.blog/id/p/time-space-complexity-big-o-notation-examples/) .
+
+Batas logaritmik ini mengasumsikan kedua masukan positif. Jika salah satu masukan nol, perulangan berhenti dalam paling banyak satu iterasi.
+
+Ini adalah batas jumlah pembagian; pada bilangan berpresisi arbitrer, biaya setiap pembagian juga bertambah seiring panjang masukan.
 
 Skenario terburuk (di mana jumlah pembagian dimaksimalkan) terjadi ketika dua bilangan berurutan dari deret [Fibonacci](https://kenji.blog/id/p/fibonacci/) disediakan. Misalnya, dalam proses mencari FPB dari $F_{n+2}$ dan $F_{n+1}$ , hasil baginya selalu $1$ , secara kontinu bertransisi ke bilangan [Fibonacci](https://kenji.blog/id/p/fibonacci/) yang lebih kecil.
 
-## [Algoritma Euclidean](https://kenji.blog/id/p/euclidean-algorithm/) Diperluas
+## Algoritma Euclidean Diperluas
 
-Perluasan algoritma untuk menemukan bilangan bulat $x, y$ yang memenuhi identitas Bézout (Bézout's identity) berikut, selain mencari faktor persekutuan terbesar, disebut **[Algoritma Euclidean](https://kenji.blog/id/p/euclidean-algorithm/) Diperluas** (Extended [Euclide](https://kenji.blog/id/p/euclid/)an algorithm).
+Perluasan algoritma untuk menemukan bilangan bulat $x, y$ yang memenuhi identitas Bézout (Bézout's identity) berikut, selain mencari faktor persekutuan terbesar, disebut **Algoritma Euclidean Diperluas** (Extended Euclidean algorithm).
 
 $$
 ax + by = \gcd(a, b)
 $$
 
-### Implementasi [Algoritma Euclidean](https://kenji.blog/id/p/euclidean-algorithm/) Diperluas
+### Implementasi Algoritma Euclidean Diperluas
 
 Dalam proses pengembalian dari pemanggilan rekursif, kita mundur untuk menghitung koefisien $x$ dan $y$ .
 
@@ -153,10 +161,12 @@ print(f"gcd: {g}, x: {x}, y: {y}")
 
 ## Aplikasi dalam Masyarakat Modern (Kriptografi [RSA](https://kenji.blog/id/p/modern-cryptography-public-key-hash-signature/), dll.)
 
-[Algoritma Euclidean](https://kenji.blog/id/p/euclidean-algorithm/) Diperluas bukan sekadar teka-teki matematika, melainkan teknologi esensial yang mendukung masyarakat internet modern.
-Contoh utamanya adalah **kriptografi [RSA](https://kenji.blog/id/p/modern-cryptography-public-key-hash-signature/)** . Dalam proses pembuatan kunci enkripsi RSA, perlu ditemukan kunci privat $d$ (invers modular) yang memenuhi $e d \equiv 1 \pmod{\phi(N)}$ untuk suatu bilangan $e$ dan fungsi totient Euler $\phi(N)$ .
-Karena ini dapat disusun ulang ke dalam bentuk $ed + k\phi(N) = 1$ , kita dapat menggunakan [Algoritma Euclidean](https://kenji.blog/id/p/euclidean-algorithm/) Diperluas untuk menghitung $d$ pada kecepatan yang sangat tinggi.
+Algoritma Euclidean Diperluas bukan sekadar teka-teki matematika, melainkan teknologi esensial yang mendukung masyarakat internet modern.
+Contoh utamanya adalah **kriptografi [RSA](https://kenji.blog/id/p/modern-cryptography-public-key-hash-signature/)** . Dalam proses pembuatan kunci enkripsi RSA, perlu ditemukan kunci privat $d$ (invers modular) yang memenuhi $e d \equiv 1 \pmod{\phi(N)}$ untuk suatu bilangan $e$ dan [fungsi totient Euler](https://kenji.blog/id/p/euler/) $\phi(N)$ .
+
+Dalam pembuatan kunci RSA, $e$ dipilih agar $\gcd(e, \phi(N))=1$; syarat ini menjamin bahwa invers modular $d$ ada.
+Karena ini dapat disusun ulang ke dalam bentuk $ed + k\phi(N) = 1$ , kita dapat menggunakan Algoritma Euclidean Diperluas untuk menghitung $d$ pada kecepatan yang sangat tinggi.
 
 ## Kesimpulan
 
-Meskipun ditemukan sejak lama di era SM, algoritma [Euclide](https://kenji.blog/id/p/euclid/)an terus menopang landasan ilmu komputer modern karena logikanya yang efisien dan efisiensi komputasi yang tinggi. Meskipun seringkali merupakan topik pertama yang dijumpai saat mempelajari algoritma, ia dikemas dengan keindahan matematika dan kepraktisan di balik layar.
+Buku VII *Elements* memuat prosedur kuno untuk mencari ukuran bersama yang berkaitan dengan metode ini. Saat ini, algoritma tersebut tetap menjadi cara praktis untuk menghitung FPB; versi perluasannya juga membantu mencari invers modular yang digunakan dalam RSA.

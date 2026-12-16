@@ -39,6 +39,8 @@ $$
 
 Les éléments diagonaux de $D$ sont les **valeurs propres** $\lambda_i$, et les colonnes de $P$ sont les **vecteurs propres** $\mathbf{v}_i$.
 
+Une condition nécessaire et suffisante est que $A$ possède $n$ vecteurs propres linéairement indépendants sur le corps considéré.
+
 ## Exemple de calcul concret
 
 ### Exemple de matrice 3x3
@@ -54,8 +56,13 @@ A = \begin{pmatrix}
 $$
 
 **Étape 1 : Valeurs propres**
-L'équation caractéristique $\det(A - \lambda I) = 0$ donne :
-$\lambda = 2$ (multiplicité 2) et $\lambda = 9$.
+L'équation caractéristique est :
+
+$$
+\det\begin{pmatrix}4-\lambda&-1&6\\2&1-\lambda&6\\2&-1&8-\lambda\end{pmatrix}=-(\lambda-2)^2(\lambda-9)=0
+$$
+
+Les valeurs propres sont donc $\lambda=2$ (multiplicité algébrique 2) et $\lambda=9$.
 
 **Étape 2 : Vecteurs propres**
 Pour $\lambda = 2$ :
@@ -81,7 +88,7 @@ $$
 ## Pourquoi certaines matrices ne sont-elles pas diagonalisables ?
 
 La condition est d'avoir $n$ vecteurs propres linéairement indépendants.
-Nous avons la **multiplicité algébrique** et la **multiplicité géométrique**.
+La **multiplicité algébrique** est l'ordre d'une valeur propre comme racine du polynôme caractéristique. La **multiplicité géométrique** est la dimension de l'espace propre correspondant.
 
 $$
 1 \leq \text{Multiplicité géométrique} \leq \text{Multiplicité algébrique}
@@ -96,9 +103,15 @@ B = \begin{pmatrix} 1 & 1 \\ 0 & 1 \end{pmatrix}
 $$
 La valeur propre est $\lambda = 1$ (multiplicité algébrique 2), mais l'espace propre est engendré par $\begin{pmatrix} 1 \\ 0 \end{pmatrix}$, donc la multiplicité géométrique est 1.
 
+En effet, $(B-I)\mathbf{x}=\mathbf{0}$ impose $x_2=0$ :
+
+$$
+(B-I)\mathbf{x}=\begin{pmatrix}0&1\\0&0\end{pmatrix}\begin{pmatrix}x_1\\x_2\end{pmatrix}=\begin{pmatrix}0\\0\end{pmatrix}
+$$
+
 ## La forme de Jordan
 
-La **réduite de Jordan** transforme les matrices non diagonalisables en une forme très simple.
+Sur les complexes (ou lorsque le polynôme caractéristique se scinde en facteurs linéaires sur le corps de base), la **forme de Jordan** donne une forme standard semblable à toute matrice, y compris celles qui ne sont pas diagonalisables.
 
 ### Blocs de Jordan
 
@@ -120,10 +133,34 @@ $$
 (A - \lambda I)^k \mathbf{v} = \mathbf{0} \quad \text{et} \quad (A - \lambda I)^{k-1} \mathbf{v} \neq \mathbf{0}
 $$
 
+Dans une chaîne de Jordan, ils vérifient aussi :
+
+$$
+(A-\lambda I)\mathbf{v}_k=\mathbf{v}_{k-1},\quad (A-\lambda I)\mathbf{v}_{k-1}=\mathbf{v}_{k-2},\quad \dots,\quad (A-\lambda I)\mathbf{v}_2=\mathbf{v}_1
+$$
+
+Ici, $\mathbf{v}_1$ est un vecteur propre ordinaire.
+
+## Exemple de construction de la forme de Jordan
+
+Pour $B$, prenons $\mathbf{v}_1=(1,0)^T$. Un vecteur propre généralisé $\mathbf{v}_2$ satisfait $(B-I)\mathbf{v}_2=\mathbf{v}_1$ :
+
+$$
+\begin{pmatrix}0&1\\0&0\end{pmatrix}\begin{pmatrix}x\\y\end{pmatrix}=\begin{pmatrix}1\\0\end{pmatrix}
+$$
+
+On obtient $y=1$ et $x$ est libre. En choisissant $x=0$, $\mathbf{v}_2=(0,1)^T$. Pour $P=(\mathbf{v}_1\ \mathbf{v}_2)=I$, on a $P^{-1}BP=B$ : $B$ est déjà un unique bloc de Jordan.
+
 ## Applications : Équations différentielles et exponentielle de matrice
 
-### L'exponentielle $e^{At}$
-La solution de $\frac{d\mathbf{x}}{dt} = A \mathbf{x}$ est $\mathbf{x}(t) = e^{At} \mathbf{x}(0)$.
+### Définition de l'exponentielle matricielle $e^{At}$
+La solution de $\frac{d\mathbf{x}}{dt}=A\mathbf{x}$ est $\mathbf{x}(t)=e^{At}\mathbf{x}(0)$, où l'exponentielle matricielle est définie par la série de Taylor :
+
+$$
+e^{At}=I+At+\frac{1}{2!}(At)^2+\frac{1}{3!}(At)^3+\cdots
+$$
+
+### Calcul avec la forme de Jordan
 Si $A = PDP^{-1}$, alors :
 $$
 e^{At} = P e^{Dt} P^{-1}
@@ -143,32 +180,57 @@ Cela explique les termes résonants $te^{\lambda t}$ en physique.
 
 ## [Théorème de Cayley-Hamilton](https://kenji.blog/fr/p/cayley-hamilton-theorem/) et polynôme minimal
 
-Toute matrice $A$ annule son polynôme caractéristique $p(A) = 0$ (**[Théorème de Cayley-Hamilton](https://kenji.blog/fr/p/cayley-hamilton-theorem/)**).
-Le **polynôme minimal** $m(\lambda)$ est celui de plus bas degré tel que $m(A) = 0$. Si ses racines sont simples, la matrice est diagonalisable.
+Toute matrice $n\times n$ $A$ annule son polynôme caractéristique $p(\lambda)=\det(\lambda I-A)$ : $p(A)=0$ (matrice nulle). C'est le **[théorème de Cayley-Hamilton](https://kenji.blog/fr/p/cayley-hamilton-theorem/)**.
+
+Le **polynôme minimal** $m(\lambda)$ est le polynôme unitaire de plus bas degré tel que $m(A)=0$. Lorsque le polynôme caractéristique se scinde sur le corps de base, $A$ est diagonalisable si et seulement si $m$ est un produit de facteurs linéaires distincts. Dans la forme de Jordan, l'exposant de $(\lambda-\lambda_i)$ dans $m$ égale la taille du plus grand bloc associé à $\lambda_i$.
 
 ## Différence avec la décomposition en valeurs singulières (SVD)
 
-La [SVD](/fr/p/singular-value-decomposition/) s'applique à toute matrice $m \times n$ : $A = U \Sigma V^*$ (avec matrices orthogonales). La diagonalisation est réservée aux matrices carrées pour les itérations.
+La diagonalisation $A=PDP^{-1}$ s'applique aux matrices carrées et aide à calculer les puissances ou les exponentielles de matrices. La [SVD](/fr/p/singular-value-decomposition/) $A=U\Sigma V^*$ s'applique à toute matrice $m\times n$. Sur les complexes, $U$ et $V$ sont unitaires et $\Sigma$ est rectangulaire, avec les valeurs singulières non négatives sur sa diagonale ; pour une matrice réelle, les facteurs sont orthogonaux et $V^*=V^T$. La SVD combine changements de base unitaires (orthogonaux dans le cas réel) et mise à l'échelle, et sert notamment à la compression et au calcul de pseudo-inverses.
 
 ```mermaid
 graph LR
     A["Matrice quelconque $A$"] -->|"SVD"| B["$U \Sigma V^*$"]
-    B -->|"Toujours décomposable (orthogonale)"| C["Compression de données"]
+    B -->|"Unitaire sur C ; orthogonale sur R"| C["Compression de données"]
     D["Matrice carrée $A$"] -->|"Diagonalisation"| E["$P D P^{-1}$"]
     E -->|"Idéal pour l'itération"| F["Systèmes dynamiques"]
 ```
 
-## Mécanique quantique et théorie du contrôle
+## Applications aux systèmes dynamiques et aux [chaînes de Markov](https://kenji.blog/fr/p/markov-chain/)
 
-En mécanique quantique, diagonaliser le Hamiltonien donne les états propres d'énergie. En théorie du contrôle, cela permet de découpler les modes pour analyser la **contrôlabilité** et l'**observabilité**.
+Pour un système discret $\mathbf{x}_{k+1}=A\mathbf{x}_k$, l'état après $k$ étapes est $\mathbf{x}_k=A^k\mathbf{x}_0$. Si $A=PDP^{-1}$ est diagonalisable, alors :
+
+$$
+A^k=PD^kP^{-1}
+$$
+
+On calcule $D^k$ en élevant chaque valeur propre à la puissance $k$. Les modules des valeurs propres et les multiplicités de celles situées sur le cercle unité aident à analyser le comportement à long terme. Dans des processus stochastiques comme PageRank, l'analyse des valeurs propres et l'itération peuvent être utiles, mais une implémentation n'a pas forcément besoin de diagonaliser la matrice.
+
+## Sens de la diagonalisation en mécanique quantique
+
+Les observables physiques sont représentées par des matrices hermitiennes, qui ont des valeurs propres réelles et se diagonalisent par une matrice unitaire. Diagonaliser le Hamiltonien revient à trouver les états propres d'énergie du système.
+
+## Contrôlabilité et observabilité en automatique moderne
+
+Un système linéaire invariant dans le temps (LTI) s'écrit dans l'espace d'état :
+
+$$
+\frac{d\mathbf{x}}{dt}=A\mathbf{x}+B\mathbf{u}
+$$
+$$
+\mathbf{y}=C\mathbf{x}+D\mathbf{u}
+$$
+
+Si $A$ est diagonalisable, un changement de base exprime le système en modes indépendants. Pour un système défectif en forme de Jordan, les couplages au sein de chaque chaîne de Jordan subsistent. Cette représentation aide à étudier quelles entrées affectent chaque mode (**contrôlabilité**) et quels modes sont observables dans la sortie (**observabilité**).
 
 ## Programmation
 
-Exemple en Python :
+Exemple Python de calcul des valeurs propres et de la forme de Schur complexe d'une matrice réelle :
 ```python
 import numpy as np
 from scipy.linalg import schur, eigvals
 
+# Matrice réelle 4x4
 A = np.array([[5, 4, 2, 1],
               [0, 1, -1, -1],
               [-1, -1, 3, 0],
@@ -179,6 +241,8 @@ eigenvalues = eigvals(A)
 print("Valeurs propres:", eigenvalues)
 
 # Décomposition de Schur
+# En forme de Schur complexe, Z est unitaire et T triangulaire supérieure.
+# En calcul numérique, Schur est souvent préféré au calcul de la forme de Jordan.
 T, Z = schur(A, output='complex')
 print("Matrice triangulaire T :")
 print(np.round(T, 4))

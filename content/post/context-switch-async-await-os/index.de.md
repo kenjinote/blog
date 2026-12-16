@@ -10,19 +10,19 @@ image: eyecatch.jpg
 
 In der modernen Softwareentwicklung sind Leistung und Skalierbarkeit zwei untrennbare, wichtige Themen. Insbesondere bei Systemen mit hohem Web-Traffic oder Echtzeitkommunikation entscheidet die Frage „Wie effizient können Anfragen verarbeitet werden?“ über Leben und Tod des Systems.
 
-Um diesem Problem zu begegnen, bieten viele moderne Programmiersprachen Konstrukte für die asynchrone Verarbeitung wie `async` / `await` an. Aber warum ist asynchrone Verarbeitung überhaupt notwendig? Warum stößt das herkömmliche, einfache Modell, bei dem „ein Thread pro Anfrage zugewiesen wird“, an seine Grenzen?
+Eine Möglichkeit, diesem Problem zu begegnen, ist die Verwendung von Konstrukten für asynchrone Verarbeitung wie `async` / `await`, die viele moderne Sprachen anbieten. Ein Thread pro Verbindung kann in manchen Fällen sinnvoll sein. Mit zunehmender Zahl von Verbindungen und Wartezeiten können die Ressourcen für Threads und Speicher jedoch zum Problem werden; dann sind andere Nebenläufigkeitsmodelle nützlich.
 
 Die Antwort liegt tief in der Funktionsweise und den Kosten des „Kontextwechsels“ auf Kernel-Ebene des OS (Betriebssystems) sowie in den Einschränkungen der Hardware-Architektur verwurzelt. In diesem Artikel tauchen wir tief in die Mechanismen der Prozess- und Thread-Verwaltung des Betriebssystems ein, über die Hardwarekosten von Kontextwechseln, das C10K-Problem, ereignisgesteuerte Architekturen (epoll/kqueue) bis hin zu Coroutinen im User-Space und der Funktionsweise von `async/await`.
 
 ## 1. Grundlagen der Prozess- und Thread-Verwaltung des Betriebssystems
 
 ### 1.1 Was ist ein Prozess?
-Ein Prozess ist die Instanz eines in Ausführung befindlichen Programms und die grundlegende Einheit, der das Betriebssystem Ressourcen zuweist. Ein Prozess verfügt über einen unabhängigen Speicherbereich (virtuellen Adressraum) und ist von anderen Prozessen isoliert. Zur Verwaltung der Prozesse hält das Betriebssystem eine Datenstruktur namens **PCB (Process Control Block)** im Kernel-Space (Kernelraum) bereit. Der PCB speichert Informationen wie die Prozess-ID, den Zustand der Register, Speicherverwaltungsinformationen (z. B. Zeiger auf die Seitentabelle) und geöffnete Dateideskriptoren.
+Ein Prozess ist eine Einheit des Betriebssystems zur Verwaltung eines laufenden Programms, seiner Ressourcen und seines Ausführungszustands. Viele Betriebssysteme weisen jedem Prozess einen virtuellen Adressraum zu; über Mechanismen wie Shared Memory können Prozesse dennoch Bereiche gemeinsam nutzen. Interne Strukturen und Bezeichnungen sind implementierungsabhängig. Der PCB ist ein konzeptionelles Modell; es ist nicht immer korrekt, einem Prozess einen einzigen Satz von Registerzuständen zuzuschreiben. Unter Linux werden ausführbare Prozesse und Threads hauptsächlich als Tasks verwaltet, beispielsweise mithilfe von `task_struct`.
 
 ### 1.2 Die Einführung und Gewichtsreduzierung von Threads
-In frühen Betriebssystemen mussten zur parallelen Verarbeitung mehrere Prozesse erzeugt (`fork`) werden. Da Prozesse jedoch über vollständig isolierte Speicherbereiche verfügen, gab es das Problem der hohen Erzeugungskosten und des Overheads bei der Interprozesskommunikation (IPC).
+Threads ermöglichen mehrere Ausführungsabläufe innerhalb eines Prozesses. Manche Betriebssysteme verwenden `fork`, um Prozesse zu erzeugen, doch Nebenläufigkeit war nicht immer ausschließlich auf Prozesse angewiesen. Die relativen Kosten für Erzeugung und Wechsel zwischen Prozessen und Threads hängen vom Betriebssystem, der Implementierung und der Arbeitslast ab.
 
-Hier kamen **Threads** ins Spiel. Threads werden auch als „Lightweight Processes“ (leichtgewichtige Prozesse) bezeichnet und teilen sich den Speicherbereich (Heap, Datensegment, Codesegment) mit anderen Threads innerhalb desselben Prozesses. Jeder Thread hat jedoch seinen eigenen Ausführungskontext, d. h. einen **Thread-spezifischen Stack** und einen **Registersatz (wie z.B. den Programmzähler)**. Die Verwaltungsinformationen für Threads werden als **TCB (Thread Control Block)** im Kernel gespeichert.
+Threads desselben Prozesses teilen normalerweise den virtuellen Adressraum und Bereiche wie den Heap. Jeder Thread hat einen eigenen Stack und Ausführungszustand, einschließlich Instruktionsposition und Registern. Wie ein Betriebssystem Threads darstellt und verwaltet, hängt von der Implementierung ab; TCB ist ein konzeptioneller Begriff und nicht der universelle Name einer Kernelstruktur.
 
 ```mermaid
 graph TD
@@ -43,19 +43,18 @@ Durch die gemeinsame Nutzung des Speichers wurden die Kosten für die Thread-Erz
 
 In Multitasking-Betriebssystemen werden die auszuführenden Threads im Zeitmultiplexverfahren (Time Slicing) extrem schnell gewechselt, um den Anschein zu erwecken, dass mehrere Threads auf einer begrenzten Anzahl von CPU-Kernen gleichzeitig ausgeführt werden. Darüber hinaus führt das Betriebssystem auch dann einen Wechsel durch und überlässt die CPU einem anderen Thread, wenn ein Thread darauf wartet (blockiert), dass Festplatten-I/O-Operationen oder Netzwerkkommunikationen abgeschlossen werden. Dieser Umschaltvorgang wird als **Kontextwechsel (Context Switch)** bezeichnet.
 
-Kontextwechsel sind keineswegs kostenlos. Der Preis dafür geht über den bloßen Software-Overhead hinaus und hat massive Auswirkungen auf die Cache-Architektur der Hardware.
+Kontextwechsel verursachen Kosten, deren Höhe von CPU, Betriebssystem und Arbeitslast abhängt. Neben dem Sichern und Wiederherstellen des Zustands beeinflussen auch Scheduling, Synchronisierung und Cache-Lokalität die gemessenen Kosten.
 
 ### 2.1 Sichern und Wiederherstellen von Registern und Zuständen
-Wenn ein Kontextwechsel auftritt, speichert (sichert) die CPU den aktuellen Registerstatus des ausgeführten Threads (Programmzähler, Stackpointer, allgemeine Register usw.) im TCB des Threads oder im Kernel-Stack. Anschließend lädt (stellt wieder her) sie den Registerstatus aus dem TCB des nächsten auszuführenden Threads. Allein dies kostet zig bis Hunderte von Taktzyklen.
+Beim Wechsel eines Threads bewahrt der Kernel den für die Fortsetzung der unterbrochenen Ausführung nötigen Prozessorzustand und stellt den Zustand des nächsten Threads wieder her. Welche Zustände wie gespeichert werden, hängt von CPU, Betriebssystem und Wechselart ab; die Kosten lassen sich daher nicht mit einer festen Zahl von Taktzyklen angeben. Auch Kernel-Ein- und -Austritt, Scheduling, Synchronisierung und Cache-Lokalität beeinflussen die Messwerte.
 
-### 2.2 Flushen des TLB (Translation Lookaside Buffer)
-Bei Kontextwechseln zwischen Prozessen fallen noch weitaus höhere Kosten an. Dabei handelt es sich um das **Leeren (Flushen) des TLB**. Der TLB ist ein ultraschneller Cache in der CPU, der die Ergebnisse der Adressübersetzung von virtuellen in physische Adressen zwischenspeichert.
-Wenn der Prozess wechselt, ändert sich der virtuelle Adressraum, wodurch die TLB-Einträge des vorherigen Prozesses ungültig werden. Aus diesem Grund muss das Betriebssystem den TLB flushen (leeren), und direkt nach der Wiederaufnahme der Ausführung des neuen Prozesses muss für die Adressübersetzung jedes Mal die Seitentabelle im Speicher herangezogen werden (Page Walk), was zu einem gravierenden Leistungsabfall führt.
+### 2.2 Verwaltung des TLB (Translation Lookaside Buffer)
+Der TLB speichert Übersetzungen virtueller Adressen zwischen. Beim Wechsel in einen anderen Adressraum muss der TLB verwaltet werden, aber nicht unbedingt werden jedes Mal alle Einträge gelöscht. Hardwarefunktionen wie PCID und Optimierungen des Betriebssystems können Einträge zur Wiederverwendung markieren oder nur ausgewählte Bereiche invalidieren. Bei einem TLB-Miss kann ein Seitentabellenlauf nötig sein; nach einem Prozesswechsel benötigt jedoch nicht jede Adressübersetzung einen solchen Lauf.
 
-### 2.3 Verschmutzung und Invalidierung der CPU-Caches (L1/L2/L3)
-Auch bei Kontextwechseln zwischen Threads (sogar innerhalb desselben Prozesses) kommt es zur **Cache-Verschmutzung (Cache Pollution)**. Der neu eingeplante Thread verdrängt die vom vorherigen Thread im Cache hinterlassenen Daten und beginnt, seine eigenen Daten in den Cache zu laden. Dies führt zu häufigen Cache-Misses (Cache-Fehlgriffen) und einer Erhöhung der Latenz bei Speicherzugriffen.
+### 2.3 CPU-Cache und Datenlokalität
+Ein Threadwechsel invalidiert den CPU-Cache nicht automatisch. Verwendet der nächste Thread andere Daten, können jedoch Konkurrenz um die Cache-Kapazität oder schlechtere Lokalität zu mehr Cache-Misses führen. Die Auswirkungen hängen von CPU, Thread-Platzierung, Datensätzen und Arbeitslast ab.
 
-Der größte Preis eines Kontextwechsels liegt also nicht in der „Zeit, die für das Sichern und Wiederherstellen aufgewendet wird“, sondern in den „indirekten Leistungseinbußen, die durch das Zurücksetzen von Pipeline-Optimierungsmechanismen wie CPU-Caches und TLBs entstehen“.
+Kontextwechsel haben somit direkte Kosten, etwa für das Sichern und Wiederherstellen des Zustands, und können indirekte Kosten verursachen, wenn sich die Lokalität des Caches oder TLBs verschlechtert. Welche Kosten überwiegen, muss für die Zielumgebung und Arbeitslast gemessen werden.
 
 ## 3. Das C10K-Problem und die Grenzen von „Thread-per-Connection“
 
@@ -74,13 +73,13 @@ void handle_connection(int socket) {
 }
 ```
 
-Als jedoch die Anzahl der gleichzeitigen Verbindungen in den 2000er Jahren 10.000 (10K) erreichte, brach dieses Modell zusammen. Dies ist das berühmte **C10K-Problem (10.000 Client Problem)**.
+Mit steigender Zahl von Verbindungen kann ein OS-Thread pro Verbindung durch die Ressourcen für Stack-Adressraum, Scheduling und Synchronisierung begrenzt werden. Diese Entwurfsaufgabe, viele Verbindungen effizient zu verwalten, ist als **C10K-Problem** bekannt. Es gibt jedoch keine universelle Grenze, an der 10.000 Verbindungen zwangsläufig scheitern; das Ergebnis hängt von Betriebssystem, Konfiguration, Aktivität der Verbindungen und Speicherbedarf ab.
 
 ### Grund für die Grenze 1: Speichererschöpfung
-Wenn ein OS-Thread erstellt wird, wird jedem Thread ein eigener Stack-Bereich zugewiesen (unter Linux standardmäßig normalerweise einige MB). Wenn 10.000 Threads erstellt werden, um 10.000 Verbindungen zu verarbeiten, werden allein für den Stack zig GB an Speicherplatz benötigt. Für die damalige Hardware war das eine unrealistische Größenordnung.
+OS-Threads benötigen üblicherweise virtuellen Adressraum für ihre Stacks und weitere Verwaltungsressourcen. Standardwerte hängen von Betriebssystem, Runtime und Konfiguration ab; reservierter virtueller Adressraum belegt nicht zwingend dauerhaft ebenso viel physisch residenten Speicher. Allein aus der Zahl der Verbindungen lässt sich kein Bedarf von zig GB ableiten: Der tatsächliche Stackverbrauch und die Konfiguration müssen geprüft werden.
 
 ### Grund für die Grenze 2: Ein Sturm von Kontextwechseln
-Was passiert, wenn Tausende bis Zehntausende von Threads existieren, die ständig blockieren und wieder aufwachen, um auf den Abschluss von Netzwerk-I/O zu warten? Der Overhead des Kernel-Schedulers bei der Suche nach dem nächsten auszuführenden Thread steigt, und zudem kommt es, wie zuvor erwähnt, zu häufigen Cache-Misses aufgrund von Kontextwechseln. Infolgedessen wird ein Großteil der CPU-Zeit nicht für „tatsächliche Berechnungen“, sondern für „Thread-Wechsel (Kernel-Verarbeitung)“ verschwendet.
+Bei einer Arbeitslast, unter der viele Threads häufig ausführbar werden, können Scheduling, Wechsel und Datenlokalität die Leistung beeinflussen. Viele schlafende Threads, die auf I/O warten, bedeuten jedoch nicht automatisch, dass der größte Teil der CPU-Zeit für Wechsel verbraucht wird. Die tatsächlichen Engpässe sollten gemessen werden.
 
 ## 4. Ereignisgesteuerte Architektur und nicht-blockierendes I/O
 
@@ -97,11 +96,10 @@ Daher stellten OS-Kernel fortschrittliche Systemaufrufe für das **I/O-Multiplex
 - BSD/macOS: **`kqueue`**
 - Windows: **IOCP (I/O Completion Ports)**
 
-Die frühen Funktionen `select` und `poll` übergaben bei jedem Aufruf die gesamte Liste aller zu überwachenden Dateideskriptoren (FDs) an den Kernel, der sie in einer O(N)-Komplexität abscannte.
-Im Gegensatz dazu hält `epoll` eine Ereignistabelle im Kernel und gibt nur die Liste der FDs an die Anwendung zurück, bei denen I/O-Ereignisse aufgetreten sind. Dadurch arbeitet es in O(1) (genauer gesagt, proportional zur Anzahl der aufgetretenen Ereignisse).
+Bei `select` und `poll` übergibt der Aufrufer bei jedem Aufruf die überwachte Menge von Deskriptoren und prüft die Ergebnisse; bei großen Mengen kann diese wiederholte Arbeit aufwendig sein. Linux-`epoll` verwaltet im Kernel eine Interessensliste und eine Liste bereiter Deskriptoren und meldet die bereiten FDs; dadurch eignet es sich für große überwachte Mengen. `epoll` pauschal als O(1) zu bezeichnen, ist ungenau: Die Kosten hängen von Operation, Registrierungen und Zahl der verarbeiteten Ereignisse ab.
 
 ### 4.3 Die Geburt der Event-Loop
-Dadurch wurde es möglich, mit einem einzigen Thread (oder einer geringen Anzahl von Threads, die der Anzahl der CPU-Kerne entspricht) effizient Zehntausende von Verbindungen zu bewältigen. Das ist die **Event-Loop (Ereignisschleife)**.
+Die Kombination aus Ereignisbenachrichtigungen und nicht-blockierendem I/O kann es ermöglichen, mit wenigen Threads viele Verbindungen zu verwalten. Eine Event-Loop wartet auf Benachrichtigungen und führt die entsprechenden Tasks aus. Die geeignete Threadzahl und Verbindungskapazität hängen von Arbeitslast und Runtime ab.
 
 ```mermaid
 graph TD
@@ -111,7 +109,7 @@ graph TD
     Execute -- "Nicht-blockierendes I/O auslösen" --> Start
 ```
 
-Die Event-Loop durchläuft unaufhörlich den Zyklus: „Betriebssystem nach Ereignissen fragen“ → „Die dem aufgetretenen Ereignis entsprechende Verarbeitung (Callback) ausführen“. Durch die Eliminierung der schweren Kontextwechsel auf OS-Ebene war es nun möglich, die CPU-Ressourcen bis ans Limit auszureizen.
+Eine Event-Loop arbeitet mit den Benachrichtigungsmechanismen des Betriebssystems zusammen, um Ereignisse zu verarbeiten. Dadurch kann es unnötig werden, jeder Verbindung einen eigenen Thread zu widmen; Systemaufrufe, Scheduling und Kontextwechsel des Betriebssystems entfallen dadurch aber nicht. Ziel ist auch nicht, die CPU bis ans Limit auszulasten, sondern wartende Verbindungen mit weniger Ausführungsressourcen zu verwalten.
 
 ## 5. User-Space Coroutinen und async/await
 
@@ -125,53 +123,55 @@ Um diese Komplexität zu lösen und gleichzeitig die Leistung zu erhalten, verbr
 Diese sind „leichtgewichtige, im Userland (Programmseite) verwaltete Threads“, die auf den Kernel-Threads des Betriebssystems laufen.
 Wenn eine Coroutine in einen I/O-Wartezustand gerät, gibt sie die Kontrolle nicht an den Kernel zurück (blockiert nicht), sondern der **Scheduler im User-Space (die Runtime)** sichert den Ausführungszustand dieser Coroutine und wechselt zu einer anderen Coroutine.
 
-Da dieses Umschalten im User-Space nicht mit einem Kontextwechsel des OS einhergeht und somit auch keine Wechsel in den privilegierten Modus (Systemaufrufe) oder TLB-Flushes auftreten, kann es in extrem geringer Zeit – von wenigen bis zu mehreren Dutzend Nanosekunden – abgeschlossen werden.
+Go-Goroutines sind ein Beispiel dafür, wie eine Runtime viele logische Ausführungseinheiten auf eine kleinere Zahl von OS-Threads verteilen kann. Wie blockierendes I/O behandelt wird, hängt von Runtime und I/O-API ab: Die Runtime kann eine andere Einheit ausführen, ein OS-Thread kann blockieren oder Ereignisbenachrichtigung kann zum Einsatz kommen. Scheduling im User-Space kann in manchen Fällen einen Wechsel durch den Kernel-Scheduler vermeiden, aber nicht immer Systemaufrufe oder Kontextwechsel des OS. Die Kosten sollten für die konkrete Implementierung und Umgebung gemessen und nicht als feste Nanosekundenwerte angegeben werden.
 
-### 5.2 Die Magie von async/await: Zustandsmaschinen-Transformation durch den Compiler
+### 5.2 async/await: Asynchrone Arbeit unterbrechen und fortsetzen
 Zusätzlich haben viele moderne Sprachen (wie C#, JavaScript/TypeScript, Python, Rust usw.) `async` und `await` eingeführt, die diese asynchrone Verarbeitung als Sprachkonstrukte integrieren.
 
-Die wahre Kraft von `async/await` liegt in der Tatsache, dass **„Code, der für den Menschen synchron (von oben nach unten) geschrieben ist, vom Compiler im Hintergrund in eine State Machine (Zustandsmaschine) umgewandelt und in die Event-Loop integriert wird“**.
+Die Syntax `async/await` erleichtert es, Unterbrechungs- und Fortsetzungspunkte im asynchronen Code auszudrücken. Compilertransformationen, Future-/Promise-Modelle und Runtime-Scheduling unterscheiden sich je nach Implementierung. Die Verwendung einer asynchronen Funktion garantiert für sich genommen weder eine bestimmte Event-Loop noch den Einsatz von `epoll`.
 
-Wenn das Schlüsselwort `await` erscheint, bedeutet das nicht, dass der Thread dort tatsächlich angehalten wird.
-1. Der Zustand der aktuellen Funktion (lokale Variablen usw.) wird in einem Objekt auf dem Heap gespeichert (z.B. als Future oder Promise).
-2. Der I/O-Vorgang wird bei der Event-Loop (oder epoll) registriert.
-3. Die Ausführung der Funktion wird vorübergehend unterbrochen (`yield`) und die Kontrolle kehrt zur Event-Loop oder zum Aufrufer zurück.
-4. Sobald das I/O abgeschlossen ist, erkennt die Event-Loop dies und setzt die Ausführung der Funktion unter Verwendung des gespeicherten Zustands wieder fort (`resume`).
+Ist das erwartete Future oder Promise noch nicht bereit, kann die asynchrone Funktion ausgesetzt werden und die Kontrolle an den Scheduler ihrer Runtime zurückgeben. Wie der Zustand gespeichert und der Abschluss von I/O gemeldet wird, hängt von Sprache und Runtime ab. In Rust plant der Executor bei einem `Pending`-Ergebnis von `poll` ein späteres erneutes Polling des Tasks ein. Ist das Future bereits bereit, muss `await` die Ausführung nicht unterbrechen.
 
 ```rust
-// Eine Darstellung der asynchronen Verarbeitung in Rust
+// Konzeptuelles Rust-Async-Beispiel; ausführbarer Code benötigt passende Typen, Traits und einen Executor
 async fn fetch_data() -> Result<Data, Error> {
     // Asynchrones Starten der Netzwerkverbindung
     let mut stream = TcpStream::connect("example.com").await?; 
-    // Beim obigen .await wird die Funktion tatsächlich unterbrochen und kehrt zur Event-Loop zurück.
-    // Sobald die Verbindung hergestellt ist, wird die Ausführung von hier aus fortgesetzt.
+    // Bei Pending kann die Funktion ausgesetzt werden; der Executor pollt sie später erneut.
     
     let mut buffer = Vec::new();
-    // Daten lesen. Auch dies ist asynchron und blockiert nicht.
+    // Dieses Beispiel nutzt eine asynchrone Lese-API; await allein garantiert nicht, dass jede API nicht-blockierend ist.
     stream.read_to_end(&mut buffer).await?;
     
     Ok(parse(buffer))
 }
 ```
 
-In Sprachen wie Rust, die für „Zero-Cost Abstractions“ (Abstraktionen ohne Laufzeitkosten) stehen, werden `async`-Funktionen zur Kompilierzeit vollständig in Status-behaftete, auf `enum` basierende Zustandsmaschinen umgewandelt. Selbst dynamische Speicherzuweisungen werden auf ein Minimum reduziert, was zu maximaler Performance führt.
+In Rust gibt eine `async fn` ein Future zurück; der Compiler erzeugt einen anonymen Typ, der dessen Zustand speichert. Die tatsächlichen Kosten hängen davon ab, wo das Future gespeichert wird, von Allokationsentscheidungen, dem Executor und der I/O-Implementierung. Dynamische Speicherallokation ist nicht immer ausgeschlossen oder minimal.
 
 ## 6. Herausforderungen asynchroner Verarbeitung: „Welche Farbe hat deine Funktion?“ (What Color is Your Function?)
 
 `async/await` ist mächtig, aber kein Wundermittel. Das bekannteste architektonische Problem ist das sogenannte Problem der "eingefärbten Funktionen" (Function Coloring Problem).
 
-Um innerhalb einer asynchronen Funktion (nennen wir sie rote Funktion) `await` verwenden zu können, muss auch die aufrufende Funktion asynchron (rot) sein. Es ist nicht möglich, eine asynchrone Funktion direkt aus einer synchronen Funktion (blaue Funktion) aufzurufen und auf das Ergebnis zu warten.
-Dies führt zu dem Problem, dass die gesamte Codebasis in eine "synchrone Welt" und eine "asynchrone Welt" zersplittert.
+In manchen Sprachen muss zum Warten auf eine asynchrone Operation auch die aufrufende Funktion asynchron sein (das Problem der Function Coloring); für den Übergang zu einer synchronen API kann eine ausdrückliche Brücke nötig sein, etwa das Starten eines Executors. Die konkreten Regeln und Lösungen hängen von Sprache und Runtime ab.
 
-Wenn außerdem CPU-gebundene (rechenintensive) Verarbeitungen für längere Zeit innerhalb einer `async`-Funktion ausgeführt werden, blockieren sie die Event-Loop selbst. Dies kann zu dem gravierenden Fehler führen, dass alle anderen asynchronen Tasks angehalten werden (Starvation). In der asynchronen Welt ist das "Blockieren durch Warten auf I/O" zulässig, aber das "Monopolisieren der Schleife durch CPU-Berechnungen" ist streng verboten.
+Bei einem kooperativ arbeitenden Executor kann CPU-intensive Arbeit, die lange nicht nachgibt, andere Tasks auf demselben Ausführungsthread verzögern. Man kann solche Arbeit in einen separaten Thread-Pool verschieben oder in Teile aufteilen, die regelmäßig nachgeben. Auch die Behandlung blockierenden I/O hängt vom Executor ab; dies ist keine universelle Regel für alle asynchronen Umgebungen.
 
 ## 7. Fazit
 
-Hinter der simplen Syntax von `async` / `await`, die wir heute ganz selbstverständlich nutzen, verbergen sich Jahrzehnte an Optimierungsgeschichte der Informatik.
+`async` / `await` ist eine von mehreren Möglichkeiten, Arbeit mit hoher Latenz zu strukturieren. Die Leistung hängt von Betriebssystem, Sprache, Runtime, I/O-Implementierung und Arbeitslast ab.
 
-- Um **teure hardwareseitige Kontextwechsel** (TLB-Flushes, Cache-Misses) zu vermeiden.
+- In manchen Fällen, um Stack- und Scheduling-Ressourcen zu verringern, die bei einem OS-Thread pro Verbindung anfallen.
 - Um schwindende **Speicherressourcen (Thread-Stacks)** zu schonen.
-- Um das volle Potenzial von **epoll/kqueue** im Kernel auszuschöpfen.
+- Manche Runtimes nutzen Benachrichtigungsmechanismen des Betriebssystems wie **epoll/kqueue/IOCP**.
 - Und um **Entwickler von der Komplexität** asynchroner Callbacks zu befreien.
 
-Das moderne `async/await` ist das Ergebnis, das aus den Beschränkungen der OS-Prozess- und Thread-Verwaltung entstanden ist, sich zur ereignisgesteuerten Architektur weiterentwickelt hat und schließlich durch die Kraft der Compiler abstrahiert wurde. Das Verständnis dieser tiefen Mechanismen ermöglicht es, leistungsfähigere, sicherere und skalierbarere Systeme zu entwerfen.
+`async/await` ist ein Entwurf, der I/O-Benachrichtigungen des Betriebssystems, Runtime-Scheduling und Sprachfunktionen kombiniert. Wer seine Mechanismen und Grenzen versteht und die Zielarbeitslast misst, kann ein passendes Nebenläufigkeitsmodell wählen.
+
+## Referenzen
+
+- [Linux-Manpages: epoll(7)](https://man7.org/linux/man-pages/man7/epoll.7.html)
+- [Linux-Kernel-Dokumentation: Cache und TLB](https://www.kernel.org/doc/html/latest/core-api/cachetlb.html)
+- [Linux-Kernel-Dokumentation: Page-Table-Isolation und PCID](https://www.kernel.org/doc/html/v5.18/x86/pti.html)
+- [Rust-Referenz: await-Ausdrücke](https://doc.rust-lang.org/reference/expressions/await-expr.html)
+- [Go: Effective Go, Goroutines](https://go.dev/doc/effective_go)

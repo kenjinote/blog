@@ -19,7 +19,6 @@ image: eyecatch.jpg
 Bumi yang terbentang di bawah kaki kita. Sekilas mungkin tampak seperti bongkahan batu yang tenang, tetapi bagian dalamnya adalah pabrik kimia dinamis yang terus aktif. Sekitar 4,6 miliar tahun sejak Bumi lahir, ia telah berevolusi menjadi bentuknya yang sekarang melalui periode waktu yang luar biasa.
 
 Pada artikel ini, kita akan melihat sekilas komposisi unsur Bumi secara keseluruhan, dan menggali lebih dalam bagaimana struktur tiga lapisan kerak, mantel, dan inti (inti luar dan inti dalam) terbentuk, serta komponen apa yang menyusun masing-masing lapisan tersebut. Dari kelahiran bintang, diferensiasi materi, hingga pembentukan permukaan bumi yang kaya tempat kita tinggal, mari kita ungkap asal usul planet Bumi dari sudut pandang kimia.
-
 ## Komposisi Unsur Keseluruhan Bumi: Empat Besar (4 Unsur Utama)
 
 Jika kita menghancurkan Bumi menjadi berkeping-keping dalam blender raksasa dan dapat menganalisis komponennya, hasil seperti apa yang akan didapatkan? Sebenarnya, jenis unsur yang menyusun Bumi tidaklah terlalu banyak. Sebagian besar massanya didominasi oleh hanya empat unsur.
@@ -31,17 +30,16 @@ Jika kita menghancurkan Bumi menjadi berkeping-keping dalam blender raksasa dan 
 
 Keempat unsur ini saja menyusun **lebih dari sekitar 90%** dari total massa Bumi. Sekitar 10% sisanya terdiri dari unsur-unsur minor seperti belerang (2,9%), nikel (1,8%), kalsium (1,5%), dan aluminium (1,4%).
 
+
+Proporsi ini merupakan estimasi model berdasarkan meteorit, data seismik, dan batasan geokimia; seluruh Bumi tidak dapat diambil sampelnya secara langsung, dan kadar unsur ringan di inti belum pasti.
+
 ### Mengapa Besi dan Oksigen Melimpah?
 
-Alasan mengapa besi merupakan unsur paling melimpah di Bumi secara keseluruhan dapat ditelusuri kembali ke proses pembentukan tata surya. Dalam reaksi fusi nuklir yang terjadi di dalam bintang, besi memiliki inti atom yang paling stabil. Oleh karena itu, materi yang tersebar ke luar angkasa akibat ledakan supernova dan peristiwa lainnya sangat kaya akan besi. Saat Bumi terbentuk, planetesimal yang mengandung besi ini berkumpul, sehingga terdapat sejumlah besar besi di Bumi.
-
-Di sisi lain, oksigen adalah unsur paling melimpah ketiga di alam semesta, dan karena mudah berikatan dengan unsur penyusun batuan seperti silikon, magnesium, dan besi, oksigen dimasukkan dalam jumlah besar sebagai oksida (batuan).
+Persentase unsur seluruh Bumi adalah estimasi model berdasarkan meteorit, data seismik, eksperimen, dan batasan geokimia; seluruh planet tidak dapat diambil sampelnya secara langsung. Besi terbentuk melalui nukleosintesis bintang dan peristiwa ledakan bintang; diferensiasi Bumi kemudian memusatkan banyak besi ke inti. Kelimpahannya tidak dijelaskan hanya dengan menyebut inti atom besi “paling stabil”.
 
 ## Struktur Bumi: Sejarah Diferensiasi
 
-Bumi purba berada dalam kondisi "lautan magma" yang mencair dan kental akibat panas dari tabrakan planetesimal dan panas peluruhan isotop radioaktif. Di dalam keadaan cair bersuhu tinggi ini, fenomena yang disebut "**diferensiasi gravitasi**" terjadi.
-
-Materi yang berat (terutama besi dan nikel) tenggelam untuk membentuk pusat Bumi (inti), sementara materi yang ringan (seperti silikat) naik untuk membentuk mantel dan kerak. Melalui diferensiasi inilah, struktur berlapis Bumi saat ini tercipta.
+Tumbukan akresi dan peluruhan radioaktif memanaskan Bumi muda; model pembentukan mencakup peleburan luas dan tahap samudra magma. Saat diferensiasi, logam kaya besi terpisah ke bawah sementara bahan silikat berada di atas melalui proses bertahap, bukan satu peristiwa pengendapan sederhana.
 
 ```mermaid
 graph TD
@@ -52,7 +50,6 @@ graph TD
 ```
 
 Sekarang, mari kita lihat setiap lapisan secara rinci.
-
 ## Inti (Core): Bola Besi Raksasa di Pusat Bumi
 
 Terletak di pusat Bumi, pada kedalaman sekitar 2.900 km hingga 6.371 km dari permukaan, adalah inti (core). Inti menyumbang sekitar 32% dari total massa Bumi, dan sebagian besar terbuat dari paduan besi dan nikel.
@@ -61,16 +58,11 @@ Inti lebih lanjut dibagi menjadi dua: **inti luar** dan **inti dalam**.
 
 ### Inti Luar (Outer Core)
 
-Inti luar terletak pada kedalaman sekitar 2.900 km hingga 5.150 km. Suhunya sangat tinggi (sekitar 4.000-5.000°C), dan berada dalam keadaan **cair** di mana besi dan nikel meleleh secara kental.
-
-Diyakini bahwa konveksi logam cair di inti luar menghasilkan medan magnet Bumi (geomagnetisme) (Teori Dinamo). Medan magnet ini memainkan peran yang sangat penting dalam melindungi kehidupan di Bumi dari sinar kosmik berbahaya dan angin surya. Selain itu, diperkirakan selain besi dan nikel, sekitar 10% unsur ringan seperti belerang, oksigen, dan silikon juga terlarut di inti luar.
+Gerak paduan cair kaya besi, daya apung akibat perbedaan panas dan komposisi, serta rotasi Bumi bersama-sama membentuk geodynamo yang menghasilkan medan magnet. Magnetosfer membelokkan banyak partikel bermuatan, termasuk sebagian besar angin Matahari; atmosfer juga memberi perlindungan radiasi yang penting. Unsur ringan di inti dan proporsinya masih tidak pasti dan bergantung pada model.
 
 ### Inti Dalam (Inner Core)
 
-Inti dalam adalah wilayah dari kedalaman sekitar 5.150 km hingga ke pusat Bumi (6.371 km). Suhunya bahkan lebih tinggi dari inti luar (sekitar 5.000-6.000°C, sebanding dengan suhu permukaan matahari), tetapi meskipun demikian, ia mempertahankan keadaan **padat**.
-
-Hal ini terjadi karena tekanan meningkat tajam menuju pusat (sekitar 3,3 juta hingga 3,6 juta atmosfer), dan di bawah lingkungan tekanan sangat tinggi, titik lebur besi meningkat. Bahkan saat ini, seiring dengan mendinginnya Bumi secara keseluruhan, besi cair di inti luar perlahan-lahan mengeras, dan inti dalam diperkirakan terus tumbuh pada kecepatan sekitar 1 mm per tahun.
-
+Inti dalam sangat panas, tetapi paduan kaya besi tetap padat karena tekanan jauh lebih tinggi di pusat Bumi. Inti dalam diperkirakan tumbuh saat bahan mengkristal dari inti luar ketika Bumi mendingin. Umur dan laju pertumbuhannya bergantung pada model; 1 mm per tahun bukan laju terukur yang tetap.
 ## Mantel: Lapisan Batuan Raksasa yang Mendominasi Sebagian Besar Bumi
 
 Tersebar di bawah kerak bumi, dari kedalaman puluhan kilometer hingga sekitar 2.900 km, adalah mantel. Mantel adalah lapisan terbesar Bumi, menyumbang sekitar 84% dari volume Bumi dan sekitar 67% dari massanya.
@@ -79,10 +71,7 @@ Mantel sering disalahpahami sebagai lautan magma yang mencair, namun nyatanya ia
 
 ### Pergerakan Raksasa yang Disebut Konveksi Mantel
 
-Meskipun mantel itu padat, namun jika dilihat dalam skala waktu geologis yang panjang, puluhan ribu hingga ratusan juta tahun, ia mengalir perlahan seperti sirup (deformasi plastis). Untuk melepaskan panas dari bagian dalam Bumi (panas dari inti dan panas dari peluruhan unsur radioaktif) ke permukaan, mantel menghasilkan gerakan konveksi raksasa.
-
-Konveksi mantel inilah yang menjadi tenaga pendorong di balik pergerakan lempeng (batuan dasar) di permukaan bumi, dan merupakan penyebab utama terjadinya pergerakan kerak bumi seperti gempa bumi, aktivitas vulkanik, dan pembentukan pegunungan.
-
+Mantel silikat padat berubah bentuk dan berkonveksi pada skala waktu geologis sambil memindahkan panas. Lempeng dan mantel merupakan sistem yang saling terhubung: tarikan lempeng yang tersubduksi, luncuran gravitasi dari punggung tengah samudra, dan aliran mantel dapat berkontribusi. Gempa dan gunung api tertentu tidak disebabkan oleh konveksi mantel saja.
 ## Kerak: Cangkang Tipis Tempat Kita Tinggal
 
 Lapisan luar yang tipis yang menutupi permukaan Bumi adalah "kerak" (crust). Dibandingkan dengan jari-jari Bumi (sekitar 6.371 km), ketebalan kerak hanya sekitar 5-70 km. Jika diibaratkan dengan apel, ini adalah lapisan yang lebih tipis dari kulitnya.
@@ -95,16 +84,21 @@ Kerak bumi secara umum terbagi menjadi dua jenis.
 
 ### Kerak Benua
 
-Ini adalah bagian yang menjadi fondasi daratan tempat kita tinggal. Ketebalannya rata-rata sekitar 30-40 km (di tempat-tempat tebal seperti Dataran Tinggi Tibet mencapai 70 km). Komponen utamanya adalah batuan silikat seperti granit, dan karena kaya akan silikon (Si) dan aluminium (Al), disebut juga "**Sial (SiAl)**". Densitasnya relatif ringan, yaitu sekitar 2,7 g/cm³.
+Kerak benua terdiri atas beragam jenis batuan. Ketebalan rata-ratanya sekitar 30–40 km dan lebih tebal di bawah beberapa pegunungan; batuan granitik banyak ditemukan dan kepadatan rata-ratanya sekitar 2,7 g/cm³. “Sial” adalah sebutan deskriptif lama, bukan kategori kerak modern yang baku.
 
 ### Kerak Samudra
 
-Ini adalah kerak yang membentuk dasar laut. Ketebalannya tipis, sekitar 5-10 km, dan komponen utamanya adalah basal. Karena kaya akan silikon (Si) dan magnesium (Mg), disebut juga "**Sima (SiMa)**". Karena mengandung lebih banyak besi dan magnesium daripada kerak benua, ia lebih berat dengan kepadatan sekitar 3,0 g/cm³.
-
+Kerak samudra terutama tersusun atas batuan basaltik dan gabro. Di cekungan samudra umum, ketebalan rata-ratanya sekitar 6–7 km dengan variasi setempat; kepadatan rata-ratanya sekitar 3,0 g/cm³ dan biasanya lebih besar daripada kerak benua. “Sima” juga merupakan sebutan lama.
 ## Penutup: Keseimbangan Ajaib yang Memelihara Kehidupan
 
-Bumi dibangun di atas keseimbangan yang indah: medan magnet yang kuat dari inti besi, pergerakan kerak yang aktif karena mantel yang mengalir, dan kerak tempat terkonsentrasinya berbagai macam unsur.
+Lapisan dan komposisi keseluruhan Bumi diperkirakan dengan menggabungkan pengamatan seismik, sampel batuan, eksperimen tekanan tinggi, dan perbandingan meteorit. Geodynamo, pemindahan panas mantel, dan perubahan kerak merupakan bagian dari sistem Bumi yang saling terhubung; medan magnet ataupun tektonik saja tidak menjelaskan atau menjamin kehidupan.
 
-Jika besi lebih sedikit dan medan magnet tidak ada, kehidupan mungkin sudah hangus terbakar oleh sinar kosmik. Jika tidak ada konveksi mantel dan tidak ada pergerakan kerak, garam nutrisi tidak akan bersirkulasi, dan evolusi kehidupan mungkin akan terhenti.
 
-Di bawah tanah yang kita injak sebagaimana mestinya ini, tersembunyi sejarah yang luar biasa selama 4,6 miliar tahun dan drama alam semesta. Mengetahui struktur internal Bumi adalah petunjuk penting untuk memahami mengapa kita bisa hidup di planet ini.
+## References
+
+- [McDonough & Sun (1995), The Composition of the Earth](https://www.geol.umd.edu/~mcdonoug/KITP%20Website%20for%20Bill/papers/Earth_Models/McDonough_Sun_%28CG_95%29.pdf)
+- [NASA: Facts About Earth](https://science.nasa.gov/earth/facts/)
+- [NASA: Earth’s Magnetosphere](https://science.nasa.gov/science-research/earth-science/earths-magnetosphere-protecting-our-planet-from-harmful-space-energy/)
+- [Nature Reviews Earth & Environment: Light elements in Earth’s core](https://www.nature.com/articles/s43017-021-00203-6)
+- [USGS: Inside the Earth](https://pubs.usgs.gov/gip/dynamic/inside.html)
+- [Rudnick & Gao (2003), Composition of the Continental Crust](https://doi.org/10.1016/B0-08-043751-6/03016-4)

@@ -1,0 +1,464 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/finite-projective-planes-fano-plane-combinatorial-design-dobble-mathematics/index.de.md": {
+      "source": "post/finite-projective-planes-fano-plane-combinatorial-design-dobble-mathematics/index.ja.md",
+      "sourceHash": "d34323f58c30315803decf851c7b300f6a25635f5b44820f1d0c7b74fe67a719",
+      "translationHash": "d13fb087be874b5510f491e2a7ff09553a82fbf4aa2a6d80081e281ecb4486e8",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete Japanese source and German edition from introduction through references. Compared the scope distinction between commercial matching decks and complete projective planes, the 55-card product versus the 57-card order-7 construction, all chapters, status table and conclusion. Corrected the ambiguous “over fifty” search target to 57 and added the completeness caveat. Rechecked the corrected introduction: it now states that the valid 57-card order-7 construction exists and describes the difficulty of naive search without claiming contradiction is inevitable."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked German usage for endliche projektive Ebene, Ordnung, Fernpunkt/Ferngerade, Dualitätsprinzip, endlicher Körper/Galois-Körper, Inzidenz, BIBD, orthogonale lateinische Quadrate, and SAT certificate terminology. Added the omitted P1 dual correspondence to the table. AI language review; no native-speaker sign-off."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the binomial count, projective-plane order/count formulas, Fano vector and cyclic constructions, PG(2,7) points/lines, Singer difference set, BIBD/Fisher derivation, MOLS equivalence, Bruck–Ryser–Chowla condition, order-10 history and order-12 status. The concise German proof of PG(2,q) now explicitly covers point-pair uniqueness and non-degeneracy. Confirmed the SAT account distinguishes checkable certificates from a completely formal end-to-end proof."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Neither edition contains executable code blocks. Compared both Mermaid flowcharts for mathematical scope and logic; retained the qualification that nonexistence applies to complete projective planes, and corrected the order-10 SAT caveat in the German diagram and table. Isolated Hugo build rendered all 13 existing language editions."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the nine German reference targets and citation metadata against the Japanese references and available primary/publisher records: J3eA, Lovász notes, Betten, Lam et al., Bright et al. and certificate data, Bruck, Handbook of Finite Fields, and TheoremDB. No internal article links occur in this edition. External reachability was probed for selected references, not exhaustively for every URL."
+        }
+      },
+      "summary": "Full-scope AI review of the current German edition against the Japanese source. Corrected the order-10 SAT wording, restored missing scope and duality details, clarified 57-card search scope, and checked formulas, diagrams, table, conclusion and references. Current normalized source and translation hashes are recorded above. Hugo 0.139.0 isolated build generated 13 existing editions and the corrected German content appeared in rendered HTML. Rechecked after the source and translation introduction were corrected to remove the false claim that trial-and-error construction must fail before card 12.",
+      "limitations": [
+        "Reviewer is Codex (AI); German idiom and register have not received native-speaker editorial sign-off.",
+        "No complete browser visual or accessibility inspection, full-site build, publication, or post-publication verification has been completed.",
+        "External URL reachability was checked selectively, not exhaustively.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/finite-projective-planes-fano-plane-combinatorial-design-dobble-mathematics/index.en.md": {
+      "source": "post/finite-projective-planes-fano-plane-combinatorial-design-dobble-mathematics/index.ja.md",
+      "sourceHash": "d34323f58c30315803decf851c7b300f6a25635f5b44820f1d0c7b74fe67a719",
+      "translationHash": "859a99e95e20660810616488cf1c11e66e796c4cf73c5336b4fc36c4fb860ebb",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete English edition against the Japanese source, including the introduction, all five chapters, tables, conclusion and references. Checked the distinctions between commercial Dobble, the complete order-7 plane, and arbitrary pairwise-matching decks. Corrected an incomplete sentence in the order-6 conclusion and clarified that the 57-card construction exists despite the difficulty of naive search."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked finite/projective plane, order, incidence, point/line duality, homogeneous coordinates, finite field, BIBD, MOLS, codeword weight, SAT certificate, and open-problem scope. AI editorial review; no human native-language sign-off."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the 25 displayed equations and surrounding derivations, including the counting theorem, Fano plane, PG(2,7) construction, Singer difference set, Fisher inequality, Bose/MOLS equivalence, Bruck–Ryser–Chowla condition, order-10 code/search figures, order-12 status, and the classification table. Checked two counterexamples/qualifications so nonexistence results are not generalized to arbitrary decks."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code blocks occur in the source or English edition. Compared both Mermaid flowcharts with the prose and projective-plane scope. Hugo 0.139.0 isolated bundle build generated all 13 existing article editions; the corrected order-6 paragraph and order-10 SAT limitation appear in rendered English HTML."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the nine distinct English external reference targets and bibliographic claims against repository references and available primary/publisher sources (J3eA, finite geometry notes, finite-fields handbook, Betten, Lam et al., Bruck, TheoremDB, AAAI/arXiv SAT paper, and Zenodo certificates). Removed a duplicate arXiv bibliography item. This edition has no internal article links; external reachability was probed selectively, not exhaustively."
+        }
+      },
+      "summary": "Full-scope AI review of the current English edition against the Japanese source. Corrected an incomplete order-6 conclusion and a duplicate arXiv bibliography link; confirmed the 57-card construction and clarified complete-plane scope. Checked all displayed formulas, both Mermaid diagrams, the status table, historical discussion, and references. Hugo 0.139.0 isolated build generated all 13 existing localized article pages and rendered the corrected English paragraph.",
+      "limitations": [
+        "Reviewer is Codex (AI); no native-speaker editor has signed off on English style or idiom.",
+        "No full-page browser visual/accessibility inspection, full-site build, publication, or post-publication verification.",
+        "External URL reachability was checked selectively, not exhaustively.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/finite-projective-planes-fano-plane-combinatorial-design-dobble-mathematics/index.es.md": {
+      "source": "post/finite-projective-planes-fano-plane-combinatorial-design-dobble-mathematics/index.ja.md",
+      "sourceHash": "d34323f58c30315803decf851c7b300f6a25635f5b44820f1d0c7b74fe67a719",
+      "translationHash": "c811be14c5371955680c84c501af65da597f50f7461eb8347f4c09e887caedcd",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete Japanese source and Spanish edition from introduction through references. Compared all chapters, theorem statements, examples, tables, conclusions, and scope qualifications. The Spanish edition is intentionally concise; restored the missing section hierarchy, both Fano constructions, a concise Fisher inequality derivation, the 55-card caveat, the summary table heading, and the conclusion. Checked that order-6/order-10 nonexistence and order-12 open status apply to complete projective planes, not arbitrary matching decks."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Spanish usage of plano proyectivo, orden, punto/recta, dualidad, coordenadas homogéneas, cuerpo finito/de Galois, conjunto de diferencias, BIBD, desigualdad de Fisher, cuadrados latinos ortogonales (MOLS), and certificado SAT. Confirmed the finite-field caveat distinguishes prime-power fields from residue rings modulo composite q. AI editorial review; no native-speaker sign-off."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the counting formula N=n^2+n+1 and k=r=n+1; Fano vector-XOR and cyclic difference constructions; PG(2,q) homogeneous-coordinate count; the q=7 split into 49 affine and 8 infinite points and 49+7+1 lines; Singer difference set; BIBD identities and Fisher rank argument; Bose/MOLS equivalence; Bruck–Ryser–Chowla condition; and orders 6, 10, 12, and the table through 14. A one-off verification confirmed all seven Fano lines intersect pairwise once, Singer D has all 56 nonzero differences mod 57, and PG(2,7) has 57 lines of size 8 with pairwise intersection one and point frequency 8."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Neither source nor Spanish edition contains executable code blocks. Compared both Mermaid flowcharts with the prose and complete-plane scope. Hugo 0.139.0 isolated bundle build succeeded and rendered 14 HTML pages including all existing language editions; Spanish headings, both Fano method labels, the 55-card discussion, and the order table appeared in rendered HTML, with two Mermaid blocks and no replacement characters."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the Spanish bibliography metadata and five distinct destinations against the Japanese source and cited publication records: J3eA DOI 10.1051/j3ea/20222028, Lam et al. DOI 10.4153/CJM-1989-049-4, AAAI paper, Zenodo certificate record, Betten DOI 10.1007/s13366-020-00547-y, and University of Chicago notes. No internal article links occur. External reachability was checked selectively, not exhaustively."
+        }
+      },
+      "summary": "Full-scope AI review of the current concise Spanish edition against the Japanese source. Restored missing hierarchy and explanatory material, clarified the complete-plane versus matching-deck scope, and checked the translated formulas, Fano and Singer constructions, PG(2,7) construction, BIBD/Fisher argument, order-10 SAT qualification, order-12 status, table, diagrams, and references. Isolated Hugo build and one-off construction checks passed. Exact normalized source and translation hashes are recorded above.",
+      "limitations": [
+        "Reviewer is Codex (AI); Spanish idiom and register have not received native-speaker editorial sign-off.",
+        "No full-page browser visual or accessibility inspection, full-site build, publication, or post-publication verification has been completed.",
+        "External URL reachability was checked selectively, not exhaustively.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/finite-projective-planes-fano-plane-combinatorial-design-dobble-mathematics/index.fr.md": {
+      "source": "post/finite-projective-planes-fano-plane-combinatorial-design-dobble-mathematics/index.ja.md",
+      "sourceHash": "d34323f58c30315803decf851c7b300f6a25635f5b44820f1d0c7b74fe67a719",
+      "translationHash": "f3eedcf4feac02b3c3f2a54e22533b0f844168588fb34a9bd8aad4dfdb416719",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the full Japanese source and French edition, including introduction, all chapters, theorem statements, Fano table, order-status table, diagrams, conclusion, and references. Corrected an unsupported claim that the 55-card commercial product resulted from industrial die-cut optimization; the French text now separates the complete 57-card plane from the commercial deck. Restored missing section hierarchy, both Fano constructions, the 55-card qualification, Fisher argument, classification heading, and conclusion. Confirmed order-6/10/12 results apply to complete projective planes."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked French terminology for plan projectif, ordre, point/droite, dualité, corps fini, coordonnées homogènes, plan desarguesien, BIBD, inégalité de Fisher, carrés latins orthogonaux (MOLS), SAT and certificat. Corrected the term for Desarguesian planes and clarified the order-9 non-Desarguesian classes as Hall, its dual, and Hughes. AI editorial review; no native-speaker sign-off."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked N=n^2+n+1 and k=r=n+1; Fano XOR and cyclic difference set; PG(2,q) homogeneous coordinates and line intersection; the q=7 split into 49 affine/eight infinite points and 49+7+1 lines; Singer difference set; BIBD identities and Fisher rank argument; Bose/MOLS equivalence; Bruck–Ryser–Chowla condition; and orders 6, 9, 10, 12 and 14 in the table. A one-off verification confirmed seven Fano cards pairwise intersect once, Singer D covers all 56 nonzero residues modulo 57, and PG(2,7) has 57 lines of size 8 with pairwise intersection one and point frequency 8."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Neither edition contains executable code blocks. Compared both Mermaid flowcharts with the prose and projective-plane scope. Hugo 0.139.0 isolated bundle build exited 0 and rendered 14 HTML files including the French page; restored headings and corrected 55-card explanation appear in rendered HTML, with two Mermaid blocks and no replacement characters."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked five distinct French bibliography destinations and citation metadata against the source and cited records: J3eA DOI 10.1051/j3ea/20222028, Lam et al. DOI 10.4153/CJM-1989-049-4, AAAI paper, Zenodo certificate record, Betten DOI 10.1007/s13366-020-00547-y, and University of Chicago notes. No internal article links occur. External reachability was checked selectively, not exhaustively."
+        }
+      },
+      "summary": "Full-scope AI review of the concise French edition against the Japanese source. Corrected the unsupported commercial manufacturing explanation and a classification-table description; restored source-aligned hierarchy and concise explanations for the Fano constructions, finite-field model, Fisher inequality, and open/nonexistence results. Checked formulas, both diagrams, table, bibliography, and the scope distinction between complete planes and arbitrary matching decks. Isolated Hugo build passed; normalized hashes are recorded above.",
+      "limitations": [
+        "Reviewer is Codex (AI); French style and idiom have not received native-speaker editorial sign-off.",
+        "No full-page browser visual or accessibility inspection, full-site build, publication, or post-publication verification has been completed.",
+        "External URL reachability was checked selectively, not exhaustively.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/finite-projective-planes-fano-plane-combinatorial-design-dobble-mathematics/index.pt.md": {
+      "source": "post/finite-projective-planes-fano-plane-combinatorial-design-dobble-mathematics/index.ja.md",
+      "sourceHash": "d34323f58c30315803decf851c7b300f6a25635f5b44820f1d0c7b74fe67a719",
+      "translationHash": "47f880880a14dab95d07f91029ce7f9f6c7547ae2f18ad9028967fee95c8b5d2",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete Japanese source and Portuguese edition, including introduction, all five chapters, formulas, diagrams, classification table, conclusion and references. Restored the omitted section structure and concise explanations of both Fano constructions, the 55-card scope, Fisher argument and order-10/12 results. Checked that nonexistence claims concern complete projective planes, not arbitrary matching decks."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Portuguese usage of plano projetivo, ordem, ponto/reta, dualidade, corpo finito, coordenadas homogêneas, plano desarguesiano, BIBD, desigualdade de Fisher, quadrados latinos ortogonais (MOLS), and certificados SAT. Clarified the prime-power field distinction and order-9 classes (Hall, dual Hall, Hughes). AI review; no native-speaker sign-off."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked N=n^2+n+1, k=r=n+1, Fano XOR and cyclic difference constructions, homogeneous-coordinate count and line intersection, the q=7 split into 49 affine/eight infinite points and 49+7+1 lines, Singer difference set, BIBD identities and Fisher rank argument, Bose/MOLS equivalence, Bruck–Ryser–Chowla condition, and orders 6/9/10/12/14. Shared one-off checks confirmed Fano pairwise intersections, Singer’s 56 nonzero residues mod 57, and 57 lines of size 8 in PG(2,7) with one intersection per pair and point frequency 8."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Neither edition contains executable code blocks. Compared both Mermaid diagrams with the prose and complete-plane scope. Hugo 0.139.0 isolated bundle build exited 0 and rendered 14 HTML files including Portuguese; restored headings and explanations appear, two Mermaid blocks render, no replacement characters."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked five distinct Portuguese bibliography destinations and citation metadata against the source and cited records: J3eA DOI 10.1051/j3ea/20222028, Lam et al. DOI 10.4153/CJM-1989-049-4, AAAI paper, Zenodo certificate record, Betten DOI 10.1007/s13366-020-00547-y, and University of Chicago notes. No internal article links occur. External reachability was checked selectively, not exhaustively."
+        }
+      },
+      "summary": "Full-scope AI review of the concise Portuguese edition against the Japanese source. Restored source-aligned headings and explanations for the Fano constructions, finite-field construction, Fisher inequality, and open/nonexistence results. Corrected the table wording for the order-9 plane classes and changed the order-10 table entry to describe published SAT certificates without implying a formal end-to-end proof. Checked formulas, diagrams, scope, table, bibliography and rendered output.",
+      "limitations": [
+        "Reviewer is Codex (AI); Portuguese idiom and register have not received native-speaker editorial sign-off.",
+        "No full-page browser visual/accessibility inspection, full-site build, publication or post-publication verification.",
+        "External URL reachability was checked selectively, not exhaustively.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/finite-projective-planes-fano-plane-combinatorial-design-dobble-mathematics/index.ko.md": {
+      "source": "post/finite-projective-planes-fano-plane-combinatorial-design-dobble-mathematics/index.ja.md",
+      "sourceHash": "d34323f58c30315803decf851c7b300f6a25635f5b44820f1d0c7b74fe67a719",
+      "translationHash": "f4acbd32c6790f54c066f44051de0f7e805d320febef138a4ed848f162281af0",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the full Japanese source and Korean edition, including introduction, five chapters, definitions, proofs, diagrams, status table and references. Corrected an ambiguous Korean statement of the non-degeneracy axiom. Restored source-aligned section hierarchy and the conclusion; clarified the complete 57-card plane versus the 55-card product and the scope of orders 6/10/12 results."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Korean terminology for 유한사영평면, 위수, 점/직선, 쌍대성, 유한체/갈루아 체, 동차좌표, BIBD, 피셔 부등식, 직교 라틴 방진(MOLS), and SAT 인증서. Checked that the non-degeneracy axiom means four points with no three collinear and that field existence is limited to prime powers. AI review; no human Korean editorial sign-off."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked projective-plane count N=n^2+n+1 and k=r=n+1; Fano XOR and cyclic difference constructions; homogeneous-coordinate count and line-intersection dimension; PG(2,7) point/line split and 57 lines of 8 points; Singer difference set; BIBD identities/Fisher rank argument; Bose/MOLS equivalence; Bruck–Ryser–Chowla condition; and orders 6, 9, 10, 12, 14. Shared one-off checks confirmed Fano pairwise intersections, Singer’s 56 nonzero residues mod 57, and PG(2,7) incidence/frequency."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Neither edition contains executable code blocks. Compared both Mermaid diagrams with the source text and complete-plane scope. Hugo 0.139.0 isolated bundle build exited 0 and rendered 14 HTML files including Korean; restored section hierarchy and conclusion appear, two Mermaid blocks render, and no replacement characters were found."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked five distinct Korean bibliography destinations and metadata against the Japanese source and cited records: J3eA DOI 10.1051/j3ea/20222028, Lam et al. DOI 10.4153/CJM-1989-049-4, AAAI paper, Zenodo certificate record, Betten DOI 10.1007/s13366-020-00547-y, and University of Chicago notes. No internal article links occur. External reachability was checked selectively, not exhaustively."
+        }
+      },
+      "summary": "Full-scope AI review of the Korean edition against the Japanese source. Corrected the P3 translation, restored all source-aligned headings and the conclusion, and added concise explanation of the Fisher inequality. Checked both Fano constructions, finite-field construction, order 10 SAT qualification, open order 12, diagrams, classification table and references. Isolated Hugo build and shared construction arithmetic checks passed; exact edition hashes are recorded above.",
+      "limitations": [
+        "Reviewer is Codex (AI); Korean idiom and register have not received native-speaker editorial sign-off.",
+        "No full-page browser visual/accessibility inspection, full-site build, publication or post-publication verification.",
+        "External URL reachability checked selectively, not exhaustively.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/finite-projective-planes-fano-plane-combinatorial-design-dobble-mathematics/index.zh-cn.md": {
+      "source": "post/finite-projective-planes-fano-plane-combinatorial-design-dobble-mathematics/index.ja.md",
+      "sourceHash": "d34323f58c30315803decf851c7b300f6a25635f5b44820f1d0c7b74fe67a719",
+      "translationHash": "208dc3411490a26a9019d21eef19e39e5be0d5f69b88cc0279e1c917fc90cb34",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the full Japanese source and Simplified Chinese edition, including introduction, chapters, formulas, diagrams, status table and references. Restored the source-aligned Fano method headings, order-7 construction subsections, product-count caveat, detailed chapter 5 structure, and conclusion. Confirmed results for orders 6, 10 and 12 concern complete projective planes and do not rule out arbitrary matching decks."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Chinese terms for 有限射影平面, 阶, 点/直线, 对偶, 有限域/伽罗瓦域, 齐次坐标, BIBD, 费希尔不等式, 正交拉丁方(MOLS), and SAT 证书. Confirmed the prime-power distinction and order-9 class labels (Hall, dual Hall, Hughes). AI review; no native Chinese editorial sign-off."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked N=n^2+n+1, k=r=n+1; Fano vector-XOR and cyclic difference constructions; PG(2,q) homogeneous-coordinate counts and line intersection; q=7 partition into 49 affine/eight infinite points and 49+7+1 lines; Singer difference set; BIBD identities/Fisher rank argument; Bose/MOLS equivalence; Bruck–Ryser–Chowla condition; and orders 6, 9, 10, 12, 14. Shared one-off checks confirmed Fano pairwise intersections, Singer’s 56 nonzero residues mod 57, and PG(2,7) incidence/frequency."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code blocks occur in either edition. Compared both Mermaid diagrams with the source text and plane/deck scope. Hugo 0.139.0 isolated bundle build exited 0 and rendered 14 HTML files including Simplified Chinese; restored headings and conclusion appear, two Mermaid blocks render, and no replacement characters were found."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked five distinct Chinese bibliography destinations and metadata against the source and cited records: J3eA DOI 10.1051/j3ea/20222028, Lam et al. DOI 10.4153/CJM-1989-049-4, AAAI paper, Zenodo certificate record, Betten DOI 10.1007/s13366-020-00547-y, and University of Chicago notes. No internal article links occur. External reachability was checked selectively, not exhaustively."
+        }
+      },
+      "summary": "Full-scope AI review of the Simplified Chinese edition against the Japanese source. Restored source-aligned hierarchy and conclusion; added concise Fisher derivation and separated the Fano, order-7, order-10/12, and classification sections. Checked the mathematics, both diagrams, table, references, and scope distinction between complete planes and arbitrary matching decks. Hugo isolated build and shared construction arithmetic checks passed; edition hashes are recorded above.",
+      "limitations": [
+        "Reviewer is Codex (AI); Simplified Chinese style and idiom have not received native-speaker editorial sign-off.",
+        "No full-page browser visual/accessibility inspection, full-site build, publication or post-publication verification.",
+        "External URL reachability was checked selectively, not exhaustively.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/finite-projective-planes-fano-plane-combinatorial-design-dobble-mathematics/index.ar.md": {
+      "source": "post/finite-projective-planes-fano-plane-combinatorial-design-dobble-mathematics/index.ja.md",
+      "sourceHash": "d34323f58c30315803decf851c7b300f6a25635f5b44820f1d0c7b74fe67a719",
+      "translationHash": "8c1cff0a5e9723b719349a964b3282c2ad4470938275a1e0e6cf3f5f0142db27",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Arabic edition from introduction through references with the Japanese source, including chapter structure, examples, tables, both Mermaid diagrams, conclusion and scope. Corrected the inline 4.2 heading, restored the section 5.5 table heading/order, made the finite-field coordinate construction state point-pair uniqueness and non-degeneracy, and clarified that order-6/order-10 nonexistence and order-12 open status concern complete projective planes."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Arabic usage for projective plane/order, point and line, incidence, homogeneous coordinates, finite/Galois field, BIBD/Fisher inequality, orthogonal Latin squares/MOLS, SAT certificates, and the order-9 Hall plane, its dual, and Hughes plane. Reviewer is AI; Arabic style has no native-speaker sign-off."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the count N=n^2+n+1, Fano and PG(2,7) construction sections, finite-field point and line counts, cyclic difference-set description, BIBD double counts and Fisher rank/determinant derivation, Bose/MOLS equivalence, Bruck–Ryser–Chowla condition, order-10 SAT caveat and order-12 scope. The 2021 SAT article states that third-party-checkable certificates are available while its overall argument is not a completely formal proof; order 12 remains open in the current cited record."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Neither edition contains executable code blocks. Inspected both Mermaid diagrams for the prime-power construction, order-10 branch, open order-12 branch, card/point counts, and complete-plane scope. Hugo 0.139.0 isolated build rendered the Arabic page and all 13 existing editions; the Arabic output has two Mermaid blocks and no replacement characters."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared the Arabic references and targets with the source bibliography. Opened the Zenodo certificate record, Lam search-history page, and current order-12 status record; those pages were reachable. DOI destinations for J3eA, Lam et al., and Betten could not be resolved by the browsing tool, so their reachability is not claimed. Link reachability review is selective, not exhaustive."
+        }
+      },
+      "summary": "Full-scope AI content review of the current Arabic edition against the Japanese source. Corrected section hierarchy and the coordinate proof, restored the 5.5 table heading, clarified complete-plane scope and the 2021 SAT limitation, named the order-9 plane classes, and checked the mathematical sections, diagrams, references and rendered Arabic page. Exact normalized source and translation hashes are recorded above.",
+      "limitations": [
+        "Reviewer is Codex (AI); Arabic language, idiom, and register have not received native-speaker editorial sign-off.",
+        "Build was isolated to this article bundle; no full-site browser visual or accessibility inspection, publication, or post-publication verification has been completed.",
+        "External-link reachability was checked selectively; DOI destinations were inaccessible to the browsing tool.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/finite-projective-planes-fano-plane-combinatorial-design-dobble-mathematics/index.hi.md": {
+      "source": "post/finite-projective-planes-fano-plane-combinatorial-design-dobble-mathematics/index.ja.md",
+      "sourceHash": "d34323f58c30315803decf851c7b300f6a25635f5b44820f1d0c7b74fe67a719",
+      "translationHash": "b7c5d8ca687a73055f63f296edabb74c6c587501996a4b0b5f8a9c2c6caf637c",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Hindi edition from introduction through references with the Japanese source: all five chapters, equations, Fano table, PG(2,7) construction, order-10/order-12 discussion, classification table, diagrams and conclusion. Restored the missing section hierarchy and conclusion, separated the 57-symbol/57-card sections, clarified scope and removed unsupported phrasing about the commercial deck."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Hindi terminology for finite/projective plane and order, incidence, duality, homogeneous coordinates, finite/Galois field, BIBD/Fisher inequality, mutually orthogonal Latin squares, and SAT certificates. Corrected the mistaken “incircle” label for the circle through the triangle side midpoints and corrected the parallel-line exception wording. AI review; no native-speaker sign-off."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked N=n^2+n+1 and incidence counts; Fano vector/XOR and cyclic difference constructions; PG(2,7) counts and lines; BIBD double counts, determinant/rank Fisher argument; Bose/MOLS equivalence; Bruck–Ryser–Chowla scope; order-10 certificate qualification and order-12 open scope. The table now names the Hall plane, its dual, and the Hughes plane of order 9."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Neither edition contains executable code. Inspected both Mermaid diagrams for construction and existence-status branches, card/point counts, and the limitation to complete projective planes. Hugo 0.139.0 isolated build rendered all 13 existing editions; Hindi and Arabic pages each contain two Mermaid blocks and zero replacement characters."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared five existing Hindi references and restored the source references to finite-field notes, Lam search materials, and the order-12 status record. Verified the current SAT certificate dataset and order-12 record pages load; citation metadata was compared with the Japanese edition. DOI target reachability was not fully established by the browser tool; link checks are selective."
+        }
+      },
+      "summary": "Full-scope AI review of the current Hindi edition against the Japanese source. Restored source-aligned section hierarchy and conclusion, expanded the coordinate and Fisher proofs, corrected a geometry mistranslation and the order-10 SAT wording, and named the order-9 plane classes. Mathematical content, diagrams, table, references, exact hashes and isolated rendered output were checked.",
+      "limitations": [
+        "Reviewer is Codex (AI); Hindi style, idiom, and technical register have not received native-speaker editorial sign-off.",
+        "Build was isolated to this article bundle; no browser visual or accessibility inspection, full-site build, publication, or post-publication verification has been completed.",
+        "External reference reachability was checked selectively; DOI destinations were not all independently resolved.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/finite-projective-planes-fano-plane-combinatorial-design-dobble-mathematics/index.id.md": {
+      "source": "post/finite-projective-planes-fano-plane-combinatorial-design-dobble-mathematics/index.ja.md",
+      "sourceHash": "d34323f58c30315803decf851c7b300f6a25635f5b44820f1d0c7b74fe67a719",
+      "translationHash": "a1a270e445632cfe3594cafa0c2c086e24d4df28b7d93677f7018fafdde0afd0",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full Indonesian edition with the Japanese source, including the introduction, all five chapters, both diagrams, equations, card-construction table, conclusion and references. Restored headings 2.1–5.5, the 4.4 commercial-card caveat and conclusion; clarified that mathematical nonexistence results apply to complete projective planes."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Indonesian terms for bidang proyektif, orde, titik/garis, insidensi, dualitas, koordinat homogen, lapangan hingga/Galois, BIBD, ketaksamaan Fisher, bujursangkar Latin saling ortogonal, and SAT certificate. Corrected “lingkaran dalam” to circle through the side midpoints and named the Hall plane, its dual, and Hughes plane."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked finite-plane counts, Fano vector/XOR and cyclic-shift constructions, PG(2,7) point/line formulas, homogeneous-coordinate incidence axioms, Singer difference set, BIBD double counts and determinant/rank Fisher proof, Bose/MOLS equivalence, Bruck–Ryser–Chowla condition, and order-10/order-12 scopes. Replaced the table’s ambiguous SAT wording with the third-party-checkable-certificate and non-completely-formal-proof qualification."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Neither edition contains executable code. Inspected both Mermaid flowcharts for prime-power construction and order-6/order-10/order-12 branches and complete-plane scope. Hugo 0.139.0 isolated build rendered 13 existing editions; Indonesian, Hindi and Arabic each have two Mermaid blocks and zero replacement characters."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared Indonesian citations with the Japanese bibliography and restored missing finite-field, Lam search-history and order-12 status references. The current Zenodo certificate dataset, Lam history page and TheoremDB status page are reachable. DOI destination reachability was not exhaustively verified."
+        }
+      },
+      "summary": "Full-scope AI review of the Indonesian edition against the Japanese source. Restored section hierarchy and conclusion, expanded the coordinate and Fisher arguments, corrected the Fano diagram circle label and order-10 SAT wording, and completed the order-9 classification names and references. Exact file hashes and isolated-render checks are recorded.",
+      "limitations": [
+        "Reviewer is Codex (AI); Indonesian language and technical terminology have not received native-speaker editorial sign-off.",
+        "Build was isolated to the article; full-site build, browser visual/accessibility inspection, publication and post-publication verification remain pending.",
+        "External link reachability was checked selectively; DOI resolution was not exhaustive.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/finite-projective-planes-fano-plane-combinatorial-design-dobble-mathematics/index.ru.md": {
+      "source": "post/finite-projective-planes-fano-plane-combinatorial-design-dobble-mathematics/index.ja.md",
+      "sourceHash": "d34323f58c30315803decf851c7b300f6a25635f5b44820f1d0c7b74fe67a719",
+      "translationHash": "285f98fd781e81d30aed9f12bb649043471e5666bf31a4ddebdd69cc4f79e1ca",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Russian edition with the Japanese source from introduction to references, including all chapters, formulas, Fano table, coordinate construction, two Mermaid diagrams, order-10/order-12 discussion, status table and conclusion. Restored section hierarchy and conclusion, clarified commercial 55-card scope, and corrected table/diagram order-10 wording."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Russian usage for конечная проективная плоскость, порядок, точка/прямая, инцидентность, однородные координаты, конечное поле, BIBD, неравенство Фишера, ортогональные латинские квадраты, and SAT certificate. Corrected the false “incircle” label and added the names Hall plane, its dual, and Hughes plane."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked order/count formulas; Fano vector/XOR and cyclic constructions; PG(2,7) counts and line classes; coordinate proof of point/line incidence and non-degeneracy; BIBD double counts and Fisher determinant/rank argument; Bose/MOLS equivalence; Bruck–Ryser–Chowla condition; order-10 certificate scope and non-formalization caveat; order-12 open status."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Neither edition contains executable code. Inspected both Mermaid flowcharts for prime-power construction and exclusion/open-question branches, point/card counts, and complete-plane scope. Hugo 0.139.0 isolated build rendered 13 existing editions; Russian, Indonesian, Hindi and Arabic each contain two Mermaid blocks and zero replacement characters."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared the Russian citations with the Japanese bibliography and restored references to finite-field notes, Lam search materials and the order-12 status record. The Zenodo certificate dataset, Lam search-history page and current TheoremDB status page load; DOI targets were not exhaustively probed."
+        }
+      },
+      "summary": "Full-scope AI review of the Russian edition against the Japanese source. Restored the article section hierarchy and conclusion, expanded coordinate, Fisher and MOLS derivations, corrected the Fano circle mistranslation and order-10 SAT description, and completed the order-9 classification names and bibliography. Exact hashes and isolated-build evidence are recorded.",
+      "limitations": [
+        "Reviewer is Codex (AI); Russian idiom and technical register have not received native-speaker editorial sign-off.",
+        "Build was isolated to this article; no browser visual/accessibility inspection, full-site build, publication, or post-publication verification has been completed.",
+        "External link reachability was checked selectively; DOI endpoints were not exhaustively verified.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/finite-projective-planes-fano-plane-combinatorial-design-dobble-mathematics/index.zh-tw.md": {
+      "source": "post/finite-projective-planes-fano-plane-combinatorial-design-dobble-mathematics/index.ja.md",
+      "sourceHash": "d34323f58c30315803decf851c7b300f6a25635f5b44820f1d0c7b74fe67a719",
+      "translationHash": "bec30bd8690c9bfe21e69752df7a116593989f9df41a89dccb2815c98b59b198",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full Traditional Chinese edition with the Japanese source, including all chapters, displayed formulas, Fano construction table, PG(2,7) incidence proof and recipe, two Mermaid diagrams, order-6/order-10/order-12 claims, classification table, conclusion and references. Restored section hierarchy and conclusion, separated the commercial 55-card caveat, and limited nonexistence claims to complete projective planes."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Traditional Chinese usage for 有限射影平面, 階數, 點/直線, incidence and duality, 齊次座標, 伽羅瓦體, BIBD, 費雪不等式, 正交拉丁方, and SAT certificates. Corrected the false “incircle” description to a circle through the three side midpoints and qualified the order-10 SAT result."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked N=n^2+n+1; Fano vector/XOR and difference-set constructions; finite-field point and line counts; coordinate proof for unique joining line, intersection and non-degeneracy; Singer construction; BIBD/Fisher determinant and rank argument; Bose/MOLS equivalence; Bruck–Ryser–Chowla condition; order-10 certificate limitations and order-12 open scope. The order-9 table names Hall, dual Hall and Hughes planes."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Neither edition contains executable code. Checked both Mermaid diagrams for prime-power construction and order-10/open-order-12 branches, counts and complete-plane scope. Hugo 0.139.0 isolated article build exited 0 and rendered all 13 existing localized editions; all output pages have two Mermaid blocks and zero replacement characters."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared Traditional Chinese bibliography citations with the Japanese references and added the finite-field reference, Lam search materials, and current order-12 status record. The Zenodo certificate dataset, Lam history page and TheoremDB status page load. DOI target reachability was checked selectively, not exhaustively."
+        }
+      },
+      "summary": "Full-scope AI review of the Traditional Chinese edition against the Japanese source. Restored the source-aligned section structure and conclusion, corrected the Fano diagram geometry, added the missing coordinate axioms and Fisher derivation, and clarified complete-plane scope and order-10 SAT evidence. Exact hashes and all-locale isolated-build results are recorded.",
+      "limitations": [
+        "Reviewer is Codex (AI); Traditional Chinese idiom and technical terminology have not received native-speaker editorial sign-off.",
+        "Build was isolated to this article; no browser visual/accessibility inspection, full-site build, publication, or post-publication verification has been completed.",
+        "External link reachability was checked selectively; DOI destinations were not exhaustively verified.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    }
+  },
+  "build": {
+    "date": "2026-12-16",
+    "reviewer": "Codex (AI)",
+    "reviewKind": "ai",
+    "command": "hugo --contentDir <temporary content directory containing these five reviewed article bundles> --destination <temporary output> --minify --disableKinds home,section,taxonomy,term,RSS,sitemap,robotsTXT",
+    "hugoVersion": "0.139.0 extended windows/amd64",
+    "result": "success",
+    "generatedLocalizedArticlePages": 13,
+    "staticHtmlChecks": "All pages passed language, canonical, 14 unique hreflang and target, image-alt, duplicate-ID, and replacement-character checks.",
+    "evidence": "docs/translation-review/post/finite-projective-planes-fano-plane-combinatorial-design-dobble-mathematics/render-2026-12-16.json",
+    "limitations": [
+      "Build contained five isolated article bundles; not a full production-site build.",
+      "No browser, assistive-technology, deployed-page, or post-publication review was performed."
+    ]
+  }
+}

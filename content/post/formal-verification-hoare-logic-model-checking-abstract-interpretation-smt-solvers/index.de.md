@@ -25,9 +25,10 @@ In seinen 1970 veröffentlichten *Notes on Structured Programming* schrieb der T
 > <strong>"Program testing can be used to show the presence of bugs, but never to show their absence!"</strong>
 > (Programmtests können dazu benutzt werden, die Anwesenheit von Fehlern zu zeigen, aber niemals deren Abwesenheit!)
 
+Endliche Tests können eine Eigenschaft für einen endlichen Eingabebereich belegen, wenn alle Fälle geprüft werden. Eine bestandene, nicht vollständige Stichprobe beweist dagegen im Allgemeinen nicht die Korrektheit für alle Eingaben.
+
 Selbst eine elementare Funktion `f(x, y)`, die lediglich zwei vorzeichenbehaftete 64-Bit-Ganzzahlen (`int64_t`) entgegennimmt, besitzt eine astronomische Anzahl möglicher Eingabepaare:
 
-Endliche Tests können eine Eigenschaft für einen endlichen Eingabebereich belegen, wenn alle Fälle geprüft werden. Eine bestandene, nicht vollständige Stichprobe beweist dagegen im Allgemeinen nicht die Korrektheit für alle Eingaben.
 $$N_{\text{inputs}} = 2^{64} \times 2^{64} = 2^{128} \approx 3{,}4028 \times 10^{38}$$
 
 Würde ein Supercomputer <strong>eine Milliarde ($10^9$) Tests pro Sekunde</strong> ausführen, dauerte der vollständige Test aller Eingaben rund <strong>$1{,}08 \times 10^{22}$ Jahre</strong> – das 780-Milliarden-Fache des Alters unseres Universums! Kommen dynamischer Heap-Speicher, Netzwerkverzögerungen und nichtdeterministische Thread-Verschränkungen (Interleavings) hinzu, können die Ausführungsräume je nach Modell und Annahmen unbeschränkt oder unendlich sein.
@@ -49,7 +50,7 @@ public static int binarySearch(int[] a, int key) {
 }
 ```
 
-Sobald die Summe `low + high` bei großen Arrays das Maximum einer vorzeichenbehafteten 32-Bit-Ganzzahl ($2^{31} - 1 = 2.147.483.647$) überschreitet, läuft die Addition im Zweierkomplement in eine negative Zahl über und löst sofort eine `ArrayIndexOutOfBoundsException` aus. [[Blochs Originalbericht von 2006]](https://research.google/blog/extra-extra-read-all-about-it-nearly-all-binary-searches-and-mergesorts-are-broken/)
+Sobald die Summe `low + high` bei großen Arrays das Maximum einer vorzeichenbehafteten 32-Bit-Ganzzahl ($2^{31} - 1 = 2.147.483.647$) überschreitet, läuft das Additionsergebnis in Java im Zweierkomplement in eine negative Zahl über; die Addition selbst löst keine Ausnahme aus. Der negative Wert von `mid` kann jedoch beim Zugriff `a[mid]` eine `ArrayIndexOutOfBoundsException` auslösen. [[Blochs Originalbericht von 2006]](https://research.google/blog/extra-extra-read-all-about-it-nearly-all-binary-searches-and-mergesorts-are-broken/) ([Java Language Specification, §4.2.2](https://docs.oracle.com/javase/specs/jls/se17/html/jls-4.html#jls-4.2.2))
 
 ### 1.2 Das Halteproblem von Turing (1936) und der Satz von Rice (1953)
 
@@ -114,7 +115,7 @@ $$\begin{aligned}
 Für Schleifen braucht man ein Invariant und Nachweise für Initialisierung, Erhaltung und die Bedingung beim Austritt; das zeigt nur partielle Korrektheit. Für totale Korrektheit muss zusätzlich ein Maß in einer wohlfundierten Ordnung bei jeder Iteration abnehmen. Im folgenden Dafny-Beispiel übernimmt `decreases high - low` diese Aufgabe. Daraus entstehen Beweispflichten, aber keine vollautomatische Verifikation beliebiger Programme.
 ### Berechnung der schwächsten Vorbedingung
 
-Die Berechnung der schwächsten Vorbedingung (wp) bildet eine Nachbedingung $Q$ auf das schwächste Prädikat über Anfangszuständen ab, das garantiert, dass der Befehl $C$ terminiert und $Q$ erfüllt. Es gilt etwa: $\mathrm{wp}(\mathrm{skip},Q)=Q$, $\mathrm{wp}(x:=E,Q)=Q[E/x]$ und $\mathrm{wp}(C_1;C_2,Q)=\mathrm{wp}(C_1,\mathrm{wp}(C_2,Q))$; bei einer Verzweigung werden die durch die jeweilige Bedingung bewachten Zweigpflichten konjugiert. Für Schleifen müssen die Beweispflichten Initialisierung, Erhaltung der Invariante und Austrittsbedingung abdecken. Totale Korrektheit erfordert zusätzlich ein Maß, das in einer wohlfundierten Ordnung abnimmt. Diese Pflichten strukturieren den Beweis, automatisieren aber nicht die vollständige Verifikation beliebiger Programme. [Dijkstra, EWD 472](https://www.cs.utexas.edu/~EWD/transcriptions/EWD04xx/EWD472.html)
+Die Berechnung der schwächsten Vorbedingung (wp) bildet eine Nachbedingung $Q$ auf das schwächste Prädikat über Anfangszuständen ab, das garantiert, dass der Befehl $C$ terminiert und $Q$ erfüllt.
 
 ### 2.2 Beispiel: Binärsuche in Dafny spezifizieren und Beweispflichten untersuchen
 
@@ -154,14 +155,14 @@ Bei der **symbolischen Ausführung** verwendet das Werkzeug symbolische Eingaben
 
 ### 3.1 Kripke-Strukturen, LTL / CTL, Sicherheit (Safety) und Lebendigkeit (Liveness)
 
-Für nebenläufige und verteilte Protokolle erfanden <strong>Edmund M. Clarke</strong>, <strong>E. Allen Emerson</strong> und <strong>Joseph Sifakis</strong> 1981 das <strong>Model Checking</strong> (Turing Award 2007), während <strong>Leslie Lamport</strong> <strong>TLA+</strong> entwickelte (Turing Award 2013). Ein System wird als <strong>Kripke-Struktur</strong> $M = (S, S_0, R, L)$ modelliert und mit <strong>Linearer Temporaler Logik (LTL)</strong> oder <strong>Computation Tree Logic (CTL)</strong> (Amir Pnueli, 1977) spezifiziert:
+Die zeitliche Modellprüfung ging aus unabhängigen Arbeiten von Clarke und Emerson (1981) sowie Queille und Sifakis (1982) hervor. Clarke, Emerson und Sifakis erhielten 2007 den Turing Award für ihre Beiträge zur Entwicklung des Model Checking. Leslie Lamport entwickelte TLA+ und erhielt den Turing Award 2013 für seine Beiträge zu verteilten und nebenläufigen Systemen. Das System wird üblicherweise als endliches Zustandsmodell oder endliche Abstraktion dargestellt; Eigenschaften werden mit LTL oder CTL formuliert. Ergebnisse gelten für das kodierte Modell und seine Annahmen. ([Clarke and Lerda, 2007](https://www.cs.cmu.edu/~flerda/publications/clarke07model.pdf); [ACM award announcement](https://www.acm.org/binaries/content/assets/press_releases/turing-award-13b.pdf))
 
 1. <strong>Sicherheit (Safety — „Nichts Schlimmes passiert jemals“)</strong>: Gegenseitiger Ausschluss (Mutual Exclusion):
    $$\text{LTL}: \quad \mathbf{G}\, \neg (\text{crit}_1 \land \text{crit}_2) \qquad \text{CTL}: \quad \mathbf{AG}\, \neg (\text{crit}_1 \land \text{crit}_2)$$
 2. <strong>Lebendigkeit (Liveness — „Etwas Gutes passiert schließlich garantiert“)</strong>: Freiheit von Aushungerung (Starvation Freedom):
    $$\text{LTL}: \quad \mathbf{G}\, (\text{req}_1 \implies \mathbf{F}\, \text{crit}_1) \qquad \text{CTL}: \quad \mathbf{AG}\, (\text{req}_1 \implies \mathbf{AF}\, \text{crit}_1)$$
 
-Diese Formel beschreibt eine Fortschrittsanforderung, garantiert für sich allein aber keinen Fortschritt der Implementierung. Hängt der Fortschritt von der Planung ab, müssen die Fairnessannahmen für die betreffenden Aktionen angegeben werden; ohne sie kann das Modell einen dauerhaft ausführbaren Prozess unbegrenzt aufschieben.
+Diese Liveness-Formel beschreibt eine Fortschrittsanforderung im Modell, garantiert aber nicht selbst, dass eine Implementierung Fortschritt macht. Hängt der Fortschritt von der Planung ab, müssen die relevanten Fairness-Annahmen im Modell festgelegt werden; andernfalls kann ein ausführbarer Prozess unbegrenzt aufgeschoben werden.
 
 ### 3.2 Büchi-Automaten, BDDs, IC3 und TLA+ bei [Amazon Web Services (AWS)](https://lamport.azurewebsites.net/tla/formal-methods-amazon.pdf)
 
@@ -236,8 +237,6 @@ Numerische Domänen unterscheiden sich darin, welche Beziehungen zwischen Variab
 Statische Analysen nähern erreichbare Zustände üblicherweise durch eine sichere Oberapproximation an und können deshalb Fehlalarme erzeugen. Eine Aussage gilt nur für die untersuchte Eigenschaft, das Modell und die getroffenen Annahmen. [Arbeit zur Oktagondomäne](https://mine.perso.lip6.fr/publi/article-mine-HOSC06.pdf), [zur Effizienz konvexer Polyeder](https://doi.org/10.1016/j.entcs.2018.03.004)
 
 Bei Schleifenanalysen werden abstrakte Zustände iteriert, um einen Fixpunkt anzunähern. Der <strong>Widening-Operator (∇)</strong> beschleunigt die Konvergenz durch Extrapolation wachsender Folgen und führt nach endlich vielen Schritten zu einem sicheren Postfixpunkt. Narrowing kann die Präzision erhöhen; das Ergebnis hängt jedoch von den Operatoren und der Iterationsreihenfolge ab und ist im Allgemeinen nicht der kleinste abstrakte Fixpunkt. [Originalarbeit von Cousot und Cousot (1977)](https://www.di.ens.fr/~cousot/COUSOTpapers/publications.www/CousotCousot-POPL-77-ACM-p238--252-1977.pdf)
-
-Auch die Kosten unterscheiden sich: Die übliche DBM-Abschlussoperation für Oktagone benötigt bei rationalen/reellen Nebenbedingungen Zeit $O(n^3)$; eine hochpräzise Ganzzahlbehandlung kann im schlechtesten Fall $O(n^4)$ erreichen; Operationen auf konvexen Polyedern haben im schlechtesten Fall eine exponentielle Komplexität bezüglich der Dimension. Die tatsächlichen Kosten hängen von Darstellung und Operation ab.
 
 ## 5. Säule 4: Interaktive Theorembeweiser (Coq / Lean 4 / Isabelle) und Gesamtvergleich
 

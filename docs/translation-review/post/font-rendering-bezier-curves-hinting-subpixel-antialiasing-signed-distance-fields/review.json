@@ -1,0 +1,464 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/font-rendering-bezier-curves-hinting-subpixel-antialiasing-signed-distance-fields/index.ar.md": {
+      "source": "post/font-rendering-bezier-curves-hinting-subpixel-antialiasing-signed-distance-fields/index.ja.md",
+      "sourceHash": "fcd1a9340ebc09291bc001994f209ed8461d874747fefe2e1f878b148e26fe6f",
+      "translationHash": "72d5d74370f7560d649cea9cb9c352b3e885c5ead8c5c5583447820086f05c20",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文の全節と照合し、輪郭幾何・ラスタライズ・塗り規則・被覆率・ヒンティング・サブピクセル・色合成・距離場・GPU描画の意味と条件を確認。過度な断定や原理の混同を修正。 2026-12-16 差分確認: 図の工程ラベルを日本語原文の概要と再照合し、短く読みやすい各言語表現に修正。簡体字中国語版の重複段落も削除。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Bezier曲線、TrueType/CFF、ヒンティング、巻数、画素被覆率、LCD、sRGB、SDF/MSDF、Slug/Velloの用語を本文・図表・コード表記で照合。 2026-12-16 差分確認: 13言語の図ラベルで Unicode/グリフ/輪郭/画素被覆/色合成の用語を対応させ、工程番号をリストと誤認されない丸数字に統一。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "数式、数値例、塗り規則、被覆率、LCDフィルタ係数、色変換、SDF式を照合。Edge生成DOMでKaTeXノード 58 件、描画エラー0件。 2026-12-16 現行版を隔離Hugo出力からEdgeで描画し、KaTeXエラーなしを確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行可能コード例はなし。インライン識別子とMermaid図 2 点を確認し、Edgeで全図をSVG描画。Mermaid構文エラー0件。日本語版のASCII画素配置図も確認。 2026-12-16 Mermaidの番号付きラベルがMarkdownリストとして誤解析される不具合を修正。現行13ページすべての図がSVG描画され、構文エラー・JSエラー・重複IDは0件。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "現行版の各記事内参考URLを確認。全13版を通じた外部URL 10種類をHTTPで確認（200またはRange 206）。記事内の同一サイトリンク・画像・フラグメント参照はなし。別途、13ページのcanonicalと言語alternate 14値、生成済み翻訳先を検査。サイト全体の他記事へのリンク・公開後確認は未実施。"
+        }
+      },
+      "summary": "本文を日本語原文と全節で照合。各描画方式を適用条件と限界を添えて説明するよう整え、サブピクセルの理想化例と実表示を区別し、技術的な誤断定を修正。参考資料を確認し、数式・Mermaid図をブラウザ描画で検査。 2026-12-16: Mermaid工程図を各言語で短く再構成して表示崩れとリスト解釈を修正。簡体字中国語の重複段落を除き、簡体字・繁体字中国語の参考文献重複を整理。現行ハッシュに更新。",
+      "limitations": [
+        "AIによる校閲。母語話者および専門家による独立校閲は未実施。",
+        "記事単独Hugoビルドのみ実施。全サイト統合ビルド・公開・公開後確認は未実施。全サイトビルド試行は約8 GBのメモリ使用後に停止。",
+        "全13版のブラウザDOM描画は確認したが、全文の視覚確認は未実施。英語版の初期表示のみスクリーンショットで視覚確認。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/font-rendering-bezier-curves-hinting-subpixel-antialiasing-signed-distance-fields/index.de.md": {
+      "source": "post/font-rendering-bezier-curves-hinting-subpixel-antialiasing-signed-distance-fields/index.ja.md",
+      "sourceHash": "fcd1a9340ebc09291bc001994f209ed8461d874747fefe2e1f878b148e26fe6f",
+      "translationHash": "6f425c4a0854e6b8767ed520786cc9a05961295d1a11adbd77ead10a0a88a65b",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文の全節と照合し、輪郭幾何・ラスタライズ・塗り規則・被覆率・ヒンティング・サブピクセル・色合成・距離場・GPU描画の意味と条件を確認。過度な断定や原理の混同を修正。 2026-12-16 差分確認: 図の工程ラベルを日本語原文の概要と再照合し、短く読みやすい各言語表現に修正。簡体字中国語版の重複段落も削除。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Bezier曲線、TrueType/CFF、ヒンティング、巻数、画素被覆率、LCD、sRGB、SDF/MSDF、Slug/Velloの用語を本文・図表・コード表記で照合。 2026-12-16 差分確認: 13言語の図ラベルで Unicode/グリフ/輪郭/画素被覆/色合成の用語を対応させ、工程番号をリストと誤認されない丸数字に統一。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "数式、数値例、塗り規則、被覆率、LCDフィルタ係数、色変換、SDF式を照合。Edge生成DOMでKaTeXノード 56 件、描画エラー0件。 2026-12-16 現行版を隔離Hugo出力からEdgeで描画し、KaTeXエラーなしを確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行可能コード例はなし。インライン識別子とMermaid図 2 点を確認し、Edgeで全図をSVG描画。Mermaid構文エラー0件。日本語版のASCII画素配置図も確認。 2026-12-16 Mermaidの番号付きラベルがMarkdownリストとして誤解析される不具合を修正。現行13ページすべての図がSVG描画され、構文エラー・JSエラー・重複IDは0件。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "現行版の各記事内参考URLを確認。全13版を通じた外部URL 10種類をHTTPで確認（200またはRange 206）。記事内の同一サイトリンク・画像・フラグメント参照はなし。別途、13ページのcanonicalと言語alternate 14値、生成済み翻訳先を検査。サイト全体の他記事へのリンク・公開後確認は未実施。"
+        }
+      },
+      "summary": "本文を日本語原文と全節で照合。各描画方式を適用条件と限界を添えて説明するよう整え、サブピクセルの理想化例と実表示を区別し、技術的な誤断定を修正。参考資料を確認し、数式・Mermaid図をブラウザ描画で検査。 2026-12-16: Mermaid工程図を各言語で短く再構成して表示崩れとリスト解釈を修正。簡体字中国語の重複段落を除き、簡体字・繁体字中国語の参考文献重複を整理。現行ハッシュに更新。",
+      "limitations": [
+        "AIによる校閲。母語話者および専門家による独立校閲は未実施。",
+        "記事単独Hugoビルドのみ実施。全サイト統合ビルド・公開・公開後確認は未実施。全サイトビルド試行は約8 GBのメモリ使用後に停止。",
+        "全13版のブラウザDOM描画は確認したが、全文の視覚確認は未実施。英語版の初期表示のみスクリーンショットで視覚確認。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/font-rendering-bezier-curves-hinting-subpixel-antialiasing-signed-distance-fields/index.en.md": {
+      "source": "post/font-rendering-bezier-curves-hinting-subpixel-antialiasing-signed-distance-fields/index.ja.md",
+      "sourceHash": "fcd1a9340ebc09291bc001994f209ed8461d874747fefe2e1f878b148e26fe6f",
+      "translationHash": "216eced4b5d5143ee9f287597f6d2f26d905f40992d03727639f1f63038b3db1",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文の全節と照合し、輪郭幾何・ラスタライズ・塗り規則・被覆率・ヒンティング・サブピクセル・色合成・距離場・GPU描画の意味と条件を確認。過度な断定や原理の混同を修正。 2026-12-16 差分確認: 図の工程ラベルを日本語原文の概要と再照合し、短く読みやすい各言語表現に修正。簡体字中国語版の重複段落も削除。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Bezier曲線、TrueType/CFF、ヒンティング、巻数、画素被覆率、LCD、sRGB、SDF/MSDF、Slug/Velloの用語を本文・図表・コード表記で照合。 2026-12-16 差分確認: 13言語の図ラベルで Unicode/グリフ/輪郭/画素被覆/色合成の用語を対応させ、工程番号をリストと誤認されない丸数字に統一。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "数式、数値例、塗り規則、被覆率、LCDフィルタ係数、色変換、SDF式を照合。Edge生成DOMでKaTeXノード 208 件、描画エラー0件。 2026-12-16 現行版を隔離Hugo出力からEdgeで描画し、KaTeXエラーなしを確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行可能コード例はなし。インライン識別子とMermaid図 1 点を確認し、Edgeで全図をSVG描画。Mermaid構文エラー0件。日本語版のASCII画素配置図も確認。 2026-12-16 Mermaidの番号付きラベルがMarkdownリストとして誤解析される不具合を修正。現行13ページすべての図がSVG描画され、構文エラー・JSエラー・重複IDは0件。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "現行版の各記事内参考URLを確認。全13版を通じた外部URL 10種類をHTTPで確認（200またはRange 206）。記事内の同一サイトリンク・画像・フラグメント参照はなし。別途、13ページのcanonicalと言語alternate 14値、生成済み翻訳先を検査。サイト全体の他記事へのリンク・公開後確認は未実施。"
+        }
+      },
+      "summary": "本文を日本語原文と全節で照合。各描画方式を適用条件と限界を添えて説明するよう整え、サブピクセルの理想化例と実表示を区別し、技術的な誤断定を修正。参考資料を確認し、数式・Mermaid図をブラウザ描画で検査。 2026-12-16: Mermaid工程図を各言語で短く再構成して表示崩れとリスト解釈を修正。簡体字中国語の重複段落を除き、簡体字・繁体字中国語の参考文献重複を整理。現行ハッシュに更新。",
+      "limitations": [
+        "AIによる校閲。母語話者および専門家による独立校閲は未実施。",
+        "記事単独Hugoビルドのみ実施。全サイト統合ビルド・公開・公開後確認は未実施。全サイトビルド試行は約8 GBのメモリ使用後に停止。",
+        "全13版のブラウザDOM描画は確認したが、全文の視覚確認は未実施。英語版の初期表示のみスクリーンショットで視覚確認。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/font-rendering-bezier-curves-hinting-subpixel-antialiasing-signed-distance-fields/index.es.md": {
+      "source": "post/font-rendering-bezier-curves-hinting-subpixel-antialiasing-signed-distance-fields/index.ja.md",
+      "sourceHash": "fcd1a9340ebc09291bc001994f209ed8461d874747fefe2e1f878b148e26fe6f",
+      "translationHash": "d36e9b2f86c732a20b786433014185e866c65c373a06277682730a8a542a4e65",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文の全節と照合し、輪郭幾何・ラスタライズ・塗り規則・被覆率・ヒンティング・サブピクセル・色合成・距離場・GPU描画の意味と条件を確認。過度な断定や原理の混同を修正。 2026-12-16 差分確認: 図の工程ラベルを日本語原文の概要と再照合し、短く読みやすい各言語表現に修正。簡体字中国語版の重複段落も削除。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Bezier曲線、TrueType/CFF、ヒンティング、巻数、画素被覆率、LCD、sRGB、SDF/MSDF、Slug/Velloの用語を本文・図表・コード表記で照合。 2026-12-16 差分確認: 13言語の図ラベルで Unicode/グリフ/輪郭/画素被覆/色合成の用語を対応させ、工程番号をリストと誤認されない丸数字に統一。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "数式、数値例、塗り規則、被覆率、LCDフィルタ係数、色変換、SDF式を照合。Edge生成DOMでKaTeXノード 57 件、描画エラー0件。 2026-12-16 現行版を隔離Hugo出力からEdgeで描画し、KaTeXエラーなしを確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行可能コード例はなし。インライン識別子とMermaid図 2 点を確認し、Edgeで全図をSVG描画。Mermaid構文エラー0件。日本語版のASCII画素配置図も確認。 2026-12-16 Mermaidの番号付きラベルがMarkdownリストとして誤解析される不具合を修正。現行13ページすべての図がSVG描画され、構文エラー・JSエラー・重複IDは0件。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "現行版の各記事内参考URLを確認。全13版を通じた外部URL 10種類をHTTPで確認（200またはRange 206）。記事内の同一サイトリンク・画像・フラグメント参照はなし。別途、13ページのcanonicalと言語alternate 14値、生成済み翻訳先を検査。サイト全体の他記事へのリンク・公開後確認は未実施。"
+        }
+      },
+      "summary": "本文を日本語原文と全節で照合。各描画方式を適用条件と限界を添えて説明するよう整え、サブピクセルの理想化例と実表示を区別し、技術的な誤断定を修正。参考資料を確認し、数式・Mermaid図をブラウザ描画で検査。 2026-12-16: Mermaid工程図を各言語で短く再構成して表示崩れとリスト解釈を修正。簡体字中国語の重複段落を除き、簡体字・繁体字中国語の参考文献重複を整理。現行ハッシュに更新。",
+      "limitations": [
+        "AIによる校閲。母語話者および専門家による独立校閲は未実施。",
+        "記事単独Hugoビルドのみ実施。全サイト統合ビルド・公開・公開後確認は未実施。全サイトビルド試行は約8 GBのメモリ使用後に停止。",
+        "全13版のブラウザDOM描画は確認したが、全文の視覚確認は未実施。英語版の初期表示のみスクリーンショットで視覚確認。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/font-rendering-bezier-curves-hinting-subpixel-antialiasing-signed-distance-fields/index.fr.md": {
+      "source": "post/font-rendering-bezier-curves-hinting-subpixel-antialiasing-signed-distance-fields/index.ja.md",
+      "sourceHash": "fcd1a9340ebc09291bc001994f209ed8461d874747fefe2e1f878b148e26fe6f",
+      "translationHash": "d1edd611561617e1118a319fd0aa38bff9c12f7a0fc61680a721ee237e166fef",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文の全節と照合し、輪郭幾何・ラスタライズ・塗り規則・被覆率・ヒンティング・サブピクセル・色合成・距離場・GPU描画の意味と条件を確認。過度な断定や原理の混同を修正。 2026-12-16 差分確認: 図の工程ラベルを日本語原文の概要と再照合し、短く読みやすい各言語表現に修正。簡体字中国語版の重複段落も削除。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Bezier曲線、TrueType/CFF、ヒンティング、巻数、画素被覆率、LCD、sRGB、SDF/MSDF、Slug/Velloの用語を本文・図表・コード表記で照合。 2026-12-16 差分確認: 13言語の図ラベルで Unicode/グリフ/輪郭/画素被覆/色合成の用語を対応させ、工程番号をリストと誤認されない丸数字に統一。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "数式、数値例、塗り規則、被覆率、LCDフィルタ係数、色変換、SDF式を照合。Edge生成DOMでKaTeXノード 57 件、描画エラー0件。 2026-12-16 現行版を隔離Hugo出力からEdgeで描画し、KaTeXエラーなしを確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行可能コード例はなし。インライン識別子とMermaid図 2 点を確認し、Edgeで全図をSVG描画。Mermaid構文エラー0件。日本語版のASCII画素配置図も確認。 2026-12-16 Mermaidの番号付きラベルがMarkdownリストとして誤解析される不具合を修正。現行13ページすべての図がSVG描画され、構文エラー・JSエラー・重複IDは0件。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "現行版の各記事内参考URLを確認。全13版を通じた外部URL 10種類をHTTPで確認（200またはRange 206）。記事内の同一サイトリンク・画像・フラグメント参照はなし。別途、13ページのcanonicalと言語alternate 14値、生成済み翻訳先を検査。サイト全体の他記事へのリンク・公開後確認は未実施。"
+        }
+      },
+      "summary": "本文を日本語原文と全節で照合。各描画方式を適用条件と限界を添えて説明するよう整え、サブピクセルの理想化例と実表示を区別し、技術的な誤断定を修正。参考資料を確認し、数式・Mermaid図をブラウザ描画で検査。 2026-12-16: Mermaid工程図を各言語で短く再構成して表示崩れとリスト解釈を修正。簡体字中国語の重複段落を除き、簡体字・繁体字中国語の参考文献重複を整理。現行ハッシュに更新。",
+      "limitations": [
+        "AIによる校閲。母語話者および専門家による独立校閲は未実施。",
+        "記事単独Hugoビルドのみ実施。全サイト統合ビルド・公開・公開後確認は未実施。全サイトビルド試行は約8 GBのメモリ使用後に停止。",
+        "全13版のブラウザDOM描画は確認したが、全文の視覚確認は未実施。英語版の初期表示のみスクリーンショットで視覚確認。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/font-rendering-bezier-curves-hinting-subpixel-antialiasing-signed-distance-fields/index.hi.md": {
+      "source": "post/font-rendering-bezier-curves-hinting-subpixel-antialiasing-signed-distance-fields/index.ja.md",
+      "sourceHash": "fcd1a9340ebc09291bc001994f209ed8461d874747fefe2e1f878b148e26fe6f",
+      "translationHash": "70c82eee5fc26c6df44147225d63dd0ff37b68129728241408134051a9f03150",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文の全節と照合し、輪郭幾何・ラスタライズ・塗り規則・被覆率・ヒンティング・サブピクセル・色合成・距離場・GPU描画の意味と条件を確認。過度な断定や原理の混同を修正。 2026-12-16 差分確認: 図の工程ラベルを日本語原文の概要と再照合し、短く読みやすい各言語表現に修正。簡体字中国語版の重複段落も削除。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Bezier曲線、TrueType/CFF、ヒンティング、巻数、画素被覆率、LCD、sRGB、SDF/MSDF、Slug/Velloの用語を本文・図表・コード表記で照合。 2026-12-16 差分確認: 13言語の図ラベルで Unicode/グリフ/輪郭/画素被覆/色合成の用語を対応させ、工程番号をリストと誤認されない丸数字に統一。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "数式、数値例、塗り規則、被覆率、LCDフィルタ係数、色変換、SDF式を照合。Edge生成DOMでKaTeXノード 64 件、描画エラー0件。 2026-12-16 現行版を隔離Hugo出力からEdgeで描画し、KaTeXエラーなしを確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行可能コード例はなし。インライン識別子とMermaid図 2 点を確認し、Edgeで全図をSVG描画。Mermaid構文エラー0件。日本語版のASCII画素配置図も確認。 2026-12-16 Mermaidの番号付きラベルがMarkdownリストとして誤解析される不具合を修正。現行13ページすべての図がSVG描画され、構文エラー・JSエラー・重複IDは0件。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "現行版の各記事内参考URLを確認。全13版を通じた外部URL 10種類をHTTPで確認（200またはRange 206）。記事内の同一サイトリンク・画像・フラグメント参照はなし。別途、13ページのcanonicalと言語alternate 14値、生成済み翻訳先を検査。サイト全体の他記事へのリンク・公開後確認は未実施。"
+        }
+      },
+      "summary": "本文を日本語原文と全節で照合。各描画方式を適用条件と限界を添えて説明するよう整え、サブピクセルの理想化例と実表示を区別し、技術的な誤断定を修正。参考資料を確認し、数式・Mermaid図をブラウザ描画で検査。 2026-12-16: Mermaid工程図を各言語で短く再構成して表示崩れとリスト解釈を修正。簡体字中国語の重複段落を除き、簡体字・繁体字中国語の参考文献重複を整理。現行ハッシュに更新。",
+      "limitations": [
+        "AIによる校閲。母語話者および専門家による独立校閲は未実施。",
+        "記事単独Hugoビルドのみ実施。全サイト統合ビルド・公開・公開後確認は未実施。全サイトビルド試行は約8 GBのメモリ使用後に停止。",
+        "全13版のブラウザDOM描画は確認したが、全文の視覚確認は未実施。英語版の初期表示のみスクリーンショットで視覚確認。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/font-rendering-bezier-curves-hinting-subpixel-antialiasing-signed-distance-fields/index.id.md": {
+      "source": "post/font-rendering-bezier-curves-hinting-subpixel-antialiasing-signed-distance-fields/index.ja.md",
+      "sourceHash": "fcd1a9340ebc09291bc001994f209ed8461d874747fefe2e1f878b148e26fe6f",
+      "translationHash": "861e79635b434bb30eb93f0d7d0a9b0bb63352a6d7c6744adcdcc3a158fbe137",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文の全節と照合し、輪郭幾何・ラスタライズ・塗り規則・被覆率・ヒンティング・サブピクセル・色合成・距離場・GPU描画の意味と条件を確認。過度な断定や原理の混同を修正。 2026-12-16 差分確認: 図の工程ラベルを日本語原文の概要と再照合し、短く読みやすい各言語表現に修正。簡体字中国語版の重複段落も削除。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Bezier曲線、TrueType/CFF、ヒンティング、巻数、画素被覆率、LCD、sRGB、SDF/MSDF、Slug/Velloの用語を本文・図表・コード表記で照合。 2026-12-16 差分確認: 13言語の図ラベルで Unicode/グリフ/輪郭/画素被覆/色合成の用語を対応させ、工程番号をリストと誤認されない丸数字に統一。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "数式、数値例、塗り規則、被覆率、LCDフィルタ係数、色変換、SDF式を照合。Edge生成DOMでKaTeXノード 61 件、描画エラー0件。 2026-12-16 現行版を隔離Hugo出力からEdgeで描画し、KaTeXエラーなしを確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行可能コード例はなし。インライン識別子とMermaid図 2 点を確認し、Edgeで全図をSVG描画。Mermaid構文エラー0件。日本語版のASCII画素配置図も確認。 2026-12-16 Mermaidの番号付きラベルがMarkdownリストとして誤解析される不具合を修正。現行13ページすべての図がSVG描画され、構文エラー・JSエラー・重複IDは0件。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "現行版の各記事内参考URLを確認。全13版を通じた外部URL 10種類をHTTPで確認（200またはRange 206）。記事内の同一サイトリンク・画像・フラグメント参照はなし。別途、13ページのcanonicalと言語alternate 14値、生成済み翻訳先を検査。サイト全体の他記事へのリンク・公開後確認は未実施。"
+        }
+      },
+      "summary": "本文を日本語原文と全節で照合。各描画方式を適用条件と限界を添えて説明するよう整え、サブピクセルの理想化例と実表示を区別し、技術的な誤断定を修正。参考資料を確認し、数式・Mermaid図をブラウザ描画で検査。 2026-12-16: Mermaid工程図を各言語で短く再構成して表示崩れとリスト解釈を修正。簡体字中国語の重複段落を除き、簡体字・繁体字中国語の参考文献重複を整理。現行ハッシュに更新。",
+      "limitations": [
+        "AIによる校閲。母語話者および専門家による独立校閲は未実施。",
+        "記事単独Hugoビルドのみ実施。全サイト統合ビルド・公開・公開後確認は未実施。全サイトビルド試行は約8 GBのメモリ使用後に停止。",
+        "全13版のブラウザDOM描画は確認したが、全文の視覚確認は未実施。英語版の初期表示のみスクリーンショットで視覚確認。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/font-rendering-bezier-curves-hinting-subpixel-antialiasing-signed-distance-fields/index.ko.md": {
+      "source": "post/font-rendering-bezier-curves-hinting-subpixel-antialiasing-signed-distance-fields/index.ja.md",
+      "sourceHash": "fcd1a9340ebc09291bc001994f209ed8461d874747fefe2e1f878b148e26fe6f",
+      "translationHash": "ebe6acf64890c1d61e20af1150ef2497d064072cb0dc9ea673073212474c42f3",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文の全節と照合し、輪郭幾何・ラスタライズ・塗り規則・被覆率・ヒンティング・サブピクセル・色合成・距離場・GPU描画の意味と条件を確認。過度な断定や原理の混同を修正。 2026-12-16 差分確認: 図の工程ラベルを日本語原文の概要と再照合し、短く読みやすい各言語表現に修正。簡体字中国語版の重複段落も削除。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Bezier曲線、TrueType/CFF、ヒンティング、巻数、画素被覆率、LCD、sRGB、SDF/MSDF、Slug/Velloの用語を本文・図表・コード表記で照合。 2026-12-16 差分確認: 13言語の図ラベルで Unicode/グリフ/輪郭/画素被覆/色合成の用語を対応させ、工程番号をリストと誤認されない丸数字に統一。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "数式、数値例、塗り規則、被覆率、LCDフィルタ係数、色変換、SDF式を照合。Edge生成DOMでKaTeXノード 53 件、描画エラー0件。 2026-12-16 現行版を隔離Hugo出力からEdgeで描画し、KaTeXエラーなしを確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行可能コード例はなし。インライン識別子とMermaid図 2 点を確認し、Edgeで全図をSVG描画。Mermaid構文エラー0件。日本語版のASCII画素配置図も確認。 2026-12-16 Mermaidの番号付きラベルがMarkdownリストとして誤解析される不具合を修正。現行13ページすべての図がSVG描画され、構文エラー・JSエラー・重複IDは0件。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "現行版の各記事内参考URLを確認。全13版を通じた外部URL 10種類をHTTPで確認（200またはRange 206）。記事内の同一サイトリンク・画像・フラグメント参照はなし。別途、13ページのcanonicalと言語alternate 14値、生成済み翻訳先を検査。サイト全体の他記事へのリンク・公開後確認は未実施。"
+        }
+      },
+      "summary": "本文を日本語原文と全節で照合。各描画方式を適用条件と限界を添えて説明するよう整え、サブピクセルの理想化例と実表示を区別し、技術的な誤断定を修正。参考資料を確認し、数式・Mermaid図をブラウザ描画で検査。 2026-12-16: Mermaid工程図を各言語で短く再構成して表示崩れとリスト解釈を修正。簡体字中国語の重複段落を除き、簡体字・繁体字中国語の参考文献重複を整理。現行ハッシュに更新。",
+      "limitations": [
+        "AIによる校閲。母語話者および専門家による独立校閲は未実施。",
+        "記事単独Hugoビルドのみ実施。全サイト統合ビルド・公開・公開後確認は未実施。全サイトビルド試行は約8 GBのメモリ使用後に停止。",
+        "全13版のブラウザDOM描画は確認したが、全文の視覚確認は未実施。英語版の初期表示のみスクリーンショットで視覚確認。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/font-rendering-bezier-curves-hinting-subpixel-antialiasing-signed-distance-fields/index.pt.md": {
+      "source": "post/font-rendering-bezier-curves-hinting-subpixel-antialiasing-signed-distance-fields/index.ja.md",
+      "sourceHash": "fcd1a9340ebc09291bc001994f209ed8461d874747fefe2e1f878b148e26fe6f",
+      "translationHash": "61d5ef99098b8d3c8c1e5d97f0569c45df5f98d284d6c382918ca4b2362ac39c",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文の全節と照合し、輪郭幾何・ラスタライズ・塗り規則・被覆率・ヒンティング・サブピクセル・色合成・距離場・GPU描画の意味と条件を確認。過度な断定や原理の混同を修正。 2026-12-16 差分確認: 図の工程ラベルを日本語原文の概要と再照合し、短く読みやすい各言語表現に修正。簡体字中国語版の重複段落も削除。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Bezier曲線、TrueType/CFF、ヒンティング、巻数、画素被覆率、LCD、sRGB、SDF/MSDF、Slug/Velloの用語を本文・図表・コード表記で照合。 2026-12-16 差分確認: 13言語の図ラベルで Unicode/グリフ/輪郭/画素被覆/色合成の用語を対応させ、工程番号をリストと誤認されない丸数字に統一。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "数式、数値例、塗り規則、被覆率、LCDフィルタ係数、色変換、SDF式を照合。Edge生成DOMでKaTeXノード 59 件、描画エラー0件。 2026-12-16 現行版を隔離Hugo出力からEdgeで描画し、KaTeXエラーなしを確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行可能コード例はなし。インライン識別子とMermaid図 2 点を確認し、Edgeで全図をSVG描画。Mermaid構文エラー0件。日本語版のASCII画素配置図も確認。 2026-12-16 Mermaidの番号付きラベルがMarkdownリストとして誤解析される不具合を修正。現行13ページすべての図がSVG描画され、構文エラー・JSエラー・重複IDは0件。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "現行版の各記事内参考URLを確認。全13版を通じた外部URL 10種類をHTTPで確認（200またはRange 206）。記事内の同一サイトリンク・画像・フラグメント参照はなし。別途、13ページのcanonicalと言語alternate 14値、生成済み翻訳先を検査。サイト全体の他記事へのリンク・公開後確認は未実施。"
+        }
+      },
+      "summary": "本文を日本語原文と全節で照合。各描画方式を適用条件と限界を添えて説明するよう整え、サブピクセルの理想化例と実表示を区別し、技術的な誤断定を修正。参考資料を確認し、数式・Mermaid図をブラウザ描画で検査。 2026-12-16: Mermaid工程図を各言語で短く再構成して表示崩れとリスト解釈を修正。簡体字中国語の重複段落を除き、簡体字・繁体字中国語の参考文献重複を整理。現行ハッシュに更新。",
+      "limitations": [
+        "AIによる校閲。母語話者および専門家による独立校閲は未実施。",
+        "記事単独Hugoビルドのみ実施。全サイト統合ビルド・公開・公開後確認は未実施。全サイトビルド試行は約8 GBのメモリ使用後に停止。",
+        "全13版のブラウザDOM描画は確認したが、全文の視覚確認は未実施。英語版の初期表示のみスクリーンショットで視覚確認。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/font-rendering-bezier-curves-hinting-subpixel-antialiasing-signed-distance-fields/index.ru.md": {
+      "source": "post/font-rendering-bezier-curves-hinting-subpixel-antialiasing-signed-distance-fields/index.ja.md",
+      "sourceHash": "fcd1a9340ebc09291bc001994f209ed8461d874747fefe2e1f878b148e26fe6f",
+      "translationHash": "6405406f082978668fc8b4d88423d5cbf21548758739c0955a767c736f3ac3dd",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文の全節と照合し、輪郭幾何・ラスタライズ・塗り規則・被覆率・ヒンティング・サブピクセル・色合成・距離場・GPU描画の意味と条件を確認。過度な断定や原理の混同を修正。 2026-12-16 差分確認: 図の工程ラベルを日本語原文の概要と再照合し、短く読みやすい各言語表現に修正。簡体字中国語版の重複段落も削除。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Bezier曲線、TrueType/CFF、ヒンティング、巻数、画素被覆率、LCD、sRGB、SDF/MSDF、Slug/Velloの用語を本文・図表・コード表記で照合。 2026-12-16 差分確認: 13言語の図ラベルで Unicode/グリフ/輪郭/画素被覆/色合成の用語を対応させ、工程番号をリストと誤認されない丸数字に統一。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "数式、数値例、塗り規則、被覆率、LCDフィルタ係数、色変換、SDF式を照合。Edge生成DOMでKaTeXノード 61 件、描画エラー0件。 2026-12-16 現行版を隔離Hugo出力からEdgeで描画し、KaTeXエラーなしを確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行可能コード例はなし。インライン識別子とMermaid図 2 点を確認し、Edgeで全図をSVG描画。Mermaid構文エラー0件。日本語版のASCII画素配置図も確認。 2026-12-16 Mermaidの番号付きラベルがMarkdownリストとして誤解析される不具合を修正。現行13ページすべての図がSVG描画され、構文エラー・JSエラー・重複IDは0件。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "現行版の各記事内参考URLを確認。全13版を通じた外部URL 10種類をHTTPで確認（200またはRange 206）。記事内の同一サイトリンク・画像・フラグメント参照はなし。別途、13ページのcanonicalと言語alternate 14値、生成済み翻訳先を検査。サイト全体の他記事へのリンク・公開後確認は未実施。"
+        }
+      },
+      "summary": "本文を日本語原文と全節で照合。各描画方式を適用条件と限界を添えて説明するよう整え、サブピクセルの理想化例と実表示を区別し、技術的な誤断定を修正。参考資料を確認し、数式・Mermaid図をブラウザ描画で検査。 2026-12-16: Mermaid工程図を各言語で短く再構成して表示崩れとリスト解釈を修正。簡体字中国語の重複段落を除き、簡体字・繁体字中国語の参考文献重複を整理。現行ハッシュに更新。",
+      "limitations": [
+        "AIによる校閲。母語話者および専門家による独立校閲は未実施。",
+        "記事単独Hugoビルドのみ実施。全サイト統合ビルド・公開・公開後確認は未実施。全サイトビルド試行は約8 GBのメモリ使用後に停止。",
+        "全13版のブラウザDOM描画は確認したが、全文の視覚確認は未実施。英語版の初期表示のみスクリーンショットで視覚確認。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/font-rendering-bezier-curves-hinting-subpixel-antialiasing-signed-distance-fields/index.zh-cn.md": {
+      "source": "post/font-rendering-bezier-curves-hinting-subpixel-antialiasing-signed-distance-fields/index.ja.md",
+      "sourceHash": "fcd1a9340ebc09291bc001994f209ed8461d874747fefe2e1f878b148e26fe6f",
+      "translationHash": "7ae762469eb69956076f45713a3fed6bc39c0fe9c6e560a3b01c656d7a51c814",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文の全節と照合し、輪郭幾何・ラスタライズ・塗り規則・被覆率・ヒンティング・サブピクセル・色合成・距離場・GPU描画の意味と条件を確認。過度な断定や原理の混同を修正。 2026-12-16 差分確認: 図の工程ラベルを日本語原文の概要と再照合し、短く読みやすい各言語表現に修正。簡体字中国語版の重複段落も削除。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Bezier曲線、TrueType/CFF、ヒンティング、巻数、画素被覆率、LCD、sRGB、SDF/MSDF、Slug/Velloの用語を本文・図表・コード表記で照合。 2026-12-16 差分確認: 13言語の図ラベルで Unicode/グリフ/輪郭/画素被覆/色合成の用語を対応させ、工程番号をリストと誤認されない丸数字に統一。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "数式、数値例、塗り規則、被覆率、LCDフィルタ係数、色変換、SDF式を照合。Edge生成DOMでKaTeXノード 61 件、描画エラー0件。 2026-12-16 現行版を隔離Hugo出力からEdgeで描画し、KaTeXエラーなしを確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行可能コード例はなし。インライン識別子とMermaid図 2 点を確認し、Edgeで全図をSVG描画。Mermaid構文エラー0件。日本語版のASCII画素配置図も確認。 2026-12-16 Mermaidの番号付きラベルがMarkdownリストとして誤解析される不具合を修正。現行13ページすべての図がSVG描画され、構文エラー・JSエラー・重複IDは0件。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "現行版の各記事内参考URLを確認。全13版を通じた外部URL 10種類をHTTPで確認（200またはRange 206）。記事内の同一サイトリンク・画像・フラグメント参照はなし。別途、13ページのcanonicalと言語alternate 14値、生成済み翻訳先を検査。サイト全体の他記事へのリンク・公開後確認は未実施。"
+        }
+      },
+      "summary": "本文を日本語原文と全節で照合。各描画方式を適用条件と限界を添えて説明するよう整え、サブピクセルの理想化例と実表示を区別し、技術的な誤断定を修正。参考資料を確認し、数式・Mermaid図をブラウザ描画で検査。 2026-12-16: Mermaid工程図を各言語で短く再構成して表示崩れとリスト解釈を修正。簡体字中国語の重複段落を除き、簡体字・繁体字中国語の参考文献重複を整理。現行ハッシュに更新。",
+      "limitations": [
+        "AIによる校閲。母語話者および専門家による独立校閲は未実施。",
+        "記事単独Hugoビルドのみ実施。全サイト統合ビルド・公開・公開後確認は未実施。全サイトビルド試行は約8 GBのメモリ使用後に停止。",
+        "全13版のブラウザDOM描画は確認したが、全文の視覚確認は未実施。英語版の初期表示のみスクリーンショットで視覚確認。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/font-rendering-bezier-curves-hinting-subpixel-antialiasing-signed-distance-fields/index.zh-tw.md": {
+      "source": "post/font-rendering-bezier-curves-hinting-subpixel-antialiasing-signed-distance-fields/index.ja.md",
+      "sourceHash": "fcd1a9340ebc09291bc001994f209ed8461d874747fefe2e1f878b148e26fe6f",
+      "translationHash": "27cbc21c689e7af0941bc8522a8f74801759d9ed18f8697c3a832985c84eb0f7",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文の全節と照合し、輪郭幾何・ラスタライズ・塗り規則・被覆率・ヒンティング・サブピクセル・色合成・距離場・GPU描画の意味と条件を確認。過度な断定や原理の混同を修正。 2026-12-16 差分確認: 図の工程ラベルを日本語原文の概要と再照合し、短く読みやすい各言語表現に修正。簡体字中国語版の重複段落も削除。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Bezier曲線、TrueType/CFF、ヒンティング、巻数、画素被覆率、LCD、sRGB、SDF/MSDF、Slug/Velloの用語を本文・図表・コード表記で照合。 2026-12-16 差分確認: 13言語の図ラベルで Unicode/グリフ/輪郭/画素被覆/色合成の用語を対応させ、工程番号をリストと誤認されない丸数字に統一。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "数式、数値例、塗り規則、被覆率、LCDフィルタ係数、色変換、SDF式を照合。Edge生成DOMでKaTeXノード 61 件、描画エラー0件。 2026-12-16 現行版を隔離Hugo出力からEdgeで描画し、KaTeXエラーなしを確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行可能コード例はなし。インライン識別子とMermaid図 2 点を確認し、Edgeで全図をSVG描画。Mermaid構文エラー0件。日本語版のASCII画素配置図も確認。 2026-12-16 Mermaidの番号付きラベルがMarkdownリストとして誤解析される不具合を修正。現行13ページすべての図がSVG描画され、構文エラー・JSエラー・重複IDは0件。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "現行版の各記事内参考URLを確認。全13版を通じた外部URL 10種類をHTTPで確認（200またはRange 206）。記事内の同一サイトリンク・画像・フラグメント参照はなし。別途、13ページのcanonicalと言語alternate 14値、生成済み翻訳先を検査。サイト全体の他記事へのリンク・公開後確認は未実施。"
+        }
+      },
+      "summary": "本文を日本語原文と全節で照合。各描画方式を適用条件と限界を添えて説明するよう整え、サブピクセルの理想化例と実表示を区別し、技術的な誤断定を修正。参考資料を確認し、数式・Mermaid図をブラウザ描画で検査。 2026-12-16: Mermaid工程図を各言語で短く再構成して表示崩れとリスト解釈を修正。簡体字中国語の重複段落を除き、簡体字・繁体字中国語の参考文献重複を整理。現行ハッシュに更新。",
+      "limitations": [
+        "AIによる校閲。母語話者および専門家による独立校閲は未実施。",
+        "記事単独Hugoビルドのみ実施。全サイト統合ビルド・公開・公開後確認は未実施。全サイトビルド試行は約8 GBのメモリ使用後に停止。",
+        "全13版のブラウザDOM描画は確認したが、全文の視覚確認は未実施。英語版の初期表示のみスクリーンショットで視覚確認。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    }
+  },
+  "build": {
+    "date": "2026-12-16",
+    "reviewer": "Codex (AI)",
+    "reviewKind": "ai",
+    "command": "hugo --contentDir <temporary content directory containing these five reviewed article bundles> --destination <temporary output> --minify --disableKinds home,section,taxonomy,term,RSS,sitemap,robotsTXT",
+    "hugoVersion": "0.139.0 extended windows/amd64",
+    "result": "success",
+    "generatedLocalizedArticlePages": 13,
+    "staticHtmlChecks": "All pages passed language, canonical, 14 unique hreflang and target, image-alt, duplicate-ID, and replacement-character checks.",
+    "evidence": "docs/translation-review/post/font-rendering-bezier-curves-hinting-subpixel-antialiasing-signed-distance-fields/render-2026-12-16.json",
+    "limitations": [
+      "Build contained five isolated article bundles; not a full production-site build.",
+      "No browser, assistive-technology, deployed-page, or post-publication review was performed."
+    ]
+  }
+}

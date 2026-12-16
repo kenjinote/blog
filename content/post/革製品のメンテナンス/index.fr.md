@@ -1,53 +1,52 @@
 ---
-title: 'Pour les débutants : Produits d''entretien recommandés et méthodes de soin pour les articles en cuir'
-date: "2026-09-24T19:44:38+09:00"
+title: "Produits d’entretien du cuir que j’ai essayés : notes sur quatre articles"
 slug: "Articles en cuirのメンテナンス"
 date: 2024-10-30T00:31:46+09:00
 tags: ["produits en cuir", "loisir"]
-draft: fales
+draft: false
 image: "img.webp"
 categories: ["lifestyle-miscellaneous"]
-description: 'Pour les débutants en entretien du cuir, nous présentons des produits de soin recommandés que nous sommes ravis d''avoir achetés, comme la Crème Délicate de M. MOWBRAY ou la Crème Suprême de Collonil. Voici des techniques d''entretien pour prolonger la durée de vie de vos précieux articles en cuir.'
+description: "Notes personnelles sur quatre produits d’entretien du cuir achetés, avec les prix de l’époque et les précautions liées aux matériaux."
 ---
-
-Récemment, je me suis intéressé aux produits en cuir et j'ai acheté divers articles. Ce faisant, mon intérêt pour l'entretien des produits en cuir a également grandi, et j'ai préparé quelques articles liés à vous présenter.
+Voici des notes personnelles sur des produits que j’ai essayés. Les prix sont approximatifs et datent d’octobre 2024 ; ils ne sont pas actuels. Les cuirs et leurs finitions varient : consultez les instructions du fabricant et testez une petite quantité sur une zone discrète.
 
 # Produits d'Entretien du Cuir Achetés Récemment
 
 ## M.MOWBRAY DELICATE CREAM
-![image1.JPEG](image1.webp)
 
-Prix : environ 1 320 yens
+![M.MOWBRAY Delicate Cream](image1.webp)
 
-Cette crème apporte nutrition, hydratation et effet de souplesse.
-Elle ne donne pas de brillance, mais convient au cuir qui a besoin de beaucoup d'humidité et d'hydratation.
-L'odeur n'est pas désagréable, mais elle a une légère senteur.
-Comme elle est incolore, je pense qu'elle est très polyvalente. Étant donné que c'est une crème plutôt fluide,
-il peut être bon d'en utiliser un peu plus par rapport à d'autres crèmes.
+**Prix approximatif payé (octobre 2024, JPY): 1,320**
+
+La crème incolore que j’ai essayée s’étale facilement et m’a laissé un fini plutôt mat. Le fabricant indique qu’elle hydrate, assouplit et donne un aspect naturel. Appliquez-en peu et en couche fine ; en mettre davantage n’est pas forcément préférable.
 
 ## Collonil 1909 Supreme Creme de Luxe
-![image3.JPEG](image3.webp)
 
-Prix : environ 1 777 yens
+![Collonil 1909 Crème de Luxe](image2.webp)
 
-Une crème célèbre, standard et polyvalente qui ne tache pas facilement. C'est une crème qui restaure la couleur du cuir et le garde hydraté.
-Elle donne un peu de brillance. Étant blanche, on peut également s'attendre à un effet hydrofuge.
+**Prix approximatif payé (octobre 2024, JPY): 1,777**
+
+Selon le fabricant, 1909 Crème de Luxe est une crème d’entretien à base de cires et d’huiles. Ma version incolore a donné un léger brillant. Je n’ai pas vérifié son effet déperlant et ne la considère pas comme un imperméabilisant. L’effet raviveur dépend de la variante de couleur.
 
 ## M.MOWBRAY SHOE CREAM (Noir)
-![image2.JPEG](image2.webp)
 
-Prix : environ 1 000 yens
+![M.MOWBRAY black shoe cream](image3.webp)
 
-Crème pour chaussures. Contient de la cire, de l'huile et des solvants organiques.
-Restaure la couleur du cuir et donne de la brillance. Étant noire, elle s'applique sur le cuir noir.
-Je l'utilise pour mes chaussures de costume.
+**Prix approximatif payé (octobre 2024, JPY): 1,000**
+
+J’utilise la crème noire sur mes chaussures de ville noires en cuir lisse. Elle sert à entretenir la couleur et à faire briller les chaussures. Choisissez une teinte adaptée, ne l’utilisez pas sur d’autres articles en cuir et testez-la d’abord sur une zone discrète.
 
 ## M.MOWBRAY STAIN REMOVER
 
-Prix : environ 700 yens
+![M.MOWBRAY Stain Remover](image4.webp)
 
-![image4.JPEG](image4.webp)
+**Prix approximatif payé (octobre 2024, JPY): 700**
 
-C'est un produit qui était inclus lorsque j'ai acheté une brosse.
-Nettoyant à base d'eau pour chaussures. Enlève la saleté du cuir.
-En imbibant généreusement un chiffon et en frottant doucement le cuir, la saleté est éliminée.
+Le fabricant le présente comme un nettoyant aqueux pour chaussures et déconseille son usage sur les sacs ou portefeuilles. Agitez le flacon, mettez-en peu sur un chiffon, faites un essai sur une zone discrète puis essuyez doucement. Ne détrempez pas le cuir.
+
+## Informations des fabricants
+
+- [M.MOWBRAY Delicate Cream](https://m-mowbray.com/m-mowbray-delicate-cream-lp/)
+- [Gamme Collonil 1909](https://www.collonil.com/en/product-world/collonil-1909/)
+- [M.MOWBRAY Shoe Cream Jar](https://shop.m-mowbray.com/SHOP/2024.html)
+- [M.MOWBRAY Stain Remover](https://shop.m-mowbray.com/SHOP/3022.html)

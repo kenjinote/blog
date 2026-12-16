@@ -1,0 +1,464 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/ebpf-linux-kernel-observability/index.ar.md": {
+      "source": "post/ebpf-linux-kernel-observability/index.md",
+      "sourceHash": "ddeb68048d7c7294d6e1f6beefe5466597f6c1b73cff33b0bd59e81147e9df53",
+      "translationHash": "56c265e831fbe3df032bf2befd383a3a04b06e9d552f20f10cd0394627dc64b6",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と全文を対照し、eBPFの用途、Verifier、Maps、プローブ、XDP、Cilium、Tetragon/Pixie、Windows実装の説明を確認。安全性、互換性、性能、機能の無条件な断定を適用条件付きに修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "BPF/eBPF、Verifier、JIT、Map、kprobe/uprobe/tracepoint、XDP、CNI、iptables、Envoy、service meshの訳語と意味の対応を確認。各言語に適用範囲・制約節を追加。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式・数値導出なし。カーネル版、フック、性能の差は固定値として追加せず条件依存と記載。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行可能コードはbpftrace例1点。args->filenameを公式bpftrace例に一致するargs.filenameへ修正。Mermaid図1点は構造を確認しHugoによりHTML化。コマンドは対象システムで実行していない。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "全13版の参考URLが同一の8件であることを確認。Linux kernel/eBPF、bpftrace、Cilium、Microsoftの公式資料を参照し、隔離生成HTMLのcanonical/hreflangと翻訳先を確認。全URLの将来的到達性を網羅保証するものではない。"
+        }
+      },
+      "summary": "eBPFの安全機構、フック互換性、JIT/インタープリタ、XDP各モード、Cilium/iptables/Envoy、Windows実装の条件を明確化。Verifierが障害を絶対防止するとの誤解やデータパス全面置換の断定を制限節で修正し、bpftraceの引数フィールド記法と公式参照を整備。",
+      "limitations": [
+        "AI校閲であり、各言語のネイティブ話者による自然さ・専門用語の独立校閲は未実施。",
+        "bpftrace例は公式文書と照合したが、実機のカーネルや権限下で実行していない。Mermaid図はブラウザでの視覚確認をしていない。",
+        "全外部URLの定期的到達性検査、サイト全体build、公開および公開後確認は未実施。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/ebpf-linux-kernel-observability/index.de.md": {
+      "source": "post/ebpf-linux-kernel-observability/index.md",
+      "sourceHash": "ddeb68048d7c7294d6e1f6beefe5466597f6c1b73cff33b0bd59e81147e9df53",
+      "translationHash": "315e5ea418ebfc859caab0a6edb80167a66af3dd676828da0c88498cc380a0ad",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と全文を対照し、eBPFの用途、Verifier、Maps、プローブ、XDP、Cilium、Tetragon/Pixie、Windows実装の説明を確認。安全性、互換性、性能、機能の無条件な断定を適用条件付きに修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "BPF/eBPF、Verifier、JIT、Map、kprobe/uprobe/tracepoint、XDP、CNI、iptables、Envoy、service meshの訳語と意味の対応を確認。各言語に適用範囲・制約節を追加。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式・数値導出なし。カーネル版、フック、性能の差は固定値として追加せず条件依存と記載。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行可能コードはbpftrace例1点。args->filenameを公式bpftrace例に一致するargs.filenameへ修正。Mermaid図1点は構造を確認しHugoによりHTML化。コマンドは対象システムで実行していない。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "全13版の参考URLが同一の8件であることを確認。Linux kernel/eBPF、bpftrace、Cilium、Microsoftの公式資料を参照し、隔離生成HTMLのcanonical/hreflangと翻訳先を確認。全URLの将来的到達性を網羅保証するものではない。"
+        }
+      },
+      "summary": "eBPFの安全機構、フック互換性、JIT/インタープリタ、XDP各モード、Cilium/iptables/Envoy、Windows実装の条件を明確化。Verifierが障害を絶対防止するとの誤解やデータパス全面置換の断定を制限節で修正し、bpftraceの引数フィールド記法と公式参照を整備。",
+      "limitations": [
+        "AI校閲であり、各言語のネイティブ話者による自然さ・専門用語の独立校閲は未実施。",
+        "bpftrace例は公式文書と照合したが、実機のカーネルや権限下で実行していない。Mermaid図はブラウザでの視覚確認をしていない。",
+        "全外部URLの定期的到達性検査、サイト全体build、公開および公開後確認は未実施。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/ebpf-linux-kernel-observability/index.en.md": {
+      "source": "post/ebpf-linux-kernel-observability/index.md",
+      "sourceHash": "ddeb68048d7c7294d6e1f6beefe5466597f6c1b73cff33b0bd59e81147e9df53",
+      "translationHash": "956a65cb442238278b366d3f5ffcfdb75ac771f9909becc1ae0167e0644d2d02",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と全文を対照し、eBPFの用途、Verifier、Maps、プローブ、XDP、Cilium、Tetragon/Pixie、Windows実装の説明を確認。安全性、互換性、性能、機能の無条件な断定を適用条件付きに修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "BPF/eBPF、Verifier、JIT、Map、kprobe/uprobe/tracepoint、XDP、CNI、iptables、Envoy、service meshの訳語と意味の対応を確認。各言語に適用範囲・制約節を追加。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式・数値導出なし。カーネル版、フック、性能の差は固定値として追加せず条件依存と記載。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行可能コードはbpftrace例1点。args->filenameを公式bpftrace例に一致するargs.filenameへ修正。Mermaid図1点は構造を確認しHugoによりHTML化。コマンドは対象システムで実行していない。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "全13版の参考URLが同一の8件であることを確認。Linux kernel/eBPF、bpftrace、Cilium、Microsoftの公式資料を参照し、隔離生成HTMLのcanonical/hreflangと翻訳先を確認。全URLの将来的到達性を網羅保証するものではない。"
+        }
+      },
+      "summary": "eBPFの安全機構、フック互換性、JIT/インタープリタ、XDP各モード、Cilium/iptables/Envoy、Windows実装の条件を明確化。Verifierが障害を絶対防止するとの誤解やデータパス全面置換の断定を制限節で修正し、bpftraceの引数フィールド記法と公式参照を整備。",
+      "limitations": [
+        "AI校閲であり、各言語のネイティブ話者による自然さ・専門用語の独立校閲は未実施。",
+        "bpftrace例は公式文書と照合したが、実機のカーネルや権限下で実行していない。Mermaid図はブラウザでの視覚確認をしていない。",
+        "全外部URLの定期的到達性検査、サイト全体build、公開および公開後確認は未実施。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/ebpf-linux-kernel-observability/index.es.md": {
+      "source": "post/ebpf-linux-kernel-observability/index.md",
+      "sourceHash": "ddeb68048d7c7294d6e1f6beefe5466597f6c1b73cff33b0bd59e81147e9df53",
+      "translationHash": "84f82b0f9ff3e2bd947040d6f15e024657c72b4f0f8e56b41b2d542eda509f55",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と全文を対照し、eBPFの用途、Verifier、Maps、プローブ、XDP、Cilium、Tetragon/Pixie、Windows実装の説明を確認。安全性、互換性、性能、機能の無条件な断定を適用条件付きに修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "BPF/eBPF、Verifier、JIT、Map、kprobe/uprobe/tracepoint、XDP、CNI、iptables、Envoy、service meshの訳語と意味の対応を確認。各言語に適用範囲・制約節を追加。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式・数値導出なし。カーネル版、フック、性能の差は固定値として追加せず条件依存と記載。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行可能コードはbpftrace例1点。args->filenameを公式bpftrace例に一致するargs.filenameへ修正。Mermaid図1点は構造を確認しHugoによりHTML化。コマンドは対象システムで実行していない。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "全13版の参考URLが同一の8件であることを確認。Linux kernel/eBPF、bpftrace、Cilium、Microsoftの公式資料を参照し、隔離生成HTMLのcanonical/hreflangと翻訳先を確認。全URLの将来的到達性を網羅保証するものではない。"
+        }
+      },
+      "summary": "eBPFの安全機構、フック互換性、JIT/インタープリタ、XDP各モード、Cilium/iptables/Envoy、Windows実装の条件を明確化。Verifierが障害を絶対防止するとの誤解やデータパス全面置換の断定を制限節で修正し、bpftraceの引数フィールド記法と公式参照を整備。",
+      "limitations": [
+        "AI校閲であり、各言語のネイティブ話者による自然さ・専門用語の独立校閲は未実施。",
+        "bpftrace例は公式文書と照合したが、実機のカーネルや権限下で実行していない。Mermaid図はブラウザでの視覚確認をしていない。",
+        "全外部URLの定期的到達性検査、サイト全体build、公開および公開後確認は未実施。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/ebpf-linux-kernel-observability/index.fr.md": {
+      "source": "post/ebpf-linux-kernel-observability/index.md",
+      "sourceHash": "ddeb68048d7c7294d6e1f6beefe5466597f6c1b73cff33b0bd59e81147e9df53",
+      "translationHash": "7df9a55630f3c88b5abfb99d0da2f6d87d0b689fa47f5a854b8991c2461d3eed",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と全文を対照し、eBPFの用途、Verifier、Maps、プローブ、XDP、Cilium、Tetragon/Pixie、Windows実装の説明を確認。安全性、互換性、性能、機能の無条件な断定を適用条件付きに修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "BPF/eBPF、Verifier、JIT、Map、kprobe/uprobe/tracepoint、XDP、CNI、iptables、Envoy、service meshの訳語と意味の対応を確認。各言語に適用範囲・制約節を追加。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式・数値導出なし。カーネル版、フック、性能の差は固定値として追加せず条件依存と記載。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行可能コードはbpftrace例1点。args->filenameを公式bpftrace例に一致するargs.filenameへ修正。Mermaid図1点は構造を確認しHugoによりHTML化。コマンドは対象システムで実行していない。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "全13版の参考URLが同一の8件であることを確認。Linux kernel/eBPF、bpftrace、Cilium、Microsoftの公式資料を参照し、隔離生成HTMLのcanonical/hreflangと翻訳先を確認。全URLの将来的到達性を網羅保証するものではない。"
+        }
+      },
+      "summary": "eBPFの安全機構、フック互換性、JIT/インタープリタ、XDP各モード、Cilium/iptables/Envoy、Windows実装の条件を明確化。Verifierが障害を絶対防止するとの誤解やデータパス全面置換の断定を制限節で修正し、bpftraceの引数フィールド記法と公式参照を整備。",
+      "limitations": [
+        "AI校閲であり、各言語のネイティブ話者による自然さ・専門用語の独立校閲は未実施。",
+        "bpftrace例は公式文書と照合したが、実機のカーネルや権限下で実行していない。Mermaid図はブラウザでの視覚確認をしていない。",
+        "全外部URLの定期的到達性検査、サイト全体build、公開および公開後確認は未実施。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/ebpf-linux-kernel-observability/index.hi.md": {
+      "source": "post/ebpf-linux-kernel-observability/index.md",
+      "sourceHash": "ddeb68048d7c7294d6e1f6beefe5466597f6c1b73cff33b0bd59e81147e9df53",
+      "translationHash": "f2e80e565443ae043cf807f9ae8fba15840166d1a8e57fe121ff336d3528b030",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と全文を対照し、eBPFの用途、Verifier、Maps、プローブ、XDP、Cilium、Tetragon/Pixie、Windows実装の説明を確認。安全性、互換性、性能、機能の無条件な断定を適用条件付きに修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "BPF/eBPF、Verifier、JIT、Map、kprobe/uprobe/tracepoint、XDP、CNI、iptables、Envoy、service meshの訳語と意味の対応を確認。各言語に適用範囲・制約節を追加。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式・数値導出なし。カーネル版、フック、性能の差は固定値として追加せず条件依存と記載。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行可能コードはbpftrace例1点。args->filenameを公式bpftrace例に一致するargs.filenameへ修正。Mermaid図1点は構造を確認しHugoによりHTML化。コマンドは対象システムで実行していない。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "全13版の参考URLが同一の8件であることを確認。Linux kernel/eBPF、bpftrace、Cilium、Microsoftの公式資料を参照し、隔離生成HTMLのcanonical/hreflangと翻訳先を確認。全URLの将来的到達性を網羅保証するものではない。"
+        }
+      },
+      "summary": "eBPFの安全機構、フック互換性、JIT/インタープリタ、XDP各モード、Cilium/iptables/Envoy、Windows実装の条件を明確化。Verifierが障害を絶対防止するとの誤解やデータパス全面置換の断定を制限節で修正し、bpftraceの引数フィールド記法と公式参照を整備。",
+      "limitations": [
+        "AI校閲であり、各言語のネイティブ話者による自然さ・専門用語の独立校閲は未実施。",
+        "bpftrace例は公式文書と照合したが、実機のカーネルや権限下で実行していない。Mermaid図はブラウザでの視覚確認をしていない。",
+        "全外部URLの定期的到達性検査、サイト全体build、公開および公開後確認は未実施。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/ebpf-linux-kernel-observability/index.id.md": {
+      "source": "post/ebpf-linux-kernel-observability/index.md",
+      "sourceHash": "ddeb68048d7c7294d6e1f6beefe5466597f6c1b73cff33b0bd59e81147e9df53",
+      "translationHash": "91f4cd931d5dff1ef515cf48b8ab07d02aef528b059cba54724474d94869c406",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と全文を対照し、eBPFの用途、Verifier、Maps、プローブ、XDP、Cilium、Tetragon/Pixie、Windows実装の説明を確認。安全性、互換性、性能、機能の無条件な断定を適用条件付きに修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "BPF/eBPF、Verifier、JIT、Map、kprobe/uprobe/tracepoint、XDP、CNI、iptables、Envoy、service meshの訳語と意味の対応を確認。各言語に適用範囲・制約節を追加。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式・数値導出なし。カーネル版、フック、性能の差は固定値として追加せず条件依存と記載。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行可能コードはbpftrace例1点。args->filenameを公式bpftrace例に一致するargs.filenameへ修正。Mermaid図1点は構造を確認しHugoによりHTML化。コマンドは対象システムで実行していない。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "全13版の参考URLが同一の8件であることを確認。Linux kernel/eBPF、bpftrace、Cilium、Microsoftの公式資料を参照し、隔離生成HTMLのcanonical/hreflangと翻訳先を確認。全URLの将来的到達性を網羅保証するものではない。"
+        }
+      },
+      "summary": "eBPFの安全機構、フック互換性、JIT/インタープリタ、XDP各モード、Cilium/iptables/Envoy、Windows実装の条件を明確化。Verifierが障害を絶対防止するとの誤解やデータパス全面置換の断定を制限節で修正し、bpftraceの引数フィールド記法と公式参照を整備。",
+      "limitations": [
+        "AI校閲であり、各言語のネイティブ話者による自然さ・専門用語の独立校閲は未実施。",
+        "bpftrace例は公式文書と照合したが、実機のカーネルや権限下で実行していない。Mermaid図はブラウザでの視覚確認をしていない。",
+        "全外部URLの定期的到達性検査、サイト全体build、公開および公開後確認は未実施。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/ebpf-linux-kernel-observability/index.ko.md": {
+      "source": "post/ebpf-linux-kernel-observability/index.md",
+      "sourceHash": "ddeb68048d7c7294d6e1f6beefe5466597f6c1b73cff33b0bd59e81147e9df53",
+      "translationHash": "58a8cdee44d5ee211fbddadace86a96b341a1328080887b0f4818b205a8c1fd3",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と全文を対照し、eBPFの用途、Verifier、Maps、プローブ、XDP、Cilium、Tetragon/Pixie、Windows実装の説明を確認。安全性、互換性、性能、機能の無条件な断定を適用条件付きに修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "BPF/eBPF、Verifier、JIT、Map、kprobe/uprobe/tracepoint、XDP、CNI、iptables、Envoy、service meshの訳語と意味の対応を確認。各言語に適用範囲・制約節を追加。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式・数値導出なし。カーネル版、フック、性能の差は固定値として追加せず条件依存と記載。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行可能コードはbpftrace例1点。args->filenameを公式bpftrace例に一致するargs.filenameへ修正。Mermaid図1点は構造を確認しHugoによりHTML化。コマンドは対象システムで実行していない。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "全13版の参考URLが同一の8件であることを確認。Linux kernel/eBPF、bpftrace、Cilium、Microsoftの公式資料を参照し、隔離生成HTMLのcanonical/hreflangと翻訳先を確認。全URLの将来的到達性を網羅保証するものではない。"
+        }
+      },
+      "summary": "eBPFの安全機構、フック互換性、JIT/インタープリタ、XDP各モード、Cilium/iptables/Envoy、Windows実装の条件を明確化。Verifierが障害を絶対防止するとの誤解やデータパス全面置換の断定を制限節で修正し、bpftraceの引数フィールド記法と公式参照を整備。",
+      "limitations": [
+        "AI校閲であり、各言語のネイティブ話者による自然さ・専門用語の独立校閲は未実施。",
+        "bpftrace例は公式文書と照合したが、実機のカーネルや権限下で実行していない。Mermaid図はブラウザでの視覚確認をしていない。",
+        "全外部URLの定期的到達性検査、サイト全体build、公開および公開後確認は未実施。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/ebpf-linux-kernel-observability/index.pt.md": {
+      "source": "post/ebpf-linux-kernel-observability/index.md",
+      "sourceHash": "ddeb68048d7c7294d6e1f6beefe5466597f6c1b73cff33b0bd59e81147e9df53",
+      "translationHash": "04ab827e0a90ff38f425ed333659804bc9a886132ae6302b6ec9b1500d3d0665",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と全文を対照し、eBPFの用途、Verifier、Maps、プローブ、XDP、Cilium、Tetragon/Pixie、Windows実装の説明を確認。安全性、互換性、性能、機能の無条件な断定を適用条件付きに修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "BPF/eBPF、Verifier、JIT、Map、kprobe/uprobe/tracepoint、XDP、CNI、iptables、Envoy、service meshの訳語と意味の対応を確認。各言語に適用範囲・制約節を追加。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式・数値導出なし。カーネル版、フック、性能の差は固定値として追加せず条件依存と記載。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行可能コードはbpftrace例1点。args->filenameを公式bpftrace例に一致するargs.filenameへ修正。Mermaid図1点は構造を確認しHugoによりHTML化。コマンドは対象システムで実行していない。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "全13版の参考URLが同一の8件であることを確認。Linux kernel/eBPF、bpftrace、Cilium、Microsoftの公式資料を参照し、隔離生成HTMLのcanonical/hreflangと翻訳先を確認。全URLの将来的到達性を網羅保証するものではない。"
+        }
+      },
+      "summary": "eBPFの安全機構、フック互換性、JIT/インタープリタ、XDP各モード、Cilium/iptables/Envoy、Windows実装の条件を明確化。Verifierが障害を絶対防止するとの誤解やデータパス全面置換の断定を制限節で修正し、bpftraceの引数フィールド記法と公式参照を整備。",
+      "limitations": [
+        "AI校閲であり、各言語のネイティブ話者による自然さ・専門用語の独立校閲は未実施。",
+        "bpftrace例は公式文書と照合したが、実機のカーネルや権限下で実行していない。Mermaid図はブラウザでの視覚確認をしていない。",
+        "全外部URLの定期的到達性検査、サイト全体build、公開および公開後確認は未実施。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/ebpf-linux-kernel-observability/index.ru.md": {
+      "source": "post/ebpf-linux-kernel-observability/index.md",
+      "sourceHash": "ddeb68048d7c7294d6e1f6beefe5466597f6c1b73cff33b0bd59e81147e9df53",
+      "translationHash": "e4b55317d82246208e9238be97a32966e92047a5071cec024f16fcb98389d1e5",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と全文を対照し、eBPFの用途、Verifier、Maps、プローブ、XDP、Cilium、Tetragon/Pixie、Windows実装の説明を確認。安全性、互換性、性能、機能の無条件な断定を適用条件付きに修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "BPF/eBPF、Verifier、JIT、Map、kprobe/uprobe/tracepoint、XDP、CNI、iptables、Envoy、service meshの訳語と意味の対応を確認。各言語に適用範囲・制約節を追加。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式・数値導出なし。カーネル版、フック、性能の差は固定値として追加せず条件依存と記載。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行可能コードはbpftrace例1点。args->filenameを公式bpftrace例に一致するargs.filenameへ修正。Mermaid図1点は構造を確認しHugoによりHTML化。コマンドは対象システムで実行していない。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "全13版の参考URLが同一の8件であることを確認。Linux kernel/eBPF、bpftrace、Cilium、Microsoftの公式資料を参照し、隔離生成HTMLのcanonical/hreflangと翻訳先を確認。全URLの将来的到達性を網羅保証するものではない。"
+        }
+      },
+      "summary": "eBPFの安全機構、フック互換性、JIT/インタープリタ、XDP各モード、Cilium/iptables/Envoy、Windows実装の条件を明確化。Verifierが障害を絶対防止するとの誤解やデータパス全面置換の断定を制限節で修正し、bpftraceの引数フィールド記法と公式参照を整備。",
+      "limitations": [
+        "AI校閲であり、各言語のネイティブ話者による自然さ・専門用語の独立校閲は未実施。",
+        "bpftrace例は公式文書と照合したが、実機のカーネルや権限下で実行していない。Mermaid図はブラウザでの視覚確認をしていない。",
+        "全外部URLの定期的到達性検査、サイト全体build、公開および公開後確認は未実施。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/ebpf-linux-kernel-observability/index.zh-cn.md": {
+      "source": "post/ebpf-linux-kernel-observability/index.md",
+      "sourceHash": "ddeb68048d7c7294d6e1f6beefe5466597f6c1b73cff33b0bd59e81147e9df53",
+      "translationHash": "e5a8c1c440bfee7a420851e2a72dfbdf330b802061d562402cfdcd6656bbc9e0",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と全文を対照し、eBPFの用途、Verifier、Maps、プローブ、XDP、Cilium、Tetragon/Pixie、Windows実装の説明を確認。安全性、互換性、性能、機能の無条件な断定を適用条件付きに修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "BPF/eBPF、Verifier、JIT、Map、kprobe/uprobe/tracepoint、XDP、CNI、iptables、Envoy、service meshの訳語と意味の対応を確認。各言語に適用範囲・制約節を追加。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式・数値導出なし。カーネル版、フック、性能の差は固定値として追加せず条件依存と記載。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行可能コードはbpftrace例1点。args->filenameを公式bpftrace例に一致するargs.filenameへ修正。Mermaid図1点は構造を確認しHugoによりHTML化。コマンドは対象システムで実行していない。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "全13版の参考URLが同一の8件であることを確認。Linux kernel/eBPF、bpftrace、Cilium、Microsoftの公式資料を参照し、隔離生成HTMLのcanonical/hreflangと翻訳先を確認。全URLの将来的到達性を網羅保証するものではない。"
+        }
+      },
+      "summary": "eBPFの安全機構、フック互換性、JIT/インタープリタ、XDP各モード、Cilium/iptables/Envoy、Windows実装の条件を明確化。Verifierが障害を絶対防止するとの誤解やデータパス全面置換の断定を制限節で修正し、bpftraceの引数フィールド記法と公式参照を整備。",
+      "limitations": [
+        "AI校閲であり、各言語のネイティブ話者による自然さ・専門用語の独立校閲は未実施。",
+        "bpftrace例は公式文書と照合したが、実機のカーネルや権限下で実行していない。Mermaid図はブラウザでの視覚確認をしていない。",
+        "全外部URLの定期的到達性検査、サイト全体build、公開および公開後確認は未実施。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/ebpf-linux-kernel-observability/index.zh-tw.md": {
+      "source": "post/ebpf-linux-kernel-observability/index.md",
+      "sourceHash": "ddeb68048d7c7294d6e1f6beefe5466597f6c1b73cff33b0bd59e81147e9df53",
+      "translationHash": "5d3f0ae79913b14ce2fcc350a06612f770f5cdda60c26ea82f27076eb359c2c6",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と全文を対照し、eBPFの用途、Verifier、Maps、プローブ、XDP、Cilium、Tetragon/Pixie、Windows実装の説明を確認。安全性、互換性、性能、機能の無条件な断定を適用条件付きに修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "BPF/eBPF、Verifier、JIT、Map、kprobe/uprobe/tracepoint、XDP、CNI、iptables、Envoy、service meshの訳語と意味の対応を確認。各言語に適用範囲・制約節を追加。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式・数値導出なし。カーネル版、フック、性能の差は固定値として追加せず条件依存と記載。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行可能コードはbpftrace例1点。args->filenameを公式bpftrace例に一致するargs.filenameへ修正。Mermaid図1点は構造を確認しHugoによりHTML化。コマンドは対象システムで実行していない。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "全13版の参考URLが同一の8件であることを確認。Linux kernel/eBPF、bpftrace、Cilium、Microsoftの公式資料を参照し、隔離生成HTMLのcanonical/hreflangと翻訳先を確認。全URLの将来的到達性を網羅保証するものではない。"
+        }
+      },
+      "summary": "eBPFの安全機構、フック互換性、JIT/インタープリタ、XDP各モード、Cilium/iptables/Envoy、Windows実装の条件を明確化。Verifierが障害を絶対防止するとの誤解やデータパス全面置換の断定を制限節で修正し、bpftraceの引数フィールド記法と公式参照を整備。",
+      "limitations": [
+        "AI校閲であり、各言語のネイティブ話者による自然さ・専門用語の独立校閲は未実施。",
+        "bpftrace例は公式文書と照合したが、実機のカーネルや権限下で実行していない。Mermaid図はブラウザでの視覚確認をしていない。",
+        "全外部URLの定期的到達性検査、サイト全体build、公開および公開後確認は未実施。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    }
+  },
+  "build": {
+    "date": "2026-12-16",
+    "reviewer": "Codex (AI)",
+    "reviewKind": "ai",
+    "command": "hugo --contentDir <temporary content directory containing these five reviewed article bundles> --destination <temporary output> --minify --disableKinds home,section,taxonomy,term,RSS,sitemap,robotsTXT",
+    "hugoVersion": "0.139.0 extended windows/amd64",
+    "result": "success",
+    "generatedLocalizedArticlePages": 13,
+    "staticHtmlChecks": "All pages passed language, canonical, 14 unique hreflang and target, image-alt, duplicate-ID, and replacement-character checks.",
+    "evidence": "docs/translation-review/post/ebpf-linux-kernel-observability/render-2026-12-16.json",
+    "limitations": [
+      "Build contained five isolated article bundles; not a full production-site build.",
+      "No browser, assistive-technology, deployed-page, or post-publication review was performed."
+    ]
+  }
+}

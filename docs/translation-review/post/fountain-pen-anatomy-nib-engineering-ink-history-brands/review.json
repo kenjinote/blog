@@ -1,0 +1,462 @@
+{
+  "version": 1,
+  "article": "post/fountain-pen-anatomy-nib-engineering-ink-history-brands",
+  "reviews": {
+    "post/fountain-pen-anatomy-nib-engineering-ink-history-brands/index.ar.md": {
+      "reviewKind": "ai",
+      "source": "post/fountain-pen-anatomy-nib-engineering-ink-history-brands/index.md",
+      "reviewedAt": "2026-12-17",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "8430d709a29f690f5d596463b71fa43ddf81a012eee58281d6f21b7326d4afe7",
+      "translationHash": "0c5f3056743f897412e9192f93bb88cafbb791c6c9e28b72919dc3504ab737ce",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the Japanese source with all 12 translations section by section through the conclusion; all 29 sections have matching paragraph and link counts. Reviewed historical, technical, maintenance, paper, maker-profile, repair, and craft claims against cited sources; recorded and corrected confirmed mismatches in the accompanying progress ledger."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Reviewed and harmonized fountain-pen parts, nib/feed terms, filling mechanisms, inks, materials, repair, and craft terminology. Corrected the Indonesian heading term pena bulu (quill pen) to pulpen tinta, French agreement, Chinese Foolscap labels, and other recorded wording defects."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "No equations or mathematical derivations remain in these editions. Reviewed numerical and chemistry-related claims in the source-backed sections; no math expression parity issue remains."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "This article contains no executable code samples, code fences, or tables after removal of unsupported schematic/comparison blocks. All 13 generated pages passed the current article-slice build checks."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all 38 Markdown links per edition and their section placement. The Japanese source has 32 unique URLs; the complete locale set has 34 because two official maker links are localized in translations. Replaced the CAMEO ebonite link with the Canadian Conservation Institute note. Direct HEAD returned 200 for 28 of 34 unique destinations; remaining destinations were checked through browser/search access, with inconclusive direct-client responses recorded as a limitation."
+        }
+      },
+      "summary": "Completed the AI language-by-language review of this edition against the current Japanese source, covering meaning, terminology, numeric/chemical claims, code applicability, and links. Confirmed revisions are documented in progress.json; exact source and translation hashes identify the reviewed files.",
+      "limitations": [
+        "This is an AI review (Codex); native-language editorial confirmation has not been performed.",
+        "Browser visual review was unavailable because the computer-use runtime could not initialize; full-site and article-slice HTML checks passed.",
+        "No Thai translation exists for this article.",
+        "The current public pages still contain pre-review content. Public post-deployment verification remains pending.",
+        "Six of 34 unique link destinations did not return HTTP 200 to direct HEAD requests; their pages were verified by browser/search access where available. Direct-client behavior remains inconclusive for those hosts."
+      ]
+    },
+    "post/fountain-pen-anatomy-nib-engineering-ink-history-brands/index.de.md": {
+      "reviewKind": "ai",
+      "source": "post/fountain-pen-anatomy-nib-engineering-ink-history-brands/index.md",
+      "reviewedAt": "2026-12-17",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "8430d709a29f690f5d596463b71fa43ddf81a012eee58281d6f21b7326d4afe7",
+      "translationHash": "f8a6d9ec0235f1084963e755ac9f002d3562913af7ab64aafbbc9ddac630b26c",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the Japanese source with all 12 translations section by section through the conclusion; all 29 sections have matching paragraph and link counts. Reviewed historical, technical, maintenance, paper, maker-profile, repair, and craft claims against cited sources; recorded and corrected confirmed mismatches in the accompanying progress ledger."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Reviewed and harmonized fountain-pen parts, nib/feed terms, filling mechanisms, inks, materials, repair, and craft terminology. Corrected the Indonesian heading term pena bulu (quill pen) to pulpen tinta, French agreement, Chinese Foolscap labels, and other recorded wording defects."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "No equations or mathematical derivations remain in these editions. Reviewed numerical and chemistry-related claims in the source-backed sections; no math expression parity issue remains."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "This article contains no executable code samples, code fences, or tables after removal of unsupported schematic/comparison blocks. All 13 generated pages passed the current article-slice build checks."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all 38 Markdown links per edition and their section placement. The Japanese source has 32 unique URLs; the complete locale set has 34 because two official maker links are localized in translations. Replaced the CAMEO ebonite link with the Canadian Conservation Institute note. Direct HEAD returned 200 for 28 of 34 unique destinations; remaining destinations were checked through browser/search access, with inconclusive direct-client responses recorded as a limitation."
+        }
+      },
+      "summary": "Completed the AI language-by-language review of this edition against the current Japanese source, covering meaning, terminology, numeric/chemical claims, code applicability, and links. Confirmed revisions are documented in progress.json; exact source and translation hashes identify the reviewed files.",
+      "limitations": [
+        "This is an AI review (Codex); native-language editorial confirmation has not been performed.",
+        "Browser visual review was unavailable because the computer-use runtime could not initialize; full-site and article-slice HTML checks passed.",
+        "No Thai translation exists for this article.",
+        "The current public pages still contain pre-review content. Public post-deployment verification remains pending.",
+        "Six of 34 unique link destinations did not return HTTP 200 to direct HEAD requests; their pages were verified by browser/search access where available. Direct-client behavior remains inconclusive for those hosts."
+      ]
+    },
+    "post/fountain-pen-anatomy-nib-engineering-ink-history-brands/index.en.md": {
+      "reviewKind": "ai",
+      "source": "post/fountain-pen-anatomy-nib-engineering-ink-history-brands/index.md",
+      "reviewedAt": "2026-12-17",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "8430d709a29f690f5d596463b71fa43ddf81a012eee58281d6f21b7326d4afe7",
+      "translationHash": "9a50895a6ba52e8812e1a7dac599a002092d885bc5543e65385d092c5456a35d",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the Japanese source with all 12 translations section by section through the conclusion; all 29 sections have matching paragraph and link counts. Reviewed historical, technical, maintenance, paper, maker-profile, repair, and craft claims against cited sources; recorded and corrected confirmed mismatches in the accompanying progress ledger."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Reviewed and harmonized fountain-pen parts, nib/feed terms, filling mechanisms, inks, materials, repair, and craft terminology. Corrected the Indonesian heading term pena bulu (quill pen) to pulpen tinta, French agreement, Chinese Foolscap labels, and other recorded wording defects."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "No equations or mathematical derivations remain in these editions. Reviewed numerical and chemistry-related claims in the source-backed sections; no math expression parity issue remains."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "This article contains no executable code samples, code fences, or tables after removal of unsupported schematic/comparison blocks. All 13 generated pages passed the current article-slice build checks."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all 38 Markdown links per edition and their section placement. The Japanese source has 32 unique URLs; the complete locale set has 34 because two official maker links are localized in translations. Replaced the CAMEO ebonite link with the Canadian Conservation Institute note. Direct HEAD returned 200 for 28 of 34 unique destinations; remaining destinations were checked through browser/search access, with inconclusive direct-client responses recorded as a limitation."
+        }
+      },
+      "summary": "Completed the AI language-by-language review of this edition against the current Japanese source, covering meaning, terminology, numeric/chemical claims, code applicability, and links. Confirmed revisions are documented in progress.json; exact source and translation hashes identify the reviewed files.",
+      "limitations": [
+        "This is an AI review (Codex); native-language editorial confirmation has not been performed.",
+        "Browser visual review was unavailable because the computer-use runtime could not initialize; full-site and article-slice HTML checks passed.",
+        "No Thai translation exists for this article.",
+        "The current public pages still contain pre-review content. Public post-deployment verification remains pending.",
+        "Six of 34 unique link destinations did not return HTTP 200 to direct HEAD requests; their pages were verified by browser/search access where available. Direct-client behavior remains inconclusive for those hosts."
+      ]
+    },
+    "post/fountain-pen-anatomy-nib-engineering-ink-history-brands/index.es.md": {
+      "reviewKind": "ai",
+      "source": "post/fountain-pen-anatomy-nib-engineering-ink-history-brands/index.md",
+      "reviewedAt": "2026-12-17",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "8430d709a29f690f5d596463b71fa43ddf81a012eee58281d6f21b7326d4afe7",
+      "translationHash": "2b96463699a0fbc8106c9f17a618185af4e3a4d2fc2809f524b00d0e7d21939d",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the Japanese source with all 12 translations section by section through the conclusion; all 29 sections have matching paragraph and link counts. Reviewed historical, technical, maintenance, paper, maker-profile, repair, and craft claims against cited sources; recorded and corrected confirmed mismatches in the accompanying progress ledger."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Reviewed and harmonized fountain-pen parts, nib/feed terms, filling mechanisms, inks, materials, repair, and craft terminology. Corrected the Indonesian heading term pena bulu (quill pen) to pulpen tinta, French agreement, Chinese Foolscap labels, and other recorded wording defects."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "No equations or mathematical derivations remain in these editions. Reviewed numerical and chemistry-related claims in the source-backed sections; no math expression parity issue remains."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "This article contains no executable code samples, code fences, or tables after removal of unsupported schematic/comparison blocks. All 13 generated pages passed the current article-slice build checks."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all 38 Markdown links per edition and their section placement. The Japanese source has 32 unique URLs; the complete locale set has 34 because two official maker links are localized in translations. Replaced the CAMEO ebonite link with the Canadian Conservation Institute note. Direct HEAD returned 200 for 28 of 34 unique destinations; remaining destinations were checked through browser/search access, with inconclusive direct-client responses recorded as a limitation."
+        }
+      },
+      "summary": "Completed the AI language-by-language review of this edition against the current Japanese source, covering meaning, terminology, numeric/chemical claims, code applicability, and links. Confirmed revisions are documented in progress.json; exact source and translation hashes identify the reviewed files.",
+      "limitations": [
+        "This is an AI review (Codex); native-language editorial confirmation has not been performed.",
+        "Browser visual review was unavailable because the computer-use runtime could not initialize; full-site and article-slice HTML checks passed.",
+        "No Thai translation exists for this article.",
+        "The current public pages still contain pre-review content. Public post-deployment verification remains pending.",
+        "Six of 34 unique link destinations did not return HTTP 200 to direct HEAD requests; their pages were verified by browser/search access where available. Direct-client behavior remains inconclusive for those hosts."
+      ]
+    },
+    "post/fountain-pen-anatomy-nib-engineering-ink-history-brands/index.fr.md": {
+      "reviewKind": "ai",
+      "source": "post/fountain-pen-anatomy-nib-engineering-ink-history-brands/index.md",
+      "reviewedAt": "2026-12-17",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "8430d709a29f690f5d596463b71fa43ddf81a012eee58281d6f21b7326d4afe7",
+      "translationHash": "c98b3560e1c6e8867e6e0c6022d57dc1251aac9554e3e5cf5261463144921324",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the Japanese source with all 12 translations section by section through the conclusion; all 29 sections have matching paragraph and link counts. Reviewed historical, technical, maintenance, paper, maker-profile, repair, and craft claims against cited sources; recorded and corrected confirmed mismatches in the accompanying progress ledger."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Reviewed and harmonized fountain-pen parts, nib/feed terms, filling mechanisms, inks, materials, repair, and craft terminology. Corrected the Indonesian heading term pena bulu (quill pen) to pulpen tinta, French agreement, Chinese Foolscap labels, and other recorded wording defects."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "No equations or mathematical derivations remain in these editions. Reviewed numerical and chemistry-related claims in the source-backed sections; no math expression parity issue remains."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "This article contains no executable code samples, code fences, or tables after removal of unsupported schematic/comparison blocks. All 13 generated pages passed the current article-slice build checks."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all 38 Markdown links per edition and their section placement. The Japanese source has 32 unique URLs; the complete locale set has 34 because two official maker links are localized in translations. Replaced the CAMEO ebonite link with the Canadian Conservation Institute note. Direct HEAD returned 200 for 28 of 34 unique destinations; remaining destinations were checked through browser/search access, with inconclusive direct-client responses recorded as a limitation."
+        }
+      },
+      "summary": "Completed the AI language-by-language review of this edition against the current Japanese source, covering meaning, terminology, numeric/chemical claims, code applicability, and links. Confirmed revisions are documented in progress.json; exact source and translation hashes identify the reviewed files.",
+      "limitations": [
+        "This is an AI review (Codex); native-language editorial confirmation has not been performed.",
+        "Browser visual review was unavailable because the computer-use runtime could not initialize; full-site and article-slice HTML checks passed.",
+        "No Thai translation exists for this article.",
+        "The current public pages still contain pre-review content. Public post-deployment verification remains pending.",
+        "Six of 34 unique link destinations did not return HTTP 200 to direct HEAD requests; their pages were verified by browser/search access where available. Direct-client behavior remains inconclusive for those hosts."
+      ]
+    },
+    "post/fountain-pen-anatomy-nib-engineering-ink-history-brands/index.hi.md": {
+      "reviewKind": "ai",
+      "source": "post/fountain-pen-anatomy-nib-engineering-ink-history-brands/index.md",
+      "reviewedAt": "2026-12-17",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "8430d709a29f690f5d596463b71fa43ddf81a012eee58281d6f21b7326d4afe7",
+      "translationHash": "da6abe79e3e186824dafdf336b92d44b085dd3b22104665afd0b27826afcc6c5",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the Japanese source with all 12 translations section by section through the conclusion; all 29 sections have matching paragraph and link counts. Reviewed historical, technical, maintenance, paper, maker-profile, repair, and craft claims against cited sources; recorded and corrected confirmed mismatches in the accompanying progress ledger."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Reviewed and harmonized fountain-pen parts, nib/feed terms, filling mechanisms, inks, materials, repair, and craft terminology. Corrected the Indonesian heading term pena bulu (quill pen) to pulpen tinta, French agreement, Chinese Foolscap labels, and other recorded wording defects."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "No equations or mathematical derivations remain in these editions. Reviewed numerical and chemistry-related claims in the source-backed sections; no math expression parity issue remains."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "This article contains no executable code samples, code fences, or tables after removal of unsupported schematic/comparison blocks. All 13 generated pages passed the current article-slice build checks."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all 38 Markdown links per edition and their section placement. The Japanese source has 32 unique URLs; the complete locale set has 34 because two official maker links are localized in translations. Replaced the CAMEO ebonite link with the Canadian Conservation Institute note. Direct HEAD returned 200 for 28 of 34 unique destinations; remaining destinations were checked through browser/search access, with inconclusive direct-client responses recorded as a limitation."
+        }
+      },
+      "summary": "Completed the AI language-by-language review of this edition against the current Japanese source, covering meaning, terminology, numeric/chemical claims, code applicability, and links. Confirmed revisions are documented in progress.json; exact source and translation hashes identify the reviewed files.",
+      "limitations": [
+        "This is an AI review (Codex); native-language editorial confirmation has not been performed.",
+        "Browser visual review was unavailable because the computer-use runtime could not initialize; full-site and article-slice HTML checks passed.",
+        "No Thai translation exists for this article.",
+        "The current public pages still contain pre-review content. Public post-deployment verification remains pending.",
+        "Six of 34 unique link destinations did not return HTTP 200 to direct HEAD requests; their pages were verified by browser/search access where available. Direct-client behavior remains inconclusive for those hosts."
+      ]
+    },
+    "post/fountain-pen-anatomy-nib-engineering-ink-history-brands/index.id.md": {
+      "reviewKind": "ai",
+      "source": "post/fountain-pen-anatomy-nib-engineering-ink-history-brands/index.md",
+      "reviewedAt": "2026-12-17",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "8430d709a29f690f5d596463b71fa43ddf81a012eee58281d6f21b7326d4afe7",
+      "translationHash": "8cac3723f9123563b40d77df0a5b2217987536e2cb2461a03e6950e78c4680f8",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the Japanese source with all 12 translations section by section through the conclusion; all 29 sections have matching paragraph and link counts. Reviewed historical, technical, maintenance, paper, maker-profile, repair, and craft claims against cited sources; recorded and corrected confirmed mismatches in the accompanying progress ledger."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Reviewed and harmonized fountain-pen parts, nib/feed terms, filling mechanisms, inks, materials, repair, and craft terminology. Corrected the Indonesian heading term pena bulu (quill pen) to pulpen tinta, French agreement, Chinese Foolscap labels, and other recorded wording defects."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "No equations or mathematical derivations remain in these editions. Reviewed numerical and chemistry-related claims in the source-backed sections; no math expression parity issue remains."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "This article contains no executable code samples, code fences, or tables after removal of unsupported schematic/comparison blocks. All 13 generated pages passed the current article-slice build checks."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all 38 Markdown links per edition and their section placement. The Japanese source has 32 unique URLs; the complete locale set has 34 because two official maker links are localized in translations. Replaced the CAMEO ebonite link with the Canadian Conservation Institute note. Direct HEAD returned 200 for 28 of 34 unique destinations; remaining destinations were checked through browser/search access, with inconclusive direct-client responses recorded as a limitation."
+        }
+      },
+      "summary": "Completed the AI language-by-language review of this edition against the current Japanese source, covering meaning, terminology, numeric/chemical claims, code applicability, and links. Confirmed revisions are documented in progress.json; exact source and translation hashes identify the reviewed files.",
+      "limitations": [
+        "This is an AI review (Codex); native-language editorial confirmation has not been performed.",
+        "Browser visual review was unavailable because the computer-use runtime could not initialize; full-site and article-slice HTML checks passed.",
+        "No Thai translation exists for this article.",
+        "The current public pages still contain pre-review content. Public post-deployment verification remains pending.",
+        "Six of 34 unique link destinations did not return HTTP 200 to direct HEAD requests; their pages were verified by browser/search access where available. Direct-client behavior remains inconclusive for those hosts."
+      ]
+    },
+    "post/fountain-pen-anatomy-nib-engineering-ink-history-brands/index.ko.md": {
+      "reviewKind": "ai",
+      "source": "post/fountain-pen-anatomy-nib-engineering-ink-history-brands/index.md",
+      "reviewedAt": "2026-12-17",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "8430d709a29f690f5d596463b71fa43ddf81a012eee58281d6f21b7326d4afe7",
+      "translationHash": "469435f899f8e49e7e1e4bca8bf10eab72169bd995d40b3f31fa0f65a50d18f5",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the Japanese source with all 12 translations section by section through the conclusion; all 29 sections have matching paragraph and link counts. Reviewed historical, technical, maintenance, paper, maker-profile, repair, and craft claims against cited sources; recorded and corrected confirmed mismatches in the accompanying progress ledger."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Reviewed and harmonized fountain-pen parts, nib/feed terms, filling mechanisms, inks, materials, repair, and craft terminology. Corrected the Indonesian heading term pena bulu (quill pen) to pulpen tinta, French agreement, Chinese Foolscap labels, and other recorded wording defects."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "No equations or mathematical derivations remain in these editions. Reviewed numerical and chemistry-related claims in the source-backed sections; no math expression parity issue remains."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "This article contains no executable code samples, code fences, or tables after removal of unsupported schematic/comparison blocks. All 13 generated pages passed the current article-slice build checks."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all 38 Markdown links per edition and their section placement. The Japanese source has 32 unique URLs; the complete locale set has 34 because two official maker links are localized in translations. Replaced the CAMEO ebonite link with the Canadian Conservation Institute note. Direct HEAD returned 200 for 28 of 34 unique destinations; remaining destinations were checked through browser/search access, with inconclusive direct-client responses recorded as a limitation."
+        }
+      },
+      "summary": "Completed the AI language-by-language review of this edition against the current Japanese source, covering meaning, terminology, numeric/chemical claims, code applicability, and links. Confirmed revisions are documented in progress.json; exact source and translation hashes identify the reviewed files.",
+      "limitations": [
+        "This is an AI review (Codex); native-language editorial confirmation has not been performed.",
+        "Browser visual review was unavailable because the computer-use runtime could not initialize; full-site and article-slice HTML checks passed.",
+        "No Thai translation exists for this article.",
+        "The current public pages still contain pre-review content. Public post-deployment verification remains pending.",
+        "Six of 34 unique link destinations did not return HTTP 200 to direct HEAD requests; their pages were verified by browser/search access where available. Direct-client behavior remains inconclusive for those hosts."
+      ]
+    },
+    "post/fountain-pen-anatomy-nib-engineering-ink-history-brands/index.pt.md": {
+      "reviewKind": "ai",
+      "source": "post/fountain-pen-anatomy-nib-engineering-ink-history-brands/index.md",
+      "reviewedAt": "2026-12-17",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "8430d709a29f690f5d596463b71fa43ddf81a012eee58281d6f21b7326d4afe7",
+      "translationHash": "86aff4c9d95a1b6260f818173f0b7f703901c7fe9badca67c854902f99b52962",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the Japanese source with all 12 translations section by section through the conclusion; all 29 sections have matching paragraph and link counts. Reviewed historical, technical, maintenance, paper, maker-profile, repair, and craft claims against cited sources; recorded and corrected confirmed mismatches in the accompanying progress ledger."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Reviewed and harmonized fountain-pen parts, nib/feed terms, filling mechanisms, inks, materials, repair, and craft terminology. Corrected the Indonesian heading term pena bulu (quill pen) to pulpen tinta, French agreement, Chinese Foolscap labels, and other recorded wording defects."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "No equations or mathematical derivations remain in these editions. Reviewed numerical and chemistry-related claims in the source-backed sections; no math expression parity issue remains."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "This article contains no executable code samples, code fences, or tables after removal of unsupported schematic/comparison blocks. All 13 generated pages passed the current article-slice build checks."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all 38 Markdown links per edition and their section placement. The Japanese source has 32 unique URLs; the complete locale set has 34 because two official maker links are localized in translations. Replaced the CAMEO ebonite link with the Canadian Conservation Institute note. Direct HEAD returned 200 for 28 of 34 unique destinations; remaining destinations were checked through browser/search access, with inconclusive direct-client responses recorded as a limitation."
+        }
+      },
+      "summary": "Completed the AI language-by-language review of this edition against the current Japanese source, covering meaning, terminology, numeric/chemical claims, code applicability, and links. Confirmed revisions are documented in progress.json; exact source and translation hashes identify the reviewed files.",
+      "limitations": [
+        "This is an AI review (Codex); native-language editorial confirmation has not been performed.",
+        "Browser visual review was unavailable because the computer-use runtime could not initialize; full-site and article-slice HTML checks passed.",
+        "No Thai translation exists for this article.",
+        "The current public pages still contain pre-review content. Public post-deployment verification remains pending.",
+        "Six of 34 unique link destinations did not return HTTP 200 to direct HEAD requests; their pages were verified by browser/search access where available. Direct-client behavior remains inconclusive for those hosts."
+      ]
+    },
+    "post/fountain-pen-anatomy-nib-engineering-ink-history-brands/index.ru.md": {
+      "reviewKind": "ai",
+      "source": "post/fountain-pen-anatomy-nib-engineering-ink-history-brands/index.md",
+      "reviewedAt": "2026-12-17",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "8430d709a29f690f5d596463b71fa43ddf81a012eee58281d6f21b7326d4afe7",
+      "translationHash": "c33eaee0e2d541c7bde998ee58cf9815c66e33d5b30824ede550bdcd309c2b61",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the Japanese source with all 12 translations section by section through the conclusion; all 29 sections have matching paragraph and link counts. Reviewed historical, technical, maintenance, paper, maker-profile, repair, and craft claims against cited sources; recorded and corrected confirmed mismatches in the accompanying progress ledger."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Reviewed and harmonized fountain-pen parts, nib/feed terms, filling mechanisms, inks, materials, repair, and craft terminology. Corrected the Indonesian heading term pena bulu (quill pen) to pulpen tinta, French agreement, Chinese Foolscap labels, and other recorded wording defects."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "No equations or mathematical derivations remain in these editions. Reviewed numerical and chemistry-related claims in the source-backed sections; no math expression parity issue remains."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "This article contains no executable code samples, code fences, or tables after removal of unsupported schematic/comparison blocks. All 13 generated pages passed the current article-slice build checks."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all 38 Markdown links per edition and their section placement. The Japanese source has 32 unique URLs; the complete locale set has 34 because two official maker links are localized in translations. Replaced the CAMEO ebonite link with the Canadian Conservation Institute note. Direct HEAD returned 200 for 28 of 34 unique destinations; remaining destinations were checked through browser/search access, with inconclusive direct-client responses recorded as a limitation."
+        }
+      },
+      "summary": "Completed the AI language-by-language review of this edition against the current Japanese source, covering meaning, terminology, numeric/chemical claims, code applicability, and links. Confirmed revisions are documented in progress.json; exact source and translation hashes identify the reviewed files.",
+      "limitations": [
+        "This is an AI review (Codex); native-language editorial confirmation has not been performed.",
+        "Browser visual review was unavailable because the computer-use runtime could not initialize; full-site and article-slice HTML checks passed.",
+        "No Thai translation exists for this article.",
+        "The current public pages still contain pre-review content. Public post-deployment verification remains pending.",
+        "Six of 34 unique link destinations did not return HTTP 200 to direct HEAD requests; their pages were verified by browser/search access where available. Direct-client behavior remains inconclusive for those hosts."
+      ]
+    },
+    "post/fountain-pen-anatomy-nib-engineering-ink-history-brands/index.zh-cn.md": {
+      "reviewKind": "ai",
+      "source": "post/fountain-pen-anatomy-nib-engineering-ink-history-brands/index.md",
+      "reviewedAt": "2026-12-17",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "8430d709a29f690f5d596463b71fa43ddf81a012eee58281d6f21b7326d4afe7",
+      "translationHash": "84828da19d6c2eccfd97effe6a648522fe6b16dd0c0d6fd2c100a898ed13815c",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the Japanese source with all 12 translations section by section through the conclusion; all 29 sections have matching paragraph and link counts. Reviewed historical, technical, maintenance, paper, maker-profile, repair, and craft claims against cited sources; recorded and corrected confirmed mismatches in the accompanying progress ledger."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Reviewed and harmonized fountain-pen parts, nib/feed terms, filling mechanisms, inks, materials, repair, and craft terminology. Corrected the Indonesian heading term pena bulu (quill pen) to pulpen tinta, French agreement, Chinese Foolscap labels, and other recorded wording defects."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "No equations or mathematical derivations remain in these editions. Reviewed numerical and chemistry-related claims in the source-backed sections; no math expression parity issue remains."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "This article contains no executable code samples, code fences, or tables after removal of unsupported schematic/comparison blocks. All 13 generated pages passed the current article-slice build checks."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all 38 Markdown links per edition and their section placement. The Japanese source has 32 unique URLs; the complete locale set has 34 because two official maker links are localized in translations. Replaced the CAMEO ebonite link with the Canadian Conservation Institute note. Direct HEAD returned 200 for 28 of 34 unique destinations; remaining destinations were checked through browser/search access, with inconclusive direct-client responses recorded as a limitation."
+        }
+      },
+      "summary": "Completed the AI language-by-language review of this edition against the current Japanese source, covering meaning, terminology, numeric/chemical claims, code applicability, and links. Confirmed revisions are documented in progress.json; exact source and translation hashes identify the reviewed files.",
+      "limitations": [
+        "This is an AI review (Codex); native-language editorial confirmation has not been performed.",
+        "Browser visual review was unavailable because the computer-use runtime could not initialize; full-site and article-slice HTML checks passed.",
+        "No Thai translation exists for this article.",
+        "The current public pages still contain pre-review content. Public post-deployment verification remains pending.",
+        "Six of 34 unique link destinations did not return HTTP 200 to direct HEAD requests; their pages were verified by browser/search access where available. Direct-client behavior remains inconclusive for those hosts."
+      ]
+    },
+    "post/fountain-pen-anatomy-nib-engineering-ink-history-brands/index.zh-tw.md": {
+      "reviewKind": "ai",
+      "source": "post/fountain-pen-anatomy-nib-engineering-ink-history-brands/index.md",
+      "reviewedAt": "2026-12-17",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "8430d709a29f690f5d596463b71fa43ddf81a012eee58281d6f21b7326d4afe7",
+      "translationHash": "f4b31a8a0943da2b0912dc37650acfaa28a22996ed8a48470f84a07b6fab6615",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the Japanese source with all 12 translations section by section through the conclusion; all 29 sections have matching paragraph and link counts. Reviewed historical, technical, maintenance, paper, maker-profile, repair, and craft claims against cited sources; recorded and corrected confirmed mismatches in the accompanying progress ledger."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Reviewed and harmonized fountain-pen parts, nib/feed terms, filling mechanisms, inks, materials, repair, and craft terminology. Corrected the Indonesian heading term pena bulu (quill pen) to pulpen tinta, French agreement, Chinese Foolscap labels, and other recorded wording defects."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "No equations or mathematical derivations remain in these editions. Reviewed numerical and chemistry-related claims in the source-backed sections; no math expression parity issue remains."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "This article contains no executable code samples, code fences, or tables after removal of unsupported schematic/comparison blocks. All 13 generated pages passed the current article-slice build checks."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all 38 Markdown links per edition and their section placement. The Japanese source has 32 unique URLs; the complete locale set has 34 because two official maker links are localized in translations. Replaced the CAMEO ebonite link with the Canadian Conservation Institute note. Direct HEAD returned 200 for 28 of 34 unique destinations; remaining destinations were checked through browser/search access, with inconclusive direct-client responses recorded as a limitation."
+        }
+      },
+      "summary": "Completed the AI language-by-language review of this edition against the current Japanese source, covering meaning, terminology, numeric/chemical claims, code applicability, and links. Confirmed revisions are documented in progress.json; exact source and translation hashes identify the reviewed files.",
+      "limitations": [
+        "This is an AI review (Codex); native-language editorial confirmation has not been performed.",
+        "Browser visual review was unavailable because the computer-use runtime could not initialize; full-site and article-slice HTML checks passed.",
+        "No Thai translation exists for this article.",
+        "The current public pages still contain pre-review content. Public post-deployment verification remains pending.",
+        "Six of 34 unique link destinations did not return HTTP 200 to direct HEAD requests; their pages were verified by browser/search access where available. Direct-client behavior remains inconclusive for those hosts."
+      ]
+    }
+  }
+}

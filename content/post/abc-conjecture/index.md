@@ -1,7 +1,7 @@
 ---
 title: "ABC予想とIUT理論：証明の主張と続く議論"
 date: "2026-09-14T13:00:00+09:00"
-lastmod: 2026-11-23
+lastmod: 2026-12-13
 slug: "abc-conjecture"
 image: "eyecatch.jpg"
 categories: ["mathematics", "science"]
@@ -36,11 +36,17 @@ $$c\le K_\varepsilon\operatorname{rad}(abc)^{1+\varepsilon}$$
 
 したがって、慎重な説明では「IUT論文はPRIMSに掲載された」「望月教授はABC予想の証明を主張している」「その証明の核心について数学者間に未解決の見解の相違がある」を区別します。ABC予想を、広く確立した定理として扱うのは適切ではありません。
 
+## 2026年12月の新たな発表
+
+2026年12月7日、数学者のLevent Alpögeは、匿名の共同研究者とともに、数体上のABC予想の形を含む数論の結果を得たと発表し、Claudeを大いに利用したと述べました。証明は後日公開するとしています。しかし、同時公開のLeanファイル41件にあるのは定理の主張だけで、証明は`sorry`に置き換えられています。ウォータールー大学のMichael Rubinsteinによる独立解説も、アーカイブに証明はなく、主張の正しさを示さないと説明しています。この確認日までの資料からABC予想が解決したとは判断できません。この発表は上記のIUT論争とは別です。
+
 ## フェルマーの最終定理との関係
 
 ABC予想が正しければ、フェルマーの最終定理 $x^n+y^n=z^n$（$n\ge3$ の正整数解はない）も導けます。これは定理がまだ証明されていないという意味ではありません。フェルマーの最終定理はアンドリュー・ワイルズらによってすでに証明されており、ここではABC予想がもたらす**別の含意**を説明します。
 
 理由は簡潔です。もし互いに素な正整数解 $x,y,z$ があれば、任意の正整数 $k$ に対して $(x^{nk},y^{nk},z^{nk})$ も互いに素な和の組になります。一方、$\operatorname{rad}(x^{nk}y^{nk}z^{nk})=\operatorname{rad}(xyz)$ は一定のまま、$z^{nk}$ は際限なく大きくなります。したがって、固定した $\varepsilon>0$ に対するABCの上界を破る組が無限にでき、予想に反します。
+
+[Leanの定理主張アーカイブ（Levent Alpöge）](https://alpo.ge/statements_only.tar.gz); [独立解説（Michael O. Rubinstein、ウォータールー大学）](https://www.math.uwaterloo.ca/~mrubinst/alpoge_41_statements/)
 
 ## 参考資料
 

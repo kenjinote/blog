@@ -56,16 +56,34 @@ Um zu verhindern, dass die Vibrationen des Motors direkt auf die Achse übertrag
 Für Züge ist es das Wichtigste, nicht nur zu fahren, sondern sicher und zuverlässig anzuhalten. Moderne Züge halten hauptsächlich an, indem sie zwei Arten von Bremsen koordinieren.
 
 ### Regeneratives Bremsen (Elektrische Bremse)
-Ein Motor wird zu einer "Energiequelle", wenn Strom durch ihn fließt, aber umgekehrt wird er zu einem "Generator", wenn er zwangsweise von außen gedreht wird. Das regenerative Bremsen nutzt dieses Prinzip.
-Beim Bremsen wird die Invertersteuerung umgeschaltet und die Rotationskraft der Räder wird verwendet, um den Motor zu drehen und Strom zu erzeugen. Da die Stromerzeugung viel Energie (Widerstand) erfordert, wirkt dies als Bremskraft. Darüber hinaus wird der hier erzeugte Strom an die Oberleitung zurückgegeben und als Strom für andere in der Nähe fahrende Züge wiederverwendet. Dadurch werden erhebliche Energieeinsparungen erzielt.
+
+Beim Bremsen arbeitet der Fahrmotor als Generator. Sein elektromagnetisches Gegenmoment bremst den Zug und wandelt Bewegungsenergie in elektrische Energie um. Diese kann in das Netz zurückgespeist und genutzt werden, wenn das Netz sie aufnehmen kann; andernfalls wird sie möglicherweise in Widerständen in Wärme umgewandelt oder durch Reibungsbremsen ergänzt. Die Energieeinsparung hängt vom Zug und Betrieb ab.
 
 ### Druckluftbremse (Reibungsbremse)
-Ähnlich wie bei den Scheibenbremsen eines Autos handelt es sich um eine physikalische Bremse, die durch Reibung stoppt, indem Bremsbacken gegen die Räder oder Scheiben gedrückt werden. Da die regenerative Bremse wirkungslos wird, wenn die Geschwindigkeit extrem stark abfällt, wird diese Druckluftbremse kurz vor dem Anhalten oder in Notfällen aktiviert.
 
-Bei neueren Zügen ist die "Mischsteuerung" üblich, bei der ein Computer das Verhältnis von regenerativem Bremsen zu Druckluftbremsen sofort berechnet und automatisch die optimale Bremskraft erzeugt.
+Reibungsbremsen verzögern den Zug, indem Bremsbeläge oder -klötze gegen Räder oder Bremsscheiben gedrückt werden. Manche Züge verwenden pneumatische oder elektropneumatische Bremsen; die Ausrüstung ist jedoch fahrzeugspezifisch. Auch die elektrische Bremswirkung bei niedriger Geschwindigkeit und das Festhalten im Stillstand unterscheiden sich. Reibungsbremsen ergänzen die elektrische Bremse, wenn nötig.
+
+Einige Züge koordinieren elektrisches und mechanisches Bremsen (Bremsmischung). Regelstrategie, Bezeichnung und Vorrang der Rekuperation sind fahrzeugspezifisch.
+
+## Unterschiede je nach System und Betrieb
+
+Die obigen Beschreibungen sind Beispiele und gelten nicht pauschal für alle Züge. Spannung und Stromabnahme unterscheiden sich je nach Land und Strecke; Beispiele sind 1,5 kV Gleichstrom sowie 15 oder 25 kV Wechselstrom. Bei Wechselstromversorgung erzeugen Transformator und Umrichter an Bord üblicherweise zunächst einen Gleichspannungszwischenkreis, bevor der Traktionsumrichter den Motor versorgt. Der genaue Stromrichteraufbau hängt von Zug und Versorgungssystem ab.
+
+Die synchrone Drehzahl des Drehfelds eines Asynchronmotors hängt von Frequenz und Polzahl ab; der Schlupf beeinflusst die Rotordrehzahl ebenfalls. Eine Spannungs-Frequenz-Steuerung ist ein verbreitetes Verfahren für einen bestimmten Betriebsbereich, beschreibt aber die Drehmomentregelung nicht vollständig. Manche Züge verwenden SiC-Bauelemente; Verbreitung und Energieeinsparung hängen von Fahrzeug und Einsatzprofil ab. Getriebe und Kupplungen unterscheiden sich ebenfalls. Bürstenlose Bauarten verringern den Wartungsaufwand für Bürsten und Kommutatoren, machen die Antriebstechnik aber nicht wartungsfrei. GaN ist nicht pauschal als Standard für Bahn-Traktionsumrichter anzusehen.
+
+Ob Bremsenergie in das Netz zurückgespeist und genutzt werden kann, hängt von dessen Aufnahmefähigkeit, nahen Verbrauchern, Speichern oder rückspeisefähigen Unterwerken ab. Ohne Abnehmer können Widerstände die Energie als Wärme abführen. Elektrisches Bremsen bei niedriger Geschwindigkeit, die Bremsmischung und pneumatische Bremsausrüstung sind fahrzeugspezifisch.
 
 ## Fazit
 
-Die Züge, die wir beiläufig nutzen, funktionieren durch eine Kombination mehrerer fortschrittlicher Technologien: "Stromabnahme durch Stromabnehmer", "präzise Leistungssteuerung durch VVVF-Inverter unter Verwendung von Leistungshalbleitern", "Leistungsumwandlung durch hocheffiziente Wechselstrommotoren und Getriebe" und "regeneratives Bremsen, das keine Energie verschwendet".
+Züge mit Oberleitungsversorgung kombinieren Stromabnahme, Leistungsumwandlung, Fahrmotoren, Getriebe sowie elektrische und mechanische Bremsen. Die Auslegung unterscheidet sich je nach Zug und Strecke; wie viel Bremsenergie zurückgewonnen werden kann, hängt von Versorgungssystem und Betrieb ab.
 
 Diese Technologien entwickeln sich heute weiter, und die Herausforderungen der Ingenieure gehen weiter in Richtung der Realisierung des ultimativen Transportsystems, das leiser ist, einen besseren Fahrkomfort bietet und die Umwelt weniger belastet.
+
+## References
+
+- [Federal Railroad Administration: Cost and Benefit Risk Framework for Modern Railway Electrification Options](https://railroads.dot.gov/sites/fra.dot.gov/files/2025-01/CB%20Framework%20Rail%20Electrification%20Options.pdf)
+- [JRTR: Railway Electric Power Feeding Systems](https://www.ejrcf.or.jp/jrtr/jrtr16/f48_technology.html)
+- [Control Strategies for Induction Motors in Railway Traction Applications](https://www.mdpi.com/1996-1073/13/3/700)
+- [IEEJ: Analysis of Energy-Saving Effect for Applying a SiC Switching Device to Inverters for Railway Vehicles Drives](https://doi.org/10.1541/ieejjia.22008551)
+- [UNECE: Innovation for Sustainable Inland Transport](https://unece.org/sites/default/files/2023-10/ECE-TRANS-SC.2-2023-10e%20%281%29.pdf)
+- [Toyo Denki: Driving Gear Unit/Coupling](https://www.toyodenki.co.jp/english/product/railway/gear.html)

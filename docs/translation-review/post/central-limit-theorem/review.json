@@ -1,0 +1,503 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/central-limit-theorem/index.en.md": {
+      "source": "post/central-limit-theorem/index.md",
+      "sourceHash": "3c9f641bcb5fa75c09f5e22349b492bcb8be4829782c3265b166e0c0e0fac3c6",
+      "translationHash": "0714e6e59ee70948e15b8456d9e7c902e03cefd2b784c6ceb29dff8e293b3044",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared this localized edition section by section with the Japanese source, including the i.i.d. assumptions, standardized sample mean, sampling interpretation, applications, proof outline and examples. Updated the diagram to show standardization before the normal-limit result."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the locale-specific terms for the central limit theorem, standardization, sample mean, variance, standard error, characteristic function, and convergence in distribution against the surrounding explanations."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the four display equations against the Japanese source: CLT normalization, sample-mean expectation/variance/standard error, characteristic-function expansion, and limit. Verified the Cauchy and perfectly dependent counterexamples; the claims match the classical iid finite-variance theorem."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the Python simulation syntax tree across all 13 translations; executable statements are identical. The sample generation, sample means, standard error scaling and normal density overlay match the described experiment. Code was not run."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked localized internal links to the Gaussian distribution, Taylor series, law of large numbers and Cauchy article; all corresponding locale targets exist. The MIT lecture and Lindeberg DOI references are present."
+        }
+      },
+      "summary": "Completed a full-scope AI comparison of the en edition against the Japanese source. Confirmed meaning, terminology, mathematics, code and links. Corrected the process diagram so readers standardize sample means before the CLT normal-limit conclusion. The translation remains subject to native-editor review. Revalidated the current edition hash on 2026-12-16, including the qualified theorem scope, the iid finite-variance diagram precondition, the law-of-large-numbers comparison, and the Lindeberg bibliography entry.",
+      "limitations": [
+        "Reviewer was Codex (AI); a native-speaking editor has not signed off.",
+        "Code was compared statically but not executed; no Python environment/runtime check was performed.",
+        "Rendered output has not yet received browser visual, screen-reader or deployed-page review.",
+        "Changes and evidence are staged on D: only; they have not been integrated into the C: workspace or published."
+      ]
+    },
+    "post/central-limit-theorem/index.zh-cn.md": {
+      "source": "post/central-limit-theorem/index.md",
+      "sourceHash": "3c9f641bcb5fa75c09f5e22349b492bcb8be4829782c3265b166e0c0e0fac3c6",
+      "translationHash": "f4fe882500c019b0631b8c32396af6efc858a6ab70ca1b4e2e855046adf167de",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared this localized edition section by section with the Japanese source, including the i.i.d. assumptions, standardized sample mean, sampling interpretation, applications, proof outline and examples. Updated the diagram to show standardization before the normal-limit result."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the locale-specific terms for the central limit theorem, standardization, sample mean, variance, standard error, characteristic function, and convergence in distribution against the surrounding explanations."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the four display equations against the Japanese source: CLT normalization, sample-mean expectation/variance/standard error, characteristic-function expansion, and limit. Verified the Cauchy and perfectly dependent counterexamples; the claims match the classical iid finite-variance theorem."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the Python simulation syntax tree across all 13 translations; executable statements are identical. The sample generation, sample means, standard error scaling and normal density overlay match the described experiment. Code was not run."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked localized internal links to the Gaussian distribution, Taylor series, law of large numbers and Cauchy article; all corresponding locale targets exist. The MIT lecture and Lindeberg DOI references are present."
+        }
+      },
+      "summary": "Completed a full-scope AI comparison of the zh-cn edition against the Japanese source. Confirmed meaning, terminology, mathematics, code and links. Corrected the process diagram so readers standardize sample means before the CLT normal-limit conclusion. The translation remains subject to native-editor review. Revalidated the current edition hash on 2026-12-16, including the qualified theorem scope, the iid finite-variance diagram precondition, the law-of-large-numbers comparison, and the Lindeberg bibliography entry.",
+      "limitations": [
+        "Reviewer was Codex (AI); a native-speaking editor has not signed off.",
+        "Code was compared statically but not executed; no Python environment/runtime check was performed.",
+        "Rendered output has not yet received browser visual, screen-reader or deployed-page review.",
+        "Changes and evidence are staged on D: only; they have not been integrated into the C: workspace or published."
+      ]
+    },
+    "post/central-limit-theorem/index.es.md": {
+      "source": "post/central-limit-theorem/index.md",
+      "sourceHash": "3c9f641bcb5fa75c09f5e22349b492bcb8be4829782c3265b166e0c0e0fac3c6",
+      "translationHash": "8cfc16de06159b7066d552bfec01c01ececc618ddd1a433301409f76f442e995",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared this localized edition section by section with the Japanese source, including the i.i.d. assumptions, standardized sample mean, sampling interpretation, applications, proof outline and examples. Updated the diagram to show standardization before the normal-limit result."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the locale-specific terms for the central limit theorem, standardization, sample mean, variance, standard error, characteristic function, and convergence in distribution against the surrounding explanations."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the four display equations against the Japanese source: CLT normalization, sample-mean expectation/variance/standard error, characteristic-function expansion, and limit. Verified the Cauchy and perfectly dependent counterexamples; the claims match the classical iid finite-variance theorem."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the Python simulation syntax tree across all 13 translations; executable statements are identical. The sample generation, sample means, standard error scaling and normal density overlay match the described experiment. Code was not run."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked localized internal links to the Gaussian distribution, Taylor series, law of large numbers and Cauchy article; all corresponding locale targets exist. The MIT lecture and Lindeberg DOI references are present."
+        }
+      },
+      "summary": "Completed a full-scope AI comparison of the es edition against the Japanese source. Confirmed meaning, terminology, mathematics, code and links. Corrected the process diagram so readers standardize sample means before the CLT normal-limit conclusion. The translation remains subject to native-editor review. Revalidated the current edition hash on 2026-12-16, including the qualified theorem scope, the iid finite-variance diagram precondition, the law-of-large-numbers comparison, and the Lindeberg bibliography entry.",
+      "limitations": [
+        "Reviewer was Codex (AI); a native-speaking editor has not signed off.",
+        "Code was compared statically but not executed; no Python environment/runtime check was performed.",
+        "Rendered output has not yet received browser visual, screen-reader or deployed-page review.",
+        "Changes and evidence are staged on D: only; they have not been integrated into the C: workspace or published."
+      ]
+    },
+    "post/central-limit-theorem/index.ko.md": {
+      "source": "post/central-limit-theorem/index.md",
+      "sourceHash": "3c9f641bcb5fa75c09f5e22349b492bcb8be4829782c3265b166e0c0e0fac3c6",
+      "translationHash": "6bb3b41b518c4c09a1fdaa9f19761fc00fc1ceee9e8ca7e340d955c3a04648c6",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared this localized edition section by section with the Japanese source, including the i.i.d. assumptions, standardized sample mean, sampling interpretation, applications, proof outline and examples. Updated the diagram to show standardization before the normal-limit result."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the locale-specific terms for the central limit theorem, standardization, sample mean, variance, standard error, characteristic function, and convergence in distribution against the surrounding explanations."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the four display equations against the Japanese source: CLT normalization, sample-mean expectation/variance/standard error, characteristic-function expansion, and limit. Verified the Cauchy and perfectly dependent counterexamples; the claims match the classical iid finite-variance theorem."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the Python simulation syntax tree across all 13 translations; executable statements are identical. The sample generation, sample means, standard error scaling and normal density overlay match the described experiment. Code was not run."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked localized internal links to the Gaussian distribution, Taylor series, law of large numbers and Cauchy article; all corresponding locale targets exist. The MIT lecture and Lindeberg DOI references are present."
+        }
+      },
+      "summary": "Completed a full-scope AI comparison of the ko edition against the Japanese source. Confirmed meaning, terminology, mathematics, code and links. Corrected the process diagram so readers standardize sample means before the CLT normal-limit conclusion. The translation remains subject to native-editor review. Revalidated the current edition hash on 2026-12-16, including the qualified theorem scope, the iid finite-variance diagram precondition, the law-of-large-numbers comparison, and the Lindeberg bibliography entry.",
+      "limitations": [
+        "Reviewer was Codex (AI); a native-speaking editor has not signed off.",
+        "Code was compared statically but not executed; no Python environment/runtime check was performed.",
+        "Rendered output has not yet received browser visual, screen-reader or deployed-page review.",
+        "Changes and evidence are staged on D: only; they have not been integrated into the C: workspace or published."
+      ]
+    },
+    "post/central-limit-theorem/index.pt.md": {
+      "source": "post/central-limit-theorem/index.md",
+      "sourceHash": "3c9f641bcb5fa75c09f5e22349b492bcb8be4829782c3265b166e0c0e0fac3c6",
+      "translationHash": "52cc76f4fb048513d2df21f20df04fd3477ec54d7ff6b30978ab21725e59f399",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared this localized edition section by section with the Japanese source, including the i.i.d. assumptions, standardized sample mean, sampling interpretation, applications, proof outline and examples. Updated the diagram to show standardization before the normal-limit result."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the locale-specific terms for the central limit theorem, standardization, sample mean, variance, standard error, characteristic function, and convergence in distribution against the surrounding explanations."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the four display equations against the Japanese source: CLT normalization, sample-mean expectation/variance/standard error, characteristic-function expansion, and limit. Verified the Cauchy and perfectly dependent counterexamples; the claims match the classical iid finite-variance theorem."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the Python simulation syntax tree across all 13 translations; executable statements are identical. The sample generation, sample means, standard error scaling and normal density overlay match the described experiment. Code was not run."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked localized internal links to the Gaussian distribution, Taylor series, law of large numbers and Cauchy article; all corresponding locale targets exist. The MIT lecture and Lindeberg DOI references are present."
+        }
+      },
+      "summary": "Completed a full-scope AI comparison of the pt edition against the Japanese source. Confirmed meaning, terminology, mathematics, code and links. Corrected the process diagram so readers standardize sample means before the CLT normal-limit conclusion. The translation remains subject to native-editor review. Revalidated the current edition hash on 2026-12-16, including the qualified theorem scope, the iid finite-variance diagram precondition, the law-of-large-numbers comparison, and the Lindeberg bibliography entry.",
+      "limitations": [
+        "Reviewer was Codex (AI); a native-speaking editor has not signed off.",
+        "Code was compared statically but not executed; no Python environment/runtime check was performed.",
+        "Rendered output has not yet received browser visual, screen-reader or deployed-page review.",
+        "Changes and evidence are staged on D: only; they have not been integrated into the C: workspace or published."
+      ]
+    },
+    "post/central-limit-theorem/index.th.md": {
+      "source": "post/central-limit-theorem/index.md",
+      "sourceHash": "3c9f641bcb5fa75c09f5e22349b492bcb8be4829782c3265b166e0c0e0fac3c6",
+      "translationHash": "daca7caefe11b82efb7dc6d54c5c1c8f0c19f53eff1f8c936fd48a740f64a2d6",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared this localized edition section by section with the Japanese source, including the i.i.d. assumptions, standardized sample mean, sampling interpretation, applications, proof outline and examples. Updated the diagram to show standardization before the normal-limit result."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the locale-specific terms for the central limit theorem, standardization, sample mean, variance, standard error, characteristic function, and convergence in distribution against the surrounding explanations."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the four display equations against the Japanese source: CLT normalization, sample-mean expectation/variance/standard error, characteristic-function expansion, and limit. Verified the Cauchy and perfectly dependent counterexamples; the claims match the classical iid finite-variance theorem."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the Python simulation syntax tree across all 13 translations; executable statements are identical. The sample generation, sample means, standard error scaling and normal density overlay match the described experiment. Code was not run."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked localized internal links to the Gaussian distribution, Taylor series, law of large numbers and Cauchy article; all corresponding locale targets exist. The MIT lecture and Lindeberg DOI references are present."
+        }
+      },
+      "summary": "Completed a full-scope AI comparison of the th edition against the Japanese source. Confirmed meaning, terminology, mathematics, code and links. Corrected the process diagram so readers standardize sample means before the CLT normal-limit conclusion. The translation remains subject to native-editor review. Revalidated the current edition hash on 2026-12-16, including the qualified theorem scope, the iid finite-variance diagram precondition, the law-of-large-numbers comparison, and the Lindeberg bibliography entry.",
+      "limitations": [
+        "Reviewer was Codex (AI); a native-speaking editor has not signed off.",
+        "Code was compared statically but not executed; no Python environment/runtime check was performed.",
+        "Rendered output has not yet received browser visual, screen-reader or deployed-page review.",
+        "Changes and evidence are staged on D: only; they have not been integrated into the C: workspace or published."
+      ]
+    },
+    "post/central-limit-theorem/index.zh-tw.md": {
+      "source": "post/central-limit-theorem/index.md",
+      "sourceHash": "3c9f641bcb5fa75c09f5e22349b492bcb8be4829782c3265b166e0c0e0fac3c6",
+      "translationHash": "13348d5eea4d97efc8106a35920e07512643eb382a1a62b835961a8d2a21c9f0",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared this localized edition section by section with the Japanese source, including the i.i.d. assumptions, standardized sample mean, sampling interpretation, applications, proof outline and examples. Updated the diagram to show standardization before the normal-limit result."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the locale-specific terms for the central limit theorem, standardization, sample mean, variance, standard error, characteristic function, and convergence in distribution against the surrounding explanations."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the four display equations against the Japanese source: CLT normalization, sample-mean expectation/variance/standard error, characteristic-function expansion, and limit. Verified the Cauchy and perfectly dependent counterexamples; the claims match the classical iid finite-variance theorem."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the Python simulation syntax tree across all 13 translations; executable statements are identical. The sample generation, sample means, standard error scaling and normal density overlay match the described experiment. Code was not run."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked localized internal links to the Gaussian distribution, Taylor series, law of large numbers and Cauchy article; all corresponding locale targets exist. The MIT lecture and Lindeberg DOI references are present."
+        }
+      },
+      "summary": "Completed a full-scope AI comparison of the zh-tw edition against the Japanese source. Confirmed meaning, terminology, mathematics, code and links. Corrected the process diagram so readers standardize sample means before the CLT normal-limit conclusion. The translation remains subject to native-editor review. Revalidated the current edition hash on 2026-12-16, including the qualified theorem scope, the iid finite-variance diagram precondition, the law-of-large-numbers comparison, and the Lindeberg bibliography entry.",
+      "limitations": [
+        "Reviewer was Codex (AI); a native-speaking editor has not signed off.",
+        "Code was compared statically but not executed; no Python environment/runtime check was performed.",
+        "Rendered output has not yet received browser visual, screen-reader or deployed-page review.",
+        "Changes and evidence are staged on D: only; they have not been integrated into the C: workspace or published."
+      ]
+    },
+    "post/central-limit-theorem/index.hi.md": {
+      "source": "post/central-limit-theorem/index.md",
+      "sourceHash": "3c9f641bcb5fa75c09f5e22349b492bcb8be4829782c3265b166e0c0e0fac3c6",
+      "translationHash": "01cd59cac08700e4fcdef7ff1b73fe775be13ab23206c638df479889c66cd931",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared this localized edition section by section with the Japanese source, including the i.i.d. assumptions, standardized sample mean, sampling interpretation, applications, proof outline and examples. Updated the diagram to show standardization before the normal-limit result."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the locale-specific terms for the central limit theorem, standardization, sample mean, variance, standard error, characteristic function, and convergence in distribution against the surrounding explanations."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the four display equations against the Japanese source: CLT normalization, sample-mean expectation/variance/standard error, characteristic-function expansion, and limit. Verified the Cauchy and perfectly dependent counterexamples; the claims match the classical iid finite-variance theorem."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the Python simulation syntax tree across all 13 translations; executable statements are identical. The sample generation, sample means, standard error scaling and normal density overlay match the described experiment. Code was not run."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked localized internal links to the Gaussian distribution, Taylor series, law of large numbers and Cauchy article; all corresponding locale targets exist. The MIT lecture and Lindeberg DOI references are present."
+        }
+      },
+      "summary": "Completed a full-scope AI comparison of the hi edition against the Japanese source. Confirmed meaning, terminology, mathematics, code and links. Corrected the process diagram so readers standardize sample means before the CLT normal-limit conclusion. The translation remains subject to native-editor review. Revalidated the current edition hash on 2026-12-16, including the qualified theorem scope, the iid finite-variance diagram precondition, the law-of-large-numbers comparison, and the Lindeberg bibliography entry.",
+      "limitations": [
+        "Reviewer was Codex (AI); a native-speaking editor has not signed off.",
+        "Code was compared statically but not executed; no Python environment/runtime check was performed.",
+        "Rendered output has not yet received browser visual, screen-reader or deployed-page review.",
+        "Changes and evidence are staged on D: only; they have not been integrated into the C: workspace or published."
+      ]
+    },
+    "post/central-limit-theorem/index.fr.md": {
+      "source": "post/central-limit-theorem/index.md",
+      "sourceHash": "3c9f641bcb5fa75c09f5e22349b492bcb8be4829782c3265b166e0c0e0fac3c6",
+      "translationHash": "611bdf5f0e4ce1af04981d8d6787f3ea3eff2487351d47f28d6f0d459b1a9074",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared this localized edition section by section with the Japanese source, including the i.i.d. assumptions, standardized sample mean, sampling interpretation, applications, proof outline and examples. Updated the diagram to show standardization before the normal-limit result."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the locale-specific terms for the central limit theorem, standardization, sample mean, variance, standard error, characteristic function, and convergence in distribution against the surrounding explanations."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the four display equations against the Japanese source: CLT normalization, sample-mean expectation/variance/standard error, characteristic-function expansion, and limit. Verified the Cauchy and perfectly dependent counterexamples; the claims match the classical iid finite-variance theorem."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the Python simulation syntax tree across all 13 translations; executable statements are identical. The sample generation, sample means, standard error scaling and normal density overlay match the described experiment. Code was not run."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked localized internal links to the Gaussian distribution, Taylor series, law of large numbers and Cauchy article; all corresponding locale targets exist. The MIT lecture and Lindeberg DOI references are present."
+        }
+      },
+      "summary": "Completed a full-scope AI comparison of the fr edition against the Japanese source. Confirmed meaning, terminology, mathematics, code and links. Corrected the process diagram so readers standardize sample means before the CLT normal-limit conclusion. The translation remains subject to native-editor review. Revalidated the current edition hash on 2026-12-16, including the qualified theorem scope, the iid finite-variance diagram precondition, the law-of-large-numbers comparison, and the Lindeberg bibliography entry.",
+      "limitations": [
+        "Reviewer was Codex (AI); a native-speaking editor has not signed off.",
+        "Code was compared statically but not executed; no Python environment/runtime check was performed.",
+        "Rendered output has not yet received browser visual, screen-reader or deployed-page review.",
+        "Changes and evidence are staged on D: only; they have not been integrated into the C: workspace or published."
+      ]
+    },
+    "post/central-limit-theorem/index.de.md": {
+      "source": "post/central-limit-theorem/index.md",
+      "sourceHash": "3c9f641bcb5fa75c09f5e22349b492bcb8be4829782c3265b166e0c0e0fac3c6",
+      "translationHash": "037744f25cd478115ba35489500952b395c87a530809545a3e7083621d8dad40",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared this localized edition section by section with the Japanese source, including the i.i.d. assumptions, standardized sample mean, sampling interpretation, applications, proof outline and examples. Updated the diagram to show standardization before the normal-limit result."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the locale-specific terms for the central limit theorem, standardization, sample mean, variance, standard error, characteristic function, and convergence in distribution against the surrounding explanations."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the four display equations against the Japanese source: CLT normalization, sample-mean expectation/variance/standard error, characteristic-function expansion, and limit. Verified the Cauchy and perfectly dependent counterexamples; the claims match the classical iid finite-variance theorem."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the Python simulation syntax tree across all 13 translations; executable statements are identical. The sample generation, sample means, standard error scaling and normal density overlay match the described experiment. Code was not run."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked localized internal links to the Gaussian distribution, Taylor series, law of large numbers and Cauchy article; all corresponding locale targets exist. The MIT lecture and Lindeberg DOI references are present."
+        }
+      },
+      "summary": "Completed a full-scope AI comparison of the de edition against the Japanese source. Confirmed meaning, terminology, mathematics, code and links. Corrected the process diagram so readers standardize sample means before the CLT normal-limit conclusion. The translation remains subject to native-editor review. Revalidated the current edition hash on 2026-12-16, including the qualified theorem scope, the iid finite-variance diagram precondition, the law-of-large-numbers comparison, and the Lindeberg bibliography entry.",
+      "limitations": [
+        "Reviewer was Codex (AI); a native-speaking editor has not signed off.",
+        "Code was compared statically but not executed; no Python environment/runtime check was performed.",
+        "Rendered output has not yet received browser visual, screen-reader or deployed-page review.",
+        "Changes and evidence are staged on D: only; they have not been integrated into the C: workspace or published."
+      ]
+    },
+    "post/central-limit-theorem/index.ar.md": {
+      "source": "post/central-limit-theorem/index.md",
+      "sourceHash": "3c9f641bcb5fa75c09f5e22349b492bcb8be4829782c3265b166e0c0e0fac3c6",
+      "translationHash": "5f58cb0c483fe062c362917dd525bb992c8283c6c10dd1f9a9c5f9912d784ef3",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared this localized edition section by section with the Japanese source, including the i.i.d. assumptions, standardized sample mean, sampling interpretation, applications, proof outline and examples. Updated the diagram to show standardization before the normal-limit result."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the locale-specific terms for the central limit theorem, standardization, sample mean, variance, standard error, characteristic function, and convergence in distribution against the surrounding explanations."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the four display equations against the Japanese source: CLT normalization, sample-mean expectation/variance/standard error, characteristic-function expansion, and limit. Verified the Cauchy and perfectly dependent counterexamples; the claims match the classical iid finite-variance theorem."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the Python simulation syntax tree across all 13 translations; executable statements are identical. The sample generation, sample means, standard error scaling and normal density overlay match the described experiment. Code was not run."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked localized internal links to the Gaussian distribution, Taylor series, law of large numbers and Cauchy article; all corresponding locale targets exist. The MIT lecture and Lindeberg DOI references are present."
+        }
+      },
+      "summary": "Completed a full-scope AI comparison of the ar edition against the Japanese source. Confirmed meaning, terminology, mathematics, code and links. Corrected the process diagram so readers standardize sample means before the CLT normal-limit conclusion. The translation remains subject to native-editor review. Revalidated the current edition hash on 2026-12-16, including the qualified theorem scope, the iid finite-variance diagram precondition, the law-of-large-numbers comparison, and the Lindeberg bibliography entry.",
+      "limitations": [
+        "Reviewer was Codex (AI); a native-speaking editor has not signed off.",
+        "Code was compared statically but not executed; no Python environment/runtime check was performed.",
+        "Rendered output has not yet received browser visual, screen-reader or deployed-page review.",
+        "Changes and evidence are staged on D: only; they have not been integrated into the C: workspace or published."
+      ]
+    },
+    "post/central-limit-theorem/index.ru.md": {
+      "source": "post/central-limit-theorem/index.md",
+      "sourceHash": "3c9f641bcb5fa75c09f5e22349b492bcb8be4829782c3265b166e0c0e0fac3c6",
+      "translationHash": "a00a56fc18f6417f3f5cf60ed7e0738081cf603035213ece8c4c18529a59e40a",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared this localized edition section by section with the Japanese source, including the i.i.d. assumptions, standardized sample mean, sampling interpretation, applications, proof outline and examples. Updated the diagram to show standardization before the normal-limit result."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the locale-specific terms for the central limit theorem, standardization, sample mean, variance, standard error, characteristic function, and convergence in distribution against the surrounding explanations."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the four display equations against the Japanese source: CLT normalization, sample-mean expectation/variance/standard error, characteristic-function expansion, and limit. Verified the Cauchy and perfectly dependent counterexamples; the claims match the classical iid finite-variance theorem."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the Python simulation syntax tree across all 13 translations; executable statements are identical. The sample generation, sample means, standard error scaling and normal density overlay match the described experiment. Code was not run."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked localized internal links to the Gaussian distribution, Taylor series, law of large numbers and Cauchy article; all corresponding locale targets exist. The MIT lecture and Lindeberg DOI references are present."
+        }
+      },
+      "summary": "Completed a full-scope AI comparison of the ru edition against the Japanese source. Confirmed meaning, terminology, mathematics, code and links. Corrected the process diagram so readers standardize sample means before the CLT normal-limit conclusion. The translation remains subject to native-editor review. Revalidated the current edition hash on 2026-12-16, including the qualified theorem scope, the iid finite-variance diagram precondition, the law-of-large-numbers comparison, and the Lindeberg bibliography entry.",
+      "limitations": [
+        "Reviewer was Codex (AI); a native-speaking editor has not signed off.",
+        "Code was compared statically but not executed; no Python environment/runtime check was performed.",
+        "Rendered output has not yet received browser visual, screen-reader or deployed-page review.",
+        "Changes and evidence are staged on D: only; they have not been integrated into the C: workspace or published."
+      ]
+    },
+    "post/central-limit-theorem/index.id.md": {
+      "source": "post/central-limit-theorem/index.md",
+      "sourceHash": "3c9f641bcb5fa75c09f5e22349b492bcb8be4829782c3265b166e0c0e0fac3c6",
+      "translationHash": "0f7646de8cabc78c888f74234e0157faadfd607017ef25457c08d148315925ec",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared this localized edition section by section with the Japanese source, including the i.i.d. assumptions, standardized sample mean, sampling interpretation, applications, proof outline and examples. Updated the diagram to show standardization before the normal-limit result."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the locale-specific terms for the central limit theorem, standardization, sample mean, variance, standard error, characteristic function, and convergence in distribution against the surrounding explanations."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the four display equations against the Japanese source: CLT normalization, sample-mean expectation/variance/standard error, characteristic-function expansion, and limit. Verified the Cauchy and perfectly dependent counterexamples; the claims match the classical iid finite-variance theorem."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the Python simulation syntax tree across all 13 translations; executable statements are identical. The sample generation, sample means, standard error scaling and normal density overlay match the described experiment. Code was not run."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked localized internal links to the Gaussian distribution, Taylor series, law of large numbers and Cauchy article; all corresponding locale targets exist. The MIT lecture and Lindeberg DOI references are present."
+        }
+      },
+      "summary": "Completed a full-scope AI comparison of the id edition against the Japanese source. Confirmed meaning, terminology, mathematics, code and links. Corrected the process diagram so readers standardize sample means before the CLT normal-limit conclusion. The translation remains subject to native-editor review. Revalidated the current edition hash on 2026-12-16, including the qualified theorem scope, the iid finite-variance diagram precondition, the law-of-large-numbers comparison, and the Lindeberg bibliography entry.",
+      "limitations": [
+        "Reviewer was Codex (AI); a native-speaking editor has not signed off.",
+        "Code was compared statically but not executed; no Python environment/runtime check was performed.",
+        "Rendered output has not yet received browser visual, screen-reader or deployed-page review.",
+        "Changes and evidence are staged on D: only; they have not been integrated into the C: workspace or published."
+      ]
+    }
+  },
+  "supplementalRevalidation": {
+    "date": "2026-12-16",
+    "reviewer": "Codex (AI)",
+    "scope": "Compared the current Japanese source and all 13 translations after the November 27–28 content edits. Rechecked all changed passages in every language; reread the complete Thai translation, including its equations, proof outline, Python sample, and references.",
+    "findings": [
+      "All 14 diagrams now state the i.i.d. finite-variance precondition and clarify that the population itself need not be normal.",
+      "All 14 Appendix 2 passages say that non-identically distributed independent-variable versions require additional conditions; the stronger Lindeberg/Lyapunov condition examples remain in Appendix 5.",
+      "The 14 Appendix 3 passages correctly distinguish convergence in probability of the sample mean from the CLT distributional limit after sqrt(n) scaling.",
+      "The Lindeberg 1922 citation metadata matches the Springer publisher record and archived original article.",
+      "Reread the complete Thai edition, including its equations, proof outline, Python sample, and references; normalized its inline mean symbol to the existing TeX form."
+    ],
+    "limitations": [
+      "AI review only; native-language editorial sign-off remains outstanding.",
+      "Code was compared statically across all 13 translations and was not executed.",
+      "Updated output still requires a Hugo build, rendered HTML check, and browser visual review before publication."
+    ]
+  }
+}

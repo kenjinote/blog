@@ -22,7 +22,7 @@ Los sistemas de software modernos tienen una escala y complejidad sin precedente
 
 # 2. Desafíos de la comunicación síncrona (REST / gRPC)
 
-El enfoque más intuitivo para la comunicación entre servicios en [sistemas distribuidos](/es/p/cap-theorem-distributed-systems-tradeoff/) es la **comunicación síncrona** mediante API REST con solicitudes/respuestas HTTP, o gRPC, que es más rápido. Sin embargo, la comunicación síncrona presenta algunos desafíos inherentes.
+El enfoque más intuitivo para la comunicación entre servicios en [sistemas distribuidos](/es/p/cap-theorem-distributed-systems-tradeoff/) es la **comunicación síncrona** mediante API REST con solicitudes/respuestas HTTP, o gRPC como otra opción de RPC. Sin embargo, la comunicación síncrona presenta algunos desafíos inherentes.
 
 ## 2.1 Acoplamiento fuerte y fallas en cascada
 En la comunicación síncrona, el llamador (cliente) y el llamado (servidor) están fuertemente acoplados en el tiempo. El cliente debe esperar hasta que el servidor responda, y si el servidor falla o su respuesta se retrasa debido a una alta carga, el impacto también se extiende al cliente. Si esto ocurre en cadena, existe el riesgo de provocar una **falla en cascada** que derribe todo el sistema.
@@ -50,15 +50,17 @@ flowchart LR
     B --> S3["Suscriptor Z"]
 ```
 
+Un broker o una cola puede almacenar mensajes temporalmente para absorber picos de tráfico, dentro de sus límites de capacidad y control de flujo. Aun así, hay que gestionar la saturación de la cola y los fallos posteriores.
+
 ## 3.2 Patrón de Event Sourcing
 
 Un patrón de diseño importante relacionado con la EDA es el **Event Sourcing**. En las aplicaciones tradicionales basadas en CRUD, solo se guarda el "estado actual" de los datos en la base de datos. Por otro lado, en el Event Sourcing, todas las operaciones que cambian el estado del sistema se guardan como una "secuencia de eventos" inmutable.
 
-Si se necesita el estado actual, se reconstruye reproduciendo (replay) los eventos pasados en orden desde el principio. Esto no solo proporciona un registro de auditoría completo, sino que también permite restaurar el estado del sistema en cualquier momento del pasado. Además, es muy compatible con el patrón CQRS (Command Query Responsibility Segregation), que separa el modelo de lectura del modelo de escritura.
+Si se necesita el estado actual, se reconstruye reproduciendo los eventos conservados en orden. Esto puede proporcionar un historial de auditoría y permitir restaurar estados anteriores mientras se conserven los eventos necesarios. Hay que planificar los cambios de esquema, el coste de reproducción y la política de retención. Puede combinarse con CQRS (Command Query Responsibility Segregation), que separa los modelos de lectura y escritura, aunque son patrones independientes.
 
 # 4. Colas de mensajes y streaming: RabbitMQ y Kafka
 
-Históricamente, se han desarrollado dos tipos de middleware para permitir la entrega asíncrona de eventos: las colas de mensajes y las plataformas de streaming de eventos. Aquí compararemos a los representantes de cada uno, **RabbitMQ** y **Apache Kafka**, y profundizaremos en sus diferencias arquitectónicas.
+Históricamente, se han desarrollado dos tipos de middleware para permitir la entrega asíncrona de eventos: las colas de mensajes y las plataformas de streaming de eventos. Aquí compararemos a sus representantes, **RabbitMQ** y **Apache Kafka**, y examinaremos sus diferencias arquitectónicas.
 
 ## 4.1 RabbitMQ: Una cola de mensajes tradicional y robusta
 
@@ -72,14 +74,14 @@ La característica principal de RabbitMQ es su capacidad de enrutamiento de mens
 - **Fanout Exchange**: Transmite incondicionalmente a todas las colas enlazadas.
 
 ### 4.1.2 Ciclo de vida del mensaje y gestión del estado
-RabbitMQ tiene una filosofía de "intermediario inteligente, consumidor tonto". El intermediario asume la responsabilidad de la gestión del estado de los mensajes, como la confirmación de entrega (ACK) de los mensajes y el reintento en caso de error (enrutamiento a la Dead Letter Queue). Cuando un consumidor procesa un mensaje con éxito y devuelve un ACK, el mensaje se elimina de la cola.
+RabbitMQ ofrece confirmaciones de entrega (ACK) y opciones de reintento, por ejemplo, con una Dead Letter Queue. Con confirmación manual, el consumidor envía un ACK después de procesar el mensaje y este se elimina de la cola. Si la conexión se interrumpe antes del ACK, el mensaje puede volver a entregarse y procesarse más de una vez. La durabilidad depende también de la configuración de la cola, el mensaje y las confirmaciones del productor.
 
 ## 4.2 Apache Kafka: Streaming de eventos distribuido
 
 Kafka fue desarrollado originalmente por LinkedIn y diseñado para procesar datos de registro a gran escala con velocidades y rendimiento ultra altos. Tiene un paradigma arquitectónico completamente diferente al de RabbitMQ.
 
 ### 4.2.1 Estructura distribuida mediante temas y particiones
-En Kafka, los mensajes (eventos) se clasifican en categorías lógicas llamadas **temas** (topics). Y para lograr escalabilidad, un tema se divide físicamente en múltiples **particiones** (partitions). Cada partición persiste en el disco como un archivo de registro inmutable y ordenado (Commit Log) de solo adición.
+En Kafka, los mensajes (eventos) se clasifican en categorías lógicas llamadas **temas**(topics). Y para lograr escalabilidad, un tema se divide físicamente en múltiples**particiones** (partitions). Cada partición persiste en el disco como un archivo de registro inmutable y ordenado (Commit Log) de solo adición.
 
 ```mermaid
 flowchart TD
@@ -102,14 +104,15 @@ flowchart TD
 ```
 
 ### 4.2.2 Compensaciones (Offsets) y "intermediario tonto, consumidor inteligente"
-Kafka no gestiona el estado de los mensajes. Los mensajes no se eliminan inmediatamente después de que el consumidor los lea, sino que permanecen en el disco hasta que pasa el período de retención (Retention Period) configurado. El consumidor gestiona el **offset** que indica hasta qué punto ha leído en la partición. Con este modelo de "intermediario tonto, consumidor inteligente", Kafka reduce al mínimo la sobrecarga del intermediario, logrando un rendimiento asombroso de millones de mensajes por segundo.
+Kafka no elimina un mensaje en cuanto un consumidor lo lee. Los registros se conservan según la política configurada. El consumidor gestiona el **offset**, que indica hasta dónde ha leído una partición, y el grupo puede confirmar offsets en Kafka. Los registros disponibles dependen de la retención por tiempo o tamaño y de la compactación, por lo que no necesariamente se conservan todos los mensajes originales. El rendimiento real depende del tamaño de los mensajes, la configuración, el hardware, la replicación, los requisitos de durabilidad y la carga de trabajo; no hay una cifra fija válida para todos los sistemas.
+
 
 ## 4.3 Comparación y casos de uso de RabbitMQ y Kafka
 
 - **Casos de uso adecuados para RabbitMQ**:
   Cuando se requiere un enrutamiento complejo, colas de trabajo que requieren un procesamiento confiable por mensaje y gestión de ACK (por ejemplo, tareas de envío de correo electrónico, procesamiento de imágenes pesado, gestión de tareas en el flujo de pedidos, etc.).
 - **Casos de uso adecuados para Kafka**:
-  Sistemas que necesitan procesar grandes cantidades de datos con alto rendimiento y reproducir eventos más tarde, como agregación de registros, seguimiento del comportamiento del usuario, procesamiento de flujos (stream processing) y almacenes de eventos para Event Sourcing.
+  Sistemas que necesitan procesar grandes cantidades de datos y volver a leer eventos dentro del período de retención, como agregación de registros, seguimiento del comportamiento del usuario, procesamiento de flujos (stream processing) y almacenes de eventos para Event Sourcing. La retención y compactación deben configurarse según la necesidad de reproducir eventos históricos.
 
 # 5. Ejemplos de implementación: Código de RabbitMQ y Kafka
 
@@ -123,21 +126,23 @@ const amqp = require('amqplib');
 
 async function send() {
     const connection = await amqp.connect('amqp://localhost');
-    const channel = await connection.createChannel();
+    const channel = await connection.createConfirmChannel();
     const queue = 'task_queue';
     
     await channel.assertQueue(queue, { durable: true });
     const msg = '¡Hola RabbitMQ!';
     
     channel.sendToQueue(queue, Buffer.from(msg), { persistent: true });
+    await channel.waitForConfirms();
     console.log(" [x] Enviado '%s'", msg);
     
-    setTimeout(() => { connection.close(); process.exit(0) }, 500);
+    await channel.close();
+    await connection.close();
 }
 send();
 ```
 
-### Consumidor (consumer.js)
+### Consumidor (consumer.js) — RabbitMQ
 ```javascript
 const amqp = require('amqplib');
 
@@ -151,6 +156,7 @@ async function receive() {
     
     console.log(" [*] Esperando mensajes en %s.", queue);
     channel.consume(queue, (msg) => {
+        if (msg === null) return;
         console.log(" [x] Recibido '%s'", msg.content.toString());
         setTimeout(() => {
             console.log(" [x] Hecho");
@@ -218,7 +224,7 @@ run();
 
 # 6. Conclusión
 
-La arquitectura basada en eventos es una técnica poderosa para mantener los sistemas flexibles y escalables. Como intermediarios de mensajes principales, RabbitMQ y Kafka tienen filosofías de diseño diferentes. Elegir la tecnología adecuada en función de los requisitos del proyecto, como RabbitMQ si se requiere flexibilidad de enrutamiento y una gestión de estado confiable, o Kafka si se requiere un rendimiento abrumador, persistencia de datos y reproducibilidad, es la clave para construir un sistema distribuido exitoso.
+La arquitectura basada en eventos puede reducir el acoplamiento directo entre componentes, pero añade complejidad en el manejo de fallos asíncronos, duplicados y observabilidad. RabbitMQ ofrece enrutamiento flexible y confirmaciones por mensaje; Kafka ofrece un registro distribuido de eventos que puede volver a leerse dentro de sus parámetros de retención. La elección depende de los requisitos del sistema y de las características de los [sistemas distribuidos](/es/p/cap-theorem-distributed-systems-tradeoff/).
 
 # 7. Patrones de diseño avanzados y operaciones en la arquitectura basada en eventos
 
@@ -226,38 +232,38 @@ Al introducir una arquitectura basada en eventos en sistemas empresariales reale
 
 ## 7.1 Transacciones distribuidas mediante el patrón Saga
 
-En una arquitectura de [microservicios](/es/p/microservices-architecture-bff-api-gateway/), la gestión de transacciones que abarcan varios servicios con confirmación en dos fases (2PC) síncrona conduce a una disminución de la disponibilidad y el rendimiento. Como alternativa a esto, se utiliza el **patrón Saga**.
+La confirmación en dos fases (2PC) y Saga tienen ventajas y costes distintos. Un 2PC síncrono entre servicios puede afectar a la disponibilidad y al rendimiento según el sistema; Saga es una opción para coordinar flujos de trabajo asíncronos.
 
-En el patrón Saga, una transacción distribuida se representa como una serie de transacciones locales. Cada servicio ejecuta una transacción local y, cuando finaliza, publica un evento para desencadenar el siguiente paso. Si un paso falla, se publica un evento para ejecutar una "transacción compensatoria" que deshace la transacción que ya se completó.
+En el patrón Saga, un flujo de trabajo distribuido se representa como una serie de transacciones locales. Cada servicio ejecuta una transacción local y, cuando finaliza, publica un evento para desencadenar el siguiente paso. Si un paso falla, puede ejecutarse una acción compensatoria para contrarrestar el efecto de los pasos anteriores; no necesariamente revierte literalmente sus efectos.
 
 Saga tiene un "tipo de orquestación", en el que un controlador central dirige los pasos, y un "tipo de coreografía", en el que cada servicio se suscribe a los eventos de forma autónoma para operar. En EDA con un bus de eventos como Kafka, las sagas de tipo coreografía se pueden implementar de manera muy natural.
 
+
 ## 7.2 Patrón de bandeja de salida (Outbox) e idempotencia
 
-Cuando un servicio actualiza su propia base de datos y simultáneamente publica un evento en Kafka o RabbitMQ, es necesario realizar "la actualización de la base de datos y la publicación del evento" de forma atómica. Si el proceso falla después de actualizar la base de datos y la publicación del evento falla, se producirá una inconsistencia en todo el sistema.
+Cuando un servicio actualiza su base de datos y publica un evento en Kafka o RabbitMQ, un fallo entre ambas operaciones puede causar incoherencias. Por ejemplo, el proceso puede detenerse después de actualizar la base de datos y antes de publicar el evento.
 
-Esto se resuelve mediante el **patrón de bandeja de salida transaccional** ([Transaction](https://kenji.blog/es/p/rdbms-transaction-acid-isolation-level-lock/)al Outbox Pattern). El servicio escribe un registro del evento que se enviará en una tabla "Outbox" (Bandeja de salida) dentro de la misma transacción de base de datos que la actualización de datos original. Posteriormente, otro proceso en segundo plano (por ejemplo, una herramienta de CDC como Debezium) monitorea la tabla Outbox y entrega de manera confiable los eventos al intermediario de mensajes (entrega al menos una vez, At-Least-Once Delivery).
+Esto se resuelve mediante el **patrón Outbox transaccional** (Transactional Outbox Pattern). El servicio escribe el evento en una tabla Outbox dentro de la misma transacción de base de datos que la actualización de los datos. Después, un proceso en segundo plano (por ejemplo, una herramienta CDC como Debezium) lee la tabla e intenta transferir el evento al intermediario. La garantía de entrega depende de cómo se implementen los reintentos, las confirmaciones del productor y el tratamiento de duplicados.
 
 Junto con esto, es fundamental diseñar el lado del consumidor que recibe el evento para que tenga la propiedad de que el resultado no cambie incluso si recibe el mismo evento varias veces, es decir, **idempotencia** (Idempotency).
+
+La garantía de entrega deseada requiere gestionar correctamente los reintentos, las confirmaciones del productor y los duplicados; el mismo evento puede llegar más de una vez.
 
 ## 7.3 Arquitectura detallada de Kafka: El secreto de su rendimiento
 
 Exploraremos con mayor profundidad técnica por qué Kafka puede ofrecer un rendimiento tan alto en comparación con los intermediarios tradicionales como RabbitMQ.
 
 ### 7.3.1 Tecnología Zero-Copy y caché de páginas
-Kafka utiliza la optimización "zero-copy" a nivel del sistema operativo (la llamada al sistema `sendfile` en Linux) para la transferencia de datos del disco a la red. Esto permite que los datos se envíen directamente al socket de red sin copiarse del espacio del kernel al espacio de usuario. Además, Kafka aprovecha al máximo la caché de páginas (page cache) del sistema operativo en lugar de la memoria de la JVM, logrando un acceso secuencial de alta velocidad incluso para datos masivos.
+Según el sistema operativo y la ruta de transferencia, Kafka puede usar optimizaciones zero-copy como la llamada `sendfile` de Linux. La caché de páginas del sistema operativo también puede favorecer las lecturas secuenciales. Las optimizaciones disponibles y su efecto dependen de la plataforma y la configuración.
 
 ### 7.3.2 Procesamiento por lotes y compresión de mensajes
-Los productores de Kafka no envían mensajes al intermediario uno por uno, sino que los envían agrupados en lotes (batches). Además, al comprimir todo el lote con LZ4 o Snappy, se reduce drásticamente el ancho de banda de la red y el uso del disco.
+Los productores de Kafka pueden agrupar mensajes en lotes y comprimirlos con algoritmos como LZ4 o Snappy. Esto puede reducir el uso de red y almacenamiento; el efecto depende del tamaño de los mensajes, la configuración y la carga.
 
-## 7.4 Garantizar la observabilidad (Observability)
+## 7.4 Cola de mensajes fallidos (DLQ)
 
-En los sistemas donde el procesamiento asíncrono está encadenado, la resolución de problemas cuando ocurre una falla se vuelve extremadamente difícil. Para rastrear en qué cola están atascados los mensajes o en qué servicio ocurrió el error, es obligatorio introducir el **rastreo distribuido** (Distributed Tracing, como OpenTelemetry, Jaeger, etc.). Asignar un `traceId` único a cada mensaje y vincularlo a registros (logs) y métricas para construir una base que visualice el flujo de eventos es una de las mejores prácticas para las operaciones de EDA.
+Los mensajes cuyo procesamiento falla repetidamente pueden enviarse a una DLQ después de configurar el número de reintentos y las demoras. Las condiciones dependen del broker y su configuración. Aun así, hacen falta alertas, investigación y un procedimiento seguro de reprocesamiento.
 
-# 7. Patrones de diseño avanzados y operaciones en la arquitectura basada en eventos
 
-Al introducir una arquitectura basada en eventos en sistemas empresariales reales, surgen nuevos desafíos. Estos incluyen la consistencia de los datos, el manejo de errores y la observabilidad del sistema. Aquí explicaremos patrones avanzados para resolver estos problemas.
+## 7.5 Garantizar la observabilidad (Observability)
 
-## 7.4 Garantizar la observabilidad (Observability)
-
-En los sistemas donde el procesamiento asíncrono está encadenado, la resolución de problemas cuando ocurre una falla se vuelve extremadamente difícil. Para rastrear en qué cola están atascados los mensajes o en qué servicio ocurrió el error, es obligatorio introducir el **rastreo distribuido** (Distributed Tracing, como OpenTelemetry, Jaeger, etc.). Asignar un `traceId` único a cada mensaje y vincularlo a registros (logs) y métricas para construir una base que visualice el flujo de eventos es una de las mejores prácticas para las operaciones de EDA.
+En sistemas con procesamiento asíncrono encadenado, puede resultar difícil localizar retrasos y errores. El **rastreo distribuido** (por ejemplo, con OpenTelemetry) ayuda a conectar componentes mediante el contexto de traza. Un contexto puede abarcar varios mensajes, por lo que el Trace ID no sustituye al ID del evento de negocio. Conviene combinar el rastreo con registros, métricas y alertas.

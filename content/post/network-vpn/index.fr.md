@@ -1,6 +1,6 @@
 ---
-title: "Ligne dédiée virtuelle : Comment fonctionne un VPN - Un tunnel sécurisé sur Internet"
-description: "Le VPN (Virtual Private Network), indispensable au télétravail. Nous expliquons comment le cryptage et l'encapsulation créent un « tunnel dédié privé et sécurisé » sur Internet, où n'importe qui peut normalement jeter un œil."
+title: "VPN : fonctionnement des tunnels chiffrés et protection réelle"
+description: "Présentation du tunneling, de l’encapsulation et du chiffrement VPN, avec HTTPS, les informations visibles par le fournisseur et les limites de protection."
 slug: "network-vpn"
 date: "2026-09-23T10:00:00+09:00"
 image: "eyecatch.jpg"
@@ -15,55 +15,41 @@ tags:
     - "à distance"
 ---
 
-## 1. Le Wi-Fi d'un café est une place publique où « tout le monde peut tout entendre »
+## 1. Wi-Fi public et protection VPN
 
-L'Internet que nous utilisons habituellement est un immense réseau public où les ordinateurs du monde entier sont connectés.
-Surtout lorsque vous utilisez un réseau public comme le Wi-Fi gratuit d'un café ou d'un aéroport, les données que vous envoyez et recevez (mots de passe, historique de navigation, informations confidentielles de l'entreprise, etc.) sont constamment exposées au risque d'être « interceptées (mises sur écoute) » par un tiers malveillant connecté au même Wi-Fi.
-
-Pour faire une comparaison, Internet est une « **immense place publique où les gens parlent à haute voix** ».
-Le « **VPN (Virtual Private Network : réseau privé virtuel)** » est un mécanisme permettant d'avoir une conversation secrète avec quelqu'un au loin (comme le serveur de votre entreprise) sur cette place où tout le monde peut entendre votre voix, de sorte que personne d'autre ne puisse absolument l'entendre.
+Le trafic d’un Wi-Fi public n’est pas automatiquement lisible par tous. HTTPS est aujourd’hui largement utilisé et chiffre le contenu entre l’appareil et le site, mais des risques subsistent : faux points d’accès, connexions non chiffrées ou appareils compromis. Un VPN (réseau privé virtuel) crée un chemin chiffré entre l’appareil et un serveur VPN. Il peut protéger le segment jusqu’à ce serveur, sans rendre toutes les communications invisibles.
 
 ## 2. Les 3 magies qui rendent le VPN possible
 
 Le VPN construit littéralement un « réseau virtuel (Virtual) dédié à vous-même (Private) dans le lieu public qu'est Internet (Network) ». Pour y parvenir, les trois technologies suivantes sont principalement utilisées.
 
 ### ① Le tunneling (sécurisation du chemin)
-Il crée virtuellement un « **tunnel dédié** » invisible de l'extérieur au sein de la place publique qu'est Internet.
-Il crée un tuyau logique entre votre ordinateur et le serveur VPN de votre entreprise, empêchant les données de s'égarer dans d'autres réseaux ou les personnes non autorisées d'entrer dans ce tuyau sans permission.
+Un tunnel VPN est une connexion logique entre l’appareil et un serveur VPN, et non un chemin invisible pour tous les observateurs. Les réseaux traversés peuvent généralement voir le serveur VPN et certaines métadonnées.
 
 ### ② L'encapsulation (dissimulation des données)
-Les données passant par le tunnel sont en outre enveloppées dans une « capsule (une autre boîte) » avant d'être envoyées.
-Normalement, les adresses de l'« expéditeur » et du « destinataire » (adresses IP) sont écrites sur les données. Avec l'encapsulation, les données d'origine sont entièrement enveloppées dans un autre paquet, et la destination devient le « serveur VPN ». Grâce à cela, même si le paquet est intercepté en cours de route, il est possible de cacher « avec qui vous communiquez en fin de compte ».
+L’encapsulation place le paquet d’origine dans un autre paquet dont la destination externe est le serveur VPN. Le réseau intermédiaire peut ainsi ne pas voir la destination interne, mais le serveur VPN reçoit le trafic. Le fournisseur peut relier la connexion à ses destinations ; ce qu’il voit dépend du VPN, de HTTPS, du DNS et de ses règles. Des métadonnées telles que le point de terminaison, l’heure et le volume peuvent rester visibles.
 
 ### ③ Le cryptage (protection du contenu)
-Même si elles sont encapsulées et passent par le tunnel, cela ne sert à rien si quelqu'un perce un trou dans le tunnel et regarde à l'intérieur. C'est pourquoi les données elles-mêmes sont « **cryptées** ».
-Les VPN utilisent de puissants algorithmes de cryptage (comme l'AES). Ainsi, même si les données sont interceptées, si vous n'avez pas la clé pour décrypter le code, cela ne ressemblera qu'à une « chaîne de caractères dénuée de sens ».
+Les protocoles VPN assurent chiffrement et contrôle d’intégrité, mais la protection dépend de la configuration, des clés, de l’implémentation et des mises à jour. Le chiffrement protège le contenu, pas toutes les métadonnées. HTTPS reste important.
 
 ```mermaid
 graph LR
     User["Votre ordinateur"] -->|"Tunnel crypté"| VPN_Server["Serveur VPN de l'entreprise"]
     VPN_Server -->|"Communication normale"| Internal_Network["Réseau interne"]
-    Hacker["Tiers malveillant"] -.->|"Incompréhensible même si intercepté"| User
+    Observateur["Observateur du réseau"] -. "Contenu chiffré ; certaines métadonnées peuvent rester visibles" .-> User
 ```
 
 ## 3. Les 2 principaux types de VPN
 
-Il existe deux principaux types de VPN, selon leur objectif.
-
-1. **VPN Internet (VPN d'accès à distance)**
-   C'est ce que nous utilisons lorsque nous nous connectons au réseau de l'entreprise depuis la maison pour le télétravail. En utilisant un logiciel VPN installé sur votre ordinateur, un tunnel est créé jusqu'au routeur VPN de l'entreprise.
-2. **VPN de site à site (VPN inter-sites)**
-   Il s'agit d'une méthode pour connecter de manière sécurisée les réseaux de bureaux éloignés, tels que le « siège de Tokyo » et la « succursale d'Osaka », via Internet. Cela permet de réduire considérablement les coûts par rapport à l'installation d'une ligne dédiée.
+1. **VPN à accès distant** relie un appareil au réseau d’une organisation via une passerelle VPN.
+2. **VPN intersites** relie les réseaux de plusieurs sites via un réseau intermédiaire. Il peut coûter moins cher qu’une liaison dédiée selon la capacité, le service et l’exploitation.
 
 ## 4. L'évolution des protocoles (règles de communication)
 
-Il existe également plusieurs types de règles (protocoles) pour créer des tunnels VPN.
-
-- **IPsec** : Un protocole très robuste qui effectue le cryptage au niveau de la couche Internet (niveau IP). Souvent utilisé dans les VPN de site à site.
-- **OpenVPN** : Le protocole dominant aujourd'hui, développé en open source, avec une sécurité et une flexibilité extrêmement élevées.
-- **WireGuard** : Le protocole le plus récent qui attire l'attention ces dernières années. Il se caractérise par un code source très court et simple, et il est à la fois rapide et sécurisé.
+IPsec est une famille de protocoles utilisée pour relier des sites et pour l’accès distant. OpenVPN est une implémentation VPN libre utilisant TLS. WireGuard est un protocole VPN de conception relativement simple. La sécurité et les performances dépendent de la configuration, de l’authentification, de la maintenance et des contrôles d’accès, pas du nom seul.
 
 ## 5. Résumé
 
-Le VPN est la « clé de voûte indispensable de la sécurité » dans notre société moderne où le télétravail s'est démocratisé.
-Cependant, le VPN n'est pas omnipotent. Les cyberattaques visant les « vulnérabilités des équipements VPN (bugs logiciels) » augmentent également rapidement. Il est important de ne pas avoir une confiance aveugle dans le « tunnel sécurisé » qu'est le VPN, de toujours maintenir les logiciels à jour, et de mettre en œuvre une défense multicouche, comme la combinaison de l'authentification à deux facteurs (MFA) avec les mots de passe.
+Un VPN est un moyen de protéger l’accès réseau ; son utilité dépend du contexte. Il ne protège ni contre un appareil compromis, ni contre l’hameçonnage, des privilèges excessifs ou des failles du service et de sa configuration. Les organisations doivent appliquer les mises à jour et associer MFA, moindre privilège et segmentation réseau. Pour un VPN grand public, vérifiez le trajet du trafic et la politique de confidentialité du fournisseur.
+
+Références : [FTC : sécurité du Wi-Fi public](https://consumer.ftc.gov/articles/are-public-wi-fi-networks-safe-what-you-need-know) / [CISA : limites des VPN](https://www.cisa.gov/sites/default/files/2024-06/joint-guide-modern-approaches-to-secure-network-access-security-508c.pdf#page=4) / [Protocole WireGuard](https://www.wireguard.com/protocol/)

@@ -1,6 +1,5 @@
 ---
 title: "康威生命游戏：从简单规则中涌现出类生命复杂性的元胞自动机"
-date: "2026-09-24T19:44:38+09:00"
 description: "“康威生命游戏”是一个令人惊叹的元胞自动机，仅凭四条简单规则就能产生类似生命的复杂行为。本文深入探讨其数学背景、详细规则、著名图案以及实现示例。"
 slug: "conways-game-of-life"
 date: 2026-09-15T10:00:00+09:00
@@ -14,16 +13,16 @@ tags:
   - "Python"
 ---
 
-## 1. 什么是[康威生命游戏](https://kenji.blog/zh-cn/p/conways-game-of-life/)？
+## 1. 什么是康威生命游戏？
 
-**[康威生命游戏](https://kenji.blog/zh-cn/p/conways-game-of-life/)**（[Conway's Game of Life](https://kenji.blog/zh-cn/p/conways-game-of-life/)）是英国数学家约翰·何顿·康威（John Horton Conway）于1970年发明的一种**元胞[自动机](/zh-cn/p/automata-formal-language-theory/)**（Cellular Automaton）。虽然被称为游戏，但它是一个“零玩家游戏”，这意味着它的演化完全由初始状态决定，不需要进一步的输入。
+康威生命游戏是一种由英国数学家约翰·霍顿·康威构思的元胞自动机。马丁·加德纳在 *Scientific American* 1970年10月刊向广大读者介绍了它。虽然名称中有“游戏”，但设定初始状态后，世代会依规则自动演进，不需要玩家操作。
 
 这个系统最大的魅力在于：**从极其简单的确定性规则中，能够产生不可预测且复杂的类生命行为（涌现）**。
 
 ## 2. 生命游戏的规则
 
-生命游戏在一个无限延伸的二维网格上进行。每个网格被称为一个“细胞”（Cell），它可以处于两种状态之一：“生”（Alive）或“死”（Dead）。
-每个细胞在下一代（步骤）的状态，是根据其周围8个相邻细胞（摩尔邻居）的状态来决定的。
+生命游戏在无限延伸的二维网格上进行。网格上的每个位置都是一个细胞，状态为“生”或“死”。
+每个细胞在下一代的状态由其周围八个细胞（摩尔邻域）的状态决定。
 
 规则只有以下4条：
 
@@ -37,6 +36,8 @@ tags:
    任何一个活细胞如果有4个或更多的相邻细胞，则在下一代死亡，仿佛是因为人口过剩。
 
 用数学公式表达，假设时间 $t$ 某细胞 $(x, y)$ 的状态为 $S_{t}(x, y) \in \{0, 1\}$，活着的邻居数量为 $N$。
+
+所有细胞都只依据上一代的状态同时更新。
 
 $$
 N = \sum_{i=-1}^{1} \sum_{j=-1}^{1} S_{t}(x+i, y+j) - S_{t}(x, y)
@@ -83,13 +84,15 @@ flowchart TD
 
 ## 4. 计算机科学中的意义：图灵完备
 
-生命游戏令人惊讶的特性之一是它是**图灵完备**（Turing complete）的。换句话说，只要给定足够大的网格和合适的初始状态，任何可以由现代计算机计算的算法都可以通过这个生命游戏来模拟。
+在无限网格上运行的标准生命游戏模型是图灵完备的：适当的图案可以模拟通用计算。固定大小的有限棋盘只有有限种状态，本身并不具备通用计算能力。
 
 数学上已经证明，可以通过将滑翔机作为信号，将静物放置为逻辑电路（与门、或门、非门等）来进行逻辑运算。
 
 ## 5. Python实现示例
 
 生命游戏作为编程练习也非常受欢迎。这里介绍一个使用Python和NumPy的简单实现示例。
+
+上面的理论假设网格没有边界。下面的示例使用50×50有限棋盘和环形边界条件：上下边缘相连，左右边缘也相连。因此，边缘两侧的细胞互为邻居，这与无限平面模型不同。
 
 ```python
 import numpy as np
@@ -132,6 +135,13 @@ ani = animation.FuncAnimation(fig, update, fargs=(img, grid, N),
 plt.show()
 ```
 
+## 参考资料
+
+- [马丁·加德纳在《Scientific American》的1970年介绍](https://www.ibiblio.org/lifepatterns/october1970.html)
+- [生命游戏中经过形式验证的逻辑电路](https://arxiv.org/abs/2504.00263)
+- [NumPy `random.choice` 参考文档](https://numpy.org/doc/stable/reference/random/generated/numpy.random.choice.html)
+- [Matplotlib `FuncAnimation` 参考文档](https://matplotlib.org/stable/api/_as_gen/matplotlib.animation.FuncAnimation.html)
+
 ## 6. 总结
 
-[康威生命游戏](https://kenji.blog/zh-cn/p/conways-game-of-life/)是从简单规则中产生复杂性的**涌现**的最美丽、最直观的例子之一。处于数学、计算机科学、物理学和生物学边界的这个模型，继续为我们理解“生命”和“计算”的概念提供强大的隐喻。
+康威生命游戏是从简单规则中产生复杂性的**涌现**的最美丽、最直观的例子之一。处于数学、计算机科学、物理学和生物学边界的这个模型，继续为我们理解“生命”和“计算”的概念提供强大的隐喻。

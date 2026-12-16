@@ -68,7 +68,7 @@ graph TD
 
     subgraph IoC["Inversion de contrôle (IoC)"]
         Container["IoC Container"] -- "1. Crée Class B et l'injecte" --> A2["Class A"]
-        Container -- "2. Crée Class A" --> Container
+        Container -- "2. Crée Class A" --> A2["Class A"]
         A2 -- "3. Appel de méthode" --> B2["Class B (Injectée)"]
     end
 ```
@@ -99,8 +99,8 @@ public class OrderService {
 ```
 
 **Avantages :**
-- Elle garantit que les dépendances obligatoires sont satisfaites (des arguments sont toujours requis lors de l'instanciation).
-- Comme les champs peuvent être déclarés `final` (immuables), elle devient thread-safe et empêche toute modification d'état non intentionnelle.
+- Les dépendances obligatoires peuvent être exprimées comme paramètres du constructeur, ce qui les rend explicites à la création. Si des valeurs comme `null` doivent être refusées, le constructeur doit les vérifier.
+- Les dépendances peuvent être stockées dans des champs `final`, ce qui empêche leur réaffectation après la construction. Les références sont ainsi stabilisées, mais `final` ne rend pas à lui seul la classe ni ses dépendances sûres en environnement concurrent.
 - Lors des tests, il suffit de passer un objet mock directement au constructeur, ce qui rend les tests extrêmement faciles.
 
 ### 2. Setter Injection (Injection par mutateur)
@@ -131,7 +131,7 @@ Pour une petite application, il est possible pour le développeur de créer lui-
 
 C'est là qu'intervient le "conteneur DI (conteneur IoC)".
 
-Le conteneur DI est une infrastructure qui gère automatiquement "l'ensemble du cycle de vie" des objets (souvent appelés Beans) de toute l'application : de leur création à leur destruction, en passant par la résolution de leurs dépendances.
+Le conteneur DI gère la création des objets, la résolution de leurs dépendances et les étapes du cycle de vie qu'il prend en charge. Cette gestion varie selon le conteneur et le scope. Par exemple, Spring n'exécute pas automatiquement les callbacks de destruction des beans Prototype ; le code client doit libérer les ressources si nécessaire.
 
 ### DI dynamique et cycle de vie dans Spring Framework
 
@@ -154,7 +154,7 @@ public class OrderService {
 **Gestion de la portée (Scope) :**
 Le conteneur DI gère également la durée de vie (la portée) des objets.
 - **Singleton (par défaut) :** Une seule et unique instance est créée dans le conteneur et partagée par toutes les requêtes. Efficace en mémoire.
-- **Prototype :** Une nouvelle instance est créée à chaque fois qu'elle est injectée. Utilisé pour les objets stateful.
+- **Prototype :** Le conteneur crée une nouvelle instance à chaque demande du bean. S'il est injecté directement dans un singleton, l'injection n'a toutefois lieu qu'une fois, lors de la création du singleton ; les appels suivants ne reçoivent pas automatiquement une nouvelle instance. Ce scope convient lorsqu'un appelant a besoin d'une instance fraîche à chaque demande, notamment pour des composants avec état.
 - **Request / Session :** Dans les applications Web, les instances sont créées et gérées par requête HTTP ou par session.
 
 ### DI à la compilation avec Dagger (Développement Android, etc.)

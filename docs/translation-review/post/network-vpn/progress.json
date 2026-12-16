@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "article": "post/network-vpn",
+  "source": "post/network-vpn/index.md",
+  "sourceHash": "08cf01653d8e43ab51fc578cdd55ba74bf8237adb3e5db4a7f9a3befa8d3eb36",
+  "status": "full_scope_ai_review_integrated_unpublished",
+  "updatedAt": "2026-12-16",
+  "reviewer": "Codex (AI)",
+  "translationsAvailable": [
+    "content/post/network-vpn/index.ar.md",
+    "content/post/network-vpn/index.de.md",
+    "content/post/network-vpn/index.en.md",
+    "content/post/network-vpn/index.es.md",
+    "content/post/network-vpn/index.fr.md",
+    "content/post/network-vpn/index.hi.md",
+    "content/post/network-vpn/index.id.md",
+    "content/post/network-vpn/index.ko.md",
+    "content/post/network-vpn/index.pt.md",
+    "content/post/network-vpn/index.ru.md",
+    "content/post/network-vpn/index.zh-cn.md",
+    "content/post/network-vpn/index.zh-tw.md"
+  ],
+  "translationsRead": [
+    "content/post/network-vpn/index.ar.md",
+    "content/post/network-vpn/index.de.md",
+    "content/post/network-vpn/index.en.md",
+    "content/post/network-vpn/index.es.md",
+    "content/post/network-vpn/index.fr.md",
+    "content/post/network-vpn/index.hi.md",
+    "content/post/network-vpn/index.id.md",
+    "content/post/network-vpn/index.ko.md",
+    "content/post/network-vpn/index.pt.md",
+    "content/post/network-vpn/index.ru.md",
+    "content/post/network-vpn/index.zh-cn.md",
+    "content/post/network-vpn/index.zh-tw.md"
+  ],
+  "translationsReviewed": [
+    "content/post/network-vpn/index.ar.md",
+    "content/post/network-vpn/index.de.md",
+    "content/post/network-vpn/index.en.md",
+    "content/post/network-vpn/index.es.md",
+    "content/post/network-vpn/index.fr.md",
+    "content/post/network-vpn/index.hi.md",
+    "content/post/network-vpn/index.id.md",
+    "content/post/network-vpn/index.ko.md",
+    "content/post/network-vpn/index.pt.md",
+    "content/post/network-vpn/index.ru.md",
+    "content/post/network-vpn/index.zh-cn.md",
+    "content/post/network-vpn/index.zh-tw.md"
+  ],
+  "reviewedTranslationCount": 12,
+  "remaining": [],
+  "reviewEvidence": "docs/translation-review/post/network-vpn/review.json",
+  "partialWork": {
+    "scopeNote": "The Japanese source and all 12 available translations have been read in full, compared, and corrected for verified issues. Exact normalized hashes and AI review scope are recorded.",
+    "findings": "Corrected misleading claims about public Wi-Fi, HTTPS, VPN tunnel visibility, encapsulation, metadata, VPN providers, VPN protocol rankings, remote-access and site-to-site use, and VPN security guarantees. Matched all locales to shared FTC, CISA, and WireGuard references.",
+    "renderCheck": "Isolated article-slice Hugo build passed for all 13 available language pages. Full production build, visual or assistive-technology review, publication and live verification remain outstanding."
+  },
+  "buildEvidence": "docs/translation-review/post/network-vpn/render-2026-12-16.json"
+}

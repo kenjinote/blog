@@ -19,7 +19,7 @@ draft: false
 
 ## Introdução: Quando a capacidade de ser um “sujeito cognoscente” é injustamente negada
 
-Na filosofia política e na ética tradicionais, a “injustiça” costuma ser analisada sob duas grandes categorias: de um lado, a <strong>injustiça distributiva</strong>, que diz respeito à repartição desigual de bens materiais, renda, assistência médica ou oportunidades educacionais; de outro, a <strong>injustiça procedimental</strong>, ligada à parcialidade nos tribunais ou na aplicação das leis. Contudo, na estrutura profunda da vida social opera uma terceira forma de injustiça, mais sutil, porém igualmente devastadora: uma pessoa pode ser oprimida não apenas porque lhe negam recursos materiais ou direitos políticos, mas porque, em razão de sua identidade social, sua palavra sofre um desconto sistemático de credibilidade assim que ela começa a falar, ou porque no vocabulário compartilhado de sua sociedade sequer existem os conceitos necessários para nomear e tornar inteligível o sofrimento que ela vivencia.
+Na filosofia política e na ética tradicionais, a “injustiça” costuma ser analisada sob duas grandes categorias: de um lado, a <strong>injustiça distributiva</strong>, que diz respeito à repartição desigual de bens materiais, renda, assistência médica ou oportunidades educacionais; de outro, a <strong>injustiça procedimental</strong>, ligada à parcialidade nos tribunais ou na aplicação das leis. Contudo, na estrutura profunda da vida social opera uma terceira forma de injustiça, mais sutil, porém igualmente devastadora: uma pessoa pode ser oprimida não apenas porque lhe negam recursos materiais ou direitos políticos, mas porque, em razão de sua identidade social, sua palavra sofre um desconto sistemático de credibilidade assim que ela começa a falar, ou porque faltam no vocabulário compartilhado de sua sociedade conceitos amplamente reconhecidos para nomear e tornar inteligível o sofrimento que vivencia.
 
 Em 2007, a filósofa britânica <strong>Miranda Fricker</strong> publicou sua obra seminal <em>Epistemic Injustice: Power and the Ethics of Knowing</em> (<em>Injustiça Epistêmica: O Poder e a Ética do Conhecimento</em>), articulando de modo inédito a epistemologia, a ética e a teoria política do poder. Fricker cunhou o conceito de <strong>injustiça epistêmica (Epistemic Injustice)</strong> para designar <strong>um dano infligido a alguém especificamente em sua capacidade como sujeito cognoscente (Knower) e transmissor de conhecimento</strong>.
 
@@ -74,7 +74,7 @@ Como demonstrou o filósofo <strong>José Medina</strong> em <em>The Epistemolog
 
 ## Capítulo 3: Modelo formal bayesiano do desconto de credibilidade
 
-Podemos formalizar matematicamente o déficit e o excesso de credibilidade utilizando a <strong>atualização bayesiana de crenças (Bayesian Belief Updating)</strong>.
+Para ilustrar como um juízo de credibilidade enviesado pode afetar a atualização de crenças, podemos usar um exemplo bayesiano. A interpolação com $\delta_{\text{bias}}$ apresentada a seguir é um modelo didático proposto aqui; não é uma fórmula de Fricker nem uma medida empírica do preconceito real.
 
 Suponhamos que um ouvinte atribua uma probabilidade a priori $P(H) \in (0, 1)$ a uma proposição $H$ (por exemplo: “A paciente sofre de isquemia miocárdica aguda” ou “O réu é inocente”). O falante $S$ apresenta o testemunho $E_S$ em favor de $H$. Pelo teorema de Bayes, a probabilidade a posteriori é:
 
@@ -91,13 +91,13 @@ $$\hat{\Lambda}_S(\delta_{\text{bias}}) = \frac{(1 - \delta_{\text{bias}}) c_S +
 Dessa equação decorrem três propriedades fundamentais:
 * Quando $\delta_{\text{bias}} = 0$ (ausência de preconceito), $\hat{\Lambda}_S(0) = \frac{c_S}{f_S} = \Lambda_S$: a atualização é justa e racional.
 * Quando $0 < \delta_{\text{bias}} < 1$ e $c_S > f_S$, tem-se estritamente $\hat{\Lambda}_S(\delta_{\text{bias}}) < \Lambda_S$, resultando em uma crença a posteriori inferior à devida: $\hat{P}(H \mid E_S) < P^*(H \mid E_S)$. A diferença $\Delta C_S = \Lambda_S - \hat{\Lambda}_S(\delta_{\text{bias}}) > 0$ quantifica o <strong>déficit de credibilidade</strong>.
-* Quando $\delta_{\text{bias}} \to 1$ (preconceito absoluto, como no júri de <em>O Sol é para Todos</em>), $\hat{\Lambda}_S(1) = 1$, de modo que $\hat{P}(H \mid E_S) = P(H)$: o testemunho sofre uma <strong>anulação epistêmica total (Epistemic Nullification)</strong>.
+* Neste exemplo, $\hat{\Lambda}_S(1)=f_S/c_S=1/\Lambda_S$; a evidência pode até ter sua direção invertida. A atualização neutra ($\hat{\Lambda}_S=1$) ocorre em $\delta_{\text{bias}}=1/2$. Esses resultados decorrem das hipóteses da fórmula, não de uma escala universal do preconceito real.
 
 Em termos de logaritmo de chances (Log-Odds) após $T$ testemunhos:
 
 $$\log \frac{P_T(H)}{1 - P_T(H)} = \log \frac{P_0(H)}{1 - P_0(H)} + \sum_{t=1}^{T} w_{S_t} \log \Lambda_{S_t}$$
 
-Quando os pesos identitários de grupos marginalizados são sistematicamente comprimidos ($w_M \ll 1$) e os dos grupos privilegiados são amplificados ($w_P > 1$), o conhecimento público converge estruturalmente para os vieses da classe dominante.
+Se um modelo de agregação atribuir sistematicamente pesos menores aos testemunhos de grupos marginalizados ($w_M \ll 1$) e maiores aos de grupos privilegiados ($w_P > 1$), o resultado coletivo poderá deslocar-se para perspectivas privilegiadas. A direção e a magnitude desse efeito dependem das hipóteses e dos dados do modelo.
 
 ---
 
@@ -115,7 +115,7 @@ Quando Herbert Greenleaf trata as deduções de Marge apenas como “sintomas em
 
 ### 4.2 Danos secundários, silenciamento (Quieting) e sufocamento testemunhal (Smothering)
 
-Os danos secundários abrangem prejuízos <strong>práticos</strong> (condenações injustas, negligência médica letal, exclusão profissional) e <strong>epistêmicos</strong>: a erosão contínua da <strong>confiança epistêmica (Epistemic Confidence)</strong> leva a vítima a duvidar de suas próprias crenças verdadeiras e a <strong>perder efetivamente conhecimentos que possuía</strong>.
+Os danos secundários abrangem prejuízos <strong>práticos</strong> (condenações injustas, negligência médica letal, exclusão profissional) e <strong>epistêmicos</strong>: a erosão contínua da <strong>confiança epistêmica (Epistemic Confidence)</strong> pode levar a vítima a duvidar de crenças justificadas e dificultar sua participação como sujeito de conhecimento.
 
 A filósofa feminista negra norte-americana <strong>Kristie Dotson</strong> (2011) identificou dois mecanismos adicionais de violência epistêmica:
 1. <strong>Silenciamento testemunhal (Testimonial Quieting)</strong>: O público, dominado por “imagens de controle” estereotipadas (Controlling Images, segundo Patricia Hill Collins), sequer reconhece a falante como sujeito cognoscente.
@@ -152,37 +152,62 @@ flowchart TD
 
 ### 5.2 Carmita Wood e o nascimento do conceito de “assédio sexual”
 
-O caso paradigmático analisado por Fricker é o de <strong>Carmita Wood</strong> em 1975. Funcionária administrativa no departamento de física nuclear da Universidade Cornell, Wood suportou durante anos toques indesejados, insinuações obscenas e intimidações por parte de um renomado professor. Acometida por graves dores crônicas decorrentes do estresse, acabou pedindo demissão. Porém, quando solicitou o seguro-desemprego e precisou preencher no formulário o motivo de sua saída, deparou-se com um vazio conceitual absoluto: na língua inglesa e no direito norte-americano de 1975, existiam apenas termos como “flerte de escritório (flirting)” ou o crime extremo de “estupro”, mas <strong>nenhuma palavra para nomear a perseguição sexual sistemática no ambiente de trabalho</strong>. Forçada a anotar “motivos pessoais”, teve seu pedido negado.
+Um caso conhecido discutido por Fricker é o de <strong>Carmita Wood</strong> em 1975. Funcionária administrativa no departamento de física nuclear da Universidade Cornell, Wood suportou durante anos toques indesejados, insinuações obscenas e intimidações por parte de um renomado professor. Acometida por graves dores crônicas decorrentes do estresse, acabou pedindo demissão. Porém, quando solicitou o seguro-desemprego e precisou preencher no formulário o motivo de sua saída, deparou-se com uma lacuna conceitual: em 1975, “assédio sexual” ainda não era uma categoria amplamente estabelecida no debate público e no trabalho para nomear experiências como aquela. Isso não significa que antes não houvesse palavras ou denúncias sobre comportamentos relacionados. Forçada a anotar “motivos pessoais”, teve seu pedido negado.
 
-Foi ao ingressar em um grupo feminista de conscientização (<em>Consciousness-Raising Group</em>) liderado por <strong>Lin Farley</strong> que Wood e outras mulheres descobriram que partilhavam o mesmo tormento e cunharam coletivamente um novo conceito: <strong>“assédio sexual” (Sexual Harassment)</strong>. Preencher aquela lacuna hermenêutica permitiu compreender e combater juridicamente a violência sofrida, tal como ocorreu com termos como “depressão pós-parto”, “gaslighting”, “microagressão” e “neurodiversidade”.
+Foi ao ingressar em um grupo feminista de conscientização (<em>Consciousness-Raising Group</em>) liderado por <strong>Lin Farley</strong> que Wood e outras mulheres reconheceram as semelhanças entre suas experiências e contribuíram para consolidar uma categoria pública que as nomeasse: <strong>“assédio sexual” (Sexual Harassment)</strong>. Preencher aquela lacuna hermenêutica permitiu compreender e combater juridicamente a violência sofrida, tal como ocorreu com termos como “depressão pós-parto”, “gaslighting”, “microagressão” e “neurodiversidade”.
 
-### 5.3 Ignorância hermenêutica deliberada (Willful Hermeneutical Ignorance)
+### 5.3 Wendy Sanford e a depressão pós-parto
+
+No fim da década de 1960, em Boston, <strong>Wendy Sanford</strong> compartilhou a depressão grave que viveu após o parto em uma oficina sobre saúde das mulheres. A expectativa de que a maternidade deveria ser sempre feliz dificultava reconhecer e expressar essa experiência. Em conversas com outras mães, ela encontrou o conceito de “depressão pós-parto” (Postpartum Depression), que a ajudou a compreender o que vivia. O exemplo mostra uma lacuna nos recursos conceituais coletivos; não significa que as pessoas afetadas não tivessem qualquer compreensão ou vocabulário em suas próprias comunidades.
+
+### 5.4 Ignorância hermenêutica deliberada (Willful Hermeneutical Ignorance)
 
 Como apontaram <strong>Gaile Pohlhaus Jr.</strong> (2012) e Kristie Dotson, grupos marginalizados frequentemente desenvolvem dentro de suas próprias comunidades ricos recursos conceituais alternativos. O problema reside muitas vezes no fato de que os grupos dominantes <strong>recusam-se ativamente a aprender, reconhecer ou adotar as ferramentas conceituais já criadas pelos oprimidos</strong> — fenômeno que Pohlhaus denomina <strong>ignorância hermenêutica deliberada (Willful Hermeneutical Ignorance)</strong> e Dotson chama de <strong>injustiça contributiva (Contributory Injustice)</strong>.
 
 ---
 
-## Capítulo 6: Fronteiras contemporâneas: Medicina clínica e Inteligência Artificial (IA)
+## Capítulo 6: Aplicações contemporâneas na medicina, nas organizações e na IA
 
-| Dimensão | Injustiça Testemunhal | Injustiça Hermenêutica | Ignorância Hermenêutica Deliberada / Contributiva |
+| Dimensão | Injustiça testemunhal | Injustiça hermenêutica | Ignorância deliberada / injustiça contributiva |
 | :--- | :--- | :--- | :--- |
-| <strong>Nível operacional</strong> | Troca discursiva e avaliação de evidências | Repertório coletivo de conceitos e linguagem | Exclusão de poder entre sistemas conceituais |
-| <strong>Causa direta</strong> | Preconceito identitário negativo no ouvinte ($\delta_{\text{bias}} > 0$) | Exclusão das práticas geradoras de sentido | Recusa privilegiada em adotar conceitos minoritários |
-| <strong>Mecanismo-chave</strong> | Déficit ($\hat{\Lambda}_S < \Lambda_S$) e excesso de credibilidade | Lacuna hermenêutica (Hermeneutical Lacuna) | Defesa cognitiva e monopólio epistêmico |
-| <strong>Casos típicos</strong> | Marge Sherwood, Tom Robinson, descaso com dor médica | Carmita Wood antes do termo “assédio sexual” (1975) | Negação do racismo estrutural ou síndromes crônicas |
-| <strong>Vias de correção</strong> | Consciência crítica reflexiva, virtude testemunhal | Grupos de conscientização, inovação conceitual | Humildade epistêmica, reforma institucional e de LLMs |
+| <strong>Nível</strong> | Troca discursiva e avaliação de evidências | Recursos coletivos de conceitos e linguagem | Assimetria de poder entre sistemas conceituais |
+| <strong>Causa possível</strong> | Preconceito identitário negativo em quem ouve ($\delta_{\text{bias}}>0$) | Exclusão das práticas que produzem significado | Recusa em reconhecer conceitos criados por grupos marginalizados |
+| <strong>Mecanismo</strong> | Déficit ou excesso de credibilidade | Lacuna hermenêutica | Defesa cognitiva e monopólio interpretativo |
+| <strong>Exemplos</strong> | Marge Sherwood, Tom Robinson, relatos de pacientes | Carmita Wood antes de “assédio sexual” se estabelecer no debate público | Desconsideração dos recursos conceituais de grupos marginalizados |
+| <strong>Possíveis respostas</strong> | Revisar criticamente os juízos de credibilidade | Escuta e criação coletiva de conceitos | Humildade epistêmica e reforma institucional |
 
 ### 6.1 Injustiça epistêmica na medicina clínica e na psiquiatria
 
-As pesquisas de <strong>Havi Carel</strong> e Ian James Kidd demonstraram como o sistema de saúde reproduz ambas as injustiças:
-* <strong>Desconto sistemático do relato do paciente</strong>: Queixas de dor aguda feitas por mulheres, minorias raciais ou pacientes com doenças crônicas invisíveis (endometriose, fibromialgia, COVID longa) são descartadas com muito mais frequência como “ansiedade” ou “exagero” do que as de pacientes homens brancos.
-* <strong>Alienação hermenêutica</strong>: Escalas biomédicas padronizadas frequentemente silenciam a experiência fenomenológica subjetiva da pessoa enferma.
+Os trabalhos de <strong>Havi Carel</strong> e Ian James Kidd analisam como a injustiça epistêmica pode surgir nos serviços de saúde. Assimetria de conhecimento e poder entre pacientes e profissionais pode fazer com que alguns relatos de dor ou doença não sejam levados a sério. Preconceitos de gênero ou raciais podem influir, mas os efeitos dependem da condição, do contexto assistencial e do desenho dos estudos. Afirmações específicas sobre analgésicos, erros de diagnóstico ou atrasos no atendimento exigem respaldo em estudos clínicos. Categorias biomédicas padronizadas também podem deixar pouco espaço para a narrativa vivida da doença.
 
-### 6.2 Injustiça epistêmica algorítmica nos Grandes Modelos de Linguagem (LLMs)
+### 6.2 Governança organizacional e limites da “segurança psicológica”
 
-Na era da inteligência artificial generativa, a injustiça epistêmica é codificada nos <strong>grandes modelos de linguagem (LLMs)</strong> e nos sistemas automatizados de decisão:
-1. <strong>Injustiça testemunhal automatizada</strong>: Algoritmos de triagem médica, risco de crédito ou avaliação judicial treinados com dados históricos enviesados atribuem automaticamente menor peso de credibilidade às declarações de grupos vulneráveis.
-2. <strong>Apagamento hermenêutico algorítmico</strong>: Como os corpora de treinamento e o alinhamento (RLHF) dos LLMs são massivamente dominados pelo inglês e pelos marcos conceituais hegemônicos ocidentais, línguas indígenas, epistemologias do Sul Global e vivências minoritárias ficam relegadas à periferia do espaço de incorporação (Embedding Space), ameaçando impor uma homogeneização hermenêutica digital em escala global.
+Convidar funcionários a falar não garante que suas contribuições serão ouvidas ou receberão encaminhamento. Diferenças de status, medo de retaliação e formulários que não representam a experiência cotidiana podem manter o silêncio. As organizações podem revisar como as denúncias são registradas, encaminhadas, investigadas e respondidas, além de prever recursos e proteção contra retaliação. A segurança psicológica pode ajudar, mas não elimina sozinha as relações de poder nem a injustiça epistêmica.
+
+### 6.3 Injustiça epistêmica algorítmica: questões para grandes modelos de linguagem
+
+Pesquisadores começam a aplicar o referencial da injustiça epistêmica a sistemas de aprendizado de máquina e grandes modelos de linguagem (LLMs). São riscos que precisam ser avaliados, não efeitos que se manifestem da mesma forma em todos os sistemas:
+
+1. <strong>Dados e possível marginalização hermenêutica</strong>: os corpora variam conforme idiomas, fontes e métodos de coleta. A baixa representação de certas línguas, dialetos ou comunidades pode influir no desempenho e nas respostas. É necessário avaliar o sistema específico antes de generalizar.
+2. <strong>Avaliação automatizada de credibilidade</strong>: sistemas de pontuação que usam rótulos históricos ou variáveis substitutas podem reproduzir ou ampliar algumas desigualdades. Os efeitos dependem da finalidade, dos dados, da implantação e das auditorias do sistema.
+
+## Capítulo 7: Práticas e instituições para a justiça epistêmica
+
+Enfrentar a injustiça epistêmica requer atenção individual e procedimentos institucionais. As medidas abaixo são propostas a serem avaliadas conforme o contexto, não soluções universais.
+
+### 7.1 Justiça testemunhal: revisar juízos de credibilidade
+
+A virtude da justiça testemunhal convida quem ouve a perguntar se a confiança ou a dúvida se baseiam nas evidências disponíveis ou se sofrem influência de preconceitos sobre a identidade social de quem fala. Isso não significa acreditar em qualquer afirmação sem examiná-la; significa não deixar que um estereótipo substitua a avaliação de razões e provas.
+
+### 7.2 Justiça hermenêutica: ouvir experiências difíceis de nomear
+
+Quando alguém tem dificuldade para descrever o que vive, quem ouve pode perguntar quais palavras parecem inadequadas e o que ajudaria a tornar a experiência compreensível. Espaços de diálogo devem permitir que as pessoas afetadas participem da criação e da revisão das categorias compartilhadas.
+
+### 7.3 Desenho institucional: acompanhar os testemunhos
+
+A anonimização pode reduzir alguns vieses em uma avaliação, mas não corrige a exclusão anterior nem serve a todas as situações. Em uma reunião, atribuir uma ideia à pessoa que a propôs pode evitar que outra se aproprie dela. Os procedimentos também devem indicar quem examina e responde a uma denúncia e como proteger quem a apresentou contra retaliação.
+
+**Para saber mais:** [Miranda Fricker, *Epistemic Injustice*](https://academic.oup.com/book/32817); [Kristie Dotson, “Tracking Epistemic Violence”](https://doi.org/10.1111/j.1527-2001.2011.01177.x); [José Medina, “The Relevance of Credibility Excess”](https://doi.org/10.1080/02691728.2010.534568); [Havi Carel e Ian James Kidd sobre injustiça epistêmica na saúde](https://doi.org/10.1007/s11019-014-9560-2); [Elizabeth Anderson sobre justiça epistêmica institucional](https://doi.org/10.1080/02691728.2011.652211).
 
 ---
 

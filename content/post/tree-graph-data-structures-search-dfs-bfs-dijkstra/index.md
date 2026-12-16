@@ -1,6 +1,5 @@
 ---
 title: "木構造とグラフ構造の探索（DFS, BFS, ダイクストラ法）"
-date: "2026-09-24T19:44:38+09:00"
 description: "複雑なデータ関係を表現する木構造とグラフ構造。深さ優先探索(DFS)、幅優先探索(BFS)から最短経路問題(ダイクストラ法)まで徹底解説します。"
 slug: "tree-graph-data-structures-search-dfs-bfs-dijkstra"
 date: 2026-09-22T03:00:00+09:00
@@ -29,7 +28,7 @@ tags: ["algorithms", "graph", "tree", "dfs", "bfs", "dijkstra"]
 - **根ノード（Root Node）**: ツリーの一番上に位置する、親を持たない唯一のノードです。
 - **葉ノード（Leaf Node）**: 子を持たない、末端のノードです。
 
-木構造は、フォルダの階層（ディレクトリ構造）やHTMLのDOMツリーなど、親子の包含関係があるデータを表現するのに最適です。すべての木は「閉路（ループ）を持たない無向グラフ、または有向グラフ」の一種とみなすこともできます。
+木構造は、フォルダの階層（ディレクトリ構造）やHTMLのDOMツリーなど、親子の包含関係があるデータを表現するのに適しています。グラフ理論でいう無向木は「連結で閉路を持たない無向グラフ」です。根付き木を有向グラフとして表す場合は、通常、根から子へ辺を向け、根以外の各ノードが親を一つ持つ形にします。
 
 ```mermaid
 graph TD
@@ -47,6 +46,8 @@ graph TD
 - **有向グラフ（Directed Graph）**: エッジに方向がある関係です。（例：Twitterのフォロー関係やWebページのリンク）
 - **重み付きグラフ（Weighted Graph）**: エッジに「重み（コストや距離）」が付与されたグラフです。（例：都市間の距離、道路の移動時間）
 
+一般のグラフでは閉路があり得るため、DFSやBFSで同じノードを巡回し続けないよう、訪問済みノードを記録する集合（`visited`）を使います。木の例のコードは、入力が閉路を持たない木であることを前提にしています。
+
 ---
 
 ## 2. グラフ探索の基礎：DFS と BFS
@@ -60,7 +61,7 @@ graph TD
 **特徴と実装のポイント**
 - データ構造として **スタック（Stack）** を使用します（後入れ先出し：LIFO）。
 - プログラムの実装上は、スタックを明示的に使う代わりに、関数の **再帰呼び出し（Recursion）** を使うのが最もシンプルで直感的です。
-- 全ての経路を探索したい場合や、バックトラッキング（条件を満たす解を探しつつ、ダメなら戻る処理）が必要な問題で威力を発揮します。
+- 到達可能なノードの走査や、バックトラッキング（条件を満たす解を探しつつ、ダメなら戻る処理）に使えます。再帰実装は深い入力で再帰上限に達することがあり、単純な `visited` 集合を使うコードは各ノードを一度だけ訪問するため、すべての単純経路を列挙する用途とは異なります。
 
 **Pythonによる実装例（再帰を用いたDFS）**
 ```python
@@ -92,7 +93,7 @@ adj_list = {
 print("=== DFSの実行結果 ===")
 dfs(adj_list, 'A')
 ```
-*解説*: 上記の実装では、隣接リストを用いてグラフを表現しています。再帰を用いることで、深いノードへ一気に潜り込む動きが実現されています。
+*解説*: 上記の実装では、隣接リストを用いてグラフを表現しています。再帰を用いることで、深いノードへ一気に潜り込む動きが実現されています。隣接リストなら時間計算量は O(V + E) です（V は頂点数、E は辺数）。
 
 ### 2.2 幅優先探索（BFS: Breadth-First Search）
 
@@ -125,7 +126,7 @@ def bfs(graph, start):
 print("=== BFSの実行結果 ===")
 bfs(adj_list, 'A')
 ```
-*解説*: Pythonではリストをキューとして使うと先頭要素の取り出し(`pop(0)`)が O(N) と遅くなるため、標準ライブラリの `collections.deque` を使用します。これにより O(1) での要素取り出しが可能になります。
+*解説*: Pythonではリストをキューとして使うと先頭要素の取り出し(`pop(0)`)が O(N) と遅くなるため、標準ライブラリの `collections.deque` を使用します。deque の両端での追加・取り出しはおおむね O(1) で、隣接リストを使うBFS全体の時間計算量は O(V + E) です。
 
 ---
 
@@ -141,7 +142,7 @@ BFSは「エッジの数が最も少ない経路」を見つけることはで�
 1. 始点から各ノードへの「現時点で分かっている最短距離」を記録する表を用意し、始点を0、それ以外を無限大（∞）で初期化します。
 2. 未確定のノードの中から、現在最も距離が短いノードを選び、「最短距離確定」とします。
 3. 確定したノードから直接繋がっている隣接ノードへの距離を計算し、「現在の記録より短ければ更新（緩和 / Relaxation）」します。
-4. 全てのノードが確定するまで、2〜3を繰り返します。
+4. 優先度付きキューが空になるまで、2〜3を繰り返します。目的地が一つだけなら、その目的地の距離がキューから取り出された時点で終了できます。到達不能な頂点の距離は無限大のままです。
 
 ### 3.2 優先度付きキュー（Priority Queue）による最適化
 「未確定のノードから最も距離が短いものを選ぶ」という処理を効率化するためには、**優先度付きキュー（ヒープ）** を用いるのが一般的です。これにより、毎回全ノードを走査することなく、高速に最小コストのノードを取り出すことができます。
@@ -149,18 +150,29 @@ BFSは「エッジの数が最も少ない経路」を見つけることはで�
 **Pythonによるダイクストラ法の実装例**
 ```python
 import heapq
+from itertools import count
 
 def dijkstra(graph, start):
+    if start not in graph:
+        raise ValueError("start must be a vertex in graph")
+    for node, edges in graph.items():
+        for neighbor, weight in edges.items():
+            if neighbor not in graph:
+                raise ValueError(f"{neighbor!r} is not a vertex in graph")
+            if weight < 0:
+                raise ValueError("Dijkstra's algorithm requires non-negative weights")
+
     # 各ノードへの最短距離を保存する辞書。初期値は無限大
     distances = {node: float('inf') for node in graph}
     distances[start] = 0
     
-    # 優先度付きキュー [(距離, ノード)]
-    priority_queue = [(0, start)]
+    # 同じ距離でもノード同士を比較しないよう、連番をタイブレーカーにする
+    tie_breaker = count()
+    priority_queue = [(0, next(tie_breaker), start)]
     
     while priority_queue:
         # 最も距離が短いノードを取り出す
-        current_distance, current_node = heapq.heappop(priority_queue)
+        current_distance, _, current_node = heapq.heappop(priority_queue)
         
         # 既により短い経路が見つかって処理済みの場合はスキップ
         if current_distance > distances[current_node]:
@@ -173,7 +185,7 @@ def dijkstra(graph, start):
             # 記録されている距離より短ければ更新
             if distance < distances[neighbor]:
                 distances[neighbor] = distance
-                heapq.heappush(priority_queue, (distance, neighbor))
+                heapq.heappush(priority_queue, (distance, next(tie_breaker), neighbor))
                 
     return distances
 
@@ -193,7 +205,9 @@ for node, distance in shortest_paths.items():
     print(f"始点Sから {node} への最短距離: {distance}")
 ```
 
-*解説*: `heapq` モジュールを利用することで、優先度付きキューを簡単に実装できます。計算量は O((V + E) log V) （V: 頂点数, E: エッジ数）となり、大規模なグラフでも現実的な時間で計算が可能です。ただし、負の重みを持つエッジが存在する場合は、正しく計算できない（その場合はベルマン・フォード法などを利用する）点に注意してください。
+*解説*: `heapq` モジュールを利用することで、優先度付きキューを実装できます。この二分ヒープを使う実装の計算量は、単純グラフでは O((V + E) log V)（V: 頂点数、E: 辺数）です。コードでは始点・隣接先がグラフ内にあることと、辺の重みが非負であることを事前に検証します。負辺を扱う場合はベルマン・フォード法などを使います。
+
+Python標準ライブラリの [`collections.deque`](https://docs.python.org/3/library/collections.html#collections.deque) は両端操作がおおむね O(1)、[`heapq`](https://docs.python.org/3/library/heapq.html#priority-queue-implementation-notes) の優先度付きキューは同順位要素が比較不能な場合にタイブレーカーを加える実装を案内しています。上の実装も連番をタイブレーカーに使います。
 
 ---
 

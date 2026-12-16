@@ -48,7 +48,7 @@ public static int binarySearch(int[] a, int key) {
 }
 ```
 
-Bloch에 따르면 JDK 버전의 이 버그는 실제 프로그램에서 장애를 일으켜 보고되기까지 약 <strong>9년</strong> 동안 발견되지 않았다. 배열이 충분히 커서 `low + high`가 32비트 정수 최댓값($2^{31}-1 = 2,147,483,647$)을 넘으면 합이 음수로 오버플로되어 `ArrayIndexOutOfBoundsException`이 발생한다. 이 사례는 해당 배열 크기와 검색 구간을 시험하지 않으면 경계 버그를 놓칠 수 있음을 보여준다. [Bloch의 보고](https://research.google/blog/extra-extra-read-all-about-it-nearly-all-binary-searches-and-mergesorts-are-broken/)
+Bloch에 따르면 JDK 버전의 이 버그는 실제 프로그램에서 장애를 일으켜 보고되기까지 약 <strong>9년</strong> 동안 발견되지 않았다. 배열이 충분히 커서 `low + high`가 32비트 정수 최댓값($2^{31}-1 = 2,147,483,647$)을 넘으면 Java의 덧셈 결과는 음수로 오버플로되어 되돌아가며, 덧셈 자체가 예외를 던지지는 않는다. 다만 음수가 된 `mid`로 `a[mid]`에 접근하면 `ArrayIndexOutOfBoundsException`이 발생할 수 있다. 이 사례는 해당 배열 크기와 검색 구간을 시험하지 않으면 경계 버그를 놓칠 수 있음을 보여준다. [Bloch의 보고](https://research.google/blog/extra-extra-read-all-about-it-nearly-all-binary-searches-and-mergesorts-are-broken/) ([Java 언어 명세 §4.2.2](https://docs.oracle.com/javase/specs/jls/se17/html/jls-4.html#jls-4.2.2))
 
 ### 1.2 튜링의 정지 문제(1936)와 라이스의 정리(1953)
 
@@ -154,7 +154,7 @@ SMT 솔버는 불리언 SAT 탐색을 선형 산술, 미해석 함수의 등식,
 
 ### 3.1 크립키 구조(Kripke Structure)와 시제 논리(LTL / CTL)
 
-끊임없이 상호작용하는 동시성·분산 프로토콜을 검증하기 위해 <strong>클라크(Clarke)</strong>, <strong>에머슨(Emerson)</strong>, <strong>시파키스(Sifakis)</strong>는 1981년 <strong>모델 체킹(Model Checking)</strong>을 창시했고, <strong>레슬리 램포트(Leslie Lamport)</strong>는 <strong>TLA+</strong>를 설계했다.
+시간 논리 모델 체킹은 Clarke와 Emerson의 1981년 연구, 그리고 Queille와 Sifakis의 1982년 독립 연구에서 발전했다. Clarke, Emerson, Sifakis는 모델 체킹 발전에 기여한 공로로 2007년 튜링상을 공동 수상했다. Leslie Lamport는 TLA+를 개발했으며 분산·동시성 시스템에 대한 기여로 2013년 튜링상을 받았다. 시스템은 보통 유한 상태 모델이나 유한 추상화로 표현하고, 속성은 LTL 또는 CTL로 명세한다. 검증 결과는 모델에 인코딩된 동작과 가정에 한정된다. ([Clarke and Lerda, 2007](https://www.cs.cmu.edu/~flerda/publications/clarke07model.pdf); [ACM award announcement](https://www.acm.org/binaries/content/assets/press_releases/turing-award-13b.pdf))
 
 시스템을 크립키 구조 $M = (S, S_0, R, L)$로 모델링하고, <strong>선형 시제 논리(LTL)</strong>와 <strong>계산 트리 논리(CTL)</strong>를 사용하여 두 가지 핵심 성질을 명세한다.
 
@@ -163,11 +163,12 @@ SMT 솔버는 불리언 SAT 탐색을 선형 산술, 미해석 함수의 등식,
 2. <strong>활성(Liveness — "좋은 일은 언젠가 반드시 일어난다")</strong>: 리소스를 요청하면 언젠가 반드시 승인됨(기아 상태 없음).
    $$\text{LTL}: \quad \mathbf{G}\, (\text{req}_1 \implies \mathbf{F}\, \text{crit}_1) \qquad \text{CTL}: \quad \mathbf{AG}\, (\text{req}_1 \implies \mathbf{AF}\, \text{crit}_1)$$
 
-이 식은 진행 요구사항을 나타내지만, 그 자체로 구현의 진행을 보장하지는 않습니다. 진행이 스케줄링에 달려 있다면 관련 동작에 대한 공정성 가정을 명시해야 합니다. 그런 가정이 없으면 실행 가능한 프로세스가 끝없이 미뤄지는 경로를 모델이 허용할 수 있습니다.
+
+이 liveness 식은 모델 안의 진행 요구를 표현하지만, 구현이 실제로 진행된다는 보장을 그 자체로 제공하지는 않는다. 진행이 스케줄링에 달려 있다면 관련 공정성 가정을 모델에 명시해야 한다. 그렇지 않으면 실행 가능한 프로세스가 무기한 미뤄지는 경로가 허용될 수 있다.
 
 ### 3.2 뷰히 오토마타(Büchi Automata), 기호 모델 체킹(BDD/IC3), 그리고 AWS의 TLA+ 혁신
 
-<a href="https://spinroot.com/spin/Man/ltl.html">SPIN</a>과 같은 오토마톤 기반 LTL 모델 체커는 명세의 부정 $\neg \varphi$를 수리하는 <strong>뷰히 오토마타(Büchi Automaton)</strong> $A_{\neg \varphi}$를 생성한 뒤, 동기 곱 오토마타의 공집합 여부($\mathcal{L}(M \times A_{\neg \varphi}) = \emptyset$)를 검사한다. 위반 사이클이 발견되면 구체적인 <strong>반례 실행 경로(Counterexample Trace)</strong>를 즉시 출력한다.
+<a href="https://spinroot.com/spin/Man/ltl.html">SPIN</a>과 같은 오토마톤 기반 LTL 모델 체커는 명세의 부정 $\neg \varphi$를 수리하는 <strong>뷰히 오토마타(Büchi Automaton)</strong> $A_{\neg \varphi}$를 생성한 뒤, 동기 곱 오토마타의 공집합 여부($\mathcal{L}(M \times A_{\neg \varphi}) = \emptyset$)를 검사한다. 위반 사이클이 발견되면 모델 안의 구체적인 <strong>반례 실행 경로(Counterexample Trace)</strong>를 출력한다. 실제 구현에서도 재현될지는 모델과 구현의 대응 관계에 달려 있다.
 
 기호 모델 체킹은 BDD 같은 표현으로 상태 집합과 전이를 나타내고 각 상태를 하나씩 열거하지 않고 도달 가능성을 계산할 수 있다. 표현의 크기는 모델 구조와 변수 순서에 크게 좌우된다. 일부 문제에서는 BDD가 작지만, 다른 문제에서는 크게 늘어날 수 있으므로 일반적인 상태 수 한계나 성능 보장은 없다.
 
@@ -237,7 +238,6 @@ flowchart TD
 
 루프 분석에서는 고정점을 근사하기 위해 추상 상태를 반복 계산한다. <strong>와이딩(widening, ∇) 연산자</strong>는 증가하는 수열을 외삽해 수렴을 앞당기며 유한한 단계 안에 sound한 post-fixpoint에 도달하게 한다. narrowing은 정밀도를 높일 수 있지만 결과는 연산자와 반복 순서에 따라 달라지고, 일반적으로 가장 작은 추상 고정점이라고 보장되지 않는다. [Cousot와 Cousot의 1977년 원논문](https://www.di.ens.fr/~cousot/COUSOTpapers/publications.www/CousotCousot-POPL-77-ACM-p238--252-1977.pdf)
 
-계산 비용도 다르다. 옥타곤 도메인의 표준 Difference Bound Matrix(DBM) 폐쇄 연산은 유리수/실수 제약에서 $O(n^3)$이며, 고정밀 정수 처리는 최악의 경우 $O(n^4)$가 될 수 있다. 볼록 다면체 연산은 차원에 따라 최악의 경우 지수 복잡도를 가지며, 실제 비용은 표현 방식과 연산에 따라 달라진다. 실제 비용은 표현 방식과 연산에 따라 달라진다.
 
 ## 5. 대화형 정리 증명과 검증된 소프트웨어 시스템
 
@@ -255,7 +255,5 @@ Coq/Rocq의 핵심 언어는 <strong>Calculus of Inductive Constructions(CIC)</s
 | <strong>4. 대화형 정리 증명</strong> | Coq/Rocq·Lean 4: Curry-Howard 대응 / 종속 타입 이론<br>Isabelle/HOL: 고차 논리(HOL) / LCF 스타일 추론 | <strong>Coq (Rocq)</strong>, <strong>Lean 4</strong>, <strong>Isabelle/HOL</strong>, <strong>Agda</strong>, <strong>F&#42;</strong> | Coq/Rocq·Lean은 작은 커널로 증명 항을 검사하고, Isabelle/HOL은 신뢰된 LCF 추론 규칙을 사용 | CompCert, seL4의 검증된 속성, 그리고 <a href="https://project-everest.github.io/record/">Project Everest의 TLS 1.3 레코드 계층</a> | 가정 아래 명세된 속성을 보장하며 증명 작성 비용이 크다. |
 
 대규모 언어 모델(LLM)은 코드, 불변식, 증명 전략의 후보를 제안할 수 있지만 오류가 있을 수 있다. 형식 검증기는 형식화된 명제와 가정에 대해 결과를 검사하며, 모든 결함이 없음을 보장하지는 않는다.
-
-seL4의 초기 기능적 정확성 검증에는 증명 작업에 약 20인년이 들었고, 프로젝트는 설계·문서화·구현·검증을 포함한 전체 작업량을 약 25인년으로 보고했다. 이는 해당 프로젝트의 수치이며 일반적인 노력 추정치는 아니다. [seL4 검증 통계](https://trustworthy.systems/projects/OLD/l4.verified/numbers)
 
 seL4의 초기 기능 정확성 증명에는 약 20인년이 들었으며, 여기에는 연구와 형식 언어 프레임워크, 증명 도구·자동화, 라이브러리 개발이 포함된다. seL4 팀은 설계·문서화·구현·검증을 포함한 프로젝트 전체에 약 25인년이 들었다고 보고했다. 이는 해당 프로젝트의 역사적 수치이지 일반적인 비용 추정치는 아니다. [2009년 seL4 원논문](https://trustworthy.systems/publications/nicta_full_text/3783.pdf), [증명 통계](https://trustworthy.systems/projects/OLD/l4.verified/numbers)

@@ -26,7 +26,7 @@ tags:
 
 設計模式是 **「針對在特定情境下頻繁發生的問題，所提出的通用解決方案」** 。GoF 試圖解決的許多問題，其實也是為了彌補「當時語言功能不足」而採取的變通方案（Workaround）。
 
-例如，在不存在一級函式（First-class functions）的語言中，為了將行為封裝為物件，需要使用 `Strategy` 模式或 `Command` 模式。但是，在可以直接傳遞函式的現代語言中，這些模式不過是冗長的樣板程式碼（Boilerplate）。例如，假設有類別數量 $C$ 與介面數量 $I$ ，傳統 GoF 的複雜度可以表示為 $\mathcal{O}(C \times I)$ ，但在函數式的作法中，這種複雜度會大幅降低。
+有了一級函式，簡單的 Strategy 可以作為函式傳遞。如果 Command 需要保存狀態、排入佇列或序列化，或支援復原，它仍可作為物件。樣板程式碼多少取決於語言與需求；GoF 模式沒有諸如 O(C × I) 的通用複雜度公式。
 
 ## 3. GoF 模式的現代重新評估與替代方案
 
@@ -36,7 +36,7 @@ tags:
 
 `Strategy` 模式定義了演算法家族，將它們分別封裝起來，並使它們可以互相替換。
 
-**傳統的 GoF 作法（[Java](https://kenji.blog/zh-tw/p/programming-languages-history-paradigm-evolution/) 風格）**
+簡單的 Strategy 通常只需傳遞函式。若策略需要狀態、多個操作或明確型別，類別和介面仍有用。
 
 ```java
 // 定義介面
@@ -106,10 +106,12 @@ sequenceDiagram
 
 **傳統的 GoF 作法** 中，必須將 Observer 註冊到 Subject，並透過迴圈呼叫 `update()` 方法，這種實作非常繁瑣。
 
-**現代的作法（Kotlin Flow）**
+Kotlin Flow 等函式庫和平台串流 API 可以提供通知機制，因此應用程式通常無須從頭自行實作。實際支援取決於語言和函式庫。
 
 ```kotlin
-// 使用 Flow 進行響應式狀態管理
+import kotlinx.coroutines.*
+import kotlinx.coroutines.flow.*
+
 class WeatherStation {
     private val _temperature = MutableStateFlow(0.0)
     val temperature: StateFlow<Double> = _temperature.asStateFlow()
@@ -119,11 +121,15 @@ class WeatherStation {
     }
 }
 
-// 觀察端（Observer）
-coroutineScope.launch {
-    weatherStation.temperature.collect { temp ->
-        println("溫度已更新: $temp")
+fun main() = runBlocking {
+    val weatherStation = WeatherStation()
+    val observer = launch {
+        weatherStation.temperature.collect { temp ->
+            println("Temperature updated: $temp")
+        }
     }
+    weatherStation.updateTemperature(20.0)
+    observer.cancelAndJoin()
 }
 ```
 
@@ -133,9 +139,9 @@ coroutineScope.launch {
 
 `Visitor` 模式是為了將資料結構與其對應的處理分離而存在的模式，但它有一個問題：實作非常複雜且違反直覺（需要雙重分派 Double Dispatch）。
 
-在現代，透過使用具備 **代數資料型別 (ADT)** 與 **模式匹配** 的語言（如 [Rust](https://kenji.blog/zh-tw/p/webassembly-wasm-current-future/)、Kotlin、Swift、Scala 等），這個問題得以完美解決。
+當變體集合封閉時，代數資料型別和模式比對可以取代 Visitor。新增變體時，它們便於檢查是否涵蓋所有情況；Visitor 通常便於在不修改資料型別的前提下新增操作。選擇取決於設計中哪一部分會擴充。
 
-**現代的作法（[Rust](https://kenji.blog/zh-tw/p/programming-languages-history-paradigm-evolution/) 的列舉與模式匹配）**
+對封閉的變體集合，模式比對可以避免 `accept`/`visit` 雙重派送鏈。若編譯器能列舉所有變體，窮盡性檢查會很有幫助。
 
 ```rust
 // 代數資料型別（帶有變體的 Enum）
@@ -157,7 +163,7 @@ fn calculate_area(shape: &Shape) -> f64 {
 
 ### 3.4. Singleton 模式：最糟糕的反模式（Anti-pattern）？
 
-`Singleton` 模式會產生全域狀態，使測試變得困難，並成為多執行緒環境中產生 Bug 的溫床，因此現在通常被視為 **反模式** 。
+帶有 `getInstance()` 這類全域存取點的類別式 Singleton 可能隱藏相依性並增加測試難度。共用實體本身不必然是反模式；風險取決於存取方式和生命週期。
 
 在現代的最佳實踐中，我們使用 **依賴注入 (Dependency Injection: DI)** 來管理生命週期。
 
@@ -169,17 +175,17 @@ graph TD
     E["服務 B"] -->|"依賴於"| B
 ```
 
-Spring Framework ([Java](https://kenji.blog/zh-tw/p/programming-languages-history-paradigm-evolution/))、NestJS (TypeScript)、Dagger/Hilt (Android) 等 DI 容器會管理實體的建立與銷毀，因此不應該在類別本身編寫 Singleton 的邏輯（如 `getInstance()` 或 `private constructor` ）。
+Spring、NestJS、Dagger/Hilt 等 DI 容器可以管理 Singleton 範圍的共用實體。這與類別自行提供全域 Singleton 存取點不同。也應依需求考量並行存取安全。
 
 ## 4. 函數式編程中的設計模式
 
-在函數式編程的世界中，存在著與 GoF 不同維度的「模式」。這些模式都有數學範疇論（Category Theory）作為基礎。
+函式式程式設計也有可重複使用的設計抽象。有些概念（例如 Monad）源自範疇論，但並非所有函式式模式都由此而來。此處著重這些抽象如何組合程式中的計算。
 
 ### 4.1. 透過 [Monad](https://kenji.blog/zh-tw/p/functional-programming-concepts-pure-functions-monads/)（單子）控制副作用
 
-相較於 GoF 模式以「狀態的變異（Mutation）」為前提，函數式的作法將副作用（例外、非同步處理、可能為 Null 的情況）封裝在型別系統中。
+`Maybe`/`Option` 可表示值不存在，`Either`/`Result` 可表示成功或失敗。`bind` 用來串接帶有這類情境的計算。這不是對 Null Object 或例外處理的一對一替代，也無法把所有副作用都封裝進型別。
 
-例如，Null Object 模式或例外處理可以替換為 `Maybe` (Optional) 或 `Either` (Result) 等 [Monad](https://kenji.blog/zh-tw/p/functional-programming-concepts-pure-functions-monads/)。
+`Maybe`（或 `Option`）表示值不存在；`Either`（或 `Result`）表示兩種結果之一，常見的是值或錯誤。作為 Monad，它們可串接會考量不存在或失敗的計算。
 
 $$
 f: A \rightarrow M[B]
@@ -203,7 +209,10 @@ fn divide(numerator: f64, denominator: f64) -> Result<f64, String> {
 }
 
 // 錯誤處理的組合（flatMap / and_then）
-let result = divide(10.0, 2.0).and_then(|res| divide(res, 2.0));
+fn main() {
+    let result = divide(10.0, 2.0).and_then(|res| divide(res, 2.0));
+    println!("{result:?}");
+}
 ```
 
 ## 5. 至今仍存活或已進化的 GoF 模式
@@ -212,7 +221,7 @@ let result = divide(10.0, 2.0).and_then(|res| divide(res, 2.0));
 
 1. **Facade（外觀）** : 為複雜的子系統提供簡單介面的概念，已擴展為微服務架構中的 [API Gateway](https://kenji.blog/zh-tw/p/microservices-architecture-bff-api-gateway/)（BFF: [Backend for Frontend](https://kenji.blog/zh-tw/p/microservices-architecture-bff-api-gateway/)）。
 2. **Adapter（轉接器）** : 作為與外部系統整合，或在整潔架構（Clean Architecture）、六角架構中的「埠與轉接器（Ports and Adapters）」，是保持系統鬆散耦合的關鍵。
-3. **Decorator（裝飾者）** : 在 Python 或 TypeScript 中，已昇華為基於標註的元編程（Metaprogramming）功能 `@Decorator` 作為語言特性。
+3. **Decorator**：GoF Decorator 包裝物件以新增行為。Python 和 TypeScript 的 `@` 裝飾器是語言功能，可包裝或轉換函式與類別。概念相近，但機制並不相同。
 
 ## 6. 總結：擁抱典範轉移
 
@@ -222,10 +231,10 @@ let result = divide(10.0, 2.0).and_then(|res| divide(res, 2.0));
 
 現代的最佳實踐如下：
 
-- **組合優於繼承（這是來自 GoF 的普遍真理）**
-- **函式優於類別（活用一級函式）**
-- **模式匹配與 ADT 優於 Visitor 模式**
-- **DI 容器優於 Singleton**
+- **優先組合而非繼承**，前提是能降低責任間的耦合
+- **簡單單一操作的 Strategy 類別可用函式取代**，若不需要狀態或多個操作
+- **封閉資料變體使用 ADT 與模式比對**；型別穩定而操作常變時可考慮 Visitor
+- **透過 DI 管理生命週期，而非由全域 Singleton 類別自行管理**
 - **不可變性（Immutability）與純函式優於狀態的變異**
 
 設計模式並沒有死。它只是隨著程式語言的進化，轉變為更精煉的樣貌而已。

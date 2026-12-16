@@ -1,7 +1,7 @@
 ---
 title: "ABC猜想与IUT：一项证明主张及其持续的争论"
 date: "2026-09-14T13:00:00+09:00"
-lastmod: 2026-11-23
+lastmod: 2026-12-13
 slug: "abc-conjecture"
 image: "eyecatch.jpg"
 categories: ["mathematics", "science"]
@@ -36,11 +36,17 @@ $$c\le K_\varepsilon\operatorname{rad}(abc)^{1+\varepsilon}.$$
 
 严谨的介绍应区分三件事：IUT论文已在PRIMS发表；望月声称这些论文证明了ABC猜想；数学家对核心论证的分歧尚未解决。将ABC猜想说成已被普遍确立的定理并不准确。
 
+## 2026年12月的新声明
+
+2026年12月7日，数学家Levent Alpöge宣布，他与一位未具名合作者取得了数论成果，包括数域上的一种ABC猜想形式，并大量使用Claude；证明将于日后公布。但随附的41个Lean文件只有定理陈述，证明均由`sorry`代替。滑铁卢大学Michael Rubinstein的独立解读指出，档案没有证明，不能证实这些主张。截至本次审阅日期，公开材料不足以说明ABC猜想已经解决；该声明与上文的IUT争议不同。
+
 ## 与费马大定理的关系
 
 如果ABC猜想成立，就能推出费马大定理：当 $n\ge3$ 时，方程 $x^n+y^n=z^n$ 没有正整数解。这是一个条件性推论，并不意味着费马大定理尚未证明；安德鲁·怀尔斯等人早已证明该定理。
 
 假设存在两两互素的正整数解 $x,y,z$。那么对每个正整数 $k$，$(x^{nk},y^{nk},z^{nk})$ 也是满足加法关系的互素三元组。其根基保持不变：$\operatorname{rad}(x^{nk}y^{nk}z^{nk})=\operatorname{rad}(xyz)$，而 $z^{nk}$ 会无限增大。因此会有无穷多个三元组违反任意固定 $\varepsilon>0$ 对应的ABC上界，产生矛盾。
+
+[Lean 定理陈述档案（Levent Alpöge）](https://alpo.ge/statements_only.tar.gz)；[独立解读（Michael O. Rubinstein，滑铁卢大学）](https://www.math.uwaterloo.ca/~mrubinst/alpoge_41_statements/)
 
 ## 参考资料
 

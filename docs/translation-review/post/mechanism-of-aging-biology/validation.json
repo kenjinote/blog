@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "results": [
+    {
+      "command": [
+        "C:\\Users\\kenjinote\\AppData\\Local\\Microsoft\\WindowsApps\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\python.exe",
+        "scripts/check_multilingual.py",
+        "C:\\Users\\KENJIN~1\\AppData\\Local\\Temp\\kenji-aging-review-final-n73j0bvy\\public"
+      ],
+      "exitCode": 0,
+      "stdout": "Multilingual verified: 147 pages; unique, reciprocal hreflang and matching sidebar URLs\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "C:\\Users\\kenjinote\\AppData\\Local\\Microsoft\\WindowsApps\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\python.exe",
+        "scripts/check_https_urls.py",
+        "C:\\Users\\KENJIN~1\\AppData\\Local\\Temp\\kenji-aging-review-final-n73j0bvy\\public"
+      ],
+      "exitCode": 0,
+      "stdout": "HTTPS publication URLs verified: {'html': 298, 'xml': 43, 'search': 0}\n",
+      "stderr": ""
+    }
+  ],
+  "articleRoutes": 13,
+  "renderedArticlePages": 13,
+  "browserRenderReport": "docs/translation-review/post/mechanism-of-aging-biology/render.json"
+}

@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-17",
+  "article": "post/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers",
+  "reviewer": "Codex (AI)",
+  "reviewKind": "ai",
+  "scope": "The automata-theoretic LTL model-checking explanation was screened across all 13 editions. English and Japanese contain the detailed derivation; the other editions provide concise descriptions of negated-property automata, product construction, and reachable accepting cycles.",
+  "sources": [
+    "https://spinroot.com/spin/Man/ltl.html",
+    "https://spinroot.com/spin/Man/never.html",
+    "https://pi.math.cornell.edu/~minnes/LCsurvey.pdf"
+  ],
+  "corrections": "Clarified that a Büchi automaton accepts an input word when there exists a run visiting accepting states infinitely often, rather than saying the input trace itself visits automaton states. Specified that a reachable product cycle must support infinitely many visits to an accepting state; merely having an accepting state in a strongly connected component is insufficient without such a cycle. Reframed complexity as linear in product size, exponential in LTL formula length for the standard translation. Changed the counterexample description to a trace in the model whose replay in an implementation depends on model correspondence. Removed “immediately” from the Korean trace-output sentence.",
+  "checks": {
+    "automaton": "LTL violation check uses an automaton for the negated property, synchronized with the model; no accepting infinite run is equivalent to no counterexample under the encoded model.",
+    "buechiAcceptance": "An input word is accepted iff there exists an automaton run on it that visits F infinitely often.",
+    "lasso": "In the finite product graph, an accepting run exists iff there is a reachable cycle that can visit an accepting state infinitely often; the witness is a finite stem plus a repeating cycle.",
+    "runtime": "Search can be linear in the product graph size; standard LTL-to-Büchi translation is exponential in formula length. No SPIN run was performed."
+  },
+  "editions": {
+    "ja": {
+      "file": "index.ja.md",
+      "sha256": "587e3c1c3ef583596b286e90c002a30255bba9f0a6e9318dc2c0b4fee7d55af5"
+    },
+    "en": {
+      "file": "index.en.md",
+      "sha256": "015d593884c9cc1482680f13f652882b67f1555e2dc3b8679de2a56ea19fa169"
+    },
+    "ar": {
+      "file": "index.ar.md",
+      "sha256": "75f5fae2fb0a11a68795105e36b15a356a8edac20ecb522ce90617316bf59ddf"
+    },
+    "de": {
+      "file": "index.de.md",
+      "sha256": "006d6e8fa36da8f56db6a4f7388115bdda7a411079aa13d41aac30179eefb7b7"
+    },
+    "es": {
+      "file": "index.es.md",
+      "sha256": "8b7b02fcd42b396c0511101b0417cab57e2f0436072c4430c852796f7d078304"
+    },
+    "fr": {
+      "file": "index.fr.md",
+      "sha256": "5c5cc1a9b37ac1594559143596a7b01c2765bcf136449d6f54234a452c11884e"
+    },
+    "hi": {
+      "file": "index.hi.md",
+      "sha256": "2e869dcc15b5eed48a1c7726ebf6ea2ff49b576416fed1862253b881b789f5d8"
+    },
+    "id": {
+      "file": "index.id.md",
+      "sha256": "ab70340881c68fcf3e788254c6fc408ae579d55efe30d388b60865f3d3315467"
+    },
+    "ko": {
+      "file": "index.ko.md",
+      "sha256": "d15ef0c180c0296c85f1dd2e42fdbd43eca20004ae086504f9a576c4b95818ec"
+    },
+    "pt": {
+      "file": "index.pt.md",
+      "sha256": "5cc13c2412e6bac671a7b01cd78829562741f12af9de13d033e93a09e00a8d8f"
+    },
+    "ru": {
+      "file": "index.ru.md",
+      "sha256": "0f49eb0947df7f4033eb823191e2f19355adf6b8e3d253392ad6e55f02e507e7"
+    },
+    "zh-cn": {
+      "file": "index.zh-cn.md",
+      "sha256": "d27ad75981cdb76a0bd7426f718c6d2d1c64eb1502375a2c287611b819850205"
+    },
+    "zh-tw": {
+      "file": "index.zh-tw.md",
+      "sha256": "8946525be47c7163d4e5c99dc2805a119c4ec997b94252488f8e284d9a5539b8"
+    }
+  },
+  "limitations": [
+    "AI review only; no native-language human sign-off.",
+    "Concise localized sections were checked for concept parity, but the rest of the article has not completed a full translation review.",
+    "Publication and live verification remain pending."
+  ]
+}

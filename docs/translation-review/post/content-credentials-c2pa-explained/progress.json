@@ -1,0 +1,149 @@
+{
+  "status": "full_scope_ai_review_integrated_unpublished",
+  "checkedAt": "2026-11-30",
+  "reviewer": "Codex (AI)",
+  "reviewLedgerUpdated": true,
+  "article": "post/content-credentials-c2pa-explained",
+  "sourceLocale": "ja",
+  "source": {
+    "path": "post/content-credentials-c2pa-explained/index.md",
+    "bytes": 14292,
+    "sha256": "c8a1b4c3d65b51ac62403ee92db11c3e6b0bc05d8a5a2b6b6ffd8c89eb9f4697",
+    "headings": 12,
+    "markdownLinks": 3,
+    "codeBlocks": 1,
+    "mathEquations": 0,
+    "reviewed": "ai_current"
+  },
+  "locales": {
+    "en": {
+      "path": "post/content-credentials-c2pa-explained/index.en.md",
+      "bytes": 12329,
+      "sha256": "a8327ae2b477daedacdb2b9cca7a21cdc7ead0b1112b5113c74ca9605cb35582",
+      "headings": 12,
+      "markdownLinks": 3,
+      "codeBlocks": 1,
+      "mathEquations": 0,
+      "reviewStatus": "current"
+    },
+    "zh-cn": {
+      "path": "post/content-credentials-c2pa-explained/index.zh-cn.md",
+      "bytes": 10643,
+      "sha256": "95ed5ad291f1781d072358df28c2131a8ec54ebc85182e67fe1a1ad164e38a85",
+      "headings": 12,
+      "markdownLinks": 3,
+      "codeBlocks": 1,
+      "mathEquations": 0,
+      "reviewStatus": "current"
+    },
+    "es": {
+      "path": "post/content-credentials-c2pa-explained/index.es.md",
+      "bytes": 14254,
+      "sha256": "ae6c07a09e5e219f94301669762e92443f17aeaa5540aed720b8f3fd4f86202d",
+      "headings": 12,
+      "markdownLinks": 3,
+      "codeBlocks": 1,
+      "mathEquations": 0,
+      "reviewStatus": "current"
+    },
+    "ko": {
+      "path": "post/content-credentials-c2pa-explained/index.ko.md",
+      "bytes": 13723,
+      "sha256": "9e81afae1271dba43dd54f4a3c66cca578252e761d9fbb75dbe855adf38e8e3f",
+      "headings": 12,
+      "markdownLinks": 3,
+      "codeBlocks": 1,
+      "mathEquations": 0,
+      "reviewStatus": "current"
+    },
+    "pt": {
+      "path": "post/content-credentials-c2pa-explained/index.pt.md",
+      "bytes": 13990,
+      "sha256": "3953cbbbedf8c2e7286ea880250c80fa95884e905b371a73f406c9744420f0a8",
+      "headings": 12,
+      "markdownLinks": 3,
+      "codeBlocks": 1,
+      "mathEquations": 0,
+      "reviewStatus": "current"
+    },
+    "zh-tw": {
+      "path": "post/content-credentials-c2pa-explained/index.zh-tw.md",
+      "bytes": 10863,
+      "sha256": "7e6212bc54f04ae295a049b7a8fc5464d27f2d4713726b6e0bc2e7c1a52bcb60",
+      "headings": 12,
+      "markdownLinks": 3,
+      "codeBlocks": 1,
+      "mathEquations": 0,
+      "reviewStatus": "current"
+    },
+    "hi": {
+      "path": "post/content-credentials-c2pa-explained/index.hi.md",
+      "bytes": 29715,
+      "sha256": "f1353d794be0dc803a8d0d785e228319e562d1a6e85cf9990ce59cac43674fd6",
+      "headings": 12,
+      "markdownLinks": 3,
+      "codeBlocks": 1,
+      "mathEquations": 0,
+      "reviewStatus": "current"
+    },
+    "fr": {
+      "path": "post/content-credentials-c2pa-explained/index.fr.md",
+      "bytes": 14847,
+      "sha256": "58883b82b503be8873a425a12bbc65b7abd8e1930fcf4e996d4798e7caf144cf",
+      "headings": 12,
+      "markdownLinks": 3,
+      "codeBlocks": 1,
+      "mathEquations": 0,
+      "reviewStatus": "current"
+    },
+    "de": {
+      "path": "post/content-credentials-c2pa-explained/index.de.md",
+      "bytes": 14414,
+      "sha256": "c01c16fa1c55e9fc721833dd45c74320b9b568e08545093e98c5a81a16eebc15",
+      "headings": 12,
+      "markdownLinks": 3,
+      "codeBlocks": 1,
+      "mathEquations": 0,
+      "reviewStatus": "current"
+    },
+    "ar": {
+      "path": "post/content-credentials-c2pa-explained/index.ar.md",
+      "bytes": 17593,
+      "sha256": "f66cfca918fa596186a8fd1bf54fe73197078ce7fc829ab552bf5aa714864a18",
+      "headings": 12,
+      "markdownLinks": 3,
+      "codeBlocks": 1,
+      "mathEquations": 0,
+      "reviewStatus": "current"
+    },
+    "ru": {
+      "path": "post/content-credentials-c2pa-explained/index.ru.md",
+      "bytes": 22782,
+      "sha256": "4821f934092c1bfe8b2edca717771e19328820cde90880625e5cea4a0f8bea57",
+      "headings": 12,
+      "markdownLinks": 3,
+      "codeBlocks": 1,
+      "mathEquations": 0,
+      "reviewStatus": "current"
+    },
+    "id": {
+      "path": "post/content-credentials-c2pa-explained/index.id.md",
+      "bytes": 13258,
+      "sha256": "96820b3156cf7bdc75ad47f2751691d8a2f5cabea4fed1c8621c0fd277a1ea3d",
+      "headings": 12,
+      "markdownLinks": 3,
+      "codeBlocks": 1,
+      "mathEquations": 0,
+      "reviewStatus": "current"
+    }
+  },
+  "notes": [
+    "The Japanese source and all 12 extant translations were fully compared and corrected against C2PA Specification 2.5 and official CAI information. Thai is absent.",
+    "The article-slice Hugo build generated all 13 article routes. All passed language, canonical, 14 unique hreflang, alternate-target, code-block, duplicate-ID, and replacement-character checks."
+  ],
+  "updatedAt": "2026-12-16",
+  "buildEvidence": "docs/translation-review/post/content-credentials-c2pa-explained/render-2026-12-16.json",
+  "remaining": [
+    "A full production-site build, native-speaker review, publication, and post-publication live verification remain outstanding."
+  ]
+}

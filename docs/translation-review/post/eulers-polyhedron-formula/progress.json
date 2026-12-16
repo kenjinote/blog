@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "article": "post/eulers-polyhedron-formula",
+  "source": "post/eulers-polyhedron-formula/index.md",
+  "sourceHash": "dd66ade7b56f44172567a604d3affc233419393a6771994d35d19308889ba263",
+  "status": "full_scope_ai_review_integrated_unpublished",
+  "updatedAt": "2026-12-16",
+  "reviewer": "Codex (AI)",
+  "translationsAvailable": [
+    "post/eulers-polyhedron-formula/index.en.md",
+    "post/eulers-polyhedron-formula/index.ar.md",
+    "post/eulers-polyhedron-formula/index.de.md",
+    "post/eulers-polyhedron-formula/index.es.md",
+    "post/eulers-polyhedron-formula/index.fr.md",
+    "post/eulers-polyhedron-formula/index.hi.md",
+    "post/eulers-polyhedron-formula/index.id.md",
+    "post/eulers-polyhedron-formula/index.ko.md",
+    "post/eulers-polyhedron-formula/index.pt.md",
+    "post/eulers-polyhedron-formula/index.ru.md",
+    "post/eulers-polyhedron-formula/index.zh-cn.md",
+    "post/eulers-polyhedron-formula/index.zh-tw.md"
+  ],
+  "translationsReviewed": [
+    "post/eulers-polyhedron-formula/index.en.md",
+    "post/eulers-polyhedron-formula/index.ar.md",
+    "post/eulers-polyhedron-formula/index.de.md",
+    "post/eulers-polyhedron-formula/index.es.md",
+    "post/eulers-polyhedron-formula/index.fr.md",
+    "post/eulers-polyhedron-formula/index.hi.md",
+    "post/eulers-polyhedron-formula/index.id.md",
+    "post/eulers-polyhedron-formula/index.ko.md",
+    "post/eulers-polyhedron-formula/index.pt.md",
+    "post/eulers-polyhedron-formula/index.ru.md",
+    "post/eulers-polyhedron-formula/index.zh-cn.md",
+    "post/eulers-polyhedron-formula/index.zh-tw.md"
+  ],
+  "reviewedTranslationCount": 12,
+  "reviewEvidence": "docs/translation-review/post/eulers-polyhedron-formula/review.json",
+  "partialWork": {
+    "findings": [
+      "Clarified that V−E+F=2 applies to a finite polyhedral decomposition of a connected closed surface homeomorphic to the sphere, and specified the connected/closed/orientable assumptions for χ=2−2g.",
+      "Replaced the claim of an encrypted Descartes manuscript and Leibniz deciphering it with the documented manuscript, copy and publication history.",
+      "Separated Cauchy’s February 1811 presentation from publication in 1813.",
+      "Limited the fullerene 12-pentagon statement to trivalent cages whose faces are pentagons and hexagons.",
+      "Removed malformed sorting-algorithm links from Spanish and Portuguese triangle headings and an unrelated link in Japanese."
+    ],
+    "sourceAndTranslationVersions": "Exact normalized hashes for the Japanese source and each locale are recorded in review.json and data/translation_reviews.json.",
+    "renderCheck": "Isolated minified Hugo build succeeded. Verified 13 article routes with correct lang, one canonical link and 14 unique hreflang entries per output; each retained both Mermaid diagrams and formula text.",
+    "linkCheck": "Internal post targets were checked against repository content bundles. The bibliography links directly to the translated Cauchy paper, Stanford Encyclopedia, BnF manuscript record, Hatcher and Max Planck Institute."
+  },
+  "remaining": [
+    "Run the full-site Hugo build after the current article batch.",
+    "Publish reviewed changes and verify live pages and locale switching.",
+    "Human native-speaker and specialist review remain separate from this AI record."
+  ],
+  "buildEvidence": "docs/translation-review/post/eulers-polyhedron-formula/render-2026-12-16.json"
+}

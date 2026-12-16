@@ -1,9 +1,9 @@
 ---
-title: "Gerd Faltings : Le géant de la théorie moderne des nombres qui a résolu la conjecture de Mordell"
-description: "Une explication détaillée de la vie du lauréat de la médaille Fields, Gerd Faltings, et de ses réalisations mathématiques, y compris la résolution de la conjecture de Mordell. Retracer ses grandes empreintes de la géométrie algébrique à la théorie des nombres."
+title: "Gerd Faltings et la conjecture de Mordell"
+description: "Un aperçu du parcours de Faltings, de sa démonstration de la conjecture de Mordell et de ses contributions à la géométrie arithmétique et à la théorie de Hodge p-adique."
 slug: "faltings"
 date: "2026-09-20T20:40:00+09:00"
-image: "eyecatch.jpg"
+image: "eyecatch-v2.png"
 categories: ["mathematics", "biography"]
 tags:
   - "Gerd Faltings"
@@ -14,78 +14,67 @@ tags:
   - "Théorie de Hodge p-adique"
 ---
 
-## 1. Introduction : Un géant de la théorie moderne des nombres
+## 1. Introduction
 
-[Gerd Faltings](https://kenji.blog/fr/p/faltings/) est largement reconnu comme l'un des géomètres arithmétiques les plus profonds et les plus influents de la communauté mathématique de la fin du 20e siècle au 21e siècle. En particulier, sa preuve de la **conjecture de Mordell** (Mordell Conjecture) réalisée en 1983 constitue un jalon monumental et brillant dans l'histoire de la théorie des nombres et de la géométrie algébrique. Dans cet article, nous expliquerons en détail sa vie, son approche mathématique unique et les réalisations révolutionnaires qu'il a apportées au monde mathématique.
+Gerd Faltings est l’un des mathématiciens de référence en géométrie arithmétique. Sa démonstration de la conjecture de Mordell en 1983 est aujourd’hui appelée théorème de Faltings. Cet article présente son parcours, les idées essentielles de cette démonstration et ses travaux en géométrie d’Arakelov et en théorie de Hodge p-adique.
 
 ## 2. Jeunesse et début de carrière
 
-Faltings est né le 28 juillet 1954 à Gelsenkirchen, en Rhénanie-du-Nord-Westphalie, dans ce qui était alors l'Allemagne de l'Ouest. Dès son plus jeune âge, il a montré un talent extraordinaire pour les mathématiques et les sciences naturelles. En entrant à l'Université de Münster, il s'est pleinement plongé dans la recherche mathématique, étonnant son entourage par sa compréhension et son intuition incroyables.
+Faltings est né en 1954 à Gelsenkirchen, en Allemagne. À partir de 1972, il a étudié les mathématiques à l’université de Münster. Après une interruption due au service militaire obligatoire, il a obtenu en 1978 un doctorat en algèbre commutative sous la direction de Hans-Joachim Nastold. Il a ensuite effectué une année de recherche à Harvard, est retourné à Münster et a obtenu son habilitation en 1981. En 1982, il est devenu professeur titulaire à l’université de Wuppertal. Voir la [biographie officielle du prix Abel](https://abelprize.no/biography/2026-abel-prize-recipient-biography-gerd-faltings).
 
-En 1978, il obtient son doctorat sous la direction de Hans-Joachim Nastold. Ses premières recherches portaient sur l'algèbre commutative et la géométrie algébrique, contenant de profondes réflexions sur les propriétés des anneaux locaux et de la cohomologie. Par la suite, il a perfectionné ses talents dans des environnements de recherche internationaux, en tant qu'assistant à l'Université de Münster, puis en tant que chercheur postdoctoral à l'Université de Harvard. En 1982, il obtient un poste de professeur à l'Université de Wuppertal, devenant ainsi une jeune étoile montante de la communauté mathématique allemande.
+## 3. Démonstration de la conjecture de Mordell
 
-## 3. Réalisation historique : La résolution de la conjecture de Mordell
-
-Ce qui a gravé à jamais le nom de Faltings dans l'histoire des mathématiques est sans aucun doute sa résolution de la **conjecture de Mordell**. Proposée par [Louis Mordell](https://kenji.blog/fr/p/mordell/) en 1922, cette conjecture était un problème très profond concernant le nombre de solutions rationnelles aux équations diophantiennes.
+En 1983, Faltings a démontré la conjecture de Mordell : une courbe algébrique lisse et projective de genre au moins 2 sur un corps de nombres ne possède qu’un nombre fini de points rationnels.
 
 L'énoncé de la conjecture est le suivant :
 
-> Une courbe algébrique définie sur un corps de nombres $K$ de genre $g \ge 2$ n'a qu'un nombre fini de points rationnels sur $K$.
+> Une courbe algébrique lisse et projective définie sur un corps de nombres $K$ de genre $g \ge 2$ n'a qu'un nombre fini de points rationnels sur $K$.
 
-Cette conjecture était profondément liée au théorème de [Pythagore](/fr/p/pythagoras/) et au dernier théorème de [Fermat](https://kenji.blog/fr/p/fermat/), et c'était un problème redoutable que de nombreux mathématiciens de génie avaient tenté de résoudre en vain au fil des ans.
+Le problème est devenu central en géométrie arithmétique, car il relie la géométrie d’une courbe à l’arithmétique de ses points rationnels. Il est resté ouvert pendant 61 ans, jusqu’à sa résolution par Faltings en 1983.
 
-Faltings a attaqué ce problème en manipulant habilement la machinerie massive de la géométrie algébrique construite par [Alexandre Grothendieck](https://kenji.blog/fr/p/grothendieck/), comme la théorie des schémas et la cohomologie étale, et en introduisant en outre un nouveau cadre appelé géométrie d'Arakelov.
+La démonstration de Faltings s’appuyait sur des outils de géométrie algébrique tels que la théorie des schémas et la cohomologie étale, associés à Grothendieck et à d’autres mathématiciens. Elle utilisait aussi la géométrie d’Arakelov, développée auparavant par Suren Arakelov.
 
-Bien que la structure logique de sa preuve soit très complexe, l'idée centrale peut être divisée en les trois étapes suivantes (preuves de conjectures).
-
+L’article de Faltings de 1983 établit plusieurs résultats de finitude pour les variétés abéliennes, dont le théorème des homomorphismes de Tate. Le passage à la conjecture de Mordell fait intervenir le théorème de finitude de Shafarevich et la réduction de Parshin. [article original de 1983](https://link.springer.com/article/10.1007/BF01388432)
 ```mermaid
 graph TD
-    A["Conjecture de Tate pour les variétés abéliennes"] -->|"implique"| B["Conjecture de Chafarevitch pour les variétés abéliennes"]
-    B -->|"implique"| C["Conjecture de Mordell"]
-    D["Géométrie d'Arakelov"] -->|"fournit des outils de théorie de l'intersection"| A
-    E["Représentations galoisiennes"] -->|"propriétés de finitude"| A
+    A["Article de 1983"] --> B["Finitude de Shafarevich (variétés abéliennes)"]
+    A --> D["Théorème des homomorphismes de Tate"]
+    B --> C["Finitude des courbes (Torelli)"]
+    C -->|"Réduction de Parshin"| E["Conjecture de Mordell"]
+    F["Géométrie d’Arakelov"] --> B
 ```
 
-Il a d'abord prouvé la **conjecture de Tate** pour les variétés abéliennes et l'a utilisée pour résoudre la **conjecture de Chafarevitch**. Ensuite, en employant l'astuce de Parchine, qui stipule que si la conjecture de Chafarevitch est vraie alors la conjecture de Mordell est également vraie, il a atteint la conclusion finale.
-
-Exprimé mathématiquement, pour une courbe $C$ de genre $g(C) \ge 2$, le cardinal de l'ensemble des points rationnels $C(K)$ est fini.
+En notation mathématique, si $C$ est une courbe projective lisse sur un corps de nombres $K$ et si $g(C) \ge 2$, alors $C(K)$ est fini.
 $$ |C(K)| < \infty \quad \text{pour } g(C) \ge 2 $$
 
-Pour cette réalisation étonnante, Faltings a reçu la **médaille Fields**, la plus haute distinction de la communauté mathématique, lors du Congrès international des mathématiciens (ICM) tenu à Berkeley en 1986.
+Faltings a reçu la médaille Fields lors du Congrès international des mathématiciens organisé à Berkeley en 1986.
+
+En 2026, l’Académie norvégienne des sciences et des lettres a décerné à Faltings le prix Abel pour avoir introduit des outils puissants en géométrie arithmétique et résolu les conjectures diophantiennes de Mordell et de Lang, longtemps restées ouvertes. Voir l’[annonce officielle du prix Abel](https://abelprize.no/article/2026/gerd-faltings-awarded-2026-abel-prize).
 
 ## 4. Géométrie d'Arakelov et hauteur de Faltings
 
-Le développement de la géométrie d'Arakelov a joué un rôle décisif dans la preuve de la conjecture de Mordell. Fondée par Souren Arakelov, cette théorie était révolutionnaire dans la mesure où elle intégrait des informations analytiques aux places infinies (valuations archimédiennes) dans des schémas sur les anneaux d'entiers des corps de nombres.
+La géométrie d’Arakelov, introduite par Suren Arakelov dans les années 1970, intègre des données analytiques aux places infinies à la géométrie sur l’anneau des entiers d’un corps de nombres. Elle permet ainsi d’appliquer la théorie de l’intersection à des objets arithmétiques.
 
-Faltings a appliqué cette géométrie d'Arakelov à la théorie de l'intersection sur les variétés abéliennes et a introduit le concept aujourd'hui appelé **hauteur de Faltings**. C'est une mesure de la "complexité" arithmétique d'une variété abélienne et elle est devenue la clé pour prouver les théorèmes de finitude.
+Faltings a appliqué cette géométrie aux variétés abéliennes et a utilisé, dans des arguments de finitude, l’invariant arithmétique aujourd’hui appelé hauteur de Faltings. Les résultats correspondants figurent dans son [article original de 1983](https://link.springer.com/article/10.1007/BF01388432).
 
-## 5. Contributions immenses à la théorie de Hodge p-adique
+## 5. Contributions à la théorie de Hodge p-adique
 
-Même après avoir résolu la conjecture de Mordell, la créativité de Faltings ne connaissait aucune limite. Il a ensuite obtenu des résultats faisant époque dans le domaine de la **théorie de Hodge p-adique**.
+Dans le prolongement des travaux antérieurs de Fontaine et d’autres chercheurs, Faltings a développé des résultats de comparaison entre la cohomologie étale p-adique et la cohomologie de de Rham. Dans son article de 1988, il a utilisé les mathématiques « presque » pour démontrer un théorème de comparaison p-adique pour les variétés lisses et propres.
 
-Le "théorème de comparaison p-adique", qui avait été conjecturé par Jean-Marc Fontaine et d'autres, était un problème remarquablement difficile consistant à relier p-adiquement deux théories cohomologiques différentes des variétés algébriques : la cohomologie étale et la cohomologie de de Rham.
+Pour une variété lisse et propre $X$ sur une extension finie $K/\mathbb{Q}_p$, l’isomorphisme de comparaison s’écrit
 
-Faltings a développé une méthode algébrique entièrement nouvelle appelée "Almost Mathematics" (presque mathématiques) et a complètement prouvé ce théorème de comparaison.
+$$
+H^i_{\mathrm{et}}(X_{\overline K}, \mathbb{Q}_p) \otimes_{\mathbb{Q}_p} B_{\mathrm{dR}} \cong H^i_{\mathrm{dR}}(X/K) \otimes_K B_{\mathrm{dR}}.
+$$
 
-```mermaid
-sequenceDiagram
-    participant Et as "Cohomologie étale"
-    participant Alm as "Almost Mathematics"
-    participant dR as "Cohomologie de de Rham"
-    Et->>Alm: "représentations p-adiques"
-    Alm->>dR: "Théorème de comparaison via les périodes p-adiques"
-```
+Ici, $B_{\mathrm{dR}}$ est un anneau de périodes p-adique et l’isomorphisme est compatible avec l’action galoisienne. Les hypothèses et le théorème sont présentés dans l’[article de Faltings de 1988](https://doi.org/10.1090/S0894-0347-1988-0924705-1).
 
-Grâce à cela, la compréhension des phénomènes p-adiques en géométrie arithmétique a considérablement progressé, ouvrant directement la voie à l'avant-garde des mathématiques modernes, comme la théorie des espaces perfectoides développée plus tard par Peter Scholze.
+Ce cadre de comparaison et les idées des mathématiques « presque » ont influencé les développements ultérieurs de la géométrie arithmétique, notamment la théorie des espaces perfectoïdes de Scholze.
 
-## 6. Style de recherche et impact sur les successeurs
+## 6. Parcours ultérieur et poursuite des recherches
 
-Faltings est connu pour son style mathématique d'une rigueur intransigeante et sa vision profonde. Ses articles sont très denses, la logique est minutieusement détaillée, nécessitant un niveau avancé de connaissances spécialisées et des efforts immenses pour les déchiffrer.
-
-Tout au long de son mandat de professeur à l'Université de Princeton et de directeur de l'Institut Max-Planck de mathématiques, il a encadré de nombreux jeunes mathématiciens brillants. Ses séminaires et conférences étaient réputés pour être "extrêmement exigeants", et toute déclaration inexacte ou compréhension ambiguë se heurtait immédiatement à de vives critiques. Cependant, cette sévérité était aussi le reflet de son pur respect pour la vérité mathématique et de son affection pour l'élévation de la prochaine génération en véritables chercheurs.
+Faltings est devenu professeur à l’université de Princeton en 1985, puis est rentré en Allemagne en 1994 pour rejoindre l’Institut Max-Planck de mathématiques de Bonn. Il en est devenu directeur en 1995. Nommé directeur émérite en 2023, il poursuit ses recherches en géométrie arithmétique. Voir la [biographie officielle du prix Abel](https://abelprize.no/biography/2026-abel-prize-recipient-biography-gerd-faltings).
 
 ## 7. Conclusion
 
-Le nom de [Gerd Faltings](https://kenji.blog/fr/p/faltings/) restera à jamais dans les mémoires comme celui qui a résolu la **conjecture de Mordell**. Pourtant, sa véritable grandeur ne réside pas seulement dans la résolution d'un problème difficile, mais dans la création de nouveaux paradigmes mathématiques tels que la géométrie d'Arakelov et la théorie de Hodge p-adique.
-
-Aujourd'hui encore, les théories et la philosophie qu'il a créées continuent d'inspirer immensément les mathématiciens du monde entier. Chaque fois que nous essayons de toucher l'abîme de la théorie des nombres, le chemin tracé par Faltings s'offre toujours à nous.
+Faltings a démontré la conjecture de Mordell et contribué au développement de la géométrie arithmétique et de la théorie de Hodge p-adique. Son résultat de 1983 est aujourd’hui appelé théorème de Faltings. Le prix Abel 2026 a récompensé ses contributions à la géométrie arithmétique et la résolution des conjectures de Mordell et de Lang.

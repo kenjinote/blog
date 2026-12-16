@@ -1,6 +1,6 @@
 ---
-title: "Bagaimana Lift Mengangkut Manusia dengan Aman: Mekanika dan Sistem Kendali Pembangun Kota Vertikal——Penyeimbang, Mesin Traksi, Safety Gear, AI Manajemen Grup, hingga Aerodinamika di Atas 70 km/jam"
-description: "Mengapa lift tidak pernah jatuh bebas meski semua tali kawat baja putus? Dari eksperimen nekat Elisha Otis tahun 1853, hukum gesekan Euler, governor sentrifugal, rem baji progresif, dispatching berbasis AI, hingga kontrol tekanan udara kabin di atas 70 km/jam: bedah tuntas rekayasa mekanik pencakar langit."
+title: "Keselamatan dan Cara Kerja Lift: Traksi, Pengereman, Kendali Grup, dan Kecepatan Tinggi"
+description: "Dari demonstrasi perangkat keselamatan Otis pada 1854 hingga penyeimbang, proteksi kecepatan berlebih, kendali grup, serta tantangan lift berkecepatan tinggi."
 date: 2026-10-12T00:00:00+09:00
 image: "eyecatch.jpg"
 slug: "elevator-safety-engineering-traction-control-skyscraper-guide"
@@ -18,310 +18,311 @@ tags:
 math: true
 ---
 
-## Pendahuluan: Mesin yang Membebaskan Manusia ke Dimensi Vertikal
+## Pendahuluan: bagaimana lift mengelola risiko
 
-Setiap pagi, di lobi gedung perkantoran dan apartemen pencakar langit di seluruh dunia, ratusan juta orang menekan tombol panggil dan melangkah masuk tanpa ragu saat pintu terbuka. Selama beberapa puluh detik di dalam kotak logam tertutup sembari menatap layar ponsel, kita melawan gravitasi bumi dan diangkat setinggi puluhan atau ratusan meter ke angkasa.
+Lift yang digunakan sehari-hari mengandalkan gabungan fungsi mekanis, elektris, dan kendali, disertai pemeriksaan serta perawatan berkala untuk mengelola risiko. Konstruksi dan ventilasi kabin bergantung pada peralatan dan instalasinya.
 
-Dalam kehidupan modern, hampir tidak ada mesin lain yang kita percayai keselamatan fisik kita secara begitu mutlak. Nyaris tidak ada yang membayangkan lantai kabin jebol atau seluruh kawat baja penggantung putus serentak. Dalam peradaban kontemporer, lift telah diakui sebagai **"kendaraan yang tidak pernah jatuh"**.
+Sarana suspensi, rem mesin, deteksi kecepatan berlebih, rem pengaman, dan proteksi batas perjalanan memiliki fungsi yang berbeda. Tidak ada mesin yang dapat menjamin bebas dari kegagalan. Keselamatan bergantung pada desain, pemasangan, pemeriksaan, perawatan, dan aturan yang berlaku.
 
-Secara statistik, lift adalah **moda transportasi penumpang paling aman di dunia**. Mengangkut volume penumpang harian yang melampaui gabungan maskapai penerbangan dan kereta cepat, tingkat fatalitas akibat jatuh bebas mekanis praktis mendekati nol.
+Perbandingan kecelakaan lift dengan moda transportasi lain memerlukan definisi, rentang waktu, wilayah hukum, dan data paparan yang konsisten. Artikel ini tidak menyajikan peringkat atau probabilitas tanpa dasar; fokusnya adalah fungsi dan batas perangkat proteksi.
 
-Namun, jika memutar waktu 170 tahun ke belakang, alat ini dipandang sebagai sangkar gantung mematikan yang talinya bisa putus kapan saja. Ketinggian bangunan kota saat itu mentok di 5 hingga 6 lantai (batas kekuatan manusia menaiki tangga). Hambatan utama pembangunan gedung tinggi bukanlah kekurangan baja struktural, melainkan **ketiadaan teknologi untuk mengangkut manusia secara vertikal dengan aman**.
-
-Penemuan rem pengaman oleh Elisha Otis adalah pemantik yang membebaskan kota dari bentangan dua dimensi menjadi kota vertikal tiga dimensi, memungkinkan lahirnya lanskap pencakar langit di New York, Hong Kong, Tokyo, dan Dubai.
+Perangkat keselamatan membantu menjadikan lift penumpang layak digunakan, tetapi perkembangan gedung tinggi juga bergantung pada kemajuan struktur, pasokan energi, kendali, perlindungan kebakaran, dan regulasi. Bagian berikut mengulas lift traksi, penggerak berbasis gesekan, pengereman, proteksi kecepatan berlebih, kendali grup, serta tantangan operasi berkecepatan tinggi. Nilai dan konfigurasi berbeda menurut produk, gedung, dan wilayah hukum. Untuk keputusan desain atau keselamatan, rujuk dokumentasi produsen dan persyaratan setempat yang berlaku.
 
 ```mermaid
 flowchart TD
-    subgraph ElevatorStructure["Arsitektur Mekanik Dasar Lift Traksi"]
+    subgraph ElevatorStructure["Arsitektur mekanis dasar lift traksi"]
         direction TB
-        MachineRoom["Ruang Mesin / Bagian Atas Hoistway<br/>Motor Sinkron Magnet Permanen (PMSM) & Rem Elektromagnetik Normally-Closed"]
-        TractionSheave["Puli Traksi (Traction Sheave)"]
-        Governor["Governor Mekanis (Speed Governor)"]
-        
+        MachineRoom["Ruang mesin atau bagian atas hoistway<br/>Motor sinkron magnet permanen (PMSM) dan rem"]
+        TractionSheave["Puli traksi"]
+        Governor["Governor (jika terpasang)"]
         MachineRoom --> TractionSheave
         MachineRoom -.-> Governor
-        
-        TractionSheave -->|Tali Traksi Utama (Kumpulan Kawat Baja Berkekuatan Tinggi)| Car["Kereta Lift (Car)<br/>Rangka kabin, ruang penumpang, penggerak pintu & sensor beban"]
-        TractionSheave -->|Sisi Sebelah Tali Traksi| CWT["Beban Penyeimbang (Counterweight)<br/>Bobot kosong kabin ＋ 45% kapasitas beban nominal"]
-        
-        Governor -.->|Tali Kawat Baja Governor| SafetyGear["Rem Pengaman (Safety Gear)<br/>Mekanisme baji penjepit rel pemandu"]
+        TractionSheave -->|Sarana suspensi (konfigurasi bervariasi)| Car["Rangka dan kabin penumpang<br/>Penggerak pintu"]
+        TractionSheave -->|Sisi penyeimbang| CWT["Rangka penyeimbang<br/>Massa kabin ditambah sebagian beban nominal sesuai desain"]
+        Governor -.->|Kabel atau mekanisme governor| SafetyGear["Rem pengaman<br/>Pengereman pada rel pemandu"]
         SafetyGear -.-> Car
-        
-        GuideRail["Rel Pemandu Vertikal (Baja Profil T Presisi)"]
+        GuideRail["Rel pemandu"]
         Car --- GuideRail
         CWT --- GuideRail
-        
-        Buffer["Peredam Pit Dasar (Buffer Hidrolik Oli)"]
-        Car -.->|Proteksi overshoot batas bawah| Buffer
-        CWT -.->|Proteksi overshoot batas bawah| Buffer
+        Buffer["Buffer dasar pit"]
+        Car -.->|Jarak bebas batas bawah| Buffer
+        CWT -.->|Jarak bebas batas bawah| Buffer
     end
-    
-    style MachineRoom fill:#e1f5fe,stroke:#0288d1,stroke-width:2px
-    style SafetyGear fill:#ffebee,stroke:#b71c1c,stroke-width:2px
-    style CWT fill:#fff3e0,stroke:#e65100,stroke-width:2px
 ```
 
 ---
 
-## Bab 1: Titik Balik Sejarah – Eksperimen Mempertaruhkan Nyawa Elisha Otis
+## Bab 1: perangkat keselamatan Elisha Otis dan sejarah lift
 
-Sejarah alat angkat vertikal bermula dari Archimedes pada abad ke-3 SM. Di era Revolusi Industri, tambang batu bara memanfaatkan derek uap dengan tali rami atau rantai besi kasar. Namun jika tali putus, lantai muatan terjun bebas dengan percepatan gravitasi $g$, menewaskan siapa pun di atasnya.
+### 1.1 Demonstrasi 1854 di Crystal Palace
 
-### 1.1 New York World's Fair 1853
+Elisha Graves Otis merancang perangkat yang dimaksudkan untuk menghentikan platform angkat pada rel pemandunya jika tali pengerek gagal. Catatan Library of Congress dan Smithsonian menempatkan demonstrasi publik Otis pada pameran Crystal Palace di New York tahun 1854 ([Library of Congress](https://www.loc.gov/item/today-in-history/september-20/), [National Academies](https://www.nationalacademies.org/read/24906/chapter/19)). Pameran tersebut pertama kali dibuka pada 1853; tahun pembukaan itu perlu dibedakan dari tahun demonstrasi.
 
-Sosok yang memutus kutukan mematikan ini adalah penemu asal Amerika, **Elisha Graves Otis**.
+Kisah demonstrasi menyebut Otis berdiri di atas platform dan meminta tali pengereknya dipotong. Perangkat awalnya menggunakan perubahan tegangan tali untuk mengaktifkan mekanisme. Desain dan kondisi kerjanya berbeda dari governor dan rem pengaman modern.
 
-Pada tahun 1853 di Crystal Palace New York, Otis mendirikan rangka panduan vertikal setinggi 12 meter. Mengenakan jas berekor dan topi tinggi, Otis sendiri berdiri di atas platform kayu tersebut.
+### 1.2 Cara kerja perangkat keselamatan awal
 
-Mesin uap mengangkat platform ke langit-langit kubah di hadapan ribuan penonton yang menahan napas. Di titik puncak, Otis memberi aba-aba kepada asistennya:
+Menurut National Academies, perangkat awal Otis menggunakan pegas daun yang ditekuk oleh tegangan tali pengerek. Ketika tegangan hilang, pegas kembali ke bentuk semula dan sepatu pada kedua ujungnya mengait ke takik pada rel pemandu. Mekanisme historis ini dirancang untuk platform angkat pada masanya, bukan gambaran semua sistem proteksi lift modern.
 
-**"Potong talinya!"**
+Lift modern menggabungkan perangkat dengan fungsi yang berbeda, seperti rem mesin, deteksi kecepatan berlebih, sirkuit keselamatan, rem pengaman, dan proteksi batas perjalanan. Susunan serta interaksinya bergantung pada produk dan aturan yang berlaku.
 
-Dengan ayunan kapak, asisten memutus satu-satunya tali penggantung tebal. Jeritan panik terdengar dari penonton. Namun alih-alih hancur menghantam lantai, platform hanya melorot beberapa inci dan **berhenti mendadak di udara dengan dentang logam yang nyaring**.
+## Bab 2: mekanika lift traksi
 
-Otis membuka topinya dan berseru tenang kepada kerumunan yang terperangah:
-> **"All safe, gentlemen, all safe!" (Semuanya aman, hadirin!)**
+Traksi banyak digunakan pada lift penumpang, terutama di gedung tinggi, meskipun sistem dan penerapannya beragam. Pada lift traksi, motor menggerakkan kabin dan penyeimbang melalui sarana suspensi yang melewati puli traksi. Penyeimbang mengurangi selisih beban gravitasi, tetapi penggerak tetap harus menangani ketidakseimbangan itu, percepatan, gesekan, dan beban sistem lainnya.
 
-```mermaid
-flowchart TD
-    subgraph OtisSafetySystem["Mekanisme Rem Pengaman Elisha Otis (1853)"]
-        direction TB
-        NormalState["Operasi Normal<br/>Ketegangan tali menarik pegas daun atas melengkung ke atas"]
-        RopeBreak["Tali Putus!<br/>Tegangan tali seketika lenyap (T = 0)"]
-        SpringAction["Pelepasan Elastis Pegas Daun<br/>Pegas baja melenting lurus mendatar seketika"]
-        PawlEngage["Penyemat Pengait Keluar di Kedua Ujung<br/>Mengunci rapat pada gigi rak rel pemandu"]
-        MechanicalLock["Penguncian Mekanis Positif<br/>Energi jatuh bebas dihentikan dalam beberapa inci"]
-        
-        NormalState --> RopeBreak
-        RopeBreak --> SpringAction
-        SpringAction --> PawlEngage
-        PawlEngage --> MechanicalLock
-    end
-    
-    style RopeBreak fill:#ffebee,stroke:#b71c1c,stroke-width:2px
-    style MechanicalLock fill:#e8f5e9,stroke:#2e7d32,stroke-width:2px
-```
+### 2.1 Penyeimbang dan keseimbangan beban
 
-### 1.2 Pegas Daun dan Roda Gigi: Kelahiran Konsep Fail-Safe
+Sebagai analogi sederhana, bayangkan dua massa yang tergantung pada kedua sisi puli. Penyeimbang mengimbangi sebagian beban kabin sehingga mengurangi selisih gravitasi yang harus ditangani penggerak.
 
-Di bagian atas platform terpasang **pegas daun baja (leaf spring)** yang melengkung:
-1. **Normal**: Tarikan tali membuat pegas melengkung ke atas, menjauhkan pengait dari rel.
-2. **Putus**: Saat tegangan lenyap ($T = 0$), energi elastis pegas memaksanya lurus mendatar seketika.
-3. **Mengunci**: Pasak baja melesat ke samping dan mencengkeram rel bergigi.
+Massa penyeimbang $M_{\text{cwt}}$ tidak sama dengan massa kabin kosong $M_{\text{car}}$. Karena beban penumpang berubah-ubah, sebagian produsen memberi contoh penyeimbang berupa massa kabin ditambah sebagian beban nominal (sering kali sekitar 40–50%). Faktor keseimbangan ($\alpha$) ini bergantung pada produk dan bukan nilai universal:
 
-Hilangnya tarikan secara fisik menjadi pemicu langsung kerja rem—inilah esensi sejati dari prinsip **Fail-Safe** (aman saat gagal).
-
----
-
-## Bab 2: Mekanika Lift Traksi dan Keseimbangan Beban
-
-Pada lift traksi modern, **motor listrik tidak mengangkat seluruh bobot kabin secara langsung**.
-
-### 2.1 Keseimbangan Counterweight (Beban Penyeimbang)
-
-Sama seperti dua ember seimbang pada timba sumur, kabine terhubung dengan **beban penyeimbang (counterweight)** melalui puli traksi.
-
-Massa penyeimbang $M_{\text{cwt}}$ dirancang menyamai **bobot kabin kosong $M_{\text{car}}$ ditambah 40% hingga 50% dari kapasitas muatan nominal $Q$** (faktor overbalance $\alpha$):
-
-$$M_{\text{cwt}} = M_{\text{car}} + \alpha \cdot Q \quad (\alpha \approx 0{,}40 \sim 0{,}50)$$
+$$M_{\text{cwt}} = M_{\text{car}} + \alpha \cdot Q \quad (\alpha \approx 0.40 \sim 0.50)$$
 
 ```
-[Kondisi Keseimbangan Beban Lift Traksi]
-1. Kabin Kosong (Beban 0%):
-   [Kabin: Mcar] < [Penyeimbang: Mcar + 0,45Q]  ==> Penyeimbang lebih berat (Motor regenerasi listrik saat naik)
-2. Keseimbangan Desain (Beban 45%):
-   [Kabin: Mcar + 0,45Q] == [Penyeimbang: Mcar + 0,45Q]  ==> Keseimbangan sempurna (Beban angkat motor nyaris nol!)
-3. Kabin Penuh (Beban 100%):
-   [Kabin: Mcar + Q] > [Penyeimbang: Mcar + 0,45Q]  ==> Kabin lebih berat (Motor regenerasi listrik saat turun)
+[Contoh sederhana keseimbangan beban pada sistem traksi]
+1. Kabin kosong: penyeimbang dapat lebih berat.
+2. Beban keseimbangan desain: massa kabin dan penyeimbang dapat sama dalam contoh sederhana ini.
+3. Kabin terisi penuh: kabin dapat lebih berat.
 ```
 
-Motor hanya perlu mengatasi selisih beban penumpang, inersia saat akselerasi, dan gesekan kecil pada rel.
+Ukuran penyeimbang bergantung pada beban nominal dan desain produk. Rentang di atas adalah contoh, bukan aturan universal. Beban penggerak aktual juga bergantung pada jumlah penumpang, arah perjalanan, percepatan, massa tali, gesekan, dan peralatan bantu.
 
-### 2.2 Persamaan Gesekan Sabuk Euler
+Penyeimbang mengurangi ketidakseimbangan gravitasi antara kabin dan penyeimbang, tetapi tidak menghilangkan beban motor. Daya yang dibutuhkan bergantung pada massa, kecepatan, percepatan, efisiensi, dan gesekan instalasi.
 
-Tali baja bertumpu pada alur puli traksi. Batas gesekan tanpa slip mengikuti rumus Euler:
+Bergantung pada beban dan arah perjalanan, penggerak dapat beroperasi secara regeneratif. Energi yang dipulihkan dapat digunakan di dalam instalasi atau dikembalikan melalui peralatan konversi daya. Ketersediaan dan dampak regenerasi bergantung pada peralatan dan sistem kelistrikan gedung.
+
+### 2.2 Persamaan gesekan Euler dan puli traksi
+
+Tali suspensi baja pada lift tidak dibaut ke puli penggerak; tali bertumpu pada alur di tepi puli. Gesekan antara tali dan puli meneruskan gerak tanpa selip pada kondisi operasi yang ditentukan.
+
+Hubungan ini dijelaskan oleh **persamaan gesekan sabuk Euler**, yang juga disebut persamaan capstan. Untuk tali yang melilit puli dengan sudut kontak $\theta$ (dalam radian), batas ideal rasio tegangan sisi kencang ($T_1$) terhadap sisi kendur ($T_2$) sebelum mulai selip adalah:
 
 $$\frac{T_1}{T_2} \le e^{\mu' \theta}$$
 
-Di mana $\mu'$ adalah **koefisien gesekan ekuivalen**, yang dilipatgandakan oleh alur undercut atau alur V:
+Di sini, $e$ adalah basis logaritma natural (sekitar 2,718), $\theta$ adalah sudut lilit, dan $\mu'$ adalah **koefisien gesekan semu atau efektif** yang memperhitungkan bentuk alur. Gesekan bergantung pada bahan permukaan, pelumasan, kondisi, dan geometri kontak; karena itu satu koefisien tidak berlaku untuk semua lift. Alur puli dirancang dengan mempertimbangkan traksi dan keausan.
 
-$$\mu' = \mu \cdot \frac{4 \left(\cos\frac{\gamma}{2} - \sin\frac{\beta}{2}\right)}{\pi - \beta - \sin\beta + \sin\gamma}$$
+```
+[Contoh profil alur puli]
+1. Alur membulat: tali bertumpu pada profil lengkung; kontak dan keausan bergantung pada bahan serta desain.
+2. Alur undercut: bagian dasar dibuat lebih dalam agar tali menyentuh sisi-sisinya.
+3. Alur V: efek baji bergantung pada geometri kontak dan desain.
+```
 
-Efek baji meningkatkan $\mu'$ menjadi $0{,}40 \sim 0{,}60$ (dibandingkan $0{,}10$ pada permukaan rata), menjamin cengkeraman mutlak tanpa selip saat pengereman darurat.
+Bentuk alur memengaruhi traksi, tetapi koefisien efektif dan batas rasio tegangan bergantung pada alur, tali atau sabuk, keausan, kontaminasi, sudut lilit, dan kondisi operasi. Nilai yang diizinkan harus mengikuti desain, sertifikasi, dan spesifikasi produsen. Persamaan ideal di atas saja tidak dapat memastikan instalasi bebas selip saat pengereman darurat.
 
-### 2.3 Rangkaian Tali Baja Paralel dan Faktor Keamanan Tinggi
+### 2.3 Sarana suspensi dan faktor keselamatan
 
-Lift menggunakan **3 hingga 10 atau lebih tali kawat baja paralel** dengan faktor keamanan **10 hingga 12**. Jika 9 dari 10 tali putus bersamaan, 1 tali tersisa sanggup menahan kabin yang penuh sesak.
+Lift penumpang menggunakan beberapa tali baja atau sarana suspensi lain yang disetujui, dipilih berdasarkan peralatan, beban, kecepatan, susunan, dan aturan yang berlaku. Jumlah tali tidak universal.
+
+Faktor keselamatan tali suspensi didefinisikan untuk kondisi pembebanan tertentu. Artinya bukan satu tali yang tersisa dijamin mampu menopang kabin terisi penuh dengan aman. Jumlah dan diameter minimum, faktor keselamatan, serta aturan inspeksi berbeda menurut wilayah hukum dan desain. Perancang dan petugas perawatan perlu mengikuti aturan yang berlaku dan instruksi produsen.
+
+Beberapa elemen suspensi memberi redundansi, tetapi tidak membuat kegagalan serentak mustahil terjadi. Penyetara tegangan dan prosedur inspeksi juga berbeda antarinstalasi. Perangkat lain menangani kondisi seperti kecepatan berlebih, yang dibahas berikutnya.
 
 ---
 
-## Bab 3: Benteng Pertahanan Keselamatan Bertingkat
+## Bab 3: perangkat proteksi lift
+
+Gerak kabin setelah kegagalan suspensi bergantung pada jenis kegagalan, desain sistem, dan kondisi perangkat proteksinya. Tidak ada satu perangkat atau kombinasi yang menjamin perlindungan terhadap semua skenario kegagalan.
 
 ```mermaid
 flowchart TD
-    subgraph SafetyCascade["Urutan Pengereman Darurat Bertingkat (Fail-Safe)"]
-        direction TB
-        Normal["Operasi Normal"]
-        
-        AbnormalSpeed{"Deteksi Kecepatan Lebih<br/>(Governor Sentrifugal Murni Mekanis)"}
-        Normal -->|Percepatan Tak Terkendali / Jatuh Bebas| AbnormalSpeed
-        
-        Over115["Trip Elektrik (115% s.d. 120% Kecepatan Nominal)"]
-        AbnormalSpeed --> Over115
-        Over115 --> CutPower["Putus Rangkaian Keselamatan<br/>(Listrik motor mati & rem mekanis mengunci)"]
-        
-        BrakeSuccess{"Apakah Rem Mesin Berhasil Menghentikan Kabin?"}
-        CutPower --> BrakeSuccess
-        BrakeSuccess -->|Berhenti Normal| Stop1["Pemberhentian Aman"]
-        
-        BrakeSuccess -->|Tali Putus / Laju Berlanjut| Over140["Trip Mekanis (130% s.d. 140%)"]
-        Over140 --> GovTrip["Rahang Governor Menjepit Tali Governor"]
-        
-        GovTrip --> SafetyPull["Tuas Pengait Rem Pengaman di Bawah Kabin Tertarik"]
-        SafetyPull --> WedgeEngage["Baji Rem Pengaman Menggigit Rel Panduan"]
-        WedgeEngage --> RailClamp["Cengkeraman Gesek Hebat ke Rel Baja: Berhenti Total dalam Hitungan Meter!"]
-        RailClamp --> FinalStop["Terkunci Mekanis Mutlak Menggantung di Udara"]
+    subgraph SafetyCascade["Fungsi proteksi lift (konfigurasi bervariasi)"]
+        Normal["Operasi normal"] -->|Kondisi abnormal terdeteksi| Abnormal["Kecepatan atau kondisi tertentu terdeteksi"]
+        Abnormal --> Monitor["Perangkat pemantau mendeteksi batas yang ditentukan"]
+        Monitor --> Response["Kontrol atau sirkuit keselamatan memulai respons yang ditetapkan"]
+        Response --> Brake{"Apakah rem mesin menghentikan kabin?"}
+        Brake -->|Perlambatan normal| Stop["Berhenti terkendali"]
+        Brake -->|Kondisi proteksi lain tercapai| Governor["Governor atau perangkat lain bekerja pada kondisi yang ditetapkan"]
+        Governor --> Gear["Tali atau mekanisme mengaktifkan rem pengaman (bergantung desain)"]
+        Gear --> Rail["Rem pengaman memberi gaya pengereman pada rel"]
+        Rail --> Result["Hasil berhenti bergantung pada kecepatan, beban, dan peralatan"]
     end
-    
-    style AbnormalSpeed fill:#fff3e0,stroke:#e65100,stroke-width:2px
-    style WedgeEngage fill:#ffebee,stroke:#b71c1c,stroke-width:2px
-    style FinalStop fill:#e8f5e9,stroke:#2e7d32,stroke-width:2px
 ```
 
-1. **Rem Elektromagnetik Pegas**: Selalu mencengkeram poros secara mekanis. Listrik hanya berfungsi membuka rem; saat listrik padam, rem menutup otomatis.
-2. **Governor Sentrifugal**: Perangkat mekanis independen yang memutus listrik pada 115% dan mengunci tali pada 130–140%.
-3. **Safety Gear Progresif**: Baji baja menjepit rel panduan dengan pegas piringan, membatasi deselerasi pada rentang aman **$0{,}2g \sim 1{,}0g$**, menghentikan kabin tanpa mencederai penumpang:
+### 3.1 Rem mesin dan perilaku saat listrik padam
 
-$$M \cdot a_{\text{stop}} = F_{\text{friction}} - M g \implies a_{\text{stop}} = \frac{F_{\text{friction}}}{M} - g$$
+Rem mekanis pada mesin membantu menghentikan dan menahan kabin. Banyak desain menggunakan pegas untuk memberi gaya pengereman dan listrik untuk melepas rem, tetapi susunan, kendali, dan kondisi operasinya bergantung pada produk dan aturan.
 
-4. **Buffer Pit Dasar**: Piston hidrolik oli yang meredam sisa energi kinetik benturan:
+Rem yang bekerja saat listrik padam adalah salah satu pendekatan desain yang mengarah ke kondisi aman ketika terjadi kegagalan. Ini tidak berarti rem saja mampu menangani setiap gangguan, beban, atau kecepatan. Jarak henti dan kemampuan menahan bergantung pada desain peralatan, beban, dan kondisi perawatan.
+
+### 3.2 Governor dan deteksi kecepatan berlebih
+
+Governor memantau kecepatan kabin dan mengaktifkan sirkuit keselamatan atau rem pengaman ketika kondisi kecepatan berlebih yang ditentukan tercapai. Beberapa governor mekanis memakai tali atau mekanisme khusus yang terhubung dengan kabin.
+
+Metode deteksi, kecepatan trip, dan urutan berhenti berbeda menurut peralatan dan aturan yang berlaku. Mekanisme sentrifugal mekanis dapat dipadukan dengan deteksi kecepatan berlebih elektris. Governor tidak mencegah setiap skenario jatuh atau kegagalan secara mandiri; perangkat ini bekerja bersama rem dan proteksi lain.
+
+### 3.3 Rem pengaman
+
+Ketika governor mendeteksi kecepatan berlebih yang ditentukan, tali atau mekanismenya dapat mengaktifkan rem pengaman pada kabin. Rem ini memberi gaya pengereman ke rel pemandu untuk memperlambat dan menghentikan kabin.
+
+Jenis rem pengaman memiliki karakteristik kecepatan operasi dan perlambatan yang berbeda. Nama, batas kecepatan, dan kondisi pengujian bergantung pada aturan, wilayah hukum, dan produk. Pemilihan serta inspeksi harus mengikuti spesifikasi peralatan tersertifikasi dan persyaratan yang berlaku.
+
+Kinerja berhenti dievaluasi dalam pengujian keselamatan tertentu, tetapi perangkat ini tidak menjamin penumpang bebas cedera. Jarak henti dan dampaknya pada penumpang bergantung pada kecepatan, beban, peralatan, dan kondisi perawatan.
+
+### 3.4 Buffer dasar pit
+
+Buffer pit disediakan untuk kondisi overtravel tertentu ketika kabin atau penyeimbang mencapai bagian bawah hoistway. Ini adalah perangkat proteksi batas perjalanan, bukan rem untuk berhenti normal atau jaminan bebas cedera. Tersedia desain pegas dan oli; pemilihannya bergantung pada peralatan, kecepatan nominal, instalasi, dan aturan yang berlaku.
+
+Dalam neraca energi sederhana untuk buffer hidrolik, kerja yang diserap sepanjang langkah $S$ dapat ditulis:
 
 $$E_k = \frac{1}{2} M v^2 = \int_0^S F_{\text{hydraulic}}(x) \, dx$$
 
+Buffer menyerap energi sepanjang langkah yang ditentukan dalam kondisi uji tertentu. Keberadaannya tidak menjamin berhenti tanpa cedera; hasilnya bergantung pada kecepatan dan beban kabin, peralatan, serta instalasi.
+
 ---
 
-## Bab 4: Evolusi Otak Lift – Menuju AI Destination Dispatch
+## Bab 4: kendali grup dan pemilihan tujuan
+
+Di gedung dengan beberapa lift, kendali grup membagikan panggilan ke kabin-kabin yang tersedia. Algoritma dan metode optimasinya berbeda menurut sistem.
 
 ```mermaid
 flowchart LR
-    subgraph ControlEvolution["Evolusi Sistem Kendali Grup Lift"]
-        direction LR
-        Gen1["Gen 1 (1900-1950)<br/>Operator Manual<br/>Tuas Kendali Kabin"]
-        Gen2["Gen 2 (1960-1970)<br/>Logika Relai<br/>Zonasi Statis"]
-        Gen3["Gen 3 (1980-1990)<br/>Mikroprosesor<br/>Logika Fuzzy & Jaringan Saraf"]
-        Gen4["Gen 4 (Tahun 2000-an)<br/>Pemesanan Lantai Tujuan<br/>(Destination Dispatch)"]
-        Gen5["Gen 5 (AI Modern)<br/>Digital Twins & Deep RL<br/>Perutean Prediktif Dinamis"]
-        
-        Gen1 --> Gen2
-        Gen2 --> Gen3
-        Gen3 --> Gen4
-        Gen4 --> Gen5
+    subgraph ControlEvolution["Gambaran umum perkembangan kendali grup lift"]
+        Gen1["Sistem awal<br/>Operator dan tombol kabin"] --> Gen2["Logika relai<br/>Sebagian memakai zona tetap"]
+        Gen2 --> Gen3["Kendali berbasis mikroprosesor"]
+        Gen3 --> Gen4["Sistem input tujuan"]
+        Gen4 --> Gen5["Sistem terkini<br/>Kendali grup sesuai produk"]
     end
-    
-    style Gen4 fill:#e1f5fe,stroke:#0288d1,stroke-width:2px
-    style Gen5 fill:#e8f5e9,stroke:#2e7d32,stroke-width:2px
 ```
 
-Sistem **Destination Dispatch** mengelompokkan penumpang berdasarkan lantai tujuan serupa sejak dari gerbang lobi, memangkas jumlah perhentian dan meningkatkan kapasitas angkut puncak sebesar 30% hingga 50%.
+### 4.1 Contoh fungsi evaluasi untuk kendali grup
+
+Pada gedung dengan beberapa kabin, panggilan dari lantai yang berbeda harus dibagikan. Penugasan yang sesuai bergantung pada posisi kabin saat ini, pola lalu lintas penumpang, dan tujuan sistem.
+
+Penugasan sederhana ke kabin terdekat dapat membuat beberapa kabin berkumpul di satu area pada pola lalu lintas tertentu. Dampak dan cara menguranginya bergantung pada gedung dan kontrolernya.
+
+Fungsi biaya multiobjektif sederhana berikut memberi contoh cara mempertimbangkan penugasan:
+
+$$J(k) = w_1 T_{\text{wait}}(k) + w_2 T_{\text{ride}}(k) + w_3 P_{\text{long}}(k) + w_4 E_{\text{energy}}(k), \qquad k^* = \arg\min_k J(k)$$
+
+Keterangan:
+- $T_{\text{wait}}(k)$: perkiraan waktu tunggu jika kabin $k$ ditugaskan
+- $T_{\text{ride}}(k)$: tambahan waktu perjalanan bagi penumpang yang sudah berada di kabin $k$
+- $P_{\text{long}}(k)$: suku contoh untuk menggambarkan risiko waktu tunggu panjang
+- $E_{\text{energy}}(k)$: energi yang terkait dengan perjalanan
+- $w_1, w_2, w_3, w_4$: koefisien bobot yang dapat mencerminkan tujuan operasi dan kondisi lalu lintas
+
+Fungsi ini hanya contoh skematis yang mempertimbangkan waktu tunggu, waktu perjalanan, risiko antrean panjang, dan energi. Fungsi tujuan, bobot, dan algoritma optimasi sebenarnya berbeda menurut produsen, instalasi, dan kondisi lalu lintas; penggunaan metode AI tertentu tidak dapat diasumsikan.
+
+### 4.2 Sistem input tujuan
+
+Sebagian gedung menggunakan sistem input tujuan. Penumpang memasukkan lantai tujuan sebelum naik, lalu pengendali dapat menugaskan penumpang dengan tujuan yang sama atau berdekatan ke kabin yang sama.
+
+Dengan demikian, pengendali menerima informasi tujuan lebih awal dibanding sistem konvensional yang meminta penumpang memilih lantai setelah naik. Dampaknya pada waktu tunggu, waktu perjalanan, dan kapasitas angkut bergantung pada tinggi gedung, permintaan, jumlah kabin, konfigurasi sistem, dan metode perbandingan. Tidak ada persentase peningkatan universal yang dapat disimpulkan.
 
 ```mermaid
 flowchart TD
-    subgraph DestinationDispatch["Logika Pengelompokan Penumpang Destination Dispatch"]
-        direction TB
-        PassengerArrival["Penumpang tap kartu / pilih lantai 42 di kios lobi"]
-        TerminalDispatch["AI Pusat menghitung penugasan optimal"]
-        ScreenDisplay["Layar menampilkan: 'Silakan menuju Lift C'"]
-        
-        Grouping["Pengelompokan zona lantai berdekatan<br/>(Lift A: 10-15 | Lift B: 20-30 | Lift C: 40-50)"]
-        
-        PassengerArrival --> TerminalDispatch
-        TerminalDispatch --> ScreenDisplay
-        TerminalDispatch --> Grouping
-        
-        Boarding["Tidak ada tombol lantai di dalam kabin<br/>Perhentian perantara berkurang separuh"]
-        Grouping --> Boarding
-        
-        ResultBenefit["Manfaat:<br/>+30% hingga +50% kapasitas angkut jam sibuk<br/>Waktu tempuh 20% hingga 30% lebih cepat"]
-        Boarding --> ResultBenefit
-    end
-    
-    style TerminalDispatch fill:#e1f5fe,stroke:#0288d1,stroke-width:2px
-    style ResultBenefit fill:#e8f5e9,stroke:#2e7d32,stroke-width:2px
+    Passenger["Penumpang memasukkan tujuan"] --> Controller["Pengendali mempertimbangkan panggilan dan status kabin"]
+    Controller --> Assignment["Sistem menetapkan kabin"]
+    Assignment --> Board["Penumpang naik ke kabin yang ditetapkan"]
+    Board --> Outcome["Jumlah berhenti dan waktu tunggu bergantung pada sistem serta lalu lintas"]
 ```
 
 ---
 
-## Bab 5: Menembus Batas Kecepatan 70 km/jam
+## Bab 5: tantangan teknis lift berkecepatan tinggi
 
-| Gedung (Kota) | Tahun | Kecepatan Nominal | km/jam | Tinggi Tempuh |
+Instalasi lift berkecepatan tinggi perlu memperhitungkan kecepatan, kapasitas angkut, kenyamanan, konfigurasi peralatan, dan kondisi operasi.
+
+| Gedung (kota) | Tahun selesai | Kecepatan nominal maksimum | Kecepatan (km/jam) | Jarak tempuh vertikal |
 | :--- | :--- | :--- | :--- | :--- |
-| **Sunshine 60 (Tokyo)** | 1978 | 600 m/mnt | 36,0 km/jam | ~240 m |
-| **Yokohama Landmark Tower** | 1993 | 750 m/mnt | 45,0 km/jam | ~290 m |
-| **Taipei 101 (Taipei)** | 2004 | 1.010 m/mnt | 60,6 km/jam | ~382 m |
-| **Shanghai Tower (Shanghai)** | 2016 | 1.230 m/mnt | 73,8 km/jam | ~578 m |
-| **Guangzhou CTF Finance Centre** | 2019 | 1.260 m/mnt | **75,6 km/jam** | ~500 m |
+| **Sunshine 60 (Tokyo)** | 1978 | 600 m/menit | 36,0 km/jam | Sekitar 240 m |
+| **Yokohama Landmark Tower (Yokohama)** | 1993 | 750 m/menit | 45,0 km/jam | Sekitar 290 m |
+| **Taipei 101 (Taipei)** | 2004 | 1.010 m/menit | 60,6 km/jam | Sekitar 382 m |
+| **Shanghai Tower (Shanghai)** | 2016 | 1.230 m/menit | 73,8 km/jam | Sekitar 578 m |
+| **Guangzhou CTF Finance Centre (Guangzhou)** | 2019 | 1.260 m/menit | 75,6 km/jam | Sekitar 500 m |
 
-Efek piston udara pada kecepatan 75 km/jam diredam melalui fairing aerodinamis kerucut yang memangkas hambatan udara $F_{\text{aero}} \propto v^2$.
+Tabel ini memuat contoh instalasi pada gedung dan kondisi yang berbeda. Pada 2019, Hitachi melaporkan bahwa lift yang dipasang di Guangzhou CTF Finance Centre memiliki kecepatan nominal 1.260 meter per menit (21 m/s atau 75,6 km/jam). Nilai ini berlaku untuk instalasi tertentu, bukan kecepatan operasi umum atau klaim rekor dunia terkini ([Hitachi](https://www.hitachi.com/en/press/articles/2019/09/0927/)).
+
+### 5.1 Efek piston dan hambatan aerodinamis
+
+Saat kabin bergerak cepat di dalam hoistway, udara di antara kabin dan dinding terdorong. Perubahan tekanan dan hambatan aerodinamis yang terjadi bergantung pada bentuk kabin dan hoistway, ventilasi, serta kecepatan. Fenomena ini juga disebut **efek piston**.
+
+Bentuk sederhana untuk menyatakan gaya hambat aerodinamis adalah:
+
+$$F_{\text{aero}} = \frac{1}{2} C_d \cdot \rho_{\text{air}} \cdot A_{\text{frontal}} \cdot v^2$$
+
+Lift berkecepatan tinggi mengelola hambatan udara, kebisingan, dan getaran melalui desain kabin dan hoistway, ventilasi atau kendali tekanan, serta sistem pemandu. Tindakan khusus, termasuk penggunaan fairing, berbeda menurut produk; tidak semua lift cepat memakai susunan yang sama.
 
 ```mermaid
 flowchart TD
-    subgraph UltraHighSpeed["Teknologi Lift Super Cepat (>70 km/jam)"]
-        direction TB
-        subgraph AeroAcoustic["Aerodinamika & Kontrol Tekanan"]
-            UpperFairing["Fairing Kerucut Aerodinamis Atas"]
-            Cabin["Kabin Kedap Tekanan Ganda"]
-            AtmoPump["Blower Pengatur Tekanan Udara Aktif<br/>(Menjaga laju dp/dt di bawah batas sakit telinga)"]
-            LowerFairing["Fairing Pengarah Udara Bawah"]
-        end
-        
-        subgraph VibrationControl["Peredam Getaran Aktif"]
-            AccelSensor["Sensor Akselerometer Triaksial Presisi"]
-            Controller["Pengendali DSP Active Guide Roller"]
-            Actuator["Aktuator Elektromagnetik Linier<br/>(Meniadakan guncangan lateral seketika)"]
-        end
-        
-        AeroAcoustic --- VibrationControl
+    subgraph HighSpeed["Pertimbangan desain lift cepat (bergantung produk)"]
+        Aero["Aerodinamika dan pengelolaan tekanan"]
+        Shape["Bentuk kabin dan hoistway"]
+        Vent["Ventilasi dan aliran udara"]
+        Pressure["Kendali tekanan (jika tersedia)"]
+        Vibration["Pengelolaan getaran"]
+        Guide["Sistem pemandu atau roller (bergantung desain)"]
+        Aero --- Shape
+        Aero --- Vent
+        Aero --- Pressure
+        Vibration --- Guide
     end
-    
-    style UpperFairing fill:#e1f5fe,stroke:#0288d1,stroke-width:2px
-    style AtmoPump fill:#fff3e0,stroke:#e65100,stroke-width:2px
-    style Actuator fill:#e8f5e9,stroke:#2e7d32,stroke-width:2px
 ```
 
-Sistem kontrol tekanan kabin membatasi perubahan tekanan di bawah **1,5 hPa/detik** agar telinga penumpang tidak sakit, sementara roller pemandu aktif berbasis elektromagnetik meredam getaran hingga koin yang ditaruh berdiri tetap seimbang sepanjang perjalanan.
+### 5.2 Mengelola perubahan tekanan selama perjalanan cepat
+
+Di gedung tinggi, perjalanan vertikal cepat dapat menimbulkan perbedaan tekanan antara kabin dan sekitarnya yang mungkin menyebabkan rasa tidak nyaman pada telinga. Besarnya perbedaan bergantung pada ketinggian, waktu perjalanan, ventilasi kabin, dan kerapatan kabin.
+
+Sebagian lift cepat menggunakan kabin yang lebih rapat atau kendali tekanan untuk mengurangi ketidaknyamanan. Desain dan rentang kendalinya bergantung pada produk dan tidak menjamin gejala akan hilang sepenuhnya. Kepekaan terhadap perubahan tekanan juga berbeda pada setiap orang.
+
+### 5.3 Mengurangi getaran
+
+Pada kecepatan tinggi, kondisi rel, aliran udara di hoistway, dan struktur kabin dapat memengaruhi kenyamanan.
+
+Sebagian lift cepat menggunakan sistem pemandu atau roller aktif untuk mengurangi getaran. Hasilnya bergantung pada keselarasan rel, aliran udara, struktur kabin, kecepatan, dan penyetelan. Anekdot seperti koin yang tetap berdiri tidak boleh dianggap sebagai jaminan kinerja umum.
 
 ---
 
-## Bab 6: Masa Depan – Lift Linier MULTI dan Lift Luar Angkasa
+## Bab 6: perkembangan saat ini dan konsep masa depan
 
-Sistem **MULTI** meniadakan kabel traksi dan mengadopsi motor linier sehingga beberapa kabin dapat meluncur berputar dalam satu poros jalur tertutup.
+Selain lift konvensional berbasis tali, konsep sistem tanpa tali dengan beberapa kabin juga dikembangkan.
+
+### 6.1 Lift tanpa ruang mesin (MRL)
+
+Pada instalasi tanpa ruang mesin (MRL), sebagian peralatan penggerak dan kendali ditempatkan di dalam atau dekat hoistway, bukan di ruang mesin terpisah. Tata letak, kapasitas, kecepatan, jarak tempuh, dan ruang bangunan yang diperlukan berbeda menurut produk dan instalasi. MRL tidak berarti semua peralatan di atap dihilangkan.
+
+### 6.2 MULTI: konsep beberapa kabin tanpa tali
+
+Pada sistem konvensional berbasis tali, operasi umumnya diatur dengan satu kabin per hoistway. MULTI adalah konsep pengembangan berbeda yang dirancang untuk mengedarkan beberapa kabin tanpa tali.
+
+TK Elevator memperkenalkan MULTI sebagai sistem tanpa tali yang memakai motor linier untuk menggerakkan beberapa kabin. Materi publik menjelaskan fasilitas pengembangan dan pengujian; konsep ini perlu dibedakan dari sistem yang telah digunakan secara luas di gedung biasa.
 
 ```mermaid
 flowchart LR
-    subgraph MultiSystem["Konsep Lift Sirkulasi Linier Tanpa Kabel (MULTI)"]
+    subgraph MultiSystem["Konsep lift sirkulasi MULTI tanpa tali"]
         direction TB
-        Shaft1["Poros Vertikal Naik<br/>(Penggerak Motor Linier)"]
-        ExchangerTop["Penukar Jalur Atas<br/>(Rel berputar 90° untuk transfer horizontal)"]
-        Shaft2["Poros Vertikal Turun<br/>(Penggerak Motor Linier)"]
-        ExchangerBottom["Penukar Jalur Bawah<br/>(Rel berputar 90° untuk transfer horizontal)"]
-        
-        Car1["Kabin #1 (Naik)"] --> Shaft1
-        Car2["Kabin #2 (Naik)"] --> Shaft1
-        Shaft1 --> ExchangerTop
-        ExchangerTop --> Shaft2
-        Car3["Kabin #3 (Turun)"] --> Shaft2
-        Car4["Kabin #4 (Turun)"] --> Shaft2
-        Shaft2 --> ExchangerBottom
-        ExchangerBottom --> Shaft1
+        Up["Hoistway vertikal naik"] --> Top["Bagian transfer atas"]
+        Top --> Down["Hoistway vertikal turun"]
+        Down --> Bottom["Bagian transfer bawah"]
+        Bottom --> Up
     end
-    
-    style Shaft1 fill:#e1f5fe,stroke:#0288d1,stroke-width:2px
-    style Shaft2 fill:#fff3e0,stroke:#e65100,stroke-width:2px
-    style ExchangerTop fill:#e8f5e9,stroke:#2e7d32,stroke-width:2px
 ```
+
+TK Elevator menjelaskan MULTI sebagai konsep sirkulasi beberapa kabin tanpa tali dengan perpindahan horizontal selain gerak vertikal. Deskripsi publik dan fasilitas uji bukan bukti penerapan komersial secara luas; diagram ini menggambarkan konsep yang diumumkan.
+
+### 6.3 Konsep lift luar angkasa
+
+Lift luar angkasa untuk Bumi masih berupa konsep penelitian yang mencakup tether dari permukaan hingga melewati orbit geostasioner, kendaraan pemanjat, serta tantangan operasional dan lingkungan. Nanotube karbon dan bahan lain telah diteliti sebagai kandidat, tetapi tether dengan kekuatan dan kualitas yang dibutuhkan belum dibuat pada panjang dan skala produksi praktis. Biaya konstruksi dan tarif pengangkutan muatan juga belum memiliki perkiraan yang mapan.
 
 ---
 
-## Kesimpulan: Martabat Rekayasa Mesin yang Menopang Peradaban
+## Kesimpulan: lift, keselamatan, dan lingkungan binaan
 
-Lift adalah mahakarya dua milenium rekayasa manusia. Tanpanya, peradaban kota vertikal tidak akan pernah terwujud. Di balik keheningan operasinya yang andal setiap hari, bersemayam martabat tertinggi dari keselamatan teknik mesin.
+Lift menggabungkan sistem mekanis, elektris, dan kendali untuk memindahkan orang dan barang di dalam gedung. Perkembangannya didukung banyak kemajuan rekayasa, termasuk suspensi yang lebih baik, penggerak traksi, rem, dan kendali otomatis.
+
+Lift mendukung pemanfaatan gedung tinggi, sementara bentuk kota juga dipengaruhi transportasi, tata guna lahan, konstruksi, energi, dan kebijakan. Operasi yang aman memerlukan desain dan pemasangan yang tepat, pemeriksaan, perawatan, serta kepatuhan terhadap persyaratan untuk setiap instalasi. Perangkat proteksi mengurangi risiko pada kondisi tertentu; perangkat itu tidak membuat kegagalan atau cedera mustahil terjadi.
+
+## Referensi
+
+- [Library of Congress: demonstrasi Otis di Crystal Palace pada Mei 1854](https://www.loc.gov/item/today-in-history/september-20/)
+- [National Academies: sejarah dan mekanisme perangkat keselamatan Otis](https://www.nationalacademies.org/read/24906/chapter/19)
+- [Smithsonian: perkembangan awal lift dan demonstrasi Otis tahun 1854](https://www.govinfo.gov/content/pkg/GOVPUB-SI-PURL-gpo20744/pdf/GOVPUB-SI-PURL-gpo20744.pdf)
+- [Otis: sistem keselamatan lift gedung tinggi](https://www.otis.com/tools-resources/high-rise-safety-systems)
+- [TK Elevator: penyeimbang](https://www.tkelevator.com/us/tools/classroom-on-demand/counterweights.html)
+- [ASME: Kode keselamatan A17.1 untuk lift dan eskalator](https://www.asme.org/codes-standards/find-codes-standards/safety-code-for-elevators-and-escalators/2022)
+- [Hitachi: kecepatan nominal lift Guangzhou CTF 1.260 m/menit](https://www.hitachi.com/en/press/articles/2019/09/0927/)
+- [Toshiba: teknologi kendali tekanan lift berkecepatan sangat tinggi](https://www.toshiba-elevator.co.jp/elv/infoeng/technology/fastest/tec02.html)
+- [TK Elevator: pengumuman sistem MULTI](https://www.tkelevator.com/global-en/newsroom/press-releases/thyssenkrupp-makes-the-future-a-reality-inauguration-of-the-worlds-first-rope-less-horizontal-vertical-elevator-system-multi-119755.html)
+- [NASA NTRS: teknologi kritis untuk sistem lift luar angkasa masa depan](https://ntrs.nasa.gov/citations/20060000015)
+- [J-STAGE: kendali grup lift dengan input tujuan sebelum naik](https://www.jstage.jst.go.jp/article/ieejeiss/124/7/124_7_1471/_article/-char/en)

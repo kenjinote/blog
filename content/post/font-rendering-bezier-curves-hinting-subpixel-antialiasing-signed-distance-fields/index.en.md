@@ -1,6 +1,6 @@
 ---
 title: "Why Tiny Text Stays Crisp and Legible: The Mathematics of Font Rendering, Bézier Curves, Hinting VMs, and Subpixel Antialiasing"
-description: "An exhaustive mathematical and systems engineering deep dive into modern font rendering: Bernstein basis polynomials, Quadratic vs. Cubic Bézier geometry, De Casteljau subdivision, non-zero winding topology, exact analytical trapezoidal coverage integration, the TrueType stack-based hinting virtual machine, ClearType 5-tap FIR subpixel filtering, gamma-correct linear alpha blending, and GPU-era Multi-Channel Signed Distance Fields (MSDF) and direct Bézier shaders."
+description: "A technical guide to small-text rendering, covering Bézier outlines, rasterization, optional TrueType hinting, LCD subpixel filtering, color compositing, SDF/MSDF, and GPU rendering trade-offs."
 slug: "font-rendering-bezier-curves-hinting-subpixel-antialiasing-signed-distance-fields"
 date: "2026-10-18T08:00:00+09:00"
 image: "eyecatch.jpg"
@@ -16,15 +16,15 @@ math: true
 draft: false
 ---
 
-Pause for a moment and imagine examining the text on your screen right now through a high-powered magnifying glass. At a standard body text size of $12\,\text{px}$ ($9\,\text{pt}$ on a conventional $96\,\text{DPI}$ desktop monitor), an entire character cell is a tiny discrete checkerboard measuring just $12$ pixels wide by $12$ pixels tall—a mere $144$ microscopic light-emitting squares in total.
+At a nominal size of $12\,\text{px}$, a renderer maps glyph outlines to a pixel grid. The glyph’s actual bounds and the grid it covers depend on its design, placement, and rendering settings; “12 px text” does not mean every glyph occupies exactly a $12 \times 12$ square.
 
-Yet inside that cramped $12 \times 12$ grid, your operating system effortlessly renders the 29-stroke Kanji ideograph `鬱` ("melancholy/dense"), the 16-stroke `薔` ("rose"), or the intricate double-story lowercase Latin serif `g` and three-stemmed `m` tens of thousands of times every second. Every vertical stem maintains crisp, uniform thickness and darkness. Adjacent horizontal bars in dense characters never fuse into an illegible black smudge, nor do thin crossbars fall between pixel centers and vanish into thin air. Diagonal strokes and delicate bowls flow smoothly without jagged stair-stepping ("jaggies").
+At small sizes, hinting and antialiasing can help preserve distinctions between strokes, but they cannot guarantee identical thickness or prevent every dropout or merge. Results depend on the typeface, pixel size, display, and renderer.
 
-From the standpoint of <strong>Information Theory</strong> and <strong>Digital Signal Processing</strong>, this everyday occurrence is nothing short of a mathematical miracle—a defiant victory over the <strong>Nyquist-Shannon Sampling Theorem</strong>. If you were to take a high-resolution master drawing of a 29-stroke character or a delicate serif typeface and naively project it onto a $12 \times 12$ discrete sampling grid, spatial frequencies exceeding the Nyquist limit ($\frac{1}{2}\,\text{cycle/pixel}$) would fold back as severe aliasing distortion, reducing the text to a blotchy, unreadable cloud of gray noise.
+Font rendering does not remove the limits of sampling. A small pixel grid cannot preserve every detail, so type design, hinting, coverage estimation, and antialiasing balance legibility against fidelity to the outline. Stroke count alone does not determine how readable a glyph will be at a given size.
 
-Behind the deceptively simple act of reading crisp small text on a screen lies half a century of computer science ingenuity: <strong>computational geometry</strong> (Bernstein polynomials and parametric splines), <strong>algebraic topology</strong> (winding numbers on oriented planar contours), <strong>compiler and virtual machine design</strong> (an executable stack-based bytecode VM embedded inside every TrueType font file), <strong>human visual psychophysics and digital filter theory</strong> (subpixel chroma multiplexing and FIR anti-fringing filters), <strong>radiometric color science</strong> (linear-light gamma-correct compositing), and <strong>massively parallel GPU shader algorithms</strong> (Multi-Channel Signed Distance Fields and direct GPU curve evaluation).
+Behind small-text rendering lie ideas from computational geometry, topology, virtual-machine design, visual perception, digital filtering, color science, and GPU graphics. Which parts of this pipeline are used depends on the font, display, operating system, and renderer.
 
-In this comprehensive treatise, we will trace the complete mathematical and algorithmic pipeline that transforms an abstract mathematical outline stored inside a `.ttf` or `.otf` file into the exact photon intensities emitted by the red, green, and blue subpixels of your display.
+This article surveys selected parts of the pipeline, from outline geometry and pixel coverage to hinting, LCD subpixel filtering, color compositing, and GPU-based representations. Implementations differ, so no single pipeline applies to every font and display.
 
 ---
 
@@ -32,27 +32,27 @@ In this comprehensive treatise, we will trace the complete mathematical and algo
 
 From the dawn of computing through the late 1980s, digital typography relied on <strong>Bitmap Fonts</strong> (such as the $16 \times 16$ Kanji ROMs inside Japanese PC-9801 machines, Apple's early Macintosh system fonts, or the X Window System's BDF format). A bitmap font represents each visual character shape—known in typography as a <strong>glyph</strong> (as distinct from an abstract Unicode character code point)—explicitly as a binary matrix $M \in \{0, 1\}^{H \times W}$. Because human pixel artists painstakingly toggled every individual dot by hand for a specific target size (e.g., $12\,\text{px}$), bitmap fonts were exceptionally crisp at their native size.
 
-However, bitmap fonts suffered from a fatal architectural flaw: <strong>Resolution Dependence</strong>.
+Bitmap fonts are designed for particular sizes and rendering conditions, so reuse at other sizes or transformations can require resampling or another bitmap: <strong>resolution dependence</strong>.
 
-1. <strong>Catastrophic Breakdown Under Affine Transformations</strong>: If a user scaled text to $1.3\times$ magnification, zoomed into a document, or rotated a headline by $15^\circ$ in a desktop publishing layout, nearest-neighbor resampling introduced grotesque stair-step artifacts, while bilinear interpolation turned crisp strokes into blurry smudges.
-2. <strong>Incompatibility Across Display and Print Media</strong>: A bitmap designed for a $72\,\text{DPI}$ CRT screen was useless on a $300\,\text{DPI}$ office laser printer or a $2400\,\text{DPI}$ commercial Linotronic typesetter. Storing separate pre-rendered bitmaps for every combination of point size, rotation angle, and device DPI would cause storage requirements to explode—especially for East Asian (CJK) typefaces containing $20,000$ to $50,000$ glyphs.
+1. <strong>Quality Changes Under Transformations</strong>: Scaling, zooming, or rotating a bitmap can introduce visible stair steps or blur, depending on the resampling method and transformation.
+2. <strong>Limited Reuse Across Display and Print Media</strong>: A bitmap prepared for one output size or device may need resampling or a separate version for another size, resolution, or transformation. Maintaining many pre-rendered variants can require more storage, especially for large CJK character sets.
 
 The paradigm shift came from abandoning "which pixels are black" and instead describing <strong>the continuous mathematical boundary (outline)</strong> of each glyph in an idealized, high-precision master coordinate space (the <strong>EM Square</strong>, typically divided into $1000 \times 1000$ or $2048 \times 2048$ integer design units, known as *funits* or *Units Per Em*).
 
 In the early 1980s, <strong>John Warnock</strong> and <strong>Chuck Geschke</strong> left Xerox PARC to found Adobe Systems, launching the <strong>PostScript</strong> page description language alongside <strong>PostScript Type 1</strong> outline fonts (1984). Type 1 fonts described glyph boundaries using <strong>Cubic Bézier Curves</strong> ($n=3$) and relied on proprietary, encrypted <strong>hinting algorithms</strong> inside Adobe's ATM (Adobe Type Manager) rasterizer to keep text legible at low screen resolutions.
 
-Unwilling to pay Adobe's steep PostScript licensing fees or cede control of operating system typography, Apple initiated a clean-room vector font project codenamed *"Royal"* in the late 1980s, subsequently cross-licensing it with Microsoft to release <strong>TrueType</strong> (`.ttf`) in 1991. TrueType made two bold engineering choices: first, it replaced cubic curves with <strong>Quadratic Bézier Curves</strong> ($n=2$) for faster scanline intersection math on 1990-era microprocessors; second, instead of hardcoding hinting heuristics inside the OS rasterizer, it turned every font file into an <strong>executable bytecode program</strong> running on a fully documented, stack-based virtual machine.
+Apple began work on an outline-font format under the codename *"Royal"* in the late 1980s and released TrueType with Microsoft in 1991. TrueType `glyf` outlines use quadratic Bézier curves and can include instructions for grid fitting. Those instructions are optional, and their execution depends on the rasterizer; a TrueType font does not necessarily contain a hinting program.
 
-Following the "Font Wars" of the early 1990s, Microsoft and Adobe joined forces in 1996 to create <strong>OpenType</strong> (`.ttf` / `.otf`, standardized as ISO/IEC 14496-22), unifying both worlds into a single SFNT table-based container format that supports either TrueType quadratic outlines (`glyf` table) or PostScript cubic outlines (`CFF` / `CFF2` Compact Font Format tables), alongside rich typographic layout tables (`GSUB` for ligatures and glyph substitution, `GPOS` for kerning and mark attachment) and variable font interpolation (`gvar` / `fvar`).
+In the late 1990s, Microsoft and Adobe developed <strong>OpenType</strong>, a font format that can contain different outline formats. OpenType fonts may use TrueType `glyf` outlines (quadratic Bézier curves) or PostScript-derived `CFF` / `CFF2` outlines (cubic Bézier curves). Other font formats also exist, and rendering or hinting behavior varies by font and software.
 
 ```mermaid
 flowchart TD
-    A["OpenType Font File (.ttf / .otf)<br/>SFNT Tables: head, cmap, GSUB/GPOS, glyf or CFF"] --> B["1. Text Shaping (HarfBuzz / DirectWrite / CoreText)<br/>Unicode Codepoints → Glyph IDs & Advance Positions"]
-    B --> C["2. Outline Extraction & Affine Scaling<br/>Transform Master EM Units (2048 upem) to Target PPEM Grid"]
-    C --> D["3. Grid-Fitting / Hinting Execution<br/>TrueType Bytecode VM (fpgm, prep, cvt) or FreeType Autohinter<br/>Snap Stem Control Points to Integer Pixel Boundaries"]
-    D --> E["4. Curve Flattening & Scanline Topology<br/>De Casteljau / Wang's Formula + Non-Zero Winding Rule"]
-    E --> F["5. Analytical Trapezoidal Area Integration & Subpixel Filtering<br/>3x Horizontal Supersampling + 5-Tap FIR Low-Pass Filter"]
-    F --> G["6. Gamma-Correct Linear-Light Alpha Compositing<br/>sRGB to Linear Luminance Blending → Display Framebuffer"]
+    A["OpenType font file<br/>(.ttf or .otf)"] --> B["① Text shaping<br/>Unicode → glyph IDs<br/>and positions"]
+    B --> C["② Outline extraction<br/>and scaling<br/>EM units → pixel grid"]
+    C --> D["③ Optional hinting<br/>Font/renderer dependent"]
+    D --> E["④ Rasterize curves<br/>Approximation + fill rule"]
+    E --> F["⑤ Pixel coverage<br/>Grayscale or optional LCD"]
+    F --> G["⑥ Color compositing<br/>Color-managed output"]
 ```
 
 ---
@@ -61,10 +61,7 @@ flowchart TD
 
 ### Why Not Power-Basis Polynomials?
 
-When tasked with representing smooth curves in a computer, a mathematician's first instinct might be an explicit polynomial in the standard power basis (monomial basis), $y = a_3 x^3 + a_2 x^2 + a_1 x + a_0$. For typography and geometric modeling, however, the power basis is a disaster:
-- <strong>Singularity at Vertical Tangents</strong>: A function $y(x)$ cannot represent vertical lines or vertical curve tangents ($dx/dt = 0$, slope $\to \infty$).
-- <strong>Numerical Instability & Lack of Affine Invariance</strong>: Rotating a glyph by $30^\circ$ or shearing it for faux-italic style requires recomputing all polynomial coefficients from scratch, amplifying floating-point or fixed-point rounding errors.
-- <strong>Zero Geometric Intuition</strong>: Tweaking $a_2$ from $0.41$ to $0.43$ gives a typeface designer no predictable visual control over the curve's shape.
+An explicit function $y=f(x)$ cannot represent a vertical tangent, whereas a parametric polynomial curve can. Bézier curves are one parametric polynomial representation. Their Bernstein-basis control points provide useful geometric properties, including the convex-hull property and convenient subdivision, and give designers intuitive shape controls. The power and Bernstein bases can represent the same polynomial in different forms; their numerical conditioning and ease of manipulation depend on the operation. The power basis is not inherently incompatible with affine transformations.
 
 The solution was independently discovered by two French automotive engineers seeking a mathematically rigorous way to sculpt car body panels: <strong>Paul de Casteljau</strong> at Citroën (1959) and <strong>Pierre Bézier</strong> at Renault (1962). Their breakthrough was to express a parametric curve $\mathbf{B}_n(t) = (x(t), y(t))^T$ as a weighted average of $n+1$ geometric <strong>Control Points</strong> $\mathbf{P}_0, \mathbf{P}_1, \dots, \mathbf{P}_n \in \mathbb{R}^2$, using the <strong>Bernstein Basis Polynomials</strong> $B_{i,n}(t)$ of degree $n$:
 
@@ -82,7 +79,7 @@ Why do Bernstein polynomials make Bézier curves the undisputed gold standard fo
    For every $t \in [0, 1]$, both $t \ge 0$ and $(1-t) \ge 0$, ensuring that every basis weight is strictly non-negative: $B_{i,n}(t) \ge 0$. Furthermore, by the <strong>Binomial Theorem</strong>, the sum of all basis functions is identically equal to $1$ everywhere on $[0, 1]$:
    $$\sum_{i=0}^{n} B_{i,n}(t) = \sum_{i=0}^{n} \binom{n}{i} (1 - t)^{n - i} t^i = \bigl((1 - t) + t\bigr)^n = 1^n = 1$$
    In linear algebra, a linear combination with non-negative weights that sum to $1$ is a <strong>Convex Combination</strong>. Geometrically, this proves that <strong>for all $t \in [0, 1]$, the curve $\mathbf{B}_n(t)$ is guaranteed to lie entirely inside the Convex Hull of its control points $\{\mathbf{P}_0, \dots, \mathbf{P}_n\}$</strong>!
-   For a font rasterizer, this property is priceless: without evaluating a single point on the curve, the engine can compute the axis-aligned bounding box (AABB) simply by taking $\bigl[\min_i x_i, \max_i x_i\bigr] \times \bigl[\min_i y_i, \max_i y_i\bigr]$ of the control points in $O(1)$ time, instantly culling curves that do not intersect the current scanline or pixel band.
+   A rasterizer can use bounds derived from the control points to reject curves that cannot intersect a scanline before evaluating them. The cost of checking those bounds depends on the number of control points (the curve degree); low-degree curves used by fonts keep this work small.
 
 2. <strong>Affine Invariance</strong>:
    Let $\Phi(\mathbf{x}) = A\mathbf{x} + \mathbf{b}$ be any arbitrary 2D affine transformation (scaling, rotation, shearing/obliquing, or translation), where $A \in \mathbb{R}^{2 \times 2}$ and $\mathbf{b} \in \mathbb{R}^2$. Because $\sum_{i=0}^n B_{i,n}(t) = 1$, applying $\Phi$ to every point on the curve is algebraically identical to applying $\Phi$ only to the $n+1$ control points:
@@ -111,11 +108,10 @@ Expanding the Bernstein sum for $n=2$ with two on-curve endpoints $\mathbf{P}_0,
 
 $$\mathbf{B}_2(t) = (1-t)^2 \mathbf{P}_0 + 2(1-t)t \mathbf{P}_1 + t^2 \mathbf{P}_2 = (\mathbf{P}_0 - 2\mathbf{P}_1 + \mathbf{P}_2)t^2 + 2(\mathbf{P}_1 - \mathbf{P}_0)t + \mathbf{P}_0$$
 
-Why did Apple and Microsoft choose degree $n=2$ for TrueType?
-- <strong>Closed-Form Scanline Intersection via the Quadratic Formula</strong>: Finding where a curve intersects a horizontal scanline $y = y_s$ means solving $y(t) = y_s$. For a quadratic curve, $a_y t^2 + 2b_y t + (c_y - y_s) = 0$ has the trivial closed-form solution $t = \frac{-b_y \pm \sqrt{b_y^2 - a_y(c_y - y_s)}}{a_y}$, requiring only a single integer square root—an enormous performance win on 1991 Macintosh 68000 and Intel 80386 CPUs lacking hardware floating-point units.
+For a quadratic curve, candidate intersections with a horizontal scanline can be found by solving a quadratic equation. Actual font formats and rasterizers use methods chosen for their accuracy, speed, and robustness requirements; this property alone does not establish the historical reason TrueType selected quadratic outlines or guarantee a performance advantage.
 - <strong>Compression via Implicit On-Curve Midpoints</strong>: Suppose two quadratic Bézier segments $(\mathbf{P}_0, \mathbf{P}_1, \mathbf{M})$ and $(\mathbf{M}, \mathbf{P}_2, \mathbf{P}_3)$ meet at an on-curve point $\mathbf{M}$. For their first derivatives to match continuously ($C^1$ continuity), we require $\mathbf{B}_{\text{left}}'(1) = \mathbf{B}_{\text{right}}'(0)$:
   $$2(\mathbf{M} - \mathbf{P}_1) = 2(\mathbf{P}_2 - \mathbf{M}) \iff \mathbf{M} = \frac{\mathbf{P}_1 + \mathbf{P}_2}{2}$$
-  Notice that $\mathbf{M}$ is the <strong>exact midpoint</strong> of the two adjacent off-curve control points $\mathbf{P}_1$ and $\mathbf{P}_2$! In the TrueType `glyf` binary stream, whenever two off-curve points $\mathbf{P}_1, \mathbf{P}_2$ are stored consecutively without an intervening on-curve point, the font decoder automatically synthesizes the on-curve junction at $\mathbf{M} = \frac{1}{2}(\mathbf{P}_1 + \mathbf{P}_2)$. This simple rule guarantees exact $C^1$ smoothness across spline chains while omitting nearly half of the on-curve coordinates from the file, shrinking `.ttf` files by roughly $30\%$.
+When two off-curve points occur consecutively in a TrueType `glyf` outline, their midpoint is treated as an implicit on-curve point. This lets the outline omit that point's separately stored coordinates. At this midpoint join, the adjacent quadratic segments have matching tangent vectors; the effect on file size depends on the outlines and encoding and is not a fixed percentage.
 
 #### 2. Cubic Bézier Curves ($n = 3$, PostScript & OpenType `CFF` / `CFF2`)
 
@@ -123,7 +119,7 @@ Expanding the Bernstein basis for $n=3$ with endpoints $\mathbf{P}_0, \mathbf{P}
 
 $$\mathbf{B}_3(t) = (1-t)^3 \mathbf{P}_0 + 3(1-t)^2 t \mathbf{P}_1 + 3(1-t)t^2 \mathbf{P}_2 + t^3 \mathbf{P}_3$$
 
-When human typeface designers draw glyphs in professional editors (Glyphs, FontLab, RoboFont), they almost universally work with <strong>Cubic Bézier Curves</strong>, converting to quadratic curves only at compile time if generating a `.ttf` binary. Why? Because quadratic curves suffer from severe geometric rigidity:
+Font editors and production workflows support different curve models. Cubic curves offer additional control handles, while TrueType `glyf` stores quadratic curves; conversion may be needed when exporting between formats. The following geometric comparison describes individual curve segments, not an absolute ranking of authoring formats:
 
 Differentiating $\mathbf{B}_2(t)$ twice yields a <strong>constant vector</strong>:
 $$\mathbf{B}_2''(t) = 2(\mathbf{P}_0 - 2\mathbf{P}_1 + \mathbf{P}_2) = \text{const}$$
@@ -144,7 +140,7 @@ It can effortlessly capture an S-shaped inflection point within a single segment
 | <strong>Inflection Points per Segment</strong> | $0$ (curvature sign cannot flip) | Up to $2$ (represents `"S"` spines in 1 segment) |
 | <strong>Degrees of Freedom (Fixed Tangents)</strong> | $0$ ($\mathbf{P}_1$ locked at tangent intersection) | $2$ (handle lengths adjust $G^2$ curvature radii) |
 | <strong>Binary Compression Strategy</strong> | Implicit on-curve midpoints $\mathbf{M} = \frac{1}{2}(\mathbf{P}_1 + \mathbf{P}_2)$ | Stack-based CFF CharString subroutines & deltas |
-| <strong>Exact Scanline Intersection</strong> | Direct quadratic formula ($1$ square root) | Recursive subdivision or iterative root finding |
+| <strong>Polynomial degree in a scanline equation</strong> | At most quadratic | At most cubic |
 
 ---
 
@@ -162,9 +158,9 @@ $$\text{Left Sub-Curve } [0, t]: \bigl(\mathbf{P}_0^{(0)},\; \mathbf{P}_0^{(1)}(
 
 form the <strong>exact control points of the two subdivided Bézier curves</strong> partitioning the original curve at parameter $t$!
 
-When we split at the midpoint $t = \frac{1}{2}$, every interpolation reduces to $\frac{1}{2}(\mathbf{A} + \mathbf{B})$—which in fixed-point integer arithmetic is nothing more than <strong>an integer addition followed by a 1-bit right shift (`>> 1`)</strong>! Each midpoint split shrinks the curve's maximum deviation (flatness error) from its baseline chord by a factor of $4$ (quadratic convergence).
+When we split at the midpoint $t = \frac{1}{2}$, each interpolation is the average $\frac{1}{2}(\mathbf{A} + \mathbf{B})$. Integer implementations can use addition and a right shift, but odd coordinate sums require a rounding or truncation rule; the result is then an approximation unless the representation preserves the half-unit. Repeated midpoint subdivision reduces the scale of the deviation quadratically with the parameter interval.
 
-To eliminate the branch misprediction overhead of recursive subdivision altogether, high-performance rasterizers (such as FreeType's `ftgrays.c` and modern GPU path renderers) invoke <strong>Wang's Formula (1985)</strong> to compute upfront the exact number of uniform segments $N$ needed so that the chordal approximation error never exceeds a tolerance $\tau$ (typically $\tau = \frac{1}{16}\text{ to }\frac{1}{8}\,\text{px}$):
+Wang's formula provides a way to choose a subdivision count $N$ for a target chordal approximation tolerance $\tau$. This bound is useful for planning tessellation; it does not imply that every rasterizer uses this formula or that the full rendering pipeline is exact:
 
 $$N = \left\lceil \sqrt{ \frac{n(n-1)}{8\tau} \max_{0 \le i \le n-2} \|\mathbf{P}_{i+2} - 2\mathbf{P}_{i+1} + \mathbf{P}_i\| } \right\rceil$$
 
@@ -172,11 +168,11 @@ Knowing $N$ before entering the loop allows the rasterizer to step through the c
 
 ---
 
-## 3. Scanline Rasterization: Topological Winding Rules and Exact Analytical Area Coverage
+## 3. Scanline Rasterization: Winding Rules and Pixel Coverage
 
 Once a glyph's Bézier contours have been scaled to device pixel coordinates and flattened into oriented line segments, the rasterizer must answer two fundamental questions for every pixel $(i, j)$:
 1. <strong>Topological Interior Test</strong>: Is this point inside the filled body of the glyph, or is it outside (such as inside the hollow counter of an `"O"`, `"8"`, or `"e"`)?
-2. <strong>Fractional Coverage Integration</strong>: When an outline edge slices diagonally through pixel square $[i, i+1] \times [j, j+1]$, what exact fraction $\alpha \in [0, 1]$ of the pixel's area is covered by ink?
+2. <strong>Pixel Coverage</strong>: What fraction of the pixel area is covered by the represented glyph outline?
 
 ### Even-Odd Rule vs. Non-Zero Winding Number Rule
 
@@ -184,29 +180,29 @@ Computer graphics defines two distinct topological conventions for determining t
 
 1. <strong>The Even-Odd (Parity) Rule</strong>:
    Cast a horizontal ray from point $P = (x, y)$ to $+\infty$ and count the total number of boundary intersections $N_{\text{cross}}$. By the Jordan Curve Theorem, $P$ is classified as <strong>inside if $N_{\text{cross}}$ is odd</strong> ($N_{\text{cross}} \equiv 1 \pmod 2$) and <strong>outside if $N_{\text{cross}}$ is even</strong>.
-   While simple and insensitive to contour direction, the Even-Odd rule fails catastrophically whenever two strokes overlap—for instance, in a crossbar of `"十"`, `"A"`, or in <strong>OpenType Variable Fonts</strong> where component strokes are stored as separate overlapping closed contours so they can slide past each other smoothly along weight/width axes. Under the Even-Odd rule, the overlapping region has $N_{\text{cross}} = 2$ (even), punching an ugly hollow white hole right where the strokes cross!
+    The Even-Odd rule is simple and insensitive to contour direction. In a region enclosed by overlapping contours, a ray may cross the boundaries an even number of times, so that region is classified as outside. Whether this creates a visible gap depends on the shape construction and selected fill rule; it is not specific to variable fonts.
 
 2. <strong>The Non-Zero Winding Number Rule</strong>:
    Assign an orientation (direction of travel) to every contour and compute the topological <strong>Winding Number</strong> $w(P) \in \mathbb{Z}$—the net number of counter-clockwise turns the boundary makes around $P$:
    $$w(P) = \frac{1}{2\pi} \oint_{\partial\Gamma} d\theta = \frac{1}{2\pi} \oint_{\partial\Gamma} \frac{(x - x_P)\,dy - (y - y_P)\,dx}{(x - x_P)^2 + (y - y_P)^2}$$
    Algorithmically, as our horizontal scanline ray from $P$ to $+\infty$ crosses each oriented contour edge, we add $+1$ if the edge crosses <strong>upward ($\Delta y > 0$)</strong> and $-1$ if the edge crosses <strong>downward ($\Delta y < 0$)</strong>:
    $$w(P) = \sum_{\text{crossings}} \operatorname{sgn}(\Delta y) \in \mathbb{Z}$$
-   Point $P$ is filled (<strong>inside</strong>) if and only if <strong>$w(P) \ne 0$</strong>, and left blank (<strong>outside</strong>) if <strong>$w(P) = 0$</strong>.
+    Point $P$ is filled (<strong>inside</strong>) when <strong>$w(P) \ne 0$</strong>, and left blank (<strong>outside</strong>) when <strong>$w(P) = 0$</strong>.
 
 Notice how gracefully the Non-Zero Winding Rule handles both hollow counters and overlapping strokes:
 - <strong>Outer Contours vs. Inner Holes</strong>: In a standard $y$-up Cartesian coordinate system, <strong>TrueType (`glyf`) mandates that outer contours wind Clockwise (CW, contributing $-1$) and inner holes wind Counter-Clockwise (CCW, contributing $+1$)</strong> (whereas PostScript/OpenType `CFF` uses the reverse convention: outer CCW, inner CW). Inside the hollow hole of an `"O"`, a ray crosses the inner contour ($+1$) and the outer contour ($-1$), summing to $w(P) = (+1) + (-1) = 0$ (unfilled hole!).
-- <strong>Self-Overlapping Variable Font Components</strong>: When two clockwise strokes overlap, a point inside their intersection crosses both downward edges, yielding $w(P) = (-1) + (-1) = -2 \ne 0$. The intersection remains solidly filled without any white dropout artifacts!
+- <strong>Overlapping contours</strong>: If two contours have the same orientation, their winding contributions add in an overlap. For example, two clockwise contours can give $w(P)=-2$, which remains inside under the non-zero rule. Actual font outlines and variable-font designs depend on their contours and interpolation; this rule alone does not guarantee a particular design outcome.
 
 ---
 
-### Exact Analytical Trapezoidal Area Integration (Libart / FreeType `ftgrays` / `stb_truetype`)
+### Scanline Area Accumulation for Pixel Coverage
 
 How should we compute the anti-aliased opacity $\alpha \in [0, 1]$ of boundary pixels?
-Point-sampling only pixel centers $(i + 0.5, j + 0.5)$ produces binary 1-bit rendering plagued by staircase aliasing ("jaggies"). Early anti-aliasing systems used <strong>$4 \times 4$ or $8 \times 8$ Supersampling</strong>, testing $16$ or $64$ discrete sub-points per pixel. However, $4 \times 4$ supersampling yields only $17$ gray levels while multiplying scanline work by $4\times$.
+Point sampling only at pixel centers produces a binary inside/outside result and can show aliasing. In an idealized $4\times4$ uniform supersampling scheme, averaging 16 binary samples yields 17 possible coverage values; actual filters and implementations can differ.
 
-In 1999, <strong>Raph Levien</strong> revolutionized 2D vector rasterization with <strong>Libart</strong>, introducing an <strong>exact analytical signed trapezoidal area integration algorithm</strong> later adopted by Maxim Shemanarev's <strong>Anti-Grain Geometry (AGG)</strong>, <strong>FreeType's smooth rasterizer (`ftgrays.c`)</strong>, Sean Barrett's <strong>`stb_truetype`</strong>, and Levien's own <strong>`font-rs`</strong> (Rust). Instead of point-sampling, this algorithm computes the exact continuous geometric area of the polygon clipped to each $1 \times 1$ pixel square in a single left-to-right prefix sum!
+Some rasterizers estimate pixel coverage by accumulating signed area contributions from line segments and then applying a scanline prefix sum. The area calculation can be exact for the represented line-segment geometry, but flattening Bézier curves introduces approximation, and implementations differ. FreeType, `stb_truetype`, and other libraries should not be assumed to share one identical algorithm or precision.
 
-Let us derive the exact recurrence. Consider a single horizontal scanline row $y \in [j, j+1]$ of height $1$. We slice all flattened contour edges at pixel cell boundaries so that each micro-segment lies entirely inside a single pixel $(i, j)$, running from $(x_0, y_0)$ to $(x_1, y_1)$ with $x_0, x_1 \in [i, i+1]$ and $y_0, y_1 \in [j, j+1]$.
+For illustration, consider a scanline row $y \in [j, j+1]$ of height $1$. We subdivide the already flattened contour edges at pixel boundaries, so each line segment lies within one pixel column. The following recurrence accumulates signed coverage for that line-segment representation; curve flattening and numeric precision remain approximation sources.
 
 Define the segment's <strong>signed vertical displacement</strong> $\Delta y$ and its <strong>normalized horizontal midpoint</strong> $\bar{x}$ within pixel $i$:
 
@@ -224,160 +220,107 @@ Therefore, the rasterizer maintains two sparse float/fixed-point accumulators pe
 
 $$\text{delta\_area}[i] \mathrel{+}= (1 - \bar{x})\,\Delta y, \qquad \text{delta\_cover}[i+1] \mathrel{+}= \Delta y$$
 
-Once all edges on scanline $j$ have been processed, a <strong>single linear pass (prefix sum)</strong> from $i = 0$ to $W - 1$ reconstructs the exact signed area $A_i$ and clamped coverage $\alpha_i \in [0, 1]$ for every pixel on the row:
+Once all edges on scanline $j$ have been processed, a <strong>single linear pass (prefix sum)</strong> from $i = 0$ to $W - 1$ reconstructs the signed area contribution $A_i$ for every pixel on the row. In this simplified non-zero-winding model, the magnitude can be clamped to estimate coverage; even-odd filling and output quantization require their own handling:
 
-$$C_i = C_{i-1} + \text{delta\_cover}[i], \qquad A_i = C_i + \text{delta\_area}[i], \qquad \alpha_i = \min\bigl(1.0,\; |A_i|\bigr)$$
+$$C_i = C_{i-1} + \text{delta\_cover}[i], \qquad A_i = C_i + \text{delta\_area}[i], \qquad \alpha_i \approx \min\bigl(1.0,\; |A_i|\bigr)$$
 
-With zero sorting required per pixel and full 256-level grayscale precision, this prefix-sum formulation maps directly onto SIMD instructions (`_mm256_add_ps`), allowing a single CPU core to rasterize millions of glyphs per second.
+This scanline approach avoids sorting all edge intersections separately for every pixel and can be implemented with fixed- or floating-point accumulators. Throughput and output precision depend on the renderer, hardware, glyph complexity, and workload; there is no general millions-of-glyphs-per-second guarantee.
 
 ---
 
-## 4. The Secret Bytecode Inside Every Font: Grid-Fitting, Hinting, and the TrueType Virtual Machine
+## 4. Optional TrueType Instructions: Grid-Fitting and the Virtual Machine
 
-If analytical area integration computes exact 256-level pixel coverage, why can't we just scale the master outlines directly to $12\,\text{px}$ and rasterize them? On a $300\text{–}450\,\text{PPI}$ smartphone screen, we can.
+Even when a renderer estimates pixel coverage accurately, unhinted outlines do not always look equally clear at every size and display density. Hinting is one way some renderers adjust outlines for small-size legibility; other systems use different combinations of hinting and antialiasing.
 
-On a standard $96\text{–}110\,\text{DPI}$ desktop monitor at body sizes of $10\text{–}14\,\text{px}$, however, <strong>unhinted mathematically scaled text looks appallingly blurry, uneven, and blotchy</strong>.
+At lower pixel densities and small text sizes, differently positioned stems can receive different pixel coverage. The effect varies with the typeface, hinting, subpixel placement, and rasterizer; the numeric example below is illustrative, not a universal rendering result.
 
-### The Sampling Phase Catastrophe at Low PPEM
+### Pixel-Grid Phase and Small Stems
 
-To see why, trace a lowercase Latin `"m"` (or the three vertical strokes of `"川"`) rendered at $12\,\text{px}$ without hinting. In the master typeface design, all three vertical stems have the exact same mathematical width—say, $0.80\,\text{px}$ after scaling—separated by counter spaces of $1.50\,\text{px}$:
-- <strong>Stem 1</strong> lands across $x \in [1.10, 1.90]$. Because it falls almost entirely inside pixel column $x=1$, pixel $1$ receives $\alpha = 0.80$ ($80\%$ black)—a crisp, dark 1-pixel vertical line.
-- <strong>Stem 2</strong>, shifted by $0.80 + 1.50 = 2.30\,\text{px}$, lands across $x \in [3.40, 4.20]$, straddling the pixel boundary $x = 4.0$! Pixel $3$ receives $\alpha = 0.60$ and pixel $4$ receives $\alpha = 0.20$. Visually, Stem 2 smears into a <strong>wide, blurry 2-pixel gray smudge</strong>!
-- <strong>Stem 3</strong>, shifted by another $2.30\,\text{px}$, lands across $x \in [5.70, 6.50]$, splitting its ink unevenly into $\alpha = 0.30$ on pixel $5$ and $\alpha = 0.50$ on pixel $6$.
+As a simplified geometric example, consider three equal vertical stems in a lowercase Latin `"m"` at a nominal size of $12\,\text{px}$. Suppose each stem is $0.80\,\text{px}$ wide after scaling and adjacent stems are separated by $1.50\,\text{px}$. The example illustrates how their positions relative to pixel boundaries can change area coverage; it does not predict the appearance of a real font or renderer:
+- <strong>Stem 1</strong> spans $x \in [1.10, 1.90]$, so its geometric coverage is $0.80$ of pixel column $x=1$.
+- <strong>Stem 2</strong>, shifted by $2.30\,\text{px}$, spans $x \in [3.40, 4.20]$. Its geometric coverage is $0.60$ in column $3$ and $0.20$ in column $4$.
+- <strong>Stem 3</strong>, shifted by another $2.30\,\text{px}$, spans $x \in [5.70, 6.50]$, with geometric coverage $0.30$ in column $5$ and $0.50$ in column $6$.
 
-Even though all three stems are geometrically identical in the font outline, <strong>their phase offset relative to the discrete pixel grid makes the first stem look razor-sharp, the second wide and muddy, and the third lopsided</strong>! Worse still:
-- <strong>Stroke Dropouts & Clumping</strong>: The thin horizontal bar of an `"e"` or the $29$ strokes of `"鬱"` can straddle two pixel rows at $20\%$ gray each (looking washed out or disappearing entirely) or bridge across a $0.6\,\text{px}$ white gap so adjacent strokes fuse into a solid black blob.
-- <strong>Broken Symmetry & Jumping Baselines</strong>: If the left stem of `"H"` or `"O"` falls on a pixel center while the right stem straddles a boundary, symmetric letters look crooked. Meanwhile, curved bowls (`"o"`, `"c"`, `"e"`) have a small typographic <strong>overshoot</strong> extending slightly below the baseline and above the x-height so they look optically aligned with flat letters (`"x"`, `"z"`). If that overshoot barely grazes an extra pixel row at $11\,\text{px}$, round letters suddenly jump 1 pixel taller than flat letters!
+The coverage fractions are geometric inputs to a simplified area model. A real rasterizer may apply hinting, filtering, gamma or color management, and other processing, so coverage alone does not determine perceived sharpness or darkness. Without suitable adjustments, narrow strokes can look uneven or lose contrast at small sizes; the effect depends on the typeface and rendering conditions.
 
 ### Inside the TrueType Stack-Based Virtual Machine
 
-To prevent this phase catastrophe, <strong>Grid-Fitting (Hinting)</strong> mathematically deforms the glyph's control points *before* rasterization so that critical stems, baselines, and counters align cleanly with the integer pixel grid.
+<strong>Grid-fitting (hinting)</strong> can adjust outline points before rasterization to make selected stems, baselines, or counters more consistent at a target size. The adjustment strategy and visual effect depend on the font and rasterizer.
 
-What shocks many software engineers when they first inspect the OpenType specification is how TrueType accomplishes this: <strong>every `.ttf` font file contains an executable bytecode program written for a Turing-complete, stack-based Virtual Machine!</strong>
+TrueType outlines can include instructions interpreted by a stack-based virtual machine. These instructions may be stored in font-wide tables or alongside individual glyphs, and they are optional: not every `.ttf` file contains hinting bytecode.
 
 When a TrueType rasterizer (such as FreeType's `ttinterp.c` or Windows DirectWrite) loads a font, it initializes the TrueType VM state—including an operand stack, a storage area, a <strong>Control Value Table (`cvt `)</strong>, two point zones (<strong>Zone 0</strong>: the temporary "Twilight Zone", and <strong>Zone 1</strong>: the glyph's actual outline points), three reference point registers (`rp0`, `rp1`, `rp2`), and two unit direction vectors:
 - <strong>The Projection Vector ($\mathbf{P}$)</strong>: The axis along which distances between points are measured.
 - <strong>The Freedom Vector ($\mathbf{F}$)</strong>: The axis along which control points are permitted to move to satisfy a distance constraint.
 
-All coordinates inside the VM are represented in <strong>$26.6$ fixed-point format</strong>, where the lower $6$ bits represent fractional sixty-fourths ($\frac{1}{64}$) of a pixel. Execution proceeds in three stages across four dedicated SFNT tables:
+Scaled outline coordinates in the TrueType interpreter commonly use 26.6 pixel units. Other values and vectors have their own representations and rules; this description is not a claim that every VM value uses the same fixed-point format.
 
 | SFNT Table | Full Name | Execution Stage & Architectural Role |
 | :--- | :--- | :--- |
 | <strong>`cvt `</strong> | Control Value Table | A global array of master dimensions (standard vertical stem width, horizontal crossbar thickness, cap height, x-height, overshoot depths) stored in master `funits`. |
-| <strong>`fpgm`</strong> | Font Program | Bytecode executed <strong>once when the font file is opened</strong>. Uses `FDEF` ... `ENDF` instructions to define reusable bytecode functions (subroutines for stem snapping, serif alignment, diagonal control). |
-| <strong>`prep`</strong> | Control Value Program | Bytecode executed <strong>whenever the point size (PPEM) or display DPI changes</strong>. Scales and rounds the `cvt` entries so that global stem widths snap to identical integer pixel widths across the entire typeface, and configures dropout control (`SCANCTRL`, `SCANTYPE`). |
-| <strong>`glyf`</strong> | Glyph Data Bytecode | Per-glyph bytecode executed <strong>each time a specific glyph is rasterized</strong> at a given PPEM. Manipulates the glyph's control points in Zone 1 using around 150 specialized geometric opcodes. |
+| <strong>`fpgm`</strong> | Font Program | Optional font-wide instructions that define functions with `FDEF` ... `ENDF`; the OpenType description says the program is executed when the font is first accessed by an application. |
+| <strong>`prep`</strong> | Control Value Program | Optional font-wide setup instructions run before the first glyph after a relevant font, size, or transformation change; exact scheduling depends on the rasterizer. |
+| <strong>`glyf`</strong> | Glyph Data | May contain instructions associated with an individual glyph. Whether and how they run depends on the font and rasterizer. |
 
-Let us trace the exact VM instructions that transform our blurry lowercase `"m"` into a razor-sharp glyph:
+The instruction set includes operations for measuring distances, moving outline points along the freedom vector, rounding coordinates, and interpolating points left untouched by explicit instructions. The behavior of individual instructions depends on graphics-state flags, control values, font programs, and rasterizer support. The examples above describe possible hinting behavior rather than a guaranteed result for every glyph.
+### Rendering choices vary across systems
 
-1. <strong>`SVTCA[1]` (Set Vectors To Coordinate Axis - X)</strong>:
-   Sets both the Projection Vector $\mathbf{P}$ and Freedom Vector $\mathbf{F}$ to the horizontal X-axis $(1, 0)$.
-2. <strong>`MDAP[1]` (Move Direct Absolute Point with Rounding)</strong>:
-   Pops the point index of the left edge of Stem 1 ($p_0$), rounds its X-coordinate to the nearest integer pixel grid line (e.g., $x = 1.0$), marks $p_0$ as <strong>"touched"</strong> along X, and stores $p_0$ in reference register `rp0`.
-3. <strong>`MIRP[11101]` (Move Indirect Relative Point)</strong>:
-   Pops a `cvt` index (the global lowercase vertical stem width) and the point index of the right edge of Stem 1 ($p_1$). In a single opcode, `MIRP` performs four critical operations:
-   - Compares the glyph's actual distance $|p_1 - p_0|$ against the `cvt` standard width. If their difference is within the <strong>Single-Width Cut-In</strong> threshold, it replaces the distance with the global `cvt` width—guaranteeing that every vertical stem in every letter (`"m"`, `"n"`, `"h"`, `"i"`) has the exact same pixel thickness!
-   - Enforces the <strong>Minimum Distance</strong> flag: even at tiny sizes like $8\,\text{px}$ where a stem scales to $0.3\,\text{px}$, `MIRP` clamps the rounded distance to at least $1.0\,\text{px}$ so the stem can never collapse to zero width (preventing dropout).
-   - Rounds the target distance according to the current rounding state (`RTG`: Round To Grid) and places $p_1$ at $x = 2.0$, marking $p_1$ as touched.
-4. <strong>Chaining `MDRP` and `MIRP` Across Stems 2 and 3</strong>:
-   Using `MDRP` (Move Direct Relative Point) to snap the white counter spaces and `MIRP` to lock Stems 2 and 3 to the exact same `cvt` entry, all three stems of `"m"` now sit squarely on integer pixel intervals $[1.0, 2.0]$, $[4.0, 5.0]$, and $[7.0, 8.0]$!
-5. <strong>`DELTAP1` / `DELTAP2` (Delta Exceptions)</strong>:
-   For intricate Kanji or problematic sizes (e.g., at $12\,\text{ppem}$ only), a hinting engineer can insert `DELTAP1` instructions that nudge a specific point index by $\pm \frac{k}{8}\,\text{px}$ at one exact pixel size without affecting any other size!
-6. <strong>`IUP[1]` and `IUP[0]` (Interpolate Untouched Points in X and Y)</strong>:
-   After the skeletal stem points have been snapped ("touched"), all remaining untouched curve handles (such as the arches at the top of `"m"`) would look kinked if left in their original unhinted positions. Calling `IUP[1]` (and `IUP[0]` after vertical Y-hinting) instructs the VM to walk around each contour and <strong>linearly interpolate all untouched points proportionally between their nearest enclosing touched points</strong>. The entire glyph outline stretches organically around its newly grid-fitted skeleton!
-
----
-
-### The Great Philosophical Schism: Microsoft (GDI / ClearType) vs. Apple (Quartz / CoreText) vs. FreeType Autohinter
-
-Why has text historically looked so dramatically different on Windows versus macOS, even when displaying the exact same font on the exact same monitor? The answer lies in a legendary philosophical disagreement between <strong>Microsoft</strong> and <strong>Apple</strong> over how to resolve the conflict between continuous typography and discrete screen pixels:
-
-- <strong>Microsoft's Philosophy (Pixel Grid Supremacy & Maximum Contrast)</strong>:
-  Championed by Microsoft's typography team (Beat Stamm, Greg Hitchcock, and type designers Matthew Carter and Steve Matteson), Windows prioritized <strong>on-screen legibility and crispness above all else</strong>. If a stem at $12\,\text{px}$ measures $1.3\,\text{px}$ wide, Windows hinting forces it to $1.0\,\text{px}$ (or $2.0\,\text{px}$) aligned strictly to pixel boundaries. Fonts like *Verdana*, *Tahoma*, *Segoe UI*, and Japanese *Meiryo* were engineered with thousands of hours of hand-tuned TrueType bytecode. The result on $96\,\text{DPI}$ monitors is razor-sharp black stems with zero blur—at the cost of altering the typeface's true stroke weight hierarchy, glyph widths, and spacing at small sizes.
-- <strong>Apple's Philosophy (WYSIWYG Typeface Fidelity)</strong>:
-  Rooted in Steve Jobs's PostScript heritage from NeXTSTEP and carried into macOS Quartz / CoreText, Apple maintained that <strong>the typeface designer's original outline geometry is sacred</strong>. Deforming letterforms to fit a coarse pixel grid corrupts the character of the typeface and causes screen line breaks to diverge from printed output. Consequently, macOS essentially <strong>ignores TrueType bytecode hints</strong>, relying instead on subpixel glyph positioning (rendering multiple phase-shifted versions of each glyph at $\frac{1}{4}\text{-pixel}$ horizontal offsets) and pure anti-aliased coverage. On $96\,\text{DPI}$ monitors, Apple text appeared softer and slightly "fuzzier" to Windows users, but once <strong>Retina Displays ($>220\,\text{PPI}$)</strong> arrived, Apple's fidelity-first pipeline triumphed effortlessly.
-- <strong>FreeType's Third Way (`autofit` Autohinter & Y-Only Light Hinting)</strong>:
-  In the open-source ecosystem (Linux, Android, ChromeOS), <strong>FreeType</strong> created a geometric <strong>Autohinter (`autofit`)</strong> that analyzes glyph contours at runtime—automatically detecting vertical/horizontal stems, serifs, and typographic <strong>Blue Zones</strong> (baseline, x-height, cap-height, and CJK ideographic bounding frames)—so even unhinted fonts and massive CJK typefaces get clean grid alignment without needing hand-coded bytecode. Today, both FreeType (`FT_LOAD_TARGET_LIGHT`) and modern Windows DirectWrite converge on a balanced <strong>Y-Only (Vertical-Only) Hinting</strong> strategy: snapping horizontal stems and baselines vertically to integer pixel rows while leaving horizontal X-positions completely unhinted so that subpixel antialiasing can preserve exact glyph spacing and kerning.
-
----
-
+Different operating systems and rendering libraries have used different combinations of grid fitting, grayscale antialiasing, subpixel positioning, and LCD filtering. Their behavior has changed across versions and settings, and may differ between fonts and display layouts. Broad labels such as “Windows rendering” or “Apple rendering” do not describe one fixed pipeline, and no approach guarantees identical screen and print output.
 ## 5. Subpixel Rendering (ClearType) and Gamma-Correct Linear Alpha Blending
 
-In 2000, as flat-panel Liquid Crystal Displays (LCDs) began replacing bulky cathode-ray tubes (CRTs), Microsoft Research and Steve Gibson popularized <strong>Subpixel Rendering</strong> (<strong>ClearType</strong> on Windows, <strong>LCD Filtering</strong> in FreeType).
+LCD subpixel rendering became practical as flat-panel displays spread. ClearType is one implementation; FreeType offers a separate configurable LCD filtering mode.
 
 ### Multiplexing Spatial Resolution Across Physical RGB Subpixels
 
-A conventional rasterizer treats each pixel on an LCD screen as an indivisible square point of light. Physically, however, each pixel of width $\Delta x$ on a standard RGB stripe LCD panel is composed of <strong>three separate, vertically elongated subpixel emitters—Red ($R$), Green ($G$), and Blue ($B$)</strong>—spaced horizontally by $\frac{1}{3}\Delta x$:
+On an LCD panel with a vertical RGB-stripe layout, each pixel contains red, green, and blue subpixels arranged horizontally. Other subpixel layouts exist, so this model does not apply to every display:
 
 $$\text{Position}(R_i) = i - \frac{1}{3}, \qquad \text{Position}(G_i) = i, \qquad \text{Position}(B_i) = i + \frac{1}{3}$$
 
-Human visual perception relies on two distinct neural pathways in the retina and visual cortex:
-1. <strong>The Luminance Channel ($Y = 0.2126 R + 0.7152 G + 0.0722 B$)</strong>: Driven primarily by L and M cones, possessing <strong>extremely high spatial acuity</strong> for sharp edges and fine detail.
-2. <strong>The Chrominance Channels ($C_b, C_r$)</strong>: Possessing <strong>much lower spatial acuity</strong> (the human eye cannot resolve high-frequency color changes over a span of $\frac{1}{3}$ of a millimeter at normal reading distance).
+Human vision is generally more sensitive to fine spatial changes in luminance than to some chromatic changes, which helps explain the use of LCD subpixel filtering. The displayed coefficients below are linear-light RGB-to-Y coefficients; perceived luminance and subpixel layouts are more complex than this simplified model.
+1. <strong>Relative luminance ($Y = 0.2126 R + 0.7152 G + 0.0722 B$)</strong>: These linear-light sRGB coefficients are useful for describing RGB luminance, but they do not fully model perceived brightness or display-specific color response.
+2. <strong>Chromatic detail</strong>: Human vision does not respond identically to fine luminance and color changes. This helps motivate subpixel filtering, but is not a fixed acuity limit across colors, displays, and viewing conditions.
 
-By treating the $R$, $G$, and $B$ subpixels not as color components of a single sample, but as <strong>three independent luminance samples spaced at $\frac{1}{3}$-pixel horizontal intervals</strong>, the font rasterizer can scale the glyph outline by <strong>$3\times$ horizontally</strong> before running the analytical trapezoidal area integrator! Without changing the display hardware, horizontal spatial resolution and Nyquist frequency triple—turning a $96\,\text{DPI}$ monitor into an effective $288\,\text{DPI}$ display along the horizontal axis.
+Subpixel rendering can use the individual RGB elements to improve horizontal edge placement on compatible panels. This can provide up to three addressable subpixel positions per pixel in the idealized stripe model, but it does not turn the panel into a general-purpose display with three times the horizontal resolution. Filtering, viewing conditions, color fringing, and display layout affect the result.
 
 ---
 
-### Why Naive $3\times$ Subpixel Sampling Produces Rainbow Color Fringing
+### Why Unfiltered Subpixel Coverages Can Cause Color Fringing
 
 What happens if we take the $3\times$ horizontally oversampled coverage values $(\alpha_{3i-1}, \alpha_{3i}, \alpha_{3i+1})$ and map them directly to the $(R, G, B)$ subpixel alpha channels?
 
-Suppose we are drawing black text $(0, 0, 0)$ on a white background $(1, 1, 1)$, and a thin $\frac{1}{3}\text{-pixel}$ vertical stem lands purely on the Red subpixel of pixel $i$: $(\alpha_R, \alpha_G, \alpha_B) = (1, 0, 0)$. Shutting off only the Red subpixel while leaving Green and Blue at full intensity emits $(R, G, B) = (0, 1, 1)$—<strong>pure, saturated Cyan</strong>! Conversely, covering only the Blue subpixel emits $(1, 1, 0)$—<strong>bright Yellow</strong>! The text becomes surrounded by distracting rainbow halos known as <strong>Color Fringing</strong>.
+An idealized example illustrates why separate channel coverages can produce color fringing. For black text $(0,0,0)$ on white $(1,1,1)$, if a very narrow vertical edge covers only the red subpixel of pixel $i$, so $(\alpha_R,\alpha_G,\alpha_B)=(1,0,0)$, independent per-channel compositing gives $(R,G,B)=(0,1,1)$ at that pixel. Covering only the blue subpixel gives $(1,1,0)$. These limiting examples are not a prediction for a complete glyph: real coverages are often fractional, and renderers may filter them or apply other color processing. Because the RGB elements are at different horizontal positions, unfiltered channel coverages can differ around an edge and appear as colored fringes.
 
-In signal processing terms, because the $R, G, B$ subpixel lattices are spatially shifted by $-\frac{1}{3}, 0, +\frac{1}{3}$ of a pixel, their Fourier transforms carry phase factors $e^{j\omega/3}, 1, e^{-j\omega/3}$. High spatial frequencies in a sharp glyph edge alias directly into the low-frequency chrominance band!
+### Example: FreeType’s Configurable LCD Filters
 
-### Deriving the 5-Tap Gibson FIR Anti-Fringing Filter
-
-To eliminate color fringing while retaining $3\times$ subpixel edge positioning, <strong>Steve Gibson (1998)</strong> and <strong>John Platt (Microsoft Research, 2000)</strong> applied linear digital filter theory.
-
-First, for any single subpixel impulse to produce an achromatic (neutral gray) change rather than a colored spike, its energy must be distributed equally across three adjacent $R, G, B$ subpixels via a 3-tap box filter:
-
-$$h_3 = \left[\frac{1}{3},\; \frac{1}{3},\; \frac{1}{3}\right]$$
-
-Second, to ensure that a minimum 1-pixel-wide stroke (spanning 3 subpixels) has balanced chromatic energy on both its entry and exit edges, we convolve the 3-subpixel reconstruction kernel $h_3$ with the 3-tap color-balancing kernel $h_3$. Discrete convolution $h_{\text{Gibson}} = h_3 * h_3$ yields the celebrated <strong>5-tap triangular FIR low-pass filter</strong>:
-
-$$h_{\text{Gibson}} = \left[\frac{1}{3},\; \frac{1}{3},\; \frac{1}{3}\right] * \left[\frac{1}{3},\; \frac{1}{3},\; \frac{1}{3}\right] = \left[\frac{1}{9},\; \frac{2}{9},\; \frac{3}{9},\; \frac{2}{9},\; \frac{1}{9}\right]$$
-
-Look at the mathematical magic of the coefficients $\left[\frac{1}{9}, \frac{2}{9}, \frac{3}{9}, \frac{2}{9}, \frac{1}{9}\right]$ when grouped modulo 3 (by subpixel color channel):
-- Offset $0$ (center channel): $\frac{3}{9} = \frac{1}{3}$
-- Offsets $-1$ and $+2$ (second channel): $\frac{2}{9} + \frac{1}{9} = \frac{3}{9} = \frac{1}{3}$
-- Offsets $+1$ and $-2$ (third channel): $\frac{2}{9} + \frac{1}{9} = \frac{3}{9} = \frac{1}{3}$
-
-Because every modulo-3 coset sums to exactly $\frac{1}{3}$, <strong>any single-subpixel impulse convolved with this 5-tap filter deposits equal total energy into the Red, Green, and Blue channels</strong>, driving net chromatic error to zero while preserving sub-pixel center-of-mass shifts of $\frac{1}{3}\,\text{px}$! FreeType's `FT_LCD_FILTER_DEFAULT` refines these 5 taps to $\frac{1}{256}[8, 77, 86, 77, 8]$ to maximize perceived MTF sharpness while keeping color fringing below the human perceptual threshold.
+LCD filters trade edge sharpness against color fringing. They are implementation choices, not a universal ClearType kernel. FreeType offers configurable LCD filters; its default five-tap filter uses coefficients $\frac{1}{256}[8, 77, 86, 77, 8]$. The selected filter and display layout affect the result.
 
 ---
 
-### The Non-Linearity Trap: Gamma-Correct Alpha Blending in Linear Light Space
+### Color Compositing and the sRGB Transfer Function
 
-Even with exact analytical area integration and a 5-tap FIR filter, a font renderer will fail horribly if it performs alpha blending naively in sRGB space.
-
-When the area integrator reports coverage $\alpha = 0.50$, that number represents a <strong>physical ratio of areas—and therefore a linear ratio of emitted photons (physical luminance $L$)</strong>. However, standard 8-bit display framebuffers store <strong>sRGB transfer-encoded code values $V \in [0, 1]$</strong>, which are non-linearly compressed according to a power law with gamma $\gamma \approx 2.2$:
+For physically meaningful compositing, apply coverage to linear-light color values, then encode the result for display. sRGB uses a piecewise transfer function; a power law with $\gamma\approx2.2$ is only an approximation.
 
 $$L_{\text{physical}} = V_{\text{sRGB}}^{\gamma}, \qquad V_{\text{sRGB}} = L_{\text{physical}}^{1/\gamma} \qquad (\gamma \approx 2.2)$$
 
-If a naive compositor blends foreground color $V_{\text{fg}}$ and background color $V_{\text{bg}}$ directly in sRGB space:
+If encoded sRGB values are blended directly, the result generally differs from blending the corresponding linear-light values:
 
 $$V_{\text{naive}} = \alpha\,V_{\text{fg}} + (1 - \alpha)\,V_{\text{bg}} \qquad (\text{WRONG: Non-linear sRGB blending!})$$
 
-then an edge pixel with $\alpha = 0.50$ between black ($0$) and white ($1$) produces code value $V_{\text{naive}} = 0.50$ (`128` in 8-bit). When sent to the monitor, $V = 0.50$ emits a physical luminance of:
+then an edge pixel with $\alpha = 0.50$ between black ($0$) and white ($1$) produces code value $V_{\text{naive}} = 0.50$ (`128` in 8-bit). Under the approximate power-law model, this corresponds to luminance below $50\%$:
 
 $$L = (0.50)^{2.2} \approx 0.2176 \quad (21.8\%\text{ brightness instead of } 50\%!)$$
 
-This massive radiometric error causes three notorious visual bugs:
-1. <strong>Rope-Like Aliasing & Washed-Out Stems</strong>: Diagonal strokes alternate in apparent thickness as they cross pixel rows, and thin dark strokes on white backgrounds lose half their intended transition smoothness.
-2. <strong>Dark-Mode Weight Distortion</strong>: When rendering white text ($V_{\text{fg}} = 1$) on a black background ($V_{\text{bg}} = 0$) versus black text on a white background, incorrect gamma blending makes white-on-black text look <strong>visibly bloated and overly bold</strong>, while black-on-white text looks <strong>pinched and thin</strong>!
-3. <strong>Resurgent Color Fringing in Subpixel AA</strong>: Because the 5-tap FIR filter balances energy in *linear photon space* ($\frac{1}{3} L_R, \frac{1}{3} L_G, \frac{1}{3} L_B$), applying the filter to non-linear sRGB values breaks the $\frac{1}{3}$ sum invariant and reintroduces severe color fringes!
+For example, blending black and white at $\alpha=0.5$ in linear light gives a linear intensity of $0.5$, which encodes to an sRGB value of about $0.735$. Directly averaging the encoded sRGB values gives $0.5$. The visible effect depends on the display, colors, and rendering pipeline; it does not imply one universal text-weight change.
 
-The exact, physically correct <strong>Linear-Space Subpixel Alpha Compositing Equation</strong> must decode both foreground and background to linear luminance ($V^\gamma$), blend each subpixel channel $c \in \{R, G, B\}$ independently using its filtered coverage $\alpha_c$, and re-encode to sRGB ($L^{1/\gamma}$):
+The same principle applies channel by channel in LCD subpixel compositing, using each filtered subpixel coverage:
 
-$$C_{\text{out}, c} = \Bigl( \alpha_c \, C_{\text{fg}, c}^{\gamma} + (1 - \alpha_c) \, C_{\text{bg}, c}^{\gamma} \Bigr)^{1/\gamma}, \qquad c \in \{R, G, B\},\; \gamma \approx 2.2$$
+$$C_{\text{out}, c} = T_{\text{sRGB}}\!\left( \alpha_c T_{\text{sRGB}}^{-1}(C_{\text{fg},c}) + (1-\alpha_c)T_{\text{sRGB}}^{-1}(C_{\text{bg},c}) \right), \quad c\in\{R,G,B\}$$
 
 ---
 
 ## 6. The GPU Era: Signed Distance Fields (SDF), Multi-Channel SDF (`msdfgen`), and Direct GPU Bézier Shaders (`Slug`)
 
-In 3D video games, VR/AR headsets, digital map engines, and 120Hz GPU-accelerated UI frameworks, text is constantly scaled, rotated, and projected in 3D perspective. Rasterizing glyphs on the CPU at a fixed pixel size and magnifying the resulting bitmap texture on the GPU results in blurry edges, while re-rasterizing on the CPU every frame stalls the rendering pipeline.
+GPU rendering techniques offer alternatives when text is transformed or displayed across a range of sizes. A cached bitmap may need rerasterization when its size changes, while sampled distance fields and direct vector rendering have their own resolution, quality, and performance trade-offs.
 
 ### Chris Green's Valve Paper (SIGGRAPH 2007): Single-Channel Signed Distance Fields (SDF)
 
@@ -385,56 +328,68 @@ In 2007, <strong>Chris Green</strong> at Valve Corporation introduced <strong>Si
 
 $$d(\mathbf{p}) = \operatorname{sgn}(\mathbf{p}) \min_{\mathbf{q} \in \partial\Omega} \|\mathbf{p} - \mathbf{q}\|_2, \qquad \operatorname{sgn}(\mathbf{p}) = \begin{cases} +1 & \text{if } \mathbf{p} \in \Omega \text{ (inside)} \\ -1 & \text{if } \mathbf{p} \notin \Omega \text{ (outside)} \end{cases}$$
 
-Why does storing distance $d$ instead of opacity $\alpha$ allow infinite magnification without blur?
-Because opacity $\alpha(\mathbf{p})$ is a discontinuous <strong>step function</strong> across the glyph boundary—bilinearly interpolating a step function smears the step over a wide ramp. By contrast, the signed distance $d(\mathbf{p})$ to a straight edge is a <strong>smooth, linear plane</strong>! Bilinear interpolation of a linear function is mathematically exact. Thus, even from a tiny $32 \times 32$ texel SDF atlas magnified $50\times$ on screen, the GPU's bilinear texture unit reconstructs the exact zero level set $\{ \mathbf{p} \mid d(\mathbf{p}) = 0 \}$!
+Why can storing distance $d$ instead of opacity $\alpha$ remain useful when a glyph is scaled?
+For an isolated straight edge, signed distance varies linearly and bilinear interpolation can reproduce that field within a texel region. Around corners and curved boundaries, a finite-resolution SDF only approximates the underlying distance field; magnification cannot recover details that were not represented in the texture.
 
 In the fragment shader, screen-space partial derivatives `fwidth(d) = |ddx(d)| + |ddy(d)|` convert the interpolated distance directly into screen pixels for crisp analytical antialiasing:
 
-$$w = 0.7071\,\|\nabla_{\text{screen}} d\|_2 \approx 0.5\,\operatorname{fwidth}(d), \qquad \alpha = \operatorname{smoothstep}(-w,\; +w,\; d)$$
+$$w = 0.5\,\operatorname{fwidth}(d), \qquad \alpha = \operatorname{smoothstep}(-w,+w,d)$$
 
-Better yet, SDF provides <strong>free procedural effects</strong> inside the fragment shader: shifting the threshold $d = 0$ emboldens or thins the font; testing the band $|d| \le \tau$ draws a uniform outline stroke; and sampling $d(\mathbf{uv} - \Delta\mathbf{uv})$ generates soft drop shadows and outer glows in a single pass.
+A distance field can also support effects such as outlines, weight adjustments, or shadows in a shader. These effects have computation and quality costs, and their appearance depends on the field’s resolution and range.
 
 ---
 
 ### Viktor Chlumský's Multi-Channel SDF (`msdfgen`, 2015): Preserving Sharp Corners via $\operatorname{median}(r, g, b)$
 
-Single-channel SDF suffers from one notorious geometric flaw: <strong>at high magnification, all sharp corners round off into blunt arcs</strong>.
+At finite resolution, a single-channel SDF can lose corner definition under magnification, depending on the distance range, sampling, and reconstruction.
 Outside a convex $90^\circ$ corner, the true Euclidean distance isolines form circular arcs centered on the corner vertex. Worse, when the GPU bilinearly interpolates a single scalar distance across the four texels surrounding a corner, it averages the two perpendicular edge half-planes, rounding off the apex of `"A"`, `"M"`, `"N"`, and sharp serifs.
 
-In 2015, <strong>Viktor Chlumský</strong> solved this problem in his Master's thesis by inventing <strong>Multi-Channel Signed Distance Fields (MSDF / `msdfgen`)</strong>.
+In 2015, <strong>Viktor Chlumský</strong> presented <strong>Multi-Channel Signed Distance Fields (MSDF / `msdfgen`)</strong> in his Master's thesis as a method for improving corner reconstruction.
 Instead of storing a single scalar distance, MSDF decomposes the glyph contour by <strong>coloring its edges with combinations of Red, Green, and Blue channels</strong> (typically Cyan `GB`, Magenta `RB`, and Yellow `RG`) such that <strong>whenever two edges meet at a sharp corner, they share one channel and differ in the other two</strong>.
 
 Each texture channel $(R, G, B)$ stores the signed pseudo-distance to its assigned subset of edges (extending smoothly along the infinite tangent lines past the corner vertex). In the fragment shader, the GPU fetches the bilinearly interpolated $(r, g, b)$ triplet and evaluates the <strong>median of the three channels</strong>:
 
 $$d_{\text{MSDF}} = \operatorname{median}(r, g, b) = \max\Bigl(\min(r, g),\; \min\bigl(\max(r, g),\; b\bigr)\Bigr)$$
 
-Why does $\operatorname{median}(r, g, b)$ magically preserve razor-sharp corners?
-Suppose at a convex corner, the left edge has signed distance $d_L$ (stored in Yellow: $R$ and $G$) and the right edge has signed distance $d_R$ (stored in Cyan: $G$ and $B$). The shared channel $G$ holds $\min(d_L, d_R)$ pre-interpolation, while $R = d_L$ and $B = d_R$ remain purely linear across the corner! Because a convex corner is the boolean intersection of two half-planes ($d_L > 0 \land d_R > 0$), and $G \le \min(R, B)$ near the apex, the median of $(R, G, B)$ evaluates to $\min(R, B) = \min(d_L, d_R)$—reconstructing the <strong>exact, infinitely sharp intersection of the two linear half-planes</strong>! Conversely, at a concave inner corner, the median automatically evaluates to the boolean union $\max(d_L, d_R)$.
+Why can $\operatorname{median}(r, g, b)$ preserve corners better than a single-channel SDF?
+The median combines channel samples to retain more information about nearby contour edges than a single scalar field. This often keeps sharp corners better defined after interpolation, but it is a reconstruction method with finite-resolution and edge-coloring limitations, not an exact recovery for every shape. The `msdfgen` project includes error-correction routines because interpolation can produce artifacts.
 
 ---
 
 ### Direct GPU Bézier Evaluation: Eric Lengyel's `Slug` and Raph Levien's `Vello`
 
-Even MSDF hits a fundamental Nyquist limit when two distinct strokes pass closer than a single texel in the texture atlas—a routine occurrence in complex $29\text{-stroke}$ Kanji like `鬱` or dense UI icon sets.
+MSDF quality depends on atlas resolution, distance range, edge coloring, and shape complexity. Dense features can require more texels or careful configuration; there is no single per-texel Nyquist rule that predicts all failures.
 
-To achieve true resolution independence without texture atlases, modern GPU font engines—most notably <strong>Eric Lengyel's `Slug` algorithm (2017)</strong> and <strong>Raph Levien's WebGPU compute renderer `Vello`</strong>—upload the raw Quadratic/Cubic Bézier control points directly into GPU buffers (SSBOs), partition each glyph into horizontal and vertical spatial bands, and <strong>solve the quadratic ray-curve intersections and topological winding numbers analytically inside the fragment/compute shader for every pixel on screen</strong>. By classifying each curve's control-point Y-coordinates into a 3-bit equivalence class bitmask $(b_2 b_1 b_0)_2 \in \{0, \dots, 7\}$, `Slug` guarantees branchless, artifact-free winding number evaluation immune to floating-point endpoint dropouts at any zoom level from $8\,\text{px}$ to $80,000\,\text{px}$.
+Eric Lengyel's <strong>`Slug`</strong> renders vector outlines directly on the GPU without a precomputed glyph texture atlas; its published paper and reference shaders describe its own curve processing and numerical safeguards. <strong>Vello</strong> is a separate 2D rendering project with CPU, GPU, and experimental compute-renderer implementations. They use different architectures, and neither provides a general guarantee of artifact-free output at every scale, perspective, or workload.
 
 | Rendering Architecture | Core Representation | 3D / Zoom / Rotation | Crispness at $10\text{–}14\,\text{px}$ | Complex CJK Scalability | Representative Engines |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| <strong>CPU Raster + Hinting VM + Subpixel FIR</strong> | Per-size rasterized bitmap cache | Poor (requires re-rasterizing on scale/rotate) | <strong>Unmatched</strong> (TrueType VM + $3\times$ LCD FIR) | High (scales linearly with active glyph cache) | FreeType, Windows DirectWrite, macOS CoreText |
-| <strong>Single-Channel SDF (Valve 2007)</strong> | 1-channel Euclidean distance atlas | Good (fast, but rounds sharp corners) | Moderate (no grid-fitting; thin stems blur) | Limited (dense strokes merge in low-res atlas) | Unity Legacy, Source Engine, Mapbox GL |
-| <strong>Multi-Channel MSDF (`msdfgen` 2015)</strong> | 3-channel RGB directional distance atlas | <strong>Excellent</strong> ($\operatorname{median}(r,g,b)$ keeps corners sharp) | Good (clean analytical edges) | Moderate (requires larger atlas for dense Kanji) | Chlumský `msdfgen`, Unity TextMeshPro, Unreal UI |
-| <strong>Direct GPU Bézier Shader (`Slug` / `Vello`)</strong> | Raw Bézier control points + spatial bands in VRAM | <strong>Perfect</strong> (exact mathematical curves at infinite zoom) | Very Good (supports shader stem darkening) | <strong>Unmatched</strong> (zero texture baking; instant $50,000$ CJK glyphs) | Eric Lengyel `Slug`, Raph Levien `Vello`, Frostbite |
+| <strong>CPU rasterization with hinting</strong> | Rasterized glyphs, sometimes cached by size | May need rerasterization or another representation after scaling | Hinting can target small text; results depend on font and settings | Cache and renderer dependent | FreeType, DirectWrite, CoreText |
+| <strong>Single-channel SDF</strong> | Sampled distance texture | Efficient scaling within the represented distance field; corners/details can degrade | Hinting is separate from the field | Dense details may require higher resolution | Valve-style SDF implementations |
+| <strong>MSDF</strong> | Multi-channel sampled distance texture | Often preserves corners better than single-channel SDF; finite-resolution limits remain | Depends on atlas and reconstruction settings | Dense features may require more resolution | `msdfgen` and related renderers |
+| <strong>Direct GPU vector rendering (`Slug`; Vello uses separate renderer designs)</strong> | Vector paths or renderer-specific intermediate data | Resolution-flexible; quality depends on method and workload | Depends on hinting, filtering, and target size | Avoids a fixed bitmap atlas in some designs; performance depends on scene and implementation | Eric Lengyel `Slug`; Linebender Vello |
 
 ---
 
-## 7. Conclusion: A Symphony of Mathematics in $144$ Squares of Light
+## 7. Conclusion: A Rendering Pipeline with Many Trade-offs
 
-Every time your eyes glide across a line of $12\,\text{px}$ text on your screen, an extraordinary chain of mathematical theorems executes silently beneath the glass:
-- <strong>Bernstein basis polynomials</strong> and <strong>De Casteljau's subdivision</strong> sculpt resolution-independent curves confined strictly inside their convex hulls;
-- <strong>Topological winding numbers</strong> and <strong>analytical trapezoidal integration</strong> resolve complex self-overlapping contours and hollow counters into exact area integrals in a single linear prefix sum;
-- <strong>A stack-based bytecode Virtual Machine</strong> inside the `.ttf` file executes `MDAP`, `MIRP`, and `IUP` instructions in $26.6$ fixed-point arithmetic to lock vertical and horizontal stems onto the discrete Nyquist sampling grid;
-- <strong>A 5-tap Gibson FIR low-pass filter</strong> exploits the human retina's high luminance acuity and low chromatic acuity to triple horizontal resolution across physical RGB LCD subpixels, while <strong>gamma-correct linear-light alpha blending</strong> ($L = V^{2.2}$) preserves true physical stroke weights across light and dark modes;
-- And on the GPU, <strong>Multi-Channel Signed Distance Fields</strong> ($\operatorname{median}(r, g, b)$) and <strong>direct Bézier curve shaders (`Slug`)</strong> project razor-sharp typography across 3D worlds at hundreds of frames per second.
+Small-text rendering combines curve representation, fill rules, coverage estimation, optional hinting, filtering, color management, and display characteristics. The exact choices and visual results vary across typefaces and rendering systems.
+- <strong>Bernstein basis polynomials</strong> and <strong>De Casteljau's subdivision</strong> represent scalable curves that lie within the convex hulls of their control points;
+- <strong>Winding rules</strong> classify filled regions, while scanline accumulators can estimate pixel coverage for a chosen outline approximation;
+- <strong>Optional TrueType instructions</strong> can adjust outlines in a compatible interpreter; not every font provides them and not every renderer uses them;
+- <strong>LCD subpixel filtering</strong> can improve horizontal edge placement on compatible RGB-stripe panels; linear-light compositing is one color-management consideration, with the transfer function and pipeline depending on the renderer;
+- <strong>GPU techniques such as MSDF and direct outline rendering</strong> offer different trade-offs in texture use, scaling, and reconstruction quality;
 
-What feels like the simplest thing a computer does—putting tiny letters on a screen—is in truth one of the deepest, most elegant triumphs of applied mathematics and systems engineering in the history of computing.
+Text rendering is a combination of geometry, sampling, typography, and implementation choices. Understanding those trade-offs helps explain why the same text can look different across sizes, displays, and software.
+
+## References
+- [OpenType: Comparison of `glyf`, `CFF`, and `CFF2`](https://learn.microsoft.com/en-us/typography/opentype/spec/glyphformatcomparison)
+- [Microsoft OpenType: TrueType fundamentals](https://learn.microsoft.com/en-us/typography/opentype/spec/ttch01)
+- [Microsoft: ClearType antialiasing and supported LCD layouts](https://learn.microsoft.com/en-us/windows/win32/gdi/cleartype-antialiasing)
+- [FreeType API: LCD subpixel rendering and filter weights](https://freetype.org/freetype2/docs/reference/ft2-lcd_rendering.html)
+- [Chlumský, Sloup, and Šimeček: Improved Corners with Multi-Channel Signed Distance Fields (2018)](https://dcgi.fel.cvut.cz/en/publications/2018/sloup-cgf-msdf/)
+- [Lengyel: GPU-Centered Font Rendering Directly from Glyph Outlines (JCGT, 2017)](https://jcgt.org/published/0006/02/02/)
+- [Lengyel: A Decade of Slug (2026)](https://terathon.com/blog/decade-slug.html)
+- [Vello renderer architecture](https://github.com/linebender/vello/blob/main/ARCHITECTURE.md)
+- [W3C CSS Color 4: sRGB and linear-light color](https://www.w3.org/TR/css-color-4/)
+- [Khronos: GLSL `smoothstep` definition](https://registry.khronos.org/OpenGL/specs/gl/GLSLangSpec.1.20.pdf)

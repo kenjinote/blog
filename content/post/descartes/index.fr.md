@@ -1,6 +1,5 @@
 ---
-title: "René Descartes : Père de la philosophie moderne et fondateur de la géométrie analytique"
-date: "2026-09-24T19:44:38+09:00"
+title: "René Descartes : père de la philosophie moderne et pionnier de la géométrie analytique"
 description: "René Descartes est célèbre pour 'Je pense, donc je suis'. Nous explorons sa vie extraordinaire et la naissance de la géométrie analytique qui a révolutionné l'histoire des mathématiques."
 slug: "descartes"
 date: 2026-09-20T18:50:00+09:00
@@ -17,7 +16,7 @@ tags:
 
 [René Descartes](https://kenji.blog/fr/p/descartes/) (1596-1650) était un philosophe, mathématicien et scientifique français. Il a laissé la célèbre phrase "Je pense, donc je suis (Cogito, ergo sum)" et est largement connu comme le père de la philosophie moderne. Cependant, le rôle qu'il a joué dans l'histoire des mathématiques était tout aussi immense que ses réalisations philosophiques.
 
-La plus grande réalisation mathématique de [Descartes](https://kenji.blog/fr/p/descartes/) a été la création de la **géométrie analytique**, qui a fusionné l'algèbre et la géométrie. Dans cet article, nous expliquerons en détail les épisodes de sa vie et la révolution qu'il a apportée au monde des mathématiques.
+L’une des principales contributions mathématiques de [Descartes](https://kenji.blog/fr/p/descartes/) fut de contribuer au développement de la géométrie analytique, qui applique des méthodes algébriques à la résolution de problèmes géométriques. Pierre de Fermat apporta lui aussi d’importantes contributions de manière indépendante. Cet article retrace la vie de Descartes et les transformations que ses travaux ont apportées aux mathématiques.
 
 ## 2. La vie de [Descartes](https://kenji.blog/fr/p/descartes/) : Un voyageur de la pensée
 
@@ -43,9 +42,9 @@ flowchart TD
 
 Le "Discours de la méthode", publié anonymement par [Descartes](https://kenji.blog/fr/p/descartes/) en 1637, était accompagné de trois essais. L'un d'eux était la "Géométrie" (La Géométrie). Dans ce travail, il a présenté une idée révolutionnaire qui a réécrit l'histoire des mathématiques.
 
-### Invention du système de coordonnées
+### Le rapprochement de l’algèbre et de la géométrie
 
-Dans les mathématiques d'alors, "l'algèbre" traitant des formules et "la géométrie" traitant des formes étaient considérées comme des domaines entièrement séparés. [Descartes](https://kenji.blog/fr/p/descartes/) a découvert qu'en traçant deux droites numériques orthogonales (l'axe $x$ et l'axe $y$) sur un plan, n'importe quel point sur le plan pouvait être représenté comme une paire de deux nombres $(x, y)$. C'est ce que nous appelons actuellement le **système de coordonnées cartésiennes**.
+Dans *La Géométrie* (1637), Descartes contribua à rapprocher l’algèbre et la géométrie en traitant les longueurs de façon algébrique et en développant des méthodes algébriques pour résoudre des problèmes géométriques. L’ouvrage ne présente toutefois pas le repère moderne familier, où deux axes perpendiculaires fixes associent à chaque point un couple $(x, y)$. Descartes, Pierre de Fermat et des mathématiciens ultérieurs ont contribué au développement des méthodes de coordonnées, ensuite appelées coordonnées cartésiennes en hommage à Descartes.
 
 Cela a permis d'exprimer des formes géométriques (telles que des lignes, des cercles et des paraboles) sous forme d'équations algébriques et de les résoudre par le calcul. Par exemple, un cercle de rayon $r$ centré à l'origine est exprimé par l'équation suivante :
 
@@ -65,12 +64,12 @@ $$
 
 ## 4. Impact sur la philosophie et la science
 
-La géométrie analytique de [Descartes](https://kenji.blog/fr/p/descartes/) est devenue une fondation indispensable pour le développement ultérieur des mathématiques et de la physique. On peut dire que la création du calcul infinitésimal par [Isaac Newton](/fr/p/newton/) et [Gottfried Leibniz](https://kenji.blog/fr/p/leibniz/) n'a été possible qu'en raison du décor fourni par le système de coordonnées cartésiennes.
+L’approche algébrique de Descartes est devenue un élément important des fondements des mathématiques et de la physique ultérieures. Le développement du calcul infinitésimal par Newton et Leibniz s’est appuyé sur de nombreux progrès mathématiques et ne peut être attribué au seul repère cartésien.
 
 De plus, son "doute méthodique" en philosophie, une approche pour trouver des vérités certaines après avoir douté de tout, a établi l'esprit de rationalisme qui sert de fondement à la recherche scientifique.
 
 ## 5. Conclusion
 
-[Descartes](https://kenji.blog/fr/p/descartes/) était un homme qui aimait tellement la pensée qu'une anecdote raconte qu'il restait au lit jusqu'à tard dans la matinée à observer le mouvement d'une mouche au plafond. (Selon une théorie, essayer d'exprimer le mouvement de cette mouche a conduit à l'idée du système de coordonnées).
+Un récit populaire apparu plus tard raconte que Descartes, observant une mouche depuis son lit, aurait cherché à décrire sa position par des nombres et conçu ainsi le système de coordonnées. Aucun document historique ne confirme cette origine ; il vaut donc mieux la présenter comme une légende et non comme un fait établi.
 
-La vie et la pensée de [René Descartes](https://kenji.blog/fr/p/descartes/) continuent de nous donner beaucoup d'inspiration aujourd'hui, transcendant les frontières des disciplines académiques. Lorsque nous considérons que l'infographie d'aujourd'hui, l'IA et toutes sortes de technologies scientifiques fonctionnent sur le système de coordonnées qu'il a laissé derrière lui, nous pouvons à nouveau réaliser sa grandeur.
+La vie et la pensée de [René Descartes](https://kenji.blog/fr/p/descartes/) continuent d’inspirer des personnes de disciplines diverses. Les méthodes de coordonnées utilisées aujourd’hui en infographie et en science se sont développées au fil du temps grâce aux travaux de Descartes et de nombreux autres mathématiciens.

@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "article": "post/dependency-injection-inversion-of-control",
+  "source": "post/dependency-injection-inversion-of-control/index.md",
+  "sourceHash": "e9662385535130e02f8cc0073e8e8093c351576f6e67dfc9c0eae94791067cfe",
+  "status": "full_scope_ai_review_integrated_unpublished",
+  "updatedAt": "2026-12-16",
+  "reviewer": "Codex (AI)",
+  "translationsAvailable": [
+    "post/dependency-injection-inversion-of-control/index.en.md",
+    "post/dependency-injection-inversion-of-control/index.ar.md",
+    "post/dependency-injection-inversion-of-control/index.de.md",
+    "post/dependency-injection-inversion-of-control/index.es.md",
+    "post/dependency-injection-inversion-of-control/index.fr.md",
+    "post/dependency-injection-inversion-of-control/index.hi.md",
+    "post/dependency-injection-inversion-of-control/index.id.md",
+    "post/dependency-injection-inversion-of-control/index.ko.md",
+    "post/dependency-injection-inversion-of-control/index.pt.md",
+    "post/dependency-injection-inversion-of-control/index.ru.md",
+    "post/dependency-injection-inversion-of-control/index.zh-cn.md",
+    "post/dependency-injection-inversion-of-control/index.zh-tw.md"
+  ],
+  "translationsReviewed": [
+    "post/dependency-injection-inversion-of-control/index.ar.md",
+    "post/dependency-injection-inversion-of-control/index.de.md",
+    "post/dependency-injection-inversion-of-control/index.en.md",
+    "post/dependency-injection-inversion-of-control/index.es.md",
+    "post/dependency-injection-inversion-of-control/index.fr.md",
+    "post/dependency-injection-inversion-of-control/index.hi.md",
+    "post/dependency-injection-inversion-of-control/index.id.md",
+    "post/dependency-injection-inversion-of-control/index.ko.md",
+    "post/dependency-injection-inversion-of-control/index.pt.md",
+    "post/dependency-injection-inversion-of-control/index.ru.md",
+    "post/dependency-injection-inversion-of-control/index.zh-cn.md",
+    "post/dependency-injection-inversion-of-control/index.zh-tw.md"
+  ],
+  "reviewedTranslationCount": 12,
+  "partialWork": {
+    "verifiedFinding": "docs/translation-review/dependency-injection-inversion-of-control-partial-2026-12-12.json",
+    "scope": "Five verified article/diagram accuracy corrections made in source and all 12 translations; current hashes recorded in partial evidence.",
+    "statusNote": "All twelve translations have exact-hash full AI records in the ledger. The final Russian diagram label and German testability wording were corrected, and generated locale pages were rebuilt and checked.",
+    "generatedOutput": {
+      "evidence": "docs/translation-review/post/dependency-injection-inversion-of-control/render-2026-12-16.json",
+      "result": "Article-slice Hugo build generated 13 configured locale pages; canonical URL, language/direction, 14 unique hreflang values and target existence, four Java blocks and one Mermaid block checked.",
+      "limitations": "Target-only Portuguese theme warnings are recorded; full production build, publication and post-publication verification remain outstanding."
+    }
+  },
+  "remaining": [
+    "A full production-site build, native-speaker review, publication, and post-publication verification remain outstanding."
+  ],
+  "statusNote": "All 12 configured translations have current full-scope AI review records. Article-slice build and route checks passed; full production and live checks remain pending.",
+  "buildEvidence": "docs/translation-review/post/dependency-injection-inversion-of-control/render-2026-12-16.json"
+}

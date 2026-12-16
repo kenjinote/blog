@@ -106,3 +106,20 @@ graph TD
 邊緣運算並非要取代雲端，相反地，它是將雲端價值最大化不可或缺的夥伴。在邊緣過濾低價值的大量原始資料，並在本地做出需要即時性的判斷；而長期洞察的萃取和整個系統的協調（Orchestration）則由雲端負責。
 
 這種「職責分散」，正是支撐未來數千億裝置相連的 IoT 社會，唯一可持續的架構。軟體工程師和架構師必須擺脫完全依賴雲端的思維，具備設計跨越整個系統的資料流動和處理最佳配置的觀點，這是未來時代的強烈需求。
+
+## 部署方式應依具體情境決定
+
+裝置數量、車輛資料量與雲端往返延遲都沒有適用所有情境的固定數值，實際情況取決於感測器設定、網路路徑、壓縮、壅塞與處理時間。Shannon 定理描述理想化假設下的通道理論容量，並不預測現實網路會崩潰。
+
+GDPR 對傳送個人資料至 EEA 以外設有條件，但也有適足性認定、適當保障措施等機制，並非全面禁止跨境傳輸。本機儲存也不會自動避免裝置遭竊或安全不足。無線通訊與運算的耗能比較取決於裝置、無線技術與工作週期。
+
+Edge 與 Fog 的定義邊界會因框架而異。TinyML 耗電量依裝置與模型而定，語音助理也不一定完全在裝置端處理。訓練與推論的位置應依工作負載選擇；有些系統較適合集中式雲端。
+
+## 參考資料
+
+- [IETF RFC 9556: IoT Edge Challenges and Functions](https://www.rfc-editor.org/rfc/rfc9556.html)
+- [NIST SP 500-325: Fog Computing Conceptual Model](https://csrc.nist.gov/pubs/sp/500/325/final)
+- [European Data Protection Board: International data transfers](https://www.edpb.europa.eu/sme/be-compliant/international-data-transfers_en)
+- [ITU-T L.1341 (2025): Energy efficiency in intelligent IoT platforms](https://www.itu.int/epublications/publication/itu-t-l-1341-2025-12-functional-requirements-for-energy-efficiency-in-intelligent-internet-of-things-platforms)
+- [Arm Learning Paths: Edge AI overview](https://learn.arm.com/learning-paths/embedded-and-microcontrollers/edge/overview/)
+- [AWS: What is edge inference?](https://aws.amazon.com/what-is/edge-inference/)

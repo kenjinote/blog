@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/index.de.md": {
+      "source": "post/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/index.ja.md",
+      "reviewedAt": "2026-12-17",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "sourceHash": "f0959a205ddd40f678552fdcfb752fb7cfd6775e380e36e9b4b16b64e94b26cc",
+      "translationHash": "5acc9b2d2eb5eb4732b3edd2e104d0ab222d0ce374025fede480b350f94f50ff",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the full German edition against the Japanese source and the article topic evidence: finite-testing scope; Halting/Rice limits; sound over-approximation; Hoare triples, weakest preconditions and termination; Dafny binary search; SMT/symbolic execution; model-checking assumptions, safety/liveness and fairness; BDD/BMC/k-induction/IC3; DynamoDB; Ariane 5; abstract interpretation and Astrée; numerical domains; Coq/Rocq, Lean, Isabelle, CompCert and seL4; comparison and AI conclusion. German is a concise edition; the claims and key limitations present in it were checked."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked German and English technical terms for partial correctness, total correctness, weakest precondition, ranking function, SMT theories, Kripke structures, LTL/CTL, Büchi automata, bounded model checking, abstract domains, Galois connection, widening, dependent types and proof kernels."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the 2^128 input-space calculation and years estimate, Rice statement scope, safety implication, Hoare and wp rules, binary-search bounds and decreases measure, temporal formulas, Buechi product, BMC bound, abstract interpretation Galois/post-fixpoint conditions, domain cost claims and case-study numbers with the Japanese source/topic records. German browser rendering produced 59 KaTeX expressions without errors."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared executable Java and Dafny token sequences against English and Japanese detailed editions; both match after comments/formatting are ignored. German omits the optional Python simulation and separate C example. Code was statically checked, not executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "The German source has 33 unique external URLs; all 33 render as href targets. The 13 locale alternate URLs have local targets in the article-slice build. There are 14 hreflang annotations including x-default; x-default and ja point to the same Japanese URL."
+        }
+      },
+      "summary": "Completed a full-edition AI comparison of the current German translation against Japanese and the article’s topic-level review records. Removed a repeated liveness/fairness qualification and a repeated numeric-domain complexity paragraph. Verified formulas, Java/Dafny code tokens, citation targets, and the generated German page. This is a concise edition; omitted optional examples and section-level detail are recorded as limits.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native German editor has signed off.",
+        "Java and Dafny examples were compared statically but not executed.",
+        "The German edition is concise and omits the optional Python simulation and separate C example; it also condenses the source structure. This review does not claim structural parity.",
+        "Local article-slice rendering and links passed; full-site build, deployment and live-site verification remain pending.",
+        "The sitewide review queue remains in progress."
+      ]
+    }
+  }
+}

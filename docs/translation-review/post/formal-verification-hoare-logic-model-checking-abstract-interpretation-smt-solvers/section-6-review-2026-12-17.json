@@ -1,0 +1,81 @@
+{
+  "date": "2026-12-17",
+  "article": "post/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers",
+  "reviewer": "Codex (AI)",
+  "reviewKind": "ai",
+  "scope": "Section 6 comparison table and conclusion on AI-assisted formal verification, checked across all 13 published editions. Compared the four paradigms, foundations, representative tools, automation descriptions, application examples, formal-claim qualifications, AI capability/limitation wording, and key linked references. Translation depth varies; review is limited to these summary claims and the conclusion, not a second full review of every technical case summarized in the table.",
+  "sources": [
+    "https://www.amazon.science/publications/formally-verified-cloud-scale-authorization",
+    "https://www.amazon.science/blog/how-we-built-cedar-with-automated-reasoning-and-differential-testing",
+    "https://spinroot.com/spin/Man/Manual.html",
+    "https://sel4.org/Verification/proofs.html",
+    "https://aclanthology.org/2025.findings-emnlp.581/",
+    "https://proceedings.neurips.cc/paper_files/paper/2024/hash/62c6d7893b13a13c659cb815852dd00d-Abstract-Datasets_and_Benchmarks_Track.html"
+  ],
+  "corrections": "No correction was required. The table accurately presents the four method families at summary level and consistently limits guarantees to formalized properties and assumptions. The AWS authorization example is verified in Dafny; Cedar’s Dafny model is proved while the Rust implementation is differentially tested against it. The conclusion makes qualitative, conditional claims about AI assistance, warns that generated code/proofs can be wrong, and retains the trusted-kernel, specification, assumption, timeout, unknown-result, and alarm qualifications; it does not make a quantitative or universal productivity claim.",
+  "checks": {
+    "fourPillars": "Deductive verification, model checking, abstract interpretation, and interactive theorem proving rows match their article discussions; automation is described with finite-state modeling, invariant/proof obligations, analysis support, and human proof construction appropriately qualified.",
+    "awsExamples": "AWS cloud-scale authorization paper describes an implementation in Dafny; Cedar sources distinguish the proved Dafny model from the Rust implementation checked by differential testing.",
+    "aiFrontier": "No benchmark score or blanket productivity assertion is given. The prose correctly treats LLM output as candidates requiring formal checking and preserves the limits of formal statements and trusted components. Research evaluations are task-specific and variable.",
+    "execution": "No example program or formal proof was executed as part of this editorial review."
+  },
+  "editions": {
+    "ja": {
+      "file": "index.ja.md",
+      "sha256": "587e3c1c3ef583596b286e90c002a30255bba9f0a6e9318dc2c0b4fee7d55af5"
+    },
+    "en": {
+      "file": "index.en.md",
+      "sha256": "015d593884c9cc1482680f13f652882b67f1555e2dc3b8679de2a56ea19fa169"
+    },
+    "ar": {
+      "file": "index.ar.md",
+      "sha256": "75f5fae2fb0a11a68795105e36b15a356a8edac20ecb522ce90617316bf59ddf"
+    },
+    "de": {
+      "file": "index.de.md",
+      "sha256": "006d6e8fa36da8f56db6a4f7388115bdda7a411079aa13d41aac30179eefb7b7"
+    },
+    "es": {
+      "file": "index.es.md",
+      "sha256": "8b7b02fcd42b396c0511101b0417cab57e2f0436072c4430c852796f7d078304"
+    },
+    "fr": {
+      "file": "index.fr.md",
+      "sha256": "5c5cc1a9b37ac1594559143596a7b01c2765bcf136449d6f54234a452c11884e"
+    },
+    "hi": {
+      "file": "index.hi.md",
+      "sha256": "2e869dcc15b5eed48a1c7726ebf6ea2ff49b576416fed1862253b881b789f5d8"
+    },
+    "id": {
+      "file": "index.id.md",
+      "sha256": "ab70340881c68fcf3e788254c6fc408ae579d55efe30d388b60865f3d3315467"
+    },
+    "ko": {
+      "file": "index.ko.md",
+      "sha256": "d15ef0c180c0296c85f1dd2e42fdbd43eca20004ae086504f9a576c4b95818ec"
+    },
+    "pt": {
+      "file": "index.pt.md",
+      "sha256": "5cc13c2412e6bac671a7b01cd78829562741f12af9de13d033e93a09e00a8d8f"
+    },
+    "ru": {
+      "file": "index.ru.md",
+      "sha256": "0f49eb0947df7f4033eb823191e2f19355adf6b8e3d253392ad6e55f02e507e7"
+    },
+    "zh-cn": {
+      "file": "index.zh-cn.md",
+      "sha256": "d27ad75981cdb76a0bd7426f718c6d2d1c64eb1502375a2c287611b819850205"
+    },
+    "zh-tw": {
+      "file": "index.zh-tw.md",
+      "sha256": "8946525be47c7163d4e5c99dc2805a119c4ec997b94252488f8e284d9a5539b8"
+    }
+  },
+  "limitations": [
+    "AI review only; no native-language human sign-off.",
+    "The comparison table summarizes topics reviewed in separate section records; this record does not independently re-audit every source claim in those sections.",
+    "Publication and live verification remain pending."
+  ]
+}

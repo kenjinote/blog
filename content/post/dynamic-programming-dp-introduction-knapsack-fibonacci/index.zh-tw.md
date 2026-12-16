@@ -1,6 +1,5 @@
 ---
 title: "動態規劃（DP）入門與經典問題（背包問題、費氏數列）"
-date: "2026-09-24T19:44:38+09:00"
 description: "演算法的難關「動態規劃(DP)」。以費氏數列和背包問題為例，淺顯易懂地解說記憶化遞迴與由下而上方式的差異。"
 slug: "dynamic-programming-dp-introduction-knapsack-fibonacci"
 date: 2026-09-22T04:00:00+09:00
@@ -34,7 +33,7 @@ DP 大致可分為 2 種實作作法。
 ### 1. 記憶化遞迴（由上而下方式）
 從大問題出發，遞迴地呼叫較小的問題。此時，將計算過一次的結果儲存（記憶）於陣列或雜湊表中，當相同問題再次出現時，不再重新計算，而是回傳記憶的值。
 
-### 2. 由下而上方式（分治法與表格填寫）
+### 2. 由下而上方式（表格填充）
 從最小的問題開始依序計算解答，並記錄於陣列（DP 表格）中。利用較小問題的解答來逐漸解開較大的問題，最終得出想求之問題的解。
 
 
@@ -127,6 +126,23 @@ def fib_dp(n):
 準備陣列 `dp` ，從索引值較小的地方開始依序填寫。這就是典型的 DP 表格用法。
 
 
+
+
+### 將輔助空間降至 O(1)
+
+每一步只需要前兩個值，因此可用兩個變數取代表格。輔助空間為O(1)，不計逐漸增大的整數本身所需的儲存。
+
+```python
+def fib_optimized(n):
+    # Assume n >= 0
+    if n == 0:
+        return 0
+    prev2, prev1 = 0, 1
+    for _ in range(2, n + 1):
+        prev2, prev1 = prev1, prev1 + prev2
+    return prev1
+```
+
 # 4. 應用篇：背包問題
 
 DP 的真本事，會在求解最佳化問題時發揮出來。在此我們來思考著名的「0-1 背包問題」。
@@ -154,10 +170,9 @@ $dp[i][w]$ ：從最初的 $i$ 個物品中，挑選重量總和在 $w$ 以下�
 因此，遞迴關係式如下所示。
 
 $$
-dp[i][w] = 
-\begin{cases}
-\max(dp[i-1][w], dp[i-1][w - w_i] + v_i) & \text{如果 } w \ge w_i \\
-dp[i-1][w] & \text{其他情況}
+dp[i][w]=\begin{cases}
+dp[i-1][w], & w<w_i,\\
+\max\{dp[i-1][w],dp[i-1][w-w_i]+v_i\}, & w\ge w_i.
 \end{cases}
 $$
 
@@ -207,13 +222,16 @@ def knapsack(weights, values, W):
 
 當給定兩個字串 $S$ 與 $T$ 時，求出最少需要對 $S$ 進行幾次「插入」、「刪除」、「替換」操作才能轉換為 $T$ 的問題。
 
+$$
+dp[i][0]=i,\qquad dp[0][j]=j.
+$$
+
 ### 遞迴關係式
 
 $$
-dp[i][j] = 
-\begin{cases}
-dp[i-1][j-1] & \text{如果 } S[i-1] == T[j-1] \\
-\min(dp[i][j-1], dp[i-1][j], dp[i-1][j-1]) + 1 & \text{其他情況}
+dp[i][j]=\begin{cases}
+dp[i-1][j-1], & S[i-1]=T[j-1],\\
+1+\min\{dp[i-1][j],dp[i][j-1],dp[i-1][j-1]\}, & S[i-1]\ne T[j-1].
 \end{cases}
 $$
 
@@ -246,14 +264,6 @@ def knapsack_optimized(weights, values, W):
 
 此外，在 DP 的除錯中， **將透過小規模輸入手動計算的表格與程式輸出的表格進行比較** 是最有效的。準備紙筆，實際畫出二維表格，就能清楚明瞭地知道「為什麼會變成這個遞迴關係式」、「在何處弄錯了轉移」。
 
-### 發展解說部分 40：DP 的極限與演算法選擇
-
-動態規劃的優勢在於避免子結構的重複，但即便如此，並非所有問題都能快速求解。例如，背包問題的計算[複雜度](/zh-tw/p/time-space-complexity-big-o-notation-examples/)為 $O(NW)$ ，這乍看之下像是多項式時間。然而，$W$ 是輸入的「值」，相對於輸入大小（位元數），它可能會是指數級的大小。我們將這種計算[複雜度](/zh-tw/p/time-space-complexity-big-o-notation-examples/)稱為 **虛擬多項式時間** 。
-
-如果 $W$ 非常大，光是確保陣列就會耗盡記憶體，迴圈次數也會變得非常龐大，因此將無法適用這種 DP 手法。在這種情況下，就必須切換成針對價值總和上限 $V$ 的 DP ，或是採用折半枚舉（Meet in the Middle）等其他作法。
-
-此外，在 DP 的除錯中， **將透過小規模輸入手動計算的表格與程式輸出的表格進行比較** 是最有效的。準備紙筆，實際畫出二維表格，就能清楚明瞭地知道「為什麼會變成這個遞迴關係式」、「在何處弄錯了轉移」。
-
 # 6. 結語
 
 動態規劃（DP）一開始可能會讓人覺得難以親近。然而，從費氏數列中「排除無謂的計算」這種直觀的理解出發，並循序漸進地邁向如背包問題的「狀態與轉移的定義」，就必定能夠熟練掌握。
@@ -262,3 +272,8 @@ def knapsack_optimized(weights, values, W):
 **「該狀態可以從什麼樣的較小狀態計算出來（遞迴關係式）」**
 
 要培養出看透這 2 點的能力，最好的捷徑就是多接觸問題，並親手畫出 DP 表格。請務必以本文中學到的知識為武器，試著挑戰看看。
+
+## References
+
+- [MIT OpenCourseWare: Dynamic Programming I — Fibonacci, Shortest Paths](https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-fall-2011/ea1cb4a29625017bdbcaf2dfd61b179e_MIT6_006F11_lec19_orig.pdf)
+- [University of Maryland: Dynamic Programming and the 0-1 Knapsack Problem](https://www.cs.umd.edu/class/spring2025/cmsc451-0101/Lects/cmsc451-spring25-lects.pdf)

@@ -57,7 +57,7 @@ public static int binarySearch(int[] a, int key) {
 }
 ```
 
-When the array is large enough for `low + high` to exceed the maximum value of a 32-bit signed integer ($2^{31} - 1 = 2,147,483,647$), the addition wraps into a <strong>negative number</strong> via two's-complement overflow. Then `mid` becomes negative and `a[mid]` causes an `ArrayIndexOutOfBoundsException`. This illustrates how a test suite that does not exercise arrays and search ranges at the relevant boundary can miss the bug.
+When the array is large enough for `low + high` to exceed the maximum value of a 32-bit signed integer ($2^{31} - 1 = 2,147,483,647$), Java wraps the sum into a <strong>negative number</strong> via two's-complement overflow; the addition itself does not throw. The resulting negative `mid` can make `a[mid]` throw an `ArrayIndexOutOfBoundsException`. This illustrates how a test suite that does not exercise arrays and search ranges at the relevant boundary can miss the bug ([Java Language Specification, §4.2.2](https://docs.oracle.com/javase/specs/jls/se17/html/jls-4.html#jls-4.2.2)).
 
 ### 1.2 Turing's Halting Problem (1936) and Rice's Theorem (1953)
 
@@ -165,7 +165,9 @@ Why does the rule work backward rather than forward? Consider the statement `x :
 
 $$Q[x+1 / x] \equiv (x + 1 > 5) \iff (x > 4)$$
 
-Thus $\{\,x > 4\,\}\; x := x + 1 \;\{\,x > 5\,\}$ is exact and loses zero information!
+This equivalence assumes unbounded mathematical integers. With fixed-width integers, overflow behavior must be part of the program model; in a wraparound model, the precondition $x > 4$ alone does not guarantee the postcondition.
+
+Thus $\{\,x > 4\,\}\; x := x + 1 \;\{\,x > 5\,\}$ is exact and loses zero information under mathematical integer arithmetic.
 
 #### 2. Sequential Composition and Conditional Branching
 
@@ -216,11 +218,15 @@ For a loop with guard $B$, body $S$, invariant $I$, precondition $P$, and postco
 3. <strong>Exit (Postcondition)</strong>: $(I \land \neg B) \implies Q$
 4. <strong>Termination (for total correctness)</strong>: under $I \land B$, a well-founded measure decreases on every execution of $S$.
 
+For a command $C$ with precondition $P$ and desired postcondition $Q$, the verification condition is $P \implies \text{wp}(C, Q)$. Loop invariants and termination measures generate additional obligations; an SMT solver can help check them but does not make arbitrary verification automatic.
+
+$$\text{VC} : \quad P \implies \text{wp}(C, Q)$$
+
 ### 2.4 Walkthrough: Specifying Binary Search and Its Proof Obligations in Dafny
 
-Let us apply Floyd-Hoare logic and weakest preconditions directly to Joshua Bloch's binary search bug from Section 1.1, and see how modern deductive verification languages—such as <strong>Dafny</strong> (Microsoft Research), <strong>Frama-C</strong> (for C), <strong>SPARK Ada</strong>, and <strong>Verus</strong> (for Rust)—discharge these proofs automatically via the <strong>Z3 SMT Solver</strong>.
+Let us apply Floyd-Hoare logic and weakest preconditions to Joshua Bloch's binary search bug from Section 1.1. Tools such as <strong>Dafny</strong>, <strong>Frama-C</strong>, <strong>SPARK</strong>, and <strong>Verus</strong> can generate and check proof obligations, but the arithmetic model, supported solver theories, annotations, and degree of automation depend on the tool and configuration. The example below is an explicit signed 32-bit safety model, not a claim that every tool inserts or automatically discharges this obligation.
 
-When a verification compiler analyzes the buggy statement `mid := (low + high) / 2` over 32-bit signed two's-complement integers (where $\text{MAX\_INT} = 2^{31} - 1$), it automatically injects an implicit safety precondition requiring that every arithmetic operation stays within hardware bounds:
+For the buggy statement `mid := (low + high) / 2`, suppose we require the signed 32-bit addition to preserve the corresponding mathematical sum, where $\text{MAX\_INT} = 2^{31} - 1$. Under the inclusive-loop bounds shown in Section 1.1, one resulting no-overflow obligation is:
 
 $$\text{VC}_{\text{overflow}} : \quad (0 \le \text{low} \le \text{high} < \text{len} \le \text{MAX\_INT}) \implies (\text{low} + \text{high} \le \text{MAX\_INT})$$
 
@@ -228,7 +234,7 @@ To test whether $\text{VC}_{\text{overflow}}$ is universally valid, a verifier c
 
 $$\text{Counterexample}: \quad \text{len} = 1,600,000,000, \quad \text{low} = 1,200,000,000, \quad \text{high} = 1,200,000,001$$
 
-This is a loop state satisfying $0 \le low < high < len$, with $\text{low} + \text{high} = 2,400,000,001 > 2,147,483,647$, so the addition overflows a 32-bit signed integer.
+This is a loop state satisfying $0 \le low < high < len$, with $\text{low} + \text{high} = 2,400,000,001 > 2,147,483,647$, so the mathematical sum cannot be represented as a signed 32-bit value. In Java, integer overflow wraps to a value represented by the low-order bits; the addition itself does not throw. Here the wrapped midpoint can become negative, and the subsequent array access can throw `ArrayIndexOutOfBoundsException` ([Java Language Specification, §4.2.2](https://docs.oracle.com/javase/specs/jls/se17/html/jls-4.html#jls-4.2.2)).
 
 For binary search, computing the midpoint as `low + (high - low) / 2` avoids the `low + high` overflow under the usual range invariants. The following Dafny example gives the search specification and loop invariants. Dafny's `int` is an unbounded mathematical integer, so this example does not model Java's 32-bit arithmetic. To verify machine-integer overflow, use a bit-vector type such as `bv32` or explicit range constraints. This snippet was reviewed statically and was not run through Dafny here:
 
@@ -269,7 +275,11 @@ method BinarySearch(a: array<int>, key: int) returns (index: int)
 }
 ```
 
-The example illustrates proof obligations for the stated specification and Dafny’s mathematical-integer model; it was reviewed statically but not run through Dafny. The proof depends on the stated sortedness precondition and the implementation shown. We can organize the obligations as follows:
+The example illustrates proof obligations for the stated specification and Dafny’s mathematical-integer model; it was reviewed statically but not run through Dafny. The proof depends on the stated sortedness precondition and the implementation shown. The loop invariant is the conjunction:
+
+$$I(\text{low}, \text{high}) \equiv (0 \le \text{low} \le \text{high} \le N) \land \left(\forall k \in [0, N),\; k \notin [\text{low}, \text{high}) \implies a[k] \neq \text{key}\right)$$
+
+We can organize the obligations as follows:
 1. <strong>Initialization</strong>: Before the loop, $\text{low}=0$ and $\text{high}=N$. The bounds invariant holds. The interval outside $[0,N)$ contains no array indices, so the exclusion invariant holds vacuously.
 2. <strong>Search bounds and array safety</strong>: Inside the loop body, $I_1 \land (\text{low} < \text{high})$ holds. Because Dafny `int` is mathematical, fixed-width overflow does not arise in this example. Integer division gives $0 \le \lfloor(\text{high} - \text{low})/2\rfloor < \text{high} - \text{low}$, which implies:
      $$0 \le \text{low} \le \underbrace{\text{low} + \left\lfloor\frac{\text{high} - \text{low}}{2}\right\rfloor}_{\text{mid}} < \text{high} \le a.\text{Length}$$
@@ -278,22 +288,22 @@ The example illustrates proof obligations for the stated specification and Dafny
 4. <strong>Guaranteed Termination</strong>: The ranking function $V = \text{high} - \text{low}$ is positive on loop entry ($\text{low} < \text{high} \implies V \ge 1$). Since $\text{low} \le \text{mid} < \text{high}$, the first branch sets $\text{low}' = \text{mid} + 1 > \text{low}$ (decreasing $V$ to $\text{high} - \text{mid} - 1 < V$), and the second branch sets $\text{high}' = \text{mid} < \text{high}$ (decreasing $V$ to $\text{mid} - \text{low} < V$). Thus the loop must terminate.
 5. <strong>Postcondition at Exit</strong>: If the loop exits normally and returns `-1`, we have $I_1 \land I_2 \land \neg(\text{low} < \text{high})$. Combining $\text{low} \le \text{high}$ with $\text{low} \ge \text{high}$ forces $\text{low} = \text{high}$. The half-open interval $[\text{low}, \text{high})$ collapses to the empty set $\emptyset$! Substituting $[\text{low}, \text{high}) = \emptyset$ into $I_2$ yields $\forall i \in [0, N),\; a[i] \neq \text{key}$, which proves Postcondition $Q_2$.
 
-### 2.5 Inside SMT Solvers (Z3, CVC5) and Symbolic Execution
+### 2.5 Inside SMT Solvers (Z3, cvc5) and Symbolic Execution
 
-The automated reasoning powerhouse underneath Dafny, Frama-C, Boogie, and KLEE is the <strong>SMT (Satisfiability Modulo Theories) Solver</strong>, pioneered by systems like <strong>Z3</strong> (developed by Leonardo de Moura and Nikolaj Bjørner at Microsoft Research) and <strong>CVC5</strong>.
+Many program verifiers and symbolic-execution tools rely on <strong>SMT (Satisfiability Modulo Theories) solvers</strong>. For example, Dafny verifies programs through Boogie and Z3; KLEE has a solver chain that can be configured to use STP or Z3. <strong>Z3</strong> and <strong>cvc5</strong> are separate SMT solvers with their own supported theories and solving strategies ([Dafny verification documentation](https://dafny.org/dafny/VerificationOptimization/VerificationOptimization.html), [KLEE solver-chain documentation](https://klee-se.org/docs/solver-chain/), [Programming Z3](https://z3prover.github.io/papers/programmingz3), [cvc5 documentation](https://cvc5.github.io/docs/latest/)).
 
-Whereas a Boolean SAT solver handles propositional formulas over variables $p_i \in \{\text{True}, \text{False}\}$, an SMT solver checks satisfiability for supported first-order <strong>background theories</strong> using architectures such as <strong>DPLL(T) / CDCL(T)</strong>. Not every theory or formula is decidable by a practical solver; tools may return `unknown` or time out:
+Whereas a Boolean SAT solver handles propositional formulas over variables $p_i \in \{\text{True}, \text{False}\}$, an SMT solver checks satisfiability for supported first-order <strong>background theories</strong>. Many practical solvers combine Boolean search with theory-specific reasoning in architectures described as <strong>DPLL(T)</strong> or <strong>CDCL(T)</strong>; the details vary by solver. Not every theory or formula is decidable by a practical solver, and a query may return `unknown` or time out:
 
 - <strong>Theory of Equality with Uninterpreted Functions ($\mathcal{T}_{\text{EUF}}$)</strong>: Enforces congruence $x = y \implies f(x) = f(y)$ via the Congruence Closure graph algorithm.
-- <strong>Theory of Linear Integer and Real Arithmetic ($\mathcal{T}_{\text{LIA}}, \mathcal{T}_{\text{LRA}}$)</strong>: Solves systems of linear inequalities over $\mathbb{R}$ (Dual Simplex) and $\mathbb{Z}$ (Presburger arithmetic, branch-and-bound, Gomory cuts).
-- <strong>Theory of Fixed-Size Bit-Vectors ($\mathcal{T}_{\text{BV}}$)</strong>: Models exact 32-bit and 64-bit hardware two's-complement arithmetic, bitwise shifts (`<<`, `>>`), bitwise XOR, and modular wrap-around down to the individual bit ("bit-blasting").
+- <strong>Theory of Linear Integer and Real Arithmetic ($\mathcal{T}_{\text{LIA}}, \mathcal{T}_{\text{LRA}}$)</strong>: Represents linear constraints over mathematical integers or real numbers; the solving procedures and supported fragments vary by solver.
+- <strong>Theory of Fixed-Size Bit-Vectors ($\mathcal{T}_{\text{BV}}$)</strong>: Represents fixed-width operations such as 32-bit or 64-bit addition, shifts, XOR, and modular wrap-around. This can model machine-word behavior when the program's operations and width are encoded with matching bit-vector semantics.
 - <strong>Theory of Arrays ($\mathcal{T}_{\text{A}}$)</strong>: Reasons about memory heaps and arrays using McCarthy's Read-over-Write axioms:
   $$\begin{aligned}
   i = j &\implies \text{select}(\text{store}(a, i, v), j) = v \\
   i \neq j &\implies \text{select}(\text{store}(a, i, v), j) = \text{select}(a, j)
   \end{aligned}$$
 
-In <strong>Symbolic Execution</strong> (pioneered by James C. King in 1976 and modernized by tools like <strong>KLEE</strong> and <strong>angr</strong>), an interpreter executes a program using symbolic variables $\alpha, \beta$ instead of concrete inputs. Whenever execution reaches a conditional branch `if (cond)`, the engine forks the symbolic state, conjoining `cond` to the <strong>Path Condition ($\text{PC}$)</strong> on the `true` branch and $\neg\text{cond}$ on the `false` branch, querying Z3 at each step to prune infeasible paths and automatically synthesize concrete inputs that trigger assertions or memory bugs.
+In <strong>symbolic execution</strong>, described by James C. King in 1976, an engine runs a program with symbolic values such as $\alpha, \beta$ instead of choosing one concrete input ([King, “Symbolic Execution and Program Testing”](https://doi.org/10.1145/360248.360252)). At a branch `if (cond)`, an engine can explore states constrained by `cond` and by $\neg\text{cond}$, adding each condition to that state's <strong>path condition ($\text{PC}$)</strong>. It may query a configured constraint solver to discard infeasible paths; a satisfying model can provide a concrete test input for an explored path. KLEE, for instance, supports a configurable solver backend rather than requiring Z3 for every query ([KLEE overview](https://github.com/klee/klee/blob/master/docs/overview)). Path growth and resource limits mean symbolic execution does not guarantee that every path will be explored.
 
 ---
 
@@ -301,25 +311,25 @@ In <strong>Symbolic Execution</strong> (pioneered by James C. King in 1976 and m
 
 ### 3.1 Reactive Systems and Kripke Structures
 
-Floyd-Hoare logic excels at sequential programs that transform an initial state into a final state upon termination. However, operating system kernels, multi-core cache-coherency protocols, and cloud distributed systems (such as Paxos, Raft, Amazon S3, and DynamoDB) are <strong>concurrent, non-deterministic, reactive systems</strong>. They are designed to run continuously, where correctness depends not on a final return value, but on the <strong>infinite sequence of state transitions over time</strong> across all possible thread and message interleavings.
+Floyd-Hoare logic is commonly used to specify how a computation transforms an initial state and what must hold when it terminates. Many operating-system protocols, cache-coherency protocols, and distributed services are instead <strong>concurrent, nondeterministic, reactive systems</strong>: they interact over time, and their correctness depends on possible state-transition sequences and thread or message interleavings.
 
-To verify such systems automatically, <strong>Edmund M. Clarke</strong>, <strong>E. Allen Emerson</strong>, and <strong>Joseph Sifakis</strong> independently invented <strong>Model Checking</strong> in 1981 (for which they shared the 2007 Turing Award), while <strong>Leslie Lamport</strong> developed the <strong>Temporal Logic of Actions (TLA+)</strong> (2013 Turing Award).
+Temporal model checking grew from independent work by <strong>Edmund M. Clarke</strong> and <strong>E. Allen Emerson</strong> in 1981, and by <strong>Jean-Pierre Queille</strong> and <strong>Joseph Sifakis</strong> in 1982. Clarke, Emerson, and Sifakis shared the 2007 Turing Award for their roles in developing model checking. <strong>Leslie Lamport</strong> developed the <strong>Temporal Logic of Actions (TLA+)</strong>; the 2013 Turing Award recognized his contributions to distributed and concurrent systems ([Clarke and Lerda, 2007](https://www.cs.cmu.edu/~flerda/publications/clarke07model.pdf), [ACM award announcement](https://www.acm.org/binaries/content/assets/press_releases/turing-award-13b.pdf)).
 
-In model checking, a concurrent hardware or software design is formalized as a <strong>Kripke Structure</strong> $M$:
+In finite-state model checking, a concurrent hardware or software design is represented by a finite <strong>Kripke structure</strong> $M$ (or by a finite abstraction of the design). A result applies to the encoded states, transitions, and assumptions; it does not establish properties of behavior omitted from that model:
 
 $$M = (S, S_0, R, L)$$
 
 where:
 - $S$ is a (typically finite) set of all possible system states,
 - $S_0 \subseteq S$ is the set of initial states,
-- $R \subseteq S \times S$ is a <strong>total transition relation</strong> ($\forall s \in S,\, \exists s' \in S \text{ such that } (s, s') \in R$; deadlocked or halting states are modeled with self-loops $(s, s) \in R$), and
+- $R \subseteq S \times S$ is a <strong>total transition relation</strong> ($\forall s \in S,\, \exists s' \in S \text{ such that } (s, s') \in R$; under the infinite-path convention used here; a deadlocked or halting state can be completed with a self-loop $(s, s) \in R$), and
 - $L : S \to 2^{AP}$ is a labeling function mapping each state $s$ to the set of <strong>Atomic Propositions ($AP$)</strong> that hold true in $s$.
 
 An infinite execution path (trace) starting from $s_0 \in S_0$ is an infinite sequence of states $\pi = s_0, s_1, s_2, \dots$ such that $(s_i, s_{i+1}) \in R$ for all $i \ge 0$.
 
 ### 3.2 Temporal Logic (LTL and CTL): Specifying Safety and Liveness
 
-In 1977, <strong>Amir Pnueli</strong> (1996 Turing Award) proposed using <strong>Temporal Logic</strong> to specify properties of reactive systems over time without explicitly introducing clock variables. Two major temporal logics dominate formal verification: <strong>Linear Temporal Logic (LTL)</strong>, which reasons over individual linear execution paths $\pi$, and <strong>Computation Tree Logic (CTL)</strong>, which reasons over the branching tree of all possible futures starting from a state.
+In 1977, <strong>Amir Pnueli</strong> (1996 Turing Award) proposed using <strong>Temporal Logic</strong> to specify properties of reactive systems over time without explicitly introducing clock variables ([“The Temporal Logic of Programs”](https://doi.org/10.1109/SFCS.1977.32)). Two major temporal logics used in formal verification are <strong>Linear Temporal Logic (LTL)</strong>, which reasons over individual linear execution paths $\pi$, and <strong>Computation Tree Logic (CTL)</strong>, which reasons over the branching tree of possible futures starting from a state.
 
 Both logics employ four fundamental <strong>Temporal Operators</strong>:
 - <strong>$\mathbf{X}\, \varphi$ (Next)</strong>: $\varphi$ holds in the very next state $s_1$ of the path.
@@ -329,7 +339,7 @@ Both logics employ four fundamental <strong>Temporal Operators</strong>:
 
 In <strong>CTL</strong>, every temporal operator is immediately preceded by a <strong>Path Quantifier</strong>: either <strong>$\mathbf{A}$ (For All paths)</strong> or <strong>$\mathbf{E}$ (There Exists a path)</strong> branching from the current state (producing operators like $\mathbf{AG}, \mathbf{EG}, \mathbf{AF}, \mathbf{EF}, \mathbf{AU}, \mathbf{EU}$).
 
-A classic result by [Bowen Alpern and Fred B. Schneider](https://www.cs.cornell.edu/fbs/publications/DefLiveness.pdf) shows that every property can be expressed as the intersection of a safety property and a liveness property:
+A classic result by [Bowen Alpern and Fred B. Schneider](https://www.cs.cornell.edu/fbs/publications/DefLiveness.pdf) shows that every property over infinite execution sequences can be expressed as the intersection of a safety property and a liveness property:
 
 #### 1. Safety Properties ("Nothing bad ever happens")
 
@@ -355,7 +365,7 @@ $$\text{CTL}: \quad \mathbf{AG}\, (\mathbf{EF}\, \text{reset})$$
 
 How does an automata-theoretic LTL model checker such as Gerard Holzmann's <strong>SPIN</strong> algorithmically decide whether a Kripke structure $M$ satisfies an LTL formula $\varphi$ ($M \models \varphi$)?
 
-In this automata-theoretic approach, illustrated by <strong><a href="https://spinroot.com/spin/Man/ltl.html">SPIN</a></strong>, the verifier translates the logical verification problem into a graph-theoretic emptiness check over <strong>Büchi Automata</strong>—finite-state automata over infinite words ($\omega$-automata) that accept an infinite trace if and only if the trace visits the set of accepting states $F$ <strong>infinitely often</strong>:
+In this automata-theoretic approach, illustrated by <strong><a href="https://spinroot.com/spin/Man/ltl.html">SPIN</a></strong>, the verifier translates the logical verification problem into a graph-theoretic emptiness check over <strong>Büchi automata</strong>—finite-state automata over infinite words ($\omega$-automata). A Büchi automaton accepts an input trace exactly when it has a run on that trace that visits its accepting-state set $F$ <strong>infinitely often</strong>:
 
 1. Negate the specification $\varphi$ to obtain $\neg \varphi$ (describing all *bad* infinite executions that violate the specification).
 2. Construct a Büchi automaton $A_{\neg \varphi}$ that accepts precisely the infinite traces satisfying $\neg \varphi$.
@@ -364,7 +374,7 @@ In this automata-theoretic approach, illustrated by <strong><a href="https://spi
 
 $$\mathcal{L}(M) \subseteq \mathcal{L}(\varphi) \iff \mathcal{L}(M) \cap \mathcal{L}(\neg \varphi) = \emptyset \iff \mathcal{L}(M \times A_{\neg \varphi}) = \emptyset$$
 
-In a finite graph, an infinite path visits an accepting state $f \in F$ infinitely often if and only if there is a reachable cycle containing $f$—a <strong>lasso-shaped path</strong> (a finite stem from $s_0$ to $f$, followed by a cycle from $f$ back to $f$). Using Robert Tarjan's Strongly Connected Components (SCC) algorithm or Nested Depth-First Search (NDFS), the model checker searches $M \times A_{\neg \varphi}$ in linear time $O(|M| \cdot 2^{|\varphi|})$. If a lasso cycle is found, the model checker prints out the exact sequence of states and transitions as a <strong>step-by-step reproducible counterexample trace</strong>!
+In a finite graph, an accepting run exists exactly when the product has a reachable cycle that can visit an accepting state $f \in F$ infinitely often. This gives a <strong>lasso-shaped path</strong>: a finite stem from an initial product state to the cycle, followed by the cycle repeated indefinitely. Using algorithms such as Tarjan's Strongly Connected Components (SCC) algorithm or Nested Depth-First Search (NDFS), a model checker can search the product in time linear in its size, which is exponential in $|\varphi|$ for the standard LTL-to-Büchi construction. If such a lasso exists, the checker reports a counterexample trace in the model; whether that trace can be reproduced in an implementation depends on how faithfully the model represents it.
 
 ### 3.4 Taming the State Explosion Problem: BDDs, BMC, and IC3 / PDR
 
@@ -414,6 +424,8 @@ The inquiry report describes the following chain of technical events:
 5. The conversion raised an <strong>Operand Error</strong>; because this conversion was not protected against that error, the resulting software exception caused the SRI computer to declare a failure and shut down.
 6. The inquiry board reports that the standby SRI failed at H0+36.7 seconds and the active SRI, running identical software, failed for the same reason about 50 milliseconds later.
 7. The active SRI then transmitted diagnostic information on the bus. The On-Board Computer (OBC) misinterpreted it as flight data and used it to calculate a correction for an attitude deviation that had not occurred. It commanded large nozzle movements, and the resulting rapid attitude change led to the launcher's breakup.
+
+The alignment function that triggered the overflow was no longer needed after lift-off. An inherited Ariane 4 requirement kept it active for 50 seconds after the SRIs entered Flight Mode; on Ariane 5, that meant it continued running for about 40 seconds after lift-off.
 
 The event sequence and technical findings are documented in the <a href="https://esamultimedia.esa.int/docs/esa-x-1819eng.pdf">original Ariane 501 Inquiry Board report (English PDF)</a>.
 
@@ -466,23 +478,61 @@ flowchart TD
 
 ### 4.3 Numerical Abstract Domains (Intervals, Octagons, Polyhedra) and Widening ($\nabla$)
 
-The choice of abstract domain $\mathcal{A}$ governs the balance between <strong>precision</strong> (eliminating false alarms) and <strong>computational complexity</strong>:
+The choice of abstract domain $\mathcal{A}$ governs the balance between <strong>precision</strong> (how much it can reduce false alarms) and <strong>analysis cost</strong>, which varies with the program, implementation, and configuration.
 
-1. <strong>The Interval Domain ($\text{Intervals}$, Cousot & Cousot 1976)</strong>:
-   Approximates each variable $x_i$ independently by a bounding interval $[l_i, u_i]$ with $l_i, u_i \in \mathbb{Z} \cup \{-\infty, +\infty\}$. For example, $\alpha(\{1, 5, 10\}) = [1, 10]$. Interval arithmetic computes:
-   $$\begin{aligned}
-   [a, b] +^\# [c, d] &= [a + c,\; b + d] \\
-   [a, b] -^\# [c, d] &= [a - d,\; b - c]
-   \end{aligned}$$
-   To prevent loops like `while (x < 1000000) x++;` from requiring $1,000,000$ iterations to converge, Cousot & Cousot introduced the <strong>Widening Operator ($\nabla$)</strong>, which extrapolates unstable bounds directly to $\pm\infty$:
-   $$[a, b] \nabla [c, d] = \Big[\text{if } c < a \text{ then } -\infty \text{ else } a, \quad \text{if } d > b \text{ then } +\infty \text{ else } b\Big]$$
-   A widening can make this analysis converge to a finite post-fixpoint without iterating one million times. A narrowing strategy may recover a tighter interval for this example, but the result and number of iterations depend on the transfer functions, widening/narrowing choices, and iteration schedule; neither exactness nor a fixed iteration count is guaranteed in general.
-2. <strong>The <a href="https://mine.perso.lip6.fr/publi/article-mine-HOSC06.pdf">Octagon Domain</a> (Antoine Miné)</strong>:
-   Intervals are *non-relational*: if $x \in [0, 10]$ and we execute `y := x; z := x - y;`, the Interval domain forgets that $x = y$ and computes $z \in [0, 10] -^\# [0, 10] = [-10, 10]$. The <strong>Octagon domain</strong> tracks all two-variable relational inequalities of the form:
-   $$\pm x_i \pm x_j \le c$$
-   The constraints can be stored in Difference Bound Matrices (DBMs); a standard closure operation uses the Floyd-Warshall shortest-path algorithm in $O(n^3)$ time for rational or real constraints; a high-precision integer treatment can have an $O(n^4)$ worst case. In the example, after `y := x`, the octagon retains $x = y$, so the transfer for `z := x - y` yields $z = 0$.
-3. <strong>The <a href="https://doi.org/10.1016/j.entcs.2018.03.004">Convex Polyhedra Domain</a> (Cousot & Halbwachs 1978)</strong>:
-   Represents arbitrary linear inequalities over $n$ variables, such as $\sum_{i=1}^n a_i x_i \le c$. This can express rich linear relations, but worst-case cost can grow exponentially with dimension; the exact cost depends on the representation and operation.
+#### 1. The Interval Domain (Cousot & Cousot, 1976)
+
+The interval domain tracks each variable $x_i$ independently as a closed interval $[l_i, u_i]$, where $l_i, u_i \in \mathbb{Z} \cup \{-\infty, +\infty\}$. For the concrete set $S = \{1, 5, 6, 10\}$, its most precise interval abstraction fills the gaps:
+
+$$\alpha(S) = [1, 10], \qquad \gamma([1, 10]) = \{1, 2, 3, 4, 5, 6, 7, 8, 9, 10\}$$
+
+The abstract arithmetic operations on intervals include:
+
+$$\begin{aligned}
+[a, b] +^\# [c, d] &= [a + c,\; b + d] \\
+[a, b] -^\# [c, d] &= [a - d,\; b - c] \\
+[a, b] \times^\# [c, d] &= [\min(ac, ad, bc, bd),\; \max(ac, ad, bc, bd)]
+\end{aligned}$$
+
+For multiplication, finite endpoints use ordinary multiplication; infinite endpoints follow sign rules, with $0 \times (+\infty) = 0 \times (-\infty) = 0$ ([Miné's interval-arithmetic lecture notes](https://www.di.ens.fr/~rival/semverif-2014/sem-10-ia.pdf)).
+
+Interval analysis tracks bounds for each variable and can report when a computed range exceeds the safe range of a machine integer type. Establishing bounds for a specific Ariane 5 input requires an analysis configured with the implementation, input range, and numerical model. No measured Ariane 5 analysis result or run time is claimed here.
+
+#### 2. Widening ($\nabla$) for Finite Convergence
+
+Consider a loop that increments an integer from 0 to 1,000,000:
+
+```c
+int main(void) {
+    int x = 0;
+    while (x < 1000000) {
+        x = x + 1;
+    }
+    return 0;
+}
+```
+
+Naive interval iteration gives $I_0 = [0, 0]$, then $I_1 = [0, 0] \sqcup^\# [1, 1] = [0, 1]$, followed by $I_2 = [0, 2]$, and continues to grow. Reaching a stable interval by iteration alone can take many steps. The widening operator extrapolates growing bounds directly to $\pm\infty$ so an analysis can reach a sound post-fixpoint in finitely many steps:
+
+$$[a, b] \nabla [c, d] = \Big[\text{if } c < a \text{ then } -\infty \text{ else } a, \quad \text{if } d > b \text{ then } +\infty \text{ else } b\Big]$$
+
+A narrowing strategy may recover a tighter interval for this example. The result and number of iterations depend on the transfer functions, widening/narrowing choices, and iteration schedule; exactness or a fixed iteration count is not guaranteed in general.
+
+#### 3. Relational Domains: Octagons and Convex Polyhedra
+
+The interval domain is <em>non-relational</em>: it cannot retain relationships between variables. If $x \in [0, 10]$ and we execute `y := x; z := x - y;`, interval analysis records $x \in [0, 10]$ and $y \in [0, 10]$, then computes:
+
+$$z \in [0, 10] -^\# [0, 10] = [-10, 10]$$
+
+The analysis has lost the fact that $x = y$ and therefore that $z = 0$. Relational domains retain constraints between variables.
+
+The <strong>Octagon domain</strong>, introduced by Antoine Miné, tracks two-variable constraints of the form:
+
+$$\pm x_i \pm x_j \le c$$
+
+These constraints can be stored in Difference Bound Matrices (DBMs). A standard closure operation uses the Floyd-Warshall shortest-path algorithm in $O(n^3)$ time for rational or real constraints; a high-precision integer treatment can have an $O(n^4)$ worst case. In the example above, the octagon domain retains $x = y$, so the transfer for `z := x - y` yields $z = 0$ ([Miné, *The Octagon Abstract Domain*](https://mine.perso.lip6.fr/publi/article-mine-HOSC06.pdf)).
+
+The <strong>convex polyhedra domain</strong> (Cousot & Halbwachs, 1978) represents arbitrary linear inequalities over $n$ variables, such as $\sum_{i=1}^n a_i x_i \le c$. It can express rich linear relationships, but its worst-case cost can grow exponentially with dimension; the exact cost depends on the representation and operation ([Cousot & Halbwachs, 1978](https://doi.org/10.1016/j.entcs.2018.03.004)).
 
 | Abstract Domain | Mathematical Constraint Form | Relational? | Illustrative operation cost ($n$ vars) | Primary Strength & Trade-off |
 | :--- | :--- | :--- | :--- | :--- |
@@ -523,7 +573,7 @@ Coq/Rocq's core language is the <strong>Calculus of Inductive Constructions (CIC
 Two well-known projects demonstrate that formal verification has been applied to substantial software systems:
 
 1. <strong>CompCert — A C Compiler with a Machine-Checked Semantic-Preservation Proof (Xavier Leroy et al., INRIA)</strong>:
-   Even if you verify your C source code, a bug in `gcc` or `clang` can silently miscompile your code into buggy machine assembly. <strong>Xavier Leroy</strong> and collaborators developed <strong>CompCert</strong> in Coq/Rocq. Its machine-checked <strong>semantic-preservation theorem</strong> states, at a high level, that when compilation succeeds, generated-code behaviors are included among the behaviors allowed by the formal source semantics. The result is scoped to CompCert C, the modeled source and target semantics, and the verified compiler implementation; it does not certify the entire toolchain or execution environment. [CompCert development](https://compcert.org/doc/), [user manual](https://compcert.org/man/manual001.html):
+   Even if you verify your C source code, a bug in `gcc` or `clang` can silently miscompile your code into buggy machine assembly. <strong>Xavier Leroy</strong> and collaborators developed <strong>CompCert</strong> in Coq/Rocq, an optimizing compiler for a large, formally defined subset of C that targets several architectures. Its machine-checked <strong>semantic-preservation theorem</strong> states, at a high level, that when compilation succeeds, generated-code behaviors are included among the behaviors allowed by the formal source semantics. The result is scoped to CompCert C, the modeled source and target semantics, and the verified compiler implementation; it does not certify the entire toolchain or execution environment. [CompCert development](https://compcert.org/doc/), [user manual](https://compcert.org/man/manual001.html):
    $$\forall S, C.\; \text{Compile}(S) = \text{OK}(C) \implies \text{Behaviors}(C) \subseteq \text{Behaviors}(S)$$
    The 2011 Csmith study reported more than 325 previously unknown compiler bugs over a three-year testing effort. Among the compilers tested, the authors reported that Csmith could not find wrong-code errors in the then-current verified middle-end of CompCert. This is a result for the versions and components tested, not a general guarantee about every compiler component or build. [PLDI 2011 paper and materials](https://www.flux.utah.edu/paper/yang-pldi11/).
 2. <strong>seL4 — A Verified OS Microkernel (Gerwin Klein et al., NICTA / UNSW, 2009)</strong>:
@@ -535,7 +585,7 @@ Two well-known projects demonstrate that formal verification has been applied to
 
 | Verification Paradigm | Mathematical Foundation | Representative Tools | Automation Level | Flagship Industrial Applications | Core Strengths & Trade-offs |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| <strong>1. Deductive Verification</strong> | Floyd-Hoare Logic, Weakest Preconditions ($\text{wp}$), SMT Solvers | <strong>Dafny</strong>, <strong>Frama-C</strong>, <strong><a href="https://docs.adacore.com/spark2014-docs/html/ug/en/introduction.html">SPARK Ada</a></strong>, <strong>Verus</strong>, <strong>Z3</strong>, <strong>CVC5</strong> | Semi-Automatic (User/AI provides invariants; SMT proves VCs) | Cryptographic libraries, air traffic control (SPARK), <a href="https://www.amazon.science/publications/formally-verified-cloud-scale-authorization">AWS AuthV2 (verified in Dafny)</a> and <a href="https://www.amazon.science/blog/how-we-built-cedar-with-automated-reasoning-and-differential-testing">Cedar</a> (proved Dafny model; differentially tested Rust implementation) | Can prove specified functional properties relative to a formal specification; the result depends on that specification and its assumptions, and often requires loop invariants. |
+| <strong>1. Deductive Verification</strong> | Floyd-Hoare Logic, Weakest Preconditions ($\text{wp}$), SMT Solvers | <strong>Dafny</strong>, <strong>Frama-C</strong>, <strong><a href="https://docs.adacore.com/spark2014-docs/html/ug/en/introduction.html">SPARK Ada</a></strong>, <strong>Verus</strong>, <strong>Z3</strong>, <strong>CVC5</strong> | Semi-automatic (users provide invariants; SMT proves verification conditions) | Cryptographic libraries, air traffic control (SPARK), <a href="https://www.amazon.science/publications/formally-verified-cloud-scale-authorization">AWS AuthV2 (verified in Dafny)</a> and <a href="https://www.amazon.science/blog/how-we-built-cedar-with-automated-reasoning-and-differential-testing">Cedar</a> (proved Dafny model; differentially tested Rust implementation) | Can prove specified functional properties relative to a formal specification; the result depends on that specification and its assumptions, and often requires loop invariants. |
 | <strong>2. Model Checking</strong> | Kripke Structures, Temporal Logic (LTL/CTL), Büchi Automata, BDDs, IC3 | <strong>TLA+ (TLC)</strong>, <strong>SPIN</strong>, <strong>NuSMV / nuXmv</strong>, <strong>CBMC</strong>, <strong>Alloy</strong> | Automated exploration once a finite-state model and the property to check are specified (<a href="https://spinroot.com/spin/Man/Manual.html">SPIN manual</a>) | <strong>AWS S3 & DynamoDB</strong>, Paxos/Raft distributed protocols, CPU cache coherency | Can produce concrete counterexample traces in the analyzed model; whether they occur in an implementation depends on model correspondence, and state explosion remains a limit. |
 | <strong>3. Abstract Interpretation</strong> | Complete Lattices, Galois Connections $(\alpha,\gamma)$, Widening $\nabla$ | <strong>Astrée</strong>, <strong>Polyspace</strong>, <strong>Infer</strong> (Meta), <strong>ikos</strong> (NASA) | Automated for supported analyses; alarms and assumptions still need review | <strong>Astrée on Airbus A340</strong> flight-control C; later A380 analysis; automotive and mobile software | Can analyze large programs for specified properties; sound over-approximation may produce alarms, and claims are limited to the modeled properties. |
 | <strong>4. Interactive Theorem Proving</strong> | Coq/Rocq and Lean 4: Curry–Howard / dependent type theory<br>Isabelle/HOL: higher-order logic (HOL) / LCF-style inference | <strong>Coq (Rocq)</strong>, <strong>Lean 4</strong>, <strong>Isabelle/HOL</strong>, <strong>Agda</strong>, <strong>F&#42;</strong> | Interactive (human proof construction with tactic automation) | <strong>CompCert</strong> C compiler, <strong>seL4</strong> OS microkernel, <a href="https://project-everest.github.io/record/">Project Everest TLS 1.3 record layer</a> | Can express broad classes of properties. Coq/Rocq and Lean use small trusted kernels to check proof terms; Isabelle/HOL follows an LCF-style architecture with trusted inference rules. Assurance is scoped to the formalized statement and assumptions; proof effort can be high. |

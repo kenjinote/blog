@@ -1,6 +1,5 @@
 ---
-title: "René Descartes: Father of Modern Philosophy and Founder of Analytic Geometry"
-date: "2026-09-24T19:44:38+09:00"
+title: "René Descartes: Father of Modern Philosophy and a Pioneer of Analytic Geometry"
 description: "René Descartes is famous for 'I think, therefore I am'. We explore his extraordinary life and the birth of analytic geometry that revolutionized the history of mathematics."
 slug: "descartes"
 date: 2026-09-20T18:50:00+09:00
@@ -17,7 +16,7 @@ tags:
 
 [René Descartes](https://kenji.blog/en/p/descartes/) (1596-1650) was a French philosopher, mathematician, and scientist. He left the famous phrase "I think, therefore I am (Cogito, ergo sum)" and is widely known as the father of modern philosophy. However, the role he played in the history of mathematics was as immense as his philosophical achievements.
 
-[Descartes](https://kenji.blog/en/p/descartes/)' greatest mathematical achievement was the creation of **analytic geometry**, which merged algebra and geometry. In this article, we will explain in detail the episodes of his life and the revolution he brought to the world of mathematics.
+One of [Descartes](https://kenji.blog/en/p/descartes/)’s major mathematical achievements was helping develop analytic geometry, which uses algebraic methods to solve geometric problems. Pierre de Fermat also made important contributions independently. This article explores Descartes’s life and the changes his work brought to mathematics.
 
 ## 2. [Descartes](https://kenji.blog/en/p/descartes/)' Life: A Traveler of Thought
 
@@ -43,9 +42,9 @@ flowchart TD
 
 The "Discourse on the Method", published anonymously by [Descartes](https://kenji.blog/en/p/descartes/) in 1637, was accompanied by three essays. One of them was "Geometry" (La Géométrie). In this work, he presented a groundbreaking idea that rewrote the history of mathematics.
 
-### Invention of the Coordinate System
+### Connecting Algebra and Geometry
 
-In mathematics until then, "algebra" dealing with formulas and "geometry" dealing with shapes were considered entirely separate fields. [Descartes](https://kenji.blog/en/p/descartes/) discovered that by drawing two orthogonal number lines (the $x$-axis and the $y$-axis) on a plane, any point on the plane could be represented as a pair of two numbers $(x, y)$. This is what we currently call the **Cartesian coordinate system**.
+In *La Géométrie* (1637), Descartes helped connect algebra and geometry by treating lengths algebraically and using algebra to solve geometric problems. The book does not present the familiar modern coordinate plane, where two fixed perpendicular axes assign a pair $(x, y)$ to every point. Descartes, Pierre de Fermat, and later mathematicians contributed to the development of coordinate methods, which came to be called Cartesian coordinates in Descartes’s honor.
 
 This made it possible to express geometric shapes (such as lines, circles, and parabolas) as algebraic equations and solve them by calculation. For example, a circle with radius $r$ centered at the origin is expressed by the following equation:
 
@@ -65,12 +64,12 @@ $$
 
 ## 4. Impact on Philosophy and Science
 
-[Descartes](https://kenji.blog/en/p/descartes/)' analytic geometry became an indispensable foundation for the subsequent development of mathematics and physics. It can be said that the creation of calculus by [Isaac Newton](/en/p/newton/) and [Gottfried Leibniz](https://kenji.blog/en/p/leibniz/) was only possible because of the stage provided by the Cartesian coordinate system.
+Descartes’s algebraic approach became an important part of the foundation for later mathematics and physics. The development of calculus by Newton and Leibniz drew on many mathematical advances; it should not be attributed to the Cartesian coordinate system alone.
 
 In addition, his "methodological doubt" in philosophy, an approach to finding certain truths after doubting everything, established the spirit of rationalism that serves as the foundation of scientific inquiry.
 
 ## 5. Conclusion
 
-[Descartes](https://kenji.blog/en/p/descartes/) was a man who loved thought so much that an anecdote remains that he stayed in bed until late in the morning observing the movement of a fly on the ceiling. (According to one theory, trying to express the movement of this fly led to the idea of the coordinate system).
+A later popular story says that, while watching a fly from his bed, Descartes tried to describe its position numerically and thereby conceived the coordinate system. No historical evidence establishes this origin story, so it is best treated as a legend rather than a documented event.
 
-The life and thought of [René Descartes](https://kenji.blog/en/p/descartes/) continue to give us much inspiration today, transcending the boundaries of academic disciplines. When we consider that today's computer graphics, AI, and all kinds of scientific technology operate on the coordinate system he left behind, we can once again realize his greatness.
+The life and thought of [René Descartes](https://kenji.blog/en/p/descartes/) continue to inspire people across academic disciplines. The coordinate methods used in computer graphics and science today developed over time through the work of Descartes and many other mathematicians.

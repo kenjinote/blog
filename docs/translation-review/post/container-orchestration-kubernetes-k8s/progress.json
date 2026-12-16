@@ -1,0 +1,142 @@
+{
+  "status": "full_scope_ai_review_integrated_unpublished",
+  "checkedAt": "2026-11-28",
+  "reviewer": "Codex (AI)",
+  "reviewLedgerUpdated": true,
+  "article": "post/container-orchestration-kubernetes-k8s",
+  "sourceLocale": "ja",
+  "source": {
+    "path": "post/container-orchestration-kubernetes-k8s/index.md",
+    "bytes": 11742,
+    "sha256": "d8f5aee919c0db24f9f60beb289c54293166023da7609ea160ec66bef4178fdf",
+    "headings": 17,
+    "markdownLinks": 7,
+    "codeBlocks": 1,
+    "mathBlocks": 0
+  },
+  "locales": {
+    "ar": {
+      "path": "post/container-orchestration-kubernetes-k8s/index.ar.md",
+      "bytes": 13279,
+      "sha256": "69d5aaf405cbe8d12627d31dcd94b7a20adc9ff621c23f50a144b73dda5931fa",
+      "headings": 17,
+      "markdownLinks": 7,
+      "codeBlocks": 1,
+      "mathBlocks": 0
+    },
+    "de": {
+      "path": "post/container-orchestration-kubernetes-k8s/index.de.md",
+      "bytes": 10731,
+      "sha256": "e1dbf67512b022ca531377d72c7f5e311c1bdf507beefd8767ae3dc9131e6762",
+      "headings": 17,
+      "markdownLinks": 7,
+      "codeBlocks": 1,
+      "mathBlocks": 0
+    },
+    "en": {
+      "path": "post/container-orchestration-kubernetes-k8s/index.en.md",
+      "bytes": 9812,
+      "sha256": "3f99229811fc5354b0969c1efcdd1d2c79ababd0d673b727109197643826cd45",
+      "headings": 17,
+      "markdownLinks": 7,
+      "codeBlocks": 1,
+      "mathBlocks": 0
+    },
+    "es": {
+      "path": "post/container-orchestration-kubernetes-k8s/index.es.md",
+      "bytes": 10917,
+      "sha256": "4c65a427cb5295e9458057a842067b41b56616e8e165e165a2cb447ba964342a",
+      "headings": 17,
+      "markdownLinks": 7,
+      "codeBlocks": 1,
+      "mathBlocks": 0
+    },
+    "fr": {
+      "path": "post/container-orchestration-kubernetes-k8s/index.fr.md",
+      "bytes": 11572,
+      "sha256": "5e0c2c3a0a5dc83c601e987ed458c78f91f661006d4ed9ab36b769b0f4b6d1be",
+      "headings": 17,
+      "markdownLinks": 7,
+      "codeBlocks": 1,
+      "mathBlocks": 0
+    },
+    "hi": {
+      "path": "post/container-orchestration-kubernetes-k8s/index.hi.md",
+      "bytes": 18926,
+      "sha256": "c24c86382136af562d53fee2f66f81f8efc0de562ecd737e3369c552cdb5b0f5",
+      "headings": 17,
+      "markdownLinks": 7,
+      "codeBlocks": 1,
+      "mathBlocks": 0
+    },
+    "id": {
+      "path": "post/container-orchestration-kubernetes-k8s/index.id.md",
+      "bytes": 10398,
+      "sha256": "63e16944a003387cc6944bc4bd97343df1c670f96ae9856a14f61f9ebb9bc939",
+      "headings": 17,
+      "markdownLinks": 7,
+      "codeBlocks": 1,
+      "mathBlocks": 0
+    },
+    "ko": {
+      "path": "post/container-orchestration-kubernetes-k8s/index.ko.md",
+      "bytes": 11167,
+      "sha256": "0d1f2cf93549c7efab21b5b694abb7c4cb3737e1fa4bbc38ef00b451a7da0f41",
+      "headings": 17,
+      "markdownLinks": 7,
+      "codeBlocks": 1,
+      "mathBlocks": 0
+    },
+    "pt": {
+      "path": "post/container-orchestration-kubernetes-k8s/index.pt.md",
+      "bytes": 10653,
+      "sha256": "52f39bcc5aa26115842d3973d847754c272ac2ccb53851c549265be3e1110a8d",
+      "headings": 17,
+      "markdownLinks": 7,
+      "codeBlocks": 1,
+      "mathBlocks": 0
+    },
+    "ru": {
+      "path": "post/container-orchestration-kubernetes-k8s/index.ru.md",
+      "bytes": 15737,
+      "sha256": "7123c6d380511512a83e948669669c5951abf28f64b00d8b7f1d7876bd5ed728",
+      "headings": 17,
+      "markdownLinks": 7,
+      "codeBlocks": 1,
+      "mathBlocks": 0
+    },
+    "zh-cn": {
+      "path": "post/container-orchestration-kubernetes-k8s/index.zh-cn.md",
+      "bytes": 9047,
+      "sha256": "56b314c104989be81962f9d0a36d7228c5b5200cd10c0b551f919e1ce7b8001f",
+      "headings": 17,
+      "markdownLinks": 7,
+      "codeBlocks": 1,
+      "mathBlocks": 0
+    },
+    "zh-tw": {
+      "path": "post/container-orchestration-kubernetes-k8s/index.zh-tw.md",
+      "bytes": 9203,
+      "sha256": "2f7947635eb1456f7ae234537554125883669605386c5ccd4dc67351167b97b1",
+      "headings": 17,
+      "markdownLinks": 7,
+      "codeBlocks": 1,
+      "mathBlocks": 0
+    }
+  },
+  "missingLocales": [
+    "th"
+  ],
+  "completedScope": [
+    "Full meaning, terminology, link, and Mermaid review for Japanese and all 12 extant translations.",
+    "Revised the source and localized versions against official Kubernetes documentation."
+  ],
+  "remaining": [
+    "Thai translation is absent and unreviewed.",
+    "Site build, deployment, and post-publication checks remain pending."
+  ],
+  "buildAndPublicationCheck": "pending",
+  "updatedAt": "2026-12-16",
+  "buildEvidence": "docs/translation-review/post/container-orchestration-kubernetes-k8s/render-2026-12-16.json",
+  "sourceHash": "d8f5aee919c0db24f9f60beb289c54293166023da7609ea160ec66bef4178fdf"
+}

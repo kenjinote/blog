@@ -20,9 +20,9 @@ Bayangkan mengamati teks yang sedang Anda baca di layar saat ini menggunakan kac
 
 Namun, di dalam kisi sempit $12 \times 12$ tersebut, sistem operasi Anda merender puluhan ribu glif rumit setiap detik secara *real-time*: mulai dari kanji «鬱» yang memiliki $29$ guratan, huruf kecil serif Latin «`g`» bertingkat dua, hingga huruf «`m`» dengan tiga batang vertikal (Stems) berjarak sama. Setiap batang vertikal mempertahankan ketebalan dan kepekatan yang seragam, garis-garis horizontal yang rapat tidak pernah menyatu menjadi gumpalan hitam maupun hilang tertelan celah antar-piksel (Dropout), dan lengkungan diagonal mengalir mulus tanpa gerigi tangga (Jaggies).
 
-Dari sudut pandang <strong>Teori Informasi</strong> dan <strong>Pemrosesan Sinyal Digital (DSP)</strong>, fenomena sehari-hari ini adalah keajaiban rekayasa yang menantang batas <strong>Teorema Sampling Nyquist-Shannon</strong>. Jika kita langsung mengecilkan kontur vektor beresolusi tinggi ke kisi $12 \times 12$ secara geometris naif, frekuensi spasial tinggi di atas batas Nyquist akan mengalami *aliasing* parah dan menghancurkan huruf menjadi bercak abu-abu yang mustahil dibaca.
+Perenderan font tidak menghapus batas sampling. Kisi piksel kecil tidak dapat mempertahankan semua detail; karena itu, bergantung pada font dan perender, desain huruf, hinting, perkiraan cakupan, dan antialiasing dipadukan untuk menyeimbangkan keterbacaan dengan kesetiaan bentuk. Jumlah goresan saja tidak menentukan keterbacaan.
 
-Di balik ketajaman teks kecil ini terdapat setengah abad inovasi ilmu komputer: <strong>geometri komputasional</strong> (polinomial Bernstein dan kurva Bézier), <strong>topologi aljabar</strong> (bilangan lilitan / *winding number*), <strong>mesin virtual</strong> (*bytecode* yang dapat dieksekusi di dalam setiap file `.ttf`), <strong>psikofisika visual manusia dan filter digital FIR</strong> (rendering subpiksel ClearType), <strong>ilmu warna radiometrik</strong> (pencampuran alfa di ruang cahaya linier), serta <strong>algoritma shader GPU paralel</strong> (MSDF dan evaluasi kurva langsung `Slug`).
+Rendering font memadukan geometri komputasional, aturan pengisian kontur, hinting opsional, perkiraan cakupan piksel, antialiasing, dan komposisi warna. Metode GPU mencakup MSDF dan rendering outline vektor secara langsung. Detailnya bergantung pada font, sistem, dan rasterizer.
 
 ---
 
@@ -34,19 +34,19 @@ Terobosan hadir melalui <strong>Font Kontur Vektor (Outline Fonts)</strong>: dia
 
 ```mermaid
 flowchart TD
-    A["File Font OpenType (.ttf / .otf)<br/>Tabel SFNT: head, cmap, GSUB/GPOS, glyf atau CFF"] --> B["1. Pembentukan Teks / Shaping (HarfBuzz / DirectWrite / CoreText)<br/>Codepoint Unicode → ID Glif & Posisi Penempatan"]
-    B --> C["2. Ekstraksi Kontur & Transformasi Afin<br/>Penskalaan dari Kotak EM (2048 upem) ke Kisi Piksel PPEM"]
-    C --> D["3. Eksekusi Grid-Fitting / Hinting<br/>VM Bytecode TrueType (fpgm, prep, cvt) atau Autohinter FreeType<br/>Penyelarasan batang huruf ke batas piksel bulat"]
-    D --> E["4. Perataan Kurva & Topologi Scanline<br/>Subdivisi De Casteljau / Rumus Wang + Aturan Lilitan Tak-Nol"]
-    E --> F["5. Integrasi Luas Trapesium Analitik & Filter Subpiksel<br/>Oversampling Horizontal 3x + Filter Lolos-Rendah FIR 5-Tap"]
-    F --> G["6. Komposisi Alfa Linier Terkoreksi Gamma<br/>Konversi sRGB ke Luminansi Linier → Framebuffer Layar"]
+    A["File font OpenType<br/>(.ttf atau .otf)"] --> B["① Pembentukan teks<br/>Unicode → ID glif<br/>dan posisi"]
+    B --> C["② Ekstraksi dan skala kontur<br/>EM → kisi piksel"]
+    C --> D["③ Hinting opsional<br/>Bergantung pada font dan perender"]
+    D --> E["④ Rasterisasi kurva<br/>Pendekatan dan aturan isian"]
+    E --> F["⑤ Cakupan piksel<br/>Skala abu-abu atau LCD"]
+    F --> G["⑥ Komposisi warna<br/>Keluaran sesuai manajemen warna"]
 ```
 
 ---
 
 ## 2. Geometri Komputasional Font Kontur: Polinomial Bernstein dan Kurva Bézier
 
-### Empat Sifat Fundamental Basis Bernstein
+### Sifat Umum Basis Bernstein
 
 Polinomial eksplisit dalam basis pangkat $y = a_3 x^3 + a_2 x^2 + a_1 x + a_0$ tidak mampu merepresentasikan garis singgung vertikal dan tidak stabil secara numerik saat dirotasi. Insinyur otomotif Prancis <strong>Paul de Casteljau</strong> (Citroën, 1959) dan <strong>Pierre Bézier</strong> (Renault, 1962) merumuskan kurva parametrik menggunakan <strong>polinomial basis Bernstein</strong> berderajat $n$ dengan $n+1$ titik kontrol $\mathbf{P}_0, \dots, \mathbf{P}_n \in \mathbb{R}^2$:
 
@@ -55,7 +55,7 @@ $$\mathbf{B}_n(t) = \sum_{i=0}^{n} B_{i,n}(t)\,\mathbf{P}_i, \qquad B_{i,n}(t) =
 1. <strong>Non-negativitas, Partisi Satu, dan Sifat Selubung Konveks (Convex Hull Property)</strong>:
    Untuk setiap $t \in [0, 1]$ berlaku $B_{i,n}(t) \ge 0$, dan menurut teorema binomial jumlah seluruh fungsi basis selalu identik dengan $1$:
    $$\sum_{i=0}^{n} B_{i,n}(t) = \bigl((1 - t) + t\bigr)^n = 1$$
-   Sebagai kombinasi konveks, seluruh kurva $\mathbf{B}_n(t)$ dijamin berada sepenuhnya di dalam <strong>selubung konveks (Convex Hull)</strong> titik-titik kontrolnya, memungkinkan pemangkasan kotak pembatas (*bounding box culling*) secara instan dalam waktu $O(1)$.
+   Sebagai kombinasi konveks, kurva $\mathbf{B}_n(t)$ berada di dalam <strong>selubung konveks (Convex Hull)</strong> titik-titik kontrolnya. Batas titik kontrol dapat membantu menyingkirkan sebagian kurva; biaya pemeriksaan bergantung pada derajat kurva dan implementasi.
 2. <strong>Invariansi Afin</strong>:
    Untuk sembarang transformasi afin $\Phi(\mathbf{x}) = A\mathbf{x} + \mathbf{b}$, berlaku $\Phi(\mathbf{B}_n(t)) = \sum B_{i,n}(t)\,\Phi(\mathbf{P}_i)$: cukup mentransformasikan titik-titik kontrolnya saja.
 3. <strong>Interpolasi Titik Ujung dan Kendali Garis Singgung</strong>:
@@ -69,7 +69,7 @@ $$\mathbf{B}_n(t) = \sum_{i=0}^{n} B_{i,n}(t)\,\mathbf{P}_i, \qquad B_{i,n}(t) =
 
 - <strong>Kurva Bézier Kuadratik ($n=2$, tabel `glyf` TrueType)</strong>:
   $$\mathbf{B}_2(t) = (1-t)^2 \mathbf{P}_0 + 2(1-t)t \mathbf{P}_1 + t^2 \mathbf{P}_2$$
-  Selain memudahkan pencarian titik potong *scanline* melalui rumus persamaan kuadrat, TrueType memanfaatkan kompresi <strong>titik tengah implisit pada kurva (Implicit On-Curve Midpoints)</strong>: ketika dua titik kontrol di luar kurva $\mathbf{P}_1, \mathbf{P}_2$ muncul berurutan, dekoder otomatis menyisipkan titik sambung pada kurva tepat di titik tengahnya $\mathbf{M} = \frac{1}{2}(\mathbf{P}_1 + \mathbf{P}_2)$, menjamin kontinuitas $C^1$ sekaligus menghemat ukuran file sekitar $30\%$.
+Dalam format TrueType `glyf`, titik tengah dari dua titik kontrol off-curve yang berurutan diperlakukan sebagai titik on-curve implisit. Koordinatnya tidak perlu disimpan secara terpisah; penghematan ukuran sebenarnya bergantung pada font dan pengodeannya.
 - <strong>Kurva Bézier Kubik ($n=3$, PostScript / tabel `CFF` OpenType)</strong>:
   $$\mathbf{B}_3(t) = (1-t)^3 \mathbf{P}_0 + 3(1-t)^2 t \mathbf{P}_1 + 3(1-t)t^2 \mathbf{P}_2 + t^3 \mathbf{P}_3$$
   Karena turunan kedua kurva kuadratik bernilai konstan ($\mathbf{B}_2''(t) = \text{const}$), satu segmen kuadratik tidak pernah bisa memuat <strong>titik belok (Inflection Point)</strong> seperti tulang punggung huruf «`S`». Kurva kubik memiliki turunan kedua yang linier terhadap $t$, sehingga mampu merepresentasikan titik belok dalam satu segmen dan mengatur kelengkungan $G^2$ secara independen di kedua ujungnya.
@@ -81,7 +81,7 @@ $$\mathbf{B}_n(t) = \sum_{i=0}^{n} B_{i,n}(t)\,\mathbf{P}_i, \qquad B_{i,n}(t) =
 | <strong>Derajat Kebebasan (Garis Singgung Tetap)</strong> | $0$ ($\mathbf{P}_1$ terkunci di perpotongan garis singgung) | $2$ (panjang lengan mengatur jari-jari kelengkungan $G^2$) |
 | <strong>Strategi Kompresi Biner</strong> | Titik tengah implisit $\mathbf{M} = \frac{1}{2}(\mathbf{P}_1 + \mathbf{P}_2)$ | Subrutin tumpukan CFF CharString dan pengkodean delta |
 
-Melalui <strong>algoritma De Casteljau</strong> $\mathbf{P}_i^{(r)}(t) = (1-t)\mathbf{P}_i^{(r-1)}(t) + t\mathbf{P}_{i+1}^{(r-1)}(t)$ (yang pada $t = \frac{1}{2}$ hanya membutuhkan penjumlahan dan geser bit `>> 1`) serta <strong>rumus Wang (1985)</strong>
+Melalui <strong>algoritma De Casteljau</strong> $\mathbf{P}_i^{(r)}(t) = (1-t)\mathbf{P}_i^{(r-1)}(t) + t\mathbf{P}_{i+1}^{(r-1)}(t)$ (pada aritmetika bilangan bulat untuk $t = \frac{1}{2}$, perataan dapat melibatkan pembulatan) serta <strong>rumus Wang (1985)</strong>
 
 $$N = \left\lceil \sqrt{ \frac{n(n-1)}{8\tau} \max_{0 \le i \le n-2} \|\mathbf{P}_{i+2} - 2\mathbf{P}_{i+1} + \mathbf{P}_i\| } \right\rceil$$
 
@@ -93,41 +93,36 @@ kurva diratakan menjadi $N$ segmen garis lurus dalam batas toleransi $\tau$ tanp
 
 ### Aturan Ganjil-Genap vs. Aturan Bilangan Lilitan Tak-Nol
 
-Untuk membedakan bagian dalam glif dari lubang kosongnya (seperti lubang pada «`O`» atau «`8`»), <strong>aturan ganjil-genap (Even-Odd Rule)</strong> gagal ketika dua guratan saling bertumpukan (seperti pada <strong>Variable Fonts</strong>), karena menghasilkan jumlah potongan genap ($2$) yang menciptakan lubang putih di persimpangan guratan. Oleh sebab itu, mesin font menggunakan <strong>aturan bilangan lilitan tak-nol (Non-Zero Winding Rule)</strong>:
+Untuk menentukan area dalam dan ruang kosong kontur, dapat digunakan <strong>aturan ganjil-genap (Even-Odd Rule)</strong> atau <strong>aturan bilangan lilitan tak-nol (Non-Zero Winding Rule)</strong>. Aturan pertama melihat paritas jumlah persilangan; aturan kedua memperhitungkan arah persilangan. Perilakunya bergantung pada data font dan rasterizer, bukan hanya pada Variable Fonts.
 
-$$w(P) = \frac{1}{2\pi} \oint_{\partial\Gamma} d\theta = \sum_{\text{crossings}} \operatorname{sgn}(\Delta y) \ne 0$$
+$$w(P) = \frac{1}{2\pi} \oint_{\partial\Gamma} d\theta = \sum_{\text{crossings}} \operatorname{sgn}(\Delta y)$$
 
-Kontur luar (searah jarum jam CW pada TrueType, $-1$) dan lubang dalam (berlawanan arah jarum jam CCW, $+1$) saling meniadakan ($w(P) = 0$) di dalam lubang, sedangkan guratan bertumpuk yang searah menjumlah menjadi $w(P) = -2 \ne 0$ dan tetap terisi penuh.
+Menurut aturan lilitan tak-nol, area terisi jika $w(P) \ne 0$ dan kosong jika $w(P)=0$. Tanda lilitan bergantung pada konvensi arah kontur, sehingga tidak sebaiknya digeneralisasi untuk semua format font.
 
-### Integrasi Luas Trapesium Analitik Eksak (Libart / FreeType `ftgrays` / `stb_truetype`)
+### Akumulasi cakupan sel melalui pemindaian baris
 
-Alih-alih menggunakan *supersampling* yang lambat, algoritma Raph Levien (diadopsi oleh FreeType `ftgrays.c`, `stb_truetype`, dan `font-rs`) menghitung untuk setiap segmen garis di dalam piksel $(i, j)$ (dengan tinggi bertanda $\Delta y = y_1 - y_0$ dan titik tengah horizontal $\bar{x} \in [0, 1]$) luas trapesium eksak di sebelah kanannya $\text{delta\_area}[i] \mathrel{+}= (1 - \bar{x})\Delta y$ serta tambahan cakupan penuh $\text{delta\_cover}[i+1] \mathrel{+}= \Delta y$ bagi seluruh piksel di sebelah kanan. Satu sapuan <strong>jumlah prefiks (Prefix Sum)</strong> dari kiri ke kanan menghasilkan nilai cakupan $\alpha_i \in [0, 1]$ 256 tingkat secara eksak:
+Sebagian rasterizer, seperti FreeType `ftgrays`, mengakumulasikan kontribusi segmen selama pemindaian baris untuk memperkirakan cakupan sel. Perhitungannya berlaku pada representasi geometri yang diproses dan dapat melibatkan pendekatan; jangan menyebutnya luas eksak kurva asli atau menganggap semua pustaka memakai algoritma yang sama. Kuantisasi cakupan bergantung pada format keluaran.
 
-$$C_i = C_{i-1} + \text{delta\_cover}[i], \qquad A_i = C_i + \text{delta\_area}[i], \qquad \alpha_i = \min\bigl(1.0,\; |A_i|\bigr)$$
-
----
-
-## 4. Mesin Virtual Rahasia di Dalam Font: Grid-Fitting (Hinting) dan Tiga Filosofi
-
-Tanpa hinting pada ukuran $12\,\text{px}$, tiga batang vertikal identik pada huruf «`m`» jatuh dengan fase berbeda terhadap kisi piksel: batang pertama jatuh tepat di satu piksel ($\alpha = 0.80$, hitam tajam), sedangkan batang kedua mengangkangi batas piksel dan melebar menjadi pita abu-abu buram selebar 2 piksel ($\alpha = 0.60$ dan $\alpha = 0.20$).
-
-Untuk mencegahnya, setiap font TrueType menyimpan program *bytecode* (`cvt `, `fpgm`, `prep`, `glyf`) yang dieksekusi oleh <strong>mesin virtual berbasis tumpukan</strong> dalam aritmetika titik tetap $26.6$. Menggunakan <strong>vektor proyeksi ($\mathbf{P}$)</strong> dan <strong>vektor kebebasan ($\mathbf{F}$)</strong>, instruksi seperti `MDAP` dan `MIRP` mengunci titik kontrol ke batas piksel bulat, menyeragamkan ketebalan batang melalui tabel `cvt`, menjaga jarak minimum terhadap *dropout*, memberikan koreksi spesifik ukuran melalui `DELTAP1`, lalu menginterpolasi titik kurva lainnya secara mulus dengan `IUP[0]` / `IUP[1]`.
-
-- <strong>Filosofi Microsoft (GDI / ClearType)</strong>: Mengutamakan ketajaman dan kontras maksimum dengan memaksa batang huruf mengikuti kisi piksel meskipun sedikit mengubah proporsi desain asli.
-- <strong>Filosofi Apple (Quartz / CoreText)</strong>: Menjaga kemurnian bentuk desain huruf asli (WYSIWYG) dengan mengabaikan *bytecode* hinting, yang mencapai kesempurnaan visual pada layar Retina berdensitas tinggi.
-- <strong>Autohinter FreeType (`autofit`) & Hinting Sumbu-Y Saja</strong>: Menganalisis geometri kontur secara otomatis saat *runtime* untuk mendeteksi batang dan *Blue Zones*, menyelaraskan secara ringan hanya pada sumbu vertikal Y.
+Rincian perhitungan dan kuantisasi berbeda antarimplementasi.
 
 ---
 
-## 5. Rendering Subpiksel (ClearType) dan Pencampuran Alfa Linier Terkoreksi Gamma
+## 4. Hinting dan penyesuaian kontur ke kisi piksel
 
-Setiap piksel fisik panel LCD terdiri dari tiga subpiksel vertikal ($R, G, B$) yang terpisah sejauh $\frac{1}{3}$ piksel secara horizontal. Karena penglihatan manusia sangat tajam terhadap luminansi ($Y = 0.2126R + 0.7152G + 0.0722B$) namun kurang peka terhadap krominansi spasial, rasterizer melakukan penyempelan pada <strong>$3\times$ resolusi horizontal</strong>. Untuk menghilangkan pinggiran warna pelangi (*Color Fringing*), diterapkan <strong>filter lolos-rendah FIR simetris 5-tap Gibson</strong> ($\frac{1}{3}[1,1,1] * \frac{1}{3}[1,1,1]$):
+Pada ukuran kecil, batang yang serupa dapat tampak berbeda ketika posisinya terhadap kisi piksel berbeda. Hinting berupaya mengurangi variasi ini, tetapi hasilnya bergantung pada font, rasterizer, dan pengaturan.
 
-$$h_{\text{Gibson}} = \left[\frac{1}{9},\; \frac{2}{9},\; \frac{3}{9},\; \frac{2}{9},\; \frac{1}{9}\right]$$
+Sebagian font TrueType berisi instruksi hinting yang dapat dijalankan oleh mesin virtual TrueType; tidak semua font memilikinya. Rasterizer juga dapat menggunakan hinting otomatis atau mengabaikan instruksi font. Jika dijalankan, instruksi tersebut menyesuaikan posisi titik outline untuk ukuran tertentu.
 
-Karena setiap kelompok modulo 3 berjumlah tepat $\frac{3}{9} = \frac{2}{9} + \frac{1}{9} = \frac{1}{3}$, energi terdistribusi secara seimbang ke kanal $R, G$, dan $B$. Terakhir, pencampuran alfa wajib dilakukan di <strong>ruang cahaya linier</strong> ($\gamma \approx 2.2$) agar ketebalan teks tidak berubah antara mode terang dan mode gelap:
+- <strong>Hinting bawaan</strong>: rasterizer dapat menjalankan instruksi TrueType yang ada di dalam font untuk menyesuaikan titik kontur pada ukuran tertentu.
+- <strong>Hinting otomatis atau dinonaktifkan</strong>: pilihan yang tersedia berbeda menurut platform dan pengaturan; perilaku produk atau sistem tidak dapat diringkas menjadi satu kebijakan tetap.
 
-$$C_{\text{out}, c} = \Bigl( \alpha_c \, C_{\text{fg}, c}^{\gamma} + (1 - \alpha_c) \, C_{\text{bg}, c}^{\gamma} \Bigr)^{1/\gamma}, \qquad c \in \{R, G, B\},\; \gamma \approx 2.2$$
+---
+
+## 5. Rendering subpiksel dan komposisi warna
+
+Pada panel LCD dengan susunan garis vertikal RGB yang kompatibel, rendering subpiksel dapat memanfaatkan pemisahan horizontal subpiksel untuk penempatan teks yang tampak lebih presisi. Ini tidak melipatgandakan resolusi horizontal layar; dukungan dan hasil bergantung pada panel, sistem, dan rasterizer. Filter dapat mengurangi pinggiran warna. Sebagai contoh, filter LCD default FreeType menggunakan koefisien $[8,77,86,77,8]/256$, dan filter lain dapat dipilih.
+
+Untuk sRGB, konversi tepat memakai fungsi transfer berbentuk bagian; $\gamma\approx2.2$ adalah pendekatan umum, bukan rumus eksak. Tampilan komposisi juga bergantung pada manajemen warna dan jalur keluaran.
 
 ---
 
@@ -141,11 +136,11 @@ flowchart TD
     end
     subgraph MSDF["Medan Jarak GPU (Valve SDF / Chlumský MSDF)"]
         S1["Pemanggangan Offline Medan Jarak Bertanda"] --> S2["MSDF: Pewarnaan Tepi RGB untuk Menjaga Sudut Tajam"]
-        S2 --> S3["Fragment Shader: d = median(r, g, b) + smoothstep<br/>Keunggulan: Sudut tetap runcing pada perbesaran berapa pun"]
+S2 --> S3["d = median(r, g, b), lalu penghalusan tepi<br/>Sudut lebih terjaga; kualitas bergantung pada resolusi"]
     end
-    subgraph Slug["Shader GPU Bézier Langsung (Eric Lengyel 'Slug' / 'Vello')"]
+    subgraph Slug["Shader GPU Bézier Langsung (Eric Lengyel 'Slug')"]
         G1["Titik Kontrol Bézier di Buffer GPU"] --> G2["Partisi Spasial ke Pita Horizontal & Vertikal"]
-        G2 --> G3["Solusi Persamaan Kuadrat & Bilangan Lilitan di Shader<br/>Keunggulan: Tanpa atlas tekstur, instan untuk 50.000 glif CJK"]
+        G2 --> G3["Rendering vektor langsung<br/>Kualitas dan kinerja bergantung pada implementasi"]
     end
 ```
 
@@ -153,4 +148,12 @@ Untuk grafik 3D *real-time*, <strong>Chris Green (Valve, 2007)</strong> memperke
 
 $$d_{\text{MSDF}} = \operatorname{median}(r, g, b) = \max\Bigl(\min(r, g),\; \min\bigl(\max(r, g),\; b\bigr)\Bigr)$$
 
-Sebagai puncak evolusi, untuk karakter kanji yang sangat rapat tanpa batas resolusi, algoritma GPU langsung seperti <strong>`Slug` karya Eric Lengyel (2017)</strong> dan <strong>`Vello` karya Raph Levien</strong> mengevaluasi perpotongan kurva Bézier dan bilangan lilitan secara langsung di dalam shader tanpa memerlukan tekstur perantara.
+`Slug` karya Eric Lengyel merender outline vektor langsung di GPU tanpa atlas tekstur glif yang dipra-render. `Vello` adalah proyek perenderan 2D terpisah dengan implementasi CPU, GPU, dan komputasi GPU eksperimental. Arsitekturnya berbeda dan keduanya tidak menjamin hasil bebas artefak pada setiap skala, perspektif, atau beban kerja.
+## Referensi
+- [Microsoft OpenType: TrueType fundamentals](https://learn.microsoft.com/en-us/typography/opentype/spec/ttch01)
+- [Microsoft: ClearType antialiasing and supported LCD layout](https://learn.microsoft.com/en-us/windows/win32/gdi/cleartype-antialiasing)
+- [FreeType API: LCD subpixel rendering and filter weights](https://freetype.org/freetype2/docs/reference/ft2-lcd_rendering.html)
+- [Chlumský, Sloup, and Šimeček: Improved Corners with Multi-Channel Signed Distance Fields (2018)](https://dcgi.fel.cvut.cz/en/publications/2018/sloup-cgf-msdf/)
+- [Lengyel: GPU-Centered Font Rendering Directly from Glyph Outlines (JCGT, 2017)](https://jcgt.org/published/0006/02/02/)
+- [Lengyel: A Decade of Slug (2026)](https://terathon.com/blog/decade-slug.html)
+- [Vello renderer architecture](https://github.com/linebender/vello/blob/main/ARCHITECTURE.md)

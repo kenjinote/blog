@@ -8,14 +8,14 @@
 
 
 title: 'Windows 앱 개발자 필독! MSIX에 자체 인증서를 추가하여 로컬 설치하는 방법'
-date: "2026-09-24T19:44:38+09:00"
 slug: "msixに자체 서명 인증서をつけて설치できるようにする"
 date: 2025-08-30T04:18:04+09:00
+lastmod: "2026-12-15"
 tags: ["msix", "자체 서명 인증서", "설치"]
 draft: false
 image: "img.webp"
 categories: ["it-technology"]
-description: 'Windows 앱의 테스트 배포에 유용한 MSIX 패키지용으로, 상용 인증서를 사용하지 않고 자체 인증서를 생성 및 부여하여 로컬 환경에 설치할 수 있도록 하는 구체적인 절차를 PowerShell 명령어와 함께 알기 쉽게 설명합니다.'
+description: '로컬 개발 및 테스트를 위해 자체 서명 인증서를 만들고 신뢰를 설정한 뒤 MSIX에 서명하는 PowerShell 및 SignTool 절차를 안내합니다.'
 ---
 
 
@@ -28,87 +28,67 @@ description: 'Windows 앱의 테스트 배포에 유용한 MSIX 패키지용으�
 
 # msix에 자체 서명 인증서를 추가하여 설치할 수 있게 만들기
 
-Windows에서 앱을 배포할 때, **MSIX 패키지** 를 이용하면 설치나 업데이트 구조가 통일되어 편리합니다. 하지만 MSIX에는 '반드시 서명된 인증서'가 필요하다는 제약이 있습니다.
-기업이나 개인이 개발한 앱을 테스트 배포하고 싶을 때, "상용 코드 서명 인증서를 구매하는 것은 너무 과하다"고 생각되는 상황도 있을 것입니다.
-
-이럴 때 유용한 것이 **자체 서명 인증서(Self-Signed Certificate)** 입니다. 이 글에서는 MSIX에 자체 서명 인증서를 추가하여 로컬 환경에서 설치할 수 있도록 하는 절차를 정리합니다.
-
+MSIX 패키지를 설치하려면 유효한 서명이 필요합니다. 개발과 테스트에는 자체 서명 인증서를 사용할 수 있지만 Publisher 이름이 매니페스트와 일치해야 하며 각 테스트 장치가 해당 인증서를 신뢰해야 합니다. 자체 서명은 공개 배포용이 아닙니다.
 ---
 
 ## 1. 자체 서명 인증서 생성하기
 
-먼저 PowerShell을 관리자 모드로 실행하고, 아래의 명령어를 실행합니다.
+개발 및 테스트용 인증서를 만듭니다. `CN=MyPublisher`는 예시이므로 `AppxManifest.xml`의 `Identity Publisher` 속성과 정확히 같은 값으로 바꾸세요. 이 명령은 현재 사용자 인증서 저장소에 코드 서명 인증서를 만듭니다. 자체 서명 인증서는 개발과 테스트에만 사용하세요.
 
 ```powershell
-// 자체 서명 인증서 생성
-New-SelfSignedCertificate -Type CodeSigningCert -Subject "CN=035A9AAC-915B-4CE1-AE39-1A101BED42F5" -CertStoreLocation Cert:\CurrentUser\My -NotAfter (Get-Date).AddYears(10) -KeyUsage DigitalSignature -FriendlyName "kenjinote"
+$cert = New-SelfSignedCertificate -Type Custom -Subject "CN=MyPublisher" `
+  -KeyUsage DigitalSignature `
+  -TextExtension @("2.5.29.37={text}1.3.6.1.5.5.7.3.3", "2.5.29.19={text}") `
+  -CertStoreLocation "Cert:\CurrentUser\My" `
+  -FriendlyName "MyApp Development Signing"
 ```
 
-여기서 생성되는 것은 '코드 서명용' 인증서입니다.
+## 2. 공개 인증서(.cer) 내보내기
 
-* `-FriendlyName`으로 알기 쉬운 이름을 지정해 두면 나중에 찾기 쉽습니다.
-* `-NotAfter`로 유효기간을 조정할 수 있습니다. 이번에는 10년으로 설정했습니다.
-
----
-
-## 2. PFX 파일 내보내기
-
-생성한 인증서를 PFX 형식으로 내보내어 `signtool`에서 이용할 수 있게 합니다.
+서명 인증서의 공개 부분을 `.cer` 파일로 내보냅니다. 이 파일에는 개인 키가 들어 있지 않습니다.
 
 ```powershell
-// pfx 생성
-$cert = Get-ChildItem Cert:\CurrentUser\My | Where-Object { $_.FriendlyName -eq "kenjinote" }
-$password = ConvertTo-SecureString -String "password" -Force -AsPlainText
-Export-PfxCertificate -Cert $cert -FilePath "D:\pfx\cert.pfx" -Password $password
+Export-Certificate -Cert $cert -FilePath .\devcert.cer
 ```
 
-이때 설정한 비밀번호(예시에서는 `password`)는 나중에 서명 작업 시 필요합니다.
+## 3. 테스트 장치에서 인증서 신뢰 설정
 
----
-
-## 3. 자체 서명 인증서를 신뢰할 수 있는 루트 인증 기관에 설치하기
-
-생성한 인증서는 그대로는 Windows에서 신뢰하지 않습니다. 설치하려면 `certmgr.msc`에서 **[신뢰할 수 있는 루트 인증 기관] → [인증서]** 로 가져와야 합니다.
-
-내보낸 인증서(`.cer`나 `.pfx`)를 가져오면, 대상 PC 상에서는 신뢰할 수 있는 인증서로 취급됩니다.
-이를 통해 MSIX에 서명해도 '신뢰할 수 없는 인증서'라는 경고가 나타나지 않게 됩니다.
-
----
-
-## 4. 인스톨러(MSIX)에 서명 추가하기
-
-마지막으로, 생성한 PFX 인증서를 사용하여 MSIX에 서명합니다. `signtool`은 Visual Studio나 Windows SDK에 포함되어 있습니다.
+각 테스트 장치에서 PowerShell을 관리자 권한으로 열고 공개 인증서를 로컬 컴퓨터의 `TrustedPeople` 저장소에 가져옵니다. 자체 서명 인증서를 신뢰할 수 있는 루트 인증 기관에 넣지 마세요. 루트가 아닌 인증서를 그곳에 넣으면 장치의 신뢰 범위가 불필요하게 넓어집니다.
 
 ```powershell
-// 인스톨러에 서명 추가하기
-signtool sign /fd SHA256 /f "D:\pfx\cert.pfx" /p "password" "C:\installer\installer.msix"
+Import-Certificate -FilePath .\devcert.cer `
+  -CertStoreLocation "Cert:\LocalMachine\TrustedPeople"
 ```
 
-* `/fd SHA256`은 서명 알고리즘을 지정합니다.
-* `/f`로 PFX 파일을 지정하고, `/p`로 비밀번호를 전달합니다.
-* 마지막으로 MSIX 파일의 경로를 지정해 주세요.
-* signtool의 경로가 설정되어 있지 않은 경우에는 전체 경로로 지정해 주세요. 제 환경에서는 아래 위치에 있었습니다.
+## 4. MSIX 서명 및 검증
 
+Windows SDK의 `SignTool`에서 인증서 저장소의 지문을 지정해 서명한 다음 서명을 확인합니다. `/fd SHA256`은 패키지 해시 방식과 일치해야 하며 MSIX에서는 보통 SHA256을 사용합니다. 인증서 주체 이름도 패키지의 Publisher와 일치해야 합니다.
+
+```powershell
+# Keep this PowerShell session open from step 1.
+signtool sign /fd SHA256 /sha1 $cert.Thumbprint .\MyApp.msix
+signtool verify /pa /v .\MyApp.msix
 ```
-"C:\Program Files (x86)\Microsoft Visual Studio\Shared\NuGetPackages\microsoft.windows.sdk.buildtools\10.0.26100.1742\bin\10.0.26100.0\x64\signtool.exe"
+
+## 5. MSIX 로컬 설치
+
+인증서를 신뢰하도록 등록한 후 파일 탐색기에서 `.msix`를 두 번 클릭하거나 아래 명령을 실행합니다. Windows 10 버전 2004 이상과 Windows 11에서는 서명된 비Store MSIX를 별도의 사이드로딩 설정 없이 설치할 수 있는 경우가 일반적입니다. 이전 Windows 10이나 관리 장치에서는 설정 또는 정책 변경이 필요할 수 있습니다. `Add-AppxPackage`는 현재 사용자에게 설치합니다.
+
+```powershell
+Add-AppxPackage -Path .\MyApp.msix
 ```
 
-이로써 서명이 완료되고, 대상 PC에서 설치 가능한 MSIX가 완성됩니다.
+## 6. 요약
 
----
+자체 서명 인증서는 관리되는 개발·테스트 장치에서만 사용하고, 테스터에게는 공개 `.cer` 파일만 전달하세요. 개인 키나 PFX를 배포하지 마세요. 공개 배포에는 Microsoft Store 서명, Azure Artifact Signing 또는 대상 장치가 신뢰하는 다른 서명 방식을 사용하세요.
 
-## 요약
+## 7. 참고 자료
 
-* **New-SelfSignedCertificate** 로 자체 서명 인증서를 생성한다
-* **Export-PfxCertificate** 로 PFX를 내보낸다
-* **신뢰할 수 있는 루트 인증 기관** 에 인증서를 설치한다
-* **signtool** 로 MSIX에 서명한다
-
-이 흐름을 파악해두면, 상용 인증서를 구매하지 않고도 로컬 환경에서 동작 확인이나 테스트 배포가 가능해집니다.
-물론 실제 상용 배포에서는 인증 기관에서 발급한 인증서가 필수적이지만, 개발 및 검증 단계에서는 이 방법이 매우 유용합니다.
-
----
-
-👉 이번에는 installer.msix를 예로 들었지만, 같은 절차를 자작 앱에도 적용할 수 있습니다.
+- [Microsoft Learn: Sign your MSIX package](https://learn.microsoft.com/en-us/windows/msix/package/sign-msix-package-guide)
+- [Microsoft Learn: MSIX troubleshooting guide](https://learn.microsoft.com/en-us/windows/msix/msix-troubleshooting-guide)
+- [Microsoft Learn: Sign an app package using SignTool](https://learn.microsoft.com/en-us/windows/msix/package/sign-app-package-using-signtool)
+- [Microsoft Learn: Code signing options for Windows app developers](https://learn.microsoft.com/windows/apps/package-and-deploy/code-signing-options)
+- [Microsoft Learn: MSIX on Windows 10 and Windows 11](https://learn.microsoft.com/en-us/windows/apps/package-and-deploy/msix-windows10-windows11)
+- [Microsoft Learn: Add-AppxPackage](https://learn.microsoft.com/en-us/powershell/module/appx/add-appxpackage?view=windows-11)
 
 ---

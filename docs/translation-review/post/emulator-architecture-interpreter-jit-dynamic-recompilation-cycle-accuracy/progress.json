@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "article": "post/emulator-architecture-interpreter-jit-dynamic-recompilation-cycle-accuracy",
+  "source": "post/emulator-architecture-interpreter-jit-dynamic-recompilation-cycle-accuracy/index.ja.md",
+  "sourceHash": "c29af27579a5c43959914407f6c35e81daccc94ac7d451828394576549964cb2",
+  "status": "full_scope_ai_review_integrated_unpublished",
+  "updatedAt": "2026-12-16",
+  "reviewer": "Codex (AI)",
+  "translationsAvailable": [
+    "post/emulator-architecture-interpreter-jit-dynamic-recompilation-cycle-accuracy/index.en.md",
+    "post/emulator-architecture-interpreter-jit-dynamic-recompilation-cycle-accuracy/index.ar.md",
+    "post/emulator-architecture-interpreter-jit-dynamic-recompilation-cycle-accuracy/index.de.md",
+    "post/emulator-architecture-interpreter-jit-dynamic-recompilation-cycle-accuracy/index.es.md",
+    "post/emulator-architecture-interpreter-jit-dynamic-recompilation-cycle-accuracy/index.fr.md",
+    "post/emulator-architecture-interpreter-jit-dynamic-recompilation-cycle-accuracy/index.hi.md",
+    "post/emulator-architecture-interpreter-jit-dynamic-recompilation-cycle-accuracy/index.id.md",
+    "post/emulator-architecture-interpreter-jit-dynamic-recompilation-cycle-accuracy/index.ko.md",
+    "post/emulator-architecture-interpreter-jit-dynamic-recompilation-cycle-accuracy/index.pt.md",
+    "post/emulator-architecture-interpreter-jit-dynamic-recompilation-cycle-accuracy/index.ru.md",
+    "post/emulator-architecture-interpreter-jit-dynamic-recompilation-cycle-accuracy/index.zh-cn.md",
+    "post/emulator-architecture-interpreter-jit-dynamic-recompilation-cycle-accuracy/index.zh-tw.md"
+  ],
+  "translationsReviewed": [
+    "post/emulator-architecture-interpreter-jit-dynamic-recompilation-cycle-accuracy/index.fr.md",
+    "post/emulator-architecture-interpreter-jit-dynamic-recompilation-cycle-accuracy/index.ar.md",
+    "post/emulator-architecture-interpreter-jit-dynamic-recompilation-cycle-accuracy/index.es.md",
+    "post/emulator-architecture-interpreter-jit-dynamic-recompilation-cycle-accuracy/index.ko.md",
+    "post/emulator-architecture-interpreter-jit-dynamic-recompilation-cycle-accuracy/index.zh-cn.md",
+    "post/emulator-architecture-interpreter-jit-dynamic-recompilation-cycle-accuracy/index.en.md",
+    "post/emulator-architecture-interpreter-jit-dynamic-recompilation-cycle-accuracy/index.de.md",
+    "post/emulator-architecture-interpreter-jit-dynamic-recompilation-cycle-accuracy/index.hi.md",
+    "post/emulator-architecture-interpreter-jit-dynamic-recompilation-cycle-accuracy/index.pt.md",
+    "post/emulator-architecture-interpreter-jit-dynamic-recompilation-cycle-accuracy/index.ru.md",
+    "post/emulator-architecture-interpreter-jit-dynamic-recompilation-cycle-accuracy/index.id.md",
+    "post/emulator-architecture-interpreter-jit-dynamic-recompilation-cycle-accuracy/index.zh-tw.md"
+  ],
+  "reviewedTranslationCount": 12,
+  "partialWork": {
+    "findings": [
+      "Initial coverage audit found shortened translations and claims needing technical qualification. This article is being reviewed locale by locale; a translation is marked current only after its exact source and translation revisions are hashed and its scope is recorded.",
+      "French and Arabic were expanded and corrected first. Spanish, Korean and Simplified Chinese were then checked against all six chapters and twenty subsections; omitted equations and comparison tables were restored and unsupported claims qualified."
+    ],
+    "versions": "Exact normalized hashes are recorded for the Japanese source and each reviewed locale in review.json and data/translation_reviews.json; other translations have no review record.",
+    "reviewedFrench": "Reviewed complete French article: all 6 chapters and 20 subsections align with source structure. Corrected unsupported certainty, expanded omitted technical sections, and retained examples/diagrams with schematic code labeled. AI-only; native-speaker review not recorded.",
+    "reviewedArabic": "Reviewed the complete Arabic article against the Japanese source: 6 chapters and 20 subsections. Corrected unsupported certainty and terminology, restored omitted material, and checked formulas, code, links and rendered diagrams. AI-only; native-speaker review not recorded.",
+    "coverageAudit": "The Japanese source has six chapters and twenty subsections. Nine translations are individually reviewed and recorded: English, German, Hindi, Portuguese, French, Arabic, Spanish, Korean and Simplified Chinese. Indonesian, Russian and Traditional Chinese remain unreviewed.",
+    "renderCheck": "Isolated minified Hugo build passed for all 13 article routes after the Portuguese rewrite. The multilingual validator passed for 143 generated pages with unique reciprocal hreflang and matching sidebar URLs. Portuguese output renders with lang=pt, one canonical, 14 hreflang links, two Mermaid diagrams and article formulas.",
+    "reviewedEnglish": "Compared all six chapters and twenty subsections. Removed invented Rosetta hardware claims, false exact JIT/Fastmem mechanics and fixed timing costs; checked equations, eight code blocks, diagrams and eleven unique external references. AI-only; full-site build, publication and live verification remain pending.",
+    "reviewedGerman": "Expanded the German article from four to six chapters and aligned all twenty subsections. Removed unsupported performance/timing claims and added formulas, code examples, diagrams and a comparison table. AI-only; full-site build, publication and live verification remain pending.",
+    "reviewedHindi": "Expanded the Hindi translation to all six chapters and twenty subsections; corrected unsupported timing and performance claims and added diagrams, examples and the comparison table. AI-only; full-site build, publication and live verification remain pending.",
+    "reviewedPortuguese": "Expanded the Portuguese translation to six chapters and twenty subsections, restored formulas/examples/table, and qualified hardware and performance claims. AI-only; full-site build, publication and live verification remain pending.",
+    "reviewedRussian": "Reviewed the complete Russian article against all six source chapters and twenty subsections. Replaced unsupported fixed timing/performance claims in threaded interpretation, JIT, Fastmem, SNES raster timing, coroutines, PS2 floating point and Run-Ahead with scoped explanations. Preserved equations, code examples, diagrams, references and comparison table. AI-only review; no native Russian reviewer or platform specialist; illustrative code is not a drop-in emulator implementation.",
+    "reviewedIndonesian": "Rebuilt the Indonesian translation to cover the full Japanese article across six chapters and twenty subsections. Removed unsupported claims about bit-perfect emulation, fixed branch and instruction costs, universal 4 GB Fastmem, fixed SNES line timing, coroutine cost, PS2 floating point and Run-Ahead. Added scoped models, examples, diagrams, comparison and references. AI-only; no native reviewer or emulator specialist.",
+    "reviewedTraditionalChinese": "重整繁體中文譯文，使其涵蓋日文原文的六章與二十個小節。修正位元完全一致、固定分支成本、通用 4 GB Fastmem、固定 SNES 掃描線時序、協程成本、PS2 浮點數和 Run-Ahead 等缺乏根據的說法，並補上模型、程式範例、圖表、比較與參考資料。 AI-only; no native reviewer or emulator specialist."
+  },
+  "remaining": [],
+  "reviewEvidence": "docs/translation-review/post/emulator-architecture-interpreter-jit-dynamic-recompilation-cycle-accuracy/review.json",
+  "reviewedSpanish": "Compared the Spanish translation against all six source chapters and twenty subsections. Restored three omitted display equations and the technique comparison table; clarified the Run-Ahead example. Checked terminology, eight fenced blocks, nine external references, two rendered Mermaid diagrams, locale/canonical/hreflang output. AI-only; other ten locales and publication checks remain pending.",
+  "reviewedKorean": "Compared the Korean article against all six source chapters and twenty subsections. Restored three omitted display equations and the technique comparison table; clarified the Run-Ahead example. Checked terminology, eight fenced blocks, nine external references, two Mermaid diagrams and rendered multilingual metadata. AI-only; other ten locales and publication checks remain pending.",
+  "reviewedSimplifiedChinese": "Compared the Simplified Chinese article against all six source chapters and twenty subsections. Qualified PS2 floating-point behavior, restored the Run-Ahead recurrence and comparison table, and restored the Turing source link. Checked four display formulas, eight fenced blocks, nine external references, two diagrams and rendered multilingual metadata. AI-only; other ten locales and publication checks remain pending.",
+  "buildEvidence": "docs/translation-review/post/emulator-architecture-interpreter-jit-dynamic-recompilation-cycle-accuracy/render-2026-12-16.json"
+}

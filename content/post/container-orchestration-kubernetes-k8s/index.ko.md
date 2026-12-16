@@ -10,7 +10,7 @@ image: eyecatch.jpg
 
 ## 시작하며: 왜 '컨테이너'만으로는 불충분한가?
 
-현대 소프트웨어 개발에 있어 Docker로 대표되는 컨테이너 기술은 필수 불가결한 존재가 되었습니다. 컨테이너는 애플리케이션과 그 의존성을 하나의 이미지로 패키징함으로써, '개발 환경에서는 작동했지만 운영 환경에서는 작동하지 않는다'는 오랜 과제를 해결하고 압도적인 '이식성(Portability)'을 가져다주었습니다.
+컨테이너는 애플리케이션과 의존성을 하나의 이미지로 묶어 실행 환경을 재현하기 쉽게 합니다. 하지만 호스트 커널이나 외부 서비스의 차이를 없애지는 않으며, 개발 환경과 운영 환경에서 동일하게 동작한다고 보장하지도 않습니다.
 
 그러나 시스템이 성장하고 마이크로서비스 아키텍처가 도입되면서, 수백 수천 개의 컨테이너를 운영하고 관리할 필요가 생깁니다. 여기서 직면하게 되는 것이 다음과 같은 클러스터 관리의 과제입니다.
 
@@ -26,9 +26,9 @@ Docker 단독(또는 단일 호스트 상의 docker-compose)으로는 이러한 
 
 ## Kubernetes의 기원: Google의 내부 시스템 'Borg'
 
-Kubernetes의 압도적인 완성도와 확장성은 Google의 사내 시스템인 'Borg'에서 유래했습니다. Google은 수십억 명의 사용자를 보유한 검색 엔진이나 Gmail, YouTube 등의 서비스를 지탱하기 위해 매주 수십억 개의 컨테이너를 시작하고 관리해 왔습니다. 그 심장부였던 Borg의 설계 사상과 운영 경험을 바탕으로, 오픈 소스로 처음부터 재설계된 것이 Kubernetes입니다.
+Kubernetes는 Google 내부 클러스터 관리 시스템 Borg의 운영 경험에서 영향을 받아 2014년 오픈소스 프로젝트로 공개됐습니다. Borg 자체를 공개한 것도, 단순히 다시 구현한 것도 아닙니다. 범위와 집계 방식이 분명하지 않은 “매주 수십억 개 컨테이너 실행”이라는 수치는 여기서 제외했습니다.
 
-Borg의 개발자들이 Kubernetes에 도입한 가장 중요한 패러다임 중 하나가 '선언적 API(Declarative API)'와 '조정 루프(Reconciliation Loop)'라는 개념입니다.
+Borg와 Omega의 운영 경험은 Kubernetes가 만들어진 배경 중 하나입니다. Kubernetes에서 사용자는 API 객체로 원하는 상태를 선언하고, 컨트롤러는 관측된 상태를 그 상태에 가깝게 지속적으로 조정합니다.
 
 ### 선언적 API(Desired State)의 설계 사상
 
@@ -46,62 +46,67 @@ Kubernetes는 크게 **Control Plane(컨트롤 플레인)** 과 **Worker Node(�
 
 ```mermaid
 graph TD
-    subgraph Control_Plane ["Control Plane (Master)"]
+    subgraph Control_Plane ["Control Plane"]
         API["kube-apiserver"]
-        ETCD["etcd (Key-Value Store)"]
+        ETCD["etcd (API data store)"]
         SCHED["kube-scheduler"]
         CM["kube-controller-manager"]
-        API -- "Read/Write" --> ETCD
+        API -- "Read/Write API data" --> ETCD
         API -- "Watch" --> SCHED
         API -- "Watch" --> CM
     end
 
     subgraph Worker_Node_1 ["Worker Node 1"]
         KLET1["kubelet"]
-        KPRX1["kube-proxy"]
-        POD1["Pod (Containers)"]
-        KLET1 -- "Manage" --> POD1
+        CRI1["CRI runtime"]
+        PROXY1["kube-proxy or network equivalent"]
+        POD1["Pod"]
+        API -- "Pod spec / status" --> KLET1
+        KLET1 -- "CRI" --> CRI1
+        CRI1 --> POD1
+        API -- "Service / EndpointSlice state" --> PROXY1
     end
 
     subgraph Worker_Node_2 ["Worker Node 2"]
         KLET2["kubelet"]
-        KPRX2["kube-proxy"]
-        POD2["Pod (Containers)"]
-        KLET2 -- "Manage" --> POD2
+        CRI2["CRI runtime"]
+        PROXY2["kube-proxy or network equivalent"]
+        POD2["Pod"]
+        API -- "Pod spec / status" --> KLET2
+        KLET2 -- "CRI" --> CRI2
+        CRI2 --> POD2
+        API -- "Service / EndpointSlice state" --> PROXY2
     end
-
-    API -- "Communicate" --> KLET1
-    API -- "Communicate" --> KLET2
 ```
 
 ### Control Plane: 클러스터의 두뇌
 
-Control Plane은 클러스터 전체의 제어를 담당하는 컴포넌트들입니다. 일반적으로 고가용성을 보장하기 위해 여러 대의 서버로 구성됩니다.
+Control Plane은 클러스터 API 상태를 제공하고 저장하며 제어 루프로 워크로드를 조정하는 구성요소들의 집합입니다. 학습용이나 소규모 클러스터는 단일 Control Plane 노드를 사용할 수 있고, 고가용성 구성은 여러 노드에 구성요소를 분산할 수 있습니다.
 
 #### 1. kube-apiserver
-Kubernetes의 모든 통신의 관문입니다. 사용자의 kubectl 명령(API 요청)이나 내부 컴포넌트 간의 통신은 모두 이 API Server를 거칩니다. 인증·인가, 요청의 유효성 검증을 수행하며, 후술할 etcd에 대해 데이터를 읽고 씁니다.
+이 구성요소는 Kubernetes API를 제공합니다. kubectl과 클러스터 구성요소는 API 요청으로 클러스터 객체를 읽고 변경합니다. API Server는 요청의 인증, 권한 부여, 검증을 수행하고 API 데이터를 etcd에 영속화합니다.
 
 #### 2. etcd
-분산형이자 고가용성을 지닌 Key-Value 스토어입니다. Kubernetes 클러스터의 '모든 상태(메타데이터, 설정 정보, 가동 상황)'를 영구적으로 저장하는 유일한 데이터베이스입니다. etcd의 데이터가 손실되는 것은 클러스터의 죽음을 의미하므로 엄중한 백업이 필요합니다.
+Kubernetes API의 지속 데이터를 위한 일관성과 고가용성을 갖춘 키-값 저장소입니다. Secret 데이터는 기본적으로 etcd에서 암호화되지 않습니다. 저장 시 암호화를 활성화하고 최소 권한 RBAC를 적용하며 etcd 백업도 보호하세요.
 
 #### 3. kube-scheduler
-새롭게 생성된 (아직 어떤 노드에 배치될지 결정되지 않은) Pod를 감지하고, 각 Worker Node의 리소스 상황(CPU, 메모리, 디스크 등)이나 사용자가 지정한 제약 조건(이 Pod는 GPU 탑재 노드에 배치하고 싶다, 특정 Pod와는 다른 노드에 배치하고 싶다 등)을 계산하여 최적의 노드를 할당합니다.
+kube-scheduler는 아직 노드가 지정되지 않은 Pod를 감시합니다. 리소스 요청과 배치 제약으로 노드를 필터링하고 가능한 후보를 평가해 하나를 선택합니다. 수학적 의미의 “최적” 노드를 보장하는 것은 아닙니다.
 
 #### 4. kube-controller-manager
-클러스터 내의 상태를 모니터링하고, Desired State와 Current State의 차이를 메우는(조정 루프를 도는) 각종 컨트롤러의 집합체입니다. 예를 들어, Node Controller(노드의 다운 감지), ReplicaSet Controller(지정된 수의 Pod가 기동되어 있는지 유지), Endpoint Controller(Service와 Pod를 연결) 등이 포함됩니다.
+kube-controller-manager는 여러 컨트롤러를 실행합니다. 예를 들면 Node Controller, ReplicaSet Controller, Service와 Pod의 엔드포인트 데이터를 갱신하는 EndpointSlice Controller가 있습니다. 컨트롤러는 API Server를 통해 관측된 상태를 원하는 상태에 가깝게 조정합니다.
 
 ### Worker Node: 워크로드의 실행 환경
 
 Worker Node는 실제로 애플리케이션 컨테이너(Pod)가 가동되는 서버입니다.
 
 #### 1. kubelet
-각 노드에서 가동되는 '에이전트'입니다. API Server로부터 지시를 받아 컨테이너 런타임에 컨테이너의 시작이나 정지를 명령합니다. 또한, 컨테이너의 상태 검사(Liveness Probe나 Readiness Probe)를 수행하고, 자신의 노드 상태와 가동 중인 Pod의 상태를 API Server에 정기적으로 보고합니다.
+각 노드의 에이전트로, Pod 사양과 실제 실행 중인 컨테이너 상태를 맞춥니다. CRI를 사용해 런타임과 통신하고 노드 및 Pod 상태를 API Server에 보고합니다. Probe도 실행합니다. Liveness 실패는 컨테이너 재시작으로 이어질 수 있고, Readiness 실패는 Service 트래픽 대상에서 제외됩니다.
 
 #### 2. kube-proxy
-각 노드 상에서 동작하는 네트워크 프록시이며, Kubernetes의 'Service'라는 추상화 개념을 네트워크 수준에서 실현합니다. iptables나 IPVS 등을 조작하여 클러스터 안팎에서의 트래픽을 적절한 Pod로 라우팅 및 로드 밸런싱합니다.
+kube-proxy는 각 노드에서 Service 가상 IP 트래픽을 적절한 엔드포인트로 전달하는 규칙을 관리하며 iptables 또는 nftables를 사용할 수 있습니다. 모든 클러스터에 필수는 아니며, 동등한 기능을 제공하는 네트워크 구현이 대체할 수 있습니다. IPVS 모드는 Kubernetes 1.35에서 deprecated됐습니다.
 
 #### 3. Container Runtime
-실제로 컨테이너 프로세스를 실행하는 소프트웨어입니다. 초기에는 Docker(dockershim)가 사용되었지만, 현재는 CRI(Container Runtime Interface)를 준수하는 containerd나 CRI-O 등이 표준으로 사용되고 있습니다.
+kubelet은 Container Runtime Interface(CRI)를 통해 containerd나 CRI-O 같은 런타임과 통신해 Pod 컨테이너를 실행합니다. Kubernetes에 내장된 dockershim은 v1.24에서 제거됐습니다. Docker Engine을 런타임으로 쓰려면 CRI 호환 어댑터인 cri-dockerd를 선택할 수 있습니다.
 
 ---
 
@@ -114,20 +119,29 @@ Kubernetes에서는 컨테이너를 직접 배포하는 일이 없습니다. 대
 
 하나의 Pod 안에는 하나 이상의 컨테이너를 포함할 수 있습니다. 동일한 Pod 내의 컨테이너들은 다음을 공유합니다:
 - **Network Namespace**: 같은 IP 주소와 포트 공간(localhost로 상호 통신 가능)
-- **Storage Volumes**: 동일한 디스크 볼륨을 마운트하여 파일 공유 가능
+- **Storage Volumes**: Pod 사양에 Volume을 정의하고 필요한 각 컨테이너에 마운트하면 Pod 안의 컨테이너끼리 데이터를 공유할 수 있습니다. Volume이 모든 컨테이너에 자동으로 마운트되는 것은 아닙니다.
 
 ### 사이드카 패턴(Sidecar Pattern)
 
 Pod 개념이 가져다준 가장 큰 혜택이 **사이드카 패턴** 등의 컨테이너 디자인 패턴의 실현입니다.
 메인 애플리케이션 컨테이너에 변경을 가하지 않고, 보조적인 역할(로그 전송, 트래픽 암호화나 프록시, 데이터 동기화 등)을 수행하는 '사이드카 컨테이너'를 같은 Pod 내에 추가할 수 있습니다.
 
-예를 들어 서비스 메시(Istio 등)에서는 모든 Pod에 Envoy 프록시가 사이드카로 주입되어, 애플리케이션 본체가 의식하지 않고도 고도화된 트래픽 제어나 상호 TLS 암호화가 실현됩니다.
+Service mesh의 sidecar 모드에서는 Envoy 같은 프록시를 Pod에 추가해 애플리케이션 코드를 바꾸지 않고 트래픽 제어나 상호 TLS를 제공할 수 있습니다. 모든 Service mesh가 sidecar를 요구하는 것은 아니며 sidecar 없는 설계도 있습니다.
 
 ---
 
+## 공식 문서
+
+- [Kubernetes 아키텍처](https://kubernetes.io/docs/concepts/architecture/)
+- [컨트롤러](https://kubernetes.io/docs/concepts/architecture/controller/)
+- [Pod](https://kubernetes.io/docs/concepts/workloads/pods/)
+- [컨테이너 런타임](https://kubernetes.io/docs/setup/production-environment/container-runtimes/)
+- [Secret 보안 권장사항](https://kubernetes.io/docs/concepts/security/secrets-good-practices/)
+- [Service와 프록시](https://kubernetes.io/docs/reference/networking/virtual-ips/)
+- [Borg와 Kubernetes](https://kubernetes.io/blog/2015/04/borg-predecessor-to-kubernetes/)
+
 ## 요약: 인프라의 추상화와 에코시스템
 
-Kubernetes는 단순한 컨테이너 관리 도구를 넘어, 클라우드 인프라스트럭처 전체를 추상화하는 '클라우드 네이티브 시대의 OS'로 진화했습니다. 개발자는 기반이 AWS이든, GCP이든, 온프레미스이든, 공통의 Kubernetes API를 통해 인프라를 조작할 수 있습니다.
 
-Helm을 통한 패키지 관리, ArgoCD나 Flux를 통한 GitOps, Prometheus를 통한 모니터링 등, Kubernetes를 중심으로 거대한 에코시스템이 형성되어 있습니다.
-그 학습 곡선은 결코 완만하지 않지만, Borg에서 유래한 견고한 아키텍처와 선언적인 설계 사상을 이해한다면, 대규모의 복잡한 시스템을 안정적으로 운영하기 위한 강력한 무기가 될 것입니다.
+Kubernetes는 컨테이너화된 워크로드를 선언적으로 관리하는 플랫폼입니다. 공통 API는 환경 간 이동에 도움을 줄 수 있지만 스토리지, 네트워크, ID, 운영의 차이를 없애지는 않습니다. 이식성은 클라우드별 기능과 시스템 설계에도 좌우됩니다.
+Helm, Argo CD나 Flux, Prometheus 등의 도구가 넓은 생태계를 이룹니다. Kubernetes에는 학습 및 운영 비용도 따르므로 워크로드의 규모와 요구사항에 맞는지 살펴야 합니다.

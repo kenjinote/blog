@@ -1,0 +1,243 @@
+{
+  "version": 1,
+  "article": "post/入力フォームの必須マークについて",
+  "updatedAt": "2026-12-16",
+  "reviewer": "Codex (AI)",
+  "kind": "ai",
+  "status": "full_scope_ai_review_integrated_unpublished",
+  "source": "post/入力フォームの必須マークについて/index.md",
+  "translations": {
+    "post/入力フォームの必須マークについて/index.ar.md": {
+      "sha256": "99dcbca6063d46e3e8a5fc439fa9a2edde5fa606438a9ae0408160e3088b5279",
+      "reviewedAt": "2026-12-15",
+      "checks": {
+        "meaning": "checked",
+        "terminology": "checked",
+        "mathematics": "not_applicable",
+        "code": "checked",
+        "links": "checked"
+      }
+    },
+    "post/入力フォームの必須マークについて/index.de.md": {
+      "sha256": "6dffc51fa9b624d3a02415fae14602bc04485196e8672ab8527d3b9cc9385c3e",
+      "reviewedAt": "2026-12-15",
+      "checks": {
+        "meaning": "checked",
+        "terminology": "checked",
+        "mathematics": "not_applicable",
+        "code": "checked",
+        "links": "checked"
+      }
+    },
+    "post/入力フォームの必須マークについて/index.en.md": {
+      "sha256": "b2453d8ea4d2257c32ffc0c93733ab2a7495cb80810b0f2c1b4d98b5cd0ad61f",
+      "reviewedAt": "2026-12-15",
+      "checks": {
+        "meaning": "checked",
+        "terminology": "checked",
+        "mathematics": "not_applicable",
+        "code": "checked",
+        "links": "checked"
+      }
+    },
+    "post/入力フォームの必須マークについて/index.es.md": {
+      "sha256": "953f2c302fe69d26416b3b807a32c3a3e5861e6b35e5a05723d95253cbc058c5",
+      "reviewedAt": "2026-12-15",
+      "checks": {
+        "meaning": "checked",
+        "terminology": "checked",
+        "mathematics": "not_applicable",
+        "code": "checked",
+        "links": "checked"
+      }
+    },
+    "post/入力フォームの必須マークについて/index.fr.md": {
+      "sha256": "862594406ec8b1a4365f6744bdc3d1749b3b6f8ba805b86b3513c49a08f2a7c7",
+      "reviewedAt": "2026-12-15",
+      "checks": {
+        "meaning": "checked",
+        "terminology": "checked",
+        "mathematics": "not_applicable",
+        "code": "checked",
+        "links": "checked"
+      }
+    },
+    "post/入力フォームの必須マークについて/index.hi.md": {
+      "sha256": "b12d986967526c63745785d249b1a840c6dd8e4d1c3a36d41ac217d158bee78b",
+      "reviewedAt": "2026-12-15",
+      "checks": {
+        "meaning": "checked",
+        "terminology": "checked",
+        "mathematics": "not_applicable",
+        "code": "checked",
+        "links": "checked"
+      }
+    },
+    "post/入力フォームの必須マークについて/index.id.md": {
+      "sha256": "cf723339bb6a02d41e49fa2317d63a08a9134450fb7bd2bc234cd9d76e558a78",
+      "reviewedAt": "2026-12-15",
+      "checks": {
+        "meaning": "checked",
+        "terminology": "checked",
+        "mathematics": "not_applicable",
+        "code": "checked",
+        "links": "checked"
+      }
+    },
+    "post/入力フォームの必須マークについて/index.ko.md": {
+      "sha256": "ae59acdad8c7af7b2f27502f0fc34277580a19d07b3354f953d27e304091947e",
+      "reviewedAt": "2026-12-15",
+      "checks": {
+        "meaning": "checked",
+        "terminology": "checked",
+        "mathematics": "not_applicable",
+        "code": "checked",
+        "links": "checked"
+      }
+    },
+    "post/入力フォームの必須マークについて/index.pt.md": {
+      "sha256": "29040de6ebf4cca5dd6d18ffe392054cdc3e1638499cd57f99935029bab6cce8",
+      "reviewedAt": "2026-12-15",
+      "checks": {
+        "meaning": "checked",
+        "terminology": "checked",
+        "mathematics": "not_applicable",
+        "code": "checked",
+        "links": "checked"
+      }
+    },
+    "post/入力フォームの必須マークについて/index.ru.md": {
+      "sha256": "10949ed43880790966a67d4221210c52011e04db753cc2e110ff1b7e3f9ecb21",
+      "reviewedAt": "2026-12-15",
+      "checks": {
+        "meaning": "checked",
+        "terminology": "checked",
+        "mathematics": "not_applicable",
+        "code": "checked",
+        "links": "checked"
+      }
+    },
+    "post/入力フォームの必須マークについて/index.zh-cn.md": {
+      "sha256": "b7b9a561f642d3e7b8712b707647559cc515666c5712ddef3c00d86f24359943",
+      "reviewedAt": "2026-12-15",
+      "checks": {
+        "meaning": "checked",
+        "terminology": "checked",
+        "mathematics": "not_applicable",
+        "code": "checked",
+        "links": "checked"
+      }
+    },
+    "post/入力フォームの必須マークについて/index.zh-tw.md": {
+      "sha256": "2184629a1fe1e4837848928772c7f81c0dc2be6e72d4ab059dd5a755b8f70e02",
+      "reviewedAt": "2026-12-15",
+      "checks": {
+        "meaning": "checked",
+        "terminology": "checked",
+        "mathematics": "not_applicable",
+        "code": "checked",
+        "links": "checked"
+      }
+    }
+  },
+  "scope": {
+    "editions": 13,
+    "translations": 12,
+    "checks": [
+      "meaning",
+      "terminology",
+      "mathematics",
+      "code",
+      "links"
+    ],
+    "htmlExamples": 1,
+    "references": 3
+  },
+  "findings": [
+    "Replaced outdated third-party claims with current W3C WAI guidance.",
+    "Clarified that a visible explanation of required status and the programmatic HTML required state are both needed; an asterisk needs an explanation and color alone is insufficient.",
+    "Removed redundant aria-required from the native HTML input example and preserved a proper label association.",
+    "Added guidance to validate submissions server-side as well as in the browser."
+  ],
+  "sources": [
+    "https://www.w3.org/WAI/tutorials/forms/instructions/",
+    "https://www.w3.org/WAI/test-evaluate/easy-checks/required-fields/",
+    "https://www.w3.org/WAI/WCAG22/Understanding/labels-or-instructions"
+  ],
+  "build": {
+    "command": "Hugo --minify using staged contentDir and audit config override; unrelated global kinds disabled",
+    "hugoVersion": "v0.139.0 extended",
+    "exitCode": 0,
+    "generatedLocalizedArticlePages": 13,
+    "staticHtmlChecks": "All 13 localized required-fields article HTML pages passed viewport metadata, duplicate ID, image alt, replacement-character and rendered-example/reference checks in the cumulative build.",
+    "cumulativeArticlePages": 120,
+    "notes": [
+      "Cumulative staged build generated 120 article HTML pages across nine article bundles; it was not a full production build.",
+      "Portuguese theme i18n warnings persist for toggleMenu, darkMode, tableOfContents, readingTime, lastUpdatedOn, relatedContent and footer labels.",
+      "No browser visual, assistive-technology or deployed-page review was performed."
+    ]
+  },
+  "integration": {
+    "status": "not_integrated",
+    "reason": "This article and its evidence are staged on D: only."
+  },
+  "publication": {
+    "status": "not_published",
+    "postPublicationChecks": "Pending integration, release and deployment."
+  },
+  "limitations": [
+    "AI-only review; native-language/editor sign-off remains pending.",
+    "No browser or assistive-technology interaction testing was performed.",
+    "Sitewide audit is incomplete."
+  ],
+  "sourceHash": "11642253d8a2d2d63eac7dfcb2cefa3cadba8dcf80e1348908f769940679e8b2",
+  "translationsAvailable": [
+    "content/post/入力フォームの必須マークについて/index.ar.md",
+    "content/post/入力フォームの必須マークについて/index.de.md",
+    "content/post/入力フォームの必須マークについて/index.en.md",
+    "content/post/入力フォームの必須マークについて/index.es.md",
+    "content/post/入力フォームの必須マークについて/index.fr.md",
+    "content/post/入力フォームの必須マークについて/index.hi.md",
+    "content/post/入力フォームの必須マークについて/index.id.md",
+    "content/post/入力フォームの必須マークについて/index.ko.md",
+    "content/post/入力フォームの必須マークについて/index.pt.md",
+    "content/post/入力フォームの必須マークについて/index.ru.md",
+    "content/post/入力フォームの必須マークについて/index.zh-cn.md",
+    "content/post/入力フォームの必須マークについて/index.zh-tw.md"
+  ],
+  "translationsRead": [
+    "content/post/入力フォームの必須マークについて/index.ar.md",
+    "content/post/入力フォームの必須マークについて/index.de.md",
+    "content/post/入力フォームの必須マークについて/index.en.md",
+    "content/post/入力フォームの必須マークについて/index.es.md",
+    "content/post/入力フォームの必須マークについて/index.fr.md",
+    "content/post/入力フォームの必須マークについて/index.hi.md",
+    "content/post/入力フォームの必須マークについて/index.id.md",
+    "content/post/入力フォームの必須マークについて/index.ko.md",
+    "content/post/入力フォームの必須マークについて/index.pt.md",
+    "content/post/入力フォームの必須マークについて/index.ru.md",
+    "content/post/入力フォームの必須マークについて/index.zh-cn.md",
+    "content/post/入力フォームの必須マークについて/index.zh-tw.md"
+  ],
+  "translationsReviewed": [
+    "content/post/入力フォームの必須マークについて/index.ar.md",
+    "content/post/入力フォームの必須マークについて/index.de.md",
+    "content/post/入力フォームの必須マークについて/index.en.md",
+    "content/post/入力フォームの必須マークについて/index.es.md",
+    "content/post/入力フォームの必須マークについて/index.fr.md",
+    "content/post/入力フォームの必須マークについて/index.hi.md",
+    "content/post/入力フォームの必須マークについて/index.id.md",
+    "content/post/入力フォームの必須マークについて/index.ko.md",
+    "content/post/入力フォームの必須マークについて/index.pt.md",
+    "content/post/入力フォームの必須マークについて/index.ru.md",
+    "content/post/入力フォームの必須マークについて/index.zh-cn.md",
+    "content/post/入力フォームの必須マークについて/index.zh-tw.md"
+  ],
+  "reviewedTranslationCount": 12,
+  "remaining": [],
+  "reviewEvidence": "docs/translation-review/post/入力フォームの必須マークについて/review.json",
+  "buildEvidence": "docs/translation-review/post/入力フォームの必須マークについて/render-2026-12-16.json",
+  "partialWork": {
+    "renderCheck": "Isolated article-slice Hugo build passed for all 13 available language pages. Full production build, visual or assistive-technology review, publication and live verification remain outstanding."
+  }
+}

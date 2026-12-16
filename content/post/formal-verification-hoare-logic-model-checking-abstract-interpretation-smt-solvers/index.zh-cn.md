@@ -25,9 +25,8 @@ draft: false
 > <strong>"Program testing can be used to show the presence of bugs, but never to show their absence!"</strong>
 > （程序测试可以用来证明Bug的<strong>存在</strong>，但绝不能用来证明Bug的<strong>不存在</strong>！）
 
-在现代软件工程中，单元测试、集成测试与模糊测试（Fuzzing）构成了质量保障的基石。然而，从严格的数学角度来看，任何有限次数的动态测试都无法穷尽程序的全部可能行为。考虑一个仅接收两个64位有符号整数 `(x, y)` 的纯函数，其可能的输入组合总数高达：
+在现代软件工程中，单元测试、集成测试和模糊测试（Fuzzing）很常见。有限测试通常无法穷尽程序的所有可能行为，也一般不能证明程序对所有输入都正确；若输入域有限且全部情况均已检查，则可以证明程序在该输入域内满足指定性质。为量化穷举测试的成本，考虑一个只接收两个64位有符号整数 `(x, y)` 的纯函数，其可能的输入组合总数为：
 
-如果穷举检查了有限输入域中的所有情况，有限测试可以证明程序在该输入域内满足某项性质。但通过非穷举的样本测试，通常不能证明程序对所有输入都正确。
 $$N_{\text{inputs}} = 2^{64} \times 2^{64} = 2^{128} \approx 3.4028 \times 10^{38}$$
 
 即使动用每秒执行10亿次（$10^9$次）测试的超级计算机，穷举这一个简单函数的全部输入也需要约 <strong>$1.08 \times 10^{22}$ 年</strong>——相当于宇宙年龄（约 $1.38 \times 10^{10}$ 年）的7800亿倍！如果再加上堆内存指针、网络数据包乱序以及多线程调度的非确定性交错（Interleaving），执行空间可能无界或无限，具体取决于模型和假设。
@@ -49,13 +48,11 @@ public static int binarySearch(int[] a, int key) {
 }
 ```
 
-Bloch的报告称，JDK版本中的这个缺陷直到造成实际程序故障并被报告，才在约<strong>9年</strong>后被发现。当数组足够大，使 `low + high` 超过32位有符号整数上限 $2^{31}-1 = 2,147,483,647$ 时，加法会发生补码溢出而变成负数，导致 `ArrayIndexOutOfBoundsException`。如果测试没有覆盖相应的数组规模和搜索区间，就可能漏掉这个边界问题。[Bloch的报告](https://research.google/blog/extra-extra-read-all-about-it-nearly-all-binary-searches-and-mergesorts-are-broken/)
+Bloch的报告称，JDK版本中的这个缺陷直到造成实际程序故障并被报告，才在约<strong>9年</strong>后被发现。当数组足够大，使 `low + high` 超过32位有符号整数上限 $2^{31}-1 = 2,147,483,647$ 时，Java中的加法结果会按补码回绕为负数；加法本身不会抛出异常。但负数的 `mid` 可能使后续的数组访问 `a[mid]` 抛出 `ArrayIndexOutOfBoundsException`。如果测试没有覆盖相应的数组规模和搜索区间，就可能漏掉这个边界问题。[Bloch的报告](https://research.google/blog/extra-extra-read-all-about-it-nearly-all-binary-searches-and-mergesorts-are-broken/)（[Java语言规范 §4.2.2](https://docs.oracle.com/javase/specs/jls/se17/html/jls-4.html#jls-4.2.2)）
 
 ### 1.2 图灵停机问题（1936）与莱斯定理（1953）
 
 为什么通用分析器不能对每个程序 $P$ 和每个输入都判定程序是否会终止？停机问题排除了对所有程序和输入都始终终止并给出正确答案的判定器。莱斯定理将这一限制推广到程序所计算部分函数的非平凡外延性质：
-
-<strong>阿兰·图灵的停机问题（Halting Problem, 1936）</strong>与<strong>亨利·戈登·莱斯的莱斯定理（Rice's Theorem, 1953）</strong>给出了否定回答：
 
 $$\text{定理（Rice, 1953）：部分可计算函数的任何非平凡外延性质 } \mathcal{S} \text{ 都不可判定。}$$
 
@@ -119,7 +116,7 @@ $$\{P\}\; C \;\{Q\}$$
 
 1975年，戴克斯特拉进一步提出<strong>最弱前置条件演算（Weakest Precondition, $\text{wp}(C, Q)$）</strong>，将 $\{P\}\; C \;\{Q\}$ 的证明自动转化为纯数学<strong>验证条件（Verification Condition, VC）</strong>：$P \implies \text{wp}(C, Q)$。
 
-<strong>wp 规则简述。</strong> [EWD 472（1975年原文）](https://www.cs.utexas.edu/~EWD/transcriptions/EWD04xx/EWD472.html)计算从期望的后置条件 $Q$ 开始，向前面的语句倒推：
+<strong>wp 规则简述。</strong>
 
 $$\begin{aligned}
 \text{wp}(\text{skip},Q)&=Q\\
@@ -128,7 +125,7 @@ $$\begin{aligned}
 \text{wp}(\text{if }B\text{ then }C_1\text{ else }C_2,Q)&=(B\implies\text{wp}(C_1,Q))\land(\neg B\implies\text{wp}(C_2,Q))
 \end{aligned}$$
 
-验证循环时，需要给出不变式并证明其初始化、每轮保持以及退出时的条件；这些只证明部分正确性。要证明完全正确性，还要有一个按良基顺序逐轮严格下降的度量。下文 Dafny 示例中的 `decreases high - low` 就承担这一作用。这些验证条件并不意味着任意程序都能被全自动验证。
+
 ### 2.3 用 Dafny 说明二分查找的规格与证明条件
 
 说明：Dafny 的 `int` 表示无界数学整数，因此这个示例本身不能证明定宽机器整数不会溢出。要验证这一点，需要使用 `bv32` 等位向量类型或显式范围约束进行建模。证明只适用于写明的规格和假设。此示例用于说明；代码经过静态检查，但未在 Dafny 中运行。
@@ -169,7 +166,7 @@ SMT 求解器在布尔 SAT 搜索上结合受支持的背景理论，例如线�
 
 ### 3.1 克里普克结构（Kripke Structure）与时序逻辑（LTL / CTL）
 
-对于操作系统锁、CPU缓存一致性协议以及Amazon S3、DynamoDB等24小时运行的<strong>并发与分布式反应式系统（Reactive Systems）</strong>，2007年图灵奖得主<strong>克拉克（Clarke）</strong>、<strong>爱默生（Emerson）</strong>、<strong>希法基斯（Sifakis）</strong>创立了<strong>模型检测（Model Checking, 1981）</strong>，2013年图灵奖得主<strong>莱斯利·兰伯特（Leslie Lamport）</strong>创立了 <strong>TLA+</strong>。
+时序模型检测源于两组独立研究：Clarke 与 Emerson 于1981年的工作，以及 Queille 与 Sifakis 于1982年的工作。Clarke、Emerson 和 Sifakis 因推动模型检测的发展共同获得2007年图灵奖。Leslie Lamport 开发了 TLA+，并因对分布式与并发系统的贡献获得2013年图灵奖。系统通常表示为有限状态模型或有限抽象，其性质用 LTL 或 CTL 描述。验证结论仅适用于模型中编码的行为和假设。 ([Clarke and Lerda, 2007](https://www.cs.cmu.edu/~flerda/publications/clarke07model.pdf); [ACM award announcement](https://www.acm.org/binaries/content/assets/press_releases/turing-award-13b.pdf))
 
 系统被建模为克里普克结构 $M = (S, S_0, R, L)$。利用阿米尔·普努埃利（Amir Pnueli）引入的<strong>线性时序逻辑（LTL）</strong>与<strong>计算树逻辑（CTL）</strong>，我们可以精确刻画系统的两类核心属性：
 
@@ -178,7 +175,8 @@ SMT 求解器在布尔 SAT 搜索上结合受支持的背景理论，例如线�
 2. <strong>活性（Liveness — “好事最终一定会发生”）</strong>：例如进程请求锁后最终一定能获得锁（无饥饿性）：
    $$\text{LTL}: \quad \mathbf{G}\, (\text{req}_1 \implies \mathbf{F}\, \text{crit}_1) \qquad \text{CTL}: \quad \mathbf{AG}\, (\text{req}_1 \implies \mathbf{AF}\, \text{crit}_1)$$
 
-该公式表达了进展要求，但本身不能保证实现一定取得进展。如果进展依赖调度，应明确相关动作的公平性假设；否则，模型可能允许一个始终可执行的进程被无限期推迟。
+
+这个活性公式表达了模型中的进展要求，但它本身不能保证实现一定取得进展。如果进展依赖调度器，应在模型中写明相关的公平性假设；否则，模型可能允许某个已就绪进程被无限期推迟。
 
 ### 3.2 比奇自动机（Büchi Automata）、符号模型检测（BDD/IC3）与AWS TLA+实践
 
@@ -258,7 +256,6 @@ flowchart TD
 
 循环分析通常通过迭代抽象状态来近似不动点。<strong>加宽算子（widening，∇）</strong>通过外推递增序列加速收敛，使计算在有限步内到达可靠的后不动点。缩窄可能改善精度，但结果取决于算子和迭代顺序，通常不能保证是最小抽象不动点。[Cousot 与 Cousot 1977 年原论文](https://www.di.ens.fr/~cousot/COUSOTpapers/publications.www/CousotCousot-POPL-77-ACM-p238--252-1977.pdf)
 
-计算成本也不同：八边形域的标准差分界矩阵（DBM）闭包运算处理有理数/实数约束时耗时为 $O(n^3)$；高精度整数处理在最坏情况下可能达到 $O(n^4)$；凸多面体运算在最坏情况下具有关于维数的指数复杂度。实际成本取决于表示方式和具体运算。
 
 ## 5. 交互式定理证明与已验证软件系统
 
@@ -270,7 +267,7 @@ Coq/Rocq 的核心语言是 <strong>Calculus of Inductive Constructions（CIC）
 
 | 验证范式 | 数学基础 | 代表工具与语言 | 自动化程度 | 工业界标杆应用 | 核心优势与折中 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| <strong>1. 演绎验证</strong> | 霍尔逻辑、最弱前置条件 $\text{wp}$、SMT求解器 | <strong>Dafny</strong>, <strong>Frama-C</strong>, <strong><a href="https://docs.adacore.com/spark2014-docs/html/ug/en/introduction.html">SPARK Ada</a></strong>, <strong>Verus</strong>, <strong>Z3</strong> | 半自动（人工/AI提供不变式，SMT自动证明） | 密码学、航空管制、<a href="https://www.amazon.science/publications/formally-verified-cloud-scale-authorization">AWS AuthV2（用Dafny验证）</a>与<a href="https://www.amazon.science/blog/how-we-built-cedar-with-automated-reasoning-and-differential-testing">Cedar</a>（Dafny模型经过证明，Rust实现经差分测试） | 可相对于形式化规格证明指定的功能属性；结论取决于该规格及其假设，通常还需要构造循环不变式。 |
+| <strong>1. 演绎验证</strong> | 霍尔逻辑、最弱前置条件 $\text{wp}$、SMT求解器 | <strong>Dafny</strong>, <strong>Frama-C</strong>, <strong><a href="https://docs.adacore.com/spark2014-docs/html/ug/en/introduction.html">SPARK Ada</a></strong>, <strong>Verus</strong>, <strong>Z3</strong> | 半自动（由使用者提供不变式，SMT 求解器自动证明验证条件） | 密码学、航空管制、<a href="https://www.amazon.science/publications/formally-verified-cloud-scale-authorization">AWS AuthV2（用Dafny验证）</a>与<a href="https://www.amazon.science/blog/how-we-built-cedar-with-automated-reasoning-and-differential-testing">Cedar</a>（Dafny模型经过证明，Rust实现经差分测试） | 可相对于形式化规格证明指定的功能属性；结论取决于该规格及其假设，通常还需要构造循环不变式。 |
 | <strong>2. 模型检测</strong> | Kripke结构、时序逻辑 (LTL/CTL)、比奇自动机、BDD | <strong>TLA+ (TLC)</strong>, <strong>SPIN</strong>, <strong>NuSMV</strong>, <strong>CBMC</strong> | 给定有限状态模型和待检性质后，状态空间探索会自动进行（<a href="https://spinroot.com/spin/Man/Manual.html">SPIN官方手册</a>） | <strong>AWS S3 / DynamoDB</strong>、Paxos/Raft协议、CPU电路 | 可在所分析的模型中生成具体反例轨迹；它是否对应实现中的实际情况取决于模型与实现的对应关系，状态空间爆炸仍是限制。 |
 | <strong>3. 抽象解释</strong> | 完备格、伽罗瓦连接与不动点近似 | <strong>Astrée</strong>, <strong>Polyspace</strong>, <strong>Infer</strong> | 对支持的属性可自动分析；仍需检查假设和告警 | Astrée 对空客 A340 飞控的分析；之后扩展到 A380 | 面向大型程序中的指定安全属性；过近似可能产生误报。 |
 | <strong>4. 交互式定理证明</strong> | Coq/Rocq 与 Lean 4：Curry-Howard 对应／依值类型论<br>Isabelle/HOL：高阶逻辑（HOL）／LCF 风格推理 | <strong>Coq (Rocq)</strong>, <strong>Lean 4</strong>, <strong>Isabelle/HOL</strong>, <strong>Agda</strong>, <strong>F&#42;</strong> | Coq/Rocq 和 Lean 用小型内核检查证明项；Isabelle/HOL 则采用 LCF 风格的可信推理规则 | CompCert、seL4 的已验证属性，以及 <a href="https://project-everest.github.io/record/">Project Everest 的 TLS 1.3 记录层</a> | 在明确假设下保证指定属性；证明成本较高。 |

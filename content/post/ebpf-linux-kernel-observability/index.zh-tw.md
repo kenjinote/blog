@@ -97,7 +97,7 @@ eBPF主要使用以下機制來掛載（Hook）事件：
 例如，如果想監控整個系統目前正在開啟的檔案（`openat`系統呼叫），使用bpftrace只需以下一行的指令碼即可實現。
 
 ```bash
-sudo bpftrace -e 'tracepoint:syscalls:sys_enter_openat { printf("%s %s\n", comm, str(args->filename)); }'
+sudo bpftrace -e 'tracepoint:syscalls:sys_enter_openat { printf("%s %s\n", comm, str(args.filename)); }'
 ```
 這個指令碼會在內部被編譯為eBPF程式，然後載入到核心執行。行程名稱（`comm`）與被開啟的檔案名稱會被即時輸出。能在不使用核心模組且安全的情況下進行這番操作，這就是eBPF的威力。
 
@@ -125,8 +125,25 @@ sudo bpftrace -e 'tracepoint:syscalls:sys_enter_openat { printf("%s %s\n", comm,
 - **Pixie:** 專為開發者設計的Kubernetes可觀測性平台。無需修改程式碼即可自動收集應用程式的指標、追蹤與設定檔。
 - **移植到Windows:** 在eBPF基金會的主導下，「eBPF for Windows」專案正在進行中，未來有望成為不僅在Linux，甚至在Windows核心上也能執行通用eBPF程式的跨平台技術。
 
+## 實際適用範圍與限制
+
+Verifier 會依照程式類型與核心版本的規則檢查程式，以提高安全性，但無法絕對保證系統不會故障：核心漏洞與設定錯誤仍可能發生，所需權限也因 hook 而異。JIT 是否可用取決於核心設定、CPU 與程式類型，不一定會啟用；也可能使用直譯器，效能則依工作負載與實作而變化。Map 的存取與同步特性也因類型而異。
+
+kprobes 的掛載點有限。Tracepoint 可能隨核心版本改變，因此不是穩定 ABI，雖然通常比探測核心內部函式更容易維護。XDP 有原生驅動、通用/SKB 及受支援硬體卸載模式，各自功能與效能不同。依核心功能與設定，Cilium 可用 eBPF 實作資料路徑的部分功能（例如 Kubernetes 服務負載平衡），也可能與 iptables 並存。L7 功能可以使用 Envoy。eBPF for Windows 是獨立實作，不保證所有 Linux 程式都能不經修改執行。
+
 ## 7. 總結
 
 eBPF不僅僅是一項新增功能，而是從根本上改變了作業系統核心與使用者空間互動方式的平台技術。這種能在不損害核心安全性與穩定性的情況下動態注入程式的機制，如今已成為效能調校、詳細的問題排解、進階網路控制，以及實作零信任安全（Zero Trust Security）不可或缺的工具。
 
 隨著雲端原生技術的演進，eBPF的應用範圍將會更加廣泛。對於對Linux底層運作原理感興趣的工程師而言，學習eBPF絕對是一項非常有意義的投資，能將對系統的理解提升到更高層次的境界。
+
+## 參考資料
+
+- [Linux kernel: BPF verifier](https://docs.kernel.org/bpf/verifier.html)
+- [Linux kernel: BPF design Q&A](https://docs.kernel.org/6.18/bpf/bpf_design_QA.html)
+- [Linux kernel: BPF maps](https://docs.kernel.org/bpf/maps.html)
+- [bpftrace: file-open tracing example](https://github.com/bpftrace/bpftrace/blob/master/docs/tutorial_one_liners.md)
+- [Cilium: iptables usage](https://docs.cilium.io/en/stable/network/ebpf/iptables/)
+- [Cilium: Kubernetes without kube-proxy](https://docs.cilium.io/en/stable/network/kubernetes/kubeproxy-free/)
+- [Cilium: Envoy proxy](https://docs.cilium.io/en/stable/security/network/proxy/envoy/)
+- [eBPF for Windows](https://github.com/microsoft/ebpf-for-windows)

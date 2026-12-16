@@ -56,16 +56,34 @@ Además, para evitar que las vibraciones del motor se transmitan directamente al
 Para los trenes, es más importante no solo correr sino detenerse de forma segura y confiable. Los trenes modernos se detienen principalmente coordinando dos tipos de frenos.
 
 ### Frenado regenerativo (Frenado eléctrico)
-Un motor se convierte en una "fuente de energía" cuando la electricidad pasa a través de él, pero a la inversa, cuando es girado por la fuerza desde el exterior, se convierte en un "generador". El frenado regenerativo utiliza este principio.
-Al frenar, se cambia el control del inversor y se utiliza la fuerza de rotación de las ruedas para hacer girar el motor y generar electricidad. Debido a que generar electricidad requiere una gran cantidad de energía (resistencia), esto actúa como fuerza de frenado. Además, la electricidad generada aquí se devuelve al cable aéreo y se reutiliza como energía para otros trenes que circulan cerca. Esto logra importantes ahorros de energía.
+
+Al frenar, el motor de tracción actúa como generador. Su par electromagnético se opone al giro y desacelera el tren, convirtiendo energía cinética en energía eléctrica. Esta puede devolverse a la red y aprovecharse si la red puede recibirla; de lo contrario, puede disiparse en resistencias o complementarse con frenos de fricción. El ahorro depende del tren y de la operación.
 
 ### Frenado neumático (Frenado por fricción)
-Al igual que los frenos de disco de un automóvil, se trata de un freno físico que se detiene por fricción presionando las zapatas de freno contra las ruedas o los discos. Dado que el frenado regenerativo se vuelve ineficaz cuando la velocidad desciende de manera extrema, este freno neumático se activa justo antes de detenerse o en caso de emergencia.
 
-En los trenes recientes, el "control de mezcla", donde una computadora calcula instantáneamente la relación entre el frenado regenerativo y el frenado neumático y crea automáticamente la fuerza de frenado óptima, es común.
+Los frenos de fricción reducen la velocidad al presionar pastillas o zapatas contra las ruedas o los discos. Algunos trenes utilizan frenos neumáticos o electroneumáticos, pero el equipo varía según el vehículo. También varían la capacidad del frenado eléctrico a baja velocidad y el método para mantener el tren detenido. Los frenos de fricción complementan el frenado eléctrico cuando hace falta.
+
+Algunos trenes combinan el frenado eléctrico y el de fricción según la fuerza solicitada y la capacidad de regeneración disponible. La estrategia, la terminología y la prioridad de la regeneración dependen del vehículo.
+
+## Variaciones según el sistema y la operación
+
+Las descripciones anteriores son ejemplos representativos, no reglas universales. La tensión de línea y la captación de corriente varían según el país y la ruta; algunos ejemplos son 1,5 kV CC y 15 o 25 kV CA. En líneas de CA, los transformadores y convertidores a bordo suelen crear un enlace de CC antes de que el inversor de tracción alimente el motor. El circuito concreto depende del tren y del sistema de alimentación.
+
+La velocidad síncrona del campo de un motor de inducción depende de la frecuencia y del número de polos; el deslizamiento también afecta a la velocidad del rotor y al par. El control tensión/frecuencia es un método habitual en cierta zona de funcionamiento, pero no describe por completo el control del par. Algunos trenes usan dispositivos SiC; su adopción y el ahorro dependen del vehículo y del servicio. Los engranajes y acoplamientos también varían. Los diseños sin escobillas reducen el mantenimiento de escobillas y colectores, pero no hacen que el equipo de tracción esté libre de mantenimiento. No debe suponerse que GaN sea una opción estándar en los inversores de tracción ferroviaria.
+
+La devolución y el aprovechamiento de la energía regenerada dependen de la receptividad de la red, de las cargas cercanas, del almacenamiento o de subestaciones reversibles. Si no hay un destino para la energía, unas resistencias pueden disiparla como calor. El frenado eléctrico a baja velocidad, la combinación con frenos de fricción y los sistemas neumáticos varían según el tren.
 
 ## Conclusión
 
-Los trenes que usamos habitualmente operan mediante una combinación de múltiples tecnologías avanzadas: "toma de corriente por pantógrafo", "control preciso de energía por inversor VVVF utilizando semiconductores de potencia", "conversión de energía por motores y engranajes de CA de alta eficiencia" y "frenado regenerativo que no desperdicia energía".
+Los trenes alimentados por línea aérea combinan captación de corriente, conversión de potencia, motores de tracción, engranajes y frenos eléctricos y de fricción. La configuración varía según el tren y la ruta, y la energía de frenado que puede recuperarse depende del sistema de alimentación y de la operación.
 
 Estas tecnologías continúan evolucionando en la actualidad, y los desafíos de los ingenieros continúan hacia la realización del sistema de transporte definitivo que sea más silencioso, tenga una mejor comodidad de viaje y tenga un menor impacto ambiental.
+
+## References
+
+- [Federal Railroad Administration: Cost and Benefit Risk Framework for Modern Railway Electrification Options](https://railroads.dot.gov/sites/fra.dot.gov/files/2025-01/CB%20Framework%20Rail%20Electrification%20Options.pdf)
+- [JRTR: Railway Electric Power Feeding Systems](https://www.ejrcf.or.jp/jrtr/jrtr16/f48_technology.html)
+- [Control Strategies for Induction Motors in Railway Traction Applications](https://www.mdpi.com/1996-1073/13/3/700)
+- [IEEJ: Analysis of Energy-Saving Effect for Applying a SiC Switching Device to Inverters for Railway Vehicles Drives](https://doi.org/10.1541/ieejjia.22008551)
+- [UNECE: Innovation for Sustainable Inland Transport](https://unece.org/sites/default/files/2023-10/ECE-TRANS-SC.2-2023-10e%20%281%29.pdf)
+- [Toyo Denki: Driving Gear Unit/Coupling](https://www.toyodenki.co.jp/english/product/railway/gear.html)

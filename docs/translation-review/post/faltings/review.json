@@ -1,0 +1,476 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/faltings/index.ar.md": {
+      "source": "post/faltings/index.md",
+      "sourceHash": "d1c4785f1b5b2114bf886f4b3d3abf919b349a910078aa2e5ce35d2713880a92",
+      "translationHash": "e7345b780b7befb0d10d88cad85af35fd9650df585ae485a70e8e62b83d6564c",
+      "reviewedAt": "2026-12-14",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete title/description, introduction, all seven sections, and conclusion against the Japanese source across the current edition. Section-level records cover theorem scope and proof dependencies (Section 3), Arakelov geometry and Faltings height (Section 4), p-adic comparison theorem/formula/hypotheses (Section 5), and the biography/conclusion (Sections 1–2, 6–7). No unsupported claim or material omission remains in the checked text."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked arithmetic geometry, Mordell and Mordell–Lang conjectures, number fields, smooth projective curves and genus, Arakelov geometry, Faltings height, p-adic Hodge theory, étale and de Rham cohomology, period ring, and biographical titles in the current translation. Earlier verified terminology corrections are captured in the per-section progress log. AI review does not establish native idiom."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the Mordell theorem assumptions and finiteness conclusion, the dependency diagram among the 1983 paper, Shafarevich finiteness, Tate homomorphism theorem, Torelli/curve finiteness, Parshin reduction and the Mordell conjecture, and the p-adic comparison expression and hypotheses. Current article build renders eight KaTeX nodes and the Mermaid diagram in every edition without errors. Cross-language mathematical conditions align; no independent proof formalization was performed."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable program code occurs. The one Mermaid proof-dependency diagram in each edition was compared for the same relationships and rendered as an SVG. Corrected the English node line breaks after visual inspection so “abelian” and “theorem” no longer break mid-word."
+        },
+        "links": {
+          "status": "checked",
+          "note": "All four distinct external destinations in the Japanese source appear in every translation, with no translation-only URL. Checked Abel Prize biography and award announcement and Springer’s 1983 paper metadata. The 1988 AMS DOI destination returned an access error in the research browser; matching title/author/journal metadata was confirmed through indexed bibliographic records, so the link is retained and reader reachability remains unconfirmed."
+        }
+      },
+      "summary": "Full-scope AI review of the current ar edition against the Japanese source: title and description, introduction, Sections 1–7, formulas, diagram relationships, terminology, and all external destinations. Rendered output was checked in the 13-locale article slice; this record is not native-speaker approval.",
+      "limitations": [
+        "Reviewer: Codex (AI); no native-language editor or subject-specialist sign-off.",
+        "The direct AMS DOI page for Faltings (1988) could not be fetched by the research browser; indexed bibliographic records corroborate the citation, but reader-side availability is unconfirmed.",
+        "Visual screenshots cover the Japanese, English, and Arabic article header/table of contents and proof diagram. All 13 current pages received DOM/render checks; full-height visual inspection of every locale and deployed-page verification remain pending.",
+        "The mathematical comparison verifies translation fidelity and cited assumptions; it is not an independent peer review or formal verification of the original proofs.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/faltings/index.de.md": {
+      "source": "post/faltings/index.md",
+      "sourceHash": "d1c4785f1b5b2114bf886f4b3d3abf919b349a910078aa2e5ce35d2713880a92",
+      "translationHash": "6ed2064cd169c94451ff04d9cdebc6a199ea5530f8032f495d6594a6f3218790",
+      "reviewedAt": "2026-12-14",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete title/description, introduction, all seven sections, and conclusion against the Japanese source across the current edition. Section-level records cover theorem scope and proof dependencies (Section 3), Arakelov geometry and Faltings height (Section 4), p-adic comparison theorem/formula/hypotheses (Section 5), and the biography/conclusion (Sections 1–2, 6–7). No unsupported claim or material omission remains in the checked text."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked arithmetic geometry, Mordell and Mordell–Lang conjectures, number fields, smooth projective curves and genus, Arakelov geometry, Faltings height, p-adic Hodge theory, étale and de Rham cohomology, period ring, and biographical titles in the current translation. Earlier verified terminology corrections are captured in the per-section progress log. AI review does not establish native idiom."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the Mordell theorem assumptions and finiteness conclusion, the dependency diagram among the 1983 paper, Shafarevich finiteness, Tate homomorphism theorem, Torelli/curve finiteness, Parshin reduction and the Mordell conjecture, and the p-adic comparison expression and hypotheses. Current article build renders eight KaTeX nodes and the Mermaid diagram in every edition without errors. Cross-language mathematical conditions align; no independent proof formalization was performed."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable program code occurs. The one Mermaid proof-dependency diagram in each edition was compared for the same relationships and rendered as an SVG. Corrected the English node line breaks after visual inspection so “abelian” and “theorem” no longer break mid-word."
+        },
+        "links": {
+          "status": "checked",
+          "note": "All four distinct external destinations in the Japanese source appear in every translation, with no translation-only URL. Checked Abel Prize biography and award announcement and Springer’s 1983 paper metadata. The 1988 AMS DOI destination returned an access error in the research browser; matching title/author/journal metadata was confirmed through indexed bibliographic records, so the link is retained and reader reachability remains unconfirmed."
+        }
+      },
+      "summary": "Full-scope AI review of the current de edition against the Japanese source: title and description, introduction, Sections 1–7, formulas, diagram relationships, terminology, and all external destinations. Rendered output was checked in the 13-locale article slice; this record is not native-speaker approval.",
+      "limitations": [
+        "Reviewer: Codex (AI); no native-language editor or subject-specialist sign-off.",
+        "The direct AMS DOI page for Faltings (1988) could not be fetched by the research browser; indexed bibliographic records corroborate the citation, but reader-side availability is unconfirmed.",
+        "Visual screenshots cover the Japanese, English, and Arabic article header/table of contents and proof diagram. All 13 current pages received DOM/render checks; full-height visual inspection of every locale and deployed-page verification remain pending.",
+        "The mathematical comparison verifies translation fidelity and cited assumptions; it is not an independent peer review or formal verification of the original proofs.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/faltings/index.en.md": {
+      "source": "post/faltings/index.md",
+      "sourceHash": "d1c4785f1b5b2114bf886f4b3d3abf919b349a910078aa2e5ce35d2713880a92",
+      "translationHash": "e944afe4f4b390ebc710b19f470f642ac5d3d10939a8157bb0a4fd58abbbd02e",
+      "reviewedAt": "2026-12-14",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete title/description, introduction, all seven sections, and conclusion against the Japanese source across the current edition. Section-level records cover theorem scope and proof dependencies (Section 3), Arakelov geometry and Faltings height (Section 4), p-adic comparison theorem/formula/hypotheses (Section 5), and the biography/conclusion (Sections 1–2, 6–7). No unsupported claim or material omission remains in the checked text."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked arithmetic geometry, Mordell and Mordell–Lang conjectures, number fields, smooth projective curves and genus, Arakelov geometry, Faltings height, p-adic Hodge theory, étale and de Rham cohomology, period ring, and biographical titles in the current translation. Earlier verified terminology corrections are captured in the per-section progress log. AI review does not establish native idiom."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the Mordell theorem assumptions and finiteness conclusion, the dependency diagram among the 1983 paper, Shafarevich finiteness, Tate homomorphism theorem, Torelli/curve finiteness, Parshin reduction and the Mordell conjecture, and the p-adic comparison expression and hypotheses. Current article build renders eight KaTeX nodes and the Mermaid diagram in every edition without errors. Cross-language mathematical conditions align; no independent proof formalization was performed."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable program code occurs. The one Mermaid proof-dependency diagram in each edition was compared for the same relationships and rendered as an SVG. Corrected the English node line breaks after visual inspection so “abelian” and “theorem” no longer break mid-word."
+        },
+        "links": {
+          "status": "checked",
+          "note": "All four distinct external destinations in the Japanese source appear in every translation, with no translation-only URL. Checked Abel Prize biography and award announcement and Springer’s 1983 paper metadata. The 1988 AMS DOI destination returned an access error in the research browser; matching title/author/journal metadata was confirmed through indexed bibliographic records, so the link is retained and reader reachability remains unconfirmed."
+        }
+      },
+      "summary": "Full-scope AI review of the current en edition against the Japanese source: title and description, introduction, Sections 1–7, formulas, diagram relationships, terminology, and all external destinations. Rendered output was checked in the 13-locale article slice; this record is not native-speaker approval.",
+      "limitations": [
+        "Reviewer: Codex (AI); no native-language editor or subject-specialist sign-off.",
+        "The direct AMS DOI page for Faltings (1988) could not be fetched by the research browser; indexed bibliographic records corroborate the citation, but reader-side availability is unconfirmed.",
+        "Visual screenshots cover the Japanese, English, and Arabic article header/table of contents and proof diagram. All 13 current pages received DOM/render checks; full-height visual inspection of every locale and deployed-page verification remain pending.",
+        "The mathematical comparison verifies translation fidelity and cited assumptions; it is not an independent peer review or formal verification of the original proofs.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/faltings/index.es.md": {
+      "source": "post/faltings/index.md",
+      "sourceHash": "d1c4785f1b5b2114bf886f4b3d3abf919b349a910078aa2e5ce35d2713880a92",
+      "translationHash": "1b3a38cd30fbe3947caf81ab6afc88e31a494a35f7e3fb382482a612d22a383a",
+      "reviewedAt": "2026-12-14",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete title/description, introduction, all seven sections, and conclusion against the Japanese source across the current edition. Section-level records cover theorem scope and proof dependencies (Section 3), Arakelov geometry and Faltings height (Section 4), p-adic comparison theorem/formula/hypotheses (Section 5), and the biography/conclusion (Sections 1–2, 6–7). No unsupported claim or material omission remains in the checked text."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked arithmetic geometry, Mordell and Mordell–Lang conjectures, number fields, smooth projective curves and genus, Arakelov geometry, Faltings height, p-adic Hodge theory, étale and de Rham cohomology, period ring, and biographical titles in the current translation. Earlier verified terminology corrections are captured in the per-section progress log. AI review does not establish native idiom."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the Mordell theorem assumptions and finiteness conclusion, the dependency diagram among the 1983 paper, Shafarevich finiteness, Tate homomorphism theorem, Torelli/curve finiteness, Parshin reduction and the Mordell conjecture, and the p-adic comparison expression and hypotheses. Current article build renders eight KaTeX nodes and the Mermaid diagram in every edition without errors. Cross-language mathematical conditions align; no independent proof formalization was performed."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable program code occurs. The one Mermaid proof-dependency diagram in each edition was compared for the same relationships and rendered as an SVG. Corrected the English node line breaks after visual inspection so “abelian” and “theorem” no longer break mid-word."
+        },
+        "links": {
+          "status": "checked",
+          "note": "All four distinct external destinations in the Japanese source appear in every translation, with no translation-only URL. Checked Abel Prize biography and award announcement and Springer’s 1983 paper metadata. The 1988 AMS DOI destination returned an access error in the research browser; matching title/author/journal metadata was confirmed through indexed bibliographic records, so the link is retained and reader reachability remains unconfirmed."
+        }
+      },
+      "summary": "Full-scope AI review of the current es edition against the Japanese source: title and description, introduction, Sections 1–7, formulas, diagram relationships, terminology, and all external destinations. Rendered output was checked in the 13-locale article slice; this record is not native-speaker approval.",
+      "limitations": [
+        "Reviewer: Codex (AI); no native-language editor or subject-specialist sign-off.",
+        "The direct AMS DOI page for Faltings (1988) could not be fetched by the research browser; indexed bibliographic records corroborate the citation, but reader-side availability is unconfirmed.",
+        "Visual screenshots cover the Japanese, English, and Arabic article header/table of contents and proof diagram. All 13 current pages received DOM/render checks; full-height visual inspection of every locale and deployed-page verification remain pending.",
+        "The mathematical comparison verifies translation fidelity and cited assumptions; it is not an independent peer review or formal verification of the original proofs.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/faltings/index.fr.md": {
+      "source": "post/faltings/index.md",
+      "sourceHash": "d1c4785f1b5b2114bf886f4b3d3abf919b349a910078aa2e5ce35d2713880a92",
+      "translationHash": "b9f37d5030bcfd31440bb6c25df44091a742fd6098038bc98f2cc5244064d0d4",
+      "reviewedAt": "2026-12-14",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete title/description, introduction, all seven sections, and conclusion against the Japanese source across the current edition. Section-level records cover theorem scope and proof dependencies (Section 3), Arakelov geometry and Faltings height (Section 4), p-adic comparison theorem/formula/hypotheses (Section 5), and the biography/conclusion (Sections 1–2, 6–7). No unsupported claim or material omission remains in the checked text."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked arithmetic geometry, Mordell and Mordell–Lang conjectures, number fields, smooth projective curves and genus, Arakelov geometry, Faltings height, p-adic Hodge theory, étale and de Rham cohomology, period ring, and biographical titles in the current translation. Earlier verified terminology corrections are captured in the per-section progress log. AI review does not establish native idiom."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the Mordell theorem assumptions and finiteness conclusion, the dependency diagram among the 1983 paper, Shafarevich finiteness, Tate homomorphism theorem, Torelli/curve finiteness, Parshin reduction and the Mordell conjecture, and the p-adic comparison expression and hypotheses. Current article build renders eight KaTeX nodes and the Mermaid diagram in every edition without errors. Cross-language mathematical conditions align; no independent proof formalization was performed."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable program code occurs. The one Mermaid proof-dependency diagram in each edition was compared for the same relationships and rendered as an SVG. Corrected the English node line breaks after visual inspection so “abelian” and “theorem” no longer break mid-word."
+        },
+        "links": {
+          "status": "checked",
+          "note": "All four distinct external destinations in the Japanese source appear in every translation, with no translation-only URL. Checked Abel Prize biography and award announcement and Springer’s 1983 paper metadata. The 1988 AMS DOI destination returned an access error in the research browser; matching title/author/journal metadata was confirmed through indexed bibliographic records, so the link is retained and reader reachability remains unconfirmed."
+        }
+      },
+      "summary": "Full-scope AI review of the current fr edition against the Japanese source: title and description, introduction, Sections 1–7, formulas, diagram relationships, terminology, and all external destinations. Rendered output was checked in the 13-locale article slice; this record is not native-speaker approval.",
+      "limitations": [
+        "Reviewer: Codex (AI); no native-language editor or subject-specialist sign-off.",
+        "The direct AMS DOI page for Faltings (1988) could not be fetched by the research browser; indexed bibliographic records corroborate the citation, but reader-side availability is unconfirmed.",
+        "Visual screenshots cover the Japanese, English, and Arabic article header/table of contents and proof diagram. All 13 current pages received DOM/render checks; full-height visual inspection of every locale and deployed-page verification remain pending.",
+        "The mathematical comparison verifies translation fidelity and cited assumptions; it is not an independent peer review or formal verification of the original proofs.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/faltings/index.hi.md": {
+      "source": "post/faltings/index.md",
+      "sourceHash": "d1c4785f1b5b2114bf886f4b3d3abf919b349a910078aa2e5ce35d2713880a92",
+      "translationHash": "43b0a0324fc10e3df966a86e59ab1e6237ea4365919e3df2c8bfd9710983cee9",
+      "reviewedAt": "2026-12-14",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete title/description, introduction, all seven sections, and conclusion against the Japanese source across the current edition. Section-level records cover theorem scope and proof dependencies (Section 3), Arakelov geometry and Faltings height (Section 4), p-adic comparison theorem/formula/hypotheses (Section 5), and the biography/conclusion (Sections 1–2, 6–7). No unsupported claim or material omission remains in the checked text."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked arithmetic geometry, Mordell and Mordell–Lang conjectures, number fields, smooth projective curves and genus, Arakelov geometry, Faltings height, p-adic Hodge theory, étale and de Rham cohomology, period ring, and biographical titles in the current translation. Earlier verified terminology corrections are captured in the per-section progress log. AI review does not establish native idiom."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the Mordell theorem assumptions and finiteness conclusion, the dependency diagram among the 1983 paper, Shafarevich finiteness, Tate homomorphism theorem, Torelli/curve finiteness, Parshin reduction and the Mordell conjecture, and the p-adic comparison expression and hypotheses. Current article build renders eight KaTeX nodes and the Mermaid diagram in every edition without errors. Cross-language mathematical conditions align; no independent proof formalization was performed."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable program code occurs. The one Mermaid proof-dependency diagram in each edition was compared for the same relationships and rendered as an SVG. Corrected the English node line breaks after visual inspection so “abelian” and “theorem” no longer break mid-word."
+        },
+        "links": {
+          "status": "checked",
+          "note": "All four distinct external destinations in the Japanese source appear in every translation, with no translation-only URL. Checked Abel Prize biography and award announcement and Springer’s 1983 paper metadata. The 1988 AMS DOI destination returned an access error in the research browser; matching title/author/journal metadata was confirmed through indexed bibliographic records, so the link is retained and reader reachability remains unconfirmed."
+        }
+      },
+      "summary": "Full-scope AI review of the current hi edition against the Japanese source: title and description, introduction, Sections 1–7, formulas, diagram relationships, terminology, and all external destinations. Rendered output was checked in the 13-locale article slice; this record is not native-speaker approval.",
+      "limitations": [
+        "Reviewer: Codex (AI); no native-language editor or subject-specialist sign-off.",
+        "The direct AMS DOI page for Faltings (1988) could not be fetched by the research browser; indexed bibliographic records corroborate the citation, but reader-side availability is unconfirmed.",
+        "Visual screenshots cover the Japanese, English, and Arabic article header/table of contents and proof diagram. All 13 current pages received DOM/render checks; full-height visual inspection of every locale and deployed-page verification remain pending.",
+        "The mathematical comparison verifies translation fidelity and cited assumptions; it is not an independent peer review or formal verification of the original proofs.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/faltings/index.id.md": {
+      "source": "post/faltings/index.md",
+      "sourceHash": "d1c4785f1b5b2114bf886f4b3d3abf919b349a910078aa2e5ce35d2713880a92",
+      "translationHash": "23cbc1d61c1060b1780a2afb2c2f4bf07720b61e2c92bb92d21f9f274a9ec42d",
+      "reviewedAt": "2026-12-14",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete title/description, introduction, all seven sections, and conclusion against the Japanese source across the current edition. Section-level records cover theorem scope and proof dependencies (Section 3), Arakelov geometry and Faltings height (Section 4), p-adic comparison theorem/formula/hypotheses (Section 5), and the biography/conclusion (Sections 1–2, 6–7). No unsupported claim or material omission remains in the checked text."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked arithmetic geometry, Mordell and Mordell–Lang conjectures, number fields, smooth projective curves and genus, Arakelov geometry, Faltings height, p-adic Hodge theory, étale and de Rham cohomology, period ring, and biographical titles in the current translation. Earlier verified terminology corrections are captured in the per-section progress log. AI review does not establish native idiom."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the Mordell theorem assumptions and finiteness conclusion, the dependency diagram among the 1983 paper, Shafarevich finiteness, Tate homomorphism theorem, Torelli/curve finiteness, Parshin reduction and the Mordell conjecture, and the p-adic comparison expression and hypotheses. Current article build renders eight KaTeX nodes and the Mermaid diagram in every edition without errors. Cross-language mathematical conditions align; no independent proof formalization was performed."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable program code occurs. The one Mermaid proof-dependency diagram in each edition was compared for the same relationships and rendered as an SVG. Corrected the English node line breaks after visual inspection so “abelian” and “theorem” no longer break mid-word."
+        },
+        "links": {
+          "status": "checked",
+          "note": "All four distinct external destinations in the Japanese source appear in every translation, with no translation-only URL. Checked Abel Prize biography and award announcement and Springer’s 1983 paper metadata. The 1988 AMS DOI destination returned an access error in the research browser; matching title/author/journal metadata was confirmed through indexed bibliographic records, so the link is retained and reader reachability remains unconfirmed."
+        }
+      },
+      "summary": "Full-scope AI review of the current id edition against the Japanese source: title and description, introduction, Sections 1–7, formulas, diagram relationships, terminology, and all external destinations. Rendered output was checked in the 13-locale article slice; this record is not native-speaker approval.",
+      "limitations": [
+        "Reviewer: Codex (AI); no native-language editor or subject-specialist sign-off.",
+        "The direct AMS DOI page for Faltings (1988) could not be fetched by the research browser; indexed bibliographic records corroborate the citation, but reader-side availability is unconfirmed.",
+        "Visual screenshots cover the Japanese, English, and Arabic article header/table of contents and proof diagram. All 13 current pages received DOM/render checks; full-height visual inspection of every locale and deployed-page verification remain pending.",
+        "The mathematical comparison verifies translation fidelity and cited assumptions; it is not an independent peer review or formal verification of the original proofs.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/faltings/index.ko.md": {
+      "source": "post/faltings/index.md",
+      "sourceHash": "d1c4785f1b5b2114bf886f4b3d3abf919b349a910078aa2e5ce35d2713880a92",
+      "translationHash": "1fd93a07f96c2af44e6c6ba645f21b7da50096add0e82134f703f3b65ecc265f",
+      "reviewedAt": "2026-12-14",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete title/description, introduction, all seven sections, and conclusion against the Japanese source across the current edition. Section-level records cover theorem scope and proof dependencies (Section 3), Arakelov geometry and Faltings height (Section 4), p-adic comparison theorem/formula/hypotheses (Section 5), and the biography/conclusion (Sections 1–2, 6–7). No unsupported claim or material omission remains in the checked text."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked arithmetic geometry, Mordell and Mordell–Lang conjectures, number fields, smooth projective curves and genus, Arakelov geometry, Faltings height, p-adic Hodge theory, étale and de Rham cohomology, period ring, and biographical titles in the current translation. Earlier verified terminology corrections are captured in the per-section progress log. AI review does not establish native idiom."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the Mordell theorem assumptions and finiteness conclusion, the dependency diagram among the 1983 paper, Shafarevich finiteness, Tate homomorphism theorem, Torelli/curve finiteness, Parshin reduction and the Mordell conjecture, and the p-adic comparison expression and hypotheses. Current article build renders eight KaTeX nodes and the Mermaid diagram in every edition without errors. Cross-language mathematical conditions align; no independent proof formalization was performed."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable program code occurs. The one Mermaid proof-dependency diagram in each edition was compared for the same relationships and rendered as an SVG. Corrected the English node line breaks after visual inspection so “abelian” and “theorem” no longer break mid-word."
+        },
+        "links": {
+          "status": "checked",
+          "note": "All four distinct external destinations in the Japanese source appear in every translation, with no translation-only URL. Checked Abel Prize biography and award announcement and Springer’s 1983 paper metadata. The 1988 AMS DOI destination returned an access error in the research browser; matching title/author/journal metadata was confirmed through indexed bibliographic records, so the link is retained and reader reachability remains unconfirmed."
+        }
+      },
+      "summary": "Full-scope AI review of the current ko edition against the Japanese source: title and description, introduction, Sections 1–7, formulas, diagram relationships, terminology, and all external destinations. Rendered output was checked in the 13-locale article slice; this record is not native-speaker approval.",
+      "limitations": [
+        "Reviewer: Codex (AI); no native-language editor or subject-specialist sign-off.",
+        "The direct AMS DOI page for Faltings (1988) could not be fetched by the research browser; indexed bibliographic records corroborate the citation, but reader-side availability is unconfirmed.",
+        "Visual screenshots cover the Japanese, English, and Arabic article header/table of contents and proof diagram. All 13 current pages received DOM/render checks; full-height visual inspection of every locale and deployed-page verification remain pending.",
+        "The mathematical comparison verifies translation fidelity and cited assumptions; it is not an independent peer review or formal verification of the original proofs.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/faltings/index.pt.md": {
+      "source": "post/faltings/index.md",
+      "sourceHash": "d1c4785f1b5b2114bf886f4b3d3abf919b349a910078aa2e5ce35d2713880a92",
+      "translationHash": "c97078080210fa6cf990d4dc566f3cbbe4740041fd77c61ddb7a2e1776856a8d",
+      "reviewedAt": "2026-12-14",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete title/description, introduction, all seven sections, and conclusion against the Japanese source across the current edition. Section-level records cover theorem scope and proof dependencies (Section 3), Arakelov geometry and Faltings height (Section 4), p-adic comparison theorem/formula/hypotheses (Section 5), and the biography/conclusion (Sections 1–2, 6–7). No unsupported claim or material omission remains in the checked text."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked arithmetic geometry, Mordell and Mordell–Lang conjectures, number fields, smooth projective curves and genus, Arakelov geometry, Faltings height, p-adic Hodge theory, étale and de Rham cohomology, period ring, and biographical titles in the current translation. Earlier verified terminology corrections are captured in the per-section progress log. AI review does not establish native idiom."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the Mordell theorem assumptions and finiteness conclusion, the dependency diagram among the 1983 paper, Shafarevich finiteness, Tate homomorphism theorem, Torelli/curve finiteness, Parshin reduction and the Mordell conjecture, and the p-adic comparison expression and hypotheses. Current article build renders eight KaTeX nodes and the Mermaid diagram in every edition without errors. Cross-language mathematical conditions align; no independent proof formalization was performed."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable program code occurs. The one Mermaid proof-dependency diagram in each edition was compared for the same relationships and rendered as an SVG. Corrected the English node line breaks after visual inspection so “abelian” and “theorem” no longer break mid-word."
+        },
+        "links": {
+          "status": "checked",
+          "note": "All four distinct external destinations in the Japanese source appear in every translation, with no translation-only URL. Checked Abel Prize biography and award announcement and Springer’s 1983 paper metadata. The 1988 AMS DOI destination returned an access error in the research browser; matching title/author/journal metadata was confirmed through indexed bibliographic records, so the link is retained and reader reachability remains unconfirmed."
+        }
+      },
+      "summary": "Full-scope AI review of the current pt edition against the Japanese source: title and description, introduction, Sections 1–7, formulas, diagram relationships, terminology, and all external destinations. Rendered output was checked in the 13-locale article slice; this record is not native-speaker approval.",
+      "limitations": [
+        "Reviewer: Codex (AI); no native-language editor or subject-specialist sign-off.",
+        "The direct AMS DOI page for Faltings (1988) could not be fetched by the research browser; indexed bibliographic records corroborate the citation, but reader-side availability is unconfirmed.",
+        "Visual screenshots cover the Japanese, English, and Arabic article header/table of contents and proof diagram. All 13 current pages received DOM/render checks; full-height visual inspection of every locale and deployed-page verification remain pending.",
+        "The mathematical comparison verifies translation fidelity and cited assumptions; it is not an independent peer review or formal verification of the original proofs.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/faltings/index.ru.md": {
+      "source": "post/faltings/index.md",
+      "sourceHash": "d1c4785f1b5b2114bf886f4b3d3abf919b349a910078aa2e5ce35d2713880a92",
+      "translationHash": "9dbb74a863340e9368c3984c2f3989214237057b61d5c59d06d429bcfc027a5d",
+      "reviewedAt": "2026-12-14",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete title/description, introduction, all seven sections, and conclusion against the Japanese source across the current edition. Section-level records cover theorem scope and proof dependencies (Section 3), Arakelov geometry and Faltings height (Section 4), p-adic comparison theorem/formula/hypotheses (Section 5), and the biography/conclusion (Sections 1–2, 6–7). No unsupported claim or material omission remains in the checked text."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked arithmetic geometry, Mordell and Mordell–Lang conjectures, number fields, smooth projective curves and genus, Arakelov geometry, Faltings height, p-adic Hodge theory, étale and de Rham cohomology, period ring, and biographical titles in the current translation. Earlier verified terminology corrections are captured in the per-section progress log. AI review does not establish native idiom."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the Mordell theorem assumptions and finiteness conclusion, the dependency diagram among the 1983 paper, Shafarevich finiteness, Tate homomorphism theorem, Torelli/curve finiteness, Parshin reduction and the Mordell conjecture, and the p-adic comparison expression and hypotheses. Current article build renders eight KaTeX nodes and the Mermaid diagram in every edition without errors. Cross-language mathematical conditions align; no independent proof formalization was performed."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable program code occurs. The one Mermaid proof-dependency diagram in each edition was compared for the same relationships and rendered as an SVG. Corrected the English node line breaks after visual inspection so “abelian” and “theorem” no longer break mid-word."
+        },
+        "links": {
+          "status": "checked",
+          "note": "All four distinct external destinations in the Japanese source appear in every translation, with no translation-only URL. Checked Abel Prize biography and award announcement and Springer’s 1983 paper metadata. The 1988 AMS DOI destination returned an access error in the research browser; matching title/author/journal metadata was confirmed through indexed bibliographic records, so the link is retained and reader reachability remains unconfirmed."
+        }
+      },
+      "summary": "Full-scope AI review of the current ru edition against the Japanese source: title and description, introduction, Sections 1–7, formulas, diagram relationships, terminology, and all external destinations. Rendered output was checked in the 13-locale article slice; this record is not native-speaker approval.",
+      "limitations": [
+        "Reviewer: Codex (AI); no native-language editor or subject-specialist sign-off.",
+        "The direct AMS DOI page for Faltings (1988) could not be fetched by the research browser; indexed bibliographic records corroborate the citation, but reader-side availability is unconfirmed.",
+        "Visual screenshots cover the Japanese, English, and Arabic article header/table of contents and proof diagram. All 13 current pages received DOM/render checks; full-height visual inspection of every locale and deployed-page verification remain pending.",
+        "The mathematical comparison verifies translation fidelity and cited assumptions; it is not an independent peer review or formal verification of the original proofs.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/faltings/index.zh-cn.md": {
+      "source": "post/faltings/index.md",
+      "sourceHash": "d1c4785f1b5b2114bf886f4b3d3abf919b349a910078aa2e5ce35d2713880a92",
+      "translationHash": "25f40f4d0747d9806b0f71ae40376078c4dba91fa36e5f87bc691c761986852e",
+      "reviewedAt": "2026-12-14",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete title/description, introduction, all seven sections, and conclusion against the Japanese source across the current edition. Section-level records cover theorem scope and proof dependencies (Section 3), Arakelov geometry and Faltings height (Section 4), p-adic comparison theorem/formula/hypotheses (Section 5), and the biography/conclusion (Sections 1–2, 6–7). No unsupported claim or material omission remains in the checked text."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked arithmetic geometry, Mordell and Mordell–Lang conjectures, number fields, smooth projective curves and genus, Arakelov geometry, Faltings height, p-adic Hodge theory, étale and de Rham cohomology, period ring, and biographical titles in the current translation. Earlier verified terminology corrections are captured in the per-section progress log. AI review does not establish native idiom."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the Mordell theorem assumptions and finiteness conclusion, the dependency diagram among the 1983 paper, Shafarevich finiteness, Tate homomorphism theorem, Torelli/curve finiteness, Parshin reduction and the Mordell conjecture, and the p-adic comparison expression and hypotheses. Current article build renders eight KaTeX nodes and the Mermaid diagram in every edition without errors. Cross-language mathematical conditions align; no independent proof formalization was performed."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable program code occurs. The one Mermaid proof-dependency diagram in each edition was compared for the same relationships and rendered as an SVG. Corrected the English node line breaks after visual inspection so “abelian” and “theorem” no longer break mid-word."
+        },
+        "links": {
+          "status": "checked",
+          "note": "All four distinct external destinations in the Japanese source appear in every translation, with no translation-only URL. Checked Abel Prize biography and award announcement and Springer’s 1983 paper metadata. The 1988 AMS DOI destination returned an access error in the research browser; matching title/author/journal metadata was confirmed through indexed bibliographic records, so the link is retained and reader reachability remains unconfirmed."
+        }
+      },
+      "summary": "Full-scope AI review of the current zh-cn edition against the Japanese source: title and description, introduction, Sections 1–7, formulas, diagram relationships, terminology, and all external destinations. Rendered output was checked in the 13-locale article slice; this record is not native-speaker approval.",
+      "limitations": [
+        "Reviewer: Codex (AI); no native-language editor or subject-specialist sign-off.",
+        "The direct AMS DOI page for Faltings (1988) could not be fetched by the research browser; indexed bibliographic records corroborate the citation, but reader-side availability is unconfirmed.",
+        "Visual screenshots cover the Japanese, English, and Arabic article header/table of contents and proof diagram. All 13 current pages received DOM/render checks; full-height visual inspection of every locale and deployed-page verification remain pending.",
+        "The mathematical comparison verifies translation fidelity and cited assumptions; it is not an independent peer review or formal verification of the original proofs.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/faltings/index.zh-tw.md": {
+      "source": "post/faltings/index.md",
+      "sourceHash": "d1c4785f1b5b2114bf886f4b3d3abf919b349a910078aa2e5ce35d2713880a92",
+      "translationHash": "607b3f4c5235795e9a44e33325e0d478ff352e8ec30f847480f175e3ae443f6f",
+      "reviewedAt": "2026-12-14",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete title/description, introduction, all seven sections, and conclusion against the Japanese source across the current edition. Section-level records cover theorem scope and proof dependencies (Section 3), Arakelov geometry and Faltings height (Section 4), p-adic comparison theorem/formula/hypotheses (Section 5), and the biography/conclusion (Sections 1–2, 6–7). No unsupported claim or material omission remains in the checked text."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked arithmetic geometry, Mordell and Mordell–Lang conjectures, number fields, smooth projective curves and genus, Arakelov geometry, Faltings height, p-adic Hodge theory, étale and de Rham cohomology, period ring, and biographical titles in the current translation. Earlier verified terminology corrections are captured in the per-section progress log. AI review does not establish native idiom."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the Mordell theorem assumptions and finiteness conclusion, the dependency diagram among the 1983 paper, Shafarevich finiteness, Tate homomorphism theorem, Torelli/curve finiteness, Parshin reduction and the Mordell conjecture, and the p-adic comparison expression and hypotheses. Current article build renders eight KaTeX nodes and the Mermaid diagram in every edition without errors. Cross-language mathematical conditions align; no independent proof formalization was performed."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable program code occurs. The one Mermaid proof-dependency diagram in each edition was compared for the same relationships and rendered as an SVG. Corrected the English node line breaks after visual inspection so “abelian” and “theorem” no longer break mid-word."
+        },
+        "links": {
+          "status": "checked",
+          "note": "All four distinct external destinations in the Japanese source appear in every translation, with no translation-only URL. Checked Abel Prize biography and award announcement and Springer’s 1983 paper metadata. The 1988 AMS DOI destination returned an access error in the research browser; matching title/author/journal metadata was confirmed through indexed bibliographic records, so the link is retained and reader reachability remains unconfirmed."
+        }
+      },
+      "summary": "Full-scope AI review of the current zh-tw edition against the Japanese source: title and description, introduction, Sections 1–7, formulas, diagram relationships, terminology, and all external destinations. Rendered output was checked in the 13-locale article slice; this record is not native-speaker approval.",
+      "limitations": [
+        "Reviewer: Codex (AI); no native-language editor or subject-specialist sign-off.",
+        "The direct AMS DOI page for Faltings (1988) could not be fetched by the research browser; indexed bibliographic records corroborate the citation, but reader-side availability is unconfirmed.",
+        "Visual screenshots cover the Japanese, English, and Arabic article header/table of contents and proof diagram. All 13 current pages received DOM/render checks; full-height visual inspection of every locale and deployed-page verification remain pending.",
+        "The mathematical comparison verifies translation fidelity and cited assumptions; it is not an independent peer review or formal verification of the original proofs.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    }
+  },
+  "build": {
+    "date": "2026-12-16",
+    "reviewer": "Codex (AI)",
+    "reviewKind": "ai",
+    "command": "hugo --contentDir <temporary content directory containing these five reviewed article bundles> --destination <temporary output> --minify --disableKinds home,section,taxonomy,term,RSS,sitemap,robotsTXT",
+    "hugoVersion": "0.139.0 extended windows/amd64",
+    "result": "success",
+    "generatedLocalizedArticlePages": 13,
+    "staticHtmlChecks": "All pages passed language, canonical, 14 unique hreflang and target, image-alt, duplicate-ID, and replacement-character checks.",
+    "evidence": "docs/translation-review/post/faltings/render-2026-12-16.json",
+    "limitations": [
+      "Build contained five isolated article bundles; not a full production-site build.",
+      "No browser, assistive-technology, deployed-page, or post-publication review was performed."
+    ]
+  }
+}

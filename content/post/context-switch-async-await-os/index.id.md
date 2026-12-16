@@ -8,21 +8,21 @@ tags: ["tech", "os", "async", "concurrency", "performance"]
 image: eyecatch.jpg
 ---
 
-Dalam pengembangan perangkat lunak modern, performa dan skalabilitas adalah tema penting yang tidak dapat dipisahkan. Terutama pada sistem yang menangani server Web lalu lintas tinggi atau komunikasi real-time, "seberapa efisien Anda dapat memproses permintaan" adalah penentu hidup dan matinya sistem.
+Dalam pengembangan perangkat lunak modern, performa dan skalabilitas merupakan tema penting, terutama pada sistem yang melayani situs web dengan lalu lintas tinggi atau komunikasi real-time. Efisiensi pemrosesan permintaan memengaruhi kemampuan sistem memenuhi kebutuhannya.
 
-Untuk mengatasi masalah ini, banyak bahasa pemrograman modern menyediakan sintaks pemrosesan asinkron seperti `async` / `await`. Namun, mengapa pemrosesan asinkron itu diperlukan? Mengapa model sederhana tradisional seperti "mengalokasikan satu thread untuk satu permintaan" memiliki batasan?
+Salah satu pendekatan untuk menangani hal ini adalah sintaks pemrosesan asinkron `async` dan `await`, yang tersedia dalam banyak bahasa. Model satu thread per koneksi dapat sesuai dalam beberapa kasus, tetapi ketika jumlah koneksi atau waktu tunggunya bertambah, biaya pengelolaan thread dan memori dapat menjadi penting sehingga model konkurensi lain mungkin berguna.
 
-Jawabannya berakar dalam pada mekanisme "context switch" pada tingkat kernel OS (Sistem Operasi) beserta harganya, dan batasan arsitektur perangkat keras. Dalam artikel ini, kita akan menggali lebih dalam mulai dari mekanisme manajemen proses dan thread pada OS, biaya perangkat keras dari context switch, masalah C10K, arsitektur event-driven (epoll/kqueue), hingga mekanisme coroutine dan `async/await` di ruang pengguna (user space).
+Pilihan tersebut berkaitan dengan mekanisme "context switch" di kernel sistem operasi dan biayanya, serta batasan arsitektur perangkat keras. Artikel ini membahas manajemen proses dan thread, biaya yang terkait dengan context switch, tantangan C10K, arsitektur event-driven (`epoll` dan `kqueue`), serta coroutine dan `async/await` di ruang pengguna.
 
 ## 1. Dasar Manajemen Proses dan Thread OS
 
 ### 1.1 Apa Itu Proses
-Proses adalah instansi dari program yang sedang berjalan dan merupakan unit dasar yang dialokasikan sumber dayanya oleh OS. Sebuah proses memiliki ruang memori independen (ruang alamat virtual) dan terisolasi dari proses lainnya. Untuk mengelola proses, OS mempertahankan struktur data yang disebut **PCB (Process Control Block)** di ruang kernel. Di dalam PCB, dicatat ID proses, status register, informasi manajemen memori (seperti pointer ke page table), file descriptor yang terbuka, dan lain-lain.
+Proses adalah program yang sedang dijalankan beserta sumber daya dan statusnya, dan merupakan salah satu unit pengelolaan dalam sistem operasi. Banyak sistem operasi menetapkan ruang alamat virtual untuk setiap proses, tetapi wilayah memori juga dapat dibagikan melalui memori bersama. Struktur internal dan penamaannya berbeda-beda; PCB adalah model konseptual dan tidak berarti setiap sistem menyimpan status register proses dalam satu struktur. Di Linux, tugas yang dapat dijalankan, baik disebut proses maupun thread, terutama dikelola dengan struktur seperti `task_struct`.
 
 ### 1.2 Kemunculan Thread dan Peringanannya
-Pada OS awal, untuk melakukan pemrosesan paralel, perlu dilakukan pembuatan beberapa proses (`fork`). Namun, karena proses memiliki ruang memori yang sepenuhnya independen, terdapat masalah yaitu besarnya biaya pembuatan dan overhead komunikasi antar proses (IPC).
+Proses maupun thread dapat digunakan untuk mengatur eksekusi konkuren. Biaya pembuatan dan peralihan masing-masing bergantung pada sistem operasi, implementasi, dan beban kerja.
 
-Maka muncullah **thread**. Thread juga disebut "Proses Ringan (Lightweight Process)" dan berbagi ruang memori (heap, data segment, code segment) dengan thread lain dalam proses yang sama. Namun, setiap thread memiliki konteks eksekusi sendiri, yaitu **stack khusus thread** dan **kumpulan register (seperti program counter)**. Informasi manajemen thread disimpan di kernel sebagai **TCB (Thread Control Block)**.
+Thread adalah cara untuk mengelola beberapa alur eksekusi dalam sebuah proses. Thread dalam proses yang sama biasanya berbagi ruang alamat virtual dan heap, sedangkan setiap thread memiliki stack dan status eksekusinya sendiri, seperti posisi instruksi dan register. Cara sistem operasi merepresentasikan dan mengelola thread bergantung pada implementasinya; TCB adalah istilah konseptual dan belum tentu nama struktur kernel yang digunakan bersama oleh semua sistem.
 
 ```mermaid
 graph TD
@@ -37,25 +37,24 @@ graph TD
     P ==> M[Memori Bersama: Heap/Kode/Data]
 ```
 
-Dengan berbagi memori, biaya pembuatan thread dan komunikasi menurun drastis dibandingkan proses, namun overhead mendasar dari "penjadwalan dan peralihan oleh kernel" tetap ada.
+Berbagi memori memudahkan pertukaran data antar-thread dalam proses, tetapi penjadwalan dan peralihan thread yang dikelola kernel tetap dapat menimbulkan biaya.
 
 ## 2. Harga Sebenarnya dari Context Switch
 
 Dalam OS multitasking, untuk membuatnya tampak seolah-olah beberapa thread dieksekusi secara bersamaan pada core CPU yang terbatas, thread yang dieksekusi dialihkan dengan cepat secara pembagian waktu (time-slicing). Selain itu, ketika sebuah thread menunggu (terblokir) hingga I/O disk atau komunikasi jaringan selesai, OS juga melakukan peralihan untuk menyerahkan CPU ke thread lain. Operasi peralihan ini disebut **Context Switch**.
 
-Context switch sama sekali tidak gratis. Biayanya lebih dari sekadar overhead pemrosesan perangkat lunak, dan memiliki dampak besar pada arsitektur cache perangkat keras.
+Context switch memiliki biaya perangkat lunak langsung dan juga dapat memengaruhi lokalitas data cache. Besarnya dampak bergantung pada sistem dan beban kerja.
 
 ### 2.1 Penyimpanan dan Pemulihan Register dan Status
-Ketika terjadi context switch, CPU menyimpan (menyelamatkan) status register dari thread yang sedang berjalan (seperti program counter, stack pointer, general-purpose register) ke dalam TCB dari thread tersebut atau kernel stack. Kemudian, CPU membaca (memulihkan) status register dari TCB thread berikutnya yang akan dieksekusi. Ini saja membutuhkan biaya dari puluhan hingga ratusan siklus CPU.
+Saat thread dialihkan, kernel menyimpan status prosesor yang diperlukan agar eksekusi dapat dilanjutkan, lalu memulihkan status thread berikutnya. Status yang disimpan dan caranya berbeda menurut prosesor, sistem operasi, dan jenis peralihan; karena itu biayanya tidak dapat dinyatakan sebagai jumlah siklus tetap. Perpindahan masuk dan keluar kernel, penjadwalan, sinkronisasi, serta lokalitas cache juga memengaruhi biaya yang terukur.
 
 ### 2.2 Pengosongan TLB (Translation Lookaside Buffer)
-Pada kasus context switch antar proses, terdapat biaya yang lebih berat lagi. Itu adalah **Pengosongan (Flush) TLB**. TLB adalah memori sangat cepat di dalam CPU yang menyimpan cache hasil konversi dari alamat virtual ke alamat fisik.
-Ketika proses beralih, ruang alamat virtual berubah, sehingga entri TLB dari proses sebelumnya menjadi tidak valid. Oleh karena itu, OS harus mengosongkan (menghapus) TLB, dan segera setelah proses baru mulai mengeksekusi, ia harus merujuk pada page table di memori setiap kali melakukan konversi alamat (page walk), yang menyebabkan penurunan performa yang serius.
+TLB menyimpan hasil translasi alamat virtual ke alamat fisik. Saat beralih ke ruang alamat lain, entri TLB perlu dikelola, tetapi tidak selalu seluruhnya dihapus. Fitur perangkat keras seperti PCID dan optimasi sistem operasi dapat mengidentifikasi dan menggunakan kembali entri atau membatalkan hanya bagian yang diperlukan. TLB miss dapat memerlukan akses ke page table, tetapi tidak setiap akses setelah peralihan mengharuskan page walk.
 
 ### 2.3 Pencemaran dan Pembatalan Cache CPU (L1/L2/L3)
-Bahkan pada context switch antar thread (meskipun dalam proses yang sama), **Cache Pollution (Pencemaran Cache)** tetap terjadi. Thread yang baru dijadwalkan akan mengusir data yang ditinggalkan thread sebelumnya di cache, dan mulai memuat datanya sendiri ke cache. Akibatnya, cache miss sering terjadi, dan latensi akses memori meningkat.
+Peralihan thread itu sendiri tidak membatalkan cache CPU. Namun, jika thread berikutnya menggunakan data yang berbeda, persaingan kapasitas cache bersama atau lokalitas yang lebih buruk dapat meningkatkan cache miss. Dampaknya bergantung pada prosesor, penempatan thread, set data, dan beban kerja.
 
-Dengan demikian, harga terbesar dari context switch bukanlah "waktu pemrosesan penyimpanan dan pemulihan", melainkan "penurunan performa secara tidak langsung akibat pengaturan ulang (reset) mekanisme optimalisasi pipeline seperti cache CPU dan TLB".
+Karena itu, biaya context switch dapat mencakup penyimpanan dan pemulihan status secara langsung serta, dalam beberapa kasus, penurunan lokalitas TLB atau cache. Pengukuran pada sistem dan beban kerja yang sebenarnya diperlukan untuk menentukan faktor yang dominan.
 
 ## 3. Masalah C10K dan Batas dari "Thread per Koneksi"
 
@@ -74,17 +73,17 @@ void handle_connection(int socket) {
 }
 ```
 
-Namun, memasuki tahun 2000-an, ketika jumlah koneksi bersamaan mencapai 10.000 (10K), model ini hancur. Ini adalah masalah yang terkenal yaitu **Masalah C10K (10,000 Client Problem)**.
+Ketika jumlah koneksi bertambah, biaya mengalokasikan thread sistem operasi untuk setiap koneksi, termasuk ruang stack yang dicadangkan, penjadwalan, dan sinkronisasi, dapat menjadi masalah desain. Tantangan melayani banyak koneksi ini dikenal sebagai **masalah C10K**. Sepuluh ribu koneksi bukan batas kegagalan yang pasti; hasilnya bergantung pada sistem operasi, konfigurasi, aktivitas koneksi, dan penggunaan memori.
 
 ### Alasan Batasan 1: Kehabisan Memori
-Saat membuat thread OS, area stack spesifik dialokasikan untuk setiap thread (biasanya, Linux mengalokasikan beberapa MB secara default). Jika Anda membuat 10.000 thread untuk memproses 10.000 koneksi, Anda akan membutuhkan puluhan GB memori hanya untuk stack. Ini adalah ukuran yang tidak realistis untuk perangkat keras saat itu.
+Thread sistem operasi biasanya memerlukan ruang alamat virtual untuk stack dan sumber daya pengelolaan. Nilai default berbeda menurut sistem, runtime, dan konfigurasi; ruang virtual yang dicadangkan juga tidak berarti semuanya terus-menerus memakai memori fisik. Jadi, kebutuhan puluhan gigabita untuk sepuluh ribu koneksi tidak dapat disimpulkan tanpa memeriksa konfigurasi dan penggunaan stack yang sebenarnya.
 
 ### Alasan Batasan 2: Badai Context Switch
-Apa yang terjadi jika ada ribuan hingga puluhan ribu thread yang berulang kali terblokir dan bangun menunggu selesainya I/O jaringan? Overhead bagi scheduler kernel untuk menemukan thread berikutnya yang akan dieksekusi akan meningkat, dan selain itu, cache miss akibat context switch yang disebutkan di atas akan sering terjadi. Akibatnya, sebagian besar waktu CPU akan terbuang untuk "peralihan thread (pemrosesan kernel)" dan bukan untuk "pemrosesan aktual".
+Jika beban kerja membuat banyak thread terus-menerus siap dijalankan, penjadwalan, peralihan, dan lokalitas data dapat memengaruhi performa. Namun, banyaknya thread yang tidur menunggu I/O saja tidak berarti sebagian besar waktu CPU habis untuk peralihan. Ukur hambatan yang benar-benar terjadi.
 
 ## 4. Arsitektur Event-Driven dan I/O Non-Blokir
 
-Untuk memecahkan masalah C10K, muncullah model yang menggabungkan **Arsitektur Event-Driven (Event-Driven Architecture)** dengan **I/O Non-Blokir (Non-blocking I/O)**. Nginx, Node.js, Redis, dan lainnya mengadopsi arsitektur ini untuk mencapai performa yang luar biasa.
+Salah satu pendekatan untuk melayani banyak koneksi menggabungkan **arsitektur event-driven** dengan **I/O non-blokir**. Sistem seperti Nginx, Node.js, dan Redis menggunakan variasi arsitektur ini.
 
 ### 4.1 I/O Non-Blokir
 Ketika Anda mengoperasikan soket dalam mode non-blokir, meskipun data belum tiba, kernel tidak akan memblokir thread tersebut dan akan segera mengembalikan error (`EAGAIN` atau `EWOULDBLOCK`). Dengan ini, satu thread tidak perlu berada dalam status tunggu dan dapat melanjutkan pemrosesan lainnya.
@@ -97,11 +96,10 @@ Oleh karena itu, kernel OS menyediakan sistem call yang canggih untuk **I/O Mult
 - BSD/macOS: **`kqueue`**
 - Windows: **IOCP (I/O Completion Ports)**
 
-Fungsi awal seperti `select` atau `poll` bekerja dengan meneruskan daftar semua file descriptor (FD) yang akan diawasi ke kernel setiap saat, dan kernel akan memindainya dengan kompleksitas O(N).
-Sebaliknya, `epoll` menyimpan tabel event di dalam kernel dan hanya mengembalikan daftar FD yang telah mengalami event I/O ke aplikasi, sehingga beroperasi dengan O(1) (lebih tepatnya sebanding dengan jumlah event yang terjadi).
+Antarmuka seperti `select` dan `poll` memerlukan pemeriksaan kumpulan file descriptor yang dipantau; pemeriksaan berulang dapat menjadi mahal untuk kumpulan besar. `epoll` di Linux menyimpan kumpulan pemantauan dan daftar FD siap di kernel, lalu memungkinkan aplikasi mengambil FD yang memiliki event. Mekanisme ini sesuai untuk penskalaan dengan banyak FD, tetapi tidak tepat menyebut seluruh operasi `epoll` sebagai O(1): biaya registrasi, perubahan, dan pemrosesan event bergantung pada operasi serta jumlah event.
 
 ### 4.3 Lahirnya Event Loop
-Dengan ini, menjadi mungkin untuk menangani puluhan ribu koneksi secara efisien hanya dengan satu thread (atau jumlah thread yang sedikit sebanding dengan jumlah core CPU). Inilah yang disebut **Event Loop**.
+Penggabungan notifikasi event dan I/O non-blokir dapat memungkinkan banyak koneksi ditangani oleh sedikit thread. Event loop menunggu notifikasi lalu menjalankan pekerjaan terkait; jumlah thread dan performanya bergantung pada jenis pekerjaan dan runtime.
 
 ```mermaid
 graph TD
@@ -111,67 +109,63 @@ graph TD
     Execute -- "Menerbitkan I/O non-blokir" --> Start
 ```
 
-Event loop terus memutar siklus "bertanya event kepada OS" → "mengeksekusi pemrosesan (callback) yang sesuai dengan event yang terjadi". Dengan ini, context switch yang berat di tingkat OS dapat dihilangkan, dan sumber daya CPU dapat digunakan hingga batas maksimum.
+Event loop bekerja bersama mekanisme notifikasi sistem operasi untuk menjalankan pemrosesan terkait event. Ini dapat mengurangi kebutuhan menyediakan satu thread untuk setiap koneksi, tetapi tidak menghilangkan semua system call, penjadwalan, atau context switch. Tujuannya adalah menangani koneksi yang menunggu dengan lebih sedikit sumber daya eksekusi, bukan menjaga CPU selalu terpakai penuh.
 
 ## 5. Coroutine Ruang Pengguna dan async/await
 
-Meskipun arsitektur event-driven adalah solusi sempurna dalam hal performa, hal ini membawa penderitaan besar bagi para programmer. Itu adalah **Callback Hell (Neraka Callback)**.
+Arsitektur event-driven dapat efisien untuk beberapa beban kerja, tetapi juga dapat menambah kompleksitas program bagi pengembang. Salah satu contohnya adalah **Callback Hell**.
 
 Mereka harus mendaftarkan fungsi callback setiap kali ada operasi I/O, yang memecah alur eksekusi kode dan membuat penanganan error serta manajemen status yang kompleks menjadi sulit.
 
 ### 5.1 Memindahkan Coroutine dan Context Switch ke Ruang Pengguna
-Untuk mengatasi kerumitan ini dengan tetap mempertahankan performa, konsep "**Coroutine**" atau "**Green Thread**" menjadi populer. Contoh tipikal adalah Goroutine pada bahasa Go.
-
-Ini adalah "thread ringan yang dikelola di ruang pengguna (sisi program)" yang berjalan di atas kernel thread OS.
-Ketika sebuah coroutine sedang menunggu I/O, ia tidak mengembalikan kontrol ke kernel (memblokir), melainkan **scheduler ruang pengguna (runtime)** akan menyimpan status eksekusi coroutine tersebut dan beralih ke coroutine lain.
-
-Peralihan di ruang pengguna ini tidak melibatkan context switch OS, tidak menyebabkan perpindahan ke mode istimewa (system call), maupun pengosongan TLB, sehingga selesai dengan biaya yang sangat rendah, berkisar dari beberapa nanodetik hingga puluhan nanodetik.
+Beberapa runtime menjadwalkan banyak unit eksekusi logis pada lebih sedikit thread sistem operasi. Penanganan I/O yang memblokir bergantung pada runtime dan API I/O: runtime dapat menjalankan unit lain, thread sistem operasi dapat terblokir, atau notifikasi event dapat digunakan. Peralihan di ruang pengguna kadang menghindari pemanggilan scheduler kernel, tetapi tidak selalu menghindari system call atau context switch sistem operasi. Ukur biaya aktual pada implementasi dan lingkungan yang digunakan, alih-alih mengasumsikan angka tetap.
 
 ### 5.2 Keajaiban async/await: Transformasi Mesin Status oleh Kompiler
 Lebih lanjut, banyak bahasa pemrograman modern (C#, JavaScript/TypeScript, Python, Rust, dll.) telah memperkenalkan `async` dan `await`, yang mengintegrasikan pemrosesan asinkron ini sebagai sintaks bahasa.
 
-Kekuatan sejati dari `async/await` terletak pada kenyataan bahwa **"kode yang ditulis secara sinkron (dari atas ke bawah) untuk manusia, di belakang layar diubah oleh kompiler menjadi mesin status (state machine) dan diintegrasikan dengan event loop"**.
+`async/await` membuat titik penangguhan dan pelanjutan pemrosesan asinkron lebih mudah dinyatakan dalam kode. Implementasinya berbeda antarbahasa; dapat melibatkan transformasi kompiler, Future/Promise, dan penjadwalan runtime. Penggunaan fungsi asinkron saja tidak menjamin bahwa implementasi memakai event loop tertentu atau `epoll`.
 
-Ketika kata kunci `await` muncul, thread sebenarnya tidak berhenti di sana.
-1. Status fungsi saat ini (seperti variabel lokal) disimpan dalam objek di heap (seperti Future atau Promise).
-2. Pemrosesan I/O didaftarkan ke event loop (atau epoll).
-3. Eksekusi fungsi dihentikan sementara (`yield`), dan kontrol dikembalikan ke event loop atau pemanggil fungsi.
-4. Ketika I/O selesai, event loop mendeteksinya dan melanjutkan eksekusi fungsi (`resume`) dari status yang tersimpan.
+Jika Future/Promise yang ditunggu oleh `await` belum selesai, eksekusi fungsi dapat ditangguhkan dan kontrol dikembalikan ke scheduler implementasi tersebut. Cara status disimpan dan penyelesaian I/O diberitahukan berbeda antarbahasa dan runtime. Di Rust, jika `poll` pada Future menghasilkan `Pending`, executor mendaftarkan task agar dapat memanggil `poll` lagi nanti. Jika hasilnya sudah selesai, `await` mungkin tidak menangguhkan eksekusi.
 
 ```rust
-// Gambaran pemrosesan asinkron di Rust
+// Contoh konseptual; untuk dijalankan diperlukan tipe, trait, dan executor yang sesuai.
 async fn fetch_data() -> Result<Data, Error> {
     // Memulai koneksi jaringan secara asinkron
     let mut stream = TcpStream::connect("example.com").await?; 
-    // Pada .await di atas, fungsi sebenarnya dihentikan dan kembali ke event loop.
-    // Ketika koneksi berhasil dibuat, eksekusi dilanjutkan dari sini.
+    // Jika Future menghasilkan Pending, fungsi dapat ditangguhkan dan dipoll kembali oleh executor.
     
     let mut buffer = Vec::new();
-    // Membaca data. Ini juga asinkron dan tidak memblokir.
+    // Contoh API baca asinkron; await saja tidak menjamin thread OS tidak terblokir.
     stream.read_to_end(&mut buffer).await?;
     
     Ok(parse(buffer))
 }
 ```
 
-Pada bahasa yang menjanjikan zero-cost abstraction seperti Rust, fungsi `async` sepenuhnya diubah menjadi mesin status berbasis `enum` yang menyimpan status pada saat kompilasi. Bahkan alokasi memori dinamis diminimalkan seminimal mungkin, menghasilkan performa ekstrem.
+Di Rust, `async fn` menghasilkan Future dan kompiler membuat tipe anonim yang menyimpan status yang diperlukan. Lokasi penyimpanan Future, alokasi memori, dan biaya eksekusi bergantung pada executor serta implementasi I/O; alokasi dinamis tidak selalu dihilangkan atau diminimalkan.
 
 ## 6. Tantangan Pemrosesan Asinkron: "Fungsi Berwarna (What Color is Your Function?)"
 
 `async/await` memang kuat, tetapi bukan peluru perak. Tantangan arsitektur yang paling terkenal adalah "masalah penamaan warna fungsi".
 
-Untuk menggunakan `await` di dalam fungsi asinkron (anggaplah fungsi merah), fungsi pemanggil juga harus merupakan fungsi asinkron (merah). Anda tidak dapat memanggil fungsi asinkron secara langsung dari fungsi sinkron (fungsi biru) dan menunggu hasilnya.
-Hal ini menyebabkan masalah di mana keseluruhan basis kode terbelah menjadi "dunia sinkron" dan "dunia asinkron".
+Dalam beberapa bahasa, menunggu operasi asinkron mengharuskan fungsi pemanggil juga asinkron; ini salah satu bentuk masalah pewarnaan fungsi. Batas dengan API sinkron mungkin memerlukan jembatan eksplisit, seperti menjalankan executor. Aturan dan solusinya berbeda menurut bahasa dan runtime.
 
-Selain itu, jika proses CPU-bound (komputasi berat) dijalankan dalam waktu lama di dalam fungsi `async`, hal itu akan memblokir event loop itu sendiri, yang membawa risiko menyebabkan bug fatal di mana semua tugas asinkron lainnya berhenti (Starvation). Di dunia asinkron, "terblokir karena menunggu I/O" diperbolehkan, namun "memonopoli loop untuk komputasi CPU" sangat dilarang.
+Pada executor dengan penjadwalan kooperatif, pekerjaan yang intensif CPU dan tidak menyerahkan eksekusi dalam waktu lama dapat menunda task lain pada thread eksekusi yang sama. Pekerjaan tersebut dapat dipindahkan ke thread pool atau dibagi sambil memberi kesempatan untuk beralih. Penanganan I/O yang memblokir dan batasan lainnya bergantung pada desain executor, jadi batasan yang sama tidak berlaku untuk semua lingkungan asinkron.
 
 ## 7. Kesimpulan
 
-Di balik sintaks sederhana `async` / `await` yang kita gunakan dengan santai, tersimpan sejarah optimalisasi selama puluhan tahun dalam ilmu komputer.
+`async/await` adalah salah satu pendekatan untuk mengatur pekerjaan yang memiliki waktu tunggu. Performanya dipengaruhi oleh sistem operasi, bahasa, runtime, implementasi I/O, dan beban kerja.
 
-- Untuk menghindari **context switch perangkat keras yang mahal** (Pengosongan TLB, cache miss).
-- Untuk menghemat **sumber daya memori yang cepat habis (stack thread)**.
-- Untuk mengeluarkan potensi penuh dari **epoll/kqueue** pada kernel.
-- Dan untuk **membebaskan pengembang** dari kerumitan callback asinkron.
+- Dapat mengurangi biaya stack dan penjadwalan yang terkait dengan thread sistem operasi untuk setiap koneksi.
+- Implementasi dapat menggunakan mekanisme notifikasi sistem operasi seperti `epoll`, `kqueue`, atau `IOCP` melalui runtime.
+- Juga dapat membantu mengurangi kompleksitas pengorganisasian pemrosesan dibandingkan callback asinkron yang bertumpuk.
 
-Bermula dari keterbatasan proses OS dan manajemen thread, berkembang menjadi arsitektur event-driven, dan hasil dari abstraksi dengan kekuatan kompiler adalah `async/await` modern. Dengan memahami mekanisme mendalam ini, Anda akan dapat merancang sistem yang lebih berkinerja tinggi, aman, dan dapat diskalakan.
+Dalam beberapa desain, `async/await` menggabungkan notifikasi I/O sistem operasi, penjadwalan runtime, dan fitur bahasa. Memahami mekanisme serta batasannya dan mengukur beban kerja sasaran membantu memilih model konkurensi yang sesuai.
+
+## Referensi
+
+- [Linux man-pages: epoll(7)](https://man7.org/linux/man-pages/man7/epoll.7.html)
+- [Dokumentasi kernel Linux: Cache dan TLB Flushing](https://www.kernel.org/doc/html/latest/core-api/cachetlb.html)
+- [Dokumentasi kernel Linux: Page Table Isolation dan PCID](https://www.kernel.org/doc/html/v5.18/x86/pti.html)
+- [The Rust Reference: Ekspresi await](https://doc.rust-lang.org/reference/expressions/await-expr.html)
+- [Bahasa pemrograman Go: Effective Go, Goroutines](https://go.dev/doc/effective_go)

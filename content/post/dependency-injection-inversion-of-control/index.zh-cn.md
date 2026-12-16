@@ -68,7 +68,7 @@ graph TD
 
     subgraph IoC["控制反转 (IoC)"]
         Container["IoC Container"] -- "1. 创建 Class B 并注入" --> A2["Class A"]
-        Container -- "2. 创建 Class A" --> Container
+        Container -- "2. 创建 Class A" --> A2["Class A"]
         A2 -- "3. 方法调用" --> B2["Class B (已注入)"]
     end
 ```
@@ -99,8 +99,8 @@ public class OrderService {
 ```
 
 **优点:**
-- 确保必要的依赖关系得到满足（在实例化时必须提供参数）。
-- 可以将字段声明为 `final`（不可变），从而实现线程安全，防止意外的状态变更。
+- 可以将必需的依赖项声明为构造函数参数，使其在创建对象时明确提供。如需拒绝 `null` 等无效值，应在构造函数中进行验证。
+- 可以将依赖项存放在 `final` 字段中，避免对象构造完成后重新赋值。这能固定引用，但仅使用 `final` 并不能让类或其依赖项具备线程安全性。
 - 在测试时，只需将 Mock 对象直接传递给构造函数，测试变得极其容易。
 
 ### 2. Setter 注入（Setter Injection）
@@ -131,7 +131,7 @@ public class OrderService {
 
 于是，“DI 容器（IoC 容器）”应运而生。
 
-DI 容器是一个基础设施，它能自动管理应用程序中所有对象（通常称为 Bean）从创建、解析依赖关系到销毁的“整个生命周期”。
+DI 容器负责创建对象、解析依赖关系，并管理其支持的生命周期任务。具体管理范围取决于容器和 Bean 作用域。例如，Spring 不会自动执行 Prototype Bean 的销毁回调；必要时应由客户端代码释放资源。
 
 ### Spring Framework 中的动态 DI 与生命周期
 
@@ -154,7 +154,7 @@ public class OrderService {
 **作用域（Scope）管理:**
 DI 容器还管理对象的生命周期（作用域）。
 - **Singleton（默认）:** 在容器内创建唯一的实例，并在所有请求中共享。内存效率高。
-- **Prototype:** 每次注入时都会生成一个新的实例。用于有状态（Stateful）对象。
+- **Prototype：**每次向容器请求该 Bean 时都会创建新实例。但如果直接注入 Singleton Bean，注入只会在创建 Singleton 时发生一次；后续调用不会自动获得新实例。需要每次请求都获得新实例时可使用此作用域，例如有状态组件。
 - **Request / Session:** 在 Web 应用中，按 HTTP 请求或会话生成和管理实例。
 
 ### Dagger 的编译时 DI（Android 开发等）

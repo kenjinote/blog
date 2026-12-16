@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "article": "post/ebpf-linux-kernel-observability",
+  "status": "full_scope_ai_review_integrated_unpublished",
+  "updatedAt": "2026-12-16",
+  "reviewer": "Codex (AI)",
+  "source": "post/ebpf-linux-kernel-observability/index.md",
+  "sourceHash": "ddeb68048d7c7294d6e1f6beefe5466597f6c1b73cff33b0bd59e81147e9df53",
+  "translationsAvailable": [
+    "post/ebpf-linux-kernel-observability/index.ar.md",
+    "post/ebpf-linux-kernel-observability/index.de.md",
+    "post/ebpf-linux-kernel-observability/index.en.md",
+    "post/ebpf-linux-kernel-observability/index.es.md",
+    "post/ebpf-linux-kernel-observability/index.fr.md",
+    "post/ebpf-linux-kernel-observability/index.hi.md",
+    "post/ebpf-linux-kernel-observability/index.id.md",
+    "post/ebpf-linux-kernel-observability/index.ko.md",
+    "post/ebpf-linux-kernel-observability/index.pt.md",
+    "post/ebpf-linux-kernel-observability/index.ru.md",
+    "post/ebpf-linux-kernel-observability/index.zh-cn.md",
+    "post/ebpf-linux-kernel-observability/index.zh-tw.md"
+  ],
+  "translationsReviewedByAI": [
+    "post/ebpf-linux-kernel-observability/index.ar.md",
+    "post/ebpf-linux-kernel-observability/index.de.md",
+    "post/ebpf-linux-kernel-observability/index.en.md",
+    "post/ebpf-linux-kernel-observability/index.es.md",
+    "post/ebpf-linux-kernel-observability/index.fr.md",
+    "post/ebpf-linux-kernel-observability/index.hi.md",
+    "post/ebpf-linux-kernel-observability/index.id.md",
+    "post/ebpf-linux-kernel-observability/index.ko.md",
+    "post/ebpf-linux-kernel-observability/index.pt.md",
+    "post/ebpf-linux-kernel-observability/index.ru.md",
+    "post/ebpf-linux-kernel-observability/index.zh-cn.md",
+    "post/ebpf-linux-kernel-observability/index.zh-tw.md"
+  ],
+  "translationsRecorded": [
+    "post/ebpf-linux-kernel-observability/index.ar.md",
+    "post/ebpf-linux-kernel-observability/index.de.md",
+    "post/ebpf-linux-kernel-observability/index.en.md",
+    "post/ebpf-linux-kernel-observability/index.es.md",
+    "post/ebpf-linux-kernel-observability/index.fr.md",
+    "post/ebpf-linux-kernel-observability/index.hi.md",
+    "post/ebpf-linux-kernel-observability/index.id.md",
+    "post/ebpf-linux-kernel-observability/index.ko.md",
+    "post/ebpf-linux-kernel-observability/index.pt.md",
+    "post/ebpf-linux-kernel-observability/index.ru.md",
+    "post/ebpf-linux-kernel-observability/index.zh-cn.md",
+    "post/ebpf-linux-kernel-observability/index.zh-tw.md"
+  ],
+  "evidence": "docs/translation-review/post/ebpf-linux-kernel-observability/review.json",
+  "scope": "原文と12翻訳の意味・用語・コード例・図・リンクを照合。Verifierの保証範囲、JIT条件、Maps同期、tracepoint ABI、XDPモード、Ciliumのiptables共存とEnvoy依存、Windows互換性を確認。",
+  "validation": [
+    "全13版でH2=9/H3=10、Mermaidとbashコード各1、参考URL8件一致。",
+    "bpftrace引数表記を公式チュートリアルに照合。",
+    "隔離Hugo production build成功。13ページのcanonical 1件、hreflang 14件（重複なし、参照先解決）を確認。",
+    "git diff --check通過。"
+  ],
+  "remaining": [
+    "各言語ネイティブ話者校閲",
+    "bpftraceの実機実行とMermaidのブラウザ視認",
+    "全外部URLの網羅確認",
+    "全サイト本番build",
+    "公開および公開後確認"
+  ],
+  "buildEvidence": "docs/translation-review/post/ebpf-linux-kernel-observability/render-2026-12-16.json"
+}

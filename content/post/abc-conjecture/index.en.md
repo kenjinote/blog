@@ -1,7 +1,7 @@
 ---
 title: "The ABC Conjecture and IUT: A Claimed Proof and an Ongoing Debate"
 date: "2026-09-14T13:00:00+09:00"
-lastmod: 2026-11-23
+lastmod: 2026-12-13
 slug: "abc-conjecture"
 image: "eyecatch.jpg"
 categories: ["mathematics", "science"]
@@ -36,11 +36,17 @@ In a 2018 report, Peter Scholze and Jakob Stix argued that a key step—moving f
 
 A careful account therefore distinguishes three points: the IUT papers were published in PRIMS; Mochizuki claims they prove ABC; and mathematicians have not resolved their disagreement about the central argument. It is misleading to present the ABC conjecture as a broadly established theorem.
 
+## A new announcement in December 2026
+
+On 7 December 2026, mathematician Levent Alpöge announced that he and an unnamed colleague had obtained number-theory results, including a form of the ABC conjecture over number fields, with extensive use of Claude. The announcement said proofs would follow later. The accompanying archive of 41 Lean files, however, contains theorem statements only, with proofs replaced by `sorry`. An independent file-by-file account by Michael Rubinstein at the University of Waterloo explains that the archive contains no proofs and does not establish the claims. The materials released by the date of this review therefore do not support describing ABC as solved; this announcement is separate from the IUT dispute above.
+
 ## Connection to Fermat’s Last Theorem
 
 If true, ABC would imply Fermat’s Last Theorem: there are no positive integer solutions to $x^n+y^n=z^n$ for $n\ge3$. This is a conditional consequence, not a claim that Fermat’s theorem remains unproved; Andrew Wiles and others already proved it. Here is the short implication.
 
 Suppose a pairwise coprime solution $x,y,z$ existed. For every positive integer $k$, $(x^{nk},y^{nk},z^{nk})$ would also be a coprime addition triple. Its radical would stay fixed, $\operatorname{rad}(x^{nk}y^{nk}z^{nk})=\operatorname{rad}(xyz)$, while $z^{nk}$ would grow without bound. Thus infinitely many triples would violate the ABC upper bound for any fixed $\varepsilon>0$, a contradiction.
+
+[Archive of Lean statements (Levent Alpöge)](https://alpo.ge/statements_only.tar.gz); [Independent account (Michael O. Rubinstein, University of Waterloo)](https://www.math.uwaterloo.ca/~mrubinst/alpoge_41_statements/)
 
 ## References
 

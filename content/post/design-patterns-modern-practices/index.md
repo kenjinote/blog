@@ -26,13 +26,13 @@ tags:
 
 デザインパターンとは、 **「特定の文脈において頻繁に発生する問題に対する、汎用的な解決策」** です。GoFが解決しようとした問題の多くは、実は「当時の言語機能の不足」を補うためのワークアラウンド（次善策）でもありました。
 
-例えば、第一級関数（First-class functions）が存在しない言語では、振る舞いをオブジェクトとしてカプセル化するために `Strategy` パターンや `Command` パターンが必要でした。しかし、関数を直接渡せる現代の言語では、これらのパターンは冗長なボイラープレート（お決まりのコード）に過ぎません。例えば、クラス数 $C$ とインターフェース数 $I$ があるとき、従来のGoFの複雑性は $\mathcal{O}(C \times I)$ と表現できますが、関数型のアプローチではこれが劇的に減少します。
+第一級関数を持つ言語では、単純な Strategy をクラスではなく関数として渡せることがあります。一方、Command は処理の状態を保持したり、キュー投入・保存・取り消しを行ったりする場合に、オブジェクトとして有用です。ボイラープレートの量は言語と要件によって異なるため、GoFパターン全般に当てはまる複雑度の式はありません。
 
 ## 3. GoFパターンの現代的再評価と代替案
 
 ここでは、代表的なGoFパターンを取り上げ、それらが現代のモダンな言語（TypeScript, Kotlin, [Rust](https://kenji.blog/p/webassembly-wasm-current-future/)など）でどのように置き換えられているかを見ていきます。
 
-### 3.1. Strategy パターン：第一級関数による駆逐
+### 3.1. Strategy パターン：第一級関数で簡潔に表現
 
 `Strategy` パターンは、アルゴリズムのファミリを定義し、それぞれをカプセル化して交換可能にするパターンです。
 
@@ -67,7 +67,7 @@ class ShoppingCart {
 
 **現代のアプローチ（TypeScript / 関数型）**
 
-現代の言語では、関数そのものを引数として渡す（高階関数）だけで解決します。インターフェースやクラスの階層は不要です。
+単純な Strategy なら、関数を引数として渡すだけで表現できます。状態や複数の操作、明示的な型が必要な場合は、クラスやインターフェースも引き続き有用です。
 
 ```typescript
 // 型エイリアスで十分
@@ -109,7 +109,9 @@ sequenceDiagram
 **現代のアプローチ（Kotlin Flow）**
 
 ```kotlin
-// Flowを使ったリアクティブな状態管理
+import kotlinx.coroutines.*
+import kotlinx.coroutines.flow.*
+
 class WeatherStation {
     private val _temperature = MutableStateFlow(0.0)
     val temperature: StateFlow<Double> = _temperature.asStateFlow()
@@ -119,21 +121,25 @@ class WeatherStation {
     }
 }
 
-// 監視側（Observer）
-coroutineScope.launch {
-    weatherStation.temperature.collect { temp ->
-        println("Temperature updated: $temp")
+fun main() = runBlocking {
+    val weatherStation = WeatherStation()
+    val observer = launch {
+        weatherStation.temperature.collect { temp ->
+            println("Temperature updated: $temp")
+        }
     }
+    weatherStation.updateTemperature(20.0)
+    observer.cancelAndJoin()
 }
 ```
 
-言語レベルで非同期ストリームがサポートされているため、自前で通知の仕組みを作る必要はありません。
+Kotlin Flow などのライブラリや各プラットフォームのストリームAPIを使えば、多くの場合、通知処理を自前で実装する必要はありません。どの機能が使えるかは言語やライブラリによって異なります。
 
 ### 3.3. Visitor パターン：パターンマッチングと代数的データ型 (ADT)
 
 `Visitor` パターンは、データ構造とそれに対する処理を分離するためのパターンですが、実装が非常に複雑で直感に反する（ダブルディスパッチを必要とする）という問題がありました。
 
-現代では、 **代数的データ型 (ADT)** と **パターンマッチング** を備えた言語（[Rust](https://kenji.blog/p/webassembly-wasm-current-future/), Kotlin, Swift, Scalaなど）を使用することで、この問題は美しく解決されます。
+ADT とパターンマッチングは、データの種類が閉じた集合である場合に、Visitor の代替として使えます。新しいデータ型を追加したときに全処理を網羅的に確認しやすい一方、Visitor はデータ型を変えずに新しい操作を追加しやすいという利点があります。どちらを選ぶかは、型と操作のどちらが拡張される設計かによります。
 
 **現代のアプローチ（[Rust](https://kenji.blog/p/programming-languages-history-paradigm-evolution/)の列挙型とパターンマッチ）**
 
@@ -153,9 +159,9 @@ fn calculate_area(shape: &Shape) -> f64 {
 }
 ```
 
-このように、 `accept` や `visit` メソッドの連鎖は完全に不要となり、コードの意図が明確になります。コンパイラが網羅性（すべてのケースが処理されているか）をチェックしてくれるため、安全性も飛躍的に向上します。
+ADT を使う設計では、対象の型が閉じた集合なら `accept` / `visit` の二重ディスパッチを避けられます。網羅性チェックは、列挙された全ケースを処理しているかをコンパイラが確認できる言語で有効です。
 
-### 3.4. Singleton パターン：最悪のアンチパターンか？
+### 3.4. Singleton クラスと DI コンテナのスコープ
 
 `Singleton` パターンは、グローバル状態を生み出し、テストを困難にし、マルチスレッド環境でのバグの温床となるため、現在では **アンチパターン** と見なされることが多いです。
 
@@ -169,17 +175,17 @@ graph TD
     E["Service B"] -->|Depends on| B
 ```
 
-Spring Framework ([Java](https://kenji.blog/p/programming-languages-history-paradigm-evolution/)) や NestJS (TypeScript)、Dagger/Hilt (Android) などのDIコンテナがインスタンスの生成と破棄を管理するため、クラス自体にSingletonのロジック（ `getInstance()` や `private constructor` ）を書くべきではありません。
+Spring、NestJS、Dagger/Hilt などの DI コンテナでは、Singleton スコープの共有インスタンスをコンテナが管理できます。これはクラスがグローバルな Singleton アクセス点を自ら提供する設計とは異なります。共有オブジェクトは、並行アクセス時の安全性も要件に応じて考慮します。
 
 ## 4. [関数型プログラミング](https://kenji.blog/p/oop-vs-fp-vs-dop/)における[デザインパターン](https://kenji.blog/p/object-oriented-programming-oop-solid-principles/)
 
-[関数型プログラミング](https://kenji.blog/p/functional-programming-concepts-pure-functions-monads/)の世界には、GoFとは異なる次元の「パターン」が存在します。これらは数学的な圏論（Category Theory）に裏打ちされています。
+関数型プログラミングにも再利用可能な設計上の抽象化があります。Monad のように圏論に由来する概念もありますが、関数型のパターンすべてが圏論から導かれるわけではありません。ここでは、プログラムでの合成方法に焦点を当てます。
 
 ### 4.1. [Monad](https://kenji.blog/p/functional-programming-concepts-pure-functions-monads/)（[モナド](https://kenji.blog/p/functional-programming-concepts-pure-functions-monads/)）による副作用の制御
 
-GoFのパターンが「状態のミューテーション」を前提としているのに対し、関数型のアプローチでは副作用（例外、[非同期処理](https://kenji.blog/p/event-driven-architecture-async/)、Nullの可能性）を型システムに閉じ込めます。
+Maybe / Option 型は値が存在しない可能性を、Either / Result 型は成功または失敗を明示できます。Monad の `bind` は、こうした文脈を持つ計算を順につなぐ方法です。これは Null Object パターンや例外処理を一対一で置き換えるものではなく、すべての副作用を型だけで封じ込めるものでもありません。
 
-例えば、Nullオブジェクトパターンや例外処理は、 `Maybe` (Optional) や `Either` (Result) といった[モナド](https://kenji.blog/p/functional-programming-concepts-pure-functions-monads/)に置き換わります。
+たとえば `Maybe`（または `Option`）は値の不在を表し、`Either`（または `Result`）は値とエラーのどちらかを表せます。これらを Monad として扱うと、失敗や不在を考慮する計算を `bind` で合成できます。
 
 $$
 f: A \rightarrow M[B]
@@ -203,7 +209,10 @@ fn divide(numerator: f64, denominator: f64) -> Result<f64, String> {
 }
 
 // エラーハンドリングの合成（flatMap / and_then）
-let result = divide(10.0, 2.0).and_then(|res| divide(res, 2.0));
+fn main() {
+    let result = divide(10.0, 2.0).and_then(|res| divide(res, 2.0));
+    println!("{result:?}");
+}
 ```
 
 ## 5. 現代でも生き残っている、あるいは進化したGoFパターン
@@ -212,7 +221,7 @@ let result = divide(10.0, 2.0).and_then(|res| divide(res, 2.0));
 
 1. **Facade（ファサード）**: 複雑なサブシステムに対するシンプルなインターフェースを提供する概念は、[マイクロサービス](https://kenji.blog/p/microservices-architecture-bff-api-gateway/)アーキテクチャにおけるAPI Gateway（BFF: [Backend for Frontend](https://kenji.blog/p/microservices-architecture-bff-api-gateway/)）としてスケールアップしています。
 2. **Adapter（アダプター）**: 外部システムとの統合や、クリーンアーキテクチャ・ヘキサゴナルアーキテクチャにおける「ポートとアダプター」として、システムを疎結合に保つための要となっています。
-3. **Decorator（デコレータ）**: PythonやTypeScriptにおいて、アノテーションベースのメタプログラミング機能 `@Decorator` として言語機能に昇華されました。
+3. **Decorator（デコレータ）**: GoF の Decorator は、ラッパーでオブジェクトに振る舞いを追加します。Python のデコレータや TypeScript の `@` デコレータは関数・クラスを包んだり変換したりする言語機能です。考え方に共通点はありますが、GoF パターンそのものではありません。
 
 ## 6. まとめ：パラダイムシフトを受け入れる
 
@@ -222,10 +231,10 @@ let result = divide(10.0, 2.0).and_then(|res| divide(res, 2.0));
 
 現代のベストプラクティスは以下の通りです。
 
-- **継承よりもコンポジション（これはGoFからの普遍の真理）**
-- **クラスよりも関数（第一級関数の活用）**
-- **VisitorパターンよりもパターンマッチングとADT**
-- **SingletonよりもDIコンテナ**
+- **継承よりコンポジション**（責務の結合を弱められる場合）
+- **単一操作の Strategy クラスより関数**（状態や操作が複数ならクラスも選択肢）
+- **閉じたデータ型には ADT とパターンマッチング**（安定したデータ型に新しい操作を追加するなら Visitor も有効）
+- **自前のグローバル Singleton より DI によるライフサイクル管理**
 - **状態のミューテーションよりも[不変性](https://kenji.blog/p/functional-programming-concepts-pure-functions-monads/)（Immutability）と[純粋関数](https://kenji.blog/p/functional-programming-concepts-pure-functions-monads/)**
 
 [デザインパターン](https://kenji.blog/p/object-oriented-programming-oop-solid-principles/)は死んでいません。それは[プログラミング言語](https://kenji.blog/p/programming-languages-history-paradigm-evolution/)の進化とともに、より洗練された姿へと形を変えただけなのです。

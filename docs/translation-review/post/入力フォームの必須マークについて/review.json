@@ -1,0 +1,488 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/入力フォームの必須マークについて/index.ar.md": {
+      "source": "post/入力フォームの必須マークについて/index.md",
+      "sourceHash": "11642253d8a2d2d63eac7dfcb2cefa3cadba8dcf80e1348908f769940679e8b2",
+      "translationHash": "99dcbca6063d46e3e8a5fc439fa9a2edde5fa606438a9ae0408160e3088b5279",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the localized guidance with Japanese: explain required/optional fields before the form, define any asterisk, keep a visible label, and set the native required state consistently."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked locale terms for required and optional fields, form labels and instructions, native HTML required state, programmatic indication and server-side validation."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical formulas or quantitative claims are present."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the HTML example across all editions; confirmed it associates the label and input, includes visible required wording, and uses native required without redundant aria-required. The example was not run in a browser."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all three reference URLs across Japanese and translations; they point to W3C WAI form instructions, required-field guidance and WCAG 2.2 SC 3.3.2."
+        }
+      },
+      "summary": "Completed a full-scope AI comparison of the ar edition with Japanese. Corrected overbroad guidance about asterisks and ARIA, replaced the sample with visible label text plus native required, and updated the sources to W3C WAI guidance.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-speaking editor has signed off.",
+        "The HTML snippet was reviewed statically but not tested in a browser or assistive technology.",
+        "WAI guidance was checked on 2026-12-15; the article is general implementation guidance, not a full WCAG conformance audit.",
+        "Rendered pages were statically inspected in an isolated Hugo build; no deployed-page review was performed.",
+        "The work remains staged on D: and is not yet integrated or published.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/入力フォームの必須マークについて/index.de.md": {
+      "source": "post/入力フォームの必須マークについて/index.md",
+      "sourceHash": "11642253d8a2d2d63eac7dfcb2cefa3cadba8dcf80e1348908f769940679e8b2",
+      "translationHash": "6dffc51fa9b624d3a02415fae14602bc04485196e8672ab8527d3b9cc9385c3e",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the localized guidance with Japanese: explain required/optional fields before the form, define any asterisk, keep a visible label, and set the native required state consistently."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked locale terms for required and optional fields, form labels and instructions, native HTML required state, programmatic indication and server-side validation."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical formulas or quantitative claims are present."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the HTML example across all editions; confirmed it associates the label and input, includes visible required wording, and uses native required without redundant aria-required. The example was not run in a browser."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all three reference URLs across Japanese and translations; they point to W3C WAI form instructions, required-field guidance and WCAG 2.2 SC 3.3.2."
+        }
+      },
+      "summary": "Completed a full-scope AI comparison of the de edition with Japanese. Corrected overbroad guidance about asterisks and ARIA, replaced the sample with visible label text plus native required, and updated the sources to W3C WAI guidance.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-speaking editor has signed off.",
+        "The HTML snippet was reviewed statically but not tested in a browser or assistive technology.",
+        "WAI guidance was checked on 2026-12-15; the article is general implementation guidance, not a full WCAG conformance audit.",
+        "Rendered pages were statically inspected in an isolated Hugo build; no deployed-page review was performed.",
+        "The work remains staged on D: and is not yet integrated or published.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/入力フォームの必須マークについて/index.en.md": {
+      "source": "post/入力フォームの必須マークについて/index.md",
+      "sourceHash": "11642253d8a2d2d63eac7dfcb2cefa3cadba8dcf80e1348908f769940679e8b2",
+      "translationHash": "b2453d8ea4d2257c32ffc0c93733ab2a7495cb80810b0f2c1b4d98b5cd0ad61f",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the localized guidance with Japanese: explain required/optional fields before the form, define any asterisk, keep a visible label, and set the native required state consistently."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked locale terms for required and optional fields, form labels and instructions, native HTML required state, programmatic indication and server-side validation."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical formulas or quantitative claims are present."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the HTML example across all editions; confirmed it associates the label and input, includes visible required wording, and uses native required without redundant aria-required. The example was not run in a browser."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all three reference URLs across Japanese and translations; they point to W3C WAI form instructions, required-field guidance and WCAG 2.2 SC 3.3.2."
+        }
+      },
+      "summary": "Completed a full-scope AI comparison of the en edition with Japanese. Corrected overbroad guidance about asterisks and ARIA, replaced the sample with visible label text plus native required, and updated the sources to W3C WAI guidance.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-speaking editor has signed off.",
+        "The HTML snippet was reviewed statically but not tested in a browser or assistive technology.",
+        "WAI guidance was checked on 2026-12-15; the article is general implementation guidance, not a full WCAG conformance audit.",
+        "Rendered pages were statically inspected in an isolated Hugo build; no deployed-page review was performed.",
+        "The work remains staged on D: and is not yet integrated or published.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/入力フォームの必須マークについて/index.es.md": {
+      "source": "post/入力フォームの必須マークについて/index.md",
+      "sourceHash": "11642253d8a2d2d63eac7dfcb2cefa3cadba8dcf80e1348908f769940679e8b2",
+      "translationHash": "953f2c302fe69d26416b3b807a32c3a3e5861e6b35e5a05723d95253cbc058c5",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the localized guidance with Japanese: explain required/optional fields before the form, define any asterisk, keep a visible label, and set the native required state consistently."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked locale terms for required and optional fields, form labels and instructions, native HTML required state, programmatic indication and server-side validation."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical formulas or quantitative claims are present."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the HTML example across all editions; confirmed it associates the label and input, includes visible required wording, and uses native required without redundant aria-required. The example was not run in a browser."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all three reference URLs across Japanese and translations; they point to W3C WAI form instructions, required-field guidance and WCAG 2.2 SC 3.3.2."
+        }
+      },
+      "summary": "Completed a full-scope AI comparison of the es edition with Japanese. Corrected overbroad guidance about asterisks and ARIA, replaced the sample with visible label text plus native required, and updated the sources to W3C WAI guidance.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-speaking editor has signed off.",
+        "The HTML snippet was reviewed statically but not tested in a browser or assistive technology.",
+        "WAI guidance was checked on 2026-12-15; the article is general implementation guidance, not a full WCAG conformance audit.",
+        "Rendered pages were statically inspected in an isolated Hugo build; no deployed-page review was performed.",
+        "The work remains staged on D: and is not yet integrated or published.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/入力フォームの必須マークについて/index.fr.md": {
+      "source": "post/入力フォームの必須マークについて/index.md",
+      "sourceHash": "11642253d8a2d2d63eac7dfcb2cefa3cadba8dcf80e1348908f769940679e8b2",
+      "translationHash": "862594406ec8b1a4365f6744bdc3d1749b3b6f8ba805b86b3513c49a08f2a7c7",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the localized guidance with Japanese: explain required/optional fields before the form, define any asterisk, keep a visible label, and set the native required state consistently."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked locale terms for required and optional fields, form labels and instructions, native HTML required state, programmatic indication and server-side validation."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical formulas or quantitative claims are present."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the HTML example across all editions; confirmed it associates the label and input, includes visible required wording, and uses native required without redundant aria-required. The example was not run in a browser."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all three reference URLs across Japanese and translations; they point to W3C WAI form instructions, required-field guidance and WCAG 2.2 SC 3.3.2."
+        }
+      },
+      "summary": "Completed a full-scope AI comparison of the fr edition with Japanese. Corrected overbroad guidance about asterisks and ARIA, replaced the sample with visible label text plus native required, and updated the sources to W3C WAI guidance.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-speaking editor has signed off.",
+        "The HTML snippet was reviewed statically but not tested in a browser or assistive technology.",
+        "WAI guidance was checked on 2026-12-15; the article is general implementation guidance, not a full WCAG conformance audit.",
+        "Rendered pages were statically inspected in an isolated Hugo build; no deployed-page review was performed.",
+        "The work remains staged on D: and is not yet integrated or published.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/入力フォームの必須マークについて/index.hi.md": {
+      "source": "post/入力フォームの必須マークについて/index.md",
+      "sourceHash": "11642253d8a2d2d63eac7dfcb2cefa3cadba8dcf80e1348908f769940679e8b2",
+      "translationHash": "b12d986967526c63745785d249b1a840c6dd8e4d1c3a36d41ac217d158bee78b",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the localized guidance with Japanese: explain required/optional fields before the form, define any asterisk, keep a visible label, and set the native required state consistently."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked locale terms for required and optional fields, form labels and instructions, native HTML required state, programmatic indication and server-side validation."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical formulas or quantitative claims are present."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the HTML example across all editions; confirmed it associates the label and input, includes visible required wording, and uses native required without redundant aria-required. The example was not run in a browser."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all three reference URLs across Japanese and translations; they point to W3C WAI form instructions, required-field guidance and WCAG 2.2 SC 3.3.2."
+        }
+      },
+      "summary": "Completed a full-scope AI comparison of the hi edition with Japanese. Corrected overbroad guidance about asterisks and ARIA, replaced the sample with visible label text plus native required, and updated the sources to W3C WAI guidance.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-speaking editor has signed off.",
+        "The HTML snippet was reviewed statically but not tested in a browser or assistive technology.",
+        "WAI guidance was checked on 2026-12-15; the article is general implementation guidance, not a full WCAG conformance audit.",
+        "Rendered pages were statically inspected in an isolated Hugo build; no deployed-page review was performed.",
+        "The work remains staged on D: and is not yet integrated or published.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/入力フォームの必須マークについて/index.id.md": {
+      "source": "post/入力フォームの必須マークについて/index.md",
+      "sourceHash": "11642253d8a2d2d63eac7dfcb2cefa3cadba8dcf80e1348908f769940679e8b2",
+      "translationHash": "cf723339bb6a02d41e49fa2317d63a08a9134450fb7bd2bc234cd9d76e558a78",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the localized guidance with Japanese: explain required/optional fields before the form, define any asterisk, keep a visible label, and set the native required state consistently."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked locale terms for required and optional fields, form labels and instructions, native HTML required state, programmatic indication and server-side validation."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical formulas or quantitative claims are present."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the HTML example across all editions; confirmed it associates the label and input, includes visible required wording, and uses native required without redundant aria-required. The example was not run in a browser."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all three reference URLs across Japanese and translations; they point to W3C WAI form instructions, required-field guidance and WCAG 2.2 SC 3.3.2."
+        }
+      },
+      "summary": "Completed a full-scope AI comparison of the id edition with Japanese. Corrected overbroad guidance about asterisks and ARIA, replaced the sample with visible label text plus native required, and updated the sources to W3C WAI guidance.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-speaking editor has signed off.",
+        "The HTML snippet was reviewed statically but not tested in a browser or assistive technology.",
+        "WAI guidance was checked on 2026-12-15; the article is general implementation guidance, not a full WCAG conformance audit.",
+        "Rendered pages were statically inspected in an isolated Hugo build; no deployed-page review was performed.",
+        "The work remains staged on D: and is not yet integrated or published.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/入力フォームの必須マークについて/index.ko.md": {
+      "source": "post/入力フォームの必須マークについて/index.md",
+      "sourceHash": "11642253d8a2d2d63eac7dfcb2cefa3cadba8dcf80e1348908f769940679e8b2",
+      "translationHash": "ae59acdad8c7af7b2f27502f0fc34277580a19d07b3354f953d27e304091947e",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the localized guidance with Japanese: explain required/optional fields before the form, define any asterisk, keep a visible label, and set the native required state consistently."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked locale terms for required and optional fields, form labels and instructions, native HTML required state, programmatic indication and server-side validation."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical formulas or quantitative claims are present."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the HTML example across all editions; confirmed it associates the label and input, includes visible required wording, and uses native required without redundant aria-required. The example was not run in a browser."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all three reference URLs across Japanese and translations; they point to W3C WAI form instructions, required-field guidance and WCAG 2.2 SC 3.3.2."
+        }
+      },
+      "summary": "Completed a full-scope AI comparison of the ko edition with Japanese. Corrected overbroad guidance about asterisks and ARIA, replaced the sample with visible label text plus native required, and updated the sources to W3C WAI guidance.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-speaking editor has signed off.",
+        "The HTML snippet was reviewed statically but not tested in a browser or assistive technology.",
+        "WAI guidance was checked on 2026-12-15; the article is general implementation guidance, not a full WCAG conformance audit.",
+        "Rendered pages were statically inspected in an isolated Hugo build; no deployed-page review was performed.",
+        "The work remains staged on D: and is not yet integrated or published.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/入力フォームの必須マークについて/index.pt.md": {
+      "source": "post/入力フォームの必須マークについて/index.md",
+      "sourceHash": "11642253d8a2d2d63eac7dfcb2cefa3cadba8dcf80e1348908f769940679e8b2",
+      "translationHash": "29040de6ebf4cca5dd6d18ffe392054cdc3e1638499cd57f99935029bab6cce8",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the localized guidance with Japanese: explain required/optional fields before the form, define any asterisk, keep a visible label, and set the native required state consistently."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked locale terms for required and optional fields, form labels and instructions, native HTML required state, programmatic indication and server-side validation."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical formulas or quantitative claims are present."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the HTML example across all editions; confirmed it associates the label and input, includes visible required wording, and uses native required without redundant aria-required. The example was not run in a browser."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all three reference URLs across Japanese and translations; they point to W3C WAI form instructions, required-field guidance and WCAG 2.2 SC 3.3.2."
+        }
+      },
+      "summary": "Completed a full-scope AI comparison of the pt edition with Japanese. Corrected overbroad guidance about asterisks and ARIA, replaced the sample with visible label text plus native required, and updated the sources to W3C WAI guidance.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-speaking editor has signed off.",
+        "The HTML snippet was reviewed statically but not tested in a browser or assistive technology.",
+        "WAI guidance was checked on 2026-12-15; the article is general implementation guidance, not a full WCAG conformance audit.",
+        "Rendered pages were statically inspected in an isolated Hugo build; no deployed-page review was performed.",
+        "The work remains staged on D: and is not yet integrated or published.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/入力フォームの必須マークについて/index.ru.md": {
+      "source": "post/入力フォームの必須マークについて/index.md",
+      "sourceHash": "11642253d8a2d2d63eac7dfcb2cefa3cadba8dcf80e1348908f769940679e8b2",
+      "translationHash": "10949ed43880790966a67d4221210c52011e04db753cc2e110ff1b7e3f9ecb21",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the localized guidance with Japanese: explain required/optional fields before the form, define any asterisk, keep a visible label, and set the native required state consistently."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked locale terms for required and optional fields, form labels and instructions, native HTML required state, programmatic indication and server-side validation."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical formulas or quantitative claims are present."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the HTML example across all editions; confirmed it associates the label and input, includes visible required wording, and uses native required without redundant aria-required. The example was not run in a browser."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all three reference URLs across Japanese and translations; they point to W3C WAI form instructions, required-field guidance and WCAG 2.2 SC 3.3.2."
+        }
+      },
+      "summary": "Completed a full-scope AI comparison of the ru edition with Japanese. Corrected overbroad guidance about asterisks and ARIA, replaced the sample with visible label text plus native required, and updated the sources to W3C WAI guidance.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-speaking editor has signed off.",
+        "The HTML snippet was reviewed statically but not tested in a browser or assistive technology.",
+        "WAI guidance was checked on 2026-12-15; the article is general implementation guidance, not a full WCAG conformance audit.",
+        "Rendered pages were statically inspected in an isolated Hugo build; no deployed-page review was performed.",
+        "The work remains staged on D: and is not yet integrated or published.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/入力フォームの必須マークについて/index.zh-cn.md": {
+      "source": "post/入力フォームの必須マークについて/index.md",
+      "sourceHash": "11642253d8a2d2d63eac7dfcb2cefa3cadba8dcf80e1348908f769940679e8b2",
+      "translationHash": "b7b9a561f642d3e7b8712b707647559cc515666c5712ddef3c00d86f24359943",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the localized guidance with Japanese: explain required/optional fields before the form, define any asterisk, keep a visible label, and set the native required state consistently."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked locale terms for required and optional fields, form labels and instructions, native HTML required state, programmatic indication and server-side validation."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical formulas or quantitative claims are present."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the HTML example across all editions; confirmed it associates the label and input, includes visible required wording, and uses native required without redundant aria-required. The example was not run in a browser."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all three reference URLs across Japanese and translations; they point to W3C WAI form instructions, required-field guidance and WCAG 2.2 SC 3.3.2."
+        }
+      },
+      "summary": "Completed a full-scope AI comparison of the zh-cn edition with Japanese. Corrected overbroad guidance about asterisks and ARIA, replaced the sample with visible label text plus native required, and updated the sources to W3C WAI guidance.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-speaking editor has signed off.",
+        "The HTML snippet was reviewed statically but not tested in a browser or assistive technology.",
+        "WAI guidance was checked on 2026-12-15; the article is general implementation guidance, not a full WCAG conformance audit.",
+        "Rendered pages were statically inspected in an isolated Hugo build; no deployed-page review was performed.",
+        "The work remains staged on D: and is not yet integrated or published.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/入力フォームの必須マークについて/index.zh-tw.md": {
+      "source": "post/入力フォームの必須マークについて/index.md",
+      "sourceHash": "11642253d8a2d2d63eac7dfcb2cefa3cadba8dcf80e1348908f769940679e8b2",
+      "translationHash": "2184629a1fe1e4837848928772c7f81c0dc2be6e72d4ab059dd5a755b8f70e02",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the localized guidance with Japanese: explain required/optional fields before the form, define any asterisk, keep a visible label, and set the native required state consistently."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked locale terms for required and optional fields, form labels and instructions, native HTML required state, programmatic indication and server-side validation."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical formulas or quantitative claims are present."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the HTML example across all editions; confirmed it associates the label and input, includes visible required wording, and uses native required without redundant aria-required. The example was not run in a browser."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all three reference URLs across Japanese and translations; they point to W3C WAI form instructions, required-field guidance and WCAG 2.2 SC 3.3.2."
+        }
+      },
+      "summary": "Completed a full-scope AI comparison of the zh-tw edition with Japanese. Corrected overbroad guidance about asterisks and ARIA, replaced the sample with visible label text plus native required, and updated the sources to W3C WAI guidance.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-speaking editor has signed off.",
+        "The HTML snippet was reviewed statically but not tested in a browser or assistive technology.",
+        "WAI guidance was checked on 2026-12-15; the article is general implementation guidance, not a full WCAG conformance audit.",
+        "Rendered pages were statically inspected in an isolated Hugo build; no deployed-page review was performed.",
+        "The work remains staged on D: and is not yet integrated or published.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    }
+  },
+  "build": {
+    "date": "2026-12-16",
+    "reviewer": "Codex (AI)",
+    "reviewKind": "ai",
+    "command": "hugo --contentDir <temporary content directory containing these five reviewed article bundles> --destination <temporary output> --minify --disableKinds home,section,taxonomy,term,RSS,sitemap,robotsTXT",
+    "hugoVersion": "hugo v0.139.0-dacef0df92a9a20072b4eaa42003e1a63ace8f41+extended windows/amd64 BuildDate=2024-11-18T16:17:45Z VendorInfo=gohugoio",
+    "result": "success",
+    "generatedLocalizedArticlePages": 13,
+    "staticHtmlChecks": "All 13 pages passed language, canonical, 14 unique hreflang and target, image-alt, duplicate-ID, and replacement-character checks.",
+    "evidence": "docs/translation-review/post/入力フォームの必須マークについて/render-2026-12-16.json",
+    "limitations": [
+      "This isolated article-slice build does not validate the complete production site, JavaScript behavior, visual rendering, accessibility with assistive technology, publication, or live pages.",
+      "Portuguese theme translation warnings are unrelated theme UI strings and were not validated here."
+    ]
+  }
+}

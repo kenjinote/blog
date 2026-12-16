@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "article": "post/tree-graph-data-structures-search-dfs-bfs-dijkstra",
+  "source": "post/tree-graph-data-structures-search-dfs-bfs-dijkstra/index.md",
+  "sourceHash": "3c322562c0e0b0bf233a1a4f5037c83c2b502329f803a198ded5ac23bbad0eb6",
+  "status": "full_scope_ai_review_integrated_unpublished",
+  "updatedAt": "2026-12-16",
+  "reviewer": "Codex (AI)",
+  "translationsAvailable": [
+    "content/post/tree-graph-data-structures-search-dfs-bfs-dijkstra/index.en.md",
+    "content/post/tree-graph-data-structures-search-dfs-bfs-dijkstra/index.ar.md",
+    "content/post/tree-graph-data-structures-search-dfs-bfs-dijkstra/index.de.md",
+    "content/post/tree-graph-data-structures-search-dfs-bfs-dijkstra/index.es.md",
+    "content/post/tree-graph-data-structures-search-dfs-bfs-dijkstra/index.fr.md",
+    "content/post/tree-graph-data-structures-search-dfs-bfs-dijkstra/index.hi.md",
+    "content/post/tree-graph-data-structures-search-dfs-bfs-dijkstra/index.id.md",
+    "content/post/tree-graph-data-structures-search-dfs-bfs-dijkstra/index.ko.md",
+    "content/post/tree-graph-data-structures-search-dfs-bfs-dijkstra/index.pt.md",
+    "content/post/tree-graph-data-structures-search-dfs-bfs-dijkstra/index.ru.md",
+    "content/post/tree-graph-data-structures-search-dfs-bfs-dijkstra/index.zh-cn.md",
+    "content/post/tree-graph-data-structures-search-dfs-bfs-dijkstra/index.zh-tw.md"
+  ],
+  "translationsRead": [
+    "content/post/tree-graph-data-structures-search-dfs-bfs-dijkstra/index.en.md",
+    "content/post/tree-graph-data-structures-search-dfs-bfs-dijkstra/index.ar.md",
+    "content/post/tree-graph-data-structures-search-dfs-bfs-dijkstra/index.de.md",
+    "content/post/tree-graph-data-structures-search-dfs-bfs-dijkstra/index.es.md",
+    "content/post/tree-graph-data-structures-search-dfs-bfs-dijkstra/index.fr.md",
+    "content/post/tree-graph-data-structures-search-dfs-bfs-dijkstra/index.hi.md",
+    "content/post/tree-graph-data-structures-search-dfs-bfs-dijkstra/index.id.md",
+    "content/post/tree-graph-data-structures-search-dfs-bfs-dijkstra/index.ko.md",
+    "content/post/tree-graph-data-structures-search-dfs-bfs-dijkstra/index.pt.md",
+    "content/post/tree-graph-data-structures-search-dfs-bfs-dijkstra/index.ru.md",
+    "content/post/tree-graph-data-structures-search-dfs-bfs-dijkstra/index.zh-cn.md",
+    "content/post/tree-graph-data-structures-search-dfs-bfs-dijkstra/index.zh-tw.md"
+  ],
+  "translationsReviewed": [
+    "content/post/tree-graph-data-structures-search-dfs-bfs-dijkstra/index.en.md",
+    "content/post/tree-graph-data-structures-search-dfs-bfs-dijkstra/index.ar.md",
+    "content/post/tree-graph-data-structures-search-dfs-bfs-dijkstra/index.de.md",
+    "content/post/tree-graph-data-structures-search-dfs-bfs-dijkstra/index.es.md",
+    "content/post/tree-graph-data-structures-search-dfs-bfs-dijkstra/index.fr.md",
+    "content/post/tree-graph-data-structures-search-dfs-bfs-dijkstra/index.hi.md",
+    "content/post/tree-graph-data-structures-search-dfs-bfs-dijkstra/index.id.md",
+    "content/post/tree-graph-data-structures-search-dfs-bfs-dijkstra/index.ko.md",
+    "content/post/tree-graph-data-structures-search-dfs-bfs-dijkstra/index.pt.md",
+    "content/post/tree-graph-data-structures-search-dfs-bfs-dijkstra/index.ru.md",
+    "content/post/tree-graph-data-structures-search-dfs-bfs-dijkstra/index.zh-cn.md",
+    "content/post/tree-graph-data-structures-search-dfs-bfs-dijkstra/index.zh-tw.md"
+  ],
+  "reviewedTranslationCount": 12,
+  "remaining": [],
+  "reviewEvidence": "docs/translation-review/post/tree-graph-data-structures-search-dfs-bfs-dijkstra/review.json",
+  "partialWork": {
+    "scopeNote": "The Japanese source and all 12 available translations were read in full, compared, corrected where verified issues were found, and recorded against exact normalized hashes.",
+    "findings": "Removed repeated filler and duplicate Dijkstra sections, restored missing comparisons/conclusions, corrected tree/graph and traversal caveats, clarified Dijkstra mathematics and complexity, hardened and synchronized code, and added Python standard-library references.",
+    "renderCheck": "Production build, publication, and post-publication verification remain outstanding."
+  },
+  "buildEvidence": "docs/translation-review/post/tree-graph-data-structures-search-dfs-bfs-dijkstra/render-2026-12-16.json"
+}

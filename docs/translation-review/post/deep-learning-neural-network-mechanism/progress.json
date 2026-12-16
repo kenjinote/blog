@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "article": "post/deep-learning-neural-network-mechanism",
+  "source": "post/deep-learning-neural-network-mechanism/index.md",
+  "sourceHash": "8e084d1e5970812e8bee9e69d69376c9653366e20b28166ee39ce3aeb4e0bb40",
+  "status": "full_scope_ai_review_integrated_unpublished",
+  "reviewedAt": "2026-12-02",
+  "reviewer": "Codex (AI)",
+  "translationsReviewed": [
+    "post/deep-learning-neural-network-mechanism/index.en.md",
+    "post/deep-learning-neural-network-mechanism/index.zh-cn.md",
+    "post/deep-learning-neural-network-mechanism/index.es.md",
+    "post/deep-learning-neural-network-mechanism/index.ko.md",
+    "post/deep-learning-neural-network-mechanism/index.pt.md",
+    "post/deep-learning-neural-network-mechanism/index.zh-tw.md",
+    "post/deep-learning-neural-network-mechanism/index.hi.md",
+    "post/deep-learning-neural-network-mechanism/index.fr.md",
+    "post/deep-learning-neural-network-mechanism/index.de.md",
+    "post/deep-learning-neural-network-mechanism/index.ar.md",
+    "post/deep-learning-neural-network-mechanism/index.ru.md",
+    "post/deep-learning-neural-network-mechanism/index.id.md"
+  ],
+  "scope": [
+    "Full source/translation meaning comparison",
+    "Terminology",
+    "Mathematical claims and ReLU expression",
+    "Mermaid diagram; no executable code present",
+    "Nine bibliography targets and generated links",
+    "Hugo output for 13 available locales",
+    "Browser display for Japanese and Arabic"
+  ],
+  "evidence": "docs/translation-review/post/deep-learning-neural-network-mechanism/review.json",
+  "remaining": [
+    "Independent native-speaker review",
+    "Live availability check for external links",
+    "Publication and post-publication verification",
+    "All other article bundles; Thai translation is absent for this bundle"
+  ],
+  "translationHashes": {
+    "en": "b63c0a8a64580c7843f930341ef29895d0bd73467dea1371dc9a81b1c8e1eb2c",
+    "zh-cn": "d06dd83c44f1fa708d5ca5192c6ba3ed76aa829158d862b5a0595b399535aea1",
+    "es": "a776ad937cdd837227852b72c43027f26de7c11c164796343a1829bcff6790c0",
+    "ko": "3dddb2b361e42e7b2a230ffc1fcd4be446f434c837e582e0e29931c9c22d528c",
+    "pt": "e22263af3f2dc71e56af728c859e4069f6529dffc1e1db42c652dd70e419abde",
+    "zh-tw": "d51246cb6b70b77ade09563ba9ca23c1e12120bc1fe47f8ff016afe0ed5d625b",
+    "hi": "c336f14ca8ee92431808583645e0a41964ffaf2639ae133f48507cb2a69450b4",
+    "fr": "2af808ce2039457cfd0c6875be79ce2c4b047ae42cf70bdf8a2f48657ec992b9",
+    "de": "bd336dbc3524c29701efb608a71477b82d572b9569dc7d29d5d86e57eec903de",
+    "ar": "6056c71af9d12bad5a2f17bfb70b4b56286eaa376277d5fa1acfb19c0f4fdf9c",
+    "ru": "20a661c512fb1220395bd74a6459a3b60a7af3c126f0c3c9359d92c2d80d8869",
+    "id": "a53096783cbc49bfe1a8195e2d998173cddfdc97934cb766dba8a9e9d16c268f"
+  },
+  "updatedAt": "2026-12-16",
+  "buildEvidence": "docs/translation-review/post/deep-learning-neural-network-mechanism/render-2026-12-16.json"
+}

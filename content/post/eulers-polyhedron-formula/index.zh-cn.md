@@ -11,6 +11,7 @@ tags:
   - "几何学"
   - "欧拉"
   - "多面体"
+lastmod: "2026-12-13"
 ---
 
 ## 引言：数学中最美的定理之一
@@ -20,6 +21,8 @@ tags:
 这个公式非常简单：
 
 $$V - E + F = 2$$
+
+对于与球面同胚的连通闭曲面上的有限多面体剖分（特别是凸多面体），有 $V-E+F=2$。
 
 在这里，每个字母代表多面体的一个元素：
 - **$V$** (Vertices)：顶点的数量
@@ -46,7 +49,7 @@ $$V - E + F = 2$$
 
 ## 欧拉公式的直观证明
 
-为什么结果总是 **$2$** 呢？让我们来看看法国数学家[奥古斯丁-路易·柯西](https://kenji.blog/zh-cn/p/cauchy/)（[Augustin-Louis Cauchy](https://kenji.blog/zh-cn/p/cauchy/)）在1811年提出的直观证明。这个证明采用了一种突破性的方法，将三维立体转换为“二维平面上的图”。
+为什么结果总是 **$2$** 呢？让我们看看法国数学家[奥古斯丁-路易·柯西](https://kenji.blog/zh-cn/p/cauchy/)的直观证明。柯西于1811年2月宣读了该证明，论文于1813年发表。证明将三维立体转化为平面图。
 
 ### 步骤1：将立体压平到平面上
 
@@ -90,16 +93,7 @@ flowchart TD
 
 ## 笛卡尔的秘密手稿：另一个发现的故事
 
-其实，在欧拉发表这个定理的大约一个世纪前，法国哲学家兼数学家[勒内·笛卡尔](https://kenji.blog/zh-cn/p/descartes/)（[René Descartes](https://kenji.blog/zh-cn/p/descartes/)）就已经得出了本质上相同的定理。
-笛卡尔关注的是多面体顶点处的“角亏”概念。
-汇聚在单一顶点处的所有面的角度总和，在平面上是 $360^\circ$，但在立体的顶点上总是小于 $360^\circ$。与 $360^\circ$ 相比所缺少的这一部分被称为“角亏”。
-
-笛卡尔发现了一个惊人的定理：“如果将所有顶点的角亏加起来，任何多面体的总和永远是 $720^\circ$。”
-用数学公式表示如下：
-
-$$ \sum (\text{角亏}) = 720^\circ $$
-
-这个定理在数学上与欧拉公式 $V - E + F = 2$ 是完全等价的。然而，笛卡尔从未公开发表这一发现，而是将其隐藏在一份加密的手稿中。他去世后，这份手稿被莱布尼茨破译，但并未被广泛知晓。因此，这一伟大的性质后来由欧拉重新发现，并以“欧拉公式”之名载入史册。
+笛卡尔在约1623年写成的未刊手稿《Progymnasmata de solidorum elementis》中讨论了角亏。1676年，莱布尼茨从当时由克洛德·克莱尔瑟利耶保管的手稿中抄录了部分内容。该著作当时未出版；这份抄本后来在莱布尼茨的遗稿中被重新发现，并于1860年出版。对于凸多面体，角亏总和为 $720^\circ$，这与 $V-E+F=2$ 等价。这是重要的先行成果，但称手稿经过加密或莱布尼茨曾将其破译并不准确。
 
 ## 拓扑学的诞生：“橡皮带几何学”
 
@@ -114,6 +108,8 @@ $$ \sum (\text{角亏}) = 720^\circ $$
 事实上，随着洞的数量（亏格：$g$）增加，这个值也会随之改变。
 
 一般的公式被扩展为如下形式：
+
+对于亏格为 $g$ 的连通、闭、可定向曲面，欧拉示性数为 $2-2g$。
 
 $$V - E + F = 2 - 2g$$
 
@@ -140,6 +136,8 @@ flowchart LR
 
 $$ \chi = k_0 - k_1 + k_2 - k_3 + \dots + (-1)^n k_n $$
 
+对于有限胞腔复形，欧拉–庞加莱公式是胞腔数的交错和，也等于贝蒂数的交错和。
+
 这里，$k_i$ 代表 $i$ 维元素的数量。
 庞加莱证明了这个 $\chi$ 与被称为“贝蒂数（Betti numbers）”的拓扑不变量密切相关。
 直观地说，贝蒂数 $b_i$ 代表了“ $i$ 维洞的数量”。
@@ -153,7 +151,7 @@ $$ \chi = b_0 - b_1 + b_2 - b_3 + \dots $$
 始于 $V - E + F = 2$ 这一简单公式的拓扑学概念，如今已超越了数学的范畴，被广泛应用于各种科学领域。
 
 ### 1. 富勒烯（ $C_{60}$ ）与化学
-“富勒烯”是一种碳原子结合成足球形状的分子。化学家们利用欧拉定理，在理论上证明了“如果没有12个五边形，就不可能制造出闭合的球状分子”这一事实。
+对于经典富勒烯笼状结构，若其面仅由五边形和六边形组成且每个顶点连接三条边，则由欧拉公式可得五边形恰有12个。
 
 ### 2. 网络理论与图论
 现代社会充满了各种“网络”，如互联网路由和交通网络设计。欧拉公式是判断这些网络能否在平面上不交叉地绘制出来的基础。同时，它在“[四色定理](https://kenji.blog/zh-cn/p/four-color-theorem/)”的证明中也是不可或缺的。
@@ -168,3 +166,10 @@ $$ \chi = b_0 - b_1 + b_2 - b_3 + \dots $$
 这个连小学生都会算的加减法公式，从柏拉图立体出发，连接了咖啡杯与甜甜圈，并最终触及了最前沿的数据科学。这一事实，正是数学这门学科最大的魅力所在。
 
 无论我们日常所见物体的形状如何改变，总存在着某种绝不改变的“本质”。[欧拉多面体定理](https://kenji.blog/zh-cn/p/eulers-polyhedron-formula/)，跨越了300多年的时光，正向我们诉说着这样美丽的真理。
+
+## 参考资料
+
+- [Cauchy, *Recherches sur les polyèdres* (English translation; read in 1811, published in 1813)](https://www.steelpillow.com/polyhedra/StelFacet/Cauchy1813EngTrans.pdf)
+- [Stanford Encyclopedia of Philosophy, “Descartes’ Mathematics”](https://plato.stanford.edu/archives/fall2022/entries/descartes-mathematics/) and [Bibliothèque nationale de France manuscript record](https://catalogue.bnf.fr/ark:/12148/cb12067962d)
+- [Allen Hatcher, *Algebraic Topology*](https://fanye.scholars.harvard.edu/sites/g/files/omnuum10216/files/fanye/files/algebraic_topology_by_allen_hatcher.pdf)
+- [Max Planck Institute, Euler’s formula and fullerenes](https://www2.fkf.mpg.de/andersen/fullerene/euler.html)

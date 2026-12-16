@@ -1,0 +1,495 @@
+{
+  "version": 1,
+  "article": "post/event-driven-architecture-message-queue-kafka-rabbitmq",
+  "reviewer": "Codex (AI)",
+  "reviewedAt": "2026-12-13",
+  "source": "post/event-driven-architecture-message-queue-kafka-rabbitmq/index.md",
+  "sourceHash": "c2f89251ed031759baf97c1e83bf282281cf6556b39cc16de124f94a7e22f45f",
+  "translations": [
+    "en",
+    "ar",
+    "de",
+    "es",
+    "fr",
+    "hi",
+    "id",
+    "ko",
+    "pt",
+    "ru",
+    "zh-cn",
+    "zh-tw"
+  ],
+  "reviews": {
+    "post/event-driven-architecture-message-queue-kafka-rabbitmq/index.en.md": {
+      "source": "post/event-driven-architecture-message-queue-kafka-rabbitmq/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "c2f89251ed031759baf97c1e83bf282281cf6556b39cc16de124f94a7e22f45f",
+      "translationHash": "1036131e7852a4573cd40f35acacc707c4ca0f2c90f3f695d4f17cf4b9262e7e",
+      "reviewKind": "ai",
+      "summary": "Read and compared the full en edition with the Japanese source. Corrected language-specific issues in technical meaning, overbroad claims, repeated text, and explanatory accuracy; checked terminology, all code examples, and localized internal links.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete article and compared the shared concepts with the Japanese source: asynchronous messaging and buffering limits, Event Sourcing, RabbitMQ routing/manual ACK/redelivery, Kafka partitions/offsets/retention/replay, comparison and use cases, code, Saga compensation, Outbox/idempotency, DLQ, tracing, and conclusions. Corrected verified overstatements and malformed or duplicated passages."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized use of publisher/consumer, broker/queue, exchange, topic/partition/offset, ACK, retention, replay, Saga/orchestration/choreography, Outbox, idempotency, DLQ, and trace context against the Japanese terminology and technical meaning."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no equations, mathematical derivations, or calculated examples."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all four JavaScript examples with the Japanese source for operation flow and error-sensitive behavior: publisher-confirm channel and wait, RabbitMQ manual ACK and consumer-cancellation null guard, Kafka producer/consumer flow, and clean publisher shutdown. Also read the two supplemental Mermaid diagrams in translated editions. Snippets were inspected statically, not executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the Japanese source links and all 38 localized internal post links against the corresponding content paths; all destinations exist. Translation links are localized to their language when an edition exists."
+        }
+      },
+      "limitations": [
+        "AI-only review; no native-language editor or RabbitMQ/Kafka domain specialist independently confirmed idiom or interpretation.",
+        "Code snippets were statically inspected but not run against live brokers; delivery and durability behavior still depends on deployment configuration and versions.",
+        "The translated editions retain an expanded section hierarchy and some supplemental explanatory material compared with the compact Japanese source. The review checked the full article and material concepts rather than requiring paragraph-for-paragraph structure.",
+        "Internal link targets were checked in the repository; external destinations and live published pages were not checked in this review record.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/event-driven-architecture-message-queue-kafka-rabbitmq/index.ar.md": {
+      "source": "post/event-driven-architecture-message-queue-kafka-rabbitmq/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "c2f89251ed031759baf97c1e83bf282281cf6556b39cc16de124f94a7e22f45f",
+      "translationHash": "a0e3ec46fafd6558409388455b6d4a98307965c93861810d783cfa1e64d72d34",
+      "reviewKind": "ai",
+      "summary": "Read and compared the full ar edition with the Japanese source. Corrected language-specific issues in technical meaning, overbroad claims, repeated text, and explanatory accuracy; checked terminology, all code examples, and localized internal links.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete article and compared the shared concepts with the Japanese source: asynchronous messaging and buffering limits, Event Sourcing, RabbitMQ routing/manual ACK/redelivery, Kafka partitions/offsets/retention/replay, comparison and use cases, code, Saga compensation, Outbox/idempotency, DLQ, tracing, and conclusions. Corrected verified overstatements and malformed or duplicated passages."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized use of publisher/consumer, broker/queue, exchange, topic/partition/offset, ACK, retention, replay, Saga/orchestration/choreography, Outbox, idempotency, DLQ, and trace context against the Japanese terminology and technical meaning."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no equations, mathematical derivations, or calculated examples."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all four JavaScript examples with the Japanese source for operation flow and error-sensitive behavior: publisher-confirm channel and wait, RabbitMQ manual ACK and consumer-cancellation null guard, Kafka producer/consumer flow, and clean publisher shutdown. Also read the two supplemental Mermaid diagrams in translated editions. Snippets were inspected statically, not executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the Japanese source links and all 38 localized internal post links against the corresponding content paths; all destinations exist. Translation links are localized to their language when an edition exists."
+        }
+      },
+      "limitations": [
+        "AI-only review; no native-language editor or RabbitMQ/Kafka domain specialist independently confirmed idiom or interpretation.",
+        "Code snippets were statically inspected but not run against live brokers; delivery and durability behavior still depends on deployment configuration and versions.",
+        "The translated editions retain an expanded section hierarchy and some supplemental explanatory material compared with the compact Japanese source. The review checked the full article and material concepts rather than requiring paragraph-for-paragraph structure.",
+        "Internal link targets were checked in the repository; external destinations and live published pages were not checked in this review record.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/event-driven-architecture-message-queue-kafka-rabbitmq/index.de.md": {
+      "source": "post/event-driven-architecture-message-queue-kafka-rabbitmq/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "c2f89251ed031759baf97c1e83bf282281cf6556b39cc16de124f94a7e22f45f",
+      "translationHash": "15c3c08250052eccd2ac9ef270dbf221f8273a93a8e342f898392a9c02440abb",
+      "reviewKind": "ai",
+      "summary": "Read and compared the full de edition with the Japanese source. Corrected language-specific issues in technical meaning, overbroad claims, repeated text, and explanatory accuracy; checked terminology, all code examples, and localized internal links.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete article and compared the shared concepts with the Japanese source: asynchronous messaging and buffering limits, Event Sourcing, RabbitMQ routing/manual ACK/redelivery, Kafka partitions/offsets/retention/replay, comparison and use cases, code, Saga compensation, Outbox/idempotency, DLQ, tracing, and conclusions. Corrected verified overstatements and malformed or duplicated passages."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized use of publisher/consumer, broker/queue, exchange, topic/partition/offset, ACK, retention, replay, Saga/orchestration/choreography, Outbox, idempotency, DLQ, and trace context against the Japanese terminology and technical meaning."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no equations, mathematical derivations, or calculated examples."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all four JavaScript examples with the Japanese source for operation flow and error-sensitive behavior: publisher-confirm channel and wait, RabbitMQ manual ACK and consumer-cancellation null guard, Kafka producer/consumer flow, and clean publisher shutdown. Also read the two supplemental Mermaid diagrams in translated editions. Snippets were inspected statically, not executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the Japanese source links and all 38 localized internal post links against the corresponding content paths; all destinations exist. Translation links are localized to their language when an edition exists."
+        }
+      },
+      "limitations": [
+        "AI-only review; no native-language editor or RabbitMQ/Kafka domain specialist independently confirmed idiom or interpretation.",
+        "Code snippets were statically inspected but not run against live brokers; delivery and durability behavior still depends on deployment configuration and versions.",
+        "The translated editions retain an expanded section hierarchy and some supplemental explanatory material compared with the compact Japanese source. The review checked the full article and material concepts rather than requiring paragraph-for-paragraph structure.",
+        "Internal link targets were checked in the repository; external destinations and live published pages were not checked in this review record.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/event-driven-architecture-message-queue-kafka-rabbitmq/index.es.md": {
+      "source": "post/event-driven-architecture-message-queue-kafka-rabbitmq/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "c2f89251ed031759baf97c1e83bf282281cf6556b39cc16de124f94a7e22f45f",
+      "translationHash": "0ed61f1b57f74100eb641bf4042c9bcabb18d5c9edaa9cb88c73cf7dce77354e",
+      "reviewKind": "ai",
+      "summary": "Read and compared the full es edition with the Japanese source. Corrected language-specific issues in technical meaning, overbroad claims, repeated text, and explanatory accuracy; checked terminology, all code examples, and localized internal links.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete article and compared the shared concepts with the Japanese source: asynchronous messaging and buffering limits, Event Sourcing, RabbitMQ routing/manual ACK/redelivery, Kafka partitions/offsets/retention/replay, comparison and use cases, code, Saga compensation, Outbox/idempotency, DLQ, tracing, and conclusions. Corrected verified overstatements and malformed or duplicated passages."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized use of publisher/consumer, broker/queue, exchange, topic/partition/offset, ACK, retention, replay, Saga/orchestration/choreography, Outbox, idempotency, DLQ, and trace context against the Japanese terminology and technical meaning."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no equations, mathematical derivations, or calculated examples."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all four JavaScript examples with the Japanese source for operation flow and error-sensitive behavior: publisher-confirm channel and wait, RabbitMQ manual ACK and consumer-cancellation null guard, Kafka producer/consumer flow, and clean publisher shutdown. Also read the two supplemental Mermaid diagrams in translated editions. Snippets were inspected statically, not executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the Japanese source links and all 38 localized internal post links against the corresponding content paths; all destinations exist. Translation links are localized to their language when an edition exists."
+        }
+      },
+      "limitations": [
+        "AI-only review; no native-language editor or RabbitMQ/Kafka domain specialist independently confirmed idiom or interpretation.",
+        "Code snippets were statically inspected but not run against live brokers; delivery and durability behavior still depends on deployment configuration and versions.",
+        "The translated editions retain an expanded section hierarchy and some supplemental explanatory material compared with the compact Japanese source. The review checked the full article and material concepts rather than requiring paragraph-for-paragraph structure.",
+        "Internal link targets were checked in the repository; external destinations and live published pages were not checked in this review record.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/event-driven-architecture-message-queue-kafka-rabbitmq/index.fr.md": {
+      "source": "post/event-driven-architecture-message-queue-kafka-rabbitmq/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "c2f89251ed031759baf97c1e83bf282281cf6556b39cc16de124f94a7e22f45f",
+      "translationHash": "585621fe0fd11e00ee9d7c8d6beaac81b6324842568af4abe46274d260177bb7",
+      "reviewKind": "ai",
+      "summary": "Read and compared the full fr edition with the Japanese source. Corrected language-specific issues in technical meaning, overbroad claims, repeated text, and explanatory accuracy; checked terminology, all code examples, and localized internal links.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete article and compared the shared concepts with the Japanese source: asynchronous messaging and buffering limits, Event Sourcing, RabbitMQ routing/manual ACK/redelivery, Kafka partitions/offsets/retention/replay, comparison and use cases, code, Saga compensation, Outbox/idempotency, DLQ, tracing, and conclusions. Corrected verified overstatements and malformed or duplicated passages."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized use of publisher/consumer, broker/queue, exchange, topic/partition/offset, ACK, retention, replay, Saga/orchestration/choreography, Outbox, idempotency, DLQ, and trace context against the Japanese terminology and technical meaning."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no equations, mathematical derivations, or calculated examples."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all four JavaScript examples with the Japanese source for operation flow and error-sensitive behavior: publisher-confirm channel and wait, RabbitMQ manual ACK and consumer-cancellation null guard, Kafka producer/consumer flow, and clean publisher shutdown. Also read the two supplemental Mermaid diagrams in translated editions. Snippets were inspected statically, not executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the Japanese source links and all 38 localized internal post links against the corresponding content paths; all destinations exist. Translation links are localized to their language when an edition exists."
+        }
+      },
+      "limitations": [
+        "AI-only review; no native-language editor or RabbitMQ/Kafka domain specialist independently confirmed idiom or interpretation.",
+        "Code snippets were statically inspected but not run against live brokers; delivery and durability behavior still depends on deployment configuration and versions.",
+        "The translated editions retain an expanded section hierarchy and some supplemental explanatory material compared with the compact Japanese source. The review checked the full article and material concepts rather than requiring paragraph-for-paragraph structure.",
+        "Internal link targets were checked in the repository; external destinations and live published pages were not checked in this review record.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/event-driven-architecture-message-queue-kafka-rabbitmq/index.hi.md": {
+      "source": "post/event-driven-architecture-message-queue-kafka-rabbitmq/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "c2f89251ed031759baf97c1e83bf282281cf6556b39cc16de124f94a7e22f45f",
+      "translationHash": "96d5aaf43f50f605e888bf832e6c6cb2047a69f54d07dc071a9c07746a284af8",
+      "reviewKind": "ai",
+      "summary": "Read and compared the full hi edition with the Japanese source. Corrected language-specific issues in technical meaning, overbroad claims, repeated text, and explanatory accuracy; checked terminology, all code examples, and localized internal links.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete article and compared the shared concepts with the Japanese source: asynchronous messaging and buffering limits, Event Sourcing, RabbitMQ routing/manual ACK/redelivery, Kafka partitions/offsets/retention/replay, comparison and use cases, code, Saga compensation, Outbox/idempotency, DLQ, tracing, and conclusions. Corrected verified overstatements and malformed or duplicated passages."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized use of publisher/consumer, broker/queue, exchange, topic/partition/offset, ACK, retention, replay, Saga/orchestration/choreography, Outbox, idempotency, DLQ, and trace context against the Japanese terminology and technical meaning."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no equations, mathematical derivations, or calculated examples."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all four JavaScript examples with the Japanese source for operation flow and error-sensitive behavior: publisher-confirm channel and wait, RabbitMQ manual ACK and consumer-cancellation null guard, Kafka producer/consumer flow, and clean publisher shutdown. Also read the two supplemental Mermaid diagrams in translated editions. Snippets were inspected statically, not executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the Japanese source links and all 38 localized internal post links against the corresponding content paths; all destinations exist. Translation links are localized to their language when an edition exists."
+        }
+      },
+      "limitations": [
+        "AI-only review; no native-language editor or RabbitMQ/Kafka domain specialist independently confirmed idiom or interpretation.",
+        "Code snippets were statically inspected but not run against live brokers; delivery and durability behavior still depends on deployment configuration and versions.",
+        "The translated editions retain an expanded section hierarchy and some supplemental explanatory material compared with the compact Japanese source. The review checked the full article and material concepts rather than requiring paragraph-for-paragraph structure.",
+        "Internal link targets were checked in the repository; external destinations and live published pages were not checked in this review record.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/event-driven-architecture-message-queue-kafka-rabbitmq/index.id.md": {
+      "source": "post/event-driven-architecture-message-queue-kafka-rabbitmq/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "c2f89251ed031759baf97c1e83bf282281cf6556b39cc16de124f94a7e22f45f",
+      "translationHash": "5b2966623f904ee3bd7fac0c69952f8dedf5ca007e909e22575d0e5ccc7f8515",
+      "reviewKind": "ai",
+      "summary": "Read and compared the full id edition with the Japanese source. Corrected language-specific issues in technical meaning, overbroad claims, repeated text, and explanatory accuracy; checked terminology, all code examples, and localized internal links.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete article and compared the shared concepts with the Japanese source: asynchronous messaging and buffering limits, Event Sourcing, RabbitMQ routing/manual ACK/redelivery, Kafka partitions/offsets/retention/replay, comparison and use cases, code, Saga compensation, Outbox/idempotency, DLQ, tracing, and conclusions. Corrected verified overstatements and malformed or duplicated passages."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized use of publisher/consumer, broker/queue, exchange, topic/partition/offset, ACK, retention, replay, Saga/orchestration/choreography, Outbox, idempotency, DLQ, and trace context against the Japanese terminology and technical meaning."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no equations, mathematical derivations, or calculated examples."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all four JavaScript examples with the Japanese source for operation flow and error-sensitive behavior: publisher-confirm channel and wait, RabbitMQ manual ACK and consumer-cancellation null guard, Kafka producer/consumer flow, and clean publisher shutdown. Also read the two supplemental Mermaid diagrams in translated editions. Snippets were inspected statically, not executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the Japanese source links and all 38 localized internal post links against the corresponding content paths; all destinations exist. Translation links are localized to their language when an edition exists."
+        }
+      },
+      "limitations": [
+        "AI-only review; no native-language editor or RabbitMQ/Kafka domain specialist independently confirmed idiom or interpretation.",
+        "Code snippets were statically inspected but not run against live brokers; delivery and durability behavior still depends on deployment configuration and versions.",
+        "The translated editions retain an expanded section hierarchy and some supplemental explanatory material compared with the compact Japanese source. The review checked the full article and material concepts rather than requiring paragraph-for-paragraph structure.",
+        "Internal link targets were checked in the repository; external destinations and live published pages were not checked in this review record.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/event-driven-architecture-message-queue-kafka-rabbitmq/index.ko.md": {
+      "source": "post/event-driven-architecture-message-queue-kafka-rabbitmq/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "c2f89251ed031759baf97c1e83bf282281cf6556b39cc16de124f94a7e22f45f",
+      "translationHash": "f353cb7b3a468982d7fa2cf027e8ac5da1c7ce6326dac114a63ac7d349fe7482",
+      "reviewKind": "ai",
+      "summary": "Read and compared the full ko edition with the Japanese source. Corrected language-specific issues in technical meaning, overbroad claims, repeated text, and explanatory accuracy; checked terminology, all code examples, and localized internal links.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete article and compared the shared concepts with the Japanese source: asynchronous messaging and buffering limits, Event Sourcing, RabbitMQ routing/manual ACK/redelivery, Kafka partitions/offsets/retention/replay, comparison and use cases, code, Saga compensation, Outbox/idempotency, DLQ, tracing, and conclusions. Corrected verified overstatements and malformed or duplicated passages."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized use of publisher/consumer, broker/queue, exchange, topic/partition/offset, ACK, retention, replay, Saga/orchestration/choreography, Outbox, idempotency, DLQ, and trace context against the Japanese terminology and technical meaning."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no equations, mathematical derivations, or calculated examples."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all four JavaScript examples with the Japanese source for operation flow and error-sensitive behavior: publisher-confirm channel and wait, RabbitMQ manual ACK and consumer-cancellation null guard, Kafka producer/consumer flow, and clean publisher shutdown. Also read the two supplemental Mermaid diagrams in translated editions. Snippets were inspected statically, not executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the Japanese source links and all 38 localized internal post links against the corresponding content paths; all destinations exist. Translation links are localized to their language when an edition exists."
+        }
+      },
+      "limitations": [
+        "AI-only review; no native-language editor or RabbitMQ/Kafka domain specialist independently confirmed idiom or interpretation.",
+        "Code snippets were statically inspected but not run against live brokers; delivery and durability behavior still depends on deployment configuration and versions.",
+        "The translated editions retain an expanded section hierarchy and some supplemental explanatory material compared with the compact Japanese source. The review checked the full article and material concepts rather than requiring paragraph-for-paragraph structure.",
+        "Internal link targets were checked in the repository; external destinations and live published pages were not checked in this review record.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/event-driven-architecture-message-queue-kafka-rabbitmq/index.pt.md": {
+      "source": "post/event-driven-architecture-message-queue-kafka-rabbitmq/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "c2f89251ed031759baf97c1e83bf282281cf6556b39cc16de124f94a7e22f45f",
+      "translationHash": "c80fca13bca72be9d53d907eb8bf2e4190c352710b3e8a08f94d34c4c051b958",
+      "reviewKind": "ai",
+      "summary": "Read and compared the full pt edition with the Japanese source. Corrected language-specific issues in technical meaning, overbroad claims, repeated text, and explanatory accuracy; checked terminology, all code examples, and localized internal links.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete article and compared the shared concepts with the Japanese source: asynchronous messaging and buffering limits, Event Sourcing, RabbitMQ routing/manual ACK/redelivery, Kafka partitions/offsets/retention/replay, comparison and use cases, code, Saga compensation, Outbox/idempotency, DLQ, tracing, and conclusions. Corrected verified overstatements and malformed or duplicated passages."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized use of publisher/consumer, broker/queue, exchange, topic/partition/offset, ACK, retention, replay, Saga/orchestration/choreography, Outbox, idempotency, DLQ, and trace context against the Japanese terminology and technical meaning."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no equations, mathematical derivations, or calculated examples."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all four JavaScript examples with the Japanese source for operation flow and error-sensitive behavior: publisher-confirm channel and wait, RabbitMQ manual ACK and consumer-cancellation null guard, Kafka producer/consumer flow, and clean publisher shutdown. Also read the two supplemental Mermaid diagrams in translated editions. Snippets were inspected statically, not executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the Japanese source links and all 38 localized internal post links against the corresponding content paths; all destinations exist. Translation links are localized to their language when an edition exists."
+        }
+      },
+      "limitations": [
+        "AI-only review; no native-language editor or RabbitMQ/Kafka domain specialist independently confirmed idiom or interpretation.",
+        "Code snippets were statically inspected but not run against live brokers; delivery and durability behavior still depends on deployment configuration and versions.",
+        "The translated editions retain an expanded section hierarchy and some supplemental explanatory material compared with the compact Japanese source. The review checked the full article and material concepts rather than requiring paragraph-for-paragraph structure.",
+        "Internal link targets were checked in the repository; external destinations and live published pages were not checked in this review record.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/event-driven-architecture-message-queue-kafka-rabbitmq/index.ru.md": {
+      "source": "post/event-driven-architecture-message-queue-kafka-rabbitmq/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "c2f89251ed031759baf97c1e83bf282281cf6556b39cc16de124f94a7e22f45f",
+      "translationHash": "f183c094843c44f36d0fdbc64bfd056107ca24d04adc3a87d853ed3ebb3ac6e7",
+      "reviewKind": "ai",
+      "summary": "Read and compared the full ru edition with the Japanese source. Corrected language-specific issues in technical meaning, overbroad claims, repeated text, and explanatory accuracy; checked terminology, all code examples, and localized internal links.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete article and compared the shared concepts with the Japanese source: asynchronous messaging and buffering limits, Event Sourcing, RabbitMQ routing/manual ACK/redelivery, Kafka partitions/offsets/retention/replay, comparison and use cases, code, Saga compensation, Outbox/idempotency, DLQ, tracing, and conclusions. Corrected verified overstatements and malformed or duplicated passages."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized use of publisher/consumer, broker/queue, exchange, topic/partition/offset, ACK, retention, replay, Saga/orchestration/choreography, Outbox, idempotency, DLQ, and trace context against the Japanese terminology and technical meaning."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no equations, mathematical derivations, or calculated examples."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all four JavaScript examples with the Japanese source for operation flow and error-sensitive behavior: publisher-confirm channel and wait, RabbitMQ manual ACK and consumer-cancellation null guard, Kafka producer/consumer flow, and clean publisher shutdown. Also read the two supplemental Mermaid diagrams in translated editions. Snippets were inspected statically, not executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the Japanese source links and all 38 localized internal post links against the corresponding content paths; all destinations exist. Translation links are localized to their language when an edition exists."
+        }
+      },
+      "limitations": [
+        "AI-only review; no native-language editor or RabbitMQ/Kafka domain specialist independently confirmed idiom or interpretation.",
+        "Code snippets were statically inspected but not run against live brokers; delivery and durability behavior still depends on deployment configuration and versions.",
+        "The translated editions retain an expanded section hierarchy and some supplemental explanatory material compared with the compact Japanese source. The review checked the full article and material concepts rather than requiring paragraph-for-paragraph structure.",
+        "Internal link targets were checked in the repository; external destinations and live published pages were not checked in this review record.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/event-driven-architecture-message-queue-kafka-rabbitmq/index.zh-cn.md": {
+      "source": "post/event-driven-architecture-message-queue-kafka-rabbitmq/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "c2f89251ed031759baf97c1e83bf282281cf6556b39cc16de124f94a7e22f45f",
+      "translationHash": "b0c59d44b2f275ba5e255c03c8bee1cc40f26f3d70edbd91997318dbd45d4e1e",
+      "reviewKind": "ai",
+      "summary": "Read and compared the full zh-cn edition with the Japanese source. Corrected language-specific issues in technical meaning, overbroad claims, repeated text, and explanatory accuracy; checked terminology, all code examples, and localized internal links.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete article and compared the shared concepts with the Japanese source: asynchronous messaging and buffering limits, Event Sourcing, RabbitMQ routing/manual ACK/redelivery, Kafka partitions/offsets/retention/replay, comparison and use cases, code, Saga compensation, Outbox/idempotency, DLQ, tracing, and conclusions. Corrected verified overstatements and malformed or duplicated passages."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized use of publisher/consumer, broker/queue, exchange, topic/partition/offset, ACK, retention, replay, Saga/orchestration/choreography, Outbox, idempotency, DLQ, and trace context against the Japanese terminology and technical meaning."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no equations, mathematical derivations, or calculated examples."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all four JavaScript examples with the Japanese source for operation flow and error-sensitive behavior: publisher-confirm channel and wait, RabbitMQ manual ACK and consumer-cancellation null guard, Kafka producer/consumer flow, and clean publisher shutdown. Also read the two supplemental Mermaid diagrams in translated editions. Snippets were inspected statically, not executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the Japanese source links and all 38 localized internal post links against the corresponding content paths; all destinations exist. Translation links are localized to their language when an edition exists."
+        }
+      },
+      "limitations": [
+        "AI-only review; no native-language editor or RabbitMQ/Kafka domain specialist independently confirmed idiom or interpretation.",
+        "Code snippets were statically inspected but not run against live brokers; delivery and durability behavior still depends on deployment configuration and versions.",
+        "The translated editions retain an expanded section hierarchy and some supplemental explanatory material compared with the compact Japanese source. The review checked the full article and material concepts rather than requiring paragraph-for-paragraph structure.",
+        "Internal link targets were checked in the repository; external destinations and live published pages were not checked in this review record.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/event-driven-architecture-message-queue-kafka-rabbitmq/index.zh-tw.md": {
+      "source": "post/event-driven-architecture-message-queue-kafka-rabbitmq/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "c2f89251ed031759baf97c1e83bf282281cf6556b39cc16de124f94a7e22f45f",
+      "translationHash": "79521f531efca54f213c53993d3a623f28877a752abf62c38d966a7afc996d7d",
+      "reviewKind": "ai",
+      "summary": "Read and compared the full zh-tw edition with the Japanese source. Corrected language-specific issues in technical meaning, overbroad claims, repeated text, and explanatory accuracy; checked terminology, all code examples, and localized internal links.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete article and compared the shared concepts with the Japanese source: asynchronous messaging and buffering limits, Event Sourcing, RabbitMQ routing/manual ACK/redelivery, Kafka partitions/offsets/retention/replay, comparison and use cases, code, Saga compensation, Outbox/idempotency, DLQ, tracing, and conclusions. Corrected verified overstatements and malformed or duplicated passages."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized use of publisher/consumer, broker/queue, exchange, topic/partition/offset, ACK, retention, replay, Saga/orchestration/choreography, Outbox, idempotency, DLQ, and trace context against the Japanese terminology and technical meaning."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no equations, mathematical derivations, or calculated examples."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all four JavaScript examples with the Japanese source for operation flow and error-sensitive behavior: publisher-confirm channel and wait, RabbitMQ manual ACK and consumer-cancellation null guard, Kafka producer/consumer flow, and clean publisher shutdown. Also read the two supplemental Mermaid diagrams in translated editions. Snippets were inspected statically, not executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the Japanese source links and all 38 localized internal post links against the corresponding content paths; all destinations exist. Translation links are localized to their language when an edition exists."
+        }
+      },
+      "limitations": [
+        "AI-only review; no native-language editor or RabbitMQ/Kafka domain specialist independently confirmed idiom or interpretation.",
+        "Code snippets were statically inspected but not run against live brokers; delivery and durability behavior still depends on deployment configuration and versions.",
+        "The translated editions retain an expanded section hierarchy and some supplemental explanatory material compared with the compact Japanese source. The review checked the full article and material concepts rather than requiring paragraph-for-paragraph structure.",
+        "Internal link targets were checked in the repository; external destinations and live published pages were not checked in this review record.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    }
+  },
+  "build": {
+    "date": "2026-12-16",
+    "reviewer": "Codex (AI)",
+    "reviewKind": "ai",
+    "command": "hugo --contentDir <temporary content directory containing these five reviewed article bundles> --destination <temporary output> --minify --disableKinds home,section,taxonomy,term,RSS,sitemap,robotsTXT",
+    "hugoVersion": "0.139.0 extended windows/amd64",
+    "result": "success",
+    "generatedLocalizedArticlePages": 13,
+    "staticHtmlChecks": "All pages passed language, canonical, 14 unique hreflang and target, image-alt, duplicate-ID, and replacement-character checks.",
+    "evidence": "docs/translation-review/post/event-driven-architecture-message-queue-kafka-rabbitmq/render-2026-12-16.json",
+    "limitations": [
+      "Build contained five isolated article bundles; not a full production-site build.",
+      "No browser, assistive-technology, deployed-page, or post-publication review was performed."
+    ]
+  }
+}

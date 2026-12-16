@@ -1,98 +1,78 @@
 ---
 title: 'Windows ऐप डेवलपर्स के लिए! MSIX में स्व-प्रमाणपत्र जोड़कर लोकल इंस्टॉल कैसे करें'
-date: "2026-09-24T19:44:38+09:00"
 slug: "msixにस्व-प्रमाणपत्रをつけてइंस्टॉलできるようにする"
 date: 2025-08-30T04:18:04+09:00
+lastmod: "2026-12-15"
 tags: ["msix", "स्व-प्रमाण पत्र", "इंस्टालेशन"]
 draft: false
 image: "img.webp"
 categories: ["it-technology"]
-description: 'MSIX पैकेजों के लिए जो Windows ऐप परीक्षण वितरण के लिए उपयोगी हैं, हम वाणिज्यिक प्रमाणपत्र का उपयोग किए बिना एक स्व-प्रमाणपत्र बनाने और संलग्न करने और PowerShell कमांड के साथ इसे स्थानीय वातावरण में इंस्टॉल करने की विशिष्ट प्रक्रिया को स्पष्ट रूप से समझाते हैं।'
+description: 'स्थानीय विकास और परीक्षण के लिए MSIX पर स्व-हस्ताक्षरित प्रमाणपत्र बनाने, उस पर भरोसा स्थापित करने और हस्ताक्षर करने के PowerShell तथा SignTool चरण।'
 ---
 
 # स्व-हस्ताक्षरित प्रमाण पत्र के साथ msix स्थापित करने की अनुमति देना
 
-Windows पर ऐप्स वितरित करते समय, **MSIX पैकेज** का उपयोग करना सुविधाजनक है क्योंकि यह स्थापना और अद्यतन तंत्र को एकीकृत करता है। हालाँकि, MSIX का प्रतिबंध है कि "हस्ताक्षरित प्रमाण पत्र हमेशा आवश्यक होता है"।
-जब आप किसी कंपनी या व्यक्ति द्वारा विकसित ऐप का परीक्षण वितरण करना चाहते हैं, तो ऐसी स्थितियाँ हो सकती हैं जहाँ "वाणिज्यिक कोड-हस्ताक्षर प्रमाण पत्र खरीदना बहुत बड़ी बात है"।
-
-यही वह जगह है जहाँ एक **स्व-हस्ताक्षरित प्रमाण पत्र (Self-Signed Certificate)** काम आता है। इस लेख में, हम MSIX में एक स्व-हस्ताक्षरित प्रमाण पत्र संलग्न करने और इसे स्थानीय वातावरण में स्थापित करने की अनुमति देने के चरणों का सारांश देंगे।
-
+MSIX पैकेज स्थापित करने के लिए वैध हस्ताक्षर आवश्यक है। विकास और परीक्षण में स्व-हस्ताक्षरित प्रमाणपत्र उपयोग किया जा सकता है, लेकिन उसका Publisher मानिफेस्ट से मेल खाना चाहिए और हर परीक्षण डिवाइस को उस पर भरोसा करना चाहिए। यह सार्वजनिक वितरण के लिए नहीं है।
 ---
 
 ## 1. एक स्व-हस्ताक्षरित प्रमाण पत्र बनाएँ
 
-सबसे पहले, PowerShell को व्यवस्थापक मोड में प्रारंभ करें और निम्न आदेश निष्पादित करें।
+विकास और परीक्षण के लिए प्रमाणपत्र बनाएँ। `CN=MyPublisher` केवल उदाहरण है; इसे `AppxManifest.xml` के `Identity Publisher` एट्रिब्यूट के ठीक उसी मान से बदलें। यह कमांड वर्तमान उपयोगकर्ता के प्रमाणपत्र स्टोर में कोड-साइनिंग प्रमाणपत्र बनाती है। स्व-हस्ताक्षरित प्रमाणपत्र केवल विकास और परीक्षण के लिए हैं।
 
 ```powershell
-// स्व-हस्ताक्षरित प्रमाण पत्र बनाएँ
-New-SelfSignedCertificate -Type CodeSigningCert -Subject "CN=035A9AAC-915B-4CE1-AE39-1A101BED42F5" -CertStoreLocation Cert:\CurrentUser\My -NotAfter (Get-Date).AddYears(10) -KeyUsage DigitalSignature -FriendlyName "kenjinote"
+$cert = New-SelfSignedCertificate -Type Custom -Subject "CN=MyPublisher" `
+  -KeyUsage DigitalSignature `
+  -TextExtension @("2.5.29.37={text}1.3.6.1.5.5.7.3.3", "2.5.29.19={text}") `
+  -CertStoreLocation "Cert:\CurrentUser\My" `
+  -FriendlyName "MyApp Development Signing"
 ```
 
-यहाँ जो बनाया गया है वह "कोड हस्ताक्षर" के लिए एक प्रमाण पत्र है।
+## 2. सार्वजनिक प्रमाणपत्र (.cer) निर्यात करें
 
-* इसे `-FriendlyName` के साथ समझने में आसान नाम देने से बाद में ढूंढना आसान हो जाता है।
-* आप `-NotAfter` के साथ समाप्ति तिथि को समायोजित कर सकते हैं। इस बार, इसे 10 वर्षों के लिए सेट किया गया है।
-
----
-
-## 2. PFX फ़ाइल निर्यात करें
-
-बनाए गए प्रमाण पत्र को PFX प्रारूप में निर्यात करें ताकि इसे `signtool` के साथ उपयोग किया जा सके।
+हस्ताक्षर प्रमाणपत्र के सार्वजनिक भाग को `.cer` फ़ाइल के रूप में निर्यात करें। इसमें निजी कुंजी शामिल नहीं होती।
 
 ```powershell
-// pfx बनाएँ
-$cert = Get-ChildItem Cert:\CurrentUser\My | Where-Object { $_.FriendlyName -eq "kenjinote" }
-$password = ConvertTo-SecureString -String "password" -Force -AsPlainText
-Export-PfxCertificate -Cert $cert -FilePath "D:\pfx\cert.pfx" -Password $password
+Export-Certificate -Cert $cert -FilePath .\devcert.cer
 ```
 
-इस समय सेट किया गया पासवर्ड (उदाहरण में `password` ) बाद के हस्ताक्षर संचालन के लिए आवश्यक होगा।
+## 3. परीक्षण डिवाइस पर प्रमाणपत्र को विश्वसनीय बनाएँ
 
----
-
-## 3. विश्वसनीय रूट प्रमाणन अधिकारियों में स्व-हस्ताक्षरित प्रमाण पत्र स्थापित करें
-
-बनाया गया प्रमाण पत्र वैसे ही Windows के लिए विश्वसनीय नहीं है। इसे स्थापित करने के लिए, आपको इसे `certmgr.msc` से **[विश्वसनीय रूट प्रमाणन अधिकारी] -> [प्रमाण पत्र]** में आयात करने की आवश्यकता है।
-
-यदि आप निर्यात किए गए प्रमाण पत्र ( `.cer` या `.pfx` ) को आयात करते हैं, तो इसे लक्ष्य पीसी पर एक विश्वसनीय प्रमाण पत्र के रूप में माना जाएगा।
-यह "अविश्वसनीय प्रमाण पत्र" चेतावनी को प्रकट होने से रोकता है, भले ही आप MSIX पर हस्ताक्षर करते हों।
-
----
-
-## 4. इंस्टॉलर (MSIX) पर हस्ताक्षर करें
-
-अंत में, MSIX पर हस्ताक्षर करने के लिए बनाए गए PFX प्रमाण पत्र का उपयोग करें। `signtool` Visual Studio और Windows SDK में शामिल है।
+हर परीक्षण डिवाइस पर PowerShell को व्यवस्थापक के रूप में खोलें और सार्वजनिक प्रमाणपत्र को Local Computer के `TrustedPeople` स्टोर में जोड़ें। स्व-हस्ताक्षरित साइनिंग प्रमाणपत्र को Trusted Root Certification Authorities में न डालें; गैर-रूट प्रमाणपत्र वहाँ रखने से डिवाइस का भरोसा अनावश्यक रूप से बढ़ता है।
 
 ```powershell
-// इंस्टॉलर पर हस्ताक्षर करें
-signtool sign /fd SHA256 /f "D:\pfx\cert.pfx" /p "password" "C:\installer\installer.msix"
+Import-Certificate -FilePath .\devcert.cer `
+  -CertStoreLocation "Cert:\LocalMachine\TrustedPeople"
 ```
 
-* `/fd SHA256` हस्ताक्षर एल्गोरिथ्म निर्दिष्ट करता है।
-* `/f` के साथ PFX फ़ाइल निर्दिष्ट करें, और `/p` के साथ पासवर्ड पास करें।
-* अंत में, MSIX फ़ाइल का पथ निर्दिष्ट करें।
-* यदि signtool का पथ सेट नहीं है, तो पूर्ण पथ निर्दिष्ट करें। मेरे वातावरण में, यह निम्नलिखित स्थान पर था।
+## 4. MSIX पर हस्ताक्षर और सत्यापन करें
 
+Windows SDK के `SignTool` से प्रमाणपत्र स्टोर के thumbprint का उपयोग करके हस्ताक्षर करें और फिर हस्ताक्षर सत्यापित करें। `/fd SHA256` पैकेज की hash विधि से मेल खाना चाहिए; MSIX में सामान्यतः SHA256 होता है। प्रमाणपत्र का नाम पैकेज के Publisher से भी मेल खाना चाहिए।
+
+```powershell
+# Keep this PowerShell session open from step 1.
+signtool sign /fd SHA256 /sha1 $cert.Thumbprint .\MyApp.msix
+signtool verify /pa /v .\MyApp.msix
 ```
-"C:\Program Files (x86)\Microsoft Visual Studio\Shared\NuGetPackages\microsoft.windows.sdk.buildtools\10.0.26100.1742\bin\10.0.26100.0\x64\signtool.exe"
+
+## 5. स्थानीय रूप से MSIX स्थापित करें
+
+प्रमाणपत्र पर भरोसा स्थापित करने के बाद File Explorer में `.msix` पर डबल-क्लिक करें या नीचे दिया कमांड चलाएँ। Windows 10 संस्करण 2004 और बाद के संस्करण तथा Windows 11 में हस्ताक्षरित गैर-Store MSIX सामान्यतः अलग से sideloading सक्षम किए बिना स्थापित हो सकते हैं। पुराने Windows 10 या प्रबंधित डिवाइसों पर सेटिंग या नीति बदलनी पड़ सकती है। `Add-AppxPackage` वर्तमान उपयोगकर्ता के लिए इंस्टॉल करता है।
+
+```powershell
+Add-AppxPackage -Path .\MyApp.msix
 ```
 
-यह हस्ताक्षर पूरा करता है और एक MSIX पूरा करता है जिसे लक्ष्य पीसी पर स्थापित किया जा सकता है।
+## 6. सारांश
 
----
+स्व-हस्ताक्षरित प्रमाणपत्र केवल प्रबंधित विकास या परीक्षण डिवाइस पर उपयोग करें और परीक्षकों को केवल सार्वजनिक `.cer` फ़ाइल दें। निजी कुंजी या PFX वितरित न करें। सार्वजनिक वितरण के लिए Microsoft Store signing, Azure Artifact Signing या लक्ष्य डिवाइसों द्वारा विश्वसनीय कोई अन्य हस्ताक्षर विधि उपयोग करें।
 
-## सारांश
+## 7. संदर्भ
 
-* **New-SelfSignedCertificate** के साथ एक स्व-हस्ताक्षरित प्रमाण पत्र बनाएँ 
-* **Export-PfxCertificate** के साथ PFX निर्यात करें 
-* प्रमाण पत्र को **विश्वसनीय रूट प्रमाणन अधिकारियों** में स्थापित करें 
-* **signtool** के साथ MSIX पर हस्ताक्षर करें 
-
-इस प्रवाह का पालन करके, आप वाणिज्यिक प्रमाण पत्र खरीदे बिना स्थानीय वातावरण में संचालन की जांच कर सकते हैं और परीक्षण वितरण कर सकते हैं।
-बेशक, एक प्रमाणन अधिकारी द्वारा जारी किया गया प्रमाण पत्र वास्तविक वाणिज्यिक वितरण के लिए आवश्यक है, लेकिन यह विधि विकास और सत्यापन चरणों में बहुत सुविधाजनक है।
-
----
-
-👉 इस बार, हमने उदाहरण के रूप में installer.msix का उपयोग किया, लेकिन आप अपने स्वयं के ऐप पर भी यही प्रक्रिया लागू कर सकते हैं।
+- [Microsoft Learn: Sign your MSIX package](https://learn.microsoft.com/en-us/windows/msix/package/sign-msix-package-guide)
+- [Microsoft Learn: MSIX troubleshooting guide](https://learn.microsoft.com/en-us/windows/msix/msix-troubleshooting-guide)
+- [Microsoft Learn: Sign an app package using SignTool](https://learn.microsoft.com/en-us/windows/msix/package/sign-app-package-using-signtool)
+- [Microsoft Learn: Code signing options for Windows app developers](https://learn.microsoft.com/windows/apps/package-and-deploy/code-signing-options)
+- [Microsoft Learn: MSIX on Windows 10 and Windows 11](https://learn.microsoft.com/en-us/windows/apps/package-and-deploy/msix-windows10-windows11)
+- [Microsoft Learn: Add-AppxPackage](https://learn.microsoft.com/en-us/powershell/module/appx/add-appxpackage?view=windows-11)
 
 ---

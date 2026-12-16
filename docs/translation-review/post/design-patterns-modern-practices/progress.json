@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "article": "post/design-patterns-modern-practices",
+  "source": "post/design-patterns-modern-practices/index.md",
+  "sourceHash": "19c2a46fd1413bf8da7d5923bb038ef6007d50b08a59b96101407b5a84ec71e9",
+  "status": "full_scope_ai_review_integrated_unpublished",
+  "updatedAt": "2026-12-16",
+  "reviewer": "Codex (AI)",
+  "translationsAvailable": [
+    "post/design-patterns-modern-practices/index.en.md",
+    "post/design-patterns-modern-practices/index.de.md",
+    "post/design-patterns-modern-practices/index.fr.md",
+    "post/design-patterns-modern-practices/index.es.md",
+    "post/design-patterns-modern-practices/index.pt.md",
+    "post/design-patterns-modern-practices/index.zh-cn.md",
+    "post/design-patterns-modern-practices/index.ko.md",
+    "post/design-patterns-modern-practices/index.ar.md",
+    "post/design-patterns-modern-practices/index.zh-tw.md",
+    "post/design-patterns-modern-practices/index.id.md",
+    "post/design-patterns-modern-practices/index.hi.md",
+    "post/design-patterns-modern-practices/index.ru.md"
+  ],
+  "translationsReviewed": [
+    "post/design-patterns-modern-practices/index.en.md",
+    "post/design-patterns-modern-practices/index.de.md",
+    "post/design-patterns-modern-practices/index.fr.md",
+    "post/design-patterns-modern-practices/index.es.md",
+    "post/design-patterns-modern-practices/index.pt.md",
+    "post/design-patterns-modern-practices/index.zh-cn.md",
+    "post/design-patterns-modern-practices/index.ko.md",
+    "post/design-patterns-modern-practices/index.ar.md",
+    "post/design-patterns-modern-practices/index.zh-tw.md",
+    "post/design-patterns-modern-practices/index.id.md",
+    "post/design-patterns-modern-practices/index.hi.md",
+    "post/design-patterns-modern-practices/index.ru.md"
+  ],
+  "reviewedTranslationCount": 12,
+  "findings": [
+    "Removed an unsupported O(C × I) complexity formula and clarified that first-class functions simplify some Strategy uses while Command can benefit from object state, queuing, serialization and undo.",
+    "Qualified Visitor replacement by ADTs and pattern matching to closed variant sets and explained the tradeoff between adding variants and adding operations.",
+    "Distinguished class-based global Singleton access from DI-container-managed singleton scope.",
+    "Reframed Monad, Maybe/Option and Either/Result claims; clarified bind composition and avoided claiming that all side effects are enclosed by types.",
+    "Distinguished the GoF Decorator object pattern from Python and TypeScript @ decorators.",
+    "Fixed the Kotlin CoroutineScope/Flow example and moved the Rust let expression into fn main."
+  ],
+  "generatedOutput": {
+    "evidence": "docs/translation-review/post/design-patterns-modern-practices/render-2026-12-12.json",
+    "result": "Isolated Hugo build generated all 13 locale article pages. Each page has the expected locale lang attribute, a canonical URL, 14 unique head hreflang values, 12 rendered code blocks, two Mermaid containers, and the three source math expressions.",
+    "warnings": "The isolated build has no Search, Archives or JSON-home layouts and reports missing Portuguese theme UI strings; these are unrelated to the article and require a full-site build to assess."
+  },
+  "remaining": [
+    "Native-language proofreading in all 12 translation languages.",
+    "Compile or execute the Kotlin and Rust samples and run a full-site build.",
+    "Publication and post-publication checks; no deployment was performed."
+  ],
+  "buildEvidence": "docs/translation-review/post/design-patterns-modern-practices/render-2026-12-16.json"
+}

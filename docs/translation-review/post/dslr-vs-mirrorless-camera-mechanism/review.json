@@ -1,0 +1,452 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/dslr-vs-mirrorless-camera-mechanism/index.ar.md": {
+      "source": "post/dslr-vs-mirrorless-camera-mechanism/index.md",
+      "sourceHash": "c3e294016d731c57a2cc97f06e2bc073c51c59b3a70fbf4a5e555d5888c71b14",
+      "translationHash": "7d21dc7ac33dbb8af25c58609bb5a9c9748ebf99c8eb586377c2f612d683d051",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "光路、OVF/EVFのトレードオフ、DSLRのOVF/ライブビューAF、ミラーレスAF、レンズ互換性、動画・電池・選択基準の全節を日本語原文と照合。機種差を残し、方式だけの優劣を断定しない。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "DSLR/OVF/EVF、位相差AF、フランジ焦点距離、マウントアダプター、互換性の用語を確認。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式・数量的比較・固定仕様値は本文に含めていない。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "コード例・コードブロックは記事に含まれない。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "NikonのDSLR/ミラーレス説明とミラーレス動作、Canon Academyのフランジ焦点距離資料の3件を照合。新規内部リンクなし。"
+        }
+      },
+      "summary": "日本語原文の機種依存の過剰一般化を修正し、各翻訳を同じ内容・節構成に合わせた。",
+      "limitations": [
+        "校閲者はCodex (AI)。ネイティブ話者による自然さや地域ごとのカメラ用語校閲は未実施。",
+        "Nikon/Canon資料は各社の解説資料であり、独立した製品比較ではない。全メーカーの個別仕様や全URLの網羅crawlは未実施。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/dslr-vs-mirrorless-camera-mechanism/index.de.md": {
+      "source": "post/dslr-vs-mirrorless-camera-mechanism/index.md",
+      "sourceHash": "c3e294016d731c57a2cc97f06e2bc073c51c59b3a70fbf4a5e555d5888c71b14",
+      "translationHash": "f7cdd8dd7aefd16e479f050157fc6cc8a3f3e84e65af53f0e6584f5df9290b8e",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "光路、OVF/EVFのトレードオフ、DSLRのOVF/ライブビューAF、ミラーレスAF、レンズ互換性、動画・電池・選択基準の全節を日本語原文と照合。機種差を残し、方式だけの優劣を断定しない。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "DSLR/OVF/EVF、位相差AF、フランジ焦点距離、マウントアダプター、互換性の用語を確認。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式・数量的比較・固定仕様値は本文に含めていない。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "コード例・コードブロックは記事に含まれない。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "NikonのDSLR/ミラーレス説明とミラーレス動作、Canon Academyのフランジ焦点距離資料の3件を照合。新規内部リンクなし。"
+        }
+      },
+      "summary": "日本語原文の機種依存の過剰一般化を修正し、各翻訳を同じ内容・節構成に合わせた。",
+      "limitations": [
+        "校閲者はCodex (AI)。ネイティブ話者による自然さや地域ごとのカメラ用語校閲は未実施。",
+        "Nikon/Canon資料は各社の解説資料であり、独立した製品比較ではない。全メーカーの個別仕様や全URLの網羅crawlは未実施。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/dslr-vs-mirrorless-camera-mechanism/index.en.md": {
+      "source": "post/dslr-vs-mirrorless-camera-mechanism/index.md",
+      "sourceHash": "c3e294016d731c57a2cc97f06e2bc073c51c59b3a70fbf4a5e555d5888c71b14",
+      "translationHash": "d5446dfa7e1c07b8ec4496c0ba70032412227f7cb3e370dff6f51cbf963f15c6",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "光路、OVF/EVFのトレードオフ、DSLRのOVF/ライブビューAF、ミラーレスAF、レンズ互換性、動画・電池・選択基準の全節を日本語原文と照合。機種差を残し、方式だけの優劣を断定しない。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "DSLR/OVF/EVF、位相差AF、フランジ焦点距離、マウントアダプター、互換性の用語を確認。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式・数量的比較・固定仕様値は本文に含めていない。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "コード例・コードブロックは記事に含まれない。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "NikonのDSLR/ミラーレス説明とミラーレス動作、Canon Academyのフランジ焦点距離資料の3件を照合。新規内部リンクなし。"
+        }
+      },
+      "summary": "日本語原文の機種依存の過剰一般化を修正し、各翻訳を同じ内容・節構成に合わせた。",
+      "limitations": [
+        "校閲者はCodex (AI)。ネイティブ話者による自然さや地域ごとのカメラ用語校閲は未実施。",
+        "Nikon/Canon資料は各社の解説資料であり、独立した製品比較ではない。全メーカーの個別仕様や全URLの網羅crawlは未実施。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/dslr-vs-mirrorless-camera-mechanism/index.es.md": {
+      "source": "post/dslr-vs-mirrorless-camera-mechanism/index.md",
+      "sourceHash": "c3e294016d731c57a2cc97f06e2bc073c51c59b3a70fbf4a5e555d5888c71b14",
+      "translationHash": "679b4f1a3bf76e4208c21d8ff0b5d779b9114d5bf1ac7d8f9009a4ef3ee55c17",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "光路、OVF/EVFのトレードオフ、DSLRのOVF/ライブビューAF、ミラーレスAF、レンズ互換性、動画・電池・選択基準の全節を日本語原文と照合。機種差を残し、方式だけの優劣を断定しない。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "DSLR/OVF/EVF、位相差AF、フランジ焦点距離、マウントアダプター、互換性の用語を確認。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式・数量的比較・固定仕様値は本文に含めていない。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "コード例・コードブロックは記事に含まれない。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "NikonのDSLR/ミラーレス説明とミラーレス動作、Canon Academyのフランジ焦点距離資料の3件を照合。新規内部リンクなし。"
+        }
+      },
+      "summary": "日本語原文の機種依存の過剰一般化を修正し、各翻訳を同じ内容・節構成に合わせた。",
+      "limitations": [
+        "校閲者はCodex (AI)。ネイティブ話者による自然さや地域ごとのカメラ用語校閲は未実施。",
+        "Nikon/Canon資料は各社の解説資料であり、独立した製品比較ではない。全メーカーの個別仕様や全URLの網羅crawlは未実施。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/dslr-vs-mirrorless-camera-mechanism/index.fr.md": {
+      "source": "post/dslr-vs-mirrorless-camera-mechanism/index.md",
+      "sourceHash": "c3e294016d731c57a2cc97f06e2bc073c51c59b3a70fbf4a5e555d5888c71b14",
+      "translationHash": "d7e969e419303514105fd2e913e113ae43e5795c8c39977a3bae471aa27b3ea7",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "光路、OVF/EVFのトレードオフ、DSLRのOVF/ライブビューAF、ミラーレスAF、レンズ互換性、動画・電池・選択基準の全節を日本語原文と照合。機種差を残し、方式だけの優劣を断定しない。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "DSLR/OVF/EVF、位相差AF、フランジ焦点距離、マウントアダプター、互換性の用語を確認。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式・数量的比較・固定仕様値は本文に含めていない。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "コード例・コードブロックは記事に含まれない。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "NikonのDSLR/ミラーレス説明とミラーレス動作、Canon Academyのフランジ焦点距離資料の3件を照合。新規内部リンクなし。"
+        }
+      },
+      "summary": "日本語原文の機種依存の過剰一般化を修正し、各翻訳を同じ内容・節構成に合わせた。",
+      "limitations": [
+        "校閲者はCodex (AI)。ネイティブ話者による自然さや地域ごとのカメラ用語校閲は未実施。",
+        "Nikon/Canon資料は各社の解説資料であり、独立した製品比較ではない。全メーカーの個別仕様や全URLの網羅crawlは未実施。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/dslr-vs-mirrorless-camera-mechanism/index.hi.md": {
+      "source": "post/dslr-vs-mirrorless-camera-mechanism/index.md",
+      "sourceHash": "c3e294016d731c57a2cc97f06e2bc073c51c59b3a70fbf4a5e555d5888c71b14",
+      "translationHash": "fa5fba999109931ef5402b11bae94209e9c021e176631ea948f32ee2379fb5ca",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "光路、OVF/EVFのトレードオフ、DSLRのOVF/ライブビューAF、ミラーレスAF、レンズ互換性、動画・電池・選択基準の全節を日本語原文と照合。機種差を残し、方式だけの優劣を断定しない。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "DSLR/OVF/EVF、位相差AF、フランジ焦点距離、マウントアダプター、互換性の用語を確認。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式・数量的比較・固定仕様値は本文に含めていない。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "コード例・コードブロックは記事に含まれない。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "NikonのDSLR/ミラーレス説明とミラーレス動作、Canon Academyのフランジ焦点距離資料の3件を照合。新規内部リンクなし。"
+        }
+      },
+      "summary": "日本語原文の機種依存の過剰一般化を修正し、各翻訳を同じ内容・節構成に合わせた。",
+      "limitations": [
+        "校閲者はCodex (AI)。ネイティブ話者による自然さや地域ごとのカメラ用語校閲は未実施。",
+        "Nikon/Canon資料は各社の解説資料であり、独立した製品比較ではない。全メーカーの個別仕様や全URLの網羅crawlは未実施。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/dslr-vs-mirrorless-camera-mechanism/index.id.md": {
+      "source": "post/dslr-vs-mirrorless-camera-mechanism/index.md",
+      "sourceHash": "c3e294016d731c57a2cc97f06e2bc073c51c59b3a70fbf4a5e555d5888c71b14",
+      "translationHash": "b476caf99af35cd4b4dad5fd395cdc4c256892917c0d449aa9a43664669998df",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "光路、OVF/EVFのトレードオフ、DSLRのOVF/ライブビューAF、ミラーレスAF、レンズ互換性、動画・電池・選択基準の全節を日本語原文と照合。機種差を残し、方式だけの優劣を断定しない。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "DSLR/OVF/EVF、位相差AF、フランジ焦点距離、マウントアダプター、互換性の用語を確認。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式・数量的比較・固定仕様値は本文に含めていない。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "コード例・コードブロックは記事に含まれない。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "NikonのDSLR/ミラーレス説明とミラーレス動作、Canon Academyのフランジ焦点距離資料の3件を照合。新規内部リンクなし。"
+        }
+      },
+      "summary": "日本語原文の機種依存の過剰一般化を修正し、各翻訳を同じ内容・節構成に合わせた。",
+      "limitations": [
+        "校閲者はCodex (AI)。ネイティブ話者による自然さや地域ごとのカメラ用語校閲は未実施。",
+        "Nikon/Canon資料は各社の解説資料であり、独立した製品比較ではない。全メーカーの個別仕様や全URLの網羅crawlは未実施。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/dslr-vs-mirrorless-camera-mechanism/index.ko.md": {
+      "source": "post/dslr-vs-mirrorless-camera-mechanism/index.md",
+      "sourceHash": "c3e294016d731c57a2cc97f06e2bc073c51c59b3a70fbf4a5e555d5888c71b14",
+      "translationHash": "9b3c4b5e565058f76870f65ff170e62d453ba90caf64c2d0479d899d8ac25768",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "光路、OVF/EVFのトレードオフ、DSLRのOVF/ライブビューAF、ミラーレスAF、レンズ互換性、動画・電池・選択基準の全節を日本語原文と照合。機種差を残し、方式だけの優劣を断定しない。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "DSLR/OVF/EVF、位相差AF、フランジ焦点距離、マウントアダプター、互換性の用語を確認。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式・数量的比較・固定仕様値は本文に含めていない。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "コード例・コードブロックは記事に含まれない。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "NikonのDSLR/ミラーレス説明とミラーレス動作、Canon Academyのフランジ焦点距離資料の3件を照合。新規内部リンクなし。"
+        }
+      },
+      "summary": "日本語原文の機種依存の過剰一般化を修正し、各翻訳を同じ内容・節構成に合わせた。",
+      "limitations": [
+        "校閲者はCodex (AI)。ネイティブ話者による自然さや地域ごとのカメラ用語校閲は未実施。",
+        "Nikon/Canon資料は各社の解説資料であり、独立した製品比較ではない。全メーカーの個別仕様や全URLの網羅crawlは未実施。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/dslr-vs-mirrorless-camera-mechanism/index.pt.md": {
+      "source": "post/dslr-vs-mirrorless-camera-mechanism/index.md",
+      "sourceHash": "c3e294016d731c57a2cc97f06e2bc073c51c59b3a70fbf4a5e555d5888c71b14",
+      "translationHash": "b8f0f1eadd1fcc31532698040de02522718fef6ad4125dfbf2fc33544b5e388c",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "光路、OVF/EVFのトレードオフ、DSLRのOVF/ライブビューAF、ミラーレスAF、レンズ互換性、動画・電池・選択基準の全節を日本語原文と照合。機種差を残し、方式だけの優劣を断定しない。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "DSLR/OVF/EVF、位相差AF、フランジ焦点距離、マウントアダプター、互換性の用語を確認。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式・数量的比較・固定仕様値は本文に含めていない。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "コード例・コードブロックは記事に含まれない。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "NikonのDSLR/ミラーレス説明とミラーレス動作、Canon Academyのフランジ焦点距離資料の3件を照合。新規内部リンクなし。"
+        }
+      },
+      "summary": "日本語原文の機種依存の過剰一般化を修正し、各翻訳を同じ内容・節構成に合わせた。",
+      "limitations": [
+        "校閲者はCodex (AI)。ネイティブ話者による自然さや地域ごとのカメラ用語校閲は未実施。",
+        "Nikon/Canon資料は各社の解説資料であり、独立した製品比較ではない。全メーカーの個別仕様や全URLの網羅crawlは未実施。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/dslr-vs-mirrorless-camera-mechanism/index.ru.md": {
+      "source": "post/dslr-vs-mirrorless-camera-mechanism/index.md",
+      "sourceHash": "c3e294016d731c57a2cc97f06e2bc073c51c59b3a70fbf4a5e555d5888c71b14",
+      "translationHash": "70b7c25a964f123ec2563a800f95b70670ab79fbc140ffb2c041c4fcda7c92e1",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "光路、OVF/EVFのトレードオフ、DSLRのOVF/ライブビューAF、ミラーレスAF、レンズ互換性、動画・電池・選択基準の全節を日本語原文と照合。機種差を残し、方式だけの優劣を断定しない。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "DSLR/OVF/EVF、位相差AF、フランジ焦点距離、マウントアダプター、互換性の用語を確認。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式・数量的比較・固定仕様値は本文に含めていない。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "コード例・コードブロックは記事に含まれない。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "NikonのDSLR/ミラーレス説明とミラーレス動作、Canon Academyのフランジ焦点距離資料の3件を照合。新規内部リンクなし。"
+        }
+      },
+      "summary": "日本語原文の機種依存の過剰一般化を修正し、各翻訳を同じ内容・節構成に合わせた。",
+      "limitations": [
+        "校閲者はCodex (AI)。ネイティブ話者による自然さや地域ごとのカメラ用語校閲は未実施。",
+        "Nikon/Canon資料は各社の解説資料であり、独立した製品比較ではない。全メーカーの個別仕様や全URLの網羅crawlは未実施。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/dslr-vs-mirrorless-camera-mechanism/index.zh-cn.md": {
+      "source": "post/dslr-vs-mirrorless-camera-mechanism/index.md",
+      "sourceHash": "c3e294016d731c57a2cc97f06e2bc073c51c59b3a70fbf4a5e555d5888c71b14",
+      "translationHash": "b3df7cb835e0f08562247777e9240dba0b3adcf0644c2e1b5efd6f199451285f",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "光路、OVF/EVFのトレードオフ、DSLRのOVF/ライブビューAF、ミラーレスAF、レンズ互換性、動画・電池・選択基準の全節を日本語原文と照合。機種差を残し、方式だけの優劣を断定しない。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "DSLR/OVF/EVF、位相差AF、フランジ焦点距離、マウントアダプター、互換性の用語を確認。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式・数量的比較・固定仕様値は本文に含めていない。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "コード例・コードブロックは記事に含まれない。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "NikonのDSLR/ミラーレス説明とミラーレス動作、Canon Academyのフランジ焦点距離資料の3件を照合。新規内部リンクなし。"
+        }
+      },
+      "summary": "日本語原文の機種依存の過剰一般化を修正し、各翻訳を同じ内容・節構成に合わせた。",
+      "limitations": [
+        "校閲者はCodex (AI)。ネイティブ話者による自然さや地域ごとのカメラ用語校閲は未実施。",
+        "Nikon/Canon資料は各社の解説資料であり、独立した製品比較ではない。全メーカーの個別仕様や全URLの網羅crawlは未実施。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/dslr-vs-mirrorless-camera-mechanism/index.zh-tw.md": {
+      "source": "post/dslr-vs-mirrorless-camera-mechanism/index.md",
+      "sourceHash": "c3e294016d731c57a2cc97f06e2bc073c51c59b3a70fbf4a5e555d5888c71b14",
+      "translationHash": "2215e938c02d9ef417f62db6890fc5f5e599128a8d2217533c187124521daf61",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "光路、OVF/EVFのトレードオフ、DSLRのOVF/ライブビューAF、ミラーレスAF、レンズ互換性、動画・電池・選択基準の全節を日本語原文と照合。機種差を残し、方式だけの優劣を断定しない。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "DSLR/OVF/EVF、位相差AF、フランジ焦点距離、マウントアダプター、互換性の用語を確認。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式・数量的比較・固定仕様値は本文に含めていない。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "コード例・コードブロックは記事に含まれない。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "NikonのDSLR/ミラーレス説明とミラーレス動作、Canon Academyのフランジ焦点距離資料の3件を照合。新規内部リンクなし。"
+        }
+      },
+      "summary": "日本語原文の機種依存の過剰一般化を修正し、各翻訳を同じ内容・節構成に合わせた。",
+      "limitations": [
+        "校閲者はCodex (AI)。ネイティブ話者による自然さや地域ごとのカメラ用語校閲は未実施。",
+        "Nikon/Canon資料は各社の解説資料であり、独立した製品比較ではない。全メーカーの個別仕様や全URLの網羅crawlは未実施。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    }
+  },
+  "build": {
+    "date": "2026-12-16",
+    "reviewer": "Codex (AI)",
+    "reviewKind": "ai",
+    "command": "hugo --contentDir <temporary content directory containing these five reviewed article bundles> --destination <temporary output> --minify --disableKinds home,section,taxonomy,term,RSS,sitemap,robotsTXT",
+    "hugoVersion": "0.139.0 extended windows/amd64",
+    "result": "success",
+    "generatedLocalizedArticlePages": 13,
+    "staticHtmlChecks": "All pages passed language, canonical, 14 unique hreflang and target, image-alt, duplicate-ID, and replacement-character checks.",
+    "evidence": "docs/translation-review/post/dslr-vs-mirrorless-camera-mechanism/render-2026-12-16.json",
+    "limitations": [
+      "Build contained five isolated article bundles; not a full production-site build.",
+      "No browser, assistive-technology, deployed-page, or post-publication review was performed."
+    ]
+  }
+}

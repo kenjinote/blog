@@ -1,0 +1,477 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/context-switch-async-await-os/index.en.md": {
+      "source": "post/context-switch-async-await-os/index.md",
+      "sourceHash": "938aa43cded7efbed09708e24fafc161ae89358da882ccfd923d095afe4d24c7",
+      "translationHash": "9318d40515ff5133067f44147dc08f59d2b52f26131c24a7bed060fb43e70c1f",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Reviewed the complete English article against the revised Japanese source. Corrected overclaims about TLB flushing, CPU-cache invalidation, per-connection thread limits and memory, epoll complexity, event loops, user-space scheduling, async suspension, Rust allocation, and cooperative CPU-bound work; added primary references.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full introduction, seven sections, conclusion, both Mermaid diagrams, and C/Rust examples. Corrected categorical claims about context-switch side effects and async runtimes; ensured English preserves the revised source qualifications."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked process/thread, virtual address space, PCB/TCB, TLB/PCID, cache locality, non-blocking I/O, epoll ready list, coroutine/goroutine, Future/Poll/Pending/executor, and cooperative scheduling against the source and official references."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "No displayed equations or numerical derivations remain. Reviewed O(N)/O(1) complexity statements and removed the unsupported universal O(1) claim; removed unsupported fixed cycle and nanosecond ranges."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both Mermaid diagrams and the C and Rust illustrative snippets. Rust example is explicitly labeled conceptual and its runtime/type requirements are stated. Diagram syntax was inspected but not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added matching Japanese and English references to Linux epoll(7), Linux cache/TLB documentation, Linux PCID documentation, the Rust Reference on await, and Go Effective Go. URLs are official project or kernel documentation."
+        }
+      },
+      "limitations": [
+        "Reviewer is Codex (AI); no human editor or native English speaker has signed off.",
+        "The diagrams were compared as text but not rendered.",
+        "The Rust snippet is illustrative rather than a standalone program.",
+        "The other 11 extant translations are not reviewed against this source revision. Thai is absent.",
+        "Article-slice build and static route checks passed; no full production build, visual or assistive-technology review, publication, or live verification has been performed."
+      ]
+    },
+    "post/context-switch-async-await-os/index.zh-cn.md": {
+      "source": "post/context-switch-async-await-os/index.md",
+      "sourceHash": "938aa43cded7efbed09708e24fafc161ae89358da882ccfd923d095afe4d24c7",
+      "translationHash": "07f7e1dc3654b8d17d5cbd783f8c763b1eea487646dde778e9174a236fa83ba5",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared and corrected the full Simplified Chinese translation against the revised Japanese source. Removed unsupported absolutes about TLB flushes, cache invalidation, C10K limits, epoll complexity, coroutine switch costs, and async runtime behavior; added the matching primary references.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete introduction, all seven sections, conclusion, two Mermaid diagrams, and C/Rust examples. Corrected causal and categorical overclaims and preserved the source qualifications."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked 进程/线程、虚拟地址空间、PCB/TCB、TLB/PCID、缓存局部性、非阻塞I/O、epoll就绪列表、协程/goroutine、Future/Poll/Pending/executor及协作式调度用语。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "No displayed equations or numeric derivations. Reviewed O(N)/O(1) complexity discussion and removed the unsupported universal O(1) claim and unsupported fixed cycle/nanosecond figures."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both Mermaid diagrams and the C/Rust illustrative snippets against the source. Clarified that the Rust example is conceptual and needs runtime types and an executor. Diagram syntax was inspected but not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added matching references to Linux epoll(7), Linux cache/TLB documentation, Linux PCID documentation, the Rust Reference on await, and Go Effective Go; all five URLs point to official project or kernel documentation."
+        }
+      },
+      "limitations": [
+        "Reviewer is Codex (AI); no human or native Simplified Chinese editor has signed off.",
+        "Diagrams were inspected as text and were not rendered.",
+        "The Rust snippet is conceptual, not a standalone program.",
+        "Ten other extant translations remain unreviewed against this source revision; Thai is absent.",
+        "Article-slice build and static route checks passed; no full production build, visual or assistive-technology review, publication, or live verification has been performed."
+      ]
+    },
+    "post/context-switch-async-await-os/index.es.md": {
+      "source": "post/context-switch-async-await-os/index.md",
+      "sourceHash": "938aa43cded7efbed09708e24fafc161ae89358da882ccfd923d095afe4d24c7",
+      "translationHash": "6aba293809dac14f56c00763db431b9cdba1dc035f800b6b02512a70aec1484e",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared and corrected the complete Spanish translation against the revised Japanese source. Removed universal claims about TLB flushing, cache invalidation, C10K failure, epoll complexity, fixed coroutine-switch costs, and async runtime behavior; added matching primary references.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete introduction, all seven sections, conclusion, two Mermaid diagrams, and C/Rust examples. Corrected unsupported causal absolutes and preserved the qualifications in the revised source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked proceso/hilo, espacio de direcciones virtuales, PCB/TCB, TLB/PCID, localidad de caché, E/S no bloqueante, lista de descriptores listos de epoll, corrutina/goroutine, Future/Poll/Pending/executor y planificación cooperativa."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "No hay ecuaciones presentadas ni derivaciones numéricas. Se revisó el análisis O(N)/O(1) y se eliminó la afirmación universal e incorrecta de O(1), además de cifras fijas de ciclos y nanosegundos sin respaldo."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Se compararon los dos diagramas Mermaid y los ejemplos C/Rust con el original. Se aclaró que el ejemplo Rust es conceptual y requiere tipos y executor adecuados. Se revisó la sintaxis, pero no se renderizaron los diagramas."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Se añadieron referencias coincidentes a epoll(7) de Linux, documentación Linux de caché/TLB, PCID, await de Rust y goroutines de Go. Los cinco enlaces apuntan a documentación oficial."
+        }
+      },
+      "limitations": [
+        "Reviewer is Codex (AI); no human or native Spanish-language editor has signed off.",
+        "Diagrams were inspected as text but were not rendered.",
+        "The Rust snippet is conceptual and is not a standalone program.",
+        "Nine other extant translations remain unreviewed against this source revision; Thai is absent.",
+        "Article-slice build and static route checks passed; no full production build, visual or assistive-technology review, publication, or live verification has been performed."
+      ]
+    },
+    "post/context-switch-async-await-os/index.ko.md": {
+      "source": "post/context-switch-async-await-os/index.md",
+      "sourceHash": "938aa43cded7efbed09708e24fafc161ae89358da882ccfd923d095afe4d24c7",
+      "translationHash": "9395a3cb76dc0c6b3507d19ed19065040db8e1b8025496714e8d2b17919232fe",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared and corrected the complete Korean translation against the revised Japanese source. Removed overclaims about TLB flushing, cache invalidation, C10K limits, epoll complexity, coroutine switch costs, and async runtime behavior; added matching primary references.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full introduction, seven sections, conclusion, two Mermaid diagrams, and C/Rust examples. Corrected unsupported categorical claims and retained the source qualifications."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked 프로세스/스레드, 가상 주소 공간, PCB/TCB, TLB/PCID, 캐시 지역성, 논블로킹 I/O, epoll 준비 목록, 코루틴/goroutine, Future/Poll/Pending/executor 및 협력식 스케줄링 용어."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Displayed equations and numeric derivations are absent. Reviewed the O(N)/O(1) complexity explanation and removed the unsupported universal O(1) claim and fixed cycle/nanosecond figures."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both Mermaid diagrams and the C/Rust illustrative snippets with the source. Clarified that the Rust example is conceptual and needs suitable types and an executor. Diagram syntax was inspected but not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added the same five official references as the source: Linux epoll(7), Linux cache/TLB documentation, Linux PCID documentation, Rust await reference, and Go Effective Go."
+        }
+      },
+      "limitations": [
+        "Reviewer is Codex (AI); no human or native Korean editor has signed off.",
+        "Diagrams were inspected as text but were not rendered.",
+        "The Rust snippet is conceptual rather than a standalone program.",
+        "Eight other extant translations remain unreviewed against this source revision; Thai is absent.",
+        "Article-slice build and static route checks passed; no full production build, visual or assistive-technology review, publication, or live verification has been performed."
+      ]
+    },
+    "post/context-switch-async-await-os/index.pt.md": {
+      "source": "post/context-switch-async-await-os/index.md",
+      "sourceHash": "938aa43cded7efbed09708e24fafc161ae89358da882ccfd923d095afe4d24c7",
+      "translationHash": "b69666e85d4612e5f31334e20e8e3c7314a7a2c65c078063f4bdc99dcc64cd1e",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared and corrected the complete Portuguese translation against the revised Japanese source. Removed unsupported absolutes about TLB flushing, cache invalidation, C10K limits, epoll complexity, coroutine switch costs, and async runtime behavior; added matching primary references.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full introduction, seven sections, conclusion, two Mermaid diagrams, and C/Rust examples. Corrected categorical and causal overclaims and preserved the qualifications in the revised source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked processo/thread, espaço de endereçamento virtual, PCB/TCB, TLB/PCID, localidade de cache, I/O não bloqueante, lista de interesse/prontos do epoll, corrotina/goroutine, Future/Poll/Pending/executor e escalonamento cooperativo."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "No displayed equations or numeric derivations. Reviewed O(N)/O(1) complexity claims and removed the unsupported universal O(1) description and unsupported fixed cycle/nanosecond ranges."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both Mermaid diagrams and C/Rust examples with the source. Clarified that the Rust example is conceptual and needs appropriate types and an executor. Diagram syntax was inspected but not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added the same five official references as the source: Linux epoll(7), Linux cache/TLB documentation, Linux PCID documentation, Rust await reference, and Go Effective Go."
+        }
+      },
+      "limitations": [
+        "Reviewer is Codex (AI); no human or native Portuguese-language editor has signed off.",
+        "Diagrams were inspected as text but were not rendered.",
+        "The Rust snippet is conceptual rather than a standalone program.",
+        "Seven other extant translations remain unreviewed against this source revision; Thai is absent.",
+        "Article-slice build and static route checks passed; no full production build, visual or assistive-technology review, publication, or live verification has been performed."
+      ]
+    },
+    "post/context-switch-async-await-os/index.zh-tw.md": {
+      "source": "post/context-switch-async-await-os/index.md",
+      "sourceHash": "938aa43cded7efbed09708e24fafc161ae89358da882ccfd923d095afe4d24c7",
+      "translationHash": "91729fbef12972a9103ed3bbf931b9febd5081cfd7959aedcbb7103e2ae23440",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared and corrected the complete Traditional Chinese translation against the revised Japanese source. Removed unsupported absolutes about TLB flushing, cache invalidation, C10K limits, epoll complexity, coroutine switch costs, and async runtime behavior; added matching primary references.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full introduction, seven sections, conclusion, two Mermaid diagrams, and C/Rust examples. Corrected causal and categorical overclaims and retained qualifications in the source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked 進程/執行緒、虛擬位址空間、PCB/TCB、TLB/PCID、快取區域性、非阻塞 I/O、epoll 興趣與就緒清單、協程/goroutine、Future/Poll/Pending/executor及合作式排程用語。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "No displayed equations or numerical derivations. Reviewed the O(N)/O(1) complexity statements and removed the unsupported universal O(1) claim and fixed cycle/nanosecond figures."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both Mermaid diagrams and C/Rust illustrative examples with the source. Clarified that the Rust example is conceptual and requires suitable types and an executor. Diagram syntax was inspected but not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added the same five official references as the source: Linux epoll(7), Linux cache/TLB documentation, Linux PCID documentation, Rust await reference, and Go Effective Go."
+        }
+      },
+      "limitations": [
+        "Reviewer is Codex (AI); no human or native Traditional Chinese editor has signed off.",
+        "Diagrams were inspected as text but were not rendered.",
+        "The Rust snippet is conceptual and is not a standalone program.",
+        "Six other extant translations remain unreviewed against this source revision; Thai is absent.",
+        "Article-slice build and static route checks passed; no full production build, visual or assistive-technology review, publication, or live verification has been performed."
+      ]
+    },
+    "post/context-switch-async-await-os/index.hi.md": {
+      "source": "post/context-switch-async-await-os/index.md",
+      "sourceHash": "938aa43cded7efbed09708e24fafc161ae89358da882ccfd923d095afe4d24c7",
+      "translationHash": "835a99576cd8e51ae1aec14dc7a1af8c8242b248c62efa8f2062ee3cd1c5818b",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared and corrected the complete Hindi translation against the revised Japanese source. Corrected PCB/thread abstractions, TLB and cache claims, C10K resource assumptions, epoll complexity, coroutine costs, and async runtime generalizations; fixed a mixed-script typo and added matching primary references.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full introduction, seven sections, conclusion, two Mermaid diagrams, and C/Rust examples. Corrected causal overclaims and preserved qualifications from the source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked प्रोसेस/थ्रेड, वर्चुअल एड्रेस स्पेस, PCB/TCB/task_struct, TLB/PCID, कैश लोकैलिटी, नॉन-ब्लॉकिंग I/O, epoll interest/ready lists, कोरुटीन/goroutine, Future/Poll/Pending/executor और सहकारी शेड्यूलिंग शब्दावली."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "No displayed equations or numeric derivations. Reviewed the O(N)/O(1) complexity discussion and removed the unsupported universal O(1) claim and fixed cycle/nanosecond figures."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both Mermaid diagrams and the C/Rust illustrative snippets with the source. Clarified that the Rust example is conceptual and needs suitable types and an executor. Diagram syntax was inspected but not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added the same five official references as the source: Linux epoll(7), Linux cache/TLB documentation, Linux PCID documentation, Rust await reference, and Go Effective Go."
+        }
+      },
+      "limitations": [
+        "Reviewer is Codex (AI); no human or native Hindi editor has signed off.",
+        "Diagrams were inspected as text but were not rendered.",
+        "The Rust snippet is conceptual rather than a standalone program.",
+        "Four other extant translations remain unreviewed against this source revision; Thai is absent.",
+        "Article-slice build and static route checks passed; no full production build, visual or assistive-technology review, publication, or live verification has been performed."
+      ]
+    },
+    "post/context-switch-async-await-os/index.fr.md": {
+      "source": "post/context-switch-async-await-os/index.md",
+      "sourceHash": "938aa43cded7efbed09708e24fafc161ae89358da882ccfd923d095afe4d24c7",
+      "translationHash": "92f46ad4164c3644996becd7da2b21c88249ad15399705405fa3ba157009480e",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared and corrected the complete French translation against the revised Japanese source. Removed unsupported absolutes about TLB flushing, cache invalidation, C10K limits, epoll complexity, coroutine switch costs, and async runtime behavior; added matching primary references.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full introduction, seven sections, conclusion, two Mermaid diagrams, and C/Rust examples. Corrected causal overclaims and retained the qualifications in the revised source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked processus/thread, espace d’adressage virtuel, PCB/TCB, TLB/PCID, localité du cache, I/O non bloquantes, listes d’intérêt et descripteurs prêts d’epoll, coroutine/goroutine, Future/Poll/Pending/executor et ordonnancement coopératif."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "No displayed equations or numerical derivations. Reviewed the O(N)/O(1) complexity statements and removed the unsupported universal O(1) claim and fixed cycle/nanosecond figures."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both Mermaid diagrams and C/Rust examples with the source. Clarified that the Rust example is conceptual and requires appropriate types and an executor. Diagram syntax was inspected but not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added the same five official references as the source: Linux epoll(7), Linux cache/TLB documentation, Linux PCID documentation, Rust await reference, and Go Effective Go."
+        }
+      },
+      "limitations": [
+        "Reviewer is Codex (AI); no human or native French editor has signed off.",
+        "Diagrams were inspected as text but were not rendered.",
+        "The Rust snippet is conceptual rather than a standalone program.",
+        "Four other extant translations remain unreviewed against this source revision; Thai is absent.",
+        "Article-slice build and static route checks passed; no full production build, visual or assistive-technology review, publication, or live verification has been performed."
+      ]
+    },
+    "post/context-switch-async-await-os/index.de.md": {
+      "source": "post/context-switch-async-await-os/index.md",
+      "sourceHash": "938aa43cded7efbed09708e24fafc161ae89358da882ccfd923d095afe4d24c7",
+      "translationHash": "9761d3776e796cc14f808f80b38daed7689139becb550dac83cd959b2ad574db",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared and corrected the complete German translation against the revised Japanese source. Removed unsupported absolutes about TLB flushing, cache invalidation, C10K limits, epoll complexity, coroutine switch costs, and async runtime behavior; added matching primary references.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete introduction, seven sections, conclusion, both Mermaid diagrams and C/Rust examples. Corrected causal overclaims and retained the qualifications in the revised source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Prozess/Thread, virtueller Adressraum, PCB/TCB, TLB/PCID, Cache-Lokalität, nicht-blockierendes I/O, epoll-Interessen- und Ready-Listen, Coroutine/Goroutine, Future/Poll/Pending/Executor und kooperatives Scheduling."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "No displayed equations or numerical derivations. Reviewed the O(N)/O(1) complexity statements and removed the unsupported universal O(1) claim and fixed cycle/nanosecond figures."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both Mermaid diagrams and C/Rust illustrative snippets with the source. Clarified that the Rust example is conceptual and requires suitable types and an executor. Diagram syntax was inspected but not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added the same five official references as the source: Linux epoll(7), Linux cache/TLB documentation, Linux PCID documentation, Rust await reference, and Go Effective Go."
+        }
+      },
+      "limitations": [
+        "Reviewer is Codex (AI); no human or native German editor has signed off.",
+        "Diagrams were inspected as text but were not rendered.",
+        "The Rust snippet is conceptual rather than a standalone program.",
+        "Two other extant translations remain unreviewed against this source revision; Thai is absent.",
+        "Article-slice build and static route checks passed; no full production build, visual or assistive-technology review, publication, or live verification has been performed."
+      ]
+    },
+    "post/context-switch-async-await-os/index.ar.md": {
+      "source": "post/context-switch-async-await-os/index.md",
+      "sourceHash": "938aa43cded7efbed09708e24fafc161ae89358da882ccfd923d095afe4d24c7",
+      "translationHash": "0cf99a1faff2d8d68180e136e0be6b047e614fbf69153b6ad85860d5ccf3c493",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared and corrected the complete Arabic translation against the revised Japanese source. Corrected overclaims about process/thread models, context-switch costs, TLB handling, CPU caches, C10K memory and scheduling, epoll complexity, event-loop behavior, coroutine costs, async runtimes, Rust Future semantics and allocation; added matching primary references.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete introduction, seven sections, conclusion, both Mermaid diagrams, and C/Rust examples. Replaced categorical claims with the conditions and qualifications in the revised source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked process/thread, virtual address space, PCB/task_struct/TCB, TLB/PCID, cache locality, non-blocking I/O, epoll ready list, coroutine/goroutine, Future/Poll/Pending/executor, and cooperative scheduling terminology."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "No displayed equations or numeric derivations. Reviewed the O(N)/O(1) discussion, removed the unsupported universal O(1) claim, and removed fixed cycle/nanosecond cost claims."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both Mermaid diagrams and the C/Rust examples with the source. Clarified the Rust snippet is conceptual and requires appropriate types, traits, and an executor. Diagram syntax was inspected but not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added the same five primary references as the source: Linux epoll(7), Linux cache/TLB documentation, Linux PCID documentation, the Rust await reference, and Go Effective Go. URLs are official documentation."
+        }
+      },
+      "limitations": [
+        "Reviewer is Codex (AI); no human or native Arabic-language editor has signed off.",
+        "Diagrams were compared as text but not rendered.",
+        "The Rust snippet is conceptual rather than a standalone program.",
+        "Two other extant translations (Indonesian and Russian) remain unreviewed against this source revision; Thai is absent.",
+        "Article-slice build and static route checks passed; no full production build, visual or assistive-technology review, publication, or live verification has been performed."
+      ]
+    },
+    "post/context-switch-async-await-os/index.id.md": {
+      "source": "post/context-switch-async-await-os/index.md",
+      "sourceHash": "938aa43cded7efbed09708e24fafc161ae89358da882ccfd923d095afe4d24c7",
+      "translationHash": "34043847c763885009cb1c78e28f0b22c7d1cb1cb13f7b75c5d759c396070e9e",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared and corrected the complete Indonesian translation against the revised Japanese source. Corrected overclaims about process/thread models, context-switch costs, TLB handling, CPU caches, C10K memory and scheduling, epoll complexity, event-loop behavior, coroutine costs, async runtimes, Rust Future semantics and allocation; added matching primary references.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete introduction, seven sections, conclusion, both Mermaid diagrams, and C/Rust examples. Replaced categorical claims with the conditions and qualifications in the revised source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked process/thread, virtual address space, PCB/task_struct/TCB, TLB/PCID, cache locality, non-blocking I/O, epoll ready list, coroutine/goroutine, Future/Poll/Pending/executor, and cooperative scheduling terminology."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "No displayed equations or numeric derivations. Reviewed the O(N)/O(1) discussion, removed the unsupported universal O(1) claim, and removed fixed cycle/nanosecond cost claims."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both Mermaid diagrams and the C/Rust examples with the source. Clarified the Rust snippet is conceptual and requires suitable types, traits, and an executor. Diagram syntax was inspected but not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added the same five primary references as the source: Linux epoll(7), Linux cache/TLB documentation, Linux PCID documentation, the Rust await reference, and Go Effective Go. URLs are official documentation."
+        }
+      },
+      "limitations": [
+        "Reviewer is Codex (AI); no human or native Indonesian-language editor has signed off.",
+        "Diagrams were compared as text but not rendered.",
+        "The Rust snippet is conceptual rather than a standalone program.",
+        "One other extant translation (Russian) remains unreviewed against this source revision; Thai is absent.",
+        "Article-slice build and static route checks passed; no full production build, visual or assistive-technology review, publication, or live verification has been performed."
+      ]
+    },
+    "post/context-switch-async-await-os/index.ru.md": {
+      "source": "post/context-switch-async-await-os/index.md",
+      "sourceHash": "938aa43cded7efbed09708e24fafc161ae89358da882ccfd923d095afe4d24c7",
+      "translationHash": "8b7c50905dde50e9ff19ac7ac7e93531ed369b768c9206a0b3fdae49c60bae65",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared and corrected the complete Russian translation against the revised Japanese source. Corrected overclaims about process/thread models, context-switch costs, TLB handling, CPU caches, C10K memory and scheduling, epoll complexity, event-loop behavior, coroutine costs, async runtimes, Rust Future semantics and allocation; added matching primary references.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete introduction, seven sections, conclusion, both Mermaid diagrams, and C/Rust examples. Replaced categorical claims with the conditions and qualifications in the revised source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked process/thread, virtual address space, PCB/task_struct/TCB, TLB/PCID, cache locality, non-blocking I/O, epoll ready list, coroutine/goroutine, Future/Poll/Pending/executor, and cooperative scheduling terminology."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "No displayed equations or numeric derivations. Reviewed the O(N)/O(1) discussion, removed the unsupported universal O(1) claim, and removed fixed cycle/nanosecond cost claims."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both Mermaid diagrams and the C/Rust examples with the source. Clarified the Rust snippet is conceptual and requires suitable types, traits, and an executor. Diagram syntax was inspected but not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added the same five primary references as the source: Linux epoll(7), Linux cache/TLB documentation, Linux PCID documentation, the Rust await reference, and Go Effective Go. URLs are official documentation."
+        }
+      },
+      "limitations": [
+        "Reviewer is Codex (AI); no human or native Russian-language editor has signed off.",
+        "Diagrams were compared as text but not rendered.",
+        "The Rust snippet is conceptual rather than a standalone program.",
+        "Thai translation is absent.",
+        "Article-slice build and static route checks passed; no full production build, visual or assistive-technology review, publication, or live verification has been performed."
+      ]
+    }
+  },
+  "build": {
+    "date": "2026-12-16",
+    "reviewer": "Codex (AI)",
+    "reviewKind": "ai",
+    "command": "hugo --contentDir <temporary article-only content directory> --destination <temporary output> --minify --disableKinds home,section,taxonomy,term,RSS,sitemap,robotsTXT",
+    "hugoVersion": "0.139.0 extended windows/amd64",
+    "result": "success",
+    "generatedLocalizedArticlePages": 13,
+    "staticHtmlChecks": "All 13 pages passed language, canonical, 14 unique hreflang links and alternate targets, code-example and Mermaid-source presence, duplicate-ID, and replacement-character checks.",
+    "evidence": "docs/translation-review/post/context-switch-async-await-os/render-2026-12-16.json",
+    "limitations": [
+      "Isolated article-slice build; not a full production-site build.",
+      "Mermaid source diagrams are present but were not client-side rendered or visually inspected.",
+      "No assistive-technology, deployed-page, or post-publication review performed."
+    ]
+  }
+}

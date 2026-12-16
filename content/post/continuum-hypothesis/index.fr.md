@@ -1,5 +1,5 @@
 ---
-title: "Hypothèse du continu (Continuum Hypothesis) - La question ultime de Cantor et sa conclusion « impossible à prouver ou à réfuter »"
+title: "L’hypothèse du continu : la question de Cantor et son indépendance de ZFC"
 description: "Une plongée approfondie dans l'histoire et le contexte mathématique de l'hypothèse du continu (HC) proposée par Georg Cantor, ainsi que les preuves de son indépendance par Gödel et Cohen."
 slug: "continuum-hypothesis"
 date: "2026-09-14T13:00:00+09:00"
@@ -10,7 +10,7 @@ tags: ["Hypothèse du continu", "Cantor", "Infini", "Mathématiques"]
 
 ## 1. Introduction : Mesurer la taille de l'infini
 
-Dans le monde des mathématiques, le concept d'« infini » a longtemps fait l'objet de débats philosophiques. Cependant, jusqu'à l'apparition de [Georg Cantor](https://kenji.blog/fr/p/cantor/) à la fin du 19e siècle, il n'existait aucune méthode mathématique rigoureuse pour comparer la taille des infinis. Cantor a fondé la théorie des ensembles et a prouvé qu'il existe **différentes tailles** (cardinalités) même pour l'infini.
+L’infini fait depuis longtemps l’objet de débats philosophiques. Dans la seconde moitié du XIXe siècle, [Georg Cantor](https://kenji.blog/fr/p/cantor/) a développé la théorie des ensembles et des méthodes rigoureuses pour comparer les ensembles infinis. Des idées antérieures sur la comparaison des infinis existaient, mais ses travaux ont contribué à établir le cadre mathématique moderne et à montrer que les ensembles infinis peuvent avoir **des cardinalités différentes**.
 
 En considérant l'ensemble des entiers naturels $\mathbb{N}$ et l'ensemble des nombres réels $\mathbb{R}$, [l'argument de la diagonale de Cantor](/fr/p/cantors-diagonal-argument/) a montré que l'ensemble des nombres réels est « strictement plus grand » que l'ensemble des entiers naturels. Le cardinal des entiers naturels est noté $\aleph_0$ (aleph-zéro), et le cardinal des nombres réels est $\mathfrak{c}$ (cardinalité du continu) ou $2^{\aleph_0}$. Selon le théorème de Cantor, $\aleph_0 < 2^{\aleph_0}$.
 
@@ -35,74 +35,66 @@ Par conséquent, pour l'ensemble des entiers naturels $\mathbb{N}$, on a :
 $$ |\mathbb{N}| < |\mathcal{P}(\mathbb{N})| = |\mathbb{R}| $$
 L'HC affirme qu'il n'existe aucune autre cardinalité entre les deux.
 
-## 3. Les tourments de Cantor et la proposition de [David Hilbert](https://kenji.blog/fr/p/hilbert/)
+## 3. Le premier problème de Hilbert
 
-Cantor a passé sa vie à essayer de prouver cette hypothèse, mais n'y est jamais parvenu. Parfois il pensait l'avoir « prouvée », d'autres fois l'avoir « réfutée », et sa santé mentale a été grandement affectée par ce problème difficile.
+Lors du Congrès international des mathématiciens tenu à Paris en 1900, [David Hilbert](https://kenji.blog/fr/p/hilbert/) a présenté 23 problèmes mathématiques. Le **premier problème** portait sur l’hypothèse du continu et le théorème du bon ordre (dans la formulation de l’époque, le problème de bien ordonner les nombres réels). Il est donc inexact de résumer tout le premier problème à la « preuve de l’hypothèse du continu ».
 
-En 1900, lors du deuxième Congrès international des mathématiciens tenu à Paris, [David Hilbert](https://kenji.blog/fr/p/hilbert/) a proposé les « 23 problèmes de [Hilbert](https://kenji.blog/fr/p/hilbert/) » que les mathématiques du 20e siècle devraient résoudre. Le mémorable **premier problème** de cette liste était précisément la « preuve de l'hypothèse du continu ».
+## 4. Axiomatisation de la théorie des ensembles : ZFC
 
-## 4. Axiomatisation de la théorie des ensembles : Le système d'axiomes ZFC
+Les axiomes de **ZFC** constituent l’une des principales formalisation de la théorie des ensembles, développée à partir des travaux d’Ernst Zermelo, d’Adolf Fraenkel et d’autres. ZFC désigne la théorie des ensembles de Zermelo-Fraenkel avec l’axiome du choix. Elle est largement utilisée en mathématiques, parmi d’autres approches des fondements.
 
-Pour prouver l'hypothèse du continu, il fallait d'abord définir rigoureusement ce qu'est un « ensemble » et quelles opérations sont permises. Le **système d'axiomes ZFC** (Théorie des ensembles de Zermelo-Fraenkel avec l'axiome du choix), développé par Ernst Zermelo et Adolf Fraenkel, est devenu le fondement standard des mathématiques modernes.
-
-Le système d'axiomes ZFC est composé des 9 axiomes (ou schémas d'axiomes) suivants.
-1. Axiome d'extensionnalité
-2. Axiome de l'ensemble vide
+Une liste courante distingue les schémas de Séparation et de Remplacement ; le nombre total dépend du regroupement des axiomes :
+1. Axiome d’extensionnalité
+2. Axiome de l’ensemble vide
 3. Axiome de la paire
 4. Axiome de la réunion
-5. Axiome de l'ensemble des parties
-6. Schéma d'axiomes de remplacement (ou de compréhension)
-7. Axiome de l'infini
-8. Axiome de fondation (ou de régularité)
-9. Axiome du choix (Axiom of Choice)
+5. Axiome de l’ensemble des parties
+6. Schéma de Séparation (sélectionner des sous-ensembles définissables)
+7. Schéma de Remplacement (former l’image d’un ensemble par une fonction définissable)
+8. Axiome de l’infini
+9. Axiome de fondation ou de régularité
+10. Axiome du choix
 
-En utilisant ces axiomes, les mathématiciens ont essayé de déterminer si l'HC était vraie ou fausse.
+## 5. [Kurt Gödel](https://kenji.blog/fr/p/godel/) et l’univers constructible
 
-## 5. [Kurt Gödel](https://kenji.blog/fr/p/godel/) et « l'univers constructible »
+En 1940, [Kurt Gödel](https://kenji.blog/fr/p/godel/) a montré que **si ZFC est cohérente, alors ZFC augmenté de HC l’est aussi**. C’est un résultat de cohérence relative ; il ne démontre pas la cohérence de ZFC elle-même.
 
-En 1940, [Kurt Gödel](https://kenji.blog/fr/p/godel/) a publié un résultat étonnant. Il a prouvé que si l'on suppose que le système d'axiomes ZFC est non contradictoire, **« l'ajout de l'HC au système d'axiomes ZFC n'introduit pas de contradiction »** .
-
-Gödel a construit un modèle d'ensembles appelé **Univers constructible** (Constructible Universe, $L$). Dans $L$, tous les ensembles sont construits de manière hiérarchique par des formules logiques. Gödel a montré que dans ce $L$, tous les axiomes ZFC sont satisfaits, et de plus, l'**HC est également vraie** .
-
-Cela a établi qu'il est « impossible de réfuter l'HC à partir du système d'axiomes ZFC (l'HC est relative et cohérente avec ZFC) ».
+Gödel a étudié l’univers constructible $L$. Les axiomes de ZFC et HC y sont satisfaits. Le résultat signifie donc que, si ZFC est cohérente, ajouter HC ne produit pas de contradiction. À lui seul, il ne montre pas que ZFC ne peut pas réfuter HC.
 
 ```mermaid
 graph TD
-    ZFC["Axiomes ZFC"]
-    L["Univers constructible (L)"]
-    CH["Hypothèse du continu (HC)"]
-    ZFC -->|"est modélisé par"| L
-    L -->|"satisfait"| CH
-    ZFC -.->|"ne peut pas réfuter"| CH
+    ZFC["ZFC axioms"]
+    L["Constructible Universe (L)"]
+    CH["Continuum Hypothesis (CH)"]
+    ZFC -->|"Con(ZFC) implies Con(ZFC + CH)"| CH
+    L -->|"satisfies"| CH
 ```
 
-## 6. Paul Cohen et le « forcing »
+## 6. Paul Cohen et le forcing
 
-En 1963, plus de 20 ans après les résultats de Gödel, Paul Cohen a publié un résultat encore plus étonnant. Il a inventé une technique mathématique complètement nouvelle appelée le **forcing** , et a montré qu'il est **« également impossible de prouver l'HC à partir du système d'axiomes ZFC »** .
+En 1963, Paul Cohen a utilisé le **forcing** pour montrer que **si ZFC est cohérente, alors ZFC augmenté de la négation de HC l’est aussi**.
 
-Cohen a développé une méthode pour étendre un nouveau modèle en ajoutant de nouveaux ensembles (filtre générique) de l'extérieur à un modèle existant satisfaisant ZFC. En utilisant ce forcing, il a construit un modèle **« qui satisfait ZFC, mais où l'HC est fausse (par exemple, la cardinalité des nombres réels devient $\aleph_2$) »** .
+Une extension par forcing se construit à partir d’un filtre $G$ générique sur un modèle de base $M$, pour obtenir $M[G]$. Sous des hypothèses appropriées, on obtient un modèle de ZFC où HC est fausse. Donner au continu la cardinalité $\aleph_2$ est un exemple de construction de ce type.
 
 ```mermaid
 graph TD
-    M["Modèle de base (ZFC)"]
-    G["Filtre générique"]
-    MG["Extension générique M[G]"]
+    M["Ground Model (ZFC)"]
+    G["Generic Filter"]
+    MG["Generic Extension M[G]"]
     M -->|"forcing"| MG
-    G -->|"ajouté à"| MG
-    MG -->|"satisfait"| NOT_CH["Non HC"]
+    G -->|"generic over M"| MG
+    MG -->|"satisfies"| NOT_CH["Not CH"]
 ```
 
-## 7. Conclusion : Une « indépendance » impossible à prouver ou à réfuter
+## 7. Conclusion : l’indépendance
 
-En combinant les travaux de Gödel et de Cohen, il a été établi que l'hypothèse du continu **ne peut être ni prouvée ni réfutée** à partir du système d'axiomes ZFC. On dit qu'une telle proposition est **indépendante** (Independent) du système d'axiomes.
+Ensemble, les résultats de Gödel et de Cohen montrent, sous l’hypothèse que ZFC est cohérente, que ZFC ne démontre ni HC ni sa négation. En ce sens, HC est **indépendante** de ZFC.
 
-Cela a provoqué un choc immense dans la communauté mathématique. Qu'est-ce que la vérité mathématique, au juste ? Le système d'axiomes que nous avons adopté (ZFC) était incomplet pour déterminer la véritable taille de l'ensemble des nombres réels (cela peut également être considéré comme une manifestation du théorème d'incomplétude de Gödel).
+Cela signifie que ZFC seule ne détermine pas la cardinalité du continu. Le sujet est lié aux questions de fondements soulevées par les théorèmes d’incomplétude de Gödel, mais l’indépendance de HC n’est pas simplement un cas de ces théorèmes.
 
-### Perspectives de la théorie des ensembles moderne
+### Perspectives de la théorie des ensembles actuelle
 
-Même après qu'il a été découvert que l'hypothèse du continu est indépendante, les mathématiciens n'ont pas arrêté de réfléchir. Aujourd'hui, des tentatives continuent d'être faites pour déterminer la vérité de l'hypothèse du continu en ajoutant de nouveaux axiomes (comme l'axiome des grands cardinaux ou l'axiome de forcing) à ZFC.
-
-Par exemple, dans des cadres comme la $\Omega$-logique étudiée par W. Hugh Woodin et d'autres, il a été proposé que si l'on suppose certains axiomes forts, il est plus naturel de considérer que l'HC est « fausse ». D'un autre côté, d'autres points de vue soutiennent qu'il est souhaitable que l'HC soit « vraie », et aucune conclusion définitive n'a encore été atteinte.
+Les chercheurs étudient si des axiomes supplémentaires, comme ceux des grands cardinaux ou les axiomes de forcing, peuvent orienter la question de HC. Dans des cadres tels que la logique Ω de W. Hugh Woodin, certains arguments en faveur de HC fausse reposent sur des axiomes forts. D’autres estiment qu’il serait préférable que HC soit vraie ; il n’existe pas de conclusion définitive commune.
 
 ## 8. Exploration approfondie du contexte mathématique
 
@@ -129,16 +121,23 @@ Cohen a construit un forcing qui ajoute une grande quantité nouvelle (par exemp
 
 ## 9. Implications philosophiques
 
-L'indépendance de l'HC soulève des questions profondes dans la philosophie des mathématiques entre le « platonisme » et le « formalisme ».
-- **Point de vue platoniste** : Le monde idéal des ensembles est unique, et l'HC a nécessairement une valeur de vérité objective, soit « vraie », soit « fausse ». Le fait que ZFC ne puisse pas la déterminer est dû au fait que ZFC est un système d'axiomes incomplet limité par les capacités de la cognition humaine.
-- **Point de vue formaliste** : Les mathématiques ne sont qu'un jeu consistant à manipuler des symboles selon des règles logiques à partir d'axiomes. Tout comme pour l'axiome des parallèles en géométrie euclidienne, différents univers mathématiques tels qu'« une théorie des ensembles où l'HC est vraie » et « une théorie des ensembles où l'HC est fausse » existent simplement en parallèle.
+L’indépendance de HC concerne aussi la philosophie des mathématiques, dont les positions sont diverses.
+- **Un point de vue platonicien** considère que les objets mathématiques existent indépendamment des notations humaines et que HC possède une valeur de vérité objective. Les platoniciens peuvent néanmoins diverger sur les axiomes à accepter.
+- **Un accent formaliste** porte sur l’étude des systèmes formels et de leurs preuves. La cohérence relative de ZFC+HC et de ZFC+¬HC permet de comparer des systèmes ayant des axiomes différents. Réduire le formalisme à l’idée que « les mathématiques ne sont qu’un jeu » est excessif.
 
 ## 10. Résumé
 
-L'exploration de la hiérarchie infinie dont rêvait [Georg Cantor](https://kenji.blog/fr/p/cantor/) a connu une conclusion dramatique, « impossible à prouver ou à réfuter », grâce à deux génies, Gödel et Cohen. Cependant, cela ne signifie en aucun cas la défaite des mathématiques. Au contraire, cela a donné naissance à un outil puissant qu'est le forcing, faisant évoluer le domaine de la théorie des ensembles pour devenir plus riche et complexe que jamais.
+Gödel et Cohen ont montré, en supposant ZFC cohérente, que l’ajout de HC ou de sa négation à ZFC est cohérent. C’est l’indépendance de HC par rapport à ZFC. Les travaux ultérieurs, notamment le forcing, ont ouvert d’autres voies pour étudier les modèles de la théorie des ensembles et les axiomes supplémentaires.
 
-L'hypothèse du continu continue de nous poser les questions fondamentales : « Qu'est-ce que l'infini ? » et « Qu'est-ce que la vérité mathématique ? ».
+L’hypothèse du continu reste un exemple important dans l’étude des cardinaux infinis et des fondements des mathématiques.
 
 ## Supplément : Nouvelles réflexions sur l'infini
 
 L'exploration de l'infini en mathématiques se poursuit activement depuis Cantor jusqu'à nos jours. Depuis la preuve de l'indépendance de l'hypothèse du continu, nous avons appris que l'on peut dessiner divers « univers » selon le choix du système d'axiomes. Le débat sur la question de savoir si les objets mathématiques existent réellement dans le monde physique ou s'ils sont de pures créations de l'esprit humain est entré dans une nouvelle phase, se croisant avec le traitement de l'infini dans la théorie de l'information et la mécanique quantique.
+
+
+### Références
+
+- David Hilbert, [Mathematical Problems](https://www.ams.org/bull/1902-08-10/S0002-9904-1902-00923-3/S0002-9904-1902-00923-3.pdf), *Bulletin of the American Mathematical Society*, 1902.
+- Kurt Gödel, [The Consistency of the Continuum Hypothesis](https://press.princeton.edu/books/paperback/9780691079271/consistency-of-the-continuum-hypothesis), Princeton University Press.
+- Paul J. Cohen, [The independence of the continuum hypothesis](https://pmc.ncbi.nlm.nih.gov/articles/PMC221287/), *Proceedings of the National Academy of Sciences*, 1963.

@@ -1,63 +1,60 @@
 ---
-title: 'Apa Itu 5 Komponen Utama Komputer? Pengetahuan Dasar Hardware dan Software yang Wajib Diketahui Pemula IT'
-date: "2026-09-24T19:44:38+09:00"
+title: "Pengetahuan Dasar Komputer"
 slug: "KomputerのPengetahuan Dasar"
 date: 2024-09-19T01:10:20+09:00
 tags: ["Komputer", "Pengetahuan Dasar"]
 draft: false
 image: "img.webp"
 categories: ["it-technology"]
-description: 'Menjelaskan cara kerja komputer secara sederhana untuk pemula IT. Merangkum pengetahuan dasar yang perlu diketahui sebagai fondasi IT, mulai dari peran ''5 Komponen Utama'' (Input, Output, Penyimpanan, Kontrol, dan Pemrosesan) hingga hubungan antara perangkat keras dan perangkat lunak (program).'
+description: "Pengantar fungsi komputer dan cara menjalankan program, disertai contoh penjumlahan C++ dengan validasi masukan."
 ---
-
 # Pengetahuan Dasar Komputer
 
-Halaman ini menjelaskan apa itu komputer.
+Apa itu komputer?
 
-## Definisi Komputer
-Komputer adalah mesin yang memiliki lima perangkat berikut.
+## Definisi komputer
 
-1. Perangkat input (masukan)
-2. Perangkat output (keluaran)
-3. Perangkat penyimpanan (memori)
-4. Perangkat kontrol (pengendali)
-5. Perangkat aritmatika
+Model dasar membagi fungsi komputer menjadi lima unit berikut:
 
-Secara kasar, komputer adalah mesin yang menerima `input` tertentu, melakukan `pemrosesan` tertentu, dan `mengeluarkan` hasilnya.
-Ia dapat `menyimpan` data yang dimasukkan, `menghitung`, dan `mengeluarkan` data tersebut. Perangkat `kontrol` memiliki peran untuk mengendalikan keempat perangkat yang disebutkan sebelumnya.
+1. Unit masukan
+2. Unit keluaran
+3. Unit penyimpanan
+4. Unit kontrol
+5. Unit aritmetika dan logika
+
+Model pengantar yang umum menjelaskan komputer melalui lima fungsi ini. Ini adalah model konseptual, bukan berarti setiap komputer memiliki lima komponen fisik yang terpisah. Dalam praktiknya, beberapa fungsi dapat digabungkan dalam CPU atau system-on-chip.
 
 ## Apa yang dibutuhkan untuk menjalankan komputer
-Untuk menjalankan komputer, selain perangkat keras (hardware), program (software) juga diperlukan.
 
-Program memberi tahu komputer pemrosesan apa yang harus dilakukan. Program ditulis dalam format yang dapat dipahami oleh komputer.
+Selain perangkat keras, komputer memerlukan program (perangkat lunak) yang menentukan tugas. Program ditulis dalam bahasa pemrograman dan dijalankan dengan compiler, interpreter, atau alat lain; caranya bergantung pada bahasa dan lingkungannya.
 
-Sebagai contoh program, terdapat hal berikut:
-Program untuk mencari jumlah dari 1 hingga bilangan bulat yang dimasukkan
+Program C++ untuk menjumlahkan bilangan bulat dari 1 sampai nilai yang dimasukkan (menerima 1 sampai 2.000.000.000)
+
 ```cpp
 #include <iostream>
-using namespace std;
 
 int main() {
-    // Mengalokasikan ruang memori yang diperlukan
-    int n, sum = 0;
-    
-    // Output
-    cout << "Masukkan bilangan bulat: ";
-    
-    // Input 
-    cin >> n;
-    
-    // Perhitungan
-    for (int i = 1; i <= n; i++) { // Perhitungan
+    long long n;
+    std::cout << "Masukkan bilangan bulat n: ";
+    if (!(std::cin >> n) || n < 1 || n > 2000000000LL) {
+        std::cerr << "Masukkan bilangan bulat antara 1 dan 2.000.000.000.\n";
+        return 1;
+    }
+
+    long long sum = 0;
+    for (long long i = 1; i <= n; ++i) {
         sum += i;
     }
-    
-    // Output
-    cout << "Jumlah dari 1 hingga " << n << " adalah " << sum << "." << endl;
-    
-    // Selesai
+
+    std::cout << "Jumlah dari 1 hingga " << n << " adalah " << sum << "\n";
     return 0;
 }
 ```
 
-Program diubah menjadi bahasa mesin oleh kompilator dan diubah menjadi format yang dapat dieksekusi oleh komputer.
+Program dapat dijalankan dengan beberapa cara. Compiler dapat menghasilkan kode mesin; interpreter dapat menjalankan instruksi, atau runtime menerjemahkan representasi perantara.
+
+## Bacaan lanjutan
+
+- [ANU COMP2300: Computer systems (unit fungsi dasar)](https://comp.anu.edu.au/courses/comp2300/assets/lectures/2024-lectures/week1.pdf)
+- [LLVM: Compiler Architecture (representasi perantara dan kompilasi)](https://llvm.org/devmtg/2008-08-23/llvm_intro.pdf)
+- [C++ draft: Basic types (rentang tipe bilangan bulat bertanda)](https://eel.is/c++draft/basic.fundamental)

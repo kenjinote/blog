@@ -3,6 +3,7 @@ title: "Leonhard Euler: Raksasa Matematika, Kehidupan, dan Prestasinya"
 description: "Leonhard Euler, salah satu matematikawan terhebat dalam sejarah. Penjelasan mendetail tentang kehidupannya yang dramatis serta kontribusinya yang tak ternilai bagi matematika, fisika, dan astronomi."
 slug: "euler"
 date: "2026-09-20T19:10:00+09:00"
+lastmod: 2026-12-13
 image: "eyecatch.jpg"
 categories: ["mathematics", "biography"]
 tags: ["Euler", "Sejarah Matematika", "Jenius", "Fisika"]
@@ -20,7 +21,7 @@ Euler lahir pada tanggal 15 April 1707, di Basel, Swiss. Ayahnya, Paul Euler, ad
 
 Bakat matematika Euler sangat menonjol sejak kecil. Saat masuk ke Universitas Basel, ia awalnya mempelajari filsafat dan teologi, namun ia segera menarik perhatian Johann Bernoulli, adik laki-laki Jacob. Johann adalah salah satu matematikawan terbesar di Eropa saat itu, dan ia segera menyadari bakat luar biasa Euler.
 
-Berkat bujukan kuat dari Johann Bernoulli, Paul mengizinkan putranya untuk mengejar ilmu matematika daripada teologi. Inilah momen lahirnya raksasa besar di dunia matematika. Seandainya ia terus mempelajari teologi pada saat itu, perkembangan sains dan teknologi modern mungkin akan tertunda berabad-abad lamanya.
+Berkat bujukan kuat dari Johann Bernoulli, Paul mengizinkan putranya untuk mengejar ilmu matematika daripada teologi. Keputusan ini memungkinkan Euler menekuni bidang yang kemudian menjadi pusat kariernya.
 
 ## 2. Kesuksesan di St. Petersburg dan Berlin
 
@@ -46,11 +47,11 @@ flowchart TD
 
 ## 3. Kebutaan dan Ingatan Luar Biasa
 
-Bagian penting dari kisah hidup Euler adalah perjuangannya melawan penurunan penglihatan. Sekitar tahun 1738, ia menderita demam parah dan hampir sepenuhnya kehilangan penglihatan di mata kanannya. Namun, ia dikabarkan memandang musibah ini secara positif, dengan mengatakan bahwa ini berarti lebih sedikit gangguan sehingga ia dapat berkonsentrasi lebih baik pada matematika.
+Menurut catatan autobiografinya, masalah penglihatan Euler mulai pada 1738 dan ia mengaitkannya dengan ketegangan mata akibat pekerjaan kartografi. Pada 1740, sebagian besar penglihatan mata kanannya telah hilang.
 
-Tragisnya, setelah kembali ke St. Petersburg pada tahun 1766, ia kehilangan penglihatan di mata kirinya akibat katarak. Meski sepenuhnya tenggelam dalam kegelapan, produktivitas matematika Euler tidak menurun.
+Setelah kembali ke St. Petersburg pada 1766, suatu penyakit memperburuk penglihatannya. Operasi katarak pada 1771 memulihkan penglihatannya selama beberapa hari, tetapi setelah itu ia menjadi buta total.
 
-Ia memiliki ingatan dan kemampuan berhitung yang luar biasa. Ia menghafal rumus-rumus rumit dan sejumlah besar data astronomi tentang orbit bulan dan matahari, lalu mendiktekannya kepada juru tulis sehingga ia dapat terus menghasilkan karya baru hampir setiap minggu bahkan setelah ia buta. Dikabarkan bahwa makalah yang ia tulis selama periode ini mencapai hampir separuh dari seluruh karya dalam hidupnya.
+Euler terus bekerja dengan bantuan putra-putranya, kolega, dan para asistennya, mendiskusikan gagasan serta mendiktekan naskah. Sejarawan mencatat bahwa hampir separuh karyanya dihasilkan setelah ia kembali ke St. Petersburg, ketika penglihatannya sangat terganggu.
 
 ## 4. Pencapaian Matematika yang Mengubah Sejarah
 
@@ -89,16 +90,16 @@ graph TD
     B -->|"Jembatan 7"| D
 ```
 
-Ia membuktikan secara matematis bahwa agar ada jalur yang melewati setiap jembatan tepat satu kali (jalur Euler), jumlah daratan yang dihubungkan oleh sejumlah ganjil jembatan (simpul ganjil) harus tepat 0 atau 2. Dalam kasus Königsberg, semua daratan adalah simpul ganjil, yang membuktikan bahwa tugas tersebut mustahil.
+Pada graf terhubung, lintasan terbuka yang melewati setiap sisi tepat sekali ada jika dan hanya jika terdapat 0 atau 2 simpul berderajat ganjil; lintasan tertutup yang kembali ke awal mensyaratkan semua derajat genap. Keempat daratan Königsberg berderajat ganjil, jadi kedua jenis lintasan mustahil.
 
 Penemuan ini sangat revolusioner, meletakkan dasar bagi **[teori graf](/id/p/graph-theory-dijkstra-a-star/)** dan **topologi** modern.
 
-### 4.3 Identitas Euler
+### 4.3 [Identitas Euler](/id/p/eulers-identity/)
 
 Sering dipuji sebagai "rumus terindah" dalam matematika adalah **[Identitas Euler](/id/p/eulers-identity/)**.
 
 $$
-e^{i\pi} + 1 = 0 \quad (\text{Identitas Euler})
+e^{i\pi} + 1 = 0
 $$
 
 Persamaan singkat ini dengan elegan menghubungkan lima konstanta matematika yang sangat penting:
@@ -136,3 +137,8 @@ Dalam buku pelajaran matematika yang kita pelajari hari ini, jejak Euler terasa 
 [Leonhard Euler](https://kenji.blog/id/p/euler/) bukan hanya seorang jenius dalam berhitung; ia memiliki intuisi dan wawasan yang luar biasa, memungkinkan dirinya memecahkan struktur-struktur esensial dari fenomena rumit dan mengungkapkannya dalam rumus dan konsep yang indah.
 
 Bahkan dalam kondisi putus asa saat ia kehilangan penglihatannya, Euler tidak pernah kehilangan hasratnya terhadap matematika, ia terus menjelajahi alam semesta pemikirannya dengan ingatan dan konsentrasi yang luar biasa. Rumus dan teorema indah yang ia tinggalkan akan selamanya bersinar sebagai kekayaan intelektual umat manusia. Hidupnya mengajarkan kita betapa hebat dan mulianya jiwa manusia.
+
+## Sumber pilihan
+
+- [Biografi Euler, MacTutor History of Mathematics](https://mathshistory.st-andrews.ac.uk/Biographies/Euler/)
+- [Sirkuit dan lintasan Euler, OpenStax](https://openstax.org/books/contemporary-mathematics/pages/12-5-euler-circuits)

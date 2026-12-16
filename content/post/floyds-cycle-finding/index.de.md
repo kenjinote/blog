@@ -1,6 +1,5 @@
 ---
 title: "Floyds Algorithmus zur Zykluserkennung (Hase-und-Igel-Algorithmus)"
-date: "2026-09-24T19:44:38+09:00"
 image: "eyecatch.jpg"
 date: 2026-09-14T00:00:00+09:00
 description: "Wir erklären Floyds Algorithmus zur Zykluserkennung (Hase-und-Igel-Algorithmus), einen berühmten Algorithmus zum Finden von Zyklen in Listen und Graphen, detailliert mit Diagrammen, mathematischen Formeln und Implementierungen in C++ und Rust."
@@ -17,13 +16,13 @@ slug: "floyds-cycle-finding"
 
 In der Informatik ist die Erkennung, ob eine Datenstruktur unerwartete "Zyklen" (Schleifen) enthält, von entscheidender Bedeutung, beispielsweise um Endlosschleifen zu vermeiden. Eine der elegantesten Methoden zur Lösung dieses Problems ist **Floyds Algorithmus zur Zykluserkennung** (Floyd's cycle-finding algorithm).
 
-Da dieser Algorithmus zwei Zeiger mit unterschiedlichen Geschwindigkeiten (die oft pseudomäßig "Hase" und "Igel" genannt werden) verwendet, ist er auch weithin als **Hase-und-Igel-Algorithmus** (Tortoise and Hare Algorithm) bekannt.
+Da dieser Algorithmus [zwei Zeiger](https://kenji.blog/de/p/c-language-pointers-memory-management-stack-heap/) mit unterschiedlichen Geschwindigkeiten (die oft pseudomäßig "Hase" und "Igel" genannt werden) verwendet, ist er auch weithin als **Hase-und-Igel-Algorithmus** (Tortoise and Hare Algorithm) bekannt.
 
 In diesem Artikel werden wir die Funktionsweise dieses Algorithmus, seinen mathematischen Hintergrund sowie konkrete Implementierungsbeispiele in C++ und [Rust](https://kenji.blog/de/p/webassembly-wasm-current-future/) im Detail erläutern.
 
 ## Was ist Zykluserkennung?
 
-Wenn man in einer einfach verketteten Liste (Singly Linked List) oder einem [Zustand](https://kenji.blog/de/p/state-management-history-redux-context-recoil-zustand/)sübergangsgraphen von einem bestimmten Knoten aus navigiert und dabei wieder zu einem zuvor besuchten Knoten gelangt, nennt man diese Struktur einen **Zyklus**.
+Wenn man in einer einfach verketteten Liste (Singly Linked List) oder einem [Zustandsübergangsgraphen](https://kenji.blog/de/p/tree-graph-data-structures-search-dfs-bfs-dijkstra/) von einem bestimmten Knoten aus navigiert und dabei wieder zu einem zuvor besuchten Knoten gelangt, nennt man diese Struktur einen **Zyklus**.
 
 Betrachten wir zum Beispiel die folgende verkettete Liste:
 
@@ -90,7 +89,7 @@ Somit ist die Gesamtlänge des Zyklus $C = y + z$.
 Wenn Igel und Hase kollidieren, sind ihre jeweiligen zurückgelegten Entfernungen:
 
 - Entfernung des Igels: $d_T = x + y$
-- Entfernung des Hasen: $d_H = x + y + kC$ ($k$ ist die Anzahl der Runden, die der Hase im Zyklus gelaufen ist)
+- Entfernung des Hasen: $d_H = x + y + kC$ ($k \ge 1$ gibt an, um wie viele vollständige Zykluslängen die Strecke des Hasen die des Igels übersteigt)
 
 Da sich der Hase doppelt so schnell wie der Igel bewegt, gilt die folgende Gleichung:
 
@@ -303,9 +302,9 @@ fn main() {
 
 Dieser Algorithmus besitzt hervorragende Leistungseigenschaften.
 
-- **Zeitkomplexität**: $O(N)$
-  Der Hase bewegt sich maximal $N$ Schritte, bis er in den Zyklus eintritt, und nachdem er in den Zyklus eingetreten ist, bewegt er sich maximal um die Zykluslänge $C$ Schritte, bevor er den Igel einholt. Da $C \le N$, bleibt die Gesamtzahl der Schritte in linearer Zeit.
-- **Speicherkomplexität**: $O(1)$
+- **Zeitkomplexität**: [$O(N)$](https://kenji.blog/de/p/time-space-complexity-big-o-notation-examples/)
+  Sei $\mu$ die Anzahl der Knoten vor dem Zykluseintritt und $C$ die Zykluslänge; insgesamt gibt es also $N = \mu + C$ Knoten. Der Igel erreicht den Zyklus nach höchstens $\mu$ Iterationen; zu diesem Zeitpunkt befindet sich auch der Hase im Zyklus. Danach verringert sich ihr relativer Abstand pro Iteration um einen Knoten, sodass sie sich nach höchstens weiteren $C$ Iterationen treffen. Die Kollision tritt somit nach höchstens $\mu + C = N$ Iterationen auf; die Laufzeit beträgt daher $O(N)$.
+- **Speicherkomplexität**: [$O(1)$](https://kenji.blog/de/p/time-space-complexity-big-o-notation-examples/)
   Da besuchte Knoten nicht in einem Hash-Set oder ähnlichem gespeichert werden müssen und lediglich zwei Zeigervariablen gepflegt werden, bleibt der zusätzliche Speicherbedarf konstant.
 
 ## Weitere Anwendungsbeispiele
@@ -313,10 +312,10 @@ Dieser Algorithmus besitzt hervorragende Leistungseigenschaften.
 Floyds Algorithmus zur Zykluserkennung wird nicht nur für das Erkennen von Zyklen in verketteten Listen eingesetzt, sondern findet auch in verschiedenen anderen Algorithmen Anwendung.
 
 1. **Pollards Rho-Methode ($\rho$) zur Primfaktorzerlegung**:
-   Dies ist ein Algorithmus, der effizient die Primfaktoren riesiger zusammengesetzter Zahlen findet, indem er ausnutzt, dass die Ausgabesequenz eines Zufallszahlengenerators in einen Zyklus eintritt. Es ist ein leistungsstarker Algorithmus zur Primfaktorzerlegung, der auch in der Kryptographie verwendet wird.
+   Pollards Rho-Verfahren iteriert eine Funktion modulo $n$ und erzeugt so eine Folge in einem endlichen Zustandsraum, die schließlich periodisch wird. Durch Zykluserkennung und die Berechnung des größten gemeinsamen Teilers der Differenz zweier Folgenglieder mit $n$ wird ein nichttrivialer Teiler einer zusammengesetzten Zahl gesucht. Für die Zykluserkennung kann Floyds Methode verwendet werden ([Wolfram MathWorld](https://mathworld.wolfram.com/PollardRhoFactorizationMethod.html)).
 2. **Erkennung doppelter Zahlen (Find the Duplicate Number)**:
    Angenommen, es gibt ein Array mit $N+1$ Elementen, deren Werte im Bereich von $1$ bis $N$ liegen. Nach dem Schubfachprinzip muss mindestens eine Zahl doppelt vorhanden sein. Indem man die Elemente im Array als "Zeiger auf den nächsten Index" behandelt, kann diese Methode angewendet werden, um das doppelte Element als Startpunkt des Zyklus zu finden, während der Arrayspeicher auf $O(1)$ gehalten wird. Dies ist ein häufiges Problem bei bekannten Programmierinterviews (z. B. LeetCode).
-   Konkret, gegeben sei das Array `nums`. Der [Zustand](https://kenji.blog/de/p/state-management-history-redux-context-recoil-zustand/)sübergang wird definiert als `next_node = nums[current_node]`. Das Vorhandensein eines doppelten Wertes bedeutet, dass es Übergänge von mehreren verschiedenen Indizes zu demselben Wert (also demselben nächsten Knoten) gibt, was den Eingang zu einem Zyklus bildet. Indem man den Hase-und-Igel-Algorithmus direkt anwendet, kann man somit den doppelten Wert (den Startpunkt des Zyklus) mit einer Zeitkomplexität von $O(N)$ und einer Speicherkomplexität von $O(1)$ identifizieren.
+   Konkret, gegeben sei das Array `nums`. Der Zustandsübergang wird definiert als `next_node = nums[current_node]`. Das Vorhandensein eines doppelten Wertes bedeutet, dass es Übergänge von mehreren verschiedenen Indizes zu demselben Wert (also demselben nächsten Knoten) gibt, was den Eingang zu einem Zyklus bildet. Indem man den Hase-und-Igel-Algorithmus direkt anwendet, kann man somit den doppelten Wert (den Startpunkt des Zyklus) mit einer Zeitkomplexität von $O(N)$ und einer Speicherkomplexität von $O(1)$ identifizieren.
 
 ```mermaid
 graph TD

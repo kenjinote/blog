@@ -1,204 +1,191 @@
 ---
-title: "O Argumento do Juízo Final (Doomsday Argument): O 'limite de tempo para a extinção humana' deduzido pela Teoria das Probabilidades"
-date: "2026-09-24T19:44:38+09:00"
+title: "Argumento do Juízo Final: a ordem de nascimento pode revelar o futuro da humanidade?"
 image: "eyecatch.jpg"
 date: 2026-09-14T00:00:51+09:00
-description: "Em que ponto da história humana nos encontramos? Explicamos o 'Argumento do Juízo Final', que prevê de forma probabilística a extinção da humanidade usando o Princípio de Copérnico e a Inferência Bayesiana, utilizando fórmulas e diagramas."
+description: "Uma apresentação do Argumento do Juízo Final como debate probabilístico sobre ordem de nascimento e seleção de observadores, com suas premissas e limitações."
 categories: ["probability-theory", "thought-experiment", "philosophy"]
 tags: ["Inferência Bayesiana", "Argumento do Juízo Final", "Doomsday Argument", "Matemática"]
 slug: "doomsday-argument"
 ---
+---
+## 1. Introdução: vivemos em uma era “especial”?
 
-## 1. Introdução: Estaremos a viver numa era "especial"?
+Quando a humanidade vai desaparecer? A pergunta aparece há muito tempo na religião, na filosofia e na ficção científica. O **Argumento do Juízo Final** (Doomsday Argument) usa o raciocínio probabilístico sobre nossa posição entre os observadores para discutir quantas pessoas poderão nascer no futuro.
 
-Quando é que a humanidade será extinta? Esta questão há muito que tem sido tratada como tema da religião, filosofia e ficção científica. No entanto, desde os anos de 1980, começaram a surgir investigadores que tentaram uma abordagem matemática a esta questão recorrendo à **Teoria das Probabilidades** e à **Inferência Bayesiana**. Este é o **Argumento do Juízo Final (Doomsday Argument)** que introduziremos hoje.
+O argumento é associado a trabalhos de Brandon Carter e John Leslie e foi desenvolvido como um debate sobre seleção de observadores e ordem de nascimento. Sua conclusão depende de como os observadores são amostrados, de qual classe de referência se escolhe e das probabilidades prévias atribuídas às hipóteses. O argumento delta-t de J. Richard Gott é relacionado, mas distinto: parte de uma hipótese sobre a posição temporal de uma observação.
 
-O Argumento do Juízo Final foi primeiramente proposto pelo físico Brandon Carter e posteriormente refinado pelo filósofo John Leslie, o astrofísico J. Richard Gott e Nick Bostrom, entre outros. O que é surpreendente neste raciocínio é que deduz previsões extremamente pessimistas para o tempo de vida da humanidade baseando-se apenas nos "princípios de probabilidade" e na "inferência estatística", sem o uso de complexos modelos de alterações climáticas, simulações de guerra nuclear ou a probabilidade de colisões com asteróides.
+Neste artigo, apresentamos uma analogia com urnas, um modelo bayesiano finito, o argumento delta-t e algumas objeções. Os números servem para ilustrar os pressupostos; não constituem uma previsão empírica da data de extinção humana.
 
-Neste artigo, vamos detalhar a estrutura lógica deste **Argumento do Juízo Final**, começando pelo Princípio de Copérnico, subjacente a este, e pelas fórmulas da inferência Bayesiana, até às objeções e importância na era moderna, com a ajuda de diagramas.
+## 2. Contexto: princípio copernicano e seleção de observadores
 
-## 2. A Filosofia Subjacente: O Princípio de Copérnico e o Princípio Antrópico
+Uma ideia de contexto é o **princípio copernicano**: na cosmologia, não se pressupõe que nossa localização seja privilegiada em escalas suficientemente grandes. O raciocínio baseado na ordem de nascimento, porém, não decorre automaticamente desse princípio. Ele exige hipóteses adicionais sobre como os observadores são escolhidos e agrupados.
 
-A chave para uma profunda compreensão do Argumento do Juízo Final é o **Princípio de Copérnico (Copernican Principle)**. Esta é a regra empírica de que "não somos um observador especial no universo" e é uma das premissas fundamentais na astronomia.
+O modelo heliocêntrico colocou a Terra entre os planetas que orbitam o Sol. A cosmologia moderna também não supõe um lugar privilegiado no Universo em grandes escalas. Essas ideias incentivam cautela ao raciocinar sobre a posição do observador e os efeitos de seleção.
 
-Olhando para a história, a Terra não era o centro do Universo (Heliocentrismo), o Sistema Solar não era o centro da Via Láctea, e a nossa galáxia não é o centro do Universo. A humanidade sempre fez avançar a ciência ao aceitar o facto de que "nós não estamos numa posição especial".
+O Argumento do Juízo Final combina essas intuições com uma hipótese de seleção de observadores no tempo ou na ordem de nascimento. Em termos práticos, trata a própria pessoa como se tivesse sido escolhida aleatoriamente de uma classe de referência definida. Essa hipótese é controversa e não equivale ao princípio copernicano.
 
-O Argumento do Juízo Final expande este Princípio de Copérnico não só ao "espaço", mas também ao "tempo" e à "ordem de nascimento".
-Isto é, considera-se que "o facto de teres nascido nesta época e numa determinada ordem ao longo de toda a história humana não tem nada de especial, é apenas um resultado aleatório".
+O Population Reference Bureau estimou que cerca de 117 bilhões de pessoas da nossa espécie haviam nascido até 2022, com base em hipóteses sobre a população e as taxas de natalidade no passado. Nos cálculos abaixo, arredondamos a ordem de nascimento para $n \approx 1.17\times10^{11}$ apenas para ilustrar. Esse valor não é a posição exata de nenhuma pessoa.
 
-Suponha-se que a humanidade prosperará ao longo de milhares de milhões de anos a partir de agora, gerando triliões ou quatrilhões de pessoas. Nesse cenário, a probabilidade de "você" ser uma entre as cerca de 100 mil milhões de pessoas nascidas até agora é extremamente baixa. Em termos de probabilidades, é muito mais provável pensar que "a população total de humanos não será muito vasta e que você nasceu numa fase intermédia média", do que achar que "você pertence a um número reduzido e invulgar de indivíduos no início da história humana". Esta é também uma forma de Efeito de Seleção Observacional (Observation Selection Effect).
+## 3. Uma analogia com urnas para explicar a ordem de nascimento
 
-## 3. A Experiência Mental das Urnas de John Leslie
+Imagine uma urna cujo conteúdo não pode ser visto. Sabemos que ela é uma destas duas:
 
-O filósofo John Leslie concebeu uma "experiência mental das urnas" para explicar este raciocínio intuitivo de forma mais simples.
+* **Hipótese 1 (urna pequena):** contém 10 bolas numeradas de 1 a 10.
+* **Hipótese 2 (urna grande):** contém 1.000 bolas numeradas de 1 a 1.000.
 
-Tem à sua frente uma urna na qual não pode ver o que está dentro. Sabe-se que a urna tem de ser uma de **duas possibilidades**:
+Uma bola é retirada ao acaso e o número observado é **7**. Se as probabilidades prévias das duas urnas forem iguais, a verossimilhança dessa observação é $1/10$ para a urna pequena e $1/1.000$ para a grande. Nesse modelo, a probabilidade posterior favorece a urna pequena. A conclusão também depende das probabilidades prévias e do procedimento de amostragem.
 
-*   **Hipótese 1 (Urna pequena):** Contém 10 bolas numeradas de 1 a 10.
-*   **Hipótese 2 (Urna grande):** Contém 1000 bolas numeradas de 1 a 1000.
+A analogia com a história humana fica assim:
 
-Tira uma bola da urna de forma aleatória. O número escrito nessa bola era **"7"**.
+* Número da bola = sua ordem de nascimento (aproximadamente 117 bilhões neste exemplo).
+* Urna pequena = hipótese com um total comparativamente baixo de nascimentos humanos (por exemplo, 200 bilhões).
+* Urna grande = hipótese com um total muito maior de nascimentos humanos (por exemplo, 20 trilhões).
 
-Será esta a "urna pequena" ou a "urna grande"? Intuitivamente, a probabilidade de extrair um número muito pequeno (7) ao acaso do meio de 1000 opções (0.1%) é bastante menor que a probabilidade de o extrair do meio de 10 (10%). Portanto, é muito mais razoável e provável inferir que **"esta urna é a pequena"**.
-
-Vamos transpor isto para a história da humanidade.
-
-*   O número na bola = A sua ordem de nascimento (vamos supor, a cerca da 100 000 000 000ª pessoa)
-*   Urna pequena = A humanidade não tardará a extinguir-se e a população total é pequena (Ex: 200 mil milhões de pessoas)
-*   Urna grande = A humanidade constrói uma civilização interestelar e a população total será enorme (Ex: 20 triliões de pessoas)
-
-O facto de ser observada a "100 000 000 000ª" ordem de nascimento, um número comparativamente pequeno, torna-se uma prova robusta a apoiar a hipótese de que "a população humana será pequena".
+Sob essas hipóteses e probabilidades prévias iguais, a ordem “117 bilhões” favorece o cenário com menos nascimentos totais.
 
 ```mermaid
 graph TD
-    subgraph "Experiência Mental das Urnas de Leslie"
-        A["Extrai-se 1 bola"] -->|"O número era '7'"| B{"Qual é a urna?"}
-        B -->|"Probabilidades a priori são iguais"| C["Hipótese 1: Urna c/ 10 bolas"]
-        B -->|"Probabilidades a priori são iguais"| D["Hipótese 2: Urna c/ 1000 bolas"]
-        C -.->|"P(E#124;H1) = 1/10"| E["A verosimilhança da Hipótese 1 é maior"]
-        D -.->|"P(E#124;H2) = 1/1000"| E
+    subgraph "Analogia das urnas"
+        A["Retirar uma bola"] -->|"O número é 7"| B{"Qual urna foi escolhida?"}
+        B -->|"Probabilidades prévias iguais"| C["Hipótese 1: urna com 10 bolas"]
+        B -->|"Probabilidades prévias iguais"| D["Hipótese 2: urna com 1.000 bolas"]
+        C -.->|"P(E#124;H1) = 1/10"| E["Maior verossimilhança neste modelo"]
+        D -.->|"P(E#124;H2) = 1/1.000"| E
     end
 ```
 
-## 4. Formalização Matemática via Inferência Bayesiana
+## 4. Formulação matemática com inferência bayesiana
 
-Vamos tentar formalizar matematicamente, e com rigor, este pressentimento, através da **Inferência Bayesiana**. O [Teorema de Bayes](https://kenji.blog/pt/p/bayes-theorem/) explica como a probabilidade de uma hipótese (probabilidade a posteriori) deve ser atualizada de acordo com os novos dados observacionais fornecidos (a prova).
+Agora calculamos um modelo finito simples usando **inferência bayesiana** e deixamos explícitas suas hipóteses. Ele não mede diretamente a probabilidade real de extinção humana. O [teorema de Bayes](https://kenji.blog/pt/p/bayes-theorem/) descreve como atualizar a probabilidade de uma hipótese quando se observa uma nova evidência.
 
 $$ P(H|E) = \frac{P(E|H) \cdot P(H)}{P(E)} $$
 
-O significado de cada uma das variáveis:
-*   $H$ : A hipótese em teste (Hypothesis)
-*   $E$ : A prova observada (Evidence)
-*   $P(H)$ : Probabilidade a priori (probabilidade da hipótese antes de observar a prova)
-*   $P(E|H)$ : Verosimilhança (probabilidade de a evidência se observar assumindo a hipótese)
-*   $P(H|E)$ : Probabilidade a posteriori (probabilidade da hipótese após ter em conta a evidência)
+As variáveis significam:
+* $H$: hipótese considerada
+* $E$: evidência observada
+* $P(H)$: probabilidade prévia, antes da evidência
+* $P(E|H)$: verossimilhança da evidência sob a hipótese
+* $P(H|E)$: probabilidade posterior, após considerar a evidência
 
-A soma total da humanidade será a $N$, sendo a sua ordem de nascimento o $n$.
-Por uma questão de simplicidade, assumiremos a existência de apenas duas teorias opostas:
+Seja $N$ o número total de nascimentos humanos no cenário e $n$ a ordem de nascimento observada. Para simplificar, consideramos apenas duas hipóteses concorrentes e fixamos o total de nascimentos de cada uma:
 
-*   $H_{DOOM}$ (Cenário de Extinção): A humanidade irá desaparecer prematuramente. População Total de $N_{DOOM} = 2 \times 10^{11}$ (200 mil milhões de pessoas)
-*   $H_{BOOM}$ (Cenário de Prosperidade): A humanidade será próspera. População Total de $N_{BOOM} = 2 \times 10^{13}$ (20 triliões de pessoas)
+* $H_{DOOM}$: total de $N_{DOOM}=2\times10^{11}$ (200 bilhões de nascimentos).
+* $H_{BOOM}$: total de $N_{BOOM}=2\times10^{13}$ (20 trilhões de nascimentos).
 
-A evidência $E$ será o facto de "A sua ordem de nascimento $n$ ser aproximadamente $1 \times 10^{11}$ (100 mil milhões)".
+A evidência ilustrativa é uma ordem de nascimento $n$ próxima de $1.17\times10^{11}$ (117 bilhões). Para esta demonstração, atribuímos probabilidades prévias iguais; elas não foram estabelecidas empiricamente.
 
-Presume-se que, antes da revelação, a probabilidade apriorística das duas seja igual.
-$$ P(H_{DOOM}) = P(H_{BOOM}) = 0.5 $$
+$$ P(H_{DOOM})=P(H_{BOOM})=0.5 $$
 
-Em seguida, calcula-se a verosimilhança de cada hipótese $P(E|H)$. Com base no Princípio de Copérnico, presuma que será aleatoriamente selecionado de toda a população humana em retrospetiva (probabilidade idêntica / distribuição uniforme).
+Em seguida calculamos as verossimilhanças. Conforme uma versão da **Self-Sampling Assumption (SSA)**, supomos que um observador tenha a mesma chance de ser selecionado entre todos os indivíduos da classe de referência definida. Essa regra de amostragem é uma premissa do modelo, não uma consequência do princípio copernicano por si só.
 
-$$ P(n | H_{DOOM}) = \frac{1}{N_{DOOM}} = \frac{1}{2 \times 10^{11}} $$
-$$ P(n | H_{BOOM}) = \frac{1}{N_{BOOM}} = \frac{1}{2 \times 10^{13}} $$
+$$ P(n|H_{DOOM})=\frac{1}{N_{DOOM}}=\frac{1}{2\times10^{11}} $$
+$$ P(n|H_{BOOM})=\frac{1}{N_{BOOM}}=\frac{1}{2\times10^{13}} $$
 
-Através desta constatação, vamos descobrir a probabilidade a posteriori de $H_{DOOM}$. Ao abrirmos o [Teorema de Bayes](https://kenji.blog/pt/p/bayes-theorem/) recorrendo à Teoria da Probabilidade Total obter-se-á a fórmula abaixo.
+Com o teorema da probabilidade total no denominador de Bayes, temos:
 
-$$ P(H_{DOOM} | n) = \frac{P(n | H_{DOOM}) P(H_{DOOM})}{P(n | H_{DOOM}) P(H_{DOOM}) + P(n | H_{BOOM}) P(H_{BOOM})} $$
+$$ P(H_{DOOM}|n)=\frac{P(n|H_{DOOM})P(H_{DOOM})}{P(n|H_{DOOM})P(H_{DOOM})+P(n|H_{BOOM})P(H_{BOOM})} $$
 
-Adicionam-se os dados obtidos e faz-se o cálculo:
+Substituindo os valores:
 
-$$ P(H_{DOOM} | n) = \frac{\frac{1}{2 \times 10^{11}} \times 0.5}{\frac{1}{2 \times 10^{11}} \times 0.5 + \frac{1}{2 \times 10^{13}} \times 0.5} $$
+$$ P(H_{DOOM}|n)=\frac{\frac{1}{2\times10^{11}}\times0.5}{\frac{1}{2\times10^{11}}\times0.5+\frac{1}{2\times10^{13}}\times0.5} $$
 
-Retira-se e reorganiza-se os elementos (retira-se $0.5$).
+Cancelando o fator $0.5$:
 
-$$ P(H_{DOOM} | n) = \frac{\frac{1}{2 \times 10^{11}}}{\frac{1}{2 \times 10^{11}} + \frac{1}{2 \times 10^{13}}} $$
+$$ P(H_{DOOM}|n)=\frac{\frac{1}{2\times10^{11}}}{\frac{1}{2\times10^{11}}+\frac{1}{2\times10^{13}}} $$
 
-Vamos agora fazer a multiplicação do valor de $2 \times 10^{11}$.
+Multiplicando o numerador e o denominador por $2\times10^{11}$:
 
-$$ P(H_{DOOM} | n) = \frac{1}{1 + \frac{2 \times 10^{11}}{2 \times 10^{13}}} = \frac{1}{1 + \frac{1}{100}} = \frac{1}{1.01} \approx 0.9901 $$
+$$ P(H_{DOOM}|n)=\frac{1}{1+\frac{2\times10^{11}}{2\times10^{13}}}=\frac{1}{1+\frac{1}{100}}=\frac{1}{1.01}\approx0.9901 $$
 
-Espantosamente, a possibilidade inicialmente deduzida para a probabilidade apriorística de 50%, da ocorrência da **"Extinção Precoce ($H_{DOOM}$)"**, acabou por disparar para uns avassaladores **99%**, pelo mero ato de colocar a nossa posição em perspetiva bayesiana através do nosso nível do número de nascimento na Terra, deixando meros 1% como probabilidade a posteriori para a perpetuidade dos humanos. Sendo de constatar o quão não intuitivo acaba de se tornar o desfecho disto com este modelo.
+Neste modelo finito, a probabilidade posterior de $H_{DOOM}$ é de aproximadamente 99% após condicionar pela ordem de nascimento indicada. O resultado depende das duas hipóteses escolhidas, das probabilidades prévias iguais, da classe de referência e da regra de amostragem uniforme. Não é evidência empírica de que a extinção humana tenha 99% de probabilidade nem de que ocorra em uma data específica.
 
 ```mermaid
 pie
-    title Probabilidade A Priori (Antes da observação)
-    "H_DOOM (Extinção Precoce)" : 50
-    "H_BOOM (Prosperidade Prolongada)" : 50
+    title Probabilidades prévias (antes da observação; modelo ilustrativo)
+    "H_DOOM (menor total de nascimentos)" : 50
+    "H_BOOM (maior total de nascimentos)" : 50
 ```
 ```mermaid
 pie
-    title Probabilidade A Posteriori (Considerando evidência n=100 mil milhões)
-    "H_DOOM (Extinção Precoce)" : 99
-    "H_BOOM (Prosperidade Prolongada)" : 1
+    title Probabilidades posteriores (condicionadas a n; sob estas hipóteses)
+    "H_DOOM (menor total de nascimentos)" : 99
+    "H_BOOM (maior total de nascimentos)" : 1
 ```
 
-## 5. O Argumento Delta-t de J. Richard Gott
+## 5. O argumento delta-t de J. Richard Gott
 
-O físico J. Richard Gott desenvolveu uma abordagem comparativa mas com um modelo subtilmente distinto das contas acima apontadas. De facto, a inspiração do argumento veio-lhe aquando duma passagem em 1969 ao pé do muro de Berlim: “Quanto tempo conseguirá subsistir um muro deste formato?” pensava ele.
+J. Richard Gott propôs um argumento delta-t distinto do raciocínio por ordem de nascimento. Ele supõe que o momento de uma observação ocupa uma posição aleatória na duração total de um objeto. Seu exemplo do Muro de Berlim considera uma visita em 1969 e quanto tempo o muro ainda duraria.
 
-Nesse modelo Gott estipulava não existir privilégios na chegada das ocorrências, sendo um mero facto aleatoriamente determinado através distribuição base. Presume assim, existir sobre este plano um marco "já decorrido ao muro" como $t_{past}$ para lá de estipular também em paralelo um formato de duração do marco final vindouro ao mesmo com uma variável a nome de $t_{future}$. A duração na integridade absoluta equivalerá ao número somatório nas partes referidas base o formato : $t_{total} = t_{past} + t_{future}$.
+Seja $t_{past}$ o tempo transcorrido até a observação e $t_{future}$ o tempo restante. A duração total é $t_{total}=t_{past}+t_{future}$. Se o instante da visita for uniforme ao longo da duração completa, estar no intervalo central de 95% corresponde à seguinte faixa. Ela é condicional a esse modelo de instante aleatório, não uma probabilidade de 95% independente das hipóteses.
 
-Assume o facto d'uma presença naquele tempo com dedução nas franjas intermédias numa grandeza aos - "Meros 95% do intervalo na integridade d'uma margem no $t_{total}$". De igual forma o limite da não possibilidade perante - O marco às fasquias no índice inicial e/ou conclusivos com dimensões na matriz "No limite de 2,5 % na margem às orlas / Top e limites base (Isto denotará confiança base e equivalente no 95%)”.
-Ao que pressupõe, se existir posicionamento ao intervalo no formato e dedução centralizada na franja: Uma aplicabilidade no pressuposto inquestionável em equação perante o qual o momento obedece a inquebrantável realidade por:
+$$ 0.025 \leq \frac{t_{past}}{t_{past}+t_{future}} \leq 0.975 $$
 
-$$ 0.025 \leq \frac{t_{past}}{t_{past} + t_{future}} \leq 0.975 $$
+Resolvendo para $t_{future}$:
 
-Reorganizando e focando com resoluções numéricas de foco em desvendar $t_{future}$:
+$$ \frac{1}{39}t_{past} \leq t_{future} \leq 39t_{past} $$
 
-$$ \frac{1}{39} t_{past} \leq t_{future} \leq 39 \cdot t_{past} $$
+Para o Muro de Berlim, com $t_{past}=8$ anos, o modelo dá um intervalo de aproximadamente 0,2 a 312 anos para o tempo restante. O muro caiu em 1989, 20 anos depois. Esse exemplo retrospectivo não demonstra a precisão ou a calibração geral do método.
 
-No panorama onde se enquadra Gott face - Em 1969 ao tempo no berlim o percurso formativo baseia no formato ao decorrido e 8 anos após a ereção face data inaugural às bases ao ( $t_{past} = 8$ ). Atendendo aos dotes da regra a sobrevivências formatam com 95% às certezas numa margem - “Existência e perpetuidade d’intervalos temporais da data na escala entre meros de 0.2 face ao balanço d'um extremo oposto - 312 ano". Com um resultado surpresa e surpreendente deduzido em retrospectiva face à prova concreta : A estrutura no muro entrou perante o desmoronar à derrocada a datas no transato a um quadro perfeitamente previsível de meramente duma fase com 20 volvidos e ano a "1989" e enquadrando aos percurso nos ditames de provimentos em previsibilidade analógicas rigorosas.
+A Smithsonian informa que Homo sapiens existe há pelo menos cerca de 300 mil anos. Usando $t_{past}\approx300{,}000$ anos, temos:
 
-Este modelo com denominação abstrata designa **Argumento Delta-t (Delta-t Argument)** e face o nosso percurso em transposição analógica na subsistências à raça base Humanidade as coisas tomam desfechos com enquadramento a este modelo.
-Ao traçar o plano desde da base fundadora humana via ao homo sapiens e às presenças nos números da fasquia dos 200,000 mil a data base por ( $t_{past} = 200,000$ anos). 
-Nas aproximações, com inserções formais equacionais das vertentes aos cálculos formais e analíticas de processamentos resulta a premissa:
+$$ \frac{300,000}{39} \leq t_{future} \leq 39\times300,000 $$
+$$ 7,692\text{ anos (aprox.)} \leq t_{future} \leq 11,700,000\text{ anos} $$
 
-$$ \frac{200,000}{39} \leq t_{future} \leq 39 \times 200,000 $$
-$$ 5,128 \text{ anos} \leq t_{future} \leq 7,800,000 \text{ anos} $$
-
-No panorama em traduções da premissa conclusivas ao (Com 95% ao modelo dedutório provável no quadro da sua matriz), a validade conclusiva resulta “ **No termo nos prazos por um limite compreensível numa escala por extinções d'uma escala do intervalo com a balizas em balanços do número de 5000 a prazos limite - 7,800,000 anos** ”. Face um paradigma cósmico e no plano com uma dimensão à fasquias e as proporções abstratas da existência dum macro enquadramento cósmico em tempo e limites: Os meros - 7.8 milhões constituem uma meríssima gota d'instante passageiro no efémero em escala de espaço na eternidades a decurso no real do seu decorrer temporal d'história d'infindabilidades com cômputo cósmico imensurável perante modelações formativas infinitas a eóns num tempo que desbanca perspetiva d'esperanças à subsistências e cômputo da existência por séculos d'imortalidades base nos seres à raça da premissa.
+Sob essas hipóteses, o resultado é um intervalo de 95% dependente do modelo para o tempo restante de Homo sapiens. Não deve ser lido como uma probabilidade definitiva de que os humanos realmente se extinguirão nesse intervalo, nem como uma previsão sobre todas as formas possíveis de vida inteligente futura.
 
 ```mermaid
 graph LR
-    subgraph "Intervalo de Confiança de 95% de Gott"
-        A["Passado t_past"] ---|"2.5%"| B["Ponto de Observação"]
-        B ---|"Período de 95%"| C["Futuro t_future"]
-        C ---|"2.5%"| D["Ponto de Fim"]
+    subgraph "Intervalo de 95% sob a hipótese de tempo uniforme"
+        A["Início da duração"] -. "Primeiros 2,5% excluídos" .-> B["Limite inferior de t_past"]
+        B -->|"Faixa central de 95% dos instantes de observação"| C["Limite superior de t_past"]
+        C -. "Últimos 2,5% excluídos" .-> D["Fim da duração"]
     end
 ```
 
 ## 6. Objeções ao Argumento do Juízo Final: SSA e SIA
 
-Um raciocínio tão simples e poderoso, tem, como seria de esperar, inúmeras críticas e objeções levantadas por investigadores. O centro de todas as disputas incide fundamentalmente nas pressuposições ao "Modo como aceitar o modelo face às presenças reais e bases do pressupostos existenciais à premissas do ser à (Provas) na dedutibilidade em validações dos cômputos".
+O debate filosófico se concentra, entre outros pontos, em como tratar como evidência o fato de que existimos e qual regra de seleção de observadores adotar.
 
-Dominantemente subsistem perspetivas ao ditar (Com 2 bases).
+### Self-Sampling Assumption (SSA)
 
-### Assunção da Auto-Amostragem (SSA: Self-Sampling Assumption)
-Este conceito traduz no alinhamentos doutrinários perante suportes no Juízos d'argumentação (Juízo-Final). Enquadra ao plano: "Nos mundos a existências e de esferas com os (Possíveis Existentes ao Real) e do base e nas realidades observadas. O Indivíduo subentende nas base das perspetivas a premissas dum (Sorteio e duma recolha d'um dado/ Ser) num grupo com provisão num quadro probabilística Aleatório e num domínio global do existencial na perspetiva formatado no tempo para modelagem base do Indivíduos providos na base de 'Um modelo com Todos Seres reiais das instâncias formatados em existencialidades reais a todo tempo formatado na cronologias globais observadas à humanidade do mundo/Observadores na Terra reais'". Perante um plano nestas formulações - Como antes referido à (O quadro no total de uma população reduzido e menores dimensões), e no "probabilidades com dimensão nas perspetivas com formatação provável de ocorrências a cômputo d'ordens por bases com posições base no momento atual ter maior possibilidade dedutória num plano nas esferas de probabilidades base na (O Menores totalidades) face à maiores e com cômputo face a esmagadoras de proporção". As matriz do Juízos do plano e os desfechos na equações têm enquadramento operantes de eficácias analógica perante as lógicas de formatações nas provas dedutíveis válidas.
+Em linhas gerais, a SSA trata a própria pessoa como se tivesse sido escolhida ao acaso entre os observadores de uma classe de referência especificada. Isso permite comparar verossimilhanças baseadas na ordem de nascimento, mas tanto a regra de amostragem quanto a escolha da classe são discutidas.
 
-### Assunção de Auto-Indicação (SIA: Self-Indication Assumption)
-Por lado e vertentes opostas perante modelos no e do quadro (O SSA). O conceito de **SIA** é formatado no oposto. Este assenta num plano da oposição e argumentário para invalidar no confronto a - "Os argumento em (As Lógicas no O Juízos Final/ Doomsday)". E na presunção base que - "O Plano nas esferas em presenças/ Ser e do 'Indivíduo', assume formatações por num universo abstrato a (Das Potencialidade nas matriz nas bases do observadores nas esferas em cômputos a (As Existencialidades possíveis das dimensões das observação base d'indivíduo / A Os Todas as Perspectivas às Hipóteses e nas Prováveis do observadores - Nos "Possíveis observadores")'. Portanto - Nas deduções a pressupostos em (Probabilidade) a proporção num base nas esferas com "As Maiores e com vasta e na imensas da dimensões" (Do O número de observador - O quantitativo a (As Existências)), e "À Maior a premissa nas matriz de possibilidades em dimensões de provas à 'Existências no Mundo Real base (Se Encontrar Perante a Observar No Real à Existência - Ser)'".
+### Self-Indication Assumption (SIA)
 
-Formatados em planos a traduções face as perspetivas (O Cômputo e as -/ Matemática - Expressões em Fórmulas numéricas à SIA), No panorama do O "Probabilidade A Priori" - Na modelagem da presunção SIA tem um pressupostos com traduções em correções na proporcionalidades perante - A matriz do $N$ (População total d'Indivíduos nas Formatação às Várias Hipótese base no cômputo da matriz).
+A **SIA** é um princípio de localização própria segundo o qual a evidência de que existimos favorece, mantidas as demais condições, hipóteses que contêm mais observadores. Não se deve reduzi-la à afirmação simples de que alguém é sorteado de um conjunto de todos os observadores “possíveis”.
 
-$$ P_{SIA}(H_{BOOM}) \propto N_{BOOM} \times P(H_{BOOM}) $$
-$$ P_{SIA}(H_{DOOM}) \propto N_{DOOM} \times P(H_{DOOM}) $$
+Neste modelo finito, ponderar as probabilidades prévias por $N$ e usar a mesma verossimilhança uniforme da ordem de nascimento faz o fator de tamanho populacional se cancelar; assim, a ordem de nascimento deixa de alterar as probabilidades relativas. Esse é o resultado deste modelo. Há controvérsias sobre adotar SSA ou SIA e sobre como tratar classes de referência infinitas.
 
-Quando conjugado ao plano (As Bayes Updates / Formulação a inferências de Teoremas do (O Bayes-Atualizações d'avaliações em fórmula a Atualização)) à vertente: As perdas d'Eficácia/ Perdas a "Verosimilhança do (O Valores em diminuições face Hipóteses da $H_{BOOM}$ da (População grande)))" E na compensação de ganhos e incrementações na matriz "Probabilidade no - A priori (Perante Bónus: Nas existencialidades a Dimensão em Probabilidade dum quadro d'existências de 'Ser/Você - Presença no Mundo num Cômputos às proporções perante matriz d'existências' )" - Eliminam mutuamente as proporções formadas de forças. Face à presenças do resultados com formatação a desfechos - No quadro anterior ou subsequente face - Conhecer as posições por $n$ da sua matriz na esferas à ordens da formulações em nascimento - Os $H_{DOOM}$ à vertentes de valores em (E) do $H_{BOOM}$ na modelagem. Os enquadramentos perante perspetivas na probabilidades mantêm invariáveis (Imutáveis à formulações nas vertente da matriz Relativas no cômputo ao desfecho d'alterações num plano na matriz conclusiva por validade) - Sem qualquer formulação em alterações à matriz d'equações probabilística base à conclusão em deduções e a desfechos. Na (SIA sendo verdadeira): Os "No O Argumento à (As Formatações de Lógicas ao - Juízo-Final/ Doomsday-Argument)" encerra formulações lógicas num formato perante quadro do "A anulações lógicas d'efeitos práticos face (A invalidações às base das vertentes d'Argumentário)". Num obstante na subordinação de premissas a (Ao A Invalidação de Lógicas): SIA é dotado de modelo e vulnerabilidades na formulações de cômputo - (No As Infinitudes perante matriz base das estimativas da População / 'As Infinitos a Populações no Cômputo e de Limite de Roturas à Probabilidade / Formatações em falência (A Roturas de Probabilidade)' e aos Paradoxos com naturezas a base nas alternativas aos Paradoxos em outras formas a Matrizes); O encerramentos base com os - Às ditar conclusivas do termo e em definitivos de Desfechos às lutas a modelações (O Fim de disputas do Cômputo/ Não existirá conclusividade do final das disputas).
+$$ P_{SIA}(H_{BOOM})\propto N_{BOOM}\times P(H_{BOOM}) $$
+$$ P_{SIA}(H_{DOOM})\propto N_{DOOM}\times P(H_{DOOM}) $$
 
-## 7. O Problema da Classe de Referência (The Reference Class Problem)
+## 7. O problema da classe de referência
 
-As formulações de objeções com os domínios face aos cômputos à base do quadro - (Doomsday Argument / O Juízos Finais). Subjaz, com domínios num outro universo da argumentação de gravidades perante críticas: - (As matriz do " **Na Classe com as formatações ao Referencial/ O (As Reference Class na Classificação e Referência)** - E do Problemas nas Definição do Cômputos").
+Outra questão é definir a **classe de referência**: quem deve ser contado como observador relevante para a comparação?
 
-Em percurso na (As Formatação a Cálculos num Cômputo perante O Modelo à Matriz no - Avaliatórias das provas referenciadas às Formatação). No plano de estipulações - Assumimos à Formatações nas "Presença do Pessoal (Indivíduos)" perante quadro da cômputos a (Um - 1 Indivíduos nos agrupamentos d'O Ser num formato à (A raça da 'Humanidades') e d'entidade a 'O Toda a Populações nas origens temporais face cômputo à raça e (Ser/ Humanos) do mundo à história do universo' ). No pressupostos em (Mas... à qual matriz "Da A Entidades e à A Humanidade perante Classificações na Definição do - As (Observadores na Formatações da Matrizes na Classificação em (O Reference Class/ Limite das definições às Bases a Referência ao Observador na Origens d'Inícios ao Fim do Seu Término))"?):
+* Devemos incluir parentes extintos próximos, como os neandertais?
+* Devemos incluir futuros pós-humanos, caso surjam por meio de engenharia genética ou outras transformações?
+* Seriam formas de vida extraterrestres ou inteligências artificiais conscientes observadores da mesma classe?
 
-*   Com a estipulação - Aos Inserir nas base (Na Família ao (Homo) perante - e os 'O Homem na classificação ao Neandertais/ E a espécies de ramificações Extintas num cômputo à (No Aproximados num passado)' face às provas de Classificação à (O Reference Class/ Limite no Observador) / Contabilidade num cômputo)?
-*   Na (E no 'Futuros e Evoluções') do ser com a Engenharia das Genéticas / A Modelações Ciborgue ao formato - Pós-Humanos / Na (O Posthuman)). Na adoção na subordinações do grupo - De ser 'Um (O Reference Class)'?
-*   Os seres perante dotações por Consciência na Universo extraterrestre (E nos - Aliens / Extraterrestre) E a (I.A.s e Consciências a - As Inteligência Artificiais num cômputo às Formatações e na (Super Inteligentes/ Inteligências Artificial do Cômputo da 'Consciências e Modelos (IA/ AI Avançados)')). Na formulação de referências de Classificações na provas (As "No (O Observador num universo ao cômputo)") de enquadramento em Referências de base a Cômputos?
-
-Na perspetiva e matriz à formatações em deduções - Se no cômputo à (A exclusão perante a (IA Artificial no Cômputo) E aos Pós-Humanos) nas Classificações a Referência ao universo de (A Classificação à (Reference Classes/ As bases de grupo num cômputo à Referenciações 'Ser')). A modelagem das afirmações perante as premissas em traduções e a conclusividade das sugestões à "No O Argumento à (As Formatações de Lógicas ao - Juízo-Final/ Doomsday-Argument)". As (Extinção a Totalidades num Universo das modelações de Raças Humana do mundo real). Seria à matriz formativa - "Nas forma d'O Fim e o cômputos - E os fins nas (Espécies Atuais d'homo Sapiens - e de (Formas Atuais de Classificação do 'Humanos')) e um (No Início às Formas num novo cômputo e Evolução / As Formatações d'Evoluções das Espécie nas Formatações por transições e às Formatações (Evoluções de Espécies a Novas Transição) ) - Nas presenças (No 'Um Meros e simples Fins perante Cômputo d'Espécie na O Modelo atual')". A base e matriz d'O Problema e nas formatações à Fraqueza às conclusividade a argumentação da Teoria: O "Resultados do base a Cálculo" e (Na 'As Essência a Conclusividade') formata-se, (Num 'O Total na Reviravoltas d'Argumentos') face o quadro à Estipulação de modelo e no Enquadrar a base das Classificações à (Reference Class).
+A ordem de nascimento e a interpretação do modelo podem mudar conforme a classe de referência. Decidir se pós-humanos ou inteligências artificiais futuras pertencem à mesma classe faz parte do debate; a escolha, por si só, não determina se o resultado será extinção total ou transição para outra forma.
 
 ```mermaid
 graph TD
-    subgraph "Diferenças consoante a Configuração da Classe de Referência"
-        A["O que contamos como nós próprios?"] -->|"Apenas Homo Sapiens"| B["N = 100 mil milhões\n(Prob. de extinção precoce alta)"]
-        A -->|"Qualquer ser consciente"| C["N à escala cósmica\n(A conclusão muda drasticamente)"]
-        A -->|"Humanos + Pós-humanos"| D["N = Gigantesco\n(Possibilidade de evolução)"]
+    subgraph "Consequências da classe de referência escolhida"
+        A["Como definimos 'nós'?"] -->|"Somente Homo sapiens"| B["n ≈ 117 bilhões\n(apenas Homo sapiens)"]
+        A -->|"Todos os seres conscientes"| C["N em escala cósmica\n(a conclusão pode mudar)"]
+        A -->|"Humanos atuais + pós-humanos"| D["N muito maior\n(outra classe de referência)"]
     end
 ```
 
-## 8. Conclusão: Como devemos encarar o Argumento do Juízo Final?
+## 8. Pressupostos, alcance e fontes
 
-O Argumento do Juízo Final, à primeira vista, pode parecer um mero jogo de palavras ou um truque matemático. No entanto, este argumento continua a ser levado muito a sério por filósofos contemporâneos, como Nick Bostrom, e instituições dedicadas ao estudo do Risco Existencial (Existential Risk), como o "Future of Humanity Institute" da Universidade de Oxford.
+- O valor de aproximadamente 99% só resulta do modelo finito com duas hipóteses, probabilidades prévias iguais e amostragem uniforme da ordem de nascimento. Outras probabilidades prévias, classes de referência ou regras de seleção podem alterar o resultado. Não é uma medição da probabilidade real de extinção.
+- O argumento delta-t de Gott é relacionado, mas distinto. Ele supõe um instante de observação uniforme durante a duração do objeto; o intervalo de 95% é condicional a esse modelo. O Muro de Berlim é um exemplo retrospectivo dentro do intervalo, não uma prova de calibração.
+- A estimativa do Population Reference Bureau de cerca de 117 bilhões de nascimentos até 2022 depende de hipóteses. A evidência de que Homo sapiens existe há pelo menos cerca de 300 mil anos vem de fósseis. Os valores arredondados de ordem e duração neste texto são ilustrativos, não posições individuais exatas ou previsões.
 
-Isto acontece porque o Argumento do Juízo Final atua como um aviso poderoso contra a "crença incondicional de que a humanidade irá prosperar infinitamente". Através das ameaças de armas nucleares, o potencial de rebelião da inteligência artificial, pandemias artificiais através da biologia sintética ou alterações climáticas extremas, a humanidade detém nas suas mãos, mais do que nunca, os meios da sua própria destruição.
+[FAQ de Nick Bostrom sobre o Argumento do Juízo Final](https://anthropic-principle.com/faq/) · [J. Richard Gott, “Implications of the Copernican principle for our future prospects” (Nature, 1993)](https://doi.org/10.1038/363315a0) · [Population Reference Bureau: How Many People Have Ever Lived?](https://www.prb.org/news/how-many-people-have-ever-lived-on-earth/) · [Smithsonian: Homo sapiens](https://humanorigins.si.edu/evidence/human-fossils/species/homo-sapiens)
 
-O Princípio de Copérnico ensina-nos uma verdade fria: **"Não há garantia de que a nossa era especial durará para sempre"**. Longe de podermos ignorá-lo como um simples paradoxo matemático, o Argumento do Juízo Final mantém o seu valor intemporal ao inspirar a consciencialização da vulnerabilidade da espécie humana e a encorajar as ações para aumentar um pouco a probabilidade da sua sobrevivência. É nosso dever continuar a esforçar-nos, com as nossas próprias mãos, para aumentar o "N" do futuro e contrariar as previsões do Argumento do Juízo Final.
+## 9. Conclusão: como devemos encarar o Argumento do Juízo Final?
+
+O Argumento do Juízo Final é um debate de probabilidade e filosofia sobre seleção de observadores e localização própria. Ele não estabelece uma previsão de extinção humana; seu valor está em examinar os pressupostos da inferência probabilística que inclui o próprio observador. A avaliação de riscos concretos à humanidade exige evidências e análises específicas.

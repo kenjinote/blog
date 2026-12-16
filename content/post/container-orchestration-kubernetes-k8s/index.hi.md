@@ -10,7 +10,7 @@ image: eyecatch.jpg
 
 ## परिचय: केवल 'कंटेनर' पर्याप्त क्यों नहीं हैं?
 
-आधुनिक सॉफ्टवेयर विकास में, Docker जैसी कंटेनर तकनीकें अनिवार्य हो गई हैं। कंटेनर किसी एप्लिकेशन और उसकी निर्भरताओं (dependencies) को एक इमेज में पैकेज करके 'यह विकास परिवेश (development environment) में काम करता है लेकिन उत्पादन (production) में नहीं' वाली पुरानी समस्या को हल करते हैं और शानदार 'पोर्टेबिलिटी' (portability) प्रदान करते हैं।
+कंटेनर एप्लिकेशन और उसकी निर्भरताओं को एक इमेज में पैक करते हैं, जिससे निष्पादन परिवेश को दोहराना आसान हो सकता है। वे होस्ट kernel या बाहरी सेवाओं जैसे अंतर समाप्त नहीं करते और development तथा production में समान व्यवहार की गारंटी नहीं देते।
 
 हालाँकि, जैसे-जैसे सिस्टम बढ़ते हैं और माइक्रोसर्विसेज आर्किटेक्चर को अपनाया जाता है, सैकड़ों या हजारों कंटेनरों को संचालित और प्रबंधित करने की आवश्यकता उत्पन्न होती है। यहीं हम निम्नलिखित क्लस्टर प्रबंधन चुनौतियों का सामना करते हैं:
 
@@ -26,9 +26,9 @@ image: eyecatch.jpg
 
 ## Kubernetes की उत्पत्ति: Google का आंतरिक सिस्टम 'Borg'
 
-Kubernetes की अद्भुत पूर्णता और स्केलेबिलिटी की जड़ें Google के आंतरिक सिस्टम, 'Borg' में हैं। अपने सर्च इंजन, Gmail और YouTube जैसी सेवाओं का समर्थन करने के लिए, जिनके अरबों उपयोगकर्ता हैं, Google हर हफ्ते अरबों कंटेनर शुरू और प्रबंधित करता था। Kubernetes को Borg के डिज़ाइन दर्शन और परिचालन अनुभव के आधार पर एक ओपन-सोर्स प्रोजेक्ट के रूप में खरोंच से फिर से डिज़ाइन किया गया था।
+Kubernetes, Google के आंतरिक क्लस्टर प्रबंधक Borg से मिले अनुभव से प्रभावित था और 2014 में ओपन-सोर्स परियोजना के रूप में जारी हुआ। यह Borg को सार्वजनिक करना या उसका साधारण पुनःनिर्माण नहीं है। “हर सप्ताह अरबों कंटेनर” वाला अक्सर दोहराया जाने वाला आँकड़ा यहाँ नहीं दिया गया है, क्योंकि उसका दायरा और गिनने का तरीका स्पष्ट नहीं है।
 
-Borg के डेवलपर्स द्वारा Kubernetes में लाए गए सबसे महत्वपूर्ण प्रतिमानों में से एक 'डिक्लेरेटिव API' (Declarative API) और 'रेकन्सिलेशन लूप' (Reconciliation Loop) की अवधारणा है।
+Borg और Omega के संचालन से मिला अनुभव Kubernetes की पृष्ठभूमि का एक हिस्सा है। Kubernetes में उपयोगकर्ता API objects के जरिए इच्छित स्थिति घोषित करते हैं और controllers देखी गई स्थिति को लगातार उसके करीब लाते हैं।
 
 ### डिक्लेरेटिव API (Desired State) की डिज़ाइन फिलॉसफी
 
@@ -46,62 +46,67 @@ Kubernetes मोटे तौर पर दो मुख्य भागों 
 
 ```mermaid
 graph TD
-    subgraph Control_Plane ["Control Plane (Master)"]
+    subgraph Control_Plane ["Control Plane"]
         API["kube-apiserver"]
-        ETCD["etcd (Key-Value Store)"]
+        ETCD["etcd (API data store)"]
         SCHED["kube-scheduler"]
         CM["kube-controller-manager"]
-        API -- "Read/Write" --> ETCD
+        API -- "Read/Write API data" --> ETCD
         API -- "Watch" --> SCHED
         API -- "Watch" --> CM
     end
 
     subgraph Worker_Node_1 ["Worker Node 1"]
         KLET1["kubelet"]
-        KPRX1["kube-proxy"]
-        POD1["Pod (Containers)"]
-        KLET1 -- "Manage" --> POD1
+        CRI1["CRI runtime"]
+        PROXY1["kube-proxy or network equivalent"]
+        POD1["Pod"]
+        API -- "Pod spec / status" --> KLET1
+        KLET1 -- "CRI" --> CRI1
+        CRI1 --> POD1
+        API -- "Service / EndpointSlice state" --> PROXY1
     end
 
     subgraph Worker_Node_2 ["Worker Node 2"]
         KLET2["kubelet"]
-        KPRX2["kube-proxy"]
-        POD2["Pod (Containers)"]
-        KLET2 -- "Manage" --> POD2
+        CRI2["CRI runtime"]
+        PROXY2["kube-proxy or network equivalent"]
+        POD2["Pod"]
+        API -- "Pod spec / status" --> KLET2
+        KLET2 -- "CRI" --> CRI2
+        CRI2 --> POD2
+        API -- "Service / EndpointSlice state" --> PROXY2
     end
-
-    API -- "Communicate" --> KLET1
-    API -- "Communicate" --> KLET2
 ```
 
 ### Control Plane: क्लस्टर का मस्तिष्क
 
-Control Plane घटकों का एक समूह है जो संपूर्ण क्लस्टर को नियंत्रित करता है। उच्च उपलब्धता सुनिश्चित करने के लिए इसमें आमतौर पर कई सर्वर होते हैं।
+Control Plane में वे घटक होते हैं जो क्लस्टर API स्थिति उपलब्ध कराते और संग्रहीत करते हैं तथा control loops के जरिए workloads का समन्वय करते हैं। छोटे या सीखने के क्लस्टर में एक Control Plane node हो सकता है; high availability के लिए ये घटक कई nodes में वितरित किए जा सकते हैं।
 
 #### 1. kube-apiserver
-यह सभी Kubernetes संचार के लिए प्रवेश द्वार है। उपयोगकर्ताओं से kubectl कमांड (API अनुरोध) और आंतरिक घटकों के बीच संचार सभी इस API सर्वर से होकर गुजरते हैं। यह प्रमाणीकरण, प्राधिकरण और अनुरोध सत्यापन करता है, और बाद में वर्णित etcd से डेटा पढ़ता और लिखता है।
+यह घटक Kubernetes API उपलब्ध कराता है। kubectl और क्लस्टर के घटक API अनुरोधों से क्लस्टर ऑब्जेक्ट पढ़ते और बदलते हैं। API Server अनुरोधों का प्रमाणीकरण, प्राधिकरण और सत्यापन करता है तथा API डेटा को etcd में स्थायी रूप से रखता है।
 
 #### 2. etcd
-यह एक वितरित और अत्यधिक उपलब्ध Key-Value स्टोर है। यह एकमात्र डेटाबेस है जो Kubernetes क्लस्टर की 'सभी स्थितियों (मेटाडेटा, कॉन्फ़िगरेशन जानकारी, परिचालन स्थिति)' को स्थायी रूप से संग्रहीत करता है। चूंकि etcd डेटा खोने का अर्थ क्लस्टर की मृत्यु है, इसलिए सख्त बैकअप आवश्यक है।
+Kubernetes API के स्थायी डेटा के लिए एक सुसंगत और उच्च-उपलब्धता वाला key-value store। Secret का डेटा डिफ़ॉल्ट रूप से etcd में एन्क्रिप्ट नहीं होता; at-rest encryption चालू करें, न्यूनतम-अधिकार वाला RBAC लागू करें और etcd बैकअप सुरक्षित रखें।
 
 #### 3. kube-scheduler
-यह नए बनाए गए Pods का पता लगाता है (जिन्हें अभी तक किसी नोड को नहीं सौंपा गया है) और इष्टतम नोड निर्दिष्ट करता है। यह प्रत्येक Worker Node की संसाधन स्थिति (CPU, मेमोरी, डिस्क, आदि) और उपयोगकर्ता द्वारा निर्दिष्ट बाधाओं (जैसे, 'इस Pod को GPU से लैस नोड पर रखा जाना चाहिए' या 'इसे विशिष्ट Pod से अलग नोड पर रखा जाना चाहिए') की गणना करके ऐसा करता है।
+kube-scheduler उन Pods पर नज़र रखता है जिन्हें अभी कोई node नहीं दिया गया है। संसाधन अनुरोधों और placement constraints के आधार पर वह nodes छाँटता है, उपयुक्त उम्मीदवारों का मूल्यांकन करता है और एक चुनता है। वह गणितीय अर्थ में “सर्वोत्तम” node की गारंटी नहीं देता।
 
 #### 4. kube-controller-manager
-यह विभिन्न नियंत्रकों का एक संग्रह है जो क्लस्टर की स्थिति की निगरानी करते हैं और Desired State और Current State के बीच के अंतर को पाटने के लिए कार्य करते हैं (रेकन्सिलेशन लूप चलाते हैं)। उदाहरणों में Node Controller (नोड डाउन होने का पता लगाना), ReplicaSet Controller (यह सुनिश्चित करना कि निर्दिष्ट संख्या में Pods चल रहे हैं), और Endpoint Controller (Service और Pods को जोड़ना) शामिल हैं।
+kube-controller-manager कई controllers चलाता है। उदाहरणों में Node Controller, ReplicaSet Controller और EndpointSlice Controller शामिल हैं, जो Service और Pod के endpoint डेटा को अद्यतन रखता है। Controllers API Server के माध्यम से देखी गई स्थिति को इच्छित स्थिति के करीब लाते हैं।
 
 ### Worker Node: वर्कलोड निष्पादन का वातावरण
 
 Worker Node वह सर्वर है जहां वास्तविक एप्लिकेशन के कंटेनर (Pods) चलते हैं।
 
 #### 1. kubelet
-यह एक 'एजेंट' है जो प्रत्येक नोड पर चलता है। यह API Server से निर्देश प्राप्त करता है और कंटेनर रनटाइम को कंटेनर शुरू या बंद करने का आदेश देता है। यह कंटेनर स्वास्थ्य जांच (Liveness Probe और Readiness Probe) भी करता है और नियमित रूप से API सर्वर को अपने नोड और चल रहे Pods की स्थिति की रिपोर्ट करता है।
+हर node पर मौजूद एजेंट Pod विनिर्देशों और वहाँ वास्तव में चल रहे containers का मिलान करता है। यह runtime से CRI के जरिए संवाद करता और node व Pod की स्थिति API Server को बताता है। यह probes भी चलाता है: liveness probe विफल होने पर container फिर शुरू हो सकता है; readiness probe विफल होने पर उसे Service ट्रैफ़िक से हटा दिया जाता है।
 
 #### 2. kube-proxy
-यह प्रत्येक नोड पर चलने वाला एक नेटवर्क प्रॉक्सी है, जो नेटवर्क स्तर पर Kubernetes की 'Service' अमूर्तता को लागू करता है। यह iptables या IPVS में हेरफेर करके क्लस्टर के अंदर और बाहर से उपयुक्त Pods तक ट्रैफ़िक को रूट और लोड बैलेंस करता है।
+kube-proxy हर node पर ऐसे नियमों का प्रबंधन करता है जो Service के virtual IP ट्रैफ़िक को उचित endpoints तक भेजते हैं; यह iptables या nftables का उपयोग कर सकता है। हर cluster में इसकी आवश्यकता नहीं होती: समान कार्यक्षमता वाला network implementation इसे बदल सकता है। Kubernetes 1.35 में IPVS mode को deprecated किया गया।
 
 #### 3. Container Runtime
-यह वह सॉफ्टवेयर है जो वास्तव में कंटेनर प्रक्रियाओं को चलाता है। प्रारंभ में, Docker (dockershim) का उपयोग किया जाता था, लेकिन अब containerd या CRI-O, जो CRI (Container Runtime Interface) के अनुरूप हैं, आमतौर पर मानक के रूप में उपयोग किए जाते हैं।
+kubelet, Container Runtime Interface (CRI) के माध्यम से containerd या CRI-O जैसे runtime से बात करके Pod के containers चलाता है। Kubernetes में शामिल dockershim को v1.24 में हटा दिया गया था। Docker Engine को runtime के रूप में चलाने के लिए CRI-संगत adapter cri-dockerd एक विकल्प है।
 
 ---
 
@@ -114,20 +119,29 @@ Kubernetes में, कंटेनरों को सीधे तैना�
 
 एक Pod में एक या अधिक कंटेनर हो सकते हैं। एक ही Pod के भीतर के कंटेनर निम्नलिखित साझा करते हैं:
 - **Network Namespace**: समान IP पता और पोर्ट स्पेस (localhost का उपयोग करके एक दूसरे के साथ संवाद कर सकते हैं)
-- **Storage Volumes**: एक ही डिस्क वॉल्यूम को माउंट कर सकते हैं और फ़ाइलें साझा कर सकते हैं
+- **Storage Volumes**: Pod के containers डेटा साझा कर सकते हैं, यदि Pod specification में Volume परिभाषित हो और उसे हर आवश्यक container में mount किया जाए। Volumes अपने-आप हर container में mount नहीं होते।
 
 ### साइडकार पैटर्न (Sidecar Pattern)
 
 Pod की अवधारणा द्वारा लाया गया सबसे बड़ा लाभ कंटेनर डिज़ाइन पैटर्न, जैसे **साइडकार पैटर्न** की प्राप्ति है।
 आप मुख्य एप्लिकेशन कंटेनर को बदले बिना एक ही Pod में सहायक भूमिका (जैसे लॉग फ़ॉरवर्डिंग, ट्रैफ़िक एन्क्रिप्शन या प्रॉक्सींग, डेटा सिंक्रोनाइज़ेशन) करने वाले 'साइडकार कंटेनर' संलग्न कर सकते हैं।
 
-उदाहरण के लिए, सर्विस मेश (जैसे Istio) में, एक Envoy प्रॉक्सी को सभी Pods में साइडकार के रूप में इंजेक्ट किया जाता है, जिससे मुख्य एप्लिकेशन को इसके बारे में पता हुए बिना उन्नत ट्रैफ़िक नियंत्रण और पारस्परिक TLS एन्क्रिप्शन सक्षम हो जाता है।
+Service mesh के sidecar मोड में Envoy जैसा proxy Pods में जोड़ा जा सकता है, जिससे application code बदले बिना ट्रैफ़िक प्रबंधन या mutual TLS मिलता है। हर service mesh में sidecar जरूरी नहीं; sidecar-विहीन डिज़ाइन भी मौजूद हैं।
 
 ---
 
+## आधिकारिक दस्तावेज़
+
+- [Kubernetes आर्किटेक्चर](https://kubernetes.io/docs/concepts/architecture/)
+- [Controllers](https://kubernetes.io/docs/concepts/architecture/controller/)
+- [Pods](https://kubernetes.io/docs/concepts/workloads/pods/)
+- [Container runtimes](https://kubernetes.io/docs/setup/production-environment/container-runtimes/)
+- [Secrets के लिए अच्छी प्रथाएँ](https://kubernetes.io/docs/concepts/security/secrets-good-practices/)
+- [Services और proxies](https://kubernetes.io/docs/reference/networking/virtual-ips/)
+- [Borg और Kubernetes](https://kubernetes.io/blog/2015/04/borg-predecessor-to-kubernetes/)
+
 ## निष्कर्ष: इन्फ्रास्ट्रक्चर एब्स्ट्रैक्शन और इकोसिस्टम
 
-Kubernetes केवल एक कंटेनर प्रबंधन उपकरण होने से आगे बढ़कर एक 'क्लाउड-नेटिव युग के लिए OS' के रूप में विकसित हो गया है जो संपूर्ण क्लाउड इंफ्रास्ट्रक्चर को अमूर्त (abstracts) करता है। डेवलपर एक सामान्य Kubernetes API के माध्यम से बुनियादी ढांचे में हेरफेर कर सकते हैं, चाहे वह AWS, GCP, या ऑन-प्रिमाइसेस हो।
 
-Kubernetes के इर्द-गिर्द एक विशाल इकोसिस्टम बन गया है, जिसमें Helm के साथ पैकेज प्रबंधन, ArgoCD या Flux के साथ GitOps, और Prometheus के साथ निगरानी शामिल है।
-इसकी सीखने की अवस्था आसान नहीं है, लेकिन एक बार जब आप Borg-व्युत्पन्न मजबूत वास्तुकला और घोषणात्मक डिजाइन दर्शन को समझ लेते हैं, तो यह बड़े पैमाने पर और जटिल प्रणालियों को स्थिर रूप से संचालित करने के लिए एक शक्तिशाली हथियार बन जाएगा।
+Kubernetes containerized workloads को declarative तरीके से प्रबंधित करने का platform है। इसका साझा API अलग-अलग environments में workload ले जाने में मदद कर सकता है, लेकिन storage, networking, identity या operations के अंतर मिटाता नहीं है। Portability provider-specific सुविधाओं और system design पर भी निर्भर करती है।
+Helm, Argo CD या Flux, और Prometheus जैसे tools बड़ा ecosystem बनाते हैं। Kubernetes सीखने और चलाने की लागत भी लाता है; इसलिए workload के आकार और जरूरतों के अनुसार इसका मूल्यांकन करें।

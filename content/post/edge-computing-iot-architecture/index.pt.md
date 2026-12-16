@@ -106,3 +106,20 @@ A resposta para a pergunta 'Por que não devemos enviar todos os dados para a nu
 A computação de borda não substitui a nuvem. Em vez disso, é um parceiro indispensável para maximizar o valor da nuvem. Grandes volumes de dados brutos de baixo valor são filtrados na borda, e as decisões que requerem respostas em tempo real são tomadas localmente. A nuvem, então, cuida da extração de insights de longo prazo e da orquestração de todo o sistema.
 
 Essa 'distribuição de responsabilidades' é a única arquitetura sustentável que suportará o futuro da sociedade IoT, onde centenas de bilhões de dispositivos estarão conectados. Exige-se que engenheiros e arquitetos de software se afastem do pensamento exclusivo em nuvem e adotem a perspectiva de projetar o fluxo ideal de dados e o posicionamento do processamento em todo o sistema.
+
+## A implantação depende do caso de uso
+
+Não há valores universais para quantidade de dispositivos, volume de dados de veículos ou latência de ida e volta à nuvem; isso varia com sensores, rota de rede, compressão, congestionamento e processamento. O teorema de Shannon descreve a capacidade teórica de um canal sob hipóteses idealizadas; não prevê o colapso das redes reais.
+
+O GDPR estabelece condições para transferências de dados pessoais para fora do EEE, mas prevê mecanismos como decisões de adequação e garantias apropriadas; não é uma proibição geral. O armazenamento local tampouco impede automaticamente o roubo de dispositivos ou falhas de segurança. O gasto de energia com comunicação sem fio em comparação ao processamento depende do dispositivo, do rádio e do ciclo de atividade.
+
+Os limites entre edge e fog variam conforme o referencial. O consumo do TinyML depende do dispositivo e do modelo, e o processamento de assistentes de voz nem sempre ocorre totalmente no aparelho. O local de treinamento e inferência deve seguir a carga de trabalho; alguns sistemas são mais adequados à nuvem centralizada.
+
+## Referências
+
+- [IETF RFC 9556: IoT Edge Challenges and Functions](https://www.rfc-editor.org/rfc/rfc9556.html)
+- [NIST SP 500-325: Fog Computing Conceptual Model](https://csrc.nist.gov/pubs/sp/500/325/final)
+- [European Data Protection Board: International data transfers](https://www.edpb.europa.eu/sme/be-compliant/international-data-transfers_en)
+- [ITU-T L.1341 (2025): Energy efficiency in intelligent IoT platforms](https://www.itu.int/epublications/publication/itu-t-l-1341-2025-12-functional-requirements-for-energy-efficiency-in-intelligent-internet-of-things-platforms)
+- [Arm Learning Paths: Edge AI overview](https://learn.arm.com/learning-paths/embedded-and-microcontrollers/edge/overview/)
+- [AWS: What is edge inference?](https://aws.amazon.com/what-is/edge-inference/)
