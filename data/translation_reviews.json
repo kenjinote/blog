@@ -30975,6 +30975,450 @@
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/edition-zh-tw-review-2026-12-17.json",
       "evidenceHash": "a3d76ee502a29e0666e8bc061069a612c91263bfd5276f75a9fd117ffaeb9963"
+    },
+    "post/mechanism-of-aging-biology/index.en.md": {
+      "source": "post/mechanism-of-aging-biology/index.md",
+      "reviewedAt": "2026-12-17",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "e0dd86e6086b8a1ced372584aa27676cd7a04d3deb47c706dd9f884a08c397bd",
+      "translationHash": "3bbda994748f97bdce9ab80690129aba33e1f297a561c00a95c01f93b4c8652d",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translated edition with the Japanese source; corrected the overstatement that aging is a treatable disease and calibrated claims about mechanisms, causality, and human intervention evidence."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked terminology for cellular senescence, SASP, telomeres, ROS, epigenetics, evolutionary theories, and the distinction between animal evidence and human clinical evidence."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations or mathematical derivations occur in this article. Numerical prose claims, including the Hayflick result and cited human trials, were checked against the linked sources."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code is present. Reviewed the single Mermaid flow diagram and revised its node so it does not equate telomere shortening with a universal Hayflick clock; browser rendering showed one diagram and no diagram errors."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Reviewed the linked WHO, Hayflick, aging-framework, ROS, epigenetic-theory, senescence, NMN, senolytic, rapamycin, and ER-100 sources. Article-slice multilingual/HTTPS checks passed; all 13 article editions rendered with reciprocal language routing."
+        }
+      },
+      "summary": "Full-edition AI proofreading against the Japanese source. Verified meaning, scientific terminology, cited numerical claims, the Mermaid diagram, and reference links; corrected unsupported certainty about human anti-aging interventions and aging mechanisms.",
+      "limitations": [
+        "AI review by Codex; no native-language editor or clinician sign-off.",
+        "Scientific literature was checked against the cited sources available on 2026-12-17; this is not an exhaustive systematic review, and later research may change the evidence.",
+        "This educational article is not individualized medical advice.",
+        "The Hugo build used an article slice, not a full production build or post-deployment live-site verification."
+      ]
+    },
+    "post/mechanism-of-aging-biology/index.ar.md": {
+      "source": "post/mechanism-of-aging-biology/index.md",
+      "reviewedAt": "2026-12-17",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "e0dd86e6086b8a1ced372584aa27676cd7a04d3deb47c706dd9f884a08c397bd",
+      "translationHash": "bab086e61aec49b5132903d54e41c30b4b76e956f2292ed67f79b40d35754207",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translated edition with the Japanese source; corrected the overstatement that aging is a treatable disease and calibrated claims about mechanisms, causality, and human intervention evidence."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked terminology for cellular senescence, SASP, telomeres, ROS, epigenetics, evolutionary theories, and the distinction between animal evidence and human clinical evidence."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations or mathematical derivations occur in this article. Numerical prose claims, including the Hayflick result and cited human trials, were checked against the linked sources."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code is present. Reviewed the single Mermaid flow diagram and revised its node so it does not equate telomere shortening with a universal Hayflick clock; browser rendering showed one diagram and no diagram errors."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Reviewed the linked WHO, Hayflick, aging-framework, ROS, epigenetic-theory, senescence, NMN, senolytic, rapamycin, and ER-100 sources. Article-slice multilingual/HTTPS checks passed; all 13 article editions rendered with reciprocal language routing."
+        }
+      },
+      "summary": "Full-edition AI proofreading against the Japanese source. Verified meaning, scientific terminology, cited numerical claims, the Mermaid diagram, and reference links; corrected unsupported certainty about human anti-aging interventions and aging mechanisms.",
+      "limitations": [
+        "AI review by Codex; no native-language editor or clinician sign-off.",
+        "Scientific literature was checked against the cited sources available on 2026-12-17; this is not an exhaustive systematic review, and later research may change the evidence.",
+        "This educational article is not individualized medical advice.",
+        "The Hugo build used an article slice, not a full production build or post-deployment live-site verification."
+      ]
+    },
+    "post/mechanism-of-aging-biology/index.de.md": {
+      "source": "post/mechanism-of-aging-biology/index.md",
+      "reviewedAt": "2026-12-17",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "e0dd86e6086b8a1ced372584aa27676cd7a04d3deb47c706dd9f884a08c397bd",
+      "translationHash": "57cfecb48cde56ddbe5960ab3b909db29748a74505768bfbef7df20cdfd17f1b",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translated edition with the Japanese source; corrected the overstatement that aging is a treatable disease and calibrated claims about mechanisms, causality, and human intervention evidence."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked terminology for cellular senescence, SASP, telomeres, ROS, epigenetics, evolutionary theories, and the distinction between animal evidence and human clinical evidence."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations or mathematical derivations occur in this article. Numerical prose claims, including the Hayflick result and cited human trials, were checked against the linked sources."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code is present. Reviewed the single Mermaid flow diagram and revised its node so it does not equate telomere shortening with a universal Hayflick clock; browser rendering showed one diagram and no diagram errors."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Reviewed the linked WHO, Hayflick, aging-framework, ROS, epigenetic-theory, senescence, NMN, senolytic, rapamycin, and ER-100 sources. Article-slice multilingual/HTTPS checks passed; all 13 article editions rendered with reciprocal language routing."
+        }
+      },
+      "summary": "Full-edition AI proofreading against the Japanese source. Verified meaning, scientific terminology, cited numerical claims, the Mermaid diagram, and reference links; corrected unsupported certainty about human anti-aging interventions and aging mechanisms.",
+      "limitations": [
+        "AI review by Codex; no native-language editor or clinician sign-off.",
+        "Scientific literature was checked against the cited sources available on 2026-12-17; this is not an exhaustive systematic review, and later research may change the evidence.",
+        "This educational article is not individualized medical advice.",
+        "The Hugo build used an article slice, not a full production build or post-deployment live-site verification."
+      ]
+    },
+    "post/mechanism-of-aging-biology/index.es.md": {
+      "source": "post/mechanism-of-aging-biology/index.md",
+      "reviewedAt": "2026-12-17",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "e0dd86e6086b8a1ced372584aa27676cd7a04d3deb47c706dd9f884a08c397bd",
+      "translationHash": "f5f096477c0b7375b17cc426f455a85eabf3771e915e5d7e5c4f737026e745f4",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translated edition with the Japanese source; corrected the overstatement that aging is a treatable disease and calibrated claims about mechanisms, causality, and human intervention evidence."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked terminology for cellular senescence, SASP, telomeres, ROS, epigenetics, evolutionary theories, and the distinction between animal evidence and human clinical evidence."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations or mathematical derivations occur in this article. Numerical prose claims, including the Hayflick result and cited human trials, were checked against the linked sources."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code is present. Reviewed the single Mermaid flow diagram and revised its node so it does not equate telomere shortening with a universal Hayflick clock; browser rendering showed one diagram and no diagram errors."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Reviewed the linked WHO, Hayflick, aging-framework, ROS, epigenetic-theory, senescence, NMN, senolytic, rapamycin, and ER-100 sources. Article-slice multilingual/HTTPS checks passed; all 13 article editions rendered with reciprocal language routing."
+        }
+      },
+      "summary": "Full-edition AI proofreading against the Japanese source. Verified meaning, scientific terminology, cited numerical claims, the Mermaid diagram, and reference links; corrected unsupported certainty about human anti-aging interventions and aging mechanisms.",
+      "limitations": [
+        "AI review by Codex; no native-language editor or clinician sign-off.",
+        "Scientific literature was checked against the cited sources available on 2026-12-17; this is not an exhaustive systematic review, and later research may change the evidence.",
+        "This educational article is not individualized medical advice.",
+        "The Hugo build used an article slice, not a full production build or post-deployment live-site verification."
+      ]
+    },
+    "post/mechanism-of-aging-biology/index.fr.md": {
+      "source": "post/mechanism-of-aging-biology/index.md",
+      "reviewedAt": "2026-12-17",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "e0dd86e6086b8a1ced372584aa27676cd7a04d3deb47c706dd9f884a08c397bd",
+      "translationHash": "35c8b37d0824d6214fe03fed209029864757d8a1aa088099bdba4565e55eacb7",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translated edition with the Japanese source; corrected the overstatement that aging is a treatable disease and calibrated claims about mechanisms, causality, and human intervention evidence."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked terminology for cellular senescence, SASP, telomeres, ROS, epigenetics, evolutionary theories, and the distinction between animal evidence and human clinical evidence."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations or mathematical derivations occur in this article. Numerical prose claims, including the Hayflick result and cited human trials, were checked against the linked sources."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code is present. Reviewed the single Mermaid flow diagram and revised its node so it does not equate telomere shortening with a universal Hayflick clock; browser rendering showed one diagram and no diagram errors."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Reviewed the linked WHO, Hayflick, aging-framework, ROS, epigenetic-theory, senescence, NMN, senolytic, rapamycin, and ER-100 sources. Article-slice multilingual/HTTPS checks passed; all 13 article editions rendered with reciprocal language routing."
+        }
+      },
+      "summary": "Full-edition AI proofreading against the Japanese source. Verified meaning, scientific terminology, cited numerical claims, the Mermaid diagram, and reference links; corrected unsupported certainty about human anti-aging interventions and aging mechanisms.",
+      "limitations": [
+        "AI review by Codex; no native-language editor or clinician sign-off.",
+        "Scientific literature was checked against the cited sources available on 2026-12-17; this is not an exhaustive systematic review, and later research may change the evidence.",
+        "This educational article is not individualized medical advice.",
+        "The Hugo build used an article slice, not a full production build or post-deployment live-site verification."
+      ]
+    },
+    "post/mechanism-of-aging-biology/index.hi.md": {
+      "source": "post/mechanism-of-aging-biology/index.md",
+      "reviewedAt": "2026-12-17",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "e0dd86e6086b8a1ced372584aa27676cd7a04d3deb47c706dd9f884a08c397bd",
+      "translationHash": "0728c5328f1b33d48298af170af26de7742ad577676aec53cda066b037f28e7d",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translated edition with the Japanese source; corrected the overstatement that aging is a treatable disease and calibrated claims about mechanisms, causality, and human intervention evidence."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked terminology for cellular senescence, SASP, telomeres, ROS, epigenetics, evolutionary theories, and the distinction between animal evidence and human clinical evidence."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations or mathematical derivations occur in this article. Numerical prose claims, including the Hayflick result and cited human trials, were checked against the linked sources."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code is present. Reviewed the single Mermaid flow diagram and revised its node so it does not equate telomere shortening with a universal Hayflick clock; browser rendering showed one diagram and no diagram errors."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Reviewed the linked WHO, Hayflick, aging-framework, ROS, epigenetic-theory, senescence, NMN, senolytic, rapamycin, and ER-100 sources. Article-slice multilingual/HTTPS checks passed; all 13 article editions rendered with reciprocal language routing."
+        }
+      },
+      "summary": "Full-edition AI proofreading against the Japanese source. Verified meaning, scientific terminology, cited numerical claims, the Mermaid diagram, and reference links; corrected unsupported certainty about human anti-aging interventions and aging mechanisms.",
+      "limitations": [
+        "AI review by Codex; no native-language editor or clinician sign-off.",
+        "Scientific literature was checked against the cited sources available on 2026-12-17; this is not an exhaustive systematic review, and later research may change the evidence.",
+        "This educational article is not individualized medical advice.",
+        "The Hugo build used an article slice, not a full production build or post-deployment live-site verification."
+      ]
+    },
+    "post/mechanism-of-aging-biology/index.id.md": {
+      "source": "post/mechanism-of-aging-biology/index.md",
+      "reviewedAt": "2026-12-17",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "e0dd86e6086b8a1ced372584aa27676cd7a04d3deb47c706dd9f884a08c397bd",
+      "translationHash": "9b18f3e068b44f4378f61c46e5b0fe9b15a51fddf2745961123d3ce0cb95c72c",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translated edition with the Japanese source; corrected the overstatement that aging is a treatable disease and calibrated claims about mechanisms, causality, and human intervention evidence."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked terminology for cellular senescence, SASP, telomeres, ROS, epigenetics, evolutionary theories, and the distinction between animal evidence and human clinical evidence."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations or mathematical derivations occur in this article. Numerical prose claims, including the Hayflick result and cited human trials, were checked against the linked sources."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code is present. Reviewed the single Mermaid flow diagram and revised its node so it does not equate telomere shortening with a universal Hayflick clock; browser rendering showed one diagram and no diagram errors."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Reviewed the linked WHO, Hayflick, aging-framework, ROS, epigenetic-theory, senescence, NMN, senolytic, rapamycin, and ER-100 sources. Article-slice multilingual/HTTPS checks passed; all 13 article editions rendered with reciprocal language routing."
+        }
+      },
+      "summary": "Full-edition AI proofreading against the Japanese source. Verified meaning, scientific terminology, cited numerical claims, the Mermaid diagram, and reference links; corrected unsupported certainty about human anti-aging interventions and aging mechanisms.",
+      "limitations": [
+        "AI review by Codex; no native-language editor or clinician sign-off.",
+        "Scientific literature was checked against the cited sources available on 2026-12-17; this is not an exhaustive systematic review, and later research may change the evidence.",
+        "This educational article is not individualized medical advice.",
+        "The Hugo build used an article slice, not a full production build or post-deployment live-site verification."
+      ]
+    },
+    "post/mechanism-of-aging-biology/index.ko.md": {
+      "source": "post/mechanism-of-aging-biology/index.md",
+      "reviewedAt": "2026-12-17",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "e0dd86e6086b8a1ced372584aa27676cd7a04d3deb47c706dd9f884a08c397bd",
+      "translationHash": "28012050a9a7542d53d224e636696615930969079cf44fa4b76eb1559339f2eb",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translated edition with the Japanese source; corrected the overstatement that aging is a treatable disease and calibrated claims about mechanisms, causality, and human intervention evidence."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked terminology for cellular senescence, SASP, telomeres, ROS, epigenetics, evolutionary theories, and the distinction between animal evidence and human clinical evidence."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations or mathematical derivations occur in this article. Numerical prose claims, including the Hayflick result and cited human trials, were checked against the linked sources."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code is present. Reviewed the single Mermaid flow diagram and revised its node so it does not equate telomere shortening with a universal Hayflick clock; browser rendering showed one diagram and no diagram errors."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Reviewed the linked WHO, Hayflick, aging-framework, ROS, epigenetic-theory, senescence, NMN, senolytic, rapamycin, and ER-100 sources. Article-slice multilingual/HTTPS checks passed; all 13 article editions rendered with reciprocal language routing."
+        }
+      },
+      "summary": "Full-edition AI proofreading against the Japanese source. Verified meaning, scientific terminology, cited numerical claims, the Mermaid diagram, and reference links; corrected unsupported certainty about human anti-aging interventions and aging mechanisms.",
+      "limitations": [
+        "AI review by Codex; no native-language editor or clinician sign-off.",
+        "Scientific literature was checked against the cited sources available on 2026-12-17; this is not an exhaustive systematic review, and later research may change the evidence.",
+        "This educational article is not individualized medical advice.",
+        "The Hugo build used an article slice, not a full production build or post-deployment live-site verification."
+      ]
+    },
+    "post/mechanism-of-aging-biology/index.pt.md": {
+      "source": "post/mechanism-of-aging-biology/index.md",
+      "reviewedAt": "2026-12-17",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "e0dd86e6086b8a1ced372584aa27676cd7a04d3deb47c706dd9f884a08c397bd",
+      "translationHash": "08f43350d48813f232cf1c52372674ae26cdae079d6478962c3e59e85a3378d7",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translated edition with the Japanese source; corrected the overstatement that aging is a treatable disease and calibrated claims about mechanisms, causality, and human intervention evidence."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked terminology for cellular senescence, SASP, telomeres, ROS, epigenetics, evolutionary theories, and the distinction between animal evidence and human clinical evidence."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations or mathematical derivations occur in this article. Numerical prose claims, including the Hayflick result and cited human trials, were checked against the linked sources."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code is present. Reviewed the single Mermaid flow diagram and revised its node so it does not equate telomere shortening with a universal Hayflick clock; browser rendering showed one diagram and no diagram errors."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Reviewed the linked WHO, Hayflick, aging-framework, ROS, epigenetic-theory, senescence, NMN, senolytic, rapamycin, and ER-100 sources. Article-slice multilingual/HTTPS checks passed; all 13 article editions rendered with reciprocal language routing."
+        }
+      },
+      "summary": "Full-edition AI proofreading against the Japanese source. Verified meaning, scientific terminology, cited numerical claims, the Mermaid diagram, and reference links; corrected unsupported certainty about human anti-aging interventions and aging mechanisms.",
+      "limitations": [
+        "AI review by Codex; no native-language editor or clinician sign-off.",
+        "Scientific literature was checked against the cited sources available on 2026-12-17; this is not an exhaustive systematic review, and later research may change the evidence.",
+        "This educational article is not individualized medical advice.",
+        "The Hugo build used an article slice, not a full production build or post-deployment live-site verification."
+      ]
+    },
+    "post/mechanism-of-aging-biology/index.ru.md": {
+      "source": "post/mechanism-of-aging-biology/index.md",
+      "reviewedAt": "2026-12-17",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "e0dd86e6086b8a1ced372584aa27676cd7a04d3deb47c706dd9f884a08c397bd",
+      "translationHash": "bee4d13353e854768f38f1196843efc5bcee4f7e3afd6808a073ca97c7b77808",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translated edition with the Japanese source; corrected the overstatement that aging is a treatable disease and calibrated claims about mechanisms, causality, and human intervention evidence."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked terminology for cellular senescence, SASP, telomeres, ROS, epigenetics, evolutionary theories, and the distinction between animal evidence and human clinical evidence."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations or mathematical derivations occur in this article. Numerical prose claims, including the Hayflick result and cited human trials, were checked against the linked sources."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code is present. Reviewed the single Mermaid flow diagram and revised its node so it does not equate telomere shortening with a universal Hayflick clock; browser rendering showed one diagram and no diagram errors."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Reviewed the linked WHO, Hayflick, aging-framework, ROS, epigenetic-theory, senescence, NMN, senolytic, rapamycin, and ER-100 sources. Article-slice multilingual/HTTPS checks passed; all 13 article editions rendered with reciprocal language routing."
+        }
+      },
+      "summary": "Full-edition AI proofreading against the Japanese source. Verified meaning, scientific terminology, cited numerical claims, the Mermaid diagram, and reference links; corrected unsupported certainty about human anti-aging interventions and aging mechanisms.",
+      "limitations": [
+        "AI review by Codex; no native-language editor or clinician sign-off.",
+        "Scientific literature was checked against the cited sources available on 2026-12-17; this is not an exhaustive systematic review, and later research may change the evidence.",
+        "This educational article is not individualized medical advice.",
+        "The Hugo build used an article slice, not a full production build or post-deployment live-site verification."
+      ]
+    },
+    "post/mechanism-of-aging-biology/index.zh-cn.md": {
+      "source": "post/mechanism-of-aging-biology/index.md",
+      "reviewedAt": "2026-12-17",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "e0dd86e6086b8a1ced372584aa27676cd7a04d3deb47c706dd9f884a08c397bd",
+      "translationHash": "01ab1ae6986362c183758bb469433f1e26afae428afeae46bdff9f648249d7fe",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translated edition with the Japanese source; corrected the overstatement that aging is a treatable disease and calibrated claims about mechanisms, causality, and human intervention evidence."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked terminology for cellular senescence, SASP, telomeres, ROS, epigenetics, evolutionary theories, and the distinction between animal evidence and human clinical evidence."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations or mathematical derivations occur in this article. Numerical prose claims, including the Hayflick result and cited human trials, were checked against the linked sources."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code is present. Reviewed the single Mermaid flow diagram and revised its node so it does not equate telomere shortening with a universal Hayflick clock; browser rendering showed one diagram and no diagram errors."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Reviewed the linked WHO, Hayflick, aging-framework, ROS, epigenetic-theory, senescence, NMN, senolytic, rapamycin, and ER-100 sources. Article-slice multilingual/HTTPS checks passed; all 13 article editions rendered with reciprocal language routing."
+        }
+      },
+      "summary": "Full-edition AI proofreading against the Japanese source. Verified meaning, scientific terminology, cited numerical claims, the Mermaid diagram, and reference links; corrected unsupported certainty about human anti-aging interventions and aging mechanisms.",
+      "limitations": [
+        "AI review by Codex; no native-language editor or clinician sign-off.",
+        "Scientific literature was checked against the cited sources available on 2026-12-17; this is not an exhaustive systematic review, and later research may change the evidence.",
+        "This educational article is not individualized medical advice.",
+        "The Hugo build used an article slice, not a full production build or post-deployment live-site verification."
+      ]
+    },
+    "post/mechanism-of-aging-biology/index.zh-tw.md": {
+      "source": "post/mechanism-of-aging-biology/index.md",
+      "reviewedAt": "2026-12-17",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "e0dd86e6086b8a1ced372584aa27676cd7a04d3deb47c706dd9f884a08c397bd",
+      "translationHash": "8cefb89877c305ff4b6bb383db050eb1dd37d98f97703b218488733e1bbaf5e1",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translated edition with the Japanese source; corrected the overstatement that aging is a treatable disease and calibrated claims about mechanisms, causality, and human intervention evidence."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked terminology for cellular senescence, SASP, telomeres, ROS, epigenetics, evolutionary theories, and the distinction between animal evidence and human clinical evidence."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations or mathematical derivations occur in this article. Numerical prose claims, including the Hayflick result and cited human trials, were checked against the linked sources."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code is present. Reviewed the single Mermaid flow diagram and revised its node so it does not equate telomere shortening with a universal Hayflick clock; browser rendering showed one diagram and no diagram errors."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Reviewed the linked WHO, Hayflick, aging-framework, ROS, epigenetic-theory, senescence, NMN, senolytic, rapamycin, and ER-100 sources. Article-slice multilingual/HTTPS checks passed; all 13 article editions rendered with reciprocal language routing."
+        }
+      },
+      "summary": "Full-edition AI proofreading against the Japanese source. Verified meaning, scientific terminology, cited numerical claims, the Mermaid diagram, and reference links; corrected unsupported certainty about human anti-aging interventions and aging mechanisms.",
+      "limitations": [
+        "AI review by Codex; no native-language editor or clinician sign-off.",
+        "Scientific literature was checked against the cited sources available on 2026-12-17; this is not an exhaustive systematic review, and later research may change the evidence.",
+        "This educational article is not individualized medical advice.",
+        "The Hugo build used an article slice, not a full production build or post-deployment live-site verification."
+      ]
     }
   }
 }
