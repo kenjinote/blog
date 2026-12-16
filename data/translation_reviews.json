@@ -31674,481 +31674,133 @@
       "source": "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.ja.md",
       "reviewedAt": "2026-12-17",
       "reviewer": "Codex (AI)",
-      "sourceHash": "e752491274569614a78708d73097929eba6b282412c74cb7249cf5f2262147ee",
-      "translationHash": "595efcfd7713bc31ef31331b3bc0da8e1b16f9d75b06120f03de78947d4f8c72",
+      "sourceHash": "4e702a2a47c94dee90ef94d70757e290c6c8eea23d0e5d9b272fd41d8bca1731",
+      "translationHash": "6897fe2bd2cfd1ee447066cf461cf843fa4383b2c82b94cf1314dcd103cbe0c2",
       "reviewKind": "ai",
-      "scopeIncomplete": true,
-      "summary": "Partial review: section 1 opening and position taxonomy, plus section 5 neuroscience subsection. Clarified hard determinism versus hard incompatibilism and corrected earlier overstatements; remaining sections are pending.",
-      "checks": {
-        "meaning": {
-          "status": "checked",
-          "note": "Compared and qualified the section 1 agency/legal framing and the determinism/free-will position map. Explicitly distinguished hard determinism from hard incompatibilism across the source and all 12 translations. Also checked section 5 neuroscience claims against Libet, Soon et al., Maoz et al., and Schurger et al.; article-wide comparison remains incomplete."
-        },
-        "terminology": {
-          "status": "checked",
-          "note": "Distinguished hard determinism (determinism true plus incompatibilism) from hard incompatibilism (free will/ultimate responsibility denied whether determinism is true or false); used indeterminism/非決定論 rather than probability theory. Section 5 terminology covers W-time, readiness potential, and stochastic accumulator."
-        },
-        "mathematics": {
-          "status": "checked",
-          "note": "Checked the cited human-brain atom estimate and the numerical timing/chance statements in the reviewed passages. The formal modal derivations and the rest of the article’s equations remain unreviewed."
-        },
-        "code": {
-          "status": "checked",
-          "note": "Updated and inspected the hard-incompatibilism branch label in the section 1 Mermaid diagram and verified its code fence survived rendering. The rest of the diagram was not visually inspected; other code and diagrams remain outside scope."
-        },
-        "links": {
-          "status": "checked",
-          "note": "Checked the section 1 Stanford Encyclopedia references, Japanese brain-atom estimate source, and the Libet, Soon et al., Maoz et al., and Schurger et al. neuroscience references. Other links in the article remain unreviewed."
-        }
-      },
-      "limitations": [
-        "This is a partial AI review covering the section 1 opening, brain-atom estimate, and position-taxonomy passage, plus the section 5 neuroscience subsection. The article and translations are not fully reviewed; ledger records remain scope-incomplete.",
-        "Other parts of sections 1–4, the non-neuroscience parts of section 5, and section 6 remain unreviewed, including the formal proofs, quantum/free-will argument, full Mermaid chart, and remaining links.",
-        "No native-speaker proofreading was performed.",
-        "A Hugo 0.139 minified content-slice build succeeded for all 13 editions and structural output was checked. Mermaid chart layout and math rendering were not visually reviewed in a browser; publication/post-publication confirmation is pending."
-      ],
       "evidence": "docs/translation-review/post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/review.json",
-      "evidenceHash": "1376e0396c73b71234e5683b489f58e8c316602fec5469ce471a3a9542fc6cf3"
+      "evidenceHash": "7cf3d7d72d57b51641a7577799daa7e646d048130a0a9e9601d6770bd68e2d97",
+      "scopeIncomplete": true
     },
     "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.de.md": {
       "source": "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.ja.md",
       "reviewedAt": "2026-12-17",
       "reviewer": "Codex (AI)",
-      "sourceHash": "e752491274569614a78708d73097929eba6b282412c74cb7249cf5f2262147ee",
-      "translationHash": "643cb9c72cf2cd0e520340976a6cd28798ace502c4c095344c109fe4d7e5a458",
+      "sourceHash": "4e702a2a47c94dee90ef94d70757e290c6c8eea23d0e5d9b272fd41d8bca1731",
+      "translationHash": "8b99ef07b22b6846d442999f921ad7a2d1ddb6fc85ed845dfe0ca17124dec096",
       "reviewKind": "ai",
-      "scopeIncomplete": true,
-      "summary": "Partial review: section 1 opening and position taxonomy, plus section 5 neuroscience subsection. Clarified hard determinism versus hard incompatibilism and corrected earlier overstatements; remaining sections are pending.",
-      "checks": {
-        "meaning": {
-          "status": "checked",
-          "note": "Compared and qualified the section 1 agency/legal framing and the determinism/free-will position map. Explicitly distinguished hard determinism from hard incompatibilism across the source and all 12 translations. Also checked section 5 neuroscience claims against Libet, Soon et al., Maoz et al., and Schurger et al.; article-wide comparison remains incomplete."
-        },
-        "terminology": {
-          "status": "checked",
-          "note": "Distinguished hard determinism (determinism true plus incompatibilism) from hard incompatibilism (free will/ultimate responsibility denied whether determinism is true or false); used indeterminism/非決定論 rather than probability theory. Section 5 terminology covers W-time, readiness potential, and stochastic accumulator."
-        },
-        "mathematics": {
-          "status": "checked",
-          "note": "Checked the cited human-brain atom estimate and the numerical timing/chance statements in the reviewed passages. The formal modal derivations and the rest of the article’s equations remain unreviewed."
-        },
-        "code": {
-          "status": "checked",
-          "note": "Updated and inspected the hard-incompatibilism branch label in the section 1 Mermaid diagram and verified its code fence survived rendering. The rest of the diagram was not visually inspected; other code and diagrams remain outside scope."
-        },
-        "links": {
-          "status": "checked",
-          "note": "Checked the section 1 Stanford Encyclopedia references, Japanese brain-atom estimate source, and the Libet, Soon et al., Maoz et al., and Schurger et al. neuroscience references. Other links in the article remain unreviewed."
-        }
-      },
-      "limitations": [
-        "This is a partial AI review covering the section 1 opening, brain-atom estimate, and position-taxonomy passage, plus the section 5 neuroscience subsection. The article and translations are not fully reviewed; ledger records remain scope-incomplete.",
-        "Other parts of sections 1–4, the non-neuroscience parts of section 5, and section 6 remain unreviewed, including the formal proofs, quantum/free-will argument, full Mermaid chart, and remaining links.",
-        "No native-speaker proofreading was performed.",
-        "A Hugo 0.139 minified content-slice build succeeded for all 13 editions and structural output was checked. Mermaid chart layout and math rendering were not visually reviewed in a browser; publication/post-publication confirmation is pending."
-      ],
       "evidence": "docs/translation-review/post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/review.json",
-      "evidenceHash": "f07b86df4f874826944dd57e27ed937a172dd26867b9cde372d99eef7eaeadb5"
+      "evidenceHash": "d88f0b16eb2f406add30d074b6307c265368e01bf9d3888ee7fef5292516b6dd",
+      "scopeIncomplete": true
     },
     "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.en.md": {
       "source": "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.ja.md",
       "reviewedAt": "2026-12-17",
       "reviewer": "Codex (AI)",
-      "sourceHash": "e752491274569614a78708d73097929eba6b282412c74cb7249cf5f2262147ee",
-      "translationHash": "0d09bc338f3f1d90d59458229a97783553158064741c50f35ff557cb3c836371",
+      "sourceHash": "4e702a2a47c94dee90ef94d70757e290c6c8eea23d0e5d9b272fd41d8bca1731",
+      "translationHash": "e0e9df1f224e12cab1aeaa47971f9d749c496b783952b3b193317ed5aabd52e9",
       "reviewKind": "ai",
-      "scopeIncomplete": true,
-      "summary": "Partial review: section 1 opening and position taxonomy, plus section 5 neuroscience subsection. Clarified hard determinism versus hard incompatibilism and corrected earlier overstatements; remaining sections are pending.",
-      "checks": {
-        "meaning": {
-          "status": "checked",
-          "note": "Compared and qualified the section 1 agency/legal framing and the determinism/free-will position map. Explicitly distinguished hard determinism from hard incompatibilism across the source and all 12 translations. Also checked section 5 neuroscience claims against Libet, Soon et al., Maoz et al., and Schurger et al.; article-wide comparison remains incomplete."
-        },
-        "terminology": {
-          "status": "checked",
-          "note": "Distinguished hard determinism (determinism true plus incompatibilism) from hard incompatibilism (free will/ultimate responsibility denied whether determinism is true or false); used indeterminism/非決定論 rather than probability theory. Section 5 terminology covers W-time, readiness potential, and stochastic accumulator."
-        },
-        "mathematics": {
-          "status": "checked",
-          "note": "Checked the cited human-brain atom estimate and the numerical timing/chance statements in the reviewed passages. The formal modal derivations and the rest of the article’s equations remain unreviewed."
-        },
-        "code": {
-          "status": "checked",
-          "note": "Updated and inspected the hard-incompatibilism branch label in the section 1 Mermaid diagram and verified its code fence survived rendering. The rest of the diagram was not visually inspected; other code and diagrams remain outside scope."
-        },
-        "links": {
-          "status": "checked",
-          "note": "Checked the section 1 Stanford Encyclopedia references, Japanese brain-atom estimate source, and the Libet, Soon et al., Maoz et al., and Schurger et al. neuroscience references. Other links in the article remain unreviewed."
-        }
-      },
-      "limitations": [
-        "This is a partial AI review covering the section 1 opening, brain-atom estimate, and position-taxonomy passage, plus the section 5 neuroscience subsection. The article and translations are not fully reviewed; ledger records remain scope-incomplete.",
-        "Other parts of sections 1–4, the non-neuroscience parts of section 5, and section 6 remain unreviewed, including the formal proofs, quantum/free-will argument, full Mermaid chart, and remaining links.",
-        "No native-speaker proofreading was performed.",
-        "A Hugo 0.139 minified content-slice build succeeded for all 13 editions and structural output was checked. Mermaid chart layout and math rendering were not visually reviewed in a browser; publication/post-publication confirmation is pending."
-      ],
       "evidence": "docs/translation-review/post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/review.json",
-      "evidenceHash": "836baa8961b430a8f88df016d84415a2cf631b62bf868374a9674563aaf8d31e"
+      "evidenceHash": "1f1e89d1ecd29139794cab929fd103eb62c5ea7872604a5d75c2b3437fc98217",
+      "scopeIncomplete": true
     },
     "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.es.md": {
       "source": "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.ja.md",
       "reviewedAt": "2026-12-17",
       "reviewer": "Codex (AI)",
-      "sourceHash": "e752491274569614a78708d73097929eba6b282412c74cb7249cf5f2262147ee",
-      "translationHash": "f2670e70f9077951b0128dd62841505e17dab7007b3cd27c14c0f13e461c9ed1",
+      "sourceHash": "4e702a2a47c94dee90ef94d70757e290c6c8eea23d0e5d9b272fd41d8bca1731",
+      "translationHash": "b4fdf1ec9d97a8574fcbcacdb3360f535bda142980c8849698b8664584f644b0",
       "reviewKind": "ai",
-      "scopeIncomplete": true,
-      "summary": "Partial review: section 1 opening and position taxonomy, plus section 5 neuroscience subsection. Clarified hard determinism versus hard incompatibilism and corrected earlier overstatements; remaining sections are pending.",
-      "checks": {
-        "meaning": {
-          "status": "checked",
-          "note": "Compared and qualified the section 1 agency/legal framing and the determinism/free-will position map. Explicitly distinguished hard determinism from hard incompatibilism across the source and all 12 translations. Also checked section 5 neuroscience claims against Libet, Soon et al., Maoz et al., and Schurger et al.; article-wide comparison remains incomplete."
-        },
-        "terminology": {
-          "status": "checked",
-          "note": "Distinguished hard determinism (determinism true plus incompatibilism) from hard incompatibilism (free will/ultimate responsibility denied whether determinism is true or false); used indeterminism/非決定論 rather than probability theory. Section 5 terminology covers W-time, readiness potential, and stochastic accumulator."
-        },
-        "mathematics": {
-          "status": "checked",
-          "note": "Checked the cited human-brain atom estimate and the numerical timing/chance statements in the reviewed passages. The formal modal derivations and the rest of the article’s equations remain unreviewed."
-        },
-        "code": {
-          "status": "checked",
-          "note": "Updated and inspected the hard-incompatibilism branch label in the section 1 Mermaid diagram and verified its code fence survived rendering. The rest of the diagram was not visually inspected; other code and diagrams remain outside scope."
-        },
-        "links": {
-          "status": "checked",
-          "note": "Checked the section 1 Stanford Encyclopedia references, Japanese brain-atom estimate source, and the Libet, Soon et al., Maoz et al., and Schurger et al. neuroscience references. Other links in the article remain unreviewed."
-        }
-      },
-      "limitations": [
-        "This is a partial AI review covering the section 1 opening, brain-atom estimate, and position-taxonomy passage, plus the section 5 neuroscience subsection. The article and translations are not fully reviewed; ledger records remain scope-incomplete.",
-        "Other parts of sections 1–4, the non-neuroscience parts of section 5, and section 6 remain unreviewed, including the formal proofs, quantum/free-will argument, full Mermaid chart, and remaining links.",
-        "No native-speaker proofreading was performed.",
-        "A Hugo 0.139 minified content-slice build succeeded for all 13 editions and structural output was checked. Mermaid chart layout and math rendering were not visually reviewed in a browser; publication/post-publication confirmation is pending."
-      ],
       "evidence": "docs/translation-review/post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/review.json",
-      "evidenceHash": "26b21ea0b8b312d24127dbf882c510a28d26f8d4168682e0dd9040fbba0c9e3d"
+      "evidenceHash": "423c5d0fcfb6a8b6c41572173f344563850be2b360e5d08fab9a6901bbb309ae",
+      "scopeIncomplete": true
     },
     "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.fr.md": {
       "source": "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.ja.md",
       "reviewedAt": "2026-12-17",
       "reviewer": "Codex (AI)",
-      "sourceHash": "e752491274569614a78708d73097929eba6b282412c74cb7249cf5f2262147ee",
-      "translationHash": "2ea1ab736f7f17337bf04ea05b396966b3ac058e400b3626516b2931b079b53f",
+      "sourceHash": "4e702a2a47c94dee90ef94d70757e290c6c8eea23d0e5d9b272fd41d8bca1731",
+      "translationHash": "19cabc8283eb27b142c215e68e563f68b0982ef4cdce2dbefe5889e3aa11c4dd",
       "reviewKind": "ai",
-      "scopeIncomplete": true,
-      "summary": "Partial review: section 1 opening and position taxonomy, plus section 5 neuroscience subsection. Clarified hard determinism versus hard incompatibilism and corrected earlier overstatements; remaining sections are pending.",
-      "checks": {
-        "meaning": {
-          "status": "checked",
-          "note": "Compared and qualified the section 1 agency/legal framing and the determinism/free-will position map. Explicitly distinguished hard determinism from hard incompatibilism across the source and all 12 translations. Also checked section 5 neuroscience claims against Libet, Soon et al., Maoz et al., and Schurger et al.; article-wide comparison remains incomplete."
-        },
-        "terminology": {
-          "status": "checked",
-          "note": "Distinguished hard determinism (determinism true plus incompatibilism) from hard incompatibilism (free will/ultimate responsibility denied whether determinism is true or false); used indeterminism/非決定論 rather than probability theory. Section 5 terminology covers W-time, readiness potential, and stochastic accumulator."
-        },
-        "mathematics": {
-          "status": "checked",
-          "note": "Checked the cited human-brain atom estimate and the numerical timing/chance statements in the reviewed passages. The formal modal derivations and the rest of the article’s equations remain unreviewed."
-        },
-        "code": {
-          "status": "checked",
-          "note": "Updated and inspected the hard-incompatibilism branch label in the section 1 Mermaid diagram and verified its code fence survived rendering. The rest of the diagram was not visually inspected; other code and diagrams remain outside scope."
-        },
-        "links": {
-          "status": "checked",
-          "note": "Checked the section 1 Stanford Encyclopedia references, Japanese brain-atom estimate source, and the Libet, Soon et al., Maoz et al., and Schurger et al. neuroscience references. Other links in the article remain unreviewed."
-        }
-      },
-      "limitations": [
-        "This is a partial AI review covering the section 1 opening, brain-atom estimate, and position-taxonomy passage, plus the section 5 neuroscience subsection. The article and translations are not fully reviewed; ledger records remain scope-incomplete.",
-        "Other parts of sections 1–4, the non-neuroscience parts of section 5, and section 6 remain unreviewed, including the formal proofs, quantum/free-will argument, full Mermaid chart, and remaining links.",
-        "No native-speaker proofreading was performed.",
-        "A Hugo 0.139 minified content-slice build succeeded for all 13 editions and structural output was checked. Mermaid chart layout and math rendering were not visually reviewed in a browser; publication/post-publication confirmation is pending."
-      ],
       "evidence": "docs/translation-review/post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/review.json",
-      "evidenceHash": "1baad9398ef4102e4f563b3b5d1ca9dfe0652ee5add7c088bcec76f4c20c9ea0"
+      "evidenceHash": "83a6a2c0d1cd0c0d369ca664b5529e16086bd9e78bab7309439860f5be6f4eaa",
+      "scopeIncomplete": true
     },
     "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.hi.md": {
       "source": "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.ja.md",
       "reviewedAt": "2026-12-17",
       "reviewer": "Codex (AI)",
-      "sourceHash": "e752491274569614a78708d73097929eba6b282412c74cb7249cf5f2262147ee",
-      "translationHash": "b36132a921940b99143a53737f2b5be4d837642af9cdae245abb987de36cd06c",
+      "sourceHash": "4e702a2a47c94dee90ef94d70757e290c6c8eea23d0e5d9b272fd41d8bca1731",
+      "translationHash": "34455991efac1633c9a83ad42e2eb6ce72bc1eef99222a7abe763997ac12db50",
       "reviewKind": "ai",
-      "scopeIncomplete": true,
-      "summary": "Partial review: section 1 opening and position taxonomy, plus section 5 neuroscience subsection. Clarified hard determinism versus hard incompatibilism and corrected earlier overstatements; remaining sections are pending.",
-      "checks": {
-        "meaning": {
-          "status": "checked",
-          "note": "Compared and qualified the section 1 agency/legal framing and the determinism/free-will position map. Explicitly distinguished hard determinism from hard incompatibilism across the source and all 12 translations. Also checked section 5 neuroscience claims against Libet, Soon et al., Maoz et al., and Schurger et al.; article-wide comparison remains incomplete."
-        },
-        "terminology": {
-          "status": "checked",
-          "note": "Distinguished hard determinism (determinism true plus incompatibilism) from hard incompatibilism (free will/ultimate responsibility denied whether determinism is true or false); used indeterminism/非決定論 rather than probability theory. Section 5 terminology covers W-time, readiness potential, and stochastic accumulator."
-        },
-        "mathematics": {
-          "status": "checked",
-          "note": "Checked the cited human-brain atom estimate and the numerical timing/chance statements in the reviewed passages. The formal modal derivations and the rest of the article’s equations remain unreviewed."
-        },
-        "code": {
-          "status": "checked",
-          "note": "Updated and inspected the hard-incompatibilism branch label in the section 1 Mermaid diagram and verified its code fence survived rendering. The rest of the diagram was not visually inspected; other code and diagrams remain outside scope."
-        },
-        "links": {
-          "status": "checked",
-          "note": "Checked the section 1 Stanford Encyclopedia references, Japanese brain-atom estimate source, and the Libet, Soon et al., Maoz et al., and Schurger et al. neuroscience references. Other links in the article remain unreviewed."
-        }
-      },
-      "limitations": [
-        "This is a partial AI review covering the section 1 opening, brain-atom estimate, and position-taxonomy passage, plus the section 5 neuroscience subsection. The article and translations are not fully reviewed; ledger records remain scope-incomplete.",
-        "Other parts of sections 1–4, the non-neuroscience parts of section 5, and section 6 remain unreviewed, including the formal proofs, quantum/free-will argument, full Mermaid chart, and remaining links.",
-        "No native-speaker proofreading was performed.",
-        "A Hugo 0.139 minified content-slice build succeeded for all 13 editions and structural output was checked. Mermaid chart layout and math rendering were not visually reviewed in a browser; publication/post-publication confirmation is pending."
-      ],
       "evidence": "docs/translation-review/post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/review.json",
-      "evidenceHash": "c16440d34a4485b4a20d0a7476297c0e6240660af810135cea55c5810c29f3f3"
+      "evidenceHash": "af937253a0bc4bff6289a1f2b5d1b8ce22ce92e6f7d2d7cbd7c563aa607382e0",
+      "scopeIncomplete": true
     },
     "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.id.md": {
       "source": "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.ja.md",
       "reviewedAt": "2026-12-17",
       "reviewer": "Codex (AI)",
-      "sourceHash": "e752491274569614a78708d73097929eba6b282412c74cb7249cf5f2262147ee",
-      "translationHash": "9300f4a489f14fa9f6938fe55ffdff8997298f00afacf28b4e6a4cbb25809e4b",
+      "sourceHash": "4e702a2a47c94dee90ef94d70757e290c6c8eea23d0e5d9b272fd41d8bca1731",
+      "translationHash": "83ddbd875cfe7f1e6405b56ca05bad88d9780e1304fd426f56a426684d26b53b",
       "reviewKind": "ai",
-      "scopeIncomplete": true,
-      "summary": "Partial review: section 1 opening and position taxonomy, plus section 5 neuroscience subsection. Clarified hard determinism versus hard incompatibilism and corrected earlier overstatements; remaining sections are pending.",
-      "checks": {
-        "meaning": {
-          "status": "checked",
-          "note": "Compared and qualified the section 1 agency/legal framing and the determinism/free-will position map. Explicitly distinguished hard determinism from hard incompatibilism across the source and all 12 translations. Also checked section 5 neuroscience claims against Libet, Soon et al., Maoz et al., and Schurger et al.; article-wide comparison remains incomplete."
-        },
-        "terminology": {
-          "status": "checked",
-          "note": "Distinguished hard determinism (determinism true plus incompatibilism) from hard incompatibilism (free will/ultimate responsibility denied whether determinism is true or false); used indeterminism/非決定論 rather than probability theory. Section 5 terminology covers W-time, readiness potential, and stochastic accumulator."
-        },
-        "mathematics": {
-          "status": "checked",
-          "note": "Checked the cited human-brain atom estimate and the numerical timing/chance statements in the reviewed passages. The formal modal derivations and the rest of the article’s equations remain unreviewed."
-        },
-        "code": {
-          "status": "checked",
-          "note": "Updated and inspected the hard-incompatibilism branch label in the section 1 Mermaid diagram and verified its code fence survived rendering. The rest of the diagram was not visually inspected; other code and diagrams remain outside scope."
-        },
-        "links": {
-          "status": "checked",
-          "note": "Checked the section 1 Stanford Encyclopedia references, Japanese brain-atom estimate source, and the Libet, Soon et al., Maoz et al., and Schurger et al. neuroscience references. Other links in the article remain unreviewed."
-        }
-      },
-      "limitations": [
-        "This is a partial AI review covering the section 1 opening, brain-atom estimate, and position-taxonomy passage, plus the section 5 neuroscience subsection. The article and translations are not fully reviewed; ledger records remain scope-incomplete.",
-        "Other parts of sections 1–4, the non-neuroscience parts of section 5, and section 6 remain unreviewed, including the formal proofs, quantum/free-will argument, full Mermaid chart, and remaining links.",
-        "No native-speaker proofreading was performed.",
-        "A Hugo 0.139 minified content-slice build succeeded for all 13 editions and structural output was checked. Mermaid chart layout and math rendering were not visually reviewed in a browser; publication/post-publication confirmation is pending."
-      ],
       "evidence": "docs/translation-review/post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/review.json",
-      "evidenceHash": "555e0a43b4534ef170bf363228308e3ed8bc76225c75e6b9105b590b585e2030"
+      "evidenceHash": "faae9d46b9f4b2b7b721241ed699a42c52795891f16bae4e5fb35b0a00019973",
+      "scopeIncomplete": true
     },
     "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.ko.md": {
       "source": "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.ja.md",
       "reviewedAt": "2026-12-17",
       "reviewer": "Codex (AI)",
-      "sourceHash": "e752491274569614a78708d73097929eba6b282412c74cb7249cf5f2262147ee",
-      "translationHash": "21198f6f929352da2149c25a723a3ab354715c528bd99345c7b13567ef3dabaf",
+      "sourceHash": "4e702a2a47c94dee90ef94d70757e290c6c8eea23d0e5d9b272fd41d8bca1731",
+      "translationHash": "2834d81b96465c278b1f1a5c6800618d003e89125b6cd573d60b95a56d7bcb16",
       "reviewKind": "ai",
-      "scopeIncomplete": true,
-      "summary": "Partial review: section 1 opening and position taxonomy, plus section 5 neuroscience subsection. Clarified hard determinism versus hard incompatibilism and corrected earlier overstatements; remaining sections are pending.",
-      "checks": {
-        "meaning": {
-          "status": "checked",
-          "note": "Compared and qualified the section 1 agency/legal framing and the determinism/free-will position map. Explicitly distinguished hard determinism from hard incompatibilism across the source and all 12 translations. Also checked section 5 neuroscience claims against Libet, Soon et al., Maoz et al., and Schurger et al.; article-wide comparison remains incomplete."
-        },
-        "terminology": {
-          "status": "checked",
-          "note": "Distinguished hard determinism (determinism true plus incompatibilism) from hard incompatibilism (free will/ultimate responsibility denied whether determinism is true or false); used indeterminism/非決定論 rather than probability theory. Section 5 terminology covers W-time, readiness potential, and stochastic accumulator."
-        },
-        "mathematics": {
-          "status": "checked",
-          "note": "Checked the cited human-brain atom estimate and the numerical timing/chance statements in the reviewed passages. The formal modal derivations and the rest of the article’s equations remain unreviewed."
-        },
-        "code": {
-          "status": "checked",
-          "note": "Updated and inspected the hard-incompatibilism branch label in the section 1 Mermaid diagram and verified its code fence survived rendering. The rest of the diagram was not visually inspected; other code and diagrams remain outside scope."
-        },
-        "links": {
-          "status": "checked",
-          "note": "Checked the section 1 Stanford Encyclopedia references, Japanese brain-atom estimate source, and the Libet, Soon et al., Maoz et al., and Schurger et al. neuroscience references. Other links in the article remain unreviewed."
-        }
-      },
-      "limitations": [
-        "This is a partial AI review covering the section 1 opening, brain-atom estimate, and position-taxonomy passage, plus the section 5 neuroscience subsection. The article and translations are not fully reviewed; ledger records remain scope-incomplete.",
-        "Other parts of sections 1–4, the non-neuroscience parts of section 5, and section 6 remain unreviewed, including the formal proofs, quantum/free-will argument, full Mermaid chart, and remaining links.",
-        "No native-speaker proofreading was performed.",
-        "A Hugo 0.139 minified content-slice build succeeded for all 13 editions and structural output was checked. Mermaid chart layout and math rendering were not visually reviewed in a browser; publication/post-publication confirmation is pending."
-      ],
       "evidence": "docs/translation-review/post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/review.json",
-      "evidenceHash": "bee0bd2a3545e66891b23c9925cc657051838112efdabc4abdcea5a86b8bd6e6"
+      "evidenceHash": "1bc555be8db401e8e189ac20f5011b7bfd845844e54d30392376dac8259b337d",
+      "scopeIncomplete": true
     },
     "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.pt.md": {
       "source": "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.ja.md",
       "reviewedAt": "2026-12-17",
       "reviewer": "Codex (AI)",
-      "sourceHash": "e752491274569614a78708d73097929eba6b282412c74cb7249cf5f2262147ee",
-      "translationHash": "221bed9bf72e8d482f0c5965514ddb1b123e51fae3d52451558df0a2a1c64cdc",
+      "sourceHash": "4e702a2a47c94dee90ef94d70757e290c6c8eea23d0e5d9b272fd41d8bca1731",
+      "translationHash": "42a492bc4fc54d8948af5b429745e416434dc10ae4c85d6f670b73b0e98bf318",
       "reviewKind": "ai",
-      "scopeIncomplete": true,
-      "summary": "Partial review: section 1 opening and position taxonomy, plus section 5 neuroscience subsection. Clarified hard determinism versus hard incompatibilism and corrected earlier overstatements; remaining sections are pending.",
-      "checks": {
-        "meaning": {
-          "status": "checked",
-          "note": "Compared and qualified the section 1 agency/legal framing and the determinism/free-will position map. Explicitly distinguished hard determinism from hard incompatibilism across the source and all 12 translations. Also checked section 5 neuroscience claims against Libet, Soon et al., Maoz et al., and Schurger et al.; article-wide comparison remains incomplete."
-        },
-        "terminology": {
-          "status": "checked",
-          "note": "Distinguished hard determinism (determinism true plus incompatibilism) from hard incompatibilism (free will/ultimate responsibility denied whether determinism is true or false); used indeterminism/非決定論 rather than probability theory. Section 5 terminology covers W-time, readiness potential, and stochastic accumulator."
-        },
-        "mathematics": {
-          "status": "checked",
-          "note": "Checked the cited human-brain atom estimate and the numerical timing/chance statements in the reviewed passages. The formal modal derivations and the rest of the article’s equations remain unreviewed."
-        },
-        "code": {
-          "status": "checked",
-          "note": "Updated and inspected the hard-incompatibilism branch label in the section 1 Mermaid diagram and verified its code fence survived rendering. The rest of the diagram was not visually inspected; other code and diagrams remain outside scope."
-        },
-        "links": {
-          "status": "checked",
-          "note": "Checked the section 1 Stanford Encyclopedia references, Japanese brain-atom estimate source, and the Libet, Soon et al., Maoz et al., and Schurger et al. neuroscience references. Other links in the article remain unreviewed."
-        }
-      },
-      "limitations": [
-        "This is a partial AI review covering the section 1 opening, brain-atom estimate, and position-taxonomy passage, plus the section 5 neuroscience subsection. The article and translations are not fully reviewed; ledger records remain scope-incomplete.",
-        "Other parts of sections 1–4, the non-neuroscience parts of section 5, and section 6 remain unreviewed, including the formal proofs, quantum/free-will argument, full Mermaid chart, and remaining links.",
-        "No native-speaker proofreading was performed.",
-        "A Hugo 0.139 minified content-slice build succeeded for all 13 editions and structural output was checked. Mermaid chart layout and math rendering were not visually reviewed in a browser; publication/post-publication confirmation is pending."
-      ],
       "evidence": "docs/translation-review/post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/review.json",
-      "evidenceHash": "6c8403a098e20ddf03b90e2665afc6b5865ff3bcc2cba10f8ea61b170f606a93"
+      "evidenceHash": "6be9af6b6e9637081ec1f1d6eded60028ee41a292a852dca60189592f3eaeb59",
+      "scopeIncomplete": true
     },
     "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.ru.md": {
       "source": "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.ja.md",
       "reviewedAt": "2026-12-17",
       "reviewer": "Codex (AI)",
-      "sourceHash": "e752491274569614a78708d73097929eba6b282412c74cb7249cf5f2262147ee",
-      "translationHash": "ca25659663587792e09028d8ec04945c3f9f7dfafa71b4a8d15800cfee0cc40e",
+      "sourceHash": "4e702a2a47c94dee90ef94d70757e290c6c8eea23d0e5d9b272fd41d8bca1731",
+      "translationHash": "251059ced98952f1e1a7c67c2da0f7ae4fc52911e2becbad56047b412b6287a7",
       "reviewKind": "ai",
-      "scopeIncomplete": true,
-      "summary": "Partial review: section 1 opening and position taxonomy, plus section 5 neuroscience subsection. Clarified hard determinism versus hard incompatibilism and corrected earlier overstatements; remaining sections are pending.",
-      "checks": {
-        "meaning": {
-          "status": "checked",
-          "note": "Compared and qualified the section 1 agency/legal framing and the determinism/free-will position map. Explicitly distinguished hard determinism from hard incompatibilism across the source and all 12 translations. Also checked section 5 neuroscience claims against Libet, Soon et al., Maoz et al., and Schurger et al.; article-wide comparison remains incomplete."
-        },
-        "terminology": {
-          "status": "checked",
-          "note": "Distinguished hard determinism (determinism true plus incompatibilism) from hard incompatibilism (free will/ultimate responsibility denied whether determinism is true or false); used indeterminism/非決定論 rather than probability theory. Section 5 terminology covers W-time, readiness potential, and stochastic accumulator."
-        },
-        "mathematics": {
-          "status": "checked",
-          "note": "Checked the cited human-brain atom estimate and the numerical timing/chance statements in the reviewed passages. The formal modal derivations and the rest of the article’s equations remain unreviewed."
-        },
-        "code": {
-          "status": "checked",
-          "note": "Updated and inspected the hard-incompatibilism branch label in the section 1 Mermaid diagram and verified its code fence survived rendering. The rest of the diagram was not visually inspected; other code and diagrams remain outside scope."
-        },
-        "links": {
-          "status": "checked",
-          "note": "Checked the section 1 Stanford Encyclopedia references, Japanese brain-atom estimate source, and the Libet, Soon et al., Maoz et al., and Schurger et al. neuroscience references. Other links in the article remain unreviewed."
-        }
-      },
-      "limitations": [
-        "This is a partial AI review covering the section 1 opening, brain-atom estimate, and position-taxonomy passage, plus the section 5 neuroscience subsection. The article and translations are not fully reviewed; ledger records remain scope-incomplete.",
-        "Other parts of sections 1–4, the non-neuroscience parts of section 5, and section 6 remain unreviewed, including the formal proofs, quantum/free-will argument, full Mermaid chart, and remaining links.",
-        "No native-speaker proofreading was performed.",
-        "A Hugo 0.139 minified content-slice build succeeded for all 13 editions and structural output was checked. Mermaid chart layout and math rendering were not visually reviewed in a browser; publication/post-publication confirmation is pending."
-      ],
       "evidence": "docs/translation-review/post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/review.json",
-      "evidenceHash": "5b0e6350517168c00d907933753289b0081555c2162e4e689a43c2e49b9c9f83"
+      "evidenceHash": "48cef505aa328a61c8d52280251f68459eebad4a3d97ea03f4fb67c0074f495c",
+      "scopeIncomplete": true
     },
     "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.zh-cn.md": {
       "source": "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.ja.md",
       "reviewedAt": "2026-12-17",
       "reviewer": "Codex (AI)",
-      "sourceHash": "e752491274569614a78708d73097929eba6b282412c74cb7249cf5f2262147ee",
-      "translationHash": "68dedc07de8e1c417d719a6ca76ba5f574bca5ab2e657136cce69781cf476b8c",
+      "sourceHash": "4e702a2a47c94dee90ef94d70757e290c6c8eea23d0e5d9b272fd41d8bca1731",
+      "translationHash": "e1dc8ea8b89eaa4e9bc33cfb356de56bf72e812dc8d43866af383104cca27817",
       "reviewKind": "ai",
-      "scopeIncomplete": true,
-      "summary": "Partial review: section 1 opening and position taxonomy, plus section 5 neuroscience subsection. Clarified hard determinism versus hard incompatibilism and corrected earlier overstatements; remaining sections are pending.",
-      "checks": {
-        "meaning": {
-          "status": "checked",
-          "note": "Compared and qualified the section 1 agency/legal framing and the determinism/free-will position map. Explicitly distinguished hard determinism from hard incompatibilism across the source and all 12 translations. Also checked section 5 neuroscience claims against Libet, Soon et al., Maoz et al., and Schurger et al.; article-wide comparison remains incomplete."
-        },
-        "terminology": {
-          "status": "checked",
-          "note": "Distinguished hard determinism (determinism true plus incompatibilism) from hard incompatibilism (free will/ultimate responsibility denied whether determinism is true or false); used indeterminism/非決定論 rather than probability theory. Section 5 terminology covers W-time, readiness potential, and stochastic accumulator."
-        },
-        "mathematics": {
-          "status": "checked",
-          "note": "Checked the cited human-brain atom estimate and the numerical timing/chance statements in the reviewed passages. The formal modal derivations and the rest of the article’s equations remain unreviewed."
-        },
-        "code": {
-          "status": "checked",
-          "note": "Updated and inspected the hard-incompatibilism branch label in the section 1 Mermaid diagram and verified its code fence survived rendering. The rest of the diagram was not visually inspected; other code and diagrams remain outside scope."
-        },
-        "links": {
-          "status": "checked",
-          "note": "Checked the section 1 Stanford Encyclopedia references, Japanese brain-atom estimate source, and the Libet, Soon et al., Maoz et al., and Schurger et al. neuroscience references. Other links in the article remain unreviewed."
-        }
-      },
-      "limitations": [
-        "This is a partial AI review covering the section 1 opening, brain-atom estimate, and position-taxonomy passage, plus the section 5 neuroscience subsection. The article and translations are not fully reviewed; ledger records remain scope-incomplete.",
-        "Other parts of sections 1–4, the non-neuroscience parts of section 5, and section 6 remain unreviewed, including the formal proofs, quantum/free-will argument, full Mermaid chart, and remaining links.",
-        "No native-speaker proofreading was performed.",
-        "A Hugo 0.139 minified content-slice build succeeded for all 13 editions and structural output was checked. Mermaid chart layout and math rendering were not visually reviewed in a browser; publication/post-publication confirmation is pending."
-      ],
       "evidence": "docs/translation-review/post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/review.json",
-      "evidenceHash": "3bb25472fdda8de202033641ea5fb4faace23a62646610f94fe6e083a007cfb9"
+      "evidenceHash": "7a6a21998bd40fe0e5a5a4a1871df7de7be21b9b749119b28f3b2c19f488df72",
+      "scopeIncomplete": true
     },
     "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.zh-tw.md": {
       "source": "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.ja.md",
       "reviewedAt": "2026-12-17",
       "reviewer": "Codex (AI)",
-      "sourceHash": "e752491274569614a78708d73097929eba6b282412c74cb7249cf5f2262147ee",
-      "translationHash": "fce02f9522fbbb3ee9022854bd593931438f60d034f51d25a05dea56c4373071",
+      "sourceHash": "4e702a2a47c94dee90ef94d70757e290c6c8eea23d0e5d9b272fd41d8bca1731",
+      "translationHash": "411ce83849d380c2a2eed1f202f8c1dc7f5e18272e147c17f8867d48a9c46dfd",
       "reviewKind": "ai",
-      "scopeIncomplete": true,
-      "summary": "Partial review: section 1 opening and position taxonomy, plus section 5 neuroscience subsection. Clarified hard determinism versus hard incompatibilism and corrected earlier overstatements; remaining sections are pending.",
-      "checks": {
-        "meaning": {
-          "status": "checked",
-          "note": "Compared and qualified the section 1 agency/legal framing and the determinism/free-will position map. Explicitly distinguished hard determinism from hard incompatibilism across the source and all 12 translations. Also checked section 5 neuroscience claims against Libet, Soon et al., Maoz et al., and Schurger et al.; article-wide comparison remains incomplete."
-        },
-        "terminology": {
-          "status": "checked",
-          "note": "Distinguished hard determinism (determinism true plus incompatibilism) from hard incompatibilism (free will/ultimate responsibility denied whether determinism is true or false); used indeterminism/非決定論 rather than probability theory. Section 5 terminology covers W-time, readiness potential, and stochastic accumulator."
-        },
-        "mathematics": {
-          "status": "checked",
-          "note": "Checked the cited human-brain atom estimate and the numerical timing/chance statements in the reviewed passages. The formal modal derivations and the rest of the article’s equations remain unreviewed."
-        },
-        "code": {
-          "status": "checked",
-          "note": "Updated and inspected the hard-incompatibilism branch label in the section 1 Mermaid diagram and verified its code fence survived rendering. The rest of the diagram was not visually inspected; other code and diagrams remain outside scope."
-        },
-        "links": {
-          "status": "checked",
-          "note": "Checked the section 1 Stanford Encyclopedia references, Japanese brain-atom estimate source, and the Libet, Soon et al., Maoz et al., and Schurger et al. neuroscience references. Other links in the article remain unreviewed."
-        }
-      },
-      "limitations": [
-        "This is a partial AI review covering the section 1 opening, brain-atom estimate, and position-taxonomy passage, plus the section 5 neuroscience subsection. The article and translations are not fully reviewed; ledger records remain scope-incomplete.",
-        "Other parts of sections 1–4, the non-neuroscience parts of section 5, and section 6 remain unreviewed, including the formal proofs, quantum/free-will argument, full Mermaid chart, and remaining links.",
-        "No native-speaker proofreading was performed.",
-        "A Hugo 0.139 minified content-slice build succeeded for all 13 editions and structural output was checked. Mermaid chart layout and math rendering were not visually reviewed in a browser; publication/post-publication confirmation is pending."
-      ],
       "evidence": "docs/translation-review/post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/review.json",
-      "evidenceHash": "6d44d4d5aeeadcb7142e7ba177f1d4adcf64716461cbc4ac7ddabc689453d816"
+      "evidenceHash": "e05487d6fb5f7282ee48739302ca0e6851fc371b7e2077731638240d43a0442f",
+      "scopeIncomplete": true
     }
   }
 }

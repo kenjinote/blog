@@ -108,8 +108,10 @@ $$\begin{aligned}
 1. <strong>大卫·刘易斯（David Lewis, 1981）《我们有打破法则的自由吗？（*Are We Free to Break the Laws?*）》</strong>：
    刘易斯指出前提3（$\mathcal{N} L$）混淆了<strong>强能力（Strong Ability）</strong>与<strong>弱反事实能力（Weak Counterfactual Ability）</strong>。人类当然没有在<strong>强意义</strong>上直接制造违背物理定律事件（如超光速奔跑）的超自然因果能力；但在刘易斯的可能世界反事实语义学中，“如果我刚才没有举手（$\neg P$）”所对应的最邻近可能世界，并不是把历史一直改写回宇宙大爆炸 $P_0$ 的世界，而是在我做出决定之前的几毫秒，大脑突触中自发出现了一个极其微小的<strong>“局部背离奇迹（Local divergence miracle）”</strong>从而偏离了现实世界法则 $L$ 的可能世界。因此，在弱反事实意义上，如果我做出了不同行为，法则 $L$ 就会在事前发生微小偏离（即 $\mathcal{N}_{\text{weak}} L$ 为假），这被称为<strong>“局部奇迹相容论”</strong>。
 2. <strong>麦凯与约翰逊（McKay & Johnson, 1996）对规则 $\beta$ 的形式反驳</strong>：
-   他们证明规则 $\alpha$ 与规则 $\beta$ 会逻辑蕴涵<strong>合取聚集律（Agglomeration）：$\mathcal{N} p, \mathcal{N} q \vdash \mathcal{N}(p \land q)$</strong>。然而，假设你手里有一枚均匀硬币，你可以自由选择是否抛硬币，但一旦抛出则正反面完全随机；事实上<strong>你选择不抛硬币</strong>。令 $p=$“硬币没有正面朝上”，$q=$“硬币没有反面朝上”。此时 $\mathcal{N} p$ 为真（因为即使你抛了也无法保证正面朝上），$\mathcal{N} q$ 也为真（无法保证反面朝上），但 <strong>$\mathcal{N}(p \land q)$ 却为假</strong>！因为 $(p \land q)$ 等价于“没有抛硬币”，而你完全有能力通过抛硬币来确保 $\neg(p \land q)$（必有一面朝上）发生！这一著名反例迫使不相容论者对算子 $\mathcal{N}$ 进行大幅修正。
+   他们证明规则 $\alpha$ 与规则 $\beta$ 会逻辑蕴涵<strong>合取聚集律（Agglomeration）：$\mathcal{N} p, \mathcal{N} q \vdash \mathcal{N}(p \land q)$</strong>。然而，假设你手里有一枚均匀硬币，你可以自由选择是否抛硬币，但一旦抛出则正反面完全随机；事实上<strong>你选择不抛硬币</strong>。令 $p=$“硬币没有正面朝上”，$q=$“硬币没有反面朝上”。此时 $\mathcal{N} p$ 为真（因为即使你抛了也无法保证正面朝上），$\mathcal{N} q$ 也为真（无法保证反面朝上），但 <strong>$\mathcal{N}(p \land q)$ 却为假</strong>！因为 $(p \land q)$ 等价于“没有抛硬币”，而你完全有能力通过抛硬币来确保 $\neg(p \land q)$（必有一面朝上）发生！这一反例促使范·因瓦根提出对算子 $\mathcal{N}$ 的修正版。
 
+
+**争论的范围：** 在标准论述中，规则 $\alpha$ 通常被视为合理，但也受到过质疑。规则 $\beta$ 才是核心争点。麦凯与约翰逊的反例针对的是原始 $\mathcal{N}$ 算子与规则 $\beta$ 的组合，并不推翻后承论证的所有版本。范·因瓦根提出了使用 $\mathcal{N}^*$ 的修正版；芬奇与沃菲尔德则提出另一条规则 $\beta_2$。关于论证及回应，参见[《斯坦福哲学百科全书》综述](https://plato.stanford.edu/entries/incompatibilism-arguments/)。
 ---
 
 ## 3. 量子力学的不确定性能拯救自由意志吗？“运气论证”与斯特劳森的基本论证

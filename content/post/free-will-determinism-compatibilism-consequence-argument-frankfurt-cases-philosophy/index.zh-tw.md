@@ -108,8 +108,10 @@ $$\begin{aligned}
 1. <strong>大衛·劉易斯（David Lewis, 1981）《我們有打破法則的自由嗎？（*Are We Free to Break the Laws?*）》</strong>：
    劉易斯指出前提3（$\mathcal{N} L$）混淆了<strong>強能力（Strong Ability）</strong>與<strong>弱反事實能力（Weak Counterfactual Ability）</strong>。人類當然沒有在<strong>強意義</strong>上直接製造違背物理定律事件（如超光速奔跑）的超自然因果能力；但在劉易斯的可能世界反事實語義學中，「如果我剛才沒有舉手（$\neg P$）」所對應的最鄰近可能世界，並不是把歷史一直改寫回宇宙大爆炸 $P_0$ 的世界，而是在我做出決定之前的幾毫秒，大腦突觸中自發出現了一個極其微小的<strong>「局部背離奇蹟（Local divergence miracle）」</strong>從而偏離了現實世界法則 $L$ 的可能世界。因此，在弱反事實意義上，如果我做出了不同行為，法則 $L$ 就會在事前發生微小偏離（即 $\mathcal{N}_{\text{weak}} L$ 為假），這被稱為<strong>「局部奇蹟相容論」</strong>。
 2. <strong>麥凱與強森（McKay & Johnson, 1996）對規則 $\beta$ 的形式反駁</strong>：
-   他們證明規則 $\alpha$ 與規則 $\beta$ 會邏輯蘊涵<strong>合取聚集律（Agglomeration）：$\mathcal{N} p, \mathcal{N} q \vdash \mathcal{N}(p \land q)$</strong>。然而，假設你手裡有一枚均勻硬幣，你可以自由選擇是否拋硬幣，但一旦拋出則正反面完全隨機；事實上<strong>你選擇不拋硬幣</strong>。令 $p=$「硬幣沒有正面朝上」，$q=$「硬幣沒有反面朝上」。此時 $\mathcal{N} p$ 為真（因為即使你拋了也無法保證正面朝上），$\mathcal{N} q$ 也為真（無法保證反面朝上），但 <strong>$\mathcal{N}(p \land q)$ 卻為假</strong>！因為 $(p \land q)$ 等價於「沒有拋硬幣」，而你完全有能力透過拋硬幣來確保 $\neg(p \land q)$（必有一面朝上）發生！這一著名反例迫使不相容論者對算子 $\mathcal{N}$ 進行大幅修正。
+   他們證明規則 $\alpha$ 與規則 $\beta$ 會邏輯蘊涵<strong>合取聚集律（Agglomeration）：$\mathcal{N} p, \mathcal{N} q \vdash \mathcal{N}(p \land q)$</strong>。然而，假設你手裡有一枚均勻硬幣，你可以自由選擇是否拋硬幣，但一旦拋出則正反面完全隨機；事實上<strong>你選擇不拋硬幣</strong>。令 $p=$「硬幣沒有正面朝上」，$q=$「硬幣沒有反面朝上」。此時 $\mathcal{N} p$ 為真（因為即使你拋了也無法保證正面朝上），$\mathcal{N} q$ 也為真（無法保證反面朝上），但 <strong>$\mathcal{N}(p \land q)$ 卻為假</strong>！因為 $(p \land q)$ 等價於「沒有拋硬幣」，而你完全有能力透過拋硬幣來確保 $\neg(p \land q)$（必有一面朝上）發生！這個反例促使范·因瓦根提出對算子 $\mathcal{N}$ 的修正版。
 
+
+**爭論的範圍：** 在標準論述中，規則 $\alpha$ 通常被視為合理，但也曾受到質疑。規則 $\beta$ 才是核心爭點。麥凱與強森的反例針對原始 $\mathcal{N}$ 算子與規則 $\beta$ 的組合，並不推翻後承論證的所有版本。范·因瓦根提出使用 $\mathcal{N}^*$ 的修正版；芬奇與沃菲爾德則提出另一條規則 $\beta_2$。關於論證及回應，請參閱[《史丹佛哲學百科全書》綜述](https://plato.stanford.edu/entries/incompatibilism-arguments/)。
 ---
 
 ## 3. 量子力學的不確定性能拯救自由意志嗎？「運氣論證」與史特勞森的基本論證

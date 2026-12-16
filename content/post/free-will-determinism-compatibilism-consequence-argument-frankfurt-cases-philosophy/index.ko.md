@@ -106,8 +106,10 @@ $$\begin{aligned}
 1. <strong>데이비드 루이스(David Lewis, 1981)의 『우리는 법칙을 깨뜨릴 자유가 있는가?(*Are We Free to Break the Laws?*)』</strong>:
    루이스는 전제 3($\mathcal{N} L$)이 <strong>강한 능력(Strong Ability)</strong>과 <strong>약한 반사실적 능력(Weak Counterfactual Ability)</strong>을 혼동하고 있다고 비판했다. 인간은 자신의 행위 자체가 직접 물리 법칙을 파괴하는 초자연적 능력(강한 능력)은 없지만, 루이스의 가능세계 반사실적 조건문 의미론에 따르면 "만약 내가 지금 손을 들지 않았더라면($\neg P$)"이라는 반사실적 시나리오에서 현실 세계와 가장 가까운 가능세계는 결단 직전 뇌의 시냅스에서 아주 미세한 <strong>'국소적 일탈 기적(Local divergence miracle)'</strong>이 선행하여 현실 법칙 $L$에서 살짝 벗어난 세계다. 따라서 약한 반사실적 의미에서 $\mathcal{N}_{\text{weak}} L$은 거짓이며, 행위자는 여전히 달리 행위할 능력을保有한다(<strong>국소적 기적 양립가능론</strong>).
 2. <strong>매케이와 존슨(McKay & Johnson, 1996)의 규칙 $\beta$ 반례</strong>:
-   규칙 $\alpha$와 규칙 $\beta$를 결합하면 <strong>연언 집적성(Agglomeration: $\mathcal{N} p, \mathcal{N} q \vdash \mathcal{N}(p \land q)$)</strong>이 도출된다. 그러나 공정한 동전을 던질지 말지 자유롭게 선택할 수 있는 상황에서 실제로 <strong>동전을 던지지 않았다</strong>고 하자. $p=$"동전이 앞면이 나오지 않았다", $q=$"동전이 뒷면이 나오지 않았다"라고 할 때, 동전을 던져도 앞면이나 뒷면을 확실히 보장할 수 없으므로 $\mathcal{N} p$와 $\mathcal{N} q$는 모두 참이지만, $(p \land q)$는 "동전을 던지지 않았다"와 동치이므로 동전을 던짐으로써 확실히 거짓으로 만들 수 있어 <strong>$\mathcal{N}(p \land q)$는 거짓</strong>이다! 이로써 원래 형태의 규칙 $\beta$가 부당함이 입증되었다.
+   규칙 $\alpha$와 규칙 $\beta$를 결합하면 <strong>연언 집적성(Agglomeration: $\mathcal{N} p, \mathcal{N} q \vdash \mathcal{N}(p \land q)$)</strong>이 도출된다. 그러나 공정한 동전을 던질지 말지 자유롭게 선택할 수 있는 상황에서 실제로 <strong>동전을 던지지 않았다</strong>고 하자. $p=$"동전이 앞면이 나오지 않았다", $q=$"동전이 뒷면이 나오지 않았다"라고 할 때, 동전을 던져도 앞면이나 뒷면을 확실히 보장할 수 없으므로 $\mathcal{N} p$와 $\mathcal{N} q$는 모두 참이지만, $(p \land q)$는 "동전을 던지지 않았다"와 동치이므로 동전을 던짐으로써 확실히 거짓으로 만들 수 있어 <strong>$\mathcal{N}(p \land q)$는 거짓</strong>이다! 이 반례는 원래의 $\mathcal{N}$ 연산자 아래에서 규칙 $\beta$가 일반적으로 타당하지 않음을 보여 준다.
 
+
+**논쟁의 현황:** 표준적인 설명에서는 규칙 $\alpha$를 대체로 그럴듯한 것으로 취급하지만, 이에 대한 이견도 있다. 규칙 $\beta$가 핵심 쟁점이다. 매케이와 존슨의 반례는 원래의 $\mathcal{N}$ 연산자와 규칙 $\beta$의 결합에 이의를 제기하는 것이며, 귀결 논증의 모든 형태를 반박하지는 않는다. 판 인바겐은 $\mathcal{N}^*$를 이용한 수정안을 제안했고, 핀치와 워필드는 별도의 규칙 $\beta_2$를 제안했다. 논쟁과 답변은 [스탠퍼드 철학 백과사전의 해설](https://plato.stanford.edu/entries/incompatibilism-arguments/)을 참고하라.
 ---
 
 ## 3. 양자역학의 비결정론은 자유의지를 구원하는가: '운의 논증'과 스트로슨의 기본 논증

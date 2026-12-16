@@ -5,35 +5,37 @@
   "reviewer": "Codex (AI)",
   "reviewedScope": [
     "Section 1 opening: qualified the Sense of Agency/legal-punishment framing and corrected the Japanese human-brain atom-count sentence.",
-    "Section 1 position map: distinguished hard determinism from hard incompatibilism, replaced the inaccurate probability-theory wording with indeterminism, and cited SEP references across source and all 12 translations.",
-    "Section 5 neuroscience subsection: checked Libet timing, Soon et al. (2008), Maoz et al. (2019), and Schurger et al. (2012); narrowed claims and cited the research in all editions.",
-    "Hugo 0.139 minified slice build passed for all 13 editions; one canonical per rendered page, cited sources, and section-1 table column consistency were checked."
+    "Section 1 position map: distinguished hard determinism from hard incompatibilism, replaced inaccurate probability-theory wording with indeterminism, and cited SEP references across source and all 12 translations.",
+    "Section 2: checked the definition of N, Rules alpha and beta, the seven-step formal derivation, and selected Lewis and McKay–Johnson objections against the Stanford Encyclopedia of Philosophy; qualified the scope of the Rule beta counterexample and added translated source notes in all 13 editions.",
+    "Section 5 neuroscience subsection: checked Libet timing, Soon et al. (2008), Maoz et al. (2019), and Schurger et al. (2012); narrowed claims and cited research in all editions.",
+    "Hugo 0.139 minified slice build and browser visual review of math rendering/diagrams remain outstanding for the newly reviewed section 2 changes."
   ],
   "pending": [
     "Review all other source/translation text in sections 1–4, the non-neuroscience parts of section 5, and section 6.",
-    "Audit all remaining formal equations, terminology, code/diagrams, and links in every edition.",
+    "Audit all remaining equations, terminology, code/diagrams, and links in every edition.",
     "Native-speaker review.",
-    "Browser visual review, publication, and post-publication confirmation."
+    "Run the relevant Hugo content-slice build and browser-check MathJax/Mermaid rendering for the new section 2 revisions.",
+    "Publication and post-publication confirmation."
   ],
   "limitations": [
-    "This is a partial AI review covering the section 1 opening, brain-atom estimate, and position-taxonomy passage, plus the section 5 neuroscience subsection. The article and translations are not fully reviewed; ledger records remain scope-incomplete.",
-    "Other parts of sections 1–4, the non-neuroscience parts of section 5, and section 6 remain unreviewed, including the formal proofs, quantum/free-will argument, full Mermaid chart, and remaining links.",
+    "This is a partial AI review covering the section 1 opening/brain-atom estimate and position taxonomy, section 2 modal proof and selected objections, and section 5 neuroscience subsection. The article and translations are not fully reviewed; ledger records remain scope-incomplete.",
+    "Other parts of sections 1–4, the non-neuroscience parts of section 5, and section 6 remain unreviewed, including the quantum/free-will argument, full Mermaid chart, and remaining links.",
     "No native-speaker proofreading was performed.",
-    "A Hugo 0.139 minified content-slice build succeeded for all 13 editions and structural output was checked. Mermaid chart layout and math rendering were not visually reviewed in a browser; publication/post-publication confirmation is pending."
+    "The formal derivation was checked against the SEP text. Visual review of math rendering and the full Mermaid chart, build of the updated slice, publication, and post-publication confirmation are pending."
   ],
-  "sourceHash": "e752491274569614a78708d73097929eba6b282412c74cb7249cf5f2262147ee",
+  "sourceHash": "4e702a2a47c94dee90ef94d70757e290c6c8eea23d0e5d9b272fd41d8bca1731",
   "translationHashes": {
-    "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.ar.md": "595efcfd7713bc31ef31331b3bc0da8e1b16f9d75b06120f03de78947d4f8c72",
-    "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.de.md": "643cb9c72cf2cd0e520340976a6cd28798ace502c4c095344c109fe4d7e5a458",
-    "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.en.md": "0d09bc338f3f1d90d59458229a97783553158064741c50f35ff557cb3c836371",
-    "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.es.md": "f2670e70f9077951b0128dd62841505e17dab7007b3cd27c14c0f13e461c9ed1",
-    "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.fr.md": "2ea1ab736f7f17337bf04ea05b396966b3ac058e400b3626516b2931b079b53f",
-    "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.hi.md": "b36132a921940b99143a53737f2b5be4d837642af9cdae245abb987de36cd06c",
-    "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.id.md": "9300f4a489f14fa9f6938fe55ffdff8997298f00afacf28b4e6a4cbb25809e4b",
-    "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.ko.md": "21198f6f929352da2149c25a723a3ab354715c528bd99345c7b13567ef3dabaf",
-    "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.pt.md": "221bed9bf72e8d482f0c5965514ddb1b123e51fae3d52451558df0a2a1c64cdc",
-    "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.ru.md": "ca25659663587792e09028d8ec04945c3f9f7dfafa71b4a8d15800cfee0cc40e",
-    "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.zh-cn.md": "68dedc07de8e1c417d719a6ca76ba5f574bca5ab2e657136cce69781cf476b8c",
-    "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.zh-tw.md": "fce02f9522fbbb3ee9022854bd593931438f60d034f51d25a05dea56c4373071"
+    "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.ar.md": "6897fe2bd2cfd1ee447066cf461cf843fa4383b2c82b94cf1314dcd103cbe0c2",
+    "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.de.md": "8b99ef07b22b6846d442999f921ad7a2d1ddb6fc85ed845dfe0ca17124dec096",
+    "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.en.md": "e0e9df1f224e12cab1aeaa47971f9d749c496b783952b3b193317ed5aabd52e9",
+    "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.es.md": "b4fdf1ec9d97a8574fcbcacdb3360f535bda142980c8849698b8664584f644b0",
+    "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.fr.md": "19cabc8283eb27b142c215e68e563f68b0982ef4cdce2dbefe5889e3aa11c4dd",
+    "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.hi.md": "34455991efac1633c9a83ad42e2eb6ce72bc1eef99222a7abe763997ac12db50",
+    "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.id.md": "83ddbd875cfe7f1e6405b56ca05bad88d9780e1304fd426f56a426684d26b53b",
+    "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.ko.md": "2834d81b96465c278b1f1a5c6800618d003e89125b6cd573d60b95a56d7bcb16",
+    "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.pt.md": "42a492bc4fc54d8948af5b429745e416434dc10ae4c85d6f670b73b0e98bf318",
+    "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.ru.md": "251059ced98952f1e1a7c67c2da0f7ae4fc52911e2becbad56047b412b6287a7",
+    "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.zh-cn.md": "e1dc8ea8b89eaa4e9bc33cfb356de56bf72e812dc8d43866af383104cca27817",
+    "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.zh-tw.md": "411ce83849d380c2a2eed1f202f8c1dc7f5e18272e147c17f8867d48a9c46dfd"
   }
 }
