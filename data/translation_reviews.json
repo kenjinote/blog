@@ -30745,6 +30745,126 @@
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/革製品のメンテナンス/review.json",
       "evidenceHash": "3abab4f11a52b13da0d29bf68fb2298a1f23b9fbaec1b8d7c20b685e7c44b400"
+    },
+    "post/deep-sea-hydrothermal-vent-ecosystem-chemosynthesis-guide/index.ar.md": {
+      "source": "post/deep-sea-hydrothermal-vent-ecosystem-chemosynthesis-guide/index.ja.md",
+      "reviewedAt": "2026-12-02",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "542a253256a08371115abe3a3220f384a8e142979002f62c336bc6ad801d96aa",
+      "translationHash": "f6a7f646a67fb7c31fd2a2092b91e75bc17166ae7a34b1b83541fc8207c44853",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/deep-sea-hydrothermal-vent-ecosystem-chemosynthesis-guide/review.json",
+      "evidenceHash": "67b761effa66e13305a58282f36a42c7b86c427789e44df2b04e8c7dbab60750"
+    },
+    "post/deep-sea-hydrothermal-vent-ecosystem-chemosynthesis-guide/index.en.md": {
+      "source": "post/deep-sea-hydrothermal-vent-ecosystem-chemosynthesis-guide/index.ja.md",
+      "reviewedAt": "2026-12-02",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "542a253256a08371115abe3a3220f384a8e142979002f62c336bc6ad801d96aa",
+      "translationHash": "6fa2db2d5dfca1cd06b1b3bcb7b60750e4cf047a2595d81877f2d82d8b88d1cb",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/deep-sea-hydrothermal-vent-ecosystem-chemosynthesis-guide/review.json",
+      "evidenceHash": "67b761effa66e13305a58282f36a42c7b86c427789e44df2b04e8c7dbab60750"
+    },
+    "post/deep-sea-hydrothermal-vent-ecosystem-chemosynthesis-guide/index.zh-cn.md": {
+      "source": "post/deep-sea-hydrothermal-vent-ecosystem-chemosynthesis-guide/index.ja.md",
+      "reviewedAt": "2026-12-02",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "542a253256a08371115abe3a3220f384a8e142979002f62c336bc6ad801d96aa",
+      "translationHash": "7f490261ccfdd21233df38a5803977fe7bf6360c84db0b8769bbd7f8ca6d013e",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/deep-sea-hydrothermal-vent-ecosystem-chemosynthesis-guide/review.json",
+      "evidenceHash": "67b761effa66e13305a58282f36a42c7b86c427789e44df2b04e8c7dbab60750"
+    },
+    "post/deep-sea-hydrothermal-vent-ecosystem-chemosynthesis-guide/index.zh-tw.md": {
+      "source": "post/deep-sea-hydrothermal-vent-ecosystem-chemosynthesis-guide/index.ja.md",
+      "reviewedAt": "2026-12-02",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "542a253256a08371115abe3a3220f384a8e142979002f62c336bc6ad801d96aa",
+      "translationHash": "05255355805c0d927dd2a509982d7cac5dbf1c34fcd74fe8bed54679cbdbec6c",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/deep-sea-hydrothermal-vent-ecosystem-chemosynthesis-guide/review.json",
+      "evidenceHash": "67b761effa66e13305a58282f36a42c7b86c427789e44df2b04e8c7dbab60750"
+    },
+    "post/deep-sea-hydrothermal-vent-ecosystem-chemosynthesis-guide/index.es.md": {
+      "source": "post/deep-sea-hydrothermal-vent-ecosystem-chemosynthesis-guide/index.ja.md",
+      "reviewedAt": "2026-12-02",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "542a253256a08371115abe3a3220f384a8e142979002f62c336bc6ad801d96aa",
+      "translationHash": "f636c83d6bdf0a87c06d47ac37b24993214426e236317383ee1f9a4128e001e5",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/deep-sea-hydrothermal-vent-ecosystem-chemosynthesis-guide/review.json",
+      "evidenceHash": "67b761effa66e13305a58282f36a42c7b86c427789e44df2b04e8c7dbab60750"
+    },
+    "post/deep-sea-hydrothermal-vent-ecosystem-chemosynthesis-guide/index.ko.md": {
+      "source": "post/deep-sea-hydrothermal-vent-ecosystem-chemosynthesis-guide/index.ja.md",
+      "reviewedAt": "2026-12-02",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "542a253256a08371115abe3a3220f384a8e142979002f62c336bc6ad801d96aa",
+      "translationHash": "7a87b59b07c65d79c849ced70fd2ecf4815cb5687bdbd61c7707fc04e79bb02d",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/deep-sea-hydrothermal-vent-ecosystem-chemosynthesis-guide/review.json",
+      "evidenceHash": "67b761effa66e13305a58282f36a42c7b86c427789e44df2b04e8c7dbab60750"
+    },
+    "post/deep-sea-hydrothermal-vent-ecosystem-chemosynthesis-guide/index.de.md": {
+      "source": "post/deep-sea-hydrothermal-vent-ecosystem-chemosynthesis-guide/index.ja.md",
+      "reviewedAt": "2026-12-02",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "542a253256a08371115abe3a3220f384a8e142979002f62c336bc6ad801d96aa",
+      "translationHash": "578b629bf02ac07053bffb8caeff5a5259f406cf938e43672fcc298a7e9eeb68",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/deep-sea-hydrothermal-vent-ecosystem-chemosynthesis-guide/review.json",
+      "evidenceHash": "67b761effa66e13305a58282f36a42c7b86c427789e44df2b04e8c7dbab60750"
+    },
+    "post/deep-sea-hydrothermal-vent-ecosystem-chemosynthesis-guide/index.pt.md": {
+      "source": "post/deep-sea-hydrothermal-vent-ecosystem-chemosynthesis-guide/index.ja.md",
+      "reviewedAt": "2026-12-02",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "542a253256a08371115abe3a3220f384a8e142979002f62c336bc6ad801d96aa",
+      "translationHash": "6b4551df89e8dbbb598d749b61e5f4ebb8140a2b093e3035dc78e7e0f7cf7908",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/deep-sea-hydrothermal-vent-ecosystem-chemosynthesis-guide/review.json",
+      "evidenceHash": "67b761effa66e13305a58282f36a42c7b86c427789e44df2b04e8c7dbab60750"
+    },
+    "post/deep-sea-hydrothermal-vent-ecosystem-chemosynthesis-guide/index.fr.md": {
+      "source": "post/deep-sea-hydrothermal-vent-ecosystem-chemosynthesis-guide/index.ja.md",
+      "reviewedAt": "2026-12-02",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "542a253256a08371115abe3a3220f384a8e142979002f62c336bc6ad801d96aa",
+      "translationHash": "ce6ff2cecf7e26b74ad508c9b39d75a06b0d0d4ec3dc8591de83b9bcceae740c",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/deep-sea-hydrothermal-vent-ecosystem-chemosynthesis-guide/review.json",
+      "evidenceHash": "67b761effa66e13305a58282f36a42c7b86c427789e44df2b04e8c7dbab60750"
+    },
+    "post/deep-sea-hydrothermal-vent-ecosystem-chemosynthesis-guide/index.hi.md": {
+      "source": "post/deep-sea-hydrothermal-vent-ecosystem-chemosynthesis-guide/index.ja.md",
+      "reviewedAt": "2026-12-02",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "542a253256a08371115abe3a3220f384a8e142979002f62c336bc6ad801d96aa",
+      "translationHash": "f88016799d7b5226a7f14520ef1c1159c15700736a341afe5ad9113be84a9431",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/deep-sea-hydrothermal-vent-ecosystem-chemosynthesis-guide/review.json",
+      "evidenceHash": "67b761effa66e13305a58282f36a42c7b86c427789e44df2b04e8c7dbab60750"
+    },
+    "post/deep-sea-hydrothermal-vent-ecosystem-chemosynthesis-guide/index.id.md": {
+      "source": "post/deep-sea-hydrothermal-vent-ecosystem-chemosynthesis-guide/index.ja.md",
+      "reviewedAt": "2026-12-02",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "542a253256a08371115abe3a3220f384a8e142979002f62c336bc6ad801d96aa",
+      "translationHash": "2a421a1373085d79f15d2efb67985272b7905340db6a40d50f70acc06730ceed",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/deep-sea-hydrothermal-vent-ecosystem-chemosynthesis-guide/review.json",
+      "evidenceHash": "67b761effa66e13305a58282f36a42c7b86c427789e44df2b04e8c7dbab60750"
+    },
+    "post/deep-sea-hydrothermal-vent-ecosystem-chemosynthesis-guide/index.ru.md": {
+      "source": "post/deep-sea-hydrothermal-vent-ecosystem-chemosynthesis-guide/index.ja.md",
+      "reviewedAt": "2026-12-02",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "542a253256a08371115abe3a3220f384a8e142979002f62c336bc6ad801d96aa",
+      "translationHash": "11425590247028f5a79fb12cc28172e73b918da681b8c93c8d8e92ceead540d0",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/deep-sea-hydrothermal-vent-ecosystem-chemosynthesis-guide/review.json",
+      "evidenceHash": "67b761effa66e13305a58282f36a42c7b86c427789e44df2b04e8c7dbab60750"
     }
   }
 }

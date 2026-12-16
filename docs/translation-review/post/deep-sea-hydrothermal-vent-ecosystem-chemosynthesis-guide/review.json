@@ -1,0 +1,477 @@
+{
+  "version": 1,
+  "article": "post/deep-sea-hydrothermal-vent-ecosystem-chemosynthesis-guide",
+  "reviews": {
+    "post/deep-sea-hydrothermal-vent-ecosystem-chemosynthesis-guide/index.ar.md": {
+      "source": "post/deep-sea-hydrothermal-vent-ecosystem-chemosynthesis-guide/index.ja.md",
+      "sourceHash": "542a253256a08371115abe3a3220f384a8e142979002f62c336bc6ad801d96aa",
+      "translationHash": "f6a7f646a67fb7c31fd2a2092b91e75bc17166ae7a34b1b83541fc8207c44853",
+      "reviewedAt": "2026-12-02",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the Arabic translation with the current Japanese source section by section. Corrected the Lost City temperature, Riftia hemoglobin detail, Kairei location, KOD1 collection-site description, and origin-of-life framing. Verified the full section structure, all nine display-math expressions, the 16 shared reference URLs, and generated output for all 13 available locales.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete introduction and all 12 numbered sections. Aligned scientific qualifications and key facts; retained a distinct Arabic timeline while matching the Japanese article’s scope and caveats."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked hydrothermal circulation, black/white smokers, chemosynthesis, electron donors/acceptors, rTCA, symbiosis, piezolytes/TMAO, syntactic foam, and the named organisms and missions in context."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all nine display-math expressions, including redox reactions, proton-motive-force and pressure-equilibrium relations; the formula sets match exactly."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable program code is present. Reviewed Mermaid source diagrams for meaning and confirmed generated HTML contains 13 Mermaid blocks in Arabic. Diagram labels are adapted rather than literal copies."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all 16 reference URLs with the Japanese source; the sets match. Generated Arabic HTML contains the references. Live availability of every cited URL was not checked."
+        }
+      },
+      "limitations": [
+        "Reviewer is AI (Codex); no independent native-speaker or subject-matter human review.",
+        "A full browser visual inspection was not performed in this continuation; isolated Hugo output was generated for all 13 available locales.",
+        "The review corrects identified factual and translation issues but is not a comprehensive independent audit of every scientific claim in the Japanese source.",
+        "No publication or post-publication verification has been performed.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/deep-sea-hydrothermal-vent-ecosystem-chemosynthesis-guide/index.en.md": {
+      "source": "post/deep-sea-hydrothermal-vent-ecosystem-chemosynthesis-guide/index.ja.md",
+      "sourceHash": "542a253256a08371115abe3a3220f384a8e142979002f62c336bc6ad801d96aa",
+      "translationHash": "6fa2db2d5dfca1cd06b1b3bcb7b60750e4cf047a2595d81877f2d82d8b88d1cb",
+      "reviewedAt": "2026-12-02",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Replaced the seven-section abridged English draft with a complete 12-section translation aligned to the Japanese source. Removed unsupported certainty about vent chemistry, origin of life, extraterrestrial life, mining impacts, and enzyme performance; added the shared bibliography. Verified all nine display equations and all 16 reference URLs match the Japanese source, and generated all 13 available locale pages with Hugo.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Japanese source and English translation section by section. Restored missing engineering, mineral zoning, pressure biology, enzyme, Japan research, and conservation sections; corrected unsupported claims and preserved uncertainty."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked hydrothermal circulation, black/white smokers, chemosynthesis, redox donors/acceptors, rTCA, symbiosis, extremophiles, piezolytes, syntactic foam, and mission names in context."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "All nine display-math expressions, including redox reactions, proton-motive-force and pressure-equilibrium relations, match the current Japanese source exactly."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable program code is present. Preserved and adapted the 12 Mermaid diagrams and confirmed their source blocks and generated English page."
+        },
+        "links": {
+          "status": "checked",
+          "note": "All 16 bibliography URLs match the Japanese source and are present on the generated page. Live availability of every reference was not checked."
+        }
+      },
+      "limitations": [
+        "Reviewer is AI (Codex); no independent native-speaker or subject-matter human review.",
+        "Isolated Hugo output was generated for all 13 available locales; full browser visual inspection was not performed in this continuation.",
+        "This review is a translation and scoped factual correction, not a comprehensive independent scientific audit of every source claim.",
+        "No deployment or post-publication verification has been performed.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/deep-sea-hydrothermal-vent-ecosystem-chemosynthesis-guide/index.zh-cn.md": {
+      "source": "post/deep-sea-hydrothermal-vent-ecosystem-chemosynthesis-guide/index.ja.md",
+      "sourceHash": "542a253256a08371115abe3a3220f384a8e142979002f62c336bc6ad801d96aa",
+      "translationHash": "7f490261ccfdd21233df38a5803977fe7bf6360c84db0b8769bbd7f8ca6d013e",
+      "reviewedAt": "2026-12-02",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Expanded the abridged five-section Simplified Chinese draft into the complete 12-section article and compared it with the Japanese source section by section. Corrected overclaims about sunlight dependence, thermodynamic yields, rTCA, origin of life, Enceladus, species endemism, and mining. Verified nine matching display equations, 16 matching reference URLs, and Hugo output for all 13 available locales.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete source and translation section by section; restored vent ecology, pressure engineering, mineral zoning, piezophiles, extremozymes, Japan field research, conservation, and uncertainty qualifications."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Compared hydrothermal circulation, chemosynthesis, electron donors and acceptors, carbon-fixation pathways, symbiosis, piezolytes, SMS, BBNJ, and mission names in context."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "All nine display-math expressions, including redox reactions, proton-motive-force and pressure-equilibrium relations, match the current Japanese source exactly."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable program code is present. Added and adapted all 12 Mermaid diagrams; confirmed generated Chinese page output."
+        },
+        "links": {
+          "status": "checked",
+          "note": "All 16 bibliography URLs match the Japanese source and appear in the generated page. Live availability of every reference was not checked."
+        }
+      },
+      "limitations": [
+        "Reviewer is AI (Codex); no independent native-speaker or subject-matter human review.",
+        "Isolated Hugo output was generated for all 13 available locales; full browser visual inspection was not performed in this continuation.",
+        "The translation review corrected identified factual and meaning problems but is not a comprehensive independent scientific audit of every source claim.",
+        "No deployment or post-publication verification has been performed.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/deep-sea-hydrothermal-vent-ecosystem-chemosynthesis-guide/index.zh-tw.md": {
+      "source": "post/deep-sea-hydrothermal-vent-ecosystem-chemosynthesis-guide/index.ja.md",
+      "sourceHash": "542a253256a08371115abe3a3220f384a8e142979002f62c336bc6ad801d96aa",
+      "translationHash": "05255355805c0d927dd2a509982d7cac5dbf1c34fcd74fe8bed54679cbdbec6c",
+      "reviewedAt": "2026-12-02",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Created the Traditional Chinese version from the reviewed Simplified Chinese article using OpenCC s2twp, then checked Taiwan-localized wording and compared all 12 sections with the Japanese source. Verified that all nine display equations and 16 bibliography URLs match and that Hugo generated pages for all 13 available locales.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full 12-section article against the Japanese source through the reviewed Simplified Chinese base, then checked the Traditional conversion for altered meaning and conversion artifacts."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Reviewed Taiwan-oriented Traditional Chinese terms for vents, hydrothermal circulation, seafloor geology, chemistry, biotechnology, astronomy, and equipment; corrected character-variant artifacts and retained species and mission names."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "All nine display-math expressions match the Japanese source exactly."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable program code is present. The 12 Mermaid diagrams match the reviewed Simplified Chinese structure and were confirmed in generated Traditional Chinese HTML."
+        },
+        "links": {
+          "status": "checked",
+          "note": "All 16 bibliography URLs match the Japanese source and are present in the generated page. Live availability of every URL was not checked."
+        }
+      },
+      "limitations": [
+        "Reviewer is AI (Codex); no independent native-speaker or subject-matter human review.",
+        "This version was created by OpenCC s2twp conversion of the reviewed Simplified Chinese text and then manually checked; it was not independently translated from scratch.",
+        "Isolated Hugo output was generated for all 13 available locales; full browser visual inspection was not performed in this continuation.",
+        "No deployment or post-publication verification has been performed.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/deep-sea-hydrothermal-vent-ecosystem-chemosynthesis-guide/index.es.md": {
+      "source": "post/deep-sea-hydrothermal-vent-ecosystem-chemosynthesis-guide/index.ja.md",
+      "sourceHash": "542a253256a08371115abe3a3220f384a8e142979002f62c336bc6ad801d96aa",
+      "translationHash": "f636c83d6bdf0a87c06d47ac37b24993214426e236317383ee1f9a4128e001e5",
+      "reviewedAt": "2026-12-02",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Replaced the abridged three-section Spanish draft with a complete 12-section translation aligned to the Japanese source. Corrected claims about sunlight dependence, origin of life, Enceladus, Europa Clipper, vent mining, and extremozymes. Verified all nine display equations and all 16 reference URLs match, and generated all 13 locale pages with Hugo.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full source and Spanish translation section by section; restored chemosynthetic reactions, carbon fixation, organisms, origin hypotheses, astrobiology, conservation, pressure engineering, mineral zoning, extremozymes, Japanese fieldwork, and calibrated conclusions."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked hydrothermal circulation, fumaroles/fuentes hidrotermales, redox donors and acceptors, rTCA, symbiosis, piezolytes, SMS, syntactic foam, and mission names in context; rendered Okinawa Trough as surco de Okinawa rather than a trench."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "All nine display-math expressions, including redox reactions, proton-motive-force and pressure-equilibrium relations, match the current Japanese source exactly."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable program code is present. Added and adapted the 12 Mermaid diagrams and confirmed generated Spanish page output."
+        },
+        "links": {
+          "status": "checked",
+          "note": "All 16 bibliography URLs match the Japanese source and are present in the generated page. Live availability of every reference was not checked."
+        }
+      },
+      "limitations": [
+        "Reviewer is AI (Codex); no independent native-speaker or subject-matter human review.",
+        "Isolated Hugo output was generated for all 13 available locales; full browser visual inspection was not performed in this continuation.",
+        "The translation review corrected identified factual and meaning problems but is not a comprehensive independent scientific audit of every source claim.",
+        "No deployment or post-publication verification has been performed.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/deep-sea-hydrothermal-vent-ecosystem-chemosynthesis-guide/index.ko.md": {
+      "source": "post/deep-sea-hydrothermal-vent-ecosystem-chemosynthesis-guide/index.ja.md",
+      "sourceHash": "542a253256a08371115abe3a3220f384a8e142979002f62c336bc6ad801d96aa",
+      "translationHash": "7a87b59b07c65d79c849ced70fd2ecf4815cb5687bdbd61c7707fc04e79bb02d",
+      "reviewedAt": "2026-12-02",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Replaced the abridged five-section Korean draft with a complete 12-section translation aligned to the Japanese source. Corrected claims about sunlight dependence, thermodynamic yields, rTCA, origin of life, Enceladus, mining, and extremozymes. Verified all nine display equations and all 16 reference URLs match, and generated all 13 locale pages with Hugo.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full Japanese source and Korean translation section by section; restored hydrothermal biology, origin hypotheses, ocean worlds, mineral conservation, pressure engineering, chimney mineralogy, piezophiles, extremozymes, Japan research, and uncertainty qualifications."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Compared terms for 열수분출공, 화학합성, 산화-환원 공여체/수용체, 공생, 호압성 미생물, 상용질, SMS, and mission names; rendered Okinawa Trough as 오키나와 해곡."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "All nine display-math expressions, including redox reactions, proton-motive-force and pressure-equilibrium relations, match the current Japanese source exactly."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable program code is present. Added and adapted all 12 Mermaid diagrams and confirmed generated Korean page output."
+        },
+        "links": {
+          "status": "checked",
+          "note": "All 16 bibliography URLs match the Japanese source and are present in the generated page. Live availability of every URL was not checked."
+        }
+      },
+      "limitations": [
+        "Reviewer is AI (Codex); no independent native-speaker or subject-matter human review.",
+        "Isolated Hugo output was generated for all 13 available locales; full browser visual inspection was not performed in this continuation.",
+        "This translation review is not a comprehensive independent scientific audit of every claim in the Japanese source.",
+        "No deployment or post-publication verification has been performed.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/deep-sea-hydrothermal-vent-ecosystem-chemosynthesis-guide/index.de.md": {
+      "source": "post/deep-sea-hydrothermal-vent-ecosystem-chemosynthesis-guide/index.ja.md",
+      "sourceHash": "542a253256a08371115abe3a3220f384a8e142979002f62c336bc6ad801d96aa",
+      "translationHash": "578b629bf02ac07053bffb8caeff5a5259f406cf938e43672fcc298a7e9eeb68",
+      "reviewedAt": "2026-12-02",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Replaced the abridged four-section German draft with a complete 12-section translation aligned to the Japanese source. Corrected claims about sunlight dependence, fixed thermodynamic values, rTCA, origin of life, Enceladus, mining, and enzyme applications. Verified all nine display equations and 16 bibliography URLs match, and generated all 13 locale pages with Hugo.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full Japanese source and German translation section by section; restored the ecology, biochemistry, organism, origin hypotheses, ocean-world research, conservation, pressure engineering, mineral zoning, piezophily, extremozymes, Japan research and calibrated conclusions."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Compared hydrothermal circulation, Schwarze/Weiße Raucher, Elektronendonatoren/-akzeptoren, rTCA, Symbiosen, Piezophile, syntaktischen Schaum, SMS and mission names in context."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "All nine display-math expressions, including redox reactions, proton-motive-force and pressure-equilibrium relations, match the current Japanese source exactly."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable program code is present. Added and adapted all 12 Mermaid diagrams and confirmed generated German page output."
+        },
+        "links": {
+          "status": "checked",
+          "note": "All 16 bibliography URLs match the Japanese source and are present in generated HTML. Live availability of every reference was not checked."
+        }
+      },
+      "limitations": [
+        "Reviewer is AI (Codex); no independent native-speaker or subject-matter human review.",
+        "Isolated Hugo output was generated for all 13 available locales; full browser visual inspection was not performed in this continuation.",
+        "This translation review is not a comprehensive independent scientific audit of every claim in the Japanese source.",
+        "No deployment or post-publication verification has been performed.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/deep-sea-hydrothermal-vent-ecosystem-chemosynthesis-guide/index.pt.md": {
+      "source": "post/deep-sea-hydrothermal-vent-ecosystem-chemosynthesis-guide/index.ja.md",
+      "sourceHash": "542a253256a08371115abe3a3220f384a8e142979002f62c336bc6ad801d96aa",
+      "translationHash": "6b4551df89e8dbbb598d749b61e5f4ebb8140a2b093e3035dc78e7e0f7cf7908",
+      "reviewedAt": "2026-12-02",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Replaced the abridged three-section Portuguese draft with a complete 12-section translation aligned to the Japanese source. Corrected claims about sunlight dependence, thermodynamic yields, rTCA, origin of life, Enceladus, mining and enzyme applications. Verified all nine display equations and 16 bibliography URLs match, and generated all 13 locale pages with Hugo.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Japanese source and Portuguese translation section by section; restored organism biology, carbon fixation, origin hypotheses, ocean worlds, conservation, engineering, mineral zoning, pressure adaptation, extremozymes, Japan research and calibrated conclusions."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Compared Portuguese terminology for fontes hidrotermais, quimiossíntese, dadores/aceitadores de eletrões, piezólitos, SMS, espuma sintática, and mission names in context."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "All nine display-math expressions, including redox reactions, proton-motive-force and pressure-equilibrium relations, match the current Japanese source exactly."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable program code is present. Added and adapted all 12 Mermaid diagrams and confirmed generated Portuguese page output."
+        },
+        "links": {
+          "status": "checked",
+          "note": "All 16 bibliography URLs match the Japanese source and are present in generated HTML. Live availability of every URL was not checked."
+        }
+      },
+      "limitations": [
+        "Reviewer is AI (Codex); no independent native-speaker or subject-matter human review.",
+        "Isolated Hugo output was generated for all 13 available locales; full browser visual inspection was not performed in this continuation.",
+        "The translation review is not a comprehensive independent scientific audit of every claim in the Japanese source.",
+        "No deployment or post-publication verification has been performed.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/deep-sea-hydrothermal-vent-ecosystem-chemosynthesis-guide/index.fr.md": {
+      "source": "post/deep-sea-hydrothermal-vent-ecosystem-chemosynthesis-guide/index.ja.md",
+      "sourceHash": "542a253256a08371115abe3a3220f384a8e142979002f62c336bc6ad801d96aa",
+      "translationHash": "ce6ff2cecf7e26b74ad508c9b39d75a06b0d0d4ec3dc8591de83b9bcceae740c",
+      "reviewedAt": "2026-12-02",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Replaced the abridged three-section French draft with a complete 12-section translation aligned to the Japanese source. Corrected claims about sunlight dependence, thermodynamics, rTCA, origin of life, Enceladus, mining, and extremozymes. Verified all nine display equations and 16 bibliography URLs match, and generated all 13 locale pages with Hugo.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Japanese source and French translation section by section; restored chemosynthetic pathways, vent organisms, origin hypotheses, ocean-world research, conservation, pressure engineering, chimney mineralogy, piezophily, extremozymes, Japan research and calibrated conclusions."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Compared sources hydrothermales, fumeurs noirs/blancs, donneurs/accepteurs d’électrons, rTCA, symbiose, piézolytes, mousse syntactique, SMS, and mission names in context."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "All nine display-math expressions, including redox reactions, proton-motive-force and pressure-equilibrium relations, match the current Japanese source exactly."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable program code is present. Added and adapted all 12 Mermaid diagrams and confirmed generated French page output."
+        },
+        "links": {
+          "status": "checked",
+          "note": "All 16 bibliography URLs match the Japanese source and appear in generated HTML. Live availability of every URL was not checked."
+        }
+      },
+      "limitations": [
+        "Reviewer is AI (Codex); no independent native-speaker or subject-matter human review.",
+        "Isolated Hugo output was generated for all 13 available locales; full browser visual inspection was not performed in this continuation.",
+        "This translation review is not a comprehensive independent scientific audit of every claim in the Japanese source.",
+        "No deployment or post-publication verification has been performed.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/deep-sea-hydrothermal-vent-ecosystem-chemosynthesis-guide/index.hi.md": {
+      "source": "post/deep-sea-hydrothermal-vent-ecosystem-chemosynthesis-guide/index.ja.md",
+      "sourceHash": "542a253256a08371115abe3a3220f384a8e142979002f62c336bc6ad801d96aa",
+      "translationHash": "f88016799d7b5226a7f14520ef1c1159c15700736a341afe5ad9113be84a9431",
+      "reviewedAt": "2026-12-02",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Replaced the abridged three-section Hindi draft with a complete 12-section translation aligned to the Japanese source. Corrected claims about sunlight dependence, thermodynamic values, rTCA, origin of life, Enceladus, mining, and enzyme applications. Verified all nine display equations and 16 bibliography URLs match, and generated all 13 locale pages with Hugo.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Japanese source and Hindi translation section by section; restored metabolic pathways, vent organisms, origin hypotheses, ocean worlds, conservation, pressure engineering, mineral zoning, piezophily, extremozymes, Japan research and calibrated conclusions."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Compared terms for जलतापीय वेंट, रसायन-संश्लेषण, इलेक्ट्रॉन दाता/ग्राही, सहजीवन, दाबप्रिय सूक्ष्मजीव, अनुकूल विलेय, SMS, and mission names in context."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "All nine display-math expressions, including redox reactions, proton-motive-force and pressure-equilibrium relations, match the current Japanese source exactly."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable program code is present. Added and adapted all 12 Mermaid diagrams and confirmed generated Hindi page output."
+        },
+        "links": {
+          "status": "checked",
+          "note": "All 16 bibliography URLs match the Japanese source and appear in generated HTML. Live availability of every URL was not checked."
+        }
+      },
+      "limitations": [
+        "Reviewer is AI (Codex); no independent native-speaker or subject-matter human review.",
+        "Isolated Hugo output was generated for all 13 available locales; full browser visual inspection was not performed in this continuation.",
+        "This translation review is not a comprehensive independent scientific audit of every claim in the Japanese source.",
+        "No deployment or post-publication verification has been performed.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/deep-sea-hydrothermal-vent-ecosystem-chemosynthesis-guide/index.id.md": {
+      "source": "post/deep-sea-hydrothermal-vent-ecosystem-chemosynthesis-guide/index.ja.md",
+      "sourceHash": "542a253256a08371115abe3a3220f384a8e142979002f62c336bc6ad801d96aa",
+      "translationHash": "2a421a1373085d79f15d2efb67985272b7905340db6a40d50f70acc06730ceed",
+      "reviewedAt": "2026-12-02",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Replaced the abridged three-section Indonesian draft with a complete 12-section translation aligned to the Japanese source. Corrected claims about sunlight dependence, thermodynamic yields, rTCA, origin of life, Enceladus, mining, and enzyme uses. Verified all nine display equations and 16 reference URLs match, and generated all 13 locale pages with Hugo.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Japanese source and Indonesian translation section by section; restored chemosynthetic pathways, vent organisms, origin hypotheses, ocean worlds, conservation, pressure engineering, mineral zoning, piezophily, extremozymes, Japan research and calibrated conclusions."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Compared terminology for vent hidrotermal, kemosintesis, donor dan akseptor elektron, simbion, mikroorganisme piezofil, zat terlarut kompatibel, SMS, busa sintaktik, and mission names in context."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "All nine display-math expressions, including redox reactions, proton-motive-force and pressure-equilibrium relations, match the current Japanese source exactly."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable program code is present. Added and adapted all 12 Mermaid diagrams and confirmed generated Indonesian page output."
+        },
+        "links": {
+          "status": "checked",
+          "note": "All 16 bibliography URLs match the Japanese source and appear in generated HTML. Live availability of every URL was not checked."
+        }
+      },
+      "limitations": [
+        "Reviewer is AI (Codex); no independent native-speaker or subject-matter human review.",
+        "Isolated Hugo output was generated for all 13 available locales; full browser visual inspection was not performed in this continuation.",
+        "This translation review is not a comprehensive independent scientific audit of every claim in the Japanese source.",
+        "No deployment or post-publication verification has been performed.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/deep-sea-hydrothermal-vent-ecosystem-chemosynthesis-guide/index.ru.md": {
+      "source": "post/deep-sea-hydrothermal-vent-ecosystem-chemosynthesis-guide/index.ja.md",
+      "sourceHash": "542a253256a08371115abe3a3220f384a8e142979002f62c336bc6ad801d96aa",
+      "translationHash": "11425590247028f5a79fb12cc28172e73b918da681b8c93c8d8e92ceead540d0",
+      "reviewedAt": "2026-12-02",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Expanded the prior abridged Russian draft to the full 12-section scope and compared it with the current Japanese source. Checked scientific qualifications, named entities, terminology, Mermaid diagrams, all nine display equations and all 16 reference URLs; isolated Hugo generation produced the Russian and default-language article pages.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the Russian introduction and all 12 numbered sections with the current Japanese source, including chronology, vent chemistry, symbiosis, origin-of-life hypotheses, ocean-world evidence, mining governance, engineering, pressure adaptation, enzyme applications, Japanese vent fields and conclusions. Preserved distinctions between observed results, indirect evidence, hypotheses and unknowns."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked terms and named entities in context, including hydrothermal circulation, black smokers, chemosynthesis, electron donors and acceptors, rTCA, Riftia hemoglobin, Kairei, Lost City, SMS, ISA, BBNJ, piezophiles, TMAO, syntactic foam and the Okinawa Trough (Окинавский трог)."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all nine display-math expressions with the Japanese source; normalized expression sequences match exactly. Reviewed surrounding Russian explanations for scope and qualifications."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable program code is present. Reviewed all 12 Mermaid source diagrams and confirmed that the generated Russian HTML contains 12 Mermaid blocks."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared the sets of 16 bibliography URL targets with the Japanese source; they match. Confirmed references render in generated Russian HTML. Live availability and destination content of every URL were not rechecked in this review."
+        }
+      },
+      "limitations": [
+        "Reviewer is AI (Codex); no independent Russian native-speaker or subject-matter human review has been performed.",
+        "Hugo generated all 13 available locale article pages in an isolated output tree. Full browser visual inspection across locales was not performed in this continuation.",
+        "The translation review does not constitute a comprehensive independent scientific audit of every claim in the Japanese source.",
+        "No publication or post-publication verification has been performed.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    }
+  },
+  "build": {
+    "date": "2026-12-16",
+    "reviewer": "Codex (AI)",
+    "reviewKind": "ai",
+    "command": "hugo --contentDir <temporary content directory containing these five reviewed article bundles> --destination <temporary output> --minify --disableKinds home,section,taxonomy,term,RSS,sitemap,robotsTXT",
+    "hugoVersion": "hugo v0.139.0-dacef0df92a9a20072b4eaa42003e1a63ace8f41+extended windows/amd64 BuildDate=2024-11-18T16:17:45Z VendorInfo=gohugoio",
+    "result": "success",
+    "generatedLocalizedArticlePages": 13,
+    "staticHtmlChecks": "All 13 pages passed language, canonical, 14 unique hreflang and target, image-alt, duplicate-ID, and replacement-character checks.",
+    "evidence": "docs/translation-review/post/deep-sea-hydrothermal-vent-ecosystem-chemosynthesis-guide/render-2026-12-16.json",
+    "limitations": [
+      "This isolated article-slice build does not validate the complete production site, JavaScript behavior, visual rendering, accessibility with assistive technology, publication, or live pages.",
+      "Portuguese theme translation warnings are unrelated theme UI strings and were not validated here."
+    ]
+  }
+}
