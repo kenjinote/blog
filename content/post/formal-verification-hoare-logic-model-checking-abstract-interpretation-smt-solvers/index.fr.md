@@ -53,13 +53,13 @@ Lorsque la somme `low + high` dépasse $2^{31} - 1 = 2\,147\,483\,647$, l'additi
 
 ### 1.2 Le problème de l'arrêt de Turing (1936) et le théorème de Rice (1953)
 
-Pourquoi ne pas construire un analyseur universel capable de décider automatiquement si n'importe quel programme $P$ contient un bug ? <strong>Le problème de l'arrêt d'Alan Turing (1936)</strong> et <strong>le théorème de Rice (1953)</strong> prouvent que c'est mathématiquement impossible :
+Pourquoi un analyseur général ne peut-il pas décider, pour chaque programme $P$ et chaque entrée, si le programme termine ? Le problème de l’arrêt exclut un décideur exact qui terminerait toujours pour tous les programmes et toutes les entrées. Le théorème de Rice étend cette limite aux propriétés extensionnelles non triviales des fonctions partielles calculées par les programmes :
 
 $$\text{Théorème (Rice, 1953) : Toute propriété extensionnelle non triviale } \mathcal{S} \text{ des fonctions partiellement calculables est indécidable.}$$
 
 ([Stanford Encyclopedia of Philosophy: Recursive Functions, §3.2](https://plato.stanford.edu/archives/sum2025/entries/recursive-functions/index.html#Undecidability))
 
-Le théorème de Rice porte sur les propriétés extensionnelles non triviales de la fonction partielle calculée par un programme ; il ne décide pas directement des événements d’exécution comme une division par zéro. L’indécidabilité d’un événement précis doit être démontrée séparément, par exemple par une réduction depuis le problème de l’arrêt comme ci-dessus. Il n’existe donc pas de procédure générale qui décide correctement et termine toujours pour toutes ces propriétés ou tous ces événements sur des programmes arbitraires Turing-complets. Les outils pratiques limitent les programmes, modèles ou propriétés pris en charge, ou laissent certains cas indéterminés.
+Le théorème de Rice porte sur les propriétés extensionnelles non triviales de la fonction partielle calculée par un programme ; il ne décide pas directement d’événements comme une division par zéro. Démontrer l’indécidabilité d’un événement précis exige une formalisation et une réduction spécifiques. Aucun analyseur général ne peut donc décider toutes les questions d’arrêt et ces propriétés pour tous les programmes Turing-complets. Les outils pratiques limitent les programmes, modèles ou propriétés pris en charge, ou laissent certains cas indéterminés.
 
 ### 1.3 Ce que la vérification formelle peut prouver malgré l'indécidabilité
 

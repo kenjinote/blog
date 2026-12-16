@@ -53,13 +53,13 @@ Quando a soma `low + high` ultrapassa o limite máximo de um inteiro de 32 bits 
 
 ### 1.2 O Problema da Parada de Turing (1936) e o Teorema de Rice (1953)
 
-Por que não criar um analisador estático universal que leia o código-fonte de qualquer programa $P$ e decida com 100% de precisão se ele contém bugs? <strong>O Problema da Parada de Alan Turing (1936)</strong> e <strong>o Teorema de Rice (1953)</strong> provam que isso é matematicamente impossível:
+Por que um analisador geral não pode decidir, para cada programa $P$ e entrada, se o programa termina? O Problema da Parada exclui um decisor correto que sempre termine para todos os programas e entradas. O Teorema de Rice amplia o limite para propriedades extensionais não triviais das funções parciais calculadas pelos programas:
 
 $$\text{Teorema (Rice, 1953): Toda propriedade extensional não trivial } \mathcal{S} \text{ de funções parcialmente computáveis é indecidível.}$$
 
 ([Stanford Encyclopedia of Philosophy: Recursive Functions, §3.2](https://plato.stanford.edu/archives/sum2025/entries/recursive-functions/index.html#Undecidability))
 
-O Teorema de Rice aplica-se a propriedades extensionais não triviais da função parcial calculada por um programa; não decide diretamente eventos de execução, como divisão por zero. A indecidibilidade de um evento específico precisa ser demonstrada separadamente, por exemplo por uma redução a partir do Problema da Parada, como acima. Portanto, não existe um procedimento geral que decida corretamente e sempre termine para todas essas propriedades ou eventos em programas Turing-completos arbitrários. As ferramentas práticas limitam os programas, modelos ou propriedades suportados, ou deixam alguns casos sem resolução.
+O Teorema de Rice aplica-se a propriedades extensionais não triviais da função parcial calculada por um programa; não decide diretamente eventos como divisão por zero. Demonstrar a indecidibilidade de um evento específico exige formalização e redução próprias. Um analisador geral não pode decidir todas as questões de parada e essas propriedades para qualquer programa Turing-completo. As ferramentas práticas limitam o escopo ou deixam alguns casos sem resolução.
 
 ### 1.3 O que a verificação formal pode provar apesar da indecidibilidade
 

@@ -53,13 +53,13 @@ Ketika ukuran array sangat besar sehingga `low + high` melampaui batas maksimum 
 
 ### 1.2 Masalah Pemberhentian Turing (1936) dan Teorema Rice (1953)
 
-Mengapa kita tidak membuat penganalisis statis otomatis yang membaca kode sumber program $P$ apa pun dan memutuskan dengan akurasi 100% apakah program tersebut bebas bug? <strong>Masalah Pemberhentian (Halting Problem) Alan Turing (1936)</strong> dan <strong>Teorema Rice (1953)</strong> membuktikan bahwa hal itu mustahil secara matematis:
+Mengapa penganalisis umum tidak dapat memutuskan, untuk setiap program $P$ dan masukan, apakah program tersebut berhenti? Masalah Pemberhentian meniadakan pemutus yang selalu berhenti dan tepat untuk semua program dan masukan. Teorema Rice memperluas batas ini ke properti ekstensional nontrivial dari fungsi parsial yang dihitung program:
 
 $$\text{Teorema (Rice, 1953): Setiap properti ekstensional non-trivial } \mathcal{S} \text{ dari fungsi komputabel parsial tidak dapat diputuskan.}$$
 
 ([Stanford Encyclopedia of Philosophy: Recursive Functions, §3.2](https://plato.stanford.edu/archives/sum2025/entries/recursive-functions/index.html#Undecidability))
 
-Teorema Rice berlaku untuk properti ekstensional nontrivial dari fungsi parsial yang dihitung program; teorema ini tidak langsung memutuskan peristiwa saat eksekusi seperti pembagian dengan nol. Ketakterputusan suatu peristiwa tertentu harus dibuktikan secara terpisah, misalnya dengan reduksi dari Masalah Pemberhentian seperti di atas. Karena itu, tidak ada prosedur umum yang selalu berhenti dan tepat untuk memutuskan semua properti atau peristiwa semacam ini pada program Turing-complete sembarang. Alat praktis membatasi program, model, atau properti yang didukung, atau membiarkan sebagian kasus belum terselesaikan.
+Teorema Rice berlaku untuk properti ekstensional nontrivial dari fungsi parsial yang dihitung program; teorema ini tidak langsung memutuskan peristiwa seperti pembagian dengan nol. Ketakterputusan suatu peristiwa tertentu memerlukan pemodelan formal dan reduksi tersendiri. Penganalisis umum tidak dapat memutuskan semua pertanyaan pemberhentian dan properti tersebut untuk setiap program Turing-complete. Alat praktis membatasi program, model, atau properti yang didukung, atau membiarkan sebagian kasus belum terselesaikan.
 
 ### 1.3 Hal yang Dapat Dibuktikan Verifikasi Formal di Tengah Ketakberputusan
 

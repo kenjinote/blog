@@ -24,19 +24,19 @@
     "en"
   ],
   "currentHashesAtPartialReview": {
-    "index.ar.md": "d257b951576e66ba6c69ecd337cae419fc8a2b9550e28c50fc0d743a3d3d44d0",
-    "index.de.md": "36e6edd3b0ecd6c40de2806d478ce2ff7a1e49e4dc1185fa63a4fec739249ad5",
+    "index.ar.md": "7f369ef7ce732582fddc4fd74a8e3f3296d62a5186a3889de3bcaaa1a50d28c9",
+    "index.de.md": "14e46392946fad15391c9efc7ed5abf4b9630947598f61923846ce8f7dca56e4",
     "index.en.md": "ea5717190d407454b7300ad05e8fea1a58e3d3e0ea43e260b44c8052e2ce433b",
-    "index.es.md": "8506d18cfd94af76bf09416b34883d4fc62a5b3473307d7f0f78b735a79a115d",
-    "index.fr.md": "2d1654e2e13fa1417497c0cff48945d5676566d17101cedb5ffb40a70ff67971",
-    "index.hi.md": "188225d3f5d1be8210966d9119962ec283a1afd8025e19aad93bdf6da62fdc57",
-    "index.id.md": "54e4e311f6ff7f1e5dfd22b8b5f57f3f33e1b93ad0a65fa47a199f99d7a3d76b",
+    "index.es.md": "f768d1ac545b59710f61f424d66a91f0e37fafb39c78534b73670c69367d7b8a",
+    "index.fr.md": "8223248c21dcd21a369737e5cd4a24ba3e674c75b14c82bbd0b941c336f7e219",
+    "index.hi.md": "92b952ddde1d1146513a6999e0686e97209b5eb392fa58c8e045b44745798ba6",
+    "index.id.md": "3fde8cd9171217cc0a3ccf389974c3b4f0eb9a831aff7c451c3a35fb44d08ca6",
     "index.ja.md": "cd093b63474f7ac02b677997ff164adfa346cc961d7ef2f16c9a047d2872e9b8",
-    "index.ko.md": "428fee38880b6d725531ccb5d0d81e3f9f0be0aa081e752196d528cb7d1ed141",
-    "index.pt.md": "15582a907220be82a153661a4062fd0cada3ecafec0d4a8c2e09e54a31315da0",
-    "index.ru.md": "9ece6c7a6960aea257e99416e2a00657d439a493f1356bac1b8d2ab08684cfcb",
-    "index.zh-cn.md": "56abec1c9cc2348be6653332ff015be749ae4d9ef3dff4884efa3dc80838d410",
-    "index.zh-tw.md": "316508a6c4de5d934b96391c680de363178a744bb907a70126cdcfc2deaab64f"
+    "index.ko.md": "1f41c750b06b61ae8718e9b2ecb1855c8938136792ab79f775746e43241da4b0",
+    "index.pt.md": "5d9557f7216996cfbd471c3fded8cc44f571d31678272fb6dbb862ae51551fa8",
+    "index.ru.md": "93c79fe97f13dcd8064cc06470cd26e75659d258517c53bfde76d07cbce3a549",
+    "index.zh-cn.md": "1fb5ae2f9afda9f3cb5b9038179e2daf9172ffd7d7557b848a5f9d72120c393b",
+    "index.zh-tw.md": "04c65f3b903f7e2bedd7a007d0b871e6d4997e70208d6d0986fa7736b22c8034"
   },
   "reviewedAreas": [
     "日本語原文・英語版の技術説明を照合し、有限テストの一般化、Dafny int と機械整数の混同、二分探索の反例状態、不変条件の保存説明を修正。Dafnyコードは静的に確認したが実行していない。",
@@ -155,7 +155,8 @@
     "結論・参考リンクの13版横断チェックで、アラビア語版にseL4の約20/25人年を同じ節内で二重掲載していたため、研究・証明ツール・ライブラリの内訳を含む詳しい段落を残して重複を削除。ほかの翻訳では同じ数値説明は各1回であり、LLMの候補出力は誤り得ること、検証結果は形式化された性質・前提・信頼境界に限定される説明を確認。参考文献一覧はJA/ENに限られ、短縮翻訳は節中リンクを用いる構成。全本文・すべてのリンク確認は未完了。",
     "導入の第1章見出しを13言語で再確認。「100万回のテスト通過は何も証明しない」という表現はテストの証拠価値まで否定するように読めるため、「100万回の合格だけでは正しさの証明にならない」と限定。Dijkstra EWD268の原文は、テストはバグの存在を示せるがその不存在を示せないという意味であることを確認。",
     "第1.1節で、英語・日本語・韓国語には存在する「有限入力域をすべて網羅すればその域内の性質を示せる場合もある」という例外が10短縮翻訳から抜けていることを検出。アラビア語・ドイツ語・スペイン語・フランス語・ヒンディー語・インドネシア語・ポルトガル語・ロシア語・簡体字/繁体字中国語に、全ケースの網羅と非網羅サンプルの違いを追加。テスト一般の証拠価値を否定する読みを防ぐ。",
-    "第1.1節の二分探索障害について、約9年未発見という中心的な史実を述べるAR/DE/ES/FR/HI/ID/PT/RUにBloch本人のGoogle Research報告を追加。出典はEN/JA/KO/zh-cn/zh-tw版の記載と同じ。有限ドメインの網羅例外を補った10翻訳と合わせ、13版でテストの一般的限界とJava境界条件の逸話を再照合。"
+    "第1.1節の二分探索障害について、約9年未発見という中心的な史実を述べるAR/DE/ES/FR/HI/ID/PT/RUにBloch本人のGoogle Research報告を追加。出典はEN/JA/KO/zh-cn/zh-tw版の記載と同じ。有限ドメインの網羅例外を補った10翻訳と合わせ、13版でテストの一般的限界とJava境界条件の逸話を再照合。",
+    "第1.2節の短縮版11言語に残っていた、Riceの定理を「任意のバグ」へ適用する広すぎる説明を修正。停止問題は任意プログラム/入力の終了判定、Riceは部分計算可能関数の非自明な外延性質に限定した。ゼロ除算など個別の実行時イベントには別の形式化・還元が必要と明記し、短縮版にない「上記の還元」の誤参照を除去。"
   ],
   "checks": {
     "meaning": {
@@ -1325,7 +1326,7 @@
     },
     "interpretation": "Structural signal only; missing headings do not prove omitted meaning because content may be consolidated under other headings. Full paragraph-level comparison remains required."
   },
-  "nextAction": "Continue section 1.1–1.3 review across all editions: compare Dijkstra quotation/context, binary-search example scope, and the Rice/halting reductions; then resume later section and rendering/link checks.",
+  "nextAction": "Continue section 1.2–1.3: verify the detailed JA/EN halting reduction code and proof conditions, ensure runtime-event undecidability claims are made only where a reduction is shown, then build and check all editions.",
   "renderedBuildCheck": {
     "date": "2026-12-16",
     "command": "hugo --contentDir .tmp-formal-review-content-20261216/content --destination .tmp-formal-review-public-20261216g --cacheDir <absolute task cache> --noBuildLock --minify --buildFuture --baseURL https://kenji.blog/",

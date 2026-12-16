@@ -53,13 +53,13 @@ Sobald die Summe `low + high` bei großen Arrays das Maximum einer vorzeichenbeh
 
 ### 1.2 Das Halteproblem von Turing (1936) und der Satz von Rice (1953)
 
-Warum schreiben wir dann nicht einfach ein Analyseprogramm, das den Quellcode jedes beliebigen Programms $P$ liest und exakt entscheidet, ob $P$ jemals abstürzt? Dem stehen <strong>Alan Turings Halteproblem (1936)</strong> und der <strong>Satz von Rice (1953)</strong> entgegen:
+Warum kann ein allgemeines Analyseprogramm nicht für jedes Programm $P$ und jede Eingabe entscheiden, ob es anhält? Das Halteproblem schließt einen stets terminierenden, korrekten Entscheider für alle Programme und Eingaben aus. Der Satz von Rice verallgemeinert dies auf nichttriviale extensionale Eigenschaften der partiellen Funktionen, die Programme berechnen:
 
 $$\text{Satz (Rice, 1953): Jede nichttriviale extensionale Eigenschaft } \mathcal{S} \text{ partiell berechenbarer Funktionen ist unentscheidbar.}$$
 
 ([Stanford Encyclopedia of Philosophy: Recursive Functions, §3.2](https://plato.stanford.edu/archives/sum2025/entries/recursive-functions/index.html#Undecidability))
 
-Der Satz von Rice betrifft nichttriviale extensionale Eigenschaften der partiellen Funktion, die ein Programm berechnet; Laufzeitereignisse wie Division durch null entscheidet er nicht unmittelbar. Die Unentscheidbarkeit eines bestimmten Laufzeitereignisses muss separat gezeigt werden, etwa durch eine Reduktion vom Halteproblem wie oben. Daher gibt es kein allgemeines Verfahren, das alle solchen Eigenschaften oder Ereignisse für beliebige Turing-vollständige Programme stets terminierend und korrekt entscheidet. Praktische Werkzeuge beschränken unterstützte Programme, Modelle oder Eigenschaften oder lassen Fälle offen.
+Der Satz von Rice betrifft nichttriviale extensionale Eigenschaften der partiellen Funktion, die ein Programm berechnet; Laufzeitereignisse wie Division durch null entscheidet er nicht unmittelbar. Für ein bestimmtes Ereignis ist eine eigene Formalisierung und Reduktion erforderlich. Ein allgemeiner Entscheider kann daher nicht alle Haltefragen und derartigen Eigenschaften für beliebige Turing-vollständige Programme entscheiden. Praktische Werkzeuge beschränken unterstützte Programme, Modelle oder Eigenschaften oder lassen Fälle offen.
 
 ### 1.3 Was formale Verifikation trotz Unentscheidbarkeit leisten kann
 
