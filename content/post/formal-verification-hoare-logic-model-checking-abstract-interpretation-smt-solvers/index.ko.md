@@ -256,6 +256,4 @@ Coq/Rocq의 핵심 언어는 <strong>Calculus of Inductive Constructions(CIC)</s
 
 대규모 언어 모델(LLM)은 코드, 불변식, 증명 전략의 후보를 제안할 수 있지만 오류가 있을 수 있다. 형식 검증기는 형식화된 명제와 가정에 대해 결과를 검사하며, 모든 결함이 없음을 보장하지는 않는다.
 
-seL4의 초기 기능적 정확성 검증에는 증명 작업에 약 20인년이 들었고, 프로젝트는 설계·문서화·구현·검증을 포함한 전체 작업량을 약 25인년으로 보고했다. 이는 해당 프로젝트의 수치이며 일반적인 노력 추정치는 아니다. [seL4 검증 통계](https://trustworthy.systems/projects/OLD/l4.verified/numbers)
-
 seL4의 초기 기능 정확성 증명에는 약 20인년이 들었으며, 여기에는 연구와 형식 언어 프레임워크, 증명 도구·자동화, 라이브러리 개발이 포함된다. seL4 팀은 설계·문서화·구현·검증을 포함한 프로젝트 전체에 약 25인년이 들었다고 보고했다. 이는 해당 프로젝트의 역사적 수치이지 일반적인 비용 추정치는 아니다. [2009년 seL4 원논문](https://trustworthy.systems/publications/nicta_full_text/3783.pdf), [증명 통계](https://trustworthy.systems/projects/OLD/l4.verified/numbers)

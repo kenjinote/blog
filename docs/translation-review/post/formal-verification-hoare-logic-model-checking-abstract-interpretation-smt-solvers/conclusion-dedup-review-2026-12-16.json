@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-16",
+  "article": "post/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers",
+  "reviewer": "Codex (AI)",
+  "reviewKind": "ai",
+  "scope": "Conclusion deduplication only; full article review remains incomplete.",
+  "duplicateParagraphsRemoved": [
+    "es",
+    "hi",
+    "id",
+    "ko",
+    "pt"
+  ],
+  "retainedFacts": [
+    "about 20 person-years for initial seL4 proof effort",
+    "about 25 person-years for the complete project",
+    "figures are project-specific, not general estimates",
+    "primary source links retained"
+  ],
+  "normalizedHashes": {
+    "index.es.md": "910a270996fd5bbcdabd5400ca584fbf1f43d3b56ba0ed0a253cd4e1bc054c1b",
+    "index.hi.md": "f25179a708b195ef9827892cf55f9b97590b85e313865fea2a7fbf64071f6699",
+    "index.id.md": "b528a168e43ae4490e3f72620a18f9a0ca823066178cea4ebf3ea38ee65769bc",
+    "index.ko.md": "2fb355f1dd42f95ca628b0ed04583a948bd76563682941bec297a2e37aac5687",
+    "index.pt.md": "43569399eb4513dd6079414da532300637922165a7e683d4e8daa270da4995ea"
+  },
+  "limitations": [
+    "No native-language editor reviewed these edits.",
+    "The rest of each article and the full sitewide audit remain pending."
+  ]
+}

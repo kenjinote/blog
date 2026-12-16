@@ -27,13 +27,13 @@
     "index.ar.md": "9494142331f8645bc1a66a94b041dd29074da14c3a69b0990efcb9787a25983f",
     "index.de.md": "58656b542e3744471bfe307bf3980b5d14f4308d89889cd2da58e8e62347a885",
     "index.en.md": "b2ab9e5a769986991b14145c8073eba1ea8e4ec6a7e12cd02eb4e64699263b3d",
-    "index.es.md": "33db2d37dc3c173fcbb58a52d27e81f87764cdef775812ce66d0bfba811173c9",
+    "index.es.md": "910a270996fd5bbcdabd5400ca584fbf1f43d3b56ba0ed0a253cd4e1bc054c1b",
     "index.fr.md": "a449fdbd546f26ac73da7608a6b0bffc85a8edf728795a047a51a4f8bb858cd1",
-    "index.hi.md": "3aba5055925737224628704d6f69f449f9e765a1fefa8178225ba08fabc493f9",
-    "index.id.md": "9971caea97a71f3c7e0a750d220b70be9c49514ae396d0df21963bda3d803915",
+    "index.hi.md": "f25179a708b195ef9827892cf55f9b97590b85e313865fea2a7fbf64071f6699",
+    "index.id.md": "b528a168e43ae4490e3f72620a18f9a0ca823066178cea4ebf3ea38ee65769bc",
     "index.ja.md": "9deb3cfc3d105a74595905e46ee1c2a072cccf90b42ac64affda9f102d7c0b70",
-    "index.ko.md": "4cd2c41eb4bdce56a1d57473b503e8bd7b1b12dd8608d77b9160408f33d3ca7c",
-    "index.pt.md": "34db524a73767dc31c655a382ae15b8053da0cc8ed385a87a38cbfb131e46a08",
+    "index.ko.md": "2fb355f1dd42f95ca628b0ed04583a948bd76563682941bec297a2e37aac5687",
+    "index.pt.md": "43569399eb4513dd6079414da532300637922165a7e683d4e8daa270da4995ea",
     "index.ru.md": "55557ae0be64082ed0663a6735bf4c9fa8d61942aee49e5224dff541cf931c6c",
     "index.zh-cn.md": "7f72c8d06fbf8181c8778a449689c58ca95fadb3d675f8121d3d7fb7b2a98cd5",
     "index.zh-tw.md": "4369d6f1a40c8cd852749a90330228117a67f50f43b9df42c621c791aef3f557"
@@ -170,7 +170,8 @@
     "2026-12-16: 図1の演繹的検証ノードを全13版で比較。従来の「Z3がVCを自動証明」という無条件に読める表現を、対応理論の範囲で証明を試みる表現に変更し、実際にはループ不変条件を与える必要があることを全言語で統一。EN図だけの「Engineer/AI supplies」は削り、全版の表現範囲を揃えた。本文のSMT節にはsat/unsat/unknownや理論・ツールの限界説明がある。図2の抽象領域記法・過大近似関係は別の過去確認を参照。この図1変更後に13版の生成HTMLを検査し、各ページにローカライズされたC1ラベルがあることを確認。ブラウザでの見た目確認は未実施。",
     "2026-12-16: 図2の短縮11版を本文の§4.2 reachability定義と照合。本文では初期状態S₀を含むF(X)=S₀∪Post(X)の最小不動点が到達状態集合である一方、図はFを一段遷移と同一視するように読め、初期状態の被覆条件も図示されていなかった。図を修正し、到達性演算子Fと一段のPostを区別し、S₀⊆γ(a#)とγ(Post#(a#))⊇Post(γ(a#))を明示した。Cousot公式資料は到達状態を初期状態からのcollecting semanticsと最小不動点で表し、抽象不変量がそれを過大近似すると説明する。対象は図2の意味補足で、ブラウザ視覚確認は未実施。出典: https://www.di.ens.fr/~cousot/AI/",
     "2026-12-16: §4.3のID版で「convex polyhedra」を「politop cembung」（凸多胞体）としていた箇所を確認。一般の凸多面体は非有界集合も含むため、本文・図・表・出典説明の3表記を既存の「polihedra cembung」に修正。Minéの一次資料はpolyhedra domainをinterval/octagonより高コストの領域として区別し、Zaffanella論文もdomain of convex polyhedraと記載。生成ID HTMLで旧語がなく新語があることを確認。",
-    "2026-12-16: Compared the four-approach comparison table in all 13 editions row by row for the six-column structure, scope/limitations, named examples, and five primary references. All locales retain the four approaches and linked references. In EN and zh-CN, changed the automation cell from attributing invariant provision to “AI” to accurately stating that users supply invariants and SMT proves verification conditions; AI assistance remains qualified separately in the EN conclusion."
+    "2026-12-16: Compared the four-approach comparison table in all 13 editions row by row for the six-column structure, scope/limitations, named examples, and five primary references. All locales retain the four approaches and linked references. In EN and zh-CN, changed the automation cell from attributing invariant provision to “AI” to accurately stating that users supply invariants and SMT proves verification conditions; AI assistance remains qualified separately in the EN conclusion.",
+    "2026-12-16: Removed duplicated seL4 person-year conclusion paragraphs from ES, HI, ID, KO, and PT; retained each edition’s detailed paragraph covering the ~20 person-years of proof work, ~25 person-years for the whole project, project-specific scope, and references. Confirmed exactly one corresponding pair of figures remains in each affected conclusion."
   ],
   "checks": {
     "meaning": {
@@ -501,7 +502,8 @@
     "Qualified the diagram 1 Z3 node in all 13 editions: users provide loop invariants, and Z3 attempts to prove generated VCs within supported theories. Removed EN-only AI-as-invariant-provider wording to align the diagram scope; generated HTML label verified in all editions.",
     "Clarified abstract-interpretation diagrams in 11 concise editions: separate one-step Post/Post# from the reachability functional F(X)=S₀∪Post(X), and make initial-state inclusion S₀⊆γ(a#) explicit.",
     "Corrected ID terminology for convex polyhedra from the narrower “politop” (polytope) to “polihedra cembung” throughout the §4.3 heading, diagram/table, and references.",
-    "2026-12-16: Removed unsupported AI-as-invariant-provider attribution from the EN and zh-CN comparison tables; retained the user-supplied-invariant and SMT verification-condition distinction."
+    "2026-12-16: Removed unsupported AI-as-invariant-provider attribution from the EN and zh-CN comparison tables; retained the user-supplied-invariant and SMT verification-condition distinction.",
+    "Removed a duplicate seL4 person-year paragraph from ES, HI, ID, KO, and PT, retaining the fuller scoped explanation and sources."
   ],
   "sourceChecks": [
     {
@@ -1382,7 +1384,7 @@
     "hugoVersion": "hugo v0.139.0-dacef0df92a9a20072b4eaa42003e1a63ace8f41+extended windows/amd64 BuildDate=2024-11-18T16:17:45Z VendorInfo=gohugoio",
     "exitCode": 0,
     "generatedLocalizedArticlePages": 13,
-    "result": "Article-slice Hugo build after the EN/zh-CN table correction generated all 13 available locale pages. Static checks passed for language, canonical, 14 unique hreflang links and existing targets, duplicate IDs, image alt attributes, replacement characters, and rendered wording.",
+    "result": "Article-slice Hugo build after the table correction and conclusion deduplication generated all 13 available locale pages. Static checks passed for all pages after the comparison-table wording fix and duplicate conclusion cleanup.",
     "limitations": "This is an isolated article-slice build. Full article semantic review, complete external-link validation, browser visual inspection, full-site build, publication and post-publication verification remain pending."
   },
   "browserVisualCheck": {

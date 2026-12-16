@@ -252,6 +252,4 @@ Bahasa inti Coq/Rocq adalah <strong>Calculus of Inductive Constructions (CIC)</s
 
 Model bahasa besar dapat mengusulkan kode, invarian, dan strategi pembuktian, tetapi hasilnya bisa keliru. Alat verifikasi hanya memeriksa properti yang diformalkan berdasarkan asumsi yang dinyatakan; bantuan AI tidak menggantikan peninjauan spesifikasi, asumsi, dan dasar kepercayaan.
 
-Verifikasi kebenaran fungsional awal seL4 memerlukan sekitar 20 tahun-orang untuk pembuktian; proyek tersebut melaporkan sekitar 25 tahun-orang untuk keseluruhan desain, dokumentasi, implementasi, dan verifikasi. Angka ini khusus untuk proyek tersebut, bukan perkiraan umum. [Statistik verifikasi seL4](https://trustworthy.systems/projects/OLD/l4.verified/numbers)
-
 Pembuktian awal kebenaran fungsional seL4 memerlukan sekitar 20 tahun-orang; angka ini mencakup riset serta pengembangan kerangka kerja, alat pembuktian, otomasi, dan pustaka. Tim seL4 melaporkan sekitar 25 tahun-orang untuk keseluruhan proyek, termasuk desain, dokumentasi, implementasi, dan verifikasi. Ini adalah angka historis proyek tersebut, bukan estimasi umum. [Makalah asli seL4 tahun 2009](https://trustworthy.systems/publications/nicta_full_text/3783.pdf), [statistik pembuktian](https://trustworthy.systems/projects/OLD/l4.verified/numbers)

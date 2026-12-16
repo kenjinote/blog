@@ -252,6 +252,4 @@ Coq/Rocq की मुख्य भाषा <strong>Calculus of Inductive Const
 
 बड़े भाषा मॉडल कोड, invariants और proof tactics सुझा सकते हैं, लेकिन उनके उत्तर गलत हो सकते हैं। औपचारिक सत्यापन उपकरण केवल बताई गई मान्यताओं के अंतर्गत formalized गुण की जाँच करते हैं; इसलिए AI सहायता specification, मान्यताओं और trust base की समीक्षा का स्थान नहीं लेती।
 
-seL4 के प्रारंभिक कार्यात्मक-सहीपन सत्यापन में प्रमाण-कार्य पर लगभग 20 व्यक्ति-वर्ष लगे; परियोजना के अनुसार डिज़ाइन, दस्तावेज़ीकरण, कार्यान्वयन और सत्यापन का कुल प्रयास लगभग 25 व्यक्ति-वर्ष था। ये उसी परियोजना के आँकड़े हैं, सामान्य प्रयास-अनुमान नहीं। [seL4 सत्यापन आँकड़े](https://trustworthy.systems/projects/OLD/l4.verified/numbers)
-
 seL4 के शुरुआती functional-correctness proof में लगभग 20 person-years लगे; इसमें शोध और frameworks, proof tools, automation तथा libraries का विकास शामिल था। seL4 टीम ने design, documentation, implementation और verification समेत पूरे project के लिए लगभग 25 person-years बताए। ये उस परियोजना के ऐतिहासिक आँकड़े हैं, सामान्य अनुमान नहीं। [seL4 का 2009 का मूल शोधपत्र](https://trustworthy.systems/publications/nicta_full_text/3783.pdf), [प्रमाण के आँकड़े](https://trustworthy.systems/projects/OLD/l4.verified/numbers)
