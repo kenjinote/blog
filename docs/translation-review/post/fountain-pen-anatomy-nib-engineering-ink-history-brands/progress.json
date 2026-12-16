@@ -31,16 +31,17 @@
     "Checked the Sailor, Pilot, and Platinum history and product claims in subsection 7.2 against company sources. Replaced claims about gold allergy risk and unsupported promotional guarantees with bounded descriptions, distinguished the 1963 rotary Capless from the 1964 knock model, and added localized primary-source links in all editions.",
     "Checked the Parker Lucky Curve and Pelikan/Kovacs history against manufacturer sources. Removed absolute leak-proof language and narrowed the 1929 claim to Pelikan’s first pen using Kovacs’s patented differential-piston system, without claiming the first piston mechanism overall. Added localized citations in all 13 editions.",
     "Fact-checked the Montblanc Meisterstück, Pelikan Souverän, and Parker Duofold profile against company sources. Corrected the 149 launch date distinction, limited material and feature claims by model generation, and sourced the MacArthur Duofold story to Parker. Added localized manufacturer citations in all 13 editions.",
-    "Replaced the unverified DIY nib-tuning protocol with maker/professional inspection guidance, citing Pilot’s repair information; replaced generic craft claims with source-backed descriptions of maki-e, chinkin, and raden from Namiki. Localized both subsections and citations across all 13 editions."
+    "Replaced the unverified DIY nib-tuning protocol with maker/professional inspection guidance, citing Pilot’s repair information; replaced generic craft claims with source-backed descriptions of maki-e, chinkin, and raden from Namiki. Localized both subsections and citations across all 13 editions.",
+    "Reviewed subsections 3.1–3.2 in the Japanese source and all 12 existing translations. Replaced the universal capillary-flow explanation with a qualified account of geometry and ink properties, and clarified that breather-hole roles, feed channels, fin capacity, and pressure behavior vary by design. Added a fluid-mechanics study and patent examples. Static checks confirm each edition has one 3.1 and one 3.2 heading and 12 balanced fence delimiters; remaining chapter 3 content is not fully audited."
   ],
   "checks": {
     "meaning": {
       "status": "partial",
-      "note": "Corrected and sourced high-impact claims across reviewed invention, flagship, Japanese-brand, nib-care, craft, ink, paper, and maintenance sections. Full sentence-level comparison of the entire article remains pending."
+      "note": "Corrected and sourced high-impact claims across reviewed invention, flagship, Japanese-brand, nib-care, craft, ink, paper, maintenance, and chapter 3.1–3.2 sections. Full sentence-level comparison of the entire article remains pending."
     },
     "terminology": {
       "status": "partial",
-      "note": "Normalized key terms in the reviewed mechanisms, nib care, lacquer techniques, ink, paper, and product-history sections. Full terminology comparison remains pending."
+      "note": "Normalized key terms in the reviewed mechanisms, nib care, lacquer techniques, ink, paper, product-history, and nib/feed sections. Full terminology comparison remains pending."
     },
     "mathematics": {
       "status": "partial",
@@ -48,11 +49,11 @@
     },
     "code": {
       "status": "partial",
-      "note": "Fence parity was checked previously. The present claim corrections removed the nib-property/process blocks; diagrams and remaining tables/code are still unaudited."
+      "note": "Current static check confirms matching 12 fenced-code delimiters in all 13 editions. Diagrams and remaining tables/code are still unaudited."
     },
     "links": {
       "status": "partial",
-      "note": "Each reviewed section has localized manufacturer, patent, or conservation citations. Remaining article sections and full claim-to-source/link parity still need review."
+      "note": "Each reviewed section has localized manufacturer, patent, scientific, or conservation citations. Remaining article sections and full claim-to-source/link parity still need review."
     }
   },
   "findings": [
@@ -70,14 +71,14 @@
   ],
   "limitations": [
     "This is a partial claim correction, not a completed translation review. No translation has been marked reviewed in the ledger.",
-    "The full article has not been compared sentence by sentence across the 13 editions. Chapter 1 and 3 technical explanations, unreviewed mechanisms/material claims, formulas, tables, and remaining links still need a full audit.",
+    "The full article has not been compared sentence by sentence across the 13 editions. The introduction, remaining chapter 3 content, unreviewed mechanisms/material claims, formulas, tables, and remaining links still need a full audit.",
     "The material is AI-generated or AI-edited and still requires native-language editorial review.",
     "Thai edition is absent and was not reviewed."
   ],
-  "nextAction": "Continue the article-wide comparison from the introduction and chapter 3, then audit every remaining mechanism, equation, table, claim, and link across the Japanese source and all 12 translations before recording any edition as reviewed.",
+  "nextAction": "Continue the article-wide comparison from the introduction and remaining chapter 3 content, then audit every remaining mechanism, equation, table, claim, and link across the Japanese source and all 12 translations before recording any edition as reviewed.",
   "renderedBuildCheck": {
     "date": "2026-12-17",
-    "build": "Earlier structural milestone: Hugo article-slice build exit 0 with 13 pages. Current static checks pass for matching numbered headings, balanced fenced blocks, and new source links; current edits have not yet had a rendered build.",
+    "build": "Earlier structural milestone: Hugo article-slice build exit 0 with 13 pages. Current static checks pass for matching numbered headings, balanced fenced blocks, and the revised chapter 3 sections; current edits have not had a rendered build.",
     "limitations": [
       "No browser visual inspection or runtime link check yet.",
       "Static parity checks and the earlier build do not establish full translation equivalence or source accuracy."

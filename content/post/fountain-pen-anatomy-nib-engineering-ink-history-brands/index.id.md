@@ -100,44 +100,11 @@ Setiap komponen mikro yang menyusun pena bulu dirancang dengan cermat untuk meme
 
 ### 3.1 Geometri Mata Pena: Dinamika Fluida Celah dan Lubang Pernapasan
 
-Mata pena modern ditempa dari lembaran logam mulia datar yang ditekuk menjadi bentuk kubah lengkung tiga dimensi. Geometri kubah melengkung ini memberikan kekakuan struktural tekuk untuk menahan tekanan vertikal saat menulis.
-
-1. **Celah Mata Pena (Slit)**:
-   - Celah mikro sehalus rambut yang membentang dari lubang pernapasan ke ujung nib memiliki geometri meruncing (tapering), di mana lebarnya menyempit hingga puluhan mikrometer di ujung paling depan.
-   - Menurut persamaan Young-Laplace ($P_c = \frac{2\gamma \cos\theta}{r}$), tekanan kapiler berbanding terbalik dengan jari-jari setara celah $r$. Semakin sempit celah, semakin kuat daya hisap kapilernya. Oleh karena itu, tinta ditarik kuat ke ujung celah tersempit (titik kontak antara logam dan serat kertas), memastikan tinta mengalir seketika saat nib menyentuh kertas.
-
-2. **Lubang Pernapasan (Breather Hole)**:
-   - Lubang perforasi berbentuk bundar, hati, atau lubang kunci di pangkal celah nib.
-   - **Meredam Konsentrasi Tegangan**: Saat tekanan menulis membuat kedua bilah nib (tines) meregang dan menutup secara dinamis, tegangan tarik terkonsentrasi di ujung celah. Lengkungan mulus lubang pernapasan mendispersikan puncak tegangan lokal ini, mencegah kelelahan logam yang dapat memicu retak mikro atau patah.
-   - **Ventilasi Pertukaran Udara**: Menyediakan antarmuka hambatan rendah agar gelembung udara luar dapat masuk dengan lancar ke saluran udara internal feed setelah tinta terdistribusi.
+Celah menghubungkan feed dengan ujung nib. Aliran bergantung pada geometri keduanya dan sifat tinta seperti tegangan permukaan, viskositas, dan pembasahan; persamaan kapiler saja tidak menetapkan pola universal menuju ujung. Lubang di pangkal celah biasa disebut breather hole, tetapi bentuk dan fungsinya bervariasi dan belum tentu menjadi satu-satunya jalur udara. [Studi mekanika fluida](https://www.sciencedirect.com/science/article/pii/S0021979720305877).
 
 ### 3.2 Struktur Sirip Berlapis Feed dan Penyangga Tekanan Udara
 
-Di bagian bawah dan samping feed terukir puluhan bilah tipis melintang yang menyerupai insang ikan (sirip pengumpul / collector fins). Ini bukanlah hiasan estetika semata, melainkan sebuah **"Kapasitor Mikro-Hidrolik (Penyangga Fluktuasi Fluida)"** yang sangat canggih.
-
-```
-[Aksi Penyangga Dinamis Sirip Feed Saat Terjadi Perubahan Tekanan dan Suhu]
-
-[Kondisi Normal Stabil]
-  - Tinta hanya mengalir melalui saluran kapiler utama sentral menuju nib; celah sirip terisi udara.
-           │
-           ▼
-[Peningkatan Suhu (Panas Tangan) atau Penurunan Tekanan (Kabin Pesawat/Ketinggian)]
-  - Udara di dalam tabung tinta memuai dengan cepat (Hukum Charles: V ∝ T; Hukum Boyle: V ∝ 1/P).
-  - Udara yang memuai menekan keluar, mendorong volume tinta berlebih ke arah depan!
-           │
-           ▼
-[Aktivasi Pertahanan Sirip]
-  - Sebelum tinta yang terdorong meluap dan menetes dari ujung nib,
-    celah mikroskopis di antara sirip langsung menyerap dan menguncinya berkat tegangan permukaan kapiler!
-           │
-           ▼
-[Penulisan Berlanjut atau Kondisi Lingkungan Kembali Normal]
-  - Tinta yang tersimpan di sela-sela sirip akan dikonsumsi terlebih dahulu oleh celah nib saat menulis,
-    sehingga sirip kembali kosong, kering, dan siap menyangga fluktuasi berikutnya.
-```
-
-Pada pena bulu kelas atas (seperti Montblanc vintage atau pesanan khusus Sailor), bahan **"Ebonit (Karet Keras Tervulkanisasi)"** tetap menjadi pilihan utama untuk feed. Ebonit memiliki kebasahan permukaan (sudut kontak cairan $	heta$ sangat rendah) yang jauh lebih unggul dibandingkan plastik sintetis modern, membentuk meniskus cairan stabil yang menjamin aliran tinta tidak pernah putus.
+Feed menggabungkan saluran tinta dan jalur udara kembali ke reservoir. Sirip atau alur pada sebagian desain dapat menampung tinta berlebih sementara, tetapi bentuk dan kapasitas berbeda dan tidak mencegah semua kebocoran. Ikuti petunjuk produsen saat suhu atau tekanan berubah. [Contoh paten sirip kolektor](https://patents.google.com/patent/US3532436A/en); [paten tentang kebocoran akibat tekanan](https://patents.google.com/patent/US3606556A). Ebonit adalah karet keras untuk sebagian feed; bahan saja tidak menentukan pembasahan atau aliran.
 
 ### 3.3 Mekanisme Slip & Seal Platinum
 

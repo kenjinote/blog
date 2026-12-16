@@ -100,44 +100,11 @@ Jedes einzelne Bauteil eines Füllfederhalters ist darauf ausgelegt, hoechste pr
 
 ### 3.1 Geometrie der Schreibfeder: Stroemungsdynamik von Federspalt und Atemloch
 
-Die Feder wird aus einem gewalzten Edelmetallblech gestanzt und in eine woelbende Bogenform gepresst. Dieses transversale und longitudinale Profil verleiht der duennen Metallfolie ihre erforderliche statische Biegesteifigkeit.
-
-1. **Der Federspalt (Slit)**:
-   - Der zentrale Kapillarschnitt reicht vom Atemloch bis zur vordersten Spitze und verjuengt sich kontinuierlich (Tapering) bis auf wenige Dutzend Mikrometer an der Spitze.
-   - Gemaess der Young-Laplace-Gleichung ($P_c = \frac{2\gamma \cos\theta}{r}$) steigt der Kapillardruck mit abnehmendem Spaltabstand exponentiell an. Die Tinte wird dadurch mit starker Saugkraft aus dem Leiter direkt an die auesserste Kontaktflaeche zum Papier befoerdert.
-
-2. **Das Atemloch (Breather Hole)**:
-   - Eine kreis-, herz- oder schluessellochfoermige Aussparung am Fusse des Federspalts.
-   - **Spannungsabbau**: Wenn sich die beiden Federschenkel unter dem Schreibdruck elastisch spreizen, treten an der Wurzel des Schlitzes enorme Zugspannungen auf. Der gerundete Rand des Lochs verteilt diese Kerbspannungen gleichmaessig und verhindert Materialermuedung und Rissbildung.
-   - **Pneumatische Belueftung**: Nach dem Tinteaustritt fuehrt das Loch der Kapillare frische Luft zu, um den Druckausgleich im Leiterkanal zu gewaehrleisten.
+Der Schlitz verbindet den Tintenleiter mit der Federspitze. Der Fluss hängt von der Geometrie beider Teile und von Tintenmerkmalen wie Oberflächenspannung, Viskosität und Benetzung ab; die Kapillardruckgleichung allein legt kein allgemeines Flussmuster zur Spitze fest. Die Öffnung am Schlitzansatz heißt meist Atemloch; Form und Funktion variieren, und sie ist nicht zwingend der einzige Luftweg. [Strömungsstudie](https://www.sciencedirect.com/science/article/pii/S0021979720305877).
 
 ### 3.2 Lamellenstruktur des Tintenleiters und Druckausgleich
 
-Die Unterseite und Flanken eines Tintenleiters tragen Dutzende quer verlaufender, haarfeiner Lamellen (Kammrillen / Ausgleichsrippen). Sie fungieren als **hydraulischer Kondensator (Pufferspeicher)**.
-
-```
-[Pufferwirkung der Tintenleiter-Lamellen bei Druck- und Temperaturschwankungen]
-
-[Gleichgewichtszustand]
-  - Tinte stroemt ausschliesslich im zentralen Kapillarkanal zur Feder. Die Rippen sind mit Luft gefuellt.
-           |
-           v
-[Erwaermung (Handwaerme) oder Druckabfall (Flugzeugkabine / Gebirge)]
-  - Die im Schafttank eingeschlossene Luft dehnt sich thermisch aus (Gesetz von Charles: V proportional zu T).
-  - Die expandierende Luft drueckt ueberschuessige Tinte mit hohem hydrostatischem Druck nach vorn!
-           |
-           v
-[Defensive Lamellenaufnahme]
-  - Bevor die Tinte von der Federspitze abtropfen kann, nehmen die winzigen Kapillarspalten
-    zwischen den Lamellen die fluessige Tinte vollstaendig auf und binden sie sicher!
-           |
-           v
-[Wiederaufnahme des Schreibens oder Temperaturabkuehlung]
-  - Beim Schreiben wird zunaechst die zwischen den Lamellen gepufferte Tinte verbraucht,
-    wodurch sich die Rippenzwischenraeume selbstreinigend wieder mit Luft fuellen.
-```
-
-Bei Spitzenfuellhaltern gilt **Ebonit (vulkanisierter Hartgummi)** bis heute als das Mass aller Dinge. Ebonit bietet eine natuerlich ueberragende Oberflaechenbenetzbarkeit (extrem kleiner Kontaktwinkel $\theta$) im Vergleich zu technischen Kunststoffen, wodurch der Tinte-Meniskus niemals abreisst.
+Ein Tintenleiter kombiniert Kanäle für Tinte mit Wegen für die Luftrückführung zum Reservoir. Lamellen oder Rillen können überschüssige Tinte vorübergehend aufnehmen; Form und Fassungsvermögen variieren, und nicht jedes Auslaufen wird verhindert. Beachten Sie die Herstellerhinweise bei Temperatur- und Druckänderungen. [Patentbeispiel für Sammellamellen](https://patents.google.com/patent/US3532436A/en); [Patent zu druckbedingtem Auslaufen](https://patents.google.com/patent/US3606556A). Ebonit ist ein Hartgummi für manche Tintenleiter; das Material allein bestimmt Benetzung oder Durchfluss nicht.
 
 ### 3.3 Platinum Pens Slip-&-Seal-Mechanismus
 

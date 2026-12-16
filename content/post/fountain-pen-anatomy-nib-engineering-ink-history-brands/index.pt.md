@@ -100,44 +100,11 @@ Todos os componentes de uma caneta-tinteiro sao concebidos para cumprir rigoroso
 
 ### 3.1 Geometria da pena: dinâmica dos fluidos da fenda e do respiro
 
-A pena e estampada a partir de uma chapa metalica delgada e conformada em uma curvatura em abobada. Essa configuracao arqueada confere rigidez estrutural a flexao sobre uma folha metalica de espessura microscopica.
-
-1. **A Fenda capilar (Slit)**:
-   - A incisao central longitudinal que se estende do orificio de respiro ate o vertice apresenta um afunilamento continuo (tapering), reduzindo-se a dezenas de micrômetros na ponta extrema.
-   - Conforme a equacao de Young-Laplace ($P_c = \frac{2\gamma \cos\theta}{r}$), a pressao capilar intensifica-se a medida que a distância diminui. A tinta e assim aspirada com forca em direcao ao ponto mais estreito da ponta, assegurando deposicao estavel no instante do contato com as fibras do papel.
-
-2. **O Respiro (Breather Hole)**:
-   - Orificio circular, acoracoado ou em fenda de fechadura na raiz da incisao capilar.
-   - **Alivio de concentracoes de tensao**: Quando a escrita afasta lateralmente os gavioes da pena, concentram-se tensoes de tracao criticas no fundo do corte. A curva suave do orificio distribui as forcas de cisalhamento, evitando microfraturas por fadiga mecânica.
-   - **Ventilacao neumatica**: Garante a entrada suave de bolhas de ar para o interior do canal do alimentador, restabelecendo a pressao hidrostatica.
+A fenda conecta o alimentador à ponta. O fluxo depende da geometria das duas peças e de propriedades da tinta como tensão superficial, viscosidade e molhabilidade; a equação capilar, sozinha, não estabelece um padrão universal em direção à ponta. A abertura na base costuma ser chamada de orifício respirador, mas sua forma e função variam e ela não é necessariamente a única via de ar. [Estudo de fluidos](https://www.sciencedirect.com/science/article/pii/S0021979720305877).
 
 ### 3.2 Estrutura lamelar do alimentador e amortecimento de pressao
 
-A parte inferior e as laterais do alimentador exibem dezenas de aletas transversais estreitas (brânquias coletoras). Essa estrutura funciona como um **condensador (amortecedor) hidraulico**.
-
-```
-[Acao amortecedora das aletas do alimentador sob variacoes termicas e barometricas]
-
-[Estado de equilibrio e repouso]
-  - A tinta desloca-se exclusivamente pelo canal central para a pena. As aletas contem ar.
-           |
-           v
-[Aumento termico (calor da mao) ou queda de pressao (altitude / cabine de aviao)]
-  - O ar aprisionado no barril expande-se termicamente (Lei de Charles: V e proporcional a T).
-  - A massa gasosa empurra com forca o excesso de tinta em direcao a saida!
-           |
-           v
-[Captura capilar defensiva]
-  - Antes que a tinta goteje para fora da pena,
-    os estreitos espacos capilares entre as aletas retêm o liquido de imediato!
-           |
-           v
-[Retomada da escrita ou retorno termico]
-  - Ao escrever, a tinta retida nas aletas e consumida prioritariamente,
-    liberando novamente os espacos para o ar.
-```
-
-Nas canetas de altissima linhagem, a **ebonite (borracha natural vulcanizada com enxofre)** permanece como a escolha indiscutivel. Apresenta uma molhabilidade de superficie (ângulo de contato liquido $\theta$ baixissimo) consideravelmente superior aos polimeros plasticos, impedindo a quebra do menisco de tinta.
+O alimentador combina canais de tinta com caminhos de retorno de ar ao reservatório. Aletas ou ranhuras podem reter temporariamente o excesso em alguns projetos, mas forma e capacidade variam e elas não evitam todo vazamento. Siga as instruções do fabricante diante de mudanças de temperatura ou pressão. [Patente de aletas coletoras](https://patents.google.com/patent/US3532436A/en); [patente sobre vazamento por pressão](https://patents.google.com/patent/US3606556A). A ebonite é uma borracha dura usada em alguns alimentadores; o material sozinho não determina molhabilidade ou fluxo.
 
 ### 3.3 O mecanismo Slip & Seal da Platinum
 

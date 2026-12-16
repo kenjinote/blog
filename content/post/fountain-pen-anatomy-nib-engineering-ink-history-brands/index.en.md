@@ -100,44 +100,11 @@ Every individual component of a fountain pen is engineered to satisfy strict mec
 
 ### 3.1 Nib Geometry: Fluid Dynamics of the Slit and Breather Hole
 
-The nib is stamped from a flat sheet of precious metal alloy and shaped into a three-dimensional arch. This longitudinal and transverse curvature imparts structural bending stiffness to an otherwise pliable metal foil.
-
-1. **The Slit**:
-   - The central capillary incision running from the breather hole to the tip features a forward taper, narrowing down to tens of micrometers at the very apex.
-   - Capillary pressure is inversely proportional to gap width according to the Young-Laplace equation ($P_c = \frac{2\gamma \cos\theta}{r}$). Ink within the feed is drawn forward toward the narrowest point at the tip, ensuring instant ink delivery upon contact with paper fibers.
-
-2. **The Breather Hole**:
-   - A circular, heart-shaped, or keyhole perforation positioned at the base of the slit.
-   - **Stress Concentration Relief**: When writing pressure forces the twin tines to flex and separate laterally, high tensile stresses concentrate at the slit termination. The curved periphery of the breather hole disperses localized stress, preventing metal fatigue and catastrophic crack propagation.
-   - **Pneumatic Porting**: Following ink discharge, the aperture admits external air bubbles smoothly into the feed's collector channels to maintain pressure equilibrium.
+The slit connects the feed to the nib tip. Flow depends on the geometry of both parts and ink properties such as surface tension, viscosity, and wetting; the capillary-pressure equation alone does not establish a universal flow pattern toward the tip. The opening at the slit root is commonly called a breather hole, but its shape and role vary and it is not necessarily the only air path. [Fluid-mechanics study](https://www.sciencedirect.com/science/article/pii/S0021979720305877).
 
 ### 3.2 Feed Multilayer Fin Architecture and Pressure Buffering
 
-The underside and flanks of a feed are cut into dozens of thin, transverse lamellae (collector fins) resembling fish gills. These fins constitute a **micro-hydraulic capacitor (buffer)**.
-
-```
-[Dynamic Buffering Action of Feed Fins Under Thermal and Pressure Fluctuations]
-
-[Equilibrium State]
-  - Ink flows exclusively along the central capillary groove to the nib. Collector fins remain filled with air.
-           |
-           v
-[Thermal Expansion (Body Heat) or Pressure Drop (Aviation / Mountain Elevation)]
-  - Air inside the barrel reservoir expands rapidly (Charles's Law: V is proportional to T; Boyle's Law: V is inversely proportional to P).
-  - Expanding air exerts forward hydrostatic pressure, pushing excess ink toward the nib!
-           |
-           v
-[Fins Defensive Deployment]
-  - Before excess ink can overflow and form a droplet at the nib tip,
-    the ultra-narrow gaps between collector fins capture and retain it via capillary force!
-           |
-           v
-[Writing Resumes or Ambient Conditions Normalize]
-  - Ink held between fins is consumed preferentially by the nib slit during writing,
-    venting the fins back to their dry, air-charged state.
-```
-
-In supreme pens, natural **ebonite (hard vulcanized rubber)** remains the connoisseur's benchmark. Ebonite offers superior surface wettability (a very low liquid contact angle $\theta$) compared to modern synthetic polymers, establishing an uninterrupted meniscus that never starves.
+A feed combines ink-delivery channels with paths for air returning to the reservoir. Some designs use fins or grooves to hold surplus ink temporarily, but their shape and capacity vary, and they cannot prevent every leak. Follow the maker's instructions for temperature or pressure changes. [Fin-collector patent example](https://patents.google.com/patent/US3532436A/en); [patent discussing pressure-related leakage](https://patents.google.com/patent/US3606556A). Ebonite is a hard rubber used in some feeds; material alone does not determine wetting or flow performance.
 
 ### 3.3 Platinum Pen’s Slip & Seal mechanism
 

@@ -100,44 +100,11 @@ Cada pieza constitutiva de una estilografica esta disenada para cumplir rigurosa
 
 ### 3.1 Geometria del plumin: dinamica de fluidos de la hendidura y el respiradero
 
-El plumin se estampa a partir de una lamina metalica plana y se comba formando una estructura abovedada. Esta curvatura confiere rigidez estructural a la flexion sobre una chapa de espesor microscopico.
-
-1. **La Hendidura capilar (Slit)**:
-   - El corte longitudinal central que parte del orificio de respiracion hacia el extremo presenta un perfil ahusado progresivo (tapering), cerrandose hasta unas pocas decenas de micras en el vertice.
-   - De acuerdo con la ecuacion de Young-Laplace ($P_c = \frac{2\gamma \cos\theta}{r}$), la presion capilar aumenta a medida que la separacion disminuye. La tinta se ve fuertemente impulsada hacia la zona mas angosta de la punta, garantizando un flujo constante e inmediato en cuanto roza el papel.
-
-2. **El Orificio de respiracion (Breather Hole)**:
-   - Abertura redonda, acorazonada o de cerradura tallada al comienzo de la hendidura.
-   - **Alivio de tensiones mecanicas**: Cuando la presion de la mano hace oscilar y separar lateralmente los dos gavilanes, se generan tensiones de traccion criticas en la base del corte. La forma redondeada del orificio redistribuye las lineas de esfuerzo cortante, impidiendo grietas por fatiga metalica.
-   - **Ventilacion neumatica**: Facilita la entrada ordenada de burbujas de aire al canal del alimentador para equilibrar las presiones tras la salida del liquido.
+La ranura conecta el alimentador con la punta. El flujo depende de la geometría de ambas piezas y de propiedades de la tinta como tensión superficial, viscosidad y humectación; la ecuación capilar por sí sola no determina un patrón universal hacia la punta. La abertura en la base suele llamarse respiradero; su forma y función varían y no es necesariamente la única vía de aire. [Estudio de fluidos](https://www.sciencedirect.com/science/article/pii/S0021979720305877).
 
 ### 3.2 Estructura laminar del alimentador y amortiguacion de presion
 
-La cara inferior y los laterales del alimentador incorporan decenas de ranuras laminares transversales (aletas colectoras). Este conjunto actua como un **condensador (amortiguador) hidraulico**.
-
-```
-[Accion amortiguadora de las aletas del alimentador ante cambios termicos y de presion]
-
-[Estado de reposo y equilibrio]
-  - La tinta circula con exclusividad por el canal central hacia el plumin. Las aletas contienen aire.
-           |
-           v
-[Aumento de temperatura (calor de la mano) o caida de presion (altitud / cabina aerea)]
-  - El aire encerrado en el barril se dilata termicamente (Ley de Charles: V es proporcional a T).
-  - La masa de aire en expansion empuja con fuerza el exceso de tinta hacia el exterior!
-           |
-           v
-[Captura capilar defensiva]
-  - Antes de que la tinta pueda desbordar la punta del plumin y gotear,
-    los estrechos intersticios capilares entre las aletas la retienen de inmediato!
-           |
-           v
-[Reanudacion de la escritura o normalizacion ambiental]
-  - Al escribir, la tinta acumulada entre las aletas se consume en primer termino,
-    vaciando los compartimentos y devolviendo el aire a las ranuras.
-```
-
-En las estilograficas de la mas alta estirpe, la **ebonita (caucho natural vulcanizado con azufre)** continua siendo el material de referencia insuperable. Ofrece una mojabilidad de superficie (angulo de contacto superficial $\theta$ sumamente bajo) muy superior a la de los polimeros sinteticos, evitando rupturas del menisco hidraulico.
+El alimentador combina canales de tinta y vías de retorno de aire al depósito. En algunos diseños, aletas o ranuras retienen temporalmente el exceso, pero su forma y capacidad varían y no evitan todas las fugas. Siga las instrucciones del fabricante ante cambios de temperatura o presión. [Patente sobre aletas colectoras](https://patents.google.com/patent/US3532436A/en); [patente sobre fugas por presión](https://patents.google.com/patent/US3606556A). La ebonita es una goma dura usada en algunos alimentadores; el material por sí solo no determina humectación ni flujo.
 
 ### 3.3 El mecanismo Slip & Seal de Platinum
 

@@ -100,44 +100,11 @@ Chaque composant d'un stylo-plume est usine pour satisfaire des contraintes phys
 
 ### 3.1 Geometrie de la plume : mecanique des fluides de la fente et de l'event
 
-La plume est decoupée dans une feuille d'alliage precieux puis emboutie selon un arc tridimensionnel. Cette cambrure transversale et longitudinale procure une resistance structurelle a la flexion sur une mince feuille metallique.
-
-1. **La Fente capillaire (Slit)** :
-   - Cette incision centrale court de l'event jusqu'a la pointe selon un profil convergente (tapering), atteignant quelques dizaines de micromètres a son apex.
-   - Selon l'equation de Young-Laplace ($P_c = \frac{2\gamma \cos\theta}{r}$), la pression capillaire croît a mesure que l'interstice diminue. L'encre est ainsi aspiree vigoureusement vers la pointe effilee, garantissant un depot immediat au contact des fibres cellulosiques.
-
-2. **L'Event respiratoire (Breather Hole)** :
-   - Perforation circulaire, en cœur ou en trou de serrure disposee a la racine de la fente.
-   - **Dissipation des contraintes** : Lorsque l'appui scripteur ecarte elastiquement les deux becs, de severes contraintes de traction se concentrent au fond de la fente. La peripherie adoucie de l'orifice repartit ces tensions et empeche la rupture par fatigue du metal.
-   - **Pneumatique** : Permet l'admission fluide des bulles d'air indispensables au renouvellement barometrique interne.
+La fente relie le conduit à la pointe. Le débit dépend de la géométrie des deux pièces et de propriétés de l’encre comme la tension superficielle, la viscosité et le mouillage ; l’équation capillaire seule ne définit pas un flux universel vers la pointe. L’ouverture à la base est généralement appelée trou d’évent ; sa forme et son rôle varient et elle n’est pas forcément l’unique passage d’air. [Étude de mécanique des fluides](https://www.sciencedirect.com/science/article/pii/S0021979720305877).
 
 ### 3.2 Structure lamellaire du conduit et tampon barometrique
 
-La face inferieure et les flancs du conduit portent une multitude de lamelles transversales (ailettes ou chicanes collectrices). Ces fentes forment un **condensateur (tampon) hydraulique**.
-
-```
-[Role de compensation des ailettes sous variations thermiques et barometriques]
-
-[Regime nominal de repos]
-  - L'encre chemine exclusivement dans la saignee centrale vers la plume. Les ailettes sont emplies d'air.
-           |
-           v
-[Echauffement thermique (main) ou chute de pression (avion / haute altitude)]
-  - L'air emprisonne dans le reservoir subit une expansion gazeuse (Loi de Charles : V proportionnel a T).
-  - Cette dilatation repousse violemment l'encre superflue vers l'avant !
-           |
-           v
-[Rétention capillaire de sauvegarde]
-  - Avant que l'encre ne perle hors de la plume, les interstices capillaires etroits
-    des lamelles la capturent instantanement et la retiennent par capillarite !
-           |
-           v
-[Reprise de l'ecriture ou retour a la normale]
-  - L'encre stockee dans les ailettes est drainee prioritairement vers la fente d'ecriture,
-    restaurant le volume d'air initial des lamelles.
-```
-
-Dans les plumes de haute lignee, l'**ebonite (caoutchouc vulcanise au soufre)** demeure le materiau de predilection. Sa mouillabilite de surface (angle de contact liquide $\theta$ extrêmement faible) surclasse les plastiques moules modernes, prevenant toute rupture du menisque capillaire.
+Le conduit associe des canaux d’encre et des voies de retour d’air vers le réservoir. Des ailettes ou rainures peuvent retenir temporairement l’excédent, mais leur forme et capacité varient et elles n’empêchent pas toute fuite. Suivez les consignes du fabricant en cas de changement de température ou de pression. [Brevet sur les ailettes](https://patents.google.com/patent/US3532436A/en) ; [brevet sur les fuites liées à la pression](https://patents.google.com/patent/US3606556A). L’ébonite est un caoutchouc dur utilisé pour certains conduits ; le matériau seul ne détermine ni mouillage ni débit.
 
 ### 3.3 Le mécanisme Slip & Seal de Platinum
 
