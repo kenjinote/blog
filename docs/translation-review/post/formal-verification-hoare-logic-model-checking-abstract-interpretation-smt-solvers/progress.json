@@ -896,6 +896,20 @@
       "checked": "2026-12-16",
       "scope": "Distinction between octagon abstract domain and convex-polyhedra abstract domain",
       "finding": "The primary sources name the separate abstract domain “polyhedra” and “convex polyhedra”; it is not restricted to bounded polytopes."
+    },
+    {
+      "date": "2026-12-16",
+      "scope": "Previously unrecorded citations: Z3 TACAS bibliography; Project Everest TLS 1.3 record layer; Rocq official identity/description; Cedar Dafny model and Rust differential tests; AWS cloud-scale authorization engine/AuthV2; Miné interval multiplication",
+      "sources": [
+        "https://doi.org/10.1007/978-3-540-78800-3_24",
+        "https://project-everest.github.io/record/",
+        "https://rocq-prover.org/",
+        "https://www.amazon.science/blog/how-we-built-cedar-with-automated-reasoning-and-differential-testing",
+        "https://www.amazon.science/publications/formally-verified-cloud-scale-authorization",
+        "https://www.di.ens.fr/~rival/semverif-2014/sem-10-ia.pdf"
+      ],
+      "finding": "Opened each official or publisher source and compared it with the cited article statements. Springer confirms de Moura and Bjørner, TACAS 2008, LNCS 4963, pages 337–340, and the stated solver context. Project Everest page scopes the verified work to the TLS 1.3 record-layer fragment. Rocq identifies the prover and its former Coq name; kernel-specific claims are supported by the separately cited CIC reference, not this homepage alone. Amazon Science confirms Cedar is modeled and proved in Dafny and its Rust production implementation is checked against the model with differential random testing; its cloud-scale authorization paper confirms a new AWS authorization engine implemented in Dafny and compiled to Java, with differential and shadow testing. Miné’s lecture notes explicitly state 0×(+∞)=0×(−∞)=0. No source-supported correction was needed in the checked passages.",
+      "limits": "Citation and claim-level check of these six links, not a full review of all language editions or all nearby material; reachability and link fragments or rendered navigation are tracked separately."
     }
   ],
   "limitations": [
