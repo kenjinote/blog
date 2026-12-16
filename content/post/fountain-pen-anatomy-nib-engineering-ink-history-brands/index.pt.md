@@ -315,16 +315,13 @@ No ultimo seculo, um rol seleto de marcas imortalizou-se atraves de seu rigor co
 
 ### 7.1 As tres grandes marcas globais: prestigio absoluto
 
-1. **Montblanc -- "Meisterstuck 149"**:
-   - Apresentada em 1924, a colecao "Meisterstuck" ("Obra-Prima") figura no topo da alta escrita. O modelo "149" marcou presenca na ratificacao de concordatas internacionais e tratados de soberania historicos.
-   - A estrela branca de seis pontas representa os cumes nevados do Mont Blanc, e o algarismo "4810" gravado na pena indica sua altitude em metros. Seu chassi de resina preciosa e a monumental pena bicolor de ouro 18K asseguram uma imponência inigualavel.
+1. **Montblanc — Meisterstück 149**: A linha Meisterstück surgiu em 1924, e o modelo 149 foi incluído em 1952. A estrela branca é o emblema da marca e representa o cume nevado do Mont Blanc; “4810” refere-se à altura da montanha na descrição da marca. O 149 é a maior caneta-tinteiro da coleção Meisterstück atual. [História e coleção da Montblanc](https://www.montblanc.com/en-us/discover/edit/meisterstuck-100-years.html).
 
-2. **Pelikan -- "Souveran M800"**:
-   - "Souveran" exprime a nocao de autoridade soberana. As tradicionais listras verdes derivam de lâminas torneadas de acetato de celulose de algodao.
-   - O modelo M800 abriga componentes de latao usinado em seu mecanismo de embolo, balanceando perfeitamente o centro de gravidade posterior. Conjugado a uma pena precisa de ouro 18K, e reverenciado por literatos e mestres da caligrafia como o auge da praticidade cotidiana.
+2. **Pelikan — Souverän M800**: Em 1929, a Pelikan lançou sua primeira caneta-tinteiro com sistema patenteado de enchimento por pistão. A M800 é um de seus modelos com pistão, e o corpo listrado usa material celulósico à base de algodão. Os materiais e a janela indicadora de tinta podem variar conforme o período de produção. [Catálogo de instrumentos de escrita Pelikan](https://www.pelikan.com/images/assets/catalogs/fine-writing-instruments-current-catalog-en.pdf).
 
-3. **Parker -- "Duofold"**:
-   - Adotada por Sir Arthur Conan Doyle para escrever as historias de Sherlock Holmes e empunhada pelo general Douglas MacArthur na assinatura da rendicao do Japao em 1945. Esculpida em blocos de acrilico solido e armada com a pena 18K do As de Espadas, representa a elegancia e a sobriedade anglo-saxônica.
+3. **Parker — Duofold**: Lançada em 1921, a Duofold ficou conhecida pela versão “Big Red”, em tom laranja-avermelhado vivo. Segundo a história da Parker, Douglas MacArthur usou a Duofold de sua esposa para assinar a rendição japonesa em 1945. Materiais e penas variam entre gerações. [História da Parker](https://www.parkerpen.co.uk/parker-history.html).
+
+---
 
 ### 7.2 Os tres grandes fabricantes japoneses e sua virtuosidade artesanal
 

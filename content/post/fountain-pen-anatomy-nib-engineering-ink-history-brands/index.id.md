@@ -320,16 +320,13 @@ Perjalanan sejarah selama satu abad telah melahirkan rumah-rumah produksi pena l
 
 ### 7.1 Tiga Merek Utama Pena Bulu Dunia: Prestise Tertinggi
 
-1. **Montblanc ―― "Meisterstück 149"**:
-   - Lahir pada tahun 1924 dengan nama "Meisterstück" (Mahakarya), model puncaknya "149" menjadi saksi penandatanganan perjanjian perdamaian dan dokumen kenegaraan penting oleh para pemimpin dunia.
-   - Pucuk tutupnya dihiasi bintang putih bersudut enam (White Star) yang melambangkan puncak salju abadi Mont Blanc, sementara ukiran "4810" pada mata pena merepresentasikan ketinggian gunung tersebut dalam meter. Bodinya yang terbuat dari resin mulia hitam pekat dipadukan dengan nib emas 18K dua warna berukuran masif menghadirkan wibawa yang tak tertandingi.
+1. **Montblanc — Meisterstück 149**: Seri Meisterstück diperkenalkan pada 1924 dan model 149 menyusul pada 1952. Bintang putih adalah lambang merek yang mewakili puncak Mont Blanc yang tertutup salju; angka “4810” merujuk pada ketinggian gunung menurut keterangan merek. 149 merupakan pena fountain terbesar dalam koleksi Meisterstück saat ini. [Sejarah dan koleksi Montblanc](https://www.montblanc.com/en-us/discover/edit/meisterstuck-100-years.html).
 
-2. **Pelikan ―― "Souverän M800"**:
-   - Berarti "Penguasa Berdaulat" dalam bahasa Jerman. Laras bergaris hijaunya yang ikonik dibuat dari lembaran selulosa asetat kapas alami yang dilaminasi dan dibubut presisi menjadi silinder mulus tanpa sambungan.
-   - Model "M800" menggunakan komponen kuningan padat pada mekanisme piston internalnya, menghasilkan distribusi bobot belakang yang seimbang dan mantap. Dipadukan dengan nib emas 18K berpegas responsif, pena ini dipuji oleh para penulis profesional sebagai "puncak pena tulis praktis".
+2. **Pelikan — Souverän M800**: Pada 1929 Pelikan memperkenalkan pena fountain pertamanya dengan sistem pengisian piston berpaten. M800 adalah salah satu model piston Pelikan; barrel bergarisnya menggunakan bahan selulosa berbasis kapas. Bahan dan jendela indikator tinta dapat berbeda menurut periode produksi. [Katalog alat tulis Pelikan](https://www.pelikan.com/images/assets/catalogs/fine-writing-instruments-current-catalog-en.pdf).
 
-3. **Parker ―― "Duofold"**:
-   - Digunakan oleh Sir Arthur Conan Doyle untuk menulis kisah petualangan Sherlock Holmes, dan oleh Jenderal Douglas MacArthur saat menandatangani dokumen kapitulasi Perang Dunia II pada tahun 1945. Dibubut dari balok akrilik padat dan dipersenjatai dengan nib emas 18K berlogo "Ace", Duofold memancarkan ketegasan, fungsionalitas, dan keanggunan khas tradisi Anglo-Saxon.
+3. **Parker — Duofold**: Diluncurkan pada 1921, Duofold dikenal lewat varian “Big Red” berwarna jingga-merah cerah. Menurut sejarah Parker, Douglas MacArthur menggunakan Duofold milik istrinya untuk menandatangani penyerahan Jepang pada 1945. Bahan dan spesifikasi nib berbeda antar generasi. [Sejarah Parker](https://www.parkerpen.co.uk/parker-history.html).
+
+---
 
 ### 7.2 Tiga Raksasa Jepang dan Keterampilan Kriya Luar Biasa
 

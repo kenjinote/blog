@@ -29,16 +29,17 @@
     "Rechecked numbered heading sequences and fenced code block balance after the corrections: all 13 editions have the same 28 numbered headings and 20 balanced fence delimiters.",
     "Reviewed the paper section against SAKAE Technical Paper and Tsubame Note product information. Removed unsupported claims that paper prevents bleed-through/feathering entirely and that modern Foolscap products share one historical specification; qualified paper performance by paper version, ink, and pen, and added localized maker references in all 13 editions.",
     "Checked the Sailor, Pilot, and Platinum history and product claims in subsection 7.2 against company sources. Replaced claims about gold allergy risk and unsupported promotional guarantees with bounded descriptions, distinguished the 1963 rotary Capless from the 1964 knock model, and added localized primary-source links in all editions.",
-    "Checked the Parker Lucky Curve and Pelikan/Kovacs history against manufacturer sources. Removed absolute leak-proof language and narrowed the 1929 claim to Pelikan’s first pen using Kovacs’s patented differential-piston system, without claiming the first piston mechanism overall. Added localized citations in all 13 editions."
+    "Checked the Parker Lucky Curve and Pelikan/Kovacs history against manufacturer sources. Removed absolute leak-proof language and narrowed the 1929 claim to Pelikan’s first pen using Kovacs’s patented differential-piston system, without claiming the first piston mechanism overall. Added localized citations in all 13 editions.",
+    "Fact-checked the Montblanc Meisterstück, Pelikan Souverän, and Parker Duofold profile against company sources. Corrected the 149 launch date distinction, limited material and feature claims by model generation, and sourced the MacArthur Duofold story to Parker. Added localized manufacturer citations in all 13 editions."
   ],
   "checks": {
     "meaning": {
       "status": "partial",
-      "note": "Corrected high-impact claims across all editions and fact-checked the reviewed history, nib, Pilot, ink, paper, and care sections. Full sentence-level comparison of the entire article remains pending."
+      "note": "Corrected and sourced high-impact claims in the reviewed invention history, flagship brand profiles, nib construction, Pilot model, ink, paper, and care sections. Full sentence-level comparison of the entire article remains pending."
     },
     "terminology": {
       "status": "partial",
-      "note": "Normalized key terms for nib construction, filling, ink chemistry, paper, and the Sailor/Pilot/Platinum product histories. Full terminology comparison remains pending."
+      "note": "Normalized key terminology in the reviewed engineering, brand-history, ink, paper, and product sections. Full terminology comparison remains pending."
     },
     "mathematics": {
       "status": "partial",
@@ -50,7 +51,7 @@
     },
     "links": {
       "status": "partial",
-      "note": "Primary and conservation citations are present across all editions for the sections reviewed so far. Remaining brand/history claims and full link parity still need review."
+      "note": "Localized manufacturer and conservation citations now cover all currently reviewed sections. Remaining deep-dive brand/material claims and full article link parity still need review."
     }
   },
   "findings": [
@@ -67,11 +68,11 @@
   ],
   "limitations": [
     "This is a partial claim correction, not a completed translation review. No translation has been marked reviewed in the ledger.",
-    "Meaning and wording have not yet been compared sentence by sentence across the full 13 editions. Remaining global-brand profiles, material history, formulas, tables, links, and localization still need review.",
+    "Meaning and wording have not yet been compared sentence by sentence across the full 13 editions. The deep-dive brand profiles, nib-doctor procedures, traditional craft claims, materials, formulas, tables, and remaining links still need review.",
     "The material is AI-generated or AI-edited and still requires native-language editorial review.",
     "Thai edition is absent and was not reviewed."
   ],
-  "nextAction": "Proceed through the remaining global-brand and materials sections, verify each specific claim, and compare all remaining prose and technical blocks across the 13 editions before recording any edition as fully reviewed.",
+  "nextAction": "Continue with subsections 7.3–7.4 and then audit the article section by section, comparing the full Japanese source and all 12 translations before creating edition-level review evidence.",
   "renderedBuildCheck": {
     "date": "2026-12-17",
     "build": "Earlier structural milestone: Hugo article-slice build exit 0 with 13 pages. Current static checks pass for matching numbered headings, balanced fenced blocks, and new source links; current edits have not yet had a rendered build.",

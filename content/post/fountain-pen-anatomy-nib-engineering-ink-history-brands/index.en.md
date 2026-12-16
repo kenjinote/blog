@@ -321,16 +321,13 @@ Over the past century, a handful of manufacturers have achieved legendary statur
 
 ### 7.1 The Big Three Global Fountain Pen Brands: Supreme Prestige
 
-1. **Montblanc -- "Meisterstuck 149"**:
-   - Debuting in 1924, the "Meisterstuck" ("Masterpiece") stands at the absolute pinnacle of luxury writing. The flagship "149" has graced the signing ceremonies of watershed international treaties and armistices.
-   - The cap peak bears the snow-white six-pointed star symbolizing the glacial summit of Mont Blanc, while the nib face is engraved with "4810" (the mountain's summit height in meters). Its substantial black precious resin chassis and monumental 18K bi-color gold nib deliver an authoritative, stately writing cadence.
+1. **Montblanc — Meisterstück 149**: The Meisterstück line debuted in 1924; the 149 joined it in 1952. The white star is the brand’s emblem representing the snow-covered summit of Mont Blanc, and “4810” refers to the mountain’s height in the brand’s description. The 149 is the largest fountain pen in the current Meisterstück collection. [Montblanc history and collection](https://www.montblanc.com/en-us/discover/edit/meisterstuck-100-years.html).
 
-2. **Pelikan -- "Souveran M800"**:
-   - Meaning "Sovereign" in German, the Souveran features a green-striped barrel formed by laminating and curing sheets of cotton-derived cellulose acetate into seamless cylinders.
-   - The M800 houses precision-machined solid brass components inside its differential piston mechanism, creating an ideal rear balance and steady heft. Paired with a responsive 18K gold nib, it is widely revered by authors and professionals as the ultimate daily writing instrument.
+2. **Pelikan — Souverän M800**: Pelikan introduced its first fountain pen with a patented piston-filling system in 1929. The M800 is one of its piston-filling models; its striped barrel uses a cotton-based cellulose material. Materials and ink-viewing features can vary by production period. [Pelikan fine-writing catalog](https://www.pelikan.com/images/assets/catalogs/fine-writing-instruments-current-catalog-en.pdf).
 
-3. **Parker -- "Duofold"**:
-   - Chosen by Sir Arthur Conan Doyle to pen the adventures of Sherlock Holmes and by General Douglas MacArthur to sign the formal Japanese Instrument of Surrender in 1945. Machined from solid acrylic billets and fitted with an 18K gold Ace nib, it represents Anglo-Saxon engineering clarity and executive grace.
+3. **Parker — Duofold**: Introduced in 1921, the Duofold became known for its bright orange-red “Big Red” version. Parker’s history records that Douglas MacArthur used his wife’s Duofold to sign the Japanese surrender in 1945. Materials and nib specifications vary across generations. [Parker history](https://www.parkerpen.co.uk/parker-history.html).
+
+---
 
 ### 7.2 The Big Three Japanese Manufacturers and Their Virtuosity
 

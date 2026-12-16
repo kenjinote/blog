@@ -315,16 +315,13 @@ Au fil des decennies, certaines fabriques ont conquis une reputation mythique pa
 
 ### 7.1 Les trois grands geants mondiaux : prestige absolu
 
-1. **Montblanc -- "Meisterstuck 149"** :
-   - Lance en 1924, le "Meisterstuck" ("Chef-d'œuvre") campe sur le trone imperial de la belle ecriture. Le 149 a scelle les grands traites diplomatiques mondiaux.
-   - L'etoile blanche a six branches evoque le glacier sommitale du mont Blanc, tandis que le nombre "4810" grave sur la plume rapelle son altitude en mètres. Son corps en resine precieuse noire et sa gigantesque plume bicolore en or 18 carats procurent une presence ecrasante.
+1. **Montblanc — Meisterstück 149** : la gamme Meisterstück a été lancée en 1924 et le modèle 149 l’a rejointe en 1952. L’étoile blanche est l’emblème de la marque et représente le sommet enneigé du mont Blanc ; le nombre « 4810 » renvoie à l’altitude selon la description de la marque. Le 149 est le plus grand stylo-plume de la collection Meisterstück actuelle. [Histoire et collection Montblanc](https://www.montblanc.com/en-us/discover/edit/meisterstuck-100-years.html).
 
-2. **Pelikan -- "Souveran M800"** :
-   - "Souveran" traduit l'idee de souverainete absolue. Les rayures vertes sont obtenues par le découpage et le roulage d'ébauches d'acetate de cellulose a base de coton.
-   - Le M800 intègre des composants en laiton massif dans sa mecanique de piston, garantissant un centre de gravite arriere parfait. Associe a une plume 18K d'une precision sans faille, il incarne pour les ecrivains l'outil de redaction quotidien par excellence.
+2. **Pelikan — Souverän M800** : en 1929, Pelikan a lancé son premier stylo-plume doté d’un système à piston breveté. Le M800 est l’un de ses modèles à piston et son corps rayé utilise une matière cellulosique à base de coton. Les matériaux et la fenêtre de niveau d’encre peuvent varier selon la période de production. [Catalogue Pelikan d’instruments d’écriture](https://www.pelikan.com/images/assets/catalogs/fine-writing-instruments-current-catalog-en.pdf).
 
-3. **Parker -- "Duofold"** :
-   - Adopte par Sir Arthur Conan Doyle pour rediger les aventures de Sherlock Holmes et choisi par le general MacArthur pour la capitulation du Japon en 1945. Usine dans des blocs acryliques massifs et coiffe d'une plume 18K au motif d'as, il resume l'efficience et l'elegance anglo-saxonne.
+3. **Parker — Duofold** : lancé en 1921, le Duofold est notamment connu pour la version « Big Red » orange-rouge vif. Selon l’histoire de Parker, Douglas MacArthur a utilisé le Duofold de son épouse pour signer la capitulation japonaise en 1945. Les matériaux et les plumes diffèrent selon les générations. [Histoire de Parker](https://www.parkerpen.co.uk/parker-history.html).
+
+---
 
 ### 7.2 Les trois grands constructeurs japonais et leur virtuosite artisanale
 

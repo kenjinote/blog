@@ -315,16 +315,13 @@ En el ultimo siglo, unas pocas firmas han alcanzado la inmortalidad gracias a su
 
 ### 7.1 Las tres grandes casas mundiales: maximo prestigio
 
-1. **Montblanc -- "Meisterstuck 149"**:
-   - Nacida en 1924, la saga "Meisterstuck" ("Obra Maestra") corona la cima de la alta escritura. El icono "149" ha refrendado los tratados de paz y acuerdos de estado mas memorables de la historia contemporanea.
-   - La estrella blanca de seis puntas emula el manto nevado del Mont Blanc, y la cifra "4810" grabada en el plumin alude a su altitud en metros. Su contundente barril de resina preciosa negra y su colosal plumin de oro bicolor de 18K confieren una presencia imponente.
+1. **Montblanc — Meisterstück 149**: La línea Meisterstück apareció en 1924 y el modelo 149 se incorporó en 1952. La estrella blanca es el emblema de la marca y representa la cumbre nevada del Mont Blanc; el número «4810» alude a la altura de la montaña según la descripción de la marca. El 149 es la estilográfica más grande de la colección Meisterstück actual. [Historia y colección de Montblanc](https://www.montblanc.com/en-us/discover/edit/meisterstuck-100-years.html).
 
-2. **Pelikan -- "Souveran M800"**:
-   - "Souveran" simboliza soberania inquebrantable. Sus reconocibles franjas verdes nacen del laminado y torsionado de planchas de acetato de celulosa de algodon.
-   - El M800 equipa piezas de laton macizo en su mecanismo interno de embolo, lo que otorga un contrapeso trasero inmejorable. Su plumin de 18K, equilibrado y exacto, lo convierte para literatos y profesionales en la referencia maxima de uso cotidiano.
+2. **Pelikan — Souverän M800**: En 1929 Pelikan presentó su primer modelo propio con un sistema de llenado por pistón patentado. El M800 es uno de sus modelos de pistón y su cuerpo rayado usa un material celulósico derivado del algodón. Los materiales y la ventana de nivel de tinta pueden variar según el periodo de fabricación. [Catálogo de escritura fina de Pelikan](https://www.pelikan.com/images/assets/catalogs/fine-writing-instruments-current-catalog-en.pdf).
 
-3. **Parker -- "Duofold"**:
-   - Instrumento con el que Sir Arthur Conan Doyle dio vida a Sherlock Holmes y con el que el general Douglas MacArthur rubrico la capitulacion de Japon en 1945. Torneado en bloques macizos de resina acrilica y provisto del plumin Ace de 18 quilates, encarna la sobriedad funcional anglosajona.
+3. **Parker — Duofold**: Lanzado en 1921, el Duofold se hizo conocido por la versión «Big Red» de color rojo anaranjado intenso. La historia de Parker indica que Douglas MacArthur utilizó el Duofold de su esposa para firmar la rendición japonesa en 1945. Los materiales y plumines varían entre generaciones. [Historia de Parker](https://www.parkerpen.co.uk/parker-history.html).
+
+---
 
 ### 7.2 Los tres grandes fabricantes japoneses y su virtuosismo artesanal
 

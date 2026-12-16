@@ -315,16 +315,13 @@ Im letzten Jahrhundert haben sich einige Haeuser durch kompromisslose Fertigungs
 
 ### 7.1 Die drei grossen Weltmarken: Hoechstes Prestige
 
-1. **Montblanc -- "Meisterstueck 149"**:
-   - Seit 1924 das Synonym fuer luxurioese Schreibkultur. Das Flaggschiff "149" besiegelte Friedensvertraege und historische Staatsabkommen.
-   - Der sechseckige weisse Stern symbolisiert die schneebedeckte Kuppe des Mont Blanc, die Ziffer "4810" dessen Hoehe in Metern. Der maechtige Edelharzkorpus und die monumentale Bicolor-Goldfeder verleihen dem Schriftzug wuerdevolle Erhabenheit.
+1. **Montblanc — Meisterstück 149**: Die Meisterstück-Reihe kam 1924 auf den Markt; das Modell 149 folgte 1952. Der weiße Stern ist das Markenzeichen und steht laut Unternehmen für den schneebedeckten Gipfel des Mont Blanc. „4810“ bezieht sich in der Markenbeschreibung auf die Höhe des Berges. Der 149 ist der größte Füllhalter der heutigen Meisterstück-Kollektion. [Geschichte und Kollektion von Montblanc](https://www.montblanc.com/en-us/discover/edit/meisterstuck-100-years.html).
 
-2. **Pelikan -- "Souveraen M800"**:
-   - Die charakteristischen gestreiften Schaefte entstehen aus gewickelten und gehaerteten Platten baumwollbasierten Zelluloseacetats.
-   - Der M800 verfuegt ueber ein massives Messinginnenleben in der Kolbenmechanik, was ihm eine austarierte Heckbalance verleiht. Seine prazise fuehrende 18K-Goldfeder macht ihn fuer Autoren zum Massstab der Schreibpraxis.
+2. **Pelikan — Souverän M800**: 1929 brachte Pelikan den ersten eigenen Füllhalter mit patentiertem Kolbenfüllsystem heraus. Der M800 ist eines der Kolbenfüllermodelle; sein gestreifter Schaft besteht aus einem zellulosebasierten, baumwollbasierten Material. Material und Tintenstandsanzeige können sich je nach Produktionszeitraum unterscheiden. [Pelikan-Katalog für Schreibgeräte](https://www.pelikan.com/images/assets/catalogs/fine-writing-instruments-current-catalog-en.pdf).
 
-3. **Parker -- "Duofold"**:
-   - Von Sir Arthur Conan Doyle fuer Sherlock Holmes genutzt und von General MacArthur zur Unterzeichnung der japanischen Kapitulationsurkunde 1945 gewaehlt. Aus Acrylblöcken gefrast und mit einer 18K-Ace-Feder bestueckt, repraesentiert er angelsaechsische Rationalitaet und Stil.
+3. **Parker — Duofold**: Der 1921 eingeführte Duofold ist auch für die leuchtend orange-rote Variante „Big Red“ bekannt. Laut Parker-Geschichte nutzte Douglas MacArthur 1945 den Duofold seiner Frau bei der Unterzeichnung der japanischen Kapitulation. Material und Feder unterscheiden sich je nach Generation. [Parker-Geschichte](https://www.parkerpen.co.uk/parker-history.html).
+
+---
 
 ### 7.2 Japans drei grosse Hersteller und ihre handwerkliche Vollendung
 
