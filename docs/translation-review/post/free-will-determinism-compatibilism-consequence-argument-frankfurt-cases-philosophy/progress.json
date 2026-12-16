@@ -4,37 +4,36 @@
   "updatedAt": "2026-12-17",
   "reviewer": "Codex (AI)",
   "reviewedScope": [
-    "Section 5 neuroscience subsection across Japanese source and all 12 translations.",
-    "Compared Libet reported timing/veto claims, Soon et al. (2008) fMRI prediction scope, Maoz et al. (2019) deliberate/arbitrary task findings, and Schurger et al. (2012) stochastic accumulator interpretation.",
-    "Added direct research citations in every edition; Japanese edition also cites Saigle et al. (2018).",
-    "Hugo 0.139 minified slice build passed; 13 rendered article pages each contain one canonical and the three shared study citations."
+    "Section 1 opening: qualified the Sense of Agency and legal-punishment framing in Japanese and all 12 translations.",
+    "Section 1 brain-atom statement: corrected the Japanese claim from atoms in the universe to an estimate for the human brain and cited the calculation.",
+    "Section 5 neuroscience subsection: checked Libet timing, Soon et al. (2008), Maoz et al. (2019), and Schurger et al. (2012); narrowed overclaims and cited the research in all editions.",
+    "Hugo 0.139 minified slice build passed for all 13 editions; each rendered page has one canonical and the three shared neuroscience source links."
   ],
   "pending": [
-    "All other article sections and translation pairs remain unreviewed.",
-    "Whole-article mathematics, code/Mermaid, and links audit.",
-    "Native-speaker review.",
-    "Browser visual rendering review.",
-    "Publication and post-publication check."
+    "Review the rest of sections 1–4, the non-neuroscience parts of section 5, and section 6 in the source and all translations.",
+    "Compare all remaining mathematical derivations, terminology, code/diagrams, and links throughout each edition.",
+    "Native-speaker language review.",
+    "Browser visual review, publication, and post-publication confirmation."
   ],
   "limitations": [
-    "This is a partial AI review of the neuroscience subsection in section 5 only; the article and translations are not fully reviewed. Translation review records remain scope-incomplete.",
-    "The rest of the source and translations, including the philosophy sections, equations, Mermaid diagram, remaining code/links, and conclusion, still need review.",
+    "This is a partial AI review covering only the section 1 opening framing/brain-atom statement and the section 5 neuroscience subsection; the article and translations are not fully reviewed. Translation review records remain scope-incomplete.",
+    "Sections 1–4 beyond the opening paragraph, the non-neuroscience parts of section 5, and section 6 remain unreviewed, including the full argument, equations, Mermaid diagram, code, and remaining links.",
     "No native-speaker proofreading was performed.",
-    "A Hugo slice build succeeded and output structure/citations were checked, but math rendering was not visually inspected in a browser, and publication/post-publication confirmation is pending."
+    "A Hugo 0.139 minified content-slice build succeeded for all 13 editions, and rendered canonical/source links were checked structurally. Browser visual rendering and publication/post-publication confirmation are pending."
   ],
-  "sourceHash": "91ef6b2684eb93d610d9c04bb63eb4befde0aa56b73c95bfb44029adc47cf6b2",
+  "sourceHash": "46735b8eacd2e33e385213874da20d2fe2f6a5aaafbb353ad0bc6b55435c8376",
   "translationHashes": {
-    "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.ar.md": "0cbbb19aa04aa7a5c21af3cbf543d8a1fc853f874018422560e41e342c7ed0d5",
-    "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.de.md": "68a811391bd16d7469d8abbe32f63d893b7d0dc21c1351b1f9a0d13895a491db",
-    "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.en.md": "5c4b6d39a70823b3405f1394be228684cd8608b045e86c0dfd8fc32b772fb8df",
-    "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.es.md": "0fbeaf9d473eea7418fc01404f423537bfb733e3ff2946c8e5e5ba37040c9a75",
-    "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.fr.md": "8ab960ddb20f45bb2492b78a114f1355d06da3079a8ff51c6155f6ab9a698b3b",
-    "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.hi.md": "e77b1925433ba865b11c1613403aba02f0f6ac34ae1fd2a0a778aaba70409940",
-    "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.id.md": "208f976efb905582d712ecde5b3a1f7f16f3ce28f7c5c01807830ce45185484a",
-    "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.ko.md": "3afa9a9166774c6cb76ad13c2ae5f15a0d5b48a4fb829b61de464bcd5c2cd38a",
-    "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.pt.md": "4f5e45056b252030c528b89729995bcd4b21472bdb223985dc1ecaad891fbbe4",
-    "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.ru.md": "a75092133e4e194c24859be30dc4d0bce2c408af165c912d99d428fb396a1ce4",
-    "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.zh-cn.md": "63944acf1e997af70ab6520b1855ff6c3416a8cf634ec58d5b61dfb070aef671",
-    "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.zh-tw.md": "79706390880578170968f5eb6f43f401f3ed8d2912842124ed250767f590f2ff"
+    "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.ar.md": "c5cee97cd427d770bc52c65ec1adc281375cde75a8a60b828236ac8d89ceb984",
+    "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.de.md": "438f8872d5bf1e58ad7181c622d2de351a942e1372cd8f81b9171472547ec7d9",
+    "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.en.md": "f30d5e7cff1328622e14b004edfc466d8579be44122b619e44a8d35201c58a9b",
+    "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.es.md": "6ea89e7a1a0e4dd94b68c73fcda1279be92dafc7ed3b1113ceb5c26cfa87bd07",
+    "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.fr.md": "a5648d614c1a2c6049513d22d28a2a015fd0a6fe7c9904c1d6f3de8c87d01324",
+    "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.hi.md": "ed20febfab56beace00c3ab8497ed9627d0f9adfc6391ac47a63ea3ad141d015",
+    "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.id.md": "307353a85227916f006ea0a642f91a0e96c3d44a3a679606331db2834683044f",
+    "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.ko.md": "72cccc64a0a72aa204c324ff0f00e9d3382e1092bf7af0020c95fea13e898270",
+    "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.pt.md": "656d9045508aa5cbdd185a3dc72d50aab7fc213b1b659b60f93c15eef6555814",
+    "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.ru.md": "88fc222d8f790b5363dcf8043c6f8bbc853005ceb543ee1855120316eb77f9a3",
+    "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.zh-cn.md": "7c925fb382e4beb3cabb7097e3e2299ed30cfa61844614b4a683fe3f2703dd5e",
+    "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.zh-tw.md": "e01dde693de355ff2383240dd91b7eda5f6b2fd8d73deb4bcf6b1cf7da09d447"
   }
 }
