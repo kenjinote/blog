@@ -16,10 +16,10 @@
     "Section 4 classical compatibilism: revised Hume/necessity/character summaries in all 13 editions to distinguish Hume’s argument from an uncontested general thesis and cited the SEP’s competing interpretations. In JA/EN, checked and revised the historical framing of conditional analyses (including Hume/Ayer/Moore), the representative conditional, objections involving compulsion, and the limits of external-constraint accounts against the SEP Compatibilism entry.",
     "Section 4 PAP historical framing in JA, EN, DE, KO, ZH-CN, and ZH-TW: replaced the unsupported universal two-millennia claim with SEP’s qualified account of broad but non-universal historical support and common use as a premise in free-will/determinism debates until the mid-twentieth century.",
     "Section 4 detailed PAP/Frankfurt Black/Jones passage: in JA/EN, clarified that the chip-and-signal scenario is a schematic variant rather than a verbatim reconstruction, separated it from Frankfurt’s hierarchical Mesh theory, and stated Frankfurt’s intended responsibility inference while retaining the dispute over excluding alternatives and responsibility. The corresponding detailed-passage alignment in the other 11 translations remains pending; their summaries/diagrams retain only the previously reviewed caveats.",
-    "Section 5 philosophical pillars in JA/EN: distinguished Frankfurt’s hierarchical account of freedom of the will from a settled verdict on moral responsibility; separated Pereboom’s Four-Case Argument from related manipulation arguments; qualified Fischer–Ravizza’s regular receptivity, weak reactivity, and ownership conditions; narrowed Strawson’s claims about the reactive attitudes; and described Dennett’s determinism/fatalism distinction as a compatibilist argument. Cited current SEP overviews. Other translations have not yet been aligned to these detailed revisions."
+    "Section 5 philosophical pillars in JA/EN: distinguished Frankfurt’s hierarchical account of freedom of the will from a settled verdict on moral responsibility; separated Pereboom’s Four-Case Argument from related manipulation arguments; qualified Fischer–Ravizza’s regular receptivity, weak reactivity, and ownership conditions; narrowed Strawson’s claims about the reactive attitudes; and described Dennett’s determinism/fatalism distinction as a compatibilist argument. Cited current SEP overviews. Other translations have not yet been aligned to these detailed revisions.",
+    "Section 5 theoretical summaries in all 13 editions: revised to present Frankfurt, Fischer–Ravizza, Strawson, and Dennett as distinct debated proposals; clarified that hierarchical desire alignment alone does not settle moral responsibility, described regular reasons-receptivity/weak reactivity plus historical ownership as Fischer–Ravizza’s proposed conditions, qualified Strawson’s argument about the reactive attitudes, and added the previously omitted Dennett summary in 11 translations. Added SEP links for compatibilism and moral responsibility. In five translations, removed duplicate introductory wording in the Libet citation."
   ],
   "pending": [
-    "Align the revised section 5 philosophical-pillar claims with the other 11 translations; only JA/EN detailed passages were checked.",
     "Continue section 4 review: audit the remaining classical arguments, Locke example, and other Black/Jones claims across every existing edition, plus remaining equations, diagrams, and links.",
     "Native-speaker and subject-matter expert review.",
     "Browser visual/accessibility review of math and Mermaid rendering.",
@@ -35,17 +35,17 @@
   ],
   "sourceHash": "b764e9e522482ac003efe4260cfa9505f56ee210cb7b8f7cad72db910452dcfa",
   "translationHashes": {
-    "index.ar.md": "804b1cd95174f66cbad2af88ae5dc97b5bffee6539cded072d0c6d8231970a0f",
-    "index.de.md": "a944d17326167db830c18b78c65b87f26fb321f02d90dc8f08cde205bf053818",
-    "index.en.md": "9b778f5095b6caeb28ff9b570d444d241ef6f28be916470970fa3947820c953a",
-    "index.es.md": "25a712724d7e4b5a663758ecf472ac5ca89869643b1332b34b72fa904173bcbf",
-    "index.fr.md": "7469fbed1e1b8e0ec3c2f8c76e483093871ccb3ee9af2cb8d421eab6417e5c14",
-    "index.hi.md": "b309ba4fcb70743a70b2087fb00c4680fa54b55325eda90f2c93cfce4cc5f03d",
-    "index.id.md": "6c167684fa297e3ea3d76d55d3648d38ad20ccafa5e37569b04a1f4405cb2dba",
-    "index.ko.md": "ba70f654f0ada0f8a102efc1924632934c8fc87d333d97450127706bad7cff8f",
-    "index.pt.md": "ae8771c9ee61739bc7839c839b6f719a3b707af9fcd645e43ad98a2ced9c9e22",
-    "index.ru.md": "722189e69c18a9d2e13bc202b0f7c6c4628fdc6562d842d7dda952d284cda37f",
-    "index.zh-cn.md": "82f687630638b732ebdcf64d6807306fbb50c29b03591bc2f019af7e115b50e4",
-    "index.zh-tw.md": "318e2886b0ac264727b3e6dae0bce93128fba3afa5597566ac502a1e14cec281"
+    "index.ar.md": "d53c98789bc193891060199ca2aad4e1b7b2d129ee28ac053dbd8f790a80959d",
+    "index.de.md": "0692ff55a36c5898ea7e247a93b295c2685ce5755c4254dcec9673d3128a3f03",
+    "index.en.md": "3931eb9dbe009bc3b292d9ffa2b50c976432a185052961c8670e60bbe30474d1",
+    "index.es.md": "ca145495f41e9ddfd045b2e9a2a8ca609520415f706eb8a435016126a1efc75c",
+    "index.fr.md": "62d8e94c60665122263281e60d21312c333556e71fb594838382ac036404ec3f",
+    "index.hi.md": "c33eaf984bd7864ae8d3891670d9bb19e1681f8375cf0d349357531d36c6a4e7",
+    "index.id.md": "1a30f50970302f62e0ccf60be12f3659466484d358637e2e32083648c34fd002",
+    "index.ko.md": "55332682b39481417a3a5d7743032783fbb6a63515fbfdfbc977ae6311e5f20a",
+    "index.pt.md": "11f5463e415eb1762cbfba1df1f464015782d0b7c651c101e1473c095685fa60",
+    "index.ru.md": "cff6630d0523b35a45bcafb298c2454eb3077388ee5a44c269c145eeb860c200",
+    "index.zh-cn.md": "bde15569ea684cc0ee18c0de797c77f4400017201dc8f5cfc20810f3b64b8dbc",
+    "index.zh-tw.md": "77f123302638ae0995cdea3a3a175dfe9f743060c703bfb1628652e979bde5e2"
   }
 }

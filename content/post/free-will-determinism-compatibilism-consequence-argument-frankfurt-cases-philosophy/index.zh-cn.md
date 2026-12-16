@@ -185,15 +185,19 @@ flowchart TD
 
 ## 5. 阶层志愿、理由响应性、反应性态度与神经科学的挑战
 
-在排除 PAP 之后，当代相容论建立起了四大支柱来正面界定自由行动的内部结构，并有力回应了实验神经科学的挑战：
+关于 PAP 的反例是否成功仍有争议。当代相容论者另提出了若干不同的自由与责任理论；以下作简要介绍，这些观点并非已经确立的四大支柱：
 
-1. <strong>法兰克福的“阶层欲望契合理论（Hierarchical Mesh Theory, 1971）”</strong>：
-   人类作为“人格（Person）”区别于盲目追随冲动的“任性者（Wanton）”与动物的根本特征，在于不仅拥有直接指向行动的<strong>一阶欲望（First-Order Desires）</strong>，还拥有自我反思的<strong>二阶志愿（Second-Order Volitions）</strong>——即“希望哪一个一阶欲望成为自己实际生效的意志（Will）”。<strong>不情愿的瘾君子（Unwilling Addict）</strong>之所以不自由，是因为他渴望戒毒的二阶志愿与驱使他吸毒的一阶冲动发生了异化与分裂；相反，<strong>心甘情愿的瘾君子（Willing Addict）</strong>或自律的理性行动者，其一阶有效意志与二阶志愿达成了全心全意的和谐契合（Wholehearted Identification & Mesh）。（加里·沃森 Gary Watson 进一步将其深化为“欲望系统”与“价值判断系统”的契合。）
-2. <strong>费舍尔与拉维扎的“适度理由响应性（Moderate Reasons-Responsiveness, 1998）”</strong>：
-   为了回应“如果洗脑者同时植入一阶欲望与二阶志愿怎么办”的操纵论证（Manipulation Argument），约翰·马丁·费舍尔与马克·拉维扎指出，引导性控制要求产生行为的<strong>现实机制 $M$</strong> 具备：（a）<strong>理由接受性（Receptivity）</strong>——能够系统地识别反事实情境中的充分道德与实践理由；（b）<strong>理由反应性（Reactivity）</strong>——在至少部分存在充分相反理由的反事实世界中，能够将这种识别转化为不同的行动。强迫症或精神妄想机制对理由是僵化盲目的，而正常人的实践推理机制即使在决定论宇宙中也具备灵活的理由响应性。
-3. <strong>P.F.斯特劳森的《自由与怨恨（*Freedom and Resentment*, 1962）》与人际反应性态度</strong>：
-   P.F.斯特劳森指出，道德责任并非建立在抽象形而上学假设之上，而是内在于人类社会交往中的<strong>参与性反应性态度（Participant Reactive Attitudes）</strong>——如面对恶意伤害时的<strong>怨恨（Resentment）</strong>、面对善意帮助时的<strong>感恩（Gratitude）</strong>、<strong>义愤（Indignation）</strong>、<strong>内疚</strong>与<strong>宽恕</strong>。只有面对幼儿或重度精神分裂症患者时，我们才会悬置反应性态度，转而采取将其视为管理与治疗对象的<strong>客观态度（Objective Attitude）</strong>。要求人类因为物理学决定论而永远对所有亲友与同胞放弃感恩、怨恨与爱，一律采取冷酷的临床客观态度，不仅在心理学上是不可能的，在实践理性上也是自毁人性的荒谬之举。
-4. <strong>利贝特实验与舒尔格模型（2012）</strong>：
+在讨论 PAP 的反例之后，相容论者还提出了不同的自由与责任理论；这些理论彼此有别，也都存在争议，并非已经确立的“四大支柱”。
+
+1. <strong>法兰克福的阶层意志理论（1971）</strong>：
+   法兰克福区分一阶欲望与二阶意志：后者关乎一个人希望哪种欲望成为实际生效的意志。两者一致可以在其理论中解释意志自由，但仅凭这种一致并不能确定道德责任，也不能解决能否另行行动的问题。该理论仍有争议。
+2. <strong>费舍尔与拉维扎的适度理由响应性（1998）</strong>：
+   在其引导性控制理论中，实际发挥作用的机制应呈现有规律的理由识别模式，并能在至少一些相关情形中因充分理由而作出不同选择。此外还有一项历史条件：行动者须以一定方式将该机制视为自己的机制。这些是关于责任的理论条件，其范围与充分性仍有争论（[SEP：道德责任](https://plato.stanford.edu/entries/moral-responsibility/)）。
+3. <strong>P.F.斯特劳森的反应性态度（*Freedom and Resentment*, 1962）</strong>：
+   斯特劳森考察责备与赞许等实践如何联系于人际关系中的反应性态度，并强调这些态度深植于社会生活。但这并不等于证明放弃它们在心理上不可能，也不能据此判定决定论的真假。描述这些态度的作用，与追问放弃它们是否可取，是不同的问题。
+4. <strong>丹尼特对决定论与宿命论的区分</strong>：
+   丹尼特主张，决定论并不意味着思考和选择没有因果作用；推理、学习和预见都可能成为改变结果的因果链条的一部分。这是为某种自由观辩护的相容论论证，并非决定论与所有自由或责任概念相容的无争议证明（[SEP：相容论](https://plato.stanford.edu/entries/compatibilism/)）。
+5. <strong>利贝特实验与舒尔格模型（2012）</strong>：
    在[利贝特（Libet, 1985）](https://www.cambridge.org/core/journals/behavioral-and-brain-sciences/article/abs/div-classtitleunconscious-cerebral-initiative-and-the-role-of-conscious-will-in-voluntary-actiondiv/D215D2A77F1140CD0D8DA6AB93DA5499)的试次平均数据中，准备电位比受试者主观报告的 W 时间早约 350 毫秒。但 W 时间是主观报告，任务也只是简单动作；仅凭这一时间差，不能证明某个具体选择在意识之前已经确定。2008 年的 fMRI 研究在任意左右按钮选择中发现了略高于随机水平的微弱预测信息，这并不证明个人决定在数秒前就已定型（[Soon 等](https://doi.org/10.1038/nn.2112)）。
    Maoz 等人 2019 年的小样本研究中，审慎选择捐赠对象时的 RP 振幅在统计上无法与零区分，而任意选择条件下观察到了 RP。这表明任务类型有差别，但不能证明所有有意义的决定都没有 RP（[研究](https://elifesciences.org/articles/39787)）。舒尔格等人提出随机累积器模型：将多次试验按动作时刻对齐并平均，可能产生动作前的波形。这是一种有影响力的替代解释，并未证明 RP 只是噪声，也未证明意识意图总与越过阈值同时发生（[Schurger 等](https://pubmed.ncbi.nlm.nih.gov/22869750/)）。
 ---

@@ -185,15 +185,19 @@ flowchart TD
 
 ## 5. 階層志願、理由響應性、反應性態度與神經科學的挑戰
 
-在排除 PAP 之後，當代相容論建立起了四大支柱來正面界定自由行動的內部結構，並有力回應了實驗神經科學的挑戰：
+關於 PAP 的反例是否成功仍有爭議。當代相容論者另提出了若干不同的自由與責任理論；以下作簡要介紹，這些觀點並非已確立的四大支柱：
 
-1. <strong>法蘭克福的「階層慾望契合理論（Hierarchical Mesh Theory, 1971）」</strong>：
-   人類作為「人格（Person）」區別於盲目追隨衝動的「任性者（Wanton）」與動物的根本特徵，在於不僅擁有直接指向行動的<strong>一階慾望（First-Order Desires）</strong>，還擁有自我反思的<strong>二階志願（Second-Order Volitions）</strong>——即「希望哪一個一階慾望成為自己實際生效的意志（Will）」。<strong>不情願的癮君子（Unwilling Addict）</strong>之所以不自由，是因為他渴望戒毒的二階志願與驅使他吸毒的一階衝動發生了異化與分裂；相反，<strong>心甘情願的癮君子（Willing Addict）</strong>或自律的理性行動者，其一階有效意志與二階志願達成了全心全意的和諧契合（Wholehearted Identification & Mesh）。（加里·沃森 Gary Watson 進一步將其深化為「慾望系統」與「價值判斷系統」的契合。）
-2. <strong>費雪與拉維扎的「適度理由響應性（Moderate Reasons-Responsiveness, 1998）」</strong>：
-   為了回應「如果洗腦者同時植入一階慾望與二階志願怎麼辦」的操縱論證（Manipulation Argument），約翰·馬丁·費雪與馬克·拉維扎指出，引導性控制要求產生行為的<strong>現實機制 $M$</strong> 具備：（a）<strong>理由接受性（Receptivity）</strong>——能夠系統地識別反事實情境中的充分道德與實踐理由；（b）<strong>理由反應性（Reactivity）</strong>——在至少部分存在充分相反理由的反事實世界中，能夠將這種識別轉化為不同的行動。強迫症或精神妄想機制對理由是僵化盲目的，而正常人的實踐推理機制即使在決定論宇宙中也具備靈活的理由響應性。
-3. <strong>P.F.史特勞森的《自由與怨恨（*Freedom and Resentment*, 1962）》與人際反應性態度</strong>：
-   P.F.史特勞森指出，道德責任並非建立在抽象形上學假設之上，而是內在於人類社會交往中的<strong>參與性反應性態度（Participant Reactive Attitudes）</strong>——如面對惡意傷害時的<strong>怨恨（Resentment）</strong>、面對善意幫助時的<strong>感恩（Gratitude）</strong>、<strong>義憤（Indignation）</strong>、<strong>內疚</strong>與<strong>寬恕</strong>。只有面對幼兒或重度思覺失調症患者時，我們才會懸置反應性態度，轉而採取將其視為管理與治療對象的<strong>客觀態度（Objective Attitude）</strong>。要求人類因為物理學決定論而永遠對所有親友與同胞放棄感恩、怨恨與愛，一律採取冷酷的臨床客觀態度，不僅在心理學上是不可能的，在實踐理性上也是自毀人性的荒謬之舉。
-4. <strong>利貝特實驗與舒爾格模型（2012）</strong>：
+在討論 PAP 的反例之後，相容論者也提出了不同的自由與責任理論；這些理論彼此有別，也都存在爭議，並非已確立的「四大支柱」。
+
+1. <strong>法蘭克福的階層意志理論（1971）</strong>：
+   法蘭克福區分一階慾望與二階意志：後者關乎一個人希望哪種慾望成為實際生效的意志。兩者一致可以在其理論中解釋意志自由，但僅憑這種一致並不能確定道德責任，也不能解決能否另行行動的問題。該理論仍有爭議。
+2. <strong>費雪與拉維扎的適度理由響應性（1998）</strong>：
+   在其引導性控制理論中，實際發揮作用的機制應呈現有規律的理由辨識模式，並能在至少一些相關情境中因充分理由而作出不同選擇。此外還有一項歷史條件：行動者須以一定方式將該機制視為自己的機制。這些是關於責任的理論條件，其範圍與充分性仍有爭論（[SEP：道德責任](https://plato.stanford.edu/entries/moral-responsibility/)）。
+3. <strong>P.F.史特勞森的反應性態度（*Freedom and Resentment*, 1962）</strong>：
+   史特勞森考察責備與讚許等實踐如何連結於人際關係中的反應性態度，並強調這些態度深植於社會生活。但這並不等於證明放棄它們在心理上不可能，也不能據此判定決定論的真假。描述這些態度的作用，與追問放棄它們是否可取，是不同的問題。
+4. <strong>丹尼特對決定論與宿命論的區分</strong>：
+   丹尼特主張，決定論並不表示思考和選擇沒有因果作用；推理、學習和預見都可能成為改變結果的因果鏈條的一部分。這是為某種自由觀辯護的相容論論證，並非決定論與所有自由或責任概念相容的無爭議證明（[SEP：相容論](https://plato.stanford.edu/entries/compatibilism/)）。
+5. <strong>利貝特實驗與舒爾格模型（2012）</strong>：
    在[利貝特（Libet, 1985）](https://www.cambridge.org/core/journals/behavioral-and-brain-sciences/article/abs/div-classtitleunconscious-cerebral-initiative-and-the-role-of-conscious-will-in-voluntary-actiondiv/D215D2A77F1140CD0D8DA6AB93DA5499)的試次平均資料中，準備電位比受試者主觀回報的 W 時間早約 350 毫秒。但 W 時間是主觀回報，任務也只是簡單動作；僅憑這段時間差，不能證明某個具體選擇在意識之前已經確定。2008 年的 fMRI 研究在任意左右按鈕選擇中發現略高於隨機水準的微弱預測資訊，這並不證明個人決定在數秒前已定型（[Soon 等](https://doi.org/10.1038/nn.2112)）。
    Maoz 等人 2019 年的小樣本研究中，審慎選擇捐贈對象時的 RP 振幅在統計上無法與零區分，而任意選擇條件下觀察到 RP。這表示任務類型有差異，但不能證明所有有意義的決定都沒有 RP（[研究](https://elifesciences.org/articles/39787)）。舒爾格等人提出隨機累積器模型：將多次試驗依動作時刻對齊並平均，可能產生動作前的波形。這是一種有影響力的替代解釋，並未證明 RP 只是雜訊，也未證明意識意圖總與跨越閾值同時發生（[Schurger 等](https://pubmed.ncbi.nlm.nih.gov/22869750/)）。
 ---
