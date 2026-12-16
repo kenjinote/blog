@@ -164,6 +164,8 @@ Die zeitliche Modellprüfung ging aus unabhängigen Arbeiten von Clarke und Emer
 
 Diese Formel beschreibt eine Fortschrittsanforderung, garantiert für sich allein aber keinen Fortschritt der Implementierung. Hängt der Fortschritt von der Planung ab, müssen die Fairnessannahmen für die betreffenden Aktionen angegeben werden; ohne sie kann das Modell einen dauerhaft ausführbaren Prozess unbegrenzt aufschieben.
 
+Diese Liveness-Formel beschreibt eine Fortschrittsanforderung im Modell, garantiert aber nicht selbst, dass eine Implementierung Fortschritt macht. Hängt der Fortschritt von der Planung ab, müssen die relevanten Fairness-Annahmen im Modell festgelegt werden; andernfalls kann ein ausführbarer Prozess unbegrenzt aufgeschoben werden.
+
 ### 3.2 Büchi-Automaten, BDDs, IC3 und TLA+ bei [Amazon Web Services (AWS)](https://lamport.azurewebsites.net/tla/formal-methods-amazon.pdf)
 
 Ein automatenbasierter LTL-Model-Checker wie <a href="https://spinroot.com/spin/Man/ltl.html">SPIN</a> übersetzt die negierte Spezifikation $\neg \varphi$ in einen <strong>Büchi-Automaten</strong> $A_{\neg \varphi}$ und prüft, ob das synchrone Produkt leer ist:

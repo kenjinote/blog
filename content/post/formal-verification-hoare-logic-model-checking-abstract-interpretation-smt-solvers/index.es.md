@@ -161,6 +161,8 @@ El model checking temporal surgió de trabajos independientes de Clarke y Emerso
 
 Esta fórmula expresa un requisito de progreso, pero por sí sola no garantiza que la implementación avance. Si el progreso depende de la planificación, hay que indicar las hipótesis de equidad para las acciones pertinentes; sin ellas, el modelo puede permitir que un proceso habilitado se posponga indefinidamente.
 
+Esta fórmula de vivacidad expresa un requisito de progreso dentro del modelo, pero no garantiza por sí sola que la implementación avance. Si el progreso depende del planificador, hay que indicar en el modelo los supuestos de equidad pertinentes; de lo contrario, una ejecución puede posponer indefinidamente un proceso habilitado.
+
 ### 3.2 Autómatas de Büchi, BDDs, IC3 y el éxito de TLA+ en AWS
 
 En el enfoque automata-teórico que ilustran las <a href="https://spinroot.com/spin/Man/ltl.html">guías de SPIN</a>, se construye un autómata de Büchi para la negación de la propiedad LTL, se forma su producto síncrono con el modelo del sistema y se busca un ciclo de aceptación alcanzable. Ese ciclo representa una traza infinita de contraejemplo dentro del modelo. Es el enfoque ilustrado por SPIN; no implica que TLC siga el mismo procedimiento.

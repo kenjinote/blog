@@ -161,6 +161,8 @@ A verificação temporal de modelos surgiu de trabalhos independentes de Clarke 
 
 Esta fórmula expressa um requisito de progresso, mas não garante por si só que a implementação progrida. Se o progresso depender do escalonamento, especifique as hipóteses de justiça para as ações relevantes; sem elas, o modelo pode permitir que um processo habilitado seja adiado indefinidamente.
 
+Esta fórmula de vivacidade expressa um requisito de progresso no modelo, mas não garante por si só que a implementação avance. Se o progresso depender do escalonador, declare no modelo as hipóteses de justiça pertinentes; sem elas, uma execução pode adiar indefinidamente um processo habilitado.
+
 ### 3.2 Autômatos de Büchi, BDDs, IC3 e o Sucesso do TLA+ na AWS
 
 Na abordagem baseada em autômatos ilustrada pela <a href="https://spinroot.com/spin/Man/ltl.html">documentação do SPIN</a>, constrói-se um autômato de Büchi para a negação da propriedade LTL, forma-se o produto síncrono com o modelo do sistema e procura-se nele um ciclo de aceitação alcançável. Esse ciclo representa um rastro infinito de contraexemplo dentro do modelo. Esta é a abordagem ilustrada pelo SPIN; isso não implica que o TLC use o mesmo procedimento.

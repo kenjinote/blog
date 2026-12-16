@@ -331,7 +331,7 @@ $$M = (S, S_0, R, L)$$
 
 ### 3.2 時相論理（Temporal Logic）：LTLとCTLによる安全性と活性の定式化
 
-アーミル・プヌーエリ（Amir Pnueli、1996年チューリング賞）は1977年、プログラムの時間的な振る舞いの仕様化・検証に<strong>時相論理（Temporal Logic）</strong>を応用する研究を発表した。時相論理には、時間の流れを「1本の直線的な無限の未来」として捉える <strong>LTL（Linear Temporal Logic：線形時相論理）</strong> と、「各状態から枝分かれする無限の木構造」として捉える <strong>CTL（Computation Tree Logic：計算木論理）</strong> の2大体系がある。
+アーミル・プヌーエリ（Amir Pnueli、1996年チューリング賞）は1977年、プログラムの時間的な振る舞いを仕様化する<strong>時相論理（Temporal Logic）</strong>の研究を発表した（[“The Temporal Logic of Programs”](https://doi.org/10.1109/SFCS.1977.32)）。時相論理には、時間の流れを「1本の直線的な無限の未来」として捉える <strong>LTL（Linear Temporal Logic：線形時相論理）</strong> と、「各状態から枝分かれする無限の木構造」として捉える <strong>CTL（Computation Tree Logic：計算木論理）</strong> の2大体系がある。
 
 時相論理では、通常の論理演算子（$\land, \lor, \neg, \implies$）に加えて、次の<strong>時相演算子（Temporal Operators）</strong>を用いる。
 
@@ -342,7 +342,7 @@ $$M = (S, S_0, R, L)$$
 
 CTLではさらに、これらの時相演算子の直前に<strong>経路量化子（Path Quantifiers）</strong>である <strong>$\mathbf{A}$（All paths：その状態から出るすべての可能な実行経路において）</strong> または <strong>$\mathbf{E}$（Exists a path：その状態から出る少なくとも1本の実行経路において）</strong> を組み合わせる（例：$\mathbf{AG}\,\varphi, \mathbf{EF}\,\varphi, \mathbf{AF}\,\varphi$）。
 
-AlpernとSchneiderの古典的な結果は、任意の性質を<strong>安全性（Safety）</strong>と<strong>活性（Liveness）</strong>の性質の共通部分として表せることを示す。
+AlpernとSchneiderの古典的な結果は、無限実行列上の任意の性質を<strong>安全性（Safety）</strong>と<strong>活性（Liveness）</strong>の性質の共通部分として表せることを示す（[Alpern and Schneider, “Defining Liveness”](https://doi.org/10.1016/0020-0190(85)90056-0)）。
 
 #### ① 安全性（Safety Property）：「悪いことは決して起きない（Nothing bad ever happens）」
 
@@ -360,7 +360,7 @@ $$\text{LTL}: \quad \mathbf{G}\, (\text{req}_1 \implies \mathbf{F}\, \text{crit}
 
 この式は進行性の要求を表すもので、それだけで実装の進行を保証するものではない。進行がスケジューリングに依存する場合は、関係するアクションにどの公平性仮定を置くかをモデルに明記する。仮定がなければ、実行可能なプロセスが無期限に選ばれない経路をモデルが許すことがある。
 
-また、CTL特有の強力な表現として、<strong>「どの状態に陥ったとしても、そこから初期状態（リセット状態 $\text{reset}$）へと復帰できる経路が少なくとも1本は残されている（デッドエンドが存在しない）」</strong>という性質は、$\mathbf{AG}$ と $\mathbf{EF}$ を組み合わせて次のようにエレガントに記述できる（この性質はLTLでは記述できない）。
+また、CTL特有の表現として、<strong>「どの到達可能状態からも、初期状態として指定したリセット状態 $\text{reset}$ へ到達する経路が少なくとも1本ある」</strong>という回復可能性は、$\mathbf{AG}$ と $\mathbf{EF}$ を組み合わせて次のように記述できる（この性質はLTLでは記述できない）。
 
 $$\text{CTL}: \quad \mathbf{AG}\,(\mathbf{EF}\,\text{reset})$$
 

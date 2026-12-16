@@ -321,7 +321,7 @@ An infinite execution path (trace) starting from $s_0 \in S_0$ is an infinite se
 
 ### 3.2 Temporal Logic (LTL and CTL): Specifying Safety and Liveness
 
-In 1977, <strong>Amir Pnueli</strong> (1996 Turing Award) proposed using <strong>Temporal Logic</strong> to specify properties of reactive systems over time without explicitly introducing clock variables. Two major temporal logics dominate formal verification: <strong>Linear Temporal Logic (LTL)</strong>, which reasons over individual linear execution paths $\pi$, and <strong>Computation Tree Logic (CTL)</strong>, which reasons over the branching tree of all possible futures starting from a state.
+In 1977, <strong>Amir Pnueli</strong> (1996 Turing Award) proposed using <strong>Temporal Logic</strong> to specify properties of reactive systems over time without explicitly introducing clock variables ([“The Temporal Logic of Programs”](https://doi.org/10.1109/SFCS.1977.32)). Two major temporal logics used in formal verification are <strong>Linear Temporal Logic (LTL)</strong>, which reasons over individual linear execution paths $\pi$, and <strong>Computation Tree Logic (CTL)</strong>, which reasons over the branching tree of possible futures starting from a state.
 
 Both logics employ four fundamental <strong>Temporal Operators</strong>:
 - <strong>$\mathbf{X}\, \varphi$ (Next)</strong>: $\varphi$ holds in the very next state $s_1$ of the path.
@@ -331,7 +331,7 @@ Both logics employ four fundamental <strong>Temporal Operators</strong>:
 
 In <strong>CTL</strong>, every temporal operator is immediately preceded by a <strong>Path Quantifier</strong>: either <strong>$\mathbf{A}$ (For All paths)</strong> or <strong>$\mathbf{E}$ (There Exists a path)</strong> branching from the current state (producing operators like $\mathbf{AG}, \mathbf{EG}, \mathbf{AF}, \mathbf{EF}, \mathbf{AU}, \mathbf{EU}$).
 
-A classic result by [Bowen Alpern and Fred B. Schneider](https://www.cs.cornell.edu/fbs/publications/DefLiveness.pdf) shows that every property can be expressed as the intersection of a safety property and a liveness property:
+A classic result by [Bowen Alpern and Fred B. Schneider](https://www.cs.cornell.edu/fbs/publications/DefLiveness.pdf) shows that every property over infinite execution sequences can be expressed as the intersection of a safety property and a liveness property:
 
 #### 1. Safety Properties ("Nothing bad ever happens")
 

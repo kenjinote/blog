@@ -161,6 +161,8 @@ Model checking temporal berkembang dari karya independen Clarke dan Emerson (198
 
 Rumus ini menyatakan persyaratan kemajuan, tetapi tidak dengan sendirinya menjamin implementasi benar-benar maju. Jika kemajuan bergantung pada penjadwalan, nyatakan asumsi keadilan untuk aksi terkait; tanpanya, model dapat mengizinkan proses yang selalu dapat dijalankan untuk ditunda tanpa batas.
 
+Rumus liveness ini menyatakan persyaratan kemajuan dalam model, tetapi tidak dengan sendirinya menjamin implementasi akan maju. Jika kemajuan bergantung pada penjadwal, nyatakan asumsi fairness yang relevan di dalam model; tanpa asumsi itu, suatu proses yang siap dijalankan dapat terus ditunda.
+
 ### 3.2 Automata Büchi, BDD, IC3, dan Kesuksesan TLA+ di AWS
 
 Dalam pendekatan teori-otomata yang dijelaskan oleh <a href="https://spinroot.com/spin/Man/ltl.html">dokumentasi SPIN</a>, dibuat automaton Büchi untuk negasi properti LTL, lalu dibentuk hasil kali sinkronnya dengan model sistem dan dicari siklus penerima yang dapat dicapai. Siklus tersebut mewakili jejak penyangkal tak hingga di dalam model. Ini menjelaskan pendekatan yang dicontohkan SPIN, bukan berarti TLC memakai prosedur yang sama.

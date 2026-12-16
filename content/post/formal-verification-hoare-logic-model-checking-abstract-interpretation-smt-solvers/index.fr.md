@@ -161,6 +161,8 @@ La vérification de modèles temporelle est issue des travaux indépendants de C
 
 Cette formule exprime une exigence de progression, mais ne garantit pas à elle seule que l’implémentation progresse. Si la progression dépend de l’ordonnancement, il faut préciser les hypothèses d’équité pour les actions concernées ; sans elles, le modèle peut autoriser le report indéfini d’un processus activable.
 
+Cette formule de vivacité exprime une exigence de progression dans le modèle, mais ne garantit pas à elle seule que l’implémentation progresse. Si le progrès dépend de l’ordonnanceur, il faut préciser dans le modèle les hypothèses d’équité pertinentes ; sinon, une exécution peut reporter indéfiniment un processus activable.
+
 ### 3.2 Automates de Büchi, BDDs, IC3 et le succès de TLA+ chez AWS
 
 Cette approche par automates, illustrée par la <a href="https://spinroot.com/spin/Man/ltl.html">documentation de SPIN</a>, construit un automate de Büchi pour la négation de la propriété LTL, puis son produit synchrone avec le modèle du système et recherche un cycle acceptant atteignable. Un tel cycle représente une trace infinie contre-exemple dans le modèle. Cette description correspond au parcours illustré par SPIN et ne signifie pas que TLC suive la même procédure.
