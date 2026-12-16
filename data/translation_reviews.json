@@ -14,7 +14,7 @@
       "translationHash": "0714e6e59ee70948e15b8456d9e7c902e03cefd2b784c6ceb29dff8e293b3044",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/central-limit-theorem/review.json",
-      "evidenceHash": "6dfc0822a1d6cd2c8a29ef10e54b0190346532b054bb5b172fecfc86b9ecea15"
+      "evidenceHash": "170c033525a89e52f2346af33c9add709f99c6de9ccb6154fe2eacec6138aacd"
     },
     "post/central-limit-theorem/index.zh-cn.md": {
       "source": "post/central-limit-theorem/index.md",
@@ -24,7 +24,7 @@
       "translationHash": "f4fe882500c019b0631b8c32396af6efc858a6ab70ca1b4e2e855046adf167de",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/central-limit-theorem/review.json",
-      "evidenceHash": "6dfc0822a1d6cd2c8a29ef10e54b0190346532b054bb5b172fecfc86b9ecea15"
+      "evidenceHash": "a333524e4ca0df7838205ec758f663b3437d036aa673eab5ccb82d641c7fed4c"
     },
     "post/central-limit-theorem/index.es.md": {
       "source": "post/central-limit-theorem/index.md",
@@ -34,7 +34,7 @@
       "translationHash": "8cfc16de06159b7066d552bfec01c01ececc618ddd1a433301409f76f442e995",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/central-limit-theorem/review.json",
-      "evidenceHash": "6dfc0822a1d6cd2c8a29ef10e54b0190346532b054bb5b172fecfc86b9ecea15"
+      "evidenceHash": "69056e32c834b5c87a3e4bbcd3d66dbaf2d28c4181af354c1114bbb59949115f"
     },
     "post/central-limit-theorem/index.ko.md": {
       "source": "post/central-limit-theorem/index.md",
@@ -44,7 +44,7 @@
       "translationHash": "6bb3b41b518c4c09a1fdaa9f19761fc00fc1ceee9e8ca7e340d955c3a04648c6",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/central-limit-theorem/review.json",
-      "evidenceHash": "6dfc0822a1d6cd2c8a29ef10e54b0190346532b054bb5b172fecfc86b9ecea15"
+      "evidenceHash": "a325c688a0cb241c6075522bc1bdc694d2957c028affe49137e2fe928dda8bd5"
     },
     "post/central-limit-theorem/index.pt.md": {
       "source": "post/central-limit-theorem/index.md",
@@ -54,7 +54,7 @@
       "translationHash": "52cc76f4fb048513d2df21f20df04fd3477ec54d7ff6b30978ab21725e59f399",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/central-limit-theorem/review.json",
-      "evidenceHash": "6dfc0822a1d6cd2c8a29ef10e54b0190346532b054bb5b172fecfc86b9ecea15"
+      "evidenceHash": "ae97467721a93209500bb37a30b3e38f95979e74cd53bb9bfd54ed1a4fd4548d"
     },
     "post/central-limit-theorem/index.zh-tw.md": {
       "source": "post/central-limit-theorem/index.md",
@@ -64,7 +64,7 @@
       "translationHash": "13348d5eea4d97efc8106a35920e07512643eb382a1a62b835961a8d2a21c9f0",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/central-limit-theorem/review.json",
-      "evidenceHash": "6dfc0822a1d6cd2c8a29ef10e54b0190346532b054bb5b172fecfc86b9ecea15"
+      "evidenceHash": "338320026dd98ff2e5115fb37472c195e9976b74951f01cf0c8ad9e73fe37d25"
     },
     "post/central-limit-theorem/index.hi.md": {
       "source": "post/central-limit-theorem/index.md",
@@ -74,7 +74,7 @@
       "translationHash": "01cd59cac08700e4fcdef7ff1b73fe775be13ab23206c638df479889c66cd931",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/central-limit-theorem/review.json",
-      "evidenceHash": "6dfc0822a1d6cd2c8a29ef10e54b0190346532b054bb5b172fecfc86b9ecea15"
+      "evidenceHash": "1933ae6a5c33c71b45db20f8bc890ee315a209b88033cb10ec8d1c7196f99952"
     },
     "post/central-limit-theorem/index.fr.md": {
       "source": "post/central-limit-theorem/index.md",
@@ -84,7 +84,7 @@
       "translationHash": "611bdf5f0e4ce1af04981d8d6787f3ea3eff2487351d47f28d6f0d459b1a9074",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/central-limit-theorem/review.json",
-      "evidenceHash": "6dfc0822a1d6cd2c8a29ef10e54b0190346532b054bb5b172fecfc86b9ecea15"
+      "evidenceHash": "1c2be7d491a30f661386b2d3575348bf90295531021c843dfc883957da0b8b03"
     },
     "post/central-limit-theorem/index.de.md": {
       "source": "post/central-limit-theorem/index.md",
@@ -94,7 +94,7 @@
       "translationHash": "037744f25cd478115ba35489500952b395c87a530809545a3e7083621d8dad40",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/central-limit-theorem/review.json",
-      "evidenceHash": "6dfc0822a1d6cd2c8a29ef10e54b0190346532b054bb5b172fecfc86b9ecea15"
+      "evidenceHash": "aa4942fc3d4d10e0ad413cae55996e907ddda728a4cd8197c8f169df24289ff3"
     },
     "post/central-limit-theorem/index.ar.md": {
       "source": "post/central-limit-theorem/index.md",
@@ -104,7 +104,7 @@
       "translationHash": "5f58cb0c483fe062c362917dd525bb992c8283c6c10dd1f9a9c5f9912d784ef3",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/central-limit-theorem/review.json",
-      "evidenceHash": "6dfc0822a1d6cd2c8a29ef10e54b0190346532b054bb5b172fecfc86b9ecea15"
+      "evidenceHash": "1d2d7c3a70365aa7f8787937b03b2b36a241dc3454cdea4ca8f3612cadb2301f"
     },
     "post/central-limit-theorem/index.ru.md": {
       "source": "post/central-limit-theorem/index.md",
@@ -114,7 +114,7 @@
       "translationHash": "a00a56fc18f6417f3f5cf60ed7e0738081cf603035213ece8c4c18529a59e40a",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/central-limit-theorem/review.json",
-      "evidenceHash": "6dfc0822a1d6cd2c8a29ef10e54b0190346532b054bb5b172fecfc86b9ecea15"
+      "evidenceHash": "4559a07464dc31c889b3e1c28abeac1d275f789a3fc3883963291616dd8a6122"
     },
     "post/central-limit-theorem/index.id.md": {
       "source": "post/central-limit-theorem/index.md",
@@ -124,7 +124,7 @@
       "translationHash": "0f7646de8cabc78c888f74234e0157faadfd607017ef25457c08d148315925ec",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/central-limit-theorem/review.json",
-      "evidenceHash": "6dfc0822a1d6cd2c8a29ef10e54b0190346532b054bb5b172fecfc86b9ecea15"
+      "evidenceHash": "31f594bf9f4efa1dd0289110ff7b8a040f1f7060bb975546ada3a2d56e917442"
     },
     "post/cross-site-scripting-xss-csrf-security/index.en.md": {
       "source": "post/cross-site-scripting-xss-csrf-security/index.md",
