@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "article": "post/friedrich-nietzsche-philosophy-nihilism-will-to-power-superman",
+  "updatedAt": "2026-12-17",
+  "reviewer": "Codex (AI)",
+  "status": "partial_review_incomplete_scope",
+  "source": {
+    "file": "post/friedrich-nietzsche-philosophy-nihilism-will-to-power-superman/index.ja.md",
+    "hash": "1797146bb61bca62dc9be1c2638fd2a4e906141b71915422d1dcf73adc87d8bb"
+  },
+  "structuralAudit": {
+    "method": "Compared top-level and subsection Markdown headings across the Japanese edition and all 12 translations; this is a coverage screen, not a sentence-level translation review.",
+    "sourceTopLevelChapters": 10,
+    "findings": [
+      "The English edition lacked the Japanese Chapter 7 section on the Apollonian and Dionysian; that section has now been translated and inserted.",
+      "The English chapter numbering now matches Japanese Chapters 8–10 for the masterworks, reception, and contemporary relevance.",
+      "The other 11 translations have substantially shorter heading structures (seven top-level sections each) and appear to omit multiple Japanese chapters; their coverage and meaning remain unreviewed."
+    ],
+    "translations": {
+      "ar": "unreviewed",
+      "de": "unreviewed",
+      "en": "scope_incomplete",
+      "es": "unreviewed",
+      "fr": "unreviewed",
+      "hi": "unreviewed",
+      "id": "unreviewed",
+      "ko": "unreviewed",
+      "pt": "unreviewed",
+      "ru": "unreviewed",
+      "zh-cn": "unreviewed",
+      "zh-tw": "unreviewed"
+    }
+  },
+  "completedWork": [
+    "Added a translation of Japanese Chapter 7 to the English edition.",
+    "Renumbered existing English Chapters 7–9 to Chapters 8–10.",
+    "Recorded a targeted AI review against exact current source and translation hashes."
+  ],
+  "build": {
+    "command": "hugo --contentDir .tmp/nietzsche-review-20261217/content --destination .tmp/nietzsche-review-20261217/public --minify",
+    "hugoVersion": "v0.139.0 extended",
+    "exitCode": 0,
+    "generatedTranslatedArticlePages": 12,
+    "renderedChecks": "Verified English HTML includes new Chapter 7, Chapters 8–10, and key translated terminology. The Japanese page was generated at the root route.",
+    "limitations": [
+      "Article-only build warns about absent search/archive/JSON home layouts.",
+      "Portuguese theme translation warnings remain.",
+      "No browser visual, assistive-technology, or deployed-page review was performed."
+    ]
+  },
+  "integration": {
+    "status": "workspace_changes_pending_commit_and_push"
+  },
+  "publication": {
+    "status": "not_published",
+    "postPublicationChecks": "Pending release, deployment, and deployed-page verification."
+  },
+  "remaining": [
+    "Full sentence-level meaning and terminology review of all 12 translations.",
+    "Confirm and document omissions in the 11 non-English editions; expand or otherwise resolve substantive coverage gaps.",
+    "Inspect Mermaid diagrams and verify internal/external links.",
+    "Run cumulative/full-site integration build and post-publication checks.",
+    "Obtain native-language editor review where available."
+  ]
+}

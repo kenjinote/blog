@@ -31811,6 +31811,17 @@
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/central-limit-theorem/review.json",
       "evidenceHash": "4f4ba1443fa5edc8a4b490513d9d49d64d54f7cb62e4a6b537706e84ba86efcf"
+    },
+    "post/friedrich-nietzsche-philosophy-nihilism-will-to-power-superman/index.en.md": {
+      "source": "post/friedrich-nietzsche-philosophy-nihilism-will-to-power-superman/index.ja.md",
+      "reviewedAt": "2026-12-17",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "1797146bb61bca62dc9be1c2638fd2a4e906141b71915422d1dcf73adc87d8bb",
+      "translationHash": "71282b56e0c44fb60391180a3f42a2e10d0e373de724357c27c3261e2e9c030d",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/friedrich-nietzsche-philosophy-nihilism-will-to-power-superman/review.json",
+      "evidenceHash": "452989032256c6a273bcf0301c90ba93323190e4486f76c1edcd9a19af9735f1",
+      "scopeIncomplete": true
     }
   }
 }

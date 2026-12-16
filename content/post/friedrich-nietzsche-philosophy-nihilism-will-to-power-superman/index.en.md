@@ -147,7 +147,24 @@ The Übermensch is neither a biological mutant nor a ruthless tyrant, but an aut
 2. **The Lion ("I Will")**: Confronts the great dragon of social conformity, shattering sacred commandments to claim negative freedom.
 3. **The Child ("A Sacred Yes")**: Innocent play, joyful forgetfulness, a self-rolling wheel that creates new values without ressentiment.
 
-## Chapter 7: The Masterworks: An Analytical Guide to Eight Major Texts
+## Chapter 7: The Apollonian and Dionysian: From *The Birth of Tragedy* to Nietzsche’s Later Thought
+
+### 7.1 Two Artistic Drives: Form and Ecstatic Union
+In his first book, *The Birth of Tragedy*, Nietzsche introduced the paired concepts of the **Apollonian** and the **Dionysian**. They do more than describe ancient Greek culture: they offer a key to the dynamic view of life that runs through his philosophy.
+
+| Concept | Divine symbol | Artistic domain | State of mind and principle | Existential function |
+| :--- | :--- | :--- | :--- | :--- |
+| **Apollonian drive** | Apollo, associated with the sun, light, prophecy, and form | Sculpture, architecture, epic poetry, and visual art | **Dream and the principle of individuation** (*principium individuationis*): clear outlines, harmony, proportion, rational order, and boundaries | Spreads a beautiful appearance or image over a harsh and frightening reality, making life bearable. |
+| **Dionysian drive** | Dionysus, associated with wine, fertility, frenzy, and renewal | Music, dance, and the tragic chorus | **Ecstasy** (*Rausch*) and the dissolution of the individual into primordial unity: the shattering of the self, rapture, disorder, destruction, and renewal | Breaks through the separate shell of the individual in an experience of unity with nature’s immense current of life. |
+
+### 7.2 Greek Tragedy, Their Synthesis, and the Socratic Turn
+For Nietzsche, the greatness of the tragedies of Aeschylus and Sophocles lay in the remarkable balance between these seemingly opposed drives. Through the chorus’s Dionysian music, spectators could loosen the limits of the self and confront the terrible forces of existence; through the Apollonian appearance of the protagonist’s story, they could give that terror a visible form. Nietzsche saw this combination as a source of affirmation and catharsis.
+
+Nietzsche argued that this tragic spirit later declined through Euripides and the influence he associated with Socrates. The Socratic faith that knowledge is virtue and that reason can make the world fully intelligible placed rational explanation above mystery, chaos, and the unruly energies of life. In Nietzsche’s account, that turn weakened tragedy and helped establish a rationalist trajectory that he connected with Platonism and Christianity. This is Nietzsche’s polemical genealogy, rather than a neutral consensus account of Greek drama.
+
+In his later work, Nietzsche deepened his affirmation of the Dionysian and called himself a “disciple of Dionysus.” The figure came to express a spirit willing to affirm and celebrate the actual world, including its suffering and destruction, without appealing to another, supposedly better world.
+
+## Chapter 8: The Masterworks: An Analytical Guide to Eight Major Texts
 
 1. **Human, All Too Human (1878)**: The dawn of the free spirit; dissecting art, religion, and metaphysics through psychological rationalism.
 2. **Daybreak (1881)**: Subversion of moral prejudices; reclaiming bodily joy and sensory instinct.
@@ -158,7 +175,7 @@ The Übermensch is neither a biological mutant nor a ruthless tyrant, but an aut
 7. **Twilight of the Idols & The Antichrist (1888)**: The combat treatises striking at Western idols with a diagnostic hammer.
 8. **Ecce Homo (1888)**: The singular intellectual autobiography surveying an extraordinary destiny.
 
-## Chapter 8: Postmodern Reception and Twentieth-Century Reclamation
+## Chapter 9: Postmodern Reception and Twentieth-Century Reclamation
 
 Following de-Nazification efforts led by Walter Kaufmann in America and Colli-Montinari in Europe, Nietzsche became the philosophical catalyst of late twentieth-century Continental thought:
 - **Martin Heidegger**: Read Nietzsche as the culmination of Western metaphysics.
@@ -166,7 +183,7 @@ Following de-Nazification efforts led by Walter Kaufmann in America and Colli-Mo
 - **Michel Foucault**: Adopted Nietzsche's genealogy to expose how carceral, psychiatric, and sexual discourses construct institutional power.
 - **Jacques Derrida**: Analyzed Nietzsche's polymorphic styles as the foundation for deconstruction.
 
-## Chapter 9: Nietzsche in the Twenty-First Century: Post-Truth, AI, and Transhumanism
+## Chapter 10: Nietzsche in the Twenty-First Century: Post-Truth, AI, and Transhumanism
 
 In the contemporary world, Nietzsche's perspectivism is frequently misunderstood as license for post-truth cynicism and conspiracy narratives. However, Nietzsche judged interpretations rigorously by their capacity to promote flourishing rather than resentment.
 
