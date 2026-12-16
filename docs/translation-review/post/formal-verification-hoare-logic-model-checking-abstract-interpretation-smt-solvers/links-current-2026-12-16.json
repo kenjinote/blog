@@ -80,17 +80,17 @@
     },
     {
       "url": "https://lean-lang.org/doc/reference/latest/",
-      "status": null,
-      "finalUrl": null,
-      "result": "unverified_by_script",
-      "detail": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1032)>"
+      "status": 206,
+      "finalUrl": "https://lean-lang.org/doc/reference/latest/",
+      "result": "reachable_get_range",
+      "detail": "HTTP GET with Range: bytes=0-0 via PowerShell Invoke-WebRequest; checked 2026-12-16"
     },
     {
       "url": "https://lean-lang.org/doc/reference/latest/Elaboration-and-Compilation/#the-kernel",
-      "status": null,
-      "finalUrl": null,
-      "result": "unverified_by_script",
-      "detail": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1032)>"
+      "status": 206,
+      "finalUrl": "https://lean-lang.org/doc/reference/latest/Elaboration-and-Compilation/#the-kernel",
+      "result": "reachable_get_range",
+      "detail": "HTTP GET with Range: bytes=0-0 via PowerShell Invoke-WebRequest; checked 2026-12-16"
     },
     {
       "url": "https://people.eecs.berkeley.edu/~russell/classes/cs289/f04/readings/Bryant%3A1986.pdf",
@@ -136,17 +136,17 @@
     },
     {
       "url": "https://sel4.org/Verification/proofs.html",
-      "status": null,
-      "finalUrl": null,
-      "result": "unverified_by_script",
-      "detail": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1032)>"
+      "status": 200,
+      "finalUrl": "https://sel4.org/Verification/proofs.html",
+      "result": "reachable_get_range",
+      "detail": "HTTP GET with Range: bytes=0-0 via PowerShell Invoke-WebRequest; checked 2026-12-16"
     },
     {
       "url": "https://sel4.systems/Research/pdfs/sel4-formal-verification-os-kernel.pdf",
-      "status": null,
-      "finalUrl": null,
-      "result": "unverified_by_script",
-      "detail": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1032)>"
+      "status": 200,
+      "finalUrl": "https://sel4.systems/Research/pdfs/sel4-formal-verification-os-kernel.pdf",
+      "result": "reachable_get_range",
+      "detail": "HTTP GET with Range: bytes=0-0 via PowerShell Invoke-WebRequest; checked 2026-12-16"
     },
     {
       "url": "https://spinroot.com/spin/Man/ltl.html",
@@ -162,10 +162,10 @@
     },
     {
       "url": "https://trustworthy.systems/projects/OLD/l4.verified/numbers",
-      "status": null,
-      "finalUrl": null,
-      "result": "unverified_by_script",
-      "detail": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1032)>"
+      "status": 200,
+      "finalUrl": "https://trustworthy.systems/projects/OLD/l4.verified/numbers",
+      "result": "reachable_get_range",
+      "detail": "HTTP GET with Range: bytes=0-0 via PowerShell Invoke-WebRequest; checked 2026-12-16"
     },
     {
       "url": "https://www.amazon.science/blog/how-we-built-cedar-with-automated-reasoning-and-differential-testing",

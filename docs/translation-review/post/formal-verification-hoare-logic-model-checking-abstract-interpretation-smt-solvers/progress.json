@@ -158,7 +158,8 @@
     "第1.1節の二分探索障害について、約9年未発見という中心的な史実を述べるAR/DE/ES/FR/HI/ID/PT/RUにBloch本人のGoogle Research報告を追加。出典はEN/JA/KO/zh-cn/zh-tw版の記載と同じ。有限ドメインの網羅例外を補った10翻訳と合わせ、13版でテストの一般的限界とJava境界条件の逸話を再照合。",
     "第1.2節の短縮版11言語に残っていた、Riceの定理を「任意のバグ」へ適用する広すぎる説明を修正。停止問題は任意プログラム/入力の終了判定、Riceは部分計算可能関数の非自明な外延性質に限定した。ゼロ除算など個別の実行時イベントには別の形式化・還元が必要と明記し、短縮版にない「上記の還元」の誤参照を除去。",
     "第1.3節を13版で再比較。指定性質・モデル・仮定の範囲、健全な過大近似でモデル化した危険状態が除外される条件、人手の不変条件、alarm/unknown/timeout、停止問題から一部一般問題への還元という要点を確認。短縮11版のMermaid図にも第4の対話的定理証明を含むノードがあることを確認。第3.1節のLTL/CTL safety/liveness例とスケジューラ公平性の限定を翻訳版で再照合し、現時点で追加修正は不要と判断。いずれも部分範囲で、全文校閲完了ではない。",
-    "第3.2節を13版で横断確認。詳細版と短縮版で見出し構造は異なるが、SPINにおけるLTL否定式のBüchi構成・同期積・受理サイクルとTLCへの非一般化、BDDサイズのモデル/変数順依存、BMCの有界SAT/UNSAT範囲とk帰納の基底・帰納条件、IC3/PDRの安全性用途、DynamoDB複製アルゴリズムの35高水準ステップ最短反例とモデル範囲の限定が保たれていることを確認。関連出典は進捗記録の既存一次資料確認を参照。本文修正は不要と判断したが、残りの節、図表レンダリング、全リンク確認は未完了。"
+    "第3.2節を13版で横断確認。詳細版と短縮版で見出し構造は異なるが、SPINにおけるLTL否定式のBüchi構成・同期積・受理サイクルとTLCへの非一般化、BDDサイズのモデル/変数順依存、BMCの有界SAT/UNSAT範囲とk帰納の基底・帰納条件、IC3/PDRの安全性用途、DynamoDB複製アルゴリズムの35高水準ステップ最短反例とモデル範囲の限定が保たれていることを確認。関連出典は進捗記録の既存一次資料確認を参照。本文修正は不要と判断したが、残りの節、図表レンダリング、全リンク確認は未完了。",
+    "2026-12-16: 未確認だった5件をHTTP GET Rangeリクエストで再確認（Lean公式リファレンス2件は206、seL4公式ページ/論文PDFとTrustworthy Systemsの数値ページは200）。リンク台帳39件すべてに応答コードを記録した。これはURL到達性の確認であり、ブラウザ描画・各ページ本文との引用整合性・公開サイトの全内部リンク監査完了を意味しない。"
   ],
   "checks": {
     "meaning": {
@@ -1328,7 +1329,7 @@
     },
     "interpretation": "Structural signal only; missing headings do not prove omitted meaning because content may be consolidated under other headings. Full paragraph-level comparison remains required."
   },
-  "nextAction": "Continue the full edition-by-edition audit of remaining article paragraphs and formulas, checking section-to-section translation coverage and link destinations; then perform rendered verification. Do not register the article in the completed-review ledger until the entire scope is finished.",
+  "nextAction": "全13版で残りの節・段落・数式・コード・リンク先本文を順に照合し、差分を修正してハッシュを更新する。完了後にHugo生成HTML、言語間リンク・hreflang、公開後の実ページを確認する。この記事全体の校閲と確認が終わるまでは完了台帳へ登録しない。",
   "renderedBuildCheck": {
     "date": "2026-12-16",
     "command": "hugo --contentDir .tmp-formal-review-content-20261216/content --destination .tmp-formal-review-public-20261216g --cacheDir <absolute task cache> --noBuildLock --minify --buildFuture --baseURL https://kenji.blog/",
