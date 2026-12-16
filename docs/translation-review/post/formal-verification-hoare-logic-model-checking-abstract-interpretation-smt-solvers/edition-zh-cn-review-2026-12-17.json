@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/index.zh-cn.md": {
+      "source": "post/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/index.ja.md",
+      "reviewedAt": "2026-12-17",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "sourceHash": "f0959a205ddd40f678552fdcfb752fb7cfd6775e380e36e9b4b16b64e94b26cc",
+      "translationHash": "02251ad17558815ea4947a436fea71e8e1dc450222caf1ee2f4973e798789c96",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the full Simplified Chinese edition against the Japanese source and topic evidence: finite testing; Java overflow; Halting/Rice scope; sound over-approximation; Hoare/wp and termination; Dafny binary search; SMT/symbolic execution; finite-model assumptions, LTL/CTL and fairness; SPIN/Büchi, BDD/BMC/k-induction/IC3; DynamoDB; Ariane 5; abstract interpretation/Astrée; numeric domains; Coq/Rocq, Lean, Isabelle, CompCert and seL4; comparison and AI conclusion. This is a concise edition; claims and limitations included in it were checked."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terminology for extensional properties of partial computable functions, partial/total correctness, weakest precondition, ranking function, SMT, Kripke structures, safety/liveness, Büchi automata, Galois connection, widening and proof kernels."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared 2^128 input arithmetic and year estimate, Rice theorem scope, soundness implication, Hoare/wp rules, binary-search invariants and decreases measure, LTL/CTL formulas, Buechi-product criterion, BMC bound, abstract interpretation Galois/post-fixpoint conditions, numeric-domain costs and case-study values with Japanese/topic records. Simplified Chinese browser rendering produced 83 KaTeX expressions without errors."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Java and Dafny executable token sequences match the English/Japanese detailed editions after comments/formatting are ignored. The concise edition omits the optional Python simulation and separate C example. Code was compared statically, not executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "The Simplified Chinese source has 33 unique external URLs; all render as href targets. All 13 locale alternate URLs resolve in the final article-slice build. There are 14 hreflang annotations including x-default; x-default and ja point to the same Japanese URL."
+        }
+      },
+      "summary": "Completed a full-edition AI comparison of the current Simplified Chinese translation against Japanese and article topic-level records. Removed repeated liveness/fairness and numeric-domain cost paragraphs. Verified formulas, Java/Dafny tokens, citation targets and the generated localized page. This concise edition does not claim structural parity.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "Java and Dafny examples were compared statically, not executed.",
+        "The localized edition is concise and omits the optional Python simulation and separate C example; source structure and detail are condensed.",
+        "The isolated article-slice build and local links passed; publication and live-site verification remain pending.",
+        "The sitewide review queue remains in progress."
+      ]
+    }
+  }
+}

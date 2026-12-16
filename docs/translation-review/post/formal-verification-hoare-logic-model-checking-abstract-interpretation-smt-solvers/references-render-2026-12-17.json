@@ -256,6 +256,56 @@
       "hreflangAnnotations": 14,
       "localeTargetsPresent": 13,
       "note": "The x-default alternate and ja alternate intentionally share the Japanese URL."
+    },
+    "allPagesFinal": {
+      "pagesChecked": 13,
+      "failed": 0,
+      "locales": [
+        "ja",
+        "en",
+        "ar",
+        "de",
+        "es",
+        "fr",
+        "hi",
+        "id",
+        "ko",
+        "pt",
+        "ru",
+        "zh-cn",
+        "zh-tw"
+      ],
+      "note": "All 13 localized article pages rendered in the final isolated article-slice build. Per-page math, diagram, duplicate-ID and browser status details are in the generated report."
+    },
+    "zh-cnPage": {
+      "lang": "zh-cn",
+      "httpStatus": 200,
+      "mathRendered": 83,
+      "mathErrors": 0,
+      "diagramsRendered": 2,
+      "diagramErrors": 0,
+      "duplicateIds": 0,
+      "pageErrors": [],
+      "externalUrls": 33,
+      "missingSourceExternalUrls": [],
+      "hreflangAnnotations": 14,
+      "localeTargetsPresent": 13,
+      "note": "The x-default alternate and ja alternate intentionally share the Japanese URL."
+    },
+    "zh-twPage": {
+      "lang": "zh-tw",
+      "httpStatus": 200,
+      "mathRendered": 83,
+      "mathErrors": 0,
+      "diagramsRendered": 2,
+      "diagramErrors": 0,
+      "duplicateIds": 0,
+      "pageErrors": [],
+      "externalUrls": 33,
+      "missingSourceExternalUrls": [],
+      "hreflangAnnotations": 14,
+      "localeTargetsPresent": 13,
+      "note": "The x-default alternate and ja alternate intentionally share the Japanese URL."
     }
   },
   "notes": [
@@ -269,6 +319,8 @@
     "The Indonesian liveness/fairness and numeric-domain complexity repetitions were removed before the Indonesian slice build. The page passed math, diagram, duplicate-ID, external-link and hreflang-target checks.",
     "Removed repeated Korean liveness/fairness and numeric-domain cost paragraphs before the Korean article-slice build. The page passed math, diagram, duplicate-ID, external-link and hreflang-target checks.",
     "Removed repeated Portuguese liveness/fairness and numerical-domain cost paragraphs before the Portuguese article-slice build. The page passed math, diagram, duplicate-ID, external-link and hreflang-target checks.",
-    "Removed repeated Russian liveness/fairness and numeric-domain complexity paragraphs before the Russian article-slice build. The page passed math, diagram, duplicate-ID, external-link and hreflang-target checks."
+    "Removed repeated Russian liveness/fairness and numeric-domain complexity paragraphs before the Russian article-slice build. The page passed math, diagram, duplicate-ID, external-link and hreflang-target checks.",
+    "The Simplified Chinese liveness/fairness and numeric-domain cost repetitions were removed before the final 13-page article-slice build. This locale passed math, diagram, duplicate-ID, external-link and hreflang-target checks.",
+    "The Traditional Chinese liveness/fairness and numeric-domain cost repetitions were removed before the final 13-page article-slice build. This locale passed math, diagram, duplicate-ID, external-link and hreflang-target checks."
   ]
 }

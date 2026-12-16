@@ -30955,6 +30955,26 @@
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/edition-ru-review-2026-12-17.json",
       "evidenceHash": "9352d4d3b6c0d9e134da50beb118e088129abb7df7c3033c1b7992c2f677272e"
+    },
+    "post/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/index.zh-cn.md": {
+      "source": "post/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/index.ja.md",
+      "reviewedAt": "2026-12-17",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "f0959a205ddd40f678552fdcfb752fb7cfd6775e380e36e9b4b16b64e94b26cc",
+      "translationHash": "02251ad17558815ea4947a436fea71e8e1dc450222caf1ee2f4973e798789c96",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/edition-zh-cn-review-2026-12-17.json",
+      "evidenceHash": "69941710e0e9ada430825e25a1ad97613145fc83b0b5d645e260160d9d7e7810"
+    },
+    "post/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/index.zh-tw.md": {
+      "source": "post/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/index.ja.md",
+      "reviewedAt": "2026-12-17",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "f0959a205ddd40f678552fdcfb752fb7cfd6775e380e36e9b4b16b64e94b26cc",
+      "translationHash": "4b3974eac0ae7b9b8d8dd883fb40be351c0f15ff2bfdebaf48d9f0334898f9ab",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/edition-zh-tw-review-2026-12-17.json",
+      "evidenceHash": "a3d76ee502a29e0666e8bc061069a612c91263bfd5276f75a9fd117ffaeb9963"
     }
   }
 }

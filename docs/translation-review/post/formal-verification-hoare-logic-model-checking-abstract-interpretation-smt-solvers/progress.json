@@ -2,7 +2,7 @@
   "article": "post/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers",
   "date": "2026-12-17",
   "auditor": "Codex (AI)",
-  "status": "partial_ja_en_ar_de_es_fr_hi_id_ko_pt_ru_full_editions_reviewed_remaining_translations_publication_and_live_verification_pending",
+  "status": "all_13_editions_full_editions_reviewed_sitewide_review_publication_live_verification_pending",
   "source": "index.ja.md",
   "existingTranslations": 12,
   "locales": [
@@ -30,7 +30,9 @@
     "id",
     "ko",
     "pt",
-    "ru"
+    "ru",
+    "zh-cn",
+    "zh-tw"
   ],
   "currentHashesAtPartialReview": {
     "index.ar.md": "58ff8d48a641fbf3e750f52522d17e57c178d7c2016f9fa5497b5fb00b83b80d",
@@ -44,8 +46,8 @@
     "index.ko.md": "ff2dbcb81c167fc0e3b44fb76a08c328599b907ae6ff19c4632ebdd1a37258e8",
     "index.pt.md": "f5e92fa2ecf83f4af2e827b99414094d26df2a5c47b4b5c44de0e7889712a37b",
     "index.ru.md": "2da28fc6c32f283f4a4cb4138664ad1d6a8d9131f9c026e7e858b656cd4e057c",
-    "index.zh-cn.md": "d54ac6c107ce212982eeeca7d88d9750b349a4dfafdf581eb5fb153b5e3b0679",
-    "index.zh-tw.md": "708eca6a5fd80fadec2aa6c4f1b8fa06def124b539c36c4b87d3207d217d3b8f"
+    "index.zh-cn.md": "02251ad17558815ea4947a436fea71e8e1dc450222caf1ee2f4973e798789c96",
+    "index.zh-tw.md": "4b3974eac0ae7b9b8d8dd883fb40be351c0f15ff2bfdebaf48d9f0334898f9ab"
   },
   "reviewedAreas": [
     "日本語原文・英語版の技術説明を照合し、有限テストの一般化、Dafny int と機械整数の混同、二分探索の反例状態、不変条件の保存説明を修正。Dafnyコードは静的に確認したが実行していない。",
@@ -1389,7 +1391,7 @@
     },
     "interpretation": "Structural signal only; missing headings do not prove omitted meaning because content may be consolidated under other headings. Full paragraph-level comparison remains required."
   },
-  "nextAction": "Continue full-edition review of the remaining 2 Chinese translations, then complete sitewide coverage, publication, and live-site verification. Japanese, English, Arabic, German, Spanish, French, Hindi, Indonesian, Korean, Portuguese, and Russian have full-edition AI reviews recorded; Arabic, German, Spanish, French, Hindi, Indonesian, Korean, Portuguese, and Russian render/link checks passed in isolated article-slice builds.",
+  "nextAction": "The priority article now has full-edition AI reviews recorded for all 13 available editions. Continue the sitewide review queue, then complete a full-site build, publication and post-publication live verification.",
   "renderedBuildCheck": {
     "date": "2026-12-16",
     "command": "hugo --contentDir <temporary content directory containing the article bundle> --destination <temporary output> --minify --disableKinds home,section,taxonomy,term,RSS,sitemap,robotsTXT",
