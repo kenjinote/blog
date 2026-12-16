@@ -16,7 +16,7 @@ image: "eyecatch.jpg"
 
 ## 第1章：極限程式設計 (XP) 與持續整合的誕生
 
-在軟體工程的歷史中，持續整合 (Continuous Integration: CI) 這個概念的明確定義，要追溯到 1990 年代後期由 Kent Beck 等人提倡的「極限程式設計 (XP)」。
+持續整合 (Continuous Integration: CI) 是一種頻繁整合變更，並透過建置與測試逐次驗證的開發實踐。Kent Beck 等人在 1990 年代後期提倡的極限程式設計 (XP)，是協助團隊普及並系統化這項實踐的重要範例。CI 的歷史不能只歸因於 XP。
 
 當時的開發環境主流是所謂的「大爆炸整合 (Big Bang Integration)」。每位開發者花費數週甚至數個月的時間獨立編寫程式碼，最後再試圖將所有程式碼結合（整合）在一起。然而，在這個時刻，幾乎必然會掀起「合併衝突的風暴」。光是找出是誰的變更導致系統崩潰，就浪費了大量時間。
 
@@ -24,7 +24,7 @@ XP 試圖透過「頻繁整合」來解決這個問題。開發者每天多次�
 
 ## 第2章：Hudson (Jenkins) 帶來的自動化民主化
 
-2000 年代中期，將 CI 概念從少數先進團隊普及到全世界開發現場的功臣登場了。那就是「Hudson」，也就是後來的「Jenkins」。
+2000 年代中期，「Hudson」（後來的「Jenkins」）開始作為 CI 自動化工具廣泛使用。
 
 由川口耕介開發的 Hudson，作為一個基於 Java 的開源 CI 伺服器，獲得了爆炸性的受歡迎程度。Jenkins 的劃時代之處在於其強大的外掛程式生態系統。它可以無縫地將版本控制系統（如 Subversion 和 Git）、建置工具（如 Ant、Maven、Gradle）、測試框架，甚至通知工具（如電子郵件和 Slack）等各種工具連接起來。
 
@@ -38,7 +38,7 @@ graph TD
     E -- "失敗" --> G["錯誤通知"]
 ```
 
-Jenkins 從工程師手中奪走了「建置大叔」這個過於依賴個人的角色，並將 CI/CD 流程民主化。團隊開始關注程式碼品質，以維持儀表板上的「藍球（成功）」，而一旦出現「紅球（失敗）」，就立即修復的文化也隨之扎根。
+Jenkins 透過外掛程式連結多種工具，讓團隊更容易採用自動化建置與測試。分享建置結果也有助於團隊提早發現並修正失敗。
 
 然而，Jenkins 也存在一些挑戰。它需要進行伺服器的營運維護，而且很容易陷入外掛程式依賴關係複雜化的「外掛地獄」。此外，設定通常是透過 GUI 進行，從基礎設施即代碼 (Infrastructure as Code) 的角度來看，也有不盡完善之處。
 
@@ -46,17 +46,17 @@ Jenkins 從工程師手中奪走了「建置大叔」這個過於依賴個人的
 
 2013 年 Docker 的出現，讓軟體開發的典範發生了戲劇性的變化。容器技術讓「在我的環境裡會動 (It works on my machine)」這句古老的藉口成為歷史。
 
-CI/CD 與容器技術的融合，大幅提升了交付的確定性。透過將應用程式及其依賴關係（函式庫、執行環境等）全部打包到容器映像檔中，徹底消除了開發環境、測試環境和正式環境之間的差異。
+CI/CD 與容器結合，有助於讓環境更一致並提升交付的可重現性。將應用程式、函式庫與執行環境打包進映像檔，並不能消除主機核心、硬體、設定或外部服務的所有差異。僅靠容器無法完全消除開發、測試與正式環境之間的差異。
 
-從這個時代開始，CI 流程的最終產出物從「可執行檔案」轉變為「容器映像檔」。建置完成的映像檔會被推送到容器登錄檔 (Container Registry) 中，然後由 CD（持續交付）流程接手，將其部署到各個環境。
+採用容器的團隊可以在可執行檔之外，建立容器映像檔作為 CI 成品。團隊可將映像檔存入登錄檔，再透過 CD 流程發佈並部署到不同環境。成品與發布流程依專案而異。
 
-## 第4章：GitHub Actions 與無伺服器 CI/CD 的崛起
+## 第4章：GitHub Actions 與代管式 CI/CD runner
 
-為了解決 Jenkins 所面臨的基礎設施管理問題，基於雲端的 CI/CD 服務開始崛起。Travis CI 和 CircleCI 等服務開創了先河，隨後由 GitHub 自身提供的「GitHub Actions」確立為業界的實質標準。
+Travis CI、CircleCI 等雲端 CI/CD 服務逐漸普及，成為減少 Jenkins 伺服器管理工作的選項，之後 GitHub 也推出 GitHub Actions。服務選擇取決於既有開發平台、需求、成本與營運方式。
 
-GitHub Actions 最大的優勢在於，程式碼代管的地方與 CI/CD 平台完全整合。只要在儲存庫的 `.github/workflows` 目錄下放置 YAML 檔案（工作流程定義），就能實現各種自動化。
+GitHub Actions 可定義回應 GitHub 儲存庫事件的工作流程，通常以 YAML 檔案存放在 `.github/workflows`。工作可在 GitHub 代管或自行代管的 runner 上執行；權限、網路存取與環境管理取決於設定。
 
-由於它是無伺服器的，開發團隊不需要擔心 CI 伺服器的修補和擴展。此外，透過「Actions」這個可重複使用步驟的概念，開發者可以像玩積木一樣，組合開源社群所建立的無數 Action，來建構複雜的管線 (Pipeline)。
+使用 GitHub 代管的 runner 可減少團隊維護自有 runner 主機的工作。使用自行代管的 runner 時，團隊仍須管理主機與安全性。可將可重複使用的 Action 組合成管線，但也應評估第三方 Action 的權限與可信度。
 
 ```mermaid
 graph LR
@@ -66,17 +66,17 @@ graph LR
     D -- "合併" --> E["正式環境容器建置"]
 ```
 
-## 第5章：GitOps — 透過 Pull 型方法的最終型態
+## 第5章：GitOps — 採用 Pull 模式的狀態管理
 
-CI/CD 的進化終於達到了一個名為「GitOps」的強大典範。由 Weaveworks 提倡的 GitOps 是一種「將 Git 儲存庫作為系統唯一真實來源 (Single Source of Truth)」的方法。
+GitOps 是一種營運實踐：以宣告方式定義受管理系統的期望狀態，由代理從版本控管的來源取得，並持續與實際狀態協調。OpenGitOps 將原則概括為宣告式、版本化且不可變、自動提取、持續協調。Git 儲存庫可作為受管理資源期望狀態的來源，但這不代表系統中的所有事實與祕密都必須放在同一個 Git 儲存庫。
 
-傳統的 CD 工具（如 Jenkins）作為 CI 管線的延伸，採用在建置完成後將部署命令「推送 (Push)」到外部環境（如 Kubernetes 叢集）的方法。然而，在這種「Push 型」方法中，CI 工具需要擁有正式環境的強大權限，因此存在安全風險。此外，如果正式環境的設定被手動更改，Git 上的設定與實際狀態就會產生偏差 (Drift)。
+不使用 GitOps 代理的部署方式，可以由 CI/CD 管線將變更套用到目標環境。管線可能持有該環境的憑證，因此需要管理其權限。無論採用哪種模式，手動變更正式環境都可能造成宣告設定與實際狀態之間的偏差 (drift)。
 
-相對地，ArgoCD 和 Flux 等 GitOps 工具則採用「Pull 型」方法。
+Argo CD 和 Flux 等工具可實作 Pull 模式，由代理取得並協調期望狀態。
 
-1. **宣告式定義**: 將基礎設施和應用程式的期望狀態 (Desired State) 全部作為 Kubernetes Manifest 或 Helm Chart 儲存在 Git 中。
-2. **自動同步**: 在叢集內部運行的 GitOps 代理（如 ArgoCD）會定期監控（拉取, Pull）Git 儲存庫。
-3. **自我修復**: 如果 Git 的定義與實際叢集的狀態有差異，代理會自動偵測到，並根據 Git 的定義修正（同步）叢集的狀態。
+1. **宣告式定義**：透過 Kubernetes Manifest、Helm Chart 等設定，宣告受管理基礎設施與應用程式的期望狀態。
+2. **自動取得**：GitOps 代理從 Git 儲存庫等來源取得期望狀態。取得頻率與通知方式取決於工具設定。
+3. **持續協調**：宣告狀態與實際狀態不同時，代理會偵測差異，並依照設定政策嘗試同步至期望狀態。同步可能失敗，也可能需要額外核准或設定。
 
 ```mermaid
 graph TD
@@ -88,12 +88,20 @@ graph TD
     E -- "自我修復" --> F
 ```
 
-透過 GitOps，部署變成了單純的「Git 提交與合併」。即使發生故障，只要在 Git 上使用 `git revert` 回退到上一個提交，系統就能瞬間恢復到以前的安全狀態。
+透過 GitOps，團隊可在 Git 中審查並記錄期望狀態的變更，再透過代理協調進行部署。要撤銷變更，可在 Git 中將期望設定還原至先前狀態並重新同步。套用不一定即時完成；同步錯誤或資料庫變更也可能使單靠還原 Git 無法安全復原。
 
 ## 結論：為了讓發布變得「無聊」
 
-部署不再是一場充滿恐懼的重大事件。在現代優秀的 CI/CD 和 GitOps 實踐中，發布應該是「如同流水般自然、極度無聊的日常業務」。
+成熟的 CI/CD 與 GitOps 實踐旨在透過可驗證、可重複的程序，讓發布更可預期。
 
-從手動的 FTP 上傳開始，經歷了 XP 的哲學、Jenkins 的外掛生態系統、Docker 的可攜性、GitHub Actions 的無伺服器化，以及 ArgoCD 帶來的 GitOps 自治控制。這段漫長的進化軌跡，全部都是「為了讓人們能專注於真正具創造力工作」的歷史。
+從手動 FTP 上傳、XP 實踐，到 Jenkins 外掛、Docker 環境標準化、GitHub 代管的 Actions runner，以及 GitOps 代理持續協調，這些改變都是為了減少手動工作，並協助開發者專注於有價值的工作。
 
-未來技術仍會持續進化。但是，「透過自動化消除瑣事，加快價值交付週期」這個 CI/CD 的根本思想，將會是永恆不變的。
+技術與營運實踐仍會持續變化。透過自動化減少重複工作，並在確認品質的同時交付價值，仍是設計 CI/CD 時有用的理念。
+
+## 參考資料
+
+- [Docker Docs: Continuous integration with Docker](https://docs.docker.com/build/ci/)
+- [GitHub Docs: Understanding GitHub Actions](https://docs.github.com/en/actions/get-started/understand-github-actions)
+- [GitHub Docs: Self-hosted runners reference](https://docs.github.com/en/actions/reference/runners/self-hosted-runners)
+- [OpenGitOps: GitOps Principles](https://opengitops.dev/)
+- [Argo CD: Automated Sync Policy](https://argo-cd.readthedocs.io/en/stable/user-guide/auto_sync/)

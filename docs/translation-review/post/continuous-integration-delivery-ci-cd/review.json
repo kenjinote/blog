@@ -1,0 +1,453 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/continuous-integration-delivery-ci-cd/index.en.md": {
+      "source": "post/continuous-integration-delivery-ci-cd/index.md",
+      "sourceHash": "e8965fd4fc2199781fee4775a3c52545f5f056d24ffa980161b4544f41d2e607",
+      "translationHash": "ea0b0afd086f9f361d73fca50167c74fe3ca70bae3377f15d323907cda7b1187",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared and corrected the complete English translation against the revised Japanese source. Corrected overclaims about CI history, environment parity from containers, CI artifact universality, GitHub Actions market position and runner operations, GitOps source-of-truth scope and pull/reconciliation behavior, and instant rollback; added matching primary references.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full introduction, five chapters, conclusion, and all three Mermaid diagrams. Replaced categorical and promotional claims with the conditions and qualifications in the revised Japanese source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked continuous integration, build and test, container image and registry, hosted/self-hosted runners, workflows and Actions, desired state, GitOps agents, pull, drift, reconciliation, synchronization, and rollback terminology."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no equations, numerical derivations, or complexity claims."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all three Mermaid workflow diagrams and their labels with the Japanese source. Diagram text was inspected but not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added the same five primary references as the source: Docker CI documentation, GitHub Actions and self-hosted runner documentation, OpenGitOps principles, and Argo CD automated sync policy. All URLs point to official project documentation."
+        }
+      },
+      "limitations": [
+        "Reviewer is Codex (AI); no human or native English-language editor has signed off.",
+        "Mermaid diagrams were inspected as text but not rendered.",
+        "Article-slice build and static route checks passed; no full production build, visual or assistive-technology review, publication, or live verification has been performed."
+      ]
+    },
+    "post/continuous-integration-delivery-ci-cd/index.zh-cn.md": {
+      "source": "post/continuous-integration-delivery-ci-cd/index.md",
+      "sourceHash": "e8965fd4fc2199781fee4775a3c52545f5f056d24ffa980161b4544f41d2e607",
+      "translationHash": "c2368ada11b8e2ea1c44595427d1cfa13fde682677531a85a7273e7e2482bb6e",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared and corrected the complete Simplified Chinese translation against the revised Japanese source. Corrected overclaims about CI history, environment parity from containers, CI artifact universality, GitHub Actions market position and runner operations, GitOps source-of-truth scope and pull/reconciliation behavior, and instant rollback; added matching primary references.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full introduction, five chapters, conclusion, and all three Mermaid diagrams. Replaced categorical and promotional claims with the conditions and qualifications in the revised Japanese source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked continuous integration, build and test, container image and registry, hosted/self-hosted runners, workflows and Actions, desired state, GitOps agents, pull, drift, reconciliation, synchronization, and rollback terminology."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no equations, numerical derivations, or complexity claims."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all three Mermaid workflow diagrams and their labels with the Japanese source. Diagram text was inspected but not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added the same five primary references as the source: Docker CI documentation, GitHub Actions and self-hosted runner documentation, OpenGitOps principles, and Argo CD automated sync policy. All URLs point to official project documentation."
+        }
+      },
+      "limitations": [
+        "Reviewer is Codex (AI); no human or native Simplified Chinese-language editor has signed off.",
+        "Mermaid diagrams were inspected as text but not rendered.",
+        "Article-slice build and static route checks passed; no full production build, visual or assistive-technology review, publication, or live verification has been performed."
+      ]
+    },
+    "post/continuous-integration-delivery-ci-cd/index.es.md": {
+      "source": "post/continuous-integration-delivery-ci-cd/index.md",
+      "sourceHash": "e8965fd4fc2199781fee4775a3c52545f5f056d24ffa980161b4544f41d2e607",
+      "translationHash": "ae99c5c808db0141b4629af6597142995449eacc43f86c65c422a2d31ad7e2b3",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared and corrected the complete Spanish translation against the revised Japanese source. Corrected overclaims about CI history, environment parity from containers, CI artifact universality, GitHub Actions market position and runner operations, GitOps source-of-truth scope and pull/reconciliation behavior, and instant rollback; added matching primary references.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full introduction, five chapters, conclusion, and all three Mermaid diagrams. Replaced categorical and promotional claims with the conditions and qualifications in the revised Japanese source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked continuous integration, build and test, container image and registry, hosted/self-hosted runners, workflows and Actions, desired state, GitOps agents, pull, drift, reconciliation, synchronization, and rollback terminology."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no equations, numerical derivations, or complexity claims."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all three Mermaid workflow diagrams and their labels with the Japanese source. Diagram text was inspected but not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added the same five primary references as the source: Docker CI documentation, GitHub Actions and self-hosted runner documentation, OpenGitOps principles, and Argo CD automated sync policy. All URLs point to official project documentation."
+        }
+      },
+      "limitations": [
+        "Reviewer is Codex (AI); no human or native Spanish-language editor has signed off.",
+        "Mermaid diagrams were inspected as text but not rendered.",
+        "Article-slice build and static route checks passed; no full production build, visual or assistive-technology review, publication, or live verification has been performed."
+      ]
+    },
+    "post/continuous-integration-delivery-ci-cd/index.ko.md": {
+      "source": "post/continuous-integration-delivery-ci-cd/index.md",
+      "sourceHash": "e8965fd4fc2199781fee4775a3c52545f5f056d24ffa980161b4544f41d2e607",
+      "translationHash": "658cd5ba88b157564a1b084f6a8e2a4bf94db124ce4b07376b9987b9007cc630",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared and corrected the complete Korean translation against the revised Japanese source. Corrected overclaims about CI history, environment parity from containers, CI artifact universality, GitHub Actions market position and runner operations, GitOps source-of-truth scope and pull/reconciliation behavior, and instant rollback; added matching primary references.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full introduction, five chapters, conclusion, and all three Mermaid diagrams. Replaced categorical and promotional claims with the conditions and qualifications in the revised Japanese source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked continuous integration, build and test, container image and registry, hosted/self-hosted runners, workflows and Actions, desired state, GitOps agents, pull, drift, reconciliation, synchronization, and rollback terminology."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no equations, numerical derivations, or complexity claims."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all three Mermaid workflow diagrams and their labels with the Japanese source. Diagram text was inspected but not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added the same five primary references as the source: Docker CI documentation, GitHub Actions and self-hosted runner documentation, OpenGitOps principles, and Argo CD automated sync policy. All URLs point to official project documentation."
+        }
+      },
+      "limitations": [
+        "Reviewer is Codex (AI); no human or native Korean-language editor has signed off.",
+        "Mermaid diagrams were inspected as text but not rendered.",
+        "Article-slice build and static route checks passed; no full production build, visual or assistive-technology review, publication, or live verification has been performed."
+      ]
+    },
+    "post/continuous-integration-delivery-ci-cd/index.pt.md": {
+      "source": "post/continuous-integration-delivery-ci-cd/index.md",
+      "sourceHash": "e8965fd4fc2199781fee4775a3c52545f5f056d24ffa980161b4544f41d2e607",
+      "translationHash": "4c9847d94273f01c331fc4c9e6f65808ca8f48db3f26fc7c79abdbe9a49eab61",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared and corrected the complete Portuguese translation against the revised Japanese source. Corrected overclaims about CI history, environment parity from containers, CI artifact universality, GitHub Actions market position and runner operations, GitOps source-of-truth scope and pull/reconciliation behavior, and instant rollback; added matching primary references.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full introduction, five chapters, conclusion, and all three Mermaid diagrams. Replaced categorical and promotional claims with the conditions and qualifications in the revised Japanese source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked continuous integration, build and test, container image and registry, hosted/self-hosted runners, workflows and Actions, desired state, GitOps agents, pull, drift, reconciliation, synchronization, and rollback terminology."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no equations, numerical derivations, or complexity claims."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all three Mermaid workflow diagrams and their labels with the Japanese source. Diagram text was inspected but not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added the same five primary references as the source: Docker CI documentation, GitHub Actions and self-hosted runner documentation, OpenGitOps principles, and Argo CD automated sync policy. All URLs point to official project documentation."
+        }
+      },
+      "limitations": [
+        "Reviewer is Codex (AI); no human or native Portuguese-language editor has signed off.",
+        "Mermaid diagrams were inspected as text but not rendered.",
+        "Article-slice build and static route checks passed; no full production build, visual or assistive-technology review, publication, or live verification has been performed."
+      ]
+    },
+    "post/continuous-integration-delivery-ci-cd/index.zh-tw.md": {
+      "source": "post/continuous-integration-delivery-ci-cd/index.md",
+      "sourceHash": "e8965fd4fc2199781fee4775a3c52545f5f056d24ffa980161b4544f41d2e607",
+      "translationHash": "114b1d44a5bb1cc87aadc53f80cbb8d0c3c54de6a6b660aae1b122c282ade230",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared and corrected the complete Traditional Chinese translation against the revised Japanese source. Corrected overclaims about CI history, environment parity from containers, CI artifact universality, GitHub Actions market position and runner operations, GitOps source-of-truth scope and pull/reconciliation behavior, and instant rollback; added matching primary references.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full introduction, five chapters, conclusion, and all three Mermaid diagrams. Replaced categorical and promotional claims with the conditions and qualifications in the revised Japanese source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked continuous integration, build and test, container image and registry, hosted/self-hosted runners, workflows and Actions, desired state, GitOps agents, pull, drift, reconciliation, synchronization, and rollback terminology."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no equations, numerical derivations, or complexity claims."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all three Mermaid workflow diagrams and their labels with the Japanese source. Diagram text was inspected but not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added the same five primary references as the source: Docker CI documentation, GitHub Actions and self-hosted runner documentation, OpenGitOps principles, and Argo CD automated sync policy. All URLs point to official project documentation."
+        }
+      },
+      "limitations": [
+        "Reviewer is Codex (AI); no human or native Traditional Chinese-language editor has signed off.",
+        "Mermaid diagrams were inspected as text but not rendered.",
+        "Article-slice build and static route checks passed; no full production build, visual or assistive-technology review, publication, or live verification has been performed."
+      ]
+    },
+    "post/continuous-integration-delivery-ci-cd/index.hi.md": {
+      "source": "post/continuous-integration-delivery-ci-cd/index.md",
+      "sourceHash": "e8965fd4fc2199781fee4775a3c52545f5f056d24ffa980161b4544f41d2e607",
+      "translationHash": "a1daf5f2cf78656cf50b5556e9c0693bd93a7bc4c392872a7d7480d2f11edf04",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared and corrected the complete Hindi translation against the revised Japanese source. Corrected overclaims about CI history, environment parity from containers, CI artifact universality, GitHub Actions market position and runner operations, GitOps source-of-truth scope and pull/reconciliation behavior, and instant rollback; added matching primary references.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full introduction, five chapters, conclusion, and all three Mermaid diagrams. Replaced categorical and promotional claims with the conditions and qualifications in the revised Japanese source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked continuous integration, build and test, container image and registry, hosted/self-hosted runners, workflows and Actions, desired state, GitOps agents, pull, drift, reconciliation, synchronization, and rollback terminology."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no equations, numerical derivations, or complexity claims."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all three Mermaid workflow diagrams and their labels with the Japanese source. Diagram text was inspected but not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added the same five primary references as the source: Docker CI documentation, GitHub Actions and self-hosted runner documentation, OpenGitOps principles, and Argo CD automated sync policy. All URLs point to official project documentation."
+        }
+      },
+      "limitations": [
+        "Reviewer is Codex (AI); no human or native Hindi-language editor has signed off.",
+        "Mermaid diagrams were inspected as text but not rendered.",
+        "Article-slice build and static route checks passed; no full production build, visual or assistive-technology review, publication, or live verification has been performed."
+      ]
+    },
+    "post/continuous-integration-delivery-ci-cd/index.fr.md": {
+      "source": "post/continuous-integration-delivery-ci-cd/index.md",
+      "sourceHash": "e8965fd4fc2199781fee4775a3c52545f5f056d24ffa980161b4544f41d2e607",
+      "translationHash": "a9dac7b898c09df78bf1ca728691d37cc4ad85fada3c5b8d10c5d9e5cb7f7a93",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared and corrected the complete French translation against the revised Japanese source. Corrected overclaims about CI history, environment parity from containers, CI artifact universality, GitHub Actions market position and runner operations, GitOps source-of-truth scope and pull/reconciliation behavior, and instant rollback; added matching primary references.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full introduction, five chapters, conclusion, and all three Mermaid diagrams. Replaced categorical and promotional claims with the conditions and qualifications in the revised Japanese source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked continuous integration, build and test, container image and registry, hosted/self-hosted runners, workflows and Actions, desired state, GitOps agents, pull, drift, reconciliation, synchronization, and rollback terminology."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no equations, numerical derivations, or complexity claims."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all three Mermaid workflow diagrams and their labels with the Japanese source. Diagram text was inspected but not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added the same five primary references as the source: Docker CI documentation, GitHub Actions and self-hosted runner documentation, OpenGitOps principles, and Argo CD automated sync policy. All URLs point to official project documentation."
+        }
+      },
+      "limitations": [
+        "Reviewer is Codex (AI); no human or native French-language editor has signed off.",
+        "Mermaid diagrams were inspected as text but not rendered.",
+        "Article-slice build and static route checks passed; no full production build, visual or assistive-technology review, publication, or live verification has been performed."
+      ]
+    },
+    "post/continuous-integration-delivery-ci-cd/index.de.md": {
+      "source": "post/continuous-integration-delivery-ci-cd/index.md",
+      "sourceHash": "e8965fd4fc2199781fee4775a3c52545f5f056d24ffa980161b4544f41d2e607",
+      "translationHash": "2a5e4e7eacb395c8a2d77984d0470efe8055116418c725001de325fcad5b398b",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared and corrected the complete German translation against the revised Japanese source. Corrected overclaims about CI history, environment parity from containers, CI artifact universality, GitHub Actions market position and runner operations, GitOps source-of-truth scope and pull/reconciliation behavior, and instant rollback; added matching primary references.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full introduction, five chapters, conclusion, and all three Mermaid diagrams. Replaced categorical and promotional claims with the conditions and qualifications in the revised Japanese source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked continuous integration, build and test, container image and registry, hosted/self-hosted runners, workflows and Actions, desired state, GitOps agents, pull, drift, reconciliation, synchronization, and rollback terminology."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no equations, numerical derivations, or complexity claims."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all three Mermaid workflow diagrams and their labels with the Japanese source. Diagram text was inspected but not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added the same five primary references as the source: Docker CI documentation, GitHub Actions and self-hosted runner documentation, OpenGitOps principles, and Argo CD automated sync policy. All URLs point to official project documentation."
+        }
+      },
+      "limitations": [
+        "Reviewer is Codex (AI); no human or native German-language editor has signed off.",
+        "Mermaid diagrams were inspected as text but not rendered.",
+        "Article-slice build and static route checks passed; no full production build, visual or assistive-technology review, publication, or live verification has been performed."
+      ]
+    },
+    "post/continuous-integration-delivery-ci-cd/index.ar.md": {
+      "source": "post/continuous-integration-delivery-ci-cd/index.md",
+      "sourceHash": "e8965fd4fc2199781fee4775a3c52545f5f056d24ffa980161b4544f41d2e607",
+      "translationHash": "0f980ef83d47aa17f67a749b153ebbe1840563cb3524b083e9a186dcdfe82ef3",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared and corrected the complete Arabic translation against the revised Japanese source. Corrected overclaims about CI history, environment parity from containers, CI artifact universality, GitHub Actions market position and runner operations, GitOps source-of-truth scope and pull/reconciliation behavior, and instant rollback; added matching primary references.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full introduction, five chapters, conclusion, and all three Mermaid diagrams. Replaced categorical and promotional claims with the conditions and qualifications in the revised Japanese source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked continuous integration, build and test, container image and registry, hosted/self-hosted runners, workflows and Actions, desired state, GitOps agents, pull, drift, reconciliation, synchronization, and rollback terminology."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no equations, numerical derivations, or complexity claims."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all three Mermaid workflow diagrams and their labels with the Japanese source. Diagram text was inspected but not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added the same five primary references as the source: Docker CI documentation, GitHub Actions and self-hosted runner documentation, OpenGitOps principles, and Argo CD automated sync policy. All URLs point to official project documentation."
+        }
+      },
+      "limitations": [
+        "Reviewer is Codex (AI); no human or native Arabic-language editor has signed off.",
+        "Mermaid diagrams were inspected as text but not rendered.",
+        "Article-slice build and static route checks passed; no full production build, visual or assistive-technology review, publication, or live verification has been performed."
+      ]
+    },
+    "post/continuous-integration-delivery-ci-cd/index.ru.md": {
+      "source": "post/continuous-integration-delivery-ci-cd/index.md",
+      "sourceHash": "e8965fd4fc2199781fee4775a3c52545f5f056d24ffa980161b4544f41d2e607",
+      "translationHash": "b71625600fc72ee954d06b5d058689c2a1d58b41261514095cbb819064ceafa3",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared and corrected the complete Russian translation against the revised Japanese source. Corrected overclaims about CI history, environment parity from containers, CI artifact universality, GitHub Actions market position and runner operations, GitOps source-of-truth scope and pull/reconciliation behavior, and instant rollback; added matching primary references.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full introduction, five chapters, conclusion, and all three Mermaid diagrams. Replaced categorical and promotional claims with the conditions and qualifications in the revised Japanese source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked continuous integration, build and test, container image and registry, hosted/self-hosted runners, workflows and Actions, desired state, GitOps agents, pull, drift, reconciliation, synchronization, and rollback terminology."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no equations, numerical derivations, or complexity claims."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all three Mermaid workflow diagrams and their labels with the Japanese source. Diagram text was inspected but not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added the same five primary references as the source: Docker CI documentation, GitHub Actions and self-hosted runner documentation, OpenGitOps principles, and Argo CD automated sync policy. All URLs point to official project documentation."
+        }
+      },
+      "limitations": [
+        "Reviewer is Codex (AI); no human or native Russian-language editor has signed off.",
+        "Mermaid diagrams were inspected as text but not rendered.",
+        "Article-slice build and static route checks passed; no full production build, visual or assistive-technology review, publication, or live verification has been performed."
+      ]
+    },
+    "post/continuous-integration-delivery-ci-cd/index.id.md": {
+      "source": "post/continuous-integration-delivery-ci-cd/index.md",
+      "sourceHash": "e8965fd4fc2199781fee4775a3c52545f5f056d24ffa980161b4544f41d2e607",
+      "translationHash": "13b26c9feacf78eb8e35bb427af4e6473d54f816c3c831cc2367460bddf9933b",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared and corrected the complete Indonesian translation against the revised Japanese source. Corrected overclaims about CI history, environment parity from containers, CI artifact universality, GitHub Actions market position and runner operations, GitOps source-of-truth scope and pull/reconciliation behavior, and instant rollback; added matching primary references.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full introduction, five chapters, conclusion, and all three Mermaid diagrams. Replaced categorical and promotional claims with the conditions and qualifications in the revised Japanese source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked continuous integration, build and test, container image and registry, hosted/self-hosted runners, workflows and Actions, desired state, GitOps agents, pull, drift, reconciliation, synchronization, and rollback terminology."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no equations, numerical derivations, or complexity claims."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all three Mermaid workflow diagrams and their labels with the Japanese source. Diagram text was inspected but not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added the same five primary references as the source: Docker CI documentation, GitHub Actions and self-hosted runner documentation, OpenGitOps principles, and Argo CD automated sync policy. All URLs point to official project documentation."
+        }
+      },
+      "limitations": [
+        "Reviewer is Codex (AI); no human or native Indonesian-language editor has signed off.",
+        "Mermaid diagrams were inspected as text but not rendered.",
+        "Article-slice build and static route checks passed; no full production build, visual or assistive-technology review, publication, or live verification has been performed."
+      ]
+    }
+  },
+  "build": {
+    "date": "2026-12-16",
+    "reviewer": "Codex (AI)",
+    "reviewKind": "ai",
+    "command": "hugo --contentDir <temporary article-only content directory> --destination <temporary output> --minify --disableKinds home,section,taxonomy,term,RSS,sitemap,robotsTXT",
+    "hugoVersion": "0.139.0 extended windows/amd64",
+    "result": "success",
+    "generatedLocalizedArticlePages": 13,
+    "staticHtmlChecks": "All 13 localized pages passed language, canonical, hreflang uniqueness and target, Mermaid-source presence, duplicate-ID, and replacement-character checks.",
+    "evidence": "docs/translation-review/post/continuous-integration-delivery-ci-cd/render-2026-12-16.json",
+    "limitations": [
+      "This is an isolated article-slice build, not a full production-site build.",
+      "Mermaid source blocks were checked in generated HTML but not client-side rendered or visually inspected.",
+      "No browser, assistive-technology, deployed-page, or post-publication review was performed."
+    ]
+  }
+}

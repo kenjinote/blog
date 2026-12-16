@@ -16,7 +16,7 @@ This manual deployment was the prime example of "toil" (unproductive repetitive 
 
 ## Chapter 1: Extreme Programming (XP) and the Birth of Continuous Integration
 
-In the history of software engineering, the concept of Continuous Integration (CI) was clearly defined in "Extreme Programming (XP)", advocated by Kent Beck and others in the late 1990s.
+Continuous Integration (CI) is a development practice of integrating changes frequently and validating them with builds and tests. Extreme Programming (XP), advocated by Kent Beck and others in the late 1990s, is a prominent example that helped popularize and formalize this practice for teams. The history of CI cannot be attributed to XP alone.
 
 At the time, a method called "Big Bang Integration" was mainstream in development. Each developer would write code independently over weeks or months, and finally attempt to combine (integrate) all the code at the end. However, this moment almost always brought a "storm of merge conflicts". A massive amount of time was wasted just identifying whose changes broke the system.
 
@@ -24,7 +24,7 @@ XP attempted to solve this problem by "integrating frequently". Developers merge
 
 ## Chapter 2: The Democratization of Automation by Hudson (Jenkins)
 
-In the mid-2000s, a key player emerged that spread the concept of CI from a few progressive teams to development sites worldwide. That was "Hudson", later known as "Jenkins".
+In the mid-2000s, "Hudson", later known as "Jenkins", became widely used as a tool for automating CI.
 
 Developed by Kohsuke Kawaguchi, Hudson gained explosive popularity as a Java-based open-source CI server. What made Jenkins groundbreaking was its powerful plugin ecosystem. It could seamlessly integrate with version control systems (Subversion, Git), build tools (Ant, Maven, Gradle), test frameworks, and even notification tools (Email, Slack, etc.).
 
@@ -38,7 +38,7 @@ graph TD
     E -- "Failure" --> G["Error Notification"]
 ```
 
-Jenkins took away the personalized role of the "build guy" from engineers and democratized the CI/CD process. Teams began paying attention to code quality to maintain the "blue ball" (success) on the dashboard, and a culture of immediately fixing the code when a "red ball" (failure) appeared took root.
+Jenkins connected a wide range of tools through plugins, making automated builds and tests easier for teams to adopt. Sharing build results also helped teams find and fix failures earlier.
 
 However, Jenkins also had challenges. It required server operation and maintenance, and it was easy to fall into "plugin hell" where plugin dependencies became complicated. Furthermore, settings were often done via GUI, which was insufficient from the perspective of Infrastructure as Code.
 
@@ -46,17 +46,17 @@ However, Jenkins also had challenges. It required server operation and maintenan
 
 When Docker appeared in 2013, the software development paradigm changed dramatically. The old excuse "It works on my machine" became a thing of the past thanks to container technology.
 
-The convergence of CI/CD and container technology dramatically increased delivery certainty. By packaging the application and all its dependencies (libraries, runtimes, etc.) into a container image, environment differences between development, testing, and production environments were completely eliminated.
+Combining CI/CD with containers can make it easier to align environments and improve delivery reproducibility. Packaging an application, libraries, and runtimes into an image does not remove every difference in host kernels, hardware, configuration, or external services. Containers alone cannot completely eliminate differences among development, test, and production environments.
 
-From this era, the final product of the CI process shifted from "executable files" to "container images". The built image is pushed to a container registry, and the CD (Continuous Delivery) process takes over to deploy it to each environment.
+Teams that use containers may create container images as CI artifacts alongside executable files. They can store the images in a registry and use a CD process to distribute and deploy them to environments. Artifacts and release procedures vary by project.
 
-## Chapter 4: GitHub Actions and the Rise of Serverless CI/CD
+## Chapter 4: GitHub Actions and Managed CI/CD Runners
 
-Emerging to solve the infrastructure management challenges of Jenkins were cloud-based CI/CD services. Travis CI and CircleCI paved the way, and then "GitHub Actions", provided by GitHub itself, became established as the industry's de facto standard.
+Cloud CI/CD services such as Travis CI and CircleCI became alternatives for reducing Jenkins server-management work, and GitHub later introduced GitHub Actions. The choice of service depends on a team's existing development platform, requirements, costs, and operating model.
 
-The biggest advantage of GitHub Actions is that the place where the code is hosted and the CI/CD platform are completely integrated. Simply placing a YAML file (workflow definition) in the `.github/workflows` directory of the repository enables all kinds of automation.
+GitHub Actions lets teams define workflows that respond to GitHub repository events. Workflows are usually kept as YAML files in `.github/workflows`. Jobs can run on GitHub-hosted or self-hosted runners; the required permissions, network access, and environment management depend on the configuration.
 
-Being serverless means development teams don't have to worry about patching or scaling the CI server. Also, the concept of reusable steps called "Actions" allowed developers to combine countless Actions created by the open-source community to build complex pipelines like building blocks.
+GitHub-hosted runners reduce the need for teams to maintain their own runner hosts. With self-hosted runners, teams still manage the hosts and their security. Reusable Actions can be combined into pipelines, but teams should also assess the permissions and trustworthiness of third-party Actions.
 
 ```mermaid
 graph LR
@@ -66,17 +66,17 @@ graph LR
     D -- "Merge" --> E["Build Production Container"]
 ```
 
-## Chapter 5: GitOps — The Ultimate Form via Pull-based Approach
+## Chapter 5: GitOps — State Management with a Pull-based Approach
 
-The evolution of CI/CD finally reached a powerful paradigm called "GitOps". Advocated by Weaveworks, GitOps is an approach that "makes the Git repository the Single Source of Truth for the system".
+GitOps is an operating practice in which the desired state of managed systems is declared, retrieved by agents from a version-controlled source, and continuously reconciled with actual state. OpenGitOps describes the principles as declarative, versioned and immutable, pulled automatically, and continuously reconciled. A Git repository can be the source of desired state for managed resources; this does not mean every fact or secret in a system belongs in one Git repository.
 
-Traditional CD tools (like Jenkins) took a "Push" approach where deployment commands were pushed to external environments (like Kubernetes clusters) after the build completed, as an extension of the CI pipeline. However, this "Push type" required the CI tool to have powerful permissions for the production environment, presenting security risks. Also, if production environment settings were manually changed, there was a problem of divergence (drift) between the settings on Git and the actual state.
+Deployments that do not use a GitOps agent can apply changes to a target environment from a CI/CD pipeline. Such a pipeline may hold credentials for the environment, so its permissions need to be managed. With any deployment model, manual production changes can create drift between declared configuration and actual state.
 
-In contrast, GitOps tools like ArgoCD and Flux adopt a "Pull-based" approach.
+GitOps tools such as Argo CD and Flux can implement a pull-based design in which agents retrieve and reconcile desired state.
 
-1. **Declarative Definition**: All desired states of infrastructure and applications are stored in Git as Kubernetes manifests or Helm charts.
-2. **Automated Synchronization**: A GitOps agent (like ArgoCD) running inside the cluster periodically monitors (Pulls) the Git repository.
-3. **Self-Healing**: If there is a difference between the Git definition and the actual cluster state, the agent automatically detects it and fixes (synchronizes) the cluster state to match the Git definition.
+1. **Declarative definition**: Declare the desired state of managed infrastructure and applications in Kubernetes manifests, Helm charts, or similar configuration.
+2. **Automatic retrieval**: A GitOps agent retrieves desired state from a source such as a Git repository. The polling interval and notification method depend on the tool's configuration.
+3. **Continuous reconciliation**: If declared and actual state differ, the agent detects the difference and attempts to synchronize toward the desired state according to its configured policy. Syncs can fail or require additional approval or configuration.
 
 ```mermaid
 graph TD
@@ -88,12 +88,20 @@ graph TD
     E -- "Self-Healing" --> F
 ```
 
-With GitOps, deployment has become merely a "Git commit and merge". Even if a failure occurs, the system instantly rolls back to the previous safe state simply by executing `git revert` to the previous commit on Git.
+With GitOps, teams can review and record changes to desired state in Git, then deploy through agent reconciliation. To revert a change, they can restore the desired configuration to an earlier state in Git and reconcile again. This is not necessarily immediate, and sync errors or database changes can mean that reverting Git alone is not a safe recovery.
 
 ## Conclusion: Making Releases "Boring"
 
-Deployment is no longer a major event filled with terror. In the practice of modern excellent CI/CD and GitOps, a release should be a "perfectly natural and extremely boring daily task, like flowing water."
+Mature CI/CD and GitOps practices aim to make releases more predictable through verifiable, repeatable procedures.
 
-Starting from manual FTP uploads, through the philosophy of XP, the plugin ecosystem of Jenkins, the portability of Docker, the serverless nature of GitHub Actions, and the autonomous control of GitOps brought by ArgoCD. This long trajectory of evolution has entirely been a history of "letting humans focus on truly creative work."
+From manual FTP uploads and XP practices to Jenkins plugins, environment standardization with Docker, managed GitHub Actions runners, and continuous reconciliation by GitOps agents, these changes are part of a broader effort to reduce manual work and help developers focus on valuable work.
 
-Technology will undoubtedly continue to evolve. However, the fundamental philosophy of CI/CD—"eliminating toil through automation and accelerating the cycle of value delivery"—will remain unchanged forever.
+Technology and operating practices will continue to change. Automating repetitive work and delivering value while checking quality remain useful ideas when designing CI/CD.
+
+## References
+
+- [Docker Docs: Continuous integration with Docker](https://docs.docker.com/build/ci/)
+- [GitHub Docs: Understanding GitHub Actions](https://docs.github.com/en/actions/get-started/understand-github-actions)
+- [GitHub Docs: Self-hosted runners reference](https://docs.github.com/en/actions/reference/runners/self-hosted-runners)
+- [OpenGitOps: GitOps Principles](https://opengitops.dev/)
+- [Argo CD: Automated Sync Policy](https://argo-cd.readthedocs.io/en/stable/user-guide/auto_sync/)
