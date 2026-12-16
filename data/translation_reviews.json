@@ -31549,6 +31549,126 @@
       "reviewKind": "ai",
       "evidence": "docs/translation-review/sqlite-internal-architecture.json",
       "evidenceHash": "ee972abaf097de79dfd1cd0b08a4a500c9cebe89b3a8a1b5f8f50ddc7fb52bb7"
+    },
+    "post/fountain-pen-anatomy-nib-engineering-ink-history-brands/index.ar.md": {
+      "source": "post/fountain-pen-anatomy-nib-engineering-ink-history-brands/index.md",
+      "reviewedAt": "2026-12-17",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "8430d709a29f690f5d596463b71fa43ddf81a012eee58281d6f21b7326d4afe7",
+      "translationHash": "0c5f3056743f897412e9192f93bb88cafbb791c6c9e28b72919dc3504ab737ce",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/fountain-pen-anatomy-nib-engineering-ink-history-brands/review.json",
+      "evidenceHash": "57d531e8e1b84e554be55c8b67ecde54b4e2c92c988dbcc6b38e267d704a26cb"
+    },
+    "post/fountain-pen-anatomy-nib-engineering-ink-history-brands/index.de.md": {
+      "source": "post/fountain-pen-anatomy-nib-engineering-ink-history-brands/index.md",
+      "reviewedAt": "2026-12-17",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "8430d709a29f690f5d596463b71fa43ddf81a012eee58281d6f21b7326d4afe7",
+      "translationHash": "f8a6d9ec0235f1084963e755ac9f002d3562913af7ab64aafbbc9ddac630b26c",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/fountain-pen-anatomy-nib-engineering-ink-history-brands/review.json",
+      "evidenceHash": "8b6445ddd54389c567e2a88c74dadec284d0db5a6492773fa06f6f218d0060a0"
+    },
+    "post/fountain-pen-anatomy-nib-engineering-ink-history-brands/index.en.md": {
+      "source": "post/fountain-pen-anatomy-nib-engineering-ink-history-brands/index.md",
+      "reviewedAt": "2026-12-17",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "8430d709a29f690f5d596463b71fa43ddf81a012eee58281d6f21b7326d4afe7",
+      "translationHash": "9a50895a6ba52e8812e1a7dac599a002092d885bc5543e65385d092c5456a35d",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/fountain-pen-anatomy-nib-engineering-ink-history-brands/review.json",
+      "evidenceHash": "d4edaec23e66dbbcf016b12a2c24ef40cf665b25407ce03a1ed9320bfa354d6f"
+    },
+    "post/fountain-pen-anatomy-nib-engineering-ink-history-brands/index.es.md": {
+      "source": "post/fountain-pen-anatomy-nib-engineering-ink-history-brands/index.md",
+      "reviewedAt": "2026-12-17",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "8430d709a29f690f5d596463b71fa43ddf81a012eee58281d6f21b7326d4afe7",
+      "translationHash": "2b96463699a0fbc8106c9f17a618185af4e3a4d2fc2809f524b00d0e7d21939d",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/fountain-pen-anatomy-nib-engineering-ink-history-brands/review.json",
+      "evidenceHash": "d1b3d7ba7c014d4cb55535229fbead2364b038f1eea7907e372a928cdf122eb7"
+    },
+    "post/fountain-pen-anatomy-nib-engineering-ink-history-brands/index.fr.md": {
+      "source": "post/fountain-pen-anatomy-nib-engineering-ink-history-brands/index.md",
+      "reviewedAt": "2026-12-17",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "8430d709a29f690f5d596463b71fa43ddf81a012eee58281d6f21b7326d4afe7",
+      "translationHash": "c98b3560e1c6e8867e6e0c6022d57dc1251aac9554e3e5cf5261463144921324",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/fountain-pen-anatomy-nib-engineering-ink-history-brands/review.json",
+      "evidenceHash": "4afe1e87e976eb45c9274ba53b208127c413b34e1751ef2a84a2f97b091816bd"
+    },
+    "post/fountain-pen-anatomy-nib-engineering-ink-history-brands/index.hi.md": {
+      "source": "post/fountain-pen-anatomy-nib-engineering-ink-history-brands/index.md",
+      "reviewedAt": "2026-12-17",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "8430d709a29f690f5d596463b71fa43ddf81a012eee58281d6f21b7326d4afe7",
+      "translationHash": "da6abe79e3e186824dafdf336b92d44b085dd3b22104665afd0b27826afcc6c5",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/fountain-pen-anatomy-nib-engineering-ink-history-brands/review.json",
+      "evidenceHash": "563787f1ac2c22232d65a6b2f830f7737b3c599b296c469a503c239f530a04fa"
+    },
+    "post/fountain-pen-anatomy-nib-engineering-ink-history-brands/index.id.md": {
+      "source": "post/fountain-pen-anatomy-nib-engineering-ink-history-brands/index.md",
+      "reviewedAt": "2026-12-17",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "8430d709a29f690f5d596463b71fa43ddf81a012eee58281d6f21b7326d4afe7",
+      "translationHash": "8cac3723f9123563b40d77df0a5b2217987536e2cb2461a03e6950e78c4680f8",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/fountain-pen-anatomy-nib-engineering-ink-history-brands/review.json",
+      "evidenceHash": "b962c9546a4837ee69baf57e162fc67defc5b3c6c43ab4daa8d75d019f992b23"
+    },
+    "post/fountain-pen-anatomy-nib-engineering-ink-history-brands/index.ko.md": {
+      "source": "post/fountain-pen-anatomy-nib-engineering-ink-history-brands/index.md",
+      "reviewedAt": "2026-12-17",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "8430d709a29f690f5d596463b71fa43ddf81a012eee58281d6f21b7326d4afe7",
+      "translationHash": "469435f899f8e49e7e1e4bca8bf10eab72169bd995d40b3f31fa0f65a50d18f5",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/fountain-pen-anatomy-nib-engineering-ink-history-brands/review.json",
+      "evidenceHash": "ed2881021ffc4180427015f2de201c3f7750f598a2efc389cfef8bd9f9857537"
+    },
+    "post/fountain-pen-anatomy-nib-engineering-ink-history-brands/index.pt.md": {
+      "source": "post/fountain-pen-anatomy-nib-engineering-ink-history-brands/index.md",
+      "reviewedAt": "2026-12-17",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "8430d709a29f690f5d596463b71fa43ddf81a012eee58281d6f21b7326d4afe7",
+      "translationHash": "86aff4c9d95a1b6260f818173f0b7f703901c7fe9badca67c854902f99b52962",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/fountain-pen-anatomy-nib-engineering-ink-history-brands/review.json",
+      "evidenceHash": "63e87b16e2f0e7761f1f2c734504ebc66621b555d24fa868da6c80b50e018d52"
+    },
+    "post/fountain-pen-anatomy-nib-engineering-ink-history-brands/index.ru.md": {
+      "source": "post/fountain-pen-anatomy-nib-engineering-ink-history-brands/index.md",
+      "reviewedAt": "2026-12-17",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "8430d709a29f690f5d596463b71fa43ddf81a012eee58281d6f21b7326d4afe7",
+      "translationHash": "c33eaee0e2d541c7bde998ee58cf9815c66e33d5b30824ede550bdcd309c2b61",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/fountain-pen-anatomy-nib-engineering-ink-history-brands/review.json",
+      "evidenceHash": "84b0545c889f8e9c56b6eab8e87fa321f099896a35ee381b77b178b3d9c48276"
+    },
+    "post/fountain-pen-anatomy-nib-engineering-ink-history-brands/index.zh-cn.md": {
+      "source": "post/fountain-pen-anatomy-nib-engineering-ink-history-brands/index.md",
+      "reviewedAt": "2026-12-17",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "8430d709a29f690f5d596463b71fa43ddf81a012eee58281d6f21b7326d4afe7",
+      "translationHash": "84828da19d6c2eccfd97effe6a648522fe6b16dd0c0d6fd2c100a898ed13815c",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/fountain-pen-anatomy-nib-engineering-ink-history-brands/review.json",
+      "evidenceHash": "272737a7fd4de02362e574f8eba484f422c3ed1cfe2033eede7d086cdacc0af3"
+    },
+    "post/fountain-pen-anatomy-nib-engineering-ink-history-brands/index.zh-tw.md": {
+      "source": "post/fountain-pen-anatomy-nib-engineering-ink-history-brands/index.md",
+      "reviewedAt": "2026-12-17",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "8430d709a29f690f5d596463b71fa43ddf81a012eee58281d6f21b7326d4afe7",
+      "translationHash": "f4b31a8a0943da2b0912dc37650acfaa28a22996ed8a48470f84a07b6fab6615",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/fountain-pen-anatomy-nib-engineering-ink-history-brands/review.json",
+      "evidenceHash": "10bf5767109b9134954303db2c4bb8c15ceeb75d1894eefe739f511cd448d30f"
     }
   }
 }
