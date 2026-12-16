@@ -1,0 +1,83 @@
+{
+  "date": "2026-12-17",
+  "article": "post/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers",
+  "reviewer": "Codex (AI)",
+  "reviewKind": "ai",
+  "scope": "Section 5, interactive theorem proving and examples (CompCert and seL4), compared across all 13 published editions. Checked Curry–Howard/dependent-type descriptions, trusted-kernel and LCF statements, semantic-preservation scope, Csmith findings and their tested-version limits, seL4 refinement claim, historical proof coverage and assumptions, mathematical notation, code references, and source links. Some editions condense or combine section material; this review covers the stated theorem-proving claims, not every other topic in those combined passages.",
+  "sources": [
+    "https://www.flux.utah.edu/paper/yang-pldi11/",
+    "https://compcert.org/doc/",
+    "https://rocq-prover.org/doc/V9.3.0/refman/language/cic.html",
+    "https://lean-lang.org/doc/reference/latest/Elaboration-and-Compilation/#the-kernel",
+    "https://link.springer.com/article/10.1007/s00165-019-00492-1",
+    "https://trustworthy.systems/projects/OLD/l4.verified/numbers",
+    "https://sel4.org/Verification/proofs.html",
+    "https://sel4.systems/Research/pdfs/sel4-formal-verification-os-kernel.pdf"
+  ],
+  "corrections": "No correction was required. The Csmith account is phrased as a result for the versions/components tested: the 2011 study reported over 325 previously unknown compiler bugs to developers during three years, and found no wrong-code errors in the then-current verified CompCert middle-end among compilers tested. The seL4 claim is limited to the original proof: it showed conformance of verified C to an abstract specification; 7,500 of about 8,700 C lines were covered, with assembly and boot outside the proof and compiler, assembly, boot code, and hardware assumed correct. Later binary/security proofs are explicitly limited to particular configurations/platforms.",
+  "checks": {
+    "proofAssistants": "Coq/Rocq and Lean use dependent type theory with propositions represented as types and proofs as terms; their small trusted kernels check proof terms. Isabelle/HOL is described as following LCF-style trusted inference architecture.",
+    "compcert": "Correctness theorem is about semantic preservation for the formalized source/target semantics and verified implementation. Csmith statement remains historical and empirical, not a universal no-bugs claim.",
+    "sel4": "Original seL4 functional-correctness proof concerned the C implementation against an abstract specification. Historical statistics: 8,700 C lines plus 600 ARM assembly lines; 7,500 C lines covered; assembly and boot code outside proof; stated assumptions retained.",
+    "examples": "No compiler, theorem prover, or seL4 proof was executed as part of this editorial review."
+  },
+  "editions": {
+    "ar": {
+      "file": "index.ar.md",
+      "sha256": "75f5fae2fb0a11a68795105e36b15a356a8edac20ecb522ce90617316bf59ddf"
+    },
+    "de": {
+      "file": "index.de.md",
+      "sha256": "006d6e8fa36da8f56db6a4f7388115bdda7a411079aa13d41aac30179eefb7b7"
+    },
+    "en": {
+      "file": "index.en.md",
+      "sha256": "015d593884c9cc1482680f13f652882b67f1555e2dc3b8679de2a56ea19fa169"
+    },
+    "es": {
+      "file": "index.es.md",
+      "sha256": "8b7b02fcd42b396c0511101b0417cab57e2f0436072c4430c852796f7d078304"
+    },
+    "fr": {
+      "file": "index.fr.md",
+      "sha256": "5c5cc1a9b37ac1594559143596a7b01c2765bcf136449d6f54234a452c11884e"
+    },
+    "hi": {
+      "file": "index.hi.md",
+      "sha256": "2e869dcc15b5eed48a1c7726ebf6ea2ff49b576416fed1862253b881b789f5d8"
+    },
+    "id": {
+      "file": "index.id.md",
+      "sha256": "ab70340881c68fcf3e788254c6fc408ae579d55efe30d388b60865f3d3315467"
+    },
+    "ja": {
+      "file": "index.ja.md",
+      "sha256": "587e3c1c3ef583596b286e90c002a30255bba9f0a6e9318dc2c0b4fee7d55af5"
+    },
+    "ko": {
+      "file": "index.ko.md",
+      "sha256": "d15ef0c180c0296c85f1dd2e42fdbd43eca20004ae086504f9a576c4b95818ec"
+    },
+    "pt": {
+      "file": "index.pt.md",
+      "sha256": "5cc13c2412e6bac671a7b01cd78829562741f12af9de13d033e93a09e00a8d8f"
+    },
+    "ru": {
+      "file": "index.ru.md",
+      "sha256": "0f49eb0947df7f4033eb823191e2f19355adf6b8e3d253392ad6e55f02e507e7"
+    },
+    "zh-cn": {
+      "file": "index.zh-cn.md",
+      "sha256": "d27ad75981cdb76a0bd7426f718c6d2d1c64eb1502375a2c287611b819850205"
+    },
+    "zh-tw": {
+      "file": "index.zh-tw.md",
+      "sha256": "8946525be47c7163d4e5c99dc2805a119c4ec997b94252488f8e284d9a5539b8"
+    }
+  },
+  "limitations": [
+    "AI review only; no native-language human sign-off.",
+    "This is a section-level review; remaining article claims and the rest of the site are still under review.",
+    "Publication and live verification remain pending."
+  ]
+}
