@@ -1,0 +1,80 @@
+{
+  "date": "2026-12-17",
+  "article": "post/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers",
+  "reviewer": "Codex (AI)",
+  "reviewKind": "ai",
+  "scope": "The abstract-interpretation foundations and reachability proof were compared across all 13 editions. English and Japanese use a dedicated section 4.2; the other editions combine the theory with the Astrée case study under their section 4.2 heading. This record covers the theory, equations, soundness conditions, and their stated limits; the localized Astrée case-study details are tracked separately for review.",
+  "sources": [
+    "https://cs.nyu.edu/~pcousot/publications.www/CousotCousot-POPL-77-ACM-p238--252-1977.pdf",
+    "https://www.di.ens.fr/~cousot/publications.www/CousotCousot-JLC-n2--3-p103--179-1992.pdf",
+    "https://www.di.ens.fr/~cousot/publications.www/CousotCousotMauborgne-JACM-59-6-32p-2012.pdf"
+  ],
+  "corrections": "No correction was required in the abstract-interpretation theory. The α/γ adjunction, concretization over-approximation, sound abstract transformer, initial-state inclusion, post-fixpoint implication, widening qualification, and model-bounded safety conclusion are consistent across the editions.",
+  "checks": {
+    "history": "Cousot and Cousot’s foundational POPL paper is from 1977; this establishes the historical attribution used in the article.",
+    "galois": "The concrete domain is the powerset of program states ordered by inclusion. The relation α(S) ⊑# a# iff S ⊆ γ(a#) defines the abstraction/concretization adjunction and implies S ⊆ γ(α(S)).",
+    "soundness": "For F(S)=S0 ∪ Post(S), soundness requires F(γ(a#)) ⊆ γ(F#(a#)); if S0 ⊆ γ(a#) and F#(a#) ⊑# a#, then all concretely reachable states are included in γ(a#).",
+    "widening": "Widening can force convergence to a sound post-fixpoint in finite iteration when the analysis is suitably defined; it need not produce the least abstract fixpoint or a precise result.",
+    "safety": "If the sound over-approximation excludes modeled bad states, those states are unreachable under the encoded semantics and assumptions; this does not establish absence of defects outside that model.",
+    "execution": "No abstract interpreter or analysis of a concrete program was run."
+  },
+  "editions": {
+    "ja": {
+      "file": "index.ja.md",
+      "sha256": "587e3c1c3ef583596b286e90c002a30255bba9f0a6e9318dc2c0b4fee7d55af5"
+    },
+    "en": {
+      "file": "index.en.md",
+      "sha256": "015d593884c9cc1482680f13f652882b67f1555e2dc3b8679de2a56ea19fa169"
+    },
+    "ar": {
+      "file": "index.ar.md",
+      "sha256": "75f5fae2fb0a11a68795105e36b15a356a8edac20ecb522ce90617316bf59ddf"
+    },
+    "de": {
+      "file": "index.de.md",
+      "sha256": "006d6e8fa36da8f56db6a4f7388115bdda7a411079aa13d41aac30179eefb7b7"
+    },
+    "es": {
+      "file": "index.es.md",
+      "sha256": "8b7b02fcd42b396c0511101b0417cab57e2f0436072c4430c852796f7d078304"
+    },
+    "fr": {
+      "file": "index.fr.md",
+      "sha256": "5c5cc1a9b37ac1594559143596a7b01c2765bcf136449d6f54234a452c11884e"
+    },
+    "hi": {
+      "file": "index.hi.md",
+      "sha256": "2e869dcc15b5eed48a1c7726ebf6ea2ff49b576416fed1862253b881b789f5d8"
+    },
+    "id": {
+      "file": "index.id.md",
+      "sha256": "ab70340881c68fcf3e788254c6fc408ae579d55efe30d388b60865f3d3315467"
+    },
+    "ko": {
+      "file": "index.ko.md",
+      "sha256": "d15ef0c180c0296c85f1dd2e42fdbd43eca20004ae086504f9a576c4b95818ec"
+    },
+    "pt": {
+      "file": "index.pt.md",
+      "sha256": "5cc13c2412e6bac671a7b01cd78829562741f12af9de13d033e93a09e00a8d8f"
+    },
+    "ru": {
+      "file": "index.ru.md",
+      "sha256": "0f49eb0947df7f4033eb823191e2f19355adf6b8e3d253392ad6e55f02e507e7"
+    },
+    "zh-cn": {
+      "file": "index.zh-cn.md",
+      "sha256": "d27ad75981cdb76a0bd7426f718c6d2d1c64eb1502375a2c287611b819850205"
+    },
+    "zh-tw": {
+      "file": "index.zh-tw.md",
+      "sha256": "8946525be47c7163d4e5c99dc2805a119c4ec997b94252488f8e284d9a5539b8"
+    }
+  },
+  "limitations": [
+    "AI review only; no native-language human sign-off.",
+    "This record covers the abstract-interpretation theory and equations only; the Astrée case-study content and remaining sections still require topic-specific review.",
+    "Publication and live verification remain pending."
+  ]
+}
