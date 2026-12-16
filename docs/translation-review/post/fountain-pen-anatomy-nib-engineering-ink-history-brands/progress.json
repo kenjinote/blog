@@ -40,12 +40,13 @@
     "Compared and corrected chapter 5 sections 5.1–5.4 in the Japanese source and all 12 translations. Limited the differential-piston claim to Pelikan’s 1929 product history; retained Pilot Custom 823 guidance from its manual; replaced unsupported vintage-filler superlatives and leak/dryness guarantees with sourced examples of the Sheaffer Snorkel, Parker Vacumatic, and safety-pen mechanism; removed unsupported ebonite/celluloid percentages, UV-protection, aging-time, and centuries-long durability claims. Added Pelikan, Sheaffer-history, Parker specialist, safety-pen patent, museum, conservation-institute, and Namiki references. The article remains under review.",
     "Closed a cross-language maintenance mismatch in subsection 6.2. Replaced stale promotional text and repaired malformed Arabic/Hindi markup so the Japanese source and all 12 translations now give equivalent model-specific cleaning guidance: follow maker instructions, use water for routine rinsing where directed, avoid forceful disassembly and unapproved household chemicals, and use approved service for persistent deposits. Added Pilot’s official cleaning guidance in all 13 editions. Static checks confirm the heading sequence, balanced fences, and link syntax; this is not a native-language editorial review.",
     "Recompared chapter 2.1–2.3 across the Japanese source and all 12 translations. Confirmed the disputed Waterman anecdote remains qualified, the 1884 patent is distinguished from a single-origin claim, Parker’s 1888 founding / 1894 Lucky Curve dates and bounded leak-reduction description are preserved, and Pelikan’s 1929 milestone is limited to its own first model using Kovacs’s patented differential-piston mechanism. Each edition contains the corresponding EBSCO, patent, Parker, and Pelikan sources; no edition is recorded as fully ledger-reviewed.",
-    "Revised the chapter 7 overview and chapter 8 conclusion in the Japanese source and all 12 translations. Removed the unsupported “top three”/ranking framing and the redundant table that mixed model-specific materials and specifications; replaced it with a clearly non-ranked selection note. Renamed subsection 7.3 to match its professional-repair content. Replaced universal claims that pens slow thought, nibs memorize a writer, and pens are necessarily inherited with a balanced account of use, care, and model-dependent durability. Static checks confirm matching numbered headings, balanced fences, and four aligned conclusion paragraphs in all editions. Chapter 7 profile sections still require a full sentence-level parity pass."
+    "Revised the chapter 7 overview and chapter 8 conclusion in the Japanese source and all 12 translations. Removed the unsupported “top three”/ranking framing and the redundant table that mixed model-specific materials and specifications; replaced it with a clearly non-ranked selection note. Renamed subsection 7.3 to match its professional-repair content. Replaced universal claims that pens slow thought, nibs memorize a writer, and pens are necessarily inherited with a balanced account of use, care, and model-dependent durability. Static checks confirm matching numbered headings, balanced fences, and four aligned conclusion paragraphs in all editions. The profile subsections 7.1–7.2 were later compared across editions; remaining article sections still need review.",
+    "Compared the chapter 7.1–7.2 maker profiles in the Japanese source and all 12 translations. Confirmed the Montblanc, Pelikan, Parker, Sailor, Pilot, and Platinum claims remain aligned with bounded source descriptions and cited maker histories/catalogs. Pelikan primary materials identify striped Souverän material as cotton-based cellulose acetate. Corrected a stray Japanese character in Arabic and Portuguese article gender agreement. This is limited to the profile sections; it is not a full review of any edition."
   ],
   "checks": {
     "meaning": {
       "status": "partial",
-      "note": "Corrected and sourced high-impact claims across the introduction and chapters 2–6, the chapter 7 framing, and conclusion, plus previously reviewed brand profiles, nib care, and craft sections. Full sentence-level comparison of the entire article remains pending."
+      "note": "Corrected and sourced high-impact claims across the introduction and chapters 2–6, chapter 7 framing and maker profiles 7.1–7.2, and conclusion, plus previously reviewed brand profiles, nib care, and craft sections. Full sentence-level comparison of the entire article remains pending."
     },
     "terminology": {
       "status": "partial",
@@ -61,7 +62,7 @@
     },
     "links": {
       "status": "partial",
-      "note": "Reviewed sections include localized sources for Waterman, Parker, Pelikan, Pilot, Sailor, Sheaffer history, Vacumatic, safety-pen patents, conservation materials, and Namiki. Remaining sections and runtime link checks are pending."
+      "note": "Reviewed sections include localized sources for Waterman, Parker, Pelikan, Pilot, Sailor, Sheaffer history, Vacumatic, safety-pen patents, conservation materials, and Namiki. Chapter 7 manufacturer links were checked against the profile claims; remaining sections and runtime link checks are pending."
     }
   },
   "findings": [
@@ -79,11 +80,11 @@
   ],
   "limitations": [
     "This is a partial claim correction, not a completed translation review. No translation has been marked reviewed in the ledger.",
-    "The full article has not been compared sentence by sentence across the 13 editions. Chapter 7 profile parity, remaining chapter 3 and 5 diagrams/tables, formulas, historical claims, and source links still need a full audit.",
+    "The full article has not been compared sentence by sentence across the 13 editions. Remaining chapter 7 content, chapter 3 and 5 diagrams/tables, formulas, historical claims, source links, and the rendered article still need a full audit.",
     "The material is AI-generated or AI-edited and still requires native-language editorial review.",
     "Thai edition is absent and was not reviewed."
   ],
-  "nextAction": "Complete the sentence-level comparison of chapter 7 profiles and conclusion across all editions, then audit remaining chapter 3 and 5 diagrams/tables, equations, claims, links, and the rendered article before recording any edition as reviewed.",
+  "nextAction": "Audit remaining chapter 3 and 5 diagrams/tables, equations, historical and technical claims, and source links in every edition, then inspect the rendered article before recording any edition as reviewed.",
   "renderedBuildCheck": {
     "date": "2026-12-17",
     "build": "Earlier structural milestone: Hugo article-slice build exit 0 with 13 pages. Current static checks pass for matching numbered headings, balanced fences, and aligned conclusion paragraphs; current edits have not had a rendered build.",
