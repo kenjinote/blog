@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "article": "post/doomsday-argument",
+  "status": "full_scope_ai_review_integrated_unpublished",
+  "updatedAt": "2026-12-16",
+  "reviewer": "Codex (AI)",
+  "source": "post/doomsday-argument/index.md",
+  "sourceHash": "c821528d1ee863ce0f30297b4b4534970808db4255bacec44ba2a79069089d1d",
+  "translationsAvailable": [
+    "post/doomsday-argument/index.ar.md",
+    "post/doomsday-argument/index.de.md",
+    "post/doomsday-argument/index.en.md",
+    "post/doomsday-argument/index.es.md",
+    "post/doomsday-argument/index.fr.md",
+    "post/doomsday-argument/index.hi.md",
+    "post/doomsday-argument/index.id.md",
+    "post/doomsday-argument/index.ko.md",
+    "post/doomsday-argument/index.pt.md",
+    "post/doomsday-argument/index.ru.md",
+    "post/doomsday-argument/index.zh-cn.md",
+    "post/doomsday-argument/index.zh-tw.md"
+  ],
+  "translationsReviewed": [
+    "post/doomsday-argument/index.en.md",
+    "post/doomsday-argument/index.ar.md",
+    "post/doomsday-argument/index.de.md",
+    "post/doomsday-argument/index.es.md",
+    "post/doomsday-argument/index.fr.md",
+    "post/doomsday-argument/index.hi.md",
+    "post/doomsday-argument/index.id.md",
+    "post/doomsday-argument/index.ko.md",
+    "post/doomsday-argument/index.pt.md",
+    "post/doomsday-argument/index.ru.md",
+    "post/doomsday-argument/index.zh-cn.md",
+    "post/doomsday-argument/index.zh-tw.md"
+  ],
+  "reviewedTranslationCount": 12,
+  "workCompleted": [
+    "Revised the Japanese source and English edition to distinguish observer-selection assumptions from the Copernican Principle, the birth-rank argument from Gott’s delta-t argument, and toy-model outputs from empirical extinction probabilities.",
+    "Updated illustrative data to PRB’s estimate of about 117 billion births through 2022 and Smithsonian fossil evidence that Homo sapiens has existed for at least about 300,000 years; recalculated the conditional remaining-time interval.",
+    "Revised all 12 translations against the final Japanese source. Checked meaning, terminology, assumptions, 14 display equations, five Mermaid blocks, and localized article links; clarified the urn analogy and finite-model limits.",
+    "Recorded exact source and translation hashes for all 12 AI reviews in review.json and the central translation-review ledger. No review was recorded before completing the article-level comparison.",
+    "Static validation: all 13 editions have H2/H3=9/2, 14 display equations and five Mermaid blocks. Posterior 0.990099; Berlin interval 0.205–312 years; Homo sapiens interval about 7,692–11,700,000 years.",
+    "Built an isolated Hugo article preview (Hugo v0.139.0 extended). All 13 pages passed canonical/hreflang, MathJax presence, multilingual route, and HTTPS metadata checks."
+  ],
+  "findings": [
+    "The original treated the conditional 99% posterior and Gott’s conditional 95% interval as real-world extinction forecasts; translations now state the model conditions and limits.",
+    "The old 200,000-year Homo sapiens input and PRB birth count lacked date/source caveats; updated examples use about 300,000 years and an estimated 117 billion births through 2022.",
+    "The Copernican Principle does not by itself entail uniform birth-rank sampling. The article identifies the observer-selection rule as an additional, disputed premise.",
+    "The urn analogy is schematic and prior-dependent; unsupported attribution was removed. Reference-class examples no longer assert that a category choice alone implies total extinction or a quantified extinction probability.",
+    "The delta-t diagram now shows the central 95% observation-time interval rather than two 2.5% end segments. The Berlin Wall is identified as a retrospective example, not validation.",
+    "The 12 translation files are AI-reviewed and recorded. No native-speaker editorial sign-off has been obtained."
+  ],
+  "sources": [
+    "https://www.prb.org/news/how-many-people-have-ever-lived-on-earth/",
+    "https://humanorigins.si.edu/evidence/human-fossils/species/homo-sapiens",
+    "https://doi.org/10.1038/363315a0",
+    "https://anthropic-principle.com/faq/",
+    "https://www.futureofhumanityinstitute.org/home"
+  ],
+  "remaining": [
+    "Native-speaker proofreading has not been performed; the recorded reviewer is AI.",
+    "Client-side visual rendering of MathJax and Mermaid was not checked in a browser.",
+    "Comprehensive external URL/fragment crawling, a full-site production build, publication, and post-publication verification remain outstanding."
+  ],
+  "buildEvidence": "docs/translation-review/post/doomsday-argument/render-2026-12-16.json"
+}

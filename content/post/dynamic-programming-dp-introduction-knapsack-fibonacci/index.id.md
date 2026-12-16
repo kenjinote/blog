@@ -1,6 +1,5 @@
 ---
 title: "Pengenalan Pemrograman Dinamis (DP) dan Masalah Terkenal (Knapsack, Fibonacci)"
-date: "2026-09-24T19:44:38+09:00"
 description: "Hambatan algoritma \"Pemrograman Dinamis (DP)\". Menggunakan barisan Fibonacci dan masalah knapsack sebagai contoh, kami menjelaskan perbedaan antara rekursi memoisasi dan metode bottom-up dengan cara yang mudah dipahami."
 slug: "dynamic-programming-dp-introduction-knapsack-fibonacci"
 date: 2026-09-22T04:00:00+09:00
@@ -33,7 +32,7 @@ DP secara umum dapat dibagi menjadi 2 pendekatan implementasi.
 ### 1. Rekursi Memoisasi (Metode Top-down)
 Dimulai dari masalah besar dan memanggil masalah kecil secara rekursif. Saat itu, hasil perhitungan yang sudah dilakukan sekali disimpan (dimemoisasi) ke dalam array atau hash map, dan ketika masalah yang sama muncul lagi, nilai yang dimemoisasi dikembalikan tanpa melakukan perhitungan ulang.
 
-### 2. Metode Bottom-up (Bagi-dan-Taklukkan dan Pengisian Tabel)
+### 2. Pendekatan Bottom-up (Tabulasi)
 Menghitung solusi secara berurutan mulai dari masalah yang paling kecil dan mencatatnya dalam array (tabel DP). Menggunakan solusi dari masalah kecil untuk secara bertahap memecahkan masalah yang lebih besar, dan pada akhirnya mendapatkan solusi untuk masalah yang ingin dipecahkan.
 
 # 3. Bagian Dasar: Belajar DP melalui Barisan Fibonacci
@@ -124,6 +123,23 @@ def fib_dp(n):
 
 Siapkan array `dp`, dan isi secara berurutan mulai dari indeks terkecil. Ini adalah cara umum penggunaan tabel DP.
 
+
+
+### Optimasi ruang bantu menjadi O(1)
+
+Setiap langkah hanya memerlukan dua nilai sebelumnya, jadi dua variabel dapat menggantikan tabel. Ruang bantu O(1), di luar penyimpanan bilangan bulat yang makin besar.
+
+```python
+def fib_optimized(n):
+    # Assume n >= 0
+    if n == 0:
+        return 0
+    prev2, prev1 = 0, 1
+    for _ in range(2, n + 1):
+        prev2, prev1 = prev1, prev1 + prev2
+    return prev1
+```
+
 # 4. Bagian Lanjutan: Masalah Knapsack
 
 Kekuatan sejati DP akan terlihat ketika memecahkan masalah optimisasi. Di sini kita akan membahas masalah terkenal "Masalah Knapsack 0-1".
@@ -151,10 +167,9 @@ Di sini, saat mempertimbangkan barang ke-$i$ (berat $w_i$, nilai $v_i$), ada dua
 Oleh karena itu, relasi rekurensinya adalah sebagai berikut.
 
 $$
-dp[i][w] = 
-\begin{cases}
-\max(dp[i-1][w], dp[i-1][w - w_i] + v_i) & \text{jika } w \ge w_i \\
-dp[i-1][w] & \text{jika tidak}
+dp[i][w]=\begin{cases}
+dp[i-1][w], & w<w_i,\\
+\max\{dp[i-1][w],dp[i-1][w-w_i]+v_i\}, & w\ge w_i.
 \end{cases}
 $$
 
@@ -203,13 +218,16 @@ Untuk memantapkan pemahaman terhadap DP, sangat penting untuk menyentuh lebih ba
 
 Ketika dua string $S$ dan $T$ diberikan, ini adalah masalah mencari berapa jumlah minimum operasi "penyisipan", "penghapusan", dan "penggantian" yang diperlukan untuk mengubah $S$ menjadi $T$.
 
+$$
+dp[i][0]=i,\qquad dp[0][j]=j.
+$$
+
 ### Relasi Rekurensi
 
 $$
-dp[i][j] = 
-\begin{cases}
-dp[i-1][j-1] & \text{jika } S[i-1] == T[j-1] \\
-\min(dp[i][j-1], dp[i-1][j], dp[i-1][j-1]) + 1 & \text{jika tidak}
+dp[i][j]=\begin{cases}
+dp[i-1][j-1], & S[i-1]=T[j-1],\\
+1+\min\{dp[i-1][j],dp[i][j-1],dp[i-1][j-1]\}, & S[i-1]\ne T[j-1].
 \end{cases}
 $$
 
@@ -240,14 +258,6 @@ Jika $W$ sangat besar, hanya dengan mengalokasikan array saja sudah dapat mengha
 
 Selain itu, dalam men-debug DP, metode yang paling efektif adalah **membandingkan tabel yang dihitung secara manual pada input skala kecil dengan tabel yang dihasilkan oleh program**. Dengan menyiapkan kertas dan pena, dan mencoba menggambar tabel 2 dimensi secara langsung, Anda akan dapat memahami dengan jelas "mengapa relasi rekurensi ini terbentuk" dan "di mana kesalahan transisinya".
 
-### Bagian Penjelasan Lanjutan 40: Batasan DP dan Pemilihan Algoritma
-
-Kekuatan pemrograman dinamis terletak pada kemampuannya untuk menghindari duplikasi tumpang tindih dari substruktur, tetapi ini tidak berarti semua masalah dapat diselesaikan dengan cepat. Misalnya, kompleksitas waktu dari masalah knapsack adalah $O(NW)$, yang sekilas terlihat seperti waktu polinomial. Namun, karena $W$ adalah "nilai" input, ukurannya bisa menjadi eksponensial terhadap ukuran input (jumlah bit). Kompleksitas waktu seperti ini disebut **waktu pseudo-polinomial** (pseudo-polynomial time).
-
-Jika $W$ sangat besar, hanya dengan mengalokasikan array saja sudah dapat menghabiskan memori, dan jumlah iterasi (loop) akan menjadi sangat besar, sehingga metode DP ini tidak dapat diterapkan. Dalam kasus tersebut, pendekatan lain diperlukan, seperti beralih ke DP terhadap batas atas total nilai $V$, atau menggunakan enumerasi paruh penuh (Meet in the Middle).
-
-Selain itu, dalam men-debug DP, metode yang paling efektif adalah **membandingkan tabel yang dihitung secara manual pada input skala kecil dengan tabel yang dihasilkan oleh program**. Dengan menyiapkan kertas dan pena, dan mencoba menggambar tabel 2 dimensi secara langsung, Anda akan dapat memahami dengan jelas "mengapa relasi rekurensi ini terbentuk" dan "di mana kesalahan transisinya".
-
 # 6. Penutup
 
 Pemrograman Dinamis (DP) mungkin terasa sulit untuk dipahami pada awalnya. Namun, dimulai dengan pemahaman intuitif tentang "penghapusan komputasi yang tidak perlu" dalam barisan Fibonacci, lalu mengambil langkah ke "definisi state dan transisi" seperti dalam masalah knapsack, Anda pasti akan dapat menguasainya.
@@ -256,3 +266,8 @@ Pemrograman Dinamis (DP) mungkin terasa sulit untuk dipahami pada awalnya. Namun
 **"Dari state kecil apa state tersebut dapat dihitung (relasi rekurensi)"**
 
 Untuk mengasah kemampuan mengenali kedua poin ini, cara tercepat adalah dengan mengekspos diri Anda pada banyak masalah dan mencoba menulis tabel DP dengan tangan Anda sendiri. Silakan mencoba untuk menantangnya dengan menggunakan pengetahuan yang telah dipelajari dalam artikel ini sebagai senjata Anda.
+
+## References
+
+- [MIT OpenCourseWare: Dynamic Programming I — Fibonacci, Shortest Paths](https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-fall-2011/ea1cb4a29625017bdbcaf2dfd61b179e_MIT6_006F11_lec19_orig.pdf)
+- [University of Maryland: Dynamic Programming and the 0-1 Knapsack Problem](https://www.cs.umd.edu/class/spring2025/cmsc451-0101/Lects/cmsc451-spring25-lects.pdf)

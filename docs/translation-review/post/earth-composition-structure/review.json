@@ -1,0 +1,464 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/earth-composition-structure/index.ar.md": {
+      "source": "post/earth-composition-structure/index.md",
+      "sourceHash": "83511bd20611c9587d653279974faa24387353a238fc1beef78a0c53ab7ded54",
+      "translationHash": "be59a919288c50ef2fc26b2ed38693592a78c57487b642f2d294e745b73eb2cb",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と全文対照。地球全体組成がモデル推定であること、核の組成不確かさ、分化史、磁気圏と生命の関係、内核の成長幅、マントル対流とプレート運動、地殻分類、結論の限定が保持されているかを確認し、確認済みの過度な断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "核・外核・内核・マントル・地殻、バルクシリケート地球、地球ダイナモ、磁気圏、プレート運動、閃石/珪酸塩に相当する用語と旧称sial/simaの歴史的扱いを確認。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式・導出は本文にないため非該当。元素組成の概算割合と地球層の深さ・体積/質量比、内核成長率の不確実性表現を原文と照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはないため非該当。Mermaid図1点のノード/リンク構造と各版の構成を確認し、隔離Hugo出力に含まれることを検査。ブラウザでの図の視覚的描画は未確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "6件の参考文献URLが全13版で一致し、Markdownリンク形式と生成ページのcanonical/hreflangを確認。主要な地球組成・層構造・磁気圏の根拠を照合。全リンクの継続的到達性や全記述の逐語的出典対応は網羅的には確認していない。"
+        }
+      },
+      "summary": "地球全体の元素組成・地球の分化・核/マントル/地殻の説明を原文と対照し、モデル依存性と不確かさを全訳に反映。主要な過度の断定と誤解を招く因果関係を修正し、参考文献・図・生成HTMLの言語対応を確認。",
+      "limitations": [
+        "AIによる校閲で、各言語のネイティブ話者による自然さ・専門用語の独立校閲は未実施。",
+        "Mermaid図のブラウザ上での視覚確認、全外部URLの網羅的な到達性検査、サイト全体の本番ビルド、公開後確認は未実施。",
+        "地球全体組成や核の軽元素比など複数の科学的推定にはモデル依存性があり、レビューは現在の参考資料に基づく。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/earth-composition-structure/index.de.md": {
+      "source": "post/earth-composition-structure/index.md",
+      "sourceHash": "83511bd20611c9587d653279974faa24387353a238fc1beef78a0c53ab7ded54",
+      "translationHash": "9f3e0388b1445b64591cc396e63858b87d63d76652b421698123be05f50948d6",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と全文対照。地球全体組成がモデル推定であること、核の組成不確かさ、分化史、磁気圏と生命の関係、内核の成長幅、マントル対流とプレート運動、地殻分類、結論の限定が保持されているかを確認し、確認済みの過度な断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "核・外核・内核・マントル・地殻、バルクシリケート地球、地球ダイナモ、磁気圏、プレート運動、閃石/珪酸塩に相当する用語と旧称sial/simaの歴史的扱いを確認。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式・導出は本文にないため非該当。元素組成の概算割合と地球層の深さ・体積/質量比、内核成長率の不確実性表現を原文と照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはないため非該当。Mermaid図1点のノード/リンク構造と各版の構成を確認し、隔離Hugo出力に含まれることを検査。ブラウザでの図の視覚的描画は未確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "6件の参考文献URLが全13版で一致し、Markdownリンク形式と生成ページのcanonical/hreflangを確認。主要な地球組成・層構造・磁気圏の根拠を照合。全リンクの継続的到達性や全記述の逐語的出典対応は網羅的には確認していない。"
+        }
+      },
+      "summary": "地球全体の元素組成・地球の分化・核/マントル/地殻の説明を原文と対照し、モデル依存性と不確かさを全訳に反映。主要な過度の断定と誤解を招く因果関係を修正し、参考文献・図・生成HTMLの言語対応を確認。",
+      "limitations": [
+        "AIによる校閲で、各言語のネイティブ話者による自然さ・専門用語の独立校閲は未実施。",
+        "Mermaid図のブラウザ上での視覚確認、全外部URLの網羅的な到達性検査、サイト全体の本番ビルド、公開後確認は未実施。",
+        "地球全体組成や核の軽元素比など複数の科学的推定にはモデル依存性があり、レビューは現在の参考資料に基づく。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/earth-composition-structure/index.en.md": {
+      "source": "post/earth-composition-structure/index.md",
+      "sourceHash": "83511bd20611c9587d653279974faa24387353a238fc1beef78a0c53ab7ded54",
+      "translationHash": "d4fae965ca9e262a8284dd701fc5ea58a14036f0faf18cb0244b07ffc995e420",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と全文対照。地球全体組成がモデル推定であること、核の組成不確かさ、分化史、磁気圏と生命の関係、内核の成長幅、マントル対流とプレート運動、地殻分類、結論の限定が保持されているかを確認し、確認済みの過度な断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "核・外核・内核・マントル・地殻、バルクシリケート地球、地球ダイナモ、磁気圏、プレート運動、閃石/珪酸塩に相当する用語と旧称sial/simaの歴史的扱いを確認。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式・導出は本文にないため非該当。元素組成の概算割合と地球層の深さ・体積/質量比、内核成長率の不確実性表現を原文と照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはないため非該当。Mermaid図1点のノード/リンク構造と各版の構成を確認し、隔離Hugo出力に含まれることを検査。ブラウザでの図の視覚的描画は未確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "6件の参考文献URLが全13版で一致し、Markdownリンク形式と生成ページのcanonical/hreflangを確認。主要な地球組成・層構造・磁気圏の根拠を照合。全リンクの継続的到達性や全記述の逐語的出典対応は網羅的には確認していない。"
+        }
+      },
+      "summary": "地球全体の元素組成・地球の分化・核/マントル/地殻の説明を原文と対照し、モデル依存性と不確かさを全訳に反映。主要な過度の断定と誤解を招く因果関係を修正し、参考文献・図・生成HTMLの言語対応を確認。",
+      "limitations": [
+        "AIによる校閲で、各言語のネイティブ話者による自然さ・専門用語の独立校閲は未実施。",
+        "Mermaid図のブラウザ上での視覚確認、全外部URLの網羅的な到達性検査、サイト全体の本番ビルド、公開後確認は未実施。",
+        "地球全体組成や核の軽元素比など複数の科学的推定にはモデル依存性があり、レビューは現在の参考資料に基づく。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/earth-composition-structure/index.es.md": {
+      "source": "post/earth-composition-structure/index.md",
+      "sourceHash": "83511bd20611c9587d653279974faa24387353a238fc1beef78a0c53ab7ded54",
+      "translationHash": "161b8550a12e25dec8fc1decf7d3e3b4fc91dccc0a6f31e055a0b094b3006feb",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と全文対照。地球全体組成がモデル推定であること、核の組成不確かさ、分化史、磁気圏と生命の関係、内核の成長幅、マントル対流とプレート運動、地殻分類、結論の限定が保持されているかを確認し、確認済みの過度な断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "核・外核・内核・マントル・地殻、バルクシリケート地球、地球ダイナモ、磁気圏、プレート運動、閃石/珪酸塩に相当する用語と旧称sial/simaの歴史的扱いを確認。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式・導出は本文にないため非該当。元素組成の概算割合と地球層の深さ・体積/質量比、内核成長率の不確実性表現を原文と照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはないため非該当。Mermaid図1点のノード/リンク構造と各版の構成を確認し、隔離Hugo出力に含まれることを検査。ブラウザでの図の視覚的描画は未確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "6件の参考文献URLが全13版で一致し、Markdownリンク形式と生成ページのcanonical/hreflangを確認。主要な地球組成・層構造・磁気圏の根拠を照合。全リンクの継続的到達性や全記述の逐語的出典対応は網羅的には確認していない。"
+        }
+      },
+      "summary": "地球全体の元素組成・地球の分化・核/マントル/地殻の説明を原文と対照し、モデル依存性と不確かさを全訳に反映。主要な過度の断定と誤解を招く因果関係を修正し、参考文献・図・生成HTMLの言語対応を確認。",
+      "limitations": [
+        "AIによる校閲で、各言語のネイティブ話者による自然さ・専門用語の独立校閲は未実施。",
+        "Mermaid図のブラウザ上での視覚確認、全外部URLの網羅的な到達性検査、サイト全体の本番ビルド、公開後確認は未実施。",
+        "地球全体組成や核の軽元素比など複数の科学的推定にはモデル依存性があり、レビューは現在の参考資料に基づく。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/earth-composition-structure/index.fr.md": {
+      "source": "post/earth-composition-structure/index.md",
+      "sourceHash": "83511bd20611c9587d653279974faa24387353a238fc1beef78a0c53ab7ded54",
+      "translationHash": "cec6ce1f43d15b9e550e7ca63d2cfa456d129c5b5e44acd17978164f53823e37",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と全文対照。地球全体組成がモデル推定であること、核の組成不確かさ、分化史、磁気圏と生命の関係、内核の成長幅、マントル対流とプレート運動、地殻分類、結論の限定が保持されているかを確認し、確認済みの過度な断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "核・外核・内核・マントル・地殻、バルクシリケート地球、地球ダイナモ、磁気圏、プレート運動、閃石/珪酸塩に相当する用語と旧称sial/simaの歴史的扱いを確認。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式・導出は本文にないため非該当。元素組成の概算割合と地球層の深さ・体積/質量比、内核成長率の不確実性表現を原文と照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはないため非該当。Mermaid図1点のノード/リンク構造と各版の構成を確認し、隔離Hugo出力に含まれることを検査。ブラウザでの図の視覚的描画は未確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "6件の参考文献URLが全13版で一致し、Markdownリンク形式と生成ページのcanonical/hreflangを確認。主要な地球組成・層構造・磁気圏の根拠を照合。全リンクの継続的到達性や全記述の逐語的出典対応は網羅的には確認していない。"
+        }
+      },
+      "summary": "地球全体の元素組成・地球の分化・核/マントル/地殻の説明を原文と対照し、モデル依存性と不確かさを全訳に反映。主要な過度の断定と誤解を招く因果関係を修正し、参考文献・図・生成HTMLの言語対応を確認。",
+      "limitations": [
+        "AIによる校閲で、各言語のネイティブ話者による自然さ・専門用語の独立校閲は未実施。",
+        "Mermaid図のブラウザ上での視覚確認、全外部URLの網羅的な到達性検査、サイト全体の本番ビルド、公開後確認は未実施。",
+        "地球全体組成や核の軽元素比など複数の科学的推定にはモデル依存性があり、レビューは現在の参考資料に基づく。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/earth-composition-structure/index.hi.md": {
+      "source": "post/earth-composition-structure/index.md",
+      "sourceHash": "83511bd20611c9587d653279974faa24387353a238fc1beef78a0c53ab7ded54",
+      "translationHash": "86c9e80fc643041cc33f6acd6b0660de492431f909c64c1fd0f3d3c262710c3d",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と全文対照。地球全体組成がモデル推定であること、核の組成不確かさ、分化史、磁気圏と生命の関係、内核の成長幅、マントル対流とプレート運動、地殻分類、結論の限定が保持されているかを確認し、確認済みの過度な断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "核・外核・内核・マントル・地殻、バルクシリケート地球、地球ダイナモ、磁気圏、プレート運動、閃石/珪酸塩に相当する用語と旧称sial/simaの歴史的扱いを確認。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式・導出は本文にないため非該当。元素組成の概算割合と地球層の深さ・体積/質量比、内核成長率の不確実性表現を原文と照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはないため非該当。Mermaid図1点のノード/リンク構造と各版の構成を確認し、隔離Hugo出力に含まれることを検査。ブラウザでの図の視覚的描画は未確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "6件の参考文献URLが全13版で一致し、Markdownリンク形式と生成ページのcanonical/hreflangを確認。主要な地球組成・層構造・磁気圏の根拠を照合。全リンクの継続的到達性や全記述の逐語的出典対応は網羅的には確認していない。"
+        }
+      },
+      "summary": "地球全体の元素組成・地球の分化・核/マントル/地殻の説明を原文と対照し、モデル依存性と不確かさを全訳に反映。主要な過度の断定と誤解を招く因果関係を修正し、参考文献・図・生成HTMLの言語対応を確認。",
+      "limitations": [
+        "AIによる校閲で、各言語のネイティブ話者による自然さ・専門用語の独立校閲は未実施。",
+        "Mermaid図のブラウザ上での視覚確認、全外部URLの網羅的な到達性検査、サイト全体の本番ビルド、公開後確認は未実施。",
+        "地球全体組成や核の軽元素比など複数の科学的推定にはモデル依存性があり、レビューは現在の参考資料に基づく。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/earth-composition-structure/index.id.md": {
+      "source": "post/earth-composition-structure/index.md",
+      "sourceHash": "83511bd20611c9587d653279974faa24387353a238fc1beef78a0c53ab7ded54",
+      "translationHash": "eed1a4ce45f1a8fc3d4337fa2460753dffa1383a46ef9b4398def393c8d0cab2",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と全文対照。地球全体組成がモデル推定であること、核の組成不確かさ、分化史、磁気圏と生命の関係、内核の成長幅、マントル対流とプレート運動、地殻分類、結論の限定が保持されているかを確認し、確認済みの過度な断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "核・外核・内核・マントル・地殻、バルクシリケート地球、地球ダイナモ、磁気圏、プレート運動、閃石/珪酸塩に相当する用語と旧称sial/simaの歴史的扱いを確認。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式・導出は本文にないため非該当。元素組成の概算割合と地球層の深さ・体積/質量比、内核成長率の不確実性表現を原文と照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはないため非該当。Mermaid図1点のノード/リンク構造と各版の構成を確認し、隔離Hugo出力に含まれることを検査。ブラウザでの図の視覚的描画は未確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "6件の参考文献URLが全13版で一致し、Markdownリンク形式と生成ページのcanonical/hreflangを確認。主要な地球組成・層構造・磁気圏の根拠を照合。全リンクの継続的到達性や全記述の逐語的出典対応は網羅的には確認していない。"
+        }
+      },
+      "summary": "地球全体の元素組成・地球の分化・核/マントル/地殻の説明を原文と対照し、モデル依存性と不確かさを全訳に反映。主要な過度の断定と誤解を招く因果関係を修正し、参考文献・図・生成HTMLの言語対応を確認。",
+      "limitations": [
+        "AIによる校閲で、各言語のネイティブ話者による自然さ・専門用語の独立校閲は未実施。",
+        "Mermaid図のブラウザ上での視覚確認、全外部URLの網羅的な到達性検査、サイト全体の本番ビルド、公開後確認は未実施。",
+        "地球全体組成や核の軽元素比など複数の科学的推定にはモデル依存性があり、レビューは現在の参考資料に基づく。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/earth-composition-structure/index.ko.md": {
+      "source": "post/earth-composition-structure/index.md",
+      "sourceHash": "83511bd20611c9587d653279974faa24387353a238fc1beef78a0c53ab7ded54",
+      "translationHash": "cfd14dbee33e51f73fe142b86f0d25b354266b1c21c7b4a4825a7802feb5b911",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と全文対照。地球全体組成がモデル推定であること、核の組成不確かさ、分化史、磁気圏と生命の関係、内核の成長幅、マントル対流とプレート運動、地殻分類、結論の限定が保持されているかを確認し、確認済みの過度な断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "核・外核・内核・マントル・地殻、バルクシリケート地球、地球ダイナモ、磁気圏、プレート運動、閃石/珪酸塩に相当する用語と旧称sial/simaの歴史的扱いを確認。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式・導出は本文にないため非該当。元素組成の概算割合と地球層の深さ・体積/質量比、内核成長率の不確実性表現を原文と照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはないため非該当。Mermaid図1点のノード/リンク構造と各版の構成を確認し、隔離Hugo出力に含まれることを検査。ブラウザでの図の視覚的描画は未確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "6件の参考文献URLが全13版で一致し、Markdownリンク形式と生成ページのcanonical/hreflangを確認。主要な地球組成・層構造・磁気圏の根拠を照合。全リンクの継続的到達性や全記述の逐語的出典対応は網羅的には確認していない。"
+        }
+      },
+      "summary": "地球全体の元素組成・地球の分化・核/マントル/地殻の説明を原文と対照し、モデル依存性と不確かさを全訳に反映。主要な過度の断定と誤解を招く因果関係を修正し、参考文献・図・生成HTMLの言語対応を確認。",
+      "limitations": [
+        "AIによる校閲で、各言語のネイティブ話者による自然さ・専門用語の独立校閲は未実施。",
+        "Mermaid図のブラウザ上での視覚確認、全外部URLの網羅的な到達性検査、サイト全体の本番ビルド、公開後確認は未実施。",
+        "地球全体組成や核の軽元素比など複数の科学的推定にはモデル依存性があり、レビューは現在の参考資料に基づく。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/earth-composition-structure/index.pt.md": {
+      "source": "post/earth-composition-structure/index.md",
+      "sourceHash": "83511bd20611c9587d653279974faa24387353a238fc1beef78a0c53ab7ded54",
+      "translationHash": "75aab245fad1b554b09edf3f5aeaa7f5a5da8d6a76ae9aecba4ea883f2b94fa6",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と全文対照。地球全体組成がモデル推定であること、核の組成不確かさ、分化史、磁気圏と生命の関係、内核の成長幅、マントル対流とプレート運動、地殻分類、結論の限定が保持されているかを確認し、確認済みの過度な断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "核・外核・内核・マントル・地殻、バルクシリケート地球、地球ダイナモ、磁気圏、プレート運動、閃石/珪酸塩に相当する用語と旧称sial/simaの歴史的扱いを確認。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式・導出は本文にないため非該当。元素組成の概算割合と地球層の深さ・体積/質量比、内核成長率の不確実性表現を原文と照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはないため非該当。Mermaid図1点のノード/リンク構造と各版の構成を確認し、隔離Hugo出力に含まれることを検査。ブラウザでの図の視覚的描画は未確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "6件の参考文献URLが全13版で一致し、Markdownリンク形式と生成ページのcanonical/hreflangを確認。主要な地球組成・層構造・磁気圏の根拠を照合。全リンクの継続的到達性や全記述の逐語的出典対応は網羅的には確認していない。"
+        }
+      },
+      "summary": "地球全体の元素組成・地球の分化・核/マントル/地殻の説明を原文と対照し、モデル依存性と不確かさを全訳に反映。主要な過度の断定と誤解を招く因果関係を修正し、参考文献・図・生成HTMLの言語対応を確認。",
+      "limitations": [
+        "AIによる校閲で、各言語のネイティブ話者による自然さ・専門用語の独立校閲は未実施。",
+        "Mermaid図のブラウザ上での視覚確認、全外部URLの網羅的な到達性検査、サイト全体の本番ビルド、公開後確認は未実施。",
+        "地球全体組成や核の軽元素比など複数の科学的推定にはモデル依存性があり、レビューは現在の参考資料に基づく。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/earth-composition-structure/index.ru.md": {
+      "source": "post/earth-composition-structure/index.md",
+      "sourceHash": "83511bd20611c9587d653279974faa24387353a238fc1beef78a0c53ab7ded54",
+      "translationHash": "085c3cec384fd3c5f9f5a8c27c9a58cf714711943a444f45d8448271b9fa1a55",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と全文対照。地球全体組成がモデル推定であること、核の組成不確かさ、分化史、磁気圏と生命の関係、内核の成長幅、マントル対流とプレート運動、地殻分類、結論の限定が保持されているかを確認し、確認済みの過度な断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "核・外核・内核・マントル・地殻、バルクシリケート地球、地球ダイナモ、磁気圏、プレート運動、閃石/珪酸塩に相当する用語と旧称sial/simaの歴史的扱いを確認。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式・導出は本文にないため非該当。元素組成の概算割合と地球層の深さ・体積/質量比、内核成長率の不確実性表現を原文と照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはないため非該当。Mermaid図1点のノード/リンク構造と各版の構成を確認し、隔離Hugo出力に含まれることを検査。ブラウザでの図の視覚的描画は未確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "6件の参考文献URLが全13版で一致し、Markdownリンク形式と生成ページのcanonical/hreflangを確認。主要な地球組成・層構造・磁気圏の根拠を照合。全リンクの継続的到達性や全記述の逐語的出典対応は網羅的には確認していない。"
+        }
+      },
+      "summary": "地球全体の元素組成・地球の分化・核/マントル/地殻の説明を原文と対照し、モデル依存性と不確かさを全訳に反映。主要な過度の断定と誤解を招く因果関係を修正し、参考文献・図・生成HTMLの言語対応を確認。",
+      "limitations": [
+        "AIによる校閲で、各言語のネイティブ話者による自然さ・専門用語の独立校閲は未実施。",
+        "Mermaid図のブラウザ上での視覚確認、全外部URLの網羅的な到達性検査、サイト全体の本番ビルド、公開後確認は未実施。",
+        "地球全体組成や核の軽元素比など複数の科学的推定にはモデル依存性があり、レビューは現在の参考資料に基づく。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/earth-composition-structure/index.zh-cn.md": {
+      "source": "post/earth-composition-structure/index.md",
+      "sourceHash": "83511bd20611c9587d653279974faa24387353a238fc1beef78a0c53ab7ded54",
+      "translationHash": "b02c74d2531a9a44cdcecd67b67994a0931305b44e57506ea94a5e714ef6afb3",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と全文対照。地球全体組成がモデル推定であること、核の組成不確かさ、分化史、磁気圏と生命の関係、内核の成長幅、マントル対流とプレート運動、地殻分類、結論の限定が保持されているかを確認し、確認済みの過度な断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "核・外核・内核・マントル・地殻、バルクシリケート地球、地球ダイナモ、磁気圏、プレート運動、閃石/珪酸塩に相当する用語と旧称sial/simaの歴史的扱いを確認。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式・導出は本文にないため非該当。元素組成の概算割合と地球層の深さ・体積/質量比、内核成長率の不確実性表現を原文と照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはないため非該当。Mermaid図1点のノード/リンク構造と各版の構成を確認し、隔離Hugo出力に含まれることを検査。ブラウザでの図の視覚的描画は未確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "6件の参考文献URLが全13版で一致し、Markdownリンク形式と生成ページのcanonical/hreflangを確認。主要な地球組成・層構造・磁気圏の根拠を照合。全リンクの継続的到達性や全記述の逐語的出典対応は網羅的には確認していない。"
+        }
+      },
+      "summary": "地球全体の元素組成・地球の分化・核/マントル/地殻の説明を原文と対照し、モデル依存性と不確かさを全訳に反映。主要な過度の断定と誤解を招く因果関係を修正し、参考文献・図・生成HTMLの言語対応を確認。",
+      "limitations": [
+        "AIによる校閲で、各言語のネイティブ話者による自然さ・専門用語の独立校閲は未実施。",
+        "Mermaid図のブラウザ上での視覚確認、全外部URLの網羅的な到達性検査、サイト全体の本番ビルド、公開後確認は未実施。",
+        "地球全体組成や核の軽元素比など複数の科学的推定にはモデル依存性があり、レビューは現在の参考資料に基づく。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/earth-composition-structure/index.zh-tw.md": {
+      "source": "post/earth-composition-structure/index.md",
+      "sourceHash": "83511bd20611c9587d653279974faa24387353a238fc1beef78a0c53ab7ded54",
+      "translationHash": "920faa3312834ec8ce3d570fb1a79dfee83c49ccc8724af234e32e8bfdf4b569",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と全文対照。地球全体組成がモデル推定であること、核の組成不確かさ、分化史、磁気圏と生命の関係、内核の成長幅、マントル対流とプレート運動、地殻分類、結論の限定が保持されているかを確認し、確認済みの過度な断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "核・外核・内核・マントル・地殻、バルクシリケート地球、地球ダイナモ、磁気圏、プレート運動、閃石/珪酸塩に相当する用語と旧称sial/simaの歴史的扱いを確認。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式・導出は本文にないため非該当。元素組成の概算割合と地球層の深さ・体積/質量比、内核成長率の不確実性表現を原文と照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはないため非該当。Mermaid図1点のノード/リンク構造と各版の構成を確認し、隔離Hugo出力に含まれることを検査。ブラウザでの図の視覚的描画は未確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "6件の参考文献URLが全13版で一致し、Markdownリンク形式と生成ページのcanonical/hreflangを確認。主要な地球組成・層構造・磁気圏の根拠を照合。全リンクの継続的到達性や全記述の逐語的出典対応は網羅的には確認していない。"
+        }
+      },
+      "summary": "地球全体の元素組成・地球の分化・核/マントル/地殻の説明を原文と対照し、モデル依存性と不確かさを全訳に反映。主要な過度の断定と誤解を招く因果関係を修正し、参考文献・図・生成HTMLの言語対応を確認。",
+      "limitations": [
+        "AIによる校閲で、各言語のネイティブ話者による自然さ・専門用語の独立校閲は未実施。",
+        "Mermaid図のブラウザ上での視覚確認、全外部URLの網羅的な到達性検査、サイト全体の本番ビルド、公開後確認は未実施。",
+        "地球全体組成や核の軽元素比など複数の科学的推定にはモデル依存性があり、レビューは現在の参考資料に基づく。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    }
+  },
+  "build": {
+    "date": "2026-12-16",
+    "reviewer": "Codex (AI)",
+    "reviewKind": "ai",
+    "command": "hugo --contentDir <temporary content directory containing these five reviewed article bundles> --destination <temporary output> --minify --disableKinds home,section,taxonomy,term,RSS,sitemap,robotsTXT",
+    "hugoVersion": "0.139.0 extended windows/amd64",
+    "result": "success",
+    "generatedLocalizedArticlePages": 13,
+    "staticHtmlChecks": "All pages passed language, canonical, 14 unique hreflang and target, image-alt, duplicate-ID, and replacement-character checks.",
+    "evidence": "docs/translation-review/post/earth-composition-structure/render-2026-12-16.json",
+    "limitations": [
+      "Build contained five isolated article bundles; not a full production-site build.",
+      "No browser, assistive-technology, deployed-page, or post-publication review was performed."
+    ]
+  }
+}

@@ -1,6 +1,5 @@
 ---
 title: "Introducción a la Programación Dinámica (DP) y problemas famosos (Mochila, Fibonacci)"
-date: "2026-09-24T19:44:38+09:00"
 description: "El gran obstáculo de los algoritmos, la «Programación Dinámica (DP)». Explicamos la diferencia entre la recursión con memorización y el enfoque de abajo hacia arriba de forma sencilla, usando la secuencia de Fibonacci y el problema de la mochila como ejemplos."
 slug: "dynamic-programming-dp-introduction-knapsack-fibonacci"
 date: 2026-09-22T04:00:00+09:00
@@ -34,7 +33,7 @@ La DP se divide a grandes rasgos en 2 enfoques de implementación.
 ### 1. Recursión con memorización (Enfoque Top-down)
 Se parte de un problema grande y se llaman recursivamente a problemas más pequeños. En ese momento, los resultados calculados una vez se guardan (memorizan) en un array o hash map, y cuando el mismo problema vuelve a aparecer, se devuelve el valor memorizado sin recalcularlo.
 
-### 2. Enfoque Bottom-up (Divide y vencerás y llenado de tablas)
+### 2. Enfoque bottom-up (tabulación)
 Se calculan las soluciones en orden desde el problema más pequeño y se registran en un array (tabla DP). Usando las soluciones de los problemas pequeños se resuelven gradualmente los problemas más grandes y, finalmente, se obtiene la solución del problema que se desea encontrar.
 
 
@@ -127,6 +126,23 @@ def fib_dp(n):
 Preparamos un array `dp` y lo llenamos en orden desde los índices más pequeños. Este es el uso típico de una tabla DP.
 
 
+
+
+### Optimización del espacio auxiliar a O(1)
+
+Cada paso solo necesita los dos valores anteriores, así que bastan dos variables. El espacio auxiliar es O(1), sin contar el almacenamiento de los enteros crecientes.
+
+```python
+def fib_optimized(n):
+    # Assume n >= 0
+    if n == 0:
+        return 0
+    prev2, prev1 = 0, 1
+    for _ in range(2, n + 1):
+        prev2, prev1 = prev1, prev1 + prev2
+    return prev1
+```
+
 # 4. Nivel Aplicado: Problema de la mochila
 
 El verdadero valor de la DP se muestra al resolver problemas de optimización. Aquí consideraremos el famoso «problema de la mochila 0-1».
@@ -154,10 +170,9 @@ Aquí, al considerar el artículo número $i$ (peso $w_i$, valor $v_i$), hay 2 o
 Por lo tanto, la relación de recurrencia es la siguiente.
 
 $$
-dp[i][w] = 
-\begin{cases}
-\max(dp[i-1][w], dp[i-1][w - w_i] + v_i) & \text{si } w \ge w_i \\
-dp[i-1][w] & \text{en otro caso}
+dp[i][w]=\begin{cases}
+dp[i-1][w], & w<w_i,\\
+\max\{dp[i-1][w],dp[i-1][w-w_i]+v_i\}, & w\ge w_i.
 \end{cases}
 $$
 
@@ -207,13 +222,16 @@ Para consolidar la comprensión de la DP, es esencial exponerse a más ejemplos 
 
 Dadas dos cadenas $S$ y $T$, es un problema para encontrar el número mínimo de operaciones de «inserción», «eliminación» y «sustitución» necesarias en $S$ para convertirla en $T$.
 
+$$
+dp[i][0]=i,\qquad dp[0][j]=j.
+$$
+
 ### Relación de recurrencia
 
 $$
-dp[i][j] = 
-\begin{cases}
-dp[i-1][j-1] & \text{si } S[i-1] == T[j-1] \\
-\min(dp[i][j-1], dp[i-1][j], dp[i-1][j-1]) + 1 & \text{en otro caso}
+dp[i][j]=\begin{cases}
+dp[i-1][j-1], & S[i-1]=T[j-1],\\
+1+\min\{dp[i-1][j],dp[i][j-1],dp[i-1][j-1]\}, & S[i-1]\ne T[j-1].
 \end{cases}
 $$
 
@@ -247,14 +265,6 @@ Si $W$ es muy grande, simplemente con reservar el array se agotará la memoria, 
 
 Además, en la depuración de DP, **comparar una tabla calculada a mano con una entrada pequeña con la tabla que genera el programa** es lo más efectivo. Al preparar papel y lápiz e intentar escribir la tabla 2D, podrás entender a la perfección «por qué se convierte en esta relación de recurrencia» o «dónde te equivocaste en la transición».
 
-### Parte de Explicación Avanzada 40: Límites de la DP y selección de algoritmos
-
-La fuerza de la programación dinámica radica en evitar la superposición de subestructuras, pero aun así, no todos los problemas se pueden resolver a alta velocidad. Por ejemplo, la complejidad computacional del problema de la mochila es de $O(NW)$, lo que a primera vista parece tiempo polinomial. Sin embargo, $W$ es el «valor» de entrada, que puede ser exponencialmente grande en relación con el tamaño de la entrada (número de bits). A esta complejidad computacional se le llama **tiempo pseudopolinomial** .
-
-Si $W$ es muy grande, simplemente con reservar el array se agotará la memoria, y el número de bucles será enorme, por lo que este método de DP no se podrá aplicar. En ese caso, se debe cambiar a una DP respecto al límite superior de la suma de los valores $V$, o se requerirá un enfoque diferente como la enumeración de la mitad completa (Meet in the Middle).
-
-Además, en la depuración de DP, **comparar una tabla calculada a mano con una entrada pequeña con la tabla que genera el programa** es lo más efectivo. Al preparar papel y lápiz e intentar escribir la tabla 2D, podrás entender a la perfección «por qué se convierte en esta relación de recurrencia» o «dónde te equivocaste en la transición».
-
 # 6. Conclusión
 
 Al principio, podrías sentir que es difícil acercarse a la Programación Dinámica (DP). Sin embargo, partiendo de una comprensión intuitiva como la «eliminación de cálculos inútiles» en la secuencia de Fibonacci, y avanzando hacia la «definición de estados y transiciones» como en el problema de la mochila, definitivamente podrás dominarla.
@@ -263,3 +273,8 @@ Al principio, podrías sentir que es difícil acercarse a la Programación Diná
 **«A partir de qué pequeños estados se puede calcular ese estado (relación de recurrencia)»**
 
 Para cultivar la capacidad de ver a través de estos 2 puntos, la forma más rápida es interactuar con muchos problemas e intentar escribir tablas DP con tus propias manos. Por favor, asume el desafío armado con los conocimientos aprendidos en este artículo.
+
+## References
+
+- [MIT OpenCourseWare: Dynamic Programming I — Fibonacci, Shortest Paths](https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-fall-2011/ea1cb4a29625017bdbcaf2dfd61b179e_MIT6_006F11_lec19_orig.pdf)
+- [University of Maryland: Dynamic Programming and the 0-1 Knapsack Problem](https://www.cs.umd.edu/class/spring2025/cmsc451-0101/Lects/cmsc451-spring25-lects.pdf)

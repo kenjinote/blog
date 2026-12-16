@@ -1,6 +1,5 @@
 ---
 title: "动态规划（DP）入门与著名问题（背包、斐波那契）"
-date: "2026-09-24T19:44:38+09:00"
 description: "算法的难关“动态规划（DP）”。以斐波那契数列和背包问题为例，通俗易懂地讲解记忆化搜索和自底向上方式的区别。"
 slug: "dynamic-programming-dp-introduction-knapsack-fibonacci"
 date: 2026-09-22T04:00:00+09:00
@@ -34,7 +33,7 @@ DP大致可以分为2种实现方法。
 ### 1. 记忆化搜索（自顶向下方式）
 从大问题出发，递归地调用小问题。在此过程中，将计算过一次的结果保存（记录）在数组或哈希表中，当同样的问题再次出现时，不进行重新计算，而是返回记录的值。
 
-### 2. 自底向上方式（分治与填表）
+### 2. 自底向上方式（填表）
 从最小的问题开始依次计算解，并记录在数组（DP表）中。利用小问题的解逐渐解决大问题，最终获得所求问题的解。
 
 
@@ -127,6 +126,23 @@ def fib_dp(n):
 准备一个数组 `dp` ，从索引较小的一端开始依次填充。这就是典型的DP表用法。
 
 
+
+
+### 将辅助空间降至 O(1)
+
+每一步只依赖前两个值，因此可用两个变量代替整张表。辅助空间为O(1)，不计逐渐变大的整数本身所占存储。
+
+```python
+def fib_optimized(n):
+    # Assume n >= 0
+    if n == 0:
+        return 0
+    prev2, prev1 = 0, 1
+    for _ in range(2, n + 1):
+        prev2, prev1 = prev1, prev1 + prev2
+    return prev1
+```
+
 # 4. 应用篇：背包问题
 
 当解决优化问题时，DP的真正价值得以展现。在这里，我们来考虑著名的“0-1背包问题”。
@@ -154,10 +170,9 @@ $dp[i][w]$ ：从前 $i$ 个物品中进行选择，在总重量不超过 $w$ �
 因此，递推公式如下。
 
 $$
-dp[i][w] = 
-\begin{cases}
-\max(dp[i-1][w], dp[i-1][w - w_i] + v_i) & \text{如果 } w \ge w_i \\
-dp[i-1][w] & \text{否则}
+dp[i][w]=\begin{cases}
+dp[i-1][w], & w<w_i,\\
+\max\{dp[i-1][w],dp[i-1][w-w_i]+v_i\}, & w\ge w_i.
 \end{cases}
 $$
 
@@ -207,13 +222,16 @@ def knapsack(weights, values, W):
 
 给定两个字符串 $S$ 和 $T$ ，求对 $S$ 进行“插入”、“删除”、“替换”操作，最少需要多少次才能将其转换为 $T$ 的问题。
 
+$$
+dp[i][0]=i,\qquad dp[0][j]=j.
+$$
+
 ### 递推公式
 
 $$
-dp[i][j] = 
-\begin{cases}
-dp[i-1][j-1] & \text{如果 } S[i-1] == T[j-1] \\
-\min(dp[i][j-1], dp[i-1][j], dp[i-1][j-1]) + 1 & \text{否则}
+dp[i][j]=\begin{cases}
+dp[i-1][j-1], & S[i-1]=T[j-1],\\
+1+\min\{dp[i-1][j],dp[i][j-1],dp[i-1][j-1]\}, & S[i-1]\ne T[j-1].
 \end{cases}
 $$
 
@@ -247,14 +265,6 @@ def knapsack_optimized(weights, values, W):
 
 此外，在DP的调试中， **将小规模输入下手动计算的表格与程序输出的表格进行比较** 是最有效的方法。准备好纸和笔，实际画一下二维表格，“为什么是这个递推公式”、“哪里转移出错了”就会一目了然。
 
-### 发展解说部分 40：DP的局限与算法选择
-
-动态规划的优势在于避免了子结构的重叠，但这并不意味着所有问题都能被高速解决。例如，背包问题的计算量是 $O(NW)$ ，这乍一看像是多项式时间。但是，$W$ 是输入的“值”，相对于输入大小（比特数）它可能会呈现指数级的大小。这样的计算量被称为 **伪多项式时间** 。
-
-如果 $W$ 非常大，仅仅是分配数组就会耗尽内存，循环次数也会变得极其庞大，因此这种DP方法将不再适用。在这种情况下，需要切换为针对总价值上限 $V$ 的DP，或者采用折半枚举（Meet in the Middle）等其他方法。
-
-此外，在DP的调试中， **将小规模输入下手动计算的表格与程序输出的表格进行比较** 是最有效的方法。准备好纸和笔，实际画一下二维表格，“为什么是这个递推公式”、“哪里转移出错了”就会一目了然。
-
 # 6. 结语
 
 刚开始时，动态规划（DP）可能会让人觉得难以入门。但是，从斐波那契数列中“排除无效计算”这一直观理解出发，通过循序渐进地学习诸如背包问题中的“状态与转移的定义”，您一定能够掌握它。
@@ -263,3 +273,8 @@ def knapsack_optimized(weights, values, W):
 **“该状态可以从怎样的小状态计算得来（递推公式）”**
 
 要培养洞察这两点的能力，最好的捷径就是接触大量问题，并亲自动手画DP表。请务必将本文学到的知识作为武器，去迎接挑战吧。
+
+## References
+
+- [MIT OpenCourseWare: Dynamic Programming I — Fibonacci, Shortest Paths](https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-fall-2011/ea1cb4a29625017bdbcaf2dfd61b179e_MIT6_006F11_lec19_orig.pdf)
+- [University of Maryland: Dynamic Programming and the 0-1 Knapsack Problem](https://www.cs.umd.edu/class/spring2025/cmsc451-0101/Lects/cmsc451-spring25-lects.pdf)

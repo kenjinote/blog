@@ -1,0 +1,499 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/doomsday-argument/index.en.md": {
+      "source": "post/doomsday-argument/index.md",
+      "sourceHash": "c821528d1ee863ce0f30297b4b4534970808db4255bacec44ba2a79069089d1d",
+      "translationHash": "92281fd8564837998d58119d8c391d2b9733ad30595d051c455b2890690576b5",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared and revised all nine sections against the final Japanese source. Qualified the finite 99% posterior, separated birth-rank and delta-t arguments, clarified the reference-class limits, updated the PRB birth-count and Homo sapiens age examples, and removed unsupported extinction forecasts and institutional-status claims."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the locale wording for birth rank, total births, observer selection, reference class, SSA, SIA, posterior probability, and the separate delta-t argument. This AI review is not native-speaker editorial approval."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared 14 display equations: eight for the finite Bayesian model, four for Gott delta-t, and two for SIA weighting. Verified the posterior 0.990099, Berlin example 8/39 to 8×39 years, and conditional Homo sapiens interval about 7,692 to 11,700,000 years. Locale-specific spacing and algebraically equivalent forms were checked."
+        },
+        "code": {
+          "status": "checked",
+          "note": "The article has no executable code. Inspected all five Mermaid blocks (urn analogy, two posterior pies, delta-t interval, and reference-class illustration) and their fenced boundaries; topology and labels were checked against the source. Client-side Mermaid rendering was not checked in a browser."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked localized internal article-link targets against repository content; none were missing. Verified the four cited source targets used for PRB births, Smithsonian Homo sapiens evidence, Gott (Nature 1993), and Bostrom’s Doomsday FAQ. A comprehensive crawl of every external URL and fragment was not performed."
+        }
+      },
+      "summary": "AI proofreading of the complete locale file against the final Japanese source, covering prose, terminology, the 14 display equations, five Mermaid illustrations, and localized internal/source links. Structural checks show nine H2 sections, two H3 subsections, 14 display equations, and five Mermaid blocks.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-speaker proofreader has confirmed idiom, register, or specialized terminology.",
+        "Hugo isolated article-bundle build and static HTML metadata/link-group checks passed, but client-side Mermaid rendering was not checked.",
+        "The isolated build emitted 15 existing theme/site warnings (missing search/archive layouts, JSON home layout, and Portuguese theme UI strings).",
+        "Publication and post-publication verification have not been performed; comprehensive external URL/fragment crawling remains outstanding.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/doomsday-argument/index.ar.md": {
+      "source": "post/doomsday-argument/index.md",
+      "sourceHash": "c821528d1ee863ce0f30297b4b4534970808db4255bacec44ba2a79069089d1d",
+      "translationHash": "6a136cd5e7aa496cb5bc3d48073b4495e968280d8bd3b3408b837f29cc23f863",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared and revised all nine sections against the final Japanese source. Qualified the finite 99% posterior, separated birth-rank and delta-t arguments, clarified the reference-class limits, updated the PRB birth-count and Homo sapiens age examples, and removed unsupported extinction forecasts and institutional-status claims."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the locale wording for birth rank, total births, observer selection, reference class, SSA, SIA, posterior probability, and the separate delta-t argument. This AI review is not native-speaker editorial approval."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared 14 display equations: eight for the finite Bayesian model, four for Gott delta-t, and two for SIA weighting. Verified the posterior 0.990099, Berlin example 8/39 to 8×39 years, and conditional Homo sapiens interval about 7,692 to 11,700,000 years. Locale-specific spacing and algebraically equivalent forms were checked."
+        },
+        "code": {
+          "status": "checked",
+          "note": "The article has no executable code. Inspected all five Mermaid blocks (urn analogy, two posterior pies, delta-t interval, and reference-class illustration) and their fenced boundaries; topology and labels were checked against the source. Client-side Mermaid rendering was not checked in a browser."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked localized internal article-link targets against repository content; none were missing. Verified the four cited source targets used for PRB births, Smithsonian Homo sapiens evidence, Gott (Nature 1993), and Bostrom’s Doomsday FAQ. A comprehensive crawl of every external URL and fragment was not performed."
+        }
+      },
+      "summary": "AI proofreading of the complete locale file against the final Japanese source, covering prose, terminology, the 14 display equations, five Mermaid illustrations, and localized internal/source links. Structural checks show nine H2 sections, two H3 subsections, 14 display equations, and five Mermaid blocks.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-speaker proofreader has confirmed idiom, register, or specialized terminology.",
+        "Hugo isolated article-bundle build and static HTML metadata/link-group checks passed, but client-side Mermaid rendering was not checked.",
+        "The isolated build emitted 15 existing theme/site warnings (missing search/archive layouts, JSON home layout, and Portuguese theme UI strings).",
+        "Publication and post-publication verification have not been performed; comprehensive external URL/fragment crawling remains outstanding.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/doomsday-argument/index.de.md": {
+      "source": "post/doomsday-argument/index.md",
+      "sourceHash": "c821528d1ee863ce0f30297b4b4534970808db4255bacec44ba2a79069089d1d",
+      "translationHash": "9fa424763895881b21651f54d15949111d1e06fbb825311b102fdb9587faedcd",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared and revised all nine sections against the final Japanese source. Qualified the finite 99% posterior, separated birth-rank and delta-t arguments, clarified the reference-class limits, updated the PRB birth-count and Homo sapiens age examples, and removed unsupported extinction forecasts and institutional-status claims."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the locale wording for birth rank, total births, observer selection, reference class, SSA, SIA, posterior probability, and the separate delta-t argument. This AI review is not native-speaker editorial approval."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared 14 display equations: eight for the finite Bayesian model, four for Gott delta-t, and two for SIA weighting. Verified the posterior 0.990099, Berlin example 8/39 to 8×39 years, and conditional Homo sapiens interval about 7,692 to 11,700,000 years. Locale-specific spacing and algebraically equivalent forms were checked."
+        },
+        "code": {
+          "status": "checked",
+          "note": "The article has no executable code. Inspected all five Mermaid blocks (urn analogy, two posterior pies, delta-t interval, and reference-class illustration) and their fenced boundaries; topology and labels were checked against the source. Client-side Mermaid rendering was not checked in a browser."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked localized internal article-link targets against repository content; none were missing. Verified the four cited source targets used for PRB births, Smithsonian Homo sapiens evidence, Gott (Nature 1993), and Bostrom’s Doomsday FAQ. A comprehensive crawl of every external URL and fragment was not performed."
+        }
+      },
+      "summary": "AI proofreading of the complete locale file against the final Japanese source, covering prose, terminology, the 14 display equations, five Mermaid illustrations, and localized internal/source links. Structural checks show nine H2 sections, two H3 subsections, 14 display equations, and five Mermaid blocks.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-speaker proofreader has confirmed idiom, register, or specialized terminology.",
+        "Hugo isolated article-bundle build and static HTML metadata/link-group checks passed, but client-side Mermaid rendering was not checked.",
+        "The isolated build emitted 15 existing theme/site warnings (missing search/archive layouts, JSON home layout, and Portuguese theme UI strings).",
+        "Publication and post-publication verification have not been performed; comprehensive external URL/fragment crawling remains outstanding.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/doomsday-argument/index.es.md": {
+      "source": "post/doomsday-argument/index.md",
+      "sourceHash": "c821528d1ee863ce0f30297b4b4534970808db4255bacec44ba2a79069089d1d",
+      "translationHash": "dbbbf48110abb4955531ad5a3e80595d4ef4ae756ab1bb82d8f8c8d49fc55054",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared and revised all nine sections against the final Japanese source. Qualified the finite 99% posterior, separated birth-rank and delta-t arguments, clarified the reference-class limits, updated the PRB birth-count and Homo sapiens age examples, and removed unsupported extinction forecasts and institutional-status claims."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the locale wording for birth rank, total births, observer selection, reference class, SSA, SIA, posterior probability, and the separate delta-t argument. This AI review is not native-speaker editorial approval."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared 14 display equations: eight for the finite Bayesian model, four for Gott delta-t, and two for SIA weighting. Verified the posterior 0.990099, Berlin example 8/39 to 8×39 years, and conditional Homo sapiens interval about 7,692 to 11,700,000 years. Locale-specific spacing and algebraically equivalent forms were checked."
+        },
+        "code": {
+          "status": "checked",
+          "note": "The article has no executable code. Inspected all five Mermaid blocks (urn analogy, two posterior pies, delta-t interval, and reference-class illustration) and their fenced boundaries; topology and labels were checked against the source. Client-side Mermaid rendering was not checked in a browser."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked localized internal article-link targets against repository content; none were missing. Verified the four cited source targets used for PRB births, Smithsonian Homo sapiens evidence, Gott (Nature 1993), and Bostrom’s Doomsday FAQ. A comprehensive crawl of every external URL and fragment was not performed."
+        }
+      },
+      "summary": "AI proofreading of the complete locale file against the final Japanese source, covering prose, terminology, the 14 display equations, five Mermaid illustrations, and localized internal/source links. Structural checks show nine H2 sections, two H3 subsections, 14 display equations, and five Mermaid blocks.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-speaker proofreader has confirmed idiom, register, or specialized terminology.",
+        "Hugo isolated article-bundle build and static HTML metadata/link-group checks passed, but client-side Mermaid rendering was not checked.",
+        "The isolated build emitted 15 existing theme/site warnings (missing search/archive layouts, JSON home layout, and Portuguese theme UI strings).",
+        "Publication and post-publication verification have not been performed; comprehensive external URL/fragment crawling remains outstanding.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/doomsday-argument/index.fr.md": {
+      "source": "post/doomsday-argument/index.md",
+      "sourceHash": "c821528d1ee863ce0f30297b4b4534970808db4255bacec44ba2a79069089d1d",
+      "translationHash": "4c0350b897e08a1dc3028e9f7f894633a7c343b506c4cc6717f55321aaec926a",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared and revised all nine sections against the final Japanese source. Qualified the finite 99% posterior, separated birth-rank and delta-t arguments, clarified the reference-class limits, updated the PRB birth-count and Homo sapiens age examples, and removed unsupported extinction forecasts and institutional-status claims."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the locale wording for birth rank, total births, observer selection, reference class, SSA, SIA, posterior probability, and the separate delta-t argument. This AI review is not native-speaker editorial approval."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared 14 display equations: eight for the finite Bayesian model, four for Gott delta-t, and two for SIA weighting. Verified the posterior 0.990099, Berlin example 8/39 to 8×39 years, and conditional Homo sapiens interval about 7,692 to 11,700,000 years. Locale-specific spacing and algebraically equivalent forms were checked."
+        },
+        "code": {
+          "status": "checked",
+          "note": "The article has no executable code. Inspected all five Mermaid blocks (urn analogy, two posterior pies, delta-t interval, and reference-class illustration) and their fenced boundaries; topology and labels were checked against the source. Client-side Mermaid rendering was not checked in a browser."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked localized internal article-link targets against repository content; none were missing. Verified the four cited source targets used for PRB births, Smithsonian Homo sapiens evidence, Gott (Nature 1993), and Bostrom’s Doomsday FAQ. A comprehensive crawl of every external URL and fragment was not performed."
+        }
+      },
+      "summary": "AI proofreading of the complete locale file against the final Japanese source, covering prose, terminology, the 14 display equations, five Mermaid illustrations, and localized internal/source links. Structural checks show nine H2 sections, two H3 subsections, 14 display equations, and five Mermaid blocks.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-speaker proofreader has confirmed idiom, register, or specialized terminology.",
+        "Hugo isolated article-bundle build and static HTML metadata/link-group checks passed, but client-side Mermaid rendering was not checked.",
+        "The isolated build emitted 15 existing theme/site warnings (missing search/archive layouts, JSON home layout, and Portuguese theme UI strings).",
+        "Publication and post-publication verification have not been performed; comprehensive external URL/fragment crawling remains outstanding.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/doomsday-argument/index.hi.md": {
+      "source": "post/doomsday-argument/index.md",
+      "sourceHash": "c821528d1ee863ce0f30297b4b4534970808db4255bacec44ba2a79069089d1d",
+      "translationHash": "107655632122f68041b18a88047d72419216f2539ccd018abd93d1fc63a7d4bb",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared and revised all nine sections against the final Japanese source. Qualified the finite 99% posterior, separated birth-rank and delta-t arguments, clarified the reference-class limits, updated the PRB birth-count and Homo sapiens age examples, and removed unsupported extinction forecasts and institutional-status claims."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the locale wording for birth rank, total births, observer selection, reference class, SSA, SIA, posterior probability, and the separate delta-t argument. This AI review is not native-speaker editorial approval."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared 14 display equations: eight for the finite Bayesian model, four for Gott delta-t, and two for SIA weighting. Verified the posterior 0.990099, Berlin example 8/39 to 8×39 years, and conditional Homo sapiens interval about 7,692 to 11,700,000 years. Locale-specific spacing and algebraically equivalent forms were checked."
+        },
+        "code": {
+          "status": "checked",
+          "note": "The article has no executable code. Inspected all five Mermaid blocks (urn analogy, two posterior pies, delta-t interval, and reference-class illustration) and their fenced boundaries; topology and labels were checked against the source. Client-side Mermaid rendering was not checked in a browser."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked localized internal article-link targets against repository content; none were missing. Verified the four cited source targets used for PRB births, Smithsonian Homo sapiens evidence, Gott (Nature 1993), and Bostrom’s Doomsday FAQ. A comprehensive crawl of every external URL and fragment was not performed."
+        }
+      },
+      "summary": "AI proofreading of the complete locale file against the final Japanese source, covering prose, terminology, the 14 display equations, five Mermaid illustrations, and localized internal/source links. Structural checks show nine H2 sections, two H3 subsections, 14 display equations, and five Mermaid blocks.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-speaker proofreader has confirmed idiom, register, or specialized terminology.",
+        "Hugo isolated article-bundle build and static HTML metadata/link-group checks passed, but client-side Mermaid rendering was not checked.",
+        "The isolated build emitted 15 existing theme/site warnings (missing search/archive layouts, JSON home layout, and Portuguese theme UI strings).",
+        "Publication and post-publication verification have not been performed; comprehensive external URL/fragment crawling remains outstanding.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/doomsday-argument/index.id.md": {
+      "source": "post/doomsday-argument/index.md",
+      "sourceHash": "c821528d1ee863ce0f30297b4b4534970808db4255bacec44ba2a79069089d1d",
+      "translationHash": "ba5ebbcf7961fde27d6cf6d5bb03a1472d8a85f163a0b2117f18dbb2b115e2a2",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared and revised all nine sections against the final Japanese source. Qualified the finite 99% posterior, separated birth-rank and delta-t arguments, clarified the reference-class limits, updated the PRB birth-count and Homo sapiens age examples, and removed unsupported extinction forecasts and institutional-status claims."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the locale wording for birth rank, total births, observer selection, reference class, SSA, SIA, posterior probability, and the separate delta-t argument. This AI review is not native-speaker editorial approval."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared 14 display equations: eight for the finite Bayesian model, four for Gott delta-t, and two for SIA weighting. Verified the posterior 0.990099, Berlin example 8/39 to 8×39 years, and conditional Homo sapiens interval about 7,692 to 11,700,000 years. Locale-specific spacing and algebraically equivalent forms were checked."
+        },
+        "code": {
+          "status": "checked",
+          "note": "The article has no executable code. Inspected all five Mermaid blocks (urn analogy, two posterior pies, delta-t interval, and reference-class illustration) and their fenced boundaries; topology and labels were checked against the source. Client-side Mermaid rendering was not checked in a browser."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked localized internal article-link targets against repository content; none were missing. Verified the four cited source targets used for PRB births, Smithsonian Homo sapiens evidence, Gott (Nature 1993), and Bostrom’s Doomsday FAQ. A comprehensive crawl of every external URL and fragment was not performed."
+        }
+      },
+      "summary": "AI proofreading of the complete locale file against the final Japanese source, covering prose, terminology, the 14 display equations, five Mermaid illustrations, and localized internal/source links. Structural checks show nine H2 sections, two H3 subsections, 14 display equations, and five Mermaid blocks.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-speaker proofreader has confirmed idiom, register, or specialized terminology.",
+        "Hugo isolated article-bundle build and static HTML metadata/link-group checks passed, but client-side Mermaid rendering was not checked.",
+        "The isolated build emitted 15 existing theme/site warnings (missing search/archive layouts, JSON home layout, and Portuguese theme UI strings).",
+        "Publication and post-publication verification have not been performed; comprehensive external URL/fragment crawling remains outstanding.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/doomsday-argument/index.ko.md": {
+      "source": "post/doomsday-argument/index.md",
+      "sourceHash": "c821528d1ee863ce0f30297b4b4534970808db4255bacec44ba2a79069089d1d",
+      "translationHash": "3c9279ed971f3f6b51202bb05546c223fe2befe422d2be6ec0dfd362707ebed3",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared and revised all nine sections against the final Japanese source. Qualified the finite 99% posterior, separated birth-rank and delta-t arguments, clarified the reference-class limits, updated the PRB birth-count and Homo sapiens age examples, and removed unsupported extinction forecasts and institutional-status claims."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the locale wording for birth rank, total births, observer selection, reference class, SSA, SIA, posterior probability, and the separate delta-t argument. This AI review is not native-speaker editorial approval."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared 14 display equations: eight for the finite Bayesian model, four for Gott delta-t, and two for SIA weighting. Verified the posterior 0.990099, Berlin example 8/39 to 8×39 years, and conditional Homo sapiens interval about 7,692 to 11,700,000 years. Locale-specific spacing and algebraically equivalent forms were checked."
+        },
+        "code": {
+          "status": "checked",
+          "note": "The article has no executable code. Inspected all five Mermaid blocks (urn analogy, two posterior pies, delta-t interval, and reference-class illustration) and their fenced boundaries; topology and labels were checked against the source. Client-side Mermaid rendering was not checked in a browser."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked localized internal article-link targets against repository content; none were missing. Verified the four cited source targets used for PRB births, Smithsonian Homo sapiens evidence, Gott (Nature 1993), and Bostrom’s Doomsday FAQ. A comprehensive crawl of every external URL and fragment was not performed."
+        }
+      },
+      "summary": "AI proofreading of the complete locale file against the final Japanese source, covering prose, terminology, the 14 display equations, five Mermaid illustrations, and localized internal/source links. Structural checks show nine H2 sections, two H3 subsections, 14 display equations, and five Mermaid blocks.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-speaker proofreader has confirmed idiom, register, or specialized terminology.",
+        "Hugo isolated article-bundle build and static HTML metadata/link-group checks passed, but client-side Mermaid rendering was not checked.",
+        "The isolated build emitted 15 existing theme/site warnings (missing search/archive layouts, JSON home layout, and Portuguese theme UI strings).",
+        "Publication and post-publication verification have not been performed; comprehensive external URL/fragment crawling remains outstanding.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/doomsday-argument/index.pt.md": {
+      "source": "post/doomsday-argument/index.md",
+      "sourceHash": "c821528d1ee863ce0f30297b4b4534970808db4255bacec44ba2a79069089d1d",
+      "translationHash": "a1877b35155b911cb423a2f207259ac6e3e925b7e42be8629496c93c70d52a53",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared and revised all nine sections against the final Japanese source. Qualified the finite 99% posterior, separated birth-rank and delta-t arguments, clarified the reference-class limits, updated the PRB birth-count and Homo sapiens age examples, and removed unsupported extinction forecasts and institutional-status claims."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the locale wording for birth rank, total births, observer selection, reference class, SSA, SIA, posterior probability, and the separate delta-t argument. This AI review is not native-speaker editorial approval."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared 14 display equations: eight for the finite Bayesian model, four for Gott delta-t, and two for SIA weighting. Verified the posterior 0.990099, Berlin example 8/39 to 8×39 years, and conditional Homo sapiens interval about 7,692 to 11,700,000 years. Locale-specific spacing and algebraically equivalent forms were checked."
+        },
+        "code": {
+          "status": "checked",
+          "note": "The article has no executable code. Inspected all five Mermaid blocks (urn analogy, two posterior pies, delta-t interval, and reference-class illustration) and their fenced boundaries; topology and labels were checked against the source. Client-side Mermaid rendering was not checked in a browser."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked localized internal article-link targets against repository content; none were missing. Verified the four cited source targets used for PRB births, Smithsonian Homo sapiens evidence, Gott (Nature 1993), and Bostrom’s Doomsday FAQ. A comprehensive crawl of every external URL and fragment was not performed."
+        }
+      },
+      "summary": "AI proofreading of the complete locale file against the final Japanese source, covering prose, terminology, the 14 display equations, five Mermaid illustrations, and localized internal/source links. Structural checks show nine H2 sections, two H3 subsections, 14 display equations, and five Mermaid blocks.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-speaker proofreader has confirmed idiom, register, or specialized terminology.",
+        "Hugo isolated article-bundle build and static HTML metadata/link-group checks passed, but client-side Mermaid rendering was not checked.",
+        "The isolated build emitted 15 existing theme/site warnings (missing search/archive layouts, JSON home layout, and Portuguese theme UI strings).",
+        "Publication and post-publication verification have not been performed; comprehensive external URL/fragment crawling remains outstanding.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/doomsday-argument/index.ru.md": {
+      "source": "post/doomsday-argument/index.md",
+      "sourceHash": "c821528d1ee863ce0f30297b4b4534970808db4255bacec44ba2a79069089d1d",
+      "translationHash": "6f344fba18371579ab18f4599043fc77426175e2641864e876c83c1ad546fd37",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared and revised all nine sections against the final Japanese source. Qualified the finite 99% posterior, separated birth-rank and delta-t arguments, clarified the reference-class limits, updated the PRB birth-count and Homo sapiens age examples, and removed unsupported extinction forecasts and institutional-status claims."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the locale wording for birth rank, total births, observer selection, reference class, SSA, SIA, posterior probability, and the separate delta-t argument. This AI review is not native-speaker editorial approval."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared 14 display equations: eight for the finite Bayesian model, four for Gott delta-t, and two for SIA weighting. Verified the posterior 0.990099, Berlin example 8/39 to 8×39 years, and conditional Homo sapiens interval about 7,692 to 11,700,000 years. Locale-specific spacing and algebraically equivalent forms were checked."
+        },
+        "code": {
+          "status": "checked",
+          "note": "The article has no executable code. Inspected all five Mermaid blocks (urn analogy, two posterior pies, delta-t interval, and reference-class illustration) and their fenced boundaries; topology and labels were checked against the source. Client-side Mermaid rendering was not checked in a browser."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked localized internal article-link targets against repository content; none were missing. Verified the four cited source targets used for PRB births, Smithsonian Homo sapiens evidence, Gott (Nature 1993), and Bostrom’s Doomsday FAQ. A comprehensive crawl of every external URL and fragment was not performed."
+        }
+      },
+      "summary": "AI proofreading of the complete locale file against the final Japanese source, covering prose, terminology, the 14 display equations, five Mermaid illustrations, and localized internal/source links. Structural checks show nine H2 sections, two H3 subsections, 14 display equations, and five Mermaid blocks.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-speaker proofreader has confirmed idiom, register, or specialized terminology.",
+        "Hugo isolated article-bundle build and static HTML metadata/link-group checks passed, but client-side Mermaid rendering was not checked.",
+        "The isolated build emitted 15 existing theme/site warnings (missing search/archive layouts, JSON home layout, and Portuguese theme UI strings).",
+        "Publication and post-publication verification have not been performed; comprehensive external URL/fragment crawling remains outstanding.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/doomsday-argument/index.zh-cn.md": {
+      "source": "post/doomsday-argument/index.md",
+      "sourceHash": "c821528d1ee863ce0f30297b4b4534970808db4255bacec44ba2a79069089d1d",
+      "translationHash": "561b00b74240e2a98370ae3b97a20f458bd62fc250a6f9012a43a6e3be7c3bd7",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared and revised all nine sections against the final Japanese source. Qualified the finite 99% posterior, separated birth-rank and delta-t arguments, clarified the reference-class limits, updated the PRB birth-count and Homo sapiens age examples, and removed unsupported extinction forecasts and institutional-status claims."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the locale wording for birth rank, total births, observer selection, reference class, SSA, SIA, posterior probability, and the separate delta-t argument. This AI review is not native-speaker editorial approval."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared 14 display equations: eight for the finite Bayesian model, four for Gott delta-t, and two for SIA weighting. Verified the posterior 0.990099, Berlin example 8/39 to 8×39 years, and conditional Homo sapiens interval about 7,692 to 11,700,000 years. Locale-specific spacing and algebraically equivalent forms were checked."
+        },
+        "code": {
+          "status": "checked",
+          "note": "The article has no executable code. Inspected all five Mermaid blocks (urn analogy, two posterior pies, delta-t interval, and reference-class illustration) and their fenced boundaries; topology and labels were checked against the source. Client-side Mermaid rendering was not checked in a browser."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked localized internal article-link targets against repository content; none were missing. Verified the four cited source targets used for PRB births, Smithsonian Homo sapiens evidence, Gott (Nature 1993), and Bostrom’s Doomsday FAQ. A comprehensive crawl of every external URL and fragment was not performed."
+        }
+      },
+      "summary": "AI proofreading of the complete locale file against the final Japanese source, covering prose, terminology, the 14 display equations, five Mermaid illustrations, and localized internal/source links. Structural checks show nine H2 sections, two H3 subsections, 14 display equations, and five Mermaid blocks.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-speaker proofreader has confirmed idiom, register, or specialized terminology.",
+        "Hugo isolated article-bundle build and static HTML metadata/link-group checks passed, but client-side Mermaid rendering was not checked.",
+        "The isolated build emitted 15 existing theme/site warnings (missing search/archive layouts, JSON home layout, and Portuguese theme UI strings).",
+        "Publication and post-publication verification have not been performed; comprehensive external URL/fragment crawling remains outstanding.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/doomsday-argument/index.zh-tw.md": {
+      "source": "post/doomsday-argument/index.md",
+      "sourceHash": "c821528d1ee863ce0f30297b4b4534970808db4255bacec44ba2a79069089d1d",
+      "translationHash": "c0f2f1321a20cd861b4e04229cc8029133deb426c52b13bde6c735ddeb998e1b",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared and revised all nine sections against the final Japanese source. Qualified the finite 99% posterior, separated birth-rank and delta-t arguments, clarified the reference-class limits, updated the PRB birth-count and Homo sapiens age examples, and removed unsupported extinction forecasts and institutional-status claims."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the locale wording for birth rank, total births, observer selection, reference class, SSA, SIA, posterior probability, and the separate delta-t argument. This AI review is not native-speaker editorial approval."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared 14 display equations: eight for the finite Bayesian model, four for Gott delta-t, and two for SIA weighting. Verified the posterior 0.990099, Berlin example 8/39 to 8×39 years, and conditional Homo sapiens interval about 7,692 to 11,700,000 years. Locale-specific spacing and algebraically equivalent forms were checked."
+        },
+        "code": {
+          "status": "checked",
+          "note": "The article has no executable code. Inspected all five Mermaid blocks (urn analogy, two posterior pies, delta-t interval, and reference-class illustration) and their fenced boundaries; topology and labels were checked against the source. Client-side Mermaid rendering was not checked in a browser."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked localized internal article-link targets against repository content; none were missing. Verified the four cited source targets used for PRB births, Smithsonian Homo sapiens evidence, Gott (Nature 1993), and Bostrom’s Doomsday FAQ. A comprehensive crawl of every external URL and fragment was not performed."
+        }
+      },
+      "summary": "AI proofreading of the complete locale file against the final Japanese source, covering prose, terminology, the 14 display equations, five Mermaid illustrations, and localized internal/source links. Structural checks show nine H2 sections, two H3 subsections, 14 display equations, and five Mermaid blocks.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-speaker proofreader has confirmed idiom, register, or specialized terminology.",
+        "Hugo isolated article-bundle build and static HTML metadata/link-group checks passed, but client-side Mermaid rendering was not checked.",
+        "The isolated build emitted 15 existing theme/site warnings (missing search/archive layouts, JSON home layout, and Portuguese theme UI strings).",
+        "Publication and post-publication verification have not been performed; comprehensive external URL/fragment crawling remains outstanding.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    }
+  },
+  "workCompleted": [
+    "Compared all 12 localized editions with the Japanese source and revised meanings, terminology, dates, counts, conditional model interpretation, and conclusions.",
+    "Checked 14 displayed formulas per edition: Bayesian derivation, delta-t intervals, and SIA weighting.",
+    "Inspected five Mermaid blocks per edition, localized internal routes and four primary references.",
+    "Built an isolated Hugo preview for the 13 article editions; all pages have one canonical URL and 14 unique reciprocal hreflang entries. Multilingual and HTTPS metadata validators passed."
+  ],
+  "sources": [
+    "https://www.prb.org/news/how-many-people-have-ever-lived-on-earth/",
+    "https://humanorigins.si.edu/evidence/human-fossils/species/homo-sapiens",
+    "https://doi.org/10.1038/363315a0",
+    "https://anthropic-principle.com/faq/",
+    "https://www.futureofhumanityinstitute.org/home"
+  ],
+  "generatedOutput": {
+    "command": "hugo --environment production --minify --buildFuture --baseURL https://kenji.blog/ --contentDir <temporary doomsday article bundle> --destination <temporary output>",
+    "builder": "Hugo v0.139.0 extended",
+    "result": "Build succeeded. 13 article HTML pages checked: each has html lang, one canonical link, 14 unique hreflang values, MathJax present, and five Mermaid source blocks. scripts/check_multilingual.py passed (151 pages); scripts/check_https_urls.py passed (303 HTML and 41 XML resources). 15 existing theme/site warnings were emitted. No publication performed."
+  },
+  "remaining": [
+    "AI-only review; obtain native-speaker proofreading if idiom/terminology sign-off is needed.",
+    "Browser rendering of Mermaid diagrams and MathJax has not been visually inspected.",
+    "Comprehensive external URL/fragment crawl, full-site production build, deployment, and post-publication verification remain outstanding."
+  ],
+  "build": {
+    "date": "2026-12-16",
+    "reviewer": "Codex (AI)",
+    "reviewKind": "ai",
+    "command": "hugo --contentDir <temporary content directory containing these five reviewed article bundles> --destination <temporary output> --minify --disableKinds home,section,taxonomy,term,RSS,sitemap,robotsTXT",
+    "hugoVersion": "0.139.0 extended windows/amd64",
+    "result": "success",
+    "generatedLocalizedArticlePages": 13,
+    "staticHtmlChecks": "All pages passed language, canonical, 14 unique hreflang and target, image-alt, duplicate-ID, and replacement-character checks.",
+    "evidence": "docs/translation-review/post/doomsday-argument/render-2026-12-16.json",
+    "limitations": [
+      "Build contained five isolated article bundles; not a full production-site build.",
+      "No browser, assistive-technology, deployed-page, or post-publication review was performed."
+    ]
+  }
+}

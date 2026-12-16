@@ -1,0 +1,68 @@
+{
+  "version": 1,
+  "article": "post/dslr-vs-mirrorless-camera-mechanism",
+  "status": "full_scope_ai_review_integrated_unpublished",
+  "updatedAt": "2026-12-16",
+  "reviewer": "Codex (AI)",
+  "source": "post/dslr-vs-mirrorless-camera-mechanism/index.md",
+  "sourceHash": "c3e294016d731c57a2cc97f06e2bc073c51c59b3a70fbf4a5e555d5888c71b14",
+  "translationsAvailable": [
+    "post/dslr-vs-mirrorless-camera-mechanism/index.ar.md",
+    "post/dslr-vs-mirrorless-camera-mechanism/index.de.md",
+    "post/dslr-vs-mirrorless-camera-mechanism/index.en.md",
+    "post/dslr-vs-mirrorless-camera-mechanism/index.es.md",
+    "post/dslr-vs-mirrorless-camera-mechanism/index.fr.md",
+    "post/dslr-vs-mirrorless-camera-mechanism/index.hi.md",
+    "post/dslr-vs-mirrorless-camera-mechanism/index.id.md",
+    "post/dslr-vs-mirrorless-camera-mechanism/index.ko.md",
+    "post/dslr-vs-mirrorless-camera-mechanism/index.pt.md",
+    "post/dslr-vs-mirrorless-camera-mechanism/index.ru.md",
+    "post/dslr-vs-mirrorless-camera-mechanism/index.zh-cn.md",
+    "post/dslr-vs-mirrorless-camera-mechanism/index.zh-tw.md"
+  ],
+  "translationsReviewed": [
+    "post/dslr-vs-mirrorless-camera-mechanism/index.ar.md",
+    "post/dslr-vs-mirrorless-camera-mechanism/index.de.md",
+    "post/dslr-vs-mirrorless-camera-mechanism/index.en.md",
+    "post/dslr-vs-mirrorless-camera-mechanism/index.es.md",
+    "post/dslr-vs-mirrorless-camera-mechanism/index.fr.md",
+    "post/dslr-vs-mirrorless-camera-mechanism/index.hi.md",
+    "post/dslr-vs-mirrorless-camera-mechanism/index.id.md",
+    "post/dslr-vs-mirrorless-camera-mechanism/index.ko.md",
+    "post/dslr-vs-mirrorless-camera-mechanism/index.pt.md",
+    "post/dslr-vs-mirrorless-camera-mechanism/index.ru.md",
+    "post/dslr-vs-mirrorless-camera-mechanism/index.zh-cn.md",
+    "post/dslr-vs-mirrorless-camera-mechanism/index.zh-tw.md"
+  ],
+  "reviewedTranslationCount": 12,
+  "workCompleted": [
+    "日本語原文と12翻訳を共通6節に再構成。DSLRの反射ミラー/OVFとミラーレスのセンサー直結経路を記述。",
+    "OVF/EVFを絶対的優劣で比較する表現を削除し、表示特性・プレビュー・暗所挙動・連写ブラックアウト・消費電力の機種差を明記。",
+    "DSLRライブビューAF、センサー上AF、マウントアダプターの電子互換性、短いフランジ距離だけではレンズの小型化/画質向上が決まらない点を反映。",
+    "3件の公式資料リンクと全訳の節・用語を照合し、12翻訳のAIレビュー証跡と正規化SHA-256を作成。",
+    "Hugo v0.139.0 extended隔離本番ビルド成功。13言語の生成ページでcanonicalと相互hreflangおよびURL解決を確認。"
+  ],
+  "sources": [
+    "https://www.nikonusa.com/learn-and-explore/c/products-and-innovation/mirrorless-versus-dslr-exploring-key-differences",
+    "https://www.nikonusa.com/c/cameras/mirrorless-cameras/overview",
+    "https://www.academy.canon-cna.com/en/guides/download/144"
+  ],
+  "generatedOutput": {
+    "command": "hugo --environment production --minify --buildFuture --baseURL https://kenji.blog/ --contentDir <temporary staged content> --destination <temporary output>",
+    "builder": "Hugo v0.139.0 extended",
+    "result": "Isolated production build succeeded; all 13 editions passed canonical, reciprocal hreflang, and route-resolution checks.",
+    "warnings": [
+      "Search page layout missing.",
+      "Archives page layout missing.",
+      "No JSON home layout.",
+      "Twelve missing Portuguese theme UI translations."
+    ],
+    "deployment": "Not performed."
+  },
+  "remaining": [
+    "ネイティブ話者による12翻訳の校閲は未実施。",
+    "全サイト本番ビルド、公開、公開後確認は未完了。",
+    "すべてのメーカー/機種/アダプターの互換性と性能を網羅比較していない。"
+  ],
+  "buildEvidence": "docs/translation-review/post/dslr-vs-mirrorless-camera-mechanism/render-2026-12-16.json"
+}

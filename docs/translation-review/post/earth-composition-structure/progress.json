@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "article": "post/earth-composition-structure",
+  "status": "full_scope_ai_review_integrated_unpublished",
+  "updatedAt": "2026-12-16",
+  "reviewer": "Codex (AI)",
+  "source": "post/earth-composition-structure/index.md",
+  "sourceHash": "83511bd20611c9587d653279974faa24387353a238fc1beef78a0c53ab7ded54",
+  "translationsAvailable": [
+    "post/earth-composition-structure/index.ar.md",
+    "post/earth-composition-structure/index.de.md",
+    "post/earth-composition-structure/index.en.md",
+    "post/earth-composition-structure/index.es.md",
+    "post/earth-composition-structure/index.fr.md",
+    "post/earth-composition-structure/index.hi.md",
+    "post/earth-composition-structure/index.id.md",
+    "post/earth-composition-structure/index.ko.md",
+    "post/earth-composition-structure/index.pt.md",
+    "post/earth-composition-structure/index.ru.md",
+    "post/earth-composition-structure/index.zh-cn.md",
+    "post/earth-composition-structure/index.zh-tw.md"
+  ],
+  "translationsReviewedByAI": [
+    "post/earth-composition-structure/index.ar.md",
+    "post/earth-composition-structure/index.de.md",
+    "post/earth-composition-structure/index.en.md",
+    "post/earth-composition-structure/index.es.md",
+    "post/earth-composition-structure/index.fr.md",
+    "post/earth-composition-structure/index.hi.md",
+    "post/earth-composition-structure/index.id.md",
+    "post/earth-composition-structure/index.ko.md",
+    "post/earth-composition-structure/index.pt.md",
+    "post/earth-composition-structure/index.ru.md",
+    "post/earth-composition-structure/index.zh-cn.md",
+    "post/earth-composition-structure/index.zh-tw.md"
+  ],
+  "translationsRecorded": [
+    "post/earth-composition-structure/index.ar.md",
+    "post/earth-composition-structure/index.de.md",
+    "post/earth-composition-structure/index.en.md",
+    "post/earth-composition-structure/index.es.md",
+    "post/earth-composition-structure/index.fr.md",
+    "post/earth-composition-structure/index.hi.md",
+    "post/earth-composition-structure/index.id.md",
+    "post/earth-composition-structure/index.ko.md",
+    "post/earth-composition-structure/index.pt.md",
+    "post/earth-composition-structure/index.ru.md",
+    "post/earth-composition-structure/index.zh-cn.md",
+    "post/earth-composition-structure/index.zh-tw.md"
+  ],
+  "evidence": "docs/translation-review/post/earth-composition-structure/review.json",
+  "scope": "日本語原文と12翻訳を全文対照。意味・専門用語・概算値/不確実性・参考リンク・Mermaid図を確認。本文編集後に正規化SHA-256を保存。",
+  "validation": [
+    "13言語版で8 H2/6 H3、同じ6参考URL、各1 Mermaid図とコードフェンス対を確認。",
+    "成長率の固定値扱い、核の軽元素の固定比率、磁場が生命を保証する誤解を招く記述を確認。",
+    "隔離Hugo production build成功。13ページのcanonical 1件、hreflang 14件（重複なし、解決先存在）を確認。",
+    "git diff --check通過。"
+  ],
+  "remaining": [
+    "各言語のネイティブ話者校閲",
+    "ブラウザでのMermaid描画確認",
+    "全外部URLの網羅的到達性確認",
+    "サイト全体本番ビルド",
+    "公開および公開後確認"
+  ],
+  "buildEvidence": "docs/translation-review/post/earth-composition-structure/render-2026-12-16.json"
+}

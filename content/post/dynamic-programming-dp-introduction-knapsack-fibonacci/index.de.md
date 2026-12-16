@@ -1,6 +1,5 @@
 ---
 title: "Einführung in die Dynamische Programmierung (DP) und bekannte Probleme (Rucksack, Fibonacci)"
-date: "2026-09-24T19:44:38+09:00"
 description: "Die große Hürde der Algorithmen: Dynamische Programmierung (DP). Wir erklären den Unterschied zwischen memoisierter Rekursion und dem Bottom-up-Ansatz anhand von Fibonacci-Folgen und dem Rucksackproblem leicht verständlich."
 slug: "dynamic-programming-dp-introduction-knapsack-fibonacci"
 date: 2026-09-22T04:00:00+09:00
@@ -11,14 +10,14 @@ tags: ["algorithms", "dynamic-programming", "dp", "knapsack", "optimization"]
 
 # 1. Einleitung
 
-Wenn man im Bereich Programmierung und Algorithmen fortschreitet, stößt man auf eine große Hürde, mit der viele Lernende konfrontiert werden. Das ist die **[Dynamische Programmierung](/de/p/dp-algorithm-master-guide/)** (Dynamic Programming, kurz **DP**). Wenn man nur den Namen hört, könnte man sich wappnen und denken: "Das klingt irgendwie schwierig" oder "Braucht man dafür mathematisches Fachwissen?". Wenn man jedoch das Wesen versteht, erkennt man, dass DP eine sehr leistungsfähige und zugleich intuitive Methode zur Problemlösung ist.
+Wenn man im Bereich Programmierung und Algorithmen fortschreitet, stößt man auf eine große Hürde, mit der viele Lernende konfrontiert werden. Das ist die **Dynamische Programmierung** (Dynamic Programming, kurz **DP**). Wenn man nur den Namen hört, könnte man sich wappnen und denken: "Das klingt irgendwie schwierig" oder "Braucht man dafür mathematisches Fachwissen?". Wenn man jedoch das Wesen versteht, erkennt man, dass DP eine sehr leistungsfähige und zugleich intuitive Methode zur Problemlösung ist.
 
 In diesem Artikel beginnen wir mit den Grundkonzepten der DP und erklären ausführlich ihre Denkweise und Implementierungsmethoden am Beispiel repräsentativer Probleme wie der "Fibonacci-Folge" und dem "Rucksackproblem". Lassen Sie uns das Verständnis Schritt für Schritt vertiefen, begleitet von Python-Code.
 
 
 # 2. Was ist Dynamische Programmierung (DP)?
 
-[Dynamische Programmierung](/de/p/dp-algorithm-master-guide/) (Dynamic Programming) ist eine Methode, bei der ein komplexes Problem in mehrere kleine Teilprobleme unterteilt wird und die Lösung jedes Teilproblems aufgezeichnet (memoisiert) wird, während man es löst. Dadurch wird die Verschwendung wiederholter gleicher Berechnungen vermieden und die Berechnungszeit drastisch verkürzt.
+Dynamische Programmierung (Dynamic Programming) ist eine Methode, bei der ein komplexes Problem in mehrere kleine Teilprobleme unterteilt wird und die Lösung jedes Teilproblems aufgezeichnet (memoisiert) wird, während man es löst. Dadurch wird die Verschwendung wiederholter gleicher Berechnungen vermieden und die Berechnungszeit drastisch verkürzt.
 
 Der Kern der DP liegt in den folgenden zwei Merkmalen:
 
@@ -34,7 +33,7 @@ Bei der DP gibt es grob gesagt zwei Implementierungsansätze.
 ### 1. Memoisierte Rekursion (Top-down-Ansatz)
 Man geht vom großen Problem aus und ruft rekursiv kleine Probleme auf. Dabei wird das einmal berechnete Ergebnis in einem Array oder einer Hashmap gespeichert (memoisiert). Wenn dasselbe Problem erneut auftritt, wird der memoisierte Wert zurückgegeben, ohne neu zu berechnen.
 
-### 2. Bottom-up-Ansatz (Teile und Herrsche und Tabellenausfüllen)
+### 2. Bottom-up-Ansatz (Tabellierung)
 Man berechnet die Lösungen beginnend mit dem kleinsten Problem und zeichnet sie in einem Array (DP-Tabelle) auf. Mit den Lösungen der kleinen Probleme löst man nach und nach größere Probleme, bis man schließlich die Lösung des gewünschten Problems erhält.
 
 
@@ -127,6 +126,23 @@ def fib_dp(n):
 Wir bereiten ein Array `dp` vor und füllen es in der Reihenfolge ab dem kleinsten Index aus. Dies ist die typische Verwendung einer DP-Tabelle.
 
 
+
+
+### Speicheroptimierung auf O(1) Hilfsvariablen
+
+Da jeder Schritt nur die beiden vorherigen Werte benötigt, reichen zwei Variablen statt einer Tabelle. Der Hilfsspeicher ist damit O(1), ohne den Speicherbedarf großer Ganzzahlen einzurechnen.
+
+```python
+def fib_optimized(n):
+    # Assume n >= 0
+    if n == 0:
+        return 0
+    prev2, prev1 = 0, 1
+    for _ in range(2, n + 1):
+        prev2, prev1 = prev1, prev1 + prev2
+    return prev1
+```
+
 # 4. Anwendung: Das Rucksackproblem
 
 Das wahre Potenzial der DP zeigt sich bei der Lösung von Optimierungsproblemen. Betrachten wir hier das bekannte "0-1-Rucksackproblem".
@@ -154,10 +170,9 @@ Wenn wir nun den $i$-ten Gegenstand (Gewicht $w_i$, Wert $v_i$) betrachten, habe
 Daher lautet die Rekursionsgleichung wie folgt:
 
 $$
-dp[i][w] = 
-\begin{cases}
-\max(dp[i-1][w], dp[i-1][w - w_i] + v_i) & \text{wenn } w \ge w_i \\
-dp[i-1][w] & \text{sonst}
+dp[i][w]=\begin{cases}
+dp[i-1][w], & w<w_i,\\
+\max\{dp[i-1][w],dp[i-1][w-w_i]+v_i\}, & w\ge w_i.
 \end{cases}
 $$
 
@@ -207,13 +222,16 @@ Um das Verständnis für DP zu festigen, ist es unerlässlich, mehr Beispiele zu
 
 Ein Problem, bei dem ermittelt wird, wie viele minimale Operationen von "Einfügen", "Löschen" und "Ersetzen" auf einen String $S$ angewendet werden müssen, um ihn in einen String $T$ umzuwandeln, wenn zwei Strings $S$ und $T$ gegeben sind.
 
+$$
+dp[i][0]=i,\qquad dp[0][j]=j.
+$$
+
 ### Rekursionsgleichung
 
 $$
-dp[i][j] = 
-\begin{cases}
-dp[i-1][j-1] & \text{wenn } S[i-1] == T[j-1] \\
-\min(dp[i][j-1], dp[i-1][j], dp[i-1][j-1]) + 1 & \text{sonst}
+dp[i][j]=\begin{cases}
+dp[i-1][j-1], & S[i-1]=T[j-1],\\
+1+\min\{dp[i-1][j],dp[i][j-1],dp[i-1][j-1]\}, & S[i-1]\ne T[j-1].
 \end{cases}
 $$
 
@@ -244,19 +262,11 @@ Wenn $W$ sehr groß ist, erschöpft allein die Allokation des Arrays den Speiche
 
 Außerdem ist es beim Debuggen von DP am effektivsten, **die bei kleinen Eingaben manuell berechnete Tabelle mit der vom Programm ausgegebenen Tabelle zu vergleichen**. Wenn man Papier und Stift zur Hand nimmt und die zweidimensionale Tabelle tatsächlich aufzeichnet, versteht man sofort, "warum es zu dieser Rekursionsgleichung kommt" und "wo der Übergang falsch ist".
 
-### Erweiterte Erklärung Teil 40: Grenzen der DP und Algorithmenauswahl
+# Fazit
 
-Die Stärke der Dynamischen Programmierung liegt in der Vermeidung der Überlappung von Teilstrukturen, jedoch können damit nicht alle Probleme schnell gelöst werden. Beispielsweise beträgt die Komplexität des Rucksackproblems $O(NW)$, was auf den ersten Blick wie eine polynomielle Zeit aussieht. $W$ ist jedoch der "Wert" der Eingabe und kann in Bezug auf die Eingabegröße (Anzahl der Bits) exponentiell groß werden. Eine solche Komplexität wird als **pseudopolynomielle Zeit** bezeichnet.
+Dynamische Programmierung löst benötigte Teilprobleme und speichert ihre Ergebnisse zur Wiederverwendung. Eine präzise Definition von Zuständen, Randfällen und Übergängen bildet die Grundlage; die Anzahl der Zustände und Übergänge bestimmt den Aufwand.
 
-Wenn $W$ sehr groß ist, erschöpft allein die Allokation des Arrays den Speicher, und die Anzahl der Schleifendurchläufe wird enorm, sodass diese DP-Methode nicht mehr angewendet werden kann. In diesem Fall muss auf ein DP-Verfahren für die Obergrenze $V$ der Wertsumme umgestellt werden oder ein anderer Ansatz wie Meet-in-the-Middle erforderlich sein.
+## References
 
-Außerdem ist es beim Debuggen von DP am effektivsten, **die bei kleinen Eingaben manuell berechnete Tabelle mit der vom Programm ausgegebenen Tabelle zu vergleichen**. Wenn man Papier und Stift zur Hand nimmt und die zweidimensionale Tabelle tatsächlich aufzeichnet, versteht man sofort, "warum es zu dieser Rekursionsgleichung kommt" und "wo der Übergang falsch ist".
-
-# 6. Fazit
-
-[Dynamische Programmierung](/de/p/dp-algorithm-master-guide/) (DP) mag auf den ersten Blick abschreckend wirken. Wenn Sie jedoch mit einem intuitiven Verständnis der "Vermeidung sinnloser Berechnungen" in der Fibonacci-Folge beginnen und schrittweise zu Dingen wie der "Definition von Zuständen und Übergängen" im Rucksackproblem fortschreiten, können Sie es sicher meistern.
-
-**"Wie man den Zustand definiert"**
-**"Aus welchen kleinen Zuständen dieser Zustand berechnet werden kann (Rekursionsgleichung)"**
-
-Der kürzeste Weg, die Fähigkeit zu entwickeln, diese beiden Punkte zu erkennen, besteht darin, sich vielen Problemen zu stellen und zu versuchen, die DP-Tabelle selbst aufzuzeichnen. Versuchen Sie unbedingt, das in diesem Artikel Gelernte als Waffe zu nutzen, und stellen Sie sich der Herausforderung.
+- [MIT OpenCourseWare: Dynamic Programming I — Fibonacci, Shortest Paths](https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-fall-2011/ea1cb4a29625017bdbcaf2dfd61b179e_MIT6_006F11_lec19_orig.pdf)
+- [University of Maryland: Dynamic Programming and the 0-1 Knapsack Problem](https://www.cs.umd.edu/class/spring2025/cmsc451-0101/Lects/cmsc451-spring25-lects.pdf)

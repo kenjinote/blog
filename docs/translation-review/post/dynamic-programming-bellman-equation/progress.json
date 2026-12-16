@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "article": "post/dynamic-programming-bellman-equation",
+  "status": "full_scope_ai_review_integrated_unpublished",
+  "updatedAt": "2026-12-16",
+  "reviewer": "Codex (AI)",
+  "source": "post/dynamic-programming-bellman-equation/index.md",
+  "sourceHash": "942b6ee440e6aed2755ba55bad199c1aa23793e174751022d586bd743007b5fe",
+  "translationsAvailable": [
+    "post/dynamic-programming-bellman-equation/index.ar.md",
+    "post/dynamic-programming-bellman-equation/index.de.md",
+    "post/dynamic-programming-bellman-equation/index.en.md",
+    "post/dynamic-programming-bellman-equation/index.es.md",
+    "post/dynamic-programming-bellman-equation/index.fr.md",
+    "post/dynamic-programming-bellman-equation/index.hi.md",
+    "post/dynamic-programming-bellman-equation/index.id.md",
+    "post/dynamic-programming-bellman-equation/index.ko.md",
+    "post/dynamic-programming-bellman-equation/index.pt.md",
+    "post/dynamic-programming-bellman-equation/index.ru.md",
+    "post/dynamic-programming-bellman-equation/index.zh-cn.md",
+    "post/dynamic-programming-bellman-equation/index.zh-tw.md"
+  ],
+  "translationsReviewed": [
+    "post/dynamic-programming-bellman-equation/index.ar.md",
+    "post/dynamic-programming-bellman-equation/index.de.md",
+    "post/dynamic-programming-bellman-equation/index.en.md",
+    "post/dynamic-programming-bellman-equation/index.es.md",
+    "post/dynamic-programming-bellman-equation/index.fr.md",
+    "post/dynamic-programming-bellman-equation/index.hi.md",
+    "post/dynamic-programming-bellman-equation/index.id.md",
+    "post/dynamic-programming-bellman-equation/index.ko.md",
+    "post/dynamic-programming-bellman-equation/index.pt.md",
+    "post/dynamic-programming-bellman-equation/index.ru.md",
+    "post/dynamic-programming-bellman-equation/index.zh-cn.md",
+    "post/dynamic-programming-bellman-equation/index.zh-tw.md"
+  ],
+  "reviewedTranslationCount": 12,
+  "workCompleted": [
+    "日本語原文と12翻訳を8節の共通構成で照合・改訂。",
+    "0-1ナップサックの基底条件・容量分岐・計算量を修正。",
+    "決定論的/確率的Bellman式、固定方策の期待式、価値反復とQ-learningを区別。",
+    "参考資料3件を確認。Hugo単体buildと13言語HTMLのcanonical/hreflang・遷移先を検査。",
+    "AI校閲者、日付、正規化SHA-256、確認範囲・残課題を証跡と中央台帳に記録。"
+  ],
+  "pending": [
+    "各言語ネイティブ話者による校閲。",
+    "外部リンクの全件crawlとサイト全体の本番build。",
+    "公開と公開後の確認。"
+  ],
+  "nativeSpeakerProofreadingComplete": false,
+  "published": false,
+  "buildEvidence": "docs/translation-review/post/dynamic-programming-bellman-equation/render-2026-12-16.json"
+}

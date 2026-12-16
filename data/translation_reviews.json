@@ -25945,6 +25945,606 @@
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/diverse-proofs-of-pythagorean-theorem/review.json",
       "evidenceHash": "cff921433a4725757e44944f697d3db5e6c747ba0836719c61b16ac9ca3de81b"
+    },
+    "post/doomsday-argument/index.en.md": {
+      "source": "post/doomsday-argument/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "c821528d1ee863ce0f30297b4b4534970808db4255bacec44ba2a79069089d1d",
+      "translationHash": "92281fd8564837998d58119d8c391d2b9733ad30595d051c455b2890690576b5",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/doomsday-argument/review.json",
+      "evidenceHash": "5c855b5d4ce659c595c4894e11c0cb73eb79cf269aa6d2ddb201da703adfc5ff"
+    },
+    "post/doomsday-argument/index.ar.md": {
+      "source": "post/doomsday-argument/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "c821528d1ee863ce0f30297b4b4534970808db4255bacec44ba2a79069089d1d",
+      "translationHash": "6a136cd5e7aa496cb5bc3d48073b4495e968280d8bd3b3408b837f29cc23f863",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/doomsday-argument/review.json",
+      "evidenceHash": "5c855b5d4ce659c595c4894e11c0cb73eb79cf269aa6d2ddb201da703adfc5ff"
+    },
+    "post/doomsday-argument/index.de.md": {
+      "source": "post/doomsday-argument/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "c821528d1ee863ce0f30297b4b4534970808db4255bacec44ba2a79069089d1d",
+      "translationHash": "9fa424763895881b21651f54d15949111d1e06fbb825311b102fdb9587faedcd",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/doomsday-argument/review.json",
+      "evidenceHash": "5c855b5d4ce659c595c4894e11c0cb73eb79cf269aa6d2ddb201da703adfc5ff"
+    },
+    "post/doomsday-argument/index.es.md": {
+      "source": "post/doomsday-argument/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "c821528d1ee863ce0f30297b4b4534970808db4255bacec44ba2a79069089d1d",
+      "translationHash": "dbbbf48110abb4955531ad5a3e80595d4ef4ae756ab1bb82d8f8c8d49fc55054",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/doomsday-argument/review.json",
+      "evidenceHash": "5c855b5d4ce659c595c4894e11c0cb73eb79cf269aa6d2ddb201da703adfc5ff"
+    },
+    "post/doomsday-argument/index.fr.md": {
+      "source": "post/doomsday-argument/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "c821528d1ee863ce0f30297b4b4534970808db4255bacec44ba2a79069089d1d",
+      "translationHash": "4c0350b897e08a1dc3028e9f7f894633a7c343b506c4cc6717f55321aaec926a",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/doomsday-argument/review.json",
+      "evidenceHash": "5c855b5d4ce659c595c4894e11c0cb73eb79cf269aa6d2ddb201da703adfc5ff"
+    },
+    "post/doomsday-argument/index.hi.md": {
+      "source": "post/doomsday-argument/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "c821528d1ee863ce0f30297b4b4534970808db4255bacec44ba2a79069089d1d",
+      "translationHash": "107655632122f68041b18a88047d72419216f2539ccd018abd93d1fc63a7d4bb",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/doomsday-argument/review.json",
+      "evidenceHash": "5c855b5d4ce659c595c4894e11c0cb73eb79cf269aa6d2ddb201da703adfc5ff"
+    },
+    "post/doomsday-argument/index.id.md": {
+      "source": "post/doomsday-argument/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "c821528d1ee863ce0f30297b4b4534970808db4255bacec44ba2a79069089d1d",
+      "translationHash": "ba5ebbcf7961fde27d6cf6d5bb03a1472d8a85f163a0b2117f18dbb2b115e2a2",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/doomsday-argument/review.json",
+      "evidenceHash": "5c855b5d4ce659c595c4894e11c0cb73eb79cf269aa6d2ddb201da703adfc5ff"
+    },
+    "post/doomsday-argument/index.ko.md": {
+      "source": "post/doomsday-argument/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "c821528d1ee863ce0f30297b4b4534970808db4255bacec44ba2a79069089d1d",
+      "translationHash": "3c9279ed971f3f6b51202bb05546c223fe2befe422d2be6ec0dfd362707ebed3",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/doomsday-argument/review.json",
+      "evidenceHash": "5c855b5d4ce659c595c4894e11c0cb73eb79cf269aa6d2ddb201da703adfc5ff"
+    },
+    "post/doomsday-argument/index.pt.md": {
+      "source": "post/doomsday-argument/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "c821528d1ee863ce0f30297b4b4534970808db4255bacec44ba2a79069089d1d",
+      "translationHash": "a1877b35155b911cb423a2f207259ac6e3e925b7e42be8629496c93c70d52a53",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/doomsday-argument/review.json",
+      "evidenceHash": "5c855b5d4ce659c595c4894e11c0cb73eb79cf269aa6d2ddb201da703adfc5ff"
+    },
+    "post/doomsday-argument/index.ru.md": {
+      "source": "post/doomsday-argument/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "c821528d1ee863ce0f30297b4b4534970808db4255bacec44ba2a79069089d1d",
+      "translationHash": "6f344fba18371579ab18f4599043fc77426175e2641864e876c83c1ad546fd37",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/doomsday-argument/review.json",
+      "evidenceHash": "5c855b5d4ce659c595c4894e11c0cb73eb79cf269aa6d2ddb201da703adfc5ff"
+    },
+    "post/doomsday-argument/index.zh-cn.md": {
+      "source": "post/doomsday-argument/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "c821528d1ee863ce0f30297b4b4534970808db4255bacec44ba2a79069089d1d",
+      "translationHash": "561b00b74240e2a98370ae3b97a20f458bd62fc250a6f9012a43a6e3be7c3bd7",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/doomsday-argument/review.json",
+      "evidenceHash": "5c855b5d4ce659c595c4894e11c0cb73eb79cf269aa6d2ddb201da703adfc5ff"
+    },
+    "post/doomsday-argument/index.zh-tw.md": {
+      "source": "post/doomsday-argument/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "c821528d1ee863ce0f30297b4b4534970808db4255bacec44ba2a79069089d1d",
+      "translationHash": "c0f2f1321a20cd861b4e04229cc8029133deb426c52b13bde6c735ddeb998e1b",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/doomsday-argument/review.json",
+      "evidenceHash": "5c855b5d4ce659c595c4894e11c0cb73eb79cf269aa6d2ddb201da703adfc5ff"
+    },
+    "post/dslr-vs-mirrorless-camera-mechanism/index.ar.md": {
+      "source": "post/dslr-vs-mirrorless-camera-mechanism/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "c3e294016d731c57a2cc97f06e2bc073c51c59b3a70fbf4a5e555d5888c71b14",
+      "translationHash": "7d21dc7ac33dbb8af25c58609bb5a9c9748ebf99c8eb586377c2f612d683d051",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/dslr-vs-mirrorless-camera-mechanism/review.json",
+      "evidenceHash": "60f7c5ddf4cc1f90c54a70a3079134f6d72c28893f07fdf3cda5c67aa09229a0"
+    },
+    "post/dslr-vs-mirrorless-camera-mechanism/index.de.md": {
+      "source": "post/dslr-vs-mirrorless-camera-mechanism/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "c3e294016d731c57a2cc97f06e2bc073c51c59b3a70fbf4a5e555d5888c71b14",
+      "translationHash": "f7cdd8dd7aefd16e479f050157fc6cc8a3f3e84e65af53f0e6584f5df9290b8e",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/dslr-vs-mirrorless-camera-mechanism/review.json",
+      "evidenceHash": "60f7c5ddf4cc1f90c54a70a3079134f6d72c28893f07fdf3cda5c67aa09229a0"
+    },
+    "post/dslr-vs-mirrorless-camera-mechanism/index.en.md": {
+      "source": "post/dslr-vs-mirrorless-camera-mechanism/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "c3e294016d731c57a2cc97f06e2bc073c51c59b3a70fbf4a5e555d5888c71b14",
+      "translationHash": "d5446dfa7e1c07b8ec4496c0ba70032412227f7cb3e370dff6f51cbf963f15c6",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/dslr-vs-mirrorless-camera-mechanism/review.json",
+      "evidenceHash": "60f7c5ddf4cc1f90c54a70a3079134f6d72c28893f07fdf3cda5c67aa09229a0"
+    },
+    "post/dslr-vs-mirrorless-camera-mechanism/index.es.md": {
+      "source": "post/dslr-vs-mirrorless-camera-mechanism/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "c3e294016d731c57a2cc97f06e2bc073c51c59b3a70fbf4a5e555d5888c71b14",
+      "translationHash": "679b4f1a3bf76e4208c21d8ff0b5d779b9114d5bf1ac7d8f9009a4ef3ee55c17",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/dslr-vs-mirrorless-camera-mechanism/review.json",
+      "evidenceHash": "60f7c5ddf4cc1f90c54a70a3079134f6d72c28893f07fdf3cda5c67aa09229a0"
+    },
+    "post/dslr-vs-mirrorless-camera-mechanism/index.fr.md": {
+      "source": "post/dslr-vs-mirrorless-camera-mechanism/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "c3e294016d731c57a2cc97f06e2bc073c51c59b3a70fbf4a5e555d5888c71b14",
+      "translationHash": "d7e969e419303514105fd2e913e113ae43e5795c8c39977a3bae471aa27b3ea7",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/dslr-vs-mirrorless-camera-mechanism/review.json",
+      "evidenceHash": "60f7c5ddf4cc1f90c54a70a3079134f6d72c28893f07fdf3cda5c67aa09229a0"
+    },
+    "post/dslr-vs-mirrorless-camera-mechanism/index.hi.md": {
+      "source": "post/dslr-vs-mirrorless-camera-mechanism/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "c3e294016d731c57a2cc97f06e2bc073c51c59b3a70fbf4a5e555d5888c71b14",
+      "translationHash": "fa5fba999109931ef5402b11bae94209e9c021e176631ea948f32ee2379fb5ca",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/dslr-vs-mirrorless-camera-mechanism/review.json",
+      "evidenceHash": "60f7c5ddf4cc1f90c54a70a3079134f6d72c28893f07fdf3cda5c67aa09229a0"
+    },
+    "post/dslr-vs-mirrorless-camera-mechanism/index.id.md": {
+      "source": "post/dslr-vs-mirrorless-camera-mechanism/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "c3e294016d731c57a2cc97f06e2bc073c51c59b3a70fbf4a5e555d5888c71b14",
+      "translationHash": "b476caf99af35cd4b4dad5fd395cdc4c256892917c0d449aa9a43664669998df",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/dslr-vs-mirrorless-camera-mechanism/review.json",
+      "evidenceHash": "60f7c5ddf4cc1f90c54a70a3079134f6d72c28893f07fdf3cda5c67aa09229a0"
+    },
+    "post/dslr-vs-mirrorless-camera-mechanism/index.ko.md": {
+      "source": "post/dslr-vs-mirrorless-camera-mechanism/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "c3e294016d731c57a2cc97f06e2bc073c51c59b3a70fbf4a5e555d5888c71b14",
+      "translationHash": "9b3c4b5e565058f76870f65ff170e62d453ba90caf64c2d0479d899d8ac25768",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/dslr-vs-mirrorless-camera-mechanism/review.json",
+      "evidenceHash": "60f7c5ddf4cc1f90c54a70a3079134f6d72c28893f07fdf3cda5c67aa09229a0"
+    },
+    "post/dslr-vs-mirrorless-camera-mechanism/index.pt.md": {
+      "source": "post/dslr-vs-mirrorless-camera-mechanism/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "c3e294016d731c57a2cc97f06e2bc073c51c59b3a70fbf4a5e555d5888c71b14",
+      "translationHash": "b8f0f1eadd1fcc31532698040de02522718fef6ad4125dfbf2fc33544b5e388c",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/dslr-vs-mirrorless-camera-mechanism/review.json",
+      "evidenceHash": "60f7c5ddf4cc1f90c54a70a3079134f6d72c28893f07fdf3cda5c67aa09229a0"
+    },
+    "post/dslr-vs-mirrorless-camera-mechanism/index.ru.md": {
+      "source": "post/dslr-vs-mirrorless-camera-mechanism/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "c3e294016d731c57a2cc97f06e2bc073c51c59b3a70fbf4a5e555d5888c71b14",
+      "translationHash": "70b7c25a964f123ec2563a800f95b70670ab79fbc140ffb2c041c4fcda7c92e1",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/dslr-vs-mirrorless-camera-mechanism/review.json",
+      "evidenceHash": "60f7c5ddf4cc1f90c54a70a3079134f6d72c28893f07fdf3cda5c67aa09229a0"
+    },
+    "post/dslr-vs-mirrorless-camera-mechanism/index.zh-cn.md": {
+      "source": "post/dslr-vs-mirrorless-camera-mechanism/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "c3e294016d731c57a2cc97f06e2bc073c51c59b3a70fbf4a5e555d5888c71b14",
+      "translationHash": "b3df7cb835e0f08562247777e9240dba0b3adcf0644c2e1b5efd6f199451285f",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/dslr-vs-mirrorless-camera-mechanism/review.json",
+      "evidenceHash": "60f7c5ddf4cc1f90c54a70a3079134f6d72c28893f07fdf3cda5c67aa09229a0"
+    },
+    "post/dslr-vs-mirrorless-camera-mechanism/index.zh-tw.md": {
+      "source": "post/dslr-vs-mirrorless-camera-mechanism/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "c3e294016d731c57a2cc97f06e2bc073c51c59b3a70fbf4a5e555d5888c71b14",
+      "translationHash": "2215e938c02d9ef417f62db6890fc5f5e599128a8d2217533c187124521daf61",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/dslr-vs-mirrorless-camera-mechanism/review.json",
+      "evidenceHash": "60f7c5ddf4cc1f90c54a70a3079134f6d72c28893f07fdf3cda5c67aa09229a0"
+    },
+    "post/dynamic-programming-bellman-equation/index.en.md": {
+      "source": "post/dynamic-programming-bellman-equation/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "942b6ee440e6aed2755ba55bad199c1aa23793e174751022d586bd743007b5fe",
+      "translationHash": "95c53b0bfb89d38bd3b38da4017a27ac9b8896d516c2eef45da9b2eda665f0c4",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/dynamic-programming-bellman-equation/review.json",
+      "evidenceHash": "71e633a0d02dfa005a53ffcf33feb774b72cdb9e05910fc990a16e5a1f294180"
+    },
+    "post/dynamic-programming-bellman-equation/index.zh-cn.md": {
+      "source": "post/dynamic-programming-bellman-equation/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "942b6ee440e6aed2755ba55bad199c1aa23793e174751022d586bd743007b5fe",
+      "translationHash": "12070ead82e91606958e39c6061b35345eb94f03c1a12a453db35f88bb042f5d",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/dynamic-programming-bellman-equation/review.json",
+      "evidenceHash": "71e633a0d02dfa005a53ffcf33feb774b72cdb9e05910fc990a16e5a1f294180"
+    },
+    "post/dynamic-programming-bellman-equation/index.es.md": {
+      "source": "post/dynamic-programming-bellman-equation/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "942b6ee440e6aed2755ba55bad199c1aa23793e174751022d586bd743007b5fe",
+      "translationHash": "6972ce6c2d02a0a59837a84fcc6cc002195aa9bc68f29c9a76dbb13bcb5ba1ab",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/dynamic-programming-bellman-equation/review.json",
+      "evidenceHash": "71e633a0d02dfa005a53ffcf33feb774b72cdb9e05910fc990a16e5a1f294180"
+    },
+    "post/dynamic-programming-bellman-equation/index.ko.md": {
+      "source": "post/dynamic-programming-bellman-equation/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "942b6ee440e6aed2755ba55bad199c1aa23793e174751022d586bd743007b5fe",
+      "translationHash": "f7e94125435289735476f2b1641e3dc55d897a35cf3d8538510593c98918eaf0",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/dynamic-programming-bellman-equation/review.json",
+      "evidenceHash": "71e633a0d02dfa005a53ffcf33feb774b72cdb9e05910fc990a16e5a1f294180"
+    },
+    "post/dynamic-programming-bellman-equation/index.pt.md": {
+      "source": "post/dynamic-programming-bellman-equation/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "942b6ee440e6aed2755ba55bad199c1aa23793e174751022d586bd743007b5fe",
+      "translationHash": "f07a1089ec852ea87ea53996ac6cb3fd96d845cde948fc2bc347092f1fa6b6bf",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/dynamic-programming-bellman-equation/review.json",
+      "evidenceHash": "71e633a0d02dfa005a53ffcf33feb774b72cdb9e05910fc990a16e5a1f294180"
+    },
+    "post/dynamic-programming-bellman-equation/index.zh-tw.md": {
+      "source": "post/dynamic-programming-bellman-equation/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "942b6ee440e6aed2755ba55bad199c1aa23793e174751022d586bd743007b5fe",
+      "translationHash": "aff5be174cf09437792f04d2331c5e70d974215f3af13c051e25af60b59a34ef",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/dynamic-programming-bellman-equation/review.json",
+      "evidenceHash": "71e633a0d02dfa005a53ffcf33feb774b72cdb9e05910fc990a16e5a1f294180"
+    },
+    "post/dynamic-programming-bellman-equation/index.hi.md": {
+      "source": "post/dynamic-programming-bellman-equation/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "942b6ee440e6aed2755ba55bad199c1aa23793e174751022d586bd743007b5fe",
+      "translationHash": "3c740e894f48f6277726f514fecdb6db6e7f62ff9b1d5905af296b0017622341",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/dynamic-programming-bellman-equation/review.json",
+      "evidenceHash": "71e633a0d02dfa005a53ffcf33feb774b72cdb9e05910fc990a16e5a1f294180"
+    },
+    "post/dynamic-programming-bellman-equation/index.fr.md": {
+      "source": "post/dynamic-programming-bellman-equation/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "942b6ee440e6aed2755ba55bad199c1aa23793e174751022d586bd743007b5fe",
+      "translationHash": "8c24d9df890298955eeeeef8f96ff8543699f97d09bbfc7a4130414bfcfe3f19",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/dynamic-programming-bellman-equation/review.json",
+      "evidenceHash": "71e633a0d02dfa005a53ffcf33feb774b72cdb9e05910fc990a16e5a1f294180"
+    },
+    "post/dynamic-programming-bellman-equation/index.de.md": {
+      "source": "post/dynamic-programming-bellman-equation/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "942b6ee440e6aed2755ba55bad199c1aa23793e174751022d586bd743007b5fe",
+      "translationHash": "ee8c27361ec6afb8565edf7938259102f52058a89b91f9da4ed0c3d690902dad",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/dynamic-programming-bellman-equation/review.json",
+      "evidenceHash": "71e633a0d02dfa005a53ffcf33feb774b72cdb9e05910fc990a16e5a1f294180"
+    },
+    "post/dynamic-programming-bellman-equation/index.ar.md": {
+      "source": "post/dynamic-programming-bellman-equation/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "942b6ee440e6aed2755ba55bad199c1aa23793e174751022d586bd743007b5fe",
+      "translationHash": "90d7e7906b503b340d2643e72609a3fb5fa8635fa3b524094a76826322710956",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/dynamic-programming-bellman-equation/review.json",
+      "evidenceHash": "71e633a0d02dfa005a53ffcf33feb774b72cdb9e05910fc990a16e5a1f294180"
+    },
+    "post/dynamic-programming-bellman-equation/index.ru.md": {
+      "source": "post/dynamic-programming-bellman-equation/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "942b6ee440e6aed2755ba55bad199c1aa23793e174751022d586bd743007b5fe",
+      "translationHash": "640ae0b19e71e3a35d0b295118f3d504ef11bf31ac7aac80f4e020c65dd8fcb7",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/dynamic-programming-bellman-equation/review.json",
+      "evidenceHash": "71e633a0d02dfa005a53ffcf33feb774b72cdb9e05910fc990a16e5a1f294180"
+    },
+    "post/dynamic-programming-bellman-equation/index.id.md": {
+      "source": "post/dynamic-programming-bellman-equation/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "942b6ee440e6aed2755ba55bad199c1aa23793e174751022d586bd743007b5fe",
+      "translationHash": "5587a6ddc3a7e36d1f46acc2fa00846cc025e7fddd2b9e4fc2f8fc9af754a620",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/dynamic-programming-bellman-equation/review.json",
+      "evidenceHash": "71e633a0d02dfa005a53ffcf33feb774b72cdb9e05910fc990a16e5a1f294180"
+    },
+    "post/dynamic-programming-dp-introduction-knapsack-fibonacci/index.en.md": {
+      "source": "post/dynamic-programming-dp-introduction-knapsack-fibonacci/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "e16cae3121b18a077e57aaeff2ada3a0fe9db9acce4cf24ee004b4fa9fd2e561",
+      "translationHash": "664f5116c9680fd676ca1a79383732720ccd1d0c9309616d842b14485ed7a4cf",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/dynamic-programming-dp-introduction-knapsack-fibonacci/review.json",
+      "evidenceHash": "afa7032db0dd943c1d286e76d8f06c2181d2eda7e04a345f875ba6fee358ed91"
+    },
+    "post/dynamic-programming-dp-introduction-knapsack-fibonacci/index.zh-cn.md": {
+      "source": "post/dynamic-programming-dp-introduction-knapsack-fibonacci/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "e16cae3121b18a077e57aaeff2ada3a0fe9db9acce4cf24ee004b4fa9fd2e561",
+      "translationHash": "a5a7db4bcf85bb04ac93036bdbb1111481b7a3a20958977009004894e12f5b86",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/dynamic-programming-dp-introduction-knapsack-fibonacci/review.json",
+      "evidenceHash": "afa7032db0dd943c1d286e76d8f06c2181d2eda7e04a345f875ba6fee358ed91"
+    },
+    "post/dynamic-programming-dp-introduction-knapsack-fibonacci/index.es.md": {
+      "source": "post/dynamic-programming-dp-introduction-knapsack-fibonacci/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "e16cae3121b18a077e57aaeff2ada3a0fe9db9acce4cf24ee004b4fa9fd2e561",
+      "translationHash": "7af06ee8612717bc63fc1ca82375c0473b8b6c5931730c32a081edf1baf4cc3a",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/dynamic-programming-dp-introduction-knapsack-fibonacci/review.json",
+      "evidenceHash": "afa7032db0dd943c1d286e76d8f06c2181d2eda7e04a345f875ba6fee358ed91"
+    },
+    "post/dynamic-programming-dp-introduction-knapsack-fibonacci/index.ko.md": {
+      "source": "post/dynamic-programming-dp-introduction-knapsack-fibonacci/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "e16cae3121b18a077e57aaeff2ada3a0fe9db9acce4cf24ee004b4fa9fd2e561",
+      "translationHash": "f8948f16631b33a3c6e20a5f2655c990c153700bbbdfd9a4a14814eea62a59c5",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/dynamic-programming-dp-introduction-knapsack-fibonacci/review.json",
+      "evidenceHash": "afa7032db0dd943c1d286e76d8f06c2181d2eda7e04a345f875ba6fee358ed91"
+    },
+    "post/dynamic-programming-dp-introduction-knapsack-fibonacci/index.pt.md": {
+      "source": "post/dynamic-programming-dp-introduction-knapsack-fibonacci/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "e16cae3121b18a077e57aaeff2ada3a0fe9db9acce4cf24ee004b4fa9fd2e561",
+      "translationHash": "93b1ea265eada9409c6dfd35e1dbdaf74eb6dd7825c270e0cc2b06deb1d71c6b",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/dynamic-programming-dp-introduction-knapsack-fibonacci/review.json",
+      "evidenceHash": "afa7032db0dd943c1d286e76d8f06c2181d2eda7e04a345f875ba6fee358ed91"
+    },
+    "post/dynamic-programming-dp-introduction-knapsack-fibonacci/index.zh-tw.md": {
+      "source": "post/dynamic-programming-dp-introduction-knapsack-fibonacci/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "e16cae3121b18a077e57aaeff2ada3a0fe9db9acce4cf24ee004b4fa9fd2e561",
+      "translationHash": "5db292fa68df76398882afc8bd9e75e471e51a4751fecb58ca273d5f429720e7",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/dynamic-programming-dp-introduction-knapsack-fibonacci/review.json",
+      "evidenceHash": "afa7032db0dd943c1d286e76d8f06c2181d2eda7e04a345f875ba6fee358ed91"
+    },
+    "post/dynamic-programming-dp-introduction-knapsack-fibonacci/index.hi.md": {
+      "source": "post/dynamic-programming-dp-introduction-knapsack-fibonacci/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "e16cae3121b18a077e57aaeff2ada3a0fe9db9acce4cf24ee004b4fa9fd2e561",
+      "translationHash": "522c15f2aa0f5f8c830d5ab10d311ec58a6d7fda4896c70f52c296ba046087d3",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/dynamic-programming-dp-introduction-knapsack-fibonacci/review.json",
+      "evidenceHash": "afa7032db0dd943c1d286e76d8f06c2181d2eda7e04a345f875ba6fee358ed91"
+    },
+    "post/dynamic-programming-dp-introduction-knapsack-fibonacci/index.fr.md": {
+      "source": "post/dynamic-programming-dp-introduction-knapsack-fibonacci/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "e16cae3121b18a077e57aaeff2ada3a0fe9db9acce4cf24ee004b4fa9fd2e561",
+      "translationHash": "45fa11a292bf401b189a1cb46aa2e6fc18602c45591f4ed0acfc0013fb5bcee6",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/dynamic-programming-dp-introduction-knapsack-fibonacci/review.json",
+      "evidenceHash": "afa7032db0dd943c1d286e76d8f06c2181d2eda7e04a345f875ba6fee358ed91"
+    },
+    "post/dynamic-programming-dp-introduction-knapsack-fibonacci/index.de.md": {
+      "source": "post/dynamic-programming-dp-introduction-knapsack-fibonacci/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "e16cae3121b18a077e57aaeff2ada3a0fe9db9acce4cf24ee004b4fa9fd2e561",
+      "translationHash": "5d941f1854dba113fd113e58a848ecaba9c8ba467a111f287e48091432d36f48",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/dynamic-programming-dp-introduction-knapsack-fibonacci/review.json",
+      "evidenceHash": "afa7032db0dd943c1d286e76d8f06c2181d2eda7e04a345f875ba6fee358ed91"
+    },
+    "post/dynamic-programming-dp-introduction-knapsack-fibonacci/index.ar.md": {
+      "source": "post/dynamic-programming-dp-introduction-knapsack-fibonacci/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "e16cae3121b18a077e57aaeff2ada3a0fe9db9acce4cf24ee004b4fa9fd2e561",
+      "translationHash": "a86709fe54835057994e726721dd9e7695c53ed5dcedeb19c51443dca5eefb73",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/dynamic-programming-dp-introduction-knapsack-fibonacci/review.json",
+      "evidenceHash": "afa7032db0dd943c1d286e76d8f06c2181d2eda7e04a345f875ba6fee358ed91"
+    },
+    "post/dynamic-programming-dp-introduction-knapsack-fibonacci/index.ru.md": {
+      "source": "post/dynamic-programming-dp-introduction-knapsack-fibonacci/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "e16cae3121b18a077e57aaeff2ada3a0fe9db9acce4cf24ee004b4fa9fd2e561",
+      "translationHash": "297277ac28d009fd3fcec7f94699f93c592f8102de9804090825ceef0f5c2c98",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/dynamic-programming-dp-introduction-knapsack-fibonacci/review.json",
+      "evidenceHash": "afa7032db0dd943c1d286e76d8f06c2181d2eda7e04a345f875ba6fee358ed91"
+    },
+    "post/dynamic-programming-dp-introduction-knapsack-fibonacci/index.id.md": {
+      "source": "post/dynamic-programming-dp-introduction-knapsack-fibonacci/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "e16cae3121b18a077e57aaeff2ada3a0fe9db9acce4cf24ee004b4fa9fd2e561",
+      "translationHash": "8d709fb2d2948dd9267c98e018f7071e72054c953324a0a2b7420cd37c22b978",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/dynamic-programming-dp-introduction-knapsack-fibonacci/review.json",
+      "evidenceHash": "afa7032db0dd943c1d286e76d8f06c2181d2eda7e04a345f875ba6fee358ed91"
+    },
+    "post/earth-composition-structure/index.ar.md": {
+      "source": "post/earth-composition-structure/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "83511bd20611c9587d653279974faa24387353a238fc1beef78a0c53ab7ded54",
+      "translationHash": "be59a919288c50ef2fc26b2ed38693592a78c57487b642f2d294e745b73eb2cb",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/earth-composition-structure/review.json",
+      "evidenceHash": "5e50aff8373c86cf5b39c5a15b51c8eaa020b4b2feff346ac753e61f4f31aff6"
+    },
+    "post/earth-composition-structure/index.de.md": {
+      "source": "post/earth-composition-structure/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "83511bd20611c9587d653279974faa24387353a238fc1beef78a0c53ab7ded54",
+      "translationHash": "9f3e0388b1445b64591cc396e63858b87d63d76652b421698123be05f50948d6",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/earth-composition-structure/review.json",
+      "evidenceHash": "5e50aff8373c86cf5b39c5a15b51c8eaa020b4b2feff346ac753e61f4f31aff6"
+    },
+    "post/earth-composition-structure/index.en.md": {
+      "source": "post/earth-composition-structure/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "83511bd20611c9587d653279974faa24387353a238fc1beef78a0c53ab7ded54",
+      "translationHash": "d4fae965ca9e262a8284dd701fc5ea58a14036f0faf18cb0244b07ffc995e420",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/earth-composition-structure/review.json",
+      "evidenceHash": "5e50aff8373c86cf5b39c5a15b51c8eaa020b4b2feff346ac753e61f4f31aff6"
+    },
+    "post/earth-composition-structure/index.es.md": {
+      "source": "post/earth-composition-structure/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "83511bd20611c9587d653279974faa24387353a238fc1beef78a0c53ab7ded54",
+      "translationHash": "161b8550a12e25dec8fc1decf7d3e3b4fc91dccc0a6f31e055a0b094b3006feb",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/earth-composition-structure/review.json",
+      "evidenceHash": "5e50aff8373c86cf5b39c5a15b51c8eaa020b4b2feff346ac753e61f4f31aff6"
+    },
+    "post/earth-composition-structure/index.fr.md": {
+      "source": "post/earth-composition-structure/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "83511bd20611c9587d653279974faa24387353a238fc1beef78a0c53ab7ded54",
+      "translationHash": "cec6ce1f43d15b9e550e7ca63d2cfa456d129c5b5e44acd17978164f53823e37",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/earth-composition-structure/review.json",
+      "evidenceHash": "5e50aff8373c86cf5b39c5a15b51c8eaa020b4b2feff346ac753e61f4f31aff6"
+    },
+    "post/earth-composition-structure/index.hi.md": {
+      "source": "post/earth-composition-structure/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "83511bd20611c9587d653279974faa24387353a238fc1beef78a0c53ab7ded54",
+      "translationHash": "86c9e80fc643041cc33f6acd6b0660de492431f909c64c1fd0f3d3c262710c3d",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/earth-composition-structure/review.json",
+      "evidenceHash": "5e50aff8373c86cf5b39c5a15b51c8eaa020b4b2feff346ac753e61f4f31aff6"
+    },
+    "post/earth-composition-structure/index.id.md": {
+      "source": "post/earth-composition-structure/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "83511bd20611c9587d653279974faa24387353a238fc1beef78a0c53ab7ded54",
+      "translationHash": "eed1a4ce45f1a8fc3d4337fa2460753dffa1383a46ef9b4398def393c8d0cab2",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/earth-composition-structure/review.json",
+      "evidenceHash": "5e50aff8373c86cf5b39c5a15b51c8eaa020b4b2feff346ac753e61f4f31aff6"
+    },
+    "post/earth-composition-structure/index.ko.md": {
+      "source": "post/earth-composition-structure/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "83511bd20611c9587d653279974faa24387353a238fc1beef78a0c53ab7ded54",
+      "translationHash": "cfd14dbee33e51f73fe142b86f0d25b354266b1c21c7b4a4825a7802feb5b911",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/earth-composition-structure/review.json",
+      "evidenceHash": "5e50aff8373c86cf5b39c5a15b51c8eaa020b4b2feff346ac753e61f4f31aff6"
+    },
+    "post/earth-composition-structure/index.pt.md": {
+      "source": "post/earth-composition-structure/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "83511bd20611c9587d653279974faa24387353a238fc1beef78a0c53ab7ded54",
+      "translationHash": "75aab245fad1b554b09edf3f5aeaa7f5a5da8d6a76ae9aecba4ea883f2b94fa6",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/earth-composition-structure/review.json",
+      "evidenceHash": "5e50aff8373c86cf5b39c5a15b51c8eaa020b4b2feff346ac753e61f4f31aff6"
+    },
+    "post/earth-composition-structure/index.ru.md": {
+      "source": "post/earth-composition-structure/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "83511bd20611c9587d653279974faa24387353a238fc1beef78a0c53ab7ded54",
+      "translationHash": "085c3cec384fd3c5f9f5a8c27c9a58cf714711943a444f45d8448271b9fa1a55",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/earth-composition-structure/review.json",
+      "evidenceHash": "5e50aff8373c86cf5b39c5a15b51c8eaa020b4b2feff346ac753e61f4f31aff6"
+    },
+    "post/earth-composition-structure/index.zh-cn.md": {
+      "source": "post/earth-composition-structure/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "83511bd20611c9587d653279974faa24387353a238fc1beef78a0c53ab7ded54",
+      "translationHash": "b02c74d2531a9a44cdcecd67b67994a0931305b44e57506ea94a5e714ef6afb3",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/earth-composition-structure/review.json",
+      "evidenceHash": "5e50aff8373c86cf5b39c5a15b51c8eaa020b4b2feff346ac753e61f4f31aff6"
+    },
+    "post/earth-composition-structure/index.zh-tw.md": {
+      "source": "post/earth-composition-structure/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "83511bd20611c9587d653279974faa24387353a238fc1beef78a0c53ab7ded54",
+      "translationHash": "920faa3312834ec8ce3d570fb1a79dfee83c49ccc8724af234e32e8bfdf4b569",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/earth-composition-structure/review.json",
+      "evidenceHash": "5e50aff8373c86cf5b39c5a15b51c8eaa020b4b2feff346ac753e61f4f31aff6"
     }
   }
 }

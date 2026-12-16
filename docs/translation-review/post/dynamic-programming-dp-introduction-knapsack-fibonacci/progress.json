@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "article": "post/dynamic-programming-dp-introduction-knapsack-fibonacci",
+  "status": "full_scope_ai_review_integrated_unpublished",
+  "updatedAt": "2026-12-16",
+  "reviewer": "Codex (AI)",
+  "source": "post/dynamic-programming-dp-introduction-knapsack-fibonacci/index.md",
+  "sourceHash": "e16cae3121b18a077e57aaeff2ada3a0fe9db9acce4cf24ee004b4fa9fd2e561",
+  "translationsAvailable": [
+    "post/dynamic-programming-dp-introduction-knapsack-fibonacci/index.ar.md",
+    "post/dynamic-programming-dp-introduction-knapsack-fibonacci/index.de.md",
+    "post/dynamic-programming-dp-introduction-knapsack-fibonacci/index.en.md",
+    "post/dynamic-programming-dp-introduction-knapsack-fibonacci/index.es.md",
+    "post/dynamic-programming-dp-introduction-knapsack-fibonacci/index.fr.md",
+    "post/dynamic-programming-dp-introduction-knapsack-fibonacci/index.hi.md",
+    "post/dynamic-programming-dp-introduction-knapsack-fibonacci/index.id.md",
+    "post/dynamic-programming-dp-introduction-knapsack-fibonacci/index.ko.md",
+    "post/dynamic-programming-dp-introduction-knapsack-fibonacci/index.pt.md",
+    "post/dynamic-programming-dp-introduction-knapsack-fibonacci/index.ru.md",
+    "post/dynamic-programming-dp-introduction-knapsack-fibonacci/index.zh-cn.md",
+    "post/dynamic-programming-dp-introduction-knapsack-fibonacci/index.zh-tw.md"
+  ],
+  "translationsReviewed": [
+    "post/dynamic-programming-dp-introduction-knapsack-fibonacci/index.ar.md",
+    "post/dynamic-programming-dp-introduction-knapsack-fibonacci/index.de.md",
+    "post/dynamic-programming-dp-introduction-knapsack-fibonacci/index.en.md",
+    "post/dynamic-programming-dp-introduction-knapsack-fibonacci/index.es.md",
+    "post/dynamic-programming-dp-introduction-knapsack-fibonacci/index.fr.md",
+    "post/dynamic-programming-dp-introduction-knapsack-fibonacci/index.hi.md",
+    "post/dynamic-programming-dp-introduction-knapsack-fibonacci/index.id.md",
+    "post/dynamic-programming-dp-introduction-knapsack-fibonacci/index.ko.md",
+    "post/dynamic-programming-dp-introduction-knapsack-fibonacci/index.pt.md",
+    "post/dynamic-programming-dp-introduction-knapsack-fibonacci/index.ru.md",
+    "post/dynamic-programming-dp-introduction-knapsack-fibonacci/index.zh-cn.md",
+    "post/dynamic-programming-dp-introduction-knapsack-fibonacci/index.zh-tw.md"
+  ],
+  "reviewedTranslationCount": 12,
+  "workCompleted": [
+    "日本語原文と12翻訳を全節照合。",
+    "ナップサック設定の矛盾を除き、DP適用条件を典型的な指標として整理。Fibonacciの演算量説明を多倍長整数・再帰深度の留保付きに修正。",
+    "編集距離の境界条件と式、全翻訳のFibonacci O(1)空間例、擬多項式時間の注意を揃えた。",
+    "翻訳に重複していたPart 40を削除し、英語LaTeXの制御文字とドイツ語の切れた内部リンクを修正。",
+    "13版コード・式・参考資料・内部リンクを検査し、隔離Hugo buildとHTML言語導線を確認。",
+    "AI校閲者、日付、版ハッシュ、範囲と未実施作業を証跡に記録。"
+  ],
+  "pending": [
+    "各言語のネイティブ話者校閲。",
+    "サイト全体の本番buildと全外部リンクcrawl。",
+    "公開と公開後確認。"
+  ],
+  "nativeSpeakerProofreadingComplete": false,
+  "published": false,
+  "buildEvidence": "docs/translation-review/post/dynamic-programming-dp-introduction-knapsack-fibonacci/render-2026-12-16.json"
+}

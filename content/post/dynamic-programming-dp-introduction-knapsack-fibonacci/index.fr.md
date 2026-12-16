@@ -1,6 +1,5 @@
 ---
 title: "Introduction à la programmation dynamique (DP) et aux problèmes célèbres (Sac à dos, Fibonacci)"
-date: "2026-09-24T19:44:38+09:00"
 description: "L'obstacle des algorithmes : la programmation dynamique (DP). Nous expliquons clairement la différence entre la récursivité avec mémoïsation et l'approche ascendante, en utilisant la suite de Fibonacci et le problème du sac à dos comme exemples."
 slug: "dynamic-programming-dp-introduction-knapsack-fibonacci"
 date: 2026-09-22T04:00:00+09:00
@@ -34,7 +33,7 @@ La DP propose globalement deux approches d'implémentation.
 ### 1. Récursivité avec mémoïsation (approche descendante)
 On part du grand problème et on appelle récursivement de petits problèmes. À ce moment-là, on enregistre (mémorise) le résultat une fois calculé dans un tableau ou une table de hachage, et lorsque le même problème réapparaît, on renvoie la valeur mémorisée sans la recalculer.
 
-### 2. Approche ascendante (tableau DP)
+### 2. Approche bottom-up (tabulation)
 On calcule les solutions dans l'ordre, du plus petit problème au plus grand, et on les enregistre dans un tableau (tableau DP). On utilise les solutions des petits problèmes pour résoudre progressivement les grands problèmes, et on obtient finalement la solution du problème que l'on cherche à résoudre.
 
 
@@ -127,6 +126,23 @@ def fib_dp(n):
 On prépare un tableau `dp`, et on le remplit dans l'ordre à partir des petits indices. C'est l'utilisation typique d'un tableau DP.
 
 
+
+
+### Réduction de l’espace auxiliaire à O(1)
+
+Chaque étape ne dépend que des deux valeurs précédentes : deux variables suffisent. L’espace auxiliaire est O(1), hors stockage des grands entiers.
+
+```python
+def fib_optimized(n):
+    # Assume n >= 0
+    if n == 0:
+        return 0
+    prev2, prev1 = 0, 1
+    for _ in range(2, n + 1):
+        prev2, prev1 = prev1, prev1 + prev2
+    return prev1
+```
+
 # 4. Partie appliquée : Le problème du sac à dos
 
 La véritable valeur de la DP s'exprime lorsqu'on résout des problèmes d'optimisation. Considérons ici le célèbre "problème du sac à dos 0-1".
@@ -154,10 +170,9 @@ Ici, lorsqu'on considère le $i$-ème objet (poids $w_i$, valeur $v_i$), il y a 
 Par conséquent, la relation de récurrence est la suivante.
 
 $$
-dp[i][w] = 
-\begin{cases}
-\max(dp[i-1][w], dp[i-1][w - w_i] + v_i) & \text{si } w \ge w_i \\
-dp[i-1][w] & \text{sinon}
+dp[i][w]=\begin{cases}
+dp[i-1][w], & w<w_i,\\
+\max\{dp[i-1][w],dp[i-1][w-w_i]+v_i\}, & w\ge w_i.
 \end{cases}
 $$
 
@@ -207,13 +222,16 @@ Pour consolider sa compréhension de la DP, il est essentiel d'aborder plus d'ex
 
 Étant donné deux chaînes de caractères $S$ et $T$, c'est un problème qui cherche à trouver le nombre minimum d'opérations d'"insertion", de "suppression" et de "remplacement" à effectuer sur $S$ pour la convertir en $T$.
 
+$$
+dp[i][0]=i,\qquad dp[0][j]=j.
+$$
+
 ### Relation de récurrence
 
 $$
-dp[i][j] = 
-\begin{cases}
-dp[i-1][j-1] & \text{si } S[i-1] == T[j-1] \\
-\min(dp[i][j-1], dp[i-1][j], dp[i-1][j-1]) + 1 & \text{sinon}
+dp[i][j]=\begin{cases}
+dp[i-1][j-1], & S[i-1]=T[j-1],\\
+1+\min\{dp[i-1][j],dp[i][j-1],dp[i-1][j-1]\}, & S[i-1]\ne T[j-1].
 \end{cases}
 $$
 
@@ -245,14 +263,6 @@ Si $W$ est extrêmement grand, l'allocation du tableau à elle seule épuisera l
 
 De plus, lors du débogage de la DP, **comparer le tableau calculé à la main avec de petites entrées et le tableau produit par le programme** est le plus efficace. En préparant du papier et un stylo et en dessinant réellement un tableau en 2D, vous comprendrez parfaitement "pourquoi il s'agit de cette relation de récurrence" et "où la transition est erronée".
 
-### Partie d'explication avancée 40: Les limites de la DP et le choix de l'algorithme
-
-La force de la programmation dynamique est d'éviter le chevauchement des sous-structures, mais cela ne signifie pas que tous les problèmes peuvent être résolus rapidement. Par exemple, la complexité temporelle du problème du sac à dos est de $O(NW)$, ce qui ressemble à première vue à un temps polynomial. Cependant, $W$ est la "valeur" de l'entrée, et peut être de taille exponentielle par rapport à la taille de l'entrée (nombre de bits). Une telle complexité est appelée **temps pseudo-polynomial**.
-
-Si $W$ est extrêmement grand, l'allocation du tableau à elle seule épuisera la mémoire, et le nombre de boucles sera énorme, de sorte que cette méthode DP ne pourra plus être appliquée. Dans ce cas, il est nécessaire de passer à une DP par rapport à la limite supérieure de la somme des valeurs $V$, ou d'utiliser une autre approche telle que la séparation en deux (Meet in the Middle).
-
-De plus, lors du débogage de la DP, **comparer le tableau calculé à la main avec de petites entrées et le tableau produit par le programme** est le plus efficace. En préparant du papier et un stylo et en dessinant réellement un tableau en 2D, vous comprendrez parfaitement "pourquoi il s'agit de cette relation de récurrence" et "où la transition est erronée".
-
 # 6. Conclusion
 
 La programmation dynamique (DP) peut sembler difficile à aborder au début. Cependant, en partant de la compréhension intuitive de "l'élimination des calculs inutiles" dans la suite de Fibonacci, et en progressant pas à pas vers la "définition des états et des transitions" comme dans le problème du sac à dos, vous pouvez sans aucun doute la maîtriser.
@@ -261,3 +271,8 @@ La programmation dynamique (DP) peut sembler difficile à aborder au début. Cep
 **"À partir de quels petits états cet état peut-il être calculé (relation de récurrence)"**
 
 Pour développer la capacité à discerner ces deux points, le raccourci le plus rapide est de s'exposer à de nombreux problèmes et d'écrire des tableaux DP de ses propres mains. N'hésitez pas à relever le défi en utilisant les connaissances acquises dans cet article comme arme.
+
+## References
+
+- [MIT OpenCourseWare: Dynamic Programming I — Fibonacci, Shortest Paths](https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-fall-2011/ea1cb4a29625017bdbcaf2dfd61b179e_MIT6_006F11_lec19_orig.pdf)
+- [University of Maryland: Dynamic Programming and the 0-1 Knapsack Problem](https://www.cs.umd.edu/class/spring2025/cmsc451-0101/Lects/cmsc451-spring25-lects.pdf)
