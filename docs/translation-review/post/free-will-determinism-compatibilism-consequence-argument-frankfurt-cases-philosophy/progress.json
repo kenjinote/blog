@@ -8,20 +8,20 @@
     "Section 1 position map: distinguished hard determinism from hard incompatibilism, replaced inaccurate probability-theory wording with indeterminism, and cited SEP references across source and all 12 translations.",
     "Section 2: checked the definition of N, Rules alpha and beta, the seven-step formal derivation, and selected Lewis and McKay–Johnson objections against the Stanford Encyclopedia of Philosophy; qualified the scope of the Rule beta counterexample and added translated source notes in all 13 editions.",
     "Section 5 neuroscience subsection: checked Libet timing, Soon et al. (2008), Maoz et al. (2019), and Schurger et al. (2012); narrowed claims and cited research in all editions.",
-    "Hugo 0.139 minified slice build and browser visual review of math rendering/diagrams remain outstanding for the newly reviewed section 2 changes."
+    "Hugo 0.139 minified content-slice build passed for all 13 editions; all 13 rendered article pages included the SEP source link. Browser visual review of math rendering and Mermaid diagrams remains outstanding."
   ],
   "pending": [
     "Review all other source/translation text in sections 1–4, the non-neuroscience parts of section 5, and section 6.",
     "Audit all remaining equations, terminology, code/diagrams, and links in every edition.",
     "Native-speaker review.",
-    "Run the relevant Hugo content-slice build and browser-check MathJax/Mermaid rendering for the new section 2 revisions.",
-    "Publication and post-publication confirmation."
+    "Publication and post-publication confirmation.",
+    "Browser-check MathJax rendering and Mermaid diagrams."
   ],
   "limitations": [
     "This is a partial AI review covering the section 1 opening/brain-atom estimate and position taxonomy, section 2 modal proof and selected objections, and section 5 neuroscience subsection. The article and translations are not fully reviewed; ledger records remain scope-incomplete.",
     "Other parts of sections 1–4, the non-neuroscience parts of section 5, and section 6 remain unreviewed, including the quantum/free-will argument, full Mermaid chart, and remaining links.",
     "No native-speaker proofreading was performed.",
-    "The formal derivation was checked against the SEP text. Visual review of math rendering and the full Mermaid chart, build of the updated slice, publication, and post-publication confirmation are pending."
+    "Hugo 0.139 minified content-slice build passed for all 13 editions, and all 13 rendered article pages contained the SEP source link. Math rendering and the full Mermaid chart were not visually reviewed in a browser; publication and post-publication confirmation remain pending."
   ],
   "sourceHash": "4e702a2a47c94dee90ef94d70757e290c6c8eea23d0e5d9b272fd41d8bca1731",
   "translationHashes": {
