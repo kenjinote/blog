@@ -241,6 +241,21 @@
       "hreflangAnnotations": 14,
       "localeTargetsPresent": 13,
       "note": "The x-default alternate and ja alternate intentionally share the Japanese URL."
+    },
+    "russianPage": {
+      "lang": "ru",
+      "httpStatus": 200,
+      "mathRendered": 56,
+      "mathErrors": 0,
+      "diagramsRendered": 2,
+      "diagramErrors": 0,
+      "duplicateIds": 0,
+      "pageErrors": [],
+      "externalUrls": 33,
+      "missingSourceExternalUrls": [],
+      "hreflangAnnotations": 14,
+      "localeTargetsPresent": 13,
+      "note": "The x-default alternate and ja alternate intentionally share the Japanese URL."
     }
   },
   "notes": [
@@ -253,6 +268,7 @@
     "Corrected the Hindi Rice-theorem term from बाह्य (external) to extensional with a function-based explanation; removed repeated liveness/fairness and numerical-domain complexity paragraphs before the Hindi slice build. The page passed math, diagram, duplicate-ID, external-link and hreflang-target checks.",
     "The Indonesian liveness/fairness and numeric-domain complexity repetitions were removed before the Indonesian slice build. The page passed math, diagram, duplicate-ID, external-link and hreflang-target checks.",
     "Removed repeated Korean liveness/fairness and numeric-domain cost paragraphs before the Korean article-slice build. The page passed math, diagram, duplicate-ID, external-link and hreflang-target checks.",
-    "Removed repeated Portuguese liveness/fairness and numerical-domain cost paragraphs before the Portuguese article-slice build. The page passed math, diagram, duplicate-ID, external-link and hreflang-target checks."
+    "Removed repeated Portuguese liveness/fairness and numerical-domain cost paragraphs before the Portuguese article-slice build. The page passed math, diagram, duplicate-ID, external-link and hreflang-target checks.",
+    "Removed repeated Russian liveness/fairness and numeric-domain complexity paragraphs before the Russian article-slice build. The page passed math, diagram, duplicate-ID, external-link and hreflang-target checks."
   ]
 }

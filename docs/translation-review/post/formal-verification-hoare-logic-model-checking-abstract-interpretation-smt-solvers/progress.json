@@ -2,7 +2,7 @@
   "article": "post/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers",
   "date": "2026-12-17",
   "auditor": "Codex (AI)",
-  "status": "partial_ja_en_ar_de_es_fr_hi_id_ko_pt_full_editions_reviewed_remaining_translations_publication_and_live_verification_pending",
+  "status": "partial_ja_en_ar_de_es_fr_hi_id_ko_pt_ru_full_editions_reviewed_remaining_translations_publication_and_live_verification_pending",
   "source": "index.ja.md",
   "existingTranslations": 12,
   "locales": [
@@ -29,7 +29,8 @@
     "hi",
     "id",
     "ko",
-    "pt"
+    "pt",
+    "ru"
   ],
   "currentHashesAtPartialReview": {
     "index.ar.md": "58ff8d48a641fbf3e750f52522d17e57c178d7c2016f9fa5497b5fb00b83b80d",
@@ -42,7 +43,7 @@
     "index.ja.md": "9deb3cfc3d105a74595905e46ee1c2a072cccf90b42ac64affda9f102d7c0b70",
     "index.ko.md": "ff2dbcb81c167fc0e3b44fb76a08c328599b907ae6ff19c4632ebdd1a37258e8",
     "index.pt.md": "f5e92fa2ecf83f4af2e827b99414094d26df2a5c47b4b5c44de0e7889712a37b",
-    "index.ru.md": "8f80d87ac6cccc5cb0f37e8aa0c1cfad1cfc3c33f12faecba2bd57a449cdf98b",
+    "index.ru.md": "2da28fc6c32f283f4a4cb4138664ad1d6a8d9131f9c026e7e858b656cd4e057c",
     "index.zh-cn.md": "d54ac6c107ce212982eeeca7d88d9750b349a4dfafdf581eb5fb153b5e3b0679",
     "index.zh-tw.md": "708eca6a5fd80fadec2aa6c4f1b8fa06def124b539c36c4b87d3207d217d3b8f"
   },
@@ -1388,7 +1389,7 @@
     },
     "interpretation": "Structural signal only; missing headings do not prove omitted meaning because content may be consolidated under other headings. Full paragraph-level comparison remains required."
   },
-  "nextAction": "Continue full-edition review of the remaining 3 translations, then complete sitewide coverage, publication, and live-site verification. Japanese, English, Arabic, German, Spanish, French, Hindi, Indonesian, Korean, and Portuguese have full-edition AI reviews recorded; Arabic, German, Spanish, French, Hindi, Indonesian, Korean, and Portuguese render/link checks passed in isolated article-slice builds.",
+  "nextAction": "Continue full-edition review of the remaining 2 Chinese translations, then complete sitewide coverage, publication, and live-site verification. Japanese, English, Arabic, German, Spanish, French, Hindi, Indonesian, Korean, Portuguese, and Russian have full-edition AI reviews recorded; Arabic, German, Spanish, French, Hindi, Indonesian, Korean, Portuguese, and Russian render/link checks passed in isolated article-slice builds.",
   "renderedBuildCheck": {
     "date": "2026-12-16",
     "command": "hugo --contentDir <temporary content directory containing the article bundle> --destination <temporary output> --minify --disableKinds home,section,taxonomy,term,RSS,sitemap,robotsTXT",

@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/index.ru.md": {
+      "source": "post/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/index.ja.md",
+      "reviewedAt": "2026-12-17",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "sourceHash": "f0959a205ddd40f678552fdcfb752fb7cfd6775e380e36e9b4b16b64e94b26cc",
+      "translationHash": "2da28fc6c32f283f4a4cb4138664ad1d6a8d9131f9c026e7e858b656cd4e057c",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the full Russian edition against the Japanese source and topic evidence: finite testing; Java overflow; Halting/Rice scope; sound over-approximation; Hoare/wp and termination; Dafny binary search; SMT/symbolic execution; finite-model assumptions, LTL/CTL and fairness; SPIN/Büchi, BDD/BMC/k-induction/IC3; DynamoDB; Ariane 5; abstract interpretation/Astrée; numeric domains; Coq/Rocq, Lean, Isabelle, CompCert and seL4; comparison and AI conclusion. The Russian edition is concise; claims and stated limitations were checked."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Russian terminology for экстенсиональное свойство and частично вычислимые функции, частичная/полная корректность, слабейшее предусловие, ранговая функция, SMT, структуры Крипке, безопасность/живость, автомат Бюхи, соединение Галуа, widening and proof kernels."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared 2^128 inputs/year estimate, Rice scope, soundness implication, Hoare/wp rules, binary-search invariants and decreases measure, LTL/CTL formulas, Buechi-product criterion, BMC scope, abstract interpretation Galois/post-fixpoint conditions, domain costs and case-study values with Japanese/topic records. Russian rendering produced 56 KaTeX expressions without errors."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Java and Dafny executable token sequences match the English/Japanese detailed editions after comments/formatting are ignored. The concise Russian edition omits the optional Python simulation and separate C example. Code was statically compared, not executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "The Russian source has 33 unique external URLs; all render as href targets. All 13 locale alternate URLs resolve in the article-slice build. There are 14 hreflang annotations including x-default; x-default and ja point to the same Japanese URL."
+        }
+      },
+      "summary": "Completed a full-edition AI comparison of the current Russian translation against Japanese and the article topic-level records. Removed repeated liveness/fairness and numeric-domain complexity paragraphs. Verified formulas, Java/Dafny tokens, citation targets and the generated Russian page. This concise edition does not claim structural parity.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native Russian editor has signed off.",
+        "Java and Dafny examples were compared statically, not executed.",
+        "The Russian edition is concise and omits the optional Python simulation and separate C example; it condenses the source structure.",
+        "Local article-slice rendering and href checks passed; full-site build, deployment and live-site verification remain pending.",
+        "The sitewide review queue remains in progress."
+      ]
+    }
+  }
+}
