@@ -1,0 +1,464 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/content-credentials-c2pa-explained/index.en.md": {
+      "source": "post/content-credentials-c2pa-explained/index.md",
+      "sourceHash": "c8a1b4c3d65b51ac62403ee92db11c3e6b0bc05d8a5a2b6b6ffd8c89eb9f4697",
+      "translationHash": "a8327ae2b477daedacdb2b9cca7a21cdc7ead0b1112b5113c74ca9605cb35582",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the complete English article with the revised Japanese source. Corrected claims about the founders and roles of CAI/C2PA, what provenance signatures establish, assertion serialization, Merkle trees, signer trust, capture-time signing, C2PA adoption and metadata recovery; added current official references.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all ten sections, conclusion, diagram and examples. Clarified that C2PA verifies signed claims and covered data, not truth or completeness; corrected distinction between CAI and C2PA; aligned descriptions of bindings, manifests, credentials, camera workflows, metadata loss, soft bindings and redaction."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Content Authenticity Initiative, C2PA, provenance, Manifest Store, Manifest, Assertion, Ingredient, hard/soft binding, Claim, Claim Signature, JUMBF, CBOR, JSON-LD, X.509, trust anchors, Ed25519 and ML-DSA against the source and current specification."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "Neither source nor English translation contains equations or mathematical derivations."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the single Mermaid provenance diagram node by node with the Japanese source. No executable code or math blocks are present; diagram syntax was inspected but not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added and checked the official C2PA Technical Specification 2.5, Content Credentials specification, and CAI explainer links. The translation references match the newly added Japanese source bibliography."
+        }
+      },
+      "limitations": [
+        "Reviewer is Codex (AI); no human English editor or native-speaker sign-off has been obtained.",
+        "Adoption examples are deliberately generalized because product support changes; product-specific claims need dated official citations.",
+        "The Mermaid diagram was inspected but not rendered in the site.",
+        "Article-slice build and static route checks passed; no full production build, browser or assistive-technology review, publication, or live verification has been performed."
+      ]
+    },
+    "post/content-credentials-c2pa-explained/index.zh-cn.md": {
+      "source": "post/content-credentials-c2pa-explained/index.md",
+      "sourceHash": "c8a1b4c3d65b51ac62403ee92db11c3e6b0bc05d8a5a2b6b6ffd8c89eb9f4697",
+      "translationHash": "95ed5ad291f1781d072358df28c2131a8ec54ebc85182e67fe1a1ad164e38a85",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared and corrected the complete Simplified Chinese article against the revised Japanese source. Removed overclaims about C2PA truth guarantees, Merkle trees, global trust, camera security, product adoption and provenance recovery; added current official references.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all ten sections, conclusion, diagram and examples. Corrected the CAI/C2PA roles, claims versus truth, serialization, binding and signature model, trust policy, capture-time limits, metadata loss, soft binding and redaction."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked simplified Chinese usage and retained standard labels for Manifest Store, Manifest, Assertion, Ingredient, Claim, Claim Signature, JUMBF, CBOR, JSON-LD, X.509, Trust List, hard/soft binding, Ed25519 and ML-DSA."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "Neither source nor translation contains equations or mathematical derivations."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the single Mermaid provenance diagram node by node with Japanese. No executable code or math blocks are present; diagram syntax was inspected but not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added the same three official C2PA 2.5 and CAI references as the Japanese source and checked their destinations."
+        }
+      },
+      "limitations": [
+        "Reviewer is Codex (AI); no human Chinese editor or native-speaker sign-off has been obtained.",
+        "Product adoption examples are generalized because support changes over time.",
+        "The Mermaid diagram was inspected but not rendered in the site.",
+        "Article-slice build and static route checks passed; no full production build, browser or assistive-technology review, publication, or live verification has been performed."
+      ]
+    },
+    "post/content-credentials-c2pa-explained/index.zh-tw.md": {
+      "source": "post/content-credentials-c2pa-explained/index.md",
+      "sourceHash": "c8a1b4c3d65b51ac62403ee92db11c3e6b0bc05d8a5a2b6b6ffd8c89eb9f4697",
+      "translationHash": "7e6212bc54f04ae295a049b7a8fc5464d27f2d4713726b6e0bc2e7c1a52bcb60",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared and corrected the complete Traditional Chinese article against the revised Japanese source. Removed overclaims about C2PA truth guarantees, Merkle trees, global trust, camera security, product adoption and provenance recovery; added current official references.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all ten sections, conclusion, diagram and examples. Corrected the CAI/C2PA roles, claims versus truth, serialization, binding and signature model, trust policy, capture-time limits, metadata loss, soft binding and redaction."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Traditional Chinese terminology for Manifest Store, Manifest, Assertion, Ingredient, Claim, Claim Signature, JUMBF, CBOR, JSON-LD, X.509, Trust List, hard/soft binding, Ed25519 and ML-DSA."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "Neither source nor translation contains equations or mathematical derivations."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the single Mermaid provenance diagram node by node with Japanese. No executable code or math blocks are present; diagram syntax was inspected but not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added the same three official C2PA 2.5 and CAI references as the Japanese source and checked their destinations."
+        }
+      },
+      "limitations": [
+        "Reviewer is Codex (AI); no human Traditional Chinese editor or native-speaker sign-off has been obtained.",
+        "Product adoption examples are generalized because support changes over time.",
+        "The Mermaid diagram was inspected but not rendered in the site.",
+        "Article-slice build and static route checks passed; no full production build, browser or assistive-technology review, publication, or live verification has been performed."
+      ]
+    },
+    "post/content-credentials-c2pa-explained/index.es.md": {
+      "source": "post/content-credentials-c2pa-explained/index.md",
+      "sourceHash": "c8a1b4c3d65b51ac62403ee92db11c3e6b0bc05d8a5a2b6b6ffd8c89eb9f4697",
+      "translationHash": "ae6c07a09e5e219f94301669762e92443f17aeaa5540aed720b8f3fd4f86202d",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared and corrected the complete Spanish article against the revised Japanese source. Removed overclaims about C2PA truth guarantees, Merkle trees, global trust, camera security, product adoption and provenance recovery; added current official references.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all ten sections, conclusion, diagram and examples. Corrected the CAI/C2PA roles, claims versus truth, serialization, binding and signature model, trust policy, capture-time limits, metadata loss, soft binding and redaction."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Spanish terminology for procedencia, Manifest Store, Manifest, Assertion, Ingredient, Claim, Claim Signature, JUMBF, CBOR, JSON-LD, X.509, anclajes de confianza, hard/soft binding, Ed25519 and ML-DSA."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "Neither source nor translation contains equations or mathematical derivations."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the single Mermaid provenance diagram node by node with Japanese. No executable code or math blocks are present; diagram syntax was inspected but not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added the same three official C2PA 2.5 and CAI references as the Japanese source and checked their destinations."
+        }
+      },
+      "limitations": [
+        "Reviewer is Codex (AI); no human Spanish editor or native-speaker sign-off has been obtained.",
+        "Product adoption examples are generalized because support changes over time.",
+        "The Mermaid diagram was inspected but not rendered in the site.",
+        "Article-slice build and static route checks passed; no full production build, browser or assistive-technology review, publication, or live verification has been performed."
+      ]
+    },
+    "post/content-credentials-c2pa-explained/index.fr.md": {
+      "source": "post/content-credentials-c2pa-explained/index.md",
+      "sourceHash": "c8a1b4c3d65b51ac62403ee92db11c3e6b0bc05d8a5a2b6b6ffd8c89eb9f4697",
+      "translationHash": "58883b82b503be8873a425a12bbc65b7abd8e1930fcf4e996d4798e7caf144cf",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared and corrected the complete French article against the revised Japanese source. Removed overclaims about C2PA truth guarantees, Merkle trees, global trust, camera security, product adoption and provenance recovery; added current official references.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all ten sections, conclusion, diagram and examples. Corrected the CAI/C2PA roles, claims versus truth, serialization, binding and signature model, trust policy, capture-time limits, metadata loss, soft binding and redaction."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked French terminology for provenance, Manifest Store, Manifest, Assertion, Ingredient, Claim, Claim Signature, JUMBF, CBOR, JSON-LD, X.509, trust anchors, hard/soft binding, Ed25519 and ML-DSA."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "Neither source nor translation contains equations or mathematical derivations."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the single Mermaid provenance diagram node by node with Japanese. No executable code or math blocks are present; diagram syntax was inspected but not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added the same three official C2PA 2.5 and CAI references as the Japanese source and checked their destinations."
+        }
+      },
+      "limitations": [
+        "Reviewer is Codex (AI); no human French editor or native-speaker sign-off has been obtained.",
+        "Product adoption examples are generalized because support changes over time.",
+        "The Mermaid diagram was inspected but not rendered in the site.",
+        "Article-slice build and static route checks passed; no full production build, browser or assistive-technology review, publication, or live verification has been performed."
+      ]
+    },
+    "post/content-credentials-c2pa-explained/index.ko.md": {
+      "source": "post/content-credentials-c2pa-explained/index.md",
+      "sourceHash": "c8a1b4c3d65b51ac62403ee92db11c3e6b0bc05d8a5a2b6b6ffd8c89eb9f4697",
+      "translationHash": "9e81afae1271dba43dd54f4a3c66cca578252e761d9fbb75dbe855adf38e8e3f",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared and corrected the complete Korean article against the revised Japanese source. Removed overclaims about C2PA truth guarantees, Merkle trees, global trust, camera security, product adoption and provenance recovery; added current official references.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all ten sections, conclusion, diagram and examples. Corrected the CAI/C2PA roles, claims versus truth, serialization, binding and signature model, trust policy, capture-time limits, metadata loss, soft binding and redaction."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Korean terms and standard labels for Manifest Store, Manifest, Assertion, Ingredient, Claim, Claim Signature, JUMBF, CBOR, JSON-LD, X.509, Trust List, hard/soft binding, Ed25519 and ML-DSA."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "Neither source nor translation contains equations or mathematical derivations."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the single Mermaid provenance diagram node by node with Japanese. No executable code or math blocks are present; diagram syntax was inspected but not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added the same three official C2PA 2.5 and CAI references as the Japanese source and checked their destinations."
+        }
+      },
+      "limitations": [
+        "Reviewer is Codex (AI); no human Korean editor or native-speaker sign-off has been obtained.",
+        "Product adoption examples are generalized because support changes over time.",
+        "The Mermaid diagram was inspected but not rendered in the site.",
+        "Article-slice build and static route checks passed; no full production build, browser or assistive-technology review, publication, or live verification has been performed."
+      ]
+    },
+    "post/content-credentials-c2pa-explained/index.de.md": {
+      "source": "post/content-credentials-c2pa-explained/index.md",
+      "sourceHash": "c8a1b4c3d65b51ac62403ee92db11c3e6b0bc05d8a5a2b6b6ffd8c89eb9f4697",
+      "translationHash": "c01c16fa1c55e9fc721833dd45c74320b9b568e08545093e98c5a81a16eebc15",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared and corrected the complete German article against the revised Japanese source. Removed overclaims about C2PA truth guarantees, Merkle trees, global trust, camera security, product adoption and provenance recovery; added current official references.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all ten sections, conclusion, diagram and examples. Corrected the CAI/C2PA roles, claims versus truth, serialization, binding and signature model, trust policy, capture-time limits, metadata loss, soft binding and redaction."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked German terminology and standard labels for Manifest Store, Manifest, Assertion, Ingredient, Claim, Claim Signature, JUMBF, CBOR, JSON-LD, X.509, trust anchors, hard/soft binding, Ed25519 and ML-DSA."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "Neither source nor translation contains equations or mathematical derivations."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the single Mermaid provenance diagram node by node with Japanese. No executable code or math blocks are present; diagram syntax was inspected but not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added the same three official C2PA 2.5 and CAI references as the Japanese source and checked their destinations."
+        }
+      },
+      "limitations": [
+        "Reviewer is Codex (AI); no human German editor or native-speaker sign-off has been obtained.",
+        "Product adoption examples are generalized because support changes over time.",
+        "The Mermaid diagram was inspected but not rendered in the site.",
+        "Article-slice build and static route checks passed; no full production build, browser or assistive-technology review, publication, or live verification has been performed."
+      ]
+    },
+    "post/content-credentials-c2pa-explained/index.pt.md": {
+      "source": "post/content-credentials-c2pa-explained/index.md",
+      "sourceHash": "c8a1b4c3d65b51ac62403ee92db11c3e6b0bc05d8a5a2b6b6ffd8c89eb9f4697",
+      "translationHash": "3953cbbbedf8c2e7286ea880250c80fa95884e905b371a73f406c9744420f0a8",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared and corrected the complete Portuguese article against the revised Japanese source. Removed overclaims about C2PA truth guarantees, Merkle trees, global trust, camera security, product adoption and provenance recovery; added current official references.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all ten sections, conclusion, diagram and examples. Corrected the CAI/C2PA roles, claims versus truth, serialization, binding and signature model, trust policy, capture-time limits, metadata loss, soft binding and redaction."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Portuguese terminology for proveniência, Manifest Store, Manifest, Assertion, Ingredient, Claim, Claim Signature, JUMBF, CBOR, JSON-LD, X.509, trust anchors, hard/soft binding, Ed25519 and ML-DSA."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "Neither source nor translation contains equations or mathematical derivations."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the single Mermaid provenance diagram node by node with Japanese. No executable code or math blocks are present; diagram syntax was inspected but not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added the same three official C2PA 2.5 and CAI references as the Japanese source and checked their destinations."
+        }
+      },
+      "limitations": [
+        "Reviewer is Codex (AI); no human Portuguese editor or native-speaker sign-off has been obtained.",
+        "Product adoption examples are generalized because support changes over time.",
+        "The Mermaid diagram was inspected but not rendered in the site.",
+        "Article-slice build and static route checks passed; no full production build, browser or assistive-technology review, publication, or live verification has been performed."
+      ]
+    },
+    "post/content-credentials-c2pa-explained/index.ru.md": {
+      "source": "post/content-credentials-c2pa-explained/index.md",
+      "sourceHash": "c8a1b4c3d65b51ac62403ee92db11c3e6b0bc05d8a5a2b6b6ffd8c89eb9f4697",
+      "translationHash": "4821f934092c1bfe8b2edca717771e19328820cde90880625e5cea4a0f8bea57",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared and corrected the complete Russian article against the revised Japanese source. Removed overclaims about C2PA truth guarantees, Merkle trees, global trust, camera security, product adoption and provenance recovery; added current official references.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all ten sections, conclusion, diagram and examples. Corrected the CAI/C2PA roles, claims versus truth, serialization, binding and signature model, trust policy, capture-time limits, metadata loss, soft binding and redaction."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Russian terminology and standard labels for Manifest Store, Manifest, Assertion, Ingredient, Claim, Claim Signature, JUMBF, CBOR, JSON-LD, X.509, trust anchors, hard/soft binding, Ed25519 and ML-DSA."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "Neither source nor translation contains equations or mathematical derivations."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the single Mermaid provenance diagram node by node with Japanese. No executable code or math blocks are present; diagram syntax was inspected but not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added the same three official C2PA 2.5 and CAI references as the Japanese source and checked their destinations."
+        }
+      },
+      "limitations": [
+        "Reviewer is Codex (AI); no human Russian editor or native-speaker sign-off has been obtained.",
+        "Product adoption examples are generalized because support changes over time.",
+        "The Mermaid diagram was inspected but not rendered in the site.",
+        "Article-slice build and static route checks passed; no full production build, browser or assistive-technology review, publication, or live verification has been performed."
+      ]
+    },
+    "post/content-credentials-c2pa-explained/index.id.md": {
+      "source": "post/content-credentials-c2pa-explained/index.md",
+      "sourceHash": "c8a1b4c3d65b51ac62403ee92db11c3e6b0bc05d8a5a2b6b6ffd8c89eb9f4697",
+      "translationHash": "96820b3156cf7bdc75ad47f2751691d8a2f5cabea4fed1c8621c0fd277a1ea3d",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared and corrected the complete Indonesian article against the revised Japanese source. Removed overclaims about C2PA truth guarantees, Merkle trees, global trust, camera security, product adoption and provenance recovery; added current official references.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all ten sections, conclusion, diagram and examples. Corrected the CAI/C2PA roles, claims versus truth, serialization, binding and signature model, trust policy, capture-time limits, metadata loss, soft binding and redaction."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Indonesian terminology and standard labels for Manifest Store, Manifest, Assertion, Ingredient, Claim, Claim Signature, JUMBF, CBOR, JSON-LD, X.509, trust anchors, hard/soft binding, Ed25519 and ML-DSA."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "Neither source nor translation contains equations or mathematical derivations."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the single Mermaid provenance diagram node by node with Japanese. No executable code or math blocks are present; diagram syntax was inspected but not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added the same three official C2PA 2.5 and CAI references as the Japanese source and checked their destinations."
+        }
+      },
+      "limitations": [
+        "Reviewer is Codex (AI); no human Indonesian editor or native-speaker sign-off has been obtained.",
+        "Product adoption examples are generalized because support changes over time.",
+        "The Mermaid diagram was inspected but not rendered in the site.",
+        "Article-slice build and static route checks passed; no full production build, browser or assistive-technology review, publication, or live verification has been performed."
+      ]
+    },
+    "post/content-credentials-c2pa-explained/index.hi.md": {
+      "source": "post/content-credentials-c2pa-explained/index.md",
+      "sourceHash": "c8a1b4c3d65b51ac62403ee92db11c3e6b0bc05d8a5a2b6b6ffd8c89eb9f4697",
+      "translationHash": "f1353d794be0dc803a8d0d785e228319e562d1a6e85cf9990ce59cac43674fd6",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared and corrected the complete Hindi article against the revised Japanese source. Removed overclaims about C2PA truth guarantees, Merkle trees, global trust, camera security, product adoption and provenance recovery; added current official references.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all ten sections, conclusion, diagram and examples. Corrected the CAI/C2PA roles, claims versus truth, serialization, binding and signature model, trust policy, capture-time limits, metadata loss, soft binding and redaction."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Hindi terminology and standard labels for Manifest Store, Manifest, Assertion, Ingredient, Claim, Claim Signature, JUMBF, CBOR, JSON-LD, X.509, Trust List, hard/soft binding, Ed25519 and ML-DSA."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "Neither source nor translation contains equations or mathematical derivations."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the single Mermaid provenance diagram node by node with Japanese. No executable code or math blocks are present; diagram syntax was inspected but not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added the same three official C2PA 2.5 and CAI references as the Japanese source and checked their destinations."
+        }
+      },
+      "limitations": [
+        "Reviewer is Codex (AI); no human Hindi editor or native-speaker sign-off has been obtained.",
+        "Product adoption examples are generalized because support changes over time.",
+        "The Mermaid diagram was inspected but not rendered in the site.",
+        "Article-slice build and static route checks passed; no full production build, browser or assistive-technology review, publication, or live verification has been performed."
+      ]
+    },
+    "post/content-credentials-c2pa-explained/index.ar.md": {
+      "source": "post/content-credentials-c2pa-explained/index.md",
+      "sourceHash": "c8a1b4c3d65b51ac62403ee92db11c3e6b0bc05d8a5a2b6b6ffd8c89eb9f4697",
+      "translationHash": "f66cfca918fa596186a8fd1bf54fe73197078ce7fc829ab552bf5aa714864a18",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared and corrected the complete Arabic article against the revised Japanese source. Removed overclaims about C2PA truth guarantees, Merkle trees, global trust, camera security, product adoption and provenance recovery; added current official references.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all ten sections, conclusion, diagram and examples. Corrected the CAI/C2PA roles, claims versus truth, serialization, binding and signature model, trust policy, capture-time limits, metadata loss, soft binding and redaction."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Arabic terminology and standard labels for Manifest Store, Manifest, Assertion, Ingredient, Claim, Claim Signature, JUMBF, CBOR, JSON-LD, X.509, Trust List, hard/soft binding, Ed25519 and ML-DSA."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "Neither source nor translation contains equations or mathematical derivations."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the single Mermaid provenance diagram node by node with Japanese. No executable code or math blocks are present; diagram syntax was inspected but not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added the same three official C2PA 2.5 and CAI references as the Japanese source and checked their destinations."
+        }
+      },
+      "limitations": [
+        "Reviewer is Codex (AI); no human Arabic editor or native-speaker sign-off has been obtained.",
+        "Product adoption examples are generalized because support changes over time.",
+        "The Mermaid diagram was inspected but not rendered in the site.",
+        "Article-slice build and static route checks passed; no full production build, browser or assistive-technology review, publication, or live verification has been performed."
+      ]
+    }
+  },
+  "build": {
+    "date": "2026-12-16",
+    "reviewer": "Codex (AI)",
+    "reviewKind": "ai",
+    "command": "hugo --contentDir <temporary article-only content directory> --destination <temporary output> --minify --disableKinds home,section,taxonomy,term,RSS,sitemap,robotsTXT",
+    "hugoVersion": "0.139.0 extended windows/amd64",
+    "result": "success",
+    "generatedLocalizedArticlePages": 13,
+    "staticHtmlChecks": "All 13 pages passed language, canonical, 14 unique hreflang and target, article-code-block, duplicate-ID, and replacement-character checks.",
+    "evidence": "docs/translation-review/post/content-credentials-c2pa-explained/render-2026-12-16.json",
+    "limitations": [
+      "Isolated article-slice build; not a full production-site build.",
+      "No browser, assistive-technology, deployed-page, or post-publication verification was performed."
+    ]
+  }
+}
