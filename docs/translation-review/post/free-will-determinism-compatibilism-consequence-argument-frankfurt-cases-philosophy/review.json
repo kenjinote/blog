@@ -3,8 +3,8 @@
   "article": "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.ja.md",
   "reviewedAt": "2026-12-17",
   "reviewer": "Codex (AI)",
-  "sourceHash": "46735b8eacd2e33e385213874da20d2fe2f6a5aaafbb353ad0bc6b55435c8376",
-  "scope": "Section 1 opening framing and human-brain atom statement, plus section 5 neuroscience subsection only; all translation records intentionally scope-incomplete.",
+  "sourceHash": "3d2b547ae53d502cd64aa27e0098184a4cf4ab53ffb825b4f99a7f096656bdfc",
+  "scope": "Section 1 opening/brain-atom estimate and position taxonomy; section 2 modal proof and selected objections; selected section 3 passages on quantum interpretation, Bell/Kochen–Specker scope, luck argument, Kane SFA, rollback thought experiment and Strawson Basic Argument; section 4 selected PAP/Frankfurt claims and section 5 neuroscience subsection. Section 4 translations received a caveat; the summaries still need claim-by-claim review. All 12 translations remain scope-incomplete pending review of the rest of the article. The detailed Black/Jones setup and actual-sequence passage were additionally checked and corrected in JA/EN: the neural-chip version is labeled a schematic variant, kept distinct from hierarchical Mesh theory, and Frankfurt’s intended inference is separated from the disputed success of the case. Detailed alignment of this passage in the other 11 translations remains pending. Section 5 philosophical pillars were additionally checked and revised in JA/EN against current SEP discussions: Frankfurt's hierarchical model, manipulation objections, Fischer–Ravizza reasons-responsiveness/ownership, Strawson's reactive attitudes, and Dennett's compatibilist determinism/fatalism distinction. Section 5 summaries were then checked and revised in all 12 translations; the 11 short editions now include a qualified account of Dennett, and all editions distinguish proposals from settled conclusions. Added SEP links for compatibilism and moral responsibility. Section 6 conclusions were then checked and revised in all 12 translations: distinguished the three skeptical arguments, qualified their conclusions, attributed criminal-justice recommendations to their proponents, described the quarantine analogy with limits, and characterized compatibilism as a set of disputed views. Removed the AI reference from the JA/EN heading because this section did not discuss AI. Added SEP and Cambridge chapter references in every edition.",
   "translations": [
     "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.ar.md",
     "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.de.md",
@@ -24,463 +24,477 @@
       "source": "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.ja.md",
       "reviewedAt": "2026-12-17",
       "reviewer": "Codex (AI)",
-      "sourceHash": "46735b8eacd2e33e385213874da20d2fe2f6a5aaafbb353ad0bc6b55435c8376",
-      "translationHash": "c5cee97cd427d770bc52c65ec1adc281375cde75a8a60b828236ac8d89ceb984",
+      "sourceHash": "3d2b547ae53d502cd64aa27e0098184a4cf4ab53ffb825b4f99a7f096656bdfc",
+      "translationHash": "381ae80d94c40f9f19436c1b9c6744664fbdd129f297a5363464dab5dcf098da",
       "reviewKind": "ai",
       "scopeIncomplete": true,
-      "summary": "Partial review only: section 1 opening framing and section 5 neuroscience subsection. Corrected the legal-responsibility framing and study overclaims; remaining sections are pending.",
+      "summary": "Partial AI review: sections 1–3 selected passages, section 4 selected PAP claims and Hume summaries in all editions, PAP historical framing in JA/EN/DE/KO/ZH-CN/ZH-TW, detailed classical compatibilism/conditional analysis and Frankfurt/Pereboom passages in JA/EN, and section 5 neuroscience. Other section 4 content and the rest remain unaudited. Section 5 theoretical summaries in all translations were checked and qualified; all 11 shorter editions now include a Dennett summary and SEP references. Other article sections remain unaudited. Section 6 conclusions in all translations were checked and qualified, with SEP/Cambridge references; remaining article sections stay unaudited.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the section 1 opening account of agency/legal punishment and the section 5 Libet, Soon et al., Maoz et al., and Schurger et al. claims across source and 12 translations. Replaced universal legal framing with a scoped philosophical claim and narrowed neuroscience conclusions to the cited task/study limits."
+          "note": "Compared the stated section 3 quantum-to-free-will inference, rollback/cross-world luck examples, Kane self-forming-action account, and Strawson Basic Argument with the Japanese source and current SEP discussions. Removed unsupported certainty and clarified that the arguments are contested; only the named passages are covered. For section 4, compared the PAP claim with the current SEP overview; qualified the Japanese source and full English summary and added a caveat in all 13 editions. Corrected selected categorical PAP/Frankfurt claims and conclusion diagrams in all editions. In JA and EN, also compared the dilemma-defense horns and Pereboom Tax Evasion summary with the SEP account, corrected the necessary-but-not-sufficient moral-reason condition and idle-device actual sequence, and retained the debate caveat. Also revised detailed JA/EN Black/Jones and classical-compatibilism passages; the Hume summaries in all editions distinguish Hume’s argument from a settled general thesis. Also qualified the historical prevalence claim about PAP in six editions using the current SEP account. Section 5 summary claims were checked in this edition against the revised Japanese source and SEP overviews. The summary now treats the Frankfurt mesh, Fischer–Ravizza reasons-responsiveness/ownership, Strawson’s reactive attitudes, and Dennett’s determinism/fatalism distinction as distinct, debated proposals; the mesh alone is not presented as settling responsibility, Strawson is not said to prove psychological impossibility, and Dennett is identified as offering a compatibilist argument. Added links to SEP Compatibilism and Moral Responsibility. Remaining article sections and translation sign-off remain outstanding. Section 6 conclusion checked against SEP entries on free will and moral-responsibility skepticism and Caruso’s Cambridge University Press chapter. This edition distinguishes the Consequence, Luck, and Basic arguments, avoids presenting disputed claims as proof against every conception of freedom, attributes the Public Health–Quarantine Model as a normative proposal, limits the quarantine analogy, and describes compatibilist accounts as disputed proposals. Remaining article content is not covered by this section-specific review."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked Sense of Agency, moral/legal responsibility, W-time, readiness potential (RP), arbitrary versus deliberate choices, prediction above chance, and stochastic accumulator terminology in the reviewed passages."
+          "note": "Qualified local and noncontextual hidden-variable claims; distinguished indeterminism from control, Kane’s indeterminate efforts from a proven neural mechanism, and ultimate moral responsibility from all senses of responsibility. Native-language review remains pending. Section 4 uses PAP/Frankfurt as a debated counterexample rather than a settled refutation; The JA/EN discussion now distinguishes causal sufficiency from a remaining robust alternative and Regulative from Guidance Control. JA/EN now distinguish Hume’s sense of necessity from external compulsion and label the conditional formula as a simplified representative analysis; other section 4 terminology remains unaudited."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Checked the human-brain atom estimate in the Japanese source and the reviewed neural timing values/chance baseline. The article-wide formal derivations and equations have not been reviewed."
+          "note": "Checked the section 3 state superposition normalization and conditional Born-rule probabilities. The 50/50 numbers are now explicitly illustrative rather than a measured neural probability; the remaining equations in the article have not been audited. Checked the section 4 modal contrast, necessary-but-not-sufficient moral-reason condition, and the simplified JA/EN conditional-analysis equivalence; remaining equations and diagrams are unaudited."
         },
         "code": {
-          "status": "not_applicable",
-          "note": "The reviewed passages contain no code or diagram. Code, the Mermaid diagram, and other markup elsewhere in the article remain outside scope."
+          "status": "checked",
+          "note": "Previously checked the section 1 position-map Mermaid source. Sections 2 and 3 have no executable code; the rest of the article’s diagrams/code remain unaudited. The selected section 4 Mermaid conclusion nodes were corrected; diagram structure, remaining nodes, and other diagrams remain unaudited."
         },
         "links": {
           "status": "checked",
-          "note": "Checked the Libet (1985), Soon et al. (2008), Maoz et al. (2019), and Schurger et al. (2012) citations in the reviewed neural passages, plus the Japanese source citation for the estimated human-brain atom count. Other article links remain unreviewed."
+          "note": "Added SEP references for Bell and Kochen–Specker theorem scope, quantum determinism, libertarian theories/luck responses, and criticisms/replies to Strawson. The slice build rendered both philosophical overview links in all 13 editions; other article links remain unaudited. Added SEP references on PAP/Frankfurt in all editions and on Hume/conditional analysis in JA/EN; other links remain unaudited."
         }
       },
       "limitations": [
-        "This is a partial AI review covering only the section 1 opening framing/brain-atom statement and the section 5 neuroscience subsection; the article and translations are not fully reviewed. Translation review records remain scope-incomplete.",
-        "Sections 1–4 beyond the opening paragraph, the non-neuroscience parts of section 5, and section 6 remain unreviewed, including the full argument, equations, Mermaid diagram, code, and remaining links.",
-        "No native-speaker proofreading was performed.",
-        "A Hugo 0.139 minified content-slice build succeeded for all 13 editions, and rendered canonical/source links were checked structurally. Browser visual rendering and publication/post-publication confirmation are pending."
+        "Partial AI-only review. It covers sections 1–3 selected passages, section 4 selected PAP/Frankfurt claims and caveat, and the section 5 neuroscience subsection; it does not cover the rest of the article.",
+        "The quantum-neural scenario remains a hypothetical thought experiment, not an empirical neuroscience claim. AI-drafted translations have not had native-speaker or subject-matter expert sign-off.",
+        "A Hugo 0.139 minified article-slice build generated all 13 editions; all 13 rendered pages included the new SEP references. No full-site build, browser visual/accessibility review, deployment, or post-publication check was completed.",
+        "Section 4 was checked only for selected PAP/Frankfurt/Hume claims in all editions, PAP historical framing in six editions, and detailed classical compatibilism, conditional analysis, dilemma-defense, and Pereboom passages in JA/EN. Other arguments remain unaudited. Translations await native-speaker review."
       ]
     },
     "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.de.md": {
       "source": "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.ja.md",
       "reviewedAt": "2026-12-17",
       "reviewer": "Codex (AI)",
-      "sourceHash": "46735b8eacd2e33e385213874da20d2fe2f6a5aaafbb353ad0bc6b55435c8376",
-      "translationHash": "438f8872d5bf1e58ad7181c622d2de351a942e1372cd8f81b9171472547ec7d9",
+      "sourceHash": "3d2b547ae53d502cd64aa27e0098184a4cf4ab53ffb825b4f99a7f096656bdfc",
+      "translationHash": "d9003716f08979c263aca47e672f877c46b2561a44a32634650708ff625f4c55",
       "reviewKind": "ai",
       "scopeIncomplete": true,
-      "summary": "Partial review only: section 1 opening framing and section 5 neuroscience subsection. Corrected the legal-responsibility framing and study overclaims; remaining sections are pending.",
+      "summary": "Partial AI review: sections 1–3 selected passages, section 4 selected PAP claims and Hume summaries in all editions, PAP historical framing in JA/EN/DE/KO/ZH-CN/ZH-TW, detailed classical compatibilism/conditional analysis and Frankfurt/Pereboom passages in JA/EN, and section 5 neuroscience. Other section 4 content and the rest remain unaudited. Section 5 theoretical summaries in all translations were checked and qualified; all 11 shorter editions now include a Dennett summary and SEP references. Other article sections remain unaudited. Section 6 conclusions in all translations were checked and qualified, with SEP/Cambridge references; remaining article sections stay unaudited.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the section 1 opening account of agency/legal punishment and the section 5 Libet, Soon et al., Maoz et al., and Schurger et al. claims across source and 12 translations. Replaced universal legal framing with a scoped philosophical claim and narrowed neuroscience conclusions to the cited task/study limits."
+          "note": "Compared the stated section 3 quantum-to-free-will inference, rollback/cross-world luck examples, Kane self-forming-action account, and Strawson Basic Argument with the Japanese source and current SEP discussions. Removed unsupported certainty and clarified that the arguments are contested; only the named passages are covered. For section 4, compared the PAP claim with the current SEP overview; qualified the Japanese source and full English summary and added a caveat in all 13 editions. Corrected selected categorical PAP/Frankfurt claims and conclusion diagrams in all editions. In JA and EN, also compared the dilemma-defense horns and Pereboom Tax Evasion summary with the SEP account, corrected the necessary-but-not-sufficient moral-reason condition and idle-device actual sequence, and retained the debate caveat. Also revised detailed JA/EN Black/Jones and classical-compatibilism passages; the Hume summaries in all editions distinguish Hume’s argument from a settled general thesis. Also qualified the historical prevalence claim about PAP in six editions using the current SEP account. Section 5 summary claims were checked in this edition against the revised Japanese source and SEP overviews. The summary now treats the Frankfurt mesh, Fischer–Ravizza reasons-responsiveness/ownership, Strawson’s reactive attitudes, and Dennett’s determinism/fatalism distinction as distinct, debated proposals; the mesh alone is not presented as settling responsibility, Strawson is not said to prove psychological impossibility, and Dennett is identified as offering a compatibilist argument. Added links to SEP Compatibilism and Moral Responsibility. Remaining article sections and translation sign-off remain outstanding. Section 6 conclusion checked against SEP entries on free will and moral-responsibility skepticism and Caruso’s Cambridge University Press chapter. This edition distinguishes the Consequence, Luck, and Basic arguments, avoids presenting disputed claims as proof against every conception of freedom, attributes the Public Health–Quarantine Model as a normative proposal, limits the quarantine analogy, and describes compatibilist accounts as disputed proposals. Remaining article content is not covered by this section-specific review."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked Sense of Agency, moral/legal responsibility, W-time, readiness potential (RP), arbitrary versus deliberate choices, prediction above chance, and stochastic accumulator terminology in the reviewed passages."
+          "note": "Qualified local and noncontextual hidden-variable claims; distinguished indeterminism from control, Kane’s indeterminate efforts from a proven neural mechanism, and ultimate moral responsibility from all senses of responsibility. Native-language review remains pending. Section 4 uses PAP/Frankfurt as a debated counterexample rather than a settled refutation; The JA/EN discussion now distinguishes causal sufficiency from a remaining robust alternative and Regulative from Guidance Control. JA/EN now distinguish Hume’s sense of necessity from external compulsion and label the conditional formula as a simplified representative analysis; other section 4 terminology remains unaudited."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Checked the human-brain atom estimate in the Japanese source and the reviewed neural timing values/chance baseline. The article-wide formal derivations and equations have not been reviewed."
+          "note": "Checked the section 3 state superposition normalization and conditional Born-rule probabilities. The 50/50 numbers are now explicitly illustrative rather than a measured neural probability; the remaining equations in the article have not been audited. Checked the section 4 modal contrast, necessary-but-not-sufficient moral-reason condition, and the simplified JA/EN conditional-analysis equivalence; remaining equations and diagrams are unaudited."
         },
         "code": {
-          "status": "not_applicable",
-          "note": "The reviewed passages contain no code or diagram. Code, the Mermaid diagram, and other markup elsewhere in the article remain outside scope."
+          "status": "checked",
+          "note": "Previously checked the section 1 position-map Mermaid source. Sections 2 and 3 have no executable code; the rest of the article’s diagrams/code remain unaudited. The selected section 4 Mermaid conclusion nodes were corrected; diagram structure, remaining nodes, and other diagrams remain unaudited."
         },
         "links": {
           "status": "checked",
-          "note": "Checked the Libet (1985), Soon et al. (2008), Maoz et al. (2019), and Schurger et al. (2012) citations in the reviewed neural passages, plus the Japanese source citation for the estimated human-brain atom count. Other article links remain unreviewed."
+          "note": "Added SEP references for Bell and Kochen–Specker theorem scope, quantum determinism, libertarian theories/luck responses, and criticisms/replies to Strawson. The slice build rendered both philosophical overview links in all 13 editions; other article links remain unaudited. Added SEP references on PAP/Frankfurt in all editions and on Hume/conditional analysis in JA/EN; other links remain unaudited."
         }
       },
       "limitations": [
-        "This is a partial AI review covering only the section 1 opening framing/brain-atom statement and the section 5 neuroscience subsection; the article and translations are not fully reviewed. Translation review records remain scope-incomplete.",
-        "Sections 1–4 beyond the opening paragraph, the non-neuroscience parts of section 5, and section 6 remain unreviewed, including the full argument, equations, Mermaid diagram, code, and remaining links.",
-        "No native-speaker proofreading was performed.",
-        "A Hugo 0.139 minified content-slice build succeeded for all 13 editions, and rendered canonical/source links were checked structurally. Browser visual rendering and publication/post-publication confirmation are pending."
+        "Partial AI-only review. It covers sections 1–3 selected passages, section 4 selected PAP/Frankfurt claims and caveat, and the section 5 neuroscience subsection; it does not cover the rest of the article.",
+        "The quantum-neural scenario remains a hypothetical thought experiment, not an empirical neuroscience claim. AI-drafted translations have not had native-speaker or subject-matter expert sign-off.",
+        "A Hugo 0.139 minified article-slice build generated all 13 editions; all 13 rendered pages included the new SEP references. No full-site build, browser visual/accessibility review, deployment, or post-publication check was completed.",
+        "Section 4 was checked only for selected PAP/Frankfurt/Hume claims in all editions, PAP historical framing in six editions, and detailed classical compatibilism, conditional analysis, dilemma-defense, and Pereboom passages in JA/EN. Other arguments remain unaudited. Translations await native-speaker review."
       ]
     },
     "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.en.md": {
       "source": "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.ja.md",
       "reviewedAt": "2026-12-17",
       "reviewer": "Codex (AI)",
-      "sourceHash": "46735b8eacd2e33e385213874da20d2fe2f6a5aaafbb353ad0bc6b55435c8376",
-      "translationHash": "f30d5e7cff1328622e14b004edfc466d8579be44122b619e44a8d35201c58a9b",
+      "sourceHash": "3d2b547ae53d502cd64aa27e0098184a4cf4ab53ffb825b4f99a7f096656bdfc",
+      "translationHash": "87fefca747997868ece35da27980ec7ef1223bd57d079b700bd9109e04fa5a57",
       "reviewKind": "ai",
       "scopeIncomplete": true,
-      "summary": "Partial review only: section 1 opening framing and section 5 neuroscience subsection. Corrected the legal-responsibility framing and study overclaims; remaining sections are pending.",
+      "summary": "Partial AI review: sections 1–3 selected passages, section 4 selected PAP claims and Hume summaries in all editions, PAP historical framing in JA/EN/DE/KO/ZH-CN/ZH-TW, detailed classical compatibilism/conditional analysis and Frankfurt/Pereboom passages in JA/EN (including the schematic Black/Jones variant and its dispute caveat), and selected section 5 philosophical pillars in JA/EN and section 5 neuroscience. Other section 4 content and the rest remain unaudited. Section 5 theoretical summaries in all translations were checked and qualified; all 11 shorter editions now include a Dennett summary and SEP references. Other article sections remain unaudited. Section 6 conclusions in all translations were checked and qualified, with SEP/Cambridge references; remaining article sections stay unaudited.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the section 1 opening account of agency/legal punishment and the section 5 Libet, Soon et al., Maoz et al., and Schurger et al. claims across source and 12 translations. Replaced universal legal framing with a scoped philosophical claim and narrowed neuroscience conclusions to the cited task/study limits."
+          "note": "Compared the stated section 3 quantum-to-free-will inference, rollback/cross-world luck examples, Kane self-forming-action account, and Strawson Basic Argument with the Japanese source and current SEP discussions. Removed unsupported certainty and clarified that the arguments are contested; only the named passages are covered. For section 4, compared the PAP claim with the current SEP overview; qualified the Japanese source and full English summary and added a caveat in all 13 editions. Corrected selected categorical PAP/Frankfurt claims and conclusion diagrams in all editions. In JA and EN, also compared the dilemma-defense horns and Pereboom Tax Evasion summary with the SEP account, corrected the necessary-but-not-sufficient moral-reason condition and idle-device actual sequence, and retained the debate caveat. Also revised detailed JA/EN Black/Jones and classical-compatibilism passages; the Hume summaries in all editions distinguish Hume’s argument from a settled general thesis. Also qualified the historical prevalence claim about PAP in six editions using the current SEP account. In JA/EN, additionally checked the section 5 philosophical-pillar claims against current SEP overviews; qualified Frankfurt’s responsibility inference, separated related manipulation arguments, described Fischer–Ravizza’s mechanism conditions and ownership carefully, narrowed Strawson’s argument, and treated Dennett’s account as a compatibilist argument. Detailed alignment in the other 11 translations remains pending. Section 5 summary claims were checked in this edition against the revised Japanese source and SEP overviews. The summary now treats the Frankfurt mesh, Fischer–Ravizza reasons-responsiveness/ownership, Strawson’s reactive attitudes, and Dennett’s determinism/fatalism distinction as distinct, debated proposals; the mesh alone is not presented as settling responsibility, Strawson is not said to prove psychological impossibility, and Dennett is identified as offering a compatibilist argument. Added links to SEP Compatibilism and Moral Responsibility. Remaining article sections and translation sign-off remain outstanding. Section 6 conclusion checked against SEP entries on free will and moral-responsibility skepticism and Caruso’s Cambridge University Press chapter. This edition distinguishes the Consequence, Luck, and Basic arguments, avoids presenting disputed claims as proof against every conception of freedom, attributes the Public Health–Quarantine Model as a normative proposal, limits the quarantine analogy, and describes compatibilist accounts as disputed proposals. Remaining article content is not covered by this section-specific review."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked Sense of Agency, moral/legal responsibility, W-time, readiness potential (RP), arbitrary versus deliberate choices, prediction above chance, and stochastic accumulator terminology in the reviewed passages."
+          "note": "Qualified local and noncontextual hidden-variable claims; distinguished indeterminism from control, Kane’s indeterminate efforts from a proven neural mechanism, and ultimate moral responsibility from all senses of responsibility. Native-language review remains pending. Section 4 uses PAP/Frankfurt as a debated counterexample rather than a settled refutation; The JA/EN discussion now distinguishes causal sufficiency from a remaining robust alternative and Regulative from Guidance Control. JA/EN now distinguish Hume’s sense of necessity from external compulsion and label the conditional formula as a simplified representative analysis; other section 4 terminology remains unaudited."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Checked the human-brain atom estimate in the Japanese source and the reviewed neural timing values/chance baseline. The article-wide formal derivations and equations have not been reviewed."
+          "note": "Checked the section 3 state superposition normalization and conditional Born-rule probabilities. The 50/50 numbers are now explicitly illustrative rather than a measured neural probability; the remaining equations in the article have not been audited. Checked the section 4 modal contrast, necessary-but-not-sufficient moral-reason condition, and the simplified JA/EN conditional-analysis equivalence; remaining equations and diagrams are unaudited."
         },
         "code": {
-          "status": "not_applicable",
-          "note": "The reviewed passages contain no code or diagram. Code, the Mermaid diagram, and other markup elsewhere in the article remain outside scope."
+          "status": "checked",
+          "note": "Previously checked the section 1 position-map Mermaid source. Sections 2 and 3 have no executable code; the rest of the article’s diagrams/code remain unaudited. The selected section 4 Mermaid conclusion nodes were corrected; diagram structure, remaining nodes, and other diagrams remain unaudited."
         },
         "links": {
           "status": "checked",
-          "note": "Checked the Libet (1985), Soon et al. (2008), Maoz et al. (2019), and Schurger et al. (2012) citations in the reviewed neural passages, plus the Japanese source citation for the estimated human-brain atom count. Other article links remain unreviewed."
+          "note": "Added SEP references for Bell and Kochen–Specker theorem scope, quantum determinism, libertarian theories/luck responses, and criticisms/replies to Strawson. The slice build rendered both philosophical overview links in all 13 editions; other article links remain unaudited. Added SEP references on PAP/Frankfurt in all editions and on Hume/conditional analysis in JA/EN; other links remain unaudited."
         }
       },
       "limitations": [
-        "This is a partial AI review covering only the section 1 opening framing/brain-atom statement and the section 5 neuroscience subsection; the article and translations are not fully reviewed. Translation review records remain scope-incomplete.",
-        "Sections 1–4 beyond the opening paragraph, the non-neuroscience parts of section 5, and section 6 remain unreviewed, including the full argument, equations, Mermaid diagram, code, and remaining links.",
-        "No native-speaker proofreading was performed.",
-        "A Hugo 0.139 minified content-slice build succeeded for all 13 editions, and rendered canonical/source links were checked structurally. Browser visual rendering and publication/post-publication confirmation are pending."
+        "Partial AI-only review. It covers sections 1–3 selected passages, section 4 selected PAP/Frankfurt claims and caveat, and the section 5 neuroscience subsection; it does not cover the rest of the article.",
+        "The quantum-neural scenario remains a hypothetical thought experiment, not an empirical neuroscience claim. AI-drafted translations have not had native-speaker or subject-matter expert sign-off.",
+        "A Hugo 0.139 minified article-slice build generated all 13 editions; all 13 rendered pages included the new SEP references. No full-site build, browser visual/accessibility review, deployment, or post-publication check was completed.",
+        "Section 4 was checked only for selected PAP/Frankfurt/Hume claims in all editions, PAP historical framing in six editions, and detailed classical compatibilism, conditional analysis, dilemma-defense, and Pereboom passages in JA/EN. Other arguments remain unaudited. Translations await native-speaker review."
       ]
     },
     "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.es.md": {
       "source": "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.ja.md",
       "reviewedAt": "2026-12-17",
       "reviewer": "Codex (AI)",
-      "sourceHash": "46735b8eacd2e33e385213874da20d2fe2f6a5aaafbb353ad0bc6b55435c8376",
-      "translationHash": "6ea89e7a1a0e4dd94b68c73fcda1279be92dafc7ed3b1113ceb5c26cfa87bd07",
+      "sourceHash": "3d2b547ae53d502cd64aa27e0098184a4cf4ab53ffb825b4f99a7f096656bdfc",
+      "translationHash": "85c562222503af80b696e780fe63483602fdc1c69aa6682d9d88337cbfc26097",
       "reviewKind": "ai",
       "scopeIncomplete": true,
-      "summary": "Partial review only: section 1 opening framing and section 5 neuroscience subsection. Corrected the legal-responsibility framing and study overclaims; remaining sections are pending.",
+      "summary": "Partial AI review: sections 1–3 selected passages, section 4 selected PAP claims and Hume summaries in all editions, PAP historical framing in JA/EN/DE/KO/ZH-CN/ZH-TW, detailed classical compatibilism/conditional analysis and Frankfurt/Pereboom passages in JA/EN, and section 5 neuroscience. Other section 4 content and the rest remain unaudited. Section 5 theoretical summaries in all translations were checked and qualified; all 11 shorter editions now include a Dennett summary and SEP references. Other article sections remain unaudited. Section 6 conclusions in all translations were checked and qualified, with SEP/Cambridge references; remaining article sections stay unaudited.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the section 1 opening account of agency/legal punishment and the section 5 Libet, Soon et al., Maoz et al., and Schurger et al. claims across source and 12 translations. Replaced universal legal framing with a scoped philosophical claim and narrowed neuroscience conclusions to the cited task/study limits."
+          "note": "Compared the stated section 3 quantum-to-free-will inference, rollback/cross-world luck examples, Kane self-forming-action account, and Strawson Basic Argument with the Japanese source and current SEP discussions. Removed unsupported certainty and clarified that the arguments are contested; only the named passages are covered. For section 4, compared the PAP claim with the current SEP overview; qualified the Japanese source and full English summary and added a caveat in all 13 editions. Corrected selected categorical PAP/Frankfurt claims and conclusion diagrams in all editions. In JA and EN, also compared the dilemma-defense horns and Pereboom Tax Evasion summary with the SEP account, corrected the necessary-but-not-sufficient moral-reason condition and idle-device actual sequence, and retained the debate caveat. Also revised detailed JA/EN Black/Jones and classical-compatibilism passages; the Hume summaries in all editions distinguish Hume’s argument from a settled general thesis. Also qualified the historical prevalence claim about PAP in six editions using the current SEP account. Section 5 summary claims were checked in this edition against the revised Japanese source and SEP overviews. The summary now treats the Frankfurt mesh, Fischer–Ravizza reasons-responsiveness/ownership, Strawson’s reactive attitudes, and Dennett’s determinism/fatalism distinction as distinct, debated proposals; the mesh alone is not presented as settling responsibility, Strawson is not said to prove psychological impossibility, and Dennett is identified as offering a compatibilist argument. Added links to SEP Compatibilism and Moral Responsibility. Remaining article sections and translation sign-off remain outstanding. Section 6 conclusion checked against SEP entries on free will and moral-responsibility skepticism and Caruso’s Cambridge University Press chapter. This edition distinguishes the Consequence, Luck, and Basic arguments, avoids presenting disputed claims as proof against every conception of freedom, attributes the Public Health–Quarantine Model as a normative proposal, limits the quarantine analogy, and describes compatibilist accounts as disputed proposals. Remaining article content is not covered by this section-specific review."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked Sense of Agency, moral/legal responsibility, W-time, readiness potential (RP), arbitrary versus deliberate choices, prediction above chance, and stochastic accumulator terminology in the reviewed passages."
+          "note": "Qualified local and noncontextual hidden-variable claims; distinguished indeterminism from control, Kane’s indeterminate efforts from a proven neural mechanism, and ultimate moral responsibility from all senses of responsibility. Native-language review remains pending. Section 4 uses PAP/Frankfurt as a debated counterexample rather than a settled refutation; The JA/EN discussion now distinguishes causal sufficiency from a remaining robust alternative and Regulative from Guidance Control. JA/EN now distinguish Hume’s sense of necessity from external compulsion and label the conditional formula as a simplified representative analysis; other section 4 terminology remains unaudited."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Checked the human-brain atom estimate in the Japanese source and the reviewed neural timing values/chance baseline. The article-wide formal derivations and equations have not been reviewed."
+          "note": "Checked the section 3 state superposition normalization and conditional Born-rule probabilities. The 50/50 numbers are now explicitly illustrative rather than a measured neural probability; the remaining equations in the article have not been audited. Checked the section 4 modal contrast, necessary-but-not-sufficient moral-reason condition, and the simplified JA/EN conditional-analysis equivalence; remaining equations and diagrams are unaudited."
         },
         "code": {
-          "status": "not_applicable",
-          "note": "The reviewed passages contain no code or diagram. Code, the Mermaid diagram, and other markup elsewhere in the article remain outside scope."
+          "status": "checked",
+          "note": "Previously checked the section 1 position-map Mermaid source. Sections 2 and 3 have no executable code; the rest of the article’s diagrams/code remain unaudited. The selected section 4 Mermaid conclusion nodes were corrected; diagram structure, remaining nodes, and other diagrams remain unaudited."
         },
         "links": {
           "status": "checked",
-          "note": "Checked the Libet (1985), Soon et al. (2008), Maoz et al. (2019), and Schurger et al. (2012) citations in the reviewed neural passages, plus the Japanese source citation for the estimated human-brain atom count. Other article links remain unreviewed."
+          "note": "Added SEP references for Bell and Kochen–Specker theorem scope, quantum determinism, libertarian theories/luck responses, and criticisms/replies to Strawson. The slice build rendered both philosophical overview links in all 13 editions; other article links remain unaudited. Added SEP references on PAP/Frankfurt in all editions and on Hume/conditional analysis in JA/EN; other links remain unaudited."
         }
       },
       "limitations": [
-        "This is a partial AI review covering only the section 1 opening framing/brain-atom statement and the section 5 neuroscience subsection; the article and translations are not fully reviewed. Translation review records remain scope-incomplete.",
-        "Sections 1–4 beyond the opening paragraph, the non-neuroscience parts of section 5, and section 6 remain unreviewed, including the full argument, equations, Mermaid diagram, code, and remaining links.",
-        "No native-speaker proofreading was performed.",
-        "A Hugo 0.139 minified content-slice build succeeded for all 13 editions, and rendered canonical/source links were checked structurally. Browser visual rendering and publication/post-publication confirmation are pending."
+        "Partial AI-only review. It covers sections 1–3 selected passages, section 4 selected PAP/Frankfurt claims and caveat, and the section 5 neuroscience subsection; it does not cover the rest of the article.",
+        "The quantum-neural scenario remains a hypothetical thought experiment, not an empirical neuroscience claim. AI-drafted translations have not had native-speaker or subject-matter expert sign-off.",
+        "A Hugo 0.139 minified article-slice build generated all 13 editions; all 13 rendered pages included the new SEP references. No full-site build, browser visual/accessibility review, deployment, or post-publication check was completed.",
+        "Section 4 was checked only for selected PAP/Frankfurt/Hume claims in all editions, PAP historical framing in six editions, and detailed classical compatibilism, conditional analysis, dilemma-defense, and Pereboom passages in JA/EN. Other arguments remain unaudited. Translations await native-speaker review."
       ]
     },
     "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.fr.md": {
       "source": "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.ja.md",
       "reviewedAt": "2026-12-17",
       "reviewer": "Codex (AI)",
-      "sourceHash": "46735b8eacd2e33e385213874da20d2fe2f6a5aaafbb353ad0bc6b55435c8376",
-      "translationHash": "a5648d614c1a2c6049513d22d28a2a015fd0a6fe7c9904c1d6f3de8c87d01324",
+      "sourceHash": "3d2b547ae53d502cd64aa27e0098184a4cf4ab53ffb825b4f99a7f096656bdfc",
+      "translationHash": "0990e088676ce97c77554777617a3455e6f53a240a68178496115de61cd7dea5",
       "reviewKind": "ai",
       "scopeIncomplete": true,
-      "summary": "Partial review only: section 1 opening framing and section 5 neuroscience subsection. Corrected the legal-responsibility framing and study overclaims; remaining sections are pending.",
+      "summary": "Partial AI review: sections 1–3 selected passages, section 4 selected PAP claims and Hume summaries in all editions, PAP historical framing in JA/EN/DE/KO/ZH-CN/ZH-TW, detailed classical compatibilism/conditional analysis and Frankfurt/Pereboom passages in JA/EN, and section 5 neuroscience. Other section 4 content and the rest remain unaudited. Section 5 theoretical summaries in all translations were checked and qualified; all 11 shorter editions now include a Dennett summary and SEP references. Other article sections remain unaudited. Section 6 conclusions in all translations were checked and qualified, with SEP/Cambridge references; remaining article sections stay unaudited.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the section 1 opening account of agency/legal punishment and the section 5 Libet, Soon et al., Maoz et al., and Schurger et al. claims across source and 12 translations. Replaced universal legal framing with a scoped philosophical claim and narrowed neuroscience conclusions to the cited task/study limits."
+          "note": "Compared the stated section 3 quantum-to-free-will inference, rollback/cross-world luck examples, Kane self-forming-action account, and Strawson Basic Argument with the Japanese source and current SEP discussions. Removed unsupported certainty and clarified that the arguments are contested; only the named passages are covered. For section 4, compared the PAP claim with the current SEP overview; qualified the Japanese source and full English summary and added a caveat in all 13 editions. Corrected selected categorical PAP/Frankfurt claims and conclusion diagrams in all editions. In JA and EN, also compared the dilemma-defense horns and Pereboom Tax Evasion summary with the SEP account, corrected the necessary-but-not-sufficient moral-reason condition and idle-device actual sequence, and retained the debate caveat. Also revised detailed JA/EN Black/Jones and classical-compatibilism passages; the Hume summaries in all editions distinguish Hume’s argument from a settled general thesis. Also qualified the historical prevalence claim about PAP in six editions using the current SEP account. Section 5 summary claims were checked in this edition against the revised Japanese source and SEP overviews. The summary now treats the Frankfurt mesh, Fischer–Ravizza reasons-responsiveness/ownership, Strawson’s reactive attitudes, and Dennett’s determinism/fatalism distinction as distinct, debated proposals; the mesh alone is not presented as settling responsibility, Strawson is not said to prove psychological impossibility, and Dennett is identified as offering a compatibilist argument. Added links to SEP Compatibilism and Moral Responsibility. Remaining article sections and translation sign-off remain outstanding. Section 6 conclusion checked against SEP entries on free will and moral-responsibility skepticism and Caruso’s Cambridge University Press chapter. This edition distinguishes the Consequence, Luck, and Basic arguments, avoids presenting disputed claims as proof against every conception of freedom, attributes the Public Health–Quarantine Model as a normative proposal, limits the quarantine analogy, and describes compatibilist accounts as disputed proposals. Remaining article content is not covered by this section-specific review."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked Sense of Agency, moral/legal responsibility, W-time, readiness potential (RP), arbitrary versus deliberate choices, prediction above chance, and stochastic accumulator terminology in the reviewed passages."
+          "note": "Qualified local and noncontextual hidden-variable claims; distinguished indeterminism from control, Kane’s indeterminate efforts from a proven neural mechanism, and ultimate moral responsibility from all senses of responsibility. Native-language review remains pending. Section 4 uses PAP/Frankfurt as a debated counterexample rather than a settled refutation; The JA/EN discussion now distinguishes causal sufficiency from a remaining robust alternative and Regulative from Guidance Control. JA/EN now distinguish Hume’s sense of necessity from external compulsion and label the conditional formula as a simplified representative analysis; other section 4 terminology remains unaudited."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Checked the human-brain atom estimate in the Japanese source and the reviewed neural timing values/chance baseline. The article-wide formal derivations and equations have not been reviewed."
+          "note": "Checked the section 3 state superposition normalization and conditional Born-rule probabilities. The 50/50 numbers are now explicitly illustrative rather than a measured neural probability; the remaining equations in the article have not been audited. Checked the section 4 modal contrast, necessary-but-not-sufficient moral-reason condition, and the simplified JA/EN conditional-analysis equivalence; remaining equations and diagrams are unaudited."
         },
         "code": {
-          "status": "not_applicable",
-          "note": "The reviewed passages contain no code or diagram. Code, the Mermaid diagram, and other markup elsewhere in the article remain outside scope."
+          "status": "checked",
+          "note": "Previously checked the section 1 position-map Mermaid source. Sections 2 and 3 have no executable code; the rest of the article’s diagrams/code remain unaudited. The selected section 4 Mermaid conclusion nodes were corrected; diagram structure, remaining nodes, and other diagrams remain unaudited."
         },
         "links": {
           "status": "checked",
-          "note": "Checked the Libet (1985), Soon et al. (2008), Maoz et al. (2019), and Schurger et al. (2012) citations in the reviewed neural passages, plus the Japanese source citation for the estimated human-brain atom count. Other article links remain unreviewed."
+          "note": "Added SEP references for Bell and Kochen–Specker theorem scope, quantum determinism, libertarian theories/luck responses, and criticisms/replies to Strawson. The slice build rendered both philosophical overview links in all 13 editions; other article links remain unaudited. Added SEP references on PAP/Frankfurt in all editions and on Hume/conditional analysis in JA/EN; other links remain unaudited."
         }
       },
       "limitations": [
-        "This is a partial AI review covering only the section 1 opening framing/brain-atom statement and the section 5 neuroscience subsection; the article and translations are not fully reviewed. Translation review records remain scope-incomplete.",
-        "Sections 1–4 beyond the opening paragraph, the non-neuroscience parts of section 5, and section 6 remain unreviewed, including the full argument, equations, Mermaid diagram, code, and remaining links.",
-        "No native-speaker proofreading was performed.",
-        "A Hugo 0.139 minified content-slice build succeeded for all 13 editions, and rendered canonical/source links were checked structurally. Browser visual rendering and publication/post-publication confirmation are pending."
+        "Partial AI-only review. It covers sections 1–3 selected passages, section 4 selected PAP/Frankfurt claims and caveat, and the section 5 neuroscience subsection; it does not cover the rest of the article.",
+        "The quantum-neural scenario remains a hypothetical thought experiment, not an empirical neuroscience claim. AI-drafted translations have not had native-speaker or subject-matter expert sign-off.",
+        "A Hugo 0.139 minified article-slice build generated all 13 editions; all 13 rendered pages included the new SEP references. No full-site build, browser visual/accessibility review, deployment, or post-publication check was completed.",
+        "Section 4 was checked only for selected PAP/Frankfurt/Hume claims in all editions, PAP historical framing in six editions, and detailed classical compatibilism, conditional analysis, dilemma-defense, and Pereboom passages in JA/EN. Other arguments remain unaudited. Translations await native-speaker review."
       ]
     },
     "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.hi.md": {
       "source": "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.ja.md",
       "reviewedAt": "2026-12-17",
       "reviewer": "Codex (AI)",
-      "sourceHash": "46735b8eacd2e33e385213874da20d2fe2f6a5aaafbb353ad0bc6b55435c8376",
-      "translationHash": "ed20febfab56beace00c3ab8497ed9627d0f9adfc6391ac47a63ea3ad141d015",
+      "sourceHash": "3d2b547ae53d502cd64aa27e0098184a4cf4ab53ffb825b4f99a7f096656bdfc",
+      "translationHash": "a6f1ffe674be7556fc256104ad8e2d7747cc074afae8bd46a7393f6207109377",
       "reviewKind": "ai",
       "scopeIncomplete": true,
-      "summary": "Partial review only: section 1 opening framing and section 5 neuroscience subsection. Corrected the legal-responsibility framing and study overclaims; remaining sections are pending.",
+      "summary": "Partial AI review: sections 1–3 selected passages, section 4 selected PAP claims and Hume summaries in all editions, PAP historical framing in JA/EN/DE/KO/ZH-CN/ZH-TW, detailed classical compatibilism/conditional analysis and Frankfurt/Pereboom passages in JA/EN, and section 5 neuroscience. Other section 4 content and the rest remain unaudited. Section 5 theoretical summaries in all translations were checked and qualified; all 11 shorter editions now include a Dennett summary and SEP references. Other article sections remain unaudited. Section 6 conclusions in all translations were checked and qualified, with SEP/Cambridge references; remaining article sections stay unaudited.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the section 1 opening account of agency/legal punishment and the section 5 Libet, Soon et al., Maoz et al., and Schurger et al. claims across source and 12 translations. Replaced universal legal framing with a scoped philosophical claim and narrowed neuroscience conclusions to the cited task/study limits."
+          "note": "Compared the stated section 3 quantum-to-free-will inference, rollback/cross-world luck examples, Kane self-forming-action account, and Strawson Basic Argument with the Japanese source and current SEP discussions. Removed unsupported certainty and clarified that the arguments are contested; only the named passages are covered. For section 4, compared the PAP claim with the current SEP overview; qualified the Japanese source and full English summary and added a caveat in all 13 editions. Corrected selected categorical PAP/Frankfurt claims and conclusion diagrams in all editions. In JA and EN, also compared the dilemma-defense horns and Pereboom Tax Evasion summary with the SEP account, corrected the necessary-but-not-sufficient moral-reason condition and idle-device actual sequence, and retained the debate caveat. Also revised detailed JA/EN Black/Jones and classical-compatibilism passages; the Hume summaries in all editions distinguish Hume’s argument from a settled general thesis. Also qualified the historical prevalence claim about PAP in six editions using the current SEP account. Section 5 summary claims were checked in this edition against the revised Japanese source and SEP overviews. The summary now treats the Frankfurt mesh, Fischer–Ravizza reasons-responsiveness/ownership, Strawson’s reactive attitudes, and Dennett’s determinism/fatalism distinction as distinct, debated proposals; the mesh alone is not presented as settling responsibility, Strawson is not said to prove psychological impossibility, and Dennett is identified as offering a compatibilist argument. Added links to SEP Compatibilism and Moral Responsibility. Remaining article sections and translation sign-off remain outstanding. Section 6 conclusion checked against SEP entries on free will and moral-responsibility skepticism and Caruso’s Cambridge University Press chapter. This edition distinguishes the Consequence, Luck, and Basic arguments, avoids presenting disputed claims as proof against every conception of freedom, attributes the Public Health–Quarantine Model as a normative proposal, limits the quarantine analogy, and describes compatibilist accounts as disputed proposals. Remaining article content is not covered by this section-specific review."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked Sense of Agency, moral/legal responsibility, W-time, readiness potential (RP), arbitrary versus deliberate choices, prediction above chance, and stochastic accumulator terminology in the reviewed passages."
+          "note": "Qualified local and noncontextual hidden-variable claims; distinguished indeterminism from control, Kane’s indeterminate efforts from a proven neural mechanism, and ultimate moral responsibility from all senses of responsibility. Native-language review remains pending. Section 4 uses PAP/Frankfurt as a debated counterexample rather than a settled refutation; The JA/EN discussion now distinguishes causal sufficiency from a remaining robust alternative and Regulative from Guidance Control. JA/EN now distinguish Hume’s sense of necessity from external compulsion and label the conditional formula as a simplified representative analysis; other section 4 terminology remains unaudited."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Checked the human-brain atom estimate in the Japanese source and the reviewed neural timing values/chance baseline. The article-wide formal derivations and equations have not been reviewed."
+          "note": "Checked the section 3 state superposition normalization and conditional Born-rule probabilities. The 50/50 numbers are now explicitly illustrative rather than a measured neural probability; the remaining equations in the article have not been audited. Checked the section 4 modal contrast, necessary-but-not-sufficient moral-reason condition, and the simplified JA/EN conditional-analysis equivalence; remaining equations and diagrams are unaudited."
         },
         "code": {
-          "status": "not_applicable",
-          "note": "The reviewed passages contain no code or diagram. Code, the Mermaid diagram, and other markup elsewhere in the article remain outside scope."
+          "status": "checked",
+          "note": "Previously checked the section 1 position-map Mermaid source. Sections 2 and 3 have no executable code; the rest of the article’s diagrams/code remain unaudited. The selected section 4 Mermaid conclusion nodes were corrected; diagram structure, remaining nodes, and other diagrams remain unaudited."
         },
         "links": {
           "status": "checked",
-          "note": "Checked the Libet (1985), Soon et al. (2008), Maoz et al. (2019), and Schurger et al. (2012) citations in the reviewed neural passages, plus the Japanese source citation for the estimated human-brain atom count. Other article links remain unreviewed."
+          "note": "Added SEP references for Bell and Kochen–Specker theorem scope, quantum determinism, libertarian theories/luck responses, and criticisms/replies to Strawson. The slice build rendered both philosophical overview links in all 13 editions; other article links remain unaudited. Added SEP references on PAP/Frankfurt in all editions and on Hume/conditional analysis in JA/EN; other links remain unaudited."
         }
       },
       "limitations": [
-        "This is a partial AI review covering only the section 1 opening framing/brain-atom statement and the section 5 neuroscience subsection; the article and translations are not fully reviewed. Translation review records remain scope-incomplete.",
-        "Sections 1–4 beyond the opening paragraph, the non-neuroscience parts of section 5, and section 6 remain unreviewed, including the full argument, equations, Mermaid diagram, code, and remaining links.",
-        "No native-speaker proofreading was performed.",
-        "A Hugo 0.139 minified content-slice build succeeded for all 13 editions, and rendered canonical/source links were checked structurally. Browser visual rendering and publication/post-publication confirmation are pending."
+        "Partial AI-only review. It covers sections 1–3 selected passages, section 4 selected PAP/Frankfurt claims and caveat, and the section 5 neuroscience subsection; it does not cover the rest of the article.",
+        "The quantum-neural scenario remains a hypothetical thought experiment, not an empirical neuroscience claim. AI-drafted translations have not had native-speaker or subject-matter expert sign-off.",
+        "A Hugo 0.139 minified article-slice build generated all 13 editions; all 13 rendered pages included the new SEP references. No full-site build, browser visual/accessibility review, deployment, or post-publication check was completed.",
+        "Section 4 was checked only for selected PAP/Frankfurt/Hume claims in all editions, PAP historical framing in six editions, and detailed classical compatibilism, conditional analysis, dilemma-defense, and Pereboom passages in JA/EN. Other arguments remain unaudited. Translations await native-speaker review."
       ]
     },
     "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.id.md": {
       "source": "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.ja.md",
       "reviewedAt": "2026-12-17",
       "reviewer": "Codex (AI)",
-      "sourceHash": "46735b8eacd2e33e385213874da20d2fe2f6a5aaafbb353ad0bc6b55435c8376",
-      "translationHash": "307353a85227916f006ea0a642f91a0e96c3d44a3a679606331db2834683044f",
+      "sourceHash": "3d2b547ae53d502cd64aa27e0098184a4cf4ab53ffb825b4f99a7f096656bdfc",
+      "translationHash": "9ffbf2c15898f3c4d04d5d9f458bcba97c5e92e4da952e6ae6ec601f10f84325",
       "reviewKind": "ai",
       "scopeIncomplete": true,
-      "summary": "Partial review only: section 1 opening framing and section 5 neuroscience subsection. Corrected the legal-responsibility framing and study overclaims; remaining sections are pending.",
+      "summary": "Partial AI review: sections 1–3 selected passages, section 4 selected PAP claims and Hume summaries in all editions, PAP historical framing in JA/EN/DE/KO/ZH-CN/ZH-TW, detailed classical compatibilism/conditional analysis and Frankfurt/Pereboom passages in JA/EN, and section 5 neuroscience. Other section 4 content and the rest remain unaudited. Section 5 theoretical summaries in all translations were checked and qualified; all 11 shorter editions now include a Dennett summary and SEP references. Other article sections remain unaudited. Section 6 conclusions in all translations were checked and qualified, with SEP/Cambridge references; remaining article sections stay unaudited.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the section 1 opening account of agency/legal punishment and the section 5 Libet, Soon et al., Maoz et al., and Schurger et al. claims across source and 12 translations. Replaced universal legal framing with a scoped philosophical claim and narrowed neuroscience conclusions to the cited task/study limits."
+          "note": "Compared the stated section 3 quantum-to-free-will inference, rollback/cross-world luck examples, Kane self-forming-action account, and Strawson Basic Argument with the Japanese source and current SEP discussions. Removed unsupported certainty and clarified that the arguments are contested; only the named passages are covered. For section 4, compared the PAP claim with the current SEP overview; qualified the Japanese source and full English summary and added a caveat in all 13 editions. Corrected selected categorical PAP/Frankfurt claims and conclusion diagrams in all editions. In JA and EN, also compared the dilemma-defense horns and Pereboom Tax Evasion summary with the SEP account, corrected the necessary-but-not-sufficient moral-reason condition and idle-device actual sequence, and retained the debate caveat. Also revised detailed JA/EN Black/Jones and classical-compatibilism passages; the Hume summaries in all editions distinguish Hume’s argument from a settled general thesis. Also qualified the historical prevalence claim about PAP in six editions using the current SEP account. Section 5 summary claims were checked in this edition against the revised Japanese source and SEP overviews. The summary now treats the Frankfurt mesh, Fischer–Ravizza reasons-responsiveness/ownership, Strawson’s reactive attitudes, and Dennett’s determinism/fatalism distinction as distinct, debated proposals; the mesh alone is not presented as settling responsibility, Strawson is not said to prove psychological impossibility, and Dennett is identified as offering a compatibilist argument. Added links to SEP Compatibilism and Moral Responsibility. Remaining article sections and translation sign-off remain outstanding. Section 6 conclusion checked against SEP entries on free will and moral-responsibility skepticism and Caruso’s Cambridge University Press chapter. This edition distinguishes the Consequence, Luck, and Basic arguments, avoids presenting disputed claims as proof against every conception of freedom, attributes the Public Health–Quarantine Model as a normative proposal, limits the quarantine analogy, and describes compatibilist accounts as disputed proposals. Remaining article content is not covered by this section-specific review."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked Sense of Agency, moral/legal responsibility, W-time, readiness potential (RP), arbitrary versus deliberate choices, prediction above chance, and stochastic accumulator terminology in the reviewed passages."
+          "note": "Qualified local and noncontextual hidden-variable claims; distinguished indeterminism from control, Kane’s indeterminate efforts from a proven neural mechanism, and ultimate moral responsibility from all senses of responsibility. Native-language review remains pending. Section 4 uses PAP/Frankfurt as a debated counterexample rather than a settled refutation; The JA/EN discussion now distinguishes causal sufficiency from a remaining robust alternative and Regulative from Guidance Control. JA/EN now distinguish Hume’s sense of necessity from external compulsion and label the conditional formula as a simplified representative analysis; other section 4 terminology remains unaudited."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Checked the human-brain atom estimate in the Japanese source and the reviewed neural timing values/chance baseline. The article-wide formal derivations and equations have not been reviewed."
+          "note": "Checked the section 3 state superposition normalization and conditional Born-rule probabilities. The 50/50 numbers are now explicitly illustrative rather than a measured neural probability; the remaining equations in the article have not been audited. Checked the section 4 modal contrast, necessary-but-not-sufficient moral-reason condition, and the simplified JA/EN conditional-analysis equivalence; remaining equations and diagrams are unaudited."
         },
         "code": {
-          "status": "not_applicable",
-          "note": "The reviewed passages contain no code or diagram. Code, the Mermaid diagram, and other markup elsewhere in the article remain outside scope."
+          "status": "checked",
+          "note": "Previously checked the section 1 position-map Mermaid source. Sections 2 and 3 have no executable code; the rest of the article’s diagrams/code remain unaudited. The selected section 4 Mermaid conclusion nodes were corrected; diagram structure, remaining nodes, and other diagrams remain unaudited."
         },
         "links": {
           "status": "checked",
-          "note": "Checked the Libet (1985), Soon et al. (2008), Maoz et al. (2019), and Schurger et al. (2012) citations in the reviewed neural passages, plus the Japanese source citation for the estimated human-brain atom count. Other article links remain unreviewed."
+          "note": "Added SEP references for Bell and Kochen–Specker theorem scope, quantum determinism, libertarian theories/luck responses, and criticisms/replies to Strawson. The slice build rendered both philosophical overview links in all 13 editions; other article links remain unaudited. Added SEP references on PAP/Frankfurt in all editions and on Hume/conditional analysis in JA/EN; other links remain unaudited."
         }
       },
       "limitations": [
-        "This is a partial AI review covering only the section 1 opening framing/brain-atom statement and the section 5 neuroscience subsection; the article and translations are not fully reviewed. Translation review records remain scope-incomplete.",
-        "Sections 1–4 beyond the opening paragraph, the non-neuroscience parts of section 5, and section 6 remain unreviewed, including the full argument, equations, Mermaid diagram, code, and remaining links.",
-        "No native-speaker proofreading was performed.",
-        "A Hugo 0.139 minified content-slice build succeeded for all 13 editions, and rendered canonical/source links were checked structurally. Browser visual rendering and publication/post-publication confirmation are pending."
+        "Partial AI-only review. It covers sections 1–3 selected passages, section 4 selected PAP/Frankfurt claims and caveat, and the section 5 neuroscience subsection; it does not cover the rest of the article.",
+        "The quantum-neural scenario remains a hypothetical thought experiment, not an empirical neuroscience claim. AI-drafted translations have not had native-speaker or subject-matter expert sign-off.",
+        "A Hugo 0.139 minified article-slice build generated all 13 editions; all 13 rendered pages included the new SEP references. No full-site build, browser visual/accessibility review, deployment, or post-publication check was completed.",
+        "Section 4 was checked only for selected PAP/Frankfurt/Hume claims in all editions, PAP historical framing in six editions, and detailed classical compatibilism, conditional analysis, dilemma-defense, and Pereboom passages in JA/EN. Other arguments remain unaudited. Translations await native-speaker review."
       ]
     },
     "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.ko.md": {
       "source": "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.ja.md",
       "reviewedAt": "2026-12-17",
       "reviewer": "Codex (AI)",
-      "sourceHash": "46735b8eacd2e33e385213874da20d2fe2f6a5aaafbb353ad0bc6b55435c8376",
-      "translationHash": "72cccc64a0a72aa204c324ff0f00e9d3382e1092bf7af0020c95fea13e898270",
+      "sourceHash": "3d2b547ae53d502cd64aa27e0098184a4cf4ab53ffb825b4f99a7f096656bdfc",
+      "translationHash": "4e4c486ff137b0c7b211c7e3b3173a565f94decf8f797b445b35f6acc1a98322",
       "reviewKind": "ai",
       "scopeIncomplete": true,
-      "summary": "Partial review only: section 1 opening framing and section 5 neuroscience subsection. Corrected the legal-responsibility framing and study overclaims; remaining sections are pending.",
+      "summary": "Partial AI review: sections 1–3 selected passages, section 4 selected PAP claims and Hume summaries in all editions, PAP historical framing in JA/EN/DE/KO/ZH-CN/ZH-TW, detailed classical compatibilism/conditional analysis and Frankfurt/Pereboom passages in JA/EN, and section 5 neuroscience. Other section 4 content and the rest remain unaudited. Section 5 theoretical summaries in all translations were checked and qualified; all 11 shorter editions now include a Dennett summary and SEP references. Other article sections remain unaudited. Section 6 conclusions in all translations were checked and qualified, with SEP/Cambridge references; remaining article sections stay unaudited.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the section 1 opening account of agency/legal punishment and the section 5 Libet, Soon et al., Maoz et al., and Schurger et al. claims across source and 12 translations. Replaced universal legal framing with a scoped philosophical claim and narrowed neuroscience conclusions to the cited task/study limits."
+          "note": "Compared the stated section 3 quantum-to-free-will inference, rollback/cross-world luck examples, Kane self-forming-action account, and Strawson Basic Argument with the Japanese source and current SEP discussions. Removed unsupported certainty and clarified that the arguments are contested; only the named passages are covered. For section 4, compared the PAP claim with the current SEP overview; qualified the Japanese source and full English summary and added a caveat in all 13 editions. Corrected selected categorical PAP/Frankfurt claims and conclusion diagrams in all editions. In JA and EN, also compared the dilemma-defense horns and Pereboom Tax Evasion summary with the SEP account, corrected the necessary-but-not-sufficient moral-reason condition and idle-device actual sequence, and retained the debate caveat. Also revised detailed JA/EN Black/Jones and classical-compatibilism passages; the Hume summaries in all editions distinguish Hume’s argument from a settled general thesis. Also qualified the historical prevalence claim about PAP in six editions using the current SEP account. Section 5 summary claims were checked in this edition against the revised Japanese source and SEP overviews. The summary now treats the Frankfurt mesh, Fischer–Ravizza reasons-responsiveness/ownership, Strawson’s reactive attitudes, and Dennett’s determinism/fatalism distinction as distinct, debated proposals; the mesh alone is not presented as settling responsibility, Strawson is not said to prove psychological impossibility, and Dennett is identified as offering a compatibilist argument. Added links to SEP Compatibilism and Moral Responsibility. Remaining article sections and translation sign-off remain outstanding. Section 6 conclusion checked against SEP entries on free will and moral-responsibility skepticism and Caruso’s Cambridge University Press chapter. This edition distinguishes the Consequence, Luck, and Basic arguments, avoids presenting disputed claims as proof against every conception of freedom, attributes the Public Health–Quarantine Model as a normative proposal, limits the quarantine analogy, and describes compatibilist accounts as disputed proposals. Remaining article content is not covered by this section-specific review."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked Sense of Agency, moral/legal responsibility, W-time, readiness potential (RP), arbitrary versus deliberate choices, prediction above chance, and stochastic accumulator terminology in the reviewed passages."
+          "note": "Qualified local and noncontextual hidden-variable claims; distinguished indeterminism from control, Kane’s indeterminate efforts from a proven neural mechanism, and ultimate moral responsibility from all senses of responsibility. Native-language review remains pending. Section 4 uses PAP/Frankfurt as a debated counterexample rather than a settled refutation; The JA/EN discussion now distinguishes causal sufficiency from a remaining robust alternative and Regulative from Guidance Control. JA/EN now distinguish Hume’s sense of necessity from external compulsion and label the conditional formula as a simplified representative analysis; other section 4 terminology remains unaudited."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Checked the human-brain atom estimate in the Japanese source and the reviewed neural timing values/chance baseline. The article-wide formal derivations and equations have not been reviewed."
+          "note": "Checked the section 3 state superposition normalization and conditional Born-rule probabilities. The 50/50 numbers are now explicitly illustrative rather than a measured neural probability; the remaining equations in the article have not been audited. Checked the section 4 modal contrast, necessary-but-not-sufficient moral-reason condition, and the simplified JA/EN conditional-analysis equivalence; remaining equations and diagrams are unaudited."
         },
         "code": {
-          "status": "not_applicable",
-          "note": "The reviewed passages contain no code or diagram. Code, the Mermaid diagram, and other markup elsewhere in the article remain outside scope."
+          "status": "checked",
+          "note": "Previously checked the section 1 position-map Mermaid source. Sections 2 and 3 have no executable code; the rest of the article’s diagrams/code remain unaudited. The selected section 4 Mermaid conclusion nodes were corrected; diagram structure, remaining nodes, and other diagrams remain unaudited."
         },
         "links": {
           "status": "checked",
-          "note": "Checked the Libet (1985), Soon et al. (2008), Maoz et al. (2019), and Schurger et al. (2012) citations in the reviewed neural passages, plus the Japanese source citation for the estimated human-brain atom count. Other article links remain unreviewed."
+          "note": "Added SEP references for Bell and Kochen–Specker theorem scope, quantum determinism, libertarian theories/luck responses, and criticisms/replies to Strawson. The slice build rendered both philosophical overview links in all 13 editions; other article links remain unaudited. Added SEP references on PAP/Frankfurt in all editions and on Hume/conditional analysis in JA/EN; other links remain unaudited."
         }
       },
       "limitations": [
-        "This is a partial AI review covering only the section 1 opening framing/brain-atom statement and the section 5 neuroscience subsection; the article and translations are not fully reviewed. Translation review records remain scope-incomplete.",
-        "Sections 1–4 beyond the opening paragraph, the non-neuroscience parts of section 5, and section 6 remain unreviewed, including the full argument, equations, Mermaid diagram, code, and remaining links.",
-        "No native-speaker proofreading was performed.",
-        "A Hugo 0.139 minified content-slice build succeeded for all 13 editions, and rendered canonical/source links were checked structurally. Browser visual rendering and publication/post-publication confirmation are pending."
+        "Partial AI-only review. It covers sections 1–3 selected passages, section 4 selected PAP/Frankfurt claims and caveat, and the section 5 neuroscience subsection; it does not cover the rest of the article.",
+        "The quantum-neural scenario remains a hypothetical thought experiment, not an empirical neuroscience claim. AI-drafted translations have not had native-speaker or subject-matter expert sign-off.",
+        "A Hugo 0.139 minified article-slice build generated all 13 editions; all 13 rendered pages included the new SEP references. No full-site build, browser visual/accessibility review, deployment, or post-publication check was completed.",
+        "Section 4 was checked only for selected PAP/Frankfurt/Hume claims in all editions, PAP historical framing in six editions, and detailed classical compatibilism, conditional analysis, dilemma-defense, and Pereboom passages in JA/EN. Other arguments remain unaudited. Translations await native-speaker review."
       ]
     },
     "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.pt.md": {
       "source": "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.ja.md",
       "reviewedAt": "2026-12-17",
       "reviewer": "Codex (AI)",
-      "sourceHash": "46735b8eacd2e33e385213874da20d2fe2f6a5aaafbb353ad0bc6b55435c8376",
-      "translationHash": "656d9045508aa5cbdd185a3dc72d50aab7fc213b1b659b60f93c15eef6555814",
+      "sourceHash": "3d2b547ae53d502cd64aa27e0098184a4cf4ab53ffb825b4f99a7f096656bdfc",
+      "translationHash": "dfcce6cee28fed5c007d64a00e248eec361c8da4e36f33f27b0023b0d857dfa3",
       "reviewKind": "ai",
       "scopeIncomplete": true,
-      "summary": "Partial review only: section 1 opening framing and section 5 neuroscience subsection. Corrected the legal-responsibility framing and study overclaims; remaining sections are pending.",
+      "summary": "Partial AI review: sections 1–3 selected passages, section 4 selected PAP claims and Hume summaries in all editions, PAP historical framing in JA/EN/DE/KO/ZH-CN/ZH-TW, detailed classical compatibilism/conditional analysis and Frankfurt/Pereboom passages in JA/EN, and section 5 neuroscience. Other section 4 content and the rest remain unaudited. Section 5 theoretical summaries in all translations were checked and qualified; all 11 shorter editions now include a Dennett summary and SEP references. Other article sections remain unaudited. Section 6 conclusions in all translations were checked and qualified, with SEP/Cambridge references; remaining article sections stay unaudited.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the section 1 opening account of agency/legal punishment and the section 5 Libet, Soon et al., Maoz et al., and Schurger et al. claims across source and 12 translations. Replaced universal legal framing with a scoped philosophical claim and narrowed neuroscience conclusions to the cited task/study limits."
+          "note": "Compared the stated section 3 quantum-to-free-will inference, rollback/cross-world luck examples, Kane self-forming-action account, and Strawson Basic Argument with the Japanese source and current SEP discussions. Removed unsupported certainty and clarified that the arguments are contested; only the named passages are covered. For section 4, compared the PAP claim with the current SEP overview; qualified the Japanese source and full English summary and added a caveat in all 13 editions. Corrected selected categorical PAP/Frankfurt claims and conclusion diagrams in all editions. In JA and EN, also compared the dilemma-defense horns and Pereboom Tax Evasion summary with the SEP account, corrected the necessary-but-not-sufficient moral-reason condition and idle-device actual sequence, and retained the debate caveat. Also revised detailed JA/EN Black/Jones and classical-compatibilism passages; the Hume summaries in all editions distinguish Hume’s argument from a settled general thesis. Also qualified the historical prevalence claim about PAP in six editions using the current SEP account. Section 5 summary claims were checked in this edition against the revised Japanese source and SEP overviews. The summary now treats the Frankfurt mesh, Fischer–Ravizza reasons-responsiveness/ownership, Strawson’s reactive attitudes, and Dennett’s determinism/fatalism distinction as distinct, debated proposals; the mesh alone is not presented as settling responsibility, Strawson is not said to prove psychological impossibility, and Dennett is identified as offering a compatibilist argument. Added links to SEP Compatibilism and Moral Responsibility. Remaining article sections and translation sign-off remain outstanding. Section 6 conclusion checked against SEP entries on free will and moral-responsibility skepticism and Caruso’s Cambridge University Press chapter. This edition distinguishes the Consequence, Luck, and Basic arguments, avoids presenting disputed claims as proof against every conception of freedom, attributes the Public Health–Quarantine Model as a normative proposal, limits the quarantine analogy, and describes compatibilist accounts as disputed proposals. Remaining article content is not covered by this section-specific review."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked Sense of Agency, moral/legal responsibility, W-time, readiness potential (RP), arbitrary versus deliberate choices, prediction above chance, and stochastic accumulator terminology in the reviewed passages."
+          "note": "Qualified local and noncontextual hidden-variable claims; distinguished indeterminism from control, Kane’s indeterminate efforts from a proven neural mechanism, and ultimate moral responsibility from all senses of responsibility. Native-language review remains pending. Section 4 uses PAP/Frankfurt as a debated counterexample rather than a settled refutation; The JA/EN discussion now distinguishes causal sufficiency from a remaining robust alternative and Regulative from Guidance Control. JA/EN now distinguish Hume’s sense of necessity from external compulsion and label the conditional formula as a simplified representative analysis; other section 4 terminology remains unaudited."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Checked the human-brain atom estimate in the Japanese source and the reviewed neural timing values/chance baseline. The article-wide formal derivations and equations have not been reviewed."
+          "note": "Checked the section 3 state superposition normalization and conditional Born-rule probabilities. The 50/50 numbers are now explicitly illustrative rather than a measured neural probability; the remaining equations in the article have not been audited. Checked the section 4 modal contrast, necessary-but-not-sufficient moral-reason condition, and the simplified JA/EN conditional-analysis equivalence; remaining equations and diagrams are unaudited."
         },
         "code": {
-          "status": "not_applicable",
-          "note": "The reviewed passages contain no code or diagram. Code, the Mermaid diagram, and other markup elsewhere in the article remain outside scope."
+          "status": "checked",
+          "note": "Previously checked the section 1 position-map Mermaid source. Sections 2 and 3 have no executable code; the rest of the article’s diagrams/code remain unaudited. The selected section 4 Mermaid conclusion nodes were corrected; diagram structure, remaining nodes, and other diagrams remain unaudited."
         },
         "links": {
           "status": "checked",
-          "note": "Checked the Libet (1985), Soon et al. (2008), Maoz et al. (2019), and Schurger et al. (2012) citations in the reviewed neural passages, plus the Japanese source citation for the estimated human-brain atom count. Other article links remain unreviewed."
+          "note": "Added SEP references for Bell and Kochen–Specker theorem scope, quantum determinism, libertarian theories/luck responses, and criticisms/replies to Strawson. The slice build rendered both philosophical overview links in all 13 editions; other article links remain unaudited. Added SEP references on PAP/Frankfurt in all editions and on Hume/conditional analysis in JA/EN; other links remain unaudited."
         }
       },
       "limitations": [
-        "This is a partial AI review covering only the section 1 opening framing/brain-atom statement and the section 5 neuroscience subsection; the article and translations are not fully reviewed. Translation review records remain scope-incomplete.",
-        "Sections 1–4 beyond the opening paragraph, the non-neuroscience parts of section 5, and section 6 remain unreviewed, including the full argument, equations, Mermaid diagram, code, and remaining links.",
-        "No native-speaker proofreading was performed.",
-        "A Hugo 0.139 minified content-slice build succeeded for all 13 editions, and rendered canonical/source links were checked structurally. Browser visual rendering and publication/post-publication confirmation are pending."
+        "Partial AI-only review. It covers sections 1–3 selected passages, section 4 selected PAP/Frankfurt claims and caveat, and the section 5 neuroscience subsection; it does not cover the rest of the article.",
+        "The quantum-neural scenario remains a hypothetical thought experiment, not an empirical neuroscience claim. AI-drafted translations have not had native-speaker or subject-matter expert sign-off.",
+        "A Hugo 0.139 minified article-slice build generated all 13 editions; all 13 rendered pages included the new SEP references. No full-site build, browser visual/accessibility review, deployment, or post-publication check was completed.",
+        "Section 4 was checked only for selected PAP/Frankfurt/Hume claims in all editions, PAP historical framing in six editions, and detailed classical compatibilism, conditional analysis, dilemma-defense, and Pereboom passages in JA/EN. Other arguments remain unaudited. Translations await native-speaker review."
       ]
     },
     "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.ru.md": {
       "source": "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.ja.md",
       "reviewedAt": "2026-12-17",
       "reviewer": "Codex (AI)",
-      "sourceHash": "46735b8eacd2e33e385213874da20d2fe2f6a5aaafbb353ad0bc6b55435c8376",
-      "translationHash": "88fc222d8f790b5363dcf8043c6f8bbc853005ceb543ee1855120316eb77f9a3",
+      "sourceHash": "3d2b547ae53d502cd64aa27e0098184a4cf4ab53ffb825b4f99a7f096656bdfc",
+      "translationHash": "3ebab1f180faf639a4eafcafa1220cd9b41a05f771d26c91ad45bd90b21a0d88",
       "reviewKind": "ai",
       "scopeIncomplete": true,
-      "summary": "Partial review only: section 1 opening framing and section 5 neuroscience subsection. Corrected the legal-responsibility framing and study overclaims; remaining sections are pending.",
+      "summary": "Partial AI review: sections 1–3 selected passages, section 4 selected PAP claims and Hume summaries in all editions, PAP historical framing in JA/EN/DE/KO/ZH-CN/ZH-TW, detailed classical compatibilism/conditional analysis and Frankfurt/Pereboom passages in JA/EN, and section 5 neuroscience. Other section 4 content and the rest remain unaudited. Section 5 theoretical summaries in all translations were checked and qualified; all 11 shorter editions now include a Dennett summary and SEP references. Other article sections remain unaudited. Section 6 conclusions in all translations were checked and qualified, with SEP/Cambridge references; remaining article sections stay unaudited.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the section 1 opening account of agency/legal punishment and the section 5 Libet, Soon et al., Maoz et al., and Schurger et al. claims across source and 12 translations. Replaced universal legal framing with a scoped philosophical claim and narrowed neuroscience conclusions to the cited task/study limits."
+          "note": "Compared the stated section 3 quantum-to-free-will inference, rollback/cross-world luck examples, Kane self-forming-action account, and Strawson Basic Argument with the Japanese source and current SEP discussions. Removed unsupported certainty and clarified that the arguments are contested; only the named passages are covered. For section 4, compared the PAP claim with the current SEP overview; qualified the Japanese source and full English summary and added a caveat in all 13 editions. Corrected selected categorical PAP/Frankfurt claims and conclusion diagrams in all editions. In JA and EN, also compared the dilemma-defense horns and Pereboom Tax Evasion summary with the SEP account, corrected the necessary-but-not-sufficient moral-reason condition and idle-device actual sequence, and retained the debate caveat. Also revised detailed JA/EN Black/Jones and classical-compatibilism passages; the Hume summaries in all editions distinguish Hume’s argument from a settled general thesis. Also qualified the historical prevalence claim about PAP in six editions using the current SEP account. Section 5 summary claims were checked in this edition against the revised Japanese source and SEP overviews. The summary now treats the Frankfurt mesh, Fischer–Ravizza reasons-responsiveness/ownership, Strawson’s reactive attitudes, and Dennett’s determinism/fatalism distinction as distinct, debated proposals; the mesh alone is not presented as settling responsibility, Strawson is not said to prove psychological impossibility, and Dennett is identified as offering a compatibilist argument. Added links to SEP Compatibilism and Moral Responsibility. Remaining article sections and translation sign-off remain outstanding. Section 6 conclusion checked against SEP entries on free will and moral-responsibility skepticism and Caruso’s Cambridge University Press chapter. This edition distinguishes the Consequence, Luck, and Basic arguments, avoids presenting disputed claims as proof against every conception of freedom, attributes the Public Health–Quarantine Model as a normative proposal, limits the quarantine analogy, and describes compatibilist accounts as disputed proposals. Remaining article content is not covered by this section-specific review."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked Sense of Agency, moral/legal responsibility, W-time, readiness potential (RP), arbitrary versus deliberate choices, prediction above chance, and stochastic accumulator terminology in the reviewed passages."
+          "note": "Qualified local and noncontextual hidden-variable claims; distinguished indeterminism from control, Kane’s indeterminate efforts from a proven neural mechanism, and ultimate moral responsibility from all senses of responsibility. Native-language review remains pending. Section 4 uses PAP/Frankfurt as a debated counterexample rather than a settled refutation; The JA/EN discussion now distinguishes causal sufficiency from a remaining robust alternative and Regulative from Guidance Control. JA/EN now distinguish Hume’s sense of necessity from external compulsion and label the conditional formula as a simplified representative analysis; other section 4 terminology remains unaudited."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Checked the human-brain atom estimate in the Japanese source and the reviewed neural timing values/chance baseline. The article-wide formal derivations and equations have not been reviewed."
+          "note": "Checked the section 3 state superposition normalization and conditional Born-rule probabilities. The 50/50 numbers are now explicitly illustrative rather than a measured neural probability; the remaining equations in the article have not been audited. Checked the section 4 modal contrast, necessary-but-not-sufficient moral-reason condition, and the simplified JA/EN conditional-analysis equivalence; remaining equations and diagrams are unaudited."
         },
         "code": {
-          "status": "not_applicable",
-          "note": "The reviewed passages contain no code or diagram. Code, the Mermaid diagram, and other markup elsewhere in the article remain outside scope."
+          "status": "checked",
+          "note": "Previously checked the section 1 position-map Mermaid source. Sections 2 and 3 have no executable code; the rest of the article’s diagrams/code remain unaudited. The selected section 4 Mermaid conclusion nodes were corrected; diagram structure, remaining nodes, and other diagrams remain unaudited."
         },
         "links": {
           "status": "checked",
-          "note": "Checked the Libet (1985), Soon et al. (2008), Maoz et al. (2019), and Schurger et al. (2012) citations in the reviewed neural passages, plus the Japanese source citation for the estimated human-brain atom count. Other article links remain unreviewed."
+          "note": "Added SEP references for Bell and Kochen–Specker theorem scope, quantum determinism, libertarian theories/luck responses, and criticisms/replies to Strawson. The slice build rendered both philosophical overview links in all 13 editions; other article links remain unaudited. Added SEP references on PAP/Frankfurt in all editions and on Hume/conditional analysis in JA/EN; other links remain unaudited."
         }
       },
       "limitations": [
-        "This is a partial AI review covering only the section 1 opening framing/brain-atom statement and the section 5 neuroscience subsection; the article and translations are not fully reviewed. Translation review records remain scope-incomplete.",
-        "Sections 1–4 beyond the opening paragraph, the non-neuroscience parts of section 5, and section 6 remain unreviewed, including the full argument, equations, Mermaid diagram, code, and remaining links.",
-        "No native-speaker proofreading was performed.",
-        "A Hugo 0.139 minified content-slice build succeeded for all 13 editions, and rendered canonical/source links were checked structurally. Browser visual rendering and publication/post-publication confirmation are pending."
+        "Partial AI-only review. It covers sections 1–3 selected passages, section 4 selected PAP/Frankfurt claims and caveat, and the section 5 neuroscience subsection; it does not cover the rest of the article.",
+        "The quantum-neural scenario remains a hypothetical thought experiment, not an empirical neuroscience claim. AI-drafted translations have not had native-speaker or subject-matter expert sign-off.",
+        "A Hugo 0.139 minified article-slice build generated all 13 editions; all 13 rendered pages included the new SEP references. No full-site build, browser visual/accessibility review, deployment, or post-publication check was completed.",
+        "Section 4 was checked only for selected PAP/Frankfurt/Hume claims in all editions, PAP historical framing in six editions, and detailed classical compatibilism, conditional analysis, dilemma-defense, and Pereboom passages in JA/EN. Other arguments remain unaudited. Translations await native-speaker review."
       ]
     },
     "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.zh-cn.md": {
       "source": "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.ja.md",
       "reviewedAt": "2026-12-17",
       "reviewer": "Codex (AI)",
-      "sourceHash": "46735b8eacd2e33e385213874da20d2fe2f6a5aaafbb353ad0bc6b55435c8376",
-      "translationHash": "7c925fb382e4beb3cabb7097e3e2299ed30cfa61844614b4a683fe3f2703dd5e",
+      "sourceHash": "3d2b547ae53d502cd64aa27e0098184a4cf4ab53ffb825b4f99a7f096656bdfc",
+      "translationHash": "b11a1f8a7c6a4d89019b94947076e3cf50c2e737286ff438eaa5ccbb4a6516eb",
       "reviewKind": "ai",
       "scopeIncomplete": true,
-      "summary": "Partial review only: section 1 opening framing and section 5 neuroscience subsection. Corrected the legal-responsibility framing and study overclaims; remaining sections are pending.",
+      "summary": "Partial AI review: sections 1–3 selected passages, section 4 selected PAP claims and Hume summaries in all editions, PAP historical framing in JA/EN/DE/KO/ZH-CN/ZH-TW, detailed classical compatibilism/conditional analysis and Frankfurt/Pereboom passages in JA/EN, and section 5 neuroscience. Other section 4 content and the rest remain unaudited. Section 5 theoretical summaries in all translations were checked and qualified; all 11 shorter editions now include a Dennett summary and SEP references. Other article sections remain unaudited. Section 6 conclusions in all translations were checked and qualified, with SEP/Cambridge references; remaining article sections stay unaudited.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the section 1 opening account of agency/legal punishment and the section 5 Libet, Soon et al., Maoz et al., and Schurger et al. claims across source and 12 translations. Replaced universal legal framing with a scoped philosophical claim and narrowed neuroscience conclusions to the cited task/study limits."
+          "note": "Compared the stated section 3 quantum-to-free-will inference, rollback/cross-world luck examples, Kane self-forming-action account, and Strawson Basic Argument with the Japanese source and current SEP discussions. Removed unsupported certainty and clarified that the arguments are contested; only the named passages are covered. For section 4, compared the PAP claim with the current SEP overview; qualified the Japanese source and full English summary and added a caveat in all 13 editions. Corrected selected categorical PAP/Frankfurt claims and conclusion diagrams in all editions. In JA and EN, also compared the dilemma-defense horns and Pereboom Tax Evasion summary with the SEP account, corrected the necessary-but-not-sufficient moral-reason condition and idle-device actual sequence, and retained the debate caveat. Also revised detailed JA/EN Black/Jones and classical-compatibilism passages; the Hume summaries in all editions distinguish Hume’s argument from a settled general thesis. Also qualified the historical prevalence claim about PAP in six editions using the current SEP account. Section 5 summary claims were checked in this edition against the revised Japanese source and SEP overviews. The summary now treats the Frankfurt mesh, Fischer–Ravizza reasons-responsiveness/ownership, Strawson’s reactive attitudes, and Dennett’s determinism/fatalism distinction as distinct, debated proposals; the mesh alone is not presented as settling responsibility, Strawson is not said to prove psychological impossibility, and Dennett is identified as offering a compatibilist argument. Added links to SEP Compatibilism and Moral Responsibility. Remaining article sections and translation sign-off remain outstanding. Section 6 conclusion checked against SEP entries on free will and moral-responsibility skepticism and Caruso’s Cambridge University Press chapter. This edition distinguishes the Consequence, Luck, and Basic arguments, avoids presenting disputed claims as proof against every conception of freedom, attributes the Public Health–Quarantine Model as a normative proposal, limits the quarantine analogy, and describes compatibilist accounts as disputed proposals. Remaining article content is not covered by this section-specific review."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked Sense of Agency, moral/legal responsibility, W-time, readiness potential (RP), arbitrary versus deliberate choices, prediction above chance, and stochastic accumulator terminology in the reviewed passages."
+          "note": "Qualified local and noncontextual hidden-variable claims; distinguished indeterminism from control, Kane’s indeterminate efforts from a proven neural mechanism, and ultimate moral responsibility from all senses of responsibility. Native-language review remains pending. Section 4 uses PAP/Frankfurt as a debated counterexample rather than a settled refutation; The JA/EN discussion now distinguishes causal sufficiency from a remaining robust alternative and Regulative from Guidance Control. JA/EN now distinguish Hume’s sense of necessity from external compulsion and label the conditional formula as a simplified representative analysis; other section 4 terminology remains unaudited."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Checked the human-brain atom estimate in the Japanese source and the reviewed neural timing values/chance baseline. The article-wide formal derivations and equations have not been reviewed."
+          "note": "Checked the section 3 state superposition normalization and conditional Born-rule probabilities. The 50/50 numbers are now explicitly illustrative rather than a measured neural probability; the remaining equations in the article have not been audited. Checked the section 4 modal contrast, necessary-but-not-sufficient moral-reason condition, and the simplified JA/EN conditional-analysis equivalence; remaining equations and diagrams are unaudited."
         },
         "code": {
-          "status": "not_applicable",
-          "note": "The reviewed passages contain no code or diagram. Code, the Mermaid diagram, and other markup elsewhere in the article remain outside scope."
+          "status": "checked",
+          "note": "Previously checked the section 1 position-map Mermaid source. Sections 2 and 3 have no executable code; the rest of the article’s diagrams/code remain unaudited. The selected section 4 Mermaid conclusion nodes were corrected; diagram structure, remaining nodes, and other diagrams remain unaudited."
         },
         "links": {
           "status": "checked",
-          "note": "Checked the Libet (1985), Soon et al. (2008), Maoz et al. (2019), and Schurger et al. (2012) citations in the reviewed neural passages, plus the Japanese source citation for the estimated human-brain atom count. Other article links remain unreviewed."
+          "note": "Added SEP references for Bell and Kochen–Specker theorem scope, quantum determinism, libertarian theories/luck responses, and criticisms/replies to Strawson. The slice build rendered both philosophical overview links in all 13 editions; other article links remain unaudited. Added SEP references on PAP/Frankfurt in all editions and on Hume/conditional analysis in JA/EN; other links remain unaudited."
         }
       },
       "limitations": [
-        "This is a partial AI review covering only the section 1 opening framing/brain-atom statement and the section 5 neuroscience subsection; the article and translations are not fully reviewed. Translation review records remain scope-incomplete.",
-        "Sections 1–4 beyond the opening paragraph, the non-neuroscience parts of section 5, and section 6 remain unreviewed, including the full argument, equations, Mermaid diagram, code, and remaining links.",
-        "No native-speaker proofreading was performed.",
-        "A Hugo 0.139 minified content-slice build succeeded for all 13 editions, and rendered canonical/source links were checked structurally. Browser visual rendering and publication/post-publication confirmation are pending."
+        "Partial AI-only review. It covers sections 1–3 selected passages, section 4 selected PAP/Frankfurt claims and caveat, and the section 5 neuroscience subsection; it does not cover the rest of the article.",
+        "The quantum-neural scenario remains a hypothetical thought experiment, not an empirical neuroscience claim. AI-drafted translations have not had native-speaker or subject-matter expert sign-off.",
+        "A Hugo 0.139 minified article-slice build generated all 13 editions; all 13 rendered pages included the new SEP references. No full-site build, browser visual/accessibility review, deployment, or post-publication check was completed.",
+        "Section 4 was checked only for selected PAP/Frankfurt/Hume claims in all editions, PAP historical framing in six editions, and detailed classical compatibilism, conditional analysis, dilemma-defense, and Pereboom passages in JA/EN. Other arguments remain unaudited. Translations await native-speaker review."
       ]
     },
     "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.zh-tw.md": {
       "source": "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.ja.md",
       "reviewedAt": "2026-12-17",
       "reviewer": "Codex (AI)",
-      "sourceHash": "46735b8eacd2e33e385213874da20d2fe2f6a5aaafbb353ad0bc6b55435c8376",
-      "translationHash": "e01dde693de355ff2383240dd91b7eda5f6b2fd8d73deb4bcf6b1cf7da09d447",
+      "sourceHash": "3d2b547ae53d502cd64aa27e0098184a4cf4ab53ffb825b4f99a7f096656bdfc",
+      "translationHash": "c91efabbbbde499ca834b44e1af44b0784c1aa9076d433929dfb4ad065d4f18f",
       "reviewKind": "ai",
       "scopeIncomplete": true,
-      "summary": "Partial review only: section 1 opening framing and section 5 neuroscience subsection. Corrected the legal-responsibility framing and study overclaims; remaining sections are pending.",
+      "summary": "Partial AI review: sections 1–3 selected passages, section 4 selected PAP claims and Hume summaries in all editions, PAP historical framing in JA/EN/DE/KO/ZH-CN/ZH-TW, detailed classical compatibilism/conditional analysis and Frankfurt/Pereboom passages in JA/EN, and section 5 neuroscience. Other section 4 content and the rest remain unaudited. Section 5 theoretical summaries in all translations were checked and qualified; all 11 shorter editions now include a Dennett summary and SEP references. Other article sections remain unaudited. Section 6 conclusions in all translations were checked and qualified, with SEP/Cambridge references; remaining article sections stay unaudited.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the section 1 opening account of agency/legal punishment and the section 5 Libet, Soon et al., Maoz et al., and Schurger et al. claims across source and 12 translations. Replaced universal legal framing with a scoped philosophical claim and narrowed neuroscience conclusions to the cited task/study limits."
+          "note": "Compared the stated section 3 quantum-to-free-will inference, rollback/cross-world luck examples, Kane self-forming-action account, and Strawson Basic Argument with the Japanese source and current SEP discussions. Removed unsupported certainty and clarified that the arguments are contested; only the named passages are covered. For section 4, compared the PAP claim with the current SEP overview; qualified the Japanese source and full English summary and added a caveat in all 13 editions. Corrected selected categorical PAP/Frankfurt claims and conclusion diagrams in all editions. In JA and EN, also compared the dilemma-defense horns and Pereboom Tax Evasion summary with the SEP account, corrected the necessary-but-not-sufficient moral-reason condition and idle-device actual sequence, and retained the debate caveat. Also revised detailed JA/EN Black/Jones and classical-compatibilism passages; the Hume summaries in all editions distinguish Hume’s argument from a settled general thesis. Also qualified the historical prevalence claim about PAP in six editions using the current SEP account. Section 5 summary claims were checked in this edition against the revised Japanese source and SEP overviews. The summary now treats the Frankfurt mesh, Fischer–Ravizza reasons-responsiveness/ownership, Strawson’s reactive attitudes, and Dennett’s determinism/fatalism distinction as distinct, debated proposals; the mesh alone is not presented as settling responsibility, Strawson is not said to prove psychological impossibility, and Dennett is identified as offering a compatibilist argument. Added links to SEP Compatibilism and Moral Responsibility. Remaining article sections and translation sign-off remain outstanding. Section 6 conclusion checked against SEP entries on free will and moral-responsibility skepticism and Caruso’s Cambridge University Press chapter. This edition distinguishes the Consequence, Luck, and Basic arguments, avoids presenting disputed claims as proof against every conception of freedom, attributes the Public Health–Quarantine Model as a normative proposal, limits the quarantine analogy, and describes compatibilist accounts as disputed proposals. Remaining article content is not covered by this section-specific review."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked Sense of Agency, moral/legal responsibility, W-time, readiness potential (RP), arbitrary versus deliberate choices, prediction above chance, and stochastic accumulator terminology in the reviewed passages."
+          "note": "Qualified local and noncontextual hidden-variable claims; distinguished indeterminism from control, Kane’s indeterminate efforts from a proven neural mechanism, and ultimate moral responsibility from all senses of responsibility. Native-language review remains pending. Section 4 uses PAP/Frankfurt as a debated counterexample rather than a settled refutation; The JA/EN discussion now distinguishes causal sufficiency from a remaining robust alternative and Regulative from Guidance Control. JA/EN now distinguish Hume’s sense of necessity from external compulsion and label the conditional formula as a simplified representative analysis; other section 4 terminology remains unaudited."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Checked the human-brain atom estimate in the Japanese source and the reviewed neural timing values/chance baseline. The article-wide formal derivations and equations have not been reviewed."
+          "note": "Checked the section 3 state superposition normalization and conditional Born-rule probabilities. The 50/50 numbers are now explicitly illustrative rather than a measured neural probability; the remaining equations in the article have not been audited. Checked the section 4 modal contrast, necessary-but-not-sufficient moral-reason condition, and the simplified JA/EN conditional-analysis equivalence; remaining equations and diagrams are unaudited."
         },
         "code": {
-          "status": "not_applicable",
-          "note": "The reviewed passages contain no code or diagram. Code, the Mermaid diagram, and other markup elsewhere in the article remain outside scope."
+          "status": "checked",
+          "note": "Previously checked the section 1 position-map Mermaid source. Sections 2 and 3 have no executable code; the rest of the article’s diagrams/code remain unaudited. The selected section 4 Mermaid conclusion nodes were corrected; diagram structure, remaining nodes, and other diagrams remain unaudited."
         },
         "links": {
           "status": "checked",
-          "note": "Checked the Libet (1985), Soon et al. (2008), Maoz et al. (2019), and Schurger et al. (2012) citations in the reviewed neural passages, plus the Japanese source citation for the estimated human-brain atom count. Other article links remain unreviewed."
+          "note": "Added SEP references for Bell and Kochen–Specker theorem scope, quantum determinism, libertarian theories/luck responses, and criticisms/replies to Strawson. The slice build rendered both philosophical overview links in all 13 editions; other article links remain unaudited. Added SEP references on PAP/Frankfurt in all editions and on Hume/conditional analysis in JA/EN; other links remain unaudited."
         }
       },
       "limitations": [
-        "This is a partial AI review covering only the section 1 opening framing/brain-atom statement and the section 5 neuroscience subsection; the article and translations are not fully reviewed. Translation review records remain scope-incomplete.",
-        "Sections 1–4 beyond the opening paragraph, the non-neuroscience parts of section 5, and section 6 remain unreviewed, including the full argument, equations, Mermaid diagram, code, and remaining links.",
-        "No native-speaker proofreading was performed.",
-        "A Hugo 0.139 minified content-slice build succeeded for all 13 editions, and rendered canonical/source links were checked structurally. Browser visual rendering and publication/post-publication confirmation are pending."
+        "Partial AI-only review. It covers sections 1–3 selected passages, section 4 selected PAP/Frankfurt claims and caveat, and the section 5 neuroscience subsection; it does not cover the rest of the article.",
+        "The quantum-neural scenario remains a hypothetical thought experiment, not an empirical neuroscience claim. AI-drafted translations have not had native-speaker or subject-matter expert sign-off.",
+        "A Hugo 0.139 minified article-slice build generated all 13 editions; all 13 rendered pages included the new SEP references. No full-site build, browser visual/accessibility review, deployment, or post-publication check was completed.",
+        "Section 4 was checked only for selected PAP/Frankfurt/Hume claims in all editions, PAP historical framing in six editions, and detailed classical compatibilism, conditional analysis, dilemma-defense, and Pereboom passages in JA/EN. Other arguments remain unaudited. Translations await native-speaker review."
       ]
     }
   },
   "remaining": [
-    "Review the rest of sections 1–4, the non-neuroscience parts of section 5, and section 6 in the source and all translations.",
-    "Compare all remaining mathematical derivations, terminology, code/diagrams, and links throughout each edition.",
-    "Native-speaker language review.",
+    "Review the detailed Black/Jones setup and actual-sequence passage against the revised source in the other 11 translations; do not count these detailed passages as reviewed until checked.",
+    "Review all other source/translation text in sections 1–4, the non-neuroscience parts of section 5, and section 6.",
+    "Audit all remaining formal equations, terminology, code/diagrams, and links in every edition.",
+    "Native-speaker review.",
     "Browser visual review, publication, and post-publication confirmation."
+  ],
+  "references": [
+    "https://plato.stanford.edu/entries/bell-theorem/",
+    "https://plato.stanford.edu/entries/kochen-specker/",
+    "https://plato.stanford.edu/entries/determinism-causal/",
+    "https://plato.stanford.edu/entries/freewill/",
+    "https://plato.stanford.edu/entries/incompatibilism-theories/",
+    "https://plato.stanford.edu/entries/skepticism-moral-responsibility/",
+    "https://plato.stanford.edu/entries/incompatibilism-arguments/",
+    "https://plato.stanford.edu/entries/alternative-possibilities/",
+    "https://plato.stanford.edu/entries/alternative-possibilities/",
+    "https://plato.stanford.edu/entries/hume-freewill/",
+    "https://plato.stanford.edu/entries/compatibilism/"
   ]
 }

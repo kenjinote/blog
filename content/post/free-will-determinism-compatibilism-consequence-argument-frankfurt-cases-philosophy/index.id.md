@@ -32,7 +32,7 @@ $$\Box \bigl( (P_0 \land L) \to P \bigr)$$
 
 di mana $\Box$ melambangkan keniscayaan metafisik (*«benar di semua dunia yang mungkin»*). Di setiap dunia yang mungkin yang memiliki masa lalu $P_0$ dan hukum alam $L$ yang sama persis dengan dunia aktual, tindakan $P$ yang sama pasti terjadi.
 
-### Taksonomi $2 \times 2$ Perdebatan Kehendak Bebas
+### Posisi Utama dalam Perdebatan Kehendak Bebas
 
 ```mermaid
 flowchart TD
@@ -41,7 +41,7 @@ flowchart TD
     Q1 -->|"Ya (Kompatibilisme)"| COMP["Determinisme Lunak / Kompatibilisme<br/>Hobbes, Hume, Frankfurt, Strawson, Fischer, Dennett"]
 
     Q2 -->|"Ya, Kehendak Bebas Ada & Determinisme Salah"| LIB["Libertarianisme Metafisik<br/>Chisholm, Kane, O'Connor"]
-    Q2 -->|"Tidak, Kehendak Bebas & Tanggung Jawab Ultimat Mustahil"| HARD["Determinisme Keras / Inkompatibilisme Keras<br/>Spinoza, Pereboom, Galen Strawson"]
+    Q2 -->|"Tidak, Kehendak Bebas & Tanggung Jawab Ultimat Mustahil"| HARD["Inkompatibilisme keras (jika determinisme benar: determinisme keras)<br/>Spinoza, Pereboom, Galen Strawson"]
 
     LIB --> LIB1["Libertarianisme Kausal-Peristiwa<br/>(Robert Kane: Self-Forming Actions / SFA)"]
     LIB --> LIB2["Libertarianisme Kausal-Agen<br/>(Chisholm & O'Connor: Kausalitas Substansi oleh Diri)"]
@@ -53,10 +53,13 @@ flowchart TD
 
 | Posisi Filosofis | Kompatibel dengan Determinisme? | Apakah Kehendak Bebas Ada? | Apakah Tanggung Jawab Moral Ultimat Ada? | Syarat Inti Kebebasan | Tokoh Utama |
 | :--- | :---: | :---: | :---: | :--- | :--- |
-| <strong>Inkompatibilisme Keras</strong><br/>(Hard Incompatibilism) | Tidak | Tidak | Tidak (Hukuman retributif tidak dapat dibenarkan) | Penyebab diri sendiri (*Causa Sui*), mustahil secara logis | Baruch Spinoza, Derk Pereboom, Galen Strawson |
+| <strong>Skeptisisme inkompatibilis atas kehendak bebas</strong><br/>(Hard Incompatibilism) | Tidak | Tidak | Tidak (Hukuman retributif tidak dapat dibenarkan) | Menolak anggapan bahwa indeterminisme saja menyediakan kendali yang diperlukan bagi kehendak bebas atau tanggung jawab ultim; kausalitas-diri adalah salah satu argumen, bukan definisinya. | Baruch Spinoza, Derk Pereboom, Galen Strawson |
 | <strong>Libertarianisme</strong><br/>(Libertarianism) | Tidak | Ya | Ya | Kemampuan indeterministik untuk bertindak lain & sumber ultimat | Roderick Chisholm, Robert Kane, Timothy O'Connor |
 | <strong>Kompatibilisme Klasik</strong><br/>(Classical Compatibilism) | Ya | Ya | Ya | Tidak adanya paksaan fisik eksternal; bertindak sesuai keinginan sendiri | Thomas Hobbes, John Locke, David Hume |
 | <strong>Kompatibilisme Kontemporer / Semikompatibilisme</strong> | Ya | Ya | Ya (Bergantung pada *urutan kausal aktual*) | Keselarasan keinginan orde ke-1 dan volisi orde ke-2 (Frankfurt); responsivitas-alasan (Fischer) | Harry Frankfurt, P.F. Strawson, John Martin Fischer, Daniel Dennett |
+
+Determinisme keras dan inkompatibilisme keras perlu dibedakan. Determinis keras menerima bahwa determinisme benar dan tidak cocok dengan kehendak bebas; inkompatibilis keras menolak kehendak bebas yang relevan atau tanggung jawab ultim baik determinisme benar maupun salah. Keduanya berkaitan dan dapat bertumpang tindih, tetapi bukan sinonim. (Lihat entri Stanford Encyclopedia tentang [Argumen bagi Inkompatibilisme](https://plato.stanford.edu/entries/incompatibilism-arguments/) dan [Kompatibilisme](https://plato.stanford.edu/entries/compatibilism/).)
+
 
 ---
 
@@ -93,6 +96,8 @@ $$\begin{aligned}
 1. <strong>David Lewis (*«Are We Free to Break the Laws?»*, 1981)</strong>: Lewis membedakan kemampuan dalam <strong>arti kuat</strong> (menyebabkan pelanggaran hukum fisika melalui tindakan sendiri, yang mustahil: $\mathcal{N}_{\text{strong}} L$) dan kemampuan dalam <strong>arti lemah kontrafaktual</strong>: *seandainya* saya memilih untuk tidak mengangkat tangan ($\neg P$), di dunia yang mungkin yang paling dekat dengan dunia aktual akan terjadi <strong>mukjizat divergensi lokal</strong> kecil di sinapsis otak saya sesaat sebelum keputusan tersebut, sehingga $L$ menjadi salah di dunia kontrafaktual itu ($\neg \mathcal{N}_{\text{weak}} L$).
 2. <strong>McKay dan Johnson (1996) melawan Aturan $\beta$</strong>: Aturan $\alpha$ dan $\beta$ secara logis mengimplikasikan <strong>Aglomerasi</strong> ($\mathcal{N} p, \mathcal{N} q \vdash \mathcal{N}(p \land q)$). Namun jika Anda secara bebas memilih untuk *tidak* melempar koin yang adil, baik $\mathcal{N} p$ (*«Koin tidak mendarat di sisi angka»*) maupun $\mathcal{N} q$ (*«Koin tidak mendarat di sisi gambar»*) adalah benar (karena bahkan jika dilempar pun Anda tidak bisa menjamin hasilnya), tetapi $\mathcal{N}(p \land q)$ (*«Koin tidak mendarat di angka maupun gambar»*) adalah <strong>salah</strong>, karena Anda cukup melempar koin untuk menjamin salah satu sisi muncul!
 
+
+**Posisi perdebatan:** Dalam pemaparan standar, Aturan $\alpha$ biasanya dianggap masuk akal, meskipun juga pernah dipersoalkan. Aturan $\beta$ adalah langkah utama yang diperdebatkan. Kontra-contoh McKay dan Johnson menantang gabungan operator $\mathcal{N}$ asli dengan Aturan $\beta$; contoh itu tidak membantah semua versi Argumen Konsekuensi. Van Inwagen mengusulkan perbaikan dengan $\mathcal{N}^*$, sedangkan Finch dan Warfield menawarkan aturan berbeda, $\beta_2$. Lihat [ikhtisar Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/incompatibilism-arguments/) untuk pembahasan dan tanggapannya.
 ---
 
 ## 3. Apakah Indeterminisme Kuantum Menyelamatkan Kehendak Bebas? Argumen Keberuntungan dan Argumen Dasar Strawson
@@ -105,7 +110,7 @@ Jika keputusan moral Anda antara melaporkan korupsi ($A$) atau menerima suap ($B
 
 ### Model Libertarian dan Argumen Dasar Galen Strawson (1994)
 
-Kaum libertarian merespons melalui <strong>Tindakan Pembentuk-Diri (Self-Forming Actions, SFA)</strong> dari <strong>Robert Kane (1996)</strong> (dalam konflik batin yang hebat, agen melakukan upaya kehendak ganda menuju kedua opsi dalam jaringan saraf kaotik sehingga mendukung hasil mana pun yang menang) atau melalui <strong>Kausalitas Agen (Agent-Causation)</strong> dari <strong>Roderick Chisholm</strong> dan <strong>Timothy O'Connor</strong> ($S \xrightarrow{\text{agent-causes}} A$).
+Salah satu jawaban libertarian adalah <strong>Self-Forming Actions (SFA)</strong> Robert Kane: dalam konflik tertentu, usaha kehendak yang indeterminat ikut berperan dalam pilihan tanpa menentukannya. Pada 2024, Kane merevisi jawaban lamanya tentang dua usaha simultan menjadi usaha-usaha yang berlangsung bergantian seiring deliberasi. Apakah revisi ini menjawab keberatan tentang keberuntungan masih diperdebatkan ([SEP](https://plato.stanford.edu/entries/incompatibilism-theories/)). Jawaban lain mengajukan <strong>Kausalitas Agen</strong> Chisholm dan O’Connor ($S \xrightarrow{\text{agent-causes}} A$).
 
 Namun, <strong>Galen Strawson</strong> membuktikan pada tahun 1994 melalui <strong>Argumen Dasar (The Basic Argument)</strong> bahwa tanggung jawab moral ultimat <strong>mustahil secara logis</strong>, baik alam semesta bersifat deterministik maupun indeterministik:
 1. Ketika Anda melakukan tindakan $A$, Anda melakukannya karena kondisi mental dan karakter Anda saat itu ($M_1$).
@@ -114,13 +119,15 @@ Namun, <strong>Galen Strawson</strong> membuktikan pada tahun 1994 melalui <stro
 
 ---
 
+
+**Cakupan bagian ini:** Contoh kuantum-neural bersifat hipotetis, bukan penjelasan yang telah terbukti tentang bagaimana pilihan terjadi di otak. Argumen keberuntungan mengajukan tantangan penting mengenai kendali dalam pilihan yang tidak ditentukan, tetapi kesimpulannya diperdebatkan dan ada jawaban libertarian. Argumen Dasar Strawson menyasar tanggung jawab moral “ultimate”, bukan semua pengertian tanggung jawab. Lihat [pembahasan SEP tentang kehendak bebas dan keberuntungan](https://plato.stanford.edu/entries/freewill/) serta [kritik dan jawaban atas Strawson](https://plato.stanford.edu/entries/skepticism-moral-responsibility/).
 ## 4. Revolusi Kompatibilis: Dari Hume hingga Kasus Harry Frankfurt
 
-Bagi <strong>Thomas Hobbes</strong> dan <strong>David Hume</strong> (*An Enquiry Concerning Human Understanding*, 1748, Bagian VIII), kebebasan tidak bertentangan dengan keniscayaan kausal, melainkan dengan <strong>paksaan eksternal (rantai, penjara, ancaman)</strong>. Lebih jauh lagi: hanya ketika suatu tindakan mengalir secara kausal dari karakter dan motif agen yang menetap, barulah kita dapat meminta pertanggungjawaban moral darinya!
+Hobbes dan Hume membedakan kebebasan dari paksaan eksternal; bagi Hume, keniscayaan kausal tidak meniadakan tindakan menurut kehendak sendiri. Ia menghubungkan atribusi tindakan dengan keteraturan relasinya terhadap motif dan karakter. Penafsiran tentang bagaimana doktrin keniscayaan Hume mendasari tanggung jawab masih diperdebatkan; ini bukan tesis umum yang tak terbantahkan bahwa determinisme saja cukup bagi tanggung jawab. Lihat <a href="https://plato.stanford.edu/entries/hume-freewill/">SEP: Hume on Free Will</a>.
 
-### Pembantahan Prinsip Kemungkinan Alternatif (PAP) oleh Harry Frankfurt (1969)
+### Tantangan Harry Frankfurt terhadap Prinsip Kemungkinan Alternatif (PAP, 1969)
 
-Pada tahun 1969, dalam makalah terkenalnya *«Alternate Possibilities and Moral Responsibility»*, <strong>Harry Frankfurt</strong> membantah <strong>Prinsip Kemungkinan Alternatif (PAP: $\text{Resp}(S,A) \implies \Diamond \neg A$)</strong> melalui eksperimen pikiran <strong>Black dan Jones</strong>:
+Pada 1969, melalui eksperimen pikiran <strong>Black dan Jones</strong> dalam artikelnya *«Alternate Possibilities and Moral Responsibility»*, <strong>Harry Frankfurt</strong> menantang <strong>Prinsip Kemungkinan Alternatif (PAP: $\text{Resp}(S,A) \implies \Diamond \neg A$)</strong>:
 * Ahli bedah saraf <strong>Black</strong> ingin <strong>Jones</strong> memilih kandidat $X$ dan secara diam-diam menanamkan cip di otaknya.
 * <strong>Protokol kontrafaktual</strong>: Jika Jones menunjukkan tanda neurologis awal $T$ bahwa ia akan memilih $Y$, cip tersebut langsung aktif dan memaksa Jones secara elektronik untuk memilih $X$. Jika Jones menunjukkan tanda $\neg T$ dan memutuskan sendiri untuk memilih $X$, cip tersebut tetap <strong>sepenuhnya tidak aktif (dormant)</strong>.
 * <strong>Urutan aktual</strong>: Jones mempertimbangkan alasannya sendiri dan secara sukarela memilih $X$; cip Black tidak pernah aktif sama sekali!
@@ -134,26 +141,35 @@ flowchart TD
     ACT --> VOTE_ACT["Jones Memilih X karena Alasannya Sendiri<br/>(Keselarasan Keinginan Orde Ke-1 & Ke-2)"]
     CF -.-> VOTE_CF["Jones Dipaksa oleh Cip untuk Memilih X"]
 
-    VOTE_ACT --> RESP["Kesimpulan: Jones tidak bisa bertindak lain (¬◊¬X),<br/>tetapi 100% bertanggung jawab secara moral karena urutan aktual<br/>melalui akal sehatnya sendiri — PAP SALAH!"]
+    VOTE_ACT --> RESP["Kesimpulan yang hendak ditunjukkan Frankfurt: tanggung jawab mungkin tetap ada tanpa alternatif.<br/>Apakah kasus ini berhasil membantah PAP masih diperdebatkan."]
 ```
 
-Meskipun Jones tidak memiliki kemungkinan untuk bertindak lain ($\neg \Diamond \neg X$), ia tetap <strong>100% bertanggung jawab secara moral</strong> karena cip tersebut tidak berperan apa pun dalam <strong>urutan kausal aktual</strong>. Atas dasar ini, <strong>John Martin Fischer</strong> merumuskan <strong>semikompatibilisme</strong> (membedakan *kontrol regulatif* dari *kontrol pemandu / Guidance Control*).
+Kasus ini dimaksudkan untuk menunjukkan bahwa Jones mungkin tetap bertanggung jawab meski tidak dapat bertindak lain, karena cip tidak ikut campur dalam <strong>urutan kausal aktual</strong>. Apakah ini cukup untuk membantah PAP masih diperdebatkan. <strong>Semikompatibilisme John Martin Fischer</strong> membedakan *kontrol regulatif* dan *kontrol pemandu (Guidance Control)*.
+
+
+<strong>Catatan:</strong> Kasus Frankfurt diajukan sebagai contoh tandingan terhadap PAP, tetapi apakah kasus itu benar-benar meniadakan kemungkinan alternatif dan apakah tanggung jawab tetap ada dalam kondisi tersebut masih diperdebatkan. Kasus itu sendiri tidak membuktikan bahwa PAP salah atau bahwa tanggung jawab hanya bergantung pada urutan kausal aktual. <a href="https://plato.stanford.edu/entries/alternative-possibilities/">Stanford Encyclopedia of Philosophy</a> merangkum keberatan dan jawabannya.
 
 ---
 
 ## 5. Volisi Hierarkis, Responsivitas-Alasan, Sikap Reaktif, dan Neurosains
 
-1. <strong>Teori Kehendak Hierarkis Harry Frankfurt (1971)</strong>:
-   Seorang <strong>pribadi (Person)</strong> berbeda dari makhluk impulsif (<strong>Wanton</strong>) karena memiliki <strong>volisi orde kedua ($\text{Vol}_2$)</strong> mengenai <strong>keinginan orde pertama ($\text{Des}_1$)</strong> mana yang ia inginkan menjadi kehendak efektifnya. <strong>Pecandu yang terpaksa (Unwilling Addict)</strong> tidak memiliki kebebasan kehendak karena dorongannya bertentangan dengan volisi orde keduanya untuk berhenti, sedangkan pada <strong>pecandu yang rela (Willing Addict)</strong> dan agen otonom terdapat identifikasi utuh dan selaras (<strong>Hierarchical Mesh</strong>).
-2. <strong>«Responsivitas-Alasan Moderat» Fischer dan Ravizza (1998)</strong>:
-   Kontrol pemandu mensyaratkan bahwa mekanisme deliberatif aktual $M$ bersifat <strong>reseptif terhadap alasan</strong> (mampu mengenali alasan yang cukup untuk bertindak lain) dan <strong>reaktif terhadap alasan</strong> (mampu menerjemahkan pengenalan itu menjadi tindakan berbeda di setidaknya beberapa dunia kontrafaktual).
-3. <strong>Sikap Reaktif P.F. Strawson (*«Freedom and Resentment»*, 1962)</strong>:
-   Tanggung jawab moral berakar pada jaringan <strong>sikap reaktif partisipan</strong> kita (<strong>kemarahan/kekesalan</strong>, <strong>rasa syukur</strong>, <strong>kemarahan moral</strong>, <strong>pengampunan</strong>). Meninggalkan sikap-sikap ini terhadap seluruh umat manusia demi mengadopsi <strong>sikap objektif</strong> klinis yang dingin atas nama determinisme adalah mustahil secara psikologis dan absurd secara praktis.
-4. <strong>Eksperimen Libet dan model Schurger (2012)</strong>:
-   Dalam data rata-rata [Dalam data rata-rata Libet (1985)](https://www.cambridge.org/core/journals/behavioral-and-brain-sciences/article/abs/div-classtitleunconscious-cerebral-initiative-and-the-role-of-conscious-will-in-voluntary-actiondiv/D215D2A77F1140CD0D8DA6AB93DA5499), potensial kesiapan mendahului waktu W yang dilaporkan peserta sekitar 350 ms. Namun W adalah laporan subjektif dan tugasnya berupa gerakan sederhana; selang itu sendiri tidak membuktikan bahwa pilihan tertentu telah ditetapkan sebelum kesadaran. Studi fMRI tahun 2008 menemukan informasi prediktif yang lemah dan hanya sedikit di atas peluang untuk pilihan tombol kiri/kanan yang arbitrer, bukan bukti bahwa keputusan individu sudah pasti beberapa detik sebelumnya ([Soon et al.](https://doi.org/10.1038/nn.2112)).
+1. <strong>Teori kehendak hierarkis Frankfurt (1971)</strong>:
+   Frankfurt membedakan keinginan orde pertama dari volisi orde kedua, yaitu keinginan agar keinginan tertentu menjadi kehendak efektif seseorang. Keselarasan keduanya dapat menjelaskan kebebasan kehendak dalam modelnya, tetapi tidak dengan sendirinya menetapkan tanggung jawab moral atau kemungkinan bertindak lain. Teori ini tetap diperdebatkan.
+2. <strong>Responsivitas-alasan moderat Fischer dan Ravizza (1998)</strong>:
+   Dalam teori kendali pemandu mereka, mekanisme yang benar-benar bekerja perlu menunjukkan pola teratur dalam mengenali alasan dan mampu merespons, setidaknya dalam beberapa keadaan yang relevan, alasan yang memadai dengan tindakan berbeda. Ada pula syarat historis bahwa agen memiliki mekanisme tersebut. Ini adalah syarat yang diajukan untuk tanggung jawab; cakupan dan kecukupannya masih diperdebatkan ([SEP: Moral Responsibility](https://plato.stanford.edu/entries/moral-responsibility/)).
+3. <strong>Sikap reaktif P.F. Strawson (*«Freedom and Resentment»*, 1962)</strong>:
+   Strawson mengkaji hubungan antara praktik menyalahkan dan memuji dengan sikap reaktif dalam relasi antarpribadi. Ia menekankan bahwa sikap tersebut berakar dalam kehidupan sosial, tetapi tidak sekadar membuktikan bahwa meninggalkannya mustahil secara psikologis ataupun menentukan benar tidaknya determinisme. Uraian ini perlu dibedakan dari pertanyaan praktis apakah meninggalkannya diinginkan.
+4. <strong>Dennett tentang determinisme dan fatalisme</strong>:
+   Dennett berpendapat bahwa determinisme tidak membuat pertimbangan dan pilihan kehilangan daya kausal: bernalar, belajar, dan mengantisipasi dapat menjadi bagian dari rangkaian sebab yang mengubah apa yang terjadi. Ini argumen kompatibilis untuk suatu pemahaman tentang kebebasan, bukan bukti tak terbantahkan bahwa determinisme cocok dengan setiap pengertian kebebasan atau tanggung jawab ([SEP: Compatibilism](https://plato.stanford.edu/entries/compatibilism/)).
+5. <strong>Eksperimen Libet dan model Schurger (2012)</strong>:
+   Dalam data rata-rata Libet (1985)](https://www.cambridge.org/core/journals/behavioral-and-brain-sciences/article/abs/div-classtitleunconscious-cerebral-initiative-and-the-role-of-conscious-will-in-voluntary-actiondiv/D215D2A77F1140CD0D8DA6AB93DA5499), potensial kesiapan mendahului waktu W yang dilaporkan peserta sekitar 350 ms. Namun W adalah laporan subjektif dan tugasnya berupa gerakan sederhana; selang itu sendiri tidak membuktikan bahwa pilihan tertentu telah ditetapkan sebelum kesadaran. Studi fMRI tahun 2008 menemukan informasi prediktif yang lemah dan hanya sedikit di atas peluang untuk pilihan tombol kiri/kanan yang arbitrer, bukan bukti bahwa keputusan individu sudah pasti beberapa detik sebelumnya ([Soon et al.](https://doi.org/10.1038/nn.2112)).
    Dalam sampel kecil Maoz et al. (2019), amplitudo RP pada kondisi memilih badan amal secara deliberatif tidak berbeda secara statistik dari nol, sedangkan RP tampak pada kondisi arbitrer. Ini menunjukkan perbedaan tugas, bukan bahwa RP tidak ada pada semua keputusan bermakna ([studi](https://elifesciences.org/articles/39787)). Schurger et al. mengusulkan model akumulator stokastik: perataan percobaan yang diselaraskan pada gerakan dapat menghasilkan pola sebelum gerakan. Ini penjelasan alternatif yang berpengaruh, bukan bukti bahwa RP hanyalah derau atau niat sadar selalu bertepatan dengan lintasan ambang ([Schurger et al.](https://pubmed.ncbi.nlm.nih.gov/22869750/)).
 ---
 
 ## 6. Kesimpulan: Reformasi Peradilan Pidana dan Otonomi Manusia Setelah Iblis Laplace
 
-Jika kehendak bebas menuntut <strong>*Causa Sui</strong>* adikodrati yang mustahil, kita harus menolak retributivisme punitif demi <strong>model karantina kesehatan masyarakat dan rehabilitasi</strong>, sebagaimana diusulkan Derk Pereboom dan Gregg Caruso. Namun, sebagaimana ditunjukkan oleh <strong>kompatibilisme kontemporer</strong>, kebebasan sejati manusia bukanlah mukjizat yang melanggar hukum fisika, melainkan kapasitas emergen kita untuk mengatur keinginan melalui akal budi, merespons alasan moral secara fleksibel, dan hidup sebagai agen yang bertanggung jawab dalam komunitas moral.
+Kesimpulan dari perdebatan kehendak bebas bergantung pada arti kebebasan dan tanggung jawab yang digunakan. Argumen konsekuensi menanyakan apakah kita dapat bertindak lain jika determinisme benar; argumen keberuntungan mengajukan masalah bagi beberapa teori pilihan indeterministik; dan Argumen Dasar Galen Strawson menargetkan tanggung jawab moral ultimat. Argumen-argumen ini berbeda dan diperdebatkan; semuanya tidak membuktikan bahwa setiap konsep kebebasan atau tanggung jawab mustahil ([SEP: Free Will](https://plato.stanford.edu/entries/freewill/); [SEP: Skepticism About Moral Responsibility](https://plato.stanford.edu/entries/skepticism-moral-responsibility/)).
+
+Skeptikus tanggung jawab seperti Derk Pereboom dan Gregg Caruso berpendapat bahwa hukuman retributif tidak dapat dibenarkan hanya dengan mengatakan bahwa pelaku pantas menderita. Model kesehatan masyarakat-karantina Caruso merupakan usulan normatif alternatif yang mempertimbangkan perlindungan masyarakat, rehabilitasi, dan perubahan kondisi sosial yang relevan. Analogi karantina digunakan untuk membahas intervensi perlindungan; analogi itu tidak menyamakan manusia dengan patogen. Cakupan dan perlindungan dalam model tersebut masih diperdebatkan ([Caruso, *Rejecting Retributivism*, bab 6](https://www.cambridge.org/core/books/rejecting-retributivism/public-healthquarantine-model-i/0A8BD1B267B9B5A8616D21ED33418600)).
+
+Para kompatibilis menawarkan penjelasan berbeda tentang bagaimana kebebasan dan tanggung jawab mungkin ada sekalipun determinisme benar. Teori Frankfurt, Fischer dan Ravizza, serta Strawson merupakan usulan yang berbeda dan tidak satu pun menutup perdebatan. Pertimbangan dapat menjadi bagian dari rangkaian sebab suatu tindakan; apakah hal itu memenuhi syarat kebebasan atau tanggung jawab tetap menjadi pertanyaan terbuka.

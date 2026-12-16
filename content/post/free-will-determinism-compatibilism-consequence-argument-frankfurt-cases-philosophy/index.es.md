@@ -32,7 +32,7 @@ $$\Box \bigl( (P_0 \land L) \to P \bigr)$$
 
 donde $\Box$ denota la necesidad metafísica (*«verdadero en todos los mundos posibles»*). En todo mundo posible que comparta exactamente el mismo pasado remoto $P_0$ y las mismas leyes naturales $L$ que el mundo actual, ocurre inexorablemente la misma acción $P$.
 
-### La taxonomía $2 \times 2$ del debate sobre el libre albedrío
+### Principales posturas en el debate sobre el libre albedrío
 
 ```mermaid
 flowchart TD
@@ -41,7 +41,7 @@ flowchart TD
     Q1 -->|"Sí (Compatibilismo)"| COMP["Determinismo suave / Compatibilismo<br/>Hobbes, Hume, Frankfurt, Strawson, Fischer, Dennett"]
 
     Q2 -->|"Sí, existe el libre albedrío y el determinismo es falso"| LIB["Libertarianismo metafísico<br/>Chisholm, Kane, O'Connor"]
-    Q2 -->|"No, el libre albedrío y la responsabilidad última son imposibles"| HARD["Determinismo duro / Incompatibilismo duro<br/>Spinoza, Pereboom, Galen Strawson"]
+    Q2 -->|"No, el libre albedrío y la responsabilidad última son imposibles"| HARD["Incompatibilismo duro (si el determinismo es verdadero: determinismo duro)<br/>Spinoza, Pereboom, Galen Strawson"]
 
     LIB --> LIB1["Libertarianismo causal de eventos<br/>(Robert Kane: Acciones Autoformadoras / SFA)"]
     LIB --> LIB2["Libertarianismo causal del agente<br/>(Chisholm y O'Connor: Causalidad sustancial del Yo)"]
@@ -53,10 +53,13 @@ flowchart TD
 
 | Posición filosófica | ¿Compatible con el determinismo? | ¿Existe el libre albedrío? | ¿Existe responsabilidad moral última? | Condición central de la libertad | Filósofos representativos |
 | :--- | :---: | :---: | :---: | :--- | :--- |
-| <strong>Incompatibilismo duro</strong><br/>(Hard Incompatibilism) | No | No | No (El castigo retributivo es injustificado) | Autocausalidad última (*Causa Sui*), lógicamente imposible | Baruch Spinoza, Derk Pereboom, Galen Strawson |
+| <strong>Escepticismo incompatibilista</strong><br/>(Hard Incompatibilism) | No | No | No (El castigo retributivo es injustificado) | Niega que el indeterminismo por sí solo aporte el control necesario para el libre albedrío o la responsabilidad última; la autocausalidad es una línea argumental, no la definición de la postura. | Baruch Spinoza, Derk Pereboom, Galen Strawson |
 | <strong>Libertarianismo</strong><br/>(Libertarianism) | No | Sí | Sí | Posibilidad indeterminista de actuar de otro modo y origen último | Roderick Chisholm, Robert Kane, Timothy O'Connor |
 | <strong>Compatibilismo clásico</strong><br/>(Classical Compatibilism) | Sí | Sí | Sí | Ausencia de restricción o coacción física externa; actuar según los propios deseos | Thomas Hobbes, John Locke, David Hume |
 | <strong>Compatibilismo contemporáneo / Semicompatibilismo</strong> | Sí | Sí | Sí (Basada en la *secuencia causal actual*) | Armonía entre deseos de 1.er orden y voliciones de 2.º orden (Frankfurt); sensibilidad a razones (Fischer) | Harry Frankfurt, P.F. Strawson, John Martin Fischer, Daniel Dennett |
+
+Conviene distinguir el determinismo duro del incompatibilismo duro: el determinista duro acepta que el determinismo es verdadero e incompatible con el libre albedrío; el incompatibilista duro niega el libre albedrío pertinente o la responsabilidad última tanto si el determinismo es verdadero como si es falso. Son posturas relacionadas y parcialmente solapadas, pero no sinónimas. (Véanse las entradas de la Stanford Encyclopedia sobre [los argumentos a favor del incompatibilismo](https://plato.stanford.edu/entries/incompatibilism-arguments/) y [el compatibilismo](https://plato.stanford.edu/entries/compatibilism/).)
+
 
 ---
 
@@ -93,6 +96,8 @@ $$\begin{aligned}
 1. <strong>David Lewis (*«Are We Free to Break the Laws?»*, 1981)</strong>: Lewis distingue entre la capacidad en <strong>sentido fuerte</strong> (causar mediante la propia acción una violación de las leyes físicas, lo cual es imposible: $\mathcal{N}_{\text{strong}} L$) y la capacidad en <strong>sentido débil contrafáctico</strong>: *si* yo hubiera decidido no levantar la mano ($\neg P$), en el mundo posible más cercano al actual habría ocurrido un diminuto <strong>milagro local de divergencia</strong> en las sinapsis de mi cerebro justo antes de la decisión, haciendo que $L$ fuera falsa en ese mundo contrafáctico ($\neg \mathcal{N}_{\text{weak}} L$).
 2. <strong>McKay y Johnson (1996) contra la Regla $\beta$</strong>: Las reglas $\alpha$ y $\beta$ implican lógicamente la <strong>Aglomeración</strong> ($\mathcal{N} p, \mathcal{N} q \vdash \mathcal{N}(p \land q)$). Pero si eliges libremente *no* lanzar una moneda justa, tanto $\mathcal{N} p$ (*«La moneda no cae en cara»*) como $\mathcal{N} q$ (*«La moneda no cae en cruz»*) son verdaderas (pues ni siquiera lanzándola podrías garantizar cara o cruz), ¡pero $\mathcal{N}(p \land q)$ (*«La moneda no cae ni en cara ni en cruz»*) es <strong>falsa</strong>, ya que bastaba con lanzar la moneda para garantizar que cayera en una de las dos!
 
+
+**Estado del debate:** En las presentaciones habituales, la regla $\alpha$ suele considerarse plausible, aunque también ha recibido objeciones. La regla $\beta$ es el paso central en disputa. El contraejemplo de McKay y Johnson cuestiona la combinación original del operador $\mathcal{N}$ con la regla $\beta$; no refuta todas las versiones del Argumento de la Consecuencia. Van Inwagen propuso una reparación con $\mathcal{N}^*$, y Finch y Warfield plantearon una regla distinta, $\beta_2$. Véase el [artículo de la Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/incompatibilism-arguments/) para el debate y sus respuestas.
 ---
 
 ## 3. ¿Salva el indeterminismo cuántico al libre albedrío? El Argumento de la Suerte y el Argumento Básico de Strawson
@@ -105,7 +110,7 @@ Si tu decisión moral entre denunciar un delito ($A$) o aceptar un soborno ($B$)
 
 ### Modelos libertarios y el Argumento Básico de Galen Strawson (1994)
 
-Los libertarios responden mediante las <strong>Acciones Autoformadoras (Self-Forming Actions, SFA)</strong> de <strong>Robert Kane (1996)</strong> (en decisiones desgarradas, el agente realiza un esfuerzo dual de voluntad hacia ambas opciones en redes neuronales caóticas, respaldando cualquiera de los resultados) o mediante la <strong>Causalidad del Agente (Agent-Causation)</strong> de <strong>Roderick Chisholm</strong> y <strong>Timothy O'Connor</strong> ($S \xrightarrow{\text{agent-causes}} A$).
+Los libertarios responden, por ejemplo, con las <strong>acciones autoformadoras (SFA)</strong> de Robert Kane: en algunos conflictos, un esfuerzo de voluntad indeterminado contribuiría a la elección sin determinarla. Kane revisó en 2024 su antigua propuesta de esfuerzos simultáneos y pasó a describir esfuerzos sucesivos durante la deliberación; si esto responde a la objeción de la suerte sigue en discusión ([SEP](https://plato.stanford.edu/entries/incompatibilism-theories/)). Otros defienden la <strong>causalidad del agente</strong> de Chisholm y O’Connor ($S \xrightarrow{\text{agent-causes}} A$).
 
 No obstante, <strong>Galen Strawson</strong> demostró en 1994 con su <strong>Argumento Básico (The Basic Argument)</strong> que la responsabilidad moral última es <strong>lógicamente imposible</strong>, sea el universo determinista o indeterminista:
 1. Cuando actúas ($A$), haces lo que haces debido a cómo eres mental y caracterológicamente ($M_1$).
@@ -114,13 +119,15 @@ No obstante, <strong>Galen Strawson</strong> demostró en 1994 con su <strong>Ar
 
 ---
 
+
+**Alcance de esta sección:** El ejemplo cuántico-neuronal es hipotético; no es una explicación demostrada de cómo se producen las decisiones en el cerebro. El argumento de la suerte plantea un desafío importante sobre el control en las decisiones indeterministas, pero su conclusión es discutida y existen respuestas libertarias. El argumento básico de Strawson trata la responsabilidad moral «última» y no resuelve todos los sentidos de responsabilidad. Véanse el [análisis de la SEP sobre libre albedrío y suerte](https://plato.stanford.edu/entries/freewill/) y las [críticas y respuestas a Strawson](https://plato.stanford.edu/entries/skepticism-moral-responsibility/).
 ## 4. La revolución compatibilista: De Hume a los casos de Harry Frankfurt
 
-Para <strong>Thomas Hobbes</strong> y <strong>David Hume</strong> (*Investigación sobre el entendimiento humano*, 1748, Sección VIII), la libertad no se opone a la necesidad causal, sino a la <strong>coacción externa (cadenas, prisión, amenazas)</strong>. Más aún: ¡solo cuando un acto brota causalmente del carácter duradero y los motivos del agente podemos atribuirle responsabilidad moral!
+Hobbes y Hume distinguen la libertad de la coacción externa; para Hume, la necesidad causal no excluye actuar según la propia voluntad. Hume relaciona la atribución de una acción con sus conexiones regulares con los motivos y el carácter. La interpretación de cómo su doctrina de la necesidad fundamenta la responsabilidad sigue debatida; no es una tesis general aceptada de que el determinismo baste por sí solo. Véase <a href="https://plato.stanford.edu/entries/hume-freewill/">SEP: Hume on Free Will</a>.
 
-### La refutación del Principio de Posibilidades Alternativas (PAP) por Harry Frankfurt (1969)
+### El desafío de Harry Frankfurt al Principio de Posibilidades Alternativas (PAP, 1969)
 
-En 1969, en su célebre artículo *«Alternate Possibilities and Moral Responsibility»*, <strong>Harry Frankfurt</strong> refutó el <strong>Principio de Posibilidades Alternativas (PAP: $\text{Resp}(S,A) \implies \Diamond \neg A$)</strong> mediante el caso de <strong>Black y Jones</strong>:
+En 1969, en su artículo *«Alternate Possibilities and Moral Responsibility»*, <strong>Harry Frankfurt</strong> cuestionó el <strong>Principio de Posibilidades Alternativas (PAP: $\text{Resp}(S,A) \implies \Diamond \neg A$)</strong> mediante el caso de <strong>Black y Jones</strong>:
 * El neurocirujano <strong>Black</strong> quiere que <strong>Jones</strong> vote por el candidato $X$ e implanta en secreto un chip en su cerebro.
 * <strong>Protocolo contrafáctico</strong>: Si Jones muestra el signo neurológico previo $T$ de que va a votar por $Y$, el chip se activa de inmediato y fuerza electrónicamente a Jones a votar por $X$. Si Jones muestra el signo $\neg T$ y decide por sí mismo votar por $X$, el chip permanece <strong>completamente inactivo (dormant)</strong>.
 * <strong>Secuencia actual</strong>: Jones delibera por su cuenta y vota voluntariamente por $X$; ¡el chip de Black nunca se activa!
@@ -134,26 +141,35 @@ flowchart TD
     ACT --> VOTE_ACT["Jones vota por X por sus propias razones<br/>(Armonía entre deseos de 1.er y 2.º orden)"]
     CF -.-> VOTE_CF["Jones es forzado por el chip a votar por X"]
 
-    VOTE_ACT --> RESP["Conclusión: Jones no podía actuar de otro modo (¬◊¬X),<br/>pero es 100% moralmente responsable porque la secuencia actual<br/>pasó por su propia razón — ¡el PAP es FALSO!"]
+    VOTE_ACT --> RESP["Conclusión que Frankfurt propone: podría haber responsabilidad aunque no existan alternativas.<br/>Que el caso logre refutar el PAP sigue en debate."]
 ```
 
-Aunque Jones no tenía ninguna posibilidad de hacer otra cosa ($\neg \Diamond \neg X$), es <strong>100 % moralmente responsable</strong> porque el chip no desempeñó ningún papel en la <strong>secuencia causal actual</strong>. Sobre esta base, <strong>John Martin Fischer</strong> formuló su <strong>semicompatibilismo</strong> (distinguiendo el *control regulativo* del *control de guía / Guidance Control*).
+El caso pretende mostrar que Jones podría ser responsable aunque no pudiera actuar de otro modo, pues el chip no intervino en la <strong>secuencia causal efectiva</strong>. Que esto baste para refutar el PAP sigue siendo objeto de debate. <strong>John Martin Fischer</strong> desarrolló el <strong>semicompatibilismo</strong>, que distingue entre *control regulativo* y *control de guía / Guidance Control*.
+
+
+<strong>Matiz:</strong> Los casos de Frankfurt se propusieron como contraejemplos al PAP, pero sigue siendo controvertido si realmente excluyen las alternativas y si, en esas condiciones, persiste la responsabilidad. Por sí solos no demuestran que el PAP sea falso ni que la responsabilidad dependa únicamente de la secuencia causal efectiva. La <a href="https://plato.stanford.edu/entries/alternative-possibilities/">Stanford Encyclopedia of Philosophy</a> resume las objeciones y respuestas.
 
 ---
 
 ## 5. Voliciones jerárquicas, sensibilidad a razones, actitudes reactivas y neurociencia
 
-1. <strong>La teoría jerárquica de la voluntad de Harry Frankfurt (1971)</strong>:
-   Una <strong>persona</strong> se distingue de un ser impulsivo (<strong>Wanton</strong>) por poseer <strong>voliciones de segundo orden ($\text{Vol}_2$)</strong> acerca de qué <strong>deseos de primer orden ($\text{Des}_1$)</strong> quiere que constituyan su voluntad efectiva. El <strong>adicto involuntario (Unwilling Addict)</strong> carece de libertad de la voluntad porque su impulso contradice su volición de segundo orden de rehabilitarse, mientras que en el <strong>adicto voluntario (Willing Addict)</strong> y en el agente autónomo existe una identificación plena y armoniosa (<strong>Hierarchical Mesh</strong>).
-2. <strong>La «sensibilidad moderada a las razones» de Fischer y Ravizza (1998)</strong>:
-   El control de guía requiere que el mecanismo deliberativo actual $M$ sea <strong>receptivo a las razones</strong> (capaz de reconocer razones suficientes para actuar de otro modo) y <strong>reactivo a las razones</strong> (capaz de traducir ese reconocimiento en una acción diferente en al menos algunos mundos contrafácticos).
+1. <strong>La teoría jerárquica de la voluntad de Frankfurt (1971)</strong>:
+   Frankfurt distingue los deseos de primer orden de las voliciones de segundo orden, mediante las cuales una persona quiere que cierto deseo sea su voluntad efectiva. Su armonía puede explicar la libertad de la voluntad dentro de este modelo, pero por sí sola no resuelve la responsabilidad moral ni la posibilidad de actuar de otro modo. La teoría sigue siendo objeto de debate.
+2. <strong>La sensibilidad moderada a las razones de Fischer y Ravizza (1998)</strong>:
+   En su propuesta de control de guía, el mecanismo que efectivamente opera debe mostrar un patrón regular de reconocimiento de razones y poder responder, en al menos algunos casos pertinentes, a una razón suficiente mediante otra acción. También se requiere una condición histórica de apropiación del mecanismo. Son condiciones propuestas para la responsabilidad; su alcance y suficiencia siguen discutidos ([SEP: Moral Responsibility](https://plato.stanford.edu/entries/moral-responsibility/)).
 3. <strong>Las actitudes reactivas de P.F. Strawson (*«Freedom and Resentment»*, 1962)</strong>:
-   La responsabilidad moral reside en nuestra red de <strong>actitudes reactivas participantes</strong> (<strong>resentimiento</strong>, <strong>gratitud</strong>, <strong>indignación moral</strong>, <strong>perdón</strong>). Renunciar a estas actitudes hacia toda la humanidad para adoptar perpetuamente una fría <strong>actitud objetiva</strong> clínica en nombre del determinismo es tanto psicológicamente imposible como prácticamente absurdo.
-4. <strong>El experimento de Libet y el modelo de Schurger (2012)</strong>:
-   En los promedios de [En los promedios de Libet (1985)](https://www.cambridge.org/core/journals/behavioral-and-brain-sciences/article/abs/div-classtitleunconscious-cerebral-initiative-and-the-role-of-conscious-will-in-voluntary-actiondiv/D215D2A77F1140CD0D8DA6AB93DA5499), el potencial de preparación precedió unos 350 ms al momento W, que los participantes informaban subjetivamente. La tarea era un movimiento simple; ese intervalo no demuestra por sí solo que una elección concreta estuviera fijada antes de la conciencia. Un estudio fMRI de 2008 encontró información predictiva débil, apenas superior al azar, para elecciones arbitrarias entre botones izquierdo y derecho, no que cada decisión individual estuviera decidida segundos antes ([Soon et al.](https://doi.org/10.1038/nn.2112)).
+   Strawson analiza cómo nuestras prácticas de reproche y reconocimiento se relacionan con las actitudes reactivas propias de las relaciones interpersonales. Subraya lo arraigadas que están en la vida social, pero no demuestra sin más que abandonarlas sea psicológicamente imposible ni decide con ello si el determinismo es verdadero. Conviene distinguir esta descripción de la cuestión práctica de si sería deseable abandonarlas.
+4. <strong>Dennett sobre determinismo y fatalismo</strong>:
+   Dennett sostiene que el determinismo no vuelve causalmente ineficaces la deliberación y la elección: razonar, aprender y anticipar pueden formar parte de la cadena causal que modifica lo que ocurre. Es un argumento compatibilista a favor de cierta concepción de la libertad, no una prueba indiscutida de que el determinismo sea compatible con toda noción de libertad o responsabilidad ([SEP: Compatibilism](https://plato.stanford.edu/entries/compatibilism/)).
+5. <strong>El experimento de Libet y el modelo de Schurger (2012)</strong>:
+   En los promedios de Libet (1985)](https://www.cambridge.org/core/journals/behavioral-and-brain-sciences/article/abs/div-classtitleunconscious-cerebral-initiative-and-the-role-of-conscious-will-in-voluntary-actiondiv/D215D2A77F1140CD0D8DA6AB93DA5499), el potencial de preparación precedió unos 350 ms al momento W, que los participantes informaban subjetivamente. La tarea era un movimiento simple; ese intervalo no demuestra por sí solo que una elección concreta estuviera fijada antes de la conciencia. Un estudio fMRI de 2008 encontró información predictiva débil, apenas superior al azar, para elecciones arbitrarias entre botones izquierdo y derecho, no que cada decisión individual estuviera decidida segundos antes ([Soon et al.](https://doi.org/10.1038/nn.2112)).
    En el pequeño estudio de Maoz et al. (2019), la amplitud del RP en la condición de elegir deliberadamente una organización benéfica no se distinguió estadísticamente de cero, mientras que sí apareció en la condición arbitraria. Esto muestra una diferencia entre tareas; no prueba que el RP falte en todas las decisiones significativas ([estudio](https://elifesciences.org/articles/39787)). Schurger et al. propusieron un modelo de acumulador estocástico en el que promediar ensayos alineados con el movimiento puede producir una señal previa. Es una explicación alternativa influyente, pero no demuestra que el RP sea solo ruido ni que la intención consciente coincida siempre con el cruce del umbral ([Schurger et al.](https://pubmed.ncbi.nlm.nih.gov/22869750/)).
 ---
 
 ## 6. Conclusión: Reforma de la justicia penal y autonomía humana tras el demonio de Laplace
 
-Si por libre albedrío exigimos una imposible <strong>*Causa Sui</strong>* sobrenatural, debemos rechazar el retributivismo punitivo en favor de un <strong>modelo de salud pública y rehabilitación</strong>, como proponen Derk Pereboom y Gregg Caruso. Pero como demuestra el <strong>compatibilismo contemporáneo</strong>, la verdadera libertad humana no consiste en violar las leyes de la física, sino en nuestra capacidad emergente para gobernar nuestros deseos mediante la razón, responder flexiblemente a las razones morales y convivir como agentes responsables dentro de una comunidad moral.
+Lo que se concluye del debate sobre el libre albedrío depende de qué entendamos por libertad y responsabilidad. El argumento de la consecuencia pregunta si, siendo verdadero el determinismo, podemos actuar de otro modo; los argumentos de la suerte plantean dificultades para ciertas teorías indeterministas de la elección; y el argumento básico de Galen Strawson se dirige a la responsabilidad moral última. Son argumentos distintos y discutidos; no establecen que toda noción de libertad o responsabilidad sea imposible ([SEP: Free Will](https://plato.stanford.edu/entries/freewill/); [SEP: Skepticism About Moral Responsibility](https://plato.stanford.edu/entries/skepticism-moral-responsibility/)).
+
+Escépticos de la responsabilidad como Derk Pereboom y Gregg Caruso sostienen que el castigo retributivo no puede justificarse solo afirmando que los infractores merecen sufrir. El modelo de salud pública y cuarentena de Caruso es una propuesta normativa alternativa que contempla la protección social, la rehabilitación y cambios en las condiciones sociales pertinentes. La analogía con la cuarentena sirve para debatir intervenciones protectoras; no equipara a las personas con agentes patógenos. El alcance y las garantías del modelo siguen en discusión ([Caruso, *Rejecting Retributivism*, cap. 6](https://www.cambridge.org/core/books/rejecting-retributivism/public-healthquarantine-model-i/0A8BD1B267B9B5A8616D21ED33418600)).
+
+Los compatibilistas ofrecen distintas explicaciones de cómo podrían existir libertad y responsabilidad aunque el determinismo fuera verdadero. Las teorías de Frankfurt, Fischer y Ravizza y Strawson son propuestas diferentes y ninguna ha zanjado el debate. La deliberación puede formar parte de la cadena causal de una acción; sigue abierto si eso satisface las condiciones necesarias para la libertad o la responsabilidad.
