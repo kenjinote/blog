@@ -152,7 +152,7 @@ Na **execução simbólica**, a ferramenta usa entradas simbólicas. Em cada des
 
 ### 3.1 Estruturas de Kripke e Lógica Temporal LTL / CTL
 
-Em 1981, <strong>Clarke</strong>, <strong>Emerson</strong> e <strong>Sifakis</strong> (Prêmio Turing 2007) criaram o <strong>Model Checking</strong>, enquanto <strong>Leslie Lamport</strong> (Prêmio Turing 2013) desenvolveu o <strong>TLA+</strong>. O sistema concorrente é modelado como uma <strong>estrutura de Kripke</strong> $M = (S, S_0, R, L)$ e especificado em <strong>LTL</strong> ou <strong>CTL</strong>:
+A verificação temporal de modelos surgiu de trabalhos independentes de Clarke e Emerson (1981) e de Queille e Sifakis (1982). Clarke, Emerson e Sifakis dividiram o Prêmio Turing de 2007 por suas contribuições ao desenvolvimento da técnica. Leslie Lamport desenvolveu TLA+ e recebeu o Prêmio Turing de 2013 por suas contribuições a sistemas distribuídos e concorrentes. O sistema costuma ser representado por um modelo de estados finito ou uma abstração finita, e suas propriedades são expressas em LTL ou CTL. Os resultados valem para o modelo e as hipóteses codificadas. ([Clarke and Lerda, 2007](https://www.cs.cmu.edu/~flerda/publications/clarke07model.pdf); [ACM award announcement](https://www.acm.org/binaries/content/assets/press_releases/turing-award-13b.pdf))
 
 1. <strong>Segurança (Safety — "Nada de ruim acontece jamais")</strong>: Exclusão mútua:
    $$\text{LTL}: \quad \mathbf{G}\, \neg (\text{crit}_1 \land \text{crit}_2) \qquad \text{CTL}: \quad \mathbf{AG}\, \neg (\text{crit}_1 \land \text{crit}_2)$$

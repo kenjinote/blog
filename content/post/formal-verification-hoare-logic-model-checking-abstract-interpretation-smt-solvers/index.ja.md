@@ -314,19 +314,19 @@ $$I(\text{low}, \text{high}) \equiv (0 \le \text{low} \le \text{high} \le N) \la
 
 ### 3.1 並行・分散システムの悪夢とクリプキ構造（Kripke Structure）
 
-第1の柱であるホーア論理は、入力を受け取って出力を返して終了する「逐次プログラム（Sequential Program）」には絶大な威力を発揮する。しかし、OSの排他制御（Mutex）、CPUのキャッシュコヒーレンシプロトコル、あるいはAmazon S3やDynamoDBのような<strong>並行・分散システム（Concurrent & Distributed Systems）</strong>では事情が一変する。
+ホーア論理は、計算の前後で成り立つ条件を記述するのによく使われる。一方、OSの排他制御、CPUのキャッシュコヒーレンシプロトコル、Amazon S3やDynamoDBのような分散サービスの多くは、時間とともに相互作用する<strong>並行・分散システム</strong>である。
 
-これらのシステムはそもそも「終了して事後条件を満たす」ことを目的としておらず、24時間365日動き続ける<strong>リアクティブシステム（Reactive System）</strong>である。さらに、複数のスレッドやサーバーが非決定的なタイミングでメッセージを送受信したりクラッシュしたりするため、「ある1つの時点の状態」ではなく、<strong>「時間の経過に伴う状態の無限の遷移列（Execution Trace）」</strong>そのものに対して正しさを記述しなければならない。
+多くは継続的に外部とやり取りする<strong>リアクティブシステム</strong>であり、正しさは最終的な戻り値だけでなく、スレッドやメッセージのさまざまな順序を含む状態遷移列について考える必要がある。
 
-この問題を解決し、2007年にチューリング賞を受賞したのが、<strong>エドムンド・クラーク（Edmund M. Clarke）</strong>、<strong>アラン・エマーソン（E. Allen Emerson）</strong>、<strong>ジョセフ・シファキス（Joseph Sifakis）</strong>らが1981年に独立に創始した<strong>モデル検査（Model Checking）</strong>であり、また分散システムの形式仕様記述言語 <strong>TLA+（Temporal Logic of Actions）</strong> を築き上げた<strong>レスリー・ランポート（Leslie Lamport、2013年チューリング賞）</strong>である。
+時間論理を使うモデル検査は、<strong>エドムンド・クラーク（Edmund M. Clarke）</strong>と<strong>アラン・エマーソン（E. Allen Emerson）</strong>の1981年の研究、および<strong>ジャン＝ピエール・ケイユ（Jean-Pierre Queille）</strong>と<strong>ジョセフ・シファキス（Joseph Sifakis）</strong>による独立した1982年の研究から発展した。クラーク、エマーソン、シファキスはモデル検査の発展への貢献により2007年にチューリング賞を受賞した。<strong>レスリー・ランポート</strong>は形式仕様記述言語<strong>TLA+（Temporal Logic of Actions）</strong>を開発し、分散・並行システムへの貢献により2013年に同賞を受賞した（[ClarkeとLerda, 2007](https://www.cs.cmu.edu/~flerda/publications/clarke07model.pdf)、[ACMの受賞発表](https://www.acm.org/binaries/content/assets/press_releases/turing-award-13b.pdf)）。
 
-モデル検査では、まず検証対象のシステムを<strong>クリプキ構造（Kripke Structure）</strong>と呼ばれる状態遷移グラフ $M = (S, S_0, R, L)$ として数学的にモデル化する。
+有限状態モデル検査では、検証対象を<strong>クリプキ構造（Kripke Structure）</strong>と呼ばれる有限の状態遷移モデル $M = (S, S_0, R, L)$、またはその有限抽象として表す。検証結果は符号化した状態・遷移・仮定についてのものであり、モデルから省かれた振る舞いまで保証するものではない。
 
 $$M = (S, S_0, R, L)$$
 
 - $S$: システムが取り得る状態の集合（多くの場合、有限集合）
 - $S_0 \subseteq S$: 初期状態の集合
-- $R \subseteq S \times S$: <strong>全域的な遷移関係（Total Transition Relation）</strong>。すなわち任意の $s \in S$ に対して必ず $(s, s') \in R$ となる次の状態 $s'$ が少なくとも1つ存在する（停止状態も自分自身への自己ループ $(s, s) \in R$ として表現する）。
+- $R \subseteq S \times S$: ここで使う無限実行列の意味論における<strong>全域的な遷移関係（Total Transition Relation）</strong>。任意の $s \in S$ から少なくとも1つの次状態 $s'$ へ遷移できる。停止状態・デッドロック状態は自己ループ $(s, s)$ を加えて扱える。
 - $L : S \to 2^{AP}$: 各状態 $s \in S$ に対して、その状態で真となる<strong>原子命題（Atomic Propositions, $AP$）</strong>の集合を割り当てるラベル付け関数。
 
 ### 3.2 時相論理（Temporal Logic）：LTLとCTLによる安全性と活性の定式化

@@ -154,7 +154,7 @@ SMT 솔버는 불리언 SAT 탐색을 선형 산술, 미해석 함수의 등식,
 
 ### 3.1 크립키 구조(Kripke Structure)와 시제 논리(LTL / CTL)
 
-끊임없이 상호작용하는 동시성·분산 프로토콜을 검증하기 위해 <strong>클라크(Clarke)</strong>, <strong>에머슨(Emerson)</strong>, <strong>시파키스(Sifakis)</strong>는 1981년 <strong>모델 체킹(Model Checking)</strong>을 창시했고, <strong>레슬리 램포트(Leslie Lamport)</strong>는 <strong>TLA+</strong>를 설계했다.
+시간 논리 모델 체킹은 Clarke와 Emerson의 1981년 연구, 그리고 Queille와 Sifakis의 1982년 독립 연구에서 발전했다. Clarke, Emerson, Sifakis는 모델 체킹 발전에 기여한 공로로 2007년 튜링상을 공동 수상했다. Leslie Lamport는 TLA+를 개발했으며 분산·동시성 시스템에 대한 기여로 2013년 튜링상을 받았다. 시스템은 보통 유한 상태 모델이나 유한 추상화로 표현하고, 속성은 LTL 또는 CTL로 명세한다. 검증 결과는 모델에 인코딩된 동작과 가정에 한정된다. ([Clarke and Lerda, 2007](https://www.cs.cmu.edu/~flerda/publications/clarke07model.pdf); [ACM award announcement](https://www.acm.org/binaries/content/assets/press_releases/turing-award-13b.pdf))
 
 시스템을 크립키 구조 $M = (S, S_0, R, L)$로 모델링하고, <strong>선형 시제 논리(LTL)</strong>와 <strong>계산 트리 논리(CTL)</strong>를 사용하여 두 가지 핵심 성질을 명세한다.
 

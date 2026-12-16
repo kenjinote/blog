@@ -166,7 +166,7 @@ SMT 求解器在布林 SAT 搜尋上結合受支援的背景理論，例如線�
 
 ### 3.1 克里普克結構（Kripke Structure）與時序邏輯（LTL / CTL）
 
-對於作業系統鎖、CPU快取一致性協定以及Amazon S3、DynamoDB等24小時執行的<strong>並行與分散式反應式系統（Reactive Systems）</strong>，2007年圖靈獎得主<strong>克拉克（Clarke）</strong>、<strong>愛默生（Emerson）</strong>、<strong>希法基斯（Sifakis）</strong>創立了<strong>模型檢測（Model Checking, 1981）</strong>，2013年圖靈獎得主<strong>萊斯利·蘭伯特（Leslie Lamport）</strong>創立了 <strong>TLA+</strong>。
+時序模型檢測源自兩組獨立研究：Clarke 與 Emerson 於1981年的工作，以及 Queille 與 Sifakis 於1982年的工作。Clarke、Emerson 和 Sifakis 因推動模型檢測的發展共同獲得2007年圖靈獎。Leslie Lamport 開發了 TLA+，並因對分散式與並行系統的貢獻獲得2013年圖靈獎。系統通常表示為有限狀態模型或有限抽象，其性質以 LTL 或 CTL 描述。驗證結論僅適用於模型中編碼的行為與假設。 ([Clarke and Lerda, 2007](https://www.cs.cmu.edu/~flerda/publications/clarke07model.pdf); [ACM award announcement](https://www.acm.org/binaries/content/assets/press_releases/turing-award-13b.pdf))
 
 系統被建模為克里普克結構 $M = (S, S_0, R, L)$。利用阿米爾·普努埃利（Amir Pnueli）引入的<strong>線性時序邏輯（LTL）</strong>與<strong>計算樹邏輯（CTL）</strong>，我們可以精確刻畫系統的兩類核心屬性：
 

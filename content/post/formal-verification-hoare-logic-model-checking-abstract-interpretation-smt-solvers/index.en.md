@@ -303,18 +303,18 @@ In <strong>symbolic execution</strong>, described by James C. King in 1976, an e
 
 ### 3.1 Reactive Systems and Kripke Structures
 
-Floyd-Hoare logic excels at sequential programs that transform an initial state into a final state upon termination. However, operating system kernels, multi-core cache-coherency protocols, and cloud distributed systems (such as Paxos, Raft, Amazon S3, and DynamoDB) are <strong>concurrent, non-deterministic, reactive systems</strong>. They are designed to run continuously, where correctness depends not on a final return value, but on the <strong>infinite sequence of state transitions over time</strong> across all possible thread and message interleavings.
+Floyd-Hoare logic is commonly used to specify how a computation transforms an initial state and what must hold when it terminates. Many operating-system protocols, cache-coherency protocols, and distributed services are instead <strong>concurrent, nondeterministic, reactive systems</strong>: they interact over time, and their correctness depends on possible state-transition sequences and thread or message interleavings.
 
-To verify such systems automatically, <strong>Edmund M. Clarke</strong>, <strong>E. Allen Emerson</strong>, and <strong>Joseph Sifakis</strong> independently invented <strong>Model Checking</strong> in 1981 (for which they shared the 2007 Turing Award), while <strong>Leslie Lamport</strong> developed the <strong>Temporal Logic of Actions (TLA+)</strong> (2013 Turing Award).
+Temporal model checking grew from independent work by <strong>Edmund M. Clarke</strong> and <strong>E. Allen Emerson</strong> in 1981, and by <strong>Jean-Pierre Queille</strong> and <strong>Joseph Sifakis</strong> in 1982. Clarke, Emerson, and Sifakis shared the 2007 Turing Award for their roles in developing model checking. <strong>Leslie Lamport</strong> developed the <strong>Temporal Logic of Actions (TLA+)</strong>; the 2013 Turing Award recognized his contributions to distributed and concurrent systems ([Clarke and Lerda, 2007](https://www.cs.cmu.edu/~flerda/publications/clarke07model.pdf), [ACM award announcement](https://www.acm.org/binaries/content/assets/press_releases/turing-award-13b.pdf)).
 
-In model checking, a concurrent hardware or software design is formalized as a <strong>Kripke Structure</strong> $M$:
+In finite-state model checking, a concurrent hardware or software design is represented by a finite <strong>Kripke structure</strong> $M$ (or by a finite abstraction of the design). A result applies to the encoded states, transitions, and assumptions; it does not establish properties of behavior omitted from that model:
 
 $$M = (S, S_0, R, L)$$
 
 where:
 - $S$ is a (typically finite) set of all possible system states,
 - $S_0 \subseteq S$ is the set of initial states,
-- $R \subseteq S \times S$ is a <strong>total transition relation</strong> ($\forall s \in S,\, \exists s' \in S \text{ such that } (s, s') \in R$; deadlocked or halting states are modeled with self-loops $(s, s) \in R$), and
+- $R \subseteq S \times S$ is a <strong>total transition relation</strong> ($\forall s \in S,\, \exists s' \in S \text{ such that } (s, s') \in R$; under the infinite-path convention used here; a deadlocked or halting state can be completed with a self-loop $(s, s) \in R$), and
 - $L : S \to 2^{AP}$ is a labeling function mapping each state $s$ to the set of <strong>Atomic Propositions ($AP$)</strong> that hold true in $s$.
 
 An infinite execution path (trace) starting from $s_0 \in S_0$ is an infinite sequence of states $\pi = s_0, s_1, s_2, \dots$ such that $(s_i, s_{i+1}) \in R$ for all $i \ge 0$.

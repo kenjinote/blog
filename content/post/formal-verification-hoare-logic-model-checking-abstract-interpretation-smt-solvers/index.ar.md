@@ -152,7 +152,7 @@ method BinarySearch(a: array<int>, key: int) returns (index: int)
 
 ### 3.1 بنى كريبك والمنطق الزمني LTL / CTL
 
-في عام 1981، ابتكر <strong>كلارك</strong> و<strong>إيمرسون</strong> و<strong>سيفاكيس</strong> (جائزة تورينغ 2007) تقنية <strong>فحص النماذج (Model Checking)</strong>، بينما طوّر <strong>ليزلي لامبورت</strong> (جائزة تورينغ 2013) لغة <strong>TLA+</strong>. يُنمذج النظام التزامني على هيئة <strong>بنية كريبك (Kripke Structure)</strong> $M = (S, S_0, R, L)$، وتُصاغ خصائصه بالمنطق الزمني الخطي <strong>LTL</strong> أو منطق شجرة الحساب <strong>CTL</strong>:
+نشأ فحص النماذج الزمني من عملين مستقلين: عمل كلارك وإيمرسون عام 1981، وعمل كويّي وسيفاكيس عام 1982. ونال كلارك وإيمرسون وسيفاكيس جائزة تورينغ لعام 2007 لمساهمتهم في تطويره؛ وطوّر ليزلي لامبورت TLA+ ونال جائزة عام 2013 عن إسهاماته في الأنظمة الموزعة والمتزامنة. يُمثّل النظام عادةً بنموذج حالات منتهٍ أو بتجريد منتهٍ، وتُصاغ خصائصه بـ LTL أو CTL. وتعتمد النتيجة على السلوكيات والافتراضات المضمّنة في النموذج. ([Clarke and Lerda, 2007](https://www.cs.cmu.edu/~flerda/publications/clarke07model.pdf); [ACM award announcement](https://www.acm.org/binaries/content/assets/press_releases/turing-award-13b.pdf))
 
 1. <strong>الأمان (Safety — «لا يحدث شيء سيئ أبداً»)</strong>: الاستبعاد المتبادل:
    $$\text{LTL}: \quad \mathbf{G}\, \neg (\text{crit}_1 \land \text{crit}_2) \qquad \text{CTL}: \quad \mathbf{AG}\, \neg (\text{crit}_1 \land \text{crit}_2)$$

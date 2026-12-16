@@ -152,7 +152,7 @@ SMT सॉल्वर Boolean SAT खोज को समर्थित पृ
 
 ### 3.1 क्रिप्के संरचना (Kripke Structure) और LTL / CTL
 
-1981 में <strong>क्लार्क</strong>, <strong>एमर्सन</strong> और <strong>सिफाकिस</strong> (2007 ट्यूरिंग पुरस्कार) ने <strong>मॉडल चेकिंग</strong> का आविष्कार किया, और <strong>लेस्ली लैम्पॉर्ट</strong> (2013 ट्यूरिंग पुरस्कार) ने <strong>TLA+</strong> विकसित किया। सिस्टम को <strong>क्रिप्के संरचना</strong> $M = (S, S_0, R, L)$ के रूप में मॉडल किया जाता है और इसके गुणों को <strong>LTL</strong> या <strong>CTL</strong> में लिखा जाता है:
+समय-संबंधी मॉडल चेकिंग की शुरुआत Clarke और Emerson के स्वतंत्र 1981 के काम तथा Queille और Sifakis के 1982 के स्वतंत्र काम से हुई। Clarke, Emerson और Sifakis को मॉडल चेकिंग विकसित करने में योगदान के लिए 2007 का ट्यूरिंग पुरस्कार मिला। Leslie Lamport ने TLA+ विकसित किया और वितरित तथा समवर्ती प्रणालियों में योगदान के लिए 2013 का ट्यूरिंग पुरस्कार प्राप्त किया। सिस्टम को आम तौर पर सीमित अवस्था वाले मॉडल या सीमित अमूर्तन के रूप में दर्शाया जाता है और गुण LTL या CTL में लिखे जाते हैं। निष्कर्ष मॉडल में शामिल व्यवहारों और मान्यताओं तक सीमित होते हैं। ([Clarke and Lerda, 2007](https://www.cs.cmu.edu/~flerda/publications/clarke07model.pdf); [ACM award announcement](https://www.acm.org/binaries/content/assets/press_releases/turing-award-13b.pdf))
 
 1. <strong>सुरक्षा (Safety — "कुछ भी बुरा कभी नहीं होता")</strong>: म्यूचुअल एक्सक्लूजन:
    $$\text{LTL}: \quad \mathbf{G}\, \neg (\text{crit}_1 \land \text{crit}_2) \qquad \text{CTL}: \quad \mathbf{AG}\, \neg (\text{crit}_1 \land \text{crit}_2)$$

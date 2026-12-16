@@ -152,7 +152,7 @@ Dalam **eksekusi simbolik**, alat memakai masukan simbolik. Pada setiap percaban
 
 ### 3.1 Struktur Kripke dan Logika Temporal LTL / CTL
 
-Pada tahun 1981, <strong>Clarke</strong>, <strong>Emerson</strong>, dan <strong>Sifakis</strong> (Turing Award 2007) menciptakan <strong>Model Checking</strong>, sementara <strong>Leslie Lamport</strong> (Turing Award 2013) mengembangkan <strong>TLA+</strong>. Sistem konkuren dimodelkan sebagai <strong>Struktur Kripke</strong> $M = (S, S_0, R, L)$ dan dispesifikasikan menggunakan <strong>LTL</strong> atau <strong>CTL</strong>:
+Model checking temporal berkembang dari karya independen Clarke dan Emerson (1981), serta Queille dan Sifakis (1982). Clarke, Emerson, dan Sifakis berbagi Turing Award 2007 atas kontribusi mereka dalam mengembangkan teknik ini. Leslie Lamport mengembangkan TLA+ dan menerima Turing Award 2013 atas kontribusinya pada sistem terdistribusi dan konkuren. Sistem biasanya direpresentasikan sebagai model berhingga atau abstraksi berhingga, lalu propertinya dinyatakan dalam LTL atau CTL. Hasil pemeriksaan berlaku pada model dan asumsi yang dikodekan. ([Clarke and Lerda, 2007](https://www.cs.cmu.edu/~flerda/publications/clarke07model.pdf); [ACM award announcement](https://www.acm.org/binaries/content/assets/press_releases/turing-award-13b.pdf))
 
 1. <strong>Keselamatan (Safety — "Hal buruk tidak pernah terjadi")</strong>: Mutual exclusion:
    $$\text{LTL}: \quad \mathbf{G}\, \neg (\text{crit}_1 \land \text{crit}_2) \qquad \text{CTL}: \quad \mathbf{AG}\, \neg (\text{crit}_1 \land \text{crit}_2)$$

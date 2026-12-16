@@ -152,7 +152,7 @@ SMT-решатель расширяет булев поиск SAT поддерж
 
 ### 3.1 Структуры Крипке и темпоральная логика LTL / CTL
 
-В 1981 году <strong>Кларк</strong>, <strong>Эмерсон</strong> и <strong>Сифакис</strong> (премия Тьюринга 2007) изобрели <strong>проверку моделей (Model Checking)</strong>, а <strong>Лесли Лэмпорт</strong> (премия Тьюринга 2013) создал <strong>TLA+</strong>. Система моделируется как <strong>структура Крипке</strong> $M = (S, S_0, R, L)$, а её свойства записываются в <strong>LTL</strong> или <strong>CTL</strong>:
+Временная проверка моделей возникла из независимых работ Кларка и Эмерсона (1981), а также Куэйля и Сифакиса (1982). Кларк, Эмерсон и Сифакис совместно получили премию Тьюринга 2007 года за вклад в развитие этой техники. Лесли Лэмпорт разработал TLA+ и получил премию Тьюринга 2013 года за вклад в распределённые и конкурентные системы. Обычно систему представляют конечной моделью состояний или конечной абстракцией, а свойства задают в LTL или CTL. Выводы относятся к закодированной модели и её предположениям. ([Clarke and Lerda, 2007](https://www.cs.cmu.edu/~flerda/publications/clarke07model.pdf); [ACM award announcement](https://www.acm.org/binaries/content/assets/press_releases/turing-award-13b.pdf))
 
 1. <strong>Безопасность (Safety — «Ничего плохого никогда не происходит»)</strong>: Взаимное исключение:
    $$\text{LTL}: \quad \mathbf{G}\, \neg (\text{crit}_1 \land \text{crit}_2) \qquad \text{CTL}: \quad \mathbf{AG}\, \neg (\text{crit}_1 \land \text{crit}_2)$$

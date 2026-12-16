@@ -155,7 +155,7 @@ Bei der **symbolischen Ausführung** verwendet das Werkzeug symbolische Eingaben
 
 ### 3.1 Kripke-Strukturen, LTL / CTL, Sicherheit (Safety) und Lebendigkeit (Liveness)
 
-Für nebenläufige und verteilte Protokolle erfanden <strong>Edmund M. Clarke</strong>, <strong>E. Allen Emerson</strong> und <strong>Joseph Sifakis</strong> 1981 das <strong>Model Checking</strong> (Turing Award 2007), während <strong>Leslie Lamport</strong> <strong>TLA+</strong> entwickelte (Turing Award 2013). Ein System wird als <strong>Kripke-Struktur</strong> $M = (S, S_0, R, L)$ modelliert und mit <strong>Linearer Temporaler Logik (LTL)</strong> oder <strong>Computation Tree Logic (CTL)</strong> (Amir Pnueli, 1977) spezifiziert:
+Die zeitliche Modellprüfung ging aus unabhängigen Arbeiten von Clarke und Emerson (1981) sowie Queille und Sifakis (1982) hervor. Clarke, Emerson und Sifakis erhielten 2007 den Turing Award für ihre Beiträge zur Entwicklung des Model Checking. Leslie Lamport entwickelte TLA+ und erhielt den Turing Award 2013 für seine Beiträge zu verteilten und nebenläufigen Systemen. Das System wird üblicherweise als endliches Zustandsmodell oder endliche Abstraktion dargestellt; Eigenschaften werden mit LTL oder CTL formuliert. Ergebnisse gelten für das kodierte Modell und seine Annahmen. ([Clarke and Lerda, 2007](https://www.cs.cmu.edu/~flerda/publications/clarke07model.pdf); [ACM award announcement](https://www.acm.org/binaries/content/assets/press_releases/turing-award-13b.pdf))
 
 1. <strong>Sicherheit (Safety — „Nichts Schlimmes passiert jemals“)</strong>: Gegenseitiger Ausschluss (Mutual Exclusion):
    $$\text{LTL}: \quad \mathbf{G}\, \neg (\text{crit}_1 \land \text{crit}_2) \qquad \text{CTL}: \quad \mathbf{AG}\, \neg (\text{crit}_1 \land \text{crit}_2)$$

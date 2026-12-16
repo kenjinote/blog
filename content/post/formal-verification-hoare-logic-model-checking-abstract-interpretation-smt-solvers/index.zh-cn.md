@@ -166,7 +166,7 @@ SMT 求解器在布尔 SAT 搜索上结合受支持的背景理论，例如线�
 
 ### 3.1 克里普克结构（Kripke Structure）与时序逻辑（LTL / CTL）
 
-对于操作系统锁、CPU缓存一致性协议以及Amazon S3、DynamoDB等24小时运行的<strong>并发与分布式反应式系统（Reactive Systems）</strong>，2007年图灵奖得主<strong>克拉克（Clarke）</strong>、<strong>爱默生（Emerson）</strong>、<strong>希法基斯（Sifakis）</strong>创立了<strong>模型检测（Model Checking, 1981）</strong>，2013年图灵奖得主<strong>莱斯利·兰伯特（Leslie Lamport）</strong>创立了 <strong>TLA+</strong>。
+时序模型检测源于两组独立研究：Clarke 与 Emerson 于1981年的工作，以及 Queille 与 Sifakis 于1982年的工作。Clarke、Emerson 和 Sifakis 因推动模型检测的发展共同获得2007年图灵奖。Leslie Lamport 开发了 TLA+，并因对分布式与并发系统的贡献获得2013年图灵奖。系统通常表示为有限状态模型或有限抽象，其性质用 LTL 或 CTL 描述。验证结论仅适用于模型中编码的行为和假设。 ([Clarke and Lerda, 2007](https://www.cs.cmu.edu/~flerda/publications/clarke07model.pdf); [ACM award announcement](https://www.acm.org/binaries/content/assets/press_releases/turing-award-13b.pdf))
 
 系统被建模为克里普克结构 $M = (S, S_0, R, L)$。利用阿米尔·普努埃利（Amir Pnueli）引入的<strong>线性时序逻辑（LTL）</strong>与<strong>计算树逻辑（CTL）</strong>，我们可以精确刻画系统的两类核心属性：
 
