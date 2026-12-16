@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/index.id.md": {
+      "source": "post/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/index.ja.md",
+      "reviewedAt": "2026-12-17",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "sourceHash": "f0959a205ddd40f678552fdcfb752fb7cfd6775e380e36e9b4b16b64e94b26cc",
+      "translationHash": "d7dc9d9abdc5d14d5ec4f19a2212edfdfbd6adfa1453d2d5351df667812c3f02",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the full Indonesian edition against the Japanese source and topic records: finite-testing scope; Halting/Rice limits; sound over-approximation; Hoare/wp and termination; Dafny binary search; SMT/symbolic execution; finite-model assumptions, LTL/CTL and fairness; SPIN/Büchi, BDD/BMC/k-induction/IC3; DynamoDB; Ariane 5; abstract interpretation/Astrée; numerical domains; Coq/Rocq, Lean, Isabelle, CompCert and seL4; comparison and AI conclusion. The Indonesian edition is concise; the claims and limits stated in it were checked."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Indonesian terminology for properti ekstensional, fungsi komputabel parsial, correctness partial/total, weakest precondition, ranking function, SMT, Kripke structure, safety/liveness, Büchi automata, Galois connection, widening and proof kernels."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared 2^128 input count/year estimate, Rice scope, soundness implication, Hoare/wp rules, binary-search invariants and decreases measure, LTL/CTL formulas, Buechi-product condition, BMC bounds, abstract interpretation Galois/post-fixpoint conditions, numeric-domain costs and case-study values with Japanese/topic records. Indonesian render produced 56 KaTeX expressions without errors."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Java and Dafny executable token sequences match the English/Japanese detailed editions after comments/formatting are ignored. The concise Indonesian edition omits the optional Python simulation and separate C example. Code was checked statically, not executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "The Indonesian source has 33 unique external URLs; all render as href targets. All 13 locale alternate URLs resolve in the article-slice build. There are 14 hreflang annotations including x-default; x-default and ja point to the same Japanese URL."
+        }
+      },
+      "summary": "Completed a full-edition AI comparison of the current Indonesian translation against Japanese and article topic-level records. Removed repeated liveness/fairness and numeric-domain complexity paragraphs. Verified formulas, Java/Dafny code tokens, citation targets and the generated Indonesian page. This concise edition does not claim structural parity.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native Indonesian editor has signed off.",
+        "Java and Dafny examples were compared statically, not executed.",
+        "The Indonesian edition is concise and omits the optional Python simulation and separate C example; it condenses the source structure.",
+        "Local article-slice rendering and href checks passed; full-site build, deployment and live-site verification remain pending.",
+        "The sitewide review queue remains in progress."
+      ]
+    }
+  }
+}

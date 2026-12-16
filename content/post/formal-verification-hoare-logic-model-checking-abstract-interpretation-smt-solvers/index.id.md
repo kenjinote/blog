@@ -159,7 +159,6 @@ Model checking temporal berkembang dari karya independen Clarke dan Emerson (198
 2. <strong>Kehidupan (Liveness — "Hal baik pada akhirnya pasti terjadi")</strong>: Bebas kelaparan (Starvation Freedom):
    $$\text{LTL}: \quad \mathbf{G}\, (\text{req}_1 \implies \mathbf{F}\, \text{crit}_1) \qquad \text{CTL}: \quad \mathbf{AG}\, (\text{req}_1 \implies \mathbf{AF}\, \text{crit}_1)$$
 
-Rumus ini menyatakan persyaratan kemajuan, tetapi tidak dengan sendirinya menjamin implementasi benar-benar maju. Jika kemajuan bergantung pada penjadwalan, nyatakan asumsi keadilan untuk aksi terkait; tanpanya, model dapat mengizinkan proses yang selalu dapat dijalankan untuk ditunda tanpa batas.
 
 Rumus liveness ini menyatakan persyaratan kemajuan dalam model, tetapi tidak dengan sendirinya menjamin implementasi akan maju. Jika kemajuan bergantung pada penjadwal, nyatakan asumsi fairness yang relevan di dalam model; tanpa asumsi itu, suatu proses yang siap dijalankan dapat terus ditunda.
 
@@ -236,7 +235,6 @@ Analisis statis umumnya memakai overaproksimasi aman atas keadaan yang dapat dic
 
 Analisis loop mengiterasi keadaan abstrak untuk mendekati titik tetap. <strong>Operator widening (∇)</strong> mempercepat konvergensi dengan mengekstrapolasi rantai yang terus meningkat, sehingga tercapai post-fixpoint yang sound dalam jumlah langkah terbatas. Narrowing dapat memperbaiki presisi, tetapi hasilnya bergantung pada operator dan urutan iterasi, dan umumnya bukan titik tetap abstrak terkecil. [Makalah asli Cousot dan Cousot (1977)](https://www.di.ens.fr/~cousot/COUSOTpapers/publications.www/CousotCousot-POPL-77-ACM-p238--252-1977.pdf)
 
-Biayanya juga berbeda: penutupan standar Difference Bound Matrix (DBM) untuk domain oktagon memerlukan waktu $O(n^3)$ untuk kendala rasional/riil; penanganan bilangan bulat berpresisi tinggi dapat mencapai $O(n^4)$ dalam kasus terburuk; operasi pada polihedra cembung memiliki kompleksitas eksponensial dalam kasus terburuk terhadap dimensinya. Biaya praktis bergantung pada representasi dan operasinya.
 
 ## 5. Pilar 4: Pembukti Teorema Interaktif (Coq / Lean 4 / Isabelle) dan Perbandingan Lengkap
 
