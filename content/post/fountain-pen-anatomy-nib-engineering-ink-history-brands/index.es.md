@@ -178,7 +178,7 @@ La decoración tradicional de la laca comprende técnicas distintas. En maki-e s
 
 ---
 
-## 8. Conclusion: Por que amamos la pluma estilografica en la era digital
+## 8. Conclusión: Por qué amamos la pluma estilográfica en la era digital
 
 Los teclados y los teléfonos permiten escribir y compartir textos con rapidez. La estilográfica ofrece otra forma de escribir a mano sobre papel, en la que también se perciben el peso del instrumento y el movimiento del plumín.
 

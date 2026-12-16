@@ -1,5 +1,5 @@
 ---
-title: "Anatomi dan Estetika Kriya Pena Bulu: Risalah Komprehensif dari Metalurgi Mata Pena dan Dinamika Fluida hingga Merek Bersejarah dan Vintage Jepang"
+title: "Anatomi dan Estetika Kriya Pulpen Tinta: Risalah Komprehensif dari Metalurgi Mata Pena dan Dinamika Fluida hingga Merek Bersejarah dan Vintage Jepang"
 description: "Eksplorasi teknis mendalam tentang kapilaritas dan mekanisme Slip & Seal, mekanika elastisitas nib emas 14K/18K/21K dan asahan iridium, kimia oksidasi tinta iron gall, mekanisme piston sekrup diferensial, Montblanc 149, Pelikan M800, Sailor Naginata-Togi, hingga Pilot Capless."
 date: "2026-10-03T21:20:00+09:00"
 slug: "fountain-pen-anatomy-nib-engineering-ink-history-brands"
@@ -47,7 +47,7 @@ Pelikan menyatakan bahwa mereka memperoleh paten mekanisme piston diferensial da
 
 ---
 
-## 3. Anatomi dan Arsitektur Fisik Pena Bulu
+## 3. Anatomi dan Arsitektur Fisik Pulpen Tinta
 
 
 ### 3.1 Geometri Mata Pena: Dinamika Fluida Celah dan Lubang Pernapasan
@@ -122,7 +122,7 @@ Bahan bodi dapat memengaruhi bobot, rasa sentuh, dan tampilan; keseimbangan sert
 
 ---
 
-## 6. Sifat Kimia Tinta Pena Bulu
+## 6. Sifat Kimia Tinta Pulpen Tinta
 
 Tinta pena fountain berbeda menurut produk dalam hal zat warna, bahan tambahan, pena yang kompatibel, dan perawatannya. Bab ini memperkenalkan jenis tinta yang umum serta hal-hal yang perlu diperiksa saat menggunakannya.
 
@@ -136,13 +136,13 @@ Tinta iron-gall tradisional umumnya memadukan tanin tumbuhan dengan garam besi, 
 
 Ikuti petunjuk pembersihan khusus untuk pena dan tintanya. Pilot menganjurkan pencucian dengan air untuk perawatan rutin serta memperingatkan agar nib dan feed tidak ditarik dari section dan permukaan pena tidak dibersihkan dengan alkohol. Untuk tinta pigmen dan iron-gall, periksa petunjuk produk; jangan gunakan vitamin C, amonia, atau pembersih asam/basa buatan sendiri kecuali secara tegas dianjurkan produsen. Jika endapan menetap, gunakan cairan pembersih yang disetujui untuk model tersebut atau hubungi layanan produsen. [Petunjuk perawatan Pilot](https://www.pilot.co.jp/support/fountain/1122817726639.html).
 
-### 6.3 Rekayasa Material Kertas Khusus Pena Bulu: Tomoe River dan Kertas Foolscap
+### 6.3 Rekayasa Material Kertas Khusus Pulpen Tinta: Tomoe River dan Kertas Foolscap
 
 Tomoe River FP tersedia dalam gramatur 52 g/m². Bobot yang tipis saja tidak menentukan perilaku saat ditulisi: tembus bayang, rembes, dan bulu tinta bergantung pada versi kertas, tinta, dan pena. “Foolscap” secara historis merujuk pada nama dan ukuran kertas; produk modern dengan nama tersebut berbeda menurut produsennya. Tsubame Note menjelaskan bahwa “Tsubame Neutral Foolscap” miliknya adalah kertas tulis yang tidak menggunakan pewarna fluoresen. Lihat [lembar produk Tomoe River FP dari SAKAE Technical Paper](https://www.sakaetp.co.jp/pdf/2025_11.pdf) dan [informasi kertas Tsubame Note](https://www.tsubamenote.co.jp/).
 
 ---
 
-## 7. Ulasan Merek Pena Bulu Ternama Dunia dan Jepang
+## 7. Ulasan Merek Pulpen Tinta Ternama Dunia dan Jepang
 
 Bab ini membahas beberapa contoh dari produsen Eropa, Amerika, dan Jepang. Spesifikasi serta ketersediaan berbeda menurut model, generasi, dan pasar; contoh ini bukan peringkat.
 
@@ -172,13 +172,13 @@ Penulisan yang tidak lancar dapat disebabkan oleh ketidakselarasan tine, posisi 
 
 ---
 
-### 7.4 Kriya Tradisional Jepang dan Pena Bulu: Keindahan Seni Maki-e, Chinkin, dan Raden
+### 7.4 Kriya Tradisional Jepang dan Pulpen Tinta: Keindahan Seni Maki-e, Chinkin, dan Raden
 
 Hiasan pernis tradisional mencakup beberapa teknik. Pada maki-e, motif digambar dengan pernis, ditaburi serbuk logam, lalu dilapisi dan dipoles berulang kali. Chinkin mengukir permukaan berpernis kemudian mengisi alur dengan pernis dan lembaran atau serbuk emas. Raden memasang kepingan tipis cangkang ke dalam pernis lalu memolesnya. Tahapannya berbeda menurut karya dan seniman. [Panduan teknik Namiki](https://www.pilot-namiki.com/en/technique/); [proses Chinkin](https://www.pilot-namiki.com/en/technique/chinkin.html).
 
 ---
 
-## 8. Penutup: Mengapa Kita Tetap Mencintai Pena Bulu di Era Digital
+## 8. Penutup: Mengapa Kita Tetap Mencintai Pulpen Tinta di Era Digital
 
 Papan ketik dan ponsel memudahkan kita mengetik dan membagikan teks dengan cepat. Pena fountain menawarkan cara lain untuk menulis tangan di atas kertas, sambil merasakan bobot alat dan gerakan mata penanya.
 
