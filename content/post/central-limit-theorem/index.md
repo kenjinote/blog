@@ -6,7 +6,7 @@ image: "eyecatch.jpg"
 categories: ["mathematics", "statistics"]
 tags: ["Central Limit Theorem", "Probability", "Data Science", "Python"]
 slug: "central-limit-theorem"
-lastmod: 2026-11-24T00:00:00+09:00
+lastmod: 2026-12-16T00:00:00+09:00
 ---
 
 ## 1. はじめに
@@ -43,10 +43,10 @@ $$
 
 ```mermaid
 graph TD
-    A["母集団の分布（正規分布でなくてもよい）"] --> B["サイズ n の標本を何度も抽出"]
-    B --> C["各標本の平均を計算"]
-    C --> D["多数の標本平均の分布を調べる"]
-    D --> E["n が増えると標準化した分布は標準正規分布に近づく"]
+    A["独立同分布・有限分散の母集団（正規分布でなくてもよい）"] --> B["サイズnの標本を抽出"]
+    B --> C["標本平均を計算"]
+    C --> D["標本平均を標準化"]
+    D --> E["Zₙ の分布 → N(0,1)"]
 ```
 
 ## 4. Pythonによるシミュレーション
@@ -120,7 +120,7 @@ plt.show()
 
 ### 付録 2: 適用条件と定理の意味
 
-本文で扱う基本形では、$X_1,\ldots,X_n$ が独立同分布で、有限の平均 $\mu$ と有限かつ正の分散 $0<\sigma^2<\infty$ を持つことが必要です。「どんな分布でも」という説明は、この条件の範囲で理解してください。正規分布に近づくのは標準化した和や標本平均の分布であり、個々の観測値の分布が変わるわけではありません。
+ここでは基本形の十分条件として、$X_1,\ldots,X_n$ が独立同分布で、有限の平均 $\mu$ と有限かつ正の分散 $0<\sigma^2<\infty$ を持つ場合を扱います。追加条件の下で成立するより一般的な形もあり、たとえば独立だが同一分布でない変数を扱う結果があります。
 
 ### 付録 3: 標準誤差と[大数の法則](https://kenji.blog/p/law-of-large-numbers/)
 
@@ -130,7 +130,8 @@ $$
 E[\bar X_n]=\mu,\qquad \operatorname{Var}(\bar X_n)=\frac{\sigma^2}{n},\qquad \operatorname{SE}(\bar X_n)=\frac{\sigma}{\sqrt n}.
 $$
 
-標本数を4倍にすると標準誤差は半分になります。[大数の法則](https://kenji.blog/p/law-of-large-numbers/)は標本平均が $\mu$ に近づくことを述べ、中心極限定理はその周囲の揺らぎを $\sqrt{n}$ 倍した分布の形を述べます。
+大数の法則は標本平均が確率収束で $\mu$ に近づくことを述べます。中心極限定理は、標本平均の周りの揺らぎを $\sqrt{n}$ 倍したときの分布の形を述べます。
+
 
 ### 付録 4: 特性関数による証明の補足
 
@@ -155,3 +156,6 @@ $$
 ## 参考資料
 
 - [MIT 18.05: Central Limit Theorem and the Law of Large Numbers](https://math.mit.edu/~dav/05.dir/class6-prep.pdf)
+
+
+- J. W. Lindeberg, “Eine neue Herleitung des Exponentialgesetzes in der Wahrscheinlichkeitsrechnung,” *Mathematische Zeitschrift* 15 (1922), 211–225. [DOI](https://doi.org/10.1007/BF01494395)

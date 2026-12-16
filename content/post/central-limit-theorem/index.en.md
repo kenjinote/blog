@@ -6,7 +6,7 @@ image: "eyecatch.jpg"
 categories: ["mathematics", "statistics"]
 tags: ["Central Limit Theorem", "Probability", "Data Science", "Python"]
 slug: "central-limit-theorem"
-lastmod: 2026-11-24T00:00:00+09:00
+lastmod: 2026-12-16T00:00:00+09:00
 ---
 
 ## 1. Introduction
@@ -43,10 +43,10 @@ To visually understand how the Central Limit Theorem works, here is a process di
 
 ```mermaid
 graph TD
-    A["Population distribution (need not be normal)"] --> B["Repeatedly draw samples of size n"]
-    B --> C["Calculate the mean of each sample"]
-    C --> D["Examine the distribution of many sample means"]
-    D --> E["As n increases, the standardized distribution approaches the standard normal"]
+    A["I.i.d. population (finite variance; not necessarily normal)"] --> B["Draw size-n samples"]
+    B --> C["Compute sample means"]
+    C --> D["Standardize sample means"]
+    D --> E["Distribution of Zₙ → N(0,1)"]
 ```
 
 ## 4. Simulation with Python
@@ -120,7 +120,7 @@ The history of the Central Limit Theorem is deep, originating from Abraham de Mo
 
 ### Appendix 2: Application Conditions and the Meaning of the Theorem
 
-In the basic form discussed in this text, it is required that $X_1,\ldots,X_n$ are independent and identically distributed, with a finite mean $\mu$ and a finite, positive variance $0<\sigma^2<\infty$. Please understand the explanation "any distribution" within the scope of these conditions. What approaches a normal distribution is the distribution of the standardized sum or sample mean, and the distribution of the individual observations does not change.
+The iid assumptions with finite mean $\mu$ and finite positive variance $0<\sigma^2<\infty$ are sufficient conditions for the basic form discussed here. More general versions also hold under additional conditions, including results for independent, non-identically distributed variables.
 
 ### Appendix 3: Standard Error and the [Law of Large Numbers](https://kenji.blog/en/p/law-of-large-numbers/)
 
@@ -130,7 +130,8 @@ $$
 E[\bar X_n]=\mu,\qquad \operatorname{Var}(\bar X_n)=\frac{\sigma^2}{n},\qquad \operatorname{SE}(\bar X_n)=\frac{\sigma}{\sqrt n}.
 $$
 
-Quadrupling the sample size halves the standard error. The [law of large numbers](/en/p/law-of-large-numbers/) states that the sample mean approaches $\mu$, and the Central Limit Theorem describes the shape of the distribution by multiplying the fluctuation around it by $\sqrt{n}$.
+The law of large numbers states that the sample mean converges in probability to $\mu$. The central limit theorem describes the distributional shape of fluctuations around it after scaling by $\sqrt{n}$.
+
 
 ### Appendix 4: Supplementary Proof Using Characteristic Functions
 
@@ -155,3 +156,5 @@ The [Cauchy](https://kenji.blog/en/p/cauchy/) distribution has neither a finite 
 ## References
 
 - [MIT 18.05: Central Limit Theorem and the Law of Large Numbers](https://math.mit.edu/~dav/05.dir/class6-prep.pdf)
+
+- J. W. Lindeberg, “Eine neue Herleitung des Exponentialgesetzes in der Wahrscheinlichkeitsrechnung,” *Mathematische Zeitschrift* 15 (1922), 211–225. [DOI](https://doi.org/10.1007/BF01494395)

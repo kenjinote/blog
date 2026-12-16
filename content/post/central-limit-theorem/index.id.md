@@ -2,7 +2,7 @@
 title: "Teorema limit pusat: syarat dan pendekatan normal untuk rata-rata sampel"
 description: "Penjelasan terperinci tentang Teorema Limit Pusat, salah satu teorema paling penting dalam statistik, dari pemahaman intuitif hingga bukti matematika dan simulasi dengan Python."
 date: 2026-09-14T13:20:38+09:00
-lastmod: 2026-11-24T00:00:00+09:00
+lastmod: 2026-12-16T00:00:00+09:00
 image: "eyecatch.jpg"
 categories: ["mathematics", "statistics"]
 tags: ["Teorema Limit Pusat", "Probabilitas", "Ilmu Data", "Python"]
@@ -43,10 +43,10 @@ Untuk memahami secara visual bagaimana Teorema Limit Pusat bekerja, berikut adal
 
 ```mermaid
 graph TD
-    A["Distribusi populasi (tidak harus normal)"] --> B["Ambil sampel berukuran n berulang kali"]
-    B --> C["Hitung rata-rata setiap sampel"]
-    C --> D["Amati distribusi banyak rata-rata sampel"]
-    D --> E["Saat n meningkat, distribusi terstandardisasi mendekati normal standar"]
+    A["Populasi i.i.d. (varians terbatas; tak harus normal)"] --> B["Ambil sampel ukuran n"]
+    B --> C["Hitung rata-rata sampel"]
+    C --> D["Standarkan rata-rata sampel"]
+    D --> E["Distribusi Zₙ → N(0,1)"]
 ```
 
 ## 4. Simulasi dengan Python
@@ -120,7 +120,7 @@ Sejarah Teorema Limit Pusat sangat panjang, bermula dari Abraham de Moivre yang 
 
 ### Lampiran 2: Kondisi Aplikasi dan Arti Teorema
 
-Dalam bentuk dasar yang dibahas dalam teks ini, disyaratkan bahwa $X_1,\ldots,X_n$ adalah independen dan terdistribusi identik, dengan rata-rata berhingga $\mu$ dan varians positif berhingga $0<\sigma^2<\infty$. Harap pahami penjelasan "distribusi apa pun" dalam cakupan kondisi ini. Yang mendekati distribusi normal adalah distribusi dari jumlah terstandarisasi atau rata-rata sampel, dan distribusi pengamatan individu tidak berubah.
+Asumsi i.i.d. dengan rata-rata hingga $\mu$ dan varians positif hingga $0<\sigma^2<\infty$ merupakan syarat cukup untuk bentuk dasar yang dibahas di sini. Dengan syarat tambahan, teorema limit pusat juga memiliki bentuk yang lebih umum, termasuk untuk variabel independen yang tidak berdistribusi identik.
 
 ### Lampiran 3: Galat Baku dan [Hukum Bilangan Besar](https://kenji.blog/id/p/law-of-large-numbers/)
 
@@ -130,7 +130,8 @@ $$
 E[\bar X_n]=\mu,\qquad \operatorname{Var}(\bar X_n)=\frac{\sigma^2}{n},\qquad \operatorname{SE}(\bar X_n)=\frac{\sigma}{\sqrt n}.
 $$
 
-Jika ukuran sampel menjadi empat kali lebih besar, galat baku turun menjadi setengahnya. [Hukum bilangan besar](/id/p/law-of-large-numbers/) menyatakan bahwa rata-rata sampel mendekati $\mu$, dan Teorema Limit Pusat menggambarkan bentuk distribusi dengan mengalikan fluktuasi di sekitarnya dengan $\sqrt{n}$.
+Hukum bilangan besar menyatakan bahwa rata-rata sampel konvergen dalam probabilitas ke $\mu$. Teorema limit pusat menjelaskan bentuk distribusi fluktuasi di sekitarnya setelah diskalakan dengan $\sqrt{n}$.
+
 
 ### Lampiran 4: Bukti Tambahan Menggunakan Fungsi Karakteristik
 
@@ -155,3 +156,6 @@ Distribusi [Cauchy](https://kenji.blog/id/p/cauchy/) tidak memiliki rata-rata be
 ## Referensi
 
 - [MIT 18.05: Central Limit Theorem and the Law of Large Numbers](https://math.mit.edu/~dav/05.dir/class6-prep.pdf)
+
+
+- J. W. Lindeberg, “Eine neue Herleitung des Exponentialgesetzes in der Wahrscheinlichkeitsrechnung,” *Mathematische Zeitschrift* 15 (1922), 211–225. [DOI](https://doi.org/10.1007/BF01494395)

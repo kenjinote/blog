@@ -1,0 +1,237 @@
+{
+  "version": 1,
+  "article": "post/central-limit-theorem",
+  "updatedAt": "2026-12-16",
+  "reviewer": "Codex (AI)",
+  "kind": "ai",
+  "status": "full_scope_ai_review_complete_pending_updated_build_and_publication",
+  "source": {
+    "file": "post/central-limit-theorem/index.md",
+    "hash": "3c9f641bcb5fa75c09f5e22349b492bcb8be4829782c3265b166e0c0e0fac3c6",
+    "editions": 1
+  },
+  "translations": {
+    "post/central-limit-theorem/index.ar.md": {
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "3c9f641bcb5fa75c09f5e22349b492bcb8be4829782c3265b166e0c0e0fac3c6",
+      "translationHash": "5f58cb0c483fe062c362917dd525bb992c8283c6c10dd1f9a9c5f9912d784ef3",
+      "checks": {
+        "meaning": "checked",
+        "terminology": "checked",
+        "mathematics": "checked",
+        "code": "checked",
+        "links": "checked"
+      }
+    },
+    "post/central-limit-theorem/index.de.md": {
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "3c9f641bcb5fa75c09f5e22349b492bcb8be4829782c3265b166e0c0e0fac3c6",
+      "translationHash": "037744f25cd478115ba35489500952b395c87a530809545a3e7083621d8dad40",
+      "checks": {
+        "meaning": "checked",
+        "terminology": "checked",
+        "mathematics": "checked",
+        "code": "checked",
+        "links": "checked"
+      }
+    },
+    "post/central-limit-theorem/index.en.md": {
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "3c9f641bcb5fa75c09f5e22349b492bcb8be4829782c3265b166e0c0e0fac3c6",
+      "translationHash": "0714e6e59ee70948e15b8456d9e7c902e03cefd2b784c6ceb29dff8e293b3044",
+      "checks": {
+        "meaning": "checked",
+        "terminology": "checked",
+        "mathematics": "checked",
+        "code": "checked",
+        "links": "checked"
+      }
+    },
+    "post/central-limit-theorem/index.es.md": {
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "3c9f641bcb5fa75c09f5e22349b492bcb8be4829782c3265b166e0c0e0fac3c6",
+      "translationHash": "8cfc16de06159b7066d552bfec01c01ececc618ddd1a433301409f76f442e995",
+      "checks": {
+        "meaning": "checked",
+        "terminology": "checked",
+        "mathematics": "checked",
+        "code": "checked",
+        "links": "checked"
+      }
+    },
+    "post/central-limit-theorem/index.fr.md": {
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "3c9f641bcb5fa75c09f5e22349b492bcb8be4829782c3265b166e0c0e0fac3c6",
+      "translationHash": "611bdf5f0e4ce1af04981d8d6787f3ea3eff2487351d47f28d6f0d459b1a9074",
+      "checks": {
+        "meaning": "checked",
+        "terminology": "checked",
+        "mathematics": "checked",
+        "code": "checked",
+        "links": "checked"
+      }
+    },
+    "post/central-limit-theorem/index.hi.md": {
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "3c9f641bcb5fa75c09f5e22349b492bcb8be4829782c3265b166e0c0e0fac3c6",
+      "translationHash": "01cd59cac08700e4fcdef7ff1b73fe775be13ab23206c638df479889c66cd931",
+      "checks": {
+        "meaning": "checked",
+        "terminology": "checked",
+        "mathematics": "checked",
+        "code": "checked",
+        "links": "checked"
+      }
+    },
+    "post/central-limit-theorem/index.id.md": {
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "3c9f641bcb5fa75c09f5e22349b492bcb8be4829782c3265b166e0c0e0fac3c6",
+      "translationHash": "0f7646de8cabc78c888f74234e0157faadfd607017ef25457c08d148315925ec",
+      "checks": {
+        "meaning": "checked",
+        "terminology": "checked",
+        "mathematics": "checked",
+        "code": "checked",
+        "links": "checked"
+      }
+    },
+    "post/central-limit-theorem/index.ko.md": {
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "3c9f641bcb5fa75c09f5e22349b492bcb8be4829782c3265b166e0c0e0fac3c6",
+      "translationHash": "6bb3b41b518c4c09a1fdaa9f19761fc00fc1ceee9e8ca7e340d955c3a04648c6",
+      "checks": {
+        "meaning": "checked",
+        "terminology": "checked",
+        "mathematics": "checked",
+        "code": "checked",
+        "links": "checked"
+      }
+    },
+    "post/central-limit-theorem/index.pt.md": {
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "3c9f641bcb5fa75c09f5e22349b492bcb8be4829782c3265b166e0c0e0fac3c6",
+      "translationHash": "52cc76f4fb048513d2df21f20df04fd3477ec54d7ff6b30978ab21725e59f399",
+      "checks": {
+        "meaning": "checked",
+        "terminology": "checked",
+        "mathematics": "checked",
+        "code": "checked",
+        "links": "checked"
+      }
+    },
+    "post/central-limit-theorem/index.ru.md": {
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "3c9f641bcb5fa75c09f5e22349b492bcb8be4829782c3265b166e0c0e0fac3c6",
+      "translationHash": "a00a56fc18f6417f3f5cf60ed7e0738081cf603035213ece8c4c18529a59e40a",
+      "checks": {
+        "meaning": "checked",
+        "terminology": "checked",
+        "mathematics": "checked",
+        "code": "checked",
+        "links": "checked"
+      }
+    },
+    "post/central-limit-theorem/index.th.md": {
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "3c9f641bcb5fa75c09f5e22349b492bcb8be4829782c3265b166e0c0e0fac3c6",
+      "translationHash": "daca7caefe11b82efb7dc6d54c5c1c8f0c19f53eff1f8c936fd48a740f64a2d6",
+      "checks": {
+        "meaning": "checked",
+        "terminology": "checked",
+        "mathematics": "checked",
+        "code": "checked",
+        "links": "checked"
+      }
+    },
+    "post/central-limit-theorem/index.zh-cn.md": {
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "3c9f641bcb5fa75c09f5e22349b492bcb8be4829782c3265b166e0c0e0fac3c6",
+      "translationHash": "f4fe882500c019b0631b8c32396af6efc858a6ab70ca1b4e2e855046adf167de",
+      "checks": {
+        "meaning": "checked",
+        "terminology": "checked",
+        "mathematics": "checked",
+        "code": "checked",
+        "links": "checked"
+      }
+    },
+    "post/central-limit-theorem/index.zh-tw.md": {
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "3c9f641bcb5fa75c09f5e22349b492bcb8be4829782c3265b166e0c0e0fac3c6",
+      "translationHash": "13348d5eea4d97efc8106a35920e07512643eb382a1a62b835961a8d2a21c9f0",
+      "checks": {
+        "meaning": "checked",
+        "terminology": "checked",
+        "mathematics": "checked",
+        "code": "checked",
+        "links": "checked"
+      }
+    }
+  },
+  "scope": {
+    "editions": 14,
+    "translations": 13,
+    "checks": [
+      "meaning",
+      "terminology",
+      "mathematics",
+      "code",
+      "links"
+    ],
+    "displayEquations": 4,
+    "codeSamples": [
+      "Python simulation (AST matched across 13 localized copies; not executed)"
+    ],
+    "localizedLinksChecked": true
+  },
+  "findings": [
+    "Revalidated all changed passages in 14 editions; the previous full-scope review covered unchanged sections.",
+    "Corrected all diagrams to state iid sampling and finite variance; normality is not required of the population.",
+    "Qualified non-identically distributed CLT extensions with an explicit additional-conditions requirement.",
+    "Clarified probability convergence versus distributional convergence in the law-of-large-numbers comparison.",
+    "Reviewed the complete Thai edition, including equations, code, proof explanation, links and references; verified its Python statements match the Japanese source.",
+    "Confirmed Lindeberg citation title, author, journal, year, volume, issue and pages against the Springer publisher record and archived original article.",
+    "Reread the complete Thai edition, including equations, code, proof explanation, links and references; verified its Python statements match the Japanese source."
+  ],
+  "sources": [
+    "NIST CSRC glossary, Central Limit Theorem: https://csrc.nist.gov/glossary/term/central_limit_theorem",
+    "MIT OpenCourseWare, Theory of Probability, Lecture 15: https://ocw.mit.edu/courses/18-175-theory-of-probability-spring-2014/20b9ab92704112083d78d0af846ac13f_MIT18_175S14_Lecture15.pdf",
+    "Lindeberg 1922 DOI: https://doi.org/10.1007/BF01494395",
+    "Lindeberg original article archive: https://zenodo.org/records/2412242",
+    "University of Michigan lecture notes, independent non-identical CLT and Lindeberg condition: https://websites.umich.edu/itobasco/courses/NYU/LimitThms1.pdf#page=33"
+  ],
+  "build": {
+    "command": "hugo --contentDir .tmp/clt-content-20261216/content --destination .tmp/clt-content-20261216/public",
+    "hugoVersion": "v0.139.0 extended",
+    "exitCode": 0,
+    "generatedLocalizedArticlePages": 14,
+    "renderedChecks": "All 14 localized article pages exist; each rendered diagram label, additional-conditions phrase, and Lindeberg DOI is present in its page HTML.",
+    "warnings": [
+      "The article-only staged build warns about absent search, archives and JSON home layouts.",
+      "The theme has missing Portuguese translations for interface labels.",
+      "No browser visual, assistive-technology or deployed-page review was performed."
+    ],
+    "fullSiteAttempt": "Interrupted after memory use reached approximately 8 GB; used the isolated 14-edition build instead."
+  },
+  "integration": {
+    "status": "current_workspace_changes_pending_commit_and_push",
+    "note": "Review corrections and their hashes are present in C:\\work\\kenji.blog; this is not publication."
+  },
+  "publication": {
+    "status": "not_published",
+    "postPublicationChecks": "pending integration, release and deployment"
+  }
+}

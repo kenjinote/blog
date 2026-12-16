@@ -2,7 +2,7 @@
 title: "中央極限定理（CLT）：樣本平均數趨近常態分配的條件與原理"
 description: "詳細解說統計學中最重要的定理之一：中央極限定理。從直觀理解、數學證明到使用Python進行模擬驗證，為您深入剖析。"
 date: 2026-09-14T13:20:38+09:00
-lastmod: 2026-11-24T00:00:00+09:00
+lastmod: 2026-12-16T00:00:00+09:00
 image: "eyecatch.jpg"
 categories: ["mathematics", "statistics"]
 tags: ["中央極限定理", "機率論", "資料科學", "Python"]
@@ -43,10 +43,10 @@ $$
 
 ```mermaid
 graph TD
-    A["母體分布（不必是常態分布）"] --> B["反覆抽取樣本數為 n 的樣本"]
-    B --> C["計算每個樣本的平均值"]
-    C --> D["觀察多個樣本平均值的分布"]
-    D --> E["隨著 n 增加，標準化後的分布趨近標準常態分布"]
+    A["i.i.d.母體（有限變異數；不必服從常態分配）"] --> B["抽取樣本數為n的樣本"]
+    B --> C["計算樣本平均值"]
+    C --> D["將樣本平均值標準化"]
+    D --> E["Zₙ 的分布 → N(0,1)"]
 ```
 
 ## 4. 使用Python進行模擬
@@ -120,9 +120,9 @@ plt.show()
 
 ### 附錄 2：適用條件與定理的含義
 
-在本文探討的基本形式中，要求 $X_1,\ldots,X_n$ 獨立同分配，且具有有限平均數 $\mu$ 與有限正變異數 $0<\sigma^2<\infty$。請在這一條件的範圍內理解「無論什麼分配」的說法。趨近於常態分配的是標準化後的和或樣本平均數的分配，而不是各個觀測值的分配發生了改變。
+本文討論的基本形式中，獨立同分配、有限平均數 $\mu$ 與有限正變異數 $0<\sigma^2<\infty$ 是一組充分條件。在附加條件下，中央極限定理還有更一般的形式，例如適用於獨立但不同分配的隨機變數。
 
-### 附錄 3：標準誤與大數法則
+### 附錄 3：標準誤與[大數法則](/zh-tw/p/law-of-large-numbers/)
 
 由獨立性可知，樣本平均數的期望值與變異數如下。標準誤是樣本平均數的標準差，而不是單筆觀測值的標準差。
 
@@ -130,7 +130,8 @@ $$
 E[\bar X_n]=\mu,\qquad \operatorname{Var}(\bar X_n)=\frac{\sigma^2}{n},\qquad \operatorname{SE}(\bar X_n)=\frac{\sigma}{\sqrt n}.
 $$
 
-將樣本數增加至4倍，標準誤將減半。[大數法則](/zh-tw/p/law-of-large-numbers/)闡述了樣本平均數趨近於 $\mu$，而中央極限定理則描述了其周圍的波動放大 $\sqrt{n}$ 倍後的分配形狀。
+大數法則指出樣本平均數依機率收斂至 $\mu$。中央極限定理則描述偏離該值的波動在乘以 $\sqrt{n}$ 縮放後所呈現的分配形狀。
+
 
 ### 附錄 4：基於特徵函數證明的補充
 
@@ -155,3 +156,6 @@ $$
 ## 參考資料
 
 - [MIT 18.05: Central Limit Theorem and the Law of Large Numbers](https://math.mit.edu/~dav/05.dir/class6-prep.pdf)
+
+
+- J. W. Lindeberg, “Eine neue Herleitung des Exponentialgesetzes in der Wahrscheinlichkeitsrechnung,” *Mathematische Zeitschrift* 15 (1922), 211–225. [DOI](https://doi.org/10.1007/BF01494395)
