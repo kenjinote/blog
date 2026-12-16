@@ -65,7 +65,7 @@ Untuk memperlihatkan cara kerja ketidakadilan testimonial sistematis, Fricker me
 
 Sisi balik dari defisit kredibilitas adalah <strong>kelebihan kredibilitas (Credibility Excess)</strong>: ketika seorang pembicara menerima kepercayaan melebihi kompetensi nyatanya semata-mata karena identitas sosialnya yang memiliki privilese (pria kulit putih, kaya, berpendidikan elit).
 
-Sebagaimana dibuktikan oleh filsuf <strong>José Medina</strong> dalam <em>The Epistemology of Resistance</em> (2013), kredibilitas adalah <strong>konsep relasional, komparatif, dan kompetitif</strong>. Di ruang sidang atau ruang periksa medis, memberikan kelebihan kredibilitas kepada kelompok berprivilese (seperti Tom Ripley atau keluarga Ewell) secara langsung berarti merampas kredibilitas kelompok terpinggirkan. Lebih jauh lagi, hidup terus-menerus dalam buaian kelebihan kredibilitas merusak karakter epistemik kelompok berprivilese dan melahirkan tiga <strong>keburukan epistemik (Epistemic Vices)</strong>:
+Menurut filsuf <strong>José Medina</strong> dalam <em>The Epistemology of Resistance</em> (2013), kredibilitas adalah <strong>konsep relasional, komparatif, dan kompetitif</strong>. Di ruang sidang atau ruang periksa medis, memberikan kelebihan kredibilitas kepada kelompok berprivilese (seperti Tom Ripley atau keluarga Ewell) secara langsung berarti merampas kredibilitas kelompok terpinggirkan. Lebih jauh lagi, hidup terus-menerus dalam buaian kelebihan kredibilitas merusak karakter epistemik kelompok berprivilese dan melahirkan tiga <strong>keburukan epistemik (Epistemic Vices)</strong>:
 1. <strong>Arogansi epistemik (Epistemic Arrogance)</strong>: Ilusi kemahatahuan dan ketidakbersalahan kognitif.
 2. <strong>Kemalasan epistemik (Epistemic Laziness)</strong>: Hilangnya motivasi untuk mempelajari titik buta privilese sendiri serta realitas kaum tertindas.
 3. <strong>Ketertutupan pikiran (Closed-mindedness)</strong>: Penolakan defensif terhadap setiap kesaksian yang menggugat tatanan mapan.
@@ -74,7 +74,7 @@ Sebagaimana dibuktikan oleh filsuf <strong>José Medina</strong> dalam <em>The E
 
 ## Bab 3: Model Formal Bayes untuk Diskon Kredibilitas
 
-Kita dapat memformalkan secara matematis defisit dan kelebihan kredibilitas menggunakan <strong>pembaruan keyakinan Bayes (Bayesian Belief Updating)</strong>.
+Untuk mengilustrasikan bagaimana penilaian kredibilitas yang bias dapat memengaruhi pembaruan keyakinan, kita dapat memakai contoh Bayes. Interpolasi $\delta_{\text{bias}}$ berikut merupakan model pedagogis yang diperkenalkan di sini; ini bukan rumus Fricker ataupun ukuran empiris prasangka nyata.
 
 Misalkan seorang pendengar memberikan probabilitas awal (prior) $P(H) \in (0, 1)$ terhadap suatu proposisi $H$ (misalnya: “Pasien mengalami iskemia miokard akut” atau “Terdakwa tidak bersalah”). Pembicara $S$ memberikan kesaksian $E_S$ yang mendukung $H$. Berdasarkan teorema Bayes, probabilitas akhir (posterior) adalah:
 
@@ -91,13 +91,13 @@ $$\hat{\Lambda}_S(\delta_{\text{bias}}) = \frac{(1 - \delta_{\text{bias}}) c_S +
 Dari persamaan ini dapat diturunkan tiga implikasi utama:
 * Ketika $\delta_{\text{bias}} = 0$ (tanpa prasangka), $\hat{\Lambda}_S(0) = \frac{c_S}{f_S} = \Lambda_S$: pembaruan keyakinan berlangsung adil dan rasional.
 * Ketika $0 < \delta_{\text{bias}} < 1$ dan $c_S > f_S$, berlaku tegas $\hat{\Lambda}_S(\delta_{\text{bias}}) < \Lambda_S$, yang menghasilkan keyakinan posterior lebih rendah dari semestinya: $\hat{P}(H \mid E_S) < P^*(H \mid E_S)$. Selisih $\Delta C_S = \Lambda_S - \hat{\Lambda}_S(\delta_{\text{bias}}) > 0$ mengukur besaran <strong>defisit kredibilitas</strong>.
-* Ketika $\delta_{\text{bias}} \to 1$ (prasangka mutlak, seperti pada juri <em>To Kill a Mockingbird</em>), $\hat{\Lambda}_S(1) = 1$, sehingga $\hat{P}(H \mid E_S) = P(H)$: kesaksian pembicara mengalami <strong>peniadaan epistemik total (Epistemic Nullification)</strong>.
+* Dalam contoh ini, $\hat{\Lambda}_S(1)=f_S/c_S=1/\Lambda_S$; bukti bahkan dapat berbalik arah. Pembaruan netral ($\hat{\Lambda}_S=1$) terjadi saat $\delta_{\text{bias}}=1/2$. Hasil ini mengikuti asumsi formula, bukan skala universal prasangka nyata.
 
 Dalam bentuk log-odds setelah $T$ kesaksian berurutan:
 
 $$\log \frac{P_T(H)}{1 - P_T(H)} = \log \frac{P_0(H)}{1 - P_0(H)} + \sum_{t=1}^{T} w_{S_t} \log \Lambda_{S_t}$$
 
-Ketika bobot identitas kelompok marginal ditekan secara sistematis ($w_M \ll 1$) dan bobot kelompok berprivilese diperbesar ($w_P > 1$), khazanah pengetahuan publik secara struktural akan menyempit mengikuti bias kelas penguasa.
+Jika suatu model agregasi secara sistematis memberi bobot lebih rendah pada kesaksian kelompok marginal ($w_M \ll 1$) dan lebih tinggi pada kelompok berprivilese ($w_P > 1$), hasil kolektif dapat bergeser ke perspektif kelompok berprivilese. Arah dan besarnya efek bergantung pada asumsi serta data model.
 
 ---
 
@@ -152,37 +152,62 @@ flowchart TD
 
 ### 5.2 Carmita Wood dan Lahirnya Konsep “Pelecehan Seksual”
 
-Kasus paradigmatik yang diangkat Fricker adalah kisah <strong>Carmita Wood</strong> pada tahun 1975. Bekerja sebagai staf administrasi di departemen fisika nuklir Universitas Cornell, Wood selama bertahun-tahun mengalami sentuhan fisik paksa, sindiran cabul, dan intimidasi dari seorang profesor ternama. Menderita nyeri kronis parah akibat stres, ia akhirnya mengundurkan diri. Namun saat mengajukan tunjangan pengangguran dan harus mengisi alasan berhenti bekerja pada formulir resmi, ia terbentur pada kekosongan konseptual mutlak: dalam bahasa Inggris dan hukum Amerika tahun 1975 hanya dikenal istilah “godaan kantor (flirting)” atau kejahatan ekstrem “pemerkosaan”, tetapi <strong>tidak ada satu kata pun untuk menamai intimidasi seksual sistematis di tempat kerja</strong>. Terpaksa menulis “alasan pribadi”, permohonannya pun ditolak.
+Kasus terkenal yang dibahas Fricker adalah kisah <strong>Carmita Wood</strong> pada tahun 1975. Bekerja sebagai staf administrasi di departemen fisika nuklir Universitas Cornell, Wood selama bertahun-tahun mengalami sentuhan fisik paksa, sindiran cabul, dan intimidasi dari seorang profesor ternama. Menderita nyeri kronis parah akibat stres, ia akhirnya mengundurkan diri. Namun saat mengajukan tunjangan pengangguran dan harus mengisi alasan berhenti bekerja pada formulir resmi, saat itu istilah “pelecehan seksual” belum menjadi kategori yang dikenal luas dalam wacana publik dan tempat kerja untuk menamai pengalaman seperti itu. Ini tidak berarti bahwa sebelumnya tidak ada kata atau pengaduan mengenai perilaku terkait. Terpaksa menulis “alasan pribadi”, permohonannya pun ditolak.
 
-Barulah setelah bergabung dengan kelompok penyadaran feminis (<em>Consciousness-Raising Group</em>) yang dipandu oleh <strong>Lin Farley</strong>, Wood dan perempuan lainnya menyadari bahwa mereka mengalami mimpi buruk yang sama, lalu bersama-sama menempa konsep baru: <strong>“pelecehan seksual” (Sexual Harassment)</strong>. Ditemukannya konsep tersebut meruntuhkan isolasi hermeneutik dan membuka jalan bagi perlindungan hukum—sebagaimana istilah “depresi pascapersalinan”, “gaslighting”, “mikroagresi”, dan “neurodiversitas”.
+Barulah setelah bergabung dengan kelompok penyadaran feminis (<em>Consciousness-Raising Group</em>) yang dipandu oleh <strong>Lin Farley</strong>, Wood dan perempuan lainnya mengenali kesamaan pengalaman mereka dan turut membangun kategori publik untuk menamainya: <strong>“pelecehan seksual” (Sexual Harassment)</strong>. Ditemukannya konsep tersebut meruntuhkan isolasi hermeneutik dan membuka jalan bagi perlindungan hukum—sebagaimana istilah “depresi pascapersalinan”, “gaslighting”, “mikroagresi”, dan “neurodiversitas”.
 
-### 5.3 Ketidaktahuan Hermeneutik yang Disengaja (Willful Hermeneutical Ignorance)
+### 5.3 Wendy Sanford dan depresi pascapersalinan
+
+Pada akhir 1960-an di Boston, <strong>Wendy Sanford</strong> menceritakan depresi berat yang dialaminya setelah melahirkan dalam sebuah lokakarya kesehatan perempuan. Harapan bahwa menjadi ibu harus selalu membahagiakan membuat pengalaman itu sulit dikenali dan diungkapkan. Melalui percakapan dengan ibu-ibu lain, ia menemukan istilah “depresi pascapersalinan” (Postpartum Depression), yang membantunya memahami pengalaman tersebut. Contoh ini menunjukkan kesenjangan dalam sumber daya konseptual bersama; bukan berarti orang yang terdampak sama sekali tidak memiliki pemahaman atau istilah di komunitasnya sendiri.
+
+### 5.4 Ketidaktahuan Hermeneutik yang Disengaja (Willful Hermeneutical Ignorance)
 
 Sebagaimana ditunjukkan oleh <strong>Gaile Pohlhaus Jr.</strong> (2012) dan Kristie Dotson, kelompok marginal sering kali telah mengembangkan sumber daya konseptual alternatif yang kaya di dalam komunitas mereka sendiri. Masalahnya sering kali terletak pada penolakan aktif kelompok dominan untuk mempelajari, mengakui, atau mengadopsi perangkat konseptual yang telah diciptakan oleh kelompok tertindas tersebut—fenomena yang disebut Pohlhaus sebagai <strong>ketidaktahuan hermeneutik yang disengaja (Willful Hermeneutical Ignorance)</strong> dan disebut Dotson sebagai <strong>ketidakadilan kontributif (Contributory Injustice)</strong>.
 
 ---
 
-## Bab 6: Tantangan Kontemporer: Kedokteran Klinis dan Kecerdasan Buatan (AI)
+## Bab 6: Penerapan kontemporer dalam kedokteran, organisasi, dan AI
 
-| Dimensi | Ketidakadilan Testimonial | Ketidakadilan Hermeneutik | Ketidaktahuan Hermeneutik yang Disengaja / Kontributif |
+| Dimensi | Ketidakadilan testimonial | Ketidakadilan hermeneutik | Ketidaktahuan disengaja / ketidakadilan kontributif |
 | :--- | :--- | :--- | :--- |
-| <strong>Tingkat operasi</strong> | Pertukaran wacana dan evaluasi bukti | Repertoar kolektif konsep dan bahasa | Eksklusi kuasa antar-sistem konseptual |
-| <strong>Penyebab langsung</strong> | Prasangka identitas negatif pada pendengar ($\delta_{\text{bias}} > 0$) | Eksklusi dari praktik penciptaan makna | Penolakan kelompok dominan mengadopsi konsep minoritas |
-| <strong>Mekanisme kunci</strong> | Defisit ($\hat{\Lambda}_S < \Lambda_S$) dan kelebihan kredibilitas | Kekosongan hermeneutik (Hermeneutical Lacuna) | Pertahanan kognitif dan monopoli epistemik |
-| <strong>Kasus tipikal</strong> | Marge Sherwood, Tom Robinson, pengabaian nyeri medis | Carmita Wood sebelum istilah “pelecehan seksual” (1975) | Penyangkalan rasisme struktural atau sindrom kronis |
-| <strong>Jalur koreksi</strong> | Kesadaran kritis reflektif, kebajikan testimonial | Kelompok penyadaran, inovasi konseptual | Kerendahan hati epistemik, reformasi institusi & LLM |
+| <strong>Tingkat</strong> | Pertukaran kesaksian dan evaluasi bukti | Konsep dan bahasa bersama | Asimetri kuasa antar-sistem konseptual |
+| <strong>Penyebab mungkin</strong> | Prasangka identitas negatif pada pendengar ($\delta_{\text{bias}}>0$) | Eksklusi dari praktik pembentukan makna | Penolakan mengakui konsep yang dikembangkan kelompok marginal |
+| <strong>Mekanisme</strong> | Defisit atau kelebihan kredibilitas | Kekosongan hermeneutik | Pertahanan kognitif dan monopoli penafsiran |
+| <strong>Contoh</strong> | Marge Sherwood, Tom Robinson, pengalaman pasien | Carmita Wood sebelum istilahnya mapan di ruang publik | Mengabaikan sumber konseptual kelompok marginal |
+| <strong>Tanggapan mungkin</strong> | Meninjau penilaian kredibilitas secara kritis | Mendengarkan dan mengembangkan konsep bersama | Kerendahan hati epistemik dan reformasi institusi |
 
-### 6.1 Ketidakadilan Epistemik dalam Kedokteran Klinis dan Psikiatri
+### 6.1 Ketidakadilan epistemik dalam kedokteran klinis dan psikiatri
 
-Penelitian <strong>Havi Carel</strong> dan Ian James Kidd membuktikan betapa sistem layanan kesehatan mereproduksi kedua ketidakadilan ini:
-* <strong>Diskon sistematis atas kesaksian pasien</strong>: Keluhan nyeri hebat dari perempuan, minoritas rasial, atau pasien penyakit kronis tak kasatmata (endometriosis, fibromialgia, Long COVID) jauh lebih sering dianggap sebagai “kecemasan” atau “dramatisasi” dibandingkan keluhan serupa dari pasien pria kulit putih.
-* <strong>Alienasi hermeneutik</strong>: Skala biomedis standar kerap membungkam pengalaman fenomenologis subjektif yang dialami pasien.
+Penelitian <strong>Havi Carel</strong> dan Ian James Kidd menganalisis bagaimana ketidakadilan epistemik dapat muncul dalam layanan kesehatan. Ketimpangan pengetahuan dan kuasa antara pasien dan tenaga medis dapat membuat sebagian kesaksian tentang rasa sakit atau penyakit tidak ditanggapi serius. Prasangka gender atau ras dapat berperan, tetapi dampaknya bergantung pada kondisi, konteks layanan, dan desain penelitian. Klaim khusus mengenai obat pereda nyeri, salah diagnosis, atau keterlambatan diagnosis memerlukan dukungan studi klinis. Kategori biomedis yang baku juga dapat menyisakan sedikit ruang bagi narasi pengalaman hidup pasien.
 
-### 6.2 Ketidakadilan Epistemik Algoritmik dalam Model Bahasa Besar (LLM)
+### 6.2 Tata kelola organisasi dan batas “keamanan psikologis”
 
-Di era kecerdasan buatan generatif, ketidakadilan epistemik dikodekan ke dalam matriks bobot <strong>model bahasa besar (LLM)</strong> dan sistem keputusan otomatis:
-1. <strong>Ketidakadilan testimonial terotomatisasi</strong>: Algoritma triase medis, kelayakan kredit, atau penilaian peradilan yang dilatih dengan data historis yang bias secara otomatis memberikan bobot kredibilitas lebih rendah pada laporan kelompok rentan.
-2. <strong>Penghapusan hermeneutik algoritmik</strong>: Karena korpus pelatihan dan penyelarasan (RLHF) LLM didominasi secara masif oleh bahasa Inggris dan kerangka konseptual hegemonik Barat, bahasa masyarakat adat, epistemologi Selatan Global (Global South), dan pengalaman komunitas lokal terpinggirkan ke tepi ruang penyematan (Embedding Space), mengancam terjadinya homogenisasi hermeneutik digital berskala global.
+Mengundang pegawai untuk berbicara tidak menjamin bahwa masukan mereka didengar atau ditindaklanjuti. Perbedaan status, takut akan pembalasan, dan formulir yang tidak mencerminkan pengalaman kerja sehari-hari dapat mempertahankan kebisuan. Organisasi dapat meninjau bagaimana laporan dicatat, diteruskan, diselidiki, dan ditanggapi, serta menyediakan mekanisme banding dan perlindungan dari pembalasan. Keamanan psikologis dapat membantu, tetapi tidak dengan sendirinya menghapus relasi kuasa atau ketidakadilan epistemik.
+
+### 6.3 Ketidakadilan epistemik algoritmik: pertanyaan tentang model bahasa besar
+
+Peneliti mulai menerapkan kerangka ketidakadilan epistemik pada sistem pembelajaran mesin dan model bahasa besar (LLM). Ini merupakan risiko yang perlu dinilai, bukan klaim bahwa semua sistem menunjukkan dampak yang sama:
+
+1. <strong>Data dan kemungkinan marginalisasi hermeneutik</strong>: Korpus berbeda menurut bahasa, sumber, dan metode pengumpulan. Keterwakilan yang terbatas bagi bahasa, dialek, atau komunitas tertentu dapat memengaruhi kinerja dan jawaban. Sistem yang dimaksud perlu dievaluasi sebelum menarik kesimpulan umum.
+2. <strong>Penilaian kredibilitas otomatis</strong>: Sistem penskoran yang menggunakan label historis atau variabel pengganti dapat mengulang atau memperbesar ketimpangan tertentu. Dampaknya bergantung pada tujuan, data, penerapan, dan audit sistem.
+
+## Bab 7: Praktik dan institusi untuk keadilan epistemik
+
+Menangani ketidakadilan epistemik memerlukan kewaspadaan pribadi dan prosedur institusional. Langkah berikut merupakan usulan yang perlu dinilai sesuai konteks, bukan solusi universal.
+
+### 7.1 Keadilan testimonial: meninjau penilaian kredibilitas
+
+Kebajikan keadilan testimonial mengajak pendengar untuk bertanya apakah rasa percaya atau ragu didasarkan pada bukti yang tersedia atau dipengaruhi prasangka tentang identitas sosial pembicara. Ini bukan berarti setiap klaim harus diterima tanpa pemeriksaan; stereotip tidak seharusnya menggantikan penilaian atas alasan dan bukti.
+
+### 7.2 Keadilan hermeneutik: mendengarkan pengalaman yang sulit dinamai
+
+Ketika seseorang kesulitan menjelaskan pengalamannya, pendengar dapat bertanya istilah mana yang terasa tidak tepat dan apa yang dapat membantu memperjelas pengalaman itu. Ruang dialog perlu memungkinkan orang yang terdampak ikut membentuk dan memperbarui kategori bersama.
+
+### 7.3 Desain institusional: menindaklanjuti kesaksian
+
+Anonimisasi dapat mengurangi sebagian bias dalam penilaian, tetapi tidak memperbaiki eksklusi yang terjadi sebelumnya dan tidak cocok untuk semua situasi. Dalam rapat, mengaitkan kembali suatu gagasan dengan orang yang mengusulkannya dapat mencegah pengambilalihan kredit. Prosedur juga perlu menetapkan siapa yang meninjau dan menjawab laporan serta bagaimana pelapor dilindungi dari pembalasan.
+
+**Bacaan lanjutan:** [Miranda Fricker, *Epistemic Injustice*](https://academic.oup.com/book/32817); [Kristie Dotson, “Tracking Epistemic Violence”](https://doi.org/10.1111/j.1527-2001.2011.01177.x); [José Medina, “The Relevance of Credibility Excess”](https://doi.org/10.1080/02691728.2010.534568); [Havi Carel dan Ian James Kidd tentang ketidakadilan epistemik di layanan kesehatan](https://doi.org/10.1007/s11019-014-9560-2); [Elizabeth Anderson tentang keadilan epistemik institusional](https://doi.org/10.1080/02691728.2011.652211).
 
 ---
 

@@ -1,30 +1,32 @@
 ---
-title: "El algoritmo de Euclides: Cálculo rápido del MCD y el algoritmo más antiguo de la humanidad"
-date: "2026-09-24T19:44:38+09:00"
+title: "Algoritmo de Euclides: cálculo eficiente del máximo común divisor"
 description: "Una guía completa sobre el algoritmo de Euclides para calcular el máximo común divisor (MCD), que abarca su mecánica, implementación, complejidad, el teorema de Lamé, el algoritmo de Euclides extendido y sus aplicaciones en la criptografía RSA."
 slug: "euclidean-algorithm"
 date: 2026-09-20T15:00:00+09:00
+lastmod: 2026-12-13T00:00:00+09:00
 image: "eyecatch.jpg"
 categories: ["mathematics"]
 tags: ["algorithm", "math", "python", "cpp", "gcd", "cryptography"]
 ---
 
-# ¿Qué es el algoritmo de [Euclides](https://kenji.blog/es/p/euclid/)?
+# ¿Qué es el algoritmo de Euclides?
 
-El **algoritmo de [Euclides](https://kenji.blog/es/p/euclid/)** (Euclidean algorithm) es un método eficiente para calcular el máximo común divisor (MCD) de dos números naturales (o enteros). Descrito alrededor del año 300 a.C. por el antiguo matemático griego [Euclides](https://kenji.blog/es/p/euclid/) en el Libro VII de su tratado matemático "Elementos" (Elements), es ampliamente conocido como uno de los "algoritmos más antiguos de la humanidad".
+El algoritmo de Euclides es un método iterativo para hallar el máximo común divisor (MCD) de dos enteros no negativos, excluido el par (0, 0). Las proposiciones 1–2 del libro VII de los *Elementos* describen procedimientos repetidos para encontrar una medida común. La forma moderna con cociente y resto expresa la misma idea básica, pero el origen exacto del método y que Euclides lo inventara no están establecidos. Véase la [proposición 2 del libro VII](https://www.claymath.org/library/historical/euclid/files/elem.7.2.html).
 
-La forma más ingenua de encontrar el MCD es calcular la factorización prima de ambos números y multiplicar los factores primos comunes. Sin embargo, a medida que los números crecen, la complejidad computacional de la factorización prima en sí misma se vuelve enorme, lo que dificulta su resolución en un tiempo realista. Por otro lado, al utilizar el **algoritmo de [Euclides](https://kenji.blog/es/p/euclid/)** , es posible calcular el MCD extremadamente rápido, incluso para números gigantescos que abarcan miles de dígitos.
+El método repite divisiones con resto y no necesita factorizar ninguno de los números. Calcula MCD de forma eficiente incluso para enteros grandes. Su número de pasos crece logarítmicamente con los valores de entrada; esto cuenta divisiones, no el coste de cada división con enteros de precisión arbitraria.
 
 ## Teorema básico y mecánica
 
 Sea $\gcd(a, b)$ el máximo común divisor de dos números naturales $a$ y $b$ (donde $a \ge b$).
-[El algoritmo de Euclides](https://kenji.blog/es/p/euclidean-algorithm/) se basa en el siguiente teorema simple:
+El algoritmo de Euclides se basa en el siguiente teorema simple:
 
 $$
 a = bq + r \implies \gcd(a, b) = \gcd(b, r)
 $$
 
 En otras palabras, utiliza la propiedad: "Cuando $a$ se divide por $b$ , con el cociente $q$ y el resto $r$ , el MCD de $a$ y $b$ es igual al MCD de $b$ y $r$ ."
+
+En esta fórmula, suponga $a\ge b>0$, donde $q$ es el cociente y el resto $r$ cumple $0\le r<b$. Si $b=0$, el algoritmo termina y devuelve $a$.
 
 ### Demostración del teorema
 
@@ -40,7 +42,7 @@ En otras palabras, utiliza la propiedad: "Cuando $a$ se divide por $b$ , con el 
 
 ## Diagrama de flujo del algoritmo
 
-Aprovechando esta propiedad, el algoritmo de [Euclides](https://kenji.blog/es/p/euclid/) realiza divisiones repetidamente hasta que el resto llega a $0$ .
+Aprovechando esta propiedad, el algoritmo de Euclides realiza divisiones repetidamente hasta que el resto llega a $0$ .
 
 ```mermaid
 flowchart TD
@@ -67,6 +69,8 @@ El último divisor restante, $21$ , es el máximo común divisor de $1071$ y $10
 
 En Python, existen métodos que utilizan funciones recursivas y métodos que utilizan bucles `while` . El método de bucle es más rápido porque carece de la sobrecarga de las llamadas a funciones.
 
+La versión recursiva es útil para aprender, pero Python limita la profundidad de recursión; para entradas muy grandes, use la versión con bucle.
+
 ```python
 def gcd_loop(a: int, b: int) -> int:
     """
@@ -89,7 +93,7 @@ print(gcd_loop(1071, 1029))  # Salida: 21
 
 ### Implementación en C++
 
-En C++17 y posteriores, `std::gcd` está estandarizado en el encabezado `<numeric>` , pero si tuviera que implementarlo usted mismo, se vería así:
+En C++17 y posteriores, `std::gcd` está estandarizado en el encabezado `<numeric>` , pero si tuviera que implementarlo usted mismo, se vería así: [cppreference](https://en.cppreference.com/w/cpp/numeric/gcd).
 
 ```cpp
 #include <iostream>
@@ -110,24 +114,28 @@ int main() {
 
 ## Complejidad temporal y teorema de [Lamé](https://kenji.blog/es/p/lame/)
 
-¿Qué tan rápido es el algoritmo de [Euclides](https://kenji.blog/es/p/euclid/)? En cuanto a su complejidad computacional, el **teorema de Lamé** (Lamé's theorem), demostrado por el matemático francés [Gabriel Lamé](https://kenji.blog/es/p/lame/) en 1844, es muy conocido.
+¿Qué tan rápido es el algoritmo de Euclides? En cuanto a su complejidad computacional, el **teorema de Lamé** (Lamé's theorem), demostrado por el matemático francés [Gabriel Lamé](https://kenji.blog/es/p/lame/) en 1844, es muy conocido.
 
 > **Teorema de [Lamé](https://kenji.blog/es/p/lame/)**
-> El número de pasos de división requeridos para aplicar el algoritmo de [Euclides](https://kenji.blog/es/p/euclid/) a dos números naturales $a, b$ ($a > b$) es como máximo $5$ veces el número de dígitos en la representación decimal de $b$ .
+> El número de pasos de división requeridos para aplicar el algoritmo de Euclides a dos números naturales $a, b$ ($a > b$) es como máximo $5$ veces el número de dígitos en la representación decimal de $b$ . [MathWorld](https://mathworld.wolfram.com/LamesTheorem.html).
 
-Como resultado, la complejidad temporal del algoritmo es $O(\log(\min(a, b)))$ .
+Como resultado, la complejidad temporal del algoritmo es [$O(\log(\min(a, b)))$](https://kenji.blog/es/p/time-space-complexity-big-o-notation-examples/) .
+
+Esta cota logarítmica supone que ambas entradas son positivas. Si una de ellas es cero, el bucle termina en una iteración como máximo.
+
+Este es un límite para el número de divisiones; con enteros de precisión arbitraria, el coste de cada división también crece con la longitud de la entrada.
 
 El peor de los casos (donde se maximiza el número de divisiones) ocurre cuando se proporcionan dos números consecutivos de la sucesión de [Fibonacci](https://kenji.blog/es/p/fibonacci/). Por ejemplo, en el proceso de encontrar el MCD de $F_{n+2}$ y $F_{n+1}$ , el cociente es siempre $1$ , transitando continuamente a números de [Fibonacci](https://kenji.blog/es/p/fibonacci/) más pequeños.
 
-## Algoritmo de [Euclides](https://kenji.blog/es/p/euclid/) extendido
+## Algoritmo de Euclides extendido
 
-Una extensión del algoritmo para encontrar enteros $x, y$ que satisfagan la siguiente identidad de Bézout (Bézout's identity), además de encontrar el máximo común divisor, se llama **algoritmo de [Euclides](https://kenji.blog/es/p/euclid/) extendido** (Extended [Euclide](https://kenji.blog/es/p/euclid/)an algorithm).
+Una extensión del algoritmo para encontrar enteros $x, y$ que satisfagan la siguiente identidad de Bézout (Bézout's identity), además de encontrar el máximo común divisor, se llama **algoritmo de Euclides extendido** (Extended Euclidean algorithm).
 
 $$
 ax + by = \gcd(a, b)
 $$
 
-### Implementación del algoritmo de [Euclides](https://kenji.blog/es/p/euclid/) extendido
+### Implementación del algoritmo de Euclides extendido
 
 En el proceso de retorno de las llamadas recursivas, retrocedemos para calcular los coeficientes $x$ e $y$ .
 
@@ -153,10 +161,12 @@ print(f"gcd: {g}, x: {x}, y: {y}")
 
 ## Aplicaciones en la sociedad moderna (Criptografía [RSA](https://kenji.blog/es/p/modern-cryptography-public-key-hash-signature/), etc.)
 
-[El algoritmo de Euclides](https://kenji.blog/es/p/euclidean-algorithm/) extendido no es solo un rompecabezas matemático, sino una tecnología esencial que respalda la sociedad moderna de Internet.
-Un excelente ejemplo es la **criptografía [RSA](https://kenji.blog/es/p/modern-cryptography-public-key-hash-signature/)** . En el proceso de generación de claves del cifrado RSA, es necesario encontrar una clave privada $d$ (inverso modular) que satisfaga $e d \equiv 1 \pmod{\phi(N)}$ para un número dado $e$ y la función indicatriz de Euler $\phi(N)$ .
-Debido a que esto se puede reorganizar en la forma $ed + k\phi(N) = 1$ , podemos usar el algoritmo de [Euclides](https://kenji.blog/es/p/euclid/) extendido para calcular $d$ a velocidades extremadamente altas.
+El algoritmo de Euclides extendido no es solo un rompecabezas matemático, sino una tecnología esencial que respalda la sociedad moderna de Internet.
+Un excelente ejemplo es la **criptografía [RSA](https://kenji.blog/es/p/modern-cryptography-public-key-hash-signature/)** . En el proceso de generación de claves del cifrado RSA, es necesario encontrar una clave privada $d$ (inverso modular) que satisfaga $e d \equiv 1 \pmod{\phi(N)}$ para un número dado $e$ y la [función indicatriz de Euler](https://kenji.blog/es/p/euler/) $\phi(N)$ .
+
+En la generación de claves RSA, se elige $e$ de modo que $\gcd(e, \phi(N))=1$; esta condición garantiza que exista el inverso modular $d$.
+Debido a que esto se puede reorganizar en la forma $ed + k\phi(N) = 1$ , podemos usar el algoritmo de Euclides extendido para calcular $d$ a velocidades extremadamente altas.
 
 ## Conclusión
 
-A pesar de haber sido descubierto hace mucho tiempo en la era antes de Cristo, el algoritmo de [Euclides](https://kenji.blog/es/p/euclid/) continúa sustentando los cimientos de la informática moderna debido a su lógica simplificada y su alta eficiencia computacional. Aunque a menudo es el primer tema que se encuentra al estudiar algoritmos, está repleto de belleza matemática y sentido práctico detrás de escena.
+El libro VII de los *Elementos* conserva un procedimiento antiguo para hallar una medida común, relacionado con este método. Hoy el algoritmo sigue siendo una forma práctica de calcular MCD; su versión extendida también permite hallar inversos modulares usados en RSA.

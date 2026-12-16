@@ -1,0 +1,221 @@
+{
+  "version": 1,
+  "article": "post/euclidean-algorithm",
+  "updatedAt": "2026-12-16",
+  "reviewer": "Codex (AI)",
+  "kind": "ai",
+  "status": "full_scope_ai_review_integrated_unpublished",
+  "source": {
+    "file": "post/euclidean-algorithm/index.md",
+    "hash": "c833d73aad9dc8d5cd7416040e7e92390f09aa3aa4f6c75ecdf3148b2e02075a",
+    "editions": 1
+  },
+  "translations": {
+    "post/euclidean-algorithm/index.ar.md": {
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "c833d73aad9dc8d5cd7416040e7e92390f09aa3aa4f6c75ecdf3148b2e02075a",
+      "translationHash": "4abc798ce431f763ebdf576363394e8add74b876532646a21b3df6c45e874c14",
+      "checks": {
+        "meaning": "checked",
+        "terminology": "checked",
+        "mathematics": "checked",
+        "code": "checked",
+        "links": "checked"
+      }
+    },
+    "post/euclidean-algorithm/index.de.md": {
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "c833d73aad9dc8d5cd7416040e7e92390f09aa3aa4f6c75ecdf3148b2e02075a",
+      "translationHash": "5ecc6664bbd5323b47e3f1df15cdfd25c17df8a3ed4a51099bffa18799916fd6",
+      "checks": {
+        "meaning": "checked",
+        "terminology": "checked",
+        "mathematics": "checked",
+        "code": "checked",
+        "links": "checked"
+      }
+    },
+    "post/euclidean-algorithm/index.en.md": {
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "c833d73aad9dc8d5cd7416040e7e92390f09aa3aa4f6c75ecdf3148b2e02075a",
+      "translationHash": "6f6fc189274ef170bbaa984d73b5ad9f9360346973859fbf12c8268552c2dd6e",
+      "checks": {
+        "meaning": "checked",
+        "terminology": "checked",
+        "mathematics": "checked",
+        "code": "checked",
+        "links": "checked"
+      }
+    },
+    "post/euclidean-algorithm/index.es.md": {
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "c833d73aad9dc8d5cd7416040e7e92390f09aa3aa4f6c75ecdf3148b2e02075a",
+      "translationHash": "dd7312f1f5e848472c9ee91222710894873788d8eb8bfadd7d48ed23d41d3cb0",
+      "checks": {
+        "meaning": "checked",
+        "terminology": "checked",
+        "mathematics": "checked",
+        "code": "checked",
+        "links": "checked"
+      }
+    },
+    "post/euclidean-algorithm/index.fr.md": {
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "c833d73aad9dc8d5cd7416040e7e92390f09aa3aa4f6c75ecdf3148b2e02075a",
+      "translationHash": "8b5e97ea69ad1cfd1e2e0caff536620e6e1eee36a790749af79a799d33239621",
+      "checks": {
+        "meaning": "checked",
+        "terminology": "checked",
+        "mathematics": "checked",
+        "code": "checked",
+        "links": "checked"
+      }
+    },
+    "post/euclidean-algorithm/index.hi.md": {
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "c833d73aad9dc8d5cd7416040e7e92390f09aa3aa4f6c75ecdf3148b2e02075a",
+      "translationHash": "9e84dcffd45fecd3be4ebe5f7bc290517fd2bf884918875e0bb5e051554af3c1",
+      "checks": {
+        "meaning": "checked",
+        "terminology": "checked",
+        "mathematics": "checked",
+        "code": "checked",
+        "links": "checked"
+      }
+    },
+    "post/euclidean-algorithm/index.id.md": {
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "c833d73aad9dc8d5cd7416040e7e92390f09aa3aa4f6c75ecdf3148b2e02075a",
+      "translationHash": "30a4cb2fbb9ba0140aa1deb7cd741218b717375169500f435c8688b3fd5a444b",
+      "checks": {
+        "meaning": "checked",
+        "terminology": "checked",
+        "mathematics": "checked",
+        "code": "checked",
+        "links": "checked"
+      }
+    },
+    "post/euclidean-algorithm/index.ko.md": {
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "c833d73aad9dc8d5cd7416040e7e92390f09aa3aa4f6c75ecdf3148b2e02075a",
+      "translationHash": "7083b4d3d9f2ed85a34db83736e0e5ef82a6194cd1941666b674615ba7739272",
+      "checks": {
+        "meaning": "checked",
+        "terminology": "checked",
+        "mathematics": "checked",
+        "code": "checked",
+        "links": "checked"
+      }
+    },
+    "post/euclidean-algorithm/index.pt.md": {
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "c833d73aad9dc8d5cd7416040e7e92390f09aa3aa4f6c75ecdf3148b2e02075a",
+      "translationHash": "f8157b988f74ee28f7056953a889f8880d8e9f130086ff60aeb8fa8a6794df72",
+      "checks": {
+        "meaning": "checked",
+        "terminology": "checked",
+        "mathematics": "checked",
+        "code": "checked",
+        "links": "checked"
+      }
+    },
+    "post/euclidean-algorithm/index.ru.md": {
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "c833d73aad9dc8d5cd7416040e7e92390f09aa3aa4f6c75ecdf3148b2e02075a",
+      "translationHash": "547ef65e715e58a7ee551e661c36cdd6b957e17f2458c565e8639a25060cc2b7",
+      "checks": {
+        "meaning": "checked",
+        "terminology": "checked",
+        "mathematics": "checked",
+        "code": "checked",
+        "links": "checked"
+      }
+    },
+    "post/euclidean-algorithm/index.zh-cn.md": {
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "c833d73aad9dc8d5cd7416040e7e92390f09aa3aa4f6c75ecdf3148b2e02075a",
+      "translationHash": "11a653f3930a6a4584fbad79217b448d5191ec7d47a1021435435250bd7515e2",
+      "checks": {
+        "meaning": "checked",
+        "terminology": "checked",
+        "mathematics": "checked",
+        "code": "checked",
+        "links": "checked"
+      }
+    },
+    "post/euclidean-algorithm/index.zh-tw.md": {
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "c833d73aad9dc8d5cd7416040e7e92390f09aa3aa4f6c75ecdf3148b2e02075a",
+      "translationHash": "42997c6c4f1d99dcc74371ca01cbe164efbec120a5e0d6d75c31f57139cb790f",
+      "checks": {
+        "meaning": "checked",
+        "terminology": "checked",
+        "mathematics": "checked",
+        "code": "checked",
+        "links": "checked"
+      }
+    }
+  },
+  "scope": {
+    "editions": 13,
+    "translations": 12,
+    "checks": [
+      "meaning",
+      "terminology",
+      "mathematics",
+      "code",
+      "links"
+    ],
+    "displayEquations": 2,
+    "codeSamples": [
+      "Python (two programs; locale copies AST-matched)",
+      "C++ (normalized locale copies matched)"
+    ],
+    "internalLinkTargetsPerLocale": 5,
+    "externalReferences": [
+      "Clay Euclid, Elements VII Proposition 2",
+      "Wolfram MathWorld Lamé’s theorem",
+      "cppreference std::gcd"
+    ]
+  },
+  "findings": [
+    "Added the positive-input precondition and zero-input iteration note to the logarithmic complexity statement in all editions.",
+    "Added missing localized internal references so all editions link to the same five relevant articles; verified targets exist.",
+    "Corrected Indonesian conjunction and removed a redundant Arabic paragraph.",
+    "Confirmed display formulas, worked example, proof, extended GCD/RSA discussion and code align across editions."
+  ],
+  "build": {
+    "command": "Hugo --minify with staged contentDir and audit config override; unrelated global kinds disabled",
+    "hugoVersion": "v0.139.0 extended",
+    "exitCode": 0,
+    "generatedLocalizedArticlePages": 39,
+    "staticHtmlChecks": "Passed: 39 article pages; viewport, duplicate IDs, image alt text, replacement characters and expected page presence checked.",
+    "notes": [
+      "Cumulative build includes three staged articles across 13 locales, not a full production build.",
+      "Portuguese theme i18n warnings remain.",
+      "No browser visual/assistive-technology review or code runtime/compiler test was performed."
+    ]
+  },
+  "integration": {
+    "status": "not_integrated",
+    "reason": "C: drive had 0 bytes free at last check; staged changes remain on D: pending workspace storage.",
+    "patch": "D:/kenji-integrated-article-reviews-20261215.patch"
+  },
+  "publication": {
+    "status": "not_published",
+    "postPublicationChecks": "Pending explicit release and deployment."
+  },
+  "buildEvidence": "docs/translation-review/post/euclidean-algorithm/render-2026-12-16.json"
+}

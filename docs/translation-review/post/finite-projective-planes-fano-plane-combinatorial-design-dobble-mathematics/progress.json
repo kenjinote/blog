@@ -1,0 +1,735 @@
+{
+  "version": 1,
+  "article": "post/finite-projective-planes-fano-plane-combinatorial-design-dobble-mathematics",
+  "updatedAt": "2026-12-16",
+  "status": "full_scope_ai_review_integrated_unpublished",
+  "source": {
+    "path": "post/finite-projective-planes-fano-plane-combinatorial-design-dobble-mathematics/index.ja.md",
+    "sha256Normalized": "d34323f58c30315803decf851c7b300f6a25635f5b44820f1d0c7b74fe67a719",
+    "humanSignoff": false,
+    "sourceChanges": [
+      "Clarified that pairwise card intersection alone does not define a complete finite projective plane or imply a 57-card maximum.",
+      "Restricted order-6/order-10 nonexistence claims to complete projective planes; distinguished them from arbitrary partial or unbalanced decks.",
+      "Removed unsupported speculation about the commercial 55-card count and qualified the unknown manufacturer rationale.",
+      "Added nine mathematical and historical references.",
+      "Corrected the classification table headings to report projective-plane parameters, not a universal deck-size maximum.",
+      "Removed the unsupported claim that even future supercomputers cannot resolve the order-12 existence question; added a reference to the later SAT certificate for the order-10 proof.",
+      "Corrected the order-10 history: the 2021 SAT study reports discrepancies in candidate counts from the 1989 search and 2011 verification, publishes third-party-checkable SAT certificates, and explicitly says the result is not a completely formal proof because supporting results/scripts are not fully formally verified.",
+      "Corrected the Spot It!/Dobble bibliography entry to J.-C. Canonne, M. Fratu, L. Vermeiren, and E. Cartignies, J3eA 21:2028 (2022), DOI 10.1051/j3ea/20222028.",
+      "Removed the false claim that hand construction must hit a contradiction before card 12; the complete order-7 construction itself supplies 57 valid cards. Reframed the candidate count as a large search space rather than an impossibility claim, and clarified that the 57-symbol palette belongs to the complete order-7 plane, not to every deck satisfying the pairwise rule."
+    ]
+  },
+  "confirmedFindings": [
+    "A common-symbol-plus-private-symbol construction can satisfy the pairwise-one-match rule for arbitrarily many cards, so the article’s former blanket impossibility claims for 43-card/111-card decks were too broad.",
+    "The finite projective plane count N=n^2+n+1 and n+1 incidence counts apply when the complete projective-plane axioms hold.",
+    "Order 6 and order 10 nonexistence results concern projective planes, not every deck that obeys the game’s matching rule.",
+    "The stated 55-card production rationale lacked a primary source; it was removed as fact.",
+    "The 2021 SAT paper itself reports count discrepancies in earlier order-10 searches and states that its overall argument is not a completely formal proof; its certifiable SAT searches and this limitation are now described in the Japanese source and all 12 existing translations.",
+    "The J3eA article linked as the Spot It! mathematical reference is by J.-C. Canonne, M. Fratu, L. Vermeiren, and E. Cartignies, not J. D. Phillips, and is not in the Journal of Humanistic Mathematics; the metadata has been corrected in all editions."
+  ],
+  "translations": {
+    "existing": 12,
+    "reviewed": 12,
+    "editedButNotFullyReviewed": [],
+    "pending": "All 12 existing translations have current full-scope AI review records with matching source and translation hashes. Native-language sign-off, exhaustive live external-link reachability, full-site rendered visual/accessibility review, publication, and post-publication verification remain pending.",
+    "reviewedTranslations": [
+      "index.ar.md",
+      "index.de.md",
+      "index.en.md",
+      "index.es.md",
+      "index.fr.md",
+      "index.hi.md",
+      "index.id.md",
+      "index.ko.md",
+      "index.pt.md",
+      "index.ru.md",
+      "index.zh-cn.md",
+      "index.zh-tw.md"
+    ]
+  },
+  "remainingAudit": [
+    "All 12 existing translations have current full-scope AI comparison records against the Japanese source and exact current file hashes; native-language sign-off remains pending.",
+    "Bibliography metadata and references were compared across all editions; external URL reachability was checked selectively, not exhaustively.",
+    "Rendered visual and accessibility inspection, full-site integration build, publication, and post-publication verification remain pending."
+  ],
+  "englishEdition": {
+    "path": "post/finite-projective-planes-fano-plane-combinatorial-design-dobble-mathematics/index.en.md",
+    "sha256Normalized": "859a99e95e20660810616488cf1c11e66e796c4cf73c5336b4fc36c4fb860ebb",
+    "status": "full-scope AI content review current against the corrected source and translation hashes; human language sign-off and publication checks pending",
+    "changes": [
+      "Corrected the misleading manual-search claim to acknowledge the valid 57-card construction and describe the search challenge accurately.",
+      "Removed a duplicate arXiv reference.",
+      "Completed full-scope content review; repaired the incomplete order-6 conclusion and added the exact projective-plane versus arbitrary-deck qualification."
+    ],
+    "reviewedFullScope": true
+  },
+  "partialBuild": {
+    "date": "2026-12-15",
+    "hugoVersion": "0.139.0+extended",
+    "command": "hugo --contentDir <temporary staging directory containing this article bundle> --destination <unique temporary directory> --disableKinds=home,section,taxonomy,term,RSS,sitemap,robotsTXT,404",
+    "exitCode": 0,
+    "renderedArticlePages": 13,
+    "checked": [
+      "All 13 existing article editions (Japanese source plus 12 translations) generated successfully; configured Thai locale has no article edition.",
+      "Every output page contains two Mermaid blocks, zero Unicode replacement characters, and the corrected Betten DOI link."
+    ],
+    "warnings": [
+      "Portuguese common theme i18n labels (toggleMenu, darkMode, readingTime, tableOfContents, builtWith, designedBy, lastUpdatedOn) are missing."
+    ],
+    "limitation": "This initial build note predates the subsequent full-scope AI reviews and translation expansions. Its observation that several editions were abbreviated prompted the review work; it must not be read as the current review status. The current review.json has 12 full-scope AI records, all matching the present source and translation hashes, with all five review categories checked. Native-language sign-off, exhaustive external-link reachability, rendered visual/accessibility inspection, full-site build, publication, and post-publication checks remain pending.",
+    "germanExpansionBuild": {
+      "date": "2026-12-15",
+      "hugoVersion": "0.139.0+extended",
+      "command": "hugo --contentDir <temporary staging directory containing this article bundle> --destination <unique temporary directory> --disableKinds=home,section,taxonomy,term,RSS,sitemap,robotsTXT,404",
+      "exitCode": 0,
+      "renderedArticlePages": 13,
+      "replacementCharacterPages": 0,
+      "warnings": [
+        "Portuguese common-theme i18n keys reported missing: toggleMenu, darkMode, article.tableOfContents, article.readingTime, article.lastUpdatedOn, footer.builtWith, footer.designedBy."
+      ],
+      "limitation": "Static generation and replacement-character scan only. No browser layout/math/diagram visual inspection, full semantic review, external-link sweep, publication or post-publication check."
+    },
+    "arabicReviewBuild": {
+      "date": "2026-12-15",
+      "hugoVersion": "0.139.0+extended",
+      "exitCode": 0,
+      "renderedExistingEditions": 13,
+      "replacementCharacterPages": 0,
+      "arabicMermaidBlocks": 2,
+      "articleHeadingsMatchSource": {
+        "h2": 7,
+        "h3": 13,
+        "h4": 4
+      },
+      "warnings": [
+        "Portuguese common-theme i18n labels are missing."
+      ],
+      "limitations": "Isolated static article build; browser visual/accessibility review, full-site build, publication and post-publication verification remain pending."
+    },
+    "hindiReviewBuild": {
+      "date": "2026-12-15",
+      "hugoVersion": "0.139.0+extended",
+      "exitCode": 0,
+      "renderedExistingEditions": 13,
+      "replacementCharacterPages": 0,
+      "mermaidBlocksByReviewedPage": {
+        "Hindi": 2,
+        "Arabic": 2
+      },
+      "headingCountsMatchSource": {
+        "h2": 7,
+        "h3": 13,
+        "h4": 4
+      },
+      "warnings": [
+        "Portuguese common-theme i18n labels are missing."
+      ],
+      "limitations": "Isolated article build only; browser visual/accessibility review, full-site build, publication and post-publication verification remain pending."
+    },
+    "indonesianReviewBuild": {
+      "date": "2026-12-15",
+      "hugoVersion": "0.139.0+extended",
+      "exitCode": 0,
+      "renderedExistingEditions": 13,
+      "replacementCharacterPages": 0,
+      "mermaidBlocksByReviewedPage": {
+        "Indonesian": 2,
+        "Hindi": 2,
+        "Arabic": 2
+      },
+      "headingCountsMatchSource": {
+        "h2": 7,
+        "h3": 13,
+        "h4": 4
+      },
+      "warnings": [
+        "Portuguese common-theme i18n labels are missing."
+      ],
+      "limitations": "Isolated article build only; browser visual/accessibility review, full-site build, publication and post-publication verification remain pending."
+    },
+    "russianReviewBuild": {
+      "date": "2026-12-15",
+      "hugoVersion": "0.139.0+extended",
+      "exitCode": 0,
+      "renderedExistingEditions": 13,
+      "replacementCharacterPages": 0,
+      "mermaidBlocksByReviewedPage": {
+        "Russian": 2,
+        "Indonesian": 2,
+        "Hindi": 2,
+        "Arabic": 2
+      },
+      "headingCountsMatchSource": {
+        "h2": 7,
+        "h3": 13,
+        "h4": 4
+      },
+      "warnings": [
+        "Portuguese common-theme i18n labels are missing."
+      ],
+      "limitations": "Isolated article build only; browser visual/accessibility review, full-site build, publication and post-publication verification remain pending."
+    }
+  },
+  "germanEdition": {
+    "path": "post/finite-projective-planes-fano-plane-combinatorial-design-dobble-mathematics/index.de.md",
+    "sha256Normalized": "d13fb087be874b5510f491e2a7ff09553a82fbf4aa2a6d80081e281ecb4486e8",
+    "status": "full-scope AI content review current against the corrected source and translation hashes; human language sign-off and publication checks pending",
+    "reviewedFullScope": true,
+    "changes": [
+      "Expanded the edition to match the source section structure, including full Fano, PG(2,7), BIBD/MOLS and order-10/order-12 content.",
+      "Clarified in the body, diagram, and status table that the 2021 SAT paper published checkable certificates but did not claim a completely formal end-to-end proof."
+    ]
+  },
+  "spanishFrenchPortugueseEdits": {
+    "es": {
+      "path": "post/finite-projective-planes-fano-plane-combinatorial-design-dobble-mathematics/index.es.md",
+      "sha256Normalized": "c811be14c5371955680c84c501af65da597f50f7461eb8347f4c09e887caedcd",
+      "status": "full_scope_ai_review_current"
+    },
+    "fr": {
+      "path": "post/finite-projective-planes-fano-plane-combinatorial-design-dobble-mathematics/index.fr.md",
+      "sha256Normalized": "f3eedcf4feac02b3c3f2a54e22533b0f844168588fb34a9bd8aad4dfdb416719",
+      "status": "full_scope_ai_review_current"
+    },
+    "pt": {
+      "path": "post/finite-projective-planes-fano-plane-combinatorial-design-dobble-mathematics/index.pt.md",
+      "sha256Normalized": "47f880880a14dab95d07f91029ce7f9f6c7547ae2f18ad9028967fee95c8b5d2",
+      "status": "full_scope_ai_review_current"
+    }
+  },
+  "targetedTranslationCorrections": {
+    "en": {
+      "path": "post/finite-projective-planes-fano-plane-combinatorial-design-dobble-mathematics/index.en.md",
+      "sha256Normalized": "859a99e95e20660810616488cf1c11e66e796c4cf73c5336b4fc36c4fb860ebb",
+      "status": "full_scope_ai_review_current"
+    },
+    "ar": {
+      "path": "post/finite-projective-planes-fano-plane-combinatorial-design-dobble-mathematics/index.ar.md",
+      "sha256Normalized": "9e07c77dc04bafd6a161ee2a6300806fd49499da7a6ef2bf9717903a6c42c7c9",
+      "status": "targeted_intro_and_scope_corrections_only_not_full_reviewed"
+    },
+    "de": {
+      "path": "post/finite-projective-planes-fano-plane-combinatorial-design-dobble-mathematics/index.de.md",
+      "sha256Normalized": "d13fb087be874b5510f491e2a7ff09553a82fbf4aa2a6d80081e281ecb4486e8",
+      "status": "full_scope_ai_review_current"
+    },
+    "es": {
+      "path": "post/finite-projective-planes-fano-plane-combinatorial-design-dobble-mathematics/index.es.md",
+      "sha256Normalized": "e0449d25a048378664420a994ce7a091e52e6d04271eb4c3c005af2dec3d3c5c",
+      "status": "targeted_intro_and_scope_corrections_only_not_full_reviewed"
+    },
+    "fr": {
+      "path": "post/finite-projective-planes-fano-plane-combinatorial-design-dobble-mathematics/index.fr.md",
+      "sha256Normalized": "d0c7f66b0a3979d4202a33f523accdd2e2d868a24a22a740ffc5dd23866a6fec",
+      "status": "targeted_intro_and_scope_corrections_only_not_full_reviewed"
+    },
+    "hi": {
+      "path": "post/finite-projective-planes-fano-plane-combinatorial-design-dobble-mathematics/index.hi.md",
+      "sha256Normalized": "8fe8d4dacec682921c4744ea29b4dc4107da4454293b64e3cbc5462b6f96246a",
+      "status": "targeted_intro_and_scope_corrections_only_not_full_reviewed"
+    },
+    "id": {
+      "path": "post/finite-projective-planes-fano-plane-combinatorial-design-dobble-mathematics/index.id.md",
+      "sha256Normalized": "e2171a5d78c3ee8568266dc90dd83718e23cabd3d4979bd11efd6a2aab37dd96",
+      "status": "targeted_intro_and_scope_corrections_only_not_full_reviewed"
+    },
+    "ko": {
+      "path": "post/finite-projective-planes-fano-plane-combinatorial-design-dobble-mathematics/index.ko.md",
+      "sha256Normalized": "dd3c05eb4cc6af1135a7e540ba08f0b3caea3620637ad1ada85a12770edbc39e",
+      "status": "targeted_intro_and_scope_corrections_only_not_full_reviewed"
+    },
+    "pt": {
+      "path": "post/finite-projective-planes-fano-plane-combinatorial-design-dobble-mathematics/index.pt.md",
+      "sha256Normalized": "a121e634a70428a4c8e4bc71eeee627021e0d2eed79fb0c9b495bb479c103d42",
+      "status": "targeted_intro_and_scope_corrections_only_not_full_reviewed"
+    },
+    "ru": {
+      "path": "post/finite-projective-planes-fano-plane-combinatorial-design-dobble-mathematics/index.ru.md",
+      "sha256Normalized": "7524c3b4fad331961a6562e61c1afed4981d9e71f7f1b8ccc43329e12259833b",
+      "status": "targeted_intro_and_scope_corrections_only_not_full_reviewed"
+    },
+    "zh-cn": {
+      "path": "post/finite-projective-planes-fano-plane-combinatorial-design-dobble-mathematics/index.zh-cn.md",
+      "sha256Normalized": "68001f66aa65abf2e42b3c7b97acbac74c8a11b30785800dc08fff2133dbcfc1",
+      "status": "targeted_intro_and_scope_corrections_only_not_full_reviewed"
+    },
+    "zh-tw": {
+      "path": "post/finite-projective-planes-fano-plane-combinatorial-design-dobble-mathematics/index.zh-tw.md",
+      "sha256Normalized": "0479bdeaf3e9185f332cb1806e63fb1ad52a49915d836e3f9136af78c38a9cd3",
+      "status": "targeted_intro_and_scope_corrections_only_not_full_reviewed"
+    }
+  },
+  "contentParityFinding": {
+    "sourceAndEnglish": {
+      "ja": {
+        "lines": 491,
+        "h2": 7,
+        "h3": 13,
+        "h4": 4,
+        "displayMathBlocks": 21,
+        "mermaidBlocks": 2,
+        "pythonBlocks": 0
+      },
+      "en": {
+        "lines": 480,
+        "h2": 7,
+        "h3": 13,
+        "h4": 4,
+        "displayMathBlocks": 25,
+        "mermaidBlocks": 2,
+        "pythonBlocks": 0
+      }
+    },
+    "abbreviatedEditions": {
+      "ar": {
+        "lines": 177,
+        "h2": 6,
+        "h3": 1,
+        "h4": 0,
+        "displayMathBlocks": 3,
+        "mermaidBlocks": 2,
+        "pythonBlocks": 0
+      },
+      "es": {
+        "lines": 178,
+        "h2": 6,
+        "h3": 1,
+        "h4": 0,
+        "displayMathBlocks": 3,
+        "mermaidBlocks": 2,
+        "pythonBlocks": 0
+      },
+      "fr": {
+        "lines": 177,
+        "h2": 6,
+        "h3": 1,
+        "h4": 0,
+        "displayMathBlocks": 3,
+        "mermaidBlocks": 2,
+        "pythonBlocks": 0
+      },
+      "hi": {
+        "lines": 177,
+        "h2": 6,
+        "h3": 1,
+        "h4": 0,
+        "displayMathBlocks": 3,
+        "mermaidBlocks": 2,
+        "pythonBlocks": 0
+      },
+      "id": {
+        "lines": 177,
+        "h2": 6,
+        "h3": 1,
+        "h4": 0,
+        "displayMathBlocks": 3,
+        "mermaidBlocks": 2,
+        "pythonBlocks": 0
+      },
+      "ko": {
+        "lines": 251,
+        "h2": 6,
+        "h3": 9,
+        "h4": 0,
+        "displayMathBlocks": 7,
+        "mermaidBlocks": 2,
+        "pythonBlocks": 0
+      },
+      "pt": {
+        "lines": 177,
+        "h2": 6,
+        "h3": 1,
+        "h4": 0,
+        "displayMathBlocks": 3,
+        "mermaidBlocks": 2,
+        "pythonBlocks": 0
+      },
+      "ru": {
+        "lines": 177,
+        "h2": 6,
+        "h3": 1,
+        "h4": 0,
+        "displayMathBlocks": 3,
+        "mermaidBlocks": 2,
+        "pythonBlocks": 0
+      }
+    },
+    "limitation": "Heading and display-math counts are structural indicators only, not semantic review. German and English have current full-scope AI records; all other editions still require full comparison.",
+    "translationStructureSnapshot": {
+      "ar": {
+        "lines": 177,
+        "h2": 6,
+        "h3": 1,
+        "h4": 0,
+        "displayMathBlocks": 3,
+        "mermaidBlocks": 2,
+        "pythonBlocks": 0
+      },
+      "de": {
+        "lines": 308,
+        "h2": 7,
+        "h3": 13,
+        "h4": 4,
+        "displayMathBlocks": 19,
+        "mermaidBlocks": 2,
+        "pythonBlocks": 0
+      },
+      "en": {
+        "lines": 480,
+        "h2": 7,
+        "h3": 13,
+        "h4": 4,
+        "displayMathBlocks": 25,
+        "mermaidBlocks": 2,
+        "pythonBlocks": 0
+      },
+      "es": {
+        "lines": 178,
+        "h2": 6,
+        "h3": 1,
+        "h4": 0,
+        "displayMathBlocks": 3,
+        "mermaidBlocks": 2,
+        "pythonBlocks": 0
+      },
+      "fr": {
+        "lines": 177,
+        "h2": 6,
+        "h3": 1,
+        "h4": 0,
+        "displayMathBlocks": 3,
+        "mermaidBlocks": 2,
+        "pythonBlocks": 0
+      },
+      "hi": {
+        "lines": 177,
+        "h2": 6,
+        "h3": 1,
+        "h4": 0,
+        "displayMathBlocks": 3,
+        "mermaidBlocks": 2,
+        "pythonBlocks": 0
+      },
+      "id": {
+        "lines": 177,
+        "h2": 6,
+        "h3": 1,
+        "h4": 0,
+        "displayMathBlocks": 3,
+        "mermaidBlocks": 2,
+        "pythonBlocks": 0
+      },
+      "ko": {
+        "lines": 251,
+        "h2": 6,
+        "h3": 9,
+        "h4": 0,
+        "displayMathBlocks": 7,
+        "mermaidBlocks": 2,
+        "pythonBlocks": 0
+      },
+      "pt": {
+        "lines": 177,
+        "h2": 6,
+        "h3": 1,
+        "h4": 0,
+        "displayMathBlocks": 3,
+        "mermaidBlocks": 2,
+        "pythonBlocks": 0
+      },
+      "ru": {
+        "lines": 177,
+        "h2": 6,
+        "h3": 1,
+        "h4": 0,
+        "displayMathBlocks": 3,
+        "mermaidBlocks": 2,
+        "pythonBlocks": 0
+      },
+      "zh-cn": {
+        "lines": 277,
+        "h2": 6,
+        "h3": 9,
+        "h4": 0,
+        "displayMathBlocks": 8,
+        "mermaidBlocks": 2,
+        "pythonBlocks": 0
+      },
+      "zh-tw": {
+        "lines": 277,
+        "h2": 6,
+        "h3": 9,
+        "h4": 0,
+        "displayMathBlocks": 8,
+        "mermaidBlocks": 2,
+        "pythonBlocks": 0
+      }
+    }
+  },
+  "latestPartialAlignmentCheck": {
+    "date": "2026-12-15",
+    "article": "post/finite-projective-planes-fano-plane-combinatorial-design-dobble-mathematics",
+    "locale": "zh-cn",
+    "reviewedFullScope": true,
+    "checksPerformed": [
+      "Compared the complete Simplified Chinese edition against the Japanese source and restored source-aligned section hierarchy and conclusion.",
+      "Matched source and translation h2/h3/h4 counts at 7/13/4.",
+      "Checked Fano constructions, finite-field coordinates, Fisher inequality, Bruck–Ryser–Chowla condition, order-10 SAT qualification, order-12 status, table and both diagrams.",
+      "Shared one-off checks verified Fano, Singer and PG(2,7) arithmetic.",
+      "Checked five bibliography destinations/metadata; external reachability checked selectively.",
+      "Hugo 0.139.0 isolated bundle build succeeded; corrected sections rendered, two Mermaid blocks and no U+FFFD."
+    ],
+    "limitations": [
+      "AI review only; no native Chinese editorial sign-off.",
+      "No full-page browser visual/accessibility review, full-site build, publication or post-publication verification.",
+      "External link reachability not exhaustive."
+    ],
+    "reviewEvidence": "docs/translation-review/post/finite-projective-planes-fano-plane-combinatorial-design-dobble-mathematics/review.json",
+    "renderedBuild": {
+      "date": "2026-12-15",
+      "hugoVersion": "0.139.0+extended",
+      "exitCode": 0,
+      "renderedHtmlFiles": 14,
+      "checked": [
+        "Chinese Fano method headings, 55-card caveat and conclusion appear.",
+        "Two Mermaid blocks present; no replacement characters."
+      ],
+      "warnings": []
+    }
+  },
+  "spanishEdition": {
+    "path": "post/finite-projective-planes-fano-plane-combinatorial-design-dobble-mathematics/index.es.md",
+    "sourceHash": "d34323f58c30315803decf851c7b300f6a25635f5b44820f1d0c7b74fe67a719",
+    "translationHash": "c811be14c5371955680c84c501af65da597f50f7461eb8347f4c09e887caedcd",
+    "reviewedAt": "2026-12-15",
+    "reviewer": "Codex (AI)",
+    "changes": [
+      "Restored the 13-subheading hierarchy and conclusion to match the source structure.",
+      "Added concise explanations of both Fano constructions, homogeneous coordinates, Fisher inequality, and the order-10/12 scope.",
+      "Restored the dual P1 table row and clarified that 57 is the complete order-7 plane, not a general maximum for matching decks."
+    ],
+    "verification": [
+      "One-off checks: seven Fano lines pairwise intersect once; Singer difference set covers all 56 nonzero residues mod 57; PG(2,7) has 57 lines of 8 points with pairwise intersection one and each point frequency 8.",
+      "Hugo 0.139.0 isolated bundle build exited 0; 14 HTML files rendered, including all article editions; Spanish changes appeared in rendered output, two Mermaid blocks present, no replacement characters.",
+      "python scripts/translation_reviews.py check: current 6080, missing 1081, unreviewed 6957."
+    ],
+    "limitations": [
+      "No native Spanish editorial sign-off, visual/accessibility inspection, full-site build, publication or post-publication check.",
+      "External URL reachability was checked selectively, not exhaustively."
+    ]
+  },
+  "frenchEdition": {
+    "path": "post/finite-projective-planes-fano-plane-combinatorial-design-dobble-mathematics/index.fr.md",
+    "sourceHash": "d34323f58c30315803decf851c7b300f6a25635f5b44820f1d0c7b74fe67a719",
+    "translationHash": "f3eedcf4feac02b3c3f2a54e22533b0f844168588fb34a9bd8aad4dfdb416719",
+    "reviewedAt": "2026-12-15",
+    "reviewer": "Codex (AI)",
+    "changes": [
+      "Restored the 13-subheading source-aligned hierarchy and conclusion.",
+      "Removed unsupported claim that industrial die-cut optimization explains the commercial 55-card count; clarified only what deleting two lines from the complete 57-card plane guarantees.",
+      "Added explanations for Fano constructions, Fisher inequality, finite-field caveat, and order-10/12 proof scope; corrected order-9 class description."
+    ],
+    "verification": [
+      "Hugo 0.139.0 isolated bundle build exited 0; 14 HTML files rendered, including all article editions; French headings, both Fano method labels, corrected product explanation and conclusion appear; two Mermaid blocks, no replacement characters.",
+      "Shared one-off Fano, Singer and PG(2,7) arithmetic checks passed.",
+      "python scripts/translation_reviews.py check: current 6081, missing 1081, unreviewed 6956."
+    ],
+    "limitations": [
+      "No native French editorial sign-off, visual/accessibility inspection, full-site build, publication or post-publication check.",
+      "External URL reachability was checked selectively, not exhaustively."
+    ]
+  },
+  "portugueseEdition": {
+    "path": "post/finite-projective-planes-fano-plane-combinatorial-design-dobble-mathematics/index.pt.md",
+    "sourceHash": "d34323f58c30315803decf851c7b300f6a25635f5b44820f1d0c7b74fe67a719",
+    "translationHash": "47f880880a14dab95d07f91029ce7f9f6c7547ae2f18ad9028967fee95c8b5d2",
+    "reviewedAt": "2026-12-15",
+    "reviewer": "Codex (AI)",
+    "changes": [
+      "Restored source-aligned heading hierarchy and concise explanations of Fano constructions and Fisher inequality.",
+      "Added finite-field/order-12 qualification and the order-7 55-card scope.",
+      "Corrected the order-9 classification and clarified the SAT-certificate language."
+    ],
+    "verification": [
+      "Hugo 0.139.0 isolated bundle build exited 0; 14 HTML files rendered including all article editions; Portuguese headings, Fano method labels, 55-card explanation and conclusion appear; two Mermaid blocks, no replacement characters.",
+      "Shared one-off checks of Fano, Singer, and PG(2,7) arithmetic passed.",
+      "Portuguese review record has current normalized hashes and all five review dimensions."
+    ],
+    "limitations": [
+      "No native Portuguese editorial sign-off, visual/accessibility inspection, full-site build, publication or post-publication check.",
+      "External URL reachability checked selectively."
+    ]
+  },
+  "koreanEdition": {
+    "path": "post/finite-projective-planes-fano-plane-combinatorial-design-dobble-mathematics/index.ko.md",
+    "sourceHash": "d34323f58c30315803decf851c7b300f6a25635f5b44820f1d0c7b74fe67a719",
+    "translationHash": "f4acbd32c6790f54c066f44051de0f7e805d320febef138a4ed848f162281af0",
+    "reviewedAt": "2026-12-15",
+    "reviewer": "Codex (AI)",
+    "changes": [
+      "Corrected the ambiguous translation of the non-degeneracy axiom.",
+      "Restored source-aligned section hierarchy, method subsections, full mathematical explanations, and conclusion.",
+      "Clarified complete-plane versus arbitrary matching-deck scope."
+    ],
+    "verification": [
+      "Hugo 0.139.0 isolated bundle build exited 0; 14 HTML files rendered including all current editions; Korean headings, Fano method labels and conclusion appear, two Mermaid blocks, no replacement characters.",
+      "Shared one-off checks of Fano, Singer, and PG(2,7) constructions passed.",
+      "Six current locale review records are stored with exact normalized hashes."
+    ],
+    "limitations": [
+      "No native Korean editorial sign-off, visual/accessibility inspection, full-site build, publication or post-publication check.",
+      "External URL reachability checked selectively."
+    ]
+  },
+  "simplifiedChineseEdition": {
+    "path": "post/finite-projective-planes-fano-plane-combinatorial-design-dobble-mathematics/index.zh-cn.md",
+    "sourceHash": "d34323f58c30315803decf851c7b300f6a25635f5b44820f1d0c7b74fe67a719",
+    "translationHash": "208dc3411490a26a9019d21eef19e39e5be0d5f69b88cc0279e1c917fc90cb34",
+    "reviewedAt": "2026-12-15",
+    "reviewer": "Codex (AI)",
+    "changes": [
+      "Restored source-aligned Fano methods, order-7 construction and chapter 5 subsections.",
+      "Added concise Fisher inequality derivation and conclusion.",
+      "Clarified complete-plane versus arbitrary-deck scope."
+    ],
+    "verification": [
+      "Hugo 0.139.0 isolated bundle build exited 0; 14 HTML files rendered including all existing article editions; Simplified Chinese section markers and conclusion appear, two Mermaid blocks, no replacement characters.",
+      "Shared one-off Fano, Singer and PG(2,7) checks passed."
+    ],
+    "limitations": [
+      "No native Simplified Chinese editorial sign-off, visual/accessibility inspection, full-site build, publication or post-publication check.",
+      "External URL reachability checked selectively."
+    ]
+  },
+  "arabicEdition": {
+    "path": "post/finite-projective-planes-fano-plane-combinatorial-design-dobble-mathematics/index.ar.md",
+    "evidence": "docs/translation-review/post/finite-projective-planes-fano-plane-combinatorial-design-dobble-mathematics/ar-review.json",
+    "sha256Normalized": "8c1cff0a5e9723b719349a964b3282c2ad4470938275a1e0e6cf3f5f0142db27",
+    "status": "full_scope_ai_review_current",
+    "changes": [
+      "Repaired the embedded 4.2 heading and restored the section hierarchy and 5.5 table heading.",
+      "Expanded the homogeneous-coordinate proof to state uniqueness of joining lines, intersection, and non-degeneracy.",
+      "Restored the concise Fisher determinant/rank derivation and Bose/MOLS equivalence; clarified the scope of order-10 SAT certificates.",
+      "Named the order-9 Hall plane, its dual, and Hughes plane; added omitted bibliography entries."
+    ],
+    "limitations": [
+      "Reviewer is Codex (AI); Arabic language, idiom, and register have not received native-speaker editorial sign-off.",
+      "Build was isolated to this article bundle; no full-site browser visual or accessibility inspection, publication, or post-publication verification has been completed.",
+      "External-link reachability was checked selectively; DOI destinations were inaccessible to the browsing tool."
+    ]
+  },
+  "hindiEdition": {
+    "path": "post/finite-projective-planes-fano-plane-combinatorial-design-dobble-mathematics/index.hi.md",
+    "evidence": "docs/translation-review/post/finite-projective-planes-fano-plane-combinatorial-design-dobble-mathematics/hi-review.json",
+    "sha256Normalized": "b7c5d8ca687a73055f63f296edabb74c6c587501996a4b0b5f8a9c2c6caf637c",
+    "status": "full_scope_ai_review_current",
+    "changes": [
+      "Restored source-matching 2.1–5.5 section hierarchy, separate Fano and PG(2,7) subsections, and conclusion.",
+      "Expanded homogeneous-coordinate and Fisher determinant/rank arguments and restored the Bose/MOLS equivalence.",
+      "Corrected the midpoint-circle geometry label and inaccurate order-10 SAT phrasing; named order-9 plane classes."
+    ],
+    "limitations": [
+      "Reviewer is Codex (AI); Hindi style, idiom, and technical register have not received native-speaker editorial sign-off.",
+      "Build was isolated to this article bundle; no browser visual or accessibility inspection, full-site build, publication, or post-publication verification has been completed.",
+      "External reference reachability was checked selectively; DOI destinations were not all independently resolved."
+    ]
+  },
+  "indonesianEdition": {
+    "path": "post/finite-projective-planes-fano-plane-combinatorial-design-dobble-mathematics/index.id.md",
+    "evidence": "docs/translation-review/post/finite-projective-planes-fano-plane-combinatorial-design-dobble-mathematics/id-review.json",
+    "sha256Normalized": "a1a270e445632cfe3594cafa0c2c086e24d4df28b7d93677f7018fafdde0afd0",
+    "status": "full_scope_ai_review_current",
+    "changes": [
+      "Restored source-matching section hierarchy, separate Fano and PG(2,7) subsections, and conclusion.",
+      "Expanded the projective-coordinate proof and Fisher determinant/rank derivation.",
+      "Corrected the Fano circle label and order-10 SAT wording; named the order-9 plane classes."
+    ],
+    "limitations": [
+      "Reviewer is Codex (AI); Indonesian language and technical terminology have not received native-speaker editorial sign-off.",
+      "Build was isolated to the article; full-site build, browser visual/accessibility inspection, publication and post-publication verification remain pending.",
+      "External link reachability was checked selectively; DOI resolution was not exhaustive."
+    ]
+  },
+  "russianEdition": {
+    "path": "post/finite-projective-planes-fano-plane-combinatorial-design-dobble-mathematics/index.ru.md",
+    "evidence": "docs/translation-review/post/finite-projective-planes-fano-plane-combinatorial-design-dobble-mathematics/ru-review.json",
+    "sha256Normalized": "285f98fd781e81d30aed9f12bb649043471e5666bf31a4ddebdd69cc4f79e1ca",
+    "status": "full_scope_ai_review_current",
+    "changes": [
+      "Restored section hierarchy, coordinate construction proof, Fisher/MOLS derivation, and conclusion.",
+      "Corrected the Fano diagram circle label and specified the order-9 non-Desarguesian plane classes.",
+      "Qualified the SAT certificates and corrected the overstatement in the classification table and diagram."
+    ],
+    "limitations": [
+      "Reviewer is Codex (AI); Russian idiom and technical register have not received native-speaker editorial sign-off.",
+      "Build was isolated to this article; no browser visual/accessibility inspection, full-site build, publication, or post-publication verification has been completed.",
+      "External link reachability was checked selectively; DOI endpoints were not exhaustively verified."
+    ]
+  },
+  "traditionalChineseEdition": {
+    "path": "post/finite-projective-planes-fano-plane-combinatorial-design-dobble-mathematics/index.zh-tw.md",
+    "evidence": "docs/translation-review/post/finite-projective-planes-fano-plane-combinatorial-design-dobble-mathematics/zh-tw-review.json",
+    "sha256Normalized": "bec30bd8690c9bfe21e69752df7a116593989f9df41a89dccb2815c98b59b198",
+    "status": "full_scope_ai_review_current",
+    "changes": [
+      "Restored headings and separate construction, theorem, commercial-card, status-table and conclusion sections.",
+      "Expanded the coordinate proof to establish both incidence axioms and non-degeneracy; added the Fisher inequality derivation.",
+      "Corrected the Fano line geometry and the order-10 SAT qualification; added missing references."
+    ],
+    "limitations": [
+      "Reviewer is Codex (AI); Traditional Chinese idiom and technical terminology have not received native-speaker editorial sign-off.",
+      "Build was isolated to this article; no browser visual/accessibility inspection, full-site build, publication, or post-publication verification has been completed.",
+      "External link reachability was checked selectively; DOI destinations were not exhaustively verified."
+    ]
+  },
+  "articleBuild": {
+    "date": "2026-12-15",
+    "hugoVersion": "0.139.0+extended",
+    "command": "hugo --contentDir <temporary staging directory containing this article bundle> --destination <unique temporary directory> --disableKinds=home,section,taxonomy,term,RSS,sitemap,robotsTXT,404",
+    "exitCode": 0,
+    "renderedExistingEditions": 13,
+    "extraHtmlOutputs": 1,
+    "replacementCharacterPages": 0,
+    "mermaidBlocksPerEdition": 2,
+    "htmlHeadingCountsPerEdition": {
+      "##": 10,
+      "###": 14,
+      "####": 4
+    },
+    "pageRoutesHttpStatus": "All 13 localized article routes returned HTTP 200 on a local Hugo preview.",
+    "formulaAssets": "KaTeX stylesheet, katex.min.js and auto-render.min.js present; source TeX delimiters preserved in each page.",
+    "warnings": [
+      "Portuguese common-theme i18n labels are missing."
+    ],
+    "limitations": [
+      "Static isolated article build and route/DOM checks only; MathJax is not used (theme uses KaTeX).",
+      "Computer Use visual inspection could not run because the node_repl/CUA kernel failed to write kernel assets (missing path); rendered layout, Mermaid SVG output, formula visual output, and accessibility remain unverified.",
+      "Full-site integration build and deployment checks remain pending."
+    ]
+  },
+  "renderedPageInspection": {
+    "status": "partial",
+    "date": "2026-12-15",
+    "reviewer": "Codex (AI)",
+    "browser": "Microsoft Edge headless local preview",
+    "viewport": "Desktop 1440px wide; inspected first viewport and the first 9,500 CSS pixels of the Japanese edition after a 10-second virtual-time budget.",
+    "observed": "Hero image, title, metadata, language links, body typography and table of contents displayed. KaTeX formulas rendered without visible errors. The first Mermaid diagram in section 2.2 rendered and was visually inspected. DOM check found 2 rendered Mermaid SVGs and 488 KaTeX nodes with 0 KaTeX error nodes after scripts settled.",
+    "limitations": "The capture did not cover the entire article or the second Mermaid diagram; no full-page per-locale review, mobile-device emulation, keyboard/screen-reader/accessibility review, native-language sign-off, full-site build, publication or post-publication check was completed."
+  },
+  "evidenceIntegrityCheckedAt": "2026-12-15",
+  "evidenceIntegrityCheck": {
+    "reviewFile": "docs/translation-review/post/finite-projective-planes-fano-plane-combinatorial-design-dobble-mathematics/review.json",
+    "sourceHashMatchesProgressAndAll12ReviewRecords": true,
+    "translationHashesCurrent": 12,
+    "fullScopeAIRecords": 12,
+    "checkedCategories": [
+      "meaning",
+      "terminology",
+      "mathematics",
+      "code",
+      "links"
+    ],
+    "humanNativeLanguageSignoff": false
+  },
+  "buildEvidence": "docs/translation-review/post/finite-projective-planes-fano-plane-combinatorial-design-dobble-mathematics/render-2026-12-16.json"
+}

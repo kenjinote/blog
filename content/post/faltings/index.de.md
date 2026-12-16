@@ -1,9 +1,9 @@
 ---
-title: "Gerd Faltings: Der Gigant der modernen Zahlentheorie, der die Mordell-Vermutung löste"
-description: "Eine detaillierte Erklärung des Lebens des Fields-Medaillengewinners Gerd Faltings und seiner mathematischen Errungenschaften, einschließlich der Lösung der Mordell-Vermutung. Seine großen Fußstapfen von der algebraischen Geometrie zur Zahlentheorie verfolgen."
+title: "Gerd Faltings und die Mordell-Vermutung"
+description: "Ein Überblick über Faltings’ Laufbahn, seinen Beweis der Mordell-Vermutung und seine Beiträge zur arithmetischen Geometrie und p-adischen Hodge-Theorie."
 slug: "faltings"
 date: "2026-09-20T20:40:00+09:00"
-image: "eyecatch.jpg"
+image: "eyecatch-v2.png"
 categories: ["mathematics", "biography"]
 tags:
   - "Gerd Faltings"
@@ -14,78 +14,67 @@ tags:
   - "p-adische Hodge-Theorie"
 ---
 
-## 1. Einführung: Ein Gigant der modernen Zahlentheorie
+## 1. Einleitung
 
-[Gerd Faltings](https://kenji.blog/de/p/faltings/) ist weithin als einer der tiefgründigsten und einflussreichsten arithmetischen Geometer in der mathematischen Gemeinschaft vom späten 20. Jahrhundert bis ins 21. Jahrhundert anerkannt. Insbesondere sein 1983 vollbrachter Beweis der **Mordell-Vermutung** (Mordell Conjecture) steht als leuchtender Meilenstein in der Geschichte der Zahlentheorie und der algebraischen Geometrie. In diesem Artikel werden wir sein Leben, seinen einzigartigen mathematischen Ansatz und die revolutionären Errungenschaften, die er in die mathematische Welt brachte, ausführlich erläutern.
+Gerd Faltings zählt zu den führenden Mathematikern der arithmetischen Geometrie. Sein Beweis der Mordell-Vermutung aus dem Jahr 1983 ist heute als Satz von Faltings bekannt. Dieser Artikel skizziert seinen Werdegang, die Grundideen des Beweises und seine Beiträge zur Arakelov-Geometrie und p-adischen Hodge-Theorie.
 
 ## 2. Frühes Leben und Karriere
 
-Faltings wurde am 28. Juli 1954 in Gelsenkirchen, Nordrhein-Westfalen, im damaligen Westdeutschland geboren. Schon sehr früh zeigte er ein außergewöhnliches Talent für Mathematik und die Naturwissenschaften. Als er an die Universität Münster kam, tauchte er voll und ganz in die mathematische Forschung ein und erstaunte sein Umfeld mit seinem unglaublichen Verständnis und seiner Intuition.
+Faltings wurde 1954 in Gelsenkirchen geboren. Ab 1972 studierte er Mathematik an der Universität Münster. Nach einer Unterbrechung durch den Wehrdienst promovierte er 1978 bei Hans-Joachim Nastold in kommutativer Algebra. Anschließend forschte er ein Jahr als Stipendiat an der Harvard University, kehrte nach Münster zurück und habilitierte sich 1981. 1982 wurde er ordentlicher Professor an der Universität Wuppertal. Siehe die [offizielle Abelpreis-Biografie](https://abelprize.no/biography/2026-abel-prize-recipient-biography-gerd-faltings).
 
-1978 promovierte er unter der Leitung von Hans-Joachim Nastold. Seine frühen Forschungen befassten sich mit der kommutativen Algebra und der algebraischen Geometrie und enthielten tiefe Einblicke in die Eigenschaften lokaler Ringe und der Kohomologie. Danach verfeinerte er seine Talente in internationalen Forschungsumgebungen, arbeitete als Assistent an der Universität Münster und ging später als Postdoktorand an die Harvard University. 1982 übernahm er eine Professur an der Bergischen Universität Wuppertal und wurde zu einem jungen aufgehenden Stern in der deutschen Mathematikergemeinschaft.
+## 3. Beweis der Mordell-Vermutung
 
-## 3. Historische Errungenschaft: Die Lösung der Mordell-Vermutung
-
-Was den Namen Faltings für immer in die Geschichte der Mathematik einprägte, war zweifellos seine Lösung der **Mordell-Vermutung**. Diese 1922 von [Louis Mordell](https://kenji.blog/de/p/mordell/) aufgestellte Vermutung war ein tiefgreifendes Problem bezüglich der Anzahl rationaler Lösungen von diophantischen Gleichungen.
+Faltings bewies 1983 die Mordell-Vermutung. Das Ergebnis besagt, dass eine glatte projektive algebraische Kurve vom Geschlecht mindestens 2 über einem Zahlkörper nur endlich viele rationale Punkte besitzt.
 
 Die Aussage der Vermutung lautet wie folgt:
 
-> Eine algebraische Kurve über einem algebraischen Zahlkörper $K$ vom Geschlecht $g \ge 2$ hat nur endlich viele rationale Punkte über $K$.
+> Eine glatte projektive algebraische Kurve über einem Zahlkörper $K$ vom Geschlecht $g \ge 2$ hat nur endlich viele rationale Punkte über $K$.
 
-Diese Vermutung war eng mit dem Satz des [Pythagoras](https://kenji.blog/de/p/pythagoras/) und dem Großen [Fermat](https://kenji.blog/de/p/fermat/)schen Satz verbunden und war ein gewaltiges Problem, an dem viele geniale Mathematiker im Laufe der Jahre gescheitert waren.
+Das Problem wurde zu einer zentralen Frage der arithmetischen Geometrie, weil es die Geometrie einer Kurve mit der Arithmetik ihrer rationalen Punkte verbindet. Es blieb 61 Jahre lang offen, bis Faltings es 1983 bewies.
 
-Faltings griff dieses Problem an, indem er die gewaltige Maschinerie der algebraischen Geometrie, die von [Alexander Grothendieck](https://kenji.blog/de/p/grothendieck/) aufgebaut worden war, wie die Schema-Theorie und die étale Kohomologie, geschickt manipulierte und außerdem einen neuen Rahmen namens Arakelov-Geometrie einführte.
+Faltings’ Beweis stützte sich auf algebraische Geometrie, darunter die mit Grothendieck und anderen verbundene Schematheorie und étale Kohomologie. Außerdem nutzte er die zuvor von Suren Arakelov entwickelte Arakelov-Geometrie.
 
-Obwohl die logische Struktur seines Beweises hochkomplex ist, lässt sich die Kernidee in die folgenden drei Phasen (Beweise von Vermutungen) unterteilen.
-
+Faltings’ Arbeit von 1983 beweist mehrere Endlichkeitssätze für abelsche Varietäten. Der Satz über Tate-Homomorphismen ist einer davon. Für den Weg zur Mordell-Vermutung sind der Endlichkeitssatz von Shafarevich und Parshins Reduktion entscheidend. [Originalarbeit von 1983](https://link.springer.com/article/10.1007/BF01388432)
 ```mermaid
 graph TD
-    A["Tate-Vermutung für abelsche Varietäten"] -->|"impliziert"| B["Schafarewitsch-Vermutung für abelsche Varietäten"]
-    B -->|"impliziert"| C["Mordell-Vermutung"]
-    D["Arakelov-Geometrie"] -->|"liefert Werkzeuge der Schnittheorie"| A
-    E["Galois-Darstellungen"] -->|"Endlichkeitseigenschaften"| A
+    A["Arbeit 1983"] --> B["Shafarevich-Endlichkeit (abelsche Varietäten)"]
+    A --> D["Satz über Tate-Homomorphismen"]
+    B --> C["Kurvenendlichkeit (Torelli)"]
+    C -->|"Parshins Reduktion"| E["Mordell-Vermutung"]
+    F["Arakelov-Geometrie"] --> B
 ```
 
-Er bewies zunächst die **Tate-Vermutung** für abelsche Varietäten und nutzte sie zur Lösung der **Schafarewitsch-Vermutung**. Durch die Anwendung von Parshins Trick, der besagt, dass wenn die Schafarewitsch-Vermutung gilt, auch die Mordell-Vermutung gilt, gelangte er zur endgültigen Schlussfolgerung.
-
-Mathematisch ausgedrückt, für eine Kurve $C$ mit dem Geschlecht $g(C) \ge 2$ ist die Mächtigkeit der Menge der rationalen Punkte $C(K)$ endlich.
+In Symbolen: Ist $C$ eine glatte projektive Kurve über einem Zahlkörper $K$ mit $g(C) \ge 2$, dann ist $C(K)$ endlich.
 $$ |C(K)| < \infty \quad \text{für } g(C) \ge 2 $$
 
-Für diese erstaunliche Leistung wurde Faltings auf dem Internationalen Mathematikerkongress (ICM) 1986 in Berkeley mit der **Fields-Medaille**, der höchsten Auszeichnung in der mathematischen Gemeinschaft, geehrt.
+Faltings erhielt 1986 beim Internationalen Mathematikerkongress in Berkeley die Fields-Medaille.
+
+2026 verlieh ihm die Norwegische Akademie der Wissenschaften und der Literatur den Abelpreis. Ausgezeichnet wurde er für die Einführung wirkungsvoller Methoden in der arithmetischen Geometrie und die Lösung der langjährigen diophantischen Vermutungen von Mordell und Lang. Siehe die [offizielle Bekanntgabe des Abelpreises](https://abelprize.no/article/2026/gerd-faltings-awarded-2026-abel-prize).
 
 ## 4. Arakelov-Geometrie und Faltings-Höhe
 
-Die Entwicklung der Arakelov-Geometrie spielte eine entscheidende Rolle beim Beweis der Mordell-Vermutung. Diese von Suren Arakelov begründete Theorie war bahnbrechend, da sie analytische Informationen an unendlichen Stellen (archimedische Bewertungen) in Schemata über den Ganzheitsringen von Zahlkörpern einbezog.
+Die in den 1970er-Jahren von Suren Arakelov eingeführte Arakelov-Geometrie bezieht analytische Daten an den unendlichen Stellen in die Geometrie über dem Ganzheitsring eines Zahlkörpers ein. Dadurch lässt sich Schnittheorie auf arithmetische Objekte anwenden.
 
-Faltings wandte diese Arakelov-Geometrie auf die Schnittheorie auf abelschen Varietäten an und führte das Konzept ein, das heute als **Faltings-Höhe** bezeichnet wird. Dies ist ein Maß für die arithmetische "Komplexität" einer abelschen Varietät und wurde zum Schlüssel für den Beweis der Endlichkeitssätze.
+Faltings wandte die Arakelov-Geometrie auf abelsche Varietäten an und verwendete in Endlichkeitsargumenten die heute als Faltings-Höhe bezeichnete arithmetische Invariante. Einschlägige Ergebnisse stehen in seiner [Originalarbeit von 1983](https://link.springer.com/article/10.1007/BF01388432).
 
-## 5. Immense Beiträge zur p-adischen Hodge-Theorie
+## 5. Beiträge zur p-adischen Hodge-Theorie
 
-Auch nach der Lösung der Mordell-Vermutung kannte Faltings' Kreativität keine Grenzen. Als Nächstes erzielte er epochemachende Ergebnisse auf dem Gebiet der **p-adischen Hodge-Theorie**.
+Aufbauend auf früheren Arbeiten von Fontaine und anderen entwickelte Faltings Vergleichsresultate zwischen p-adischer étaler Kohomologie und de-Rham-Kohomologie. In seiner Arbeit von 1988 bewies er mithilfe der fast Mathematik einen p-adischen Vergleichssatz für glatte eigentliche Varietäten.
 
-Der "p-adische Vergleichssatz", der von Jean-Marc Fontaine und anderen vermutet worden war, war ein bemerkenswert schwieriges Problem der p-adischen Verbindung zweier verschiedener Kohomologietheorien algebraischer Varietäten: der étalen Kohomologie und der de Rham-Kohomologie.
+Für eine glatte eigentliche Varietät $X$ über einer endlichen Erweiterung $K/\mathbb{Q}_p$ hat der Vergleichsisomorphismus die Form
 
-Faltings entwickelte eine völlig neue algebraische Methode namens "Almost Mathematics" (Fast-Mathematik) und bewies diesen Vergleichssatz vollständig.
+$$
+H^i_{\mathrm{et}}(X_{\overline K}, \mathbb{Q}_p) \otimes_{\mathbb{Q}_p} B_{\mathrm{dR}} \cong H^i_{\mathrm{dR}}(X/K) \otimes_K B_{\mathrm{dR}}.
+$$
 
-```mermaid
-sequenceDiagram
-    participant Et as "Étale Kohomologie"
-    participant Alm as "Almost Mathematics"
-    participant dR as "de Rham-Kohomologie"
-    Et->>Alm: "p-adische Darstellungen"
-    Alm->>dR: "Vergleichssatz über p-adische Perioden"
-```
+Dabei ist $B_{\mathrm{dR}}$ ein p-adischer Periodenring; der Isomorphismus ist mit der Galoiswirkung verträglich. Die Voraussetzungen und den Satz erläutert [Faltings’ Arbeit von 1988](https://doi.org/10.1090/S0894-0347-1988-0924705-1).
 
-Dadurch wurde das Verständnis p-adischer Phänomene in der arithmetischen Geometrie dramatisch vorangetrieben und ebnete direkt den Weg an die Spitze der modernen Mathematik, wie etwa die später von Peter Scholze entwickelte Theorie der Perfektoiden Räume.
+Dieser Vergleichsrahmen und die Ideen der fast Mathematik beeinflussten die weitere Entwicklung der arithmetischen Geometrie. Zu späteren Entwicklungen gehört Scholzes Theorie der perfektenoidischen Räume.
 
-## 6. Forschungsstil und Einfluss auf Nachfolger
+## 6. Weitere Laufbahn und fortgesetzte Forschung
 
-Faltings ist bekannt für seinen kompromisslos rigorosen mathematischen Stil und seine tiefe Einsicht. Seine Arbeiten sind extrem dicht, die Logik ist bis ins kleinste Detail durchgepackt, und sie erfordern ein hohes Maß an Spezialwissen und immense Anstrengungen, um sie zu entschlüsseln.
-
-Während seiner Zeit als Professor an der Princeton University und als Direktor des Max-Planck-Instituts für Mathematik betreute er viele brillante junge Mathematiker. Seine Seminare und Vorlesungen waren dafür bekannt, "extrem anspruchsvoll" zu sein, und alle ungenauen Aussagen oder mehrdeutigen Erkenntnisse stießen sofort auf scharfe Kritik. Diese Strenge war jedoch auch ein Spiegelbild seines reinen Respekts vor der mathematischen Wahrheit und seiner Zuneigung, die nächste Generation zu echten Forschern heranzuziehen.
+1985 wurde Faltings Professor an der Princeton University. 1994 kehrte er nach Deutschland zurück und wechselte an das Max-Planck-Institut für Mathematik in Bonn. Dort wurde er 1995 Direktor. Seit seiner Ernennung zum emeritierten Direktor im Jahr 2023 setzt er seine Forschung in der arithmetischen Geometrie fort. Siehe die [offizielle Abelpreis-Biografie](https://abelprize.no/biography/2026-abel-prize-recipient-biography-gerd-faltings).
 
 ## 7. Fazit
 
-Der Name [Gerd Faltings](https://kenji.blog/de/p/faltings/) wird für immer als der Löser der **Mordell-Vermutung** überliefert werden. Seine wahre Größe liegt jedoch nicht nur in der Lösung eines einzigen schwierigen Problems, sondern in der Schaffung neuer mathematischer Paradigmen wie der Arakelov-Geometrie und der p-adischen Hodge-Theorie.
-
-Noch heute bieten die von ihm geschaffenen Theorien und Philosophien Mathematikern auf der ganzen Welt immense Inspiration. Wann immer wir versuchen, den Abgrund der Zahlentheorie zu berühren, liegt der von Faltings geschmiedete Weg immer vor uns.
+Faltings bewies die Mordell-Vermutung und trug zur Entwicklung der arithmetischen Geometrie und der p-adischen Hodge-Theorie bei. Sein Ergebnis von 1983 ist heute als Satz von Faltings bekannt. Der Abelpreis 2026 würdigte seine Beiträge zur arithmetischen Geometrie sowie die Lösung der Mordell- und der Lang-Vermutung.

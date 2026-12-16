@@ -1,30 +1,32 @@
 ---
-title: "ユークリッドの互除法：最大公約数を高速に求める、紀元前から続く人類最古のアルゴリズム"
-date: "2026-09-24T19:44:38+09:00"
+title: "ユークリッドの互除法：古代から伝わる効率的な最大公約数の計算法"
 description: "最大公約数(GCD)を計算するユークリッドの互除法について、その仕組みから実装、計算量、ラメの定理、拡張ユークリッドの互除法、RSA暗号への応用まで徹底解説します。"
 slug: "euclidean-algorithm"
 date: 2026-09-20T15:00:00+09:00
+lastmod: 2026-12-13T00:00:00+09:00
 image: "eyecatch.jpg"
 categories: ["mathematics"]
 tags: ["algorithm", "math", "python", "cpp", "gcd", "cryptography"]
 ---
 
-# [ユークリッドの互除法](https://kenji.blog/p/euclidean-algorithm/)とは
+# ユークリッドの互除法とは
 
- **[ユークリッドの互除法](https://kenji.blog/p/euclidean-algorithm/)** （Euclidean algorithm）は、2つの自然数（または整数）の最大公約数（Greatest Common Divisor, GCD）を効率的に求めるためのアルゴリズムです。紀元前300年頃に古代ギリシャの数学者[ユークリッド](https://kenji.blog/p/euclid/)が著した数学書『原論』（Elements）の第7巻に記載されており、「人類最古のアルゴリズム」の一つとしても広く知られています。
+ユークリッドの互除法は、2つの非負整数の最大公約数を求める反復的な方法です（ここでは両方が0の場合を除きます）。『原論』第7巻命題1・2には、共通の尺度を繰り返し求める手順が記されています。現代の商と余りを使う形は同じ基本的な考え方を表しますが、この方法の正確な起源やユークリッド本人が発明者かどうかは確定していません。[『原論』第7巻命題2](https://www.claymath.org/library/historical/euclid/files/elem.7.2.html)を参照してください。
 
-最大公約数を求める最も素朴な方法は、2つの数をそれぞれ素因数分解し、共通する素因数を掛け合わせることですが、数が大きくなると素因数分解そのものの計算量が膨大になり、現実的な時間で解くことが困難になります。一方、 **[ユークリッドの互除法](https://kenji.blog/p/euclidean-algorithm/)** を用いれば、数千桁に及ぶ巨大な数同士であっても、極めて高速に最大公約数を計算することが可能です。
+素因数分解は必要ありません。割り算と余りを繰り返す方法で、大きな整数でも効率よく最大公約数を計算できます。計算量は入力値に対する割り算の回数で表し、巨大整数の各割り算自体にかかるコストとは区別します。
 
 ## 基本的な定理と仕組み
 
 2つの自然数 $a$ と $b$ （$a \ge b$）の最大公約数を $\gcd(a, b)$ と表します。
-[ユークリッドの互除法](https://kenji.blog/p/euclidean-algorithm/)は、以下の単純な定理に基づいています。
+ユークリッドの互除法は、以下の単純な定理に基づいています。
 
 $$
 a = bq + r \implies \gcd(a, b) = \gcd(b, r)
 $$
 
 つまり、「 $a$ を $b$ で割ったときの商を $q$ 、余りを $r$ としたとき、 $a$ と $b$ の最大公約数は、 $b$ と $r$ の最大公約数に等しい」という性質です。
+
+この式では $a\ge b>0$ とし、$q$ は商、$r$ は $0\le r<b$ を満たす余りです。$b=0$ なら手順を終え、$a$ を返します。
 
 ### 定理の証明
 
@@ -40,7 +42,7 @@ $$
 
 ## アルゴリズムのフローチャート
 
-この性質を利用し、余りが $0$ になるまで割り算を繰り返すのが[ユークリッドの互除法](https://kenji.blog/p/euclidean-algorithm/)です。
+この性質を利用し、余りが $0$ になるまで割り算を繰り返すのがユークリッドの互除法です。
 
 ```mermaid
 flowchart TD
@@ -67,6 +69,8 @@ flowchart TD
 
 Pythonでは、再帰関数を用いる方法と、 `while` ループを用いる方法があります。ループを用いる方が関数呼び出しのオーバーヘッドがなく高速です。
 
+再帰版は仕組みを学ぶには便利ですが、Pythonには再帰の深さ制限があるため、大きな入力ではループ版を使ってください。
+
 ```python
 def gcd_loop(a: int, b: int) -> int:
     """
@@ -89,7 +93,7 @@ print(gcd_loop(1071, 1029))  # 出力: 21
 
 ### C++での実装
 
-C++17以降では `<numeric>` ヘッダに `std::gcd` が標準実装されていますが、自作する場合は以下のようになります。
+C++17以降では `<numeric>` ヘッダに `std::gcd` が標準実装されていますが、自作する場合は以下のようになります。 [cppreference](https://en.cppreference.com/w/cpp/numeric/gcd).
 
 ```cpp
 #include <iostream>
@@ -110,24 +114,28 @@ int main() {
 
 ## 計算量とラメの定理
 
-[ユークリッドの互除法](https://kenji.blog/p/euclidean-algorithm/)はどれくらい速いのでしょうか。この計算量については、1844年にフランスの数学者ガブリエル・ラメによって証明された **ラメの定理** （[Lamé](https://kenji.blog/p/lame/)'s theorem）が有名です。
+ユークリッドの互除法はどれくらい速いのでしょうか。この計算量については、1844年にフランスの数学者ガブリエル・ラメによって証明された **ラメの定理** （[Lamé](https://kenji.blog/p/lame/)'s theorem）が有名です。
 
 > **ラメの定理**
-> 2つの自然数 $a, b$ （$a > b$）に対して[ユークリッドの互除法](https://kenji.blog/p/euclidean-algorithm/)を適用したときの割り算の回数は、 $b$ の十進法での桁数の $5$ 倍以下である。
+> 2つの自然数 $a, b$ （$a > b$）に対してユークリッドの互除法を適用したときの割り算の回数は、 $b$ の十進法での桁数の $5$ 倍以下である。 [Statement](https://mathworld.wolfram.com/LamesTheorem.html).
 
 これにより、アルゴリズムの[時間計算量](https://kenji.blog/p/time-space-complexity-big-o-notation-examples/)は $O(\log(\min(a, b)))$ となります。
 
+この対数評価は両方の入力が正のときのものです。一方が0なら、ループは最大1回の反復で終了します。
+
+これは割り算の回数についての評価です。任意精度整数では、各割り算のコストも桁数に応じて増えます。
+
 最悪のケース（最も割り算の回数が多くなるケース）は、[フィボナッチ](https://kenji.blog/p/fibonacci/)数列の隣り合う2項を与えた場合です。例えば、 $F_{n+2}$ と $F_{n+1}$ の最大公約数を求める過程は、常に商が $1$ になり、次々に小さい[フィボナッチ](https://kenji.blog/p/fibonacci/)数へと移行していきます。
 
-## 拡張[ユークリッドの互除法](https://kenji.blog/p/euclidean-algorithm/)
+## 拡張ユークリッドの互除法
 
-最大公約数を求めるだけでなく、以下のベズーの等式（Bézout's identity）を満たす整数 $x, y$ を求めるアルゴリズムに拡張したものを、 **拡張[ユークリッドの互除法](https://kenji.blog/p/euclidean-algorithm/)** （Extended [Euclide](https://kenji.blog/p/euclid/)an algorithm）と呼びます。
+最大公約数を求めるだけでなく、以下のベズーの等式（Bézout's identity）を満たす整数 $x, y$ を求めるアルゴリズムに拡張したものを、 **拡張ユークリッドの互除法** （Extended Euclidean algorithm）と呼びます。
 
 $$
 ax + by = \gcd(a, b)
 $$
 
-### 拡張[ユークリッドの互除法](https://kenji.blog/p/euclidean-algorithm/)の実装
+### 拡張ユークリッドの互除法の実装
 
 再帰呼び出しから戻る過程で、 $x, y$ の係数を逆算していきます。
 
@@ -153,10 +161,12 @@ print(f"gcd: {g}, x: {x}, y: {y}")
 
 ## 現代社会における応用（[RSA](https://kenji.blog/p/modern-cryptography-public-key-hash-signature/)暗号など）
 
-拡張[ユークリッドの互除法](https://kenji.blog/p/euclidean-algorithm/)は、単なる数学パズルではなく、現代のインターネット社会を支える不可欠な技術です。
+拡張ユークリッドの互除法は、単なる数学パズルではなく、現代のインターネット社会を支える不可欠な技術です。
 代表的な例が **[RSA](https://kenji.blog/p/modern-cryptography-public-key-hash-signature/)暗号** です。RSA暗号の鍵生成プロセスでは、ある数 $e$ と、[オイラー](https://kenji.blog/p/euler/)関数 $\phi(N)$ に対して、 $e d \equiv 1 \pmod{\phi(N)}$ を満たす秘密鍵 $d$ （モジュラ逆元）を求める必要があります。
-これは $ed + k\phi(N) = 1$ という形に変形できるため、まさに拡張[ユークリッドの互除法](https://kenji.blog/p/euclidean-algorithm/)を用いて高速に $d$ を計算することができます。
+
+RSAの鍵生成では通常、$e$ と $\phi(N)$ が互いに素になるように $e$ を選びます。この条件のもとで拡張ユークリッドの互除法によりモジュラ逆元 $d$ を求められます。
+これは $ed + k\phi(N) = 1$ という形に変形できるため、まさに拡張ユークリッドの互除法を用いて高速に $d$ を計算することができます。
 
 ## まとめ
 
-[ユークリッドの互除法](https://kenji.blog/p/euclidean-algorithm/)は、紀元前という遥か昔に発見されながら、その無駄のないロジックと計算効率の高さから、現代のコンピューターサイエンスの根幹を支え続けています。アルゴリズムを学ぶ上で最初に触れることが多いテーマですが、その背後には数学的な美しさと実用性が詰まっています。
+『原論』第7巻に共通の尺度を求める手順が残されたこの反復法は、今もソフトウェアで最大公約数を計算する基本的な方法です。拡張版はRSAで使うモジュラ逆元など、整数論の計算にも役立ちます。

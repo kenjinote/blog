@@ -1,8 +1,9 @@
 ---
 title: "How Can You Design a Deck Where Every Pair of Cards Shares Exactly One Symbol? The World of Finite Geometry"
-description: "An in-depth mathematical exploration of the worldwide hit game Dobble (Spot It!): finite projective planes PG(2,q), the Fano plane, homogeneous coordinates over Galois fields, Euler's 36 Officers Problem, the Bruck-Ryser-Chowla theorem, Clement Lam's Cray-1 supercomputer proof for order 10, and the open mystery of order 12."
+description: "Explore how Dobble’s one-match rule relates to finite projective planes, the Fano plane, finite-field constructions, Euler’s 36 Officers problem, the order-10 nonexistence proof, and the open order-12 question."
 slug: "finite-projective-planes-fano-plane-combinatorial-design-dobble-mathematics"
 date: "2026-10-14T12:00:00+09:00"
+lastmod: "2026-12-15"
 image: "eyecatch.jpg"
 categories:
   - "Mathematics"
@@ -18,11 +19,11 @@ draft: false
 
 If you have ever opened the small circular tin of the worldwide bestselling party game <strong>Dobble</strong> (sold in North America as <strong>Spot It!</strong>), you already know how deceptively simple its premise is. Inside the tin is a deck of circular cards. Printed on the face of every card are <strong>eight distinct icons (symbols)</strong>—a snowman, a key, a pair of sunglasses, an anchor, a heart, a dinosaur, a lightning bolt—drawn at various sizes and orientations. When any two cards from the deck are flipped face-up on the table, players race to spot the matching icon and shout its name first.
 
-Anyone who plays the game for more than a few minutes is struck by an eerie, almost magical mathematical property: <strong>no matter which two cards you pick from the entire deck, they always share a symbol in common—and they never share more than one</strong>. There is never a pair of cards with zero matches, and there is never a pair of cards with two matches. Every single pair of cards in the deck is linked by a unique, unambiguous bridge.
+The game’s matching rule is that two distinct cards share exactly one symbol. This condition alone does not make a deck a complete finite projective plane. For example, give every card one common symbol plus private symbols unique to that card: the pairwise rule still holds for any number of cards. The projective-plane results in this article require additional completeness and balance conditions, including the dual condition that every pair of symbols occurs on exactly one card.
 
-Locked inside this unassuming toy tin is one of the crown jewels of modern pure mathematics: the intersection of <strong>Finite Projective Geometry</strong>, <strong>Galois Fields ($\mathbb{F}_q$)</strong>, and <strong>Combinatorial Design Theory</strong>. Even more remarkably, the moment you ask a natural generalization of the game's design—"What happens if we put $k$ symbols on each card instead of $8$?"—you are catapulted straight into <strong>Leonhard Euler's 1782 Problem of the 36 Officers</strong>, the <strong>Bruck-Ryser-Chowla Theorem</strong>, a monumental <strong>2,000-hour Cray-1 supercomputer calculation that settled the case of $11$ symbols per card in 1989</strong>, and one of the greatest unsolved problems in all of 21st-century discrete mathematics: <strong>Does a finite projective plane of order $12$ ($13$ symbols per card, $157$ cards) exist?</strong>
+Locked inside this unassuming toy tin is a striking connection between <strong>finite projective geometry</strong>, <strong>finite fields ($\mathbb{F}_q$)</strong>, and <strong>combinatorial design theory</strong>. Studying complete projective-plane constructions leads to Euler's Problem of the 36 Officers, the Bruck-Ryser-Chowla theorem, the proof that no projective plane of order 10 exists, and the still-open question of whether one exists at order 12.
 
-In this article, we will journey from the parlor puzzle of Dobble to Renaissance perspective painting, build the axiomatic foundations of projective planes, construct Gino Fano's 7-point geometry and the full 57-card Dobble deck using linear algebra over finite fields, and explore why certain card decks are forbidden by the deepest laws of number theory and coding theory.
+In this article, we will journey from the parlor puzzle of Dobble to Renaissance perspective painting, build the axiomatic foundations of projective planes, construct Gino Fano's 7-point geometry and the full 57-card Dobble deck using linear algebra over finite fields, and explore which complete finite projective-plane orders are ruled out by number theory and coding theory.
 
 ---
 
@@ -30,19 +31,19 @@ In this article, we will journey from the parlor puzzle of Dobble to Renaissance
 
 Let us begin by inspecting a commercial Dobble deck with the eyes of a mathematician. When you count the cards in a standard retail tin, you find <strong>55 circular cards</strong>, each displaying <strong>8 distinct symbols</strong>.
 
-Suppose you were hired as a game designer and asked to construct such a deck from scratch: each card must contain $8$ symbols, and every pair of cards must intersect in exactly $1$ symbol. If you attempt to assign symbols to cards by hand through trial and error, you will hit a brick wall before you even reach card #12. Every time you try to assemble a new card of $8$ symbols that shares one symbol with each previous card, you inadvertently create a double collision with an earlier card or run out of compatible combinations.
+Suppose you were hired as a game designer and asked to construct a deck in which each card has $8$ symbols and every pair shares exactly one. A complete 57-card construction satisfying this rule does exist, as shown later. But trial and error offers no systematic way to discover or verify it: each new card must satisfy the matching constraint against every card already chosen.
 
-In fact, as we will prove shortly, the natural pool of distinct symbols for an 8-symbol-per-card game is $57$ symbols. The total number of possible 8-symbol cards you could form from $57$ symbols is given by the binomial coefficient:
+For the complete projective plane of order $7$ discussed here, the symbol set has $57$ elements. The matching rule alone does not impose this palette size. The total number of possible 8-symbol cards you could form from $57$ symbols is given by the binomial coefficient:
 
 $$\binom{57}{8} = \frac{57 \times 56 \times 55 \times 54 \times 53 \times 52 \times 51 \times 50}{8!} = 1,652,411,475$$
 
-There are over <strong>1.65 billion candidate cards</strong>! Searching through $1.65 \times 10^9$ subsets by brute force to find a mutually compatible family of over fifty cards is computationally hopeless without an underlying structural blueprint.
+The candidate pool contains over <strong>1.65 billion possible cards</strong>. Selecting a mutually compatible family from it is a combinatorial search; an algebraic construction gives the complete structure directly.
 
 This confronts us with <strong>three fundamental mysteries</strong>:
 
-1. <strong>Mystery 1 (The Maximum Deck Size and the Missing Two Cards)</strong>: When each card holds $k = 8$ symbols, what is the absolute theoretical maximum number of cards the deck can contain? As we shall prove, the exact mathematical ceiling is <strong>57 cards</strong> (using <strong>57 distinct symbols</strong>). Why, then, does the commercial Dobble tin contain only <strong>55 cards</strong>?
+1. <strong>Mystery 1 (A Complete Plane and the 55-Card Retail Deck)</strong>: A projective plane of order 7 has 57 lines/cards and 57 points/symbols. This is not an upper bound on every collection satisfying the matching rule. Why the retail deck has 55 cards is not established here; the publisher’s reason should not be guessed without a source.
 2. <strong>Mystery 2 (The Algebraic Blueprint)</strong>: How can we write down all $57$ cards and their $8$ symbols each in a single stroke—with zero trial and error—using algebra?
-3. <strong>Mystery 3 (The Forbidden Decks)</strong>: What if we change the number of symbols per card, $k$? It turns out that you can build a perfect mini-Dobble with $k = 3$ symbols per card ($7$ cards), $k = 4$ ($13$ cards), $k = 5$ ($21$ cards), $k = 6$ ($31$ cards), or $k = 8$ ($57$ cards). Yet <strong>nobody in the universe—and no supercomputer that will ever be built—can construct a complete deck with $k = 7$ symbols per card ($43$ cards) or $k = 11$ symbols per card ($111$ cards)</strong>. Why does mathematics permit $k = 6$ and $k = 8$, while strictly outlawing $k = 7$ and $k = 11$?
+3. <strong>Mystery 3 (Orders Without a Projective Plane)</strong>: In a projective plane of order $n$, each line contains $k=n+1$ points and the plane has $N=n^2+n+1$ points and lines. Such complete planes do not exist for orders 6 and 10. This does not rule out arbitrary partial or unbalanced decks that only obey the pairwise matching rule.
 
 The key that unlocks all three mysteries is a geometric revolution that began during the Italian Renaissance: <strong>Projective Geometry</strong>.
 
@@ -91,7 +92,7 @@ Now let us open a translation dictionary between Projective Geometry and the gam
 | <strong>Meaning of Axiom P2</strong> | <strong>Any two distinct cards share a unique symbol in common</strong> | Any two distinct symbols appear together on a unique card |
 | <strong>Meaning of Axiom P1</strong> | Any two distinct symbols appear together on a unique card | <strong>Any two distinct cards share a unique symbol in common</strong> |
 
-The revelation is immediate: <strong>an optimal Dobble deck is literally a Finite Projective Plane in disguise!</strong>
+This correspondence is a useful way to understand the game, but the pairwise card-intersection rule alone does not imply the dual point-pair condition or equal incidence counts. A complete projective plane requires those additional properties too.
 
 ```mermaid
 flowchart TD
@@ -164,7 +165,7 @@ Look how effortlessly this solves Mystery 1 for Dobble! In a standard Dobble dec
 
 $$n = k - 1 = 8 - 1 = 7$$
 
-and the theoretical maximum number of cards (as well as the total number of distinct symbols required) is:
+and the number of cards and symbols in this complete projective-plane construction
 
 $$N = 7^2 + 7 + 1 = 49 + 7 + 1 = 57 \text{ cards (and } 57 \text{ symbols)}$$
 
@@ -307,19 +308,15 @@ then simply shifting $D + i \pmod{57}$ for $i = 0, 1, \dots, 56$ generates all $
 
 ### 4.4 Why Does the Commercial Dobble Tin Have 55 Cards Instead of 57?
 
-We can now completely resolve Mystery 1. In the commercial Dobble game, <strong>all 57 distinct symbols</strong> from $PG(2, 7)$ actually appear across the deck, yet the tin contains only <strong>55 cards</strong>—two cards have been left out at the factory!
+The order-7 plane gives a complete 57-card construction, while the retail tin contains 55 cards. The publisher’s reason for choosing 55, and whether the retail deck is obtained by deleting two particular lines from this construction, should not be asserted without manufacturing or publisher documentation.
 
-First, notice that removing any $2$ cards from the $57$-card deck of $PG(2, 7)$ <strong>does not break the golden rule of the game (Axiom P2)</strong>: every pair of cards among the remaining $55$ cards still intersects in a unique symbol! What is lost is only full Axiom P1 completeness (certain pairs of symbols—namely those that co-occurred on the two discarded cards—never appear together on any single card in the tin), which players never notice because the game only compares pairs of cards, not pairs of symbols.
-
-Why did the publisher omit two cards? The reasons are practical manufacturing and game design ergonomics:
-1. <strong>Die-Cut Printing Sheet Layout</strong>: The number $57 = 3 \times 19$ is prime-factored in an awkward way for rectangular printing press sheets, whereas $55 = 5 \times 11$ (or $110 = 10 \times 11$ for two decks on a master sheet) packs cleanly onto standard industrial die-cutting grids.
-2. <strong>Player Division in Mini-Games</strong>: Many of Dobble's official rulebook mini-games deal cards evenly among players after placing one or more starter cards in the center. With $55$ cards, leaving $5$ cards in the center leaves $50$ cards (divisible by $2, 5,$ or $10$ players), or placing $1$ card in the center leaves $54$ cards (divisible by $2, 3, 6,$ or $9$ players).
+Mathematically, removing any two lines from a projective plane of order 7 preserves the property that every remaining pair of cards shares exactly one symbol. It removes some symbol pairs from the deck and may change how often symbols occur. This observation does not establish that the commercial deck was made by deleting those two cards.
 
 ---
 
 ## Chapter 5: Combinatorial Designs, Euler's 36 Officers, Bruck-Ryser-Chowla, and the Frontiers of $n = 10$ and $n = 12$
 
-Now we confront Mystery 3: <strong>What happens when the order $n$ is NOT a prime power ($n = 6, 10, 12, 14, \dots$)?</strong> Why is a 43-card deck with $7$ symbols per card ($n = 6$) or a 111-card deck with $11$ symbols per card ($n = 10$) impossible?
+We now ask whether complete finite projective planes exist at particular orders. This is different from asking whether any deck can satisfy the pairwise matching rule.
 
 ### 5.1 Balanced Incomplete Block Designs (BIBD) and Fisher's Inequality
 
@@ -348,7 +345,7 @@ For any non-trivial design ($k < v$), we have $r > \lambda$, so $\det(M M^\top) 
 > In any $(v, b, r, k, \lambda)$-BIBD with $k < v$, the number of blocks (cards) is at least the number of points (symbols):
 > $$b \ge v$$
 
-A BIBD achieving the extremal equality $b = v$ (and hence $r = k$) is called a <strong>Symmetric $(v, k, \lambda)$-BIBD</strong>. When $\lambda = 1$ and $k = n + 1$, we get $v = b = n^2 + n + 1$: <strong>a finite projective plane of order $n$ is identically a Symmetric $(n^2+n+1, n+1, 1)$-BIBD, and also a Steiner System $S(2, n+1, n^2+n+1)$!</strong>
+A BIBD achieving the extremal equality $b = v$ (and hence $r = k$) is called a <strong>Symmetric $(v, k, \lambda)$-BIBD</strong>. When $\lambda = 1$ and $k = n + 1$, we get $v = b = n^2 + n + 1$: <strong>a finite projective plane of order $n$ is equivalent to a Symmetric $(n^2+n+1, n+1, 1)$-BIBD, and also a Steiner System $S(2, n+1, n^2+n+1)$!</strong>
 
 ### 5.2 Mutually Orthogonal Latin Squares (MOLS) and Euler's 36 Officers Problem ($n = 6$)
 
@@ -365,9 +362,9 @@ In 1938, <strong>Raj Chandra Bose (1901–1987)</strong> proved a fundamental eq
 > Deleting one line ($\ell_\infty$) and its $n + 1$ points from a projective plane of order $n$ leaves an <strong>Affine Plane of order $n$</strong> consisting of $n^2$ points and $n + 1$ parallel classes of $n$ lines each. Using the first two parallel classes to define the row and column coordinates of an $n \times n$ grid, the remaining $n - 1$ parallel classes correspond bijectively to a complete set of $n - 1$ Mutually Orthogonal Latin Squares of order $n$:
 > $$\text{A projective plane of order } n \text{ exists} \iff \text{There exist } n - 1 \text{ MOLS of order } n$$
 
-Now look at $n = 6$. For a projective plane of order $6$ (a 43-card Dobble deck with $7$ symbols per card) to exist, there would have to exist <strong>$6 - 1 = 5$ Mutually Orthogonal Latin Squares of order $6$</strong>.
+Now look at $n = 6$. A projective plane of order $6$ would have 43 points and 43 lines, with 7 points on each line. This is a complete incidence structure, not just any 43-card deck with 7 symbols per card.
 Yet in 1900, the French mathematician <strong>Gaston Tarry (1843–1913)</strong> carried out a monumental exhaustive case analysis of all $9,408$ reduced $6 \times 6$ Latin squares by hand and proved that <strong>Euler's 36 Officers Problem has no solution—not even $2$ orthogonal Latin squares of order $6$ exist, let alone $5$!</strong>
-Consequently, <strong>no projective plane of order $n = 6$ ($7$ symbols per card, $43$ cards) can exist!</strong>
+Consequently, <strong>no finite projective plane of order $6$ exists.</strong> A projective plane of order 6 would require five mutually orthogonal Latin squares, while Tarry showed that even two orthogonal Latin squares of order 6 do not exist. This conclusion concerns complete projective planes, not arbitrary collections of 43 cards with seven symbols per card.
 
 *(Historical footnote: Euler conjectured in 1782 that no pair of orthogonal Latin squares exists for any $n \equiv 2 \pmod 4$, i.e., $n = 6, 10, 14, 18, \dots$. In 1959–1960, Bose, S. S. Shrikhande, and E. T. Parker stunned the mathematical world—earning the nickname the "Euler Spoilers" on the front page of the New York Times—by proving that pairs of orthogonal Latin squares DO exist for every $n \ge 10$ with $n \equiv 2 \pmod 4$! Thus the "100 Officers Problem" for $n = 10$ is solvable. However, building a full projective plane of order $10$ requires $10 - 1 = 9$ MOLS of order $10$, not just $2$!)*
 
@@ -383,9 +380,9 @@ Starting from the incidence matrix identity $M M^\top = n I_N + J_N$ where $N = 
 
 By Fermat's theorem on sums of two squares, a positive integer $n$ can be written as $a^2 + b^2$ if and only if every prime factor $p \equiv 3 \pmod 4$ divides $n$ to an <em>even</em> power. With a single line of arithmetic, the Bruck-Ryser-Chowla theorem annihilates infinitely many candidate orders $n$:
 
-- <strong>$n = 6$ ($7$ symbols, $43$ cards)</strong>: $6 \equiv 2 \pmod 4$, and $6 = 2 \times 3^1$ cannot be written as $a^2 + b^2$. <strong>Impossible!</strong> (Tarry's 9,408-case hand proof is bypassed in two seconds!)
-- <strong>$n = 14$ ($15$ symbols, $211$ cards)</strong>: $14 \equiv 2 \pmod 4$, and $14 = 2 \times 7^1 \neq a^2 + b^2$. <strong>Impossible!</strong>
-- <strong>$n = 21$ ($22$ symbols, $463$ cards)</strong>: $21 \equiv 1 \pmod 4$, and $21 = 3^1 \times 7^1 \neq a^2 + b^2$. <strong>Impossible!</strong>
+- <strong>$n = 6$</strong>: $6 \equiv 2 \pmod 4$ but is not a sum of two integer squares, so the Bruck–Ryser necessary condition rules out a projective plane of order 6. This is a statement about complete planes, not arbitrary partial decks.
+- <strong>$n = 14$ ($15$ symbols, $211$ cards)</strong>: $14 \equiv 2 \pmod 4$, and $14 = 2 \times 7^1 \neq a^2 + b^2$. <strong>No projective plane of order 14 exists.</strong>
+- <strong>$n = 21$ ($22$ symbols, $463$ cards)</strong>: $21 \equiv 1 \pmod 4$, and $21 = 3^1 \times 7^1 \neq a^2 + b^2$. <strong>No projective plane of order 21 exists.</strong>
 - <strong>$n = 22, 30, 33, 38, 42, 46, \dots$</strong>: All ruled out immediately!
 
 Now what about the next composite non-prime-power after $6$, namely <strong>$n = 10$ ($k = 11$ symbols per card, $N = 10^2 + 10 + 1 = 111$ cards)</strong>?
@@ -395,38 +392,40 @@ $$10 = 1^2 + 3^2 = 1 + 9$$
 
 It <strong>passes</strong>! Because $10$ is the sum of two squares, the Bruck-Ryser-Chowla theorem does not rule out $n = 10$. For forty years after 1949, the existence of a projective plane of order $10$ stood as the most famous open question in finite geometry.
 
-### 5.4 Clement Lam's 2,000-Hour Cray-1 Supercomputer Proof for $n = 10$ (1989) and the Open Mystery of $n = 12$
+### 5.4 The Order-10 Nonexistence Result: Cray-1A Search and Later SAT Certificates
 
 How could anyone possibly test whether a $111 \times 111$ binary incidence matrix $M$ exists for $n = 10$? Naive backtracking over $111$ cards of $11$ symbols is utterly out of reach.
 
 The breakthrough came from bridging projective geometry to <strong>Algebraic Coding Theory (Error-Correcting Codes)</strong>. Consider the binary linear code $\mathcal{C} \subset \mathbb{F}_2^{111}$ spanned by the $111$ rows of the incidence matrix $M$ modulo $2$. In 1970, <strong>F. J. MacWilliams, N. J. A. Sloane, and J. G. Thompson</strong> proved that $\mathcal{C}$ has dimension $56$, its dual code $\mathcal{C}^\perp$ is contained in $\mathcal{C}$, and by the MacWilliams Identity, the entire weight enumerator polynomial of $\mathcal{C}$ (which records how many codewords have each Hamming weight $w$) is uniquely determined once you know just <strong>three numbers</strong>: the counts $\omega_{12}, \omega_{15}, \omega_{16}$ of codewords of weights $12, 15,$ and $16$! Even better, if a plane of order $10$ exists, at least one of $\omega_{12}, \omega_{15}, \omega_{16}$ must be strictly positive.
 
 A worldwide mathematical relay race ensued:
-1. <strong>Weight 15 ($\omega_{15} = 0$, 1973)</strong>: MacWilliams, Sloane, and Thompson analyzed the geometric configuration of a weight-15 codeword and proved by computer search that $\omega_{15} = 0$.
-2. <strong>Weight 16 ($\omega_{16} = 0$, 1986)</strong>: <strong>Clement W. H. Lam, Larry Thiel, and Stanley Swiercz</strong> at Concordia University in Montreal, building on work by Carter (1974), proved that $\omega_{16} = 0$ (and eliminated weight-19 words).
-3. <strong>Weight 12 ($\omega_{12} = 0$, 1989)</strong>: Everything came down to weight-12 codewords, which correspond geometrically to <strong>ovals</strong> ($12$ points in $PG(2,10)$ with no three collinear). Symmetries reduced the problem to $66$ non-isomorphic starter configurations of $12$ lines, which expanded into hundreds of thousands of partial incidence matrices. Running for several years on a VAX-11/780 and approximately <strong>2,000 CPU hours on a Cray-1A supercomputer</strong> at the Institute for Defense Analyses, Lam, Thiel, and Swiercz announced in 1989 that not a single configuration could be completed to a full $111 \times 111$ plane!
+1. <strong>Weight 15 ($\omega_{15}=0$, 1973)</strong>: MacWilliams, Sloane, and Thompson ruled out codewords of weight 15.
+2. <strong>Weight 12 ($\omega_{12}=0$, 1983)</strong>: Lam, Thiel, Swiercz, and McKay ruled out the weight-12 case, which corresponds geometrically to an oval.
+3. <strong>Weight 16 ($\omega_{16}=0$, 1986), followed by the weight-19 search</strong>: Earlier work had excluded weights 15, 12, and 16. If a plane of order 10 existed, the weight enumerator then required 24,675 codewords of weight 19. Lam, Thiel, and Swiercz classified 66 incidence structures of the six heavy lines with the 19 points; 21 were excluded theoretically and the remaining 45 by computer search. The reported Cray-1A time was about 2,000 hours.
 
 > <strong>Theorem 5.4 (Lam, Thiel, and Swiercz, 1989)</strong>:
-> <strong>No finite projective plane of order $n = 10$ exists.</strong> Equivalently, it is impossible to construct a 111-card Dobble deck with $11$ symbols per card.
+> <strong>No finite projective plane of order $n = 10$ exists.</strong> This rules out a complete plane with 111 points and 111 lines, not every partial deck of 111 cards.
+
+The 2021 SAT-based resolution supplied certificates that third parties can check and reported discrepancies in some case counts from the 1989 search and Roy’s 2011 independent verification. Its authors also state that the overall result is not a completely formal proof because some supporting theoretical results and scripts were not formally verified.
 
 And what happens when we move two steps higher to <strong>$n = 12$ ($k = 13$ symbols per card, $N = 12^2 + 12 + 1 = 157$ cards)</strong>?
 1. $12 = 2^2 \times 3$ is not a prime power, so no Galois field $\mathbb{F}_{12}$ exists.
 2. $12 \equiv 0 \pmod 4$, so the Bruck-Ryser-Chowla theorem imposes <strong>no condition whatsoever</strong> on $n = 12$.
-3. The combinatorial search space for a $157 \times 157$ incidence matrix is so vastly larger than $n = 10$ that even today's fastest supercomputers cannot make a dent in it.
+3. Whether a projective plane of order 12 exists remains open. The size of the search space alone does not establish that current or future computers cannot resolve it.
 
-Thus, <strong>whether a Dobble deck with $13$ symbols per card and $157$ cards ($n = 12$) exists remains completely unsolved!</strong> Most mathematicians believe the <strong>Prime Power Conjecture (PPC)</strong>—which asserts that a finite projective plane of order $n$ exists *if and only if* $n = p^r$ is a prime power—is true, meaning $n = 12$ should not exist. Yet proving the Prime Power Conjecture (or settling $n = 12$) awaits a future mathematical breakthrough.
+Thus, <strong>whether a finite projective plane of order $n=12$ exists remains open.</strong> This would be a complete incidence structure with 157 points and 157 lines, 13 points on each line. It is not an unresolved question about arbitrary partial decks. All known finite projective planes have prime-power order, but whether every possible order must be a prime power remains a conjecture.
 
 ```mermaid
 flowchart TD
-    Start["Goal: Can we build an Optimal Dobble Deck of Order n?<br/>(k = n + 1 symbols per card, N = n^2 + n + 1 total cards & symbols)"]
+    Start["Question: Does a complete projective plane of order n exist?<br/>Each line has n+1 points; there are n^2+n+1 points and lines"]
     CheckPP{"Is the order n a prime power?<br/>n = p^r (p prime, r >= 1)"}
     ConstructGF["[EXISTS — YES]<br/>Construct PG(2, q) via Homogeneous Coordinates over Galois Field F_q!<br/>Examples: n=2 (7 cards), n=3 (13 cards), n=4 (21 cards), n=5 (31 cards),<br/>n=7 (Dobble: 57 cards), n=8 (73 cards), n=9 (91 cards)"]
     CheckBRC{"Is n ≡ 1 or 2 (mod 4)?"}
     CheckSumSq{"Can n be written as a sum of two squares?<br/>n = a^2 + b^2 (a, b in Z)"}
-    RejectBRC["[DOES NOT EXIST — NO]<br/>Ruled out by the Bruck-Ryser-Chowla Theorem (1949)!<br/>Examples: n=6 (7 symbols, 43 cards / Tarry 1900),<br/>n=14 (15 symbols, 211 cards), n=21, 22, 30..."]
+    RejectBRC["[NO PROJECTIVE PLANE]<br/>Bruck–Ryser necessary condition fails<br/>Examples: n=6, 14, 21, 22, 30...<br/>This does not rule out arbitrary partial decks"]
     Case10{"Is n = 10?<br/>(10 = 1^2 + 3^2)"}
-    Reject10["[DOES NOT EXIST — NO]<br/>Ruled out by Coding Theory + 2,000 Hours on Cray-1A Supercomputer!<br/>(Lam, Thiel & Swiercz, 1989: 11 symbols, 111 cards is impossible)"]
-    OpenProblem["[UNSOLVED OPEN PROBLEM IN MATHEMATICS]<br/>Frontier of the Prime Power Conjecture (PPC)!<br/>Smallest open order: n = 12 (13 symbols per card, 157 cards),<br/>followed by n = 15, 18, 20, 24, 26..."]
+    Reject10["[NO PROJECTIVE PLANE]<br/>Coding theory and computer-assisted proof (1989)<br/>Order 10: 111 points and lines, 11 points per line<br/>Not a nonexistence result for partial decks"]
+    OpenProblem["[OPEN PROJECTIVE-PLANE QUESTION]<br/>Prime-power conjecture<br/>Smallest unresolved order: n=12<br/>No claim about arbitrary partial decks"]
 
     Start --> CheckPP
     CheckPP -- "Yes" --> ConstructGF
@@ -439,11 +438,11 @@ flowchart TD
     CheckBRC -- "No (n ≡ 0, 3 mod 4: n = 12, 15, 20...)" --> OpenProblem
 ```
 
-### 5.5 Complete Classification Table of Finite Projective Planes for Orders $n = 2$ to $14$
+### 5.5 Known Status of Finite Projective Planes
 
 The table below summarizes the status of generalized Dobble decks (finite projective planes of order $n$) from $n = 2$ through $n = 14$. Note that for composite prime powers starting at $n = 9 = 3^2$, in addition to the classical Galois-field plane $PG(2, q)$, there also exist <strong>non-Desarguesian projective planes</strong> (such as the Hall planes and Hughes planes) that satisfy Axioms P1–P3 even though Desargues' theorem fails inside them!
 
-| Order $n$ | Symbols per Card $k = n+1$ | Max Cards & Symbols $N = n^2+n+1$ | Does It Exist? | Mathematical Construction or Proof of Non-Existence (Isomorphism Classes) |
+| Order $n$ | Points per line $k=n+1$ | Points and lines $N=n^2+n+1$ | Existence status | Evidence and isomorphism notes |
 | :---: | :---: | :---: | :---: | :--- |
 | <strong>$n = 2$</strong> | $3$ | <strong>$7$</strong> | <strong>Yes (Unique)</strong> | Prime $2$: The <strong>Fano Plane $PG(2, 2)$</strong> (Gino Fano, 1892) |
 | <strong>$n = 3$</strong> | $4$ | <strong>$13$</strong> | <strong>Yes (Unique)</strong> | Prime $3$: Desarguesian plane $PG(2, 3)$ over $\mathbb{F}_3$ |
@@ -455,7 +454,7 @@ The table below summarizes the status of generalized Dobble decks (finite projec
 | <strong>$n = 9$</strong> | $10$ | <strong>$91$</strong> | <strong>Yes (4 Planes)</strong> | Prime power $3^2$: $PG(2, 9)$ plus 3 non-Desarguesian planes (Hall plane, Dual Hall, Hughes plane) |
 | <strong>$n = 10$</strong> | $11$ | $111$ | <strong>No (Impossible)</strong> | Passes Bruck-Ryser ($10 = 1^2+3^2$), but ruled out by <strong>Lam et al. (1989) via 2,000 hrs on Cray-1A</strong> |
 | <strong>$n = 11$</strong> | $12$ | <strong>$133$</strong> | <strong>Yes</strong> | Prime $11$: $PG(2, 11)$ over $\mathbb{F}_{11}$ (uniqueness up to isomorphism still open) |
-| <strong>$n = 12$</strong> | $13$ | $157$ | <strong>[OPEN PROBLEM]</strong> | $12 \equiv 0 \pmod 4$, so Bruck-Ryser-Chowla does not apply. <strong>Smallest unsolved order in mathematics!</strong> |
+| <strong>$n = 12$</strong> | $13$ | $157$ | <strong>[OPEN PROBLEM]</strong> | $12 \equiv 0 \pmod 4$, so Bruck-Ryser-Chowla does not apply. <strong>Smallest order whose projective-plane existence remains unresolved.</strong> |
 | <strong>$n = 13$</strong> | $14$ | <strong>$183$</strong> | <strong>Yes</strong> | Prime $13$: $PG(2, 13)$ over $\mathbb{F}_{13}$ |
 | <strong>$n = 14$</strong> | $15$ | $211$ | <strong>No (Impossible)</strong> | $14 \equiv 2 \pmod 4$ and $14 \neq a^2+b^2$. Ruled out by the <strong>Bruck-Ryser-Chowla Theorem (1949)</strong> |
 
@@ -463,6 +462,19 @@ The table below summarizes the status of generalized Dobble decks (finite projec
 
 ## Epilogue: Deep Mathematics Hiding in Plain Sight
 
-Whenever children and adults gather around a table, flip over two circular cards, and shout *"Snowman!"* or *"Sunglasses!"*, they are physically experiencing the incidence axioms of Girard Desargues and Jean-Victor Poncelet, tracing points along the horizon line at infinity, and navigating the homogeneous coordinate space of Évariste Galois's finite field $\mathbb{F}_7$.
+Whenever children and adults gather around a table, flip over two circular cards, and shout *"Snowman!"* or *"Sunglasses!"*, they are playing with ideas from projective geometry developed by mathematicians such as Girard Desargues and Jean-Victor Poncelet, including intersections at infinity, and navigating the homogeneous coordinate space of Évariste Galois's finite field $\mathbb{F}_7$.
 
-A single, innocent combinatorial rule—*every pair of cards shares one and only one symbol*—erases parallel lines from geometry, weaves a symmetric duality between symbols and cards, links Latin squares to quadratic forms, pushes supercomputers to their limits, and leaves humanity staring at the unsolved summit of order $12$. The next time you pick up a tin of Dobble, take a moment to imagine the two missing cards that complete the $57$-line projective plane, and marvel at how the deepest structures of pure mathematics can hide inside the palm of your hand.
+The matching rule for pairs of cards is one part of the story. A complete finite projective plane also requires the dual condition on every pair of symbols and uniform incidence counts. With those qualifications, the card puzzle connects finite geometry and combinatorial design theory to number-theoretic obstructions, Latin squares, and the order-12 existence problem.
+
+## References
+
+- J.-C. Canonne, M. Fratu, L. Vermeiren, and E. Cartignies, “Spot It! Mathematics through computer vision”, *J3eA* 21:2028 (2022), [DOI](https://doi.org/10.1051/j3ea/20222028).
+- [https://people.cs.uchicago.edu/~laci/DMmaxi.pdf](https://people.cs.uchicago.edu/~laci/DMmaxi.pdf)
+- [https://cpb-us-w2.wpmucdn.com/sites.udel.edu/dist/d/5653/files/2017/02/RamanujanChapterHFiniteFields-wog9la.pdf](https://cpb-us-w2.wpmucdn.com/sites.udel.edu/dist/d/5653/files/2017/02/RamanujanChapterHFiniteFields-wog9la.pdf)
+- D. Betten, “The problem of Euler/Tarry revisited”, Beiträge zur Algebra und Geometrie / Contributions to Algebra and Geometry 62, 815–821 (2021), [DOI](https://doi.org/10.1007/s13366-020-00547-y).
+- [https://doi.org/10.4153/CJM-1989-049-4](https://doi.org/10.4153/CJM-1989-049-4)
+- [https://www.cecm.sfu.ca/organics/papers/lam/paper/html/node2.html](https://www.cecm.sfu.ca/organics/papers/lam/paper/html/node2.html)
+- [https://theoremdb.org/records/pp12-claim-open-status/](https://theoremdb.org/records/pp12-claim-open-status/)
+
+- [A SAT-based Resolution of Lam’s Problem (AAAI 2021)](https://arxiv.org/abs/2012.04715)
+- [SAT instances and independently checkable certificates](https://zenodo.org/records/4310317)

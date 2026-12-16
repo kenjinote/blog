@@ -2,7 +2,7 @@
 title: "Injustice épistémique (Epistemic Injustice) : Injustice testimoniale et herméneutique en épistémologie sociale"
 description: "Analyse approfondie de la théorie de Miranda Fricker : pouvoir identitaire, stéréotypes préjudiciables, modélisation bayésienne du déficit de crédibilité, objectification épistémique, étouffement testimonial, injustice herméneutique et biais algorithmiques en médecine et dans les LLM."
 slug: "epistemic-injustice-testimonial-hermeneutical-fricker-social-epistemology"
-date: "2026-10-14T02:00:00+09:00"
+\1\nlastmod: "2026-12-13"
 featured: true
 image: "eyecatch.jpg"
 categories:
@@ -150,13 +150,17 @@ flowchart TD
     F & G & H & I --> J["Remèdes : Vertus de justice épistémique<br/>+ Innovation conceptuelle & Réformes structurelles/IA"]
 ```
 
-### 5.2 Carmita Wood et l’invention du concept de « harcèlement sexuel »
+### 5.2 Carmita Wood et l’émergence du terme « harcèlement sexuel »
 
 L’exemple paradigmatique analysé par Fricker est celui de <strong>Carmita Wood</strong> en 1975. Employée administrative au département de physique nucléaire de l’université Cornell, Wood subit pendant des années les attouchements délibérés, les allusions obscènes et le harcèlement d’un éminent professeur. Souffrant de douleurs chroniques sévères liées au stress, elle finit par démissionner. Mais lorsqu’elle demande des allocations de chômage et doit inscrire le motif de son départ sur le formulaire administratif, elle se heurte à un vide lexical total : dans la langue et le droit américains de 1975, il n’existait que le mot « flirt » ou le crime de « viol », mais <strong>aucun terme pour désigner la prédation sexuelle systémique au travail</strong>. Réduite à cocher « raisons personnelles », elle voit sa demande rejetée.
 
 C’est en rejoignant un groupe féministe de prise de conscience (<em>Consciousness-Raising Group</em>) animé par <strong>Lin Farley</strong> que Wood et d’autres femmes découvrent le caractère collectif de leur épreuve et forgent ensemble un concept nouveau : le <strong>« harcèlement sexuel » (Sexual Harassment)</strong>. La création de ce concept a brisé l’isolement herméneutique et permis la reconnaissance juridique du phénomène — tout comme l’ont fait les concepts de « dépression post-partum », de « gaslighting », de « micro-agression » ou de « neurodiversité ».
 
-### 5.3 L’ignorance herméneutique volontaire (Willful Hermeneutical Ignorance)
+### 5.3 Wendy Sanford et la dépression post-partum
+
+Fricker évoque aussi le récit de Wendy Sanford pour montrer qu’un concept partagé peut transformer la manière de comprendre une expérience. Après la naissance de son enfant, Sanford a vécu une dépression et a d’abord interprété son état comme un échec personnel. Dans un groupe consacré à la santé des femmes, la notion de « dépression post-partum » lui a offert un autre cadre d’interprétation. Ce témoignage illustre l’importance de nommer une expérience ; il ne constitue pas à lui seul un diagnostic clinique ni une preuve causale générale.
+
+### 5.4 L’ignorance herméneutique volontaire (Willful Hermeneutical Ignorance)
 
 Comme l’ont souligné <strong>Gaile Pohlhaus Jr.</strong> (2012) et Kristie Dotson, les groupes marginalisés développent souvent au sein de leurs propres communautés de riches ressources conceptuelles alternatives. L’injustice provient alors du refus actif des groupes dominants d’apprendre ou de reconnaître ces concepts existants — un phénomène que Pohlhaus nomme <strong>ignorance herméneutique volontaire (Willful Hermeneutical Ignorance)</strong> et que Dotson qualifie d’<strong>injustice contributive (Contributory Injustice)</strong>.
 
@@ -169,20 +173,44 @@ Comme l’ont souligné <strong>Gaile Pohlhaus Jr.</strong> (2012) et Kristie Do
 | <strong>Niveau d’action</strong> | Échange discursif et évaluation des preuves | Répertoire collectif de concepts et de langage | Asymétrie de pouvoir entre systèmes conceptuels |
 | <strong>Cause directe</strong> | Préjugé identitaire négatif chez l’auditeur ($\delta_{\text{bias}} > 0$) | Exclusion des pratiques génératrices de sens | Refus des dominants d’adopter les concepts minoritaires |
 | <strong>Mécanisme clé</strong> | Déficit ($\hat{\Lambda}_S < \Lambda_S$) et excès de crédibilité | Lacune herméneutique (Hermeneutical Lacuna) | Défense cognitive et monopole épistémique |
-| <strong>Cas typiques</strong> | Marge Sherwood, Tom Robinson, déni de douleur médicale | Carmita Wood avant le terme « harcèlement sexuel » | Rejet du racisme systémique ou des syndromes chroniques |
+| <strong>Cas typiques</strong> | Marge Sherwood, Tom Robinson, déni de douleur médicale | Carmita Wood avant que le terme « harcèlement sexuel » soit largement établi dans le débat public | Rejet du racisme systémique ou des syndromes chroniques |
 | <strong>Voies de remédiation</strong> | Conscience critique réflexive, vertu testimoniale | Groupes de conscience, innovation conceptuelle | Humilité épistémique, réforme institutionnelle et des LLM |
 
 ### 6.1 L’injustice épistémique en médecine et en psychiatrie
 
-Les travaux de <strong>Havi Carel</strong> et Ian James Kidd ont montré l’omniprésence de ces injustices dans le système de santé :
-* <strong>Décote systématique de la parole des patients</strong> : Les plaintes douloureuses des femmes, des minorités ethniques ou des patients atteints de pathologies chroniques complexes (endométriose, fibromyalgie, Covid long) sont beaucoup plus souvent attribuées à l’anxiété ou à l’exagération que celles des hommes blancs.
-* <strong>Aliénation herméneutique</strong> : Les grilles d’évaluation biomédicales standardisées écrasent régulièrement le récit phénoménologique vécu par les malades.
+Les travaux de <strong>Havi Carel</strong> et Ian James Kidd analysent la manière dont des injustices épistémiques peuvent apparaître dans les soins de santé :
+* <strong>Injustice testimoniale en santé</strong> : les asymétries de savoir et de pouvoir entre patients et soignants peuvent conduire à ne pas prendre au sérieux certains récits de douleur ou de maladie. Des préjugés liés au genre ou à la race peuvent intervenir, mais les effets dépendent de la pathologie, du lieu et des méthodes de recherche. Les affirmations précises sur les traitements antalgiques, les erreurs diagnostiques ou les délais doivent s’appuyer sur des études cliniques.
 
-### 6.2 L’injustice épistémique algorithmique dans les Grands Modèles de Langage (LLM)
+* <strong>Aliénation herméneutique</strong> : Les grilles d’évaluation biomédicales standardisées peuvent laisser peu de place au récit phénoménologique vécu par les malades.
 
-À l’ère de l’intelligence artificielle générative, l’injustice épistémique s’automatise au cœur des <strong>grands modèles de langage (LLM)</strong> et des systèmes d’aide à la décision :
-1. <strong>Injustice testimoniale automatisée</strong> : Les algorithmes de triage médical, d’octroi de crédit ou d’évaluation judiciaire entraînés sur des données historiques biaisées attribuent mécaniquement des scores de fiabilité inférieurs aux déclarations des groupes marginalisés.
-2. <strong>Effacement herméneutique algorithmique</strong> : Parce que les corpus d’entraînement et les procédures d’alignement (RLHF) des LLM sont massivement dominés par l’anglais et les cadres conceptuels occidentaux hégémoniques, les langues autochtones, les épistémologies du Sud global et les savoirs minoritaires sont relégués à la périphérie de l’espace d’enchâssement (Embedding Space), menaçant de produire une standardisation herméneutique mondiale.
+### 6.2 Gouvernance organisationnelle et limites de la « sécurité psychologique »
+
+Inviter les salariés à parler ne garantit pas que leurs propos seront entendus ou suivis d’effet. Les écarts de statut, la crainte de représailles et des formulaires qui ne rendent pas compte de l’expérience du terrain peuvent entretenir le silence. Les organisations peuvent examiner comment les signalements sont consignés, transmis, vérifiés et traités, et prévoir des voies de recours et des protections contre les représailles. La sécurité psychologique peut aider, mais elle ne supprime pas à elle seule les rapports de pouvoir ni l’injustice épistémique.
+
+### 6.3 L’injustice épistémique algorithmique : questions pour les LLM
+
+Des travaux commencent à appliquer le cadre de l’injustice épistémique aux systèmes d’apprentissage automatique et aux grands modèles de langage. Il s’agit de risques à examiner, et non d’effets identiques dans tous les modèles :
+
+1. <strong>Données et marginalisation herméneutique possible</strong> : les corpus varient selon les langues, les sources et les méthodes de collecte. Une représentation limitée de certaines langues, de certains dialectes ou de certaines communautés peut influer sur les performances et les réponses. Il faut évaluer le système concerné avant d’en tirer une conclusion générale.
+2. <strong>Évaluation automatisée de la crédibilité</strong> : des systèmes de notation utilisant des étiquettes historiques ou des variables indirectes peuvent reproduire ou accentuer certaines disparités. Les effets dépendent de la finalité, des données, du déploiement et des audits du système.
+
+## Chapitre 7 : Pratiques et institutions au service de la justice épistémique
+
+La lutte contre l’injustice épistémique demande à la fois une vigilance individuelle et des procédures institutionnelles. Les mesures ci-dessous sont des pistes à évaluer selon le contexte, et non des solutions universelles.
+
+### 7.1 Justice testimoniale : examiner ses jugements de crédibilité
+
+La vertu de justice testimoniale invite l’auditeur à se demander si une impression de fiabilité ou de doute est fondée sur les éléments disponibles ou influencée par des préjugés liés à l’identité sociale. Cela ne signifie pas croire toute affirmation sans examen ; il s’agit de ne pas laisser un stéréotype remplacer l’évaluation des raisons et des preuves.
+
+### 7.2 Justice herméneutique : écouter les expériences encore difficiles à nommer
+
+Quand une personne peine à décrire ce qu’elle vit, l’auditeur peut demander quels mots lui semblent inadéquats et ce qui l’aiderait à rendre son expérience intelligible. Les espaces de dialogue doivent permettre aux personnes concernées de contribuer à la création et à la révision des catégories collectives.
+
+### 7.3 Conception institutionnelle : assurer le suivi des témoignages
+
+L’anonymisation peut réduire certaines formes de biais dans une évaluation, sans corriger l’exclusion en amont ni convenir à toutes les situations. Dans une réunion, reprendre une idée en nommant la personne qui l’a proposée peut limiter son appropriation. Les procédures doivent aussi indiquer qui examine un signalement, qui y répond et comment protéger la personne qui l’a formulé.
+
+**Pour aller plus loin :** [Miranda Fricker, *Epistemic Injustice*](https://academic.oup.com/book/32817) ; [Kristie Dotson, « Tracking Epistemic Violence »](https://doi.org/10.1111/j.1527-2001.2011.01177.x) ; [José Medina, « The Relevance of Credibility Excess »](https://doi.org/10.1080/02691728.2010.534568) ; [Havi Carel et Ian James Kidd sur l’injustice épistémique en santé](https://doi.org/10.1007/s11019-014-9560-2) ; [Elizabeth Anderson sur la justice épistémique des institutions](https://doi.org/10.1080/02691728.2011.652211).
 
 ---
 

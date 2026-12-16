@@ -67,21 +67,21 @@ In standard fair division theory, each $V_i$ is assumed to satisfy four core mea
    V_i\left(\bigcup_{k=1}^\infty A_k\right) = \sum_{k=1}^\infty V_i(A_k)
    $$
 4. <strong>Non-Atomicity (Divisibility)</strong>:
-   There are no indivisible "point masses" of value. For any piece $A$ with $V_i(A) > 0$ and any real scalar $\alpha \in [0, 1]$, there exists a sub-piece $B \subset A$ such that:
+   There are no indivisible "point masses" of value. For any piece $A$ with $V_i(A) > 0$ and any real scalar $\alpha \in [0, 1]$, there exists a sub-piece $B \subseteq A$ such that:
    $$
    V_i(B) = \alpha V_i(A)
    $$
-   Physically, this guarantees that a knife can cut at any continuous coordinate, allowing infinitesimal adjustments.
+   In the abstract model, this means a measurable subpiece exists for any target fraction of a piece. In the classical one-dimensional interval model, a nonatomic valuation has a continuous cumulative value, so a suitable cut point can achieve the target fraction.
 
 ### 1.3 Value Density Functions
 
-Under the Radon-Nikodym theorem, if $V_i$ is absolutely continuous with respect to standard Lebesgue measure $\lambda$, there exists an integrable <strong>value density function</strong> $v_i: [0, 1] \to \mathbb{R}_{\ge 0}$ such that:
+Under the Radon-Nikodym theorem, if $V_i$ is absolutely continuous with respect to Lebesgue measure on $X$, there exists an integrable <strong>value density function</strong> $v_i: X \to \mathbb{R}_{\ge 0}$ such that:
 
 $$
-V_i(A) = \int_A v_i(x) \, dx, \quad \text{with} \quad \int_0^1 v_i(x) \, dx = 1
+V_i(A) = \int_A v_i(x) \, dx, \quad \text{with} \quad \int_X v_i(x) \, dx = 1
 $$
 
-The revolutionary elegance of this model is that <strong>agents need not agree on anything</strong>. Agent 1 may place $90\%$ of their valuation on the interval $[0, 0.2]$ (the chocolate topping) and virtually zero on the rest, while Agent 2 distributes their value uniformly across $[0.5, 1.0]$. The algorithm operates solely on how agents value pieces relative to their own private measures, completely immune to interpersonal utility comparisons.
+The key point is that <strong>agents need not agree on their valuations</strong>. Agent 1 may place $90\%$ of their valuation on the interval $[0, 0.2]$ (the chocolate topping) and virtually zero on the rest, while Agent 2 distributes their value uniformly across $[0.5, 1.0]$. Fairness tests use each agent's own valuation of the bundles and do not require utility levels to be compared across agents.
 
 ---
 
@@ -97,14 +97,14 @@ where piece $X_i$ is allocated to agent $i$.
 
 When is such an allocation "fair"? Mathematical literature formalizes four distinct, non-equivalent concepts of fairness:
 
-| Fairness Criterion | Formal Definition | Intuitive Meaning | Computational Difficulty |
+| Fairness Criterion | Formal Definition | Intuitive Meaning | Context |
 | :---: | :---: | :---: | :---: |
-| <strong>Proportionality (PROP)</strong> | $\forall i, \quad V_i(X_i) \ge \frac{1}{n}$ | Every agent gets at least an equal fraction ($1/n$) of the total value | Moderate (Solved in 1944) |
-| <strong>Envy-Freeness (EF)</strong> | $\forall i, j, \quad V_i(X_i) \ge V_i(X_j)$ | No agent prefers another agent's assigned portion to their own | Extremely high ($n \ge 3$) |
-| <strong>Equitability (EQ)</strong> | $\forall i, j, \quad V_i(X_i) = V_j(X_j)$ | All agents experience the exact same numerical subjective utility | High; requires interpersonal scaling |
-| <strong>Pareto Efficiency (PE)</strong> | No alternative allocation $X'$ has $V_i(X'_i) \ge V_i(X_i)$ with strict inequality for at least one agent | No cake is wasted; all mutually beneficial trades are exhausted | Optimization benchmark |
+| <strong>Proportionality (PROP)</strong> | $\forall i, \quad V_i(X_i) \ge \frac{1}{n}$ | Every agent receives at least $1/n$ of the total value according to their own valuation | Classical procedures date to the 1940s ([Steinhaus, 1948](https://www.jstor.org/stable/1914289)). |
+| <strong>Envy-Freeness (EF)</strong> | $\forall i, j, \quad V_i(X_i) \ge V_i(X_j)$ | No agent prefers another agent's assigned portion to their own | Constructing a complete envy-free allocation is a central, technically challenging topic in modern theory. |
+| <strong>Equitability (EQ)</strong> | $\forall i, j, \quad V_i(X_i) = V_j(X_j)$ | All agents experience the exact same numerical subjective utility | Requires utility scales that can be compared across agents. |
+| <strong>Pareto Efficiency (PE)</strong> | $\nexists X': [\forall i,\ V_i(X'_i) \ge V_i(X_i)] \land [\exists k,\ V_k(X'_k) > V_k(X_k)]$ | No feasible reallocation makes everyone at least as well off and someone strictly better off | A standard criterion in economics and optimization. |
 
-### 2.1 Proportionality (Steinhaus, 1944)
+### 2.1 Proportionality (Steinhaus, 1948)
 
 The most foundational benchmark is proportionality: in a room of $n$ people, each individual is entitled to at least a $1/n$ share of the total pie according to their own subjective evaluation:
 
@@ -142,8 +142,9 @@ $$
 However, the converse is emphatically false. Envy-freeness is an inherently relational, pairwise constraint requiring $\binom{n}{2}$ simultaneous inequalities to hold across heterogeneous perspectives.
 
 ---
-
 ## 3. Two-Player Division: The Timeless "Cut and Choose"
+
+Here we use the classical one-dimensional cake interval $[0,1]$, a special case of the more general measure model in Section 1.
 
 For $n = 2$, the Cut and Choose protocol solves the problem in two elementary steps:
 
@@ -152,8 +153,8 @@ sequenceDiagram
     autonumber
     actor A as Player 1 (Cutter)
     actor B as Player 2 (Chooser)
-    Note over A: Cuts cake at point c such that<br/>V1([0, c]) = 1/2 and V1([c, 1]) = 1/2
-    A->>B: Presents pieces X1 = [0, c] and X2 = [c, 1]
+    Note over A: Cuts at c so each piece is worth 1/2 to Player 1
+    A->>B: Presents pieces X1 and X2
     Note over B: Evaluates both pieces under V2
     alt V2(X1) >= V2(X2)
         B->>B: Takes piece X1
@@ -162,13 +163,13 @@ sequenceDiagram
         B->>B: Takes piece X2
         A->>A: Receives remaining piece X1
     end
-    Note over A,B: Both players secure >= 1/2; zero envy exists!
+    Note over A,B: Both players receive at least one half, so envy is zero.
 ```
 
 ### 3.1 Step-by-Step Mechanics
 1. <strong>The Cut</strong>: Player 1 (the Cutter) identifies a coordinate $c \in [0, 1]$ such that:
    $$
-   V_1([0, c]) = V_1([c, 1]) = \frac{1}{2}
+   V_1([0, c]) = V_1((c, 1]) = \frac{1}{2}
    $$
    By the Intermediate Value Theorem and non-atomicity of $V_1$, such a coordinate $c$ always exists.
 2. <strong>The Choice</strong>: Player 2 (the Chooser) selects whichever piece has greater value under $V_2$:
@@ -177,32 +178,30 @@ sequenceDiagram
    $$
    Player 1 receives the unchosen piece.
 
-### 3.2 Strategic Asymmetry: The Chooser's Information Rent
-While Cut and Choose is envy-free and proportional, it exhibits a fascinating game-theoretic asymmetry: <strong>the Chooser possesses a systematic structural advantage.</strong>
+### 3.2 The Chooser's Share Under Different Preferences
 
-- The Cutter is constrained by self-protection: to guarantee receiving at least $1/2$, they must slice the cake into two pieces of exact equal value $1/2$. Consequently, <strong>the Cutter never receives more than $50\%$ subjective utility</strong>.
-- The Chooser, however, exploits differences in preference. If the Cutter slices a cake with half chocolate and half vanilla, and the Chooser loves chocolate exclusively ($V_2(\text{choc}) = 1.0$), the Chooser claims the chocolate half and walks away with <strong>$100\%$ subjective utility</strong>!
+An equal-value cut gives the Cutter exactly $1/2$ of the total according to the Cutter's own measure. The Chooser selects the piece with greater value under the Chooser's measure and therefore receives at least $1/2$ by that measure; if preferences differ, the Chooser may receive more.
 
-In economic terms, all subjective surplus generated by heterogeneous tastes flows directly to the Chooser.
+For example, if the Cutter values chocolate and vanilla halves equally while the Chooser values chocolate at $100%$ and vanilla at $0%$, the Chooser selects the chocolate half. The percentages are measured on different subjective scales, so this example does not define a combined or social surplus.
 
 ---
 
 ## 4. The Three-Player Breakthrough: The Selfridge-Conway Protocol
 
-For nearly two decades following World War II, the question of whether an envy-free protocol existed for $n = 3$ without requiring infinite knife movements remained open.
+The three-player case requires more than a proportionality guarantee: it needs a protocol that also rules out envy.
 
 Around 1960, mathematicians <strong>John Selfridge</strong> and <strong>John Horton Conway</strong> independently discovered an astonishing discrete protocol that guarantees envy-freeness for three players using at most five cuts.
 
 ```mermaid
 flowchart TD
-    Start([Three-Player Cake Cutting]) --> Stage1Cut[Player 1 divides cake into 3 equal pieces A, B, C under V1]
-    Stage1Cut --> Stage1Eval[Player 2 identifies the largest piece under V2]
-    Stage1Eval --> TrimDecision{Is there a unique<br/>largest piece for P2?}
-    TrimDecision -- No (Tie) --> DirectChoice[No trimming needed; players choose in order P3, P2, P1]
-    TrimDecision -- Yes --> TrimCut[Player 2 trims the largest piece to create a tie<br/>with the second-largest; Trimmings T set aside]
-    TrimCut --> MainAlloc[Stage 1 Allocation: P3 picks first, then P2, then P1<br/>P2 must take trimmed piece if P3 did not]
-    MainAlloc --> TrimmingsAlloc[Stage 2 Allocation: Trimmings T divided envy-freely<br/>P1 is insulated from envy by the trimmed margin!]
-    DirectChoice --> End([Complete Envy-Free Allocation Achieved])
+    Start([Three-player cake division]) --> Stage1Cut[P1 cuts A, B, C equally<br/>by V1]
+    Stage1Cut --> Stage1Eval[P2 ranks the pieces by V2]
+    Stage1Eval --> TrimDecision{Does P2 see a unique<br/>largest piece?}
+    TrimDecision -- No (tie) --> DirectChoice[No trim:<br/>P3, P2, then P1 choose]
+    TrimDecision -- Yes --> TrimCut[P2 trims the largest piece<br/>to tie for second;<br/>sets T aside]
+    TrimCut --> MainAlloc[P3, P2, then P1 pick<br/>P2 takes A' if P3 passes]
+    MainAlloc --> TrimmingsAlloc[Tout divides T into 3 equal parts<br/>Tin, P1, then Tout choose]
+    DirectChoice --> End([Envy-free allocation])
     TrimmingsAlloc --> End
 ```
 
@@ -220,20 +219,20 @@ Let the players be $P_1, P_2, P_3$.
      V_2(A') = V_2(\text{second largest})
      $$
    The trimmings $T$ are set aside on a plate for Stage 2.
-3. <strong>Allocation of Main Slices ($A', B, C$)</strong>:
+3. <strong>Allocation of the Main Pieces ($A', B, C$ after trimming; $A, B, C$ otherwise)</strong>:
    - <strong>$P_3$ chooses first</strong>, taking their favorite piece.
    - <strong>$P_2$ chooses second</strong>, with one mandatory rule: *If $P_3$ did not pick the trimmed slice $A'$, $P_2$ must take $A'$*.
    - <strong>$P_1$ receives the remaining slice</strong>.
 
 #### Envy Audit for Stage 1:
-- <strong>$P_3$</strong> chose first among all available options, so $P_3$ envies nobody.
-- <strong>$P_2$</strong> had two pieces tied for first place under $V_2$ ($A'$ and whichever piece tied with it). Even after $P_3$ picked one, a top-tier piece was guaranteed to remain for $P_2$. Thus $P_2$ envies nobody.
-- <strong>$P_1$</strong> values $B$ and $C$ at exactly $1/3$, while $A'$ is worth strictly less than $1/3$. Since $A'$ was guaranteed to be claimed by either $P_3$ or $P_2$, $P_1$ is guaranteed to receive an untrimmed piece ($B$ or $C$) worth exactly $1/3$. Since the other untrimmed piece is also worth $1/3$ to $P_1$, $P_1$ envies nobody!
+- <strong>$P_3$</strong> chooses first, so no remaining main piece is preferable to their own.
+- If $P_2$ initially sees at least two pieces tied for the maximum, at least one maximum piece remains after $P_3$ chooses, and $P_2$ can take it. If there was a unique maximum, trimming makes $A'$ tie with the second-largest piece; at least one of these tied pieces remains after $P_3$ chooses. Thus $P_2$ envies no one in either branch.
+- <strong>$P_1$</strong> values the untrimmed pieces $B$ and $C$ at exactly $1/3$. When trimming occurs, $A'$ is worth at most $1/3$ to $P_1$ and is taken by $P_2$ or $P_3$, leaving $P_1$ an untrimmed piece. When no trimming occurs, all three pieces are worth exactly $1/3$ to $P_1$. Thus $P_1$ envies no one in either branch.
 
 At the conclusion of Stage 1, the main cake is allocated with zero envy among all three players.
 
 ### 4.2 Stage 2: Dividing the Trimmings $T$
-The residual trimmings $T$ must now be allocated without destroying the delicate harmony of Stage 1.
+When trimming occurs, the residual trimmings $T$ must be allocated without destroying the envy-free main-piece allocation from Stage 1. If no trimming occurs, this second stage is skipped.
 
 Identify the player who received the trimmed piece $A'$ in Stage 1 as <strong>$T_{\text{in}}$</strong> (this is either $P_2$ or $P_3$). Identify the other player among $\{P_2, P_3\}$ as <strong>$T_{\text{out}}$</strong>.
 
@@ -256,13 +255,22 @@ Identify the player who received the trimmed piece $A'$ in Stage 1 as <strong>$T
 
 The Selfridge-Conway protocol stands as one of the most sublime algorithmic achievements in 20th-century discrete mathematics.
 
+### Final check: from stage-wise guarantees to the complete allocation
+In Stage 1, neither $T_{\text{in}}$ nor $T_{\text{out}}$ envies anyone’s main piece. In Stage 2, $T_{\text{in}}$ chooses a favorite trimming and $T_{\text{out}}$ receives one of three pieces equal under their own valuation, so neither envies another player’s trimming. Thus neither envies anyone’s combined bundle. $P_1$ does not envy $T_{\text{out}}$ in either stage: $P_1$’s main piece is at least as valuable as $T_{\text{out}}$’s to $P_1$, and $P_1$ chooses a trimming before $T_{\text{out}}$. For $T_{\text{in}}$, the equation above bounds the value of $A'$ plus the trimming received by $T_{\text{in}}$ by $1/3$ in $P_1$’s valuation, while $P_1$ already has an untrimmed main piece worth $1/3$. Therefore $P_1$ does not envy $T_{\text{in}}$ either, completing the envy-freeness check for the final bundles.
+
+
+
+For a step-by-step description, see the [Florida International University procedure notes](https://faculty.fiu.edu/~rosentha/MGF1107/SelfCon.htm).
+
 ---
 
-## 5. Arbitrary $n$: The Robertson-Webb Model and the 2016 Frontier
+## 5. Arbitrary $n$: From the 2016 Breakthrough to 2026 Query Bounds
 
-When extending to $n \ge 4$, discrete protocols quickly become combinatorially explosive.
+For more than three agents, query complexity becomes a central question: can the number of Robertson–Webb queries needed for an envy-free allocation be bounded in advance by a function of $n$ alone?
 
 ### 5.1 The Robertson-Webb Query Model
+
+For the Robertson-Webb query model below, we use the classical one-dimensional cake interval $[0,1]$, a special case of the measurable valuation model in Section 1.
 
 In computational complexity, cake-cutting algorithms are evaluated within the <strong>Robertson-Webb query model</strong>. Rather than possessing omniscient knowledge of continuous functions $V_i$, the protocol communicates with agents through two standard oracle queries:
 
@@ -272,12 +280,12 @@ In computational complexity, cake-cutting algorithms are evaluated within the <s
 The complexity of an algorithm is measured by the total number of $\text{Cut}$ and $\text{Eval}$ queries executed.
 
 ### 5.2 The Brams-Taylor Protocol (1995)
-In 1995, Steven Brams and Alan Taylor broke a 50-year barrier by publishing the first finite envy-free cake-cutting protocol for arbitrary $n$.
+In 1995, Steven Brams and Alan Taylor published the first finite envy-free cake-cutting protocol for arbitrary $n$.
 
-However, Brams-Taylor had a fundamental limitation: it was <strong>unbounded</strong>. The number of cuts depended on the numerical ratios of the agents' valuations. If two agents had value densities that differed by an infinitesimal $\epsilon > 0$, the algorithm could require trillions of trimming operations before terminating.
+Although it terminates on every valuation profile, for $n \ge 4$ its number of Robertson–Webb queries has no uniform worst-case bound as a function of $n$ alone; the query count can grow arbitrarily with the valuation profile.
 
-### 5.3 The Aziz-Mackenzie Breakthrough (2016)
-For 21 years, the foundational open question was: <strong>Does there exist an envy-free cake-cutting algorithm that terminates in a bounded number of queries depending solely on $n$?</strong>
+### 5.3 Aziz–Mackenzie (2016) and Subsequent Improvements
+A central open question was whether an envy-free protocol for arbitrary $n$ could have a worst-case query bound depending only on $n$.
 
 In 2016, <strong>Haris Aziz</strong> and <strong>Simon Mackenzie</strong> stunned the international mathematical community by proving that the answer is <strong>YES</strong>.
 
@@ -287,13 +295,26 @@ $$
 O\left(n^{n^{n^{n^{n^{n}}}}}\right)
 $$
 
-While this six-fold tower of exponents represents an astronomically large number, it is a <strong>strict mathematical constant depending solely on $n$</strong>, entirely independent of the underlying valuations. It proved once and for all that envy-free cake cutting is decidable in bounded time.
+Although this six-level tower is astronomically large, it is a finite upper bound on the number of Robertson–Webb queries that depends on $n$ alone, not on the valuation profile. This is a query-complexity bound, not a running-time bound.
+
+
+The version posted on December 1, 2026 (v13) also gives partial guarantees without running the full protocol: within at most $n^3(n^2)^n$ queries, it finds a proportional and envy-free partial allocation in which each agent receives at least $1/n$ of the total value of the cake. With the same query bound, it can find an envy-free partial allocation of connected pieces giving each agent at least $1/(3n)$ of the total value.
+
+
+### 5.4 The 2026 frontier: a preprint reports $\Theta(n^3)$ deterministic queries
+
+The 2016 tower bound was later improved to $n^{8n^2(1+o(1))}$ by Sokolov (2023), $n^{O(1)}2^n$ by Ye and Bai (2026), and $O(n^6\log n)$ by Aziz (November 2026) ([Sokolov](https://arxiv.org/abs/2306.03854), [Ye–Bai](https://arxiv.org/abs/2609.05191v2), [Aziz](https://arxiv.org/abs/2611.30002v1)). A collaborative preprint posted in December 2026 reports an $O(n^3)$ upper bound and a matching $\Omega(n^3)$ lower bound for deterministic Robertson–Webb queries for a complete, exactly envy-free allocation, giving $\Theta(n^3)$ deterministic query complexity ([preprint](https://hexagonmath.org/pdf/2612.00180v2)).
+
+This very recent work is a preprint, not a peer-reviewed publication. Its contributors disclose that GPT-6.2 Astra developed most of the proofs; end-to-end formal verification of the upper bound is still in progress. These are query-complexity bounds, not bounds on actual running time.
+
 
 ---
 
+See the original Aziz and Mackenzie (2016) paper: [paper](https://arxiv.org/abs/1604.03655).
+
 ## 6. Topological Fair Division: Sperner's Lemma and Rental Harmony
 
-Fair division is not confined to cutting food. One of its most famous practical manifestations is <strong>Rental Harmony</strong>: how to divide rooms and allocate rent among roommates so that no one envies anyone else's room-price combination.
+Fair division is not confined to cutting food. One practical application is <strong>Rental Harmony</strong>: dividing rooms and allocating rent among roommates so that no one envies another person's room-and-rent combination.
 
 ### 6.1 The Roommate Problem
 Three friends share an apartment with total rent $\\$3{,}000$ and three bedrooms:
@@ -307,26 +328,28 @@ Can we set prices $(p_1, p_2, p_3)$ summing to $\\$3{,}000$ such that when each 
 
 ### 6.2 Francis Su's Theorem (1999)
 
-Mathematician Francis Edward Su proved that such an envy-free price vector <strong>always exists</strong>, using <strong>Sperner's Lemma</strong>—a combinatorial equivalent of the Brouwer Fixed Point Theorem.
+Mathematician Francis Edward Su proved that such an envy-free price vector exists under mild assumptions: each tenant has an acceptable room at every rent division, each tenant prefers a free room (one with zero rent) to every non-free room, and each preference set is closed under limits. These are conditions of the <strong>Rental Harmony Theorem</strong>, proved using <strong>Sperner's Lemma</strong> ([Su's paper](https://math.hmc.edu/su/wp-content/uploads/sites/10/2019/06/Rental-harmony.pdf)). The result does not hold for completely unrestricted preferences.
 
 ```mermaid
 flowchart TD
-    Simplex["Rent Simplex Δ<br/>p1 + p2 + p3 = $3,000"] --> Triangulation["Barycentric Triangulation into tiny sub-triangles"]
-    Triangulation --> Coloring["Label each vertex with the room chosen<br/>by an agent at those prices"]
-    Coloring --> SpernerCondition["Check boundary conditions:<br/>Free rooms are always preferred"]
-    SpernerCondition --> SpernerLemma["Apply Sperner's Lemma"]
-    SpernerLemma --> PanTriangles["At least one 'Rainbow Sub-triangle'<br/>exists where all 3 vertices have different room labels"]
-    PanTriangles --> Convergence["Shrink mesh size to zero (Limiting argument)"]
-    Convergence --> EnvyFreePrices["Envy-Free Market Equilibrium Room Prices Exist!"]
+    Simplex["Rent simplex Δ<br/>p1 + p2 + p3 = R"] --> Triangulation["Subdivide into<br/>small triangles"]
+    Triangulation --> Owners["Assign tenants as owners<br/>to triangulation vertices"]
+    Owners --> Coloring["Ask each owner and label<br/>the vertex by the chosen room"]
+    Coloring --> Boundary["Free-room assumption<br/>constrains boundary labels"]
+    Boundary --> Scarf["Dual Sperner (Scarf) lemma<br/>gives a fully labelled simplex"]
+    Scarf --> Convergence["Refine the mesh; use compactness<br/>and closed preferences"]
+    Convergence --> EnvyFreePrices["At the limit, tenants can choose<br/>different rooms at one rent vector"]
 ```
 
 ### 6.3 The Logic of Sperner's Lemma
 Consider the simplex $\Delta = \{(p_1, p_2, p_3) \mid p_1 + p_2 + p_3 = 3000, p_k \ge 0\}$.
-We triangulate this simplex into a dense lattice of vertices. At each vertex (representing a specific price configuration), we ask a roommate: *"At these rents, which room do you prefer?"* We label that vertex with the room number chosen ($1, 2,$ or $3$).
+For each sufficiently fine barycentric subdivision, assign tenants as owners to the vertices so every small simplex has all tenant labels. At each vertex, ask its owner which room they choose at those rents, and label the vertex with that room. The free-room assumption constrains labels on the boundary.
 
-By Sperner's Lemma, any properly colored triangulation contains an odd number of <strong>"fully labeled (rainbow) triangles"</strong>—sub-triangles whose vertices bear three distinct labels $\{1, 2, 3\}$.
+This is not the ordinary Sperner labeling used in the earlier cake-cutting example. Su applies a dual Sperner argument, also called the Scarf lemma, to obtain a small simplex carrying all room labels.
 
-By taking the limit as the triangulation mesh size approaches zero, these rainbow triangles converge to a single price point $(p_1^*, p_2^*, p_3^*)$ where Alice prefers Room 1, Bob prefers Room 2, and Charlie prefers Room 3 simultaneously. Zero envy exists!
+As the mesh tends to zero, compactness gives a convergent subsequence of these simplices. Closed preference sets then imply that at the limiting rent vector the tenants can choose different rooms. This yields an envy-free room-and-rent allocation.
+
+Francis Su and Elisha Peterson developed the Fair Division Calculator, a Java applet for envy-free divisions of goods, burdens, or rent. Su’s project page explains that The original applet no longer works in current browsers; the page links to a later New York Times interactive version and a related article ([Su’s project page](https://math.hmc.edu/su/projects/)).
 
 ---
 
@@ -345,48 +368,54 @@ In chore division:
 - <strong>Proportionality</strong> means $C_i(X_i) \le \frac{1}{n} C_i(X)$.
 - <strong>Envy-Freeness</strong> means $C_i(X_i) \le C_i(X_j)$ (no agent believes another agent has an easier job).
 
+These guarantees assume that each person's cost is additive across disjoint bundles and that the cutter can split the chores into two bundles they value at exactly half of their total cost.
+
 In two-player Cut and Choose for chores:
 1. Cutter divides the chore list into two bundles they consider equal in burden ($50:50$).
 2. Chooser picks the <strong>smaller (easier) burden</strong>.
 3. Cutter is stuck with the remaining bundle.
 
-Once again, the Chooser captures the surplus, demonstrating that throughout mechanism design, <strong>freedom of selection conveys power</strong>.
+By additivity, the Cutter bears exactly half of the total cost according to the Cutter’s measure, while the Chooser’s selected bundle costs at most half according to the Chooser’s own measure. Each therefore meets the proportional cost bound, and neither envies the other’s bundle. The Chooser may assess their own burden as much less than half, but that percentage is on a different subjective cost scale from the Cutter’s half. These fairness guarantees do not imply strategy-proofness; the cited IJCAI paper notes that Cut-and-Choose can be manipulated through valuation reports.
 
 ---
 
+
+[IJCAI paper discussing fair chore division](https://ijcai.org/proceedings/2018/9)
+
 ## 8. Indivisible Goods and the Modern Frontier
 
-When assets cannot be cut continuously without destroying their utility (e.g., houses, automobiles, jewelry, family heirlooms), strict envy-freeness is impossible. If two heirs must split a single heirloom ring, whoever receives it will be envied by the other.
+When assets cannot be cut continuously without destroying their utility (e.g., houses, automobiles, jewelry, family heirlooms), strict envy-freeness can be impossible in some cases. If two heirs both value a single heirloom ring, the one who does not receive it will envy the one who does.
 
 To solve this, theoretical computer science created relaxed fairness concepts:
 
 ### 8.1 EF1 and EFX
 1. <strong>EF1 (Envy-Free up to One Good)</strong>:
-   Agent $i$ may envy agent $j$, but that envy would evaporate if <strong>a single item was removed</strong> from agent $j$'s bundle:
+   For every pair of agents $i,j$, there is <strong>at most one item</strong> whose removal from $j$'s bundle makes $i$ value their own bundle at least as much as the remainder. The item need not be the one $i$ values most:
    $$
-   \forall i, j, \exists g \in X_j \quad \text{such that} \quad V_i(X_i) \ge V_i(X_j \setminus \{g\})
+   \forall i,j,\ \exists S \subseteq X_j,\ |S|\le 1 \quad \text{such that} \quad V_i(X_i) \ge V_i(X_j \setminus S)
    $$
-   Lipton et al. (2004) proved that <strong>EF1 allocations always exist and can be computed in polynomial time</strong>.
+   EF1 allocations exist under broad monotone valuation models and can be found using an envy-graph procedure. The 2004 result of Lipton et al. concerns approximate fairness and an algorithm for EF1; it does not establish that a general EF1-and-Pareto-optimal allocation can always be computed in polynomial time. For additive valuations, later work gives a pseudo-polynomial algorithm and a polynomial-time algorithm when values are bounded ([Barman et al.](https://arxiv.org/abs/1707.04731)).
 2. <strong>EFX (Envy-Free up to Any Good)</strong>:
-   Envy evaporates if <strong>any</strong> good is removed from $j$'s bundle ($V_i(X_i) \ge V_i(X_j \setminus \{g\})$ for all $g \in X_j$). Whether an EFX allocation always exists for general additive valuations remains one of the greatest open problems in theoretical computer science.
+   For every good $g$ in $j$'s bundle that agent $i$ values positively, removing $g$ must eliminate $i$'s envy: $V_i(X_i) \ge V_i(X_j \setminus \{g\})$. Goods worth zero to $i$ are not tested in standard EFX; testing those too is the stronger EFX₀ variant. For nonnegative additive valuations, existence of a complete EFX allocation remains open in general for four or more agents. A complete EFX allocation is known to exist for three agents with additive valuations ([Chaudhury et al.](https://arxiv.org/abs/2002.05119)).
+
+A 2026 preprint proves that a complete EFX₀ (the strong version that also tests removal of goods valued at zero) allocation exists for four agents with nonnegative additive valuations and at most nine goods. This is a bounded-size special case; it does not resolve the general problem for an arbitrary number of goods ([paper](https://arxiv.org/abs/2608.08590)).
+
+A November 2026 preprint proves that, for nonnegative additive valuations, a complete α-EFX allocation exists for any finite number of agents and goods, with α≈0.647799, and gives a strongly polynomial-time algorithm. Its α-EFX definition also checks removal of goods that the comparing agent values at zero. This is an approximate guarantee; it does not prove that an exact EFX allocation exists. The paper reports that the existence theorem was formally verified in Lean 4.24 and that GPT-6.2 Astra was used to develop the proof ([preprint](https://arxiv.org/abs/2611.41829)).
 
 ### 8.2 Maximum Nash Welfare (MNW)
-The holy grail for indivisible goods is <strong>Maximum Nash Welfare</strong>:
+For nonnegative additive valuations, <strong>Maximum Nash Welfare</strong> selects an allocation maximizing the product of agents' utilities:
 
 $$
 \arg\max_{(X_1, \dots, X_n)} \prod_{i=1}^n V_i(X_i)
 $$
 
-In a landmark 2016 paper, Caragiannis, Kurokawa, Moulin, Procaccia, Shah, and Wang proved that <strong>allocations maximizing the product of utilities are simultaneously EF1 and Pareto Optimal!</strong> The geometric mean acts as a natural harmonic equalizer, balancing efficiency and equity without administrative friction.
+If no allocation can give every agent positive utility, the standard MNW definition first maximizes the number of agents receiving positive utility, then maximizes the product for that group. The product argmax formula alone does not express this edge-case rule.
 
----
+In their 2016 paper, Caragiannis, Kurokawa, Moulin, Procaccia, Shah, and Wang proved that <strong>every maximum-Nash-welfare allocation is both EF1 and Pareto optimal</strong> for additive valuations ([paper](https://eprints.gla.ac.uk/123283/)). This is an existence and fairness result, not a claim that exact maximization is computationally easy: maximizing Nash welfare for indivisible goods is NP-hard ([Cole and Gkatzelis](https://epubs.siam.org/doi/10.1137/15M1053682)), and approximation algorithms are studied.
 
-## 9. Conclusion: Algorithms of Peace
 
-The mathematical journey from slicing a birthday cake to multi-agent Nash welfare reveals a profound philosophical lesson:
+## 9. Conclusion: What Fair-Division Theorems Guarantee
 
-<strong>Fairness is not identical to physical uniformity.</strong>
+Fair-division theorems guarantee allocations that satisfy defined criteria, such as proportionality or envy-freeness, under stated valuation models and assumptions. They are not universal “algorithms of peace” that eliminate every disagreement.
 
-True justice does not require treating everyone as if they are identical clones with identical needs. Rather, genuine fairness emerges from <strong>designing rules of engagement (mechanisms) that align private incentives with collective harmony</strong>.
-
-When protocols respect individual subjective valuation functions, differences in preference cease to be a source of violent conflict. Instead, preference diversity becomes an asset—creating subjective trade surpluses where everyone walks away believing they received the finest slice of the world.
+When preferences differ, a protocol makes the valuation model and fairness objective explicit. The available method and its guarantees depend on conditions such as whether goods are divisible, whether valuations are additive, and how many agents participate.

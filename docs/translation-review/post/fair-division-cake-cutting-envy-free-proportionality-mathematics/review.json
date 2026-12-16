@@ -1,0 +1,478 @@
+{
+  "version": 1,
+  "article": "post/fair-division-cake-cutting-envy-free-proportionality-mathematics/index.ja.md",
+  "scope": "Full-section audit reconciliation for sections 1–9 plus current title/introduction delta; exact content versions are recorded below.",
+  "reviews": {
+    "post/fair-division-cake-cutting-envy-free-proportionality-mathematics/index.ar.md": {
+      "reviewKind": "ai",
+      "source": "post/fair-division-cake-cutting-envy-free-proportionality-mathematics/index.ja.md",
+      "sourceHash": "ea10968d61049334826ba453a5f0de4046e573fabbd7ca05569bf688b79a0621",
+      "translationHash": "94edf368086652cc704283969c873a36a0c45fbf80faf57cbe5cbb876ab47c0c",
+      "reviewedAt": "2026-12-14",
+      "reviewer": "Codex (AI)",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Reconciled the complete edition against the section-by-section audit trail and current Japanese source. The title/introduction delta was compared across all 13 editions on 2026-12-14. Sections 1–9 have recorded all-edition comparisons in progress.json, including cross-section conclusion checks; source and translation changes since those passes were reconciled to the current exact hashes. Verified claims and caveats around valuation assumptions, fairness criteria, protocols, rental harmony, chores, indivisible goods and the 2026 EFX0 special case."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked fair division, proportionality, envy-freeness, EF1, EFX/EFX0, MNW, Robertson–Webb queries, Selfridge–Conway, Rental Harmony, chore division, valuation measures and theorem attributions in the recorded section audits; corrected the Korean intro terminology intrusion and aligned the two Chinese intro examples with the source."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Section audit records cover the measure axioms and density normalization; proportionality/envy-free relations; cut-and-choose and Selfridge–Conway guarantees; Robertson–Webb query bounds and 2026 updates; Rental Harmony assumptions/proof; chore-cost guarantees; EF1/EFX/MNW claims and assumptions. Current article build and prior rendered-page audit found no math/typesetting errors."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code examples occur in the article. Mermaid protocol/proof diagrams were text-checked across editions and all 21 diagrams rendered in the latest recorded article browser pass; visual inspection was sampled, not exhaustive for every diagram."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared the complete Markdown destination sets: all 16 distinct external URLs in the Japanese source occur in every translation, with no extra destinations. Fourteen destinations were retrievable in the research browser; SIAM DOI and JSTOR availability remains unconfirmed. Generated-page click-through for every link is not verified."
+        }
+      },
+      "summary": "Section-by-section content comparison reconciled for the complete current article edition. Major prior corrections include the measure model and equations, protocol assumptions and guarantees, theorem scope/attributions, query and allocation complexity claims, 2026 EFX0 scope, localized structure and links. Current introduction fixes are incorporated in this exact translation hash.",
+      "limitations": [
+        "Proofreading was performed by Codex (AI); no native-language editor or subject-matter editor has approved the translations.",
+        "Two external destinations (SIAM DOI and JSTOR record) could not be fetched in the research browser; their availability is unconfirmed.",
+        "Full-height visual inspection for every localized page and diagram accessibility review remain pending.",
+        "Production publication and post-publication checks remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/fair-division-cake-cutting-envy-free-proportionality-mathematics/index.de.md": {
+      "reviewKind": "ai",
+      "source": "post/fair-division-cake-cutting-envy-free-proportionality-mathematics/index.ja.md",
+      "sourceHash": "ea10968d61049334826ba453a5f0de4046e573fabbd7ca05569bf688b79a0621",
+      "translationHash": "d328367472d58e6597147f8736cfbcc4fb6151c073af1904a336e93d1bb65034",
+      "reviewedAt": "2026-12-14",
+      "reviewer": "Codex (AI)",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Reconciled the complete edition against the section-by-section audit trail and current Japanese source. The title/introduction delta was compared across all 13 editions on 2026-12-14. Sections 1–9 have recorded all-edition comparisons in progress.json, including cross-section conclusion checks; source and translation changes since those passes were reconciled to the current exact hashes. Verified claims and caveats around valuation assumptions, fairness criteria, protocols, rental harmony, chores, indivisible goods and the 2026 EFX0 special case."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked fair division, proportionality, envy-freeness, EF1, EFX/EFX0, MNW, Robertson–Webb queries, Selfridge–Conway, Rental Harmony, chore division, valuation measures and theorem attributions in the recorded section audits; corrected the Korean intro terminology intrusion and aligned the two Chinese intro examples with the source."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Section audit records cover the measure axioms and density normalization; proportionality/envy-free relations; cut-and-choose and Selfridge–Conway guarantees; Robertson–Webb query bounds and 2026 updates; Rental Harmony assumptions/proof; chore-cost guarantees; EF1/EFX/MNW claims and assumptions. Current article build and prior rendered-page audit found no math/typesetting errors."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code examples occur in the article. Mermaid protocol/proof diagrams were text-checked across editions and all 21 diagrams rendered in the latest recorded article browser pass; visual inspection was sampled, not exhaustive for every diagram."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared the complete Markdown destination sets: all 16 distinct external URLs in the Japanese source occur in every translation, with no extra destinations. Fourteen destinations were retrievable in the research browser; SIAM DOI and JSTOR availability remains unconfirmed. Generated-page click-through for every link is not verified."
+        }
+      },
+      "summary": "Section-by-section content comparison reconciled for the complete current article edition. Major prior corrections include the measure model and equations, protocol assumptions and guarantees, theorem scope/attributions, query and allocation complexity claims, 2026 EFX0 scope, localized structure and links. Current introduction fixes are incorporated in this exact translation hash.",
+      "limitations": [
+        "Proofreading was performed by Codex (AI); no native-language editor or subject-matter editor has approved the translations.",
+        "Two external destinations (SIAM DOI and JSTOR record) could not be fetched in the research browser; their availability is unconfirmed.",
+        "Full-height visual inspection for every localized page and diagram accessibility review remain pending.",
+        "Production publication and post-publication checks remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/fair-division-cake-cutting-envy-free-proportionality-mathematics/index.en.md": {
+      "reviewKind": "ai",
+      "source": "post/fair-division-cake-cutting-envy-free-proportionality-mathematics/index.ja.md",
+      "sourceHash": "ea10968d61049334826ba453a5f0de4046e573fabbd7ca05569bf688b79a0621",
+      "translationHash": "60fe78709088f6669ef125c728493735f8800bdc0d296938095040a25e9ac874",
+      "reviewedAt": "2026-12-14",
+      "reviewer": "Codex (AI)",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Reconciled the complete edition against the section-by-section audit trail and current Japanese source. The title/introduction delta was compared across all 13 editions on 2026-12-14. Sections 1–9 have recorded all-edition comparisons in progress.json, including cross-section conclusion checks; source and translation changes since those passes were reconciled to the current exact hashes. Verified claims and caveats around valuation assumptions, fairness criteria, protocols, rental harmony, chores, indivisible goods and the 2026 EFX0 special case."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked fair division, proportionality, envy-freeness, EF1, EFX/EFX0, MNW, Robertson–Webb queries, Selfridge–Conway, Rental Harmony, chore division, valuation measures and theorem attributions in the recorded section audits; corrected the Korean intro terminology intrusion and aligned the two Chinese intro examples with the source."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Section audit records cover the measure axioms and density normalization; proportionality/envy-free relations; cut-and-choose and Selfridge–Conway guarantees; Robertson–Webb query bounds and 2026 updates; Rental Harmony assumptions/proof; chore-cost guarantees; EF1/EFX/MNW claims and assumptions. Current article build and prior rendered-page audit found no math/typesetting errors."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code examples occur in the article. Mermaid protocol/proof diagrams were text-checked across editions and all 21 diagrams rendered in the latest recorded article browser pass; visual inspection was sampled, not exhaustive for every diagram."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared the complete Markdown destination sets: all 16 distinct external URLs in the Japanese source occur in every translation, with no extra destinations. Fourteen destinations were retrievable in the research browser; SIAM DOI and JSTOR availability remains unconfirmed. Generated-page click-through for every link is not verified."
+        }
+      },
+      "summary": "Section-by-section content comparison reconciled for the complete current article edition. Major prior corrections include the measure model and equations, protocol assumptions and guarantees, theorem scope/attributions, query and allocation complexity claims, 2026 EFX0 scope, localized structure and links. Current introduction fixes are incorporated in this exact translation hash.",
+      "limitations": [
+        "Proofreading was performed by Codex (AI); no native-language editor or subject-matter editor has approved the translations.",
+        "Two external destinations (SIAM DOI and JSTOR record) could not be fetched in the research browser; their availability is unconfirmed.",
+        "Full-height visual inspection for every localized page and diagram accessibility review remain pending.",
+        "Production publication and post-publication checks remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/fair-division-cake-cutting-envy-free-proportionality-mathematics/index.es.md": {
+      "reviewKind": "ai",
+      "source": "post/fair-division-cake-cutting-envy-free-proportionality-mathematics/index.ja.md",
+      "sourceHash": "ea10968d61049334826ba453a5f0de4046e573fabbd7ca05569bf688b79a0621",
+      "translationHash": "63e44d82cc167d843ff189aa6162bc8ed20f09955bc8eaa25a0c766afb08ccdf",
+      "reviewedAt": "2026-12-14",
+      "reviewer": "Codex (AI)",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Reconciled the complete edition against the section-by-section audit trail and current Japanese source. The title/introduction delta was compared across all 13 editions on 2026-12-14. Sections 1–9 have recorded all-edition comparisons in progress.json, including cross-section conclusion checks; source and translation changes since those passes were reconciled to the current exact hashes. Verified claims and caveats around valuation assumptions, fairness criteria, protocols, rental harmony, chores, indivisible goods and the 2026 EFX0 special case."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked fair division, proportionality, envy-freeness, EF1, EFX/EFX0, MNW, Robertson–Webb queries, Selfridge–Conway, Rental Harmony, chore division, valuation measures and theorem attributions in the recorded section audits; corrected the Korean intro terminology intrusion and aligned the two Chinese intro examples with the source."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Section audit records cover the measure axioms and density normalization; proportionality/envy-free relations; cut-and-choose and Selfridge–Conway guarantees; Robertson–Webb query bounds and 2026 updates; Rental Harmony assumptions/proof; chore-cost guarantees; EF1/EFX/MNW claims and assumptions. Current article build and prior rendered-page audit found no math/typesetting errors."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code examples occur in the article. Mermaid protocol/proof diagrams were text-checked across editions and all 21 diagrams rendered in the latest recorded article browser pass; visual inspection was sampled, not exhaustive for every diagram."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared the complete Markdown destination sets: all 16 distinct external URLs in the Japanese source occur in every translation, with no extra destinations. Fourteen destinations were retrievable in the research browser; SIAM DOI and JSTOR availability remains unconfirmed. Generated-page click-through for every link is not verified."
+        }
+      },
+      "summary": "Section-by-section content comparison reconciled for the complete current article edition. Major prior corrections include the measure model and equations, protocol assumptions and guarantees, theorem scope/attributions, query and allocation complexity claims, 2026 EFX0 scope, localized structure and links. Current introduction fixes are incorporated in this exact translation hash.",
+      "limitations": [
+        "Proofreading was performed by Codex (AI); no native-language editor or subject-matter editor has approved the translations.",
+        "Two external destinations (SIAM DOI and JSTOR record) could not be fetched in the research browser; their availability is unconfirmed.",
+        "Full-height visual inspection for every localized page and diagram accessibility review remain pending.",
+        "Production publication and post-publication checks remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/fair-division-cake-cutting-envy-free-proportionality-mathematics/index.fr.md": {
+      "reviewKind": "ai",
+      "source": "post/fair-division-cake-cutting-envy-free-proportionality-mathematics/index.ja.md",
+      "sourceHash": "ea10968d61049334826ba453a5f0de4046e573fabbd7ca05569bf688b79a0621",
+      "translationHash": "786832b1bc7c6e19624ad2521629201d5c51fd961a6ee205b4b7a8d399356fdf",
+      "reviewedAt": "2026-12-14",
+      "reviewer": "Codex (AI)",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Reconciled the complete edition against the section-by-section audit trail and current Japanese source. The title/introduction delta was compared across all 13 editions on 2026-12-14. Sections 1–9 have recorded all-edition comparisons in progress.json, including cross-section conclusion checks; source and translation changes since those passes were reconciled to the current exact hashes. Verified claims and caveats around valuation assumptions, fairness criteria, protocols, rental harmony, chores, indivisible goods and the 2026 EFX0 special case."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked fair division, proportionality, envy-freeness, EF1, EFX/EFX0, MNW, Robertson–Webb queries, Selfridge–Conway, Rental Harmony, chore division, valuation measures and theorem attributions in the recorded section audits; corrected the Korean intro terminology intrusion and aligned the two Chinese intro examples with the source."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Section audit records cover the measure axioms and density normalization; proportionality/envy-free relations; cut-and-choose and Selfridge–Conway guarantees; Robertson–Webb query bounds and 2026 updates; Rental Harmony assumptions/proof; chore-cost guarantees; EF1/EFX/MNW claims and assumptions. Current article build and prior rendered-page audit found no math/typesetting errors."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code examples occur in the article. Mermaid protocol/proof diagrams were text-checked across editions and all 21 diagrams rendered in the latest recorded article browser pass; visual inspection was sampled, not exhaustive for every diagram."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared the complete Markdown destination sets: all 16 distinct external URLs in the Japanese source occur in every translation, with no extra destinations. Fourteen destinations were retrievable in the research browser; SIAM DOI and JSTOR availability remains unconfirmed. Generated-page click-through for every link is not verified."
+        }
+      },
+      "summary": "Section-by-section content comparison reconciled for the complete current article edition. Major prior corrections include the measure model and equations, protocol assumptions and guarantees, theorem scope/attributions, query and allocation complexity claims, 2026 EFX0 scope, localized structure and links. Current introduction fixes are incorporated in this exact translation hash.",
+      "limitations": [
+        "Proofreading was performed by Codex (AI); no native-language editor or subject-matter editor has approved the translations.",
+        "Two external destinations (SIAM DOI and JSTOR record) could not be fetched in the research browser; their availability is unconfirmed.",
+        "Full-height visual inspection for every localized page and diagram accessibility review remain pending.",
+        "Production publication and post-publication checks remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/fair-division-cake-cutting-envy-free-proportionality-mathematics/index.hi.md": {
+      "reviewKind": "ai",
+      "source": "post/fair-division-cake-cutting-envy-free-proportionality-mathematics/index.ja.md",
+      "sourceHash": "ea10968d61049334826ba453a5f0de4046e573fabbd7ca05569bf688b79a0621",
+      "translationHash": "856222a474106ae66f1f844036fc8f754272ae31828cf56c1f4aeb6463b185fd",
+      "reviewedAt": "2026-12-14",
+      "reviewer": "Codex (AI)",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Reconciled the complete edition against the section-by-section audit trail and current Japanese source. The title/introduction delta was compared across all 13 editions on 2026-12-14. Sections 1–9 have recorded all-edition comparisons in progress.json, including cross-section conclusion checks; source and translation changes since those passes were reconciled to the current exact hashes. Verified claims and caveats around valuation assumptions, fairness criteria, protocols, rental harmony, chores, indivisible goods and the 2026 EFX0 special case."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked fair division, proportionality, envy-freeness, EF1, EFX/EFX0, MNW, Robertson–Webb queries, Selfridge–Conway, Rental Harmony, chore division, valuation measures and theorem attributions in the recorded section audits; corrected the Korean intro terminology intrusion and aligned the two Chinese intro examples with the source."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Section audit records cover the measure axioms and density normalization; proportionality/envy-free relations; cut-and-choose and Selfridge–Conway guarantees; Robertson–Webb query bounds and 2026 updates; Rental Harmony assumptions/proof; chore-cost guarantees; EF1/EFX/MNW claims and assumptions. Current article build and prior rendered-page audit found no math/typesetting errors."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code examples occur in the article. Mermaid protocol/proof diagrams were text-checked across editions and all 21 diagrams rendered in the latest recorded article browser pass; visual inspection was sampled, not exhaustive for every diagram."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared the complete Markdown destination sets: all 16 distinct external URLs in the Japanese source occur in every translation, with no extra destinations. Fourteen destinations were retrievable in the research browser; SIAM DOI and JSTOR availability remains unconfirmed. Generated-page click-through for every link is not verified."
+        }
+      },
+      "summary": "Section-by-section content comparison reconciled for the complete current article edition. Major prior corrections include the measure model and equations, protocol assumptions and guarantees, theorem scope/attributions, query and allocation complexity claims, 2026 EFX0 scope, localized structure and links. Current introduction fixes are incorporated in this exact translation hash.",
+      "limitations": [
+        "Proofreading was performed by Codex (AI); no native-language editor or subject-matter editor has approved the translations.",
+        "Two external destinations (SIAM DOI and JSTOR record) could not be fetched in the research browser; their availability is unconfirmed.",
+        "Full-height visual inspection for every localized page and diagram accessibility review remain pending.",
+        "Production publication and post-publication checks remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/fair-division-cake-cutting-envy-free-proportionality-mathematics/index.id.md": {
+      "reviewKind": "ai",
+      "source": "post/fair-division-cake-cutting-envy-free-proportionality-mathematics/index.ja.md",
+      "sourceHash": "ea10968d61049334826ba453a5f0de4046e573fabbd7ca05569bf688b79a0621",
+      "translationHash": "d769151e328684fd0544381b13348832edf40e04474736bb5dbf3345e6739de5",
+      "reviewedAt": "2026-12-14",
+      "reviewer": "Codex (AI)",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Reconciled the complete edition against the section-by-section audit trail and current Japanese source. The title/introduction delta was compared across all 13 editions on 2026-12-14. Sections 1–9 have recorded all-edition comparisons in progress.json, including cross-section conclusion checks; source and translation changes since those passes were reconciled to the current exact hashes. Verified claims and caveats around valuation assumptions, fairness criteria, protocols, rental harmony, chores, indivisible goods and the 2026 EFX0 special case."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked fair division, proportionality, envy-freeness, EF1, EFX/EFX0, MNW, Robertson–Webb queries, Selfridge–Conway, Rental Harmony, chore division, valuation measures and theorem attributions in the recorded section audits; corrected the Korean intro terminology intrusion and aligned the two Chinese intro examples with the source."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Section audit records cover the measure axioms and density normalization; proportionality/envy-free relations; cut-and-choose and Selfridge–Conway guarantees; Robertson–Webb query bounds and 2026 updates; Rental Harmony assumptions/proof; chore-cost guarantees; EF1/EFX/MNW claims and assumptions. Current article build and prior rendered-page audit found no math/typesetting errors."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code examples occur in the article. Mermaid protocol/proof diagrams were text-checked across editions and all 21 diagrams rendered in the latest recorded article browser pass; visual inspection was sampled, not exhaustive for every diagram."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared the complete Markdown destination sets: all 16 distinct external URLs in the Japanese source occur in every translation, with no extra destinations. Fourteen destinations were retrievable in the research browser; SIAM DOI and JSTOR availability remains unconfirmed. Generated-page click-through for every link is not verified."
+        }
+      },
+      "summary": "Section-by-section content comparison reconciled for the complete current article edition. Major prior corrections include the measure model and equations, protocol assumptions and guarantees, theorem scope/attributions, query and allocation complexity claims, 2026 EFX0 scope, localized structure and links. Current introduction fixes are incorporated in this exact translation hash.",
+      "limitations": [
+        "Proofreading was performed by Codex (AI); no native-language editor or subject-matter editor has approved the translations.",
+        "Two external destinations (SIAM DOI and JSTOR record) could not be fetched in the research browser; their availability is unconfirmed.",
+        "Full-height visual inspection for every localized page and diagram accessibility review remain pending.",
+        "Production publication and post-publication checks remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/fair-division-cake-cutting-envy-free-proportionality-mathematics/index.ko.md": {
+      "reviewKind": "ai",
+      "source": "post/fair-division-cake-cutting-envy-free-proportionality-mathematics/index.ja.md",
+      "sourceHash": "ea10968d61049334826ba453a5f0de4046e573fabbd7ca05569bf688b79a0621",
+      "translationHash": "d09d0b30747d9fb0fbb5d277e2ca16ccacc857f76035601eaf13ade28f2824fb",
+      "reviewedAt": "2026-12-14",
+      "reviewer": "Codex (AI)",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Reconciled the complete edition against the section-by-section audit trail and current Japanese source. The title/introduction delta was compared across all 13 editions on 2026-12-14. Sections 1–9 have recorded all-edition comparisons in progress.json, including cross-section conclusion checks; source and translation changes since those passes were reconciled to the current exact hashes. Verified claims and caveats around valuation assumptions, fairness criteria, protocols, rental harmony, chores, indivisible goods and the 2026 EFX0 special case."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked fair division, proportionality, envy-freeness, EF1, EFX/EFX0, MNW, Robertson–Webb queries, Selfridge–Conway, Rental Harmony, chore division, valuation measures and theorem attributions in the recorded section audits; corrected the Korean intro terminology intrusion and aligned the two Chinese intro examples with the source."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Section audit records cover the measure axioms and density normalization; proportionality/envy-free relations; cut-and-choose and Selfridge–Conway guarantees; Robertson–Webb query bounds and 2026 updates; Rental Harmony assumptions/proof; chore-cost guarantees; EF1/EFX/MNW claims and assumptions. Current article build and prior rendered-page audit found no math/typesetting errors."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code examples occur in the article. Mermaid protocol/proof diagrams were text-checked across editions and all 21 diagrams rendered in the latest recorded article browser pass; visual inspection was sampled, not exhaustive for every diagram."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared the complete Markdown destination sets: all 16 distinct external URLs in the Japanese source occur in every translation, with no extra destinations. Fourteen destinations were retrievable in the research browser; SIAM DOI and JSTOR availability remains unconfirmed. Generated-page click-through for every link is not verified."
+        }
+      },
+      "summary": "Section-by-section content comparison reconciled for the complete current article edition. Major prior corrections include the measure model and equations, protocol assumptions and guarantees, theorem scope/attributions, query and allocation complexity claims, 2026 EFX0 scope, localized structure and links. Current introduction fixes are incorporated in this exact translation hash.",
+      "limitations": [
+        "Proofreading was performed by Codex (AI); no native-language editor or subject-matter editor has approved the translations.",
+        "Two external destinations (SIAM DOI and JSTOR record) could not be fetched in the research browser; their availability is unconfirmed.",
+        "Full-height visual inspection for every localized page and diagram accessibility review remain pending.",
+        "Production publication and post-publication checks remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/fair-division-cake-cutting-envy-free-proportionality-mathematics/index.pt.md": {
+      "reviewKind": "ai",
+      "source": "post/fair-division-cake-cutting-envy-free-proportionality-mathematics/index.ja.md",
+      "sourceHash": "ea10968d61049334826ba453a5f0de4046e573fabbd7ca05569bf688b79a0621",
+      "translationHash": "ba76f87ce9225f78b9a554fa78309b2ecfa3d5a15228455c669c6f721fa8ea55",
+      "reviewedAt": "2026-12-14",
+      "reviewer": "Codex (AI)",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Reconciled the complete edition against the section-by-section audit trail and current Japanese source. The title/introduction delta was compared across all 13 editions on 2026-12-14. Sections 1–9 have recorded all-edition comparisons in progress.json, including cross-section conclusion checks; source and translation changes since those passes were reconciled to the current exact hashes. Verified claims and caveats around valuation assumptions, fairness criteria, protocols, rental harmony, chores, indivisible goods and the 2026 EFX0 special case."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked fair division, proportionality, envy-freeness, EF1, EFX/EFX0, MNW, Robertson–Webb queries, Selfridge–Conway, Rental Harmony, chore division, valuation measures and theorem attributions in the recorded section audits; corrected the Korean intro terminology intrusion and aligned the two Chinese intro examples with the source."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Section audit records cover the measure axioms and density normalization; proportionality/envy-free relations; cut-and-choose and Selfridge–Conway guarantees; Robertson–Webb query bounds and 2026 updates; Rental Harmony assumptions/proof; chore-cost guarantees; EF1/EFX/MNW claims and assumptions. Current article build and prior rendered-page audit found no math/typesetting errors."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code examples occur in the article. Mermaid protocol/proof diagrams were text-checked across editions and all 21 diagrams rendered in the latest recorded article browser pass; visual inspection was sampled, not exhaustive for every diagram."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared the complete Markdown destination sets: all 16 distinct external URLs in the Japanese source occur in every translation, with no extra destinations. Fourteen destinations were retrievable in the research browser; SIAM DOI and JSTOR availability remains unconfirmed. Generated-page click-through for every link is not verified."
+        }
+      },
+      "summary": "Section-by-section content comparison reconciled for the complete current article edition. Major prior corrections include the measure model and equations, protocol assumptions and guarantees, theorem scope/attributions, query and allocation complexity claims, 2026 EFX0 scope, localized structure and links. Current introduction fixes are incorporated in this exact translation hash.",
+      "limitations": [
+        "Proofreading was performed by Codex (AI); no native-language editor or subject-matter editor has approved the translations.",
+        "Two external destinations (SIAM DOI and JSTOR record) could not be fetched in the research browser; their availability is unconfirmed.",
+        "Full-height visual inspection for every localized page and diagram accessibility review remain pending.",
+        "Production publication and post-publication checks remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/fair-division-cake-cutting-envy-free-proportionality-mathematics/index.ru.md": {
+      "reviewKind": "ai",
+      "source": "post/fair-division-cake-cutting-envy-free-proportionality-mathematics/index.ja.md",
+      "sourceHash": "ea10968d61049334826ba453a5f0de4046e573fabbd7ca05569bf688b79a0621",
+      "translationHash": "ae5c70f7f9473f4fc6f55b9ac3f0b4019d2dd31157c93f09a3cfbb3e0ee6b069",
+      "reviewedAt": "2026-12-14",
+      "reviewer": "Codex (AI)",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Reconciled the complete edition against the section-by-section audit trail and current Japanese source. The title/introduction delta was compared across all 13 editions on 2026-12-14. Sections 1–9 have recorded all-edition comparisons in progress.json, including cross-section conclusion checks; source and translation changes since those passes were reconciled to the current exact hashes. Verified claims and caveats around valuation assumptions, fairness criteria, protocols, rental harmony, chores, indivisible goods and the 2026 EFX0 special case."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked fair division, proportionality, envy-freeness, EF1, EFX/EFX0, MNW, Robertson–Webb queries, Selfridge–Conway, Rental Harmony, chore division, valuation measures and theorem attributions in the recorded section audits; corrected the Korean intro terminology intrusion and aligned the two Chinese intro examples with the source."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Section audit records cover the measure axioms and density normalization; proportionality/envy-free relations; cut-and-choose and Selfridge–Conway guarantees; Robertson–Webb query bounds and 2026 updates; Rental Harmony assumptions/proof; chore-cost guarantees; EF1/EFX/MNW claims and assumptions. Current article build and prior rendered-page audit found no math/typesetting errors."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code examples occur in the article. Mermaid protocol/proof diagrams were text-checked across editions and all 21 diagrams rendered in the latest recorded article browser pass; visual inspection was sampled, not exhaustive for every diagram."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared the complete Markdown destination sets: all 16 distinct external URLs in the Japanese source occur in every translation, with no extra destinations. Fourteen destinations were retrievable in the research browser; SIAM DOI and JSTOR availability remains unconfirmed. Generated-page click-through for every link is not verified."
+        }
+      },
+      "summary": "Section-by-section content comparison reconciled for the complete current article edition. Major prior corrections include the measure model and equations, protocol assumptions and guarantees, theorem scope/attributions, query and allocation complexity claims, 2026 EFX0 scope, localized structure and links. Current introduction fixes are incorporated in this exact translation hash.",
+      "limitations": [
+        "Proofreading was performed by Codex (AI); no native-language editor or subject-matter editor has approved the translations.",
+        "Two external destinations (SIAM DOI and JSTOR record) could not be fetched in the research browser; their availability is unconfirmed.",
+        "Full-height visual inspection for every localized page and diagram accessibility review remain pending.",
+        "Production publication and post-publication checks remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/fair-division-cake-cutting-envy-free-proportionality-mathematics/index.zh-cn.md": {
+      "reviewKind": "ai",
+      "source": "post/fair-division-cake-cutting-envy-free-proportionality-mathematics/index.ja.md",
+      "sourceHash": "ea10968d61049334826ba453a5f0de4046e573fabbd7ca05569bf688b79a0621",
+      "translationHash": "6a3580433d5fabcbf48935765168f23b7464c7b3763f1871ce89fa3de68ffdde",
+      "reviewedAt": "2026-12-14",
+      "reviewer": "Codex (AI)",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Reconciled the complete edition against the section-by-section audit trail and current Japanese source. The title/introduction delta was compared across all 13 editions on 2026-12-14. Sections 1–9 have recorded all-edition comparisons in progress.json, including cross-section conclusion checks; source and translation changes since those passes were reconciled to the current exact hashes. Verified claims and caveats around valuation assumptions, fairness criteria, protocols, rental harmony, chores, indivisible goods and the 2026 EFX0 special case."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked fair division, proportionality, envy-freeness, EF1, EFX/EFX0, MNW, Robertson–Webb queries, Selfridge–Conway, Rental Harmony, chore division, valuation measures and theorem attributions in the recorded section audits; corrected the Korean intro terminology intrusion and aligned the two Chinese intro examples with the source."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Section audit records cover the measure axioms and density normalization; proportionality/envy-free relations; cut-and-choose and Selfridge–Conway guarantees; Robertson–Webb query bounds and 2026 updates; Rental Harmony assumptions/proof; chore-cost guarantees; EF1/EFX/MNW claims and assumptions. Current article build and prior rendered-page audit found no math/typesetting errors."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code examples occur in the article. Mermaid protocol/proof diagrams were text-checked across editions and all 21 diagrams rendered in the latest recorded article browser pass; visual inspection was sampled, not exhaustive for every diagram."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared the complete Markdown destination sets: all 16 distinct external URLs in the Japanese source occur in every translation, with no extra destinations. Fourteen destinations were retrievable in the research browser; SIAM DOI and JSTOR availability remains unconfirmed. Generated-page click-through for every link is not verified."
+        }
+      },
+      "summary": "Section-by-section content comparison reconciled for the complete current article edition. Major prior corrections include the measure model and equations, protocol assumptions and guarantees, theorem scope/attributions, query and allocation complexity claims, 2026 EFX0 scope, localized structure and links. Current introduction fixes are incorporated in this exact translation hash.",
+      "limitations": [
+        "Proofreading was performed by Codex (AI); no native-language editor or subject-matter editor has approved the translations.",
+        "Two external destinations (SIAM DOI and JSTOR record) could not be fetched in the research browser; their availability is unconfirmed.",
+        "Full-height visual inspection for every localized page and diagram accessibility review remain pending.",
+        "Production publication and post-publication checks remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/fair-division-cake-cutting-envy-free-proportionality-mathematics/index.zh-tw.md": {
+      "reviewKind": "ai",
+      "source": "post/fair-division-cake-cutting-envy-free-proportionality-mathematics/index.ja.md",
+      "sourceHash": "ea10968d61049334826ba453a5f0de4046e573fabbd7ca05569bf688b79a0621",
+      "translationHash": "d57037e7f8c0a18ddf583d322e2464693fe5627442cd54153fc8b2cc95137b49",
+      "reviewedAt": "2026-12-14",
+      "reviewer": "Codex (AI)",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Reconciled the complete edition against the section-by-section audit trail and current Japanese source. The title/introduction delta was compared across all 13 editions on 2026-12-14. Sections 1–9 have recorded all-edition comparisons in progress.json, including cross-section conclusion checks; source and translation changes since those passes were reconciled to the current exact hashes. Verified claims and caveats around valuation assumptions, fairness criteria, protocols, rental harmony, chores, indivisible goods and the 2026 EFX0 special case."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked fair division, proportionality, envy-freeness, EF1, EFX/EFX0, MNW, Robertson–Webb queries, Selfridge–Conway, Rental Harmony, chore division, valuation measures and theorem attributions in the recorded section audits; corrected the Korean intro terminology intrusion and aligned the two Chinese intro examples with the source."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Section audit records cover the measure axioms and density normalization; proportionality/envy-free relations; cut-and-choose and Selfridge–Conway guarantees; Robertson–Webb query bounds and 2026 updates; Rental Harmony assumptions/proof; chore-cost guarantees; EF1/EFX/MNW claims and assumptions. Current article build and prior rendered-page audit found no math/typesetting errors."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code examples occur in the article. Mermaid protocol/proof diagrams were text-checked across editions and all 21 diagrams rendered in the latest recorded article browser pass; visual inspection was sampled, not exhaustive for every diagram."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared the complete Markdown destination sets: all 16 distinct external URLs in the Japanese source occur in every translation, with no extra destinations. Fourteen destinations were retrievable in the research browser; SIAM DOI and JSTOR availability remains unconfirmed. Generated-page click-through for every link is not verified."
+        }
+      },
+      "summary": "Section-by-section content comparison reconciled for the complete current article edition. Major prior corrections include the measure model and equations, protocol assumptions and guarantees, theorem scope/attributions, query and allocation complexity claims, 2026 EFX0 scope, localized structure and links. Current introduction fixes are incorporated in this exact translation hash.",
+      "limitations": [
+        "Proofreading was performed by Codex (AI); no native-language editor or subject-matter editor has approved the translations.",
+        "Two external destinations (SIAM DOI and JSTOR record) could not be fetched in the research browser; their availability is unconfirmed.",
+        "Full-height visual inspection for every localized page and diagram accessibility review remain pending.",
+        "Production publication and post-publication checks remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    }
+  },
+  "build": {
+    "date": "2026-12-16",
+    "reviewer": "Codex (AI)",
+    "reviewKind": "ai",
+    "command": "hugo --contentDir <temporary content directory containing these five reviewed article bundles> --destination <temporary output> --minify --disableKinds home,section,taxonomy,term,RSS,sitemap,robotsTXT",
+    "hugoVersion": "0.139.0 extended windows/amd64",
+    "result": "success",
+    "generatedLocalizedArticlePages": 13,
+    "staticHtmlChecks": "All pages passed language, canonical, 14 unique hreflang and target, image-alt, duplicate-ID, and replacement-character checks.",
+    "evidence": "docs/translation-review/post/fair-division-cake-cutting-envy-free-proportionality-mathematics/render-2026-12-16.json",
+    "limitations": [
+      "Build contained five isolated article bundles; not a full production-site build.",
+      "No browser, assistive-technology, deployed-page, or post-publication review was performed."
+    ]
+  }
+}

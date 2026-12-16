@@ -27745,6 +27745,606 @@
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/event-driven-architecture-message-queue-kafka-rabbitmq/review.json",
       "evidenceHash": "c04694113123b06b6cf9c01d4ecd9e9e5c78d217cc04dcbe4156e74e81b680bd"
+    },
+    "post/epistemic-injustice-testimonial-hermeneutical-fricker-social-epistemology/index.zh-cn.md": {
+      "source": "post/epistemic-injustice-testimonial-hermeneutical-fricker-social-epistemology/index.ja.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "fcd0ef0185843bb66b951afa1bbd652de1bee6aee442ae67db8189e631e0b9c0",
+      "translationHash": "a16b4c15df3b29c452fa91f0b83bd17832fd49cdd345a88d405b857195bb2e22",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/epistemic-injustice-testimonial-hermeneutical-fricker-social-epistemology/review.json",
+      "evidenceHash": "d7ee358ccd1dac896c68e9477971ae8b4829f69fa171ce8a4ea38a99ab4cc121"
+    },
+    "post/epistemic-injustice-testimonial-hermeneutical-fricker-social-epistemology/index.zh-tw.md": {
+      "source": "post/epistemic-injustice-testimonial-hermeneutical-fricker-social-epistemology/index.ja.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "fcd0ef0185843bb66b951afa1bbd652de1bee6aee442ae67db8189e631e0b9c0",
+      "translationHash": "cdb398f8733957f01d78d6acecc5c624ec0d54ded52be28c15049ac798db376c",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/epistemic-injustice-testimonial-hermeneutical-fricker-social-epistemology/review.json",
+      "evidenceHash": "d7ee358ccd1dac896c68e9477971ae8b4829f69fa171ce8a4ea38a99ab4cc121"
+    },
+    "post/epistemic-injustice-testimonial-hermeneutical-fricker-social-epistemology/index.en.md": {
+      "source": "post/epistemic-injustice-testimonial-hermeneutical-fricker-social-epistemology/index.ja.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "fcd0ef0185843bb66b951afa1bbd652de1bee6aee442ae67db8189e631e0b9c0",
+      "translationHash": "340e4b33675c0ecddbe5192baf00a38ce83637be55bc5a49d6d2b57b5b13d0ea",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/epistemic-injustice-testimonial-hermeneutical-fricker-social-epistemology/review.json",
+      "evidenceHash": "d7ee358ccd1dac896c68e9477971ae8b4829f69fa171ce8a4ea38a99ab4cc121"
+    },
+    "post/epistemic-injustice-testimonial-hermeneutical-fricker-social-epistemology/index.de.md": {
+      "source": "post/epistemic-injustice-testimonial-hermeneutical-fricker-social-epistemology/index.ja.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "fcd0ef0185843bb66b951afa1bbd652de1bee6aee442ae67db8189e631e0b9c0",
+      "translationHash": "f37c1beaf11cb20ba33c2b623e32a8bfb45d418688e4f36b3794b3788e416a9d",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/epistemic-injustice-testimonial-hermeneutical-fricker-social-epistemology/review.json",
+      "evidenceHash": "d7ee358ccd1dac896c68e9477971ae8b4829f69fa171ce8a4ea38a99ab4cc121"
+    },
+    "post/epistemic-injustice-testimonial-hermeneutical-fricker-social-epistemology/index.fr.md": {
+      "source": "post/epistemic-injustice-testimonial-hermeneutical-fricker-social-epistemology/index.ja.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "fcd0ef0185843bb66b951afa1bbd652de1bee6aee442ae67db8189e631e0b9c0",
+      "translationHash": "d57456861dc197d458a7b5ef36c9eea5a0b91694adaf712bfd9e64674064c09f",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/epistemic-injustice-testimonial-hermeneutical-fricker-social-epistemology/review.json",
+      "evidenceHash": "d7ee358ccd1dac896c68e9477971ae8b4829f69fa171ce8a4ea38a99ab4cc121"
+    },
+    "post/epistemic-injustice-testimonial-hermeneutical-fricker-social-epistemology/index.es.md": {
+      "source": "post/epistemic-injustice-testimonial-hermeneutical-fricker-social-epistemology/index.ja.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "fcd0ef0185843bb66b951afa1bbd652de1bee6aee442ae67db8189e631e0b9c0",
+      "translationHash": "122a6c99b86fd396123a78cf08992e17307d284c1f4de70dc23dcc027de950b5",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/epistemic-injustice-testimonial-hermeneutical-fricker-social-epistemology/review.json",
+      "evidenceHash": "d7ee358ccd1dac896c68e9477971ae8b4829f69fa171ce8a4ea38a99ab4cc121"
+    },
+    "post/epistemic-injustice-testimonial-hermeneutical-fricker-social-epistemology/index.hi.md": {
+      "source": "post/epistemic-injustice-testimonial-hermeneutical-fricker-social-epistemology/index.ja.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "fcd0ef0185843bb66b951afa1bbd652de1bee6aee442ae67db8189e631e0b9c0",
+      "translationHash": "c0aa47bf7e04c7c393267fc7a8b21fcc9fac2927c79988f60a7a254592f25fe1",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/epistemic-injustice-testimonial-hermeneutical-fricker-social-epistemology/review.json",
+      "evidenceHash": "d7ee358ccd1dac896c68e9477971ae8b4829f69fa171ce8a4ea38a99ab4cc121"
+    },
+    "post/epistemic-injustice-testimonial-hermeneutical-fricker-social-epistemology/index.id.md": {
+      "source": "post/epistemic-injustice-testimonial-hermeneutical-fricker-social-epistemology/index.ja.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "fcd0ef0185843bb66b951afa1bbd652de1bee6aee442ae67db8189e631e0b9c0",
+      "translationHash": "d4e8798b402a7bb21b08be383653445190150d45fa26e851cc3ea30dc7edd0a1",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/epistemic-injustice-testimonial-hermeneutical-fricker-social-epistemology/review.json",
+      "evidenceHash": "d7ee358ccd1dac896c68e9477971ae8b4829f69fa171ce8a4ea38a99ab4cc121"
+    },
+    "post/epistemic-injustice-testimonial-hermeneutical-fricker-social-epistemology/index.pt.md": {
+      "source": "post/epistemic-injustice-testimonial-hermeneutical-fricker-social-epistemology/index.ja.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "fcd0ef0185843bb66b951afa1bbd652de1bee6aee442ae67db8189e631e0b9c0",
+      "translationHash": "c5fc52b752dbecebc41469b8241416370237c420fe867b4b9a628b02dac872c1",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/epistemic-injustice-testimonial-hermeneutical-fricker-social-epistemology/review.json",
+      "evidenceHash": "d7ee358ccd1dac896c68e9477971ae8b4829f69fa171ce8a4ea38a99ab4cc121"
+    },
+    "post/epistemic-injustice-testimonial-hermeneutical-fricker-social-epistemology/index.ko.md": {
+      "source": "post/epistemic-injustice-testimonial-hermeneutical-fricker-social-epistemology/index.ja.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "fcd0ef0185843bb66b951afa1bbd652de1bee6aee442ae67db8189e631e0b9c0",
+      "translationHash": "7fae1fa40179755857370087e5c7445ff28a89b6ab69db6adfdce5bdb9b06db1",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/epistemic-injustice-testimonial-hermeneutical-fricker-social-epistemology/review.json",
+      "evidenceHash": "d7ee358ccd1dac896c68e9477971ae8b4829f69fa171ce8a4ea38a99ab4cc121"
+    },
+    "post/epistemic-injustice-testimonial-hermeneutical-fricker-social-epistemology/index.ar.md": {
+      "source": "post/epistemic-injustice-testimonial-hermeneutical-fricker-social-epistemology/index.ja.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "fcd0ef0185843bb66b951afa1bbd652de1bee6aee442ae67db8189e631e0b9c0",
+      "translationHash": "6a3621658d5a1dd3e5480ccecd964b5c73cb0b36d6c28f2da0057da83e94a8f4",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/epistemic-injustice-testimonial-hermeneutical-fricker-social-epistemology/review.json",
+      "evidenceHash": "d7ee358ccd1dac896c68e9477971ae8b4829f69fa171ce8a4ea38a99ab4cc121"
+    },
+    "post/epistemic-injustice-testimonial-hermeneutical-fricker-social-epistemology/index.ru.md": {
+      "source": "post/epistemic-injustice-testimonial-hermeneutical-fricker-social-epistemology/index.ja.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "fcd0ef0185843bb66b951afa1bbd652de1bee6aee442ae67db8189e631e0b9c0",
+      "translationHash": "f3a02eea85fc63540f683851800a20b10e911d48b848139186af6d0a1a2b8250",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/epistemic-injustice-testimonial-hermeneutical-fricker-social-epistemology/review.json",
+      "evidenceHash": "d7ee358ccd1dac896c68e9477971ae8b4829f69fa171ce8a4ea38a99ab4cc121"
+    },
+    "post/euclidean-algorithm/index.ar.md": {
+      "source": "post/euclidean-algorithm/index.md",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "c833d73aad9dc8d5cd7416040e7e92390f09aa3aa4f6c75ecdf3148b2e02075a",
+      "translationHash": "4abc798ce431f763ebdf576363394e8add74b876532646a21b3df6c45e874c14",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/euclidean-algorithm/review.json",
+      "evidenceHash": "fb08a7f078b470b4d61c73d490f41ef787f2c0b30c4b6d8651b73898fbbd87d7"
+    },
+    "post/euclidean-algorithm/index.de.md": {
+      "source": "post/euclidean-algorithm/index.md",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "c833d73aad9dc8d5cd7416040e7e92390f09aa3aa4f6c75ecdf3148b2e02075a",
+      "translationHash": "5ecc6664bbd5323b47e3f1df15cdfd25c17df8a3ed4a51099bffa18799916fd6",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/euclidean-algorithm/review.json",
+      "evidenceHash": "fb08a7f078b470b4d61c73d490f41ef787f2c0b30c4b6d8651b73898fbbd87d7"
+    },
+    "post/euclidean-algorithm/index.en.md": {
+      "source": "post/euclidean-algorithm/index.md",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "c833d73aad9dc8d5cd7416040e7e92390f09aa3aa4f6c75ecdf3148b2e02075a",
+      "translationHash": "6f6fc189274ef170bbaa984d73b5ad9f9360346973859fbf12c8268552c2dd6e",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/euclidean-algorithm/review.json",
+      "evidenceHash": "fb08a7f078b470b4d61c73d490f41ef787f2c0b30c4b6d8651b73898fbbd87d7"
+    },
+    "post/euclidean-algorithm/index.es.md": {
+      "source": "post/euclidean-algorithm/index.md",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "c833d73aad9dc8d5cd7416040e7e92390f09aa3aa4f6c75ecdf3148b2e02075a",
+      "translationHash": "dd7312f1f5e848472c9ee91222710894873788d8eb8bfadd7d48ed23d41d3cb0",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/euclidean-algorithm/review.json",
+      "evidenceHash": "fb08a7f078b470b4d61c73d490f41ef787f2c0b30c4b6d8651b73898fbbd87d7"
+    },
+    "post/euclidean-algorithm/index.fr.md": {
+      "source": "post/euclidean-algorithm/index.md",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "c833d73aad9dc8d5cd7416040e7e92390f09aa3aa4f6c75ecdf3148b2e02075a",
+      "translationHash": "8b5e97ea69ad1cfd1e2e0caff536620e6e1eee36a790749af79a799d33239621",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/euclidean-algorithm/review.json",
+      "evidenceHash": "fb08a7f078b470b4d61c73d490f41ef787f2c0b30c4b6d8651b73898fbbd87d7"
+    },
+    "post/euclidean-algorithm/index.hi.md": {
+      "source": "post/euclidean-algorithm/index.md",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "c833d73aad9dc8d5cd7416040e7e92390f09aa3aa4f6c75ecdf3148b2e02075a",
+      "translationHash": "9e84dcffd45fecd3be4ebe5f7bc290517fd2bf884918875e0bb5e051554af3c1",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/euclidean-algorithm/review.json",
+      "evidenceHash": "fb08a7f078b470b4d61c73d490f41ef787f2c0b30c4b6d8651b73898fbbd87d7"
+    },
+    "post/euclidean-algorithm/index.id.md": {
+      "source": "post/euclidean-algorithm/index.md",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "c833d73aad9dc8d5cd7416040e7e92390f09aa3aa4f6c75ecdf3148b2e02075a",
+      "translationHash": "30a4cb2fbb9ba0140aa1deb7cd741218b717375169500f435c8688b3fd5a444b",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/euclidean-algorithm/review.json",
+      "evidenceHash": "fb08a7f078b470b4d61c73d490f41ef787f2c0b30c4b6d8651b73898fbbd87d7"
+    },
+    "post/euclidean-algorithm/index.ko.md": {
+      "source": "post/euclidean-algorithm/index.md",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "c833d73aad9dc8d5cd7416040e7e92390f09aa3aa4f6c75ecdf3148b2e02075a",
+      "translationHash": "7083b4d3d9f2ed85a34db83736e0e5ef82a6194cd1941666b674615ba7739272",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/euclidean-algorithm/review.json",
+      "evidenceHash": "fb08a7f078b470b4d61c73d490f41ef787f2c0b30c4b6d8651b73898fbbd87d7"
+    },
+    "post/euclidean-algorithm/index.pt.md": {
+      "source": "post/euclidean-algorithm/index.md",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "c833d73aad9dc8d5cd7416040e7e92390f09aa3aa4f6c75ecdf3148b2e02075a",
+      "translationHash": "f8157b988f74ee28f7056953a889f8880d8e9f130086ff60aeb8fa8a6794df72",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/euclidean-algorithm/review.json",
+      "evidenceHash": "fb08a7f078b470b4d61c73d490f41ef787f2c0b30c4b6d8651b73898fbbd87d7"
+    },
+    "post/euclidean-algorithm/index.ru.md": {
+      "source": "post/euclidean-algorithm/index.md",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "c833d73aad9dc8d5cd7416040e7e92390f09aa3aa4f6c75ecdf3148b2e02075a",
+      "translationHash": "547ef65e715e58a7ee551e661c36cdd6b957e17f2458c565e8639a25060cc2b7",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/euclidean-algorithm/review.json",
+      "evidenceHash": "fb08a7f078b470b4d61c73d490f41ef787f2c0b30c4b6d8651b73898fbbd87d7"
+    },
+    "post/euclidean-algorithm/index.zh-cn.md": {
+      "source": "post/euclidean-algorithm/index.md",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "c833d73aad9dc8d5cd7416040e7e92390f09aa3aa4f6c75ecdf3148b2e02075a",
+      "translationHash": "11a653f3930a6a4584fbad79217b448d5191ec7d47a1021435435250bd7515e2",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/euclidean-algorithm/review.json",
+      "evidenceHash": "fb08a7f078b470b4d61c73d490f41ef787f2c0b30c4b6d8651b73898fbbd87d7"
+    },
+    "post/euclidean-algorithm/index.zh-tw.md": {
+      "source": "post/euclidean-algorithm/index.md",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "c833d73aad9dc8d5cd7416040e7e92390f09aa3aa4f6c75ecdf3148b2e02075a",
+      "translationHash": "42997c6c4f1d99dcc74371ca01cbe164efbec120a5e0d6d75c31f57139cb790f",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/euclidean-algorithm/review.json",
+      "evidenceHash": "fb08a7f078b470b4d61c73d490f41ef787f2c0b30c4b6d8651b73898fbbd87d7"
+    },
+    "post/fair-division-cake-cutting-envy-free-proportionality-mathematics/index.ar.md": {
+      "source": "post/fair-division-cake-cutting-envy-free-proportionality-mathematics/index.ja.md",
+      "reviewedAt": "2026-12-14",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "ea10968d61049334826ba453a5f0de4046e573fabbd7ca05569bf688b79a0621",
+      "translationHash": "94edf368086652cc704283969c873a36a0c45fbf80faf57cbe5cbb876ab47c0c",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/fair-division-cake-cutting-envy-free-proportionality-mathematics/review.json",
+      "evidenceHash": "4426fac448558a5d5a80cfc0145b3a6468afc5171bcc53911d71b918325fcfe8"
+    },
+    "post/fair-division-cake-cutting-envy-free-proportionality-mathematics/index.de.md": {
+      "source": "post/fair-division-cake-cutting-envy-free-proportionality-mathematics/index.ja.md",
+      "reviewedAt": "2026-12-14",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "ea10968d61049334826ba453a5f0de4046e573fabbd7ca05569bf688b79a0621",
+      "translationHash": "d328367472d58e6597147f8736cfbcc4fb6151c073af1904a336e93d1bb65034",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/fair-division-cake-cutting-envy-free-proportionality-mathematics/review.json",
+      "evidenceHash": "4426fac448558a5d5a80cfc0145b3a6468afc5171bcc53911d71b918325fcfe8"
+    },
+    "post/fair-division-cake-cutting-envy-free-proportionality-mathematics/index.en.md": {
+      "source": "post/fair-division-cake-cutting-envy-free-proportionality-mathematics/index.ja.md",
+      "reviewedAt": "2026-12-14",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "ea10968d61049334826ba453a5f0de4046e573fabbd7ca05569bf688b79a0621",
+      "translationHash": "60fe78709088f6669ef125c728493735f8800bdc0d296938095040a25e9ac874",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/fair-division-cake-cutting-envy-free-proportionality-mathematics/review.json",
+      "evidenceHash": "4426fac448558a5d5a80cfc0145b3a6468afc5171bcc53911d71b918325fcfe8"
+    },
+    "post/fair-division-cake-cutting-envy-free-proportionality-mathematics/index.es.md": {
+      "source": "post/fair-division-cake-cutting-envy-free-proportionality-mathematics/index.ja.md",
+      "reviewedAt": "2026-12-14",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "ea10968d61049334826ba453a5f0de4046e573fabbd7ca05569bf688b79a0621",
+      "translationHash": "63e44d82cc167d843ff189aa6162bc8ed20f09955bc8eaa25a0c766afb08ccdf",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/fair-division-cake-cutting-envy-free-proportionality-mathematics/review.json",
+      "evidenceHash": "4426fac448558a5d5a80cfc0145b3a6468afc5171bcc53911d71b918325fcfe8"
+    },
+    "post/fair-division-cake-cutting-envy-free-proportionality-mathematics/index.fr.md": {
+      "source": "post/fair-division-cake-cutting-envy-free-proportionality-mathematics/index.ja.md",
+      "reviewedAt": "2026-12-14",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "ea10968d61049334826ba453a5f0de4046e573fabbd7ca05569bf688b79a0621",
+      "translationHash": "786832b1bc7c6e19624ad2521629201d5c51fd961a6ee205b4b7a8d399356fdf",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/fair-division-cake-cutting-envy-free-proportionality-mathematics/review.json",
+      "evidenceHash": "4426fac448558a5d5a80cfc0145b3a6468afc5171bcc53911d71b918325fcfe8"
+    },
+    "post/fair-division-cake-cutting-envy-free-proportionality-mathematics/index.hi.md": {
+      "source": "post/fair-division-cake-cutting-envy-free-proportionality-mathematics/index.ja.md",
+      "reviewedAt": "2026-12-14",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "ea10968d61049334826ba453a5f0de4046e573fabbd7ca05569bf688b79a0621",
+      "translationHash": "856222a474106ae66f1f844036fc8f754272ae31828cf56c1f4aeb6463b185fd",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/fair-division-cake-cutting-envy-free-proportionality-mathematics/review.json",
+      "evidenceHash": "4426fac448558a5d5a80cfc0145b3a6468afc5171bcc53911d71b918325fcfe8"
+    },
+    "post/fair-division-cake-cutting-envy-free-proportionality-mathematics/index.id.md": {
+      "source": "post/fair-division-cake-cutting-envy-free-proportionality-mathematics/index.ja.md",
+      "reviewedAt": "2026-12-14",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "ea10968d61049334826ba453a5f0de4046e573fabbd7ca05569bf688b79a0621",
+      "translationHash": "d769151e328684fd0544381b13348832edf40e04474736bb5dbf3345e6739de5",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/fair-division-cake-cutting-envy-free-proportionality-mathematics/review.json",
+      "evidenceHash": "4426fac448558a5d5a80cfc0145b3a6468afc5171bcc53911d71b918325fcfe8"
+    },
+    "post/fair-division-cake-cutting-envy-free-proportionality-mathematics/index.ko.md": {
+      "source": "post/fair-division-cake-cutting-envy-free-proportionality-mathematics/index.ja.md",
+      "reviewedAt": "2026-12-14",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "ea10968d61049334826ba453a5f0de4046e573fabbd7ca05569bf688b79a0621",
+      "translationHash": "d09d0b30747d9fb0fbb5d277e2ca16ccacc857f76035601eaf13ade28f2824fb",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/fair-division-cake-cutting-envy-free-proportionality-mathematics/review.json",
+      "evidenceHash": "4426fac448558a5d5a80cfc0145b3a6468afc5171bcc53911d71b918325fcfe8"
+    },
+    "post/fair-division-cake-cutting-envy-free-proportionality-mathematics/index.pt.md": {
+      "source": "post/fair-division-cake-cutting-envy-free-proportionality-mathematics/index.ja.md",
+      "reviewedAt": "2026-12-14",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "ea10968d61049334826ba453a5f0de4046e573fabbd7ca05569bf688b79a0621",
+      "translationHash": "ba76f87ce9225f78b9a554fa78309b2ecfa3d5a15228455c669c6f721fa8ea55",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/fair-division-cake-cutting-envy-free-proportionality-mathematics/review.json",
+      "evidenceHash": "4426fac448558a5d5a80cfc0145b3a6468afc5171bcc53911d71b918325fcfe8"
+    },
+    "post/fair-division-cake-cutting-envy-free-proportionality-mathematics/index.ru.md": {
+      "source": "post/fair-division-cake-cutting-envy-free-proportionality-mathematics/index.ja.md",
+      "reviewedAt": "2026-12-14",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "ea10968d61049334826ba453a5f0de4046e573fabbd7ca05569bf688b79a0621",
+      "translationHash": "ae5c70f7f9473f4fc6f55b9ac3f0b4019d2dd31157c93f09a3cfbb3e0ee6b069",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/fair-division-cake-cutting-envy-free-proportionality-mathematics/review.json",
+      "evidenceHash": "4426fac448558a5d5a80cfc0145b3a6468afc5171bcc53911d71b918325fcfe8"
+    },
+    "post/fair-division-cake-cutting-envy-free-proportionality-mathematics/index.zh-cn.md": {
+      "source": "post/fair-division-cake-cutting-envy-free-proportionality-mathematics/index.ja.md",
+      "reviewedAt": "2026-12-14",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "ea10968d61049334826ba453a5f0de4046e573fabbd7ca05569bf688b79a0621",
+      "translationHash": "6a3580433d5fabcbf48935765168f23b7464c7b3763f1871ce89fa3de68ffdde",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/fair-division-cake-cutting-envy-free-proportionality-mathematics/review.json",
+      "evidenceHash": "4426fac448558a5d5a80cfc0145b3a6468afc5171bcc53911d71b918325fcfe8"
+    },
+    "post/fair-division-cake-cutting-envy-free-proportionality-mathematics/index.zh-tw.md": {
+      "source": "post/fair-division-cake-cutting-envy-free-proportionality-mathematics/index.ja.md",
+      "reviewedAt": "2026-12-14",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "ea10968d61049334826ba453a5f0de4046e573fabbd7ca05569bf688b79a0621",
+      "translationHash": "d57037e7f8c0a18ddf583d322e2464693fe5627442cd54153fc8b2cc95137b49",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/fair-division-cake-cutting-envy-free-proportionality-mathematics/review.json",
+      "evidenceHash": "4426fac448558a5d5a80cfc0145b3a6468afc5171bcc53911d71b918325fcfe8"
+    },
+    "post/faltings/index.ar.md": {
+      "source": "post/faltings/index.md",
+      "reviewedAt": "2026-12-14",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "d1c4785f1b5b2114bf886f4b3d3abf919b349a910078aa2e5ce35d2713880a92",
+      "translationHash": "e7345b780b7befb0d10d88cad85af35fd9650df585ae485a70e8e62b83d6564c",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/faltings/review.json",
+      "evidenceHash": "50cfa444872e101b3bf8b2738ec2e8361b16ab2821f8d3b7c62261d2869c509b"
+    },
+    "post/faltings/index.de.md": {
+      "source": "post/faltings/index.md",
+      "reviewedAt": "2026-12-14",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "d1c4785f1b5b2114bf886f4b3d3abf919b349a910078aa2e5ce35d2713880a92",
+      "translationHash": "6ed2064cd169c94451ff04d9cdebc6a199ea5530f8032f495d6594a6f3218790",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/faltings/review.json",
+      "evidenceHash": "50cfa444872e101b3bf8b2738ec2e8361b16ab2821f8d3b7c62261d2869c509b"
+    },
+    "post/faltings/index.en.md": {
+      "source": "post/faltings/index.md",
+      "reviewedAt": "2026-12-14",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "d1c4785f1b5b2114bf886f4b3d3abf919b349a910078aa2e5ce35d2713880a92",
+      "translationHash": "e944afe4f4b390ebc710b19f470f642ac5d3d10939a8157bb0a4fd58abbbd02e",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/faltings/review.json",
+      "evidenceHash": "50cfa444872e101b3bf8b2738ec2e8361b16ab2821f8d3b7c62261d2869c509b"
+    },
+    "post/faltings/index.es.md": {
+      "source": "post/faltings/index.md",
+      "reviewedAt": "2026-12-14",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "d1c4785f1b5b2114bf886f4b3d3abf919b349a910078aa2e5ce35d2713880a92",
+      "translationHash": "1b3a38cd30fbe3947caf81ab6afc88e31a494a35f7e3fb382482a612d22a383a",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/faltings/review.json",
+      "evidenceHash": "50cfa444872e101b3bf8b2738ec2e8361b16ab2821f8d3b7c62261d2869c509b"
+    },
+    "post/faltings/index.fr.md": {
+      "source": "post/faltings/index.md",
+      "reviewedAt": "2026-12-14",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "d1c4785f1b5b2114bf886f4b3d3abf919b349a910078aa2e5ce35d2713880a92",
+      "translationHash": "b9f37d5030bcfd31440bb6c25df44091a742fd6098038bc98f2cc5244064d0d4",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/faltings/review.json",
+      "evidenceHash": "50cfa444872e101b3bf8b2738ec2e8361b16ab2821f8d3b7c62261d2869c509b"
+    },
+    "post/faltings/index.hi.md": {
+      "source": "post/faltings/index.md",
+      "reviewedAt": "2026-12-14",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "d1c4785f1b5b2114bf886f4b3d3abf919b349a910078aa2e5ce35d2713880a92",
+      "translationHash": "43b0a0324fc10e3df966a86e59ab1e6237ea4365919e3df2c8bfd9710983cee9",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/faltings/review.json",
+      "evidenceHash": "50cfa444872e101b3bf8b2738ec2e8361b16ab2821f8d3b7c62261d2869c509b"
+    },
+    "post/faltings/index.id.md": {
+      "source": "post/faltings/index.md",
+      "reviewedAt": "2026-12-14",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "d1c4785f1b5b2114bf886f4b3d3abf919b349a910078aa2e5ce35d2713880a92",
+      "translationHash": "23cbc1d61c1060b1780a2afb2c2f4bf07720b61e2c92bb92d21f9f274a9ec42d",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/faltings/review.json",
+      "evidenceHash": "50cfa444872e101b3bf8b2738ec2e8361b16ab2821f8d3b7c62261d2869c509b"
+    },
+    "post/faltings/index.ko.md": {
+      "source": "post/faltings/index.md",
+      "reviewedAt": "2026-12-14",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "d1c4785f1b5b2114bf886f4b3d3abf919b349a910078aa2e5ce35d2713880a92",
+      "translationHash": "1fd93a07f96c2af44e6c6ba645f21b7da50096add0e82134f703f3b65ecc265f",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/faltings/review.json",
+      "evidenceHash": "50cfa444872e101b3bf8b2738ec2e8361b16ab2821f8d3b7c62261d2869c509b"
+    },
+    "post/faltings/index.pt.md": {
+      "source": "post/faltings/index.md",
+      "reviewedAt": "2026-12-14",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "d1c4785f1b5b2114bf886f4b3d3abf919b349a910078aa2e5ce35d2713880a92",
+      "translationHash": "c97078080210fa6cf990d4dc566f3cbbe4740041fd77c61ddb7a2e1776856a8d",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/faltings/review.json",
+      "evidenceHash": "50cfa444872e101b3bf8b2738ec2e8361b16ab2821f8d3b7c62261d2869c509b"
+    },
+    "post/faltings/index.ru.md": {
+      "source": "post/faltings/index.md",
+      "reviewedAt": "2026-12-14",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "d1c4785f1b5b2114bf886f4b3d3abf919b349a910078aa2e5ce35d2713880a92",
+      "translationHash": "9dbb74a863340e9368c3984c2f3989214237057b61d5c59d06d429bcfc027a5d",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/faltings/review.json",
+      "evidenceHash": "50cfa444872e101b3bf8b2738ec2e8361b16ab2821f8d3b7c62261d2869c509b"
+    },
+    "post/faltings/index.zh-cn.md": {
+      "source": "post/faltings/index.md",
+      "reviewedAt": "2026-12-14",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "d1c4785f1b5b2114bf886f4b3d3abf919b349a910078aa2e5ce35d2713880a92",
+      "translationHash": "25f40f4d0747d9806b0f71ae40376078c4dba91fa36e5f87bc691c761986852e",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/faltings/review.json",
+      "evidenceHash": "50cfa444872e101b3bf8b2738ec2e8361b16ab2821f8d3b7c62261d2869c509b"
+    },
+    "post/faltings/index.zh-tw.md": {
+      "source": "post/faltings/index.md",
+      "reviewedAt": "2026-12-14",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "d1c4785f1b5b2114bf886f4b3d3abf919b349a910078aa2e5ce35d2713880a92",
+      "translationHash": "607b3f4c5235795e9a44e33325e0d478ff352e8ec30f847480f175e3ae443f6f",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/faltings/review.json",
+      "evidenceHash": "50cfa444872e101b3bf8b2738ec2e8361b16ab2821f8d3b7c62261d2869c509b"
+    },
+    "post/finite-projective-planes-fano-plane-combinatorial-design-dobble-mathematics/index.de.md": {
+      "source": "post/finite-projective-planes-fano-plane-combinatorial-design-dobble-mathematics/index.ja.md",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "d34323f58c30315803decf851c7b300f6a25635f5b44820f1d0c7b74fe67a719",
+      "translationHash": "d13fb087be874b5510f491e2a7ff09553a82fbf4aa2a6d80081e281ecb4486e8",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/finite-projective-planes-fano-plane-combinatorial-design-dobble-mathematics/review.json",
+      "evidenceHash": "330b4ff0503ef23c1c740799668f521c9ec6a3ec81c85e34eb7dcda88adda6a5"
+    },
+    "post/finite-projective-planes-fano-plane-combinatorial-design-dobble-mathematics/index.en.md": {
+      "source": "post/finite-projective-planes-fano-plane-combinatorial-design-dobble-mathematics/index.ja.md",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "d34323f58c30315803decf851c7b300f6a25635f5b44820f1d0c7b74fe67a719",
+      "translationHash": "859a99e95e20660810616488cf1c11e66e796c4cf73c5336b4fc36c4fb860ebb",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/finite-projective-planes-fano-plane-combinatorial-design-dobble-mathematics/review.json",
+      "evidenceHash": "330b4ff0503ef23c1c740799668f521c9ec6a3ec81c85e34eb7dcda88adda6a5"
+    },
+    "post/finite-projective-planes-fano-plane-combinatorial-design-dobble-mathematics/index.es.md": {
+      "source": "post/finite-projective-planes-fano-plane-combinatorial-design-dobble-mathematics/index.ja.md",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "d34323f58c30315803decf851c7b300f6a25635f5b44820f1d0c7b74fe67a719",
+      "translationHash": "c811be14c5371955680c84c501af65da597f50f7461eb8347f4c09e887caedcd",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/finite-projective-planes-fano-plane-combinatorial-design-dobble-mathematics/review.json",
+      "evidenceHash": "330b4ff0503ef23c1c740799668f521c9ec6a3ec81c85e34eb7dcda88adda6a5"
+    },
+    "post/finite-projective-planes-fano-plane-combinatorial-design-dobble-mathematics/index.fr.md": {
+      "source": "post/finite-projective-planes-fano-plane-combinatorial-design-dobble-mathematics/index.ja.md",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "d34323f58c30315803decf851c7b300f6a25635f5b44820f1d0c7b74fe67a719",
+      "translationHash": "f3eedcf4feac02b3c3f2a54e22533b0f844168588fb34a9bd8aad4dfdb416719",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/finite-projective-planes-fano-plane-combinatorial-design-dobble-mathematics/review.json",
+      "evidenceHash": "330b4ff0503ef23c1c740799668f521c9ec6a3ec81c85e34eb7dcda88adda6a5"
+    },
+    "post/finite-projective-planes-fano-plane-combinatorial-design-dobble-mathematics/index.pt.md": {
+      "source": "post/finite-projective-planes-fano-plane-combinatorial-design-dobble-mathematics/index.ja.md",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "d34323f58c30315803decf851c7b300f6a25635f5b44820f1d0c7b74fe67a719",
+      "translationHash": "47f880880a14dab95d07f91029ce7f9f6c7547ae2f18ad9028967fee95c8b5d2",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/finite-projective-planes-fano-plane-combinatorial-design-dobble-mathematics/review.json",
+      "evidenceHash": "330b4ff0503ef23c1c740799668f521c9ec6a3ec81c85e34eb7dcda88adda6a5"
+    },
+    "post/finite-projective-planes-fano-plane-combinatorial-design-dobble-mathematics/index.ko.md": {
+      "source": "post/finite-projective-planes-fano-plane-combinatorial-design-dobble-mathematics/index.ja.md",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "d34323f58c30315803decf851c7b300f6a25635f5b44820f1d0c7b74fe67a719",
+      "translationHash": "f4acbd32c6790f54c066f44051de0f7e805d320febef138a4ed848f162281af0",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/finite-projective-planes-fano-plane-combinatorial-design-dobble-mathematics/review.json",
+      "evidenceHash": "330b4ff0503ef23c1c740799668f521c9ec6a3ec81c85e34eb7dcda88adda6a5"
+    },
+    "post/finite-projective-planes-fano-plane-combinatorial-design-dobble-mathematics/index.zh-cn.md": {
+      "source": "post/finite-projective-planes-fano-plane-combinatorial-design-dobble-mathematics/index.ja.md",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "d34323f58c30315803decf851c7b300f6a25635f5b44820f1d0c7b74fe67a719",
+      "translationHash": "208dc3411490a26a9019d21eef19e39e5be0d5f69b88cc0279e1c917fc90cb34",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/finite-projective-planes-fano-plane-combinatorial-design-dobble-mathematics/review.json",
+      "evidenceHash": "330b4ff0503ef23c1c740799668f521c9ec6a3ec81c85e34eb7dcda88adda6a5"
+    },
+    "post/finite-projective-planes-fano-plane-combinatorial-design-dobble-mathematics/index.ar.md": {
+      "source": "post/finite-projective-planes-fano-plane-combinatorial-design-dobble-mathematics/index.ja.md",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "d34323f58c30315803decf851c7b300f6a25635f5b44820f1d0c7b74fe67a719",
+      "translationHash": "8c1cff0a5e9723b719349a964b3282c2ad4470938275a1e0e6cf3f5f0142db27",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/finite-projective-planes-fano-plane-combinatorial-design-dobble-mathematics/review.json",
+      "evidenceHash": "330b4ff0503ef23c1c740799668f521c9ec6a3ec81c85e34eb7dcda88adda6a5"
+    },
+    "post/finite-projective-planes-fano-plane-combinatorial-design-dobble-mathematics/index.hi.md": {
+      "source": "post/finite-projective-planes-fano-plane-combinatorial-design-dobble-mathematics/index.ja.md",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "d34323f58c30315803decf851c7b300f6a25635f5b44820f1d0c7b74fe67a719",
+      "translationHash": "b7c5d8ca687a73055f63f296edabb74c6c587501996a4b0b5f8a9c2c6caf637c",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/finite-projective-planes-fano-plane-combinatorial-design-dobble-mathematics/review.json",
+      "evidenceHash": "330b4ff0503ef23c1c740799668f521c9ec6a3ec81c85e34eb7dcda88adda6a5"
+    },
+    "post/finite-projective-planes-fano-plane-combinatorial-design-dobble-mathematics/index.id.md": {
+      "source": "post/finite-projective-planes-fano-plane-combinatorial-design-dobble-mathematics/index.ja.md",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "d34323f58c30315803decf851c7b300f6a25635f5b44820f1d0c7b74fe67a719",
+      "translationHash": "a1a270e445632cfe3594cafa0c2c086e24d4df28b7d93677f7018fafdde0afd0",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/finite-projective-planes-fano-plane-combinatorial-design-dobble-mathematics/review.json",
+      "evidenceHash": "330b4ff0503ef23c1c740799668f521c9ec6a3ec81c85e34eb7dcda88adda6a5"
+    },
+    "post/finite-projective-planes-fano-plane-combinatorial-design-dobble-mathematics/index.ru.md": {
+      "source": "post/finite-projective-planes-fano-plane-combinatorial-design-dobble-mathematics/index.ja.md",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "d34323f58c30315803decf851c7b300f6a25635f5b44820f1d0c7b74fe67a719",
+      "translationHash": "285f98fd781e81d30aed9f12bb649043471e5666bf31a4ddebdd69cc4f79e1ca",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/finite-projective-planes-fano-plane-combinatorial-design-dobble-mathematics/review.json",
+      "evidenceHash": "330b4ff0503ef23c1c740799668f521c9ec6a3ec81c85e34eb7dcda88adda6a5"
+    },
+    "post/finite-projective-planes-fano-plane-combinatorial-design-dobble-mathematics/index.zh-tw.md": {
+      "source": "post/finite-projective-planes-fano-plane-combinatorial-design-dobble-mathematics/index.ja.md",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "d34323f58c30315803decf851c7b300f6a25635f5b44820f1d0c7b74fe67a719",
+      "translationHash": "bec30bd8690c9bfe21e69752df7a116593989f9df41a89dccb2815c98b59b198",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/finite-projective-planes-fano-plane-combinatorial-design-dobble-mathematics/review.json",
+      "evidenceHash": "330b4ff0503ef23c1c740799668f521c9ec6a3ec81c85e34eb7dcda88adda6a5"
     }
   }
 }

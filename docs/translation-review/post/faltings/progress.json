@@ -1,0 +1,1508 @@
+{
+  "version": 1,
+  "article": "post/faltings",
+  "status": "full_scope_ai_review_integrated_unpublished",
+  "updatedAt": "2026-12-16",
+  "reviewer": "Codex (AI)",
+  "scope": {
+    "source": {
+      "file": "content/post/faltings/index.md",
+      "normalizedSha256": "c01399243d31ea15db5673a90bfef2f238f729ec1fb8120b64d2e9462ac8d5fb",
+      "characters": 2989,
+      "h2Count": 7,
+      "displayMathBlocks": 2,
+      "mermaidDiagrams": 1
+    },
+    "translations": {
+      "ar": {
+        "file": "content/post/faltings/index.ar.md",
+        "normalizedSha256": "8d73d612f2401ae3dd92dbfc34ca0870e17e1a30b76027a9d70230ca41efadda",
+        "characters": 4778,
+        "h2Count": 7,
+        "reviewStatus": "partial targeted comparison; whole edition not reviewed",
+        "displayMathBlocks": 2,
+        "mermaidDiagrams": 1
+      },
+      "de": {
+        "file": "content/post/faltings/index.de.md",
+        "normalizedSha256": "045858d8c4e3060d0dbac4341a52bf5236db9c970615f8c4b98ad1550d0d2f3d",
+        "characters": 5990,
+        "h2Count": 7,
+        "reviewStatus": "partial targeted comparison; whole edition not reviewed",
+        "displayMathBlocks": 2,
+        "mermaidDiagrams": 1
+      },
+      "en": {
+        "file": "content/post/faltings/index.en.md",
+        "normalizedSha256": "6fe6c0a5bb29cd39231533bc646082b5446f573c60b5c974e8755fda9447ad39",
+        "characters": 5489,
+        "h2Count": 7,
+        "reviewStatus": "partial targeted comparison; whole edition not reviewed",
+        "displayMathBlocks": 2,
+        "mermaidDiagrams": 1
+      },
+      "es": {
+        "file": "content/post/faltings/index.es.md",
+        "normalizedSha256": "022405773d28607078aa63ba776f07bafd6cc063b6b91920c17a20567c35673e",
+        "characters": 6077,
+        "h2Count": 7,
+        "reviewStatus": "partial targeted comparison; whole edition not reviewed",
+        "displayMathBlocks": 2,
+        "mermaidDiagrams": 1
+      },
+      "fr": {
+        "file": "content/post/faltings/index.fr.md",
+        "normalizedSha256": "d4da46bbecf97e544a2a72a6a8be2e2cb9b9110728ddec4af1d5fd3e4f601648",
+        "characters": 6250,
+        "h2Count": 7,
+        "reviewStatus": "partial targeted comparison; whole edition not reviewed",
+        "displayMathBlocks": 2,
+        "mermaidDiagrams": 1
+      },
+      "hi": {
+        "file": "content/post/faltings/index.hi.md",
+        "normalizedSha256": "a9add9f08c4a72cc318b4c791ab2a48d120dbe6515bdc5e5a8fcfce3fd1c1c38",
+        "characters": 5437,
+        "h2Count": 7,
+        "reviewStatus": "partial targeted comparison; whole edition not reviewed",
+        "displayMathBlocks": 2,
+        "mermaidDiagrams": 1
+      },
+      "id": {
+        "file": "content/post/faltings/index.id.md",
+        "normalizedSha256": "a83585245f64f179b879d3db3f2813b0b2f4165dd739f5501925f53578e833ee",
+        "characters": 5771,
+        "h2Count": 7,
+        "reviewStatus": "partial targeted comparison; whole edition not reviewed",
+        "displayMathBlocks": 2,
+        "mermaidDiagrams": 1
+      },
+      "ko": {
+        "file": "content/post/faltings/index.ko.md",
+        "normalizedSha256": "4375a8bc4e705f288a449715a2830e3405d63659547509ae7870bb491cf764db",
+        "characters": 3138,
+        "h2Count": 7,
+        "reviewStatus": "partial targeted comparison; whole edition not reviewed",
+        "displayMathBlocks": 2,
+        "mermaidDiagrams": 1
+      },
+      "pt": {
+        "file": "content/post/faltings/index.pt.md",
+        "normalizedSha256": "2a86b56f0771cf5c34dc0f2a10ebf6c40a09b7200ff5e29a0b88a5ef1a083bbc",
+        "characters": 5924,
+        "h2Count": 7,
+        "reviewStatus": "partial targeted comparison; whole edition not reviewed",
+        "displayMathBlocks": 2,
+        "mermaidDiagrams": 1
+      },
+      "ru": {
+        "file": "content/post/faltings/index.ru.md",
+        "normalizedSha256": "3fce367bf16bc2ec67f1758e277471ce6925c43c9a8ebc82b4cc36df5985b96a",
+        "characters": 5666,
+        "h2Count": 7,
+        "reviewStatus": "partial targeted comparison; whole edition not reviewed",
+        "displayMathBlocks": 2,
+        "mermaidDiagrams": 1
+      },
+      "zh-cn": {
+        "file": "content/post/faltings/index.zh-cn.md",
+        "normalizedSha256": "5049ce5b2b848ba06d9fc7244a55037fff5c0a3b8b9d385cc0017eebc97e9e6b",
+        "characters": 2482,
+        "h2Count": 7,
+        "reviewStatus": "partial targeted comparison; whole edition not reviewed",
+        "displayMathBlocks": 2,
+        "mermaidDiagrams": 1
+      },
+      "zh-tw": {
+        "file": "content/post/faltings/index.zh-tw.md",
+        "normalizedSha256": "ce71ef1d5045176c36bd4f0c745b9b92974bf1a2fc489fdc3f3ed33705ade3e9",
+        "characters": 2478,
+        "h2Count": 7,
+        "reviewStatus": "partial targeted comparison; whole edition not reviewed",
+        "displayMathBlocks": 2,
+        "mermaidDiagrams": 1
+      }
+    }
+  },
+  "limitations": [
+    "校閲は全13版の主要主張・用語・図の部分比較と修正に限る。全段落の逐文照合、全定理・証明の独立検証、コードと全リンクの網羅確認は未完了。",
+    "確認者はCodex (AI)。各言語の母語話者による校閲は行っていない。",
+    "ビルドとブラウザ確認はFaltings記事スライスのみ。サイト全体の最新ビルド、公開、公開後確認ではない。",
+    "英語版のみ全ページの画面を目視確認。残り12版はHTTP応答・見出し・図/数式/画像要素の存在を自動確認したが、レイアウト全体は未確認。"
+  ],
+  "next": [
+    "Continue remaining articles, starting with active partial audits and stale-source translations. Full-height visual inspection, successful full-site build, publication, and post-publication checks remain pending."
+  ],
+  "partialAuditLog": [
+    {
+      "date": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "editions": [
+        "ja",
+        "ar",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "hi",
+        "id",
+        "ko",
+        "pt",
+        "ru",
+        "zh-cn",
+        "zh-tw"
+      ],
+      "checkedScope": [
+        "第3章末の受賞情報をアーベル賞公式発表と照合。2026年の受賞年、授与機関、受賞理由（算術幾何学への手法導入、モーデル予想・ラング予想の解決）を日本語原文・12翻訳へ反映し、全版に同じ公式発表リンクを追加。13版すべてに7個のH2セクションがあることを構造確認。",
+        "フランス語版の第3章で Shafarevich と Parshin の誤った固有名詞綴りを図と本文で修正。"
+      ],
+      "findings": [
+        "2026年アーベル賞の受賞情報が全13版に未記載で、賞の紹介がフィールズ賞のみだった。",
+        "フランス語版で Shafarevich を Chafarevitch、Parshin を Parchine と誤記していた。"
+      ],
+      "sources": [
+        "https://abelprize.no/article/2026/gerd-faltings-awarded-2026-abel-prize"
+      ],
+      "sourceSha256": "faf0d5788298d3c1ac458acfcdcc91ddc8cb04e6dd21c8f7a6f09e4ecda84000",
+      "translationHashes": {
+        "ar": "5d2fbe9837355b71ea398441c9fd2312343dc0362e0ac79e453dceff3e9a8593",
+        "de": "3bdc923b372c1b3d8904aa81198d6b9f5c52a3c54fa3f27f8ff286d9fd2cd186",
+        "en": "b7d2ddbbae1d917d836bca757795f1979f91cf762d8482b13889c950999ccbc6",
+        "es": "ab464e885b4da330f42af38a7adb970c47b89304e47224748904125fc4d46026",
+        "fr": "8a42b9d048dd52dc61d5a2e2fde9fcbb054dfdd661349d4869132ac918673ffb",
+        "hi": "b9137c3d450e9674f98774bdf41d79d3817e348d5f86cfcdaaf471ad425f0911",
+        "id": "2161d6253bd1cb37a986f96f71d02a7eaf24c68bc9a12c379d7ccb5cb1d03f92",
+        "ko": "777b14d77883dbe01c3b2e2f5e299b129b87e2f92fc84928ade4d53d1eb4c760",
+        "pt": "a761e0c7f73ba8b1f988813e841ed01232dc9df9b4d03fef873d06260f809f3f",
+        "ru": "fb1d06ffd57908ae0fbeb391eb66028160714fb83e1cfdacc3e6824aa8d6905e",
+        "zh-cn": "5d789aa3f073d2ea357214e42342d0495fb4c1c5bb35ae06c1a42cdabe2434e1",
+        "zh-tw": "7e82e2f3aedc14f8cca5fe7381e3af032d173a48c1667fd5bb2d2c432d016af7"
+      },
+      "status": "targeted Chapter 3 fact update and limited proper-name correction only; all editions remain partial and are not marked fully reviewed",
+      "notChecked": [
+        "その他すべての本文・翻訳対応",
+        "定理の仮定・証明経路・数式全体",
+        "Mermaid図の数学的正確性・描画",
+        "コードブロック",
+        "記事内全リンクの到達性・翻訳先対応",
+        "全ロケールの全ページ描画"
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "editions": [
+        "ja",
+        "ar",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "hi",
+        "id",
+        "ko",
+        "pt",
+        "ru",
+        "zh-cn",
+        "zh-tw"
+      ],
+      "checkedScope": [
+        "1983年のFaltings論文で証明された内容に合わせ、本文とMermaid図の「テイト予想」を「アーベル多様体の同型に関するテイト準同型予想」と区別。原論文の明記と照合。",
+        "第6節を全13版で照合し、出典を確認できない性格評価・ゼミ逸話を削除。アーベル賞公式略歴に基づき、プリンストン着任、ボンのMPIでの職歴、名誉所長就任後も研究を継続していることへ置換。"
+      ],
+      "findings": [
+        "旧版は「Tate conjecture」を曖昧に広く表現していた。原論文はアーベル多様体のテイト・加群上の準同型に関する結果を示すため、区別を明示した。",
+        "旧第6節には、研究態度や学生指導の逸話が出典なしで断定されていた。"
+      ],
+      "sources": [
+        "https://geodesic.mathdoc.fr/item/IM_1983__73_143051/",
+        "https://abelprize.no/biography/2026-abel-prize-recipient-biography-gerd-faltings"
+      ],
+      "sourceSha256": "f85079e7878c10f3a24beb98b36357baf17637cfdeb244f29ddf8e436f9cb3b0",
+      "translationHashes": {
+        "ar": "be69ce2474f30678dcbff7210f38b6e8178a2978825a6a07fba370b0878d1ab8",
+        "de": "e5b20d96d2b51d1acdb268ddb4f5382a52e42f2f2c4dc1bf977f5b5d0ad8d45e",
+        "en": "e5859db833a401c7d0d9afa737fc6e2649732a6d9647b334db2b043fdad5eb72",
+        "es": "1e48c2f41233bdb75dd16a3a0e39188eac4eb942b2ce78a1e13f78f662709d5d",
+        "fr": "db46ecf7e860eaba07a647c7f372a099908c25b684880b51508cd830f1aacdd6",
+        "hi": "0bb7d676bcd458a736b4205b1bda123031374ade2cd6fc1810f8292cdf4ebc43",
+        "id": "7e91ab3e2a7be7990d1e9de42dc4acba0d3fefeb4298e0b67ae56fce637c1775",
+        "ko": "5e4f29fbdeda8176bed60915a8e4d2634532481ba0440dd40dfa0b2a397958cd",
+        "pt": "a0d35fce72ce59f542456064fca24638987e1c473920ab310a0080e2c91899cf",
+        "ru": "6ff688c0bbe19cd3e25b6586c24b9042cda0244782c19ac03cd07570fe8fc872",
+        "zh-cn": "b76ed7871697db6895931aea49ba813c7ea7917fe306b5dbd20ff5839e3c5617",
+        "zh-tw": "06ed5b83ec556fd79598c4f9da1db1fe3125d26f2c7b5a3cad827fefe3770158"
+      },
+      "status": "targeted updates to Section 3 and Section 6 only; all editions remain partial and are not marked fully reviewed",
+      "notChecked": [
+        "全記事の節ごとの翻訳照合",
+        "全数式・定理の条件と完全な証明経路",
+        "Mermaid図の描画と意味の全体確認",
+        "参考文献・リンク全件の確認",
+        "全版のコード・レンダリング検査"
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "editions": [
+        "ja",
+        "ar",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "hi",
+        "id",
+        "ko",
+        "pt",
+        "ru",
+        "zh-cn",
+        "zh-tw"
+      ],
+      "checkedScope": [
+        "全13版の第3章本文と図で、1983年Faltings論文が示すテイト準同型予想を明示。",
+        "全13版の第6章を経歴記述へ更新し、アーベル賞公式略歴へのリンクを追加。出典のない性格描写・ゼミ逸話を除去。"
+      ],
+      "findings": [
+        "旧第6章には検証可能な根拠のない逸話や人物評価が断定的に記載されていたため、公式略歴で確認できる経歴へ置き換えた。"
+      ],
+      "sources": [
+        "https://geodesic.mathdoc.fr/item/IM_1983__73_143051/",
+        "https://abelprize.no/biography/2026-abel-prize-recipient-biography-gerd-faltings"
+      ],
+      "sourceSha256": "f85079e7878c10f3a24beb98b36357baf17637cfdeb244f29ddf8e436f9cb3b0",
+      "translationHashes": {
+        "ar": "be69ce2474f30678dcbff7210f38b6e8178a2978825a6a07fba370b0878d1ab8",
+        "de": "e5b20d96d2b51d1acdb268ddb4f5382a52e42f2f2c4dc1bf977f5b5d0ad8d45e",
+        "en": "e5859db833a401c7d0d9afa737fc6e2649732a6d9647b334db2b043fdad5eb72",
+        "es": "1e48c2f41233bdb75dd16a3a0e39188eac4eb942b2ce78a1e13f78f662709d5d",
+        "fr": "db46ecf7e860eaba07a647c7f372a099908c25b684880b51508cd830f1aacdd6",
+        "hi": "0bb7d676bcd458a736b4205b1bda123031374ade2cd6fc1810f8292cdf4ebc43",
+        "id": "7e91ab3e2a7be7990d1e9de42dc4acba0d3fefeb4298e0b67ae56fce637c1775",
+        "ko": "5e4f29fbdeda8176bed60915a8e4d2634532481ba0440dd40dfa0b2a397958cd",
+        "pt": "a0d35fce72ce59f542456064fca24638987e1c473920ab310a0080e2c91899cf",
+        "ru": "6ff688c0bbe19cd3e25b6586c24b9042cda0244782c19ac03cd07570fe8fc872",
+        "zh-cn": "b76ed7871697db6895931aea49ba813c7ea7917fe306b5dbd20ff5839e3c5617",
+        "zh-tw": "06ed5b83ec556fd79598c4f9da1db1fe3125d26f2c7b5a3cad827fefe3770158"
+      },
+      "status": "targeted Section 3/6 changes only; all editions remain partial and are not marked fully reviewed",
+      "notChecked": [
+        "第1・2・4・5・7章の逐文照合",
+        "Section 3の全主張・数式・証明経路の完全検査",
+        "Mermaid図の描画、内容全体",
+        "全リンク先到達性・翻訳対応",
+        "全ロケールのレンダリング"
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "editions": [
+        "ja",
+        "ar",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "hi",
+        "id",
+        "ko",
+        "pt",
+        "ru",
+        "zh-cn",
+        "zh-tw"
+      ],
+      "checkedScope": [
+        "第5章を日本語原文と12翻訳で照合し、p進比較定理の適用条件を有限拡大K/Qp上の滑らかで固有な多様体に限定して明示。etale/de Rhamコホモロジー間の比較をBdRをテンソルした同型として記し、ガロア作用との両立を説明。",
+        "誤解を招く処理図を全13版から削り、p進周期環・条件を含む同一の数式とFaltings 1988論文へのリンクに置換。Mermaid図の節3分だけを残す構成にした。"
+      ],
+      "findings": [
+        "旧図は概数学がコホモロジー間を直接変換するように見え、比較定理の対象条件と周期環を示していなかった。",
+        "旧文の「完全に証明」は広すぎる断定で、先行研究と適用範囲の説明が不足していた。"
+      ],
+      "sources": [
+        "https://www.ams.org/jams/1988-01-01/S0894-0347-1988-0924705-1/"
+      ],
+      "sourceSha256": "80605b95d37064e8fe732359be1b741830d9afdf636f57b8785ab8b1d1217c2c",
+      "translationHashes": {
+        "ar": "de967d686da5b7a7488af8f5df716ff31f70696dd168f8acb87fa838ac80185f",
+        "de": "38f5e97019a000f5c32023aee91ff138e9cb09789b95256e370d3dee6e1b93db",
+        "en": "9c6f9b405f96e9323a2014d806632bd44582fa3cf308f17638617bf5057df1d2",
+        "es": "dc00a45d65b4b1a5092915adc450fb4ea5ae72d5a804cc40f90bac481b05fb73",
+        "fr": "00d0085356cca21c86e086b352dfc691ab92c6efd3aadbb2e85487bcf77ff0d3",
+        "hi": "e0636577c281ca13450ab010d5b53e1a9adef7bcc08b628e79e4181be0f1fe77",
+        "id": "da8744ef6751ef70a2e8c87af6ba10639983e6e9aeb81c275e9728a83e878dcc",
+        "ko": "04e7021466af8900aad8edb78678d1b3e362414cc81305ffa8e20255fa3af533",
+        "pt": "e7fad5b0bb74954bb8f733528767c1c4192c25654ce310120b811c7a8d526e89",
+        "ru": "b49f0a6a3a61b5c1f4f95766cdea40778ef3474cb1227e93f37aa32a3a4b104d",
+        "zh-cn": "39e5ed7d45b038bd3a84e2d131b587a95b45d4ae3a6260bbc39559d6f07d8975",
+        "zh-tw": "c895554a86e485e8f5ee3db8303c4ca518de4613e17857aee811d4ecd9ca0781"
+      },
+      "status": "targeted Section 5 comparison-theorem revision only; all editions remain partial and are not marked fully reviewed",
+      "notChecked": [
+        "他の全節と翻訳の意味・用語の逐文対照",
+        "第3章の証明論理・全数式・図の妥当性",
+        "内部外部リンク全件と着地先",
+        "全版の数式と図の生成・描画確認"
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "editions": [
+        "ja",
+        "ar",
+        "de",
+        "en",
+        "es",
+        "hi",
+        "id",
+        "ko",
+        "pt",
+        "ru",
+        "zh-cn",
+        "zh-tw",
+        "fr"
+      ],
+      "checkedScope": [
+        "全13版のMarkdown内部リンクを抽出し、記事ルートの存在をコンテンツのslugと照合。外部リンク3件（アーベル賞発表・略歴、AMSの原論文ページ）を確認。",
+        "Hindi版に local rings の語句を存在しない記事URLへリンクしている誤りを見つけ、通常の用語表記に修正。"
+      ],
+      "findings": [
+        "Hindi版のlocal ringsに付いた内部URLが無関係な別記事を指していた。"
+      ],
+      "sources": [
+        "https://abelprize.no/article/2026/gerd-faltings-awarded-2026-abel-prize",
+        "https://abelprize.no/biography/2026-abel-prize-recipient-biography-gerd-faltings",
+        "https://www.ams.org/jams/1988-01-01/S0894-0347-1988-0924705-1/"
+      ],
+      "sourceSha256": "80605b95d37064e8fe732359be1b741830d9afdf636f57b8785ab8b1d1217c2c",
+      "translationHashes": {
+        "ar": "de967d686da5b7a7488af8f5df716ff31f70696dd168f8acb87fa838ac80185f",
+        "de": "38f5e97019a000f5c32023aee91ff138e9cb09789b95256e370d3dee6e1b93db",
+        "en": "9c6f9b405f96e9323a2014d806632bd44582fa3cf308f17638617bf5057df1d2",
+        "es": "dc00a45d65b4b1a5092915adc450fb4ea5ae72d5a804cc40f90bac481b05fb73",
+        "hi": "6225fe1513bc8830aae53659cfc1a998a656e7f8cf84b7a8db442a59e7402139",
+        "id": "da8744ef6751ef70a2e8c87af6ba10639983e6e9aeb81c275e9728a83e878dcc",
+        "ko": "04e7021466af8900aad8edb78678d1b3e362414cc81305ffa8e20255fa3af533",
+        "pt": "e7fad5b0bb74954bb8f733528767c1c4192c25654ce310120b811c7a8d526e89",
+        "ru": "b49f0a6a3a61b5c1f4f95766cdea40778ef3474cb1227e93f37aa32a3a4b104d",
+        "zh-cn": "39e5ed7d45b038bd3a84e2d131b587a95b45d4ae3a6260bbc39559d6f07d8975",
+        "zh-tw": "c895554a86e485e8f5ee3db8303c4ca518de4613e17857aee811d4ecd9ca0781",
+        "fr": "00d0085356cca21c86e086b352dfc691ab92c6efd3aadbb2e85487bcf77ff0d3"
+      },
+      "status": "targeted link-integrity pass only; all editions remain partial and are not marked fully reviewed",
+      "notChecked": [
+        "記事全文の翻訳対照",
+        "全出典のクレーム単位照合",
+        "図・数式のブラウザ描画",
+        "公開URLの実環境チェック"
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "editions": [
+        "ja",
+        "ar",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "hi",
+        "id",
+        "ko",
+        "pt",
+        "ru",
+        "zh-cn",
+        "zh-tw"
+      ],
+      "checkedScope": [
+        "第2章を全13版で公式略歴と照合。出生地・1972年のミュンスター大学入学・1978年の可換環論博士号と指導教員・ハーバードでの1年・1981年Habilitation・1982年Wuppertal正教授へ記述を更新。",
+        "第3章のピタゴラス・フェルマーとの「深い関連」と「天才数学者が挑んでは失敗」という根拠のない比較を全版から削除し、曲線の幾何と有理点の算術を結ぶ問題であること、提唱から証明まで61年だったことに修正。",
+        "内部記事リンクの実在ルートを全版で再検査。Hindi版の local rings が無関係な記事へ向いていたリンクを修正。誤ったFermatルートを含んだ段落は削除し、他の内部リンクはコンテンツslugに一致。"
+      ],
+      "findings": [
+        "旧第2章に、公式略歴に記載されない「幼少期から自然科学の特異な才能」「周囲を驚かせた」等の描写があったため、確認可能な経歴へ差し替えた。",
+        "旧第3章はモーデル予想をピタゴラス・フェルマーと深く関連づけていたが、説明上の根拠がなく、翻訳版の一部には実在しないFermat記事URLもあった。",
+        "Hindi版に local rings の語句が無関係なGit記事へリンクされていた。"
+      ],
+      "sources": [
+        "https://abelprize.no/biography/2026-abel-prize-recipient-biography-gerd-faltings",
+        "https://geodesic.mathdoc.fr/item/IM_1983__73_143051/"
+      ],
+      "sourceSha256": "8c639ff2f0a7db0667214daf12f44b96d5f5486f016a14316b1903801128b4cb",
+      "translationHashes": {
+        "ar": "5a637d60b04a806279d21d6e79866379d739576dc74a80ca66e781735ccdb39e",
+        "de": "85b5b849487f9816e477449e6725744602113887640028989335ba39ccf72388",
+        "en": "f3f0ccdda92dba271100fd168c467d678e9344ed35af2d594d324d3449c0e757",
+        "es": "7a2111c5c7baad2b2dc96d016ae362ad1e16dedfe4609079da2095be4bd22e0f",
+        "fr": "d0054da4fd350b97a62b37488b0c647ef7d38f6ff42326619c71e24599f16a20",
+        "hi": "bf5241001dcb2724e2c5caf99a39459ceb75f5fa3402a4c2c104f685aab8c8ee",
+        "id": "8da47686714d19f46790512c856bfa0e2ea7491adcb4214f61dff3ecf80b921a",
+        "ko": "15611b9f2919f53c6ffe3940d48d255919336925a506527ce30c4e0512c06b2f",
+        "pt": "122f1f3354f149455e58ca44e4ad8df9d603f14bf1e723026006a6982e186597",
+        "ru": "476521813f3aaf7a00b788f4d4623f787e17137913ffceaeaa151ce97e1617e7",
+        "zh-cn": "2ec250f0bbd711bdcbaa3b0c281614af9d490917b70c329f42e7d68e2dfe1d2b",
+        "zh-tw": "c28a363eefad56538eb20ed8b4a848d12b3b57ff3e33e4b716f34ed2427d6c4b"
+      },
+      "status": "targeted Sections 2 and 3 plus internal-route integrity only; all editions remain partial and are not marked fully reviewed",
+      "notChecked": [
+        "第1・4・7章の全主張と翻訳を逐文照合",
+        "第3章の全証明過程、仮定、図の完全な数学的検証",
+        "記事全体の全外部リンクと参考資料の完全照合",
+        "全13版の数式・Mermaid描画の目視"
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "editions": [
+        "ja",
+        "ar",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "hi",
+        "id",
+        "ko",
+        "pt",
+        "ru",
+        "zh-cn",
+        "zh-tw"
+      ],
+      "checkedScope": [
+        "第3章の全13版でグロタンディークの代数幾何学上の成果とアラケロフ幾何学の先行開発を区別し、ファルティングス自身がアラケロフ幾何学を創始したと誤読される表現を修正。",
+        "第4章を13版で照合し、アラケロフ幾何学の役割とファルティングスの高さを説明。原論文リンクをSpringerの出版社ページへ統一。",
+        "p進比較定理に関する1988年論文リンクを DOI の正規URLへ変更。"
+      ],
+      "findings": [
+        "第3章は既存の理論を「ファルティングスが新しく導入した」と読める書き方をしていた。",
+        "旧1983年資料URLは出版社ページへの直接リンクではなかったため、Springerの正式論文ページに置換した。"
+      ],
+      "sources": [
+        "https://link.springer.com/article/10.1007/BF01388432",
+        "https://doi.org/10.1090/S0894-0347-1988-0924705-1"
+      ],
+      "sourceSha256": "e33a6607dd2e3000670db940360a55fb6f57520fb5d9f0898099cefc8facb321",
+      "translationHashes": {
+        "ar": "f34fb0800ea13f2f3d8eead13eeb009045e6cfe96769f6ece99ebfd72c197a97",
+        "de": "419a80a55823419932f734d8bff0756581e689ac2c1b0aa9a808c4d2db69ec36",
+        "en": "86393da41b17263e811e155d3805bbf58aba782a33fab5b248e35070590c6427",
+        "es": "2f4da50dee95bea64155d9d1f5d588e380a9b8577370e35a029491af1f299bbc",
+        "fr": "40beb485f7c9113703bf3b9aa324a2539b7c7d87056c93976a7c73b19996f519",
+        "hi": "f824836f43a71d9d11b733c7cc28a6dca89220a59771e2e706ab0e7281392718",
+        "id": "a2d130ef9de8a6a422a9434fff22d57ce85e5a42c08b5d118dd4570c31460be9",
+        "ko": "8a06f4cc20fef9ec0711aad8d06739742af27911fe37a93faaa0dfaf1fecc390",
+        "pt": "b596a81fcb89aed62ded53a00d9e6416e006ca03e2915d67a2939d2b9151a108",
+        "ru": "379d72bcf4429c480c1631a119330d76aa8ed0cbe88b9dfeafc0f40fc4664924",
+        "zh-cn": "84e19790de1c4f2e5df5921200964ddb6ef4533318241268c03410c94b1b5819",
+        "zh-tw": "0d449732baff945fc1093a55472ee51e845c86a6ea73c0b4942bddd7cf6b21e3"
+      },
+      "status": "targeted Sections 3 and 4, with source-link normalization only; all editions remain partial and are not marked fully reviewed",
+      "notChecked": [
+        "第1・7章と結論の全主張・翻訳の照合",
+        "数式・図の数学的完全検証とブラウザ目視",
+        "すべてのリンクの稼働性、全翻訳のリンク網羅性"
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "editions": [
+        "ja",
+        "ar",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "hi",
+        "id",
+        "ko",
+        "pt",
+        "ru",
+        "zh-cn",
+        "zh-tw"
+      ],
+      "checkedScope": [
+        "全13版の第1節導入、第2節経歴、第3節モーデル予想と証明史、第4節アラケロフ幾何学と高さ、第5節p進比較定理、第6節職歴、第7節結論を対象に、主要な断定と用語を部分照合し、誇張・出典不明の逸話・曖昧な定理名を修正。全段落の逐文校閲ではない。",
+        "全13版でアベル賞公式発表・公式略歴およびFaltingsの原論文情報へのリンクを反映し、各版の意味・数式・節構成を部分比較。1983年テイト準同型定理と1988年p進比較定理の適用範囲を区別。",
+        "旧表紙に複数の誤った擬似文字ラベルがあることを確認。文字やラベルを含まない新しい数学テーマの表紙を作成し、全13版の参照先をeyecatch-v2.pngへ変更。旧画像eyecatch.jpgは保持。",
+        "今回の作業終了時点のソースと12翻訳の改訂版SHA-256をこの記録に固定。すべての版は未完了の部分校閲として扱う。"
+      ],
+      "findings": [
+        "導入・結論・経歴の記述に強い評価語や出典を確認できない逸話があり、公式資料で確認可能な情報へ置き換えた。",
+        "「Tate conjecture」の曖昧さ、FaltingsがArakelov幾何学を創始したと読める表現、比較定理の対象条件不足を修正済み。",
+        "既存アイキャッチに誤ったラベルが描かれていたため、ラベルのない差し替え画像を作成した。"
+      ],
+      "sources": [
+        "https://abelprize.no/article/2026/gerd-faltings-awarded-2026-abel-prize",
+        "https://abelprize.no/biography/2026-abel-prize-recipient-biography-gerd-faltings",
+        "https://link.springer.com/article/10.1007/BF01388432",
+        "https://doi.org/10.1090/S0894-0347-1988-0924705-1"
+      ],
+      "sourceSha256": "ddf5ea524f3424f6a26fb9c937a14aa45569a4ce8ee824a6338662c82cde11a6",
+      "translationHashes": {
+        "ar": "ff7b74650e55ad982556f02651dd5c3e75e28d99c6942182df3dea0aaad5e881",
+        "de": "c37a2a1442ad16dbf3a5d8e9fa83e4ca5dd5dbbb17e4018f64d5875099e5ea59",
+        "en": "4783fa93d6fde5eb497277c96dae13025a65a166a19308c3179ae864001043fe",
+        "es": "13f7e8cca2ecb4f17319715b87112eceb145d95ff81027bf43ff714bbaa2a0bb",
+        "fr": "f75b4134d2f36ee68adad61dd1506a4925a9f187d1abeada68e20a869fed681b",
+        "hi": "9cb7ca3153a830e1c9e2bea8e4157b67e0e1e2a5d1f8fcb8eb9c798242d46f33",
+        "id": "a5f42a259f0bdaa75c6f4582e09307090af956e4495a1facf36a46bb3e71e14e",
+        "ko": "ee8108e8aa92d1db7489cbc1971e4eff5992eb0cdc8b902034dd2e6f8d414729",
+        "pt": "969dc72efec126548f1a696056df7eb55c74b837eabca356fdb01fcaa9f74d7f",
+        "ru": "1cd298ec9660ef97818dcb082cbd3f9a2bc2f2431e3a97a9fa5dedf86490359a",
+        "zh-cn": "380c54f5692f501a213cfe188e76bfcb9c5ea939a4aafb089e8f536f004c452c",
+        "zh-tw": "9214ae002ecabee49ecafc27a87f8b0aa8ce0d904a2f9d831d97b038f5aed3b7"
+      },
+      "status": "partial targeted corrections and comparison only; all editions remain unreviewed as whole articles",
+      "notChecked": [
+        "全段落の日本語原文と12翻訳の逐文照合および自然な語調の母語話者校閲",
+        "全数式・定理の仮定と証明経路の独立した数学的検証",
+        "全図・コード・内部外部リンクの網羅的確認と全版でのブラウザ表示",
+        "サイト全体の最新ビルド、公開、公開後の全言語URL確認"
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "editions": [
+        "ja",
+        "ar",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "hi",
+        "id",
+        "ko",
+        "pt",
+        "ru",
+        "zh-cn",
+        "zh-tw"
+      ],
+      "checkedScope": [
+        "全13版の表題・概要・第1節導入を中立的な表現に修正。第3節をモーデル予想の正確な主張に合わせ、節見出しと導入を改めた。",
+        "全13版の1983年論文の説明と図を照合・修正。テイト準同型定理とアーベル多様体の有限性結果を並列に示し、シャファレヴィッチ有限性からパルシンの還元を経てモーデル予想へ至る経路と分離した。",
+        "新しい図と説明を全13版に反映。新表紙画像参照を確認。ソースおよび翻訳の現行SHA-256を下記に固定。",
+        "Hugo記事スライスで13版を生成。Playwrightで13版のHTTP 200、本文見出し7個、描画済みMermaid図1個、表紙画像、KaTeX要素8個を確認。英語版の全ページを目視確認。"
+      ],
+      "findings": [
+        "旧図と本文はテイト準同型定理がシャファレヴィッチ有限性を直接導くように読めたため、1983年論文の複数結果とパルシン還元の関係を分離した。",
+        "旧見出し・概要には過度に宣伝的な語句があり、事実を直接述べる文面へ修正した。"
+      ],
+      "sources": [
+        "https://pazuki.perso.math.cnrs.fr/index_fichiers/Faltings83b.pdf",
+        "https://link.springer.com/article/10.1007/BF01388432",
+        "https://abelprize.no/biography/2026-abel-prize-recipient-biography-gerd-faltings"
+      ],
+      "sourceSha256": "2c384f6383d7ecce2ae50c1e6b56c246ae7c8f3a0c49b4767cad2bb350e7955a",
+      "translationHashes": {
+        "ar": "47cea60fd029a4b68569957e8f6050ab0eab06f526221d23e22b903a512e7885",
+        "de": "4f8d36f0da6a52feaf9b3d1064cc3b53d9f47c682c65ae27dcfbe2fbc58a41c9",
+        "en": "c213266618f58b398eefba9087842be970f8c3fa333d1256e80351f172ffd84b",
+        "es": "38ff7bbdc8e4827619b3a19a656a5d514a4841caef0e7e7520c74a3256da7cec",
+        "fr": "da7a42ffc7aaa893740a5078c742ef9499064afe4c3e8456e52798c2c3a6bb96",
+        "hi": "e3e25a4bd3cd3bfe8d09818b4ea1374a6c9d3b3781841e3b66ec33f7da0ac130",
+        "id": "fe463ca719503ce96f2ab47ee967f388745927da4c08b5bf1a9556bea5b80c7d",
+        "ko": "28300a4d1989ddf04acd939f9eff77bfab5793d080f37bd8d8ac3068f326ec94",
+        "pt": "c6dc417d700eac1b44e5d7c486179150507b349085dc3b65bb6bb1ba3810d921",
+        "ru": "d3ac95b2bad4cc5189e01b17a64cbfdabf71fcc403ffa2734b1e7a16dc8850ee",
+        "zh-cn": "cce09de022e3053518c4e059b96c7dfd5dc4f8bb99e776523e35988852e21a73",
+        "zh-tw": "aeedd6ac2914517b09eac5ea579a0a39438fc6264a56ace04e6e1dc845605f82"
+      },
+      "status": "partial content revision and rendered structural check only; every edition remains unreviewed as a whole",
+      "notChecked": [
+        "全段落の逐文比較と各言語の母語話者校閲",
+        "全数式・証明仮定の独立数学検証、コード全件",
+        "全リンクの到達性・翻訳対応の網羅的検証",
+        "英語以外の全ページの視覚的確認、サイト全体の最新ビルドと公開後検査"
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "reviewer": "Codex (AI)",
+      "editions": [
+        "ja",
+        "ar",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "hi",
+        "id",
+        "ko",
+        "pt",
+        "ru",
+        "zh-cn",
+        "zh-tw"
+      ],
+      "checkedScope": [
+        "全13版の第4・5節を日本語原文と部分照合。Arakelov幾何学・Faltings heightの説明、1983年原論文リンク、p進比較定理の対象条件・表示式・B_dR・Galois作用・1988年論文リンクを確認。",
+        "日本語第4節見出しに記事自身への不要なリンクがあったため、見出しからリンクを除去。第4・5節に同じ記事への他リンクはないことを確認。",
+        "全13版の該当節で照合先論文リンクを確認。全節の逐文照合、各版の他節リンク・コード・図・全数式の独立検証は未完了。",
+        "Hugo全体生成を試行したが、メモリ使用量が4.9GBを超えたため中断。今回の部分出力は13版の完了・構造検査の根拠に使わない。以前のHugo記事スライス成功記録と区別し、サイト全体ビルドは未完了とする。",
+        "隔離したcontentDirでHugo記事スライスを生成（Hugo 0.139.0、888ms）。13言語のFaltings HTMLを確認し、各ページに計10個のH2要素、1988年論文DOIを含み、置換文字とH2内自己リンクがないことを確認。これは本文全体の校閲や全サイトビルドではない。"
+      ],
+      "findings": [
+        "日本語版第4節見出しの「ファルティングス」が同一記事への自己リンクになっていた。本文情報への参照価値がなく削除。",
+        "第4・5節の比較定理の条件・式・参照先は対象版間で概ね揃っていた。これは該当節の部分確認であり、全記事の校閲完了を意味しない."
+      ],
+      "sources": [
+        "https://link.springer.com/article/10.1007/BF01388432",
+        "https://doi.org/10.1090/S0894-0347-1988-0924705-1",
+        "https://public.websites.umich.edu/~bhattb/almost_purity_2011/Faltings_-_p-adic-Hodge-theory.pdf"
+      ],
+      "sourceSha256": "1e45b40d8fbe4f0dd26307094edd255d0ae12e23064c971a02553630dcd6bb66",
+      "translationHashes": {
+        "ar": "47cea60fd029a4b68569957e8f6050ab0eab06f526221d23e22b903a512e7885",
+        "de": "4f8d36f0da6a52feaf9b3d1064cc3b53d9f47c682c65ae27dcfbe2fbc58a41c9",
+        "en": "c213266618f58b398eefba9087842be970f8c3fa333d1256e80351f172ffd84b",
+        "es": "38ff7bbdc8e4827619b3a19a656a5d514a4841caef0e7e7520c74a3256da7cec",
+        "fr": "da7a42ffc7aaa893740a5078c742ef9499064afe4c3e8456e52798c2c3a6bb96",
+        "hi": "e3e25a4bd3cd3bfe8d09818b4ea1374a6c9d3b3781841e3b66ec33f7da0ac130",
+        "id": "fe463ca719503ce96f2ab47ee967f388745927da4c08b5bf1a9556bea5b80c7d",
+        "ko": "28300a4d1989ddf04acd939f9eff77bfab5793d080f37bd8d8ac3068f326ec94",
+        "pt": "c6dc417d700eac1b44e5d7c486179150507b349085dc3b65bb6bb1ba3810d921",
+        "ru": "d3ac95b2bad4cc5189e01b17a64cbfdabf71fcc403ffa2734b1e7a16dc8850ee",
+        "zh-cn": "cce09de022e3053518c4e059b96c7dfd5dc4f8bb99e776523e35988852e21a73",
+        "zh-tw": "aeedd6ac2914517b09eac5ea579a0a39438fc6264a56ace04e6e1dc845605f82"
+      },
+      "status": "partial targeted comparison and correction; article pages inspected in incomplete full-site output; all editions remain unreviewed as whole articles",
+      "notChecked": [
+        "第1〜7節全段落の逐文照合",
+        "全数式・証明仮定の独立数学検証、コード・図の網羅監査",
+        "13版の全リンク到達性と翻訳対応の一件ずつの確認",
+        "母語話者校閲、残り12版の全画面確認、全サイトビルド・公開・公開後確認"
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "reviewer": "Codex (AI)",
+      "editions": [
+        "ja",
+        "ar",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "hi",
+        "id",
+        "ko",
+        "pt",
+        "ru",
+        "zh-cn",
+        "zh-tw"
+      ],
+      "checkedScope": [
+        "日本語原文と12翻訳および記事スライスの生成HTMLを照合し、本文中の全4種類の外部URL（アーベル賞公式発表、公式略歴、1983年Springer論文、1988年DOI）を全13版で棚卸し。各版で同じ4 URLを本文内に確認。",
+        "公式アーベル賞発表、公式略歴、Springer原論文ページを開いてタイトル・著者・記事内容との対応を確認。1988年論文DOIはWeb取得ツールで開けず、PowerShell HEADも環境から403となった。検索索引には当該DOI・論文情報が掲載されているが、この環境では到達性を確定できない。",
+        "リンク先の網羅棚卸しは完了したが、全リンクの到達性検査は未完了。内部リンク表現・全節の意味校閲・母語話者確認・公開後確認も未完了。"
+      ],
+      "findings": [
+        "全13版で4種の外部リンク先は一致している。",
+        "1988年論文DOIの到達性はこの環境で未確定（Web取得不可、HEAD 403）。"
+      ],
+      "sources": [
+        "https://abelprize.no/article/2026/gerd-faltings-awarded-2026-abel-prize",
+        "https://abelprize.no/biography/2026-abel-prize-recipient-biography-gerd-faltings",
+        "https://link.springer.com/article/10.1007/BF01388432",
+        "https://doi.org/10.1090/S0894-0347-1988-0924705-1"
+      ],
+      "sourceSha256": "1e45b40d8fbe4f0dd26307094edd255d0ae12e23064c971a02553630dcd6bb66",
+      "translationHashes": {
+        "ar": "47cea60fd029a4b68569957e8f6050ab0eab06f526221d23e22b903a512e7885",
+        "de": "4f8d36f0da6a52feaf9b3d1064cc3b53d9f47c682c65ae27dcfbe2fbc58a41c9",
+        "en": "c213266618f58b398eefba9087842be970f8c3fa333d1256e80351f172ffd84b",
+        "es": "38ff7bbdc8e4827619b3a19a656a5d514a4841caef0e7e7520c74a3256da7cec",
+        "fr": "da7a42ffc7aaa893740a5078c742ef9499064afe4c3e8456e52798c2c3a6bb96",
+        "hi": "e3e25a4bd3cd3bfe8d09818b4ea1374a6c9d3b3781841e3b66ec33f7da0ac130",
+        "id": "fe463ca719503ce96f2ab47ee967f388745927da4c08b5bf1a9556bea5b80c7d",
+        "ko": "28300a4d1989ddf04acd939f9eff77bfab5793d080f37bd8d8ac3068f326ec94",
+        "pt": "c6dc417d700eac1b44e5d7c486179150507b349085dc3b65bb6bb1ba3810d921",
+        "ru": "d3ac95b2bad4cc5189e01b17a64cbfdabf71fcc403ffa2734b1e7a16dc8850ee",
+        "zh-cn": "cce09de022e3053518c4e059b96c7dfd5dc4f8bb99e776523e35988852e21a73",
+        "zh-tw": "aeedd6ac2914517b09eac5ea579a0a39438fc6264a56ace04e6e1dc845605f82"
+      },
+      "status": "partial link inventory and source correspondence check; reachability of the 1988 DOI remains unresolved; all editions remain unreviewed as whole articles",
+      "notChecked": [
+        "記事本文全段落の逐文照合および各言語の母語話者校閲",
+        "全数式・証明・コード・図の独立検証",
+        "1988年DOIリンクの到達性、全サイト内部リンクの実リンク解決と翻訳対応",
+        "サイト全体の成功ビルド、公開、公開後検査"
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "reviewer": "Codex (AI)",
+      "editions": [
+        "ja",
+        "ar",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "hi",
+        "id",
+        "ko",
+        "pt",
+        "ru",
+        "zh-cn",
+        "zh-tw"
+      ],
+      "checkedScope": [
+        "第1節の見出しと全文を日本語原文・12翻訳で逐文照合。導入の主張（分野、1983年のモーデル予想証明、ファルティングスの定理という名称、本記事の対象範囲）が揃うことを確認。",
+        "ヒンディー語版だけ記事の対象を「彼の人生」と広く表現していたため、「彼の経歴」に修正。",
+        "第1節だけの確認で、記事全体または各版全体の校閲完了を意味しない。",
+        "修正後のHugo 0.139.0記事スライス（隔離contentDir、1,586ms）で13版を再生成。13ページすべてで本文H2が7個、置換文字なし、H2内自己リンクなしを確認。Hindi生成HTMLに修正した「करियर」が出力された。全サイトビルドではない。"
+      ],
+      "findings": [
+        "Hindi第1節は「career」を「life」と表現し記事の対象範囲を広げていたため、「career」に相当する語へ修正。"
+      ],
+      "sources": [
+        "https://abelprize.no/biography/2026-abel-prize-recipient-biography-gerd-faltings"
+      ],
+      "sourceSha256": "1e45b40d8fbe4f0dd26307094edd255d0ae12e23064c971a02553630dcd6bb66",
+      "translationHashes": {
+        "ar": "47cea60fd029a4b68569957e8f6050ab0eab06f526221d23e22b903a512e7885",
+        "de": "4f8d36f0da6a52feaf9b3d1064cc3b53d9f47c682c65ae27dcfbe2fbc58a41c9",
+        "en": "c213266618f58b398eefba9087842be970f8c3fa333d1256e80351f172ffd84b",
+        "es": "38ff7bbdc8e4827619b3a19a656a5d514a4841caef0e7e7520c74a3256da7cec",
+        "fr": "da7a42ffc7aaa893740a5078c742ef9499064afe4c3e8456e52798c2c3a6bb96",
+        "hi": "68b5f7cd0f4e1e536ce14cded3d248c19797b47bcf4d805357d12be81d8a1470",
+        "id": "fe463ca719503ce96f2ab47ee967f388745927da4c08b5bf1a9556bea5b80c7d",
+        "ko": "28300a4d1989ddf04acd939f9eff77bfab5793d080f37bd8d8ac3068f326ec94",
+        "pt": "c6dc417d700eac1b44e5d7c486179150507b349085dc3b65bb6bb1ba3810d921",
+        "ru": "d3ac95b2bad4cc5189e01b17a64cbfdabf71fcc403ffa2734b1e7a16dc8850ee",
+        "zh-cn": "cce09de022e3053518c4e059b96c7dfd5dc4f8bb99e776523e35988852e21a73",
+        "zh-tw": "aeedd6ac2914517b09eac5ea579a0a39438fc6264a56ace04e6e1dc845605f82"
+      },
+      "status": "Section 1 sentence-level comparison across 13 editions; one scope mismatch corrected; all editions remain unreviewed as whole articles",
+      "notChecked": [
+        "第2〜7節の全段落逐文照合",
+        "全定理・証明・数式・図・コードの独立検証",
+        "全言語の母語話者校閲と視覚確認",
+        "未解決のDOI到達性、全サイトビルド・公開・公開後確認"
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "reviewer": "Codex (AI)",
+      "editions": [
+        "ja",
+        "ar",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "hi",
+        "id",
+        "ko",
+        "pt",
+        "ru",
+        "zh-cn",
+        "zh-tw"
+      ],
+      "checkedScope": [
+        "第2節を日本語原文と12翻訳で逐文照合。出生地・出生年、1972年ミュンスター入学、兵役による中断、1978年の可換環論博士号と指導教員、ハーバードでの1年、1981年Habilitation、1982年ヴッパータール正教授という項目と順序を確認。",
+        "公式アーベル賞略歴と主要な経歴事実を照合。今回の第2節については、意味を変える追加修正は確認されなかった。母語話者による自然さの校閲ではない。"
+      ],
+      "findings": [
+        "第2節の12翻訳は原文の経歴の主要事実と時系列に沿っている。今回新たな内容修正なし。"
+      ],
+      "sources": [
+        "https://abelprize.no/biography/2026-abel-prize-recipient-biography-gerd-faltings"
+      ],
+      "sourceSha256": "1e45b40d8fbe4f0dd26307094edd255d0ae12e23064c971a02553630dcd6bb66",
+      "translationHashes": {
+        "ar": "47cea60fd029a4b68569957e8f6050ab0eab06f526221d23e22b903a512e7885",
+        "de": "4f8d36f0da6a52feaf9b3d1064cc3b53d9f47c682c65ae27dcfbe2fbc58a41c9",
+        "en": "c213266618f58b398eefba9087842be970f8c3fa333d1256e80351f172ffd84b",
+        "es": "38ff7bbdc8e4827619b3a19a656a5d514a4841caef0e7e7520c74a3256da7cec",
+        "fr": "da7a42ffc7aaa893740a5078c742ef9499064afe4c3e8456e52798c2c3a6bb96",
+        "hi": "68b5f7cd0f4e1e536ce14cded3d248c19797b47bcf4d805357d12be81d8a1470",
+        "id": "fe463ca719503ce96f2ab47ee967f388745927da4c08b5bf1a9556bea5b80c7d",
+        "ko": "28300a4d1989ddf04acd939f9eff77bfab5793d080f37bd8d8ac3068f326ec94",
+        "pt": "c6dc417d700eac1b44e5d7c486179150507b349085dc3b65bb6bb1ba3810d921",
+        "ru": "d3ac95b2bad4cc5189e01b17a64cbfdabf71fcc403ffa2734b1e7a16dc8850ee",
+        "zh-cn": "cce09de022e3053518c4e059b96c7dfd5dc4f8bb99e776523e35988852e21a73",
+        "zh-tw": "aeedd6ac2914517b09eac5ea579a0a39438fc6264a56ace04e6e1dc845605f82"
+      },
+      "status": "Section 2 sentence-level content comparison across 13 editions; no new content correction; editions remain unreviewed as whole articles",
+      "notChecked": [
+        "第3〜7節の逐文校閲",
+        "母語話者による文体確認",
+        "全数式・図・コードの独立検証",
+        "1988年DOI到達性とサイト全体のビルド・公開後検査"
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "reviewer": "Codex (AI)",
+      "editions": [
+        "ja",
+        "ar",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "hi",
+        "id",
+        "ko",
+        "pt",
+        "ru",
+        "zh-cn",
+        "zh-tw"
+      ],
+      "checkedScope": [
+        "第6節を全13版で逐文照合。1985年プリンストン着任、1994年のドイツ帰国とボンMPI加入、1995年所長就任、2023年の名誉所長移行、その後の算術幾何学研究継続を比較。",
+        "アーベル賞公式略歴と年次・職歴の対応を確認。今回、第6節に意味を変える追加修正は確認されなかった。"
+      ],
+      "findings": [
+        "13版で職歴の順序と事実関係が一致。新たな内容修正なし。"
+      ],
+      "sources": [
+        "https://abelprize.no/biography/2026-abel-prize-recipient-biography-gerd-faltings"
+      ],
+      "sourceSha256": "1e45b40d8fbe4f0dd26307094edd255d0ae12e23064c971a02553630dcd6bb66",
+      "translationHashes": {
+        "ar": "47cea60fd029a4b68569957e8f6050ab0eab06f526221d23e22b903a512e7885",
+        "de": "4f8d36f0da6a52feaf9b3d1064cc3b53d9f47c682c65ae27dcfbe2fbc58a41c9",
+        "en": "c213266618f58b398eefba9087842be970f8c3fa333d1256e80351f172ffd84b",
+        "es": "38ff7bbdc8e4827619b3a19a656a5d514a4841caef0e7e7520c74a3256da7cec",
+        "fr": "da7a42ffc7aaa893740a5078c742ef9499064afe4c3e8456e52798c2c3a6bb96",
+        "hi": "68b5f7cd0f4e1e536ce14cded3d248c19797b47bcf4d805357d12be81d8a1470",
+        "id": "fe463ca719503ce96f2ab47ee967f388745927da4c08b5bf1a9556bea5b80c7d",
+        "ko": "28300a4d1989ddf04acd939f9eff77bfab5793d080f37bd8d8ac3068f326ec94",
+        "pt": "c6dc417d700eac1b44e5d7c486179150507b349085dc3b65bb6bb1ba3810d921",
+        "ru": "d3ac95b2bad4cc5189e01b17a64cbfdabf71fcc403ffa2734b1e7a16dc8850ee",
+        "zh-cn": "cce09de022e3053518c4e059b96c7dfd5dc4f8bb99e776523e35988852e21a73",
+        "zh-tw": "aeedd6ac2914517b09eac5ea579a0a39438fc6264a56ace04e6e1dc845605f82"
+      },
+      "status": "Section 6 sentence-level comparison across 13 editions; no new correction; all editions remain unreviewed as whole articles",
+      "notChecked": [
+        "第3〜5節および第7節の逐文校閲",
+        "母語話者による語調確認",
+        "1988年論文DOI到達性、全サイトビルド・公開後確認"
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "reviewer": "Codex (AI)",
+      "editions": [
+        "ja",
+        "ar",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "hi",
+        "id",
+        "ko",
+        "pt",
+        "ru",
+        "zh-cn",
+        "zh-tw"
+      ],
+      "checkedScope": [
+        "第7節の結論文を全13版で逐文照合。モーデル予想の証明、算術幾何学・p進ホッジ理論への貢献、1983年の結果（ファルティングスの定理）、2026年アーベル賞の受賞理由の要旨を比較。",
+        "受賞理由の表現を公式発表と照合。今回、第7節に意味を変える追加修正は確認されなかった。"
+      ],
+      "findings": [
+        "全13版で結論の主旨と受賞理由が一致。新たな内容修正なし。"
+      ],
+      "sources": [
+        "https://abelprize.no/article/2026/gerd-faltings-awarded-2026-abel-prize"
+      ],
+      "sourceSha256": "1e45b40d8fbe4f0dd26307094edd255d0ae12e23064c971a02553630dcd6bb66",
+      "translationHashes": {
+        "ar": "47cea60fd029a4b68569957e8f6050ab0eab06f526221d23e22b903a512e7885",
+        "de": "4f8d36f0da6a52feaf9b3d1064cc3b53d9f47c682c65ae27dcfbe2fbc58a41c9",
+        "en": "c213266618f58b398eefba9087842be970f8c3fa333d1256e80351f172ffd84b",
+        "es": "38ff7bbdc8e4827619b3a19a656a5d514a4841caef0e7e7520c74a3256da7cec",
+        "fr": "da7a42ffc7aaa893740a5078c742ef9499064afe4c3e8456e52798c2c3a6bb96",
+        "hi": "68b5f7cd0f4e1e536ce14cded3d248c19797b47bcf4d805357d12be81d8a1470",
+        "id": "fe463ca719503ce96f2ab47ee967f388745927da4c08b5bf1a9556bea5b80c7d",
+        "ko": "28300a4d1989ddf04acd939f9eff77bfab5793d080f37bd8d8ac3068f326ec94",
+        "pt": "c6dc417d700eac1b44e5d7c486179150507b349085dc3b65bb6bb1ba3810d921",
+        "ru": "d3ac95b2bad4cc5189e01b17a64cbfdabf71fcc403ffa2734b1e7a16dc8850ee",
+        "zh-cn": "cce09de022e3053518c4e059b96c7dfd5dc4f8bb99e776523e35988852e21a73",
+        "zh-tw": "aeedd6ac2914517b09eac5ea579a0a39438fc6264a56ace04e6e1dc845605f82"
+      },
+      "status": "Section 7 conclusion comparison across 13 editions; no new correction; all editions remain unreviewed as whole articles",
+      "notChecked": [
+        "第3〜5節の逐文校閲",
+        "母語話者による語調確認",
+        "1988年論文DOI到達性、全サイトビルド・公開後確認"
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "reviewer": "Codex (AI)",
+      "editions": [
+        "ja",
+        "ar",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "hi",
+        "id",
+        "ko",
+        "pt",
+        "ru",
+        "zh-cn",
+        "zh-tw"
+      ],
+      "checkedScope": [
+        "第3節のMordell名称・段落中のTate homomorphism theorem表記・Mermaid図ラベルを全13版で比較。12翻訳の図ラベルを各版の本文にある正式な「Tate homomorphism theorem」に相当する語へ揃えた。",
+        "韓国語版では Mordell の表記が見出し・本文・図で「모델 추측」になっていたため、「모르델 추측」に修正。",
+        "第3節全体の逐文校閲、証明経路・数式の独立検証ではない。",
+        "修正後のHugo 0.139.0記事スライス（隔離contentDir、1,441ms）で13版を再生成。全ページで本文H2が7個、12翻訳のMermaidソース内に修正した定理名が出力、DOIあり、置換文字なし、H2内自己リンクなしを確認。Mermaidのクライアント側SVG描画は今回検査していない。全サイトビルドではない。"
+      ],
+      "findings": [
+        "韓国語版でMordellが「모델」と誤記されていた。",
+        "図のTate theoremラベルが12翻訳で本文のTate homomorphism theoremより曖昧だった。全12図ラベルを各版の本文用語に合わせた。"
+      ],
+      "sources": [
+        "https://link.springer.com/article/10.1007/BF01388432",
+        "https://abelprize.no/article/2026/gerd-faltings-awarded-2026-abel-prize"
+      ],
+      "sourceSha256": "1e45b40d8fbe4f0dd26307094edd255d0ae12e23064c971a02553630dcd6bb66",
+      "translationHashes": {
+        "ar": "0b43ee5a177244c99aa81fd3a8782ad7aa3024b1ea40ad4ce4a73964306f3e4d",
+        "de": "217654c0a8b83b04f6b2e9eca81e2aae61a313f0b38fb02b9517cbed4ae26600",
+        "en": "9d727e13fa1a87895162016108c69086c5525541945321b68886c7e4b8c70086",
+        "es": "3cfc2f18d26bcf497f61645ffd7908eaf03d17e4bed2bd6687b1e75bed586b9d",
+        "fr": "630fb1b8a09566c644e96e4945b677053b03828e851b008c9ff5e39ba9b1237d",
+        "hi": "22b2e886c35461fd90d8d7435772c9e6533e5198a0dca92c3436f6eb368f51f2",
+        "id": "34b4773c8a6f0cb4c7ed8473a4d30a2d2a84b3794ed77f45c41a50e5cb8edb33",
+        "ko": "72e4d89bd01c9007150e97f051af263f663c96fdfc041568db1a301dfad8bbe6",
+        "pt": "2650c53e3c3377fc638f8966d0597a620799004aeb85fe6cac697127369c357b",
+        "ru": "eb580794692c26ad65a441fe246eae5d96431af0a71370069f164cc76c2d2a30",
+        "zh-cn": "d591855f7ca44a172b606066dd60d0fb7a1f10c47047410ee6c3a62a9c9dc6f5",
+        "zh-tw": "91bf18e37dd95c928d30d1bb3ac50293854d867beba2e7edd14d74a3d0b17eba"
+      },
+      "status": "Section 3 terminology and diagram targeted correction across all 13 editions; proof narrative and all equations not fully reviewed; editions remain unreviewed as whole articles",
+      "notChecked": [
+        "第3節の全段落逐文照合と証明の独立数学検証",
+        "第3節の式・数式記号の独立検証および図の意味関係全体の検証",
+        "母語話者校閲・サイト全体ビルド・公開後検査"
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "reviewer": "Codex (AI)",
+      "editions": [
+        "ja",
+        "ar",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "hi",
+        "id",
+        "ko",
+        "pt",
+        "ru",
+        "zh-cn",
+        "zh-tw"
+      ],
+      "checkedScope": [
+        "第3節の図直後に図の説明と重なる1983年論文・テイト準同型定理・シャファレヴィッチ有限性・パルシン還元の段落が繰り返されていたため、重複段落を全13版から削除。図前の説明、図、数式、後続本文は保持。",
+        "第3節の論証全体や証明の独立数学検証ではない。",
+        "第3節の重複段落削除・用語修正後、隔離contentDirでHugo 0.139.0（1,447ms）を実行し13版を生成。全版で本文見出し7個、式 |C(K)| < ∞ と g(C) ≥ 2 のソース記号、翻訳図ラベル、1988年DOIが出力され、置換文字と見出し自己リンクがないことを確認。これは記事スライスであり、全サイトビルドではない。"
+      ],
+      "findings": [
+        "図の直後の段落が図前の説明を繰り返していたため、全13版から削除し、節の重複を解消した。"
+      ],
+      "sources": [
+        "https://link.springer.com/article/10.1007/BF01388432"
+      ],
+      "sourceSha256": "b0d0743310ac6e86040d65be61313fcdafb2d64c7ade5f656e9162fdf3d1e891",
+      "translationHashes": {
+        "ar": "62719b8ceadd0e42095cb47c20ef00b5eb477c41b4714fdfc3668a65473069df",
+        "de": "79544808a06d49bc4f12005a18e9d1c12381643600f62f298f0b29e10f670862",
+        "en": "9459af1cdf8afad324bd470f557af51bd5882cb10c6ff3ff3d4b4c251fe21425",
+        "es": "6edce102fd42b16170aefa74c6abe2862e94c4c56f7db8be9906a13dd200d3ce",
+        "fr": "bd23eb954060dfdc9c63018dd4b0b9a026d6af788a8beae29e151c65c69b9420",
+        "hi": "65e5f705efbd551717cc13c3ae79744491395a43973f5e10eb871c5a921b3428",
+        "id": "dc59147cf3224a3aeea897bab2a16af5574827f88e71ceb356907f474b375055",
+        "ko": "1a6e823aa81b1a4c57da84fba6cf7269ff741ecb097dce67b1172d4b3e78588e",
+        "pt": "d1e9ec6ebc76ecefe9685e144ae495c9bb6555b84adedb875257872fd5abdbbf",
+        "ru": "722da2b6a8feb25bd5bea0bd91ef1cb16c098cd3ff854e256a4e0fc63d0b8243",
+        "zh-cn": "7ef1bce68199bff3b42e97336a2a69d435a2c5d40e30fdbf9e65e7892a0d97ee",
+        "zh-tw": "5a1d5cf00587b5207d42b1f429f26ff1ed88ee1c06d6d8405dd44a7fb9ed1907"
+      },
+      "status": "Section 3 repetition removed in all 13 editions; the theorem narrative, diagram relationships, and equations are not fully audited; editions remain unreviewed as whole articles",
+      "notChecked": [
+        "第3節の逐文照合全体および証明経路・数式の独立検証",
+        "第4〜5節全段落の逐文照合",
+        "母語話者校閲、1988年DOI到達性、全サイトビルド・公開後検査"
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "reviewer": "Codex (AI)",
+      "editions": [
+        "ja",
+        "ar",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "hi",
+        "id",
+        "ko",
+        "pt",
+        "ru",
+        "zh-cn",
+        "zh-tw"
+      ],
+      "checkedScope": [
+        "第4・5節を全13版で全文照合。Arakelov幾何学の由来と役割、Faltings height、Fontaineらの先行研究、p進比較定理の仮定（有限拡大K/Qp上のsmooth proper X）、エタール／ド・ラーム・コホモロジー、BdR係数の比較同型、ガロア作用、後続研究の説明を確認。",
+        "13版の比較同型数式は同じ記号・項・向きで、句読点を除いて一致。比較定理に示された仮定は各翻訳にも記述されている。",
+        "アラビア語版でcohomologyを「تماسك」としていた誤訳を「الكوهومولوجيا」に修正。almost mathematicsを「数学的近似」と読める「الرياضيات التقريبية」から、原語の技法名「almost mathematics」に修正。",
+        "この比較は翻訳・主張・数式の照合であり、1988年論文の全証明を独立検証したものではない。母語話者の校閲も未実施。",
+        "アラビア語用語修正後にHugo 0.139.0の隔離記事スライスを1,512msで再生成。13言語ページすべてで本文H2が7個、Springer 1983リンクと1988年DOIを含み、置換文字・見出し内自己リンクがないことを確認。アラビア語生成HTMLに修正後のコホモロジー用語と「almost mathematics」が含まれ、旧「数学的近似」表記はないことを確認。"
+      ],
+      "findings": [
+        "アラビア語第5節でcohomologyが「整合性／cohesion」に当たる語になっていた。コホモロジーを指す既存の本文用語へ修正。",
+        "アラビア語のalmost mathematicsが「近似数学」と読める表記だったため、誤解を避けて技法の原語を保持。"
+      ],
+      "sources": [
+        "https://link.springer.com/article/10.1007/BF01388432",
+        "https://doi.org/10.1090/S0894-0347-1988-0924705-1",
+        "https://www.ams.org/journals/bull/1994-31-01/S0273-0979-1994-00512-9/S0273-0979-1994-00512-9.pdf#page=23"
+      ],
+      "sourceSha256": "b0d0743310ac6e86040d65be61313fcdafb2d64c7ade5f656e9162fdf3d1e891",
+      "translationHashes": {
+        "ar": "6d4942cb7a28d8618a4734cdeb4afe716784edf82f26bcf74c5248971ce110ee",
+        "de": "79544808a06d49bc4f12005a18e9d1c12381643600f62f298f0b29e10f670862",
+        "en": "9459af1cdf8afad324bd470f557af51bd5882cb10c6ff3ff3d4b4c251fe21425",
+        "es": "6edce102fd42b16170aefa74c6abe2862e94c4c56f7db8be9906a13dd200d3ce",
+        "fr": "bd23eb954060dfdc9c63018dd4b0b9a026d6af788a8beae29e151c65c69b9420",
+        "hi": "65e5f705efbd551717cc13c3ae79744491395a43973f5e10eb871c5a921b3428",
+        "id": "dc59147cf3224a3aeea897bab2a16af5574827f88e71ceb356907f474b375055",
+        "ko": "1a6e823aa81b1a4c57da84fba6cf7269ff741ecb097dce67b1172d4b3e78588e",
+        "pt": "d1e9ec6ebc76ecefe9685e144ae495c9bb6555b84adedb875257872fd5abdbbf",
+        "ru": "722da2b6a8feb25bd5bea0bd91ef1cb16c098cd3ff854e256a4e0fc63d0b8243",
+        "zh-cn": "7ef1bce68199bff3b42e97336a2a69d435a2c5d40e30fdbf9e65e7892a0d97ee",
+        "zh-tw": "5a1d5cf00587b5207d42b1f429f26ff1ed88ee1c06d6d8405dd44a7fb9ed1907"
+      },
+      "status": "Sections 4–5 sentence-level comparison across all 13 editions; two Arabic terminology errors corrected; theorem proof and DOI reachability remain unverified; no whole-edition review status granted",
+      "notChecked": [
+        "1988年比較定理の証明全体の独立数学検証",
+        "1988年論文DOIの到達性（この環境で403）、他の全リンク到達性",
+        "母語話者によるアラビア語・他言語の自然さ校閲",
+        "サイト全体ビルド・公開・公開後の全URL検査"
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "reviewer": "Codex (AI)",
+      "editions": [
+        "ja",
+        "ar",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "hi",
+        "id",
+        "ko",
+        "pt",
+        "ru",
+        "zh-cn",
+        "zh-tw"
+      ],
+      "checkedScope": [
+        "Faltingsの1983年原論文を確認。第3節の証明経路を、アーベル多様体に対するShafarevich有限性 → Torelliによる曲線の有限性 → Parshin還元 → Mordell予想、という中間段階が分かる図へ全13版で更新。テイト準同型定理とArakelov幾何の関係を示す枝は保持。",
+        "論文本文のShafarevich予想定理、Torelliによる曲線の有限性、Mordell定理の証明節と照合。",
+        "証明の独立再現や全論文の精査ではなく、記事内の概略図の論理段階を原典と照合。"
+      ],
+      "findings": [
+        "旧図は有限性結果からShafarevich有限性、Parshin還元へと進むことを示していたが、アーベル多様体の有限性から曲線の有限性を得るTorelli段階が省略されていた。全13図を明示的な経路に更新。"
+      ],
+      "sources": [
+        "https://math.uchicago.edu/~drinfeld/Deligne%27s_conjecture_Manin_conf/Faltings_argument/Faltings.pdf",
+        "https://link.springer.com/article/10.1007/BF01388432"
+      ],
+      "sourceSha256": "c01399243d31ea15db5673a90bfef2f238f729ec1fb8120b64d2e9462ac8d5fb",
+      "translationHashes": {
+        "ar": "8d73d612f2401ae3dd92dbfc34ca0870e17e1a30b76027a9d70230ca41efadda",
+        "de": "045858d8c4e3060d0dbac4341a52bf5236db9c970615f8c4b98ad1550d0d2f3d",
+        "en": "6fe6c0a5bb29cd39231533bc646082b5446f573c60b5c974e8755fda9447ad39",
+        "es": "022405773d28607078aa63ba776f07bafd6cc063b6b91920c17a20567c35673e",
+        "fr": "d4da46bbecf97e544a2a72a6a8be2e2cb9b9110728ddec4af1d5fd3e4f601648",
+        "hi": "a9add9f08c4a72cc318b4c791ab2a48d120dbe6515bdc5e5a8fcfce3fd1c1c38",
+        "id": "a83585245f64f179b879d3db3f2813b0b2f4165dd739f5501925f53578e833ee",
+        "ko": "4375a8bc4e705f288a449715a2830e3405d63659547509ae7870bb491cf764db",
+        "pt": "2a86b56f0771cf5c34dc0f2a10ebf6c40a09b7200ff5e29a0b88a5ef1a083bbc",
+        "ru": "3fce367bf16bc2ec67f1758e277471ce6925c43c9a8ebc82b4cc36df5985b96a",
+        "zh-cn": "5049ce5b2b848ba06d9fc7244a55037fff5c0a3b8b9d385cc0017eebc97e9e6b",
+        "zh-tw": "ce71ef1d5045176c36bd4f0c745b9b92974bf1a2fc489fdc3f3ed33705ade3e9"
+      },
+      "status": "Section 3 proof-path diagram clarified across all 13 editions using the original paper; full proof and article review remain incomplete",
+      "notChecked": [
+        "Faltings proof details beyond the reduction-path summary",
+        "Full sentence-level review of Section 3 in all translations",
+        "Human native-speaker review, sitewide build, publication, and post-publication verification"
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "reviewer": "Codex (AI)",
+      "editions": [
+        "ja",
+        "ar",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "hi",
+        "id",
+        "ko",
+        "pt",
+        "ru",
+        "zh-cn",
+        "zh-tw"
+      ],
+      "checkedScope": [
+        "第3節の全本文を原文と12翻訳で読み比べ、モーデル定理の対象が数体K上の種数2以上の滑らかな射影代数曲線であること、結論がK有理点の有限性であることを全版に明記。",
+        "数式 |C(K)|<∞ と genus g≥2 の条件、文章・引用部の条件を照合。",
+        "スキーム理論・エタールコホモロジー・アラケロフ幾何の説明、1983年論文とTate準同型定理、Shafarevich→Jacobian/Torelli→Parshin reductionの説明図を確認。",
+        "英語原論文の出版者ページを各版から参照できるよう追加。各版のMermaidコードフェンス内にリンクが紛れ込んでいないこと、13版各1ブロックを確認。",
+        "意味・用語・数式・翻訳文の修正範囲に限る逐文監査。母語話者による語感校閲ではない。"
+      ],
+      "findings": [
+        "日本語・英語を含む13版に「smooth projective curve over a number field K, genus at least 2」をそろえた。",
+        "German, Spanish, Portuguese, Indonesian, Hindi, Korean, Russian and Arabic wording was normalized to avoid treating a number field as a field of all algebraic numbers or redundantly calling it an “algebraic number field.”",
+        "Faltings (1983), Inventiones Mathematicae 73, 349–366, DOI 10.1007/BF01388432 を各版にリンク。"
+      ],
+      "sources": [
+        "https://link.springer.com/article/10.1007/BF01388432",
+        "https://www.claymath.org/wp-content/uploads/2022/03/cmip08c.pdf#page=32",
+        "https://abelprize.no/article/2026/gerd-faltings-awarded-2026-abel-prize"
+      ],
+      "sourceSha256": "d1c4785f1b5b2114bf886f4b3d3abf919b349a910078aa2e5ce35d2713880a92",
+      "translationHashes": {
+        "ar": "e7345b780b7befb0d10d88cad85af35fd9650df585ae485a70e8e62b83d6564c",
+        "de": "6ed2064cd169c94451ff04d9cdebc6a199ea5530f8032f495d6594a6f3218790",
+        "en": "c271be940bc565a3dbf03cc213c22840f993e355ae5b60c4739744804b1c8d06",
+        "es": "1b3a38cd30fbe3947caf81ab6afc88e31a494a35f7e3fb382482a612d22a383a",
+        "fr": "b9f37d5030bcfd31440bb6c25df44091a742fd6098038bc98f2cc5244064d0d4",
+        "hi": "43b0a0324fc10e3df966a86e59ab1e6237ea4365919e3df2c8bfd9710983cee9",
+        "id": "1909c97907bb43c32e59d903b7d82ffb07583aed49e3e6ff9e61ad34ef77d29f",
+        "ko": "16aa08b081b9c27710966443f638d5bd90bd859020317aed89d04c9ef3fb8d6b",
+        "pt": "c97078080210fa6cf990d4dc566f3cbbe4740041fd77c61ddb7a2e1776856a8d",
+        "ru": "b25d995bb89382a1e214f4a489033b85733e6b2d97b6c679254348abcde00174",
+        "zh-cn": "25f40f4d0747d9806b0f71ae40376078c4dba91fa36e5f87bc691c761986852e",
+        "zh-tw": "607b3f4c5235795e9a44e33325e0d478ff352e8ec30f847480f175e3ae443f6f"
+      },
+      "status": "Section 3 content audit across 13 editions recorded with corrected theorem scope, formula alignment and primary citation; full article remains partial and not reviewed in full.",
+      "notChecked": [
+        "全文字のネイティブ編集者校閲。",
+        "残りの段落に対する一続きの独立な逐文校閲と、記事全体のすべての出典・リンク確認。",
+        "今回のビルドで生成した図・数式のクライアント側描画および13版全体の視覚確認。",
+        "サイト全体ビルド、公開、公開後確認。"
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "reviewer": "Codex (AI)",
+      "editions": [
+        "ja",
+        "ar",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "hi",
+        "id",
+        "ko",
+        "pt",
+        "ru",
+        "zh-cn",
+        "zh-tw"
+      ],
+      "checkedScope": [
+        "第4節の全本文を日本語原文と12翻訳で読み比べ、Arakelov幾何が数体の整数環上の幾何に無限素点の解析的データを加え、算術的交差理論を可能にする説明が揃うことを確認。",
+        "Faltings heightを有限性証明の算術的不変量として説明する箇所と、1983年原論文への出典リンクを確認。",
+        "韓国語の無限素点を誤解されやすい「무한소점」から「무한소 자리」に修正。インドネシア語の有限性を有界性と混同しうる「keterbatasan」から「keterhinggaan」に修正。",
+        "第4節はdisplay mathとMermaid/code fenceを含まない。母語話者による自然さ校閲は未実施。"
+      ],
+      "findings": [
+        "第4節の概念・理論的関係は原文と12翻訳で整合。確認できた用語の曖昧さを韓国語・インドネシア語で修正。"
+      ],
+      "sources": [
+        "https://link.springer.com/article/10.1007/BF01388432",
+        "https://encyclopediaofmath.org/wiki/Arakelov_geometry",
+        "https://www.numdam.org/item/PMIHES_1990__72__93_0.pdf#page=3"
+      ],
+      "sourceSha256": "d1c4785f1b5b2114bf886f4b3d3abf919b349a910078aa2e5ce35d2713880a92",
+      "translationHashes": {
+        "ar": "e7345b780b7befb0d10d88cad85af35fd9650df585ae485a70e8e62b83d6564c",
+        "de": "6ed2064cd169c94451ff04d9cdebc6a199ea5530f8032f495d6594a6f3218790",
+        "en": "c271be940bc565a3dbf03cc213c22840f993e355ae5b60c4739744804b1c8d06",
+        "es": "1b3a38cd30fbe3947caf81ab6afc88e31a494a35f7e3fb382482a612d22a383a",
+        "fr": "b9f37d5030bcfd31440bb6c25df44091a742fd6098038bc98f2cc5244064d0d4",
+        "hi": "43b0a0324fc10e3df966a86e59ab1e6237ea4365919e3df2c8bfd9710983cee9",
+        "id": "23cbc1d61c1060b1780a2afb2c2f4bf07720b61e2c92bb92d21f9f274a9ec42d",
+        "ko": "1fd93a07f96c2af44e6c6ba645f21b7da50096add0e82134f703f3b65ecc265f",
+        "pt": "c97078080210fa6cf990d4dc566f3cbbe4740041fd77c61ddb7a2e1776856a8d",
+        "ru": "b25d995bb89382a1e214f4a489033b85733e6b2d97b6c679254348abcde00174",
+        "zh-cn": "25f40f4d0747d9806b0f71ae40376078c4dba91fa36e5f87bc691c761986852e",
+        "zh-tw": "607b3f4c5235795e9a44e33325e0d478ff352e8ec30f847480f175e3ae443f6f"
+      },
+      "buildResult": "Hugo 0.139.0 isolated article slice passed; 13 localized article pages HTTP 200, seven body headings per page, zero replacement characters; no visual recheck.",
+      "status": "Section 4 full-body comparison recorded for this section only; all editions remain unreviewed as complete articles.",
+      "notChecked": [
+        "第4節以外の全段落に対する一続きの逐文校閲および記事全体のすべての数学的主張・証明の独立検証。",
+        "各言語の母語話者校閲と画面上の自然さ・レイアウト確認。",
+        "サイト全体の最新ビルド、公開、公開後確認。"
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "reviewer": "Codex (AI)",
+      "editions": [
+        "ja",
+        "ar",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "hi",
+        "id",
+        "ko",
+        "pt",
+        "ru",
+        "zh-cn",
+        "zh-tw"
+      ],
+      "checkedScope": [
+        "第5節の全本文を日本語原文と12翻訳で比較。対象は有限拡大 $K/\\mathbb{Q}_p$ 上の滑らかで固有な多様体、p進エタール・コホモロジーとド・ラーム・コホモロジーの比較、$B_{\\mathrm{dR}}$、ガロア作用との両立、almost mathematics、後続研究への影響。",
+        "全13版のdisplay equationを文字単位で比較。左右の係数体、テンソル積、コホモロジー次数、幾何学的基点の代数閉包表記、周期環と同型記号が一致。",
+        "ロシア語の比較結果文でエタール・コホモロジーの名詞が抜けていたため、「p-адической этальной когомологии и когомологии де Рама」へ修正。",
+        "DOIは全13版で同じ。CiNii/MathDocの書誌レコードで題名・著者・誌名・年・巻号・ページを照合。curlはDOIからAMS公式ページへ到達したが403で、読者側アクセスは確認できていない。"
+      ],
+      "findings": [
+        "式と仮定は13版で整合。ロシア語の用語・統語のみ修正。",
+        "p-adic Hodge theory (Faltings, JAMS 1(1), 1988, pp. 255–299) の書誌項目は一致。AMSページの403は環境側アクセス制限か一般公開制限か判別できないため、到達可否は未解決のまま保持。"
+      ],
+      "sources": [
+        "https://cir.nii.ac.jp/crid/1360867123063927296",
+        "https://geodesic.mathdoc.fr/articles/10.1090/S0894-0347-1988-0924705-1/",
+        "https://www.ams.org/jams/1988-01-01/S0894-0347-1988-0924705-1/",
+        "https://arxiv.org/abs/1904.05630",
+        "https://www.math.columbia.edu/~harris/otherarticles_files/perfectoid.pdf#page=6"
+      ],
+      "sourceSha256": "d1c4785f1b5b2114bf886f4b3d3abf919b349a910078aa2e5ce35d2713880a92",
+      "translationHashes": {
+        "ar": "e7345b780b7befb0d10d88cad85af35fd9650df585ae485a70e8e62b83d6564c",
+        "de": "6ed2064cd169c94451ff04d9cdebc6a199ea5530f8032f495d6594a6f3218790",
+        "en": "c271be940bc565a3dbf03cc213c22840f993e355ae5b60c4739744804b1c8d06",
+        "es": "1b3a38cd30fbe3947caf81ab6afc88e31a494a35f7e3fb382482a612d22a383a",
+        "fr": "b9f37d5030bcfd31440bb6c25df44091a742fd6098038bc98f2cc5244064d0d4",
+        "hi": "43b0a0324fc10e3df966a86e59ab1e6237ea4365919e3df2c8bfd9710983cee9",
+        "id": "23cbc1d61c1060b1780a2afb2c2f4bf07720b61e2c92bb92d21f9f274a9ec42d",
+        "ko": "1fd93a07f96c2af44e6c6ba645f21b7da50096add0e82134f703f3b65ecc265f",
+        "pt": "c97078080210fa6cf990d4dc566f3cbbe4740041fd77c61ddb7a2e1776856a8d",
+        "ru": "9dbb74a863340e9368c3984c2f3989214237057b61d5c59d06d429bcfc027a5d",
+        "zh-cn": "25f40f4d0747d9806b0f71ae40376078c4dba91fa36e5f87bc691c761986852e",
+        "zh-tw": "607b3f4c5235795e9a44e33325e0d478ff352e8ec30f847480f175e3ae443f6f"
+      },
+      "buildResult": "Hugo 0.139.0 isolated Faltings bundle built successfully; 13 localized article pages HTTP 200, seven article-body H2s per page, comparison equation present on all 13, DOI present on all 13, zero replacement characters. No client-side formula visual check.",
+      "status": "Section 5 body, formula, and translation audit recorded for this section only; no edition is marked fully reviewed.",
+      "notChecked": [
+        "AMS DOI page direct accessibility to readers; environmental HTTP 403 was observed.",
+        "Full end-to-end client-rendered math and browser visual check in each language.",
+        "Full article independent proof check and remaining body/link review.",
+        "Human native-language review, full-site build, publication and post-publication checks."
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "reviewer": "Codex (AI)",
+      "editions": [
+        "ja",
+        "ar",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "hi",
+        "id",
+        "ko",
+        "pt",
+        "ru",
+        "zh-cn",
+        "zh-tw"
+      ],
+      "sections": [
+        "6. Later Career and Continuing Research",
+        "7. Conclusion"
+      ],
+      "status": "full section text comparisons completed across all 13 editions; no substantive content corrections required; article remains partial and no full-edition records created",
+      "sourceSha256": "d1c4785f1b5b2114bf886f4b3d3abf919b349a910078aa2e5ce35d2713880a92",
+      "translationHashes": {
+        "ar": "e7345b780b7befb0d10d88cad85af35fd9650df585ae485a70e8e62b83d6564c",
+        "de": "6ed2064cd169c94451ff04d9cdebc6a199ea5530f8032f495d6594a6f3218790",
+        "en": "c271be940bc565a3dbf03cc213c22840f993e355ae5b60c4739744804b1c8d06",
+        "es": "1b3a38cd30fbe3947caf81ab6afc88e31a494a35f7e3fb382482a612d22a383a",
+        "fr": "b9f37d5030bcfd31440bb6c25df44091a742fd6098038bc98f2cc5244064d0d4",
+        "hi": "43b0a0324fc10e3df966a86e59ab1e6237ea4365919e3df2c8bfd9710983cee9",
+        "id": "23cbc1d61c1060b1780a2afb2c2f4bf07720b61e2c92bb92d21f9f274a9ec42d",
+        "ko": "1fd93a07f96c2af44e6c6ba645f21b7da50096add0e82134f703f3b65ecc265f",
+        "pt": "c97078080210fa6cf990d4dc566f3cbbe4740041fd77c61ddb7a2e1776856a8d",
+        "ru": "9dbb74a863340e9368c3984c2f3989214237057b61d5c59d06d429bcfc027a5d",
+        "zh-cn": "25f40f4d0747d9806b0f71ae40376078c4dba91fa36e5f87bc691c761986852e",
+        "zh-tw": "607b3f4c5235795e9a44e33325e0d478ff352e8ec30f847480f175e3ae443f6f"
+      },
+      "scope": "Compared the complete Section 6 and Section 7 text in the Japanese source and all 12 existing translations. Verified the Princeton appointment (1985), move to MPIM Bonn (1994), directorship from 1995, emeritus directorship from 2023, and continuing arithmetic-geometry research against the official Abel Prize biography (https://abelprize.no/biography/2026-abel-prize-recipient-biography-gerd-faltings). Checked the conclusion for the Mordell theorem, arithmetic geometry, p-adic Hodge theory, Mordell–Lang results, and the 2026 prize recognition; all editions preserve the source’s claims. The Abel Prize URL is present in each translation.",
+      "limitations": "AI-only; no native-speaker or mathematician sign-off. This targeted pass does not cover Sections 1–2, prior targeted sections are tracked separately, and no whole-edition review record is created by this entry."
+    },
+    {
+      "date": "2026-12-14",
+      "reviewer": "Codex (AI)",
+      "editions": [
+        "ja",
+        "ar",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "hi",
+        "id",
+        "ko",
+        "pt",
+        "ru",
+        "zh-cn",
+        "zh-tw"
+      ],
+      "sections": [
+        "1. Introduction",
+        "2. Early Life and Career"
+      ],
+      "status": "full introduction and Sections 1–2 compared in all 13 editions; biographical claims and source link match; no content correction required; article remains partial",
+      "sourceSha256": "d1c4785f1b5b2114bf886f4b3d3abf919b349a910078aa2e5ce35d2713880a92",
+      "translationHashes": {
+        "ar": "e7345b780b7befb0d10d88cad85af35fd9650df585ae485a70e8e62b83d6564c",
+        "de": "6ed2064cd169c94451ff04d9cdebc6a199ea5530f8032f495d6594a6f3218790",
+        "en": "c271be940bc565a3dbf03cc213c22840f993e355ae5b60c4739744804b1c8d06",
+        "es": "1b3a38cd30fbe3947caf81ab6afc88e31a494a35f7e3fb382482a612d22a383a",
+        "fr": "b9f37d5030bcfd31440bb6c25df44091a742fd6098038bc98f2cc5244064d0d4",
+        "hi": "43b0a0324fc10e3df966a86e59ab1e6237ea4365919e3df2c8bfd9710983cee9",
+        "id": "23cbc1d61c1060b1780a2afb2c2f4bf07720b61e2c92bb92d21f9f274a9ec42d",
+        "ko": "1fd93a07f96c2af44e6c6ba645f21b7da50096add0e82134f703f3b65ecc265f",
+        "pt": "c97078080210fa6cf990d4dc566f3cbbe4740041fd77c61ddb7a2e1776856a8d",
+        "ru": "9dbb74a863340e9368c3984c2f3989214237057b61d5c59d06d429bcfc027a5d",
+        "zh-cn": "25f40f4d0747d9806b0f71ae40376078c4dba91fa36e5f87bc691c761986852e",
+        "zh-tw": "607b3f4c5235795e9a44e33325e0d478ff352e8ec30f847480f175e3ae443f6f"
+      },
+      "scope": "Compared the complete introduction and Section 2 of the Japanese source against all 12 translations, including front-matter title/description context, the 1954 birth in Gelsenkirchen, Münster studies from 1972, compulsory-service interruption, 1978 doctorate in commutative algebra under Hans-Joachim Nastold, one-year Harvard research period, 1981 Habilitation and 1982 full professorship at Wuppertal. These facts match the official Abel Prize biography. The official biography URL is present in the source and every translation. Whole-article distinct URL set also matches across all editions (four URLs); one paper DOI page could not be directly opened, but the paper metadata and claim were verified through the Springer entry and indexed bibliographic records. Source and all translations contain one Mermaid proof-dependency diagram; no executable code block exists.",
+      "limitations": "AI-only; no native-language or subject-specialist sign-off. This entry and previous targeted Sections 3–7 audits do not itself create full-edition completion records; article rendering remains pending."
+    },
+    {
+      "date": "2026-12-14",
+      "reviewer": "Codex (AI)",
+      "editions": [
+        "ja",
+        "ar",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "hi",
+        "id",
+        "ko",
+        "pt",
+        "ru",
+        "zh-cn",
+        "zh-tw"
+      ],
+      "section": "Whole-edition reconciliation, citations and rendered diagram follow-up",
+      "status": "all seven sections have current section-level coverage; created full-scope AI edition records for all 12 translations at exact current hashes; English diagram wrap corrected and rendered; article remains pending sitewide checks",
+      "sourceSha256": "d1c4785f1b5b2114bf886f4b3d3abf919b349a910078aa2e5ce35d2713880a92",
+      "translationHashes": {
+        "ar": "e7345b780b7befb0d10d88cad85af35fd9650df585ae485a70e8e62b83d6564c",
+        "de": "6ed2064cd169c94451ff04d9cdebc6a199ea5530f8032f495d6594a6f3218790",
+        "en": "e944afe4f4b390ebc710b19f470f642ac5d3d10939a8157bb0a4fd58abbbd02e",
+        "es": "1b3a38cd30fbe3947caf81ab6afc88e31a494a35f7e3fb382482a612d22a383a",
+        "fr": "b9f37d5030bcfd31440bb6c25df44091a742fd6098038bc98f2cc5244064d0d4",
+        "hi": "43b0a0324fc10e3df966a86e59ab1e6237ea4365919e3df2c8bfd9710983cee9",
+        "id": "23cbc1d61c1060b1780a2afb2c2f4bf07720b61e2c92bb92d21f9f274a9ec42d",
+        "ko": "1fd93a07f96c2af44e6c6ba645f21b7da50096add0e82134f703f3b65ecc265f",
+        "pt": "c97078080210fa6cf990d4dc566f3cbbe4740041fd77c61ddb7a2e1776856a8d",
+        "ru": "9dbb74a863340e9368c3984c2f3989214237057b61d5c59d06d429bcfc027a5d",
+        "zh-cn": "25f40f4d0747d9806b0f71ae40376078c4dba91fa36e5f87bc691c761986852e",
+        "zh-tw": "607b3f4c5235795e9a44e33325e0d478ff352e8ec30f847480f175e3ae443f6f"
+      },
+      "scope": "Reconciled the full-scope sequence for each current edition: intro/Sections 1–2, Section 3 theorem/proof/dependency diagram, Section 4 Arakelov/Faltings height, Section 5 p-adic comparison theorem and formula, and Sections 6–7 career/conclusion. Confirmed the same four external URLs across all 13 source/translation files. Built the 13-page article slice and checked all pages in Edge: HTTP 200, eight rendered KaTeX nodes and one rendered Mermaid SVG per locale, zero KaTeX errors, zero Mermaid parse failures, zero page errors and no replacement characters. After correcting two English Mermaid line breaks, rebuilt and rechecked the current English page and SVG. Visually inspected the Japanese, English, and Arabic article viewport and diagram; no clipping or RTL issue observed.",
+      "limitations": [
+        "Reviewer: Codex (AI); no native-language editor or subject-specialist sign-off.",
+        "The direct AMS DOI page for Faltings (1988) could not be fetched by the research browser; indexed bibliographic records corroborate the citation, but reader-side availability is unconfirmed.",
+        "Visual screenshots cover the Japanese, English, and Arabic article header/table of contents and proof diagram. All 13 current pages received DOM/render checks; full-height visual inspection of every locale and deployed-page verification remain pending.",
+        "The mathematical comparison verifies translation fidelity and cited assumptions; it is not an independent peer review or formal verification of the original proofs."
+      ]
+    }
+  ],
+  "siteChecks": {
+    "contentAudit": "All seven sections and front-matter title/description are reconciled against current source and translation hashes. Full-scope AI review evidence exists for all 12 translations; no edition is represented as human/native-speaker approved.",
+    "editionLedger": "Full-scope AI review evidence is recorded in review.json and data/translation_reviews.json for all 12 translations. The repository ledger check passed with all 12 Faltings translation hashes current.",
+    "build": "Article-only Hugo build passed for all 13 editions. A full 13-locale build/render pass showed HTTP 200, eight KaTeX nodes and one Mermaid SVG per page, zero render/JS/encoding errors; the corrected English Mermaid diagram was rebuilt and individually rechecked.",
+    "renderedPageAndDiagramInspection": "Latest slice verified generated HTML for all 13 editions, including Arabic terminology. No browser visual inspection or client-side Mermaid render in this build; earlier English-only visual inspection remains the only recorded full-page visual check.",
+    "publication": "Not published.",
+    "postPublicationVerification": "Pending.",
+    "renderedPageAndImageInspection": "All 13 locales DOM/render checked; Japanese, English, and Arabic article viewport and Mermaid diagram visually inspected. Full-height visual inspection for all 13 and production deployment checks remain pending."
+  },
+  "linkAuditEvidence": {
+    "date": "2026-12-14",
+    "editions": 13,
+    "markdownLinkOccurrencesPerEdition": 6,
+    "uniqueExternalUrls": 4,
+    "destinations": [
+      {
+        "url": "https://link.springer.com/article/10.1007/BF01388432",
+        "identifiedAs": "G. Faltings, Endlichkeitssätze für abelsche Varietäten über Zahlkörpern, Inventiones Mathematicae 73 (1983), 349–366",
+        "publisherPageOpened": true
+      },
+      {
+        "url": "https://abelprize.no/biography/2026-abel-prize-recipient-biography-gerd-faltings",
+        "identifiedAs": "Official Abel Prize biography of Gerd Faltings",
+        "pageOpened": true
+      },
+      {
+        "url": "https://abelprize.no/article/2026/gerd-faltings-awarded-2026-abel-prize",
+        "identifiedAs": "Official 2026 Abel Prize announcement",
+        "pageOpened": true
+      },
+      {
+        "url": "https://doi.org/10.1090/S0894-0347-1988-0924705-1",
+        "identifiedAs": "G. Faltings, p-adic Hodge theory, Journal of the American Mathematical Society 1(1) (1988), 255–299",
+        "bibliographicRecordFound": true,
+        "directHttpStatus": "403 via curl.exe; DOI resolves to the expected AMS page but the host denies requests from this environment. Not proof that all readers are denied."
+      }
+    ],
+    "proofOverviewSource": "https://www.claymath.org/wp-content/uploads/2022/03/cmip08c.pdf#page=32",
+    "note": "All 13 editions contain the same four destinations and six occurrences. Springer, the two Abel pages, and Clay exposition were opened. The 1988 DOI metadata was matched through CiNii and MathDoc records, but direct resolution was not verified. Independent curl followed the DOI to the AMS landing page and received HTTP 403. The 1988 citation is correctly identified, but reader access remains unverified."
+  },
+  "auditedAt": "2026-12-14",
+  "ledgerCheck": {
+    "date": "2026-12-14",
+    "command": "python scripts/translation_reviews.py check",
+    "result": "passed",
+    "falgtingsTranslationRecordsCurrent": 12,
+    "repositoryCounts": {
+      "current": 5981,
+      "missing": 1081,
+      "unreviewed": 7044,
+      "source_changed": 12
+    }
+  },
+  "buildEvidence": "docs/translation-review/post/faltings/render-2026-12-16.json"
+}
