@@ -1,0 +1,492 @@
+{
+  "version": 1,
+  "article": "post/革製品のメンテナンス",
+  "sourceLocale": "ja",
+  "reviewedAt": "2026-11-28",
+  "reviewer": "Codex (AI)",
+  "reviews": {
+    "post/革製品のメンテナンス/index.ar.md": {
+      "source": "post/革製品のメンテナンス/index.md",
+      "sourceHash": "3971ca3e48c3f5a36ffd4b561c927bb8b2f59f76e9b0922fb1c9c1682f2b1f6f",
+      "translationHash": "f159d1889ca6e8ab3ae3aff5fc12993b3b352ad4b0de82a6cca7e55a9dd3bbc6",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete localized article with the Japanese source; preserved the four personal-use observations, dated purchase-price context, material caveat, and manufacturer guidance."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized names and roles for Delicate Cream, 1909 Creme de Luxe, black shoe cream, and Stain Remover; avoided presenting shoe products as general leather-goods products."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical claims or calculations are present."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code or code samples are present."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the four manufacturer links in each locale against the intended products and verified local image targets exist. M.MOWBRAY identifies Stain Remover as shoe-only and discourages bags/wallets; Collonil lists Creme de Luxe separately from its impregnating Supreme Wax."
+        }
+      },
+      "summary": "Clarified that the stated prices are approximate October 2024 purchase prices; framed results as personal experience; added small-amount/hidden-area precautions; corrected product scope and removed an unsupported waterproofing claim; added manufacturer references.",
+      "limitations": [
+        "AI review by Codex; no independent native-speaker or leather-care expert sign-off is claimed.",
+        "Applies only to the exact Japanese source and translation hashes recorded in this evidence file.",
+        "Use experience is personal and may vary by leather type, finish, and color; follow current maker instructions and spot-test. Purchase prices are historical October 2024 figures, not current prices.",
+        "Thai translation is absent and remains unreviewed.",
+        "Build, deployment, and post-publication checks remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/革製品のメンテナンス/index.de.md": {
+      "source": "post/革製品のメンテナンス/index.md",
+      "sourceHash": "3971ca3e48c3f5a36ffd4b561c927bb8b2f59f76e9b0922fb1c9c1682f2b1f6f",
+      "translationHash": "8e49b065e74ca4a903f08527e469fe3c86b5cc057717b9cdfe32f80d86101a0a",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete localized article with the Japanese source; preserved the four personal-use observations, dated purchase-price context, material caveat, and manufacturer guidance."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized names and roles for Delicate Cream, 1909 Creme de Luxe, black shoe cream, and Stain Remover; avoided presenting shoe products as general leather-goods products."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical claims or calculations are present."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code or code samples are present."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the four manufacturer links in each locale against the intended products and verified local image targets exist. M.MOWBRAY identifies Stain Remover as shoe-only and discourages bags/wallets; Collonil lists Creme de Luxe separately from its impregnating Supreme Wax."
+        }
+      },
+      "summary": "Clarified that the stated prices are approximate October 2024 purchase prices; framed results as personal experience; added small-amount/hidden-area precautions; corrected product scope and removed an unsupported waterproofing claim; added manufacturer references.",
+      "limitations": [
+        "AI review by Codex; no independent native-speaker or leather-care expert sign-off is claimed.",
+        "Applies only to the exact Japanese source and translation hashes recorded in this evidence file.",
+        "Use experience is personal and may vary by leather type, finish, and color; follow current maker instructions and spot-test. Purchase prices are historical October 2024 figures, not current prices.",
+        "Thai translation is absent and remains unreviewed.",
+        "Build, deployment, and post-publication checks remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/革製品のメンテナンス/index.en.md": {
+      "source": "post/革製品のメンテナンス/index.md",
+      "sourceHash": "3971ca3e48c3f5a36ffd4b561c927bb8b2f59f76e9b0922fb1c9c1682f2b1f6f",
+      "translationHash": "1cf81dc114401270a87d1b3157b3bf9ab253fd2376e27b16de0930ef85ed823b",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete localized article with the Japanese source; preserved the four personal-use observations, dated purchase-price context, material caveat, and manufacturer guidance."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized names and roles for Delicate Cream, 1909 Creme de Luxe, black shoe cream, and Stain Remover; avoided presenting shoe products as general leather-goods products."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical claims or calculations are present."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code or code samples are present."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the four manufacturer links in each locale against the intended products and verified local image targets exist. M.MOWBRAY identifies Stain Remover as shoe-only and discourages bags/wallets; Collonil lists Creme de Luxe separately from its impregnating Supreme Wax."
+        }
+      },
+      "summary": "Clarified that the stated prices are approximate October 2024 purchase prices; framed results as personal experience; added small-amount/hidden-area precautions; corrected product scope and removed an unsupported waterproofing claim; added manufacturer references.",
+      "limitations": [
+        "AI review by Codex; no independent native-speaker or leather-care expert sign-off is claimed.",
+        "Applies only to the exact Japanese source and translation hashes recorded in this evidence file.",
+        "Use experience is personal and may vary by leather type, finish, and color; follow current maker instructions and spot-test. Purchase prices are historical October 2024 figures, not current prices.",
+        "Thai translation is absent and remains unreviewed.",
+        "Build, deployment, and post-publication checks remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/革製品のメンテナンス/index.es.md": {
+      "source": "post/革製品のメンテナンス/index.md",
+      "sourceHash": "3971ca3e48c3f5a36ffd4b561c927bb8b2f59f76e9b0922fb1c9c1682f2b1f6f",
+      "translationHash": "909df6772a1aa1f4477e76395ae683d6c966c5e215805844ac16689d9b5dc671",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete localized article with the Japanese source; preserved the four personal-use observations, dated purchase-price context, material caveat, and manufacturer guidance."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized names and roles for Delicate Cream, 1909 Creme de Luxe, black shoe cream, and Stain Remover; avoided presenting shoe products as general leather-goods products."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical claims or calculations are present."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code or code samples are present."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the four manufacturer links in each locale against the intended products and verified local image targets exist. M.MOWBRAY identifies Stain Remover as shoe-only and discourages bags/wallets; Collonil lists Creme de Luxe separately from its impregnating Supreme Wax."
+        }
+      },
+      "summary": "Clarified that the stated prices are approximate October 2024 purchase prices; framed results as personal experience; added small-amount/hidden-area precautions; corrected product scope and removed an unsupported waterproofing claim; added manufacturer references.",
+      "limitations": [
+        "AI review by Codex; no independent native-speaker or leather-care expert sign-off is claimed.",
+        "Applies only to the exact Japanese source and translation hashes recorded in this evidence file.",
+        "Use experience is personal and may vary by leather type, finish, and color; follow current maker instructions and spot-test. Purchase prices are historical October 2024 figures, not current prices.",
+        "Thai translation is absent and remains unreviewed.",
+        "Build, deployment, and post-publication checks remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/革製品のメンテナンス/index.fr.md": {
+      "source": "post/革製品のメンテナンス/index.md",
+      "sourceHash": "3971ca3e48c3f5a36ffd4b561c927bb8b2f59f76e9b0922fb1c9c1682f2b1f6f",
+      "translationHash": "cff2990842659edcee19f2ca8415a13f68ce9c7d562b3fe706175fa2fc85d718",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete localized article with the Japanese source; preserved the four personal-use observations, dated purchase-price context, material caveat, and manufacturer guidance."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized names and roles for Delicate Cream, 1909 Creme de Luxe, black shoe cream, and Stain Remover; avoided presenting shoe products as general leather-goods products."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical claims or calculations are present."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code or code samples are present."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the four manufacturer links in each locale against the intended products and verified local image targets exist. M.MOWBRAY identifies Stain Remover as shoe-only and discourages bags/wallets; Collonil lists Creme de Luxe separately from its impregnating Supreme Wax."
+        }
+      },
+      "summary": "Clarified that the stated prices are approximate October 2024 purchase prices; framed results as personal experience; added small-amount/hidden-area precautions; corrected product scope and removed an unsupported waterproofing claim; added manufacturer references.",
+      "limitations": [
+        "AI review by Codex; no independent native-speaker or leather-care expert sign-off is claimed.",
+        "Applies only to the exact Japanese source and translation hashes recorded in this evidence file.",
+        "Use experience is personal and may vary by leather type, finish, and color; follow current maker instructions and spot-test. Purchase prices are historical October 2024 figures, not current prices.",
+        "Thai translation is absent and remains unreviewed.",
+        "Build, deployment, and post-publication checks remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/革製品のメンテナンス/index.hi.md": {
+      "source": "post/革製品のメンテナンス/index.md",
+      "sourceHash": "3971ca3e48c3f5a36ffd4b561c927bb8b2f59f76e9b0922fb1c9c1682f2b1f6f",
+      "translationHash": "bb540747656fd72d299e40b7a30a6e0da44e2acbab31df1f2ecfa257cdb5ba82",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete localized article with the Japanese source; preserved the four personal-use observations, dated purchase-price context, material caveat, and manufacturer guidance."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized names and roles for Delicate Cream, 1909 Creme de Luxe, black shoe cream, and Stain Remover; avoided presenting shoe products as general leather-goods products."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical claims or calculations are present."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code or code samples are present."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the four manufacturer links in each locale against the intended products and verified local image targets exist. M.MOWBRAY identifies Stain Remover as shoe-only and discourages bags/wallets; Collonil lists Creme de Luxe separately from its impregnating Supreme Wax."
+        }
+      },
+      "summary": "Clarified that the stated prices are approximate October 2024 purchase prices; framed results as personal experience; added small-amount/hidden-area precautions; corrected product scope and removed an unsupported waterproofing claim; added manufacturer references.",
+      "limitations": [
+        "AI review by Codex; no independent native-speaker or leather-care expert sign-off is claimed.",
+        "Applies only to the exact Japanese source and translation hashes recorded in this evidence file.",
+        "Use experience is personal and may vary by leather type, finish, and color; follow current maker instructions and spot-test. Purchase prices are historical October 2024 figures, not current prices.",
+        "Thai translation is absent and remains unreviewed.",
+        "Build, deployment, and post-publication checks remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/革製品のメンテナンス/index.id.md": {
+      "source": "post/革製品のメンテナンス/index.md",
+      "sourceHash": "3971ca3e48c3f5a36ffd4b561c927bb8b2f59f76e9b0922fb1c9c1682f2b1f6f",
+      "translationHash": "de3cec6fe067bc8835b1de750fb1900b878466e776d995c68bf1a1a47c18659b",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete localized article with the Japanese source; preserved the four personal-use observations, dated purchase-price context, material caveat, and manufacturer guidance."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized names and roles for Delicate Cream, 1909 Creme de Luxe, black shoe cream, and Stain Remover; avoided presenting shoe products as general leather-goods products."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical claims or calculations are present."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code or code samples are present."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the four manufacturer links in each locale against the intended products and verified local image targets exist. M.MOWBRAY identifies Stain Remover as shoe-only and discourages bags/wallets; Collonil lists Creme de Luxe separately from its impregnating Supreme Wax."
+        }
+      },
+      "summary": "Clarified that the stated prices are approximate October 2024 purchase prices; framed results as personal experience; added small-amount/hidden-area precautions; corrected product scope and removed an unsupported waterproofing claim; added manufacturer references.",
+      "limitations": [
+        "AI review by Codex; no independent native-speaker or leather-care expert sign-off is claimed.",
+        "Applies only to the exact Japanese source and translation hashes recorded in this evidence file.",
+        "Use experience is personal and may vary by leather type, finish, and color; follow current maker instructions and spot-test. Purchase prices are historical October 2024 figures, not current prices.",
+        "Thai translation is absent and remains unreviewed.",
+        "Build, deployment, and post-publication checks remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/革製品のメンテナンス/index.ko.md": {
+      "source": "post/革製品のメンテナンス/index.md",
+      "sourceHash": "3971ca3e48c3f5a36ffd4b561c927bb8b2f59f76e9b0922fb1c9c1682f2b1f6f",
+      "translationHash": "ab6e419e03e6d829d52fa7fa5cab8b214d8687471770252a02ea72b34d28a0f9",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete localized article with the Japanese source; preserved the four personal-use observations, dated purchase-price context, material caveat, and manufacturer guidance."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized names and roles for Delicate Cream, 1909 Creme de Luxe, black shoe cream, and Stain Remover; avoided presenting shoe products as general leather-goods products."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical claims or calculations are present."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code or code samples are present."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the four manufacturer links in each locale against the intended products and verified local image targets exist. M.MOWBRAY identifies Stain Remover as shoe-only and discourages bags/wallets; Collonil lists Creme de Luxe separately from its impregnating Supreme Wax."
+        }
+      },
+      "summary": "Clarified that the stated prices are approximate October 2024 purchase prices; framed results as personal experience; added small-amount/hidden-area precautions; corrected product scope and removed an unsupported waterproofing claim; added manufacturer references.",
+      "limitations": [
+        "AI review by Codex; no independent native-speaker or leather-care expert sign-off is claimed.",
+        "Applies only to the exact Japanese source and translation hashes recorded in this evidence file.",
+        "Use experience is personal and may vary by leather type, finish, and color; follow current maker instructions and spot-test. Purchase prices are historical October 2024 figures, not current prices.",
+        "Thai translation is absent and remains unreviewed.",
+        "Build, deployment, and post-publication checks remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/革製品のメンテナンス/index.pt.md": {
+      "source": "post/革製品のメンテナンス/index.md",
+      "sourceHash": "3971ca3e48c3f5a36ffd4b561c927bb8b2f59f76e9b0922fb1c9c1682f2b1f6f",
+      "translationHash": "9225f4a85c39a9418ca14eedc4972c2c85236b1b84f3f5fdc9b6483b58b7c060",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete localized article with the Japanese source; preserved the four personal-use observations, dated purchase-price context, material caveat, and manufacturer guidance."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized names and roles for Delicate Cream, 1909 Creme de Luxe, black shoe cream, and Stain Remover; avoided presenting shoe products as general leather-goods products."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical claims or calculations are present."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code or code samples are present."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the four manufacturer links in each locale against the intended products and verified local image targets exist. M.MOWBRAY identifies Stain Remover as shoe-only and discourages bags/wallets; Collonil lists Creme de Luxe separately from its impregnating Supreme Wax."
+        }
+      },
+      "summary": "Clarified that the stated prices are approximate October 2024 purchase prices; framed results as personal experience; added small-amount/hidden-area precautions; corrected product scope and removed an unsupported waterproofing claim; added manufacturer references.",
+      "limitations": [
+        "AI review by Codex; no independent native-speaker or leather-care expert sign-off is claimed.",
+        "Applies only to the exact Japanese source and translation hashes recorded in this evidence file.",
+        "Use experience is personal and may vary by leather type, finish, and color; follow current maker instructions and spot-test. Purchase prices are historical October 2024 figures, not current prices.",
+        "Thai translation is absent and remains unreviewed.",
+        "Build, deployment, and post-publication checks remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/革製品のメンテナンス/index.ru.md": {
+      "source": "post/革製品のメンテナンス/index.md",
+      "sourceHash": "3971ca3e48c3f5a36ffd4b561c927bb8b2f59f76e9b0922fb1c9c1682f2b1f6f",
+      "translationHash": "1b33f5b089cf3d895029acfb8b2f985f717f1d551491d8a28f2c2acdace02dd5",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete localized article with the Japanese source; preserved the four personal-use observations, dated purchase-price context, material caveat, and manufacturer guidance."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized names and roles for Delicate Cream, 1909 Creme de Luxe, black shoe cream, and Stain Remover; avoided presenting shoe products as general leather-goods products."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical claims or calculations are present."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code or code samples are present."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the four manufacturer links in each locale against the intended products and verified local image targets exist. M.MOWBRAY identifies Stain Remover as shoe-only and discourages bags/wallets; Collonil lists Creme de Luxe separately from its impregnating Supreme Wax."
+        }
+      },
+      "summary": "Clarified that the stated prices are approximate October 2024 purchase prices; framed results as personal experience; added small-amount/hidden-area precautions; corrected product scope and removed an unsupported waterproofing claim; added manufacturer references.",
+      "limitations": [
+        "AI review by Codex; no independent native-speaker or leather-care expert sign-off is claimed.",
+        "Applies only to the exact Japanese source and translation hashes recorded in this evidence file.",
+        "Use experience is personal and may vary by leather type, finish, and color; follow current maker instructions and spot-test. Purchase prices are historical October 2024 figures, not current prices.",
+        "Thai translation is absent and remains unreviewed.",
+        "Build, deployment, and post-publication checks remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/革製品のメンテナンス/index.zh-cn.md": {
+      "source": "post/革製品のメンテナンス/index.md",
+      "sourceHash": "3971ca3e48c3f5a36ffd4b561c927bb8b2f59f76e9b0922fb1c9c1682f2b1f6f",
+      "translationHash": "cdc543c1880e09dc9281b1e7efe38d334c2bf2f14321b778d7c177f35fd37520",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete localized article with the Japanese source; preserved the four personal-use observations, dated purchase-price context, material caveat, and manufacturer guidance."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized names and roles for Delicate Cream, 1909 Creme de Luxe, black shoe cream, and Stain Remover; avoided presenting shoe products as general leather-goods products."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical claims or calculations are present."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code or code samples are present."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the four manufacturer links in each locale against the intended products and verified local image targets exist. M.MOWBRAY identifies Stain Remover as shoe-only and discourages bags/wallets; Collonil lists Creme de Luxe separately from its impregnating Supreme Wax."
+        }
+      },
+      "summary": "Clarified that the stated prices are approximate October 2024 purchase prices; framed results as personal experience; added small-amount/hidden-area precautions; corrected product scope and removed an unsupported waterproofing claim; added manufacturer references.",
+      "limitations": [
+        "AI review by Codex; no independent native-speaker or leather-care expert sign-off is claimed.",
+        "Applies only to the exact Japanese source and translation hashes recorded in this evidence file.",
+        "Use experience is personal and may vary by leather type, finish, and color; follow current maker instructions and spot-test. Purchase prices are historical October 2024 figures, not current prices.",
+        "Thai translation is absent and remains unreviewed.",
+        "Build, deployment, and post-publication checks remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/革製品のメンテナンス/index.zh-tw.md": {
+      "source": "post/革製品のメンテナンス/index.md",
+      "sourceHash": "3971ca3e48c3f5a36ffd4b561c927bb8b2f59f76e9b0922fb1c9c1682f2b1f6f",
+      "translationHash": "86c0d51222324d71abcbda865397c051bbf8b69a4268ddc201b5949ed96fa03c",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete localized article with the Japanese source; preserved the four personal-use observations, dated purchase-price context, material caveat, and manufacturer guidance."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized names and roles for Delicate Cream, 1909 Creme de Luxe, black shoe cream, and Stain Remover; avoided presenting shoe products as general leather-goods products."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical claims or calculations are present."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code or code samples are present."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the four manufacturer links in each locale against the intended products and verified local image targets exist. M.MOWBRAY identifies Stain Remover as shoe-only and discourages bags/wallets; Collonil lists Creme de Luxe separately from its impregnating Supreme Wax."
+        }
+      },
+      "summary": "Clarified that the stated prices are approximate October 2024 purchase prices; framed results as personal experience; added small-amount/hidden-area precautions; corrected product scope and removed an unsupported waterproofing claim; added manufacturer references.",
+      "limitations": [
+        "AI review by Codex; no independent native-speaker or leather-care expert sign-off is claimed.",
+        "Applies only to the exact Japanese source and translation hashes recorded in this evidence file.",
+        "Use experience is personal and may vary by leather type, finish, and color; follow current maker instructions and spot-test. Purchase prices are historical October 2024 figures, not current prices.",
+        "Thai translation is absent and remains unreviewed.",
+        "Build, deployment, and post-publication checks remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    }
+  },
+  "build": {
+    "date": "2026-12-16",
+    "reviewer": "Codex (AI)",
+    "reviewKind": "ai",
+    "command": "hugo --contentDir <temporary content directory containing these five reviewed article bundles> --destination <temporary output> --minify --disableKinds home,section,taxonomy,term,RSS,sitemap,robotsTXT",
+    "hugoVersion": "hugo v0.139.0-dacef0df92a9a20072b4eaa42003e1a63ace8f41+extended windows/amd64 BuildDate=2024-11-18T16:17:45Z VendorInfo=gohugoio",
+    "result": "success",
+    "generatedLocalizedArticlePages": 13,
+    "staticHtmlChecks": "All 13 pages passed language, canonical, 14 unique hreflang and target, image-alt, duplicate-ID, and replacement-character checks.",
+    "evidence": "docs/translation-review/post/革製品のメンテナンス/render-2026-12-16.json",
+    "limitations": [
+      "This isolated article-slice build does not validate the complete production site, JavaScript behavior, visual rendering, accessibility with assistive technology, publication, or live pages.",
+      "Portuguese theme translation warnings are unrelated theme UI strings and were not validated here."
+    ]
+  }
+}

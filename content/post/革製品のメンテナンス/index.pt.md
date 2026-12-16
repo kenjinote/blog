@@ -1,53 +1,52 @@
 ---
-title: 'Para iniciantes: Suprimentos de manutenção recomendados e métodos de cuidado para produtos de couro'
-date: "2026-09-24T19:44:38+09:00"
+title: "Produtos para cuidar do couro que experimentei: notas sobre quatro itens"
 slug: "Produtos de Couroのメンテナンス"
 date: 2024-10-30T00:31:46+09:00
 tags: ["produtos de couro", "hobby"]
-draft: fales
+draft: false
 image: "img.webp"
 categories: ["lifestyle-miscellaneous"]
-description: 'Para iniciantes na manutenção de produtos de couro, apresentaremos produtos de cuidado recomendados que realmente foram bons de comprar, como o Delicate Cream da M.MOWBRAY e o Supreme Cream da Collonil. Estas são técnicas de cuidado para que os seus preciosos itens de couro durem muito tempo.'
+description: "Notas pessoais sobre quatro produtos para couro que comprei, com os preços da época e cuidados quanto aos materiais."
 ---
-
-Recentemente, fiquei interessado em produtos de couro e tenho comprado vários itens. Nisso, meu interesse pela manutenção de produtos de couro também cresceu, e preparei alguns itens relacionados para apresentar a vocês.
+Estas são notas pessoais sobre produtos que experimentei. Os preços são aproximados e correspondem a outubro de 2024, não são atuais. Os tipos e acabamentos do couro variam; confira as instruções do fabricante e teste pouca quantidade numa área discreta.
 
 # Produtos de Manutenção de Couro Comprados Recentemente
 
 ## M.MOWBRAY DELICATE CREAM
-![image1.JPEG](image1.webp)
 
-Preço: cerca de 1.320 ienes
+![M.MOWBRAY Delicate Cream](image1.webp)
 
-Este creme fornece nutrição, hidratação e efeito de flexibilidade.
-Não dá brilho, mas é adequado para couro que precisa de muita hidratação e umidade.
-Não tem um cheiro ruim, mas tem um leve odor.
-Por ser incolor, acredito que tenha alta versatilidade. Como é um creme mais fluido,
-pode ser bom usar um pouco mais em comparação com outros cremes.
+**Preço aproximado pago (outubro de 2024, JPY): 1,320**
+
+O creme incolor que experimentei espalha facilmente e, para mim, deixou um acabamento mais fosco. O fabricante informa que hidrata e dá flexibilidade. Aplique pouco e em camada fina; usar mais nem sempre é melhor.
 
 ## Collonil 1909 Supreme Creme de Luxe
-![image3.JPEG](image3.webp)
 
-Preço: cerca de 1.777 ienes
+![Collonil 1909 Crème de Luxe](image2.webp)
 
-Um creme famoso, padrão e versátil que dificilmente causa manchas. É um creme que restaura a cor do couro e o deixa hidratado.
-Dá um pouco de brilho. Sendo branco, também parece oferecer efeito repelente à água.
+**Preço aproximado pago (outubro de 2024, JPY): 1,777**
+
+Segundo o fabricante, 1909 Crème de Luxe é um creme de cuidado com ceras e óleos. Minha versão incolor deu um leve brilho. Não verifiquei efeito repelente à água, portanto não o considero impermeabilizante. A renovação da cor depende da variante.
 
 ## M.MOWBRAY SHOE CREAM (Preto)
-![image2.JPEG](image2.webp)
 
-Preço: cerca de 1.000 ienes
+![M.MOWBRAY black shoe cream](image3.webp)
 
-Creme para sapatos. Contém cera, óleo e solventes orgânicos.
-Restaura a cor do couro e dá brilho. Como é preto, aplica-se em couro preto.
-Eu o utilizo em sapatos de terno.
+**Preço aproximado pago (outubro de 2024, JPY): 1,000**
+
+Uso o creme preto nos meus sapatos sociais pretos de couro liso. Ele serve para cuidar da cor e dar brilho ao calçado. Escolha um tom compatível, não use em outros artigos de couro e teste primeiro numa área discreta.
 
 ## M.MOWBRAY STAIN REMOVER
 
-Preço: cerca de 700 ienes
+![M.MOWBRAY Stain Remover](image4.webp)
 
-![image4.JPEG](image4.webp)
+**Preço aproximado pago (outubro de 2024, JPY): 700**
 
-Foi algo que veio junto quando comprei uma escova.
-Limpador à base de água para sapatos. Remove sujeira do couro.
-Ao umedecer bem um pano e esfregar suavemente no couro, a sujeira é removida.
+O fabricante o descreve como limpador aquoso para calçados e não recomenda usá-lo em bolsas ou carteiras. Agite o frasco, use pouca quantidade num pano, teste numa área escondida e limpe suavemente. Não encharque o couro.
+
+## Informações dos fabricantes
+
+- [M.MOWBRAY Delicate Cream](https://m-mowbray.com/m-mowbray-delicate-cream-lp/)
+- [Linha Collonil 1909](https://www.collonil.com/en/product-world/collonil-1909/)
+- [M.MOWBRAY Shoe Cream Jar](https://shop.m-mowbray.com/SHOP/2024.html)
+- [M.MOWBRAY Stain Remover](https://shop.m-mowbray.com/SHOP/3022.html)

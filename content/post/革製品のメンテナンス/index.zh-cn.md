@@ -1,53 +1,52 @@
 ---
-title: '面向初学者：皮革制品的推荐保养用品与护理方法'
-date: "2026-09-24T19:44:38+09:00"
+title: "我试用过的皮革护理用品：四件使用记录"
 slug: "皮革制品のメンテナンス"
 date: 2024-10-30T00:31:46+09:00
 tags: ["皮革制品", "爱好"]
 draft: false
 image: "img.webp"
 categories: ["lifestyle-miscellaneous"]
-description: '面向皮革制品的保养初学者，介绍实际购买后觉得好用的推荐护理用品，如M.MOWBRAY的柔润乳霜、Collonil的Supreme Cream等。这是能让心爱的皮具更加耐用持久的保养技巧。'
+description: "我购买的四款皮革护理用品的个人使用记录，包含购买时价格和材质适用注意事项。"
 ---
-
-最近，我开始对皮革制品产生兴趣，并购买了各种各样的物品。在此过程中，我对皮革制品的保养也产生了兴趣，收集了一些相关用品，现在向大家介绍一下。
+以下是我试用这些产品的个人记录。价格为2024年10月购买时的大致金额，不是当前价格。皮革种类和表面处理各不相同，请查看制造商说明，并先在不显眼处少量试用。
 
 # 最近购买的皮革保养产品
 
 ## M.MOWBRAY DELICATE CREAM
-![image1.JPEG](image1.webp)
 
-价格: 约1,320日元
+![M.MOWBRAY Delicate Cream](image1.webp)
 
-这款乳霜具有补充营养、保湿和柔化效果。
-虽然没有光泽，但非常适合水分多且需要滋润的皮革。
-味道并不难闻，但稍微有一点气味。
-因为是无色的，所以通用性很高。由于是比较清爽的乳霜，
-与其他乳霜相比，稍微多用一点可能会更好。
+**购买时的大致价格（2024年10月，JPY）: 1,320**
+
+我试用的无色乳霜容易涂开，个人感受是成品偏哑光。制造商介绍它可滋润皮革并提升柔软度。请少量薄涂；涂得更多不一定更好。
 
 ## Collonil 1909 Supreme Creme Deluxe
-![image3.JPEG](image3.webp)
 
-价格: 约1,777日元
+![Collonil 1909 Crème de Luxe](image2.webp)
 
-这是一款著名、标准且万能的乳霜，不易产生污渍。它能修补皮革颜色，使皮革变得滋润。
-会产生少许光泽。白色的，似乎也能期待其防水效果。
+**购买时的大致价格（2024年10月，JPY）: 1,777**
+
+据制造商介绍，1909 Crème de Luxe 是含蜡和油的皮革护理霜。我使用的无色款会带来些许光泽。我没有确认其防水效果，因此不把它当作防水产品。补色效果取决于具体颜色款式。
 
 ## M.MOWBRAY SHOE CREAM (黑色)
-![image2.JPEG](image2.webp)
 
-价格: 约1,000日元
+![M.MOWBRAY black shoe cream](image3.webp)
 
-用于鞋子的鞋油。含有蜡、油脂和有机溶剂。
-能修补皮革颜色并产生光泽。因为是黑色的，适用于黑皮革。
-我把它用在搭配西装的皮鞋上。
+**购买时的大致价格（2024年10月，JPY）: 1,000**
+
+我把黑色鞋油用于自己的黑色光面皮革正装鞋。这是用于鞋子颜色护理和增亮的产品。请选与鞋子匹配的颜色，不要用于其他皮革制品，并先在不显眼处试用。
 
 ## M.MOWBRAY STAIN REMOVER
 
-价格: 约700日元
+![M.MOWBRAY Stain Remover](image4.webp)
 
-![image4.JPEG](image4.webp)
+**购买时的大致价格（2024年10月，JPY）: 700**
 
-这是买鞋刷时附赠的。
-用于鞋子的水性清洁剂。能去除皮革的污垢。
-用布蘸取充足的清洁剂，然后轻轻擦拭皮革即可去除污垢。
+制造商将其说明为鞋用水性清洁剂，并不建议用于包或钱包。使用前充分摇匀，在布上取少量，先于不显眼处试用，再轻轻擦拭。不要让皮革浸透。
+
+## 制造商产品信息
+
+- [M.MOWBRAY Delicate Cream](https://m-mowbray.com/m-mowbray-delicate-cream-lp/)
+- [Collonil 1909 产品系列](https://www.collonil.com/en/product-world/collonil-1909/)
+- [M.MOWBRAY Shoe Cream Jar](https://shop.m-mowbray.com/SHOP/2024.html)
+- [M.MOWBRAY Stain Remover](https://shop.m-mowbray.com/SHOP/3022.html)

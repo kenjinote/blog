@@ -1,0 +1,488 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/バースデイパラドックスとは/index.ar.md": {
+      "source": "post/バースデイパラドックスとは/index.md",
+      "sourceHash": "4b2881d58fa87b873e239b889f515aee1c815c18e48841b5f3c28b430d37f411",
+      "translationHash": "2e1eb6e759c53bbc2e7196b9a4af7ef02a14c23c33e75ce7fa401d7c43c95479",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared each full translation with the Japanese source; clarified the event as a match between any pair in the group rather than a match with one fixed person, and stated the 365-day model assumptions."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terms for shared birthday, independent events, equal likelihood, leap day, complement probability, and the pigeonhole principle."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified the no-match product for 1 ≤ n ≤ 365, its complement, certainty when n > 365, and the listed percentages for groups of 10, 20, 23, 30, and 70."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code is present. The untagged formula block is plain mathematical notation and is not code."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked each language link to the corresponding full explanation bundle and verified the Columbia lecture and Wolfram MathWorld references. Corrected the Korean link that used the Japanese title as a URL slug."
+        }
+      },
+      "summary": "Added the independent, uniform 365-day assumptions and excluded leap days; limited the product formula to n ≤ 365 and explained certainty for n > 365; clarified that any pair may match, added the 253-pair intuition, and replaced the Wikipedia reference with Columbia and Wolfram sources in every locale.",
+      "limitations": [
+        "AI review by Codex; no independent native-speaker or probability educator sign-off is claimed.",
+        "Applies only to the exact source and translation hashes recorded in this evidence file.",
+        "The model ignores leap day and assumes independent, equally likely birthdays; actual birth dates are not perfectly uniform.",
+        "Thai translation is absent and was not reviewed.",
+        "Build, deployment, and post-publication checks remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/バースデイパラドックスとは/index.de.md": {
+      "source": "post/バースデイパラドックスとは/index.md",
+      "sourceHash": "4b2881d58fa87b873e239b889f515aee1c815c18e48841b5f3c28b430d37f411",
+      "translationHash": "12176d3d1b83d18d8331f11662ef1623faa5095143f6fdd98cbe1895978a4555",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared each full translation with the Japanese source; clarified the event as a match between any pair in the group rather than a match with one fixed person, and stated the 365-day model assumptions."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terms for shared birthday, independent events, equal likelihood, leap day, complement probability, and the pigeonhole principle."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified the no-match product for 1 ≤ n ≤ 365, its complement, certainty when n > 365, and the listed percentages for groups of 10, 20, 23, 30, and 70."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code is present. The untagged formula block is plain mathematical notation and is not code."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked each language link to the corresponding full explanation bundle and verified the Columbia lecture and Wolfram MathWorld references. Corrected the Korean link that used the Japanese title as a URL slug."
+        }
+      },
+      "summary": "Added the independent, uniform 365-day assumptions and excluded leap days; limited the product formula to n ≤ 365 and explained certainty for n > 365; clarified that any pair may match, added the 253-pair intuition, and replaced the Wikipedia reference with Columbia and Wolfram sources in every locale.",
+      "limitations": [
+        "AI review by Codex; no independent native-speaker or probability educator sign-off is claimed.",
+        "Applies only to the exact source and translation hashes recorded in this evidence file.",
+        "The model ignores leap day and assumes independent, equally likely birthdays; actual birth dates are not perfectly uniform.",
+        "Thai translation is absent and was not reviewed.",
+        "Build, deployment, and post-publication checks remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/バースデイパラドックスとは/index.en.md": {
+      "source": "post/バースデイパラドックスとは/index.md",
+      "sourceHash": "4b2881d58fa87b873e239b889f515aee1c815c18e48841b5f3c28b430d37f411",
+      "translationHash": "c6afb1d01bb7a36166e81f202a663a12ad9ca56e1748ff747aa5dffa37a24321",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared each full translation with the Japanese source; clarified the event as a match between any pair in the group rather than a match with one fixed person, and stated the 365-day model assumptions."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terms for shared birthday, independent events, equal likelihood, leap day, complement probability, and the pigeonhole principle."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified the no-match product for 1 ≤ n ≤ 365, its complement, certainty when n > 365, and the listed percentages for groups of 10, 20, 23, 30, and 70."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code is present. The untagged formula block is plain mathematical notation and is not code."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked each language link to the corresponding full explanation bundle and verified the Columbia lecture and Wolfram MathWorld references. Corrected the Korean link that used the Japanese title as a URL slug."
+        }
+      },
+      "summary": "Added the independent, uniform 365-day assumptions and excluded leap days; limited the product formula to n ≤ 365 and explained certainty for n > 365; clarified that any pair may match, added the 253-pair intuition, and replaced the Wikipedia reference with Columbia and Wolfram sources in every locale.",
+      "limitations": [
+        "AI review by Codex; no independent native-speaker or probability educator sign-off is claimed.",
+        "Applies only to the exact source and translation hashes recorded in this evidence file.",
+        "The model ignores leap day and assumes independent, equally likely birthdays; actual birth dates are not perfectly uniform.",
+        "Thai translation is absent and was not reviewed.",
+        "Build, deployment, and post-publication checks remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/バースデイパラドックスとは/index.es.md": {
+      "source": "post/バースデイパラドックスとは/index.md",
+      "sourceHash": "4b2881d58fa87b873e239b889f515aee1c815c18e48841b5f3c28b430d37f411",
+      "translationHash": "c9890569221678d79dda30cea86c4363379dd912f4934ddd01a6b712e46bc7ba",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared each full translation with the Japanese source; clarified the event as a match between any pair in the group rather than a match with one fixed person, and stated the 365-day model assumptions."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terms for shared birthday, independent events, equal likelihood, leap day, complement probability, and the pigeonhole principle."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified the no-match product for 1 ≤ n ≤ 365, its complement, certainty when n > 365, and the listed percentages for groups of 10, 20, 23, 30, and 70."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code is present. The untagged formula block is plain mathematical notation and is not code."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked each language link to the corresponding full explanation bundle and verified the Columbia lecture and Wolfram MathWorld references. Corrected the Korean link that used the Japanese title as a URL slug."
+        }
+      },
+      "summary": "Added the independent, uniform 365-day assumptions and excluded leap days; limited the product formula to n ≤ 365 and explained certainty for n > 365; clarified that any pair may match, added the 253-pair intuition, and replaced the Wikipedia reference with Columbia and Wolfram sources in every locale.",
+      "limitations": [
+        "AI review by Codex; no independent native-speaker or probability educator sign-off is claimed.",
+        "Applies only to the exact source and translation hashes recorded in this evidence file.",
+        "The model ignores leap day and assumes independent, equally likely birthdays; actual birth dates are not perfectly uniform.",
+        "Thai translation is absent and was not reviewed.",
+        "Build, deployment, and post-publication checks remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/バースデイパラドックスとは/index.fr.md": {
+      "source": "post/バースデイパラドックスとは/index.md",
+      "sourceHash": "4b2881d58fa87b873e239b889f515aee1c815c18e48841b5f3c28b430d37f411",
+      "translationHash": "ce034273424ade6c2dafcef58dcbe18d85f84e5e93bb497ee50d5317d4bac43a",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared each full translation with the Japanese source; clarified the event as a match between any pair in the group rather than a match with one fixed person, and stated the 365-day model assumptions."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terms for shared birthday, independent events, equal likelihood, leap day, complement probability, and the pigeonhole principle."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified the no-match product for 1 ≤ n ≤ 365, its complement, certainty when n > 365, and the listed percentages for groups of 10, 20, 23, 30, and 70."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code is present. The untagged formula block is plain mathematical notation and is not code."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked each language link to the corresponding full explanation bundle and verified the Columbia lecture and Wolfram MathWorld references. Corrected the Korean link that used the Japanese title as a URL slug."
+        }
+      },
+      "summary": "Added the independent, uniform 365-day assumptions and excluded leap days; limited the product formula to n ≤ 365 and explained certainty for n > 365; clarified that any pair may match, added the 253-pair intuition, and replaced the Wikipedia reference with Columbia and Wolfram sources in every locale.",
+      "limitations": [
+        "AI review by Codex; no independent native-speaker or probability educator sign-off is claimed.",
+        "Applies only to the exact source and translation hashes recorded in this evidence file.",
+        "The model ignores leap day and assumes independent, equally likely birthdays; actual birth dates are not perfectly uniform.",
+        "Thai translation is absent and was not reviewed.",
+        "Build, deployment, and post-publication checks remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/バースデイパラドックスとは/index.hi.md": {
+      "source": "post/バースデイパラドックスとは/index.md",
+      "sourceHash": "4b2881d58fa87b873e239b889f515aee1c815c18e48841b5f3c28b430d37f411",
+      "translationHash": "039c717deb15d37407c34e09eba2bae7b05ef17eb438b8675fb15c1cbb4d02d4",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared each full translation with the Japanese source; clarified the event as a match between any pair in the group rather than a match with one fixed person, and stated the 365-day model assumptions."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terms for shared birthday, independent events, equal likelihood, leap day, complement probability, and the pigeonhole principle."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified the no-match product for 1 ≤ n ≤ 365, its complement, certainty when n > 365, and the listed percentages for groups of 10, 20, 23, 30, and 70."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code is present. The untagged formula block is plain mathematical notation and is not code."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked each language link to the corresponding full explanation bundle and verified the Columbia lecture and Wolfram MathWorld references. Corrected the Korean link that used the Japanese title as a URL slug."
+        }
+      },
+      "summary": "Added the independent, uniform 365-day assumptions and excluded leap days; limited the product formula to n ≤ 365 and explained certainty for n > 365; clarified that any pair may match, added the 253-pair intuition, and replaced the Wikipedia reference with Columbia and Wolfram sources in every locale.",
+      "limitations": [
+        "AI review by Codex; no independent native-speaker or probability educator sign-off is claimed.",
+        "Applies only to the exact source and translation hashes recorded in this evidence file.",
+        "The model ignores leap day and assumes independent, equally likely birthdays; actual birth dates are not perfectly uniform.",
+        "Thai translation is absent and was not reviewed.",
+        "Build, deployment, and post-publication checks remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/バースデイパラドックスとは/index.id.md": {
+      "source": "post/バースデイパラドックスとは/index.md",
+      "sourceHash": "4b2881d58fa87b873e239b889f515aee1c815c18e48841b5f3c28b430d37f411",
+      "translationHash": "b72c5129243d781e2035a82fa2bfe7fcb5282d7c8bdf02807a6714f9f32f22db",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared each full translation with the Japanese source; clarified the event as a match between any pair in the group rather than a match with one fixed person, and stated the 365-day model assumptions."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terms for shared birthday, independent events, equal likelihood, leap day, complement probability, and the pigeonhole principle."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified the no-match product for 1 ≤ n ≤ 365, its complement, certainty when n > 365, and the listed percentages for groups of 10, 20, 23, 30, and 70."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code is present. The untagged formula block is plain mathematical notation and is not code."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked each language link to the corresponding full explanation bundle and verified the Columbia lecture and Wolfram MathWorld references. Corrected the Korean link that used the Japanese title as a URL slug."
+        }
+      },
+      "summary": "Added the independent, uniform 365-day assumptions and excluded leap days; limited the product formula to n ≤ 365 and explained certainty for n > 365; clarified that any pair may match, added the 253-pair intuition, and replaced the Wikipedia reference with Columbia and Wolfram sources in every locale.",
+      "limitations": [
+        "AI review by Codex; no independent native-speaker or probability educator sign-off is claimed.",
+        "Applies only to the exact source and translation hashes recorded in this evidence file.",
+        "The model ignores leap day and assumes independent, equally likely birthdays; actual birth dates are not perfectly uniform.",
+        "Thai translation is absent and was not reviewed.",
+        "Build, deployment, and post-publication checks remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/バースデイパラドックスとは/index.ko.md": {
+      "source": "post/バースデイパラドックスとは/index.md",
+      "sourceHash": "4b2881d58fa87b873e239b889f515aee1c815c18e48841b5f3c28b430d37f411",
+      "translationHash": "3f8f143803c0e90ae48ff12612bc278a7998a6e27834ccf0864ccf94e84515c4",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared each full translation with the Japanese source; clarified the event as a match between any pair in the group rather than a match with one fixed person, and stated the 365-day model assumptions."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terms for shared birthday, independent events, equal likelihood, leap day, complement probability, and the pigeonhole principle."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified the no-match product for 1 ≤ n ≤ 365, its complement, certainty when n > 365, and the listed percentages for groups of 10, 20, 23, 30, and 70."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code is present. The untagged formula block is plain mathematical notation and is not code."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked each language link to the corresponding full explanation bundle and verified the Columbia lecture and Wolfram MathWorld references. Corrected the Korean link that used the Japanese title as a URL slug."
+        }
+      },
+      "summary": "Added the independent, uniform 365-day assumptions and excluded leap days; limited the product formula to n ≤ 365 and explained certainty for n > 365; clarified that any pair may match, added the 253-pair intuition, and replaced the Wikipedia reference with Columbia and Wolfram sources in every locale.",
+      "limitations": [
+        "AI review by Codex; no independent native-speaker or probability educator sign-off is claimed.",
+        "Applies only to the exact source and translation hashes recorded in this evidence file.",
+        "The model ignores leap day and assumes independent, equally likely birthdays; actual birth dates are not perfectly uniform.",
+        "Thai translation is absent and was not reviewed.",
+        "Build, deployment, and post-publication checks remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/バースデイパラドックスとは/index.pt.md": {
+      "source": "post/バースデイパラドックスとは/index.md",
+      "sourceHash": "4b2881d58fa87b873e239b889f515aee1c815c18e48841b5f3c28b430d37f411",
+      "translationHash": "c4b0f2c7605e9794be0ccb3dcc31063ab64951868652d7a34dd2eed9dbe57a50",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared each full translation with the Japanese source; clarified the event as a match between any pair in the group rather than a match with one fixed person, and stated the 365-day model assumptions."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terms for shared birthday, independent events, equal likelihood, leap day, complement probability, and the pigeonhole principle."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified the no-match product for 1 ≤ n ≤ 365, its complement, certainty when n > 365, and the listed percentages for groups of 10, 20, 23, 30, and 70."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code is present. The untagged formula block is plain mathematical notation and is not code."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked each language link to the corresponding full explanation bundle and verified the Columbia lecture and Wolfram MathWorld references. Corrected the Korean link that used the Japanese title as a URL slug."
+        }
+      },
+      "summary": "Added the independent, uniform 365-day assumptions and excluded leap days; limited the product formula to n ≤ 365 and explained certainty for n > 365; clarified that any pair may match, added the 253-pair intuition, and replaced the Wikipedia reference with Columbia and Wolfram sources in every locale.",
+      "limitations": [
+        "AI review by Codex; no independent native-speaker or probability educator sign-off is claimed.",
+        "Applies only to the exact source and translation hashes recorded in this evidence file.",
+        "The model ignores leap day and assumes independent, equally likely birthdays; actual birth dates are not perfectly uniform.",
+        "Thai translation is absent and was not reviewed.",
+        "Build, deployment, and post-publication checks remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/バースデイパラドックスとは/index.ru.md": {
+      "source": "post/バースデイパラドックスとは/index.md",
+      "sourceHash": "4b2881d58fa87b873e239b889f515aee1c815c18e48841b5f3c28b430d37f411",
+      "translationHash": "e9988a33f3957e2f873672d1c991e0e9a4bace65d480f93772cfae98a87e4501",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared each full translation with the Japanese source; clarified the event as a match between any pair in the group rather than a match with one fixed person, and stated the 365-day model assumptions."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terms for shared birthday, independent events, equal likelihood, leap day, complement probability, and the pigeonhole principle."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified the no-match product for 1 ≤ n ≤ 365, its complement, certainty when n > 365, and the listed percentages for groups of 10, 20, 23, 30, and 70."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code is present. The untagged formula block is plain mathematical notation and is not code."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked each language link to the corresponding full explanation bundle and verified the Columbia lecture and Wolfram MathWorld references. Corrected the Korean link that used the Japanese title as a URL slug."
+        }
+      },
+      "summary": "Added the independent, uniform 365-day assumptions and excluded leap days; limited the product formula to n ≤ 365 and explained certainty for n > 365; clarified that any pair may match, added the 253-pair intuition, and replaced the Wikipedia reference with Columbia and Wolfram sources in every locale.",
+      "limitations": [
+        "AI review by Codex; no independent native-speaker or probability educator sign-off is claimed.",
+        "Applies only to the exact source and translation hashes recorded in this evidence file.",
+        "The model ignores leap day and assumes independent, equally likely birthdays; actual birth dates are not perfectly uniform.",
+        "Thai translation is absent and was not reviewed.",
+        "Build, deployment, and post-publication checks remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/バースデイパラドックスとは/index.zh-cn.md": {
+      "source": "post/バースデイパラドックスとは/index.md",
+      "sourceHash": "4b2881d58fa87b873e239b889f515aee1c815c18e48841b5f3c28b430d37f411",
+      "translationHash": "6d3ef53bfe03632fdbd2c6e7664cea91077a1976571eb58b00867103b5f922d0",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared each full translation with the Japanese source; clarified the event as a match between any pair in the group rather than a match with one fixed person, and stated the 365-day model assumptions."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terms for shared birthday, independent events, equal likelihood, leap day, complement probability, and the pigeonhole principle."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified the no-match product for 1 ≤ n ≤ 365, its complement, certainty when n > 365, and the listed percentages for groups of 10, 20, 23, 30, and 70."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code is present. The untagged formula block is plain mathematical notation and is not code."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked each language link to the corresponding full explanation bundle and verified the Columbia lecture and Wolfram MathWorld references. Corrected the Korean link that used the Japanese title as a URL slug."
+        }
+      },
+      "summary": "Added the independent, uniform 365-day assumptions and excluded leap days; limited the product formula to n ≤ 365 and explained certainty for n > 365; clarified that any pair may match, added the 253-pair intuition, and replaced the Wikipedia reference with Columbia and Wolfram sources in every locale.",
+      "limitations": [
+        "AI review by Codex; no independent native-speaker or probability educator sign-off is claimed.",
+        "Applies only to the exact source and translation hashes recorded in this evidence file.",
+        "The model ignores leap day and assumes independent, equally likely birthdays; actual birth dates are not perfectly uniform.",
+        "Thai translation is absent and was not reviewed.",
+        "Build, deployment, and post-publication checks remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/バースデイパラドックスとは/index.zh-tw.md": {
+      "source": "post/バースデイパラドックスとは/index.md",
+      "sourceHash": "4b2881d58fa87b873e239b889f515aee1c815c18e48841b5f3c28b430d37f411",
+      "translationHash": "e643c015854b8590a0474db5470560522bc740c2c37fed77f912e0593e2b80fc",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared each full translation with the Japanese source; clarified the event as a match between any pair in the group rather than a match with one fixed person, and stated the 365-day model assumptions."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terms for shared birthday, independent events, equal likelihood, leap day, complement probability, and the pigeonhole principle."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified the no-match product for 1 ≤ n ≤ 365, its complement, certainty when n > 365, and the listed percentages for groups of 10, 20, 23, 30, and 70."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code is present. The untagged formula block is plain mathematical notation and is not code."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked each language link to the corresponding full explanation bundle and verified the Columbia lecture and Wolfram MathWorld references. Corrected the Korean link that used the Japanese title as a URL slug."
+        }
+      },
+      "summary": "Added the independent, uniform 365-day assumptions and excluded leap days; limited the product formula to n ≤ 365 and explained certainty for n > 365; clarified that any pair may match, added the 253-pair intuition, and replaced the Wikipedia reference with Columbia and Wolfram sources in every locale.",
+      "limitations": [
+        "AI review by Codex; no independent native-speaker or probability educator sign-off is claimed.",
+        "Applies only to the exact source and translation hashes recorded in this evidence file.",
+        "The model ignores leap day and assumes independent, equally likely birthdays; actual birth dates are not perfectly uniform.",
+        "Thai translation is absent and was not reviewed.",
+        "Build, deployment, and post-publication checks remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    }
+  },
+  "build": {
+    "date": "2026-12-16",
+    "reviewer": "Codex (AI)",
+    "reviewKind": "ai",
+    "command": "hugo --contentDir <temporary content directory containing these five reviewed article bundles> --destination <temporary output> --minify --disableKinds home,section,taxonomy,term,RSS,sitemap,robotsTXT",
+    "hugoVersion": "hugo v0.139.0-dacef0df92a9a20072b4eaa42003e1a63ace8f41+extended windows/amd64 BuildDate=2024-11-18T16:17:45Z VendorInfo=gohugoio",
+    "result": "success",
+    "generatedLocalizedArticlePages": 13,
+    "staticHtmlChecks": "All 13 pages passed language, canonical, 14 unique hreflang and target, image-alt, duplicate-ID, and replacement-character checks.",
+    "evidence": "docs/translation-review/post/バースデイパラドックスとは/render-2026-12-16.json",
+    "limitations": [
+      "This isolated article-slice build does not validate the complete production site, JavaScript behavior, visual rendering, accessibility with assistive technology, publication, or live pages.",
+      "Portuguese theme translation warnings are unrelated theme UI strings and were not validated here."
+    ]
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "article": "post/ハノイの塔",
+  "status": "full_scope_ai_review_integrated_unpublished",
+  "updatedAt": "2026-12-16",
+  "reviewer": "Codex (AI)",
+  "source": "post/ハノイの塔/index.md",
+  "sourceHash": "55190975c9022ee74631ac8a2568e11684ecf43a7d0bbc6701f6ef10fb45035f",
+  "translationsAvailable": [
+    "content/post/ハノイの塔/index.ar.md",
+    "content/post/ハノイの塔/index.de.md",
+    "content/post/ハノイの塔/index.en.md",
+    "content/post/ハノイの塔/index.es.md",
+    "content/post/ハノイの塔/index.fr.md",
+    "content/post/ハノイの塔/index.hi.md",
+    "content/post/ハノイの塔/index.id.md",
+    "content/post/ハノイの塔/index.ko.md",
+    "content/post/ハノイの塔/index.pt.md",
+    "content/post/ハノイの塔/index.ru.md",
+    "content/post/ハノイの塔/index.zh-cn.md",
+    "content/post/ハノイの塔/index.zh-tw.md"
+  ],
+  "translationsReviewedByAI": [
+    "post/ハノイの塔/index.ar.md",
+    "post/ハノイの塔/index.de.md",
+    "post/ハノイの塔/index.en.md",
+    "post/ハノイの塔/index.es.md",
+    "post/ハノイの塔/index.fr.md",
+    "post/ハノイの塔/index.hi.md",
+    "post/ハノイの塔/index.id.md",
+    "post/ハノイの塔/index.ko.md",
+    "post/ハノイの塔/index.pt.md",
+    "post/ハノイの塔/index.ru.md",
+    "post/ハノイの塔/index.zh-cn.md",
+    "post/ハノイの塔/index.zh-tw.md"
+  ],
+  "translationsRecorded": [
+    "post/ハノイの塔/index.ar.md",
+    "post/ハノイの塔/index.de.md",
+    "post/ハノイの塔/index.en.md",
+    "post/ハノイの塔/index.es.md",
+    "post/ハノイの塔/index.fr.md",
+    "post/ハノイの塔/index.hi.md",
+    "post/ハノイの塔/index.id.md",
+    "post/ハノイの塔/index.ko.md",
+    "post/ハノイの塔/index.pt.md",
+    "post/ハノイの塔/index.ru.md",
+    "post/ハノイの塔/index.zh-cn.md",
+    "post/ハノイの塔/index.zh-tw.md"
+  ],
+  "validation": [
+    "2026-12-12: Reviewed all 12 available translations against Japanese source. Each contains four H2 sections, two code blocks (Python and output), matching solution logic, and 64-disk move/time figures. Corrected ambiguous Spanish thousands punctuation and standardized Traditional Chinese 河內塔 terminology. AI evidence records exact normalized source/translation hashes.",
+    "2026-12-12: Article-only Hugo production build succeeded. The 13 localized article pages each have matching html lang, one canonical URL, and 14 unique hreflang links (13 locales plus x-default)."
+  ],
+  "remaining": [],
+  "hashConvention": "SHA-256 of UTF-8 text after CRLF-to-LF normalization, matching scripts/translation_reviews.py.",
+  "reviewEvidence": "docs/translation-review/post/ハノイの塔/review.json",
+  "translationsRead": [
+    "content/post/ハノイの塔/index.ar.md",
+    "content/post/ハノイの塔/index.de.md",
+    "content/post/ハノイの塔/index.en.md",
+    "content/post/ハノイの塔/index.es.md",
+    "content/post/ハノイの塔/index.fr.md",
+    "content/post/ハノイの塔/index.hi.md",
+    "content/post/ハノイの塔/index.id.md",
+    "content/post/ハノイの塔/index.ko.md",
+    "content/post/ハノイの塔/index.pt.md",
+    "content/post/ハノイの塔/index.ru.md",
+    "content/post/ハノイの塔/index.zh-cn.md",
+    "content/post/ハノイの塔/index.zh-tw.md"
+  ],
+  "translationsReviewed": [
+    "content/post/ハノイの塔/index.ar.md",
+    "content/post/ハノイの塔/index.de.md",
+    "content/post/ハノイの塔/index.en.md",
+    "content/post/ハノイの塔/index.es.md",
+    "content/post/ハノイの塔/index.fr.md",
+    "content/post/ハノイの塔/index.hi.md",
+    "content/post/ハノイの塔/index.id.md",
+    "content/post/ハノイの塔/index.ko.md",
+    "content/post/ハノイの塔/index.pt.md",
+    "content/post/ハノイの塔/index.ru.md",
+    "content/post/ハノイの塔/index.zh-cn.md",
+    "content/post/ハノイの塔/index.zh-tw.md"
+  ],
+  "reviewedTranslationCount": 12,
+  "buildEvidence": "docs/translation-review/post/ハノイの塔/render-2026-12-16.json",
+  "partialWork": {
+    "renderCheck": "Isolated article-slice Hugo build passed for all 13 available language pages. Full production build, visual or assistive-technology review, publication and live verification remain outstanding."
+  }
+}

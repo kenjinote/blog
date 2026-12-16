@@ -1,6 +1,5 @@
 ---
 title: '什麼是生日悖論？為什麼23人中有人生日相同的機率超過50%'
-date: "2026-09-24T19:44:38+09:00"
 slug: "バースデイ悖論とは"
 date: 2024-04-02T01:20:50+09:00
 tags: ["數學", "悖論"]
@@ -20,6 +19,8 @@ description: '只要聚集23人，有人生日相同的機率就高達50%以上�
 
 但這 **真的是50%以上。** 
 
+
+閱讀完整推導: [生日悖論：完整說明](/zh-tw/p/birthday-paradox/)
 ---
 
 ## 為什麼會發生這種事呢？
@@ -29,9 +30,15 @@ description: '只要聚集23人，有人生日相同的機率就高達50%以上�
 
 當人數為「n」時， **沒有人生日相同的機率** 可以用以下公式計算：
 
-```
+此計算假設每個人的生日彼此獨立，且365天出現的機率相同，並忽略閏日。實際出生日期並非完全均勻分布。
+
+1 ≤ n ≤ 365:
+
+```text
 P(沒有人相同) = 365/365 × 364/365 × 363/365 × ... × (365 - n + 1)/365
 ```
+
+當 n > 365 時，生日相同的機率為1。
 
 將這個結果用1去減，就可以得出「有人生日相同的機率」。
 
@@ -52,6 +59,8 @@ P(沒有人相同) = 365/365 × 364/365 × 363/365 × ... × (365 - n + 1)/365
 
 ---
 
+此處計算的是群體中任意兩人生日相同的機率，而不是某位指定的人與他人生日相同的機率。23人之間共有253種可能配對。人數超過365時，依據抽屜原理必定有人同一天生日。
+
 ## 總結：直覺與數學的落差很有趣
 
 「[生日悖論](/zh-tw/p/birthday-paradox/)」是個有趣的例子，展示了我們的直覺與實際數學機率之間的落差。
@@ -61,4 +70,5 @@ P(沒有人相同) = 365/365 × 364/365 × 363/365 × ... × (365 - n + 1)/365
 
 ## 參考連結
 
-* [生日悖論（Wikipedia）](https://ja.wikipedia.org/wiki/%E8%AA%95%E7%94%9F%E6%97%A5%E3%81%AE%E3%83%91%E3%83%A9%E3%83%89%E3%83%83%E3%82%AF%E3%82%B9)
+- [Columbia University: The birthday problem (uniform 365-day model and 23-person calculation)](https://www.cs.columbia.edu/~gtchuang/discrete/lectures/Lecture17.pdf)
+- [Wolfram MathWorld: Birthday Problem (general formula and assumptions)](https://mathworld.wolfram.com/BirthdayProblem.html)

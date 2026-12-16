@@ -30145,6 +30145,606 @@
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/コンピュータの基本知識/review.json",
       "evidenceHash": "2af979d12cd5f24bd6fc9c267dcb051d30e47c66b482ff0f312e6c066328b372"
+    },
+    "post/ハノイの塔/index.ar.md": {
+      "source": "post/ハノイの塔/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "55190975c9022ee74631ac8a2568e11684ecf43a7d0bbc6701f6ef10fb45035f",
+      "translationHash": "7c2e07e9e2f9446393e67f5f3aaebc0d59f29c3a2ffd253c013d544623b784a0",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/ハノイの塔/review.json",
+      "evidenceHash": "a724e4ba4511f11309b988cd7df0f0160026c3d222260d802c353e4cf2ea8eef"
+    },
+    "post/ハノイの塔/index.de.md": {
+      "source": "post/ハノイの塔/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "55190975c9022ee74631ac8a2568e11684ecf43a7d0bbc6701f6ef10fb45035f",
+      "translationHash": "4e8bbd774caa200f65c5695cc9f81f18a7537c7e500c6fe2b65a9a106b25dcaf",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/ハノイの塔/review.json",
+      "evidenceHash": "a724e4ba4511f11309b988cd7df0f0160026c3d222260d802c353e4cf2ea8eef"
+    },
+    "post/ハノイの塔/index.en.md": {
+      "source": "post/ハノイの塔/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "55190975c9022ee74631ac8a2568e11684ecf43a7d0bbc6701f6ef10fb45035f",
+      "translationHash": "422682252bea2179efc84d9dbbca77eb64e3eb59669ebbe4313f62fed7e1a0a9",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/ハノイの塔/review.json",
+      "evidenceHash": "a724e4ba4511f11309b988cd7df0f0160026c3d222260d802c353e4cf2ea8eef"
+    },
+    "post/ハノイの塔/index.es.md": {
+      "source": "post/ハノイの塔/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "55190975c9022ee74631ac8a2568e11684ecf43a7d0bbc6701f6ef10fb45035f",
+      "translationHash": "750c8284d91cb3dd1cb32a4b8c591c7c4590a3e4379299aa3b1f6248f4c58ea7",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/ハノイの塔/review.json",
+      "evidenceHash": "a724e4ba4511f11309b988cd7df0f0160026c3d222260d802c353e4cf2ea8eef"
+    },
+    "post/ハノイの塔/index.fr.md": {
+      "source": "post/ハノイの塔/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "55190975c9022ee74631ac8a2568e11684ecf43a7d0bbc6701f6ef10fb45035f",
+      "translationHash": "07c2476c96d02fe5ec72a0fdbe960a9031aa744456aace773e7a79ace487a132",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/ハノイの塔/review.json",
+      "evidenceHash": "a724e4ba4511f11309b988cd7df0f0160026c3d222260d802c353e4cf2ea8eef"
+    },
+    "post/ハノイの塔/index.hi.md": {
+      "source": "post/ハノイの塔/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "55190975c9022ee74631ac8a2568e11684ecf43a7d0bbc6701f6ef10fb45035f",
+      "translationHash": "ed4541ee0b8a7b16c362ef9884d9231557cb664ceb387f6aafd9b21817b52361",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/ハノイの塔/review.json",
+      "evidenceHash": "a724e4ba4511f11309b988cd7df0f0160026c3d222260d802c353e4cf2ea8eef"
+    },
+    "post/ハノイの塔/index.id.md": {
+      "source": "post/ハノイの塔/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "55190975c9022ee74631ac8a2568e11684ecf43a7d0bbc6701f6ef10fb45035f",
+      "translationHash": "c5b5f0f5ae5d3e2e4672efb987be4b29f78673ee14f3fb64019a1f0400c8bab6",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/ハノイの塔/review.json",
+      "evidenceHash": "a724e4ba4511f11309b988cd7df0f0160026c3d222260d802c353e4cf2ea8eef"
+    },
+    "post/ハノイの塔/index.ko.md": {
+      "source": "post/ハノイの塔/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "55190975c9022ee74631ac8a2568e11684ecf43a7d0bbc6701f6ef10fb45035f",
+      "translationHash": "d996e0197170af6e2f310573c64bedf893c1358372a4ee5c08151cce6f2e08c7",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/ハノイの塔/review.json",
+      "evidenceHash": "a724e4ba4511f11309b988cd7df0f0160026c3d222260d802c353e4cf2ea8eef"
+    },
+    "post/ハノイの塔/index.pt.md": {
+      "source": "post/ハノイの塔/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "55190975c9022ee74631ac8a2568e11684ecf43a7d0bbc6701f6ef10fb45035f",
+      "translationHash": "28881644cc8e80342e8b0a89bf16f4594e0178279f082d11ad8c18d071da6852",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/ハノイの塔/review.json",
+      "evidenceHash": "a724e4ba4511f11309b988cd7df0f0160026c3d222260d802c353e4cf2ea8eef"
+    },
+    "post/ハノイの塔/index.ru.md": {
+      "source": "post/ハノイの塔/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "55190975c9022ee74631ac8a2568e11684ecf43a7d0bbc6701f6ef10fb45035f",
+      "translationHash": "016026f323c7905cb8e29babca8ac0314e42c6f51778801658b28d502230b941",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/ハノイの塔/review.json",
+      "evidenceHash": "a724e4ba4511f11309b988cd7df0f0160026c3d222260d802c353e4cf2ea8eef"
+    },
+    "post/ハノイの塔/index.zh-cn.md": {
+      "source": "post/ハノイの塔/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "55190975c9022ee74631ac8a2568e11684ecf43a7d0bbc6701f6ef10fb45035f",
+      "translationHash": "50c53696ce34a8a4f7c64360ea133da8d90d8159d8e2255b93c9c8d3fd3e29c4",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/ハノイの塔/review.json",
+      "evidenceHash": "a724e4ba4511f11309b988cd7df0f0160026c3d222260d802c353e4cf2ea8eef"
+    },
+    "post/ハノイの塔/index.zh-tw.md": {
+      "source": "post/ハノイの塔/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "55190975c9022ee74631ac8a2568e11684ecf43a7d0bbc6701f6ef10fb45035f",
+      "translationHash": "ef34e6f6bb16c129a1dc3f21e01c857bb48d1bcbe838d84ff4a6741ee605bd79",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/ハノイの塔/review.json",
+      "evidenceHash": "a724e4ba4511f11309b988cd7df0f0160026c3d222260d802c353e4cf2ea8eef"
+    },
+    "post/ハンロンの剃刀/index.ar.md": {
+      "source": "post/ハンロンの剃刀/index.md",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "2cc4463aab2733a92b6633f05868d06b34b8ebf252fabaa8dffc42a3e84ff15b",
+      "translationHash": "d58840258d1ef5627be808c4e356b580f1461b6164ccb6c7993050a8eae5cc78",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/ハンロンの剃刀/review.json",
+      "evidenceHash": "86c59b0acfbb77dd1769fc498f7b67ce335ed2bdbd79eddfe59dbdd06a95b14f"
+    },
+    "post/ハンロンの剃刀/index.de.md": {
+      "source": "post/ハンロンの剃刀/index.md",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "2cc4463aab2733a92b6633f05868d06b34b8ebf252fabaa8dffc42a3e84ff15b",
+      "translationHash": "0da5e54b0cbbdcff509475b071599ff2521684083607f0ed9cc3e06dd1d63a9f",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/ハンロンの剃刀/review.json",
+      "evidenceHash": "86c59b0acfbb77dd1769fc498f7b67ce335ed2bdbd79eddfe59dbdd06a95b14f"
+    },
+    "post/ハンロンの剃刀/index.en.md": {
+      "source": "post/ハンロンの剃刀/index.md",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "2cc4463aab2733a92b6633f05868d06b34b8ebf252fabaa8dffc42a3e84ff15b",
+      "translationHash": "1b4ad8b46a24435a80dfa274e0d55bd90c291bd1433a6f1cd3c76a90f8b78779",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/ハンロンの剃刀/review.json",
+      "evidenceHash": "86c59b0acfbb77dd1769fc498f7b67ce335ed2bdbd79eddfe59dbdd06a95b14f"
+    },
+    "post/ハンロンの剃刀/index.es.md": {
+      "source": "post/ハンロンの剃刀/index.md",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "2cc4463aab2733a92b6633f05868d06b34b8ebf252fabaa8dffc42a3e84ff15b",
+      "translationHash": "a44ea9f58d03af3505e693b32a80d1eaf2cfb68709c6332cc76c2ed1791b7f32",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/ハンロンの剃刀/review.json",
+      "evidenceHash": "86c59b0acfbb77dd1769fc498f7b67ce335ed2bdbd79eddfe59dbdd06a95b14f"
+    },
+    "post/ハンロンの剃刀/index.fr.md": {
+      "source": "post/ハンロンの剃刀/index.md",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "2cc4463aab2733a92b6633f05868d06b34b8ebf252fabaa8dffc42a3e84ff15b",
+      "translationHash": "da25a72e6f1637ac5e11584aba097ad3c403269b763bbac766154166212f5ea0",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/ハンロンの剃刀/review.json",
+      "evidenceHash": "86c59b0acfbb77dd1769fc498f7b67ce335ed2bdbd79eddfe59dbdd06a95b14f"
+    },
+    "post/ハンロンの剃刀/index.hi.md": {
+      "source": "post/ハンロンの剃刀/index.md",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "2cc4463aab2733a92b6633f05868d06b34b8ebf252fabaa8dffc42a3e84ff15b",
+      "translationHash": "afd4d47b3eed92d934f6ed9ab8cba66f6775a64e67b1b260a5b742a88b9faf61",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/ハンロンの剃刀/review.json",
+      "evidenceHash": "86c59b0acfbb77dd1769fc498f7b67ce335ed2bdbd79eddfe59dbdd06a95b14f"
+    },
+    "post/ハンロンの剃刀/index.id.md": {
+      "source": "post/ハンロンの剃刀/index.md",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "2cc4463aab2733a92b6633f05868d06b34b8ebf252fabaa8dffc42a3e84ff15b",
+      "translationHash": "8e67df02efd7802ab0cc2d12d43efca1efd8b6a27865e4af85c096fb43cf3053",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/ハンロンの剃刀/review.json",
+      "evidenceHash": "86c59b0acfbb77dd1769fc498f7b67ce335ed2bdbd79eddfe59dbdd06a95b14f"
+    },
+    "post/ハンロンの剃刀/index.ko.md": {
+      "source": "post/ハンロンの剃刀/index.md",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "2cc4463aab2733a92b6633f05868d06b34b8ebf252fabaa8dffc42a3e84ff15b",
+      "translationHash": "0b5214c8723ec2d96bf49ba85e495a4a8c7d9fd1894dead5d2460cab279e834d",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/ハンロンの剃刀/review.json",
+      "evidenceHash": "86c59b0acfbb77dd1769fc498f7b67ce335ed2bdbd79eddfe59dbdd06a95b14f"
+    },
+    "post/ハンロンの剃刀/index.pt.md": {
+      "source": "post/ハンロンの剃刀/index.md",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "2cc4463aab2733a92b6633f05868d06b34b8ebf252fabaa8dffc42a3e84ff15b",
+      "translationHash": "5155778d8b6beb1d1d1cb422c68a03641d518bb4680ce6016fd9982f79343579",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/ハンロンの剃刀/review.json",
+      "evidenceHash": "86c59b0acfbb77dd1769fc498f7b67ce335ed2bdbd79eddfe59dbdd06a95b14f"
+    },
+    "post/ハンロンの剃刀/index.ru.md": {
+      "source": "post/ハンロンの剃刀/index.md",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "2cc4463aab2733a92b6633f05868d06b34b8ebf252fabaa8dffc42a3e84ff15b",
+      "translationHash": "3b2d80d0efdbf1f34a3d35ca869a957a9f3fdc810606c2c9947e171cad6a6110",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/ハンロンの剃刀/review.json",
+      "evidenceHash": "86c59b0acfbb77dd1769fc498f7b67ce335ed2bdbd79eddfe59dbdd06a95b14f"
+    },
+    "post/ハンロンの剃刀/index.zh-cn.md": {
+      "source": "post/ハンロンの剃刀/index.md",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "2cc4463aab2733a92b6633f05868d06b34b8ebf252fabaa8dffc42a3e84ff15b",
+      "translationHash": "9a3643f78ddd8e6cb30d6cd3c5cb31f5a121141136454e69139a1728a7061a8e",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/ハンロンの剃刀/review.json",
+      "evidenceHash": "86c59b0acfbb77dd1769fc498f7b67ce335ed2bdbd79eddfe59dbdd06a95b14f"
+    },
+    "post/ハンロンの剃刀/index.zh-tw.md": {
+      "source": "post/ハンロンの剃刀/index.md",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "2cc4463aab2733a92b6633f05868d06b34b8ebf252fabaa8dffc42a3e84ff15b",
+      "translationHash": "3ab0d97407ccdb9383ad45adf083b022eb595c49d3e207864d3a341d88c920c7",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/ハンロンの剃刀/review.json",
+      "evidenceHash": "86c59b0acfbb77dd1769fc498f7b67ce335ed2bdbd79eddfe59dbdd06a95b14f"
+    },
+    "post/バースデイパラドックスとは/index.ar.md": {
+      "source": "post/バースデイパラドックスとは/index.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "4b2881d58fa87b873e239b889f515aee1c815c18e48841b5f3c28b430d37f411",
+      "translationHash": "2e1eb6e759c53bbc2e7196b9a4af7ef02a14c23c33e75ce7fa401d7c43c95479",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/バースデイパラドックスとは/review.json",
+      "evidenceHash": "600272b0127507774ffd5f478f0f7800d5e431c7358a2212d8061e5e8324d5c2"
+    },
+    "post/バースデイパラドックスとは/index.de.md": {
+      "source": "post/バースデイパラドックスとは/index.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "4b2881d58fa87b873e239b889f515aee1c815c18e48841b5f3c28b430d37f411",
+      "translationHash": "12176d3d1b83d18d8331f11662ef1623faa5095143f6fdd98cbe1895978a4555",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/バースデイパラドックスとは/review.json",
+      "evidenceHash": "600272b0127507774ffd5f478f0f7800d5e431c7358a2212d8061e5e8324d5c2"
+    },
+    "post/バースデイパラドックスとは/index.en.md": {
+      "source": "post/バースデイパラドックスとは/index.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "4b2881d58fa87b873e239b889f515aee1c815c18e48841b5f3c28b430d37f411",
+      "translationHash": "c6afb1d01bb7a36166e81f202a663a12ad9ca56e1748ff747aa5dffa37a24321",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/バースデイパラドックスとは/review.json",
+      "evidenceHash": "600272b0127507774ffd5f478f0f7800d5e431c7358a2212d8061e5e8324d5c2"
+    },
+    "post/バースデイパラドックスとは/index.es.md": {
+      "source": "post/バースデイパラドックスとは/index.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "4b2881d58fa87b873e239b889f515aee1c815c18e48841b5f3c28b430d37f411",
+      "translationHash": "c9890569221678d79dda30cea86c4363379dd912f4934ddd01a6b712e46bc7ba",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/バースデイパラドックスとは/review.json",
+      "evidenceHash": "600272b0127507774ffd5f478f0f7800d5e431c7358a2212d8061e5e8324d5c2"
+    },
+    "post/バースデイパラドックスとは/index.fr.md": {
+      "source": "post/バースデイパラドックスとは/index.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "4b2881d58fa87b873e239b889f515aee1c815c18e48841b5f3c28b430d37f411",
+      "translationHash": "ce034273424ade6c2dafcef58dcbe18d85f84e5e93bb497ee50d5317d4bac43a",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/バースデイパラドックスとは/review.json",
+      "evidenceHash": "600272b0127507774ffd5f478f0f7800d5e431c7358a2212d8061e5e8324d5c2"
+    },
+    "post/バースデイパラドックスとは/index.hi.md": {
+      "source": "post/バースデイパラドックスとは/index.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "4b2881d58fa87b873e239b889f515aee1c815c18e48841b5f3c28b430d37f411",
+      "translationHash": "039c717deb15d37407c34e09eba2bae7b05ef17eb438b8675fb15c1cbb4d02d4",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/バースデイパラドックスとは/review.json",
+      "evidenceHash": "600272b0127507774ffd5f478f0f7800d5e431c7358a2212d8061e5e8324d5c2"
+    },
+    "post/バースデイパラドックスとは/index.id.md": {
+      "source": "post/バースデイパラドックスとは/index.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "4b2881d58fa87b873e239b889f515aee1c815c18e48841b5f3c28b430d37f411",
+      "translationHash": "b72c5129243d781e2035a82fa2bfe7fcb5282d7c8bdf02807a6714f9f32f22db",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/バースデイパラドックスとは/review.json",
+      "evidenceHash": "600272b0127507774ffd5f478f0f7800d5e431c7358a2212d8061e5e8324d5c2"
+    },
+    "post/バースデイパラドックスとは/index.ko.md": {
+      "source": "post/バースデイパラドックスとは/index.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "4b2881d58fa87b873e239b889f515aee1c815c18e48841b5f3c28b430d37f411",
+      "translationHash": "3f8f143803c0e90ae48ff12612bc278a7998a6e27834ccf0864ccf94e84515c4",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/バースデイパラドックスとは/review.json",
+      "evidenceHash": "600272b0127507774ffd5f478f0f7800d5e431c7358a2212d8061e5e8324d5c2"
+    },
+    "post/バースデイパラドックスとは/index.pt.md": {
+      "source": "post/バースデイパラドックスとは/index.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "4b2881d58fa87b873e239b889f515aee1c815c18e48841b5f3c28b430d37f411",
+      "translationHash": "c4b0f2c7605e9794be0ccb3dcc31063ab64951868652d7a34dd2eed9dbe57a50",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/バースデイパラドックスとは/review.json",
+      "evidenceHash": "600272b0127507774ffd5f478f0f7800d5e431c7358a2212d8061e5e8324d5c2"
+    },
+    "post/バースデイパラドックスとは/index.ru.md": {
+      "source": "post/バースデイパラドックスとは/index.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "4b2881d58fa87b873e239b889f515aee1c815c18e48841b5f3c28b430d37f411",
+      "translationHash": "e9988a33f3957e2f873672d1c991e0e9a4bace65d480f93772cfae98a87e4501",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/バースデイパラドックスとは/review.json",
+      "evidenceHash": "600272b0127507774ffd5f478f0f7800d5e431c7358a2212d8061e5e8324d5c2"
+    },
+    "post/バースデイパラドックスとは/index.zh-cn.md": {
+      "source": "post/バースデイパラドックスとは/index.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "4b2881d58fa87b873e239b889f515aee1c815c18e48841b5f3c28b430d37f411",
+      "translationHash": "6d3ef53bfe03632fdbd2c6e7664cea91077a1976571eb58b00867103b5f922d0",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/バースデイパラドックスとは/review.json",
+      "evidenceHash": "600272b0127507774ffd5f478f0f7800d5e431c7358a2212d8061e5e8324d5c2"
+    },
+    "post/バースデイパラドックスとは/index.zh-tw.md": {
+      "source": "post/バースデイパラドックスとは/index.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "4b2881d58fa87b873e239b889f515aee1c815c18e48841b5f3c28b430d37f411",
+      "translationHash": "e643c015854b8590a0474db5470560522bc740c2c37fed77f912e0593e2b80fc",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/バースデイパラドックスとは/review.json",
+      "evidenceHash": "600272b0127507774ffd5f478f0f7800d5e431c7358a2212d8061e5e8324d5c2"
+    },
+    "post/入力フォームの必須マークについて/index.ar.md": {
+      "source": "post/入力フォームの必須マークについて/index.md",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "11642253d8a2d2d63eac7dfcb2cefa3cadba8dcf80e1348908f769940679e8b2",
+      "translationHash": "99dcbca6063d46e3e8a5fc439fa9a2edde5fa606438a9ae0408160e3088b5279",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/入力フォームの必須マークについて/review.json",
+      "evidenceHash": "322a4824e2fe1c3abb4c5d97f761d76b73f262e9840267f2e8dc019d5f615deb"
+    },
+    "post/入力フォームの必須マークについて/index.de.md": {
+      "source": "post/入力フォームの必須マークについて/index.md",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "11642253d8a2d2d63eac7dfcb2cefa3cadba8dcf80e1348908f769940679e8b2",
+      "translationHash": "6dffc51fa9b624d3a02415fae14602bc04485196e8672ab8527d3b9cc9385c3e",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/入力フォームの必須マークについて/review.json",
+      "evidenceHash": "322a4824e2fe1c3abb4c5d97f761d76b73f262e9840267f2e8dc019d5f615deb"
+    },
+    "post/入力フォームの必須マークについて/index.en.md": {
+      "source": "post/入力フォームの必須マークについて/index.md",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "11642253d8a2d2d63eac7dfcb2cefa3cadba8dcf80e1348908f769940679e8b2",
+      "translationHash": "b2453d8ea4d2257c32ffc0c93733ab2a7495cb80810b0f2c1b4d98b5cd0ad61f",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/入力フォームの必須マークについて/review.json",
+      "evidenceHash": "322a4824e2fe1c3abb4c5d97f761d76b73f262e9840267f2e8dc019d5f615deb"
+    },
+    "post/入力フォームの必須マークについて/index.es.md": {
+      "source": "post/入力フォームの必須マークについて/index.md",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "11642253d8a2d2d63eac7dfcb2cefa3cadba8dcf80e1348908f769940679e8b2",
+      "translationHash": "953f2c302fe69d26416b3b807a32c3a3e5861e6b35e5a05723d95253cbc058c5",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/入力フォームの必須マークについて/review.json",
+      "evidenceHash": "322a4824e2fe1c3abb4c5d97f761d76b73f262e9840267f2e8dc019d5f615deb"
+    },
+    "post/入力フォームの必須マークについて/index.fr.md": {
+      "source": "post/入力フォームの必須マークについて/index.md",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "11642253d8a2d2d63eac7dfcb2cefa3cadba8dcf80e1348908f769940679e8b2",
+      "translationHash": "862594406ec8b1a4365f6744bdc3d1749b3b6f8ba805b86b3513c49a08f2a7c7",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/入力フォームの必須マークについて/review.json",
+      "evidenceHash": "322a4824e2fe1c3abb4c5d97f761d76b73f262e9840267f2e8dc019d5f615deb"
+    },
+    "post/入力フォームの必須マークについて/index.hi.md": {
+      "source": "post/入力フォームの必須マークについて/index.md",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "11642253d8a2d2d63eac7dfcb2cefa3cadba8dcf80e1348908f769940679e8b2",
+      "translationHash": "b12d986967526c63745785d249b1a840c6dd8e4d1c3a36d41ac217d158bee78b",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/入力フォームの必須マークについて/review.json",
+      "evidenceHash": "322a4824e2fe1c3abb4c5d97f761d76b73f262e9840267f2e8dc019d5f615deb"
+    },
+    "post/入力フォームの必須マークについて/index.id.md": {
+      "source": "post/入力フォームの必須マークについて/index.md",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "11642253d8a2d2d63eac7dfcb2cefa3cadba8dcf80e1348908f769940679e8b2",
+      "translationHash": "cf723339bb6a02d41e49fa2317d63a08a9134450fb7bd2bc234cd9d76e558a78",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/入力フォームの必須マークについて/review.json",
+      "evidenceHash": "322a4824e2fe1c3abb4c5d97f761d76b73f262e9840267f2e8dc019d5f615deb"
+    },
+    "post/入力フォームの必須マークについて/index.ko.md": {
+      "source": "post/入力フォームの必須マークについて/index.md",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "11642253d8a2d2d63eac7dfcb2cefa3cadba8dcf80e1348908f769940679e8b2",
+      "translationHash": "ae59acdad8c7af7b2f27502f0fc34277580a19d07b3354f953d27e304091947e",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/入力フォームの必須マークについて/review.json",
+      "evidenceHash": "322a4824e2fe1c3abb4c5d97f761d76b73f262e9840267f2e8dc019d5f615deb"
+    },
+    "post/入力フォームの必須マークについて/index.pt.md": {
+      "source": "post/入力フォームの必須マークについて/index.md",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "11642253d8a2d2d63eac7dfcb2cefa3cadba8dcf80e1348908f769940679e8b2",
+      "translationHash": "29040de6ebf4cca5dd6d18ffe392054cdc3e1638499cd57f99935029bab6cce8",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/入力フォームの必須マークについて/review.json",
+      "evidenceHash": "322a4824e2fe1c3abb4c5d97f761d76b73f262e9840267f2e8dc019d5f615deb"
+    },
+    "post/入力フォームの必須マークについて/index.ru.md": {
+      "source": "post/入力フォームの必須マークについて/index.md",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "11642253d8a2d2d63eac7dfcb2cefa3cadba8dcf80e1348908f769940679e8b2",
+      "translationHash": "10949ed43880790966a67d4221210c52011e04db753cc2e110ff1b7e3f9ecb21",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/入力フォームの必須マークについて/review.json",
+      "evidenceHash": "322a4824e2fe1c3abb4c5d97f761d76b73f262e9840267f2e8dc019d5f615deb"
+    },
+    "post/入力フォームの必須マークについて/index.zh-cn.md": {
+      "source": "post/入力フォームの必須マークについて/index.md",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "11642253d8a2d2d63eac7dfcb2cefa3cadba8dcf80e1348908f769940679e8b2",
+      "translationHash": "b7b9a561f642d3e7b8712b707647559cc515666c5712ddef3c00d86f24359943",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/入力フォームの必須マークについて/review.json",
+      "evidenceHash": "322a4824e2fe1c3abb4c5d97f761d76b73f262e9840267f2e8dc019d5f615deb"
+    },
+    "post/入力フォームの必須マークについて/index.zh-tw.md": {
+      "source": "post/入力フォームの必須マークについて/index.md",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "11642253d8a2d2d63eac7dfcb2cefa3cadba8dcf80e1348908f769940679e8b2",
+      "translationHash": "2184629a1fe1e4837848928772c7f81c0dc2be6e72d4ab059dd5a755b8f70e02",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/入力フォームの必須マークについて/review.json",
+      "evidenceHash": "322a4824e2fe1c3abb4c5d97f761d76b73f262e9840267f2e8dc019d5f615deb"
+    },
+    "post/革製品のメンテナンス/index.ar.md": {
+      "source": "post/革製品のメンテナンス/index.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "3971ca3e48c3f5a36ffd4b561c927bb8b2f59f76e9b0922fb1c9c1682f2b1f6f",
+      "translationHash": "f159d1889ca6e8ab3ae3aff5fc12993b3b352ad4b0de82a6cca7e55a9dd3bbc6",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/革製品のメンテナンス/review.json",
+      "evidenceHash": "3abab4f11a52b13da0d29bf68fb2298a1f23b9fbaec1b8d7c20b685e7c44b400"
+    },
+    "post/革製品のメンテナンス/index.de.md": {
+      "source": "post/革製品のメンテナンス/index.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "3971ca3e48c3f5a36ffd4b561c927bb8b2f59f76e9b0922fb1c9c1682f2b1f6f",
+      "translationHash": "8e49b065e74ca4a903f08527e469fe3c86b5cc057717b9cdfe32f80d86101a0a",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/革製品のメンテナンス/review.json",
+      "evidenceHash": "3abab4f11a52b13da0d29bf68fb2298a1f23b9fbaec1b8d7c20b685e7c44b400"
+    },
+    "post/革製品のメンテナンス/index.en.md": {
+      "source": "post/革製品のメンテナンス/index.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "3971ca3e48c3f5a36ffd4b561c927bb8b2f59f76e9b0922fb1c9c1682f2b1f6f",
+      "translationHash": "1cf81dc114401270a87d1b3157b3bf9ab253fd2376e27b16de0930ef85ed823b",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/革製品のメンテナンス/review.json",
+      "evidenceHash": "3abab4f11a52b13da0d29bf68fb2298a1f23b9fbaec1b8d7c20b685e7c44b400"
+    },
+    "post/革製品のメンテナンス/index.es.md": {
+      "source": "post/革製品のメンテナンス/index.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "3971ca3e48c3f5a36ffd4b561c927bb8b2f59f76e9b0922fb1c9c1682f2b1f6f",
+      "translationHash": "909df6772a1aa1f4477e76395ae683d6c966c5e215805844ac16689d9b5dc671",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/革製品のメンテナンス/review.json",
+      "evidenceHash": "3abab4f11a52b13da0d29bf68fb2298a1f23b9fbaec1b8d7c20b685e7c44b400"
+    },
+    "post/革製品のメンテナンス/index.fr.md": {
+      "source": "post/革製品のメンテナンス/index.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "3971ca3e48c3f5a36ffd4b561c927bb8b2f59f76e9b0922fb1c9c1682f2b1f6f",
+      "translationHash": "cff2990842659edcee19f2ca8415a13f68ce9c7d562b3fe706175fa2fc85d718",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/革製品のメンテナンス/review.json",
+      "evidenceHash": "3abab4f11a52b13da0d29bf68fb2298a1f23b9fbaec1b8d7c20b685e7c44b400"
+    },
+    "post/革製品のメンテナンス/index.hi.md": {
+      "source": "post/革製品のメンテナンス/index.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "3971ca3e48c3f5a36ffd4b561c927bb8b2f59f76e9b0922fb1c9c1682f2b1f6f",
+      "translationHash": "bb540747656fd72d299e40b7a30a6e0da44e2acbab31df1f2ecfa257cdb5ba82",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/革製品のメンテナンス/review.json",
+      "evidenceHash": "3abab4f11a52b13da0d29bf68fb2298a1f23b9fbaec1b8d7c20b685e7c44b400"
+    },
+    "post/革製品のメンテナンス/index.id.md": {
+      "source": "post/革製品のメンテナンス/index.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "3971ca3e48c3f5a36ffd4b561c927bb8b2f59f76e9b0922fb1c9c1682f2b1f6f",
+      "translationHash": "de3cec6fe067bc8835b1de750fb1900b878466e776d995c68bf1a1a47c18659b",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/革製品のメンテナンス/review.json",
+      "evidenceHash": "3abab4f11a52b13da0d29bf68fb2298a1f23b9fbaec1b8d7c20b685e7c44b400"
+    },
+    "post/革製品のメンテナンス/index.ko.md": {
+      "source": "post/革製品のメンテナンス/index.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "3971ca3e48c3f5a36ffd4b561c927bb8b2f59f76e9b0922fb1c9c1682f2b1f6f",
+      "translationHash": "ab6e419e03e6d829d52fa7fa5cab8b214d8687471770252a02ea72b34d28a0f9",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/革製品のメンテナンス/review.json",
+      "evidenceHash": "3abab4f11a52b13da0d29bf68fb2298a1f23b9fbaec1b8d7c20b685e7c44b400"
+    },
+    "post/革製品のメンテナンス/index.pt.md": {
+      "source": "post/革製品のメンテナンス/index.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "3971ca3e48c3f5a36ffd4b561c927bb8b2f59f76e9b0922fb1c9c1682f2b1f6f",
+      "translationHash": "9225f4a85c39a9418ca14eedc4972c2c85236b1b84f3f5fdc9b6483b58b7c060",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/革製品のメンテナンス/review.json",
+      "evidenceHash": "3abab4f11a52b13da0d29bf68fb2298a1f23b9fbaec1b8d7c20b685e7c44b400"
+    },
+    "post/革製品のメンテナンス/index.ru.md": {
+      "source": "post/革製品のメンテナンス/index.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "3971ca3e48c3f5a36ffd4b561c927bb8b2f59f76e9b0922fb1c9c1682f2b1f6f",
+      "translationHash": "1b33f5b089cf3d895029acfb8b2f985f717f1d551491d8a28f2c2acdace02dd5",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/革製品のメンテナンス/review.json",
+      "evidenceHash": "3abab4f11a52b13da0d29bf68fb2298a1f23b9fbaec1b8d7c20b685e7c44b400"
+    },
+    "post/革製品のメンテナンス/index.zh-cn.md": {
+      "source": "post/革製品のメンテナンス/index.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "3971ca3e48c3f5a36ffd4b561c927bb8b2f59f76e9b0922fb1c9c1682f2b1f6f",
+      "translationHash": "cdc543c1880e09dc9281b1e7efe38d334c2bf2f14321b778d7c177f35fd37520",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/革製品のメンテナンス/review.json",
+      "evidenceHash": "3abab4f11a52b13da0d29bf68fb2298a1f23b9fbaec1b8d7c20b685e7c44b400"
+    },
+    "post/革製品のメンテナンス/index.zh-tw.md": {
+      "source": "post/革製品のメンテナンス/index.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "3971ca3e48c3f5a36ffd4b561c927bb8b2f59f76e9b0922fb1c9c1682f2b1f6f",
+      "translationHash": "86c0d51222324d71abcbda865397c051bbf8b69a4268ddc201b5949ed96fa03c",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/革製品のメンテナンス/review.json",
+      "evidenceHash": "3abab4f11a52b13da0d29bf68fb2298a1f23b9fbaec1b8d7c20b685e7c44b400"
     }
   }
 }

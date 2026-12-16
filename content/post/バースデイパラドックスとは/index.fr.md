@@ -1,6 +1,5 @@
 ---
 title: 'Qu''est-ce que le paradoxe des anniversaires ? Pourquoi la probabilité que deux personnes aient le même anniversaire dépasse 50 % avec 23 personnes'
-date: "2026-09-24T19:44:38+09:00"
 slug: "バースデイParadoxeとは"
 date: 2024-04-02T01:20:50+09:00
 tags: ["Mathématiques", "Paradoxe"]
@@ -20,6 +19,8 @@ Par exemple, il y a 365 jours dans une année, donc quand on vous dit que "si 23
 
 Mais c'est **réellement plus de 50 %.** 
 
+
+Consultez la démonstration détaillée: [Paradoxe des anniversaires : explication complète](/fr/p/birthday-paradox/)
 ---
 
 ## Pourquoi cela se produit-il ?
@@ -29,9 +30,15 @@ Le nom contient "paradoxe", mais il y a une raison mathématique tout à fait va
 
 Lorsque le nombre de personnes est "n", **la probabilité que personne ne partage le même anniversaire** est calculée par la formule suivante :
 
-```
+Ce calcul suppose que les anniversaires sont indépendants et que chacun des 365 jours est équiprobable ; le jour bissextile est ignoré. Dans la réalité, les naissances ne sont pas réparties de façon parfaitement uniforme.
+
+1 ≤ n ≤ 365:
+
+```text
 P(personne ne partage) = 365/365 × 364/365 × 363/365 × ... × (365 - n + 1)/365
 ```
+
+Pour n > 365, la probabilité d’une coïncidence vaut 1.
 
 En soustrayant cela de 1, on obtient "la probabilité de partager avec quelqu'un".
 
@@ -41,16 +48,18 @@ En soustrayant cela de 1, on obtient "la probabilité de partager avec quelqu'un
 
 | Nombre de personnes | Probabilité d'avoir la même date d'anniversaire |
 | ------------------- | ----------------------------------------------- |
-| 10 personnes        | Environ 11.7%                                   |
-| 20 personnes        | Environ 41.1%                                   |
-| 23 personnes        | **Environ 50.7% (C'est le point clé !)** |
-| 30 personnes        | Environ 70.6%                                   |
-| 70 personnes        | **Incroyable : environ 99.9% !** |
+| 10 personnes        | Environ 11,7%                                   |
+| 20 personnes        | Environ 41,1%                                   |
+| 23 personnes        | **Environ 50,7% (C'est le point clé !)** |
+| 30 personnes        | Environ 70,6%                                   |
+| 70 personnes        | **Incroyable : environ 99,9% !** |
 
 En d'autres termes, avec seulement **23 personnes** , il y a plus d'une chance sur deux que quelqu'un partage le même anniversaire.
 Cela s'applique tout à fait à une salle de classe ou à une réunion de travail.
 
 ---
+
+On cherche une coïncidence entre n’importe quelle paire du groupe, et non avec une personne déterminée. Avec 23 personnes, il existe 253 paires possibles. Au-delà de 365 personnes, une coïncidence est garantie par le principe des tiroirs.
 
 ## Résumé : Le décalage entre l'intuition et les mathématiques est fascinant
 
@@ -61,4 +70,5 @@ Connaître ce genre d'anecdote peut animer vos petites discussions et vos quiz !
 
 ## Liens de référence
 
-* [Paradoxe des anniversaires (Wikipedia)](https://ja.wikipedia.org/wiki/%E8%AA%95%E7%94%9F%E6%97%A5%E3%81%AE%E3%83%91%E3%83%A9%E3%83%89%E3%83%83%E3%82%AF%E3%82%B9)
+- [Columbia University: The birthday problem (uniform 365-day model and 23-person calculation)](https://www.cs.columbia.edu/~gtchuang/discrete/lectures/Lecture17.pdf)
+- [Wolfram MathWorld: Birthday Problem (general formula and assumptions)](https://mathworld.wolfram.com/BirthdayProblem.html)

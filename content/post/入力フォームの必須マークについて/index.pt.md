@@ -1,91 +1,39 @@
 ---
 title: 'Otimização das marcas obrigatórias em formulários de entrada | As melhores práticas aprendidas nos guias de UI internacionais'
-date: "2026-09-24T19:44:38+09:00"
 slug: "Formulário de Entradaの必須マークについて"
 date: 2025-07-14T13:47:51+09:00
+lastmod: "2026-12-15"
 tags: ["Formulário", "Desenvolvimento Web", "UX"]
 draft: false
 image: "img.webp"
 categories: ["blogging"]
-description: 'Explicaremos as melhores práticas para a marca de ''campo obrigatório'' em formulários web, com base em diretrizes de UI internacionais. Resumimos como usar o asterisco (*) corretamente, especificar claramente ''Required'' e como usar atributos ARIA para melhorar a acessibilidade.'
+description: 'Como indicar campos obrigatórios segundo a W3C WAI, com rótulos claros e o atributo nativo required do HTML.'
 ---
 
-Organizamos informações sobre a marca de "obrigatório" na interface do usuário (formulários) no exterior, juntamente com materiais de diretrizes de UI.
+## 1. Como indicar campos obrigatórios
 
----
+Antes do formulário, informe quais campos são obrigatórios ou opcionais e indique os formatos de entrada relevantes. Se todos forem obrigatórios, diga isso claramente. Se houver os dois tipos, diferencie-os de forma consistente.
 
-## 📌 Principais Marcas de Obrigatório e Melhores Práticas
+A palavra “obrigatório” no rótulo de cada campo necessário deixa o estado claro. Se usar um asterisco (*), explique o significado antes do formulário. Não dependa apenas da cor ou de um símbolo.
 
-1. **Uso do Asterisco (\*)**
+O indicador visível e o estado obrigatório programático têm funções diferentes. Use o atributo nativo `required` nos controles HTML obrigatórios e associe cada controle ao seu rótulo. Em um campo HTML nativo, geralmente não é necessário acrescentar `aria-required` a `required`.
 
-    * Geralmente o mais difundido, adiciona-se "\*" aos campos obrigatórios.
-    * No entanto, **uma explicação como " * é um campo obrigatório" no início do formulário é obrigatória** ([Nielsen Norman Group][1], [California [State](https://kenji.blog/pt/p/iac-infrastructure-as-code-terraform/) University, Northridge][2]).
-    * Também existem exemplos que usam cor para dar ênfase (como texto em vermelho).
+## 2. Exemplo HTML
 
-2. **Especificar "Required" ou "(required)" no rótulo**
+O exemplo coloca as instruções antes do formulário, inclui a palavra “obrigatório” no rótulo e usa o atributo nativo `required` no campo.
 
-    * Ao incluir a palavra "Required" no rótulo, pode-se indicá-lo claramente para leitores de tela, melhorando a acessibilidade ([Deque][3]).
+```html
+<p>Fields marked “required” must be completed.</p>
+<form>
+  <label for="email">Email (required)</label>
+  <input id="email" name="email" type="email" required>
+</form>
+```
 
-3. **Uso combinado de atributos ARIA e do atributo `required` do HTML5**
+Mantenha um padrão consistente e indique quais campos precisam de correção quando houver erros. Valide os dados também no servidor; a validação do navegador, sozinha, não basta.
 
-    * Além da exibição visual, usando `aria-required="true"` e `<input required>`, o campo também é comunicado como obrigatório de forma programática ([Deque][3]).
+## 3. Referências
 
-4. **Especificar campos opcionais usando "(optional)"**
-
-    * Há também a abordagem de especificar os campos opcionais como "(optional)" em vez dos campos obrigatórios, o que é eficaz quando ambos estão misturados.
-    * No entanto, a Nielsen-Norman aponta que "é mais fácil de avaliar se os campos obrigatórios também forem especificados de forma clara" ([TPGi][4]).
-
----
-
-## ✅ Resumo de Materiais de Diretrizes de UI
-
-| Fonte | Conteúdo |
-| --- | --- |
-| **NN/g: Marking Required Fields in Forms** | A combinação de um asterisco com um texto explicativo é recomendada; exibir apenas os opcionais é considerado pouco amigável ([Nielsen Norman Group][1]). |
-| **Deque (Anatomy of Accessible Forms)** | ・A palavra "Required" ou uma imagem é usada em combinação dentro do rótulo.<br>・Afirma claramente que a indicação apenas com cores é insuficiente. |
-| **W3C Techniques (H90)** | Há exemplos de inclusão de um asterisco ou "(required)" no rótulo e definição do seu significado no início do formulário. |
-| **TPGi (Doing what's required)** | Considerando a acessibilidade, a combinação de asterisco + atributos ARIA + inserção de texto no rótulo é avaliada como a melhor. |
-| **Guia de UX de Formulários Contensis** | Organizado de forma concisa: uma marcação consistente (\* ou (optional)) é importante. |
-
----
-
-## ✅ Abordagens Recomendadas para Implementação
-
-* Adicionar um texto explicativo no **início do formulário** :
-
-  > Fields marked with \* are required.
-  > (Ou "All fields are required" para todos de uma vez, ou "unless marked optional" se houver campos opcionais)
-
-* **Atribuição de Rótulo** :
-
-    * Escrito como `First Name *` ou `Email (required)`.
-
-* **Atributos ARIA e Atributos HTML5** :
-
-  ```html
-  <label for="email">Email <abbr title="required">*</abbr></label>
-  <input id="email" required aria-required="true">
-  ```
-
-* **Não confie apenas na cor** : Suporte tanto visual quanto programaticamente.
-
----
-
-## 🔗 Links de Referência (Materiais de Diretrizes de UI)
-
-* NN/g: *Marking Required Fields in Forms* ([California [State](https://kenji.blog/pt/p/iac-infrastructure-as-code-terraform/) University, Northridge][2], [Nielsen Norman Group][1], [Deque][3])
-* Deque: *Anatomy of Accessible Forms* ([Deque][3])
-* W3C Techniques: *H90 Indicating required form controls* ([W3C][5])
-* TPGi: *Indicating mandatory fields accessibly* ([TPGi][4])
-* Contensis: *UX Forms Guidelines* ([Contensis][6])
-
----
-
-Se necessário, também posso fornecer exemplos específicos de código HTML/CSS, ou templates de design de componentes de UI para Sketch e Figma. Sinta-se à vontade para perguntar!
-
-[1]: https://www.nngroup.com/articles/required-fields/?utm_source=chatgpt.com "Marking Required Fields in Forms - NN/g"
-[2]: https://www.csun.edu/universal-design-center/web-accessibility-criteria-required-fields?utm_source=chatgpt.com "Web Accessibility Criteria - Required Fields - CSUN"
-[3]: https://www.deque.com/blog/anatomy-of-accessible-forms-required-form-fields/?utm_source=chatgpt.com "The Anatomy of Accessible Forms: Required Form Fields"
-[4]: https://www.tpgi.com/doing-whats-required-indicating-mandatory-fields-in-an-accessible-way/?utm_source=chatgpt.com "Doing what's required: Indicating mandatory fields in an accessible ..."
-[5]: https://www.w3.org/TR/WCAG20-TECHS/H90.html?utm_source=chatgpt.com "H90: Indicating required form controls using label or legend - W3C"
-[6]: https://www.contensis.com/community/blog/ux-forms-guidelines?utm_source=chatgpt.com "Build better web forms: 15 UX guidelines that work - Contensis"
+- [W3C WAI: Form Instructions](https://www.w3.org/WAI/tutorials/forms/instructions/)
+- [W3C WAI: Required Fields — Easy Checks](https://www.w3.org/WAI/test-evaluate/easy-checks/required-fields/)
+- [W3C WAI: Understanding WCAG 2.2 Success Criterion 3.3.2, Labels or Instructions](https://www.w3.org/WAI/WCAG22/Understanding/labels-or-instructions)

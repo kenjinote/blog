@@ -1,0 +1,174 @@
+{
+  "status": "full_scope_ai_review_integrated_unpublished",
+  "checkedAt": "2026-11-28",
+  "reviewer": "Codex (AI)",
+  "reviewLedgerUpdated": true,
+  "article": "post/革製品のメンテナンス",
+  "sourceLocale": "ja",
+  "source": "post/革製品のメンテナンス/index.md",
+  "locales": {
+    "ar": {
+      "path": "post/革製品のメンテナンス/index.ar.md",
+      "bytes": 3516,
+      "sha256": "f159d1889ca6e8ab3ae3aff5fc12993b3b352ad4b0de82a6cca7e55a9dd3bbc6",
+      "headings": 6,
+      "markdownLinks": 4,
+      "codeBlocks": 0,
+      "mathBlocks": 0
+    },
+    "de": {
+      "path": "post/革製品のメンテナンス/index.de.md",
+      "bytes": 2687,
+      "sha256": "8e49b065e74ca4a903f08527e469fe3c86b5cc057717b9cdfe32f80d86101a0a",
+      "headings": 6,
+      "markdownLinks": 4,
+      "codeBlocks": 0,
+      "mathBlocks": 0
+    },
+    "en": {
+      "path": "post/革製品のメンテナンス/index.en.md",
+      "bytes": 2402,
+      "sha256": "1cf81dc114401270a87d1b3157b3bf9ab253fd2376e27b16de0930ef85ed823b",
+      "headings": 6,
+      "markdownLinks": 4,
+      "codeBlocks": 0,
+      "mathBlocks": 0
+    },
+    "es": {
+      "path": "post/革製品のメンテナンス/index.es.md",
+      "bytes": 2624,
+      "sha256": "909df6772a1aa1f4477e76395ae683d6c966c5e215805844ac16689d9b5dc671",
+      "headings": 6,
+      "markdownLinks": 4,
+      "codeBlocks": 0,
+      "mathBlocks": 0
+    },
+    "fr": {
+      "path": "post/革製品のメンテナンス/index.fr.md",
+      "bytes": 2757,
+      "sha256": "cff2990842659edcee19f2ca8415a13f68ce9c7d562b3fe706175fa2fc85d718",
+      "headings": 6,
+      "markdownLinks": 4,
+      "codeBlocks": 0,
+      "mathBlocks": 0
+    },
+    "hi": {
+      "path": "post/革製品のメンテナンス/index.hi.md",
+      "bytes": 4821,
+      "sha256": "bb540747656fd72d299e40b7a30a6e0da44e2acbab31df1f2ecfa257cdb5ba82",
+      "headings": 6,
+      "markdownLinks": 4,
+      "codeBlocks": 0,
+      "mathBlocks": 0
+    },
+    "id": {
+      "path": "post/革製品のメンテナンス/index.id.md",
+      "bytes": 2628,
+      "sha256": "de3cec6fe067bc8835b1de750fb1900b878466e776d995c68bf1a1a47c18659b",
+      "headings": 6,
+      "markdownLinks": 4,
+      "codeBlocks": 0,
+      "mathBlocks": 0
+    },
+    "ko": {
+      "path": "post/革製品のメンテナンス/index.ko.md",
+      "bytes": 2854,
+      "sha256": "ab6e419e03e6d829d52fa7fa5cab8b214d8687471770252a02ea72b34d28a0f9",
+      "headings": 6,
+      "markdownLinks": 4,
+      "codeBlocks": 0,
+      "mathBlocks": 0
+    },
+    "pt": {
+      "path": "post/革製品のメンテナンス/index.pt.md",
+      "bytes": 2534,
+      "sha256": "9225f4a85c39a9418ca14eedc4972c2c85236b1b84f3f5fdc9b6483b58b7c060",
+      "headings": 6,
+      "markdownLinks": 4,
+      "codeBlocks": 0,
+      "mathBlocks": 0
+    },
+    "ru": {
+      "path": "post/革製品のメンテナンス/index.ru.md",
+      "bytes": 4083,
+      "sha256": "1b33f5b089cf3d895029acfb8b2f985f717f1d551491d8a28f2c2acdace02dd5",
+      "headings": 6,
+      "markdownLinks": 4,
+      "codeBlocks": 0,
+      "mathBlocks": 0
+    },
+    "zh-cn": {
+      "path": "post/革製品のメンテナンス/index.zh-cn.md",
+      "bytes": 2342,
+      "sha256": "cdc543c1880e09dc9281b1e7efe38d334c2bf2f14321b778d7c177f35fd37520",
+      "headings": 6,
+      "markdownLinks": 4,
+      "codeBlocks": 0,
+      "mathBlocks": 0
+    },
+    "zh-tw": {
+      "path": "post/革製品のメンテナンス/index.zh-tw.md",
+      "bytes": 2373,
+      "sha256": "86c0d51222324d71abcbda865397c051bbf8b69a4268ddc201b5949ed96fa03c",
+      "headings": 6,
+      "markdownLinks": 4,
+      "codeBlocks": 0,
+      "mathBlocks": 0
+    }
+  },
+  "missingLocales": [
+    "th"
+  ],
+  "buildAndPublicationCheck": "pending",
+  "sourceHash": "3971ca3e48c3f5a36ffd4b561c927bb8b2f59f76e9b0922fb1c9c1682f2b1f6f",
+  "updatedAt": "2026-12-16",
+  "translationsAvailable": [
+    "content/post/革製品のメンテナンス/index.ar.md",
+    "content/post/革製品のメンテナンス/index.de.md",
+    "content/post/革製品のメンテナンス/index.en.md",
+    "content/post/革製品のメンテナンス/index.es.md",
+    "content/post/革製品のメンテナンス/index.fr.md",
+    "content/post/革製品のメンテナンス/index.hi.md",
+    "content/post/革製品のメンテナンス/index.id.md",
+    "content/post/革製品のメンテナンス/index.ko.md",
+    "content/post/革製品のメンテナンス/index.pt.md",
+    "content/post/革製品のメンテナンス/index.ru.md",
+    "content/post/革製品のメンテナンス/index.zh-cn.md",
+    "content/post/革製品のメンテナンス/index.zh-tw.md"
+  ],
+  "translationsRead": [
+    "content/post/革製品のメンテナンス/index.ar.md",
+    "content/post/革製品のメンテナンス/index.de.md",
+    "content/post/革製品のメンテナンス/index.en.md",
+    "content/post/革製品のメンテナンス/index.es.md",
+    "content/post/革製品のメンテナンス/index.fr.md",
+    "content/post/革製品のメンテナンス/index.hi.md",
+    "content/post/革製品のメンテナンス/index.id.md",
+    "content/post/革製品のメンテナンス/index.ko.md",
+    "content/post/革製品のメンテナンス/index.pt.md",
+    "content/post/革製品のメンテナンス/index.ru.md",
+    "content/post/革製品のメンテナンス/index.zh-cn.md",
+    "content/post/革製品のメンテナンス/index.zh-tw.md"
+  ],
+  "translationsReviewed": [
+    "content/post/革製品のメンテナンス/index.ar.md",
+    "content/post/革製品のメンテナンス/index.de.md",
+    "content/post/革製品のメンテナンス/index.en.md",
+    "content/post/革製品のメンテナンス/index.es.md",
+    "content/post/革製品のメンテナンス/index.fr.md",
+    "content/post/革製品のメンテナンス/index.hi.md",
+    "content/post/革製品のメンテナンス/index.id.md",
+    "content/post/革製品のメンテナンス/index.ko.md",
+    "content/post/革製品のメンテナンス/index.pt.md",
+    "content/post/革製品のメンテナンス/index.ru.md",
+    "content/post/革製品のメンテナンス/index.zh-cn.md",
+    "content/post/革製品のメンテナンス/index.zh-tw.md"
+  ],
+  "reviewedTranslationCount": 12,
+  "remaining": [],
+  "reviewEvidence": "docs/translation-review/post/革製品のメンテナンス/review.json",
+  "buildEvidence": "docs/translation-review/post/革製品のメンテナンス/render-2026-12-16.json",
+  "partialWork": {
+    "renderCheck": "Isolated article-slice Hugo build passed for all 13 available language pages. Full production build, visual or assistive-technology review, publication and live verification remain outstanding."
+  }
+}

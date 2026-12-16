@@ -8,7 +8,6 @@
 
 
 title: '[Introducción a Python] Explicación del algoritmo de las ''Torres de Hanói'' resuelto mediante recursividad'
-date: "2026-09-24T19:44:38+09:00"
 slug: "Torre de Hanói"
 date: 2025-04-17T22:23:14+09:00
 tags: ["La Torre de Hanói", "Algoritmo", "Python"]
@@ -80,7 +79,7 @@ De esta manera, al usar un enfoque recursivo, se pueden resolver problemas compl
 
 ## ¿Cuánto tiempo se tarda en mover 64 discos?
 
-El número de movimientos en la Torre de Hanói requiere al menos 2^n - 1 veces. Es decir, para mover 64 discos, se necesitan 2^64 - 1 veces, aproximadamente 1.84×10^19 movimientos. Incluso si pudieras mover uno por segundo, tomaría unos 584,900 millones de años. Esto es aproximadamente 42 veces la edad del universo (unos 13,700 millones de años).
+El número de movimientos en la Torre de Hanói requiere al menos 2^n - 1 veces. Es decir, para mover 64 discos, se necesitan 2^64 - 1 veces, aproximadamente 1.84×10^19 movimientos. Incluso si pudieras mover uno por segundo, tomaría unos 584 900 millones de años. Esto es aproximadamente 42 veces la edad del universo (unos 13,700 millones de años).
 
 Así, a medida que aumenta el número de discos, el número de movimientos necesarios aumenta exponencialmente. Por lo tanto, no es realista mover 64 discos en la práctica.
 

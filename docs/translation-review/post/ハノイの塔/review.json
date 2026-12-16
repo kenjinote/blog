@@ -1,0 +1,464 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/ハノイの塔/index.ar.md": {
+      "source": "post/ハノイの塔/index.md",
+      "sourceHash": "55190975c9022ee74631ac8a2568e11684ecf43a7d0bbc6701f6ef10fb45035f",
+      "translationHash": "7c2e07e9e2f9446393e67f5f3aaebc0d59f29c3a2ffd253c013d544623b784a0",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "記事全体を日本語原文と照合。パズルの初期配置と2つの規則、再帰によるn枚からn−1枚への分解、Python例の3枚の実行順、最小移動回数と64枚の説明を確認。言語ごとの修正点を反映し、未確認項目は校閲済み扱いにしていない。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "برج هانويの名称と、棒/円盤、再帰、移動回数の用語を本文・見出し・メタデータ間で確認。繁体字中国語は「河內塔」に統一。ネイティブ話者による独立校閲は未実施。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "組合せ論の式2^n-1、n=64で約1.84×10^19回、1手/秒で約584.9 billion years（約42倍の宇宙年齢）を日本語原文と照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "2つのコードフェンス（Python解法と3枚の出力例）を照合。実行文は原文と一致し、コメントだけを各言語化。再帰の手順が規則を満たし、出力7手と一致することを静的に確認。コードは実行していない。nは正整数の例として提示されており、入力検証は説明対象外。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "日本語原文・各翻訳とも外部参考リンクなし。リンク先到達性の対象はなし。"
+        }
+      },
+      "summary": "برج هانوي記事の本文、数式、コードと出力を原文と照合。必要な表記修正を反映し、AI校閲者と正確な版ハッシュを記録。",
+      "limitations": [
+        "校閲者はCodex (AI)。各言語のネイティブ話者による独立校閲は未実施。",
+        "Python例は実行していない。公開および公開後の確認は未実施。",
+        "本証跡は当該言語の当該版のみを対象とする。Thai翻訳は存在せず、サイト内の他記事は未確認。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/ハノイの塔/index.de.md": {
+      "source": "post/ハノイの塔/index.md",
+      "sourceHash": "55190975c9022ee74631ac8a2568e11684ecf43a7d0bbc6701f6ef10fb45035f",
+      "translationHash": "4e8bbd774caa200f65c5695cc9f81f18a7537c7e500c6fe2b65a9a106b25dcaf",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "記事全体を日本語原文と照合。パズルの初期配置と2つの規則、再帰によるn枚からn−1枚への分解、Python例の3枚の実行順、最小移動回数と64枚の説明を確認。言語ごとの修正点を反映し、未確認項目は校閲済み扱いにしていない。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Türme von Hanoiの名称と、棒/円盤、再帰、移動回数の用語を本文・見出し・メタデータ間で確認。繁体字中国語は「河內塔」に統一。ネイティブ話者による独立校閲は未実施。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "組合せ論の式2^n-1、n=64で約1.84×10^19回、1手/秒で約584.9 billion years（約42倍の宇宙年齢）を日本語原文と照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "2つのコードフェンス（Python解法と3枚の出力例）を照合。実行文は原文と一致し、コメントだけを各言語化。再帰の手順が規則を満たし、出力7手と一致することを静的に確認。コードは実行していない。nは正整数の例として提示されており、入力検証は説明対象外。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "日本語原文・各翻訳とも外部参考リンクなし。リンク先到達性の対象はなし。"
+        }
+      },
+      "summary": "Türme von Hanoi記事の本文、数式、コードと出力を原文と照合。必要な表記修正を反映し、AI校閲者と正確な版ハッシュを記録。",
+      "limitations": [
+        "校閲者はCodex (AI)。各言語のネイティブ話者による独立校閲は未実施。",
+        "Python例は実行していない。公開および公開後の確認は未実施。",
+        "本証跡は当該言語の当該版のみを対象とする。Thai翻訳は存在せず、サイト内の他記事は未確認。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/ハノイの塔/index.en.md": {
+      "source": "post/ハノイの塔/index.md",
+      "sourceHash": "55190975c9022ee74631ac8a2568e11684ecf43a7d0bbc6701f6ef10fb45035f",
+      "translationHash": "422682252bea2179efc84d9dbbca77eb64e3eb59669ebbe4313f62fed7e1a0a9",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "記事全体を日本語原文と照合。パズルの初期配置と2つの規則、再帰によるn枚からn−1枚への分解、Python例の3枚の実行順、最小移動回数と64枚の説明を確認。言語ごとの修正点を反映し、未確認項目は校閲済み扱いにしていない。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Tower of Hanoiの名称と、棒/円盤、再帰、移動回数の用語を本文・見出し・メタデータ間で確認。繁体字中国語は「河內塔」に統一。ネイティブ話者による独立校閲は未実施。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "組合せ論の式2^n-1、n=64で約1.84×10^19回、1手/秒で約584.9 billion years（約42倍の宇宙年齢）を日本語原文と照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "2つのコードフェンス（Python解法と3枚の出力例）を照合。実行文は原文と一致し、コメントだけを各言語化。再帰の手順が規則を満たし、出力7手と一致することを静的に確認。コードは実行していない。nは正整数の例として提示されており、入力検証は説明対象外。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "日本語原文・各翻訳とも外部参考リンクなし。リンク先到達性の対象はなし。"
+        }
+      },
+      "summary": "Tower of Hanoi記事の本文、数式、コードと出力を原文と照合。必要な表記修正を反映し、AI校閲者と正確な版ハッシュを記録。",
+      "limitations": [
+        "校閲者はCodex (AI)。各言語のネイティブ話者による独立校閲は未実施。",
+        "Python例は実行していない。公開および公開後の確認は未実施。",
+        "本証跡は当該言語の当該版のみを対象とする。Thai翻訳は存在せず、サイト内の他記事は未確認。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/ハノイの塔/index.es.md": {
+      "source": "post/ハノイの塔/index.md",
+      "sourceHash": "55190975c9022ee74631ac8a2568e11684ecf43a7d0bbc6701f6ef10fb45035f",
+      "translationHash": "750c8284d91cb3dd1cb32a4b8c591c7c4590a3e4379299aa3b1f6248f4c58ea7",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "記事全体を日本語原文と照合。パズルの初期配置と2つの規則、再帰によるn枚からn−1枚への分解、Python例の3枚の実行順、最小移動回数と64枚の説明を確認。言語ごとの修正点を反映し、未確認項目は校閲済み扱いにしていない。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Torre de Hanóiの名称と、棒/円盤、再帰、移動回数の用語を本文・見出し・メタデータ間で確認。繁体字中国語は「河內塔」に統一。ネイティブ話者による独立校閲は未実施。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "組合せ論の式2^n-1、n=64で約1.84×10^19回、1手/秒で約584.9 billion years（約42倍の宇宙年齢）を日本語原文と照合。スペイン語の曖昧な「584,900 millones」を「584 900 millones」に修正。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "2つのコードフェンス（Python解法と3枚の出力例）を照合。実行文は原文と一致し、コメントだけを各言語化。再帰の手順が規則を満たし、出力7手と一致することを静的に確認。コードは実行していない。nは正整数の例として提示されており、入力検証は説明対象外。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "日本語原文・各翻訳とも外部参考リンクなし。リンク先到達性の対象はなし。"
+        }
+      },
+      "summary": "Torre de Hanói記事の本文、数式、コードと出力を原文と照合。必要な表記修正を反映し、AI校閲者と正確な版ハッシュを記録。",
+      "limitations": [
+        "校閲者はCodex (AI)。各言語のネイティブ話者による独立校閲は未実施。",
+        "Python例は実行していない。公開および公開後の確認は未実施。",
+        "本証跡は当該言語の当該版のみを対象とする。Thai翻訳は存在せず、サイト内の他記事は未確認。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/ハノイの塔/index.fr.md": {
+      "source": "post/ハノイの塔/index.md",
+      "sourceHash": "55190975c9022ee74631ac8a2568e11684ecf43a7d0bbc6701f6ef10fb45035f",
+      "translationHash": "07c2476c96d02fe5ec72a0fdbe960a9031aa744456aace773e7a79ace487a132",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "記事全体を日本語原文と照合。パズルの初期配置と2つの規則、再帰によるn枚からn−1枚への分解、Python例の3枚の実行順、最小移動回数と64枚の説明を確認。言語ごとの修正点を反映し、未確認項目は校閲済み扱いにしていない。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Tour de Hanoïの名称と、棒/円盤、再帰、移動回数の用語を本文・見出し・メタデータ間で確認。繁体字中国語は「河內塔」に統一。ネイティブ話者による独立校閲は未実施。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "組合せ論の式2^n-1、n=64で約1.84×10^19回、1手/秒で約584.9 billion years（約42倍の宇宙年齢）を日本語原文と照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "2つのコードフェンス（Python解法と3枚の出力例）を照合。実行文は原文と一致し、コメントだけを各言語化。再帰の手順が規則を満たし、出力7手と一致することを静的に確認。コードは実行していない。nは正整数の例として提示されており、入力検証は説明対象外。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "日本語原文・各翻訳とも外部参考リンクなし。リンク先到達性の対象はなし。"
+        }
+      },
+      "summary": "Tour de Hanoï記事の本文、数式、コードと出力を原文と照合。必要な表記修正を反映し、AI校閲者と正確な版ハッシュを記録。",
+      "limitations": [
+        "校閲者はCodex (AI)。各言語のネイティブ話者による独立校閲は未実施。",
+        "Python例は実行していない。公開および公開後の確認は未実施。",
+        "本証跡は当該言語の当該版のみを対象とする。Thai翻訳は存在せず、サイト内の他記事は未確認。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/ハノイの塔/index.hi.md": {
+      "source": "post/ハノイの塔/index.md",
+      "sourceHash": "55190975c9022ee74631ac8a2568e11684ecf43a7d0bbc6701f6ef10fb45035f",
+      "translationHash": "ed4541ee0b8a7b16c362ef9884d9231557cb664ceb387f6aafd9b21817b52361",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "記事全体を日本語原文と照合。パズルの初期配置と2つの規則、再帰によるn枚からn−1枚への分解、Python例の3枚の実行順、最小移動回数と64枚の説明を確認。言語ごとの修正点を反映し、未確認項目は校閲済み扱いにしていない。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "हनोई का टॉवरの名称と、棒/円盤、再帰、移動回数の用語を本文・見出し・メタデータ間で確認。繁体字中国語は「河內塔」に統一。ネイティブ話者による独立校閲は未実施。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "組合せ論の式2^n-1、n=64で約1.84×10^19回、1手/秒で約584.9 billion years（約42倍の宇宙年齢）を日本語原文と照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "2つのコードフェンス（Python解法と3枚の出力例）を照合。実行文は原文と一致し、コメントだけを各言語化。再帰の手順が規則を満たし、出力7手と一致することを静的に確認。コードは実行していない。nは正整数の例として提示されており、入力検証は説明対象外。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "日本語原文・各翻訳とも外部参考リンクなし。リンク先到達性の対象はなし。"
+        }
+      },
+      "summary": "हनोई का टॉवर記事の本文、数式、コードと出力を原文と照合。必要な表記修正を反映し、AI校閲者と正確な版ハッシュを記録。",
+      "limitations": [
+        "校閲者はCodex (AI)。各言語のネイティブ話者による独立校閲は未実施。",
+        "Python例は実行していない。公開および公開後の確認は未実施。",
+        "本証跡は当該言語の当該版のみを対象とする。Thai翻訳は存在せず、サイト内の他記事は未確認。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/ハノイの塔/index.id.md": {
+      "source": "post/ハノイの塔/index.md",
+      "sourceHash": "55190975c9022ee74631ac8a2568e11684ecf43a7d0bbc6701f6ef10fb45035f",
+      "translationHash": "c5b5f0f5ae5d3e2e4672efb987be4b29f78673ee14f3fb64019a1f0400c8bab6",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "記事全体を日本語原文と照合。パズルの初期配置と2つの規則、再帰によるn枚からn−1枚への分解、Python例の3枚の実行順、最小移動回数と64枚の説明を確認。言語ごとの修正点を反映し、未確認項目は校閲済み扱いにしていない。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Menara Hanoiの名称と、棒/円盤、再帰、移動回数の用語を本文・見出し・メタデータ間で確認。繁体字中国語は「河內塔」に統一。ネイティブ話者による独立校閲は未実施。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "組合せ論の式2^n-1、n=64で約1.84×10^19回、1手/秒で約584.9 billion years（約42倍の宇宙年齢）を日本語原文と照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "2つのコードフェンス（Python解法と3枚の出力例）を照合。実行文は原文と一致し、コメントだけを各言語化。再帰の手順が規則を満たし、出力7手と一致することを静的に確認。コードは実行していない。nは正整数の例として提示されており、入力検証は説明対象外。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "日本語原文・各翻訳とも外部参考リンクなし。リンク先到達性の対象はなし。"
+        }
+      },
+      "summary": "Menara Hanoi記事の本文、数式、コードと出力を原文と照合。必要な表記修正を反映し、AI校閲者と正確な版ハッシュを記録。",
+      "limitations": [
+        "校閲者はCodex (AI)。各言語のネイティブ話者による独立校閲は未実施。",
+        "Python例は実行していない。公開および公開後の確認は未実施。",
+        "本証跡は当該言語の当該版のみを対象とする。Thai翻訳は存在せず、サイト内の他記事は未確認。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/ハノイの塔/index.ko.md": {
+      "source": "post/ハノイの塔/index.md",
+      "sourceHash": "55190975c9022ee74631ac8a2568e11684ecf43a7d0bbc6701f6ef10fb45035f",
+      "translationHash": "d996e0197170af6e2f310573c64bedf893c1358372a4ee5c08151cce6f2e08c7",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "記事全体を日本語原文と照合。パズルの初期配置と2つの規則、再帰によるn枚からn−1枚への分解、Python例の3枚の実行順、最小移動回数と64枚の説明を確認。言語ごとの修正点を反映し、未確認項目は校閲済み扱いにしていない。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "하노이의 탑の名称と、棒/円盤、再帰、移動回数の用語を本文・見出し・メタデータ間で確認。繁体字中国語は「河內塔」に統一。ネイティブ話者による独立校閲は未実施。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "組合せ論の式2^n-1、n=64で約1.84×10^19回、1手/秒で約584.9 billion years（約42倍の宇宙年齢）を日本語原文と照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "2つのコードフェンス（Python解法と3枚の出力例）を照合。実行文は原文と一致し、コメントだけを各言語化。再帰の手順が規則を満たし、出力7手と一致することを静的に確認。コードは実行していない。nは正整数の例として提示されており、入力検証は説明対象外。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "日本語原文・各翻訳とも外部参考リンクなし。リンク先到達性の対象はなし。"
+        }
+      },
+      "summary": "하노이의 탑記事の本文、数式、コードと出力を原文と照合。必要な表記修正を反映し、AI校閲者と正確な版ハッシュを記録。",
+      "limitations": [
+        "校閲者はCodex (AI)。各言語のネイティブ話者による独立校閲は未実施。",
+        "Python例は実行していない。公開および公開後の確認は未実施。",
+        "本証跡は当該言語の当該版のみを対象とする。Thai翻訳は存在せず、サイト内の他記事は未確認。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/ハノイの塔/index.pt.md": {
+      "source": "post/ハノイの塔/index.md",
+      "sourceHash": "55190975c9022ee74631ac8a2568e11684ecf43a7d0bbc6701f6ef10fb45035f",
+      "translationHash": "28881644cc8e80342e8b0a89bf16f4594e0178279f082d11ad8c18d071da6852",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "記事全体を日本語原文と照合。パズルの初期配置と2つの規則、再帰によるn枚からn−1枚への分解、Python例の3枚の実行順、最小移動回数と64枚の説明を確認。言語ごとの修正点を反映し、未確認項目は校閲済み扱いにしていない。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Torre de Hanóiの名称と、棒/円盤、再帰、移動回数の用語を本文・見出し・メタデータ間で確認。繁体字中国語は「河內塔」に統一。ネイティブ話者による独立校閲は未実施。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "組合せ論の式2^n-1、n=64で約1.84×10^19回、1手/秒で約584.9 billion years（約42倍の宇宙年齢）を日本語原文と照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "2つのコードフェンス（Python解法と3枚の出力例）を照合。実行文は原文と一致し、コメントだけを各言語化。再帰の手順が規則を満たし、出力7手と一致することを静的に確認。コードは実行していない。nは正整数の例として提示されており、入力検証は説明対象外。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "日本語原文・各翻訳とも外部参考リンクなし。リンク先到達性の対象はなし。"
+        }
+      },
+      "summary": "Torre de Hanói記事の本文、数式、コードと出力を原文と照合。必要な表記修正を反映し、AI校閲者と正確な版ハッシュを記録。",
+      "limitations": [
+        "校閲者はCodex (AI)。各言語のネイティブ話者による独立校閲は未実施。",
+        "Python例は実行していない。公開および公開後の確認は未実施。",
+        "本証跡は当該言語の当該版のみを対象とする。Thai翻訳は存在せず、サイト内の他記事は未確認。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/ハノイの塔/index.ru.md": {
+      "source": "post/ハノイの塔/index.md",
+      "sourceHash": "55190975c9022ee74631ac8a2568e11684ecf43a7d0bbc6701f6ef10fb45035f",
+      "translationHash": "016026f323c7905cb8e29babca8ac0314e42c6f51778801658b28d502230b941",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "記事全体を日本語原文と照合。パズルの初期配置と2つの規則、再帰によるn枚からn−1枚への分解、Python例の3枚の実行順、最小移動回数と64枚の説明を確認。言語ごとの修正点を反映し、未確認項目は校閲済み扱いにしていない。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Ханойская башняの名称と、棒/円盤、再帰、移動回数の用語を本文・見出し・メタデータ間で確認。繁体字中国語は「河內塔」に統一。ネイティブ話者による独立校閲は未実施。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "組合せ論の式2^n-1、n=64で約1.84×10^19回、1手/秒で約584.9 billion years（約42倍の宇宙年齢）を日本語原文と照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "2つのコードフェンス（Python解法と3枚の出力例）を照合。実行文は原文と一致し、コメントだけを各言語化。再帰の手順が規則を満たし、出力7手と一致することを静的に確認。コードは実行していない。nは正整数の例として提示されており、入力検証は説明対象外。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "日本語原文・各翻訳とも外部参考リンクなし。リンク先到達性の対象はなし。"
+        }
+      },
+      "summary": "Ханойская башня記事の本文、数式、コードと出力を原文と照合。必要な表記修正を反映し、AI校閲者と正確な版ハッシュを記録。",
+      "limitations": [
+        "校閲者はCodex (AI)。各言語のネイティブ話者による独立校閲は未実施。",
+        "Python例は実行していない。公開および公開後の確認は未実施。",
+        "本証跡は当該言語の当該版のみを対象とする。Thai翻訳は存在せず、サイト内の他記事は未確認。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/ハノイの塔/index.zh-cn.md": {
+      "source": "post/ハノイの塔/index.md",
+      "sourceHash": "55190975c9022ee74631ac8a2568e11684ecf43a7d0bbc6701f6ef10fb45035f",
+      "translationHash": "50c53696ce34a8a4f7c64360ea133da8d90d8159d8e2255b93c9c8d3fd3e29c4",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "記事全体を日本語原文と照合。パズルの初期配置と2つの規則、再帰によるn枚からn−1枚への分解、Python例の3枚の実行順、最小移動回数と64枚の説明を確認。言語ごとの修正点を反映し、未確認項目は校閲済み扱いにしていない。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "汉诺塔の名称と、棒/円盤、再帰、移動回数の用語を本文・見出し・メタデータ間で確認。繁体字中国語は「河內塔」に統一。ネイティブ話者による独立校閲は未実施。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "組合せ論の式2^n-1、n=64で約1.84×10^19回、1手/秒で約584.9 billion years（約42倍の宇宙年齢）を日本語原文と照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "2つのコードフェンス（Python解法と3枚の出力例）を照合。実行文は原文と一致し、コメントだけを各言語化。再帰の手順が規則を満たし、出力7手と一致することを静的に確認。コードは実行していない。nは正整数の例として提示されており、入力検証は説明対象外。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "日本語原文・各翻訳とも外部参考リンクなし。リンク先到達性の対象はなし。"
+        }
+      },
+      "summary": "汉诺塔記事の本文、数式、コードと出力を原文と照合。必要な表記修正を反映し、AI校閲者と正確な版ハッシュを記録。",
+      "limitations": [
+        "校閲者はCodex (AI)。各言語のネイティブ話者による独立校閲は未実施。",
+        "Python例は実行していない。公開および公開後の確認は未実施。",
+        "本証跡は当該言語の当該版のみを対象とする。Thai翻訳は存在せず、サイト内の他記事は未確認。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/ハノイの塔/index.zh-tw.md": {
+      "source": "post/ハノイの塔/index.md",
+      "sourceHash": "55190975c9022ee74631ac8a2568e11684ecf43a7d0bbc6701f6ef10fb45035f",
+      "translationHash": "ef34e6f6bb16c129a1dc3f21e01c857bb48d1bcbe838d84ff4a6741ee605bd79",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "記事全体を日本語原文と照合。パズルの初期配置と2つの規則、再帰によるn枚からn−1枚への分解、Python例の3枚の実行順、最小移動回数と64枚の説明を確認。言語ごとの修正点を反映し、未確認項目は校閲済み扱いにしていない。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "河內塔の名称と、棒/円盤、再帰、移動回数の用語を本文・見出し・メタデータ間で確認。繁体字中国語は「河內塔」に統一。ネイティブ話者による独立校閲は未実施。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "照合：2^n-1、n=64で約1.84×10^19回、1手/秒で約584.9 billion years（約42倍の宇宙年齢）。繁体字版で河內塔の表記を本文・見出し・タグ間で統一。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "2つのコードフェンス（Python解法と3枚の出力例）を照合。実行文は原文と一致し、コメントだけを各言語化。再帰の手順が規則を満たし、出力7手と一致することを静的に確認。コードは実行していない。nは正整数の例として提示されており、入力検証は説明対象外。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "日本語原文・各翻訳とも外部参考リンクなし。リンク先到達性の対象はなし。"
+        }
+      },
+      "summary": "河內塔記事の本文、数式、コードと出力を原文と照合。必要な表記修正を反映し、AI校閲者と正確な版ハッシュを記録。",
+      "limitations": [
+        "校閲者はCodex (AI)。各言語のネイティブ話者による独立校閲は未実施。",
+        "Python例は実行していない。公開および公開後の確認は未実施。",
+        "本証跡は当該言語の当該版のみを対象とする。Thai翻訳は存在せず、サイト内の他記事は未確認。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    }
+  },
+  "build": {
+    "date": "2026-12-16",
+    "reviewer": "Codex (AI)",
+    "reviewKind": "ai",
+    "command": "hugo --contentDir <temporary content directory containing these five reviewed article bundles> --destination <temporary output> --minify --disableKinds home,section,taxonomy,term,RSS,sitemap,robotsTXT",
+    "hugoVersion": "hugo v0.139.0-dacef0df92a9a20072b4eaa42003e1a63ace8f41+extended windows/amd64 BuildDate=2024-11-18T16:17:45Z VendorInfo=gohugoio",
+    "result": "success",
+    "generatedLocalizedArticlePages": 13,
+    "staticHtmlChecks": "All 13 pages passed language, canonical, 14 unique hreflang and target, image-alt, duplicate-ID, and replacement-character checks.",
+    "evidence": "docs/translation-review/post/ハノイの塔/render-2026-12-16.json",
+    "limitations": [
+      "This isolated article-slice build does not validate the complete production site, JavaScript behavior, visual rendering, accessibility with assistive technology, publication, or live pages.",
+      "Portuguese theme translation warnings are unrelated theme UI strings and were not validated here."
+    ]
+  }
+}
