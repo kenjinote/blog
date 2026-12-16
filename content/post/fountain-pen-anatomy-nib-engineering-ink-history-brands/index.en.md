@@ -315,6 +315,47 @@ When the blind cap is screwed fully shut, a conical rubber valve at the rod's ti
 
 ---
 
+### 5.3 Bizarre Mechanical Evolution and Material Engineering of Vintage Fountain Pens
+
+The "Golden Age of Fountain Pens" (1920s to 1950s) produced intricate mechanical complications and lavish materials that remain unmatched by today's streamlined manufacturing lines.
+
+```
+[Legendary Vintage Filling Mechanisms of the Golden Era]
+
+1. Sheaffer Snorkel Filler (1952):
+   - Problem: Dipping the nib and section into an ink bottle soiled the grip, necessitating thorough wiping with tissue.
+   - Architecture: Turning the blind cap extended a narrow, stainless steel snorkel tube past the feed tip like a submarine periscope.
+   - Operation: Only the tip of the snorkel tube was dipped into ink. Depressing the internal touchdown pneumatic piston filled the internal rubber sac via suction without a speck of ink touching the grip or nib. Rotating the blind cap retracted the snorkel tube completely.
+   - Appraisal: The most intricate mechanical complication in writing instrument history.
+
+2. Parker Vacumatic (1930s):
+   - Dispensed with rubber sacs entirely, using an internal rubber diaphragm actuated by pumping a spring-loaded plunger button with the thumb.
+   - Pulsing negative vacuum drew ink incrementally into the transparent celluloid barrel.
+   - Made from laminated celluloid with alternating clear and pearl stripes, showcasing the ink level through Art Deco aesthetics.
+
+3. The Safety Pen (Retractable Safety System / Early 1900s):
+   - When capped, an internal spiral screw retracted the nib completely inside the barrel, submerging it directly in the liquid ink reservoir.
+   - Turning the rear knob pushed the nib out and locked it forward for writing.
+   - Because the nib remained submerged in ink when stored, it never dried out, while a tight cap washer prevented exterior leaks.
+```
+
+### 5.4 Chemistry and Aging of Barrel Materials: Ebonite, Celluloid, and Urushi
+
+The material chosen for a pen's barrel dictates its tactile temperature, ergonomic center of gravity, and aesthetic longevity:
+
+- **Ebonite (Hard Vulcanized Rubber)**:
+  - Formed by compounding natural raw rubber with 30% to 40% sulfur, cured through prolonged vulcanization heat treatment. It is one of humanity's earliest thermosetting polymers.
+  - Possesses a silky, warm hand feel, but exposure to ultraviolet light oxidizes sulfur compounds, resulting in characteristic brownish discoloration ("ebonite oxidation").
+  - Japanese masters surmounted this vulnerability through **"Roiro Urushi Lacquer Finishing,"** coating raw ebonite in multiple layers of purified lacquer to create an impermeable barrier against UV radiation and chemical attack.
+
+- **Celluloid**:
+  - A thermoplastic produced by gelatinizing nitrocellulose with camphor under intense pressure.
+  - Yields iridescent, pearlescent depths, tortoishell patterns, and marbled grain.
+  - Requires months to years of atmospheric curing to outgas volatile solvents safely. Highly flammable and labor-intensive, it remains treasured by collectors for its organic warmth.
+
+
+---
+
 ## 6. Chemical Nature of Fountain Pen Inks
 
 Fountain pen ink is an engineered colloidal suspension combining dye chemistry, surfactant interface mechanics, and redox reactions.
@@ -366,47 +407,7 @@ A byproduct of this reaction is free sulfuric acid ($H_2SO_4$). On ancient parch
 
 ---
 
-## 5.5 Bizarre Mechanical Evolution and Material Engineering of Vintage Fountain Pens
-
-The "Golden Age of Fountain Pens" (1920s to 1950s) produced intricate mechanical complications and lavish materials that remain unmatched by today's streamlined manufacturing lines.
-
-```
-[Legendary Vintage Filling Mechanisms of the Golden Era]
-
-1. Sheaffer Snorkel Filler (1952):
-   - Problem: Dipping the nib and section into an ink bottle soiled the grip, necessitating thorough wiping with tissue.
-   - Architecture: Turning the blind cap extended a narrow, stainless steel snorkel tube past the feed tip like a submarine periscope.
-   - Operation: Only the tip of the snorkel tube was dipped into ink. Depressing the internal touchdown pneumatic piston filled the internal rubber sac via suction without a speck of ink touching the grip or nib. Rotating the blind cap retracted the snorkel tube completely.
-   - Appraisal: The most intricate mechanical complication in writing instrument history.
-
-2. Parker Vacumatic (1930s):
-   - Dispensed with rubber sacs entirely, using an internal rubber diaphragm actuated by pumping a spring-loaded plunger button with the thumb.
-   - Pulsing negative vacuum drew ink incrementally into the transparent celluloid barrel.
-   - Made from laminated celluloid with alternating clear and pearl stripes, showcasing the ink level through Art Deco aesthetics.
-
-3. The Safety Pen (Retractable Safety System / Early 1900s):
-   - When capped, an internal spiral screw retracted the nib completely inside the barrel, submerging it directly in the liquid ink reservoir.
-   - Turning the rear knob pushed the nib out and locked it forward for writing.
-   - Because the nib remained submerged in ink when stored, it never dried out, while a tight cap washer prevented exterior leaks.
-```
-
-### 5.6 Chemistry and Aging of Barrel Materials: Ebonite, Celluloid, and Urushi
-
-The material chosen for a pen's barrel dictates its tactile temperature, ergonomic center of gravity, and aesthetic longevity:
-
-- **Ebonite (Hard Vulcanized Rubber)**:
-  - Formed by compounding natural raw rubber with 30% to 40% sulfur, cured through prolonged vulcanization heat treatment. It is one of humanity's earliest thermosetting polymers.
-  - Possesses a silky, warm hand feel, but exposure to ultraviolet light oxidizes sulfur compounds, resulting in characteristic brownish discoloration ("ebonite oxidation").
-  - Japanese masters surmounted this vulnerability through **"Roiro Urushi Lacquer Finishing,"** coating raw ebonite in multiple layers of purified lacquer to create an impermeable barrier against UV radiation and chemical attack.
-
-- **Celluloid**:
-  - A thermoplastic produced by gelatinizing nitrocellulose with camphor under intense pressure.
-  - Yields iridescent, pearlescent depths, tortoishell patterns, and marbled grain.
-  - Requires months to years of atmospheric curing to outgas volatile solvents safely. Highly flammable and labor-intensive, it remains treasured by collectors for its organic warmth.
-
----
-
-## 6.5 Fountain Pen Maintenance Chemistry and Paper Physical Engineering
+### 6.2 Fountain Pen Maintenance Chemistry and Paper Physical Engineering
 
 To maintain a fountain pen across a human lifespan, one must respect the interface chemistry governing ink, metal, and cellulose.
 
@@ -426,7 +427,7 @@ To maintain a fountain pen across a human lifespan, one must respect the interfa
    - Chemical Treatment: Utilize an alkaline cleaning flush containing anionic surfactants and dilute ammonium hydroxide to break colloidal cohesion.
 ```
 
-### 6.6 Physical Properties and Engineering of Fountain Pen Paper: Tomoe River and Foolscap
+### 6.3 Physical Properties and Engineering of Fountain Pen Paper: Tomoe River and Foolscap
 
 The ultimate writing experience depends equally on the paper substrate receiving the ink stroke.
 
@@ -495,7 +496,7 @@ Over the past century, a handful of manufacturers have achieved legendary statur
 
 ---
 
-## 7.5 Nib Doctor Micro-Tuning Technology and the Zenith of Maki-e Craftsmanship
+### 7.3 Nib Doctor Micro-Tuning Technology and the Zenith of Maki-e Craftsmanship
 
 A fine fountain pen leaving the factory assembly line is not an inert finished product; it is an open framework. An experienced "nib doctor" (nibmeister) customizes the nib's geometry, flow rate, and contact profile to match the user's specific hand size, grip elevation, and stroke cadence.
 
@@ -515,7 +516,7 @@ A fine fountain pen leaving the factory assembly line is not an inert finished p
    - The user drafts gentle figure-eights at their natural writing angle and pressure, smoothing minor micro-burrs and cultivating a customized "sweet spot" that glides across paper.
 ```
 
-### 7.6 Japanese Traditional Crafts and Fountain Pens: The Fine Art of Maki-e, Chinkin, and Raden
+### 7.4 Japanese Traditional Crafts and Fountain Pens: The Fine Art of Maki-e, Chinkin, and Raden
 
 High-end Japanese fountain pens produced by Namiki, Sailor, and Platinum represent a breathtaking synthesis of Western mechanical writing instruments and classical Asian lacquerware traditions dating back over a millennium.
 

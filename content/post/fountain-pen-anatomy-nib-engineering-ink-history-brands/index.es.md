@@ -316,6 +316,47 @@ Al apretar el culote, una valvula conica de goma en el extremo de la varilla obt
 
 ---
 
+### 5.3 Singular evolucion mecanica e ingenieria de materiales de las plumas vintage
+
+Durante la "Edad de Oro de la Estilografica" (anos 1920 a 1950) florecieron complejidades mecanicas deslumbrantes que escapan a los metodos productivos estandarizados contemporaneos.
+
+```
+[Sistemas de carga miticos de la Era Dorada]
+
+1. Sheaffer Snorkel Filler (1952):
+   - Problema: Sumergir el plumin y la boquilla en el tintero manchaba la seccion, exigiendo limpiarla con papel.
+   - Arquitectura: Al girar el culote posterior, un estrecho tubo de acero ("snorkel") se extendia hacia adelante superando la punta del alimentador como el periscopio de un submarino.
+   - Operacion: Se sumergia unicamente el extremo del tubito en la tinta. Al oprimir el piston neumatico Touchdown se succionaba la tinta directamente al saco sin mojar el plumin ni la boquilla. Al roscar el culote, el tubo quedaba oculto.
+   - Valoracion: La complicacion mecanica mas refinada en la historia de la escritura.
+
+2. Parker Vacumatic (decada de 1930):
+   - Prescindio del saco interior mediante un diafragma elastico accionado por un pulsador accionado con el pulgar.
+   - Ondas de vacio sucesivas extraian la tinta por pulsaciones hacia el barril de celuloide.
+   - Estructurado en bandas alternas de celuloide cristalino y nacarado, revelando el nivel de tinta bajo la estetica Art Deco.
+
+3. La Pluma de Seguridad (Safety Pen / Principios del siglo XX):
+   - Al taparla, un tornillo interno replegaba por completo el plumin al interior del deposito, quedando sumergido en tinta.
+   - Para escribir, se giraba el culote, extendiendo el plumin hacia afuera con bloqueo hermetico.
+   - Al mantenerse constantemente banado en liquido, el plumin no se secaba jamas, y una arandela sellaba las fugas exteriores.
+```
+
+### 5.4 Quimica y envejecimiento de materiales de barril: ebonita, celuloide y laca Urushi
+
+El material empleado en el cuerpo de la estilografica determina el calor tactil, el equilibrio de masas y su persistencia estetica:
+
+- **Ebonita (Caucho duro vulcanizado)**:
+  - Sintetizada mezclando caucho natural virgen con un 30 % a 40 % de azufre, sometido a hornos de vulcanizacion continuada. El polimero termoestable mas antiguo de la civilizacion.
+  - Aporta un tacto calido y organico. Sin embargo, bajo la radiacion solar el azufre superficial se oxida ("quemadura de ebonita"), derivando hacia tonos parduscos o grisaceos.
+  - Los artesanos japoneses crearon el acabado **"Roiro Urushi"**, revistiendo la ebonita con estratos de savia purificada que apantallan los rayos ultravioleta y preservan la estructura intacta por centurias.
+
+- **Celuloide**:
+  - Material termoplastico obtenido al amasar nitrocelulosa con alcanfor bajo elevadas presiones.
+  - Ofrece efectos nacarados de una profundidad tridimensional hipnotica, acabados carey y vetas marmoladas.
+  - Requiere periodos de reposo de meses o anos para la evaporacion de disolventes. Su inflamabilidad y laborioso conformado lo convierten en una rareza de coleccionismo.
+
+
+---
+
 ## 6. Propiedades quimicas de las tintas para estilografica
 
 La tinta de estilografica es una formulacion coloidal equilibrada que combina tintes organicos, agentes tensoactivos y procesos de oxidorreduccion.
@@ -366,47 +407,7 @@ Este proceso libera como subproducto acido sulfurico ($H_2SO_4$). En los legajos
 
 ---
 
-## 5.5 Singular evolucion mecanica e ingenieria de materiales de las plumas vintage
-
-Durante la "Edad de Oro de la Estilografica" (anos 1920 a 1950) florecieron complejidades mecanicas deslumbrantes que escapan a los metodos productivos estandarizados contemporaneos.
-
-```
-[Sistemas de carga miticos de la Era Dorada]
-
-1. Sheaffer Snorkel Filler (1952):
-   - Problema: Sumergir el plumin y la boquilla en el tintero manchaba la seccion, exigiendo limpiarla con papel.
-   - Arquitectura: Al girar el culote posterior, un estrecho tubo de acero ("snorkel") se extendia hacia adelante superando la punta del alimentador como el periscopio de un submarino.
-   - Operacion: Se sumergia unicamente el extremo del tubito en la tinta. Al oprimir el piston neumatico Touchdown se succionaba la tinta directamente al saco sin mojar el plumin ni la boquilla. Al roscar el culote, el tubo quedaba oculto.
-   - Valoracion: La complicacion mecanica mas refinada en la historia de la escritura.
-
-2. Parker Vacumatic (decada de 1930):
-   - Prescindio del saco interior mediante un diafragma elastico accionado por un pulsador accionado con el pulgar.
-   - Ondas de vacio sucesivas extraian la tinta por pulsaciones hacia el barril de celuloide.
-   - Estructurado en bandas alternas de celuloide cristalino y nacarado, revelando el nivel de tinta bajo la estetica Art Deco.
-
-3. La Pluma de Seguridad (Safety Pen / Principios del siglo XX):
-   - Al taparla, un tornillo interno replegaba por completo el plumin al interior del deposito, quedando sumergido en tinta.
-   - Para escribir, se giraba el culote, extendiendo el plumin hacia afuera con bloqueo hermetico.
-   - Al mantenerse constantemente banado en liquido, el plumin no se secaba jamas, y una arandela sellaba las fugas exteriores.
-```
-
-### 5.6 Quimica y envejecimiento de materiales de barril: ebonita, celuloide y laca Urushi
-
-El material empleado en el cuerpo de la estilografica determina el calor tactil, el equilibrio de masas y su persistencia estetica:
-
-- **Ebonita (Caucho duro vulcanizado)**:
-  - Sintetizada mezclando caucho natural virgen con un 30 % a 40 % de azufre, sometido a hornos de vulcanizacion continuada. El polimero termoestable mas antiguo de la civilizacion.
-  - Aporta un tacto calido y organico. Sin embargo, bajo la radiacion solar el azufre superficial se oxida ("quemadura de ebonita"), derivando hacia tonos parduscos o grisaceos.
-  - Los artesanos japoneses crearon el acabado **"Roiro Urushi"**, revistiendo la ebonita con estratos de savia purificada que apantallan los rayos ultravioleta y preservan la estructura intacta por centurias.
-
-- **Celuloide**:
-  - Material termoplastico obtenido al amasar nitrocelulosa con alcanfor bajo elevadas presiones.
-  - Ofrece efectos nacarados de una profundidad tridimensional hipnotica, acabados carey y vetas marmoladas.
-  - Requiere periodos de reposo de meses o anos para la evaporacion de disolventes. Su inflamabilidad y laborioso conformado lo convierten en una rareza de coleccionismo.
-
----
-
-## 6.5 Quimica del mantenimiento y fisica del papel
+### 6.2 Quimica del mantenimiento y fisica del papel
 
 Para preservar una estilografica a lo largo de toda una vida, resulta imprescindible conocer las reacciones de contacto entre tinta, metal y papel.
 
@@ -426,7 +427,7 @@ Para preservar una estilografica a lo largo de toda una vida, resulta imprescind
    - Protocolo quimico: Emplear fluidos limpiadores alcalinos con tensoactivos anionicos y ligeras trazas de amoniaco para romper la atraccion coloidal.
 ```
 
-### 6.6 Fisica e ingenieria del papel para estilografica: Tomoe River y papel Foolscap
+### 6.3 Fisica e ingenieria del papel para estilografica: Tomoe River y papel Foolscap
 
 La calidad del trazo se consuma unicamente cuando confluyen el instrumento y el soporte de escritura.
 
@@ -495,7 +496,7 @@ En el ultimo siglo, unas pocas firmas han alcanzado la inmortalidad gracias a su
 
 ---
 
-## 7.5 Tecnicas de microajuste de plumines y el cenit del lacado Maki-e
+### 7.3 Tecnicas de microajuste de plumines y el cenit del lacado Maki-e
 
 Una estilografica de alto nivel no sale terminada de forma irrevocable de la linea de ensamble. Un maestro afinador ("pen doctor" o nibmeister) calibra el plumin al micrometro en funcion de la fisonomia de la mano, la angulacion, la presion y el ritmo del usuario.
 
@@ -515,7 +516,7 @@ Una estilografica de alto nivel no sale terminada de forma irrevocable de la lin
    - Trazando suaves ochos en el angulo natural de apoyo del cliente, se redondean microrrebabas hasta asentar un punto de contacto ("sweet spot") perfecto y sedoso.
 ```
 
-### 7.6 Artesania tradicional japonesa y estilograficas: Maki-e, Chinkin y Raden
+### 7.4 Artesania tradicional japonesa y estilograficas: Maki-e, Chinkin y Raden
 
 Las estilograficas decoradas de Namiki, Sailor y Platinum encarnan la convergencia entre el utilitarismo mecanico occidental y la laca milenaria del Oriente tradicional.
 

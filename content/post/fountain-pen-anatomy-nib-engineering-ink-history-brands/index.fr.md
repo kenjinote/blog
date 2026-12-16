@@ -316,6 +316,47 @@ Lorsque l'on revisse la molette, une soupape en caoutchouc situee a l'extremite 
 
 ---
 
+### 5.3 Evolution mecanique singulière et ingenierie des materiaux des stylos vintage
+
+L'"Age d'or du stylo-plume" (des annees 1920 aux annees 1950) a enfante des complications mecaniques magistrales que les chaînes actuelles ne sauraient reproduire a l'identique.
+
+```
+[Mecanismes d'alimentation historiques de l'Age d'or]
+
+1. Sheaffer Snorkel Filler (1952) :
+   - Enjeu : L'immersion de la plume dans le flacon salissait la section, imposant un essuyage soigneux au chiffon.
+   - Dispositif : La rotation du bouton arriere deployait un fin tube en acier inoxydable ("Snorkel") a la manière d'un periscope a l'avant du conduit.
+   - Fonctionnement : Seule l'extremite du tube etait trempee dans l'encre. L'enfoncement du piston pneumatique Touchdown remplissait le sac interne sans qu'une seule goutte ne touche la plume. La rotation inverse rétractait le tube.
+   - Jugement : La complication mecanique la plus sophistiquee de l'histoire du stylo.
+
+2. Parker Vacumatic (annees 1930) :
+   - Supprimait le sac en caoutchouc ordinaire au profit d'un diaphragme membraneux actionne par un poussoir arriere.
+   - Des pulsions de vide repetees faisaient monter l'encre par paliers dans le fût.
+   - Realise en celluloïd alterne de bandes transparentes et nacrees, affichant le niveau d'encre selon l'esthetique Art Deco.
+
+3. Le Stylo de Securite (Safety Pen / Debut du XXe siècle) :
+   - A la fermeture du capuchon, un filetage retractait integralement la plume au sein du reservoir liquide scelle.
+   - Pour ecrire, une molette arriere avançait la plume vers l'avant et la verrouillait.
+   - La plume etant constament baignee dans l'encre, elle ne sechait jamais, tandis qu'un joint de capuchon bloquait les ecoulements.
+```
+
+### 5.4 Chimie et vieillissement des materiaux de corps : ebonite, celluloïd et laque Urushi
+
+Le choix du materiau du corps conditionne l'equilibre de gravite, la temperature de contact et la resilience temporelle :
+
+- **Ebonite (Caoutchouc durci)** :
+  - Formee en polymerisant du caoutchouc naturel avec 30 % a 40 % de soufre par vulcanisation prolongee. C'est le plus ancien polymère thermodurcissable.
+  - Procure une prise tiède et vivante. Sous l'action des UV, les liaisons soufrees s'oxydent, conférant une teinte verdatre ou chocolatée ("brûlure d'ébonite").
+  - Les artisans japonais ont invente la finition **"Roiro Urushi"**, appliquant de multiples couches de laque naturelle pour bloquer les rayonnements solaires et rendre l'ebonite inalterable.
+
+- **Celluloïd** :
+  - Thermoplastique elabore par malaxage sous haute pression de nitrocellulose et de camphre.
+  - Offre des textures d'une profondeur nacree feerique, des marbrures et des motifs ecailles uniques.
+  - Reclame de longs mois d'evaporation des solvants. Fortement inflammable et complexe a transformer, il demeure venere des collectionneurs.
+
+
+---
+
 ## 6. Proprietes chimiques des encres pour stylos-plumes
 
 L'encre pour stylo-plume est une formulation colloidale complexe qui associe chimie organique, tensioactifs de surface et processus redox.
@@ -366,47 +407,7 @@ Cette reaction genere de l'acide sulfurique libre ($H_2SO_4$). Sur les parchemin
 
 ---
 
-## 5.5 Evolution mecanique singulière et ingenierie des materiaux des stylos vintage
-
-L'"Age d'or du stylo-plume" (des annees 1920 aux annees 1950) a enfante des complications mecaniques magistrales que les chaînes actuelles ne sauraient reproduire a l'identique.
-
-```
-[Mecanismes d'alimentation historiques de l'Age d'or]
-
-1. Sheaffer Snorkel Filler (1952) :
-   - Enjeu : L'immersion de la plume dans le flacon salissait la section, imposant un essuyage soigneux au chiffon.
-   - Dispositif : La rotation du bouton arriere deployait un fin tube en acier inoxydable ("Snorkel") a la manière d'un periscope a l'avant du conduit.
-   - Fonctionnement : Seule l'extremite du tube etait trempee dans l'encre. L'enfoncement du piston pneumatique Touchdown remplissait le sac interne sans qu'une seule goutte ne touche la plume. La rotation inverse rétractait le tube.
-   - Jugement : La complication mecanique la plus sophistiquee de l'histoire du stylo.
-
-2. Parker Vacumatic (annees 1930) :
-   - Supprimait le sac en caoutchouc ordinaire au profit d'un diaphragme membraneux actionne par un poussoir arriere.
-   - Des pulsions de vide repetees faisaient monter l'encre par paliers dans le fût.
-   - Realise en celluloïd alterne de bandes transparentes et nacrees, affichant le niveau d'encre selon l'esthetique Art Deco.
-
-3. Le Stylo de Securite (Safety Pen / Debut du XXe siècle) :
-   - A la fermeture du capuchon, un filetage retractait integralement la plume au sein du reservoir liquide scelle.
-   - Pour ecrire, une molette arriere avançait la plume vers l'avant et la verrouillait.
-   - La plume etant constament baignee dans l'encre, elle ne sechait jamais, tandis qu'un joint de capuchon bloquait les ecoulements.
-```
-
-### 5.6 Chimie et vieillissement des materiaux de corps : ebonite, celluloïd et laque Urushi
-
-Le choix du materiau du corps conditionne l'equilibre de gravite, la temperature de contact et la resilience temporelle :
-
-- **Ebonite (Caoutchouc durci)** :
-  - Formee en polymerisant du caoutchouc naturel avec 30 % a 40 % de soufre par vulcanisation prolongee. C'est le plus ancien polymère thermodurcissable.
-  - Procure une prise tiède et vivante. Sous l'action des UV, les liaisons soufrees s'oxydent, conférant une teinte verdatre ou chocolatée ("brûlure d'ébonite").
-  - Les artisans japonais ont invente la finition **"Roiro Urushi"**, appliquant de multiples couches de laque naturelle pour bloquer les rayonnements solaires et rendre l'ebonite inalterable.
-
-- **Celluloïd** :
-  - Thermoplastique elabore par malaxage sous haute pression de nitrocellulose et de camphre.
-  - Offre des textures d'une profondeur nacree feerique, des marbrures et des motifs ecailles uniques.
-  - Reclame de longs mois d'evaporation des solvants. Fortement inflammable et complexe a transformer, il demeure venere des collectionneurs.
-
----
-
-## 6.5 Chimie de l'entretien et physique papetière
+### 6.2 Chimie de l'entretien et physique papetière
 
 Pour perenniser un stylo-plume sur plusieurs generations, il est crucial de maîtriser les interactions chimiques entre fluide, metal et fibres.
 
@@ -426,7 +427,7 @@ Pour perenniser un stylo-plume sur plusieurs generations, il est crucial de maî
    - Protocole chimique : Bains dans des solutions specifiques alcalines pourvues de tensioactifs anioniques et d'ammoniaque diluee pour rompre les ponts colloidaux.
 ```
 
-### 6.6 Physique et ingenierie des papiers pour plume : Tomoe River et papier Foolscap
+### 6.3 Physique et ingenierie des papiers pour plume : Tomoe River et papier Foolscap
 
 La noblesse du trace depend intimement de la matrice papetière qui reçoit le fluide.
 
@@ -495,7 +496,7 @@ Au fil des decennies, certaines fabriques ont conquis une reputation mythique pa
 
 ---
 
-## 7.5 Techniques de micro-ajustement des maîtres de plume et apogee de la laque Maki-e
+### 7.3 Techniques de micro-ajustement des maîtres de plume et apogee de la laque Maki-e
 
 Un stylo d'exception ne sort pas de l'usine sous une forme definitive. Un "pen doctor" (artisan ajusteur de plume) optimise sur mesure la geometrie du bec en fonction de la corpulence, de l'angle de tenue, de la pression et de la vitesse du scripteur.
 
@@ -515,7 +516,7 @@ Un stylo d'exception ne sort pas de l'usine sous une forme definitive. Un "pen d
    - Trace de figures en huit a l'angle et a la force naturelle de l'utilisateur pour adoucir les arêtes et reveler le "sweet spot" parfait.
 ```
 
-### 7.6 Metiers d'art japonais traditionnels : Maki-e, Chinkin et Raden
+### 7.4 Metiers d'art japonais traditionnels : Maki-e, Chinkin et Raden
 
 Les stylos-plumes d'art fabriques par Namiki, Sailor et Platinum conjuguent les mecaniques d'ecriture occidentales avec les techniques de laquage heritees du Japon ancestral.
 

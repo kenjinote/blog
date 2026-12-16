@@ -316,6 +316,47 @@ Ao atarraxar por completo o botao traseiro, uma valvula de borracha na ponta da 
 
 ---
 
+### 5.3 Singular evolucao mecanica e engenharia de materiais das canetas vintage
+
+A chamada "Era de Ouro da Caneta-Tinteiro" (entre os anos 1920 e 1950) gerou refinamentos mecânicos de extrema engenhosidade, raros nos processos produtivos simplificados de hoje.
+
+```
+[Dispositivos historicos de alimentacao da Era Dourada]
+
+1. Sheaffer Snorkel Filler (1952):
+   - Obstaculo: O mergulho da pena e da boquilha no vidro de tinta manchava a secao, obrigando a limpeza com lenco.
+   - Estrutura: Girando-se o manipulo traseiro, um tubinho delgado de aco ("snorkel") projetava-se para fora do alimentador como o periscopio de um submarino.
+   - Dinâmica: Apenas o topo do tubo encostava na tinta. Ao comprimir o pistao neumatico Touchdown, a tinta era aspirada ao saco interno sem sujar a pena ou a secao. Ao retrair o botao, o tubo recolhia-se.
+   - Classificacao: A complicacao mecânica mais rebuscada na cronologia da escrita.
+
+2. Parker Vacumatic (decada de 1930):
+   - Excluiu os sacos de borracha comuns em favor de um diafragma elastico acionado por botão de pressao com o polegar.
+   - Ciclos sucessivos de vacuo aspiravam a tinta gradualmente para o interior do barril.
+   - Manufaturada em faixas de celuloide alternando camadas peroladas e transparentes, exibindo o nivel de tinta sob inspiracao Art Deco.
+
+3. Caneta de Seguranca (Safety Pen / Inicio do seculo XX):
+   - Ao fechar a tampa, um parafuso helicoidal retraia a pena para dentro do reservatorio liquido lacrado.
+   - Para escrever, girava-se o botão posterior, projetando e travando a pena a frente.
+   - Por permanecer submersa na tinta, a ponta nunca secava, enquanto anéis de vedacao barravam vazamentos.
+```
+
+### 5.4 Quimica e envelhecimento dos materiais de corpo: ebonite, celuloide e laca Urushi
+
+O material empregado no corpo define o calor ao toque, o centro de gravidade e a conservacao visual do objeto:
+
+- **Ebonite (Borracha vulcanizada dura)**:
+  - Sintetizada pela combinacao de borracha natural com 30% a 40% de enxofre em cozimento prolongado. O polimero termofixo mais antigo produzido pelo homem.
+  - Confere um toque acetinado e confortavel. Entretanto, a radiacao solar oxida o enxofre ("queimadura de ebonite"), conferindo tons esverdeados ou achocolatados a superficie.
+  - Os artesaos japoneses conceberam o acabamento **"Roiro Urushi"**, aplicando multiplos estratos de seiva purificada que protegem a ebonite dos raios solares e asseguram sobrevida plurissecular.
+
+- **Celuloide**:
+  - Polimero termoplastico resultante da mistura de nitrocelulose com cânfora sob pressao intensa.
+  - Oferece brilhos nacarados de fascinante profundidade, padroes de tartaruga e efeitos marmorizados singulares.
+  - Exige periodos de maturacao de meses ou anos para dispersar solventes volateis. Raro e combustivel, e admirado por sua nobreza tátil.
+
+
+---
+
 ## 6. Propriedades quimicas das tintas para caneta-tinteiro
 
 A tinta para caneta-tinteiro e uma composicao coloidal meticulosamente dosada que concilia corantes soluveis, substâncias tensoativas e reacoes redox.
@@ -366,47 +407,7 @@ Como subproduto dessa combinacao libera-se acido sulfurico ($H_2SO_4$). Nos alfa
 
 ---
 
-## 5.5 Singular evolucao mecanica e engenharia de materiais das canetas vintage
-
-A chamada "Era de Ouro da Caneta-Tinteiro" (entre os anos 1920 e 1950) gerou refinamentos mecânicos de extrema engenhosidade, raros nos processos produtivos simplificados de hoje.
-
-```
-[Dispositivos historicos de alimentacao da Era Dourada]
-
-1. Sheaffer Snorkel Filler (1952):
-   - Obstaculo: O mergulho da pena e da boquilha no vidro de tinta manchava a secao, obrigando a limpeza com lenco.
-   - Estrutura: Girando-se o manipulo traseiro, um tubinho delgado de aco ("snorkel") projetava-se para fora do alimentador como o periscopio de um submarino.
-   - Dinâmica: Apenas o topo do tubo encostava na tinta. Ao comprimir o pistao neumatico Touchdown, a tinta era aspirada ao saco interno sem sujar a pena ou a secao. Ao retrair o botao, o tubo recolhia-se.
-   - Classificacao: A complicacao mecânica mais rebuscada na cronologia da escrita.
-
-2. Parker Vacumatic (decada de 1930):
-   - Excluiu os sacos de borracha comuns em favor de um diafragma elastico acionado por botão de pressao com o polegar.
-   - Ciclos sucessivos de vacuo aspiravam a tinta gradualmente para o interior do barril.
-   - Manufaturada em faixas de celuloide alternando camadas peroladas e transparentes, exibindo o nivel de tinta sob inspiracao Art Deco.
-
-3. Caneta de Seguranca (Safety Pen / Inicio do seculo XX):
-   - Ao fechar a tampa, um parafuso helicoidal retraia a pena para dentro do reservatorio liquido lacrado.
-   - Para escrever, girava-se o botão posterior, projetando e travando a pena a frente.
-   - Por permanecer submersa na tinta, a ponta nunca secava, enquanto anéis de vedacao barravam vazamentos.
-```
-
-### 5.6 Quimica e envelhecimento dos materiais de corpo: ebonite, celuloide e laca Urushi
-
-O material empregado no corpo define o calor ao toque, o centro de gravidade e a conservacao visual do objeto:
-
-- **Ebonite (Borracha vulcanizada dura)**:
-  - Sintetizada pela combinacao de borracha natural com 30% a 40% de enxofre em cozimento prolongado. O polimero termofixo mais antigo produzido pelo homem.
-  - Confere um toque acetinado e confortavel. Entretanto, a radiacao solar oxida o enxofre ("queimadura de ebonite"), conferindo tons esverdeados ou achocolatados a superficie.
-  - Os artesaos japoneses conceberam o acabamento **"Roiro Urushi"**, aplicando multiplos estratos de seiva purificada que protegem a ebonite dos raios solares e asseguram sobrevida plurissecular.
-
-- **Celuloide**:
-  - Polimero termoplastico resultante da mistura de nitrocelulose com cânfora sob pressao intensa.
-  - Oferece brilhos nacarados de fascinante profundidade, padroes de tartaruga e efeitos marmorizados singulares.
-  - Exige periodos de maturacao de meses ou anos para dispersar solventes volateis. Raro e combustivel, e admirado por sua nobreza tátil.
-
----
-
-## 6.5 Quimica da manutencao e fisica papeleira
+### 6.2 Quimica da manutencao e fisica papeleira
 
 Preservar uma caneta-tinteiro funcional por toda a existencia pressupoe compreender as interfaces entre fluido, metal e papel.
 
@@ -426,7 +427,7 @@ Preservar uma caneta-tinteiro funcional por toda a existencia pressupoe compreen
    - Solucao quimica: Uso de agentes de limpeza alcalinos munidos de tensoativos anionicos e amonia diluida para desagregar os polimeros.
 ```
 
-### 6.6 Fisica e engenharia de papeis para escrita: Tomoe River e papel Foolscap
+### 6.3 Fisica e engenharia de papeis para escrita: Tomoe River e papel Foolscap
 
 A qualidade do traco so atinge sua expressao plena quando encontra o papel adequado.
 
@@ -495,7 +496,7 @@ No ultimo seculo, um rol seleto de marcas imortalizou-se atraves de seu rigor co
 
 ---
 
-## 7.5 Tecnicas de microajuste de penas e o apogeu da arte Maki-e
+### 7.3 Tecnicas de microajuste de penas e o apogeu da arte Maki-e
 
 Uma caneta-tinteiro nobre nao encerra seu desenvolvimento ao sair das maquinas de montagem. Um especialista em afinacao ("pen doctor" ou nibmeister) personaliza a geometria da ponta de acordo com o porte da mao, ângulo de inclinacao, pressao e velocidade do utilizador.
 
@@ -515,7 +516,7 @@ Uma caneta-tinteiro nobre nao encerra seu desenvolvimento ao sair das maquinas d
    - Esbocam-se tracos suaves em formato de oito no ângulo natural de empunhadura do cliente, suavizando rebarbas ate estabelecer um ponto de contato ("sweet spot") macio e fluido.
 ```
 
-### 7.6 Artesanato tradicional japones e canetas-tinteiro: Maki-e, Chinkin e Raden
+### 7.4 Artesanato tradicional japones e canetas-tinteiro: Maki-e, Chinkin e Raden
 
 As canetas lapidadas por Namiki, Sailor e Platinum representam a harmonia perfeita entre o instrumento funcional ocidental e a tradicao milenar da laca asiatica.
 

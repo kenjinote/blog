@@ -324,7 +324,7 @@ Sistem ini juga dilengkapi katup pengaman: saat kenop belakang dikencangkan rapa
 
 ---
 
-## 5.5 Evolusi Mekanis Unik dan Rekayasa Material Pena Vintage
+### 5.3 Evolusi Mekanis Unik dan Rekayasa Material Pena Vintage
 
 Pada "Zaman Keemasan Pena Bulu" (1920-an hingga 1950-an), persaingan paten memicu lahirnya keajaiban mekanis dan pemanfaatan material alami mewah yang sulit dijumpai pada jalur manufaktur massal saat ini.
 
@@ -354,7 +354,7 @@ Pada "Zaman Keemasan Pena Bulu" (1920-an hingga 1950-an), persaingan paten memic
    - Nib selalu terendam tinta sehingga tidak akan pernah mengering—sebuah pendekatan rekayasa terbalik yang revolusioner.
 ```
 
-### 5.6 Kimia Bahan Bodi Pena dan Penuaan Alami: Ebonit, Seluloid, dan Lak Urushi
+### 5.4 Kimia Bahan Bodi Pena dan Penuaan Alami: Ebonit, Seluloid, dan Lak Urushi
 
 Material bodi pena (barrel) menentukan distribusi titik berat, kehangatan sentuhan jemari, serta nilai estetika yang abadi:
 
@@ -421,7 +421,7 @@ Namun, reaksi ini menghasilkan asam sulfat bebas ($H_2SO_4$) sebagai produk samp
 
 ---
 
-## 6.5 Kimia Perawatan Pena dan Rekayasa Fisika Kertas
+### 6.2 Kimia Perawatan Pena dan Rekayasa Fisika Kertas
 
 Merawat pena bulu agar awet seumur hidup menuntut pemahaman mendalam tentang interaksi kimia antara tinta, logam, dan serat kertas.
 
@@ -443,7 +443,7 @@ Merawat pena bulu agar awet seumur hidup menuntut pemahaman mendalam tentang int
      untuk memecah gumpalan koloid dan membilasnya keluar.
 ```
 
-### 6.6 Rekayasa Material Kertas Khusus Pena Bulu: Tomoe River dan Kertas Foolscap
+### 6.3 Rekayasa Material Kertas Khusus Pena Bulu: Tomoe River dan Kertas Foolscap
 
 Sebaik apa pun pena dan tinta yang digunakan, pengalaman menulis tidak akan mencapai kesempurnaan jika media kertasnya berkualitas rendah.
 
@@ -512,7 +512,7 @@ Perjalanan sejarah selama satu abad telah melahirkan rumah-rumah produksi pena l
 
 ---
 
-## 7.5 Teknologi Penyetelan Mikro "Nib Doctor" dan Puncak Kriya Maki-e
+### 7.3 Teknologi Penyetelan Mikro "Nib Doctor" dan Puncak Kriya Maki-e
 
 Pena bulu bermutu tinggi yang baru keluar dari lini perakitan pabrik pada hakikatnya barulah sebuah kerangka setengah jadi. Melalui sentuhan tangan ahli "Dokter Pena (Nib Doctor / Nibmeister)" yang mengkalibrasi parameter mikro sesuai ukuran tangan, sudut pegangan, dan kecepatan goresan pemiliknya, pena tersebut baru benar-benar bermetamorfosis menjadi "senjata pamungkas".
 
@@ -537,7 +537,7 @@ Pena bulu bermutu tinggi yang baru keluar dari lini perakitan pabrik pada hakika
    - Menghilangkan burr mikro pada ujung pelet untuk membentuk "Sweet Spot" pribadi yang meluncur mulus tanpa hambatan.
 ```
 
-### 7.6 Kriya Tradisional Jepang dan Pena Bulu: Keindahan Seni Maki-e, Chinkin, dan Raden
+### 7.4 Kriya Tradisional Jepang dan Pena Bulu: Keindahan Seni Maki-e, Chinkin, dan Raden
 
 Pena bulu Maki-e produksi Namiki, Sailor, dan Platinum merepresentasikan peleburan magis antara instrumen mekanis fluida Barat dengan tradisi pernis lak Asia yang telah diwariskan selama lebih dari seribu tahun.
 

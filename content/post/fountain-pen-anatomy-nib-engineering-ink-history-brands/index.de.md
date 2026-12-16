@@ -315,6 +315,47 @@ Wird der Endknopf vollstaendig zugedreht, verschliesst ein Gummidichtkegel an de
 
 ---
 
+### 5.3 Kuriose mechanische Evolutionsgeschichte und Werkstofftechnik von Vintage-Fuellern
+
+Im "Goldenen Zeitalter des Fuellfederhalters" (1920er bis 1950er Jahre) wurden feinmechanische Finessen ersonnen, die in heutigen Grossserien unerreicht sind.
+
+```
+[Legendaere Vintage-Fuellmechanismen der Goldenen Aera]
+
+1. Sheaffer Snorkel Filler (1952):
+   - Problemstellung: Das Eintauchen von Feder und Griffstueck in die Tintenflasche hinterliess Tintenreste, die aufwaendig abgewischt werden mussten.
+   - Konstruktion: Eine Drehung des Schaftknopfs liess ein hauchduennes Edelstahlroehrchen ("Snorkel") wie das Sehrohr eines U-Boots vorn aus dem Tintenleiter ausfahren.
+   - Bedienung: Nur die aeusserste Spitze des Roehrchens wurde in die Tinte getaucht. Das Niederdruecken eines pneumatischen Touchdown-Kolbens sog die Tinte ein, ohne dass ein Tropfen Feder oder Griff beruehrte. Das Zudrehen fuhr das Rohr wieder ein.
+   - Wuerdigung: Die komplexeste mechanische Komplikation der Schreibgeraetegeschichte.
+
+2. Parker Vacumatic (1930er Jahre):
+   - Verzichtete vollstaendig auf Schlaeuche. Ein daumengesteuerter Stoessel am Schaftende verformte eine Gummimembran.
+   - Pulsierende Unterdruckstoesse saugten die Tinte schrittweise in das laminierte Zelluloidgehaeuse.
+   - Transparente Schaftstreifen erlaubten den direkten Blick auf den Tintenstand im Art-Deco-Gewand.
+
+3. Der Sicherheitsfuellhalter (Safety Pen / Fruehes 20. Jahrhundert):
+   - Beim Schliessen der Kappe versenkte ein Spindeltrieb die Schreibfeder vollstaendig im fluessigkeitsgefuellten Schaftinneren.
+   - Zum Schreiben drehte man den Endknopf, wodurch die Feder hermetisch verriegelnd nach vorn trat.
+   - Die Feder trocknete niemals ein, da sie waehrend der Aufbewahrung komplett in Tinte gebettet lag.
+```
+
+### 5.4 Werkstoffchemie und Alterung der Schaftmaterialien: Ebonit, Zelluloid und Urushi
+
+Der Werkstoff des Schafts praegt Haptik, Temperatur und Schwerpunktbalance:
+
+- **Ebonit (Vulkanisierter Hartgummi)**:
+  - Entsteht durch Einmischen von 30% bis 40% Schwefel in Naturkautschuk, ausgehaertet durch langwierige thermische Vulkanisation. Der aelteste Duroplast der Menschheit.
+  - Bietet einen seidig-warmen Griff. Unter UV-Bestrahlung oxidiert der Schwefel jedoch ("Ebonit-Brand"), wodurch sich das Material bräunlich verfaerbt.
+  - Japanische Meister entwickelten das **"Roiro-Urushi-Verfahren"**, bei dem Schichten natuerlichen Baumharzlacks das Ebonit dauerhaft gegen Sonnenlicht versiegeln.
+
+- **Zelluloid**:
+  - Ein Thermoplast aus hochdruckvermengter Nitrocellulose und Kampfer.
+  - Bietet perlmuttenen Tiefenglanz, Schildpatt- und Marmormuster.
+  - Benoetigt monate- bis jahrelange Reifezeiten zur Ausgasung von Loesungsmitteln. Extrem brennbar und arbeitsintensiv, wird es heute fuer seine lebendige Aesthetik geschaetzt.
+
+
+---
+
 ## 6. Chemische Eigenschaften von Fuellfedertinten
 
 Fuellfedertinte ist eine hochentwickelte kolloidale Dispersion, die Farbstoffchemie, Grenzflaechenphysik und Redoxreaktionen vereint.
@@ -365,47 +406,7 @@ Als Nebenprodukt entsteht freie Schwefelsaeure ($H_2SO_4$). Auf historischem Pap
 
 ---
 
-## 5.5 Kuriose mechanische Evolutionsgeschichte und Werkstofftechnik von Vintage-Fuellern
-
-Im "Goldenen Zeitalter des Fuellfederhalters" (1920er bis 1950er Jahre) wurden feinmechanische Finessen ersonnen, die in heutigen Grossserien unerreicht sind.
-
-```
-[Legendaere Vintage-Fuellmechanismen der Goldenen Aera]
-
-1. Sheaffer Snorkel Filler (1952):
-   - Problemstellung: Das Eintauchen von Feder und Griffstueck in die Tintenflasche hinterliess Tintenreste, die aufwaendig abgewischt werden mussten.
-   - Konstruktion: Eine Drehung des Schaftknopfs liess ein hauchduennes Edelstahlroehrchen ("Snorkel") wie das Sehrohr eines U-Boots vorn aus dem Tintenleiter ausfahren.
-   - Bedienung: Nur die aeusserste Spitze des Roehrchens wurde in die Tinte getaucht. Das Niederdruecken eines pneumatischen Touchdown-Kolbens sog die Tinte ein, ohne dass ein Tropfen Feder oder Griff beruehrte. Das Zudrehen fuhr das Rohr wieder ein.
-   - Wuerdigung: Die komplexeste mechanische Komplikation der Schreibgeraetegeschichte.
-
-2. Parker Vacumatic (1930er Jahre):
-   - Verzichtete vollstaendig auf Schlaeuche. Ein daumengesteuerter Stoessel am Schaftende verformte eine Gummimembran.
-   - Pulsierende Unterdruckstoesse saugten die Tinte schrittweise in das laminierte Zelluloidgehaeuse.
-   - Transparente Schaftstreifen erlaubten den direkten Blick auf den Tintenstand im Art-Deco-Gewand.
-
-3. Der Sicherheitsfuellhalter (Safety Pen / Fruehes 20. Jahrhundert):
-   - Beim Schliessen der Kappe versenkte ein Spindeltrieb die Schreibfeder vollstaendig im fluessigkeitsgefuellten Schaftinneren.
-   - Zum Schreiben drehte man den Endknopf, wodurch die Feder hermetisch verriegelnd nach vorn trat.
-   - Die Feder trocknete niemals ein, da sie waehrend der Aufbewahrung komplett in Tinte gebettet lag.
-```
-
-### 5.6 Werkstoffchemie und Alterung der Schaftmaterialien: Ebonit, Zelluloid und Urushi
-
-Der Werkstoff des Schafts praegt Haptik, Temperatur und Schwerpunktbalance:
-
-- **Ebonit (Vulkanisierter Hartgummi)**:
-  - Entsteht durch Einmischen von 30% bis 40% Schwefel in Naturkautschuk, ausgehaertet durch langwierige thermische Vulkanisation. Der aelteste Duroplast der Menschheit.
-  - Bietet einen seidig-warmen Griff. Unter UV-Bestrahlung oxidiert der Schwefel jedoch ("Ebonit-Brand"), wodurch sich das Material bräunlich verfaerbt.
-  - Japanische Meister entwickelten das **"Roiro-Urushi-Verfahren"**, bei dem Schichten natuerlichen Baumharzlacks das Ebonit dauerhaft gegen Sonnenlicht versiegeln.
-
-- **Zelluloid**:
-  - Ein Thermoplast aus hochdruckvermengter Nitrocellulose und Kampfer.
-  - Bietet perlmuttenen Tiefenglanz, Schildpatt- und Marmormuster.
-  - Benoetigt monate- bis jahrelange Reifezeiten zur Ausgasung von Loesungsmitteln. Extrem brennbar und arbeitsintensiv, wird es heute fuer seine lebendige Aesthetik geschaetzt.
-
----
-
-## 6.5 Wartungschemie des Fuellfederhalters und physikalische Papiertechnik
+### 6.2 Wartungschemie des Fuellfederhalters und physikalische Papiertechnik
 
 Soll ein Fuellfederhalter Generationen ueberdauern, bedarf es werkstoffgerechter Pflege.
 
@@ -425,7 +426,7 @@ Soll ein Fuellfederhalter Generationen ueberdauern, bedarf es werkstoffgerechter
    - Chemische Loesung: Spezielle alkalische Reiniger mit anionischen Tensiden und Spuren von Ammoniak loesen die kolloidale Vernetzung.
 ```
 
-### 6.6 Papierphysik und -technik: Tomoe River Papier und Foolscap
+### 6.3 Papierphysik und -technik: Tomoe River Papier und Foolscap
 
 Ein vollendeter Strich erfordert ein Papier, das den Tintenfluss ideal aufnimmt.
 
@@ -494,7 +495,7 @@ Im letzten Jahrhundert haben sich einige Haeuser durch kompromisslose Fertigungs
 
 ---
 
-## 7.5 Feinabstimmung durch den Federdoktor und Zenit der Maki-e-Lackkunst
+### 7.3 Feinabstimmung durch den Federdoktor und Zenit der Maki-e-Lackkunst
 
 Ein edler Fuellfederhalter ist nach Verlassen der Fabrik kein starres Fertigprodukt. Ein spezialisierter "Federdoktor" (Nibmeister) passt die Feder im Mikrometerbereich an Handgroesse, Schreibhaltung, Neigungswinkel und Druck an.
 
@@ -514,7 +515,7 @@ Ein edler Fuellfederhalter ist nach Verlassen der Fabrik kein starres Fertigprod
    - Sanfte Acht-Figuren im natuerlichen Schreibwinkel des Nutzers glaetten Mikrorauheiten und bilden die individuelle Kontaktflaeche ("Sweet Spot") aus.
 ```
 
-### 7.6 Traditionelles japanisches Kunsthandwerk und Fuellfederhalter: Maki-e, Chinkin und Raden
+### 7.4 Traditionelles japanisches Kunsthandwerk und Fuellfederhalter: Maki-e, Chinkin und Raden
 
 Japanische Meisterwerke von Namiki, Sailor und Platinum vereinen moderne Schreibgeraete mit jahrtausendealter Lackkunst.
 

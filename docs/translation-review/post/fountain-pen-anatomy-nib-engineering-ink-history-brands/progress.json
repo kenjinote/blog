@@ -1,0 +1,66 @@
+{
+  "article": "post/fountain-pen-anatomy-nib-engineering-ink-history-brands",
+  "date": "2026-12-17",
+  "auditor": "Codex (AI)",
+  "status": "partial_structural_normalization_only_full_edition_review_pending_not_ledger_eligible",
+  "source": "content/post/fountain-pen-anatomy-nib-engineering-ink-history-brands/index.md",
+  "existingTranslations": 12,
+  "locales": [
+    "ar",
+    "de",
+    "en",
+    "es",
+    "fr",
+    "hi",
+    "id",
+    "ko",
+    "pt",
+    "ru",
+    "zh-cn",
+    "zh-tw"
+  ],
+  "reviewedAreas": [
+    "Compared the heading sequence across the Japanese source and all 12 existing translations. Moved the vintage filling mechanisms and barrel materials back under chapter 5 in editions where they followed chapter 6; renumbered the resulting subsections consistently as 5.3–5.4, 6.2–6.3 and 7.3–7.4 in all editions.",
+    "Repaired eight single-backtick code-fence delimiters in the Japanese source and added the missing horizontal rule before chapter 7. All 13 editions now have 32 matching code-fence delimiters."
+  ],
+  "checks": {
+    "meaning": {
+      "status": "pending",
+      "note": "The full meaning comparison of the complete editions has not been performed."
+    },
+    "terminology": {
+      "status": "partial",
+      "note": "Checked heading coverage only; pen engineering, historical and material terminology still requires full comparison."
+    },
+    "mathematics": {
+      "status": "pending",
+      "note": "The material-property figures, fluid and chemical equations, units and numerical examples have not yet been verified across all editions."
+    },
+    "code": {
+      "status": "partial",
+      "note": "Only Markdown fence parity was checked. Diagram, table and technical-example equivalence has not been audited."
+    },
+    "links": {
+      "status": "pending",
+      "note": "The article currently has no external references; source claims and references remain to be checked."
+    }
+  },
+  "findings": [
+    "The source and some translations contained subsections numbered 5.5, 5.6, 6.5, 6.6, 7.5 and 7.6 despite gaps in the surrounding chapters; editions also differed in the placement of the vintage-filler material.",
+    "Several historical, materials-science and pen-care claims need source verification before any edition can be recorded as fully reviewed, including the Waterman ink-blot origin story, nib stiffness versus gold karat, two-year cap-seal performance claims, pigment/iron-gall ink cleaning advice, and Pilot Custom 823 handling claims."
+  ],
+  "limitations": [
+    "This is a partial structural correction, not a translation review. No translation has been marked reviewed in the ledger.",
+    "The article is AI-generated or AI-edited material and still requires native-language editorial review.",
+    "Thai edition is absent and was not reviewed."
+  ],
+  "nextAction": "Verify and correct high-impact source claims using primary manufacturer documentation and patents, then compare every edition, audit all numerical examples and technical blocks, add precise references, run an article-only render/link check, and only then create per-edition full-scope review evidence.",
+  "renderedBuildCheck": {
+    "date": "2026-12-17",
+    "build": "Hugo article-slice build exit 0; generated one page for Japanese and each of 12 existing translations (13 pages total).",
+    "limitations": [
+      "Static generation check only; no browser visual inspection or runtime link check yet.",
+      "Successful rendering does not establish translation equivalence or source accuracy."
+    ]
+  }
+}
