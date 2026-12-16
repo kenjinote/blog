@@ -136,10 +136,9 @@ Over a century of development, diverse filling mechanisms were created to transp
 +-------------------+---------------+--------------------+---------------------------------------------------+
 ```
 
-### 5.1 Differential-Screw Mechanics of Piston Fillers
+### 5.1 How piston fillers work
 
-The piston filling mechanism utilized by Pelikan and Montblanc operates through a dual-pitch lead screw.
-Turning the blind cap counter-clockwise advances the internal piston head toward the grip section, expelling residual air. Submerging the nib in ink and rotating the knob clockwise retracts the piston head, establishing a powerful partial vacuum within the cylinder that draws ink upward through the feed channels. The micron-level tolerance between the synthetic seal rings and the inner bore guarantees smooth, velvety operational feedback without backlash.
+A piston filler changes reservoir volume by moving a piston with a control at the end of the pen, drawing ink in. Operation varies by model. Pelikan says it launched its first fountain pen with a patented differential-piston mechanism in 1929; that product-history detail should not be generalized to every maker or piston filler. [Pelikan source](https://www.pelikan.com/images/assets/picb/Annual_Report_2019_Part_1.pdf?download=).
 
 ### 5.2 Pilot's Plunger Vacuum Mechanism (Custom 823)
 
@@ -147,44 +146,21 @@ Pilot’s Custom 823 instructions describe pulling the plunger rod out and pushi
 
 ---
 
-### 5.3 Bizarre Mechanical Evolution and Material Engineering of Vintage Fountain Pens
+### 5.3 Examples of vintage filling mechanisms
 
-The "Golden Age of Fountain Pens" (1920s to 1950s) produced intricate mechanical complications and lavish materials that remain unmatched by today's streamlined manufacturing lines.
+Various filling mechanisms appeared in the early and mid-20th century. These examples are model-specific; construction and operation varied.
 
-```
-[Legendary Vintage Filling Mechanisms of the Golden Era]
+- **Sheaffer Snorkel (1952)**: used an extendable tube so the pen could be filled without immersing the nib. [Sheaffer history](https://www.pens.co.uk/pen2paper/wp-content/uploads/2014/09/A-History-of-the-Sheaffer-Pen-Corporation.pdf).
+- **Parker Vacumatic**: used a diaphragm filling system. Some models had a barrel window for viewing the ink level. [Vacumatic reference](https://www.parkercollector.com/vacumatic/lockdown.shtml).
+- **Safety pens**: some designs retracted the nib into the barrel for storage. Mechanisms and seals varied, so this did not guarantee that every pen would remain dry or leak-free. [Example patent](https://patents.google.com/patent/US1505262A/en).
 
-1. Sheaffer Snorkel Filler (1952):
-   - Problem: Dipping the nib and section into an ink bottle soiled the grip, necessitating thorough wiping with tissue.
-   - Architecture: Turning the blind cap extended a narrow, stainless steel snorkel tube past the feed tip like a submarine periscope.
-   - Operation: Only the tip of the snorkel tube was dipped into ink. Depressing the internal touchdown pneumatic piston filled the internal rubber sac via suction without a speck of ink touching the grip or nib. Rotating the blind cap retracted the snorkel tube completely.
-   - Appraisal: The most intricate mechanical complication in writing instrument history.
+### 5.4 Barrel materials: ebonite, celluloid, and lacquer
 
-2. Parker Vacumatic (1930s):
-   - Dispensed with rubber sacs entirely, using an internal rubber diaphragm actuated by pumping a spring-loaded plunger button with the thumb.
-   - Pulsing negative vacuum drew ink incrementally into the transparent celluloid barrel.
-   - Made from laminated celluloid with alternating clear and pearl stripes, showcasing the ink level through Art Deco aesthetics.
+Barrel material can affect weight, feel, and appearance, while balance and durability also depend on shape, finish, storage, and use.
 
-3. The Safety Pen (Retractable Safety System / Early 1900s):
-   - When capped, an internal spiral screw retracted the nib completely inside the barrel, submerging it directly in the liquid ink reservoir.
-   - Turning the rear knob pushed the nib out and locked it forward for writing.
-   - Because the nib remained submerged in ink when stored, it never dried out, while a tight cap washer prevented exterior leaks.
-```
-
-### 5.4 Chemistry and Aging of Barrel Materials: Ebonite, Celluloid, and Urushi
-
-The material chosen for a pen's barrel dictates its tactile temperature, ergonomic center of gravity, and aesthetic longevity:
-
-- **Ebonite (Hard Vulcanized Rubber)**:
-  - Formed by compounding natural raw rubber with 30% to 40% sulfur, cured through prolonged vulcanization heat treatment. It is one of humanity's earliest thermosetting polymers.
-  - Possesses a silky, warm hand feel, but exposure to ultraviolet light oxidizes sulfur compounds, resulting in characteristic brownish discoloration ("ebonite oxidation").
-  - Japanese masters surmounted this vulnerability through **"Roiro Urushi Lacquer Finishing,"** coating raw ebonite in multiple layers of purified lacquer to create an impermeable barrier against UV radiation and chemical attack.
-
-- **Celluloid**:
-  - A thermoplastic produced by gelatinizing nitrocellulose with camphor under intense pressure.
-  - Yields iridescent, pearlescent depths, tortoishell patterns, and marbled grain.
-  - Requires months to years of atmospheric curing to outgas volatile solvents safely. Highly flammable and labor-intensive, it remains treasured by collectors for its organic warmth.
-
+- **Ebonite (hard rubber)**: rubber hardened through vulcanization. Appearance and care vary by product and finish. [Museum material record](https://cameo.mfa.org/wiki/Ebonite).
+- **Celluloid**: a material based on cellulose nitrate, commonly plasticized with camphor. It is highly flammable, so older celluloid objects require appropriate care and storage. [Canadian Conservation Institute guidance](https://www.canada.ca/en/conservation-institute/services/conservation-preservation-publications/canadian-conservation-institute-notes/display-storage-objects-cellulose-nitrate.html).
+- **Urushi lacquer**: used as a decorative finish on some pens. Techniques and layer structures vary; it should not be described as completely blocking UV or guaranteeing a fixed service life. [Namiki’s technique overview](https://www.pilot-namiki.com/en/technique/).
 
 ---
 

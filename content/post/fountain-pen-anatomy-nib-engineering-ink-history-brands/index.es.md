@@ -136,10 +136,9 @@ A lo largo de decadas se concibieron multiples soluciones para repostar y alberg
 +--------------------+---------------+--------------------+---------------------------------------------------+
 ```
 
-### 5.1 Mecanica de tornillo diferencial en estilograficas de embolo
+### 5.1 Funcionamiento de los sistemas de pistón
 
-Los pistones perfeccionados por Pelikan y Montblanc se basan en un sistema de engranaje de paso de rosca diferencial.
-Al desenroscar el culote trasero, el tornillo interno empuja el piston sellador hacia adelante, desalojando el aire. Al sumergir el plumin en el tintero y girar el culote en sentido horario, el embolo retrocede suavemente generando una potente depresion que succiona la tinta a traves de los canales del alimentador. La tolerancia milesimal de los anillos de estanqueidad respecto a la pared interna del barril otorga un tacto mecanico de tacto sedoso y sin holguras.
+Un sistema de pistón cambia el volumen del depósito al mover un émbolo y así aspira tinta. El procedimiento varía según el modelo. Pelikan afirma que en 1929 lanzó su primera estilográfica con mecanismo de pistón diferencial patentado; ese dato de su historia no debe generalizarse a todos los fabricantes ni sistemas de pistón. [Fuente de Pelikan](https://www.pelikan.com/images/assets/picb/Annual_Report_2019_Part_1.pdf?download=).
 
 ### 5.2 Sistema plunger por vacio de Pilot (Custom 823)
 
@@ -147,44 +146,21 @@ Las instrucciones de Pilot para el Custom 823 indican que se tira del émbolo y 
 
 ---
 
-### 5.3 Singular evolucion mecanica e ingenieria de materiales de las plumas vintage
+### 5.3 Ejemplos de mecanismos de carga antiguos
 
-Durante la "Edad de Oro de la Estilografica" (anos 1920 a 1950) florecieron complejidades mecanicas deslumbrantes que escapan a los metodos productivos estandarizados contemporaneos.
+A principios y mediados del siglo XX se comercializaron diversos mecanismos de carga. Estos ejemplos corresponden a modelos concretos; su construcción y funcionamiento variaban.
 
-```
-[Sistemas de carga miticos de la Era Dorada]
+- **Sheaffer Snorkel (1952)**: incorporaba un tubo extensible para cargar tinta sin sumergir el plumín. [Historia de Sheaffer](https://www.pens.co.uk/pen2paper/wp-content/uploads/2014/09/A-History-of-the-Sheaffer-Pen-Corporation.pdf).
+- **Parker Vacumatic**: utilizaba un sistema de carga con diafragma. Algunos modelos tenían una ventana para ver el nivel de tinta. [Referencia Vacumatic](https://www.parkercollector.com/vacumatic/lockdown.shtml).
+- **Plumas de seguridad**: algunos diseños retraían el plumín dentro del cuerpo al guardarlo. Los mecanismos y cierres variaban y no garantizaban siempre evitar el secado o las fugas. [Ejemplo de patente](https://patents.google.com/patent/US1505262A/en).
 
-1. Sheaffer Snorkel Filler (1952):
-   - Problema: Sumergir el plumin y la boquilla en el tintero manchaba la seccion, exigiendo limpiarla con papel.
-   - Arquitectura: Al girar el culote posterior, un estrecho tubo de acero ("snorkel") se extendia hacia adelante superando la punta del alimentador como el periscopio de un submarino.
-   - Operacion: Se sumergia unicamente el extremo del tubito en la tinta. Al oprimir el piston neumatico Touchdown se succionaba la tinta directamente al saco sin mojar el plumin ni la boquilla. Al roscar el culote, el tubo quedaba oculto.
-   - Valoracion: La complicacion mecanica mas refinada en la historia de la escritura.
+### 5.4 Materiales del cuerpo: ebonita, celuloide y laca
 
-2. Parker Vacumatic (decada de 1930):
-   - Prescindio del saco interior mediante un diafragma elastico accionado por un pulsador accionado con el pulgar.
-   - Ondas de vacio sucesivas extraian la tinta por pulsaciones hacia el barril de celuloide.
-   - Estructurado en bandas alternas de celuloide cristalino y nacarado, revelando el nivel de tinta bajo la estetica Art Deco.
+El material del cuerpo puede influir en el peso, el tacto y el aspecto; el equilibrio y la durabilidad también dependen de la forma, el acabado, la conservación y el uso.
 
-3. La Pluma de Seguridad (Safety Pen / Principios del siglo XX):
-   - Al taparla, un tornillo interno replegaba por completo el plumin al interior del deposito, quedando sumergido en tinta.
-   - Para escribir, se giraba el culote, extendiendo el plumin hacia afuera con bloqueo hermetico.
-   - Al mantenerse constantemente banado en liquido, el plumin no se secaba jamas, y una arandela sellaba las fugas exteriores.
-```
-
-### 5.4 Quimica y envejecimiento de materiales de barril: ebonita, celuloide y laca Urushi
-
-El material empleado en el cuerpo de la estilografica determina el calor tactil, el equilibrio de masas y su persistencia estetica:
-
-- **Ebonita (Caucho duro vulcanizado)**:
-  - Sintetizada mezclando caucho natural virgen con un 30 % a 40 % de azufre, sometido a hornos de vulcanizacion continuada. El polimero termoestable mas antiguo de la civilizacion.
-  - Aporta un tacto calido y organico. Sin embargo, bajo la radiacion solar el azufre superficial se oxida ("quemadura de ebonita"), derivando hacia tonos parduscos o grisaceos.
-  - Los artesanos japoneses crearon el acabado **"Roiro Urushi"**, revistiendo la ebonita con estratos de savia purificada que apantallan los rayos ultravioleta y preservan la estructura intacta por centurias.
-
-- **Celuloide**:
-  - Material termoplastico obtenido al amasar nitrocelulosa con alcanfor bajo elevadas presiones.
-  - Ofrece efectos nacarados de una profundidad tridimensional hipnotica, acabados carey y vetas marmoladas.
-  - Requiere periodos de reposo de meses o anos para la evaporacion de disolventes. Su inflamabilidad y laborioso conformado lo convierten en una rareza de coleccionismo.
-
+- **Ebonita (caucho endurecido)**: caucho endurecido mediante vulcanización. Su aspecto y cuidado varían según el producto y el acabado. [Ficha de museo](https://cameo.mfa.org/wiki/Ebonite).
+- **Celuloide**: material basado en nitrato de celulosa, normalmente plastificado con alcanfor. Es muy inflamable, por lo que los objetos antiguos requieren cuidados y almacenamiento adecuados. [Guía del Instituto Canadiense de Conservación](https://www.canada.ca/en/conservation-institute/services/conservation-preservation-publications/canadian-conservation-institute-notes/display-storage-objects-cellulose-nitrate.html).
+- **Laca urushi**: se utiliza como acabado decorativo en algunas plumas. Las técnicas y capas varían; no debe afirmarse que bloquea por completo la radiación UV ni que garantiza una duración fija. [Técnicas de Namiki](https://www.pilot-namiki.com/en/technique/).
 
 ---
 

@@ -136,10 +136,9 @@ Im Laufe von ueber hundert Jahren wurden unterschiedliche Verfahren ersonnen, um
 +-------------------+---------------+--------------------+---------------------------------------------------+
 ```
 
-### 5.1 Differenzial-Schraubenmechanik von Kolbenfuellern
+### 5.1 Funktionsweise von Kolbenfüllern
 
-Die Kolbenmechanik von Pelikan und Montblanc funktioniert ueber eine ausgekluegelte Gewindesteigungskopplung.
-Dreht man den Fuellknopf gegen den Uhrzeigersinn, wandert der Kolben nach vorn und draengt die Restluft aus. Taucht man die Feder in das Tintenglas und dreht den Knopf im Uhrzeigersinn zurueck, erzeugt der zurueckgleitende Kolben einen massiven Unterdruck, der die Tinte durch die Kapillaren einsaugt. Die feinstabgestimmte Passung zwischen Dichtlippe und Schaftwand vermittelt ein samtig-weiches, spielfreies Drehmoment.
+Ein Kolbenfüller verändert das Reservoirvolumen, indem ein Kolben über ein Bedienelement bewegt wird und so Tinte einzieht. Bedienung und Bewegungsrichtung variieren je nach Modell. Pelikan zufolge kam 1929 der erste Füllhalter des Unternehmens mit patentiertem Differentialkolbenmechanismus auf den Markt. Das gilt nicht allgemein für alle Hersteller oder Kolbenfüller. [Quelle von Pelikan](https://www.pelikan.com/images/assets/picb/Annual_Report_2019_Part_1.pdf?download=).
 
 ### 5.2 Pilots Plunger-Vakuummechanismus (Custom 823)
 
@@ -147,44 +146,21 @@ Die Anleitung für den Pilot Custom 823 beschreibt, den Kolbenstab herauszuziehe
 
 ---
 
-### 5.3 Kuriose mechanische Evolutionsgeschichte und Werkstofftechnik von Vintage-Fuellern
+### 5.3 Beispiele für historische Füllsysteme
 
-Im "Goldenen Zeitalter des Fuellfederhalters" (1920er bis 1950er Jahre) wurden feinmechanische Finessen ersonnen, die in heutigen Grossserien unerreicht sind.
+Im frühen und mittleren 20. Jahrhundert kamen unterschiedliche Füllmechanismen auf. Die Beispiele sind modellspezifisch; Bauweise und Bedienung variierten.
 
-```
-[Legendaere Vintage-Fuellmechanismen der Goldenen Aera]
+- **Sheaffer Snorkel (1952)**: Ein ausziehbares Röhrchen ermöglichte das Befüllen, ohne die Feder in Tinte zu tauchen. [Sheaffer-Geschichte](https://www.pens.co.uk/pen2paper/wp-content/uploads/2014/09/A-History-of-the-Sheaffer-Pen-Corporation.pdf).
+- **Parker Vacumatic**: verwendete ein Membranfüllsystem. Einige Modelle hatten ein Sichtfenster für den Tintenstand. [Vacumatic-Referenz](https://www.parkercollector.com/vacumatic/lockdown.shtml).
+- **Safety Pens**: Bei manchen Konstruktionen wurde die Feder zur Aufbewahrung in den Schaft zurückgezogen. Mechanik und Dichtungen unterschieden sich; Trockenheit oder Auslaufsicherheit waren nicht grundsätzlich garantiert. [Beispielpatent](https://patents.google.com/patent/US1505262A/en).
 
-1. Sheaffer Snorkel Filler (1952):
-   - Problemstellung: Das Eintauchen von Feder und Griffstueck in die Tintenflasche hinterliess Tintenreste, die aufwaendig abgewischt werden mussten.
-   - Konstruktion: Eine Drehung des Schaftknopfs liess ein hauchduennes Edelstahlroehrchen ("Snorkel") wie das Sehrohr eines U-Boots vorn aus dem Tintenleiter ausfahren.
-   - Bedienung: Nur die aeusserste Spitze des Roehrchens wurde in die Tinte getaucht. Das Niederdruecken eines pneumatischen Touchdown-Kolbens sog die Tinte ein, ohne dass ein Tropfen Feder oder Griff beruehrte. Das Zudrehen fuhr das Rohr wieder ein.
-   - Wuerdigung: Die komplexeste mechanische Komplikation der Schreibgeraetegeschichte.
+### 5.4 Schaftmaterialien: Ebonit, Zelluloid und Lack
 
-2. Parker Vacumatic (1930er Jahre):
-   - Verzichtete vollstaendig auf Schlaeuche. Ein daumengesteuerter Stoessel am Schaftende verformte eine Gummimembran.
-   - Pulsierende Unterdruckstoesse saugten die Tinte schrittweise in das laminierte Zelluloidgehaeuse.
-   - Transparente Schaftstreifen erlaubten den direkten Blick auf den Tintenstand im Art-Deco-Gewand.
+Das Schaftmaterial kann Gewicht, Haptik und Aussehen beeinflussen. Balance und Haltbarkeit hängen außerdem von Form, Oberfläche, Lagerung und Nutzung ab.
 
-3. Der Sicherheitsfuellhalter (Safety Pen / Fruehes 20. Jahrhundert):
-   - Beim Schliessen der Kappe versenkte ein Spindeltrieb die Schreibfeder vollstaendig im fluessigkeitsgefuellten Schaftinneren.
-   - Zum Schreiben drehte man den Endknopf, wodurch die Feder hermetisch verriegelnd nach vorn trat.
-   - Die Feder trocknete niemals ein, da sie waehrend der Aufbewahrung komplett in Tinte gebettet lag.
-```
-
-### 5.4 Werkstoffchemie und Alterung der Schaftmaterialien: Ebonit, Zelluloid und Urushi
-
-Der Werkstoff des Schafts praegt Haptik, Temperatur und Schwerpunktbalance:
-
-- **Ebonit (Vulkanisierter Hartgummi)**:
-  - Entsteht durch Einmischen von 30% bis 40% Schwefel in Naturkautschuk, ausgehaertet durch langwierige thermische Vulkanisation. Der aelteste Duroplast der Menschheit.
-  - Bietet einen seidig-warmen Griff. Unter UV-Bestrahlung oxidiert der Schwefel jedoch ("Ebonit-Brand"), wodurch sich das Material bräunlich verfaerbt.
-  - Japanische Meister entwickelten das **"Roiro-Urushi-Verfahren"**, bei dem Schichten natuerlichen Baumharzlacks das Ebonit dauerhaft gegen Sonnenlicht versiegeln.
-
-- **Zelluloid**:
-  - Ein Thermoplast aus hochdruckvermengter Nitrocellulose und Kampfer.
-  - Bietet perlmuttenen Tiefenglanz, Schildpatt- und Marmormuster.
-  - Benoetigt monate- bis jahrelange Reifezeiten zur Ausgasung von Loesungsmitteln. Extrem brennbar und arbeitsintensiv, wird es heute fuer seine lebendige Aesthetik geschaetzt.
-
+- **Ebonit (Hartgummi)**: durch Vulkanisation gehärteter Kautschuk. Aussehen und Pflege unterscheiden sich je nach Produkt und Oberfläche. [Museumsdatensatz](https://cameo.mfa.org/wiki/Ebonite).
+- **Zelluloid**: ein Material auf Basis von Cellulosenitrat, häufig mit Kampfer als Weichmacher. Es ist leicht entflammbar; ältere Objekte benötigen geeignete Pflege und Lagerung. [Hinweise des Canadian Conservation Institute](https://www.canada.ca/en/conservation-institute/services/conservation-preservation-publications/canadian-conservation-institute-notes/display-storage-objects-cellulose-nitrate.html).
+- **Urushi-Lack**: wird bei manchen Füllhaltern als Dekoroberfläche verwendet. Technik und Schichtaufbau unterscheiden sich; vollständiger UV-Schutz oder eine feste Lebensdauer lassen sich nicht pauschal zusagen. [Technikübersicht von Namiki](https://www.pilot-namiki.com/en/technique/).
 
 ---
 

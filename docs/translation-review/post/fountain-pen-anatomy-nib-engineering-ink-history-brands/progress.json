@@ -36,28 +36,29 @@
     "Revised subsection 3.3 in the Japanese source and all 12 translations against Platinum’s published Slip & Seal description. Removed unsupported universal drying timelines, “complete solution” and worldwide-patent wording; bounded the storage claim by pen, ink, and conditions and linked the manufacturer. Removed detailed cross-section diagrams whose spring, material, and sealing assertions were not verified. This is a partial section review; the article and translations remain unaudited overall.",
     "Rewrote and compared the introduction in the Japanese source and all 12 translations. Removed unsupported universal claims about zero writing pressure, precise nib/feed materials and fabrication, pressure-buffering fins, lifelong wear adapting to the writer, and exhaustive article length. Replaced them with a model-dependent overview of nib, feed, reservoir, and cap, citing Pilot’s explanation of ink flow and air exchange. This checks the revised introduction only; chapters 2–8 and the rest of each edition remain under review.",
     "Compared chapter 4 framing and subsection 4.3 in the Japanese source and all 12 translations. Replaced claims that gold universally dominates nibs and that width categories produce fixed results with model-dependent descriptions. Clarified that width labels vary, broad-edge grinds depend on orientation and strokes, and Sailor describes Naginata-Togi as broader at a low angle and finer upright; added Sailor’s product source in all editions. The rest of chapters 4.1–4.2 still needs full sentence-level and source review.",
-    "Completed a sentence-level comparison of subsections 4.1–4.2 in the Japanese source and all 12 translations. Harmonized the explanation that karat marks indicate alloy gold content but do not alone determine writing feel, and that tipping material and finishing vary by product. Added Pilot’s primary description of its own alloy and wear-resistant hand-finished pen points, without generalizing Pilot specifications to other makers."
+    "Completed a sentence-level comparison of subsections 4.1–4.2 in the Japanese source and all 12 translations. Harmonized the explanation that karat marks indicate alloy gold content but do not alone determine writing feel, and that tipping material and finishing vary by product. Added Pilot’s primary description of its own alloy and wear-resistant hand-finished pen points, without generalizing Pilot specifications to other makers.",
+    "Compared and corrected chapter 5 sections 5.1–5.4 in the Japanese source and all 12 translations. Limited the differential-piston claim to Pelikan’s 1929 product history; retained Pilot Custom 823 guidance from its manual; replaced unsupported vintage-filler superlatives and leak/dryness guarantees with sourced examples of the Sheaffer Snorkel, Parker Vacumatic, and safety-pen mechanism; removed unsupported ebonite/celluloid percentages, UV-protection, aging-time, and centuries-long durability claims. Added Pelikan, Sheaffer-history, Parker specialist, safety-pen patent, museum, conservation-institute, and Namiki references. The article remains under review."
   ],
   "checks": {
     "meaning": {
       "status": "partial",
-      "note": "Corrected and sourced high-impact claims across the introduction and chapter 4 sections 4.1–4.3, and reviewed invention, flagship, Japanese-brand, nib-care, craft, ink, paper, maintenance, and chapter 3 sections. Full sentence-level comparison of the entire article remains pending."
+      "note": "Corrected and sourced high-impact claims across the introduction and chapters 3–5, plus previously reviewed nib care, craft, ink, paper, maintenance, product history, and flagship sections. Full sentence-level comparison of the entire article remains pending."
     },
     "terminology": {
       "status": "partial",
-      "note": "Normalized nib-material, tipping, width, and grind terminology across chapter 4.1–4.3, in addition to the introduction and other reviewed sections. Full terminology comparison remains pending."
+      "note": "Normalized key terms for fountain-pen components, nib materials/grinds, piston filling, vintage filling systems, and body materials across reviewed sections. Full terminology comparison remains pending."
     },
     "mathematics": {
       "status": "partial",
-      "note": "Removed unsupported Young’s-modulus/yield-strength figures, generic plunger capacity claims, and the oversimplified iron-gall reaction scheme. Remaining article equations, units, calculations, and chemical claims have not been fully verified."
+      "note": "Removed earlier unsupported nib-property values and generic capacity claims. Equations and chemical claims in the remaining article have not been fully verified."
     },
     "code": {
       "status": "partial",
-      "note": "Current static check confirms matching 8 balanced fenced-code delimiters in all 13 editions after simplifying the introduction and removing the unverified Slip & Seal diagrams. Remaining diagrams and tables/code are still unaudited."
+      "note": "Static checks confirm balanced fenced blocks after simplifying the introduction and replacing the unsourced vintage-filler diagram with sourced text. Remaining diagrams, tables, and code still need review."
     },
     "links": {
       "status": "partial",
-      "note": "Reviewed sections have localized manufacturer, patent, scientific, or conservation citations, including Pilot on gold alloys and pen-point finishing and Sailor on Naginata-Togi. Remaining article sections and full claim-to-source/link parity still need review."
+      "note": "Reviewed sections include localized references for Pilot, Pelikan, Sailor, Sheaffer history, Vacumatic, safety-pen patents, conservation materials, and Namiki. Remaining sections and full link parity/runtime checks are pending."
     }
   },
   "findings": [
@@ -75,11 +76,11 @@
   ],
   "limitations": [
     "This is a partial claim correction, not a completed translation review. No translation has been marked reviewed in the ledger.",
-    "The full article has not been compared sentence by sentence across the 13 editions. Chapters 2, 5–8 and remaining diagrams, formulas, tables, historical claims, and links still need a full audit.",
+    "The full article has not been compared sentence by sentence across the 13 editions. Chapters 2 and 6–8, remaining diagrams, formulas, tables, historical claims, and links still need a full audit.",
     "The material is AI-generated or AI-edited and still requires native-language editorial review.",
     "Thai edition is absent and was not reviewed."
   ],
-  "nextAction": "Continue the article-wide comparison with chapter 5 across the Japanese source and all 12 translations, auditing every remaining mechanism, equation, table, claim, and link before recording any edition as reviewed.",
+  "nextAction": "Continue the article-wide comparison with chapter 6 across the Japanese source and all 12 translations, auditing every remaining mechanism, equation, table, claim, and link before recording any edition as reviewed.",
   "renderedBuildCheck": {
     "date": "2026-12-17",
     "build": "Earlier structural milestone: Hugo article-slice build exit 0 with 13 pages. Current static checks pass for matching numbered headings and balanced fenced blocks; current edits have not had a rendered build.",

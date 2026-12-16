@@ -136,10 +136,9 @@ Sepanjang sejarah evolusi pena bulu, beragam mekanisme mekanis canggih diciptaka
 └───────────────────┴──────────────┴───────────────┴────────────────────────────────────────┘
 ```
 
-### 5.1 Mekanika Sekrup Diferensial pada Piston Filler
+### 5.1 Cara kerja pena piston
 
-Mekanisme piston yang digunakan oleh Pelikan dan Montblanc bekerja dengan memanfaatkan selisih jarak ulir ganda (differential screw lead).
-Saat kenop belakang diputar berlawanan arah jarum jam, poros ulir diferensial mendorong kepala piston maju ke ujung depan grip section untuk mengosongkan seluruh udara silinder. Saat nib dicelupkan ke botol tinta dan kenop diputar searah jarum jam, kepala piston ditarik mundur secara teratur, menciptakan tekanan negatif (vakum parsial) yang kuat di dalam silinder yang menghisap tinta masuk melalui celah feed. Toleransi mikro antar-komponen menjaga gaya gesek cincin segel tetap stabil, memberikan sensasi putaran berbobot yang mulus tanpa goncangan (backlash).
+Pena piston mengubah volume reservoir dengan menggerakkan piston sehingga tinta masuk. Prosedur pengoperasian berbeda menurut model. Pelikan menyatakan bahwa pada 1929 mereka meluncurkan pena fountain pertama dengan mekanisme piston diferensial berpaten; fakta sejarah ini tidak berlaku umum untuk semua produsen atau pena piston. [Sumber Pelikan](https://www.pelikan.com/images/assets/picb/Annual_Report_2019_Part_1.pdf?download=).
 
 ### 5.2 Sistem Pengisian Vakum Plunger Pilot (Custom 823)
 
@@ -147,49 +146,21 @@ Petunjuk Pilot Custom 823 menjelaskan bahwa batang plunger ditarik lalu didorong
 
 ---
 
-### 5.3 Evolusi Mekanis Unik dan Rekayasa Material Pena Vintage
+### 5.3 Contoh mekanisme pengisian pena vintage
 
-Pada "Zaman Keemasan Pena Bulu" (1920-an hingga 1950-an), persaingan paten memicu lahirnya keajaiban mekanis dan pemanfaatan material alami mewah yang sulit dijumpai pada jalur manufaktur massal saat ini.
+Pada awal hingga pertengahan abad ke-20 dipasarkan beragam mekanisme pengisian. Contoh berikut khusus untuk model tertentu; konstruksi dan cara kerjanya berbeda-beda.
 
-```
-[Mekanisme Pengisian Vintage Legendaris di Era Keemasan]
+- **Sheaffer Snorkel (1952)**: memakai tabung yang dapat ditarik agar pena dapat diisi tanpa mencelupkan nib. [Sejarah Sheaffer](https://www.pens.co.uk/pen2paper/wp-content/uploads/2014/09/A-History-of-the-Sheaffer-Pen-Corporation.pdf).
+- **Parker Vacumatic**: menggunakan mekanisme diafragma. Beberapa model memiliki jendela bodi untuk melihat tingkat tinta. [Referensi Vacumatic](https://www.parkercollector.com/vacumatic/lockdown.shtml).
+- **Safety pen**: beberapa desain menarik nib ke dalam bodi saat disimpan. Mekanisme dan penyekatnya berbeda, sehingga tidak menjamin tinta selalu bebas kering atau bocor. [Contoh paten](https://patents.google.com/patent/US1505262A/en).
 
-1. Sheaffer Snorkel Filler (1952):
-   - Latar Masalah: Pengisian konvensional mengharuskan nib dan grip terendam tinta,
-     sehingga jari mudah terkena noda saat membersihkannya dengan tisu.
-   - Struktur: Memutar kenop belakang akan menjulurkan tabung baja tahan karat tipis (snorkel)
-     keluar dari ujung feed seperti periskop kapal selam.
-   - Operasi: Cukup celupkan ujung tabung tipis ini ke permukaan tinta dan tekan piston pneumatik.
-     Tinta langsung terisi ke kantong karet internal tanpa ada setetes pun tinta mengotori nib atau grip!
-     Setelah terisi, kenop diputar kembali untuk menarik tabung masuk ke dalam feed.
-   - Reputasi: Dinilai sebagai komplikasi mekanis paling rumit dalam sejarah alat tulis dunia.
+### 5.4 Bahan bodi: ebonit, seluloid, dan lak
 
-2. Parker Vacumatic (1930-an):
-   - Menghilangkan kantong karet panjang dan menggantinya dengan diafragma karet berpegas
-     yang dipompa dengan tombol jempol beberapa kali.
-   - Memanfaatkan denyut tekanan vakum untuk menyedot tinta secara bertahap ke dalam bodi transparan.
-   - Menggunakan seluloid laminasi belang-belang bergaya Art Deco, memungkinkan pengguna memantau sisa tinta secara elegan.
+Bahan bodi dapat memengaruhi bobot, rasa sentuh, dan tampilan; keseimbangan serta daya tahan juga bergantung pada bentuk, lapisan akhir, penyimpanan, dan pemakaian.
 
-3. Pena Pengaman (Safety Pen / Awal 1900-an):
-   - Saat tidak digunakan, mekanisme sekrup menarik seluruh mata pena masuk ke dalam tabung,
-     terendam seutuhnya di dalam genangan tinta cair.
-   - Saat akan menulis, kenop diputar untuk memajukan nib ke depan dan menguncinya.
-   - Nib selalu terendam tinta sehingga tidak akan pernah mengering—sebuah pendekatan rekayasa terbalik yang revolusioner.
-```
-
-### 5.4 Kimia Bahan Bodi Pena dan Penuaan Alami: Ebonit, Seluloid, dan Lak Urushi
-
-Material bodi pena (barrel) menentukan distribusi titik berat, kehangatan sentuhan jemari, serta nilai estetika yang abadi:
-
-- **Ebonit (Karet Keras Tervulkanisasi)**:
-  - Polimer termoset pertama yang dibuat dengan mencampurkan karet mentah alam dengan 30% hingga 40% belerang melalui vulkanisasi panas berkepanjangan.
-  - Memberikan kehangatan alami yang menyerap kelembapan tangan, namun paparan sinar ultraviolet matahari dapat mengoksidasi belerang sehingga warnanya memudar menjadi kecokelatan ("ebonite oxidation").
-  - Pengrajin Jepang mengatasi kelemahan ini dengan melapisi ebonit menggunakan getah pohon pernis alami (**Roiro-Urushi Lacquer**). Lapisan polimer urushiol tersebut memblokir sinar UV secara mutlak, melindungi ebonit sekaligus mengubah pena menjadi karya seni bernilai tinggi yang bertahan berabad-abad.
-
-- **Seluloid (Celluloid)**:
-  - Plastik termoplastik pertama yang diproduksi dari pencampuran nitroselulosa dengan kamper di bawah tekanan tinggi.
-  - Memancarkan kilau mutiara yang kaya, pola cangkang kura-kura (*tortoiseshell*), dan corak marmer yang memukau.
-  - Membutuhkan proses pematangan selama berbulan-bulan hingga bertahun-tahun untuk menguapkan sisa pelarut dan bersifat mudah terbakar. Meskipun produksinya kini langka, kehangatan organiknya tetap memikat para kolektor dunia.
+- **Ebonit (karet keras)**: karet yang dikeraskan melalui vulkanisasi. Tampilan dan perawatannya berbeda menurut produk dan lapisan akhir. [Catatan material museum](https://cameo.mfa.org/wiki/Ebonite).
+- **Seluloid**: bahan berbasis selulosa nitrat, biasanya diplastisasi dengan kamper. Bahan ini sangat mudah terbakar; benda seluloid lama memerlukan penanganan dan penyimpanan yang sesuai. [Panduan Canadian Conservation Institute](https://www.canada.ca/en/conservation-institute/services/conservation-preservation-publications/canadian-conservation-institute-notes/display-storage-objects-cellulose-nitrate.html).
+- **Lak urushi**: digunakan sebagai lapisan dekoratif pada sebagian pena. Teknik dan susunan lapisan berbeda; lak tidak dapat diklaim sepenuhnya menghalangi UV atau menjamin umur pakai tertentu. [Teknik Namiki](https://www.pilot-namiki.com/en/technique/).
 
 ---
 

@@ -136,10 +136,9 @@ Mais de cem anos de experimentacao suscitaram uma rica variedade de engenhos par
 +--------------------+---------------+--------------------+---------------------------------------------------+
 ```
 
-### 5.1 Mecanica de rosca diferencial em canetas a pistao
+### 5.1 Como funcionam as canetas de pistão
 
-O mecanismo de pistao desenvolvido pela Pelikan e pela Montblanc funciona a partir de um engenhoso sistema de fusos com passos de rosca dispares.
-Ao girar o botao traseiro no sentido anti-horario, a rosca interna impulsiona a cabeca do pistao para frente, expelindo o ar residual. Ao mergulhar a pena no vidro de tinta e girar o manipulo no sentido horario, o embolo retrocede gerando uma intensa forca de succao que suga a tinta pelos canais do alimentador. O acabamento dos aneis vedantes e do cano confere uma acao macia, sem folgas ou irregularidades.
+Uma caneta de pistão altera o volume do reservatório ao mover um êmbolo para aspirar tinta. O procedimento varia conforme o modelo. A Pelikan afirma que lançou em 1929 sua primeira caneta com mecanismo de pistão diferencial patenteado; esse dado de sua história não deve ser generalizado para todos os fabricantes ou sistemas. [Fonte da Pelikan](https://www.pelikan.com/images/assets/picb/Annual_Report_2019_Part_1.pdf?download=).
 
 ### 5.2 Sistema plunger a vacuo da Pilot (Custom 823)
 
@@ -147,44 +146,21 @@ O manual do Pilot Custom 823 orienta puxar a haste do êmbolo e empurrá-la de v
 
 ---
 
-### 5.3 Singular evolucao mecanica e engenharia de materiais das canetas vintage
+### 5.3 Exemplos de mecanismos antigos de abastecimento
 
-A chamada "Era de Ouro da Caneta-Tinteiro" (entre os anos 1920 e 1950) gerou refinamentos mecânicos de extrema engenhosidade, raros nos processos produtivos simplificados de hoje.
+No início e em meados do século XX, foram comercializados diversos mecanismos de abastecimento. Os exemplos abaixo são específicos de certos modelos; construção e operação variavam.
 
-```
-[Dispositivos historicos de alimentacao da Era Dourada]
+- **Sheaffer Snorkel (1952)**: usava um tubo extensível para abastecer sem mergulhar a pena na tinta. [História da Sheaffer](https://www.pens.co.uk/pen2paper/wp-content/uploads/2014/09/A-History-of-the-Sheaffer-Pen-Corporation.pdf).
+- **Parker Vacumatic**: utilizava um sistema de enchimento por diafragma. Alguns modelos tinham uma janela para observar o nível de tinta. [Referência Vacumatic](https://www.parkercollector.com/vacumatic/lockdown.shtml).
+- **Canetas de segurança**: alguns modelos recolhiam a pena para dentro do corpo ao guardar. Os mecanismos e vedantes variavam e não garantiam sempre evitar secagem ou vazamentos. [Exemplo de patente](https://patents.google.com/patent/US1505262A/en).
 
-1. Sheaffer Snorkel Filler (1952):
-   - Obstaculo: O mergulho da pena e da boquilha no vidro de tinta manchava a secao, obrigando a limpeza com lenco.
-   - Estrutura: Girando-se o manipulo traseiro, um tubinho delgado de aco ("snorkel") projetava-se para fora do alimentador como o periscopio de um submarino.
-   - Dinâmica: Apenas o topo do tubo encostava na tinta. Ao comprimir o pistao neumatico Touchdown, a tinta era aspirada ao saco interno sem sujar a pena ou a secao. Ao retrair o botao, o tubo recolhia-se.
-   - Classificacao: A complicacao mecânica mais rebuscada na cronologia da escrita.
+### 5.4 Materiais do corpo: ebonite, celuloide e laca
 
-2. Parker Vacumatic (decada de 1930):
-   - Excluiu os sacos de borracha comuns em favor de um diafragma elastico acionado por botão de pressao com o polegar.
-   - Ciclos sucessivos de vacuo aspiravam a tinta gradualmente para o interior do barril.
-   - Manufaturada em faixas de celuloide alternando camadas peroladas e transparentes, exibindo o nivel de tinta sob inspiracao Art Deco.
+O material do corpo pode influenciar peso, toque e aparência; equilíbrio e durabilidade também dependem da forma, do acabamento, do armazenamento e do uso.
 
-3. Caneta de Seguranca (Safety Pen / Inicio do seculo XX):
-   - Ao fechar a tampa, um parafuso helicoidal retraia a pena para dentro do reservatorio liquido lacrado.
-   - Para escrever, girava-se o botão posterior, projetando e travando a pena a frente.
-   - Por permanecer submersa na tinta, a ponta nunca secava, enquanto anéis de vedacao barravam vazamentos.
-```
-
-### 5.4 Quimica e envelhecimento dos materiais de corpo: ebonite, celuloide e laca Urushi
-
-O material empregado no corpo define o calor ao toque, o centro de gravidade e a conservacao visual do objeto:
-
-- **Ebonite (Borracha vulcanizada dura)**:
-  - Sintetizada pela combinacao de borracha natural com 30% a 40% de enxofre em cozimento prolongado. O polimero termofixo mais antigo produzido pelo homem.
-  - Confere um toque acetinado e confortavel. Entretanto, a radiacao solar oxida o enxofre ("queimadura de ebonite"), conferindo tons esverdeados ou achocolatados a superficie.
-  - Os artesaos japoneses conceberam o acabamento **"Roiro Urushi"**, aplicando multiplos estratos de seiva purificada que protegem a ebonite dos raios solares e asseguram sobrevida plurissecular.
-
-- **Celuloide**:
-  - Polimero termoplastico resultante da mistura de nitrocelulose com cânfora sob pressao intensa.
-  - Oferece brilhos nacarados de fascinante profundidade, padroes de tartaruga e efeitos marmorizados singulares.
-  - Exige periodos de maturacao de meses ou anos para dispersar solventes volateis. Raro e combustivel, e admirado por sua nobreza tátil.
-
+- **Ebonite (borracha dura)**: borracha endurecida por vulcanização. Aparência e cuidados variam conforme o produto e o acabamento. [Registro de material de museu](https://cameo.mfa.org/wiki/Ebonite).
+- **Celuloide**: material à base de nitrato de celulose, geralmente plastificado com cânfora. É altamente inflamável; objetos antigos requerem cuidados e armazenamento adequados. [Orientação do Canadian Conservation Institute](https://www.canada.ca/en/conservation-institute/services/conservation-preservation-publications/canadian-conservation-institute-notes/display-storage-objects-cellulose-nitrate.html).
+- **Laca urushi**: usada como acabamento decorativo em algumas canetas. Técnicas e camadas variam; não se deve afirmar que bloqueia totalmente os raios UV nem que garante vida útil fixa. [Técnicas da Namiki](https://www.pilot-namiki.com/en/technique/).
 
 ---
 

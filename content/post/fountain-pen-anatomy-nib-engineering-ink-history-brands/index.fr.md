@@ -136,10 +136,9 @@ Plus d'un siècle d'inventions a engendre des procedes ingenieux pour aspirer et
 +--------------------+---------------+--------------------+---------------------------------------------------+
 ```
 
-### 5.1 Mecanique a vis differentielle des stylos a piston
+### 5.1 Fonctionnement des stylos à piston
 
-Les pistons deployes par Pelikan et Montblanc exploitent le principe de reduction par pas de vis differentiels.
-En tournant la molette arriere dans le sens anti-horaire, la tige filetee avance le piston vers la section, refoulant l'air. En plongeant la plume dans le flacon et en tournant la molette dans le sens horaire, le piston recule lentement en creant un vide eleve qui aspire la colonne d'encre a travers le bloc-plume. L'ajustement micrometrique entre les lèvres d'etancheite et le cylindre interne engendre une cinematique d'une souplesse incomparable.
+Un stylo à piston modifie le volume du réservoir en déplaçant un piston afin d’aspirer l’encre. La procédure varie selon le modèle. Pelikan indique avoir lancé en 1929 son premier stylo doté d’un mécanisme à piston différentiel breveté ; ce fait de marque ne s’applique pas à tous les fabricants ni à tous les stylos à piston. [Source Pelikan](https://www.pelikan.com/images/assets/picb/Annual_Report_2019_Part_1.pdf?download=).
 
 ### 5.2 Le système a depression plongeante de Pilot (Custom 823)
 
@@ -147,44 +146,21 @@ La notice du Pilot Custom 823 indique qu’il faut tirer la tige du piston puis 
 
 ---
 
-### 5.3 Evolution mecanique singulière et ingenierie des materiaux des stylos vintage
+### 5.3 Exemples de mécanismes de remplissage anciens
 
-L'"Age d'or du stylo-plume" (des annees 1920 aux annees 1950) a enfante des complications mecaniques magistrales que les chaînes actuelles ne sauraient reproduire a l'identique.
+Au début et au milieu du XXe siècle, divers mécanismes de remplissage ont été commercialisés. Ces exemples sont propres à certains modèles ; leur construction et leur fonctionnement variaient.
 
-```
-[Mecanismes d'alimentation historiques de l'Age d'or]
+- **Sheaffer Snorkel (1952)** : un tube extensible permettait de remplir le stylo sans immerger la plume. [Histoire de Sheaffer](https://www.pens.co.uk/pen2paper/wp-content/uploads/2014/09/A-History-of-the-Sheaffer-Pen-Corporation.pdf).
+- **Parker Vacumatic** : utilisait un système à diaphragme. Certains modèles comportaient une fenêtre pour voir le niveau d’encre. [Référence Vacumatic](https://www.parkercollector.com/vacumatic/lockdown.shtml).
+- **Stylos de sûreté** : certains modèles rétractaient la plume dans le corps pour le rangement. Mécanismes et joints variaient ; ils ne garantissaient pas tous l’absence de séchage ou de fuite. [Exemple de brevet](https://patents.google.com/patent/US1505262A/en).
 
-1. Sheaffer Snorkel Filler (1952) :
-   - Enjeu : L'immersion de la plume dans le flacon salissait la section, imposant un essuyage soigneux au chiffon.
-   - Dispositif : La rotation du bouton arriere deployait un fin tube en acier inoxydable ("Snorkel") a la manière d'un periscope a l'avant du conduit.
-   - Fonctionnement : Seule l'extremite du tube etait trempee dans l'encre. L'enfoncement du piston pneumatique Touchdown remplissait le sac interne sans qu'une seule goutte ne touche la plume. La rotation inverse rétractait le tube.
-   - Jugement : La complication mecanique la plus sophistiquee de l'histoire du stylo.
+### 5.4 Matériaux du corps : ébonite, celluloïd et laque
 
-2. Parker Vacumatic (annees 1930) :
-   - Supprimait le sac en caoutchouc ordinaire au profit d'un diaphragme membraneux actionne par un poussoir arriere.
-   - Des pulsions de vide repetees faisaient monter l'encre par paliers dans le fût.
-   - Realise en celluloïd alterne de bandes transparentes et nacrees, affichant le niveau d'encre selon l'esthetique Art Deco.
+Le matériau du corps peut influer sur le poids, le toucher et l’apparence ; l’équilibre et la durabilité dépendent aussi de la forme, de la finition, du stockage et de l’usage.
 
-3. Le Stylo de Securite (Safety Pen / Debut du XXe siècle) :
-   - A la fermeture du capuchon, un filetage retractait integralement la plume au sein du reservoir liquide scelle.
-   - Pour ecrire, une molette arriere avançait la plume vers l'avant et la verrouillait.
-   - La plume etant constament baignee dans l'encre, elle ne sechait jamais, tandis qu'un joint de capuchon bloquait les ecoulements.
-```
-
-### 5.4 Chimie et vieillissement des materiaux de corps : ebonite, celluloïd et laque Urushi
-
-Le choix du materiau du corps conditionne l'equilibre de gravite, la temperature de contact et la resilience temporelle :
-
-- **Ebonite (Caoutchouc durci)** :
-  - Formee en polymerisant du caoutchouc naturel avec 30 % a 40 % de soufre par vulcanisation prolongee. C'est le plus ancien polymère thermodurcissable.
-  - Procure une prise tiède et vivante. Sous l'action des UV, les liaisons soufrees s'oxydent, conférant une teinte verdatre ou chocolatée ("brûlure d'ébonite").
-  - Les artisans japonais ont invente la finition **"Roiro Urushi"**, appliquant de multiples couches de laque naturelle pour bloquer les rayonnements solaires et rendre l'ebonite inalterable.
-
-- **Celluloïd** :
-  - Thermoplastique elabore par malaxage sous haute pression de nitrocellulose et de camphre.
-  - Offre des textures d'une profondeur nacree feerique, des marbrures et des motifs ecailles uniques.
-  - Reclame de longs mois d'evaporation des solvants. Fortement inflammable et complexe a transformer, il demeure venere des collectionneurs.
-
+- **Ébonite (caoutchouc dur)** : caoutchouc durci par vulcanisation. Son aspect et son entretien varient selon le produit et la finition. [Notice de musée](https://cameo.mfa.org/wiki/Ebonite).
+- **Celluloïd** : matériau à base de nitrate de cellulose, souvent plastifié au camphre. Il est très inflammable ; les objets anciens nécessitent des précautions de conservation adaptées. [Conseils de l’Institut canadien de conservation](https://www.canada.ca/en/conservation-institute/services/conservation-preservation-publications/canadian-conservation-institute-notes/display-storage-objects-cellulose-nitrate.html).
+- **Laque urushi** : utilisée comme finition décorative sur certains stylos. Techniques et couches varient ; on ne peut pas affirmer qu’elle bloque totalement les UV ni qu’elle garantit une durée de vie fixe. [Techniques de Namiki](https://www.pilot-namiki.com/en/technique/).
 
 ---
 
