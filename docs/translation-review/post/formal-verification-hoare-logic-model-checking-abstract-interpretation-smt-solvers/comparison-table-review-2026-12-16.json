@@ -1,0 +1,193 @@
+{
+  "date": "2026-12-16",
+  "article": "post/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers",
+  "reviewer": "Codex (AI)",
+  "reviewKind": "ai",
+  "scope": "Four-approach comparison table only; not a full article review.",
+  "locales": {
+    "ar": {
+      "rowsIncludingHeader": 5,
+      "columnsPerRow": [
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "linkedReferences": 5,
+      "missingKeyLinks": [],
+      "sha256": "9494142331f8645bc1a66a94b041dd29074da14c3a69b0990efcb9787a25983f"
+    },
+    "de": {
+      "rowsIncludingHeader": 5,
+      "columnsPerRow": [
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "linkedReferences": 5,
+      "missingKeyLinks": [],
+      "sha256": "58656b542e3744471bfe307bf3980b5d14f4308d89889cd2da58e8e62347a885"
+    },
+    "en": {
+      "rowsIncludingHeader": 5,
+      "columnsPerRow": [
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "linkedReferences": 5,
+      "missingKeyLinks": [],
+      "sha256": "b2ab9e5a769986991b14145c8073eba1ea8e4ec6a7e12cd02eb4e64699263b3d"
+    },
+    "es": {
+      "rowsIncludingHeader": 5,
+      "columnsPerRow": [
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "linkedReferences": 5,
+      "missingKeyLinks": [],
+      "sha256": "33db2d37dc3c173fcbb58a52d27e81f87764cdef775812ce66d0bfba811173c9"
+    },
+    "fr": {
+      "rowsIncludingHeader": 5,
+      "columnsPerRow": [
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "linkedReferences": 5,
+      "missingKeyLinks": [],
+      "sha256": "a449fdbd546f26ac73da7608a6b0bffc85a8edf728795a047a51a4f8bb858cd1"
+    },
+    "hi": {
+      "rowsIncludingHeader": 5,
+      "columnsPerRow": [
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "linkedReferences": 5,
+      "missingKeyLinks": [],
+      "sha256": "3aba5055925737224628704d6f69f449f9e765a1fefa8178225ba08fabc493f9"
+    },
+    "id": {
+      "rowsIncludingHeader": 5,
+      "columnsPerRow": [
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "linkedReferences": 5,
+      "missingKeyLinks": [],
+      "sha256": "9971caea97a71f3c7e0a750d220b70be9c49514ae396d0df21963bda3d803915"
+    },
+    "ja": {
+      "rowsIncludingHeader": 5,
+      "columnsPerRow": [
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "linkedReferences": 5,
+      "missingKeyLinks": [],
+      "sha256": "9deb3cfc3d105a74595905e46ee1c2a072cccf90b42ac64affda9f102d7c0b70"
+    },
+    "ko": {
+      "rowsIncludingHeader": 5,
+      "columnsPerRow": [
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "linkedReferences": 5,
+      "missingKeyLinks": [],
+      "sha256": "4cd2c41eb4bdce56a1d57473b503e8bd7b1b12dd8608d77b9160408f33d3ca7c"
+    },
+    "pt": {
+      "rowsIncludingHeader": 5,
+      "columnsPerRow": [
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "linkedReferences": 5,
+      "missingKeyLinks": [],
+      "sha256": "34db524a73767dc31c655a382ae15b8053da0cc8ed385a87a38cbfb131e46a08"
+    },
+    "ru": {
+      "rowsIncludingHeader": 5,
+      "columnsPerRow": [
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "linkedReferences": 5,
+      "missingKeyLinks": [],
+      "sha256": "55557ae0be64082ed0663a6735bf4c9fa8d61942aee49e5224dff541cf931c6c"
+    },
+    "zh-cn": {
+      "rowsIncludingHeader": 5,
+      "columnsPerRow": [
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "linkedReferences": 5,
+      "missingKeyLinks": [],
+      "sha256": "7f72c8d06fbf8181c8778a449689c58ca95fadb3d675f8121d3d7fb7b2a98cd5"
+    },
+    "zh-tw": {
+      "rowsIncludingHeader": 5,
+      "columnsPerRow": [
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "linkedReferences": 5,
+      "missingKeyLinks": [],
+      "sha256": "4369d6f1a40c8cd852749a90330228117a67f50f43b9df42c621c791aef3f557"
+    }
+  },
+  "checks": [
+    "Five table rows including header",
+    "Six columns in each row",
+    "All four verification approaches represented",
+    "Five shared reference links present",
+    "Meaning/limitations checked against Japanese and English tables"
+  ],
+  "findings": [
+    "EN and zh-CN table automation cells previously said AI provides invariants; changed both to user-provided invariants and SMT verification conditions.",
+    "Concise tables in the other locales omit some optional tool names, but preserve all four approaches and the key linked examples."
+  ],
+  "limitations": [
+    "No native-language human editor reviewed this pass.",
+    "Other article sections, full conclusion alignment, complete links, browser rendering, publication, and live verification remain pending."
+  ]
+}
