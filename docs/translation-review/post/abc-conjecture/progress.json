@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "article": "post/abc-conjecture",
+  "source": "post/abc-conjecture/index.md",
+  "sourceHash": "d6d4f96368db3a429fdf7ce0d1b77f2891515e0343550837409217cf5b44833b",
+  "status": "full_scope_ai_review_integrated_unpublished",
+  "updatedAt": "2026-12-16",
+  "reviewer": "Codex (AI)",
+  "translationsAvailable": [
+    "post/abc-conjecture/index.en.md",
+    "post/abc-conjecture/index.ar.md",
+    "post/abc-conjecture/index.de.md",
+    "post/abc-conjecture/index.es.md",
+    "post/abc-conjecture/index.fr.md",
+    "post/abc-conjecture/index.hi.md",
+    "post/abc-conjecture/index.id.md",
+    "post/abc-conjecture/index.ko.md",
+    "post/abc-conjecture/index.pt.md",
+    "post/abc-conjecture/index.ru.md",
+    "post/abc-conjecture/index.zh-cn.md",
+    "post/abc-conjecture/index.zh-tw.md"
+  ],
+  "translationsReviewed": [
+    "post/abc-conjecture/index.en.md",
+    "post/abc-conjecture/index.ar.md",
+    "post/abc-conjecture/index.de.md",
+    "post/abc-conjecture/index.es.md",
+    "post/abc-conjecture/index.fr.md",
+    "post/abc-conjecture/index.hi.md",
+    "post/abc-conjecture/index.id.md",
+    "post/abc-conjecture/index.ko.md",
+    "post/abc-conjecture/index.pt.md",
+    "post/abc-conjecture/index.ru.md",
+    "post/abc-conjecture/index.zh-cn.md",
+    "post/abc-conjecture/index.zh-tw.md"
+  ],
+  "reviewedTranslationCount": 12,
+  "reviewEvidence": "docs/translation-review/post/abc-conjecture/review.json",
+  "partialWork": {
+    "sourceReview": "Checked the current Japanese source, definitions and formula statements. Added the 2026-12-07 Alpöge announcement with a clear distinction between the claim, the released Lean statement archive, and the IUT dispute.",
+    "translationReview": "Reviewed the full 12 available translations. Matched section coverage, mathematical formulas and seven external reference destinations; localized the new announcement in every available translation.",
+    "sourceAndTranslationVersions": "Exact normalized SHA-256 hashes for the Japanese source and each translation are stored in review.json and the review ledger.",
+    "linkCheck": "Compared external URLs across all 13 locale pages. The Waterloo independent analysis page was opened. Direct access to the linked archive was unavailable in the browser; no claim of checking the archive by download is made.",
+    "fullSiteBuild20261213": {
+      "evidence": "docs/translation-review/post/abc-conjecture/render-2026-12-13.json",
+      "result": "Full minified Hugo build succeeded; all 13 article routes were checked for presence, expected locale, canonical URL, a unique set of 14 hreflang links (13 locales plus x-default), alternate target existence, new-section rendering and formula/Lean token output.",
+      "limitations": "Portuguese interface translation warnings remain elsewhere in the site. This is a local generated-output check only; publication and live verification remain outstanding."
+    }
+  },
+  "remaining": [
+    "Publish the changes and verify the live pages and links after publication.",
+    "Native-speaker human review and mathematical peer review are not represented by AI records."
+  ]
+}

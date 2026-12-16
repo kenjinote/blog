@@ -1,7 +1,7 @@
 ---
 title: "Die abc-Vermutung und IUT: ein beanspruchter Beweis und eine offene Debatte"
 date: "2026-09-14T13:00:00+09:00"
-lastmod: 2026-11-23
+lastmod: 2026-12-13
 slug: "abc-conjecture"
 image: "eyecatch.jpg"
 categories: ["mathematics", "science"]
@@ -36,11 +36,17 @@ Peter Scholze und Jakob Stix argumentierten 2018 in einem Bericht, dass ein ents
 
 Eine sorgfältige Darstellung unterscheidet daher drei Punkte: Die IUT-Arbeiten erschienen in PRIMS; Mochizuki beansprucht, damit abc zu beweisen; und die Meinungsverschiedenheit über das zentrale Argument ist unter Mathematikern nicht beigelegt. Es wäre irreführend, die abc-Vermutung als allgemein anerkannten Satz darzustellen.
 
+## Eine neue Ankündigung im Dezember 2026
+
+Am 7. Dezember 2026 kündigte der Mathematiker Levent Alpöge mit einem nicht namentlich genannten Kollegen erzielte zahlentheoretische Ergebnisse an, darunter eine Form der abc-Vermutung über Zahlkörper; Claude sei intensiv eingesetzt worden. Die Beweise sollten später folgen. Das begleitende Archiv mit 41 Lean-Dateien enthält jedoch nur Theoremaussagen, deren Beweise durch `sorry` ersetzt sind. Eine unabhängige Durchsicht von Michael Rubinstein an der University of Waterloo erklärt, dass das Archiv keine Beweise enthält und die Behauptungen nicht belegt. Die bis zum Datum dieser Prüfung veröffentlichten Materialien erlauben daher nicht, abc als gelöst zu bezeichnen; diese Ankündigung ist von der IUT-Kontroverse oben zu unterscheiden.
+
 ## Zusammenhang mit Fermats letztem Satz
 
 Aus der abc-Vermutung würde Fermats letzter Satz folgen: Für $n\ge3$ gibt es keine positiven ganzzahligen Lösungen von $x^n+y^n=z^n$. Das ist eine bedingte Folgerung und bedeutet nicht, dass Fermats Satz noch unbewiesen wäre; Andrew Wiles und andere haben ihn bereits bewiesen.
 
 Angenommen, es gäbe eine paarweise teilerfremde Lösung $x,y,z$. Dann wäre für jede positive ganze Zahl $k$ auch $(x^{nk},y^{nk},z^{nk})$ ein teilerfremdes Additionstripel. Sein Radikal bliebe gleich, $\operatorname{rad}(x^{nk}y^{nk}z^{nk})=\operatorname{rad}(xyz)$, während $z^{nk}$ unbegrenzt wüchse. Damit gäbe es unendlich viele Tripel, die für jedes feste $\varepsilon>0$ die abc-Schranke verletzen – ein Widerspruch.
+
+[Archiv der Lean-Aussagen (Levent Alpöge)](https://alpo.ge/statements_only.tar.gz); [Unabhängige Beschreibung (Michael O. Rubinstein, University of Waterloo)](https://www.math.uwaterloo.ca/~mrubinst/alpoge_41_statements/)
 
 ## Quellen
 

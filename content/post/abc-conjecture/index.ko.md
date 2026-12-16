@@ -1,7 +1,7 @@
 ---
 title: "ABC 추측과 IUT: 증명 주장과 계속되는 논쟁"
 date: "2026-09-14T13:00:00+09:00"
-lastmod: 2026-11-23
+lastmod: 2026-12-13
 slug: "abc-conjecture"
 image: "eyecatch.jpg"
 categories: ["mathematics", "science"]
@@ -36,11 +36,17 @@ $$c\le K_\varepsilon\operatorname{rad}(abc)^{1+\varepsilon}$$
 
 따라서 신중한 설명은 세 사실을 구분해야 합니다. IUT 논문은 PRIMS에 게재되었고, 모치즈키는 이 논문들이 ABC를 증명한다고 주장하며, 핵심 논증에 대한 수학자들의 견해 차이는 해결되지 않았습니다. ABC 추측을 널리 확립된 정리라고 소개하는 것은 부정확합니다.
 
+## 2026년 12월의 새로운 발표
+
+2026년 12월 7일, 수학자 Levent Alpöge는 익명의 공동 연구자와 함께 수체 위 ABC 추측의 한 형태를 포함한 정수론 결과를 얻었다고 발표했으며 Claude를 폭넓게 사용했다고 밝혔습니다. 증명은 나중에 공개하겠다고 했습니다. 그러나 함께 공개된 Lean 파일 41개에는 정리 진술만 있고 증명은 `sorry`로 대체되어 있습니다. 워털루 대학교 Michael Rubinstein의 독립 해설도 이 자료에 증명이 없으며 주장을 입증하지 않는다고 설명합니다. 따라서 이 검토일 현재 ABC 추측이 해결되었다고 할 수 없습니다. 이 발표는 위 IUT 논쟁과 별개입니다.
+
 ## 페르마의 마지막 정리와의 관계
 
 ABC 추측이 참이라면 페르마의 마지막 정리도 따라옵니다. 즉 $n\ge3$일 때 $x^n+y^n=z^n$의 양의 정수해는 없습니다. 이는 조건부 귀결이며, 페르마 정리가 아직 증명되지 않았다는 뜻은 아닙니다. 앤드루 와일스 등이 이미 증명했습니다.
 
 서로소인 해 $x,y,z$가 있다고 가정해 봅시다. 임의의 양의 정수 $k$에 대해 $(x^{nk},y^{nk},z^{nk})$도 서로소인 합의 삼중항입니다. 이 삼중항의 근기 $\operatorname{rad}(x^{nk}y^{nk}z^{nk})=\operatorname{rad}(xyz)$는 변하지 않지만, $z^{nk}$는 한없이 커집니다. 그러면 고정된 $\varepsilon>0$에 대한 ABC의 상계를 위반하는 삼중항이 무한히 생기므로 모순입니다.
+
+[Lean 정리 진술 아카이브(Levent Alpöge)](https://alpo.ge/statements_only.tar.gz); [독립 해설(Michael O. Rubinstein, University of Waterloo)](https://www.math.uwaterloo.ca/~mrubinst/alpoge_41_statements/)
 
 ## 참고 자료
 
