@@ -98,15 +98,11 @@ Nib materials include gold alloys and stainless steel. Writing feel and durabili
 
 ### 4.1 Metallurgy of Gold Alloys (14K, 18K, 21K) and Young's Modulus Dynamics
 
-The 14K, 18K, and 21K marks describe gold content; they do not determine nib stiffness or flexibility by themselves. Elastic behavior and writing feel also depend on the other alloying elements, sheet thickness, geometry, heat treatment, and design. These vary by maker and model, so this article does not infer universal Young’s-modulus or yield-strength values from karat alone.
-
-Gold resists corrosion, but a gold nib is still an alloyed component and may include other materials or finishes. Do not assume universal compatibility with a particular ink; follow the pen maker’s ink and care guidance.
+The 14K, 18K, and 21K marks indicate the gold content of an alloy, but they do not by themselves determine nib stiffness, flexibility, or writing feel. Those also depend on other alloying elements, thickness, geometry, heat treatment, and design. A gold nib is still an alloy component. Pilot describes the gold alloys used in its own nibs; those details should not be generalized to other makers’ products. [Pilot’s explanation](https://www.pilot-custom.jp/en/feature/penpoint.html).
 
 ### 4.2 Tipping materials and finishing
 
-A hard tipping material is attached to the nib tip to reduce wear. Its composition varies by maker and period, and modern tipping should not all be assumed to contain iridium or osmiridium. “Iridium point” is also used as a historical or conventional name.
-
-Attachment and grinding methods differ among manufacturers, and detailed processes are not always public. This section therefore does not present a particular powder recipe, hardness, weld duration, or pellet size as a universal specification.
+A hard tipping point is attached at the writing end of a nib to reduce wear. Materials and finishing methods vary by maker and product, and published details may be limited. Pilot says it uses a wear-resistant alloy for its own pen points and finishes them by hand. This is an example of Pilot’s process, not a specification for other products. [Pilot’s explanation](https://www.pilot-custom.jp/en/feature/penpoint.html).
 
 ### 4.3 Nib widths and tipping grinds
 

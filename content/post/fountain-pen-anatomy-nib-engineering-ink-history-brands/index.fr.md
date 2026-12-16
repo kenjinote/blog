@@ -98,11 +98,11 @@ Les plumes sont fabriquées notamment en alliages d’or et en acier inoxydable.
 
 ### 4.1 Metallurgie des alliages d'or (14K, 18K, 21K) et dynamique du module d'Young
 
-Les mentions 14K, 18K et 21K indiquent la teneur en or, mais ne déterminent pas à elles seules la rigidité ou la souplesse de la plume. Le comportement élastique et le toucher dépendent aussi des autres éléments d’alliage, de l’épaisseur, de la géométrie, du traitement thermique et de la conception, variables selon le fabricant et le modèle. On ne peut donc pas déduire de valeurs universelles du module de Young ou de la limite d’élasticité du seul titre en carats. L’or résiste à la corrosion, mais une plume en or reste un alliage ; suivez les conseils du fabricant concernant l’encre et l’entretien.
+Les mentions 14K, 18K et 21K indiquent la teneur en or d’un alliage, mais ne déterminent pas à elles seules la rigidité, la souplesse ni le toucher d’une plume. Ceux-ci dépendent aussi des autres éléments d’alliage, de l’épaisseur, de la géométrie, du traitement thermique et de la conception. Une plume en or reste un composant en alliage. Pilot décrit les alliages de ses propres plumes ; ces informations ne s’appliquent pas automatiquement aux produits d’autres fabricants. [Explication de Pilot](https://www.pilot-custom.jp/en/feature/penpoint.html).
 
 ### 4.2 Matériaux et finition de la pointe
 
-Un matériau dur est fixé à la pointe de la plume pour réduire l’usure. Sa composition varie selon le fabricant et l’époque ; il ne faut pas supposer que toutes les pointes modernes contiennent de l’iridium ou de l’osmiridium. « Pointe en iridium » est aussi une appellation historique ou courante. Les méthodes de fixation et de meulage varient et leurs détails ne sont pas toujours publics ; aucune recette de poudre, dureté, durée de soudage ou dimension n’est donc donnée ici comme spécification universelle.
+Une pointe dure est fixée à l’extrémité de contact avec le papier afin de réduire l’usure. Les matériaux et la finition varient selon le fabricant et le produit ; les détails publiés peuvent être limités. Pilot indique utiliser un alliage résistant à l’usure pour ses propres pointes et les finir à la main. Il s’agit d’un exemple du procédé de Pilot, non d’une spécification pour les autres produits. [Explication de Pilot](https://www.pilot-custom.jp/en/feature/penpoint.html).
 
 ### 4.3 Largeurs et tailles de plume
 

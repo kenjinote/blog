@@ -98,11 +98,11 @@ Für Federn werden unter anderem Goldlegierungen und Edelstahl verwendet. Schrei
 
 ### 4.1 Metallurgie der Goldlegierungen (14K, 18K, 21K) und Elastizitaetsmodul
 
-Die Kennzeichnungen 14K, 18K und 21K geben den Goldanteil an, bestimmen aber nicht allein Steifigkeit oder Flexibilität einer Feder. Das elastische Verhalten und Schreibgefühl hängen auch von den übrigen Legierungselementen, Blechdicke, Geometrie, Wärmebehandlung und Konstruktion ab und unterscheiden sich je nach Hersteller und Modell. Deshalb lassen sich aus dem Karatwert keine allgemeinen Werte für Elastizitätsmodul oder Streckgrenze ableiten. Gold ist korrosionsbeständig, eine Goldfeder bleibt jedoch eine Legierung. Beachten Sie die Tinten- und Pflegehinweise des Herstellers.
+Die Angaben 14K, 18K und 21K bezeichnen den Goldanteil einer Legierung, bestimmen aber für sich genommen weder Steifigkeit und Flexibilität noch das Schreibgefühl. Diese hängen auch von weiteren Legierungselementen, Dicke, Geometrie, Wärmebehandlung und Konstruktion ab. Auch eine Goldfeder ist ein Legierungsbauteil. Pilot beschreibt die Goldlegierungen der eigenen Federn; diese Angaben lassen sich nicht auf Produkte anderer Hersteller übertragen. [Erklärung von Pilot](https://www.pilot-custom.jp/en/feature/penpoint.html).
 
 ### 4.2 Schreibkorn: Materialien und Oberflächenbearbeitung
 
-An der Federspitze sitzt ein hartes Schreibkorn, das den Verschleiß verringert. Die Zusammensetzung variiert nach Hersteller und Epoche; moderne Schreibkörner enthalten nicht zwangsläufig Iridium oder Osmiridium. „Iridiumspitze“ wird auch als historische oder gebräuchliche Bezeichnung verwendet. Befestigung und Schliff unterscheiden sich, und Details sind nicht immer öffentlich. Daher werden hier keine bestimmte Pulvermischung, Härte, Schweißdauer oder Abmessung als allgemeine Spezifikation angegeben.
+An der Schreibspitze einer Feder sitzt ein hartes Schreibkorn, das den Verschleiß mindern soll. Materialien und Endbearbeitung unterscheiden sich nach Hersteller und Produkt; veröffentlichte Details können begrenzt sein. Pilot gibt an, für die eigenen Schreibkörner eine verschleißfeste Legierung zu verwenden und sie von Hand zu schleifen. Das ist ein Beispiel für Pilots Verfahren, keine Spezifikation anderer Produkte. [Erklärung von Pilot](https://www.pilot-custom.jp/en/feature/penpoint.html).
 
 ### 4.3 Federbreiten und Anschliffe
 

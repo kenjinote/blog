@@ -98,11 +98,11 @@ Los plumines se fabrican, entre otros materiales, con aleaciones de oro y acero 
 
 ### 4.1 Metalurgia de las aleaciones de oro (14K, 18K, 21K) y dinamica del modulo de Young
 
-Las marcas 14K, 18K y 21K indican el contenido de oro, pero no determinan por sí solas la rigidez ni la flexibilidad del plumín. También influyen los demás elementos de aleación, el grosor, la geometría, el tratamiento térmico y el diseño, que varían según el fabricante y el modelo. Por ello, no se deducen valores universales del módulo de Young o del límite elástico solo a partir de los quilates. El oro resiste la corrosión, pero el plumín sigue siendo una aleación; siga las instrucciones del fabricante sobre tinta y cuidado.
+Las marcas 14K, 18K y 21K indican el contenido de oro de una aleación, pero no determinan por sí solas la rigidez, la flexibilidad ni la sensación al escribir. También influyen otros elementos de la aleación, el grosor, la geometría, el tratamiento térmico y el diseño. Un plumín de oro sigue siendo una pieza de aleación. Pilot describe las aleaciones de oro de sus propios plumines; esos datos no deben generalizarse a productos de otras marcas. [Explicación de Pilot](https://www.pilot-custom.jp/en/feature/penpoint.html).
 
 ### 4.2 Material y acabado del punto de contacto
 
-En la punta del plumín se fija un material duro para reducir el desgaste. Su composición varía según el fabricante y la época; no debe suponerse que todos los puntos modernos contienen iridio u osmiridio. «Punta de iridio» también es un nombre histórico o convencional. Los métodos de fijación y pulido varían y sus detalles no siempre son públicos, por lo que aquí no se presentan una receta de polvo, dureza, duración de soldadura o tamaño como especificaciones universales.
+En el extremo de contacto con el papel se fija un punto duro para reducir el desgaste. Los materiales y el acabado varían según el fabricante y el producto, y la información publicada puede ser limitada. Pilot indica que usa una aleación resistente al desgaste en sus propios puntos y que los termina a mano. Es un ejemplo del proceso de Pilot, no una especificación de otros productos. [Explicación de Pilot](https://www.pilot-custom.jp/en/feature/penpoint.html).
 
 ### 4.3 Anchuras de plumín y tallados
 

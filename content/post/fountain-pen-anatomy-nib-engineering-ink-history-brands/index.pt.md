@@ -98,11 +98,11 @@ As penas podem ser feitas, entre outros materiais, de ligas de ouro e aço inoxi
 
 ### 4.1 Metalurgia das ligas de ouro (14K, 18K, 21K) e dinâmica do modulo de Young
 
-As marcações 14K, 18K e 21K indicam o teor de ouro, mas não determinam sozinhas a rigidez ou a flexibilidade da pena. O comportamento elástico e a sensação ao escrever também dependem dos demais elementos da liga, da espessura, da geometria, do tratamento térmico e do projeto, que variam por fabricante e modelo. Portanto, não se inferem valores universais de módulo de Young ou limite de escoamento apenas pelos quilates. O ouro resiste à corrosão, mas a pena continua sendo uma liga; siga as orientações do fabricante sobre tinta e cuidados.
+As marcações 14K, 18K e 21K indicam o teor de ouro de uma liga, mas não determinam sozinhas a rigidez, a flexibilidade ou a sensação ao escrever. Esses fatores também dependem dos demais elementos da liga, da espessura, da geometria, do tratamento térmico e do projeto. Uma pena de ouro continua sendo uma peça de liga. A Pilot descreve as ligas usadas em suas próprias penas; esses dados não devem ser generalizados para produtos de outros fabricantes. [Explicação da Pilot](https://www.pilot-custom.jp/en/feature/penpoint.html).
 
 ### 4.2 Materiais e acabamento da ponta
 
-Um material duro é fixado na ponta da pena para reduzir o desgaste. A composição varia conforme fabricante e época; não se deve presumir que todos os pontos modernos contenham irídio ou osmirídio. “Ponta de irídio” também é um nome histórico ou convencional. Os métodos de fixação e desbaste variam e nem sempre são públicos; por isso, não apresentamos uma receita de pó, dureza, duração de solda ou dimensão como especificação universal.
+Uma ponta dura é fixada na extremidade que toca o papel para reduzir o desgaste. Materiais e acabamento variam conforme o fabricante e o produto, e os detalhes divulgados podem ser limitados. A Pilot informa que usa uma liga resistente ao desgaste em seus próprios pontos e os finaliza à mão. É um exemplo do processo da Pilot, não uma especificação para outros produtos. [Explicação da Pilot](https://www.pilot-custom.jp/en/feature/penpoint.html).
 
 ### 4.3 Larguras e formatos de pena
 

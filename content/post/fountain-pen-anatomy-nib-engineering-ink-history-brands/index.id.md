@@ -98,11 +98,11 @@ Mata pena dibuat dari berbagai bahan, termasuk paduan emas dan baja tahan karat.
 
 ### 4.1 Metalurgi Paduan Emas (14K, 18K, 21K) dan Modulus Young
 
-Tanda 14K, 18K, dan 21K menunjukkan kadar emas, tetapi tidak sendirinya menentukan kekakuan atau kelenturan nib. Perilaku elastis dan rasa saat menulis juga dipengaruhi unsur paduan lain, ketebalan, geometri, perlakuan panas, dan desain yang berbeda menurut produsen dan model. Karena itu, nilai universal modulus Young atau kekuatan luluh tidak dapat disimpulkan dari kadar karat saja. Emas tahan korosi, tetapi nib emas tetap merupakan paduan; ikuti panduan tinta dan perawatan dari produsen.
+Tanda 14K, 18K, dan 21K menunjukkan kadar emas dalam suatu paduan, tetapi tidak dengan sendirinya menentukan kekakuan, kelenturan, atau rasa menulis. Hal-hal tersebut juga dipengaruhi unsur paduan lain, ketebalan, geometri, perlakuan panas, dan desain. Nib emas tetap merupakan komponen paduan. Pilot menjelaskan paduan emas pada nib buatannya sendiri; keterangan itu tidak berlaku umum untuk produk produsen lain. [Penjelasan Pilot](https://www.pilot-custom.jp/en/feature/penpoint.html).
 
 ### 4.2 Bahan tipping dan penyelesaian ujung
 
-Bahan keras dipasang pada ujung nib untuk mengurangi keausan. Komposisinya berbeda menurut produsen dan masa; tidak semua tipping modern dapat diasumsikan mengandung iridium atau osmiridium. “Titik iridium” juga merupakan sebutan historis atau umum. Cara pemasangan dan penggerindaan berbeda dan rinciannya tidak selalu dipublikasikan, sehingga resep serbuk, kekerasan, durasi las, atau ukuran tertentu tidak disajikan sebagai spesifikasi universal.
+Tipping keras dipasang di ujung nib yang menyentuh kertas untuk mengurangi keausan. Bahan dan penyelesaiannya berbeda menurut produsen dan produk, sementara rincian yang dipublikasikan bisa terbatas. Pilot menyebutkan bahwa pen point buatannya menggunakan paduan tahan aus dan diselesaikan dengan pengasahan tangan. Ini contoh proses Pilot, bukan spesifikasi untuk produk lain. [Penjelasan Pilot](https://www.pilot-custom.jp/en/feature/penpoint.html).
 
 ### 4.3 Lebar mata pena dan bentuk asahan
 
