@@ -306,15 +306,7 @@ Para preservar una estilografica a lo largo de toda una vida, resulta imprescind
 
 ### 6.3 Fisica e ingenieria del papel para estilografica: Tomoe River y papel Foolscap
 
-La calidad del trazo se consuma unicamente cuando confluyen el instrumento y el soporte de escritura.
-
-- **Papel Tomoe River (Japon)**:
-  - Con un gramaje pluma de solo 52 g/m², un calandrado a presion extrema entre rodillos mecanicos y un encolado superficial exclusivo bloquean por completo el traspaso ("bleed-through") y el ramificado de tinta ("feathering").
-  - Al no filtrarse en la pulpa interna, la tinta permanece suspendida en superficie, revelando su maxima saturacion, sombreados contrastados ("shading") y destellos metalicos tornasolados ("sheen").
-
-- **Papel Foolscap (ej. Tsubame Note, OK Foolscap)**:
-  - Papel noble derivado de los pliegos oficiales del estandar britanico foolscap.
-  - Exhibe un tinte marfil relajante para la vista, una filigrana verjurada sutil y una textura de grano equilibrada que brinda un agarre sensorial idoneo para sesiones de redaccion ininterrumpidas.
+Tomoe River FP se ofrece en un gramaje de 52 g/m². El bajo gramaje por sí solo no determina el comportamiento al escribir: el traspaso, el sangrado y el plumaje dependen de la versión del papel, la tinta y la pluma. «Foolscap» se ha usado históricamente para nombres y formatos de papel; los productos actuales con ese nombre varían según el fabricante. Tsubame Note describe su «Tsubame Neutral Foolscap» como papel para escritura sin colorantes fluorescentes. Consulte la [ficha de Tomoe River FP de SAKAE Technical Paper](https://www.sakaetp.co.jp/pdf/2025_11.pdf) y la [información del papel de Tsubame Note](https://www.tsubamenote.co.jp/).
 
 ---
 

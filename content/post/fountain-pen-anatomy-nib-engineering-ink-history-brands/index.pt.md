@@ -306,15 +306,7 @@ Preservar uma caneta-tinteiro funcional por toda a existencia pressupoe compreen
 
 ### 6.3 Fisica e engenharia de papeis para escrita: Tomoe River e papel Foolscap
 
-A qualidade do traco so atinge sua expressao plena quando encontra o papel adequado.
-
-- **Papel Tomoe River (Japao)**:
-  - Mesmo com uma gramatura delgada de somente 52 g/m², uma prensagem densa sob rolos mecanicos de alta pressao e tratamentos de colagem superficial bloqueiam o vazamento ("bleed-through") e a ramificacao lateral ("feathering").
-  - Ao nao absorver a tinta para o interior de sua massa, preserva o liquido na superficie, revelando saturacao de cores, contrastes de tom ("shading") e reflexos metalicos irisados ("sheen").
-
-- **Papel Foolscap (ex. Tsubame Note, OK Foolscap)**:
-  - Folha tradicional concebida sob os moldes historicos britânicos de papel de oficio.
-  - Possui um tom marfim que descansa a vista, marca d'agua vergê suave e uma leve aspereza superficial que assegura resposta tátil sem fadiga em redacoes prolongadas.
+Tomoe River FP está disponível na gramatura de 52 g/m². A baixa gramatura, por si só, não determina o comportamento da escrita: transparência, passagem de tinta e espalhamento dependem da versão do papel e da combinação com tinta e caneta. “Foolscap” foi usado historicamente para nomes e formatos de papel; os produtos atuais com esse nome variam conforme o fabricante. A Tsubame Note descreve seu “Tsubame Neutral Foolscap” como papel para escrita sem corantes fluorescentes. Consulte a [ficha do Tomoe River FP da SAKAE Technical Paper](https://www.sakaetp.co.jp/pdf/2025_11.pdf) e as [informações de papel da Tsubame Note](https://www.tsubamenote.co.jp/).
 
 ---
 

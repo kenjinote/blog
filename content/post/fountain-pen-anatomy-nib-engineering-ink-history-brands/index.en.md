@@ -311,15 +311,7 @@ To maintain a fountain pen across a human lifespan, one must respect the interfa
 
 ### 6.3 Physical Properties and Engineering of Fountain Pen Paper: Tomoe River and Foolscap
 
-The ultimate writing experience depends equally on the paper substrate receiving the ink stroke.
-
-- **Tomoe River Paper (Japan)**:
-  - Despite an ultra-thin basis weight of just 52 g/m², high-density calendering under heavy mechanical rolls combined with specialized surface sizing agents prevents bleed-through (strike-through) and feathering entirely.
-  - Because ink remains perched on the surface rather than sinking into internal fibers, it reveals the ink's purest chromatic saturation, dramatic shading, and the metallic edge-refraction known as "sheen."
-
-- **Foolscap Paper (e.g., Tsubame Note, OK Foolscap)**:
-  - A traditional luxury writing paper derived from historical British watermarked foolscap standards.
-  - Features an unbleached, eye-friendly cream tone, a delicate chain-and-laid watermark pattern, and a micro-textured surface tooth that yields balanced sensory feedback during marathon drafting sessions.
+Tomoe River FP is available in a 52 g/m² grade. Thinness alone does not determine writing behavior: show-through, bleed-through, and feathering depend on the paper version, ink, and pen combination. “Foolscap” has referred historically to paper names and sizes; modern products using the term differ by maker. Tsubame Note describes its own “Tsubame Neutral Foolscap” as writing paper with a balanced feel and no fluorescent dyes. See [SAKAE Technical Paper’s Tomoe River FP product sheet](https://www.sakaetp.co.jp/pdf/2025_11.pdf) and [Tsubame Note’s paper information](https://www.tsubamenote.co.jp/).
 
 ---
 

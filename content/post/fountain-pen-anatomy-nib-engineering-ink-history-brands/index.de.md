@@ -305,15 +305,7 @@ Soll ein Fuellfederhalter Generationen ueberdauern, bedarf es werkstoffgerechter
 
 ### 6.3 Papierphysik und -technik: Tomoe River Papier und Foolscap
 
-Ein vollendeter Strich erfordert ein Papier, das den Tintenfluss ideal aufnimmt.
-
-- **Tomoe River Papier (Japan)**:
-  - Trotz eines hauchduennen Flaechengewichts von nur 52 g/m² verhindern hochdichte Kalandrierung und Spezialleimung das Durchschlagen ("Bleed-Through") und Ausfransen ("Feathering") gaenzlich.
-  - Da die Tinte nicht tief in das Fasergeflecht einsinkt, offenbart sie maximale Farbbrillanz, Nuancierungen ("Shading") sowie metallisch irisierende Lichtbrechungen ("Sheen").
-
-- **Foolscap-Papier (z. B. Tsubame Note, OK Foolscap)**:
-  - Ein historisches Kanzleipapier britischer Tradition.
-  - Bietet einen augenschonenden Cremeton, ein dezentes Wasserlinienmuster (Verge-Rippung) und eine fein abgestimmte Oberflaechenrauhigkeit fuer ermuedungsfreies Schreiben.
+Tomoe River FP ist auch in einer Grammatur von 52 g/m² erhältlich. Das geringe Flächengewicht allein bestimmt das Schreibverhalten nicht: Durchscheinen, Durchbluten und Ausfransen hängen von Papiervariante, Tinte und Stift ab. „Foolscap“ bezeichnete historisch Papiernamen und -formate; heutige Produkte mit dieser Bezeichnung unterscheiden sich je nach Hersteller. Tsubame Note beschreibt sein „Tsubame Neutral Foolscap“ als Schreibpapier ohne Fluoreszenzfarbstoffe. Siehe das [Produktblatt von SAKAE Technical Paper](https://www.sakaetp.co.jp/pdf/2025_11.pdf) und die [Papierinformationen von Tsubame Note](https://www.tsubamenote.co.jp/).
 
 ---
 

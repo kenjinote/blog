@@ -312,15 +312,7 @@ Merawat pena bulu agar awet seumur hidup menuntut pemahaman mendalam tentang int
 
 ### 6.3 Rekayasa Material Kertas Khusus Pena Bulu: Tomoe River dan Kertas Foolscap
 
-Sebaik apa pun pena dan tinta yang digunakan, pengalaman menulis tidak akan mencapai kesempurnaan jika media kertasnya berkualitas rendah.
-
-- **Kertas Tomoe River (Jepang)**:
-  - Meskipun memiliki bobot yang sangat tipis dan ringan, yaitu hanya 52 g/m², pemadatan bertekanan supertinggi (calendering) dan pelapisan bahan perekat khusus mampu mencegah penetrasi tinta ke sisi belakang (*bleed-through*) dan pelebaran serat garis (*feathering*) secara mutlak.
-  - Pelarut tinta tidak langsung meresap ke dalam inti serat, melainkan tertahan di permukaan halus untuk menguap perlahan. Hal ini memunculkan kejernihan warna tinta paling murni, gradasi gelap-terang (*shading*), serta efek kilau logam berkilauan (*sheen*) yang memukau para pencinta pena di seluruh dunia.
-
-- **Kertas Foolscap (Tsubame Note / OK Fools)**:
-  - Kertas manuskrip mewah yang berakar dari standar tanda air tradisional Inggris (*Foolscap*).
-  - Mengurangi pemutih fluoresen sehingga menghasilkan warna krem alami yang menenangkan mata, dilengkapi tanda air garis halus (*laid pattern*). Permukaannya memiliki kekasaran mikro (*tooth*) yang memberikan umpan balik gesekan yang pas bagi ujung nib, mencegah kelelahan tangan saat menulis berjam-jam.
+Tomoe River FP tersedia dalam gramatur 52 g/m². Bobot yang tipis saja tidak menentukan perilaku saat ditulisi: tembus bayang, rembes, dan bulu tinta bergantung pada versi kertas, tinta, dan pena. “Foolscap” secara historis merujuk pada nama dan ukuran kertas; produk modern dengan nama tersebut berbeda menurut produsennya. Tsubame Note menjelaskan bahwa “Tsubame Neutral Foolscap” miliknya adalah kertas tulis yang tidak menggunakan pewarna fluoresen. Lihat [lembar produk Tomoe River FP dari SAKAE Technical Paper](https://www.sakaetp.co.jp/pdf/2025_11.pdf) dan [informasi kertas Tsubame Note](https://www.tsubamenote.co.jp/).
 
 ---
 
