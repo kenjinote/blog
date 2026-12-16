@@ -108,27 +108,8 @@ Feed menggabungkan saluran tinta dan jalur udara kembali ke reservoir. Sirip ata
 
 ### 3.3 Mekanisme Slip & Seal Platinum
 
-Kelemahan historis terbesar dari pena bulu adalah: "Jika dibiarkan menganggur selama beberapa pekan, air pada tinta di dalam tutup pena akan menguap, menyebabkan nib mengering dan tersumbat kristal tinta". Bahkan pada tutup berulir konvensional, difusi uap air melalui celah mikroskopis ulir tidak dapat dihindari, sehingga pena standar akan macet total jika didiamkan selama 2 hingga 3 bulan.
+Tinta dapat mengering selama penyimpanan, tetapi waktunya bergantung pada pena, tinta, dan kondisi penyimpanan. Platinum menjelaskan Slip & Seal pada #3776 Century sebagai mekanisme penyekat di dalam tutup berulir yang dirancang untuk mengurangi pengeringan. [Keterangan produsen](https://www.platinum-pen.co.jp/en/slipseal/1000/).
 
-Platinum Pen memecahkan dilema klasik ini pada tahun 2011 pada model andalan mereka "#3776 Century" melalui penemuan paten dunia: **"Mekanisme Slip & Seal (Slip & Seal Mechanism)"**.
-
-```
-[Penampang Kerja Mekanisme Slip & Seal dan Fisika Penyegelan]
-
-  Dinding Luar Tutup Pena
-  ┌───────────────────────────────────────────────┐
-  │   [Pegas Tekan Heliks Baja Tahan Karat]       │
-  │   WWWWWWWWWWWWWWWW                            │
-  │   ┌─────────────────────────────────────────┐ │
-  │   │  Tutup Bagian Dalam dari Resin Lunak    │ │
-  │   │  ┌───────────────────────────────────┐  │ │
-  │   │  │ [Ruang Segel Mikro Kedap Sempurna] │  │ │
-  │   │  │   Tepian depan grip section ditekan│  │ │
-  │   │  │   kuat oleh gaya pegas aksial!     │  │ │
-  │   └──┴───▼───────────────────────────▼───┴──┘ │
-  │          [Bibir Tirus Grip Section]           │
-  └───────────────────────────────────────────────┘
-```
 
 Saat tutup terpasang, tutup bagian dalam mengelilingi grip section dan memperbaiki segel di sekitar nib sehingga membantu memperlambat pengeringan tinta. Platinum menyatakan bahwa tinta pada #3776 Century dirancang tetap dapat digunakan setelah sekitar dua tahun saat pena tertutup. Ini merupakan keterangan kinerja dari produsen; hasilnya bergantung pada penyimpanan, tinta, dan kondisi pena.
 

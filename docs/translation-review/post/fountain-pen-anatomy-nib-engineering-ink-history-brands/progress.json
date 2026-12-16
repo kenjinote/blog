@@ -32,12 +32,13 @@
     "Checked the Parker Lucky Curve and Pelikan/Kovacs history against manufacturer sources. Removed absolute leak-proof language and narrowed the 1929 claim to Pelikan’s first pen using Kovacs’s patented differential-piston system, without claiming the first piston mechanism overall. Added localized citations in all 13 editions.",
     "Fact-checked the Montblanc Meisterstück, Pelikan Souverän, and Parker Duofold profile against company sources. Corrected the 149 launch date distinction, limited material and feature claims by model generation, and sourced the MacArthur Duofold story to Parker. Added localized manufacturer citations in all 13 editions.",
     "Replaced the unverified DIY nib-tuning protocol with maker/professional inspection guidance, citing Pilot’s repair information; replaced generic craft claims with source-backed descriptions of maki-e, chinkin, and raden from Namiki. Localized both subsections and citations across all 13 editions.",
-    "Reviewed subsections 3.1–3.2 in the Japanese source and all 12 existing translations. Replaced the universal capillary-flow explanation with a qualified account of geometry and ink properties, and clarified that breather-hole roles, feed channels, fin capacity, and pressure behavior vary by design. Added a fluid-mechanics study and patent examples. Static checks confirm each edition has one 3.1 and one 3.2 heading and 12 balanced fence delimiters; remaining chapter 3 content is not fully audited."
+    "Reviewed subsections 3.1–3.2 in the Japanese source and all 12 existing translations. Replaced the universal capillary-flow explanation with a qualified account of geometry and ink properties, and clarified that breather-hole roles, feed channels, fin capacity, and pressure behavior vary by design. Added a fluid-mechanics study and patent examples. Static checks confirm each edition has one 3.1 and one 3.2 heading and 12 balanced fence delimiters; remaining chapter 3 content is not fully audited.",
+    "Revised subsection 3.3 in the Japanese source and all 12 translations against Platinum’s published Slip & Seal description. Removed unsupported universal drying timelines, “complete solution” and worldwide-patent wording; bounded the storage claim by pen, ink, and conditions and linked the manufacturer. Removed detailed cross-section diagrams whose spring, material, and sealing assertions were not verified. This is a partial section review; the article and translations remain unaudited overall."
   ],
   "checks": {
     "meaning": {
       "status": "partial",
-      "note": "Corrected and sourced high-impact claims across reviewed invention, flagship, Japanese-brand, nib-care, craft, ink, paper, maintenance, and chapter 3.1–3.2 sections. Full sentence-level comparison of the entire article remains pending."
+      "note": "Corrected and sourced high-impact claims across reviewed invention, flagship, Japanese-brand, nib-care, craft, ink, paper, maintenance, and chapter 3 sections 3.1–3.3. Full sentence-level comparison of the entire article remains pending."
     },
     "terminology": {
       "status": "partial",
@@ -49,7 +50,7 @@
     },
     "code": {
       "status": "partial",
-      "note": "Current static check confirms matching 12 fenced-code delimiters in all 13 editions. Diagrams and remaining tables/code are still unaudited."
+      "note": "Current static check confirms matching 10 fenced-code delimiters in all 13 editions after removing the unverified Slip & Seal mechanism diagrams. Remaining diagrams and tables/code are still unaudited."
     },
     "links": {
       "status": "partial",
@@ -78,7 +79,7 @@
   "nextAction": "Continue the article-wide comparison from the introduction and remaining chapter 3 content, then audit every remaining mechanism, equation, table, claim, and link across the Japanese source and all 12 translations before recording any edition as reviewed.",
   "renderedBuildCheck": {
     "date": "2026-12-17",
-    "build": "Earlier structural milestone: Hugo article-slice build exit 0 with 13 pages. Current static checks pass for matching numbered headings, balanced fenced blocks, and the revised chapter 3 sections; current edits have not had a rendered build.",
+    "build": "Earlier structural milestone: Hugo article-slice build exit 0 with 13 pages. Current static checks pass for matching numbered headings, balanced fenced blocks, and revised chapter 3 text; current edits have not had a rendered build.",
     "limitations": [
       "No browser visual inspection or runtime link check yet.",
       "Static parity checks and the earlier build do not establish full translation equivalence or source accuracy."

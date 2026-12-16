@@ -108,27 +108,8 @@ Ein Tintenleiter kombiniert Kanäle für Tinte mit Wegen für die Luftrückführ
 
 ### 3.3 Platinum Pens Slip-&-Seal-Mechanismus
 
-Die Achillesferse klassischer Fuellfederhalter war stets das Austrocknen der Tinte im Kappeninneren bei laengerer Nichtbenutzung. Selbst Gewindekappen weisen feine mikroskopische Undichtigkeiten auf, durch die der waessrige Loesungsmittelanteil nach wenigen Wochen entweicht.
+Bei längerer Lagerung kann Tinte austrocknen; wie schnell das geschieht, hängt von Füller, Tinte und Lagerbedingungen ab. Platinum beschreibt Slip & Seal im #3776 Century als Dichtmechanismus in einer Schraubkappe, der das Austrocknen verringern soll. [Angaben des Herstellers](https://www.platinum-pen.co.jp/en/slipseal/1000/).
 
-Dieses Problem loeste Platinum Pen 2011 mit dem weltweit patentierten **"Slip & Seal-Mechanismus"** im Flaggschiff "#3776 Century".
-
-```
-[Schnittzeichnung des Slip & Seal-Mechanismus]
-
-  Kappenaussenhuelle
-  +-----------------------------------------------+
-  |   [Schraubendruckfeder]                       |
-  |   \/\/\/\/\/\/\/\/\/\/\/\                     |
-  |   +-----------------------------------------+ |
-  |   | Weichharz-Innenkappe                    | |
-  |   | +-------------------------------------+ | |
-  |   | | [Hermetisch versiegelte Kavitaet]   | | |
-  |   | |  Vordere Griffkante presst federnd   | | |
-  |   | |  gegen den Innendichtungsrand!      | | |
-  |   +--+----v-----------------------------v---+ |
-  |           [Konischer Griffabschnitt]           |
-  +-----------------------------------------------+
-```
 
 Bei geschlossenem Füllhalter umschließt die Innenkappe das Griffstück und dichtet den Bereich um die Feder besser ab, wodurch das Austrocknen der Tinte gebremst wird. Platinum gibt für den #3776 Century an, dass die verschlossene Tinte auch nach etwa zwei Jahren noch verwendbar sein soll. Das ist eine Herstellerangabe; das Ergebnis hängt von Lagerung, Tinte und Zustand des Füllhalters ab.
 

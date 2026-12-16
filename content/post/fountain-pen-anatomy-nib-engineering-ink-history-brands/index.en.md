@@ -108,27 +108,8 @@ A feed combines ink-delivery channels with paths for air returning to the reserv
 
 ### 3.3 Platinum Pen’s Slip & Seal mechanism
 
-The historical vulnerability of fountain pens has been solvent evaporation during prolonged storage, causing dried ink deposits to clog the capillary slit. Even screw-on caps exhibit microscopic air exchange through cap threads, rendering standard pens dry within two to three months.
+Ink can dry during storage, but the time depends on the pen, ink, and storage conditions. Platinum describes Slip & Seal in the #3776 Century as a sealing mechanism in a screw cap intended to reduce drying. [Manufacturer description](https://www.platinum-pen.co.jp/en/slipseal/1000/).
 
-Platinum Pen solved this dilemma in 2011 on its flagship "#3776 Century" by patenting the **"Slip & Seal Mechanism."**
-
-```
-[Cross-Sectional Architecture of the Slip & Seal Mechanism]
-
-  Outer Cap Cavity
-  +-----------------------------------------------+
-  |   [Coil Compression Spring]                   |
-  |   \/\/\/\/\/\/\/\/\/\/\/\                     |
-  |   +-----------------------------------------+ |
-  |   | Soft Resin Inner Cap                    | |
-  |   | +-------------------------------------+ | |
-  |   | | [Sealed Chamber]       | | |
-  |   | |  Section rim mates against internal | | |
-  |   | |  inner seal via spring load!        | | |
-  |   +--+----v-----------------------------v---+ |
-  |           [Tapered Grip Section Rim]          |
-  +-----------------------------------------------+
-```
 
 When the cap is closed, an inner cap surrounds the grip section and improves the seal around the nib, helping slow ink drying. Platinum says the #3776 Century is designed to keep ink usable after about two years when capped. This is a manufacturer’s stated performance target; results depend on storage, ink, and the condition of the pen.
 

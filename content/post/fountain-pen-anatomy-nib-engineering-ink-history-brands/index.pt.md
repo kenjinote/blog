@@ -108,27 +108,8 @@ O alimentador combina canais de tinta com caminhos de retorno de ar ao reservat�
 
 ### 3.3 O mecanismo Slip & Seal da Platinum
 
-O calcanhar de Aquiles das canetas-tinteiro residia na evaporacao paulatina da agua da tinta dentro da tampa apos semanas de repouso, solidificando residuos secos que bloqueavam o canal capilar. Mesmo tampas de rosca comuns permitem trocas gasosas atraves de seus filetes.
+A tinta pode secar durante o armazenamento, mas o tempo depende da caneta, da tinta e das condições de conservação. A Platinum descreve o Slip & Seal da #3776 Century como um mecanismo de vedação na tampa rosqueável, projetado para reduzir o ressecamento. [Descrição do fabricante](https://www.platinum-pen.co.jp/en/slipseal/1000/).
 
-A Platinum Pen contornou esse obstaculo em 2011 no seu modelo consagrado "#3776 Century" ao patentear o **"Slip & Seal Mechanism"**.
-
-```
-[Diagrama em corte transversal do mecanismo Slip & Seal]
-
-  Chassi externo da tampa
-  +-----------------------------------------------+
-  |   [Mola helicoidal de compressao]             |
-  |   \/\/\/\/\/\/\/\/\/\/\/\                     |
-  |   +-----------------------------------------+ |
-  |   | Tampa interna de resina maleavel        | |
-  |   | +-------------------------------------+ | |
-  |   | | [Câmara selada]      | | |
-  |   | |  A borda da secao encosta no labio  | | |
-  |   | |  sob a forca elastica da mola!      | | |
-  |   +--+----v-----------------------------v---+ |
-  |           [Bisel conico da secao]             |
-  +-----------------------------------------------+
-```
 
 Quando a caneta está tampada, uma tampa interna envolve a seção e melhora a vedação ao redor do bico, ajudando a retardar o ressecamento da tinta. A Platinum informa que o mecanismo da #3776 Century foi projetado para manter a tinta utilizável após cerca de dois anos com a caneta tampada. Trata-se de uma condição de desempenho declarada pelo fabricante; o resultado depende do armazenamento, da tinta e do estado da caneta.
 

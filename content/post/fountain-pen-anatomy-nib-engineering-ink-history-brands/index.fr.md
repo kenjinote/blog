@@ -108,27 +108,8 @@ Le conduit associe des canaux d’encre et des voies de retour d’air vers le r
 
 ### 3.3 Le mécanisme Slip & Seal de Platinum
 
-Le talon d'Achille des stylos-plumes a toujours ete l'evaporation du solvant aqueux a l'interieur du capuchon lors de phases de repos prolongees, provoquant l'obstruction de la fente par de l'encre dessechee. Meme les capuchons vissants ordinaires souffrent d'echanges gazeux le long des filets de vis.
+L’encre peut sécher pendant le stockage, mais le délai dépend du stylo, de l’encre et des conditions de conservation. Platinum présente Slip & Seal, dans la #3776 Century, comme un système d’étanchéité intégré à un capuchon vissé et destiné à limiter le séchage. [Description du fabricant](https://www.platinum-pen.co.jp/en/slipseal/1000/).
 
-Platinum Pen a balaye ce dysfonctionnement en 2011 sur son modèle phare "#3776 Century" par son brevet mondial **"Slip & Seal Mechanism"**.
-
-```
-[Schema en coupe du mecanisme Slip & Seal]
-
-  Enveloppe externe du capuchon
-  +-----------------------------------------------+
-  |   [Ressort helicoïdal de compression]         |
-  |   \/\/\/\/\/\/\/\/\/\/\/\                     |
-  |   +-----------------------------------------+ |
-  |   | Capuchon interne en resine souple       | |
-  |   | +-------------------------------------+ | |
-  |   | | [Chambre hermetique etanche]        | | |
-  |   | |  L'epaulement de la section presse  | | |
-  |   | |  contre le joint sous la force axiale!| |
-  |   +--+----v-----------------------------v---+ |
-  |           [Bague conique de section]          |
-  +-----------------------------------------------+
-```
 
 Lorsque le stylo est fermé, un capuchon intérieur entoure la section et améliore l’étanchéité autour de la plume, ce qui aide à ralentir le séchage de l’encre. Platinum indique que le mécanisme du #3776 Century est conçu pour conserver une encre utilisable après environ deux ans lorsque le stylo reste capuchonné. Il s’agit d’une performance annoncée par le fabricant ; le résultat dépend du stockage, de l’encre et de l’état du stylo.
 

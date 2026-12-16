@@ -108,27 +108,8 @@ El alimentador combina canales de tinta y vías de retorno de aire al depósito.
 
 ### 3.3 El mecanismo Slip & Seal de Platinum
 
-La debilidad tradicional de las plumas estilograficas ha sido la lenta evaporacion del agua de la tinta en el interior del capuchon tras semanas sin uso, originando densas costras secas que bloquean la hendidura capilar. Incluso los capuchones a rosca ordinarios permiten el intercambio molecular de aire a traves de sus filetes.
+La tinta puede secarse durante el almacenamiento, pero el tiempo depende de la pluma, la tinta y las condiciones de conservación. Platinum describe Slip & Seal, presente en la #3776 Century, como un sistema de sellado en un capuchón roscado destinado a reducir el secado. [Descripción del fabricante](https://www.platinum-pen.co.jp/en/slipseal/1000/).
 
-Platinum Pen elimino este inconveniente en 2011 en su legendario modelo "#3776 Century" al patentar el **"Slip & Seal Mechanism"**.
-
-```
-[Esquema en seccion transversal del mecanismo Slip & Seal]
-
-  Chasis exterior del capuchon
-  +-----------------------------------------------+
-  |   [Muelle helicoidal de compresion]           |
-  |   \/\/\/\/\/\/\/\/\/\/\/\                     |
-  |   +-----------------------------------------+ |
-  |   | Capuchon interior de resina elastica    | |
-  |   | +-------------------------------------+ | |
-  |   | | [Camara sellada]    | | |
-  |   | |  El borde de la seccion presiona    | | |
-  |   | |  contra el labio por carga de muelle| | |
-  |   +--+----v-----------------------------v---+ |
-  |           [Bisel conico de la seccion]        |
-  +-----------------------------------------------+
-```
 
 Al cerrar la pluma, una tapa interior rodea la sección y mejora el sellado alrededor del plumín, lo que ayuda a retrasar el secado de la tinta. Platinum indica que el mecanismo del #3776 Century está diseñado para mantener la tinta utilizable después de unos dos años con la pluma tapada. Es una prestación anunciada por el fabricante; el resultado depende del almacenamiento, la tinta y el estado de la pluma.
 
