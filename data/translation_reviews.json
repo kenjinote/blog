@@ -31801,6 +31801,16 @@
       "evidence": "docs/translation-review/post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/review.json",
       "evidenceHash": "17b5b836786ccead70b37a4610afc73976ba178723332ade0cc4abc2abab4d16",
       "scopeIncomplete": true
+    },
+    "post/central-limit-theorem/index.th.md": {
+      "source": "post/central-limit-theorem/index.md",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "3c9f641bcb5fa75c09f5e22349b492bcb8be4829782c3265b166e0c0e0fac3c6",
+      "translationHash": "daca7caefe11b82efb7dc6d54c5c1c8f0c19f53eff1f8c936fd48a740f64a2d6",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/central-limit-theorem/review.json",
+      "evidenceHash": "4f4ba1443fa5edc8a4b490513d9d49d64d54f7cb62e4a6b537706e84ba86efcf"
     }
   }
 }
