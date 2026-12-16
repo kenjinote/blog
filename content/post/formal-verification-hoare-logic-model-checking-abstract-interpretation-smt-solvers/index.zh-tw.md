@@ -228,15 +228,15 @@ $$S_0 \subseteq \gamma(a^{\#}), \qquad F^{\#}(a^{\#}) \sqsubseteq^{\#} a^{\#} \q
 ```mermaid
 flowchart TD
     subgraph Concrete["具體域 C = P(Σ)"]
-        S["具體狀態集合 S"] -->|"具體狀態轉移 F"| FS["後繼集合 F(S)"]
-        LFP_C["真實可達狀態集 R_exact = lfp F"]
+        S["具體狀態集合 S"] -->|"單步轉移 Post"| FS["後繼狀態集合 Post(S)"]
+        LFP_C["可達狀態 R_exact = lfp F; F(X)=S₀ ∪ Post(X)"]
     end
     subgraph Abstract["抽象域 A (區間域 / 八邊形域 / 凸多面體域)"]
-        A_elem["抽象狀態 a#"] -->|"抽象轉移函數 F#"| FA["抽象後繼 F#(a#)"]
-        LFP_A["可靠的抽象後不動點 a#（可用加寬算子 ∇ 求得）"]
+        A_elem["抽象狀態 a#"] -->|"抽象單步轉移 Post#"| FA["抽象後繼 Post#(a#)"]
+        LFP_A["可靠的抽象後不動點 a#，且 S₀ ⊆ γ(a#)（可用加寬算子 ∇ 求得）"]
     end
     S -->|"抽象化函數 α(S)"| A_elem
-    FA -->|"具體化函數 γ(F#(a#)) ⊇ F(S)"| FS
+    FA -->|"具體化函數 γ(Post#(a#)) ⊇ Post(γ(a#))"| FS
     LFP_A -->|"可靠的過近似：R_exact ⊆ γ(a#)"| LFP_C
 ```
 

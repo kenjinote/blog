@@ -203,15 +203,15 @@ $$S_0 \subseteq \gamma(a^{\#}), \qquad F^{\#}(a^{\#}) \sqsubseteq^{\#} a^{\#} \q
 ```mermaid
 flowchart TD
     subgraph Concrete["Domínio Concreto C = P(Σ)"]
-        S["Conjunto de estados concretos S"] -->|"Transição concreta F"| FS["Próximos estados F(S)"]
-        LFP_C["Estados alcançáveis exatos R_exact = lfp F"]
+        S["Conjunto de estados concretos S"] -->|"Transição de um passo Post"| FS["Estados sucessores Post(S)"]
+        LFP_C["Estados alcançáveis R_exact = lfp F; F(X)=S₀ ∪ Post(X)"]
     end
     subgraph Abstract["Domínio Abstrato A (Intervalos / Octógonos / poliedros convexos)"]
-        A_elem["Estado abstrato a#"] -->|"Transição abstrata F#"| FA["Próximo estado abstrato F#(a#)"]
-        LFP_A["Pós-ponto fixo abstrato sólido a# (pode ser calculado com Widening ∇)"]
+        A_elem["Estado abstrato a#"] -->|"Transição abstrata de um passo Post#"| FA["Próximo estado abstrato Post#(a#)"]
+        LFP_A["Pós-ponto fixo abstrato sólido a# com S₀ ⊆ γ(a#) (pode ser calculado com Widening ∇)"]
     end
     S -->|"Abstração α(S)"| A_elem
-    FA -->|"Concretização γ(F#(a#)) ⊇ F(S)"| FS
+    FA -->|"Concretização γ(Post#(a#)) ⊇ Post(γ(a#))"| FS
     LFP_A -->|"Sobreaproximação sólida: R_exact ⊆ γ(a#)"| LFP_C
 ```
 

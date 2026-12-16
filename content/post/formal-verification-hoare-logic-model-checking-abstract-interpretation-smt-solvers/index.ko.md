@@ -207,15 +207,15 @@ $$S_0 \subseteq \gamma(a^{\#}), \qquad F^{\#}(a^{\#}) \sqsubseteq^{\#} a^{\#} \q
 ```mermaid
 flowchart TD
     subgraph Concrete["구체 영역 C = P(Σ)"]
-        S["구체 상태 집합 S"] -->|"구체 전이 함수 F"| FS["다음 상태 집합 F(S)"]
-        LFP_C["실제 도달 가능 상태 R_exact = lfp F"]
+        S["구체 상태 집합 S"] -->|"한 단계 전이 Post"| FS["후속 상태 집합 Post(S)"]
+        LFP_C["도달 가능 상태 R_exact = lfp F; F(X)=S₀ ∪ Post(X)"]
     end
     subgraph Abstract["추상 영역 A (구간 / 팔각형 / 볼록 다면체 영역)"]
-        A_elem["추상 상태 a#"] -->|"추상 전이 함수 F#"| FA["추상 다음 상태 F#(a#)"]
-        LFP_A["건전한 추상 post-fixpoint a# (와이드닝 ∇으로 계산할 수 있음)"]
+        A_elem["추상 상태 a#"] -->|"추상 한 단계 전이 Post#"| FA["추상 다음 상태 Post#(a#)"]
+        LFP_A["건전한 추상 post-fixpoint a#에서 S₀ ⊆ γ(a#) (와이드닝 ∇으로 계산 가능)"]
     end
     S -->|"추상화 α(S)"| A_elem
-    FA -->|"구체화 γ(F#(a#)) ⊇ F(S)"| FS
+    FA -->|"구체화 γ(Post#(a#)) ⊇ Post(γ(a#))"| FS
     LFP_A -->|"건전한 과대 근사: R_exact ⊆ γ(a#)"| LFP_C
 ```
 

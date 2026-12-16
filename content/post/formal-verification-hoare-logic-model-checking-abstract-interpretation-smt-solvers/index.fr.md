@@ -203,15 +203,15 @@ $$S_0 \subseteq \gamma(a^{\#}), \qquad F^{\#}(a^{\#}) \sqsubseteq^{\#} a^{\#} \q
 ```mermaid
 flowchart TD
     subgraph Concrete["Domaine Concret C = P(Σ)"]
-        S["Ensemble d'états concrets S"] -->|"Transition concrète F"| FS["États suivants F(S)"]
-        LFP_C["États accessibles exacts R_exact = lfp F"]
+        S["Ensemble d'états concrets S"] -->|"Transition en un pas Post"| FS["États successeurs Post(S)"]
+        LFP_C["États accessibles R_exact = lfp F; F(X)=S₀ ∪ Post(X)"]
     end
     subgraph Abstract["Domaine Abstrait A (Intervalles / Octogones / polyèdres convexes)"]
-        A_elem["État abstrait a#"] -->|"Transition abstraite F#"| FA["État abstrait suivant F#(a#)"]
-        LFP_A["Post-point fixe abstrait sûr a# (éventuellement calculé par widening ∇)"]
+        A_elem["État abstrait a#"] -->|"Transition abstraite en un pas Post#"| FA["État abstrait suivant Post#(a#)"]
+        LFP_A["Post-point fixe abstrait sûr a# avec S₀ ⊆ γ(a#) (éventuellement calculé par widening ∇)"]
     end
     S -->|"Abstraction α(S)"| A_elem
-    FA -->|"Concrétisation γ(F#(a#)) ⊇ F(S)"| FS
+    FA -->|"Concrétisation γ(Post#(a#)) ⊇ Post(γ(a#))"| FS
     LFP_A -->|"Sur-approximation sûre : R_exact ⊆ γ(a#)"| LFP_C
 ```
 

@@ -207,15 +207,15 @@ $$S_0 \subseteq \gamma(a^{\#}), \qquad F^{\#}(a^{\#}) \sqsubseteq^{\#} a^{\#} \q
 ```mermaid
 flowchart TD
     subgraph Concrete["Konkreter Bereich C = P(Σ)"]
-        S["Konkrete Zustandsmenge S"] -->|"Konkreter Übergang F"| FS["Folgezustände F(S)"]
-        LFP_C["Erreichbare Zustände R_exact = lfp F"]
+        S["Konkrete Zustandsmenge S"] -->|"Ein-Schritt-Übergang Post"| FS["Nachfolger Post(S)"]
+        LFP_C["Erreichbare Zustände R_exact = lfp F; F(X)=S₀ ∪ Post(X)"]
     end
     subgraph Abstract["Abstrakter Bereich A (Intervalle / Oktagone / konvexe Polyeder)"]
-        A_elem["Abstrakter Zustand a#"] -->|"Abstrakter Übergang F#"| FA["Abstrakter Folgezustand F#(a#)"]
-        LFP_A["Sounder abstrakter Post-Fixpunkt a# (ggf. mit Widening ∇ berechnet)"]
+        A_elem["Abstrakter Zustand a#"] -->|"Abstrakter Ein-Schritt-Übergang Post#"| FA["Abstrakter Folgezustand Post#(a#)"]
+        LFP_A["Sounder abstrakter Post-Fixpunkt a# mit S₀ ⊆ γ(a#) (ggf. mit Widening ∇ berechnet)"]
     end
     S -->|"Abstraktion α(S)"| A_elem
-    FA -->|"Konkretisierung γ(F#(a#)) ⊇ F(S)"| FS
+    FA -->|"Konkretisierung γ(Post#(a#)) ⊇ Post(γ(a#))"| FS
     LFP_A -->|"Sounde Überapproximation: R_exact ⊆ γ(a#)"| LFP_C
 ```
 

@@ -203,15 +203,15 @@ $$S_0 \subseteq \gamma(a^{\#}), \qquad F^{\#}(a^{\#}) \sqsubseteq^{\#} a^{\#} \q
 ```mermaid
 flowchart TD
     subgraph Concrete["Domain Konkret C = P(Σ)"]
-        S["Himpunan Keadaan Konkret S"] -->|"Transisi Konkret F"| FS["Keadaan Berikutnya F(S)"]
-        LFP_C["Keadaan Eksak R_exact = lfp F"]
+        S["Himpunan Keadaan Konkret S"] -->|"Transisi satu langkah Post"| FS["Keadaan penerus Post(S)"]
+        LFP_C["Keadaan terjangkau R_exact = lfp F; F(X)=S₀ ∪ Post(X)"]
     end
     subgraph Abstract["Domain Abstrak A (Interval / Oktagon / polihedra cembung)"]
-        A_elem["Keadaan Abstrak a#"] -->|"Transisi Abstrak F#"| FA["Keadaan Abstrak Berikutnya F#(a#)"]
-        LFP_A["Post-fixpoint abstrak yang sound a# (dapat dihitung dengan Widening ∇)"]
+        A_elem["Keadaan Abstrak a#"] -->|"Transisi Abstrak satu langkah Post#"| FA["Keadaan Abstrak Berikutnya Post#(a#)"]
+        LFP_A["Post-fixpoint abstrak yang sound a# dengan S₀ ⊆ γ(a#) (dapat dihitung dengan Widening ∇)"]
     end
     S -->|"Abstraksi α(S)"| A_elem
-    FA -->|"Konkretisasi γ(F#(a#)) ⊇ F(S)"| FS
+    FA -->|"Konkretisasi γ(Post#(a#)) ⊇ Post(γ(a#))"| FS
     LFP_A -->|"Over-approximation sound: R_exact ⊆ γ(a#)"| LFP_C
 ```
 
