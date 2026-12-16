@@ -1,0 +1,447 @@
+{
+  "version": 1,
+  "article": "SQLite Internal Architecture",
+  "reviewedAt": "2026-12-17",
+  "source": "post/sqlite-internal-architecture/index.md",
+  "sourceHash": "d398f59ea612cde091afcd2cf37e5bd59045cc967213d27ee08b99664e964c38",
+  "scope": "Complete-edition AI proofreading of the Japanese source and all twelve available translations (Arabic, German, English, Spanish, French, Hindi, Indonesian, Korean, Portuguese, Russian, Simplified Chinese and Traditional Chinese). Compared meaning, terminology, numeric settings, SQL examples, Mermaid diagram structure and references. Checked SQLite behavior against the five official SQLite references listed in every edition. Built the article in all 13 locales and checked HTTP 200, two rendered diagrams, zero math/diagram errors, duplicate IDs or page errors; verified the five official reference links in all 12 rendered translations. A Thai translation is absent and was not reviewed.",
+  "findings": [
+    "Corrected the source and localized descriptions of table and index B-tree pages, the limits of disk-read claims, page types, rollback-journal reader behavior, WAL sidecar naming and concurrency constraints, checkpoint behavior, deferred lock acquisition, busy-timeout limits, NORMAL durability, cache_size units/defaults, and mmap limitations.",
+    "Corrected residual Indonesian and Korean claims about lock escalation and WAL write performance; corrected Korean B-tree read-count claims and Indonesian terminology for RESERVED locks.",
+    "Added the same five official SQLite documentation references to the Japanese source and all twelve available translations."
+  ],
+  "reviews": {
+    "post/sqlite-internal-architecture/index.ar.md": {
+      "source": "post/sqlite-internal-architecture/index.md",
+      "sourceHash": "d398f59ea612cde091afcd2cf37e5bd59045cc967213d27ee08b99664e964c38",
+      "translationHash": "aabcbf961cf6a82a92ad5f6451e430a34715a06575da58fe202cf5b554a4d53d",
+      "reviewedAt": "2026-12-17",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the complete Arabic edition with the Japanese source, including all sections, examples, code, diagrams and references. Checked the SQLite-specific topics listed in the article scope and verified rendered output and external reference links.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared every section, example and caveat in this complete edition with the Japanese source, including single-file wording, B-tree pages, rollback journal, WAL, locking, PRAGMA advice and conclusion."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "SQLite page types and B-tree table/index page semantics; rollback-journal lock states and DEFERRED lock acquisition; WAL concurrency, sidecar naming and checkpointing; SQLITE_BUSY/busy_timeout; synchronous durability; cache_size and mmap_size settings. in the Arabic edition."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical formulas occur. Numeric examples and settings (4 KiB pages, 1,000-page checkpoint threshold, 5,000 ms timeout, -65536 KiB cache limit and 268435456-byte mmap request) were compared with the source."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all five SQL/PRAGMA examples and both Mermaid diagrams; verified matching PRAGMA values and structure. The localized page was rendered with two diagrams and no browser errors."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared the five SQLite documentation references with the source and confirmed all five links appear in the rendered edition."
+        }
+      },
+      "limitations": [
+        "Review performed by Codex (AI); no native-language editor has confirmed idiom or terminology.",
+        "This record covers only this edition and the exact source and translation hashes listed.",
+        "Translation fidelity and identified SQLite implementation claims were checked against official documentation; unrelated claims in the article were not independently fact-checked."
+      ]
+    },
+    "post/sqlite-internal-architecture/index.de.md": {
+      "source": "post/sqlite-internal-architecture/index.md",
+      "sourceHash": "d398f59ea612cde091afcd2cf37e5bd59045cc967213d27ee08b99664e964c38",
+      "translationHash": "6f2b84880740f5e0c0ae8a59fab2f332066b62fc6a652fbae1a1166221eb777d",
+      "reviewedAt": "2026-12-17",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the complete German edition with the Japanese source, including all sections, examples, code, diagrams and references. Checked the SQLite-specific topics listed in the article scope and verified rendered output and external reference links.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared every section, example and caveat in this complete edition with the Japanese source, including single-file wording, B-tree pages, rollback journal, WAL, locking, PRAGMA advice and conclusion."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "SQLite page types and B-tree table/index page semantics; rollback-journal lock states and DEFERRED lock acquisition; WAL concurrency, sidecar naming and checkpointing; SQLITE_BUSY/busy_timeout; synchronous durability; cache_size and mmap_size settings. in the German edition."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical formulas occur. Numeric examples and settings (4 KiB pages, 1,000-page checkpoint threshold, 5,000 ms timeout, -65536 KiB cache limit and 268435456-byte mmap request) were compared with the source."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all five SQL/PRAGMA examples and both Mermaid diagrams; verified matching PRAGMA values and structure. The localized page was rendered with two diagrams and no browser errors."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared the five SQLite documentation references with the source and confirmed all five links appear in the rendered edition."
+        }
+      },
+      "limitations": [
+        "Review performed by Codex (AI); no native-language editor has confirmed idiom or terminology.",
+        "This record covers only this edition and the exact source and translation hashes listed.",
+        "Translation fidelity and identified SQLite implementation claims were checked against official documentation; unrelated claims in the article were not independently fact-checked."
+      ]
+    },
+    "post/sqlite-internal-architecture/index.en.md": {
+      "source": "post/sqlite-internal-architecture/index.md",
+      "sourceHash": "d398f59ea612cde091afcd2cf37e5bd59045cc967213d27ee08b99664e964c38",
+      "translationHash": "673c43caa421d995075bb3f7f69987a5c1a2f09f39723be34fd6f5e627ddfb5c",
+      "reviewedAt": "2026-12-17",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the complete English edition with the Japanese source, including all sections, examples, code, diagrams and references. Checked the SQLite-specific topics listed in the article scope and verified rendered output and external reference links.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared every section, example and caveat in this complete edition with the Japanese source, including single-file wording, B-tree pages, rollback journal, WAL, locking, PRAGMA advice and conclusion."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "SQLite page types and B-tree table/index page semantics; rollback-journal lock states and DEFERRED lock acquisition; WAL concurrency, sidecar naming and checkpointing; SQLITE_BUSY/busy_timeout; synchronous durability; cache_size and mmap_size settings. in the English edition."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical formulas occur. Numeric examples and settings (4 KiB pages, 1,000-page checkpoint threshold, 5,000 ms timeout, -65536 KiB cache limit and 268435456-byte mmap request) were compared with the source."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all five SQL/PRAGMA examples and both Mermaid diagrams; verified matching PRAGMA values and structure. The localized page was rendered with two diagrams and no browser errors."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared the five SQLite documentation references with the source and confirmed all five links appear in the rendered edition."
+        }
+      },
+      "limitations": [
+        "Review performed by Codex (AI); no native-language editor has confirmed idiom or terminology.",
+        "This record covers only this edition and the exact source and translation hashes listed.",
+        "Translation fidelity and identified SQLite implementation claims were checked against official documentation; unrelated claims in the article were not independently fact-checked."
+      ]
+    },
+    "post/sqlite-internal-architecture/index.es.md": {
+      "source": "post/sqlite-internal-architecture/index.md",
+      "sourceHash": "d398f59ea612cde091afcd2cf37e5bd59045cc967213d27ee08b99664e964c38",
+      "translationHash": "d9dd481372637f9d6891c79e65fe6c8ea2e2a7553c26933645a0fd227564b196",
+      "reviewedAt": "2026-12-17",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the complete Spanish edition with the Japanese source, including all sections, examples, code, diagrams and references. Checked the SQLite-specific topics listed in the article scope and verified rendered output and external reference links.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared every section, example and caveat in this complete edition with the Japanese source, including single-file wording, B-tree pages, rollback journal, WAL, locking, PRAGMA advice and conclusion."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "SQLite page types and B-tree table/index page semantics; rollback-journal lock states and DEFERRED lock acquisition; WAL concurrency, sidecar naming and checkpointing; SQLITE_BUSY/busy_timeout; synchronous durability; cache_size and mmap_size settings. in the Spanish edition."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical formulas occur. Numeric examples and settings (4 KiB pages, 1,000-page checkpoint threshold, 5,000 ms timeout, -65536 KiB cache limit and 268435456-byte mmap request) were compared with the source."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all five SQL/PRAGMA examples and both Mermaid diagrams; verified matching PRAGMA values and structure. The localized page was rendered with two diagrams and no browser errors."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared the five SQLite documentation references with the source and confirmed all five links appear in the rendered edition."
+        }
+      },
+      "limitations": [
+        "Review performed by Codex (AI); no native-language editor has confirmed idiom or terminology.",
+        "This record covers only this edition and the exact source and translation hashes listed.",
+        "Translation fidelity and identified SQLite implementation claims were checked against official documentation; unrelated claims in the article were not independently fact-checked."
+      ]
+    },
+    "post/sqlite-internal-architecture/index.fr.md": {
+      "source": "post/sqlite-internal-architecture/index.md",
+      "sourceHash": "d398f59ea612cde091afcd2cf37e5bd59045cc967213d27ee08b99664e964c38",
+      "translationHash": "7fa8e3573f0642936ea37c0918130c1a504f033f0524ca48ccba79700427a699",
+      "reviewedAt": "2026-12-17",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the complete French edition with the Japanese source, including all sections, examples, code, diagrams and references. Checked the SQLite-specific topics listed in the article scope and verified rendered output and external reference links.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared every section, example and caveat in this complete edition with the Japanese source, including single-file wording, B-tree pages, rollback journal, WAL, locking, PRAGMA advice and conclusion."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "SQLite page types and B-tree table/index page semantics; rollback-journal lock states and DEFERRED lock acquisition; WAL concurrency, sidecar naming and checkpointing; SQLITE_BUSY/busy_timeout; synchronous durability; cache_size and mmap_size settings. in the French edition."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical formulas occur. Numeric examples and settings (4 KiB pages, 1,000-page checkpoint threshold, 5,000 ms timeout, -65536 KiB cache limit and 268435456-byte mmap request) were compared with the source."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all five SQL/PRAGMA examples and both Mermaid diagrams; verified matching PRAGMA values and structure. The localized page was rendered with two diagrams and no browser errors."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared the five SQLite documentation references with the source and confirmed all five links appear in the rendered edition."
+        }
+      },
+      "limitations": [
+        "Review performed by Codex (AI); no native-language editor has confirmed idiom or terminology.",
+        "This record covers only this edition and the exact source and translation hashes listed.",
+        "Translation fidelity and identified SQLite implementation claims were checked against official documentation; unrelated claims in the article were not independently fact-checked."
+      ]
+    },
+    "post/sqlite-internal-architecture/index.hi.md": {
+      "source": "post/sqlite-internal-architecture/index.md",
+      "sourceHash": "d398f59ea612cde091afcd2cf37e5bd59045cc967213d27ee08b99664e964c38",
+      "translationHash": "841143681c7dd8e5f5f7524ffb6cf9f71dc08f55dbde91b3ccc2aef333aac6f5",
+      "reviewedAt": "2026-12-17",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the complete Hindi edition with the Japanese source, including all sections, examples, code, diagrams and references. Checked the SQLite-specific topics listed in the article scope and verified rendered output and external reference links.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared every section, example and caveat in this complete edition with the Japanese source, including single-file wording, B-tree pages, rollback journal, WAL, locking, PRAGMA advice and conclusion."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "SQLite page types and B-tree table/index page semantics; rollback-journal lock states and DEFERRED lock acquisition; WAL concurrency, sidecar naming and checkpointing; SQLITE_BUSY/busy_timeout; synchronous durability; cache_size and mmap_size settings. in the Hindi edition."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical formulas occur. Numeric examples and settings (4 KiB pages, 1,000-page checkpoint threshold, 5,000 ms timeout, -65536 KiB cache limit and 268435456-byte mmap request) were compared with the source."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all five SQL/PRAGMA examples and both Mermaid diagrams; verified matching PRAGMA values and structure. The localized page was rendered with two diagrams and no browser errors."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared the five SQLite documentation references with the source and confirmed all five links appear in the rendered edition."
+        }
+      },
+      "limitations": [
+        "Review performed by Codex (AI); no native-language editor has confirmed idiom or terminology.",
+        "This record covers only this edition and the exact source and translation hashes listed.",
+        "Translation fidelity and identified SQLite implementation claims were checked against official documentation; unrelated claims in the article were not independently fact-checked."
+      ]
+    },
+    "post/sqlite-internal-architecture/index.id.md": {
+      "source": "post/sqlite-internal-architecture/index.md",
+      "sourceHash": "d398f59ea612cde091afcd2cf37e5bd59045cc967213d27ee08b99664e964c38",
+      "translationHash": "bb803bdbc457d9dcd0014bf196763f2602b560ea66db07d4faa335206293a7cb",
+      "reviewedAt": "2026-12-17",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the complete Indonesian edition with the Japanese source, including all sections, examples, code, diagrams and references. Checked the SQLite-specific topics listed in the article scope and verified rendered output and external reference links.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared every section, example and caveat in this complete edition with the Japanese source, including single-file wording, B-tree pages, rollback journal, WAL, locking, PRAGMA advice and conclusion."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "SQLite page types and B-tree table/index page semantics; rollback-journal lock states and DEFERRED lock acquisition; WAL concurrency, sidecar naming and checkpointing; SQLITE_BUSY/busy_timeout; synchronous durability; cache_size and mmap_size settings. in the Indonesian edition."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical formulas occur. Numeric examples and settings (4 KiB pages, 1,000-page checkpoint threshold, 5,000 ms timeout, -65536 KiB cache limit and 268435456-byte mmap request) were compared with the source."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all five SQL/PRAGMA examples and both Mermaid diagrams; verified matching PRAGMA values and structure. The localized page was rendered with two diagrams and no browser errors."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared the five SQLite documentation references with the source and confirmed all five links appear in the rendered edition."
+        }
+      },
+      "limitations": [
+        "Review performed by Codex (AI); no native-language editor has confirmed idiom or terminology.",
+        "This record covers only this edition and the exact source and translation hashes listed.",
+        "Translation fidelity and identified SQLite implementation claims were checked against official documentation; unrelated claims in the article were not independently fact-checked."
+      ]
+    },
+    "post/sqlite-internal-architecture/index.ko.md": {
+      "source": "post/sqlite-internal-architecture/index.md",
+      "sourceHash": "d398f59ea612cde091afcd2cf37e5bd59045cc967213d27ee08b99664e964c38",
+      "translationHash": "24e5acbbd2708e29c5b634c6e5b9f5624eefba66c3c1582a7b75cfc6043d7a49",
+      "reviewedAt": "2026-12-17",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the complete Korean edition with the Japanese source, including all sections, examples, code, diagrams and references. Checked the SQLite-specific topics listed in the article scope and verified rendered output and external reference links.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared every section, example and caveat in this complete edition with the Japanese source, including single-file wording, B-tree pages, rollback journal, WAL, locking, PRAGMA advice and conclusion."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "SQLite page types and B-tree table/index page semantics; rollback-journal lock states and DEFERRED lock acquisition; WAL concurrency, sidecar naming and checkpointing; SQLITE_BUSY/busy_timeout; synchronous durability; cache_size and mmap_size settings. in the Korean edition."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical formulas occur. Numeric examples and settings (4 KiB pages, 1,000-page checkpoint threshold, 5,000 ms timeout, -65536 KiB cache limit and 268435456-byte mmap request) were compared with the source."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all five SQL/PRAGMA examples and both Mermaid diagrams; verified matching PRAGMA values and structure. The localized page was rendered with two diagrams and no browser errors."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared the five SQLite documentation references with the source and confirmed all five links appear in the rendered edition."
+        }
+      },
+      "limitations": [
+        "Review performed by Codex (AI); no native-language editor has confirmed idiom or terminology.",
+        "This record covers only this edition and the exact source and translation hashes listed.",
+        "Translation fidelity and identified SQLite implementation claims were checked against official documentation; unrelated claims in the article were not independently fact-checked."
+      ]
+    },
+    "post/sqlite-internal-architecture/index.pt.md": {
+      "source": "post/sqlite-internal-architecture/index.md",
+      "sourceHash": "d398f59ea612cde091afcd2cf37e5bd59045cc967213d27ee08b99664e964c38",
+      "translationHash": "fcb9377c421272f3e890f70baaf0906c5a6e944e844af0541e2b475bf4ada951",
+      "reviewedAt": "2026-12-17",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the complete Portuguese edition with the Japanese source, including all sections, examples, code, diagrams and references. Checked the SQLite-specific topics listed in the article scope and verified rendered output and external reference links.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared every section, example and caveat in this complete edition with the Japanese source, including single-file wording, B-tree pages, rollback journal, WAL, locking, PRAGMA advice and conclusion."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "SQLite page types and B-tree table/index page semantics; rollback-journal lock states and DEFERRED lock acquisition; WAL concurrency, sidecar naming and checkpointing; SQLITE_BUSY/busy_timeout; synchronous durability; cache_size and mmap_size settings. in the Portuguese edition."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical formulas occur. Numeric examples and settings (4 KiB pages, 1,000-page checkpoint threshold, 5,000 ms timeout, -65536 KiB cache limit and 268435456-byte mmap request) were compared with the source."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all five SQL/PRAGMA examples and both Mermaid diagrams; verified matching PRAGMA values and structure. The localized page was rendered with two diagrams and no browser errors."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared the five SQLite documentation references with the source and confirmed all five links appear in the rendered edition."
+        }
+      },
+      "limitations": [
+        "Review performed by Codex (AI); no native-language editor has confirmed idiom or terminology.",
+        "This record covers only this edition and the exact source and translation hashes listed.",
+        "Translation fidelity and identified SQLite implementation claims were checked against official documentation; unrelated claims in the article were not independently fact-checked."
+      ]
+    },
+    "post/sqlite-internal-architecture/index.ru.md": {
+      "source": "post/sqlite-internal-architecture/index.md",
+      "sourceHash": "d398f59ea612cde091afcd2cf37e5bd59045cc967213d27ee08b99664e964c38",
+      "translationHash": "ab790b60e34b71e3afe1ff87f05dde65d45f768962308f58ea7f15d029324e0a",
+      "reviewedAt": "2026-12-17",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the complete Russian edition with the Japanese source, including all sections, examples, code, diagrams and references. Checked the SQLite-specific topics listed in the article scope and verified rendered output and external reference links.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared every section, example and caveat in this complete edition with the Japanese source, including single-file wording, B-tree pages, rollback journal, WAL, locking, PRAGMA advice and conclusion."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "SQLite page types and B-tree table/index page semantics; rollback-journal lock states and DEFERRED lock acquisition; WAL concurrency, sidecar naming and checkpointing; SQLITE_BUSY/busy_timeout; synchronous durability; cache_size and mmap_size settings. in the Russian edition."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical formulas occur. Numeric examples and settings (4 KiB pages, 1,000-page checkpoint threshold, 5,000 ms timeout, -65536 KiB cache limit and 268435456-byte mmap request) were compared with the source."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all five SQL/PRAGMA examples and both Mermaid diagrams; verified matching PRAGMA values and structure. The localized page was rendered with two diagrams and no browser errors."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared the five SQLite documentation references with the source and confirmed all five links appear in the rendered edition."
+        }
+      },
+      "limitations": [
+        "Review performed by Codex (AI); no native-language editor has confirmed idiom or terminology.",
+        "This record covers only this edition and the exact source and translation hashes listed.",
+        "Translation fidelity and identified SQLite implementation claims were checked against official documentation; unrelated claims in the article were not independently fact-checked."
+      ]
+    },
+    "post/sqlite-internal-architecture/index.zh-cn.md": {
+      "source": "post/sqlite-internal-architecture/index.md",
+      "sourceHash": "d398f59ea612cde091afcd2cf37e5bd59045cc967213d27ee08b99664e964c38",
+      "translationHash": "ca424799f8e85110a1be81c562952a2df51293c6aa724939cec64f2d0fa80862",
+      "reviewedAt": "2026-12-17",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the complete Simplified Chinese edition with the Japanese source, including all sections, examples, code, diagrams and references. Checked the SQLite-specific topics listed in the article scope and verified rendered output and external reference links.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared every section, example and caveat in this complete edition with the Japanese source, including single-file wording, B-tree pages, rollback journal, WAL, locking, PRAGMA advice and conclusion."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "SQLite page types and B-tree table/index page semantics; rollback-journal lock states and DEFERRED lock acquisition; WAL concurrency, sidecar naming and checkpointing; SQLITE_BUSY/busy_timeout; synchronous durability; cache_size and mmap_size settings. in the Simplified Chinese edition."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical formulas occur. Numeric examples and settings (4 KiB pages, 1,000-page checkpoint threshold, 5,000 ms timeout, -65536 KiB cache limit and 268435456-byte mmap request) were compared with the source."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all five SQL/PRAGMA examples and both Mermaid diagrams; verified matching PRAGMA values and structure. The localized page was rendered with two diagrams and no browser errors."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared the five SQLite documentation references with the source and confirmed all five links appear in the rendered edition."
+        }
+      },
+      "limitations": [
+        "Review performed by Codex (AI); no native-language editor has confirmed idiom or terminology.",
+        "This record covers only this edition and the exact source and translation hashes listed.",
+        "Translation fidelity and identified SQLite implementation claims were checked against official documentation; unrelated claims in the article were not independently fact-checked."
+      ]
+    },
+    "post/sqlite-internal-architecture/index.zh-tw.md": {
+      "source": "post/sqlite-internal-architecture/index.md",
+      "sourceHash": "d398f59ea612cde091afcd2cf37e5bd59045cc967213d27ee08b99664e964c38",
+      "translationHash": "c60179a58ad74d260c9eaa1cab0e449519093b67d3d3f3c9ad06f11f35a1625b",
+      "reviewedAt": "2026-12-17",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the complete Traditional Chinese edition with the Japanese source, including all sections, examples, code, diagrams and references. Checked the SQLite-specific topics listed in the article scope and verified rendered output and external reference links.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared every section, example and caveat in this complete edition with the Japanese source, including single-file wording, B-tree pages, rollback journal, WAL, locking, PRAGMA advice and conclusion."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "SQLite page types and B-tree table/index page semantics; rollback-journal lock states and DEFERRED lock acquisition; WAL concurrency, sidecar naming and checkpointing; SQLITE_BUSY/busy_timeout; synchronous durability; cache_size and mmap_size settings. in the Traditional Chinese edition."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical formulas occur. Numeric examples and settings (4 KiB pages, 1,000-page checkpoint threshold, 5,000 ms timeout, -65536 KiB cache limit and 268435456-byte mmap request) were compared with the source."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all five SQL/PRAGMA examples and both Mermaid diagrams; verified matching PRAGMA values and structure. The localized page was rendered with two diagrams and no browser errors."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared the five SQLite documentation references with the source and confirmed all five links appear in the rendered edition."
+        }
+      },
+      "limitations": [
+        "Review performed by Codex (AI); no native-language editor has confirmed idiom or terminology.",
+        "This record covers only this edition and the exact source and translation hashes listed.",
+        "Translation fidelity and identified SQLite implementation claims were checked against official documentation; unrelated claims in the article were not independently fact-checked."
+      ]
+    }
+  }
+}

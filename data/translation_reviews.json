@@ -31429,6 +31429,126 @@
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/edition-en-review-2026-12-17.json",
       "evidenceHash": "ef8147f41ab70a8ab9fcaff880edddab10134310e36c288c2f6a11d0511152df"
+    },
+    "post/sqlite-internal-architecture/index.ar.md": {
+      "source": "post/sqlite-internal-architecture/index.md",
+      "reviewedAt": "2026-12-17",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "d398f59ea612cde091afcd2cf37e5bd59045cc967213d27ee08b99664e964c38",
+      "translationHash": "aabcbf961cf6a82a92ad5f6451e430a34715a06575da58fe202cf5b554a4d53d",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/sqlite-internal-architecture.json",
+      "evidenceHash": "5ab22cff14792ef38ddc5efde9c64702fc2599643ffe753db22d6e2b1324a850"
+    },
+    "post/sqlite-internal-architecture/index.de.md": {
+      "source": "post/sqlite-internal-architecture/index.md",
+      "reviewedAt": "2026-12-17",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "d398f59ea612cde091afcd2cf37e5bd59045cc967213d27ee08b99664e964c38",
+      "translationHash": "6f2b84880740f5e0c0ae8a59fab2f332066b62fc6a652fbae1a1166221eb777d",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/sqlite-internal-architecture.json",
+      "evidenceHash": "2621a5deda2ac9b96725e6913aabdee4dc0c05f1db14e3b2e791689e43de7bae"
+    },
+    "post/sqlite-internal-architecture/index.en.md": {
+      "source": "post/sqlite-internal-architecture/index.md",
+      "reviewedAt": "2026-12-17",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "d398f59ea612cde091afcd2cf37e5bd59045cc967213d27ee08b99664e964c38",
+      "translationHash": "673c43caa421d995075bb3f7f69987a5c1a2f09f39723be34fd6f5e627ddfb5c",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/sqlite-internal-architecture.json",
+      "evidenceHash": "01c77397acf317231b2c341a697a49ad421dc609b3e90bbb5377f5a513144c3c"
+    },
+    "post/sqlite-internal-architecture/index.es.md": {
+      "source": "post/sqlite-internal-architecture/index.md",
+      "reviewedAt": "2026-12-17",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "d398f59ea612cde091afcd2cf37e5bd59045cc967213d27ee08b99664e964c38",
+      "translationHash": "d9dd481372637f9d6891c79e65fe6c8ea2e2a7553c26933645a0fd227564b196",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/sqlite-internal-architecture.json",
+      "evidenceHash": "ab803e254fdccadaedfc02c662b8daf97f2dc675629998fc95a1d6a83446968a"
+    },
+    "post/sqlite-internal-architecture/index.fr.md": {
+      "source": "post/sqlite-internal-architecture/index.md",
+      "reviewedAt": "2026-12-17",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "d398f59ea612cde091afcd2cf37e5bd59045cc967213d27ee08b99664e964c38",
+      "translationHash": "7fa8e3573f0642936ea37c0918130c1a504f033f0524ca48ccba79700427a699",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/sqlite-internal-architecture.json",
+      "evidenceHash": "fb5ba8bc6a9afec4cb73591908a01c8b94a132c5f1b9ce88b4401f738c8516bd"
+    },
+    "post/sqlite-internal-architecture/index.hi.md": {
+      "source": "post/sqlite-internal-architecture/index.md",
+      "reviewedAt": "2026-12-17",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "d398f59ea612cde091afcd2cf37e5bd59045cc967213d27ee08b99664e964c38",
+      "translationHash": "841143681c7dd8e5f5f7524ffb6cf9f71dc08f55dbde91b3ccc2aef333aac6f5",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/sqlite-internal-architecture.json",
+      "evidenceHash": "1e058a0b73dd1969b3f14661b0f2f13d9205956a8a80a8557a02fd0b1de7f682"
+    },
+    "post/sqlite-internal-architecture/index.id.md": {
+      "source": "post/sqlite-internal-architecture/index.md",
+      "reviewedAt": "2026-12-17",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "d398f59ea612cde091afcd2cf37e5bd59045cc967213d27ee08b99664e964c38",
+      "translationHash": "bb803bdbc457d9dcd0014bf196763f2602b560ea66db07d4faa335206293a7cb",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/sqlite-internal-architecture.json",
+      "evidenceHash": "3197417a3b23153dcb13cac3efb206308f36452ad649c4572cf83e6da91f6d76"
+    },
+    "post/sqlite-internal-architecture/index.ko.md": {
+      "source": "post/sqlite-internal-architecture/index.md",
+      "reviewedAt": "2026-12-17",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "d398f59ea612cde091afcd2cf37e5bd59045cc967213d27ee08b99664e964c38",
+      "translationHash": "24e5acbbd2708e29c5b634c6e5b9f5624eefba66c3c1582a7b75cfc6043d7a49",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/sqlite-internal-architecture.json",
+      "evidenceHash": "61448254e5bc50984b71632cbd30c23f3374f5efd53ec046180f80bdcc7aaf48"
+    },
+    "post/sqlite-internal-architecture/index.pt.md": {
+      "source": "post/sqlite-internal-architecture/index.md",
+      "reviewedAt": "2026-12-17",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "d398f59ea612cde091afcd2cf37e5bd59045cc967213d27ee08b99664e964c38",
+      "translationHash": "fcb9377c421272f3e890f70baaf0906c5a6e944e844af0541e2b475bf4ada951",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/sqlite-internal-architecture.json",
+      "evidenceHash": "55552eea26432a40de64da2476ff56c81a88627738f10b9d7ecb5e4f8e7fc271"
+    },
+    "post/sqlite-internal-architecture/index.ru.md": {
+      "source": "post/sqlite-internal-architecture/index.md",
+      "reviewedAt": "2026-12-17",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "d398f59ea612cde091afcd2cf37e5bd59045cc967213d27ee08b99664e964c38",
+      "translationHash": "ab790b60e34b71e3afe1ff87f05dde65d45f768962308f58ea7f15d029324e0a",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/sqlite-internal-architecture.json",
+      "evidenceHash": "b2d9d70e060af620b9237b47a44498e1ea14aaf5359cfffac0cc4c37ff982400"
+    },
+    "post/sqlite-internal-architecture/index.zh-cn.md": {
+      "source": "post/sqlite-internal-architecture/index.md",
+      "reviewedAt": "2026-12-17",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "d398f59ea612cde091afcd2cf37e5bd59045cc967213d27ee08b99664e964c38",
+      "translationHash": "ca424799f8e85110a1be81c562952a2df51293c6aa724939cec64f2d0fa80862",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/sqlite-internal-architecture.json",
+      "evidenceHash": "1877dbb02187ac0ae7cf000a0cde8db230878b674f2edc57091b461bebcec880"
+    },
+    "post/sqlite-internal-architecture/index.zh-tw.md": {
+      "source": "post/sqlite-internal-architecture/index.md",
+      "reviewedAt": "2026-12-17",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "d398f59ea612cde091afcd2cf37e5bd59045cc967213d27ee08b99664e964c38",
+      "translationHash": "c60179a58ad74d260c9eaa1cab0e449519093b67d3d3f3c9ad06f11f35a1625b",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/sqlite-internal-architecture.json",
+      "evidenceHash": "ee972abaf097de79dfd1cd0b08a4a500c9cebe89b3a8a1b5f8f50ddc7fb52bb7"
     }
   }
 }
