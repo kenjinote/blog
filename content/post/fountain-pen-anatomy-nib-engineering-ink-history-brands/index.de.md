@@ -56,33 +56,11 @@ Diese Abhandlung widmet sich einer erschoepfenden ingenieurwissenschaftlichen Se
 
 ## 2. Geschichte der Erfindung und die Genealogie technologischer Innovationen
 
-### 2.1 Lewis Edson Watermans Tragoedie und der "Drei-Spalten-Tintenleiter"
+### 2.1 Lewis Edson Waterman und sein Kapillar-Tintenleiterpatent von 1884
 
-Die Geburtsstunde des modernen Fuellfederhalters liegt in einem dramatischen geschaeftlichen Missgeschick begruendet.
-Im Jahr 1883 sass der New Yorker Versicherungsvermittler **Lewis Edson Waterman** einem vermoegenden Klienten gegenueber, um einen lukrativen Vertrag zu besiegeln. Um das Dokument zu unterzeichnen, reichte Waterman dem Klienten einen damals neuartigen Füllfederhalter. In diesem entscheidenden Moment versagte das Instrument: Ein riesiger Tintenfleck ergoss sich ueber die Urkunde. Waterman eilte in sein Buero zurueck, um ein Ersatzdokument aufzusetzen, doch in der Zwischenzeit hatte ein Konkurrent den Klienten ueberzeugt und den Vertrag abgeschlossen.
+Die Geschichte, Waterman habe seinen Füllhalter erfunden, nachdem bei einem Geschäftstermin Tinte ausgelaufen sei, ist weit verbreitet. Zeitgenössische Belege dafür sind jedoch nicht bekannt; die Episode sollte daher nicht als gesicherte Tatsache dargestellt werden. Auch das [biografische EBSCO-Profil](https://www.ebsco.com/research-starters/history/lewis-waterman) behandelt sie als fragwürdige Anekdote.
 
-Von dieser bitteren Niederlage erschuettert, schwor sich Waterman, einen Füllhalter zu konstruieren, der weder kleckste noch versiegte.
-
-```
-[Watermans physikalisches Dilemma und seine Loesung]
-
-  [Schwaechen historischer Reservoirfedern]
-  - Die Tinte floss allein unter unregulierter Schwerkraftwirkung herab.
-  - Mangels eines definierten Luftkanals entstand im Schaft ein Unterdruckvakuum,
-    das den Tintenfluss vollstaendig zum Stillstand brachte.
-  - Erwaermte die Hand des Schreibers die im Schaft eingeschlossene Luft,
-    dehnte sich diese explosiv aus und trieb die Tinte schlagartig als Klecks hervor.
-           |
-           v
-  [Watermans Durchbruch von 1884: "The Three-Fissure Feed"]
-  - Fraesung dreier paralleler, haarduenner Kapillarrillen in einen Ebonit-Tintenleiter.
-  - [Zweiphasen-Gegenstrom-Kapillardynamik]:
-    1. Die fluessige Tinte stroemt durch Kapillarkraft entlang der feinen Spalten spontan zur Federspitze vor.
-    2. Gleichzeitig steigen kompensierende Umgebungsluftblasen ueber getrennte Wege in das Reservoir auf.
-    --> Das weltweit erste selbstregulierende hydrodynamische Austauschgleichgewicht war geschaffen!
-```
-
-Mit seinem Patent von 1884 schuf Waterman das hydraulische Fundament saemtlicher moderner Fuellfederhalter. Als "Vater des Fuellfederhalters" begruendete er ein weltumspannendes Industrieimperium.
+Eine überprüfbare Primärquelle ist Watermans US-Patent Nr. 293,545 mit dem Titel „Fountain-Pen“. Das am 12. Februar 1884 erteilte Patent beschreibt und illustriert die Form des Tintenleiters und eine Konstruktion zur Regulierung des Tintenflusses. Siehe den [Patenttext](https://patents.google.com/patent/US293545A/en). Diese Verbesserung trug zur Entwicklung praktischer Füllhalter bei; die Funktionsweise aller heutigen Füllhalter lässt sich jedoch nicht auf eine einzige Erfindung zurückführen.
 
 ### 2.2 George Safford Parkers "Lucky Curve"
 
@@ -181,7 +159,7 @@ Die Unterseite und Flanken eines Tintenleiters tragen Dutzende quer verlaufender
 
 Bei Spitzenfuellhaltern gilt **Ebonit (vulkanisierter Hartgummi)** bis heute als das Mass aller Dinge. Ebonit bietet eine natuerlich ueberragende Oberflaechenbenetzbarkeit (extrem kleiner Kontaktwinkel $\theta$) im Vergleich zu technischen Kunststoffen, wodurch der Tinte-Meniskus niemals abreisst.
 
-### 3.3 Platinum Pens "Slip & Seal-Mechanismus": Thermodynamik absoluter Hermetik
+### 3.3 Platinum Pens Slip-&-Seal-Mechanismus
 
 Die Achillesferse klassischer Fuellfederhalter war stets das Austrocknen der Tinte im Kappeninneren bei laengerer Nichtbenutzung. Selbst Gewindekappen weisen feine mikroskopische Undichtigkeiten auf, durch die der waessrige Loesungsmittelanteil nach wenigen Wochen entweicht.
 
@@ -205,9 +183,9 @@ Dieses Problem loeste Platinum Pen 2011 mit dem weltweit patentierten **"Slip & 
   +-----------------------------------------------+
 ```
 
-Beim Aufschrauben der Kappe beruehrt eine freibewegliche Innenkappe aus Weichharz die Stirnseite des Griffstuecks. Weiteres Eindrehen komprimiert eine integrierte Schraubenfeder, die die Innenkappe mit stets gleichbleibender Axialkraft fest gegen das Griffstueck presst.
+Bei geschlossenem Füllhalter umschließt die Innenkappe das Griffstück und dichtet den Bereich um die Feder besser ab, wodurch das Austrocknen der Tinte gebremst wird. Platinum gibt für den #3776 Century an, dass die verschlossene Tinte auch nach etwa zwei Jahren noch verwendbar sein soll. Das ist eine Herstellerangabe; das Ergebnis hängt von Lagerung, Tinte und Zustand des Füllhalters ab.
 
-Dadurch wird gewaehrleistet, dass **selbst nach 24 Monaten Lagerung weniger als wenige Prozent der Feuchtigkeit verdunsten**. Der Halter schreibt beim ersten Strich sofort an. Dies ermoeglicht den gefahrlosen Einsatz wasserfester Dokumenten- und Nanopigmenttinten.
+Diese Angabe garantiert weder die Verträglichkeit mit jeder Tinte, einschließlich Pigmenttinte, noch Schutz vor dem Austrocknen unter allen Bedingungen. Beachten Sie vor der Tintenwahl die Bedienungsanleitung. [Angaben von Platinum](https://www.platinum-pen.co.jp/en/slipseal/1000/).
 
 ---
 
@@ -217,52 +195,11 @@ Die Feder ist das schlagende Herz des Fuellfederhalters. Goldlegierungen dominie
 
 ### 4.1 Metallurgie der Goldlegierungen (14K, 18K, 21K) und Elastizitaetsmodul
 
-Reines Gold (24K) ist zu weich und wuerde plastisch verbiegen. Man verwendet ternaere Legierungen: 14 Karat (58,5% Au), 18 Karat (75,0% Au) und 21 Karat (87,5% Au), legiert mit Silber (Ag) und Kupfer (Cu).
-
-```
-[Vergleich der mechanischen Werkstoffkennwerte von Schreibfedern]
-
-+-----------------+-------------+---------------------+--------------------+-------------------------------------------+
-| Werkstoff       | Goldanteil  | E-Modul (GPa)       | Streckgrenze (MPa) | Schreibgefuehl und Verformungsdynamik     |
-+-----------------+-------------+---------------------+--------------------+-------------------------------------------+
-| Edelstahl       |    0,0%     |      ca. 200        |     300 - 600      | Sehr steif; kaum Biegung; spitzes Feedback|
-+-----------------+-------------+---------------------+--------------------+-------------------------------------------+
-| 14-Karat-Gold   |    58,5%    |      ca. 110        |     450 - 650      | Goldener Schnitt aus Elastizitaet & Härte |
-+-----------------+-------------+---------------------+--------------------+-------------------------------------------+
-| 18-Karat-Gold   |    75,0%    |      ca. 95         |     350 - 500      | Geschmeidig-weicher Strich; Europa-Norm   |
-+-----------------+-------------+---------------------+--------------------+-------------------------------------------+
-| 21-Karat-Gold   |    87,5%    |      ca. 80         |     250 - 400      | Hoechste Nachgiebigkeit; atmet mit Druck  |
-+-----------------+-------------+---------------------+--------------------+-------------------------------------------+
-```
-
-1. **Absolute Saeure- und Korrosionsbestaendigkeit**:
-   - Klassische Eisengallustinten weisen eine starke Aciditaet auf (pH 1,5 bis 2,5). Unedle Metalle wie Kohlenstoffstahl werden binnen Wochen zersetzt.
-   - Gold besitzt ein aeusserst niedriges Oxidationspotenzial und ueberdauert Jahrhunderte in aggressiven Tinten voellig unversehrt.
-
-2. **Elastizitaetsmodul und Rueckfederungsvermoegen**:
-   - Waehrend Edelstahl einen E-Modul von etwa 200 GPa besitzt, liegt jener von Goldlegierungen bei nur 80 bis 110 GPa. Bei identischer Blechstaerke **flektiert eine Goldfeder rund doppelt so leicht wie eine Stahlfeder**.
-   - Durch Kaltwalzen und gezielte Ausscheidungshaertung (Altern/Tempern) werden Versetzungen im Metallgitter arretiert, wodurch eine hohe elastische Streckgrenze erzielt wird, die spontane Rueckfederung garantiert.
+Die Kennzeichnungen 14K, 18K und 21K geben den Goldanteil an, bestimmen aber nicht allein Steifigkeit oder Flexibilität einer Feder. Das elastische Verhalten und Schreibgefühl hängen auch von den übrigen Legierungselementen, Blechdicke, Geometrie, Wärmebehandlung und Konstruktion ab und unterscheiden sich je nach Hersteller und Modell. Deshalb lassen sich aus dem Karatwert keine allgemeinen Werte für Elastizitätsmodul oder Streckgrenze ableiten. Gold ist korrosionsbeständig, eine Goldfeder bleibt jedoch eine Legierung. Beachten Sie die Tinten- und Pflegehinweise des Herstellers.
 
 ### 4.2 Ultrahartes Edelmetall-Schreibkorn und meisterhafter Handschliff
 
-Wuerde die reine Goldspitze direkt ueber raue Papierfasern gefuehrt, stuende sie nach kuerzester Zeit kahl geschliffen da. Daher wird an die Spitze eine hochfeste Legierungskugel, das **"Schreibkorn" (Tipping Pellet)**, angeschweisst.
-
-```
-[Herstellungs- und Veredelungszyklus des Schreibkorns]
-
-1. Edelmetall-Pulvermetallurgie (Osmiridium / Ruthenium-Legierung):
-   - Zusammensetzung aus Osmium (Os), Iridium (Ir), Ruthenium (Ru) und Wolfram (W).
-   - Besitzt eine Mohs-Haerte von 6,5 bis 7,0, bietet extreme Abriebfestigkeit und chemische Inertheit.
-
-2. Hochfrequenz-Widerstandsschweissen:
-   - Ein mikroskopisches Pellet (0,5 bis 1,5 mm Durchmesser) wird ueber einen hochenergetischen Millisekunden-Lichtbogenimpuls aufgeschweisst.
-
-3. Trennschnitt mittels Diamant-Trennscheibe:
-   - Eine rotierende Diamanttrennscheibe mit einer Staerke von wenigen Mikrometern teilt das angeschweisste Korn samt Federblech laengs in zwei Haelften.
-
-4. Manueller Formschliff und Laeppen:
-   - Erfahrene Federmacher (Federdoktoren) schleifen das Korn an rotierenden Kupferscheiben unter Zuhilfenahme von Diamantpasten zu perfekten sphaerischen oder elliptischen Kuppen.
-```
+An der Federspitze sitzt ein hartes Schreibkorn, das den Verschleiß verringert. Die Zusammensetzung variiert nach Hersteller und Epoche; moderne Schreibkörner enthalten nicht zwangsläufig Iridium oder Osmiridium. „Iridiumspitze“ wird auch als historische oder gebräuchliche Bezeichnung verwendet. Befestigung und Schliff unterscheiden sich, und Details sind nicht immer öffentlich. Daher werden hier keine bestimmte Pulvermischung, Härte, Schweißdauer oder Abmessung als allgemeine Spezifikation angegeben.
 
 ### 4.3 Strichbreiten (EF bis BB) und Schleifphilosophien: Stub und Naginata-Togi
 
@@ -304,14 +241,7 @@ Dreht man den Fuellknopf gegen den Uhrzeigersinn, wandert der Kolben nach vorn u
 
 ### 5.2 Pilots Plunger-Vakuummechanismus (Custom 823)
 
-Der im Flaggschiff "Custom 823" eingebaute Plunger-Mechanismus repraesentiert ein Meisterwerk angewandter Vakuumphysik.
-
-1. Der Fuellknopf wird geloest und die Edelstahl-Zugstange vollstaendig nach hinten gezogen.
-2. Beim kraeftigen Herunterdruecken komprimiert die Dichtung die Luft vor sich, waehrend im Zylinder dahinter ein extremes Vakuum aufgebaut wird.
-3. Erreicht der Kolben den vorderen Totpunkt (wo sich der Innendurchmesser der Schaftwand minimal erweitert), entlaedt sich die Kompression schlagartig ueber einen Bypass.
-4. **Mit einem markanten hydraulischen Zischen stroemen ueber 2 Milliliter Tinte binnen eines Wimpernschlags durch den Atmosphaerendruck in den Schaft!**
-
-Wird der Endknopf vollstaendig zugedreht, verschliesst ein Gummidichtkegel an der Stangenspitze die Zuleitung zum Tintenleiter hermetisch. Dieser Sicherheitsverschluss schuetzt auf Langstreckenfluegen absolut zuverlaessig vor Druckabfallleckagen.
+Die Anleitung für den Pilot Custom 823 beschreibt, den Kolbenstab herauszuziehen und wieder hineinzudrücken, um Tinte aufzunehmen. Nach dem Befüllen und bei Nichtgebrauch soll die Blindkappe festgeschraubt werden. Pilot warnt, dass Druckänderungen zu Tintenverlust oder Herausspritzen führen können, und untersagt die Verwendung im Flugzeug. Pilots pigmentierte Tsuwairo-Tinte ist mit diesem Modell ebenfalls nicht kompatibel. Maßgeblich ist die aktuelle Anleitung; eine feste Füllmenge oder garantierte Auslaufsicherheit sollte nicht angenommen werden. [Pilot-Anleitung](https://www.pilot.co.jp/support/warranty/en/fountain/custom823.html).
 
 ---
 
@@ -406,25 +336,12 @@ Als Nebenprodukt entsteht freie Schwefelsaeure ($H_2SO_4$). Auf historischem Pap
 
 ---
 
-### 6.2 Wartungschemie des Fuellfederhalters und physikalische Papiertechnik
+### 6.2 Reinigung und regelmäßige Pflege
 
 Soll ein Fuellfederhalter Generationen ueberdauern, bedarf es werkstoffgerechter Pflege.
 
-```
-[Chemische Verstopfungsmechanismen und Spuelverfahren]
+[Chemische VerstopfungsmechanismBefolgen Sie die Pflegehinweise für den jeweiligen Füllhalter und die Tinte; üblicherweise wird mit sauberem oder lauwarmem Wasser gespült. Spülen Sie Tintenreste vor einem Farbwechsel oder längerer Lagerung aus und zerlegen Sie den Füllhalter nicht gewaltsam. Verwenden Sie bei Eisen-Gallus- oder Pigmenttinte kein Vitamin C, Ammoniak und keine selbst gemischten Säure- oder Laugenreiniger, sofern der Hersteller sie nicht ausdrücklich empfiehlt. Bei Rückständen nutzen Sie einen für das Modell freigegebenen Reiniger oder den Kundendienst.
 
-1. Eingetrocknete Farbstofftinte:
-   - Wasser verfluechtigt sich, Farbstoffkristalle blockieren die feinen Lamellen.
-   - Abhilfe: Einlegen der Federeinheit in handwarmes demineralisiertes Wasser ueber Nacht; Kristalle loesen sich vollstaendig.
-
-2. Verkrustete Eisengallustinte:
-   - Unloesliche Eisen(III)-gallat-Polymere lassen sich mit Wasser allein nicht aufloesen.
-   - Chemische Loesung: Spuelung mit einer milden Reduktionsmittelloesung (verduennte Ascorbinsaeure / Vitamin-C-Loesung). Ascorbinsaeure reduziert Fe3+ wieder zum loeslichen Fe2+ und spuelt Verkrustungen schonend aus.
-
-3. Verklumpte Pigmenttinte:
-   - Nanopartikel vernetzen sich mit Bindemitteln zu einem zaehen Film.
-   - Chemische Loesung: Spezielle alkalische Reiniger mit anionischen Tensiden und Spuren von Ammoniak loesen die kolloidale Vernetzung.
-```
 
 ### 6.3 Papierphysik und -technik: Tomoe River Papier und Foolscap
 
@@ -491,7 +408,6 @@ Im letzten Jahrhundert haben sich einige Haeuser durch kompromisslose Fertigungs
 
 3. **Platinum Pen -- Harmonie aus Praxistauglichkeit und Tradition**:
    - Gegruendet 1919. Das Modell "#3776 Century", benannt nach der Hoehe des Berges Fuji, entstand in Kooperation mit dem Schriftsteller Haruo Umeda fuer die japanische Schrift.
-   - Dank des "Slip & Seal-Mechanismus" schreibt der Füllhalter auch nach zwei Jahren Liegezeit spontan an. Beruehmt sind zudem Platinums extrem feine UEF-Federn ("Ultra Extra Fine") und Gehaeuse aus Yakusugi-Zeder.
 
 ---
 

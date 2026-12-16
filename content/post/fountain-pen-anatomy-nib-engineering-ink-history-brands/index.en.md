@@ -56,33 +56,11 @@ This treatise provides a systematic and exhaustive engineering analysis of the f
 
 ## 2. History of Invention and the Lineage of Technological Innovations
 
-### 2.1 Lewis Edson Waterman's Tragedy and the "Three-Fissure Feed"
+### 2.1 Lewis Edson Waterman and the 1884 capillary-feed patent
 
-The dawn of modern fountain pen technology emerged from a catastrophic commercial transaction.
-In 1883, **Lewis Edson Waterman**, an ambitious insurance broker in New York City, was seated across from a high-profile client ready to sign a lucrative policy. To formalize the contract, Waterman handed the client a state-of-the-art reservoir pen of the period. At that critical moment, the pen malfunctioned, spewing a puddle of ink across the legal document. Waterman dashed back to his office to draft a replacement contract, but during his absence, a competing agent swooped in and secured the client's signature.
+The story that Waterman was prompted to invent his pen after ink ruined a business contract is widely repeated. No contemporary evidence confirming the incident has been identified, so it should not be presented as established fact. The [EBSCO biography](https://www.ebsco.com/research-starters/history/lewis-waterman) also treats it as a disputed anecdote.
 
-Devastated by this bitter defeat, Waterman vowed to engineer a pen that would neither leak nor starve.
-
-```
-[The Physical Dilemma Waterman Confronted and His Solution]
-
-  [Flaws of Primitive Reservoir Pens]
-  - Ink flowed down entirely under the influence of unmitigated gravity.
-  - With no dedicated pathway for air to enter the reservoir, a negative pressure
-    vacuum developed inside, halting ink flow entirely.
-  - When the writer's hand warmth heated the air trapped in the barrel, thermal
-    expansion violently forced ink out of the tip, causing destructive blots.
-           |
-           v
-  [Waterman's 1884 Patent Breakthrough: "The Three-Fissure Feed"]
-  - Machined three parallel, hair-thin capillary grooves along an ebonite feed.
-  - [Two-Phase Countercurrent Capillary Dynamics]:
-    1. Liquid ink flows spontaneously toward the nib tip along narrow capillary channels driven by surface tension.
-    2. Simultaneously, compensating ambient air bubbles ascend into the reservoir via adjacent pathways.
-    --> The world's first self-regulating Air-Liquid Exchange was born!
-```
-
-Patented in 1884, Waterman's capillary feed established the fundamental hydraulic foundation upon which all modern fountain pens operate. Waterman was crowned the "Father of the Fountain Pen," building an industrial empire that defined an era.
+One verifiable primary source is Waterman’s U.S. Patent No. 293,545, titled “Fountain-Pen.” Issued on February 12, 1884, it describes and illustrates a feed design intended to regulate ink delivery. See the [patent text](https://patents.google.com/patent/US293545A/en). This was one contribution to the development of practical fountain pens; modern fountain-pen mechanisms did not all descend from a single invention.
 
 ### 2.2 George Safford Parker's "Lucky Curve"
 
@@ -181,7 +159,7 @@ The underside and flanks of a feed are cut into dozens of thin, transverse lamel
 
 In supreme pens, natural **ebonite (hard vulcanized rubber)** remains the connoisseur's benchmark. Ebonite offers superior surface wettability (a very low liquid contact angle $\theta$) compared to modern synthetic polymers, establishing an uninterrupted meniscus that never starves.
 
-### 3.3 Platinum Pen's "Slip & Seal Mechanism": Thermodynamics of Complete Hermetic Sealing
+### 3.3 Platinum Pen’s Slip & Seal mechanism
 
 The historical vulnerability of fountain pens has been solvent evaporation during prolonged storage, causing dried ink deposits to clog the capillary slit. Even screw-on caps exhibit microscopic air exchange through cap threads, rendering standard pens dry within two to three months.
 
@@ -197,7 +175,7 @@ Platinum Pen solved this dilemma in 2011 on its flagship "#3776 Century" by pate
   |   +-----------------------------------------+ |
   |   | Soft Resin Inner Cap                    | |
   |   | +-------------------------------------+ | |
-  |   | | [Hermetically Sealed Chamber]       | | |
+  |   | | [Sealed Chamber]       | | |
   |   | |  Section rim mates against internal | | |
   |   | |  inner seal via spring load!        | | |
   |   +--+----v-----------------------------v---+ |
@@ -205,9 +183,9 @@ Platinum Pen solved this dilemma in 2011 on its flagship "#3776 Century" by pate
   +-----------------------------------------------+
 ```
 
-When capping the pen, the spring-loaded floating inner cap engages the front rim of the section. Further rotation compresses the spring, applying a constant, uniform axial force that creates a hermetic seal independent of capping torque.
+When the cap is closed, an inner cap surrounds the grip section and improves the seal around the nib, helping slow ink drying. Platinum says the #3776 Century is designed to keep ink usable after about two years when capped. This is a manufacturer’s stated performance target; results depend on storage, ink, and the condition of the pen.
 
-This design guarantees that **over 24 months of storage, ink evaporation is restricted to less than a few percent**, enabling the pen to write instantaneously upon uncapping. This technological leap allows the reliable use of permanent pigment and nano-carbon inks without the dread of irreversible clogging.
+This claim does not establish compatibility with every ink, including pigment inks, or guarantee that ink will never dry under all conditions. Check the pen’s instructions before choosing an ink. [Platinum’s description](https://www.platinum-pen.co.jp/en/slipseal/1000/).
 
 ---
 
@@ -217,52 +195,15 @@ The nib is the beating heart of the fountain pen. Gold alloys have reigned supre
 
 ### 4.1 Metallurgy of Gold Alloys (14K, 18K, 21K) and Young's Modulus Dynamics
 
-Pure gold (24K) is too ductile to endure cyclic stress. Nib makers formulate ternary alloys: 14K (58.5% Au), 18K (75.0% Au), and 21K (87.5% Au), balanced with silver (Ag) and copper (Cu).
+The 14K, 18K, and 21K marks describe gold content; they do not determine nib stiffness or flexibility by themselves. Elastic behavior and writing feel also depend on the other alloying elements, sheet thickness, geometry, heat treatment, and design. These vary by maker and model, so this article does not infer universal Young’s-modulus or yield-strength values from karat alone.
 
-```
-[Comparative Physical and Mechanical Properties of Nib Metals]
-
-+-----------------+-------------+---------------------+--------------------+-------------------------------------------+
-| Material        | Gold Purity | Young's Mod. (GPa)  | Yield Str. (MPa)   | Tactical Feel and Writing Dynamics        |
-+-----------------+-------------+---------------------+--------------------+-------------------------------------------+
-| Stainless Steel |    0.0%     |      approx. 200    |     300 - 600      | Extremely rigid; minimal flex; stiff feel |
-+-----------------+-------------+---------------------+--------------------+-------------------------------------------+
-| 14K Gold        |    58.5%    |      approx. 110    |     450 - 650      | Golden ratio of resilience and stiffness  |
-+-----------------+-------------+---------------------+--------------------+-------------------------------------------+
-| 18K Gold        |    75.0%    |      approx. 95     |     350 - 500      | Supple, velvet touch; European standard   |
-+-----------------+-------------+---------------------+--------------------+-------------------------------------------+
-| 21K Gold        |    87.5%    |      approx. 80     |     250 - 400      | Supreme elasticity; responds to breath    |
-+-----------------+-------------+---------------------+--------------------+-------------------------------------------+
-```
-
-1. **Absolute Corrosion Immunity**:
-   - Traditional iron gall inks exhibit aggressive acidity (pH 1.5 to 2.5). Base metals such as mild steel or brass dissolve within weeks under acid attack.
-   - Gold possesses an exceptionally low oxidation potential, remaining completely unaffected across centuries of immersion in acidic chemical inks.
-
-2. **Young's Modulus and Springback Resilience**:
-   - While steel exhibits an elastic modulus of ~200 GPa, gold alloys sit between 80 and 110 GPa. For an identical geometry, **a gold nib deflects with roughly half the stiffness of steel**.
-   - Through cold rolling and controlled precipitation heat treatment (aging/tempering), metallurgical grain boundaries are pinned, establishing an elevated yield strength that guarantees crisp, instantaneous springback without plastic deformation.
+Gold resists corrosion, but a gold nib is still an alloyed component and may include other materials or finishes. Do not assume universal compatibility with a particular ink; follow the pen maker’s ink and care guidance.
 
 ### 4.2 Super-Hard Precious Metal Alloy Tipping and Artisan Hand-Grinding
 
-Because gold alloys are soft, rubbing directly against abrasive paper fibers would grind a bare gold tip down within months. Nib makers weld an ultra-hard alloy bead, known as the **"Pen Point" (Tipping Pellet)**, to the apex.
+A hard tipping material is attached to the nib tip to reduce wear. Its composition varies by maker and period, and modern tipping should not all be assumed to contain iridium or osmiridium. “Iridium point” is also used as a historical or conventional name.
 
-```
-[Manufacturing and Finishing Sequence of the Tipping Pellet]
-
-1. Precious Metal Powder Metallurgy (Osmiridium / Ruthenium Alloy):
-   - Blends osmium (Os), iridium (Ir), ruthenium (Ru), and tungsten (W).
-   - Exhibits Mohs hardness 6.5 to 7.0, matching the wear resistance of corundum while maintaining complete chemical neutrality.
-
-2. High-Frequency Electrical Resistance Welding:
-   - A microscopic pellet (0.5 to 1.5 mm diameter) is fused to the gold nib blank via a sub-millisecond electrical discharge pulse.
-
-3. Slit Cutting via Ultra-Thin Diamond Disc:
-   - A spinning circular blade charged with diamond grit (tens of microns thick) slices clean through both the welded tipping pellet and the gold plate.
-
-4. Manual Grinding and Lapping:
-   - Master nib artisans (pen doctors) shape the pellet against rotating copper lapidary wheels charged with diamond pastes, softening edges into flawless spheres or paraboloids.
-```
+Attachment and grinding methods differ among manufacturers, and detailed processes are not always public. This section therefore does not present a particular powder recipe, hardness, weld duration, or pellet size as a universal specification.
 
 ### 4.3 Nib Widths (EF to BB) and Grinding Philosophies: Mechanics of Stub and Naginata-Togi
 
@@ -291,7 +232,7 @@ Over a century of development, diverse filling mechanisms were created to transp
 +-------------------+---------------+--------------------+---------------------------------------------------+
 | Piston Filler     | High (1.5-2ml)| Moderate           | Integral differential-screw drive; Souveran/149   |
 +-------------------+---------------+--------------------+---------------------------------------------------+
-| Plunger / Vacuum  | Huge (2-3ml)  | Complex assembly   | Negative-pressure piston stroke; instant fill     |
+| Plunger / Vacuum  | Huge (varies by model)  | Complex assembly   | Negative-pressure piston stroke; instant fill     |
 +-------------------+---------------+--------------------+---------------------------------------------------+
 | Eyedropper        | Vast (3-5ml)  | Requires care      | Direct pipette fill into barrel; vintage capacity |
 +-------------------+---------------+--------------------+---------------------------------------------------+
@@ -304,14 +245,7 @@ Turning the blind cap counter-clockwise advances the internal piston head toward
 
 ### 5.2 Pilot's Plunger Vacuum Mechanism (Custom 823)
 
-Featured on Pilot's flagship "Custom 823," the plunger-vacuum system represents the pinnacle of atmospheric fluid mechanics.
-
-1. The blind cap is unthreaded and the stainless steel plunger rod is pulled back fully.
-2. Depressing the rod forces the conical rubber piston forward, compressing air ahead of it while establishing an intense vacuum in the sealed cylinder behind.
-3. As the piston reaches the forward terminal step (where the barrel's inner diameter widens minutely), the compressed air seal vents around the head, linking the vacuum chamber behind the piston directly to the front chamber.
-4. **With a sharp hydraulic "whoosh," ambient atmospheric pressure forces up to 2.2 ml of ink from the bottle into the barrel in a fraction of a second!**
-
-When the blind cap is screwed fully shut, a conical rubber valve at the rod's tip seats firmly against the section conduit, physically locking the ink supply. This safety shutoff guarantees absolute leak immunity during intercontinental flights subject to cabin decompression.
+Pilot’s Custom 823 instructions describe pulling the plunger rod out and pushing it back to draw ink, then tightening the blind cap after filling and when the pen is not in use. Pilot warns that pressure changes can cause ink to leak or gush, and says not to use the pen on an airplane. Pilot’s Tsuwairo pigment ink is also incompatible with this model. Follow the current instructions rather than assuming a fixed capacity or guaranteed leak protection. [Pilot’s instructions](https://www.pilot.co.jp/support/warranty/en/fountain/custom823.html).
 
 ---
 
@@ -407,25 +341,12 @@ A byproduct of this reaction is free sulfuric acid ($H_2SO_4$). On ancient parch
 
 ---
 
-### 6.2 Fountain Pen Maintenance Chemistry and Paper Physical Engineering
+### 6.2 Cleaning and routine maintenance
 
 To maintain a fountain pen across a human lifespan, one must respect the interface chemistry governing ink, metal, and cellulose.
 
-```
-[Chemical Clogging Mechanisms and Flushing Protocols]
+[Chemical Clogging MechanismsFollow the care instructions for the specific pen and ink; cleaning usually starts with clean or lukewarm water. Flush out remaining ink before changing colors or storing a pen for a long time, and do not force it apart. Do not use vitamin C, ammonia, or homemade acidic or alkaline cleaners with iron-gall or pigment inks unless the manufacturer explicitly recommends them. For stubborn residue, use a cleaner approved for that model or contact its service team.
 
-1. Dried Dye Ink Residues:
-   - Aqueous carrier evaporates, leaving water-soluble dyestuff crystals lodged within feed grooves.
-   - Treatment: Soak the nib and section overnight in room-temperature demineralized water; crystals redissolve completely.
-
-2. Dried Iron Gall Ink Deposits:
-   - Insoluble ferric gallate coordination complexes precipitate and will not dissolve in plain water.
-   - Chemical Treatment: Flush with a mild reducing agent (dilute aqueous ascorbic acid / vitamin C solution). Ascorbic acid reduces insoluble Fe3+ back to soluble Fe2+, clearing the blockage safely.
-
-3. Dried Pigment Ink Aggregates:
-   - Nano-particulate carbon or acrylic resin binders cross-link into a stubborn mass.
-   - Chemical Treatment: Utilize an alkaline cleaning flush containing anionic surfactants and dilute ammonium hydroxide to break colloidal cohesion.
-```
 
 ### 6.3 Physical Properties and Engineering of Fountain Pen Paper: Tomoe River and Foolscap
 
@@ -492,7 +413,6 @@ Over the past century, a handful of manufacturers have achieved legendary statur
 
 3. **Platinum Pen -- Harmony of Utility and Traditional Heritage**:
    - Founded in 1919. The flagship "#3776 Century," named after the elevation of Mount Fuji (3,776 meters), was engineered alongside renowned novelist Haruo Umeda to achieve the perfect instrument for the Japanese hand.
-   - Fitted with the patented "Slip & Seal Mechanism," the pen can sit unused for two years and write on the first stroke. Platinum is equally celebrated for its needlepoint "Ultra Extra Fine" (UEF) nibs and bespoke bodies crafted from aged Yakusugi cedar and Izumo urushi lacquer.
 
 ---
 

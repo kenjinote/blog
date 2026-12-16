@@ -56,33 +56,11 @@ Este tratado disseca com rigor cientifico e contexto historico todos os aspectos
 
 ## 2. Historia da invencao e genealogia das inovacoes tecnologicas
 
-### 2.1 A tragédia de Lewis Edson Waterman e o "alimentador de tres fissuras"
+### 2.1 Lewis Edson Waterman e a patente de alimentação capilar de 1884
 
-O advento da moderna caneta-tinteiro nasceu de um constrangedor fracasso nos negocios.
-Em 1883, **Lewis Edson Waterman**, corretor de seguros na cidade de Nova York, preparava-se para firmar uma substancial apolice com um cliente de grande porte. No momento crucial da assinatura, Waterman ofereceu ao cliente uma caneta com reservatorio entao considerada de ponta. Naquele instante fatidico, o instrumento falhou: um borrão macico de tinta jorrou sobre o contrato, arruinando o documento legal. Enquanto Waterman corria desesperadamente ao seu escritorio para redigir uma segunda via, um corretor concorrente interveio e assegurou a assinatura.
+É muito repetida a história de que Waterman começou a inventar sua caneta depois que um vazamento de tinta arruinou um contrato comercial. Não foram identificadas provas contemporâneas que confirmem o episódio, portanto ele não deve ser apresentado como fato comprovado. A [biografia da EBSCO](https://www.ebsco.com/research-starters/history/lewis-waterman) também o trata como uma anedota controversa.
 
-Marcado por esse revés, Waterman decidiu criar um instrumento de escrita confiavel que jamais vazasse ou falhasse.
-
-```
-[O impasse hidraulico enfrentado por Waterman e sua solucao]
-
-  [Falhas das primeiras canetas com reservatorio]
-  - A tinta fluia impulsionada unicamente por uma gravidade sem controle.
-  - Sem um canal dedicado a reposicao de ar, criava-se um vacuo negativo
-    no interior do tubo que interrompia bruscamente o fluxo.
-  - Quando o calor das maos aquecia o ar confinado no barril, a expansao termica
-    expelia subitamente a tinta na forma de pingos destruidores.
-           |
-           v
-  [A inovacao patenteada por Waterman em 1884: "The Three-Fissure Feed"]
-  - Abertura de tres sulcos capilares paralelos, finos como fios de cabelo, em um alimentador de ebonite.
-  - [Dinâmica capilar bifasica em contracorrente]:
-    1. A tinta liquida desce espontaneamente em direcao a pena por capilaridade e tensao superficial.
-    2. Simultaneamente, bolhas de ar sobem por ranhuras vizinhas em direcao ao reservatorio.
-    --> Estabelecia-se pela primeira vez o equilibrio autorregulado de troca ar-liquido!
-```
-
-Com a patente de 1884, Waterman assentou a base hidraulica de todas as canetas-tinteiro que se seguiriam. Celebrado como o "pai da caneta-tinteiro moderna", fundou uma companhia de alcance internacional.
+Uma fonte primária verificável é a patente norte-americana nº 293.545 de Waterman, intitulada “Fountain-Pen”. Concedida em 12 de fevereiro de 1884, ela descreve e ilustra um alimentador projetado para regular o fluxo de tinta. Consulte o [texto da patente](https://patents.google.com/patent/US293545A/en). Essa melhoria contribuiu para o desenvolvimento das canetas-tinteiro práticas; os mecanismos modernos não descendem todos de uma única invenção.
 
 ### 2.2 O "Lucky Curve" de George Safford Parker
 
@@ -182,7 +160,7 @@ A parte inferior e as laterais do alimentador exibem dezenas de aletas transvers
 
 Nas canetas de altissima linhagem, a **ebonite (borracha natural vulcanizada com enxofre)** permanece como a escolha indiscutivel. Apresenta uma molhabilidade de superficie (ângulo de contato liquido $\theta$ baixissimo) consideravelmente superior aos polimeros plasticos, impedindo a quebra do menisco de tinta.
 
-### 3.3 O mecanismo "Slip & Seal" da Platinum: termodinâmica de hermeticidade absoluta
+### 3.3 O mecanismo Slip & Seal da Platinum
 
 O calcanhar de Aquiles das canetas-tinteiro residia na evaporacao paulatina da agua da tinta dentro da tampa apos semanas de repouso, solidificando residuos secos que bloqueavam o canal capilar. Mesmo tampas de rosca comuns permitem trocas gasosas atraves de seus filetes.
 
@@ -198,7 +176,7 @@ A Platinum Pen contornou esse obstaculo em 2011 no seu modelo consagrado "#3776 
   |   +-----------------------------------------+ |
   |   | Tampa interna de resina maleavel        | |
   |   | +-------------------------------------+ | |
-  |   | | [Câmara selada hermeticamente]      | | |
+  |   | | [Câmara selada]      | | |
   |   | |  A borda da secao encosta no labio  | | |
   |   | |  sob a forca elastica da mola!      | | |
   |   +--+----v-----------------------------v---+ |
@@ -206,9 +184,9 @@ A Platinum Pen contornou esse obstaculo em 2011 no seu modelo consagrado "#3776 
   +-----------------------------------------------+
 ```
 
-Ao atarraxar a tampa, uma tampa interna flutuante de polimero suave toca a face anterior da secao de empunhadura. O aperto subsequente comprime a mola helicoidal, exercendo uma forca axial regular que conforma uma barreira estanque.
+Quando a caneta está tampada, uma tampa interna envolve a seção e melhora a vedação ao redor do bico, ajudando a retardar o ressecamento da tinta. A Platinum informa que o mecanismo da #3776 Century foi projetado para manter a tinta utilizável após cerca de dois anos com a caneta tampada. Trata-se de uma condição de desempenho declarada pelo fabricante; o resultado depende do armazenamento, da tinta e do estado da caneta.
 
-Com essa solucao, **a evaporacao da tinta e restrita a uma fracao minima apos 24 meses de armazenamento**. A caneta inicia o traco sem qualquer hesitacao. Essa conquista tornou viavel o uso sem sobressaltos de tintas permanentes a base de nanoparticulas de carbono.
+Essa informação não garante compatibilidade com todas as tintas, inclusive as pigmentadas, nem impede que a tinta seque em qualquer condição. Consulte as instruções da caneta antes de escolher a tinta. [Descrição da Platinum](https://www.platinum-pen.co.jp/en/slipseal/1000/).
 
 ---
 
@@ -218,52 +196,11 @@ A pena constitui a alma da caneta-tinteiro. As ligas de ouro ostentam soberania 
 
 ### 4.1 Metalurgia das ligas de ouro (14K, 18K, 21K) e dinâmica do modulo de Young
 
-O ouro puro (24K) e maleavel demais para suportar as forcas ciclicas do traco. A industria emprega ligas ternarias: 14 quilates (58,5% Au), 18 quilates (75,0% Au) e 21 quilates (87,5% Au), balanceadas com prata (Ag) e cobre (Cu).
-
-```
-[Quadro comparativo de propriedades fisicas e mecanicas de metais de pena]
-
-+-----------------+-------------+---------------------+--------------------+-------------------------------------------+
-| Material        | Teor de Ouro| Modulo Young (GPa)  | Limite Escoam.(MPa)| Sensacao de escrita e dinâmica elástica   |
-+-----------------+-------------+---------------------+--------------------+-------------------------------------------+
-| Aco Inoxidavel  |    0,0%     |      aprox. 200     |     300 - 600      | Muito rigido; sem flexao; toque estrito   |
-+-----------------+-------------+---------------------+--------------------+-------------------------------------------+
-| Ouro 14 Quilates|    58,5%    |      aprox. 110     |     450 - 650      | Razao aurea entre elasticidade e firmeza  |
-+-----------------+-------------+---------------------+--------------------+-------------------------------------------+
-| Ouro 18 Quilates|    75,0%    |      aprox. 95      |     350 - 500      | Toque macio e aveludado; padrao europeu   |
-+-----------------+-------------+---------------------+--------------------+-------------------------------------------+
-| Ouro 21 Quilates|    87,5%    |      aprox. 80      |     250 - 400      | Elasticidade suprema; responde ao fôlego  |
-+-----------------+-------------+---------------------+--------------------+-------------------------------------------+
-```
-
-1. **Insolubilidade e resistencia a corrosao acida**:
-   - As tintas ferrogalicas convencionais caracterizam-se por marcante acidez (pH entre 1,5 e 2,5). Metais ferrosos ou ligas de latao sofrem oxidacao e dissolucao em poucas semanas.
-   - O ouro ostenta baixo potencial de ionizacao, preservando sua integridade fisica durante seculos de imersao em tintas quimicas ativas.
-
-2. **Modulo de Young e memoria elastica (springback)**:
-   - Ao passo que o aco exibe um modulo de Young em torno de 200 GPa, as ligas de ouro situam-se entre 80 e 110 GPa. Para uma mesma espessura, **uma pena de ouro curva-se com metade da rigidez de uma pena de aco**.
-   - Gracas a processos de laminacao a frio e envelhecimento por precipitacao termica (tempera metalurgica), a estrutura cristalina ancora suas discordâncias, atingindo um alto limite de escoamento que impede deformacoes plasticas residuais.
+As marcações 14K, 18K e 21K indicam o teor de ouro, mas não determinam sozinhas a rigidez ou a flexibilidade da pena. O comportamento elástico e a sensação ao escrever também dependem dos demais elementos da liga, da espessura, da geometria, do tratamento térmico e do projeto, que variam por fabricante e modelo. Portanto, não se inferem valores universais de módulo de Young ou limite de escoamento apenas pelos quilates. O ouro resiste à corrosão, mas a pena continua sendo uma liga; siga as orientações do fabricante sobre tinta e cuidados.
 
 ### 4.2 Ponto de escrita em liga ultradura e lapidacao manual artesanal
 
-Se o ouro cru entrasse em atrito direto com as fibras abrasivas da folha, desgastar-se-ia em poucos meses. Por essa razao, solda-se na ponta uma microesfera de liga nobre ultradura, conhecida como **"Ponto de escrita" (Tipping Pellet)**.
-
-```
-[Sequência de forjamento e acabamento do ponto de liga dura]
-
-1. Metalurgia do po de metais refratarios (Liga Osmiridio / Rutenio):
-   - Combina osmio (Os), iridio (Ir), rutenio (Ru) e tungstênio (W).
-   - Ostenta dureza Mohs de 6,5 a 7,0, entregando resistencia ao desgaste compativel com o corindon e inércia quimica absoluta.
-
-2. Soldagem por resistencia eletrica de alta frequencia:
-   - A pastilha microscopica (0,5 a 1,5 mm de diâmetro) e unida a chapa de ouro por descarga eletrica pulsada em milissegundos.
-
-3. Fenda realizada com disco diamantado ultrafino:
-   - Uma lâmina circular impregnada de diamante (com espessura de dezenas de micras) cinde a pastilha soldada e o corpo de ouro simultaneamente.
-
-4. Lapidacao manual e polimento especializado:
-   - Mestres afinadores (pen doctors) modelam a esfera sobre pratos giratorios de cobre lubrificados com pastas diamantadas, quebrando arestas ate constituir esferas ou paraboloides impecaveis.
-```
+Um material duro é fixado na ponta da pena para reduzir o desgaste. A composição varia conforme fabricante e época; não se deve presumir que todos os pontos modernos contenham irídio ou osmirídio. “Ponta de irídio” também é um nome histórico ou convencional. Os métodos de fixação e desbaste variam e nem sempre são públicos; por isso, não apresentamos uma receita de pó, dureza, duração de solda ou dimensão como especificação universal.
 
 ### 4.3 Graduacoes de pena (EF a BB) e formatos de lapidacao: Stub e Naginata-Togi
 
@@ -292,7 +229,7 @@ Mais de cem anos de experimentacao suscitaram uma rica variedade de engenhos par
 +--------------------+---------------+--------------------+---------------------------------------------------+
 | Pistao integrado   | Alta (1,5-2ml)| Moderada           | Rosca diferencial embutida no corpo; Souveran/149 |
 +--------------------+---------------+--------------------+---------------------------------------------------+
-| Plunger a vacuo    | Ampla (2-3ml) | Conjunto complexo  | Movimento rapido de haste sob vacuo; carga veloz  |
+| Plunger a vacuo    | Ampla (varia conforme o modelo) | Conjunto complexo  | Movimento rapido de haste sob vacuo; carga veloz  |
 +--------------------+---------------+--------------------+---------------------------------------------------+
 | Conta-gotas direto | Enorme (3-5ml)| Requer prudência   | Tinta gotejada diretamente no chassi; alta carga  |
 +--------------------+---------------+--------------------+---------------------------------------------------+
@@ -305,14 +242,7 @@ Ao girar o botao traseiro no sentido anti-horario, a rosca interna impulsiona a 
 
 ### 5.2 Sistema plunger a vacuo da Pilot (Custom 823)
 
-Adotado no modelo de prestígio "Custom 823" da Pilot, o dispositivo plunger a vacuo sintetiza os principios da aerodinâmica e mecânica dos fluidos.
-
-1. Desrosqueia-se o botao traseiro e puxa-se a haste de aco inoxidavel totalmente para tras.
-2. Ao empurrar a haste para frente, o vedante conico de borracha comprime o ar dianteiro ao mesmo tempo em que desenvolve um alto vacuo na câmara estanque traseira.
-3. No momento em que o embolo atinge o fim de curso frontal (onde a parede interna do barril alarga sutilmente), o selo desfaz-se repentinamente por uma canaleta de descarga.
-4. **Com um silvo hidraulico caracteristico ("whoosh"), a pressao atmosferica impulsiona mais de 2 mililitros de tinta para dentro do barril em um instante!**
-
-Ao atarraxar por completo o botao traseiro, uma valvula de borracha na ponta da haste veda o orificio de comunicacao com o alimentador. Esse bloqueio previne qualquer vazamento motivado por mudancas de pressao em voos internacionais.
+O manual do Pilot Custom 823 orienta puxar a haste do êmbolo e empurrá-la de volta para aspirar tinta, apertando a tampa traseira após o enchimento e quando a caneta não estiver em uso. A Pilot alerta que mudanças de pressão podem causar vazamento ou jato de tinta e orienta não usar a caneta em aviões. A tinta pigmentada Tsuwairo da Pilot também não é compatível com este modelo. Siga o manual atual; não presuma capacidade fixa nem proteção garantida contra vazamentos. [Manual Pilot](https://www.pilot.co.jp/support/warranty/en/fountain/custom823.html).
 
 ---
 
@@ -407,25 +337,12 @@ Como subproduto dessa combinacao libera-se acido sulfurico ($H_2SO_4$). Nos alfa
 
 ---
 
-### 6.2 Quimica da manutencao e fisica papeleira
+### 6.2 Limpeza e manutenção de rotina
 
 Preservar uma caneta-tinteiro funcional por toda a existencia pressupoe compreender as interfaces entre fluido, metal e papel.
 
-```
-[Dinamica dos residuos quimicos e metodos de higienizacao]
+[DinamSiga as orientações de cuidado da caneta e da tinta; normalmente, a limpeza começa com água limpa ou morna. Enxágue a tinta restante antes de trocar de cor ou guardar a caneta por muito tempo, sem desmontá-la à força. Não use vitamina C, amônia nem limpadores caseiros ácidos ou alcalinos com tintas ferrogálicas ou pigmentadas, salvo recomendação expressa do fabricante. Para resíduos persistentes, use um produto aprovado para o modelo ou procure o serviço autorizado.
 
-1. Cristais secos de tintas a base de corantes:
-   - O solvente aquoso evapora-se e os pigmentos cristalizados entopem os sulcos do alimentador.
-   - Solucao: Imersao do bloco da pena em agua morna desmineralizada durante a noite; os cristais dissolvem-se integralmente.
-
-2. Crostas endurecidas de tinta ferrogalica:
-   - Os complexos de galato ferrico insolúveis nao cedem a agua pura.
-   - Solucao quimica: Lavagem com agente redutor suave (solucao aquosa diluida de acido ascorbico / vitamina C). O acido ascorbico converte o Fe3+ insoluvel de volta ao estado soluvel Fe2+, desobstruindo os canais sem corrosao.
-
-3. Agregados polimerizados de tinta pigmentada:
-   - Particulas microscopicas de carbono aglutinam-se em pelicula tenaz.
-   - Solucao quimica: Uso de agentes de limpeza alcalinos munidos de tensoativos anionicos e amonia diluida para desagregar os polimeros.
-```
 
 ### 6.3 Fisica e engenharia de papeis para escrita: Tomoe River e papel Foolscap
 
@@ -495,7 +412,6 @@ No ultimo seculo, um rol seleto de marcas imortalizou-se atraves de seu rigor co
    - O mecanismo "Slip & Seal" permite que a caneta escreva de pronto mesmo apos dois anos de repouso. A casa e consagrada tambem por suas penas ultrafinas "Ultra Extra Fine" (UEF) e modelos confeccionados em cedro milenar Yakusugi.
 
 ---
-
 ### 7.3 Tecnicas de microajuste de penas e o apogeu da arte Maki-e
 
 Uma caneta-tinteiro nobre nao encerra seu desenvolvimento ao sair das maquinas de montagem. Um especialista em afinacao ("pen doctor" ou nibmeister) personaliza a geometria da ponta de acordo com o porte da mao, ângulo de inclinacao, pressao e velocidade do utilizador.

@@ -56,33 +56,11 @@ Ce traite decortique avec une minutie scientifique et historique les fondements 
 
 ## 2. Histoire de l'invention et genealogie des innovations technologiques
 
-### 2.1 La mesaventure de Lewis Edson Waterman et le "conduit a trois fentes"
+### 2.1 Lewis Edson Waterman et le brevet d’alimentation capillaire de 1884
 
-L'acte de naissance du stylo-plume moderne decoule d'une defaite commerciale cuivree d'amertume.
-En 1883, **Lewis Edson Waterman**, courtier en assurances a New York, s'appretait a faire signer un contrat capital a un client d'envergure. Pour ratifier l'accord, Waterman tendit au signataire un porte-plume a reservoir considere alors comme le fleuron de l'epoque. A cet instant fatidique, l'instrument degorgea une nappe d'encre sur le parchemin juridique, aneantissant le document. Le temps que Waterman revienne avec une copie conforme, un agent concurrent s'etait immisce et avait rafle la souscription.
+L’histoire selon laquelle Waterman aurait inventé son stylo après qu’une fuite d’encre a gâché un contrat commercial est souvent répétée. Aucun document contemporain confirmant cet épisode n’a été identifié ; il ne faut donc pas le présenter comme un fait établi. La [notice biographique d’EBSCO](https://www.ebsco.com/research-starters/history/lewis-waterman) le considère également comme une anecdote contestée.
 
-Traumatise par ce revers, Waterman s'imposa le defi technique de creer un stylo qui ne fuirait jamais et ne s'assecherait pas.
-
-```
-[Le dilemme physique affronte par Waterman et sa resolution]
-
-  [Imperfections des premiers stylos a reservoir]
-  - L'encre s'ecoulait sous la seule traction de la pesanteur.
-  - Depourvu de canal d'admission d'air, le corps voyait se developper
-    un vide hydrostatique qui verrouillait le debit d'encre.
-  - Lorsque la chaleur de la main rechauffait l'air emprisonne dans le fût,
-    la dilatation thermique expulsait brusquement l'encre en gros paves.
-           |
-           v
-  [La decouverte brevetee de Waterman en 1884 : "The Three-Fissure Feed"]
-  - Entaille de trois canaux capillaires parallèles, fins comme des cheveux, dans un conduit en ebonite.
-  - [Dynamique capillaire diphasique a contre-courant] :
-    1. L'encre liquide progresse spontanement vers le bec par capillarite et tension superficielle.
-    2. Simultanement, des bulles d'air compensatrices remontent vers le reservoir par des fentes separees.
-    --> Le premier equilibrage hydrodynamique d'echange air-liquide au monde etait cree !
-```
-
-Le brevet depose en 1884 scella la matrice hydraulique de tous les stylos-plumes contemporains. Salue comme le "père du stylo-plume", Waterman bâtit un geant industriel international.
+Une source primaire vérifiable est le brevet américain no 293 545 de Waterman, intitulé « Fountain-Pen ». Délivré le 12 février 1884, il décrit et illustre un conduit d’alimentation conçu pour réguler l’arrivée d’encre. Voir le [texte du brevet](https://patents.google.com/patent/US293545A/en). Cette amélioration a contribué au développement des stylos-plumes pratiques ; les mécanismes modernes ne découlent pas tous d’une invention unique.
 
 ### 2.2 Le conduit "Lucky Curve" de George Safford Parker
 
@@ -182,7 +160,7 @@ La face inferieure et les flancs du conduit portent une multitude de lamelles tr
 
 Dans les plumes de haute lignee, l'**ebonite (caoutchouc vulcanise au soufre)** demeure le materiau de predilection. Sa mouillabilite de surface (angle de contact liquide $\theta$ extrêmement faible) surclasse les plastiques moules modernes, prevenant toute rupture du menisque capillaire.
 
-### 3.3 Le mecanisme "Slip & Seal" de Platinum : thermodynamique d'une hermeticite absolue
+### 3.3 Le mécanisme Slip & Seal de Platinum
 
 Le talon d'Achille des stylos-plumes a toujours ete l'evaporation du solvant aqueux a l'interieur du capuchon lors de phases de repos prolongees, provoquant l'obstruction de la fente par de l'encre dessechee. Meme les capuchons vissants ordinaires souffrent d'echanges gazeux le long des filets de vis.
 
@@ -206,9 +184,9 @@ Platinum Pen a balaye ce dysfonctionnement en 2011 sur son modèle phare "#3776 
   +-----------------------------------------------+
 ```
 
-Lorsque le capuchon est visse, un capuchon interne flottant en resine souple epouse l'extremite frontale de la section. Le serrage comprime un ressort qui applique une force axiale constante et uniforme, etablissant une fermeture hermetique irreprochable.
+Lorsque le stylo est fermé, un capuchon intérieur entoure la section et améliore l’étanchéité autour de la plume, ce qui aide à ralentir le séchage de l’encre. Platinum indique que le mécanisme du #3776 Century est conçu pour conserver une encre utilisable après environ deux ans lorsque le stylo reste capuchonné. Il s’agit d’une performance annoncée par le fabricant ; le résultat dépend du stockage, de l’encre et de l’état du stylo.
 
-Grace a cet agencement, **l'evaporation de l'encre demeure inferieure a quelques pourcents au terme de 24 mois de stockage**. Le stylo redemarre au premier trait. Ce mecanisme a revolutionne l'emploi des encres permanentes aux pigments de carbone sans crainte de blocage definitif.
+Cette indication ne garantit ni la compatibilité avec toutes les encres, y compris pigmentaires, ni l’absence de séchage dans toutes les conditions. Consultez la notice avant de choisir l’encre. [Description de Platinum](https://www.platinum-pen.co.jp/en/slipseal/1000/).
 
 ---
 
@@ -218,52 +196,11 @@ La plume incarne l'âme du stylo. Les alliages d'or regnent sans partage sur cet
 
 ### 4.1 Metallurgie des alliages d'or (14K, 18K, 21K) et dynamique du module d'Young
 
-L'or pur (24K) presente une ductilite excessive incompatible avec les contraintes d'ecriture cycliques. Les maîtres orfèvres forgent des alliages ternaires : 14 carats (58,5 % Au), 18 carats (75,0 % Au) et 21 carats (87,5 % Au), enrichis d'argent (Ag) et de cuivre (Cu).
-
-```
-[Caracteristiques physiques et mecaniques des metaux de plume]
-
-+-----------------+-------------+---------------------+--------------------+-------------------------------------------+
-| Materiau        | Titrage d'Or| Module d'Young (GPa)| Limite Elast. (MPa)| Comportement et ressenti d'ecriture       |
-+-----------------+-------------+---------------------+--------------------+-------------------------------------------+
-| Acier Inoxydable|    0,0 %    |      env. 200       |     300 - 600      | Tres rigide ; flexion nulle ; trait ferme |
-+-----------------+-------------+---------------------+--------------------+-------------------------------------------+
-| Or 14 Carats    |    58,5 %   |      env. 110       |     450 - 650      | Equilibre parfait entre elasticite & nerf |
-+-----------------+-------------+---------------------+--------------------+-------------------------------------------+
-| Or 18 Carats    |    75,0 %   |      env. 95        |     350 - 500      | Toucher soyeux et onctueux ; norme Europe |
-+-----------------+-------------+---------------------+--------------------+-------------------------------------------+
-| Or 21 Carats    |    87,5 %   |      env. 80        |     250 - 400      | Elasticite supreme ; epouse tout souffle  |
-+-----------------+-------------+---------------------+--------------------+-------------------------------------------+
-```
-
-1. **Inertie chimique absolue (resistance aux acides)** :
-   - Les encres traditionnelles au gallotannate de fer presentent une acidite severe (pH 1,5 a 2,5). Les aciers ordinaires ou les laitons s'oxydent et se dissolvent en quelques semaines sous leur action.
-   - L'or jouit d'un potentiel redox tres eleve, garantissant une invariance absolue et une resistance pluriseculaire a la corrosion.
-
-2. **Module d'Young et resilience de rappel elastique** :
-   - Tandis que l'acier affiche un module d'Young d'environ 200 GPa, celui des alliages d'or oscille entre 80 et 110 GPa. A epaisseur egale, **une plume en or flechit avec une souplesse double de celle d'un acier**.
-   - Par un ecrouissage a froid associe a des traitements thermiques de maturation (vieillissement structural), le reseau metallique bloque ses dislocations, ce qui engendre une limite elastique elevee supprimant toute deformation plastique residuelle.
+Les mentions 14K, 18K et 21K indiquent la teneur en or, mais ne déterminent pas à elles seules la rigidité ou la souplesse de la plume. Le comportement élastique et le toucher dépendent aussi des autres éléments d’alliage, de l’épaisseur, de la géométrie, du traitement thermique et de la conception, variables selon le fabricant et le modèle. On ne peut donc pas déduire de valeurs universelles du module de Young ou de la limite d’élasticité du seul titre en carats. L’or résiste à la corrosion, mais une plume en or reste un alliage ; suivez les conseils du fabricant concernant l’encre et l’entretien.
 
 ### 4.2 Pointes d'ecriture en alliage dur et meulage artisanal manuel
 
-Si l'or brut frottait directement contre le papier abrasif, il s'userait en quelques mois. Pour pallier cette faiblesse, une perle spherique en alliage dur, le **"grain de plume" (Tipping Pellet)**, est suressee a l'apex.
-
-```
-[Chaine de synthese et d'usinage du grain de plume]
-
-1. Metallurgie des poudres de metaux refractaires (Alliage Osmiridium / Ruthenium) :
-   - Fusion d'osmium (Os), iridium (Ir), ruthenium (Ru) et tungstene (W).
-   - Durete Mohs comprise entre 6,5 et 7,0, conjuguant une tenacite anti-usure proche du saphir et une inertie chimique totale.
-
-2. Soudage par resistance electrique a haute frequence :
-   - La perle minuscule (0,5 a 1,5 mm de diamètre) est assemblee sur la feuille d'or par une decharge electrique impulsionnelle en millisecondes.
-
-3. Fendage au disque diamante ultrafin :
-   - Une lame circulaire diamantee epaisse de quelques dizaines de microns fend a haute vitesse le grain et la plume dans un alignement parfait.
-
-4. Faconnage manuel et polissage de finition (Lapidage) :
-   - Les maîtres artisans de la plume taillent le grain contre des disques de cuivre rotatifs impregnes de pâte diamantee, arrondissant les aretes en calottes spheriques impeccables.
-```
+Un matériau dur est fixé à la pointe de la plume pour réduire l’usure. Sa composition varie selon le fabricant et l’époque ; il ne faut pas supposer que toutes les pointes modernes contiennent de l’iridium ou de l’osmiridium. « Pointe en iridium » est aussi une appellation historique ou courante. Les méthodes de fixation et de meulage varient et leurs détails ne sont pas toujours publics ; aucune recette de poudre, dureté, durée de soudage ou dimension n’est donc donnée ici comme spécification universelle.
 
 ### 4.3 Largeurs de becs (EF a BB) et ecoles de taille : Stub et Naginata-Togi
 
@@ -305,14 +242,7 @@ En tournant la molette arriere dans le sens anti-horaire, la tige filetee avance
 
 ### 5.2 Le système a depression plongeante de Pilot (Custom 823)
 
-Adapte sur le "Custom 823" de Pilot, ce mecanisme derive des anciens brevets Onoto pousse la thermodynamique des gaz a son apogee.
-
-1. On devisse la molette arriere et l'on etire la tige en acier vers l'arriere a sa course maximale.
-2. En repoussant la tige vers l'avant, le joint de piston etanche comprime l'air en aval tout en creant un vide intense dans la chambre scellee en amont.
-3. Lorsque le piston touche le fond de sa course (ou le diamètre interne du barillet s'evase infinitesimalement), le joint de compression se detend brusquement le long de cette saignee de degagement.
-4. **Dans un sifflement hydrodynamique ("whoosh"), la pression atmospherique injecte plus de 2 millilitres d'encre dans le corps en une fraction de seconde !**
-
-Lorsque l'on revisse la molette, une soupape en caoutchouc situee a l'extremite de la tige verrouille le canal reliant le reservoir au conduit. Ce clapet de coupure elimine definitivement le risque d'eclatement ou de coulure lors des voyages aeriens sous pressurisation variable.
+La notice du Pilot Custom 823 indique qu’il faut tirer la tige du piston puis la repousser pour aspirer l’encre, et revisser le capuchon arrière après le remplissage et lorsque le stylo n’est pas utilisé. Pilot avertit que les variations de pression peuvent provoquer une fuite ou une projection d’encre et déconseille l’utilisation en avion. L’encre pigmentée Tsuwairo de Pilot est également incompatible avec ce modèle. Suivez la notice actuelle et ne présumez ni d’une capacité fixe ni d’une protection garantie contre les fuites. [Notice Pilot](https://www.pilot.co.jp/support/warranty/en/fountain/custom823.html).
 
 ---
 
@@ -407,25 +337,12 @@ Cette reaction genere de l'acide sulfurique libre ($H_2SO_4$). Sur les parchemin
 
 ---
 
-### 6.2 Chimie de l'entretien et physique papetière
+### 6.2 Nettoyage et entretien courant
 
 Pour perenniser un stylo-plume sur plusieurs generations, il est crucial de maîtriser les interactions chimiques entre fluide, metal et fibres.
 
-```
-[Processus d'encrassement chimique et protocoles de nettoyage]
+[ProcessuSuivez les consignes correspondant au stylo et à l’encre ; le nettoyage commence généralement à l’eau propre ou tiède. Rincez l’encre restante avant un changement de couleur ou un rangement prolongé et ne démontez pas le stylo de force. N’utilisez pas de vitamine C, d’ammoniaque ni de nettoyant acide ou alcalin fait maison avec des encres ferro-galliques ou pigmentaires, sauf recommandation explicite du fabricant. En cas de dépôt persistant, utilisez un produit approuvé pour le modèle ou contactez le service après-vente.
 
-1. Dessèchement d'encre a colorant :
-   - L'eau s'evapore et les cristaux de pigments organiques sedimentent dans les chicanes.
-   - Protocole : Immersion du bloc-plume pendant une nuit dans de l'eau demineralisee tiède ; redissolution totale.
-
-2. Incrustation d'encre ferrogallique :
-   - Les polymères insolubles de gallate ferrique ne se dissolvent pas dans l'eau simple.
-   - Protocole chimique : Rinçage au moyen d'un agent reducteur doux (solution diluee d'acide ascorbique / vitamine C). L'acide ascorbique reduit le Fe3+ insoluble en Fe2+ hydrosoluble, decrassant le système en douceur.
-
-3. Coagulation d'encres pigmentaires :
-   - Les nanoparticules et liants acryliques s'agglomèrent en une pellicule tenace.
-   - Protocole chimique : Bains dans des solutions specifiques alcalines pourvues de tensioactifs anioniques et d'ammoniaque diluee pour rompre les ponts colloidaux.
-```
 
 ### 6.3 Physique et ingenierie des papiers pour plume : Tomoe River et papier Foolscap
 
@@ -488,11 +405,10 @@ Au fil des decennies, certaines fabriques ont conquis une reputation mythique pa
 2. **Pilot Corporation -- Titan industriel et visionnaire technique** :
    - Fondee en 1918 par Ryosuke Namiki et Masao Wada, issus de la marine marchande.
    - Les gammes "Custom 845" et "Custom Urushi" sont sculptees dans de l'ebonite habillee de **laque naturelle Roiro-Urushi**. La prestigieuse division **Namiki** cree des œuvres d'art Maki-e conservees dans les collections museales.
-   - Pilot a egalement conçu l'"Elabo" (Falcon) au bec incurve imitant la souplesse du pinceau asiatique, et devoila en 1963 le **"Capless" (Vanishing Point)**, dont la trappe a clapet interne assure une hermeticite totale sur un stylo a bouton-poussoir sans capuchon.
+   - Pilot a egalement conçu l'"Elabo" (Falcon) au bec incurve imitant la souplesse du pinceau asiatique, et devoila en 1963 le **"Capless" (Vanishing Point)**, dont la trappe a clapet interne assure une meilleure protection contre le sechage sur un stylo a bouton-poussoir sans capuchon.
 
 3. **Platinum Pen -- Equilibre de fonctionnalite et de tradition** :
    - Fondee en 1919. Le "#3776 Century", nomme d'après l'altitude du mont Fuji, a ete concocte avec le romancier Haruo Umeda pour sublimer l'ecriture japonaise.
-   - Son mecanisme "Slip & Seal" permet de redemarrer sans encombre après deux annees d'abandon. Platinum excelle egalement dans les plumes effilees "Ultra Extra Fine" (UEF) et les corps en bois precieux de cèdre millenaire Yakusugi.
 
 ---
 

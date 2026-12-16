@@ -56,33 +56,11 @@ Este tratado aborda con rigor academico y exhaustividad tecnica todos los aspect
 
 ## 2. Historia de la invencion y genealogia de las innovaciones tecnologicas
 
-### 2.1 La tragedia de Lewis Edson Waterman y el "alimentador de tres fisuras"
+### 2.1 Lewis Edson Waterman y la patente de alimentación capilar de 1884
 
-El nacimiento de la pluma estilografica moderna se origino en un dramatico fracaso comercial.
-En 1883, **Lewis Edson Waterman**, mediador de seguros en la ciudad de Nueva York, se disponia a cerrar una suculenta poliza con un acaudalado cliente. En el momento solemne de rubricar el acuerdo, Waterman tendio al signatario un novedoso portaplumas con deposito de tinta de la epoca. En ese instante decisivo, el instrumento fallo: un denso manchon de tinta inundo el pliego legal, inutilizandolo por completo. Mientras Waterman corria desesperadamente a redactar una nueva copia del contrato, un intermediario rival abordo al cliente y se aseguro la firma.
+Se repite mucho que Waterman empezó a inventar su pluma después de que una fuga de tinta arruinara un contrato comercial. No se han identificado pruebas contemporáneas que confirmen el episodio, por lo que no conviene presentarlo como un hecho demostrado. La [biografía de EBSCO](https://www.ebsco.com/research-starters/history/lewis-waterman) también lo trata como una anécdota discutida.
 
-Hundido por esta perdida, Waterman se impuso el reto de construir una pluma de precision que jamas gotease ni se interrumpiese.
-
-```
-[El dilema hidraulico que afronto Waterman y su solucion]
-
-  [Defectos de las plumas de deposito primitivas]
-  - La tinta fluia unicamente atraida por una gravedad no regulada.
-  - Al carecer de un canal de retorno de aire, se generaba un vacio negativo
-    en el cuerpo que estrangulaba por completo el paso del fluido.
-  - Al calentar la mano el aire atrapado en el barril, la dilatacion termica
-    forzaba la expulsion subita de tinta en forma de borbotones arruinadores.
-           |
-           v
-  [La innovacion patentada por Waterman en 1884: "The Three-Fissure Feed"]
-  - Mecanizado de tres ranuras capilares paralelas, finas como cabellos, en un alimentador de ebonita.
-  - [Dinamica capilar bifasica a contracorriente]:
-    1. La tinta liquida avanza de forma espontanea hacia la punta por capilaridad y tension superficial.
-    2. Simultaneamente, burbujas de aire compensatorias ascienden al deposito por ranuras adyacentes.
-    --> Se lograba por primera vez en la historia el equilibrio autorregulado de intercambio aire-liquido!
-```
-
-Esta patente de 1884 sento el principio hidraulico sobre el cual operan todas las estilograficas modernas. Coronado como el "padre de la estilografica", Waterman erigio un imperio empresarial de escala global.
+Una fuente primaria verificable es la patente estadounidense n.º 293.545 de Waterman, titulada «Fountain-Pen». Concedida el 12 de febrero de 1884, describe e ilustra un diseño de alimentador destinado a regular el suministro de tinta. Véase el [texto de la patente](https://patents.google.com/patent/US293545A/en). Fue una contribución al desarrollo de las plumas estilográficas prácticas; los mecanismos modernos no proceden todos de una sola invención.
 
 ### 2.2 El "Lucky Curve" de George Safford Parker
 
@@ -182,7 +160,7 @@ La cara inferior y los laterales del alimentador incorporan decenas de ranuras l
 
 En las estilograficas de la mas alta estirpe, la **ebonita (caucho natural vulcanizado con azufre)** continua siendo el material de referencia insuperable. Ofrece una mojabilidad de superficie (angulo de contacto superficial $\theta$ sumamente bajo) muy superior a la de los polimeros sinteticos, evitando rupturas del menisco hidraulico.
 
-### 3.3 El mecanismo "Slip & Seal" de Platinum: termodinamica de hermeticidad absoluta
+### 3.3 El mecanismo Slip & Seal de Platinum
 
 La debilidad tradicional de las plumas estilograficas ha sido la lenta evaporacion del agua de la tinta en el interior del capuchon tras semanas sin uso, originando densas costras secas que bloquean la hendidura capilar. Incluso los capuchones a rosca ordinarios permiten el intercambio molecular de aire a traves de sus filetes.
 
@@ -198,7 +176,7 @@ Platinum Pen elimino este inconveniente en 2011 en su legendario modelo "#3776 C
   |   +-----------------------------------------+ |
   |   | Capuchon interior de resina elastica    | |
   |   | +-------------------------------------+ | |
-  |   | | [Cavidad sellada hermeticamente]    | | |
+  |   | | [Camara sellada]    | | |
   |   | |  El borde de la seccion presiona    | | |
   |   | |  contra el labio por carga de muelle| | |
   |   +--+----v-----------------------------v---+ |
@@ -206,9 +184,9 @@ Platinum Pen elimino este inconveniente en 2011 en su legendario modelo "#3776 C
   +-----------------------------------------------+
 ```
 
-Al roscar el capuchon, un capuchon flotante interno fabricado en resina blanda entra en contacto con la cara frontal de la boquilla. Al continuar el apriete, el resorte helicoidal se comprime ejerciendo una fuerza axial constante y uniforme que crea un cierre hermetico perfecto.
+Al cerrar la pluma, una tapa interior rodea la sección y mejora el sellado alrededor del plumín, lo que ayuda a retrasar el secado de la tinta. Platinum indica que el mecanismo del #3776 Century está diseñado para mantener la tinta utilizable después de unos dos años con la pluma tapada. Es una prestación anunciada por el fabricante; el resultado depende del almacenamiento, la tinta y el estado de la pluma.
 
-Gracias a esta solucion, **la evaporacion de la tinta se limita a menos de un porcentaje marginal despues de 24 meses de almacenamiento**. La estilografica arranca con soltura al primer trazo. Este mecanismo hizo viable el empleo rutinario de tintas permanentes con pigmentos de carbono sin temer taponamientos irreversibles.
+Esto no garantiza la compatibilidad con todas las tintas, incluidas las pigmentadas, ni que la tinta nunca se seque en cualquier condición. Consulte las instrucciones de la pluma antes de elegir la tinta. [Descripción de Platinum](https://www.platinum-pen.co.jp/en/slipseal/1000/).
 
 ---
 
@@ -218,52 +196,11 @@ El plumin encarna el corazon palpitante de la pluma. Las aleaciones de oro han r
 
 ### 4.1 Metalurgia de las aleaciones de oro (14K, 18K, 21K) y dinamica del modulo de Young
 
-El oro puro (24K) es en extremo ductil para resistir las fatigas continuas de la escritura. Los talleres forjan aleaciones ternarias: 14 quilates (58,5 % Au), 18 quilates (75,0 % Au) y 21 quilates (87,5 % Au), aleadas con plata (Ag) y cobre (Cu).
-
-```
-[Propiedades fisicas y mecanicas comparadas de los metales de plumin]
-
-+-----------------+-------------+---------------------+--------------------+-------------------------------------------+
-| Material        | Pureza (Au) | Modulo Young (GPa)  | Limite Elast. (MPa)| Comportamiento dinamico y tacto           |
-+-----------------+-------------+---------------------+--------------------+-------------------------------------------+
-| Acero Inoxidable|    0,0 %    |      aprox. 200     |     300 - 600      | Muy rigido; nula elasticidad; tacto firme |
-+-----------------+-------------+---------------------+--------------------+-------------------------------------------+
-| Oro de 14K      |    58,5 %   |      aprox. 110     |     450 - 650      | Proporcion aurea entre resiliencia y nervio|
-+-----------------+-------------+---------------------+--------------------+-------------------------------------------+
-| Oro de 18K      |    75,0 %   |      aprox. 95      |     350 - 500      | Sensacion suave y aterciopelada; norma UE |
-+-----------------+-------------+---------------------+--------------------+-------------------------------------------+
-| Oro de 21K      |    87,5 %   |      aprox. 80      |     250 - 400      | Flexibilidad sublime; responde a la brisa |
-+-----------------+-------------+---------------------+--------------------+-------------------------------------------+
-```
-
-1. **Inmunidad absoluta a la corrosion acida**:
-   - Las tintas ferrogalicas tradicionales poseen un pH marcadamente acido (entre 1,5 y 2,5). Los aceros o latones sufren disolucion y corrosion en pocas semanas.
-   - El oro presenta un potencial electroquimico extraordinariamente noble, inalterable tras siglos de inmersion en tintas quimicas reactivas.
-
-2. **Modulo de Young y capacidad de recuperacion elastica**:
-   - Mientras el acero presenta un modulo elastico cercano a 200 GPa, las aleaciones de oro se situan entre 80 y 110 GPa. Para una geometria y grosor dados, **un plumin de oro deflecta con la mitad de rigidez que uno de acero**.
-   - Mediante laminado en frio y tratamientos de envejecimiento por precipitacion termica (temple controlado), la red metalica fija sus dislocaciones, logrando un limite elastico que garantiza un retorno instantaneo sin holgura plastica permanente.
+Las marcas 14K, 18K y 21K indican el contenido de oro, pero no determinan por sí solas la rigidez ni la flexibilidad del plumín. También influyen los demás elementos de aleación, el grosor, la geometría, el tratamiento térmico y el diseño, que varían según el fabricante y el modelo. Por ello, no se deducen valores universales del módulo de Young o del límite elástico solo a partir de los quilates. El oro resiste la corrosión, pero el plumín sigue siendo una aleación; siga las instrucciones del fabricante sobre tinta y cuidado.
 
 ### 4.2 Punto de escritura de aleacion ultradura y tallado artesanal a mano
 
-Si el oro desnudo se frotase directamente contra las fibras del papel, se consumiria en pocos meses por desgaste abrasivo. Por ello, se suelda a la punta una esfera diminuta de aleacion refractaria, denominada **"Punto de escritura" (Tipping Pellet)**.
-
-```
-[Secuencia de sintesis y acabado del punto de aleacion dura]
-
-1. Pulvimetalurgia de metales refractarios (Aleacion Osmiridio / Rutenio):
-   - Mezcla osmio (Os), iridio (Ir), rutenio (Ru) y wolframio (W).
-   - Posee una dureza Mohs de 6,5 a 7,0, garantizando una resistencia al desgaste comparable al corindon e inercia quimica total.
-
-2. Soldadura por resistencia electrica de alta frecuencia:
-   - Se fija un pelet microscopico (0,5 a 1,5 mm de diametro) mediante una descarga electrica ultracorta en milisegundos.
-
-3. Hendido con disco de diamante ultrafino:
-   - Una sierra circular diamantada de pocas decenas de micras de grosor corta a alta velocidad el pelet y la lamina de oro al unisono.
-
-4. Modelado y lapeado manual por artesanos:
-   - Los maestros ajustadores (pen doctors) desbastan el punto sobre muelas rotatorias de cobre impregnadas con pastas de diamante, redondeando aristas hasta lograr domos perfectos.
-```
+En la punta del plumín se fija un material duro para reducir el desgaste. Su composición varía según el fabricante y la época; no debe suponerse que todos los puntos modernos contienen iridio u osmiridio. «Punta de iridio» también es un nombre histórico o convencional. Los métodos de fijación y pulido varían y sus detalles no siempre son públicos, por lo que aquí no se presentan una receta de polvo, dureza, duración de soldadura o tamaño como especificaciones universales.
 
 ### 4.3 Graduaciones de punto (EF a BB) y estilos de tallado: Stub y Naginata-Togi
 
@@ -292,7 +229,7 @@ A lo largo de decadas se concibieron multiples soluciones para repostar y alberg
 +--------------------+---------------+--------------------+---------------------------------------------------+
 | Embolo diferencial | Alta (1,5-2ml)| Moderado           | Sistema integral con tornillo reductor; Souveran  |
 +--------------------+---------------+--------------------+---------------------------------------------------+
-| Plunger al vacio   | Enorme (2-3ml)| Despiece complejo  | Golpe de piston que crea vacio; carga instantanea |
+| Plunger al vacio   | Enorme (según el modelo)| Despiece complejo  | Golpe de piston que crea vacio; carga instantanea |
 +--------------------+---------------+--------------------+---------------------------------------------------+
 | Cuentagotas directo| Gigante (3-5) | Requiere cautela   | Llenado con pipeta al barril; maxima capacidad    |
 +--------------------+---------------+--------------------+---------------------------------------------------+
@@ -305,14 +242,7 @@ Al desenroscar el culote trasero, el tornillo interno empuja el piston sellador 
 
 ### 5.2 Sistema plunger por vacio de Pilot (Custom 823)
 
-Instalado en el modelo insignia "Custom 823" de Pilot, este mecanismo perfecciona las patentes historicas Onoto en el ambito de la neumatica aplicada.
-
-1. Se libera la rosca del culote y se tira del vastago metalico de acero hacia atras en todo su recorrido.
-2. Al empujar el vastago hacia adelante, el sello conico comprime el aire frontal a la vez que genera un intenso vacio en la camara hermetica trasera.
-3. En cuanto el piston alcanza la cota final (donde la pared interna del barril presenta un ligero escalon ensanchado), el sello de aire se libera subitamente a traves de este canal de alivio.
-4. **Con un sonoro chasquido hidraulico ("whoosh"), la presion atmosferica inyecta mas de 2 mililitros de tinta al interior del barril en una fraccion de segundo!**
-
-Al apretar el culote, una valvula conica de goma en el extremo de la varilla obtura fisicamente el canal de comunicacion hacia el alimentador. Este seguro impide cualquier riesgo de derrame ante despresurizaciones en vuelos intercontinentales.
+Las instrucciones de Pilot para el Custom 823 indican que se tira del émbolo y se vuelve a empujar para aspirar tinta, y que se enrosque el capuchón trasero después de llenar y cuando no se use. Pilot advierte que los cambios de presión pueden causar fugas o salpicaduras y prohíbe usarlo en un avión. La tinta pigmentada Tsuwairo de Pilot tampoco es compatible con este modelo. Consulte las instrucciones vigentes; no presuponga una capacidad fija ni protección garantizada contra fugas. [Instrucciones de Pilot](https://www.pilot.co.jp/support/warranty/en/fountain/custom823.html).
 
 ---
 
@@ -407,25 +337,12 @@ Este proceso libera como subproducto acido sulfurico ($H_2SO_4$). En los legajos
 
 ---
 
-### 6.2 Quimica del mantenimiento y fisica del papel
+### 6.2 Limpieza y mantenimiento habitual
 
 Para preservar una estilografica a lo largo de toda una vida, resulta imprescindible conocer las reacciones de contacto entre tinta, metal y papel.
 
-```
-[Mecanismos de obstruccion quimica y protocolos de lavado]
+[MecaniSiga las instrucciones de cuidado de la pluma y la tinta; normalmente se empieza con agua limpia o tibia. Enjuague la tinta restante antes de cambiar de color o guardar la pluma durante mucho tiempo y no la desmonte a la fuerza. No use vitamina C, amoniaco ni limpiadores caseros ácidos o alcalinos con tintas ferrogálicas o pigmentadas, salvo recomendación expresa del fabricante. Para residuos persistentes, use un limpiador aprobado para el modelo o consulte al servicio técnico.
 
-1. Residuos de tinta de colorante seca:
-   - El solvente acuoso se evapora y los cristales de colorante taponan las ranuras del alimentador.
-   - Protocolo: Sumergir el bloque del plumin en agua tibia desmineralizada durante una noche entera; los cristales se disuelven por completo.
-
-2. Costras de tinta ferrogalica:
-   - El galato ferrico insoluble no se desprende con agua corriente.
-   - Protocolo quimico: Lavar con una solucion reductora benigna (acido ascorbico / vitamina C diluida en agua). El acido ascorbico reduce el Fe3+ insoluble a Fe2+ soluble, eliminando los depositos de raiz sin afectar los componentes.
-
-3. Coagulacion de tintas pigmentadas:
-   - Las nanoparticulas y los aglutinantes de resina polimerizan en una pelicula impermeable.
-   - Protocolo quimico: Emplear fluidos limpiadores alcalinos con tensoactivos anionicos y ligeras trazas de amoniaco para romper la atraccion coloidal.
-```
 
 ### 6.3 Fisica e ingenieria del papel para estilografica: Tomoe River y papel Foolscap
 
@@ -492,7 +409,6 @@ En el ultimo siglo, unas pocas firmas han alcanzado la inmortalidad gracias a su
 
 3. **Platinum Pen -- Union de pragmatismo tecnico y legado artesano**:
    - Fundada en 1919. Su modelo buque insignia "#3776 Century", bautizado en honor a los 3.776 metros de altitud del Monte Fuji, se concibio junto al escritor Haruo Umeda para satisfacer las particularidades caligraficas japonesas.
-   - Gracias al mecanismo "Slip & Seal", escribe con total frescura tras permanecer dos anos guardada. Destacan tambien sus plumines "Ultra Extra Fine" (UEF) y sus cuerpos artesanales en madera milenaria de cedro Yakusugi.
 
 ---
 

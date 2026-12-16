@@ -56,34 +56,11 @@ Risalah ini membedah secara menyeluruh dan sistematis: sejarah penemuan dari pat
 
 ## 2. Sejarah Penemuan dan Silsilah Inovasi Teknologi
 
-### 2.1 Tragedi Lewis Edson Waterman dan "Feed Tiga Alur Kapiler"
+### 2.1 Lewis Edson Waterman dan paten saluran kapiler tahun 1884
 
-Fajar teknologi pena bulu modern lahir dari sebuah kegagalan transaksi komersial yang dramatis.
+Kisah bahwa Waterman mulai menciptakan penanya setelah kebocoran tinta merusak kontrak bisnis sering diulang. Namun, belum ditemukan bukti sezaman yang mengonfirmasi peristiwa itu, sehingga kisah tersebut tidak semestinya dinyatakan sebagai fakta pasti. [Biografi EBSCO](https://www.ebsco.com/research-starters/history/lewis-waterman) juga menyebutnya sebagai anekdot yang diperdebatkan.
 
-Pada tahun 1883, **Lewis Edson Waterman**, seorang agen asuransi di New York, tengah menghadapi negosiasi penandatanganan polis bernilai raksasa. Demi menunjukkan profesionalisme, Waterman menyodorkan pena penampung tinta tercanggih saat itu kepada sang klien. Namun, saat pena menyentuh dokumen, tekanan internalnya bocor tak terkendali, menumpahkan genangan tinta pekat di atas surat kontrak yang berharga tersebut. Waterman bergegas kembali ke kantornya untuk menyiapkan dokumen pengganti, namun dalam waktu singkat itu, seorang agen kompetitor telah merebut klien tersebut dan menandatangani kontrak.
-
-Terpukul oleh kekalahan pahit tersebut, Waterman bertekad merancang pena yang tidak akan pernah bocor menetes ataupun macet kering.
-
-```
-[Dilema Fisika yang Dihadapi Waterman dan Terobosan Rekayasanya]
-
-  [Cacat Fatal pada Pena Kuno]
-  - Tinta mengalir semata-mata di bawah pengaruh gravitasi tanpa jalur masuk udara,
-    sehingga tabung bagian dalam membentuk ruang hampa (vakum) dan aliran tinta macet.
-  - Panas tubuh dari tangan menghangatkan udara di dalam barel, menyebabkan pemuaian termal
-    yang mendorong tinta keluar secara liar dan mengotori kertas.
-           │
-           ▼
-  [Paten Terobosan Waterman 1884: "The Three-Fissure Feed"]
-  - Membubut tiga celah kapiler mikro sejajar sehalus helai rambut pada feed berbahan ebonit.
-  - [Dinamika Kapiler Aliran Berlawanan Dua Fase]:
-    1. Melalui alur kapiler sempit, tinta cair mengalir secara spontan ke ujung nib berkat tegangan permukaan.
-    2. Pada saat yang sama, gelembung udara luar naik ke dalam tabung melalui alur di sebelahnya
-       untuk mengimbangi volume cairan yang keluar.
-    ──> Untuk pertama kalinya di dunia, tercapai keseimbangan otomatis Pertukaran Udara-Cair (Air-Liquid Exchange)!
-```
-
-Prinsip feed kapiler yang dipatenkan Waterman pada tahun 1884 menjadi fondasi mutlak bagi semua pena bulu modern hingga hari ini. Waterman dinobatkan sebagai "Bapak Pena Bulu Modern" dan membangun fondasi industri alat tulis global.
+Salah satu sumber primer yang dapat diperiksa ialah paten Amerika Serikat No. 293.545 milik Waterman, berjudul “Fountain-Pen”. Paten yang diterbitkan pada 12 Februari 1884 itu menjelaskan dan menggambarkan rancangan feed untuk mengatur aliran tinta. Lihat [teks patennya](https://patents.google.com/patent/US293545A/en). Perbaikan ini turut mengembangkan pena fountain yang praktis; mekanisme pena modern tidak semuanya berasal dari satu penemuan.
 
 ### 2.2 "Lucky Curve" Karya George Safford Parker
 
@@ -184,7 +161,7 @@ Di bagian bawah dan samping feed terukir puluhan bilah tipis melintang yang meny
 
 Pada pena bulu kelas atas (seperti Montblanc vintage atau pesanan khusus Sailor), bahan **"Ebonit (Karet Keras Tervulkanisasi)"** tetap menjadi pilihan utama untuk feed. Ebonit memiliki kebasahan permukaan (sudut kontak cairan $	heta$ sangat rendah) yang jauh lebih unggul dibandingkan plastik sintetis modern, membentuk meniskus cairan stabil yang menjamin aliran tinta tidak pernah putus.
 
-### 3.3 Mekanisme "Slip & Seal" Platinum Pen: Termodinamika Segel Kedap Udara Sempurna
+### 3.3 Mekanisme Slip & Seal Platinum
 
 Kelemahan historis terbesar dari pena bulu adalah: "Jika dibiarkan menganggur selama beberapa pekan, air pada tinta di dalam tutup pena akan menguap, menyebabkan nib mengering dan tersumbat kristal tinta". Bahkan pada tutup berulir konvensional, difusi uap air melalui celah mikroskopis ulir tidak dapat dihindari, sehingga pena standar akan macet total jika didiamkan selama 2 hingga 3 bulan.
 
@@ -208,9 +185,9 @@ Platinum Pen memecahkan dilema klasik ini pada tahun 2011 pada model andalan mer
   └───────────────────────────────────────────────┘
 ```
 
-Saat tutup diputar menutup, tutup bagian dalam berbahan resin lembut yang mengambang akan menyentuh bibir depan grip section. Putaran ulir selanjutnya memampatkan pegas heliks, memberikan tekanan aksial yang konstan dan merata, membentuk ruang hampa mikro yang tertutup rapat (Hermetic Seal) tanpa terpengaruh oleh seberapa kencang pengguna memutar tutup.
+Saat tutup terpasang, tutup bagian dalam mengelilingi grip section dan memperbaiki segel di sekitar nib sehingga membantu memperlambat pengeringan tinta. Platinum menyatakan bahwa tinta pada #3776 Century dirancang tetap dapat digunakan setelah sekitar dua tahun saat pena tertutup. Ini merupakan keterangan kinerja dari produsen; hasilnya bergantung pada penyimpanan, tinta, dan kondisi pena.
 
-Struktur rekayasa ini menghasilkan performa luar biasa: **meskipun pena diisi tinta dan disimpan tertutup selama 24 bulan, penguapan pelarut tinta ditekan di bawah beberapa persen saja, sehingga pena langsung menggores lancar sejak sentuhan pertama**. Berkat teknologi ini, tinta pigmen tahan air dan tinta nano-karbon yang rawan mengering kini dapat digunakan secara aman dan nyaman untuk penulisan sehari-hari.
+Keterangan ini tidak menjamin kompatibilitas dengan semua tinta, termasuk tinta pigmen, atau mencegah tinta kering dalam segala kondisi. Periksa petunjuk pena sebelum memilih tinta. [Penjelasan Platinum](https://www.platinum-pen.co.jp/en/slipseal/1000/).
 
 ---
 
@@ -220,57 +197,11 @@ Mata pena adalah "jiwa" dari sebuah pena bulu. Mengapa emas (Gold) tetap bertakh
 
 ### 4.1 Metalurgi Paduan Emas (14K, 18K, 21K) dan Modulus Young
 
-Emas murni (24K) terlalu lunak dan mudah mengalami deformasi plastis permanen akibat tekanan kecil. Oleh karena itu, mata pena selalu menggunakan paduan emas: 14K (kadar emas 58,5%), 18K (75,0%), dan 21K (87,5%), yang dipadukan secara presisi dengan perak (Ag) dan tembaga (Cu).
-
-```
-[Perbandingan Sifat Fisik dan Mekanis Material Logam Nib]
-
-┌─────────────────┬───────────┬──────────────┬───────────────┬────────────────────────┐
-│      Bahan      │ Kadar Emas│Modulus Young │Kekuatan Luluh │  Karakter Sensasi &   │
-│                 │           │    (GPa)     │     (MPa)     │   Dinamika Lentur      │
-├─────────────────┼───────────┼──────────────┼───────────────┼────────────────────────┤
-│ Baja Tahan Karat│    0,0%   │  sekitar 200 │   300 - 600   │ Sangat kaku, minim flex│
-├─────────────────┼───────────┼──────────────┼───────────────┼────────────────────────┤
-│ Emas 14K (14K)  │   58,5%   │  sekitar 110 │   450 - 650   │ Rasio emas lentur-kaku │
-├─────────────────┼───────────┼──────────────┼───────────────┼────────────────────────┤
-│ Emas 18K (18K)  │   75,0%   │  sekitar 95  │   350 - 500   │ Lembut, standar Eropa  │
-├─────────────────┼───────────┼──────────────┼───────────────┼────────────────────────┤
-│ Emas 21K (21K)  │   87,5%   │  sekitar 80  │   250 - 400   │ Sangat lentur dan peka │
-└─────────────────┴───────────┴──────────────┴───────────────┴────────────────────────┘
-```
-
-1. **Ketahanan Mutlak terhadap Korosi Kimia (Tahan Asam)**:
-   - Tinta tradisional (tinta iron gall klasik) bersifat sangat asam (pH 1,5 hingga 2,5). Ujung pena dari besi biasa atau kuningan akan teroksidasi, berkarat, dan hancur berlubang dalam beberapa pekan.
-   - Emas memiliki potensial reduksi standar yang sangat positif sehingga tidak melepaskan elektron untuk teroksidasi. Emas adalah satu-satunya logam mulia praktis yang mampu terendam dalam tinta kimia asam selama berabad-abad tanpa mengalami degradasi sedikit pun.
-
-2. **Modulus Young (Modulus Elastisitas) dan Daya Lenting Balik**:
-   - Modulus Young baja tahan karat mencapai sekitar 200 GPa, sedangkan paduan emas berkisar antara 80 hingga 110 GPa—hanya separuhnya. Artinya, pada ketebalan geometri yang sama, **nib emas melentur dua kali lebih fleksibel daripada baja**.
-   - Melalui proses penggulungan dingin (cold rolling) serta perlakuan panas presipitasi (annealing dan tempering), batas elastisitas paduan ditingkatkan secara drastis, menjamin nib dapat mekar lebar saat ditekan lalu membal seketika ke bentuk semula tanpa deformasi plastis permanen.
+Tanda 14K, 18K, dan 21K menunjukkan kadar emas, tetapi tidak sendirinya menentukan kekakuan atau kelenturan nib. Perilaku elastis dan rasa saat menulis juga dipengaruhi unsur paduan lain, ketebalan, geometri, perlakuan panas, dan desain yang berbeda menurut produsen dan model. Karena itu, nilai universal modulus Young atau kekuatan luluh tidak dapat disimpulkan dari kadar karat saja. Emas tahan korosi, tetapi nib emas tetap merupakan paduan; ikuti panduan tinta dan perawatan dari produsen.
 
 ### 4.2 Paduan Logam Mulia Superkeras pada Tipping dan Pengasahan Manual
 
-Meskipun paduan emas memiliki elastisitas dan ketahanan korosi yang prima, tingkat kekerasan fisiknya tergolong rendah. Jika bergesekan langsung dengan serat mineral kertas yang abrasif, ujung emas akan aus terkikis dalam hitungan bulan. Oleh karena itu, sebuah bola paduan logam mulia superkeras yang disebut **"Tipping Pellet (Pelet Ujung Nib)"** dilas pada ujungnya.
-
-```
-[Rangkaian Proses Pembuatan dan Pembentukan Ujung Tipping]
-
-1. Metalurgi Serbuk Logam Mulia (Paduan Osmiridium / Rutenium):
-   - Memadukan logam-logam tahan api golongan platina dengan titik leleh dan densitas ekstrem:
-     osmium (Os), iridium (Ir), rutenium (Ru), dan tungsten (W).
-   - Memiliki kekerasan Mohs 6,5 hingga 7,0, mendekati batu corundum (safir), serta tahan zat kimia netral.
-
-2. Pengelasan Resistansi Listrik Mikro Frekuensi Tinggi:
-   - Pelet mikro berdiameter 0,5 hingga 1,5 mm diposisikan secara presisi pada pucuk nib emas,
-     kemudian dileburkan seketika dengan denyut pelepasan listrik dalam hitungan milidetik.
-
-3. Pemotongan Celah dengan Piringan Intan Supertipis:
-   - Piringan pemotong ultra-tipis berkecepatan tinggi yang dilapisi serbuk intan (tebal puluhan mikron)
-     membelah pelet tipping keras beserta pelat emas tepat di garis tengah simetris.
-
-4. Pengasahan Manual dan Pemolesan Halus (Grinding & Lapping):
-   - Pengrajin ahli (Nib Doctor) menempelkan ujung nib pada piringan tembaga berputar yang diolesi pasta intan,
-     mengasah sudut-sudutnya dari berbagai orientasi spasial untuk membentuk permukaan bola mikro sempurna.
-```
+Bahan keras dipasang pada ujung nib untuk mengurangi keausan. Komposisinya berbeda menurut produsen dan masa; tidak semua tipping modern dapat diasumsikan mengandung iridium atau osmiridium. “Titik iridium” juga merupakan sebutan historis atau umum. Cara pemasangan dan penggerindaan berbeda dan rinciannya tidak selalu dipublikasikan, sehingga resep serbuk, kekerasan, durasi las, atau ukuran tertentu tidak disajikan sebagai spesifikasi universal.
 
 ### 4.3 Lebar Goresan (EF hingga BB) dan Filosofi Asahan: Mekanika Stub dan Naginata-Togi
 
@@ -299,7 +230,7 @@ Sepanjang sejarah evolusi pena bulu, beragam mekanisme mekanis canggih diciptaka
 ├───────────────────┼──────────────┼───────────────┼────────────────────────────────────────┤
 │ Piston Sekrup Dif.│ Besar (1,5-2ml│ Sedang        │ Piston terintegrasi dalam bodi (Souveran│
 ├───────────────────┼──────────────┼───────────────┼────────────────────────────────────────┤
-│ Vakum Plunger     │ Raksasa (2-3ml│ Cukup Rumit   │ Tarikan piston hisap sekali dorong penuh│
+│ Vakum Plunger     │ Raksasa (berbeda menurut model│ Cukup Rumit   │ Tarikan piston hisap sekali dorong penuh│
 ├───────────────────┼──────────────┼───────────────┼────────────────────────────────────────┤
 │ Penetes (Eyedropper)│ Luar Biasa (3-5│ Rawan Bocor   │ Bodi langsung jadi tangki, kapasitas max│
 └───────────────────┴──────────────┴───────────────┴────────────────────────────────────────┘
@@ -312,15 +243,7 @@ Saat kenop belakang diputar berlawanan arah jarum jam, poros ulir diferensial me
 
 ### 5.2 Sistem Pengisian Vakum Plunger Pilot (Custom 823)
 
-Sistem plunger vakum pada model andalan Pilot "Custom 823" adalah perwujudan agung dari fisika vakum atmosfer.
-
-1. Buka ulir kenop belakang dan tarik batang baja tahan karat beserta kepala piston kerucutnya mundur sepenuhnya.
-2. Celupkan mata pena ke dalam cairan tinta, lalu dorong batang logam ke depan dengan tekanan stabil.
-3. Selama paruh pertama kayuhan, kepala piston menekan udara di depannya sambil menciptakan ruang vakum hampa udara yang pekat di belakangnya.
-4. Tepat saat kepala piston mencapai zona pelepas di ujung bawah laras (di mana diameter dalam dinding sedikit melebar), segel udara terlepas seketika dan ruang vakum di belakang terhubung dengan ruang depan.
-5. **Disertai bunyi hidrolik khas "whoosh", tekanan atmosfer luar memaksa hingga 2,2 ml tinta menyembur masuk mengisi seluruh rongga bening dalam sekejap mata!**
-
-Sistem ini juga dilengkapi katup pengaman: saat kenop belakang dikencangkan rapat, segel karet di ujung batang menutup rapat saluran tinta ke grip section (Safety Valve). Bahkan saat terjadi dekompresi mendadak di kabin pesawat terbang pada penerbangan lintas benua, ekspansi udara internal terkunci rapat di dalam tangki, mencegah kebocoran secara mutlak.
+Petunjuk Pilot Custom 823 menjelaskan bahwa batang plunger ditarik lalu didorong kembali untuk menyedot tinta; kenop belakang harus dikencangkan setelah pengisian dan saat pena tidak digunakan. Pilot memperingatkan bahwa perubahan tekanan dapat menyebabkan tinta bocor atau menyembur, serta menyatakan pena ini tidak boleh digunakan di pesawat. Tinta pigmen Tsuwairo dari Pilot juga tidak kompatibel dengan model ini. Ikuti petunjuk terbaru dan jangan menganggap kapasitas tetap atau perlindungan kebocoran terjamin. [Petunjuk Pilot](https://www.pilot.co.jp/support/warranty/en/fountain/custom823.html).
 
 ---
 
@@ -421,27 +344,12 @@ Namun, reaksi ini menghasilkan asam sulfat bebas ($H_2SO_4$) sebagai produk samp
 
 ---
 
-### 6.2 Kimia Perawatan Pena dan Rekayasa Fisika Kertas
+### 6.2 Pembersihan dan perawatan rutin
 
 Merawat pena bulu agar awet seumur hidup menuntut pemahaman mendalam tentang interaksi kimia antara tinta, logam, dan serat kertas.
 
-```
-[Mekanisme Kimia Penyumbatan dan Protokol Pembersihan]
+[Mekanisme KIkuti petunjuk perawatan untuk pena dan tinta yang digunakan; biasanya pembersihan dimulai dengan air bersih atau suam-suam kuku. Bilas sisa tinta sebelum mengganti warna atau menyimpan pena lama, dan jangan membongkarnya dengan paksa. Jangan gunakan vitamin C, amonia, atau pembersih asam/basa racikan sendiri untuk tinta iron-gall atau pigmen kecuali produsen menganjurkannya secara tegas. Untuk sisa yang membandel, gunakan pembersih yang disetujui bagi model tersebut atau hubungi layanan produsen.
 
-1. Kerak Tinta Pewarna Kering:
-   - Pelarut menguap dan kristal pewarna mengendap di celah feed.
-   - Solusi: Rendam grip dan nib dalam air deionisasi murni bersuhu ruangan semalaman; kristal akan larut kembali sepenuhnya.
-
-2. Kerak Tinta Besi Empedu:
-   - Polimer feri galat tak larut mengendap dan tidak bisa hilang hanya dengan bilasan air.
-   - Solusi Kimia: Gunakan larutan pereduksi ringan (larutan encer asam askorbat / vitamin C).
-     Asam askorbat mereduksi Fe3+ tak larut kembali menjadi Fe2+ yang larut air, mengurai sumbatan seketika.
-
-3. Kerak Tinta Pigmen/Karbon:
-   - Partikel karbon nano dan pengikat resin akrilik menggumpal kuat secara ireversibel.
-   - Solusi Kimia: Gunakan cairan pembersih pena alkalin khusus (mengandung surfaktan anionik dan amonium hidroksida encer)
-     untuk memecah gumpalan koloid dan membilasnya keluar.
-```
 
 ### 6.3 Rekayasa Material Kertas Khusus Pena Bulu: Tomoe River dan Kertas Foolscap
 
@@ -508,10 +416,8 @@ Perjalanan sejarah selama satu abad telah melahirkan rumah-rumah produksi pena l
 
 3. **Platinum Pen ―― Harmoni Utilitas Modern dan Warisan Tradisional**:
    - Didirikan pada tahun 1919. Model andalannya "#3776 Century", yang dinamai berdasarkan ketinggian Gunung Fuji (3.776 meter), dikembangkan bersama novelis Haruo Umeda demi menciptakan pena paling ideal untuk aksara Asia.
-   - Mekanisme paten "Slip & Seal" menjamin kepraktisan tanpa rasa waswas tinta mengering bagi pengguna kasual. Platinum juga termasyhur berkat mata pena ultra-halus "Ultra Extra Fine (UEF)" serta bodi eksklusif dari kayu cedar kuno Yakusugi dan pernis Izumo Urushi.
 
 ---
-
 ### 7.3 Teknologi Penyetelan Mikro "Nib Doctor" dan Puncak Kriya Maki-e
 
 Pena bulu bermutu tinggi yang baru keluar dari lini perakitan pabrik pada hakikatnya barulah sebuah kerangka setengah jadi. Melalui sentuhan tangan ahli "Dokter Pena (Nib Doctor / Nibmeister)" yang mengkalibrasi parameter mikro sesuai ukuran tangan, sudut pegangan, dan kecepatan goresan pemiliknya, pena tersebut baru benar-benar bermetamorfosis menjadi "senjata pamungkas".
