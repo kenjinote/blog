@@ -54,8 +54,6 @@ Bloch的报告称，JDK版本中的这个缺陷直到造成实际程序故障并
 
 为什么通用分析器不能对每个程序 $P$ 和每个输入都判定程序是否会终止？停机问题排除了对所有程序和输入都始终终止并给出正确答案的判定器。莱斯定理将这一限制推广到程序所计算部分函数的非平凡外延性质：
 
-<strong>阿兰·图灵的停机问题（Halting Problem, 1936）</strong>与<strong>亨利·戈登·莱斯的莱斯定理（Rice's Theorem, 1953）</strong>给出了否定回答：
-
 $$\text{定理（Rice, 1953）：部分可计算函数的任何非平凡外延性质 } \mathcal{S} \text{ 都不可判定。}$$
 
 ([Stanford Encyclopedia of Philosophy: Recursive Functions, §3.2](https://plato.stanford.edu/archives/sum2025/entries/recursive-functions/index.html#Undecidability))

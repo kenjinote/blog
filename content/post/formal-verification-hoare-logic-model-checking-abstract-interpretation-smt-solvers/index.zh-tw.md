@@ -54,8 +54,6 @@ Bloch的報告指出，JDK版本中的這項缺陷直到造成實際程式故障
 
 為何通用分析器不能對每個程式 $P$ 和每個輸入都判定程式是否會終止？停機問題排除了對所有程式與輸入都永遠終止並給出正確答案的判定器。萊斯定理將此限制推廣至程式所計算部分函數的非平凡外延性質：
 
-<strong>艾倫·圖靈的停機問題（Halting Problem, 1936）</strong>與<strong>亨利·戈登·萊斯的萊斯定理（Rice's Theorem, 1953）</strong>給出了否定回答：
-
 $$\text{定理（Rice, 1953）：部分可計算函數的任何非平凡外延性質 } \mathcal{S} \text{ 都不可判定。}$$
 
 ([Stanford Encyclopedia of Philosophy: Recursive Functions, §3.2](https://plato.stanford.edu/archives/sum2025/entries/recursive-functions/index.html#Undecidability))
