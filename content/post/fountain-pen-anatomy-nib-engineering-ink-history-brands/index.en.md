@@ -64,31 +64,11 @@ One verifiable primary source is Waterman’s U.S. Patent No. 293,545, titled �
 
 ### 2.2 George Safford Parker's "Lucky Curve"
 
-In 1888, in Janesville, Wisconsin, telegraphy instructor **George Safford Parker** founded the Parker Pen Company under the guiding maxim: "Make a better pen and people will buy it." Observing that users frequently suffered ink stains when removing pens from vest pockets, Parker patented the legendary **"Lucky Curve"** feed in 1894.
-
-```
-[Parker's Lucky Curve Anti-Leak Drainage Mechanism]
-
-[Conventional Straight Feed]
-  - When stored vertically in a pocket, residual ink remained suspended within the feed channels.
-  - Body heat radiated into the barrel, expanding internal air and pushing trapped ink into the cap cavity.
-           |
-           v
-[Lucky Curve Curved Feed]
-  - The tail end of the ebonite feed was curved gracefully like a swan's neck, contacting the interior wall of the reservoir.
-  - When the pen was held upright, capillary attraction drew residual ink in the feed back down along the barrel wall into the reservoir (capillary drainage).
-  --> Created a dependable, leak-free "safety pen" for the mobile gentleman!
-```
-
-This innovation propelled Parker into rapid prominence. In the 1920s, Parker introduced the bold, oversized orange-red "Duofold" in durable Permanite celluloid, capturing the spirit of the Jazz Age.
+George Safford Parker founded his pen company in 1888 and patented the Lucky Curve feed in 1894. Its curved feed was designed to draw surplus ink back into the barrel and reduce leakage. Parker describes the feature as returning excess ink from the feed during storage; it should not be generalized into a guarantee that pens never leak. [Parker history](https://www.parkerpen.com/legacy.html).
 
 ### 2.3 Pelikan and Theodor Kovacs' Differential-Screw Piston Mechanism
 
-Until the late 1920s, fountain pens relied either on eyedropper filling or rubber sacs compressed by internal metal levers. Rubber sacs were fragile; the acidic components of inks caused them to embrittle, harden, and rupture within a few years, and their internal volume was modest.
-
-In 1929, **Pelikan**, an established German chemical and ink manufacturer in Hannover, acquired the patent rights of Hungarian engineer **Theodor Kovacs** and unveiled the world's first fountain pen equipped with a **"Differential-Screw Piston Mechanism."**
-
-This assembly utilized two coaxial screw threads with differing pitches on a central spindle. A slight rotation of the blind cap drove the piston seal smoothly across a long cylinder stroke. By abolishing rubber sacs and turning the entire barrel into an ink reservoir, Pelikan doubled to tripled ink capacity while delivering unprecedented airtightness and structural longevity. This design formed the direct engineering archetype for the modern Pelikan Souveran and Montblanc Meisterstuck lines.
+Pelikan says it acquired Hungarian engineer Theodor Kovacs’s patented differential-piston mechanism and launched its first fountain pen using the system in 1929. This was a key milestone in Pelikan’s product history, but it is not the same as being the first piston-filling mechanism of any kind. This account is limited to what the manufacturer documents rather than presenting a single origin story for all piston fillers. [Pelikan’s 90th-anniversary report](https://www.pelikan.com/images/assets/picb/Annual_Report_2019_Part_1.pdf?download=).
 
 ---
 

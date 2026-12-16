@@ -28,12 +28,13 @@
     "Reviewed the ink-type overview and iron-gall section against conservation-science references. Replaced universal clogging, fixed-pH, single-reaction, permanent-waterproofing, and nib-corrosion claims with qualified product-specific guidance and a distinction between historical paper degradation and modern fountain-pen inks. Localized the corrections and references in all 13 editions.",
     "Rechecked numbered heading sequences and fenced code block balance after the corrections: all 13 editions have the same 28 numbered headings and 20 balanced fence delimiters.",
     "Reviewed the paper section against SAKAE Technical Paper and Tsubame Note product information. Removed unsupported claims that paper prevents bleed-through/feathering entirely and that modern Foolscap products share one historical specification; qualified paper performance by paper version, ink, and pen, and added localized maker references in all 13 editions.",
-    "Checked the Sailor, Pilot, and Platinum history and product claims in subsection 7.2 against company sources. Replaced claims about gold allergy risk and unsupported promotional guarantees with bounded descriptions, distinguished the 1963 rotary Capless from the 1964 knock model, and added localized primary-source links in all editions."
+    "Checked the Sailor, Pilot, and Platinum history and product claims in subsection 7.2 against company sources. Replaced claims about gold allergy risk and unsupported promotional guarantees with bounded descriptions, distinguished the 1963 rotary Capless from the 1964 knock model, and added localized primary-source links in all editions.",
+    "Checked the Parker Lucky Curve and Pelikan/Kovacs history against manufacturer sources. Removed absolute leak-proof language and narrowed the 1929 claim to Pelikan’s first pen using Kovacs’s patented differential-piston system, without claiming the first piston mechanism overall. Added localized citations in all 13 editions."
   ],
   "checks": {
     "meaning": {
       "status": "partial",
-      "note": "Confirmed and corrected high-impact claims in all editions and the reviewed ink, paper, care, and three Japanese-brand sections. Complete sentence-level comparison of the entire article remains pending."
+      "note": "Corrected high-impact claims across all editions and fact-checked the reviewed history, nib, Pilot, ink, paper, and care sections. Full sentence-level comparison of the entire article remains pending."
     },
     "terminology": {
       "status": "partial",
@@ -49,7 +50,7 @@
     },
     "links": {
       "status": "partial",
-      "note": "Added localized links to manufacturer and conservation sources in each edition; link parity and factual review of the remaining brand/history sections are pending."
+      "note": "Primary and conservation citations are present across all editions for the sections reviewed so far. Remaining brand/history claims and full link parity still need review."
     }
   },
   "findings": [
@@ -61,15 +62,16 @@
     "The ink overview treated dye ink as guaranteed not to clog and pigment ink as universally waterproof; such outcomes depend on product formulation and use.",
     "The iron-gall chemistry section conflated variable historical recipes and document-conservation findings with all modern fountain-pen inks; fixed pH, corrosion, and permanence claims were removed.",
     "The paper section described zero bleed/feathering and presented Foolscap as one uniform paper type; maker sources support product-specific descriptions, while writing results vary by paper, ink, and pen.",
-    "The Sailor/Pilot/Platinum showcase overstated the relationship between gold purity, nib flexibility, and allergy risk and blurred the original rotary Capless with the later knock mechanism; these were corrected against manufacturer histories."
+    "The Sailor/Pilot/Platinum showcase overstated the relationship between gold purity, nib flexibility, and allergy risk and blurred the original rotary Capless with the later knock mechanism; these were corrected against manufacturer histories.",
+    "The Lucky Curve text claimed absolute leak prevention, and the Pelikan account conflated the 1929 product milestone with the first piston filler overall. Both claims were narrowed to manufacturer-supported descriptions."
   ],
   "limitations": [
     "This is a partial claim correction, not a completed translation review. No translation has been marked reviewed in the ledger.",
-    "Meaning and wording have not yet been compared sentence by sentence across the full 13 editions. Remaining historical mechanism claims (including Pelikan/Kovacs), the global-brand profiles, materials, formulas, remaining tables, links, and localization still need review.",
+    "Meaning and wording have not yet been compared sentence by sentence across the full 13 editions. Remaining global-brand profiles, material history, formulas, tables, links, and localization still need review.",
     "The material is AI-generated or AI-edited and still requires native-language editorial review.",
     "Thai edition is absent and was not reviewed."
   ],
-  "nextAction": "Continue with the remaining history and brand sections, verify each named fact against primary sources, then compare and correct every remaining passage in Japanese and all 12 existing translations before any edition-level ledger review.",
+  "nextAction": "Proceed through the remaining global-brand and materials sections, verify each specific claim, and compare all remaining prose and technical blocks across the 13 editions before recording any edition as fully reviewed.",
   "renderedBuildCheck": {
     "date": "2026-12-17",
     "build": "Earlier structural milestone: Hugo article-slice build exit 0 with 13 pages. Current static checks pass for matching numbered headings, balanced fenced blocks, and new source links; current edits have not yet had a rendered build.",

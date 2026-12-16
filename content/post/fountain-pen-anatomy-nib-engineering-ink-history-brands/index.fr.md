@@ -64,32 +64,11 @@ Une source primaire vérifiable est le brevet américain no 293 545 de Waterman,
 
 ### 2.2 Le conduit "Lucky Curve" de George Safford Parker
 
-En 1888, a Janesville dans le Wisconsin, l'instructeur en telegraphie **George Safford Parker** fonda la Parker Pen Company anime par cette conviction : "Fabriquez un meilleur stylo et les gens l'achèteront." Constate que les usagers tachaient invariablement leurs gilets au moment de sortir leur stylo de la poche, Parker breveta en 1894 son celebre conduit incurve baptise **"Lucky Curve"**.
-
-```
-[Mecanisme de drainage anti-fuite du Lucky Curve de Parker]
-
-[Conduit rectiligne conventionnel]
-  - Conserve verticalement dans la poche, l'encre residuelle stagne dans les rainures du conduit.
-  - La chaleur corporelle dilate l'air du fût et pousse cette encre retenue dans la cavite du capuchon.
-           |
-           v
-[Conduit incurve Lucky Curve]
-  - La queue du conduit en ebonite s'incurve en col de cygne et vient s'appuyer contre la paroi interne du réservoir.
-  - Dès que le stylo est replace a la verticale, l'attraction capillaire aspire l'encre residuelle du conduit
-    le long de la paroi interne pour la renvoyer dans le corps (drainage capillaire).
-  --> La garantie d'un stylo de securite etanche dans toutes les poches !
-```
-
-Cette avancee technique fulgurante assura l'essor triomphal de Parker, aboutissant dans les annees 1920 a la creation du mythique "Duofold" en celluloïd rouge-orange Permanite, incarnation de l'ère du Jazz.
+George Safford Parker a fondé son entreprise de stylos en 1888 et breveté l’alimentation Lucky Curve en 1894. Sa forme courbe devait ramener l’excédent d’encre dans le corps et réduire les fuites. Parker explique que le dispositif renvoie l’encre excédentaire du conduit lors du rangement ; cela ne garantit pas qu’un stylo ne fuira jamais. [Histoire de Parker](https://www.parkerpen.com/legacy.html).
 
 ### 2.3 Pelikan et le mécanisme a piston a vis differentielle de Theodor Kovacs
 
-Jusqu'a la fin des annees 1920, le remplissage des stylos reposait soit sur le versement direct a la pipette, soit sur des vessies en caoutchouc comprimees au moyen d'un levier lateral. Ces sacs en latex durcissaient et se fendaient sous l'effet de l'acidite des encres, et offraient une autonomie reduite.
-
-En 1929, la venerable firme de chimie et d'encres **Pelikan**, etablie a Hanovre, racheta le brevet de l'ingenieur hongrois **Theodor Kovacs** et commercialisa le premier stylo-plume a **"mecanisme de piston a vis differentielle"**.
-
-Ce dispositif reposait sur un axe filete pourvu de deux pas de vis distincts. Une fraction de rotation du bouton terminal entraînait la translation douce et rapide du piston sur une longue course. En transformant le fût entier en reservoir et en supprimant le sac de caoutchouc, Pelikan multiplia par deux ou trois la quantite d'encre embarquee, tout en assurant une hermeticite et une longevite exceptionnelles. Cette conception demeure le modèle direct des collections Pelikan Souveran et Montblanc Meisterstuck.
+Pelikan indique avoir acquis le brevet du mécanisme à piston différentiel de l’ingénieur hongrois Theodor Kovacs et avoir lancé en 1929 son premier stylo-plume équipé de ce système. Cette étape est importante dans l’histoire des produits Pelikan, mais ne signifie pas qu’il s’agissait du tout premier mécanisme de remplissage à piston. Le propos se limite ici à ce que le fabricant documente. [Rapport de Pelikan pour le 90e anniversaire](https://www.pelikan.com/images/assets/picb/Annual_Report_2019_Part_1.pdf?download=).
 
 ---
 

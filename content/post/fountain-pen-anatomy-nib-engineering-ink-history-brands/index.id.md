@@ -64,33 +64,11 @@ Salah satu sumber primer yang dapat diperiksa ialah paten Amerika Serikat No. 29
 
 ### 2.2 "Lucky Curve" Karya George Safford Parker
 
-Pada tahun 1888, di Janesville, Wisconsin, seorang instruktur telegrafi dan guru bernama **George Safford Parker** mendirikan Parker Pen Company dengan moto: "Buatlah pena yang lebih baik, maka orang-orang akan mencarinya." Pada tahun 1894, Parker mematenkan desain feed legendaris bernama **"Lucky Curve"**.
-
-```
-[Mekanisme Drainase Anti-Bocor "Lucky Curve" Parker]
-
-[Feed Lurus Konvensional]
-  - Ketika pena disimpan tegak di saku rompi, sisa tinta masih tertahan di saluran feed.
-  - Suhu tubuh merambat ke dalam tabung, memuaiakan udara internal dan mendorong sisa tinta
-    keluar mengotori bagian dalam tutup pena dan pakaian.
-           │
-           ▼
-[Feed Melengkung "Lucky Curve"]
-  - Ekor feed ebonit dibengkokkan menyerupai leher angsa, menyentuh dinding dalam tabung penampung.
-  - Begitu pena ditegakkan di saku, gaya tarik kapiler di titik kontak dinding secara otomatis
-    menyedot sisa tinta kembali ke dalam tabung penampung (efek drainase kapiler).
-  ──> Terciptalah pena portabel yang aman dan tidak akan menodai pakaian di saku!
-```
-
-Inovasi ini mengantarkan Parker menuju kesuksesan besar, hingga pada dekade 1920-an mereka meluncurkan pena besar berbahan seluloid merah karang cerah bernama "Duofold", yang menjadi simbol budaya era Jazz (Jazz Age).
+George Safford Parker mendirikan perusahaan penanya pada 1888 dan mematenkan feed Lucky Curve pada 1894. Bentuk melengkungnya dirancang untuk menarik kelebihan tinta kembali ke badan pena dan mengurangi kebocoran. Parker menjelaskan bahwa mekanisme ini mengembalikan tinta berlebih dari feed saat disimpan; hal itu bukan jaminan bahwa pena tidak akan pernah bocor. [Sejarah Parker](https://www.parkerpen.com/legacy.html).
 
 ### 2.3 Pelikan dan Theodor Kovacs: Mekanisme Piston Sekrup Diferensial
 
-Hingga pertengahan 1920-an, pengisian tinta pena bulu didominasi oleh metode penetes (eyedropper) langsung atau kantong karet (sac) yang ditekan tuas logam. Namun, kantong karet alam cepat mengeras, rapuh, dan pecah dalam beberapa tahun akibat zat asam tinta, serta kapasitas penampungannya sangat minim.
-
-Pada tahun 1929, produsen bahan kimia dan tinta terkemuka di Hannover, Jerman, **Pelikan**, membeli paten milik insinyur Hungaria **Theodor Kovacs** dan merilis pena bulu pertama di dunia yang dilengkapi dengan **"Mekanisme Piston Sekrup Diferensial (Differential-Screw Piston Mechanism)"**.
-
-Mekanisme ini memanfaatkan dua poros sekrup koaksial dengan jarak ulir (pitch) berbeda. Hanya dengan sedikit memutar kenop belakang, kepala piston dapat bergerak maju-mundur dengan kayuhan panjang dan mulus di dalam silinder. Dengan menghilangkan kantong karet dan menjadikan seluruh dinding dalam bodi pena sebagai penampung tinta langsung, kapasitas tinta berlipat ganda 2 hingga 3 kali lipat, sementara kekedapan udara dan ketahanan mekanisnya melonjak drastis. Struktur ini menjadi purwarupa langsung bagi sistem piston Pelikan Souveran dan Montblanc Meisterstuck modern.
+Pelikan menyatakan bahwa mereka memperoleh paten mekanisme piston diferensial dari insinyur Hungaria Theodor Kovacs dan meluncurkan pena fountain pertama mereka yang memakai sistem tersebut pada 1929. Ini merupakan tonggak penting dalam sejarah produk Pelikan, tetapi bukan berarti mekanisme pengisian piston pertama dari jenis apa pun. Uraian ini dibatasi pada keterangan yang didokumentasikan produsen. [Laporan peringatan 90 tahun Pelikan](https://www.pelikan.com/images/assets/picb/Annual_Report_2019_Part_1.pdf?download=).
 
 ---
 

@@ -64,32 +64,11 @@ Uma fonte primária verificável é a patente norte-americana nº 293.545 de Wat
 
 ### 2.2 O "Lucky Curve" de George Safford Parker
 
-Em 1888, em Janesville, Wisconsin, o instrutor de telegrafia **George Safford Parker** fundou a Parker Pen Company sob o lema: "Construa uma caneta melhor e as pessoas a comprarao". Ciente de que os cavalheiros manchavam habitualmente seus coletes ao retirar as canetas do bolso, Parker patenteou em 1894 o seu celebre alimentador curvo **"Lucky Curve"**.
-
-```
-[Mecanismo de drenagem capilar anti-vazamento Lucky Curve da Parker]
-
-[Alimentador reto tradicional]
-  - Quando guardada na vertical no bolso, restava tinta estagnada nas ranhuras do alimentador.
-  - O calor do corpo expandia o ar do barril, empurrando essa tinta residuaria para o interior da tampa.
-           |
-           v
-[Alimentador curvo Lucky Curve]
-  - A cauda do alimentador de ebonite curvava-se em pescoco de cisne, encostando
-    na parede interna da câmara do reservatorio.
-  - Ao colocar a caneta em pe, a atracao capilar sugava a tinta acumulada de volta para o barril (drenagem capilar).
-  --> Nascia uma caneta de seguranca limpa para o homem em movimento!
-```
-
-Essa inovacao propulsou a expansao da Parker, culminando na decada de 1920 no lancamento da monumental "Duofold" em celuloide Permanite vermelho-coral, icone estetico da Era do Jazz.
+George Safford Parker fundou sua empresa de canetas em 1888 e patenteou o alimentador Lucky Curve em 1894. Seu formato curvo foi projetado para devolver o excesso de tinta ao corpo e reduzir vazamentos. A Parker descreve o sistema como uma forma de recolher a tinta excedente do alimentador durante o armazenamento; isso não garante ausência total de vazamentos. [História da Parker](https://www.parkerpen.com/legacy.html).
 
 ### 2.3 A Pelikan e o mecanismo de embolo com rosca diferencial de Theodor Kovacs
 
-Ate o final dos anos 1920, o abastecimento de tinta dependia de conta-gotas manuais ou de sacos internos de latex espremidos por alavancas de metal. Esses sacos de borracha deterioravam-se, endureciam e rompiam em poucos anos sob o ataque dos acidos da tinta, alem de oferecerem uma capacidade de armazenamento reduzida.
-
-Em 1929, a tradicional casa quimica e de tintas de Hannover, **Pelikan**, adquiriu a patente do engenheiro hungaro **Theodor Kovacs** e lancou a primeira caneta-tinteiro dotada de **"mecanismo de embolo com rosca diferencial"**.
-
-Esse mecanismo empregava um eixo com dois passos de rosca helicoidais de inclinacao desigual. Uma rotacao minima do botao traseiro acionava o embolo vedante em um curso longo dentro do cilindro. Ao dispensar o saco de latex e transformar todo o barril no proprio tanque, a Pelikan multiplicou por duas a tres vezes a autonomia de tinta, garantindo durabilidade e estanqueidade exemplares. Essa concepcao estrutural serviu de modelo direto para as linhas Pelikan Souveran e Montblanc Meisterstuck.
+A Pelikan informa que adquiriu a patente do mecanismo de pistão diferencial do engenheiro húngaro Theodor Kovacs e lançou em 1929 sua primeira caneta-tinteiro com esse sistema. Foi um marco na história de produtos da Pelikan, mas não significa que tenha sido o primeiro mecanismo de enchimento por pistão de qualquer tipo. A descrição se limita ao que a fabricante documenta. [Relatório de 90 anos da Pelikan](https://www.pelikan.com/images/assets/picb/Annual_Report_2019_Part_1.pdf?download=).
 
 ---
 

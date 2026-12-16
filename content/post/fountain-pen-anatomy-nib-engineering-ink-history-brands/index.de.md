@@ -64,31 +64,11 @@ Eine überprüfbare Primärquelle ist Watermans US-Patent Nr. 293,545 mit dem Ti
 
 ### 2.2 George Safford Parkers "Lucky Curve"
 
-Im Jahr 1888 gruendete der Telegrafielehrer **George Safford Parker** in Janesville, Wisconsin, die Parker Pen Company unter der Devise: "Baue einen besseren Fuellhalter, und die Menschen werden ihn kaufen." Da Füllhalterbesitzer beim Transport in der Westentasche regelmaessig unter verschmutzten Kappen litten, patentierte Parker 1894 seinen legendaeren **"Lucky Curve"**-Tintenleiter.
-
-```
-[Parkers Lucky-Curve-Ruecksaugmechanismus]
-
-[Konventioneller gerader Tintenleiter]
-  - Beim aufrechten Tragen in der Tasche verblieb Resttinte in den Leiterkanaelen.
-  - Koerperwaerme dehnte die Luft im Schaft aus und trieb die gefangene Tinte in die Kappenkavitaet.
-           |
-           v
-[Lucky Curve Gebogener Tintenleiter]
-  - Das hintere Ende des Ebonit-Leiters war wie ein Schwanenhals geschwungen und beruehrte die Schaftinnenwand.
-  - Stand der Halter aufrecht, zog die Kapillarkraft die im Leiter verbliebene Tinte entlang der Innenwand zurueck in das Reservoir (kapillare Drainage).
-  --> Die Geburtsstunde eines verlaesslichen, klecksfreien Sicherheitshalters!
-```
-
-Diese Entwicklung liess Parker rasant expandieren. In den 1920er Jahren praegte das Unternehmen mit dem uebergrossen, korallenroten "Duofold" aus bruchfestem Permanite-Zelluloid das Lebensgefuehl des Jazz-Zeitalters.
+George Safford Parker gründete 1888 sein Schreibgeräteunternehmen und ließ 1894 den Lucky-Curve-Tintenleiter patentieren. Seine gebogene Form sollte überschüssige Tinte zurück in den Schaft führen und so Auslaufen verringern. Parker beschreibt die Rückführung von Tinte aus dem Tintenleiter während der Lagerung; eine Garantie, dass ein Füllhalter niemals ausläuft, folgt daraus nicht. [Parker-Geschichte](https://www.parkerpen.com/legacy.html).
 
 ### 2.3 Pelikan und Theodor Kovacs' Differenzial-Schraubenkolbenmechanik
 
-Bis Ende der 1920er Jahre dominierten Fuellhalter mit Pipettenfuellung (Eyedropper) oder innenliegenden Gummischlaeuchen, die ueber Hebelhebel komprimiert wurden. Diese Gummischlaeuche versproedeten jedoch durch die Saeuren der Tinten rasch und besassen nur geringe Fuellmengen.
-
-Im Jahr 1929 erwarb der hannoversche Traditionshersteller fuer Tinten und Chemie, **Pelikan**, die Patentrechte des ungarischen Ingenieurs **Theodor Kovacs** und praesentierte den weltweit ersten Füllhalter mit **"Differenzial-Schraubenkolbenmechanik"**.
-
-Dieses System nutzte zwei koaxiale Gewindegaenge unterschiedlicher Steigung auf einer zentralen Spindel. Eine minimale Drehung des Fuellknopfs bewegte den Kolben ueber einen weiten Hubweg erschuetterungsfrei durch den Zylinder. Da der gesamte Schaft als Tank diente und Gummischlaeuche entfielen, verdoppelte bis verdreifachte sich das Tintenvolumen bei ueberlegener Dichtigkeit und Dauerhaltbarkeit. Diese Mechanik bildet die direkte Konstruktionsbasis fuer heutige Ikonen wie die Pelikan Souveraen- und Montblanc Meisterstueck-Serien.
+Pelikan zufolge erwarb das Unternehmen das Patent des ungarischen Ingenieurs Theodor Kovacs für einen Differentialkolben und brachte 1929 den ersten Pelikan-Füllhalter mit diesem System heraus. Das war ein wichtiger Schritt in der Produktgeschichte von Pelikan, bedeutet aber nicht, dass es die erste Kolbenfüllmechanik überhaupt war. Die Darstellung beschränkt sich auf die vom Hersteller belegte Produktgeschichte. [Pelikan-Bericht zum 90. Jubiläum](https://www.pelikan.com/images/assets/picb/Annual_Report_2019_Part_1.pdf?download=).
 
 ---
 

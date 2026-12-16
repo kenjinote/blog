@@ -64,32 +64,11 @@ Una fuente primaria verificable es la patente estadounidense n.º 293.545 de Wat
 
 ### 2.2 El "Lucky Curve" de George Safford Parker
 
-En 1888, en Janesville, Wisconsin, el maestro de telegrafia **George Safford Parker** fundo la Parker Pen Company impulsado por un lema intemporal: "Fabrica una pluma mejor y la gente la comprara". Ante las reiteradas quejas de usuarios que manchaban sus chalecos al desenfundar la pluma del bolsillo, Parker patento en 1894 su afamado alimentador **"Lucky Curve"**.
-
-```
-[Mecanismo de drenaje capilar anti-fugas Lucky Curve de Parker]
-
-[Alimentador recto tradicional]
-  - Al portarse en posicion vertical, quedaban restos de tinta suspendidos en las estrias del alimentador.
-  - El calor del cuerpo calentaba el aire del barril, empujando la tinta residual hacia el interior del capuchon.
-           |
-           v
-[Alimentador curvado Lucky Curve]
-  - El extremo posterior del alimentador de ebonita se curvaba en forma de cuello de cisne, haciendo contacto
-    con la superficie interna de la camara del deposito.
-  - Al situar la pluma vertical, la atraccion capilar devolvia la tinta estancada al fondo del deposito (drenaje capilar).
-  --> La invencion de una pluma de seguridad limpia para el caballero en constante movimiento!
-```
-
-Este avance impulso el vertiginoso crecimiento de Parker, culminando en la decada de 1920 con el lanzamiento de la mitica "Duofold" en celuloide Permanite de color rojo coral, estandarte estetico de la Era del Jazz.
+George Safford Parker fundó su empresa de plumas en 1888 y patentó el alimentador Lucky Curve en 1894. Su forma curva buscaba devolver el exceso de tinta al cuerpo y reducir las fugas. Parker explica que el sistema devuelve la tinta sobrante del alimentador durante el almacenamiento; esto no equivale a garantizar que nunca haya fugas. [Historia de Parker](https://www.parkerpen.com/legacy.html).
 
 ### 2.3 Pelikan y el embolo con tornillo diferencial de Theodor Kovacs
 
-Hasta finales de la decada de 1920, la carga de tinta se realizaba mediante cuentagotas directo o sacos de latex internos comprimidos por palancas metalicas. Estos sacos de goma se resecaban, endurecian y quebraban en pocos anos debido a los compuestos acidos de la tinta, ademas de brindar una autonomia escasa.
-
-En 1929, la prestigiosa casa quimica y de tintas de Hannover, **Pelikan**, adquirio la patente del ingeniero hungaro **Theodor Kovacs** y presento la primera estilografica del mundo dotada de **"mecanismo de embolo con tornillo diferencial"**.
-
-Este dispositivo incorporaba un eje con dos pasos de rosca helicoidales de pendiente dispar. Un breve giro del culote posterior desplazaba el piston sellador a lo largo de un prolongado recorrido dentro del cilindro. Al suprimir el saco de goma y convertir el chasis del barril en el propio deposito, Pelikan duplico y triplico la capacidad de tinta, elevando exponencialmente la estanqueidad y resistencia al paso del tiempo. Esta arquitectura sirvio de modelo estructural para las actuales familias Pelikan Souveran y Montblanc Meisterstuck.
+Pelikan indica que adquirió la patente del mecanismo de pistón diferencial del ingeniero húngaro Theodor Kovacs y que en 1929 lanzó su primera estilográfica con ese sistema. Fue un hito de la historia de producto de Pelikan, pero no significa que fuera el primer mecanismo de llenado por pistón de cualquier tipo. Aquí se limita la afirmación a lo documentado por el fabricante. [Informe de Pelikan por el 90.º aniversario](https://www.pelikan.com/images/assets/picb/Annual_Report_2019_Part_1.pdf?download=).
 
 ---
 
