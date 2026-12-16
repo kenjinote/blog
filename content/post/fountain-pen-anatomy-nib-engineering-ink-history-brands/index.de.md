@@ -335,45 +335,13 @@ Im letzten Jahrhundert haben sich einige Haeuser durch kompromisslose Fertigungs
 
 ### 7.3 Feinabstimmung durch den Federdoktor und Zenit der Maki-e-Lackkunst
 
-Ein edler Fuellfederhalter ist nach Verlassen der Fabrik kein starres Fertigprodukt. Ein spezialisierter "Federdoktor" (Nibmeister) passt die Feder im Mikrometerbereich an Handgroesse, Schreibhaltung, Neigungswinkel und Druck an.
+Wenn eine Feder nicht wie erwartet schreibt, kommen unter anderem eine Fehlstellung der Federschenkel, die Position von Feder und Tintenleiter, Rückstände, Beschädigungen oder eine ungeeignete Tinte infrage. Prüfung und Einstellung hängen von Feder und Zustand ab. Federschenkel zu biegen, den Schlitz mit Werkzeugen zu weiten oder die Spitze zu schleifen, kann den Füllhalter beschädigen und die Garantie beeinflussen. Lassen Sie ihn vom Hersteller oder einer qualifizierten Fachwerkstatt prüfen. Pilot rät ausdrücklich davon ab, Präzisionsteile selbst zu reparieren, und bietet einen Reparaturservice an. [Pilot-Reparaturservice](https://www.pilot.co.jp/service/repair_receipt/index.html); [Pflege- und Garantiehinweise](https://www.pilot.co.jp/support/warranty/en/fountain/custom823.html).
 
-```
-[Diagnose- und Feinabstimmungsprotokoll des Federdoktors]
-
-1. Optische 3D-Befundung (15- bis 30-fache Vergroesserung):
-   - Schenkelversatz: Steht ein Federschenkel nur wenige Mikrometer hoeher als der andere, kratzt die Kante ueber das Papier. Mit feinen Zangen wird absolute Planaritaet hergestellt.
-   - Spaltgeometrie: Pruefung im Gegenlicht auf kontinuierliche Verjuengung zur Spitze. Klafft der Spalt vorn, bricht der Kapillarfluss ab; ist er zusammengepresst, verhungert der Strich.
-
-2. Stroemungsmechanische Flussjustage:
-   - Fluss vergroessern: Sanftes Spreizen der Federschultern mit den Daumenkuppen weitet den Spalt. Eine 0,02 mm duenne Messingfolie wird zur Spaltkalibrierung durchgezogen.
-   - Fluss verringern: Demontage der Feder und vorsichtiges Kreuzen der Schenkel nach innen verengt den Spalt.
-
-3. Mikro-Laeppen fuer den "Sweet Spot":
-   - Verwendung aluminiumoxidbeschichteter Mylar-Polierfolien (0,5 bis 0,1 Mikrometer Koernung).
-   - Sanfte Acht-Figuren im natuerlichen Schreibwinkel des Nutzers glaetten Mikrorauheiten und bilden die individuelle Kontaktflaeche ("Sweet Spot") aus.
-```
+---
 
 ### 7.4 Traditionelles japanisches Kunsthandwerk und Fuellfederhalter: Maki-e, Chinkin und Raden
 
-Japanische Meisterwerke von Namiki, Sailor und Platinum vereinen moderne Schreibgeraete mit jahrtausendealter Lackkunst.
-
-```
-[Repraesentative Maki-e-Veredelungstechniken]
-
-1. Togidashi Maki-e (Flachpoliertes Maki-e):
-   - Motive werden mit Urushi-Lack gemalt und noch feucht mit Gold- und Silberstaub bestreut.
-   - Der gesamte Korpus wird mit schwarzem Lack ueberzogen. Nach der Haertung wird die Oberflaeche mit Holzkohle plan geschliffen, bis das Bild voellig eben wieder hervortritt.
-
-2. Taka Maki-e (Erhabenes Relief-Maki-e):
-   - Motive werden mit "Sabi-Urushi" (einer Paste aus Urushi, Holzkohlepulver und Schleifsteinmehl) dreidimensional aufgebaut.
-   - Das Bestreuen mit Goldstaub erzeugt plastische Drachenschuppen oder Rindenstrukturen mit greifbarem Relief.
-
-3. Raden (Perlmutt-Einlegearbeit) und Chinkin (Goldgravur):
-   - Raden: Perlmuttschichten von Abalone-Schalen werden unter 0,1 mm duenn abgetragen und geometrisch im Lack eingelegt; sie irisieren im Licht regenbogenfarben.
-   - Chinkin: Spezielle Grabstichel stechen feinste Haarlinien in den gehaerteten Lack, in die Blattgold eingetrieben wird.
-```
-
-Die Fertigung eines einzigen Maki-e-Füllhalters umfasst Dutzende bis ueber hundert Einzelschritte aus Lackauftrag, Haertung in Feuchtkammern (70% bis 80% Luftfeuchtigkeit, wobei das Enzym Laccase die Polymerisation von Urushiol katalysiert) und Kohleschliff ueber viele Monate hinweg.
+Für die Verzierung von Lackobjekten gibt es mehrere Techniken. Bei Maki-e werden Motive mit Lack gezeichnet, Metallpulver aufgestreut und weitere Lack- und Polierschichten aufgetragen. Chinkin bezeichnet das Gravieren der Lackoberfläche und das Füllen der Rillen mit Lack und Goldfolie oder -pulver. Bei Raden werden dünne Perlmuttschalen in den Lack eingelegt und poliert. Die Abläufe unterscheiden sich je nach Werk und Künstler. [Namiki-Technikübersicht](https://www.pilot-namiki.com/en/technique/); [Chinkin-Arbeitsschritte](https://www.pilot-namiki.com/en/technique/chinkin.html).
 
 ---
 

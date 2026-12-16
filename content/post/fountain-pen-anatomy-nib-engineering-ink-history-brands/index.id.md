@@ -340,56 +340,13 @@ Perjalanan sejarah selama satu abad telah melahirkan rumah-rumah produksi pena l
 
 ### 7.3 Teknologi Penyetelan Mikro "Nib Doctor" dan Puncak Kriya Maki-e
 
-Pena bulu bermutu tinggi yang baru keluar dari lini perakitan pabrik pada hakikatnya barulah sebuah kerangka setengah jadi. Melalui sentuhan tangan ahli "Dokter Pena (Nib Doctor / Nibmeister)" yang mengkalibrasi parameter mikro sesuai ukuran tangan, sudut pegangan, dan kecepatan goresan pemiliknya, pena tersebut baru benar-benar bermetamorfosis menjadi "senjata pamungkas".
+Penulisan yang tidak lancar dapat disebabkan oleh ketidakselarasan tine, posisi nib dan feed, residu, kerusakan, atau ketidakcocokan tinta. Pemeriksaan dan penyetelan bergantung pada jenis serta kondisi nib. Membengkokkan tine, melebarkan celah dengan alat, atau menggerinda ujung nib dapat merusak pena atau memengaruhi garansi; mintalah pemeriksaan produsen atau reparasi yang kompeten. Pilot secara khusus menyarankan agar pengguna tidak memperbaiki sendiri komponen presisi dan menyediakan layanan perbaikan. [Layanan reparasi Pilot](https://www.pilot.co.jp/service/repair_receipt/index.html); [panduan perawatan dan garansi](https://www.pilot.co.jp/support/warranty/en/fountain/custom823.html).
 
-```
-[Protokol Diagnosis dan Penyetelan Mikro oleh Nib Doctor]
-
-1. Diagnosis Optik Tiga Dimensi (Mikroskop & Loupe 15x hingga 30x):
-   - Kesejajaran Bilah (Misalignment): Jika kedua bilah nib berselisih vertikal beberapa mikron saja,
-     tepian bagian dalam akan mencakar serat kertas dan menimbulkan gesekan tajam.
-     Pengrajin menggunakan pinset kuningan khusus untuk meratakan kedua bilah hingga sejajar sempurna.
-   - Celah Alur (Slit Gap): Diperiksa di bawah pencahayaan latar untuk memastikan celah meruncing lembut ke arah ujung.
-     Jika terlalu renggang, daya kapiler putus (hard start); jika terlalu rapat, aliran tinta macet.
-
-2. Penyesuaian Debit Aliran Tinta (Flow Tuning):
-   - Memperbesar Aliran: Meregangkan bahu (shoulders) nib ke arah luar dengan ibu jari secara lembut
-     untuk melepaskan tegangan akar; atau menyisipkan plat ukur kuningan ultra-tipis 0,02 mm ke dalam celah.
-   - Memperkecil Aliran: Melepas nib dari feed, lalu menekan kedua bilah saling menyilang ke arah dalam secara terkendali.
-
-3. Pemolesan Mikro Menggunakan Mylar Lapping Film:
-   - Menggunakan lembaran film abrasif khusus berlapis aluminium oksida mikro (bergradasi 0,5 μm hingga 0,1 μm).
-   - Penulis membuat pola angka delapan (Figure-Eight) secara lembut pada sudut dan tekanan alaminya.
-   - Menghilangkan burr mikro pada ujung pelet untuk membentuk "Sweet Spot" pribadi yang meluncur mulus tanpa hambatan.
-```
+---
 
 ### 7.4 Kriya Tradisional Jepang dan Pena Bulu: Keindahan Seni Maki-e, Chinkin, dan Raden
 
-Pena bulu Maki-e produksi Namiki, Sailor, dan Platinum merepresentasikan peleburan magis antara instrumen mekanis fluida Barat dengan tradisi pernis lak Asia yang telah diwariskan selama lebih dari seribu tahun.
-
-```
-[Teknik Utama dan Tahapan Pembuatan Pena Maki-e]
-
-1. Togidashi Maki-e (Maki-e Poles Rata):
-   - Pola dilukis dengan getah pernis urushi murni, lalu ditaburi serbuk emas dan perak halus saat lapisan masih basah lengket.
-   - Seluruh permukaan dilapisi pernis hitam pekat hingga menutupi motif secara total.
-   - Setelah mengeras, permukaannya digosok perlahan dengan balok arang kayu basah hingga motif logam di bawahnya
-     muncul kembali rata dengan permukaan pernis, menciptakan ilusi kedalaman ruang tiga dimensi yang anggun.
-
-2. Taka Maki-e (Maki-e Timbul / Relief):
-   - Membangun relief tiga dimensi menggunakan adonan kental "sabi-urushi" (campuran pernis dan serbuk arang).
-   - Serbuk emas ditaburkan di atas kontur timbul untuk membentuk sisik naga atau dahan pinus yang kokoh,
-     menghadirkan tekstur relief yang terasa nyata saat disentuh jari.
-
-3. Raden (Tatahan Kulit Kerang) dan Chinkin (Ukiran Emas):
-   - [Raden]: Lapisan mutiara kerang abalone atau kerang mutiara dikupas setipis kurang dari 0,1 mm,
-     dipotong presisi, lalu ditatahkan ke dalam lapisan pernis basah, memancarkan spektrum pelangi saat terkena cahaya.
-   - [Chinkin]: Pahat mikro khusus mengukir goresan halus pada permukaan pernis keras.
-     Pernis diusapkan sebagai perekat, lalu serbuk dan daun emas murni disapukan ke dalam celah ukiran,
-     menghasilkan garis-garis emas yang lebih halus daripada sehelai rambut.
-```
-
-Pembuatan satu batang pena maki-e membutuhkan puluhan hingga lebih dari seratus siklus pelapisan pernis, pengeringan dalam ruang kelembapan tinggi 70% hingga 80% (di mana enzim lakase mengkatalisis polimerisasi oksidatif urushiol), serta penggosokan arang yang memakan waktu 6 bulan hingga lebih dari setahun. Pena ini bukan lagi sekadar alat pencatat simbol, melainkan kristalisasi jiwa estetika oriental yang bernapas di dalam genggaman pemiliknya.
+Hiasan pernis tradisional mencakup beberapa teknik. Pada maki-e, motif digambar dengan pernis, ditaburi serbuk logam, lalu dilapisi dan dipoles berulang kali. Chinkin mengukir permukaan berpernis kemudian mengisi alur dengan pernis dan lembaran atau serbuk emas. Raden memasang kepingan tipis cangkang ke dalam pernis lalu memolesnya. Tahapannya berbeda menurut karya dan seniman. [Panduan teknik Namiki](https://www.pilot-namiki.com/en/technique/); [proses Chinkin](https://www.pilot-namiki.com/en/technique/chinkin.html).
 
 ---
 

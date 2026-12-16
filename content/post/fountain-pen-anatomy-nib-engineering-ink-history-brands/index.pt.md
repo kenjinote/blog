@@ -335,45 +335,13 @@ No ultimo seculo, um rol seleto de marcas imortalizou-se atraves de seu rigor co
 
 ### 7.3 Tecnicas de microajuste de penas e o apogeu da arte Maki-e
 
-Uma caneta-tinteiro nobre nao encerra seu desenvolvimento ao sair das maquinas de montagem. Um especialista em afinacao ("pen doctor" ou nibmeister) personaliza a geometria da ponta de acordo com o porte da mao, ângulo de inclinacao, pressao e velocidade do utilizador.
+Uma escrita irregular pode resultar do desalinhamento das pontas, do posicionamento entre pena e alimentador, de resíduos, danos ou incompatibilidade da tinta. A inspeção e o ajuste dependem do tipo e do estado da pena. Dobrar as pontas, alargar a fenda com ferramentas ou lixar a extremidade pode danificar a caneta ou afetar a garantia; procure o fabricante ou um reparador qualificado. A Pilot recomenda que o usuário não repare componentes de precisão por conta própria e oferece serviço de reparo. [Serviço de reparo Pilot](https://www.pilot.co.jp/service/repair_receipt/index.html); [orientações de cuidados e garantia](https://www.pilot.co.jp/support/warranty/en/fountain/custom823.html).
 
-```
-[Roteiro de diagnostico e afinacao do Pen Doctor]
-
-1. Avaliacao tridimensional sob lente optica de ampliacao (15x a 30x):
-   - Alinhamento dos gavioes: Um desvio vertical de poucos micrômetros entre os gavioes provoca atrito aspero contra o papel. O afinador corrige a planicidade empregando alicates protegidos de latao.
-   - Geometria da fenda: Inspecao sob feixe de luz para certificar a convergência em direcao a ponta. Fenda excessivamente aberta causa falhas na partida; gavioes colados impedem o fluxo de tinta.
-
-2. Regulagem hidrocinetica da vazao:
-   - Aumentar o fluxo: Afastam-se suavemente os ombros da pena para relaxar a raiz da fenda. Insere-se uma lâmina fina de latao (0,02 mm) para calibrar a abertura.
-   - Reduzir o fluxo: Desmonta-se a pena do alimentador e cruzam-se delicadamente os gavioes para dentro para diminuir o espaco capilar.
-
-3. Micropolimento de assentamento ("sweet spot"):
-   - Utilizam-se filmes de lapidacao em mylar com deposicao de oxido de aluminio (graos entre 0,5 e 0,1 micra).
-   - Esbocam-se tracos suaves em formato de oito no ângulo natural de empunhadura do cliente, suavizando rebarbas ate estabelecer um ponto de contato ("sweet spot") macio e fluido.
-```
+---
 
 ### 7.4 Artesanato tradicional japones e canetas-tinteiro: Maki-e, Chinkin e Raden
 
-As canetas lapidadas por Namiki, Sailor e Platinum representam a harmonia perfeita entre o instrumento funcional ocidental e a tradicao milenar da laca asiatica.
-
-```
-[Modalidades consagradas da arte Maki-e aplicadas a canetas-tinteiro]
-
-1. Togidashi Maki-e (Maki-e polido e nivelado):
-   - Os desenhos sao delineados com laca Urushi fresca e aspergidos com po fino de ouro e prata.
-   - Aplica-se uma cobertura geral de laca preta em todo o corpo. Apos a secagem, desgasta-se a superficie com carvao vegetal ate fazer ressurgir a imagem metalica totalmente plana e lustrosa.
-
-2. Taka Maki-e (Maki-e tridimensional em alto-relevo):
-   - Os contornos do desenho sao erguidos estruturalmente com "sabi-urushi" (massa de laca, po de carvao e pedra de amolar pulverizada).
-   - O po de ouro e depositado sobre o relevo, dando forma a escamas de dragao ou cascas de pinheiro com presenca tátil marcante.
-
-3. Raden (Marchetaria de madreperola) e Chinkin (Incisao com preenchimento a ouro):
-   - Raden: Fragmentos nacarados de conchas de abalone sao desbastados a menos de 0,1 mm e incrustados na laca, irradiando reflexos de arco-iris.
-   - Chinkin: Buris pontiagudos esculpem sulcos minuciosos na laca endurecida, nos quais se prensa folha e po de ouro, tracando filamentos mais delgados que um fio de cabelo.
-```
-
-A execucao de uma unica caneta Maki-e demanda dezenas a mais de uma centena de etapas sucessivas de laqueamento, repouso em câmaras de cura umida (com 70% a 80% de umidade relativa, onde a enzima lacase catalisa a polimerizacao do urushiol) e polimento com carvao, demandando de seis meses a um ano de dedicacao.
+A decoração tradicional em laca inclui técnicas distintas. No maki-e, desenha-se com laca, polvilha-se pó metálico e repetem-se camadas e polimentos. O chinkin grava a superfície laqueada e preenche os sulcos com laca e folha ou pó de ouro. No raden, finas peças de concha são inseridas na laca e polidas. Os processos variam conforme a obra e o artista. [Guia de técnicas Namiki](https://www.pilot-namiki.com/en/technique/); [processo chinkin](https://www.pilot-namiki.com/en/technique/chinkin.html).
 
 ---
 

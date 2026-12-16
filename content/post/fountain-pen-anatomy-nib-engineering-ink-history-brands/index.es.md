@@ -335,45 +335,13 @@ En el ultimo siglo, unas pocas firmas han alcanzado la inmortalidad gracias a su
 
 ### 7.3 Tecnicas de microajuste de plumines y el cenit del lacado Maki-e
 
-Una estilografica de alto nivel no sale terminada de forma irrevocable de la linea de ensamble. Un maestro afinador ("pen doctor" o nibmeister) calibra el plumin al micrometro en funcion de la fisonomia de la mano, la angulacion, la presion y el ritmo del usuario.
+Una escritura irregular puede deberse a la alineación de los gavilanes, la posición del plumín y el alimentador, residuos, daños o incompatibilidad de tinta. La inspección y el ajuste dependen del tipo y estado del plumín. Doblar los gavilanes, ensanchar la ranura con herramientas o lijar la punta puede dañar la pluma o afectar a la garantía; conviene acudir al fabricante o a un reparador cualificado. Pilot aconseja no reparar por cuenta propia las piezas de precisión y ofrece un servicio de reparación. [Servicio de reparación de Pilot](https://www.pilot.co.jp/service/repair_receipt/index.html); [instrucciones de cuidado y garantía](https://www.pilot.co.jp/support/warranty/en/fountain/custom823.html).
 
-```
-[Protocolo de revision y ajuste fino del Pen Doctor]
-
-1. Examen optico tridimensional bajo lupa de gran aumento (15x a 30x):
-   - Alineacion de gavilanes: Si un gavilan se halla desplazado verticalmente unicamente un par de micras, rozara bruscamente el papel. Mediante pinzas protegidas de laton, el artesano alinea ambos vertices con rigor planimétrico.
-   - Calibracion del corte capilar: Se observa a contraluz para cerciorarse de que exista una suave convergencia hacia la punta. Una abertura excesiva produce falsos arranques; un cierre estrangulado cancela la alimentacion.
-
-2. Calibracion dinamica del caudal hidraulico:
-   - Aumento del flujo: Se flexionan con cuidado los hombros del plumin hacia el exterior con las yemas para relajar las tensiones del talon. Se desliza una galga de laton ultrafina (0,02 mm) a traves del corte para fijar la holgura.
-   - Reduccion del flujo: Se desengasta el plumin del alimentador y se cruzan con sutileza los gavilanes hacia adentro para estrechar la luz capilar.
-
-3. Micropulido de suavizado y definicion del punto dulce ("sweet spot"):
-   - Se recurre a peliculas de lapeado de mylar con recubrimiento de oxido de aluminio (granos de 0,5 a 0,1 micras).
-   - Trazando suaves ochos en el angulo natural de apoyo del cliente, se redondean microrrebabas hasta asentar un punto de contacto ("sweet spot") perfecto y sedoso.
-```
+---
 
 ### 7.4 Artesania tradicional japonesa y estilograficas: Maki-e, Chinkin y Raden
 
-Las estilograficas decoradas de Namiki, Sailor y Platinum encarnan la convergencia entre el utilitarismo mecanico occidental y la laca milenaria del Oriente tradicional.
-
-```
-[Disciplinas maestras del arte Maki-e aplicadas a estilograficas]
-
-1. Togidashi Maki-e (Maki-e bruñido y nivelado):
-   - Los disenos se perfilan con laca Urushi humeda sobre la que se espolvorean virutas micrometricas de oro y plata.
-   - Se cubre la pieza con varias capas de laca negra opaca. Una vez seca, se desgasta pacientemente con carbon vegetal hasta hacer aflorar el motivo metalico en un plano continuo y brillante.
-
-2. Taka Maki-e (Maki-e en relieve tridimensional):
-   - El dibujo se modela en relieve anadiendo "sabi-urushi" (pasta de laca con polvillo de carbon y arcilla de afilar).
-   - Sobre las prominencias esculpidas se deposita el oro, dando vida a escamas de dragon o texturas de corteza de pino de acusado relieve tactil.
-
-3. Raden (Taracea de nacar) y Chinkin (Grabado a buril con oro):
-   - Raden: La capa nacarada de conchas marinas o abulones se adelgaza a menos de 0,1 mm, cortandose e incrustandose en la laca para reflejar destellos irisados de arcoiris.
-   - Chinkin: Buriles afilados excavan finisimos surcos en la laca endurecida, en los cuales se bruñe pan de oro en polvo para trazar lineas mas delgadas que un cabello.
-```
-
-Completar una sola pluma Maki-e exige entre decenas y mas de un centenar de fases de barnizado, fraguado en armarios de curado humedos (con 70 % a 80 % de humedad relativa, donde la enzima lacasa cataliza la polimerizacion del urushiol) y pulidos con carbon a lo largo de un periodo de seis a doce meses.
+La decoración tradicional de la laca comprende técnicas distintas. En maki-e se dibuja con laca, se espolvorea polvo metálico y se repiten capas y pulidos. En chinkin se graba la superficie lacada y se rellenan las incisiones con laca y oro en hoja o polvo. En raden se colocan finas láminas de concha sobre la laca y se pulen. Los procesos varían según la obra y el artista. [Guía de técnicas Namiki](https://www.pilot-namiki.com/en/technique/); [proceso chinkin](https://www.pilot-namiki.com/en/technique/chinkin.html).
 
 ---
 

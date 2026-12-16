@@ -341,45 +341,13 @@ Over the past century, a handful of manufacturers have achieved legendary statur
 
 ### 7.3 Nib Doctor Micro-Tuning Technology and the Zenith of Maki-e Craftsmanship
 
-A fine fountain pen leaving the factory assembly line is not an inert finished product; it is an open framework. An experienced "nib doctor" (nibmeister) customizes the nib's geometry, flow rate, and contact profile to match the user's specific hand size, grip elevation, and stroke cadence.
+When a nib does not write as expected, possible causes include tine alignment, nib-to-feed positioning, residue, damage, or ink compatibility. Inspection and adjustment depend on the nib and its condition. Bending tines, widening a slit with tools, or grinding the tip can damage the pen or affect its warranty; have the maker or a qualified repairer assess it. Pilot explicitly advises owners not to repair precision parts themselves and provides a repair service. [Pilot repair service](https://www.pilot.co.jp/service/repair_receipt/index.html); [care and warranty instructions](https://www.pilot.co.jp/support/warranty/en/fountain/custom823.html).
 
-```
-[Diagnostic and Micro-Tuning Protocol of the Nib Doctor]
-
-1. High-Magnification Optical Diagnosis (15x to 30x Loupe / Microscope):
-   - Tine Alignment: If the twin tines are offset vertically by even a few micrometers, the sharp internal edge scrapes the paper. The technician uses precision brass-padded pliers to align both halves into planar unison.
-   - Slit Geometry: Checked under backlighting to verify a gentle forward taper. If the slit gap is too broad at the tip, capillary tension breaks ("hard start"); if pinched shut, ink flow chokes.
-
-2. Hydrodynamic Flow Adjustment:
-   - Flow Amplification: Gently flexing the nib shoulders outward relieves root tension, expanding the slit gap. An ultra-thin brass shim (0.02 mm) is drawn through the slit to set micro-clearance.
-   - Flow Attenuation: The nib is dismounted from the feed, and the tines are crossed inward under controlled lateral pressure to narrow the slit aperture.
-
-3. Micro-Lapping and Sweet-Spot Polishing:
-   - Employs aluminum-oxide-coated mylar lapping films (graded from 0.5 um down to 0.1 um).
-   - The user drafts gentle figure-eights at their natural writing angle and pressure, smoothing minor micro-burrs and cultivating a customized "sweet spot" that glides across paper.
-```
+---
 
 ### 7.4 Japanese Traditional Crafts and Fountain Pens: The Fine Art of Maki-e, Chinkin, and Raden
 
-High-end Japanese fountain pens produced by Namiki, Sailor, and Platinum represent a breathtaking synthesis of Western mechanical writing instruments and classical Asian lacquerware traditions dating back over a millennium.
-
-```
-[Primary Maki-e Decorative Disciplines and Craft Sequences]
-
-1. Togidashi Maki-e (Burnished Maki-e):
-   - Motifs are hand-painted using raw urushi lacquer, onto which fine gold and silver metallic powders are sprinkled while tacky.
-   - The entire barrel is sealed beneath multiple flood coats of black urushi. After curing, the hardened surface is patiently ground down with charcoal blocks until the underlying metallic motif re-emerges perfectly flush with the lacquer surface.
-
-2. Taka Maki-e (Raised Relief Maki-e):
-   - The artisan sculpts three-dimensional structural relief using "sabi-urushi" (a dense paste of urushi mixed with charcoal and whetstone clays).
-   - Gold powders are applied over the raised contours to create dimensional dragons, pine barks, or turbulent waves, yielding a tactile, sculptural grip.
-
-3. Raden (Nacre Inlay) and Chinkin (Gold-Filled Incision):
-   - Raden: Shell linings of abalone or turban shells are cleaved into wafers under 0.1 mm thick, hand-cut, and inlaid into wet lacquer, reflecting iridescent rainbow spectra.
-   - Chinkin: Specialized micro-chisels carve intricate filigree grooves directly into cured lacquer. Gold leaf and dust are burnished into the incisions, creating delicate line work finer than human hair.
-```
-
-Crafting a single maki-e fountain pen demands between dozens and over a hundred distinct cycles of lacquer coating, atmospheric curing in high-humidity chambers (70% to 80% relative humidity, where the enzyme laccase catalyzes the oxidative polymerization of urushiol), and meticulous charcoal polishing over six to twelve months.
+Traditional lacquer decoration includes several distinct techniques. In maki-e, designs are drawn in lacquer, metallic powder is sprinkled on, and layers are applied and polished. Chinkin is carved into a lacquered surface, then lacquer and gold leaf or powder are worked into the grooves. Raden uses thin shell pieces set into lacquer and polished. Processes vary by work and artist. [Namiki technique guide](https://www.pilot-namiki.com/en/technique/); [Chinkin process](https://www.pilot-namiki.com/en/technique/chinkin.html).
 
 ---
 

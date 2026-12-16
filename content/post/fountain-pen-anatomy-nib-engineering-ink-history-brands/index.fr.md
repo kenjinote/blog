@@ -335,45 +335,13 @@ Au fil des decennies, certaines fabriques ont conquis une reputation mythique pa
 
 ### 7.3 Techniques de micro-ajustement des maîtres de plume et apogee de la laque Maki-e
 
-Un stylo d'exception ne sort pas de l'usine sous une forme definitive. Un "pen doctor" (artisan ajusteur de plume) optimise sur mesure la geometrie du bec en fonction de la corpulence, de l'angle de tenue, de la pression et de la vitesse du scripteur.
+Une plume qui écrit mal peut présenter des becs désalignés, un mauvais positionnement par rapport au conduit, des résidus, un dommage ou une incompatibilité d’encre. Le diagnostic et le réglage dépendent du modèle et de son état. Plier les becs, élargir la fente avec un outil ou poncer la pointe risque d’endommager le stylo ou d’affecter la garantie ; demandez l’avis du fabricant ou d’un réparateur qualifié. Pilot déconseille explicitement aux utilisateurs de réparer eux-mêmes les pièces de précision et propose un service de réparation. [Service de réparation Pilot](https://www.pilot.co.jp/service/repair_receipt/index.html) ; [consignes d’entretien et de garantie](https://www.pilot.co.jp/support/warranty/en/fountain/custom823.html).
 
-```
-[Protocole d'intervention et de reglage du Pen Doctor]
-
-1. Diagnostic tridimensionnel sous loupe optique forte (15x a 30x) :
-   - Alignement des becs : Si un bec est decale verticalement d'un micron par rapport a l'autre, son arete interne frotte le papier. Le maître rectifie la planéité a l'aide de pinces en laiton sans griffer le metal.
-   - Ecartement de fente : Examen en contre-jour pour verifier le leger rétrécissement vers la pointe. Un interstice trop large entraîne des ratés de démarrage ; un interstice pince stoppe le debit.
-
-2. Ajustement dynamique du debit hydrodynamique :
-   - Accroître le debit : En pressant avec les pouces les epaulements de la plume pour soulager la tension a la racine de la fente. Passage d'une cale micrométrique en laiton de 0,02 mm pour calibrer le jeu.
-   - Reduire le debit : Demontage de la plume et croisement millimetrique vers l'interieur des becs pour resserrer la fente.
-
-3. Micro-polissage sur film abrasif :
-   - Utilisation de feuilles abrasives en mylar deposees d'oxyde d'aluminium (granulometrie de 0,5 a 0,1 micron).
-   - Trace de figures en huit a l'angle et a la force naturelle de l'utilisateur pour adoucir les arêtes et reveler le "sweet spot" parfait.
-```
+---
 
 ### 7.4 Metiers d'art japonais traditionnels : Maki-e, Chinkin et Raden
 
-Les stylos-plumes d'art fabriques par Namiki, Sailor et Platinum conjuguent les mecaniques d'ecriture occidentales avec les techniques de laquage heritees du Japon ancestral.
-
-```
-[Techniques majeures de decoration Maki-e]
-
-1. Togidashi Maki-e (Maki-e ponce et poli) :
-   - Le motif est trace a la laque Urushi fraiche puis saupoudre de poudres d'or et d'argent.
-   - L'ensemble du fût est ensuite recouvert de plusieurs couches de laque noire. Une fois durci, le tout est ponce au charbon de bois jusqu'a ce que le dessin metallique redevienne parfaitement affleurant a la surface.
-
-2. Taka Maki-e (Maki-e en relief) :
-   - Le motif est sculpte en trois dimensions a l'aide de "sabi-urushi" (mélange de laque, poudre de charbon et poussière de meule).
-   - Les reliefs sont recouverts de poudre d'or pour figurer des ecailles de dragons ou des ecorces de pin vivantes sous les doigts.
-
-3. Raden (Marqueterie de nacre) et Chinkin (Incision doree) :
-   - Raden : Les couches de nacre d'ormeaux ou de coquillages marins sont rabotees sous 0,1 mm, découpees et incrustees dans la laque, diffractant des reflets d'arc-en-ciel.
-   - Chinkin : Des burins d'une extrême finesse gravent des fentes dans la laque durcie, fentes dans lesquelles des feuilles d'or sont incrustees pour former des motifs plus fins qu'un cheveu.
-```
-
-La confection d'un seul stylo Maki-e requiert des dizaines, voire plus d'une centaine d'etapes de laquage, de sechage dans des armoires a hygrometrie elevee (70 a 80 % d'humidite relative ou la laccase catalyse la polymerisation de l'urushiol) et de polissage au charbon de bois s'etalant sur six a douze mois.
+La décoration traditionnelle sur laque comprend plusieurs techniques distinctes. En maki-e, les motifs sont dessinés avec de la laque, saupoudrés de poudre métallique, puis recouverts et polis à plusieurs reprises. Le chinkin consiste à graver la surface laquée, puis à remplir les sillons de laque et de feuille ou poudre d’or. Le raden insère de fines pièces de coquillage dans la laque avant polissage. Les étapes varient selon l’œuvre et l’artiste. [Guide des techniques Namiki](https://www.pilot-namiki.com/en/technique/) ; [procédé chinkin](https://www.pilot-namiki.com/en/technique/chinkin.html).
 
 ---
 
