@@ -30,7 +30,7 @@
     "index.es.md": "5cceb21a503cda1f595d63ec46aeee5698c730f8d55945fc32a51073c962bc1b",
     "index.fr.md": "3877d319d8544729752d8dbeda6548b0034f96042fb8c1c77fb5d74a3c45ba8b",
     "index.hi.md": "add88d8dff4f3ce0095e51be9728561c6e71c212423c4373969fcf262665c531",
-    "index.id.md": "e4c2fd9609fb9fa500243b587877c0a8e152e000c515d2a5aa6244f1092c0cd1",
+    "index.id.md": "3af18176ff39a3d2bf80c9e8ddad95f342d017e388969c2741d326c66ac8a4f9",
     "index.ja.md": "af45fa80b45b2a4808760f04bf77e6d9f0e2dc3f33d5ce9cf6a994b5e658f96b",
     "index.ko.md": "92d64f438592e3e649f8f5bbbb0121c216a3d59ab9d80a6f9779fba082fc3e06",
     "index.pt.md": "44aafe08237ee36d909393f425544e0e73a949d726bb54c07c7dd06abb6c99a9",
@@ -168,7 +168,8 @@
     "2026-12-16: 参考文献欄をJA/ENで比較。両版の11項目は著者・書誌情報・順序が一致し、Yang et al. とZ3論文への明示リンクも一致。短縮11版には独立した参考文献欄がなく、出典リンクが本文に散在するため、それらの出典網羅性は未確認。今回は書誌の外部事実検証は行っていない。",
     "2026-12-16: 全13版のtitle/description front matterを横断確認。ARのdescriptionでRiceを一般的な「不可能性」と表していたため「決定不能性」に限定し、IDの誤訳「ketidakpastian（不確実性）」を本文用語と一致する「ketakterputusan（決定不能性）」に修正。他のメタデータは本確認範囲で意味の明確な不一致を確認せず。全本文・キーワード・母語自然さの全面確認ではない。",
     "2026-12-16: 図1の演繹的検証ノードを全13版で比較。従来の「Z3がVCを自動証明」という無条件に読める表現を、対応理論の範囲で証明を試みる表現に変更し、実際にはループ不変条件を与える必要があることを全言語で統一。EN図だけの「Engineer/AI supplies」は削り、全版の表現範囲を揃えた。本文のSMT節にはsat/unsat/unknownや理論・ツールの限界説明がある。図2の抽象領域記法・過大近似関係は別の過去確認を参照。この図1変更後に13版の生成HTMLを検査し、各ページにローカライズされたC1ラベルがあることを確認。ブラウザでの見た目確認は未実施。",
-    "2026-12-16: 図2の短縮11版を本文の§4.2 reachability定義と照合。本文では初期状態S₀を含むF(X)=S₀∪Post(X)の最小不動点が到達状態集合である一方、図はFを一段遷移と同一視するように読め、初期状態の被覆条件も図示されていなかった。図を修正し、到達性演算子Fと一段のPostを区別し、S₀⊆γ(a#)とγ(Post#(a#))⊇Post(γ(a#))を明示した。Cousot公式資料は到達状態を初期状態からのcollecting semanticsと最小不動点で表し、抽象不変量がそれを過大近似すると説明する。対象は図2の意味補足で、ブラウザ視覚確認は未実施。出典: https://www.di.ens.fr/~cousot/AI/"
+    "2026-12-16: 図2の短縮11版を本文の§4.2 reachability定義と照合。本文では初期状態S₀を含むF(X)=S₀∪Post(X)の最小不動点が到達状態集合である一方、図はFを一段遷移と同一視するように読め、初期状態の被覆条件も図示されていなかった。図を修正し、到達性演算子Fと一段のPostを区別し、S₀⊆γ(a#)とγ(Post#(a#))⊇Post(γ(a#))を明示した。Cousot公式資料は到達状態を初期状態からのcollecting semanticsと最小不動点で表し、抽象不変量がそれを過大近似すると説明する。対象は図2の意味補足で、ブラウザ視覚確認は未実施。出典: https://www.di.ens.fr/~cousot/AI/",
+    "2026-12-16: §4.3のID版で「convex polyhedra」を「politop cembung」（凸多胞体）としていた箇所を確認。一般の凸多面体は非有界集合も含むため、本文・図・表・出典説明の3表記を既存の「polihedra cembung」に修正。Minéの一次資料はpolyhedra domainをinterval/octagonより高コストの領域として区別し、Zaffanella論文もdomain of convex polyhedraと記載。生成ID HTMLで旧語がなく新語があることを確認。"
   ],
   "checks": {
     "meaning": {
@@ -497,7 +498,8 @@
     "Corrected JA/EN §2.3 loop-preservation condition from wp(S,I), which would also require body termination, to the partial-correctness Hoare triple {I∧B} S {I}; clarified body termination plus a well-founded decreasing measure for total correctness. Removed duplicated 1975 phrasing in EN.",
     "Corrected Rice theorem metadata terminology in AR (generic impossibility to undecidability) and ID (uncertainty to undecidability), aligned with the terminology in each edition.",
     "Qualified the diagram 1 Z3 node in all 13 editions: users provide loop invariants, and Z3 attempts to prove generated VCs within supported theories. Removed EN-only AI-as-invariant-provider wording to align the diagram scope; generated HTML label verified in all editions.",
-    "Clarified abstract-interpretation diagrams in 11 concise editions: separate one-step Post/Post# from the reachability functional F(X)=S₀∪Post(X), and make initial-state inclusion S₀⊆γ(a#) explicit."
+    "Clarified abstract-interpretation diagrams in 11 concise editions: separate one-step Post/Post# from the reachability functional F(X)=S₀∪Post(X), and make initial-state inclusion S₀⊆γ(a#) explicit.",
+    "Corrected ID terminology for convex polyhedra from the narrower “politop” (polytope) to “polihedra cembung” throughout the §4.3 heading, diagram/table, and references."
   ],
   "sourceChecks": [
     {
@@ -887,6 +889,13 @@
       "checked": "2026-12-16",
       "scope": "Weakest-precondition semantics, substitution, and sequential composition",
       "finding": "wp requires proper termination as well as the postcondition; assignment replaces occurrences of the assigned variable in the postcondition. This supports using a Hoare triple for partial-correctness loop preservation unless body termination is separately required."
+    },
+    {
+      "title": "Miné, The Octagon Abstract Domain (2006) and Zaffanella, On the Efficiency of Convex Polyhedra (2018)",
+      "url": "https://mine.perso.lip6.fr/publi/article-mine-HOSC06.pdf; https://www.sciencedirect.com/science/article/pii/S1571066118300069",
+      "checked": "2026-12-16",
+      "scope": "Distinction between octagon abstract domain and convex-polyhedra abstract domain",
+      "finding": "The primary sources name the separate abstract domain “polyhedra” and “convex polyhedra”; it is not restricted to bounded polytopes."
     }
   ],
   "limitations": [
@@ -1352,12 +1361,12 @@
   "nextAction": "全13版で本文段落と短縮版との対応を引き続き確認し、本文の数式・コード、図表、出典リンク先との対応、Hugoの完全サイト出力と公開後の状態を確認する。修正ごとにSHA-256と生成ページを確認し、全対象の終了前に完了台帳へ登録しない。",
   "renderedBuildCheck": {
     "date": "2026-12-16",
-    "command": "hugo --contentDir .tmp-formal-review-content-20261216/content --destination .tmp-formal-review-public-20261216l --cacheDir <absolute task cache> --noBuildLock --minify --buildFuture --baseURL https://kenji.blog/",
+    "command": "hugo --contentDir .tmp-formal-review-content-20261216/content --destination .tmp-formal-review-public-20261216m --cacheDir <absolute task cache> --noBuildLock --minify --buildFuture --baseURL https://kenji.blog/",
     "hugoVersion": "v0.139.0 extended",
     "exitCode": 0,
-    "durationMs": 1017,
+    "durationMs": 931,
     "generatedLocalizedArticlePages": 13,
-    "result": "Article-only Hugo build passed. Static checks on all 11 concise editions confirm the generated diagrams include seed-initialized reachability and one-step transfer soundness labels.",
+    "result": "Article-only build passed after the ID §4.3 term correction; the generated Indonesian article contains polihedra cembung and no longer contains politop cembung.",
     "warnings": [
       "Article-only content root lacks search/archive/JSON home layouts.",
       "Theme has untranslated Portuguese UI strings."

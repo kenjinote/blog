@@ -219,7 +219,7 @@ Penganalisis statis <strong>Astrée</strong> dirancang untuk membuktikan ketiada
 
 ---
 
-### 4.3 Domain abstrak numerik: interval, oktagon, dan politop cembung
+### 4.3 Domain abstrak numerik: interval, oktagon, dan polihedra cembung
 
 Domain numerik berbeda dalam hubungan antarkomponen yang dapat dipertahankannya. **Domain interval** mencatat batas bawah dan atas setiap variabel secara terpisah; domain ini sederhana, tetapi biasanya kehilangan hubungan seperti $x=y$. **Domain oktagon** merepresentasikan kendala berbentuk $\pm x_i \pm x_j \le c$. Karena itu, setelah `y := x`, domain ini dapat mempertahankan $x=y$ dan menyimpulkan $z=0$ dari `z := x - y`. **Politop cembung** dapat menyatakan pertidaksamaan linear umum dan hubungan yang lebih kaya.
 
@@ -229,11 +229,11 @@ Domain numerik berbeda dalam hubungan antarkomponen yang dapat dipertahankannya.
 | Oktagon | $\pm x_i \pm x_j \le c$ | Mempertahankan hubungan berpasangan; penutupan DBM standar berbiaya $O(n^3)$ untuk kendala rasional/riil; penanganan bilangan bulat berpresisi tinggi dapat mencapai $O(n^4)$ dalam kasus terburuk |
 | Politop cembung | Pertidaksamaan linear umum | Ekspresif; biaya terburuk dapat tumbuh eksponensial bergantung pada dimensi, representasi, dan operasi |
 
-Analisis statis umumnya memakai overaproksimasi aman atas keadaan yang dapat dicapai, sehingga dapat menghasilkan alarm palsu. Kesimpulannya terbatas pada properti, model, dan asumsi yang dianalisis. [Makalah domain oktagon](https://mine.perso.lip6.fr/publi/article-mine-HOSC06.pdf), [tentang biaya politop cembung](https://doi.org/10.1016/j.entcs.2018.03.004)
+Analisis statis umumnya memakai overaproksimasi aman atas keadaan yang dapat dicapai, sehingga dapat menghasilkan alarm palsu. Kesimpulannya terbatas pada properti, model, dan asumsi yang dianalisis. [Makalah domain oktagon](https://mine.perso.lip6.fr/publi/article-mine-HOSC06.pdf), [tentang biaya polihedra cembung](https://doi.org/10.1016/j.entcs.2018.03.004)
 
 Analisis loop mengiterasi keadaan abstrak untuk mendekati titik tetap. <strong>Operator widening (∇)</strong> mempercepat konvergensi dengan mengekstrapolasi rantai yang terus meningkat, sehingga tercapai post-fixpoint yang sound dalam jumlah langkah terbatas. Narrowing dapat memperbaiki presisi, tetapi hasilnya bergantung pada operator dan urutan iterasi, dan umumnya bukan titik tetap abstrak terkecil. [Makalah asli Cousot dan Cousot (1977)](https://www.di.ens.fr/~cousot/COUSOTpapers/publications.www/CousotCousot-POPL-77-ACM-p238--252-1977.pdf)
 
-Biayanya juga berbeda: penutupan standar Difference Bound Matrix (DBM) untuk domain oktagon memerlukan waktu $O(n^3)$ untuk kendala rasional/riil; penanganan bilangan bulat berpresisi tinggi dapat mencapai $O(n^4)$ dalam kasus terburuk; operasi pada politop cembung memiliki kompleksitas eksponensial dalam kasus terburuk terhadap dimensinya. Biaya praktis bergantung pada representasi dan operasinya.
+Biayanya juga berbeda: penutupan standar Difference Bound Matrix (DBM) untuk domain oktagon memerlukan waktu $O(n^3)$ untuk kendala rasional/riil; penanganan bilangan bulat berpresisi tinggi dapat mencapai $O(n^4)$ dalam kasus terburuk; operasi pada polihedra cembung memiliki kompleksitas eksponensial dalam kasus terburuk terhadap dimensinya. Biaya praktis bergantung pada representasi dan operasinya.
 
 ## 5. Pilar 4: Pembukti Teorema Interaktif (Coq / Lean 4 / Isabelle) dan Perbandingan Lengkap
 
