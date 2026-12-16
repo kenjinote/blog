@@ -341,10 +341,10 @@
       "reviewedAt": "2026-12-16",
       "reviewer": "Codex (AI)",
       "sourceHash": "189e520a5bc0d003cbb80cade44dc0625034260a85595fefdf370311a5196d4c",
-      "translationHash": "744a39c2ae4b42b87184114a39c7f4206a72d6026c49777c7ab4d3872a8be47c",
+      "translationHash": "e15bf08d569684cca786802c45822f32cba9c409297bb798f2303d93a365b4af",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/history-of-unicode-encoding/review.json",
-      "evidenceHash": "a2ce11bf851808f0c5de64ccbd2861cba87a9185b4242e259682fdb2ab09fe6b"
+      "evidenceHash": "f5d61edb75b8b7c0addc35114ea688c81714f87f64c4096731f57424050b9f03"
     },
     "post/history-of-unicode-encoding/index.ru.md": {
       "source": "post/history-of-unicode-encoding/index.md",

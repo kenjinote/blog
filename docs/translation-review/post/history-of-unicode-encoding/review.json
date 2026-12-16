@@ -374,7 +374,7 @@
     "post/history-of-unicode-encoding/index.ar.md": {
       "source": "post/history-of-unicode-encoding/index.md",
       "sourceHash": "189e520a5bc0d003cbb80cade44dc0625034260a85595fefdf370311a5196d4c",
-      "translationHash": "744a39c2ae4b42b87184114a39c7f4206a72d6026c49777c7ab4d3872a8be47c",
+      "translationHash": "e15bf08d569684cca786802c45822f32cba9c409297bb798f2303d93a365b4af",
       "reviewedAt": "2026-12-16",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
@@ -400,7 +400,7 @@
           "note": "All eight reference links match Japanese in every edition and were opened: Unicode FAQ, Rob Pike UTF-8 history, UTS #51, UAX #29, RFC 3629 and MDN String.length (two in-text references are repeated in the bibliography)."
         }
       },
-      "summary": "Revalidated the current Arabic wording in the Shift_JIS-to-Windows-1252 explanation; the Arabic phrase now accurately describes the decoding method used.",
+      "summary": "Revalidated the current Arabic wording in the Shift_JIS-to-Windows-1252 explanation; the Arabic phrase now accurately describes the decoding method used. Rechecked the current Arabic paragraph against the Japanese source and English edition: it now says to distinguish the actual byte sequence from the decoding method used, matching the Shift_JIS/Windows-1252 example.",
       "limitations": [
         "Reviewer was Codex (AI); no native-speaking editor has signed off.",
         "Historical claims and technical definitions were checked against the cited references, but this is not a formal standards conformance audit.",
