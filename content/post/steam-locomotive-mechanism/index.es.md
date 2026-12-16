@@ -1,6 +1,6 @@
 ---
 title: "Cómo funcionan las locomotoras de vapor: Símbolo de la Revolución Industrial"
-description: "Cómo el carbón y el agua hacen girar ruedas gigantes de hierro."
+description: "Cómo trabajan juntos la caldera, los cilindros, las ruedas motrices y la distribución de una locomotora de vapor."
 slug: steam-locomotive-mechanism
 categories: ["technology", "history"]
 tags: ["tech", "history", "steam-engine", "locomotive"]
@@ -8,11 +8,10 @@ date: 2026-10-01T21:47:14+09:00
 image: eyecatch.jpg
 ---
 
-La locomotora de vapor es un símbolo de la Revolución Industrial que cambió fundamentalmente la historia de la humanidad, representando la culminación de la termodinámica y la ingeniería mecánica. En este artículo, analizamos el proceso desde la combustión del carbón hasta la rotación de ruedas masivas.
+Una locomotora de vapor convierte la energía química del combustible en calor y presión del vapor, y usa pistones y bielas para girar las ruedas. Se presenta de forma simplificada una caldera pirotubular y una máquina alternativa típicas; el diseño varía según la locomotora y la época.
 
 ## 1. Intercambio de calor en la caldera: El nacimiento de la energía
-El corazón de una locomotora de vapor es la caldera. El carbón se quema en el hogar, y los gases de combustión de alta temperatura viajan a través de tubos de fuego largos y estrechos hacia la caja de humo. Los tubos de fuego están rodeados de agua, que hierve por intercambio de calor, convirtiéndose en vapor saturado de alta presión. Pasar a través de un sobrecalentador lo transforma en vapor sobrecalentado aún más denso en energía.
-
+El combustible arde en el hogar y los gases calientes atraviesan los tubos de la caldera, calentando el agua. En las locomotoras con sobrecalentador, el vapor saturado se calienta más; no todas tienen sobrecalentador.
 ```mermaid
 graph TD
     A["Carbón y Aire"] -- "Combustión" --> B["Hogar (Calor)"]
@@ -22,10 +21,15 @@ graph TD
 ```
 
 ## 2. Cilindro y pistón: De la presión al movimiento alternativo
-El vapor de alta presión generado se envía al cilindro a través de la válvula de mariposa. Dentro del cilindro, el vapor se inyecta alternativamente a través de los puertos de vapor, empujando violentamente el pistón hacia adelante y hacia atrás. El vapor expandido se expulsa por la chimenea. Este efecto de tiro promueve aún más la combustión en el hogar, creando un sistema autosostenible.
+El regulador y la distribución admiten vapor alternadamente a ambos lados del cilindro. El vapor de escape pasa por el tubo de escape y el tubo de soplado hacia la caja de humos y la chimenea. El chorro reduce la presión allí y hace entrar aire por la parrilla, el hogar y los tubos, favoreciendo la combustión. La locomotora aún necesita combustible y agua, por lo que no es un sistema «autosuficiente».
 
 ## 3. Mecanismo de manivela: Del movimiento alternativo al rotatorio
-El movimiento alternativo lineal del pistón se transmite a la biela principal a través de la biela del pistón y la cruceta. La biela principal se conecta a la muñequilla del cigüeñal en la rueda motriz, donde el movimiento alternativo se convierte en un movimiento rotatorio suave. Las bielas de acoplamiento conectan múltiples ruedas motrices juntas, generando un inmenso esfuerzo de tracción.
+El vástago y la cruceta transmiten el movimiento a la biela motriz, que gira el muñón de una rueda motriz. Las bielas de acoplamiento enlazan varias ruedas. En locomotoras de varios cilindros, las manivelas suelen estar desfasadas para reducir irregularidades y puntos muertos. La fuerza de tracción también está limitada por la adherencia entre rueda y raíl.
 
-## 4. Engranaje de válvulas Walschaerts: El mecanismo definitivo
-El engranaje de válvulas controla con precisión el tiempo de admisión y escape del vapor. El ampliamente utilizado "engranaje de válvulas Walschaerts" emplea una manivela de retorno y un enlace de expansión para ajustar sin problemas la cantidad y el momento del vapor que ingresa al cilindro (corte). Esto equilibra el alto par en el arranque con la eficiencia a altas velocidades, y permite cambiar entre marcha adelante y marcha atrás. El movimiento intrincadamente vinculado de estas bielas es el pináculo de la belleza mecánica.\n
+## 4. Distribución Walschaerts: control del flujo de vapor
+La distribución Walschaerts (también llamada Heusinger en Gran Bretaña) combina piezas como la contramanivela, la barra excéntrica y el sector de expansión para regular la admisión, el escape y el corte de vapor. El inversor permite ajustar el corte y elegir marcha adelante o atrás. Puede usarse un corte más largo al arrancar o con carga pesada y uno más corto durante la marcha; el ajuste depende de la locomotora y las condiciones y no garantiza una eficiencia concreta.
+
+## Fuentes para ampliar
+
+- [Thermal Engineering Laboratory: The Walschaert System (flujo de vapor y distribución)](https://mech.sliet.ac.in/files/2025/03/Thermal-Engineering-Lab-PCME-211.pdf)
+- [Locomotive Engine Running and Management: Draft Appliances (tiro por vapor de escape)](https://www.catskillarchive.com/rrextra/chapt23.Html)

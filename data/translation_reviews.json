@@ -28945,6 +28945,606 @@
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/tree-graph-data-structures-search-dfs-bfs-dijkstra/review.json",
       "evidenceHash": "083901a6a2a510e34a5df20eae3ee9d07576e448af8c484fae33af0769ad4245"
+    },
+    "post/network-5g/index.en.md": {
+      "source": "post/network-5g/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "4e48736ea8e8c313d8e3df4931d2c6845d922119ac8f808205b89573b18b9761",
+      "translationHash": "40af01bc4a700daddb806ae407da6f67f0d58233b5edb3b211d81302a743d068",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/network-5g/review.json",
+      "evidenceHash": "af64bbb1372741c3b2e67b83ba09bbf2212c185a9827eb0c6328db885613eedf"
+    },
+    "post/network-5g/index.ar.md": {
+      "source": "post/network-5g/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "4e48736ea8e8c313d8e3df4931d2c6845d922119ac8f808205b89573b18b9761",
+      "translationHash": "8556762bd767e78f020f942218080a06b3f04e8657baa2328d46df40539ae8b8",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/network-5g/review.json",
+      "evidenceHash": "af64bbb1372741c3b2e67b83ba09bbf2212c185a9827eb0c6328db885613eedf"
+    },
+    "post/network-5g/index.de.md": {
+      "source": "post/network-5g/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "4e48736ea8e8c313d8e3df4931d2c6845d922119ac8f808205b89573b18b9761",
+      "translationHash": "129727ddfc1dbdf3b26d9e7d67959dc88059f16b53f80a4281110a35e3205771",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/network-5g/review.json",
+      "evidenceHash": "af64bbb1372741c3b2e67b83ba09bbf2212c185a9827eb0c6328db885613eedf"
+    },
+    "post/network-5g/index.es.md": {
+      "source": "post/network-5g/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "4e48736ea8e8c313d8e3df4931d2c6845d922119ac8f808205b89573b18b9761",
+      "translationHash": "a434405f38c8fda784d54f5a04ad770c5e415ffcfcbb3984c9e46aab13f7a802",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/network-5g/review.json",
+      "evidenceHash": "af64bbb1372741c3b2e67b83ba09bbf2212c185a9827eb0c6328db885613eedf"
+    },
+    "post/network-5g/index.fr.md": {
+      "source": "post/network-5g/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "4e48736ea8e8c313d8e3df4931d2c6845d922119ac8f808205b89573b18b9761",
+      "translationHash": "ee611557511746fef24e9ee6f84f12516cfe358cfa0e49b2798c60366653acb5",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/network-5g/review.json",
+      "evidenceHash": "af64bbb1372741c3b2e67b83ba09bbf2212c185a9827eb0c6328db885613eedf"
+    },
+    "post/network-5g/index.hi.md": {
+      "source": "post/network-5g/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "4e48736ea8e8c313d8e3df4931d2c6845d922119ac8f808205b89573b18b9761",
+      "translationHash": "a9417ed8ee2efda8ae1a9e4fbbde5de594ce9b1a15c856d18e7d5dc0c5f7bfe5",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/network-5g/review.json",
+      "evidenceHash": "af64bbb1372741c3b2e67b83ba09bbf2212c185a9827eb0c6328db885613eedf"
+    },
+    "post/network-5g/index.id.md": {
+      "source": "post/network-5g/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "4e48736ea8e8c313d8e3df4931d2c6845d922119ac8f808205b89573b18b9761",
+      "translationHash": "501468846b16dbf653a710e2694cefc5632b981ae160f89d46b9790f415bd09e",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/network-5g/review.json",
+      "evidenceHash": "af64bbb1372741c3b2e67b83ba09bbf2212c185a9827eb0c6328db885613eedf"
+    },
+    "post/network-5g/index.ko.md": {
+      "source": "post/network-5g/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "4e48736ea8e8c313d8e3df4931d2c6845d922119ac8f808205b89573b18b9761",
+      "translationHash": "6abcb8c2856f0d260ef3fb93f34d069666de6bccfd603f02b85019de9f046c9b",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/network-5g/review.json",
+      "evidenceHash": "af64bbb1372741c3b2e67b83ba09bbf2212c185a9827eb0c6328db885613eedf"
+    },
+    "post/network-5g/index.pt.md": {
+      "source": "post/network-5g/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "4e48736ea8e8c313d8e3df4931d2c6845d922119ac8f808205b89573b18b9761",
+      "translationHash": "a7812a7e86af544679019a5d335bb20065c36c27b17d88aeb7f5e070b870571e",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/network-5g/review.json",
+      "evidenceHash": "af64bbb1372741c3b2e67b83ba09bbf2212c185a9827eb0c6328db885613eedf"
+    },
+    "post/network-5g/index.ru.md": {
+      "source": "post/network-5g/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "4e48736ea8e8c313d8e3df4931d2c6845d922119ac8f808205b89573b18b9761",
+      "translationHash": "15586887ba4a26206ab67f94f8607f4678035be97e05deb31842792647dcdd08",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/network-5g/review.json",
+      "evidenceHash": "af64bbb1372741c3b2e67b83ba09bbf2212c185a9827eb0c6328db885613eedf"
+    },
+    "post/network-5g/index.zh-cn.md": {
+      "source": "post/network-5g/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "4e48736ea8e8c313d8e3df4931d2c6845d922119ac8f808205b89573b18b9761",
+      "translationHash": "f88fb09b3d68bb9da78215ce0a58681958b123f8850deb2d39909aaac9f7273d",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/network-5g/review.json",
+      "evidenceHash": "af64bbb1372741c3b2e67b83ba09bbf2212c185a9827eb0c6328db885613eedf"
+    },
+    "post/network-5g/index.zh-tw.md": {
+      "source": "post/network-5g/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "4e48736ea8e8c313d8e3df4931d2c6845d922119ac8f808205b89573b18b9761",
+      "translationHash": "3d8d6a62137bdc6179cea8e7111030cafdfc6082f0ee7d7ccceb7515c0d48844",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/network-5g/review.json",
+      "evidenceHash": "af64bbb1372741c3b2e67b83ba09bbf2212c185a9827eb0c6328db885613eedf"
+    },
+    "post/network-vpn/index.en.md": {
+      "source": "post/network-vpn/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "08cf01653d8e43ab51fc578cdd55ba74bf8237adb3e5db4a7f9a3befa8d3eb36",
+      "translationHash": "2980d9683d0810628f9351dd2ed53e770651ab1456b1e2228d10d7cd9a1de616",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/network-vpn/review.json",
+      "evidenceHash": "bc4048bf7bffe4f2e082d8feb07b418245bb27ef74f39dce1c99110c105eedf1"
+    },
+    "post/network-vpn/index.ar.md": {
+      "source": "post/network-vpn/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "08cf01653d8e43ab51fc578cdd55ba74bf8237adb3e5db4a7f9a3befa8d3eb36",
+      "translationHash": "c9f6c39dc0c4140acde43c6fe26df97b9a6530b4302e9045eddac1fe32473e8c",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/network-vpn/review.json",
+      "evidenceHash": "bc4048bf7bffe4f2e082d8feb07b418245bb27ef74f39dce1c99110c105eedf1"
+    },
+    "post/network-vpn/index.de.md": {
+      "source": "post/network-vpn/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "08cf01653d8e43ab51fc578cdd55ba74bf8237adb3e5db4a7f9a3befa8d3eb36",
+      "translationHash": "cc1d1afcc869c540a188edd3af306e57fbcea4083ea8a550c524e41ecdd6dd0b",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/network-vpn/review.json",
+      "evidenceHash": "bc4048bf7bffe4f2e082d8feb07b418245bb27ef74f39dce1c99110c105eedf1"
+    },
+    "post/network-vpn/index.es.md": {
+      "source": "post/network-vpn/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "08cf01653d8e43ab51fc578cdd55ba74bf8237adb3e5db4a7f9a3befa8d3eb36",
+      "translationHash": "8d3dc46445d536c1d4f50ecac49a97c195a8a6f35208da930d5d80d382ce175e",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/network-vpn/review.json",
+      "evidenceHash": "bc4048bf7bffe4f2e082d8feb07b418245bb27ef74f39dce1c99110c105eedf1"
+    },
+    "post/network-vpn/index.fr.md": {
+      "source": "post/network-vpn/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "08cf01653d8e43ab51fc578cdd55ba74bf8237adb3e5db4a7f9a3befa8d3eb36",
+      "translationHash": "53d66b4dc8ba2e7808a73df493407b43258a63471864fded24448cf05dc453dd",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/network-vpn/review.json",
+      "evidenceHash": "bc4048bf7bffe4f2e082d8feb07b418245bb27ef74f39dce1c99110c105eedf1"
+    },
+    "post/network-vpn/index.hi.md": {
+      "source": "post/network-vpn/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "08cf01653d8e43ab51fc578cdd55ba74bf8237adb3e5db4a7f9a3befa8d3eb36",
+      "translationHash": "2040182fecbab10874dee63abb452cf68b389c9ba190b683f26ede9bfcae7027",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/network-vpn/review.json",
+      "evidenceHash": "bc4048bf7bffe4f2e082d8feb07b418245bb27ef74f39dce1c99110c105eedf1"
+    },
+    "post/network-vpn/index.id.md": {
+      "source": "post/network-vpn/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "08cf01653d8e43ab51fc578cdd55ba74bf8237adb3e5db4a7f9a3befa8d3eb36",
+      "translationHash": "f90adcbcf3b6f7ae115820a1d1b764c7a0299106750c6305deaae37548a7a35c",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/network-vpn/review.json",
+      "evidenceHash": "bc4048bf7bffe4f2e082d8feb07b418245bb27ef74f39dce1c99110c105eedf1"
+    },
+    "post/network-vpn/index.ko.md": {
+      "source": "post/network-vpn/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "08cf01653d8e43ab51fc578cdd55ba74bf8237adb3e5db4a7f9a3befa8d3eb36",
+      "translationHash": "30770725ac0ec493534309802dc6fe6f5a401308492f926815ff09bb905d8a24",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/network-vpn/review.json",
+      "evidenceHash": "bc4048bf7bffe4f2e082d8feb07b418245bb27ef74f39dce1c99110c105eedf1"
+    },
+    "post/network-vpn/index.pt.md": {
+      "source": "post/network-vpn/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "08cf01653d8e43ab51fc578cdd55ba74bf8237adb3e5db4a7f9a3befa8d3eb36",
+      "translationHash": "45b3dded16259d6e54dcbcdea5c5d7bae0dd0eda45e07f24c718e3d1ee0f4f9f",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/network-vpn/review.json",
+      "evidenceHash": "bc4048bf7bffe4f2e082d8feb07b418245bb27ef74f39dce1c99110c105eedf1"
+    },
+    "post/network-vpn/index.ru.md": {
+      "source": "post/network-vpn/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "08cf01653d8e43ab51fc578cdd55ba74bf8237adb3e5db4a7f9a3befa8d3eb36",
+      "translationHash": "c2e5c8951ea159e30588bce0e0e27e73b7a4404a2573ea14a993ead666f4638f",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/network-vpn/review.json",
+      "evidenceHash": "bc4048bf7bffe4f2e082d8feb07b418245bb27ef74f39dce1c99110c105eedf1"
+    },
+    "post/network-vpn/index.zh-cn.md": {
+      "source": "post/network-vpn/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "08cf01653d8e43ab51fc578cdd55ba74bf8237adb3e5db4a7f9a3befa8d3eb36",
+      "translationHash": "e7de229352edb5dbd273b5de08200320bfd9aeb4a946b44588ae1223b096c2e4",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/network-vpn/review.json",
+      "evidenceHash": "bc4048bf7bffe4f2e082d8feb07b418245bb27ef74f39dce1c99110c105eedf1"
+    },
+    "post/network-vpn/index.zh-tw.md": {
+      "source": "post/network-vpn/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "08cf01653d8e43ab51fc578cdd55ba74bf8237adb3e5db4a7f9a3befa8d3eb36",
+      "translationHash": "3f87345e2d8cefc2088daf6057d059e6c58361012c6da28f0f5cf805845bfb83",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/network-vpn/review.json",
+      "evidenceHash": "bc4048bf7bffe4f2e082d8feb07b418245bb27ef74f39dce1c99110c105eedf1"
+    },
+    "post/snoopy-peanuts-quotes-philosophy/index.ar.md": {
+      "source": "post/snoopy-peanuts-quotes-philosophy/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "3fa295f51f7a9fbd10e0a4f4134a881d4710effafb2a4914c51f9228e444a876",
+      "translationHash": "dc62ce950e5faf5073c50c2f8187aa8b2e383fa71d773d6a951e8cd939d78783",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/snoopy-peanuts-quotes-philosophy/review.json",
+      "evidenceHash": "944c9cce1dd7f2ffc22165173121cdfc7a1c09debfc2811172f597f11ac7f3aa"
+    },
+    "post/snoopy-peanuts-quotes-philosophy/index.de.md": {
+      "source": "post/snoopy-peanuts-quotes-philosophy/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "3fa295f51f7a9fbd10e0a4f4134a881d4710effafb2a4914c51f9228e444a876",
+      "translationHash": "b94a5edc151b45dda76591e9bcb58e3c787e634ee168a7ee6647f1f6ca61dd15",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/snoopy-peanuts-quotes-philosophy/review.json",
+      "evidenceHash": "944c9cce1dd7f2ffc22165173121cdfc7a1c09debfc2811172f597f11ac7f3aa"
+    },
+    "post/snoopy-peanuts-quotes-philosophy/index.en.md": {
+      "source": "post/snoopy-peanuts-quotes-philosophy/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "3fa295f51f7a9fbd10e0a4f4134a881d4710effafb2a4914c51f9228e444a876",
+      "translationHash": "fea0b8031de6e1a94d5f67b410200ec5b874e529ece966b758e02570096a3d48",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/snoopy-peanuts-quotes-philosophy/review.json",
+      "evidenceHash": "944c9cce1dd7f2ffc22165173121cdfc7a1c09debfc2811172f597f11ac7f3aa"
+    },
+    "post/snoopy-peanuts-quotes-philosophy/index.es.md": {
+      "source": "post/snoopy-peanuts-quotes-philosophy/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "3fa295f51f7a9fbd10e0a4f4134a881d4710effafb2a4914c51f9228e444a876",
+      "translationHash": "71ec2a7fa5ab0bc9e663d2ae05f1ca4cefa46e2c43c1d2118c9d8ef01313daeb",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/snoopy-peanuts-quotes-philosophy/review.json",
+      "evidenceHash": "944c9cce1dd7f2ffc22165173121cdfc7a1c09debfc2811172f597f11ac7f3aa"
+    },
+    "post/snoopy-peanuts-quotes-philosophy/index.fr.md": {
+      "source": "post/snoopy-peanuts-quotes-philosophy/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "3fa295f51f7a9fbd10e0a4f4134a881d4710effafb2a4914c51f9228e444a876",
+      "translationHash": "01ad2f27bf109b5af5b1372079046e31df9efdc36360b0c5e9ee1e51008d0c0e",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/snoopy-peanuts-quotes-philosophy/review.json",
+      "evidenceHash": "944c9cce1dd7f2ffc22165173121cdfc7a1c09debfc2811172f597f11ac7f3aa"
+    },
+    "post/snoopy-peanuts-quotes-philosophy/index.hi.md": {
+      "source": "post/snoopy-peanuts-quotes-philosophy/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "3fa295f51f7a9fbd10e0a4f4134a881d4710effafb2a4914c51f9228e444a876",
+      "translationHash": "ef020409b22af8ff952671fa956883dcec0ece5f373b0781e518db276b6c62cd",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/snoopy-peanuts-quotes-philosophy/review.json",
+      "evidenceHash": "944c9cce1dd7f2ffc22165173121cdfc7a1c09debfc2811172f597f11ac7f3aa"
+    },
+    "post/snoopy-peanuts-quotes-philosophy/index.id.md": {
+      "source": "post/snoopy-peanuts-quotes-philosophy/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "3fa295f51f7a9fbd10e0a4f4134a881d4710effafb2a4914c51f9228e444a876",
+      "translationHash": "181474b8b241df39a432d65f1b74e7cf86a77c74b97b64d3bf7c685614e66aa9",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/snoopy-peanuts-quotes-philosophy/review.json",
+      "evidenceHash": "944c9cce1dd7f2ffc22165173121cdfc7a1c09debfc2811172f597f11ac7f3aa"
+    },
+    "post/snoopy-peanuts-quotes-philosophy/index.ko.md": {
+      "source": "post/snoopy-peanuts-quotes-philosophy/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "3fa295f51f7a9fbd10e0a4f4134a881d4710effafb2a4914c51f9228e444a876",
+      "translationHash": "e847ae8526a657d520041ef67f8949cf9415c8ba0f21c7bd74a2fde23f27c895",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/snoopy-peanuts-quotes-philosophy/review.json",
+      "evidenceHash": "944c9cce1dd7f2ffc22165173121cdfc7a1c09debfc2811172f597f11ac7f3aa"
+    },
+    "post/snoopy-peanuts-quotes-philosophy/index.pt.md": {
+      "source": "post/snoopy-peanuts-quotes-philosophy/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "3fa295f51f7a9fbd10e0a4f4134a881d4710effafb2a4914c51f9228e444a876",
+      "translationHash": "0d92df04e2f8b0030b680f58ac2929f98f581202982f266ec3b07d1b52449342",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/snoopy-peanuts-quotes-philosophy/review.json",
+      "evidenceHash": "944c9cce1dd7f2ffc22165173121cdfc7a1c09debfc2811172f597f11ac7f3aa"
+    },
+    "post/snoopy-peanuts-quotes-philosophy/index.ru.md": {
+      "source": "post/snoopy-peanuts-quotes-philosophy/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "3fa295f51f7a9fbd10e0a4f4134a881d4710effafb2a4914c51f9228e444a876",
+      "translationHash": "58649e7fd97cb287e6e85e7f4d82630683ffa800cec908561342ca4811c62965",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/snoopy-peanuts-quotes-philosophy/review.json",
+      "evidenceHash": "944c9cce1dd7f2ffc22165173121cdfc7a1c09debfc2811172f597f11ac7f3aa"
+    },
+    "post/snoopy-peanuts-quotes-philosophy/index.zh-cn.md": {
+      "source": "post/snoopy-peanuts-quotes-philosophy/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "3fa295f51f7a9fbd10e0a4f4134a881d4710effafb2a4914c51f9228e444a876",
+      "translationHash": "cbc280540b0888ff1292ad1f0b9a5cd1f241b5e2b0098a764f8b161cebea7327",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/snoopy-peanuts-quotes-philosophy/review.json",
+      "evidenceHash": "944c9cce1dd7f2ffc22165173121cdfc7a1c09debfc2811172f597f11ac7f3aa"
+    },
+    "post/snoopy-peanuts-quotes-philosophy/index.zh-tw.md": {
+      "source": "post/snoopy-peanuts-quotes-philosophy/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "3fa295f51f7a9fbd10e0a4f4134a881d4710effafb2a4914c51f9228e444a876",
+      "translationHash": "a96faf0f8202f14a015c0797310826a6ee065955421c91a1fd3b73a1bd29d901",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/snoopy-peanuts-quotes-philosophy/review.json",
+      "evidenceHash": "944c9cce1dd7f2ffc22165173121cdfc7a1c09debfc2811172f597f11ac7f3aa"
+    },
+    "post/steam-locomotive-mechanism/index.ar.md": {
+      "source": "post/steam-locomotive-mechanism/index.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "0819a2dcd63139214221e75b7f7d4a702c793da5a25a02cd1c2e7bd822775f01",
+      "translationHash": "13dc34cd8f0d3799075bd5f60cce59b5ee956c3cccac13d36928e0f8f66fa211",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/steam-locomotive-mechanism/review.json",
+      "evidenceHash": "7abe7004c2b73d34b8a8d454316987cb9e08abe13ff51b5a67084404afaf8aa8"
+    },
+    "post/steam-locomotive-mechanism/index.de.md": {
+      "source": "post/steam-locomotive-mechanism/index.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "0819a2dcd63139214221e75b7f7d4a702c793da5a25a02cd1c2e7bd822775f01",
+      "translationHash": "6fd561cad8d5ed3aca86098b485958ad89f2cee87a74fcc2f75dfb5dc005f8ab",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/steam-locomotive-mechanism/review.json",
+      "evidenceHash": "7abe7004c2b73d34b8a8d454316987cb9e08abe13ff51b5a67084404afaf8aa8"
+    },
+    "post/steam-locomotive-mechanism/index.en.md": {
+      "source": "post/steam-locomotive-mechanism/index.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "0819a2dcd63139214221e75b7f7d4a702c793da5a25a02cd1c2e7bd822775f01",
+      "translationHash": "542a592e0424c1aabfb3e9013034ea56dc975ee9a234fd6ef1f1e47fb370da03",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/steam-locomotive-mechanism/review.json",
+      "evidenceHash": "7abe7004c2b73d34b8a8d454316987cb9e08abe13ff51b5a67084404afaf8aa8"
+    },
+    "post/steam-locomotive-mechanism/index.es.md": {
+      "source": "post/steam-locomotive-mechanism/index.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "0819a2dcd63139214221e75b7f7d4a702c793da5a25a02cd1c2e7bd822775f01",
+      "translationHash": "ec85eab70f5f23e739b121d6b87183c79dd4402761dbe292d352712da7a5240c",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/steam-locomotive-mechanism/review.json",
+      "evidenceHash": "7abe7004c2b73d34b8a8d454316987cb9e08abe13ff51b5a67084404afaf8aa8"
+    },
+    "post/steam-locomotive-mechanism/index.fr.md": {
+      "source": "post/steam-locomotive-mechanism/index.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "0819a2dcd63139214221e75b7f7d4a702c793da5a25a02cd1c2e7bd822775f01",
+      "translationHash": "81ee0987ab151fd805a1bafea024b2b8e732b9e739dfb84701ce6bfaba1f78c3",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/steam-locomotive-mechanism/review.json",
+      "evidenceHash": "7abe7004c2b73d34b8a8d454316987cb9e08abe13ff51b5a67084404afaf8aa8"
+    },
+    "post/steam-locomotive-mechanism/index.hi.md": {
+      "source": "post/steam-locomotive-mechanism/index.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "0819a2dcd63139214221e75b7f7d4a702c793da5a25a02cd1c2e7bd822775f01",
+      "translationHash": "1be27f7476a6262635d26bedf630c23b077b043db02488c1673d27fc171283cb",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/steam-locomotive-mechanism/review.json",
+      "evidenceHash": "7abe7004c2b73d34b8a8d454316987cb9e08abe13ff51b5a67084404afaf8aa8"
+    },
+    "post/steam-locomotive-mechanism/index.id.md": {
+      "source": "post/steam-locomotive-mechanism/index.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "0819a2dcd63139214221e75b7f7d4a702c793da5a25a02cd1c2e7bd822775f01",
+      "translationHash": "4a083e44e3bcd32fe7c1b856e6f43ff52d496a00673bc067e130cab7e3521c97",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/steam-locomotive-mechanism/review.json",
+      "evidenceHash": "7abe7004c2b73d34b8a8d454316987cb9e08abe13ff51b5a67084404afaf8aa8"
+    },
+    "post/steam-locomotive-mechanism/index.ko.md": {
+      "source": "post/steam-locomotive-mechanism/index.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "0819a2dcd63139214221e75b7f7d4a702c793da5a25a02cd1c2e7bd822775f01",
+      "translationHash": "1168c7683fea9513661e0ad51bb2b02414a9538efd172ef134cc51c83b486c88",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/steam-locomotive-mechanism/review.json",
+      "evidenceHash": "7abe7004c2b73d34b8a8d454316987cb9e08abe13ff51b5a67084404afaf8aa8"
+    },
+    "post/steam-locomotive-mechanism/index.pt.md": {
+      "source": "post/steam-locomotive-mechanism/index.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "0819a2dcd63139214221e75b7f7d4a702c793da5a25a02cd1c2e7bd822775f01",
+      "translationHash": "d2a802860e8d485282e4da9a105bb8197f4fa21aa343a8cdccce181dc239a42b",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/steam-locomotive-mechanism/review.json",
+      "evidenceHash": "7abe7004c2b73d34b8a8d454316987cb9e08abe13ff51b5a67084404afaf8aa8"
+    },
+    "post/steam-locomotive-mechanism/index.ru.md": {
+      "source": "post/steam-locomotive-mechanism/index.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "0819a2dcd63139214221e75b7f7d4a702c793da5a25a02cd1c2e7bd822775f01",
+      "translationHash": "9c67a2770bb5b6a02e07c9a7d05d253dcd87a5be7789d314c876fcd82b571a49",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/steam-locomotive-mechanism/review.json",
+      "evidenceHash": "7abe7004c2b73d34b8a8d454316987cb9e08abe13ff51b5a67084404afaf8aa8"
+    },
+    "post/steam-locomotive-mechanism/index.zh-cn.md": {
+      "source": "post/steam-locomotive-mechanism/index.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "0819a2dcd63139214221e75b7f7d4a702c793da5a25a02cd1c2e7bd822775f01",
+      "translationHash": "0c91198097f6b0a7bc64ab38c780fd790e6d25257bddf308a484a00e9ff21feb",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/steam-locomotive-mechanism/review.json",
+      "evidenceHash": "7abe7004c2b73d34b8a8d454316987cb9e08abe13ff51b5a67084404afaf8aa8"
+    },
+    "post/steam-locomotive-mechanism/index.zh-tw.md": {
+      "source": "post/steam-locomotive-mechanism/index.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "0819a2dcd63139214221e75b7f7d4a702c793da5a25a02cd1c2e7bd822775f01",
+      "translationHash": "0cc6dd44f1fe067e59a4dd4096c97b2e14f760b451f40340078d8199066ce1be",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/steam-locomotive-mechanism/review.json",
+      "evidenceHash": "7abe7004c2b73d34b8a8d454316987cb9e08abe13ff51b5a67084404afaf8aa8"
+    },
+    "post/kodaira-kunihiko/index.ar.md": {
+      "source": "post/kodaira-kunihiko/index.md",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "37afc9cb8b3d3683dafe0fadcffbaa27b918fc2e7dc905904508cb2664d79d59",
+      "translationHash": "82f7fe71dbc501afe68fe18839765e8666d9e9a93c422c2448302771beb0341c",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/kodaira-kunihiko/review.json",
+      "evidenceHash": "76aef10513bc5ec403e7874aecc3ddff7306775530e69205abaf1e68c3158b54"
+    },
+    "post/kodaira-kunihiko/index.de.md": {
+      "source": "post/kodaira-kunihiko/index.md",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "37afc9cb8b3d3683dafe0fadcffbaa27b918fc2e7dc905904508cb2664d79d59",
+      "translationHash": "9f8b1cd4abf84ac6d1196a0a86ae22396f2cf262ea3d30db3e3b888e0ef2d07e",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/kodaira-kunihiko/review.json",
+      "evidenceHash": "76aef10513bc5ec403e7874aecc3ddff7306775530e69205abaf1e68c3158b54"
+    },
+    "post/kodaira-kunihiko/index.en.md": {
+      "source": "post/kodaira-kunihiko/index.md",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "37afc9cb8b3d3683dafe0fadcffbaa27b918fc2e7dc905904508cb2664d79d59",
+      "translationHash": "5e7c2ad39d077c57efc4fda247a8f677249727c8e769bbe8a5048d3885b63f03",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/kodaira-kunihiko/review.json",
+      "evidenceHash": "76aef10513bc5ec403e7874aecc3ddff7306775530e69205abaf1e68c3158b54"
+    },
+    "post/kodaira-kunihiko/index.es.md": {
+      "source": "post/kodaira-kunihiko/index.md",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "37afc9cb8b3d3683dafe0fadcffbaa27b918fc2e7dc905904508cb2664d79d59",
+      "translationHash": "bde78de2a6163322b077a4f2e982789799fc4cea332e1e506bc53e03e8f3f5e3",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/kodaira-kunihiko/review.json",
+      "evidenceHash": "76aef10513bc5ec403e7874aecc3ddff7306775530e69205abaf1e68c3158b54"
+    },
+    "post/kodaira-kunihiko/index.fr.md": {
+      "source": "post/kodaira-kunihiko/index.md",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "37afc9cb8b3d3683dafe0fadcffbaa27b918fc2e7dc905904508cb2664d79d59",
+      "translationHash": "772269fc3fe9096fa4261dae68dd115ac478b05510311b42a11f4acedbe0ea50",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/kodaira-kunihiko/review.json",
+      "evidenceHash": "76aef10513bc5ec403e7874aecc3ddff7306775530e69205abaf1e68c3158b54"
+    },
+    "post/kodaira-kunihiko/index.hi.md": {
+      "source": "post/kodaira-kunihiko/index.md",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "37afc9cb8b3d3683dafe0fadcffbaa27b918fc2e7dc905904508cb2664d79d59",
+      "translationHash": "ac88c8254c73550f76903f13ddffc95086b8ba5f985c2f989a2444fe8074fe16",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/kodaira-kunihiko/review.json",
+      "evidenceHash": "76aef10513bc5ec403e7874aecc3ddff7306775530e69205abaf1e68c3158b54"
+    },
+    "post/kodaira-kunihiko/index.id.md": {
+      "source": "post/kodaira-kunihiko/index.md",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "37afc9cb8b3d3683dafe0fadcffbaa27b918fc2e7dc905904508cb2664d79d59",
+      "translationHash": "91ded9178b00a53c0d7bb44f8fa11fc21a5350356466ff54be15d0902a9a7ae8",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/kodaira-kunihiko/review.json",
+      "evidenceHash": "76aef10513bc5ec403e7874aecc3ddff7306775530e69205abaf1e68c3158b54"
+    },
+    "post/kodaira-kunihiko/index.ko.md": {
+      "source": "post/kodaira-kunihiko/index.md",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "37afc9cb8b3d3683dafe0fadcffbaa27b918fc2e7dc905904508cb2664d79d59",
+      "translationHash": "958d59b9e6b588ec59f94ce45489a933ca719a15dd3970ea8880e2be8d27159c",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/kodaira-kunihiko/review.json",
+      "evidenceHash": "76aef10513bc5ec403e7874aecc3ddff7306775530e69205abaf1e68c3158b54"
+    },
+    "post/kodaira-kunihiko/index.pt.md": {
+      "source": "post/kodaira-kunihiko/index.md",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "37afc9cb8b3d3683dafe0fadcffbaa27b918fc2e7dc905904508cb2664d79d59",
+      "translationHash": "5c063c201fb2058b5ff208db1a35917b89f678041a48700cc5f6a7eb5d9715a6",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/kodaira-kunihiko/review.json",
+      "evidenceHash": "76aef10513bc5ec403e7874aecc3ddff7306775530e69205abaf1e68c3158b54"
+    },
+    "post/kodaira-kunihiko/index.ru.md": {
+      "source": "post/kodaira-kunihiko/index.md",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "37afc9cb8b3d3683dafe0fadcffbaa27b918fc2e7dc905904508cb2664d79d59",
+      "translationHash": "0c7548d93b5d7e750ac735be7ee92c07c16eafa0dd02a94fb20827386e263837",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/kodaira-kunihiko/review.json",
+      "evidenceHash": "76aef10513bc5ec403e7874aecc3ddff7306775530e69205abaf1e68c3158b54"
+    },
+    "post/kodaira-kunihiko/index.zh-cn.md": {
+      "source": "post/kodaira-kunihiko/index.md",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "37afc9cb8b3d3683dafe0fadcffbaa27b918fc2e7dc905904508cb2664d79d59",
+      "translationHash": "9f9c45f021490fe33149833b6aa73c6232d91e0b011c61d88b455b0a7dd65dfe",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/kodaira-kunihiko/review.json",
+      "evidenceHash": "76aef10513bc5ec403e7874aecc3ddff7306775530e69205abaf1e68c3158b54"
+    },
+    "post/kodaira-kunihiko/index.zh-tw.md": {
+      "source": "post/kodaira-kunihiko/index.md",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "37afc9cb8b3d3683dafe0fadcffbaa27b918fc2e7dc905904508cb2664d79d59",
+      "translationHash": "12e63110c4f9688710cc88b1216429f36e70165ca08fcbcae1463dd723aa7502",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/kodaira-kunihiko/review.json",
+      "evidenceHash": "76aef10513bc5ec403e7874aecc3ddff7306775530e69205abaf1e68c3158b54"
     }
   }
 }

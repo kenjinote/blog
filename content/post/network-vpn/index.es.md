@@ -1,6 +1,6 @@
 ---
-title: "Línea dedicada virtual: Cómo funciona una VPN - Un túnel seguro en Internet"
-description: "La VPN (Red Privada Virtual) es esencial para el trabajo remoto. Explicamos cómo funciona mediante el cifrado y la encapsulación para crear 'tu propio túnel seguro' en Internet, un lugar que cualquiera puede espiar."
+title: "VPN: cómo funcionan los túneles cifrados y qué protegen"
+description: "Guía sobre tunelización, encapsulación y cifrado VPN, HTTPS, la información visible para el proveedor y los límites de protección."
 slug: "network-vpn"
 date: "2026-09-23T10:00:00+09:00"
 image: "eyecatch.jpg"
@@ -12,58 +12,43 @@ tags:
     - "vpn"
     - "security"
     - "remote"
-    - "remote"
 ---
 
-## 1. El Wi-Fi de un café es una plaza donde "todos pueden escuchar"
+## 1. Wi-Fi público y protección VPN
 
-El Internet que usamos habitualmente es una enorme red pública que conecta computadoras de todo el mundo.
-Especialmente cuando usas redes públicas, como el Wi-Fi gratuito en cafés y aeropuertos, los datos que envías y recibes (contraseñas, historial de navegación, información confidencial de la empresa, etc.) están constantemente expuestos al riesgo de ser "interceptados" (espiados) por terceros malintencionados conectados al mismo Wi-Fi.
-
-A modo de ejemplo, Internet es una "**gran plaza donde se habla a gritos**".
-En esta plaza donde cualquiera puede oír tu voz, el mecanismo para tener una conversación secreta con alguien lejano (como el servidor de una empresa) sin que absolutamente nadie más la escuche, es la "**VPN (Virtual Private Network: Red Privada Virtual)**".
+El tráfico de una red Wi-Fi pública no es automáticamente legible para cualquiera. HTTPS se usa ampliamente y cifra el contenido entre el dispositivo y el sitio web, aunque siguen existiendo riesgos como puntos de acceso falsos, conexiones sin cifrar y dispositivos comprometidos. Una VPN (red privada virtual) crea un trayecto cifrado entre el dispositivo y un servidor VPN. Puede proteger el tramo hasta ese servidor, pero no vuelve invisible toda comunicación.
 
 ## 2. Las 3 magias que hacen posible una VPN
 
 Una VPN, como su nombre indica, construye "una red (Network) privada (Private) y virtual (Virtual) de uso exclusivo en un espacio público como Internet". Para lograr esto, se utilizan principalmente las siguientes tres tecnologías.
 
 ### ① Tunelización (Asegurando la ruta)
-Crea virtualmente un "**túnel dedicado**" dentro de la plaza de Internet, invisible desde el exterior.
-Se crea una tubería lógica entre tu computadora y el servidor VPN de la empresa, evitando que los datos se desvíen a otras redes o que intrusos entren sin permiso en la tubería.
+Un túnel VPN es una conexión lógica entre el dispositivo y un servidor VPN, no una ruta invisible para todos. Las redes del trayecto suelen poder ver el servidor VPN y ciertos metadatos.
 
 ### ② Encapsulación (Ocultando los datos)
-Los datos que pasan a través del túnel se envían envueltos en una "cápsula (otra caja)".
-Normalmente, los datos contienen la dirección (dirección IP) del "remitente" y del "destinatario". En la encapsulación, los datos originales se envuelven completamente en otro paquete, y el destino se establece como el "servidor VPN". De esta forma, si el paquete es interceptado en el camino, se oculta "con quién te estás comunicando finalmente".
+La encapsulación introduce el paquete original dentro de otro cuyo destino exterior es el servidor VPN. Esto puede ocultar el destino interno a las redes intermedias, pero el servidor VPN recibe el tráfico. El proveedor puede relacionar la conexión con sus destinos; lo que puede observar depende de la VPN, HTTPS, DNS y sus políticas. Pueden seguir visibles metadatos como el servidor VPN, la hora y el volumen del tráfico.
 
 ### ③ Cifrado (Protegiendo el contenido)
-Incluso si se encapsula y se pasa por el túnel, no sirve de nada si alguien hace un agujero en el túnel y mira el contenido. Por lo tanto, los datos en sí se "**cifran**".
-En las VPN se utilizan algoritmos de cifrado potentes (como AES). Gracias a esto, aunque los datos sean interceptados, solo parecerán una "cadena de caracteres sin sentido" a menos que se tenga la clave para descifrarlos.
+Los protocolos VPN proporcionan cifrado y comprobaciones de integridad, pero la protección depende de la configuración, las claves, la implementación y las actualizaciones. El cifrado protege el contenido, no todos los metadatos. HTTPS sigue siendo importante.
 
 ```mermaid
 graph LR
     User["Tu computadora"] -->|"Túnel cifrado"| VPN_Server["Servidor VPN de la empresa"]
     VPN_Server -->|"Comunicación normal"| Internal_Network["Red interna"]
-    Hacker["Tercero malintencionado"] -.->|"Indescifrable aunque se intercepte"| User
+    Observador["Observador de red"] -. "Contenido cifrado; algunos metadatos pueden quedar visibles" .-> User
 ```
 
 ## 3. Los 2 tipos principales de VPN
 
-Hay dos tipos principales de VPN dependiendo del propósito.
-
-1. **VPN de Internet (VPN de acceso remoto)**
-   Esta es la que usamos cuando nos conectamos desde casa a la red de la empresa para hacer teletrabajo. Se crea un túnel entre tu computadora y el enrutador VPN de la empresa mediante un software VPN instalado en la computadora.
-2. **VPN de sitio a sitio (Site-to-Site VPN)**
-   Es un método para conectar redes de oficinas distantes, como la "Sede central en Tokio" y la "Sucursal en Osaka", de forma segura a través de Internet. Permite reducir los costos enormemente en comparación con instalar una línea dedicada.
+1. **VPN de acceso remoto** conecta un dispositivo con la red de una organización mediante una pasarela VPN.
+2. **VPN entre sedes** conecta redes de distintas ubicaciones a través de una red intermedia. Puede costar menos que un circuito dedicado, según la capacidad, el servicio y la operación.
 
 ## 4. Evolución de los protocolos (Reglas de comunicación)
 
-También hay varios tipos de reglas (protocolos) para crear túneles VPN.
-
-- **IPsec**: Un protocolo muy robusto que cifra en la capa de Internet (nivel IP). Se usa a menudo en VPN de sitio a sitio.
-- **OpenVPN**: Un protocolo moderno, desarrollado en código abierto, que tiene una seguridad y flexibilidad muy altas.
-- **WireGuard**: El último protocolo que ha ganado atención en los últimos años. Se caracteriza por tener un código fuente muy corto y simple, siendo rápido y seguro.
+IPsec es una familia de protocolos usada para conectar sedes y dar acceso remoto. OpenVPN es una implementación VPN de código abierto que usa TLS. WireGuard es un protocolo VPN de diseño relativamente sencillo. La seguridad y el rendimiento dependen de la configuración, la autenticación, el mantenimiento y los controles de acceso, no solo del nombre.
 
 ## 5. Resumen
 
-La VPN es un "pilar de seguridad indispensable" en la sociedad moderna donde el teletrabajo se ha generalizado.
-Sin embargo, las VPN no son omnipotentes. Los ciberataques dirigidos a "vulnerabilidades en equipos VPN (errores de software)" también están aumentando rápidamente. Es importante no confiar ciegamente en la VPN como un "túnel seguro", sino mantener siempre el software actualizado y aplicar defensas multicapa, como combinar contraseñas con autenticación de dos factores (MFA).
+Una VPN es una forma de proteger el acceso a la red; su necesidad depende del caso. No protege frente a dispositivos comprometidos, phishing, permisos excesivos ni fallos del servicio o de su configuración. Las organizaciones deben actualizar los sistemas y combinar MFA, privilegio mínimo y segmentación de red. En las VPN de consumo, revise la ruta del tráfico y la política de privacidad del proveedor.
+
+Referencias: [FTC: seguridad del Wi-Fi público](https://consumer.ftc.gov/articles/are-public-wi-fi-networks-safe-what-you-need-know) / [CISA: límites de las VPN](https://www.cisa.gov/sites/default/files/2024-06/joint-guide-modern-approaches-to-secure-network-access-security-508c.pdf#page=4) / [Protocolo WireGuard](https://www.wireguard.com/protocol/)

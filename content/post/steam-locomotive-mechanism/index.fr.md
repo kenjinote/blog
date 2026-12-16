@@ -1,6 +1,6 @@
 ---
 title: "Comment fonctionnent les locomotives à vapeur : Symbole de la révolution industrielle"
-description: "Comment le charbon et l'eau font tourner des roues géantes en fer."
+description: "Comment la chaudière, les cylindres, les roues motrices et la distribution d’une locomotive à vapeur fonctionnent ensemble."
 slug: steam-locomotive-mechanism
 categories: ["technology", "history"]
 tags: ["tech", "history", "steam-engine", "locomotive"]
@@ -8,11 +8,10 @@ date: 2026-10-01T21:47:14+09:00
 image: eyecatch.jpg
 ---
 
-La locomotive à vapeur est un symbole de la révolution industrielle qui a fondamentalement changé l'histoire de l'humanité, représentant l'aboutissement de la thermodynamique et du génie mécanique. Dans cet article, nous disséquons le processus de la combustion du charbon à la rotation de roues massives.
+Une locomotive à vapeur transforme l’énergie chimique du combustible en chaleur et en pression de vapeur, puis utilise pistons et bielles pour faire tourner les roues. Cet article résume une chaudière à tubes de fumée et une machine alternative typiques ; la conception varie selon les locomotives et les époques.
 
 ## 1. Échange de chaleur dans la chaudière : La naissance de l'énergie
-Le cœur d'une locomotive à vapeur est la chaudière. Le charbon est brûlé dans le foyer et les gaz de combustion à haute température traversent de longs et étroits tubes à fumée vers la boîte à fumée. Les tubes sont entourés d'eau, qui bout par échange de chaleur, devenant de la vapeur saturée à haute pression. Le passage à travers un surchauffeur la transforme en vapeur surchauffée encore plus dense en énergie.
-
+Le combustible brûle dans le foyer et les gaz chauds traversent les tubes de la chaudière pour chauffer l’eau. Sur les locomotives équipées d’un surchauffeur, la vapeur saturée est chauffée davantage ; toutes n’en ont pas.
 ```mermaid
 graph TD
     A["Charbon et Air"] -- "Combustion" --> B["Foyer (Chaleur)"]
@@ -22,10 +21,15 @@ graph TD
 ```
 
 ## 2. Cylindre et piston : De la pression au mouvement alternatif
-La vapeur à haute pression générée est envoyée dans le cylindre via la soupape de régulateur. À l'intérieur du cylindre, la vapeur est alternativement injectée à travers les orifices de vapeur, poussant violemment le piston d'avant en arrière. La vapeur détendue est évacuée par la cheminée. Cet effet de tirage favorise encore la combustion dans le foyer, créant un système autonome.
+Le régulateur et la distribution envoient la vapeur alternativement de chaque côté du cylindre. La vapeur d’échappement passe par le tuyau et la tuyère jusqu’à la boîte à fumée et la cheminée. Ce jet y abaisse la pression et aspire l’air à travers la grille, le foyer et les tubes, ce qui favorise la combustion. La locomotive doit toujours être alimentée en combustible et en eau : elle n’est pas un système entièrement « autonome ».
 
 ## 3. Mécanisme de manivelle : Du mouvement alternatif au mouvement rotatif
-Le mouvement alternatif linéaire du piston est transmis à la bielle motrice via la tige de piston et la crosse. La bielle motrice se connecte au maneton de la roue motrice, où le mouvement alternatif est converti en mouvement rotatif continu. Les bielles d'accouplement relient plusieurs roues motrices entre elles, générant un immense effort de traction.
+La tige de piston et la crosse transmettent le mouvement à la bielle motrice, qui fait tourner le maneton d’une roue motrice. Les bielles d’accouplement relient plusieurs roues. Sur les locomotives à plusieurs cylindres, les manivelles sont souvent décalées pour réduire les irrégularités et l’effet des points morts. L’effort de traction est aussi limité par l’adhérence entre roue et rail.
 
-## 4. Distribution Walschaerts : Le mécanisme ultime
-La distribution contrôle avec précision la synchronisation de l'admission et de l'échappement de la vapeur. La "distribution Walschaerts", largement utilisée, emploie une contre-manivelle et une coulisse pour ajuster en douceur la quantité et le moment de la vapeur entrant dans le cylindre (détente). Cela équilibre le couple élevé au démarrage avec l'efficacité à grande vitesse, et permet de passer de la marche avant à la marche arrière. Le mouvement complexe de ces bielles est le summum de la beauté mécanique.\n
+## 4. Distribution Walschaerts : contrôler le flux de vapeur
+La distribution Walschaerts (aussi appelée Heusinger en Grande-Bretagne) associe notamment contre-maneton, bielle d’excentrique et secteur d’expansion pour régler admission, échappement et coupure de la vapeur. L’inverseur permet de régler la coupure et le sens de marche. Une coupure plus longue peut être utilisée au démarrage ou sous forte charge, une plus courte en marche ; le réglage dépend de la locomotive et des conditions et ne garantit pas un rendement précis.
+
+## Pour aller plus loin
+
+- [Thermal Engineering Laboratory: The Walschaert System (vapeur et distribution)](https://mech.sliet.ac.in/files/2025/03/Thermal-Engineering-Lab-PCME-211.pdf)
+- [Locomotive Engine Running and Management: Draft Appliances (tirage par vapeur d’échappement)](https://www.catskillarchive.com/rrextra/chapt23.Html)

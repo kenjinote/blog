@@ -12,30 +12,29 @@ tags:
     - "5g"
     - "mobile"
     - "infrastructure"
-    - "infrastructure"
 ---
 
-## 1. The "3 Features" Promised by 5G
+## 1. Three Representative IMT-2020 Usage Scenarios
 
-"**5G (5th Generation Mobile Communication System)**" is the next-generation version of the communication standard (4G/LTE) we use on our smartphones every day.
-However, 5G is not simply about "downloading videos on smartphones faster." As an infrastructure that connects everything in society to the Internet, it has the following three major features.
+"**5G (fifth-generation mobile communications)**" follows 4G/LTE. It is designed to support different performance requirements for different uses, in addition to faster mobile broadband.
 
-1. **Ultra-High Speed and High Capacity (eMBB)**: Approximately 20 times faster than 4G. The speed to download a 2-hour movie in a few seconds.
-2. **Ultra-Low Latency (URLLC)**: The communication time lag is one-tenth of 4G (about 1 millisecond). Makes it possible to control remote robots in real-time.
-3. **Massive Connectivity (mMTC)**: Connects 1 million devices per square kilometer simultaneously. Resolves communication traffic congestion in crowded trains and stadiums.
+The [ITU-R IMT-2020 technical performance requirements](https://www.itu.int/en/ITU-R/study-groups/rsg5/rwp5d/imt-2020/Documents/S01-1_Requirements%20for%20IMT-2020_Rev.pdf) include these representative usage scenarios. Their figures are targets or requirements under defined test conditions, not measurements that every user will consistently experience.
+
+1. **Enhanced mobile broadband (eMBB)**: One peak-rate requirement is 20 Gbit/s downlink. Real-world speed depends on spectrum, bandwidth, radio conditions, device, congestion, and other factors.
+2. **Ultra-reliable and low-latency communications (URLLC)**: Under specified conditions, a reliability requirement applies to transmitting a 32-byte Layer 2 packet within 1 ms. This is a radio-interface target, not a guarantee of 1 ms end-to-end application round-trip time.
+3. **Massive machine-type communications (mMTC)**: A connection-density target is 1 million devices per km². It does not mean every device can exchange large amounts of data simultaneously or guarantee congestion-free service in a stadium.
 
 ## 2. Core Technologies That Realize 5G
 
-These magical features are realized by combining the physical characteristics of radio waves with new network technologies.
+These scenarios are supported by a combination of radio spectrum, antenna techniques, and network design.
 
 ### ① High Frequency Bands "Millimeter Wave" and "Sub6"
 
-To increase communication speed, we need to widen the road (frequency bandwidth). 4G used lower frequencies (such as the platinum band), but they are already full. Therefore, 5G uses very high frequencies that have not been used before (**millimeter wave**: 28GHz band, etc.).
-However, because millimeter waves have the weakness of being "too straight and vulnerable to obstacles (cannot pass through walls)," they are combined with the balanced "**Sub6** (under 6GHz)" to build coverage areas.
+More available bandwidth can support higher data rates. Depending on local spectrum allocations, 5G NR uses bands below 6 GHz (Sub-6) and higher-frequency bands above 24 GHz, including millimeter wave. Millimeter wave can provide wide bandwidth, but propagation loss and blockage are generally greater than at Sub-6 frequencies. Range and indoor coverage depend on frequency, building materials, and deployment. Whether bands are combined varies by region, operator, and network design.
 
 ### ② Beamforming and Massive MIMO
 
-The technology that overcomes the millimeter wave's weaknesses of being "vulnerable to obstacles" and "not reaching far" is "**beamforming**".
+"**Beamforming**" adjusts signals across antenna elements to strengthen transmission or reception in selected directions. Combined with Massive MIMO, it can improve radio links and support spatial multiplexing. It does not remove attenuation caused by distance or obstacles.
 
 ```mermaid
 graph LR
@@ -43,23 +42,20 @@ graph LR
     Antenna --> |"Aim radio waves pinpoint"| Smartphone2["Smartphone B"]
 ```
 
-Conventional base stations used to scatter radio waves in all directions like a shower, but this causes high-frequency radio waves to attenuate. Therefore, by controlling a large number of antennas (Massive MIMO), the radio waves are bundled into a narrow beam to **pinpoint the smartphone being communicated with**. This minimizes radio wave loss.
+Base stations can coordinate multiple antennas to adjust the direction of transmitted or received signals. Beamforming based on device location and radio conditions may improve reception, but results depend on deployment, frequency, blockage, and interference. Massive MIMO is also used with Sub-6 5G; it is not specific to millimeter wave.
 
 ### ③ Edge Computing (MEC)
 
-This is the technology to achieve "ultra-low latency."
-Normally, data from a smartphone travels a long distance back and forth: "Base station -> Internet -> Distant cloud server," which inevitably causes a time lag (latency).
-In 5G, **servers (edges) are placed right next to base stations** close to the user, and data processing is performed there. By physically shortening the communication distance, an ultra-low latency of 1 millisecond is achieved.
+**Multi-access edge computing (MEC)** can place application services or computing resources closer to users or the radio access network, shortening some routes to a core network or distant cloud. This may reduce latency, but does not guarantee 1 ms end-to-end: radio access, routing, processing time, and congestion also matter.
 
 ## 3. Future Use Cases Transformed by 5G
 
-The true benefits of 5G will be brought to "industries," not smartphones.
+5G can support industrial uses as well as smartphones; its suitability depends on each use case and network design.
 
-- **Autonomous Driving**: Constant communication between cars and traffic lights (V2X) allows instantaneous sharing of information about pedestrians jumping out of blind spots, preventing accidents before they occur.
-- **Remote Medicine**: Ultra-low latency and high-definition video communication will enable skilled surgeons in urban areas to perform surgeries by remotely controlling robot arms in depopulated areas.
-- **Smart Factory**: Connecting tens of thousands of sensors wirelessly in a factory, AI optimizes the production line and detects anomalies in real-time (Local 5G).
+- **Connected vehicles (V2X)**: Communication between vehicles and road infrastructure can supplement shared awareness. Safety use requires suitable infrastructure and reliability and latency characteristics; it does not replace onboard sensing or safety controls.
+- **Remote medicine**: Stable, low-latency links may support telemedicine and remote operation. Robot-assisted surgery also requires safety engineering, redundancy, operational readiness, and regulatory approval.
+- **Smart factories**: Private 5G can be one option for connecting industrial sensors and equipment. Capacity depends on network design and radio conditions; AI optimization requires separate systems and is not provided by 5G itself.
 
 ## 4. Conclusion
 
-If the evolution up to 4G was about "connecting people to people, and people to the Internet," then 5G is the neural network for "**connecting all things (IoT) in real-time**."
-Currently, it is still in the process of being adopted, with millimeter-wave coverage areas remaining limited. However, when the infrastructure is completely established, our society will transcend the framework of smartphones and enter a new phase where cyberspace and physical space are fully integrated.
+5G is a mobile communications platform designed for scenarios such as eMBB, URLLC, and mMTC. Available features, spectrum, and coverage vary by country, operator, device, and deployment. Potential applications should be assessed alongside safety, cost, and operational requirements, not on radio performance alone.

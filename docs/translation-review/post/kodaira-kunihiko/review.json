@@ -1,0 +1,488 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/kodaira-kunihiko/index.ar.md": {
+      "source": "post/kodaira-kunihiko/index.md",
+      "sourceHash": "37afc9cb8b3d3683dafe0fadcffbaa27b918fc2e7dc905904508cb2664d79d59",
+      "translationHash": "82f7fe71dbc501afe68fe18839765e8666d9e9a93c422c2448302771beb0341c",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete localized edition with Japanese; checked biography, theorem statements, Kodaira-dimension range and general-type condition, Mermaid sequence, and qualified the “number sense” description against the cited book record."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked locale terminology for positive holomorphic line bundle, compact Kähler manifold, integral Kähler class, real first Chern class, complex surface, Kodaira dimension and general type."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the Kodaira embedding criterion and normalization [ω_L]=c1(L)_R in real cohomology, the range κ∈{-∞,0,…,n}, and general type iff κ=n. Confirmed the Japanese and localized equations express the same statements."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the Python example across editions and parsed its syntax with ast.parse. It only tests the general-type condition from known κ and dimension; it does not calculate Kodaira dimension. The snippet was not executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all six bibliography URLs with Japanese and opened the IAS, IMU, MacTutor, CiNii, Kodaira-embedding lecture notes, and Fujino–Reid sources; checked the article’s localized self-link separately."
+        }
+      },
+      "summary": "Completed a full-scope AI comparison of the ar edition with Japanese, including mathematical claims, terminology, diagram, code, and references. Corrected the embedding theorem statement, coefficient group, Kodaira-dimension range and attribution, and removed an unsupported music quotation and overbroad claims.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-speaking editor has signed off.",
+        "The Python sample was syntax-parsed but not executed; no computational output is claimed.",
+        "Historical and mathematical statements were checked against the listed sources; this is not a formal peer review.",
+        "Rendered pages were checked in an isolated Hugo build, but no browser visual, assistive-technology or deployed-page review was completed.",
+        "Changes and evidence are staged on D: and have not been integrated or published.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/kodaira-kunihiko/index.de.md": {
+      "source": "post/kodaira-kunihiko/index.md",
+      "sourceHash": "37afc9cb8b3d3683dafe0fadcffbaa27b918fc2e7dc905904508cb2664d79d59",
+      "translationHash": "9f8b1cd4abf84ac6d1196a0a86ae22396f2cf262ea3d30db3e3b888e0ef2d07e",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete localized edition with Japanese; checked biography, theorem statements, Kodaira-dimension range and general-type condition, Mermaid sequence, and qualified the “number sense” description against the cited book record."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked locale terminology for positive holomorphic line bundle, compact Kähler manifold, integral Kähler class, real first Chern class, complex surface, Kodaira dimension and general type."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the Kodaira embedding criterion and normalization [ω_L]=c1(L)_R in real cohomology, the range κ∈{-∞,0,…,n}, and general type iff κ=n. Confirmed the Japanese and localized equations express the same statements."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the Python example across editions and parsed its syntax with ast.parse. It only tests the general-type condition from known κ and dimension; it does not calculate Kodaira dimension. The snippet was not executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all six bibliography URLs with Japanese and opened the IAS, IMU, MacTutor, CiNii, Kodaira-embedding lecture notes, and Fujino–Reid sources; checked the article’s localized self-link separately."
+        }
+      },
+      "summary": "Completed a full-scope AI comparison of the de edition with Japanese, including mathematical claims, terminology, diagram, code, and references. Corrected the embedding theorem statement, coefficient group, Kodaira-dimension range and attribution, and removed an unsupported music quotation and overbroad claims.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-speaking editor has signed off.",
+        "The Python sample was syntax-parsed but not executed; no computational output is claimed.",
+        "Historical and mathematical statements were checked against the listed sources; this is not a formal peer review.",
+        "Rendered pages were checked in an isolated Hugo build, but no browser visual, assistive-technology or deployed-page review was completed.",
+        "Changes and evidence are staged on D: and have not been integrated or published.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/kodaira-kunihiko/index.en.md": {
+      "source": "post/kodaira-kunihiko/index.md",
+      "sourceHash": "37afc9cb8b3d3683dafe0fadcffbaa27b918fc2e7dc905904508cb2664d79d59",
+      "translationHash": "5e7c2ad39d077c57efc4fda247a8f677249727c8e769bbe8a5048d3885b63f03",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete localized edition with Japanese; checked biography, theorem statements, Kodaira-dimension range and general-type condition, Mermaid sequence, and qualified the “number sense” description against the cited book record."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked locale terminology for positive holomorphic line bundle, compact Kähler manifold, integral Kähler class, real first Chern class, complex surface, Kodaira dimension and general type."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the Kodaira embedding criterion and normalization [ω_L]=c1(L)_R in real cohomology, the range κ∈{-∞,0,…,n}, and general type iff κ=n. Confirmed the Japanese and localized equations express the same statements."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the Python example across editions and parsed its syntax with ast.parse. It only tests the general-type condition from known κ and dimension; it does not calculate Kodaira dimension. The snippet was not executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all six bibliography URLs with Japanese and opened the IAS, IMU, MacTutor, CiNii, Kodaira-embedding lecture notes, and Fujino–Reid sources; checked the article’s localized self-link separately."
+        }
+      },
+      "summary": "Completed a full-scope AI comparison of the en edition with Japanese, including mathematical claims, terminology, diagram, code, and references. Corrected the embedding theorem statement, coefficient group, Kodaira-dimension range and attribution, and removed an unsupported music quotation and overbroad claims.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-speaking editor has signed off.",
+        "The Python sample was syntax-parsed but not executed; no computational output is claimed.",
+        "Historical and mathematical statements were checked against the listed sources; this is not a formal peer review.",
+        "Rendered pages were checked in an isolated Hugo build, but no browser visual, assistive-technology or deployed-page review was completed.",
+        "Changes and evidence are staged on D: and have not been integrated or published.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/kodaira-kunihiko/index.es.md": {
+      "source": "post/kodaira-kunihiko/index.md",
+      "sourceHash": "37afc9cb8b3d3683dafe0fadcffbaa27b918fc2e7dc905904508cb2664d79d59",
+      "translationHash": "bde78de2a6163322b077a4f2e982789799fc4cea332e1e506bc53e03e8f3f5e3",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete localized edition with Japanese; checked biography, theorem statements, Kodaira-dimension range and general-type condition, Mermaid sequence, and qualified the “number sense” description against the cited book record."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked locale terminology for positive holomorphic line bundle, compact Kähler manifold, integral Kähler class, real first Chern class, complex surface, Kodaira dimension and general type."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the Kodaira embedding criterion and normalization [ω_L]=c1(L)_R in real cohomology, the range κ∈{-∞,0,…,n}, and general type iff κ=n. Confirmed the Japanese and localized equations express the same statements."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the Python example across editions and parsed its syntax with ast.parse. It only tests the general-type condition from known κ and dimension; it does not calculate Kodaira dimension. The snippet was not executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all six bibliography URLs with Japanese and opened the IAS, IMU, MacTutor, CiNii, Kodaira-embedding lecture notes, and Fujino–Reid sources; checked the article’s localized self-link separately."
+        }
+      },
+      "summary": "Completed a full-scope AI comparison of the es edition with Japanese, including mathematical claims, terminology, diagram, code, and references. Corrected the embedding theorem statement, coefficient group, Kodaira-dimension range and attribution, and removed an unsupported music quotation and overbroad claims.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-speaking editor has signed off.",
+        "The Python sample was syntax-parsed but not executed; no computational output is claimed.",
+        "Historical and mathematical statements were checked against the listed sources; this is not a formal peer review.",
+        "Rendered pages were checked in an isolated Hugo build, but no browser visual, assistive-technology or deployed-page review was completed.",
+        "Changes and evidence are staged on D: and have not been integrated or published.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/kodaira-kunihiko/index.fr.md": {
+      "source": "post/kodaira-kunihiko/index.md",
+      "sourceHash": "37afc9cb8b3d3683dafe0fadcffbaa27b918fc2e7dc905904508cb2664d79d59",
+      "translationHash": "772269fc3fe9096fa4261dae68dd115ac478b05510311b42a11f4acedbe0ea50",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete localized edition with Japanese; checked biography, theorem statements, Kodaira-dimension range and general-type condition, Mermaid sequence, and qualified the “number sense” description against the cited book record."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked locale terminology for positive holomorphic line bundle, compact Kähler manifold, integral Kähler class, real first Chern class, complex surface, Kodaira dimension and general type."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the Kodaira embedding criterion and normalization [ω_L]=c1(L)_R in real cohomology, the range κ∈{-∞,0,…,n}, and general type iff κ=n. Confirmed the Japanese and localized equations express the same statements."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the Python example across editions and parsed its syntax with ast.parse. It only tests the general-type condition from known κ and dimension; it does not calculate Kodaira dimension. The snippet was not executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all six bibliography URLs with Japanese and opened the IAS, IMU, MacTutor, CiNii, Kodaira-embedding lecture notes, and Fujino–Reid sources; checked the article’s localized self-link separately."
+        }
+      },
+      "summary": "Completed a full-scope AI comparison of the fr edition with Japanese, including mathematical claims, terminology, diagram, code, and references. Corrected the embedding theorem statement, coefficient group, Kodaira-dimension range and attribution, and removed an unsupported music quotation and overbroad claims.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-speaking editor has signed off.",
+        "The Python sample was syntax-parsed but not executed; no computational output is claimed.",
+        "Historical and mathematical statements were checked against the listed sources; this is not a formal peer review.",
+        "Rendered pages were checked in an isolated Hugo build, but no browser visual, assistive-technology or deployed-page review was completed.",
+        "Changes and evidence are staged on D: and have not been integrated or published.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/kodaira-kunihiko/index.hi.md": {
+      "source": "post/kodaira-kunihiko/index.md",
+      "sourceHash": "37afc9cb8b3d3683dafe0fadcffbaa27b918fc2e7dc905904508cb2664d79d59",
+      "translationHash": "ac88c8254c73550f76903f13ddffc95086b8ba5f985c2f989a2444fe8074fe16",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete localized edition with Japanese; checked biography, theorem statements, Kodaira-dimension range and general-type condition, Mermaid sequence, and qualified the “number sense” description against the cited book record."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked locale terminology for positive holomorphic line bundle, compact Kähler manifold, integral Kähler class, real first Chern class, complex surface, Kodaira dimension and general type."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the Kodaira embedding criterion and normalization [ω_L]=c1(L)_R in real cohomology, the range κ∈{-∞,0,…,n}, and general type iff κ=n. Confirmed the Japanese and localized equations express the same statements."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the Python example across editions and parsed its syntax with ast.parse. It only tests the general-type condition from known κ and dimension; it does not calculate Kodaira dimension. The snippet was not executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all six bibliography URLs with Japanese and opened the IAS, IMU, MacTutor, CiNii, Kodaira-embedding lecture notes, and Fujino–Reid sources; checked the article’s localized self-link separately."
+        }
+      },
+      "summary": "Completed a full-scope AI comparison of the hi edition with Japanese, including mathematical claims, terminology, diagram, code, and references. Corrected the embedding theorem statement, coefficient group, Kodaira-dimension range and attribution, and removed an unsupported music quotation and overbroad claims.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-speaking editor has signed off.",
+        "The Python sample was syntax-parsed but not executed; no computational output is claimed.",
+        "Historical and mathematical statements were checked against the listed sources; this is not a formal peer review.",
+        "Rendered pages were checked in an isolated Hugo build, but no browser visual, assistive-technology or deployed-page review was completed.",
+        "Changes and evidence are staged on D: and have not been integrated or published.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/kodaira-kunihiko/index.id.md": {
+      "source": "post/kodaira-kunihiko/index.md",
+      "sourceHash": "37afc9cb8b3d3683dafe0fadcffbaa27b918fc2e7dc905904508cb2664d79d59",
+      "translationHash": "91ded9178b00a53c0d7bb44f8fa11fc21a5350356466ff54be15d0902a9a7ae8",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete localized edition with Japanese; checked biography, theorem statements, Kodaira-dimension range and general-type condition, Mermaid sequence, and qualified the “number sense” description against the cited book record."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked locale terminology for positive holomorphic line bundle, compact Kähler manifold, integral Kähler class, real first Chern class, complex surface, Kodaira dimension and general type."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the Kodaira embedding criterion and normalization [ω_L]=c1(L)_R in real cohomology, the range κ∈{-∞,0,…,n}, and general type iff κ=n. Confirmed the Japanese and localized equations express the same statements."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the Python example across editions and parsed its syntax with ast.parse. It only tests the general-type condition from known κ and dimension; it does not calculate Kodaira dimension. The snippet was not executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all six bibliography URLs with Japanese and opened the IAS, IMU, MacTutor, CiNii, Kodaira-embedding lecture notes, and Fujino–Reid sources; checked the article’s localized self-link separately."
+        }
+      },
+      "summary": "Completed a full-scope AI comparison of the id edition with Japanese, including mathematical claims, terminology, diagram, code, and references. Corrected the embedding theorem statement, coefficient group, Kodaira-dimension range and attribution, and removed an unsupported music quotation and overbroad claims.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-speaking editor has signed off.",
+        "The Python sample was syntax-parsed but not executed; no computational output is claimed.",
+        "Historical and mathematical statements were checked against the listed sources; this is not a formal peer review.",
+        "Rendered pages were checked in an isolated Hugo build, but no browser visual, assistive-technology or deployed-page review was completed.",
+        "Changes and evidence are staged on D: and have not been integrated or published.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/kodaira-kunihiko/index.ko.md": {
+      "source": "post/kodaira-kunihiko/index.md",
+      "sourceHash": "37afc9cb8b3d3683dafe0fadcffbaa27b918fc2e7dc905904508cb2664d79d59",
+      "translationHash": "958d59b9e6b588ec59f94ce45489a933ca719a15dd3970ea8880e2be8d27159c",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete localized edition with Japanese; checked biography, theorem statements, Kodaira-dimension range and general-type condition, Mermaid sequence, and qualified the “number sense” description against the cited book record."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked locale terminology for positive holomorphic line bundle, compact Kähler manifold, integral Kähler class, real first Chern class, complex surface, Kodaira dimension and general type."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the Kodaira embedding criterion and normalization [ω_L]=c1(L)_R in real cohomology, the range κ∈{-∞,0,…,n}, and general type iff κ=n. Confirmed the Japanese and localized equations express the same statements."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the Python example across editions and parsed its syntax with ast.parse. It only tests the general-type condition from known κ and dimension; it does not calculate Kodaira dimension. The snippet was not executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all six bibliography URLs with Japanese and opened the IAS, IMU, MacTutor, CiNii, Kodaira-embedding lecture notes, and Fujino–Reid sources; checked the article’s localized self-link separately."
+        }
+      },
+      "summary": "Completed a full-scope AI comparison of the ko edition with Japanese, including mathematical claims, terminology, diagram, code, and references. Corrected the embedding theorem statement, coefficient group, Kodaira-dimension range and attribution, and removed an unsupported music quotation and overbroad claims.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-speaking editor has signed off.",
+        "The Python sample was syntax-parsed but not executed; no computational output is claimed.",
+        "Historical and mathematical statements were checked against the listed sources; this is not a formal peer review.",
+        "Rendered pages were checked in an isolated Hugo build, but no browser visual, assistive-technology or deployed-page review was completed.",
+        "Changes and evidence are staged on D: and have not been integrated or published.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/kodaira-kunihiko/index.pt.md": {
+      "source": "post/kodaira-kunihiko/index.md",
+      "sourceHash": "37afc9cb8b3d3683dafe0fadcffbaa27b918fc2e7dc905904508cb2664d79d59",
+      "translationHash": "5c063c201fb2058b5ff208db1a35917b89f678041a48700cc5f6a7eb5d9715a6",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete localized edition with Japanese; checked biography, theorem statements, Kodaira-dimension range and general-type condition, Mermaid sequence, and qualified the “number sense” description against the cited book record."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked locale terminology for positive holomorphic line bundle, compact Kähler manifold, integral Kähler class, real first Chern class, complex surface, Kodaira dimension and general type."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the Kodaira embedding criterion and normalization [ω_L]=c1(L)_R in real cohomology, the range κ∈{-∞,0,…,n}, and general type iff κ=n. Confirmed the Japanese and localized equations express the same statements."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the Python example across editions and parsed its syntax with ast.parse. It only tests the general-type condition from known κ and dimension; it does not calculate Kodaira dimension. The snippet was not executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all six bibliography URLs with Japanese and opened the IAS, IMU, MacTutor, CiNii, Kodaira-embedding lecture notes, and Fujino–Reid sources; checked the article’s localized self-link separately."
+        }
+      },
+      "summary": "Completed a full-scope AI comparison of the pt edition with Japanese, including mathematical claims, terminology, diagram, code, and references. Corrected the embedding theorem statement, coefficient group, Kodaira-dimension range and attribution, and removed an unsupported music quotation and overbroad claims.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-speaking editor has signed off.",
+        "The Python sample was syntax-parsed but not executed; no computational output is claimed.",
+        "Historical and mathematical statements were checked against the listed sources; this is not a formal peer review.",
+        "Rendered pages were checked in an isolated Hugo build, but no browser visual, assistive-technology or deployed-page review was completed.",
+        "Changes and evidence are staged on D: and have not been integrated or published.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/kodaira-kunihiko/index.ru.md": {
+      "source": "post/kodaira-kunihiko/index.md",
+      "sourceHash": "37afc9cb8b3d3683dafe0fadcffbaa27b918fc2e7dc905904508cb2664d79d59",
+      "translationHash": "0c7548d93b5d7e750ac735be7ee92c07c16eafa0dd02a94fb20827386e263837",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete localized edition with Japanese; checked biography, theorem statements, Kodaira-dimension range and general-type condition, Mermaid sequence, and qualified the “number sense” description against the cited book record."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked locale terminology for positive holomorphic line bundle, compact Kähler manifold, integral Kähler class, real first Chern class, complex surface, Kodaira dimension and general type."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the Kodaira embedding criterion and normalization [ω_L]=c1(L)_R in real cohomology, the range κ∈{-∞,0,…,n}, and general type iff κ=n. Confirmed the Japanese and localized equations express the same statements."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the Python example across editions and parsed its syntax with ast.parse. It only tests the general-type condition from known κ and dimension; it does not calculate Kodaira dimension. The snippet was not executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all six bibliography URLs with Japanese and opened the IAS, IMU, MacTutor, CiNii, Kodaira-embedding lecture notes, and Fujino–Reid sources; checked the article’s localized self-link separately."
+        }
+      },
+      "summary": "Completed a full-scope AI comparison of the ru edition with Japanese, including mathematical claims, terminology, diagram, code, and references. Corrected the embedding theorem statement, coefficient group, Kodaira-dimension range and attribution, and removed an unsupported music quotation and overbroad claims.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-speaking editor has signed off.",
+        "The Python sample was syntax-parsed but not executed; no computational output is claimed.",
+        "Historical and mathematical statements were checked against the listed sources; this is not a formal peer review.",
+        "Rendered pages were checked in an isolated Hugo build, but no browser visual, assistive-technology or deployed-page review was completed.",
+        "Changes and evidence are staged on D: and have not been integrated or published.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/kodaira-kunihiko/index.zh-cn.md": {
+      "source": "post/kodaira-kunihiko/index.md",
+      "sourceHash": "37afc9cb8b3d3683dafe0fadcffbaa27b918fc2e7dc905904508cb2664d79d59",
+      "translationHash": "9f9c45f021490fe33149833b6aa73c6232d91e0b011c61d88b455b0a7dd65dfe",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete localized edition with Japanese; checked biography, theorem statements, Kodaira-dimension range and general-type condition, Mermaid sequence, and qualified the “number sense” description against the cited book record."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked locale terminology for positive holomorphic line bundle, compact Kähler manifold, integral Kähler class, real first Chern class, complex surface, Kodaira dimension and general type."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the Kodaira embedding criterion and normalization [ω_L]=c1(L)_R in real cohomology, the range κ∈{-∞,0,…,n}, and general type iff κ=n. Confirmed the Japanese and localized equations express the same statements."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the Python example across editions and parsed its syntax with ast.parse. It only tests the general-type condition from known κ and dimension; it does not calculate Kodaira dimension. The snippet was not executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all six bibliography URLs with Japanese and opened the IAS, IMU, MacTutor, CiNii, Kodaira-embedding lecture notes, and Fujino–Reid sources; checked the article’s localized self-link separately."
+        }
+      },
+      "summary": "Completed a full-scope AI comparison of the zh-cn edition with Japanese, including mathematical claims, terminology, diagram, code, and references. Corrected the embedding theorem statement, coefficient group, Kodaira-dimension range and attribution, and removed an unsupported music quotation and overbroad claims.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-speaking editor has signed off.",
+        "The Python sample was syntax-parsed but not executed; no computational output is claimed.",
+        "Historical and mathematical statements were checked against the listed sources; this is not a formal peer review.",
+        "Rendered pages were checked in an isolated Hugo build, but no browser visual, assistive-technology or deployed-page review was completed.",
+        "Changes and evidence are staged on D: and have not been integrated or published.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/kodaira-kunihiko/index.zh-tw.md": {
+      "source": "post/kodaira-kunihiko/index.md",
+      "sourceHash": "37afc9cb8b3d3683dafe0fadcffbaa27b918fc2e7dc905904508cb2664d79d59",
+      "translationHash": "12e63110c4f9688710cc88b1216429f36e70165ca08fcbcae1463dd723aa7502",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete localized edition with Japanese; checked biography, theorem statements, Kodaira-dimension range and general-type condition, Mermaid sequence, and qualified the “number sense” description against the cited book record."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked locale terminology for positive holomorphic line bundle, compact Kähler manifold, integral Kähler class, real first Chern class, complex surface, Kodaira dimension and general type."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the Kodaira embedding criterion and normalization [ω_L]=c1(L)_R in real cohomology, the range κ∈{-∞,0,…,n}, and general type iff κ=n. Confirmed the Japanese and localized equations express the same statements."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the Python example across editions and parsed its syntax with ast.parse. It only tests the general-type condition from known κ and dimension; it does not calculate Kodaira dimension. The snippet was not executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all six bibliography URLs with Japanese and opened the IAS, IMU, MacTutor, CiNii, Kodaira-embedding lecture notes, and Fujino–Reid sources; checked the article’s localized self-link separately."
+        }
+      },
+      "summary": "Completed a full-scope AI comparison of the zh-tw edition with Japanese, including mathematical claims, terminology, diagram, code, and references. Corrected the embedding theorem statement, coefficient group, Kodaira-dimension range and attribution, and removed an unsupported music quotation and overbroad claims.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-speaking editor has signed off.",
+        "The Python sample was syntax-parsed but not executed; no computational output is claimed.",
+        "Historical and mathematical statements were checked against the listed sources; this is not a formal peer review.",
+        "Rendered pages were checked in an isolated Hugo build, but no browser visual, assistive-technology or deployed-page review was completed.",
+        "Changes and evidence are staged on D: and have not been integrated or published.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    }
+  },
+  "build": {
+    "date": "2026-12-16",
+    "reviewer": "Codex (AI)",
+    "reviewKind": "ai",
+    "command": "hugo --contentDir <temporary content directory containing these five reviewed article bundles> --destination <temporary output> --minify --disableKinds home,section,taxonomy,term,RSS,sitemap,robotsTXT",
+    "hugoVersion": "hugo v0.139.0-dacef0df92a9a20072b4eaa42003e1a63ace8f41+extended windows/amd64 BuildDate=2024-11-18T16:17:45Z VendorInfo=gohugoio",
+    "result": "success",
+    "generatedLocalizedArticlePages": 13,
+    "staticHtmlChecks": "All 13 pages passed language, canonical, 14 unique hreflang and target, image-alt, duplicate-ID, and replacement-character checks.",
+    "evidence": "docs/translation-review/post/kodaira-kunihiko/render-2026-12-16.json",
+    "limitations": [
+      "This isolated article-slice build does not validate the complete production site, JavaScript behavior, visual rendering, accessibility with assistive technology, publication, or live pages.",
+      "Portuguese theme translation warnings, if emitted by Hugo, are unrelated theme UI strings and were not validated here."
+    ]
+  }
+}

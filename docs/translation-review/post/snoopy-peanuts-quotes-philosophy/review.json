@@ -1,0 +1,500 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/snoopy-peanuts-quotes-philosophy/index.ar.md": {
+      "source": "post/snoopy-peanuts-quotes-philosophy/index.md",
+      "sourceHash": "3fa295f51f7a9fbd10e0a4f4134a881d4710effafb2a4914c51f9228e444a876",
+      "translationHash": "dc62ce950e5faf5073c50c2f8187aa8b2e383fa71d773d6a951e8cd939d78783",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "記事の5節を日本語原文と全体照合。Peanuts/Schulz、主要人物の論旨、自己受容・想像力・失敗への反応・結論の対応を確認。引用句がPeanuts紙面にあることを新聞アーカイブの掲載紙面で照合。ストア派・実存主義・移行対象は原文の解釈として扱い、心理学的事実や作品内の事実へ拡張していない。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "作品名《Peanuts》・سنوبي、Charlie Brown、Lucy、Linusなど人物名と、自己受容、想像力、不条理、移行対象の用語を本文と節見出しで確認。独立したネイティブ校閲ではない。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "記事本文に数式や定量計算はない。「半世紀以上」の表現が各言語で原文の時間幅を保つことを確認。64枚のハノイの塔に関する計算は別記事の内容で、本記事には該当しない。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "Mermaid図1件のノードと関係（犬小屋という物理的現実→想像力→精神的自由→自己受容）を照合。実行可能コードや他のコードフェンスはない。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "記事本文に外部リンクや参考資料欄はない。引用句の有無を確認するため新聞アーカイブのPeanuts再掲載紙面を参照したが、記事内には新たなリンクを追加していない。したがって記事内リンクの到達性検査対象はない。"
+        }
+      },
+      "summary": "Peanutsを題材にした5節の記事を日本語原文と全文照合。人物名、引用文脈、論旨とMermaid図を確認。",
+      "limitations": [
+        "校閲者はCodex (AI)。各言語ネイティブ話者およびPeanuts作品専門家の独立校閲は未実施。",
+        "外部の引用確認資料は新聞アーカイブ再掲載であり、公式コミックアーカイブを直接照合したものではない。",
+        "公開と公開後確認は未実施。Thai翻訳は存在せず、他の記事はこの記録の対象外。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ],
+      "referencesConsulted": [
+        "https://tfpl.sfo2.digitaloceanspaces.com/Newspapers/Times-News_TN646/PDF/2003_09_26.pdf#page=30"
+      ]
+    },
+    "post/snoopy-peanuts-quotes-philosophy/index.de.md": {
+      "source": "post/snoopy-peanuts-quotes-philosophy/index.md",
+      "sourceHash": "3fa295f51f7a9fbd10e0a4f4134a881d4710effafb2a4914c51f9228e444a876",
+      "translationHash": "b94a5edc151b45dda76591e9bcb58e3c787e634ee168a7ee6647f1f6ca61dd15",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "記事の5節を日本語原文と全体照合。Peanuts/Schulz、主要人物の論旨、自己受容・想像力・失敗への反応・結論の対応を確認。引用句がPeanuts紙面にあることを新聞アーカイブの掲載紙面で照合。ストア派・実存主義・移行対象は原文の解釈として扱い、心理学的事実や作品内の事実へ拡張していない。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "作品名《Peanuts》・Snoopy、Charlie Brown、Lucy、Linusなど人物名と、自己受容、想像力、不条理、移行対象の用語を本文と節見出しで確認。独立したネイティブ校閲ではない。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "記事本文に数式や定量計算はない。「半世紀以上」の表現が各言語で原文の時間幅を保つことを確認。64枚のハノイの塔に関する計算は別記事の内容で、本記事には該当しない。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "Mermaid図1件のノードと関係（犬小屋という物理的現実→想像力→精神的自由→自己受容）を照合。実行可能コードや他のコードフェンスはない。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "記事本文に外部リンクや参考資料欄はない。引用句の有無を確認するため新聞アーカイブのPeanuts再掲載紙面を参照したが、記事内には新たなリンクを追加していない。したがって記事内リンクの到達性検査対象はない。"
+        }
+      },
+      "summary": "Peanutsを題材にした5節の記事を日本語原文と全文照合。人物名、引用文脈、論旨とMermaid図を確認。",
+      "limitations": [
+        "校閲者はCodex (AI)。各言語ネイティブ話者およびPeanuts作品専門家の独立校閲は未実施。",
+        "外部の引用確認資料は新聞アーカイブ再掲載であり、公式コミックアーカイブを直接照合したものではない。",
+        "公開と公開後確認は未実施。Thai翻訳は存在せず、他の記事はこの記録の対象外。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ],
+      "referencesConsulted": [
+        "https://tfpl.sfo2.digitaloceanspaces.com/Newspapers/Times-News_TN646/PDF/2003_09_26.pdf#page=30"
+      ]
+    },
+    "post/snoopy-peanuts-quotes-philosophy/index.en.md": {
+      "source": "post/snoopy-peanuts-quotes-philosophy/index.md",
+      "sourceHash": "3fa295f51f7a9fbd10e0a4f4134a881d4710effafb2a4914c51f9228e444a876",
+      "translationHash": "fea0b8031de6e1a94d5f67b410200ec5b874e529ece966b758e02570096a3d48",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "記事の5節を日本語原文と全体照合。Peanuts/Schulz、主要人物の論旨、自己受容・想像力・失敗への反応・結論の対応を確認。引用句がPeanuts紙面にあることを新聞アーカイブの掲載紙面で照合。ストア派・実存主義・移行対象は原文の解釈として扱い、心理学的事実や作品内の事実へ拡張していない。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "作品名《Peanuts》・Snoopy、Charlie Brown、Lucy、Linusなど人物名と、自己受容、想像力、不条理、移行対象の用語を本文と節見出しで確認。独立したネイティブ校閲ではない。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "記事本文に数式や定量計算はない。「半世紀以上」の表現が各言語で原文の時間幅を保つことを確認。64枚のハノイの塔に関する計算は別記事の内容で、本記事には該当しない。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "Mermaid図1件のノードと関係（犬小屋という物理的現実→想像力→精神的自由→自己受容）を照合。実行可能コードや他のコードフェンスはない。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "記事本文に外部リンクや参考資料欄はない。引用句の有無を確認するため新聞アーカイブのPeanuts再掲載紙面を参照したが、記事内には新たなリンクを追加していない。したがって記事内リンクの到達性検査対象はない。"
+        }
+      },
+      "summary": "Peanutsを題材にした5節の記事を日本語原文と全文照合。人物名、引用文脈、論旨とMermaid図を確認。",
+      "limitations": [
+        "校閲者はCodex (AI)。各言語ネイティブ話者およびPeanuts作品専門家の独立校閲は未実施。",
+        "外部の引用確認資料は新聞アーカイブ再掲載であり、公式コミックアーカイブを直接照合したものではない。",
+        "公開と公開後確認は未実施。Thai翻訳は存在せず、他の記事はこの記録の対象外。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ],
+      "referencesConsulted": [
+        "https://tfpl.sfo2.digitaloceanspaces.com/Newspapers/Times-News_TN646/PDF/2003_09_26.pdf#page=30"
+      ]
+    },
+    "post/snoopy-peanuts-quotes-philosophy/index.es.md": {
+      "source": "post/snoopy-peanuts-quotes-philosophy/index.md",
+      "sourceHash": "3fa295f51f7a9fbd10e0a4f4134a881d4710effafb2a4914c51f9228e444a876",
+      "translationHash": "71ec2a7fa5ab0bc9e663d2ae05f1ca4cefa46e2c43c1d2118c9d8ef01313daeb",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "記事の5節を日本語原文と全体照合。Peanuts/Schulz、主要人物の論旨、自己受容・想像力・失敗への反応・結論の対応を確認。引用句がPeanuts紙面にあることを新聞アーカイブの掲載紙面で照合。ストア派・実存主義・移行対象は原文の解釈として扱い、心理学的事実や作品内の事実へ拡張していない。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "作品名《Peanuts》・Snoopy、Charlie Brown、Lucy、Linusなど人物名と、自己受容、想像力、不条理、移行対象の用語を本文と節見出しで確認。独立したネイティブ校閲ではない。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "記事本文に数式や定量計算はない。「半世紀以上」の表現が各言語で原文の時間幅を保つことを確認。64枚のハノイの塔に関する計算は別記事の内容で、本記事には該当しない。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "Mermaid図1件のノードと関係（犬小屋という物理的現実→想像力→精神的自由→自己受容）を照合。実行可能コードや他のコードフェンスはない。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "記事本文に外部リンクや参考資料欄はない。引用句の有無を確認するため新聞アーカイブのPeanuts再掲載紙面を参照したが、記事内には新たなリンクを追加していない。したがって記事内リンクの到達性検査対象はない。"
+        }
+      },
+      "summary": "Peanutsを題材にした5節の記事を日本語原文と全文照合。人物名、引用文脈、論旨とMermaid図を確認。",
+      "limitations": [
+        "校閲者はCodex (AI)。各言語ネイティブ話者およびPeanuts作品専門家の独立校閲は未実施。",
+        "外部の引用確認資料は新聞アーカイブ再掲載であり、公式コミックアーカイブを直接照合したものではない。",
+        "公開と公開後確認は未実施。Thai翻訳は存在せず、他の記事はこの記録の対象外。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ],
+      "referencesConsulted": [
+        "https://tfpl.sfo2.digitaloceanspaces.com/Newspapers/Times-News_TN646/PDF/2003_09_26.pdf#page=30"
+      ]
+    },
+    "post/snoopy-peanuts-quotes-philosophy/index.fr.md": {
+      "source": "post/snoopy-peanuts-quotes-philosophy/index.md",
+      "sourceHash": "3fa295f51f7a9fbd10e0a4f4134a881d4710effafb2a4914c51f9228e444a876",
+      "translationHash": "01ad2f27bf109b5af5b1372079046e31df9efdc36360b0c5e9ee1e51008d0c0e",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "記事の5節を日本語原文と全体照合。Peanuts/Schulz、主要人物の論旨、自己受容・想像力・失敗への反応・結論の対応を確認。引用句がPeanuts紙面にあることを新聞アーカイブの掲載紙面で照合。ストア派・実存主義・移行対象は原文の解釈として扱い、心理学的事実や作品内の事実へ拡張していない。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "作品名《Peanuts》・Snoopy、Charlie Brown、Lucy、Linusなど人物名と、自己受容、想像力、不条理、移行対象の用語を本文と節見出しで確認。独立したネイティブ校閲ではない。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "記事本文に数式や定量計算はない。「半世紀以上」の表現が各言語で原文の時間幅を保つことを確認。64枚のハノイの塔に関する計算は別記事の内容で、本記事には該当しない。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "Mermaid図1件のノードと関係（犬小屋という物理的現実→想像力→精神的自由→自己受容）を照合。実行可能コードや他のコードフェンスはない。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "記事本文に外部リンクや参考資料欄はない。引用句の有無を確認するため新聞アーカイブのPeanuts再掲載紙面を参照したが、記事内には新たなリンクを追加していない。したがって記事内リンクの到達性検査対象はない。"
+        }
+      },
+      "summary": "Peanutsを題材にした5節の記事を日本語原文と全文照合。人物名、引用文脈、論旨とMermaid図を確認。",
+      "limitations": [
+        "校閲者はCodex (AI)。各言語ネイティブ話者およびPeanuts作品専門家の独立校閲は未実施。",
+        "外部の引用確認資料は新聞アーカイブ再掲載であり、公式コミックアーカイブを直接照合したものではない。",
+        "公開と公開後確認は未実施。Thai翻訳は存在せず、他の記事はこの記録の対象外。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ],
+      "referencesConsulted": [
+        "https://tfpl.sfo2.digitaloceanspaces.com/Newspapers/Times-News_TN646/PDF/2003_09_26.pdf#page=30"
+      ]
+    },
+    "post/snoopy-peanuts-quotes-philosophy/index.hi.md": {
+      "source": "post/snoopy-peanuts-quotes-philosophy/index.md",
+      "sourceHash": "3fa295f51f7a9fbd10e0a4f4134a881d4710effafb2a4914c51f9228e444a876",
+      "translationHash": "ef020409b22af8ff952671fa956883dcec0ece5f373b0781e518db276b6c62cd",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "記事の5節を日本語原文と全体照合。Peanuts/Schulz、主要人物の論旨、自己受容・想像力・失敗への反応・結論の対応を確認。引用句がPeanuts紙面にあることを新聞アーカイブの掲載紙面で照合。ストア派・実存主義・移行対象は原文の解釈として扱い、心理学的事実や作品内の事実へ拡張していない。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "作品名《Peanuts》・स्नूपी、Charlie Brown、Lucy、Linusなど人物名と、自己受容、想像力、不条理、移行対象の用語を本文と節見出しで確認。独立したネイティブ校閲ではない。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "記事本文に数式や定量計算はない。「半世紀以上」の表現が各言語で原文の時間幅を保つことを確認。64枚のハノイの塔に関する計算は別記事の内容で、本記事には該当しない。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "Mermaid図1件のノードと関係（犬小屋という物理的現実→想像力→精神的自由→自己受容）を照合。実行可能コードや他のコードフェンスはない。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "記事本文に外部リンクや参考資料欄はない。引用句の有無を確認するため新聞アーカイブのPeanuts再掲載紙面を参照したが、記事内には新たなリンクを追加していない。したがって記事内リンクの到達性検査対象はない。"
+        }
+      },
+      "summary": "Peanutsを題材にした5節の記事を日本語原文と全文照合。人物名、引用文脈、論旨とMermaid図を確認。",
+      "limitations": [
+        "校閲者はCodex (AI)。各言語ネイティブ話者およびPeanuts作品専門家の独立校閲は未実施。",
+        "外部の引用確認資料は新聞アーカイブ再掲載であり、公式コミックアーカイブを直接照合したものではない。",
+        "公開と公開後確認は未実施。Thai翻訳は存在せず、他の記事はこの記録の対象外。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ],
+      "referencesConsulted": [
+        "https://tfpl.sfo2.digitaloceanspaces.com/Newspapers/Times-News_TN646/PDF/2003_09_26.pdf#page=30"
+      ]
+    },
+    "post/snoopy-peanuts-quotes-philosophy/index.id.md": {
+      "source": "post/snoopy-peanuts-quotes-philosophy/index.md",
+      "sourceHash": "3fa295f51f7a9fbd10e0a4f4134a881d4710effafb2a4914c51f9228e444a876",
+      "translationHash": "181474b8b241df39a432d65f1b74e7cf86a77c74b97b64d3bf7c685614e66aa9",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "記事の5節を日本語原文と全体照合。Peanuts/Schulz、主要人物の論旨、自己受容・想像力・失敗への反応・結論の対応を確認。引用句がPeanuts紙面にあることを新聞アーカイブの掲載紙面で照合。ストア派・実存主義・移行対象は原文の解釈として扱い、心理学的事実や作品内の事実へ拡張していない。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "作品名《Peanuts》・Snoopy、Charlie Brown、Lucy、Linusなど人物名と、自己受容、想像力、不条理、移行対象の用語を本文と節見出しで確認。独立したネイティブ校閲ではない。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "記事本文に数式や定量計算はない。「半世紀以上」の表現が各言語で原文の時間幅を保つことを確認。64枚のハノイの塔に関する計算は別記事の内容で、本記事には該当しない。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "Mermaid図1件のノードと関係（犬小屋という物理的現実→想像力→精神的自由→自己受容）を照合。実行可能コードや他のコードフェンスはない。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "記事本文に外部リンクや参考資料欄はない。引用句の有無を確認するため新聞アーカイブのPeanuts再掲載紙面を参照したが、記事内には新たなリンクを追加していない。したがって記事内リンクの到達性検査対象はない。"
+        }
+      },
+      "summary": "Peanutsを題材にした5節の記事を日本語原文と全文照合。人物名、引用文脈、論旨とMermaid図を確認。",
+      "limitations": [
+        "校閲者はCodex (AI)。各言語ネイティブ話者およびPeanuts作品専門家の独立校閲は未実施。",
+        "外部の引用確認資料は新聞アーカイブ再掲載であり、公式コミックアーカイブを直接照合したものではない。",
+        "公開と公開後確認は未実施。Thai翻訳は存在せず、他の記事はこの記録の対象外。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ],
+      "referencesConsulted": [
+        "https://tfpl.sfo2.digitaloceanspaces.com/Newspapers/Times-News_TN646/PDF/2003_09_26.pdf#page=30"
+      ]
+    },
+    "post/snoopy-peanuts-quotes-philosophy/index.ko.md": {
+      "source": "post/snoopy-peanuts-quotes-philosophy/index.md",
+      "sourceHash": "3fa295f51f7a9fbd10e0a4f4134a881d4710effafb2a4914c51f9228e444a876",
+      "translationHash": "e847ae8526a657d520041ef67f8949cf9415c8ba0f21c7bd74a2fde23f27c895",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "記事の5節を日本語原文と全体照合。Peanuts/Schulz、主要人物の論旨、自己受容・想像力・失敗への反応・結論の対応を確認。引用句がPeanuts紙面にあることを新聞アーカイブの掲載紙面で照合。ストア派・実存主義・移行対象は原文の解釈として扱い、心理学的事実や作品内の事実へ拡張していない。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "作品名《Peanuts》・스누피、Charlie Brown、Lucy、Linusなど人物名と、自己受容、想像力、不条理、移行対象の用語を本文と節見出しで確認。独立したネイティブ校閲ではない。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "記事本文に数式や定量計算はない。「半世紀以上」の表現が各言語で原文の時間幅を保つことを確認。64枚のハノイの塔に関する計算は別記事の内容で、本記事には該当しない。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "Mermaid図1件のノードと関係（犬小屋という物理的現実→想像力→精神的自由→自己受容）を照合。実行可能コードや他のコードフェンスはない。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "記事本文に外部リンクや参考資料欄はない。引用句の有無を確認するため新聞アーカイブのPeanuts再掲載紙面を参照したが、記事内には新たなリンクを追加していない。したがって記事内リンクの到達性検査対象はない。"
+        }
+      },
+      "summary": "Peanutsを題材にした5節の記事を日本語原文と全文照合。人物名、引用文脈、論旨とMermaid図を確認。",
+      "limitations": [
+        "校閲者はCodex (AI)。各言語ネイティブ話者およびPeanuts作品専門家の独立校閲は未実施。",
+        "外部の引用確認資料は新聞アーカイブ再掲載であり、公式コミックアーカイブを直接照合したものではない。",
+        "公開と公開後確認は未実施。Thai翻訳は存在せず、他の記事はこの記録の対象外。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ],
+      "referencesConsulted": [
+        "https://tfpl.sfo2.digitaloceanspaces.com/Newspapers/Times-News_TN646/PDF/2003_09_26.pdf#page=30"
+      ]
+    },
+    "post/snoopy-peanuts-quotes-philosophy/index.pt.md": {
+      "source": "post/snoopy-peanuts-quotes-philosophy/index.md",
+      "sourceHash": "3fa295f51f7a9fbd10e0a4f4134a881d4710effafb2a4914c51f9228e444a876",
+      "translationHash": "0d92df04e2f8b0030b680f58ac2929f98f581202982f266ec3b07d1b52449342",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "記事の5節を日本語原文と全体照合。Peanuts/Schulz、主要人物の論旨、自己受容・想像力・失敗への反応・結論の対応を確認。引用句がPeanuts紙面にあることを新聞アーカイブの掲載紙面で照合。ストア派・実存主義・移行対象は原文の解釈として扱い、心理学的事実や作品内の事実へ拡張していない。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "作品名《Peanuts》・Snoopy、Charlie Brown、Lucy、Linusなど人物名と、自己受容、想像力、不条理、移行対象の用語を本文と節見出しで確認。独立したネイティブ校閲ではない。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "記事本文に数式や定量計算はない。「半世紀以上」の表現が各言語で原文の時間幅を保つことを確認。64枚のハノイの塔に関する計算は別記事の内容で、本記事には該当しない。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "Mermaid図1件のノードと関係（犬小屋という物理的現実→想像力→精神的自由→自己受容）を照合。実行可能コードや他のコードフェンスはない。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "記事本文に外部リンクや参考資料欄はない。引用句の有無を確認するため新聞アーカイブのPeanuts再掲載紙面を参照したが、記事内には新たなリンクを追加していない。したがって記事内リンクの到達性検査対象はない。"
+        }
+      },
+      "summary": "Peanutsを題材にした5節の記事を日本語原文と全文照合。人物名、引用文脈、論旨とMermaid図を確認。",
+      "limitations": [
+        "校閲者はCodex (AI)。各言語ネイティブ話者およびPeanuts作品専門家の独立校閲は未実施。",
+        "外部の引用確認資料は新聞アーカイブ再掲載であり、公式コミックアーカイブを直接照合したものではない。",
+        "公開と公開後確認は未実施。Thai翻訳は存在せず、他の記事はこの記録の対象外。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ],
+      "referencesConsulted": [
+        "https://tfpl.sfo2.digitaloceanspaces.com/Newspapers/Times-News_TN646/PDF/2003_09_26.pdf#page=30"
+      ]
+    },
+    "post/snoopy-peanuts-quotes-philosophy/index.ru.md": {
+      "source": "post/snoopy-peanuts-quotes-philosophy/index.md",
+      "sourceHash": "3fa295f51f7a9fbd10e0a4f4134a881d4710effafb2a4914c51f9228e444a876",
+      "translationHash": "58649e7fd97cb287e6e85e7f4d82630683ffa800cec908561342ca4811c62965",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "記事の5節を日本語原文と全体照合。Peanuts/Schulz、主要人物の論旨、自己受容・想像力・失敗への反応・結論の対応を確認。引用句がPeanuts紙面にあることを新聞アーカイブの掲載紙面で照合。ストア派・実存主義・移行対象は原文の解釈として扱い、心理学的事実や作品内の事実へ拡張していない。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "作品名《Peanuts》・Снупи、Charlie Brown、Lucy、Linusなど人物名と、自己受容、想像力、不条理、移行対象の用語を本文と節見出しで確認。独立したネイティブ校閲ではない。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "記事本文に数式や定量計算はない。「半世紀以上」の表現が各言語で原文の時間幅を保つことを確認。64枚のハノイの塔に関する計算は別記事の内容で、本記事には該当しない。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "Mermaid図1件のノードと関係（犬小屋という物理的現実→想像力→精神的自由→自己受容）を照合。実行可能コードや他のコードフェンスはない。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "記事本文に外部リンクや参考資料欄はない。引用句の有無を確認するため新聞アーカイブのPeanuts再掲載紙面を参照したが、記事内には新たなリンクを追加していない。したがって記事内リンクの到達性検査対象はない。"
+        }
+      },
+      "summary": "Peanutsを題材にした5節の記事を日本語原文と全文照合。人物名、引用文脈、論旨とMermaid図を確認。",
+      "limitations": [
+        "校閲者はCodex (AI)。各言語ネイティブ話者およびPeanuts作品専門家の独立校閲は未実施。",
+        "外部の引用確認資料は新聞アーカイブ再掲載であり、公式コミックアーカイブを直接照合したものではない。",
+        "公開と公開後確認は未実施。Thai翻訳は存在せず、他の記事はこの記録の対象外。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ],
+      "referencesConsulted": [
+        "https://tfpl.sfo2.digitaloceanspaces.com/Newspapers/Times-News_TN646/PDF/2003_09_26.pdf#page=30"
+      ]
+    },
+    "post/snoopy-peanuts-quotes-philosophy/index.zh-cn.md": {
+      "source": "post/snoopy-peanuts-quotes-philosophy/index.md",
+      "sourceHash": "3fa295f51f7a9fbd10e0a4f4134a881d4710effafb2a4914c51f9228e444a876",
+      "translationHash": "cbc280540b0888ff1292ad1f0b9a5cd1f241b5e2b0098a764f8b161cebea7327",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "記事の5節を日本語原文と全体照合。Peanuts/Schulz、主要人物の論旨、自己受容・想像力・失敗への反応・結論の対応を確認。引用句がPeanuts紙面にあることを新聞アーカイブの掲載紙面で照合。ストア派・実存主義・移行対象は原文の解釈として扱い、心理学的事実や作品内の事実へ拡張していない。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "作品名《Peanuts》・史努比、Charlie Brown、Lucy、Linusなど人物名と、自己受容、想像力、不条理、移行対象の用語を本文と節見出しで確認。独立したネイティブ校閲ではない。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "記事本文に数式や定量計算はない。「半世紀以上」の表現が各言語で原文の時間幅を保つことを確認。64枚のハノイの塔に関する計算は別記事の内容で、本記事には該当しない。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "Mermaid図1件のノードと関係（犬小屋という物理的現実→想像力→精神的自由→自己受容）を照合。実行可能コードや他のコードフェンスはない。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "記事本文に外部リンクや参考資料欄はない。引用句の有無を確認するため新聞アーカイブのPeanuts再掲載紙面を参照したが、記事内には新たなリンクを追加していない。したがって記事内リンクの到達性検査対象はない。"
+        }
+      },
+      "summary": "Peanutsを題材にした5節の記事を日本語原文と全文照合。人物名、引用文脈、論旨とMermaid図を確認。",
+      "limitations": [
+        "校閲者はCodex (AI)。各言語ネイティブ話者およびPeanuts作品専門家の独立校閲は未実施。",
+        "外部の引用確認資料は新聞アーカイブ再掲載であり、公式コミックアーカイブを直接照合したものではない。",
+        "公開と公開後確認は未実施。Thai翻訳は存在せず、他の記事はこの記録の対象外。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ],
+      "referencesConsulted": [
+        "https://tfpl.sfo2.digitaloceanspaces.com/Newspapers/Times-News_TN646/PDF/2003_09_26.pdf#page=30"
+      ]
+    },
+    "post/snoopy-peanuts-quotes-philosophy/index.zh-tw.md": {
+      "source": "post/snoopy-peanuts-quotes-philosophy/index.md",
+      "sourceHash": "3fa295f51f7a9fbd10e0a4f4134a881d4710effafb2a4914c51f9228e444a876",
+      "translationHash": "a96faf0f8202f14a015c0797310826a6ee065955421c91a1fd3b73a1bd29d901",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "記事の5節を日本語原文と全体照合。Peanuts/Schulz、主要人物の論旨、自己受容・想像力・失敗への反応・結論の対応を確認。引用句がPeanuts紙面にあることを新聞アーカイブの掲載紙面で照合。ストア派・実存主義・移行対象は原文の解釈として扱い、心理学的事実や作品内の事実へ拡張していない。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "作品名《Peanuts》・史努比、Charlie Brown、Lucy、Linusなど人物名と、自己受容、想像力、不条理、移行対象の用語を本文と節見出しで確認。独立したネイティブ校閲ではない。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "記事本文に数式や定量計算はない。「半世紀以上」の表現が各言語で原文の時間幅を保つことを確認。64枚のハノイの塔に関する計算は別記事の内容で、本記事には該当しない。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "Mermaid図1件のノードと関係（犬小屋という物理的現実→想像力→精神的自由→自己受容）を照合。実行可能コードや他のコードフェンスはない。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "記事本文に外部リンクや参考資料欄はない。引用句の有無を確認するため新聞アーカイブのPeanuts再掲載紙面を参照したが、記事内には新たなリンクを追加していない。したがって記事内リンクの到達性検査対象はない。"
+        }
+      },
+      "summary": "Peanutsを題材にした5節の記事を日本語原文と全文照合。人物名、引用文脈、論旨とMermaid図を確認。",
+      "limitations": [
+        "校閲者はCodex (AI)。各言語ネイティブ話者およびPeanuts作品専門家の独立校閲は未実施。",
+        "外部の引用確認資料は新聞アーカイブ再掲載であり、公式コミックアーカイブを直接照合したものではない。",
+        "公開と公開後確認は未実施。Thai翻訳は存在せず、他の記事はこの記録の対象外。",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ],
+      "referencesConsulted": [
+        "https://tfpl.sfo2.digitaloceanspaces.com/Newspapers/Times-News_TN646/PDF/2003_09_26.pdf#page=30"
+      ]
+    }
+  },
+  "build": {
+    "date": "2026-12-16",
+    "reviewer": "Codex (AI)",
+    "reviewKind": "ai",
+    "command": "hugo --contentDir <temporary content directory containing these five reviewed article bundles> --destination <temporary output> --minify --disableKinds home,section,taxonomy,term,RSS,sitemap,robotsTXT",
+    "hugoVersion": "hugo v0.139.0-dacef0df92a9a20072b4eaa42003e1a63ace8f41+extended windows/amd64 BuildDate=2024-11-18T16:17:45Z VendorInfo=gohugoio",
+    "result": "success",
+    "generatedLocalizedArticlePages": 13,
+    "staticHtmlChecks": "All 13 pages passed language, canonical, 14 unique hreflang and target, image-alt, duplicate-ID, and replacement-character checks.",
+    "evidence": "docs/translation-review/post/snoopy-peanuts-quotes-philosophy/render-2026-12-16.json",
+    "limitations": [
+      "This isolated article-slice build does not validate the complete production site, JavaScript behavior, visual rendering, accessibility with assistive technology, publication, or live pages.",
+      "Portuguese theme translation warnings, if emitted by Hugo, are unrelated theme UI strings and were not validated here."
+    ]
+  }
+}

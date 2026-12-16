@@ -1,6 +1,6 @@
 ---
 title: "How Steam Locomotives Work: A Symbol of the Industrial Revolution"
-description: "How coal and water turn giant iron wheels."
+description: "How a steam locomotive’s boiler, cylinders, driving wheels and valve gear work together."
 slug: steam-locomotive-mechanism
 categories: ["technology", "history"]
 tags: ["tech", "history", "steam-engine", "locomotive"]
@@ -8,11 +8,10 @@ date: 2026-10-01T21:47:14+09:00
 image: eyecatch.jpg
 ---
 
-The steam locomotive is a symbol of the Industrial Revolution that fundamentally changed human history, representing the culmination of thermodynamics and mechanical engineering. In this article, we dissect the process from the combustion of coal to the rotation of massive wheels.
+A steam locomotive turns fuel’s chemical energy into steam heat and pressure, then uses pistons and connecting rods to turn its wheels. This is a simplified account of a typical fire-tube boiler and reciprocating steam engine; designs vary by locomotive and period.
 
 ## 1. Heat Exchange in the Boiler: The Birth of Energy
-The heart of a steam locomotive is the boiler. Coal is burned in the firebox, and the resulting high-temperature combustion gases travel through long, narrow fire tubes towards the smokebox. The fire tubes are surrounded by water, which boils through heat exchange, becoming high-pressure saturated steam. Passing through a superheater transforms it into even more energy-dense superheated steam.
-
+Fuel burns in the firebox, and hot gases pass through boiler tubes to heat the surrounding water. Steam forms in the boiler. On locomotives with a superheater, saturated steam is heated further; not every locomotive has a superheater.
 ```mermaid
 graph TD
     A["Coal and Air"] -- "Combustion" --> B["Firebox (Heat)"]
@@ -22,10 +21,15 @@ graph TD
 ```
 
 ## 2. Cylinder and Piston: From Pressure to Reciprocating Motion
-The generated high-pressure steam is sent into the cylinder via the throttle valve. Inside the cylinder, steam is alternately injected through steam ports, violently pushing the piston back and forth. The expanded steam is exhausted through the chimney. This draft effect further promotes combustion in the firebox, creating a self-sustaining system.
+The regulator and valve gear admit steam alternately to each side of the cylinder, moving the piston back and forth. Exhaust steam passes through the exhaust pipe and blastpipe into the smokebox and chimney. This jet lowers smokebox pressure and draws air through the grate, firebox and boiler tubes, helping combustion. The locomotive still needs fuel and water, so the whole machine is not a “self-contained” system.
 
 ## 3. Crank Mechanism: From Reciprocating to Rotary Motion
-The linear reciprocating motion of the piston is transmitted to the main rod via the piston rod and crosshead. The main rod connects to the crankpin on the driving wheel, where reciprocating motion is converted into smooth rotary motion. Side rods link multiple driving wheels together, generating immense tractive effort.
+The piston rod and crosshead transmit motion to the connecting rod, which turns the crankpin on a driving wheel. Coupling rods link multiple driving wheels. Multi-cylinder locomotives commonly offset crank phases to reduce uneven rotation and the effects of dead centres. Tractive force at the rail is also limited by wheel-rail adhesion.
 
-## 4. Walschaerts Valve Gear: The Ultimate Mechanism
-The valve gear precisely controls the timing of steam intake and exhaust. The widely used "Walschaerts valve gear" employs a return crank and expansion link to seamlessly adjust the amount and timing of steam entering the cylinder (cutoff). This balances high torque at startup with efficiency at high speeds, and allows switching between forward and reverse. The intricately linked movement of these rods is the pinnacle of mechanical beauty.\n
+## 4. Walschaerts valve gear: controlling steam flow
+Walschaerts valve gear (also called Heusinger gear in Britain) combines parts such as a return crank, eccentric rod and expansion link to control steam admission and exhaust timing, including cut-off—the point at which admission stops. The reverser lets the driver adjust cut-off and choose forward or reverse. A longer cut-off may be used for starting or heavy loads and a shorter one while running, but the right setting depends on the locomotive and conditions; it does not guarantee a particular efficiency.
+
+## Further reading
+
+- [Thermal Engineering Laboratory: The Walschaert System (steam flow and valve gear)](https://mech.sliet.ac.in/files/2025/03/Thermal-Engineering-Lab-PCME-211.pdf)
+- [Locomotive Engine Running and Management: Draft Appliances (exhaust-steam draft)](https://www.catskillarchive.com/rrextra/chapt23.Html)

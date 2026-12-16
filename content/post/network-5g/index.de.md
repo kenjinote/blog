@@ -12,28 +12,27 @@ tags:
     - "5g"
     - "mobile"
     - "infrastructure"
-    - "Infrastruktur"
 ---
 
-## 1. Die „3 Merkmale“, die 5G verspricht
+## 1. Drei repräsentative Nutzungsszenarien von IMT-2020
 
-„**5G (Mobilfunkstandard der 5. Generation)**“ ist die nächste Version des Kommunikationsstandards (4G/LTE), den wir normalerweise auf unseren Smartphones verwenden.
-5G bedeutet jedoch nicht einfach nur, dass „Videos auf dem Smartphone schneller heruntergeladen werden können“. Als Infrastruktur, die alle Dinge in der Gesellschaft mit dem Internet verbindet, weist es die folgenden drei Hauptmerkmale auf:
+„**5G (Mobilfunk der fünften Generation)**“ folgt auf 4G/LTE. Neben schnellerem mobilen Breitband soll es unterschiedliche Leistungsanforderungen verschiedener Anwendungen unterstützen.
 
-1. **Ultrahohe Geschwindigkeit und große Kapazität (eMBB)**: Etwa 20-mal schneller als 4G. Eine Geschwindigkeit, mit der ein zweistündiger Film in wenigen Sekunden heruntergeladen werden kann.
-2. **Extrem niedrige Latenz (URLLC)**: Die Kommunikationsverzögerung beträgt ein Zehntel von 4G (etwa 1 Millisekunde). Ermöglicht die Echtzeitsteuerung von Robotern an entfernten Standorten.
-3. **Massive gleichzeitige Verbindungen (mMTC)**: Gleichzeitige Verbindung von einer Million Geräten pro Quadratkilometer. Beseitigt Verkehrsstaus bei der Kommunikation in überfüllten Zügen oder Stadien.
+Die [technischen Leistungsanforderungen der ITU-R für IMT-2020](https://www.itu.int/en/ITU-R/study-groups/rsg5/rwp5d/imt-2020/Documents/S01-1_Requirements%20for%20IMT-2020_Rev.pdf) umfassen diese repräsentativen Nutzungsszenarien. Die Zahlen sind Zielwerte oder Anforderungen unter festgelegten Testbedingungen und keine Messwerte, die jeder Nutzer dauerhaft erreicht.
+
+1. **Erweitertes mobiles Breitband (eMBB)**: Eine Anforderung an die maximale Datenrate beträgt 20 Gbit/s im Downlink. Die reale Geschwindigkeit hängt unter anderem von Frequenzband, Bandbreite, Funkbedingungen, Endgerät und Auslastung ab.
+2. **Hochzuverlässige Kommunikation mit niedriger Latenz (URLLC)**: Unter festgelegten Bedingungen gilt eine Zuverlässigkeitsanforderung für die Übertragung eines 32-Byte-Layer-2-Pakets innerhalb von 1 ms. Dies ist ein Ziel für die Funkschnittstelle, keine Garantie für eine Ende-zu-Ende-Laufzeit von 1 ms bis zur Anwendung.
+3. **Massive Machine-Type Communication (mMTC)**: Ein Ziel für die Verbindungsdichte liegt bei 1 Million Geräten pro km². Das bedeutet weder, dass alle Geräte gleichzeitig große Datenmengen übertragen können, noch dass ein Stadion garantiert staufrei versorgt wird.
 
 ## 2. Kerntechnologien zur Realisierung von 5G
 
-Diese magisch anmutenden Merkmale werden durch eine Kombination aus den physikalischen Eigenschaften von Funkwellen und neuen Netzwerktechnologien erreicht.
+Diese Szenarien werden durch eine Kombination aus Funkspektrum, Antennentechnik und Netzwerkarchitektur unterstützt.
 
 ### ① Hochfrequenzbänder „Millimeterwellen“ und „Sub6“
-Um die Kommunikationsgeschwindigkeit zu erhöhen, muss die Straße (Frequenzbandbreite) verbreitert werden. Bei 4G wurden niedrigere Frequenzen (wie das Platinband) verwendet, die aber bereits belegt sind. Daher nutzt 5G sehr hohe Frequenzen (**Millimeterwellen**: z. B. das 28-GHz-Band), die bisher nicht verwendet wurden.
-Da Millimeterwellen jedoch die Schwäche haben, dass ihre „Geradlinigkeit zu hoch ist und sie anfällig für Hindernisse sind (sie können Wände nicht durchdringen)“, werden sie zum Aufbau von Versorgungsbereichen mit dem ausgewogenen „**Sub6** (unter 6 GHz)“ kombiniert.
+Mehr verfügbare Bandbreite kann höhere Datenraten ermöglichen. Je nach örtlicher Frequenzzuteilung nutzt 5G NR Frequenzbänder unter 6 GHz (Sub-6) sowie höhere Bänder über 24 GHz, darunter Millimeterwellen. Diese bieten Zugang zu breiten Bandbreiten, sind aber im Allgemeinen stärker von Ausbreitungsverlusten und Abschattung betroffen als Sub-6-Bänder. Reichweite und Versorgung in Gebäuden hängen von Frequenz, Baumaterialien und Einsatzumgebung ab. Ob und wie Bänder kombiniert werden, unterscheidet sich nach Region, Anbieter und Netzausbau.
 
 ### ② Beamforming und Massive MIMO
-Die Technologie, die die Schwächen der Millimeterwellen („anfällig für Hindernisse“ und „fliegen nicht weit“) überwindet, ist das „**Beamforming**“.
+„**Beamforming**“ stimmt Signale an mehreren Antennenelementen so ab, dass Senden oder Empfangen in bestimmte Richtungen verstärkt wird. Zusammen mit Massive MIMO kann es Funkverbindungen verbessern und räumliches Multiplexing unterstützen. Dämpfung durch Entfernung und Hindernisse wird dadurch nicht aufgehoben.
 
 ```mermaid
 graph LR
@@ -41,22 +40,19 @@ graph LR
     Antenna -->|"Funkwellen bündeln und zielen"| Smartphone2["Smartphone B"]
 ```
 
-Herkömmliche Basisstationen haben Funkwellen wie aus einer Dusche in alle Richtungen verstreut, wodurch hochfrequente Funkwellen jedoch gedämpft werden. Daher werden viele Antennen (Massive MIMO) gesteuert, um die Funkwellen zu einem schmalen Strahl zu bündeln und **gezielt auf die kommunizierenden Smartphones zu richten**. Dadurch wird der Verlust von Funkwellen auf ein Minimum reduziert.
+Basisstationen können mehrere Antennen koordinieren und die Richtung gesendeter oder empfangener Signale anpassen. Beamforming anhand von Endgerätposition und Funkbedingungen kann den Empfang verbessern; die Wirkung hängt von Aufbau, Frequenz, Abschattung und Störungen ab. Massive MIMO wird auch mit 5G im Sub-6-Bereich verwendet und ist nicht auf Millimeterwellen beschränkt.
 
 ### ③ Edge Computing (MEC)
-Dies ist eine Technologie zur Realisierung einer „extrem niedrigen Latenz“.
-Normalerweise legen die Daten vom Smartphone einen langen Weg hin und her zurück: „Basisstation → Internet → weit entfernter Cloud-Server“, was zwangsläufig zu Zeitverzögerungen (Latenz) führt.
-Bei 5G werden **Server (Edge) in unmittelbarer Nähe der Basisstationen**, also näher am Nutzer, platziert, und durch die dortige Datenverarbeitung wird die Kommunikationsstrecke physisch verkürzt, wodurch eine extrem niedrige Latenz von 1 Millisekunde erreicht wird.
+**Multi-Access Edge Computing (MEC)** kann Anwendungen oder Rechenressourcen näher bei Nutzern oder beim Funkzugangsnetz platzieren und dadurch bestimmte Wege zum Kernnetz oder zu einer entfernten Cloud verkürzen. So lässt sich die Latenz möglicherweise senken. Eine Ende-zu-Ende-Latenz von 1 ms ist damit nicht garantiert; auch Funkzugang, Routing, Verarbeitungszeit und Auslastung spielen eine Rolle.
 
 ## 3. Zukünftige Anwendungsfälle, die durch 5G verändert werden
 
-Die wahren Vorteile von 5G kommen nicht den Smartphones zugute, sondern der „Industrie“.
+5G kann neben Smartphones auch industrielle Anwendungen unterstützen; die Eignung hängt vom Anwendungsfall und der Netzauslegung ab.
 
-- **Autonomes Fahren**: Durch ständige Kommunikation mit anderen Autos und Ampeln (V2X) und den sofortigen Austausch von Informationen über Fußgänger, die aus dem toten Winkel auftauchen, können Unfälle verhindert werden.
-- **Telemedizin**: Die extrem niedrige Latenz und hochauflösende Videokommunikation ermöglichen es einem erfahrenen Chirurgen in der Stadt, mithilfe eines Roboterarms an einem abgelegenen Ort aus der Ferne zu operieren.
-- **Smart Factory**: Zehntausende von Sensoren in einer Fabrik sind drahtlos verbunden, und eine KI optimiert die Produktionslinie und erkennt Anomalien in Echtzeit (lokales 5G).
+- **Vernetzte Fahrzeuge (V2X)**: Die Kommunikation zwischen Fahrzeugen und Straßeninfrastruktur kann den Austausch von Umgebungsinformationen ergänzen. Für sicherheitskritische Anwendungen braucht es geeignete Infrastruktur sowie ausreichende Zuverlässigkeit und geringe Latenz; sie ersetzt weder Fahrzeugsensoren noch Sicherheitssteuerungen.
+- **Telemedizin**: Stabile Verbindungen mit geringer Latenz können Telemedizin und Fernsteuerung unterstützen. Robotergestützte Eingriffe erfordern zusätzlich Sicherheitskonzepte, Redundanz, geeignete Betriebsabläufe und behördliche Zulassung.
+- **Smart Factory**: Private 5G-Netze sind eine Möglichkeit, Sensoren und Anlagen drahtlos zu verbinden. Kapazität und Qualität hängen von Auslegung und Funkumgebung ab; eine KI-Optimierung muss separat eingerichtet werden und ist keine 5G-Funktion an sich.
 
 ## 4. Fazit
 
-Wenn die Entwicklung bis 4G dazu diente, „Menschen mit Menschen und Menschen mit dem Internet zu verbinden“, dann ist 5G das Nervennetzwerk, um „**alle Dinge (IoT) in Echtzeit zu verbinden**“.
-Derzeit befindet sich die Einführung noch im Gange und die Bereiche für Millimeterwellen sind noch begrenzt. Wenn die Infrastruktur jedoch vollständig ausgebaut ist, wird unsere Gesellschaft über den Rahmen von Smartphones hinausgehen und in eine neue Phase eintreten, in der Cyberspace und reale Welt vollständig miteinander verschmelzen.
+5G ist eine Mobilfunkplattform für Szenarien wie eMBB, URLLC und mMTC. Verfügbare Funktionen, Frequenzbänder und Abdeckung unterscheiden sich je nach Land, Anbieter, Endgerät und Netzausbau. Mögliche Anwendungen sollten neben der Funkleistung auch anhand von Sicherheit, Kosten und Betriebsanforderungen bewertet werden.

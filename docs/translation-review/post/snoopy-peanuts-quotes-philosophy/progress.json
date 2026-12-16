@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "article": "post/snoopy-peanuts-quotes-philosophy",
+  "status": "full_scope_ai_review_integrated_unpublished",
+  "updatedAt": "2026-12-16",
+  "reviewer": "Codex (AI)",
+  "source": "content/post/snoopy-peanuts-quotes-philosophy/index.md",
+  "sourceHash": "3fa295f51f7a9fbd10e0a4f4134a881d4710effafb2a4914c51f9228e444a876",
+  "translationsAvailable": [
+    "content/post/snoopy-peanuts-quotes-philosophy/index.ar.md",
+    "content/post/snoopy-peanuts-quotes-philosophy/index.de.md",
+    "content/post/snoopy-peanuts-quotes-philosophy/index.en.md",
+    "content/post/snoopy-peanuts-quotes-philosophy/index.es.md",
+    "content/post/snoopy-peanuts-quotes-philosophy/index.fr.md",
+    "content/post/snoopy-peanuts-quotes-philosophy/index.hi.md",
+    "content/post/snoopy-peanuts-quotes-philosophy/index.id.md",
+    "content/post/snoopy-peanuts-quotes-philosophy/index.ko.md",
+    "content/post/snoopy-peanuts-quotes-philosophy/index.pt.md",
+    "content/post/snoopy-peanuts-quotes-philosophy/index.ru.md",
+    "content/post/snoopy-peanuts-quotes-philosophy/index.zh-cn.md",
+    "content/post/snoopy-peanuts-quotes-philosophy/index.zh-tw.md"
+  ],
+  "translationsReviewedByAI": [
+    "post/snoopy-peanuts-quotes-philosophy/index.ar.md",
+    "post/snoopy-peanuts-quotes-philosophy/index.de.md",
+    "post/snoopy-peanuts-quotes-philosophy/index.en.md",
+    "post/snoopy-peanuts-quotes-philosophy/index.es.md",
+    "post/snoopy-peanuts-quotes-philosophy/index.fr.md",
+    "post/snoopy-peanuts-quotes-philosophy/index.hi.md",
+    "post/snoopy-peanuts-quotes-philosophy/index.id.md",
+    "post/snoopy-peanuts-quotes-philosophy/index.ko.md",
+    "post/snoopy-peanuts-quotes-philosophy/index.pt.md",
+    "post/snoopy-peanuts-quotes-philosophy/index.ru.md",
+    "post/snoopy-peanuts-quotes-philosophy/index.zh-cn.md",
+    "post/snoopy-peanuts-quotes-philosophy/index.zh-tw.md"
+  ],
+  "translationsRecorded": [
+    "post/snoopy-peanuts-quotes-philosophy/index.ar.md",
+    "post/snoopy-peanuts-quotes-philosophy/index.de.md",
+    "post/snoopy-peanuts-quotes-philosophy/index.en.md",
+    "post/snoopy-peanuts-quotes-philosophy/index.es.md",
+    "post/snoopy-peanuts-quotes-philosophy/index.fr.md",
+    "post/snoopy-peanuts-quotes-philosophy/index.hi.md",
+    "post/snoopy-peanuts-quotes-philosophy/index.id.md",
+    "post/snoopy-peanuts-quotes-philosophy/index.ko.md",
+    "post/snoopy-peanuts-quotes-philosophy/index.pt.md",
+    "post/snoopy-peanuts-quotes-philosophy/index.ru.md",
+    "post/snoopy-peanuts-quotes-philosophy/index.zh-cn.md",
+    "post/snoopy-peanuts-quotes-philosophy/index.zh-tw.md"
+  ],
+  "validation": [
+    "2026-12-12: All 12 existing translations fully compared with Japanese source. Checked five prose sections, character names, quote context and interpretive framing, plus the Mermaid diagram. The article has no equations or quantitative calculations; the half-century phrase was checked for meaning. Exact normalized source and translation hashes recorded.",
+    "2026-12-12: Article-only Hugo production build succeeded. All 13 localized article pages have matching html lang, one canonical, and 14 unique hreflang links (13 locales plus x-default)."
+  ],
+  "remaining": [],
+  "hashConvention": "SHA-256 of UTF-8 text after CRLF-to-LF normalization, matching scripts/translation_reviews.py.",
+  "reviewEvidence": "docs/translation-review/post/snoopy-peanuts-quotes-philosophy/review.json",
+  "translationsRead": [
+    "content/post/snoopy-peanuts-quotes-philosophy/index.ar.md",
+    "content/post/snoopy-peanuts-quotes-philosophy/index.de.md",
+    "content/post/snoopy-peanuts-quotes-philosophy/index.en.md",
+    "content/post/snoopy-peanuts-quotes-philosophy/index.es.md",
+    "content/post/snoopy-peanuts-quotes-philosophy/index.fr.md",
+    "content/post/snoopy-peanuts-quotes-philosophy/index.hi.md",
+    "content/post/snoopy-peanuts-quotes-philosophy/index.id.md",
+    "content/post/snoopy-peanuts-quotes-philosophy/index.ko.md",
+    "content/post/snoopy-peanuts-quotes-philosophy/index.pt.md",
+    "content/post/snoopy-peanuts-quotes-philosophy/index.ru.md",
+    "content/post/snoopy-peanuts-quotes-philosophy/index.zh-cn.md",
+    "content/post/snoopy-peanuts-quotes-philosophy/index.zh-tw.md"
+  ],
+  "translationsReviewed": [
+    "content/post/snoopy-peanuts-quotes-philosophy/index.ar.md",
+    "content/post/snoopy-peanuts-quotes-philosophy/index.de.md",
+    "content/post/snoopy-peanuts-quotes-philosophy/index.en.md",
+    "content/post/snoopy-peanuts-quotes-philosophy/index.es.md",
+    "content/post/snoopy-peanuts-quotes-philosophy/index.fr.md",
+    "content/post/snoopy-peanuts-quotes-philosophy/index.hi.md",
+    "content/post/snoopy-peanuts-quotes-philosophy/index.id.md",
+    "content/post/snoopy-peanuts-quotes-philosophy/index.ko.md",
+    "content/post/snoopy-peanuts-quotes-philosophy/index.pt.md",
+    "content/post/snoopy-peanuts-quotes-philosophy/index.ru.md",
+    "content/post/snoopy-peanuts-quotes-philosophy/index.zh-cn.md",
+    "content/post/snoopy-peanuts-quotes-philosophy/index.zh-tw.md"
+  ],
+  "reviewedTranslationCount": 12,
+  "buildEvidence": "docs/translation-review/post/snoopy-peanuts-quotes-philosophy/render-2026-12-16.json",
+  "partialWork": {
+    "renderCheck": "Isolated article-slice Hugo build passed for all 13 available language pages. Full production build, visual or assistive-technology review, publication and live verification remain outstanding."
+  }
+}

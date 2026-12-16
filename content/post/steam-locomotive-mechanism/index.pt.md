@@ -1,6 +1,6 @@
 ---
 title: "Como funcionam as locomotivas a vapor: Símbolo da Revolução Industrial"
-description: "Como o carvão e a água giram rodas gigantes de ferro."
+description: "Como a caldeira, os cilindros, as rodas motrizes e a distribuição trabalham em conjunto numa locomotiva a vapor."
 slug: steam-locomotive-mechanism
 categories: ["technology", "history"]
 tags: ["tech", "history", "steam-engine", "locomotive"]
@@ -8,11 +8,10 @@ date: 2026-10-01T21:47:14+09:00
 image: eyecatch.jpg
 ---
 
-A locomotiva a vapor é um símbolo da Revolução Industrial que mudou fundamentalmente a história humana, representando o culminar da termodinâmica e da engenharia mecânica. Neste artigo, dissecamos o processo desde a combustão do carvão até a rotação de rodas maciças.
+Uma locomotiva a vapor transforma a energia química do combustível em calor e pressão do vapor e usa pistões e bielas para girar as rodas. Este artigo resume uma caldeira flamotubular e uma máquina alternativa típicas; o projeto varia conforme a locomotiva e a época.
 
 ## 1. Troca de calor na caldeira: O nascimento da energia
-O coração de uma locomotiva a vapor é a caldeira. O carvão é queimado na fornalha, e os gases de combustão de alta temperatura resultantes viajam através de tubos de fogo longos e estreitos em direção à caixa de fumaça. Os tubos de fogo são cercados por água, que ferve por meio de troca de calor, tornando-se vapor saturado de alta pressão. Passar por um superaquecedor o transforma em vapor superaquecido ainda mais denso em energia.
-
+O combustível queima na fornalha e os gases quentes passam pelos tubos da caldeira, aquecendo a água. Nas locomotivas com superaquecedor, o vapor saturado é aquecido novamente; nem todas têm superaquecedor.
 ```mermaid
 graph TD
     A["Carvão e Ar"] -- "Combustão" --> B["Fornalha (Calor)"]
@@ -22,10 +21,15 @@ graph TD
 ```
 
 ## 2. Cilindro e pistão: Da pressão ao movimento alternativo
-O vapor de alta pressão gerado é enviado para o cilindro através da válvula de aceleração. Dentro do cilindro, o vapor é injetado alternadamente através de portas de vapor, empurrando violentamente o pistão para frente e para trás. O vapor expandido é exausto através da chaminé. Esse efeito de tiragem promove ainda mais a combustão na fornalha, criando um sistema autossustentável.
+O regulador e a distribuição admitem vapor alternadamente em cada lado do cilindro. O vapor de escape passa pelo tubo e pelo bocal de exaustão até a caixa de fumaça e a chaminé. Esse jato reduz a pressão ali e puxa ar pela grelha, fornalha e tubos, ajudando a combustão. A locomotiva ainda precisa de combustível e água, portanto não é um sistema totalmente autossuficiente.
 
 ## 3. Mecanismo de manivela: Do movimento alternativo ao rotativo
-O movimento alternativo linear do pistão é transmitido para a haste principal através da haste do pistão e da cruzeta. A haste principal se conecta ao pino da manivela na roda motriz, onde o movimento alternativo é convertido em movimento rotativo suave. As hastes laterais ligam várias rodas motrizes juntas, gerando imenso esforço de tração.
+A haste do pistão e a cruzeta transmitem o movimento à biela motriz, que gira o pino de manivela de uma roda motriz. Bielas de acoplamento ligam várias rodas. Em locomotivas de vários cilindros, as manivelas costumam ter fases deslocadas para reduzir irregularidades e pontos mortos. A força de tração também é limitada pela aderência entre roda e trilho.
 
-## 4. Engrenagem de válvulas Walschaerts: O mecanismo definitivo
-A engrenagem de válvulas controla com precisão o tempo de admissão e exaustão do vapor. A amplamente utilizada "engrenagem de válvulas Walschaerts" emprega uma manivela de retorno e um link de expansão para ajustar perfeitamente a quantidade e o tempo do vapor que entra no cilindro (corte). Isso equilibra o alto torque na partida com a eficiência em altas velocidades e permite alternar entre avanço e retrocesso. O movimento intrincadamente ligado dessas hastes é o ápice da beleza mecânica.\n
+## 4. Distribuição Walschaerts: controle do fluxo de vapor
+A distribuição Walschaerts (também chamada Heusinger na Grã-Bretanha) combina contramanivela, biela excêntrica e setor de expansão para controlar admissão, escape e corte do vapor. A alavanca de reversão ajusta o corte e o sentido da marcha. Pode-se usar corte mais longo na partida ou sob carga pesada e mais curto durante a marcha; o ajuste depende da locomotiva e das condições, sem garantir eficiência específica.
+
+## Para saber mais
+
+- [Thermal Engineering Laboratory: The Walschaert System (fluxo de vapor e distribuição)](https://mech.sliet.ac.in/files/2025/03/Thermal-Engineering-Lab-PCME-211.pdf)
+- [Locomotive Engine Running and Management: Draft Appliances (tiragem pelo vapor de escape)](https://www.catskillarchive.com/rrextra/chapt23.Html)

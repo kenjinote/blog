@@ -1,0 +1,495 @@
+{
+  "version": 1,
+  "article": "post/network-5g",
+  "reviewer": "Codex (AI)",
+  "reviewedAt": "2026-12-13",
+  "source": "post/network-5g/index.md",
+  "sourceHash": "4e48736ea8e8c313d8e3df4931d2c6845d922119ac8f808205b89573b18b9761",
+  "translations": [
+    "en",
+    "ar",
+    "de",
+    "es",
+    "fr",
+    "hi",
+    "id",
+    "ko",
+    "pt",
+    "ru",
+    "zh-cn",
+    "zh-tw"
+  ],
+  "reviews": {
+    "post/network-5g/index.en.md": {
+      "source": "post/network-5g/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "4e48736ea8e8c313d8e3df4931d2c6845d922119ac8f808205b89573b18b9761",
+      "translationHash": "40af01bc4a700daddb806ae407da6f67f0d58233b5edb3b211d81302a743d068",
+      "reviewKind": "ai",
+      "summary": "Read and compared the complete en edition with the Japanese source. Replaced inaccurate generalizations about 5G speed, latency, connection density, spectrum, and use-case guarantees with qualified IMT-2020 requirements and deployment caveats; checked terminology, diagram, and official source link.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete edition and compared the 5G definition, IMT-2020 use scenarios, target-value caveats, spectrum bands, propagation limits, beamforming/Massive MIMO, MEC, V2X, telemedicine, private 5G, and conclusion with the Japanese source. Removed unsupported guarantees and aligned all editions with the revised source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized technical terms for eMBB, URLLC, mMTC, 5G NR, Sub-6, millimeter wave, beamforming, Massive MIMO, MEC, V2X, and private/local 5G against their standard meanings."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the numeric IMT-2020 reference values against the linked ITU-R requirements: 20 Gbit/s peak downlink for eMBB, 1 ms radio-interface target for the specified URLLC packet/reliability test, and 1 million devices/km² connection-density target for mMTC. Clarified that these are not general user-experience guarantees; no derivations are present."
+        },
+        "code": {
+          "status": "checked",
+          "note": "There are no executable code samples. Reviewed the Mermaid beamforming diagram and its labels against the explanation; it shows directional radio links and does not claim obstacle attenuation is eliminated. Diagram was inspected as source, not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added and checked the same official ITU-R IMT-2020 technical-requirements PDF in the Japanese source and all 12 translations. The link is an official primary reference supporting the cited numeric targets."
+        }
+      },
+      "limitations": [
+        "AI-only review; no native-language editor or radio-access-network specialist independently confirmed idiom or interpretation.",
+        "ITU-R figures are defined technical targets or requirements, not measurements of a particular carrier, country, handset, or current coverage. Those deployment conditions were not surveyed.",
+        "The Mermaid diagram was checked as text but not rendered; there is no executable code to run.",
+        "A production multilingual site build, publication, and post-publication page check remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/network-5g/index.ar.md": {
+      "source": "post/network-5g/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "4e48736ea8e8c313d8e3df4931d2c6845d922119ac8f808205b89573b18b9761",
+      "translationHash": "8556762bd767e78f020f942218080a06b3f04e8657baa2328d46df40539ae8b8",
+      "reviewKind": "ai",
+      "summary": "Read and compared the complete ar edition with the Japanese source. Replaced inaccurate generalizations about 5G speed, latency, connection density, spectrum, and use-case guarantees with qualified IMT-2020 requirements and deployment caveats; checked terminology, diagram, and official source link.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete edition and compared the 5G definition, IMT-2020 use scenarios, target-value caveats, spectrum bands, propagation limits, beamforming/Massive MIMO, MEC, V2X, telemedicine, private 5G, and conclusion with the Japanese source. Removed unsupported guarantees and aligned all editions with the revised source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized technical terms for eMBB, URLLC, mMTC, 5G NR, Sub-6, millimeter wave, beamforming, Massive MIMO, MEC, V2X, and private/local 5G against their standard meanings."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the numeric IMT-2020 reference values against the linked ITU-R requirements: 20 Gbit/s peak downlink for eMBB, 1 ms radio-interface target for the specified URLLC packet/reliability test, and 1 million devices/km² connection-density target for mMTC. Clarified that these are not general user-experience guarantees; no derivations are present."
+        },
+        "code": {
+          "status": "checked",
+          "note": "There are no executable code samples. Reviewed the Mermaid beamforming diagram and its labels against the explanation; it shows directional radio links and does not claim obstacle attenuation is eliminated. Diagram was inspected as source, not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added and checked the same official ITU-R IMT-2020 technical-requirements PDF in the Japanese source and all 12 translations. The link is an official primary reference supporting the cited numeric targets."
+        }
+      },
+      "limitations": [
+        "AI-only review; no native-language editor or radio-access-network specialist independently confirmed idiom or interpretation.",
+        "ITU-R figures are defined technical targets or requirements, not measurements of a particular carrier, country, handset, or current coverage. Those deployment conditions were not surveyed.",
+        "The Mermaid diagram was checked as text but not rendered; there is no executable code to run.",
+        "A production multilingual site build, publication, and post-publication page check remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/network-5g/index.de.md": {
+      "source": "post/network-5g/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "4e48736ea8e8c313d8e3df4931d2c6845d922119ac8f808205b89573b18b9761",
+      "translationHash": "129727ddfc1dbdf3b26d9e7d67959dc88059f16b53f80a4281110a35e3205771",
+      "reviewKind": "ai",
+      "summary": "Read and compared the complete de edition with the Japanese source. Replaced inaccurate generalizations about 5G speed, latency, connection density, spectrum, and use-case guarantees with qualified IMT-2020 requirements and deployment caveats; checked terminology, diagram, and official source link.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete edition and compared the 5G definition, IMT-2020 use scenarios, target-value caveats, spectrum bands, propagation limits, beamforming/Massive MIMO, MEC, V2X, telemedicine, private 5G, and conclusion with the Japanese source. Removed unsupported guarantees and aligned all editions with the revised source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized technical terms for eMBB, URLLC, mMTC, 5G NR, Sub-6, millimeter wave, beamforming, Massive MIMO, MEC, V2X, and private/local 5G against their standard meanings."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the numeric IMT-2020 reference values against the linked ITU-R requirements: 20 Gbit/s peak downlink for eMBB, 1 ms radio-interface target for the specified URLLC packet/reliability test, and 1 million devices/km² connection-density target for mMTC. Clarified that these are not general user-experience guarantees; no derivations are present."
+        },
+        "code": {
+          "status": "checked",
+          "note": "There are no executable code samples. Reviewed the Mermaid beamforming diagram and its labels against the explanation; it shows directional radio links and does not claim obstacle attenuation is eliminated. Diagram was inspected as source, not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added and checked the same official ITU-R IMT-2020 technical-requirements PDF in the Japanese source and all 12 translations. The link is an official primary reference supporting the cited numeric targets."
+        }
+      },
+      "limitations": [
+        "AI-only review; no native-language editor or radio-access-network specialist independently confirmed idiom or interpretation.",
+        "ITU-R figures are defined technical targets or requirements, not measurements of a particular carrier, country, handset, or current coverage. Those deployment conditions were not surveyed.",
+        "The Mermaid diagram was checked as text but not rendered; there is no executable code to run.",
+        "A production multilingual site build, publication, and post-publication page check remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/network-5g/index.es.md": {
+      "source": "post/network-5g/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "4e48736ea8e8c313d8e3df4931d2c6845d922119ac8f808205b89573b18b9761",
+      "translationHash": "a434405f38c8fda784d54f5a04ad770c5e415ffcfcbb3984c9e46aab13f7a802",
+      "reviewKind": "ai",
+      "summary": "Read and compared the complete es edition with the Japanese source. Replaced inaccurate generalizations about 5G speed, latency, connection density, spectrum, and use-case guarantees with qualified IMT-2020 requirements and deployment caveats; checked terminology, diagram, and official source link.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete edition and compared the 5G definition, IMT-2020 use scenarios, target-value caveats, spectrum bands, propagation limits, beamforming/Massive MIMO, MEC, V2X, telemedicine, private 5G, and conclusion with the Japanese source. Removed unsupported guarantees and aligned all editions with the revised source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized technical terms for eMBB, URLLC, mMTC, 5G NR, Sub-6, millimeter wave, beamforming, Massive MIMO, MEC, V2X, and private/local 5G against their standard meanings."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the numeric IMT-2020 reference values against the linked ITU-R requirements: 20 Gbit/s peak downlink for eMBB, 1 ms radio-interface target for the specified URLLC packet/reliability test, and 1 million devices/km² connection-density target for mMTC. Clarified that these are not general user-experience guarantees; no derivations are present."
+        },
+        "code": {
+          "status": "checked",
+          "note": "There are no executable code samples. Reviewed the Mermaid beamforming diagram and its labels against the explanation; it shows directional radio links and does not claim obstacle attenuation is eliminated. Diagram was inspected as source, not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added and checked the same official ITU-R IMT-2020 technical-requirements PDF in the Japanese source and all 12 translations. The link is an official primary reference supporting the cited numeric targets."
+        }
+      },
+      "limitations": [
+        "AI-only review; no native-language editor or radio-access-network specialist independently confirmed idiom or interpretation.",
+        "ITU-R figures are defined technical targets or requirements, not measurements of a particular carrier, country, handset, or current coverage. Those deployment conditions were not surveyed.",
+        "The Mermaid diagram was checked as text but not rendered; there is no executable code to run.",
+        "A production multilingual site build, publication, and post-publication page check remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/network-5g/index.fr.md": {
+      "source": "post/network-5g/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "4e48736ea8e8c313d8e3df4931d2c6845d922119ac8f808205b89573b18b9761",
+      "translationHash": "ee611557511746fef24e9ee6f84f12516cfe358cfa0e49b2798c60366653acb5",
+      "reviewKind": "ai",
+      "summary": "Read and compared the complete fr edition with the Japanese source. Replaced inaccurate generalizations about 5G speed, latency, connection density, spectrum, and use-case guarantees with qualified IMT-2020 requirements and deployment caveats; checked terminology, diagram, and official source link.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete edition and compared the 5G definition, IMT-2020 use scenarios, target-value caveats, spectrum bands, propagation limits, beamforming/Massive MIMO, MEC, V2X, telemedicine, private 5G, and conclusion with the Japanese source. Removed unsupported guarantees and aligned all editions with the revised source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized technical terms for eMBB, URLLC, mMTC, 5G NR, Sub-6, millimeter wave, beamforming, Massive MIMO, MEC, V2X, and private/local 5G against their standard meanings."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the numeric IMT-2020 reference values against the linked ITU-R requirements: 20 Gbit/s peak downlink for eMBB, 1 ms radio-interface target for the specified URLLC packet/reliability test, and 1 million devices/km² connection-density target for mMTC. Clarified that these are not general user-experience guarantees; no derivations are present."
+        },
+        "code": {
+          "status": "checked",
+          "note": "There are no executable code samples. Reviewed the Mermaid beamforming diagram and its labels against the explanation; it shows directional radio links and does not claim obstacle attenuation is eliminated. Diagram was inspected as source, not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added and checked the same official ITU-R IMT-2020 technical-requirements PDF in the Japanese source and all 12 translations. The link is an official primary reference supporting the cited numeric targets."
+        }
+      },
+      "limitations": [
+        "AI-only review; no native-language editor or radio-access-network specialist independently confirmed idiom or interpretation.",
+        "ITU-R figures are defined technical targets or requirements, not measurements of a particular carrier, country, handset, or current coverage. Those deployment conditions were not surveyed.",
+        "The Mermaid diagram was checked as text but not rendered; there is no executable code to run.",
+        "A production multilingual site build, publication, and post-publication page check remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/network-5g/index.hi.md": {
+      "source": "post/network-5g/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "4e48736ea8e8c313d8e3df4931d2c6845d922119ac8f808205b89573b18b9761",
+      "translationHash": "a9417ed8ee2efda8ae1a9e4fbbde5de594ce9b1a15c856d18e7d5dc0c5f7bfe5",
+      "reviewKind": "ai",
+      "summary": "Read and compared the complete hi edition with the Japanese source. Replaced inaccurate generalizations about 5G speed, latency, connection density, spectrum, and use-case guarantees with qualified IMT-2020 requirements and deployment caveats; checked terminology, diagram, and official source link.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete edition and compared the 5G definition, IMT-2020 use scenarios, target-value caveats, spectrum bands, propagation limits, beamforming/Massive MIMO, MEC, V2X, telemedicine, private 5G, and conclusion with the Japanese source. Removed unsupported guarantees and aligned all editions with the revised source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized technical terms for eMBB, URLLC, mMTC, 5G NR, Sub-6, millimeter wave, beamforming, Massive MIMO, MEC, V2X, and private/local 5G against their standard meanings."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the numeric IMT-2020 reference values against the linked ITU-R requirements: 20 Gbit/s peak downlink for eMBB, 1 ms radio-interface target for the specified URLLC packet/reliability test, and 1 million devices/km² connection-density target for mMTC. Clarified that these are not general user-experience guarantees; no derivations are present."
+        },
+        "code": {
+          "status": "checked",
+          "note": "There are no executable code samples. Reviewed the Mermaid beamforming diagram and its labels against the explanation; it shows directional radio links and does not claim obstacle attenuation is eliminated. Diagram was inspected as source, not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added and checked the same official ITU-R IMT-2020 technical-requirements PDF in the Japanese source and all 12 translations. The link is an official primary reference supporting the cited numeric targets."
+        }
+      },
+      "limitations": [
+        "AI-only review; no native-language editor or radio-access-network specialist independently confirmed idiom or interpretation.",
+        "ITU-R figures are defined technical targets or requirements, not measurements of a particular carrier, country, handset, or current coverage. Those deployment conditions were not surveyed.",
+        "The Mermaid diagram was checked as text but not rendered; there is no executable code to run.",
+        "A production multilingual site build, publication, and post-publication page check remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/network-5g/index.id.md": {
+      "source": "post/network-5g/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "4e48736ea8e8c313d8e3df4931d2c6845d922119ac8f808205b89573b18b9761",
+      "translationHash": "501468846b16dbf653a710e2694cefc5632b981ae160f89d46b9790f415bd09e",
+      "reviewKind": "ai",
+      "summary": "Read and compared the complete id edition with the Japanese source. Replaced inaccurate generalizations about 5G speed, latency, connection density, spectrum, and use-case guarantees with qualified IMT-2020 requirements and deployment caveats; checked terminology, diagram, and official source link.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete edition and compared the 5G definition, IMT-2020 use scenarios, target-value caveats, spectrum bands, propagation limits, beamforming/Massive MIMO, MEC, V2X, telemedicine, private 5G, and conclusion with the Japanese source. Removed unsupported guarantees and aligned all editions with the revised source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized technical terms for eMBB, URLLC, mMTC, 5G NR, Sub-6, millimeter wave, beamforming, Massive MIMO, MEC, V2X, and private/local 5G against their standard meanings."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the numeric IMT-2020 reference values against the linked ITU-R requirements: 20 Gbit/s peak downlink for eMBB, 1 ms radio-interface target for the specified URLLC packet/reliability test, and 1 million devices/km² connection-density target for mMTC. Clarified that these are not general user-experience guarantees; no derivations are present."
+        },
+        "code": {
+          "status": "checked",
+          "note": "There are no executable code samples. Reviewed the Mermaid beamforming diagram and its labels against the explanation; it shows directional radio links and does not claim obstacle attenuation is eliminated. Diagram was inspected as source, not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added and checked the same official ITU-R IMT-2020 technical-requirements PDF in the Japanese source and all 12 translations. The link is an official primary reference supporting the cited numeric targets."
+        }
+      },
+      "limitations": [
+        "AI-only review; no native-language editor or radio-access-network specialist independently confirmed idiom or interpretation.",
+        "ITU-R figures are defined technical targets or requirements, not measurements of a particular carrier, country, handset, or current coverage. Those deployment conditions were not surveyed.",
+        "The Mermaid diagram was checked as text but not rendered; there is no executable code to run.",
+        "A production multilingual site build, publication, and post-publication page check remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/network-5g/index.ko.md": {
+      "source": "post/network-5g/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "4e48736ea8e8c313d8e3df4931d2c6845d922119ac8f808205b89573b18b9761",
+      "translationHash": "6abcb8c2856f0d260ef3fb93f34d069666de6bccfd603f02b85019de9f046c9b",
+      "reviewKind": "ai",
+      "summary": "Read and compared the complete ko edition with the Japanese source. Replaced inaccurate generalizations about 5G speed, latency, connection density, spectrum, and use-case guarantees with qualified IMT-2020 requirements and deployment caveats; checked terminology, diagram, and official source link.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete edition and compared the 5G definition, IMT-2020 use scenarios, target-value caveats, spectrum bands, propagation limits, beamforming/Massive MIMO, MEC, V2X, telemedicine, private 5G, and conclusion with the Japanese source. Removed unsupported guarantees and aligned all editions with the revised source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized technical terms for eMBB, URLLC, mMTC, 5G NR, Sub-6, millimeter wave, beamforming, Massive MIMO, MEC, V2X, and private/local 5G against their standard meanings."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the numeric IMT-2020 reference values against the linked ITU-R requirements: 20 Gbit/s peak downlink for eMBB, 1 ms radio-interface target for the specified URLLC packet/reliability test, and 1 million devices/km² connection-density target for mMTC. Clarified that these are not general user-experience guarantees; no derivations are present."
+        },
+        "code": {
+          "status": "checked",
+          "note": "There are no executable code samples. Reviewed the Mermaid beamforming diagram and its labels against the explanation; it shows directional radio links and does not claim obstacle attenuation is eliminated. Diagram was inspected as source, not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added and checked the same official ITU-R IMT-2020 technical-requirements PDF in the Japanese source and all 12 translations. The link is an official primary reference supporting the cited numeric targets."
+        }
+      },
+      "limitations": [
+        "AI-only review; no native-language editor or radio-access-network specialist independently confirmed idiom or interpretation.",
+        "ITU-R figures are defined technical targets or requirements, not measurements of a particular carrier, country, handset, or current coverage. Those deployment conditions were not surveyed.",
+        "The Mermaid diagram was checked as text but not rendered; there is no executable code to run.",
+        "A production multilingual site build, publication, and post-publication page check remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/network-5g/index.pt.md": {
+      "source": "post/network-5g/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "4e48736ea8e8c313d8e3df4931d2c6845d922119ac8f808205b89573b18b9761",
+      "translationHash": "a7812a7e86af544679019a5d335bb20065c36c27b17d88aeb7f5e070b870571e",
+      "reviewKind": "ai",
+      "summary": "Read and compared the complete pt edition with the Japanese source. Replaced inaccurate generalizations about 5G speed, latency, connection density, spectrum, and use-case guarantees with qualified IMT-2020 requirements and deployment caveats; checked terminology, diagram, and official source link.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete edition and compared the 5G definition, IMT-2020 use scenarios, target-value caveats, spectrum bands, propagation limits, beamforming/Massive MIMO, MEC, V2X, telemedicine, private 5G, and conclusion with the Japanese source. Removed unsupported guarantees and aligned all editions with the revised source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized technical terms for eMBB, URLLC, mMTC, 5G NR, Sub-6, millimeter wave, beamforming, Massive MIMO, MEC, V2X, and private/local 5G against their standard meanings."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the numeric IMT-2020 reference values against the linked ITU-R requirements: 20 Gbit/s peak downlink for eMBB, 1 ms radio-interface target for the specified URLLC packet/reliability test, and 1 million devices/km² connection-density target for mMTC. Clarified that these are not general user-experience guarantees; no derivations are present."
+        },
+        "code": {
+          "status": "checked",
+          "note": "There are no executable code samples. Reviewed the Mermaid beamforming diagram and its labels against the explanation; it shows directional radio links and does not claim obstacle attenuation is eliminated. Diagram was inspected as source, not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added and checked the same official ITU-R IMT-2020 technical-requirements PDF in the Japanese source and all 12 translations. The link is an official primary reference supporting the cited numeric targets."
+        }
+      },
+      "limitations": [
+        "AI-only review; no native-language editor or radio-access-network specialist independently confirmed idiom or interpretation.",
+        "ITU-R figures are defined technical targets or requirements, not measurements of a particular carrier, country, handset, or current coverage. Those deployment conditions were not surveyed.",
+        "The Mermaid diagram was checked as text but not rendered; there is no executable code to run.",
+        "A production multilingual site build, publication, and post-publication page check remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/network-5g/index.ru.md": {
+      "source": "post/network-5g/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "4e48736ea8e8c313d8e3df4931d2c6845d922119ac8f808205b89573b18b9761",
+      "translationHash": "15586887ba4a26206ab67f94f8607f4678035be97e05deb31842792647dcdd08",
+      "reviewKind": "ai",
+      "summary": "Read and compared the complete ru edition with the Japanese source. Replaced inaccurate generalizations about 5G speed, latency, connection density, spectrum, and use-case guarantees with qualified IMT-2020 requirements and deployment caveats; checked terminology, diagram, and official source link.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete edition and compared the 5G definition, IMT-2020 use scenarios, target-value caveats, spectrum bands, propagation limits, beamforming/Massive MIMO, MEC, V2X, telemedicine, private 5G, and conclusion with the Japanese source. Removed unsupported guarantees and aligned all editions with the revised source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized technical terms for eMBB, URLLC, mMTC, 5G NR, Sub-6, millimeter wave, beamforming, Massive MIMO, MEC, V2X, and private/local 5G against their standard meanings."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the numeric IMT-2020 reference values against the linked ITU-R requirements: 20 Gbit/s peak downlink for eMBB, 1 ms radio-interface target for the specified URLLC packet/reliability test, and 1 million devices/km² connection-density target for mMTC. Clarified that these are not general user-experience guarantees; no derivations are present."
+        },
+        "code": {
+          "status": "checked",
+          "note": "There are no executable code samples. Reviewed the Mermaid beamforming diagram and its labels against the explanation; it shows directional radio links and does not claim obstacle attenuation is eliminated. Diagram was inspected as source, not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added and checked the same official ITU-R IMT-2020 technical-requirements PDF in the Japanese source and all 12 translations. The link is an official primary reference supporting the cited numeric targets."
+        }
+      },
+      "limitations": [
+        "AI-only review; no native-language editor or radio-access-network specialist independently confirmed idiom or interpretation.",
+        "ITU-R figures are defined technical targets or requirements, not measurements of a particular carrier, country, handset, or current coverage. Those deployment conditions were not surveyed.",
+        "The Mermaid diagram was checked as text but not rendered; there is no executable code to run.",
+        "A production multilingual site build, publication, and post-publication page check remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/network-5g/index.zh-cn.md": {
+      "source": "post/network-5g/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "4e48736ea8e8c313d8e3df4931d2c6845d922119ac8f808205b89573b18b9761",
+      "translationHash": "f88fb09b3d68bb9da78215ce0a58681958b123f8850deb2d39909aaac9f7273d",
+      "reviewKind": "ai",
+      "summary": "Read and compared the complete zh-cn edition with the Japanese source. Replaced inaccurate generalizations about 5G speed, latency, connection density, spectrum, and use-case guarantees with qualified IMT-2020 requirements and deployment caveats; checked terminology, diagram, and official source link.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete edition and compared the 5G definition, IMT-2020 use scenarios, target-value caveats, spectrum bands, propagation limits, beamforming/Massive MIMO, MEC, V2X, telemedicine, private 5G, and conclusion with the Japanese source. Removed unsupported guarantees and aligned all editions with the revised source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized technical terms for eMBB, URLLC, mMTC, 5G NR, Sub-6, millimeter wave, beamforming, Massive MIMO, MEC, V2X, and private/local 5G against their standard meanings."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the numeric IMT-2020 reference values against the linked ITU-R requirements: 20 Gbit/s peak downlink for eMBB, 1 ms radio-interface target for the specified URLLC packet/reliability test, and 1 million devices/km² connection-density target for mMTC. Clarified that these are not general user-experience guarantees; no derivations are present."
+        },
+        "code": {
+          "status": "checked",
+          "note": "There are no executable code samples. Reviewed the Mermaid beamforming diagram and its labels against the explanation; it shows directional radio links and does not claim obstacle attenuation is eliminated. Diagram was inspected as source, not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added and checked the same official ITU-R IMT-2020 technical-requirements PDF in the Japanese source and all 12 translations. The link is an official primary reference supporting the cited numeric targets."
+        }
+      },
+      "limitations": [
+        "AI-only review; no native-language editor or radio-access-network specialist independently confirmed idiom or interpretation.",
+        "ITU-R figures are defined technical targets or requirements, not measurements of a particular carrier, country, handset, or current coverage. Those deployment conditions were not surveyed.",
+        "The Mermaid diagram was checked as text but not rendered; there is no executable code to run.",
+        "A production multilingual site build, publication, and post-publication page check remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/network-5g/index.zh-tw.md": {
+      "source": "post/network-5g/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "4e48736ea8e8c313d8e3df4931d2c6845d922119ac8f808205b89573b18b9761",
+      "translationHash": "3d8d6a62137bdc6179cea8e7111030cafdfc6082f0ee7d7ccceb7515c0d48844",
+      "reviewKind": "ai",
+      "summary": "Read and compared the complete zh-tw edition with the Japanese source. Replaced inaccurate generalizations about 5G speed, latency, connection density, spectrum, and use-case guarantees with qualified IMT-2020 requirements and deployment caveats; checked terminology, diagram, and official source link.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete edition and compared the 5G definition, IMT-2020 use scenarios, target-value caveats, spectrum bands, propagation limits, beamforming/Massive MIMO, MEC, V2X, telemedicine, private 5G, and conclusion with the Japanese source. Removed unsupported guarantees and aligned all editions with the revised source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized technical terms for eMBB, URLLC, mMTC, 5G NR, Sub-6, millimeter wave, beamforming, Massive MIMO, MEC, V2X, and private/local 5G against their standard meanings."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the numeric IMT-2020 reference values against the linked ITU-R requirements: 20 Gbit/s peak downlink for eMBB, 1 ms radio-interface target for the specified URLLC packet/reliability test, and 1 million devices/km² connection-density target for mMTC. Clarified that these are not general user-experience guarantees; no derivations are present."
+        },
+        "code": {
+          "status": "checked",
+          "note": "There are no executable code samples. Reviewed the Mermaid beamforming diagram and its labels against the explanation; it shows directional radio links and does not claim obstacle attenuation is eliminated. Diagram was inspected as source, not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added and checked the same official ITU-R IMT-2020 technical-requirements PDF in the Japanese source and all 12 translations. The link is an official primary reference supporting the cited numeric targets."
+        }
+      },
+      "limitations": [
+        "AI-only review; no native-language editor or radio-access-network specialist independently confirmed idiom or interpretation.",
+        "ITU-R figures are defined technical targets or requirements, not measurements of a particular carrier, country, handset, or current coverage. Those deployment conditions were not surveyed.",
+        "The Mermaid diagram was checked as text but not rendered; there is no executable code to run.",
+        "A production multilingual site build, publication, and post-publication page check remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    }
+  },
+  "build": {
+    "date": "2026-12-16",
+    "reviewer": "Codex (AI)",
+    "reviewKind": "ai",
+    "command": "hugo --contentDir <temporary content directory containing these five reviewed article bundles> --destination <temporary output> --minify --disableKinds home,section,taxonomy,term,RSS,sitemap,robotsTXT",
+    "hugoVersion": "hugo v0.139.0-dacef0df92a9a20072b4eaa42003e1a63ace8f41+extended windows/amd64 BuildDate=2024-11-18T16:17:45Z VendorInfo=gohugoio",
+    "result": "success",
+    "generatedLocalizedArticlePages": 13,
+    "staticHtmlChecks": "All 13 pages passed language, canonical, 14 unique hreflang and target, image-alt, duplicate-ID, and replacement-character checks.",
+    "evidence": "docs/translation-review/post/network-5g/render-2026-12-16.json",
+    "limitations": [
+      "This isolated article-slice build does not validate the complete production site, JavaScript behavior, visual rendering, accessibility with assistive technology, publication, or live pages.",
+      "Portuguese theme translation warnings, if emitted by Hugo, are unrelated theme UI strings and were not validated here."
+    ]
+  }
+}

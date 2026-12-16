@@ -1,6 +1,6 @@
 ---
-title: "Virtual Dedicated Line: How VPNs Work - A Safe Tunnel on the Internet"
-description: "VPN (Virtual Private Network) is essential for remote work. This article explains the mechanism of creating 'your own safe private tunnel' on the internet, where anyone can peek, using encryption and encapsulation."
+title: "VPNs: How Encrypted Tunnels Work and What They Protect"
+description: "A guide to VPN tunneling, encapsulation, and encryption, including HTTPS, provider visibility, and the limits of VPN protection."
 slug: "network-vpn"
 date: "2026-09-23T10:00:00+09:00"
 image: "eyecatch.jpg"
@@ -12,58 +12,43 @@ tags:
     - "vpn"
     - "security"
     - "remote"
-    - "remote"
 ---
 
-## 1. Cafe Wi-Fi is a "Heard by Everyone" Public Square
+## 1. Public Wi-Fi and VPN protection
 
-The internet we use every day is a massive public network connecting computers worldwide.
-Especially when using public connections like free Wi-Fi in cafes or airports, the data you send and receive (passwords, browsing history, company confidential information, etc.) is constantly exposed to the risk of being "intercepted (eavesdropped)" by malicious third parties connected to the same Wi-Fi.
-
-To give an analogy, the internet is a "**giant public square where people are talking loudly**".
-In this square where anyone can hear your voice, the mechanism for having a secret conversation with a distant party (such as a company server) without anyone ever hearing is "**VPN (Virtual Private Network)**".
+Public Wi-Fi traffic is not automatically readable by everyone. HTTPS is widely used today and encrypts content between your device and a website, though risks such as fake hotspots, unencrypted connections, and compromised devices remain. A VPN (Virtual Private Network) creates an encrypted path between your device and a VPN server. It can protect the network segment up to that server; it does not make all communications invisible.
 
 ## 2. Three Magics That Make VPN Possible
 
 A VPN literally builds a "virtual, private network in the public space of the internet". To achieve this, the following three main technologies are used.
 
 ### ① Tunneling (Securing the Path)
-It virtually creates a "**dedicated tunnel**" within the public square of the internet that is invisible from the outside.
-It creates a logical pipe between your computer and the company's VPN server, preventing data from wandering into other networks or unauthorized persons from entering the pipe without permission.
+A VPN tunnel is a logical connection between your device and a VPN server, not a path that is invisible to every observer. Networks along the route can generally see the VPN endpoint and traffic metadata.
 
 ### ② Encapsulation (Hiding the Data)
-The data passing through the tunnel is further sent wrapped in a "capsule (another box)".
-Usually, data contains the addresses (IP addresses) of the "sender" and "destination". In encapsulation, the original data is entirely wrapped in another packet, and the destination is set to the "VPN server". Because of this, even if the packet is picked up along the way, "who you are ultimately communicating with" can be hidden.
+Encapsulation wraps an original packet inside another packet addressed to the VPN server. This can hide the inner destination from intermediate networks, but the VPN server receives the traffic. A VPN provider may be able to associate your connection with destinations; what it can see depends on the VPN setup, HTTPS, DNS, and its policies. Outer metadata such as the VPN endpoint, timing, and traffic volume may remain visible.
 
 ### ③ Encryption (Protecting the Contents)
-Even if it's encapsulated and sent through a tunnel, it would be meaningless if a hole was opened in the tunnel and the contents were peeked at. Therefore, the data itself is "**encrypted**".
-VPNs use strong encryption algorithms (such as AES). Thanks to this, even if the data is intercepted, it will only look like a "meaningless string of characters" unless they have the key to decrypt it.
+VPN protocols provide encryption and integrity checks, but protection depends on sound configuration, key management, implementation, and updates. Encryption protects content; it does not hide all metadata. HTTPS remains important.
 
 ```mermaid
 graph LR
     User["Your computer"] -- "Encrypted tunnel" --> VPN_Server["Company's VPN server"]
     VPN_Server -- "Normal communication" --> Internal_Network["Internal network"]
-    Hacker["Malicious third party"] -. "Unreadable even if intercepted" .-> User
+    Observer["Network observer"] -. "Content encrypted; some metadata may remain visible" .-> User
 ```
 
 ## 3. Two Main Types of VPN
 
-There are mainly two types of VPN depending on the purpose.
-
-1. **Internet VPN (Remote Access VPN)**
-   This is what we use when connecting from home to the company's network for telework. Using VPN software installed on the computer, a tunnel is created to the company's VPN router.
-2. **Site-to-Site VPN**
-   This is a method of securely connecting the networks of distant offices, such as the "Tokyo Headquarters" and the "Osaka Branch", via the internet. It can keep costs overwhelmingly lower than drawing a dedicated line.
+1. **Remote-access VPN** connects a user device to an organization’s network through a VPN gateway.
+2. **Site-to-site VPN** connects networks at separate locations over an intervening network. It may cost less than a dedicated circuit, depending on capacity, service, and operating requirements.
 
 ## 4. Evolution of Protocols (Communication Rules)
 
-There are also several types of rules (protocols) for creating a VPN tunnel.
-
-- **IPsec**: A highly robust protocol that encrypts at the internet layer (IP level). It is often used in site-to-site VPNs.
-- **OpenVPN**: A modern mainstream protocol developed open-source, featuring extremely high security and flexibility.
-- **WireGuard**: The latest protocol that has been attracting attention in recent years. It features an extremely short and simple source code, making it both fast and secure.
+Protocols differ in design and deployment. IPsec is a family of protocols used for site-to-site and remote access. OpenVPN is an open-source VPN implementation using TLS. WireGuard is a comparatively simple VPN protocol. Security and performance depend on configuration, authentication, maintenance, and access controls, not the name alone.
 
 ## 5. Conclusion
 
-VPN is an "indispensable cornerstone of security" in modern society where telework has become widespread.
-However, VPNs are not omnipotent. Cyberattacks targeting "vulnerabilities in VPN devices (software bugs)" are also rapidly increasing. It is important not to put excessive trust in the "safe tunnel" of a VPN, but to adopt multi-layered defenses, such as keeping software constantly updated and combining not only passwords but also Two-Factor Authentication (MFA).
+A VPN is one way to protect network access, and whether it is needed depends on the use case. It does not protect against a compromised device, phishing, excessive privileges, or flaws in the VPN service or configuration. Organizations should patch systems and combine MFA, least privilege, and network segmentation. For consumer VPNs, review the route your traffic takes and the provider’s privacy policy.
+
+References: [FTC: Public Wi-Fi safety](https://consumer.ftc.gov/articles/are-public-wi-fi-networks-safe-what-you-need-know) / [CISA: VPN limitations](https://www.cisa.gov/sites/default/files/2024-06/joint-guide-modern-approaches-to-secure-network-access-security-508c.pdf#page=4) / [WireGuard protocol](https://www.wireguard.com/protocol/)

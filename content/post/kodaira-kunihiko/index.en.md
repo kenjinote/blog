@@ -3,6 +3,7 @@ title: "Kunihiko Kodaira: Japan's First Fields Medalist and His Symphony of Geom
 description: "Exploring the life and work of mathematician Kunihiko Kodaira, Japan's first Fields Medalist, from harmonic integrals to the theory of complex manifolds."
 slug: "kodaira-kunihiko"
 date: "2026-09-20T20:30:00+09:00"
+lastmod: "2026-12-15"
 image: "eyecatch.jpg"
 categories: ["mathematics", "biography"]
 tags: ["Kodaira Kunihiko", "Fields Medal", "Complex Geometry"]
@@ -10,11 +11,11 @@ tags: ["Kodaira Kunihiko", "Fields Medal", "Complex Geometry"]
 
 ## 1. Introduction
 
-The great Japanese mathematician **[Kunihiko Kodaira](https://kenji.blog/en/p/kodaira-kunihiko/)** (1915–1997) was Japan's first Fields Medalist and made immense contributions to algebraic geometry and the theory of complex manifolds in the 20th century. His work profoundly influenced not only modern mathematics but also theoretical physics, such as string theory. In this article, we explore Kodaira's life and his mathematically intuitive world.
+Kunihiko Kodaira (1915–1997) was Japan’s first Fields Medalist. He left a major mark on complex geometry and algebraic geometry, especially the classification of complex surfaces and the Kodaira embedding theorem. This article summarizes documented biographical facts and selected contributions.
 
 ## 2. Life Trajectory
 
-[Kunihiko Kodaira](https://kenji.blog/en/p/kodaira-kunihiko/) was born in Tokyo in 1915. He enjoyed playing the piano from a young age, and it is said that his deep love for music later influenced his mathematical thinking. His quote, "Understanding mathematics is like listening to music and feeling it is beautiful," is famous.
+Kodaira was born in Tokyo in 1915 and played piano from an early age. He joined the Institute for Advanced Study in Princeton in 1949, received the Fields Medal in 1954, and returned to Japan in 1967, where he continued his research and teaching.
 
 ```mermaid
 flowchart TD
@@ -24,7 +25,7 @@ flowchart TD
   D -->|"Johns Hopkins University, etc."| E["Returns to Japan to mentor the next generation"]
 ```
 
-Amidst the shortages of materials and information during World War II, Kodaira studied Hermann Weyl's books and pursued independent research on the theory of harmonic integrals.
+Kodaira’s work with harmonic forms helped develop analytic methods for studying the geometry of complex manifolds. The hypotheses differ from theorem to theorem, so this article does not describe his work as a blanket extension to non-compact manifolds or arbitrary sheaves.
 
 ## 3. Major Mathematical Achievements
 
@@ -32,36 +33,25 @@ Kodaira's mathematics was extremely geometric and intuitive.
 
 ### 3.1 Expansion of Harmonic Integrals
 
-Kodaira extended the theories of Georges de Rham and W. V. D. Hodge to non-compact manifolds and sheaves with coefficients. This established a foundation for rigorously handling geometric objects using methods of analysis.
+Kodaira’s work with harmonic forms helped develop analytic methods for studying the geometry of complex manifolds. The hypotheses differ from theorem to theorem, so this article does not describe his work as a blanket extension to non-compact manifolds or arbitrary sheaves.
 
 ### 3.2 Kodaira Embedding Theorem
 
-One of his most famous achievements is the **Kodaira Embedding Theorem**. It demonstrates that any compact Kähler manifold satisfying a certain analytical condition (the existence of a Hodge metric) can necessarily be embedded as an algebraic variety into a complex projective space $\mathbb{P}^N$.
+The Kodaira embedding theorem links positivity to projectivity: a compact complex manifold $X$ admits a holomorphic embedding into projective space exactly when it has a positive holomorphic line bundle. For a compact Kähler manifold, this is equivalent to its Kähler class being integral. With the curvature form normalized by $2\pi$, a positive line bundle $L$ satisfies
 
-The core of the theorem is expressed by the following equation. For a positive line bundle $L$, when its first Chern class $c_1(L)$ matches the Kähler form $[\omega]$,
+$$ [\omega_L] = c_1(L)_\mathbb{R} \in H^2(X, \mathbb{R}) $$
 
-$$ c_1(L) = [\omega] \in H^2(X, \mathbb{Z}) $$
-
-This manifold $X$ becomes projective. In other words, it became a powerful bridge connecting analytic geometry and algebraic geometry.
+Here $c_1(L)_\mathbb{R}$ is the image in real cohomology of the integral first Chern class. The coefficient groups matter: the differential-form class is not itself an element of $H^2(X,\mathbb Z)$.
 
 ### 3.3 Classification of Complex Surfaces and Kodaira Dimension
 
-Kodaira extended the Italian school's classification of algebraic surfaces to general compact complex surfaces. Furthermore, he introduced an invariant called the **Kodaira dimension** $\kappa(X)$, opening the path to the classification theory of higher-dimensional algebraic varieties.
+Kodaira made major contributions to the classification of complex surfaces. The Kodaira dimension used in the classification of higher-dimensional varieties was developed by Shigeru Iitaka in the 1970s and named in Kodaira's honor. If $n=\dim X$, its value is $-\infty$ or one of $0,1,\ldots,n$. A variety is of general type exactly when $\kappa(X)=n$; a variety that is not of general type does not necessarily have Kodaira dimension $-\infty$.
 
-$$ \kappa(X) = \begin{cases} \dim X & (\text{if general type}) \\ -\infty & (\text{otherwise}) \end{cases} $$
-
-The pseudocode demonstrating this simple concept is shown below.
+This function only tests whether a known Kodaira dimension implies general type; it does not compute the Kodaira dimension:
 
 ```python
-# Function to calculate the dimension of a complex manifold
-def calculate_kodaira_dimension(is_general_type: bool, dim: int) -> int:
-    """
-    In the case of a variety of general type, the Kodaira dimension matches the manifold's dimension.
-    """
-    if is_general_type:
-        return dim
-    else:
-        return -1 # Placeholder for non-general type
+def is_general_type(kappa: int, dimension: int) -> bool:
+    return kappa == dimension
 ```
 
 ### 3.4 Kodaira-Spencer Theory
@@ -70,8 +60,17 @@ Along with Donald Spencer, he founded the deformation theory of complex structur
 
 ## 4. Kodaira as an Educator and "Number Sense"
 
-After returning to Japan in 1967, he taught at the University of Tokyo and other institutions. He argued that humans possess a **"number sense"** to perceive mathematics, much like sight or hearing, and that understanding a mathematical proof means vividly "seeing" the structure of the object through this sense.
+In *The Lazy Mathematician’s Notes*, Kodaira describes a way of perceiving mathematical objects as “number sense.” This is presented as the mathematical outlook expressed in that book, not as a scientific claim that everyone has a faculty equivalent to sight or hearing.
 
 ## 5. Conclusion
 
 The mathematics left by [Kunihiko Kodaira](https://kenji.blog/en/p/kodaira-kunihiko/) is like a grand symphony where analysis, algebra, and geometry are beautifully harmonized. His intuitive approach and deep insights continue to fascinate many mathematicians today.
+
+## 6. References
+
+- [Institute for Advanced Study: Kunihiko Kodaira](https://www.ias.edu/scholars/kunihiko-kodaira)
+- [International Mathematical Union: Fields Medal 1954](https://www.mathunion.org/fileadmin/IMU/Prizes/Fields/1954/index.html)
+- [MacTutor: Kunihiko Kodaira](https://mathshistory.st-andrews.ac.uk/Biographies/Kodaira/)
+- [CiNii Books: *The Lazy Mathematician’s Notes*](https://ci.nii.ac.jp/ncid/BA47847482)
+- [Andreas Höring, Kodaira embedding theorem, §4.B](https://math.univ-cotedazur.fr/u/hoering/hodge3/hodge.pdf)
+- [Fujino & Reid, *The Birational Classification of Algebraic Varieties*](https://www.math.kyoto-u.ac.jp/~fujino/Fujino-Reid.pdf)

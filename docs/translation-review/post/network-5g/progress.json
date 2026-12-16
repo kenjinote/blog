@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "article": "post/network-5g",
+  "source": "post/network-5g/index.md",
+  "sourceHash": "4e48736ea8e8c313d8e3df4931d2c6845d922119ac8f808205b89573b18b9761",
+  "status": "full_scope_ai_review_integrated_unpublished",
+  "updatedAt": "2026-12-16",
+  "reviewer": "Codex (AI)",
+  "translationsAvailable": [
+    "content/post/network-5g/index.ar.md",
+    "content/post/network-5g/index.de.md",
+    "content/post/network-5g/index.en.md",
+    "content/post/network-5g/index.es.md",
+    "content/post/network-5g/index.fr.md",
+    "content/post/network-5g/index.hi.md",
+    "content/post/network-5g/index.id.md",
+    "content/post/network-5g/index.ko.md",
+    "content/post/network-5g/index.pt.md",
+    "content/post/network-5g/index.ru.md",
+    "content/post/network-5g/index.zh-cn.md",
+    "content/post/network-5g/index.zh-tw.md"
+  ],
+  "translationsRead": [
+    "content/post/network-5g/index.ar.md",
+    "content/post/network-5g/index.de.md",
+    "content/post/network-5g/index.en.md",
+    "content/post/network-5g/index.es.md",
+    "content/post/network-5g/index.fr.md",
+    "content/post/network-5g/index.hi.md",
+    "content/post/network-5g/index.id.md",
+    "content/post/network-5g/index.ko.md",
+    "content/post/network-5g/index.pt.md",
+    "content/post/network-5g/index.ru.md",
+    "content/post/network-5g/index.zh-cn.md",
+    "content/post/network-5g/index.zh-tw.md"
+  ],
+  "translationsReviewed": [
+    "content/post/network-5g/index.ar.md",
+    "content/post/network-5g/index.de.md",
+    "content/post/network-5g/index.en.md",
+    "content/post/network-5g/index.es.md",
+    "content/post/network-5g/index.fr.md",
+    "content/post/network-5g/index.hi.md",
+    "content/post/network-5g/index.id.md",
+    "content/post/network-5g/index.ko.md",
+    "content/post/network-5g/index.pt.md",
+    "content/post/network-5g/index.ru.md",
+    "content/post/network-5g/index.zh-cn.md",
+    "content/post/network-5g/index.zh-tw.md"
+  ],
+  "reviewedTranslationCount": 12,
+  "remaining": [],
+  "reviewEvidence": "docs/translation-review/post/network-5g/review.json",
+  "partialWork": {
+    "scopeNote": "The Japanese source and all 12 available translations have been read in full, compared, corrected where verified issues were found, and recorded against exact normalized hashes. AI reviewer and limitations are disclosed.",
+    "findings": "Corrected the presentation of IMT-2020 target metrics, millimeter-wave propagation, beamforming, edge computing, V2X safety claims, remote surgery, and factory automation. Added the official ITU-R performance-requirement citation to every locale. No locale is left unchecked.",
+    "renderCheck": "Isolated article-slice Hugo build passed for all 13 available language pages. Full production build, visual or assistive-technology review, publication and live verification remain outstanding."
+  },
+  "buildEvidence": "docs/translation-review/post/network-5g/render-2026-12-16.json"
+}

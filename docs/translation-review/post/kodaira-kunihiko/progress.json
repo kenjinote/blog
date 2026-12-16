@@ -1,0 +1,251 @@
+{
+  "version": 1,
+  "article": "post/kodaira-kunihiko",
+  "updatedAt": "2026-12-16",
+  "reviewer": "Codex (AI)",
+  "kind": "ai",
+  "status": "full_scope_ai_review_integrated_unpublished",
+  "source": {
+    "file": "post/kodaira-kunihiko/index.md",
+    "sha256": "37afc9cb8b3d3683dafe0fadcffbaa27b918fc2e7dc905904508cb2664d79d59"
+  },
+  "translations": {
+    "post/kodaira-kunihiko/index.ar.md": {
+      "sha256": "82f7fe71dbc501afe68fe18839765e8666d9e9a93c422c2448302771beb0341c",
+      "reviewedAt": "2026-12-15",
+      "checks": {
+        "meaning": "checked",
+        "terminology": "checked",
+        "mathematics": "checked",
+        "code": "checked",
+        "links": "checked"
+      }
+    },
+    "post/kodaira-kunihiko/index.de.md": {
+      "sha256": "9f8b1cd4abf84ac6d1196a0a86ae22396f2cf262ea3d30db3e3b888e0ef2d07e",
+      "reviewedAt": "2026-12-15",
+      "checks": {
+        "meaning": "checked",
+        "terminology": "checked",
+        "mathematics": "checked",
+        "code": "checked",
+        "links": "checked"
+      }
+    },
+    "post/kodaira-kunihiko/index.en.md": {
+      "sha256": "5e7c2ad39d077c57efc4fda247a8f677249727c8e769bbe8a5048d3885b63f03",
+      "reviewedAt": "2026-12-15",
+      "checks": {
+        "meaning": "checked",
+        "terminology": "checked",
+        "mathematics": "checked",
+        "code": "checked",
+        "links": "checked"
+      }
+    },
+    "post/kodaira-kunihiko/index.es.md": {
+      "sha256": "bde78de2a6163322b077a4f2e982789799fc4cea332e1e506bc53e03e8f3f5e3",
+      "reviewedAt": "2026-12-15",
+      "checks": {
+        "meaning": "checked",
+        "terminology": "checked",
+        "mathematics": "checked",
+        "code": "checked",
+        "links": "checked"
+      }
+    },
+    "post/kodaira-kunihiko/index.fr.md": {
+      "sha256": "772269fc3fe9096fa4261dae68dd115ac478b05510311b42a11f4acedbe0ea50",
+      "reviewedAt": "2026-12-15",
+      "checks": {
+        "meaning": "checked",
+        "terminology": "checked",
+        "mathematics": "checked",
+        "code": "checked",
+        "links": "checked"
+      }
+    },
+    "post/kodaira-kunihiko/index.hi.md": {
+      "sha256": "ac88c8254c73550f76903f13ddffc95086b8ba5f985c2f989a2444fe8074fe16",
+      "reviewedAt": "2026-12-15",
+      "checks": {
+        "meaning": "checked",
+        "terminology": "checked",
+        "mathematics": "checked",
+        "code": "checked",
+        "links": "checked"
+      }
+    },
+    "post/kodaira-kunihiko/index.id.md": {
+      "sha256": "91ded9178b00a53c0d7bb44f8fa11fc21a5350356466ff54be15d0902a9a7ae8",
+      "reviewedAt": "2026-12-15",
+      "checks": {
+        "meaning": "checked",
+        "terminology": "checked",
+        "mathematics": "checked",
+        "code": "checked",
+        "links": "checked"
+      }
+    },
+    "post/kodaira-kunihiko/index.ko.md": {
+      "sha256": "958d59b9e6b588ec59f94ce45489a933ca719a15dd3970ea8880e2be8d27159c",
+      "reviewedAt": "2026-12-15",
+      "checks": {
+        "meaning": "checked",
+        "terminology": "checked",
+        "mathematics": "checked",
+        "code": "checked",
+        "links": "checked"
+      }
+    },
+    "post/kodaira-kunihiko/index.pt.md": {
+      "sha256": "5c063c201fb2058b5ff208db1a35917b89f678041a48700cc5f6a7eb5d9715a6",
+      "reviewedAt": "2026-12-15",
+      "checks": {
+        "meaning": "checked",
+        "terminology": "checked",
+        "mathematics": "checked",
+        "code": "checked",
+        "links": "checked"
+      }
+    },
+    "post/kodaira-kunihiko/index.ru.md": {
+      "sha256": "0c7548d93b5d7e750ac735be7ee92c07c16eafa0dd02a94fb20827386e263837",
+      "reviewedAt": "2026-12-15",
+      "checks": {
+        "meaning": "checked",
+        "terminology": "checked",
+        "mathematics": "checked",
+        "code": "checked",
+        "links": "checked"
+      }
+    },
+    "post/kodaira-kunihiko/index.zh-cn.md": {
+      "sha256": "9f9c45f021490fe33149833b6aa73c6232d91e0b011c61d88b455b0a7dd65dfe",
+      "reviewedAt": "2026-12-15",
+      "checks": {
+        "meaning": "checked",
+        "terminology": "checked",
+        "mathematics": "checked",
+        "code": "checked",
+        "links": "checked"
+      }
+    },
+    "post/kodaira-kunihiko/index.zh-tw.md": {
+      "sha256": "12e63110c4f9688710cc88b1216429f36e70165ca08fcbcae1463dd723aa7502",
+      "reviewedAt": "2026-12-15",
+      "checks": {
+        "meaning": "checked",
+        "terminology": "checked",
+        "mathematics": "checked",
+        "code": "checked",
+        "links": "checked"
+      }
+    }
+  },
+  "scope": {
+    "editions": 13,
+    "translations": 12,
+    "checks": [
+      "meaning",
+      "terminology",
+      "mathematics",
+      "code",
+      "links"
+    ],
+    "mermaidDiagrams": 1,
+    "executableCode": "one Python predicate; syntax parsed, not executed",
+    "references": 6
+  },
+  "findings": [
+    "Corrected Kodaira embedding theorem: positivity of a holomorphic line bundle and projective embedding; stated compact-Kähler/integral-class equivalence.",
+    "Corrected the coefficient group and normalization for the real first Chern class: [ω_L]=c1(L)_R in H²(X,R).",
+    "Corrected Kodaira-dimension range and the general-type criterion; attributed higher-dimensional development to Shigeru Iitaka rather than Kodaira.",
+    "Replaced misleading pseudocode that claimed to calculate Kodaira dimension with a predicate over an already-known value.",
+    "Removed the unsupported attributed music quotation and unqualified string-theory influence claim; qualified the “number sense” discussion.",
+    "Added six references and aligned their URLs across all editions."
+  ],
+  "sources": [
+    "https://www.ias.edu/scholars/kunihiko-kodaira",
+    "https://www.mathunion.org/fileadmin/IMU/Prizes/Fields/1954/index.html",
+    "https://mathshistory.st-andrews.ac.uk/Biographies/Kodaira/",
+    "https://ci.nii.ac.jp/ncid/BA47847482",
+    "https://math.univ-cotedazur.fr/u/hoering/hodge3/hodge.pdf",
+    "https://www.math.kyoto-u.ac.jp/~fujino/Fujino-Reid.pdf"
+  ],
+  "build": {
+    "command": "Hugo --minify using staged contentDir and audit config override; unrelated global kinds disabled",
+    "hugoVersion": "v0.139.0 extended",
+    "exitCode": 0,
+    "generatedLocalizedArticlePages": 13,
+    "staticHtmlChecks": "All 13 localized Kodaira article HTML pages passed viewport metadata, duplicate ID, image alt, replacement-character, and corrected-code presence checks in the cumulative build.",
+    "cumulativeArticlePages": 94,
+    "notes": [
+      "Cumulative staged build generated 94 article HTML pages across seven article bundles; it was not a full production build.",
+      "Portuguese theme i18n warnings persist for toggleMenu, darkMode, tableOfContents, readingTime, lastUpdatedOn, relatedContent and footer labels.",
+      "No browser visual, assistive-technology or deployed-page review was performed."
+    ]
+  },
+  "integration": {
+    "status": "not_integrated",
+    "reason": "Staged on D:; C: had 0 bytes free at last check."
+  },
+  "publication": {
+    "status": "not_published",
+    "postPublicationChecks": "Pending integration, release and deployment."
+  },
+  "limitations": [
+    "AI review only; native-language editor sign-off remains pending.",
+    "No code execution, browser visual/accessibility review or deployed-page review was performed.",
+    "Changes are staged on D: and have not been integrated or published; sitewide translation review remains incomplete."
+  ],
+  "translationsAvailable": [
+    "content/post/kodaira-kunihiko/index.ar.md",
+    "content/post/kodaira-kunihiko/index.de.md",
+    "content/post/kodaira-kunihiko/index.en.md",
+    "content/post/kodaira-kunihiko/index.es.md",
+    "content/post/kodaira-kunihiko/index.fr.md",
+    "content/post/kodaira-kunihiko/index.hi.md",
+    "content/post/kodaira-kunihiko/index.id.md",
+    "content/post/kodaira-kunihiko/index.ko.md",
+    "content/post/kodaira-kunihiko/index.pt.md",
+    "content/post/kodaira-kunihiko/index.ru.md",
+    "content/post/kodaira-kunihiko/index.zh-cn.md",
+    "content/post/kodaira-kunihiko/index.zh-tw.md"
+  ],
+  "translationsRead": [
+    "content/post/kodaira-kunihiko/index.ar.md",
+    "content/post/kodaira-kunihiko/index.de.md",
+    "content/post/kodaira-kunihiko/index.en.md",
+    "content/post/kodaira-kunihiko/index.es.md",
+    "content/post/kodaira-kunihiko/index.fr.md",
+    "content/post/kodaira-kunihiko/index.hi.md",
+    "content/post/kodaira-kunihiko/index.id.md",
+    "content/post/kodaira-kunihiko/index.ko.md",
+    "content/post/kodaira-kunihiko/index.pt.md",
+    "content/post/kodaira-kunihiko/index.ru.md",
+    "content/post/kodaira-kunihiko/index.zh-cn.md",
+    "content/post/kodaira-kunihiko/index.zh-tw.md"
+  ],
+  "translationsReviewed": [
+    "content/post/kodaira-kunihiko/index.ar.md",
+    "content/post/kodaira-kunihiko/index.de.md",
+    "content/post/kodaira-kunihiko/index.en.md",
+    "content/post/kodaira-kunihiko/index.es.md",
+    "content/post/kodaira-kunihiko/index.fr.md",
+    "content/post/kodaira-kunihiko/index.hi.md",
+    "content/post/kodaira-kunihiko/index.id.md",
+    "content/post/kodaira-kunihiko/index.ko.md",
+    "content/post/kodaira-kunihiko/index.pt.md",
+    "content/post/kodaira-kunihiko/index.ru.md",
+    "content/post/kodaira-kunihiko/index.zh-cn.md",
+    "content/post/kodaira-kunihiko/index.zh-tw.md"
+  ],
+  "reviewedTranslationCount": 12,
+  "remaining": [],
+  "reviewEvidence": "docs/translation-review/post/kodaira-kunihiko/review.json",
+  "buildEvidence": "docs/translation-review/post/kodaira-kunihiko/render-2026-12-16.json",
+  "partialWork": {
+    "renderCheck": "Isolated article-slice Hugo build passed for all 13 available language pages. Full production build, visual or assistive-technology review, publication and live verification remain outstanding."
+  }
+}

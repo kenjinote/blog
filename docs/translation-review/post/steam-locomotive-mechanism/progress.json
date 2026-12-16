@@ -1,0 +1,181 @@
+{
+  "status": "full_scope_ai_review_integrated_unpublished",
+  "checkedAt": "2026-11-28",
+  "reviewer": "Codex (AI)",
+  "reviewLedgerUpdated": true,
+  "article": "post/steam-locomotive-mechanism",
+  "sourceLocale": "ja",
+  "source": {
+    "path": "post/steam-locomotive-mechanism/index.md",
+    "bytes": 3238,
+    "sha256": "0819a2dcd63139214221e75b7f7d4a702c793da5a25a02cd1c2e7bd822775f01",
+    "headings": 5,
+    "markdownLinks": 2,
+    "codeBlocks": 1,
+    "mathBlocks": 0
+  },
+  "locales": {
+    "ar": {
+      "path": "post/steam-locomotive-mechanism/index.ar.md",
+      "bytes": 4356,
+      "sha256": "13dc34cd8f0d3799075bd5f60cce59b5ee956c3cccac13d36928e0f8f66fa211",
+      "headings": 5,
+      "markdownLinks": 2,
+      "codeBlocks": 1,
+      "mathBlocks": 0
+    },
+    "de": {
+      "path": "post/steam-locomotive-mechanism/index.de.md",
+      "bytes": 2994,
+      "sha256": "6fd561cad8d5ed3aca86098b485958ad89f2cee87a74fcc2f75dfb5dc005f8ab",
+      "headings": 5,
+      "markdownLinks": 2,
+      "codeBlocks": 1,
+      "mathBlocks": 0
+    },
+    "en": {
+      "path": "post/steam-locomotive-mechanism/index.en.md",
+      "bytes": 2955,
+      "sha256": "542a592e0424c1aabfb3e9013034ea56dc975ee9a234fd6ef1f1e47fb370da03",
+      "headings": 5,
+      "markdownLinks": 2,
+      "codeBlocks": 1,
+      "mathBlocks": 0
+    },
+    "es": {
+      "path": "post/steam-locomotive-mechanism/index.es.md",
+      "bytes": 3070,
+      "sha256": "ec85eab70f5f23e739b121d6b87183c79dd4402761dbe292d352712da7a5240c",
+      "headings": 5,
+      "markdownLinks": 2,
+      "codeBlocks": 1,
+      "mathBlocks": 0
+    },
+    "fr": {
+      "path": "post/steam-locomotive-mechanism/index.fr.md",
+      "bytes": 3242,
+      "sha256": "81ee0987ab151fd805a1bafea024b2b8e732b9e739dfb84701ce6bfaba1f78c3",
+      "headings": 5,
+      "markdownLinks": 2,
+      "codeBlocks": 1,
+      "mathBlocks": 0
+    },
+    "hi": {
+      "path": "post/steam-locomotive-mechanism/index.hi.md",
+      "bytes": 5667,
+      "sha256": "1be27f7476a6262635d26bedf630c23b077b043db02488c1673d27fc171283cb",
+      "headings": 5,
+      "markdownLinks": 2,
+      "codeBlocks": 1,
+      "mathBlocks": 0
+    },
+    "id": {
+      "path": "post/steam-locomotive-mechanism/index.id.md",
+      "bytes": 2858,
+      "sha256": "4a083e44e3bcd32fe7c1b856e6f43ff52d496a00673bc067e130cab7e3521c97",
+      "headings": 5,
+      "markdownLinks": 2,
+      "codeBlocks": 1,
+      "mathBlocks": 0
+    },
+    "ko": {
+      "path": "post/steam-locomotive-mechanism/index.ko.md",
+      "bytes": 3140,
+      "sha256": "1168c7683fea9513661e0ad51bb2b02414a9538efd172ef134cc51c83b486c88",
+      "headings": 5,
+      "markdownLinks": 2,
+      "codeBlocks": 1,
+      "mathBlocks": 0
+    },
+    "pt": {
+      "path": "post/steam-locomotive-mechanism/index.pt.md",
+      "bytes": 2928,
+      "sha256": "d2a802860e8d485282e4da9a105bb8197f4fa21aa343a8cdccce181dc239a42b",
+      "headings": 5,
+      "markdownLinks": 2,
+      "codeBlocks": 1,
+      "mathBlocks": 0
+    },
+    "ru": {
+      "path": "post/steam-locomotive-mechanism/index.ru.md",
+      "bytes": 4544,
+      "sha256": "9c67a2770bb5b6a02e07c9a7d05d253dcd87a5be7789d314c876fcd82b571a49",
+      "headings": 5,
+      "markdownLinks": 2,
+      "codeBlocks": 1,
+      "mathBlocks": 0
+    },
+    "zh-cn": {
+      "path": "post/steam-locomotive-mechanism/index.zh-cn.md",
+      "bytes": 2496,
+      "sha256": "0c91198097f6b0a7bc64ab38c780fd790e6d25257bddf308a484a00e9ff21feb",
+      "headings": 5,
+      "markdownLinks": 2,
+      "codeBlocks": 1,
+      "mathBlocks": 0
+    },
+    "zh-tw": {
+      "path": "post/steam-locomotive-mechanism/index.zh-tw.md",
+      "bytes": 2493,
+      "sha256": "0cc6dd44f1fe067e59a4dd4096c97b2e14f760b451f40340078d8199066ce1be",
+      "headings": 5,
+      "markdownLinks": 2,
+      "codeBlocks": 1,
+      "mathBlocks": 0
+    }
+  },
+  "missingLocales": [
+    "th"
+  ],
+  "buildAndPublicationCheck": "pending",
+  "updatedAt": "2026-12-16",
+  "translationsAvailable": [
+    "content/post/steam-locomotive-mechanism/index.ar.md",
+    "content/post/steam-locomotive-mechanism/index.de.md",
+    "content/post/steam-locomotive-mechanism/index.en.md",
+    "content/post/steam-locomotive-mechanism/index.es.md",
+    "content/post/steam-locomotive-mechanism/index.fr.md",
+    "content/post/steam-locomotive-mechanism/index.hi.md",
+    "content/post/steam-locomotive-mechanism/index.id.md",
+    "content/post/steam-locomotive-mechanism/index.ko.md",
+    "content/post/steam-locomotive-mechanism/index.pt.md",
+    "content/post/steam-locomotive-mechanism/index.ru.md",
+    "content/post/steam-locomotive-mechanism/index.zh-cn.md",
+    "content/post/steam-locomotive-mechanism/index.zh-tw.md"
+  ],
+  "translationsRead": [
+    "content/post/steam-locomotive-mechanism/index.ar.md",
+    "content/post/steam-locomotive-mechanism/index.de.md",
+    "content/post/steam-locomotive-mechanism/index.en.md",
+    "content/post/steam-locomotive-mechanism/index.es.md",
+    "content/post/steam-locomotive-mechanism/index.fr.md",
+    "content/post/steam-locomotive-mechanism/index.hi.md",
+    "content/post/steam-locomotive-mechanism/index.id.md",
+    "content/post/steam-locomotive-mechanism/index.ko.md",
+    "content/post/steam-locomotive-mechanism/index.pt.md",
+    "content/post/steam-locomotive-mechanism/index.ru.md",
+    "content/post/steam-locomotive-mechanism/index.zh-cn.md",
+    "content/post/steam-locomotive-mechanism/index.zh-tw.md"
+  ],
+  "translationsReviewed": [
+    "content/post/steam-locomotive-mechanism/index.ar.md",
+    "content/post/steam-locomotive-mechanism/index.de.md",
+    "content/post/steam-locomotive-mechanism/index.en.md",
+    "content/post/steam-locomotive-mechanism/index.es.md",
+    "content/post/steam-locomotive-mechanism/index.fr.md",
+    "content/post/steam-locomotive-mechanism/index.hi.md",
+    "content/post/steam-locomotive-mechanism/index.id.md",
+    "content/post/steam-locomotive-mechanism/index.ko.md",
+    "content/post/steam-locomotive-mechanism/index.pt.md",
+    "content/post/steam-locomotive-mechanism/index.ru.md",
+    "content/post/steam-locomotive-mechanism/index.zh-cn.md",
+    "content/post/steam-locomotive-mechanism/index.zh-tw.md"
+  ],
+  "reviewedTranslationCount": 12,
+  "remaining": [],
+  "reviewEvidence": "docs/translation-review/post/steam-locomotive-mechanism/review.json",
+  "buildEvidence": "docs/translation-review/post/steam-locomotive-mechanism/render-2026-12-16.json",
+  "partialWork": {
+    "renderCheck": "Isolated article-slice Hugo build passed for all 13 available language pages. Full production build, visual or assistive-technology review, publication and live verification remain outstanding."
+  }
+}
