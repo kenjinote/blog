@@ -263,8 +263,8 @@ flowchart TD
 Curry-Howard 对应直接适用于 Coq/Rocq、Lean 4 这类依值类型系统：命题对应类型，证明对应项（term）。而 Isabelle/HOL 采用 LCF 风格的推理架构。下文的 CompCert 和 seL4 案例展示了在形式化规约范围内证明的性质。
 
 Coq/Rocq 的核心语言是 <strong>Calculus of Inductive Constructions（CIC）</strong>；Lean 4 内核检查的是加入归纳类型的 <strong>Calculus of Constructions</strong> 变体。两者都基于依赖类型论（<a href="https://rocq-prover.org/doc/V9.3.0/refman/language/cic.html">Rocq 规范</a>；<a href="https://lean-lang.org/doc/reference/latest/Elaboration-and-Compilation/#the-kernel">Lean 内核参考</a>）。
-1. <strong>CompCert（Xavier Leroy, INRIA）</strong>：在 Coq 中验证的 C 编译器。Csmith 测试（PLDI 2011）没有在 CompCert 经验证的中端发现错误代码生成问题，而在 GCC 和 LLVM 中发现了问题。这是针对受测部分的测试结果，并非不存在所有缺陷的一般保证。
-2. <strong>seL4（Gerwin Klein 等）</strong>：最初的证明表明，经验证的 C 实现符合抽象规格。当时证明覆盖约 7,500 行 C，并假设编译器、汇编、启动代码和硬件正确。后来针对特定配置和平台补充了二进制正确性与安全性证明；这些结果不能一概套用于所有 seL4 构建版本。 [CompCert 文档](https://compcert.org/doc/), [Csmith 研究（PLDI 2011）](https://www.flux.utah.edu/paper/yang-pldi11/), [seL4 2009 年论文](https://sel4.systems/Research/pdfs/sel4-formal-verification-os-kernel.pdf), [验证范围](https://sel4.org/Verification/proofs.html), [证明统计](https://trustworthy.systems/projects/OLD/l4.verified/numbers)
+1. <strong>CompCert（Xavier Leroy, INRIA）</strong>：在 Coq 中验证的 C 编译器。Csmith 测试（PLDI 2011）没有在 CompCert 经验证的中端发现错误代码生成问题，而在 GCC 和 LLVM 中发现了问题。这是针对受测部分的测试结果，并非不存在所有缺陷的一般保证。 该研究历时三年，向开发者报告了325多个此前未知的编译器错误。[Csmith研究（PLDI 2011）](https://www.flux.utah.edu/paper/yang-pldi11/)
+2. <strong>seL4（Gerwin Klein 等）</strong>：最初的证明表明，经验证的 C 实现符合抽象规格。当时证明覆盖约 7,500 行 C，并假设编译器、汇编、启动代码和硬件正确。后来针对特定配置和平台补充了二进制正确性与安全性证明；这些结果不能一概套用于所有 seL4 构建版本。 [CompCert 文档](https://compcert.org/doc/), [seL4 2009 年论文](https://sel4.systems/Research/pdfs/sel4-formal-verification-os-kernel.pdf), [验证范围](https://sel4.org/Verification/proofs.html), [证明统计](https://trustworthy.systems/projects/OLD/l4.verified/numbers)
 
 | 验证范式 | 数学基础 | 代表工具与语言 | 自动化程度 | 工业界标杆应用 | 核心优势与折中 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
