@@ -1,0 +1,493 @@
+{
+  "version": 1,
+  "article": "post/deepfake_literacy",
+  "reviews": {
+    "post/deepfake_literacy/index.en.md": {
+      "source": "post/deepfake_literacy/index.md",
+      "sourceHash": "19eb971fbab23fa30f42481881e3d95088fe56cd588c981b70745cf0bfbb0b8b",
+      "translationHash": "312188bd898cf518d067c0ed280379b1289ce57e3cd6e39432ab3fbad99d52c4",
+      "reviewedAt": "2026-12-02",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the full en article with the Japanese source, corrected overstatements and technical errors about synthetic-media detection, DCT/rPPG, diffusion models, and C2PA provenance, and checked equations, code, diagrams, references, and internal links.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the introduction, all six numbered sections, conclusion, and references with the Japanese source. Replaced categorical claims about detectability, GAN convergence, rPPG signals, adversarial attacks, and what C2PA proves with scoped statements."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked GAN and diffusion-model terminology; DCT and frequency features; rPPG, ROI, and pulse estimates; and C2PA assertions, manifests, hashes, signatures, provenance, and Content Credentials in context."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "All four display equations match the Japanese source. Added a note that the displayed DCT expression omits normalization factors; documented the L1 feature and mask dimensions accurately."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Reviewed both Python examples and all three Mermaid diagrams. Python syntax parses; executable operations match the source apart from the French-localized file-not-found message. Clarified that the DCT sample computes an L1 feature, OpenCV uses BGR ordering, and the rPPG example is not a classifier."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the four shared external references, localized internal links, and generated article links. Hugo emitted all 13 available locale pages; each page contains the four references, three Mermaid blocks, math markup, and its internal article links resolve in the generated output."
+        }
+      },
+      "limitations": [
+        "Reviewer is AI (Codex); no independent native-speaker or subject-matter human review was performed.",
+        "This review corrects identified claims and translation issues; it is not a comprehensive independent scientific audit of every statement in the Japanese source.",
+        "Live availability of external references and browser visual rendering were not checked.",
+        "Article HTML pages for all 13 available locales were generated and inspected in isolated output, but the full-site Hugo build was stopped before completion; a final full-site build remains pending.",
+        "The site has not been published from this review, so post-publication verification remains pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/deepfake_literacy/index.zh-cn.md": {
+      "source": "post/deepfake_literacy/index.md",
+      "sourceHash": "19eb971fbab23fa30f42481881e3d95088fe56cd588c981b70745cf0bfbb0b8b",
+      "translationHash": "eb3e21da2782281cdadc204bd7a2d758ea5fefb2bbc2e867190ae0ffbf363d4a",
+      "reviewedAt": "2026-12-02",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the full zh-cn article with the Japanese source, corrected overstatements and technical errors about synthetic-media detection, DCT/rPPG, diffusion models, and C2PA provenance, and checked equations, code, diagrams, references, and internal links.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the introduction, all six numbered sections, conclusion, and references with the Japanese source. Replaced categorical claims about detectability, GAN convergence, rPPG signals, adversarial attacks, and what C2PA proves with scoped statements."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked GAN and diffusion-model terminology; DCT and frequency features; rPPG, ROI, and pulse estimates; and C2PA assertions, manifests, hashes, signatures, provenance, and Content Credentials in context."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "All four display equations match the Japanese source. Added a note that the displayed DCT expression omits normalization factors; documented the L1 feature and mask dimensions accurately."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Reviewed both Python examples and all three Mermaid diagrams. Python syntax parses; executable operations match the source apart from the French-localized file-not-found message. Clarified that the DCT sample computes an L1 feature, OpenCV uses BGR ordering, and the rPPG example is not a classifier."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the four shared external references, localized internal links, and generated article links. Hugo emitted all 13 available locale pages; each page contains the four references, three Mermaid blocks, math markup, and its internal article links resolve in the generated output."
+        }
+      },
+      "limitations": [
+        "Reviewer is AI (Codex); no independent native-speaker or subject-matter human review was performed.",
+        "This review corrects identified claims and translation issues; it is not a comprehensive independent scientific audit of every statement in the Japanese source.",
+        "Live availability of external references and browser visual rendering were not checked.",
+        "Article HTML pages for all 13 available locales were generated and inspected in isolated output, but the full-site Hugo build was stopped before completion; a final full-site build remains pending.",
+        "The site has not been published from this review, so post-publication verification remains pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/deepfake_literacy/index.es.md": {
+      "source": "post/deepfake_literacy/index.md",
+      "sourceHash": "19eb971fbab23fa30f42481881e3d95088fe56cd588c981b70745cf0bfbb0b8b",
+      "translationHash": "4434bf2d5aa6004a7bc9f5984934879a2a785160fe268fe7f678b0786569149f",
+      "reviewedAt": "2026-12-02",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the full es article with the Japanese source, corrected overstatements and technical errors about synthetic-media detection, DCT/rPPG, diffusion models, and C2PA provenance, and checked equations, code, diagrams, references, and internal links.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the introduction, all six numbered sections, conclusion, and references with the Japanese source. Replaced categorical claims about detectability, GAN convergence, rPPG signals, adversarial attacks, and what C2PA proves with scoped statements."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked GAN and diffusion-model terminology; DCT and frequency features; rPPG, ROI, and pulse estimates; and C2PA assertions, manifests, hashes, signatures, provenance, and Content Credentials in context."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "All four display equations match the Japanese source. Added a note that the displayed DCT expression omits normalization factors; documented the L1 feature and mask dimensions accurately."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Reviewed both Python examples and all three Mermaid diagrams. Python syntax parses; executable operations match the source apart from the French-localized file-not-found message. Clarified that the DCT sample computes an L1 feature, OpenCV uses BGR ordering, and the rPPG example is not a classifier."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the four shared external references, localized internal links, and generated article links. Hugo emitted all 13 available locale pages; each page contains the four references, three Mermaid blocks, math markup, and its internal article links resolve in the generated output."
+        }
+      },
+      "limitations": [
+        "Reviewer is AI (Codex); no independent native-speaker or subject-matter human review was performed.",
+        "This review corrects identified claims and translation issues; it is not a comprehensive independent scientific audit of every statement in the Japanese source.",
+        "Live availability of external references and browser visual rendering were not checked.",
+        "Article HTML pages for all 13 available locales were generated and inspected in isolated output, but the full-site Hugo build was stopped before completion; a final full-site build remains pending.",
+        "The site has not been published from this review, so post-publication verification remains pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/deepfake_literacy/index.ko.md": {
+      "source": "post/deepfake_literacy/index.md",
+      "sourceHash": "19eb971fbab23fa30f42481881e3d95088fe56cd588c981b70745cf0bfbb0b8b",
+      "translationHash": "ad6a2417822a884290e80ff4a48bf47864fe9920387da21b01787a521afdc038",
+      "reviewedAt": "2026-12-02",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the full ko article with the Japanese source, corrected overstatements and technical errors about synthetic-media detection, DCT/rPPG, diffusion models, and C2PA provenance, and checked equations, code, diagrams, references, and internal links.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the introduction, all six numbered sections, conclusion, and references with the Japanese source. Replaced categorical claims about detectability, GAN convergence, rPPG signals, adversarial attacks, and what C2PA proves with scoped statements."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked GAN and diffusion-model terminology; DCT and frequency features; rPPG, ROI, and pulse estimates; and C2PA assertions, manifests, hashes, signatures, provenance, and Content Credentials in context."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "All four display equations match the Japanese source. Added a note that the displayed DCT expression omits normalization factors; documented the L1 feature and mask dimensions accurately."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Reviewed both Python examples and all three Mermaid diagrams. Python syntax parses; executable operations match the source apart from the French-localized file-not-found message. Clarified that the DCT sample computes an L1 feature, OpenCV uses BGR ordering, and the rPPG example is not a classifier."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the four shared external references, localized internal links, and generated article links. Hugo emitted all 13 available locale pages; each page contains the four references, three Mermaid blocks, math markup, and its internal article links resolve in the generated output."
+        }
+      },
+      "limitations": [
+        "Reviewer is AI (Codex); no independent native-speaker or subject-matter human review was performed.",
+        "This review corrects identified claims and translation issues; it is not a comprehensive independent scientific audit of every statement in the Japanese source.",
+        "Live availability of external references and browser visual rendering were not checked.",
+        "Article HTML pages for all 13 available locales were generated and inspected in isolated output, but the full-site Hugo build was stopped before completion; a final full-site build remains pending.",
+        "The site has not been published from this review, so post-publication verification remains pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/deepfake_literacy/index.pt.md": {
+      "source": "post/deepfake_literacy/index.md",
+      "sourceHash": "19eb971fbab23fa30f42481881e3d95088fe56cd588c981b70745cf0bfbb0b8b",
+      "translationHash": "27259aace9464e6d83efe3ab11452a610ad625cd3774146d0e42fed44bcd8b0f",
+      "reviewedAt": "2026-12-02",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the full pt article with the Japanese source, corrected overstatements and technical errors about synthetic-media detection, DCT/rPPG, diffusion models, and C2PA provenance, and checked equations, code, diagrams, references, and internal links.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the introduction, all six numbered sections, conclusion, and references with the Japanese source. Replaced categorical claims about detectability, GAN convergence, rPPG signals, adversarial attacks, and what C2PA proves with scoped statements."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked GAN and diffusion-model terminology; DCT and frequency features; rPPG, ROI, and pulse estimates; and C2PA assertions, manifests, hashes, signatures, provenance, and Content Credentials in context."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "All four display equations match the Japanese source. Added a note that the displayed DCT expression omits normalization factors; documented the L1 feature and mask dimensions accurately."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Reviewed both Python examples and all three Mermaid diagrams. Python syntax parses; executable operations match the source apart from the French-localized file-not-found message. Clarified that the DCT sample computes an L1 feature, OpenCV uses BGR ordering, and the rPPG example is not a classifier."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the four shared external references, localized internal links, and generated article links. Hugo emitted all 13 available locale pages; each page contains the four references, three Mermaid blocks, math markup, and its internal article links resolve in the generated output."
+        }
+      },
+      "limitations": [
+        "Reviewer is AI (Codex); no independent native-speaker or subject-matter human review was performed.",
+        "This review corrects identified claims and translation issues; it is not a comprehensive independent scientific audit of every statement in the Japanese source.",
+        "Live availability of external references and browser visual rendering were not checked.",
+        "Article HTML pages for all 13 available locales were generated and inspected in isolated output, but the full-site Hugo build was stopped before completion; a final full-site build remains pending.",
+        "The site has not been published from this review, so post-publication verification remains pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/deepfake_literacy/index.zh-tw.md": {
+      "source": "post/deepfake_literacy/index.md",
+      "sourceHash": "19eb971fbab23fa30f42481881e3d95088fe56cd588c981b70745cf0bfbb0b8b",
+      "translationHash": "386eb94ecb2154877430ece9ae42114fbf532bfe211837afa268fa05f9f07a4e",
+      "reviewedAt": "2026-12-02",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the full zh-tw article with the Japanese source, corrected overstatements and technical errors about synthetic-media detection, DCT/rPPG, diffusion models, and C2PA provenance, and checked equations, code, diagrams, references, and internal links.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the introduction, all six numbered sections, conclusion, and references with the Japanese source. Replaced categorical claims about detectability, GAN convergence, rPPG signals, adversarial attacks, and what C2PA proves with scoped statements."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked GAN and diffusion-model terminology; DCT and frequency features; rPPG, ROI, and pulse estimates; and C2PA assertions, manifests, hashes, signatures, provenance, and Content Credentials in context."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "All four display equations match the Japanese source. Added a note that the displayed DCT expression omits normalization factors; documented the L1 feature and mask dimensions accurately."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Reviewed both Python examples and all three Mermaid diagrams. Python syntax parses; executable operations match the source apart from the French-localized file-not-found message. Clarified that the DCT sample computes an L1 feature, OpenCV uses BGR ordering, and the rPPG example is not a classifier."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the four shared external references, localized internal links, and generated article links. Hugo emitted all 13 available locale pages; each page contains the four references, three Mermaid blocks, math markup, and its internal article links resolve in the generated output."
+        }
+      },
+      "limitations": [
+        "Reviewer is AI (Codex); no independent native-speaker or subject-matter human review was performed.",
+        "This review corrects identified claims and translation issues; it is not a comprehensive independent scientific audit of every statement in the Japanese source.",
+        "Live availability of external references and browser visual rendering were not checked.",
+        "Article HTML pages for all 13 available locales were generated and inspected in isolated output, but the full-site Hugo build was stopped before completion; a final full-site build remains pending.",
+        "The site has not been published from this review, so post-publication verification remains pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/deepfake_literacy/index.hi.md": {
+      "source": "post/deepfake_literacy/index.md",
+      "sourceHash": "19eb971fbab23fa30f42481881e3d95088fe56cd588c981b70745cf0bfbb0b8b",
+      "translationHash": "6aebae3808371e4b141aed5a520b59725e3f18823349549b8f14cafdb31e330b",
+      "reviewedAt": "2026-12-02",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the full hi article with the Japanese source, corrected overstatements and technical errors about synthetic-media detection, DCT/rPPG, diffusion models, and C2PA provenance, and checked equations, code, diagrams, references, and internal links.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the introduction, all six numbered sections, conclusion, and references with the Japanese source. Replaced categorical claims about detectability, GAN convergence, rPPG signals, adversarial attacks, and what C2PA proves with scoped statements."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked GAN and diffusion-model terminology; DCT and frequency features; rPPG, ROI, and pulse estimates; and C2PA assertions, manifests, hashes, signatures, provenance, and Content Credentials in context."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "All four display equations match the Japanese source. Added a note that the displayed DCT expression omits normalization factors; documented the L1 feature and mask dimensions accurately."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Reviewed both Python examples and all three Mermaid diagrams. Python syntax parses; executable operations match the source apart from the French-localized file-not-found message. Clarified that the DCT sample computes an L1 feature, OpenCV uses BGR ordering, and the rPPG example is not a classifier."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the four shared external references, localized internal links, and generated article links. Hugo emitted all 13 available locale pages; each page contains the four references, three Mermaid blocks, math markup, and its internal article links resolve in the generated output."
+        }
+      },
+      "limitations": [
+        "Reviewer is AI (Codex); no independent native-speaker or subject-matter human review was performed.",
+        "This review corrects identified claims and translation issues; it is not a comprehensive independent scientific audit of every statement in the Japanese source.",
+        "Live availability of external references and browser visual rendering were not checked.",
+        "Article HTML pages for all 13 available locales were generated and inspected in isolated output, but the full-site Hugo build was stopped before completion; a final full-site build remains pending.",
+        "The site has not been published from this review, so post-publication verification remains pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/deepfake_literacy/index.fr.md": {
+      "source": "post/deepfake_literacy/index.md",
+      "sourceHash": "19eb971fbab23fa30f42481881e3d95088fe56cd588c981b70745cf0bfbb0b8b",
+      "translationHash": "552cb6a2bb612e4f99b7d46ea7802056f23f667857b6adb73a9de6151dadc59e",
+      "reviewedAt": "2026-12-02",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the full fr article with the Japanese source, corrected overstatements and technical errors about synthetic-media detection, DCT/rPPG, diffusion models, and C2PA provenance, and checked equations, code, diagrams, references, and internal links.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the introduction, all six numbered sections, conclusion, and references with the Japanese source. Replaced categorical claims about detectability, GAN convergence, rPPG signals, adversarial attacks, and what C2PA proves with scoped statements."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked GAN and diffusion-model terminology; DCT and frequency features; rPPG, ROI, and pulse estimates; and C2PA assertions, manifests, hashes, signatures, provenance, and Content Credentials in context."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "All four display equations match the Japanese source. Added a note that the displayed DCT expression omits normalization factors; documented the L1 feature and mask dimensions accurately."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Reviewed both Python examples and all three Mermaid diagrams. Python syntax parses; executable operations match the source apart from the French-localized file-not-found message. Clarified that the DCT sample computes an L1 feature, OpenCV uses BGR ordering, and the rPPG example is not a classifier."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the four shared external references, localized internal links, and generated article links. Hugo emitted all 13 available locale pages; each page contains the four references, three Mermaid blocks, math markup, and its internal article links resolve in the generated output."
+        }
+      },
+      "limitations": [
+        "Reviewer is AI (Codex); no independent native-speaker or subject-matter human review was performed.",
+        "This review corrects identified claims and translation issues; it is not a comprehensive independent scientific audit of every statement in the Japanese source.",
+        "Live availability of external references and browser visual rendering were not checked.",
+        "Article HTML pages for all 13 available locales were generated and inspected in isolated output, but the full-site Hugo build was stopped before completion; a final full-site build remains pending.",
+        "The site has not been published from this review, so post-publication verification remains pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/deepfake_literacy/index.de.md": {
+      "source": "post/deepfake_literacy/index.md",
+      "sourceHash": "19eb971fbab23fa30f42481881e3d95088fe56cd588c981b70745cf0bfbb0b8b",
+      "translationHash": "be48fcafd131b4ec513db59a7764ece8ba9b46b56c3a54dcb3ba3f426a4c9a97",
+      "reviewedAt": "2026-12-02",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the full de article with the Japanese source, corrected overstatements and technical errors about synthetic-media detection, DCT/rPPG, diffusion models, and C2PA provenance, and checked equations, code, diagrams, references, and internal links.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the introduction, all six numbered sections, conclusion, and references with the Japanese source. Replaced categorical claims about detectability, GAN convergence, rPPG signals, adversarial attacks, and what C2PA proves with scoped statements."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked GAN and diffusion-model terminology; DCT and frequency features; rPPG, ROI, and pulse estimates; and C2PA assertions, manifests, hashes, signatures, provenance, and Content Credentials in context."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "All four display equations match the Japanese source. Added a note that the displayed DCT expression omits normalization factors; documented the L1 feature and mask dimensions accurately."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Reviewed both Python examples and all three Mermaid diagrams. Python syntax parses; executable operations match the source apart from the French-localized file-not-found message. Clarified that the DCT sample computes an L1 feature, OpenCV uses BGR ordering, and the rPPG example is not a classifier."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the four shared external references, localized internal links, and generated article links. Hugo emitted all 13 available locale pages; each page contains the four references, three Mermaid blocks, math markup, and its internal article links resolve in the generated output."
+        }
+      },
+      "limitations": [
+        "Reviewer is AI (Codex); no independent native-speaker or subject-matter human review was performed.",
+        "This review corrects identified claims and translation issues; it is not a comprehensive independent scientific audit of every statement in the Japanese source.",
+        "Live availability of external references and browser visual rendering were not checked.",
+        "Article HTML pages for all 13 available locales were generated and inspected in isolated output, but the full-site Hugo build was stopped before completion; a final full-site build remains pending.",
+        "The site has not been published from this review, so post-publication verification remains pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/deepfake_literacy/index.ar.md": {
+      "source": "post/deepfake_literacy/index.md",
+      "sourceHash": "19eb971fbab23fa30f42481881e3d95088fe56cd588c981b70745cf0bfbb0b8b",
+      "translationHash": "edd4c47b2f1930ac08f6a1c01a23e3eebf1ab3aa0acff5f5c06b8e9c8c9f24a1",
+      "reviewedAt": "2026-12-02",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the full ar article with the Japanese source, corrected overstatements and technical errors about synthetic-media detection, DCT/rPPG, diffusion models, and C2PA provenance, and checked equations, code, diagrams, references, and internal links.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the introduction, all six numbered sections, conclusion, and references with the Japanese source. Replaced categorical claims about detectability, GAN convergence, rPPG signals, adversarial attacks, and what C2PA proves with scoped statements."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked GAN and diffusion-model terminology; DCT and frequency features; rPPG, ROI, and pulse estimates; and C2PA assertions, manifests, hashes, signatures, provenance, and Content Credentials in context."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "All four display equations match the Japanese source. Added a note that the displayed DCT expression omits normalization factors; documented the L1 feature and mask dimensions accurately."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Reviewed both Python examples and all three Mermaid diagrams. Python syntax parses; executable operations match the source apart from the French-localized file-not-found message. Clarified that the DCT sample computes an L1 feature, OpenCV uses BGR ordering, and the rPPG example is not a classifier."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the four shared external references, localized internal links, and generated article links. Hugo emitted all 13 available locale pages; each page contains the four references, three Mermaid blocks, math markup, and its internal article links resolve in the generated output."
+        }
+      },
+      "limitations": [
+        "Reviewer is AI (Codex); no independent native-speaker or subject-matter human review was performed.",
+        "This review corrects identified claims and translation issues; it is not a comprehensive independent scientific audit of every statement in the Japanese source.",
+        "Live availability of external references and browser visual rendering were not checked.",
+        "Article HTML pages for all 13 available locales were generated and inspected in isolated output, but the full-site Hugo build was stopped before completion; a final full-site build remains pending.",
+        "The site has not been published from this review, so post-publication verification remains pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/deepfake_literacy/index.ru.md": {
+      "source": "post/deepfake_literacy/index.md",
+      "sourceHash": "19eb971fbab23fa30f42481881e3d95088fe56cd588c981b70745cf0bfbb0b8b",
+      "translationHash": "ba14a51b4780ca0fcadec71ec7e023167b8b60e9601b03a0910ef51c9fd3c966",
+      "reviewedAt": "2026-12-02",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the full ru article with the Japanese source, corrected overstatements and technical errors about synthetic-media detection, DCT/rPPG, diffusion models, and C2PA provenance, and checked equations, code, diagrams, references, and internal links.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the introduction, all six numbered sections, conclusion, and references with the Japanese source. Replaced categorical claims about detectability, GAN convergence, rPPG signals, adversarial attacks, and what C2PA proves with scoped statements."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked GAN and diffusion-model terminology; DCT and frequency features; rPPG, ROI, and pulse estimates; and C2PA assertions, manifests, hashes, signatures, provenance, and Content Credentials in context."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "All four display equations match the Japanese source. Added a note that the displayed DCT expression omits normalization factors; documented the L1 feature and mask dimensions accurately."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Reviewed both Python examples and all three Mermaid diagrams. Python syntax parses; executable operations match the source apart from the French-localized file-not-found message. Clarified that the DCT sample computes an L1 feature, OpenCV uses BGR ordering, and the rPPG example is not a classifier."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the four shared external references, localized internal links, and generated article links. Hugo emitted all 13 available locale pages; each page contains the four references, three Mermaid blocks, math markup, and its internal article links resolve in the generated output."
+        }
+      },
+      "limitations": [
+        "Reviewer is AI (Codex); no independent native-speaker or subject-matter human review was performed.",
+        "This review corrects identified claims and translation issues; it is not a comprehensive independent scientific audit of every statement in the Japanese source.",
+        "Live availability of external references and browser visual rendering were not checked.",
+        "Article HTML pages for all 13 available locales were generated and inspected in isolated output, but the full-site Hugo build was stopped before completion; a final full-site build remains pending.",
+        "The site has not been published from this review, so post-publication verification remains pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/deepfake_literacy/index.id.md": {
+      "source": "post/deepfake_literacy/index.md",
+      "sourceHash": "19eb971fbab23fa30f42481881e3d95088fe56cd588c981b70745cf0bfbb0b8b",
+      "translationHash": "72d2550ef9a64aa601ac7161a1c340a0956fc403230748dbbd473d50002f7507",
+      "reviewedAt": "2026-12-02",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the full id article with the Japanese source, corrected overstatements and technical errors about synthetic-media detection, DCT/rPPG, diffusion models, and C2PA provenance, and checked equations, code, diagrams, references, and internal links.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the introduction, all six numbered sections, conclusion, and references with the Japanese source. Replaced categorical claims about detectability, GAN convergence, rPPG signals, adversarial attacks, and what C2PA proves with scoped statements."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked GAN and diffusion-model terminology; DCT and frequency features; rPPG, ROI, and pulse estimates; and C2PA assertions, manifests, hashes, signatures, provenance, and Content Credentials in context."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "All four display equations match the Japanese source. Added a note that the displayed DCT expression omits normalization factors; documented the L1 feature and mask dimensions accurately."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Reviewed both Python examples and all three Mermaid diagrams. Python syntax parses; executable operations match the source apart from the French-localized file-not-found message. Clarified that the DCT sample computes an L1 feature, OpenCV uses BGR ordering, and the rPPG example is not a classifier."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the four shared external references, localized internal links, and generated article links. Hugo emitted all 13 available locale pages; each page contains the four references, three Mermaid blocks, math markup, and its internal article links resolve in the generated output."
+        }
+      },
+      "limitations": [
+        "Reviewer is AI (Codex); no independent native-speaker or subject-matter human review was performed.",
+        "This review corrects identified claims and translation issues; it is not a comprehensive independent scientific audit of every statement in the Japanese source.",
+        "Live availability of external references and browser visual rendering were not checked.",
+        "Article HTML pages for all 13 available locales were generated and inspected in isolated output, but the full-site Hugo build was stopped before completion; a final full-site build remains pending.",
+        "The site has not been published from this review, so post-publication verification remains pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    }
+  },
+  "build": {
+    "date": "2026-12-16",
+    "reviewer": "Codex (AI)",
+    "reviewKind": "ai",
+    "command": "hugo --contentDir <temporary content directory containing these five reviewed article bundles> --destination <temporary output> --minify --disableKinds home,section,taxonomy,term,RSS,sitemap,robotsTXT",
+    "hugoVersion": "0.139.0 extended windows/amd64",
+    "result": "success",
+    "generatedLocalizedArticlePages": 13,
+    "staticHtmlChecks": "All localized routes passed language and canonical checks, unique hreflang links with local targets, image alt attributes, duplicate-ID checks, and replacement-character checks.",
+    "evidence": "docs/translation-review/post/deepfake_literacy/render-2026-12-16.json",
+    "limitations": [
+      "Build contained five isolated article bundles; not a full production-site build.",
+      "No browser, assistive-technology, deployed-page, or post-publication review was performed."
+    ]
+  },
+  "source": {
+    "file": "post/deepfake_literacy/index.md",
+    "sha256": "19eb971fbab23fa30f42481881e3d95088fe56cd588c981b70745cf0bfbb0b8b"
+  }
+}

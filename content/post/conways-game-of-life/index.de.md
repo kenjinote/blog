@@ -1,6 +1,5 @@
 ---
 title: "Conways Spiel des Lebens: Ein zellulärer Automat, bei dem aus einfachen Regeln lebensähnliche Komplexität entsteht"
-date: "2026-09-24T19:44:38+09:00"
 description: "„Conways Spiel des Lebens“ ist ein unglaublicher zellulärer Automat, der aus nur vier einfachen Regeln lebensähnliche komplexe Verhaltensweisen hervorbringt. Dieser Artikel untersucht tiefgehend seinen mathematischen Hintergrund, detaillierte Regeln, berühmte Muster und Implementierungsbeispiele."
 slug: "conways-game-of-life"
 date: 2026-09-15T10:00:00+09:00
@@ -14,16 +13,16 @@ tags:
   - "Python"
 ---
 
-## 1. Was ist [Conways Spiel des Lebens](https://kenji.blog/de/p/conways-game-of-life/)?
+## 1. Was ist Conways Spiel des Lebens?
 
-**[Conways Spiel des Lebens](https://kenji.blog/de/p/conways-game-of-life/)** ([Conway's Game of Life](https://kenji.blog/de/p/conways-game-of-life/)) ist eine Art **zellulärer Automat**, der 1970 vom britischen Mathematiker John Horton Conway entwickelt wurde. Obwohl es als Spiel bezeichnet wird, ist es ein „Null-Spieler-Spiel“, was bedeutet, dass seine Entwicklung durch seinen Anfangszustand bestimmt wird und keine weiteren Eingaben erforderlich sind.
+Conways Spiel des Lebens ist ein zellulärer Automat, den der britische Mathematiker John Horton Conway entwickelte. Martin Gardner stellte ihn in der Oktober-Ausgabe 1970 von *Scientific American* einem breiten Publikum vor. Nach Festlegung des Anfangszustands schreiten die Generationen ohne Spielereingaben nach den Regeln fort.
 
 Der größte Reiz dieses Systems liegt in der Tatsache, dass **aus extrem einfachen deterministischen Regeln unvorhersehbare und komplexe lebensähnliche Verhaltensweisen (Emergenz) generiert werden**.
 
 ## 2. Regeln des Spiels des Lebens
 
-Das Spiel des Lebens entfaltet sich auf einem unendlichen zweidimensionalen Gitter. Jedes Gitter wird als „Zelle“ bezeichnet, die sich in einem von zwei Zuständen befinden kann: „Lebend“ (Alive) oder „Tot“ (Dead).
-Der [Zustand](https://kenji.blog/de/p/state-management-history-redux-context-recoil-zustand/) jeder Zelle in der nächsten Generation (Schritt) wird basierend auf den Zuständen ihrer 8 umliegenden Zellen (Moore-Nachbarschaft) bestimmt.
+Das Spiel des Lebens läuft auf einem unbegrenzten zweidimensionalen Gitter ab. Jede Position im Gitter ist eine Zelle mit einem von zwei Zuständen: lebend oder tot.
+Der Zustand jeder Zelle in der nächsten Generation hängt von den Zuständen ihrer acht Nachbarzellen ab (Moore-Nachbarschaft).
 
 Es gibt nur vier Regeln:
 
@@ -37,6 +36,8 @@ Es gibt nur vier Regeln:
    Jede lebende Zelle mit mehr als drei lebenden Nachbarn stirbt in der nächsten Generation, wie durch Überbevölkerung.
 
 Wenn wir dies mathematisch ausdrücken, sei der Zustand einer Zelle $(x, y)$ zum Zeitpunkt $t$ $S_{t}(x, y) \in \{0, 1\}$, und die Anzahl der lebenden Nachbarn $N$.
+
+Alle Zellen werden gleichzeitig aktualisiert und verwenden ausschließlich den Zustand der vorherigen Generation.
 
 $$
 N = \sum_{i=-1}^{1} \sum_{j=-1}^{1} S_{t}(x+i, y+j) - S_{t}(x, y)
@@ -68,7 +69,7 @@ flowchart TD
 Trotz der einfachen Regeln gibt es im Spiel des Lebens eine Vielzahl von Mustern. Sie werden hauptsächlich in die folgenden Kategorien eingeteilt.
 
 ### 3.1 Statische Objekte (Still Lifes)
-Muster, deren [Zustand](https://kenji.blog/de/p/state-management-history-redux-context-recoil-zustand/) sich im Laufe der Generationen überhaupt nicht ändert.
+Muster, deren Zustand sich im Laufe der Generationen überhaupt nicht ändert.
 - **Block**: 2x2 lebende Zellen.
 - **Bienenstock** (Beehive): Ein Sechseck aus 6 Zellen.
 
@@ -83,13 +84,15 @@ Muster, die sich durch den Raum bewegen, während sie ihre Form beibehalten.
 
 ## 4. Bedeutung in der Informatik: Turing-Vollständigkeit
 
-Eine der überraschenden Eigenschaften des Spiels des Lebens ist, dass es **Turing-vollständig** ist. Mit anderen Worten, bei einem ausreichend großen Gitter und einem geeigneten Anfangszustand kann jeder Algorithmus, der von einem modernen Computer berechnet werden kann, in diesem Spiel des Lebens simuliert werden.
+Das Standardmodell des Spiels des Lebens auf einem unbegrenzten Gitter ist Turing-vollständig: Geeignete Muster können universelle Berechnungen simulieren. Ein festes endliches Spielfeld hat nur endlich viele Zustände und ist für sich genommen nicht universell.
 
 Es wurde mathematisch bewiesen, dass logische Operationen durchgeführt werden können, indem Gleiter als Signale verwendet und statische Objekte als logische Schaltungen (AND-Gatter, OR-Gatter, NOT-Gatter usw.) platziert werden.
 
 ## 5. Implementierungsbeispiel in Python
 
 Das Spiel des Lebens ist auch als Programmierübung sehr beliebt. Hier ist ein einfaches Implementierungsbeispiel mit Python und NumPy.
+
+Die Theorie oben setzt ein unbegrenztes Gitter voraus. Das folgende Beispiel verwendet ein endliches Spielfeld von 50 × 50 Zellen mit toroidalen Randbedingungen: oben und unten sowie links und rechts sind jeweils verbunden. Zellen über den Rand hinweg gelten daher als Nachbarn; die Simulation unterscheidet sich vom unbegrenzten Modell.
 
 ```python
 import numpy as np
@@ -132,6 +135,13 @@ ani = animation.FuncAnimation(fig, update, fargs=(img, grid, N),
 plt.show()
 ```
 
+## Referenzen
+
+- [Martin Gardners Einführung von 1970 in Scientific American](https://www.ibiblio.org/lifepatterns/october1970.html)
+- [Formal verifizierte Logikschaltungen im Spiel des Lebens](https://arxiv.org/abs/2504.00263)
+- [NumPy-Referenz zu `random.choice`](https://numpy.org/doc/stable/reference/random/generated/numpy.random.choice.html)
+- [Matplotlib-Referenz zu `FuncAnimation`](https://matplotlib.org/stable/api/_as_gen/matplotlib.animation.FuncAnimation.html)
+
 ## 6. Fazit
 
-[Conways Spiel des Lebens](https://kenji.blog/de/p/conways-game-of-life/) ist eines der schönsten und intuitivsten Beispiele für **Emergenz**, bei dem Komplexität aus einfachen Regeln entsteht. Angesiedelt an den Grenzen von Mathematik, Informatik, Physik und Biologie, bietet dieses Modell weiterhin eine kraftvolle Metapher für unser Verständnis der Konzepte von "Leben" und "Berechnung".
+Conways Spiel des Lebens ist eines der schönsten und intuitivsten Beispiele für **Emergenz**, bei dem Komplexität aus einfachen Regeln entsteht. Angesiedelt an den Grenzen von Mathematik, Informatik, Physik und Biologie, bietet dieses Modell weiterhin eine kraftvolle Metapher für unser Verständnis der Konzepte von "Leben" und "Berechnung".

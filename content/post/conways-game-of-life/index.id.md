@@ -1,6 +1,5 @@
 ---
 title: "Game of Life Conway: Cellular Automaton Tempat Kompleksitas Seperti Kehidupan Muncul dari Aturan Sederhana"
-date: "2026-09-24T19:44:38+09:00"
 description: "\"Game of Life Conway\" adalah cellular automaton luar biasa yang menghasilkan perilaku kompleks seperti kehidupan hanya dari empat aturan sederhana. Artikel ini mengeksplorasi secara mendalam latar belakang matematika, aturan terperinci, pola terkenal, dan contoh implementasinya."
 slug: "conways-game-of-life"
 date: 2026-09-15T10:00:00+09:00
@@ -14,16 +13,16 @@ tags:
   - "Python"
 ---
 
-## 1. Apa itu [Game of Life Conway](https://kenji.blog/id/p/conways-game-of-life/)?
+## 1. Apa itu Game of Life Conway?
 
-**[Game of Life Conway](https://kenji.blog/id/p/conways-game-of-life/)** adalah jenis **cellular automaton** yang dirancang oleh ahli matematika Inggris John Horton Conway pada tahun 1970. Meskipun disebut permainan, ini adalah "permainan nol pemain," yang berarti evolusinya ditentukan oleh keadaan awalnya, tidak memerlukan input lebih lanjut.
+Game of Life Conway adalah automata seluler yang dirancang oleh matematikawan Inggris John Horton Conway. Martin Gardner memperkenalkannya kepada khalayak luas melalui *Scientific American* edisi Oktober 1970. Setelah keadaan awal ditetapkan, generasi berjalan mengikuti aturan tanpa masukan pemain.
 
 Daya tarik terbesar dari sistem ini terletak pada fakta bahwa **perilaku tidak terduga dan kompleks seperti kehidupan (kemunculan) dihasilkan dari aturan deterministik yang sangat sederhana**.
 
 ## 2. Aturan Game of Life
 
-Game of Life terbentang pada kotak dua dimensi yang tak terbatas. Setiap kotak disebut "sel," yang bisa berada di salah satu dari dua keadaan: "Hidup" (Alive) atau "Mati" (Dead).
-Keadaan setiap sel di generasi (langkah) berikutnya ditentukan berdasarkan keadaan 8 sel di sekitarnya (Moore neighborhood).
+Game of Life berlangsung pada kisi dua dimensi yang tak terbatas. Setiap posisi pada kisi merupakan sel, yang berada dalam keadaan hidup atau mati.
+Keadaan setiap sel pada generasi berikutnya ditentukan oleh keadaan delapan sel tetangganya (lingkungan Moore).
 
 Hanya ada empat aturan:
 
@@ -37,6 +36,8 @@ Hanya ada empat aturan:
    Setiap sel hidup dengan lebih dari tiga tetangga hidup mati di generasi berikutnya, seolah-olah karena kelebihan populasi.
 
 Mengekspresikan ini secara matematis, biarkan keadaan sel $(x, y)$ pada waktu $t$ menjadi $S_{t}(x, y) \in \{0, 1\}$, dan jumlah tetangga yang hidup menjadi $N$.
+
+Semua sel diperbarui secara bersamaan dan hanya menggunakan keadaan generasi sebelumnya.
 
 $$
 N = \sum_{i=-1}^{1} \sum_{j=-1}^{1} S_{t}(x+i, y+j) - S_{t}(x, y)
@@ -83,13 +84,15 @@ Pola yang bergerak melintasi ruang angkasa sambil mempertahankan bentuknya.
 
 ## 4. Signifikansi dalam Ilmu Komputer: Kelengkapan Turing
 
-Salah satu sifat mengejutkan dari Game of Life adalah bahwa ia **lengkap secara Turing** (Turing complete). Dengan kata lain, mengingat kisi yang cukup besar dan keadaan awal yang sesuai, algoritma apa pun yang dapat dihitung oleh komputer modern dapat disimulasikan pada Game of Life ini.
+Model standar Game of Life pada kisi tak terbatas bersifat Turing-complete: pola yang sesuai dapat menyimulasikan komputasi universal. Papan berukuran tetap yang terbatas hanya memiliki sejumlah keadaan terbatas dan tidak universal dengan sendirinya.
 
 Telah dibuktikan secara matematis bahwa operasi logis dapat dilakukan dengan menggunakan glider sebagai sinyal dan menempatkan kehidupan diam sebagai sirkuit logika (gerbang AND, gerbang OR, gerbang NOT, dll.).
 
 ## 5. Contoh Implementasi di Python
 
 Game of Life juga sangat populer sebagai latihan pemrograman. Berikut adalah contoh implementasi sederhana menggunakan Python dan NumPy.
+
+Teori di atas mengasumsikan kisi tak terbatas. Contoh berikut memakai papan terbatas 50 × 50 dengan kondisi batas toroidal: tepi atas terhubung ke bawah, dan tepi kiri terhubung ke kanan. Sel di seberang tepi dianggap bertetangga sehingga simulasinya berbeda dari model tak terbatas.
 
 ```python
 import numpy as np
@@ -132,6 +135,13 @@ ani = animation.FuncAnimation(fig, update, fargs=(img, grid, N),
 plt.show()
 ```
 
+## Referensi
+
+- [Pengenalan Martin Gardner di Scientific American (1970)](https://www.ibiblio.org/lifepatterns/october1970.html)
+- [Rangkaian logika terverifikasi formal dalam Game of Life](https://arxiv.org/abs/2504.00263)
+- [Dokumentasi NumPy `random.choice`](https://numpy.org/doc/stable/reference/random/generated/numpy.random.choice.html)
+- [Dokumentasi Matplotlib `FuncAnimation`](https://matplotlib.org/stable/api/_as_gen/matplotlib.animation.FuncAnimation.html)
+
 ## 6. Kesimpulan
 
-[Game of Life Conway](https://kenji.blog/id/p/conways-game-of-life/) adalah salah satu contoh **kemunculan** (emergence) yang paling indah dan intuitif, tempat kompleksitas dihasilkan dari aturan sederhana. Berada di perbatasan matematika, ilmu komputer, fisika, dan biologi, model ini terus memberikan metafora yang kuat untuk pemahaman kita tentang konsep "kehidupan" dan "komputasi".
+Game of Life Conway adalah salah satu contoh **kemunculan** (emergence) yang paling indah dan intuitif, tempat kompleksitas dihasilkan dari aturan sederhana. Berada di perbatasan matematika, ilmu komputer, fisika, dan biologi, model ini terus memberikan metafora yang kuat untuk pemahaman kita tentang konsep "kehidupan" dan "komputasi".

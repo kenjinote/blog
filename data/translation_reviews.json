@@ -24745,6 +24745,606 @@
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/dependency-injection-inversion-of-control/review.json",
       "evidenceHash": "1ccf24ea49931f898a476bcc66d70b9b321e22b2e0ab2479108cce8f32d2b60a"
+    },
+    "post/container-orchestration-kubernetes-k8s/index.ar.md": {
+      "source": "post/container-orchestration-kubernetes-k8s/index.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "d8f5aee919c0db24f9f60beb289c54293166023da7609ea160ec66bef4178fdf",
+      "translationHash": "69d5aaf405cbe8d12627d31dcd94b7a20adc9ff621c23f50a144b73dda5931fa",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/container-orchestration-kubernetes-k8s/review.json",
+      "evidenceHash": "025e2af78e0bfb27bc1080192154f8772734f2a043aa5437472e334f1241b74b"
+    },
+    "post/container-orchestration-kubernetes-k8s/index.de.md": {
+      "source": "post/container-orchestration-kubernetes-k8s/index.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "d8f5aee919c0db24f9f60beb289c54293166023da7609ea160ec66bef4178fdf",
+      "translationHash": "e1dbf67512b022ca531377d72c7f5e311c1bdf507beefd8767ae3dc9131e6762",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/container-orchestration-kubernetes-k8s/review.json",
+      "evidenceHash": "025e2af78e0bfb27bc1080192154f8772734f2a043aa5437472e334f1241b74b"
+    },
+    "post/container-orchestration-kubernetes-k8s/index.en.md": {
+      "source": "post/container-orchestration-kubernetes-k8s/index.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "d8f5aee919c0db24f9f60beb289c54293166023da7609ea160ec66bef4178fdf",
+      "translationHash": "3f99229811fc5354b0969c1efcdd1d2c79ababd0d673b727109197643826cd45",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/container-orchestration-kubernetes-k8s/review.json",
+      "evidenceHash": "025e2af78e0bfb27bc1080192154f8772734f2a043aa5437472e334f1241b74b"
+    },
+    "post/container-orchestration-kubernetes-k8s/index.es.md": {
+      "source": "post/container-orchestration-kubernetes-k8s/index.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "d8f5aee919c0db24f9f60beb289c54293166023da7609ea160ec66bef4178fdf",
+      "translationHash": "4c65a427cb5295e9458057a842067b41b56616e8e165e165a2cb447ba964342a",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/container-orchestration-kubernetes-k8s/review.json",
+      "evidenceHash": "025e2af78e0bfb27bc1080192154f8772734f2a043aa5437472e334f1241b74b"
+    },
+    "post/container-orchestration-kubernetes-k8s/index.fr.md": {
+      "source": "post/container-orchestration-kubernetes-k8s/index.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "d8f5aee919c0db24f9f60beb289c54293166023da7609ea160ec66bef4178fdf",
+      "translationHash": "5e0c2c3a0a5dc83c601e987ed458c78f91f661006d4ed9ab36b769b0f4b6d1be",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/container-orchestration-kubernetes-k8s/review.json",
+      "evidenceHash": "025e2af78e0bfb27bc1080192154f8772734f2a043aa5437472e334f1241b74b"
+    },
+    "post/container-orchestration-kubernetes-k8s/index.hi.md": {
+      "source": "post/container-orchestration-kubernetes-k8s/index.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "d8f5aee919c0db24f9f60beb289c54293166023da7609ea160ec66bef4178fdf",
+      "translationHash": "c24c86382136af562d53fee2f66f81f8efc0de562ecd737e3369c552cdb5b0f5",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/container-orchestration-kubernetes-k8s/review.json",
+      "evidenceHash": "025e2af78e0bfb27bc1080192154f8772734f2a043aa5437472e334f1241b74b"
+    },
+    "post/container-orchestration-kubernetes-k8s/index.id.md": {
+      "source": "post/container-orchestration-kubernetes-k8s/index.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "d8f5aee919c0db24f9f60beb289c54293166023da7609ea160ec66bef4178fdf",
+      "translationHash": "63e16944a003387cc6944bc4bd97343df1c670f96ae9856a14f61f9ebb9bc939",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/container-orchestration-kubernetes-k8s/review.json",
+      "evidenceHash": "025e2af78e0bfb27bc1080192154f8772734f2a043aa5437472e334f1241b74b"
+    },
+    "post/container-orchestration-kubernetes-k8s/index.ko.md": {
+      "source": "post/container-orchestration-kubernetes-k8s/index.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "d8f5aee919c0db24f9f60beb289c54293166023da7609ea160ec66bef4178fdf",
+      "translationHash": "0d1f2cf93549c7efab21b5b694abb7c4cb3737e1fa4bbc38ef00b451a7da0f41",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/container-orchestration-kubernetes-k8s/review.json",
+      "evidenceHash": "025e2af78e0bfb27bc1080192154f8772734f2a043aa5437472e334f1241b74b"
+    },
+    "post/container-orchestration-kubernetes-k8s/index.pt.md": {
+      "source": "post/container-orchestration-kubernetes-k8s/index.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "d8f5aee919c0db24f9f60beb289c54293166023da7609ea160ec66bef4178fdf",
+      "translationHash": "52f39bcc5aa26115842d3973d847754c272ac2ccb53851c549265be3e1110a8d",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/container-orchestration-kubernetes-k8s/review.json",
+      "evidenceHash": "025e2af78e0bfb27bc1080192154f8772734f2a043aa5437472e334f1241b74b"
+    },
+    "post/container-orchestration-kubernetes-k8s/index.ru.md": {
+      "source": "post/container-orchestration-kubernetes-k8s/index.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "d8f5aee919c0db24f9f60beb289c54293166023da7609ea160ec66bef4178fdf",
+      "translationHash": "7123c6d380511512a83e948669669c5951abf28f64b00d8b7f1d7876bd5ed728",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/container-orchestration-kubernetes-k8s/review.json",
+      "evidenceHash": "025e2af78e0bfb27bc1080192154f8772734f2a043aa5437472e334f1241b74b"
+    },
+    "post/container-orchestration-kubernetes-k8s/index.zh-cn.md": {
+      "source": "post/container-orchestration-kubernetes-k8s/index.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "d8f5aee919c0db24f9f60beb289c54293166023da7609ea160ec66bef4178fdf",
+      "translationHash": "56b314c104989be81962f9d0a36d7228c5b5200cd10c0b551f919e1ce7b8001f",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/container-orchestration-kubernetes-k8s/review.json",
+      "evidenceHash": "025e2af78e0bfb27bc1080192154f8772734f2a043aa5437472e334f1241b74b"
+    },
+    "post/container-orchestration-kubernetes-k8s/index.zh-tw.md": {
+      "source": "post/container-orchestration-kubernetes-k8s/index.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "d8f5aee919c0db24f9f60beb289c54293166023da7609ea160ec66bef4178fdf",
+      "translationHash": "2f7947635eb1456f7ae234537554125883669605386c5ccd4dc67351167b97b1",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/container-orchestration-kubernetes-k8s/review.json",
+      "evidenceHash": "025e2af78e0bfb27bc1080192154f8772734f2a043aa5437472e334f1241b74b"
+    },
+    "post/conways-game-of-life/index.ar.md": {
+      "source": "post/conways-game-of-life/index.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "9a3acedf3bd752f5053e5465f0e9d571456f137d012d8f672b88d19b3ffeccb1",
+      "translationHash": "ac22f58060705c43cb06cb0e8f66e155a192a10f592c112dfb1788b879bfdc3d",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/conways-game-of-life/review.json",
+      "evidenceHash": "916dadc11b0e7ea210b81112dc149f589be75a880a21948038f303c9f1e2e2a3"
+    },
+    "post/conways-game-of-life/index.de.md": {
+      "source": "post/conways-game-of-life/index.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "9a3acedf3bd752f5053e5465f0e9d571456f137d012d8f672b88d19b3ffeccb1",
+      "translationHash": "0b698ac15669593a12f312e9cfd661343352ac72fa310fe77bbd434991a707aa",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/conways-game-of-life/review.json",
+      "evidenceHash": "916dadc11b0e7ea210b81112dc149f589be75a880a21948038f303c9f1e2e2a3"
+    },
+    "post/conways-game-of-life/index.en.md": {
+      "source": "post/conways-game-of-life/index.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "9a3acedf3bd752f5053e5465f0e9d571456f137d012d8f672b88d19b3ffeccb1",
+      "translationHash": "18c47653b9a602a5580a27a9e28e94df5cab3ef9b3229ff3ddefd8a8da012c84",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/conways-game-of-life/review.json",
+      "evidenceHash": "916dadc11b0e7ea210b81112dc149f589be75a880a21948038f303c9f1e2e2a3"
+    },
+    "post/conways-game-of-life/index.es.md": {
+      "source": "post/conways-game-of-life/index.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "9a3acedf3bd752f5053e5465f0e9d571456f137d012d8f672b88d19b3ffeccb1",
+      "translationHash": "0d454e9ed260e4de38b113c9460ddb345939f6fb7a384e4e05874fa16c9a2763",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/conways-game-of-life/review.json",
+      "evidenceHash": "916dadc11b0e7ea210b81112dc149f589be75a880a21948038f303c9f1e2e2a3"
+    },
+    "post/conways-game-of-life/index.fr.md": {
+      "source": "post/conways-game-of-life/index.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "9a3acedf3bd752f5053e5465f0e9d571456f137d012d8f672b88d19b3ffeccb1",
+      "translationHash": "de3261aecc5fcdca41d2a7e553c7d7466ed44057ed29a0466bc2a1ea9604a7ca",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/conways-game-of-life/review.json",
+      "evidenceHash": "916dadc11b0e7ea210b81112dc149f589be75a880a21948038f303c9f1e2e2a3"
+    },
+    "post/conways-game-of-life/index.hi.md": {
+      "source": "post/conways-game-of-life/index.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "9a3acedf3bd752f5053e5465f0e9d571456f137d012d8f672b88d19b3ffeccb1",
+      "translationHash": "4df60b6bb64b93f3ba8719cac50ac282a83d335c1d2f5a22c4b06cf42f962672",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/conways-game-of-life/review.json",
+      "evidenceHash": "916dadc11b0e7ea210b81112dc149f589be75a880a21948038f303c9f1e2e2a3"
+    },
+    "post/conways-game-of-life/index.id.md": {
+      "source": "post/conways-game-of-life/index.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "9a3acedf3bd752f5053e5465f0e9d571456f137d012d8f672b88d19b3ffeccb1",
+      "translationHash": "99357f455fe4fc008b144386480e512beac883285d09be391186b0a88467194c",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/conways-game-of-life/review.json",
+      "evidenceHash": "916dadc11b0e7ea210b81112dc149f589be75a880a21948038f303c9f1e2e2a3"
+    },
+    "post/conways-game-of-life/index.ko.md": {
+      "source": "post/conways-game-of-life/index.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "9a3acedf3bd752f5053e5465f0e9d571456f137d012d8f672b88d19b3ffeccb1",
+      "translationHash": "67eda7cbfb15e2e2eed79e8bc2fdd5898645f91a15f69d87574bf1d3c65ed449",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/conways-game-of-life/review.json",
+      "evidenceHash": "916dadc11b0e7ea210b81112dc149f589be75a880a21948038f303c9f1e2e2a3"
+    },
+    "post/conways-game-of-life/index.pt.md": {
+      "source": "post/conways-game-of-life/index.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "9a3acedf3bd752f5053e5465f0e9d571456f137d012d8f672b88d19b3ffeccb1",
+      "translationHash": "72bb633178f8f2c79440ff7539ebfc7fad3a66d2e559633ad54948100ad16ed5",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/conways-game-of-life/review.json",
+      "evidenceHash": "916dadc11b0e7ea210b81112dc149f589be75a880a21948038f303c9f1e2e2a3"
+    },
+    "post/conways-game-of-life/index.ru.md": {
+      "source": "post/conways-game-of-life/index.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "9a3acedf3bd752f5053e5465f0e9d571456f137d012d8f672b88d19b3ffeccb1",
+      "translationHash": "a8b6ec544b5ee26123c062f5d6bebb53fa10c032e09cafadb54e803aa0cab103",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/conways-game-of-life/review.json",
+      "evidenceHash": "916dadc11b0e7ea210b81112dc149f589be75a880a21948038f303c9f1e2e2a3"
+    },
+    "post/conways-game-of-life/index.zh-cn.md": {
+      "source": "post/conways-game-of-life/index.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "9a3acedf3bd752f5053e5465f0e9d571456f137d012d8f672b88d19b3ffeccb1",
+      "translationHash": "c89b5aeb3ed4db5cce3ac994f1d1cfea88f1154342b949ee6acb413803fc9835",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/conways-game-of-life/review.json",
+      "evidenceHash": "916dadc11b0e7ea210b81112dc149f589be75a880a21948038f303c9f1e2e2a3"
+    },
+    "post/conways-game-of-life/index.zh-tw.md": {
+      "source": "post/conways-game-of-life/index.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "9a3acedf3bd752f5053e5465f0e9d571456f137d012d8f672b88d19b3ffeccb1",
+      "translationHash": "edc289b07717729c5ff480cbb610a24a6d6826593878c7f94df7a0acd421f490",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/conways-game-of-life/review.json",
+      "evidenceHash": "916dadc11b0e7ea210b81112dc149f589be75a880a21948038f303c9f1e2e2a3"
+    },
+    "post/deep-learning-neural-network-mechanism/index.en.md": {
+      "source": "post/deep-learning-neural-network-mechanism/index.md",
+      "reviewedAt": "2026-12-02",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "8e084d1e5970812e8bee9e69d69376c9653366e20b28166ee39ce3aeb4e0bb40",
+      "translationHash": "b63c0a8a64580c7843f930341ef29895d0bd73467dea1371dc9a81b1c8e1eb2c",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/deep-learning-neural-network-mechanism/review.json",
+      "evidenceHash": "068eb3d210653f582d5427d44c7f5f18982212fbd1eb9faf567c64cc7723fbbc"
+    },
+    "post/deep-learning-neural-network-mechanism/index.zh-cn.md": {
+      "source": "post/deep-learning-neural-network-mechanism/index.md",
+      "reviewedAt": "2026-12-02",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "8e084d1e5970812e8bee9e69d69376c9653366e20b28166ee39ce3aeb4e0bb40",
+      "translationHash": "d06dd83c44f1fa708d5ca5192c6ba3ed76aa829158d862b5a0595b399535aea1",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/deep-learning-neural-network-mechanism/review.json",
+      "evidenceHash": "068eb3d210653f582d5427d44c7f5f18982212fbd1eb9faf567c64cc7723fbbc"
+    },
+    "post/deep-learning-neural-network-mechanism/index.es.md": {
+      "source": "post/deep-learning-neural-network-mechanism/index.md",
+      "reviewedAt": "2026-12-02",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "8e084d1e5970812e8bee9e69d69376c9653366e20b28166ee39ce3aeb4e0bb40",
+      "translationHash": "a776ad937cdd837227852b72c43027f26de7c11c164796343a1829bcff6790c0",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/deep-learning-neural-network-mechanism/review.json",
+      "evidenceHash": "068eb3d210653f582d5427d44c7f5f18982212fbd1eb9faf567c64cc7723fbbc"
+    },
+    "post/deep-learning-neural-network-mechanism/index.ko.md": {
+      "source": "post/deep-learning-neural-network-mechanism/index.md",
+      "reviewedAt": "2026-12-02",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "8e084d1e5970812e8bee9e69d69376c9653366e20b28166ee39ce3aeb4e0bb40",
+      "translationHash": "3dddb2b361e42e7b2a230ffc1fcd4be446f434c837e582e0e29931c9c22d528c",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/deep-learning-neural-network-mechanism/review.json",
+      "evidenceHash": "068eb3d210653f582d5427d44c7f5f18982212fbd1eb9faf567c64cc7723fbbc"
+    },
+    "post/deep-learning-neural-network-mechanism/index.pt.md": {
+      "source": "post/deep-learning-neural-network-mechanism/index.md",
+      "reviewedAt": "2026-12-02",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "8e084d1e5970812e8bee9e69d69376c9653366e20b28166ee39ce3aeb4e0bb40",
+      "translationHash": "e22263af3f2dc71e56af728c859e4069f6529dffc1e1db42c652dd70e419abde",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/deep-learning-neural-network-mechanism/review.json",
+      "evidenceHash": "068eb3d210653f582d5427d44c7f5f18982212fbd1eb9faf567c64cc7723fbbc"
+    },
+    "post/deep-learning-neural-network-mechanism/index.zh-tw.md": {
+      "source": "post/deep-learning-neural-network-mechanism/index.md",
+      "reviewedAt": "2026-12-02",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "8e084d1e5970812e8bee9e69d69376c9653366e20b28166ee39ce3aeb4e0bb40",
+      "translationHash": "d51246cb6b70b77ade09563ba9ca23c1e12120bc1fe47f8ff016afe0ed5d625b",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/deep-learning-neural-network-mechanism/review.json",
+      "evidenceHash": "068eb3d210653f582d5427d44c7f5f18982212fbd1eb9faf567c64cc7723fbbc"
+    },
+    "post/deep-learning-neural-network-mechanism/index.hi.md": {
+      "source": "post/deep-learning-neural-network-mechanism/index.md",
+      "reviewedAt": "2026-12-02",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "8e084d1e5970812e8bee9e69d69376c9653366e20b28166ee39ce3aeb4e0bb40",
+      "translationHash": "c336f14ca8ee92431808583645e0a41964ffaf2639ae133f48507cb2a69450b4",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/deep-learning-neural-network-mechanism/review.json",
+      "evidenceHash": "068eb3d210653f582d5427d44c7f5f18982212fbd1eb9faf567c64cc7723fbbc"
+    },
+    "post/deep-learning-neural-network-mechanism/index.fr.md": {
+      "source": "post/deep-learning-neural-network-mechanism/index.md",
+      "reviewedAt": "2026-12-02",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "8e084d1e5970812e8bee9e69d69376c9653366e20b28166ee39ce3aeb4e0bb40",
+      "translationHash": "2af808ce2039457cfd0c6875be79ce2c4b047ae42cf70bdf8a2f48657ec992b9",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/deep-learning-neural-network-mechanism/review.json",
+      "evidenceHash": "068eb3d210653f582d5427d44c7f5f18982212fbd1eb9faf567c64cc7723fbbc"
+    },
+    "post/deep-learning-neural-network-mechanism/index.de.md": {
+      "source": "post/deep-learning-neural-network-mechanism/index.md",
+      "reviewedAt": "2026-12-02",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "8e084d1e5970812e8bee9e69d69376c9653366e20b28166ee39ce3aeb4e0bb40",
+      "translationHash": "bd336dbc3524c29701efb608a71477b82d572b9569dc7d29d5d86e57eec903de",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/deep-learning-neural-network-mechanism/review.json",
+      "evidenceHash": "068eb3d210653f582d5427d44c7f5f18982212fbd1eb9faf567c64cc7723fbbc"
+    },
+    "post/deep-learning-neural-network-mechanism/index.ar.md": {
+      "source": "post/deep-learning-neural-network-mechanism/index.md",
+      "reviewedAt": "2026-12-02",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "8e084d1e5970812e8bee9e69d69376c9653366e20b28166ee39ce3aeb4e0bb40",
+      "translationHash": "6056c71af9d12bad5a2f17bfb70b4b56286eaa376277d5fa1acfb19c0f4fdf9c",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/deep-learning-neural-network-mechanism/review.json",
+      "evidenceHash": "068eb3d210653f582d5427d44c7f5f18982212fbd1eb9faf567c64cc7723fbbc"
+    },
+    "post/deep-learning-neural-network-mechanism/index.ru.md": {
+      "source": "post/deep-learning-neural-network-mechanism/index.md",
+      "reviewedAt": "2026-12-02",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "8e084d1e5970812e8bee9e69d69376c9653366e20b28166ee39ce3aeb4e0bb40",
+      "translationHash": "20a661c512fb1220395bd74a6459a3b60a7af3c126f0c3c9359d92c2d80d8869",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/deep-learning-neural-network-mechanism/review.json",
+      "evidenceHash": "068eb3d210653f582d5427d44c7f5f18982212fbd1eb9faf567c64cc7723fbbc"
+    },
+    "post/deep-learning-neural-network-mechanism/index.id.md": {
+      "source": "post/deep-learning-neural-network-mechanism/index.md",
+      "reviewedAt": "2026-12-02",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "8e084d1e5970812e8bee9e69d69376c9653366e20b28166ee39ce3aeb4e0bb40",
+      "translationHash": "a53096783cbc49bfe1a8195e2d998173cddfdc97934cb766dba8a9e9d16c268f",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/deep-learning-neural-network-mechanism/review.json",
+      "evidenceHash": "068eb3d210653f582d5427d44c7f5f18982212fbd1eb9faf567c64cc7723fbbc"
+    },
+    "post/deepfake_literacy/index.en.md": {
+      "source": "post/deepfake_literacy/index.md",
+      "reviewedAt": "2026-12-02",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "19eb971fbab23fa30f42481881e3d95088fe56cd588c981b70745cf0bfbb0b8b",
+      "translationHash": "312188bd898cf518d067c0ed280379b1289ce57e3cd6e39432ab3fbad99d52c4",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/deepfake_literacy/review.json",
+      "evidenceHash": "4abfdf244210ab387aa9d32439cad588752edaa347ec3222814fb0cf6a9ecd78"
+    },
+    "post/deepfake_literacy/index.zh-cn.md": {
+      "source": "post/deepfake_literacy/index.md",
+      "reviewedAt": "2026-12-02",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "19eb971fbab23fa30f42481881e3d95088fe56cd588c981b70745cf0bfbb0b8b",
+      "translationHash": "eb3e21da2782281cdadc204bd7a2d758ea5fefb2bbc2e867190ae0ffbf363d4a",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/deepfake_literacy/review.json",
+      "evidenceHash": "4abfdf244210ab387aa9d32439cad588752edaa347ec3222814fb0cf6a9ecd78"
+    },
+    "post/deepfake_literacy/index.es.md": {
+      "source": "post/deepfake_literacy/index.md",
+      "reviewedAt": "2026-12-02",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "19eb971fbab23fa30f42481881e3d95088fe56cd588c981b70745cf0bfbb0b8b",
+      "translationHash": "4434bf2d5aa6004a7bc9f5984934879a2a785160fe268fe7f678b0786569149f",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/deepfake_literacy/review.json",
+      "evidenceHash": "4abfdf244210ab387aa9d32439cad588752edaa347ec3222814fb0cf6a9ecd78"
+    },
+    "post/deepfake_literacy/index.ko.md": {
+      "source": "post/deepfake_literacy/index.md",
+      "reviewedAt": "2026-12-02",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "19eb971fbab23fa30f42481881e3d95088fe56cd588c981b70745cf0bfbb0b8b",
+      "translationHash": "ad6a2417822a884290e80ff4a48bf47864fe9920387da21b01787a521afdc038",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/deepfake_literacy/review.json",
+      "evidenceHash": "4abfdf244210ab387aa9d32439cad588752edaa347ec3222814fb0cf6a9ecd78"
+    },
+    "post/deepfake_literacy/index.pt.md": {
+      "source": "post/deepfake_literacy/index.md",
+      "reviewedAt": "2026-12-02",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "19eb971fbab23fa30f42481881e3d95088fe56cd588c981b70745cf0bfbb0b8b",
+      "translationHash": "27259aace9464e6d83efe3ab11452a610ad625cd3774146d0e42fed44bcd8b0f",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/deepfake_literacy/review.json",
+      "evidenceHash": "4abfdf244210ab387aa9d32439cad588752edaa347ec3222814fb0cf6a9ecd78"
+    },
+    "post/deepfake_literacy/index.zh-tw.md": {
+      "source": "post/deepfake_literacy/index.md",
+      "reviewedAt": "2026-12-02",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "19eb971fbab23fa30f42481881e3d95088fe56cd588c981b70745cf0bfbb0b8b",
+      "translationHash": "386eb94ecb2154877430ece9ae42114fbf532bfe211837afa268fa05f9f07a4e",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/deepfake_literacy/review.json",
+      "evidenceHash": "4abfdf244210ab387aa9d32439cad588752edaa347ec3222814fb0cf6a9ecd78"
+    },
+    "post/deepfake_literacy/index.hi.md": {
+      "source": "post/deepfake_literacy/index.md",
+      "reviewedAt": "2026-12-02",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "19eb971fbab23fa30f42481881e3d95088fe56cd588c981b70745cf0bfbb0b8b",
+      "translationHash": "6aebae3808371e4b141aed5a520b59725e3f18823349549b8f14cafdb31e330b",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/deepfake_literacy/review.json",
+      "evidenceHash": "4abfdf244210ab387aa9d32439cad588752edaa347ec3222814fb0cf6a9ecd78"
+    },
+    "post/deepfake_literacy/index.fr.md": {
+      "source": "post/deepfake_literacy/index.md",
+      "reviewedAt": "2026-12-02",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "19eb971fbab23fa30f42481881e3d95088fe56cd588c981b70745cf0bfbb0b8b",
+      "translationHash": "552cb6a2bb612e4f99b7d46ea7802056f23f667857b6adb73a9de6151dadc59e",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/deepfake_literacy/review.json",
+      "evidenceHash": "4abfdf244210ab387aa9d32439cad588752edaa347ec3222814fb0cf6a9ecd78"
+    },
+    "post/deepfake_literacy/index.de.md": {
+      "source": "post/deepfake_literacy/index.md",
+      "reviewedAt": "2026-12-02",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "19eb971fbab23fa30f42481881e3d95088fe56cd588c981b70745cf0bfbb0b8b",
+      "translationHash": "be48fcafd131b4ec513db59a7764ece8ba9b46b56c3a54dcb3ba3f426a4c9a97",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/deepfake_literacy/review.json",
+      "evidenceHash": "4abfdf244210ab387aa9d32439cad588752edaa347ec3222814fb0cf6a9ecd78"
+    },
+    "post/deepfake_literacy/index.ar.md": {
+      "source": "post/deepfake_literacy/index.md",
+      "reviewedAt": "2026-12-02",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "19eb971fbab23fa30f42481881e3d95088fe56cd588c981b70745cf0bfbb0b8b",
+      "translationHash": "edd4c47b2f1930ac08f6a1c01a23e3eebf1ab3aa0acff5f5c06b8e9c8c9f24a1",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/deepfake_literacy/review.json",
+      "evidenceHash": "4abfdf244210ab387aa9d32439cad588752edaa347ec3222814fb0cf6a9ecd78"
+    },
+    "post/deepfake_literacy/index.ru.md": {
+      "source": "post/deepfake_literacy/index.md",
+      "reviewedAt": "2026-12-02",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "19eb971fbab23fa30f42481881e3d95088fe56cd588c981b70745cf0bfbb0b8b",
+      "translationHash": "ba14a51b4780ca0fcadec71ec7e023167b8b60e9601b03a0910ef51c9fd3c966",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/deepfake_literacy/review.json",
+      "evidenceHash": "4abfdf244210ab387aa9d32439cad588752edaa347ec3222814fb0cf6a9ecd78"
+    },
+    "post/deepfake_literacy/index.id.md": {
+      "source": "post/deepfake_literacy/index.md",
+      "reviewedAt": "2026-12-02",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "19eb971fbab23fa30f42481881e3d95088fe56cd588c981b70745cf0bfbb0b8b",
+      "translationHash": "72d2550ef9a64aa601ac7161a1c340a0956fc403230748dbbd473d50002f7507",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/deepfake_literacy/review.json",
+      "evidenceHash": "4abfdf244210ab387aa9d32439cad588752edaa347ec3222814fb0cf6a9ecd78"
+    },
+    "post/demarcation-problem-science-pseudoscience-popper-falsifiability-lakatos/index.es.md": {
+      "source": "post/demarcation-problem-science-pseudoscience-popper-falsifiability-lakatos/index.ja.md",
+      "reviewedAt": "2026-12-02",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "4f6b96911b5f4b605c694b21986a41d0da8f2aeb6118f538eb47f209d96bb683",
+      "translationHash": "654201fa3c52ecc3a146f61405caf38c79bb99583b0920cc965dcafd2f2e8a44",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/demarcation-problem-science-pseudoscience-popper-falsifiability-lakatos/review.json",
+      "evidenceHash": "62849e116563b8d00c46fd0c2c83f93d82572027008b933fe71eb266ba4089ba"
+    },
+    "post/demarcation-problem-science-pseudoscience-popper-falsifiability-lakatos/index.en.md": {
+      "source": "post/demarcation-problem-science-pseudoscience-popper-falsifiability-lakatos/index.ja.md",
+      "reviewedAt": "2026-12-10",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "4f6b96911b5f4b605c694b21986a41d0da8f2aeb6118f538eb47f209d96bb683",
+      "translationHash": "86abef9d4bf8c4e006e5a5ee5428c12f2cd9f3a17c9a513a7c194c8d08ef4f35",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/demarcation-problem-science-pseudoscience-popper-falsifiability-lakatos/review.json",
+      "evidenceHash": "62849e116563b8d00c46fd0c2c83f93d82572027008b933fe71eb266ba4089ba"
+    },
+    "post/demarcation-problem-science-pseudoscience-popper-falsifiability-lakatos/index.zh-cn.md": {
+      "source": "post/demarcation-problem-science-pseudoscience-popper-falsifiability-lakatos/index.ja.md",
+      "reviewedAt": "2026-12-10",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "4f6b96911b5f4b605c694b21986a41d0da8f2aeb6118f538eb47f209d96bb683",
+      "translationHash": "51868269683b1794bd6fd8e4297bee9344bd18cbe37ae1b06e8784b8657a87c1",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/demarcation-problem-science-pseudoscience-popper-falsifiability-lakatos/review.json",
+      "evidenceHash": "62849e116563b8d00c46fd0c2c83f93d82572027008b933fe71eb266ba4089ba"
+    },
+    "post/demarcation-problem-science-pseudoscience-popper-falsifiability-lakatos/index.zh-tw.md": {
+      "source": "post/demarcation-problem-science-pseudoscience-popper-falsifiability-lakatos/index.ja.md",
+      "reviewedAt": "2026-12-10",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "4f6b96911b5f4b605c694b21986a41d0da8f2aeb6118f538eb47f209d96bb683",
+      "translationHash": "48ba701c352849b47e011a364cbd8712cd86f7d7b21e31297f4f0e82758997ee",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/demarcation-problem-science-pseudoscience-popper-falsifiability-lakatos/review.json",
+      "evidenceHash": "62849e116563b8d00c46fd0c2c83f93d82572027008b933fe71eb266ba4089ba"
+    },
+    "post/demarcation-problem-science-pseudoscience-popper-falsifiability-lakatos/index.ko.md": {
+      "source": "post/demarcation-problem-science-pseudoscience-popper-falsifiability-lakatos/index.ja.md",
+      "reviewedAt": "2026-12-10",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "4f6b96911b5f4b605c694b21986a41d0da8f2aeb6118f538eb47f209d96bb683",
+      "translationHash": "58c03595e79bfd8c5f9dce9a46941f857b03b64f6f1caea2b69e8ef16e140350",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/demarcation-problem-science-pseudoscience-popper-falsifiability-lakatos/review.json",
+      "evidenceHash": "62849e116563b8d00c46fd0c2c83f93d82572027008b933fe71eb266ba4089ba"
+    },
+    "post/demarcation-problem-science-pseudoscience-popper-falsifiability-lakatos/index.pt.md": {
+      "source": "post/demarcation-problem-science-pseudoscience-popper-falsifiability-lakatos/index.ja.md",
+      "reviewedAt": "2026-12-10",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "4f6b96911b5f4b605c694b21986a41d0da8f2aeb6118f538eb47f209d96bb683",
+      "translationHash": "52e630466da5ed639e88c4f2e2261b85e0c2eb9925636ffa411a1507c2a88b75",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/demarcation-problem-science-pseudoscience-popper-falsifiability-lakatos/review.json",
+      "evidenceHash": "62849e116563b8d00c46fd0c2c83f93d82572027008b933fe71eb266ba4089ba"
+    },
+    "post/demarcation-problem-science-pseudoscience-popper-falsifiability-lakatos/index.de.md": {
+      "source": "post/demarcation-problem-science-pseudoscience-popper-falsifiability-lakatos/index.ja.md",
+      "reviewedAt": "2026-12-10",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "4f6b96911b5f4b605c694b21986a41d0da8f2aeb6118f538eb47f209d96bb683",
+      "translationHash": "f4c0b85bdf46f36b607ad0c03c08d5595336c4e3a328c79cfc049ee0f7571f2a",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/demarcation-problem-science-pseudoscience-popper-falsifiability-lakatos/review.json",
+      "evidenceHash": "62849e116563b8d00c46fd0c2c83f93d82572027008b933fe71eb266ba4089ba"
+    },
+    "post/demarcation-problem-science-pseudoscience-popper-falsifiability-lakatos/index.fr.md": {
+      "source": "post/demarcation-problem-science-pseudoscience-popper-falsifiability-lakatos/index.ja.md",
+      "reviewedAt": "2026-12-10",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "4f6b96911b5f4b605c694b21986a41d0da8f2aeb6118f538eb47f209d96bb683",
+      "translationHash": "37bf7469d0931566e65a69c38e72faeab22dceb781419cc0a1a00a2c24bee829",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/demarcation-problem-science-pseudoscience-popper-falsifiability-lakatos/review.json",
+      "evidenceHash": "62849e116563b8d00c46fd0c2c83f93d82572027008b933fe71eb266ba4089ba"
+    },
+    "post/demarcation-problem-science-pseudoscience-popper-falsifiability-lakatos/index.ru.md": {
+      "source": "post/demarcation-problem-science-pseudoscience-popper-falsifiability-lakatos/index.ja.md",
+      "reviewedAt": "2026-12-10",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "4f6b96911b5f4b605c694b21986a41d0da8f2aeb6118f538eb47f209d96bb683",
+      "translationHash": "9774dbd06d15ba6bdff2c2a2e217d0e015db658c90f059adfb89d34e34caba35",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/demarcation-problem-science-pseudoscience-popper-falsifiability-lakatos/review.json",
+      "evidenceHash": "62849e116563b8d00c46fd0c2c83f93d82572027008b933fe71eb266ba4089ba"
+    },
+    "post/demarcation-problem-science-pseudoscience-popper-falsifiability-lakatos/index.id.md": {
+      "source": "post/demarcation-problem-science-pseudoscience-popper-falsifiability-lakatos/index.ja.md",
+      "reviewedAt": "2026-12-11",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "4f6b96911b5f4b605c694b21986a41d0da8f2aeb6118f538eb47f209d96bb683",
+      "translationHash": "dd852c9a68cbfa78e3b8d8ba4d5d16b9b445f579ae4c6fc01affaa947c317a3f",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/demarcation-problem-science-pseudoscience-popper-falsifiability-lakatos/review.json",
+      "evidenceHash": "62849e116563b8d00c46fd0c2c83f93d82572027008b933fe71eb266ba4089ba"
+    },
+    "post/demarcation-problem-science-pseudoscience-popper-falsifiability-lakatos/index.ar.md": {
+      "source": "post/demarcation-problem-science-pseudoscience-popper-falsifiability-lakatos/index.ja.md",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "4f6b96911b5f4b605c694b21986a41d0da8f2aeb6118f538eb47f209d96bb683",
+      "translationHash": "bb5c3a7aefae298758136ae676cc0b50bc08fccf2bef899da2822ebe591740a8",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/demarcation-problem-science-pseudoscience-popper-falsifiability-lakatos/review.json",
+      "evidenceHash": "62849e116563b8d00c46fd0c2c83f93d82572027008b933fe71eb266ba4089ba"
+    },
+    "post/demarcation-problem-science-pseudoscience-popper-falsifiability-lakatos/index.hi.md": {
+      "source": "post/demarcation-problem-science-pseudoscience-popper-falsifiability-lakatos/index.ja.md",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "4f6b96911b5f4b605c694b21986a41d0da8f2aeb6118f538eb47f209d96bb683",
+      "translationHash": "e5ac9ca551eb164c5263a5d7ea439a55847e12809826cfe87003eec4163786a4",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/demarcation-problem-science-pseudoscience-popper-falsifiability-lakatos/review.json",
+      "evidenceHash": "62849e116563b8d00c46fd0c2c83f93d82572027008b933fe71eb266ba4089ba"
     }
   }
 }

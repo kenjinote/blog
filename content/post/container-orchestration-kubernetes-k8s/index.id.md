@@ -10,7 +10,7 @@ image: eyecatch.jpg
 
 ## Pengantar: Mengapa "Kontainer" Saja Tidak Cukup?
 
-Dalam pengembangan perangkat lunak modern, teknologi kontainer yang diwakili oleh Docker telah menjadi sesuatu yang sangat diperlukan. Dengan mempaketkan aplikasi dan dependensinya ke dalam satu image, kontainer memecahkan masalah klasik "berjalan di lingkungan pengembangan tetapi tidak di lingkungan produksi", dan memberikan "portabilitas" (kemampuan untuk dipindahkan) yang luar biasa.
+Kontainer mengemas aplikasi dan dependensinya ke dalam image sehingga lingkungan eksekusi lebih mudah direproduksi. Kontainer tidak menghapus perbedaan seperti kernel host atau layanan eksternal, dan tidak menjamin perilaku yang identik di lingkungan pengembangan dan produksi.
 
 Namun, seiring dengan berkembangnya sistem dan diadopsinya arsitektur microservices, muncul kebutuhan untuk mengoperasikan dan mengelola ratusan bahkan ribuan kontainer. Di sinilah kita menghadapi tantangan manajemen klaster berikut:
 
@@ -26,9 +26,9 @@ Sulit untuk memenuhi persyaratan tingkat lanjut yang mencakup banyak host ini ha
 
 ## Asal Usul Kubernetes: Sistem Internal Google "Borg"
 
-Tingkat kesempurnaan dan skalabilitas luar biasa dari Kubernetes berasal dari "Borg", sistem internal Google. Untuk mendukung layanan yang memiliki miliaran pengguna seperti mesin pencari, Gmail, dan YouTube, Google menjalankan dan mengelola miliaran kontainer setiap minggunya. Berdasarkan filosofi desain dan pengalaman operasional dari Borg yang merupakan inti sistem tersebut, Kubernetes didesain ulang dari awal sebagai proyek open source.
+Kubernetes dipengaruhi pengalaman dari Borg, pengelola klaster internal Google, lalu dirilis sebagai proyek sumber terbuka pada 2014. Kubernetes bukan Borg yang dibuka ke publik maupun implementasi ulang sederhana. Angka yang sering diulang, “miliaran kontainer per minggu”, tidak disertai cakupan dan cara penghitungan yang jelas, sehingga tidak dicantumkan di sini.
 
-Salah satu paradigma terpenting yang dibawa oleh para pengembang Borg ke dalam Kubernetes adalah konsep "API Deklaratif (Declarative API)" dan "Putaran Rekonsiliasi (Reconciliation Loop)".
+Pengalaman operasional dengan Borg dan Omega merupakan bagian dari latar belakang Kubernetes. Di Kubernetes, pengguna menyatakan keadaan yang diinginkan melalui objek API, lalu controller terus menyelaraskan keadaan yang diamati agar mendekati keadaan tersebut.
 
 ### Filosofi Desain API Deklaratif (Desired State)
 
@@ -46,62 +46,67 @@ Kubernetes secara garis besar terdiri dari dua bagian utama: **Control Plane** d
 
 ```mermaid
 graph TD
-    subgraph Control_Plane ["Control Plane (Master)"]
+    subgraph Control_Plane ["Control Plane"]
         API["kube-apiserver"]
-        ETCD["etcd (Key-Value Store)"]
+        ETCD["etcd (API data store)"]
         SCHED["kube-scheduler"]
         CM["kube-controller-manager"]
-        API -- "Baca/Tulis" --> ETCD
-        API -- "Pantau" --> SCHED
-        API -- "Pantau" --> CM
+        API -- "Read/Write API data" --> ETCD
+        API -- "Watch" --> SCHED
+        API -- "Watch" --> CM
     end
 
     subgraph Worker_Node_1 ["Worker Node 1"]
         KLET1["kubelet"]
-        KPRX1["kube-proxy"]
-        POD1["Pod (Kontainer)"]
-        KLET1 -- "Kelola" --> POD1
+        CRI1["CRI runtime"]
+        PROXY1["kube-proxy or network equivalent"]
+        POD1["Pod"]
+        API -- "Pod spec / status" --> KLET1
+        KLET1 -- "CRI" --> CRI1
+        CRI1 --> POD1
+        API -- "Service / EndpointSlice state" --> PROXY1
     end
 
     subgraph Worker_Node_2 ["Worker Node 2"]
         KLET2["kubelet"]
-        KPRX2["kube-proxy"]
-        POD2["Pod (Kontainer)"]
-        KLET2 -- "Kelola" --> POD2
+        CRI2["CRI runtime"]
+        PROXY2["kube-proxy or network equivalent"]
+        POD2["Pod"]
+        API -- "Pod spec / status" --> KLET2
+        KLET2 -- "CRI" --> CRI2
+        CRI2 --> POD2
+        API -- "Service / EndpointSlice state" --> PROXY2
     end
-
-    API -- "Komunikasi" --> KLET1
-    API -- "Komunikasi" --> KLET2
 ```
 
 ### Control Plane: Otak dari Klaster
 
-Control Plane adalah sekumpulan komponen yang bertanggung jawab mengendalikan seluruh klaster. Biasanya, ia terdiri dari beberapa server untuk memastikan ketersediaan tinggi (high availability).
+Control Plane terdiri dari komponen yang menyediakan dan menyimpan status API klaster serta mengoordinasikan workload melalui control loop. Klaster kecil atau untuk belajar dapat memakai satu node Control Plane; konfigurasi high availability dapat membagi komponen tersebut ke beberapa node.
 
 #### 1. kube-apiserver
-Ini adalah pintu masuk bagi semua komunikasi di Kubernetes. Perintah kubectl (permintaan API) dari pengguna dan komunikasi antar komponen internal semuanya melewati API Server ini. Ia melakukan otentikasi, otorisasi, validasi permintaan, serta membaca dan menulis data ke etcd (dijelaskan di bawah).
+Komponen ini menyediakan Kubernetes API. kubectl dan komponen klaster menggunakan permintaan API untuk membaca dan mengubah objek klaster. API Server melakukan autentikasi, otorisasi, dan validasi permintaan, lalu menyimpan data API secara persisten di etcd.
 
 #### 2. etcd
-Ini adalah penyimpan Key-Value yang terdistribusi dan memiliki ketersediaan tinggi. Ia merupakan satu-satunya database yang secara persisten menyimpan "semua status (metadata, informasi konfigurasi, status operasional)" dari klaster Kubernetes. Karena hilangnya data etcd berarti kematian bagi klaster, pencadangan (backup) yang ketat sangatlah penting.
+Penyimpanan key-value yang konsisten dan sangat tersedia untuk data API Kubernetes yang persisten. Data Secret secara default tidak dienkripsi di etcd; aktifkan enkripsi saat tersimpan, terapkan RBAC dengan hak minimum, dan lindungi cadangan etcd.
 
 #### 3. kube-scheduler
-Ia mendeteksi Pod baru yang dibuat (yang belum ditentukan di node mana akan ditempatkan), menghitung status sumber daya (CPU, memori, disk, dll.) dari setiap Worker Node dan batasan yang ditentukan pengguna (seperti ingin menempatkan Pod ini di node dengan GPU, atau di node yang berbeda dari Pod tertentu), lalu mengalokasikan node yang optimal.
+kube-scheduler mengawasi Pod yang belum mendapat node. Komponen ini menyaring node berdasarkan permintaan sumber daya dan batasan penempatan, menilai kandidat yang memenuhi syarat, lalu memilih satu node. kube-scheduler tidak menjamin node yang “optimal” secara matematis.
 
 #### 4. kube-controller-manager
-Ini adalah kumpulan berbagai pengontrol yang memantau status dalam klaster dan menjembatani perbedaan antara Desired State dan Current State (menjalankan putaran rekonsiliasi). Misalnya, ini termasuk Node Controller (mendeteksi kegagalan node), ReplicaSet Controller (mempertahankan jumlah Pod yang berjalan sesuai yang ditentukan), Endpoint Controller (menghubungkan Service dan Pod), dan lain-lain.
+kube-controller-manager menjalankan beberapa controller. Contohnya Node Controller, ReplicaSet Controller, dan EndpointSlice Controller yang memperbarui data endpoint Service dan Pod. Controller menggunakan API Server untuk mendekatkan keadaan yang diamati ke keadaan yang diinginkan.
 
 ### Worker Node: Lingkungan Eksekusi Beban Kerja
 
 Worker Node adalah server tempat kontainer aplikasi (Pod) benar-benar berjalan.
 
 #### 1. kubelet
-Ini adalah "agen" yang berjalan di setiap node. Ia menerima instruksi dari API Server dan memerintahkan runtime kontainer untuk memulai atau menghentikan kontainer. Ia juga melakukan pemeriksaan kesehatan kontainer (Liveness Probe dan Readiness Probe), dan secara berkala melaporkan status nodenya sendiri serta status Pod yang berjalan ke API Server.
+Agen pada setiap node ini menyelaraskan spesifikasi Pod dengan kontainer yang benar-benar berjalan. kubelet menggunakan CRI untuk berkomunikasi dengan runtime dan melaporkan status node serta Pod ke API Server. kubelet juga menjalankan probe: kegagalan liveness dapat memulai ulang kontainer, sedangkan kegagalan readiness mengeluarkannya dari trafik Service.
 
 #### 2. kube-proxy
-Ini adalah proxy jaringan yang berjalan di setiap node dan mengimplementasikan konsep abstraksi "Service" Kubernetes di tingkat jaringan. Ia memanipulasi iptables atau IPVS, dan merutekan serta menyeimbangkan beban lalu lintas dari dalam dan luar klaster ke Pod yang sesuai.
+kube-proxy mengelola aturan di setiap node untuk meneruskan trafik ke IP virtual Service menuju endpoint yang sesuai; komponen ini dapat memakai iptables atau nftables. kube-proxy tidak wajib di setiap klaster: implementasi jaringan dengan fungsi setara dapat menggantikannya. Mode IPVS deprecated sejak Kubernetes 1.35.
 
 #### 3. Container Runtime
-Ini adalah perangkat lunak yang benar-benar menjalankan proses kontainer. Pada awalnya, Docker (dockershim) yang digunakan, tetapi saat ini containerd atau CRI-O yang sesuai dengan standar CRI (Container Runtime Interface) umum digunakan.
+kubelet berkomunikasi melalui Container Runtime Interface (CRI) dengan runtime seperti containerd atau CRI-O untuk menjalankan kontainer Pod. dockershim bawaan Kubernetes dihapus pada v1.24. Jika Docker Engine digunakan sebagai runtime, adapter yang kompatibel dengan CRI, cri-dockerd, merupakan salah satu pilihan.
 
 ---
 
@@ -114,20 +119,29 @@ Alasannya adalah "untuk menjalankan beberapa proses yang sangat terkait dalam li
 
 Di dalam satu Pod, Anda dapat menyertakan satu atau lebih kontainer. Kelompok kontainer dalam Pod yang sama akan berbagi hal-hal berikut:
 - **Network Namespace**: Alamat IP dan ruang port yang sama (dapat berkomunikasi satu sama lain melalui localhost).
-- **Storage Volumes**: Memasang volume disk yang sama, memungkinkan berbagi file.
+- **Storage Volumes**: Kontainer dalam sebuah Pod dapat berbagi data jika Volume didefinisikan dalam spesifikasi Pod dan dipasang ke setiap kontainer yang memerlukannya. Volume tidak otomatis dipasang ke semua kontainer.
 
 ### Pola Sidecar (Sidecar Pattern)
 
 Manfaat terbesar yang dibawa oleh konsep Pod adalah realisasi pola desain kontainer seperti **pola sidecar**.
 Tanpa perlu memodifikasi kontainer aplikasi utama, "kontainer sidecar" yang menjalankan peran tambahan (seperti penerusan log, enkripsi atau proksi lalu lintas, sinkronisasi data, dll.) dapat dilampirkan dalam Pod yang sama.
 
-Contohnya, dalam service mesh (seperti Istio), proksi Envoy disuntikkan ke semua Pod sebagai sidecar, sehingga kontrol lalu lintas tingkat lanjut dan enkripsi TLS mutual dapat dicapai tanpa aplikasi utama menyadarinya.
+Dalam mode sidecar pada service mesh, proxy seperti Envoy dapat ditambahkan ke Pod untuk mengatur trafik atau menyediakan mutual TLS tanpa mengubah kode aplikasi. Sidecar tidak wajib untuk setiap service mesh; ada juga desain tanpa sidecar.
 
 ---
 
+## Dokumentasi resmi
+
+- [Arsitektur Kubernetes](https://kubernetes.io/docs/concepts/architecture/)
+- [Controller](https://kubernetes.io/docs/concepts/architecture/controller/)
+- [Pod](https://kubernetes.io/docs/concepts/workloads/pods/)
+- [Runtime kontainer](https://kubernetes.io/docs/setup/production-environment/container-runtimes/)
+- [Praktik baik untuk Secret](https://kubernetes.io/docs/concepts/security/secrets-good-practices/)
+- [Service dan proxy](https://kubernetes.io/docs/reference/networking/virtual-ips/)
+- [Borg dan Kubernetes](https://kubernetes.io/blog/2015/04/borg-predecessor-to-kubernetes/)
+
 ## Kesimpulan: Abstraksi Infrastruktur dan Ekosistem
 
-Kubernetes telah melampaui sekadar alat manajemen kontainer, berevolusi menjadi "Sistem Operasi era Cloud-Native" yang mengabstraksi seluruh infrastruktur cloud. Pengembang dapat mengoperasikan infrastruktur melalui Kubernetes API yang seragam, terlepas dari apakah dasarnya menggunakan AWS, GCP, atau on-premise.
 
-Ekosistem besar telah terbentuk di sekitar Kubernetes, termasuk manajemen paket dengan Helm, GitOps dengan ArgoCD atau Flux, dan pemantauan dengan Prometheus.
-Kurva pembelajarannya memang tidak landai, tetapi jika Anda memahami arsitektur yang kuat dan filosofi desain deklaratif yang berasal dari Borg, Kubernetes akan menjadi senjata yang ampuh untuk mengoperasikan sistem berskala besar dan kompleks secara stabil.
+Kubernetes adalah platform untuk mengelola workload berkontainer secara deklaratif. API bersama dapat membantu memindahkan workload antarlingkungan, tetapi tidak menghapus perbedaan penyimpanan, jaringan, identitas, maupun operasi. Portabilitas juga bergantung pada fitur khusus penyedia dan desain sistem.
+Alat seperti Helm, Argo CD atau Flux, dan Prometheus membentuk ekosistem yang luas. Kubernetes juga membutuhkan biaya belajar dan operasional, sehingga kesesuaiannya perlu dinilai berdasarkan skala dan kebutuhan workload.

@@ -1,5 +1,5 @@
 ---
-title: 'Deepfakes y Alfabetización Informacional: Cómo Detectar Noticias Falsas Tecnológicamente'
+title: 'Deepfakes e alfabetización informativa: métodos de detección y sus límites'
 slug: 'deepfake-info-literacy'
 date: "2026-09-12T12:00:00+09:00"
 image: 'img/eyecatch.jpg'
@@ -7,16 +7,16 @@ math: true
 mermaid: true
 categories: ["security", "ai", "society"]
 tags: ["Deepfake", "GAN", "C2PA", "Information Literacy"]
-description: 'Los deepfakes se vuelven cada vez más sofisticados a medida que evoluciona la tecnología de la IA. Explicaremos en profundidad y desde una perspectiva técnica cómo se generan, los métodos de detección basados en el análisis de frecuencia y señales biológicas (rPPG), así como la certificación de la procedencia del contenido, incluido C2PA.'
+description: 'Introducción a los medios sintéticos, la investigación sobre detección por frecuencia y rPPG, los límites de la forensia digital y el papel de la procedencia C2PA.'
 ---
 
 # Introducción: Una era en la que se disuelve la frontera entre la realidad y la ficción
 
-Entrando en la década de 2020, la evolución de la IA generativa (Generative AI) avanza a una velocidad sin precedentes. Textos, audios, imágenes y hasta videos, con un nivel indistinguible de los creados por humanos, ahora se pueden generar en cuestión de segundos. Si bien este avance tecnológico aporta inmensos beneficios a los campos creativos, también ha creado una grave amenaza social: la proliferación de contenido falso y altamente sofisticado conocido como "deepfakes".
+La IA generativa se utiliza hoy ampliamente para crear y editar texto, audio, imágenes y video. Estas tecnologías apoyan el trabajo creativo, pero su uso indebido también conlleva riesgos, como medios sintéticos que suplantan a una persona o se confunden con hechos reales. Este artículo aborda la tecnología detrás de los deepfakes, incluidos los medios sintéticos y manipulados, y los métodos de detección y sus límites.
 
-Los deepfakes amenazan a la sociedad de diversas formas: discursos falsos de políticos, estafas en las que se hacen pasar por CEOs de empresas (una evolución de las estafas BEC) o pornografía difamatoria de celebridades. Especialmente durante los períodos electorales, la propagación de noticias falsas mediante deepfakes ha escalado hasta el punto de sacudir los cimientos de la democracia.
+Entre los usos indebidos se encuentran discursos suplantados, estafas que se hacen pasar por directivos de empresas e imágenes o videos sexuales no consentidos. Los efectos, como la difusión de información falsa, varían según cada caso y contexto; no se debe suponer que los medios sintéticos por sí solos causaron un resultado político o social concreto.
 
-En esta era, lo que se nos exige es una actualización de nuestra "alfabetización informacional". El sentido común de "creer en lo que ven mis propios ojos" ya no es válido. En este artículo, comenzando por el contexto técnico de cómo se generan los deepfakes, explicaremos a un nivel muy profundo, incorporando fórmulas matemáticas y código, los métodos de análisis forense digital más avanzados para detectarlos "tecnológicamente", así como los marcos (como C2PA) para que toda la sociedad contrarreste la información falsa.
+Una imagen o un video de apariencia realista no demuestra por sí solo su procedencia ni la veracidad de lo que afirma. Este artículo presenta cómo se crean los medios sintéticos, métodos forenses en investigación y sus límites, además del papel de la información de procedencia como C2PA, con ejemplos de fórmulas y código. El resultado de un detector tampoco permite determinar por sí solo si un medio es auténtico.
 
 ---
 
@@ -37,7 +37,7 @@ $$
 \min_G \max_D V(D, G) = \mathbb{E}_{x \sim p_{data}(x)}[\log D(x)] + \mathbb{E}_{z \sim p_{z}(z)}[\log(1 - D(G(z)))]
 $$
 
-Aquí, $x$ representa los datos reales y $z$ la variable latente (ruido). El discriminador $D$ intenta maximizar esta ecuación (distinguir con precisión entre lo real y lo falso), mientras que el generador $G$ intenta minimizarla (engañar al discriminador). Cuando este aprendizaje alcanza un estado de equilibrio (equilibrio de Nash), el generador es capaz de producir datos indistinguibles de los reales.
+Aquí, $x$ representa los datos reales y $z$ una variable latente (ruido). El discriminador $D$ maximiza el objetivo y el generador $G$ intenta minimizarlo para engañar al discriminador. La ecuación describe el objetivo de entrenamiento; no garantiza la convergencia a un equilibrio de Nash ni que los resultados generados sean siempre indistinguibles de los datos reales.
 
 ```mermaid
 flowchart LR
@@ -52,9 +52,12 @@ flowchart LR
 
 ## 1.2 Modelos de Difusión (Diffusion Models)
 
-En los últimos años, presumiendo de una calidad de imagen y estabilidad que superan a las GAN, la tecnología subyacente de Midjourney y Stable Diffusion son los "Modelos de Difusión". Los modelos de difusión constan de un "proceso de difusión hacia adelante" (Forward Process) que añade ruido gradualmente a los datos, y un "proceso de difusión inversa" (Reverse Process) que restaura los datos originales a partir del ruido.
+En los últimos años, los modelos de difusión se utilizan ampliamente para generar imágenes y forman parte de sistemas como Midjourney y Stable Diffusion. El rendimiento varía según el modelo y la tarea. Estos modelos incluyen un proceso directo, que añade ruido gradualmente a los datos, y un proceso inverso, que genera datos a partir del ruido.
 
 En el **proceso de difusión hacia adelante (Forward Process)**, se añade ruido gaussiano a una imagen limpia $x_0$ en cada paso de tiempo $t$. Este proceso se expresa como una cadena de Markov con la siguiente ecuación:
+
+
+Para ampliar estos conceptos, consulta [ruido gaussiano](https://kenji.blog/es/p/gauss/), [cadena de Markov](https://kenji.blog/es/p/markov-chain/).
 
 $$
 q(x_t | x_{t-1}) = \mathcal{N}(x_t; \sqrt{1 - \beta_t} x_{t-1}, \beta_t \mathbf{I})
@@ -66,21 +69,23 @@ En el **proceso de difusión inversa (Reverse Process)**, una red neuronal (gene
 
 ---
 
-# 2. Análisis forense digital: La técnica de buscar rastros en los productos generados
+# 2. Análisis forense digital: indicios en medios sintéticos y manipulados
 
-Por muy avanzados que sean los modelos generativos, los datos creados por IA siempre dejan "rastros matemáticos y estadísticos (artefactos)" imperceptibles para el ojo humano. Las tecnologías de detección (detectores de deepfakes) capturan estos rastros minúsculos a través de diversos enfoques.
+La investigación sobre detección de medios sintéticos y manipulados estudia indicios como las estadísticas de píxeles, los componentes de frecuencia, la coherencia temporal y la sincronización entre audio y video. No existe un artefacto único que deba aparecer en todo contenido generado. El rendimiento depende del generador, los datos de entrenamiento, la compresión, la edición y otras condiciones; puede disminuir con métodos desconocidos o medios del mundo real. NIST señala como retos la generalización a generadores desconocidos y la resistencia al posprocesamiento.
 
 ## 2.1 Análisis en el dominio de la frecuencia y DCT (Transformada de Coseno Discreta)
 
-El ojo humano es sensible a los cambios espaciales de color y brillo de una imagen (dominio espacial), pero es insensible a los cambios de frecuencia (dominio de la frecuencia). Las imágenes generadas por GAN o modelos de difusión pueden parecer perfectas a primera vista, pero durante el proceso de sobremuestreo (upsampling, de baja a alta resolución) producen patrones de frecuencia específicos (como el artefacto de tablero de ajedrez).
+El análisis de frecuencia es una de varias familias de métodos estudiadas para detectar imágenes generadas o manipuladas. Algunos métodos de generación o pasos de procesamiento pueden producir patrones de frecuencia, pero estos varían según el modelo y el procesamiento posterior, y no aparecen en todos los GAN o modelos de difusión. Las imágenes naturales también contienen componentes de alta frecuencia.
 
 Para detectarlo, a menudo se utiliza la **Transformada de Coseno Discreta (Discrete Cosine Transform, DCT)**. La DCT representa una imagen como la suma de ondas coseno de diferentes frecuencias. La ecuación de la DCT bidimensional es la siguiente:
+
+(Aquí se omiten los factores de normalización.)
 
 $$
 X_{k_1, k_2} = \sum_{n_1=0}^{N_1-1} \sum_{n_2=0}^{N_2-1} x_{n_1, n_2} \cos\left[\frac{\pi}{N_1}\left(n_1 + \frac{1}{2}\right)k_1\right] \cos\left[\frac{\pi}{N_2}\left(n_2 + \frac{1}{2}\right)k_2\right]
 $$
 
-Las imágenes generadas tienden a tener una distribución de energía anormal en las **componentes de alta frecuencia (ruido fino y cambios bruscos en los bordes)** en comparación con las imágenes naturales. El siguiente código en Python es un ejemplo sencillo que utiliza la DCT para extraer la energía de los componentes de alta frecuencia de una imagen.
+En algunos conjuntos de datos, las estadísticas de frecuencia difieren entre imágenes generadas y naturales, pero el patrón depende de los datos y puede cambiar con la compresión o el redimensionamiento. El código Python siguiente calcula la suma de los valores absolutos de los coeficientes de alta frecuencia (una característica L1). No es un detector y no permite comparar directamente imágenes de distinto tamaño o preprocesamiento.
 
 ```python
 import cv2
@@ -101,28 +106,28 @@ def extract_high_frequency_features(image_path):
     rows, cols = dct_result.shape
     mask = np.ones((rows, cols))
     
-    # Enmascarar la región de baja frecuencia (10% del total)
+    # Enmascarar el 10 % superior de las filas y columnas (aprox. el 1 % del área)
     mask[:int(rows*0.1), :int(cols*0.1)] = 0
     
     high_freq_features = dct_result * mask
     
-    # Calcular la cantidad de energía en la región de alta frecuencia
-    energy = np.sum(np.abs(high_freq_features))
+    # Sumar los valores absolutos de los coeficientes de alta frecuencia (característica L1)
+    high_freq_l1 = np.sum(np.abs(high_freq_features))
     
-    return energy
+    return high_freq_l1
 
-# Al comparar una imagen natural con una generada, suele haber una diferencia estadística significativa en el valor de "energy"
+
 ```
 
-Esta falta de naturalidad en el dominio de la frecuencia ocurre porque, aunque la IA puede aprender la "coherencia local a nivel de píxel", le resulta difícil imitar por completo las "características de frecuencia globales de la imagen en su conjunto".
+Las características de frecuencia son indicios que pueden evaluarse junto con otras pruebas. Esto no significa que todos los generadores omitan un patrón concreto ni que un valor sencillo permita identificar imágenes generadas.
 
 ---
 
-# 3. Detección de señales biológicas: Confirmando el "latido de la vida" mediante rPPG
+# 3. Señales biológicas en vídeo: posibilidades y límites del rPPG
 
-Además de las tecnologías de detección de imágenes (imágenes fijas), un enfoque revolucionario para la detección de deepfakes en videos es la **extracción de señales biológicas (Biological [Signals](https://kenji.blog/es/p/state-management-history-future/))**.
+En video, se ha estudiado la fotopletismografía remota (rPPG), que estima una señal de pulso a partir de cambios de color en regiones faciales, como posible indicio complementario para la detección.
 
-Mientras un humano esté vivo, la sangre circula por el cuerpo al ritmo de los latidos del corazón. Dado que la hemoglobina en la sangre absorbe fuertemente longitudes de onda específicas (especialmente la luz verde, de unos 530 nm), el color de la piel de la cara cambia de manera minúscula (a un nivel invisible para el ojo humano) en sincronía con el ritmo cardíaco. La tecnología que utiliza este principio para estimar la frecuencia cardíaca sin contacto a partir de un video de cámara RGB normal se denomina **rPPG (Fotopletismografía Remota, remote Photoplethysmography)**.
+Los cambios del volumen sanguíneo con cada latido producen pequeñas variaciones en la luz reflejada por la piel. El rPPG es un campo de investigación que estima esta señal a partir de video captado por una cámara sin contacto. La iluminación, el movimiento de la cabeza, las características de la cámara, la compresión y el tono de piel pueden afectar la estimación; por ello, un solo canal de color no siempre proporciona una señal de pulso estable.
 
 El modelo básico de rPPG, basado en la absorción y reflexión de la luz, se expresa según la ley de Beer-Lambert de la siguiente manera:
 
@@ -132,7 +137,7 @@ $$
 
 Aquí, $I(t)$ es la intensidad de la luz observada por la cámara, $I_0(t)$ es la intensidad de la fuente de luz, $\mu_{dc}$ es el coeficiente estático de absorción de la luz por los tejidos, $\mu_{ac}(t)$ es el coeficiente dinámico de absorción de la luz debido a la fluctuación del flujo sanguíneo (latido cardíaco), y $d$ es la longitud de la trayectoria de la luz.
 
-Los videos deepfake (por ejemplo, el intercambio de rostros conocido como FaceSwap, o sincronizar el movimiento de los labios con un audio en Lip-sync) persiguen el realismo visual fotograma a fotograma, pero **no pueden reproducir los minúsculos cambios en el flujo sanguíneo (señal cardíaca) a lo largo del eje temporal.** Por lo tanto, si se intenta extraer una señal de rPPG de un video deepfake, se obtendrá una señal antinatural y llena de ruido, muy diferente de un ritmo cardíaco humano natural (que normalmente es un ciclo regular en el rango de 60 a 100 lpm).
+No se garantiza que una señal de pulso facial se conserve como señal biológica coherente en un video; los resultados varían según el método de manipulación y las condiciones del video. Una señal rPPG débil por sí sola no demuestra que un video sea falso. También se han publicado ataques que engañan la estimación del pulso mediante cambios digitales periódicos en el video o iluminación periódica, por lo que las evaluaciones deben considerar la iluminación, el movimiento, la compresión y otras condiciones.
 
 ```mermaid
 flowchart LR
@@ -141,10 +146,10 @@ flowchart LR
     R --> S["Agrupamiento Espacial (Spatial Pooling)"]
     S --> B["Filtro Pasa Banda"]
     B --> H["Señal de Latido Cardíaco"]
-    H --> A["Clasificación Falso/Real"]
+    H --> A["Evaluación complementaria con otras pruebas"]
 ```
 
-A continuación se muestra un ejemplo de implementación conceptual en Python de una canalización (pipeline) para extraer señales rPPG de un video.
+El siguiente ejemplo crea una serie temporal sencilla de color a partir de un video. Omite el seguimiento de la región facial, la corrección de iluminación y la lectura de la frecuencia real de fotogramas de la cámara; no sirve para uso médico ni para clasificar medios como auténticos o falsos.
 
 ```python
 import cv2
@@ -166,8 +171,8 @@ def extract_rppg_signal(video_path):
         h, w = frame.shape[:2]
         roi = frame[int(h*0.3):int(h*0.6), int(w*0.4):int(w*0.6)]
         
-        # 2. Extracción del canal Verde desde el espacio RGB
-        # Porque la hemoglobina de la sangre es la que más absorbe la luz verde
+# OpenCV usa el orden BGR por defecto; el índice 1 selecciona el canal verde
+# Algunos métodos rPPG usan el canal verde; la calidad de la señal depende de las condiciones de grabación
         g_channel = roi[:, :, 1]
         
         # 3. Agrupamiento espacial (cálculo del valor medio)
@@ -190,39 +195,39 @@ def extract_rppg_signal(video_path):
     
     return filtered_signal
 
-# Se analiza el espectro de frecuencia de la 'filtered_signal' extraída y,
-# si no hay un pico claro (latido cardíaco), se determina que es muy probable que sea un deepfake.
+# No se debe usar esta serie temporal por sí sola para evaluar la salud ni decidir si un video es falso.
+# Las evaluaciones de investigación usan varias señales y condiciones, incluidos datos desconocidos y tasas de falsos positivos.
 ```
 
 ---
 
 # 4. El interminable juego del "gato y el ratón": Aprendizaje antagónico y técnicas de evasión
 
-Como hemos presentado, existen tecnologías forenses avanzadas como el análisis de frecuencia y las señales biológicas (rPPG). Sin embargo, en el mundo de la IA, no existe una "barrera absoluta". Cuando se publica un artículo científico sobre una tecnología de detección, los atacantes (los creadores de deepfakes) mejoran inmediatamente sus modelos generativos para evadir ese detector.
+El análisis de frecuencia y el rPPG son métodos de investigación, no detectores universales. Su rendimiento puede cambiar según el método de generación, y el procesamiento habitual, como la compresión o la edición, puede debilitar los indicios. También puede intentarse un procesamiento diseñado para evadir detectores; por eso, las evaluaciones deben incluir generadores desconocidos y condiciones reales.
 
-Por ejemplo, supongamos que un detector descubre un deepfake identificando "anomalías en el dominio de la frecuencia". El atacante **incorporará ese mismo detector como un nuevo "Discriminador" de su GAN**, y volverá a entrenar el Generador. Entonces, el Generador evolucionará para generar imágenes que sean "indistinguibles de las imágenes naturales, incluso en el dominio de la frecuencia".
+Se han estudiado ataques que debilitan las características usadas por los detectores o añaden otras señales. Sin embargo, incorporar un detector concreto como discriminador de un GAN no es una receta general para eludir la detección. Que un ataque funcione depende del modelo, los datos y el detector objetivo.
 
-Además, ya se han reportado investigaciones (Anti-Forensics) que intentan engañar a los sistemas de detección basados en rPPG agregando intencionalmente "fluctuaciones microscópicas de color (señales cardíacas falsas)" artificiales al video durante el posprocesamiento.
+Por ejemplo, Speth y sus coautores describieron experimentos que engañaban la estimación rPPG mediante perturbaciones digitales periódicas en videos faciales o iluminación LED periódica. Estos resultados muestran ataques en condiciones concretas; no demuestran que todos los métodos rPPG puedan engañarse de la misma manera.
 
 La detección y la generación están literalmente envueltas en un interminable juego del gato y el ratón (Cat-and-Mouse Game) de "el escudo y la lanza". Por este motivo, se señala que un enfoque basado únicamente en analizar los datos de salida (imágenes o videos) a posteriori para determinar su autenticidad (detección pasiva) terminará llegando a su límite.
 
 ---
 
-# 5. La medida fundamental: Certificación de procedencia y el marco C2PA
+# 5. Información de procedencia y el marco C2PA
 
-A medida que la detección a posteriori llega a su límite, lo que se está promoviendo rápidamente en todo el mundo es un enfoque defensivo activo que garantice criptográficamente el "origen (Provenance)" de los datos. La Coalición **C2PA (Coalition for Content Provenance and Authenticity)** es la encargada de construir el marco de referencia mundial para ello.
+C2PA (Coalition for Content Provenance and Authenticity) publica una especificación abierta para registrar y verificar la procedencia de los medios. Se distingue de la detección pasiva: C2PA trata información firmada sobre el origen y las ediciones de un recurso. La información de procedencia, por sí sola, no demuestra que el contenido sea verdadero.
 
-C2PA es un consorcio fundado por empresas líderes como Adobe, Microsoft, Intel, BBC y Sony, que ha desarrollado especificaciones técnicas para incrustar el historial de procedencia del contenido digital (quién, cuándo, con qué cámara se tomó y qué ediciones se han realizado) en el contenido mismo de una forma inalterable.
+Según la especificación C2PA, las declaraciones sobre el origen o los cambios de un recurso pueden reunirse en un manifiesto y vincularse al recurso mediante hashes y una firma digital. La información incluida depende de la implementación y de las declaraciones proporcionadas; no siempre contiene la identidad real del creador ni un historial completo. La firma ayuda a verificar la integridad del registro y su vínculo con el recurso, pero no garantiza que las declaraciones sean verdaderas.
 
 ## 5.1 Cómo funciona C2PA
 
-La tecnología central de C2PA es la firma digital mediante Infraestructura de Clave Pública (PKI) y el enlace (binding) de los hashes del contenido.
+C2PA utiliza [firmas digitales basadas en criptografía de clave pública](https://kenji.blog/es/p/modern-cryptography-public-key-hash-signature/) y hashes de contenido para vincular información de procedencia a un recurso.
 
-1. **Generación de metadatos (Manifest)**: En el momento en que se toma una foto con una cámara, o cuando se edita con software, se genera un metadato llamado "Manifiesto (Manifest)" que incluye el historial de esas acciones, la información del dispositivo y la información del creador.
-2. **Firma criptográfica ([Digital Signature](https://kenji.blog/es/p/modern-cryptography-public-key-hash-signature/))**: Se aplica una firma digital sobre el Manifiesto y sobre el valor hash de la propia imagen (un resumen de los datos de los píxeles), utilizando claves privadas de hardware o software.
-3. **Incrustación en el activo (Asset)**: El manifiesto firmado (C2PA Credential) se incrusta en la información de la cabecera del formato del archivo, como JPEG o MP4.
+1. **Creación del manifiesto**: Una cámara o un programa compatible registra en un manifiesto C2PA las declaraciones proporcionadas sobre el origen o las ediciones. Los campos varían según la herramienta y el flujo de trabajo.
+2. **Firma criptográfica**: Los hashes y una [firma digital](https://kenji.blog/es/p/modern-cryptography-public-key-hash-signature/) permiten que una herramienta de verificación compruebe el vínculo entre el manifiesto y el recurso.
+3. **Almacenamiento y referencia**: El manifiesto suele incrustarse en el recurso, pero según el formato o el servicio también puede almacenarse o referenciarse en otro lugar. Los metadatos también pueden eliminarse.
 
-Si un atacante altera parte de la imagen o intenta añadir metadatos falsos a una imagen generada por IA, el valor hash de la propia imagen cambiará, por lo que fallará la verificación de la firma digital y la manipulación se detectará al instante.
+Una herramienta de verificación puede revisar un manifiesto disponible y su vínculo criptográfico con el recurso, e informar si la firma o el registro cambiaron desde su creación. Los datos C2PA son opcionales; pueden eliminarse o no actualizarse si se edita el recurso con una herramienta incompatible. Una firma válida no demuestra que las afirmaciones del manifiesto sean verdaderas.
 
 ```mermaid
 flowchart TD
@@ -234,11 +239,11 @@ flowchart TD
     V --> U["Interfaz de Credenciales de Contenido"]
 ```
 
-## 5.2 Visualización mediante el icono "Content Credentials"
+## 5.2 Consulta de Content Credentials
 
-En los sistemas que cumplen con el estándar C2PA, cuando los usuarios ven una imagen en redes sociales o sitios de noticias, aparecerá un icono "CR (Content Credentials)" en la esquina de la imagen. Al hacer clic en él, cualquier persona puede verificar de forma transparente el historial de la imagen: si "fue generada por IA", "fue tomada por una cámara real" o "si se ajustó el color en Photoshop".
+Las aplicaciones y herramientas de verificación compatibles con C2PA pueden mostrar el estado de la firma y la procedencia registrada. La presentación varía según el servicio; no existe un distintivo universal en todas las publicaciones de redes sociales o imágenes. La ausencia de Content Credentials no demuestra que una imagen sea falsa. La información de procedencia es opcional y, si se eliminan los metadatos, algunos mecanismos de credenciales duraderas pueden ayudar a recuperar el registro asociado.
 
-Actualmente, los principales proveedores de IA, como OpenAI (DALL-E 3) y Google, han comenzado a adjuntar metadatos C2PA a las imágenes que generan, y fabricantes de cámaras como Leica y Sony también están avanzando en la implementación de funciones de firma C2PA a nivel de hardware. El paradigma de la sociedad está cambiando de "detectar lo falso" a "probar que es auténtico (enfoque de Zero-Trust)".
+C2PA no certifica automáticamente que algo sea «real». Ofrece información para evaluar una firma, quién firmó el registro y qué procedencia se anotó. La procedencia por sí sola no permite saber qué muestra una imagen, si un pie de foto es exacto o si el contexto de grabación es verídico.
 
 ---
 
@@ -249,19 +254,25 @@ Las medidas tecnológicas (detectores de deepfakes y la certificación de proced
 En la era de la IA, la "alfabetización informacional" de próxima generación implica tener las siguientes actitudes:
 
 1. **Evitar la difusión impulsiva (Stop and Think)**
-   Cuando te encuentres con imágenes impactantes o contenidos que provoquen ira (información que apela a las emociones), debes detenerte un momento y evitar dar retuit o compartir inmediatamente. El objetivo principal de los creadores de deepfakes es "hackear" las emociones humanas para difundir información.
+   Ante imágenes impactantes o contenidos que provoquen ira, conviene detenerse antes de compartirlos y comprobar su contexto. Algunas campañas buscan provocar una reacción emocional para ampliar su difusión, pero los motivos varían según cada caso.
 2. **Verificar el "origen" de la información (Verify the Source)**
-   ¿La información proviene de un medio de comunicación confiable? ¿Se le ha adjuntado una prueba de procedencia como C2PA (Content Credentials)? Es importante cultivar el hábito de cotejar (cross-check) la fuente de la información.
+   ¿Publicó la información un medio de comunicación fiable? Si hay información de procedencia, comprueba quién registró qué y si la firma se verifica; después, contrástala con fuentes independientes y fiables. No decidas la autenticidad únicamente por la ausencia de esos datos.
 3. **Escepticismo saludable de que "todo podría ser falso" (Healthy Skepticism)**
-   No es necesario ser pesimista, pero debemos descartar el sentido común del pasado que decía "el video es igual a los hechos". Tenemos que consumir la información asumiendo que vivimos en una era en la que todo —audio, video y texto— puede falsificarse fácilmente.
+   El audio, el video y el texto pueden editarse o sintetizarse, pero no conviene asumir que todo se puede falsificar fácilmente; evalúa las pruebas y la fuente de cada afirmación.
 
 # Conclusión
 
-La evolución de la tecnología de IA ha abierto la caja de Pandora. Ya es imposible erradicar la tecnología en sí que genera los deepfakes.
+A medida que se extiende el uso de la IA generativa, también es necesario abordar los riesgos de los medios sintéticos y manipulados.
 
-Sin embargo, como se explicó en este artículo, los ingenieros están enfrentando la amenaza de las noticias falsas a través de diversos enfoques, como el análisis de frecuencia, la detección de señales biológicas y la certificación de procedencia basada en criptografía (C2PA). Al combinar este "escudo técnico (medidas defensivas)" con el "escudo social" que es la "alfabetización informacional" de cada uno de nosotros, deberíamos ser capaces de surfear la ola de ficciones que trae la IA y proteger el valor de la verdad.
+La investigación sobre análisis de frecuencia y rPPG estudia indicios en condiciones concretas, mientras que C2PA proporciona información para verificar la procedencia de los medios. Ninguno de estos métodos garantiza por sí solo la verdad. Conviene combinar datos de origen, registros, información periodística independiente y fuentes primarias, distinguiendo los hechos confirmados de las incertidumbres.
 
 Precisamente porque vivimos en una era en la que la línea entre la realidad y la ficción se desvanece, la "voluntad" humana de intentar discernir la verdad se vuelve más importante que nunca.
 
+---
 
+## Referencias
 
+- National Institute of Standards and Technology (NIST), [Understanding the Gaps: A Study on Deepfake Detection Challenges](https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=959128).
+- C2PA, [C2PA and Content Credentials Explainer](https://spec.c2pa.org/specifications/specifications/2.4/explainer/).
+- C2PA, [Frequently Asked Questions](https://c2pa.org/faqs/).
+- Speth et al. (2022), [Digital and Physical-World Attacks on Remote Pulse Detection](https://openaccess.thecvf.com/content/WACV2022/papers/Speth_Digital_and_Physical-World_Attacks_on_Remote_Pulse_Detection_WACV_2022_paper.pdf).

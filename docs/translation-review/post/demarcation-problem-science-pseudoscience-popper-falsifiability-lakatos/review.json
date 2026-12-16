@@ -1,0 +1,512 @@
+{
+  "version": 1,
+  "article": "post/demarcation-problem-science-pseudoscience-popper-falsifiability-lakatos",
+  "reviews": {
+    "post/demarcation-problem-science-pseudoscience-popper-falsifiability-lakatos/index.es.md": {
+      "source": "post/demarcation-problem-science-pseudoscience-popper-falsifiability-lakatos/index.ja.md",
+      "sourceHash": "4f6b96911b5f4b605c694b21986a41d0da8f2aeb6118f538eb47f209d96bb683",
+      "translationHash": "654201fa3c52ecc3a146f61405caf38c79bb99583b0920cc965dcafd2f2e8a44",
+      "reviewedAt": "2026-12-02",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the complete Spanish article with the current Japanese source and English edition, expanded the formerly abbreviated chapters 4–8 and conclusion, and aligned all 45 bibliography entries. Reviewed meaning, terminology, equations, translated Mermaid diagrams, and link targets; recorded endpoint access uncertainty separately.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the introduction, sections 1.1–8.3, chapter 7 comparison, conclusion, and bibliography against the current Japanese and English editions. Expanded the previous abbreviated Spanish draft to the same 11 H2/19 H3 article outline. Preserved qualifications on legal cases, replication samples, model-dependent physics claims, and the non-consensus conclusion."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Spanish use of problema de la demarcación, falsabilidad/contrastabilidad, hipótesis auxiliares, anomalía, paradigma, inconmensurabilidad, núcleo firme, cinturón protector, heurísticas, desplazamiento progresivo/degenerativo, replicación, and Bayesian terms across sections."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the article’s displayed equations and inline notation for induction, Newtonian/relativistic examples, modus tollens, falsifiers, Duhem–Quine conjunction, Bayes with background knowledge B, and Planck energy. Nine display equations are present; display delimiters are balanced. Kept numerical distinctions including 38/43 arcseconds, 6/53, replication percentages, 30C/10^-60, and 10^500 aligned to the source scope."
+        },
+        "code": {
+          "status": "checked",
+          "note": "The article has no executable code. Translated both Mermaid diagrams and checked that their nodes and conceptual relationships align with the Japanese/English diagrams; both Mermaid blocks are present and fenced."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared the 45-entry Spanish bibliography and its 31 unique external URLs against the Japanese and English editions; all URL sets match exactly. No Markdown inline/local links occur in the article body. Read-only HEAD checks returned 200 for 19 URLs; 9 returned 403 and 3 failed TLS verification in this runtime, so those 12 destination results remain inconclusive rather than being labeled dead."
+        }
+      },
+      "limitations": [
+        "AI review only; no independent human native-Spanish linguistic review has been completed.",
+        "Twelve external destinations were inconclusive in this runtime (nine HTTP 403 and three TLS certificate verification errors); no confirmed dead destination was found, but browser-level access/content checks remain outstanding.",
+        "The bibliography URL set matches the source editions, but this record does not claim a separate line-by-line audit of every citation-to-claim relationship.",
+        "No generated-site build, visual/browser review, publication, or post-publication check has been performed.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/demarcation-problem-science-pseudoscience-popper-falsifiability-lakatos/index.en.md": {
+      "source": "post/demarcation-problem-science-pseudoscience-popper-falsifiability-lakatos/index.ja.md",
+      "sourceHash": "4f6b96911b5f4b605c694b21986a41d0da8f2aeb6118f538eb47f209d96bb683",
+      "translationHash": "86abef9d4bf8c4e006e5a5ee5428c12f2cd9f3a17c9a513a7c194c8d08ef4f35",
+      "reviewedAt": "2026-12-10",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Consolidated the full set of Japanese/English section reviews dated 2026-12-02 against the current exact editions. Reviewed all article prose, claims, terminology, equations, table, two Mermaid diagrams, and the full bibliography; corrected source/translation discrepancies found in the recorded section reviews. On 2026-12-10, a duplicated closing paragraph in section 3.2 was removed and that section was rechecked against Japanese; the evidence now points to the corrected exact revision. On 2026-12-10, corrected a logical-label error in section 3.1: the prose now distinguishes failure of an auxiliary assumption (¬A_i) from failure of the initial conditions (¬C_init), in line with the displayed disjunction and Japanese source.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Section-level records cover the introduction, sections 1.1–8.3 (including chapter 7 comparison), conclusion, and the argument/claim alignment. The current editions retain 11 H2 and 19 H3 headings. Key corrections cover Popper/verificationism, Duhem–Quine, historical astronomy, Kuhn/Lakatos, replication figures, the two US court cases, and contested physics claims. The duplicated closing paragraph in section 3.2 was removed during the 2026-12-10 recheck; the section now appears once. The section 3.1 prose/formula mismatch (initial conditions incorrectly labeled ¬A_i) was corrected against the Japanese source on 2026-12-10."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked terminology for falsifiability, corroboration and verisimilitude; auxiliary hypotheses and underdetermination; paradigm, normal science and incommensurability; research programmes and progressive/degenerating problemshifts; family resemblance, Bayesian confirmation, replication practices, and non-empirical theory assessment."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared logical and Bayesian expressions, modus-tollens conjunctions, statistical quantities, dilution scale, Planck-energy expression, and displayed numerical claims against the Japanese text and the article’s cited sources. Qualified formulas and numerical claims where the original wording overreached. Rechecked the section 3.1 disjunction: ¬H ∨ ¬A_i ∨ ¬C_init now matches the prose."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code is present. Both Mermaid diagrams were checked as translated conceptual maps; their labels and relationships are not presented as causal or as a settled philosophical synthesis."
+        },
+        "links": {
+          "status": "checked",
+          "note": "The current bibliography has 45 entries and 31 unique URLs, matching the Japanese and Spanish editions exactly. No Markdown body links are present. Read-only HEAD checks yielded 19 HTTP 200 responses; 9 HTTP 403 and 3 TLS verification failures are inconclusive, not confirmed dead links. The limitations are recorded in article progress."
+        }
+      },
+      "limitations": [
+        "AI review only; no independent human native-English editor has confirmed idiom, register, or terminology.",
+        "This record consolidates the section-level checks dated 2026-12-02 and is tied to the exact current hashes; a later change to either edition makes it stale.",
+        "Twelve external destinations were inconclusive in the runtime (nine 403 and three TLS certificate errors); browser/content-level checks remain outstanding.",
+        "No generated-site build, visual review, publication, or post-publication verification has been performed.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/demarcation-problem-science-pseudoscience-popper-falsifiability-lakatos/index.zh-cn.md": {
+      "source": "post/demarcation-problem-science-pseudoscience-popper-falsifiability-lakatos/index.ja.md",
+      "sourceHash": "4f6b96911b5f4b605c694b21986a41d0da8f2aeb6118f538eb47f209d96bb683",
+      "translationHash": "51868269683b1794bd6fd8e4297bee9344bd18cbe37ae1b06e8784b8657a87c1",
+      "reviewedAt": "2026-12-10",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Translated and compared the complete Simplified Chinese edition against the exact Japanese source and the reviewed English edition. Covered the introduction, sections 1.1–8.3, comparison table, conclusion, all 45 references, formulas, two Mermaid diagrams, terminology, and bibliography URL parity. Corrected the previously incomplete edition by adding chapters 4–8, conclusion, and references; no separate claim-by-claim audit of every citation target or destination was performed.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete article structure and claims in the Simplified Chinese edition with the Japanese source and reviewed English version, including all sections, historical examples, court holdings, replication figures, and qualifications for disputed physics claims. The edition now has 11 H2, 19 H3, and 2 H4 headings, matching JA/EN."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Reviewed consistent Chinese terminology for demarcation, falsifiability, corroboration, auxiliary hypotheses, underdetermination, paradigm/normal science, hard core/protective belt, heuristics, progressive/degenerating problemshifts, family resemblance, Bayesian confirmation, replication practices, and non-empirical theory assessment."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked logical notation, modus tollens and conjunctions, Bayesian expressions with background knowledge B, 30C dilution (10^-60), 38/43 arcseconds, 6/53 and replication percentages, and Planck energy against JA/EN. Nine display-math pairs are balanced; inline notation was retained. No rendered-equation browser check has been performed."
+        },
+        "code": {
+          "status": "checked",
+          "note": "There is no executable code. Both Mermaid diagrams are translated and their node relationships were compared with JA/EN; two Mermaid blocks are present and fenced."
+        },
+        "links": {
+          "status": "checked",
+          "note": "The Chinese bibliography contains all 45 entries and 31 unique external URLs; its URL set matches JA, EN, and ES. This confirms target parity, not destination health or every citation-to-claim relationship. Existing 2026-12-02 probes found 19 HTTP 200, 9 HTTP 403, and 3 TLS verification failures; the latter 12 remain inconclusive and were not re-probed in this review."
+        }
+      },
+      "limitations": [
+        "AI review only; no independent native Simplified Chinese editor has reviewed idiom, register, or terminology.",
+        "Bibliography entry and URL parity were checked; each external destination and each citation-to-claim relation was not independently verified in this pass. Twelve URLs remain inconclusive under the earlier checks (9 HTTP 403 and 3 runtime TLS verification failures).",
+        "No site build, rendered math/Mermaid browser inspection, publication, or post-publication verification has been performed.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/demarcation-problem-science-pseudoscience-popper-falsifiability-lakatos/index.zh-tw.md": {
+      "source": "post/demarcation-problem-science-pseudoscience-popper-falsifiability-lakatos/index.ja.md",
+      "sourceHash": "4f6b96911b5f4b605c694b21986a41d0da8f2aeb6118f538eb47f209d96bb683",
+      "translationHash": "48ba701c352849b47e011a364cbd8712cd86f7d7b21e31297f4f0e82758997ee",
+      "reviewedAt": "2026-12-10",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Expanded the Taiwan Traditional Chinese edition from a short draft to the full article using the already reviewed Simplified Chinese edition as the translation base, then converted and proofread Taiwan terminology against the exact Japanese source and English edition. Checked the introduction, sections 1.1–8.3, comparison table, conclusion, 45 references, formulas, two Mermaid diagrams, terminology, and URL-set parity. The conversion is AI-assisted; native human review remains outstanding.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Traditional Chinese edition with JA and the reviewed EN/ZH-CN editions, including all historical examples, legal scope, replication figures, and model-dependent physics qualifications. Heading structure matches the source (11 H2, 19 H3, 2 H4)."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Applied Taiwan-oriented Traditional Chinese conversion and manually corrected terms including Kuhnian paradigm to 典範, procedure to 程序, explanatory connections to 解釋連結, and replication crisis to 再現性危機. Also checked key terminology for falsifiability, auxiliary hypotheses, research programmes, Bayesian confirmation, and repeatability."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked logical notation, modus tollens and conjunctions, Bayesian expressions with B, dilution (30C/10^-60), 38/43 arcseconds, 6/53 and replication percentages, and Planck energy against JA/EN. Nine display-math pairs are balanced; no rendered browser check was performed."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code is present. Translated both Mermaid diagrams and compared their nodes and relationships with JA/EN; two Mermaid blocks are fenced."
+        },
+        "links": {
+          "status": "checked",
+          "note": "The edition has 45 references and 31 unique external URLs, matching JA/EN/ES/ZH-CN. This is URL-set parity only, not destination health or a complete citation-to-claim audit. Earlier endpoint checks found 19 HTTP 200, 9 HTTP 403, and 3 runtime TLS failures; 12 remain inconclusive and were not re-probed."
+        }
+      },
+      "limitations": [
+        "AI-only linguistic review; no independent Taiwan-native editor has checked idiom, register, or terminology.",
+        "This edition was derived from the reviewed zh-cn article with AI-assisted OpenCC conversion, followed by targeted regional terminology corrections; subtle regional phrasing may remain.",
+        "External destination health and every citation-to-claim relation have not been fully audited. Twelve URLs remain inconclusive under the earlier checks (9 HTTP 403, 3 TLS verification failures).",
+        "No site build, rendered math/Mermaid browser inspection, publication, or post-publication verification has been performed.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/demarcation-problem-science-pseudoscience-popper-falsifiability-lakatos/index.ko.md": {
+      "source": "post/demarcation-problem-science-pseudoscience-popper-falsifiability-lakatos/index.ja.md",
+      "sourceHash": "4f6b96911b5f4b605c694b21986a41d0da8f2aeb6118f538eb47f209d96bb683",
+      "translationHash": "58c03595e79bfd8c5f9dce9a46941f857b03b64f6f1caea2b69e8ef16e140350",
+      "reviewedAt": "2026-12-10",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Expanded the previously abbreviated Korean draft into the complete article and compared it section by section with the exact Japanese source and reviewed English edition. Covered the introduction, sections 1.1–8.3, comparison table, conclusion, 45 references, terminology, nine display-math pairs, both Mermaid diagrams, and 31-URL bibliography parity.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Korean article with JA and reviewed EN, including induction and verificationism, Popper and the 1919 eclipse, Duhem–Quine logic and planetary history, Kuhn/Lakatos, Feyerabend/Laudan, Bayesian and pluralist models, court decisions, bounded replication results, contested physics claims, and the qualified conclusion. Structure matches JA/EN (11 H2, 19 H3, 2 H4)."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Korean terms and consistent distinctions for 구획 문제, 검증주의/검증 가능성, 반증 가능성, 확증, 보조 가정, 과소결정성, 패러다임/정상과학/공약 불가능성, 견고한 핵/보호대/발견법, 진보·퇴행적 문제 전환, 가족 유사성, 베이즈 확증, 재현성, and 비경험적 이론 평가."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared nine display-math pairs and inline notation against JA/EN: universal-law examples, Einstein field and deflection formulas, affirming-the-consequent and modus-tollens forms, falsifier set, Duhem–Quine conjunction/disjunction, Bayes with background knowledge B, dilution 30C/10^-60, planetary residuals 38/43 arcseconds, 6/53 and replication percentages, and Planck energy. Delimiters are balanced; no rendered equation inspection was performed."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code is present. Both Mermaid diagrams were translated and compared as conceptual maps against JA/EN; two Mermaid blocks are fenced."
+        },
+        "links": {
+          "status": "checked",
+          "note": "The Korean bibliography has all 45 entries and 31 unique URLs, matching JA/EN/ES/zh-cn/zh-tw. This establishes URL-set parity, not destination health or every citation-to-claim relation. Prior endpoint probes returned 19 HTTP 200, 9 HTTP 403, and 3 TLS verification errors; 12 remain inconclusive and were not re-probed."
+        }
+      },
+      "limitations": [
+        "AI review only; no independent Korean native-language editor has checked idiom, register, or terminology.",
+        "Bibliography entry and URL parity were checked, but not every citation-to-claim relation or external destination. Twelve URLs remain inconclusive under the earlier probe (9 HTTP 403 and 3 runtime TLS verification errors).",
+        "No site build, rendered math/Mermaid browser inspection, publication, or post-publication verification has been performed.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/demarcation-problem-science-pseudoscience-popper-falsifiability-lakatos/index.pt.md": {
+      "source": "post/demarcation-problem-science-pseudoscience-popper-falsifiability-lakatos/index.ja.md",
+      "sourceHash": "4f6b96911b5f4b605c694b21986a41d0da8f2aeb6118f538eb47f209d96bb683",
+      "translationHash": "52e630466da5ed639e88c4f2e2261b85e0c2eb9925636ffa411a1507c2a88b75",
+      "reviewedAt": "2026-12-10",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the complete Portuguese edition with the current Japanese source and reviewed English edition. The formerly abbreviated draft was expanded through sections 1.1–8.3, the comparison table, conclusion, and all 45 references. Reviewed meaning, terminology, equations, translated diagrams, and bibliography URL parity; repaired malformed Mermaid fences before recording this exact revision. On 2026-12-12, restored the original Portuguese front matter from the repository baseline because Hugo could not parse the orphan delimiter; preserved the article body byte-for-byte from its pre-repair state and refreshed the exact-file hash.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the introduction, sections 1.1–8.3, chapter 7 comparison, and conclusion against the current Japanese and English editions. Confirmed the full 11 H2/19 H3 outline and preserved qualifications on historical cases, replication samples, model-dependent physics claims, and the non-consensus conclusion."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Portuguese terminology for problema da demarcação, falseabilidade, hipóteses auxiliares, anomalia, paradigma, incomensurabilidade, núcleo firme, cinturão protetor, heurísticas, programas de pesquisa progressivos/regressivos, replicação, and Bayesian concepts across the article."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared logical and Bayesian expressions, modus-tollens conjunctions, statistical quantities, dilution scale, Planck-energy expression, and displayed numerical claims against the Japanese and English editions. Nine displayed-equation pairs are present; all 18 dollar delimiters are balanced."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code is present. Checked both translated Mermaid concept diagrams and their node relationships; both opening fences and closing fences are now valid."
+        },
+        "links": {
+          "status": "checked",
+          "note": "The Portuguese bibliography contains all 45 entries and the same 31 unique external URLs as the Japanese and English editions. No Markdown inline or local links occur in the body. Earlier read-only HEAD checks yielded 19 HTTP 200 responses, 9 HTTP 403 and 3 TLS verification failures; the latter 12 destination states remain inconclusive and were not re-probed in this review."
+        }
+      },
+      "limitations": [
+        "AI review only; no independent human native-Portuguese linguistic review has been completed.",
+        "Twelve external destinations were inconclusive in the earlier runtime probe (nine HTTP 403 and three TLS verification errors); browser-level access and content checks remain outstanding.",
+        "The bibliography URL set matches the source editions, but this review does not claim a separate line-by-line audit of every citation-to-claim relationship.",
+        "No generated-site build, visual/browser review, publication, or post-publication check has been performed.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ],
+      "metadataRepair": {
+        "date": "2026-12-12",
+        "scope": "Restored title, description, slug, date, image, categories, tags, math, and draft metadata from the repository baseline. Article body was preserved unchanged. This was a YAML/build repair; semantic review date remains 2026-12-10."
+      }
+    },
+    "post/demarcation-problem-science-pseudoscience-popper-falsifiability-lakatos/index.de.md": {
+      "source": "post/demarcation-problem-science-pseudoscience-popper-falsifiability-lakatos/index.ja.md",
+      "sourceHash": "4f6b96911b5f4b605c694b21986a41d0da8f2aeb6118f538eb47f209d96bb683",
+      "translationHash": "f4c0b85bdf46f36b607ad0c03c08d5595336c4e3a328c79cfc049ee0f7571f2a",
+      "reviewedAt": "2026-12-10",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Completed and manually post-edited the full German article against the exact current English bridge edition, whose AI review is recorded against this Japanese source revision. Covered the introduction, sections 1.1–8.3, comparison table, conclusion, equations, both Mermaid diagrams, and all 45 bibliography entries. Corrected mistranslations and retained qualifications in the 1919 eclipse account, Popper’s logical examples, Duhem–Quine argument, Kuhn/Lakatos, court decisions, replication figures, and theoretical-physics debate.",
+      "bridgeEdition": {
+        "path": "post/demarcation-problem-science-pseudoscience-popper-falsifiability-lakatos/index.en.md",
+        "sha256": "5c9afb8dc3d715ab93191bfe7b1c449eba4dbdc9f040fe202714e759e1508b4f"
+      },
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full German text, including introduction, sections 1.1–8.3, chapter 7 table, and conclusion, with the exact reviewed English bridge edition. Checked claim scope and qualifications for Popper’s 1919 recollection and eclipse data, Duhem–Quine, Kuhn/Lakatos, the two US court decisions, the 100-study and 6/53 replication examples, and string/multiverse claims. The English bridge edition has an existing AI review tied to the same current Japanese source hash."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Reviewed German use of Abgrenzungsproblem, Falsifizierbarkeit, Basissatz, Bewährung, Wahrheitsähnlichkeit, Hilfshypothese, harter Kern, Schutzgürtel, positive/negative Heuristik, progressive/degenerative Problemverschiebung, Normalwissenschaft, Paradigma, Inkommensurabilität, Replikationskrise, and Bayesian terminology across the article."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the logical and Bayesian expressions, Planck energy, dilution exponent 10^-60, 10^500 landscape estimate, replication figures, 38/43 arcseconds distinction, and other numerical claims. The article contains nine balanced displayed-equation pairs; all math delimiters are balanced."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code is present. Localized both Mermaid diagrams and checked their node relationships against the source: the Duhem–Quine conjunction/test/disjunction and research-programme paths, and the historical-to-pluralist frameworks map."
+        },
+        "links": {
+          "status": "checked",
+          "note": "The German bibliography retains all 45 entries and exactly the same 31 unique external URLs as the Japanese and English editions. Earlier HEAD probes reported 19 HTTP 200, 9 HTTP 403, and 3 TLS verification failures; the latter 12 destinations remain inconclusive and were not re-probed for this review."
+        }
+      },
+      "limitations": [
+        "AI review only; no independent native-German linguistic review has been completed.",
+        "The English edition was used as the translation bridge; the existing English AI review is tied to the same Japanese source hash. No separate line-by-line German-to-Japanese audit beyond that bridge and the recorded section checks is claimed.",
+        "Twelve external destinations remain inconclusive from the earlier probe (nine HTTP 403 and three TLS verification failures); URL-set parity does not establish destination health or claim-to-citation validity.",
+        "No local generated-site build, visual/browser review, publication, or post-publication verification has yet been completed.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/demarcation-problem-science-pseudoscience-popper-falsifiability-lakatos/index.fr.md": {
+      "source": "post/demarcation-problem-science-pseudoscience-popper-falsifiability-lakatos/index.ja.md",
+      "sourceHash": "4f6b96911b5f4b605c694b21986a41d0da8f2aeb6118f538eb47f209d96bb683",
+      "translationHash": "37bf7469d0931566e65a69c38e72faeab22dceb781419cc0a1a00a2c24bee829",
+      "reviewedAt": "2026-12-10",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Reviewed the complete French article against the current Japanese source and the current reviewed English bridge. Corrected confirmed translation defects and checked the full article structure, terminology, mathematical notation, diagrams, references, and URL-set parity.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the introduction, sections 1.1–8.3, comparison table, conclusion, and qualifications against the Japanese source and reviewed English bridge; corrected the 30C dilution error, the Laudan court-case explanation, Popper/Kuhn/Lakatos qualifications, and other identified translation defects."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Reviewed French terms across the complete article, including problème de démarcation, réfutabilité, énoncé de base, corroboration, noyau dur, ceinture de protection, science normale, and programmes de recherche."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified nine displayed equation blocks against the English bridge and source argument; checked logical inference labels, predicates, units, Bayesian expression, 30C dilution notation, and formula delimiters."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The article contains no executable code examples. Both Mermaid diagrams were translated while preserving graph structure and were checked as article content."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Verified 45 bibliography entries and exact parity of 31 unique URLs against the current Japanese and English editions. This records URL-set parity only, not destination health or claim-to-source validity."
+        }
+      },
+      "limitations": [
+        "AI review only; no independent native-French proofreader has checked the article.",
+        "The reviewed English edition served as a bridge and is itself tied to the same current Japanese source hash; no claim of independent external subject-matter review is made.",
+        "Twelve URLs remain inconclusive from prior checks (nine returned HTTP 403 and three had TLS verification failures); this review does not establish destination health or citation support.",
+        "No generated-site build, browser rendering, publication, or post-publication verification has been completed.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/demarcation-problem-science-pseudoscience-popper-falsifiability-lakatos/index.ru.md": {
+      "source": "post/demarcation-problem-science-pseudoscience-popper-falsifiability-lakatos/index.ja.md",
+      "sourceHash": "4f6b96911b5f4b605c694b21986a41d0da8f2aeb6118f538eb47f209d96bb683",
+      "translationHash": "9774dbd06d15ba6bdff2c2a2e217d0e015db658c90f059adfb89d34e34caba35",
+      "reviewedAt": "2026-12-10",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Reviewed the complete Russian article against the current Japanese source and the reviewed English bridge. Corrected verified translation errors and checked terminology, equations, diagrams, references, and URL-set parity.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the introduction, sections 1.1–8.3, comparison table, and conclusion with the Japanese source via the reviewed English bridge. Corrected confirmed defects in the induction argument, Popper’s logical examples, Duhem–Quine conjunction, Lakatos terminology, the 30C dilution, court-case description, replication metrics, and theory-physics qualifications."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Reviewed terminology across the article, including problem of demarcation, falsifiability, basic statements, corroboration, normal science, paradigm, hard core, protective belt, heuristics, and progressive/degenerating research programmes."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked nine displayed-equation blocks, inline math delimiters, inference labels, formula predicates and units, 30C dilution notation, and Bayesian expression against the reviewed English bridge and source argument."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The article contains no executable code snippets. Both Mermaid diagrams were localized and their graph structure was checked against the English edition."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Verified 45 bibliography entries and exact parity of 31 unique URLs against the Japanese and English editions. This does not establish destination health or claim-to-source validity."
+        }
+      },
+      "limitations": [
+        "AI review only; no independent native-Russian proofreader has checked the article.",
+        "The reviewed English edition served as a bridge and is tied to the same current Japanese source hash; no independent external subject-matter review is claimed.",
+        "Twelve URLs remain inconclusive from earlier checks (nine HTTP 403 and three TLS verification failures); destination health and claim-to-citation validity are not established.",
+        "Bibliographic titles are retained in their original language. No generated-site build, browser rendering, publication, or post-publication verification has been completed.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/demarcation-problem-science-pseudoscience-popper-falsifiability-lakatos/index.id.md": {
+      "source": "post/demarcation-problem-science-pseudoscience-popper-falsifiability-lakatos/index.ja.md",
+      "sourceHash": "4f6b96911b5f4b605c694b21986a41d0da8f2aeb6118f538eb47f209d96bb683",
+      "translationHash": "dd852c9a68cbfa78e3b8d8ba4d5d16b9b445f579ae4c6fc01affaa947c317a3f",
+      "reviewedAt": "2026-12-11",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the complete Indonesian article with the current Japanese source and reviewed English edition. Covered the introduction, sections 1.1–8.3, comparison table, conclusion, 45 references, nine displayed equation pairs, two translated Mermaid diagrams, terminology, and the exact 31-URL bibliography set. Corrected confirmed meaning and terminology issues found in the Indonesian working translation.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the introduction, sections 1.1–8.3, the five-framework comparison table, conclusion, and article claims against current Japanese and English editions. Corrected Humean appeal-to-past wording, Popper examples and logic, Duhem–Quine assumptions, Kuhn/Lakatos terminology, Laudan evidential-warrant wording, replication measures, and the conclusion. Review was AI-only."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Reviewed Indonesian terminology and consistency for masalah demarkasi, falsifiabilitas, koroborasi, hipotesis tambahan, sains normal, paradigma, inti keras, sabuk pelindung, heuristik, pergeseran masalah progresif/degeneratif, reprodusibilitas, and Bayesian terms."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared displayed formulas and inline notation against Japanese and English, including induction, universal laws, modus tollens, Duhem–Quine conjunctions, Popperian potential falsifiers, Bayesian probabilities with background knowledge B, and Planck energy. Nine display-math pairs are present and delimiters are balanced; checked the scoped 38/43 arcsecond values, 30C/10^-60, 6/53, replication percentages, and 10^500 estimate."
+        },
+        "code": {
+          "status": "checked",
+          "note": "The article contains no executable code. Both Mermaid diagrams were translated; the two fenced Mermaid blocks and their conceptual edges/relationships were preserved."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all 45 bibliography entries and 31 unique external URLs against Japanese and English; URL sets match exactly. Twelve destinations remain inconclusive from prior probes (nine HTTP 403 responses and three runtime TLS verification failures); this pass did not verify external destination health or every citation-to-claim relationship."
+        }
+      },
+      "limitations": [
+        "AI review only; no independent native-Indonesian editor has reviewed idiom, register, or terminology.",
+        "Bibliography entry and URL parity were checked, but each external destination and every citation-to-claim relation were not independently audited. Twelve URLs remain inconclusive (nine HTTP 403 and three runtime TLS verification failures).",
+        "No generated-site build, browser review, publication, or post-publication verification has been performed.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/demarcation-problem-science-pseudoscience-popper-falsifiability-lakatos/index.ar.md": {
+      "source": "post/demarcation-problem-science-pseudoscience-popper-falsifiability-lakatos/index.ja.md",
+      "sourceHash": "4f6b96911b5f4b605c694b21986a41d0da8f2aeb6118f538eb47f209d96bb683",
+      "translationHash": "bb5c3a7aefae298758136ae676cc0b50bc08fccf2bef899da2822ebe591740a8",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Expanded the previously abbreviated translation to a complete 32-heading draft and compared it with the exact reviewed English bridge and current Japanese source. Covered the introduction, chapters 1–8 (including the comparison table), conclusion, display equations, diagrams, terminology, and reference-list structure. Corrected verified omissions and equation/diagram discrepancies; the current edition retains the source’s qualifications and key numerical distinctions.",
+      "bridgeEnglishSource": "post/demarcation-problem-science-pseudoscience-popper-falsifiability-lakatos/index.en.md",
+      "bridgeEnglishHash": "86abef9d4bf8c4e006e5a5ee5428c12f2cd9f3a17c9a513a7c194c8d08ef4f35",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all 32 section headings and the complete translation draft with the reviewed English bridge (exact hash recorded) and the Japanese source. Expanded chapters 1–3; corrected the 1919 eclipse qualifications, Popper’s examples, the Duhem–Quine conjunction, Neptune/Vulcan account, and chapter 2 logic/verisimilitude. Checked the argument flow and caveats in chapters 4–8, the comparison table, and conclusion. Chapter 8 replication percentages and 6/53 result were checked against cited source summaries."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked consistent rendering of demarcation, falsifiability, corroboration, verisimilitude, basic statements, auxiliary hypotheses, underdetermination, paradigm, normal science, incommensurability, hard core/protective belt, heuristics, progressive/degenerating programmes, replication, and Bayesian confirmation."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all 9 display-equation blocks and relevant inline notation. Verified T* in Modus Tollens, auxiliary-assumption/initial-condition disjunction, background knowledge B in Bayes notation, Newton/Einstein examples, Planck energy, homeopathic 30C scale, Mercury ~38/~43 arcseconds, and the 97/36/39%, half-effect, and 6/53 replication distinctions. Candidate math delimiters are balanced. Targeted Hugo output contains KaTeX resources and preserves the article formula content; browser-side typesetting was not visually inspected. 2026-12-15 follow-up restored \\forall and verified local rendering."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable source code occurs in the article. Both Mermaid diagrams were replaced with translations of the exact source diagrams and checked for matching node identifiers, edges, and grouped nodes. Mermaid rendering has not been validated by a site build. Targeted Hugo HTML contains exactly two source-aligned Mermaid blocks; browser-side diagram rendering was not visually inspected."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all 45 bibliography entries and the set of 31 unique external URLs with the English/Japanese editions; URL sets match exactly. The earlier read-only probe had 19 HTTP 200 responses, 9 HTTP 403 responses, and 3 TLS verification failures; the latter 12 are inconclusive. No complete citation-to-claim audit is claimed. Generated Arabic/Hindi pages each contain 14 unique head <link rel=\"alternate\" hreflang> entries (13 languages plus x-default); the 13 language-switch <a hreflang> anchors are separate navigation links, not duplicate alternate tags."
+        }
+      },
+      "limitations": [
+        "AI review only; no independent native Arabic/Hindi editor has confirmed idiom, register, or terminology.",
+        "Twelve reference destinations remain inconclusive from the earlier runtime probe (nine HTTP 403 and three TLS errors); a 403/TLS failure is not treated as a confirmed dead link.",
+        "Reference URL-set parity was checked, but a line-by-line audit of every citation-to-claim relationship is incomplete.",
+        "A target-article-only Hugo build succeeded on 2026-12-12. The full-site build did not complete: Hugo memory reached about 9.6 GB before it was stopped. Browser-side formula/diagram rendering, deployment, and post-publication checks remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ],
+      "supplementalReview": {
+        "previousFullReview": {
+          "reviewedAt": "2026-12-12",
+          "translationHash": "fa2e1f4b9b5f9f271e167710121f81add334f2e1c331497ffbbc93a4972b60f9"
+        },
+        "reviewedAt": "2026-12-15",
+        "reviewer": "Codex (AI)",
+        "scope": "Restored the LaTeX command \\forall; checked the surrounding formula against the source and rendered all 13 editions locally.",
+        "browserReport": "docs/translation-review/post/demarcation-problem-science-pseudoscience-popper-falsifiability-lakatos/browser-report-supplement-20261215.json",
+        "repairReport": "docs/translation-review/control-character-repairs-20261215.json"
+      }
+    },
+    "post/demarcation-problem-science-pseudoscience-popper-falsifiability-lakatos/index.hi.md": {
+      "source": "post/demarcation-problem-science-pseudoscience-popper-falsifiability-lakatos/index.ja.md",
+      "sourceHash": "4f6b96911b5f4b605c694b21986a41d0da8f2aeb6118f538eb47f209d96bb683",
+      "translationHash": "e5ac9ca551eb164c5263a5d7ea439a55847e12809826cfe87003eec4163786a4",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Expanded the previously abbreviated translation to a complete 32-heading draft and compared it with the exact reviewed English bridge and current Japanese source. Covered the introduction, chapters 1–8 (including the comparison table), conclusion, display equations, diagrams, terminology, and reference-list structure. Corrected verified omissions and equation/diagram discrepancies; the current edition retains the source’s qualifications and key numerical distinctions.",
+      "bridgeEnglishSource": "post/demarcation-problem-science-pseudoscience-popper-falsifiability-lakatos/index.en.md",
+      "bridgeEnglishHash": "86abef9d4bf8c4e006e5a5ee5428c12f2cd9f3a17c9a513a7c194c8d08ef4f35",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all 32 section headings and the complete translation draft with the reviewed English bridge (exact hash recorded) and the Japanese source. Expanded chapters 1–3; corrected the 1919 eclipse qualifications, Popper’s examples, the Duhem–Quine conjunction, Neptune/Vulcan account, and chapter 2 logic/verisimilitude. Checked the argument flow and caveats in chapters 4–8, the comparison table, and conclusion. Chapter 8 replication percentages and 6/53 result were checked against cited source summaries."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked consistent rendering of demarcation, falsifiability, corroboration, verisimilitude, basic statements, auxiliary hypotheses, underdetermination, paradigm, normal science, incommensurability, hard core/protective belt, heuristics, progressive/degenerating programmes, replication, and Bayesian confirmation."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all 9 display-equation blocks and relevant inline notation. Verified T* in Modus Tollens, auxiliary-assumption/initial-condition disjunction, background knowledge B in Bayes notation, Newton/Einstein examples, Planck energy, homeopathic 30C scale, Mercury ~38/~43 arcseconds, and the 97/36/39%, half-effect, and 6/53 replication distinctions. Candidate math delimiters are balanced. Targeted Hugo output contains KaTeX resources and preserves the article formula content; browser-side typesetting was not visually inspected. 2026-12-15 follow-up restored \\forall and verified local rendering."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable source code occurs in the article. Both Mermaid diagrams were replaced with translations of the exact source diagrams and checked for matching node identifiers, edges, and grouped nodes. Mermaid rendering has not been validated by a site build. Targeted Hugo HTML contains exactly two source-aligned Mermaid blocks; browser-side diagram rendering was not visually inspected."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all 45 bibliography entries and the set of 31 unique external URLs with the English/Japanese editions; URL sets match exactly. The earlier read-only probe had 19 HTTP 200 responses, 9 HTTP 403 responses, and 3 TLS verification failures; the latter 12 are inconclusive. No complete citation-to-claim audit is claimed. Generated Arabic/Hindi pages each contain 14 unique head <link rel=\"alternate\" hreflang> entries (13 languages plus x-default); the 13 language-switch <a hreflang> anchors are separate navigation links, not duplicate alternate tags."
+        }
+      },
+      "limitations": [
+        "AI review only; no independent native Arabic/Hindi editor has confirmed idiom, register, or terminology.",
+        "Twelve reference destinations remain inconclusive from the earlier runtime probe (nine HTTP 403 and three TLS errors); a 403/TLS failure is not treated as a confirmed dead link.",
+        "Reference URL-set parity was checked, but a line-by-line audit of every citation-to-claim relationship is incomplete.",
+        "A target-article-only Hugo build succeeded on 2026-12-12. The full-site build did not complete: Hugo memory reached about 9.6 GB before it was stopped. Browser-side formula/diagram rendering, deployment, and post-publication checks remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ],
+      "supplementalReview": {
+        "previousFullReview": {
+          "reviewedAt": "2026-12-12",
+          "translationHash": "21dc501c27d806cf21934c00d8fc2683ddf517c7aa079255521b4899259b70b3"
+        },
+        "reviewedAt": "2026-12-15",
+        "reviewer": "Codex (AI)",
+        "scope": "Restored the LaTeX command \\forall; checked the surrounding formula against the source and rendered all 13 editions locally.",
+        "browserReport": "docs/translation-review/post/demarcation-problem-science-pseudoscience-popper-falsifiability-lakatos/browser-report-supplement-20261215.json",
+        "repairReport": "docs/translation-review/control-character-repairs-20261215.json"
+      }
+    }
+  },
+  "build": {
+    "date": "2026-12-16",
+    "reviewer": "Codex (AI)",
+    "reviewKind": "ai",
+    "command": "hugo --contentDir <temporary content directory containing these five reviewed article bundles> --destination <temporary output> --minify --disableKinds home,section,taxonomy,term,RSS,sitemap,robotsTXT",
+    "hugoVersion": "0.139.0 extended windows/amd64",
+    "result": "success",
+    "generatedLocalizedArticlePages": 13,
+    "staticHtmlChecks": "All localized routes passed language and canonical checks, unique hreflang links with local targets, image alt attributes, duplicate-ID checks, and replacement-character checks.",
+    "evidence": "docs/translation-review/post/demarcation-problem-science-pseudoscience-popper-falsifiability-lakatos/render-2026-12-16.json",
+    "limitations": [
+      "Build contained five isolated article bundles; not a full production-site build.",
+      "No browser, assistive-technology, deployed-page, or post-publication review was performed."
+    ]
+  },
+  "source": {
+    "file": "post/demarcation-problem-science-pseudoscience-popper-falsifiability-lakatos/index.ja.md",
+    "sha256": "4f6b96911b5f4b605c694b21986a41d0da8f2aeb6118f538eb47f209d96bb683"
+  }
+}

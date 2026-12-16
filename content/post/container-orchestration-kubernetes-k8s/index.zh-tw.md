@@ -10,7 +10,7 @@ image: eyecatch.jpg
 
 ## 前言：為什麼只有「容器」是不夠的？
 
-在現代軟體開發中，以 Docker 為代表的容器技術已成為不可或缺的存在。容器透過將應用程式及其相依性打包成單一映像檔，解決了長久以來「在開發環境能執行，但在正式環境卻無法執行」的問題，並帶來了壓倒性的「可攜性 (Portability)」。
+容器會將應用程式及其相依項目封裝成映像檔，有助於重現執行環境。但容器無法消除主機核心或外部服務等差異，也不保證開發與正式環境中的行為完全相同。
 
 然而，隨著系統成長並開始採用微服務架構，我們需要維運和管理數百、數千個容器。此時我們面臨的叢集管理挑戰如下：
 
@@ -26,9 +26,9 @@ image: eyecatch.jpg
 
 ## Kubernetes 的起源：Google 內部系統「Borg」
 
-Kubernetes 壓倒性的完成度與擴展性，源自於 Google 的內部系統「Borg」。為了支撐擁有數十億使用者的搜尋引擎、Gmail、YouTube 等服務，Google 每週都要啟動並管理數十億個容器。Kubernetes 便是以其核心系統 Borg 的設計理念與維運經驗為基礎，作為開源專案從零開始重新設計而成。
+Kubernetes受到 Google 內部叢集管理系統 Borg 的實務經驗影響，並於 2014 年以開源專案形式發布。它不是公開版 Borg，也不是對 Borg 的簡單重寫。常見的「每週啟動數十億個容器」說法缺乏明確的統計範圍與口徑，因此本文不採用此數字。
 
-Borg 開發者們帶入 Kubernetes 中最重要的典範之一，就是「宣告式 API (Declarative API)」與「協調迴圈 (Reconciliation Loop)」的概念。
+Borg 與 Omega 的維運經驗是 Kubernetes 發展背景的一部分。在 Kubernetes 中，使用者透過 API 物件宣告期望狀態，控制器則持續調整觀測到的狀態，使其逐步接近期望狀態。
 
 ### 宣告式 API (Desired State) 的設計理念
 
@@ -46,62 +46,67 @@ Kubernetes 大致可分為 **Control Plane (控制平面)** 與 **Worker Node (�
 
 ```mermaid
 graph TD
-    subgraph Control_Plane ["Control Plane (Master)"]
+    subgraph Control_Plane ["Control Plane"]
         API["kube-apiserver"]
-        ETCD["etcd (Key-Value Store)"]
+        ETCD["etcd (API data store)"]
         SCHED["kube-scheduler"]
         CM["kube-controller-manager"]
-        API -- "Read/Write" --> ETCD
+        API -- "Read/Write API data" --> ETCD
         API -- "Watch" --> SCHED
         API -- "Watch" --> CM
     end
 
     subgraph Worker_Node_1 ["Worker Node 1"]
         KLET1["kubelet"]
-        KPRX1["kube-proxy"]
-        POD1["Pod (Containers)"]
-        KLET1 -- "Manage" --> POD1
+        CRI1["CRI runtime"]
+        PROXY1["kube-proxy or network equivalent"]
+        POD1["Pod"]
+        API -- "Pod spec / status" --> KLET1
+        KLET1 -- "CRI" --> CRI1
+        CRI1 --> POD1
+        API -- "Service / EndpointSlice state" --> PROXY1
     end
 
     subgraph Worker_Node_2 ["Worker Node 2"]
         KLET2["kubelet"]
-        KPRX2["kube-proxy"]
-        POD2["Pod (Containers)"]
-        KLET2 -- "Manage" --> POD2
+        CRI2["CRI runtime"]
+        PROXY2["kube-proxy or network equivalent"]
+        POD2["Pod"]
+        API -- "Pod spec / status" --> KLET2
+        KLET2 -- "CRI" --> CRI2
+        CRI2 --> POD2
+        API -- "Service / EndpointSlice state" --> PROXY2
     end
-
-    API -- "Communicate" --> KLET1
-    API -- "Communicate" --> KLET2
 ```
 
 ### Control Plane：叢集的大腦
 
-Control Plane 是負責控制整個叢集的元件群。通常為了確保高可用性，會由多台伺服器組成。
+Control Plane 由提供及儲存叢集 API 狀態，並透過控制迴圈協調工作負載的元件組成。學習或小型叢集可以使用單一 Control Plane 節點；高可用部署則可將這些元件分散到多個節點。
 
 #### 1. kube-apiserver
-這是 Kubernetes 所有通訊的入口。使用者發出的 kubectl 指令 (API 請求) 或內部元件間的通訊，全都會經過這個 API Server。它會進行身分驗證、授權、驗證請求的妥當性，並對稍後提到的 etcd 進行資料的讀寫。
+此元件提供 Kubernetes API。kubectl 與叢集元件透過 API 請求讀取及變更叢集物件。API Server 負責身分驗證、授權與請求驗證，並將 API 資料持久化至 etcd。
 
 #### 2. etcd
-這是一個分散式且具備高可用性的 Key-Value 儲存系統。它是唯一一個會永久保存 Kubernetes 叢集「所有狀態 (元資料、設定資訊、運作狀況)」的資料庫。如果 etcd 的資料遺失，就意味著叢集死亡，因此需要嚴格的備份機制。
+用來保存 Kubernetes API 持久資料的一致性、高可用鍵值儲存系統。Secret 資料預設不會在 etcd 中加密；請啟用靜態資料加密、採用最小權限 RBAC，並保護 etcd 備份。
 
 #### 3. kube-scheduler
-它會偵測新建立 (尚未決定部署在哪個節點) 的 Pod，並計算各 Worker Node 的資源狀況 (CPU、記憶體、磁碟等) 以及使用者指定的限制條件 (例如希望這個 Pod 部署在配備 GPU 的節點上、希望部署在與某個特定 Pod 不同的節點上等)，進而分配最合適的節點。
+kube-scheduler 會監看尚未指派節點的 Pod。它根據資源需求與排程限制篩選節點，評估可行候選者後選出一個節點；這不代表它保證找到數學意義上的「最佳」節點。
 
 #### 4. kube-controller-manager
-它是各種控制器的集合體，負責監控叢集內的狀態，並填補期望狀態 (Desired State) 與當前狀態 (Current State) 之間的差異 (執行協調迴圈)。例如包含 Node Controller (偵測節點故障)、ReplicaSet Controller (維持指定數量的 Pod 正在執行)、Endpoint Controller (將 Service 與 Pod 關聯起來) 等。
+kube-controller-manager 會執行多個控制器，例如 Node Controller、ReplicaSet Controller，以及維護 Service 與 Pod 端點資料的 EndpointSlice Controller。控制器透過 API Server 讓觀測到的狀態逐漸接近期望狀態。
 
 ### Worker Node：工作負載的執行環境
 
 Worker Node 是實際執行應用程式容器 (Pod) 的伺服器。
 
 #### 1. kubelet
-這是在各節點上執行的「代理程式 (Agent)」。它會接收來自 API Server 的指示，並命令容器執行環境 (Container Runtime) 啟動或停止容器。此外，它也會進行容器的健康檢查 (Liveness Probe 與 Readiness Probe)，並定期向 API Server 回報自身節點與執行中 Pod 的狀態。
+每個節點上的代理程式會協調 Pod 規格與實際執行的容器。它透過 CRI 與執行環境通訊，並向 API Server 回報節點和 Pod 狀態。它也會執行探測：liveness 探測失敗可能使容器重新啟動；readiness 探測失敗則會讓它退出 Service 流量轉送目標。
 
 #### 2. kube-proxy
-這是在各節點上運作的網路代理程式，能在網路層級實現 Kubernetes 的「Service」抽象概念。它會操作 iptables 或 IPVS 等，將來自叢集內外的流量路由並進行負載平衡到合適的 Pod。
+kube-proxy 在每個節點管理規則，將送往 Service 虛擬 IP 的流量轉送至適當端點；它可以使用 iptables 或 nftables。並非每個叢集都必須執行 kube-proxy，提供等效功能的網路實作可以取代它。IPVS 模式已在 Kubernetes 1.35 中棄用。
 
 #### 3. Container Runtime
-這是實際執行容器處理程序的軟體。初期使用的是 Docker (dockershim)，但現在標準使用的是符合 CRI (Container Runtime Interface) 規範的 containerd 或 CRI-O 等。
+kubelet 透過 Container Runtime Interface（CRI）與 containerd 或 CRI-O 等執行環境通訊，以執行 Pod 中的容器。Kubernetes 內建的 dockershim 已於 v1.24 移除。若要使用 Docker Engine 作為執行環境，可選擇相容 CRI 的介接器 cri-dockerd。
 
 ---
 
@@ -114,20 +119,29 @@ Worker Node 是實際執行應用程式容器 (Pod) 的伺服器。
 
 在一個 Pod 內，可以包含一個以上的容器。同一個 Pod 內的容器群會共享以下資源：
 - **Network Namespace**: 相同的 IP 位址與連接埠空間 (可透過 localhost 互相通訊)
-- **Storage Volumes**: 掛載相同的磁碟區，可進行檔案共享
+- **Storage Volumes**：若在 Pod 規格中定義 Volume，並將它掛載到每個需要的容器，Pod 內的容器便能共享資料。Volume 不會自動掛載到所有容器。
 
 ### 邊車模式 (Sidecar Pattern)
 
 Pod 概念帶來的最大好處，就是實現了**邊車模式 (Sidecar Pattern)** 等容器設計模式。
 我們可以在不修改主要應用程式容器的情況下，將執行輔助任務 (如日誌傳輸、流量加密與代理、資料同步等) 的「邊車容器」附加在同一個 Pod 中。
 
-例如在服務網格 (Service Mesh，如 Istio) 中，Envoy 代理程式會作為邊車被注入到所有 Pod 內，在應用程式本身不知情的情況下，實現高階的流量控制與雙向 TLS 加密。
+在 Service Mesh 的 sidecar 模式中，可以將 Envoy 等 Proxy 加入 Pod，在不修改應用程式碼的情況下管理流量或提供雙向 TLS。並非所有 Service Mesh 都必須使用 sidecar，也有不使用 sidecar 的設計。
 
 ---
 
+## 官方文件
+
+- [Kubernetes 架構](https://kubernetes.io/docs/concepts/architecture/)
+- [控制器](https://kubernetes.io/docs/concepts/architecture/controller/)
+- [Pod](https://kubernetes.io/docs/concepts/workloads/pods/)
+- [容器執行環境](https://kubernetes.io/docs/setup/production-environment/container-runtimes/)
+- [Secret 安全最佳實務](https://kubernetes.io/docs/concepts/security/secrets-good-practices/)
+- [Service 與 Proxy](https://kubernetes.io/docs/reference/networking/virtual-ips/)
+- [Borg 與 Kubernetes](https://kubernetes.io/blog/2015/04/borg-predecessor-to-kubernetes/)
+
 ## 總結：基礎設施的抽象化與生態系
 
-Kubernetes 已超越了單純的容器管理工具，進化為將整體雲端基礎設施抽象化的「雲端原生時代作業系統」。無論底層基礎設施是 AWS、GCP 還是地端環境，開發者都能透過共通的 Kubernetes API 來操作基礎設施。
 
-從 Helm 的套件管理、ArgoCD 與 Flux 的 GitOps，到 Prometheus 的監控，以 Kubernetes 為中心已形成了一個龐大的生態系。
-雖然它的學習曲線絕不算平緩，但只要理解源自 Borg 的堅固架構與宣告式設計理念，它必定會成為穩定維運大規模且複雜系統的強大武器。
+Kubernetes 是以宣告方式管理容器化工作負載的平台。共用 API 有助於在不同環境間移動工作負載，但無法消除儲存、網路、身分識別或維運上的差異。可攜性也取決於雲端供應商專屬功能與系統設計。
+Helm、Argo CD 或 Flux、Prometheus 等工具形成了廣泛的生態系。Kubernetes 也有學習與維運成本，應依工作負載規模和需求評估是否適用。

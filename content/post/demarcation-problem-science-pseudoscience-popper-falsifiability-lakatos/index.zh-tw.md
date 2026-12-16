@@ -1,6 +1,6 @@
 ---
 title: "科學與偽科學的邊界在哪裡：從可證偽性到科學研究綱領"
-description: "從休謨歸納問題、卡爾·波普爾的可證偽性判準，到迪昂-蒯因論題、孔恩典範轉移、拉卡托斯科學研究綱領（硬核與保護帶），以及現代複製危機與多維家族相似性判準的深度科學哲學解析。"
+description: "從休謨歸納問題、卡爾·波普爾的可證偽性判據，到迪昂-蒯因論題、庫恩典範轉換、拉卡托斯科學研究綱領（硬核與保護帶），以及現代再現性危機與多維家族相似性判據的深度科學哲學解析。"
 slug: "demarcation-problem-science-pseudoscience-popper-falsifiability-lakatos"
 date: "2026-10-14T02:00:00+09:00"
 image: "eyecatch.jpg"
@@ -15,97 +15,437 @@ tags:
 math: true
 draft: false
 ---
-## 引言：1919年的維也納頓悟——劃界問題（Demarcation Problem）的誕生
+## 引言：為什麼要追問科學與偽科學的邊界
 
-在日常生活中，我們常常把「科學」當作「已被事實證明的絕對真理」的代名詞。然而，許多自稱「科學」的體系——如占星術、順勢療法、古代煉金術或某些宏大的歷史宿命論——同樣宣稱自己擁有海量的「經驗驗證案例」：占星師總能從星盤中為你昨天的遭遇找到完美解釋，陰謀論者也能把任何反面證據解釋為「陰謀掩蓋得太深」的明證。那麼，<strong>真正的經驗科學（Empirical Science）與偽科學（Pseudoscience）或非科學形上學之間的本質邊界究竟在哪裡？</strong>在科學哲學中，這被稱為<strong>劃界問題（The Demarcation Problem, *Abgrenzungsproblem*）</strong>。
+“科學的”一詞不只用來標記一個學科；在醫療、氣候政策、法庭、教育和研究經費分配等場合，它也可能傳達權威性與可信度。因此，追問一項主張由什麼證據和方法支援，具有實際意義。占星術、順勢療法、創世論、反疫苗說法或“量子療愈”的倡導者可能使用科學術語，但其動機與主張是否成立都應分別評估。
 
-20世紀初，以石里克、卡爾納普為代表的<strong>維也納學派（邏輯實證論 Logical Positivism）</strong>曾試圖用<strong>可證實性原則（Verificationism）</strong>來劃定邊界：一個命題只有當它能被感官經驗觀察所「證實」時，才具有科學意義。然而，這一標準很快撞上了18世紀哲學家大衛·休謨提出的<strong>休謨歸納問題（Problem of Induction）</strong>：任何科學定律都是全稱命題（例如「所有天鵝都是白的」或「所有質量都遵循萬有引力定律 $orall x\, P(x)$」）。無論我們觀察了一萬隻還是十億隻白天鵝，有限的經驗觀察永遠無法在演繹邏輯上證明一個無限域的全稱命題！如果以「完全證實」為標準，連牛頓力學和馬克士威電磁學都會被開除出科學殿堂。
+科學哲學把如何區分經驗科學與非科學，尤其是如何識別那些自稱科學、卻未充分遵守相關檢驗與批評規範的偽科學，稱為<strong>劃界問題（Demarcation Problem；德語：*Abgrenzungsproblem*）</strong>。把科學簡單說成基於客觀資料、把偽科學說成基於迷信，並不能呈現理論、證據與研究實踐之間的複雜關係。
 
-1919年5月29日，英國天文學家亞瑟·愛丁頓（Arthur Eddington）率隊在西非普林西比島觀測日全食，檢驗阿爾伯特·愛因斯坦廣義相對論做出的驚人定量預言：掠過太陽邊緣的星光將偏折 $1.75$ 角秒（牛頓引力理論僅給出 $0.875$ 角秒）。當時年僅17歲的維也納青年<strong>卡爾·波普爾（Karl Popper）</strong>深受震撼。他敏銳地意識到，愛因斯坦理論的偉大之處，不在於它能解釋已知現象，而在於它敢於把脖子伸到斷頭台上，做出一個<strong>一旦觀測不符就會令整個理論徹底破產的「高風險預言（Risky Prediction）」</strong>！
+被批評為偽科學的主張，其支持者有時會列舉觀察記錄或臨床個案。但個案數量本身並不能決定證據有多強。科學史上，當觀察與理論不符時，研究者有時不會立刻放棄理論，而會重新檢查輔助假設或測量方法。為解釋天王星軌道異常而提出的未知行星預測促成了海王星的發現；相較之下，為解釋水星近日點進動而尋找的火神星始終沒有被發現。這個對照說明，僅憑面對一次異常時的單一反應，無法區分科學研究與偽科學。
+
+本文從休謨的歸納問題和邏輯實證主義的可驗證性標準談起，再討論波普爾的可證偽性、迪昂—蒯因的欠決定論、庫恩的典範、拉卡托斯的科學研究綱領方法論，以及費耶阿本德和勞丹的批評。隨後還會考察家族相似性、多標準模型、貝葉斯確證、法庭上的科學爭議、可重複性爭論，以及弦理論和多重宇宙宇宙學的評估。通過這些討論，我們將看到單一劃界規則的侷限，並思考如何批判性地評估具體主張。
+
+---
+
+## 第1章：歸納問題與邏輯實證主義的可驗證性標準
+
+### 1.1 培根式歸納主義與休謨的懷疑論
+
+弗朗西斯·培根（Francis Bacon）提出過一種有影響力的探究方法：系統整理自然史，再逐步歸納出更一般的公理。不過，培根的方法並非簡單羅列個案，還包括有步驟的調查以及排除反例。這裡所說的是後來流行的簡化版<strong>歸納主義（inductivism）</strong>圖景：科學家先不帶偏見地觀察和實驗，記錄大量具體事實（例如“天鵝 $a_1$ 是白色的”“天鵝 $a_2$ 也是白色的”……“第 $n$ 只天鵝 $a_n$ 是白色的”），再從這些有限的單稱觀察陳述推廣出普遍自然法則（例如“所有天鵝都是白色的”，$
+orall x (\text{Swan}(x) \to \text{White}(x))$），並通過繼續累積正面例證來確證該法則。
+
+18世紀蘇格蘭哲學家<strong>大衛·休謨</strong>在《人性論》（1739）和《人類理解研究》（1748）中，對歸納推理如何獲得正當性提出了後來成為經典的論證，這通常稱為<strong>歸納問題（Problem of Induction）</strong>。按照對休謨論證的一種常見重構，有限個別觀察無法通過演繹確立不受限制的普遍法則。訴諸過去的自然齊一性，也無法以非迴圈的方式為機率推斷提供根據：這種訴諸本身依賴把過去的規律投射到尚未觀察的事例上。這是在討論推理如何獲得正當性，並非否認人們實際會作歸納推斷或形成預期；休謨論證的解釋及其適用範圍仍有爭議。
+
+要從“有記錄以來太陽每天早晨升起”推到“明天太陽也會升起”，必須預設一個額外前提：<strong>自然齊一性原理（Principle of the Uniformity of Nature）</strong>，即未觀察的未來將與已觀察的過去相似，自然規律保持不變。這個原理本身如何獲得正當性？
+
+1. 它不能通過純演繹邏輯<strong>先驗地</strong>確立，因為否定它——“自然規律明天會突然改變”——並不包含形式上的自相矛盾。
+2. 它也不能<strong>後驗地</strong>靠經驗確立，例如說“自然齊一性過去一直成立，所以將來也會成立”。這種論證本身就是歸納推理，預設了它想證明的自然齊一性，因此構成<strong>迴圈論證（*petitio principii*）</strong>。
+
+這說明，有限的正面觀察無法通過演繹證明普遍法則，也說明嚴格驗證主義面臨困難。但這一點本身並不能裁定科學理論所能獲得的一切可錯的或機率性的支援。
+
+### 1.2 維也納學派與意義的可驗證性標準
+
+20世紀20至30年代，受恩斯特·馬赫經驗主義，以及戈特洛布·弗雷格、伯特蘭·羅素和路德維希·維特根斯坦《邏輯哲學論》所代表的新符號邏輯影響，哲學家、物理學家和數學家圍繞莫里茨·石裡克、魯道夫·卡爾納普與奧托·紐拉特聚集，形成<strong>維也納學派（Vienna Circle / *Wiener Kreis*）</strong>。該學派是<strong>邏輯實證主義</strong>（亦稱邏輯經驗主義）運動的重要組成部分。漢斯·賴欣巴哈領導的柏林學派與之關係密切，但兩者並不相同。
+
+維也納學派試圖反對思辨形而上學，並建立科學的知識觀。一項有影響力的主張是<strong>意義的可驗證理論（Verifiability Theory of Meaning）</strong>。在早期嚴格版本中，除分析真理（邏輯和數學命題）外，綜合命題只有能夠通過感官觀察經驗地<strong>驗證</strong>，才算具有認知意義；這常以“觀察句”或“記錄句”（*Protokollsätze*）來說明。學派內部並沒有統一的標準表述；成員提出過不同版本，後來的理論也放寬了“確定驗證”，改用“可確證性”等概念。該標準主要涉及意義與形而上學，並不是區分科學與偽科學的完整檢驗法。
+
+在最嚴格的版本中，所提出的是語義區分：有意義的經驗陳述與被視為無意義的偽陳述相對。它本身並未提供一套已經定論的方法，來區分可靠的科學主張與錯誤或證據不足的經驗主張。
+
+嚴格的可驗證性標準難以處理普遍法則。這個問題與休謨的歸納問題有關，但並非同一論證。以牛頓引力定律在其適用範圍內的反平方關係為例：
+
+$$\forall x \forall y \left( F = G \frac{m_x m_y}{r^2} \right)$$
+
+普遍法則涉及的可能情形多於任何有限觀察所能窮盡的範圍，因此有限觀察無法<strong>徹底驗證</strong>它。如果有意義必須以徹底驗證為條件，那麼嚴格驗證主義就難以解釋自然科學中的普遍法則。
+
+後來的邏輯經驗主義者探討了較弱的概念，例如通過經驗材料獲得<strong>確證（confirmability）</strong>。卡爾納普歸納邏輯的某些具體形式還遇到一項技術困難：在特定確證函式下，無限領域上的全稱命題即使已有有限證據，也可能被賦予機率零。這是對那些形式體系的特徵與批評，並非測度論機率的一般結論。卡爾納普討論過未觀察的“下一例”如何得到確證，後來的研究者也提出了其他形式化方案。
+
+---
+
+## 第2章：卡爾·波普爾的哥白尼式轉變——1919年的維也納與“可證偽性”
+
+### 2.1 波普爾回憶的1919年維也納：愛因斯坦、馬克思、弗洛伊德與阿德勒
+
+邏輯實證主義者主要討論意義與可驗證性，而<strong>卡爾·雷蒙德·波普爾（Karl Raimund Popper, 1902–1994）</strong>關注的是經驗科學與非科學（包括偽科學）之間的方法論區別。波普爾並非維也納學派的正式成員。他晚年回憶，奧托·紐拉特曾稱他為學派的“正式反對派”（official opposition）。在波普爾看來，形而上學命題也可能有意義，甚至可以啟發科學理論；問題並不是把有意義與無意義的陳述分開。
+
+波普爾後來回憶，1919年他在維也納的經歷，是促使他思考科學與偽科學差異的因素之一。17歲時，他關注若干理論；他所說的那些聲稱具有科學地位的理論包括卡爾·馬克思的<strong>歷史理論</strong>、西格蒙德·弗洛伊德的<strong>精神分析</strong>和阿爾弗雷德·阿德勒的<strong>個體心理學</strong>。波普爾通過社會工作與阿德勒有過接觸。他批評這些理論似乎能夠容納各種不同事例，但下文是波普爾本人用來說明批評的例子，不應被當作對這些領域全部研究或當代臨床實踐的概述。
+
+波普爾晚年批評他所認為的弗洛伊德和阿德勒理論似乎可以解釋幾乎任何行為。他舉例對比兩種相反行為：一個人把孩子推入河中，意圖淹死孩子；另一個人則冒著生命危險救孩子。波普爾認為，這些理論可以通過假設不同動機，以不同方式解釋兩種行為。這是波普爾說明自己批評的例子，並非對這些領域全部研究或臨床實踐的總體判斷。
+
+據波普爾回憶，有一天他向阿德勒報告了一個看起來不太符合阿德勒理論的兒童案例。波普爾說，阿德勒沒有見過這個孩子，就用自卑感理論解釋了該案例。波普爾問他為何如此確信，阿德勒據稱回答：“因為我有過千百次這樣的經驗。”波普爾據稱回應：“那麼這個新案例讓您的經驗增加到一千零一次了。”這是波普爾晚年用來說明自己可證偽性論點的回憶逸事，並非經過獨立核實的逐字記錄。
+
+與此形成鮮明對照的是<strong>1919年5月29日</strong>的日食觀測。英國天文學家<strong>亞瑟·愛丁頓</strong>率隊前往西非外海的普林西比島，安德魯·克羅梅林率領的另一隊則前往巴西索布拉爾，觀測日全食並檢驗<strong>阿爾伯特·愛因斯坦的廣義相對論</strong>。從1915年的場方程：
+
+$$R_{\mu\nu} - \frac{1}{2} R g_{\mu\nu} = \frac{8\pi G}{c^4} T_{\mu\nu}$$
+
+愛因斯坦推匯出一項大膽的定量預測：掠過太陽邊緣的星光會因時空彎曲而向太陽方向偏折，偏折角為：
+
+$$\Delta \theta = \frac{4GM_{\odot}}{c^2 R_{\odot}} \approx 1.75\text{ 角秒}$$
+
+這一數值是牛頓古典粒子計算所得約 $0.875\text{ 角秒}$ 的兩倍。觀測隊計劃拍攝日食時太陽附近的恆星，再將其位置與參考影像比較。愛丁頓隊在普林西比觀測，克羅梅林和戴維森在索布拉爾觀測，共取得三組資料：其中兩組被接受為與廣義相對論相符，另一組因影像缺陷等原因未納入最終結果。1919年11月公佈的結果被介紹為支援愛因斯坦理論。後來，人們對資料處理和解釋產生爭論，因此不應把這段歷史簡化為一項機械地一錘定音的實驗。
+
+波普爾強調的不是結果被報告為符合理論這一點本身，而是愛因斯坦的理論提出了大膽、可觀察的預測。在忽略測量誤差和輔助假設的理想化比較中，若未觀測到偏折，或結果接近古典預測，都會強烈不利於廣義相對論。不過，實際觀測需要判斷不確定性與資料質量，單一測量值不能機械地決定整個理論的命運。波普爾認為，理論規定哪些觀察結果不可能出現，因而承擔經驗風險，這正是可證偽性的要點。
+
+波普爾將佔星術含糊的預言，以及他所批評的精神分析、阿德勒心理學和庸俗馬克思主義論述，與愛因斯坦的例子對照；他認為前者會用事後解釋或修訂來吸收反證。這並不等於判定這些領域的所有主張或當代研究都不可證偽。波普爾在1934年的《科學發現的邏輯》（*Logik der Forschung*；英譯 *The Logic of Scientific Discovery*）中提出方法論標準：經驗科學理論應明確排除某些觀察結果，並接受檢驗。
+
+### 2.2 證實與證偽之間的邏輯不對稱
+
+波普爾論證的一部分建立在演繹邏輯的形式不對稱上：確認某項預測並不能證明普遍前提；如果全部前提蘊含某項預測，而該預測為假，則可以推出全部前提相互矛盾。不過，在實踐中如何確立這些前提和觀察結果，仍是方法論問題。
+
+設 $H$ 表示普遍法則，$A_1, A_2, \dots, C_{\text{init}}$ 表示用來推導觀察預測 $O$ 的輔助假設和初始條件。為簡化邏輯例子，將全部前提合寫為 $T^* = H \land A_1 \land A_2 \land C_{\text{init}}$，於是條件前提為 $T^* \to O$。
+
+假設實驗觀察到預測 $O$ 成立。如果從 $T^* \to O$ 與 $O$ 推出 $T^*$ 為真，就犯了<strong>肯定後件謬誤（Affirming the Consequent）</strong>：
+
+$$\frac{T^* \to O \quad , \quad O}{\therefore T^*} \quad \text{（邏輯無效：肯定後件謬誤）}$$
+
+因為錯誤理論也可能推出正確結果，所以無論觀察到多少個正面結果 $O_1, O_2, \dots, O_n$，都不能演繹地證明 $T^*$。這就是列舉歸納無法提供演繹證明的原因。
+
+反過來，假如觀察到與預測相矛盾的結果，即 $\neg O$（例如觀察到一隻黑天鵝：$\exists x (\text{Swan}(x) \land \neg\text{White}(x))$），那麼從 $T^* \to O$ 與 $\neg O$ 出發，可以通過<strong>否定後件式（Modus Tollens）</strong>推出 $\neg T^*$：
+
+$$\frac{T^* \to O \quad , \quad \neg O}{\therefore \neg T^*} \quad \text{（邏輯有效：否定後件式）}$$
+
+在這個簡化形式中，全部前提與反常觀察一起蘊含 $\neg T^*$。但僅憑這一結論，無法判定出問題的是普遍法則 $H$、輔助假設還是初始條件；觀察報告本身也可能出錯。因此科學評估還需要進一步的方法論判斷。有限觀察不能演繹地確立普遍法則，但充分確立的反例可以與之矛盾。波普爾試圖以提出大膽猜想並接受嚴峻檢驗，解釋科學如何進步而無需訴諸歸納證明。他所說“科學不使用歸納”是其方法論立場，並非科學推論不含歸納推理的共識。
+
+### 2.3 基礎陳述、可證偽程度、確證與真理近似性
+
+<strong>可證偽性（falsifiability）</strong>並不表示理論已經被證明錯誤（*falsified*），而是指若理論為假，邏輯上存在與它不相容的可能觀察。這是理論的邏輯性質，須與其預測實際失敗的機率區分開來。
+
+波普爾用<strong>基礎陳述（basic statements）</strong>解釋可證偽性。基礎陳述是指某個可觀察事件在特定時空區域發生的單稱陳述。若理論 $T$ 要具有經驗可證偽性，那麼可能的基礎陳述中，既要有與 $T$ 相容的陳述，也要有被 $T$ 排除的陳述。後一類就是理論的<strong>潛在反證者（potential falsifiers）</strong>，其集合必須非空：
+
+$$\text{Falsifiers}(T) \neq \emptyset$$
+
+從這項邏輯標準不能得出“所有被稱為偽科學的主張都不可證偽”。某些具體主張可以檢驗，也確實曾被證偽。與理論衝突的觀察也不會自動決定是否應當放棄理論。評估還要考慮哪些基礎陳述被接受、輔助假設如何參與，以及回應批評時是否產生了新的可檢驗後果。
+
+波普爾認為，一般而言，理論排除的可能情形越多，其<strong>可證偽程度</strong>與<strong>經驗內容</strong>就越大。這種比較依據的是邏輯關係——理論允許或排除哪些狀態——而不是簡單數潛在反證者的數量。例如，“明天要麼下雨，要麼不下雨”（$p \lor \neg p$）是重言式，沒有經驗內容。若定量預測明確規定了條件和測量方式，它可以排除更多結果並接受更嚴峻的檢驗。不過，邏輯上可證偽不表示預測有很高機率為假，也不表示它必然失敗。
+
+理論經受嚴峻檢驗而存續時，波普爾稱其獲得了<strong>確證（corroborated；德語：*bewährt*）</strong>。這既不表示理論真理已被驗證，也不表示其機率自動上升；它只是對理論迄今如何經受批判性檢驗的暫定評估，並不保證理論將來仍能通過檢驗。
+
+晚年的波普爾借鑑塔爾斯基的真理觀，討論了<strong>真理近似性（verisimilitude / truthlikeness）</strong>，即理論接近真理的程度。他早期的形式說明試圖以理論的真結論（真理內容）和假結論（虛假內容）進行比較。米勒與蒂希指出，這些定義無法恰當地比較彼此為假的理論，而這正是比較真理近似性時尤其重要的情形。波普爾承認了形式定義的缺陷，後來主要把真理近似性作為啟發式或直觀概念。因此，“科學向真理進步”是一種關於科學發展的哲學解釋，並不意味著總能形式化地證明理論序列越來越接近真理。
+
+---
+
+## 第3章：樸素證偽主義的侷限——迪昂—蒯因論題與輔助假設
+
+### 3.1 整體論欠決定性的邏輯結構
+
+簡單的波普爾式圖式會從假設推出預測，再用觀察檢驗預測。然而，實際科學檢驗依賴多項前提。法國物理學家和科學史家<strong>皮埃爾·迪昂（Pierre Duhem, 1861–1916）</strong>在1906年的《物理學理論的目的與結構》中指出，物理學假設總是與其他理論前提一同接受檢驗。美國邏輯學家和哲學家<strong>威拉德·範·奧曼·蒯因（Willard Van Orman Quine, 1908–2000）</strong>在1951年的《經驗主義的兩個教條》中，將整體論擴充套件到更廣泛的知識網路。兩者相關但不同的論點後來常被合稱為<strong>迪昂—蒯因論題（Duhem–Quine thesis）</strong>。
+
+迪昂關於物理學的觀點是：<strong>物理假設 $H$ 無法孤立接受檢驗</strong>；要推導並評估觀察預測 $O$，還需要其他理論和背景假設。蒯因隨後把這種整體論擴充套件到物理學以外的知識主張。
+
+假設 $H$ 包括牛頓三大運動定律與萬有引力反平方定律（$F=Gm_1m_2/r^2$）。僅憑 $H$，能否推匯出明晚天王星在夜空中的觀測位置 $O$？不能。要匯出觀察預測 $O$，必須把主要假設 $H$ 與大量<strong>輔助假設（$A_1,A_2,\dots,A_n$）</strong>、關於望遠鏡和大氣折射等背景理論，以及具體的<strong>初始條件（$C_{\text{init}}$）</strong>合取起來：
+
+- $A_1$：太陽系中已知行星的數量、質量和軌道要素已知，且天王星之外不存在未知的大質量天體。
+- $A_2$：行星之間只受引力作用，電磁力或未知介質阻力等非引力影響可以忽略。
+- $A_3$：望遠鏡光學理論和大氣折射校正中沒有系統性誤差。
+- $C_{\text{init}}$：初始時刻 $t_0$ 測得的天王星、木星和土星的位置與速度準確。
+
+因此，真實的演繹前提不是單獨的 $H \to O$，而是一個大型<strong>合取</strong>：
+
+$$(H \land A_1 \land A_2 \land \dots \land A_n \land C_{\text{init}}) \to O$$
+
+如果觀測結果不符合預測，即觀察到 $\neg O$，那麼通過否定後件式和德摩根定律推出的，並不是“主要假設 $H$ 為假”。邏輯上只能推出下列<strong>析取</strong>：
+
+$$\frac{(H \land A_1 \land A_2 \land \dots \land A_n \land C_{\text{init}}) \to O \quad , \quad \neg O}{\therefore \neg(H \land A_1 \land A_2 \land \dots \land A_n \land C_{\text{init}}) \equiv \neg H \lor \neg A_1 \lor \neg A_2 \lor \dots \lor \neg A_n \lor \neg C_{\text{init}}}$$
+
+也就是說，演繹邏輯能夠確定“主要假設 $H$、輔助假設 $A_1\sim A_n$ 和初始條件 $C_{\text{init}}$ 構成的整套理論網路中至少有一處錯誤”，卻無法僅憑邏輯找出問題究竟在主要假設還是某項輔助假設。
+
+蒯因把整個知識體系（包括科學理論、數學乃至邏輯）比作“信念之網”（Web of Belief）。當它與經驗衝突時，理論上可以有多種修訂方式；原則上，大幅改動其他部分，甚至可能保住某項特定假設。然而，這只是邏輯可能性的論點，不表示所有修改都同樣合理或符合科學方法。實際選擇理論時，除了符合經驗，還會考慮簡單性、解釋範圍和保守性等方法論與實用因素。因此，迪昂的論點否定的是一項實驗僅憑邏輯就能單獨裁決某個物理假設，並不表示實驗毫無意義或理論無法合理比較。
+
+### 3.2 科學史上的鮮明對照：海王星的發現與水星近日點進動
+
+19世紀天文學中兩個行星軌道異常的故事，說明迪昂—蒯因論題不只是哲學家的抽象設想。
+
+#### 案例1：天王星軌道異常與海王星的發現（1846）
+
+威廉·赫歇爾於1781年發現天王星。此後數十年，天文學家發現：根據牛頓引力定律和木星、土星等已知行星的攝動計算所得的軌道預測，與實際觀測位置之間存在無法解釋的偏差（$\neg O$）。若只套用“$H$ 推出 $O$，而 $O$ 失敗就立即拋棄 $H$”的簡化圖式，這看起來像是牛頓力學被證偽了。但真實預測還依賴行星的初始條件、已知天體質量和觀測精度，因此單憑這一差異，並不要求立即放棄引力定律。
+
+法國的於爾班·勒維耶（Urbain Le Verrier）和英國的約翰·柯西·亞當斯（John Couch Adams）分別計算，考慮用未知外行星解釋天王星的攝動。預測出的海王星軌道要素並非全部準確，但勒維耶給出了應當觀測的天區位置。1846年9月23日，柏林天文臺的約翰·戈特弗裡德·伽勒（Johann Gottfried Galle）和海因裡希·達雷斯特（Heinrich d’Arrest）收到勒維耶的來信後，在預測位置約1度範圍內發現海王星。新的輔助假設由此產生了可獨立檢驗的預測，併為牛頓力學提供了強有力的經驗支援。
+
+#### 案例2：水星近日點進動與假想行星火神星
+
+勒維耶隨後嘗試用未知內行星解釋水星近日點進動的異常，但這一尋找沒有成功。扣除已知行星攝動後的殘差，勒維耶1859年的計算值約為每世紀38角秒；後來重新評估的常見數值約為每世紀43角秒。水星近日點確實會因其他行星引力而進動，問題在於觀測結果與牛頓力學計算之間的差異。
+
+海王星發現後，勒維耶也考慮以未知內行星或小天體群解釋水星殘差。他在1859年提出水星軌道內側可能存在天體，後來根據日面通行等報告，該候選天體被稱為<strong>火神星（Vulcan）</strong>。它從未作為行星被觀測確立，只是一個用於檢驗能否解釋殘差的假說。
+
+此後，人們嘗試在日食時搜尋太陽附近的候選天體，也檢驗過日面通行報告，但始終沒有獲得能重複確認火神星的觀測。研究者還探討過其他解釋，如小天體群、太陽質量分佈，或略微偏離平方反比定律的引力。Asaph Hall於1894年把後一設想作了數值化處理，但這些提議並沒有獲得充分的獨立證據支援。
+
+最終，火神星並未得到證實。1915年，愛因斯坦從廣義相對論推匯出水星近日點進動的相對論效應，解釋了當時已知約每世紀43角秒的殘差。這一理論解釋無需增添內行星或任意修改引力定律，因而獲得了重要支援。
+
+這兩段歷史都涉及在觀測不符後提出未知天體這一輔助假設，但結果不同：海王星預測產生了獨立觀測位置，火神星則未被證實，也未能解釋水星殘差。科學與偽科學的區分不能只看是否引入輔助假設，還要考察修訂是否產生新的可檢驗後果、是否得到獨立證據支援。
 
 ```mermaid
 flowchart TD
-    A["Empirical Observation Contradicts Prediction (~O)"] --> B{"Naive Falsificationism vs. Duhem-Quine"}
-    B -->|"Naive Popperian View"| C["Reject Core Theory H Immediately"]
-    B -->|"Duhem-Quine / Lakatosian View"| D["Protect Hard Core H; Modify Auxiliary Belt A_i"]
-    D -->|"Predicts Novel Verified Fact (e.g. Neptune 1846)"| E["Progressive Research Programme (Scientific)"]
-    D -->|"Only Post-Hoc Excuses, No Novel Predictions"| F["Degenerating Research Programme (Pseudoscientific)"]
+    A["理論體系的合取<br/>(主要假設 H ∧ 輔助假設 A1...An ∧ 初始條件 C)"] --> B["演繹出觀察預測 O"]
+    B --> C{"實驗或觀測結果"}
+    C -->|"觀察到 O"| D["暫時獲得確證<br/>並非邏輯證明"]
+    C -->|"觀察到 ¬O（異常/反例）"| E["迪昂—蒯因分岔<br/>¬H ∨ ¬A1 ∨ ... ∨ ¬An ∨ ¬C"]
+    E -->|"路徑1：修訂輔助假設 Ai"| F{"研究綱領是否產生新的經驗內容，<br/>並獲獨立檢驗支援？"}
+    F -->|"是，例如海王星位置預測"| G["前進性問題轉換的案例<br/>理論與經驗上的進展"]
+    F -->|"否或尚不清楚"| H["若反覆事後遷就已知結果，<br/>可能呈現退化趨勢<br/>單次修訂不足以判定"]
+    E -->|"路徑2：放棄主要假設 H"| I["科學革命或轉向新研究綱領<br/>例如廣義相對論對水星殘差的解釋"]
 ```
 
----
+## 第4章：波普爾的方法論規則與托馬斯·庫恩的《科學革命的結構》
 
-## 1. 卡爾·波普爾的哥白尼式反轉：證實與證偽的邏輯不對稱性
+### 4.1 波普爾關於特設假設與免疫策略的方法論規則
 
-1934年，波普爾在《科學發現的邏輯》（*Logik der Forschung*）中提出了著名的<strong>可證偽性判準（Falsifiability Criterion）</strong>：科學之所以為科學，不在於它「不可錯」，恰恰相反，在於它<strong>可錯（可被經驗反駁）</strong>！
-這一判準植根於一階謂詞邏輯中<strong>證實（Verification）與證偽（Falsification）的絕對邏輯不對稱性</strong>：
-- 再多的正面觀察 $O_1, O_2, \dots, O_n$ 也無法透過演繹邏輯推出全稱理論 $T$（因為由 $T \implies O$ 和 $O$ 推出 $T$ 犯了形式邏輯中的「肯定後件謬誤」）；
-- 但是，只要出現<strong>一個</strong>確鑿的反例 $
-eg O$（例如在澳洲發現了一隻黑天鵝），我們就可以依據演繹邏輯中最嚴密的<strong>否定後件律（Modus Tollens）</strong>，從 $T \implies O$ 與 $
-eg O$ 絕對嚴格地推導出 $
-eg T$（理論 $T$ 為假）！
+波普爾在《研究的邏輯》（*Logik der Forschung*, 1934）中討論了<strong>約定主義策略</strong>：研究者可以藉助輔助假設、測量假設的改變或其他調整，使理論體系免受反面證據的衝擊。這些調整在邏輯上可能保住體系；但波普爾認為，經過這種調整的體系應當作為新的體系重新接受檢驗，並在證據要求時予以放棄。
 
-因此，波普爾宣布：一個理論是科學的，當且僅當它禁止某些可觀察事件的發生，即它的<strong>潛在證偽者集合（Potential Falsifiers）非空</strong>。占星術之所以是偽科學，正是因為它把預言寫得模稜兩可、包羅萬象，使得宇宙中發生任何事情都能被它「事後解釋」——<strong>一個能解釋一切可能結果的理論，實際上什麼也沒有解釋，它的經驗資訊含量為零！</strong>在波普爾看來，科學永遠處於「大膽猜想與嚴酷反駁（Conjectures and Refutations）」的演化過程中；經受住嚴酷檢驗而未被證偽的理論並未被「證明為真」，而是獲得了更高的<strong>驗證度（Corroboration）</strong>。
+波普爾以<strong>方法論規則</strong>補充了可證偽性的邏輯說明，用來評估保護理論免受反證的改動。一般而言，若某項輔助假設提高了修改後體系的可檢驗性或可證偽性，而不是削弱它，就可以接受；隨後應把修改後的體系作為新體系檢驗。改動並非僅因發生在異常之後就不正當：未知行星假說能夠帶來獨立可檢驗的後果。波普爾也容許例外，例如把一次獨特且無法重做的測量視為錯誤，因此他的規則並非禁止一切輔助假設。
 
-$$
-\text{Modus Tollens:} \quad \frac{T \implies O, \quad \neg O}{\therefore \neg T}
-$$
+可以用兩個假設情形說明這種區別。勒維耶提出未知行星後，指出了可供搜尋的天區；儘管部分軌道要素不準確，其位置預測仍允許獨立檢驗修改後的體系。相反，若“所有面包都有營養”遭遇反例後被改成“那一個案例不算”，卻沒有獨立可檢驗的例外標準，這種改動便是在降低可檢驗性的同時保護原主張。按波普爾的說法，修改後的體系仍須重新檢驗。某項假設是否屬於特設假設本身也可能有爭議，單一例子不足以把整個研究領域歸類為偽科學。
 
-$$
-\text{Duhem-Quine Holistic Conjunction:} \quad \big( H \land A_1 \land A_2 \land \dots \land A_n \land C_{\text{init}} \big) \implies O
-$$
+### 4.2 托馬斯·庫恩的歷史挑戰：典範、常規科學與解謎
 
-$$
-\neg O \implies \neg H \lor \neg A_1 \lor \neg A_2 \lor \dots \lor \neg A_n \lor \neg C_{\text{init}}
-$$
+波普爾的方法論強調批判性檢驗，以及避免用降低理論可檢驗性的改動來保護理論。另一個問題是：科學家如何在既有研究框架中工作，而不是每遇到異常就放棄該框架？科學史家與哲學家<strong>托馬斯·S·庫恩（Thomas S. Kuhn, 1922–1996）</strong>在1962年的著作<strong>《科學革命的結構》</strong>中研究了這種實踐。
 
----
+庫恩最初受過理論物理訓練，後來轉向科學史，考察科學共同體在歷史中的工作方式。他的論述挑戰了把波普爾式批判性檢驗當作日常科學實踐描述的做法：波普爾提供的是方法論說明，庫恩則描述研究通常如何在既有框架內展開。庫恩稱成熟科學共同體在<strong>常規科學</strong>時期共同運用一個<strong>典範</strong>。他在1969年《後記》中澄清，“典範”有兩層含義：一是由共享的符號概括、形而上學承諾和價值構成的<strong>學科矩陣</strong>；二是學生在教材與實驗室中學習的具體解題範例，即<strong>範例</strong>（exemplars）。
 
-## 2. 樸素證偽主義的危機：迪昂-蒯因整體論與海王星的發現
+在常規科學中，研究者通常在共享典範內工作，專注於解決典範所界定的謎題，而非試圖證偽整個典範。這並不表示他們不做檢驗：他們會用觀察結果檢驗具體解答、測量和輔助假設。對庫恩而言，典範為這些工作提供標準與工具；持續未解的異常則可能促成之後的危機。
 
-波普爾的可證偽性判準乾淨俐落、極具感召力，但當科學史家將其對照真實的物理學歷史時，卻發現了一個致命的問題：<strong>如果科學家真的嚴格按照樸素證偽主義行事，現代科學早就夭折在搖籃裡了！</strong>
+庫恩認為，常規科學中的不一致通常先被視為典範內部需要解決的問題，而非對典範本身的立即反證。研究者可能先質疑某項解答、測量或儀器；持續存在的異常也可能暫時未解，並在後來促成危機。這是庫恩對科學實踐的描述，並非聲稱所有異常都會被忽視，也不是說觀察從不檢驗具體主張。
 
-法國物理學家皮埃爾·迪昂（Pierre Duhem, 1906）與美國哲學家威拉德·蒯因（W.V.O. Quine, 1951）提出了著名的<strong>迪昂-蒯因論題（Duhem-Quine Thesis / 整體論欠決定性 Holistic Underdetermination）</strong>：在真實的科學研究中，任何一個核心理論假說 $H$（例如牛頓萬有引力定律 $F = G m_1 m_2 / r^2$）都<strong>不可能單獨</strong>推導出可觀測的經驗預言 $O$！要算出天空中一顆行星明晚的位置，你必須同時聯立一大群<strong>輔助假說（Auxiliary Hypotheses）</strong> $A_1, A_2, \dots, A_n$（如「太陽系只有已知的七大行星」、「星際空間是真空無阻力的」、「望遠鏡的光學折射校正公式是正確的」）以及初始條件 $C_{	ext{init}}$。
-因此，當觀測結果與預言發生衝突（$
-eg O$）時，否定後件律告訴我們的僅僅是整個合取式 $(H \land A_1 \land \dots \land A_n \land C_{	ext{init}})$ 為假！邏輯本身<strong>根本無法告訴我們究竟是核心理論 $H$ 錯了，還是某條輔助假說 $A_i$ 錯了</strong>！
+庫恩認為，持續異常可能促成<strong>危機</strong>，但科學家通常不會僅因一項異常就放棄典範；可替代框架是否存在及其相對前景也很重要。轉向競爭典範就是庫恩所說的<strong>科學革命（典範轉換）</strong>。由於競爭典範可能在概念、解釋標準和資料詮釋上不同（即<strong>觀察的理論負載性</strong>），庫恩稱它們在一定程度上<strong>不可通約</strong>。這不表示無法比較，也不表示轉變沒有理由；它表示不存在一種完全中立的演算法，能迫使所有理性觀察者選擇同一典範。
 
-科學史上最輝煌的案例莫過於<strong>1846年海王星的發現</strong>：19世紀初，天文學家發現天王星的實際軌道與牛頓力學計算的軌道存在嚴重偏差（反常 $
-eg O$）。當時的物理學家有沒有按照波普爾的教條，立即宣布「牛頓萬有引力定律被證偽了」呢？完全沒有！法國的勒維耶（Urbain Le Verrier）與英國的亞當斯（John Couch Adams）堅信牛頓定律 $H$ 絕對正確，轉而修改了輔助假說 $A_1$（假設天王星外側還存在第8顆未知行星），並算出了它的位置。1846年9月23日，柏林天文台的伽勒在預言位置不到 $1^\circ$ 處找到了<strong>海王星（Neptune）</strong>！原本似乎要「證偽」牛頓力學的危機，反而變成了牛頓力學最偉大的勝利！相反，當勒維耶試圖用同樣的手法假設水星內側存在「火神星（Vulcan）」來解釋水星近日點每世紀 $43$ 角秒的反常進動時，卻徹底失敗了——這一次真正需要被推翻的恰恰是牛頓引力核心 $H$ 本身（由愛因斯坦廣義相對論取代）。
+### 4.3 庫恩的提議：解謎傳統
+
+在1965年倫敦國際科學哲學研討會上發表、後於1970年出版的《發現的邏輯還是研究的心理學？》中，庫恩將自己的歷史論述與波普爾的理論作比較。他寫道，兩者對劃界的判斷往往得到相同結果，但理由與過程不同。在占星術問題上，他同意波普爾應將其排除在科學之外的結論，卻不同意波普爾對理由的說明。
+
+波普爾認為，占星家使用模糊的解釋與預測來消解表面上的反證，從而削弱理論的可檢驗性。庫恩並未否認占星術曾提出可檢驗預測，也未否認其中許多預測失敗。他的解釋是，這些失敗沒有像天文學那樣形成累積性的解謎傳統，無法持續改進計算、觀察和理論；個別失敗也很少能評估某位從業者在占星傳統中的能力。
+
+這是庫恩的歷史論證，並非對占星術的無爭議解釋。庫恩本人提醒，解謎傳統接近但並非科學的充分條件，更肯定不是必要條件；他指出，這項標準可能把測繪與航海納入科學，卻排除分類學、歷史地質學和進化論。因此，解謎是理解科學實踐的重要視角，而非單獨裁定所有領域的規則。
+
+## 第5章：伊姆雷·拉卡托斯與科學研究綱領方法論（MSRP）
+
+### 5.1 拉卡托斯的研究綱領方法論：回應波普爾與庫恩
+
+庫恩的歷史論述強調，科學家經常在既有框架內繼續研究，而不是把每個異常都視為整個理論立即被證偽。波普爾則捍衛批判性檢驗的方法論重要性，並質疑庫恩論述的部分觀點及其歷史解釋。在這場爭論中，拉卡托斯把理論的歷史發展納入方法論評價，對波普爾的證偽主義作了批判性修訂。因此，他的方案更適合理解為對波普爾框架的修訂，而非波普爾與庫恩觀點的簡單綜合。
+
+匈牙利數學家、科學哲學家<strong>伊姆雷·拉卡托斯（Imre Lakatos, 1922–1974）</strong>在蘇聯鎮壓1956年起義後離開匈牙利，後來在劍橋繼續學習。1960年，他成為卡爾·波普爾所在的倫敦政治經濟學院系裡的助理講師。拉卡托斯在1970年的論文《證偽與科學研究綱領方法論》中發展出科學研究綱領方法論（MSRP）。
+
+拉卡托斯理論的一項核心變化是：科學評價的物件不是某一時點孤立的理論 $T$，而是理論的歷史序列 $T_1,T_2,T_3,\dots,T_n$，即一個<strong>研究綱領</strong>。問題因此不僅是出現異常後要不要立即放棄理論，還要看理論序列如何發展、改動是否推動了探究。下一節將介紹幫助這一序列保持連續性的結構特徵。
+
+### 5.2 硬核、保護帶與否定／肯定啟發法
+
+拉卡托斯的方法論通常通過四個相互關聯的概念來說明。它們幫助分析研究者暫時堅持什麼、修改哪些假設以及如何發展理論；並不是要求每個研究綱領都以完全相同方式具備的一份固定部件清單。
+
+1. <strong>硬核</strong>：研究綱領的基本理論承諾。牛頓綱領中的運動定律和萬有引力定律是常見例子。支持者通過方法論決定暫時不修改硬核，也不直接把反證指向它。這並不使硬核天然不可證偽，也不保證研究綱領會被無限期保留。
+2. <strong>保護帶</strong>：輔助假設、初始條件、測量與觀察假設，以及與硬核共同構成可檢驗理論的具體模型。觀察不符本身無法在邏輯上指出合取中的哪一部分有錯。依照否定啟發法，研究者可以修改或替換保護帶中的要素並繼續檢驗。
+3. <strong>否定啟發法</strong>：暫時不修改硬核、把反證工作指向保護帶的研究策略。這不是宣佈硬核免於經驗檢驗。如果保護帶的修改長期無法帶來新的成功，研究綱領持續退化，那麼保留硬核的策略本身也可以重新考慮。
+4. <strong>肯定啟發法</strong>：一組部分明確的建議或提示，用來發展研究綱領的理論並構造其保護帶。它不是必須按預定順序執行的詳細程序。例如，行星軌道出現殘差時，研究者可能檢查觀測假設，或考慮其他天體引力作用的模型。後續檢驗與理論進展會顯示某項修改是否有成效。異常不會自動被忽略，而是在研究綱領的發展中得到處理。下一節將討論進步與退化的區別。
+
+### 5.3 進步的與退化的研究綱領
+
+如果研究綱領可以通過修改保護帶回應異常，應當如何評價其發展？拉卡托斯比較的是隨時間改變的理論序列（$T_1\to T_2\to T_3\dots$），並考察其中的問題轉換是進步還是退化。這不是一條能憑單次失敗機械決定科學或偽科學的規則。
+
+- 如果新理論保留前一理論的成功，同時增加經驗內容，並提出前一理論未預見的可檢驗預測，這種問題轉換在<strong>理論上是進步的</strong>。
+- 若這些新增經驗內容中的一部分後來獲得觀察或實驗支援，這種問題轉換才<strong>在經驗上是進步的</strong>。
+
+拉卡托斯把同時具備這兩項特徵的發展稱為進步的研究綱領。例如，勒維耶為解釋天王星軌道的不規則而計算出一顆未知行星，並預測它在天空中的位置。1846年，伽勒與達雷斯特在接近預測位置處觀測到海王星，對牛頓理論提供了有力支援。不過，勒維耶預測的軌道要素並非全部準確。評價歷史案例時，應同時考慮成功與侷限。
+
+相反，退化的問題轉換可能長期以事後修改遷就已知失敗，卻沒有帶來新的可檢驗預測或發現。一次特設調整本身不足以判定某研究綱領是科學還是偽科學。關鍵是看理論序列長期以來是否產生了獲得支援的新經驗內容，還是主要追隨已經知道的問題。
+
+拉卡托斯的框架比較競爭研究綱領的歷史發展，而不是給某學派的每位成員貼上統一標籤。由於研究綱領在一段退化期後仍可能提出新預測，這類評價是暫定的。這並不意味著應無限期保留任何綱領；可以比較競爭綱領中哪一個產生了更多獲得經驗支援的新結果。
+
+## 第6章：超越單一標準——費耶阿本德、勞丹與多標準聚類模型
+
+### 6.1 保羅·費耶阿本德的認識論無政府主義
+
+在拉卡托斯努力構建其綜合理論的同時，他的密友與思想論辯夥伴<strong>保羅·費耶阿本德（Paul Feyerabend, 1924–1994）</strong>把對方法論規則的歷史性批判推向極端。在頗具爭議的經典著作<strong>《反對方法：無政府主義知識論綱要》（1975）</strong>中，費耶阿本德倡導<strong>認識論無政府主義</strong>。
+
+費耶阿本德借伽利略為哥白尼學說辯護的案例，強調亞里士多德自然哲學當時擁有經驗與論證支援，而伽利略也運用了修辭和新的詮釋。塔樓論證認為，若地球高速自轉，從塔上落下的石頭應落在塔的西側；伽利略則以船上落石作類比，主張石頭與塔一同向東運動。這不是以肉眼觀察直接推翻日心說，而是關於如何理解運動的爭論。早期望遠鏡觀察也引發了影像質量和解釋方面的問題，但伽利略在1610年觀察到的金星相位，對傳統托勒密體系構成了嚴重挑戰。這些相位本身並不能證明地球在運動。費耶阿本德的案例更適合看作對歷史上證據、理論、儀器和詮釋如何相互作用的分析，而非證明所有規則都被違反，或伽利略當時忽視了決定性資料。
+
+費耶阿本德認為，沒有一條無例外的方法論規則足以概括科學史的複雜性；若堅持一套普遍而固定的程序，結果便是他有意挑釁的口號：<strong>“怎麼都行”（Anything goes）</strong>。這不表示所有方法都同樣可靠，也不表示伽利略的案例在當時已塵埃落定。這是一項為方法論多元主義辯護的論戰性主張，並非所有科學進步都必須違反既定規則的歷史定律。
+
+### 6.2 拉里·勞丹與《劃界問題的終結》（1983）
+
+到20世紀80年代，哲學家也開始質疑尋找一組必要且充分條件、以區分所有科學與非科學的做法。這種批評的著名錶述之一，是<strong>拉里·勞丹（Larry Laudan, 1941–2022）</strong>1983年的論文<strong>《劃界問題的終結》</strong>。
+
+勞丹回顧了從古代證明論、歸納主義、證實主義到波普爾證偽主義的哲學嘗試，這些嘗試都試圖提出<strong>分別必要且合起來充分的條件</strong>來劃分科學與非科學。他認為，歷史並未提供充分可靠的標準，也質疑一種身份標籤能夠同時認證認識論可靠性的期待：
+
+1. <strong>認識論上的異質性</strong>：不同科學學科運用不同探究方式；通常被稱為科學的領域之外也有經過充分檢驗的主張，而科學文本中也有檢驗不足的主張。因此，單一形式條件可能無法同時符合日常分類與證據根據。
+2. <strong>可證偽性並非可靠性的徽章</strong>：一項主張可以可檢驗卻是錯誤的。若可證偽性單獨賦予科學身份，那麼狹義上失敗的主張仍可能被稱為科學；這個標籤不會令它變真、證據充分或可靠。這是在批評單一條件理論，並非證明可證偽性沒有方法論價值。
+
+勞丹頗具挑釁性地建議，若“科學”與“偽科學”只起到情緒性作用，哲學家不妨擱置這些詞，改問一種信念是否有充分根據或能否啟發探究。他的結論仍有爭議：後來的哲學家主張，醫學、教育與公共政策的實際決策依然需要某種偽科學概念，即便它是多元的，而非單一的必要充分規則。
+
+### 6.3 當代復興：家族相似性、聚類模型與貝葉斯主義
+
+勞丹的結論仍受爭論。包括<strong>馬西莫·皮格柳奇</strong>與<strong>馬爾滕·鮑德里</strong>在內的哲學家認為，區分科學與偽科學在醫學、教育和公共政策等領域仍有實際用途，並探討不依賴單一必要充分定義的方法。目前並無共識認為劃界問題已經解決。
+
+對勞丹的一種回應是：拒絕單一嚴格定義，本身並不能證明所有實踐性區分都毫無意義。多元論方法會綜合證據、方法、理論連貫性和共同體規範等多個特徵來評估主張與實踐。這是對勞丹的一種回應，並非已經定論的反駁。
+
+相關討論中的一個類比來自<strong>路德維希·維特根斯坦</strong>在《哲學研究》中對<strong>家族相似性</strong>（*Familienähnlichkeit*）的說明。棋類、體育和兒童遊戲可以通過相互交疊的相似之處連結在一起，不必有一項共同特徵適用於每個案例。這個類比本身並沒有定義科學；多元論理論藉由指標聚類運用類似思路。
+
+一種多元論方案主張，通過<strong>一組彼此交疊的標準</strong>來評估<strong>科學</strong>與<strong>偽科學</strong>，而不是尋找單一的必要充分條件：
+
+1. <strong>經驗可檢驗性與原則上的可證偽性</strong>：體系是否提出會讓主張面臨經驗反駁風險的預測，還是用模糊措辭把自己封閉起來？
+2. <strong>拉卡托斯式進步與退化</strong>：研究綱領長期以來是否產生新預測、解決謎題並拓展經驗知識，還是停留在古老教條上，依靠無止境的特設免疫策略來維護？
+3. <strong>外部一致性（融貫性）</strong>：主張與相鄰領域的既有知識如何關聯？順勢療法包含“稀釋並搖勻會增強制劑效力”的原則。30C製劑名義上經過30次1:100稀釋，總稀釋倍數為 $10^{-60}$；對常見起始用量而言，某些如此高倍稀釋產品中原始物質分子的期望數量實際上為零。這引出它與物理化學是否一致的問題，但應區分具體產品與具體主張，健康效果則須通過臨床證據評估。
+4. <strong>抵抗特設免疫</strong>：對不利結果的回應是否提出可檢驗的修訂，還是隻用解釋將其消解而沒有新的獨立檢驗？
+5. <strong>可重複性與制度規範</strong>：資料與方法是否足夠透明以供審查？相關領域的同行批評和獨立重複是否有效運作？
+
+皮格柳奇還使用示意圖，以<strong>理論理解</strong>與<strong>經驗知識</strong>對照不同領域。這是說明性模型，並非標準化評分系統：
+
+- 右上區域代表在理論與經驗方面都發展充分的領域。
+- 左下區域代表按該模型在兩方面表現都較弱的主張或實踐；這種定位是一項評估，並非對某領域所有主張的普遍裁決。
+- 邊界區域包括SETI（搜尋地外文明）等案例，以及理論發展與直接經驗檢驗程度不同的研究領域；其定位取決於具體主張及所考察的證據。
+
+除基於可證偽性的論證外，<strong>貝葉斯確證理論</strong>用機率方式描述證據如何支援假說。根據貝葉斯定理，給定證據 $E$ 與背景知識 $B$ 後，假說 $H$ 的後驗機率為：
+
+$$P(H \mid E, B) = \frac{P(E \mid H, B)\, P(H \mid B)}{P(E \mid B)} = \frac{P(E \mid H, B)\, P(H \mid B)}{P(E \mid H, B)\, P(H \mid B) + P(E \mid \neg H, B)\, P(\neg H \mid B)}$$
+
+貝葉斯分析可以說明：競爭假說下證據出現的可能性如何影響證據支援程度：
+
+- 假設 $H$ 預測了一項<strong>新穎且有風險的事實 $E$</strong>：在 $H$ 下很可能發生（$P(E \mid H,B) \approx 1$），但在其他假說下不大可能發生（$P(E \mid \neg H,B) \approx 0$）。此時貝葉斯因子 $\frac{P(E \mid H,B)}{P(E \mid \neg H,B)}$ 可能很大，從而提高 $H$ 的後驗賠率。後驗機率最終有多高，也取決於先驗賠率與背景知識。
+- 相反，如果主張只是在觀察到 $E$ 後才作調整以遷就結果，證據可能幾乎沒有帶來確證。若預測過於模糊，以致 $H$ 及其替代假說都預期會出現 $E$（$P(E \mid \neg H,B) \approx 1$），貝葉斯因子可能接近1。事後解釋也會令證據評估複雜化；若未說明模型與背景知識，便不能假定其先驗機率極低。
 
 ```mermaid
-flowchart TD
-    V["Vienna Circle: Logical Verificationism"] --> P["Karl Popper (1919/1934): Falsifiability & Risky Predictions"]
-    P --> DQ["Pierre Duhem & W.V.O. Quine: Holistic Underdetermination"]
-    DQ --> K["Thomas Kuhn (1962): Normal Science, Paradigms & Revolutions"]
-    K --> L["Imre Lakatos (1970): Progressive vs. Degenerating Research Programmes"]
-    L --> M["Modern Multi-Criteria Cluster & Bayesian Confirmation"]
+flowchart TB
+    subgraph Era1["早期單一標準方案"]
+        V["邏輯實證主義<br/>證實與意義標準"]
+        P["卡爾·波普爾<br/>可證偽性"]
+    end
+    subgraph Era2["整體論與歷史分析"]
+        DQ["迪昂—蒯因<br/>受檢驗的假設與輔助假設"]
+        K["托馬斯·庫恩<br/>典範與常規科學"]
+        L["伊姆雷·拉卡托斯<br/>研究綱領的歷史評價"]
+    end
+    subgraph Era3["後來的批評與多元方案"]
+        F["保羅·費耶阿本德（1975）<br/>批評普遍方法規則"]
+        LA["拉里·勞丹（1983）<br/>批評必要充分的劃界條件"]
+        MC["家族相似性與聚類模型<br/>採用多項特徵評估"]
+        BY["貝葉斯確證理論<br/>機率評估證據與假說"]
+    end
 ```
+
+## 第7章：科學劃界哲學模型綜合比較
+
+下表綜合比較五種主要劃界框架的結構差異、對異常的處理方式及其侷限：
+
+| 哲學框架與代表人物 | 基本評價單位 | 核心劃界標準 | 對觀察異常（$\neg O$）的回應 | 對偽科學的刻畫 | 主要侷限與批評 |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| <strong>邏輯實證主義</strong><br/>（石裡克、卡爾納普、維也納學派） | 命題與陳述 | <strong>可驗證／可確證</strong><br/>（與可能觀察的關聯） | 旨在澄清經驗意義；運動內部提出過多種形式 | 早期嚴格版本把形而上學陳述排除在有認知意義的論述之外 | 普遍定律如何獲得確證仍是技術難題，曾有多種形式化處理方案 |
+| <strong>證偽主義（批判理性主義）</strong><br/>（卡爾·波普爾） | 理論體系（$T$） | <strong>可證偽性（可檢驗性）</strong><br/>（潛在反證者與高風險預測） | 預測失敗會挑戰前提的合取；要決定修改哪項假設，還需更多證據與方法論判斷 | 波普爾常以某些精神分析和占星術為例，討論那些調整後能遷就任何結果、避免經驗風險的體系 | 迪昂—蒯因整體論意味著一次預測失敗無法演繹地識別某個錯誤假說；科學家也不會總在一次異常後放棄理論 |
+| <strong>歷史典範理論</strong><br/>（托馬斯·庫恩） | 典範<br/>（學科矩陣與範例） | 庫恩描述中的<strong>常規科學解謎</strong> | 異常不必立即證偽典範，可能被當作謎題；危機與轉變從歷史角度分析 | 可用來比較有無持續解謎傳統的實踐，但不是單項劃界檢驗 | 不可通約性與共同體判斷在解釋科學進步中的作用仍有爭議 |
+| <strong>科學研究綱領方法論（MSRP）</strong><br/>（伊姆雷·拉卡托斯） | 研究綱領<br/>（理論的歷史序列 $T_1,T_2,\dots,T_n$） | <strong>進步或退化的問題轉換</strong><br/>（比較新預測及其確證的歷史表現） | 否定啟發法保護硬核，保護帶則可以調整；評價物件是一系列理論，而非單次失敗檢驗 | 退化階段可能出現事後遷就已知問題、卻沒有獲得新確證預測的改動；這不自動裁定整個學派 | 評價是暫定的，可能隨新發展而改變，因此不能提供即時的機械判決 |
+| <strong>多元聚類／家族相似性模型</strong><br/>（如皮格柳奇、馬納） | 主張、實踐與研究共同體 | <strong>彼此交疊的指標</strong><br/>（如可檢驗性、理論進展、外部一致性、可重複性；各方案取捨不同） | 可結合獨立檢驗、重複研究與統計證據作具體評估，但沒有統一計算方法 | 在具體脈絡中評價多種弱點及其應對方式，而不以單一特徵給整個領域歸類 | 邊界案例仍須判斷採用哪些指標以及如何權衡 |
 
 ---
 
-## 3. 孔恩的典範、拉卡托斯的研究綱領與現代多維劃界標準
+## 第8章：當代爭論場——法庭、重複性危機與物理學前沿
 
-為了拯救科學理性並解釋科學史的真實運作，20世紀下半葉的科學哲學完成了三次關鍵躍遷：
-1. <strong>湯瑪斯·孔恩（Thomas Kuhn）的《科學革命的結構》（1962）</strong>：孔恩指出，在絕大多數時期的<strong>常態科學（Normal Science）</strong>階段，科學家根本不是在試圖證偽自己的核心理論，而是在既有<strong>典範（Paradigm）</strong>的框架下進行「解謎活動（Puzzle-solving）」。遇到反常（Anomaly）時，科學家會暫時擱置或修正外圍假說；只有當反常積累到引發深層<strong>危機（Crisis）</strong>且出現強有力的新競爭典範時，才會爆發非累積性的<strong>典範轉移（Paradigm Shift / 科學革命）</strong>。
-2. <strong>伊姆雷·拉卡托斯（Imre Lakatos）的「科學研究綱領方法論（MSRP, 1970）」</strong>：拉卡托斯巧妙地綜合了波普爾與孔恩。他指出，科學評估的基本單位不是孤立的假說，而是演化中的<strong>研究綱領（Research Programme）</strong>。每個研究綱領都由兩部分組成：神聖不可侵犯的<strong>硬核（Hard Core，如牛頓三定律）</strong>，以及環繞在周圍、隨時準備替硬核擋子彈並被修改的<strong>輔助假說保護帶（Protective Belt）</strong>。那麼如何區分科學與偽科學呢？拉卡托斯提出：關鍵不在於是否修改了保護帶，而在於這種修改是<strong>進步的（Progressive）</strong>還是<strong>退化的（Degenerating）</strong>！
-   - <strong>進步的研究綱領（真科學）</strong>：對保護帶的修改不僅解釋了舊反常，還能<strong>預言前所未見的嶄新經驗事實（Novel Facts）</strong>，並且部分新預言得到了實驗證實（如勒維耶預言海王星）。
-   - <strong>退化的研究綱領（偽科學）</strong>：面對反例時，永遠只會做馬後炮式的<strong>特設性修補（Ad hoc modifications）</strong>來勉強自圓其說，卻從未做出任何可被獨立檢驗的新預言！
-3. <strong>家族相似性與現代科學的前沿挑戰</strong>：拉里·勞丹（Larry Laudan, 1983）曾指出，不存在單一的「必要且充分條件」能把所有科學與偽科學一刀切開。今天，馬西莫·皮格柳奇（Massimo Pigliucci）與馬丁·馬納（Martin Mahner）等學者採用維根斯坦的<strong>家族相似性（Family Resemblance）與多準則聚類模型</strong>，結合<strong>貝氏確證理論（Bayesian Confirmation Theory）</strong>，將可證偽性、拉卡托斯進步性、內部邏輯一致性、與鄰近成熟學科的融貫性（Consilience）、同儕審查與<strong>可重複性（Reproducibility）</strong>結合起來。在當代心理學與生物醫學應對<strong>複製危機（Replication Crisis，$p$-hacking 與預註冊制度 Registered Reports）</strong>以及理論物理學圍繞弦論（String Theory）與多重宇宙（Multiverse）的激烈交鋒中，從波普爾到拉卡托斯的劃界之問，依然是守護人類理性底線的最鋒利武器。
+劃界問題也出現在當代法律、研究實踐和理論物理學的爭論中。以下三節討論其中的案例。
 
-| 科學哲學流派 / 學者 | 核心劃界判準（Demarcation Criterion） | 面對反常觀測（$
-eg O$）的處理機制 | 核心優勢與歷史局限 |
-| :--- | :--- | :--- | :--- |
-| <strong>邏輯實證論（維也納學派）</strong> | <strong>可證實性（Verificationism）</strong>：命題可還原為感官觀察語句 | 無法歸納證明全稱命題 | 排除了純粹玄學，但因休謨歸納問題誤傷了所有普遍科學定律 |
-| <strong>樸素證偽主義（波普爾 1934）</strong> | <strong>可證偽性（Falsifiability）</strong>：存在潛在證偽者與高風險預言 | 否定後件律 $
-eg O \implies 
-eg T$ 立即否證理論 | 揭示了證實與證偽的邏輯不對稱性，但無法解釋輔助假說修正（如海王星發現） |
-| <strong>歷史主義典範論（孔恩 1962）</strong> | <strong>解謎能力與共同體典範（Paradigm）</strong> | 常態科學歸咎於實驗者或暫存反常；危機期發生典範革命 | 符合真實科學史社會學，但易滑向典範不可共量的相對主義 |
-| <strong>科學研究綱領（拉卡托斯 1970）</strong> | <strong>綱領的進步性 vs. 退化性</strong>（能否預言新奇事實 Novel Facts） | 保護<strong>硬核</strong>，修改<strong>保護帶</strong>並檢驗新預言 | 完美區分海王星式的科學修正與偽科學的特設性（Ad hoc）狡辯 |
-| <strong>現代多維聚類與貝氏主義</strong> | <strong>多準則簇（可檢驗性 + 融貫性 + 可重複性 + 似然比更新）</strong> | 貝氏因子更新置信度 + 預註冊防止 $p$-hacking | 適用於法庭科學裁決（如 Kitzmiller 案）與現代大數據/前沿理論評估 |
+### 8.1 科學哲學走上證人席：《麥克萊恩訴阿肯色州案》（1982）與《基茨米勒訴多佛學區案》（2005）
 
-$$
-P(H \mid E) = \frac{P(E \mid H)\,P(H)}{P(E \mid H)\,P(H) + P(E \mid \neg H)\,P(\neg H)}, \qquad \frac{P(H \mid E)}{P(\neg H \mid E)} = \text{BF}_{10}(E) \cdot \frac{P(H)}{P(\neg H)}
-$$
+在美國，公立學校科學課程是否應與進化論並列教授創世科學和智慧設計（ID），引發了涉及《第一修正案》的政策與法律爭議。法院在裁決具體法律或校區政策的目的與效果時，也討論了科學的特徵。這些判決引發了劃界問題的討論，卻沒有確立科學的普遍哲學定義。
 
-$$
-\text{Popper Corroboration:} \quad C(H, E) = \frac{P(E \mid H) - P(E)}{P(E \mid H) + P(E) - P(E \land H)}
-$$
+在<strong>《麥克萊恩訴阿肯色州教育委員會案》（*McLean v. Arkansas Board of Education*, 1982）</strong>中，法院審理阿肯色州第590號法案（要求創世科學與進化論“平衡呈現”），科學哲學家<strong>邁克爾·魯斯</strong>與古生物學家史蒂芬·傑伊·顧爾德等人作為專家作證。判決在第四節C部分討論了魯斯等科學證人的證詞，並列出科學的五項基本特徵。威廉·奧弗頓法官隨後判該法案違憲：
+
+1. 科學受自然定律指導；
+2. 科學須以自然定律作解釋；
+3. 科學須能以經驗世界檢驗；
+4. 科學結論是暫定的，並非必然為最終結論；
+5. <strong>科學具有可證偽性（波普爾標準）。</strong>
+
+奧弗頓法官認為，法案對創世科學的定義不符合上述科學特徵，且該法案沒有正當教育目的、促進了宗教，因此依據《憲法第一修正案》的政教分離條款予以撤銷。這項司法裁決不應被當作法院對科學所下的普遍定義。拉里·勞丹贊同判決結果，但批評其劃界論證：他認為，創世科學關於地球年代、全球性洪水和物種變化界限的經驗主張是可檢驗的，其中一些與現有證據衝突。因此，應將其作為錯誤或證據不足的主張加以批判，而非以不可檢驗為由排除。這並非支援創世論，而是主張可證偽性單獨無法決定可靠性或科學身份。魯斯在回應中則把可證偽性描述為一系列標準中的一項。
+
+23年後，<strong>《基茨米勒訴多佛學區案》（*Kitzmiller v. Dover Area School District*, 2005）</strong>針對某學區將智慧設計引入公立學校生物課程的政策提起訴訟。約翰·E·瓊斯三世法官審閱包括哲學家羅伯特·彭諾克與生物學家肯尼斯·米勒證詞在內的庭審記錄後，在139頁判決書中裁定該政策違反《憲法第一修正案》的政教分離條款。根據該案的記錄，判決也認為智慧設計具有宗教性質，而非科學。這是針對具體學區政策的法律裁決，並非法院對科學所下的普遍定義。
+
+### 8.2 重複性危機：主流科學內部的退化實踐
+
+另一個案例是自2010年代以來廣受討論的<strong>重複性危機</strong>。以下兩個例子分別是一項涉及三本心理學期刊論文的重複研究專案，以及一項臨床前腫瘤學重複驗證嘗試。
+
+2015年，開放科學協作組織（Open Science Collaboration）在《科學》（*Science*）發表對三本心理學期刊100項研究的重複研究結果。原研究中有97%報告了統計顯著結果，而重複研究中這一比例為36%。重複研究的平均效應量約為原研究的一半；重複團隊主觀判斷有39%的效應得到重複。這是不同指標。作者將其視為針對所抽樣研究的初步估計，並非證明整個心理學無法重複。在另一個範圍更窄的例子中，Begley與Ellis報告，安進公司研究人員嘗試驗證的53項臨床前腫瘤學裡程碑研究中，有6項成功重複。該專案的篩選與評估細節難以通過公開報告獨立核實，不應將其泛化成癌症研究整體的重複率。
+
+從波普爾、迪昂—蒯因與拉卡托斯的視角看，未披露的分析彈性和選擇性報告會削弱嚴格檢驗、掩蓋反面證據。不過，重複失敗本身並不能證明某項研究錯誤或存在不端行為；還需檢查樣本、測量與程序上的差異。
+
+1. <strong>$p$值操縱（$p$-hacking）與研究者自由度</strong>：如果研究者嘗試多種檢驗，卻只報告顯著結果，靈活選擇分析方法與停止規則可能提高假陽性率。例如，檢視結果後再增加樣本、檢驗多個結果指標或協變數，以及根據資料選擇排除規則。這些做法並非一概不當：預先規定的增補或排除可以是合理的。研究者應披露分析選擇，並在相關情況下處理多重檢驗或序貫檢驗問題。
+2. <strong>HARKing（看到結果後提出假設）</strong>：若研究者檢視資料後形成假設，卻把它寫成事先指定的假設，就會誤導讀者對證據檢驗力度的判斷。探索性分析是生成假設的正當方式，但應標明其探索性質，並與預註冊檢驗區分。其頻率與影響因研究情境而異，不應泛化到所有研究者。
+3. <strong>發表偏倚（檔案抽屜問題）</strong>：如果投稿、接受或發表取決於結果方向或統計顯著性，已發表文獻就可能無法代表所有已開展研究。這會令效應估計產生偏差，也使零結果或重複研究結果更難發表。偏倚程度因領域與期刊而異；發表偏倚並不意味著所有期刊都拒絕負結果，也不意味著科學的自我糾正已經停止。
+
+預註冊與<strong>註冊報告（Registered Reports）</strong>是開放科學實踐，旨在減少發表偏倚並限制未披露的分析彈性。在註冊報告中，期刊在結果未知時評審研究問題與擬定方法，並可在滿足約定要求、通過後續評審的前提下給予“原則性接受”。這些做法不能令HARKing或$p$值操縱變得不可能：研究者仍可能偏離計劃或進行探索性分析，因此須透明報告偏離之處，並清楚區分驗證性與探索性結果。論文能否發表取決於是否符合期刊明示的標準，而非無論研究過程如何都保證發表。
+
+### 8.3 基礎物理學前沿：弦理論與多重宇宙之爭
+
+劃界問題的一項當代爭論涉及<strong>超弦理論（包括M理論）</strong>、弦景觀、人擇推理，以及某些宇宙學模型中的<strong>多重宇宙</strong>方案。可能的弦真空構成景觀這一點本身並不蘊含多重宇宙；這些概念之間的物理關係及其銜接所需假設仍有爭議。
+
+弦理論是追求包含引力的量子理論的一項重要研究綱領，但它能否通向統一描述仍有爭議。普朗克能量（$E_P=\sqrt{\hbar c^5/G}\approx1.22\times10^{19}\text{ GeV}$）比大型強子對撞機（LHC）的碰撞能量高出許多數量級，直接檢驗量子引力效應極為困難。有些弦理論構造被認為允許存在極龐大的亞穩真空景觀，常見估計上限可達 $10^{500}$；但這一估計背後的假設及其對低能預測的影響都存在爭議。部分永恆暴脹模型會結合真空選擇觀點，提出多重宇宙情景和對已觀測常數的人擇解釋；這是依賴模型的進一步推論，並非弦理論單獨必然匯出的結論。
+
+包括彼得·沃伊特、李·斯莫林、吉姆·巴格特和薩賓娜·霍森費爾德在內的物理學家與哲學家批評弦理論及某些多重宇宙方案的經驗觸及範圍與預測能力。有人認為，如果景觀許可範圍過寬，研究綱領排除可能觀察結果的能力會降低；在某些模型中，其他宇宙區域可能因因果視界而無法觀測；而該綱領迄今尚未提出得到實驗確認、獨特且新穎的經驗預測。這些都是有爭議的評價，並不意味著存在共識認為每個弦論模型都能解釋任意觀察，或所有多重宇宙方案原則上都不可檢驗。迄今LHC尚未發現超對稱粒子，只能約束特定模型與質量範圍；這本身並未直接證偽整個弦理論。
+
+對此，物理學家肖恩·卡羅爾與哲學家理查德·達維德討論了直接檢驗困難時如何評價基礎物理理論。達維德在《弦理論與科學方法》（2013）中提出“非經驗性理論評估”，包括缺乏替代方案、意外的解釋連結和研究綱領過往成功等論證。這些是評估可信度時提出的考量，並非定論或普遍接受的經驗檢驗替代方案。
+
+1. <strong>無替代方案論證（NAA）</strong>：達維德認為，針對特定問題長期找不到可行替代方案，可能意味著可用理論空間比原先設想更受限制。這不能證明弦理論是唯一可能框架或它就是真的；結論取決於搜尋範圍以及“可行替代方案”的定義。
+2. <strong>意外解釋連結（UEC）</strong>：黑洞熵的微觀解釋與AdS/CFT對應，是達維德認為與理論評價相關的理論層面的連結案例。這類理論成果能否構成弦理論關於物理世界的經驗確證，仍有爭議。
+3. <strong>元歸納論證（MIA）</strong>：達維德認為，研究綱領以往的經驗成功，或具有類似理論約束的理論過往成功，可能有助於評價。選擇哪些歷史類比，以及只選取成功案例的風險，都須審查；不能把希格斯玻色子或粲夸克等預測說成弦理論本身的經驗成功。
+
+喬治·埃利斯與喬·西爾克在2014年《自然》（*Nature*）評論中主張，若免除關於宇宙的推測性理論接受實驗驗證，將損害科學的誠信。理論考量應如何參與評價，以及能否取代經驗檢驗，仍是基礎物理學中的爭論。
+
+## 結論：超越單一邊界——批判性評估與學術誠信
+
+科學與偽科學的邊界究竟在哪裡？
+
+以上討論表明，科學哲學界並未就某項能機械地給所有主張分類的單一標準達成共識。但這不表示無法評價具體主張與研究實踐。檢驗結果依賴輔助假設，科學家也不會每逢異常就放棄整個理論。同時，理論修訂仍可受到審查：它們只是在迴避批評，還是產生了新的可檢驗預測？
+
+與其套用一組普遍的必要充分條件，不如結合以下考量評估具體案例：
+
+- 主張是否明確指出哪些觀察結果會與之相悖，並保持對經驗檢驗的開放性（<strong>可證偽性與可檢驗性</strong>）？
+- 面對異常所作的修訂是否超越了事後遷就已知問題，併產生後來獲得檢驗支援的新預測？
+- 該主張與相鄰領域的既有知識有何關係（<strong>外部一致性</strong>）？
+- 統計方法、透明報告、適當情況下的預註冊與獨立重複，是否使研究共同體能夠批評並糾正自身（<strong>可重複性與制度規範</strong>）？
+
+有些受到偽科學批評的實踐會反覆增加解釋來保護核心主張免受反面證據衝擊，卻很少產生可檢驗的新結果。但單獨一個錯誤或重複失敗不足以定論。評價時應考慮具體主張、現有證據、學科實踐及其長期發展。哲學家仍在爭論哪些考量最重要以及應如何權衡。
+
+物理學家理查德·P·費曼在1974年加州理工學院畢業典禮演講《貨物崇拜科學》中，告誡科學家不要欺騙自己：
+
+> “第一條原則是：你不能欺騙自己，而你恰恰是最容易被欺騙的人。”
+
+科學的可信度並不取決於研究者個人毫無偏見，而部分取決於能讓主張接受批評、使錯誤得以糾正的實踐與制度。科學與偽科學的邊界之爭提醒我們，應持續根據證據評估具體主張。
+
+## 參考文獻
+
+1. <strong>Popper, Karl R.</strong> (1934 / 1959). *Logik der Forschung*. Vienna: Julius Springer. (English translation: *The Logic of Scientific Discovery*. London: Hutchinson, 1959).
+2. <strong>Popper, Karl R.</strong> (1963). *Conjectures and Refutations: The Growth of Scientific Knowledge*. London: Routledge and Kegan Paul.
+3. <strong>Duhem, Pierre.</strong> (1906 / 1954). *La théorie physique: son objet et sa structure*. Paris: Chevalier & Rivière. (English translation: *The Aim and Structure of Physical Theory*. Princeton University Press, 1954).
+4. <strong>Quine, Willard Van Orman.</strong> (1951). "Two Dogmas of Empiricism." *The Philosophical Review*, 60(1), 20–43.
+5. <strong>Kuhn, Thomas S.</strong> (1962 / 1970). *The Structure of Scientific Revolutions*. University of Chicago Press.
+6. <strong>Lakatos, Imre.</strong> (1970). "Falsification and the Methodology of Scientific Research Programmes." In I. Lakatos & A. Musgrave (Eds.), *Criticism and the Growth of Knowledge* (pp. 91–196). Cambridge University Press.
+7. <strong>Feyerabend, Paul.</strong> (1975). *Against Method: Outline of an Anarchistic Theory of Knowledge*. London: New Left Books.
+8. <strong>Laudan, Larry.</strong> (1983). "The Demise of the Demarcation Problem." In R. S. Cohen & L. Laudan (Eds.), *Physics, Philosophy and Psychoanalysis* (pp. 111–127). Dordrecht: D. Reidel.
+9. <strong>Pigliucci, Massimo, & Boudry, Maarten (Eds.).</strong> (2013). *Philosophy of Pseudoscience: Reconsidering the Demarcation Problem*. University of Chicago Press.
+10. <strong>Dawid, Richard.</strong> (2013). *String Theory and the Scientific Method*. Cambridge University Press.
+11. <strong>Open Science Collaboration.</strong> (2015). "Estimating the reproducibility of psychological science." *Science*, 349(6251), aac4716. https://doi.org/10.1126/science.aac4716
+12. <strong>Ellis, George, & Silk, Joe.</strong> (2014). "Cosmology: Defend the integrity of physics." *Nature*, 516(7531), 321–323.
+13. <strong>Hansson, Sven Ove.</strong> "Science and Pseudo-Science." *Stanford Encyclopedia of Philosophy*. https://plato.stanford.edu/entries/pseudo-science/
+14. <strong>Thornton, Stephen.</strong> "Karl Popper." *Stanford Encyclopedia of Philosophy*. https://plato.stanford.edu/entries/popper/
+15. <strong>Carus, André W.</strong> "Rudolf Carnap: Inductive Logic." *Stanford Encyclopedia of Philosophy*. https://plato.stanford.edu/entries/carnap/inductive-logic.html
+16. <strong>GovInfo.</strong> *Kitzmiller v. Dover Area School District*, Memorandum Opinion (Dec. 20, 2005). https://www.govinfo.gov/app/details/USCOURTS-pamd-4_04-cv-02688/USCOURTS-pamd-4_04-cv-02688-12/context
+17. <strong>Gilmore, Gerard, & Gudrun Tausch-Pebody.</strong> (2022). "The 1919 eclipse results that verified general relativity and their later detractors: a story re-told." *Notes and Records: The Royal Society Journal of the History of Science*. https://doi.org/10.1098/rsnr.2020.0040
+18. <strong>Begley, C. Glenn, & Lee M. Ellis.</strong> (2012). "Drug development: Raise standards for preclinical cancer research." *Nature*, 483, 531–533. https://doi.org/10.1038/483531a
+19. <strong>Poffenberger, Leah.</strong> (2020). "September 23, 1846: Neptune’s Existence Observationally Confirmed." *APS News*. https://www.aps.org/apsnews/2020/08/neptunes-existence-confirmed
+20. <strong>Pogossian, Souren P.</strong> (2023). "Vulcan and the anomalous displacement of Mercury’s perihelion: a historical and numerical perspective." *Astrophysics and Space Science*, 368, 52. https://doi.org/10.1007/s10509-023-04210-5
+21. <strong>Valluri, S. R., Yu, P., Smith, G. E., & Wiegert, P. A.</strong> (2005). "An extension of Newton’s apsidal precession theorem." *Monthly Notices of the Royal Astronomical Society*, 358(4), 1273–1284. https://doi.org/10.1111/j.1365-2966.2005.08819.x
+22. <strong>Preston, John.</strong> "Paul Feyerabend." *Stanford Encyclopedia of Philosophy*. https://plato.stanford.edu/entries/feyerabend/
+23. <strong>Museo Galileo.</strong> "The Phases of Venus." https://catalogue.museogalileo.it/indepth/PhasesVenus.html
+24. <strong>National Center for Complementary and Integrative Health.</strong> "Homeopathy." https://www.nccih.nih.gov/health/homeopathy
+25. <strong>UK House of Commons Science and Technology Committee.</strong> (2010). *Evidence Check 2: Homeopathy*, Fourth Report of Session 2009–10. https://publications.parliament.uk/pa/cm200910/cmselect/cmsctech/45/45.pdf
+26. <strong>Simmons, Joseph P., Leif D. Nelson, & Uri Simonsohn.</strong> (2011). "False-Positive Psychology: Undisclosed Flexibility in Data Collection and Analysis Allows Presenting Anything as Significant." *Psychological Science*, 22(11), 1359–1366. https://doi.org/10.1177/0956797611417632
+27. <strong>Kerr, Norbert L.</strong> (1998). "HARKing: Hypothesizing After the Results are Known." *Personality and Social Psychology Review*, 2(3), 196–217. https://doi.org/10.1207/s15327957pspr0203_4
+28. <strong>Scientific Reports.</strong> "Registered Reports." https://www.nature.com/srep/journal-policies/registered-reports
+29. <strong>Laudan, Larry.</strong> (1982). "Commentary: Science at the Bar—Causes for Concern." *Science, Technology, & Human Values*, 7(41), 16–19. https://doi.org/10.1177/016224398200700402
+30. <strong>Ruse, Michael.</strong> (1982). "Response to the Commentary: Pro Judice." *Science, Technology, & Human Values*, 7(41), 19–23. https://doi.org/10.1177/016224398200700403
+31. <strong>Feynman, Richard P.</strong> (1974). "Cargo Cult Science." *Engineering and Science*, 37(7), 10–13. California Institute of Technology. https://calteches.library.caltech.edu/51/2/CargoCult.htm
+32. <strong>Stanford Encyclopedia of Philosophy.</strong> "The Problem of Induction." https://plato.stanford.edu/entries/induction-problem/
+33. <strong>Stanford Encyclopedia of Philosophy.</strong> "Logical Empiricism." https://plato.stanford.edu/entries/logical-empiricism/
+34. <strong>Stanford Encyclopedia of Philosophy.</strong> "Francis Bacon." https://plato.stanford.edu/entries/francis-bacon/
+35. <strong>Stanford Encyclopedia of Philosophy.</strong> "Pierre Duhem." https://plato.stanford.edu/entries/duhem/
+36. <strong>Stanford Encyclopedia of Philosophy.</strong> "Underdetermination of Scientific Theory." https://plato.stanford.edu/entries/scientific-underdetermination/
+37. <strong>Stanford Encyclopedia of Philosophy.</strong> "Imre Lakatos." https://plato.stanford.edu/entries/lakatos/
+38. <strong>Stanford Encyclopedia of Philosophy.</strong> "Prediction versus Accommodation." https://plato.stanford.edu/entries/prediction-accommodation/
+39. <strong>Stanford Encyclopedia of Philosophy.</strong> "Thomas Kuhn." https://plato.stanford.edu/entries/thomas-kuhn/
+40. <strong>Kuhn, Thomas S.</strong> (1970). "Logic of Discovery or Psychology of Research?" In I. Lakatos & A. Musgrave (Eds.), *Criticism and the Growth of Knowledge* (pp. 1–23). Cambridge University Press.
+41. <strong>Popper, Karl R.</strong> (1970). "Normal Science and Its Dangers." In I. Lakatos & A. Musgrave (Eds.), *Criticism and the Growth of Knowledge* (pp. 51–58). Cambridge University Press.
+42. <strong>Tichý, Pavel.</strong> (1974). "On Popper's Definitions of Verisimilitude." *The British Journal for the Philosophy of Science*, 25(2), 155–160. https://doi.org/10.1093/bjps/25.2.155
+43. <strong>Miller, David.</strong> (1974). "Popper's Qualitative Theory of Verisimilitude." *The British Journal for the Philosophy of Science*, 25(2), 166–177. https://doi.org/10.1093/bjps/25.2.166
+44. <strong>Popper, Karl R.</strong> (1979). *Objective Knowledge: An Evolutionary Approach* (rev. ed.), pp. 371–372. Oxford: Clarendon Press.
+45. <strong>McLean v. Arkansas Board of Education.</strong> 529 F. Supp. 1255 (E.D. Ark. 1982), especially pp. 1266–1274. https://law.justia.com/cases/federal/district-courts/FSupp/529/1255/2354824/

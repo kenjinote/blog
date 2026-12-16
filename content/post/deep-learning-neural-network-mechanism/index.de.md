@@ -1,7 +1,8 @@
 ---
-title: "Die Funktionsweise von Deep Learning: Wie KI die Welt wahrnimmt"
-description: "Vom Perzeptron bis zum Transformer: Ein tiefer Einblick in die mathematischen Modelle, die das menschliche Gehirn nachahmen, und ihre physikalischen, historischen und wirtschaftlichen Hintergründe."
+title: "Wie Deep Learning funktioniert: Lernen und Repräsentationen neuronaler Netze"
+description: "Einführung in das Lernen neuronaler Netze, wichtige Architekturen und ihren Rechenbedarf – vom Perzeptron bis zu Transformers."
 date: 2026-10-02T02:39:59+09:00
+lastmod: "2026-12-02T00:00:00+09:00"
 slug: "deep-learning-neural-network-mechanism"
 categories: ["technology", "ai"]
 tags: ["tech", "deep-learning", "ai", "machine-learning"]
@@ -10,9 +11,9 @@ image: "eyecatch.jpg"
 
 ## Einleitung: Die mechanistische Interpretation von Intelligenz
 
-Die kognitiven Prozesse wie "Sehen", "Hören" und "Verstehen", die wir im Alltag ausführen, waren lange Zeit eines der größten Rätsel der Wissenschaft. Im menschlichen Gehirn gibt es etwa 86 Milliarden Neuronen, die über Billionen von synaptischen Verbindungen komplexe elektrische Signale austauschen und so emergente Phänomene wie Bewusstsein und Intelligenz erzeugen. Deep Learning begann als Versuch, diesen extrem komplexen biologischen Prozess als mathematisches Optimierungsproblem zu rekonstruieren und auf einem Computer zu simulieren.
+Das menschliche Gehirn enthält schätzungsweise etwa 86 Milliarden Neuronen. Künstliche neuronale Netze übernehmen zwar einige Bezeichnungen und Ideen aus der Biologie, simulieren aber weder die elektrischen Signale noch den Lernprozess des Gehirns originalgetreu. Beim modernen Deep Learning werden vielmehr parametrisierte Funktionen für datengestützte Aufgaben optimiert, sodass sie nützliche Repräsentationen von Eingaben zu Ausgaben lernen.
 
-In diesem Artikel werden wir vom einfachen Perzeptron bis zum Transformer-Modell, das die moderne KI-Revolution antreibt, detailliert erläutern, wie künstliche Intelligenz die Welt wahrnimmt und lernt, und ihre Mechanismen aus physikalischer, historischer sowie technologisch-wirtschaftlicher Perspektive beleuchten.
+Dieser Artikel erklärt, wie neuronale Netze aus Daten Repräsentationen lernen – vom Perzeptron bis zu Transformer-Modellen – und beleuchtet den historischen, mathematischen, technischen und wirtschaftlichen Kontext.
 
 ## Kapitel 1: Historischer Hintergrund und die Anfänge der neuronalen Netze
 
@@ -20,11 +21,11 @@ In diesem Artikel werden wir vom einfachen Perzeptron bis zum Transformer-Modell
 
 Die Geschichte der künstlichen neuronalen Netze reicht bis zum "Perzeptron" zurück, das 1957 von Frank Rosenblatt vorgeschlagen wurde. Das Perzeptron war ein sehr einfacher linearer Klassifikator, der mehrere Eingaben gewichtete und nur feuerte (Ausgabe 1), wenn die Summe einen bestimmten Schwellenwert überschritt. Es war das erste mathematische Modell, das das Verhalten biologischer Neuronen nachahmte, und man erwartete damals, dass es "selbst lernen und schließlich gehen, sprechen und sich selbst reproduzieren würde".
 
-Im Jahr 1969 jedoch bewiesen Marvin Minsky und Seymour Papert in ihrem Buch "Perceptrons" die mathematische Grenze, dass einlagige Perzeptrons nichtlineare Probleme wie "XOR (exklusives ODER)" nicht lösen können. Aufgrund dieser Erkenntnis trat die Forschung an neuronalen Netzen in eine Phase der Stagnation ein, die als der erste "KI-Winter" bekannt ist.
+Ein einschichtiges Perzeptron kann jedoch Probleme, die nicht linear trennbar sind, etwa XOR (exklusives Oder), nicht darstellen. Minsky und Papert analysierten solche Grenzen 1969 mathematisch in ihrem Buch *Perceptrons*. Die Stagnation der Forschung an neuronalen Netzen allein diesem Buch zuzuschreiben, wäre eine Vereinfachung; auch Finanzierung, Rechenkapazität und weitere Faktoren spielten eine Rolle.
 
 ### Der Durchbruch durch Backpropagation und Multilayering
 
-Der KI-Winter wurde durch die "Backpropagation" (Fehlerrückführung) durchbrochen, die in den 1980er Jahren wiederentdeckt und populär wurde. Dieser Algorithmus, der unter anderem von Geoffrey Hinton formuliert wurde, etablierte eine Methode, um in mehrschichtigen (mit verborgenen Schichten) neuronalen Netzen den Ausgabefehler rückwärts zur Eingabeseite zu propagieren und die Gewichte jeder Verbindung effizient zu aktualisieren.
+Ein wichtiges Verfahren zum Trainieren mehrschichtiger Netze ist die Backpropagation. Sie verwendet die Kettenregel, um Fehlergradienten rückwärts zu berechnen. Verwandte Ideen gab es bereits früher, doch Rumelhart, Hinton, Williams und andere zeigten in den 1980er Jahren ihre Wirksamkeit beim Lernen und trugen zu ihrer Verbreitung bei. Netze mit verborgenen Schichten können komplexere nichtlineare Funktionen darstellen als einschichtige Modelle. Praktisches Deep Learning erforderte außerdem Fortschritte bei Daten, Rechenressourcen, Initialisierung und Optimierung.
 
 Dadurch gewannen die Netze an nichtlinearer Ausdruckskraft, und komplexe Mustererkennung wurde möglich. Jedoch wurde die Realisierung von wahrhaftigem "Deep" Learning durch Hürden wie die damalige Rechenleistung von Computern und das Problem des verschwindenden Gradienten (ein Phänomen, bei dem das Lernsignal abnimmt, wenn die Schichten tiefer werden) behindert, und man musste auf weitere Jahrzehnte und die Weiterentwicklung der Hardware warten.
 
@@ -32,25 +33,25 @@ Dadurch gewannen die Netze an nichtlinearer Ausdruckskraft, und komplexe Mustere
 
 ### Aktivierungsfunktionen und die Einführung von Nichtlinearität
 
-Der Hauptgrund, warum neuronale Netze eine komplexe Welt modellieren können, liegt in der "Nichtlinearität". Die meisten in der Welt existierenden Daten (Bilder, Audio, Sprache usw.) sind nicht linear separierbar. Die Lösung hierfür ist die "Aktivierungsfunktion" (Activation Function).
+Nichtlinearität ist wichtig, damit neuronale Netze komplexe Zusammenhänge darstellen können. Viele Aufgaben mit Bildern, Audio oder Sprache lassen sich nur schwer mit einer einzigen linearen Transformation klassifizieren oder vorhersagen. Aktivierungsfunktionen zwischen den Schichten verleihen dem Netz nichtlineare Ausdruckskraft.
 
 In der Vergangenheit waren Sigmoid- und tanh-Funktionen vorherrschend, aber sie hatten den Nachteil, dass sie das Problem des verschwindenden Gradienten leicht verursachen konnten. Im modernen Deep Learning werden hauptsächlich ReLU (Rectified Linear Unit) und seine Derivate verwendet.
 
 $$ f(x) = \max(0, x) $$
 
-ReLU ist in der Berechnung extrem einfach, verleiht dem Netzwerk jedoch eine starke Nichtlinearität und ermöglicht es, Gradienten selbst in tiefen Schichten ohne Verlust zu propagieren.
+ReLU ist einfach zu berechnen, und für positive Eingaben bleibt ihr Gradient erhalten. Das kann die Optimierung tiefer Netze im Vergleich zu sigmoidbasierten Funktionen erleichtern. ReLU beseitigt jedoch weder verschwindende Gradienten noch andere Trainingsprobleme.
 
 ### Verlustfunktion und Gradientenabstieg: Die Erkundung der Energielandschaft
 
 Das Training eines Modells ist im Wesentlichen ein Optimierungsproblem, um die Parameter (Gewichte und Bias) zu finden, die die "Verlustfunktion" (Loss Function) minimieren. Aus einer physikalischen Perspektive betrachtet, kann man dies mit dem Prozess vergleichen, bei dem ein Ball in einer weiten, hochdimensionalen "Energielandschaft" (Energy Landscape) in das tiefste Tal (die optimale Lösung) rollt.
 
-Dieser Abstiegsprozess wird durch den "Gradientenabstieg" (Gradient Descent) gesteuert. Heute werden standardmäßig Optimierungsalgorithmen mit adaptiver Lernrate wie Adam oder RMSprop verwendet, um steile Täler und flache Plateaus effizient zu navigieren.
+Zu den verbreiteten Verfahren gehören Gradientenabstieg sowie stochastische und Mini-Batch-Varianten. Adaptive Optimierer wie Adam und RMSprop werden ebenfalls häufig eingesetzt. Die Energielandschaft ist eine anschauliche Analogie, doch das tatsächliche Training ist nicht einfach ein rollender Ball und garantiert im Allgemeinen kein globales Optimum.
 
-### Informationstheorie und die Mannigfaltigkeitshypothese (Manifold Hypothesis)
+### Datenrepräsentationen und die Mannigfaltigkeitshypothese (Manifold Hypothesis)
 
-Warum kann Deep Learning so gut mit hochdimensionalen Daten wie Bildern oder Sprache umgehen? Der Hintergrund dafür ist die "Mannigfaltigkeitshypothese" (Manifold Hypothesis). Nach dieser Hypothese sind hochdimensionale Daten der realen Welt (z. B. Bilder mit Millionen von Pixeln) nicht zufällig verteilt, sondern vielmehr dicht auf einem viel niederdimensionaleren topologischen Raum (Mannigfaltigkeit) konzentriert.
+Eine mögliche Erklärung dafür, wie Deep Learning hochdimensionale Daten wie Bilder oder Sprache verarbeitet, ist die Mannigfaltigkeitshypothese. Sie besagt, dass sich zumindest manche realen Beobachtungen nicht gleichmäßig im gesamten hochdimensionalen Raum verteilen, sondern sich nahe niedrigerdimensionalen Strukturen konzentrieren. Sie ist kein für alle Daten gültiger Satz; ihre Anwendbarkeit hängt vom Gebiet und Datensatz ab.
 
-Jede Schicht des neuronalen Netzes verzerrt, faltet und dehnt den Raum, entwirrt allmählich diese komplex verschlungene Mannigfaltigkeit und wandelt sie schließlich in einen linear separierbaren Zustand um (Repräsentationslernen).
+Durch das Stapeln von Schichten transformiert ein neuronales Netz Repräsentationen und kann Merkmale lernen, die sich für einen nachfolgenden Klassifikator eignen. Das Bild eines schrittweisen "Entwirrens" der Mannigfaltigkeit ist eine nützliche Vorstellung, garantiert aber weder ein solches Verhalten in jeder Schicht noch eine stets linear separierbare Endrepräsentation.
 
 ## Kapitel 3: Die Evolution von Architekturen und wie die Welt wahrgenommen wird
 
@@ -68,32 +69,44 @@ graph TD
     D -->|"Vollständig verbundene Schicht"| E["Klassifizierung (z.B.: Katze)"]
 ```
 
-CNNs besitzen "Translationsinvarianz" (die Eigenschaft, ein Objekt unabhängig von seiner Position zu erkennen), und der überwältigende Sieg von AlexNet beim ImageNet-Wettbewerb 2012 zündete den aktuellen KI-Boom.
+Faltungen sind translationsäquivariant: Eine Verschiebung der Eingabe verschiebt auch die Merkmalskarte. Pooling, Strides und Datenerweiterung können die Robustheit gegenüber Positionsänderungen erhöhen, doch CNNs garantieren im Allgemeinen nicht, ein Objekt an jeder Position identisch zu erkennen. AlexNets deutliche Senkung der Fehlerrate bei der ImageNet Large Scale Visual Recognition Challenge 2012 trug dazu bei, die Aufmerksamkeit auf tiefe CNNs zu lenken.
 
 ### RNN und LSTM: Zeitliche Wahrnehmung
 
-Das RNN (Recurrent Neural Network) wurde entwickelt, um "sequentielle Daten" wie Audio oder Text zu verarbeiten, bei denen die Reihenfolge eine Bedeutung hat. Das RNN behält vergangene Informationen als internen Zustand bei, hatte jedoch das Problem der "langfristigen Abhängigkeit", bei dem die Erinnerung an die Vergangenheit in langen Sequenzen verblasst. Dies wurde durch LSTM (Long Short-Term Memory) gelöst. Durch die Einführung von Gating-Mechanismen (Vergessens-Gate, Eingabe-Gate, Ausgabe-Gate) lernte es, ob Informationen über einen langen Zeitraum behalten oder verworfen werden sollen, was die Genauigkeit von maschineller Übersetzung und Spracherkennung drastisch verbesserte.
+Das RNN (Recurrent Neural Network) wurde für sequenzielle Daten wie Audio oder Text entwickelt, bei denen die Reihenfolge wichtig ist. Es speichert frühere Informationen in einem internen Zustand, doch über lange Sequenzen können Gradienten oder Informationen schwer erhalten bleiben. LSTM (Long Short-Term Memory) wurde entwickelt, um dieses Problem abzumildern. Zellzustand und Gates (Forget-, Input- und Output-Gate) steuern, wie Informationen behalten und aktualisiert werden. LSTM beseitigt langfristige Abhängigkeiten nicht vollständig, hat sich aber unter anderem für maschinelle Übersetzung und Spracherkennung bewährt.
 
-### Transformer: Self-Attention und das vollständige Verstehen von Kontext
+### Transformer: Self-Attention und Kontextbeziehungen
 
 Und dann, im Jahr 2017, veränderte sich die Welt mit dem von Google-Forschern veröffentlichten Paper "Attention Is All You Need". Es war das Erscheinen des Transformer-Modells.
 
-Anstatt Daten wie RNNs sequentiell zu verarbeiten, nutzt der Transformer einen "Selbstaufmerksamkeitsmechanismus" (Self-Attention), um die Beziehungen zwischen allen eingegebenen Daten (wie Wörtern) gleichzeitig zu berechnen. Dadurch wurde es möglich, langfristige kontextuelle Abhängigkeiten genau zu erfassen und gleichzeitig parallele Berechnungen auf GPUs äußerst effizient durchzuführen.
+Transformer nutzen Self-Attention, um Beziehungen zwischen Positionen einer Sequenz direkt zu berechnen. Der Encoder des ursprünglichen Papers kann über Positionen hinweg parallel rechnen und weitreichende Abhängigkeiten über kurze Pfade darstellen. Ein autoregressiver Decoder maskiert hingegen zukünftige Positionen und erzeugt Tokens nacheinander. Bei standardmäßiger Self-Attention wachsen Rechen- und Speicherbedarf zudem deutlich mit der Sequenzlänge, weshalb lange Eingaben zusätzliche Verfahren erfordern. Das bedeutet nicht, dass ein Modell den Kontext so vollständig wie ein Mensch versteht.
 
-Heute basieren fast alle hochmodernen Modelle, wie die GPT-Serie, die ChatGPT antreibt, und die grundlegenden Technologien für bildgenerierende KI, auf dieser Transformer-Architektur.
+Viele große Sprachmodelle einschließlich der GPT-Serie und manche Bildgenerierungssysteme verwenden Transformer. Nicht jedes hochmoderne KI-System basiert auf dieser Architektur; je nach Aufgabe kommen auch andere Strukturen zum Einsatz.
 
 ## Kapitel 4: Die wirtschaftlichen und physikalischen Grundlagen von Deep Learning
 
 ### Skalierungsgesetze (Scaling Laws)
 
-Die wichtigste Faustregel in der modernen KI-Entwicklung sind die "Skalierungsgesetze" (Scaling Laws). Es ist das Gesetz, dass die Leistung eines Modells vorhersehbar weiter steigt, je mehr man die Anzahl der Modellparameter, die Größe des Trainingsdatensatzes und den investierten Rechenaufwand (Compute) exponentiell erhöht. Mit der Entdeckung dieses Gesetzes verlagerte sich die KI-Entwicklung von der "Suche nach ausgefeilteren Algorithmen" zu einem industriellen Kapitalwettbewerb um die "Sicherung gigantischerer Rechenressourcen".
+Skalierungsgesetze beschreiben Beziehungen, die unter bestimmten Bedingungen und innerhalb untersuchter Bereiche zwischen Modellgröße, Daten, Trainingsaufwand und Verlust annähernd einem Potenzgesetz folgen. Sie bedeuten nicht, dass die Leistung exponentiell wächst, und unterliegen Einschränkungen wie Datenqualität, Trainingsverfahren, Inferenzkosten und verfügbarer Rechenleistung. Spätere Arbeiten untersuchten auch, wie ein festes Rechenbudget zwischen Modellgröße und Trainingsdaten aufzuteilen ist. Skalierung ist eine wichtige Forschungsrichtung, ersetzt aber keine Verbesserungen an Algorithmen oder Daten.
 
 ### Computerarchitektur und die Physik der Energie
 
-Der Fortschritt im Bereich Deep Learning ist untrennbar mit der Entwicklung von Hardware wie den GPUs von NVIDIA verbunden. Das Training von Modellen mit Hunderten von Milliarden Parametern erfordert riesige Rechenzentren und enorme Mengen an Strom. Angesichts der physikalischen Grenzen des Rechnens (das Ende des Mooreschen Gesetzes und Probleme mit der Wärmeentwicklung) ist der Übergang zu Hardware-Paradigmen der nächsten Generation, wie Quantencomputern und neuromorphen Chips (gehirnähnlichen Computern), zu einer wirtschaftlichen und technologischen Priorität geworden.
+Deep Learning profitierte von Hardware für parallele Berechnungen wie GPUs und TPUs sowie von Fortschritten bei Speicher, Netzwerken und effizienten Zahlenformaten. Das Training und der Betrieb großer Modelle können viel Rechenleistung und Strom erfordern; Effizienz ist daher ebenfalls wichtig. Quantencomputer und neuromorphe Chips sind Forschungsgebiete, aber keine etablierten praktischen Ersatzlösungen für allgemeines Deep Learning, und ein Wechsel zu ihnen ist nicht zwingend.
 
 ## Fazit: KI und unsere Zukunft
 
-Künstliche Intelligenz, die mit der einfachen mathematischen Formel des Perzeptrons begann, hat sich nun so weit entwickelt, dass sie menschliche Sprache verstehen, Kunst erschaffen und wissenschaftliche Entdeckungen beschleunigen kann. Deep Learning ist nicht nur ein reiner Software-Algorithmus, sondern eine gewaltige Infrastruktur der modernen Zivilisation, in der Daten, Mathematik, Physik und enormes wirtschaftliches Kapital zusammenlaufen.
+Neuronale Netze, die mit dem einfachen mathematischen Modell des Perzeptrons begannen, haben sich zu Systemen entwickelt, die Sprache und Bilder verarbeiten und in vielen Bereichen, auch in der Forschung, eingesetzt werden. Das belegt nicht, dass sie im selben Sinn wie Menschen verstehen oder erschaffen. Deep Learning ist eine technische Grundlage, in der Daten, Mathematik, Software, Rechenhardware und wirtschaftliche Ressourcen zusammenwirken.
 
-Wie nimmt KI die Welt wahr? Den Mechanismus dahinter zu verstehen bedeutet, die Blackbox der Maschine zu öffnen, und gleichzeitig uns der grundlegenden Frage zu stellen, was die "Intelligenz" von uns Menschen selbst eigentlich ist. Die technologische Entwicklung bleibt nicht stehen, und wir stehen heute an einer neuen Grenze der Wahrnehmung in der Geschichte der Menschheit.
+Zu verstehen, wie ein KI-System Eingaben verarbeitet, um Vorhersagen oder Ausgaben zu erzeugen, hilft dabei, seine Fähigkeiten und Grenzen einzuschätzen. Es ist auch ein Ausgangspunkt, um Gemeinsamkeiten und Unterschiede zwischen solchen Systemen und menschlicher Intelligenz sorgfältig zu betrachten.
+
+## Literatur
+
+- Azevedo et al., [Equal numbers of neuronal and nonneuronal cells make the human brain an isometrically scaled-up primate brain](https://doi.org/10.1371/journal.pbio.1000047) (2009)
+- Rumelhart, Hinton und Williams, [Learning representations by back-propagating errors](https://doi.org/10.1038/323533a0) (1986)
+- Glorot, Bordes und Bengio, [Deep Sparse Rectifier Neural Networks](https://proceedings.mlr.press/v15/glorot11a.html) (2011)
+- Bengio, Courville und Vincent, [Representation Learning: A Review and New Perspectives](https://arxiv.org/abs/1206.5538) (2013)
+- Hochreiter und Schmidhuber, [Long Short-Term Memory](https://doi.org/10.1162/neco.1997.9.8.1735) (1997)
+- Krizhevsky, Sutskever und Hinton, [ImageNet Classification with Deep Convolutional Neural Networks](https://proceedings.neurips.cc/paper/2012/hash/c399862d3b9d6b76c8436e924a68c-Abstract.html) (2012)
+- Vaswani et al., [Attention Is All You Need](https://arxiv.org/abs/1706.03762) (2017)
+- Kaplan et al., [Scaling Laws for Neural Language Models](https://arxiv.org/abs/2001.08361) (2020)
+- Hoffmann et al., [Training Compute-Optimal Large Language Models](https://arxiv.org/abs/2203.15556) (2022)

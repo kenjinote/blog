@@ -26,9 +26,9 @@ image: eyecatch.jpg
 
 ## أصول Kubernetes: نظام "Borg" الداخلي لشركة Google
 
-ينبع الكمال المذهل وقابلية التوسع لـ Kubernetes من نظام Google الداخلي "Borg". لدعم الخدمات مثل محرك البحث، وGmail، وYouTube مع مليارات المستخدمين، كانت Google تطلق وتدير مليارات الحاويات أسبوعيًا. تمت إعادة تصميم Kubernetes من الصفر كمشروع مفتوح المصدر استنادًا إلى فلسفة التصميم والخبرة التشغيلية لـ Borg، الذي كان يمثل القلب النابض لذلك.
+تأثر Kubernetes بالخبرة المكتسبة من Borg، نظام Google الداخلي لإدارة العناقيد، وصدر كمشروع مفتوح المصدر عام 2014. وهو ليس نسخة Borg المنشورة ولا إعادة تنفيذ بسيطة لها. لا نذكر هنا رقم «مليارات الحاويات أسبوعياً» المتداول، لأن نطاقه وطريقة احتسابه غير محددين بوضوح.
 
-أحد أهم النماذج التي جلبها مطورو Borg إلى Kubernetes هي مفاهيم "واجهة برمجة التطبيقات التعريفية (Declarative API)" و "حلقة التسوية (Reconciliation Loop)".
+تُعد خبرة تشغيل Borg وOmega جزءاً من خلفية تطوير Kubernetes. وفي Kubernetes، يعلن المستخدمون الحالة المطلوبة عبر كائنات API، وتواصل وحدات التحكم تقريب الحالة المرصودة منها.
 
 ### فلسفة تصميم واجهة برمجة التطبيقات التعريفية (الحالة المرغوبة Desired State)
 
@@ -46,32 +46,37 @@ image: eyecatch.jpg
 
 ```mermaid
 graph TD
-    subgraph Control_Plane ["Control Plane (Master)"]
+    subgraph Control_Plane ["Control Plane"]
         API["kube-apiserver"]
-        ETCD["etcd (Key-Value Store)"]
+        ETCD["etcd (API data store)"]
         SCHED["kube-scheduler"]
         CM["kube-controller-manager"]
-        API -- "Read/Write" --> ETCD
+        API -- "Read/Write API data" --> ETCD
         API -- "Watch" --> SCHED
         API -- "Watch" --> CM
     end
 
     subgraph Worker_Node_1 ["Worker Node 1"]
         KLET1["kubelet"]
-        KPRX1["kube-proxy"]
-        POD1["Pod (Containers)"]
-        KLET1 -- "Manage" --> POD1
+        CRI1["CRI runtime"]
+        PROXY1["kube-proxy or network equivalent"]
+        POD1["Pod"]
+        API -- "Pod spec / status" --> KLET1
+        KLET1 -- "CRI" --> CRI1
+        CRI1 --> POD1
+        API -- "Service / EndpointSlice state" --> PROXY1
     end
 
     subgraph Worker_Node_2 ["Worker Node 2"]
         KLET2["kubelet"]
-        KPRX2["kube-proxy"]
-        POD2["Pod (Containers)"]
-        KLET2 -- "Manage" --> POD2
+        CRI2["CRI runtime"]
+        PROXY2["kube-proxy or network equivalent"]
+        POD2["Pod"]
+        API -- "Pod spec / status" --> KLET2
+        KLET2 -- "CRI" --> CRI2
+        CRI2 --> POD2
+        API -- "Service / EndpointSlice state" --> PROXY2
     end
-
-    API -- "Communicate" --> KLET1
-    API -- "Communicate" --> KLET2
 ```
 
 ### Control Plane: دماغ المجموعة (Cluster)
@@ -79,29 +84,29 @@ graph TD
 مستوى التحكم (Control Plane) هو مجموعة من المكونات التي تدير التحكم في المجموعة (Cluster) بأكملها. وعادة ما تتكون من عدة خوادم لضمان التوافر العالي.
 
 #### 1. kube-apiserver
-هي نقطة الدخول لجميع اتصالات Kubernetes. تمر جميع أوامر kubectl (طلبات API) من المستخدمين والاتصالات بين المكونات الداخلية عبر خادم API هذا. يقوم بالتوثيق والتفويض، والتحقق من صحة الطلبات، ويقرأ البيانات ويكتبها في etcd الموضح أدناه.
+يوفّر هذا المكوّن واجهة Kubernetes البرمجية. تستخدم kubectl ومكوّنات العنقود طلبات API لقراءة كائنات العنقود وتغييرها. ويتولى API Server المصادقة والتفويض والتحقق من الطلبات، ثم يحفظ بيانات API في etcd.
 
 #### 2. etcd
-هو مخزن Key-Value موزع وعالي التوافر. إنها قاعدة البيانات الوحيدة التي تخزن باستمرار "كل حالات" (البيانات الوصفية، معلومات التكوين، الحالة التشغيلية) مجموعة Kubernetes. فقدان بيانات etcd يعني موت المجموعة، لذلك فإن النسخ الاحتياطي الصارم ضروري.
+مخزن متسق وعالي التوافر من نوع المفتاح والقيمة للبيانات الدائمة الخاصة بواجهة Kubernetes البرمجية. لا تُشفّر بيانات Secret في etcd افتراضياً؛ فعّل التشفير أثناء التخزين، وطبّق RBAC بأقل صلاحيات، واحمِ نسخ etcd الاحتياطية.
 
 #### 3. kube-scheduler
-يكتشف الـ Pods المنشأة حديثًا (والتي لم يتم تحديد العقدة التي ستوضع فيها بعد)، ويحسب حالة الموارد (وحدة المعالجة المركزية، الذاكرة، القرص، وما إلى ذلك) لكل Worker Node، والقيود التي يحددها المستخدم (مثل وضع هذا الـ Pod على عقدة مجهزة بوحدة معالجة رسومات GPU، أو وضعه على عقدة مختلفة عن Pod معين)، ويخصص العقدة المثلى.
+يراقب kube-scheduler وحدات Pod التي لم تُعيّن لها عقدة بعد. ويستبعد العقد غير المناسبة وفق طلبات الموارد وقيود التوزيع، ثم يقيّم المرشحين المؤهلين ويختار أحدهم. ولا يضمن اختيار عقدة «مثلى» بالمعنى الرياضي.
 
 #### 4. kube-controller-manager
-هي مجموعة من وحدات التحكم المختلفة التي تراقب حالة المجموعة وتسد الفجوة (تدير حلقة التسوية) بين الحالة المرغوبة (Desired State) والحالة الحالية (Current State). على سبيل المثال، تتضمن وحدة تحكم العقدة Node Controller (لاكتشاف تعطل العقدة)، ووحدة تحكم ReplicaSet Controller (للحفاظ على تشغيل العدد المحدد من الـ Pods)، ووحدة تحكم Endpoint Controller (لربط الـ Service مع الـ Pods).
+يشغّل kube-controller-manager عدة وحدات تحكم، منها Node Controller وReplicaSet Controller وEndpointSlice Controller الذي يحدّث بيانات نقاط نهاية Service وPod. تستخدم وحدات التحكم API Server لتقريب الحالة المرصودة من الحالة المطلوبة.
 
 ### Worker Node: بيئة تنفيذ أعباء العمل
 
 عقد العامل (Worker Nodes) هي الخوادم التي تعمل عليها حاويات التطبيق (Pods) فعليًا.
 
 #### 1. kubelet
-هو "الوكيل" الذي يعمل على كل عقدة. يتلقى التعليمات من خادم API ويأمر وقت تشغيل الحاوية (Container Runtime) ببدء تشغيل الحاويات أو إيقافها. كما يقوم بإجراء فحوصات صحة الحاويات (Liveness Probe و Readiness Probe)، ويبلغ خادم API بشكل دوري بحالة عقدته وحالة الـ Pods قيد التشغيل.
+وكيل يعمل على كل عقدة ويوفّق بين مواصفات Pod والحاويات التي تعمل فعلياً عليها. يستخدم CRI للتواصل مع بيئة التشغيل ويرسل حالة العقدة وPod إلى API Server. كما ينفذ الفحوصات: قد يؤدي فشل فحص liveness إلى إعادة تشغيل الحاوية، أما فشل readiness فيزيلها من وجهات حركة Service.
 
 #### 2. kube-proxy
-هو وكيل شبكة يعمل على كل عقدة، ويدرك المفهوم المجرد لـ "Service" في Kubernetes على مستوى الشبكة. يتعامل مع iptables أو IPVS لتوجيه وموازنة تحميل حركة المرور من داخل وخارج المجموعة إلى الـ Pod المناسب.
+يدير kube-proxy قواعد على كل عقدة لتوجيه حركة المرور إلى عناوين Service الافتراضية نحو نقاط النهاية المناسبة، ويمكنه استخدام iptables أو nftables. ليس مطلوباً في كل عنقود؛ إذ يمكن لتطبيق شبكي مكافئ أن يحل محله. أُهمل وضع IPVS في Kubernetes 1.35.
 
 #### 3. Container Runtime
-هو البرنامج الذي يشغل عمليات الحاوية فعليًا. في الأيام الأولى، تم استخدام Docker (dockershim)، ولكن الآن أصبحت أوقات التشغيل المتوافقة مع CRI (Container Runtime Interface) مثل containerd و CRI-O هي المستخدمة قياسيًا.
+يتواصل kubelet عبر Container Runtime Interface (CRI) مع بيئة تشغيل مثل containerd أو CRI-O لتشغيل حاويات Pod. أزيل dockershim المضمّن في Kubernetes في الإصدار 1.24. وعند استخدام Docker Engine كبيئة تشغيل، يُعدّ المحوّل المتوافق مع CRI والمسمى cri-dockerd أحد الخيارات.
 
 ---
 
@@ -114,20 +119,29 @@ graph TD
 
 يمكن أن يحتوي Pod واحد على حاوية واحدة أو أكثر. تشترك مجموعة الحاويات الموجودة داخل نفس الـ Pod فيما يلي:
 - **مساحة اسم الشبكة (Network Namespace)**: نفس عنوان IP ومساحة المنافذ (يمكنها التواصل مع بعضها البعض عبر localhost).
-- **وحدات تخزين البيانات (Storage Volumes)**: يتم تحميل نفس وحدة تخزين القرص، مما يسمح بمشاركة الملفات.
+- **وحدات التخزين (Storage Volumes)**: يمكن لحاويات Pod مشاركة البيانات إذا عُرّفت وحدة تخزين في مواصفات Pod ورُكّبت في كل حاوية تحتاج إليها. لا تُركّب وحدات التخزين تلقائياً في جميع الحاويات.
 
 ### نمط العربة الجانبية (Sidecar Pattern)
 
 أكبر فائدة جلبها مفهوم الـ Pod هي تحقيق أنماط تصميم الحاويات مثل **نمط العربة الجانبية (Sidecar Pattern)**.
 بدون إجراء تغييرات على حاوية التطبيق الرئيسية، يمكنك إرفاق "حاوية جانبية" داخل نفس الـ Pod لأداء أدوار مساعدة (مثل إعادة توجيه السجلات، وتشفير حركة المرور أو الوكيل، ومزامنة البيانات).
 
-على سبيل المثال، في شبكة الخدمات (Service Mesh مثل Istio)، يتم حقن وكيل Envoy كعربة جانبية في جميع الـ Pods، مما يتيح التحكم المتقدم في حركة المرور وتشفير TLS المتبادل دون أن يكون التطبيق الرئيسي على علم بذلك.
+في نمط sidecar ضمن Service Mesh، يمكن إضافة وكيل مثل Envoy إلى Pod لإدارة حركة المرور أو توفير TLS متبادل دون تغيير رمز التطبيق. لا تتطلب كل شبكات Service Mesh استخدام sidecar؛ فهناك تصميمات لا تستخدمه.
 
 ---
 
+## الوثائق الرسمية
+
+- [بنية Kubernetes](https://kubernetes.io/docs/concepts/architecture/)
+- [وحدات التحكم](https://kubernetes.io/docs/concepts/architecture/controller/)
+- [Pods](https://kubernetes.io/docs/concepts/workloads/pods/)
+- [بيئات تشغيل الحاويات](https://kubernetes.io/docs/setup/production-environment/container-runtimes/)
+- [أفضل ممارسات Secret](https://kubernetes.io/docs/concepts/security/secrets-good-practices/)
+- [Services والوكلاء](https://kubernetes.io/docs/reference/networking/virtual-ips/)
+- [Borg وKubernetes](https://kubernetes.io/blog/2015/04/borg-predecessor-to-kubernetes/)
+
 ## الخلاصة: تجريد البنية التحتية والنظام البيئي
 
-لقد تجاوز Kubernetes كونه مجرد أداة لإدارة الحاويات وتطور إلى "نظام تشغيل لعصر الكلاود نيتف (Cloud-Native)" الذي يجرد البنية التحتية السحابية بأكملها. يمكن للمطورين معالجة البنية التحتية من خلال واجهة برمجة تطبيقات Kubernetes مشتركة، سواء كانت البنية التحتية الأساسية هي AWS، أو GCP، أو داخل الشركة (On-premises).
 
-تشكل نظام بيئي ضخم حول Kubernetes، بما في ذلك إدارة الحزم عبر Helm، و GitOps باستخدام ArgoCD أو Flux، والمراقبة بواسطة Prometheus.
-منحنى التعلم الخاص به ليس سهلاً على الإطلاق، ولكن إذا فهمت بنيته القوية المشتقة من Borg وفلسفة التصميم التعريفية، فسيصبح سلاحًا قويًا للتشغيل المستقر للأنظمة واسعة النطاق والمعقدة.
+Kubernetes منصة لإدارة أعباء العمل المعبأة في حاويات بطريقة تعريفية. قد تساعد واجهته المشتركة على نقل أعباء العمل بين البيئات، لكنها لا تزيل اختلافات التخزين والشبكات والهوية والتشغيل. وتعتمد قابلية النقل أيضاً على ميزات المزوّد وتصميم النظام.
+تشكل أدوات مثل Helm وArgo CD أو Flux وPrometheus نظاماً بيئياً واسعاً. ويتطلب Kubernetes وقتاً للتعلم وكلفة تشغيلية، لذا ينبغي تقييم ملاءمته لحجم العمل واحتياجاته.

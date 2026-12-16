@@ -1,5 +1,5 @@
 ---
-title: 'Deepfake and Information Literacy: How to Technically Detect Fake News'
+title: 'Deepfakes and Information Literacy: Detection Methods and Their Limits'
 slug: 'deepfake-info-literacy'
 date: "2026-09-12T12:00:00+09:00"
 image: 'img/eyecatch.jpg'
@@ -7,16 +7,16 @@ math: true
 mermaid: true
 categories: ["security", "ai", "society"]
 tags: ["Deepfake", "GAN", "C2PA", "Information Literacy"]
-description: 'Deepfakes are becoming more sophisticated with the evolution of AI technology. We explain in overwhelming depth from a technical perspective the mechanism of their generation, technical detection methods using frequency analysis and biological signals (rPPG), and content provenance proof including C2PA.'
+description: 'An introduction to synthetic media, research into frequency and rPPG detection, the limits of forensic tools, and the role of C2PA provenance information.'
 ---
 
 # Introduction: The Era Where the Boundary Between Reality and Fiction Melts
 
-In the 2020s, the evolution of Generative AI has been progressing at an unprecedented speed. It is now possible to generate content—text, audio, images, and even videos—that is indistinguishable from what humans create, in just a few seconds. While this technological leap brings tremendous benefits to creative fields, it has also created a serious social threat: the flood of sophisticated forged content known as "Deepfakes."
+Generative AI is now widely used to create and edit text, audio, images, and video. These technologies support creative work, but misuse also creates risks, such as synthetic media that impersonates a person or is mistaken for a real event. This article discusses the technology behind "deepfakes," including synthetic and manipulated media, along with detection methods and their limitations.
 
-Deepfakes threaten society in various forms, such as fake speeches by politicians, scams impersonating corporate CEOs (an evolution of BEC scams), and pornography that defames celebrities. Especially during election periods, the spread of fake news via deepfakes has escalated to a point where it shakes the very foundation of democracy.
+Examples of misuse include impersonated speeches, scams that pose as company executives, and non-consensual sexual imagery. Effects such as the spread of false information vary by case and context; avoid assuming that synthetic media alone caused a particular political or social outcome.
 
-In such an era, what is required of us is an update to our "information literacy." The common sense of "believing what you see with your own eyes" is no longer valid. In this article, starting from the technical background of how deepfakes are generated, we will explain at a very deep level—incorporating mathematical formulas and code—the cutting-edge digital forensic techniques to "technically" detect them, and the frameworks (such as C2PA) for society as a whole to counter fake information.
+A realistic-looking image or video alone cannot establish where it came from or whether its claims are true. This article outlines how synthetic media is made, forensic techniques under research and their limitations, and the role of provenance information such as C2PA, with examples of equations and code. A detector's output cannot by itself establish whether media is genuine.
 
 ---
 
@@ -37,7 +37,7 @@ $$
 \min_G \max_D V(D, G) = \mathbb{E}_{x \sim p_{data}(x)}[\log D(x)] + \mathbb{E}_{z \sim p_{z}(z)}[\log(1 - D(G(z)))]
 $$
 
-Here, $x$ is real data, and $z$ is a latent variable (noise). The discriminator $D$ tries to maximize this formula (accurately distinguishing between real and fake), and the generator $G$ tries to minimize it (fooling the discriminator). When this training reaches an equilibrium state (Nash equilibrium), the generator becomes able to generate data indistinguishable from the real thing.
+Here, $x$ is real data and $z$ is a latent variable (noise). The discriminator $D$ maximizes the objective, while the generator $G$ minimizes it in an attempt to fool the discriminator. This equation describes the training objective; it does not guarantee convergence to a Nash equilibrium or that generated outputs will always be indistinguishable from real data.
 
 ```mermaid
 flowchart LR
@@ -52,9 +52,9 @@ flowchart LR
 
 ## 1.2 Diffusion Models
 
-In recent years, "Diffusion Models" have emerged as the foundational technology for Midjourney and Stable Diffusion, boasting image quality and stability that surpass GANs. A diffusion model consists of a "forward diffusion process," which gradually adds noise to data, and a "reverse diffusion process," which restores the original data from noise.
+In recent years, diffusion models have been widely used for image generation and are used in systems such as Midjourney and Stable Diffusion. Performance varies by model and task. These models include a forward process that gradually adds noise to data and a reverse process that generates data from noise.
 
-In the **Forward Process**, Gaussian noise is added step by step over time $t$ to a clean image $x_0$. This process is expressed as a Markov chain with the following formula:
+In the **Forward Process**, [Gaussian noise](https://kenji.blog/en/p/gauss/) is added step by step over time $t$ to a clean image $x_0$. This process is expressed as a [Markov chain](https://kenji.blog/en/p/markov-chain/) with the following formula:
 
 $$
 q(x_t | x_{t-1}) = \mathcal{N}(x_t; \sqrt{1 - \beta_t} x_{t-1}, \beta_t \mathbf{I})
@@ -66,21 +66,23 @@ In the **Reverse Process**, a neural network (usually a U-Net architecture) lear
 
 ---
 
-# 2. Digital Forensics: Techniques to Search for Traces of Generated Artifacts
+# 2. Digital Forensics: Clues in Synthetic and Manipulated Media
 
-No matter how advanced generative models become, "mathematical and statistical traces (artifacts)" invisible to humans always remain in AI-generated data. Detection technologies (deepfake detectors) capture these subtle traces through various approaches.
+Research into detecting synthetic and manipulated media examines clues such as pixel statistics, frequency components, temporal consistency, and audio-video synchronization. There is no single artifact that must appear in every generated item. Detection performance depends on the generator, training data, compression, editing, and other conditions; performance may fall on unfamiliar methods or real-world media. NIST identifies generalization to unfamiliar generators and resilience to post-processing as challenges.
 
 ## 2.1 Frequency Domain Analysis and DCT (Discrete Cosine Transform)
 
-Human eyes are sensitive to spatial changes (spatial domain) in an image's color and brightness, but insensitive to frequency changes (frequency domain). Images generated by GANs or diffusion models, even if they look perfect at first glance, produce peculiar frequency patterns (such as checkerboard artifacts) during the upsampling process (enlargement from low to high resolution).
+Frequency analysis is one family of methods studied for detecting generated or manipulated images. Some generation methods or processing steps can produce frequency patterns, but these vary with the model and subsequent processing and are not shared by every GAN or diffusion model. Natural images also contain high-frequency components.
 
 To detect this, the **Discrete Cosine Transform (DCT)** is often used. DCT represents an image as a sum of cosine waves of different frequencies. The formula for the 2D DCT is as follows:
+
+(Normalization factors are omitted here.)
 
 $$
 X_{k_1, k_2} = \sum_{n_1=0}^{N_1-1} \sum_{n_2=0}^{N_2-1} x_{n_1, n_2} \cos\left[\frac{\pi}{N_1}\left(n_1 + \frac{1}{2}\right)k_1\right] \cos\left[\frac{\pi}{N_2}\left(n_2 + \frac{1}{2}\right)k_2\right]
 $$
 
-Generated images tend to have an abnormal energy distribution in the **high-frequency components (fine noise and abrupt edge changes)** compared to natural images. The following Python code is a simple example of extracting the energy of high-frequency components from an image using DCT.
+In some datasets, frequency statistics differ between generated and natural images, but the pattern depends on the data and can change with compression or resizing. The Python code below calculates the sum of the absolute high-frequency coefficients (an L1 feature). It is not a detector, and values from images with different sizes or preprocessing cannot be compared directly.
 
 ```python
 import cv2
@@ -101,28 +103,28 @@ def extract_high_frequency_features(image_path):
     rows, cols = dct_result.shape
     mask = np.ones((rows, cols))
     
-    # Mask the low-frequency region (10% of the whole)
+    # Mask the top-left 10% of rows and columns (about 1% of the area)
     mask[:int(rows*0.1), :int(cols*0.1)] = 0
     
     high_freq_features = dct_result * mask
     
-    # Calculate the amount of energy in the high-frequency region
-    energy = np.sum(np.abs(high_freq_features))
+    # Sum the absolute high-frequency coefficients (L1 feature)
+    high_freq_l1 = np.sum(np.abs(high_freq_features))
     
-    return energy
+    return high_freq_l1
 
-# Comparing natural images with generated images often reveals a statistically significant difference in the energy value
+
 ```
 
-This unnaturalness in the frequency domain arises because while AI can learn "local consistency at the pixel level," it struggles to perfectly mimic the "global frequency characteristics of the entire image."
+Frequency features are one candidate clue to assess alongside other evidence. This does not mean every generator fails to reproduce a particular pattern or that one simple score can identify generated images.
 
 ---
 
-# 3. Detection of Biological [Signals](https://kenji.blog/en/p/state-management-history-future/): Confirming the "Beat of Life" via rPPG
+# 3. Biological signals in video: potential and limits of rPPG
 
-In addition to detection technologies for images (still images), a groundbreaking approach to deepfake detection in videos is the **extraction of biological signals**.
+In video, researchers have studied remote photoplethysmography (rPPG), which estimates a pulse signal from color changes in facial regions, as a possible supporting clue for detection.
 
-As long as a human is alive, blood circulates through the body in sync with the heartbeat. Because hemoglobin in the blood absorbs specific wavelengths (especially green light, around 530nm) well, the color of the facial skin changes minutely (at a level invisible to the human eye) in time with the heartbeat. The technology that uses this principle to estimate the heart rate contactlessly from standard RGB camera video is called **rPPG (remote Photoplethysmography)**.
+Changes in blood volume with each heartbeat produce small variations in light reflected from the skin. rPPG is a research area that estimates this signal from camera video without contact. Lighting, head motion, camera characteristics, compression, and skin tone can affect the estimate, so a single color channel does not always provide a stable pulse signal.
 
 The basic rPPG model based on light absorption and reflection is expressed by the Beer-Lambert law as follows:
 
@@ -132,7 +134,7 @@ $$
 
 Here, $I(t)$ is the light intensity observed by the camera, $I_0(t)$ is the light source intensity, $\mu_{dc}$ is the static light absorption coefficient by tissue, $\mu_{ac}(t)$ is the dynamic light absorption coefficient due to blood flow fluctuation (heartbeat), and $d$ is the path length of the light.
 
-Deepfake videos (such as FaceSwap, which swaps faces, or Lip-sync, which matches lip movements to audio) pursue visual realism on a frame-by-frame basis, but **they cannot reproduce the minute blood flow changes (heartbeat signals) along the time axis.** Therefore, when attempting to extract an rPPG signal from a deepfake video, one obtains a noisy, unnatural signal that differs from the regular rhythm of a natural human heart rate (typically in the range of 60-100 bpm).
+A facial pulse signal is not guaranteed to remain consistent as a biological signal in a face video; results vary with the manipulation method and video conditions. A weak rPPG signal alone cannot establish that a video is fake. Published research has also demonstrated attacks on pulse estimation using periodic digital changes to video or periodic illumination, so evaluations need to consider lighting, motion, compression, and other conditions.
 
 ```mermaid
 flowchart LR
@@ -141,10 +143,10 @@ flowchart LR
     R --> S["Spatial Pooling"]
     S --> B["Bandpass Filter"]
     B --> H["Heartbeat Signal Extraction (Heartbeat Signal)"]
-    H --> A["Truth/False Classification & Anomaly Detection (Fake/Real Classification)"]
+    H --> A["Supporting assessment with other evidence"]
 ```
 
-Below is a conceptual implementation example of a pipeline for extracting rPPG signals from video using Python.
+The example below creates a simple color time series from video. It omits face-ROI tracking, illumination correction, and retrieval of the camera's actual frame rate; it is not suitable for medical use or for classifying media as real or fake.
 
 ```python
 import cv2
@@ -166,8 +168,8 @@ def extract_rppg_signal(video_path):
         h, w = frame.shape[:2]
         roi = frame[int(h*0.3):int(h*0.6), int(w*0.4):int(w*0.6)]
         
-        # 2. Extract Green channel from RGB space
-        # Because hemoglobin in the blood absorbs green light the most
+# OpenCV video frames are normally BGR-ordered; index 1 selects the green channel
+# Some rPPG methods use the green channel; signal quality depends on recording conditions
         g_channel = roi[:, :, 1]
         
         # 3. Spatial pooling (calculating the mean value)
@@ -190,39 +192,41 @@ def extract_rppg_signal(video_path):
     
     return filtered_signal
 
-# By analyzing the frequency spectrum of the extracted filtered_signal,
-# if no clear peak (heartbeat) exists, it is determined that the probability of it being a deepfake is high.
+# Do not use this time series alone to assess health or decide whether a video is fake.
+# Research evaluations use multiple signals and conditions, including unseen data and false-positive rates.
 ```
 
 ---
 
 # 4. The Never-ending "Cat-and-Mouse Game": Adversarial Training and Evasion Techniques
 
-As introduced so far, advanced forensic techniques such as frequency analysis and biological signals (rPPG) do exist. However, in the world of AI, there is no "absolute barrier." As soon as a detection technology is published in a paper, attackers (deepfake creators) immediately improve their generative models to evade that detector.
+Frequency analysis and rPPG are research techniques, not universal detectors. Performance can change with generation methods, and ordinary processing such as compression or editing can weaken clues. Attackers may also try processing designed to evade detectors, so evaluations should include unfamiliar generators and real-world conditions.
 
-For example, suppose a detector identifies deepfakes by detecting "anomalies in the frequency domain." Attackers will **incorporate this detector itself as the "Discriminator" of a new GAN** and retrain the Generator. Then, the Generator evolves to output "images that are indistinguishable from natural images even in the frequency domain."
+Researchers have studied attacks that weaken features used by detectors or add other signals. However, incorporating a particular detector as a GAN discriminator is not a general recipe for bypassing detection. Whether an attack works depends on the model, data, and detector being targeted.
 
-Furthermore, there are already reports of research (Anti-Forensics) attempting to fool rPPG-based detection systems by intentionally adding artificial "minute color fluctuations (fake heartbeat signals)" to videos in post-processing.
+For example, Speth et al. reported experiments that fooled rPPG estimation using periodic digital perturbations to face videos or periodic LED illumination. These results show attacks under specific conditions; they do not show that every rPPG method can be defeated in the same way.
 
-Detection and generation are truly engaged in a never-ending cat-and-mouse game of "shield and spear." For this reason, it is pointed out that the approach of judging authenticity by retrospectively analyzing only the output data (images and videos) (passive detection) will eventually reach its limit.
+Detection results depend on the media and evaluation conditions. Passive detection can provide useful clues, but a single score should not be treated as conclusive evidence; combine it with provenance checks and other independent evidence.
 
 ---
 
-# 5. Fundamental Countermeasures: Provenance Proof and the C2PA Framework
+# 5. Provenance Information and the C2PA Framework
 
-As retrospective detection approaches its limits, an active defense approach that cryptographically guarantees the "Provenance" of data is rapidly being promoted worldwide. Constructing the global standard framework for this is the **C2PA (Coalition for Content Provenance and Authenticity)**.
+The C2PA (Coalition for Content Provenance and Authenticity) publishes an open specification for recording and verifying media provenance. It is distinct from passive detection: C2PA handles signed information about an asset's origin and edits. Provenance information alone cannot establish whether the content itself is true.
 
-C2PA is a consortium established with the participation of major companies such as Adobe, Microsoft, Intel, BBC, and Sony. It defines technical specifications to embed the provenance of digital content (who shot it, when, with which camera, and what edits were made) directly into the content itself in a tamper-evident manner.
+Under the C2PA specification, assertions about an asset's origin or changes can be assembled into a manifest and bound to the asset with hashes and a digital signature. The information included depends on the implementation and the assertions provided; a creator's real identity or a complete history is not always present. A signature helps verify the integrity of the record and its binding to the asset, but does not guarantee that the statements in the record are true.
 
 ## 5.1 How C2PA Works
 
-The core technologies of C2PA are digital signatures using [Public Key](https://kenji.blog/en/p/modern-cryptography-public-key-hash-signature/) Infrastructure (PKI) and content hash binding.
+For background, see this introduction to [public-key cryptography and digital signatures](https://kenji.blog/en/p/modern-cryptography-public-key-hash-signature/).
 
-1. **Manifest Generation (Manifest)**: The moment a photo is taken with a camera, or when it is edited with software, a metadata called a "Manifest" is generated, which includes the operation history, device information, and creator information.
-2. **[Crypto](https://kenji.blog/en/p/cryptocurrency-and-bitcoin/)graphic Signature ([Digital Signature](https://kenji.blog/en/p/modern-cryptography-public-key-hash-signature/))**: A digital signature is applied to the Manifest and the hash value of the image itself (a summary of the pixel data) using a hardware or software private key.
-3. **Embedding in the Asset**: The signed Manifest (C2PA credential) is embedded in the header information of file formats like JPEG or MP4.
+C2PA uses digital signatures and content hashes to bind provenance information to an asset.
 
-If an attacker attempts to tamper with a part of the image or attach fake metadata to an AI-generated image, the hash value of the image itself will change, causing the digital signature verification to fail and instantly revealing the tampering.
+1. **Manifest creation**: A compatible camera or software records provided assertions about origin or edits in a C2PA manifest. The recorded fields vary by tool and workflow.
+2. **Cryptographic signature**: Hashes and a [digital signature](https://kenji.blog/en/p/modern-cryptography-public-key-hash-signature/) let a verifier check the binding between the manifest and the asset.
+3. **Storage and reference**: A manifest is usually embedded in an asset, but may be stored or referenced elsewhere depending on the format or service. Metadata can also be removed.
+
+A verification tool can check an available manifest and its cryptographic binding to the asset, and report whether the signature or record has changed since it was created. C2PA data is optional; it may be removed or may not be updated when an asset is edited with a tool that does not support it. A valid signature does not prove that the statements in the manifest are true.
 
 ```mermaid
 flowchart TD
@@ -234,11 +238,11 @@ flowchart TD
     V --> U["Display on User Screen (Content Credentials UI)"]
 ```
 
-## 5.2 Visualization with the "Content Credentials" Icon
+## 5.2 Checking Content Credentials
 
-In systems compliant with the C2PA standard, when users view images on social media or news sites, an icon reading "CR (Content Credentials)" is displayed in the corner of the image. By clicking this, anyone can transparently check the history of the image, such as whether it was "generated by AI," "shot with an actual camera," or "color-corrected in Photoshop."
+C2PA-enabled apps and validators may show signature status and recorded provenance. The display varies by service; there is no universal badge on every social-media post or image. The absence of Content Credentials is not evidence that an image is fake. Provenance is optional, and if metadata is removed, durable-credential mechanisms may sometimes help rediscover the associated record.
 
-Currently, major AI vendors like OpenAI (DALL-E 3) and Google have started attaching C2PA metadata to generated images, and camera manufacturers like Leica and Sony are proceeding to implement C2PA signature functions at the hardware level. The paradigm of society is shifting from "detecting fakes" to "proving authenticity (Zero-Trust approach)."
+C2PA does not automatically certify something as "real." It provides information for assessing a signature, the record's signer, and the provenance that was recorded. The provenance alone cannot establish what an image depicts, whether a caption is accurate, or whether the recording context is truthful.
 
 ---
 
@@ -251,17 +255,22 @@ Technical countermeasures (such as deepfake detectors or provenance proofs like 
 1. **Avoid Reflexive Spreading (Stop and Think)**
    Especially when exposed to shocking footage or content that incites anger (information appealing to emotions), stop for a moment and halt your hands from reposting or sharing. The primary goal of deepfake creators is to hack human emotions and make the information spread.
 2. **Verify the Source of the Information (Verify the Source)**
-   Is the information transmitted by a reliable news organization? Is it accompanied by a provenance proof (Content Credentials) like C2PA? It is crucial to develop the habit of cross-checking information sources.
+   Was the information published by a reliable news organization? If provenance information is available, check who recorded what and whether its signature verifies, then cross-check with independent, reliable sources. Do not judge authenticity solely from the absence of provenance data.
 3. **Healthy Skepticism that "Everything Might be Fake" (Healthy Skepticism)**
-   There is no need to become pessimistic, but the old common sense of "video = fact" must be discarded. We must consume information with the premise that audio, video, and text can all be easily forged in this era.
+   Audio, video, and text can be edited or synthesized, but do not assume that everything can be forged easily; assess the evidence and source for each claim.
 
 # Conclusion
 
-The evolution of AI technology has opened Pandora's box. It is no longer possible to erase the technology itself that creates deepfakes.
+As generative AI becomes more widely used, society must also address the risks of synthetic and manipulated media.
 
-However, as explained in this article, engineers are confronting the threat of fake news with a variety of approaches, such as frequency analysis, biological signal detection, and provenance proof (C2PA) using cryptography. By combining these technical shields (defenses) with the social shield of "information literacy" that each of us possesses, we should be able to navigate the wave of fiction brought by AI and protect the value of truth.
+Frequency analysis and rPPG research examine clues under particular conditions, while C2PA provides information for verifying media provenance. None of these approaches guarantees truth by itself. It is important to combine source information, records, independent reporting, and primary evidence, while distinguishing confirmed facts from uncertainty.
 
 Precisely because we are in an era where the boundary between reality and fiction is melting, the human "will" to try and discern the truth has become more important than ever.
+---
 
+## References
 
-
+- National Institute of Standards and Technology (NIST), [Understanding the Gaps: A Study on Deepfake Detection Challenges](https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=959128).
+- C2PA, [C2PA and Content Credentials Explainer](https://spec.c2pa.org/specifications/specifications/2.4/explainer/).
+- C2PA, [Frequently Asked Questions](https://c2pa.org/faqs/).
+- Speth et al. (2022), [Digital and Physical-World Attacks on Remote Pulse Detection](https://openaccess.thecvf.com/content/WACV2022/papers/Speth_Digital_and_Physical-World_Attacks_on_Remote_Pulse_Detection_WACV_2022_paper.pdf).

@@ -1,0 +1,823 @@
+{
+  "version": 1,
+  "article": "post/demarcation-problem-science-pseudoscience-popper-falsifiability-lakatos",
+  "source": "post/demarcation-problem-science-pseudoscience-popper-falsifiability-lakatos/index.ja.md",
+  "sourceHash": "4f6b96911b5f4b605c694b21986a41d0da8f2aeb6118f538eb47f209d96bb683",
+  "status": "full_scope_ai_review_integrated_unpublished",
+  "updatedAt": "2026-12-16",
+  "reviewer": "Codex (AI)",
+  "translationsAvailable": [
+    "post/demarcation-problem-science-pseudoscience-popper-falsifiability-lakatos/index.ar.md",
+    "post/demarcation-problem-science-pseudoscience-popper-falsifiability-lakatos/index.de.md",
+    "post/demarcation-problem-science-pseudoscience-popper-falsifiability-lakatos/index.en.md",
+    "post/demarcation-problem-science-pseudoscience-popper-falsifiability-lakatos/index.es.md",
+    "post/demarcation-problem-science-pseudoscience-popper-falsifiability-lakatos/index.fr.md",
+    "post/demarcation-problem-science-pseudoscience-popper-falsifiability-lakatos/index.hi.md",
+    "post/demarcation-problem-science-pseudoscience-popper-falsifiability-lakatos/index.id.md",
+    "post/demarcation-problem-science-pseudoscience-popper-falsifiability-lakatos/index.ko.md",
+    "post/demarcation-problem-science-pseudoscience-popper-falsifiability-lakatos/index.pt.md",
+    "post/demarcation-problem-science-pseudoscience-popper-falsifiability-lakatos/index.ru.md",
+    "post/demarcation-problem-science-pseudoscience-popper-falsifiability-lakatos/index.zh-cn.md",
+    "post/demarcation-problem-science-pseudoscience-popper-falsifiability-lakatos/index.zh-tw.md"
+  ],
+  "translationsReviewed": [
+    "post/demarcation-problem-science-pseudoscience-popper-falsifiability-lakatos/index.ar.md",
+    "post/demarcation-problem-science-pseudoscience-popper-falsifiability-lakatos/index.de.md",
+    "post/demarcation-problem-science-pseudoscience-popper-falsifiability-lakatos/index.en.md",
+    "post/demarcation-problem-science-pseudoscience-popper-falsifiability-lakatos/index.es.md",
+    "post/demarcation-problem-science-pseudoscience-popper-falsifiability-lakatos/index.fr.md",
+    "post/demarcation-problem-science-pseudoscience-popper-falsifiability-lakatos/index.hi.md",
+    "post/demarcation-problem-science-pseudoscience-popper-falsifiability-lakatos/index.id.md",
+    "post/demarcation-problem-science-pseudoscience-popper-falsifiability-lakatos/index.ko.md",
+    "post/demarcation-problem-science-pseudoscience-popper-falsifiability-lakatos/index.pt.md",
+    "post/demarcation-problem-science-pseudoscience-popper-falsifiability-lakatos/index.ru.md",
+    "post/demarcation-problem-science-pseudoscience-popper-falsifiability-lakatos/index.zh-cn.md",
+    "post/demarcation-problem-science-pseudoscience-popper-falsifiability-lakatos/index.zh-tw.md"
+  ],
+  "partialWork": {
+    "sourceAndEnglishCorrections": [
+      "Clarified early Vienna Circle verificationism and distinguished meaning criteria from demarcation of science versus pseudoscience.",
+      "Scoped the zero-confirmation issue to specific Carnapian confirmation functions; removed the claim that it is a general result of measure-theoretic probability.",
+      "Attributed the no-induction thesis to Popper and noted that it is disputed and does not settle theory choice.",
+      "Added the known formal defect in Popper’s early verisimilitude definitions for comparing false theories.",
+      "Corrected the 1919 eclipse account: three data sets, two accepted in the official result and one excluded; qualified the event as historically debated rather than mechanically decisive.",
+      "Corrected the statement that Registered Reports make HARKing and p-hacking impossible or guarantee publication regardless of conduct.",
+      "Clarified that falsifiability does not classify all pseudoscientific claims as unfalsifiable; some are testable and have been falsified.",
+      "Reframed Lakatosian progressive/degenerating programmes as historical comparison rather than a universal label for every member of a school.",
+      "Reconciled conclusion on there being no single universal algorithm while allowing multi-factor assessment of concrete cases.",
+      "Corrected the Kitzmiller holding and distinguished a legal judgment on a school policy from a universal philosophy-of-science criterion.",
+      "Added references to SEP entries on pseudoscience, Popper, and Carnap; GovInfo’s final opinion; and the Royal Society historical study of the 1919 eclipse.",
+      "Aligned Japanese Bayesian notation with the English background-knowledge variable, qualified the relationship between risky tests and Bayes factors, and added the missing Ellis–Silk Nature citation to Japanese references.",
+      "Reviewed Bayesian formula semantics; added background knowledge B to Japanese notation and qualified that the relation between Popperian/Lakatosian methodology and Bayesian likelihood ratios is not an equivalence. Added the missing Japanese Ellis–Silk reference cited in the physics debate section.",
+      "Scoped the 2015 Open Science Collaboration replication results to the 100 sampled studies in three psychology journals and separated 36% statistical significance, 39% subjective replication judgments, and the roughly half-sized mean effect; added the primary DOI citation.",
+      "Scoped the Begley–Ellis 6/53 result to the attempted landmark preclinical oncology studies and cautioned against treating the reported sample as an overall cancer-research replication rate; added its Nature DOI citation.",
+      "Separated string theory landscape discussion from model-dependent multiverse proposals, qualified the disputed 10^500 estimate and causal-horizon claims, attributed predictive-power criticisms to critics, and clarified that LHC null searches constrain models rather than directly falsifying string theory as a whole.",
+      "Replaced field-wide accusations with bounded statements about analytical flexibility, selective reporting, and replication limits; explicitly separated failed replications from proof of error or misconduct.",
+      "Aligned the historical setup with the Japanese source: three theories Popper said claimed scientific standing, contrasted with Einstein’s developing relativity.",
+      "Revised the Modus Tollens example in both languages to distinguish a universal hypothesis from auxiliary assumptions and initial conditions; the valid deduction rejects their conjunction rather than identifying the core law as false.",
+      "Attributed the NAA, UEC, and MIA claims to Dawid and stated limitations on what each argument establishes.",
+      "Corrected the Neptune discovery narrative: distinguished the useful sky-position prediction from inaccurate orbital elements, identified Galle and d'Arrest as observers, and described the observation as strong support rather than proof.",
+      "Corrected the historical Mercury residual: Le Verrier's 1859 calculation was about 38 arcseconds per century; later reassessment put the commonly cited value near 43. Clarified Einstein's 1915 explanation and added historical and astronomy references.",
+      "Attributed Popper's Vienna and Adler anecdotes to his later recollection and retitled the subsection accordingly.",
+      "Removed the simplistic claim that Uranus's residual logically required immediate rejection of Newtonian gravitation; clarified that the test involved a conjunction of assumptions.",
+      "Revised the Vulcan narrative to distinguish Le Verrier's 1859 proposal from later reports and the later name, and attributed the 1894 inverse-square exponent change to Asaph Hall.",
+      "Added APS, Pogossian, and Valluri historical/astronomical references for the Neptune and Mercury examples; qualified the different evidential outcomes of Neptune and Vulcan.",
+      "Rewrote the Galileo/Feyerabend passage in Japanese and English: distinguished the tower argument from a direct observation, removed the erroneous naked-eye Venus/Mars claim, qualified early telescope limits, and described Venus phases as a challenge to the Ptolemaic arrangement rather than proof of Earth's motion; added SEP and Museo Galileo sources.",
+      "Revised the Laudan summary in Japanese and English against the 1983 primary text: scoped his objection to necessary-and-sufficient demarcation criteria and the conflation of scientific status with evidential warrant; removed the overclaim that epistemic diversity proves all criteria impossible and clarified that his conclusion remains disputed.",
+      "Reframed the Feyerabend/Galileo example in both editions: the tower objection is an argument about motion rather than a direct refuting observation, early telescope limitations are scoped, and Venus's observed phases are described as a challenge to the Ptolemaic arrangement rather than proof that Earth moves; added SEP and Museo Galileo references.",
+      "Reworked the pluralist/family-resemblance section in Japanese and English to present it as one debated proposal rather than a settled solution; removed the unsupported continuum-fallacy charge against Laudan, limited the homeopathy example to high dilutions such as 30C, and added government and institutional sources.",
+      "Revised the p-hacking, HARKing, and publication-bias explanations in both languages to distinguish flexible but valid exploratory practices from selective reporting, state the conditions that can inflate false positives, and avoid claims that these practices are universal or have paralyzed science; added primary references for HARKing and researcher degrees of freedom.",
+      "Corrected the McLean/Laudan/Ruse account in both editions from the 1982 primary exchange: Laudan criticized the court's falsifiability rationale while agreeing with the outcome, argued that empirical creation-science claims were testable and in some cases contradicted by evidence, and did not attribute pseudoscientific status to a Lakatosian refusal-to-revise claim; added Laudan and Ruse references.",
+      "Qualified and aligned the chapter 7 comparison tables for Popper, Kuhn, Lakatos, and pluralist models; revised the Japanese Ellis–Silk account to match their published argument and added the Caltech primary source for Feynman's quotation.",
+      "Compared Japanese and English section 8.1 and corrected the Japanese bibliography: Michael Ruse’s response to Laudan was cited in prose, but the listed reference was Ruse’s separate earlier article. Replaced it with “Response to the Commentary: Pro Judice,” vol. 7, issue 41, pp. 19–23, DOI 10.1177/016224398200700403.",
+      "Reworked sections 1.1–1.2 in Japanese and English to present Bacon’s method as more structured than simple enumeration; scope Hume’s challenge to justificatory arguments without denying inductive practice; distinguish strict verificationism from later variants and from science/pseudoscience demarcation; and describe the universal-law problem without claiming that Hume alone settles all probabilistic support. Added Stanford Encyclopedia references on Bacon, Hume’s problem of induction, and logical empiricism.",
+      "Aligned section 2.2: removed the Japanese overclaim that Popper thereby “saved” scientific rationality, matched the explanation to the formal asymmetry and practical-methodology caveat in English, and corrected the English conclusion from T to the defined conjunction T*.",
+      "Compared section 2.1 in Japanese and English. Replaced the Japanese framing of logical positivism as having reached a dead end; aligned the “official opposition” attribution with Popper’s recollection that Neurath used the phrase; reframed Freud/Adler examples as Popper’s own illustration rather than a claim about all psychology; and aligned the closing criterion paragraph across both editions so it does not classify whole fields or contemporary research as unfalsifiable.",
+      "Reworked section 3.1 in both editions to distinguish Duhem’s original holism about testing physical theories from Quine’s broader extension to the web of knowledge; clarified that logical possibility of preserving a claim through drastic revision does not make every revision rational or scientifically acceptable; and stated that underdetermination limits what a single experiment determines without making experiments useless or theory comparison impossible. Added Stanford Encyclopedia references on Duhem and scientific underdetermination.",
+      "Rewrote sections 5.2 in Japanese and English to qualify hard-core protection as a methodological decision, clarify that empirical tests concern the hard core together with auxiliary assumptions, describe heuristics as research policies rather than immunity or a fixed recipe, and remove the unsupported Newton T1–T4 historical sequence.",
+      "Revised section 5.3 in Japanese and English to define theoretical and empirical progress without treating it as a mechanical single-test demarcation rule, qualify the Neptune example's orbital predictions, and remove unsupported school-wide labels from the English edition.",
+      "Aligned the opening of section 6.2 with the Japanese edition and Laudan’s 1983 primary argument: criticism concerns attempts to supply necessary-and-sufficient demarcation conditions and treating scientific status as a proxy for epistemic reliability.",
+      "Revised the Japanese cluster-model examples to avoid assigning entire disciplines to fixed score regions, aligned the landscape description with English, and replaced both section 6.3 Mermaid diagrams with a non-causal conceptual map that dates Feyerabend (1975) and Laudan (1983) separately.",
+      "Rewrote section 2.3 in Japanese and English against Popper's primary text: clarified that logical falsifiability is not a probability of failure, described degrees of falsifiability through excluded possibilities rather than raw set size, bounded the interpretation of corroboration, and aligned the verisimilitude discussion. Added Tichý, Miller, and Popper's primary publications to both bibliographies.",
+      "Rewrote the introduction in Japanese and English to remove unsupported attribution of the term to Popper, avoid imputing motives to proponents, distinguish evidence quantity from quality, align the overview, and use Neptune/Vulcan as contrasting outcomes rather than claiming that scientists routinely shield theories.",
+      "Corrected section 8.1 Japanese claim that McLean v. Arkansas (1982) involved Intelligent Design; it concerned the Creation Science statute. Reframed both editions to distinguish case-specific constitutional holdings from universal philosophical definitions and added the primary McLean opinion to both bibliographies.",
+      "Aligned section 8.2 opening with the two cited replication efforts, removed the English-only disparaging ‘charlatans’ framing and unsupported discipline list, and made Japanese and English equally explicit about analysis flexibility and selective reporting.",
+      "Rewrote the conclusion in Japanese and English to state that no single universal demarcation rule is accepted by consensus, while preserving evaluation of concrete claims. Removed the unsupported categorical Japanese claim that no such condition exists and its unqualified claim that science asymptotically approaches truth; aligned both editions around critical assessment and institutional correction.",
+      "Qualified the McLean account: Judge Overton's opinion cites Ruse and other science witnesses; removed the inaccurate claim that the judge adopted Ruse's testimony wholesale.",
+      "Removed the English-only parapsychology straw-man analogy in section 3.2; aligned the conclusion with Japanese by comparing the different evidential outcomes of Neptune and Vulcan and emphasizing independent testing.",
+      "2026-12-10: Removed the duplicated closing paragraph in English section 3.2; rechecked the revised section against Japanese and updated its exact-version AI review record.",
+      "Corrected English section 3.1: initial-condition failure is now labeled ¬C_init rather than the duplicated ¬A_i, matching the displayed disjunction and Japanese source; refreshed the English AI review hash."
+    ],
+    "englishHashAfterEdits": "5c9afb8dc3d715ab93191bfe7b1c449eba4dbdc9f040fe202714e759e1508b4f",
+    "sourceHashAfterEdits": "4f6b96911b5f4b605c694b21986a41d0da8f2aeb6118f538eb47f209d96bb683",
+    "lastScopeChecked": "2026-12-10: Full article editions current for EN, ES, zh-cn, zh-tw, and KO. Seven of 12 available translations remain unreviewed; citation destination follow-up, site output, publication, and post-publication checks remain pending.",
+    "spanishHashAfterEdits": "654201fa3c52ecc3a146f61405caf38c79bb99583b0920cc965dcafd2f2e8a44",
+    "spanishPartialWork": [
+      "Replaced the misleading 1919 Vienna epiphany account with Popper's later recollection; scoped the eclipse expedition to its accepted data and historical debate, and stated that Popper did not witness the measurements.",
+      "Repaired malformed LaTeX caused by a form-feed in \\forall and newline substitutions in \\neg; corrected the modus-tollens explanation to distinguish a theory from auxiliary assumptions.",
+      "Corrected the Neptune and Mercury history: independent Le Verrier/Adams work, useful sky region but inaccurate orbital elements, Galle and d'Arrest observations, Le Verrier's initial ~38 arcseconds/century estimate, later ~43 residual, and Einstein's GR explanation.",
+      "Qualified the Popper, Kuhn, Lakatos, Laudan, and pluralist-model summary; removed an unsupported Popper corroboration equation, repaired the Bayesian-odds formula, translated both Mermaid diagrams, and added source references.",
+      "Expanded and aligned the Spanish introduction plus chapters 1–2 (sections 1.1–1.2 and 2.1–2.3) with the current Japanese and English editions. Replaced outdated summary framing with the current neutral introduction; translated Bacon/Hume, Vienna Circle/verifiability, Popper's retrospective 1919 account, the eclipse qualification, logical asymmetry, basic statements, corroboration, and verisimilitude discussion. Remaining chapter 3 onward and bibliography are still abridged/incomplete; Spanish is not semantically reviewed as a complete translation and remains unreviewed.",
+      "Translated and checked Spanish section 3.1 against the current Japanese and English editions, including Duhem/Quine scope, assumptions and initial conditions, the conjunction formula and De Morgan disjunction, and methodological limits. Section 3.2's historical material remains an abridged draft awaiting full translation; Spanish translation overall remains incomplete and unreviewed.",
+      "Translated Spanish section 3.2 in full, including the Uranus/Neptune and Mercury/Vulcan cases, the 38/43 arcseconds-per-century distinction, limits of the Vulcan proposal, Einstein's account, and a Spanish Mermaid diagram. Compared claims and notation with current Japanese and English; the Spanish edition remains incomplete in chapters 4–8 and references, so is still unreviewed.",
+      "Expanded Spanish chapter 4 into sections 4.1–4.3 and compared each against the current Japanese and English editions: Popper’s methodological rule for auxiliary changes and renewed tests; Kuhn’s normal science, paradigms, anomalies, crisis, and qualified incommensurability; and Kuhn’s qualified argument about astrology and puzzle-solving. Chapter 5 onward and the full bibliography remain absent/incomplete; Spanish is not a complete reviewed translation.",
+      "Expanded Spanish chapter 5 into sections 5.1–5.3 and compared with the current Japanese and English editions: Lakatos’s historical theory sequences and relation to Popper/Kuhn; hard core, protective belt, negative/positive heuristics; and progressive/degenerating problemshifts, including the qualified Neptune example. Chapter 6 onward and the complete bibliography remain incomplete; Spanish is not a complete reviewed translation.",
+      "Expanded Spanish chapter 6 into sections 6.1–6.3 and compared with the current Japanese and English editions: Feyerabend’s qualified Galileo case and methodological pluralism; Laudan’s critique of necessary-and-sufficient demarcation and status/reliability conflation; family resemblance and pluralist cluster criteria; the homeopathy dilution example with limits; Pigliucci’s illustrative landscape; Bayesian formula with background knowledge B, odds implications, and model caveat; translated concept-map diagram. Chapters 7–8 and complete bibliography remain incomplete; Spanish is not a complete reviewed translation.",
+      "Added a complete Spanish chapter 7 comparison table based on the current JA/EN five-framework tables, preserving each approach’s unit, core criterion, treatment of anomalies, pseudoscience characterization, and limitations. Chapter 8 and the full bibliography remain incomplete; Spanish is not a complete reviewed translation.",
+      "Expanded Spanish sections 8.1–8.3 and conclusion against current JA/EN: bounded McLean and Kitzmiller legal holdings, scoped replication figures, p-hacking/HARKing/publication bias and Registered Reports limitations, string landscape versus model-dependent multiverse distinction, Planck/LHC qualifications, Dawid NAA/UEC/MIA and Ellis–Silk debate, and conclusion’s multi-factor limits and Feynman quotation. The Spanish bibliography is still abridged and must be replaced/aligned; link audit and complete translation review remain outstanding.",
+      "Replaced the abbreviated Spanish reference list with all 45 entries from the current English bibliography and compared its 31 unique URL set against the Japanese and English lists; all three sets match. Mechanical structure also matches the source outline at 11 H2 and 19 H3 headings, with balanced display-math delimiters and two Mermaid fences. Link destination reachability and in-text citation-to-reference mapping have not been fully audited; no semantic translation review record is issued."
+    ],
+    "spanishScopeChecked": "2026-12-02: inspected all existing 112 lines in the abridged Spanish file (introduction, Popper logic, Duhem–Quine/planetary example, Kuhn/Lakatos/Laudan synopsis, comparison table, and equations). This is not the complete Japanese article: most sections, the conclusion, and many examples are absent; translation remains unreviewed and incomplete. Added 2026-12-02: compared Spanish introduction and sections 1.1, 1.2, 2.1, 2.2, and 2.3 against the current Japanese/English source versions; exact Spanish SHA-256 8af2761e819c91b0c40bd77b647c83e75054a6d9c6204fda9d57bd5fb5bea016. These sections were expanded, but the file remains incomplete from chapter 3 onward, its old summary and reference list remain, and no translation review record is issued. Added 2026-12-02: Spanish section 3.1 compared with current Japanese/English section 3.1; SHA-256 a9c2c5f0f2c9b29092f54b6f9b29909f6d359491dbe5e50ecc91911b0092c619. Section 3.2 and later remain incomplete; no full translation review record. Added 2026-12-02: Spanish section 3.2 compared with current Japanese/English section 3.2; SHA-256 e3aaa42ca8c34081d8713beb8fb9dc9fc8c2e79102131f9849658cde5b010994. Spanish chapters 4–8 and full references remain incomplete. Added 2026-12-02: compared Spanish chapter 4 sections 4.1–4.3 with current JA SHA-256 4f6b96911b5f4b605c694b21986a41d0da8f2aeb6118f538eb47f209d96bb683 and EN SHA-256 6592317b281040b8cef0f8d4b06febca541695f896ce2afb2dfca8f61ff343bd; Spanish SHA-256 bbc4f6a4862ffc14b283eaec7c144f47c4ccdafcce745513c49e64b9b5e89aac. This section-level comparison does not cover later chapters, full bibliography, all links, or the whole translation; no translation review record is issued. Added 2026-12-02: Spanish chapter 5 sections 5.1–5.3 compared with current JA SHA-256 4f6b96911b5f4b605c694b21986a41d0da8f2aeb6118f538eb47f209d96bb683 and EN SHA-256 6592317b281040b8cef0f8d4b06febca541695f896ce2afb2dfca8f61ff343bd; Spanish SHA-256 b58ec5d34d05624542b366e27bb136e91f775bc3497ed6893846c5b0a1d83de3. Only these sections were compared; later chapters, the complete bibliography, citation/link completeness, and the full translation remain unchecked. No translation review record is issued. Added 2026-12-02: Spanish chapter 6 sections 6.1–6.3, Bayesian formula, and Mermaid concept map compared with current JA SHA-256 4f6b96911b5f4b605c694b21986a41d0da8f2aeb6118f538eb47f209d96bb683 and EN SHA-256 6592317b281040b8cef0f8d4b06febca541695f896ce2afb2dfca8f61ff343bd; Spanish SHA-256 3fa1935fb114c0d3f5e524acfcfe18bb21d2ea10352320607e6a15564b3a8958. Chapters 7–8, full bibliography, all links, and full translation remain unchecked. No translation review record is issued. Added 2026-12-02: Spanish chapter 7 table compared with current JA SHA-256 4f6b96911b5f4b605c694b21986a41d0da8f2aeb6118f538eb47f209d96bb683 and EN SHA-256 6592317b281040b8cef0f8d4b06febca541695f896ce2afb2dfca8f61ff343bd; Spanish SHA-256 2324eacc08489abeb115b085b6be0bef3089bacb9d0008413efd1a097aeadaf4. Chapters 8, conclusion, full bibliography and links remain unchecked; no translation review record is issued. Added 2026-12-02: Spanish sections 8.1–8.3 and conclusion compared with current JA SHA-256 4f6b96911b5f4b605c694b21986a41d0da8f2aeb6118f538eb47f209d96bb683 and EN SHA-256 6592317b281040b8cef0f8d4b06febca541695f896ce2afb2dfca8f61ff343bd; Spanish SHA-256 68a4e38ad2eeb005f4a12c7849dc9287ff9de6214297a0615f48fa229ae43215. The bibliography remains abridged, and its source coverage, complete link audit, and whole-translation review are outstanding. No translation review record is issued. Added 2026-12-02: compared bibliography entries and URL sets (45 references, 31 unique URLs) across current JA 4f6b96911b5f4b605c694b21986a41d0da8f2aeb6118f538eb47f209d96bb683, EN 6592317b281040b8cef0f8d4b06febca541695f896ce2afb2dfca8f61ff343bd, and ES 5658c66108a337111f651fc85fc282d00fda8998656acfc219b7874eca7819ee; all three URL sets match exactly. ES also has 11 H2/19 H3 headings, balanced $$ delimiters, and two Mermaid code fences. This is structural parity only; link reachability and all citation mappings remain unaudited.",
+    "nonEnglishMechanicalMathRepair": "Repaired known control-character/newline damage in LaTeX in ar,de,fr,hi,id,ko,pt,ru,zh-cn,zh-tw, including one broken Modus Tollens table formula in each; this does not establish semantic or full-article review.",
+    "nonEnglishMechanicalHashes": {
+      "ar": "60355c547b88a718cca5b362a85adc113b9db443d992355d8bdd41830363d9aa",
+      "de": "21105295f89ff6593a67218c256d73ab1a6978e727b9a801566169fdcb36065a",
+      "fr": "e1f3bef948f00861c420cdcdce726a6d7b5f0ffebb0d9146f088c03339c61621",
+      "hi": "d0291486a908a118c4ede658cc3294e42068e26b78c7898c50e02db85ffc17f2",
+      "id": "94a2b74daf0f002cab9e5f79c4e6d6df32576e21f9a7106fe44618d91a425c3a",
+      "ko": "489d6074b3904393dd24fb5a151dee37b65698e65f054bd30a65bcb28438fcc7",
+      "pt": "fd4f9165ed5d26d286c2bd59387f588e578c1cafd7fc3663be8ca01811b3bcbc",
+      "ru": "2d1ac3048c1172a6a15e3ada35f100d27896c7dd3417bd4e6d5d4d2a950d8cc5",
+      "zh-cn": "82615f686f58ae6f198ba86e0f8f591404ab390e0548445431b9c2f9b9b4da18",
+      "zh-tw": "02bfb489d9487d44dc6394f18db5dfa90699f166672aa622729414567a268443"
+    },
+    "scope_8_1_bibliography_check": {
+      "date": "2026-12-02",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "70dce26aa7d3e7a508b870fec91b16dc31e3aeb4a3dfae22cf947df293dd6c0c",
+      "englishHash": "ddca8120f664ef69e65c6efee713eb334e1c1cdd69fb04b88f8b7f7a1e78e252",
+      "scope": "Section 8.1 Japanese/English prose alignment and Japanese Ruse reference only; not a full translation review.",
+      "evidence": [
+        "https://journals.sagepub.com/doi/10.1177/016224398200700402",
+        "https://journals.sagepub.com/doi/10.1177/016224398200700403"
+      ],
+      "finding": "The prose describes Ruse’s response to Laudan, but Japanese reference 30 cited “Creation Science Is Not Science” (DOI ending 0313). It now cites “Response to the Commentary: Pro Judice” (DOI ending 0403), matching English reference 31."
+    },
+    "referenceLinkCheck": {
+      "date": "2026-12-02",
+      "reviewer": "Codex (AI)",
+      "scope": "All 31 distinct external bibliography URLs in the current Japanese and English editions.",
+      "editionHashes": {
+        "ja": "4f6b96911b5f4b605c694b21986a41d0da8f2aeb6118f538eb47f209d96bb683",
+        "en": "6592317b281040b8cef0f8d4b06febca541695f896ce2afb2dfca8f61ff343bd"
+      },
+      "directProbe": "HEAD returned 2xx for 16 of the 25 URLs in the earlier complete link check. Three subsequently added Stanford Encyclopedia pages (Prediction versus Accommodation; Thomas Kuhn; Imre Lakatos) were opened successfully at their official URLs but were not separately HEAD-probed. Nine older direct requests were inconclusive due to endpoint TLS certificates or automated-request restrictions (HTTP 403). The three later-added primary destinations (Tichý 1974 DOI, Miller 1974 DOI, and the McLean opinion) were opened successfully in publisher/case-host pages but were not separately HEAD-probed.",
+      "followUp": "The nine inconclusive URLs were checked against authoritative publisher or institutional pages; no missing/dead bibliography URL was confirmed. All three new SEP destinations were verified by opening the official pages. The three added primary destinations were opened successfully; no missing or dead URL was confirmed in the current list.",
+      "limitations": "This verifies bibliography URL destinations, not every factual claim in surrounding prose. Internal/generated site links and other translations remain unchecked."
+    },
+    "scope_1_1_1_2": {
+      "date": "2026-12-02",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "b4c1387f75147c9a866d063d0b61f3f5a59d4628ead0c1bff8254605b95cae65",
+      "englishHash": "d4a6c2fd83f02303561328de4d650b382b87248864dea1732c97a2d654279bf1",
+      "scope": "Sections 1.1 and 1.2, Japanese/English claim alignment and key historical/philosophical qualifications; added source references. These sections are checked, not the full article.",
+      "sources": [
+        "https://plato.stanford.edu/entries/francis-bacon/",
+        "https://plato.stanford.edu/entries/induction-problem/",
+        "https://plato.stanford.edu/entries/logical-empiricism/"
+      ]
+    },
+    "scope_2_2": {
+      "date": "2026-12-02",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "e675aa328801fa45849c3a1ad4055b5017d97c12c48591b1a247fbd54da85674",
+      "englishHash": "acf861f85fd553122ac8ecb8412a58518c37b6565474512c2b002363b1272ba4",
+      "scope": "Section 2.2 Japanese/English argument alignment and symbolic notation. No full-article or full-translation status implied.",
+      "verification": "Checked that T* is defined as the conjunction of the universal hypothesis, auxiliary assumptions, and initial conditions; Modus Tollens concludes not-T*, not specifically not-H."
+    },
+    "scope_2_1": {
+      "date": "2026-12-02",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "29869b6dc1d753909e3281e288a556007e730849c374af8045fee4bdaab60683",
+      "englishHash": "7a359c58ead06084a6979787a72d5e32c4ce2a2353723906750d0d5f05f6262a",
+      "scope": "Full section 2.1 Japanese/English prose alignment, historical attribution, Freud/Adler examples, and logical-criterion conclusion; no claim of full article review.",
+      "evidence": [
+        "https://plato.stanford.edu/entries/popper/",
+        "https://plato.stanford.edu/archives/spr2013/entries/popper/",
+        "Popper, Conjectures and Refutations (1963), listed in both editions."
+      ],
+      "limitations": "Popper’s Freudian/Adlerian examples are retrospective illustrations of his philosophical critique, not independent evaluations of all clinical practice."
+    },
+    "scope_3_1": {
+      "date": "2026-12-02",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "51a1164c74910d968d77ddbc0db16c45642397536f33811dbbbefdcbb789e4d3",
+      "englishHash": "a6f0448a50e9768f93566de1e862c8908bad766601a87c36a2d6dfb77875a738",
+      "scope": "Section 3.1 Japanese/English argument and terminology alignment, scope/attribution of Duhem and Quine, interpretation of “immunization” and crucial experiments, plus display-equation parity.",
+      "evidence": [
+        "https://plato.stanford.edu/entries/duhem/",
+        "https://plato.stanford.edu/entries/scientific-underdetermination/",
+        "Duhem (1906/1954) and Quine (1951), already listed in both editions."
+      ],
+      "limitations": "This checks the section, not the full article or other translations."
+    },
+    "scope_3_2": {
+      "date": "2026-12-02",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "4f6b96911b5f4b605c694b21986a41d0da8f2aeb6118f538eb47f209d96bb683",
+      "englishHash": "6592317b281040b8cef0f8d4b06febca541695f896ce2afb2dfca8f61ff343bd",
+      "scope": "Full section 3.2 in Japanese and English: Neptune/Vulcan historical narrative, Mercury residual quantities, terminology, source references, prose alignment, and the Mermaid diagnostic. This is a section-level check only.",
+      "evidence": [
+        "APS News historical account of the 1846 Neptune observation: https://www.aps.org/apsnews/2020/08/neptunes-existence-confirmed",
+        "Valluri et al., MNRAS 358 (2005), historical discussion of Le Verrier 1859 (~38 arcsec/century), Newcomb 1882 (~43), and Hall 1894 exponent 2.00000016: https://academic.oup.com/mnras/article/358/4/1273/1069183",
+        "Nature 51 (1894), contemporary account of Mercury anomaly and Hall proposal: https://www.nature.com/articles/051183a0",
+        "Stanford Encyclopedia of Philosophy, Imre Lakatos: https://plato.stanford.edu/entries/lakatos/"
+      ],
+      "findings": "Removed a repeated Japanese Neptune-support paragraph. Reworked the Japanese and English diagram so progressive/degenerating assessment depends on a programme-level historical sequence and corroborated novel empirical content; absence of a novel prediction from a single change is no longer labeled pseudoscience. Existing historical values and event details checked against the cited sources. Removed the English-only rhetorical ESP analogy that made a dismissive comparison; aligned the concluding point with Japanese: auxiliary hypotheses require historical/methodological assessment based on new testable consequences and independent support.",
+      "limitations": "No other sections or translations are covered. This does not prove the entire article accurate or complete; 10 non-English translations remain semantically unreviewed and abridged."
+    },
+    "scope_4_1": {
+      "date": "2026-12-02",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "026f7775e449d4a9af86bdca9d43b0c86252ae55e74a9222370408be239d0421",
+      "englishHash": "41483051772172eef62e267b4a52c11a8427b82e000b0a67df5536476a8192fa",
+      "scope": "Section 4.1 in Japanese and English, plus the opening transition into 4.2: Popper conventionalist stratagems, auxiliary hypotheses and ad-hocness, methodological rule, examples, and wording alignment.",
+      "evidence": [
+        "Popper, The Logic of Scientific Discovery, section 20, primary text: https://philomatica.org/wp-content/uploads/2023/03/Popper1934.pdf",
+        "Stanford Encyclopedia of Philosophy, Prediction versus Accommodation, especially section 2: https://plato.stanford.edu/entries/prediction-accommodation/",
+        "Stanford Encyclopedia of Philosophy, Karl Popper: https://plato.stanford.edu/entries/popper/"
+      ],
+      "findings": "Removed the unsupported claim that Popper divided all auxiliary modifications into a simple allowed/forbidden pair and that one ad-hoc example makes a field pseudoscientific. Explained his general testability rule, fresh testing of a modified system, and his allowance for some singular measurement-error assumptions. Aligned the Japanese and English illustration and softened the adjacent transition that caricatured Popper as demanding immediate abandonment after any anomaly. Added the SEP prediction/accommodation reference.",
+      "limitations": "This does not review the rest of section 4.2 or the whole article. No translation has been semantically reviewed or marked current."
+    },
+    "scope_4_2": {
+      "date": "2026-12-02",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "67ae78458ba371c01cb747eac3bbb956b9b100072248e0e672137b2d3ad5538c",
+      "englishHash": "9da41f842d2cc52e72e4e147ceae97f1a6b1f7f3725844753a9185ab1d11b582",
+      "scope": "Full section 4.2 in Japanese and English: normal science, paradigm/disciplinary matrix and exemplars, puzzle-solving and anomaly/crisis transitions, and incommensurability; aligned Japanese nuance with the English edition.",
+      "evidence": [
+        "Stanford Encyclopedia of Philosophy, Thomas Kuhn: https://plato.stanford.edu/entries/thomas-kuhn/",
+        "Kuhn, The Structure of Scientific Revolutions (1962; 2nd ed. Postscript 1970), already listed in both editions."
+      ],
+      "findings": "Clarified the two senses of paradigm as disciplinary matrix and exemplar. Reworded Japanese to say anomalies can contribute to crises without making every anomaly trigger one, and a revolution may follow when a promising alternative is available. Corrected an overclaim that incommensurability makes comparison impossible: it means there is no fixed neutral common measure, while comparison using accuracy, consistency, scope, simplicity and fruitfulness remains possible and judgments need not be algorithmically determined. Added the SEP Kuhn reference.",
+      "limitations": "This is a section-level review, not a full article or translation review. Other non-English editions remain unreviewed."
+    },
+    "scope_4_3": {
+      "date": "2026-12-02",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "13c06df77d60e9965ad6e76a662c6b72dd9a4fe7ff5e6dfb36834a8e8c1d5999",
+      "englishHash": "d3c633038404caa137512353c27a514772143cc8fecc9bdd5b8384a1141753a2",
+      "scope": "Full section 4.3 in Japanese and English: the 1965 colloquium/1970 paper, Kuhn-Popper comparison, astrology example and puzzle-solving argument, and limits on treating the proposal as a universal criterion.",
+      "evidence": [
+        "Kuhn, “Logic of Discovery or Psychology of Research?”, in Criticism and the Growth of Knowledge (1970), pp. 1–23; proceedings preview and primary text: https://api.pageplace.de/preview/DT0400.9781139926973_A24437007/preview-9781139926973_A24437007.pdf",
+        "Popper, “Normal Science and Its Dangers,” in Criticism and the Growth of Knowledge (1970), pp. 51–58, primary text in the same proceedings: https://perpus.fauzy.eu.org/Thinking/Criticism%20and%20the%20Growth%20of%20Knowledge%20by%20Imre%20Lakatos.pdf",
+        "Stanford Encyclopedia of Philosophy, Thomas Kuhn: https://plato.stanford.edu/entries/thomas-kuhn/"
+      ],
+      "findings": "Corrected the English misattribution that Popper argued astrologers engage in puzzle-solving. Kuhn says Popper was right to exclude astrology but disputes his explanation; Kuhn reports testable failed predictions while arguing they did not form a cumulative puzzle-solving tradition. Replaced an unsupported direct quote in Japanese with an accurate paraphrase of Kuhn that their judgments often coincided in outcome but differed in reasoning. Added Kuhn’s own caveat that puzzle-solving is neither a necessary nor a strict sufficient criterion, aligning both editions.",
+      "limitations": "Historical characterization is Kuhn’s argument, not an uncontested modern consensus. This section-level review does not cover the whole article or translations."
+    },
+    "scope_5_1": {
+      "date": "2026-12-02",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "7f4a84f1099d13c977380be1e92c95d4fc1649b1380ff6ac752cf042aaefc154",
+      "englishHash": "ce2ed7940fd52c26c3f018fd2137b94f602e8b2db1793002ff87bc889da5658b",
+      "scope": "Full section 5.1 in Japanese and English: how Lakatos’s research programme methodology relates to Popper and Kuhn, biographical chronology, 1970 work and the change in unit of appraisal.",
+      "evidence": [
+        "Lakatos, “Falsification and the Methodology of Scientific Research Programmes,” in Criticism and the Growth of Knowledge (1970), already listed in both editions.",
+        "Stanford Encyclopedia of Philosophy, Imre Lakatos: https://plato.stanford.edu/entries/lakatos/",
+        "Stanford Encyclopedia of Philosophy, Thomas Kuhn: https://plato.stanford.edu/entries/thomas-kuhn/"
+      ],
+      "findings": "Removed the overconfident portrayal of Lakatos as simply unifying Popper and Kuhn and the unsupported claim that Kuhn and naive falsificationism shared the same static-theory premise. Aligned the editions around Lakatos’s critical revision of Popperian falsificationism through historical appraisal of theory sequences. Corrected the English biography chronology: after leaving Hungary in 1956, Lakatos studied at Cambridge and joined Popper’s LSE department in 1960; the Japanese edition now matches. Used the existing SEP Lakatos entry (reference 37) without duplicating it.",
+      "limitations": "This reviews section 5.1 only; section 5.2 onward and other sections are not covered by this record. No translation has been semantically reviewed or marked current."
+    },
+    "scope_5_2": {
+      "date": "2026-12-02",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "cc790c38d317ed04703ea702bbf9f946378e54cf502147b510ea6db506c610b2",
+      "englishHash": "8831aeb3e58fb1af79c9eba4d104491e2da7fa81e3277bf1e94b02a22c09d405",
+      "scope": "Full section 5.2 in Japanese and English: hard core, protective belt, negative and positive heuristics; conceptual accuracy, examples, and cross-language alignment.",
+      "evidence": [
+        "Lakatos, “Falsification and the Methodology of Scientific Research Programmes,” in Criticism and the Growth of Knowledge (1970), pp. 91–196; primary text already cited as reference 6 in both editions. Section 5.2 checked against the primary text: https://sidoli.w.waseda.jp/Lakatos_Falsification_and_the_Methodology_of_Scientific_Research_Programmes.pdf",
+        "Lakatos, The Methodology of Scientific Research Programmes (1978), chapter “Falsification and the Methodology of Scientific Research Programmes,” sections on negative and positive heuristics; primary text: https://strangebeautiful.com/other-texts/lakatos-meth-sci-research-phil-papers-1.pdf"
+      ],
+      "findings": "Removed the inaccurate impression that hard cores are intrinsically unfalsifiable, that only the protective belt is ever empirically tested, and that the Newtonian programme followed the stated documented T1–T4 sequence. Aligned Japanese and English on methodological retention of the core, tests of core-plus-auxiliary conjunctions, and the positive heuristic as partially articulated hints. No bibliography changes were needed because the primary Lakatos paper is already listed.",
+      "limitations": "This is a section-level review of the Japanese and English editions only. It does not constitute review of the full article or any translation. The article remains in_progress; translationsReviewed remains empty. Other sections, 11 extant translations, site/build checks, publication, and post-publication verification remain outstanding."
+    },
+    "scope_5_3": {
+      "date": "2026-12-02",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "971cc8b6318c94323699a9061e7c4a93d2a259141fa44a325cff2b25b2097639",
+      "englishHash": "06999b7d04a97ded732127c7e28699d36f132502c04329def4e9d5994f58b9b2",
+      "scope": "Full section 5.3 in Japanese and English: theoretical/empirical progress, the Neptune example, degenerating problemshifts, and limitations of programme-level classification.",
+      "evidence": [
+        "Lakatos, “Falsification and the Methodology of Scientific Research Programmes,” in Criticism and the Growth of Knowledge (1970), pp. 91–196; cited as reference 6 in both editions; primary text: https://sidoli.w.waseda.jp/Lakatos_Falsification_and_the_Methodology_of_Scientific_Research_Programmes.pdf",
+        "Neptune historical sources already cited in this article; the account retains the documented distinction between the useful sky-position prediction and inaccurate orbital elements."
+      ],
+      "findings": "Aligned the editions on the distinction between theoretical progress (novel empirical content) and empirical progress (some of that content receives support). Removed broad school-wide labels in English and qualified the Neptune episode: the observed position was near the prediction, while the calculated orbital elements were not all accurate. Explained that one ad hoc adjustment or one failed prediction does not mechanically settle a programme’s status and that historical appraisals are provisional.",
+      "limitations": "This is a section-level review of the Japanese and English editions only. It does not review all remaining article sections or any translation. Article status remains in_progress and translationsReviewed is empty; build, publication, and post-publication checks remain outstanding."
+    },
+    "scope_6_2": {
+      "date": "2026-12-02",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "971cc8b6318c94323699a9061e7c4a93d2a259141fa44a325cff2b25b2097639",
+      "englishHash": "b40db4276a451dfa5b0d63137062fb842b98f2f9d33f1242613a49d78790da8f",
+      "scope": "Full section 6.2 in Japanese and English: Laudan’s 1983 criticism, necessary-and-sufficient criteria, difference between scientific status and epistemic warrant, and later disagreement.",
+      "evidence": [
+        "Laudan, “The Demise of the Demarcation Problem,” in Physics, Philosophy and Psychoanalysis (1983), pp. 111–127; primary text: https://andrewmbailey.com/papers/Laudan.pdf",
+        "Ruse, “Response to the Commentary: Pro Judice” (1982), primary reply already cited in Japanese and English; relevance is the ongoing dispute, not a settled consensus."
+      ],
+      "findings": "Confirmed against Laudan’s primary text that his target includes necessary-and-sufficient conditions and the assumption that science is the repository of all and only reliable or well-confirmed theories. Confirmed his falsifiability objection: a testable but false claim may satisfy a narrow demarcation criterion without becoming reliable. Replaced the English opening’s unsupported causal claim that Feyerabend’s work paved the way for Laudan with an aligned, neutral transition.",
+      "limitations": "Section-level review only. No language translation was reviewed or marked current; whole article, site checks, publication, and post-publication verification remain outstanding."
+    },
+    "scope_6_3": {
+      "date": "2026-12-02",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "af73d1452a7763b1aba864c17bf3dd29e125f83fb85693358494e2676c46e8e9",
+      "englishHash": "0844e56968d73b3e9df7b6acf81c25d6e511252414500bcda7896f8b76245801",
+      "scope": "Full section 6.3 in Japanese and English: family resemblance analogy, pluralist cluster proposals and examples, five proposed evaluation features, Bayesian formula and interpretation, and both Mermaid diagrams.",
+      "evidence": [
+        "Wittgenstein, Philosophical Investigations, §§65–67, on family resemblance and games; primary text cited in the article bibliography.",
+        "Bayes theorem and conditional probability notation were checked against the accompanying definitions of H, E, and background knowledge B in both editions; the likelihood ratio is presented as evidence comparison, not as equivalent to Popperian/Lakatosian methodology.",
+        "Earlier section-level corrections and sources listed in partialWork.sourceAndEnglishCorrections include Pigliucci, Mahner, Bunge, SEP, institutional sources on homeopathy and the Bayesian notation review."
+      ],
+      "findings": "Softened the Japanese schematic landscape so it does not assign whole disciplines to near-zero/high score regions, aligned the examples with English, and removed the polemical aside about ancient texts. Replaced both diagrams’ causal arrows implying Lakatos synthesized Kuhn and Popper, and their misleading joint dating of Feyerabend and Laudan, with a neutral conceptual map that identifies their dates separately. The Bayesian formula and its interpretation remain aligned; risky predictions can produce strong likelihood ratios in suitable cases, but this is not an equivalence of methodologies.",
+      "limitations": "Section-level review only; the framework remains a debated proposal and the landscape is illustrative, not a standardized scoring method. No translation was reviewed or marked current. Remaining sections, all translations, full site checks, publication, and post-publication verification remain outstanding."
+    },
+    "scope_2_3": {
+      "date": "2026-12-02",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "eee54e61209a1f8baf1bf3de5a1d0ab28afe6ebb6110fe3186e0c2348453d61b",
+      "englishHash": "a9d3af0263a8849843e05d6ec167ba6d2312b55de1f7a51b405f5b0944628ee6",
+      "scope": "Full section 2.3 in Japanese and English: basic statements and potential falsifiers, degrees of falsifiability and empirical content, corroboration, verisimilitude, math notation, and bibliography support.",
+      "evidence": [
+        "Popper, The Logic of Scientific Discovery, chapters 4, 5, 10; primary text: https://philomatica.org/wp-content/uploads/2023/03/Popper1934.pdf",
+        "Tichý, “On Popper's Definitions of Verisimilitude” (1974), primary paper: https://doi.org/10.1093/bjps/25.2.155",
+        "Miller, “Popper's Qualitative Theory of Verisimilitude” (1974), primary paper: https://doi.org/10.1093/bjps/25.2.166",
+        "Popper, Objective Knowledge: An Evolutionary Approach, revised edition (1979), pp. 371–372, for his discussion of the defect and later treatment of verisimilitude."
+      ],
+      "findings": "Aligned the editions and removed the Japanese-only weather forecast example and the English-only horoscope/lensing examples. Clarified that falsifiability is a logical exposure to possible counterinstances, not a probability that a prediction will fail; empirical content concerns logical exclusion, not raw cardinality. Corroboration is a provisional appraisal of performance under critical tests, not verification or an automatically increased probability. Corrected the account of formal verisimilitude so the 1974 objections concern comparisons of false theories; added primary references Tichý, Miller, and Popper's own later discussion.",
+      "limitations": "This is a section-level review of Japanese and English only. No translation has been semantically reviewed or marked current. Remaining article sections, build/render/site checks, publication and post-publication verification remain outstanding."
+    },
+    "scope_introduction": {
+      "date": "2026-12-02",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "fd17afb2e82326685ab4339c32a918880d8738d1044a855cf9568737df04a7a4",
+      "englishHash": "89c1ad268bfb9c756854f2d0d2f77dc27aa1f0b3326fb1bb4181c75342246947",
+      "scope": "Full Japanese and English introduction: practical importance, definition and scope of demarcation, examples of evidence and anomaly handling, and article roadmap.",
+      "evidence": [
+        "Primary sources and historical references already listed in both article bibliographies for the Neptune prediction/discovery and the Vulcan hypothesis; section 3.2 is the detailed account.",
+        "Article roadmap cross-checked against the current chapter and section headings in both editions."
+      ],
+      "findings": "Removed the unsupported claim that Popper coined the term as presented here and removed language that attributed a single deceptive motive to all proponents. Reframed the topic neutrally, clarified that evidence quantity does not alone determine evidential strength, and aligned both editions on the different outcomes of the Neptune and Vulcan cases. Aligned the article roadmap across the Japanese and English text.",
+      "limitations": "This checks the introduction only; the article remains partly unreviewed and translations are not semantically reviewed or marked current. No publication or post-publication verification has been done."
+    },
+    "scope_7": {
+      "date": "2026-12-02",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "fd17afb2e82326685ab4339c32a918880d8738d1044a855cf9568737df04a7a4",
+      "englishHash": "89c1ad268bfb9c756854f2d0d2f77dc27aa1f0b3326fb1bb4181c75342246947",
+      "scope": "Full Japanese and English chapter 7 comparison table, five frameworks and all columns: unit of appraisal, criterion, anomaly response, characterization, and limitations.",
+      "evidence": [
+        "Article references 1–41, including the primary works by Popper, Kuhn, and Lakatos and Stanford Encyclopedia entries on Vienna Circle, Popper, Kuhn, and Lakatos.",
+        "Sections 1–6.3 as present in the Japanese and English files; terminology and claims compared with the section-level discussions."
+      ],
+      "findings": "Confirmed the five framework rows correspond across editions and preserve the distinctions established in their sections: Kuhn’s puzzle-solving is descriptive, tests challenge conjunctions, Lakatos is appraised historically, and pluralist criteria vary between proposals. No claims in the table require a universal score or deterministic boundary; wording is qualified for limits and debate. Japanese and English contents are materially aligned.",
+      "limitations": "The chapter-level table was reviewed, but the complete articles and translations are not thereby reviewed. Comparison is limited to these five framework rows; the later physics/legal/reproducibility examples are in separate sections. No build or publication checks performed."
+    },
+    "scope_8_1": {
+      "date": "2026-12-02",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "4f6b96911b5f4b605c694b21986a41d0da8f2aeb6118f538eb47f209d96bb683",
+      "englishHash": "a709ee29780d7b79bb0bda6d51c2c3cfa8dd00c0b32174cb6ce17537b564bf82",
+      "scope": "Full section 8.1 in Japanese and English: McLean v. Arkansas, the five characteristics listed by Judge Overton, Laudan/Ruse dispute, Kitzmiller v. Dover, legal holding and limits of court findings.",
+      "evidence": [
+        "McLean v. Arkansas Board of Education, 529 F. Supp. 1255 (E.D. Ark. 1982), pp. 1266–1274; primary opinion now listed in both bibliographies: https://law.justia.com/cases/federal/district-courts/FSupp/529/1255/2354824/",
+        "Laudan (1982), “Commentary: Science at the Bar—Causes for Concern,” and Ruse (1982), “Response to the Commentary: Pro Judice,” primary exchange already listed in both bibliographies.",
+        "Kitzmiller v. Dover Area School District, Memorandum Opinion, Dec. 20, 2005, official GovInfo PDF: https://www.govinfo.gov/content/pkg/USCOURTS-pamd-4_04-cv-02688/pdf/USCOURTS-pamd-4_04-cv-02688-12.pdf"
+      ],
+      "findings": "Corrected the Japanese opening that had incorrectly included Intelligent Design in McLean (1982); that case concerned Arkansas Act 590 and Creation Science. Aligned both editions to describe courts as deciding particular laws or school policies, not establishing a universal philosophy-of-science definition. Retained the qualified accounts of Overton's five characteristics, Laudan's criticism of the rationale while agreeing with the outcome, Ruse's response, and Kitzmiller's case-specific holding. Added the primary McLean opinion to both bibliographies. Also corrected the description of Judge Overton's basis: the opinion cites Ruse and other science witnesses rather than adopting Ruse's testimony wholesale.",
+      "limitations": "Section-level review only; legal rulings are described as case-specific and are not treated as universal philosophical criteria. No translation has been reviewed or marked current. Remaining article sections, all translations, site checks, publication, and post-publication verification remain outstanding."
+    },
+    "scope_8_2": {
+      "date": "2026-12-02",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "c0b641b1a150cf2a6544dc05291b813f1ada12e5938a57f6e417495966aea433",
+      "englishHash": "bcfa4898f7ee2c1f267b8f4601720ffb3874bc4b49239e8e08f5a1afca29eede",
+      "scope": "Full section 8.2 in Japanese and English: Open Science Collaboration sample/results, Begley–Ellis sample/results, p-hacking, HARKing, publication bias, preregistration, and Registered Reports.",
+      "evidence": [
+        "Open Science Collaboration (2015), “Estimating the reproducibility of psychological science,” Science 349(6251), aac4716, primary report: https://doi.org/10.1126/science.aac4716",
+        "Begley & Ellis (2012), “Drug development: Raise standards for preclinical cancer research,” Nature 483, 531–533, primary report: https://doi.org/10.1038/483531a",
+        "The existing section 8.2 references on HARKing, researcher degrees of freedom, Registered Reports, and UK Parliament review are listed in the current bibliography."
+      ],
+      "findings": "Confirmed the 100 studies were from three psychology journals and kept the 97% original significance, 36% replication significance, approximately half-sized mean effect, and 39% subjective replication judgment as distinct measures. Kept the 6/53 oncology effort scoped to studies attempted by Amgen and avoided generalizing it to all cancer research. Confirmed nuanced definitions of p-hacking, HARKing, publication bias, and the conditional nature of Registered Reports. Removed the English-only disparaging introduction and unsupported field list; aligned both editions on the two specific examples discussed and the possibility that undisclosed flexibility weakens tests.",
+      "limitations": "Reports cover bounded samples; failed replications alone do not prove an original result false or misconduct. This section-level review does not cover the whole article or any translation. No build, publication, or post-publication check performed."
+    },
+    "scope_8_3": {
+      "date": "2026-12-02",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "7c78a46050138b95ca55f3421a4f8143d761abe6d41c054dae4da7653e2b587d",
+      "englishHash": "3cee6f790cfd634729ee95cf0118522a404c42b0697898bcb157693307006a2f",
+      "scope": "Full section 8.3 in Japanese and English: string theory/landscape vs. multiverse, Planck/LHC energy scale, testability critiques, supersymmetry searches, non-empirical assessment arguments NAA/UEC/MIA, and Ellis–Silk debate.",
+      "evidence": [
+        "Dawid, String Theory and the Scientific Method (2013), primary exposition already cited as reference 10 in both editions.",
+        "Ellis & Silk (2014), “Cosmology: Defend the integrity of physics,” Nature 516, 321–323, primary commentary already cited in both editions.",
+        "Physics examples and qualifications checked against the existing section references and the arguments as currently stated in each edition."
+      ],
+      "findings": "Confirmed the editions distinguish the string landscape from model-dependent multiverse proposals, present predictive-power and testability concerns as contested criticisms, limit LHC null results to specific supersymmetric models/mass ranges, and attribute NAA/UEC/MIA arguments and their limitations to Dawid. The English edition additionally states the contested landscape estimate and Planck formula; these are not contradicted by the Japanese summary, but the sections are not sentence-for-sentence translations.",
+      "limitations": "The scientific and philosophical status of non-empirical assessment remains disputed; no consensus verdict is asserted. Section-level review only; no translation reviewed, and no build/publication/post-publication check performed."
+    },
+    "scope_conclusion": {
+      "date": "2026-12-02",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "7c78a46050138b95ca55f3421a4f8143d761abe6d41c054dae4da7653e2b587d",
+      "englishHash": "3cee6f790cfd634729ee95cf0118522a404c42b0697898bcb157693307006a2f",
+      "scope": "Full Japanese and English conclusion: status of a universal demarcation rule, practical evaluation considerations, handling of pseudoscience claims, Feynman quotation, and final synthesis.",
+      "evidence": [
+        "The chapter claims and limits previously recorded for sections 1–8; conclusion propositions were checked against those sections.",
+        "Feynman, “Cargo Cult Science” (1974), Caltech primary text already cited as reference 32 in both editions: https://calteches.library.caltech.edu/51/2/CargoCult.htm"
+      ],
+      "findings": "Replaced the Japanese categorical claim that no necessary-and-sufficient rule exists with the more accurate shared claim that no single universal rule is accepted by consensus. Aligned both editions on evaluation of concrete claims using several considerations without presenting them as a settled checklist. Removed the Japanese-only claim that science necessarily asymptotically approaches truth; the conclusion now emphasizes critical practices and institutional correction. Retained a short Feynman quotation with the existing primary citation.",
+      "limitations": "The conclusion summarizes the reviewed chapters but does not establish that every article claim has been checked. Several article regions/references remain without section-level review records, all 12 available translations remain unreviewed, and publication/post-publication verification has not occurred."
+    },
+    "spanishScope_4": {
+      "date": "2026-12-02",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "4f6b96911b5f4b605c694b21986a41d0da8f2aeb6118f538eb47f209d96bb683",
+      "englishHash": "6592317b281040b8cef0f8d4b06febca541695f896ce2afb2dfca8f61ff343bd",
+      "translationHash": "bbc4f6a4862ffc14b283eaec7c144f47c4ccdafcce745513c49e64b9b5e89aac",
+      "scope": "Spanish sections 4.1–4.3 compared with current Japanese and English editions; content, terminology, argument qualifications, and examples.",
+      "findings": "Expanded the previous three-chapter-4 summary to align with all three current source sections. Preserved the distinction between Popper’s logical criterion and methodological rules; tests of modified systems; Kuhn’s account as a historical description; limits of incommensurability; and Kuhn’s own caveats about puzzle-solving and astrology.",
+      "limitations": "Section-level comparison only. Chapter 5 onward and complete bibliography are not yet present; citation/link completeness and the full Spanish translation remain unchecked. Do not mark Spanish reviewed/current."
+    },
+    "spanishScope_5": {
+      "date": "2026-12-02",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "4f6b96911b5f4b605c694b21986a41d0da8f2aeb6118f538eb47f209d96bb683",
+      "englishHash": "6592317b281040b8cef0f8d4b06febca541695f896ce2afb2dfca8f61ff343bd",
+      "translationHash": "b58ec5d34d05624542b366e27bb136e91f775bc3497ed6893846c5b0a1d83de3",
+      "scope": "Spanish sections 5.1–5.3 compared with current Japanese and English editions; content, terminology, theory notation, and qualified historical examples.",
+      "evidence": [
+        "Lakatos (1970), “Falsification and the Methodology of Scientific Research Programmes,” primary paper already cited in the Japanese and English editions.",
+        "Stanford Encyclopedia of Philosophy entries on Imre Lakatos and Thomas Kuhn, already cited in the current Japanese and English editions."
+      ],
+      "findings": "Expanded the previous synopsis to match all three source sections. Aligned the historical research-programme framing, methodological status of the hard core and heuristics, and the distinction between theoretical and empirical progress. Preserved the limits of the Neptune example and the provisional character of progressive/degenerating assessments.",
+      "limitations": "Section-level comparison only. Chapter 6 onward and the complete Spanish bibliography are not yet present; citation/link completeness and the full Spanish translation remain unchecked. Do not mark Spanish reviewed/current."
+    },
+    "spanishScope_6": {
+      "date": "2026-12-02",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "4f6b96911b5f4b605c694b21986a41d0da8f2aeb6118f538eb47f209d96bb683",
+      "englishHash": "6592317b281040b8cef0f8d4b06febca541695f896ce2afb2dfca8f61ff343bd",
+      "translationHash": "3fa1935fb114c0d3f5e524acfcfe18bb21d2ea10352320607e6a15564b3a8958",
+      "scope": "Spanish sections 6.1–6.3, Bayesian notation/interpretation, and concept-map Mermaid diagram compared with current Japanese and English editions.",
+      "evidence": [
+        "Feyerabend, Against Method (1975), discussed in the current source editions.",
+        "Laudan (1983), “The Demise of the Demarcation Problem,” primary article already cited in the current source editions.",
+        "The current source editions’ cited SEP, philosophy, and scientific references for Galileo, cluster models, homeopathy, and Bayesian confirmation."
+      ],
+      "findings": "Expanded the prior abbreviated synthesis to include the source sections’ historical qualifications, Laudan’s limited claim, pluralist cluster approach and illustrative landscape, high-dilution example limits, Bayesian background-knowledge variable and likelihood comparison, and translated concept-map labels. Kept the diagram conceptual rather than implying causal synthesis.",
+      "limitations": "Section-level comparison only. Chapters 7–8 and the complete Spanish bibliography remain incomplete; link/reference completeness and the full translation remain unchecked. Do not mark Spanish reviewed/current."
+    },
+    "spanishScope_7": {
+      "date": "2026-12-02",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "4f6b96911b5f4b605c694b21986a41d0da8f2aeb6118f538eb47f209d96bb683",
+      "englishHash": "6592317b281040b8cef0f8d4b06febca541695f896ce2afb2dfca8f61ff343bd",
+      "translationHash": "2324eacc08489abeb115b085b6be0bef3089bacb9d0008413efd1a097aeadaf4",
+      "scope": "Spanish chapter 7 comparison table against current Japanese and English editions; five philosophical frameworks, appraisal units, criteria, anomaly responses, pseudoscience descriptions, and limitations.",
+      "findings": "Translated and aligned the five-row comparison without turning the approaches into a settled checklist. Preserved caveats for logical positivism, Popperian conjunction/holism, Kuhn as historical description, Lakatosian provisional appraisal, and pluralist indicator selection/weighting.",
+      "limitations": "Table-only comparison. Chapter 8, conclusion, references and links remain unchecked; the Spanish translation remains incomplete and must not be marked reviewed/current."
+    },
+    "spanishScope_8_conclusion": {
+      "date": "2026-12-02",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "4f6b96911b5f4b605c694b21986a41d0da8f2aeb6118f538eb47f209d96bb683",
+      "englishHash": "6592317b281040b8cef0f8d4b06febca541695f896ce2afb2dfca8f61ff343bd",
+      "translationHash": "68a4e38ad2eeb005f4a12c7849dc9287ff9de6214297a0615f48fa229ae43215",
+      "scope": "Spanish sections 8.1–8.3 and conclusion compared against current Japanese and English editions; claims, quantities, equations, named cases, and quoted material.",
+      "evidence": [
+        "McLean v. Arkansas (1982) primary opinion and Kitzmiller v. Dover (2005) official opinion, already cited in source editions.",
+        "Open Science Collaboration (2015) and Begley–Ellis (2012) primary reports, already cited in source editions.",
+        "Dawid (2013), Ellis and Silk (2014), and Feynman (1974) sources, already cited in source editions."
+      ],
+      "findings": "Translated the article’s bounded descriptions and qualifications: case-specific legal rulings; sample-specific replication results; distinctions among statistical significance, subjective replication ratings, and effect size; conditional risks of selective analysis/reporting; model-dependent landscape/multiverse claims; limits of LHC results; Dawid’s arguments as proposals; and the non-consensus conclusion.",
+      "limitations": "Section-level comparison only. The Spanish references remain abridged and are not yet matched to all claims/links. Full bibliography/link audit and independent linguistic review remain outstanding. Do not mark Spanish reviewed/current."
+    },
+    "spanishScope_references": {
+      "date": "2026-12-02",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "4f6b96911b5f4b605c694b21986a41d0da8f2aeb6118f538eb47f209d96bb683",
+      "englishHash": "6592317b281040b8cef0f8d4b06febca541695f896ce2afb2dfca8f61ff343bd",
+      "translationHash": "5658c66108a337111f651fc85fc282d00fda8998656acfc219b7874eca7819ee",
+      "scope": "Full Spanish reference list compared against current Japanese and English bibliographies; entry count, destination URL set, article heading structure, display-math delimiters, Mermaid fences.",
+      "findings": "Replaced the abridged five-item list with all 45 English bibliography entries. The three editions have the same 31 unique bibliography URLs. Each has 11 H2 and 19 H3 headings; Spanish display-math delimiters are balanced and both Mermaid fences are present.",
+      "limitations": "This parity check does not establish that every URL is reachable, that every in-text citation maps correctly, or that every Spanish translation choice is idiomatic. No full translation review ledger entry is issued."
+    },
+    "zhcnHashAfterEdits": "51868269683b1794bd6fd8e4297bee9344bd18cbe37ae1b06e8784b8657a87c1",
+    "zhcnScopeChecked": "2026-12-10: compared the Simplified Chinese introduction and chapters 1–3 (sections 1.1–3.2 and the translated flowchart) against current JA 4f6b96911b5f4b605c694b21986a41d0da8f2aeb6118f538eb47f209d96bb683 and EN 6592317b281040b8cef0f8d4b06febca541695f896ce2afb2dfca8f61ff343bd; CN edition SHA-256 689b7501601f4f089e167cab7aa0ff613d3230b100c1698e80d545324ec2c4ae. Later chapters, complete references and link review remain outstanding; this is not a full translation review.",
+    "zhcnScope_1_3": "2026-12-10: Translation completed through chapters 1–3; initial work only, now superseded by the full-article Simplified Chinese review entry.",
+    "zhcnScope_full": "2026-12-10: Compared the full Simplified Chinese article with exact JA/EN editions: introduction, sections 1.1–8.3, chapter 7 table, conclusion, 45 references, nine display-math pairs, two Mermaid diagrams, and 31-URL set. Added missing chapters 4–8, conclusion, and bibliography; full edition is structurally aligned (11 H2/19 H3/2 H4).",
+    "zhcnHashAfterFullReview": "51868269683b1794bd6fd8e4297bee9344bd18cbe37ae1b06e8784b8657a87c1",
+    "zhtwHashAfterFullReview": "48ba701c352849b47e011a364cbd8712cd86f7d7b21e31297f4f0e82758997ee",
+    "zhtwScope_full": "2026-12-10: Expanded to the complete 11-H2/19-H3/2-H4 article from reviewed zh-cn, converted to Taiwan Traditional Chinese, then checked meaning against JA/EN, all formulas, both Mermaid diagrams, 45 references and 31-URL parity. Regional terminology corrections recorded in review.json.",
+    "englishHashAfterDuplicateRemoval": "5c9afb8dc3d715ab93191bfe7b1c449eba4dbdc9f040fe202714e759e1508b4f",
+    "koreanHashAfterFullReview": "58c03595e79bfd8c5f9dce9a46941f857b03b64f6f1caea2b69e8ef16e140350",
+    "koreanScope_full": "2026-12-10: Expanded the abbreviated Korean draft to the complete article and compared all sections against JA/EN. Structure 11/19/2 headings; 9 display-math pairs; 2 Mermaid diagrams; 45 references and 31-URL parity. AI review recorded in review.json.",
+    "arCandidateUpdate2026-12-11Resume": "Expanded with English chapter 1 and chapter 2.1 translation; 28/32 headings; 9 equation blocks; 2 Mermaid diagrams; 45 references/31-URL parity. Chapter 3 detailed section translation and whole-draft review remain incomplete; candidate not live or ledgered.",
+    "hiCandidateUpdate2026-12-11Resume": "Expanded with English chapter 1 and chapter 2.1 translation; 28/32 headings; 9 equation blocks; 2 Mermaid diagrams; 45 references/31-URL parity. Chapter 3 detailed section translation and whole-draft review remain incomplete; candidate not live or ledgered.",
+    "arCandidateBeforeChapter3DiagramsFixHash": "558292a3b93f569ea1fa827e07b99a7bbed2539cca9647b48c5fa8cd2b221a95",
+    "arCandidateAfterChapter3TranslationHash20261211": "600ffabb0240874590eb8144774c137989fbabc3da37a9df098f77d35ae6394e",
+    "arCandidateScope20261211Resume": "2026-12-11: Added full chapter 1 and chapter 3 translations, chapter 2.1 full translation, 32-heading structure, source-matched 9-equation count, source-equivalent 2 Mermaid diagrams with matching node IDs/edges, and 45-reference/31-URL parity. Candidate remains unledgered; full semantic audit/build/publication pending.",
+    "hiCandidateBeforeChapter3DiagramsFixHash": "f6a76a320b3ac90d0e1063c0d8186ddda194f90c8a55f3b171247c7b076f92af",
+    "hiCandidateAfterChapter3TranslationHash20261211": "0c9d2af3176df5874fc0d72db72a9ca5346812400c2c1889f26266cbd3347ff1",
+    "hiCandidateScope20261211Resume": "2026-12-11: Added full chapter 1 and chapter 3 translations, chapter 2.1 full translation, 32-heading structure, source-matched 9-equation count, source-equivalent 2 Mermaid diagrams with matching node IDs/edges, and 45-reference/31-URL parity. Candidate remains unledgered; full semantic audit/build/publication pending.",
+    "arCandidateBeforeDetailed2ReviewHash20261211": "600ffabb0240874590eb8144774c137989fbabc3da37a9df098f77d35ae6394e",
+    "arCandidateCurrentHash20261211": "89bd79f4b029c7c66052df4f7cb7daf8b20a7accbc2c53a8f1bdd1029f0b14e8",
+    "arCandidateCurrentScope20261211": "2026-12-11: 32-heading translation draft; expanded chapters 1–3 including section 2.2/2.3; corrected equations and replaced diagrams with source-equivalent versions. Ch8 replication and physics figures checked. Formula count 9; diagrams 2; references 45/31 URL parity. Candidate remains unledgered and unpublished; full semantic audit/build/post-publication work outstanding.",
+    "hiCandidateBeforeDetailed2ReviewHash20261211": "0c9d2af3176df5874fc0d72db72a9ca5346812400c2c1889f26266cbd3347ff1",
+    "hiCandidateCurrentHash20261211": "e77b3cb801b73d17887bccbd1e921770a2f33a0a43893743dc4a879fe3085ca8",
+    "hiCandidateCurrentScope20261211": "2026-12-11: 32-heading translation draft; expanded chapters 1–3 including section 2.2/2.3; corrected equations and replaced diagrams with source-equivalent versions. Ch8 replication and physics figures checked. Formula count 9; diagrams 2; references 45/31 URL parity. Candidate remains unledgered and unpublished; full semantic audit/build/post-publication work outstanding.",
+    "arCandidatePreviousHashBeforeBayesRatio20261211": "048181244a0dae432706f7112fe9aba187b5d714677371d704e64f308fbc1788",
+    "arCandidateReviewScope20261211": "2026-12-11: Complete 32-heading draft structure; detailed expansions ch1–3; reviewed ch4–5 qualifications, ch6 models/caveats, ch7 table, ch8 numeric claims. Ch8: 97/36/39%, 6/53; Mercury: 38/43 arcseconds. Restored missing Arabic Bayes factor ratio. 9 display equations, 2 source-equivalent diagrams, 45 references/31-URL parity. Full linguistic review, ledger, live promotion, build and publication remain pending. Promotion and exact live hash capture completed 2026-12-12.",
+    "hiCandidatePreviousHashBeforeBayesRatio20261211": "e77b3cb801b73d17887bccbd1e921770a2f33a0a43893743dc4a879fe3085ca8",
+    "hiCandidateReviewScope20261211": "2026-12-11: Complete 32-heading draft structure; detailed expansions ch1–3; reviewed ch4–5 qualifications, ch6 models/caveats, ch7 table, ch8 numeric claims. Ch8: 97/36/39%, 6/53; Mercury: 38/43 arcseconds. Restored missing Arabic Bayes factor ratio. 9 display equations, 2 source-equivalent diagrams, 45 references/31-URL parity. Full linguistic review, ledger, live promotion, build and publication remain pending. Promotion and exact live hash capture completed 2026-12-12."
+  },
+  "remaining": [
+    "Complete citation-to-claim and inconclusive external-link follow-up as needed.",
+    "Run a manageable full-site verification/deployment, then verify public Arabic and Hindi pages after publication."
+  ],
+  "limitations": [
+    "Arabic and Hindi are live and AI-ledgered against source hash 4f6b96911b5f4b605c694b21986a41d0da8f2aeb6118f538eb47f209d96bb683 (bridge English 86abef9d4bf8c4e006e5a5ee5428c12f2cd9f3a17c9a513a7c194c8d08ef4f35); target-only Hugo output passed. Full-site build stopped at about 9.6 GB memory, so whole-site deployment/post-publication checks remain open. The targeted generated pages have 14 unique head alternate links; 13 language-switch hreflang anchors are not duplicate alternate links.",
+    "Article progress remains in_progress; the Japanese and English article have substantial section-level records but still need a final full-article/source-reference audit.",
+    "Thai translation is absent; 12 translation files are available.",
+    "Current SHA-256: JA 4f6b96911b5f4b605c694b21986a41d0da8f2aeb6118f538eb47f209d96bb683; EN 6592317b281040b8cef0f8d4b06febca541695f896ce2afb2dfca8f61ff343bd; ES 5658c66108a337111f651fc85fc282d00fda8998656acfc219b7874eca7819ee. Spanish body and bibliography now structurally align with JA/EN (11 H2, 19 H3; 45 bibliography entries and 31 URL set), but link/content verification and independent language review remain incomplete.",
+    "Nine other available translations still need coverage expansion or reconciliation; previous syntax-only repairs do not count as semantic review.",
+    "No build, publication, post-publication check, or human native-language review has been completed.",
+    "Simplified Chinese received AI review only; no native-language editor has reviewed it. External destination health and every citation-to-claim relationship remain incompletely audited; 12 URLs were inconclusive in the earlier probe.",
+    "zh-tw uses AI-assisted OpenCC conversion from reviewed zh-cn with targeted regional terminology corrections; independent Taiwan-native proofreading is outstanding.",
+    "Five AI translation editions are current: EN, ES, zh-cn, zh-tw, and KO; seven available translations remain unreviewed. No native-language human review, site output, publication, or post-publication checks are complete.",
+    "Korean received AI review only; independent native-language review is outstanding."
+  ],
+  "reviewedTranslationCount": 12,
+  "reviewEvidence": "docs/translation-review/post/demarcation-problem-science-pseudoscience-popper-falsifiability-lakatos/review.json",
+  "mechanicalRepairs": {
+    "reviewer": "Codex (AI)",
+    "date": "2026-12-02",
+    "kind": "mechanical_latex_repair",
+    "sourceHash": "4cd7463235e85e2b01e82c924aa290b2ccc2562a66db8c37d4f5ba4b896b98c5",
+    "translations": {
+      "index.ar.md": {
+        "sha256": "60355c547b88a718cca5b362a85adc113b9db443d992355d8bdd41830363d9aa",
+        "scope": "Repaired one broken table-formula escape and the previously identified damaged \\forall, \\text{init}, \\neg O, and \\neg T escapes. Syntax-only repair; no semantic translation review performed."
+      },
+      "index.de.md": {
+        "sha256": "21105295f89ff6593a67218c256d73ab1a6978e727b9a801566169fdcb36065a",
+        "scope": "Repaired one broken table-formula escape and the previously identified damaged \\forall, \\text{init}, \\neg O, and \\neg T escapes. Syntax-only repair; no semantic translation review performed."
+      },
+      "index.fr.md": {
+        "sha256": "e1f3bef948f00861c420cdcdce726a6d7b5f0ffebb0d9146f088c03339c61621",
+        "scope": "Repaired one broken table-formula escape and the previously identified damaged \\forall, \\text{init}, \\neg O, and \\neg T escapes. Syntax-only repair; no semantic translation review performed."
+      },
+      "index.hi.md": {
+        "sha256": "d0291486a908a118c4ede658cc3294e42068e26b78c7898c50e02db85ffc17f2",
+        "scope": "Repaired one broken table-formula escape and the previously identified damaged \\forall, \\text{init}, \\neg O, and \\neg T escapes. Syntax-only repair; no semantic translation review performed."
+      },
+      "index.id.md": {
+        "sha256": "94a2b74daf0f002cab9e5f79c4e6d6df32576e21f9a7106fe44618d91a425c3a",
+        "scope": "Repaired one broken table-formula escape and the previously identified damaged \\forall, \\text{init}, \\neg O, and \\neg T escapes. Syntax-only repair; no semantic translation review performed."
+      },
+      "index.ko.md": {
+        "sha256": "489d6074b3904393dd24fb5a151dee37b65698e65f054bd30a65bcb28438fcc7",
+        "scope": "Repaired one broken table-formula escape and the previously identified damaged \\forall, \\text{init}, \\neg O, and \\neg T escapes. Syntax-only repair; no semantic translation review performed."
+      },
+      "index.pt.md": {
+        "sha256": "fd4f9165ed5d26d286c2bd59387f588e578c1cafd7fc3663be8ca01811b3bcbc",
+        "scope": "Repaired one broken table-formula escape and the previously identified damaged \\forall, \\text{init}, \\neg O, and \\neg T escapes. Syntax-only repair; no semantic translation review performed."
+      },
+      "index.ru.md": {
+        "sha256": "2d1ac3048c1172a6a15e3ada35f100d27896c7dd3417bd4e6d5d4d2a950d8cc5",
+        "scope": "Repaired one broken table-formula escape and the previously identified damaged \\forall, \\text{init}, \\neg O, and \\neg T escapes. Syntax-only repair; no semantic translation review performed."
+      },
+      "index.zh-cn.md": {
+        "sha256": "82615f686f58ae6f198ba86e0f8f591404ab390e0548445431b9c2f9b9b4da18",
+        "scope": "Repaired one broken table-formula escape and the previously identified damaged \\forall, \\text{init}, \\neg O, and \\neg T escapes. Syntax-only repair; no semantic translation review performed."
+      },
+      "index.zh-tw.md": {
+        "sha256": "02bfb489d9487d44dc6394f18db5dfa90699f166672aa622729414567a268443",
+        "scope": "Repaired one broken table-formula escape and the previously identified damaged \\forall, \\text{init}, \\neg O, and \\neg T escapes. Syntax-only repair; no semantic translation review performed."
+      }
+    },
+    "verification": "Checked repaired escape patterns are absent, dollar delimiters are balanced, and git diff --check passes for all ten affected translation files."
+  },
+  "referenceLinkCheck": {
+    "date": "2026-12-02",
+    "reviewer": "Codex (AI)",
+    "referenceCount": 45,
+    "uniqueUrlCount": 31,
+    "editionHashes": {
+      "ja": "4f6b96911b5f4b605c694b21986a41d0da8f2aeb6118f538eb47f209d96bb683",
+      "en": "6592317b281040b8cef0f8d4b06febca541695f896ce2afb2dfca8f61ff343bd",
+      "es": "5658c66108a337111f651fc85fc282d00fda8998656acfc219b7874eca7819ee"
+    },
+    "urlSetParity": "The Japanese, English, and Spanish reference sections have identical sets of 31 unique URLs; Spanish has all 45 entries.",
+    "headProbe": "19 URLs returned HTTP 200; 9 returned HTTP 403 (request blocked/forbidden, so destination status is inconclusive); 3 failed TLS verification because the remote certificate appeared expired to this runtime. No confirmed dead destination from this pass.",
+    "limitations": "HEAD requests only; 403 responses and TLS failures are inconclusive, and a successful status does not verify article claims or target content. Browser/content-level follow-up is required for 12 URLs."
+  },
+  "remainingTranslationCount": 0,
+  "recentPortugueseReview": {
+    "reviewer": "Codex (AI)",
+    "date": "2026-12-10",
+    "kind": "ai",
+    "sourceHash": "4f6b96911b5f4b605c694b21986a41d0da8f2aeb6118f538eb47f209d96bb683",
+    "translationHash": "a4f22424207cca7f64c4efdf81e5e8184e5fda0406482dd670cfe4af0106c4bc",
+    "scope": "Compared complete Portuguese article (introduction, sections 1.1–8.3, chapter 7 table, conclusion) with current Japanese and English editions; checked all 45 references/31 URL set, 9 displayed-equation pairs, and both Mermaid diagrams. Corrected malformed Mermaid code fences.",
+    "limitations": [
+      "AI review only; no independent human native-Portuguese linguistic review has been completed.",
+      "Twelve external destinations were inconclusive in the earlier runtime probe (nine HTTP 403 and three TLS verification errors); browser-level access and content checks remain outstanding.",
+      "The bibliography URL set matches the source editions, but this review does not claim a separate line-by-line audit of every citation-to-claim relationship.",
+      "No generated-site build, visual/browser review, publication, or post-publication check has been performed."
+    ]
+  },
+  "recentGermanPartialReview": {
+    "reviewer": "Codex (AI)",
+    "date": "2026-12-10",
+    "kind": "partial_ai_review_not_ledgered",
+    "source": "post/demarcation-problem-science-pseudoscience-popper-falsifiability-lakatos/index.ja.md",
+    "sourceHash": "4f6b96911b5f4b605c694b21986a41d0da8f2aeb6118f538eb47f209d96bb683",
+    "translation": "post/demarcation-problem-science-pseudoscience-popper-falsifiability-lakatos/index.de.md",
+    "translationHash": "ab0081e3df26a37a36e5aa207c01fdf06130171dbf59add2c1447539f7239522",
+    "scope": "Reconciled the German introduction against the current Japanese and English introductions; corrected the obsolete claim that 17-year-old Popper personally experienced the 1919 eclipse and replaced the outdated opening narrative with the current, qualified account.",
+    "limitations": [
+      "Only the introduction was compared and edited. Sections 1–3 remain a shortened draft; sections 4–8, conclusion, and full bibliography are absent.",
+      "No review-ledger entry was created; German remains unreviewed.",
+      "No native German review, full article comparison, build, publication, or post-publication check."
+    ]
+  },
+  "recentGermanCandidate": {
+    "reviewer": "Codex (AI)",
+    "date": "2026-12-10",
+    "status": "draft_not_published_not_ledgered",
+    "source": "post/demarcation-problem-science-pseudoscience-popper-falsifiability-lakatos/index.en.md",
+    "sourceHash": "5c9afb8dc3d715ab93191bfe7b1c449eba4dbdc9f040fe202714e759e1508b4f",
+    "candidate": "docs/translation-review/post/demarcation-problem-science-pseudoscience-popper-falsifiability-lakatos/index.de.candidate.md",
+    "candidateHash": "bd877db33ec037eda03ecdd20a545753fb2d8b01d2c71967eab0ae3d60283043",
+    "scope": "Generated a complete German working draft from the current English article, preserving source references, formulas, code fences, and article structure. Manually post-edited the introduction and chapter 1 against the current Japanese/English text.",
+    "limitations": [
+      "Chapters 2–8, the conclusion, translated Mermaid labels, and German bibliography presentation still require full semantic and terminology review.",
+      "The candidate was machine-translated using Google Translate and AI-post-edited only in the introduction and chapter 1; no native German proofreader has checked it.",
+      "Candidate remains in docs and has not replaced content/post/.../index.de.md; German is unreviewed and absent from the review ledger.",
+      "No build, publication, or post-publication checks have been performed."
+    ]
+  },
+  "recentGermanCandidateReview": {
+    "reviewer": "Codex (AI)",
+    "date": "2026-12-10",
+    "status": "partial_candidate_review_not_ledgered",
+    "sourceJapaneseHash": "4f6b96911b5f4b605c694b21986a41d0da8f2aeb6118f538eb47f209d96bb683",
+    "bridgeEnglishHash": "5c9afb8dc3d715ab93191bfe7b1c449eba4dbdc9f040fe202714e759e1508b4f",
+    "candidateHash": "36561594b9b0e3ae77b2bd71261d50af27fc2b3a7d06919a4e803f6fd52b7e22",
+    "scope": "Manually post-edited the introduction and chapters 1–5 (sections 1.1–5.3) of the complete German working candidate. Checked the 1919 eclipse qualifications, Popper’s logical examples, basic statements/corroboration/verisimilitude, Duhem–Quine conjunction/disjunction, Neptune/Vulcan figures, Kuhn’s paradigm account, and Lakatos’s hard core/protective belt/heuristics and progressive shifts. Chapter-3 Mermaid labels were localized.",
+    "limitations": [
+      "Chapters 6–8, conclusion, chapter-2 Mermaid labels, bibliography presentation, and full German language review remain outstanding.",
+      "The draft originated from machine translation and received manual AI post-editing through chapter 5 only; no independent native-German proofreader has checked it.",
+      "Candidate remains outside content/ and is not recorded as reviewed in the ledger.",
+      "No build, publication, or post-publication checks."
+    ]
+  },
+  "recentGermanFullReview": {
+    "reviewer": "Codex (AI)",
+    "date": "2026-12-10",
+    "kind": "ai",
+    "sourceHash": "4f6b96911b5f4b605c694b21986a41d0da8f2aeb6118f538eb47f209d96bb683",
+    "bridgeEnglishHash": "5c9afb8dc3d715ab93191bfe7b1c449eba4dbdc9f040fe202714e759e1508b4f",
+    "translationHash": "f4c0b85bdf46f36b607ad0c03c08d5595336c4e3a328c79cfc049ee0f7571f2a",
+    "scope": "Full article: introduction, sections 1.1–8.3, chapter 7 comparison table, conclusion, two localized Mermaid diagrams, nine displayed-equation pairs, and 45 references/31 URL parity. Machine-generated draft was manually post-edited across all sections against the reviewed English bridge.",
+    "limitations": [
+      "AI review only; no independent native-German linguistic review has been completed.",
+      "The English edition was used as the translation bridge; the existing English AI review is tied to the same Japanese source hash. No separate line-by-line German-to-Japanese audit beyond that bridge and the recorded section checks is claimed.",
+      "Twelve external destinations remain inconclusive from the earlier probe (nine HTTP 403 and three TLS verification failures); URL-set parity does not establish destination health or claim-to-citation validity.",
+      "No local generated-site build, visual/browser review, publication, or post-publication verification has yet been completed."
+    ]
+  },
+  "recentFrenchFullReview": {
+    "reviewer": "Codex (AI)",
+    "date": "2026-12-10",
+    "kind": "ai",
+    "sourceHash": "4f6b96911b5f4b605c694b21986a41d0da8f2aeb6118f538eb47f209d96bb683",
+    "translationHash": "37bf7469d0931566e65a69c38e72faeab22dceb781419cc0a1a00a2c24bee829",
+    "candidateHash": "37bf7469d0931566e65a69c38e72faeab22dceb781419cc0a1a00a2c24bee829",
+    "status": "current",
+    "scope": "Complete article: introduction, sections 1.1–8.3, comparison table, conclusion, two localized Mermaid diagrams, nine displayed equation blocks, 45 references and parity of 31 unique URLs. Compared with current Japanese source and reviewed English bridge; corrected identified defects and checked meaning, terminology, mathematics, code applicability, and link-set parity.",
+    "limitations": [
+      "AI review only; no independent native-French proofreader has checked the article.",
+      "The reviewed English edition served as a bridge and is tied to the same current Japanese source hash; no independent external subject-matter review is claimed.",
+      "Twelve URLs remain inconclusive from prior checks (nine HTTP 403 and three TLS verification failures); destination health and claim-to-citation validity are not established.",
+      "No generated-site build, browser rendering, publication, or post-publication verification has been completed."
+    ]
+  },
+  "recentRussianCandidateReview": {
+    "reviewer": "Codex (AI)",
+    "date": "2026-12-10",
+    "status": "partial_candidate_review_not_ledgered",
+    "sourceJapaneseHash": "4f6b96911b5f4b605c694b21986a41d0da8f2aeb6118f538eb47f209d96bb683",
+    "bridgeEnglishHash": "5c9afb8dc3d715ab93191bfe7b1c449eba4dbdc9f040fe202714e759e1508b4f",
+    "candidateHash": "473a220e1d45004cd84b52387bbf3ea6ffaeb3f37b4f79e0d142549a294b3415",
+    "scope": "Generated a complete Russian working candidate from the reviewed English bridge, preserving article structure. Checked H2/H3=11/19, nine displayed equation blocks, two Mermaid diagrams, 45 bibliography items, 31 unique URLs (URL-set parity with Japanese source). Manually post-edited the introduction, chapters 1–3, selected terminology and logical examples, the 30C homeopathy passage, court-case description, replication statistics/HARKing, and conclusion.",
+    "limitations": [
+      "Chapters 4–8 and portions of earlier sections remain machine-translated and have not received complete Russian semantic, terminology, and language review.",
+      "Bibliography remains in source-language form. URL-set parity does not prove destination health or claim-to-source validity.",
+      "Candidate remains under docs/translation-review and has not replaced the live Russian article or been recorded in the review ledger.",
+      "No independent native-Russian proofreader, generated-site build, browser review, publication, or post-publication verification has been completed."
+    ]
+  },
+  "recentRussianFullReview": {
+    "reviewer": "Codex (AI)",
+    "date": "2026-12-10",
+    "status": "live_and_ledgered",
+    "source": "post/demarcation-problem-science-pseudoscience-popper-falsifiability-lakatos/index.ja.md",
+    "sourceHash": "4f6b96911b5f4b605c694b21986a41d0da8f2aeb6118f538eb47f209d96bb683",
+    "translation": "post/demarcation-problem-science-pseudoscience-popper-falsifiability-lakatos/index.ru.md",
+    "translationHash": "9774dbd06d15ba6bdff2c2a2e217d0e015db658c90f059adfb89d34e34caba35",
+    "scope": "Complete Russian article: introduction, sections 1.1–8.3, comparison table, conclusion; compared with the current Japanese source through the reviewed English bridge. Corrected verified errors; checked terminology, nine display-math blocks and inline notation, both Mermaid diagrams, 45 references and exact parity of 31 unique URLs.",
+    "limitations": [
+      "AI review only; no independent native-Russian proofreading.",
+      "The English bridge is tied to the same Japanese source revision; no independent external subject-matter review.",
+      "Twelve URLs remain inconclusive from earlier probes (nine HTTP 403 and three TLS verification failures); URL parity does not establish destination health or citation support.",
+      "Bibliography titles remain in original languages. No generated-site build, browser rendering, publication, or post-publication verification has been completed."
+    ],
+    "evidence": "docs/translation-review/post/demarcation-problem-science-pseudoscience-popper-falsifiability-lakatos/review.json"
+  },
+  "recentIndonesianCandidate": {
+    "reviewer": "Codex (AI)",
+    "date": "2026-12-11",
+    "status": "reviewed_ai_live_pending_build_and_publication",
+    "source": "post/demarcation-problem-science-pseudoscience-popper-falsifiability-lakatos/index.en.md",
+    "sourceHash": "86abef9d4bf8c4e006e5a5ee5428c12f2cd9f3a17c9a513a7c194c8d08ef4f35",
+    "candidate": "docs/translation-review/post/demarcation-problem-science-pseudoscience-popper-falsifiability-lakatos/index.id.candidate.md",
+    "candidateHash": "ddfc8e06a87b3161064cc1fef6a565d79b1637d8932a050f7bb657cd47b41c20",
+    "scope": "Generated a complete Indonesian working candidate from the current reviewed English edition. Structural comparison: 32 headings, nine displayed-equation pairs, four fenced blocks including two Mermaid diagrams with preserved graph edges, 45 bibliography entries, and exact parity of 31 unique URLs. Spot-edited confirmed semantic/terminology errors in the introduction, chapters 1–8, comparison table, and conclusion, including Hume/verificationism, Popper falsifiability/corroboration, Duhem–Quine logic, selected Kuhn/Lakatos/Feyerabend concepts, the Overton ruling, replication metrics wording, and HARKing/p-hacking. Further corrected the potential-falsifier set to non-empty (the prior machine translation had reversed this condition), Einstein eclipse deflection wording/units, Newtonian corpuscle terminology, and accidental URL slug mutation. On 2026-12-11, continued targeted semantic editing in sections 3.1–3.2, 4.1, and 6.1–6.3: corrected the initial-condition disjunct, Neptune/Uranus assumptions and Mercury units, Popperian testability, Feyerabend/Galileo wording, Laudan’s single-condition objection, and Bayesian likelihood/odds terms. On 2026-12-11, further reviewed sections 4.1, 6.2–6.3, and 8.1–8.3, correcting the bread exception example, Laudan terminology, homeopathy/cluster-model phrasing, Bayesian posterior odds, court-clause consistency, replication-practice labels, and multiverse/Planck-scale wording. On 2026-12-11, also rechecked chapters 4.2–4.3 and 5.1–5.3, correcting Kuhn’s normal-science/puzzle-solving qualifications and Lakatos’s core/belt, heuristics, and progressive/degenerating problemshift wording. On 2026-12-11, rechecked chapter 1 against Japanese and English: clarified Humean appeal to past regularity and finite-observation limits on universal verification; refined Indonesian terminology. Rechecked chapter 2: localized the official opposition phrase, clarified Popper child-rescue contrast, and refined the logical/falsifiability wording. Rechecked chapter 7 and the conclusion: corrected the question about observations that count against a claim, the Kuhnian normal-science label, the Duhem–Quine table wording, and the conclusion's account of revisability and institutional criticism. On 2026-12-11, rechecked chapter 3 against the English edition: refined the rendering of initial/boundary conditions, the Uranus anomaly, and Mercury perihelion precession; corrected the Indonesian term for the relativistic contribution and clarified why Vulcan remained unconfirmed. Formula, diagram, and URL content were preserved. On 2026-12-11, completed a semantic pass over chapters 4–5 against the English edition: clarified the historical account and incommensurability for Kuhn, and corrected the Lakatos hard-core policy, positive heuristic, progressive problemshift, and Neptune example. Candidate remains a draft pending full-section audit. On 2026-12-11, rechecked chapter 6: refined the Indonesian rendering of Laudan epistemic-warrant objection and the meaning of a claim failing a test; improved pluralist-cluster and post hoc Bayesian terminology. No formulas or Mermaid structure changed. On 2026-12-11, rechecked chapter 8 against English: corrected the replication-rate sentence so 36%, 39%, and effect-size figures are clearly distinct measures, and removed a remaining untranslated multiverse reference. The chapter remains candidate text pending full article review. Full AI semantic comparison is complete for the candidate article; it has been copied into the live Indonesian content file and recorded as an AI review against the exact Japanese source and translation revisions.",
+    "limitations": [
+      "AI review only; no independent native-Indonesian editor has reviewed idiom, register, or terminology.",
+      "Bibliography entry and URL parity were checked, but external destination health and every citation-to-claim relation remain unaudited; twelve URLs remain inconclusive (nine HTTP 403 and three runtime TLS verification failures).",
+      "No generated-site build, browser review, publication, or post-publication verification has been completed."
+    ]
+  },
+  "recentArabicCandidate": {
+    "reviewer": "Codex (AI)",
+    "date": "2026-12-11",
+    "status": "live_and_ledgered_ai_reviewed_target_build_passed_pending_full_site_deploy",
+    "source": "post/demarcation-problem-science-pseudoscience-popper-falsifiability-lakatos/index.en.md",
+    "sourceHash": "86abef9d4bf8c4e006e5a5ee5428c12f2cd9f3a17c9a513a7c194c8d08ef4f35",
+    "candidate": "docs/translation-review/post/demarcation-problem-science-pseudoscience-popper-falsifiability-lakatos/index.ar.candidate.md",
+    "candidateHash": "89bd79f4b029c7c66052df4f7cb7daf8b20a7accbc2c53a8f1bdd1029f0b14e8",
+    "scope": "Full-structure translation draft (32 headings). Expanded chapters 1–3 including all named subsections/cases; translated source-aligned equations and both Mermaid diagrams. Compared chapters 4.1–5.3 for methodological qualifications; checked chapter 6’s Feyerabend/Laudan/cluster/Bayesian caveats and chapter 7 table structure; checked chapter 8 key legal and replication/physics figures. Arabic Bayesian likelihood-ratio formula was restored. Snapshot: 9 display equations, 2 source-equivalent diagrams with matching nodes/edges, 45 references and exact 31-URL parity. Targeted Hugo build passed 2026-12-12. Generated HTML checked: language/dir, canonical URL, 12/20/2 article H2/H3/H4, two Mermaid source blocks, 14 unique alternate-link tags, and 13 separate language-switch links.",
+    "limitations": [
+      "AI review only; independent native-language proofreading is outstanding.",
+      "Twelve bibliography destinations remain inconclusive (9 HTTP 403, 3 TLS errors); every citation-to-claim relation was not audited line by line.",
+      "Targeted Hugo build succeeded. Full-site build was stopped after memory use reached approximately 9.6 GB; no full-site deployment or post-publication check has occurred.",
+      "Browser-side KaTeX and Mermaid rendering was not visually inspected."
+    ],
+    "live": "post/demarcation-problem-science-pseudoscience-popper-falsifiability-lakatos/index.ar.md",
+    "liveHash": "fa2e1f4b9b5f9f271e167710121f81add334f2e1c331497ffbbc93a4972b60f9",
+    "reviewDate": "2026-12-12"
+  },
+  "recentHindiCandidate": {
+    "reviewer": "Codex (AI)",
+    "date": "2026-12-11",
+    "status": "live_and_ledgered_ai_reviewed_target_build_passed_pending_full_site_deploy",
+    "source": "post/demarcation-problem-science-pseudoscience-popper-falsifiability-lakatos/index.en.md",
+    "sourceHash": "86abef9d4bf8c4e006e5a5ee5428c12f2cd9f3a17c9a513a7c194c8d08ef4f35",
+    "candidate": "docs/translation-review/post/demarcation-problem-science-pseudoscience-popper-falsifiability-lakatos/index.hi.candidate.md",
+    "candidateHash": "e77b3cb801b73d17887bccbd1e921770a2f33a0a43893743dc4a879fe3085ca8",
+    "scope": "Full-structure translation draft (32 headings). Expanded chapters 1–3 including all named subsections/cases; translated source-aligned equations and both Mermaid diagrams. Compared chapters 4.1–5.3 for methodological qualifications; checked chapter 6’s Feyerabend/Laudan/cluster/Bayesian caveats and chapter 7 table structure; checked chapter 8 key legal and replication/physics figures. Arabic Bayesian likelihood-ratio formula was restored. Snapshot: 9 display equations, 2 source-equivalent diagrams with matching nodes/edges, 45 references and exact 31-URL parity. Targeted Hugo build passed 2026-12-12. Generated HTML checked: language/dir, canonical URL, 12/20/2 article H2/H3/H4, two Mermaid source blocks, 14 unique alternate-link tags, and 13 separate language-switch links.",
+    "limitations": [
+      "AI review only; independent native-language proofreading is outstanding.",
+      "Twelve bibliography destinations remain inconclusive (9 HTTP 403, 3 TLS errors); every citation-to-claim relation was not audited line by line.",
+      "Targeted Hugo build succeeded. Full-site build was stopped after memory use reached approximately 9.6 GB; no full-site deployment or post-publication check has occurred.",
+      "Browser-side KaTeX and Mermaid rendering was not visually inspected."
+    ],
+    "live": "post/demarcation-problem-science-pseudoscience-popper-falsifiability-lakatos/index.hi.md",
+    "liveHash": "21dc501c27d806cf21934c00d8fc2683ddf517c7aa079255521b4899259b70b3",
+    "reviewDate": "2026-12-12"
+  },
+  "recentFactualCrossCheck20261211": {
+    "reviewer": "Codex (AI)",
+    "date": "2026-12-11",
+    "sourceEdition": "post/demarcation-problem-science-pseudoscience-popper-falsifiability-lakatos/index.en.md",
+    "sourceHash": "86abef9d4bf8c4e006e5a5ee5428c12f2cd9f3a17c9a513a7c194c8d08ef4f35",
+    "scope": "Spot-checked high-risk numerical claims reused by the Arabic and Hindi drafts: the 2015 psychology replication study (100 studies in three journals; 36% significant replications; 39% subjective replication judgments; mean effect about half), Begley/Ellis (6 of 53), the 1919 eclipse data-set account, and Mercury’s historical ~38/~43 arcsecond values. The first, second, and Mercury figures match the linked primary/authoritative summaries. The eclipse datasets remain historically debated; the article explicitly qualifies the accepted/excluded data and does not present the result as mechanically decisive.",
+    "sources": [
+      "https://pubmed.ncbi.nlm.nih.gov/26315443/",
+      "https://www.bmj.com/content/344/bmj.e2555.full",
+      "https://revistapesquisa.fapesp.br/en/when-light-bent-2/",
+      "https://iopscience.iop.org/article/10.1086/124248/pdf"
+    ],
+    "limitations": [
+      "Spot-check only; not a complete review of all 45 bibliography items or every citation-to-claim relation.",
+      "9 reference destinations were previously HTTP 403 and 3 TLS failures, so destination health remains inconclusive for those URLs."
+    ]
+  },
+  "recentTargetedBuildCheck20261212": {
+    "reviewer": "Codex (AI)",
+    "date": "2026-12-12",
+    "command": "hugo --minify --contentDir <temporary content containing the priority article bundle> --destination <temporary output> --cleanDestinationDir",
+    "status": "passed_for_target_article_bundle",
+    "results": [
+      "Arabic page generated at /ar/p/<slug>/ with lang=ar dir=rtl and expected canonical URL.",
+      "Hindi page generated at /hi/p/<slug>/ with lang=hi dir=ltr and expected canonical URL.",
+      "Both generated article bodies have 12 H2, 20 H3, 2 H4, and exactly two Mermaid source blocks; KaTeX resources are present.",
+      "Each page has 14 unique <link rel=\"alternate\" hreflang> tags for 13 languages plus x-default, and 13 separate sidebar <a hreflang> links. Earlier total-attribute count of 27 incorrectly combined those different elements.",
+      "Target-only build emitted expected missing search/archive/JSON-home warnings because only one post bundle was mounted; it also reported existing Portuguese i18n key warnings."
+    ],
+    "limitations": [
+      "Full-site build was interrupted after Hugo memory rose to ~9.6 GB; it did not finish.",
+      "No browser rendering, deployment, or post-publication check."
+    ]
+  },
+  "recentHreflangOutputCheck20261212": {
+    "reviewer": "Codex (AI)",
+    "date": "2026-12-12",
+    "result": "No duplicate head alternate tags in generated target pages. The 27 total hreflang attributes comprise 14 head link tags (13 unique language codes plus x-default) and 13 sidebar language-switch anchors."
+  },
+  "controlCharacterFollowup20261215": {
+    "reviewer": "Codex (AI)",
+    "scope": "Restored \\forall in affected translations.",
+    "files": [
+      "post/demarcation-problem-science-pseudoscience-popper-falsifiability-lakatos/index.ar.md",
+      "post/demarcation-problem-science-pseudoscience-popper-falsifiability-lakatos/index.hi.md"
+    ],
+    "browserReport": "docs/translation-review/post/demarcation-problem-science-pseudoscience-popper-falsifiability-lakatos/browser-report-supplement-20261215.json"
+  },
+  "buildEvidence": "docs/translation-review/post/demarcation-problem-science-pseudoscience-popper-falsifiability-lakatos/render-2026-12-16.json"
+}

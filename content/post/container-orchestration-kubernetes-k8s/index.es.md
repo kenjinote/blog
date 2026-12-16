@@ -10,7 +10,7 @@ image: eyecatch.jpg
 
 ## Introducción: ¿Por qué "solo contenedores" no es suficiente?
 
-En el desarrollo de software moderno, la tecnología de contenedores representada por Docker se ha convertido en una existencia indispensable. Al empaquetar una aplicación y sus dependencias en una única imagen, los contenedores resuelven el antiguo problema de "funcionaba en el entorno de desarrollo pero no en el de producción", aportando una "portabilidad" abrumadora.
+Los contenedores empaquetan una aplicación y sus dependencias en una imagen, lo que puede facilitar la reproducción del entorno de ejecución. No eliminan diferencias como el kernel del host o los servicios externos, ni garantizan un comportamiento idéntico en desarrollo y producción.
 
 Sin embargo, a medida que los sistemas crecen y se adoptan arquitecturas de microservicios, surge la necesidad de operar y gestionar cientos o miles de contenedores. Es aquí donde nos enfrentamos a desafíos de gestión de clústeres como los siguientes:
 
@@ -26,9 +26,9 @@ Con Docker por sí solo (o docker-compose en un solo host), es difícil satisfac
 
 ## Los orígenes de Kubernetes: el sistema interno de Google "Borg"
 
-La abrumadora madurez y escalabilidad de Kubernetes se derivan del sistema interno de Google, "Borg". Para respaldar servicios como el motor de búsqueda, Gmail y YouTube, que tienen miles de millones de usuarios, Google lanzaba y gestionaba miles de millones de contenedores cada semana. Basándose en la filosofía de diseño y la experiencia operativa de Borg, que era su núcleo, Kubernetes fue rediseñado desde cero como código abierto.
+Kubernetes recibió la influencia de la experiencia con Borg, el gestor de clústeres interno de Google, y se publicó como proyecto de código abierto en 2014. No es Borg hecho público ni una simple reimplementación. Se omite la cifra repetida de «miles de millones de contenedores por semana» porque no define claramente su alcance ni cómo se cuentan.
 
-Uno de los paradigmas más importantes que los desarrolladores de Borg introdujeron en Kubernetes es el concepto de "API Declarativa (Declarative API)" y "Bucle de Reconciliación (Reconciliation Loop)".
+La experiencia operativa con Borg y Omega forma parte de los antecedentes de Kubernetes. En Kubernetes, los usuarios declaran el estado deseado mediante objetos de la API y los controladores ajustan continuamente el estado observado para acercarlo a ese objetivo.
 
 ### Filosofía de diseño de la API Declarativa (Estado Deseado)
 
@@ -46,62 +46,67 @@ Kubernetes se compone principalmente de dos partes principales: el **Control Pla
 
 ```mermaid
 graph TD
-    subgraph Control_Plane ["Control Plane (Master)"]
+    subgraph Control_Plane ["Control Plane"]
         API["kube-apiserver"]
-        ETCD["etcd (Key-Value Store)"]
+        ETCD["etcd (API data store)"]
         SCHED["kube-scheduler"]
         CM["kube-controller-manager"]
-        API -- "Read/Write" --> ETCD
+        API -- "Read/Write API data" --> ETCD
         API -- "Watch" --> SCHED
         API -- "Watch" --> CM
     end
 
     subgraph Worker_Node_1 ["Worker Node 1"]
         KLET1["kubelet"]
-        KPRX1["kube-proxy"]
-        POD1["Pod (Containers)"]
-        KLET1 -- "Manage" --> POD1
+        CRI1["CRI runtime"]
+        PROXY1["kube-proxy or network equivalent"]
+        POD1["Pod"]
+        API -- "Pod spec / status" --> KLET1
+        KLET1 -- "CRI" --> CRI1
+        CRI1 --> POD1
+        API -- "Service / EndpointSlice state" --> PROXY1
     end
 
     subgraph Worker_Node_2 ["Worker Node 2"]
         KLET2["kubelet"]
-        KPRX2["kube-proxy"]
-        POD2["Pod (Containers)"]
-        KLET2 -- "Manage" --> POD2
+        CRI2["CRI runtime"]
+        PROXY2["kube-proxy or network equivalent"]
+        POD2["Pod"]
+        API -- "Pod spec / status" --> KLET2
+        KLET2 -- "CRI" --> CRI2
+        CRI2 --> POD2
+        API -- "Service / EndpointSlice state" --> PROXY2
     end
-
-    API -- "Communicate" --> KLET1
-    API -- "Communicate" --> KLET2
 ```
 
 ### Control Plane: el cerebro del clúster
 
-El Control Plane es un grupo de componentes que rige el control de todo el clúster. Por lo general, se compone de múltiples servidores para garantizar una alta disponibilidad.
+El Control Plane reúne los componentes que exponen y almacenan el estado de la API del clúster y coordinan las cargas mediante bucles de control. Un clúster pequeño o de aprendizaje puede tener un único nodo de Control Plane; una configuración de alta disponibilidad puede distribuir estos componentes entre varios nodos.
 
 #### 1. kube-apiserver
-Es el punto de entrada para todas las comunicaciones de Kubernetes. Los comandos `kubectl` (solicitudes de API) de los usuarios y las comunicaciones entre componentes internos pasan a través de este API Server. Realiza autenticación, autorización, validación de solicitudes, y lee/escribe datos en etcd, que se describe a continuación.
+Este componente expone la API de Kubernetes. kubectl y los componentes del clúster usan solicitudes a la API para consultar y modificar objetos. El API Server autentica, autoriza y valida las solicitudes, y persiste los datos de la API en etcd.
 
 #### 2. etcd
-Es un almacén clave-valor distribuido y de alta disponibilidad. Es la única base de datos que guarda persistentemente "todos los estados (metadatos, configuraciones, estado de ejecución)" del clúster de Kubernetes. La pérdida de datos de etcd significa la muerte del clúster, por lo que requiere copias de seguridad estrictas.
+Un almacén de clave-valor coherente y de alta disponibilidad para los datos persistentes de la API de Kubernetes. Los datos de Secret no se cifran en etcd de forma predeterminada: habilita el cifrado en reposo, aplica RBAC con privilegios mínimos y protege las copias de seguridad de etcd.
 
 #### 3. kube-scheduler
-Detecta los Pods recién creados (a los que aún no se les ha asignado un nodo) y calcula el estado de los recursos de cada Worker Node (CPU, memoria, disco, etc.) y las restricciones especificadas por el usuario (por ejemplo, querer colocar este Pod en un nodo con GPU, o en un nodo diferente a un Pod específico), para asignar el nodo óptimo.
+kube-scheduler observa los Pods que aún no tienen un nodo asignado. Filtra nodos según las solicitudes de recursos y las restricciones de ubicación, puntúa los candidatos viables y selecciona uno. No garantiza que sea el nodo «óptimo» en sentido matemático.
 
 #### 4. kube-controller-manager
-Es una colección de varios controladores que supervisan el estado dentro del clúster y cierran la brecha entre el Estado Deseado (Desired State) y el Estado Actual (Current State) (ejecutando bucles de reconciliación). Por ejemplo, incluye el Node Controller (detección de caída de nodos), ReplicaSet Controller (mantenimiento de un número específico de Pods en ejecución) y Endpoint Controller (vinculación de Services con Pods).
+kube-controller-manager ejecuta varios controladores. Entre ellos están Node Controller, ReplicaSet Controller y EndpointSlice Controller, que mantiene actualizados los datos de endpoints de Services y Pods. Los controladores usan el API Server para acercar el estado observado al estado deseado.
 
 ### Worker Node: el entorno de ejecución de las cargas de trabajo
 
 Un Worker Node es un servidor donde realmente se ejecutan los contenedores de las aplicaciones (Pods).
 
 #### 1. kubelet
-Es el "agente" que se ejecuta en cada nodo. Recibe instrucciones del API Server y ordena al tiempo de ejecución del contenedor que inicie o detenga los contenedores. Además, realiza comprobaciones de estado de los contenedores (Liveness Probes y Readiness Probes) e informa periódicamente sobre el estado de su nodo y los Pods en ejecución al API Server.
+Es un agente en cada nodo que concilia las especificaciones de los Pods con los contenedores que realmente se ejecutan allí. Usa CRI para comunicarse con el runtime e informa del estado del nodo y los Pods al API Server. También ejecuta probes: un fallo de liveness puede reiniciar un contenedor; un fallo de readiness lo retira del tráfico del Service.
 
 #### 2. kube-proxy
-Es un proxy de red que se ejecuta en cada nodo y realiza el concepto abstracto de "Service" de Kubernetes a nivel de red. Manipulando iptables o IPVS, enruta y balancea la carga del tráfico desde dentro y fuera del clúster hacia los Pods apropiados.
+kube-proxy administra reglas en cada nodo para dirigir el tráfico de las IP virtuales de los Services a los endpoints adecuados; puede usar iptables o nftables. No es obligatorio en todos los clústeres: una implementación de red equivalente puede sustituirlo. El modo IPVS se declaró obsoleto en Kubernetes 1.35.
 
 #### 3. Container Runtime
-Es el software que ejecuta realmente los procesos de los contenedores. Inicialmente se usaba Docker (dockershim), pero hoy en día se utilizan habitualmente opciones compatibles con CRI (Container Runtime Interface) como containerd y CRI-O.
+kubelet se comunica mediante Container Runtime Interface (CRI) con un runtime como containerd o CRI-O para ejecutar los contenedores de los Pods. Kubernetes eliminó dockershim, integrado en el proyecto, en v1.24. Si se usa Docker Engine como runtime, una opción es el adaptador compatible con CRI cri-dockerd.
 
 ---
 
@@ -114,20 +119,29 @@ Es para "ejecutar múltiples procesos fuertemente acoplados en el mismo entorno"
 
 Un solo Pod puede contener uno o más contenedores. Un grupo de contenedores dentro del mismo Pod comparte lo siguiente:
 - **Espacio de nombres de red (Network Namespace)**: La misma dirección IP y espacio de puertos (pueden comunicarse entre sí a través de localhost).
-- **Volúmenes de almacenamiento (Storage Volumes)**: Montan el mismo volumen de disco, permitiendo compartir archivos.
+- **Volúmenes de almacenamiento (Storage Volumes)**: Los contenedores de un Pod pueden compartir datos si el manifiesto define un volumen y lo monta en cada contenedor que lo necesite. Los volúmenes no se montan automáticamente en todos los contenedores.
 
 ### Patrón Sidecar
 
 El mayor beneficio que ha traído el concepto de Pod es la realización de patrones de diseño de contenedores como el **Patrón Sidecar**.
 Sin modificar el contenedor principal de la aplicación, puedes añadir un "contenedor sidecar" en el mismo Pod para realizar tareas auxiliares (reenvío de registros, cifrado de tráfico o proxies, sincronización de datos, etc.).
 
-Por ejemplo, en una malla de servicios (Service Mesh como Istio), se inyecta un proxy Envoy como sidecar en todos los Pods, logrando un control de tráfico avanzado y cifrado TLS mutuo sin que la aplicación principal se dé cuenta.
+En el modo sidecar de una malla de servicios, se puede añadir a los Pods un proxy como Envoy para gestionar el tráfico o proporcionar TLS mutuo sin cambiar el código de la aplicación. Los sidecars no son obligatorios en todas las mallas; también existen diseños sin sidecar.
 
 ---
 
+## Documentación oficial
+
+- [Arquitectura de Kubernetes](https://kubernetes.io/docs/concepts/architecture/)
+- [Controladores](https://kubernetes.io/docs/concepts/architecture/controller/)
+- [Pods](https://kubernetes.io/docs/concepts/workloads/pods/)
+- [Entornos de ejecución de contenedores](https://kubernetes.io/docs/setup/production-environment/container-runtimes/)
+- [Buenas prácticas para Secrets](https://kubernetes.io/docs/concepts/security/secrets-good-practices/)
+- [Services y proxies](https://kubernetes.io/docs/reference/networking/virtual-ips/)
+- [Borg y Kubernetes](https://kubernetes.io/blog/2015/04/borg-predecessor-to-kubernetes/)
+
 ## Conclusión: abstracción de infraestructura y ecosistema
 
-Kubernetes ha ido más allá de ser una simple herramienta de gestión de contenedores para evolucionar hacia el "sistema operativo de la era nativa de la nube" que abstrae toda la infraestructura en la nube. Los desarrolladores pueden operar la infraestructura a través de una API de Kubernetes común, ya sea que la base sea AWS, GCP o local (on-premise).
 
-Se ha formado un ecosistema gigante en torno a Kubernetes, que incluye gestión de paquetes con Helm, GitOps con ArgoCD o Flux, y monitorización con Prometheus.
-Su curva de aprendizaje no es en absoluto suave, pero al comprender su robusta arquitectura derivada de Borg y su filosofía de diseño declarativa, debería convertirse en un arma poderosa para operar de manera estable sistemas grandes y complejos.
+Kubernetes es una plataforma para gestionar de forma declarativa cargas de trabajo en contenedores. Su API común puede facilitar el traslado entre entornos, pero no elimina las diferencias de almacenamiento, red, identidad ni operación. La portabilidad depende también de las funciones específicas del proveedor y del diseño del sistema.
+Herramientas como Helm, Argo CD o Flux y Prometheus forman un ecosistema amplio. Kubernetes también implica costes de aprendizaje y operación, por lo que conviene evaluar si se ajusta a la escala y las necesidades de la carga de trabajo.

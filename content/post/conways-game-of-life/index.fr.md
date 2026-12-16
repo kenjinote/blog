@@ -1,6 +1,5 @@
 ---
 title: "Le jeu de la vie de Conway : Un automate cellulaire où la complexité de la vie émerge de règles simples"
-date: "2026-09-24T19:44:38+09:00"
 description: "Le \"Jeu de la vie de Conway\" est un automate cellulaire incroyable qui produit des comportements complexes semblables à ceux de la vie à partir de seulement quatre règles simples. Cet article explore en profondeur son contexte mathématique, ses règles détaillées, ses modèles célèbres et des exemples d'implémentation."
 slug: "conways-game-of-life"
 date: 2026-09-15T10:00:00+09:00
@@ -16,14 +15,14 @@ tags:
 
 ## 1. Qu'est-ce que le jeu de la vie de Conway ?
 
-Le **Jeu de la vie de Conway** ([Conway's Game of Life](https://kenji.blog/fr/p/conways-game-of-life/)) est un type d'**automate cellulaire** conçu par le mathématicien britannique John Horton Conway en 1970. Bien qu'il s'appelle un jeu, c'est un « jeu à zéro joueur », ce qui signifie que son évolution est déterminée par son état initial, ne nécessitant aucune intervention supplémentaire.
+Le jeu de la vie de Conway est un automate cellulaire conçu par le mathématicien britannique John Horton Conway. Martin Gardner l’a présenté à un large public dans le numéro d’octobre 1970 de *Scientific American*. Après la définition de l’état initial, les générations évoluent selon les règles sans intervention des joueurs.
 
 Le plus grand attrait de ce système réside dans le fait que **des comportements complexes et imprévisibles semblables à la vie (émergence) sont générés à partir de règles déterministes extrêmement simples**.
 
 ## 2. Règles du jeu de la vie
 
-Le jeu de la vie se déroule sur une grille bidimensionnelle infinie. Chaque grille est appelée une « cellule », qui peut être dans l'un des deux états : « Vivante » ou « Morte ».
-L'état de chaque cellule dans la génération (étape) suivante est déterminé en fonction des états de ses 8 cellules environnantes (voisinage de Moore).
+Le jeu de la vie se déroule sur une grille bidimensionnelle non bornée. Chaque position de la grille est une cellule, qui peut être vivante ou morte.
+L’état de chaque cellule à la génération suivante dépend de celui de ses huit voisines (voisinage de Moore).
 
 Il n'y a que quatre règles :
 
@@ -37,6 +36,8 @@ Il n'y a que quatre règles :
    Toute cellule vivante avec plus de trois voisines vivantes meurt à la génération suivante, en raison de la surpopulation.
 
 En exprimant cela mathématiquement, soit l'état d'une cellule $(x, y)$ au temps $t$, $S_{t}(x, y) \in \{0, 1\}$, et le nombre de voisines vivantes $N$.
+
+Toutes les cellules sont mises à jour simultanément à partir du seul état de la génération précédente.
 
 $$
 N = \sum_{i=-1}^{1} \sum_{j=-1}^{1} S_{t}(x+i, y+j) - S_{t}(x, y)
@@ -83,13 +84,15 @@ Modèles qui se déplacent dans l'espace tout en conservant leur forme.
 
 ## 4. Importance en informatique : Complétude de Turing
 
-L'une des propriétés surprenantes du jeu de la vie est qu'il est **Turing complet**. En d'autres termes, étant donné une grille suffisamment grande et un état initial approprié, tout algorithme qui peut être calculé par un ordinateur moderne peut être simulé sur ce jeu de la vie.
+Le modèle standard du jeu de la vie sur une grille non bornée est complet au sens de Turing : des motifs adaptés peuvent simuler un calcul universel. Un plateau fini de taille fixe ne comporte qu’un nombre fini d’états et n’est pas universel à lui seul.
 
 Il a été prouvé mathématiquement que des opérations logiques peuvent être effectuées en utilisant des planeurs comme signaux et en plaçant des vies stables comme circuits logiques (portes ET, portes OU, portes NON, etc.).
 
 ## 5. Exemple d'implémentation en Python
 
 Le jeu de la vie est également très populaire comme exercice de programmation. Voici un exemple d'implémentation simple utilisant Python et NumPy.
+
+La théorie ci-dessus suppose une grille non bornée. L’exemple suivant utilise un plateau fini de 50 × 50 avec des conditions toroïdales : les bords supérieur et inférieur sont reliés, tout comme les bords gauche et droit. Les cellules de part et d’autre d’un bord sont voisines ; la simulation diffère donc du modèle non borné.
 
 ```python
 import numpy as np
@@ -132,6 +135,13 @@ ani = animation.FuncAnimation(fig, update, fargs=(img, grid, N),
 plt.show()
 ```
 
+## Références
+
+- [La présentation de Martin Gardner dans Scientific American (1970)](https://www.ibiblio.org/lifepatterns/october1970.html)
+- [Circuits logiques formellement vérifiés dans le jeu de la vie](https://arxiv.org/abs/2504.00263)
+- [Référence NumPy pour `random.choice`](https://numpy.org/doc/stable/reference/random/generated/numpy.random.choice.html)
+- [Référence Matplotlib pour `FuncAnimation`](https://matplotlib.org/stable/api/_as_gen/matplotlib.animation.FuncAnimation.html)
+
 ## 6. Conclusion
 
-[Le jeu de la vie de Conway](https://kenji.blog/fr/p/conways-game-of-life/) est l'un des exemples les plus beaux et les plus intuitifs d'**émergence**, où la complexité est générée à partir de règles simples. Situé aux frontières des mathématiques, de l'informatique, de la physique et de la biologie, ce modèle continue de fournir une métaphore puissante pour notre compréhension des concepts de « vie » et de « calcul ».
+Le jeu de la vie de Conway est l'un des exemples les plus beaux et les plus intuitifs d'**émergence**, où la complexité est générée à partir de règles simples. Situé aux frontières des mathématiques, de l'informatique, de la physique et de la biologie, ce modèle continue de fournir une métaphore puissante pour notre compréhension des concepts de « vie » et de « calcul ».

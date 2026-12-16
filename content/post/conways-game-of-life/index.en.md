@@ -1,6 +1,5 @@
 ---
 title: "Conway's Game of Life: A Cellular Automaton Where Life-Like Complexity Emerges from Simple Rules"
-date: "2026-09-24T19:44:38+09:00"
 description: "\"Conway's Game of Life\" is an incredible cellular automaton that produces life-like complex behaviors from just four simple rules. This article deeply explores its mathematical background, detailed rules, famous patterns, and implementation examples."
 slug: "conways-game-of-life"
 date: 2026-09-15T10:00:00+09:00
@@ -14,16 +13,16 @@ tags:
   - "Python"
 ---
 
-## 1. What is [Conway's Game of Life](https://kenji.blog/en/p/conways-game-of-life/)?
+## 1. What is Conway's Game of Life?
 
-**[Conway's Game of Life](https://kenji.blog/en/p/conways-game-of-life/)** is a type of **cellular automaton** devised by the British mathematician John Horton Conway in 1970. Although it is called a game, it is a "zero-player game," meaning that its evolution is determined by its initial state, requiring no further input.
+Conway’s Game of Life is a cellular automaton devised by British mathematician John Horton Conway. Martin Gardner introduced it to a wide audience in the October 1970 issue of *Scientific American*. Despite the name, once an initial state is set, generations advance by rules without player input.
 
 The greatest appeal of this system lies in the fact that **unpredictable and complex life-like behaviors (emergence) are generated from extremely simple deterministic rules**.
 
 ## 2. Rules of the Game of Life
 
-The Game of Life unfolds on an infinite two-dimensional grid. Each grid is called a "cell," which can be in one of two states: "Alive" or "Dead".
-The state of each cell in the next generation (step) is determined based on the states of its 8 surrounding cells (Moore neighborhood).
+The Game of Life takes place on an unbounded two-dimensional grid. Each position on the grid is a cell, and every cell is either alive or dead.
+Each cell’s state in the next generation depends on the states of its eight neighboring cells (the Moore neighborhood).
 
 There are only four rules:
 
@@ -37,6 +36,8 @@ There are only four rules:
    Any live cell with more than three live neighbors dies in the next generation, as if by overpopulation.
 
 Expressing this mathematically, let the state of a cell $(x, y)$ at time $t$ be $S_{t}(x, y) \in \{0, 1\}$, and the number of living neighbors be $N$.
+
+All cells update simultaneously using only the previous generation’s state.
 
 $$
 N = \sum_{i=-1}^{1} \sum_{j=-1}^{1} S_{t}(x+i, y+j) - S_{t}(x, y)
@@ -83,13 +84,15 @@ Patterns that move through space while maintaining their shape.
 
 ## 4. Significance in Computer Science: Turing Completeness
 
-One of the surprising properties of the Game of Life is that it is **Turing complete**. In other words, given an appropriately large grid and initial state, any algorithm that can be computed by a modern computer can be simulated on this Game of Life.
+The standard Game of Life on an unbounded grid is Turing-complete: suitable patterns can simulate universal computation. A fixed finite board has only finitely many states and is not universal by itself.
 
 It has been mathematically proven that logical operations can be performed by using gliders as signals and placing still lifes as logic circuits (AND gates, OR gates, NOT gates, etc.).
 
 ## 5. Implementation Example in Python
 
 The Game of Life is also very popular as a programming exercise. Here is a simple implementation example using Python and NumPy.
+
+The theory above assumes an unbounded grid. The example below uses a finite 50 × 50 board with toroidal boundaries: top and bottom connect, as do left and right. Cells across an edge count as neighbors, so this simulation differs from the unbounded-plane model.
 
 ```python
 import numpy as np
@@ -132,6 +135,13 @@ ani = animation.FuncAnimation(fig, update, fargs=(img, grid, N),
 plt.show()
 ```
 
+## References
+
+- [Martin Gardner’s 1970 introduction in Scientific American](https://www.ibiblio.org/lifepatterns/october1970.html)
+- [Formally verified logic circuits in the Game of Life](https://arxiv.org/abs/2504.00263)
+- [NumPy `random.choice` reference](https://numpy.org/doc/stable/reference/random/generated/numpy.random.choice.html)
+- [Matplotlib `FuncAnimation` reference](https://matplotlib.org/stable/api/_as_gen/matplotlib.animation.FuncAnimation.html)
+
 ## 6. Conclusion
 
-[Conway's Game of Life](https://kenji.blog/en/p/conways-game-of-life/) is one of the most beautiful and intuitive examples of **emergence**, where complexity is generated from simple rules. Situated at the boundaries of mathematics, computer science, physics, and biology, this model continues to provide a powerful metaphor for our understanding of the concepts of "life" and "computation".
+Conway's Game of Life is one of the most beautiful and intuitive examples of **emergence**, where complexity is generated from simple rules. Situated at the boundaries of mathematics, computer science, physics, and biology, this model continues to provide a powerful metaphor for our understanding of the concepts of "life" and "computation".
