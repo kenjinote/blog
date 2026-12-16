@@ -355,20 +355,14 @@ Perjalanan sejarah selama satu abad telah melahirkan rumah-rumah produksi pena l
 
 ### 7.2 Tiga Raksasa Jepang dan Keterampilan Kriya Luar Biasa
 
-1. **Sailor Pen ―― Fleksibilitas Emas 21K dan Puncak Asahan Naginata-Togi**:
-   - Didirikan pada tahun 1911 di pangkalan angkatan laut Kure, Prefektur Hiroshima, Sailor adalah produsen pena bulu tertua di Jepang.
-   - Di saat pabrikan dunia mengadopsi standar emas 14K atau 18K, Sailor memelopori produksi massal **"Nib Emas 21K"** (kadar emas 87,5%). Kemurnian emas yang tinggi melenyapkan kekakuan logam, memberikan kelenturan yang merespons tekanan mikro otot tangan secara luar biasa halus.
-   - Dipelopori oleh mendiang master nib legendaris **Nobuyoshi Nagahara**, asahan "Naginata-Togi" serta nib komposit berlapis seperti "Cross Point" dan "King Eagle" menjadi incaran para kaligrafer dan kolektor di seantero jagat.
+1. **Sailor Pen**: Didirikan sebagai Sakata Manufacturing di Kure, Hiroshima, pada 1911, perusahaan ini mulai memproduksi pena fountain di Jepang. Model masa kini mencakup nib emas 21K dan asahan Naginata-Togi, dengan lebar garis yang berubah menurut sudut menulis. Ini merupakan ciri model tertentu; kadar emas saja tidak menentukan kelenturan atau risiko alergi. [Sejarah Sailor](https://en.sailor.co.jp/company/our-history/); [model Naginata-Togi](https://en.sailor.co.jp/product/10-7121/).
 
-2. **Pilot Corporation ―― Raksasa Industri dengan Inovasi Terdepan**:
-   - Didirikan pada tahun 1918 oleh lulusan sekolah pelayaran niaga, Ryosuke Namiki dan Masao Wada.
-   - Model kelas atas "Custom 845" dan "Custom Urushi" menggunakan bodi ebonit yang dilapisi pernis tradisional **"Roiro-Urushi"**, memberikan sensasi genggaman yang lembut dan mewah. Divisi seni tingginya, **Namiki**, menciptakan mahakarya maki-e yang dikoleksi oleh museum-museum terkemuka dunia seperti Museum Louvre di Paris.
-   - Pilot juga menciptakan "Elabo (Falcon)" dengan paruh melengkung unik untuk mereproduksi sapuan lentur kuas, serta pada tahun 1963 menciptakan **"Capless (Vanishing Point)"** pertama di dunia—pena mekanis dengan katup penutup kedap udara otomatis yang melindungi nib tanpa memerlukan tutup terpisah.
+2. **Pilot**: Berdiri pada 1918, Pilot meluncurkan pena fountain tanpa tutup pertama pada 1963. Model awal dioperasikan dengan memutar; versi tekan menyusul pada 1964. Model Capless masa kini menutup nib dengan shutter saat nib ditarik masuk. [Sejarah Pilot](https://www.pilot.co.jp/100th/en/history/); [sejarah Capless](https://www.pilot.co.jp/promotion/pilot_fine_writing/lineup/capless_history.html).
 
-3. **Platinum Pen ―― Harmoni Utilitas Modern dan Warisan Tradisional**:
-   - Didirikan pada tahun 1919. Model andalannya "#3776 Century", yang dinamai berdasarkan ketinggian Gunung Fuji (3.776 meter), dikembangkan bersama novelis Haruo Umeda demi menciptakan pena paling ideal untuk aksara Asia.
+3. **Platinum Pen**: #3776 dikembangkan bersama penulis dan kolektor pena Haruo Umeda sebagai “pena fountain ideal” dan diluncurkan pada 1978. Pada 2011 model itu diperbarui sebagai #3776 Century dengan mekanisme Slip & Seal. Spesifikasi dan ketersediaan berbeda menurut generasi dan pasar. [Sejarah #3776 Platinum](https://www.platinum-pen.co.jp/cms/wp-content/uploads/2022/06/81733498b9cc25b89ecec6207c3e5469.pdf).
 
 ---
+
 ### 7.3 Teknologi Penyetelan Mikro "Nib Doctor" dan Puncak Kriya Maki-e
 
 Pena bulu bermutu tinggi yang baru keluar dari lini perakitan pabrik pada hakikatnya barulah sebuah kerangka setengah jadi. Melalui sentuhan tangan ahli "Dokter Pena (Nib Doctor / Nibmeister)" yang mengkalibrasi parameter mikro sesuai ukuran tangan, sudut pegangan, dan kecepatan goresan pemiliknya, pena tersebut baru benar-benar bermetamorfosis menjadi "senjata pamungkas".

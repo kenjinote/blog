@@ -349,21 +349,14 @@ No ultimo seculo, um rol seleto de marcas imortalizou-se atraves de seu rigor co
 
 ### 7.2 Os tres grandes fabricantes japoneses e sua virtuosidade artesanal
 
-1. **Sailor Pen -- A flexibilidade do ouro 21K e o Naginata-Togi**:
-   - Estabelecida em 1911 em Kure, prefeitura de Hiroshima, sendo a mais antiga casa de canetas do Japao.
-   - Enquanto o cenario global mantem-se no 14K ou 18K, a Sailor funde suas proprias **penas em ouro 21 quilates** (87,5% de pureza). Esse teor acentuado proporciona uma maleabilidade elastica que capta as menores modulacoes de pressao do punho.
-   - O aclamado mestre artesao **Nobuyoshi Nagahara** concebeu a lapidacao "Naginata-Togi" e sofisticadas penas com lâminas sobrepostas ("Cross Point", "King Eagle"), objetos cobicados em todo o mundo.
+1. **Sailor Pen**: Fundada como Sakata Manufacturing em Kure, Hiroshima, em 1911, a empresa começou a fabricar canetas-tinteiro no Japão. Os modelos atuais incluem penas de ouro 21K e a afiação Naginata-Togi, cuja largura do traço varia com o ângulo de escrita. São características de modelos específicos; o teor de ouro, por si só, não prevê flexibilidade nem risco de alergia. [História da Sailor](https://en.sailor.co.jp/company/our-history/); [modelo Naginata-Togi](https://en.sailor.co.jp/product/10-7121/).
 
-2. **Pilot Corporation -- Concorrencia global e lideranca cientifica**:
-   - Fundada em 1918 por Ryosuke Namiki e Masao Wada, oficiais da marinha mercante.
-   - As linhas "Custom 845" e "Custom Urushi" destacam corpos em ebonite banhados em **laca natural Roiro-Urushi**. Sua divisao nobre **Namiki** da vida a reliquias Maki-e presentes nos acervos dos museus mais prestigiosos do mundo.
-   - A Pilot introduziu a linha "Elabo" (Falcon) com ponta alongada para tracos flexiveis e, em 1963, inventou a **"Capless" (Vanishing Point)**, cujo obturador interno hermetico viabiliza uma caneta-tinteiro acionada por botao de pressao sem tampa externa.
+2. **Pilot**: Fundada em 1918, lançou a primeira caneta-tinteiro sem tampa em 1963. O modelo inicial funcionava por rotação; uma versão com acionamento por pressão veio em 1964. Os modelos Capless atuais cobrem a pena com uma obturador quando retraída. [História da Pilot](https://www.pilot.co.jp/100th/en/history/); [história da Capless](https://www.pilot.co.jp/promotion/pilot_fine_writing/lineup/capless_history.html).
 
-3. **Platinum Pen -- Coesao de tecnologia funcional e raizes tradicionais**:
-   - Fundada em 1919. Seu modelo de proa "#3776 Century", batizado em alusao a altitude do Monte Fuji, foi criado em parceira com o escritor Haruo Umeda visando ao aprimoramento da escrita nipônica.
-   - O mecanismo "Slip & Seal" permite que a caneta escreva de pronto mesmo apos dois anos de repouso. A casa e consagrada tambem por suas penas ultrafinas "Ultra Extra Fine" (UEF) e modelos confeccionados em cedro milenar Yakusugi.
+3. **Platinum Pen**: O #3776 foi desenvolvido com o escritor e colecionador de canetas Haruo Umeda como uma “caneta-tinteiro ideal” e lançado em 1978. Em 2011, foi reformulado como #3776 Century com o mecanismo Slip & Seal. Recursos e disponibilidade variam conforme a geração e o mercado. [História do #3776 da Platinum](https://www.platinum-pen.co.jp/cms/wp-content/uploads/2022/06/81733498b9cc25b89ecec6207c3e5469.pdf).
 
 ---
+
 ### 7.3 Tecnicas de microajuste de penas e o apogeu da arte Maki-e
 
 Uma caneta-tinteiro nobre nao encerra seu desenvolvimento ao sair das maquinas de montagem. Um especialista em afinacao ("pen doctor" ou nibmeister) personaliza a geometria da ponta de acordo com o porte da mao, ângulo de inclinacao, pressao e velocidade do utilizador.

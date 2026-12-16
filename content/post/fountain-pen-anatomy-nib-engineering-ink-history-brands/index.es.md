@@ -349,18 +349,11 @@ En el ultimo siglo, unas pocas firmas han alcanzado la inmortalidad gracias a su
 
 ### 7.2 Los tres grandes fabricantes japoneses y su virtuosismo artesanal
 
-1. **Sailor Pen -- La elasticidad del oro de 21K y la leyenda del Naginata-Togi**:
-   - Establecida en 1911 en Kure, prefectura de Hiroshima, siendo la manufactura de estilograficas mas antigua de Japon.
-   - Mientras los estandares internacionales emplean 14K o 18K, Sailor formula y estampa **plumines de oro de 21 quilates** (87,5 % de pureza). Esta pureza extraordinaria otorga una elasticidad sedosa que responde con milimetrica fidelidad a las modulaciones de presion de la mano.
-   - El legendario maestro afinador **Nobuyoshi Nagahara** dio vida al tallado "Naginata-Togi" y a prodigios de laminas superpuestas ("Cross Point", "King Eagle"), piezas de culto codiciadas universalmente.
+1. **Sailor Pen**: Fundada como Sakata Manufacturing en Kure (Hiroshima) en 1911, comenzó a fabricar estilográficas en Japón. Sus modelos actuales incluyen plumines de oro de 21K y el tallado Naginata-Togi, cuyo ancho de línea cambia según el ángulo de escritura. Son características de modelos concretos; el contenido de oro por sí solo no permite predecir la flexibilidad ni el riesgo de alergia. [Historia de Sailor](https://en.sailor.co.jp/company/our-history/); [modelo Naginata-Togi](https://en.sailor.co.jp/product/10-7121/).
 
-2. **Pilot Corporation -- Coloso de la industria y vanguardia cientifica**:
-   - Fundada en 1918 por Ryosuke Namiki y Masao Wada, marinos mercantes de formacion.
-   - Las gamas "Custom 845" y "Custom Urushi" estan talladas en ebonita revestida de **laca natural Roiro-Urushi**. Su distinguida marca **Namiki** produce piezas de orfebreria Maki-e expuestas en los museos mas renombrados del planeta.
-   - Pilot alumbro asimismo el modelo "Elabo" (Falcon) con su plumin flexible en forma de pico curvo, y en 1963 revoluciono la escritura con el **"Capless" (Vanishing Point)**, cuyo obturador interno con compuerta estanca protege el plumin retractil en un cuerpo con pulsador.
+2. **Pilot**: Fundada en 1918, presentó en 1963 la primera estilográfica sin capuchón. El modelo original funcionaba girando un mando y en 1964 apareció una versión de pulsador. Los modelos Capless actuales cubren el plumín con una compuerta al retraerlo. [Historia de Pilot](https://www.pilot.co.jp/100th/en/history/); [historia de Capless](https://www.pilot.co.jp/promotion/pilot_fine_writing/lineup/capless_history.html).
 
-3. **Platinum Pen -- Union de pragmatismo tecnico y legado artesano**:
-   - Fundada en 1919. Su modelo buque insignia "#3776 Century", bautizado en honor a los 3.776 metros de altitud del Monte Fuji, se concibio junto al escritor Haruo Umeda para satisfacer las particularidades caligraficas japonesas.
+3. **Platinum Pen**: El #3776 se desarrolló con el escritor y coleccionista Haruo Umeda como una «pluma ideal» y se lanzó en 1978. En 2011 se renovó como #3776 Century con el mecanismo Slip & Seal. Las características y la disponibilidad dependen de la generación y el mercado. [Historia del #3776 de Platinum](https://www.platinum-pen.co.jp/cms/wp-content/uploads/2022/06/81733498b9cc25b89ecec6207c3e5469.pdf).
 
 ---
 

@@ -349,18 +349,11 @@ Au fil des decennies, certaines fabriques ont conquis une reputation mythique pa
 
 ### 7.2 Les trois grands constructeurs japonais et leur virtuosite artisanale
 
-1. **Sailor Pen -- L'elasticite souveraine de l'or 21K et le Naginata-Togi** :
-   - Fondee en 1911 a Kure dans la prefecture d'Hiroshima, doyenne des fabriques nippones.
-   - Alors que le reste du globe utilise le 14K ou le 18K, Sailor façonne ses propres **plumes en or 21 carats** (87,5 % d'or pur). Cette purete accrue apporte une elasticite moelleuse qui amortit le moindre tressaillement de la main.
-   - Le legendaire maître artisan **Nobuyoshi Nagahara** y engendra la taille "Naginata-Togi" et des assemblages a lames superposees ("Cross Point", "King Eagle"), convoites par les calligraphes du monde entier.
+1. **Sailor Pen** : fondée sous le nom de Sakata Manufacturing à Kure (Hiroshima) en 1911, l’entreprise a commencé à fabriquer des stylos-plumes au Japon. Les modèles actuels comprennent des plumes en or 21K et la taille Naginata-Togi, dont la largeur de trait varie selon l’angle d’écriture. Il s’agit de caractéristiques propres à certains modèles ; la teneur en or ne permet pas, à elle seule, de prédire la souplesse ou le risque d’allergie. [Histoire de Sailor](https://en.sailor.co.jp/company/our-history/) ; [modèle Naginata-Togi](https://en.sailor.co.jp/product/10-7121/).
 
-2. **Pilot Corporation -- Titan industriel et visionnaire technique** :
-   - Fondee en 1918 par Ryosuke Namiki et Masao Wada, issus de la marine marchande.
-   - Les gammes "Custom 845" et "Custom Urushi" sont sculptees dans de l'ebonite habillee de **laque naturelle Roiro-Urushi**. La prestigieuse division **Namiki** cree des œuvres d'art Maki-e conservees dans les collections museales.
-   - Pilot a egalement conçu l'"Elabo" (Falcon) au bec incurve imitant la souplesse du pinceau asiatique, et devoila en 1963 le **"Capless" (Vanishing Point)**, dont la trappe a clapet interne assure une meilleure protection contre le sechage sur un stylo a bouton-poussoir sans capuchon.
+2. **Pilot** : fondée en 1918, Pilot a lancé en 1963 le premier stylo-plume sans capuchon. Le modèle initial fonctionnait par rotation ; une version à poussoir a suivi en 1964. Les modèles Capless actuels couvrent la plume d’un volet lorsqu’elle est rentrée. [Histoire de Pilot](https://www.pilot.co.jp/100th/en/history/) ; [histoire de Capless](https://www.pilot.co.jp/promotion/pilot_fine_writing/lineup/capless_history.html).
 
-3. **Platinum Pen -- Equilibre de fonctionnalite et de tradition** :
-   - Fondee en 1919. Le "#3776 Century", nomme d'après l'altitude du mont Fuji, a ete concocte avec le romancier Haruo Umeda pour sublimer l'ecriture japonaise.
+3. **Platinum Pen** : le #3776 a été conçu avec l’écrivain et collectionneur Haruo Umeda comme un « stylo-plume idéal » et lancé en 1978. En 2011, il a été remanié en #3776 Century avec le mécanisme Slip & Seal. Les caractéristiques et la disponibilité varient selon la génération et le marché. [Historique du #3776 par Platinum](https://www.platinum-pen.co.jp/cms/wp-content/uploads/2022/06/81733498b9cc25b89ecec6207c3e5469.pdf).
 
 ---
 

@@ -354,18 +354,11 @@ Over the past century, a handful of manufacturers have achieved legendary statur
 
 ### 7.2 The Big Three Japanese Manufacturers and Their Virtuosity
 
-1. **Sailor Pen -- Supreme 21K Gold Elasticity and Naginata-Togi**:
-   - Founded in 1911 in Kure, Hiroshima Prefecture, Sailor is Japan's oldest fountain pen maker.
-   - While global standards favor 14K or 18K, Sailor pioneered the mass manufacture of **21K gold nibs** (87.5% gold purity). The elevated purity imparts velvety compliance, yielding an unmatched responsiveness that tracks the subtlest fluctuations in downward hand pressure.
-   - Pioneered by legendary master nib artisan **Nobuyoshi Nagahara**, the "Naginata-Togi" nib, alongside complex multi-layered tips such as the "Cross Point" and "King Eagle," represents the zenith of custom nib sculpting.
+1. **Sailor Pen**: Founded as Sakata Manufacturing in Kure, Hiroshima, in 1911, the company began making fountain pens in Japan. Current models include 21K nibs and Naginata-Togi grinds, whose line width varies with writing angle. These are model-specific features; gold content alone does not predict flexibility or allergy risk. [Sailor history](https://en.sailor.co.jp/company/our-history/); [Naginata-Togi model](https://en.sailor.co.jp/product/10-7121/).
 
-2. **Pilot Corporation -- Industrial Titan and Vanguard of Innovation**:
-   - Founded in 1918 by Tokyo Merchant Marine graduates Ryosuke Namiki and Masao Wada.
-   - Pilot's "Custom 845" and "Custom Urushi" feature hand-turned ebonite bodies finished in natural, lustrous **Roiro-Urushi lacquer**. Its high-art division, **Namiki**, crafts museum-grade maki-e masterpieces collected by connoisseurs worldwide.
-   - Pilot also engineered the "Elabo" (Falcon) with its unique hooded beak profile for brush-like Japanese stroke work, and in 1963 unveiled the **"Capless" (Vanishing Point)**, an engineering marvel featuring an internal spring-loaded shutter door that seals the nib hermetically without requiring a separate cap.
+2. **Pilot**: Founded in 1918, Pilot introduced the first capless fountain pen in 1963. The original model used a twist mechanism; a knock-operated version followed in 1964. Current Capless models use a shutter to cover the nib when retracted. [Pilot history](https://www.pilot.co.jp/100th/en/history/); [Capless history](https://www.pilot.co.jp/promotion/pilot_fine_writing/lineup/capless_history.html).
 
-3. **Platinum Pen -- Harmony of Utility and Traditional Heritage**:
-   - Founded in 1919. The flagship "#3776 Century," named after the elevation of Mount Fuji (3,776 meters), was engineered alongside renowned novelist Haruo Umeda to achieve the perfect instrument for the Japanese hand.
+3. **Platinum Pen**: The #3776 was developed with novelist and pen collector Haruo Umeda as an “ideal fountain pen” and released in 1978. It was redesigned as the #3776 Century in 2011 with the Slip & Seal mechanism. Specifications and availability vary by generation and market. [Platinum’s #3776 history](https://www.platinum-pen.co.jp/cms/wp-content/uploads/2022/06/81733498b9cc25b89ecec6207c3e5469.pdf).
 
 ---
 

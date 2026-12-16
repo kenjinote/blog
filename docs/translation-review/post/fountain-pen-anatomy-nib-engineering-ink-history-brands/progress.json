@@ -27,16 +27,17 @@
     "Removed unsupported universal karat-based nib modulus/yield-strength figures and detailed tipping-alloy/process specifications in all 13 editions. Replaced them with model- and manufacturer-dependent explanations; corrected duplicated 3.3 headings and removed unsupported plunger-capacity figures.",
     "Reviewed the ink-type overview and iron-gall section against conservation-science references. Replaced universal clogging, fixed-pH, single-reaction, permanent-waterproofing, and nib-corrosion claims with qualified product-specific guidance and a distinction between historical paper degradation and modern fountain-pen inks. Localized the corrections and references in all 13 editions.",
     "Rechecked numbered heading sequences and fenced code block balance after the corrections: all 13 editions have the same 28 numbered headings and 20 balanced fence delimiters.",
-    "Reviewed the paper section against SAKAE Technical Paper and Tsubame Note product information. Removed unsupported claims that paper prevents bleed-through/feathering entirely and that modern Foolscap products share one historical specification; qualified paper performance by paper version, ink, and pen, and added localized maker references in all 13 editions."
+    "Reviewed the paper section against SAKAE Technical Paper and Tsubame Note product information. Removed unsupported claims that paper prevents bleed-through/feathering entirely and that modern Foolscap products share one historical specification; qualified paper performance by paper version, ink, and pen, and added localized maker references in all 13 editions.",
+    "Checked the Sailor, Pilot, and Platinum history and product claims in subsection 7.2 against company sources. Replaced claims about gold allergy risk and unsupported promotional guarantees with bounded descriptions, distinguished the 1963 rotary Capless from the 1964 knock model, and added localized primary-source links in all editions."
   ],
   "checks": {
     "meaning": {
       "status": "partial",
-      "note": "Confirmed and corrected named high-impact claims in all editions, plus ink chemistry, paper descriptions, and ink-care overview. The complete article-level meaning comparison remains pending."
+      "note": "Confirmed and corrected high-impact claims in all editions and the reviewed ink, paper, care, and three Japanese-brand sections. Complete sentence-level comparison of the entire article remains pending."
     },
     "terminology": {
       "status": "partial",
-      "note": "Normalized key corrections concerning nib tipping, gold karat, Slip & Seal, Pilot Custom 823, dye/pigment inks, iron-gall ink, and paper terminology. Full terminology comparison remains pending."
+      "note": "Normalized key terms for nib construction, filling, ink chemistry, paper, and the Sailor/Pilot/Platinum product histories. Full terminology comparison remains pending."
     },
     "mathematics": {
       "status": "partial",
@@ -48,7 +49,7 @@
     },
     "links": {
       "status": "partial",
-      "note": "Added source links for the Waterman patent, Platinum Slip & Seal, Pilot Custom 823, Royal Society of Chemistry, Library of Congress, SAKAE Technical Paper, and Tsubame Note. The full article’s links and claim-source parity remain unaudited."
+      "note": "Added localized links to manufacturer and conservation sources in each edition; link parity and factual review of the remaining brand/history sections are pending."
     }
   },
   "findings": [
@@ -59,15 +60,16 @@
     "The manufacturer-stated Slip & Seal storage performance is conditional; repeated absolute or unconditional brand-showcase wording was removed.",
     "The ink overview treated dye ink as guaranteed not to clog and pigment ink as universally waterproof; such outcomes depend on product formulation and use.",
     "The iron-gall chemistry section conflated variable historical recipes and document-conservation findings with all modern fountain-pen inks; fixed pH, corrosion, and permanence claims were removed.",
-    "The paper section described zero bleed/feathering and presented Foolscap as one uniform paper type; maker sources support product-specific descriptions, while writing results vary by paper, ink, and pen."
+    "The paper section described zero bleed/feathering and presented Foolscap as one uniform paper type; maker sources support product-specific descriptions, while writing results vary by paper, ink, and pen.",
+    "The Sailor/Pilot/Platinum showcase overstated the relationship between gold purity, nib flexibility, and allergy risk and blurred the original rotary Capless with the later knock mechanism; these were corrected against manufacturer histories."
   ],
   "limitations": [
     "This is a partial claim correction, not a completed translation review. No translation has been marked reviewed in the ledger.",
-    "Meaning and wording have not yet been compared sentence by sentence across the full 13 editions. Remaining history and brand claims, material claims outside the corrected sections, tables, formulas, links, and localization still need review.",
+    "Meaning and wording have not yet been compared sentence by sentence across the full 13 editions. Remaining historical mechanism claims (including Pelikan/Kovacs), the global-brand profiles, materials, formulas, remaining tables, links, and localization still need review.",
     "The material is AI-generated or AI-edited and still requires native-language editorial review.",
     "Thai edition is absent and was not reviewed."
   ],
-  "nextAction": "Continue source verification and sentence-level comparison through the remaining article sections in Japanese and all 12 extant translations; resolve findings and localize citations, audit formulas/tables/code/links, then run article-only rendering and link checks before per-edition evidence is recorded.",
+  "nextAction": "Continue with the remaining history and brand sections, verify each named fact against primary sources, then compare and correct every remaining passage in Japanese and all 12 existing translations before any edition-level ledger review.",
   "renderedBuildCheck": {
     "date": "2026-12-17",
     "build": "Earlier structural milestone: Hugo article-slice build exit 0 with 13 pages. Current static checks pass for matching numbered headings, balanced fenced blocks, and new source links; current edits have not yet had a rendered build.",

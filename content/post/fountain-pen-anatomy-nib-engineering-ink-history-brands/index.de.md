@@ -348,18 +348,11 @@ Im letzten Jahrhundert haben sich einige Haeuser durch kompromisslose Fertigungs
 
 ### 7.2 Japans drei grosse Hersteller und ihre handwerkliche Vollendung
 
-1. **Sailor Pen -- Ueberragende 21K-Goldelastizitaet und Naginata-Togi**:
-   - Gegruendet 1911 in Kure, Praefektur Hiroshima, als Japans aelteste Fuellhalterschmiede.
-   - Waehrend andere bei 14K oder 18K verharren, fertigt Sailor serienmaessig **21-Karat-Goldfedern** (87,5% Feingehalt). Dies ermoeglicht eine unvergleichliche Elastizitaet, die feinste Handbewegungen wie ein Seismograf aufzeichnet.
-   - Der legendaere Meister-Federmacher **Nobuyoshi Nagahara** schuf den "Naginata-Togi"-Schliff sowie Mehrschichtfedern ("Cross Point", "King Eagle"), die weltweit von Kalligrafen gesucht werden.
+1. **Sailor Pen**: 1911 in Kure (Präfektur Hiroshima) als Sakata-Manufaktur gegründet, begann das Unternehmen mit der Herstellung von Füllhaltern in Japan. Heutige Modelle umfassen 21K-Goldfedern und den Schliff Naginata-Togi, dessen Strichbreite sich mit dem Schreibwinkel verändert. Das sind modellspezifische Merkmale; der Goldanteil allein sagt weder Flexibilität noch Allergierisiko voraus. [Sailor-Geschichte](https://en.sailor.co.jp/company/our-history/); [Naginata-Togi-Modell](https://en.sailor.co.jp/product/10-7121/).
 
-2. **Pilot Corporation -- Industrieller Gigant und Innovationspionier**:
-   - Gegruendet 1918 von den Kapitaenen Ryosuke Namiki und Masao Wada.
-   - Modelle wie "Custom 845" und "Custom Urushi" bestehen aus handgedrehtem Ebonit mit tiefglaenzendem **Roiro-Urushi-Lack**. Die Luxussparte **Namiki** stellt museale Maki-e-Meisterwerke her.
-   - Mit der schwingenden "Elabo" (Falcon) und dem 1963 eingefuehrten **"Capless" (Vanishing Point)** mit federbelasteter Klappendichtung schuf Pilot Meilensteine des Schreibgeraetebaus.
+2. **Pilot**: 1918 gegründet, brachte Pilot 1963 den ersten Füllhalter ohne Kappe heraus. Das erste Modell wurde gedreht; eine Druckknopfvariante folgte 1964. Aktuelle Capless-Modelle decken die eingezogene Feder mit einem Schieber ab. [Pilot-Geschichte](https://www.pilot.co.jp/100th/en/history/); [Geschichte des Capless](https://www.pilot.co.jp/promotion/pilot_fine_writing/lineup/capless_history.html).
 
-3. **Platinum Pen -- Harmonie aus Praxistauglichkeit und Tradition**:
-   - Gegruendet 1919. Das Modell "#3776 Century", benannt nach der Hoehe des Berges Fuji, entstand in Kooperation mit dem Schriftsteller Haruo Umeda fuer die japanische Schrift.
+3. **Platinum Pen**: Der #3776 wurde gemeinsam mit dem Schriftsteller und Füllhalter-Sammler Haruo Umeda als „idealer Füllhalter“ entwickelt und 1978 eingeführt. 2011 wurde er als #3776 Century mit Slip-&-Seal-Mechanismus überarbeitet. Ausstattung und Verfügbarkeit unterscheiden sich nach Generation und Markt. [Platinums #3776-Geschichte](https://www.platinum-pen.co.jp/cms/wp-content/uploads/2022/06/81733498b9cc25b89ecec6207c3e5469.pdf).
 
 ---
 
