@@ -156,7 +156,9 @@
     "導入の第1章見出しを13言語で再確認。「100万回のテスト通過は何も証明しない」という表現はテストの証拠価値まで否定するように読めるため、「100万回の合格だけでは正しさの証明にならない」と限定。Dijkstra EWD268の原文は、テストはバグの存在を示せるがその不存在を示せないという意味であることを確認。",
     "第1.1節で、英語・日本語・韓国語には存在する「有限入力域をすべて網羅すればその域内の性質を示せる場合もある」という例外が10短縮翻訳から抜けていることを検出。アラビア語・ドイツ語・スペイン語・フランス語・ヒンディー語・インドネシア語・ポルトガル語・ロシア語・簡体字/繁体字中国語に、全ケースの網羅と非網羅サンプルの違いを追加。テスト一般の証拠価値を否定する読みを防ぐ。",
     "第1.1節の二分探索障害について、約9年未発見という中心的な史実を述べるAR/DE/ES/FR/HI/ID/PT/RUにBloch本人のGoogle Research報告を追加。出典はEN/JA/KO/zh-cn/zh-tw版の記載と同じ。有限ドメインの網羅例外を補った10翻訳と合わせ、13版でテストの一般的限界とJava境界条件の逸話を再照合。",
-    "第1.2節の短縮版11言語に残っていた、Riceの定理を「任意のバグ」へ適用する広すぎる説明を修正。停止問題は任意プログラム/入力の終了判定、Riceは部分計算可能関数の非自明な外延性質に限定した。ゼロ除算など個別の実行時イベントには別の形式化・還元が必要と明記し、短縮版にない「上記の還元」の誤参照を除去。"
+    "第1.2節の短縮版11言語に残っていた、Riceの定理を「任意のバグ」へ適用する広すぎる説明を修正。停止問題は任意プログラム/入力の終了判定、Riceは部分計算可能関数の非自明な外延性質に限定した。ゼロ除算など個別の実行時イベントには別の形式化・還元が必要と明記し、短縮版にない「上記の還元」の誤参照を除去。",
+    "第1.3節を13版で再比較。指定性質・モデル・仮定の範囲、健全な過大近似でモデル化した危険状態が除外される条件、人手の不変条件、alarm/unknown/timeout、停止問題から一部一般問題への還元という要点を確認。短縮11版のMermaid図にも第4の対話的定理証明を含むノードがあることを確認。第3.1節のLTL/CTL safety/liveness例とスケジューラ公平性の限定を翻訳版で再照合し、現時点で追加修正は不要と判断。いずれも部分範囲で、全文校閲完了ではない。",
+    "第3.2節を13版で横断確認。詳細版と短縮版で見出し構造は異なるが、SPINにおけるLTL否定式のBüchi構成・同期積・受理サイクルとTLCへの非一般化、BDDサイズのモデル/変数順依存、BMCの有界SAT/UNSAT範囲とk帰納の基底・帰納条件、IC3/PDRの安全性用途、DynamoDB複製アルゴリズムの35高水準ステップ最短反例とモデル範囲の限定が保たれていることを確認。関連出典は進捗記録の既存一次資料確認を参照。本文修正は不要と判断したが、残りの節、図表レンダリング、全リンク確認は未完了。"
   ],
   "checks": {
     "meaning": {
@@ -1326,7 +1328,7 @@
     },
     "interpretation": "Structural signal only; missing headings do not prove omitted meaning because content may be consolidated under other headings. Full paragraph-level comparison remains required."
   },
-  "nextAction": "Continue section 1.2–1.3: verify the detailed JA/EN halting reduction code and proof conditions, ensure runtime-event undecidability claims are made only where a reduction is shown, then build and check all editions.",
+  "nextAction": "Continue the full edition-by-edition audit of remaining article paragraphs and formulas, checking section-to-section translation coverage and link destinations; then perform rendered verification. Do not register the article in the completed-review ledger until the entire scope is finished.",
   "renderedBuildCheck": {
     "date": "2026-12-16",
     "command": "hugo --contentDir .tmp-formal-review-content-20261216/content --destination .tmp-formal-review-public-20261216g --cacheDir <absolute task cache> --noBuildLock --minify --buildFuture --baseURL https://kenji.blog/",
