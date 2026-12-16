@@ -30875,6 +30875,16 @@
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/edition-ar-review-2026-12-17.json",
       "evidenceHash": "8f05d30376e2a042e1b6e8de3f0a2dacb18f7429d86b5217822d371d67b73628"
+    },
+    "post/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/index.de.md": {
+      "source": "post/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/index.ja.md",
+      "reviewedAt": "2026-12-17",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "f0959a205ddd40f678552fdcfb752fb7cfd6775e380e36e9b4b16b64e94b26cc",
+      "translationHash": "5acc9b2d2eb5eb4732b3edd2e104d0ab222d0ce374025fede480b350f94f50ff",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/edition-de-review-2026-12-17.json",
+      "evidenceHash": "a7185d76522cffef2853bc174c3740b25c7e8132b6a74463281391776d43f2ce"
     }
   }
 }

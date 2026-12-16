@@ -162,8 +162,6 @@ Die zeitliche Modellprüfung ging aus unabhängigen Arbeiten von Clarke und Emer
 2. <strong>Lebendigkeit (Liveness — „Etwas Gutes passiert schließlich garantiert“)</strong>: Freiheit von Aushungerung (Starvation Freedom):
    $$\text{LTL}: \quad \mathbf{G}\, (\text{req}_1 \implies \mathbf{F}\, \text{crit}_1) \qquad \text{CTL}: \quad \mathbf{AG}\, (\text{req}_1 \implies \mathbf{AF}\, \text{crit}_1)$$
 
-Diese Formel beschreibt eine Fortschrittsanforderung, garantiert für sich allein aber keinen Fortschritt der Implementierung. Hängt der Fortschritt von der Planung ab, müssen die Fairnessannahmen für die betreffenden Aktionen angegeben werden; ohne sie kann das Modell einen dauerhaft ausführbaren Prozess unbegrenzt aufschieben.
-
 Diese Liveness-Formel beschreibt eine Fortschrittsanforderung im Modell, garantiert aber nicht selbst, dass eine Implementierung Fortschritt macht. Hängt der Fortschritt von der Planung ab, müssen die relevanten Fairness-Annahmen im Modell festgelegt werden; andernfalls kann ein ausführbarer Prozess unbegrenzt aufgeschoben werden.
 
 ### 3.2 Büchi-Automaten, BDDs, IC3 und TLA+ bei [Amazon Web Services (AWS)](https://lamport.azurewebsites.net/tla/formal-methods-amazon.pdf)
@@ -239,8 +237,6 @@ Numerische Domänen unterscheiden sich darin, welche Beziehungen zwischen Variab
 Statische Analysen nähern erreichbare Zustände üblicherweise durch eine sichere Oberapproximation an und können deshalb Fehlalarme erzeugen. Eine Aussage gilt nur für die untersuchte Eigenschaft, das Modell und die getroffenen Annahmen. [Arbeit zur Oktagondomäne](https://mine.perso.lip6.fr/publi/article-mine-HOSC06.pdf), [zur Effizienz konvexer Polyeder](https://doi.org/10.1016/j.entcs.2018.03.004)
 
 Bei Schleifenanalysen werden abstrakte Zustände iteriert, um einen Fixpunkt anzunähern. Der <strong>Widening-Operator (∇)</strong> beschleunigt die Konvergenz durch Extrapolation wachsender Folgen und führt nach endlich vielen Schritten zu einem sicheren Postfixpunkt. Narrowing kann die Präzision erhöhen; das Ergebnis hängt jedoch von den Operatoren und der Iterationsreihenfolge ab und ist im Allgemeinen nicht der kleinste abstrakte Fixpunkt. [Originalarbeit von Cousot und Cousot (1977)](https://www.di.ens.fr/~cousot/COUSOTpapers/publications.www/CousotCousot-POPL-77-ACM-p238--252-1977.pdf)
-
-Auch die Kosten unterscheiden sich: Die übliche DBM-Abschlussoperation für Oktagone benötigt bei rationalen/reellen Nebenbedingungen Zeit $O(n^3)$; eine hochpräzise Ganzzahlbehandlung kann im schlechtesten Fall $O(n^4)$ erreichen; Operationen auf konvexen Polyedern haben im schlechtesten Fall eine exponentielle Komplexität bezüglich der Dimension. Die tatsächlichen Kosten hängen von Darstellung und Operation ab.
 
 ## 5. Säule 4: Interaktive Theorembeweiser (Coq / Lean 4 / Isabelle) und Gesamtvergleich
 

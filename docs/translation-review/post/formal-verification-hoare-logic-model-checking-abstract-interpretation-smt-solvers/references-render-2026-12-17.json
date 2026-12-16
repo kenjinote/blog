@@ -136,11 +136,27 @@
       "diagramErrors": 0,
       "duplicateIds": 0,
       "pageErrors": []
+    },
+    "germanPage": {
+      "lang": "de",
+      "httpStatus": 200,
+      "mathRendered": 59,
+      "mathErrors": 0,
+      "diagramsRendered": 2,
+      "diagramErrors": 0,
+      "duplicateIds": 0,
+      "pageErrors": [],
+      "externalUrls": 33,
+      "missingSourceExternalUrls": [],
+      "hreflangAnnotations": 14,
+      "localeTargetsPresent": 13,
+      "note": "The x-default alternate and ja alternate intentionally share the Japanese URL."
     }
   },
   "notes": [
     "The Arabic fairness qualification was deduplicated before this build.",
     "Hugo emitted existing missing Portuguese UI translation-string warnings; build completed with exit code 0.",
-    "This was an article-slice build; no full-site or live-site verification was performed."
+    "This was an article-slice build; no full-site or live-site verification was performed.",
+    "The German liveness/fairness and numerical-domain complexity repetitions were removed before the German slice build. The generated German page passed math, diagram, duplicate-ID, external-link and hreflang-target checks."
   ]
 }
