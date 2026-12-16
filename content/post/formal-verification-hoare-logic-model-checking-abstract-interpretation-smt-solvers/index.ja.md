@@ -199,7 +199,7 @@ $$\frac{\{I \land B \land V = v_0\}\; S \;\{I \land V < v_0\} \qquad (I \land B)
 
 ### 2.3 ダイクストラの最弱事前条件計算（Weakest Precondition Calculus, 1975）
 
-ホーア論理は「証明が存在すれば正しい」ことを示す体系だが、それを機械的なアルゴリズムへと昇華させたのが、1975年にダイクストラが提唱した<strong>最弱事前条件（Weakest Precondition, $\text{wp}$）</strong>の変換器（Predicate Transformer Semantics）である。[原典 EWD 472](https://www.cs.utexas.edu/~EWD/transcriptions/EWD04xx/EWD472.html)
+ホーア論理は推論規則を用いてプログラムの正当性を証明する体系である。1975年、ダイクストラは<strong>最弱事前条件（Weakest Precondition, $\text{wp}$）</strong>の変換器（Predicate Transformer Semantics）を定式化し、事後条件から必要な事前条件を計算する方法を示した。[原典 EWD 472](https://www.cs.utexas.edu/~EWD/transcriptions/EWD04xx/EWD472.html)
 
 コマンド $C$ と達成したい事後条件 $Q$ が与えられたとき、$\text{wp}(C, Q)$ とは、<strong>「そこから $C$ を実行すれば必ず停止して事後条件 $Q$ を満たすような、最も制約の緩い（必要十分な）初期状態の条件」</strong>を返す関数である。
 
@@ -210,7 +210,7 @@ $$\begin{aligned}
 \text{wp}(\text{if } B \text{ then } C_1 \text{ else } C_2, Q) &= (B \implies \text{wp}(C_1, Q)) \land (\neg B \implies \text{wp}(C_2, Q))
 \end{aligned}$$
 
-逐次文や条件分岐では、この規則をプログラムの末尾から先頭へ適用し、検証条件を作れる。ループでは実用上、不変条件 $I$ を与え、初期化 $P \implies I$、保存 $I \land B \implies \text{wp}(S,I)$、終了時 $I \land \neg B \implies Q$ を確認する。これらは部分正当性を示す条件であり、全正当性には別途、整礎な順序で減少する停止性の尺度が必要となる。後のDafny例の `decreases high - low` がその役割を担う。したがって、検証条件をSMTソルバーで調べる方法は証明作業を支援するが、任意のプログラムを自動で完全検証するものではない。
+逐次文や条件分岐では、この規則をプログラムの末尾から先頭へ適用し、検証条件を作れる。ループでは不変条件 $I$ を与え、初期化 $P \implies I$、保存 $\{I \land B\}\; S \;\{I\}$、終了時 $I \land \neg B \implies Q$ を確認する。保存条件のホーア三つ組は、本体が停止した場合に不変条件を保つことを表すため、これらは部分正当性を示す条件である。全正当性には本体各回の停止に加え、整礎な順序で減少する停止性の尺度が必要となる。後のDafny例の `decreases high - low` がその役割を担う。したがって、検証条件をSMTソルバーで調べる方法は証明作業を支援するが、任意のプログラムを自動で完全検証するものではない。
 
 これらの条件を<strong>検証条件（Verification Conditions, VCs）</strong>として表すと、少なくとも次の含意を証明する必要がある。
 

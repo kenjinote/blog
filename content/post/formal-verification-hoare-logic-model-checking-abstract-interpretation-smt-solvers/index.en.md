@@ -200,7 +200,7 @@ Because $V$ is bounded below by $0$ whenever the loop continues ($I \land B \imp
 
 ### 2.3 Dijkstra's Weakest Precondition Calculus (1975)
 
-In his seminal 1975 work *"Guarded Commands, Nondeterminacy and Formal Derivation of Programs"*, Edsger Dijkstra transformed Hoare logic into an algorithmic calculus in his 1975 paper ([original EWD 472](https://www.cs.utexas.edu/~EWD/transcriptions/EWD04xx/EWD472.html)) by defining the <strong>Weakest Precondition Predicate Transformer</strong> $\text{wp}(C, Q)$. Given a command $C$ and desired postcondition $Q$, $\text{wp}(C, Q)$ computes the weakest (most general) predicate over initial states such that executing $C$ is guaranteed to terminate in a state satisfying $Q$:
+In his 1975 paper *"Guarded Commands, Nondeterminacy and Formal Derivation of Programs"*, Edsger Dijkstra defined the <strong>weakest-precondition predicate transformer</strong> $\text{wp}(C, Q)$. Given a command $C$ and desired postcondition $Q$, it computes the weakest (most general) predicate over initial states that guarantees $C$ terminates in a state satisfying $Q$ ([original EWD 472](https://www.cs.utexas.edu/~EWD/transcriptions/EWD04xx/EWD472.html)):
 
 $$\begin{aligned}
 \text{wp}(\text{skip}, Q) &= Q \\
@@ -209,10 +209,10 @@ $$\begin{aligned}
 \text{wp}(\text{if } B \text{ then } C_1 \text{ else } C_2, Q) &= (B \implies \text{wp}(C_1, Q)) \land (\neg B \implies \text{wp}(C_2, Q))
 \end{aligned}$$
 
-For a loop with guard $B$, body $S$, invariant $I$, precondition $P$, and postcondition $Q$, the invariant yields verification conditions for initialization, preservation, and exit. These establish partial correctness: if the loop terminates, the postcondition holds. Total correctness also requires a termination argument, typically a measure that strictly decreases in a well-founded order. In the Dafny example below, `decreases high - low` supplies that obligation. These conditions make the proof obligations explicit; they do not make arbitrary program verification fully automatic.
+For a loop with guard $B$, body $S$, invariant $I$, precondition $P$, and postcondition $Q$, the invariant yields verification conditions for initialization, preservation, and exit. These establish partial correctness: if each body execution terminates, it preserves the invariant, and if the loop terminates, the postcondition holds. Total correctness also requires each body execution to terminate and a measure that strictly decreases in a well-founded order. In the Dafny example below, `decreases high - low` supplies that obligation. These conditions make the proof obligations explicit; they do not make arbitrary program verification fully automatic.
 
 1. <strong>Entry (Initialization)</strong>: $P \implies I$
-2. <strong>Preservation (Inductiveness)</strong>: $(I \land B) \implies \text{wp}(S, I)$
+2. <strong>Preservation (Inductiveness)</strong>: $\{I \land B\}\; S \;\{I\}$
 3. <strong>Exit (Postcondition)</strong>: $(I \land \neg B) \implies Q$
 4. <strong>Termination (for total correctness)</strong>: under $I \land B$, a well-founded measure decreases on every execution of $S$.
 
