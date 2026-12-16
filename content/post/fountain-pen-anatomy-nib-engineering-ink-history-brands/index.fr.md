@@ -130,7 +130,9 @@ Les encres pour stylo-plume varient selon le produit. Les encres à colorant con
 
 ### 6.1 Chimie d'oxydation de l'encre ferrogallique
 
-Les encres ferro-galliques traditionnelles associent généralement des tanins végétaux à des sels de fer, souvent du sulfate ferreux ; certaines recettes historiques utilisent aussi un liant comme la gomme arabique. Les formules et additifs varient selon l’époque, le lieu et le fabricant : une équation ou une valeur de pH unique ne convient donc pas à toutes les encres. Les recherches en conservation du papier historique identifient l’hydrolyse acide et l’oxydation catalysée par le fer comme facteurs de dégradation. Ces résultats concernent des encres historiques sur papier et ne prouvent pas que toutes les encres ferro-galliques modernes pour stylo-plume ont la même composition ou corrodent toute plume. Consultez les consignes de compatibilité et de nettoyage des fabricants. [Royal Society of Chemistry](https://edu.rsc.org/feature/paper-conservation/2020204.article) ; [recherches de conservation de la Library of Congress](https://www.loc.gov/loc/lcib/0806/conservation.html).
+Les encres ferro-galliques traditionnelles associent généralement des tanins végétaux à des sels de fer, souvent du sulfate ferreux ; certaines recettes historiques utilisent aussi un liant comme la gomme arabique. Les formules et additifs varient selon l’époque, le lieu et le fabricant : une équation ou une valeur de pH unique ne convient donc pas à toutes les encres.
+
+Les recherches en conservation du papier historique identifient l’hydrolyse acide et l’oxydation catalysée par le fer comme facteurs de dégradation. Ces résultats concernent des encres historiques sur papier et ne prouvent pas que toutes les encres ferro-galliques modernes pour stylo-plume ont la même composition ou corrodent toute plume. Consultez les consignes de compatibilité et de nettoyage des fabricants. [Royal Society of Chemistry](https://edu.rsc.org/feature/paper-conservation/2020204.article) ; [recherches de conservation de la Library of Congress](https://www.loc.gov/loc/lcib/0806/conservation.html).
 
 ### 6.2 Nettoyage et entretien courant
 

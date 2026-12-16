@@ -130,7 +130,9 @@ Tinta untuk pena fountain berbeda menurut produknya. Tinta dye mengandung pewarn
 
 ### 6.1 Kimia Oksidasi Tinta Besi Empedu (Iron Gall)
 
-Tinta iron-gall tradisional umumnya memadukan tanin tumbuhan dengan garam besi, sering kali ferrous sulfate; resep historis juga dapat memakai pengikat seperti gom arab. Komposisi dan bahan tambahannya berbeda menurut masa, tempat, dan pembuat, sehingga satu persamaan reaksi atau nilai pH tidak berlaku untuk semua tinta. Riset konservasi dokumen bersejarah mengidentifikasi hidrolisis asam dan oksidasi yang dikatalisis besi sebagai faktor kerusakan kertas. Temuan ini membahas tinta historis pada kertas dan tidak membuktikan bahwa semua tinta iron-gall modern untuk fountain pen memiliki komposisi sama atau mengorosi semua nib. Periksa panduan kompatibilitas dan pembersihan dari produsen tinta dan pena. [Royal Society of Chemistry](https://edu.rsc.org/feature/paper-conservation/2020204.article); [riset konservasi Library of Congress](https://www.loc.gov/loc/lcib/0806/conservation.html).
+Tinta iron-gall tradisional umumnya memadukan tanin tumbuhan dengan garam besi, sering kali ferrous sulfate; resep historis juga dapat memakai pengikat seperti gom arab. Komposisi dan bahan tambahannya berbeda menurut masa, tempat, dan pembuat, sehingga satu persamaan reaksi atau nilai pH tidak berlaku untuk semua tinta.
+
+Riset konservasi dokumen bersejarah mengidentifikasi hidrolisis asam dan oksidasi yang dikatalisis besi sebagai faktor kerusakan kertas. Temuan ini membahas tinta historis pada kertas dan tidak membuktikan bahwa semua tinta iron-gall modern untuk fountain pen memiliki komposisi sama atau mengorosi semua nib. Periksa panduan kompatibilitas dan pembersihan dari produsen tinta dan pena. [Royal Society of Chemistry](https://edu.rsc.org/feature/paper-conservation/2020204.article); [riset konservasi Library of Congress](https://www.loc.gov/loc/lcib/0806/conservation.html).
 
 ### 6.2 Pembersihan dan perawatan rutin
 

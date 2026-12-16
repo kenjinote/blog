@@ -130,7 +130,9 @@ Tinten für Füllhalter unterscheiden sich je nach Produkt. Farbstofftinten enth
 
 ### 6.1 Oxidationschemie der Eisengallustinte
 
-Traditionelle Eisengallustinten verbinden meist pflanzliche Gerbstoffe mit Eisensalzen, häufig Eisen(II)-sulfat; historische Rezepturen können auch Bindemittel wie Gummi arabicum enthalten. Zusammensetzung und Zusätze unterscheiden sich nach Zeit, Ort und Hersteller, daher gilt keine einzelne Reaktionsgleichung oder pH-Angabe für alle Tinten. In der Papierkonservierung gelten sowohl Säurehydrolyse als auch eisenkatalysierte Oxidation als Ursachen für Schäden an historischen Dokumenten. Diese Erkenntnisse betreffen historische Tinte auf Papier und belegen nicht, dass jede moderne Eisengallustinte dieselbe Zusammensetzung hat oder jede Feder korrodiert. Beachten Sie die Kompatibilitäts- und Reinigungshinweise der Hersteller. [Royal Society of Chemistry](https://edu.rsc.org/feature/paper-conservation/2020204.article); [Konservierungsforschung der Library of Congress](https://www.loc.gov/loc/lcib/0806/conservation.html).
+Traditionelle Eisengallustinten verbinden meist pflanzliche Gerbstoffe mit Eisensalzen, häufig Eisen(II)-sulfat; historische Rezepturen können auch Bindemittel wie Gummi arabicum enthalten. Zusammensetzung und Zusätze unterscheiden sich nach Zeit, Ort und Hersteller, daher gilt keine einzelne Reaktionsgleichung oder pH-Angabe für alle Tinten.
+
+In der Papierkonservierung gelten sowohl Säurehydrolyse als auch eisenkatalysierte Oxidation als Ursachen für Schäden an historischen Dokumenten. Diese Erkenntnisse betreffen historische Tinte auf Papier und belegen nicht, dass jede moderne Eisengallustinte dieselbe Zusammensetzung hat oder jede Feder korrodiert. Beachten Sie die Kompatibilitäts- und Reinigungshinweise der Hersteller. [Royal Society of Chemistry](https://edu.rsc.org/feature/paper-conservation/2020204.article); [Konservierungsforschung der Library of Congress](https://www.loc.gov/loc/lcib/0806/conservation.html).
 
 ### 6.2 Reinigung und regelmäßige Pflege
 

@@ -130,7 +130,9 @@ As tintas para caneta-tinteiro variam conforme o produto. As tintas corantes con
 
 ### 6.1 Quimica de oxidacao da tinta ferrogalica
 
-As tintas ferrogálicas tradicionais geralmente combinam taninos vegetais com sais de ferro, frequentemente sulfato ferroso; receitas históricas também podem incluir aglutinantes como goma-arábica. A composição e os aditivos variam conforme época, local e fabricante, portanto uma única reação ou valor de pH não se aplica a todas as tintas. Pesquisas de conservação de documentos históricos apontam a hidrólise ácida e a oxidação catalisada pelo ferro como fatores de degradação do papel. Esses resultados dizem respeito a tintas históricas sobre papel e não demonstram que toda tinta ferrogálica moderna para canetas tenha a mesma composição ou corroa qualquer pena. Consulte as orientações de compatibilidade e limpeza dos fabricantes. [Royal Society of Chemistry](https://edu.rsc.org/feature/paper-conservation/2020204.article); [pesquisa de conservação da Library of Congress](https://www.loc.gov/loc/lcib/0806/conservation.html).
+As tintas ferrogálicas tradicionais geralmente combinam taninos vegetais com sais de ferro, frequentemente sulfato ferroso; receitas históricas também podem incluir aglutinantes como goma-arábica. A composição e os aditivos variam conforme época, local e fabricante, portanto uma única reação ou valor de pH não se aplica a todas as tintas.
+
+Pesquisas de conservação de documentos históricos apontam a hidrólise ácida e a oxidação catalisada pelo ferro como fatores de degradação do papel. Esses resultados dizem respeito a tintas históricas sobre papel e não demonstram que toda tinta ferrogálica moderna para canetas tenha a mesma composição ou corroa qualquer pena. Consulte as orientações de compatibilidade e limpeza dos fabricantes. [Royal Society of Chemistry](https://edu.rsc.org/feature/paper-conservation/2020204.article); [pesquisa de conservação da Library of Congress](https://www.loc.gov/loc/lcib/0806/conservation.html).
 
 ### 6.2 Limpeza e manutenção de rotina
 
