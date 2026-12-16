@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/index.pt.md": {
+      "source": "post/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/index.ja.md",
+      "reviewedAt": "2026-12-17",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "sourceHash": "f0959a205ddd40f678552fdcfb752fb7cfd6775e380e36e9b4b16b64e94b26cc",
+      "translationHash": "f5e92fa2ecf83f4af2e827b99414094d26df2a5c47b4b5c44de0e7889712a37b",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the full Portuguese edition against the Japanese source and topic records: finite testing; Java overflow; Halting/Rice scope; sound over-approximation; Hoare/wp and termination; Dafny binary search; SMT/symbolic execution; finite-model assumptions, LTL/CTL and fairness; SPIN/Büchi, BDD/BMC/k-induction/IC3; DynamoDB; Ariane 5; abstract interpretation/Astrée; numeric domains; Coq/Rocq, Lean, Isabelle, CompCert and seL4; comparison and AI conclusion. The Portuguese edition is concise; claims and stated limits were checked."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Portuguese terms for propriedade extensional, funções parcialmente computáveis, correção parcial/total, pré-condição mais fraca, função variante, solver SMT, estrutura de Kripke, segurança/vivacidade, autômato de Büchi, conexão de Galois, widening and proof kernels."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared 2^128 input count and year estimate, Rice scope, soundness implication, Hoare/wp rules, binary-search invariants/decreases, LTL/CTL formulas, Buechi product, BMC bound, abstract interpretation Galois/post-fixpoint conditions, domain costs and case-study values with Japanese/topic records. Portuguese render produced 57 KaTeX expressions without errors."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Java and Dafny executable token sequences match English/Japanese detailed editions after comments/formatting are ignored. The concise Portuguese edition omits the optional Python simulation and separate C example. Code was statically checked, not executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "The Portuguese source has 33 unique external URLs; all render as href targets. All 13 locale alternate URLs resolve in the article-slice build. There are 14 hreflang annotations including x-default; x-default and ja point to the same Japanese URL."
+        }
+      },
+      "summary": "Completed a full-edition AI comparison of the current Portuguese translation against Japanese and the article topic-level records. Removed repeated liveness/fairness and numeric-domain cost paragraphs. Verified formulas, Java/Dafny code tokens, citation targets and the generated Portuguese page. This concise edition does not claim structural parity.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native Portuguese editor has signed off.",
+        "Java and Dafny examples were compared statically, not executed.",
+        "The Portuguese edition is concise and omits the optional Python simulation and separate C example; source structure and detail are condensed.",
+        "Local article-slice rendering and href checks passed; full-site build, deployment and live-site verification remain pending.",
+        "The sitewide review queue remains in progress."
+      ]
+    }
+  }
+}

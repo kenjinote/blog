@@ -159,7 +159,6 @@ A verificação temporal de modelos surgiu de trabalhos independentes de Clarke 
 2. <strong>Vivacidade (Liveness — "Algo bom eventualmente acontece")</strong>: Ausência de inanição (Starvation Freedom):
    $$\text{LTL}: \quad \mathbf{G}\, (\text{req}_1 \implies \mathbf{F}\, \text{crit}_1) \qquad \text{CTL}: \quad \mathbf{AG}\, (\text{req}_1 \implies \mathbf{AF}\, \text{crit}_1)$$
 
-Esta fórmula expressa um requisito de progresso, mas não garante por si só que a implementação progrida. Se o progresso depender do escalonamento, especifique as hipóteses de justiça para as ações relevantes; sem elas, o modelo pode permitir que um processo habilitado seja adiado indefinidamente.
 
 Esta fórmula de vivacidade expressa um requisito de progresso no modelo, mas não garante por si só que a implementação avance. Se o progresso depender do escalonador, declare no modelo as hipóteses de justiça pertinentes; sem elas, uma execução pode adiar indefinidamente um processo habilitado.
 
@@ -236,7 +235,6 @@ A análise estática geralmente usa uma sobreaproximação segura dos estados al
 
 Na análise de laços, os estados abstratos são iterados para aproximar um ponto fixo. O <strong>operador widening (∇)</strong> acelera a convergência extrapolando sequências crescentes e permite alcançar um pós-ponto fixo seguro em um número finito de etapas. O narrowing pode aumentar a precisão, mas o resultado depende dos operadores e da ordem de iteração e, em geral, não é o menor ponto fixo abstrato. [Artigo original de Cousot e Cousot (1977)](https://www.di.ens.fr/~cousot/COUSOTpapers/publications.www/CousotCousot-POPL-77-ACM-p238--252-1977.pdf)
 
-Os custos também diferem: o fecho padrão de uma matriz de limites diferenciais (DBM) para octógonos custa $O(n^3)$ com restrições racionais/reais; o tratamento inteiro de alta precisão pode chegar a $O(n^4)$ no pior caso; operações com poliedros convexos têm complexidade exponencial no pior caso em função da dimensão. O custo prático depende da representação e da operação.
 
 ## 5. Pilar 4: Provadores Interativos de Teoremas (Coq / Lean 4 / Isabelle) e Comparação Global
 
