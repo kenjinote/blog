@@ -195,6 +195,8 @@ $$(\mathcal{C}, \subseteq) \underset{\alpha}{\overset{\gamma}{\leftrightarrows}}
 
 Para describir la alcanzabilidad, sea $S_0$ el conjunto de estados iniciales y $\operatorname{Post}(S)$ el conjunto de estados sucesores en un paso. Definimos $F(S)=S_0 \cup \operatorname{Post}(S)$; su menor punto fijo es el conjunto de estados alcanzables. Si la transformación abstracta es sólida y $a^{\#}$ incluye los estados iniciales y cumple $F^{\#}(a^{\#}) \sqsubseteq^{\#} a^{\#}$, entonces contiene todos los estados alcanzables. Widening puede ayudar a calcular en tiempo finito un punto fijo posterior sólido de este tipo, pero no tiene por qué ser el menor punto fijo abstracto. La precisión depende del dominio y de la configuración del análisis.
 
+Sea $\mathcal{B}$ el conjunto de estados erróneos definido en el modelo. Si $\gamma(a^{\#}) \cap \mathcal{B} = \emptyset$, el análisis demuestra que esos estados no son alcanzables según la semántica y los supuestos del modelo. Esto no descarta errores ajenos a él.
+
 $$S_0 \subseteq \gamma(a^{\#}), \qquad F^{\#}(a^{\#}) \sqsubseteq^{\#} a^{\#} \quad\Longrightarrow\quad \mathcal{R}_{\text{exact}} = \operatorname{lfp} F \subseteq \gamma(a^{\#})$$
 
 ```mermaid
@@ -226,7 +228,7 @@ Los dominios numéricos se distinguen por las relaciones que conservan entre var
 | Octágonos | $\pm x_i \pm x_j \le c$ | Conserva relaciones entre pares; el cierre estándar de DBM cuesta $O(n^3)$ para restricciones racionales/reales; el tratamiento entero de alta precisión puede llegar a $O(n^4)$ en el peor caso |
 | Poliedros convexos | Desigualdades lineales generales | Gran expresividad; en el peor caso el coste puede crecer exponencialmente según la dimensión, la representación y la operación |
 
-El análisis estático suele aproximar por exceso los estados alcanzables y puede generar falsas alarmas. Sus conclusiones se limitan a la propiedad, el modelo y los supuestos analizados. [Artículo sobre el dominio de octágonos](https://perso.lip6.fr/Antoine.Mine/publi/article-mine-HOSC06.pdf), [sobre el coste de los poliedros convexos](https://doi.org/10.1016/j.entcs.2018.03.004)
+El análisis estático suele aproximar por exceso los estados alcanzables y puede generar falsas alarmas. Sus conclusiones se limitan a la propiedad, el modelo y los supuestos analizados. [Artículo sobre el dominio de octágonos](https://mine.perso.lip6.fr/publi/article-mine-HOSC06.pdf), [sobre el coste de los poliedros convexos](https://doi.org/10.1016/j.entcs.2018.03.004)
 
 En el análisis de bucles se iteran estados abstractos para aproximar un punto fijo. El <strong>operador widening (∇)</strong> acelera la convergencia extrapolando las secuencias crecientes y permite alcanzar en un número finito de pasos un postpunto fijo seguro. El narrowing puede mejorar la precisión, pero el resultado depende de los operadores y del orden de iteración, y en general no es el menor punto fijo abstracto. [Artículo original de Cousot y Cousot (1977)](https://www.di.ens.fr/~cousot/COUSOTpapers/publications.www/CousotCousot-POPL-77-ACM-p238--252-1977.pdf)
 

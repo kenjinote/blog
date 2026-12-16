@@ -220,6 +220,8 @@ $$(\mathcal{C}, \subseteq) \underset{\alpha}{\overset{\gamma}{\leftrightarrows}}
 
 為了描述可達性，令 $S_0$ 為初始狀態集合，$\operatorname{Post}(S)$ 為從 $S$ 經過一步可達的後繼狀態集合。定義 $F(S)=S_0 \cup \operatorname{Post}(S)$；其最小不動點就是所有可達狀態。如果抽象轉換是可靠的，且 $a^{\#}$ 包含初始狀態並滿足 $F^{\#}(a^{\#}) \sqsubseteq^{\#} a^{\#}$，那麼 $a^{\#}$ 就包含所有可達狀態。加寬算子可以幫助在有限步內求得這樣的可靠後不動點，但結果不一定是最小抽象不動點；精度取決於抽象域和分析設定。
 
+設 $\mathcal{B}$ 為模型中定義的錯誤狀態集合。若 $\gamma(a^{\#}) \cap \mathcal{B} = \emptyset$，則分析表明，在該模型的語意與假設範圍內，這些狀態不可達。這不代表模型之外也沒有錯誤。
+
 $$S_0 \subseteq \gamma(a^{\#}), \qquad F^{\#}(a^{\#}) \sqsubseteq^{\#} a^{\#} \quad\Longrightarrow\quad \mathcal{R}_{\text{exact}} = \operatorname{lfp} F \subseteq \gamma(a^{\#})$$
 
 ```mermaid
@@ -251,7 +253,7 @@ flowchart TD
 | 八邊形 | $\pm x_i \pm x_j \le c$ | 保留成對關係；標準 DBM 閉包處理有理數/實數限制時成本為 $O(n^3)$；高精度整數處理在最壞情況下可能達到 $O(n^4)$ |
 | 凸多面體 | 一般線性不等式 | 表達能力強；最壞情況下成本可能隨維度、表示方式與操作呈指數成長 |
 
-靜態分析通常對可達狀態進行可靠的過度近似，因此可能產生誤報。結論僅適用於所分析的性質、模型與假設。[八邊形域論文](https://perso.lip6.fr/Antoine.Mine/publi/article-mine-HOSC06.pdf)、[凸多面體成本討論](https://doi.org/10.1016/j.entcs.2018.03.004)
+靜態分析通常對可達狀態進行可靠的過度近似，因此可能產生誤報。結論僅適用於所分析的性質、模型與假設。[八邊形域論文](https://mine.perso.lip6.fr/publi/article-mine-HOSC06.pdf)、[凸多面體成本討論](https://doi.org/10.1016/j.entcs.2018.03.004)
 
 迴圈分析通常透過反覆計算抽象狀態來近似不動點。<strong>加寬運算子（widening，∇）</strong>藉由外推遞增序列加速收斂，使計算在有限步內到達可靠的後不動點。縮窄可能改善精度，但結果取決於運算子與迭代順序，通常不能保證是最小抽象不動點。[Cousot 與 Cousot 1977 年原論文](https://www.di.ens.fr/~cousot/COUSOTpapers/publications.www/CousotCousot-POPL-77-ACM-p238--252-1977.pdf)
 

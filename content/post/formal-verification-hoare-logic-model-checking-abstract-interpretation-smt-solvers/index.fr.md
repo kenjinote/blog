@@ -195,6 +195,8 @@ $$(\mathcal{C}, \subseteq) \underset{\alpha}{\overset{\gamma}{\leftrightarrows}}
 
 Pour décrire l’accessibilité, soit $S_0$ l’ensemble des états initiaux et $\operatorname{Post}(S)$ l’ensemble des successeurs de $S$ en une transition. Définissons $F(S)=S_0 \cup \operatorname{Post}(S)$ ; son plus petit point fixe est l’ensemble des états accessibles. Si la transformation abstraite est sûre et si $a^{\#}$ contient les états initiaux et vérifie $F^{\#}(a^{\#}) \sqsubseteq^{\#} a^{\#}$, alors $a^{\#}$ contient tous les états accessibles. Le widening peut aider à calculer en un nombre fini d’étapes un tel post-point fixe sûr, sans garantir qu’il s’agisse du plus petit point fixe abstrait. La précision dépend du domaine et de la configuration de l’analyse.
 
+Soit $\mathcal{B}$ l’ensemble des états erronés définis dans le modèle. Si $\gamma(a^{\#}) \cap \mathcal{B} = \emptyset$, l’analyse établit que ces états sont inaccessibles selon la sémantique et les hypothèses du modèle. Cela n’exclut pas les erreurs hors de ce modèle.
+
 $$S_0 \subseteq \gamma(a^{\#}), \qquad F^{\#}(a^{\#}) \sqsubseteq^{\#} a^{\#} \quad\Longrightarrow\quad \mathcal{R}_{\text{exact}} = \operatorname{lfp} F \subseteq \gamma(a^{\#})$$
 
 ```mermaid
@@ -226,7 +228,7 @@ Les domaines numériques se distinguent par les relations qu’ils préservent e
 | Octogones | $\pm x_i \pm x_j \le c$ | Préserve les relations entre paires ; la fermeture DBM standard coûte $O(n^3)$ pour des contraintes rationnelles/réelles ; un traitement entier de haute précision peut atteindre $O(n^4)$ au pire cas |
 | Polyèdres convexes | Inégalités linéaires générales | Grande expressivité ; au pire, le coût peut croître exponentiellement selon la dimension, la représentation et l’opération |
 
-L’analyse statique approxime généralement par excès les états accessibles et peut produire de fausses alertes. Ses conclusions se limitent à la propriété, au modèle et aux hypothèses analysés. [Article sur le domaine des octogones](https://perso.lip6.fr/Antoine.Mine/publi/article-mine-HOSC06.pdf), [sur le coût des polyèdres convexes](https://doi.org/10.1016/j.entcs.2018.03.004)
+L’analyse statique approxime généralement par excès les états accessibles et peut produire de fausses alertes. Ses conclusions se limitent à la propriété, au modèle et aux hypothèses analysés. [Article sur le domaine des octogones](https://mine.perso.lip6.fr/publi/article-mine-HOSC06.pdf), [sur le coût des polyèdres convexes](https://doi.org/10.1016/j.entcs.2018.03.004)
 
 Pour analyser les boucles, on itère les états abstraits afin d’approcher un point fixe. L’<strong>opérateur widening (∇)</strong> accélère la convergence en extrapolant les suites croissantes et permet d’atteindre un post-point fixe sûr en un nombre fini d’étapes. Le narrowing peut améliorer la précision, mais le résultat dépend des opérateurs et de l’ordre d’itération ; en général, ce n’est pas le plus petit point fixe abstrait. [Article original de Cousot et Cousot (1977)](https://www.di.ens.fr/~cousot/COUSOTpapers/publications.www/CousotCousot-POPL-77-ACM-p238--252-1977.pdf)
 

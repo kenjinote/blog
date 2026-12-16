@@ -195,6 +195,8 @@ $$(\mathcal{C}, \subseteq) \underset{\alpha}{\overset{\gamma}{\leftrightarrows}}
 
 Para descrever a alcançabilidade, seja $S_0$ o conjunto de estados iniciais e $\operatorname{Post}(S)$ o conjunto de sucessores de $S$ em uma etapa. Definimos $F(S)=S_0 \cup \operatorname{Post}(S)$; seu menor ponto fixo é o conjunto de todos os estados alcançáveis. Se a transformação abstrata for sólida e $a^{\#}$ contiver os estados iniciais e satisfizer $F^{\#}(a^{\#}) \sqsubseteq^{\#} a^{\#}$, então $a^{\#}$ contém todos os estados alcançáveis. Widening pode ajudar a calcular em tempo finito um pós-ponto fixo sólido desse tipo, mas o resultado não precisa ser o menor ponto fixo abstrato; a precisão depende do domínio e da configuração da análise.
 
+Seja $\mathcal{B}$ o conjunto de estados problemáticos definidos no modelo. Se $\gamma(a^{\#}) \cap \mathcal{B} = \emptyset$, a análise mostra que esses estados são inalcançáveis segundo a semântica e as hipóteses do modelo. Isso não exclui erros fora dele.
+
 $$S_0 \subseteq \gamma(a^{\#}), \qquad F^{\#}(a^{\#}) \sqsubseteq^{\#} a^{\#} \quad\Longrightarrow\quad \mathcal{R}_{\text{exact}} = \operatorname{lfp} F \subseteq \gamma(a^{\#})$$
 
 ```mermaid
@@ -226,7 +228,7 @@ Os domínios numéricos diferem pelas relações entre variáveis que conseguem 
 | Octógonos | $\pm x_i \pm x_j \le c$ | Preserva relações entre pares; o fechamento DBM padrão custa $O(n^3)$ para restrições racionais/reais; o tratamento inteiro de alta precisão pode chegar a $O(n^4)$ no pior caso |
 | Poliedros convexos | Desigualdades lineares gerais | Alta expressividade; no pior caso, o custo pode crescer exponencialmente conforme a dimensão, a representação e a operação |
 
-A análise estática geralmente usa uma sobreaproximação segura dos estados alcançáveis e pode emitir alarmes falsos. As conclusões limitam-se à propriedade, ao modelo e às hipóteses analisadas. [Artigo sobre o domínio de octógonos](https://perso.lip6.fr/Antoine.Mine/publi/article-mine-HOSC06.pdf), [sobre o custo dos poliedros convexos](https://doi.org/10.1016/j.entcs.2018.03.004)
+A análise estática geralmente usa uma sobreaproximação segura dos estados alcançáveis e pode emitir alarmes falsos. As conclusões limitam-se à propriedade, ao modelo e às hipóteses analisadas. [Artigo sobre o domínio de octógonos](https://mine.perso.lip6.fr/publi/article-mine-HOSC06.pdf), [sobre o custo dos poliedros convexos](https://doi.org/10.1016/j.entcs.2018.03.004)
 
 Na análise de laços, os estados abstratos são iterados para aproximar um ponto fixo. O <strong>operador widening (∇)</strong> acelera a convergência extrapolando sequências crescentes e permite alcançar um pós-ponto fixo seguro em um número finito de etapas. O narrowing pode aumentar a precisão, mas o resultado depende dos operadores e da ordem de iteração e, em geral, não é o menor ponto fixo abstrato. [Artigo original de Cousot e Cousot (1977)](https://www.di.ens.fr/~cousot/COUSOTpapers/publications.www/CousotCousot-POPL-77-ACM-p238--252-1977.pdf)
 

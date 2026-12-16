@@ -199,6 +199,8 @@ $$(\mathcal{C}, \subseteq) \underset{\alpha}{\overset{\gamma}{\leftrightarrows}}
 
 Für die Erreichbarkeit sei $S_0$ die Menge der Anfangszustände und $\operatorname{Post}(S)$ die Menge der Nachfolger von $S$ in einem Schritt. Wir definieren $F(S)=S_0 \cup \operatorname{Post}(S)$; ihr kleinster Fixpunkt ist die Menge aller erreichbaren Zustände. Ist die abstrakte Übertragung sound und enthält $a^{\#}$ die Anfangszustände sowie $F^{\#}(a^{\#}) \sqsubseteq^{\#} a^{\#}$, dann umfasst $a^{\#}$ alle erreichbaren Zustände. Widening kann helfen, einen solchen sounden Post-Fixpunkt in endlich vielen Schritten zu berechnen. Das Ergebnis muss nicht der kleinste abstrakte Fixpunkt sein; seine Präzision hängt vom Bereich und den Analyse-Einstellungen ab.
 
+Sei $\mathcal{B}$ die Menge der im Modell festgelegten fehlerhaften Zustände. Gilt $\gamma(a^{\#}) \cap \mathcal{B} = \emptyset$, zeigt die Analyse, dass diese Zustände unter der Modellsemantik und den getroffenen Annahmen unerreichbar sind. Fehler außerhalb dieses Modells werden dadurch nicht ausgeschlossen.
+
 $$S_0 \subseteq \gamma(a^{\#}), \qquad F^{\#}(a^{\#}) \sqsubseteq^{\#} a^{\#} \quad\Longrightarrow\quad \mathcal{R}_{\text{exact}} = \operatorname{lfp} F \subseteq \gamma(a^{\#})$$
 
 ```mermaid
@@ -230,7 +232,7 @@ Numerische Domänen unterscheiden sich darin, welche Beziehungen zwischen Variab
 | Oktagone | $\pm x_i \pm x_j \le c$ | Erhalten Beziehungen zwischen Variablenpaaren; der standardisierte DBM-Abschluss kostet bei rationalen/reellen Nebenbedingungen $O(n^3)$; hochpräzise Ganzzahlbehandlung kann im schlechtesten Fall $O(n^4)$ erreichen |
 | Konvexe Polyeder | Allgemeine lineare Ungleichungen | Ausdrucksstark; Aufwand kann im schlechtesten Fall abhängig von Dimension, Darstellung und Operation exponentiell wachsen |
 
-Statische Analysen nähern erreichbare Zustände üblicherweise durch eine sichere Oberapproximation an und können deshalb Fehlalarme erzeugen. Eine Aussage gilt nur für die untersuchte Eigenschaft, das Modell und die getroffenen Annahmen. [Arbeit zur Oktagondomäne](https://perso.lip6.fr/Antoine.Mine/publi/article-mine-HOSC06.pdf), [zur Effizienz konvexer Polyeder](https://doi.org/10.1016/j.entcs.2018.03.004)
+Statische Analysen nähern erreichbare Zustände üblicherweise durch eine sichere Oberapproximation an und können deshalb Fehlalarme erzeugen. Eine Aussage gilt nur für die untersuchte Eigenschaft, das Modell und die getroffenen Annahmen. [Arbeit zur Oktagondomäne](https://mine.perso.lip6.fr/publi/article-mine-HOSC06.pdf), [zur Effizienz konvexer Polyeder](https://doi.org/10.1016/j.entcs.2018.03.004)
 
 Bei Schleifenanalysen werden abstrakte Zustände iteriert, um einen Fixpunkt anzunähern. Der <strong>Widening-Operator (∇)</strong> beschleunigt die Konvergenz durch Extrapolation wachsender Folgen und führt nach endlich vielen Schritten zu einem sicheren Postfixpunkt. Narrowing kann die Präzision erhöhen; das Ergebnis hängt jedoch von den Operatoren und der Iterationsreihenfolge ab und ist im Allgemeinen nicht der kleinste abstrakte Fixpunkt. [Originalarbeit von Cousot und Cousot (1977)](https://www.di.ens.fr/~cousot/COUSOTpapers/publications.www/CousotCousot-POPL-77-ACM-p238--252-1977.pdf)
 

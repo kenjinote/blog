@@ -541,7 +541,7 @@ $$z \in [0, 10] -^\# [0, 10] = [-10, 10]$$
 | <strong>符号領域（Sign）</strong> | $x > 0, x = 0, x < 0$ | 非関係的 | $O(n)$ | 最速だが精度は極めて低い |
 | <strong>区間領域（Intervals）</strong> | $l_i \le x_i \le u_i$ | 非関係的 | $O(n)$ | 配列境界や単純な範囲検査に高速・有効 |
 | <strong>ゾーン / DBM（Zones）</strong> | $x_i - x_j \le c$ | 2変数差制約 | $O(n^3)$ | リアルタイムシステム・時間オートマトン |
-| <strong><a href="https://perso.lip6.fr/Antoine.Mine/publi/article-mine-HOSC06.pdf">八角形領域（Octagons, Antoine Miné）</a></strong> | $\pm x_i \pm x_j \le c$ | 2変数加減制約 | 有理数・実数制約で $O(n^3)$ | 2変数の加減制約を追跡する。有理数・実数制約での閉包処理は $O(n^3)$、高精度な整数制約の処理では最悪 $O(n^4)$ となり得る |
+| <strong><a href="https://mine.perso.lip6.fr/publi/article-mine-HOSC06.pdf">八角形領域（Octagons, Antoine Miné）</a></strong> | $\pm x_i \pm x_j \le c$ | 2変数加減制約 | 有理数・実数制約で $O(n^3)$ | 2変数の加減制約を追跡する。有理数・実数制約での閉包処理は $O(n^3)$、高精度な整数制約の処理では最悪 $O(n^4)$ となり得る |
 | <strong><a href="https://doi.org/10.1016/j.entcs.2018.03.004">凸多面体領域（Polyhedra, Cousot & Halbwachs 1978）</a></strong> | $\sum_{i=1}^n a_i x_i \le c$ | 任意線形結合 | 最悪時は次元に対して指数的に増大し得る | 豊かな線形関係を表せるが計算コストが高い |
 
 特にアントワーヌ・ミネ（Antoine Miné）が提案した<strong>八角形領域（Octagon Abstract Domain）</strong>は、$\pm x \pm y \le c$（2次元平面上で八角形の領域をなす）という制約を重み付き有向グラフの最短経路問題（Floyd-Warshall法。 $O(n^3)$ は有理数・実数制約の場合で、高精度な整数制約の処理では最悪 $O(n^4)$ となり得る）として効率的に管理でき、上記の `z := x - y` では、先に得た $x = y$ の関係を使って $z = 0$ を導ける。八角形領域の代表的な閉包処理は、有理数・実数制約では変数数 $n$ に対して $O(n^3)$ である。高精度な整数制約の処理では最悪 $O(n^4)$ となり得る。

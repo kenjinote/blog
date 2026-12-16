@@ -195,6 +195,8 @@ $$(\mathcal{C}, \subseteq) \underset{\alpha}{\overset{\gamma}{\leftrightarrows}}
 
 Untuk menyatakan keterjangkauan, misalkan $S_0$ adalah himpunan keadaan awal dan $\operatorname{Post}(S)$ adalah himpunan penerus $S$ dalam satu langkah. Definisikan $F(S)=S_0 \cup \operatorname{Post}(S)$; titik tetap terkecilnya adalah himpunan semua keadaan yang dapat dicapai. Jika transformasi abstrak bersifat sound dan $a^{\#}$ mencakup keadaan awal serta memenuhi $F^{\#}(a^{\#}) \sqsubseteq^{\#} a^{\#}$, maka $a^{\#}$ mencakup semua keadaan yang dapat dicapai. Widening dapat membantu menghitung post-fixpoint sound tersebut dalam waktu terbatas, tetapi hasilnya belum tentu titik tetap abstrak terkecil; ketepatannya bergantung pada domain dan konfigurasi analisis.
 
+Misalkan $\mathcal{B}$ adalah himpunan keadaan bermasalah yang ditetapkan dalam model. Jika $\gamma(a^{\#}) \cap \mathcal{B} = \emptyset$, analisis menunjukkan bahwa keadaan tersebut tidak dapat dicapai menurut semantik dan asumsi model. Ini tidak menyingkirkan kesalahan di luar model.
+
 $$S_0 \subseteq \gamma(a^{\#}), \qquad F^{\#}(a^{\#}) \sqsubseteq^{\#} a^{\#} \quad\Longrightarrow\quad \mathcal{R}_{\text{exact}} = \operatorname{lfp} F \subseteq \gamma(a^{\#})$$
 
 ```mermaid
@@ -226,7 +228,7 @@ Domain numerik berbeda dalam hubungan antarkomponen yang dapat dipertahankannya.
 | Oktagon | $\pm x_i \pm x_j \le c$ | Mempertahankan hubungan berpasangan; penutupan DBM standar berbiaya $O(n^3)$ untuk kendala rasional/riil; penanganan bilangan bulat berpresisi tinggi dapat mencapai $O(n^4)$ dalam kasus terburuk |
 | Politop cembung | Pertidaksamaan linear umum | Ekspresif; biaya terburuk dapat tumbuh eksponensial bergantung pada dimensi, representasi, dan operasi |
 
-Analisis statis umumnya memakai overaproksimasi aman atas keadaan yang dapat dicapai, sehingga dapat menghasilkan alarm palsu. Kesimpulannya terbatas pada properti, model, dan asumsi yang dianalisis. [Makalah domain oktagon](https://perso.lip6.fr/Antoine.Mine/publi/article-mine-HOSC06.pdf), [tentang biaya politop cembung](https://doi.org/10.1016/j.entcs.2018.03.004)
+Analisis statis umumnya memakai overaproksimasi aman atas keadaan yang dapat dicapai, sehingga dapat menghasilkan alarm palsu. Kesimpulannya terbatas pada properti, model, dan asumsi yang dianalisis. [Makalah domain oktagon](https://mine.perso.lip6.fr/publi/article-mine-HOSC06.pdf), [tentang biaya politop cembung](https://doi.org/10.1016/j.entcs.2018.03.004)
 
 Analisis loop mengiterasi keadaan abstrak untuk mendekati titik tetap. <strong>Operator widening (∇)</strong> mempercepat konvergensi dengan mengekstrapolasi rantai yang terus meningkat, sehingga tercapai post-fixpoint yang sound dalam jumlah langkah terbatas. Narrowing dapat memperbaiki presisi, tetapi hasilnya bergantung pada operator dan urutan iterasi, dan umumnya bukan titik tetap abstrak terkecil. [Makalah asli Cousot dan Cousot (1977)](https://www.di.ens.fr/~cousot/COUSOTpapers/publications.www/CousotCousot-POPL-77-ACM-p238--252-1977.pdf)
 

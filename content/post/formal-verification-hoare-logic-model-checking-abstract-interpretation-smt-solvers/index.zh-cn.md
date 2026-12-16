@@ -220,6 +220,8 @@ $$(\mathcal{C}, \subseteq) \underset{\alpha}{\overset{\gamma}{\leftrightarrows}}
 
 为了描述可达性，令 $S_0$ 为初始状态集合，$\operatorname{Post}(S)$ 为从 $S$ 经过一步可达的后继状态集合。定义 $F(S)=S_0 \cup \operatorname{Post}(S)$；其最小不动点就是所有可达状态。如果抽象变换是可靠的，且 $a^{\#}$ 包含初始状态并满足 $F^{\#}(a^{\#}) \sqsubseteq^{\#} a^{\#}$，那么 $a^{\#}$ 就包含所有可达状态。加宽算子可以帮助在有限步内求得这样的可靠后不动点，但结果不一定是最小抽象不动点；精度取决于抽象域和分析配置。
 
+设 $\mathcal{B}$ 为模型中定义的错误状态集合。若 $\gamma(a^{\#}) \cap \mathcal{B} = \emptyset$，则分析表明，在该模型的语义和假设范围内，这些状态不可达。这并不排除模型之外的错误。
+
 $$S_0 \subseteq \gamma(a^{\#}), \qquad F^{\#}(a^{\#}) \sqsubseteq^{\#} a^{\#} \quad\Longrightarrow\quad \mathcal{R}_{\text{exact}} = \operatorname{lfp} F \subseteq \gamma(a^{\#})$$
 
 ```mermaid
@@ -251,7 +253,7 @@ flowchart TD
 | 八边形 | $\pm x_i \pm x_j \le c$ | 保留成对关系；标准 DBM 闭包处理有理数/实数约束时成本为 $O(n^3)$；高精度整数处理在最坏情况下可能达到 $O(n^4)$ |
 | 凸多面体 | 一般线性不等式 | 表达能力强；最坏情况下成本可能随维数、表示方式和操作呈指数增长 |
 
-静态分析通常对可达状态进行可靠的过近似，因此可能产生误报。结论仅适用于所分析的性质、模型和假设。[八边形域论文](https://perso.lip6.fr/Antoine.Mine/publi/article-mine-HOSC06.pdf)、[凸多面体成本讨论](https://doi.org/10.1016/j.entcs.2018.03.004)
+静态分析通常对可达状态进行可靠的过近似，因此可能产生误报。结论仅适用于所分析的性质、模型和假设。[八边形域论文](https://mine.perso.lip6.fr/publi/article-mine-HOSC06.pdf)、[凸多面体成本讨论](https://doi.org/10.1016/j.entcs.2018.03.004)
 
 循环分析通常通过迭代抽象状态来近似不动点。<strong>加宽算子（widening，∇）</strong>通过外推递增序列加速收敛，使计算在有限步内到达可靠的后不动点。缩窄可能改善精度，但结果取决于算子和迭代顺序，通常不能保证是最小抽象不动点。[Cousot 与 Cousot 1977 年原论文](https://www.di.ens.fr/~cousot/COUSOTpapers/publications.www/CousotCousot-POPL-77-ACM-p238--252-1977.pdf)
 

@@ -200,6 +200,8 @@ $$(\mathcal{C}, \subseteq) \underset{\alpha}{\overset{\gamma}{\leftrightarrows}}
 
 도달 가능성을 나타내기 위해 초기 상태 집합을 $S_0$, 집합 $S$에서 한 단계 뒤 도달할 수 있는 상태를 $\operatorname{Post}(S)$라 하자. $F(S)=S_0 \cup \operatorname{Post}(S)$로 정의하면 그 최소 고정점이 도달 가능한 모든 상태다. 추상 변환이 건전하고 $a^{\#}$가 초기 상태를 포함하며 $F^{\#}(a^{\#}) \sqsubseteq^{\#} a^{\#}$를 만족하면 $a^{\#}$는 모든 도달 가능 상태를 포함한다. 와이드닝은 이러한 건전한 post-fixpoint를 유한 단계 안에 구하도록 도울 수 있지만, 결과가 최소 추상 고정점이라는 보장은 없으며 정밀도는 추상 도메인과 분석 설정에 달려 있다.
 
+$\mathcal{B}$를 모델에서 정의한 오류 상태의 집합이라 하자. $\gamma(a^{\#}) \cap \mathcal{B} = \emptyset$이면, 분석은 모델의 의미론과 가정 아래에서 해당 상태에 도달할 수 없음을 보인다. 모델 밖의 오류까지 배제하는 것은 아니다.
+
 $$S_0 \subseteq \gamma(a^{\#}), \qquad F^{\#}(a^{\#}) \sqsubseteq^{\#} a^{\#} \quad\Longrightarrow\quad \mathcal{R}_{\text{exact}} = \operatorname{lfp} F \subseteq \gamma(a^{\#})$$
 
 ```mermaid
@@ -231,7 +233,7 @@ flowchart TD
 | 옥타곤 | $\pm x_i \pm x_j \le c$ | 변수 쌍의 관계를 보존하며 표준 DBM 폐쇄 비용은 유리수/실수 제약에서 $O(n^3)$이며, 고정밀 정수 처리는 최악의 경우 $O(n^4)$까지 이를 수 있다 |
 | 볼록 다면체 | 일반 선형 부등식 | 표현력이 높지만 최악의 비용은 차원·표현·연산에 따라 지수적으로 증가할 수 있음 |
 
-정적 분석은 보통 도달 가능한 상태의 안전한 상위 근사를 계산하므로 오탐 경고가 생길 수 있다. 결론은 분석한 속성, 모델, 가정의 범위에 한정된다. [옥타곤 도메인 논문](https://perso.lip6.fr/Antoine.Mine/publi/article-mine-HOSC06.pdf), [볼록 다면체 계산 비용에 관한 논문](https://doi.org/10.1016/j.entcs.2018.03.004)
+정적 분석은 보통 도달 가능한 상태의 안전한 상위 근사를 계산하므로 오탐 경고가 생길 수 있다. 결론은 분석한 속성, 모델, 가정의 범위에 한정된다. [옥타곤 도메인 논문](https://mine.perso.lip6.fr/publi/article-mine-HOSC06.pdf), [볼록 다면체 계산 비용에 관한 논문](https://doi.org/10.1016/j.entcs.2018.03.004)
 
 루프 분석에서는 고정점을 근사하기 위해 추상 상태를 반복 계산한다. <strong>와이딩(widening, ∇) 연산자</strong>는 증가하는 수열을 외삽해 수렴을 앞당기며 유한한 단계 안에 sound한 post-fixpoint에 도달하게 한다. narrowing은 정밀도를 높일 수 있지만 결과는 연산자와 반복 순서에 따라 달라지고, 일반적으로 가장 작은 추상 고정점이라고 보장되지 않는다. [Cousot와 Cousot의 1977년 원논문](https://www.di.ens.fr/~cousot/COUSOTpapers/publications.www/CousotCousot-POPL-77-ACM-p238--252-1977.pdf)
 
