@@ -51,27 +51,6 @@ Pelikan says it acquired Hungarian engineer Theodor Kovacs’s patented differen
 
 Every individual component of a fountain pen is engineered to satisfy strict mechanical and fluidic boundary conditions.
 
-```
-[Internal Cross-Sectional Architecture of a Fountain Pen]
-
-         [Nib]
-          /----------\  <-- Tipping Pellet (Super-hard alloy)
-         /  Breather  \
-        /     Hole     \  Slit
-       /      ( )       \
-       |       |        |
--------+----------------+------- [Section / Grip]
-  |       [Feed Core]      |
-  | Central Groove + Fins  |
--------+----------------+-------
-       | Ink Reservoir  | [Barrel Body]
-       | (Piston Bore / |
-       |  Converter)    |
-       |                |
-       |  Piston Seal   |
-       +----------------+
-       | Diff-Screw Hub | [Turning Knob / Blind Cap]
-```
 
 ### 3.1 Nib Geometry: Fluid Dynamics of the Slit and Breather Hole
 
@@ -118,23 +97,6 @@ Width labels such as EF, F, M, and B are not fully standardized across manufactu
 
 Over a century of development, diverse filling mechanisms were created to transport liquid into the reservoir safely and efficiently.
 
-```
-[Comparative Analysis of Primary Ink Filling Systems]
-
-+-------------------+---------------+--------------------+---------------------------------------------------+
-| Mechanism         | Capacity      | Maintenance Effort | Mechanical Merits and Functional Characteristics  |
-+-------------------+---------------+--------------------+---------------------------------------------------+
-| Cartridge         | Low (0.8-1ml) | Extremely simple   | Disposable polymer tube; optimal for air travel   |
-+-------------------+---------------+--------------------+---------------------------------------------------+
-| Converter         | Low (0.5-0.8) | Simple             | Reusable piston/rotary unit; fits cartridge pens  |
-+-------------------+---------------+--------------------+---------------------------------------------------+
-| Piston Filler     | High (1.5-2ml)| Moderate           | Integral differential-screw drive; Souveran/149   |
-+-------------------+---------------+--------------------+---------------------------------------------------+
-| Plunger / Vacuum  | Huge (varies by model)  | Complex assembly   | Negative-pressure piston stroke; instant fill     |
-+-------------------+---------------+--------------------+---------------------------------------------------+
-| Eyedropper        | Vast (3-5ml)  | Requires care      | Direct pipette fill into barrel; vintage capacity |
-+-------------------+---------------+--------------------+---------------------------------------------------+
-```
 
 ### 5.1 How piston fillers work
 

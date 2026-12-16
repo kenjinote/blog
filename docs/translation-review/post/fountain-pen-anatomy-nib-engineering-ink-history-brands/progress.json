@@ -41,7 +41,8 @@
     "Closed a cross-language maintenance mismatch in subsection 6.2. Replaced stale promotional text and repaired malformed Arabic/Hindi markup so the Japanese source and all 12 translations now give equivalent model-specific cleaning guidance: follow maker instructions, use water for routine rinsing where directed, avoid forceful disassembly and unapproved household chemicals, and use approved service for persistent deposits. Added Pilot’s official cleaning guidance in all 13 editions. Static checks confirm the heading sequence, balanced fences, and link syntax; this is not a native-language editorial review.",
     "Recompared chapter 2.1–2.3 across the Japanese source and all 12 translations. Confirmed the disputed Waterman anecdote remains qualified, the 1884 patent is distinguished from a single-origin claim, Parker’s 1888 founding / 1894 Lucky Curve dates and bounded leak-reduction description are preserved, and Pelikan’s 1929 milestone is limited to its own first model using Kovacs’s patented differential-piston mechanism. Each edition contains the corresponding EBSCO, patent, Parker, and Pelikan sources; no edition is recorded as fully ledger-reviewed.",
     "Revised the chapter 7 overview and chapter 8 conclusion in the Japanese source and all 12 translations. Removed the unsupported “top three”/ranking framing and the redundant table that mixed model-specific materials and specifications; replaced it with a clearly non-ranked selection note. Renamed subsection 7.3 to match its professional-repair content. Replaced universal claims that pens slow thought, nibs memorize a writer, and pens are necessarily inherited with a balanced account of use, care, and model-dependent durability. Static checks confirm matching numbered headings, balanced fences, and four aligned conclusion paragraphs in all editions. The profile subsections 7.1–7.2 were later compared across editions; remaining article sections still need review.",
-    "Compared the chapter 7.1–7.2 maker profiles in the Japanese source and all 12 translations. Confirmed the Montblanc, Pelikan, Parker, Sailor, Pilot, and Platinum claims remain aligned with bounded source descriptions and cited maker histories/catalogs. Pelikan primary materials identify striped Souverän material as cotton-based cellulose acetate. Corrected a stray Japanese character in Arabic and Portuguese article gender agreement. This is limited to the profile sections; it is not a full review of any edition."
+    "Compared the chapter 7.1–7.2 maker profiles in the Japanese source and all 12 translations. Confirmed the Montblanc, Pelikan, Parker, Sailor, Pilot, and Platinum claims remain aligned with bounded source descriptions and cited maker histories/catalogs. Pelikan primary materials identify striped Souverän material as cotton-based cellulose acetate. Corrected a stray Japanese character in Arabic and Portuguese article gender agreement. This is limited to the profile sections; it is not a full review of any edition.",
+    "Audited remaining fenced schematic and filling-system comparison blocks in chapters 3 and 5 across the Japanese source and all 12 translations. Removed the nib schematic, whose legacy tipping-material labels and geometry could mislead readers, and removed unsupported capacity/maintenance comparison tables and travel or instant-fill generalizations; editions without those blocks were already aligned with the source. Static checks confirm matching 28 numbered headings, balanced fences (zero remaining), and no fenced blocks in chapters 3 or 5. Prose claims and the rest of the article still require review."
   ],
   "checks": {
     "meaning": {
@@ -58,7 +59,7 @@
     },
     "code": {
       "status": "partial",
-      "note": "Static checks confirm matching numbered headings and 4 balanced fenced-code delimiters in all 13 editions after removing the component, Slip & Seal, vintage-filler, and brand comparison diagrams/tables. Remaining chapter 3/5 diagrams and tables still need audit."
+      "note": "Static checks confirm matching 28 numbered headings across all 13 editions and balanced fenced-code delimiters (currently zero); the chapter 3 schematic and chapter 5 comparison tables have been removed across editions after their unsupported labels and claims were identified. Remaining prose, equations, and technical claims still need review."
     },
     "links": {
       "status": "partial",
@@ -76,15 +77,16 @@
     "The paper section described zero bleed/feathering and presented Foolscap as one uniform paper type; maker sources support product-specific descriptions, while writing results vary by paper, ink, and pen.",
     "The Sailor/Pilot/Platinum showcase overstated the relationship between gold purity, nib flexibility, and allergy risk and blurred the original rotary Capless with the later knock mechanism; these were corrected against manufacturer histories.",
     "The Lucky Curve text claimed absolute leak prevention, and the Pelikan account conflated the 1929 product milestone with the first piston filler overall. Both claims were narrowed to manufacturer-supported descriptions.",
-    "The nib-doctor subsection included unsupported DIY tine-bending, gap adjustment, and abrasive-polishing instructions. These were replaced by professional-service guidance; traditional lacquer techniques are now distinguished and sourced."
+    "The nib-doctor subsection included unsupported DIY tine-bending, gap adjustment, and abrasive-polishing instructions. These were replaced by professional-service guidance; traditional lacquer techniques are now distinguished and sourced.",
+    "A legacy nib schematic in chapter 3 labeled tipping as iridium or a hard alloy without qualification, and chapter 5 comparison tables in some editions contained unsupported or inconsistent capacity ranges and overgeneralized travel, maintenance, and filling-speed claims. These blocks were removed across all editions for source parity; the associated prose remains to be reviewed."
   ],
   "limitations": [
     "This is a partial claim correction, not a completed translation review. No translation has been marked reviewed in the ledger.",
-    "The full article has not been compared sentence by sentence across the 13 editions. Remaining chapter 7 content, chapter 3 and 5 diagrams/tables, formulas, historical claims, source links, and the rendered article still need a full audit.",
+    "The full article has not been compared sentence by sentence across the 13 editions. Remaining prose in chapters 3 and 5, formulas, historical and technical claims, source links, other article sections, and the rendered article still need a full audit.",
     "The material is AI-generated or AI-edited and still requires native-language editorial review.",
     "Thai edition is absent and was not reviewed."
   ],
-  "nextAction": "Audit remaining chapter 3 and 5 diagrams/tables, equations, historical and technical claims, and source links in every edition, then inspect the rendered article before recording any edition as reviewed.",
+  "nextAction": "Continue the sentence-level comparison of the remaining chapter 3 and 5 prose, equations, technical claims, and source links across all editions, then audit the other chapters and inspect the rendered article before recording any edition as reviewed.",
   "renderedBuildCheck": {
     "date": "2026-12-17",
     "build": "Earlier structural milestone: Hugo article-slice build exit 0 with 13 pages. Current static checks pass for matching numbered headings, balanced fences, and aligned conclusion paragraphs; current edits have not had a rendered build.",

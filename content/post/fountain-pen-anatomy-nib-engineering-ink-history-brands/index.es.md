@@ -51,27 +51,6 @@ Pelikan indica que adquirió la patente del mecanismo de pistón diferencial del
 
 Cada pieza constitutiva de una estilografica esta disenada para cumplir rigurosas exigencias mecanicas y fluidodinamicas.
 
-```
-[Arquitectura en seccion transversal longitudinal de una pluma estilografica]
-
-         [Plumin / Nib]
-          /----------\  <-- Bola de aleacion dura (Punto de iridio)
-         / Respiradero\
-        /     ( )      \  Hendidura capilar (Slit)
-       /       |        \
-       |       |        |
--------+----------------+------- [Seccion de agarre]
-  |    [Alimentador / Feed]|
-  | Canal central + Aletas |
--------+----------------+-------
-       | Deposito de tinta| [Cuerpo / Barril]
-       | (Camara de embolo|
-       |  / Convertidor)  |
-       |                  |
-       | Junta de piston  |
-       +------------------+
-       | Eje diferencial  | [Culote giratorio]
-```
 
 ### 3.1 Geometria del plumin: dinamica de fluidos de la hendidura y el respiradero
 
@@ -118,23 +97,6 @@ Las etiquetas EF, F, M y B no siguen un estándar idéntico entre fabricantes y 
 
 A lo largo de decadas se concibieron multiples soluciones para repostar y albergar tinta con eficacia y limpieza.
 
-```
-[Cuadro comparativo de los principales metodos de carga]
-
-+--------------------+---------------+--------------------+---------------------------------------------------+
-| Sistema            | Capacidad     | Mantenimiento      | Rasgos mecanicos y valoracion funcional           |
-+--------------------+---------------+--------------------+---------------------------------------------------+
-| Cartucho desechable| Baja (0,8-1ml)| Muy sencillo       | Tubo plastico desechable; perfecto para viajes    |
-+--------------------+---------------+--------------------+---------------------------------------------------+
-| Convertidor        | Baja (0,5-0,8)| Sencillo           | Embolo rotativo montado en la espiga del cartucho |
-+--------------------+---------------+--------------------+---------------------------------------------------+
-| Embolo diferencial | Alta (1,5-2ml)| Moderado           | Sistema integral con tornillo reductor; Souveran  |
-+--------------------+---------------+--------------------+---------------------------------------------------+
-| Plunger al vacio   | Enorme (según el modelo)| Despiece complejo  | Golpe de piston que crea vacio; carga instantanea |
-+--------------------+---------------+--------------------+---------------------------------------------------+
-| Cuentagotas directo| Gigante (3-5) | Requiere cautela   | Llenado con pipeta al barril; maxima capacidad    |
-+--------------------+---------------+--------------------+---------------------------------------------------+
-```
 
 ### 5.1 Funcionamiento de los sistemas de pistón
 

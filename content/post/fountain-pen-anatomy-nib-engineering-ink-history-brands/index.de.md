@@ -51,27 +51,6 @@ Pelikan zufolge erwarb das Unternehmen das Patent des ungarischen Ingenieurs The
 
 Jedes einzelne Bauteil eines Füllfederhalters ist darauf ausgelegt, hoechste praezisionsmechanische und stroemungstechnische Randbedingungen zu erfuellen.
 
-```
-[Interner Querschnitt eines Fuellfederhalters]
-
-         [Feder / Nib]
-          /----------\  <-- Schreibkorn (Ultrahartlegierung)
-         /  Atemloch  \
-        /     ( )      \  Federspalt (Slit)
-       /       |        \
-       |       |        |
--------+----------------+------- [Griffstueck / Sektion]
-  |    [Tintenleiter]      |
-  | Zentralkanal + Rippen  |
--------+----------------+-------
-       | Tintenreservoir| [Schaft / Barrel]
-       | (Zylinderbohr. |
-       |  / Konverter)  |
-       |                |
-       | Kolbendichtung |
-       +----------------+
-       | Diff-Gewinde   | [Drehknopf / Fuellknopf]
-```
 
 ### 3.1 Geometrie der Schreibfeder: Stroemungsdynamik von Federspalt und Atemloch
 
@@ -118,23 +97,6 @@ Breitenangaben wie EF, F, M und B sind hersteller- und modellübergreifend nicht
 
 Im Laufe von ueber hundert Jahren wurden unterschiedliche Verfahren ersonnen, um Tinte sauber und verlustfrei aufzunehmen.
 
-```
-[Systemvergleich der gaengigen Tintenfuellsysteme]
-
-+-------------------+---------------+--------------------+---------------------------------------------------+
-| System            | Kapazitaet    | Wartungsaufwand    | Mechanische Charakteristik und Bewertung          |
-+-------------------+---------------+--------------------+---------------------------------------------------+
-| Tintenpatrone     | Klein (0,8-1) | Extrem gering      | Austauschbarer Kunststofftanks; ideal fuer Reisen |
-+-------------------+---------------+--------------------+---------------------------------------------------+
-| Schraubkonverter  | Klein (0,5-0,8)| Gering            | Drehkolben-Einsatz; passend fuer Patronenhalter   |
-+-------------------+---------------+--------------------+---------------------------------------------------+
-| Kolbenmechanik    | Gross (1,5-2) | Maessig            | Fest verbauter Differenzialtrieb; Souveraen / 149 |
-+-------------------+---------------+--------------------+---------------------------------------------------+
-| Plunger / Vakuum  | Riesig (2-3)  | Komplexer Aufbau   | Stoesselhub erzeugt Unterdruck; Sekundenfuellung  |
-+-------------------+---------------+--------------------+---------------------------------------------------+
-| Eyedropper        | Enorm (3-5 ml)| Erhoehtes Risiko   | Direkte Schaftbefuellung per Pipette; historisch  |
-+-------------------+---------------+--------------------+---------------------------------------------------+
-```
 
 ### 5.1 Funktionsweise von Kolbenfüllern
 

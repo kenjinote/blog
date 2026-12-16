@@ -51,27 +51,6 @@ Pelikan indique avoir acquis le brevet du mécanisme à piston différentiel de 
 
 Chaque composant d'un stylo-plume est usine pour satisfaire des contraintes physiques et fluidiques de haute precision.
 
-```
-[Architecture en coupe longitudinale d'un stylo-plume]
-
-         [Plume / Nib]
-          /----------\  <-- Grain d'iridium (Alliage dur)
-         /   Event    \
-        /     ( )      \  Fente (Slit)
-       /       |        \
-       |       |        |
--------+----------------+------- [Section de prehension]
-  |      [Conduit / Feed]  |
-  | Canal central + Chicanes|
--------+----------------+-------
-       | Reservoir d'encre| [Corps / Barillet]
-       | (Chambre piston  |
-       |  / Convertisseur)|
-       |                  |
-       | Joint de piston  |
-       +------------------+
-       | Vis differentielle| [Bouton de remplissage]
-```
 
 ### 3.1 Geometrie de la plume : mecanique des fluides de la fente et de l'event
 
@@ -118,23 +97,6 @@ Les indications EF, F, M et B ne sont pas entièrement normalisées entre fabric
 
 Plus d'un siècle d'inventions a engendre des procedes ingenieux pour aspirer et conserver le liquide dans le corps de l'instrument.
 
-```
-[Etude comparative des principaux modes d'aspiration d'encre]
-
-+--------------------+---------------+--------------------+---------------------------------------------------+
-| Mecanisme          | Capacite      | Entretien          | Particularites techniques et evaluation           |
-+--------------------+---------------+--------------------+---------------------------------------------------+
-| Cartouche jetable  | Faible(0,8-1) | Extremement simple | Tube polymère jetable ; ideal pour les deplacements|
-+--------------------+---------------+--------------------+---------------------------------------------------+
-| Convertisseur      | Faible(0,5-0,8)| Simple            | Piston a vis monte sur embase de cartouche        |
-+--------------------+---------------+--------------------+---------------------------------------------------+
-| Piston integre     | Forte (1,5-2) | Modere             | Mecanisme a vis differentielle integre ; Souveran |
-+--------------------+---------------+--------------------+---------------------------------------------------+
-| Plunger a depression| Enorme (2-3) | Complexe           | Descente de tige a depression ; charge instantanee|
-+--------------------+---------------+--------------------+---------------------------------------------------+
-| Compte-gouttes     | Geante (3-5 ml)| Risque de fuite    | Remplissage direct du corps ; classique mais brut |
-+--------------------+---------------+--------------------+---------------------------------------------------+
-```
 
 ### 5.1 Fonctionnement des stylos à piston
 

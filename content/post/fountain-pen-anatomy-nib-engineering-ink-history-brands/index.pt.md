@@ -51,27 +51,6 @@ A Pelikan informa que adquiriu a patente do mecanismo de pistão diferencial do 
 
 Todos os componentes de uma caneta-tinteiro sao concebidos para cumprir rigorosos parâmetros mecânicos e hidrodinâmicos.
 
-```
-[Arquitetura em corte transversal longitudinal de uma caneta-tinteiro]
-
-         [Pena / Nib]
-          /----------\  <-- Ponto de escrita (Liga ultradura de iridio)
-         /   Respiro  \
-        /     ( )      \  Fenda capilar (Slit)
-       /       |        \
-       |       |        |
--------+----------------+------- [Secao de empunhadura]
-  |   [Alimentador / Feed] |
-  | Canal central + Aletas |
--------+----------------+-------
-       | Reservatorio   | [Corpo / Barril]
-       | (Câmara de pistao|
-       |  / Conversor)  |
-       |                |
-       | Vedacao embolo |
-       +----------------+
-       | Rosca diferenc.| [Botao traseiro de giro]
-```
 
 ### 3.1 Geometria da pena: dinâmica dos fluidos da fenda e do respiro
 
@@ -118,23 +97,6 @@ As indicações EF, F, M e B não são totalmente padronizadas entre fabricantes
 
 Mais de cem anos de experimentacao suscitaram uma rica variedade de engenhos para carregar e estocar o liquido no interior do corpo.
 
-```
-[Painel comparativo dos principais sistemas de succao de tinta]
-
-+--------------------+---------------+--------------------+---------------------------------------------------+
-| Sistema            | Capacidade    | Manutencao         | Aspectos tecnicos e apreciacao funcional          |
-+--------------------+---------------+--------------------+---------------------------------------------------+
-| Cartucho descartav.| Pequena(0,8-1)| Extremamente facil | Tubo polimerico simples; otimo para locomocao     |
-+--------------------+---------------+--------------------+---------------------------------------------------+
-| Conversor rotativo | Pequena(0,5-8)| Facil              | Embolo de rosca acoplavel a haste do cartucho     |
-+--------------------+---------------+--------------------+---------------------------------------------------+
-| Pistao integrado   | Alta (1,5-2ml)| Moderada           | Rosca diferencial embutida no corpo; Souveran/149 |
-+--------------------+---------------+--------------------+---------------------------------------------------+
-| Plunger a vacuo    | Ampla (varia conforme o modelo) | Conjunto complexo  | Movimento rapido de haste sob vacuo; carga veloz  |
-+--------------------+---------------+--------------------+---------------------------------------------------+
-| Conta-gotas direto | Enorme (3-5ml)| Requer prudência   | Tinta gotejada diretamente no chassi; alta carga  |
-+--------------------+---------------+--------------------+---------------------------------------------------+
-```
 
 ### 5.1 Como funcionam as canetas de pistão
 

@@ -51,27 +51,6 @@ Pelikan menyatakan bahwa mereka memperoleh paten mekanisme piston diferensial da
 
 Setiap komponen mikro yang menyusun pena bulu dirancang dengan cermat untuk memenuhi tuntutan fisika mekanis dan dinamika fluida mikro.
 
-```
-[Arsitektur Penampang Melintang Internal Pena Bulu]
-
-         [Mata Pena (Nib)]
-          /----------\  <-- Pelet Tipping (Paduan Logam Superkeras)
-         /   Lubang   \
-        /  Pernapasan  \  Celah (Slit)
-       /      ( )       \
-       |       |        |
--------+----------------+------- [Pegangan (Section / Grip)]
-  |       [Pengalir (Feed)]|
-  | Alur Sentral + Sirip   |
--------+----------------+-------
-       | Tabung Tinta   | [Bodi Pena (Barrel)]
-       | (Ruang Piston /|
-       |  Konverter)    |
-       |                |
-       |  Segel Piston  |
-       +----------------+
-       | Sekrup Diferens| [Kenop Pemutar (Turning Knob)]
-```
 
 ### 3.1 Geometri Mata Pena: Dinamika Fluida Celah dan Lubang Pernapasan
 
@@ -118,23 +97,6 @@ Label lebar seperti EF, F, M, dan B tidak sepenuhnya seragam di antara produsen 
 
 Sepanjang sejarah evolusi pena bulu, beragam mekanisme mekanis canggih diciptakan untuk menyedot dan menampung tinta cair dengan aman.
 
-```
-[Perbandingan Sistematis Berbagai Metode Pengisian Tinta]
-
-┌───────────────────┬──────────────┬───────────────┬────────────────────────────────────────┐
-│      Metode       │Kapasitas Tinta│Perawatan Rutin│          Karakteristik Mekanis         │
-├───────────────────┼──────────────┼───────────────┼────────────────────────────────────────┤
-│ Kartrid Sekali Pakai│ Kecil (0,8-1ml│ Sangat Mudah  │ Tabung polimer praktis, ideal bepergian │
-├───────────────────┼──────────────┼───────────────┼────────────────────────────────────────┤
-│ Konverter Putar/Tarik│ Kecil (0,5-0,8│ Mudah         │ Kompatibel port kartrid, piston sekrup │
-├───────────────────┼──────────────┼───────────────┼────────────────────────────────────────┤
-│ Piston Sekrup Dif.│ Besar (1,5-2ml│ Sedang        │ Piston terintegrasi dalam bodi (Souveran│
-├───────────────────┼──────────────┼───────────────┼────────────────────────────────────────┤
-│ Vakum Plunger     │ Raksasa (berbeda menurut model│ Cukup Rumit   │ Tarikan piston hisap sekali dorong penuh│
-├───────────────────┼──────────────┼───────────────┼────────────────────────────────────────┤
-│ Penetes (Eyedropper)│ Luar Biasa (3-5│ Rawan Bocor   │ Bodi langsung jadi tangki, kapasitas max│
-└───────────────────┴──────────────┴───────────────┴────────────────────────────────────────┘
-```
 
 ### 5.1 Cara kerja pena piston
 
