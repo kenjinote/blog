@@ -10,10 +10,12 @@
     "Section 3 selected passages: corrected quantum-interpretation and Bell/Kochen–Specker scope, identified the neural example as hypothetical, qualified the luck/rollback argument, updated Kane’s 2024 revision to his SFA response, and limited the Basic Argument claim to ultimate responsibility. Changes and citations are present in all 13 editions.",
     "Section 5 neuroscience subsection: checked Libet timing, Soon et al. (2008), Maoz et al. (2019), and Schurger et al. (2012); narrowed claims and cited research in all editions.",
     "Hugo 0.139 minified content-slice build passed; all 13 rendered article pages include the new section 3 philosophical references. Full-site integration, browser visual review, publication and post-publication checks remain pending.",
-    "Section 4 selected PAP/Frankfurt claims: compared the PAP framing and Black/Jones responsibility inference with the current SEP overview; corrected categorical wording in the Japanese source, full English edition, and 11 translated summaries/diagrams; added the translated caveat and SEP reference in all 13 editions. The rest of section 4 still requires review."
+    "Section 4 selected PAP/Frankfurt claims: compared the PAP framing and Black/Jones responsibility inference with the current SEP overview; corrected categorical wording in the Japanese source, full English edition, and 11 translated summaries/diagrams; added the translated caveat and SEP reference in all 13 editions. The rest of section 4 still requires review.",
+    "Section 4 selected dilemma-defense and Pereboom Tax Evasion passages in the Japanese source and full English edition: corrected the two horns to distinguish causal sufficiency from a remaining robust alternative; corrected the necessary-but-not-sufficient moral-reason condition, the idle-device actual sequence, and the contested status of the case; narrowed Fischer semicompatibilism wording and added SEP references. Other section 4 history and examples remain pending.",
+    "Section 4 detailed Black/Jones setup and actual-sequence argument in JA/EN: changed the categorical “all possible scenarios” and “proof” language to describe Frankfurt’s intended inference and record that both the exclusion of alternatives and responsibility judgment are disputed."
   ],
   "pending": [
-    "Continue section 4 review: audit the full Black/Jones setup, dilemma defense, Pereboom case, Hobbes/Hume and conditional-analysis history across every edition, plus remaining equations, diagrams, and links.",
+    "Continue section 4 review: audit Hobbes/Hume and conditional-analysis history, remaining Black/Jones variants and other section 4 claims across every existing edition, plus remaining equations, diagrams, and links.",
     "Native-speaker and subject-matter expert review.",
     "Browser visual/accessibility review of math and Mermaid rendering.",
     "Full-site integration build, publication, and post-publication verification."
@@ -22,13 +24,14 @@
     "Partial AI review only: section 1 opening/position map, section 2 proof and selected replies, selected section 3 passages, section 4 selected PAP/Frankfurt claims, and section 5 neuroscience. The article is not fully reviewed and ledger entries remain scope-incomplete.",
     "Other claims and arguments in section 3 were not all independently checked. The translated scope notes are AI drafts and await native-speaker review.",
     "Hugo 0.139 minified article-slice build generated all 13 editions and all 13 rendered pages contained the section 3 SEP references. No full-site build, browser visual/accessibility inspection, deployment, or post-publication verification was completed.",
-    "Section 4 review is partial. The categorical PAP/Frankfurt claims and conclusion diagrams in the Japanese source, English edition, and 11 translated summaries were qualified; remaining section 4 arguments, equations, links, and details still require audit. Native-speaker and expert review is pending."
+    "Section 4 review is partial. The categorical PAP/Frankfurt claims and conclusion diagrams in the Japanese source, English edition, and 11 translated summaries were qualified; remaining section 4 arguments, equations, links, and details still require audit. Native-speaker and expert review is pending.",
+    "The dilemma-defense/Pereboom passage was directly audited only in Japanese and English, the editions containing the detailed exposition. Other editions are abbreviated and still need a full comparison of their own section 4 content. This AI review is not native-speaker or expert sign-off."
   ],
-  "sourceHash": "ccec0fd501cfbbf55177ed9bf1a375e337076c9fb921012b56f7578fc1b3fabe",
+  "sourceHash": "ac1785e56e3aff700955641d27bd1ce1295ebbdc1eacfb11f055bbb2510af37f",
   "translationHashes": {
     "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.ar.md": "e984b3061e09b2ce4f01f8c6387fdc226debaefddf8ab8b7991e55e02f063cc7",
     "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.de.md": "b8ff04162e23a31353761ab2b48cb53764bf2a6a18f877e90432dfa0ee329deb",
-    "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.en.md": "a08f331f5d3d5114099c6ab84bb5b91299d849bee4e97ccb178ac868ab97e4be",
+    "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.en.md": "1fbe20f44481870c7e0ea2f8f74c90c64458f3921b614385d2350ca1b969a4b8",
     "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.es.md": "4974fb9340b9fd1b98c59d2014cf7c33fae181e2df1ae56e2137aabbf1269b7e",
     "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.fr.md": "8347c3b4ece8e50e6d5790b9d557dd3683e7439ce194b5e0122a8f1437a7be59",
     "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.hi.md": "56ed0bfd142aa20cb8f610c3ca7a9f27ef0a3f4a0653ca51e5db7db4c39585ca",
