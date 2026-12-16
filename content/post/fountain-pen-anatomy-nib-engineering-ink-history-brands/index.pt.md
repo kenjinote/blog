@@ -17,40 +17,15 @@ image: "eyecatch.jpg"
 ---
 
 
-## 1. Introducao: O microcosmo de tinta, gravidade e capilaridade
+## 1. Introdução: tinta, pena e papel
 
-A caneta-tinteiro transcende a condicao de mero instrumento de escrita para se consolidar como o objeto mais sensual e filosofico ja moldado pelas maos humanas. No exato instante em que a ponta metalica toca a folha de papel, sem exigir qualquer forca para baixo, a tensao superficial da tinta liquida e as forcas capilares das fibras vegetais atraem um fluido denso e lustroso que desliza sem resistencia sobre a superficie. Sua sensacao de escrita e frequentemente comparada a "uma lâmina afiada deslizando suavemente sobre o gelo polido" ou "a caricia sutil de uma pluma sobre a pele".
+Uma caneta-tinteiro armazena tinta no corpo e a conduz pela pena até o papel. A sensação ao escrever e a largura do traço dependem do desenho da pena, do ângulo e da pressão, da tinta, do papel e da combinação desses fatores. Em geral, não é preciso pressionar com força, mas a resposta varia de uma pena para outra.
 
-No interior de uma caneta-tinteiro, forcas hidrodinâmicas antagonicas--pressao atmosferica, gravidade, capilaridade e tensao superficial liquida--coexistem em um equilibrio dinamico extremamente refinado. Se o ar penetrar com excessiva rapidez no reservatorio, a tinta extravasa descontroladamente em gotas volumosas ("borroes" ou "burping"). Se a admissao de ar for bloqueada, o fluxo de tinta cessa de imediato, deixando apenas riscos claros e secos na pagina. Sustentar esse equilibrio bifasico microscopico ao longo de decadas sem qualquer componente mecânico movel, dependendo exclusivamente dos microcanais estacionarios do "alimentador" e da "pena", representa um dos pontos culminantes da engenharia de precisao.
+Durante a escrita, o fluxo de tinta e o retorno de ar pelo alimentador atuam em conjunto. A capilaridade participa desse processo, mas os detalhes dependem do projeto. [Explicação da Pilot sobre o alimentador](https://www.pilot.co.jp/media/knowledge/008.html).
 
-```
-[Componentes essenciais da caneta-tinteiro e suas funcoes]
+Os principais componentes são a pena, o alimentador, a seção de apoio, o corpo com reservatório e a tampa. Materiais, canais, vedação e sistemas de abastecimento variam conforme o modelo.
 
-1. Pena (Nib):
-   - Forjada em ligas de ouro 14K, 18K, 21K ou aco inoxidavel.
-   - Estrutura em viga elastica que absorve a pressao de escrita e se abre elasticamente para modular o traco.
-   - Soldada no vertice com uma esfera microscopica de liga ultradura de metais nobres (osmio, iridio, rutenio, tungstênio).
-
-2. Alimentador (Feed):
-   - Usinado em ebonite (borracha vulcanizada dura) ou moldado por injecao em polimero termoplastico ABS.
-   - Integra um canal capilar central para a tinta e dezenas de aletas transversais coletoras (brânquias) que amortecem surtos de pressao e temperatura.
-
-3. Secao de empunhadura (Grip Section):
-   - Regiao ergonomica sustentada pelos dedos do utilizador. Aloja a pena e o alimentador em ajuste justo sob pressao.
-
-4. Corpo (Barril / Barrel):
-   - Estrutura exterior que envolve o reservatorio de tinta, o mecanismo de embolo ou o cartucho/conversor. Confeccionado em celuloide, ebonite, resina nobre ou metais preciosos.
-
-5. Tampa e sistema hermetico:
-   - Evita a evaporacao do solvente aquoso durante as pausas na escrita. Utiliza tampas internas com mola, como o mecanismo "Slip & Seal" da Platinum.
-
-6. Sistema de abastecimento:
-   - Cartuchos descartaveis, conversores de pistao, mecanismos de embolo com rosca diferencial, embolos de succao por vacuo plunger ou enchimento direto por conta-gotas.
-```
-
-Uma caneta-tinteiro transforma-se organicamente em resposta ao ângulo de escrita, a pressao exercida, a velocidade do traco e a composicao fisico-quimica da tinta e do papel. Ao longo de anos de uso intimo, o ponto microscopico de liga nobre desgasta-se e pole-se contra o papel, adaptando-se com fidelidade a fisionomia motora de seu dono. Essa metamorfose organica ("aging") molda uma peca personalizada e insubstituivel, sem similar entre os artigos descartaveis modernos.
-
-Este tratado disseca com rigor cientifico e contexto historico todos os aspectos da caneta-tinteiro: a genealogia de suas patentes pioneiras, a metalurgia e elasticidade aplicadas as penas de ouro, a dinâmica de fluidos dos alimentadores, a cinetica quimica das tintas ferrogalicas e os modelos lendarios das tradicionais manufaturas europeias (Montblanc, Pelikan, Parker) e japonesas (Sailor, Pilot, Platinum).
+A condição da pena pode mudar com o uso prolongado, mas o desgaste e seus efeitos dependem da caneta e do modo de uso. Este artigo aborda história, mecanismos, tinta e cuidados, além de alguns modelos e fabricantes.
 
 ---
 

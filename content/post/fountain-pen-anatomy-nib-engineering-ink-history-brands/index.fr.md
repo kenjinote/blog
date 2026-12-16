@@ -17,40 +17,15 @@ image: "eyecatch.jpg"
 ---
 
 
-## 1. Introduction : Le microcosme d'encre, de gravite et de capillarite
+## 1. Introduction : encre, plume et papier
 
-Le stylo-plume depasse sa condition de simple instrument d'ecriture pour s'affirmer comme l'outil le plus sensuel et philosophique forge par la main de l'homme. Des l'instant ou sa pointe metallique effleure la feuille de papier, sans exiger la moindre pression verticale, la tension superficielle de l'encre fluide et les forces capillaires inherentes aux fibres vegetales attirent un liquide dense et veloute qui glisse sans resistance sur la page. La sensation d'ecriture a ete comparee a "une lame tranchante glissant sans friction sur une glace polie" ou a "la caresse delicate d'un duvet sur la peau".
+Un stylo-plume stocke l’encre dans son corps et l’achemine jusqu’à la plume pour écrire sur le papier. Le confort et la largeur du trait dépendent de la plume, de l’angle et de la pression d’écriture, de l’encre, du papier et de leur interaction. Il n’est généralement pas nécessaire d’appuyer fort, mais la réponse varie selon la plume.
 
-A l'interieur d'un stylo-plume, des forces hydrodynamiques antagonistes--la pression atmospherique, la pesanteur, la capillarite et la tension superficielle liquide--coexistent dans un equilibre dynamique d'une infinie vulnerabilite. Si l'air penètre trop vivement dans le reservoir, l'encre s'echappe de manière anarchique en lourdes gouttes ("degorgeoir" ou "burping"). Si l'entree d'air est bridee, le debit d'encre s'interrompt instantanement, n'abandonnant sur le papier que des griffures blanches et seches. Parvenir a perenniser cet equilibre fluide diphasique microscopique pendant des decennies sans aucune pièce mecanique mobile, uniquement par le truchement des micro-fentes statiques du "conduit" et de la "plume", represente l'un des sommets de l'ingenierie de precision.
+Pendant l’écriture, l’arrivée d’encre et le retour d’air dans le conduit fonctionnent ensemble. La capillarité intervient dans ce processus, dont les détails dépendent de la conception. [Explication de Pilot sur le conduit](https://www.pilot.co.jp/media/knowledge/008.html).
 
-```
-[Composants fondamentaux du stylo-plume et leurs fonctions]
+Les principaux éléments sont la plume, le conduit, la section de préhension, le corps et son réservoir, ainsi que le capuchon. Matériaux, canaux, étanchéité et systèmes de remplissage varient selon le modèle.
 
-1. Plume (Nib) :
-   - Elaboree a partir d'alliages d'or 14K, 18K, 21K ou d'acier inoxydable.
-   - Poutre elastique absorbant la force d'appui et ecartant ses becs pour moduler l'epaisseur du trait.
-   - Dotee a son extremite d'une sphere microscopique en alliage de metaux refractaires precieux (osmium, iridium, ruthenium, tungstene).
-
-2. Conduit (Feed) :
-   - Usine dans la masse d'ebonite (caoutchouc dur vulcanise) ou moule par injection en resine ABS.
-   - Integre une rainure capillaire centrale d'acheminement et des dizaines de lamelles collectrices transversales absorbant les surpressions thermiques et barometriques.
-
-3. Section de prehension (Grip Section) :
-   - Fret ergonomique maintenu par les doigts de l'utilisateur. Enserre fermement la plume et le conduit dans un ajustement serre.
-
-4. Corps (Barillet / Barrel) :
-   - Fût principal enveloppant le reservoir d'encre, le mecanisme a piston ou la cartouche/convertisseur. Forme en celluloïd, ebonite, resine precieuse ou metaux nobles.
-
-5. Capuchon et etancheite :
-   - Empeche la deshydratation du bloc-plume pendant l'inactivite. Met en œuvre des capuchons internes suspendus, a l'instar du mecanisme "Slip & Seal" de Platinum.
-
-6. Système d'alimentation :
-   - Cartouches jetables, convertisseurs amovibles, mecanismes a piston a vis differentielle, pistons a depression plongeante ou remplissage direct au compte-gouttes.
-```
-
-Le stylo-plume se metamorphose au contact de chaque scripteur : l'angle d'attaque, la vigueur d'appui, la vélocite du geste ainsi que la composition physico-chimique de l'encre et du papier modifient son expression. Au fil des annees, le grain d'alliage dur s'use infinitesimalement contre les fibres pour epouser fidelement les reflexes de la main. Ce processus de rodage intime ("aging") faconne un instrument unique au monde, dont l'equivalence n'existe dans aucun objet d'ecriture moderne.
-
-Ce traite decortique avec une minutie scientifique et historique les fondements du stylo-plume : l'epopee de ses brevets fondateurs, la metallurgie et la theorie des poutres elastiques appliquees aux alliages d'or, la microfluidique des conduits, la cinetique d'oxydation des encres ferrogalliques, jusqu'aux chefs-d'œuvre des maisons occidentales (Montblanc, Pelikan, Parker) et des maîtres artisans japonais (Sailor, Pilot, Platinum).
+L’état d’une plume peut évoluer avec un usage prolongé, mais l’usure et ses effets dépendent du stylo et de son utilisation. Cet article présente l’histoire, les mécanismes, les encres et l’entretien, ainsi que quelques modèles et fabricants.
 
 ---
 

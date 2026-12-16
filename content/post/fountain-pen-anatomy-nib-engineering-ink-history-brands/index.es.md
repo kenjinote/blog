@@ -17,40 +17,15 @@ image: "eyecatch.jpg"
 ---
 
 
-## 1. Introduccion: El microcosmos de tinta, gravedad y capilaridad
+## 1. Introducción: tinta, plumín y papel
 
-La pluma estilografica trasciende su condicion de simple instrumento de escritura para erigirse en la herramienta mas sensual y filosofica concebida por la mano del ser humano. En el instante preciso en que su punta metalica entra en contacto con el papel, sin demandar la menor presion descendente, la tension superficial de la tinta liquida y las fuerzas capilares de las fibras vegetales atraen un fluido denso y lustroso que se desliza sin esfuerzo sobre la pagina. Su sensacion de escritura ha sido descrita con acierto como "una cuchilla afilada deslizandose sobre hielo pulido" o "el roce etereo de una pluma de plumon sobre la piel".
+Una pluma estilográfica almacena tinta en el cuerpo y la conduce hasta el plumín para escribir sobre el papel. La sensación y el grosor del trazo dependen del diseño del plumín, el ángulo y la presión al escribir, la tinta, el papel y la combinación de estos factores. Por lo general no hace falta apretar con fuerza, aunque la respuesta varía según el plumín.
 
-En el interior de una estilografica conviven magnitudes hidrodinamicas antagonicas--presion atmosferica, gravedad, capilaridad y tension superficial liquida--en un equilibrio dinamico sumamente vulnerable. Si el aire penetra demasiado deprisa en el deposito, la tinta brota descontroladamente en pesadas gotas ("borbotones" o "burping"). Si la admision de aire se estrangula, el caudal se detiene al instante, dejando tras de si aranazos tenues y secos. Mantener este equilibrio microscopico bifasico durante decadas de uso continuo sin una sola pieza movil, unicamente mediante las microranuras estacionarias del "alimentador" y del "plumin", constituye la cumbre de la ingenieria de precision.
+Al escribir, el suministro de tinta y el retorno de aire a través del alimentador funcionan conjuntamente. La capilaridad forma parte del proceso, pero los detalles dependen del diseño. [Explicación de Pilot sobre el alimentador](https://www.pilot.co.jp/media/knowledge/008.html).
 
-```
-[Componentes esenciales de la pluma estilografica y sus funciones]
+Las partes principales son el plumín, el alimentador, la sección de agarre, el cuerpo con su depósito y el capuchón. Los materiales, canales, cierres y sistemas de carga varían según el modelo.
 
-1. Plumin (Nib):
-   - Forjado en aleaciones de oro de 14K, 18K, 21K o acero inoxidable.
-   - Viga elastica que amortigua la presion de escritura y se abre elásticamente para modular el grosor del trazo.
-   - Soldado en su extremo con una microesfera de aleacion ultradura de metales preciosos (osmio, iridio, rutenio, wolframio).
-
-2. Alimentador (Feed):
-   - Mecanizado en ebonita (caucho vulcanizado duro) o moldeado por inyeccion en resina termoplastica ABS.
-   - Dispone de un canal capilar central para la tinta y decenas de aletas transversales (branquias colectoras) que compensan cambios bruscos de presion y temperatura.
-
-3. Seccion de agarre (Grip Section):
-   - Zona ergonomica guiada por los dedos del usuario. Sujeta con firmeza el plumin y el alimentador mediante ajuste a presion.
-
-4. Cuerpo (Barril / Barrel):
-   - Chasis exterior que protege el deposito de tinta, el embolo o el cartucho/convertidor. Elaborado en celuloide, ebonita, resina noble o metales preciosos.
-
-5. Capuchon y sistema hermetico:
-   - Evita la evaporacion del disolvente acuoso durante los periodos de reposo. Emplea capuchones interiores amortiguados, como el mecanismo "Slip & Seal" de Platinum.
-
-6. Sistema de carga:
-   - Cartuchos desechables, convertidores de rosca/embolo, pistones de embolo con tornillo diferencial, cargadores por vacio plunger o llenado cuentagotas.
-```
-
-Una pluma estilografica se transforma de manera organica en respuesta al angulo de apoyo, la fuerza de apoyo, la rapidez del trazo y la naturaleza fisicoquimica de la tinta y el papel empleados. A lo largo de anos de uso intimo, la diminuta punta de aleacion se desgasta y pule microscopicamente contra el papel, adaptandose fielmente a la biomecanica de la mano de su propietario. Este proceso de moldeado organico ("aging") da lugar a una pieza irrepetible y personalizada que carece de equivalente en el instrumental de escritura moderno.
-
-Este tratado aborda con rigor academico y exhaustividad tecnica todos los aspectos de la pluma estilografica: su trayectoria de patentes e innovaciones historicas, la metalurgia y resistencia de materiales aplicada a los plumines dorados, la microfluidica del alimentador, la cinetica quimica de las tintas ferrogalicas y las grandes obras maestras de las firmas historicas europeas (Montblanc, Pelikan, Parker) y los legendarios talleres artesanales japoneses (Sailor, Pilot, Platinum).
+El plumín puede cambiar con el uso prolongado, pero el desgaste y sus efectos en la escritura dependen de la pluma y de cómo se utilice. Este artículo repasa la historia, los mecanismos, la tinta y el cuidado, además de algunos modelos y fabricantes.
 
 ---
 

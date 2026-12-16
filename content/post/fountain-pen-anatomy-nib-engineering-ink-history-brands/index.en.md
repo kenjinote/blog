@@ -17,40 +17,15 @@ image: "eyecatch.jpg"
 ---
 
 
-## 1. Introduction: The Microcosm of Ink, Gravity, and Capillary Action
+## 1. Introduction: Ink, Nib, and Paper
 
-The fountain pen transcends its role as a mere writing instrument; it represents the most sensual and philosophical tool ever devised by human hands. The moment its metal nib touches the surface of paper, without demanding any excess downward pressure, the surface tension of the liquid ink and the capillary forces of the paper fibers draw forth a deep, glossy fluid that glides effortlessly across the page. Its writing feel has been variously described as "a sharp blade gliding effortlessly across mirror-smooth ice" or "the gentle caress of a soft feather over skin."
+A fountain pen stores ink in its body and delivers it through the nib to make marks on paper. Writing feel and line width depend on nib design, writing angle and pressure, ink, paper, and how these factors work together. Heavy pressure is generally unnecessary, though responsiveness varies among nibs.
 
-Inside a fountain pen, contradictory fluid dynamic forces--atmospheric pressure, gravity, capillary action, and liquid surface tension--exist in an extraordinarily delicate, dynamic equilibrium. If air enters the internal reservoir too rapidly, ink floods uncontrollably from the nib in heavy droplets ("burping"). If air admission is choked, ink flow starves instantly, leaving faint, dry scratches on the page. Maintaining this microscopic, two-phase fluid balance across decades of use without a single active moving part, relying purely on the micro-slits of the stationary "feed" and "nib," is the crowning achievement of fountain pen engineering.
+During writing, ink delivery and air returning through the feed system work together. Capillary action is part of this process, but details vary by design. [Pilot’s explanation of the feed](https://www.pilot.co.jp/media/knowledge/008.html).
 
-```
-[Main Fountain Pen Components and Their Functions]
+The main parts are the nib, which guides ink onto paper; the feed, which supports flow; the section, which provides a grip; the barrel and reservoir; and the cap, which protects the nib when unused. Materials, channels, seals, and filling systems vary by model.
 
-1. Nib:
-   - Crafted from 14K, 18K, 21K gold alloys or stainless steel.
-   - An elastic beam structure that cushions writing pressure and flexes open to produce subtle line variation.
-   - Welded at its tip with a microscopic sphere of ultra-hard precious metal alloy (osmium, iridium, ruthenium, tungsten).
-
-2. Feed:
-   - Precision-machined from ebonite (hard vulcanized rubber) or injection-molded from ABS resin.
-   - Integrates a central capillary ink channel and dozens of transverse air collector fins that absorb sudden pressure and temperature spikes.
-
-3. Section (Grip):
-   - The ergonomic collar gripped by the writer's fingers. Securely friction-fits the nib and feed assembly.
-
-4. Barrel:
-   - The primary body shell encasing the ink reservoir, piston mechanism, or cartridge/converter. Formed from celluloid, ebonite, precious resin, or fine metals.
-
-5. Cap and Airtight Mechanism:
-   - Prevents solvent evaporation while idle. Employs spring-loaded inner caps, such as Platinum's "Slip & Seal Mechanism."
-
-6. Ink Filling System:
-   - Disposables (cartridges), converters, internal differential-screw piston fillers, vacuum plungers, or high-capacity eyedroppers.
-```
-
-A fountain pen morphs dynamically according to the writer's grip angle, writing pressure, stroke velocity, and the specific physicochemical properties of the chosen ink and paper. Over years of devoted use, the microscopic alloy tipping slowly polishes against paper fibers, adapting uniquely to the writer's idiosyncratic hand habits. This living metamorphosis ("aging") into an irreplaceable, personalized instrument has no equivalent among modern disposable writing utensils.
-
-This treatise provides a systematic and exhaustive engineering analysis of the fountain pen: its evolutionary history from early patents to maturity, the metallurgy and elastic beam theory of gold nibs, feed microfluidics, ink oxidation chemistry, and the pinnacle creations of historic Western houses (Montblanc, Pelikan, Parker) alongside Japan's legendary masters (Sailor, Pilot, Platinum).
+A nib can change with extended use, but wear and its effect on writing depend on the pen and how it is used. This article covers fountain-pen history, mechanisms, ink and care, and selected models and makers.
 
 ---
 

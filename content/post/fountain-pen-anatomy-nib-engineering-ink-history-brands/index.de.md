@@ -17,40 +17,15 @@ image: "eyecatch.jpg"
 ---
 
 
-## 1. Einleitung: Der Mikrokosmos aus Tinte, Schwerkraft und Kapillarkraft
+## 1. Einleitung: Tinte, Feder und Papier
 
-Der Fuellfederhalter ist weit mehr als ein blosses Schreibwerkzeug; er ist das sinnlichste und philosophischste Instrument, das Menschenhand je geschaffen hat. Sobald die Metallspitze das Papier beruehrt, zieht die Oberflaechenspannung der fluessigen Tinte in Kombination mit den Kapillarkraeften der Papierfasern vollkommen drucklos einen tiefen, glaenzenden Strich ueber die Seite. Sein Schreibgefuehl wird oft treffend beschrieben als "eine scharfe Klinge, die muehelos ueber spiegelglattes Eis gleitet", oder "die sanfte Beruehrung einer Daunenfeder auf der Haut".
+Ein Füllfederhalter speichert Tinte im Schaft und führt sie über die Feder auf das Papier. Schreibgefühl und Strichbreite hängen vom Federdesign, Schreibwinkel und -druck, von Tinte und Papier sowie ihrem Zusammenspiel ab. Starker Druck ist im Allgemeinen nicht nötig; die Reaktion unterscheidet sich je nach Feder.
 
-Im Inneren eines Fuellfederhalters stehen gegensaetzliche stroemungsmechanische Kraefte--Atmosphaerendruck, Schwerkraft, Kapillaritaet und fluessige Oberflaechenspannung--in einem ausserordentlich empfindlichen, dynamischen Gleichgewicht. Stroemt Luft zu rasch in das Reservoir nach, wird die Tinte unkontrolliert in schweren Tropfen ausgetrieben ("Klecksen" bzw. "Burping"). Wird die Luftzufuhr abgeschnuert, bricht der Tintenfluss augenblicklich ab und hinterlaesst blasse, trockene Kratzspuren. Dieses mikroskopische Zweiphasen-Gleichgewicht ueber Jahrzehnte des taeglichen Gebrauchs ohne ein einziges aktives mechanisches Bauteil rein ueber die stationaeren Mikrostrukturen von "Tintenleiter" und "Feder" aufrechtzuerhalten, repraesentiert die Krone der feinmechanischen Ingenieurskunst.
+Beim Schreiben wirken Tintenfluss und zurückströmende Luft im Tintenleiter zusammen. Kapillarkräfte sind daran beteiligt, doch die Einzelheiten hängen von der Konstruktion ab. [Pilots Erklärung des Tintenleiters](https://www.pilot.co.jp/media/knowledge/008.html).
 
-```
-[Hauptkomponenten des Fuellfederhalters und ihre Funktionen]
+Zu den Hauptteilen gehören Feder, Tintenleiter, Griffstück, Schaft mit Reservoir und Kappe. Materialien, Kanäle, Abdichtung und Füllsystem unterscheiden sich je nach Modell.
 
-1. Schreibfeder (Nib):
-   - Hergestellt aus 14-Karat-, 18-Karat- oder 21-Karat-Goldlegierungen sowie Edelstahl.
-   - Ein elastischer Biegekoerper, der den Schreibdruck abfedert und sich spreizt, um dynamische Linienvariationen zu erzeugen.
-   - An der Spitze mit einem ultraharten Edelmetall-Schreibkorn (Legierung aus Osmium, Iridium, Ruthenium und Wolfram) verschweisst.
-
-2. Tintenleiter (Feed):
-   - Praezise aus Ebonit (Hartgummi) fraesend gefertigt oder aus ABS-Kunststoff spritzgegossen.
-   - Integriert einen zentralen Kapillarkanal fuer die Tinte sowie Dutzende von Querrippen (Ausgleichslamellen), die ploetzliche Druck- und Temperaturschwankungen kompensieren.
-
-3. Griffstueck (Sektion):
-   - Der ergonomische Zylinder, der von den Fingern gefuehrt wird. haelt Feder und Tintenleiter im festen Passsitz zusammen.
-
-4. Schaft / Korpus (Barrel):
-   - Die aeussere Schutzhuelle, die das Tintenreservoir, die Kolbenmechanik oder den Konverter beherbergt. Gefertigt aus Zelluloid, Ebonit, Edelharz oder Edelmetallen.
-
-5. Kappe und Dichtungssystem:
-   - Schuetzt vor Austrocknung waehrend der Schreibpausen. Nutzt gefederte Innenkappen, wie etwa Platinums "Slip & Seal-Mechanismus".
-
-6. Tintenfuellsystem:
-   - Patronen, Konverter, integrierte Differenzial-Schraubenkolben, Unterdruck-Plunger oder hochvolumige Eyedropper-Reservoirs.
-```
-
-Ein Fuellfederhalter verwandelt sich dynamisch mit dem Handwinkel, dem Schreibdruck, dem Tempo und den physikochemischen Eigenschaften von Tinte und Papier. Ueber Jahre hinweg poliert sich das mikroskopische Schreibkorn an den Fasern des Papiers ein und passt sich exakt den individuellen Schreibgewohnheiten seines Besitzers an. Diese Verwandlung zu einem unwiederbringlichen Unikat besitzt unter modernen Schreibgeraeten keinerlei Parallele.
-
-Diese Abhandlung widmet sich einer erschoepfenden ingenieurwissenschaftlichen Sezierung des Fuellfederhalters: seiner Evolutionsgeschichte von den fruehen Patenten bis zur Reife, der Metallurgie und Biegemechanik goldener Schreibfedern, der Stroemungsphysik des Tintenleiters, der chemischen Kinetik von Eisengallustinten sowie den Meisterwerken traditionsreicher Haeuser (Montblanc, Pelikan, Parker) und den herausragenden japanischen Manufakturen (Sailor, Pilot, Platinum).
+Bei längerer Nutzung kann sich der Zustand der Feder verändern. Verschleiß und Auswirkungen auf das Schreibgefühl hängen jedoch vom Füller und seiner Nutzung ab. Dieser Artikel behandelt Geschichte, Mechanismen, Tinte und Pflege sowie ausgewählte Modelle und Hersteller.
 
 ---
 
