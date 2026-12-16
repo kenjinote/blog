@@ -1,6 +1,6 @@
 ---
 title: "Bagaimana membuktikan bahwa program memenuhi sifat yang ditentukan tanpa menjalankannya? Verifikasi Formal dan Model Checking"
-description: "Dari maksim abadi Dijkstra dan teorema ketidakpastian Rice hingga logika Floyd-Hoare, solver SMT Z3, logika temporal dan Model Checking (TLA+), bencana roket Ariane 5, interpretasi abstrak (koneksi Galois), serta pembukti teorema interaktif (Coq, Lean 4, CompCert, seL4)."
+description: "Dari maksim abadi Dijkstra dan teorema ketakterputusan Rice hingga logika Floyd-Hoare, solver SMT Z3, logika temporal dan Model Checking (TLA+), bencana roket Ariane 5, interpretasi abstrak (koneksi Galois), serta pembukti teorema interaktif (Coq, Lean 4, CompCert, seL4)."
 slug: "formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers"
 date: "2026-10-18T08:00:00+09:00"
 image: "eyecatch.jpg"

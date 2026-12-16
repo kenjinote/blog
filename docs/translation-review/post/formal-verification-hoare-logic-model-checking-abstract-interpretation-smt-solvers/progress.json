@@ -24,13 +24,13 @@
     "en"
   ],
   "currentHashesAtPartialReview": {
-    "index.ar.md": "7f369ef7ce732582fddc4fd74a8e3f3296d62a5186a3889de3bcaaa1a50d28c9",
+    "index.ar.md": "fe19e863f39b59538768753292aa850b2bbdb447ca3456b4764902e5aaac7c3c",
     "index.de.md": "14e46392946fad15391c9efc7ed5abf4b9630947598f61923846ce8f7dca56e4",
     "index.en.md": "30f39d107adc49b24a2463e10402c58ef487682fe598f3b63fa5133ed1cc9f31",
     "index.es.md": "d283cc42926a005b6ab98282ebb3d44d95057c5a0b0c97d62d9c0fd71558d35f",
     "index.fr.md": "b636211eb1b332a429720df7ab407904f625bfaf4162c87b71f5172e24864077",
     "index.hi.md": "92b952ddde1d1146513a6999e0686e97209b5eb392fa58c8e045b44745798ba6",
-    "index.id.md": "3fde8cd9171217cc0a3ccf389974c3b4f0eb9a831aff7c451c3a35fb44d08ca6",
+    "index.id.md": "06f31a6bc2ce5882bef2fe399cd556b7fcf590cd9e5f32190390d5aba4805774",
     "index.ja.md": "a0df82cec4c1391cf2281d844b5a501510b8b79b7b4b47e81d5ca3901d23a832",
     "index.ko.md": "1f41c750b06b61ae8718e9b2ecb1855c8938136792ab79f775746e43241da4b0",
     "index.pt.md": "1ef83ae55429ae5bfd324556ec0dc8199221131f756c8fa53bfae4b5206df14c",
@@ -165,7 +165,8 @@
     "2026-12-16: 全13版を対象にwp(skip)、wp(x:=E)、逐次合成、if/elseのガード付き論理積の表示式を検索し照合。短縮11版（AR/DE/ES/FR/HI/ID/KO/PT/RU/ZH-CN/ZH-TW）の式は記号まで一致。JA/ENでは同じ話題が別構成で記述されるため、対応するwp計算段落の対応付けと残りの文章照合は未完了。Dijkstra一次資料ではwpの意味が正常終了を含むことを確認。",
     "2026-12-16: JA/ENの§2.3をEWD 472と照合。Dijkstraのwpは正常終了して事後条件を満たす状態を保証する変換器であるため、ループ不変条件の保存を部分正当性として示す条件は wp(S,I) でなくHoare三つ組 {I∧B} S {I} とした。全正当性には各本体実行の停止と整礎順序での減少が必要と明記。JA/EN双方の説明を修正し、英語導入にあった「1975」重複も除去。更新はJA/ENの該当節に限定し、短縮版11言語では同じwp保存式を使っていないことを検索で確認。出典: https://www.cs.utexas.edu/~EWD/transcriptions/EWD04xx/EWD472.html (wp定義・代入と逐次合成の意味)",
     "2026-12-16: Astrée/A340の段落を13版で照合（JA/ENは§4.4、短縮版は4.2等に統合）。2003年11月、A340主飛行制御Fly-by-Wireの132,000行C、RTEの自動解析、2.8 GHz/32-bit/300 MB環境で1時間20分、ゼロ誤警報、および2004年以降のA380対象拡張を公式Astréeプロジェクト資料と比較。各版とも結論を特定RTE・解析プログラム・仮定に限定し、全欠陥不存在を意味しないと明記。翻訳間で数値・範囲の矛盾は見つからず、本文修正不要。これは当該事例段落のみの確認。出典: https://www.astree.ens.fr/",
-    "2026-12-16: 参考文献欄をJA/ENで比較。両版の11項目は著者・書誌情報・順序が一致し、Yang et al. とZ3論文への明示リンクも一致。短縮11版には独立した参考文献欄がなく、出典リンクが本文に散在するため、それらの出典網羅性は未確認。今回は書誌の外部事実検証は行っていない。"
+    "2026-12-16: 参考文献欄をJA/ENで比較。両版の11項目は著者・書誌情報・順序が一致し、Yang et al. とZ3論文への明示リンクも一致。短縮11版には独立した参考文献欄がなく、出典リンクが本文に散在するため、それらの出典網羅性は未確認。今回は書誌の外部事実検証は行っていない。",
+    "2026-12-16: 全13版のtitle/description front matterを横断確認。ARのdescriptionでRiceを一般的な「不可能性」と表していたため「決定不能性」に限定し、IDの誤訳「ketidakpastian（不確実性）」を本文用語と一致する「ketakterputusan（決定不能性）」に修正。他のメタデータは本確認範囲で意味の明確な不一致を確認せず。全本文・キーワード・母語自然さの全面確認ではない。"
   ],
   "checks": {
     "meaning": {
@@ -491,7 +492,8 @@
     "Added the scoped seL4 proof-effort estimates to AR/ES/HI/ID/KO/PT and the official 2009 primary paper citation to all 13 editions; the paper distinguishes ~20 person-years of proof effort (including research/tooling) and ~11 seL4-specific, while the official project statistics give ~25 person-years overall.",
     "Added the primary PLDI 2011 study’s >325 bugs / three-year result to all 11 condensed CompCert summaries and relocated its existing citation adjacent to the claim; verified the limited tested-component scope in all editions.",
     "Removed the unqualified “infinite / undecidable” label from the abstract-interpretation concrete-domain diagram in AR/DE/ES/FR/HI/ID/KO/PT/RU/zh-CN/zh-TW; retained C=P(Σ) and the soundness relation.",
-    "Corrected JA/EN §2.3 loop-preservation condition from wp(S,I), which would also require body termination, to the partial-correctness Hoare triple {I∧B} S {I}; clarified body termination plus a well-founded decreasing measure for total correctness. Removed duplicated 1975 phrasing in EN."
+    "Corrected JA/EN §2.3 loop-preservation condition from wp(S,I), which would also require body termination, to the partial-correctness Hoare triple {I∧B} S {I}; clarified body termination plus a well-founded decreasing measure for total correctness. Removed duplicated 1975 phrasing in EN.",
+    "Corrected Rice theorem metadata terminology in AR (generic impossibility to undecidability) and ID (uncertainty to undecidability), aligned with the terminology in each edition."
   ],
   "sourceChecks": [
     {
@@ -1343,15 +1345,15 @@
     },
     "interpretation": "Structural signal only; missing headings do not prove omitted meaning because content may be consolidated under other headings. Full paragraph-level comparison remains required."
   },
-  "nextAction": "詳細版本文と短縮版要約の段落対応を続ける。未照合の本文・結び・参考文献・図表注記を言語ごとに確認し、修正のたびにハッシュと生成ページを検証する。全対象の確認が済むまで完了台帳へ登録しない。",
+  "nextAction": "引き続き13版の全文・図表注記・用語・参照の対応を確認する。節番号が異なる短縮版も段落単位で詳細版と対応付け、必要な修正ごとにハッシュ、生成HTML、記録を更新する。",
   "renderedBuildCheck": {
     "date": "2026-12-16",
-    "command": "hugo --contentDir .tmp-formal-review-content-20261216/content --destination .tmp-formal-review-public-20261216i --cacheDir <absolute task cache> --noBuildLock --minify --buildFuture --baseURL https://kenji.blog/",
+    "command": "hugo --contentDir .tmp-formal-review-content-20261216/content --destination .tmp-formal-review-public-20261216j --cacheDir <absolute task cache> --noBuildLock --minify --buildFuture --baseURL https://kenji.blog/",
     "hugoVersion": "v0.139.0 extended",
     "exitCode": 0,
-    "durationMs": 1043,
+    "durationMs": 936,
     "generatedLocalizedArticlePages": 13,
-    "result": "Article-only Hugo build passed after the JA/EN §2.3 corrections; all 13 localized article pages were generated. The partial-correctness loop rule now renders as a Hoare triple.",
+    "result": "Article-only Hugo build passed after AR/ID metadata correction. Inspected rendered description meta tags in both localized pages and confirmed the undecidability terms.",
     "warnings": [
       "Article-only content root lacks search/archive/JSON home layouts.",
       "Theme has untranslated Portuguese UI strings."
