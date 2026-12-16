@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/index.ar.md": {
+      "source": "post/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/index.ja.md",
+      "reviewedAt": "2026-12-17",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "sourceHash": "f0959a205ddd40f678552fdcfb752fb7cfd6775e380e36e9b4b16b64e94b26cc",
+      "translationHash": "58ff8d48a641fbf3e750f52522d17e57c178d7c2016f9fa5497b5fb00b83b80d",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the full Arabic edition against the Japanese source and topic-level source checks: bounded testing and Java overflow; Halting/Rice limits; sound over-approximation; Hoare triples and weakest preconditions; Dafny binary search; SMT and symbolic execution; temporal logic/model checking and fairness; BDD/BMC/IC3; DynamoDB; Ariane 5; abstract domains and Astrée; Coq/Rocq, Lean, Isabelle, CompCert, seL4; comparison table and AI conclusion. Arabic is intentionally concise; key claims and their model/scope limitations are retained."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Arabic renderings and English technical labels for partial computability/extensionality, sound over-approximation, Hoare triple/partial and total correctness, weakest precondition, loop invariant/ranking measure, LTL/CTL, Buechi automata, abstract interpretation/Galois connection, widening, dependent types, and proof kernels."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the input-space arithmetic, Rice statement, reachability safety implication, Hoare and wp rules, Dafny loop invariants/termination measure, LTL/CTL safety and response formulas, abstract interpretation Galois/fixpoint conditions, octagon/polyhedra complexity, and key numerical claims with the source/topic records. Browser rendering produced 56 KaTeX expressions without errors."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared executable Java binary-search and Dafny binary-search token sequences with the detailed editions; executable tokens match after comments/formatting are ignored. The Arabic concise edition omits the optional Python simulation and separate C example rather than translating them incorrectly. No code was executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "The Arabic source has 33 unique external URLs. All 33 are present as href targets in the generated Arabic page. The current 48-URL article audit records response statuses; one ACM DOI returns HTTP 403 to automated GET but its bibliographic identity is confirmed via a Crossref-derived record. Hreflang targets resolve in the local article-slice build."
+        }
+      },
+      "summary": "Completed a full-edition AI comparison of the current Arabic translation against Japanese and the article’s topic-level references. Corrected one repeated Arabic fairness qualification in §3.1. Verified mathematical notation, Java/Dafny algorithm tokens, citation targets, and the generated Arabic page. This is a concise edition; omissions of optional examples and a standalone bibliography are recorded rather than treated as parity claims.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native Arabic editor has signed off.",
+        "The Java and Dafny examples were compared statically but not executed.",
+        "The Arabic edition is concise and omits the optional Python simulation, C example, and separate bibliography; relevant references are inline.",
+        "Local article-slice render checks passed, but deployment and live-site verification remain pending.",
+        "The sitewide review queue remains in progress."
+      ]
+    }
+  }
+}

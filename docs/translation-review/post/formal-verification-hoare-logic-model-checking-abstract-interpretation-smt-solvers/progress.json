@@ -1,8 +1,8 @@
 {
   "article": "post/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers",
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "auditor": "Codex (AI)",
-  "status": "partial_content_corrections_all_editions_full_translation_review_render_and_link_checks_pending_not_ledger_eligible",
+  "status": "partial_ja_en_ar_full_editions_reviewed_remaining_translations_publication_and_live_verification_pending",
   "source": "index.ja.md",
   "existingTranslations": 12,
   "locales": [
@@ -21,10 +21,11 @@
   ],
   "reviewedEditions": [
     "ja",
-    "en"
+    "en",
+    "ar"
   ],
   "currentHashesAtPartialReview": {
-    "index.ar.md": "234919af532246c028b98442608eff59c0b0c19595ba629bbfbca5edd78578e3",
+    "index.ar.md": "58ff8d48a641fbf3e750f52522d17e57c178d7c2016f9fa5497b5fb00b83b80d",
     "index.de.md": "77ec28fee4bfc23441050905554d12b05c96855e8fef706f78282fc85caf90b3",
     "index.en.md": "b2ab9e5a769986991b14145c8073eba1ea8e4ec6a7e12cd02eb4e64699263b3d",
     "index.es.md": "f9cf58b6cc2390a050f680df25c364227e515b79738ba8f2852911da0fb8c0dd",
@@ -1380,7 +1381,7 @@
     },
     "interpretation": "Structural signal only; missing headings do not prove omitted meaning because content may be consolidated under other headings. Full paragraph-level comparison remains required."
   },
-  "nextAction": "Continue the full section-by-section source-to-translation comparison and code/math/link/render checks. Section 1.1 is recorded for all editions; keep the article out of the completion ledger until every section and edition is covered.",
+  "nextAction": "Continue full-edition review of the remaining 10 translations, then complete sitewide coverage, publication, and live-site verification. The Japanese, English, and Arabic editions have full-edition AI reviews recorded; Arabic render/link checks passed in an isolated article-slice build.",
   "renderedBuildCheck": {
     "date": "2026-12-16",
     "command": "hugo --contentDir <temporary content directory containing the article bundle> --destination <temporary output> --minify --disableKinds home,section,taxonomy,term,RSS,sitemap,robotsTXT",

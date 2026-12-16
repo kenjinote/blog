@@ -30865,6 +30865,16 @@
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/deep-sea-hydrothermal-vent-ecosystem-chemosynthesis-guide/review.json",
       "evidenceHash": "67b761effa66e13305a58282f36a42c7b86c427789e44df2b04e8c7dbab60750"
+    },
+    "post/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/index.ar.md": {
+      "source": "post/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/index.ja.md",
+      "reviewedAt": "2026-12-17",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "f0959a205ddd40f678552fdcfb752fb7cfd6775e380e36e9b4b16b64e94b26cc",
+      "translationHash": "58ff8d48a641fbf3e750f52522d17e57c178d7c2016f9fa5497b5fb00b83b80d",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/edition-ar-review-2026-12-17.json",
+      "evidenceHash": "8f05d30376e2a042e1b6e8de3f0a2dacb18f7429d86b5217822d371d67b73628"
     }
   }
 }

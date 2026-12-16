@@ -123,8 +123,23 @@
       "missingSourceExternalUrls": []
     }
   ],
+  "browserRenderCheck": {
+    "command": "python scripts/check_reviewed_article_render.py <article-slice-output> <slug> <report> --equations -1 --diagrams 2",
+    "pagesChecked": 13,
+    "failed": 0,
+    "arabicPage": {
+      "lang": "ar",
+      "httpStatus": 200,
+      "mathRendered": 56,
+      "mathErrors": 0,
+      "diagramsRendered": 2,
+      "diagramErrors": 0,
+      "duplicateIds": 0,
+      "pageErrors": []
+    }
+  },
   "notes": [
-    "The initial output exposed a Japanese Markdown link whose parenthesized DOI was omitted; the Markdown was repaired and the article slice rebuilt.",
+    "The Arabic fairness qualification was deduplicated before this build.",
     "Hugo emitted existing missing Portuguese UI translation-string warnings; build completed with exit code 0.",
     "This was an article-slice build; no full-site or live-site verification was performed."
   ]
