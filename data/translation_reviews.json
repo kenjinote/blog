@@ -29545,6 +29545,606 @@
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/kodaira-kunihiko/review.json",
       "evidenceHash": "76aef10513bc5ec403e7874aecc3ddff7306775530e69205abaf1e68c3158b54"
+    },
+    "post/continuum-hypothesis/index.en.md": {
+      "source": "post/continuum-hypothesis/index.md",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "e28a042bfb732f82a17cbee6e23179c57914af84d7c2c6e8d640b3313bda0739",
+      "translationHash": "b0f58ff406dade4155dfc21bb93fdc6e7e1ceeed54120dcede4cedfd16d2457c",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/continuum-hypothesis/review.json",
+      "evidenceHash": "a60fe162dba064e166f6aa2a8b2bc5b10a536c7a44a45858924a8b56da678021"
+    },
+    "post/continuum-hypothesis/index.zh-cn.md": {
+      "source": "post/continuum-hypothesis/index.md",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "e28a042bfb732f82a17cbee6e23179c57914af84d7c2c6e8d640b3313bda0739",
+      "translationHash": "99ef36ff244997dd6f2a3c3f314fa0535d0ac714aac0c5d7ef9afa9032e34e8a",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/continuum-hypothesis/review.json",
+      "evidenceHash": "a60fe162dba064e166f6aa2a8b2bc5b10a536c7a44a45858924a8b56da678021"
+    },
+    "post/continuum-hypothesis/index.es.md": {
+      "source": "post/continuum-hypothesis/index.md",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "e28a042bfb732f82a17cbee6e23179c57914af84d7c2c6e8d640b3313bda0739",
+      "translationHash": "cf3c5b51d7c7614a58ad0795e4ccd15d8da34f200face759483931e4f12ad718",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/continuum-hypothesis/review.json",
+      "evidenceHash": "a60fe162dba064e166f6aa2a8b2bc5b10a536c7a44a45858924a8b56da678021"
+    },
+    "post/continuum-hypothesis/index.ko.md": {
+      "source": "post/continuum-hypothesis/index.md",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "e28a042bfb732f82a17cbee6e23179c57914af84d7c2c6e8d640b3313bda0739",
+      "translationHash": "993ae25b20f91865b8ed5b764952f81681c0015feebd9b55f75dfd4abe7109e6",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/continuum-hypothesis/review.json",
+      "evidenceHash": "a60fe162dba064e166f6aa2a8b2bc5b10a536c7a44a45858924a8b56da678021"
+    },
+    "post/continuum-hypothesis/index.pt.md": {
+      "source": "post/continuum-hypothesis/index.md",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "e28a042bfb732f82a17cbee6e23179c57914af84d7c2c6e8d640b3313bda0739",
+      "translationHash": "d1ab960b0bf2e24e30da50fa90a4b62ef19a06f02223d4dc1793f48e7529a82a",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/continuum-hypothesis/review.json",
+      "evidenceHash": "a60fe162dba064e166f6aa2a8b2bc5b10a536c7a44a45858924a8b56da678021"
+    },
+    "post/continuum-hypothesis/index.zh-tw.md": {
+      "source": "post/continuum-hypothesis/index.md",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "e28a042bfb732f82a17cbee6e23179c57914af84d7c2c6e8d640b3313bda0739",
+      "translationHash": "c98ba250fbdb008e6c67a703aa49077e73d11f83ac1027ab9a609462f345f352",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/continuum-hypothesis/review.json",
+      "evidenceHash": "a60fe162dba064e166f6aa2a8b2bc5b10a536c7a44a45858924a8b56da678021"
+    },
+    "post/continuum-hypothesis/index.hi.md": {
+      "source": "post/continuum-hypothesis/index.md",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "e28a042bfb732f82a17cbee6e23179c57914af84d7c2c6e8d640b3313bda0739",
+      "translationHash": "60b474e44f4ea0b7ee793d751d538e95416c2cb74c480c0791473b37ccc547dc",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/continuum-hypothesis/review.json",
+      "evidenceHash": "a60fe162dba064e166f6aa2a8b2bc5b10a536c7a44a45858924a8b56da678021"
+    },
+    "post/continuum-hypothesis/index.fr.md": {
+      "source": "post/continuum-hypothesis/index.md",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "e28a042bfb732f82a17cbee6e23179c57914af84d7c2c6e8d640b3313bda0739",
+      "translationHash": "277738ddeee3df6d79798c6ad2d2b1b24d2879613d30cacc62ecfd1f8aa82e36",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/continuum-hypothesis/review.json",
+      "evidenceHash": "a60fe162dba064e166f6aa2a8b2bc5b10a536c7a44a45858924a8b56da678021"
+    },
+    "post/continuum-hypothesis/index.de.md": {
+      "source": "post/continuum-hypothesis/index.md",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "e28a042bfb732f82a17cbee6e23179c57914af84d7c2c6e8d640b3313bda0739",
+      "translationHash": "299948585919d3dc7e17eb0adac890ef43e7eb3327b783fdd72df887b775fa9c",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/continuum-hypothesis/review.json",
+      "evidenceHash": "a60fe162dba064e166f6aa2a8b2bc5b10a536c7a44a45858924a8b56da678021"
+    },
+    "post/continuum-hypothesis/index.ar.md": {
+      "source": "post/continuum-hypothesis/index.md",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "e28a042bfb732f82a17cbee6e23179c57914af84d7c2c6e8d640b3313bda0739",
+      "translationHash": "562c41d19b976f4891477087aa7ac75e83eeb1fe4d39ec5820bae5b675a13bfe",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/continuum-hypothesis/review.json",
+      "evidenceHash": "a60fe162dba064e166f6aa2a8b2bc5b10a536c7a44a45858924a8b56da678021"
+    },
+    "post/continuum-hypothesis/index.ru.md": {
+      "source": "post/continuum-hypothesis/index.md",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "e28a042bfb732f82a17cbee6e23179c57914af84d7c2c6e8d640b3313bda0739",
+      "translationHash": "d070e5d48d8edfd7b96659a664015a3ceb7e514e38f7c71bfecb8c76946c2ce7",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/continuum-hypothesis/review.json",
+      "evidenceHash": "a60fe162dba064e166f6aa2a8b2bc5b10a536c7a44a45858924a8b56da678021"
+    },
+    "post/continuum-hypothesis/index.id.md": {
+      "source": "post/continuum-hypothesis/index.md",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "e28a042bfb732f82a17cbee6e23179c57914af84d7c2c6e8d640b3313bda0739",
+      "translationHash": "d06dcaa7770047cb21340b77c1075040583103170b15fec11797c8cfd761de69",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/continuum-hypothesis/review.json",
+      "evidenceHash": "a60fe162dba064e166f6aa2a8b2bc5b10a536c7a44a45858924a8b56da678021"
+    },
+    "post/dotnetコマンドで.gitignoreを生成する/index.ar.md": {
+      "source": "post/dotnetコマンドで.gitignoreを生成する/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "f1dd99d2d1dd0c53d6fc325e36b7bcce0166646d640fea82788e8ecfc45a55d4",
+      "translationHash": "1d1548190743b4e4340f83d30393445379c917700761d0c66569b03e8e60c7a6",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/dotnetコマンドで.gitignoreを生成する/review.json",
+      "evidenceHash": "69c55804a9a578a610ae66de4043fd1fea718f73993c8a58bb8c98503db64677"
+    },
+    "post/dotnetコマンドで.gitignoreを生成する/index.de.md": {
+      "source": "post/dotnetコマンドで.gitignoreを生成する/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "f1dd99d2d1dd0c53d6fc325e36b7bcce0166646d640fea82788e8ecfc45a55d4",
+      "translationHash": "e986115481bf18834818fa2412415ae18d4b5d218d6cdfd0e7c91e78f902dd1a",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/dotnetコマンドで.gitignoreを生成する/review.json",
+      "evidenceHash": "69c55804a9a578a610ae66de4043fd1fea718f73993c8a58bb8c98503db64677"
+    },
+    "post/dotnetコマンドで.gitignoreを生成する/index.en.md": {
+      "source": "post/dotnetコマンドで.gitignoreを生成する/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "f1dd99d2d1dd0c53d6fc325e36b7bcce0166646d640fea82788e8ecfc45a55d4",
+      "translationHash": "92d8525f2958aa98cb6fec9fc0d46b171fc6137b931e8d67851f10241bff4729",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/dotnetコマンドで.gitignoreを生成する/review.json",
+      "evidenceHash": "69c55804a9a578a610ae66de4043fd1fea718f73993c8a58bb8c98503db64677"
+    },
+    "post/dotnetコマンドで.gitignoreを生成する/index.es.md": {
+      "source": "post/dotnetコマンドで.gitignoreを生成する/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "f1dd99d2d1dd0c53d6fc325e36b7bcce0166646d640fea82788e8ecfc45a55d4",
+      "translationHash": "fab00f99dc32c51d4d0a508f8979fbb6520f50ea261ad8da1ecc04ab96cfb362",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/dotnetコマンドで.gitignoreを生成する/review.json",
+      "evidenceHash": "69c55804a9a578a610ae66de4043fd1fea718f73993c8a58bb8c98503db64677"
+    },
+    "post/dotnetコマンドで.gitignoreを生成する/index.fr.md": {
+      "source": "post/dotnetコマンドで.gitignoreを生成する/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "f1dd99d2d1dd0c53d6fc325e36b7bcce0166646d640fea82788e8ecfc45a55d4",
+      "translationHash": "355be721a80736ade33c75326199663b1346592b5e8a15b437f2791c5c1010f3",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/dotnetコマンドで.gitignoreを生成する/review.json",
+      "evidenceHash": "69c55804a9a578a610ae66de4043fd1fea718f73993c8a58bb8c98503db64677"
+    },
+    "post/dotnetコマンドで.gitignoreを生成する/index.hi.md": {
+      "source": "post/dotnetコマンドで.gitignoreを生成する/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "f1dd99d2d1dd0c53d6fc325e36b7bcce0166646d640fea82788e8ecfc45a55d4",
+      "translationHash": "af6a9877747f060575e4e81d4efc21e20e06f918e0ede801a8fb2e998eeb2e71",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/dotnetコマンドで.gitignoreを生成する/review.json",
+      "evidenceHash": "69c55804a9a578a610ae66de4043fd1fea718f73993c8a58bb8c98503db64677"
+    },
+    "post/dotnetコマンドで.gitignoreを生成する/index.id.md": {
+      "source": "post/dotnetコマンドで.gitignoreを生成する/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "f1dd99d2d1dd0c53d6fc325e36b7bcce0166646d640fea82788e8ecfc45a55d4",
+      "translationHash": "6e4044d96e08935a969f27bc460d1c29a4ced5fa5df6554c03b3cf3f18502cb2",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/dotnetコマンドで.gitignoreを生成する/review.json",
+      "evidenceHash": "69c55804a9a578a610ae66de4043fd1fea718f73993c8a58bb8c98503db64677"
+    },
+    "post/dotnetコマンドで.gitignoreを生成する/index.ko.md": {
+      "source": "post/dotnetコマンドで.gitignoreを生成する/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "f1dd99d2d1dd0c53d6fc325e36b7bcce0166646d640fea82788e8ecfc45a55d4",
+      "translationHash": "03f7b3dd53fdaf267a399a3aa3089a1422e31c4516ce406a96b7ef29bcd750ae",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/dotnetコマンドで.gitignoreを生成する/review.json",
+      "evidenceHash": "69c55804a9a578a610ae66de4043fd1fea718f73993c8a58bb8c98503db64677"
+    },
+    "post/dotnetコマンドで.gitignoreを生成する/index.pt.md": {
+      "source": "post/dotnetコマンドで.gitignoreを生成する/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "f1dd99d2d1dd0c53d6fc325e36b7bcce0166646d640fea82788e8ecfc45a55d4",
+      "translationHash": "7cdac115debae47b7df2de262cb7d392b599487172533c898eda71735b4714e4",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/dotnetコマンドで.gitignoreを生成する/review.json",
+      "evidenceHash": "69c55804a9a578a610ae66de4043fd1fea718f73993c8a58bb8c98503db64677"
+    },
+    "post/dotnetコマンドで.gitignoreを生成する/index.ru.md": {
+      "source": "post/dotnetコマンドで.gitignoreを生成する/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "f1dd99d2d1dd0c53d6fc325e36b7bcce0166646d640fea82788e8ecfc45a55d4",
+      "translationHash": "912d391aa150745eb2fddadb767bfb2d3d41091c15e0a15892c878b917e7ff79",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/dotnetコマンドで.gitignoreを生成する/review.json",
+      "evidenceHash": "69c55804a9a578a610ae66de4043fd1fea718f73993c8a58bb8c98503db64677"
+    },
+    "post/dotnetコマンドで.gitignoreを生成する/index.zh-cn.md": {
+      "source": "post/dotnetコマンドで.gitignoreを生成する/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "f1dd99d2d1dd0c53d6fc325e36b7bcce0166646d640fea82788e8ecfc45a55d4",
+      "translationHash": "7a4d7a1aa6714d0a0a1ed75a71ccf8e664f7a33c90823ccb930c219a7198f0c4",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/dotnetコマンドで.gitignoreを生成する/review.json",
+      "evidenceHash": "69c55804a9a578a610ae66de4043fd1fea718f73993c8a58bb8c98503db64677"
+    },
+    "post/dotnetコマンドで.gitignoreを生成する/index.zh-tw.md": {
+      "source": "post/dotnetコマンドで.gitignoreを生成する/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "f1dd99d2d1dd0c53d6fc325e36b7bcce0166646d640fea82788e8ecfc45a55d4",
+      "translationHash": "abbaac893d76f23e5a95c8cde708852b27f59c037385de2c9e6e72cc27b9803b",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/dotnetコマンドで.gitignoreを生成する/review.json",
+      "evidenceHash": "69c55804a9a578a610ae66de4043fd1fea718f73993c8a58bb8c98503db64677"
+    },
+    "post/msixに自己証明書をつけてインストールできるようにする/index.ar.md": {
+      "source": "post/msixに自己証明書をつけてインストールできるようにする/index.md",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "8c19573536e027b4291827923986bdb4239ee817649339b41cc1e66e61df44af",
+      "translationHash": "0d30625496684fdf864702b3accbfac8936eef49f581d8cb061e2469d39fbca9",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/msixに自己証明書をつけてインストールできるようにする/review.json",
+      "evidenceHash": "cbfb16f689c04a3e984b0bf2caa8bd6df8e17422abb11b9df79889a287439aca"
+    },
+    "post/msixに自己証明書をつけてインストールできるようにする/index.de.md": {
+      "source": "post/msixに自己証明書をつけてインストールできるようにする/index.md",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "8c19573536e027b4291827923986bdb4239ee817649339b41cc1e66e61df44af",
+      "translationHash": "b9e0171d2d840b52edc4215e5dd8f8537a59ed6e11d8c7104d88b73183961184",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/msixに自己証明書をつけてインストールできるようにする/review.json",
+      "evidenceHash": "cbfb16f689c04a3e984b0bf2caa8bd6df8e17422abb11b9df79889a287439aca"
+    },
+    "post/msixに自己証明書をつけてインストールできるようにする/index.en.md": {
+      "source": "post/msixに自己証明書をつけてインストールできるようにする/index.md",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "8c19573536e027b4291827923986bdb4239ee817649339b41cc1e66e61df44af",
+      "translationHash": "92c5b83a2f36b941071398d17402e97442e1abd84fe6b2fd3e42fd7423e347eb",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/msixに自己証明書をつけてインストールできるようにする/review.json",
+      "evidenceHash": "cbfb16f689c04a3e984b0bf2caa8bd6df8e17422abb11b9df79889a287439aca"
+    },
+    "post/msixに自己証明書をつけてインストールできるようにする/index.es.md": {
+      "source": "post/msixに自己証明書をつけてインストールできるようにする/index.md",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "8c19573536e027b4291827923986bdb4239ee817649339b41cc1e66e61df44af",
+      "translationHash": "d9864e93dca81ca80d37f6aa7df1bb1bf2907acc2b5e99f9690e294d8c707420",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/msixに自己証明書をつけてインストールできるようにする/review.json",
+      "evidenceHash": "cbfb16f689c04a3e984b0bf2caa8bd6df8e17422abb11b9df79889a287439aca"
+    },
+    "post/msixに自己証明書をつけてインストールできるようにする/index.fr.md": {
+      "source": "post/msixに自己証明書をつけてインストールできるようにする/index.md",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "8c19573536e027b4291827923986bdb4239ee817649339b41cc1e66e61df44af",
+      "translationHash": "69369a4fd8421e3f60ca1cceae27350cb0a9e592f68fe26050358e38e4eaf0be",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/msixに自己証明書をつけてインストールできるようにする/review.json",
+      "evidenceHash": "cbfb16f689c04a3e984b0bf2caa8bd6df8e17422abb11b9df79889a287439aca"
+    },
+    "post/msixに自己証明書をつけてインストールできるようにする/index.hi.md": {
+      "source": "post/msixに自己証明書をつけてインストールできるようにする/index.md",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "8c19573536e027b4291827923986bdb4239ee817649339b41cc1e66e61df44af",
+      "translationHash": "d1cc54e2c3fd2f13761970053c7c33b0564e560c58befdb057be28b5850fe3e9",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/msixに自己証明書をつけてインストールできるようにする/review.json",
+      "evidenceHash": "cbfb16f689c04a3e984b0bf2caa8bd6df8e17422abb11b9df79889a287439aca"
+    },
+    "post/msixに自己証明書をつけてインストールできるようにする/index.id.md": {
+      "source": "post/msixに自己証明書をつけてインストールできるようにする/index.md",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "8c19573536e027b4291827923986bdb4239ee817649339b41cc1e66e61df44af",
+      "translationHash": "4731c629e8c74c1b1fa9a845e01474139194951b70d4a489c2eaeeedfaa9a547",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/msixに自己証明書をつけてインストールできるようにする/review.json",
+      "evidenceHash": "cbfb16f689c04a3e984b0bf2caa8bd6df8e17422abb11b9df79889a287439aca"
+    },
+    "post/msixに自己証明書をつけてインストールできるようにする/index.ko.md": {
+      "source": "post/msixに自己証明書をつけてインストールできるようにする/index.md",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "8c19573536e027b4291827923986bdb4239ee817649339b41cc1e66e61df44af",
+      "translationHash": "15e834d5579d672fbc1201d5e6840b50c930f3c4effa4c28a7f3124419efbd68",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/msixに自己証明書をつけてインストールできるようにする/review.json",
+      "evidenceHash": "cbfb16f689c04a3e984b0bf2caa8bd6df8e17422abb11b9df79889a287439aca"
+    },
+    "post/msixに自己証明書をつけてインストールできるようにする/index.pt.md": {
+      "source": "post/msixに自己証明書をつけてインストールできるようにする/index.md",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "8c19573536e027b4291827923986bdb4239ee817649339b41cc1e66e61df44af",
+      "translationHash": "4e94afea2c1752fbec893c9fbf5cef317575bc4e79a892b9ecddf85a235afe0e",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/msixに自己証明書をつけてインストールできるようにする/review.json",
+      "evidenceHash": "cbfb16f689c04a3e984b0bf2caa8bd6df8e17422abb11b9df79889a287439aca"
+    },
+    "post/msixに自己証明書をつけてインストールできるようにする/index.ru.md": {
+      "source": "post/msixに自己証明書をつけてインストールできるようにする/index.md",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "8c19573536e027b4291827923986bdb4239ee817649339b41cc1e66e61df44af",
+      "translationHash": "cd415def718ae9f3e9ac140e0a16af5d195f5855f586d1cb12a56555c5aa0082",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/msixに自己証明書をつけてインストールできるようにする/review.json",
+      "evidenceHash": "cbfb16f689c04a3e984b0bf2caa8bd6df8e17422abb11b9df79889a287439aca"
+    },
+    "post/msixに自己証明書をつけてインストールできるようにする/index.zh-cn.md": {
+      "source": "post/msixに自己証明書をつけてインストールできるようにする/index.md",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "8c19573536e027b4291827923986bdb4239ee817649339b41cc1e66e61df44af",
+      "translationHash": "d33609c5c7579205f29bb6a32d1c156bdac859067ee3895c905ee08ad9e4853c",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/msixに自己証明書をつけてインストールできるようにする/review.json",
+      "evidenceHash": "cbfb16f689c04a3e984b0bf2caa8bd6df8e17422abb11b9df79889a287439aca"
+    },
+    "post/msixに自己証明書をつけてインストールできるようにする/index.zh-tw.md": {
+      "source": "post/msixに自己証明書をつけてインストールできるようにする/index.md",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "8c19573536e027b4291827923986bdb4239ee817649339b41cc1e66e61df44af",
+      "translationHash": "6720dff08ad91b8de52803025465e3275072d34daceebe59ddc7ac88fd8cf29a",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/msixに自己証明書をつけてインストールできるようにする/review.json",
+      "evidenceHash": "cbfb16f689c04a3e984b0bf2caa8bd6df8e17422abb11b9df79889a287439aca"
+    },
+    "post/アインシュタインの名言/index.ar.md": {
+      "source": "post/アインシュタインの名言/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "0d69d5a084160b8b56abe686a845b10804a18c2d36341ef4aa25502eb7e6e456",
+      "translationHash": "61b52094a8c2aaae63199ba423727716c450eafdeccc160185834607f4f930f2",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/アインシュタインの名言/review.json",
+      "evidenceHash": "ab09cecd5208c6da16f11185530e9635b4e5fec611eb61e37555bd42d9265b98"
+    },
+    "post/アインシュタインの名言/index.de.md": {
+      "source": "post/アインシュタインの名言/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "0d69d5a084160b8b56abe686a845b10804a18c2d36341ef4aa25502eb7e6e456",
+      "translationHash": "e26749799a6337f66d01c93862e9e4085e7221c8036bfad0db018cb1e9340c94",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/アインシュタインの名言/review.json",
+      "evidenceHash": "ab09cecd5208c6da16f11185530e9635b4e5fec611eb61e37555bd42d9265b98"
+    },
+    "post/アインシュタインの名言/index.en.md": {
+      "source": "post/アインシュタインの名言/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "0d69d5a084160b8b56abe686a845b10804a18c2d36341ef4aa25502eb7e6e456",
+      "translationHash": "5b4d6950f3c0fa20a629be8781d07636b1e679fe3ce696925ad99718cab1981f",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/アインシュタインの名言/review.json",
+      "evidenceHash": "ab09cecd5208c6da16f11185530e9635b4e5fec611eb61e37555bd42d9265b98"
+    },
+    "post/アインシュタインの名言/index.es.md": {
+      "source": "post/アインシュタインの名言/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "0d69d5a084160b8b56abe686a845b10804a18c2d36341ef4aa25502eb7e6e456",
+      "translationHash": "c8f1c0e8c6a97b332316f0ae2c3cbc527b2232655ad883bb631e4697da621fce",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/アインシュタインの名言/review.json",
+      "evidenceHash": "ab09cecd5208c6da16f11185530e9635b4e5fec611eb61e37555bd42d9265b98"
+    },
+    "post/アインシュタインの名言/index.fr.md": {
+      "source": "post/アインシュタインの名言/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "0d69d5a084160b8b56abe686a845b10804a18c2d36341ef4aa25502eb7e6e456",
+      "translationHash": "247ae80305ced980f5de93c9dabacf8daa62e3b0c530f16c6768cc07ce14d631",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/アインシュタインの名言/review.json",
+      "evidenceHash": "ab09cecd5208c6da16f11185530e9635b4e5fec611eb61e37555bd42d9265b98"
+    },
+    "post/アインシュタインの名言/index.hi.md": {
+      "source": "post/アインシュタインの名言/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "0d69d5a084160b8b56abe686a845b10804a18c2d36341ef4aa25502eb7e6e456",
+      "translationHash": "11e81737dc0c612f554d5cd2ba3e61c4e0ca83bd269b19c4bb5f06059d09773d",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/アインシュタインの名言/review.json",
+      "evidenceHash": "ab09cecd5208c6da16f11185530e9635b4e5fec611eb61e37555bd42d9265b98"
+    },
+    "post/アインシュタインの名言/index.id.md": {
+      "source": "post/アインシュタインの名言/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "0d69d5a084160b8b56abe686a845b10804a18c2d36341ef4aa25502eb7e6e456",
+      "translationHash": "5905c97cd262343208cbb8fce247b9177ba5887513202688cdd02c44d594146e",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/アインシュタインの名言/review.json",
+      "evidenceHash": "ab09cecd5208c6da16f11185530e9635b4e5fec611eb61e37555bd42d9265b98"
+    },
+    "post/アインシュタインの名言/index.ko.md": {
+      "source": "post/アインシュタインの名言/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "0d69d5a084160b8b56abe686a845b10804a18c2d36341ef4aa25502eb7e6e456",
+      "translationHash": "a09b49d4dffe73caa207a2f3891269b214196ef612e7183124d9a8714d501538",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/アインシュタインの名言/review.json",
+      "evidenceHash": "ab09cecd5208c6da16f11185530e9635b4e5fec611eb61e37555bd42d9265b98"
+    },
+    "post/アインシュタインの名言/index.pt.md": {
+      "source": "post/アインシュタインの名言/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "0d69d5a084160b8b56abe686a845b10804a18c2d36341ef4aa25502eb7e6e456",
+      "translationHash": "50d7b2ac84ce6fad428b6e32e8f57efa5564f85ecef2a1200c039746831f84a1",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/アインシュタインの名言/review.json",
+      "evidenceHash": "ab09cecd5208c6da16f11185530e9635b4e5fec611eb61e37555bd42d9265b98"
+    },
+    "post/アインシュタインの名言/index.ru.md": {
+      "source": "post/アインシュタインの名言/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "0d69d5a084160b8b56abe686a845b10804a18c2d36341ef4aa25502eb7e6e456",
+      "translationHash": "3bd11c747762a78c52c2546d63f760a21aed06fb469881f6ed7f2dced34a8655",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/アインシュタインの名言/review.json",
+      "evidenceHash": "ab09cecd5208c6da16f11185530e9635b4e5fec611eb61e37555bd42d9265b98"
+    },
+    "post/アインシュタインの名言/index.zh-cn.md": {
+      "source": "post/アインシュタインの名言/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "0d69d5a084160b8b56abe686a845b10804a18c2d36341ef4aa25502eb7e6e456",
+      "translationHash": "e8db85caad8955aadb6f2cf690eb4f73cdde4f9aefb2c19734754792795ba741",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/アインシュタインの名言/review.json",
+      "evidenceHash": "ab09cecd5208c6da16f11185530e9635b4e5fec611eb61e37555bd42d9265b98"
+    },
+    "post/アインシュタインの名言/index.zh-tw.md": {
+      "source": "post/アインシュタインの名言/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "0d69d5a084160b8b56abe686a845b10804a18c2d36341ef4aa25502eb7e6e456",
+      "translationHash": "9fa22365a939edb9acbbc8c1a42eeebe6dd2936b835be609c9038ffda0a75622",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/アインシュタインの名言/review.json",
+      "evidenceHash": "ab09cecd5208c6da16f11185530e9635b4e5fec611eb61e37555bd42d9265b98"
+    },
+    "post/コンピュータの基本知識/index.ar.md": {
+      "source": "post/コンピュータの基本知識/index.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "0344d5b4d3fb89cfaf28f11a7120f39faab8909ff8f7d1fff862b23e86d27264",
+      "translationHash": "97c283ed843ad80f486d2584b4870949027b21849e0c9b2a19aa314eb69e71cf",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/コンピュータの基本知識/review.json",
+      "evidenceHash": "2af979d12cd5f24bd6fc9c267dcb051d30e47c66b482ff0f312e6c066328b372"
+    },
+    "post/コンピュータの基本知識/index.de.md": {
+      "source": "post/コンピュータの基本知識/index.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "0344d5b4d3fb89cfaf28f11a7120f39faab8909ff8f7d1fff862b23e86d27264",
+      "translationHash": "fd0b982b328cbf0786b92e0065bd095aae393dda88e04107a2a4464525c6a9f4",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/コンピュータの基本知識/review.json",
+      "evidenceHash": "2af979d12cd5f24bd6fc9c267dcb051d30e47c66b482ff0f312e6c066328b372"
+    },
+    "post/コンピュータの基本知識/index.en.md": {
+      "source": "post/コンピュータの基本知識/index.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "0344d5b4d3fb89cfaf28f11a7120f39faab8909ff8f7d1fff862b23e86d27264",
+      "translationHash": "4d4a45a0f3e20f4c02344b0e8987709e875153bb6c108cd9f729178cbc0f0feb",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/コンピュータの基本知識/review.json",
+      "evidenceHash": "2af979d12cd5f24bd6fc9c267dcb051d30e47c66b482ff0f312e6c066328b372"
+    },
+    "post/コンピュータの基本知識/index.es.md": {
+      "source": "post/コンピュータの基本知識/index.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "0344d5b4d3fb89cfaf28f11a7120f39faab8909ff8f7d1fff862b23e86d27264",
+      "translationHash": "dfba5dfc5e88bd306eda1a45b81b6049467649b98baf2d4e18dfa3b2ced45f9f",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/コンピュータの基本知識/review.json",
+      "evidenceHash": "2af979d12cd5f24bd6fc9c267dcb051d30e47c66b482ff0f312e6c066328b372"
+    },
+    "post/コンピュータの基本知識/index.fr.md": {
+      "source": "post/コンピュータの基本知識/index.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "0344d5b4d3fb89cfaf28f11a7120f39faab8909ff8f7d1fff862b23e86d27264",
+      "translationHash": "3b4f745f9b689bf9abd6456b3dfe3229837ec0acc7f0eef5fd4791a16f751b3c",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/コンピュータの基本知識/review.json",
+      "evidenceHash": "2af979d12cd5f24bd6fc9c267dcb051d30e47c66b482ff0f312e6c066328b372"
+    },
+    "post/コンピュータの基本知識/index.hi.md": {
+      "source": "post/コンピュータの基本知識/index.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "0344d5b4d3fb89cfaf28f11a7120f39faab8909ff8f7d1fff862b23e86d27264",
+      "translationHash": "a1683314ea3ed915f85da5c754c9892795624991015891aba8fb7c2e23eb57ec",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/コンピュータの基本知識/review.json",
+      "evidenceHash": "2af979d12cd5f24bd6fc9c267dcb051d30e47c66b482ff0f312e6c066328b372"
+    },
+    "post/コンピュータの基本知識/index.id.md": {
+      "source": "post/コンピュータの基本知識/index.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "0344d5b4d3fb89cfaf28f11a7120f39faab8909ff8f7d1fff862b23e86d27264",
+      "translationHash": "6ffeaca2e41eb8bb93dd5643678ebcbc7ceecefc0cda3faded90d1ffd5b915ce",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/コンピュータの基本知識/review.json",
+      "evidenceHash": "2af979d12cd5f24bd6fc9c267dcb051d30e47c66b482ff0f312e6c066328b372"
+    },
+    "post/コンピュータの基本知識/index.ko.md": {
+      "source": "post/コンピュータの基本知識/index.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "0344d5b4d3fb89cfaf28f11a7120f39faab8909ff8f7d1fff862b23e86d27264",
+      "translationHash": "8f52cd11e149f89d8eb6f890ec8dba7ba91ca38b534a0bf79ddf971a1ddcbc4f",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/コンピュータの基本知識/review.json",
+      "evidenceHash": "2af979d12cd5f24bd6fc9c267dcb051d30e47c66b482ff0f312e6c066328b372"
+    },
+    "post/コンピュータの基本知識/index.pt.md": {
+      "source": "post/コンピュータの基本知識/index.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "0344d5b4d3fb89cfaf28f11a7120f39faab8909ff8f7d1fff862b23e86d27264",
+      "translationHash": "9a8606c9613dc592cb56fe55b15d72192a13eea4a62d015cdbab7835c38851b0",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/コンピュータの基本知識/review.json",
+      "evidenceHash": "2af979d12cd5f24bd6fc9c267dcb051d30e47c66b482ff0f312e6c066328b372"
+    },
+    "post/コンピュータの基本知識/index.ru.md": {
+      "source": "post/コンピュータの基本知識/index.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "0344d5b4d3fb89cfaf28f11a7120f39faab8909ff8f7d1fff862b23e86d27264",
+      "translationHash": "7cd45a496966566f907d88b0513aebacab7a9e7072bb4d416c6f07ed362e9d60",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/コンピュータの基本知識/review.json",
+      "evidenceHash": "2af979d12cd5f24bd6fc9c267dcb051d30e47c66b482ff0f312e6c066328b372"
+    },
+    "post/コンピュータの基本知識/index.zh-cn.md": {
+      "source": "post/コンピュータの基本知識/index.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "0344d5b4d3fb89cfaf28f11a7120f39faab8909ff8f7d1fff862b23e86d27264",
+      "translationHash": "1fa22e8dd5c619dba2e99cca506e081a9cbeac0a12518633d41f4a0c8977831e",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/コンピュータの基本知識/review.json",
+      "evidenceHash": "2af979d12cd5f24bd6fc9c267dcb051d30e47c66b482ff0f312e6c066328b372"
+    },
+    "post/コンピュータの基本知識/index.zh-tw.md": {
+      "source": "post/コンピュータの基本知識/index.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "0344d5b4d3fb89cfaf28f11a7120f39faab8909ff8f7d1fff862b23e86d27264",
+      "translationHash": "a8aa9cb02b53e4d88a85b8e80e57f63b1bf7d45e81a001ed3e13cc37cf6e162b",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/コンピュータの基本知識/review.json",
+      "evidenceHash": "2af979d12cd5f24bd6fc9c267dcb051d30e47c66b482ff0f312e6c066328b372"
     }
   }
 }

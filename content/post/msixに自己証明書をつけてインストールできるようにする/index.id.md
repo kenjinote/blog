@@ -1,98 +1,78 @@
 ---
 title: 'Wajib Dilihat oleh Pengembang Aplikasi Windows! Cara Menyematkan Sertifikat Mandiri ke MSIX untuk Instalasi Lokal'
-date: "2026-09-24T19:44:38+09:00"
 slug: "msixにSertifikat Diri SendiriをつけてInstalasiできるようにする"
 date: 2025-08-30T04:18:04+09:00
+lastmod: "2026-12-15"
 tags: ["msix", "sertifikat yang ditandatangani sendiri", "instalasi"]
 draft: false
 image: "img.webp"
 categories: ["it-technology"]
-description: 'Menjelaskan dengan mudah prosedur spesifik, lengkap dengan perintah PowerShell, untuk membuat dan memberikan sertifikat mandiri tanpa menggunakan sertifikat komersial guna memungkinkan instalasi ke lingkungan lokal untuk paket MSIX yang berguna untuk distribusi pengujian aplikasi Windows.'
+description: 'Panduan PowerShell dan SignTool untuk membuat, memercayai, dan menggunakan sertifikat bertanda tangan sendiri saat menandatangani MSIX untuk pengembangan dan pengujian lokal.'
 ---
 
 # Menginstal MSIX dengan Sertifikat yang Ditandatangani Sendiri
 
-Saat mendistribusikan aplikasi di Windows, menggunakan **paket MSIX** sangat praktis karena mekanisme penginstalan dan pembaruan disatukan. Namun, ada batasan bahwa MSIX selalu membutuhkan "sertifikat yang ditandatangani".
-Bila Anda ingin menguji distribusi aplikasi yang dikembangkan oleh perusahaan atau individu, mungkin ada situasi di mana "membeli sertifikat penandatanganan kode komersial terlalu berlebihan".
-
-Di sinilah **Sertifikat yang Ditandatangani Sendiri (Self-Signed Certificate)** berguna. Artikel ini merangkum langkah-langkah untuk melampirkan sertifikat yang ditandatangani sendiri ke MSIX agar dapat diinstal di lingkungan lokal.
-
+Paket MSIX memerlukan tanda tangan yang valid agar dapat dipasang. Untuk pengembangan dan pengujian, sertifikat bertanda tangan sendiri dapat digunakan, tetapi nama Publisher harus cocok dengan manifes dan setiap perangkat uji harus memercayainya. Cara ini bukan untuk distribusi publik.
 ---
 
 ## 1. Membuat Sertifikat yang Ditandatangani Sendiri
 
-Pertama, luncurkan PowerShell dalam mode Administrator dan jalankan perintah berikut.
+Buat sertifikat untuk pengembangan dan pengujian. `CN=MyPublisher` hanyalah contoh: ganti dengan nilai persis atribut `Identity Publisher` di `AppxManifest.xml`. Perintah ini membuat sertifikat penandatanganan kode di penyimpanan sertifikat pengguna saat ini. Sertifikat bertanda tangan sendiri hanya untuk pengembangan dan pengujian.
 
 ```powershell
-// Membuat sertifikat yang ditandatangani sendiri
-New-SelfSignedCertificate -Type CodeSigningCert -Subject "CN=035A9AAC-915B-4CE1-AE39-1A101BED42F5" -CertStoreLocation Cert:\CurrentUser\My -NotAfter (Get-Date).AddYears(10) -KeyUsage DigitalSignature -FriendlyName "kenjinote"
+$cert = New-SelfSignedCertificate -Type Custom -Subject "CN=MyPublisher" `
+  -KeyUsage DigitalSignature `
+  -TextExtension @("2.5.29.37={text}1.3.6.1.5.5.7.3.3", "2.5.29.19={text}") `
+  -CertStoreLocation "Cert:\CurrentUser\My" `
+  -FriendlyName "MyApp Development Signing"
 ```
 
-Apa yang dibuat di sini adalah sertifikat untuk "penandatanganan kode".
+## 2. Ekspor sertifikat publik (.cer)
 
-* Akan lebih mudah ditemukan nanti jika Anda memberinya nama yang jelas menggunakan `-FriendlyName`.
-* Anda dapat menyesuaikan tanggal kedaluwarsa dengan `-NotAfter`. Kali ini kami menetapkannya menjadi 10 tahun.
-
----
-
-## 2. Mengekspor File PFX
-
-Ekspor sertifikat yang dibuat dalam format PFX sehingga dapat digunakan dengan `signtool`.
+Ekspor bagian publik sertifikat penandatanganan sebagai berkas `.cer`. Berkas ini tidak berisi kunci privat.
 
 ```powershell
-// Membuat pfx
-$cert = Get-ChildItem Cert:\CurrentUser\My | Where-Object { $_.FriendlyName -eq "kenjinote" }
-$password = ConvertTo-SecureString -String "password" -Force -AsPlainText
-Export-PfxCertificate -Cert $cert -FilePath "D:\pfx\cert.pfx" -Password $password
+Export-Certificate -Cert $cert -FilePath .\devcert.cer
 ```
 
-Kata sandi yang ditetapkan saat ini ( `password` dalam contoh) akan diperlukan untuk operasi penandatanganan berikutnya.
+## 3. Percayai sertifikat pada perangkat uji
 
----
-
-## 3. Menginstal Sertifikat Sendiri ke Otoritas Sertifikasi Akar Tepercaya
-
-Sertifikat yang dibuat tidak akan dipercaya oleh Windows seperti apa adanya. Untuk menginstalnya, Anda harus mengimpornya dari `certmgr.msc` ke **[Otoritas Sertifikasi Akar Tepercaya] -> [Sertifikat]** .
-
-Jika Anda mengimpor sertifikat yang diekspor ( `.cer` atau `.pfx` ), sertifikat itu akan diperlakukan sebagai sertifikat tepercaya di PC target.
-Akibatnya, bahkan jika Anda menandatangani MSIX, peringatan "Sertifikat tidak tepercaya" tidak akan muncul.
-
----
-
-## 4. Menandatangani Penginstal (MSIX)
-
-Terakhir, gunakan sertifikat PFX yang dibuat untuk menandatangani MSIX. `signtool` disertakan dalam Visual Studio dan Windows SDK.
+Di setiap perangkat uji, buka PowerShell sebagai administrator lalu impor sertifikat publik ke penyimpanan `TrustedPeople` pada Local Computer. Jangan memasukkan sertifikat penandatanganan bertanda tangan sendiri ke Trusted Root Certification Authorities; sertifikat non-root di sana akan memperluas kepercayaan perangkat secara tidak perlu.
 
 ```powershell
-// Menandatangani penginstal
-signtool sign /fd SHA256 /f "D:\pfx\cert.pfx" /p "password" "C:\installer\installer.msix"
+Import-Certificate -FilePath .\devcert.cer `
+  -CertStoreLocation "Cert:\LocalMachine\TrustedPeople"
 ```
 
-* `/fd SHA256` menentukan algoritma tanda tangan.
-* Tentukan file PFX dengan `/f` dan masukkan kata sandi dengan `/p`.
-* Terakhir, tentukan jalur file MSIX.
-* Jika jalur signtool tidak ditemukan, tentukan dengan jalur lengkap. Di lingkungan saya, lokasinya ada di tempat berikut.
+## 4. Tandatangani dan verifikasi MSIX
 
+Gunakan `SignTool` dari Windows SDK dengan thumbprint sertifikat dalam penyimpanan, lalu verifikasi tanda tangannya. `/fd SHA256` harus sesuai dengan metode hash paket; SHA256 lazim untuk MSIX. Subjek sertifikat juga harus cocok dengan Publisher paket.
+
+```powershell
+# Keep this PowerShell session open from step 1.
+signtool sign /fd SHA256 /sha1 $cert.Thumbprint .\MyApp.msix
+signtool verify /pa /v .\MyApp.msix
 ```
-"C:\Program Files (x86)\Microsoft Visual Studio\Shared\NuGetPackages\microsoft.windows.sdk.buildtools\10.0.26100.1742\bin\10.0.26100.0\x64\signtool.exe"
+
+## 5. Memasang MSIX secara lokal
+
+Setelah sertifikat dipercaya, klik dua kali berkas `.msix` di File Explorer atau jalankan perintah berikut. Pada Windows 10 versi 2004 ke atas dan Windows 11, MSIX bertanda tangan non-Store umumnya dapat dipasang tanpa mengaktifkan sideloading secara terpisah. Windows 10 versi lama atau perangkat terkelola mungkin memerlukan perubahan setelan atau kebijakan. `Add-AppxPackage` memasang aplikasi untuk pengguna saat ini.
+
+```powershell
+Add-AppxPackage -Path .\MyApp.msix
 ```
 
-Ini melengkapi penandatanganan, dan MSIX yang dapat diinstal pada PC target akan selesai.
+## 6. Kesimpulan
 
----
+Gunakan sertifikat bertanda tangan sendiri hanya pada perangkat pengembangan atau pengujian yang dikelola, dan berikan hanya berkas publik `.cer` kepada penguji. Jangan membagikan kunci privat atau PFX. Untuk distribusi publik, gunakan penandatanganan Microsoft Store, Azure Artifact Signing, atau metode lain yang dipercaya perangkat tujuan.
 
-## Kesimpulan
+## 7. Referensi
 
-* Buat sertifikat yang ditandatangani sendiri dengan **New-SelfSignedCertificate** 
-* Ekspor PFX dengan **Export-PfxCertificate** 
-* Instal sertifikat ke **Otoritas Sertifikasi Akar Tepercaya** 
-* Tandatangani MSIX dengan **signtool** 
-
-Dengan memahami alur ini, Anda dapat memeriksa operasi dan menguji distribusi di lingkungan lokal tanpa membeli sertifikat komersial.
-Tentu saja, untuk distribusi komersial yang sebenarnya, sertifikat yang dikeluarkan oleh otoritas sertifikasi diperlukan, tetapi metode ini sangat berguna pada tahap pengembangan dan verifikasi.
-
----
-
-👉 Kami menggunakan installer.msix sebagai contoh kali ini, tetapi prosedur yang sama dapat diterapkan pada aplikasi yang Anda buat sendiri.
+- [Microsoft Learn: Sign your MSIX package](https://learn.microsoft.com/en-us/windows/msix/package/sign-msix-package-guide)
+- [Microsoft Learn: MSIX troubleshooting guide](https://learn.microsoft.com/en-us/windows/msix/msix-troubleshooting-guide)
+- [Microsoft Learn: Sign an app package using SignTool](https://learn.microsoft.com/en-us/windows/msix/package/sign-app-package-using-signtool)
+- [Microsoft Learn: Code signing options for Windows app developers](https://learn.microsoft.com/windows/apps/package-and-deploy/code-signing-options)
+- [Microsoft Learn: MSIX on Windows 10 and Windows 11](https://learn.microsoft.com/en-us/windows/apps/package-and-deploy/msix-windows10-windows11)
+- [Microsoft Learn: Add-AppxPackage](https://learn.microsoft.com/en-us/powershell/module/appx/add-appxpackage?view=windows-11)
 
 ---

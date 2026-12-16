@@ -1,5 +1,5 @@
 ---
-title: "Hipótese do Contínuo (Continuum Hypothesis) - A pergunta definitiva de Cantor e o final 'impossível de provar ou refutar'"
+title: "Hipótese do Contínuo: a pergunta de Cantor e sua independência de ZFC"
 description: "Aprofundamento na história, no contexto matemático e nas provas de independência de Gödel e Cohen sobre a Hipótese do Contínuo (CH), proposta por Georg Cantor."
 slug: "continuum-hypothesis"
 date: "2026-09-14T13:00:00+09:00"
@@ -35,74 +35,66 @@ Portanto, para o conjunto dos números naturais $\mathbb{N}$,
 $$ |\mathbb{N}| < |\mathcal{P}(\mathbb{N})| = |\mathbb{R}| $$
 é válido. A CH é a afirmação de que não existem outras cardinalidades entre essas duas.
 
-## 3. O sofrimento de Cantor e a proposta de [David Hilbert](https://kenji.blog/pt/p/hilbert/)
+## 3. O primeiro problema de Hilbert
 
-Cantor passou toda a sua vida tentando provar essa hipótese, mas nunca obteve sucesso. Às vezes, ele acreditava ter "provado" e, outras vezes, acreditava ter "refutado"; seu estado mental foi muito desgastado por esse problema difícil.
+No Congresso Internacional de Matemáticos realizado em Paris em 1900, [David Hilbert](https://kenji.blog/pt/p/hilbert/) apresentou 23 problemas matemáticos. O **primeiro problema** tratava da Hipótese do Contínuo e do teorema da boa ordenação (na formulação da época, o problema de bem ordenar os números reais). Portanto, não é preciso resumir todo o primeiro problema como 'provar a Hipótese do Contínuo'.
 
-Em 1900, no Segundo Congresso Internacional de Matemáticos, realizado em Paris, [David Hilbert](https://kenji.blog/pt/p/hilbert/) propôs os "23 Problemas de [Hilbert](https://kenji.blog/pt/p/hilbert/)" que a matemática do século XX deveria resolver. Aquele memorável **primeiro problema** era exatamente "A prova da Hipótese do Contínuo".
+## 4. Axiomatização da teoria dos conjuntos: ZFC
 
-## 4. Axiomatização da Teoria dos Conjuntos: O Sistema de Axiomas ZFC
+Os **axiomas de ZFC** são uma formalização importante da teoria dos conjuntos, desenvolvida com base nos trabalhos de Ernst Zermelo, Adolf Fraenkel e outros. ZFC é a teoria dos conjuntos de Zermelo-Fraenkel com o axioma da escolha. É amplamente usada na matemática, embora existam outras abordagens fundacionais.
 
-Para provar a hipótese do contínuo, primeiro era necessário definir rigorosamente o que é um "conjunto" e quais operações são permitidas. O **sistema de axiomas ZFC** (Teoria dos conjuntos de Zermelo-Fraenkel com o Axioma da Escolha), desenvolvido por Ernst Zermelo e Adolf Fraenkel, tornou-se o fundamento padrão da matemática moderna.
-
-O sistema de axiomas ZFC consiste nos 9 axiomas (ou esquemas de axiomas) a seguir:
-1. Axioma da extensão
+Uma lista comum distingue os esquemas de Separação e Substituição; a contagem total depende de como os axiomas são agrupados:
+1. Axioma da extensionalidade
 2. Axioma do conjunto vazio
 3. Axioma do par
 4. Axioma da união
 5. Axioma do conjunto das partes
-6. Esquema de axiomas da separação
-7. Axioma do infinito
-8. Axioma da regularidade
-9. Axioma da escolha (Axiom of Choice)
+6. Esquema da Separação (selecionar subconjuntos definíveis)
+7. Esquema da Substituição (formar a imagem de um conjunto por uma função definível)
+8. Axioma do infinito
+9. Axioma da regularidade ou fundação
+10. Axioma da escolha
 
-Usando esses axiomas, os matemáticos tentaram determinar a veracidade da CH.
+## 5. [Kurt Gödel](https://kenji.blog/pt/p/godel/) e o universo construtível
 
-## 5. [Kurt Gödel](https://kenji.blog/pt/p/godel/) e o "Universo Construtível"
+Em 1940, [Kurt Gödel](https://kenji.blog/pt/p/godel/) mostrou que **se ZFC é consistente, então ZFC acrescida de CH também é consistente**. Esse é um resultado de consistência relativa; não prova a consistência de ZFC por si só.
 
-Em 1940, [Kurt Gödel](https://kenji.blog/pt/p/godel/) publicou um resultado surpreendente. Ele provou que, se assumirmos que o sistema de axiomas ZFC não tem contradições, **"Adicionar a CH ao sistema de axiomas ZFC não produzirá uma contradição"**.
-
-Gödel construiu um modelo de conjuntos chamado **Universo Construtível** (Constructible Universe, $L$). Dentro de $L$, todos os conjuntos são construídos hierarquicamente por fórmulas lógicas. Gödel mostrou que o sistema de axiomas ZFC é totalmente satisfeito dentro deste $L$ e, além disso, a **CH também é verdadeira**.
-
-Isso estabeleceu que "É impossível refutar a CH a partir do sistema de axiomas ZFC (a CH é relativamente consistente com o ZFC)".
+Gödel estudou o universo construtível $L$. Nele, os axiomas de ZFC e CH são satisfeitos. Assim, se ZFC é consistente, acrescentar CH não gera contradição. Esse resultado, por si só, não mostra que ZFC não possa refutar CH.
 
 ```mermaid
 graph TD
-    ZFC["Axiomas de ZFC"]
-    L["Universo Construtível (L)"]
-    CH["Hipótese do Contínuo (CH)"]
-    ZFC -->|"é modelado por"| L
-    L -->|"satisfaz"| CH
-    ZFC -.->|"não pode refutar"| CH
+    ZFC["ZFC axioms"]
+    L["Constructible Universe (L)"]
+    CH["Continuum Hypothesis (CH)"]
+    ZFC -->|"Con(ZFC) implies Con(ZFC + CH)"| CH
+    L -->|"satisfies"| CH
 ```
 
-## 6. Paul Cohen e o "Forcing"
+## 6. Paul Cohen e o forcing
 
-Em 1963, mais de 20 anos após os resultados de Gödel, Paul Cohen publicou um resultado ainda mais surpreendente. Ele inventou um método matemático completamente novo chamado **Forcing** e mostrou que **"Também é impossível provar a CH a partir do sistema de axiomas ZFC"**.
+Em 1963, Paul Cohen usou o **forcing** para mostrar que **se ZFC é consistente, então ZFC acrescida da negação de CH também é consistente**.
 
-Cohen desenvolveu um método para estender um novo modelo adicionando um novo conjunto (filtro genérico) pelo lado de fora a um certo modelo que satisfaz ZFC. Usando este Forcing, ele construiu um modelo onde **"ZFC é satisfeito, mas a CH é falsa (por exemplo, a cardinalidade dos números reais torna-se $\aleph_2$)"**.
+Uma extensão por forcing é construída usando um filtro $G$ genérico sobre um modelo-base $M$, produzindo $M[G]$. Sob hipóteses adequadas, obtém-se um modelo de ZFC em que CH é falsa. Fazer o contínuo ter cardinalidade $\aleph_2$ é um exemplo desse tipo de construção.
 
 ```mermaid
 graph TD
-    M["Modelo Base (ZFC)"]
-    G["Filtro Genérico"]
-    MG["Extensão Genérica M[G]"]
+    M["Ground Model (ZFC)"]
+    G["Generic Filter"]
+    MG["Generic Extension M[G]"]
     M -->|"forcing"| MG
-    G -->|"adicionado a"| MG
-    MG -->|"satisfaz"| NOT_CH["Não CH"]
+    G -->|"generic over M"| MG
+    MG -->|"satisfies"| NOT_CH["Not CH"]
 ```
 
-## 7. Conclusão: "Independência" - Impossível de provar ou refutar
+## 7. Conclusão: independência
 
-Combinando o trabalho de Gödel e Cohen, ficou estabelecido que a hipótese do contínuo **não pode ser provada nem refutada** a partir do sistema de axiomas ZFC. Diz-se que uma proposição como essa é **independente** (Independent) do sistema de axiomas.
+Em conjunto, os resultados de Gödel e Cohen mostram que, supondo que ZFC seja consistente, ZFC não prova nem CH nem sua negação. Nesse sentido, CH é **independente** de ZFC.
 
-Isso causou um impacto imensurável na comunidade matemática. O que é exatamente a verdade matemática? O sistema de axiomas que adotamos (ZFC) era incompleto para determinar o verdadeiro tamanho do conjunto dos números reais (também pode ser dito que é uma manifestação do teorema da incompletude de Gödel).
+Isso significa que ZFC, por si só, não determina a cardinalidade do contínuo. O assunto se relaciona a questões fundacionais levantadas pelos teoremas da incompletude de Gödel, mas a independência de CH não é simplesmente um caso desses teoremas.
 
-### Perspectivas da Teoria dos Conjuntos Moderna
+### Perspectivas da teoria dos conjuntos atual
 
-Mesmo após descobrir que a hipótese do contínuo era independente, os matemáticos não pararam de pensar nisso. Hoje, tentativas continuam a ser feitas para determinar a veracidade da hipótese do contínuo adicionando novos axiomas (como axiomas de grandes cardinais e axiomas de forcing) ao ZFC.
-
-Por exemplo, no framework como a $\Omega$-lógica de pesquisadores como W. Hugh Woodin e outros, foi proposto que, se assumirmos certos axiomas fortes, é mais natural considerar a CH "falsa". Por outro lado, a partir de outra perspectiva, existe também a opinião de que é desejável que a CH seja "verdadeira", e nenhuma conclusão final foi alcançada.
+Pesquisadores continuam estudando se axiomas adicionais, como os de grandes cardinais ou os axiomas de forcing, podem orientar a questão de CH. Em estruturas como a lógica Ω de W. Hugh Woodin, foram propostos argumentos para considerar CH falsa sob certos axiomas fortes. Outros defendem que seria preferível que CH fosse verdadeira; não há uma conclusão definitiva compartilhada.
 
 ## 8. Exploração detalhada do contexto matemático
 
@@ -129,16 +121,24 @@ Cohen construiu um forcing que adiciona um grande número (por exemplo, $\aleph_
 
 ## 9. Implicações filosóficas
 
-A independência da CH levanta problemas profundos para a filosofia da matemática, a saber, o "Platonismo" e o "Formalismo".
-- **Visão platônica** : Existe apenas um mundo de Ideias para conjuntos, e a CH deve ter um valor de verdade objetivo de "verdadeiro" ou "falso". O ZFC não pode determiná-lo porque o ZFC é um sistema axiomático incompleto devido às limitações da cognição humana.
-- **Visão formalista** : A matemática é apenas um jogo de manipulação de símbolos de acordo com as regras lógicas a partir de axiomas. Assim como o axioma das paralelas na geometria euclidiana, universos matemáticos diferentes, a "teoria dos conjuntos onde a CH é verdadeira" e a "teoria dos conjuntos onde a CH é falsa", apenas existem em paralelo.
+A independência de CH também se relaciona à filosofia da matemática, cujas posições são variadas.
+- **Uma visão platônica** considera que os objetos matemáticos existem independentemente da notação humana e que CH tem um valor de verdade objetivo. Mesmo entre platonistas há divergências sobre quais axiomas aceitar.
+- **Uma ênfase formalista** é o estudo de sistemas formais e suas provas. A consistência relativa de ZFC+CH e ZFC+¬CH permite comparar sistemas com axiomas diferentes. Reduzir o formalismo à ideia de que 'a matemática é apenas um jogo' é simplificar demais.
 
-## 10. Conclusão
+## 10. Resumo
 
-A busca de [Georg Cantor](https://kenji.blog/pt/p/cantor/) pela hierarquia do infinito teve um final dramático de ser "impossível de provar ou refutar" por dois gênios, Gödel e Cohen. No entanto, isso não significa uma derrota da matemática. Pelo contrário, criou a poderosa ferramenta do forcing e desenvolveu o campo da teoria dos conjuntos para torná-lo mais rico e complexo do que nunca.
+Gödel e Cohen mostraram, supondo que ZFC seja consistente, que acrescentar CH ou sua negação a ZFC é consistente. Essa é a independência de CH em relação a ZFC. Pesquisas posteriores, incluindo o forcing, abriram novas formas de estudar modelos da teoria dos conjuntos e axiomas adicionais.
 
-A hipótese do contínuo continua a nos fazer perguntas fundamentais: "O que é o infinito?" e "O que é a verdade matemática?".
+A Hipótese do Contínuo continua sendo um exemplo importante no estudo dos cardinais infinitos e dos fundamentos da matemática.
 
-## Apêndice: Mais considerações sobre o infinito
+## Apêndice: Reflexões sobre o infinito
 
-A exploração do infinito na matemática continuou ativamente desde Cantor até os dias atuais. Após a prova da independência da hipótese do contínuo, aprendemos que podemos extrair vários "universos" através da escolha de sistemas de axiomas. O debate sobre se os objetos matemáticos realmente existem no mundo físico ou são meras criações da mente humana entrou em uma nova fase, cruzando-se com o tratamento do infinito na teoria da informação e na mecânica quântica.
+A pesquisa matemática sobre o infinito continua desde Cantor. Os resultados de independência permitem estudar diferentes universos da teoria dos conjuntos variando os axiomas. Questões filosóficas sobre objetos matemáticos se relacionam com outras áreas, mas essas conexões não determinam CH por si só.
+
+
+
+### Referências
+
+- David Hilbert, [Mathematical Problems](https://www.ams.org/bull/1902-08-10/S0002-9904-1902-00923-3/S0002-9904-1902-00923-3.pdf), *Bulletin of the American Mathematical Society*, 1902.
+- Kurt Gödel, [The Consistency of the Continuum Hypothesis](https://press.princeton.edu/books/paperback/9780691079271/consistency-of-the-continuum-hypothesis), Princeton University Press.
+- Paul J. Cohen, [The independence of the continuum hypothesis](https://pmc.ncbi.nlm.nih.gov/articles/PMC221287/), *Proceedings of the National Academy of Sciences*, 1963.

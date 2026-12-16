@@ -1,0 +1,175 @@
+{
+  "status": "full_scope_ai_review_integrated_unpublished",
+  "checkedAt": "2026-11-28",
+  "reviewer": "Codex (AI)",
+  "reviewLedgerUpdated": true,
+  "article": "post/コンピュータの基本知識",
+  "sourceLocale": "ja",
+  "source": "post/コンピュータの基本知識/index.md",
+  "locales": {
+    "ar": {
+      "path": "post/コンピュータの基本知識/index.ar.md",
+      "bytes": 2907,
+      "sha256": "97c283ed843ad80f486d2584b4870949027b21849e0c9b2a19aa314eb69e71cf",
+      "headings": 3,
+      "markdownLinks": 3,
+      "codeBlocks": 1,
+      "mathBlocks": 0
+    },
+    "de": {
+      "path": "post/コンピュータの基本知識/index.de.md",
+      "bytes": 2352,
+      "sha256": "fd0b982b328cbf0786b92e0065bd095aae393dda88e04107a2a4464525c6a9f4",
+      "headings": 3,
+      "markdownLinks": 3,
+      "codeBlocks": 1,
+      "mathBlocks": 0
+    },
+    "en": {
+      "path": "post/コンピュータの基本知識/index.en.md",
+      "bytes": 2239,
+      "sha256": "4d4a45a0f3e20f4c02344b0e8987709e875153bb6c108cd9f729178cbc0f0feb",
+      "headings": 3,
+      "markdownLinks": 3,
+      "codeBlocks": 1,
+      "mathBlocks": 0
+    },
+    "es": {
+      "path": "post/コンピュータの基本知識/index.es.md",
+      "bytes": 2454,
+      "sha256": "dfba5dfc5e88bd306eda1a45b81b6049467649b98baf2d4e18dfa3b2ced45f9f",
+      "headings": 3,
+      "markdownLinks": 3,
+      "codeBlocks": 1,
+      "mathBlocks": 0
+    },
+    "fr": {
+      "path": "post/コンピュータの基本知識/index.fr.md",
+      "bytes": 2586,
+      "sha256": "3b4f745f9b689bf9abd6456b3dfe3229837ec0acc7f0eef5fd4791a16f751b3c",
+      "headings": 3,
+      "markdownLinks": 3,
+      "codeBlocks": 1,
+      "mathBlocks": 0
+    },
+    "hi": {
+      "path": "post/コンピュータの基本知識/index.hi.md",
+      "bytes": 4067,
+      "sha256": "a1683314ea3ed915f85da5c754c9892795624991015891aba8fb7c2e23eb57ec",
+      "headings": 3,
+      "markdownLinks": 3,
+      "codeBlocks": 1,
+      "mathBlocks": 0
+    },
+    "id": {
+      "path": "post/コンピュータの基本知識/index.id.md",
+      "bytes": 2270,
+      "sha256": "6ffeaca2e41eb8bb93dd5643678ebcbc7ceecefc0cda3faded90d1ffd5b915ce",
+      "headings": 3,
+      "markdownLinks": 3,
+      "codeBlocks": 1,
+      "mathBlocks": 0
+    },
+    "ko": {
+      "path": "post/コンピュータの基本知識/index.ko.md",
+      "bytes": 2423,
+      "sha256": "8f52cd11e149f89d8eb6f890ec8dba7ba91ca38b534a0bf79ddf971a1ddcbc4f",
+      "headings": 3,
+      "markdownLinks": 3,
+      "codeBlocks": 1,
+      "mathBlocks": 0
+    },
+    "pt": {
+      "path": "post/コンピュータの基本知識/index.pt.md",
+      "bytes": 2420,
+      "sha256": "9a8606c9613dc592cb56fe55b15d72192a13eea4a62d015cdbab7835c38851b0",
+      "headings": 3,
+      "markdownLinks": 3,
+      "codeBlocks": 1,
+      "mathBlocks": 0
+    },
+    "ru": {
+      "path": "post/コンピュータの基本知識/index.ru.md",
+      "bytes": 3495,
+      "sha256": "7cd45a496966566f907d88b0513aebacab7a9e7072bb4d416c6f07ed362e9d60",
+      "headings": 3,
+      "markdownLinks": 3,
+      "codeBlocks": 1,
+      "mathBlocks": 0
+    },
+    "zh-cn": {
+      "path": "post/コンピュータの基本知識/index.zh-cn.md",
+      "bytes": 2052,
+      "sha256": "1fa22e8dd5c619dba2e99cca506e081a9cbeac0a12518633d41f4a0c8977831e",
+      "headings": 3,
+      "markdownLinks": 3,
+      "codeBlocks": 1,
+      "mathBlocks": 0
+    },
+    "zh-tw": {
+      "path": "post/コンピュータの基本知識/index.zh-tw.md",
+      "bytes": 2007,
+      "sha256": "a8aa9cb02b53e4d88a85b8e80e57f63b1bf7d45e81a001ed3e13cc37cf6e162b",
+      "headings": 3,
+      "markdownLinks": 3,
+      "codeBlocks": 1,
+      "mathBlocks": 0
+    }
+  },
+  "missingLocales": [
+    "th"
+  ],
+  "buildAndPublicationCheck": "pending",
+  "codeExecution": "not_run",
+  "sourceHash": "0344d5b4d3fb89cfaf28f11a7120f39faab8909ff8f7d1fff862b23e86d27264",
+  "updatedAt": "2026-12-16",
+  "translationsAvailable": [
+    "content/post/コンピュータの基本知識/index.ar.md",
+    "content/post/コンピュータの基本知識/index.de.md",
+    "content/post/コンピュータの基本知識/index.en.md",
+    "content/post/コンピュータの基本知識/index.es.md",
+    "content/post/コンピュータの基本知識/index.fr.md",
+    "content/post/コンピュータの基本知識/index.hi.md",
+    "content/post/コンピュータの基本知識/index.id.md",
+    "content/post/コンピュータの基本知識/index.ko.md",
+    "content/post/コンピュータの基本知識/index.pt.md",
+    "content/post/コンピュータの基本知識/index.ru.md",
+    "content/post/コンピュータの基本知識/index.zh-cn.md",
+    "content/post/コンピュータの基本知識/index.zh-tw.md"
+  ],
+  "translationsRead": [
+    "content/post/コンピュータの基本知識/index.ar.md",
+    "content/post/コンピュータの基本知識/index.de.md",
+    "content/post/コンピュータの基本知識/index.en.md",
+    "content/post/コンピュータの基本知識/index.es.md",
+    "content/post/コンピュータの基本知識/index.fr.md",
+    "content/post/コンピュータの基本知識/index.hi.md",
+    "content/post/コンピュータの基本知識/index.id.md",
+    "content/post/コンピュータの基本知識/index.ko.md",
+    "content/post/コンピュータの基本知識/index.pt.md",
+    "content/post/コンピュータの基本知識/index.ru.md",
+    "content/post/コンピュータの基本知識/index.zh-cn.md",
+    "content/post/コンピュータの基本知識/index.zh-tw.md"
+  ],
+  "translationsReviewed": [
+    "content/post/コンピュータの基本知識/index.ar.md",
+    "content/post/コンピュータの基本知識/index.de.md",
+    "content/post/コンピュータの基本知識/index.en.md",
+    "content/post/コンピュータの基本知識/index.es.md",
+    "content/post/コンピュータの基本知識/index.fr.md",
+    "content/post/コンピュータの基本知識/index.hi.md",
+    "content/post/コンピュータの基本知識/index.id.md",
+    "content/post/コンピュータの基本知識/index.ko.md",
+    "content/post/コンピュータの基本知識/index.pt.md",
+    "content/post/コンピュータの基本知識/index.ru.md",
+    "content/post/コンピュータの基本知識/index.zh-cn.md",
+    "content/post/コンピュータの基本知識/index.zh-tw.md"
+  ],
+  "reviewedTranslationCount": 12,
+  "remaining": [],
+  "reviewEvidence": "docs/translation-review/post/コンピュータの基本知識/review.json",
+  "buildEvidence": "docs/translation-review/post/コンピュータの基本知識/render-2026-12-16.json",
+  "partialWork": {
+    "renderCheck": "Isolated article-slice Hugo build passed for all 13 available language pages. Full production build, visual or assistive-technology review, publication and live verification remain outstanding."
+  }
+}

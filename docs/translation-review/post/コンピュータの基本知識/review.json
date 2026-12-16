@@ -1,0 +1,488 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/コンピュータの基本知識/index.ar.md": {
+      "source": "post/コンピュータの基本知識/index.md",
+      "sourceHash": "0344d5b4d3fb89cfaf28f11a7120f39faab8909ff8f7d1fff862b23e86d27264",
+      "translationHash": "97c283ed843ad80f486d2584b4870949027b21849e0c9b2a19aa314eb69e71cf",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared each complete translation with the Japanese revision: computer functions are presented as a conceptual model, and program execution is described without claiming every program is compiled directly to machine code."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the localized terms for input, output, storage, control, arithmetic/logic unit, hardware, software, compiler, interpreter, intermediate representation, and signed integer."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "No displayed equations. Verified that the sample sums 1 through n and that the maximum accepted n yields 2,000,000,001,000,000,000, within the minimum range of long long."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Reviewed the C++ sample in all locales: failed/invalid input and out-of-range values are rejected; the loop and accumulator are bounded for the documented input. Static review only; it was not compiled or run."
+        },
+        "links": {
+          "status": "checked",
+          "note": "There are no internal article links. Checked the three external sources: ANU computer block model, LLVM intermediate representation, and the C++ draft integer range."
+        }
+      },
+      "summary": "Qualified the five-unit computer model as conceptual, clarified that programs may be compiled or interpreted and can use intermediate forms, and revised the C++ example to validate input and keep the sum within long long. Added the same three technical sources to all language versions.",
+      "limitations": [
+        "AI review by Codex; no independent native-speaker or computer-science educator sign-off is claimed.",
+        "Applies only to the exact Japanese and translation hashes recorded in this evidence file.",
+        "The code received static review only; it was not compiled or executed because no test run was requested.",
+        "Thai translation is absent and was not reviewed.",
+        "Build, deployment, and post-publication checks remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/コンピュータの基本知識/index.de.md": {
+      "source": "post/コンピュータの基本知識/index.md",
+      "sourceHash": "0344d5b4d3fb89cfaf28f11a7120f39faab8909ff8f7d1fff862b23e86d27264",
+      "translationHash": "fd0b982b328cbf0786b92e0065bd095aae393dda88e04107a2a4464525c6a9f4",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared each complete translation with the Japanese revision: computer functions are presented as a conceptual model, and program execution is described without claiming every program is compiled directly to machine code."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the localized terms for input, output, storage, control, arithmetic/logic unit, hardware, software, compiler, interpreter, intermediate representation, and signed integer."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "No displayed equations. Verified that the sample sums 1 through n and that the maximum accepted n yields 2,000,000,001,000,000,000, within the minimum range of long long."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Reviewed the C++ sample in all locales: failed/invalid input and out-of-range values are rejected; the loop and accumulator are bounded for the documented input. Static review only; it was not compiled or run."
+        },
+        "links": {
+          "status": "checked",
+          "note": "There are no internal article links. Checked the three external sources: ANU computer block model, LLVM intermediate representation, and the C++ draft integer range."
+        }
+      },
+      "summary": "Qualified the five-unit computer model as conceptual, clarified that programs may be compiled or interpreted and can use intermediate forms, and revised the C++ example to validate input and keep the sum within long long. Added the same three technical sources to all language versions.",
+      "limitations": [
+        "AI review by Codex; no independent native-speaker or computer-science educator sign-off is claimed.",
+        "Applies only to the exact Japanese and translation hashes recorded in this evidence file.",
+        "The code received static review only; it was not compiled or executed because no test run was requested.",
+        "Thai translation is absent and was not reviewed.",
+        "Build, deployment, and post-publication checks remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/コンピュータの基本知識/index.en.md": {
+      "source": "post/コンピュータの基本知識/index.md",
+      "sourceHash": "0344d5b4d3fb89cfaf28f11a7120f39faab8909ff8f7d1fff862b23e86d27264",
+      "translationHash": "4d4a45a0f3e20f4c02344b0e8987709e875153bb6c108cd9f729178cbc0f0feb",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared each complete translation with the Japanese revision: computer functions are presented as a conceptual model, and program execution is described without claiming every program is compiled directly to machine code."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the localized terms for input, output, storage, control, arithmetic/logic unit, hardware, software, compiler, interpreter, intermediate representation, and signed integer."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "No displayed equations. Verified that the sample sums 1 through n and that the maximum accepted n yields 2,000,000,001,000,000,000, within the minimum range of long long."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Reviewed the C++ sample in all locales: failed/invalid input and out-of-range values are rejected; the loop and accumulator are bounded for the documented input. Static review only; it was not compiled or run."
+        },
+        "links": {
+          "status": "checked",
+          "note": "There are no internal article links. Checked the three external sources: ANU computer block model, LLVM intermediate representation, and the C++ draft integer range."
+        }
+      },
+      "summary": "Qualified the five-unit computer model as conceptual, clarified that programs may be compiled or interpreted and can use intermediate forms, and revised the C++ example to validate input and keep the sum within long long. Added the same three technical sources to all language versions.",
+      "limitations": [
+        "AI review by Codex; no independent native-speaker or computer-science educator sign-off is claimed.",
+        "Applies only to the exact Japanese and translation hashes recorded in this evidence file.",
+        "The code received static review only; it was not compiled or executed because no test run was requested.",
+        "Thai translation is absent and was not reviewed.",
+        "Build, deployment, and post-publication checks remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/コンピュータの基本知識/index.es.md": {
+      "source": "post/コンピュータの基本知識/index.md",
+      "sourceHash": "0344d5b4d3fb89cfaf28f11a7120f39faab8909ff8f7d1fff862b23e86d27264",
+      "translationHash": "dfba5dfc5e88bd306eda1a45b81b6049467649b98baf2d4e18dfa3b2ced45f9f",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared each complete translation with the Japanese revision: computer functions are presented as a conceptual model, and program execution is described without claiming every program is compiled directly to machine code."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the localized terms for input, output, storage, control, arithmetic/logic unit, hardware, software, compiler, interpreter, intermediate representation, and signed integer."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "No displayed equations. Verified that the sample sums 1 through n and that the maximum accepted n yields 2,000,000,001,000,000,000, within the minimum range of long long."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Reviewed the C++ sample in all locales: failed/invalid input and out-of-range values are rejected; the loop and accumulator are bounded for the documented input. Static review only; it was not compiled or run."
+        },
+        "links": {
+          "status": "checked",
+          "note": "There are no internal article links. Checked the three external sources: ANU computer block model, LLVM intermediate representation, and the C++ draft integer range."
+        }
+      },
+      "summary": "Qualified the five-unit computer model as conceptual, clarified that programs may be compiled or interpreted and can use intermediate forms, and revised the C++ example to validate input and keep the sum within long long. Added the same three technical sources to all language versions.",
+      "limitations": [
+        "AI review by Codex; no independent native-speaker or computer-science educator sign-off is claimed.",
+        "Applies only to the exact Japanese and translation hashes recorded in this evidence file.",
+        "The code received static review only; it was not compiled or executed because no test run was requested.",
+        "Thai translation is absent and was not reviewed.",
+        "Build, deployment, and post-publication checks remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/コンピュータの基本知識/index.fr.md": {
+      "source": "post/コンピュータの基本知識/index.md",
+      "sourceHash": "0344d5b4d3fb89cfaf28f11a7120f39faab8909ff8f7d1fff862b23e86d27264",
+      "translationHash": "3b4f745f9b689bf9abd6456b3dfe3229837ec0acc7f0eef5fd4791a16f751b3c",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared each complete translation with the Japanese revision: computer functions are presented as a conceptual model, and program execution is described without claiming every program is compiled directly to machine code."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the localized terms for input, output, storage, control, arithmetic/logic unit, hardware, software, compiler, interpreter, intermediate representation, and signed integer."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "No displayed equations. Verified that the sample sums 1 through n and that the maximum accepted n yields 2,000,000,001,000,000,000, within the minimum range of long long."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Reviewed the C++ sample in all locales: failed/invalid input and out-of-range values are rejected; the loop and accumulator are bounded for the documented input. Static review only; it was not compiled or run."
+        },
+        "links": {
+          "status": "checked",
+          "note": "There are no internal article links. Checked the three external sources: ANU computer block model, LLVM intermediate representation, and the C++ draft integer range."
+        }
+      },
+      "summary": "Qualified the five-unit computer model as conceptual, clarified that programs may be compiled or interpreted and can use intermediate forms, and revised the C++ example to validate input and keep the sum within long long. Added the same three technical sources to all language versions.",
+      "limitations": [
+        "AI review by Codex; no independent native-speaker or computer-science educator sign-off is claimed.",
+        "Applies only to the exact Japanese and translation hashes recorded in this evidence file.",
+        "The code received static review only; it was not compiled or executed because no test run was requested.",
+        "Thai translation is absent and was not reviewed.",
+        "Build, deployment, and post-publication checks remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/コンピュータの基本知識/index.hi.md": {
+      "source": "post/コンピュータの基本知識/index.md",
+      "sourceHash": "0344d5b4d3fb89cfaf28f11a7120f39faab8909ff8f7d1fff862b23e86d27264",
+      "translationHash": "a1683314ea3ed915f85da5c754c9892795624991015891aba8fb7c2e23eb57ec",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared each complete translation with the Japanese revision: computer functions are presented as a conceptual model, and program execution is described without claiming every program is compiled directly to machine code."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the localized terms for input, output, storage, control, arithmetic/logic unit, hardware, software, compiler, interpreter, intermediate representation, and signed integer."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "No displayed equations. Verified that the sample sums 1 through n and that the maximum accepted n yields 2,000,000,001,000,000,000, within the minimum range of long long."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Reviewed the C++ sample in all locales: failed/invalid input and out-of-range values are rejected; the loop and accumulator are bounded for the documented input. Static review only; it was not compiled or run."
+        },
+        "links": {
+          "status": "checked",
+          "note": "There are no internal article links. Checked the three external sources: ANU computer block model, LLVM intermediate representation, and the C++ draft integer range."
+        }
+      },
+      "summary": "Qualified the five-unit computer model as conceptual, clarified that programs may be compiled or interpreted and can use intermediate forms, and revised the C++ example to validate input and keep the sum within long long. Added the same three technical sources to all language versions.",
+      "limitations": [
+        "AI review by Codex; no independent native-speaker or computer-science educator sign-off is claimed.",
+        "Applies only to the exact Japanese and translation hashes recorded in this evidence file.",
+        "The code received static review only; it was not compiled or executed because no test run was requested.",
+        "Thai translation is absent and was not reviewed.",
+        "Build, deployment, and post-publication checks remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/コンピュータの基本知識/index.id.md": {
+      "source": "post/コンピュータの基本知識/index.md",
+      "sourceHash": "0344d5b4d3fb89cfaf28f11a7120f39faab8909ff8f7d1fff862b23e86d27264",
+      "translationHash": "6ffeaca2e41eb8bb93dd5643678ebcbc7ceecefc0cda3faded90d1ffd5b915ce",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared each complete translation with the Japanese revision: computer functions are presented as a conceptual model, and program execution is described without claiming every program is compiled directly to machine code."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the localized terms for input, output, storage, control, arithmetic/logic unit, hardware, software, compiler, interpreter, intermediate representation, and signed integer."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "No displayed equations. Verified that the sample sums 1 through n and that the maximum accepted n yields 2,000,000,001,000,000,000, within the minimum range of long long."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Reviewed the C++ sample in all locales: failed/invalid input and out-of-range values are rejected; the loop and accumulator are bounded for the documented input. Static review only; it was not compiled or run."
+        },
+        "links": {
+          "status": "checked",
+          "note": "There are no internal article links. Checked the three external sources: ANU computer block model, LLVM intermediate representation, and the C++ draft integer range."
+        }
+      },
+      "summary": "Qualified the five-unit computer model as conceptual, clarified that programs may be compiled or interpreted and can use intermediate forms, and revised the C++ example to validate input and keep the sum within long long. Added the same three technical sources to all language versions.",
+      "limitations": [
+        "AI review by Codex; no independent native-speaker or computer-science educator sign-off is claimed.",
+        "Applies only to the exact Japanese and translation hashes recorded in this evidence file.",
+        "The code received static review only; it was not compiled or executed because no test run was requested.",
+        "Thai translation is absent and was not reviewed.",
+        "Build, deployment, and post-publication checks remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/コンピュータの基本知識/index.ko.md": {
+      "source": "post/コンピュータの基本知識/index.md",
+      "sourceHash": "0344d5b4d3fb89cfaf28f11a7120f39faab8909ff8f7d1fff862b23e86d27264",
+      "translationHash": "8f52cd11e149f89d8eb6f890ec8dba7ba91ca38b534a0bf79ddf971a1ddcbc4f",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared each complete translation with the Japanese revision: computer functions are presented as a conceptual model, and program execution is described without claiming every program is compiled directly to machine code."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the localized terms for input, output, storage, control, arithmetic/logic unit, hardware, software, compiler, interpreter, intermediate representation, and signed integer."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "No displayed equations. Verified that the sample sums 1 through n and that the maximum accepted n yields 2,000,000,001,000,000,000, within the minimum range of long long."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Reviewed the C++ sample in all locales: failed/invalid input and out-of-range values are rejected; the loop and accumulator are bounded for the documented input. Static review only; it was not compiled or run."
+        },
+        "links": {
+          "status": "checked",
+          "note": "There are no internal article links. Checked the three external sources: ANU computer block model, LLVM intermediate representation, and the C++ draft integer range."
+        }
+      },
+      "summary": "Qualified the five-unit computer model as conceptual, clarified that programs may be compiled or interpreted and can use intermediate forms, and revised the C++ example to validate input and keep the sum within long long. Added the same three technical sources to all language versions.",
+      "limitations": [
+        "AI review by Codex; no independent native-speaker or computer-science educator sign-off is claimed.",
+        "Applies only to the exact Japanese and translation hashes recorded in this evidence file.",
+        "The code received static review only; it was not compiled or executed because no test run was requested.",
+        "Thai translation is absent and was not reviewed.",
+        "Build, deployment, and post-publication checks remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/コンピュータの基本知識/index.pt.md": {
+      "source": "post/コンピュータの基本知識/index.md",
+      "sourceHash": "0344d5b4d3fb89cfaf28f11a7120f39faab8909ff8f7d1fff862b23e86d27264",
+      "translationHash": "9a8606c9613dc592cb56fe55b15d72192a13eea4a62d015cdbab7835c38851b0",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared each complete translation with the Japanese revision: computer functions are presented as a conceptual model, and program execution is described without claiming every program is compiled directly to machine code."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the localized terms for input, output, storage, control, arithmetic/logic unit, hardware, software, compiler, interpreter, intermediate representation, and signed integer."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "No displayed equations. Verified that the sample sums 1 through n and that the maximum accepted n yields 2,000,000,001,000,000,000, within the minimum range of long long."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Reviewed the C++ sample in all locales: failed/invalid input and out-of-range values are rejected; the loop and accumulator are bounded for the documented input. Static review only; it was not compiled or run."
+        },
+        "links": {
+          "status": "checked",
+          "note": "There are no internal article links. Checked the three external sources: ANU computer block model, LLVM intermediate representation, and the C++ draft integer range."
+        }
+      },
+      "summary": "Qualified the five-unit computer model as conceptual, clarified that programs may be compiled or interpreted and can use intermediate forms, and revised the C++ example to validate input and keep the sum within long long. Added the same three technical sources to all language versions.",
+      "limitations": [
+        "AI review by Codex; no independent native-speaker or computer-science educator sign-off is claimed.",
+        "Applies only to the exact Japanese and translation hashes recorded in this evidence file.",
+        "The code received static review only; it was not compiled or executed because no test run was requested.",
+        "Thai translation is absent and was not reviewed.",
+        "Build, deployment, and post-publication checks remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/コンピュータの基本知識/index.ru.md": {
+      "source": "post/コンピュータの基本知識/index.md",
+      "sourceHash": "0344d5b4d3fb89cfaf28f11a7120f39faab8909ff8f7d1fff862b23e86d27264",
+      "translationHash": "7cd45a496966566f907d88b0513aebacab7a9e7072bb4d416c6f07ed362e9d60",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared each complete translation with the Japanese revision: computer functions are presented as a conceptual model, and program execution is described without claiming every program is compiled directly to machine code."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the localized terms for input, output, storage, control, arithmetic/logic unit, hardware, software, compiler, interpreter, intermediate representation, and signed integer."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "No displayed equations. Verified that the sample sums 1 through n and that the maximum accepted n yields 2,000,000,001,000,000,000, within the minimum range of long long."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Reviewed the C++ sample in all locales: failed/invalid input and out-of-range values are rejected; the loop and accumulator are bounded for the documented input. Static review only; it was not compiled or run."
+        },
+        "links": {
+          "status": "checked",
+          "note": "There are no internal article links. Checked the three external sources: ANU computer block model, LLVM intermediate representation, and the C++ draft integer range."
+        }
+      },
+      "summary": "Qualified the five-unit computer model as conceptual, clarified that programs may be compiled or interpreted and can use intermediate forms, and revised the C++ example to validate input and keep the sum within long long. Added the same three technical sources to all language versions.",
+      "limitations": [
+        "AI review by Codex; no independent native-speaker or computer-science educator sign-off is claimed.",
+        "Applies only to the exact Japanese and translation hashes recorded in this evidence file.",
+        "The code received static review only; it was not compiled or executed because no test run was requested.",
+        "Thai translation is absent and was not reviewed.",
+        "Build, deployment, and post-publication checks remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/コンピュータの基本知識/index.zh-cn.md": {
+      "source": "post/コンピュータの基本知識/index.md",
+      "sourceHash": "0344d5b4d3fb89cfaf28f11a7120f39faab8909ff8f7d1fff862b23e86d27264",
+      "translationHash": "1fa22e8dd5c619dba2e99cca506e081a9cbeac0a12518633d41f4a0c8977831e",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared each complete translation with the Japanese revision: computer functions are presented as a conceptual model, and program execution is described without claiming every program is compiled directly to machine code."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the localized terms for input, output, storage, control, arithmetic/logic unit, hardware, software, compiler, interpreter, intermediate representation, and signed integer."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "No displayed equations. Verified that the sample sums 1 through n and that the maximum accepted n yields 2,000,000,001,000,000,000, within the minimum range of long long."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Reviewed the C++ sample in all locales: failed/invalid input and out-of-range values are rejected; the loop and accumulator are bounded for the documented input. Static review only; it was not compiled or run."
+        },
+        "links": {
+          "status": "checked",
+          "note": "There are no internal article links. Checked the three external sources: ANU computer block model, LLVM intermediate representation, and the C++ draft integer range."
+        }
+      },
+      "summary": "Qualified the five-unit computer model as conceptual, clarified that programs may be compiled or interpreted and can use intermediate forms, and revised the C++ example to validate input and keep the sum within long long. Added the same three technical sources to all language versions.",
+      "limitations": [
+        "AI review by Codex; no independent native-speaker or computer-science educator sign-off is claimed.",
+        "Applies only to the exact Japanese and translation hashes recorded in this evidence file.",
+        "The code received static review only; it was not compiled or executed because no test run was requested.",
+        "Thai translation is absent and was not reviewed.",
+        "Build, deployment, and post-publication checks remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/コンピュータの基本知識/index.zh-tw.md": {
+      "source": "post/コンピュータの基本知識/index.md",
+      "sourceHash": "0344d5b4d3fb89cfaf28f11a7120f39faab8909ff8f7d1fff862b23e86d27264",
+      "translationHash": "a8aa9cb02b53e4d88a85b8e80e57f63b1bf7d45e81a001ed3e13cc37cf6e162b",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared each complete translation with the Japanese revision: computer functions are presented as a conceptual model, and program execution is described without claiming every program is compiled directly to machine code."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the localized terms for input, output, storage, control, arithmetic/logic unit, hardware, software, compiler, interpreter, intermediate representation, and signed integer."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "No displayed equations. Verified that the sample sums 1 through n and that the maximum accepted n yields 2,000,000,001,000,000,000, within the minimum range of long long."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Reviewed the C++ sample in all locales: failed/invalid input and out-of-range values are rejected; the loop and accumulator are bounded for the documented input. Static review only; it was not compiled or run."
+        },
+        "links": {
+          "status": "checked",
+          "note": "There are no internal article links. Checked the three external sources: ANU computer block model, LLVM intermediate representation, and the C++ draft integer range."
+        }
+      },
+      "summary": "Qualified the five-unit computer model as conceptual, clarified that programs may be compiled or interpreted and can use intermediate forms, and revised the C++ example to validate input and keep the sum within long long. Added the same three technical sources to all language versions.",
+      "limitations": [
+        "AI review by Codex; no independent native-speaker or computer-science educator sign-off is claimed.",
+        "Applies only to the exact Japanese and translation hashes recorded in this evidence file.",
+        "The code received static review only; it was not compiled or executed because no test run was requested.",
+        "Thai translation is absent and was not reviewed.",
+        "Build, deployment, and post-publication checks remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    }
+  },
+  "build": {
+    "date": "2026-12-16",
+    "reviewer": "Codex (AI)",
+    "reviewKind": "ai",
+    "command": "hugo --contentDir <temporary content directory containing these five reviewed article bundles> --destination <temporary output> --minify --disableKinds home,section,taxonomy,term,RSS,sitemap,robotsTXT",
+    "hugoVersion": "hugo v0.139.0-dacef0df92a9a20072b4eaa42003e1a63ace8f41+extended windows/amd64 BuildDate=2024-11-18T16:17:45Z VendorInfo=gohugoio",
+    "result": "success",
+    "generatedLocalizedArticlePages": 13,
+    "staticHtmlChecks": "All 13 pages passed language, canonical, 14 unique hreflang and target, image-alt, duplicate-ID, and replacement-character checks.",
+    "evidence": "docs/translation-review/post/コンピュータの基本知識/render-2026-12-16.json",
+    "limitations": [
+      "This isolated article-slice build does not validate the complete production site, JavaScript behavior, visual rendering, accessibility with assistive technology, publication, or live pages.",
+      "Portuguese theme translation warnings are unrelated theme UI strings and were not validated here."
+    ]
+  }
+}

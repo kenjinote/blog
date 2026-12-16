@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "article": "post/アインシュタインの名言",
+  "status": "full_scope_ai_review_integrated_unpublished",
+  "updatedAt": "2026-12-16",
+  "reviewer": "Codex (AI)",
+  "source": "post/アインシュタインの名言/index.md",
+  "sourceHash": "0d69d5a084160b8b56abe686a845b10804a18c2d36341ef4aa25502eb7e6e456",
+  "translationsAvailable": [
+    "content/post/アインシュタインの名言/index.ar.md",
+    "content/post/アインシュタインの名言/index.de.md",
+    "content/post/アインシュタインの名言/index.en.md",
+    "content/post/アインシュタインの名言/index.es.md",
+    "content/post/アインシュタインの名言/index.fr.md",
+    "content/post/アインシュタインの名言/index.hi.md",
+    "content/post/アインシュタインの名言/index.id.md",
+    "content/post/アインシュタインの名言/index.ko.md",
+    "content/post/アインシュタインの名言/index.pt.md",
+    "content/post/アインシュタインの名言/index.ru.md",
+    "content/post/アインシュタインの名言/index.zh-cn.md",
+    "content/post/アインシュタインの名言/index.zh-tw.md"
+  ],
+  "translationsReviewedByAI": [
+    "post/アインシュタインの名言/index.ar.md",
+    "post/アインシュタインの名言/index.de.md",
+    "post/アインシュタインの名言/index.en.md",
+    "post/アインシュタインの名言/index.es.md",
+    "post/アインシュタインの名言/index.fr.md",
+    "post/アインシュタインの名言/index.hi.md",
+    "post/アインシュタインの名言/index.id.md",
+    "post/アインシュタインの名言/index.ko.md",
+    "post/アインシュタインの名言/index.pt.md",
+    "post/アインシュタインの名言/index.ru.md",
+    "post/アインシュタインの名言/index.zh-cn.md",
+    "post/アインシュタインの名言/index.zh-tw.md"
+  ],
+  "translationsRecorded": [
+    "post/アインシュタインの名言/index.ar.md",
+    "post/アインシュタインの名言/index.de.md",
+    "post/アインシュタインの名言/index.en.md",
+    "post/アインシュタインの名言/index.es.md",
+    "post/アインシュタインの名言/index.fr.md",
+    "post/アインシュタインの名言/index.hi.md",
+    "post/アインシュタインの名言/index.id.md",
+    "post/アインシュタインの名言/index.ko.md",
+    "post/アインシュタインの名言/index.pt.md",
+    "post/アインシュタインの名言/index.ru.md",
+    "post/アインシュタインの名言/index.zh-cn.md",
+    "post/アインシュタインの名言/index.zh-tw.md"
+  ],
+  "validation": [
+    "2026-12-12: Japanese source and all 12 available translations revised and compared. Corrected the unsupported Einstein attribution, documented a closely similar 2016 parliamentary occurrence without claiming it proves origin, and distinguished AAP FactCheck coverage of a related nine-times-table anecdote. Each language has both references.",
+    "2026-12-12: Article-only production Hugo build succeeded. All 13 localized pages rendered both references, matching html lang, one canonical and 14 unique hreflang links."
+  ],
+  "remaining": [],
+  "hashConvention": "SHA-256 of UTF-8 text after CRLF-to-LF normalization, matching scripts/translation_reviews.py.",
+  "reviewEvidence": "docs/translation-review/post/アインシュタインの名言/review.json",
+  "translationsRead": [
+    "content/post/アインシュタインの名言/index.ar.md",
+    "content/post/アインシュタインの名言/index.de.md",
+    "content/post/アインシュタインの名言/index.en.md",
+    "content/post/アインシュタインの名言/index.es.md",
+    "content/post/アインシュタインの名言/index.fr.md",
+    "content/post/アインシュタインの名言/index.hi.md",
+    "content/post/アインシュタインの名言/index.id.md",
+    "content/post/アインシュタインの名言/index.ko.md",
+    "content/post/アインシュタインの名言/index.pt.md",
+    "content/post/アインシュタインの名言/index.ru.md",
+    "content/post/アインシュタインの名言/index.zh-cn.md",
+    "content/post/アインシュタインの名言/index.zh-tw.md"
+  ],
+  "translationsReviewed": [
+    "content/post/アインシュタインの名言/index.ar.md",
+    "content/post/アインシュタインの名言/index.de.md",
+    "content/post/アインシュタインの名言/index.en.md",
+    "content/post/アインシュタインの名言/index.es.md",
+    "content/post/アインシュタインの名言/index.fr.md",
+    "content/post/アインシュタインの名言/index.hi.md",
+    "content/post/アインシュタインの名言/index.id.md",
+    "content/post/アインシュタインの名言/index.ko.md",
+    "content/post/アインシュタインの名言/index.pt.md",
+    "content/post/アインシュタインの名言/index.ru.md",
+    "content/post/アインシュタインの名言/index.zh-cn.md",
+    "content/post/アインシュタインの名言/index.zh-tw.md"
+  ],
+  "reviewedTranslationCount": 12,
+  "buildEvidence": "docs/translation-review/post/アインシュタインの名言/render-2026-12-16.json",
+  "partialWork": {
+    "renderCheck": "Isolated article-slice Hugo build passed for all 13 available language pages. Full production build, visual or assistive-technology review, publication and live verification remain outstanding."
+  }
+}

@@ -1,0 +1,165 @@
+{
+  "article": "post/continuum-hypothesis",
+  "reviewedAt": "2026-11-30",
+  "reviewer": "Codex (AI)",
+  "source": "post/continuum-hypothesis/index.md",
+  "sourceHash": "e28a042bfb732f82a17cbee6e23179c57914af84d7c2c6e8d640b3313bda0739",
+  "locales": {
+    "en": {
+      "translation": "post/continuum-hypothesis/index.en.md",
+      "translationHash": "b0f58ff406dade4155dfc21bb93fdc6e7e1ceeed54120dcede4cedfd16d2457c",
+      "status": "reviewed-ai",
+      "humanNativeReview": false
+    },
+    "zh-cn": {
+      "translation": "post/continuum-hypothesis/index.zh-cn.md",
+      "translationHash": "99ef36ff244997dd6f2a3c3f314fa0535d0ac714aac0c5d7ef9afa9032e34e8a",
+      "status": "reviewed-ai",
+      "humanNativeReview": false
+    },
+    "es": {
+      "translation": "post/continuum-hypothesis/index.es.md",
+      "translationHash": "3eaba0aa39e6bad39aab8fb16cc9b0ca0d77f2b8575b3f62420b73b0ffb11493",
+      "status": "reviewed-ai",
+      "humanNativeReview": false
+    },
+    "ko": {
+      "translation": "post/continuum-hypothesis/index.ko.md",
+      "translationHash": "df7e2bbc6e6e661ae49cd37e0409fa21b6d762495a1a07c503089a6b9445e518",
+      "status": "reviewed-ai",
+      "humanNativeReview": false
+    },
+    "pt": {
+      "translation": "post/continuum-hypothesis/index.pt.md",
+      "translationHash": "d747300864e8497daca3fb397ede64c0a36e92c00a9f222bddb9f27d58fbd508",
+      "status": "reviewed-ai",
+      "humanNativeReview": false
+    },
+    "zh-tw": {
+      "translation": "post/continuum-hypothesis/index.zh-tw.md",
+      "translationHash": "c98ba250fbdb008e6c67a703aa49077e73d11f83ac1027ab9a609462f345f352",
+      "status": "reviewed-ai",
+      "humanNativeReview": false
+    },
+    "hi": {
+      "translation": "post/continuum-hypothesis/index.hi.md",
+      "translationHash": "60b474e44f4ea0b7ee793d751d538e95416c2cb74c480c0791473b37ccc547dc",
+      "status": "reviewed-ai",
+      "humanNativeReview": false
+    },
+    "fr": {
+      "translation": "post/continuum-hypothesis/index.fr.md",
+      "translationHash": "ed2b216e5bdbf150ff5a88f1d4f47a0a1acdb14916b438679e763635f019cba9",
+      "status": "reviewed-ai",
+      "humanNativeReview": false
+    },
+    "de": {
+      "translation": "post/continuum-hypothesis/index.de.md",
+      "translationHash": "70ebd536546ef35e2d4a5b9b0731a1c790ca1a1f1074d2d69a6f7a97c1f7b762",
+      "status": "reviewed-ai",
+      "humanNativeReview": false
+    },
+    "ar": {
+      "translation": "post/continuum-hypothesis/index.ar.md",
+      "translationHash": "9addf37d38193a19bf0636a54c6e9164b7486dff64876696d4409c84a4763841",
+      "status": "reviewed-ai",
+      "humanNativeReview": false
+    },
+    "ru": {
+      "translation": "post/continuum-hypothesis/index.ru.md",
+      "translationHash": "cbdbb156543b719cb5f8b4232ed2d716dfec0eb3b0e1dc374789b6de75c32f3e",
+      "status": "reviewed-ai",
+      "humanNativeReview": false
+    },
+    "id": {
+      "translation": "post/continuum-hypothesis/index.id.md",
+      "translationHash": "c35711914552e680829b1864fda4198af85bb19d1733f835e2bf4e0f7b3b4c07",
+      "status": "reviewed-ai",
+      "humanNativeReview": false
+    }
+  },
+  "missingLocales": [
+    "th"
+  ],
+  "scope": [
+    "complete article text",
+    "meaning and historical claims",
+    "mathematical terminology",
+    "two displayed equations and inline mathematical claims",
+    "two Mermaid diagrams (source inspected, not rendered)",
+    "internal links and three primary references"
+  ],
+  "pending": [
+    "native-language human review",
+    "diagram rendering",
+    "site build",
+    "publication",
+    "post-publication verification"
+  ],
+  "controlCharacterFollowup20261215": {
+    "reviewer": "Codex (AI)",
+    "scope": "Restored \\aleph_2 in affected translations.",
+    "files": [
+      "post/continuum-hypothesis/index.ar.md",
+      "post/continuum-hypothesis/index.de.md",
+      "post/continuum-hypothesis/index.es.md",
+      "post/continuum-hypothesis/index.fr.md",
+      "post/continuum-hypothesis/index.id.md",
+      "post/continuum-hypothesis/index.ko.md",
+      "post/continuum-hypothesis/index.pt.md",
+      "post/continuum-hypothesis/index.ru.md"
+    ],
+    "browserReport": "docs/translation-review/post/continuum-hypothesis/browser-report-supplement-20261215.json"
+  },
+  "status": "full_scope_ai_review_integrated_unpublished",
+  "updatedAt": "2026-12-16",
+  "translationsAvailable": [
+    "content/post/continuum-hypothesis/index.ar.md",
+    "content/post/continuum-hypothesis/index.de.md",
+    "content/post/continuum-hypothesis/index.en.md",
+    "content/post/continuum-hypothesis/index.es.md",
+    "content/post/continuum-hypothesis/index.fr.md",
+    "content/post/continuum-hypothesis/index.hi.md",
+    "content/post/continuum-hypothesis/index.id.md",
+    "content/post/continuum-hypothesis/index.ko.md",
+    "content/post/continuum-hypothesis/index.pt.md",
+    "content/post/continuum-hypothesis/index.ru.md",
+    "content/post/continuum-hypothesis/index.zh-cn.md",
+    "content/post/continuum-hypothesis/index.zh-tw.md"
+  ],
+  "translationsRead": [
+    "content/post/continuum-hypothesis/index.ar.md",
+    "content/post/continuum-hypothesis/index.de.md",
+    "content/post/continuum-hypothesis/index.en.md",
+    "content/post/continuum-hypothesis/index.es.md",
+    "content/post/continuum-hypothesis/index.fr.md",
+    "content/post/continuum-hypothesis/index.hi.md",
+    "content/post/continuum-hypothesis/index.id.md",
+    "content/post/continuum-hypothesis/index.ko.md",
+    "content/post/continuum-hypothesis/index.pt.md",
+    "content/post/continuum-hypothesis/index.ru.md",
+    "content/post/continuum-hypothesis/index.zh-cn.md",
+    "content/post/continuum-hypothesis/index.zh-tw.md"
+  ],
+  "translationsReviewed": [
+    "content/post/continuum-hypothesis/index.ar.md",
+    "content/post/continuum-hypothesis/index.de.md",
+    "content/post/continuum-hypothesis/index.en.md",
+    "content/post/continuum-hypothesis/index.es.md",
+    "content/post/continuum-hypothesis/index.fr.md",
+    "content/post/continuum-hypothesis/index.hi.md",
+    "content/post/continuum-hypothesis/index.id.md",
+    "content/post/continuum-hypothesis/index.ko.md",
+    "content/post/continuum-hypothesis/index.pt.md",
+    "content/post/continuum-hypothesis/index.ru.md",
+    "content/post/continuum-hypothesis/index.zh-cn.md",
+    "content/post/continuum-hypothesis/index.zh-tw.md"
+  ],
+  "reviewedTranslationCount": 12,
+  "remaining": [],
+  "reviewEvidence": "docs/translation-review/post/continuum-hypothesis/review.json",
+  "buildEvidence": "docs/translation-review/post/continuum-hypothesis/render-2026-12-16.json",
+  "partialWork": {
+    "renderCheck": "Isolated article-slice Hugo build passed for all 13 available language pages. Full production build, visual or assistive-technology review, publication and live verification remain outstanding."
+  }
+}

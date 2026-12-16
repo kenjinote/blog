@@ -1,0 +1,80 @@
+{
+  "version": 1,
+  "article": "post/dotnetコマンドで.gitignoreを生成する",
+  "status": "full_scope_ai_review_integrated_unpublished",
+  "updatedAt": "2026-12-16",
+  "reviewer": "Codex (AI)",
+  "source": "post/dotnetコマンドで.gitignoreを生成する/index.md",
+  "sourceHash": "f1dd99d2d1dd0c53d6fc325e36b7bcce0166646d640fea82788e8ecfc45a55d4",
+  "translationsAvailable": [
+    "content/post/dotnetコマンドで.gitignoreを生成する/index.ar.md",
+    "content/post/dotnetコマンドで.gitignoreを生成する/index.de.md",
+    "content/post/dotnetコマンドで.gitignoreを生成する/index.en.md",
+    "content/post/dotnetコマンドで.gitignoreを生成する/index.es.md",
+    "content/post/dotnetコマンドで.gitignoreを生成する/index.fr.md",
+    "content/post/dotnetコマンドで.gitignoreを生成する/index.hi.md",
+    "content/post/dotnetコマンドで.gitignoreを生成する/index.id.md",
+    "content/post/dotnetコマンドで.gitignoreを生成する/index.ko.md",
+    "content/post/dotnetコマンドで.gitignoreを生成する/index.pt.md",
+    "content/post/dotnetコマンドで.gitignoreを生成する/index.ru.md",
+    "content/post/dotnetコマンドで.gitignoreを生成する/index.zh-cn.md",
+    "content/post/dotnetコマンドで.gitignoreを生成する/index.zh-tw.md"
+  ],
+  "translationsReviewed": [
+    "content/post/dotnetコマンドで.gitignoreを生成する/index.ar.md",
+    "content/post/dotnetコマンドで.gitignoreを生成する/index.de.md",
+    "content/post/dotnetコマンドで.gitignoreを生成する/index.en.md",
+    "content/post/dotnetコマンドで.gitignoreを生成する/index.es.md",
+    "content/post/dotnetコマンドで.gitignoreを生成する/index.fr.md",
+    "content/post/dotnetコマンドで.gitignoreを生成する/index.hi.md",
+    "content/post/dotnetコマンドで.gitignoreを生成する/index.id.md",
+    "content/post/dotnetコマンドで.gitignoreを生成する/index.ko.md",
+    "content/post/dotnetコマンドで.gitignoreを生成する/index.pt.md",
+    "content/post/dotnetコマンドで.gitignoreを生成する/index.ru.md",
+    "content/post/dotnetコマンドで.gitignoreを生成する/index.zh-cn.md",
+    "content/post/dotnetコマンドで.gitignoreを生成する/index.zh-tw.md"
+  ],
+  "reviewedTranslationCount": 12,
+  "workCompleted": [
+    "日本語原文を.NET 10 LTS（確認日現在）に更新し、.NET 6のサポート終了、WinGet導入、SDK一覧の確認、既存ファイルを保護する挙動と--force/--dry-runを記載。",
+    "全12翻訳を原文と照合。手順、用語、コマンド・出力例、既存ファイル時の終了コード、言語別公式リンクを確認し、SDK別テンプレート差を明記。",
+    "実機.NET SDK 10.0.401でdotnet new gitignoreを実行し、生成例を確認。既存.gitignoreのある一時ディレクトリで保護挙動も確認。",
+    "全12翻訳のAI校閲記録を原文・翻訳の正規化テキストSHA-256とともにreview.jsonおよび中央台帳へ記録。"
+  ],
+  "sources": [
+    "https://learn.microsoft.com/en-us/dotnet/core/install/windows",
+    "https://dotnet.microsoft.com/en-us/platform/support/policy/dotnet-core",
+    "https://learn.microsoft.com/en-us/dotnet/core/tools/dotnet-new-sdk-templates"
+  ],
+  "generatedOutput": {
+    "command": "hugo --environment production --minify --buildFuture --baseURL https://kenji.blog/ --contentDir <temporary staged content> --destination <temporary output>",
+    "builder": "Hugo v0.139.0 extended",
+    "result": "Isolated production build produced the Japanese source page and 12 translation pages. All 13 article pages were checked: one canonical URL and 14 unique hreflang values each, reciprocal translation groups, and all locale targets exist. The whole-site multilingual/HTTPS validators were attempted but interrupted after prolonged processing.",
+    "warnings": [
+      "Search page layout missing.",
+      "Archives page layout missing.",
+      "No JSON home layout.",
+      "Twelve missing Portuguese theme UI translations."
+    ]
+  },
+  "remaining": [],
+  "translationsRead": [
+    "content/post/dotnetコマンドで.gitignoreを生成する/index.ar.md",
+    "content/post/dotnetコマンドで.gitignoreを生成する/index.de.md",
+    "content/post/dotnetコマンドで.gitignoreを生成する/index.en.md",
+    "content/post/dotnetコマンドで.gitignoreを生成する/index.es.md",
+    "content/post/dotnetコマンドで.gitignoreを生成する/index.fr.md",
+    "content/post/dotnetコマンドで.gitignoreを生成する/index.hi.md",
+    "content/post/dotnetコマンドで.gitignoreを生成する/index.id.md",
+    "content/post/dotnetコマンドで.gitignoreを生成する/index.ko.md",
+    "content/post/dotnetコマンドで.gitignoreを生成する/index.pt.md",
+    "content/post/dotnetコマンドで.gitignoreを生成する/index.ru.md",
+    "content/post/dotnetコマンドで.gitignoreを生成する/index.zh-cn.md",
+    "content/post/dotnetコマンドで.gitignoreを生成する/index.zh-tw.md"
+  ],
+  "reviewEvidence": "docs/translation-review/post/dotnetコマンドで.gitignoreを生成する/review.json",
+  "buildEvidence": "docs/translation-review/post/dotnetコマンドで.gitignoreを生成する/render-2026-12-16.json",
+  "partialWork": {
+    "renderCheck": "Isolated article-slice Hugo build passed for all 13 available language pages. Full production build, visual or assistive-technology review, publication and live verification remain outstanding."
+  }
+}

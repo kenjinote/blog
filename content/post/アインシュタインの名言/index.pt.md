@@ -1,58 +1,41 @@
 ---
-title: 'Não perca para as críticas! Dicas para viver forte através de citações de Einstein'
-date: "2026-09-24T19:44:38+09:00"
+title: "Um dito sobre críticas frequentemente atribuído a Einstein sem comprovação"
 slug: "EinsteinのCitação"
 date: 2024-08-24T18:38:47+09:00
 tags: ["Einstein", "Citações", "Filosofia", "Ciência", "Física"]
 draft: false
 image: "Solvay_conference_1927.webp"
 categories: ["math-cryptography-quantum"]
-description: 'Apresentamos citações profundas de Einstein. Explicamos seus ensinamentos sobre como acreditar em si mesmo e continuar a se levantar forte, sem se deixar abalar por avaliações e críticas dos outros. Repleto de dicas que podem ser aplicadas à vida diária moderna, como no trabalho ou nas redes sociais.'
+description: "Um dito sobre boas ações e críticas costuma ser associado a Einstein, mas não há fonte confiável que confirme essa atribuição. Reunimos o que está documentado e distinguimos a mensagem de sua autoria."
 ---
 
-Olá!
+## 1. Introdução: verificando a origem de um dito
 
-Hoje, gostaria de falar sobre as citações de Einstein.
+Na internet, frases marcantes costumam circular com o nome de pessoas famosas. Este artigo examina um dito segundo o qual muitas boas ações podem passar despercebidas enquanto um erro atrai críticas, separando os registros disponíveis do possível encorajamento da mensagem.
 
----
+## 2. “O mundo critica um único erro”
 
-## O mundo não valoriza suas boas ações?
+> “O mundo pode ignorar um milhão de coisas boas que você faz e ainda criticar um erro. Não desanime: supere as risadas e as críticas.”
+>
+> — Origem não confirmada; circula na internet atribuída a Einstein
 
-```
-O mundo nunca avaliará o milhão de coisas boas que você faz.
-Mas eles vão criticar a única coisa errada que você faz...
-Mas não desanime.
-"Eleve-se sempre acima de todo riso e crítica. Permaneça forte."
+Não encontramos fonte confiável que confirme que Einstein tenha dito essas palavras. Uma formulação muito semelhante aparece nos registros do Parlamento da África do Sul de 2016. Isso mostra que o texto foi usado ali, mas não determina sua origem ou autoria.
 
-- Albert Einstein
-```
+A AAP FactCheck classificou como falsa a atribuição a Einstein de uma história relacionada, segundo a qual ele teria errado de propósito a tabuada do nove para ensinar uma lição sobre críticas. A checagem consultou fontes e especialistas, mas não identifica a primeira ocorrência do texto exato citado aqui. Por isso, apresentamos a frase como um dito sem autoria verificada, e não como palavras de Einstein.
 
-Estas são palavras que se dizem ter sido proferidas por Einstein. Elas apontam de forma contundente para a dureza da sociedade que sentimos todos os dias e o viés nas avaliações das pessoas.
+## 3. Ainda assim, continuar se levantando
 
----
+Mesmo sem autor conhecido, a frase pode ser lida como um lembrete de que um erro ou uma zombaria não define todo o nosso valor. Essa é uma interpretação da mensagem, não um ensinamento histórico comprovado.
 
-## Ainda assim, continue a se levantar
+## 4. Aplicando a ideia no cotidiano
 
-"Eleve-se sempre acima de todo riso e crítica. Permaneça forte."
+No trabalho, erros pequenos podem às vezes ofuscar esforços contínuos. Na internet, declarações podem ser criticadas fora de contexto. Pode ser útil avaliar se a crítica tem fundamento, aproveitar o feedback construtivo e não julgar a si mesmo por completo com base em um erro.
 
-Essas palavras a seguir podem ser consideradas a resposta de Einstein à dura realidade mencionada acima. Elas nos ensinam a importância de não ceder à crítica ou ao ridículo e de continuar avançando com fé em nós mesmos.
+## 5. Conclusão
 
----
+A origem deste dito e sua atribuição a Einstein não foram verificadas. Ao ler uma frase inspiradora, é importante distinguir a mensagem das evidências sobre quem a disse.
 
-## Aplicando os ensinamentos de Einstein à vida diária
+## Fontes
 
-Esta citação está profundamente relacionada às nossas vidas diárias. Por exemplo, pode haver momentos em que seus esforços no trabalho não são reconhecidos e apenas erros triviais se destacam. Além disso, suas declarações nas redes sociais podem ser tiradas de contexto e criticadas.
-
-Nesses momentos, tente lembrar as palavras de Einstein. É importante manter suas próprias crenças em vez de ficar feliz ou triste com as avaliações de outras pessoas.
-
----
-
-## Conclusão
-
-Esta citação de Einstein nos ensina a importância de "viver acreditando em si mesmo sem ser influenciado pelas avaliações dos outros". Tenhamos a coragem de seguir o caminho em que acreditamos, sem sucumbir à crítica ou ao ridículo.
-
-Finalmente, as palavras de Einstein mais uma vez.
-
-> **"Eleve-se sempre acima de todo riso e crítica. Permaneça forte."**
-
-Espero que essas palavras ressoem em seu coração e o inspirem a dar um passo positivo à frente.
+- [AAP FactCheck: A história do erro matemático de Einstein não se sustenta](https://prod-ss.aap.com.au/factcheck/story-about-einsteins-maths-mistake-doesnt-add-up/)
+- [Registro do Parlamento da África do Sul, 10 de novembro de 2016, trecho relevante](https://www.parliament.gov.za/storage/app/media/Docs/hansard/39e34924-40e0-4691-a0bd-5fc23329c04a.pdf#page=96)

@@ -1,98 +1,78 @@
 ---
 title: 'أمر لا بد منه لمطوري تطبيقات Windows! كيفية إضافة شهادة ذاتية التوقيع إلى MSIX وتثبيته محلياً'
-date: "2026-09-24T19:44:38+09:00"
 slug: "msixにشهادة موقعة ذاتياをつけてتثبيتできるようにする"
 date: 2025-08-30T04:18:04+09:00
+lastmod: "2026-12-15"
 tags: ["msix", "شهادة ذاتية", "تثبيت"]
 draft: false
 image: "img.webp"
 categories: ["it-technology"]
-description: 'نشرح بوضوح وبخطوات محددة، مع أوامر PowerShell، كيفية إنشاء وإضافة شهادة ذاتية التوقيع إلى حزم MSIX، المفيدة لتوزيع تطبيقات Windows للاختبار، وجعلها قابلة للتثبيت في بيئة محلية دون استخدام شهادة تجارية.'
+description: 'خطوات باستخدام PowerShell وSignTool لإنشاء شهادة ذاتية التوقيع وإضافتها إلى الموثوق بها واستخدامها لتوقيع MSIX للتطوير والاختبار المحليين.'
 ---
 
 # تثبيت MSIX باستخدام شهادة ذاتية التوقيع
 
-عند توزيع التطبيقات على Windows، يعد استخدام **حزمة MSIX** أمراً مريحاً لأن آلية التثبيت والتحديث موحدة. ومع ذلك، هناك قيد يتمثل في أن MSIX يتطلب "شهادة موقعة" دائماً.
-عندما ترغب في توزيع تطبيق تم تطويره بواسطة شركة أو فرد لأغراض الاختبار، قد تكون هناك مواقف يبدو فيها "شراء شهادة توقيع كود تجارية أمراً مبالغاً فيه".
-
-هنا يأتي دور **الشهادة ذاتية التوقيع (Self-Signed Certificate)** . تلخص هذه المقالة خطوات إرفاق شهادة ذاتية التوقيع بـ MSIX وجعلها قابلة للتثبيت في بيئة محلية.
-
+يتطلب تثبيت حزمة MSIX توقيعًا صالحًا. يمكن استخدام شهادة ذاتية التوقيع للتطوير والاختبار، لكن يجب أن تطابق قيمة Publisher في بيان الحزمة وأن تثق بها كل أجهزة الاختبار. لا يصلح التوقيع الذاتي للتوزيع العام.
 ---
 
 ## 1. إنشاء شهادة ذاتية التوقيع
 
-أولاً، قم بتشغيل PowerShell في وضع المسؤول ونفذ الأمر التالي.
+أنشئ شهادة للتطوير والاختبار. القيمة `CN=MyPublisher` مثال؛ استبدلها بالقيمة المطابقة تمامًا لخاصية `Identity Publisher` في `AppxManifest.xml`. ينشئ الأمر شهادة لتوقيع التعليمات البرمجية في مخزن شهادات المستخدم الحالي. تُستخدم الشهادات ذاتية التوقيع للتطوير والاختبار فقط.
 
 ```powershell
-// إنشاء شهادة ذاتية التوقيع
-New-SelfSignedCertificate -Type CodeSigningCert -Subject "CN=035A9AAC-915B-4CE1-AE39-1A101BED42F5" -CertStoreLocation Cert:\CurrentUser\My -NotAfter (Get-Date).AddYears(10) -KeyUsage DigitalSignature -FriendlyName "kenjinote"
+$cert = New-SelfSignedCertificate -Type Custom -Subject "CN=MyPublisher" `
+  -KeyUsage DigitalSignature `
+  -TextExtension @("2.5.29.37={text}1.3.6.1.5.5.7.3.3", "2.5.29.19={text}") `
+  -CertStoreLocation "Cert:\CurrentUser\My" `
+  -FriendlyName "MyApp Development Signing"
 ```
 
-ما يتم إنشاؤه هنا هو شهادة "لتوقيع الكود".
+## 2. تصدير الشهادة العامة (.cer)
 
-* من السهل العثور عليها لاحقاً إذا أعطيتها اسماً واضحاً باستخدام `-FriendlyName`.
-* يمكنك ضبط تاريخ انتهاء الصلاحية باستخدام `-NotAfter`. قمنا بتعيينه إلى 10 سنوات هذه المرة.
-
----
-
-## 2. تصدير ملف PFX
-
-قم بتصدير الشهادة التي تم إنشاؤها بتنسيق PFX بحيث يمكن استخدامها مع `signtool`.
+صدّر الجزء العام من شهادة التوقيع إلى ملف `.cer`؛ فهذا الملف لا يتضمن المفتاح الخاص.
 
 ```powershell
-// إنشاء pfx
-$cert = Get-ChildItem Cert:\CurrentUser\My | Where-Object { $_.FriendlyName -eq "kenjinote" }
-$password = ConvertTo-SecureString -String "password" -Force -AsPlainText
-Export-PfxCertificate -Cert $cert -FilePath "D:\pfx\cert.pfx" -Password $password
+Export-Certificate -Cert $cert -FilePath .\devcert.cer
 ```
 
-ستكون كلمة المرور التي تم تعيينها في هذا الوقت ( `password` في المثال) مطلوبة لعملية التوقيع اللاحقة.
+## 3. تثبيت الثقة بالشهادة على أجهزة الاختبار
 
----
-
-## 3. تثبيت الشهادة الذاتية في المراجع المصدقة الجذرية الموثوقة
-
-الشهادة التي تم إنشاؤها لن يثق بها Windows كما هي. لتثبيتها، يجب عليك استيرادها من `certmgr.msc` إلى **[المراجع المصدقة الجذرية الموثوقة] -> [الشهادات]** .
-
-إذا قمت باستيراد الشهادة المصدرة ( `.cer` أو `.pfx` )، فسيتم التعامل معها كشهادة موثوقة على جهاز الكمبيوتر المستهدف.
-نتيجة لذلك، حتى إذا قمت بتوقيع MSIX، فلن يظهر تحذير "شهادة غير موثوقة".
-
----
-
-## 4. توقيع المثبت (MSIX)
-
-أخيراً، استخدم شهادة PFX التي تم إنشاؤها لتوقيع MSIX. يتم تضمين `signtool` في Visual Studio و Windows SDK.
+على كل جهاز اختبار، افتح PowerShell بصلاحيات المسؤول واستورد الشهادة العامة إلى مخزن `TrustedPeople` للكمبيوتر المحلي. لا تضع شهادة توقيع ذاتية التوقيع في مراجع التصديق الجذرية الموثوقة؛ فإضافة شهادة غير جذرية هناك توسّع نطاق الثقة على الجهاز بلا حاجة.
 
 ```powershell
-// توقيع المثبت
-signtool sign /fd SHA256 /f "D:\pfx\cert.pfx" /p "password" "C:\installer\installer.msix"
+Import-Certificate -FilePath .\devcert.cer `
+  -CertStoreLocation "Cert:\LocalMachine\TrustedPeople"
 ```
 
-* `/fd SHA256` يحدد خوارزمية التوقيع.
-* حدد ملف PFX باستخدام `/f` ومرر كلمة المرور باستخدام `/p`.
-* أخيراً، حدد [مسار](/ar/p/windows-%E3%81%A7%D9%85%D8%B3%D8%A7%D8%B1%E3%81%AE%E9%80%9A%E3%81%A3%E3%81%9F%D9%85%D9%84%D9%81-%D8%AA%D9%86%D9%81%D9%8A%D8%B0%D9%8A%E3%81%AE%E5%A0%B4%E6%89%80%E3%82%92%E8%A6%8B%E3%81%A4%E3%81%91%E3%82%8B%E6%96%B9%E6%B3%95/) ملف MSIX.
-* إذا لم يتم العثور على [مسار](/ar/p/windows-%E3%81%A7%D9%85%D8%B3%D8%A7%D8%B1%E3%81%AE%E9%80%9A%E3%81%A3%E3%81%9F%D9%85%D9%84%D9%81-%D8%AA%D9%86%D9%81%D9%8A%D8%B0%D9%8A%E3%81%AE%E5%A0%B4%E6%89%80%E3%82%92%E8%A6%8B%E3%81%A4%E3%81%91%E3%82%8B%E6%96%B9%E6%B3%95/) signtool، فحدده بالمسار الكامل. في بيئتي، كان في الموقع التالي.
+## 4. توقيع MSIX والتحقق منه
 
+استخدم `SignTool` من Windows SDK مع بصمة الشهادة الموجودة في المخزن، ثم تحقّق من التوقيع. يجب أن يطابق `/fd SHA256` طريقة تجزئة الحزمة؛ ويشيع SHA256 في حزم MSIX. كما يجب أن يطابق اسم موضوع الشهادة قيمة Publisher في الحزمة.
+
+```powershell
+# Keep this PowerShell session open from step 1.
+signtool sign /fd SHA256 /sha1 $cert.Thumbprint .\MyApp.msix
+signtool verify /pa /v .\MyApp.msix
 ```
-"C:\Program Files (x86)\Microsoft Visual Studio\Shared\NuGetPackages\microsoft.windows.sdk.buildtools\10.0.26100.1742\bin\10.0.26100.0\x64\signtool.exe"
+
+## 5. تثبيت MSIX محليًا
+
+بعد إضافة الشهادة إلى الشهادات الموثوقة، انقر نقرًا مزدوجًا على ملف `.msix` في مستكشف الملفات أو نفّذ الأمر أدناه. في Windows 10 الإصدار 2004 وما بعده وWindows 11، يمكن عادة تثبيت حزم MSIX الموقعة من خارج Store دون تمكين التحميل الجانبي بشكل منفصل. قد تتطلب الإصدارات الأقدم أو الأجهزة المُدارة تغيير إعداد أو سياسة. يثبّت `Add-AppxPackage` التطبيق للمستخدم الحالي.
+
+```powershell
+Add-AppxPackage -Path .\MyApp.msix
 ```
 
-يكمل هذا التوقيع، وسيتم إكمال حزمة MSIX التي يمكن تثبيتها على جهاز الكمبيوتر المستهدف.
+## 6. الخلاصة
 
----
+استخدم الشهادات ذاتية التوقيع على أجهزة تطوير أو اختبار مُدارة فقط، وسلّم المختبرين الملف العام `.cer` دون غيره. لا توزّع المفتاح الخاص أو ملف PFX. للتوزيع العام، استخدم توقيع Microsoft Store أو Azure Artifact Signing أو طريقة توقيع تثق بها الأجهزة المستهدفة.
 
-## الخلاصة
+## 7. المراجع
 
-* إنشاء شهادة ذاتية التوقيع باستخدام **New-SelfSignedCertificate** 
-* تصدير PFX باستخدام **Export-PfxCertificate** 
-* تثبيت الشهادة في **المراجع المصدقة الجذرية الموثوقة** 
-* توقيع MSIX باستخدام **signtool** 
-
-من خلال فهم هذا التدفق، يمكنك التحقق من التشغيل وتوزيع الاختبار في بيئة محلية دون شراء شهادة تجارية.
-بالطبع، بالنسبة للتوزيع التجاري الفعلي، تعد الشهادة الصادرة عن مرجع مصدق ضرورية، لكن هذه الطريقة مفيدة جداً في مرحلة التطوير والتحقق.
-
----
-
-👉 استخدمنا installer.msix كمثال هذه المرة، ولكن يمكن تطبيق نفس الإجراء على التطبيقات التي قمت بإنشائها بنفسك.
+- [Microsoft Learn: Sign your MSIX package](https://learn.microsoft.com/en-us/windows/msix/package/sign-msix-package-guide)
+- [Microsoft Learn: MSIX troubleshooting guide](https://learn.microsoft.com/en-us/windows/msix/msix-troubleshooting-guide)
+- [Microsoft Learn: Sign an app package using SignTool](https://learn.microsoft.com/en-us/windows/msix/package/sign-app-package-using-signtool)
+- [Microsoft Learn: Code signing options for Windows app developers](https://learn.microsoft.com/windows/apps/package-and-deploy/code-signing-options)
+- [Microsoft Learn: MSIX on Windows 10 and Windows 11](https://learn.microsoft.com/en-us/windows/apps/package-and-deploy/msix-windows10-windows11)
+- [Microsoft Learn: Add-AppxPackage](https://learn.microsoft.com/en-us/powershell/module/appx/add-appxpackage?view=windows-11)
 
 ---

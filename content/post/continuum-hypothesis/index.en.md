@@ -1,6 +1,6 @@
 ---
-title: "Continuum Hypothesis - Cantor's Ultimate Question and the 'Unprovable and Undisprovable' Conclusion"
-description: "Delve deeply into the history of the Continuum Hypothesis (CH) proposed by Georg Cantor, its mathematical background, and the proofs of its independence by Gödel and Cohen."
+title: "The Continuum Hypothesis: Cantor's Question and Its Independence from ZFC"
+description: "An introduction to the Continuum Hypothesis (CH), the relative consistency results of Gödel and Cohen, and its mathematical background."
 slug: "continuum-hypothesis"
 date: "2026-09-14T13:00:00+09:00"
 image: "eyecatch.jpg"
@@ -10,7 +10,7 @@ tags: ["Continuum Hypothesis", "Cantor", "Infinity", "Math"]
 
 ## 1. Introduction: Measuring the Size of Infinity
 
-In the world of mathematics, the concept of "infinity" has long been a subject of philosophical debate. However, until the emergence of [Georg Cantor](https://kenji.blog/en/p/cantor/) in the late 19th century, there was no rigorous mathematical method to compare the sizes of infinity. Cantor founded set theory and proved that there are **different sizes** (cardinalities) even within infinity.
+The concept of infinity has long been debated. In the late 19th century, [Georg Cantor](https://kenji.blog/en/p/cantor/) developed set theory and rigorous methods for comparing infinite sets. Earlier ideas about comparing infinities existed, but Cantor helped establish the modern mathematical framework and showed that infinite sets can have **different cardinalities**.
 
 Considering the set of natural numbers $\mathbb{N}$ and the set of real numbers $\mathbb{R}$, [Cantor's diagonal argument](/en/p/cantors-diagonal-argument/) showed that the set of real numbers is "strictly larger" than the set of natural numbers. The cardinality of the natural numbers is denoted by $\aleph_0$ (aleph-null), and the cardinality of the real numbers by $\mathfrak{c}$ (cardinality of the continuum) or $2^{\aleph_0}$. According to Cantor's theorem, $\aleph_0 < 2^{\aleph_0}$.
 
@@ -35,36 +35,35 @@ Therefore, for the set of natural numbers $\mathbb{N}$,
 $$ |\mathbb{N}| < |\mathcal{P}(\mathbb{N})| = |\mathbb{R}| $$
 holds. CH is the assertion that no other cardinality exists in between these.
 
-## 3. Cantor's Struggle and [David Hilbert](https://kenji.blog/en/p/hilbert/)'s Proposition
+## 3. Hilbert's First Problem
 
-Cantor spent his life trying to prove this hypothesis, but he never succeeded. At times he believed he had "proved it", and at other times he thought he had "disproved it"; his mental state was greatly worn down by this profound problem.
-
-In 1900, at the second International Congress of Mathematicians held in Paris, [David Hilbert](https://kenji.blog/en/p/hilbert/) proposed "[Hilbert](https://kenji.blog/en/p/hilbert/)'s 23 problems" that 20th-century mathematics should solve. That memorable **first problem** was precisely this "proof of the continuum hypothesis".
+At the 1900 International Congress of Mathematicians in Paris, [David Hilbert](https://kenji.blog/en/p/hilbert/) presented 23 problems for mathematics. His **first problem** concerned the Continuum Hypothesis and the well-ordering theorem (in the formulation of the time, the problem of well-ordering the real numbers). It is therefore imprecise to describe the whole first problem simply as "proving the Continuum Hypothesis."
 
 ## 4. Axiomatization of Set Theory: The ZFC Axiom System
 
-To prove the continuum hypothesis, it was first necessary to strictly define what a "set" is and what operations are permitted. The **ZFC axiom system** (Zermelo-Fraenkel set theory with the axiom of choice), developed by Ernst Zermelo and Adolf Fraenkel, has become the standard foundation of modern mathematics.
+The **ZFC axioms** are a prominent formal foundation for set theory, developed through the work of Ernst Zermelo, Adolf Fraenkel, and others. ZFC is Zermelo-Fraenkel set theory with the axiom of choice. It is widely used in mathematics, alongside other approaches to foundations.
 
-The ZFC axiom system consists of the following 9 axioms (or axiom schemas):
+One common list treats Separation and Replacement as distinct axiom schemas. The total count depends on how axioms are grouped:
 1. Axiom of extensionality
 2. Axiom of empty set
 3. Axiom of pairing
 4. Axiom of union
 5. Axiom of power set
-6. Axiom schema of specification (or replacement)
-7. Axiom of infinity
-8. Axiom of regularity (or foundation)
-9. Axiom of Choice
+6. Axiom schema of Separation (selecting definable subsets)
+7. Axiom schema of Replacement (forming the image of a set under a definable function)
+8. Axiom of infinity
+9. Axiom of regularity (or foundation)
+10. Axiom of Choice
 
 Using these axioms, mathematicians attempted to determine the truth or falsehood of CH.
 
 ## 5. [Kurt Gödel](https://kenji.blog/en/p/godel/) and the "Constructible Universe"
 
-In 1940, [Kurt Gödel](https://kenji.blog/en/p/godel/) published a surprising result. He proved that, assuming the ZFC axiom system is consistent, **"adding CH to the ZFC axiom system does not lead to a contradiction."**
+In 1940, [Kurt Gödel](https://kenji.blog/en/p/godel/) showed that **if ZFC is consistent, then ZFC plus CH is also consistent**. This is a relative consistency result; it does not establish the consistency of ZFC itself.
 
 Gödel constructed a model of sets called the **Constructible Universe** ($L$). In $L$, all sets are constructed hierarchically by logical formulas. Gödel showed that all ZFC axioms are satisfied in this $L$, and furthermore, **CH is also true**.
 
-This established that "it is impossible to disprove CH from the ZFC axiom system (CH is relatively consistent with ZFC)."
+More precisely, Gödel's result shows that if ZFC is consistent, then adding CH does not produce a contradiction. By itself, it does not show that ZFC cannot refute CH.
 
 ```mermaid
 graph TD
@@ -73,14 +72,14 @@ graph TD
     CH["Continuum Hypothesis (CH)"]
     ZFC -->|"is modeled by"| L
     L -->|"satisfies"| CH
-    ZFC -.->|"cannot disprove"| CH
+    ZFC -.->|"Con(ZFC) implies Con(ZFC + CH)"| CH
 ```
 
 ## 6. Paul Cohen and "Forcing"
 
-In 1963, more than 20 years after Gödel's result, Paul Cohen published an even more surprising result. He invented an entirely new mathematical technique called **Forcing**, and showed that **"it is also impossible to prove CH from the ZFC axiom system."**
+In 1963, Paul Cohen used **forcing** to show that **if ZFC is consistent, then ZFC plus the negation of CH is also consistent**.
 
-Cohen developed a technique to extend a model by adding new sets (generic filters) from the outside to a certain model that satisfies ZFC. Using this forcing technique, he constructed a model where **"ZFC is satisfied, but CH is false (for example, the cardinality of the real numbers becomes $\aleph_2$)."**
+In forcing, a model $M$ is extended using a filter $G$ that is generic over $M$, producing an extension $M[G]$. Under suitable assumptions, this can yield a model of ZFC in which CH is false. Making the continuum have cardinality $\aleph_2$ is one example of such a construction.
 
 ```mermaid
 graph TD
@@ -94,9 +93,9 @@ graph TD
 
 ## 7. Conclusion: The "Independence" That Can Neither Be Proved Nor Disproved
 
-Combining the achievements of Gödel and Cohen, it was established that the continuum hypothesis can **neither be proved nor disproved** from the ZFC axiom system. Such a proposition is said to be **independent** from the axiom system.
+Together, Gödel's and Cohen's results show that, assuming ZFC is consistent, ZFC proves neither CH nor its negation. In this sense, CH is **independent** of ZFC.
 
-This gave an immeasurable shock to the mathematical community. What on earth is mathematical truth? The axiom system we have adopted (ZFC) was incomplete to determine the true size of the set of real numbers (it can also be said to be one manifestation of [Gödel's incompleteness theorems](https://kenji.blog/en/p/godels-incompleteness-theorems/)).
+The result shows that ZFC alone does not determine the cardinality of the continuum. This is related to foundational questions raised by [Gödel's incompleteness theorems](https://kenji.blog/en/p/godels-incompleteness-theorems/), but CH's independence is not simply an instance of those theorems.
 
 ### Perspectives on Modern Set Theory
 
@@ -109,7 +108,7 @@ For example, in frameworks such as $\Omega$-logic from the research of W. Hugh W
 To deepen our understanding of the continuum hypothesis, let's look more closely at the concepts of ordinal numbers and cardinal numbers.
 
 ### Ordinal Numbers and Well-Ordered Sets
-Ordinal numbers are a concept that abstracts the "ordering" of a set. The set of natural numbers $\mathbb{N}$ is well-ordered by the usual less-than-or-equal-to relation. The order type of this entire arrangement is called $\omega$ (omega). After $\omega$, it continues infinitely as $\omega+1, \omega+2, \dots$, and further continues as $\omega+\omega, \omega \times \omega, \omega^{\omega}$. All of these are countable (the same cardinality as the natural numbers).
+Ordinal numbers are a concept that abstracts the "ordering" of a set. The set of natural numbers $\mathbb{N}$ is well-ordered by the usual less-than relation. The order type of this entire arrangement is called $\omega$ (omega). After $\omega$, it continues infinitely as $\omega+1, \omega+2, \dots$, and further continues as $\omega+\omega, \omega \times \omega, \omega^{\omega}$. All of these are countable (the same cardinality as the natural numbers).
 
 If we consider the set of all countable ordinal numbers, it itself becomes a well-ordered set, and its order type is no longer countable. This is called the first uncountable ordinal number, and is denoted by $\omega_1$. The cardinality of $\omega_1$ is $\aleph_1$.
 
@@ -129,16 +128,22 @@ Cohen constructed a forcing method to add a large number of new functions from n
 
 ## 9. Philosophical Implications
 
-The independence of CH poses deep problems for the mathematical philosophies of "Platonism" and "Formalism".
-- **Platonist viewpoint** : The ideal world of sets is singular, and CH must have an objective truth value of either "true" or "false". ZFC cannot determine it simply because ZFC is an incomplete axiom system due to the limitations of human cognition.
-- **Formalist viewpoint** : Mathematics is merely a game of manipulating symbols according to logical rules from axioms. Just like the parallel postulate in [Euclide](https://kenji.blog/en/p/euclid/)an geometry, different mathematical universes of "set theory where CH is true" and "set theory where CH is false" simply exist in parallel.
+CH's independence also bears on philosophy of mathematics, though philosophical positions are diverse.
+- **One Platonist view** holds that mathematical objects exist independently of human notation and that CH has an objective truth value. Platonists differ over which axioms should be accepted.
+- **One formalist emphasis** is the study of formal systems and their proofs. The relative consistency of ZFC+CH and ZFC+¬CH provides an example of comparing systems with different axioms. Formalism should not be reduced to the claim that mathematics is merely a game.
 
 ## 10. Summary
 
-The exploration of the infinite hierarchy dreamed of by [Georg Cantor](https://kenji.blog/en/p/cantor/) met a dramatic end of being "neither provable nor disprovable" thanks to two geniuses, Gödel and Cohen. However, that by no means signifies a defeat for mathematics. Rather, it produced the powerful tool of forcing, evolving the field of set theory into something richer and more complex than ever before.
+Gödel and Cohen showed, on the assumption that ZFC is consistent, that adding either CH or its negation to ZFC is consistent. This is the independence of CH from ZFC. Subsequent work, including forcing, opened further ways to study models of set theory and additional axioms.
 
-The continuum hypothesis continues to throw fundamental questions at us today: "What is infinity?" and "What is mathematical truth?"
+The Continuum Hypothesis remains an important example in the study of infinite cardinalities, axioms, and mathematical foundations.
 
 ## Supplement: Further Thoughts on Infinity
 
-The exploration of infinity in mathematics has been actively carried out from Cantor to the present day. Since the independence proof of the continuum hypothesis, we have learned that we can depict various "universes" depending on the choice of axiom systems. The debate over whether mathematical objects actually exist in the physical world or are purely creations of the human mind is entering a new phase, intersecting with the treatment of infinity in information theory and quantum mechanics.
+Research into infinity has continued since Cantor. The independence results show how different set-theoretic universes can be studied by varying axioms. Philosophical questions about mathematical objects intersect with other fields, though these connections do not themselves settle CH.
+
+### References
+
+- David Hilbert, [Mathematical Problems](https://www.ams.org/bull/1902-08-10/S0002-9904-1902-00923-3/S0002-9904-1902-00923-3.pdf), *Bulletin of the American Mathematical Society*, 1902.
+- Kurt Gödel, [The Consistency of the Continuum Hypothesis](https://press.princeton.edu/books/paperback/9780691079271/consistency-of-the-continuum-hypothesis), Princeton University Press.
+- Paul J. Cohen, [The independence of the continuum hypothesis](https://pmc.ncbi.nlm.nih.gov/articles/PMC221287/), *Proceedings of the National Academy of Sciences*, 1963.

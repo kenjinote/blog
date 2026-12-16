@@ -1,63 +1,60 @@
 ---
-title: 'Quels sont les 5 principaux composants d''un ordinateur ? Connaissances de base sur le matériel et les logiciels pour les débutants en informatique'
-date: "2026-09-24T19:44:38+09:00"
+title: "Connaissances de base sur les ordinateurs"
 slug: "OrdinateurのConnaissances de base"
 date: 2024-09-19T01:10:20+09:00
 tags: ["Ordinateur", "Connaissances de base"]
 draft: false
 image: "img.webp"
 categories: ["it-technology"]
-description: 'Nous expliquons clairement le fonctionnement d''un ordinateur pour les débutants en informatique. Du rôle des ''5 principaux composants'' (entrée, sortie, mémoire, contrôle et opérations) à la relation entre le matériel et les logiciels (programmes), nous résumons les connaissances de base nécessaires en informatique.'
+description: "Présentation des fonctions d’un ordinateur et de l’exécution des programmes, avec un exemple C++ qui valide la saisie."
 ---
+# Connaissances de base sur les ordinateurs
 
-# Connaissances de Base sur les Ordinateurs
+Qu’est-ce qu’un ordinateur ?
 
-Cette page explique ce qu'est un ordinateur.
+## Définition d’un ordinateur
 
-## Définition d'un ordinateur
-Un ordinateur est une machine composée des 5 unités suivantes :
+Un modèle de base répartit les fonctions de l’ordinateur en ces cinq unités :
 
-1. Périphérique d'entrée
-2. Périphérique de sortie
-3. Périphérique de stockage
+1. Unité d’entrée
+2. Unité de sortie
+3. Unité de stockage
 4. Unité de contrôle
 5. Unité arithmétique et logique
 
-En gros, un ordinateur est une machine qui effectue un `traitement` spécifique pour une `entrée` donnée et `produit` le résultat.
-Il peut `stocker` les données saisies, effectuer des `opérations` et `produire` des sorties. Le `contrôle` a pour rôle de contrôler les 4 unités mentionnées ci-dessus.
+Un modèle pédagogique courant décrit l’ordinateur à l’aide de ces cinq fonctions. Il s’agit d’un modèle conceptuel : cela ne signifie pas que chaque ordinateur comporte cinq composants physiques distincts. En pratique, plusieurs fonctions peuvent être intégrées au processeur ou à un système sur puce.
 
 ## Ce qui est nécessaire pour faire fonctionner un ordinateur
-Pour faire fonctionner un ordinateur, des programmes (logiciels) sont nécessaires en plus des dispositifs (matériel).
 
-Dans un programme, nous indiquons à l'ordinateur le type de traitement à effectuer. Les programmes sont écrits dans un format que l'ordinateur peut comprendre.
+En plus du matériel, un ordinateur a besoin de programmes (logiciels) qui décrivent les tâches à effectuer. Ils sont écrits dans des langages de programmation et exécutés au moyen de compilateurs, d’interpréteurs ou d’autres outils ; le procédé dépend du langage et de l’environnement.
 
-Un exemple de programme est présenté ci-dessous :
-Un programme qui calcule la somme de 1 à un entier saisi.
-```
+Un programme C++ qui additionne les entiers de 1 à la valeur saisie (valeurs acceptées : de 0 à 2 000 000 000)
+
+```cpp
 #include <iostream>
-using namespace std;
 
 int main() {
-    // Allocation de l'espace mémoire nécessaire
-    int n, sum = 0;
-    
-    // Sortie
-    cout << "Veuillez entrer un entier : ";
-    
-    // Entrée 
-    cin >> n;
-    
-    // Opération
-    for (int i = 1; i <= n; i++) { // Opération
+    long long n;
+    std::cout << "Saisissez un entier n : ";
+    if (!(std::cin >> n) || n < 1 || n > 2000000000LL) {
+        std::cerr << "Saisissez un entier entre 1 et 2 000 000 000.\n";
+        return 1;
+    }
+
+    long long sum = 0;
+    for (long long i = 1; i <= n; ++i) {
         sum += i;
     }
-    
-    // Sortie
-    cout << "La somme de 1 à " << n << " est " << sum << "." << endl;
-    
-    // Fin
+
+    std::cout << "La somme de 1 à " << n << " est " << sum << "\n";
     return 0;
 }
 ```
 
-Le programme est converti en code machine par un compilateur, dans un format que l'ordinateur peut exécuter.
+Un programme peut être exécuté de plusieurs façons. Un compilateur peut produire du code machine ; un interpréteur peut exécuter des instructions, ou un environnement d’exécution traduire une représentation intermédiaire.
+
+## Pour aller plus loin
+
+- [ANU COMP2300: Computer systems (unités fonctionnelles de base)](https://comp.anu.edu.au/courses/comp2300/assets/lectures/2024-lectures/week1.pdf)
+- [LLVM: Compiler Architecture (représentation intermédiaire et compilation)](https://llvm.org/devmtg/2008-08-23/llvm_intro.pdf)
+- [C++ draft: Basic types (plages des types entiers signés)](https://eel.is/c++draft/basic.fundamental)

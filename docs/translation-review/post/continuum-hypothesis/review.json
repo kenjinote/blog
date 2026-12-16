@@ -1,0 +1,552 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/continuum-hypothesis/index.en.md": {
+      "source": "post/continuum-hypothesis/index.md",
+      "sourceHash": "e28a042bfb732f82a17cbee6e23179c57914af84d7c2c6e8d640b3313bda0739",
+      "translationHash": "b0f58ff406dade4155dfc21bb93fdc6e7e1ceeed54120dcede4cedfd16d2457c",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared and revised the complete English translation against the revised Japanese source. Corrected the framing of Hilbert’s first problem, distinguished the Separation and Replacement schemas, qualified Gödel and Cohen as relative consistency results, clarified the forcing extension, and removed unsupported psychological and philosophical overstatements. Added the same primary references as the source.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the full translation against the revised Japanese article, including its definition, historical account, independence argument, modern-set-theory outlook, ordinal/cardinal discussion, conclusion, and supplement. Recorded the consistency assumption explicitly."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the language-specific terminology for cardinality, continuum, ZFC, axiom schema, Separation, Replacement, relative consistency, constructible universe, forcing, generic filter, and independence."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared both displayed equations byte-for-byte with the Japanese source and reviewed the inline CH, aleph, ordinal, cardinal-arithmetic, and relative-consistency claims."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both Mermaid diagrams and their logical labels with the revised source. Diagram source was checked but not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared internal-link syntax and preserved article destinations. Added the same three primary references as the source: Hilbert’s 1902 paper, Gödel’s book, and Cohen’s 1963 paper. Link destinations were not checked in the live published site."
+        }
+      },
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language human editor has signed off.",
+        "Mermaid diagrams were inspected as text, not rendered.",
+        "The site build, publication, and post-publication checks remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/continuum-hypothesis/index.zh-cn.md": {
+      "source": "post/continuum-hypothesis/index.md",
+      "sourceHash": "e28a042bfb732f82a17cbee6e23179c57914af84d7c2c6e8d640b3313bda0739",
+      "translationHash": "99ef36ff244997dd6f2a3c3f314fa0535d0ac714aac0c5d7ef9afa9032e34e8a",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared and revised the complete Simplified Chinese translation against the revised Japanese source. Corrected the framing of Hilbert’s first problem, distinguished the Separation and Replacement schemas, qualified Gödel and Cohen as relative consistency results, clarified the forcing extension, and removed unsupported psychological and philosophical overstatements. Added the same primary references as the source.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the full translation against the revised Japanese article, including its definition, historical account, independence argument, modern-set-theory outlook, ordinal/cardinal discussion, conclusion, and supplement. Recorded the consistency assumption explicitly."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the language-specific terminology for cardinality, continuum, ZFC, axiom schema, Separation, Replacement, relative consistency, constructible universe, forcing, generic filter, and independence."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared both displayed equations byte-for-byte with the Japanese source and reviewed the inline CH, aleph, ordinal, cardinal-arithmetic, and relative-consistency claims."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both Mermaid diagrams and their logical labels with the revised source. Diagram source was checked but not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared internal-link syntax and preserved article destinations. Added the same three primary references as the source: Hilbert’s 1902 paper, Gödel’s book, and Cohen’s 1963 paper. Link destinations were not checked in the live published site."
+        }
+      },
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language human editor has signed off.",
+        "Mermaid diagrams were inspected as text, not rendered.",
+        "The site build, publication, and post-publication checks remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/continuum-hypothesis/index.es.md": {
+      "source": "post/continuum-hypothesis/index.md",
+      "sourceHash": "e28a042bfb732f82a17cbee6e23179c57914af84d7c2c6e8d640b3313bda0739",
+      "translationHash": "cf3c5b51d7c7614a58ad0795e4ccd15d8da34f200face759483931e4f12ad718",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared and revised the complete Spanish translation against the revised Japanese source. Corrected the framing of Hilbert’s first problem, distinguished the Separation and Replacement schemas, qualified Gödel and Cohen as relative consistency results, clarified the forcing extension, and removed unsupported psychological and philosophical overstatements. Added the same primary references as the source.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the full translation against the revised Japanese article, including its definition, historical account, independence argument, modern-set-theory outlook, ordinal/cardinal discussion, conclusion, and supplement. Recorded the consistency assumption explicitly."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the language-specific terminology for cardinality, continuum, ZFC, axiom schema, Separation, Replacement, relative consistency, constructible universe, forcing, generic filter, and independence."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared both displayed equations byte-for-byte with the Japanese source and reviewed the inline CH, aleph, ordinal, cardinal-arithmetic, and relative-consistency claims. 2026-12-15 follow-up restored \\aleph_2 and verified local rendering."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both Mermaid diagrams and their logical labels with the revised source. Diagram source was checked but not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared internal-link syntax and preserved article destinations. Added the same three primary references as the source: Hilbert’s 1902 paper, Gödel’s book, and Cohen’s 1963 paper. Link destinations were not checked in the live published site."
+        }
+      },
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language human editor has signed off.",
+        "Mermaid diagrams were inspected as text, not rendered.",
+        "The site build, publication, and post-publication checks remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ],
+      "supplementalReview": {
+        "previousFullReview": {
+          "reviewedAt": "2026-11-30",
+          "translationHash": "3eaba0aa39e6bad39aab8fb16cc9b0ca0d77f2b8575b3f62420b73b0ffb11493"
+        },
+        "reviewedAt": "2026-12-15",
+        "reviewer": "Codex (AI)",
+        "scope": "Restored the LaTeX command \\aleph_2; checked the surrounding formula against the source and rendered all 13 editions locally.",
+        "browserReport": "docs/translation-review/post/continuum-hypothesis/browser-report-supplement-20261215.json",
+        "repairReport": "docs/translation-review/control-character-repairs-20261215.json"
+      }
+    },
+    "post/continuum-hypothesis/index.ko.md": {
+      "source": "post/continuum-hypothesis/index.md",
+      "sourceHash": "e28a042bfb732f82a17cbee6e23179c57914af84d7c2c6e8d640b3313bda0739",
+      "translationHash": "993ae25b20f91865b8ed5b764952f81681c0015feebd9b55f75dfd4abe7109e6",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared and revised the complete Korean translation against the revised Japanese source. Corrected the framing of Hilbert’s first problem, distinguished the Separation and Replacement schemas, qualified Gödel and Cohen as relative consistency results, clarified the forcing extension, and removed unsupported psychological and philosophical overstatements. Added the same primary references as the source.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the full translation against the revised Japanese article, including its definition, historical account, independence argument, modern-set-theory outlook, ordinal/cardinal discussion, conclusion, and supplement. Recorded the consistency assumption explicitly."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the language-specific terminology for cardinality, continuum, ZFC, axiom schema, Separation, Replacement, relative consistency, constructible universe, forcing, generic filter, and independence."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared both displayed equations byte-for-byte with the Japanese source and reviewed the inline CH, aleph, ordinal, cardinal-arithmetic, and relative-consistency claims. 2026-12-15 follow-up restored \\aleph_2 and verified local rendering."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both Mermaid diagrams and their logical labels with the revised source. Diagram source was checked but not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared internal-link syntax and preserved article destinations. Added the same three primary references as the source: Hilbert’s 1902 paper, Gödel’s book, and Cohen’s 1963 paper. Link destinations were not checked in the live published site."
+        }
+      },
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language human editor has signed off.",
+        "Mermaid diagrams were inspected as text, not rendered.",
+        "The site build, publication, and post-publication checks remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ],
+      "supplementalReview": {
+        "previousFullReview": {
+          "reviewedAt": "2026-11-30",
+          "translationHash": "df7e2bbc6e6e661ae49cd37e0409fa21b6d762495a1a07c503089a6b9445e518"
+        },
+        "reviewedAt": "2026-12-15",
+        "reviewer": "Codex (AI)",
+        "scope": "Restored the LaTeX command \\aleph_2; checked the surrounding formula against the source and rendered all 13 editions locally.",
+        "browserReport": "docs/translation-review/post/continuum-hypothesis/browser-report-supplement-20261215.json",
+        "repairReport": "docs/translation-review/control-character-repairs-20261215.json"
+      }
+    },
+    "post/continuum-hypothesis/index.pt.md": {
+      "source": "post/continuum-hypothesis/index.md",
+      "sourceHash": "e28a042bfb732f82a17cbee6e23179c57914af84d7c2c6e8d640b3313bda0739",
+      "translationHash": "d1ab960b0bf2e24e30da50fa90a4b62ef19a06f02223d4dc1793f48e7529a82a",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared and revised the complete Portuguese translation against the revised Japanese source. Corrected the framing of Hilbert’s first problem, distinguished the Separation and Replacement schemas, qualified Gödel and Cohen as relative consistency results, clarified the forcing extension, and removed unsupported psychological and philosophical overstatements. Added the same primary references as the source.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the full translation against the revised Japanese article, including its definition, historical account, independence argument, modern-set-theory outlook, ordinal/cardinal discussion, conclusion, and supplement. Recorded the consistency assumption explicitly."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the language-specific terminology for cardinality, continuum, ZFC, axiom schema, Separation, Replacement, relative consistency, constructible universe, forcing, generic filter, and independence."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared both displayed equations byte-for-byte with the Japanese source and reviewed the inline CH, aleph, ordinal, cardinal-arithmetic, and relative-consistency claims. 2026-12-15 follow-up restored \\aleph_2 and verified local rendering."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both Mermaid diagrams and their logical labels with the revised source. Diagram source was checked but not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared internal-link syntax and preserved article destinations. Added the same three primary references as the source: Hilbert’s 1902 paper, Gödel’s book, and Cohen’s 1963 paper. Link destinations were not checked in the live published site."
+        }
+      },
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language human editor has signed off.",
+        "Mermaid diagrams were inspected as text, not rendered.",
+        "The site build, publication, and post-publication checks remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ],
+      "supplementalReview": {
+        "previousFullReview": {
+          "reviewedAt": "2026-11-30",
+          "translationHash": "d747300864e8497daca3fb397ede64c0a36e92c00a9f222bddb9f27d58fbd508"
+        },
+        "reviewedAt": "2026-12-15",
+        "reviewer": "Codex (AI)",
+        "scope": "Restored the LaTeX command \\aleph_2; checked the surrounding formula against the source and rendered all 13 editions locally.",
+        "browserReport": "docs/translation-review/post/continuum-hypothesis/browser-report-supplement-20261215.json",
+        "repairReport": "docs/translation-review/control-character-repairs-20261215.json"
+      }
+    },
+    "post/continuum-hypothesis/index.zh-tw.md": {
+      "source": "post/continuum-hypothesis/index.md",
+      "sourceHash": "e28a042bfb732f82a17cbee6e23179c57914af84d7c2c6e8d640b3313bda0739",
+      "translationHash": "c98ba250fbdb008e6c67a703aa49077e73d11f83ac1027ab9a609462f345f352",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared and revised the complete Traditional Chinese translation against the revised Japanese source. Corrected the framing of Hilbert’s first problem, distinguished the Separation and Replacement schemas, qualified Gödel and Cohen as relative consistency results, clarified the forcing extension, and removed unsupported psychological and philosophical overstatements. Added the same primary references as the source.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the full translation against the revised Japanese article, including its definition, historical account, independence argument, modern-set-theory outlook, ordinal/cardinal discussion, conclusion, and supplement. Recorded the consistency assumption explicitly."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the language-specific terminology for cardinality, continuum, ZFC, axiom schema, Separation, Replacement, relative consistency, constructible universe, forcing, generic filter, and independence."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared both displayed equations byte-for-byte with the Japanese source and reviewed the inline CH, aleph, ordinal, cardinal-arithmetic, and relative-consistency claims."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both Mermaid diagrams and their logical labels with the revised source. Diagram source was checked but not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared internal-link syntax and preserved article destinations. Added the same three primary references as the source: Hilbert’s 1902 paper, Gödel’s book, and Cohen’s 1963 paper. Link destinations were not checked in the live published site."
+        }
+      },
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language human editor has signed off.",
+        "Mermaid diagrams were inspected as text, not rendered.",
+        "The site build, publication, and post-publication checks remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/continuum-hypothesis/index.hi.md": {
+      "source": "post/continuum-hypothesis/index.md",
+      "sourceHash": "e28a042bfb732f82a17cbee6e23179c57914af84d7c2c6e8d640b3313bda0739",
+      "translationHash": "60b474e44f4ea0b7ee793d751d538e95416c2cb74c480c0791473b37ccc547dc",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared and revised the complete Hindi translation against the revised Japanese source. Corrected the framing of Hilbert’s first problem, distinguished the Separation and Replacement schemas, qualified Gödel and Cohen as relative consistency results, clarified the forcing extension, and removed unsupported psychological and philosophical overstatements. Added the same primary references as the source.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the full translation against the revised Japanese article, including its definition, historical account, independence argument, modern-set-theory outlook, ordinal/cardinal discussion, conclusion, and supplement. Recorded the consistency assumption explicitly."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the language-specific terminology for cardinality, continuum, ZFC, axiom schema, Separation, Replacement, relative consistency, constructible universe, forcing, generic filter, and independence."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared both displayed equations byte-for-byte with the Japanese source and reviewed the inline CH, aleph, ordinal, cardinal-arithmetic, and relative-consistency claims."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both Mermaid diagrams and their logical labels with the revised source. Diagram source was checked but not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared internal-link syntax and preserved article destinations. Added the same three primary references as the source: Hilbert’s 1902 paper, Gödel’s book, and Cohen’s 1963 paper. Link destinations were not checked in the live published site."
+        }
+      },
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language human editor has signed off.",
+        "Mermaid diagrams were inspected as text, not rendered.",
+        "The site build, publication, and post-publication checks remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/continuum-hypothesis/index.fr.md": {
+      "source": "post/continuum-hypothesis/index.md",
+      "sourceHash": "e28a042bfb732f82a17cbee6e23179c57914af84d7c2c6e8d640b3313bda0739",
+      "translationHash": "277738ddeee3df6d79798c6ad2d2b1b24d2879613d30cacc62ecfd1f8aa82e36",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared and revised the complete French translation against the revised Japanese source. Corrected the framing of Hilbert’s first problem, distinguished the Separation and Replacement schemas, qualified Gödel and Cohen as relative consistency results, clarified the forcing extension, and removed unsupported psychological and philosophical overstatements. Added the same primary references as the source.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the full translation against the revised Japanese article, including its definition, historical account, independence argument, modern-set-theory outlook, ordinal/cardinal discussion, conclusion, and supplement. Recorded the consistency assumption explicitly."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the language-specific terminology for cardinality, continuum, ZFC, axiom schema, Separation, Replacement, relative consistency, constructible universe, forcing, generic filter, and independence."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared both displayed equations byte-for-byte with the Japanese source and reviewed the inline CH, aleph, ordinal, cardinal-arithmetic, and relative-consistency claims. 2026-12-15 follow-up restored \\aleph_2 and verified local rendering."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both Mermaid diagrams and their logical labels with the revised source. Diagram source was checked but not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared internal-link syntax and preserved article destinations. Added the same three primary references as the source: Hilbert’s 1902 paper, Gödel’s book, and Cohen’s 1963 paper. Link destinations were not checked in the live published site."
+        }
+      },
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language human editor has signed off.",
+        "Mermaid diagrams were inspected as text, not rendered.",
+        "The site build, publication, and post-publication checks remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ],
+      "supplementalReview": {
+        "previousFullReview": {
+          "reviewedAt": "2026-11-30",
+          "translationHash": "ed2b216e5bdbf150ff5a88f1d4f47a0a1acdb14916b438679e763635f019cba9"
+        },
+        "reviewedAt": "2026-12-15",
+        "reviewer": "Codex (AI)",
+        "scope": "Restored the LaTeX command \\aleph_2; checked the surrounding formula against the source and rendered all 13 editions locally.",
+        "browserReport": "docs/translation-review/post/continuum-hypothesis/browser-report-supplement-20261215.json",
+        "repairReport": "docs/translation-review/control-character-repairs-20261215.json"
+      }
+    },
+    "post/continuum-hypothesis/index.de.md": {
+      "source": "post/continuum-hypothesis/index.md",
+      "sourceHash": "e28a042bfb732f82a17cbee6e23179c57914af84d7c2c6e8d640b3313bda0739",
+      "translationHash": "299948585919d3dc7e17eb0adac890ef43e7eb3327b783fdd72df887b775fa9c",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared and revised the complete German translation against the revised Japanese source. Corrected the framing of Hilbert’s first problem, distinguished the Separation and Replacement schemas, qualified Gödel and Cohen as relative consistency results, clarified the forcing extension, and removed unsupported psychological and philosophical overstatements. Added the same primary references as the source.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the full translation against the revised Japanese article, including its definition, historical account, independence argument, modern-set-theory outlook, ordinal/cardinal discussion, conclusion, and supplement. Recorded the consistency assumption explicitly."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the language-specific terminology for cardinality, continuum, ZFC, axiom schema, Separation, Replacement, relative consistency, constructible universe, forcing, generic filter, and independence."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared both displayed equations byte-for-byte with the Japanese source and reviewed the inline CH, aleph, ordinal, cardinal-arithmetic, and relative-consistency claims. 2026-12-15 follow-up restored \\aleph_2 and verified local rendering."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both Mermaid diagrams and their logical labels with the revised source. Diagram source was checked but not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared internal-link syntax and preserved article destinations. Added the same three primary references as the source: Hilbert’s 1902 paper, Gödel’s book, and Cohen’s 1963 paper. Link destinations were not checked in the live published site."
+        }
+      },
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language human editor has signed off.",
+        "Mermaid diagrams were inspected as text, not rendered.",
+        "The site build, publication, and post-publication checks remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ],
+      "supplementalReview": {
+        "previousFullReview": {
+          "reviewedAt": "2026-11-30",
+          "translationHash": "70ebd536546ef35e2d4a5b9b0731a1c790ca1a1f1074d2d69a6f7a97c1f7b762"
+        },
+        "reviewedAt": "2026-12-15",
+        "reviewer": "Codex (AI)",
+        "scope": "Restored the LaTeX command \\aleph_2; checked the surrounding formula against the source and rendered all 13 editions locally.",
+        "browserReport": "docs/translation-review/post/continuum-hypothesis/browser-report-supplement-20261215.json",
+        "repairReport": "docs/translation-review/control-character-repairs-20261215.json"
+      }
+    },
+    "post/continuum-hypothesis/index.ar.md": {
+      "source": "post/continuum-hypothesis/index.md",
+      "sourceHash": "e28a042bfb732f82a17cbee6e23179c57914af84d7c2c6e8d640b3313bda0739",
+      "translationHash": "562c41d19b976f4891477087aa7ac75e83eeb1fe4d39ec5820bae5b675a13bfe",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared and revised the complete Arabic translation against the revised Japanese source. Corrected the framing of Hilbert’s first problem, distinguished the Separation and Replacement schemas, qualified Gödel and Cohen as relative consistency results, clarified the forcing extension, and removed unsupported psychological and philosophical overstatements. Added the same primary references as the source.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the full translation against the revised Japanese article, including its definition, historical account, independence argument, modern-set-theory outlook, ordinal/cardinal discussion, conclusion, and supplement. Recorded the consistency assumption explicitly."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the language-specific terminology for cardinality, continuum, ZFC, axiom schema, Separation, Replacement, relative consistency, constructible universe, forcing, generic filter, and independence."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared both displayed equations byte-for-byte with the Japanese source and reviewed the inline CH, aleph, ordinal, cardinal-arithmetic, and relative-consistency claims. 2026-12-15 follow-up restored \\aleph_2 and verified local rendering."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both Mermaid diagrams and their logical labels with the revised source. Diagram source was checked but not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared internal-link syntax and preserved article destinations. Added the same three primary references as the source: Hilbert’s 1902 paper, Gödel’s book, and Cohen’s 1963 paper. Link destinations were not checked in the live published site."
+        }
+      },
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language human editor has signed off.",
+        "Mermaid diagrams were inspected as text, not rendered.",
+        "The site build, publication, and post-publication checks remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ],
+      "supplementalReview": {
+        "previousFullReview": {
+          "reviewedAt": "2026-11-30",
+          "translationHash": "9addf37d38193a19bf0636a54c6e9164b7486dff64876696d4409c84a4763841"
+        },
+        "reviewedAt": "2026-12-15",
+        "reviewer": "Codex (AI)",
+        "scope": "Restored the LaTeX command \\aleph_2; checked the surrounding formula against the source and rendered all 13 editions locally.",
+        "browserReport": "docs/translation-review/post/continuum-hypothesis/browser-report-supplement-20261215.json",
+        "repairReport": "docs/translation-review/control-character-repairs-20261215.json"
+      }
+    },
+    "post/continuum-hypothesis/index.ru.md": {
+      "source": "post/continuum-hypothesis/index.md",
+      "sourceHash": "e28a042bfb732f82a17cbee6e23179c57914af84d7c2c6e8d640b3313bda0739",
+      "translationHash": "d070e5d48d8edfd7b96659a664015a3ceb7e514e38f7c71bfecb8c76946c2ce7",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared and revised the complete Russian translation against the revised Japanese source. Corrected the framing of Hilbert’s first problem, distinguished the Separation and Replacement schemas, qualified Gödel and Cohen as relative consistency results, clarified the forcing extension, and removed unsupported psychological and philosophical overstatements. Added the same primary references as the source.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the full translation against the revised Japanese article, including its definition, historical account, independence argument, modern-set-theory outlook, ordinal/cardinal discussion, conclusion, and supplement. Recorded the consistency assumption explicitly."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the language-specific terminology for cardinality, continuum, ZFC, axiom schema, Separation, Replacement, relative consistency, constructible universe, forcing, generic filter, and independence."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared both displayed equations byte-for-byte with the Japanese source and reviewed the inline CH, aleph, ordinal, cardinal-arithmetic, and relative-consistency claims. 2026-12-15 follow-up restored \\aleph_2 and verified local rendering."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both Mermaid diagrams and their logical labels with the revised source. Diagram source was checked but not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared internal-link syntax and preserved article destinations. Added the same three primary references as the source: Hilbert’s 1902 paper, Gödel’s book, and Cohen’s 1963 paper. Link destinations were not checked in the live published site."
+        }
+      },
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language human editor has signed off.",
+        "Mermaid diagrams were inspected as text, not rendered.",
+        "The site build, publication, and post-publication checks remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ],
+      "supplementalReview": {
+        "previousFullReview": {
+          "reviewedAt": "2026-11-30",
+          "translationHash": "cbdbb156543b719cb5f8b4232ed2d716dfec0eb3b0e1dc374789b6de75c32f3e"
+        },
+        "reviewedAt": "2026-12-15",
+        "reviewer": "Codex (AI)",
+        "scope": "Restored the LaTeX command \\aleph_2; checked the surrounding formula against the source and rendered all 13 editions locally.",
+        "browserReport": "docs/translation-review/post/continuum-hypothesis/browser-report-supplement-20261215.json",
+        "repairReport": "docs/translation-review/control-character-repairs-20261215.json"
+      }
+    },
+    "post/continuum-hypothesis/index.id.md": {
+      "source": "post/continuum-hypothesis/index.md",
+      "sourceHash": "e28a042bfb732f82a17cbee6e23179c57914af84d7c2c6e8d640b3313bda0739",
+      "translationHash": "d06dcaa7770047cb21340b77c1075040583103170b15fec11797c8cfd761de69",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared and revised the complete Indonesian translation against the revised Japanese source. Corrected the framing of Hilbert’s first problem, distinguished the Separation and Replacement schemas, qualified Gödel and Cohen as relative consistency results, clarified the forcing extension, and removed unsupported psychological and philosophical overstatements. Added the same primary references as the source.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the full translation against the revised Japanese article, including its definition, historical account, independence argument, modern-set-theory outlook, ordinal/cardinal discussion, conclusion, and supplement. Recorded the consistency assumption explicitly."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the language-specific terminology for cardinality, continuum, ZFC, axiom schema, Separation, Replacement, relative consistency, constructible universe, forcing, generic filter, and independence."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared both displayed equations byte-for-byte with the Japanese source and reviewed the inline CH, aleph, ordinal, cardinal-arithmetic, and relative-consistency claims. 2026-12-15 follow-up restored \\aleph_2 and verified local rendering."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both Mermaid diagrams and their logical labels with the revised source. Diagram source was checked but not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared internal-link syntax and preserved article destinations. Added the same three primary references as the source: Hilbert’s 1902 paper, Gödel’s book, and Cohen’s 1963 paper. Link destinations were not checked in the live published site."
+        }
+      },
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language human editor has signed off.",
+        "Mermaid diagrams were inspected as text, not rendered.",
+        "The site build, publication, and post-publication checks remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ],
+      "supplementalReview": {
+        "previousFullReview": {
+          "reviewedAt": "2026-11-30",
+          "translationHash": "c35711914552e680829b1864fda4198af85bb19d1733f835e2bf4e0f7b3b4c07"
+        },
+        "reviewedAt": "2026-12-15",
+        "reviewer": "Codex (AI)",
+        "scope": "Restored the LaTeX command \\aleph_2; checked the surrounding formula against the source and rendered all 13 editions locally.",
+        "browserReport": "docs/translation-review/post/continuum-hypothesis/browser-report-supplement-20261215.json",
+        "repairReport": "docs/translation-review/control-character-repairs-20261215.json"
+      }
+    }
+  },
+  "build": {
+    "date": "2026-12-16",
+    "reviewer": "Codex (AI)",
+    "reviewKind": "ai",
+    "command": "hugo --contentDir <temporary content directory containing these five reviewed article bundles> --destination <temporary output> --minify --disableKinds home,section,taxonomy,term,RSS,sitemap,robotsTXT",
+    "hugoVersion": "hugo v0.139.0-dacef0df92a9a20072b4eaa42003e1a63ace8f41+extended windows/amd64 BuildDate=2024-11-18T16:17:45Z VendorInfo=gohugoio",
+    "result": "success",
+    "generatedLocalizedArticlePages": 13,
+    "staticHtmlChecks": "All 13 pages passed language, canonical, 14 unique hreflang and target, image-alt, duplicate-ID, and replacement-character checks.",
+    "evidence": "docs/translation-review/post/continuum-hypothesis/render-2026-12-16.json",
+    "limitations": [
+      "This isolated article-slice build does not validate the complete production site, JavaScript behavior, visual rendering, accessibility with assistive technology, publication, or live pages.",
+      "Portuguese theme translation warnings are unrelated theme UI strings and were not validated here."
+    ]
+  }
+}

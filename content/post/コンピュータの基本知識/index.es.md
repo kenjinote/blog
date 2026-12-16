@@ -7,73 +7,62 @@
 
 
 
-title: '¿Cuáles son las 5 grandes unidades de una computadora? Conceptos básicos de hardware y software que todo principiante en TI debe conocer'
-date: "2026-09-24T19:44:38+09:00"
+title: "Conocimientos básicos de computación"
 slug: "ComputadoraのConocimiento básico"
 date: 2024-09-19T01:10:20+09:00
 tags: ["Computadora", "Conocimientos básicos"]
 draft: false
 image: "img.webp"
 categories: ["it-technology"]
-description: 'Explicamos de manera fácil de entender para principiantes en TI cómo funciona una computadora. Resumimos los conocimientos básicos que debes tener como base de TI, desde el papel de las ''5 grandes unidades'' (entrada, salida, memoria, control y procesamiento aritmético) hasta la relación entre el hardware y el software (programas).'
+description: "Introducción a las funciones del computador y la ejecución de programas, con un ejemplo de suma en C++ que valida la entrada."
 ---
-
-
-
-
-
-
-
-
-
 # Conocimientos básicos de computación
 
-Esta página explica qué es una computadora.
+¿Qué es una computadora?
 
 ## Definición de una computadora
-Una computadora es una máquina que tiene los siguientes 5 componentes:
 
-1. Dispositivo de entrada
-2. Dispositivo de salida
-3. Dispositivo de almacenamiento
-4. Dispositivo de control
-5. Dispositivo de procesamiento aritmético
+Un modelo básico divide las funciones del computador en estas cinco unidades:
 
-En términos generales, una computadora es una máquina que recibe una `entrada`, realiza un `procesamiento` específico y produce una `salida` con el resultado.
-Puede `almacenar`, `calcular` y dar como `salida` los datos que se han dado de `entrada`. El `control` tiene la función de gestionar los otros cuatro componentes mencionados.
+1. Unidad de entrada
+2. Unidad de salida
+3. Unidad de almacenamiento
+4. Unidad de control
+5. Unidad aritmética y lógica
+
+Un modelo introductorio habitual describe la computadora mediante estas cinco funciones. Es un modelo conceptual: no significa que cada computadora tenga cinco componentes físicos separados. En la práctica, varias funciones pueden integrarse en la CPU o en un sistema en chip.
 
 ## Qué se necesita para hacer funcionar una computadora
-Para operar una computadora, además de los dispositivos (hardware), se necesitan programas (software).
 
-A través de los programas, se le indica a la computadora qué procesamiento debe realizar. Los programas se escriben en un formato que la computadora puede entender.
+Además del hardware, una computadora necesita programas (software) que indiquen las tareas. Se escriben en lenguajes de programación y se ejecutan mediante compiladores, intérpretes u otras herramientas; el proceso depende del lenguaje y del entorno.
 
-Un ejemplo de programa es el siguiente.
-Programa para calcular la suma desde 1 hasta un número entero introducido:
-```
+Programa en C++ que suma los enteros desde 1 hasta el valor introducido (acepta valores de 0 a 2.000.000.000)
+
+```cpp
 #include <iostream>
-using namespace std;
 
 int main() {
-    // Reservar el espacio de memoria necesario
-    int n, sum = 0;
-    
-    // Salida
-    cout << "Ingrese un número entero: ";
-    
-    // Entrada 
-    cin >> n;
-    
-    // Operación aritmética
-    for (int i = 1; i <= n; i++) { // Operación aritmética
+    long long n;
+    std::cout << "Introduce un entero n: ";
+    if (!(std::cin >> n) || n < 1 || n > 2000000000LL) {
+        std::cerr << "Introduce un entero entre 1 y 2.000.000.000.\n";
+        return 1;
+    }
+
+    long long sum = 0;
+    for (long long i = 1; i <= n; ++i) {
         sum += i;
     }
-    
-    // Salida
-    cout << "La suma desde 1 hasta " << n << " es " << sum << "." << endl;
-    
-    // Fin
+
+    std::cout << "La suma de 1 a " << n << " es " << sum << "\n";
     return 0;
 }
 ```
 
-El programa es convertido a lenguaje de máquina por un compilador, transformándolo a un formato que la computadora puede ejecutar.
+Hay varias formas de ejecutar un programa. Un compilador puede generar código máquina; un intérprete puede ejecutar instrucciones, o un entorno de ejecución puede traducir una representación intermedia.
+
+## Fuentes para ampliar
+
+- [ANU COMP2300: Computer systems (unidades funcionales básicas)](https://comp.anu.edu.au/courses/comp2300/assets/lectures/2024-lectures/week1.pdf)
+- [LLVM: Compiler Architecture (representación intermedia y compilación)](https://llvm.org/devmtg/2008-08-23/llvm_intro.pdf)
+- [C++ draft: Basic types (rangos de los tipos enteros con signo)](https://eel.is/c++draft/basic.fundamental)

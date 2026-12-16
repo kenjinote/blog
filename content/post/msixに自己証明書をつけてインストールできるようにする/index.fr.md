@@ -1,98 +1,78 @@
 ---
 title: 'Incontournable pour les développeurs d''applications Windows ! Comment attacher un certificat auto-signé à MSIX et l''installer localement'
-date: "2026-09-24T19:44:38+09:00"
 slug: "msixにCertificat auto-signéをつけてInstallationできるようにする"
 date: 2025-08-30T04:18:04+09:00
+lastmod: "2026-12-15"
 tags: ["msix", "Certificat auto-signé", "Installation"]
 draft: false
 image: "img.webp"
 categories: ["it-technology"]
-description: 'Explique clairement, avec les commandes PowerShell, la procédure spécifique pour créer et attribuer un certificat auto-signé sans utiliser de certificat commercial pour les packages MSIX, utiles pour la distribution de tests d''applications Windows, et les rendre installables dans un environnement local.'
+description: 'Étapes avec PowerShell et SignTool pour créer, approuver et utiliser un certificat auto-signé afin de signer un MSIX pour le développement et les tests locaux.'
 ---
 
 # Permettre l'installation de msix avec un certificat auto-signé
 
-Lors de la distribution d'applications sous Windows, l'utilisation d'un **package MSIX** est pratique car elle unifie les mécanismes d'installation et de mise à jour. Cependant, MSIX a la restriction qu'"un certificat signé est toujours requis".
-Lorsque vous souhaitez distribuer pour test une application développée par une entreprise ou un particulier, il peut y avoir des situations où "l'achat d'un certificat de signature de code commercial est exagéré".
-
-C'est là qu'un **certificat auto-signé (Self-Signed Certificate)** s'avère utile. Dans cet article, nous résumerons les étapes pour joindre un certificat auto-signé à MSIX et permettre son installation dans un environnement local.
-
+Un package MSIX doit porter une signature valide pour être installé. En développement et en test, un certificat auto-signé convient, mais son Publisher doit correspondre au manifeste et chaque appareil de test doit lui faire confiance. L’auto-signature ne convient pas à la distribution publique.
 ---
 
 ## 1. Créer un certificat auto-signé
 
-Tout d'abord, démarrez PowerShell en mode administrateur et exécutez la commande suivante.
+Créez un certificat de développement et de test. `CN=MyPublisher` est un exemple : remplacez-le par la valeur exacte de l’attribut `Identity Publisher` dans `AppxManifest.xml`. La commande crée un certificat de signature de code dans le magasin de certificats de l’utilisateur actuel. Les certificats auto-signés sont réservés au développement et aux tests.
 
 ```powershell
-// Créer un certificat auto-signé
-New-SelfSignedCertificate -Type CodeSigningCert -Subject "CN=035A9AAC-915B-4CE1-AE39-1A101BED42F5" -CertStoreLocation Cert:\CurrentUser\My -NotAfter (Get-Date).AddYears(10) -KeyUsage DigitalSignature -FriendlyName "kenjinote"
+$cert = New-SelfSignedCertificate -Type Custom -Subject "CN=MyPublisher" `
+  -KeyUsage DigitalSignature `
+  -TextExtension @("2.5.29.37={text}1.3.6.1.5.5.7.3.3", "2.5.29.19={text}") `
+  -CertStoreLocation "Cert:\CurrentUser\My" `
+  -FriendlyName "MyApp Development Signing"
 ```
 
-Ce qui est créé ici est un certificat pour la "signature de code".
+## 2. Exporter le certificat public (.cer)
 
-* Lui donner un nom facile à comprendre avec `-FriendlyName` facilite sa recherche ultérieure.
-* Vous pouvez ajuster la date d'expiration avec `-NotAfter`. Cette fois, elle est fixée à 10 ans.
-
----
-
-## 2. Exporter le fichier PFX
-
-Exportez le certificat créé au format PFX afin qu'il puisse être utilisé avec `signtool`.
+Exportez la partie publique du certificat de signature dans un fichier `.cer`. Il ne contient pas la clé privée.
 
 ```powershell
-// Créer pfx
-$cert = Get-ChildItem Cert:\CurrentUser\My | Where-Object { $_.FriendlyName -eq "kenjinote" }
-$password = ConvertTo-SecureString -String "password" -Force -AsPlainText
-Export-PfxCertificate -Cert $cert -FilePath "D:\pfx\cert.pfx" -Password $password
+Export-Certificate -Cert $cert -FilePath .\devcert.cer
 ```
 
-Le mot de passe défini à ce moment-là (dans l'exemple, `password`) sera requis pour l'opération de signature ultérieure.
+## 3. Faire confiance au certificat sur les appareils de test
 
----
-
-## 3. Installer le certificat auto-signé dans les Autorités de certification racines de confiance
-
-Le certificat créé n'est pas approuvé par Windows tel quel. Pour l'installer, vous devez l'importer de `certmgr.msc` vers **[Autorités de certification racines de confiance] -> [Certificats]** .
-
-Si vous importez le certificat exporté ( `.cer` ou `.pfx` ), il sera traité comme un certificat de confiance sur le PC cible.
-Cela empêche l'avertissement de "certificat non approuvé" d'apparaître même si vous signez le MSIX.
-
----
-
-## 4. Signer le programme d'installation (MSIX)
-
-Enfin, utilisez le certificat PFX créé pour signer le MSIX. `signtool` est inclus dans Visual Studio et le SDK Windows.
+Sur chaque appareil de test, ouvrez PowerShell en tant qu’administrateur et importez le certificat public dans le magasin `TrustedPeople` de l’ordinateur local. Ne placez pas un certificat de signature auto-signé dans les autorités racines de confiance : un certificat qui n’est pas une autorité racine élargirait inutilement la confiance de l’appareil.
 
 ```powershell
-// Signer le programme d'installation
-signtool sign /fd SHA256 /f "D:\pfx\cert.pfx" /p "password" "C:\installer\installer.msix"
+Import-Certificate -FilePath .\devcert.cer `
+  -CertStoreLocation "Cert:\LocalMachine\TrustedPeople"
 ```
 
-* `/fd SHA256` spécifie l'algorithme de signature.
-* Spécifiez le fichier PFX avec `/f` et transmettez le mot de passe avec `/p`.
-* Enfin, spécifiez le chemin d'accès au fichier MSIX.
-* Si le chemin d'accès à signtool n'est pas défini, spécifiez le chemin complet. Dans mon environnement, il se trouvait à l'emplacement suivant.
+## 4. Signer et vérifier le MSIX
 
+Avec `SignTool` du Windows SDK, signez à l’aide de l’empreinte du certificat stocké, puis vérifiez la signature. `/fd SHA256` doit correspondre à la méthode de hachage du package ; SHA256 est courant pour MSIX. Le sujet du certificat doit aussi correspondre au Publisher du package.
+
+```powershell
+# Keep this PowerShell session open from step 1.
+signtool sign /fd SHA256 /sha1 $cert.Thumbprint .\MyApp.msix
+signtool verify /pa /v .\MyApp.msix
 ```
-"C:\Program Files (x86)\Microsoft Visual Studio\Shared\NuGetPackages\microsoft.windows.sdk.buildtools\10.0.26100.1742\bin\10.0.26100.0\x64\signtool.exe"
+
+## 5. Installer le MSIX localement
+
+Après avoir approuvé le certificat, double-cliquez sur le fichier `.msix` dans l’Explorateur ou exécutez la commande ci-dessous. Sous Windows 10 version 2004 et ultérieure ainsi que Windows 11, les packages MSIX signés hors Store peuvent généralement être installés sans activer séparément le sideloading. Les anciennes versions de Windows 10 ou les appareils gérés peuvent nécessiter un réglage ou une stratégie. `Add-AppxPackage` installe l’application pour l’utilisateur actuel.
+
+```powershell
+Add-AppxPackage -Path .\MyApp.msix
 ```
 
-Cela conclut la signature et complète un MSIX qui peut être installé sur le PC cible.
+## 6. Résumé
 
----
+Utilisez les certificats auto-signés uniquement sur des appareils de développement ou de test administrés et ne remettez aux testeurs que le fichier public `.cer`. Ne distribuez jamais la clé privée ni le PFX. Pour une distribution publique, utilisez la signature du Microsoft Store, Azure Artifact Signing ou une autre méthode reconnue par les appareils cibles.
 
-## Résumé
+## 7. Références
 
-* Créer un certificat auto-signé avec **New-SelfSignedCertificate** 
-* Exporter le PFX avec **Export-PfxCertificate** 
-* Installer le certificat dans les **Autorités de certification racines de confiance** 
-* Signer le MSIX avec **signtool** 
-
-En suivant ce flux, vous pouvez vérifier le fonctionnement et distribuer pour test dans l'environnement local sans acheter de certificat commercial.
-Bien sûr, un certificat émis par une autorité de certification est essentiel pour la distribution commerciale réelle, mais cette méthode est très pratique dans les étapes de développement et de vérification.
-
----
-
-👉 Cette fois, nous avons utilisé installer.msix comme exemple, mais vous pouvez appliquer la même procédure à votre propre application.
+- [Microsoft Learn: Sign your MSIX package](https://learn.microsoft.com/en-us/windows/msix/package/sign-msix-package-guide)
+- [Microsoft Learn: MSIX troubleshooting guide](https://learn.microsoft.com/en-us/windows/msix/msix-troubleshooting-guide)
+- [Microsoft Learn: Sign an app package using SignTool](https://learn.microsoft.com/en-us/windows/msix/package/sign-app-package-using-signtool)
+- [Microsoft Learn: Code signing options for Windows app developers](https://learn.microsoft.com/windows/apps/package-and-deploy/code-signing-options)
+- [Microsoft Learn: MSIX on Windows 10 and Windows 11](https://learn.microsoft.com/en-us/windows/apps/package-and-deploy/msix-windows10-windows11)
+- [Microsoft Learn: Add-AppxPackage](https://learn.microsoft.com/en-us/powershell/module/appx/add-appxpackage?view=windows-11)
 
 ---
