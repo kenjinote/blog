@@ -275,11 +275,11 @@ Look back at the entire debate up to 1969:
 * Incompatibilists argued: (1) PAP is true; (2) Determinism eliminates alternate possibilities ($\neg \Diamond \neg A$); (3) Therefore, determinism eliminates moral responsibility.
 * Classical compatibilists argued: (1) PAP is true; (2) Determinism does *not* eliminate alternate possibilities (when analyzed conditionally); (3) Therefore, moral responsibility survives.
 
-Frankfurt executed a breathtaking philosophical masterstroke: instead of defending a fragile conditional analysis of "could have done otherwise," <strong>he argued that Frankfurt-style cases challenge PAP</strong>: an agent might be responsible even when she could not have done otherwise, if the case succeeds. Whether it does is disputed.
+Frankfurt proposed an influential alternative challenge to PAP: an agent might be responsible even when she could not have done otherwise, if the case succeeds. Whether it does is disputed.
 
-#### The Classic Frankfurt-Style Case: Black and Jones
+#### An Illustrative Frankfurt-Style Variant: Black and Jones
 
-To refute PAP, Frankfurt constructed a brilliant class of thought experiments now universally known as <strong>Frankfurt-Style Cases (FSCs)</strong>:
+The following is a schematic, modernized illustration of the kind of case Frankfurt proposed, not a verbatim reconstruction of the original. The neural implant and its signals are stipulated features of this thought experiment, not empirical neuroscience claims. Such examples are now commonly called <strong>Frankfurt-style cases (FSCs)</strong>:
 
 * <strong>The Cast</strong>: <strong>Jones</strong>, an ordinary rational voter (or deliberating agent), and <strong>Black</strong>, a brilliant, nefarious neurosurgeon with vast technological resources.
 * <strong>Black's Goal</strong>: Black intensely wants Jones to perform a specific action $X$—for instance, <strong>voting for Candidate $X$</strong> in today's election (or executing a corporate scheme $X$). However, Black prefers not to waste energy intervening unless he has to; he would much rather let Jones decide to do $X$ on his own.
@@ -296,20 +296,20 @@ flowchart TD
     START -->|"Actual Causal Sequence:<br/>Jones Shows Voluntary Sign ¬T"| ACT["Black's Chip Remains 100% Dormant<br/>(Zero Causal Interference)"]
     START -.->|"Counterfactual Sequence:<br/>If Jones Had Shown Sign T Toward Candidate Y"| CF["Black's Chip Immediately Activates<br/>and Electronically Overrides Jones's Brain"]
 
-    ACT --> VOTE_ACT["Jones Votes for Candidate X Entirely for His Own<br/>Endorsed Reasons (1st-Order & 2nd-Order Mesh)"]
+    ACT --> VOTE_ACT["Jones Votes for Candidate X for His Own<br/>Reasons and Deliberation"]
     CF -.-> VOTE_CF["Jones Is Forced by the Chip to Vote for Candidate X"]
 
-    VOTE_ACT --> RESP["Philosophical Conclusion:<br/>1. Could Jones have done otherwise? NO (Votes X in all branches).<br/>2. Is Jones morally responsible? Frankfurt’s case says YES.<br/>The case is intended to challenge PAP; its success is debated."]
+    VOTE_ACT --> RESP["Stipulated Frankfurt-style conclusion: Black would prevent an alternative choice.<br/>Whether the setup really removes alternatives and preserves responsibility is disputed."]
 ```
 
 Now evaluate the two decisive questions about this scenario:
 
 1. <strong>Could Jones have done otherwise than vote for Candidate $X$?</strong>
-   <strong>No!</strong> In the actual sequence, he votes for $X$ on his own. In every counterfactual sequence in which he even begins to incline toward voting for $Y$, Black's chip immediately fires and forces him to vote for $X$. Across the entire space of accessible counterfactual possibilities, Jones votes for $X$. He has <strong>no alternate possibilities</strong> ($\neg \Diamond \neg X$).
-2. <strong>Is Jones morally responsible (deserving of praise or blame) for voting for Candidate $X$?</strong>
-   <strong>Frankfurt’s intended answer is yes, though the intuition is disputed.</strong> Why? Because Black's chip never activated! It sat in Jones's skull as inert as a grain of sand. Everything that actually caused Jones to vote for $X$ was his own ordinary, rational deliberation, his own desires, and his own endorsed values. Everything happened in the exact same way it would have happened if Black and his chip had never existed at all. Imagine Jones trying to excuse himself after the election by pleading: *"You can't blame me for voting for $X$! Even though I voted for $X$ gladly for my own selfish reasons without knowing about Black, there was an inactive chip in my head that *would* have forced me if I hadn't!"* Such an excuse is manifestly absurd.
+   <strong>The case stipulates that he could not:</strong> if he were about to choose $Y$, Black would intervene and ensure a vote for $X$. Whether a Frankfurt-style setup can establish that no relevant alternative remains is disputed; that is one of the central objections discussed below.
+2. <strong>Is Jones morally responsible for voting for Candidate $X$?</strong>
+   <strong>Frankfurt’s proposed answer is yes:</strong> the chip does not activate, and Jones acts for his own reasons. Critics dispute whether that intuition is secure and whether the setup truly leaves no alternative. The example is meant to separate the actual cause of the action from a counterfactual intervener; it does not by itself settle which account of responsibility is correct.
 
-The philosophical shockwave of Frankfurt's discovery transformed contemporary metaphysics and ethics:
+Frankfurt’s argument became influential and prompted extensive debate about responsibility and alternatives:
 * <strong>Frankfurt’s challenge to PAP</strong>: If the cases succeed, moral responsibility may not require the leeway ability to do otherwise ($\Diamond \neg A$).
 * <strong>Sourcehood / Actual-Sequence Primacy</strong>: Frankfurt-style cases direct attention to how an action is actually produced, but whether that settles responsibility without alternatives is disputed.
 * <strong>Implications for causal determinism</strong>: Frankfurt-style cases are used to argue that the absence of alternatives may not by itself settle responsibility. Whether this response answers incompatibilist arguments, including the Consequence Argument, remains disputed.
