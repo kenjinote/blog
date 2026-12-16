@@ -24385,6 +24385,126 @@
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/continuous-integration-delivery-ci-cd/review.json",
       "evidenceHash": "3efbcc3ab2024897799c29089b2138fe969097cdd93e56e62c2a4aa2a356fe39"
+    },
+    "post/context-switch-async-await-os/index.en.md": {
+      "source": "post/context-switch-async-await-os/index.md",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "938aa43cded7efbed09708e24fafc161ae89358da882ccfd923d095afe4d24c7",
+      "translationHash": "9318d40515ff5133067f44147dc08f59d2b52f26131c24a7bed060fb43e70c1f",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/context-switch-async-await-os/review.json",
+      "evidenceHash": "d2b445b871924fbf5245827f90892324d02de5ed7c40938aba69fcaf4d22bd9a"
+    },
+    "post/context-switch-async-await-os/index.zh-cn.md": {
+      "source": "post/context-switch-async-await-os/index.md",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "938aa43cded7efbed09708e24fafc161ae89358da882ccfd923d095afe4d24c7",
+      "translationHash": "07f7e1dc3654b8d17d5cbd783f8c763b1eea487646dde778e9174a236fa83ba5",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/context-switch-async-await-os/review.json",
+      "evidenceHash": "d2b445b871924fbf5245827f90892324d02de5ed7c40938aba69fcaf4d22bd9a"
+    },
+    "post/context-switch-async-await-os/index.es.md": {
+      "source": "post/context-switch-async-await-os/index.md",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "938aa43cded7efbed09708e24fafc161ae89358da882ccfd923d095afe4d24c7",
+      "translationHash": "6aba293809dac14f56c00763db431b9cdba1dc035f800b6b02512a70aec1484e",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/context-switch-async-await-os/review.json",
+      "evidenceHash": "d2b445b871924fbf5245827f90892324d02de5ed7c40938aba69fcaf4d22bd9a"
+    },
+    "post/context-switch-async-await-os/index.ko.md": {
+      "source": "post/context-switch-async-await-os/index.md",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "938aa43cded7efbed09708e24fafc161ae89358da882ccfd923d095afe4d24c7",
+      "translationHash": "9395a3cb76dc0c6b3507d19ed19065040db8e1b8025496714e8d2b17919232fe",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/context-switch-async-await-os/review.json",
+      "evidenceHash": "d2b445b871924fbf5245827f90892324d02de5ed7c40938aba69fcaf4d22bd9a"
+    },
+    "post/context-switch-async-await-os/index.pt.md": {
+      "source": "post/context-switch-async-await-os/index.md",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "938aa43cded7efbed09708e24fafc161ae89358da882ccfd923d095afe4d24c7",
+      "translationHash": "b69666e85d4612e5f31334e20e8e3c7314a7a2c65c078063f4bdc99dcc64cd1e",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/context-switch-async-await-os/review.json",
+      "evidenceHash": "d2b445b871924fbf5245827f90892324d02de5ed7c40938aba69fcaf4d22bd9a"
+    },
+    "post/context-switch-async-await-os/index.zh-tw.md": {
+      "source": "post/context-switch-async-await-os/index.md",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "938aa43cded7efbed09708e24fafc161ae89358da882ccfd923d095afe4d24c7",
+      "translationHash": "91729fbef12972a9103ed3bbf931b9febd5081cfd7959aedcbb7103e2ae23440",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/context-switch-async-await-os/review.json",
+      "evidenceHash": "d2b445b871924fbf5245827f90892324d02de5ed7c40938aba69fcaf4d22bd9a"
+    },
+    "post/context-switch-async-await-os/index.hi.md": {
+      "source": "post/context-switch-async-await-os/index.md",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "938aa43cded7efbed09708e24fafc161ae89358da882ccfd923d095afe4d24c7",
+      "translationHash": "835a99576cd8e51ae1aec14dc7a1af8c8242b248c62efa8f2062ee3cd1c5818b",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/context-switch-async-await-os/review.json",
+      "evidenceHash": "d2b445b871924fbf5245827f90892324d02de5ed7c40938aba69fcaf4d22bd9a"
+    },
+    "post/context-switch-async-await-os/index.fr.md": {
+      "source": "post/context-switch-async-await-os/index.md",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "938aa43cded7efbed09708e24fafc161ae89358da882ccfd923d095afe4d24c7",
+      "translationHash": "92f46ad4164c3644996becd7da2b21c88249ad15399705405fa3ba157009480e",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/context-switch-async-await-os/review.json",
+      "evidenceHash": "d2b445b871924fbf5245827f90892324d02de5ed7c40938aba69fcaf4d22bd9a"
+    },
+    "post/context-switch-async-await-os/index.de.md": {
+      "source": "post/context-switch-async-await-os/index.md",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "938aa43cded7efbed09708e24fafc161ae89358da882ccfd923d095afe4d24c7",
+      "translationHash": "9761d3776e796cc14f808f80b38daed7689139becb550dac83cd959b2ad574db",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/context-switch-async-await-os/review.json",
+      "evidenceHash": "d2b445b871924fbf5245827f90892324d02de5ed7c40938aba69fcaf4d22bd9a"
+    },
+    "post/context-switch-async-await-os/index.ar.md": {
+      "source": "post/context-switch-async-await-os/index.md",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "938aa43cded7efbed09708e24fafc161ae89358da882ccfd923d095afe4d24c7",
+      "translationHash": "0cf99a1faff2d8d68180e136e0be6b047e614fbf69153b6ad85860d5ccf3c493",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/context-switch-async-await-os/review.json",
+      "evidenceHash": "d2b445b871924fbf5245827f90892324d02de5ed7c40938aba69fcaf4d22bd9a"
+    },
+    "post/context-switch-async-await-os/index.id.md": {
+      "source": "post/context-switch-async-await-os/index.md",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "938aa43cded7efbed09708e24fafc161ae89358da882ccfd923d095afe4d24c7",
+      "translationHash": "34043847c763885009cb1c78e28f0b22c7d1cb1cb13f7b75c5d759c396070e9e",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/context-switch-async-await-os/review.json",
+      "evidenceHash": "d2b445b871924fbf5245827f90892324d02de5ed7c40938aba69fcaf4d22bd9a"
+    },
+    "post/context-switch-async-await-os/index.ru.md": {
+      "source": "post/context-switch-async-await-os/index.md",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "938aa43cded7efbed09708e24fafc161ae89358da882ccfd923d095afe4d24c7",
+      "translationHash": "8b7c50905dde50e9ff19ac7ac7e93531ed369b768c9206a0b3fdae49c60bae65",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/context-switch-async-await-os/review.json",
+      "evidenceHash": "d2b445b871924fbf5245827f90892324d02de5ed7c40938aba69fcaf4d22bd9a"
     }
   }
 }
