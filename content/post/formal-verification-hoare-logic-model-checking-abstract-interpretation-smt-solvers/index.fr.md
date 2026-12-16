@@ -93,7 +93,7 @@ $$\{P\}\; C \;\{Q\}$$
 - <strong>Correction partielle</strong> : Si la précondition $P$ est vraie avant l'exécution de la commande $C$, et <strong>si $C$ termine</strong>, alors la postcondition $Q$ est vraie après.
 - <strong>Correction totale</strong> : Sous la précondition $P$, <strong>$C$ termine obligatoirement</strong> en un nombre fini d'étapes et satisfait $Q$.
 
-Les règles d'inférence fondamentales incluent l'axiome d'affectation $\{\,Q[E/x]\,\}\; x := E \;\{\,Q\,\}$ (avec une substitution qui évite la capture des variables) et la règle de la boucle `while` munie d'un <strong>invariant de boucle</strong> $I$ et d'un <strong>variant (fonction de rang)</strong> $V \in \mathbb{N}$ strictement décroissant :
+Les règles d'inférence fondamentales incluent l'axiome d'affectation $\{\,Q[E/x]\,\}\; x := E \;\{\,Q\,\}$ (avec une substitution qui évite que les variables libres de $E$ soient capturées par des variables liées) et la règle de la boucle `while` munie d'un <strong>invariant de boucle</strong> $I$ et d'un <strong>variant (fonction de rang)</strong> $V \in \mathbb{N}$ strictement décroissant :
 
 $$\frac{\{I \land B \land V = v_0\}\; S \;\{I \land V < v_0\} \qquad (I \land B) \implies V \ge 0}{[I]\; \text{while } B \text{ do } S \;[I \land \neg B]}$$
 

@@ -93,7 +93,7 @@ $$\{P\}\; C \;\{Q\}$$
 - <strong>Corrección parcial</strong>: Si la precondición $P$ se cumple antes de ejecutar $C$ y <strong>si $C$ termina</strong>, entonces la postcondición $Q$ se cumple al finalizar.
 - <strong>Corrección total</strong>: Bajo $P$, <strong>$C$ termina garantizadamente</strong> y cumple $Q$.
 
-Las reglas fundamentales incluyen el axioma de asignación $\{\,Q[E/x]\,\}\; x := E \;\{\,Q\,\}$ (con una sustitución que evita la captura de variables ligadas) y la regla del bucle `while` con un <strong>invariante de bucle</strong> $I$ y una <strong>función de rango (variante)</strong> $V \in \mathbb{N}$ estrictamente decreciente:
+Las reglas fundamentales incluyen el axioma de asignación $\{\,Q[E/x]\,\}\; x := E \;\{\,Q\,\}$ (con una sustitución que evita que las variables libres de $E$ queden capturadas por variables ligadas) y la regla del bucle `while` con un <strong>invariante de bucle</strong> $I$ y una <strong>función de rango (variante)</strong> $V \in \mathbb{N}$ estrictamente decreciente:
 
 $$\frac{\{I \land B \land V = v_0\}\; S \;\{I \land V < v_0\} \qquad (I \land B) \implies V \ge 0}{[I]\; \text{while } B \text{ do } S \;[I \land \neg B]}$$
 

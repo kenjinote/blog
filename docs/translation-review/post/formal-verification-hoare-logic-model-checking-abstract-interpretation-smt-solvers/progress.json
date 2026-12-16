@@ -27,13 +27,13 @@
     "index.ar.md": "7f369ef7ce732582fddc4fd74a8e3f3296d62a5186a3889de3bcaaa1a50d28c9",
     "index.de.md": "14e46392946fad15391c9efc7ed5abf4b9630947598f61923846ce8f7dca56e4",
     "index.en.md": "ea5717190d407454b7300ad05e8fea1a58e3d3e0ea43e260b44c8052e2ce433b",
-    "index.es.md": "f768d1ac545b59710f61f424d66a91f0e37fafb39c78534b73670c69367d7b8a",
-    "index.fr.md": "8223248c21dcd21a369737e5cd4a24ba3e674c75b14c82bbd0b941c336f7e219",
+    "index.es.md": "d283cc42926a005b6ab98282ebb3d44d95057c5a0b0c97d62d9c0fd71558d35f",
+    "index.fr.md": "b636211eb1b332a429720df7ab407904f625bfaf4162c87b71f5172e24864077",
     "index.hi.md": "92b952ddde1d1146513a6999e0686e97209b5eb392fa58c8e045b44745798ba6",
     "index.id.md": "3fde8cd9171217cc0a3ccf389974c3b4f0eb9a831aff7c451c3a35fb44d08ca6",
     "index.ja.md": "cd093b63474f7ac02b677997ff164adfa346cc961d7ef2f16c9a047d2872e9b8",
     "index.ko.md": "1f41c750b06b61ae8718e9b2ecb1855c8938136792ab79f775746e43241da4b0",
-    "index.pt.md": "5d9557f7216996cfbd471c3fded8cc44f571d31678272fb6dbb862ae51551fa8",
+    "index.pt.md": "1ef83ae55429ae5bfd324556ec0dc8199221131f756c8fa53bfae4b5206df14c",
     "index.ru.md": "93c79fe97f13dcd8064cc06470cd26e75659d258517c53bfde76d07cbce3a549",
     "index.zh-cn.md": "1fb5ae2f9afda9f3cb5b9038179e2daf9172ffd7d7557b848a5f9d72120c393b",
     "index.zh-tw.md": "04c65f3b903f7e2bedd7a007d0b871e6d4997e70208d6d0986fa7736b22c8034"
@@ -159,7 +159,8 @@
     "第1.2節の短縮版11言語に残っていた、Riceの定理を「任意のバグ」へ適用する広すぎる説明を修正。停止問題は任意プログラム/入力の終了判定、Riceは部分計算可能関数の非自明な外延性質に限定した。ゼロ除算など個別の実行時イベントには別の形式化・還元が必要と明記し、短縮版にない「上記の還元」の誤参照を除去。",
     "第1.3節を13版で再比較。指定性質・モデル・仮定の範囲、健全な過大近似でモデル化した危険状態が除外される条件、人手の不変条件、alarm/unknown/timeout、停止問題から一部一般問題への還元という要点を確認。短縮11版のMermaid図にも第4の対話的定理証明を含むノードがあることを確認。第3.1節のLTL/CTL safety/liveness例とスケジューラ公平性の限定を翻訳版で再照合し、現時点で追加修正は不要と判断。いずれも部分範囲で、全文校閲完了ではない。",
     "第3.2節を13版で横断確認。詳細版と短縮版で見出し構造は異なるが、SPINにおけるLTL否定式のBüchi構成・同期積・受理サイクルとTLCへの非一般化、BDDサイズのモデル/変数順依存、BMCの有界SAT/UNSAT範囲とk帰納の基底・帰納条件、IC3/PDRの安全性用途、DynamoDB複製アルゴリズムの35高水準ステップ最短反例とモデル範囲の限定が保たれていることを確認。関連出典は進捗記録の既存一次資料確認を参照。本文修正は不要と判断したが、残りの節、図表レンダリング、全リンク確認は未完了。",
-    "2026-12-16: 未確認だった5件をHTTP GET Rangeリクエストで再確認（Lean公式リファレンス2件は206、seL4公式ページ/論文PDFとTrustworthy Systemsの数値ページは200）。リンク台帳39件すべてに応答コードを記録した。これはURL到達性の確認であり、ブラウザ描画・各ページ本文との引用整合性・公開サイトの全内部リンク監査完了を意味しない。"
+    "2026-12-16: 未確認だった5件をHTTP GET Rangeリクエストで再確認（Lean公式リファレンス2件は206、seL4公式ページ/論文PDFとTrustworthy Systemsの数値ページは200）。リンク台帳39件すべてに応答コードを記録した。これはURL到達性の確認であり、ブラウザ描画・各ページ本文との引用整合性・公開サイトの全内部リンク監査完了を意味しない。",
+    "2026-12-16: 第2.1節を13版で照合。ホーア三つ組の部分/全正当性、代入置換、wp(skip/assignment/sequence/conditional)、ループ不変条件とランキング関数の役割を確認。Dijkstra EWD 472の定義ではwpは指定後条件を満たす正常終了を保証する最弱事前条件であり、代入置換では対象変数の出現を式で置き換える。ES/FR/PT版の「束縛変数の捕獲を避ける」という曖昧な表現を「Eの自由変数が束縛変数に捕獲されない」と明確化。確認はこの節の意味・技術説明に限り、記事全体や翻訳全体の完了を示さない。出典: https://www.cs.utexas.edu/~EWD/transcriptions/EWD04xx/EWD472.html"
   ],
   "checks": {
     "meaning": {
@@ -1329,15 +1330,15 @@
     },
     "interpretation": "Structural signal only; missing headings do not prove omitted meaning because content may be consolidated under other headings. Full paragraph-level comparison remains required."
   },
-  "nextAction": "全13版で残りの節・段落・数式・コード・リンク先本文を順に照合し、差分を修正してハッシュを更新する。完了後にHugo生成HTML、言語間リンク・hreflang、公開後の実ページを確認する。この記事全体の校閲と確認が終わるまでは完了台帳へ登録しない。",
+  "nextAction": "全13版で残りの節・段落・数式・コードを順に照合し、差分を修正してハッシュを更新する。リンク台帳で確認したURLの本文と引用の整合性、Hugo生成HTML、言語間リンク・hreflang、公開後の実ページを確認する。この記事全体の校閲と確認が終わるまでは完了台帳へ登録しない。",
   "renderedBuildCheck": {
     "date": "2026-12-16",
-    "command": "hugo --contentDir .tmp-formal-review-content-20261216/content --destination .tmp-formal-review-public-20261216g --cacheDir <absolute task cache> --noBuildLock --minify --buildFuture --baseURL https://kenji.blog/",
+    "command": "hugo --contentDir .tmp-formal-review-content-20261216/content --destination .tmp-formal-review-public-20261216h --cacheDir <absolute task cache> --noBuildLock --minify --buildFuture --baseURL https://kenji.blog/",
     "hugoVersion": "v0.139.0 extended",
     "exitCode": 0,
-    "durationMs": 1036,
+    "durationMs": 1866,
     "generatedLocalizedArticlePages": 13,
-    "result": "Article-only build passed. Static checks confirm the translated concrete-domain diagram renders with P(Σ) and no blanket parenthetical claim in all 11 affected pages.",
+    "result": "Article-only Hugo build passed after the §2.1 ES/FR/PT wording correction. Generated HTML contains the intended localized wording on all three pages.",
     "warnings": [
       "Article-only content root lacks search/archive/JSON home layouts.",
       "Theme has untranslated Portuguese UI strings."

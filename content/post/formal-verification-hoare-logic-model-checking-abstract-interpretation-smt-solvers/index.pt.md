@@ -93,7 +93,7 @@ $$\{P\}\; C \;\{Q\}$$
 - <strong>Correção Parcial</strong>: Se a pré-condição $P$ vale antes de $C$ e <strong>se $C$ termina</strong>, então a pós-condição $Q$ vale ao final.
 - <strong>Correção Total</strong>: Sob $P$, <strong>$C$ obrigatoriamente termina</strong> em passos finitos e satisfaz $Q$.
 
-As regras fundamentais incluem o axioma da atribuição $\{\,Q[E/x]\,\}\; x := E \;\{\,Q\,\}$ (com substituição que evita a captura de variáveis ligadas) e a regra do laço `while` com um <strong>invariante de laço</strong> $I$ e uma <strong>função de ranking (variante)</strong> $V \in \mathbb{N}$ estritamente decrescente:
+As regras fundamentais incluem o axioma da atribuição $\{\,Q[E/x]\,\}\; x := E \;\{\,Q\,\}$ (com substituição que evita que variáveis livres de $E$ sejam capturadas por variáveis ligadas) e a regra do laço `while` com um <strong>invariante de laço</strong> $I$ e uma <strong>função de ranking (variante)</strong> $V \in \mathbb{N}$ estritamente decrescente:
 
 $$\frac{\{I \land B \land V = v_0\}\; S \;\{I \land V < v_0\} \qquad (I \land B) \implies V \ge 0}{[I]\; \text{while } B \text{ do } S \;[I \land \neg B]}$$
 
