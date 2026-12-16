@@ -2,7 +2,7 @@
   "date": "2026-12-16",
   "article": "post/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers",
   "editionFiles": 13,
-  "uniqueCurrentUrls": 38,
+  "uniqueCurrentUrls": 39,
   "method": "Concurrent HTTP GET with Range bytes=0-1023; HTTP 200/206 counted reachable. TLS verification failures were checked in browser. A 206 confirms partial-content response only. Fragments were not separately validated.",
   "browserConfirmed": [
     "https://lean-lang.org/doc/reference/latest/",
@@ -256,7 +256,13 @@
       "status": 206,
       "finalUrl": "https://spinroot.com/spin/Man/Manual.html",
       "result": "reachable; SPIN manual confirms user-supplied Promela model/properties and automated finite-state exploration"
+    },
+    {
+      "url": "https://trustworthy.systems/publications/nicta_full_text/3783.pdf",
+      "status": 206,
+      "finalUrl": "https://trustworthy.systems/publications/nicta_full_text/3783.pdf",
+      "result": "reachable; GET Range returned HTTP 206 and application/pdf. Official 2009 SOSP paper inspected; section 5.1 reports ~20 person-years total proof effort, including ~9 for research/frameworks/tools/libraries and 11 for the seL4-specific proof."
     }
   ],
-  "scopeNote": "Inventory covers 38 unique raw URLs across all 13 current edition sources. Project Everest URL was already part of the inventory in JA/EN and is now also present once in each translated comparison-table row; article-only generated-page check confirms it appears once in each of 13 pages. The current ranged GET status for this URL is recorded in urls. Same-page fragments were checked separately; full internal-route/sitewide and browser navigation checks remain pending."
+  "scopeNote": "Inventory covers 39 unique raw URLs across all 13 current edition sources. The official 2009 seL4 proof-effort paper is linked in all 13 editions and was reachable by GET Range (HTTP 206). Project Everest remains present in all comparison tables and renders once per page. Same-page fragments were previously checked; full internal-route/sitewide and browser navigation checks remain pending."
 }

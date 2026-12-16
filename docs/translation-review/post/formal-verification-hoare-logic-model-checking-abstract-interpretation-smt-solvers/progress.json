@@ -24,19 +24,19 @@
     "en"
   ],
   "currentHashesAtPartialReview": {
-    "index.ar.md": "da7bfff14fb006e52c7d3fe8e24843918761383fb91faecb0b98594bd8b542cf",
-    "index.de.md": "16b53cfb055d8defa125ca2d38dccd03f0a2fde8d3209f22073cc632688f7781",
-    "index.en.md": "b9ad6cf1867bfb40346dff42c04b71243c8133f0b43051e69db71b912271685f",
-    "index.es.md": "97376d8290b6b748a036bbc8ef8c1a2fa5aade6b0d634c3e06ca1943a33a6875",
-    "index.fr.md": "f5b93155be029fa90cffa47e5cfc44c1ad103ad98047f23a984e60f92cfa1c3c",
-    "index.hi.md": "cdf4aa560271b3c3ff2a0909ab76b866d8ad4056f2298accd565e79ce4150b5c",
-    "index.id.md": "fd1ef2206b31a13a553e767634cb5e825bd951ca147b47daa3b1af0da3259cfc",
-    "index.ja.md": "55b237544f5a24b7205e95de84449f9d493967f086eba61023681739eb107365",
-    "index.ko.md": "a792ea257b2833448fee6211c6290e5789501212702e527ad96a9fbaf9609d21",
-    "index.pt.md": "502fec7ee48a35fbb43ed4116f16f4cf690b07223558c8550798d7ee559592cc",
-    "index.ru.md": "45fad42aea4ae98dd4aedd0fd5838da6c01b90a195eaa71d8c4c654485873188",
-    "index.zh-cn.md": "dc54568e5a2a72f72a0265fd10ec724508a470d5235e573bd3a55a3823bf3153",
-    "index.zh-tw.md": "5d7cd9b5f743408cfe83c602221f72ef532a63439455bba6fd8e658b4e77bd76"
+    "index.ar.md": "bebff5d557be267bdad0fa4984b600bab3a646c73b34a7fb8fbdb4f3d6bbd78c",
+    "index.de.md": "69afe4987657e95348e91587419db0cf8bad80a988bfe419828e5b25ef31a28d",
+    "index.en.md": "19ec5d07f1461bf6bb5a6bb63cc902b2425461d5f13692c7619619a3ca2f1f03",
+    "index.es.md": "f19ff9071b946a9915e73472d8ea62d6f2d0f277126932871241b8a64a2b80cf",
+    "index.fr.md": "4c9919ce5111e4ac193151f6ba582f0f414a0bdd21e02b41622b34adf3d37edb",
+    "index.hi.md": "2ab7dbfe4436c68e63446f51c499f2c42601c88b9c7f52cd11cdea14e35f1c89",
+    "index.id.md": "614ceadb5d27c51b412a5c333d955bdee222cb843645a846777921b03952662c",
+    "index.ja.md": "a688cb27fc89018bbba30b11f90709f198bb039d1af8e41fd551f07981b78428",
+    "index.ko.md": "e1678e52d4624e354b5bcabc4cc1ca78f942a2d3016916d34556b999e77d98c7",
+    "index.pt.md": "0d49af4b41aab19b3c2efea2b86c294fb18d9797a316f12889d6c54d8fe3147c",
+    "index.ru.md": "1723f5d2324450bbb51ac0ba3763ab8b10f6ab78c5f9de0805b16fcb3150f90b",
+    "index.zh-cn.md": "56c7d3365b5412532077eb0868d87b3cfbcae638ccaf0c52b37ca1f8d284c1cd",
+    "index.zh-tw.md": "2e5ec8d3b8f88b11686bd64465e79d1b4cea5633c633fb2abfc97606a4247150"
   },
   "reviewedAreas": [
     "日本語原文・英語版の技術説明を照合し、有限テストの一般化、Dafny int と機械整数の混同、二分探索の反例状態、不変条件の保存説明を修正。Dafnyコードは静的に確認したが実行していない。",
@@ -142,7 +142,8 @@
     "比較表のモデル検査行にある「完全自動」を一次資料に照合。Spin公式マニュアルはPromelaモデルとユーザー指定の不変条件/性質を入力とし、その後に状態空間を探索すると説明している。モデルや性質の指定まで自動と読めないよう「有限状態モデルと検査対象を指定した後の探索は自動」と13版で明確化し、公式マニュアルをリンク。GET Range 206。",
     "2026-12-16: Arabic edition, theorem-prover comparison row: clarified that the small kernel checks proof terms (مصطلحات البراهين / proof terms), avoiding ambiguity that it checks tool limits. This is a localized terminology correction only; Arabic edition and all-edition translation review remain incomplete.",
     "2026-12-16: Article-only Hugo build completed successfully after the Arabic terminology correction (exit 0, 1.2 s); generated Arabic article HTML contains the corrected proof-term wording. Hugo also emitted existing missing search/archive layout and Portuguese translation-string warnings.",
-    "2026-12-16: Compared comparison-table row 4 across JA and all 12 translations. The 11 translated rows had omitted Agda, F*, and the Project Everest TLS 1.3 record-layer example that are present in JA/EN. Added those examples in concise localized wording to all 11; kept the source’s scope limited to the record layer, based on the Project Everest source page. Article-wide translation review remains incomplete."
+    "2026-12-16: Compared comparison-table row 4 across JA and all 12 translations. The 11 translated rows had omitted Agda, F*, and the Project Everest TLS 1.3 record-layer example that are present in JA/EN. Added those examples in concise localized wording to all 11; kept the source’s scope limited to the record layer, based on the Project Everest source page. Article-wide translation review remains incomplete.",
+    "2026-12-16: Checked the closing seL4 effort figures against the authors’ 2009 SOSP paper and the official Trustworthy Systems statistics. The paper reports about 20 person-years for proof effort (about 9 for research/frameworks/tools/libraries and 11 seL4-specific); the project statistics report about 25 person-years for design, documentation, implementation and verification overall. Added these scoped figures to the six condensed editions that omitted them and linked the primary paper in all 13 editions. This is a passage correction, not a full-edition review."
   ],
   "checks": {
     "meaning": {
@@ -464,7 +465,8 @@
     "比較表の演繹的検証行：IDのpemandu lalu lintas udaraをair traffic controlに対応するkontrol lalu lintas udaraに修正。",
     "比較表の対話的定理証明行：ARの「seL4の文書化された仕様」を「検証済みのseL4の性質」に修正し、他版および本文の意味に整合。",
     "SPARK Adaの形式検証と航空交通管理用途を裏付けるAdaCore公式ガイドを比較表ツール名に13版すべて追加。GET 206、生成HTML13版でリンク出力を確認。",
-    "モデル検査の自動化範囲を限定し、モデル/検査性質を与えた後の有限状態探索が自動であると全13版の比較表に明記。Spin公式マニュアルに基づく。"
+    "モデル検査の自動化範囲を限定し、モデル/検査性質を与えた後の有限状態探索が自動であると全13版の比較表に明記。Spin公式マニュアルに基づく。",
+    "Added the scoped seL4 proof-effort estimates to AR/ES/HI/ID/KO/PT and the official 2009 primary paper citation to all 13 editions; the paper distinguishes ~20 person-years of proof effort (including research/tooling) and ~11 seL4-specific, while the official project statistics give ~25 person-years overall."
   ],
   "sourceChecks": [
     {
@@ -805,6 +807,14 @@
     {
       "title": "Spin Basic Manual: users supply a Promela model and system properties; Spin then explores the finite state space",
       "url": "https://spinroot.com/spin/Man/Manual.html"
+    },
+    {
+      "title": "Klein et al., “seL4: Formal Verification of an Operating-System Kernel” (SOSP 2009), section 5.1: proof effort about 20 person-years, including research/tooling; 11 person-years for the seL4-specific proof",
+      "url": "https://trustworthy.systems/publications/nicta_full_text/3783.pdf"
+    },
+    {
+      "title": "Trustworthy Systems, seL4 Proof Statistics (2009 milestone): about 25 person-years total for design, documentation, implementation and verification",
+      "url": "https://trustworthy.systems/projects/OLD/l4.verified/numbers"
     }
   ],
   "limitations": [
@@ -1270,17 +1280,17 @@
   "nextAction": "Continue row-by-row comparison-table source audit and the remaining article-wide semantic, math, code, figure and link review. This progress remains partial and not ledger eligible.",
   "renderedBuildCheck": {
     "date": "2026-12-16",
-    "command": "hugo --contentDir .tmp-formal-review-content-20261216/content --destination .tmp-formal-review-public-20261216d --cacheDir <absolute task cache> --noBuildLock --minify --buildFuture --baseURL https://kenji.blog/",
+    "command": "hugo --contentDir .tmp-formal-review-content-20261216/content --destination .tmp-formal-review-public-20261216e --cacheDir <absolute task cache> --noBuildLock --minify --buildFuture --baseURL https://kenji.blog/",
     "hugoVersion": "v0.139.0 extended",
     "exitCode": 0,
-    "durationMs": 1096,
+    "durationMs": 1167,
     "generatedLocalizedArticlePages": 13,
-    "result": "Rendered all 13 edition pages after the row 4 parity correction. Static checks confirm Agda, F*, and the Project Everest record-layer link are present in each generated article page, with the link appearing once per page.",
+    "result": "After the closing effort-figure correction and new primary citation, all 13 article pages were generated. Static checks confirmed the official paper link appears once and the official statistics link appears in each generated page.",
     "warnings": [
       "Article-only content root has no search/archive/JSON home layouts.",
       "Theme has untranslated Portuguese UI strings."
     ],
-    "limitations": "Article-only build and table-cell static checks only; full article semantics, full external/internal link crawl, diagrams, browser rendering, full-site build, publication, and post-publication checks remain pending."
+    "limitations": "Article-only build and targeted static link checks only; paragraph-by-paragraph all-edition review, exhaustive internal/external links, diagrams, browser rendering, full-site build, publication, and post-publication checks remain pending."
   },
   "browserVisualCheck": {
     "date": "2026-12-16",

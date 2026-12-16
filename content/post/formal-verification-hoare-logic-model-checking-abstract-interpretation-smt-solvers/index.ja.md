@@ -608,7 +608,7 @@ $$\text{定理（CompCert）}: \quad \forall S, C.\; \text{Compile}(S) = \text{O
 
 ### 結び：AI（LLM）による形式検証支援の可能性と限界
 
-形式検証を導入する際の課題の一つは、仕様と証明を作成・保守するコストである。seL4の初期の機能正当性証明では、証明作業全体に約20人年を要したと報告されている。設計・文書化・実装・検証を含むプロジェクト全体では約25人年とされる。これらは当該プロジェクトの実績であり、他のソフトウェアに必要な人員や期間を直接予測する数値ではない。[seL4の証明統計](https://trustworthy.systems/projects/OLD/l4.verified/numbers)、[初期検証論文](https://sel4.systems/Research/pdfs/sel4-formal-verification-os-kernel.pdf)
+形式検証を導入する際の課題の一つは、仕様と証明を作成・保守するコストである。seL4の初期の機能正当性証明では、証明作業全体に約20人年を要したと報告されている。設計・文書化・実装・検証を含むプロジェクト全体では約25人年とされる。これらは当該プロジェクトの実績であり、他のソフトウェアに必要な人員や期間を直接予測する数値ではない。[seL4の証明統計](https://trustworthy.systems/projects/OLD/l4.verified/numbers)、[初期検証論文](https://sel4.systems/Research/pdfs/sel4-formal-verification-os-kernel.pdf) [2009 seL4 proof paper](https://trustworthy.systems/publications/nicta_full_text/3783.pdf)
 
 AIはコードや証明候補の作成を支援できるが、その有用性は課題やツール、検証手順によって異なる。
 

@@ -275,4 +275,4 @@ Coq/Rocq 的核心語言是 <strong>Calculus of Inductive Constructions（CIC）
 
 大型語言模型（LLM）可以提出程式碼、不變式與證明策略的候選方案，但輸出可能有誤。形式化驗證器只會針對形式化命題及其假設檢查結果，不能保證不存在所有缺陷。
 
-seL4 最初的功能正確性驗證約耗費 20 人年證明工作；專案報告指出，設計、文件、實作與驗證總計約 25 人年。這是該專案的實際數據，不是通用工時估算。[seL4 驗證統計](https://trustworthy.systems/projects/OLD/l4.verified/numbers)
+seL4 最初的功能正確性驗證約耗費 20 人年證明工作；專案報告指出，設計、文件、實作與驗證總計約 25 人年。這是該專案的實際數據，不是通用工時估算。[seL4 驗證統計](https://trustworthy.systems/projects/OLD/l4.verified/numbers) [2009 seL4 proof paper](https://trustworthy.systems/publications/nicta_full_text/3783.pdf)
