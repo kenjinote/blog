@@ -42,7 +42,8 @@
     "Recompared chapter 2.1–2.3 across the Japanese source and all 12 translations. Confirmed the disputed Waterman anecdote remains qualified, the 1884 patent is distinguished from a single-origin claim, Parker’s 1888 founding / 1894 Lucky Curve dates and bounded leak-reduction description are preserved, and Pelikan’s 1929 milestone is limited to its own first model using Kovacs’s patented differential-piston mechanism. Each edition contains the corresponding EBSCO, patent, Parker, and Pelikan sources; no edition is recorded as fully ledger-reviewed.",
     "Revised the chapter 7 overview and chapter 8 conclusion in the Japanese source and all 12 translations. Removed the unsupported “top three”/ranking framing and the redundant table that mixed model-specific materials and specifications; replaced it with a clearly non-ranked selection note. Renamed subsection 7.3 to match its professional-repair content. Replaced universal claims that pens slow thought, nibs memorize a writer, and pens are necessarily inherited with a balanced account of use, care, and model-dependent durability. Static checks confirm matching numbered headings, balanced fences, and four aligned conclusion paragraphs in all editions. The profile subsections 7.1–7.2 were later compared across editions; remaining article sections still need review.",
     "Compared the chapter 7.1–7.2 maker profiles in the Japanese source and all 12 translations. Confirmed the Montblanc, Pelikan, Parker, Sailor, Pilot, and Platinum claims remain aligned with bounded source descriptions and cited maker histories/catalogs. Pelikan primary materials identify striped Souverän material as cotton-based cellulose acetate. Corrected a stray Japanese character in Arabic and Portuguese article gender agreement. This is limited to the profile sections; it is not a full review of any edition.",
-    "Audited remaining fenced schematic and filling-system comparison blocks in chapters 3 and 5 across the Japanese source and all 12 translations. Removed the nib schematic, whose legacy tipping-material labels and geometry could mislead readers, and removed unsupported capacity/maintenance comparison tables and travel or instant-fill generalizations; editions without those blocks were already aligned with the source. Static checks confirm matching 28 numbered headings, balanced fences (zero remaining), and no fenced blocks in chapters 3 or 5. Prose claims and the rest of the article still require review."
+    "Audited remaining fenced schematic and filling-system comparison blocks in chapters 3 and 5 across the Japanese source and all 12 translations. Removed the nib schematic, whose legacy tipping-material labels and geometry could mislead readers, and removed unsupported capacity/maintenance comparison tables and travel or instant-fill generalizations; editions without those blocks were already aligned with the source. Static checks confirm matching 28 numbered headings, balanced fences (zero remaining), and no fenced blocks in chapters 3 or 5. Prose claims and the rest of the article still require review.",
+    "After removing the unsupported chapter 3 schematic and chapter 5 comparison blocks, reran an isolated Hugo 0.139.0 --minify build using the current article bundle. Build exited 0 and generated all 13 available editions (Japanese plus 12 translations). Checked all 13 HTML files for expected html lang, canonical URL, 14 unique hreflang values including x-default, and existing alternate targets. This structural build check does not establish browser-side rendering or public deployment."
   ],
   "checks": {
     "meaning": {
@@ -55,15 +56,15 @@
     },
     "mathematics": {
       "status": "partial",
-      "note": "Removed earlier unsupported nib-property values and generic capacity claims. Equations and chemical claims in the remaining article have not been fully verified."
+      "note": "No mathematical expressions, display equations, or calculation blocks remain in the current Japanese source or any of the 12 translations. Numerical and chemical claims were examined in the cited sections, but full sentence-level comparison of the entire article remains pending."
     },
     "code": {
       "status": "partial",
-      "note": "Static checks confirm matching 28 numbered headings across all 13 editions and balanced fenced-code delimiters (currently zero); the chapter 3 schematic and chapter 5 comparison tables have been removed across editions after their unsupported labels and claims were identified. Remaining prose, equations, and technical claims still need review."
+      "note": "The current Japanese source and all 12 translations have matching 28 numbered headings, zero fenced-code delimiters, zero Markdown table rows, and no images after removal of unsupported chapter 3 and chapter 5 schematic/comparison blocks. Current isolated Hugo output contains 13 pages with valid canonical and unique reciprocal-language target structures. This does not establish visual rendering or full sentence-level equivalence."
     },
     "links": {
       "status": "partial",
-      "note": "Reviewed sections include localized sources for Waterman, Parker, Pelikan, Pilot, Sailor, Sheaffer history, Vacumatic, safety-pen patents, conservation materials, and Namiki. Chapter 7 manufacturer links were checked against the profile claims; remaining sections and runtime link checks are pending."
+      "note": "All editions contain 32 Markdown URLs. Third-party reference URL sets match; the Sailor history and Pilot Custom 823 manual use Japanese URLs in the source and English-language official pages in translations. Structural Hugo checks confirm all alternate-language targets exist. Runtime endpoint checks and sentence-level verification of every link context remain pending."
     }
   },
   "findings": [
@@ -82,17 +83,18 @@
   ],
   "limitations": [
     "This is a partial claim correction, not a completed translation review. No translation has been marked reviewed in the ledger.",
-    "The full article has not been compared sentence by sentence across the 13 editions. Remaining prose in chapters 3 and 5, formulas, historical and technical claims, source links, other article sections, and the rendered article still need a full audit.",
+    "The full article has not yet received a final sentence-by-sentence parity pass across the 13 editions. Claims already compared and corrected are documented above; the remaining work is to check every sentence and context, then complete runtime/source-link and browser checks before recording editions as fully reviewed.",
     "The material is AI-generated or AI-edited and still requires native-language editorial review.",
     "Thai edition is absent and was not reviewed."
   ],
-  "nextAction": "Continue the sentence-level comparison of the remaining chapter 3 and 5 prose, equations, technical claims, and source links across all editions, then audit the other chapters and inspect the rendered article before recording any edition as reviewed.",
+  "nextAction": "Complete a final sentence-by-sentence comparison of every section in the Japanese source and all 12 translations, then run the full-site build, browser-rendered and current-public-page checks before recording each translation with its exact hashes.",
   "renderedBuildCheck": {
     "date": "2026-12-17",
-    "build": "Earlier structural milestone: Hugo article-slice build exit 0 with 13 pages. Current static checks pass for matching numbered headings, balanced fences, and aligned conclusion paragraphs; current edits have not had a rendered build.",
+    "build": "Hugo 0.139.0 extended --minify isolated article-slice build exited 0 from the current source and 12 translations. All 13 article pages are present; each has the expected language attribute and canonical URL, 14 unique hreflang entries including x-default, and all alternate targets exist.",
     "limitations": [
-      "No browser visual inspection or runtime link check yet.",
-      "Static parity checks and the earlier build do not establish full translation equivalence or source accuracy."
+      "The isolated build omits site-level search/archive/JSON-home layouts and warns about missing Portuguese interface strings; validate those in a full-site build.",
+      "Browser visual inspection was attempted, but Windows CUA and node_repl computer-use initialization failed with a missing kernel-assets path; no browser-side visual check was completed.",
+      "The public site currently displays language links without Thai while local Hugo renders 13 available article editions; deployment matching and post-deployment verification remain pending."
     ]
   }
 }
