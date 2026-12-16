@@ -184,9 +184,8 @@ La **vérification de modèles bornée (BMC)** déroule la relation de transitio
 
 Selon la commission d’enquête, les informations de guidage et d’attitude ont été perdues environ 37 secondes après l’allumage du moteur principal (environ 30 secondes après le décollage), puis le lanceur s’est désintégré sous l’effet des forces aérodynamiques à H0+39 secondes. Les quatre satellites Cluster ont également été perdus. Le SRI de secours est tombé en panne à H0+36,7 secondes, puis le SRI actif a connu la même défaillance environ 50 millisecondes plus tard. L’ordinateur de bord a pris les informations de diagnostic transmises par le SRI actif pour des données de vol et a commandé de grands mouvements des tuyères.
 
-La chronologie et les conclusions techniques figurent dans le Le rapport attribue la panne à un module Ada d’alignement hérité d’Ariane 4, resté actif environ 40 secondes après le décollage en raison d’une exigence antérieure. La conversion de BH, une valeur liée à la vitesse horizontale, d’un flottant 64 bits en entier signé 16 bits a dépassé la plage représentable et déclenché une erreur Operand Error non protégée, arrêtant le SRI.
+La chronologie et les conclusions techniques figurent dans le <a href="https://esamultimedia.esa.int/docs/esa-x-1819eng.pdf">rapport original de la commission d’enquête Ariane 501 (PDF en anglais)</a>. Selon le rapport, un module Ada d’alignement hérité d’Ariane 4 est resté actif environ 40 secondes après le décollage en raison d’une exigence antérieure. Lors de la conversion de BH, une valeur liée à la vitesse horizontale, d’un flottant 64 bits en entier signé 16 bits, la plage représentable a été dépassée. Cette conversion n’étant pas protégée contre un Operand Error, celui-ci a déclenché une exception logicielle qui a arrêté le SRI.
 
-<a href="https://esamultimedia.esa.int/docs/esa-x-1819eng.pdf">rapport original de la commission d’enquête Ariane 501 (PDF en anglais)</a>.
 
 ### 4.2 Interprétation abstraite (1977) et résultat documenté d’Astrée sur l’Airbus A340
 

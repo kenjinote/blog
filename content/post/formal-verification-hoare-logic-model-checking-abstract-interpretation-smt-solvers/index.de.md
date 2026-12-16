@@ -188,9 +188,8 @@ Die Zahl möglicher Zustände kann mit der Zahl der Prozesse und Variablen rasch
 
 Laut Untersuchungsbericht gingen die Lenk- und Lageinformationen etwa 37 Sekunden nach Zündung des Haupttriebwerks (rund 30 Sekunden nach dem Abheben) verloren; bei H0+39 Sekunden zerbrach die Trägerrakete unter aerodynamischer Belastung. Die vier Cluster-Satelliten gingen ebenfalls verloren. Zuerst fiel das Bereitschafts-SRI bei H0+36,7 Sekunden aus, etwa 50 Millisekunden später das aktive SRI aus demselben Grund. Dessen Diagnoseinformationen auf dem Datenbus deutete der Bordcomputer als Flugdaten und gab daraufhin große Düsenkorrekturen aus.
 
-Der genaue Ablauf und die Ursachen sind im Laut Bericht lief ein von Ariane 4 übernommenes Ada-Ausrichtungsmodul aufgrund einer Ariane-4-Anforderung noch etwa 40 Sekunden nach dem Abheben. Bei der Umwandlung des mit der Horizontalgeschwindigkeit verbundenen Werts BH von einer 64-Bit-Gleitkommazahl in eine vorzeichenbehaftete 16-Bit-Ganzzahl wurde der Wertebereich überschritten; ein nicht abgefangener Operand Error ließ das SRI ausfallen.
+Den genauen Ablauf und die technischen Schlussfolgerungen dokumentiert der <a href="https://esamultimedia.esa.int/docs/esa-x-1819eng.pdf">Originalbericht des Untersuchungsausschusses zur Ariane-501-Mission (PDF, Englisch)</a>. Dem Bericht zufolge lief ein von Ariane 4 übernommenes Ada-Ausrichtungsmodul aufgrund einer früheren Anforderung noch etwa 40 Sekunden nach dem Abheben. Bei der Umwandlung des mit der Horizontalgeschwindigkeit verbundenen Werts BH von einer 64-Bit-Gleitkommazahl in eine vorzeichenbehaftete 16-Bit-Ganzzahl wurde der darstellbare Wertebereich überschritten. Da diese Umwandlung nicht gegen einen Operand Error abgesichert war, löste der Fehler eine Software-Ausnahme aus, durch die das SRI abgeschaltet wurde.
 
-<a href="https://esamultimedia.esa.int/docs/esa-x-1819eng.pdf">Originalbericht des Untersuchungsausschusses zur Ariane-501-Mission (PDF, Englisch)</a> dokumentiert.
 
 ### 4.2 Abstrakte Interpretation (1977) und ein dokumentiertes Astrée-Ergebnis am Airbus A340
 

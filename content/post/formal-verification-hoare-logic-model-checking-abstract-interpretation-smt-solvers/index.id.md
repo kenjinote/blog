@@ -184,9 +184,8 @@ Jumlah keadaan yang mungkin dapat meningkat cepat seiring bertambahnya proses da
 
 Menurut laporan komisi penyelidikan, informasi panduan dan sikap hilang sekitar 37 detik setelah mesin utama dinyalakan (sekitar 30 detik setelah lepas landas), lalu wahana pecah akibat gaya aerodinamis pada H0+39 detik. Empat satelit Cluster juga hilang. SRI siaga gagal pada H0+36,7 detik; sekitar 50 milidetik kemudian SRI aktif gagal karena alasan yang sama. Komputer di wahana salah membaca informasi diagnostik dari SRI aktif sebagai data penerbangan, lalu memerintahkan defleksi nosel yang besar.
 
-Urutan kejadian dan temuan teknis tercatat dalam Menurut laporan, modul penyelarasan Ada warisan Ariane 4 tetap aktif sekitar 40 detik setelah lepas landas karena persyaratan lama. Saat nilai BH yang terkait dengan kecepatan horizontal diubah dari floating point 64-bit menjadi integer bertanda 16-bit, nilainya melampaui rentang representasi dan memicu Operand Error yang tidak terlindungi, sehingga SRI berhenti.
+Urutan kejadian dan temuan teknis dijelaskan dalam <a href="https://esamultimedia.esa.int/docs/esa-x-1819eng.pdf">laporan asli Dewan Penyelidikan Ariane 501 (PDF bahasa Inggris)</a>. Menurut laporan itu, modul penyelarasan Ada warisan Ariane 4 tetap aktif sekitar 40 detik setelah lepas landas karena persyaratan lama. Saat nilai BH yang terkait dengan kecepatan horizontal diubah dari floating point 64-bit menjadi integer bertanda 16-bit, nilainya melampaui rentang representasi. Konversi tersebut tidak dilindungi dari Operand Error; kesalahan itu memicu pengecualian perangkat lunak yang menghentikan SRI.
 
-<a href="https://esamultimedia.esa.int/docs/esa-x-1819eng.pdf">laporan asli Dewan Penyelidikan Ariane 501 (PDF bahasa Inggris)</a>.
 
 ### 4.2 Interpretasi Abstrak (1977) dan Hasil Astrée yang Terdokumentasi pada Airbus A340
 

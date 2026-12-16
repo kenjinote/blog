@@ -184,9 +184,8 @@ La **verificación acotada de modelos (BMC)** despliega la relación de transici
 
 Según la comisión investigadora, la nave perdió la información de guiado y actitud unos 37 segundos después del encendido del motor principal (unos 30 segundos tras el despegue) y se desintegró por fuerzas aerodinámicas en H0+39. También se perdieron los cuatro satélites Cluster. El SRI de reserva falló en H0+36,7 segundos; unos 50 milisegundos después, falló por la misma causa el SRI activo. El ordenador de a bordo interpretó como datos de vuelo la información de diagnóstico que este transmitió y ordenó grandes movimientos de las toberas.
 
-La secuencia de los hechos y las conclusiones técnicas se documentan en el El informe atribuyó el fallo a un módulo Ada de alineación heredado del Ariane 4 que seguía activo unos 40 segundos después del despegue por un requisito anterior. Al convertir BH, un valor relacionado con la velocidad horizontal, de coma flotante de 64 bits a entero con signo de 16 bits, se superó el rango representable y se produjo un Operand Error sin protección, que detuvo el SRI.
+La secuencia y las conclusiones técnicas constan en el <a href="https://esamultimedia.esa.int/docs/esa-x-1819eng.pdf">informe original de la comisión investigadora de Ariane 501 (PDF en inglés)</a>. Según el informe, un módulo Ada de alineación heredado del Ariane 4 siguió activo unos 40 segundos después del despegue por un requisito anterior. Al convertir BH, un valor relacionado con la velocidad horizontal, de coma flotante de 64 bits a entero con signo de 16 bits, se superó el rango representable. Como la conversión no estaba protegida frente a un Operand Error, este provocó una excepción de software que detuvo el SRI.
 
-<a href="https://esamultimedia.esa.int/docs/esa-x-1819eng.pdf">informe original de la comisión investigadora de Ariane 501 (PDF en inglés)</a>.
 
 ### 4.2 Interpretación abstracta (1977) y un resultado documentado de Astrée en el Airbus A340
 

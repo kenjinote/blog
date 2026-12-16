@@ -405,13 +405,13 @@ A well-known software-related launch failure occurred on <strong>June 4, 1996</s
 
 According to the inquiry board, guidance and attitude information was lost about 37 seconds after main-engine ignition (around 30 seconds after lift-off), and the launcher disintegrated at H0+39 seconds under aerodynamic forces. Its four Cluster satellites were also lost.
 
-The official inquiry report uncovered a chain of software failures that stunned the engineering world:
+The inquiry report describes the following chain of technical events:
 
 1. The Ariane 5's dual <strong>Inertial Reference Systems (SRI 1 and SRI 2)</strong> reused a legacy Ada software module directly from its predecessor, the <strong>Ariane 4</strong>.
 2. In the horizontal alignment routine, Ada code converted a 64-bit floating-point value named `BH` (*Horizontal Bias*), related to the horizontal velocity sensed by the platform, into a <strong>16-bit signed integer</strong> (range $-32,768$ to $+32,767$).
 3. The inquiry report says this conversion was not protected against an operand error, unlike several comparable conversions. The values this variable could take while the alignment routine remained active after lift-off had not been adequately analyzed.
 4. Ariane 5's early trajectory differed from Ariane 4's and produced higher horizontal velocity values. The internal `BH` value therefore exceeded the representable range of the 16-bit signed integer.
-5. The conversion raised an unhandled <strong>Operand Error</strong> in the SRI.
+5. The conversion raised an <strong>Operand Error</strong>; because this conversion was not protected against that error, the resulting software exception caused the SRI computer to declare a failure and shut down.
 6. The inquiry board reports that the standby SRI failed at H0+36.7 seconds and the active SRI, running identical software, failed for the same reason about 50 milliseconds later.
 7. The active SRI then transmitted diagnostic information on the bus. The On-Board Computer (OBC) misinterpreted it as flight data and used it to calculate a correction for an attitude deviation that had not occurred. It commanded large nozzle movements, and the resulting rapid attitude change led to the launcher's breakup.
 

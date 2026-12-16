@@ -184,9 +184,8 @@ O **Bounded Model Checking (BMC)** desenrola a relação de transição até o l
 
 Segundo a comissão de investigação, as informações de orientação e atitude foram perdidas cerca de 37 segundos após a ignição do motor principal (aproximadamente 30 segundos após a decolagem); o veículo se desintegrou sob forças aerodinâmicas em H0+39 segundos. Os quatro satélites Cluster também foram perdidos. O SRI de reserva falhou em H0+36,7 segundos e, cerca de 50 milissegundos depois, o SRI ativo falhou pelo mesmo motivo. O computador de bordo interpretou as informações de diagnóstico do SRI ativo como dados de voo e comandou grandes movimentos dos bocais.
 
-A sequência dos acontecimentos e as conclusões técnicas estão documentadas no Segundo o relatório, um módulo Ada de alinhamento herdado do Ariane 4 continuou ativo por cerca de 40 segundos após a decolagem devido a um requisito antigo. Ao converter o valor BH, relacionado à velocidade horizontal, de ponto flutuante de 64 bits para inteiro com sinal de 16 bits, o valor excedeu o intervalo representável e gerou um Operand Error sem proteção, interrompendo o SRI.
+A sequência dos acontecimentos e as conclusões técnicas estão documentadas no <a href="https://esamultimedia.esa.int/docs/esa-x-1819eng.pdf">relatório original da comissão de investigação do Ariane 501 (PDF em inglês)</a>. Segundo o relatório, um módulo Ada de alinhamento herdado do Ariane 4 continuou ativo por cerca de 40 segundos após a decolagem devido a um requisito antigo. Ao converter o valor BH, relacionado à velocidade horizontal, de ponto flutuante de 64 bits para inteiro com sinal de 16 bits, o valor excedeu o intervalo representável. Como essa conversão não estava protegida contra um Operand Error, o erro gerou uma exceção de software que interrompeu o SRI.
 
-<a href="https://esamultimedia.esa.int/docs/esa-x-1819eng.pdf">relatório original da comissão de investigação do Ariane 501 (PDF em inglês)</a>.
 
 ### 4.2 Interpretação abstrata (1977) e um resultado documentado do Astrée no Airbus A340
 
