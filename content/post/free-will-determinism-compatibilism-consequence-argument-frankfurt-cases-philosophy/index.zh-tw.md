@@ -183,12 +183,9 @@ flowchart TD
    為了回應「如果洗腦者同時植入一階慾望與二階志願怎麼辦」的操縱論證（Manipulation Argument），約翰·馬丁·費雪與馬克·拉維扎指出，引導性控制要求產生行為的<strong>現實機制 $M$</strong> 具備：（a）<strong>理由接受性（Receptivity）</strong>——能夠系統地識別反事實情境中的充分道德與實踐理由；（b）<strong>理由反應性（Reactivity）</strong>——在至少部分存在充分相反理由的反事實世界中，能夠將這種識別轉化為不同的行動。強迫症或精神妄想機制對理由是僵化盲目的，而正常人的實踐推理機制即使在決定論宇宙中也具備靈活的理由響應性。
 3. <strong>P.F.史特勞森的《自由與怨恨（*Freedom and Resentment*, 1962）》與人際反應性態度</strong>：
    P.F.史特勞森指出，道德責任並非建立在抽象形上學假設之上，而是內在於人類社會交往中的<strong>參與性反應性態度（Participant Reactive Attitudes）</strong>——如面對惡意傷害時的<strong>怨恨（Resentment）</strong>、面對善意幫助時的<strong>感恩（Gratitude）</strong>、<strong>義憤（Indignation）</strong>、<strong>內疚</strong>與<strong>寬恕</strong>。只有面對幼兒或重度思覺失調症患者時，我們才會懸置反應性態度，轉而採取將其視為管理與治療對象的<strong>客觀態度（Objective Attitude）</strong>。要求人類因為物理學決定論而永遠對所有親友與同胞放棄感恩、怨恨與愛，一律採取冷酷的臨床客觀態度，不僅在心理學上是不可能的，在實踐理性上也是自毀人性的荒謬之舉。
-4. <strong>班傑明·利貝特（Benjamin Libet, 1983）準備電位實驗與當代神經科學的徹底反駁</strong>：
-   1983年，利貝特透過腦電圖（EEG）發現，受試者隨意彎曲手腕時，大腦輔助運動區（SMA）的<strong>準備電位（Readiness Potential, RP）</strong>在肌肉運動前約 $-550\text{ ms}$ 就已升起，而受試者意識到「想要動手」的主觀時間（<strong>W-time</strong>）卻在 $-200\text{ ms}$ 左右，似乎「無意識大腦比你有意識的決定早了350毫秒」（利貝特本人則保留了最後 $150\text{ ms}$ 的有意識否決權 <strong>「Free Won't」</strong>）。
-   然而，這一轟動性結論遭到了哲學家與當代神經科學家的雙重證偽：
-   * <strong>阿爾弗雷德·米爾（2009）與丹尼爾·丹尼特（2003）的哲學批判</strong>：沒有任何理由地隨機動一下手腕，與人類在現實道德生活中權衡長遠理由的深思熟慮毫無共同之處（Uri Maoz 等人2019年的實驗證實，當受試者進行有意義的慈善捐款抉擇時，早期準備電位 RP 完全消失！）；此外，「大腦比你先做決定」暗中預設了荒謬的笛卡兒二元論，殊不知<strong>進行權衡的大腦神經系統正是你自己</strong>！
-   * <strong>阿倫·舒爾格（Aaron Schurger et al., 2012, *PNAS*）的「隨機累積器模型（Stochastic Accumulator Model）」</strong>：舒爾格團隊證明，$-550\text{ ms}$ 的準備電位根本不是什麼「無意識的預先決定」，而是大腦運動皮質原本就存在的<strong>自發背景粉紅雜訊（$1/f$ 神經隨機漲落）</strong>！當實驗者將幾十次跨過放電閾值的時刻對齊在 $t=0$ 並向過去做逆向平均（Time-locked averaging）時，任何隨機遊走漲落在數學上都會必然呈現出一條看似提前半秒平滑上升的偽影曲線！真正的運動承諾恰恰發生在大約 $-200\text{ ms}$ 跨越閾值的瞬間，與主觀意識完全同步！
-
+4. <strong>利貝特實驗與舒爾格模型（2012）</strong>：
+   在[利貝特（Libet, 1985）](https://www.cambridge.org/core/journals/behavioral-and-brain-sciences/article/abs/div-classtitleunconscious-cerebral-initiative-and-the-role-of-conscious-will-in-voluntary-actiondiv/D215D2A77F1140CD0D8DA6AB93DA5499)的試次平均資料中，準備電位比受試者主觀回報的 W 時間早約 350 毫秒。但 W 時間是主觀回報，任務也只是簡單動作；僅憑這段時間差，不能證明某個具體選擇在意識之前已經確定。2008 年的 fMRI 研究在任意左右按鈕選擇中發現略高於隨機水準的微弱預測資訊，這並不證明個人決定在數秒前已定型（[Soon 等](https://doi.org/10.1038/nn.2112)）。
+   Maoz 等人 2019 年的小樣本研究中，審慎選擇捐贈對象時的 RP 振幅在統計上無法與零區分，而任意選擇條件下觀察到 RP。這表示任務類型有差異，但不能證明所有有意義的決定都沒有 RP（[研究](https://elifesciences.org/articles/39787)）。舒爾格等人提出隨機累積器模型：將多次試驗依動作時刻對齊並平均，可能產生動作前的波形。這是一種有影響力的替代解釋，並未證明 RP 只是雜訊，也未證明意識意圖總與跨越閾值同時發生（[Schurger 等](https://pubmed.ncbi.nlm.nih.gov/22869750/)）。
 ---
 
 ## 6. 結論：刑事司法改革與拉普拉斯妖之後的人類自主性

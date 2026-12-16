@@ -174,11 +174,9 @@ flowchart TD
    세뇌 조작 논증(Manipulation Argument)을 극복하기 위해 존 마틴 피셔와 마크 라비자는 실제 작동한 의사결정 메커니즘 $M$이 반사실적 상황에서 충분한 이유를 규칙적으로 인식하는 <strong>이유 수용성(Receptivity)</strong>과 그에 따라 행동을 바꿀 수 있는 <strong>이유 반응성(Reactivity)</strong>을 갖추고 행위자가 그 메커니즘의 소유권(Ownership)을 가질 때 지도적 통제(Guidance Control)가 성립함을 보였다.
 3. <strong>P.F. 스트로슨의 『자유와 분개(*Freedom and Resentment*, 1962)』와 반응적 태도</strong>:
    도덕적 책임은 형이상학적 명제에 의존하는 것이 아니라, 타인을 도덕적 공동체의 일원으로 대할 때 느끼는 <strong>참여적 반응적 태도(Participant Reactive Attitudes: 분개, 감사, 용서, 죄책감)</strong>의 실천 그 자체다. 인류 전체에 대해 이 반응적 태도를 버리고 모든 인간을 관리·치료 대상으로만 보는 차가운 <strong>객관적 태도(Objective Attitude)</strong>로 영구히 전환하는 것은 심리학적으로 불가능할 뿐 아니라 인간성을 파괴하는 실천적 부조리다.
-4. <strong>벤저민 리벳(Benjamin Libet, 1983)의 준비전위 실험과 현대 신경과학의 논박</strong>:
-   리벳은 피험자가 손목을 구부릴 때 의식적 의도(<strong>W-time</strong>, $-200\text{ ms}$)보다 약 $350\text{ ms}$ 앞선 $-550\text{ ms}$에 보조운동영역(SMA)에서 <strong>준비전위(Readiness Potential, RP)</strong>가 발생함을 발견했다. 그러나 이로부터 "자유의지는 뇌가 만든 사후적 착각"이라고 주장하는 통속적 해석은 완전히 논박되었다.
-   * <strong>밀(2009)과 데닛(2003)의 철학적 비판</strong>: 아무 이유 없이 손목을 까딱이는 임의적 행동은 도덕적 숙고와 전혀 다르며(실제로 Maoz et al., 2019 실험에서 의미 있는 기부 결정을 할 때는 초기 준비전위 RP가 전혀 나타나지 않았다!), "뇌가 당신보다 먼저 결정했다"는 주장은 '당신=숙고하는 뇌 신경계 자체'임을 망각한 데카르트적 이원론의 오류다.
-   * <strong>아론 슈거(Aaron Schurger et al., 2012, *PNAS*)의 확률적 축적 모델(Stochastic Accumulator Model)</strong>: 슈거 연구팀은 $-550\text{ ms}$의 준비전위가 무의식적 사전 결단이 아니라, 운동 피질의 <strong>자발적 배경 핑크 노이즈($1/f$ 확률적 요동)</strong>가 역치(Threshold)를 넘은 순간($t=0$)을 기준으로 과거를 향해 평균(Time-locked averaging)낼 때 필연적으로 나타나는 수학적 아티팩트임을 증명했다! 실제 운동 결단은 의식적 W-time과 동일한 $-200\text{ ms}$ 부근에서 이루어진다.
-
+4. <strong>리벳 실험과 슈르거의 모델 (2012)</strong>:
+   [리벳(1985)](https://www.cambridge.org/core/journals/behavioral-and-brain-sciences/article/abs/div-classtitleunconscious-cerebral-initiative-and-the-role-of-conscious-will-in-voluntary-actiondiv/D215D2A77F1140CD0D8DA6AB93DA5499)의 평균 자료에서 준비전위는 참가자가 주관적으로 보고한 W-time보다 약 350ms 먼저 시작했다. 그러나 W-time은 주관적 보고이고 과제는 단순한 동작이었다. 이 시간 차이만으로 특정 선택이 의식보다 먼저 확정되었다고 볼 수는 없다. 2008년 fMRI 연구에서는 임의의 좌·우 버튼 선택에 대해 우연 수준을 조금 웃도는 약한 예측 정보가 관찰되었지만, 개인의 결정이 몇 초 전에 정해졌다는 증거는 아니다 ([Soon et al.](https://doi.org/10.1038/nn.2112)).
+   Maoz et al. (2019)의 소규모 표본에서는 기부처를 숙고해 선택하는 조건의 RP 진폭이 통계적으로 0과 구분되지 않았고, 임의 선택 조건에서는 RP가 관찰되었다. 이는 과제 간 차이를 보여 주지만, 모든 의미 있는 결정에 RP가 없다는 뜻은 아니다 ([연구](https://elifesciences.org/articles/39787)). Schurger 등은 움직임 시점에 맞춰 시행을 정렬해 평균하면 움직임 전 파형이 나타날 수 있다고 설명하는 확률적 누적기 모델을 제안했다. 영향력 있는 대안적 설명이지만 RP가 단순한 잡음임을 증명하거나 의식적 의도가 언제나 역치 통과와 동시에 일어난다는 뜻은 아니다 ([Schurger et al.](https://pubmed.ncbi.nlm.nih.gov/22869750/)).
 ---
 
 ## 6. 결론: 형사사법 개혁과 라플라스의 악마 이후의 인간관

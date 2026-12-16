@@ -31669,6 +31669,486 @@
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/fountain-pen-anatomy-nib-engineering-ink-history-brands/review.json",
       "evidenceHash": "10bf5767109b9134954303db2c4bb8c15ceeb75d1894eefe739f511cd448d30f"
+    },
+    "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.ar.md": {
+      "source": "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.ja.md",
+      "reviewedAt": "2026-12-17",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "91ef6b2684eb93d610d9c04bb63eb4befde0aa56b73c95bfb44029adc47cf6b2",
+      "translationHash": "0cbbb19aa04aa7a5c21af3cbf543d8a1fc853f874018422560e41e342c7ed0d5",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "summary": "Section 5 neuroscience subsection only: qualified Libet timing, Haynes/Soon prediction, Maoz et al. result, and Schurger model; added primary-source links. Remaining article review is pending.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Section 5 neuroscience claims about Libet/W-time, the 2008 fMRI choice-prediction study, Maoz et al. (2019), and Schurger et al. (2012) were checked against the cited studies/review; overgeneralized claims were narrowed in all 12 translations."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Distinguished reported intention (W-time), readiness potential (RP), arbitrary versus deliberate task conditions, above-chance statistical prediction, and the stochastic accumulator as a model."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Reviewed the numerical timeline and intervals (about 350 ms, 150–200 ms, 100–150 ms), and the prediction baseline/range. The source expresses these timings in prose and the displayed timeline; no derivation was changed."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The reviewed neuroscience subsection contains no code or diagram. Other article code/figures remain outside this partial review."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added/checked citations for Libet (1985), Soon et al. (2008), Maoz et al. (2019), Schurger et al. (2012), and, in Japanese, the review by Saigle et al. (2018). Only links in the reviewed subsection were checked."
+        }
+      },
+      "limitations": [
+        "This is a partial AI review of the neuroscience subsection in section 5 only; the article and translations are not fully reviewed. Translation review records remain scope-incomplete.",
+        "The rest of the source and translations, including the philosophy sections, equations, Mermaid diagram, remaining code/links, and conclusion, still need review.",
+        "No native-speaker proofreading was performed.",
+        "A Hugo slice build succeeded and output structure/citations were checked, but math rendering was not visually inspected in a browser, and publication/post-publication confirmation is pending."
+      ],
+      "evidence": "docs/translation-review/post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/review.json",
+      "evidenceHash": "809ea090dc2dea22f2e8d33986865820d5439542f298a8ef92f1109851a2f6a5"
+    },
+    "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.de.md": {
+      "source": "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.ja.md",
+      "reviewedAt": "2026-12-17",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "91ef6b2684eb93d610d9c04bb63eb4befde0aa56b73c95bfb44029adc47cf6b2",
+      "translationHash": "68a811391bd16d7469d8abbe32f63d893b7d0dc21c1351b1f9a0d13895a491db",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "summary": "Section 5 neuroscience subsection only: qualified Libet timing, Haynes/Soon prediction, Maoz et al. result, and Schurger model; added primary-source links. Remaining article review is pending.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Section 5 neuroscience claims about Libet/W-time, the 2008 fMRI choice-prediction study, Maoz et al. (2019), and Schurger et al. (2012) were checked against the cited studies/review; overgeneralized claims were narrowed in all 12 translations."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Distinguished reported intention (W-time), readiness potential (RP), arbitrary versus deliberate task conditions, above-chance statistical prediction, and the stochastic accumulator as a model."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Reviewed the numerical timeline and intervals (about 350 ms, 150–200 ms, 100–150 ms), and the prediction baseline/range. The source expresses these timings in prose and the displayed timeline; no derivation was changed."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The reviewed neuroscience subsection contains no code or diagram. Other article code/figures remain outside this partial review."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added/checked citations for Libet (1985), Soon et al. (2008), Maoz et al. (2019), Schurger et al. (2012), and, in Japanese, the review by Saigle et al. (2018). Only links in the reviewed subsection were checked."
+        }
+      },
+      "limitations": [
+        "This is a partial AI review of the neuroscience subsection in section 5 only; the article and translations are not fully reviewed. Translation review records remain scope-incomplete.",
+        "The rest of the source and translations, including the philosophy sections, equations, Mermaid diagram, remaining code/links, and conclusion, still need review.",
+        "No native-speaker proofreading was performed.",
+        "A Hugo slice build succeeded and output structure/citations were checked, but math rendering was not visually inspected in a browser, and publication/post-publication confirmation is pending."
+      ],
+      "evidence": "docs/translation-review/post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/review.json",
+      "evidenceHash": "adcc3e3c96aac4eafb755c1b128290bd8708868419681485a579792a13a9df54"
+    },
+    "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.en.md": {
+      "source": "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.ja.md",
+      "reviewedAt": "2026-12-17",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "91ef6b2684eb93d610d9c04bb63eb4befde0aa56b73c95bfb44029adc47cf6b2",
+      "translationHash": "5c4b6d39a70823b3405f1394be228684cd8608b045e86c0dfd8fc32b772fb8df",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "summary": "Section 5 neuroscience subsection only: qualified Libet timing, Haynes/Soon prediction, Maoz et al. result, and Schurger model; added primary-source links. Remaining article review is pending.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Section 5 neuroscience claims about Libet/W-time, the 2008 fMRI choice-prediction study, Maoz et al. (2019), and Schurger et al. (2012) were checked against the cited studies/review; overgeneralized claims were narrowed in all 12 translations."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Distinguished reported intention (W-time), readiness potential (RP), arbitrary versus deliberate task conditions, above-chance statistical prediction, and the stochastic accumulator as a model."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Reviewed the numerical timeline and intervals (about 350 ms, 150–200 ms, 100–150 ms), and the prediction baseline/range. The source expresses these timings in prose and the displayed timeline; no derivation was changed."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The reviewed neuroscience subsection contains no code or diagram. Other article code/figures remain outside this partial review."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added/checked citations for Libet (1985), Soon et al. (2008), Maoz et al. (2019), Schurger et al. (2012), and, in Japanese, the review by Saigle et al. (2018). Only links in the reviewed subsection were checked."
+        }
+      },
+      "limitations": [
+        "This is a partial AI review of the neuroscience subsection in section 5 only; the article and translations are not fully reviewed. Translation review records remain scope-incomplete.",
+        "The rest of the source and translations, including the philosophy sections, equations, Mermaid diagram, remaining code/links, and conclusion, still need review.",
+        "No native-speaker proofreading was performed.",
+        "A Hugo slice build succeeded and output structure/citations were checked, but math rendering was not visually inspected in a browser, and publication/post-publication confirmation is pending."
+      ],
+      "evidence": "docs/translation-review/post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/review.json",
+      "evidenceHash": "04d0d225886e3fe5c12d1ae8d8067907c8a2700545cfdfcff671fa25d94123d0"
+    },
+    "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.es.md": {
+      "source": "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.ja.md",
+      "reviewedAt": "2026-12-17",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "91ef6b2684eb93d610d9c04bb63eb4befde0aa56b73c95bfb44029adc47cf6b2",
+      "translationHash": "0fbeaf9d473eea7418fc01404f423537bfb733e3ff2946c8e5e5ba37040c9a75",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "summary": "Section 5 neuroscience subsection only: qualified Libet timing, Haynes/Soon prediction, Maoz et al. result, and Schurger model; added primary-source links. Remaining article review is pending.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Section 5 neuroscience claims about Libet/W-time, the 2008 fMRI choice-prediction study, Maoz et al. (2019), and Schurger et al. (2012) were checked against the cited studies/review; overgeneralized claims were narrowed in all 12 translations."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Distinguished reported intention (W-time), readiness potential (RP), arbitrary versus deliberate task conditions, above-chance statistical prediction, and the stochastic accumulator as a model."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Reviewed the numerical timeline and intervals (about 350 ms, 150–200 ms, 100–150 ms), and the prediction baseline/range. The source expresses these timings in prose and the displayed timeline; no derivation was changed."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The reviewed neuroscience subsection contains no code or diagram. Other article code/figures remain outside this partial review."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added/checked citations for Libet (1985), Soon et al. (2008), Maoz et al. (2019), Schurger et al. (2012), and, in Japanese, the review by Saigle et al. (2018). Only links in the reviewed subsection were checked."
+        }
+      },
+      "limitations": [
+        "This is a partial AI review of the neuroscience subsection in section 5 only; the article and translations are not fully reviewed. Translation review records remain scope-incomplete.",
+        "The rest of the source and translations, including the philosophy sections, equations, Mermaid diagram, remaining code/links, and conclusion, still need review.",
+        "No native-speaker proofreading was performed.",
+        "A Hugo slice build succeeded and output structure/citations were checked, but math rendering was not visually inspected in a browser, and publication/post-publication confirmation is pending."
+      ],
+      "evidence": "docs/translation-review/post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/review.json",
+      "evidenceHash": "c66b8d5ec200dd2cbb1e5968df72e328a65812c9d5654cc79b90407ace2f47b1"
+    },
+    "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.fr.md": {
+      "source": "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.ja.md",
+      "reviewedAt": "2026-12-17",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "91ef6b2684eb93d610d9c04bb63eb4befde0aa56b73c95bfb44029adc47cf6b2",
+      "translationHash": "8ab960ddb20f45bb2492b78a114f1355d06da3079a8ff51c6155f6ab9a698b3b",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "summary": "Section 5 neuroscience subsection only: qualified Libet timing, Haynes/Soon prediction, Maoz et al. result, and Schurger model; added primary-source links. Remaining article review is pending.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Section 5 neuroscience claims about Libet/W-time, the 2008 fMRI choice-prediction study, Maoz et al. (2019), and Schurger et al. (2012) were checked against the cited studies/review; overgeneralized claims were narrowed in all 12 translations."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Distinguished reported intention (W-time), readiness potential (RP), arbitrary versus deliberate task conditions, above-chance statistical prediction, and the stochastic accumulator as a model."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Reviewed the numerical timeline and intervals (about 350 ms, 150–200 ms, 100–150 ms), and the prediction baseline/range. The source expresses these timings in prose and the displayed timeline; no derivation was changed."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The reviewed neuroscience subsection contains no code or diagram. Other article code/figures remain outside this partial review."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added/checked citations for Libet (1985), Soon et al. (2008), Maoz et al. (2019), Schurger et al. (2012), and, in Japanese, the review by Saigle et al. (2018). Only links in the reviewed subsection were checked."
+        }
+      },
+      "limitations": [
+        "This is a partial AI review of the neuroscience subsection in section 5 only; the article and translations are not fully reviewed. Translation review records remain scope-incomplete.",
+        "The rest of the source and translations, including the philosophy sections, equations, Mermaid diagram, remaining code/links, and conclusion, still need review.",
+        "No native-speaker proofreading was performed.",
+        "A Hugo slice build succeeded and output structure/citations were checked, but math rendering was not visually inspected in a browser, and publication/post-publication confirmation is pending."
+      ],
+      "evidence": "docs/translation-review/post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/review.json",
+      "evidenceHash": "869a916ec0c1d74c8d48f7a699e61741c358f303290c25101a845ae29eb3b642"
+    },
+    "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.hi.md": {
+      "source": "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.ja.md",
+      "reviewedAt": "2026-12-17",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "91ef6b2684eb93d610d9c04bb63eb4befde0aa56b73c95bfb44029adc47cf6b2",
+      "translationHash": "e77b1925433ba865b11c1613403aba02f0f6ac34ae1fd2a0a778aaba70409940",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "summary": "Section 5 neuroscience subsection only: qualified Libet timing, Haynes/Soon prediction, Maoz et al. result, and Schurger model; added primary-source links. Remaining article review is pending.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Section 5 neuroscience claims about Libet/W-time, the 2008 fMRI choice-prediction study, Maoz et al. (2019), and Schurger et al. (2012) were checked against the cited studies/review; overgeneralized claims were narrowed in all 12 translations."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Distinguished reported intention (W-time), readiness potential (RP), arbitrary versus deliberate task conditions, above-chance statistical prediction, and the stochastic accumulator as a model."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Reviewed the numerical timeline and intervals (about 350 ms, 150–200 ms, 100–150 ms), and the prediction baseline/range. The source expresses these timings in prose and the displayed timeline; no derivation was changed."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The reviewed neuroscience subsection contains no code or diagram. Other article code/figures remain outside this partial review."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added/checked citations for Libet (1985), Soon et al. (2008), Maoz et al. (2019), Schurger et al. (2012), and, in Japanese, the review by Saigle et al. (2018). Only links in the reviewed subsection were checked."
+        }
+      },
+      "limitations": [
+        "This is a partial AI review of the neuroscience subsection in section 5 only; the article and translations are not fully reviewed. Translation review records remain scope-incomplete.",
+        "The rest of the source and translations, including the philosophy sections, equations, Mermaid diagram, remaining code/links, and conclusion, still need review.",
+        "No native-speaker proofreading was performed.",
+        "A Hugo slice build succeeded and output structure/citations were checked, but math rendering was not visually inspected in a browser, and publication/post-publication confirmation is pending."
+      ],
+      "evidence": "docs/translation-review/post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/review.json",
+      "evidenceHash": "3a8bf323e19d1c97c8935958f8ea5cebcc89f629867e5696792538dcd2dcde42"
+    },
+    "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.id.md": {
+      "source": "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.ja.md",
+      "reviewedAt": "2026-12-17",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "91ef6b2684eb93d610d9c04bb63eb4befde0aa56b73c95bfb44029adc47cf6b2",
+      "translationHash": "208f976efb905582d712ecde5b3a1f7f16f3ce28f7c5c01807830ce45185484a",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "summary": "Section 5 neuroscience subsection only: qualified Libet timing, Haynes/Soon prediction, Maoz et al. result, and Schurger model; added primary-source links. Remaining article review is pending.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Section 5 neuroscience claims about Libet/W-time, the 2008 fMRI choice-prediction study, Maoz et al. (2019), and Schurger et al. (2012) were checked against the cited studies/review; overgeneralized claims were narrowed in all 12 translations."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Distinguished reported intention (W-time), readiness potential (RP), arbitrary versus deliberate task conditions, above-chance statistical prediction, and the stochastic accumulator as a model."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Reviewed the numerical timeline and intervals (about 350 ms, 150–200 ms, 100–150 ms), and the prediction baseline/range. The source expresses these timings in prose and the displayed timeline; no derivation was changed."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The reviewed neuroscience subsection contains no code or diagram. Other article code/figures remain outside this partial review."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added/checked citations for Libet (1985), Soon et al. (2008), Maoz et al. (2019), Schurger et al. (2012), and, in Japanese, the review by Saigle et al. (2018). Only links in the reviewed subsection were checked."
+        }
+      },
+      "limitations": [
+        "This is a partial AI review of the neuroscience subsection in section 5 only; the article and translations are not fully reviewed. Translation review records remain scope-incomplete.",
+        "The rest of the source and translations, including the philosophy sections, equations, Mermaid diagram, remaining code/links, and conclusion, still need review.",
+        "No native-speaker proofreading was performed.",
+        "A Hugo slice build succeeded and output structure/citations were checked, but math rendering was not visually inspected in a browser, and publication/post-publication confirmation is pending."
+      ],
+      "evidence": "docs/translation-review/post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/review.json",
+      "evidenceHash": "7c9930ead60a6acd0bb98c65ab2f03bb676d987149679137b7089c157be922f9"
+    },
+    "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.ko.md": {
+      "source": "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.ja.md",
+      "reviewedAt": "2026-12-17",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "91ef6b2684eb93d610d9c04bb63eb4befde0aa56b73c95bfb44029adc47cf6b2",
+      "translationHash": "3afa9a9166774c6cb76ad13c2ae5f15a0d5b48a4fb829b61de464bcd5c2cd38a",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "summary": "Section 5 neuroscience subsection only: qualified Libet timing, Haynes/Soon prediction, Maoz et al. result, and Schurger model; added primary-source links. Remaining article review is pending.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Section 5 neuroscience claims about Libet/W-time, the 2008 fMRI choice-prediction study, Maoz et al. (2019), and Schurger et al. (2012) were checked against the cited studies/review; overgeneralized claims were narrowed in all 12 translations."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Distinguished reported intention (W-time), readiness potential (RP), arbitrary versus deliberate task conditions, above-chance statistical prediction, and the stochastic accumulator as a model."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Reviewed the numerical timeline and intervals (about 350 ms, 150–200 ms, 100–150 ms), and the prediction baseline/range. The source expresses these timings in prose and the displayed timeline; no derivation was changed."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The reviewed neuroscience subsection contains no code or diagram. Other article code/figures remain outside this partial review."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added/checked citations for Libet (1985), Soon et al. (2008), Maoz et al. (2019), Schurger et al. (2012), and, in Japanese, the review by Saigle et al. (2018). Only links in the reviewed subsection were checked."
+        }
+      },
+      "limitations": [
+        "This is a partial AI review of the neuroscience subsection in section 5 only; the article and translations are not fully reviewed. Translation review records remain scope-incomplete.",
+        "The rest of the source and translations, including the philosophy sections, equations, Mermaid diagram, remaining code/links, and conclusion, still need review.",
+        "No native-speaker proofreading was performed.",
+        "A Hugo slice build succeeded and output structure/citations were checked, but math rendering was not visually inspected in a browser, and publication/post-publication confirmation is pending."
+      ],
+      "evidence": "docs/translation-review/post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/review.json",
+      "evidenceHash": "3d36a6606077e218152df3e1588eace1cb4bba4ac00d4bfa354c6e37dd7bce63"
+    },
+    "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.pt.md": {
+      "source": "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.ja.md",
+      "reviewedAt": "2026-12-17",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "91ef6b2684eb93d610d9c04bb63eb4befde0aa56b73c95bfb44029adc47cf6b2",
+      "translationHash": "4f5e45056b252030c528b89729995bcd4b21472bdb223985dc1ecaad891fbbe4",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "summary": "Section 5 neuroscience subsection only: qualified Libet timing, Haynes/Soon prediction, Maoz et al. result, and Schurger model; added primary-source links. Remaining article review is pending.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Section 5 neuroscience claims about Libet/W-time, the 2008 fMRI choice-prediction study, Maoz et al. (2019), and Schurger et al. (2012) were checked against the cited studies/review; overgeneralized claims were narrowed in all 12 translations."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Distinguished reported intention (W-time), readiness potential (RP), arbitrary versus deliberate task conditions, above-chance statistical prediction, and the stochastic accumulator as a model."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Reviewed the numerical timeline and intervals (about 350 ms, 150–200 ms, 100–150 ms), and the prediction baseline/range. The source expresses these timings in prose and the displayed timeline; no derivation was changed."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The reviewed neuroscience subsection contains no code or diagram. Other article code/figures remain outside this partial review."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added/checked citations for Libet (1985), Soon et al. (2008), Maoz et al. (2019), Schurger et al. (2012), and, in Japanese, the review by Saigle et al. (2018). Only links in the reviewed subsection were checked."
+        }
+      },
+      "limitations": [
+        "This is a partial AI review of the neuroscience subsection in section 5 only; the article and translations are not fully reviewed. Translation review records remain scope-incomplete.",
+        "The rest of the source and translations, including the philosophy sections, equations, Mermaid diagram, remaining code/links, and conclusion, still need review.",
+        "No native-speaker proofreading was performed.",
+        "A Hugo slice build succeeded and output structure/citations were checked, but math rendering was not visually inspected in a browser, and publication/post-publication confirmation is pending."
+      ],
+      "evidence": "docs/translation-review/post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/review.json",
+      "evidenceHash": "61b4bde1a9dd0a7043ea73f786b04c7847b507ea3a567204d79c3e392c8340d7"
+    },
+    "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.ru.md": {
+      "source": "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.ja.md",
+      "reviewedAt": "2026-12-17",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "91ef6b2684eb93d610d9c04bb63eb4befde0aa56b73c95bfb44029adc47cf6b2",
+      "translationHash": "a75092133e4e194c24859be30dc4d0bce2c408af165c912d99d428fb396a1ce4",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "summary": "Section 5 neuroscience subsection only: qualified Libet timing, Haynes/Soon prediction, Maoz et al. result, and Schurger model; added primary-source links. Remaining article review is pending.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Section 5 neuroscience claims about Libet/W-time, the 2008 fMRI choice-prediction study, Maoz et al. (2019), and Schurger et al. (2012) were checked against the cited studies/review; overgeneralized claims were narrowed in all 12 translations."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Distinguished reported intention (W-time), readiness potential (RP), arbitrary versus deliberate task conditions, above-chance statistical prediction, and the stochastic accumulator as a model."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Reviewed the numerical timeline and intervals (about 350 ms, 150–200 ms, 100–150 ms), and the prediction baseline/range. The source expresses these timings in prose and the displayed timeline; no derivation was changed."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The reviewed neuroscience subsection contains no code or diagram. Other article code/figures remain outside this partial review."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added/checked citations for Libet (1985), Soon et al. (2008), Maoz et al. (2019), Schurger et al. (2012), and, in Japanese, the review by Saigle et al. (2018). Only links in the reviewed subsection were checked."
+        }
+      },
+      "limitations": [
+        "This is a partial AI review of the neuroscience subsection in section 5 only; the article and translations are not fully reviewed. Translation review records remain scope-incomplete.",
+        "The rest of the source and translations, including the philosophy sections, equations, Mermaid diagram, remaining code/links, and conclusion, still need review.",
+        "No native-speaker proofreading was performed.",
+        "A Hugo slice build succeeded and output structure/citations were checked, but math rendering was not visually inspected in a browser, and publication/post-publication confirmation is pending."
+      ],
+      "evidence": "docs/translation-review/post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/review.json",
+      "evidenceHash": "fdabdc4e37536046cadd348b0aff4a99d3422a6c3735f27f97825f058350052e"
+    },
+    "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.zh-cn.md": {
+      "source": "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.ja.md",
+      "reviewedAt": "2026-12-17",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "91ef6b2684eb93d610d9c04bb63eb4befde0aa56b73c95bfb44029adc47cf6b2",
+      "translationHash": "63944acf1e997af70ab6520b1855ff6c3416a8cf634ec58d5b61dfb070aef671",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "summary": "Section 5 neuroscience subsection only: qualified Libet timing, Haynes/Soon prediction, Maoz et al. result, and Schurger model; added primary-source links. Remaining article review is pending.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Section 5 neuroscience claims about Libet/W-time, the 2008 fMRI choice-prediction study, Maoz et al. (2019), and Schurger et al. (2012) were checked against the cited studies/review; overgeneralized claims were narrowed in all 12 translations."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Distinguished reported intention (W-time), readiness potential (RP), arbitrary versus deliberate task conditions, above-chance statistical prediction, and the stochastic accumulator as a model."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Reviewed the numerical timeline and intervals (about 350 ms, 150–200 ms, 100–150 ms), and the prediction baseline/range. The source expresses these timings in prose and the displayed timeline; no derivation was changed."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The reviewed neuroscience subsection contains no code or diagram. Other article code/figures remain outside this partial review."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added/checked citations for Libet (1985), Soon et al. (2008), Maoz et al. (2019), Schurger et al. (2012), and, in Japanese, the review by Saigle et al. (2018). Only links in the reviewed subsection were checked."
+        }
+      },
+      "limitations": [
+        "This is a partial AI review of the neuroscience subsection in section 5 only; the article and translations are not fully reviewed. Translation review records remain scope-incomplete.",
+        "The rest of the source and translations, including the philosophy sections, equations, Mermaid diagram, remaining code/links, and conclusion, still need review.",
+        "No native-speaker proofreading was performed.",
+        "A Hugo slice build succeeded and output structure/citations were checked, but math rendering was not visually inspected in a browser, and publication/post-publication confirmation is pending."
+      ],
+      "evidence": "docs/translation-review/post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/review.json",
+      "evidenceHash": "6f5cd260ebb20fb3eeea09f088a114771c5a5c547b71160f8eb42ca0ce6bd851"
+    },
+    "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.zh-tw.md": {
+      "source": "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.ja.md",
+      "reviewedAt": "2026-12-17",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "91ef6b2684eb93d610d9c04bb63eb4befde0aa56b73c95bfb44029adc47cf6b2",
+      "translationHash": "79706390880578170968f5eb6f43f401f3ed8d2912842124ed250767f590f2ff",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "summary": "Section 5 neuroscience subsection only: qualified Libet timing, Haynes/Soon prediction, Maoz et al. result, and Schurger model; added primary-source links. Remaining article review is pending.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Section 5 neuroscience claims about Libet/W-time, the 2008 fMRI choice-prediction study, Maoz et al. (2019), and Schurger et al. (2012) were checked against the cited studies/review; overgeneralized claims were narrowed in all 12 translations."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Distinguished reported intention (W-time), readiness potential (RP), arbitrary versus deliberate task conditions, above-chance statistical prediction, and the stochastic accumulator as a model."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Reviewed the numerical timeline and intervals (about 350 ms, 150–200 ms, 100–150 ms), and the prediction baseline/range. The source expresses these timings in prose and the displayed timeline; no derivation was changed."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The reviewed neuroscience subsection contains no code or diagram. Other article code/figures remain outside this partial review."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added/checked citations for Libet (1985), Soon et al. (2008), Maoz et al. (2019), Schurger et al. (2012), and, in Japanese, the review by Saigle et al. (2018). Only links in the reviewed subsection were checked."
+        }
+      },
+      "limitations": [
+        "This is a partial AI review of the neuroscience subsection in section 5 only; the article and translations are not fully reviewed. Translation review records remain scope-incomplete.",
+        "The rest of the source and translations, including the philosophy sections, equations, Mermaid diagram, remaining code/links, and conclusion, still need review.",
+        "No native-speaker proofreading was performed.",
+        "A Hugo slice build succeeded and output structure/citations were checked, but math rendering was not visually inspected in a browser, and publication/post-publication confirmation is pending."
+      ],
+      "evidence": "docs/translation-review/post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/review.json",
+      "evidenceHash": "05fcff588f9651a66f76021ba88d7e8210ea64991b244ee28e30adbd44c2689c"
     }
   }
 }
