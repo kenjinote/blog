@@ -17,7 +17,8 @@
     "Section 4 PAP historical framing in JA, EN, DE, KO, ZH-CN, and ZH-TW: replaced the unsupported universal two-millennia claim with SEP’s qualified account of broad but non-universal historical support and common use as a premise in free-will/determinism debates until the mid-twentieth century.",
     "Section 4 detailed PAP/Frankfurt Black/Jones passage: in JA/EN, clarified that the chip-and-signal scenario is a schematic variant rather than a verbatim reconstruction, separated it from Frankfurt’s hierarchical Mesh theory, and stated Frankfurt’s intended responsibility inference while retaining the dispute over excluding alternatives and responsibility. The corresponding detailed-passage alignment in the other 11 translations remains pending; their summaries/diagrams retain only the previously reviewed caveats.",
     "Section 5 philosophical pillars in JA/EN: distinguished Frankfurt’s hierarchical account of freedom of the will from a settled verdict on moral responsibility; separated Pereboom’s Four-Case Argument from related manipulation arguments; qualified Fischer–Ravizza’s regular receptivity, weak reactivity, and ownership conditions; narrowed Strawson’s claims about the reactive attitudes; and described Dennett’s determinism/fatalism distinction as a compatibilist argument. Cited current SEP overviews. Other translations have not yet been aligned to these detailed revisions.",
-    "Section 5 theoretical summaries in all 13 editions: revised to present Frankfurt, Fischer–Ravizza, Strawson, and Dennett as distinct debated proposals; clarified that hierarchical desire alignment alone does not settle moral responsibility, described regular reasons-receptivity/weak reactivity plus historical ownership as Fischer–Ravizza’s proposed conditions, qualified Strawson’s argument about the reactive attitudes, and added the previously omitted Dennett summary in 11 translations. Added SEP links for compatibilism and moral responsibility. In five translations, removed duplicate introductory wording in the Libet citation."
+    "Section 5 theoretical summaries in all 13 editions: revised to present Frankfurt, Fischer–Ravizza, Strawson, and Dennett as distinct debated proposals; clarified that hierarchical desire alignment alone does not settle moral responsibility, described regular reasons-receptivity/weak reactivity plus historical ownership as Fischer–Ravizza’s proposed conditions, qualified Strawson’s argument about the reactive attitudes, and added the previously omitted Dennett summary in 11 translations. Added SEP links for compatibilism and moral responsibility. In five translations, removed duplicate introductory wording in the Libet citation.",
+    "Section 6 conclusion in all 13 editions: distinguished the Consequence, Luck, and Galen Strawson Basic arguments and attributed their disputed conclusions; narrowed the criminal-justice proposal to Pereboom/Caruso’s normative skeptical position and described Caruso’s public-health/quarantine model without equating people with pathogens; presented compatibilist accounts as distinct contested proposals; removed the AI heading because the section contains no AI discussion; added SEP and Cambridge references in all editions."
   ],
   "pending": [
     "Continue section 4 review: audit the remaining classical arguments, Locke example, and other Black/Jones claims across every existing edition, plus remaining equations, diagrams, and links.",
@@ -33,19 +34,19 @@
     "The dilemma-defense/Pereboom passage was directly audited only in Japanese and English, the editions containing the detailed exposition. Other editions are abbreviated and still need a full comparison of their own section 4 content. This AI review is not native-speaker or expert sign-off.",
     "The classical compatibilism review covered the selected Hume summary in all 13 editions and the detailed conditional-analysis discussion in JA/EN only. Other historical claims and examples in section 4 remain unaudited; no native-speaker/expert sign-off has been obtained."
   ],
-  "sourceHash": "b764e9e522482ac003efe4260cfa9505f56ee210cb7b8f7cad72db910452dcfa",
+  "sourceHash": "3d2b547ae53d502cd64aa27e0098184a4cf4ab53ffb825b4f99a7f096656bdfc",
   "translationHashes": {
-    "index.ar.md": "d53c98789bc193891060199ca2aad4e1b7b2d129ee28ac053dbd8f790a80959d",
-    "index.de.md": "0692ff55a36c5898ea7e247a93b295c2685ce5755c4254dcec9673d3128a3f03",
-    "index.en.md": "3931eb9dbe009bc3b292d9ffa2b50c976432a185052961c8670e60bbe30474d1",
-    "index.es.md": "ca145495f41e9ddfd045b2e9a2a8ca609520415f706eb8a435016126a1efc75c",
-    "index.fr.md": "62d8e94c60665122263281e60d21312c333556e71fb594838382ac036404ec3f",
-    "index.hi.md": "c33eaf984bd7864ae8d3891670d9bb19e1681f8375cf0d349357531d36c6a4e7",
-    "index.id.md": "1a30f50970302f62e0ccf60be12f3659466484d358637e2e32083648c34fd002",
-    "index.ko.md": "55332682b39481417a3a5d7743032783fbb6a63515fbfdfbc977ae6311e5f20a",
-    "index.pt.md": "11f5463e415eb1762cbfba1df1f464015782d0b7c651c101e1473c095685fa60",
-    "index.ru.md": "cff6630d0523b35a45bcafb298c2454eb3077388ee5a44c269c145eeb860c200",
-    "index.zh-cn.md": "bde15569ea684cc0ee18c0de797c77f4400017201dc8f5cfc20810f3b64b8dbc",
-    "index.zh-tw.md": "77f123302638ae0995cdea3a3a175dfe9f743060c703bfb1628652e979bde5e2"
+    "index.ar.md": "381ae80d94c40f9f19436c1b9c6744664fbdd129f297a5363464dab5dcf098da",
+    "index.de.md": "d9003716f08979c263aca47e672f877c46b2561a44a32634650708ff625f4c55",
+    "index.en.md": "87fefca747997868ece35da27980ec7ef1223bd57d079b700bd9109e04fa5a57",
+    "index.es.md": "85c562222503af80b696e780fe63483602fdc1c69aa6682d9d88337cbfc26097",
+    "index.fr.md": "0990e088676ce97c77554777617a3455e6f53a240a68178496115de61cd7dea5",
+    "index.hi.md": "a6f1ffe674be7556fc256104ad8e2d7747cc074afae8bd46a7393f6207109377",
+    "index.id.md": "9ffbf2c15898f3c4d04d5d9f458bcba97c5e92e4da952e6ae6ec601f10f84325",
+    "index.ko.md": "4e4c486ff137b0c7b211c7e3b3173a565f94decf8f797b445b35f6acc1a98322",
+    "index.pt.md": "dfcce6cee28fed5c007d64a00e248eec361c8da4e36f33f27b0023b0d857dfa3",
+    "index.ru.md": "3ebab1f180faf639a4eafcafa1220cd9b41a05f771d26c91ad45bd90b21a0d88",
+    "index.zh-cn.md": "b11a1f8a7c6a4d89019b94947076e3cf50c2e737286ff438eaa5ccbb4a6516eb",
+    "index.zh-tw.md": "c91efabbbbde499ca834b44e1af44b0784c1aa9076d433929dfb4ad065d4f18f"
   }
 }
