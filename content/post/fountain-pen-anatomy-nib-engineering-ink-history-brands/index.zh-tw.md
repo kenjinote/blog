@@ -116,7 +116,7 @@ Pilot Custom 823說明書介紹拉出活塞桿再推回以吸入墨水的步驟�
 
 筆桿材料會影響重量、觸感與外觀；平衡和耐用性也取決於形狀、表面處理、保存與使用條件。
 
-- **硬橡膠（Ebonite）**：經硫化處理而硬化的橡膠。外觀與保養因產品及表面處理而異。[博物館材料紀錄](https://cameo.mfa.org/wiki/Ebonite)。
+- **硬橡膠（Ebonite）**：經硫化處理而硬化的橡膠。外觀與保養因產品及表面處理而異。[加拿大文物保存研究所指南](https://www.canada.ca/en/conservation-institute/services/conservation-preservation-publications/canadian-conservation-institute-notes/care-rubber-plastic.html)。
 - **賽璐珞**：以硝酸纖維素為基礎，通常加入樟腦等增塑劑。該材料易燃，舊藏品需要適當保存與管理。[加拿大文物保護研究所指南](https://www.canada.ca/en/conservation-institute/services/conservation-preservation-publications/canadian-conservation-institute-notes/display-storage-objects-cellulose-nitrate.html)。
 - **漆藝（Urushi）**：部分鋼筆以漆作為裝飾表面。技法與層次因產品而異，不能籠統宣稱其完全阻擋紫外線或保證固定使用年限。[Namiki技法介紹](https://www.pilot-namiki.com/en/technique/)。
 

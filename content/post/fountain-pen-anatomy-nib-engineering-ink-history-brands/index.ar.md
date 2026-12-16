@@ -116,7 +116,7 @@ image: "eyecatch.jpg"
 
 قد تؤثر مادة الجسم في الوزن والملمس والمظهر؛ كما يعتمد التوازن والمتانة على الشكل والتشطيب والتخزين والاستخدام.
 
-- **الإيبونيت (المطاط الصلب)**: مطاط تصلّب بعملية الفلكنة. يختلف المظهر والعناية حسب المنتج والتشطيب. [سجل مواد متحفي](https://cameo.mfa.org/wiki/Ebonite).
+- **الإيبونيت (المطاط الصلب)**: مطاط تصلّب بعملية الفلكنة. يختلف المظهر والعناية حسب المنتج والتشطيب. [إرشادات المعهد الكندي للحفظ](https://www.canada.ca/en/conservation-institute/services/conservation-preservation-publications/canadian-conservation-institute-notes/care-rubber-plastic.html).
 - **السليلويد**: مادة أساسها نترات السليلوز، وتُلدّن غالبًا بالكافور. وهي شديدة الاشتعال، لذا تحتاج القطع القديمة إلى عناية وتخزين مناسبين. [إرشادات المعهد الكندي للحفظ](https://www.canada.ca/en/conservation-institute/services/conservation-preservation-publications/canadian-conservation-institute-notes/display-storage-objects-cellulose-nitrate.html).
 - **ورنيش الأوروشي**: يُستخدم كطبقة زخرفية لبعض الأقلام. تختلف التقنيات والطبقات؛ ولا يصح القول إنه يحجب الأشعة فوق البنفسجية تمامًا أو يضمن عمرًا محددًا. [تقنيات Namiki](https://www.pilot-namiki.com/en/technique/).
 

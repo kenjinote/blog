@@ -116,7 +116,7 @@ Pada awal hingga pertengahan abad ke-20 dipasarkan beragam mekanisme pengisian. 
 
 Bahan bodi dapat memengaruhi bobot, rasa sentuh, dan tampilan; keseimbangan serta daya tahan juga bergantung pada bentuk, lapisan akhir, penyimpanan, dan pemakaian.
 
-- **Ebonit (karet keras)**: karet yang dikeraskan melalui vulkanisasi. Tampilan dan perawatannya berbeda menurut produk dan lapisan akhir. [Catatan material museum](https://cameo.mfa.org/wiki/Ebonite).
+- **Ebonit (karet keras)**: karet yang dikeraskan melalui vulkanisasi. Tampilan dan perawatannya berbeda menurut produk dan lapisan akhir. [Panduan Canadian Conservation Institute](https://www.canada.ca/en/conservation-institute/services/conservation-preservation-publications/canadian-conservation-institute-notes/care-rubber-plastic.html).
 - **Seluloid**: bahan berbasis selulosa nitrat, biasanya diplastisasi dengan kamper. Bahan ini sangat mudah terbakar; benda seluloid lama memerlukan penanganan dan penyimpanan yang sesuai. [Panduan Canadian Conservation Institute](https://www.canada.ca/en/conservation-institute/services/conservation-preservation-publications/canadian-conservation-institute-notes/display-storage-objects-cellulose-nitrate.html).
 - **Lak urushi**: digunakan sebagai lapisan dekoratif pada sebagian pena. Teknik dan susunan lapisan berbeda; lak tidak dapat diklaim sepenuhnya menghalangi UV atau menjamin umur pakai tertentu. [Teknik Namiki](https://www.pilot-namiki.com/en/technique/).
 

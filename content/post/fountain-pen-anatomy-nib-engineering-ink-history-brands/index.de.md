@@ -116,7 +116,7 @@ Im frühen und mittleren 20. Jahrhundert kamen unterschiedliche Füllmechanismen
 
 Das Schaftmaterial kann Gewicht, Haptik und Aussehen beeinflussen. Balance und Haltbarkeit hängen außerdem von Form, Oberfläche, Lagerung und Nutzung ab.
 
-- **Ebonit (Hartgummi)**: durch Vulkanisation gehärteter Kautschuk. Aussehen und Pflege unterscheiden sich je nach Produkt und Oberfläche. [Museumsdatensatz](https://cameo.mfa.org/wiki/Ebonite).
+- **Ebonit (Hartgummi)**: durch Vulkanisation gehärteter Kautschuk. Aussehen und Pflege unterscheiden sich je nach Produkt und Oberfläche. [Hinweis des Canadian Conservation Institute](https://www.canada.ca/en/conservation-institute/services/conservation-preservation-publications/canadian-conservation-institute-notes/care-rubber-plastic.html).
 - **Zelluloid**: ein Material auf Basis von Cellulosenitrat, häufig mit Kampfer als Weichmacher. Es ist leicht entflammbar; ältere Objekte benötigen geeignete Pflege und Lagerung. [Hinweise des Canadian Conservation Institute](https://www.canada.ca/en/conservation-institute/services/conservation-preservation-publications/canadian-conservation-institute-notes/display-storage-objects-cellulose-nitrate.html).
 - **Urushi-Lack**: wird bei manchen Füllhaltern als Dekoroberfläche verwendet. Technik und Schichtaufbau unterscheiden sich; vollständiger UV-Schutz oder eine feste Lebensdauer lassen sich nicht pauschal zusagen. [Technikübersicht von Namiki](https://www.pilot-namiki.com/en/technique/).
 

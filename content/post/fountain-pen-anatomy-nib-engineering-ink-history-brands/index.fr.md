@@ -116,7 +116,7 @@ Au début et au milieu du XXe siècle, divers mécanismes de remplissage ont ét
 
 Le matériau du corps peut influer sur le poids, le toucher et l’apparence ; l’équilibre et la durabilité dépendent aussi de la forme, de la finition, du stockage et de l’usage.
 
-- **Ébonite (caoutchouc dur)** : caoutchouc durci par vulcanisation. Son aspect et son entretien varient selon le produit et la finition. [Notice de musée](https://cameo.mfa.org/wiki/Ebonite).
+- **Ébonite (caoutchouc dur)** : caoutchouc durci par vulcanisation. Son aspect et son entretien varient selon le produit et la finition. [Note de l’Institut canadien de conservation](https://www.canada.ca/en/conservation-institute/services/conservation-preservation-publications/canadian-conservation-institute-notes/care-rubber-plastic.html).
 - **Celluloïd** : matériau à base de nitrate de cellulose, souvent plastifié au camphre. Il est très inflammable ; les objets anciens nécessitent des précautions de conservation adaptées. [Conseils de l’Institut canadien de conservation](https://www.canada.ca/en/conservation-institute/services/conservation-preservation-publications/canadian-conservation-institute-notes/display-storage-objects-cellulose-nitrate.html).
 - **Laque urushi** : utilisée comme finition décorative sur certains stylos. Techniques et couches varient ; on ne peut pas affirmer qu’elle bloque totalement les UV ni qu’elle garantit une durée de vie fixe. [Techniques de Namiki](https://www.pilot-namiki.com/en/technique/).
 

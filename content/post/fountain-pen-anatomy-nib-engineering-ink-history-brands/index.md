@@ -118,7 +118,7 @@ Pilot Custom 823の取扱説明書では、尻軸を引き、押し戻してイ�
 
 胴軸の素材は重さ、手触り、外観に影響しますが、バランスや耐久性は形状、仕上げ、保管・使用条件にも左右されます。
 
-- **エボナイト（硬質ゴム）**：加硫を進めて硬くしたゴム素材です。色や表面の変化、手入れ方法は製品や仕上げによって異なります。[美術館資料](https://cameo.mfa.org/wiki/Ebonite)。
+- **エボナイト（硬質ゴム）**：加硫を進めて硬くしたゴム素材です。色や表面の変化、手入れ方法は製品や仕上げによって異なります。[カナダ保存研究所の資料](https://www.canada.ca/en/conservation-institute/services/conservation-preservation-publications/canadian-conservation-institute-notes/care-rubber-plastic.html)。
 - **セルロイド**：硝酸セルロースを主成分とし、可塑剤に樟脳などを用いる素材です。燃えやすく、古いセルロイド製品には適切な保存上の配慮が必要です。[カナダ保存研究所の案内](https://www.canada.ca/en/conservation-institute/services/conservation-preservation-publications/canadian-conservation-institute-notes/display-storage-objects-cellulose-nitrate.html)。
 - **漆（Urushi）**：万年筆の装飾仕上げに使われることがあります。技法や層構成は製品ごとに異なり、紫外線を完全に遮る、または一定年数もつと一律には言えません。[Namikiの技法紹介](https://www.pilot-namiki.com/en/technique/)。
 

@@ -116,7 +116,7 @@ A principios y mediados del siglo XX se comercializaron diversos mecanismos de c
 
 El material del cuerpo puede influir en el peso, el tacto y el aspecto; el equilibrio y la durabilidad también dependen de la forma, el acabado, la conservación y el uso.
 
-- **Ebonita (caucho endurecido)**: caucho endurecido mediante vulcanización. Su aspecto y cuidado varían según el producto y el acabado. [Ficha de museo](https://cameo.mfa.org/wiki/Ebonite).
+- **Ebonita (caucho endurecido)**: caucho endurecido mediante vulcanización. Su aspecto y cuidado varían según el producto y el acabado. [Guía del Canadian Conservation Institute](https://www.canada.ca/en/conservation-institute/services/conservation-preservation-publications/canadian-conservation-institute-notes/care-rubber-plastic.html).
 - **Celuloide**: material basado en nitrato de celulosa, normalmente plastificado con alcanfor. Es muy inflamable, por lo que los objetos antiguos requieren cuidados y almacenamiento adecuados. [Guía del Instituto Canadiense de Conservación](https://www.canada.ca/en/conservation-institute/services/conservation-preservation-publications/canadian-conservation-institute-notes/display-storage-objects-cellulose-nitrate.html).
 - **Laca urushi**: se utiliza como acabado decorativo en algunas plumas. Las técnicas y capas varían; no debe afirmarse que bloquea por completo la radiación UV ni que garantiza una duración fija. [Técnicas de Namiki](https://www.pilot-namiki.com/en/technique/).
 

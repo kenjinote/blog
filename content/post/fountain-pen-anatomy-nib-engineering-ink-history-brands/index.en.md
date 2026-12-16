@@ -116,7 +116,7 @@ Various filling mechanisms appeared in the early and mid-20th century. These exa
 
 Barrel material can affect weight, feel, and appearance, while balance and durability also depend on shape, finish, storage, and use.
 
-- **Ebonite (hard rubber)**: rubber hardened through vulcanization. Appearance and care vary by product and finish. [Museum material record](https://cameo.mfa.org/wiki/Ebonite).
+- **Ebonite (hard rubber)**: rubber hardened through vulcanization. Appearance and care vary by product and finish. [Canadian Conservation Institute guide](https://www.canada.ca/en/conservation-institute/services/conservation-preservation-publications/canadian-conservation-institute-notes/care-rubber-plastic.html).
 - **Celluloid**: a material based on cellulose nitrate, commonly plasticized with camphor. It is highly flammable, so older celluloid objects require appropriate care and storage. [Canadian Conservation Institute guidance](https://www.canada.ca/en/conservation-institute/services/conservation-preservation-publications/canadian-conservation-institute-notes/display-storage-objects-cellulose-nitrate.html).
 - **Urushi lacquer**: used as a decorative finish on some pens. Techniques and layer structures vary; it should not be described as completely blocking UV or guaranteeing a fixed service life. [Namiki’s technique overview](https://www.pilot-namiki.com/en/technique/).
 

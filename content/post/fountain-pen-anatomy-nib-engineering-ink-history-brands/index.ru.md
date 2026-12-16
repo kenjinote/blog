@@ -116,7 +116,7 @@ image: "eyecatch.jpg"
 
 Материал корпуса влияет на вес, тактильные ощущения и внешний вид; баланс и долговечность также зависят от формы, отделки, хранения и использования.
 
-- **Эбонит (твердая резина)**: резина, отвержденная вулканизацией. Внешний вид и уход различаются в зависимости от изделия и отделки. [Запись музейной коллекции](https://cameo.mfa.org/wiki/Ebonite).
+- **Эбонит (твердая резина)**: резина, отвержденная вулканизацией. Внешний вид и уход различаются в зависимости от изделия и отделки. [Материалы Canadian Conservation Institute](https://www.canada.ca/en/conservation-institute/services/conservation-preservation-publications/canadian-conservation-institute-notes/care-rubber-plastic.html).
 - **Целлулоид**: материал на основе нитрата целлюлозы, обычно пластифицированный камфорой. Он легко воспламеняется; старым предметам требуются надлежащие условия хранения и обращения. [Рекомендации Канадского института консервации](https://www.canada.ca/en/conservation-institute/services/conservation-preservation-publications/canadian-conservation-institute-notes/display-storage-objects-cellulose-nitrate.html).
 - **Лак уруси**: используется как декоративная отделка некоторых ручек. Технологии и слои различаются; нельзя утверждать, что лак полностью блокирует УФ-излучение или гарантирует определенный срок службы. [Техники Namiki](https://www.pilot-namiki.com/en/technique/).
 

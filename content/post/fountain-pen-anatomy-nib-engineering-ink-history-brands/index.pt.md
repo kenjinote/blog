@@ -116,7 +116,7 @@ No início e em meados do século XX, foram comercializados diversos mecanismos 
 
 O material do corpo pode influenciar peso, toque e aparência; equilíbrio e durabilidade também dependem da forma, do acabamento, do armazenamento e do uso.
 
-- **Ebonite (borracha dura)**: borracha endurecida por vulcanização. Aparência e cuidados variam conforme o produto e o acabamento. [Registro de material de museu](https://cameo.mfa.org/wiki/Ebonite).
+- **Ebonite (borracha dura)**: borracha endurecida por vulcanização. Aparência e cuidados variam conforme o produto e o acabamento. [Orientações do Canadian Conservation Institute](https://www.canada.ca/en/conservation-institute/services/conservation-preservation-publications/canadian-conservation-institute-notes/care-rubber-plastic.html).
 - **Celuloide**: material à base de nitrato de celulose, geralmente plastificado com cânfora. É altamente inflamável; objetos antigos requerem cuidados e armazenamento adequados. [Orientação do Canadian Conservation Institute](https://www.canada.ca/en/conservation-institute/services/conservation-preservation-publications/canadian-conservation-institute-notes/display-storage-objects-cellulose-nitrate.html).
 - **Laca urushi**: usada como acabamento decorativo em algumas canetas. Técnicas e camadas variam; não se deve afirmar que bloqueia totalmente os raios UV nem que garante vida útil fixa. [Técnicas da Namiki](https://www.pilot-namiki.com/en/technique/).
 

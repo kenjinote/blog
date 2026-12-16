@@ -116,7 +116,7 @@ Pilot Custom 823 के निर्देशों में प्लंजर
 
 बैरल की सामग्री वजन, स्पर्श और रूप को प्रभावित कर सकती है; संतुलन और टिकाऊपन आकार, फिनिश, भंडारण और उपयोग पर भी निर्भर करते हैं।
 
-- **एबोनाइट (कठोर रबर)**: वल्कनीकरण से कठोर किया गया रबर। रंग और देखभाल उत्पाद तथा फिनिश के अनुसार बदलते हैं। [संग्रहालय की सामग्री जानकारी](https://cameo.mfa.org/wiki/Ebonite)।
+- **एबोनाइट (कठोर रबर)**: वल्कनीकरण से कठोर किया गया रबर। रंग और देखभाल उत्पाद तथा फिनिश के अनुसार बदलते हैं। [Canadian Conservation Institute की जानकारी](https://www.canada.ca/en/conservation-institute/services/conservation-preservation-publications/canadian-conservation-institute-notes/care-rubber-plastic.html)।
 - **सेलुलॉइड**: सेलुलोज नाइट्रेट पर आधारित सामग्री, जिसमें अक्सर कपूर प्लास्टिसाइज़र होता है। यह अत्यधिक ज्वलनशील है; पुरानी वस्तुओं के लिए उचित संरक्षण और भंडारण ज़रूरी है। [Canadian Conservation Institute की सलाह](https://www.canada.ca/en/conservation-institute/services/conservation-preservation-publications/canadian-conservation-institute-notes/display-storage-objects-cellulose-nitrate.html)।
 - **उरुशी लाह**: कुछ पेन पर सजावटी फिनिश के रूप में लगाया जाता है। तकनीक और परतें अलग-अलग होती हैं; इसे पूर्ण UV अवरोध या निश्चित आयु की गारंटी नहीं कहा जा सकता। [Namiki की तकनीकें](https://www.pilot-namiki.com/en/technique/)。
 

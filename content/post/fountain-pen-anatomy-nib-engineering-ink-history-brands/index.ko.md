@@ -116,7 +116,7 @@ Pilot Custom 823 설명서는 플런저 막대를 당겼다가 밀어 잉크를 
 
 배럴 소재는 무게와 촉감, 외관에 영향을 줄 수 있습니다. 균형과 내구성은 형태와 마감, 보관 및 사용 조건에도 좌우됩니다.
 
-- **에보나이트(경질 고무)**: 가황 과정을 통해 단단해진 고무입니다. 외관과 관리법은 제품과 마감에 따라 다릅니다. [박물관 재료 기록](https://cameo.mfa.org/wiki/Ebonite).
+- **에보나이트(경질 고무)**: 가황 과정을 통해 단단해진 고무입니다. 외관과 관리법은 제품과 마감에 따라 다릅니다. [Canadian Conservation Institute 안내](https://www.canada.ca/en/conservation-institute/services/conservation-preservation-publications/canadian-conservation-institute-notes/care-rubber-plastic.html).
 - **셀룰로이드**: 질산셀룰로오스를 기반으로 하며 장뇌 등을 가소제로 쓰는 재료입니다. 인화성이 높으므로 오래된 제품은 적절한 관리와 보관이 필요합니다. [캐나다 보존연구소 안내](https://www.canada.ca/en/conservation-institute/services/conservation-preservation-publications/canadian-conservation-institute-notes/display-storage-objects-cellulose-nitrate.html).
 - **우루시 옻칠**: 일부 펜의 장식 마감에 사용됩니다. 기법과 층 구조는 제품마다 다르며, 자외선을 완전히 차단하거나 일정한 수명을 보장한다고 일반화할 수 없습니다. [Namiki 기법 소개](https://www.pilot-namiki.com/en/technique/)。
 
