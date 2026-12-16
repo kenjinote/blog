@@ -45,7 +45,7 @@ Erstens ist `OrderService` vollständig an die spezifischen Implementierungsklas
 
 Das zweite und gravierendste Problem ist die Schwierigkeit beim Testen. Wenn Sie versuchen, einen Unit-Test für `OrderService` durchzuführen, wird intern `StripePaymentProcessor` mit `new` instanziiert, wodurch die Möglichkeit besteht, dass während der Testausführung tatsächliche Anfragen an die Zahlungs-API gesendet werden.
 
-Selbst wenn Sie Mocks oder Stubs für Testzwecke einfügen möchten, gibt es keinen Spielraum, Testobjekte von außen zu injizieren, da diese direkt im Konstruktor instanziiert werden. Dies verhindert die Einführung automatisierter Tests und lässt die Kosten für die Qualitätssicherung in die Höhe schnellen.
+Selbst wenn Sie Mocks oder Stubs für Testzwecke einfügen möchten, können Sie keine Testobjekte von außen injizieren, weil die abhängigen Objekte direkt im Konstruktor instanziiert werden. Dies verhindert die Einführung automatisierter Tests und lässt die Kosten für die Qualitätssicherung in die Höhe schnellen.
 
 ## Die Philosophie der Inversion of Control (IoC)
 
@@ -68,7 +68,7 @@ graph TD
 
     subgraph IoC["Inversion of Control (IoC)"]
         Container["IoC Container"] -- "1. Instanziiert und injiziert Class B" --> A2["Class A"]
-        Container -- "2. Instanziiert Class A" --> Container
+        Container -- "2. Instanziiert Class A" --> A2["Class A"]
         A2 -- "3. Methodenaufruf" --> B2["Class B (injiziert)"]
     end
 ```
@@ -99,8 +99,8 @@ public class OrderService {
 ```
 
 **Vorteile:**
-- Es ist garantiert, dass die erforderlichen Abhängigkeiten erfüllt sind (bei der Instanziierung sind zwingend Argumente erforderlich).
-- Da Felder als `final` (unveränderlich) deklariert werden können, wird die Klasse threadsicher und unbeabsichtigte Zustandsänderungen werden verhindert.
+- Erforderliche Abhängigkeiten lassen sich als Konstruktorparameter ausdrücken und sind dadurch beim Erzeugen explizit. Wenn Werte wie `null` abgewiesen werden müssen, sollte der Konstruktor sie prüfen.
+- Abhängigkeiten können in `final`-Feldern gespeichert werden, sodass sie nach der Konstruktion nicht neu zugewiesen werden können. Das stabilisiert die Referenzen; `final` allein macht die Klasse oder ihre Abhängigkeiten jedoch nicht threadsicher.
 - Das Testen wird extrem einfach, da man beim Testen Mock-Objekte direkt an den Konstruktor übergeben kann.
 
 ### 2. Setter Injection (Setter-Injektion)
@@ -131,7 +131,7 @@ Bei kleinen Anwendungen ist es für den Entwickler möglich, Objekte in der `mai
 
 Hier kommt der "DI-Container" (IoC-Container) ins Spiel.
 
-Ein DI-Container ist eine Infrastruktur, die automatisch den "gesamten Lebenszyklus" von Objekten in der gesamten Anwendung (oft als Beans bezeichnet) verwaltet – von der Instanziierung über die Auflösung von Abhängigkeiten bis hin zur Zerstörung.
+Ein DI-Container verwaltet die Objekterstellung, die Auflösung von Abhängigkeiten und die von ihm unterstützten Lebenszyklusaufgaben. Der Umfang hängt vom Container und Scope ab. Spring führt zum Beispiel Zerstörungs-Callbacks für Prototype-Beans nicht automatisch aus; nötige Ressourcenbereinigung obliegt dem aufrufenden Code.
 
 ### Dynamische DI und Lebenszyklus im Spring Framework
 
@@ -154,7 +154,7 @@ public class OrderService {
 **Scope-Management:**
 Der DI-Container verwaltet auch die Lebensdauer (Scope) von Objekten.
 - **Singleton (Standard):** Im Container wird nur eine einzige Instanz erstellt und von allen Anfragen gemeinsam genutzt. Speicherplatzeffizient.
-- **Prototype:** Bei jeder Injektion wird eine neue Instanz erstellt. Wird für zustandsbehaftete (stateful) Objekte verwendet.
+- **Prototype:** Der Container erstellt bei jeder Anforderung der Bean eine neue Instanz. Wird sie direkt in eine Singleton-Bean injiziert, geschieht dies jedoch nur einmal beim Erstellen des Singletons; spätere Aufrufe erhalten nicht automatisch eine neue Instanz. Dieser Scope eignet sich, wenn Aufrufer jeweils eine frische Instanz benötigen, etwa für zustandsbehaftete Komponenten.
 - **Request / Session:** In Webanwendungen werden Instanzen pro HTTP-Request oder Sitzung (Session) erstellt und verwaltet.
 
 ### Compile-time DI mit Dagger (Android-Entwicklung etc.)

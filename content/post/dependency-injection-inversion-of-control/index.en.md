@@ -68,7 +68,7 @@ graph TD
 
     subgraph IoC["Inversion of Control (IoC)"]
         Container["IoC Container"] -- "1. Create and inject Class B" --> A2["Class A"]
-        Container -- "2. Create Class A" --> Container
+        Container -- "2. Create Class A" --> A2["Class A"]
         A2 -- "3. Method call" --> B2["Class B (Injected)"]
     end
 ```
@@ -99,8 +99,8 @@ public class OrderService {
 ```
 
 **Merits:**
-- Ensures that required dependencies are satisfied (arguments are always required during instantiation).
-- Since fields can be made `final` (immutable), it becomes thread-safe and prevents unintended state changes.
+- Required dependencies can be expressed as constructor parameters, making them explicit at creation time. Validate them in the constructor if values such as `null` must be rejected.
+- Dependencies can be stored in `final` fields, preventing reassignment after construction. This stabilizes the references, but `final` alone does not make the class or its dependencies thread-safe.
 - Tests become extremely easy, as you only need to pass mock objects directly into the constructor during testing.
 
 ### 2. Setter Injection
@@ -131,7 +131,7 @@ If it's a small application, developers can instantiate objects themselves insid
 
 This is where "DI Containers (IoC Containers)" come in.
 
-A DI container is an infrastructure that automatically manages the "entire lifecycle" of an application's objects (often called Beans), from creation and dependency resolution to destruction.
+A DI container manages object creation, dependency resolution, and the lifecycle tasks it supports. The scope of that management depends on the container and bean scope. For example, Spring does not automatically run destruction callbacks for prototype beans, so client code must release resources when needed.
 
 ### Dynamic DI and Lifecycle in the Spring Framework
 
@@ -154,7 +154,7 @@ public class OrderService {
 **Scope Management:**
 DI containers also manage the lifespan (scope) of objects.
 - **Singleton (Default):** Only one instance is created within the container and shared across all requests. Good memory efficiency.
-- **Prototype:** A new instance is created every time it is injected. Used for stateful objects.
+- **Prototype:** The container creates a new instance for each request for the bean. If it is injected directly into a singleton, that injection happens only once when the singleton is created; later calls do not automatically receive a new instance. Use it when a caller needs a fresh instance, including for stateful components.
 - **Request / Session:** In Web applications, instances are created and managed per HTTP request or session.
 
 ### Compile-time DI with Dagger (Android Development, etc.)

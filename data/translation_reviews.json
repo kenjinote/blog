@@ -24625,6 +24625,126 @@
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/content-credentials-c2pa-explained/review.json",
       "evidenceHash": "2a3b044dea0d9507157d5ba055bdafff13b47c2fa6c8131b472cc4c74d68fd48"
+    },
+    "post/dependency-injection-inversion-of-control/index.en.md": {
+      "source": "post/dependency-injection-inversion-of-control/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "e9662385535130e02f8cc0073e8e8093c351576f6e67dfc9c0eae94791067cfe",
+      "translationHash": "e05e47046779564a9c06bb1632f069fe06acf775af5760123fef73505e07d063",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/dependency-injection-inversion-of-control/review.json",
+      "evidenceHash": "1ccf24ea49931f898a476bcc66d70b9b321e22b2e0ab2479108cce8f32d2b60a"
+    },
+    "post/dependency-injection-inversion-of-control/index.de.md": {
+      "source": "post/dependency-injection-inversion-of-control/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "e9662385535130e02f8cc0073e8e8093c351576f6e67dfc9c0eae94791067cfe",
+      "translationHash": "242c8e0a67c75445d8ddeb0ebbc7ee0f71826de66ba7fd361a29b1fc1ae42f6a",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/dependency-injection-inversion-of-control/review.json",
+      "evidenceHash": "1ccf24ea49931f898a476bcc66d70b9b321e22b2e0ab2479108cce8f32d2b60a"
+    },
+    "post/dependency-injection-inversion-of-control/index.fr.md": {
+      "source": "post/dependency-injection-inversion-of-control/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "e9662385535130e02f8cc0073e8e8093c351576f6e67dfc9c0eae94791067cfe",
+      "translationHash": "b2b2ff11084c3a5a7ba7b70a2e5952915d816cf9b0068a737b659f65c482fb0c",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/dependency-injection-inversion-of-control/review.json",
+      "evidenceHash": "1ccf24ea49931f898a476bcc66d70b9b321e22b2e0ab2479108cce8f32d2b60a"
+    },
+    "post/dependency-injection-inversion-of-control/index.es.md": {
+      "source": "post/dependency-injection-inversion-of-control/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "e9662385535130e02f8cc0073e8e8093c351576f6e67dfc9c0eae94791067cfe",
+      "translationHash": "efe7effcc40e6bc6e84c3f05147d30e25d7876fd45586bc16295dd8907919740",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/dependency-injection-inversion-of-control/review.json",
+      "evidenceHash": "1ccf24ea49931f898a476bcc66d70b9b321e22b2e0ab2479108cce8f32d2b60a"
+    },
+    "post/dependency-injection-inversion-of-control/index.pt.md": {
+      "source": "post/dependency-injection-inversion-of-control/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "e9662385535130e02f8cc0073e8e8093c351576f6e67dfc9c0eae94791067cfe",
+      "translationHash": "ab54bfae87f3225819a1ac532f8a36a7f29cdc826a59a4d3563ca737602e4a9a",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/dependency-injection-inversion-of-control/review.json",
+      "evidenceHash": "1ccf24ea49931f898a476bcc66d70b9b321e22b2e0ab2479108cce8f32d2b60a"
+    },
+    "post/dependency-injection-inversion-of-control/index.zh-cn.md": {
+      "source": "post/dependency-injection-inversion-of-control/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "e9662385535130e02f8cc0073e8e8093c351576f6e67dfc9c0eae94791067cfe",
+      "translationHash": "9141aa60396891d72bf0c946751ce7e434e6689f2d029cbb54cd3b6c5521ab51",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/dependency-injection-inversion-of-control/review.json",
+      "evidenceHash": "1ccf24ea49931f898a476bcc66d70b9b321e22b2e0ab2479108cce8f32d2b60a"
+    },
+    "post/dependency-injection-inversion-of-control/index.ko.md": {
+      "source": "post/dependency-injection-inversion-of-control/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "e9662385535130e02f8cc0073e8e8093c351576f6e67dfc9c0eae94791067cfe",
+      "translationHash": "d68bbeaac5bf5387d31e40e2740fc7abbf52913b037caf595d20cbf50eab410c",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/dependency-injection-inversion-of-control/review.json",
+      "evidenceHash": "1ccf24ea49931f898a476bcc66d70b9b321e22b2e0ab2479108cce8f32d2b60a"
+    },
+    "post/dependency-injection-inversion-of-control/index.ar.md": {
+      "source": "post/dependency-injection-inversion-of-control/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "e9662385535130e02f8cc0073e8e8093c351576f6e67dfc9c0eae94791067cfe",
+      "translationHash": "57c5f6e4934d56afae04b7391a74da199d83b89140caac0c9307e416ac331ca9",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/dependency-injection-inversion-of-control/review.json",
+      "evidenceHash": "1ccf24ea49931f898a476bcc66d70b9b321e22b2e0ab2479108cce8f32d2b60a"
+    },
+    "post/dependency-injection-inversion-of-control/index.zh-tw.md": {
+      "source": "post/dependency-injection-inversion-of-control/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "e9662385535130e02f8cc0073e8e8093c351576f6e67dfc9c0eae94791067cfe",
+      "translationHash": "c2bd879e137bd723d5ec0d432b51be342b63fd5aefd36b1314bdf2069818935b",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/dependency-injection-inversion-of-control/review.json",
+      "evidenceHash": "1ccf24ea49931f898a476bcc66d70b9b321e22b2e0ab2479108cce8f32d2b60a"
+    },
+    "post/dependency-injection-inversion-of-control/index.id.md": {
+      "source": "post/dependency-injection-inversion-of-control/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "e9662385535130e02f8cc0073e8e8093c351576f6e67dfc9c0eae94791067cfe",
+      "translationHash": "010dc4f56da212c6e4955f4a43ba3fc4450192ec0dd830fe6438d43edd3d8da8",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/dependency-injection-inversion-of-control/review.json",
+      "evidenceHash": "1ccf24ea49931f898a476bcc66d70b9b321e22b2e0ab2479108cce8f32d2b60a"
+    },
+    "post/dependency-injection-inversion-of-control/index.hi.md": {
+      "source": "post/dependency-injection-inversion-of-control/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "e9662385535130e02f8cc0073e8e8093c351576f6e67dfc9c0eae94791067cfe",
+      "translationHash": "867849cc0be943b2550b94939c3f5910140568d26c058d77da5213f1af228ffc",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/dependency-injection-inversion-of-control/review.json",
+      "evidenceHash": "1ccf24ea49931f898a476bcc66d70b9b321e22b2e0ab2479108cce8f32d2b60a"
+    },
+    "post/dependency-injection-inversion-of-control/index.ru.md": {
+      "source": "post/dependency-injection-inversion-of-control/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "e9662385535130e02f8cc0073e8e8093c351576f6e67dfc9c0eae94791067cfe",
+      "translationHash": "aee37d1f021151fb9bd468be08b5ab12fb4274344502333ad073aff1cc875578",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/dependency-injection-inversion-of-control/review.json",
+      "evidenceHash": "1ccf24ea49931f898a476bcc66d70b9b321e22b2e0ab2479108cce8f32d2b60a"
     }
   }
 }
