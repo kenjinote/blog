@@ -1,0 +1,268 @@
+{
+  "date": "2026-12-16",
+  "article": "post/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers",
+  "editionFiles": 13,
+  "uniqueCurrentUrls": 39,
+  "method": "Concurrent HTTP GET with Range bytes=0-1023; HTTP 200/206 counted reachable. TLS verification failures were checked in browser. A 206 confirms partial-content response only. Fragments were not separately validated.",
+  "browserConfirmed": [
+    "https://lean-lang.org/doc/reference/latest/",
+    "https://lean-lang.org/doc/reference/latest/Elaboration-and-Compilation/#the-kernel",
+    "https://sel4.org/Verification/proofs.html",
+    "https://sel4.systems/Research/pdfs/sel4-formal-verification-os-kernel.pdf",
+    "https://trustworthy.systems/projects/OLD/l4.verified/numbers",
+    "https://www.cs.cornell.edu/fbs/publications/DefLiveness.pdf",
+    "https://www.di.ens.fr/~cousot/COUSOTpapers/publications.www/CousotCousot-POPL-77-ACM-p238--252-1977.pdf",
+    "https://project-everest.github.io/record/",
+    "https://www.amazon.science/publications/formally-verified-cloud-scale-authorization",
+    "https://www.amazon.science/blog/how-we-built-cedar-with-automated-reasoning-and-differential-testing",
+    "https://doi.org/10.1007/978-3-540-78800-3_24"
+  ],
+  "replacedDeadReference": {
+    "oldUrl": "https://cs.nyu.edu/~apanda/classes/fa22/papers/alpern85defining.pdf",
+    "oldStatus": 404,
+    "newUrl": "https://www.cs.cornell.edu/fbs/publications/DefLiveness.pdf",
+    "newStatus": "browser opened; 5-page 1985 Alpern-Schneider paper"
+  },
+  "urls": [
+    {
+      "url": "https://compcert.org/doc/",
+      "status": 206,
+      "finalUrl": "https://compcert.org/doc/",
+      "result": "reachable"
+    },
+    {
+      "url": "https://compcert.org/man/manual001.html",
+      "status": 206,
+      "finalUrl": "https://compcert.org/man/manual001.html",
+      "result": "reachable"
+    },
+    {
+      "url": "https://doi.org/10.1007/978-3-540-78800-3_24",
+      "status": 200,
+      "finalUrl": "https://link.springer.com/10.1007/978-3-540-78800-3_24",
+      "result": "reachable; Springer TACAS 2008 Z3 citation metadata"
+    },
+    {
+      "url": "https://doi.org/10.1016/j.entcs.2018.03.004",
+      "status": 200,
+      "finalUrl": "https://linkinghub.elsevier.com/retrieve/pii/S1571066118300069",
+      "result": "reachable"
+    },
+    {
+      "url": "https://esamultimedia.esa.int/docs/esa-x-1819eng.pdf",
+      "status": 206,
+      "finalUrl": "https://esamultimedia.esa.int/docs/esa-x-1819eng.pdf",
+      "result": "reachable"
+    },
+    {
+      "url": "https://github.com/klee/klee/blob/master/docs/overview",
+      "status": 206,
+      "finalUrl": "https://github.com/klee/klee/blob/master/docs/overview",
+      "result": "reachable"
+    },
+    {
+      "url": "https://isabelle.in.tum.de/",
+      "status": 206,
+      "finalUrl": "https://isabelle.in.tum.de/",
+      "result": "reachable"
+    },
+    {
+      "url": "https://ix.cs.uoregon.edu/~michal/Classes/04u/fsv/readings/Biere-BMC.pdf",
+      "status": 206,
+      "finalUrl": "https://ix.cs.uoregon.edu/~michal/Classes/04u/fsv/readings/Biere-BMC.pdf",
+      "result": "reachable"
+    },
+    {
+      "url": "https://lamport.azurewebsites.net/tla/formal-methods-amazon.pdf",
+      "status": 206,
+      "finalUrl": "https://lamport.azurewebsites.net/tla/formal-methods-amazon.pdf",
+      "result": "reachable"
+    },
+    {
+      "url": "https://lean-lang.org/doc/reference/latest/",
+      "status": 206,
+      "finalUrl": "https://lean-lang.org/doc/reference/latest/",
+      "result": "reachable_get_range",
+      "detail": "HTTP GET with Range: bytes=0-0 via PowerShell Invoke-WebRequest; checked 2026-12-16"
+    },
+    {
+      "url": "https://lean-lang.org/doc/reference/latest/Elaboration-and-Compilation/#the-kernel",
+      "status": 206,
+      "finalUrl": "https://lean-lang.org/doc/reference/latest/Elaboration-and-Compilation/#the-kernel",
+      "result": "reachable_get_range",
+      "detail": "HTTP GET with Range: bytes=0-0 via PowerShell Invoke-WebRequest; checked 2026-12-16"
+    },
+    {
+      "url": "https://people.eecs.berkeley.edu/~russell/classes/cs289/f04/readings/Bryant%3A1986.pdf",
+      "status": 206,
+      "finalUrl": "https://people.eecs.berkeley.edu/~russell/classes/cs289/f04/readings/Bryant%3A1986.pdf",
+      "result": "reachable"
+    },
+    {
+      "url": "https://perso.lip6.fr/Antoine.Mine/publi/article-mine-HOSC06.pdf",
+      "status": 206,
+      "finalUrl": "https://perso.lip6.fr/Antoine.Mine/publi/article-mine-HOSC06.pdf",
+      "result": "reachable"
+    },
+    {
+      "url": "https://plato.stanford.edu/archives/sum2025/entries/recursive-functions/index.html#Undecidability",
+      "status": 200,
+      "finalUrl": "https://plato.stanford.edu/archives/sum2025/entries/recursive-functions/index.html#Undecidability",
+      "result": "reachable"
+    },
+    {
+      "url": "https://project-everest.github.io/record/",
+      "status": 206,
+      "finalUrl": "https://project-everest.github.io/record/",
+      "result": "reachable; browser page identifies TLS 1.3 record-layer paper and verified code scope"
+    },
+    {
+      "url": "https://research.google/blog/extra-extra-read-all-about-it-nearly-all-binary-searches-and-mergesorts-are-broken/",
+      "status": 200,
+      "finalUrl": "https://research.google/blog/extra-extra-read-all-about-it-nearly-all-binary-searches-and-mergesorts-are-broken/",
+      "result": "reachable"
+    },
+    {
+      "url": "https://rocq-prover.org/",
+      "status": 200,
+      "finalUrl": "https://rocq-prover.org/",
+      "result": "reachable"
+    },
+    {
+      "url": "https://rocq-prover.org/doc/V9.3.0/refman/language/cic.html",
+      "status": 200,
+      "finalUrl": "https://rocq-prover.org/doc/V9.3.0/refman/language/cic.html",
+      "result": "reachable"
+    },
+    {
+      "url": "https://sel4.org/Verification/proofs.html",
+      "status": 200,
+      "finalUrl": "https://sel4.org/Verification/proofs.html",
+      "result": "reachable_get_range",
+      "detail": "HTTP GET with Range: bytes=0-0 via PowerShell Invoke-WebRequest; checked 2026-12-16"
+    },
+    {
+      "url": "https://sel4.systems/Research/pdfs/sel4-formal-verification-os-kernel.pdf",
+      "status": 200,
+      "finalUrl": "https://sel4.systems/Research/pdfs/sel4-formal-verification-os-kernel.pdf",
+      "result": "reachable_get_range",
+      "detail": "HTTP GET with Range: bytes=0-0 via PowerShell Invoke-WebRequest; checked 2026-12-16"
+    },
+    {
+      "url": "https://spinroot.com/spin/Man/ltl.html",
+      "status": 206,
+      "finalUrl": "https://spinroot.com/spin/Man/ltl.html",
+      "result": "reachable"
+    },
+    {
+      "url": "https://theory.stanford.edu/~arbrad/papers/IC3.pdf",
+      "status": 206,
+      "finalUrl": "https://theory.stanford.edu/~arbrad/papers/IC3.pdf",
+      "result": "reachable"
+    },
+    {
+      "url": "https://trustworthy.systems/projects/OLD/l4.verified/numbers",
+      "status": 200,
+      "finalUrl": "https://trustworthy.systems/projects/OLD/l4.verified/numbers",
+      "result": "reachable_get_range",
+      "detail": "HTTP GET with Range: bytes=0-0 via PowerShell Invoke-WebRequest; checked 2026-12-16"
+    },
+    {
+      "url": "https://www.amazon.science/blog/how-we-built-cedar-with-automated-reasoning-and-differential-testing",
+      "status": 200,
+      "finalUrl": "https://www.amazon.science/blog/how-we-built-cedar-with-automated-reasoning-and-differential-testing",
+      "result": "reachable; Amazon Science Cedar verification-guided development source"
+    },
+    {
+      "url": "https://www.amazon.science/publications/formally-verified-cloud-scale-authorization",
+      "status": 200,
+      "finalUrl": "https://www.amazon.science/publications/formally-verified-cloud-scale-authorization",
+      "result": "reachable; Amazon Science AuthV2/Dafny paper page"
+    },
+    {
+      "url": "https://www.astree.ens.fr/",
+      "status": 200,
+      "finalUrl": "https://www.astree.ens.fr/",
+      "result": "reachable"
+    },
+    {
+      "url": "https://www.cs.cornell.edu/fbs/publications/DefLiveness.pdf",
+      "status": 206,
+      "finalUrl": "https://www.cs.cornell.edu/fbs/publications/DefLiveness.pdf",
+      "result": "reachable"
+    },
+    {
+      "url": "https://www.cs.utexas.edu/~EWD/transcriptions/EWD02xx/EWD268.html",
+      "status": 206,
+      "finalUrl": "https://www.cs.utexas.edu/~EWD/transcriptions/EWD02xx/EWD268.html",
+      "result": "reachable"
+    },
+    {
+      "url": "https://www.cs.utexas.edu/~EWD/transcriptions/EWD04xx/EWD472.html",
+      "status": 206,
+      "finalUrl": "https://www.cs.utexas.edu/~EWD/transcriptions/EWD04xx/EWD472.html",
+      "result": "reachable"
+    },
+    {
+      "url": "https://www.di.ens.fr/~cousot/COUSOTpapers/publications.www/CousotCousot-POPL-77-ACM-p238--252-1977.pdf",
+      "status": 200,
+      "finalUrl": "https://www.di.ens.fr/~cousot/COUSOTpapers/publications.www/CousotCousot-POPL-77-ACM-p238--252-1977.pdf",
+      "result": "reachable"
+    },
+    {
+      "url": "https://www.di.ens.fr/~cousot/publications.www/CousotCousotMauborgne-JACM-59-6-32p-2012.pdf",
+      "status": 200,
+      "finalUrl": "https://www.di.ens.fr/~cousot/publications.www/CousotCousotMauborgne-JACM-59-6-32p-2012.pdf",
+      "result": "reachable"
+    },
+    {
+      "url": "https://www.di.ens.fr/~pouzet/cours/mpri/bib/sheeran-FMCAD00.pdf",
+      "status": 200,
+      "finalUrl": "https://www.di.ens.fr/~pouzet/cours/mpri/bib/sheeran-FMCAD00.pdf",
+      "result": "reachable"
+    },
+    {
+      "url": "https://www.di.ens.fr/~rival/semverif-2014/sem-10-ia.pdf",
+      "status": 200,
+      "finalUrl": "https://www.di.ens.fr/~rival/semverif-2014/sem-10-ia.pdf",
+      "result": "reachable"
+    },
+    {
+      "url": "https://www.flux.utah.edu/paper/yang-pldi11/",
+      "status": 206,
+      "finalUrl": "https://www.flux.utah.edu/paper/yang-pldi11/",
+      "result": "reachable"
+    },
+    {
+      "url": "https://z3prover.github.io/papers/programmingz3",
+      "status": 206,
+      "finalUrl": "https://z3prover.github.io/papers/programmingz3",
+      "result": "reachable"
+    },
+    {
+      "url": "https://www.amazon.science/publications/how-amazon-web-services-uses-formal-methods",
+      "status": 200,
+      "finalUrl": "https://www.amazon.science/publications/how-amazon-web-services-uses-formal-methods",
+      "result": "reachable; Amazon Science record confirms the CACM publication year 2015"
+    },
+    {
+      "url": "https://docs.adacore.com/spark2014-docs/html/ug/en/introduction.html",
+      "status": 206,
+      "finalUrl": "https://docs.adacore.com/spark2014-docs/html/ug/en/introduction.html",
+      "result": "reachable; AdaCore guide confirms SPARK formal verification and air-traffic-management application domain"
+    },
+    {
+      "url": "https://spinroot.com/spin/Man/Manual.html",
+      "status": 206,
+      "finalUrl": "https://spinroot.com/spin/Man/Manual.html",
+      "result": "reachable; SPIN manual confirms user-supplied Promela model/properties and automated finite-state exploration"
+    },
+    {
+      "url": "https://trustworthy.systems/publications/nicta_full_text/3783.pdf",
+      "status": 206,
+      "finalUrl": "https://trustworthy.systems/publications/nicta_full_text/3783.pdf",
+      "result": "reachable; GET Range returned HTTP 206 and application/pdf. Official 2009 SOSP paper inspected; section 5.1 reports ~20 person-years total proof effort, including ~9 for research/frameworks/tools/libraries and 11 for the seL4-specific proof."
+    }
+  ],
+  "scopeNote": "Inventory covers 39 unique raw URLs across all 13 current edition sources. The official 2009 seL4 proof-effort paper is linked in all 13 editions and was reachable by GET Range (HTTP 206). Project Everest remains present in all comparison tables and renders once per page. Same-page fragments were previously checked; full internal-route/sitewide and browser navigation checks remain pending."
+}
