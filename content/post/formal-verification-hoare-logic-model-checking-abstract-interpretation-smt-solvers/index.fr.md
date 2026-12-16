@@ -74,7 +74,7 @@ flowchart TD
     B --> D["Pilier 2 : Model Checking (Logique Temporelle & TLA+)"]
     B --> E["Pilier 3 : Interprétation Abstraite (Connexions de Galois & Astrée)"]
     B --> F["Pilier 4 : Assistants de Preuve (Coq / Rocq, Lean 4, Isabelle)"]
-    C --> C1["Invariants de boucle I + preuve automatique des VCs par le solveur SMT Z3"]
+    C --> C1["Fournir un invariant I ; Z3 tente de prouver automatiquement les VC dans les théories prises en charge"]
     D --> D1["Modèle de Kripke fini M ; exploration symbolique de l’espace d’états via BDD/SAT/IC3"]
     E --> E1["Sur-approximation automatique R_exact ⊆ γ(a#) prouvant γ(a#) ∩ Bad = ∅"]
     F --> F1["Isomorphisme de Curry-Howard : selon le système, les preuves sont vérifiées par un noyau ou des règles d’inférence de confiance"]

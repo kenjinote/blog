@@ -74,7 +74,7 @@ flowchart TD
     B --> D["Pilar 2: Model Checking (Lógica Temporal y TLA+)"]
     B --> E["Pilar 3: Interpretación Abstracta (Conexiones de Galois y Astrée)"]
     B --> F["Pilar 4: Demostradores Interactivos (Coq / Lean 4 / Isabelle)"]
-    C --> C1["Invariantes de bucle I + prueba automática de VCs con el solver SMT Z3"]
+    C --> C1["Proporcionar invariantes de bucle I; Z3 intenta demostrar las VCs automáticamente en teorías compatibles"]
     D --> D1["Modelo de Kripke finito M; exploración simbólica del espacio de estados mediante BDDs/SAT/IC3"]
     E --> E1["Sobreaproximación automática R_exact ⊆ γ(a#) probando γ(a#) ∩ Bad = ∅"]
     F --> F1["Isomorfismo de Curry-Howard: cada sistema comprueba las pruebas con núcleos o reglas de inferencia de confianza"]

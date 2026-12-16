@@ -74,7 +74,7 @@ flowchart TD
     B --> D["Pilar 2: Model Checking (Logika Temporal & TLA+)"]
     B --> E["Pilar 3: Interpretasi Abstrak (Koneksi Galois & Astrée)"]
     B --> F["Pilar 4: Pembuktian Teorema Interaktif (Coq / Lean 4 / Isabelle)"]
-    C --> C1["Invarian loop I + pembuktian VC otomatis oleh solver SMT Z3"]
+    C --> C1["Berikan invarian loop I; Z3 mencoba membuktikan VC secara otomatis dalam teori yang didukung"]
     D --> D1["Modelkan sistem sebagai struktur Kripke berhingga M; jelajahi ruang keadaan secara simbolik via BDD/SAT/IC3"]
     E --> E1["Over-approximation otomatis R_exact ⊆ γ(a#) membuktikan γ(a#) ∩ Bad = ∅"]
     F --> F1["Isomorfisme Curry-Howard: pemeriksaan bukti formal memakai kernel atau aturan inferensi tepercaya, bergantung pada sistem"]

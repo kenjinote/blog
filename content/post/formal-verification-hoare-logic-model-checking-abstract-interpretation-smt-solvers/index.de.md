@@ -76,7 +76,7 @@ flowchart TD
     B --> D["Säule 2: Model Checking (Temporale Logik & TLA+)"]
     B --> E["Säule 3: Abstrakte Interpretation (Galois-Verbindung & Astrée)"]
     B --> F["Säule 4: Interaktive Theorembeweiser (Coq / Lean 4 / Isabelle)"]
-    C --> C1["Schleifeninvarianten I + automatischer Beweis der VCs durch Z3 SMT-Solver"]
+    C --> C1["Schleifeninvariante I vorgeben; Z3 versucht, VCs in unterstützten Theorien automatisch zu beweisen"]
     D --> D1["Endliches Kripke-Modell M; symbolische Zustandssuche via BDDs/SAT/IC3"]
     E --> E1["Automatische Überapproximation R_exact ⊆ γ(a#) beweist γ(a#) ∩ Bad = ∅"]
     F --> F1["Curry-Howard-Isomorphismus: Vertrauenswürdige Kernel oder Inferenzregeln prüfen formale Beweise, je nach System"]

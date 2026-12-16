@@ -100,7 +100,7 @@ flowchart TD
     B --> D["Pillar 2: Model Checking (Temporal Logic & TLA+)"]
     B --> E["Pillar 3: Abstract Interpretation (Galois Connections & Astrée)"]
     B --> F["Pillar 4: Interactive Theorem Proving (Coq / Lean 4 / Isabelle)"]
-    C --> C1["Engineer/AI supplies Loop Invariants I; Z3 SMT Solver automatically proves Verification Conditions (VCs)"]
+    C --> C1["Provide loop invariant I; Z3 attempts to prove generated VCs automatically within supported theories"]
     D --> D1["Model system as finite Kripke Structure M; exhaustively/symbolically search state space S via BDDs/SAT"]
     E --> E1["Find abstract state a# and prove R_exact ⊆ γ(a#) and γ(a#) ∩ Bad = ∅"]
     F --> F1["Check formal proofs using trusted kernels or inference rules, depending on the system"]
