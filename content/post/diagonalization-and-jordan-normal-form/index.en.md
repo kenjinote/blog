@@ -130,7 +130,7 @@ This gives $x_2 = 0$, meaning the eigenvector is only a scalar multiple of $\mat
 
 ## Theory of the Jordan Normal Form
 
-The **Jordan Normal Form** responds to the demand to transform even non-diagonalizable matrices into the simplest possible form.
+Over the complex numbers (or, more generally, when the characteristic polynomial splits over the base field), the **Jordan Normal Form** gives a standard form similar to a matrix, including matrices that are not diagonalizable.
 
 ### Definition of Jordan Blocks
 
@@ -221,11 +221,13 @@ To understand the Jordan normal form more deeply, it is essential to consider th
 
 However, the characteristic polynomial is not the only polynomial that makes matrix $A$ the zero matrix. Among the monic polynomials (polynomials with a leading coefficient of 1) that make $A$ the zero matrix, the one with the lowest degree is called the **minimal polynomial**. If we let the minimal polynomial be $m(\lambda)$, there is a close relationship between the Jordan normal form and the minimal polynomial.
 
-If the minimal polynomial $m(\lambda)$ can be factored into a product of linear terms and has no repeated roots, that is, if it can be expressed as:
+When the characteristic polynomial splits over the base field, $A$ is diagonalizable if and only if its minimal polynomial $m(\lambda)$ is a product of distinct linear factors. In Jordan form, the exponent of $(\lambda-\lambda_i)$ in the minimal polynomial equals the size of the largest Jordan block for eigenvalue $\lambda_i$.
+
+For example, it can be expressed as:
 $$
 m(\lambda) = (\lambda - \lambda_1)(\lambda - \lambda_2)\cdots(\lambda - \lambda_k)
 $$
-then the matrix $A$ is diagonalizable. Conversely, if it has repeated roots, it cannot be diagonalized, and the highest multiplicity of the repeated root matches the size of the largest Jordan block. Thus, the minimal polynomial is a powerful tool for determining the diagonalizability of a matrix.
+This square-free factorization criterion is useful for determining diagonalizability over the stated field.
 
 ## Difference Between Diagonalization and [Singular Value Decomposition (SVD)](https://kenji.blog/en/p/singular-value-decomposition/)
 
@@ -233,12 +235,12 @@ A matrix decomposition method similar to diagonalization is **[Singular Value De
 
 Diagonalization $A = PDP^{-1}$ is applicable only to square matrices and is extremely useful when calculating matrix "repeated application (exponentiation)" or "exponential functions".
 
-On the other hand, [Singular Value Decomposition](/en/p/singular-value-decomposition/) $A = U \Sigma V^*$ is applicable to any $m \times n$ matrix. Here, $U$ and $V$ are unitary matrices, respectively, and $\Sigma$ is a matrix with non-negative real numbers (singular values) lined up on the diagonal. [SVD](/en/p/singular-value-decomposition/) decomposes the transformation represented by a matrix into three steps: "rotation," "scaling," and "rotation," and is widely used for data compression and calculating pseudoinverses.
+On the other hand, [Singular Value Decomposition](/en/p/singular-value-decomposition/) $A = U \Sigma V^*$ applies to any $m \times n$ matrix. Over the complex numbers, $U$ and $V$ are unitary and $\Sigma$ is rectangular with non-negative singular values on its diagonal; for real matrices, the factors are orthogonal and $V^*$ is $V^T$. SVD factors a transformation into unitary (orthogonal in the real case) changes of basis and scaling, and is widely used for data compression and pseudoinverses.
 
 ```mermaid
 graph LR
     A["Arbitrary matrix $A$"] -->|"SVD"| B["$U \Sigma V^*$"]
-    B -->|"Always decomposable with orthogonal matrices"| C["Data analysis and compression"]
+    B -->|"Unitary over complex numbers; orthogonal over reals"| C["Data analysis and compression"]
     D["Square matrix $A$"] -->|"Diagonalization"| E["$P D P^{-1}$"]
     E -->|"Ideal for iterative calculations"| F["Dynamical systems and differential equations"]
 ```
@@ -253,9 +255,9 @@ If the matrix $A$ is diagonalizable and can be expressed as $A = P D P^{-1}$, th
 $$
 A^k = P D^k P^{-1}
 $$
-Here, $D^k$ can be calculated simply by raising the diagonal elements to the power of $k$. With this calculation, the asymptotic behavior of the system's state after a long period, i.e., as $k \to \infty$, can be easily analyzed.
+Here, $D^k$ is calculated by raising each diagonal entry to the power of $k$. Eigenvalue magnitudes and the multiplicities of eigenvalues on the unit circle help determine long-term behavior as $k \to \infty$. In stochastic processes such as PageRank, eigenvectors, eigenvalues and iterative methods are useful, but diagonalization is not required by every implementation.
 
-For example, concepts of matrix eigenvalues and diagonalization are essential for analyzing complex networks and stochastic processes in the real world, such as the study of transition probability matrices foundational to Google's PageRank algorithm.
+For example, transition matrices are central to stochastic processes such as Google's PageRank algorithm, where eigenvector analysis and iteration can be useful.
 
 ## Meaning of Diagonalization in Quantum Mechanics
 
@@ -274,30 +276,29 @@ $$
 \mathbf{y} = C\mathbf{x} + D\mathbf{u}
 $$
 
-By diagonalizing this system matrix $A$, or converting it to the Jordan normal form, the complex simultaneous equations of the entire system are decomposed into a collection of mutually independent simple first-order lag systems. By performing this transformation (mode expansion), it becomes possible to intuitively and quantitatively evaluate which input affects which mode (**controllability**) and which mode is observable from the output (**observability**).
+If $A$ is diagonalizable, a basis change expresses the system in independent modes. For a defective system represented in Jordan form, coupling remains within each Jordan chain. Such modal representations help analyze which inputs affect each mode (**controllability**) and which modes can be observed in the output (**observability**).
 
 ## Numerical Computation and Programming Approach
 
-Today, it is common to use computers for these calculations. Below is an example using Python to calculate matrix eigenvalues and orthogonal transformations.
+Today, these calculations are commonly performed with computers. Below is an example using Python to compute a matrix's eigenvalues and complex Schur decomposition.
 
 ```python
 import numpy as np
 from scipy.linalg import schur, eigvals
 
-# Define a complex matrix
+# Define a real-valued 4x4 matrix
 A = np.array([[5, 4, 2, 1],
               [0, 1, -1, -1],
               [-1, -1, 3, 0],
               [1, 1, -1, 2]])
 
 # Calculate eigenvalues
-# Check if there are eigenvalues with multiplicity
 eigenvalues = eigvals(A)
 print("Eigenvalues:", eigenvalues)
 
 # Perform Schur decomposition using SciPy
-# In numerical computations, Schur decomposition using orthogonal matrices
-# is often preferred over the unstable Jordan normal form
+# In complex Schur form, Z is unitary and T is upper triangular.
+# Schur decomposition is commonly preferred to computing Jordan form numerically.
 T, Z = schur(A, output='complex')
 print("Upper triangular matrix T (eigenvalues aligned on the diagonal):")
 print(np.round(T, 4))
@@ -305,4 +306,4 @@ print(np.round(T, 4))
 
 ## Conclusion
 
-Diagonalization is a technique to simplify matrices to their absolute limits, and the Jordan normal form is its ultimate generalization. Understanding these makes it possible to clearly grasp the behavior of complex systems. These advanced topics in linear algebra are active in all fields, from quantum mechanics to modern control theory, and even the mathematical foundations behind machine learning. We hope this article helps you acquire the intuition and computational skills to decode the true nature of matrices.
+Diagonalization is a similarity transformation to a diagonal matrix over a specified field. When the characteristic polynomial splits over that field, the Jordan normal form also covers matrices that are not diagonalizable. These tools help analyze complex systems and connect to quantum mechanics, control theory and the mathematics behind machine learning.

@@ -1,0 +1,56 @@
+{
+  "version": 1,
+  "article": "post/diagonalization-and-jordan-normal-form",
+  "source": "post/diagonalization-and-jordan-normal-form/index.md",
+  "sourceHash": "818baf81e3a9c604f899621d1c22c8ad555d24efbb065089b9f47325da37a515",
+  "status": "full_scope_ai_review_integrated_unpublished",
+  "updatedAt": "2026-12-16",
+  "reviewer": "Codex (AI)",
+  "translationsAvailable": [
+    "post/diagonalization-and-jordan-normal-form/index.ar.md",
+    "post/diagonalization-and-jordan-normal-form/index.de.md",
+    "post/diagonalization-and-jordan-normal-form/index.en.md",
+    "post/diagonalization-and-jordan-normal-form/index.es.md",
+    "post/diagonalization-and-jordan-normal-form/index.fr.md",
+    "post/diagonalization-and-jordan-normal-form/index.hi.md",
+    "post/diagonalization-and-jordan-normal-form/index.id.md",
+    "post/diagonalization-and-jordan-normal-form/index.ko.md",
+    "post/diagonalization-and-jordan-normal-form/index.pt.md",
+    "post/diagonalization-and-jordan-normal-form/index.ru.md",
+    "post/diagonalization-and-jordan-normal-form/index.zh-cn.md",
+    "post/diagonalization-and-jordan-normal-form/index.zh-tw.md"
+  ],
+  "translationsReviewed": [
+    "post/diagonalization-and-jordan-normal-form/index.en.md",
+    "post/diagonalization-and-jordan-normal-form/index.es.md",
+    "post/diagonalization-and-jordan-normal-form/index.zh-cn.md",
+    "post/diagonalization-and-jordan-normal-form/index.de.md",
+    "post/diagonalization-and-jordan-normal-form/index.fr.md",
+    "post/diagonalization-and-jordan-normal-form/index.pt.md",
+    "post/diagonalization-and-jordan-normal-form/index.ar.md",
+    "post/diagonalization-and-jordan-normal-form/index.hi.md",
+    "post/diagonalization-and-jordan-normal-form/index.id.md",
+    "post/diagonalization-and-jordan-normal-form/index.ko.md",
+    "post/diagonalization-and-jordan-normal-form/index.ru.md",
+    "post/diagonalization-and-jordan-normal-form/index.zh-tw.md"
+  ],
+  "reviewedTranslationCount": 12,
+  "findings": [
+    "Clarified that Jordan normal form and the square-free minimal-polynomial diagonalizability criterion require the characteristic polynomial to split over the base field; stated the eigenvalue-specific exponent/largest-block relationship.",
+    "Corrected SVD wording for real versus complex matrices, including unitary/orthogonal factors and rectangular Sigma.",
+    "Qualified Markov/PageRank claims and corrected the claim that Jordan form fully decouples defective control systems.",
+    "Corrected the Python example description: real-valued input, complex Schur output with unitary Z and upper-triangular T; removed an inaccurate multiplicity-check comment."
+  ],
+  "generatedOutput": {
+    "evidence": "docs/translation-review/post/diagonalization-and-jordan-normal-form/render-2026-12-12.json",
+    "result": "Full-site Hugo build succeeded in a temporary destination; all 13 article locale outputs passed lang/canonical/hreflang/content checks. All 12 translation editions now have AI review and central-ledger records.",
+    "warnings": "Full build warned about a missing JSON home layout and missing Portuguese theme UI strings. No deployment was performed."
+  },
+  "remaining": [
+    "Native-speaker proofreading for the twelve translations; recorded reviews are AI reviews.",
+    "Python/SciPy example runtime execution; only AST syntax was checked.",
+    "External HTTP responses and heading fragments were not independently probed.",
+    "Deployment and post-publication checks; no deployment was performed."
+  ],
+  "buildEvidence": "docs/translation-review/post/diagonalization-and-jordan-normal-form/render-2026-12-16.json"
+}

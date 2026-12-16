@@ -1,0 +1,80 @@
+{
+  "version": 1,
+  "article": "post/diophantus",
+  "status": "full_scope_ai_review_integrated_unpublished",
+  "updatedAt": "2026-12-16",
+  "reviewer": "Codex (AI)",
+  "source": "post/diophantus/index.md",
+  "sourceHash": "9fd2428ed014a665d4bdd295fd2b6232157e9098b798d795cc6d5660639ba1a0",
+  "translationsAvailable": [
+    "post/diophantus/index.ar.md",
+    "post/diophantus/index.de.md",
+    "post/diophantus/index.en.md",
+    "post/diophantus/index.es.md",
+    "post/diophantus/index.fr.md",
+    "post/diophantus/index.hi.md",
+    "post/diophantus/index.id.md",
+    "post/diophantus/index.ko.md",
+    "post/diophantus/index.pt.md",
+    "post/diophantus/index.ru.md",
+    "post/diophantus/index.zh-cn.md",
+    "post/diophantus/index.zh-tw.md"
+  ],
+  "translationsReviewed": [
+    "post/diophantus/index.ar.md",
+    "post/diophantus/index.de.md",
+    "post/diophantus/index.en.md",
+    "post/diophantus/index.es.md",
+    "post/diophantus/index.fr.md",
+    "post/diophantus/index.hi.md",
+    "post/diophantus/index.id.md",
+    "post/diophantus/index.ko.md",
+    "post/diophantus/index.pt.md",
+    "post/diophantus/index.ru.md",
+    "post/diophantus/index.zh-cn.md",
+    "post/diophantus/index.zh-tw.md"
+  ],
+  "editedCandidates": {
+    "post/diophantus/index.md": "9fd2428ed014a665d4bdd295fd2b6232157e9098b798d795cc6d5660639ba1a0",
+    "post/diophantus/index.ar.md": "7c7b054769db7d8e0cca9ed429820d64cee818368411287542d437bc57274800",
+    "post/diophantus/index.de.md": "c81b348eddd165fdef1964a8f917c24f69eb1aac0494928877b5331a9ed740ea",
+    "post/diophantus/index.en.md": "85685bc8997a02355296e8501fcfa7bda28da199d0a06b8c05efebc7eaa12ea8",
+    "post/diophantus/index.es.md": "1899a7624a1bd66ca8af53cded760ffa1034a5c6ad6b086fa307d7195640792d",
+    "post/diophantus/index.fr.md": "c6dfa134b2b67529f4acfd8f170f6072be6870946db49e661a9746e803282cd0",
+    "post/diophantus/index.hi.md": "4b223db21fa1cef74d06bb8bafd3d1d5ea9830c65c0cb810db0aec93590999d9",
+    "post/diophantus/index.id.md": "f141e73e57814aa3d8a8c94969ff49f349553b4e87cafb2488d62bf639658e1d",
+    "post/diophantus/index.ko.md": "1b7033bba4c361d6c3f299d5fc2c7345f71ab282a7a4f64b73dbfd4cce33aac4",
+    "post/diophantus/index.pt.md": "7ec15bec5b6f7d6ab7a9277db7d4fc280a0c9ed9988ce3be515b238dca5b35ff",
+    "post/diophantus/index.ru.md": "71ec8f70e700edaa0909bd1bdbe7fe4c628b33cb7b6a99b81f814bd53dafd026",
+    "post/diophantus/index.zh-cn.md": "6ec74b7e2ee9bce48bc842fe275cc06c04a0892b3824e1cf7452ba00237235a3",
+    "post/diophantus/index.zh-tw.md": "74bc5103522744ab7ea734c72f7d4e95acbaa87f8e07610c07e372cea8a1aa48"
+  },
+  "findings": [
+    "Exact lifetime dates 200–284 are conjectural and should not be presented as established chronology.",
+    "The age epitaph is a later mathematical poem (Greek Anthology 14.126), not reliable biographical evidence; its answer 84 is internal to the poem.",
+    "The Suda attribution of an Arithmetica commentary to Hypatia is debated; the commentary is not extant.",
+    "Problem counts vary; about 130 is better described as an estimate for indeterminate problems, not the entire work.",
+    "Clarified Diophantus notation, modern illustrative polynomial, negative-solution example, the Qusta ibn Luqa Arabic transmission, and Wiles/Taylor publication chronology.",
+    "Clarified in every edition that “200–284” is conjectural and that the Alexandria library access/Babylonian influence claims are unsupported or hypotheses.",
+    "Corrected all translations to identify the 84-year epitaph as a later mathematical poem rather than biographical evidence; restored the five-year interval before the son’s birth so the displayed equation correctly yields 84.",
+    "Qualified the problem count and Hypatia commentary attribution; corrected the notation and modern example labels, Fermat/Wiles chronology, Arabic book range and linear-equation gcd condition."
+  ],
+  "sources": [
+    "https://mathshistory.st-andrews.ac.uk/Biographies/Diophantus/",
+    "https://www.cambridge.org/core/books/poetry-and-number-in-graecoroman-antiquity/arithmetical-poems-in-ap-14/7E6F138C7C2FA3AFCF9C61F2428F2D3B",
+    "https://academic.oup.com/book/47274",
+    "https://api.pageplace.de/preview/DT0400.9781351694971_A43413058/preview-9781351694971_A43413058.pdf#page=27"
+  ],
+  "generatedOutput": {
+    "evidence": "docs/translation-review/post/diophantus/render-2026-12-12.json",
+    "result": "Full-site Hugo v0.139 extended build succeeded in a temporary destination (13 locale pages, 594893 ms). Each target page passed lang/canonical/14 unique hreflang/two Mermaid containers; 167 localized internal post links and the key equations were checked. AI review evidence is in review.json.",
+    "warnings": "Existing site warnings: missing JSON home layout and missing Portuguese theme UI strings. No deployment was performed."
+  },
+  "remaining": [
+    "Native-speaker proofreading for all 12 translations.",
+    "Exhaustive external HTTP and heading-fragment checks.",
+    "Deployment and post-publication checks."
+  ],
+  "reviewedTranslationCount": 12,
+  "buildEvidence": "docs/translation-review/post/diophantus/render-2026-12-16.json"
+}

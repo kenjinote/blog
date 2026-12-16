@@ -26,7 +26,7 @@ tags:
 
 डिज़ाइन पैटर्न **"एक विशिष्ट संदर्भ में बार-बार आने वाली समस्याओं के लिए सामान्य समाधान"** हैं। GoF ने जिन समस्याओं को हल करने का प्रयास किया, उनमें से कई वास्तव में "उस समय की भाषा सुविधाओं की कमी" की भरपाई के लिए वर्कअराउंड (अस्थायी समाधान) थे।
 
-उदाहरण के लिए, जिन भाषाओं में प्रथम-श्रेणी फ़ंक्शन (First-class functions) मौजूद नहीं थे, वहाँ व्यवहार (behavior) को ऑब्जेक्ट के रूप में एनकैप्सुलेट (encapsulate) करने के लिए `Strategy` पैटर्न या `Command` पैटर्न की आवश्यकता थी। हालाँकि, आधुनिक भाषाओं में जहाँ फ़ंक्शंस को सीधे पास किया जा सकता है, ये पैटर्न केवल अनावश्यक बॉयलरप्लेट (boilerplate) कोड हैं। उदाहरण के लिए, यदि कक्षाओं (classes) की संख्या $C$ है और इंटरफेस की संख्या $I$ है, तो पारंपरिक GoF की जटिलता को $\mathcal{O}(C \times I)$ के रूप में व्यक्त किया जा सकता है, लेकिन कार्यात्मक दृष्टिकोण में यह काफी कम हो जाता है।
+First-class functions के साथ, सरल Strategy को function के रूप में पास किया जा सकता है। Command तब भी object हो सकता है जब उसे state रखना, queue में डालना, serialize करना या undo समर्थित करना हो। Boilerplate भाषा और जरूरतों पर निर्भर है; GoF patterns के लिए O(C × I) जैसा कोई सामान्य complexity सूत्र नहीं है।
 
 ## 3. GoF पैटर्नों का आधुनिक पुनर्मूल्यांकन और विकल्प
 
@@ -36,7 +36,7 @@ tags:
 
 `Strategy` पैटर्न एल्गोरिदम के एक परिवार को परिभाषित करता है, प्रत्येक को एनकैप्सुलेट करता है, और उन्हें विनिमेय (interchangeable) बनाता है।
 
-**पारंपरिक GoF दृष्टिकोण ([Java](https://kenji.blog/hi/p/programming-languages-history-paradigm-evolution/) शैली)**
+सरल Strategy के लिए function पास करना अक्सर पर्याप्त है। जब state, कई operations या स्पष्ट type चाहिए, तब classes और interfaces उपयोगी रहते हैं।
 
 ```java
 // इंटरफ़ेस की परिभाषा
@@ -106,10 +106,12 @@ sequenceDiagram
 
 **पारंपरिक GoF दृष्टिकोण** में, Subject में Observer को पंजीकृत (register) करने और `update()` विधि (method) को कॉल करने के लिए लूप चलाने का एक जटिल कार्यान्वयन आवश्यक था।
 
-**आधुनिक दृष्टिकोण (Kotlin Flow)**
+Kotlin Flow जैसी libraries और platform stream APIs notification mechanism दे सकती हैं, इसलिए अक्सर applications को इसे स्वयं शुरू से नहीं बनाना पड़ता। समर्थन भाषा और libraries पर निर्भर करता है।
 
 ```kotlin
-// Flow का उपयोग करके रिएक्टिव स्थिति प्रबंधन (State management)
+import kotlinx.coroutines.*
+import kotlinx.coroutines.flow.*
+
 class WeatherStation {
     private val _temperature = MutableStateFlow(0.0)
     val temperature: StateFlow<Double> = _temperature.asStateFlow()
@@ -119,11 +121,15 @@ class WeatherStation {
     }
 }
 
-// निगरानी करने वाला (Observer)
-coroutineScope.launch {
-    weatherStation.temperature.collect { temp ->
-        println("Temperature updated: $temp")
+fun main() = runBlocking {
+    val weatherStation = WeatherStation()
+    val observer = launch {
+        weatherStation.temperature.collect { temp ->
+            println("Temperature updated: $temp")
+        }
     }
+    weatherStation.updateTemperature(20.0)
+    observer.cancelAndJoin()
 }
 ```
 
@@ -133,9 +139,9 @@ coroutineScope.launch {
 
 `Visitor` पैटर्न डेटा संरचनाओं और उन पर संचालन को अलग करने के लिए एक पैटर्न है, लेकिन इसमें यह समस्या थी कि इसका कार्यान्वयन बहुत जटिल था और यह सहज (intuitive) नहीं था (डबल डिस्पैच की आवश्यकता थी)।
 
-आजकल, **अलजेब्रिक डेटा प्रकार (ADT)** और **पैटर्न मैचिंग** वाली भाषाओं ([Rust](https://kenji.blog/hi/p/webassembly-wasm-current-future/), Kotlin, Swift, Scala, आदि) का उपयोग करके इस समस्या को बहुत अच्छे से हल किया जा सकता है।
+जब variants का समूह बंद हो, तब algebraic data types और pattern matching, Visitor का विकल्प हो सकते हैं। नया variant जोड़ते समय वे सभी मामलों की जांच आसान करते हैं; Visitor अक्सर data types बदले बिना operations जोड़ना आसान करता है। चुनाव इस पर निर्भर है कि design का कौन-सा हिस्सा बढ़ेगा।
 
-**आधुनिक दृष्टिकोण ([Rust](https://kenji.blog/hi/p/programming-languages-history-paradigm-evolution/) के Enums और पैटर्न मैचिंग)**
+बंद variant set में pattern matching, `accept`/`visit` की double-dispatch श्रृंखला से बचा सकती है। Exhaustiveness जांच तब मदद करती है जब compiler सभी variants गिन सकता हो।
 
 ```rust
 // अलजेब्रिक डेटा प्रकार (Variants के साथ Enum)
@@ -157,7 +163,7 @@ fn calculate_area(shape: &Shape) -> f64 {
 
 ### 3.4. Singleton पैटर्न: क्या यह सबसे खराब एंटी-पैटर्न है?
 
-`Singleton` पैटर्न वैश्विक स्थिति (global state) बनाता है, परीक्षण (testing) को कठिन बनाता है, और मल्टी-थ्रेडेड वातावरण में बग्स का एक प्रमुख कारण बनता है, इसलिए इसे अक्सर **एंटी-पैटर्न** माना जाता है।
+`getInstance()` जैसे global access point वाला class-based Singleton dependencies छिपा सकता है और testing कठिन कर सकता है। साझा instance अपने आप में anti-pattern नहीं है; जोखिम access और lifetime पर निर्भर करता है।
 
 आधुनिक सर्वोत्तम प्रथाओं में, जीवनचक्र (lifecycle) का प्रबंधन करने के लिए **डिपेंडेंसी इंजेक्शन (Dependency Injection: DI)** का उपयोग किया जाता है।
 
@@ -169,17 +175,17 @@ graph TD
     E["सेवा B (Service B)"] -->|"पर निर्भर है"| B
 ```
 
-चूँकि Spring Framework ([Java](https://kenji.blog/hi/p/programming-languages-history-paradigm-evolution/)), NestJS (TypeScript), और Dagger/Hilt (Android) जैसे DI कंटेनर इंस्टेंस के निर्माण और विनाश का प्रबंधन करते हैं, इसलिए आपको क्लास में Singleton लॉजिक (`getInstance()` या `private constructor`) नहीं लिखना चाहिए।
+Spring, NestJS और Dagger/Hilt जैसे DI containers साझा Singleton-scope instance का प्रबंधन कर सकते हैं। यह उस class से अलग है जो अपना global Singleton access point देती है। Concurrent access की safety भी जरूरत के अनुसार देखनी चाहिए।
 
 ## 4. कार्यात्मक प्रोग्रामिंग ([Functional Programming](https://kenji.blog/hi/p/oop-vs-fp-vs-dop/)) में डिज़ाइन पैटर्न
 
-कार्यात्मक प्रोग्रामिंग की दुनिया में, ऐसे "पैटर्न" हैं जो GoF से एक अलग आयाम के हैं। ये गणितीय श्रेणी सिद्धांत (Category Theory) द्वारा समर्थित हैं।
+Functional programming में भी पुनः उपयोग योग्य design abstractions हैं। Monad जैसी कुछ अवधारणाओं की जड़ें category theory में हैं, लेकिन हर functional pattern वहीं से नहीं आता। यहां ध्यान है कि programs में computations को कैसे compose किया जाए।
 
 ### 4.1. [Monad](https://kenji.blog/hi/p/functional-programming-concepts-pure-functions-monads/) (मोनाड) के साथ साइड इफेक्ट्स को नियंत्रित करना
 
-जहाँ GoF पैटर्न "स्थिति परिवर्तन (state mutation)" को मानकर चलते हैं, वहीं कार्यात्मक दृष्टिकोण साइड इफेक्ट्स (अपवाद, एसिंक्रोनस प्रोसेसिंग, Null की संभावना) को टाइप सिस्टम तक ही सीमित रखता है।
+`Maybe`/`Option` value की अनुपस्थिति दिखा सकता है और `Either`/`Result` सफलता या विफलता। `bind` ऐसे context वाले computations को जोड़ता है। यह Null Object या exception handling का सीधा एक-से-एक प्रतिस्थापन नहीं है और न ही सभी side effects को types में बंद करता है।
 
-उदाहरण के लिए, Null ऑब्जेक्ट पैटर्न और अपवाद प्रबंधन (Exception handling) को `Maybe` (Optional) और `Either` (Result) जैसे मोनाड द्वारा प्रतिस्थापित किया जाता है।
+`Maybe` (या `Option`) अनुपस्थित value बताता है; `Either` (या `Result`) दो में से एक परिणाम, अक्सर value या error। Monad के रूप में, ये अनुपस्थिति या विफलता का ध्यान रखने वाली computations को जोड़ते हैं।
 
 $$
 f: A \rightarrow M[B]
@@ -203,7 +209,10 @@ fn divide(numerator: f64, denominator: f64) -> Result<f64, String> {
 }
 
 // त्रुटि प्रबंधन संयोजन (Error handling composition - flatMap / and_then)
-let result = divide(10.0, 2.0).and_then(|res| divide(res, 2.0));
+fn main() {
+    let result = divide(10.0, 2.0).and_then(|res| divide(res, 2.0));
+    println!("{result:?}");
+}
 ```
 
 ## 5. GoF पैटर्न जो आज भी जीवित हैं, या विकसित हुए हैं
@@ -212,7 +221,7 @@ let result = divide(10.0, 2.0).and_then(|res| divide(res, 2.0));
 
 1. **Facade (फसाड)**: जटिल सबसिस्टम के लिए एक सरल इंटरफ़ेस प्रदान करने की अवधारणा माइक्रोसर्विसेज आर्किटेक्चर में API गेटवे ([BFF](https://kenji.blog/hi/p/microservices-architecture-bff-api-gateway/): [Backend for Frontend](https://kenji.blog/hi/p/microservices-architecture-bff-api-gateway/)) के रूप में विकसित हुई है।
 2. **Adapter (अडैप्टर)**: बाहरी प्रणालियों के साथ एकीकरण और क्लीन आर्किटेक्चर / हेक्सागोनल आर्किटेक्चर में "पोर्ट और अडैप्टर" के रूप में, यह सिस्टम को शिथिल युग्मित (loosely coupled) रखने की कुंजी बन गया है।
-3. **Decorator (डेकोरेटर)**: Python और TypeScript में, इसे एनोटेशन-आधारित मेटा-प्रोग्रामिंग सुविधा `@Decorator` के रूप में भाषा की विशेषता में अपग्रेड किया गया है।
+3. **Decorator**: GoF Decorator किसी object को wrap करके व्यवहार जोड़ता है। Python और TypeScript के `@` decorators भाषा की सुविधाएं हैं जो functions या classes को wrap या transform करती हैं। विचार मिलता-जुलता है, लेकिन तंत्र समान नहीं हैं।
 
 ## 6. निष्कर्ष: प्रतिमान बदलाव (Paradigm shift) को स्वीकार करना
 
@@ -222,10 +231,10 @@ let result = divide(10.0, 2.0).and_then(|res| divide(res, 2.0));
 
 आधुनिक सर्वोत्तम प्रथाएं इस प्रकार हैं:
 
-- **विरासत (Inheritance) के बजाय संरचना (Composition) (यह GoF से एक सार्वभौमिक सत्य है)**
-- **क्लास के बजाय फ़ंक्शंस (प्रथम-श्रेणी फ़ंक्शंस का उपयोग)**
-- **Visitor पैटर्न के बजाय पैटर्न मैचिंग और ADT**
-- **Singleton के बजाय DI कंटेनर**
+- **Inheritance के बजाय composition**, जब इससे responsibilities का coupling घटे
+- **एक-operation वाली Strategy classes के बजाय functions**, जब state या कई operations जरूरी न हों
+- **बंद data variants के लिए ADT और pattern matching**; बदलते operations वाले स्थिर types के लिए Visitor उपयोगी है
+- **स्व-प्रबंधित global Singleton classes के बजाय DI से lifecycle प्रबंधन**
 - **स्थिति परिवर्तन ([State](https://kenji.blog/hi/p/iac-infrastructure-as-code-terraform/) mutation) के बजाय अपरिवर्तनशीलता (Immutability) और शुद्ध फ़ंक्शन (Pure functions)**
 
 डिज़ाइन पैटर्न मरे नहीं हैं। प्रोग्रामिंग भाषाओं के विकास के साथ, वे बस अधिक परिष्कृत रूप में बदल गए हैं।

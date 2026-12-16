@@ -26,7 +26,7 @@ Dalam artikel ini, kita akan menggali lebih dalam tentang posisi pola GoF dalam 
 
 *Design pattern* atau pola desain adalah **"solusi umum untuk masalah yang sering terjadi dalam konteks tertentu"**. Sebagian besar masalah yang coba diselesaikan oleh GoF sebenarnya adalah *workaround* (solusi sementara) untuk mengimbangi "kurangnya fitur bahasa pada saat itu".
 
-Sebagai contoh, dalam bahasa tanpa fungsi kelas pertama (*first-class functions*), pola `Strategy` dan `Command` diperlukan untuk mengenkapsulasi perilaku sebagai objek. Namun, dalam bahasa modern di mana fungsi dapat diteruskan secara langsung, pola-pola ini tidak lebih dari sekadar *boilerplate* (kode klise) yang berlebihan. Misalnya, jika ada $C$ jumlah kelas dan $I$ jumlah antarmuka, kompleksitas GoF tradisional dapat diekspresikan sebagai $\mathcal{O}(C \times I)$, namun dengan pendekatan fungsional, hal ini berkurang secara drastis.
+Dengan fungsi kelas satu, Strategy sederhana sering dapat diteruskan sebagai fungsi. Command tetap dapat berupa objek bila perlu menyimpan state, dimasukkan ke antrean atau diserialisasi, maupun mendukung undo. Banyaknya boilerplate bergantung pada bahasa dan kebutuhan; tidak ada rumus kompleksitas umum seperti O(C × I) untuk pola GoF.
 
 ## 3. Evaluasi Ulang Modern dari Pola GoF dan Alternatifnya
 
@@ -36,7 +36,7 @@ Di sini, kita akan melihat beberapa pola GoF representatif dan bagaimana mereka 
 
 Pola `Strategy` mendefinisikan keluarga algoritma, mengenkapsulasi masing-masing algoritma, dan membuatnya dapat dipertukarkan.
 
-**Pendekatan Gaya GoF Tradisional (Gaya [Java](https://kenji.blog/id/p/programming-languages-history-paradigm-evolution/))**
+Untuk Strategy sederhana, meneruskan fungsi sering sudah cukup. Kelas dan antarmuka tetap berguna jika strategi memerlukan state, beberapa operasi, atau tipe eksplisit.
 
 ```java
 // Definisi antarmuka
@@ -106,10 +106,12 @@ sequenceDiagram
 
 Dalam **pendekatan gaya GoF tradisional**, penerapan yang merepotkan diperlukan untuk mendaftarkan Observer ke Subject dan memanggil metode `update()` dalam sebuah perulangan.
 
-**Pendekatan Modern (Kotlin Flow)**
+Pustaka seperti Kotlin Flow dan API stream pada platform dapat menyediakan mekanisme notifikasi, sehingga aplikasi sering tidak perlu membuatnya sendiri dari awal. Dukungan bergantung pada bahasa dan pustakanya.
 
 ```kotlin
-// Manajemen status reaktif menggunakan Flow
+import kotlinx.coroutines.*
+import kotlinx.coroutines.flow.*
+
 class WeatherStation {
     private val _temperature = MutableStateFlow(0.0)
     val temperature: StateFlow<Double> = _temperature.asStateFlow()
@@ -119,11 +121,15 @@ class WeatherStation {
     }
 }
 
-// Sisi pengamat (Observer)
-coroutineScope.launch {
-    weatherStation.temperature.collect { temp ->
-        println("Temperature updated: $temp")
+fun main() = runBlocking {
+    val weatherStation = WeatherStation()
+    val observer = launch {
+        weatherStation.temperature.collect { temp ->
+            println("Temperature updated: $temp")
+        }
     }
+    weatherStation.updateTemperature(20.0)
+    observer.cancelAndJoin()
 }
 ```
 
@@ -133,9 +139,9 @@ Karena *stream* asinkron didukung pada tingkat bahasa, tidak perlu lagi membuat 
 
 Pola `Visitor` memisahkan struktur data dari pemrosesan di atasnya, namun memiliki masalah di mana implementasinya sangat kompleks dan berlawanan dengan intuisi (membutuhkan *double dispatch*).
 
-Di zaman modern, masalah ini diselesaikan dengan indah dengan menggunakan bahasa ([Rust](https://kenji.blog/id/p/webassembly-wasm-current-future/), Kotlin, Swift, Scala, dll.) yang memiliki **tipe data aljabar (ADT)** dan **pencocokan pola** (*pattern matching*).
+Tipe data aljabar dan pattern matching dapat menggantikan Visitor bila kumpulan variannya tertutup. Keduanya memudahkan pemeriksaan semua varian saat menambah tipe; Visitor sering memudahkan penambahan operasi tanpa mengubah tipe data. Pilih berdasarkan bagian desain yang diperkirakan berkembang.
 
-**Pendekatan Modern (Enum dan Pencocokan Pola di [Rust](https://kenji.blog/id/p/programming-languages-history-paradigm-evolution/))**
+Pada kumpulan varian yang tertutup, pattern matching dapat menghindari rangkaian double dispatch `accept`/`visit`. Pemeriksaan exhaustiveness membantu jika compiler dapat mengenali semua varian.
 
 ```rust
 // Tipe data aljabar (Enum dengan varian)
@@ -157,7 +163,7 @@ Dengan cara ini, rantai metode `accept` dan `visit` sama sekali tidak diperlukan
 
 ### 3.4. Pola Singleton: Pola Anti-Terburuk?
 
-Pola `Singleton` sering kali dianggap sebagai **anti-pattern** saat ini karena menciptakan status global, mempersulit pengujian, dan menjadi sarang *bug* dalam lingkungan *multi-thread*.
+Singleton berbasis kelas dengan titik akses global seperti `getInstance()` dapat menyembunyikan dependensi dan menyulitkan pengujian. Instance bersama tidak otomatis merupakan antipola; risikonya bergantung pada akses dan masa hidup.
 
 Dalam praktik terbaik modern, siklus hidup dikelola menggunakan **Injeksi Dependensi (Dependency Injection: DI)**.
 
@@ -169,17 +175,17 @@ graph TD
     E["Layanan B"] -->|"Bergantung pada"| B
 ```
 
-Karena wadah DI seperti Spring Framework ([Java](https://kenji.blog/id/p/programming-languages-history-paradigm-evolution/)), NestJS (TypeScript), dan Dagger/Hilt (Android) mengelola pembuatan dan penghancuran instans, Anda sebaiknya tidak menulis logika Singleton (seperti `getInstance()` atau *private constructor*) di dalam kelas itu sendiri.
+Kontainer DI seperti Spring, NestJS, dan Dagger/Hilt dapat mengelola instance bersama dengan cakupan Singleton. Ini berbeda dari kelas yang menyediakan titik akses globalnya sendiri. Keamanan akses serentak juga perlu disesuaikan dengan kebutuhan.
 
 ## 4. Pola Desain dalam Pemrograman Fungsional
 
-Dunia pemrograman fungsional memiliki "pola" dengan dimensi yang berbeda dari GoF. Hal ini didukung oleh Teori Kategori matematis.
+Pemrograman fungsional juga memiliki abstraksi desain yang dapat digunakan kembali. Beberapa, seperti monad, berakar pada teori kategori, tetapi tidak semua pola fungsional berasal darinya. Fokusnya di sini adalah merangkai komputasi dalam program.
 
 ### 4.1. Pengendalian Efek Samping dengan [Monad](https://kenji.blog/id/p/functional-programming-concepts-pure-functions-monads/)
 
-Sementara pola GoF mengasumsikan "mutasi status", pendekatan fungsional membatasi efek samping (pengecualian, asinkron, kemungkinan Null) ke dalam sistem tipe.
+`Maybe`/`Option` dapat menyatakan ketiadaan nilai, sedangkan `Either`/`Result` menyatakan keberhasilan atau kegagalan. `bind` merangkai komputasi yang membawa konteks tersebut. Ini bukan pengganti satu-banding-satu untuk Null Object atau penanganan exception, dan tidak membungkus semua efek samping di dalam tipe.
 
-Misalnya, pola Null Object dan penanganan pengecualian digantikan oleh Monad seperti `Maybe` (Optional) atau `Either` (Result).
+`Maybe` (atau `Option`) menyatakan nilai yang tidak ada; `Either` (atau `Result`) menyatakan salah satu dari dua hasil, biasanya nilai atau error. Sebagai monad, keduanya merangkai komputasi yang memperhitungkan ketiadaan atau kegagalan.
 
 $$
 f: A \rightarrow M[B]
@@ -203,7 +209,10 @@ fn divide(numerator: f64, denominator: f64) -> Result<f64, String> {
 }
 
 // Komposisi penanganan kesalahan (flatMap / and_then)
-let result = divide(10.0, 2.0).and_then(|res| divide(res, 2.0));
+fn main() {
+    let result = divide(10.0, 2.0).and_then(|res| divide(res, 2.0));
+    println!("{result:?}");
+}
 ```
 
 ## 5. Pola GoF yang Bertahan atau Berevolusi di Era Modern
@@ -212,7 +221,7 @@ Tidak semua pola GoF telah punah. Pola-pola yang bekerja di batas-batas arsitekt
 
 1. **Facade**: Konsep menyediakan antarmuka sederhana untuk subsistem yang kompleks telah berkembang menjadi [API Gateway](https://kenji.blog/id/p/microservices-architecture-bff-api-gateway/) (BFF: [Backend for Frontend](https://kenji.blog/id/p/microservices-architecture-bff-api-gateway/)) dalam arsitektur layanan mikro.
 2. **Adapter**: Berperan penting dalam menjaga *loose coupling* sistem sebagai "port dan adapter" dalam Clean Architecture / Hexagonal Architecture, serta untuk integrasi dengan sistem eksternal.
-3. **Decorator**: Dalam Python dan TypeScript, ia telah disublimasikan menjadi fitur bahasa sebagai fasilitas pemrograman meta berbasis anotasi seperti `@Decorator`.
+3. **Decorator**: Decorator GoF membungkus objek untuk menambahkan perilaku. Decorator `@` di Python dan TypeScript adalah fitur bahasa yang membungkus atau mengubah fungsi maupun kelas. Idenya mirip, tetapi mekanismenya berbeda.
 
 ## 6. Kesimpulan: Menerima Pergeseran Paradigma
 
@@ -222,10 +231,10 @@ Desain yang dulunya membutuhkan puluhan baris hierarki kelas kini dapat diekspre
 
 Praktik terbaik modern adalah sebagai berikut:
 
-- **Komposisi daripada pewarisan (Ini adalah kebenaran universal dari GoF)**
-- **Fungsi daripada kelas (Memanfaatkan fungsi kelas pertama)**
-- **Pencocokan pola dan ADT daripada pola Visitor**
-- **[Container](https://kenji.blog/id/p/docker-container-namespace-cgroups-layers/) DI daripada Singleton**
+- **Komposisi alih-alih pewarisan**, jika mengurangi keterikatan tanggung jawab
+- **Fungsi alih-alih kelas Strategy satu operasi**, bila state atau banyak operasi tidak diperlukan
+- **ADT dan pattern matching untuk varian tertutup**; Visitor cocok untuk tipe stabil dengan operasi yang berubah
+- **Pengelolaan siklus hidup lewat DI alih-alih kelas Singleton global yang dikelola sendiri**
 - **Imutabilitas dan fungsi murni daripada mutasi status**
 
 Pola desain belum mati. Mereka hanya berubah wujud menjadi lebih elegan seiring dengan evolusi bahasa pemrograman.

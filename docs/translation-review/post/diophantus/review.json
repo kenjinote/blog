@@ -1,0 +1,512 @@
+{
+  "version": 1,
+  "article": "post/diophantus",
+  "source": "post/diophantus/index.md",
+  "sourceHash": "9fd2428ed014a665d4bdd295fd2b6232157e9098b798d795cc6d5660639ba1a0",
+  "reviewedAt": "2026-12-12",
+  "reviewer": "Codex (AI)",
+  "reviewKind": "ai",
+  "reviews": {
+    "post/diophantus/index.ar.md": {
+      "source": "post/diophantus/index.md",
+      "sourceHash": "9fd2428ed014a665d4bdd295fd2b6232157e9098b798d795cc6d5660639ba1a0",
+      "translationHash": "7c7b054769db7d8e0cca9ed429820d64cee818368411287542d437bc57274800",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all prose sections in this complete edition with the Japanese source, including the historical context, Arithmetica, Diophantine equations, the later AP 14.126 poem, and the Fermat/Wiles chronology. Corrected the conjectural lifespan, unsupported Alexandria/library access and Babylonian-influence claims, Hypatia attribution, problem count scope, and the distinction between the poem’s answer and historical biography."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked mathematical and historical terms for syncopated algebra, indeterminate equations, positive rational solutions, Diophantine equations, Greek Anthology/AP 14.126, Fermat’s Last Theorem and the medieval Arabic transmission. This is an AI language review; native-speaker proofreading is not recorded."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the modern illustrative polynomial label; 4x+20=4 gives x=-4; for a,b not both zero, the gcd divisibility criterion; the 4x+6y=8 example and general solution; Pythagorean examples; and the poem equation x/6+x/12+x/7+5+x/2+4=x. Multiplication by 84 gives 75x+756=84x, hence x=84. The five-year interval before the son’s birth is represented explicitly."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The article contains no executable code blocks. It contains two Mermaid diagrams; their source is included in the article comparison and Hugo emitted two diagram containers, but browser-side Mermaid execution/rendering was not verified."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked 167 localized internal post links across the 13 editions against repository content bundles and locale files; zero missing targets. Checked the in-article links to the cited MacTutor, Cambridge, Oxford and critical-edition sources by opening those references. No exhaustive HTTP/fragment check was run for every other outbound link."
+        }
+      },
+      "summary": "Full AI comparison of post/diophantus/index.ar.md against post/diophantus/index.md. All 7 second-level sections and 8 subsections, prose, displayed equations, Mermaid diagram source and localized internal links were reviewed. Corrections and exact normalized file hashes are recorded.",
+      "limitations": [
+        "Reviewer is Codex (AI); native-speaker proofreading remains outstanding for all twelve translations.",
+        "No executable code is present. Mermaid markup was emitted by Hugo, but browser-side rendering was not checked.",
+        "Internal localized post routes were checked against repository bundles. External link response codes and heading fragments were not exhaustively probed.",
+        "The Hugo build succeeded with existing warnings for a missing JSON home layout and missing Portuguese theme UI strings.",
+        "No publication was performed; deployment and post-publication checks remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/diophantus/index.de.md": {
+      "source": "post/diophantus/index.md",
+      "sourceHash": "9fd2428ed014a665d4bdd295fd2b6232157e9098b798d795cc6d5660639ba1a0",
+      "translationHash": "c81b348eddd165fdef1964a8f917c24f69eb1aac0494928877b5331a9ed740ea",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all prose sections in this complete edition with the Japanese source, including the historical context, Arithmetica, Diophantine equations, the later AP 14.126 poem, and the Fermat/Wiles chronology. Corrected the conjectural lifespan, unsupported Alexandria/library access and Babylonian-influence claims, Hypatia attribution, problem count scope, and the distinction between the poem’s answer and historical biography."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked mathematical and historical terms for syncopated algebra, indeterminate equations, positive rational solutions, Diophantine equations, Greek Anthology/AP 14.126, Fermat’s Last Theorem and the medieval Arabic transmission. This is an AI language review; native-speaker proofreading is not recorded."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the modern illustrative polynomial label; 4x+20=4 gives x=-4; for a,b not both zero, the gcd divisibility criterion; the 4x+6y=8 example and general solution; Pythagorean examples; and the poem equation x/6+x/12+x/7+5+x/2+4=x. Multiplication by 84 gives 75x+756=84x, hence x=84. The five-year interval before the son’s birth is represented explicitly."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The article contains no executable code blocks. It contains two Mermaid diagrams; their source is included in the article comparison and Hugo emitted two diagram containers, but browser-side Mermaid execution/rendering was not verified."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked 167 localized internal post links across the 13 editions against repository content bundles and locale files; zero missing targets. Checked the in-article links to the cited MacTutor, Cambridge, Oxford and critical-edition sources by opening those references. No exhaustive HTTP/fragment check was run for every other outbound link."
+        }
+      },
+      "summary": "Full AI comparison of post/diophantus/index.de.md against post/diophantus/index.md. All 7 second-level sections and 8 subsections, prose, displayed equations, Mermaid diagram source and localized internal links were reviewed. Corrections and exact normalized file hashes are recorded.",
+      "limitations": [
+        "Reviewer is Codex (AI); native-speaker proofreading remains outstanding for all twelve translations.",
+        "No executable code is present. Mermaid markup was emitted by Hugo, but browser-side rendering was not checked.",
+        "Internal localized post routes were checked against repository bundles. External link response codes and heading fragments were not exhaustively probed.",
+        "The Hugo build succeeded with existing warnings for a missing JSON home layout and missing Portuguese theme UI strings.",
+        "No publication was performed; deployment and post-publication checks remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/diophantus/index.en.md": {
+      "source": "post/diophantus/index.md",
+      "sourceHash": "9fd2428ed014a665d4bdd295fd2b6232157e9098b798d795cc6d5660639ba1a0",
+      "translationHash": "85685bc8997a02355296e8501fcfa7bda28da199d0a06b8c05efebc7eaa12ea8",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all prose sections in this complete edition with the Japanese source, including the historical context, Arithmetica, Diophantine equations, the later AP 14.126 poem, and the Fermat/Wiles chronology. Corrected the conjectural lifespan, unsupported Alexandria/library access and Babylonian-influence claims, Hypatia attribution, problem count scope, and the distinction between the poem’s answer and historical biography."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked mathematical and historical terms for syncopated algebra, indeterminate equations, positive rational solutions, Diophantine equations, Greek Anthology/AP 14.126, Fermat’s Last Theorem and the medieval Arabic transmission. This is an AI language review; native-speaker proofreading is not recorded."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the modern illustrative polynomial label; 4x+20=4 gives x=-4; for a,b not both zero, the gcd divisibility criterion; the 4x+6y=8 example and general solution; Pythagorean examples; and the poem equation x/6+x/12+x/7+5+x/2+4=x. Multiplication by 84 gives 75x+756=84x, hence x=84. The five-year interval before the son’s birth is represented explicitly."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The article contains no executable code blocks. It contains two Mermaid diagrams; their source is included in the article comparison and Hugo emitted two diagram containers, but browser-side Mermaid execution/rendering was not verified."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked 167 localized internal post links across the 13 editions against repository content bundles and locale files; zero missing targets. Checked the in-article links to the cited MacTutor, Cambridge, Oxford and critical-edition sources by opening those references. No exhaustive HTTP/fragment check was run for every other outbound link."
+        }
+      },
+      "summary": "Full AI comparison of post/diophantus/index.en.md against post/diophantus/index.md. All 7 second-level sections and 8 subsections, prose, displayed equations, Mermaid diagram source and localized internal links were reviewed. Corrections and exact normalized file hashes are recorded.",
+      "limitations": [
+        "Reviewer is Codex (AI); native-speaker proofreading remains outstanding for all twelve translations.",
+        "No executable code is present. Mermaid markup was emitted by Hugo, but browser-side rendering was not checked.",
+        "Internal localized post routes were checked against repository bundles. External link response codes and heading fragments were not exhaustively probed.",
+        "The Hugo build succeeded with existing warnings for a missing JSON home layout and missing Portuguese theme UI strings.",
+        "No publication was performed; deployment and post-publication checks remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/diophantus/index.es.md": {
+      "source": "post/diophantus/index.md",
+      "sourceHash": "9fd2428ed014a665d4bdd295fd2b6232157e9098b798d795cc6d5660639ba1a0",
+      "translationHash": "1899a7624a1bd66ca8af53cded760ffa1034a5c6ad6b086fa307d7195640792d",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all prose sections in this complete edition with the Japanese source, including the historical context, Arithmetica, Diophantine equations, the later AP 14.126 poem, and the Fermat/Wiles chronology. Corrected the conjectural lifespan, unsupported Alexandria/library access and Babylonian-influence claims, Hypatia attribution, problem count scope, and the distinction between the poem’s answer and historical biography."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked mathematical and historical terms for syncopated algebra, indeterminate equations, positive rational solutions, Diophantine equations, Greek Anthology/AP 14.126, Fermat’s Last Theorem and the medieval Arabic transmission. This is an AI language review; native-speaker proofreading is not recorded."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the modern illustrative polynomial label; 4x+20=4 gives x=-4; for a,b not both zero, the gcd divisibility criterion; the 4x+6y=8 example and general solution; Pythagorean examples; and the poem equation x/6+x/12+x/7+5+x/2+4=x. Multiplication by 84 gives 75x+756=84x, hence x=84. The five-year interval before the son’s birth is represented explicitly."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The article contains no executable code blocks. It contains two Mermaid diagrams; their source is included in the article comparison and Hugo emitted two diagram containers, but browser-side Mermaid execution/rendering was not verified."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked 167 localized internal post links across the 13 editions against repository content bundles and locale files; zero missing targets. Checked the in-article links to the cited MacTutor, Cambridge, Oxford and critical-edition sources by opening those references. No exhaustive HTTP/fragment check was run for every other outbound link."
+        }
+      },
+      "summary": "Full AI comparison of post/diophantus/index.es.md against post/diophantus/index.md. All 7 second-level sections and 8 subsections, prose, displayed equations, Mermaid diagram source and localized internal links were reviewed. Corrections and exact normalized file hashes are recorded.",
+      "limitations": [
+        "Reviewer is Codex (AI); native-speaker proofreading remains outstanding for all twelve translations.",
+        "No executable code is present. Mermaid markup was emitted by Hugo, but browser-side rendering was not checked.",
+        "Internal localized post routes were checked against repository bundles. External link response codes and heading fragments were not exhaustively probed.",
+        "The Hugo build succeeded with existing warnings for a missing JSON home layout and missing Portuguese theme UI strings.",
+        "No publication was performed; deployment and post-publication checks remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/diophantus/index.fr.md": {
+      "source": "post/diophantus/index.md",
+      "sourceHash": "9fd2428ed014a665d4bdd295fd2b6232157e9098b798d795cc6d5660639ba1a0",
+      "translationHash": "c6dfa134b2b67529f4acfd8f170f6072be6870946db49e661a9746e803282cd0",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all prose sections in this complete edition with the Japanese source, including the historical context, Arithmetica, Diophantine equations, the later AP 14.126 poem, and the Fermat/Wiles chronology. Corrected the conjectural lifespan, unsupported Alexandria/library access and Babylonian-influence claims, Hypatia attribution, problem count scope, and the distinction between the poem’s answer and historical biography."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked mathematical and historical terms for syncopated algebra, indeterminate equations, positive rational solutions, Diophantine equations, Greek Anthology/AP 14.126, Fermat’s Last Theorem and the medieval Arabic transmission. This is an AI language review; native-speaker proofreading is not recorded."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the modern illustrative polynomial label; 4x+20=4 gives x=-4; for a,b not both zero, the gcd divisibility criterion; the 4x+6y=8 example and general solution; Pythagorean examples; and the poem equation x/6+x/12+x/7+5+x/2+4=x. Multiplication by 84 gives 75x+756=84x, hence x=84. The five-year interval before the son’s birth is represented explicitly."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The article contains no executable code blocks. It contains two Mermaid diagrams; their source is included in the article comparison and Hugo emitted two diagram containers, but browser-side Mermaid execution/rendering was not verified."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked 167 localized internal post links across the 13 editions against repository content bundles and locale files; zero missing targets. Checked the in-article links to the cited MacTutor, Cambridge, Oxford and critical-edition sources by opening those references. No exhaustive HTTP/fragment check was run for every other outbound link."
+        }
+      },
+      "summary": "Full AI comparison of post/diophantus/index.fr.md against post/diophantus/index.md. All 7 second-level sections and 8 subsections, prose, displayed equations, Mermaid diagram source and localized internal links were reviewed. Corrections and exact normalized file hashes are recorded.",
+      "limitations": [
+        "Reviewer is Codex (AI); native-speaker proofreading remains outstanding for all twelve translations.",
+        "No executable code is present. Mermaid markup was emitted by Hugo, but browser-side rendering was not checked.",
+        "Internal localized post routes were checked against repository bundles. External link response codes and heading fragments were not exhaustively probed.",
+        "The Hugo build succeeded with existing warnings for a missing JSON home layout and missing Portuguese theme UI strings.",
+        "No publication was performed; deployment and post-publication checks remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/diophantus/index.hi.md": {
+      "source": "post/diophantus/index.md",
+      "sourceHash": "9fd2428ed014a665d4bdd295fd2b6232157e9098b798d795cc6d5660639ba1a0",
+      "translationHash": "4b223db21fa1cef74d06bb8bafd3d1d5ea9830c65c0cb810db0aec93590999d9",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all prose sections in this complete edition with the Japanese source, including the historical context, Arithmetica, Diophantine equations, the later AP 14.126 poem, and the Fermat/Wiles chronology. Corrected the conjectural lifespan, unsupported Alexandria/library access and Babylonian-influence claims, Hypatia attribution, problem count scope, and the distinction between the poem’s answer and historical biography."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked mathematical and historical terms for syncopated algebra, indeterminate equations, positive rational solutions, Diophantine equations, Greek Anthology/AP 14.126, Fermat’s Last Theorem and the medieval Arabic transmission. This is an AI language review; native-speaker proofreading is not recorded."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the modern illustrative polynomial label; 4x+20=4 gives x=-4; for a,b not both zero, the gcd divisibility criterion; the 4x+6y=8 example and general solution; Pythagorean examples; and the poem equation x/6+x/12+x/7+5+x/2+4=x. Multiplication by 84 gives 75x+756=84x, hence x=84. The five-year interval before the son’s birth is represented explicitly."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The article contains no executable code blocks. It contains two Mermaid diagrams; their source is included in the article comparison and Hugo emitted two diagram containers, but browser-side Mermaid execution/rendering was not verified."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked 167 localized internal post links across the 13 editions against repository content bundles and locale files; zero missing targets. Checked the in-article links to the cited MacTutor, Cambridge, Oxford and critical-edition sources by opening those references. No exhaustive HTTP/fragment check was run for every other outbound link."
+        }
+      },
+      "summary": "Full AI comparison of post/diophantus/index.hi.md against post/diophantus/index.md. All 7 second-level sections and 8 subsections, prose, displayed equations, Mermaid diagram source and localized internal links were reviewed. Corrections and exact normalized file hashes are recorded.",
+      "limitations": [
+        "Reviewer is Codex (AI); native-speaker proofreading remains outstanding for all twelve translations.",
+        "No executable code is present. Mermaid markup was emitted by Hugo, but browser-side rendering was not checked.",
+        "Internal localized post routes were checked against repository bundles. External link response codes and heading fragments were not exhaustively probed.",
+        "The Hugo build succeeded with existing warnings for a missing JSON home layout and missing Portuguese theme UI strings.",
+        "No publication was performed; deployment and post-publication checks remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/diophantus/index.id.md": {
+      "source": "post/diophantus/index.md",
+      "sourceHash": "9fd2428ed014a665d4bdd295fd2b6232157e9098b798d795cc6d5660639ba1a0",
+      "translationHash": "f141e73e57814aa3d8a8c94969ff49f349553b4e87cafb2488d62bf639658e1d",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all prose sections in this complete edition with the Japanese source, including the historical context, Arithmetica, Diophantine equations, the later AP 14.126 poem, and the Fermat/Wiles chronology. Corrected the conjectural lifespan, unsupported Alexandria/library access and Babylonian-influence claims, Hypatia attribution, problem count scope, and the distinction between the poem’s answer and historical biography."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked mathematical and historical terms for syncopated algebra, indeterminate equations, positive rational solutions, Diophantine equations, Greek Anthology/AP 14.126, Fermat’s Last Theorem and the medieval Arabic transmission. This is an AI language review; native-speaker proofreading is not recorded."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the modern illustrative polynomial label; 4x+20=4 gives x=-4; for a,b not both zero, the gcd divisibility criterion; the 4x+6y=8 example and general solution; Pythagorean examples; and the poem equation x/6+x/12+x/7+5+x/2+4=x. Multiplication by 84 gives 75x+756=84x, hence x=84. The five-year interval before the son’s birth is represented explicitly."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The article contains no executable code blocks. It contains two Mermaid diagrams; their source is included in the article comparison and Hugo emitted two diagram containers, but browser-side Mermaid execution/rendering was not verified."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked 167 localized internal post links across the 13 editions against repository content bundles and locale files; zero missing targets. Checked the in-article links to the cited MacTutor, Cambridge, Oxford and critical-edition sources by opening those references. No exhaustive HTTP/fragment check was run for every other outbound link."
+        }
+      },
+      "summary": "Full AI comparison of post/diophantus/index.id.md against post/diophantus/index.md. All 7 second-level sections and 8 subsections, prose, displayed equations, Mermaid diagram source and localized internal links were reviewed. Corrections and exact normalized file hashes are recorded.",
+      "limitations": [
+        "Reviewer is Codex (AI); native-speaker proofreading remains outstanding for all twelve translations.",
+        "No executable code is present. Mermaid markup was emitted by Hugo, but browser-side rendering was not checked.",
+        "Internal localized post routes were checked against repository bundles. External link response codes and heading fragments were not exhaustively probed.",
+        "The Hugo build succeeded with existing warnings for a missing JSON home layout and missing Portuguese theme UI strings.",
+        "No publication was performed; deployment and post-publication checks remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/diophantus/index.ko.md": {
+      "source": "post/diophantus/index.md",
+      "sourceHash": "9fd2428ed014a665d4bdd295fd2b6232157e9098b798d795cc6d5660639ba1a0",
+      "translationHash": "1b7033bba4c361d6c3f299d5fc2c7345f71ab282a7a4f64b73dbfd4cce33aac4",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all prose sections in this complete edition with the Japanese source, including the historical context, Arithmetica, Diophantine equations, the later AP 14.126 poem, and the Fermat/Wiles chronology. Corrected the conjectural lifespan, unsupported Alexandria/library access and Babylonian-influence claims, Hypatia attribution, problem count scope, and the distinction between the poem’s answer and historical biography."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked mathematical and historical terms for syncopated algebra, indeterminate equations, positive rational solutions, Diophantine equations, Greek Anthology/AP 14.126, Fermat’s Last Theorem and the medieval Arabic transmission. This is an AI language review; native-speaker proofreading is not recorded."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the modern illustrative polynomial label; 4x+20=4 gives x=-4; for a,b not both zero, the gcd divisibility criterion; the 4x+6y=8 example and general solution; Pythagorean examples; and the poem equation x/6+x/12+x/7+5+x/2+4=x. Multiplication by 84 gives 75x+756=84x, hence x=84. The five-year interval before the son’s birth is represented explicitly."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The article contains no executable code blocks. It contains two Mermaid diagrams; their source is included in the article comparison and Hugo emitted two diagram containers, but browser-side Mermaid execution/rendering was not verified."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked 167 localized internal post links across the 13 editions against repository content bundles and locale files; zero missing targets. Checked the in-article links to the cited MacTutor, Cambridge, Oxford and critical-edition sources by opening those references. No exhaustive HTTP/fragment check was run for every other outbound link."
+        }
+      },
+      "summary": "Full AI comparison of post/diophantus/index.ko.md against post/diophantus/index.md. All 7 second-level sections and 8 subsections, prose, displayed equations, Mermaid diagram source and localized internal links were reviewed. Corrections and exact normalized file hashes are recorded.",
+      "limitations": [
+        "Reviewer is Codex (AI); native-speaker proofreading remains outstanding for all twelve translations.",
+        "No executable code is present. Mermaid markup was emitted by Hugo, but browser-side rendering was not checked.",
+        "Internal localized post routes were checked against repository bundles. External link response codes and heading fragments were not exhaustively probed.",
+        "The Hugo build succeeded with existing warnings for a missing JSON home layout and missing Portuguese theme UI strings.",
+        "No publication was performed; deployment and post-publication checks remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/diophantus/index.pt.md": {
+      "source": "post/diophantus/index.md",
+      "sourceHash": "9fd2428ed014a665d4bdd295fd2b6232157e9098b798d795cc6d5660639ba1a0",
+      "translationHash": "7ec15bec5b6f7d6ab7a9277db7d4fc280a0c9ed9988ce3be515b238dca5b35ff",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all prose sections in this complete edition with the Japanese source, including the historical context, Arithmetica, Diophantine equations, the later AP 14.126 poem, and the Fermat/Wiles chronology. Corrected the conjectural lifespan, unsupported Alexandria/library access and Babylonian-influence claims, Hypatia attribution, problem count scope, and the distinction between the poem’s answer and historical biography."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked mathematical and historical terms for syncopated algebra, indeterminate equations, positive rational solutions, Diophantine equations, Greek Anthology/AP 14.126, Fermat’s Last Theorem and the medieval Arabic transmission. This is an AI language review; native-speaker proofreading is not recorded."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the modern illustrative polynomial label; 4x+20=4 gives x=-4; for a,b not both zero, the gcd divisibility criterion; the 4x+6y=8 example and general solution; Pythagorean examples; and the poem equation x/6+x/12+x/7+5+x/2+4=x. Multiplication by 84 gives 75x+756=84x, hence x=84. The five-year interval before the son’s birth is represented explicitly."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The article contains no executable code blocks. It contains two Mermaid diagrams; their source is included in the article comparison and Hugo emitted two diagram containers, but browser-side Mermaid execution/rendering was not verified."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked 167 localized internal post links across the 13 editions against repository content bundles and locale files; zero missing targets. Checked the in-article links to the cited MacTutor, Cambridge, Oxford and critical-edition sources by opening those references. No exhaustive HTTP/fragment check was run for every other outbound link."
+        }
+      },
+      "summary": "Full AI comparison of post/diophantus/index.pt.md against post/diophantus/index.md. All 7 second-level sections and 8 subsections, prose, displayed equations, Mermaid diagram source and localized internal links were reviewed. Corrections and exact normalized file hashes are recorded.",
+      "limitations": [
+        "Reviewer is Codex (AI); native-speaker proofreading remains outstanding for all twelve translations.",
+        "No executable code is present. Mermaid markup was emitted by Hugo, but browser-side rendering was not checked.",
+        "Internal localized post routes were checked against repository bundles. External link response codes and heading fragments were not exhaustively probed.",
+        "The Hugo build succeeded with existing warnings for a missing JSON home layout and missing Portuguese theme UI strings.",
+        "No publication was performed; deployment and post-publication checks remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/diophantus/index.ru.md": {
+      "source": "post/diophantus/index.md",
+      "sourceHash": "9fd2428ed014a665d4bdd295fd2b6232157e9098b798d795cc6d5660639ba1a0",
+      "translationHash": "71ec8f70e700edaa0909bd1bdbe7fe4c628b33cb7b6a99b81f814bd53dafd026",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all prose sections in this complete edition with the Japanese source, including the historical context, Arithmetica, Diophantine equations, the later AP 14.126 poem, and the Fermat/Wiles chronology. Corrected the conjectural lifespan, unsupported Alexandria/library access and Babylonian-influence claims, Hypatia attribution, problem count scope, and the distinction between the poem’s answer and historical biography."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked mathematical and historical terms for syncopated algebra, indeterminate equations, positive rational solutions, Diophantine equations, Greek Anthology/AP 14.126, Fermat’s Last Theorem and the medieval Arabic transmission. This is an AI language review; native-speaker proofreading is not recorded."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the modern illustrative polynomial label; 4x+20=4 gives x=-4; for a,b not both zero, the gcd divisibility criterion; the 4x+6y=8 example and general solution; Pythagorean examples; and the poem equation x/6+x/12+x/7+5+x/2+4=x. Multiplication by 84 gives 75x+756=84x, hence x=84. The five-year interval before the son’s birth is represented explicitly."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The article contains no executable code blocks. It contains two Mermaid diagrams; their source is included in the article comparison and Hugo emitted two diagram containers, but browser-side Mermaid execution/rendering was not verified."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked 167 localized internal post links across the 13 editions against repository content bundles and locale files; zero missing targets. Checked the in-article links to the cited MacTutor, Cambridge, Oxford and critical-edition sources by opening those references. No exhaustive HTTP/fragment check was run for every other outbound link."
+        }
+      },
+      "summary": "Full AI comparison of post/diophantus/index.ru.md against post/diophantus/index.md. All 7 second-level sections and 8 subsections, prose, displayed equations, Mermaid diagram source and localized internal links were reviewed. Corrections and exact normalized file hashes are recorded.",
+      "limitations": [
+        "Reviewer is Codex (AI); native-speaker proofreading remains outstanding for all twelve translations.",
+        "No executable code is present. Mermaid markup was emitted by Hugo, but browser-side rendering was not checked.",
+        "Internal localized post routes were checked against repository bundles. External link response codes and heading fragments were not exhaustively probed.",
+        "The Hugo build succeeded with existing warnings for a missing JSON home layout and missing Portuguese theme UI strings.",
+        "No publication was performed; deployment and post-publication checks remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/diophantus/index.zh-cn.md": {
+      "source": "post/diophantus/index.md",
+      "sourceHash": "9fd2428ed014a665d4bdd295fd2b6232157e9098b798d795cc6d5660639ba1a0",
+      "translationHash": "6ec74b7e2ee9bce48bc842fe275cc06c04a0892b3824e1cf7452ba00237235a3",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all prose sections in this complete edition with the Japanese source, including the historical context, Arithmetica, Diophantine equations, the later AP 14.126 poem, and the Fermat/Wiles chronology. Corrected the conjectural lifespan, unsupported Alexandria/library access and Babylonian-influence claims, Hypatia attribution, problem count scope, and the distinction between the poem’s answer and historical biography."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked mathematical and historical terms for syncopated algebra, indeterminate equations, positive rational solutions, Diophantine equations, Greek Anthology/AP 14.126, Fermat’s Last Theorem and the medieval Arabic transmission. This is an AI language review; native-speaker proofreading is not recorded."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the modern illustrative polynomial label; 4x+20=4 gives x=-4; for a,b not both zero, the gcd divisibility criterion; the 4x+6y=8 example and general solution; Pythagorean examples; and the poem equation x/6+x/12+x/7+5+x/2+4=x. Multiplication by 84 gives 75x+756=84x, hence x=84. The five-year interval before the son’s birth is represented explicitly."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The article contains no executable code blocks. It contains two Mermaid diagrams; their source is included in the article comparison and Hugo emitted two diagram containers, but browser-side Mermaid execution/rendering was not verified."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked 167 localized internal post links across the 13 editions against repository content bundles and locale files; zero missing targets. Checked the in-article links to the cited MacTutor, Cambridge, Oxford and critical-edition sources by opening those references. No exhaustive HTTP/fragment check was run for every other outbound link."
+        }
+      },
+      "summary": "Full AI comparison of post/diophantus/index.zh-cn.md against post/diophantus/index.md. All 7 second-level sections and 8 subsections, prose, displayed equations, Mermaid diagram source and localized internal links were reviewed. Corrections and exact normalized file hashes are recorded.",
+      "limitations": [
+        "Reviewer is Codex (AI); native-speaker proofreading remains outstanding for all twelve translations.",
+        "No executable code is present. Mermaid markup was emitted by Hugo, but browser-side rendering was not checked.",
+        "Internal localized post routes were checked against repository bundles. External link response codes and heading fragments were not exhaustively probed.",
+        "The Hugo build succeeded with existing warnings for a missing JSON home layout and missing Portuguese theme UI strings.",
+        "No publication was performed; deployment and post-publication checks remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/diophantus/index.zh-tw.md": {
+      "source": "post/diophantus/index.md",
+      "sourceHash": "9fd2428ed014a665d4bdd295fd2b6232157e9098b798d795cc6d5660639ba1a0",
+      "translationHash": "74bc5103522744ab7ea734c72f7d4e95acbaa87f8e07610c07e372cea8a1aa48",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all prose sections in this complete edition with the Japanese source, including the historical context, Arithmetica, Diophantine equations, the later AP 14.126 poem, and the Fermat/Wiles chronology. Corrected the conjectural lifespan, unsupported Alexandria/library access and Babylonian-influence claims, Hypatia attribution, problem count scope, and the distinction between the poem’s answer and historical biography."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked mathematical and historical terms for syncopated algebra, indeterminate equations, positive rational solutions, Diophantine equations, Greek Anthology/AP 14.126, Fermat’s Last Theorem and the medieval Arabic transmission. This is an AI language review; native-speaker proofreading is not recorded."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the modern illustrative polynomial label; 4x+20=4 gives x=-4; for a,b not both zero, the gcd divisibility criterion; the 4x+6y=8 example and general solution; Pythagorean examples; and the poem equation x/6+x/12+x/7+5+x/2+4=x. Multiplication by 84 gives 75x+756=84x, hence x=84. The five-year interval before the son’s birth is represented explicitly."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The article contains no executable code blocks. It contains two Mermaid diagrams; their source is included in the article comparison and Hugo emitted two diagram containers, but browser-side Mermaid execution/rendering was not verified."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked 167 localized internal post links across the 13 editions against repository content bundles and locale files; zero missing targets. Checked the in-article links to the cited MacTutor, Cambridge, Oxford and critical-edition sources by opening those references. No exhaustive HTTP/fragment check was run for every other outbound link."
+        }
+      },
+      "summary": "Full AI comparison of post/diophantus/index.zh-tw.md against post/diophantus/index.md. All 7 second-level sections and 8 subsections, prose, displayed equations, Mermaid diagram source and localized internal links were reviewed. Corrections and exact normalized file hashes are recorded.",
+      "limitations": [
+        "Reviewer is Codex (AI); native-speaker proofreading remains outstanding for all twelve translations.",
+        "No executable code is present. Mermaid markup was emitted by Hugo, but browser-side rendering was not checked.",
+        "Internal localized post routes were checked against repository bundles. External link response codes and heading fragments were not exhaustively probed.",
+        "The Hugo build succeeded with existing warnings for a missing JSON home layout and missing Portuguese theme UI strings.",
+        "No publication was performed; deployment and post-publication checks remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    }
+  },
+  "sources": [
+    {
+      "title": "Diophantus biography and chronology",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Diophantus/"
+    },
+    {
+      "title": "The Arithmetical Poems in AP 14",
+      "url": "https://www.cambridge.org/core/books/poetry-and-number-in-graecoroman-antiquity/arithmetical-poems-in-ap-14/7E6F138C7C2FA3AFCF9C61F2428F2D3B"
+    },
+    {
+      "title": "The Greek Anthology: from Meleager to Planudes",
+      "url": "https://academic.oup.com/book/47274"
+    },
+    {
+      "title": "The Arithmetica of Diophantus: A Complete Translation and Commentary",
+      "url": "https://api.pageplace.de/preview/DT0400.9781351694971_A43413058/preview-9781351694971_A43413058.pdf#page=27"
+    }
+  ],
+  "build": {
+    "date": "2026-12-16",
+    "reviewer": "Codex (AI)",
+    "reviewKind": "ai",
+    "command": "hugo --contentDir <temporary content directory containing these five reviewed article bundles> --destination <temporary output> --minify --disableKinds home,section,taxonomy,term,RSS,sitemap,robotsTXT",
+    "hugoVersion": "0.139.0 extended windows/amd64",
+    "result": "success",
+    "generatedLocalizedArticlePages": 13,
+    "staticHtmlChecks": "All pages passed language, canonical, 14 unique hreflang and target, image-alt, duplicate-ID, and replacement-character checks.",
+    "evidence": "docs/translation-review/post/diophantus/render-2026-12-16.json",
+    "limitations": [
+      "Build contained five isolated article bundles; not a full production-site build.",
+      "No browser, assistive-technology, deployed-page, or post-publication review was performed."
+    ]
+  }
+}

@@ -1,6 +1,5 @@
 ---
 title: "Diophantus: Bapak Aljabar dan Warisan Besarnya"
-date: "2026-09-24T19:44:38+09:00"
 description: "Penjelasan mendetail tentang kehidupan matematikawan Yunani kuno Diophantus, mahakaryanya 'Arithmetica', persamaan Diophantine, dan misteri yang tersembunyi di batu nisannya."
 slug: "diophantus"
 date: 2026-09-20T18:40:00+09:00
@@ -15,52 +14,50 @@ tags:
 
 ## 1. Pendahuluan
 
-Dalam sejarah matematika, ada sosok yang dikenal sebagai "Bapak Aljabar". Sosok tersebut adalah **[Diophantus](https://kenji.blog/id/p/diophantus/)** (Diophantus dari Alexandria), yang aktif di Alexandria kuno. Karya utamanya, *Arithmetica*, memiliki pengaruh besar pada matematikawan selanjutnya di dunia Islam dan matematikawan di Eropa zaman Renaisans. Khususnya, "[Teorema Terakhir Fermat](/id/p/fermats-last-theorem/)", yang ditulis [Pierre de Fermat](https://kenji.blog/id/p/fermat/) di pinggir halaman *Arithmetica*, sangatlah terkenal.
+Diophantus terkadang disebut sebagai bapak aljabar. Ia adalah matematikawan kuno yang aktif di Alexandria. Karyanya, *Arithmetica*, memengaruhi perkembangan matematika di dunia Islam dan Eropa pada masa Renaisans. Catatan pinggir Fermat yang terkenal di dalam buku itu berkaitan dengan pernyataan yang kemudian dikenal sebagai Teorema Terakhir Fermat.
 
-Dalam artikel ini, kita akan menggali lebih dalam kehidupan [Diophantus](https://kenji.blog/id/p/diophantus/), pencapaian matematikanya, rincian mahakaryanya *Arithmetica*, dan "persamaan Diophantine" yang menyandang namanya. Selain itu, kita juga akan mengungkap misteri "batu nisan" (epitaph) miliknya, yang dari situ umur hidupnya dapat disimpulkan.
+Artikel ini membahas konteks Diophantus, *Arithmetica*, dan persamaan yang dinamai menurutnya. Artikel ini juga meninjau puisi matematika dari masa kemudian yang sering disebut “epitaf”-nya. Teka-tekinya menghasilkan jawaban 84, tetapi angka itu bukan bukti sejarah tentang usia Diophantus yang sebenarnya.
 
 ## 2. Kehidupan [Diophantus](https://kenji.blog/id/p/diophantus/) dan Latar Belakang Sejarah
 
-### 2.1 Kehidupan yang Diselimuti Misteri
+### 2.1
 
-Hampir tidak ada catatan akurat yang tersisa mengenai kapan [Diophantus](https://kenji.blog/id/p/diophantus/) lahir atau kapan ia meninggal. Umumnya, diyakini bahwa ia aktif di Alexandria, Mesir sekitar abad ke-3 M (antara 200 dan 284 M). Dari tanggal tokoh-tokoh yang ia sebutkan (seperti Hypsicles), kita tahu bahwa itu setelah 150 SM, dan karena Theon dari Alexandria (abad ke-4 M) menyebutkan [Diophantus](https://kenji.blog/id/p/diophantus/), sudah pasti sebelum 364 M. Sejarawan modern memperkirakan ia berjaya sekitar tahun 250 M.
+Tidak ada sumber sezaman yang memastikan tanggal lahir atau wafat Diophantus. Ia biasanya ditempatkan di Aleksandria pada abad ketiga Masehi, tetapi kronologinya tidak pasti; “200–284” adalah dugaan, bukan rentang hidup yang terdokumentasi. Rujukan kepada Hypsicles dan Theon hanya memberi petunjuk waktu secara umum. [MacTutor](https://mathshistory.st-andrews.ac.uk/Biographies/Diophantus/) menjelaskan ketidakpastian ini.
 
 ### 2.2 Budaya Helenistik dan Alexandria
 
-Pada saat itu, Alexandria adalah pusat budaya dan pembelajaran Helenistik, membanggakan perpustakaan raksasa (Perpustakaan Alexandria) dan berfungsi sebagai pusat pengetahuan tempat banyak sarjana berkumpul. Di kota ini di mana pengetahuan dari Yunani, Mesir, Babilonia, dan bahkan India bersilangan, [Diophantus](https://kenji.blog/id/p/diophantus/) diperkirakan memiliki akses ke warisan matematika masa lalu yang luas. Berbeda dengan tradisi geometris yang dibangun oleh matematikawan besar Yunani seperti Euclid, Archimedes, dan Apollonius, beberapa teori menunjukkan bahwa [Diophantus](https://kenji.blog/id/p/diophantus/) sangat dipengaruhi oleh pendekatan aljabar dari Babilonia.
+Alexandria merupakan pusat keilmuan penting pada masa Helenistik dan Romawi. Namun, tidak ada bukti bahwa Diophantus menggunakan Perpustakaan Besar atau catatan tentang sarjana dan teks yang ia pelajari. Pengaruh Babilonia adalah hipotesis yang dibahas para sejarawan, bukan fakta pasti tentang pendidikannya.
 
 ```mermaid
 timeline
     title "Garis Waktu Sejarah Terkait dengan Diophantus"
     "Abad ke-3 SM" : "Euclid menulis 'Elements'"
     "Abad ke-3 M" : "Diophantus aktif di Alexandria" : "Menulis karya utamanya 'Arithmetica'"
-    "Akhir Abad ke-4 M" : "Hypatia menulis komentar tentang 'Arithmetica'"
+    "Akhir abad ke-4 M" : "Sumber belakangan mengaitkan komentar dengan Hypatia; atribusi diperdebatkan"
     "Abad ke-7 M" : "Penaklukan Islam di Alexandria"
     "Abad ke-9 M" : "Terjemahan ke dalam bahasa Arab mengalami kemajuan"
     "Abad ke-17 M" : "Fermat membaca terjemahan Latin 'Arithmetica'"
-    "1995" : "Andrew Wiles membuktikan Teorema Terakhir Fermat"
+    "1993–1995" : "Wiles mengumumkan, memperbaiki, dan menerbitkan bukti bersama Taylor"
 ```
 
 ## 3. Dampak Mahakaryanya *Arithmetica*
 
 Pencapaian terbesar [Diophantus](https://kenji.blog/id/p/diophantus/) adalah bukunya *Arithmetica*, yang dikatakan terdiri dari 13 volume. Sayangnya, hanya enam di antaranya yang bertahan dalam bahasa Yunani hingga saat ini, dan empat lagi telah ditemukan dalam terjemahan bahasa Arab.
 
-### 3.1 Fajar Aljabar Simbolik
+### 3.1
 
-Aspek terobosan dari *Arithmetica* adalah penggunaannya akan **simbol-simbol** untuk merepresentasikan sesuatu yang tidak diketahui (variabel), pangkatnya (kuadrat, kubik, dll.), dan operasi (penambahan, pengurangan, persamaan, dll.). Dalam matematika Yunani sebelum dirinya (seperti [Euclid](https://kenji.blog/id/p/euclid/)), masalah matematika sebagian besar digambarkan menggunakan bangun geometri dan dijelaskan dengan kata-kata (ini disebut aljabar retorika). Namun, [Diophantus](https://kenji.blog/id/p/diophantus/) memungkinkan penanganan persamaan yang lebih abstrak dan kompleks dengan menyimbolkan ekspresi matematika (fase transisi yang disebut aljabar sinkopasi).
-
-Ia menggunakan simbol khusus (setara dengan $x$ modern) untuk merepresentasikan variabel, dan memberikan notasi unik pada konstanta dan kebalikan dari variabel.
+Diophantus memakai singkatan untuk peubah tak diketahui dan pangkat-pangkatnya; karena itu metodenya sering disebut aljabar sinkopasi. Persamaan di bawah ini hanyalah contoh polinomial modern, bukan persamaan yang ditemukan dalam karya Diophantus yang tersisa.
 
 $$
-\text{Contoh polinomial [Diophantus](https://kenji.blog/id/p/diophantus/) (notasi modern):} \\
 3x^3 - 2x^2 + 5x - 1 = 0
 $$
 
-### 3.2 Masalah yang Ditangani dan Solusi Rasional
 
-*Arithmetica* berisi sekitar 130 masalah mengenai sistem persamaan linear, persamaan kuadrat, dan bahkan persamaan derajat tinggi. Fitur utama dari masalah-masalah ini adalah, tidak seperti matematikawan modern yang mencari solusi bilangan riil atau kompleks, ia terutama mencari **solusi bilangan rasional (pecahan positif atau bilangan bulat)**. Konsep bilangan negatif, nol, dan bilangan irasional belum sepenuhnya terbentuk pada masa itu, dan ia tidak mengakuinya sebagai solusi. Baginya, "angka" berarti bilangan rasional positif.
+### 3.2
 
-Misalnya, ketika [Diophantus](https://kenji.blog/id/p/diophantus/) menemukan persamaan seperti $4x + 20 = 4$, ia menganggapnya "absurd" (konyol) karena solusinya akan menjadi bilangan negatif ($x = -4$).
+*Arithmetica* memuat soal persamaan tertentu dan tak tentu. Jumlahnya bergantung pada cara teks dikelompokkan; sekitar 130 soal tak tentu adalah perkiraan yang sering dikutip, bukan jumlah seluruh soal dalam karya itu. Diophantus terutama mencari solusi rasional positif. Perlakuannya terhadap jawaban negatif, nol, dan bilangan irasional perlu dipahami dalam konteks kuno, bukan disamakan dengan matematika modern. Lihat [MacTutor](https://mathshistory.st-andrews.ac.uk/Biographies/Diophantus/).
+
+Sebagai ilustrasi modern, persamaan $4x+20=4$ memiliki solusi $x=-4$. Tidak ada sumber yang menunjukkan bahwa Diophantus pernah mengajukan soal ini; contoh ini hanya memperlihatkan bahwa solusi negatif berada di luar jenis solusi rasional positif yang terutama ia cari.
 
 ## 4. Persamaan Diophantine
 
@@ -74,7 +71,7 @@ $$
 ax + by = c \quad (a, b, c \text{ adalah bilangan bulat})
 $$
 
-Kondisi yang diperlukan dan cukup agar persamaan ini memiliki solusi bilangan bulat $(x, y)$ adalah bahwa faktor persekutuan terbesar (FPB) dari $a$ dan $b$, $\gcd(a, b)$, membagi habis $c$ (Identitas Bézout).
+Diasumsikan bahwa $a$ dan $b$ tidak keduanya nol. Kondisi yang diperlukan dan cukup agar persamaan ini memiliki solusi bilangan bulat $(x, y)$ adalah bahwa faktor persekutuan terbesar (FPB) dari $a$ dan $b$, $\gcd(a, b)$, membagi habis $c$ (Identitas Bézout).
 
 **Contoh:**
 Perhatikan persamaan $4x + 6y = 8$.
@@ -96,7 +93,7 @@ Di bagian pinggir di sebelah masalah ini, [Pierre de Fermat](https://kenji.blog/
 
 > "Tidak mungkin untuk memisahkan bilangan pangkat tiga menjadi dua bilangan pangkat tiga, atau pangkat empat menjadi dua bilangan pangkat empat, atau secara umum, setiap pangkat yang lebih tinggi dari pangkat dua, menjadi dua pangkat yang sama. Saya telah menemukan bukti yang benar-benar menakjubkan dari hal ini, yang mana pinggir halaman ini terlalu sempit untuk memuatnya."
 
-Ini adalah **[Teorema Terakhir Fermat](https://kenji.blog/id/p/fermats-last-theorem/)** yang terkenal (bahwa $x^n + y^n = z^n \ (n \ge 3)$ tidak memiliki solusi bilangan bulat positif). Teorema ini terus menolak tantangan matematikawan jenius di seluruh dunia selama sekitar 350 tahun setelah diajukan, sampai akhirnya dibuktikan oleh [Andrew Wiles](/id/p/wiles/) pada tahun 1995. Tanpa buku [Diophantus](https://kenji.blog/id/p/diophantus/), drama besar ini mungkin tidak akan pernah terjadi.
+**[Teorema Terakhir Fermat](https://kenji.blog/id/p/fermats-last-theorem/)**: untuk $n>2$, persamaan $x^n+y^n=z^n$ tidak memiliki solusi bilangan bulat positif. Andrew Wiles mengumumkan pembuktian pada 1993; setelah ditemukan celah, ia memperbaikinya bersama Richard Taylor. Versi final diterbitkan pada 1995. Lebih dari 350 tahun berlalu antara catatan Fermat dan penerbitan pembuktiannya.
 
 ```mermaid
 graph TD
@@ -108,9 +105,9 @@ graph TD
     B --> G["Penyelesaian via Algoritma Euclidean"]
 ```
 
-## 5. Batu Nisan (Epitaph) [Diophantus](https://kenji.blog/id/p/diophantus/)
+## 5.
 
-Petunjuk yang paling menarik, dan mungkin satu-satunya yang spesifik untuk memahami kehidupan [Diophantus](https://kenji.blog/id/p/diophantus/), adalah teka-teki aljabar yang konon diukir di batu nisannya. Ini dicatat dalam *Greek Anthology* yang disusun oleh Metrodorus sekitar abad ke-5, dan memungkinkan seseorang untuk menyimpulkan umur [Diophantus](https://kenji.blog/id/p/diophantus/) dengan memecahkan persamaan linear.
+“Epitaf Diophantus” yang disebut-sebut tidak membuktikan lokasi makam atau usia hidupnya. Itu adalah puisi matematika dari masa kemudian, tercatat sebagai *Antologi Yunani* 14.126 dan secara tradisional dikaitkan dengan Metrodorus. Kompilasi utama antologi tersebut dikaitkan dengan Constantine Cephalas sekitar tahun 900. Puisi itu merupakan teka-teki tentang kehidupan, bukan kisah autobiografis. [Kajian akademis](https://www.cambridge.org/core/books/poetry-and-number-in-graecoroman-antiquity/arithmetical-poems-in-ap-14/7E6F138C7C2FA3AFCF9C61F2428F2D3B) membahasnya sebagai karya puitis belakangan.
 
 ### 5.1 Isi Batu Nisan
 
@@ -122,65 +119,31 @@ Petunjuk yang paling menarik, dan mungkin satu-satunya yang spesifik untuk memah
 > Namun sayang, sang putra meninggal pada separuh usia ayahnya.
 > Empat tahun setelah kematian putranya, ia pun menghembuskan napas terakhirnya dalam kesedihan.
 
-### 5.2 Penyelesaian dengan Persamaan
+### 5.2 Penyelesaian melalui Persamaan
 
-Jika kita memisalkan $x$ sebagai umur [Diophantus](https://kenji.blog/id/p/diophantus/) (tahun-tahun ia hidup), teks di atas dapat dinyatakan sebagai persamaan berikut:
-
-$$
-\frac{x}{6} + \frac{x}{12} + \frac{x}{7} + 5 + \frac{x}{2} + 4 = x
-$$
-
-Mari kita selesaikan persamaan ini.
-
-Pertama, carilah kelipatan persekutuan terkecil (KPK) dari penyebut pecahan tersebut. KPK dari 6, 12, 7, dan 2 adalah 84.
-Kalikan kedua ruas dengan 84.
+Dalam cerita puisi, misalkan usia totalnya $x$. Tahap-tahapnya dinyatakan dengan:
 
 $$
-14x + 7x + 12x + 420 + 42x + 336 = 84x
+\frac{x}{6}+\frac{x}{12}+\frac{x}{7}+5+\frac{x}{2}+4=x
 $$
 
-Gabungkan suku-suku $x$.
+KPK penyebutnya adalah 84, sehingga:
 
 $$
-(14 + 7 + 12 + 42)x + (420 + 336) = 84x \\
-75x + 756 = 84x
+14x+7x+12x+420+42x+336=84x \\
+75x+756=84x \\
+756=9x \\
+x=84
 $$
 
-Kumpulkan $x$ di ruas kanan.
+Jadi, usia 84 tahun berlaku di dalam alur puisi: ia menikah pada usia 33, putranya lahir lima tahun kemudian dan hidup 42 tahun, lalu Diophantus meninggal empat tahun setelah putranya. Ini bukan bukti sejarah tentang usia Diophantus yang sebenarnya.
 
-$$
-756 = 84x - 75x \\
-756 = 9x
-$$
+## 6.
 
-Bagi kedua ruas dengan 9.
+Karya-karya Diophantus dilestarikan dan dipelajari di dunia Bizantium dan Islam. *Suda*, sumber yang lebih kemudian, menghubungkan Hypatia dengan komentar atas *Arithmetica*, tetapi atribusi ini diperdebatkan dan komentarnya tidak bertahan.
 
-$$
-x = 84
-$$
-
-Oleh karena itu, kita dapat melihat bahwa [Diophantus](https://kenji.blog/id/p/diophantus/) meninggal pada usia **84** tahun. Mengingat angka harapan hidup rata-rata pada masa itu, ia berumur sangat panjang. Garis waktu kehidupannya adalah sebagai berikut:
-
-- Masa kecil: $84 \times \frac{1}{6} = 14$ tahun (usia 0-14)
-- Masa muda: $84 \times \frac{1}{12} = 7$ tahun (usia 14-21)
-- Sampai menikah: $84 \times \frac{1}{7} = 12$ tahun (usia 21-33)
-- Kelahiran putra: 5 tahun setelah menikah (33 + 5 = 38 tahun)
-- Umur putra: $84 \times \frac{1}{2} = 42$ tahun
-- Kematian putra: saat [Diophantus](https://kenji.blog/id/p/diophantus/) berusia 80 tahun (38 + 42 = 80 tahun)
-- Kematian [Diophantus](https://kenji.blog/id/p/diophantus/): 4 tahun setelah kematian putra (80 + 4 = 84 tahun)
-
-## 6. Pengaruh pada Generasi Selanjutnya dan Warisan
-
-Karya-karya [Diophantus](https://kenji.blog/id/p/diophantus/) sempat hilang di dunia Eropa Barat bersama dengan kemunduran Kekaisaran Romawi. Namun, karya-karya tersebut dilestarikan dan dipelajari dengan cermat di Kekaisaran Romawi Timur (Bizantium) dan dunia Islam. Pada akhir abad ke-4, Hypatia dari Alexandria konon telah menulis komentar tentang *Arithmetica*.
-
-Secara khusus, matematikawan di Bagdad pada abad ke-9 menerjemahkan *Arithmetica* ke dalam bahasa Arab, yang sangat berkontribusi pada perkembangan aljabar Islam. Matematikawan Islam seperti Al-Karaji mengadopsi dan mengembangkan metode [Diophantus](https://kenji.blog/id/p/diophantus/) lebih lanjut.
-
-Pada abad ke-16, ketika karya klasik Yunani ditemukan kembali di Eropa zaman Renaisans, *Arithmetica* diterjemahkan ke dalam bahasa Latin. Edisi dwibahasa Yunani dan Latin yang diterbitkan oleh [Claude Gaspard Bachet](https://kenji.blog/id/p/bachet/) de Méziriac pada tahun 1621 dibaca secara luas. Edisi Bachet dari *Arithmetica* inilah yang dipelajari [Fermat](https://kenji.blog/id/p/fermat/) dengan saksama, yang memicu terbukanya pintu baru dalam matematika.
-
-Teori persamaan Diophantine kemudian dipelajari secara mendalam oleh para raksasa seperti [Leonhard Euler](https://kenji.blog/id/p/euler/), [Joseph-Louis Lagrange](/id/p/lagrange/), dan [Carl Friedrich Gauss](/id/p/gauss/). Penelitian mereka berkembang menjadi bidang matematika modern yang luas, yaitu "teori bilangan aljabar" dan "geometri aljabar". Masalah ke-10 dari 23 masalah Hilbert adalah "menemukan algoritma umum untuk menentukan apakah persamaan Diophantine tertentu dapat diselesaikan", dan pada tahun 1970 Yuri Matiyasevich membuktikan bahwa "algoritma semacam itu tidak ada". Nama [Diophantus](https://kenji.blog/id/p/diophantus/) terukir dalam-dalam di garda terdepan matematika modern.
+Empat buku *Arithmetica* (IV–VII) bertahan dalam terjemahan Arab abad pertengahan yang dikaitkan dengan Qusta ibn Luqa. Rincian transmisi naskahnya masih dikaji. Lihat [kajian kritis modern](https://api.pageplace.de/preview/DT0400.9781351694971_A43413058/preview-9781351694971_A43413058.pdf#page=27).
 
 ## 7. Kesimpulan
 
-[Diophantus](https://kenji.blog/id/p/diophantus/) adalah seorang pelopor yang meletakkan dasar-dasar aljabar modern dengan menggunakan simbol untuk ekspresi matematika dan menangani variabel (sesuatu yang tidak diketahui). *Arithmetica* yang ia tinggalkan bukan sekadar kumpulan teka-teki atau masalah perhitungan, tetapi berisi wawasan mendalam tentang sifat-sifat angka. Masalah yang ia sajikan terus memesona matematikawan selama ribuan tahun dan telah menjadi kekuatan pendorong yang sangat menggerakkan sejarah matematika.
-
-Batu nisannya, yang secara diam-diam menceritakan kisah hidup 84 tahun melalui rumus-rumus, mengajarkan kepada kita keindahan universal matematika dan pengejaran kebenaran abadi. [Diophantus](https://kenji.blog/id/p/diophantus/) benar-benar dapat disebut sebagai tokoh besar yang meletakkan landasan pertama dari bangunan agung aljabar.
+Diophantus adalah matematikawan penting pada zaman kuno. Karyanya tentang masalah bilangan rasional memengaruhi perkembangan aljabar dan teori bilangan sesudahnya. Jawaban “84” berasal dari puisi belakangan dan tidak membuktikan usia hidup Diophantus.

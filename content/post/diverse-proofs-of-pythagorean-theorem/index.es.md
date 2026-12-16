@@ -15,13 +15,9 @@ tags:
 
 ## Introducción
 
-Uno de los teoremas más famosos de las matemáticas, y uno de los que cuenta con mayor número de demostraciones, es el **Teorema de [Pitágoras](/es/p/pythagoras/)**. Este teorema, que describe la relación entre los tres lados de un triángulo rectángulo, lleva el nombre del antiguo filósofo griego [Pitágoras](/es/p/pythagoras/), aunque ya se conocía en Babilonia, China y otros lugares mucho antes de su época.
+El teorema de Pitágoras relaciona las longitudes de los lados de un triángulo rectángulo. [Los registros babilónicos](https://plato.stanford.edu/archives/sum2022/entries/pythagoras/) incluyen ejemplos de ternas enteras que hoy se llaman ternas pitagóricas, pero no sabemos quién formuló o demostró primero la relación general. La proposición I.47 de los *Elementos* de Euclides es una demostración sistemática antigua que se conserva.
 
-La afirmación del teorema es muy simple. Cuando la longitud de la hipotenusa de un triángulo rectángulo es $c$, y las longitudes de los otros dos catetos son $a$ y $b$, se cumple la siguiente relación:
-
-$$ a^2 + b^2 = c^2 $$
-
-Sorprendentemente, existen cientos de formas diferentes de demostrar esta fórmula matemática aparentemente simple. En este artículo, exploraremos las profundidades de este teorema desde diversas perspectivas, que van desde las demostraciones geométricas clásicas y los enfoques algebraicos hasta una demostración de un presidente estadounidense y una demostración intuitiva del joven Albert Einstein.
+Este artículo presenta la prueba de áreas de Euclides, una prueba con triángulos semejantes, la prueba del trapecio de James Garfield y una reconstrucción inspirada en el recuerdo de Einstein. El número de pruebas conocidas depende de cómo se cuenten sus variantes; «cientos» no es un total definitivo.
 
 ```mermaid
 graph TD
@@ -43,9 +39,9 @@ El antiguo matemático griego [Euclides](https://kenji.blog/es/p/euclid/) propor
 
 Dibuje tres cuadrados, cada uno utilizando uno de los lados del triángulo rectángulo como lado. La demostración utiliza la congruencia de los triángulos y la equivalencia de áreas para mostrar que el área del cuadrado más grande (el de la hipotenusa $c$) es igual a la suma de las áreas de los otros dos cuadrados (en los catetos $a$ y $b$).
 
-1. Trace una perpendicular desde el vértice del ángulo recto a la hipotenusa, dividiendo el cuadrado de la hipotenusa en dos rectángulos.
-2. Demuestre que el área del cuadrado pequeño $a^2$ es igual al área de uno de los rectángulos divididos utilizando transformaciones de cizalladura (transformaciones que conservan el área).
-3. De forma similar, demuestre que el área del cuadrado mediano $b^2$ es igual al área del otro rectángulo.
+1. Trace por el vértice del ángulo recto una recta paralela a un lado del cuadrado construido sobre la hipotenusa. Así, el cuadrado queda dividido en dos paralelogramos.
+2. En la demostración de Euclides, la congruencia de triángulos permite mostrar que el área del cuadrado pequeño $a^2$ es igual a la del paralelogramo correspondiente.
+3. De forma análoga, el área del cuadrado mediano $b^2$ es igual a la del otro paralelogramo.
 4. Como resultado, $a^2 + b^2$ coincide exactamente con el área del cuadrado grande $c^2$.
 
 Aunque este método parece complejo debido a las numerosas líneas auxiliares, es una demostración profundamente bella que se completa enteramente mediante geometría pura.
@@ -93,9 +89,9 @@ Por lo tanto, el teorema queda demostrado. Este enfoque demuestra de manera bril
 
 ## 3. Demostración del presidente James A. Garfield
 
-Sorprendentemente, James A. Garfield, el vigésimo presidente de los Estados Unidos, demostró este teorema utilizando su propio enfoque único en 1876. Utilizó el **área de un trapecio**.
+James A. Garfield fue un político que más tarde se convirtió en el vigésimo presidente de Estados Unidos. En 1876, cuando era congresista, se publicó una demostración suya que calcula de dos maneras el área de un trapecio. A continuación se muestran la disposición y los cálculos. Véase [la explicación de la Mathematical Association of America](https://old.maa.org/press/periodicals/convergence/mathematical-treasure-james-a-garfields-proof-of-the-pythagorean-theorem).
 
-### Enfoque utilizando un trapecio
+Garfield coloca dos triángulos rectángulos congruentes dentro de un trapecio de modo que encierren un triángulo rectángulo isósceles cuyos catetos son las hipotenusas $c$. Los lados paralelos del trapecio miden $a$ y $b$, y su altura es $a+b$.
 
 Coloque dos triángulos rectángulos congruentes (con longitudes de lado $a, b, c$) en línea recta a lo largo de un solo eje y conecte sus vértices para formar un trapecio.
 
@@ -125,43 +121,32 @@ La demostración de Garfield, creada por alguien que era a la vez político y un
 
 ---
 
-## 4. Demostración de Albert Einstein mediante análisis dimensional
+## 4. Reconstrucción de la prueba de Einstein mediante semejanza y razones de áreas
 
-Se dice que Albert Einstein, el mayor físico del siglo XX, también demostró el teorema de [Pitágoras](/es/p/pythagoras/) a su manera durante su infancia. Su enfoque utilizó el concepto de **análisis dimensional**, un método altamente intuitivo característico de un físico.
+### De la semejanza a la razón de áreas
 
-### Idea del análisis dimensional
+En sus notas autobiográficas, Einstein recordó que hacia los doce años encontró por su cuenta una «demostración» del teorema de [Pitágoras](/es/p/pythagoras/) usando triángulos semejantes. Sin embargo, no dejó escrita la demostración. Lo que sigue es una reconstrucción habitual basada en semejanza y razones de áreas, no una copia verificada de la prueba original de Einstein. Véase [esta explicación de la reconstrucción](https://www.newyorker.com/tech/annals-of-technology/einsteins-first-proof-pythagorean-theorem).
 
-El área $E$ de cualquier triángulo rectángulo es proporcional al cuadrado de la longitud de su hipotenusa $c$. Esto se debe a que el área tiene la dimensión de "longitud al cuadrado" y una vez que se determina la forma (ángulos) del triángulo, su tamaño queda definido unívocamente por el cuadrado de un único parámetro de longitud (en este caso, la hipotenusa).
+Desde el vértice del ángulo recto de un triángulo rectángulo, tracemos la altura a la hipotenusa. Así, el triángulo original queda dividido en dos triángulos rectángulos más pequeños, y los tres son semejantes.
 
-Por lo tanto, el área $E$ se puede expresar utilizando una constante de proporcionalidad desconocida $m$ de la siguiente manera:
+En triángulos semejantes, la razón entre el área del triángulo y la del cuadrado construido sobre su hipotenusa es la misma. Llamemos $f$ a esa razón positiva. Las áreas de los triángulos cuyas hipotenusas miden $c$, $a$ y $b$ son entonces $fc^2$, $fa^2$ y $fb^2$.
 
-$$ E = m \cdot c^2 $$
+El área del triángulo grande es la suma de las áreas de los dos pequeños, así que
 
-Ahora, de manera similar a la demostración que utiliza la semejanza mencionada anteriormente, trace una perpendicular desde el vértice del ángulo recto a la hipotenusa para dividir el triángulo original en dos triángulos rectángulos más pequeños. Como estos triángulos más pequeños son semejantes al original, sus hipotenusas son $a$ y $b$ respectivamente.
+$$
+fc^2=fa^2+fb^2
+$$
 
-Por lo tanto, las áreas $E_a$ y $E_b$ de estos dos triángulos más pequeños también se pueden expresar utilizando la misma constante de proporcionalidad $m$:
+Al dividir entre $f$, obtenemos
 
-$$ E_a = m \cdot a^2 $$
-$$ E_b = m \cdot b^2 $$
+$$
+c^2=a^2+b^2
+$$
 
-Dado que el área del triángulo grande original es igual a la suma de las áreas de los dos triángulos más pequeños:
-
-$$ E = E_a + E_b $$
-
-Sustituyendo las ecuaciones anteriores en esto se obtiene:
-
-$$ m \cdot c^2 = m \cdot a^2 + m \cdot b^2 $$
-
-Dividiendo ambos lados por la constante común $m$ se obtiene la relación:
-
-$$ c^2 = a^2 + b^2 $$
-
-Esta demostración no se dedujo jugando con fórmulas, sino a partir de una **intuición de dimensiones físicas**, lo que ofrece un vistazo al extraordinario genio de Einstein.
+El razonamiento usa la misma razón de áreas para triángulos semejantes y la aditividad del área; el análisis dimensional por sí solo no basta para establecer esa razón.
 
 ---
 
 ## Conclusión
 
-El teorema de [Pitágoras](/es/p/pythagoras/) no es simplemente una fórmula matemática que deba memorizarse. Es un maravilloso ejemplo de la esencia de las matemáticas, que se puede abordar desde **diversas perspectivas**, que incluyen rompecabezas geométricos, la manipulación de ecuaciones algebraicas e incluso el concepto físico de dimensiones.
-
-Más allá de las cuatro demostraciones presentadas aquí, existen innumerables enfoques en todo el mundo, como una demostración de Leonardo da Vinci y demostraciones que utilizan origami. Por supuesto, intente explorar nuevos métodos de demostración por su cuenta. El mundo de las matemáticas siempre está lleno de nuevos descubrimientos.
+El teorema de Pitágoras puede demostrarse con ideas distintas, como las áreas de cuadrados, los triángulos semejantes y la comparación de áreas en un trapecio. La sección sobre Einstein es una reconstrucción inspirada en sus recuerdos, no una prueba original suya que se conserve. El número de demostraciones depende de cómo se cuenten las variantes. Compararlas permite ver una misma relación desde distintas perspectivas matemáticas.

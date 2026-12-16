@@ -15,13 +15,9 @@ tags:
 
 ## Introdução
 
-Um dos teoremas mais famosos da matemática, e um dos que tem mais provas numerosas, é o **Teorema de [Pitágoras](/pt/p/pythagoras/)**. Este teorema, que descreve a relação entre os três lados de um triângulo retângulo, leva o nome do antigo filósofo grego [Pitágoras](/pt/p/pythagoras/), embora fosse conhecido na Babilônia, na China e em outros lugares muito antes de sua época.
+O teorema de Pitágoras relaciona os comprimentos dos lados de um triângulo retângulo. [Registos babilónicos](https://plato.stanford.edu/archives/sum2022/entries/pythagoras/) incluem exemplos de ternos inteiros hoje chamados ternos pitagóricos, mas não sabemos quem formulou ou demonstrou primeiro a relação geral. A proposição I.47 dos *Elementos* de Euclides é uma demonstração sistemática antiga que chegou até nós.
 
-A afirmação do teorema é muito simples. Quando o comprimento da hipotenusa de um triângulo retângulo é $c$, e os comprimentos dos outros dois lados são $a$ e $b$, a seguinte relação é válida:
-
-$$ a^2 + b^2 = c^2 $$
-
-Surpreendentemente, existem centenas de maneiras diferentes de provar essa fórmula matemática aparentemente simples. Neste artigo, exploraremos as profundezas deste teorema de diversas perspectivas, variando de provas geométricas clássicas e abordagens algébricas a uma prova de um presidente americano e uma prova intuitiva de um jovem Albert Einstein.
+Este artigo apresenta a prova de áreas de Euclides, uma prova por semelhança, a prova do trapézio de James Garfield e uma reconstrução inspirada nas recordações de Einstein. O número de provas conhecidas depende de como se contam as variantes; “centenas” não é um total definitivo.
 
 ```mermaid
 graph TD
@@ -43,16 +39,16 @@ O antigo matemático grego [Euclides](https://kenji.blog/pt/p/euclid/) forneceu 
 
 Desenhe três quadrados, cada um usando um dos lados do triângulo retângulo como lado. A prova usa a congruência de triângulos e a equivalência de áreas para mostrar que a área do quadrado maior (aquele na hipotenusa $c$) é igual à soma das áreas dos outros dois quadrados (nos lados $a$ e $b$).
 
-1. Trace uma perpendicular do vértice do ângulo reto até a hipotenusa, dividindo o quadrado na hipotenusa em dois retângulos.
-2. Prove que a área do quadrado pequeno $a^2$ é igual à área de um dos retângulos divididos usando mapeamento de cisalhamento (transformações que preservam a área).
-3. Da mesma forma, mostre que a área do quadrado médio $b^2$ é igual à área do outro retângulo.
+1. Trace, pelo vértice do ângulo reto, uma reta paralela a um lado do quadrado construído sobre a hipotenusa. Essa reta divide o quadrado em dois paralelogramos.
+2. Na prova de Euclides, a congruência de triângulos permite mostrar que a área do quadrado pequeno $a^2$ é igual à do paralelogramo correspondente.
+3. Do mesmo modo, a área do quadrado médio $b^2$ é igual à do outro paralelogramo.
 4. Como resultado, $a^2 + b^2$ corresponde exatamente à área do quadrado grande $c^2$.
 
 Embora este método pareça complexo devido às numerosas linhas auxiliares, é uma prova profundamente bela concluída inteiramente através da geometria pura.
 
 ---
 
-## 2. Prova Algébrica Usando [Tri](https://kenji.blog/pt/p/sorting-algorithms/)ângulos Semelhantes
+## 2. Prova Algébrica Usando Triângulos Semelhantes
 
 A seguir, apresentamos uma prova que utiliza a razão de semelhança dos triângulos. Este método requer cálculo mínimo e apresenta uma progressão lógica altamente elegante.
 
@@ -93,9 +89,9 @@ Assim, o teorema está provado. Esta abordagem demonstra brilhantemente a fusão
 
 ## 3. A Prova do Presidente James A. Garfield
 
-Surpreendentemente, James A. Garfield, o 20º Presidente dos Estados Unidos, provou este teorema usando sua própria abordagem única em 1876. Ele utilizou a **área de um trapézio**.
+James A. Garfield foi um político que mais tarde se tornou o 20.º presidente dos Estados Unidos. Em 1876, quando era membro do Congresso, foi publicada uma demonstração sua que calcula de duas formas a área de um trapézio. A configuração e os cálculos são apresentados a seguir. Consulte a [explicação da Mathematical Association of America](https://old.maa.org/press/periodicals/convergence/mathematical-treasure-james-a-garfields-proof-of-the-pythagorean-theorem).
 
-### Abordagem Usando um Trapézio
+Garfield dispõe dois triângulos retângulos congruentes dentro de um trapézio, de modo que delimitem um triângulo retângulo isósceles cujos catetos são as hipotenusas $c$. Os lados paralelos do trapézio têm comprimentos $a$ e $b$, e a sua altura é $a+b$.
 
 Coloque dois triângulos retângulos congruentes (com comprimentos de lado $a, b, c$) em uma linha reta ao longo de um único eixo e conecte seus vértices para formar um trapézio.
 
@@ -125,43 +121,32 @@ A prova de Garfield, criada por alguém que era tanto um político quanto um tal
 
 ---
 
-## 4. A Prova de Albert Einstein por Análise Dimensional
+## 4. Reconstrução da prova de Einstein com semelhança e razões de áreas
 
-Diz-se que Albert Einstein, o maior físico do século 20, também provou o teorema de [Pitágoras](/pt/p/pythagoras/) à sua própria maneira durante a infância. Sua abordagem usou o conceito de **análise dimensional**, um método altamente intuitivo característico de um físico.
+### Da semelhança à razão de áreas
 
-### Ideia da Análise Dimensional
+Nas suas notas autobiográficas, Einstein recordou que, por volta dos doze anos, descobriu por si próprio uma “prova” do teorema de [Pitágoras](/pt/p/pythagoras/) usando triângulos semelhantes. Contudo, não deixou a prova por escrito. O argumento seguinte é uma reconstrução comum baseada na semelhança e em razões de áreas, não uma cópia comprovada da prova original de Einstein. Consulte [esta apresentação da reconstrução](https://www.newyorker.com/tech/annals-of-technology/einsteins-first-proof-pythagorean-theorem).
 
-A área $E$ de qualquer triângulo retângulo é proporcional ao quadrado do comprimento da sua hipotenusa $c$. Isso ocorre porque a área tem a dimensão de "comprimento ao quadrado" e, uma vez determinada a forma (ângulos) do triângulo, seu tamanho é exclusivamente definido pelo quadrado de um único parâmetro de comprimento (aqui, a hipotenusa).
+Num triângulo retângulo, trace a altura do vértice do ângulo reto até à hipotenusa. O triângulo original fica dividido em dois triângulos retângulos menores, e os três são semelhantes.
 
-Portanto, a área $E$ pode ser expressa usando uma constante de proporcionalidade desconhecida $m$ da seguinte forma:
+Em triângulos semelhantes, a razão entre a área do triângulo e a área do quadrado construído sobre a sua hipotenusa é a mesma. Chamemos $f$ a essa razão positiva. As áreas dos triângulos com hipotenusas $c$, $a$ e $b$ são, portanto, $fc^2$, $fa^2$ e $fb^2$.
 
-$$ E = m \cdot c^2 $$
+A área do triângulo maior é a soma das áreas dos dois menores, logo
 
-Agora, semelhante à prova usando semelhança mencionada anteriormente, trace uma perpendicular do vértice do ângulo reto até a hipotenusa para dividir o triângulo original em dois triângulos retângulos menores. Como esses triângulos menores são semelhantes ao original, suas hipotenusas são $a$ e $b$ respectivamente.
+$$
+fc^2=fa^2+fb^2
+$$
 
-Assim, as áreas $E_a$ e $E_b$ desses dois triângulos menores também podem ser expressas usando a mesma constante de proporcionalidade $m$:
+Dividindo por $f$, obtemos
 
-$$ E_a = m \cdot a^2 $$
-$$ E_b = m \cdot b^2 $$
+$$
+c^2=a^2+b^2
+$$
 
-Como a área do grande triângulo original é igual à soma das áreas dos dois triângulos menores:
-
-$$ E = E_a + E_b $$
-
-Substituindo as equações anteriores nisso, obtemos:
-
-$$ m \cdot c^2 = m \cdot a^2 + m \cdot b^2 $$
-
-Dividindo ambos os lados pela constante comum $m$, obtemos a relação:
-
-$$ c^2 = a^2 + b^2 $$
-
-Essa prova não foi derivada brincando com fórmulas, mas a partir de uma **intuição de dimensões físicas**, oferecendo um vislumbre do extraordinário gênio de Einstein.
+O argumento utiliza a mesma razão de áreas para triângulos semelhantes e a aditividade da área; a análise dimensional, por si só, não estabelece essa razão.
 
 ---
 
 ## Conclusão
 
-O teorema de [Pitágoras](/pt/p/pythagoras/) não é meramente uma fórmula matemática a ser memorizada. É um exemplo maravilhoso da essência da matemática, que pode ser abordada de **várias perspectivas**, incluindo quebra-cabeças geométricos, a manipulação de equações algébricas e até mesmo o conceito físico de dimensões.
-
-Além das quatro provas apresentadas aqui, existem incontáveis abordagens em todo o mundo, como uma prova de Leonardo da Vinci e provas usando origami. De qualquer forma, tente explorar novos métodos de prova por conta própria. O mundo da matemática está sempre cheio de novas descobertas.
+O teorema de Pitágoras pode ser demonstrado com ideias diferentes, incluindo áreas de quadrados, triângulos semelhantes e a comparação das áreas de um trapézio. A secção sobre Einstein é uma reconstrução inspirada nas suas recordações, não uma prova original sua que tenha sido preservada. O número de demonstrações depende de como se contam as variantes. Compará-las mostra como a mesma relação pode ser vista sob diferentes perspetivas matemáticas.

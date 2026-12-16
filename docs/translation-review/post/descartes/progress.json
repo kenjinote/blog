@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "article": "post/descartes",
+  "source": "post/descartes/index.md",
+  "sourceHash": "ab10fa698ea575afd28867e81903e33be3dcfb3af7f920643c74b0aa496bcb76",
+  "status": "full_scope_ai_review_integrated_unpublished",
+  "updatedAt": "2026-12-16",
+  "reviewer": "Codex (AI)",
+  "translationsAvailable": [
+    "post/descartes/index.en.md",
+    "post/descartes/index.de.md",
+    "post/descartes/index.fr.md",
+    "post/descartes/index.es.md",
+    "post/descartes/index.pt.md",
+    "post/descartes/index.zh-cn.md",
+    "post/descartes/index.ko.md",
+    "post/descartes/index.ar.md",
+    "post/descartes/index.zh-tw.md",
+    "post/descartes/index.id.md",
+    "post/descartes/index.hi.md",
+    "post/descartes/index.ru.md"
+  ],
+  "translationsReviewed": [
+    "post/descartes/index.en.md",
+    "post/descartes/index.de.md",
+    "post/descartes/index.fr.md",
+    "post/descartes/index.es.md",
+    "post/descartes/index.pt.md",
+    "post/descartes/index.zh-cn.md",
+    "post/descartes/index.ko.md",
+    "post/descartes/index.ar.md",
+    "post/descartes/index.zh-tw.md",
+    "post/descartes/index.id.md",
+    "post/descartes/index.hi.md",
+    "post/descartes/index.ru.md"
+  ],
+  "reviewedTranslationCount": 12,
+  "findings": [
+    "Reframed Descartes as a contributor/pioneer in analytic geometry alongside Pierre de Fermat.",
+    "Corrected the claim that La Géométrie presented the modern fixed perpendicular two-axis coordinate plane in its present form.",
+    "Marked the fly-origin story as an unsupported later legend.",
+    "Clarified that calculus development cannot be attributed solely to the Cartesian coordinate system."
+  ],
+  "generatedOutput": {
+    "evidence": "docs/translation-review/descartes-render-2026-12-12.json",
+    "result": "13 configured locale pages generated; canonical, locale direction, 14 unique hreflang values, two formulas and Mermaid diagram checked per page.",
+    "warnings": "Isolated build warnings for omitted search/archive/JSON-home layouts and missing Portuguese UI strings; a full-site build is needed to assess these."
+  },
+  "remaining": [
+    "Independent provenance review of the 1619 dream account.",
+    "Full-site build, publication and post-publication checks.",
+    "Native-language proofreading in all 12 translation languages."
+  ],
+  "buildEvidence": "docs/translation-review/post/descartes/render-2026-12-16.json"
+}

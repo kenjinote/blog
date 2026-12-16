@@ -1,6 +1,5 @@
 ---
 title: "Diofanto: O Pai da Álgebra e o Seu Grande Legado"
-date: "2026-09-24T19:44:38+09:00"
 description: "Uma explicação detalhada da vida do antigo matemático grego Diofanto, a sua obra-prima 'Arithmetica', as equações diofantinas e o mistério escondido no seu epitáfio."
 slug: "diophantus"
 date: 2026-09-20T18:40:00+09:00
@@ -15,19 +14,19 @@ tags:
 
 ## 1. Introdução
 
-Na história da matemática, existe uma figura conhecida como o "Pai da Álgebra". Essa figura é **[Diofanto](https://kenji.blog/pt/p/diophantus/)** (Diofanto de Alexandria), que esteve ativo na antiga Alexandria. A sua obra principal, *Arithmetica*, teve uma influência profunda nos matemáticos posteriores no mundo islâmico e nos matemáticos na Europa renascentista. Em particular, o "Último Teorema de Fermat", que [Pierre de Fermat](https://kenji.blog/pt/p/fermat/) escreveu nas margens de *Arithmetica*, é extremamente famoso.
+Por vezes chamado de pai da álgebra, Diofanto foi um matemático da Antiguidade ativo em Alexandria. A sua *Arithmetica* influenciou a matemática posterior no mundo islâmico e na Europa renascentista. A famosa nota marginal de Fermat nesta obra dizia respeito a uma afirmação que viria a ser conhecida como o Último Teorema de Fermat.
 
-Neste artigo, vamos aprofundar a vida de [Diofanto](https://kenji.blog/pt/p/diophantus/), as suas conquistas matemáticas, os detalhes da sua obra-prima *Arithmetica* e as "equações diofantinas" que têm o seu nome. Além disso, também desvendaremos o mistério do seu "epitáfio", a partir do qual se pode deduzir o seu tempo de vida.
+Este artigo apresenta o contexto de Diofanto, a *Arithmetica* e as equações que receberam o seu nome. Analisa também um poema matemático posterior, muitas vezes chamado o seu “epitáfio”. A solução do enigma dá 84, mas esse número não é prova histórica da idade real de Diofanto.
 
 ## 2. A Vida de [Diofanto](https://kenji.blog/pt/p/diophantus/) e o Contexto Histórico
 
-### 2.1 Uma Vida Envolta em Mistério
+### 2.1
 
-Quase não existem registos precisos sobre quando [Diofanto](https://kenji.blog/pt/p/diophantus/) nasceu ou quando morreu. Geralmente, acredita-se que ele esteve ativo em Alexandria, no Egito, por volta do século III d.C. (entre 200 e 284 d.C.). Pelas datas das figuras que ele menciona (como Hípsicles), sabemos que foi depois de 150 a.C., e como Téon de Alexandria (século IV d.C.) menciona [Diofanto](https://kenji.blog/pt/p/diophantus/), é certo que foi antes de 364 d.C. Historiadores modernos estimam que ele floresceu por volta do ano 250 d.C.
+Não se conservam fontes contemporâneas que estabeleçam as datas de nascimento ou morte de Diofanto. É geralmente situado em Alexandria no século III d.C., mas a cronologia é incerta: “200–284” é uma conjectura, não uma vida documentada. As referências a Hipsicles e Téon permitem apenas uma datação ampla. [MacTutor](https://mathshistory.st-andrews.ac.uk/Biographies/Diophantus/) resume esta incerteza.
 
 ### 2.2 A Cultura Helenística e Alexandria
 
-Naquela época, Alexandria era o centro da cultura e da aprendizagem helenísticas, ostentando uma enorme biblioteca (a Biblioteca de Alexandria) e servindo como um nexo de conhecimento onde muitos estudiosos se reuniam. Nesta cidade onde se cruzavam os conhecimentos da Grécia, do Egito, da Babilónia e até da Índia, acredita-se que [Diofanto](https://kenji.blog/pt/p/diophantus/) teve acesso a uma vasta herança matemática do passado. Ao contrário da tradição geométrica estabelecida por grandes matemáticos gregos como [Euclides](/pt/p/euclid/), Arquimedes e Apolónio, algumas teorias sugerem que [Diofanto](https://kenji.blog/pt/p/diophantus/) foi fortemente influenciado pela abordagem algébrica da Babilónia.
+Alexandria foi um importante centro de estudos durante os períodos helenístico e romano. No entanto, não há provas de que Diofanto tenha usado a Grande Biblioteca, nem se sabe que estudiosos ou textos consultou. A influência babilónica é uma hipótese debatida, não um facto estabelecido sobre a sua formação.
 
 ```mermaid
 timeline
@@ -38,29 +37,27 @@ timeline
     "Século VII d.C." : "Conquista islâmica de Alexandria"
     "Século IX d.C." : "Traduções para o árabe progridem"
     "Século XVII d.C." : "Fermat lê a tradução latina de 'Arithmetica'"
-    "1995" : "Andrew Wiles prova o Último Teorema de Fermat"
+    "1993–1995" : "Wiles anuncia, corrige e publica a demonstração com Taylor"
 ```
 
 ## 3. O Impacto da Sua Obra-prima *Arithmetica*
 
 A maior conquista de [Diofanto](https://kenji.blog/pt/p/diophantus/) é o seu livro *Arithmetica*, que dizem ter consistido em 13 volumes. Infelizmente, apenas seis deles sobrevivem em grego hoje em dia, e mais quatro foram descobertos em tradução árabe.
 
-### 3.1 O Amanhecer da Álgebra Simbólica
+### 3.1
 
-O aspeto inovador de *Arithmetica* é o uso de **símbolos** para representar incógnitas, as suas potências (quadrados, cubos, etc.) e operações (adição, subtração, igualdade, etc.). Na matemática grega antes dele (como em [Euclides](https://kenji.blog/pt/p/euclid/)), os problemas matemáticos eram descritos principalmente usando figuras geométricas e explicados com palavras (isto é chamado de álgebra retórica). No entanto, [Diofanto](https://kenji.blog/pt/p/diophantus/) tornou possível lidar com equações mais abstratas e complexas simbolizando expressões matemáticas (uma fase de transição chamada álgebra sincopada).
-
-Ele usou um símbolo especial (equivalente ao $x$ moderno) para representar uma incógnita e deu notações únicas aos termos constantes e aos recíprocos das incógnitas.
+Diofanto usava abreviaturas para a incógnita e as suas potências; por isso, o seu método é frequentemente descrito como álgebra sincopada. A equação abaixo é apenas um exemplo moderno de polinómio, não uma equação preservada de Diofanto.
 
 $$
-\text{Exemplo do polinómio de [Diofanto](https://kenji.blog/pt/p/diophantus/) (notação moderna):} \\
 3x^3 - 2x^2 + 5x - 1 = 0
 $$
 
-### 3.2 Problemas Abordados e Soluções Racionais
 
-*Arithmetica* contém cerca de 130 problemas sobre sistemas de equações lineares, equações quadráticas e até equações de grau superior. Uma característica importante desses problemas é que, ao contrário dos matemáticos modernos que procuram soluções reais ou complexas, ele procurou principalmente **soluções racionais (frações positivas ou números inteiros)**. Os conceitos de números negativos, do zero e de números irracionais ainda não estavam totalmente estabelecidos na altura, e ele não os reconhecia como soluções. Para ele, "números" significavam números racionais positivos.
+### 3.2
 
-Por exemplo, quando [Diofanto](https://kenji.blog/pt/p/diophantus/) encontrou uma equação como $4x + 20 = 4$, descartou-a como "absurda" porque a sua solução seria um número negativo ($x = -4$).
+*Arithmetica* reúne problemas de equações determinadas e indeterminadas. A contagem varia conforme o agrupamento dos textos; cerca de 130 problemas indeterminados é uma estimativa comum, não o total de problemas da obra. Diofanto procurava sobretudo soluções racionais positivas. O tratamento das respostas negativas, do zero e dos irracionais deve ser entendido no contexto antigo, sem o confundir com a matemática moderna. Consulte [MacTutor](https://mathshistory.st-andrews.ac.uk/Biographies/Diophantus/).
+
+Como exemplo moderno, a equação $4x+20=4$ tem a solução $x=-4$. Não há fonte que indique que Diofanto tenha proposto este problema; serve apenas para mostrar que uma solução negativa fica fora das soluções racionais positivas que ele procurava sobretudo.
 
 ## 4. Equações Diofantinas
 
@@ -74,7 +71,7 @@ $$
 ax + by = c \quad (a, b, c \text{ são números inteiros})
 $$
 
-Uma condição necessária e suficiente para que esta equação tenha uma solução inteira $(x, y)$ é que o máximo divisor comum de $a$ e $b$, $\gcd(a, b)$, divida $c$ (Identidade de Bézout).
+Supõe-se que $a$ e $b$ não são ambos nulos. Uma condição necessária e suficiente para que esta equação tenha uma solução inteira $(x, y)$ é que o máximo divisor comum de $a$ e $b$, $\gcd(a, b)$, divida $c$ (Identidade de Bézout).
 
 **Exemplo:**
 Considere a equação $4x + 6y = 8$.
@@ -96,7 +93,7 @@ Na margem ao lado deste problema, [Pierre de Fermat](https://kenji.blog/pt/p/fer
 
 > "É impossível separar um cubo em dois cubos, ou uma quarta potência em duas quartas potências, ou em geral, qualquer potência maior que a segunda, em duas potências iguais. Descobri uma demonstração verdadeiramente maravilhosa disto, mas esta margem é demasiado estreita para a conter."
 
-Este é o famoso **Último Teorema de [Fermat](https://kenji.blog/pt/p/fermat/)** (que $x^n + y^n = z^n \ (n \ge 3)$ não tem soluções inteiras positivas). Este teorema continuou a rejeitar os desafios de matemáticos geniais de todo o mundo durante cerca de 350 anos depois de ter sido proposto, até que foi finalmente provado por [Andrew Wiles](/pt/p/wiles/) em 1995. Sem o livro de [Diofanto](https://kenji.blog/pt/p/diophantus/), este grande drama poderia nunca ter ocorrido.
+**[Último Teorema de Fermat](https://kenji.blog/pt/p/fermats-last-theorem/)**: para $n>2$, a equação $x^n+y^n=z^n$ não tem soluções inteiras positivas. Andrew Wiles anunciou uma demonstração em 1993; depois de se detetar uma lacuna, corrigiu-a com Richard Taylor. A versão final foi publicada em 1995. Passaram mais de 350 anos entre a nota de Fermat e a publicação da demonstração.
 
 ```mermaid
 graph TD
@@ -108,9 +105,9 @@ graph TD
     B --> G["Resolução via Algoritmo de Euclides"]
 ```
 
-## 5. O Epitáfio de [Diofanto](https://kenji.blog/pt/p/diophantus/)
+## 5.
 
-A pista mais interessante e talvez a única específica para compreender a vida de [Diofanto](https://kenji.blog/pt/p/diophantus/) é o enigma algébrico que se diz ter sido esculpido na sua lápide. Este foi registado na *Antologia Grega* compilada por Metrodoro por volta do século V, e permite deduzir o tempo de vida de [Diofanto](https://kenji.blog/pt/p/diophantus/) resolvendo uma equação linear.
+O chamado “epitáfio de Diofanto” não comprova a localização do seu túmulo nem a duração da sua vida. É um poema matemático posterior, incluído na *Antologia Grega* 14.126 e tradicionalmente associado a Metrodoro. A principal compilação da *Antologia* é atribuída a Constantino Céfalas, por volta de 900. O poema propõe um enigma sobre uma vida; não é um relato autobiográfico. [Um estudo académico](https://www.cambridge.org/core/books/poetry-and-number-in-graecoroman-antiquity/arithmetical-poems-in-ap-14/7E6F138C7C2FA3AFCF9C61F2428F2D3B) analisa-o como obra poética posterior.
 
 ### 5.1 O Conteúdo do Epitáfio
 
@@ -124,63 +121,29 @@ A pista mais interessante e talvez a única específica para compreender a vida 
 
 ### 5.2 Solução via Equação
 
-Se definirmos $x$ como a expectativa de vida de [Diofanto](https://kenji.blog/pt/p/diophantus/) (anos vividos), o texto acima pode ser expresso como a seguinte equação:
+No poema, seja $x$ a idade total. As etapas escrevem-se assim:
 
 $$
-\frac{x}{6} + \frac{x}{12} + \frac{x}{7} + 5 + \frac{x}{2} + 4 = x
+\frac{x}{6}+\frac{x}{12}+\frac{x}{7}+5+\frac{x}{2}+4=x
 $$
 
-Vamos resolver esta equação.
-
-Primeiro, encontre o mínimo múltiplo comum dos denominadores das frações. O mínimo múltiplo comum de 6, 12, 7 e 2 é 84.
-Multiplique ambos os lados por 84.
+O mínimo múltiplo comum de 6, 12, 7 e 2 é 84. Multiplicando por 84 e simplificando:
 
 $$
-14x + 7x + 12x + 420 + 42x + 336 = 84x
+14x+7x+12x+420+42x+336=84x \\
+75x+756=84x \\
+756=9x \\
+x=84
 $$
 
-Combine os termos em $x$.
+Assim, no enredo do poema, Diofanto vive 84 anos. Segundo as condições apresentadas, casa-se aos 33 anos, o filho nasce cinco anos depois e vive 42 anos, e Diofanto morre quatro anos depois do filho. O resultado não é prova biográfica sobre o Diofanto histórico.
 
-$$
-(14 + 7 + 12 + 42)x + (420 + 336) = 84x \\
-75x + 756 = 84x
-$$
+## 6.
 
-Reúna os $x$ do lado direito.
+As obras de Diofanto foram preservadas e estudadas nos mundos bizantino e islâmico. A *Suda*, uma fonte posterior, associa Hipátia a um comentário à *Arithmetica*, mas essa atribuição é discutida e o comentário não foi preservado.
 
-$$
-756 = 84x - 75x \\
-756 = 9x
-$$
-
-Divida ambos os lados por 9.
-
-$$
-x = 84
-$$
-
-Portanto, podemos ver que [Diofanto](https://kenji.blog/pt/p/diophantus/) morreu aos **84** anos. Considerando a expectativa de vida média da época, ele viveu uma vida muito longa. A linha do tempo da sua vida é a seguinte:
-
-- Infância: $84 \times \frac{1}{6} = 14$ anos (idades 0-14)
-- Juventude: $84 \times \frac{1}{12} = 7$ anos (idades 14-21)
-- Até ao casamento: $84 \times \frac{1}{7} = 12$ anos (idades 21-33)
-- Nascimento do filho: 5 anos após o casamento (33 + 5 = 38 anos)
-- Vida útil do filho: $84 \times \frac{1}{2} = 42$ anos
-- Morte do filho: quando [Diofanto](https://kenji.blog/pt/p/diophantus/) tinha 80 anos (38 + 42 = 80 anos)
-- Morte de [Diofanto](https://kenji.blog/pt/p/diophantus/): 4 anos após a morte do filho (80 + 4 = 84 anos)
-
-## 6. Influência nas Gerações Posteriores e Legado
-
-As obras de [Diofanto](https://kenji.blog/pt/p/diophantus/) perderam-se temporariamente para o mundo da Europa Ocidental com o declínio do Império Romano. No entanto, foram cuidadosamente preservadas e estudadas no Império Romano do Oriente (Bizantino) e no mundo islâmico. No final do século IV, diz-se que Hipátia de Alexandria escreveu um comentário sobre *Arithmetica*.
-
-Em particular, matemáticos em Bagdade no século IX traduziram *Arithmetica* para o árabe, contribuindo muito para o desenvolvimento da álgebra islâmica. Matemáticos islâmicos como Al-Karaji adotaram e desenvolveram ainda mais os métodos de [Diofanto](https://kenji.blog/pt/p/diophantus/).
-
-No século XVI, à medida que os clássicos gregos foram redescobertos na Europa renascentista, *Arithmetica* foi traduzida para o latim. Uma edição bilíngue em grego e latim publicada por [Claude Gaspard Bachet](https://kenji.blog/pt/p/bachet/) de Méziriac em 1621 foi muito lida. Foi esta edição de Bachet de *Arithmetica* que [Fermat](https://kenji.blog/pt/p/fermat/) estudou cuidadosamente, o que desencadeou a abertura de uma nova porta na matemática.
-
-A teoria das equações diofantinas foi subsequentemente profundamente estudada por gigantes como [Leonhard Euler](https://kenji.blog/pt/p/euler/), [Joseph-Louis Lagrange](/pt/p/lagrange/) e [Carl Friedrich Gauss](/pt/p/gauss/). A sua pesquisa transformou-se nos vastos campos matemáticos modernos da "teoria algébrica dos números" e da "geometria algébrica". O 10º dos 23 problemas de Hilbert foi "encontrar um algoritmo geral para determinar se uma dada equação diofantina é solucionável", e em 1970 Yuri Matiyasevich provou que "nenhum algoritmo desse tipo existe". O nome de [Diofanto](https://kenji.blog/pt/p/diophantus/) está profundamente gravado na vanguarda da matemática moderna.
+Quatro livros da *Arithmetica* (IV–VII) sobreviveram numa tradução árabe medieval atribuída a Qusta ibn Luqa. A transmissão dessa tradução levanta questões que continuam a ser estudadas. Consulte este [estudo crítico moderno](https://api.pageplace.de/preview/DT0400.9781351694971_A43413058/preview-9781351694971_A43413058.pdf#page=27).
 
 ## 7. Conclusão
 
-[Diofanto](https://kenji.blog/pt/p/diophantus/) foi um pioneiro que lançou as bases da álgebra moderna ao usar símbolos para expressões matemáticas e lidar com incógnitas. A *Arithmetica* que deixou para trás não era apenas uma coleção de quebra-cabeças ou problemas de cálculo, mas continha insights profundos sobre as propriedades dos números. Os problemas que ele apresentou continuaram a fascinar os matemáticos ao longo de milénios e foram uma força motriz que moveu grandemente a história da matemática.
-
-O seu epitáfio, que conta silenciosamente a história de uma vida de 84 anos através de fórmulas, ensina-nos a beleza universal da matemática e a busca da verdade intemporal. Verdadeiramente, [Diofanto](https://kenji.blog/pt/p/diophantus/) pode ser chamado de uma grande figura que lançou a primeira pedra angular do magnífico edifício da álgebra.
+Diofanto foi um importante matemático da Antiguidade, cujo trabalho com problemas de números racionais influenciou a história posterior da álgebra e da teoria dos números. A resposta “84” vem de um poema posterior e não estabelece quanto tempo viveu.

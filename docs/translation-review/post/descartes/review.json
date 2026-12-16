@@ -1,0 +1,487 @@
+{
+  "version": 1,
+  "article": "post/descartes",
+  "source": "post/descartes/index.md",
+  "sourceHash": "ab10fa698ea575afd28867e81903e33be3dcfb3af7f920643c74b0aa496bcb76",
+  "reviewedAt": "2026-12-12",
+  "reviewer": "Codex (AI)",
+  "reviewKind": "ai",
+  "reviews": {
+    "post/descartes/index.en.md": {
+      "source": "post/descartes/index.md",
+      "sourceHash": "ab10fa698ea575afd28867e81903e33be3dcfb3af7f920643c74b0aa496bcb76",
+      "translationHash": "d08ec81a750e9ce8a7049ef84884b5060a6e7718a96cd4dd5bf64e1c7eef530c",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete English article with the current Japanese source: biography, dream narrative, La Géométrie, algebraic methods and notation, coordinate-system history, impact on later mathematics and conclusion. Corrected the shared attribution of the modern coordinate plane, marked the unsupported fly-origin story as legend, and removed the claim that calculus depended solely on Cartesian coordinates."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked English terminology for Descartes, analytic geometry, algebraic/geometric methods, Cartesian coordinates, Mathesis universalis, methodological doubt, calculus, Fermat, Newton and Leibniz. AI language review; native-speaker proofreading is not recorded."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared both display equations and inline variables across source and translations. The circle equation and Euclidean distance formula match exactly apart from localized labels, are valid in the standard Cartesian plane, and appear in all twelve editions."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code is present. Compared Mermaid flowchart topology: all editions preserve the same five nodes and four directed edges. The diagram was not browser-rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Validated all 10 internal post links in this English edition against existing locale routes; no broken target was found. No external Markdown links occur in the article."
+        }
+      },
+      "summary": "Full AI review of the current English translation against the current Japanese source, covering prose, terminology, formulas, Mermaid structure and internal links. Exact current file hashes are recorded.",
+      "limitations": [
+        "Codex (AI) review; native-language proofreading remains outstanding.",
+        "The historical 1619 dream account remains as a reported narrative; its primary-source provenance was not independently assessed in this pass.",
+        "Mermaid was structurally checked but not browser-rendered.",
+        "Full-site build, publication and post-publication checks remain outstanding.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/descartes/index.de.md": {
+      "source": "post/descartes/index.md",
+      "sourceHash": "ab10fa698ea575afd28867e81903e33be3dcfb3af7f920643c74b0aa496bcb76",
+      "translationHash": "7330ad14c918c25ba17c2d045b6988b764b7e9895e18f2979b234b32615d7557",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete German article with the current Japanese source: biography, dream narrative, La Géométrie, algebraic methods and notation, coordinate-system history, impact on later mathematics and conclusion. Corrected the shared attribution of the modern coordinate plane, marked the unsupported fly-origin story as legend, and removed the claim that calculus depended solely on Cartesian coordinates."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked German terminology for Descartes, analytic geometry, algebraic/geometric methods, Cartesian coordinates, Mathesis universalis, methodological doubt, calculus, Fermat, Newton and Leibniz. AI language review; native-speaker proofreading is not recorded."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared both display equations and inline variables across source and translations. The circle equation and Euclidean distance formula match exactly apart from localized labels, are valid in the standard Cartesian plane, and appear in all twelve editions."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code is present. Compared Mermaid flowchart topology: all editions preserve the same five nodes and four directed edges. The diagram was not browser-rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Validated all 11 internal post links in this German edition against existing locale routes; no broken target was found. No external Markdown links occur in the article."
+        }
+      },
+      "summary": "Full AI review of the current German translation against the current Japanese source, covering prose, terminology, formulas, Mermaid structure and internal links. Exact current file hashes are recorded.",
+      "limitations": [
+        "Codex (AI) review; native-language proofreading remains outstanding.",
+        "The historical 1619 dream account remains as a reported narrative; its primary-source provenance was not independently assessed in this pass.",
+        "Mermaid was structurally checked but not browser-rendered.",
+        "Full-site build, publication and post-publication checks remain outstanding.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/descartes/index.fr.md": {
+      "source": "post/descartes/index.md",
+      "sourceHash": "ab10fa698ea575afd28867e81903e33be3dcfb3af7f920643c74b0aa496bcb76",
+      "translationHash": "d480b5738d4a5a04c2a83f33fae2cb883b659bf49b20720b3373b23146dd6578",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete French article with the current Japanese source: biography, dream narrative, La Géométrie, algebraic methods and notation, coordinate-system history, impact on later mathematics and conclusion. Corrected the shared attribution of the modern coordinate plane, marked the unsupported fly-origin story as legend, and removed the claim that calculus depended solely on Cartesian coordinates."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked French terminology for Descartes, analytic geometry, algebraic/geometric methods, Cartesian coordinates, Mathesis universalis, methodological doubt, calculus, Fermat, Newton and Leibniz. AI language review; native-speaker proofreading is not recorded."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared both display equations and inline variables across source and translations. The circle equation and Euclidean distance formula match exactly apart from localized labels, are valid in the standard Cartesian plane, and appear in all twelve editions."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code is present. Compared Mermaid flowchart topology: all editions preserve the same five nodes and four directed edges. The diagram was not browser-rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Validated all 11 internal post links in this French edition against existing locale routes; no broken target was found. No external Markdown links occur in the article."
+        }
+      },
+      "summary": "Full AI review of the current French translation against the current Japanese source, covering prose, terminology, formulas, Mermaid structure and internal links. Exact current file hashes are recorded.",
+      "limitations": [
+        "Codex (AI) review; native-language proofreading remains outstanding.",
+        "The historical 1619 dream account remains as a reported narrative; its primary-source provenance was not independently assessed in this pass.",
+        "Mermaid was structurally checked but not browser-rendered.",
+        "Full-site build, publication and post-publication checks remain outstanding.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/descartes/index.es.md": {
+      "source": "post/descartes/index.md",
+      "sourceHash": "ab10fa698ea575afd28867e81903e33be3dcfb3af7f920643c74b0aa496bcb76",
+      "translationHash": "604360d7cf8deb93312dfc33d78e20ca3608c76e5bfae9f9abb99dd59a6f47f9",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Spanish article with the current Japanese source: biography, dream narrative, La Géométrie, algebraic methods and notation, coordinate-system history, impact on later mathematics and conclusion. Corrected the shared attribution of the modern coordinate plane, marked the unsupported fly-origin story as legend, and removed the claim that calculus depended solely on Cartesian coordinates."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Spanish terminology for Descartes, analytic geometry, algebraic/geometric methods, Cartesian coordinates, Mathesis universalis, methodological doubt, calculus, Fermat, Newton and Leibniz. AI language review; native-speaker proofreading is not recorded."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared both display equations and inline variables across source and translations. The circle equation and Euclidean distance formula match exactly apart from localized labels, are valid in the standard Cartesian plane, and appear in all twelve editions."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code is present. Compared Mermaid flowchart topology: all editions preserve the same five nodes and four directed edges. The diagram was not browser-rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Validated all 11 internal post links in this Spanish edition against existing locale routes; no broken target was found. No external Markdown links occur in the article."
+        }
+      },
+      "summary": "Full AI review of the current Spanish translation against the current Japanese source, covering prose, terminology, formulas, Mermaid structure and internal links. Exact current file hashes are recorded.",
+      "limitations": [
+        "Codex (AI) review; native-language proofreading remains outstanding.",
+        "The historical 1619 dream account remains as a reported narrative; its primary-source provenance was not independently assessed in this pass.",
+        "Mermaid was structurally checked but not browser-rendered.",
+        "Full-site build, publication and post-publication checks remain outstanding.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/descartes/index.pt.md": {
+      "source": "post/descartes/index.md",
+      "sourceHash": "ab10fa698ea575afd28867e81903e33be3dcfb3af7f920643c74b0aa496bcb76",
+      "translationHash": "bea9d9e75fc4abe5b2f7829f386890c5e512766354676b55a05dba5c490062e4",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Portuguese article with the current Japanese source: biography, dream narrative, La Géométrie, algebraic methods and notation, coordinate-system history, impact on later mathematics and conclusion. Corrected the shared attribution of the modern coordinate plane, marked the unsupported fly-origin story as legend, and removed the claim that calculus depended solely on Cartesian coordinates."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Portuguese terminology for Descartes, analytic geometry, algebraic/geometric methods, Cartesian coordinates, Mathesis universalis, methodological doubt, calculus, Fermat, Newton and Leibniz. AI language review; native-speaker proofreading is not recorded."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared both display equations and inline variables across source and translations. The circle equation and Euclidean distance formula match exactly apart from localized labels, are valid in the standard Cartesian plane, and appear in all twelve editions."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code is present. Compared Mermaid flowchart topology: all editions preserve the same five nodes and four directed edges. The diagram was not browser-rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Validated all 11 internal post links in this Portuguese edition against existing locale routes; no broken target was found. No external Markdown links occur in the article."
+        }
+      },
+      "summary": "Full AI review of the current Portuguese translation against the current Japanese source, covering prose, terminology, formulas, Mermaid structure and internal links. Exact current file hashes are recorded.",
+      "limitations": [
+        "Codex (AI) review; native-language proofreading remains outstanding.",
+        "The historical 1619 dream account remains as a reported narrative; its primary-source provenance was not independently assessed in this pass.",
+        "Mermaid was structurally checked but not browser-rendered.",
+        "Full-site build, publication and post-publication checks remain outstanding.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/descartes/index.zh-cn.md": {
+      "source": "post/descartes/index.md",
+      "sourceHash": "ab10fa698ea575afd28867e81903e33be3dcfb3af7f920643c74b0aa496bcb76",
+      "translationHash": "800c827165a78a3f4d343a2621fa09fff3387b632dd493bf9fc507a44c0caee3",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Simplified Chinese article with the current Japanese source: biography, dream narrative, La Géométrie, algebraic methods and notation, coordinate-system history, impact on later mathematics and conclusion. Corrected the shared attribution of the modern coordinate plane, marked the unsupported fly-origin story as legend, and removed the claim that calculus depended solely on Cartesian coordinates."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Simplified Chinese terminology for Descartes, analytic geometry, algebraic/geometric methods, Cartesian coordinates, Mathesis universalis, methodological doubt, calculus, Fermat, Newton and Leibniz. AI language review; native-speaker proofreading is not recorded."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared both display equations and inline variables across source and translations. The circle equation and Euclidean distance formula match exactly apart from localized labels, are valid in the standard Cartesian plane, and appear in all twelve editions."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code is present. Compared Mermaid flowchart topology: all editions preserve the same five nodes and four directed edges. The diagram was not browser-rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Validated all 4 internal post links in this Simplified Chinese edition against existing locale routes; no broken target was found. No external Markdown links occur in the article."
+        }
+      },
+      "summary": "Full AI review of the current Simplified Chinese translation against the current Japanese source, covering prose, terminology, formulas, Mermaid structure and internal links. Exact current file hashes are recorded.",
+      "limitations": [
+        "Codex (AI) review; native-language proofreading remains outstanding.",
+        "The historical 1619 dream account remains as a reported narrative; its primary-source provenance was not independently assessed in this pass.",
+        "Mermaid was structurally checked but not browser-rendered.",
+        "Full-site build, publication and post-publication checks remain outstanding.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/descartes/index.ko.md": {
+      "source": "post/descartes/index.md",
+      "sourceHash": "ab10fa698ea575afd28867e81903e33be3dcfb3af7f920643c74b0aa496bcb76",
+      "translationHash": "b0ca2bb6bada36297c5b768b95a60a29a61bf6fb27a860bc8e0f426b45945775",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Korean article with the current Japanese source: biography, dream narrative, La Géométrie, algebraic methods and notation, coordinate-system history, impact on later mathematics and conclusion. Corrected the shared attribution of the modern coordinate plane, marked the unsupported fly-origin story as legend, and removed the claim that calculus depended solely on Cartesian coordinates."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Korean terminology for Descartes, analytic geometry, algebraic/geometric methods, Cartesian coordinates, Mathesis universalis, methodological doubt, calculus, Fermat, Newton and Leibniz. AI language review; native-speaker proofreading is not recorded."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared both display equations and inline variables across source and translations. The circle equation and Euclidean distance formula match exactly apart from localized labels, are valid in the standard Cartesian plane, and appear in all twelve editions."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code is present. Compared Mermaid flowchart topology: all editions preserve the same five nodes and four directed edges. The diagram was not browser-rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Validated all 5 internal post links in this Korean edition against existing locale routes; no broken target was found. No external Markdown links occur in the article."
+        }
+      },
+      "summary": "Full AI review of the current Korean translation against the current Japanese source, covering prose, terminology, formulas, Mermaid structure and internal links. Exact current file hashes are recorded.",
+      "limitations": [
+        "Codex (AI) review; native-language proofreading remains outstanding.",
+        "The historical 1619 dream account remains as a reported narrative; its primary-source provenance was not independently assessed in this pass.",
+        "Mermaid was structurally checked but not browser-rendered.",
+        "Full-site build, publication and post-publication checks remain outstanding.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/descartes/index.ar.md": {
+      "source": "post/descartes/index.md",
+      "sourceHash": "ab10fa698ea575afd28867e81903e33be3dcfb3af7f920643c74b0aa496bcb76",
+      "translationHash": "8ae42ed4912141d7ed6b53501e75b5ab37601fbe6477b83dd3d7445f0a3f609a",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Arabic article with the current Japanese source: biography, dream narrative, La Géométrie, algebraic methods and notation, coordinate-system history, impact on later mathematics and conclusion. Corrected the shared attribution of the modern coordinate plane, marked the unsupported fly-origin story as legend, and removed the claim that calculus depended solely on Cartesian coordinates."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Arabic terminology for Descartes, analytic geometry, algebraic/geometric methods, Cartesian coordinates, Mathesis universalis, methodological doubt, calculus, Fermat, Newton and Leibniz. AI language review; native-speaker proofreading is not recorded."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared both display equations and inline variables across source and translations. The circle equation and Euclidean distance formula match exactly apart from localized labels, are valid in the standard Cartesian plane, and appear in all twelve editions."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code is present. Compared Mermaid flowchart topology: all editions preserve the same five nodes and four directed edges. The diagram was not browser-rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Validated all 3 internal post links in this Arabic edition against existing locale routes; no broken target was found. No external Markdown links occur in the article."
+        }
+      },
+      "summary": "Full AI review of the current Arabic translation against the current Japanese source, covering prose, terminology, formulas, Mermaid structure and internal links. Exact current file hashes are recorded.",
+      "limitations": [
+        "Codex (AI) review; native-language proofreading remains outstanding.",
+        "The historical 1619 dream account remains as a reported narrative; its primary-source provenance was not independently assessed in this pass.",
+        "Mermaid was structurally checked but not browser-rendered.",
+        "Full-site build, publication and post-publication checks remain outstanding.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/descartes/index.zh-tw.md": {
+      "source": "post/descartes/index.md",
+      "sourceHash": "ab10fa698ea575afd28867e81903e33be3dcfb3af7f920643c74b0aa496bcb76",
+      "translationHash": "d98a8b0761606babb83cf3a64d5ad57ebea628f4236132436893c6e160f8dd67",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Traditional Chinese article with the current Japanese source: biography, dream narrative, La Géométrie, algebraic methods and notation, coordinate-system history, impact on later mathematics and conclusion. Corrected the shared attribution of the modern coordinate plane, marked the unsupported fly-origin story as legend, and removed the claim that calculus depended solely on Cartesian coordinates."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Traditional Chinese terminology for Descartes, analytic geometry, algebraic/geometric methods, Cartesian coordinates, Mathesis universalis, methodological doubt, calculus, Fermat, Newton and Leibniz. AI language review; native-speaker proofreading is not recorded."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared both display equations and inline variables across source and translations. The circle equation and Euclidean distance formula match exactly apart from localized labels, are valid in the standard Cartesian plane, and appear in all twelve editions."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code is present. Compared Mermaid flowchart topology: all editions preserve the same five nodes and four directed edges. The diagram was not browser-rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Validated all 4 internal post links in this Traditional Chinese edition against existing locale routes; no broken target was found. No external Markdown links occur in the article."
+        }
+      },
+      "summary": "Full AI review of the current Traditional Chinese translation against the current Japanese source, covering prose, terminology, formulas, Mermaid structure and internal links. Exact current file hashes are recorded.",
+      "limitations": [
+        "Codex (AI) review; native-language proofreading remains outstanding.",
+        "The historical 1619 dream account remains as a reported narrative; its primary-source provenance was not independently assessed in this pass.",
+        "Mermaid was structurally checked but not browser-rendered.",
+        "Full-site build, publication and post-publication checks remain outstanding.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/descartes/index.id.md": {
+      "source": "post/descartes/index.md",
+      "sourceHash": "ab10fa698ea575afd28867e81903e33be3dcfb3af7f920643c74b0aa496bcb76",
+      "translationHash": "cacc5cc969a20b01791ccfadaa5109482149710d1cbdc6b608a8723f02a0198d",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Indonesian article with the current Japanese source: biography, dream narrative, La Géométrie, algebraic methods and notation, coordinate-system history, impact on later mathematics and conclusion. Corrected the shared attribution of the modern coordinate plane, marked the unsupported fly-origin story as legend, and removed the claim that calculus depended solely on Cartesian coordinates."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Indonesian terminology for Descartes, analytic geometry, algebraic/geometric methods, Cartesian coordinates, Mathesis universalis, methodological doubt, calculus, Fermat, Newton and Leibniz. AI language review; native-speaker proofreading is not recorded."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared both display equations and inline variables across source and translations. The circle equation and Euclidean distance formula match exactly apart from localized labels, are valid in the standard Cartesian plane, and appear in all twelve editions."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code is present. Compared Mermaid flowchart topology: all editions preserve the same five nodes and four directed edges. The diagram was not browser-rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Validated all 11 internal post links in this Indonesian edition against existing locale routes; no broken target was found. No external Markdown links occur in the article."
+        }
+      },
+      "summary": "Full AI review of the current Indonesian translation against the current Japanese source, covering prose, terminology, formulas, Mermaid structure and internal links. Exact current file hashes are recorded.",
+      "limitations": [
+        "Codex (AI) review; native-language proofreading remains outstanding.",
+        "The historical 1619 dream account remains as a reported narrative; its primary-source provenance was not independently assessed in this pass.",
+        "Mermaid was structurally checked but not browser-rendered.",
+        "Full-site build, publication and post-publication checks remain outstanding.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/descartes/index.hi.md": {
+      "source": "post/descartes/index.md",
+      "sourceHash": "ab10fa698ea575afd28867e81903e33be3dcfb3af7f920643c74b0aa496bcb76",
+      "translationHash": "d007390d33f9baf017b4f83ad47823520b20c702f5260aadf47d60f418fc0dc9",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Hindi article with the current Japanese source: biography, dream narrative, La Géométrie, algebraic methods and notation, coordinate-system history, impact on later mathematics and conclusion. Corrected the shared attribution of the modern coordinate plane, marked the unsupported fly-origin story as legend, and removed the claim that calculus depended solely on Cartesian coordinates."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Hindi terminology for Descartes, analytic geometry, algebraic/geometric methods, Cartesian coordinates, Mathesis universalis, methodological doubt, calculus, Fermat, Newton and Leibniz. AI language review; native-speaker proofreading is not recorded."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared both display equations and inline variables across source and translations. The circle equation and Euclidean distance formula match exactly apart from localized labels, are valid in the standard Cartesian plane, and appear in all twelve editions."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code is present. Compared Mermaid flowchart topology: all editions preserve the same five nodes and four directed edges. The diagram was not browser-rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Validated all 4 internal post links in this Hindi edition against existing locale routes; no broken target was found. No external Markdown links occur in the article."
+        }
+      },
+      "summary": "Full AI review of the current Hindi translation against the current Japanese source, covering prose, terminology, formulas, Mermaid structure and internal links. Exact current file hashes are recorded.",
+      "limitations": [
+        "Codex (AI) review; native-language proofreading remains outstanding.",
+        "The historical 1619 dream account remains as a reported narrative; its primary-source provenance was not independently assessed in this pass.",
+        "Mermaid was structurally checked but not browser-rendered.",
+        "Full-site build, publication and post-publication checks remain outstanding.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/descartes/index.ru.md": {
+      "source": "post/descartes/index.md",
+      "sourceHash": "ab10fa698ea575afd28867e81903e33be3dcfb3af7f920643c74b0aa496bcb76",
+      "translationHash": "a67bec5293c88e4fc5c3dfe89cf4bfd08d3afbad4c71ff1d829f7118d9cc78bd",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Russian article with the current Japanese source: biography, dream narrative, La Géométrie, algebraic methods and notation, coordinate-system history, impact on later mathematics and conclusion. Corrected the shared attribution of the modern coordinate plane, marked the unsupported fly-origin story as legend, and removed the claim that calculus depended solely on Cartesian coordinates."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Russian terminology for Descartes, analytic geometry, algebraic/geometric methods, Cartesian coordinates, Mathesis universalis, methodological doubt, calculus, Fermat, Newton and Leibniz. AI language review; native-speaker proofreading is not recorded."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared both display equations and inline variables across source and translations. The circle equation and Euclidean distance formula match exactly apart from localized labels, are valid in the standard Cartesian plane, and appear in all twelve editions."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code is present. Compared Mermaid flowchart topology: all editions preserve the same five nodes and four directed edges. The diagram was not browser-rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Validated all 3 internal post links in this Russian edition against existing locale routes; no broken target was found. No external Markdown links occur in the article."
+        }
+      },
+      "summary": "Full AI review of the current Russian translation against the current Japanese source, covering prose, terminology, formulas, Mermaid structure and internal links. Exact current file hashes are recorded.",
+      "limitations": [
+        "Codex (AI) review; native-language proofreading remains outstanding.",
+        "The historical 1619 dream account remains as a reported narrative; its primary-source provenance was not independently assessed in this pass.",
+        "Mermaid was structurally checked but not browser-rendered.",
+        "Full-site build, publication and post-publication checks remain outstanding.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    }
+  },
+  "sourcesConsulted": [
+    "https://plato.stanford.edu/entries/descartes-mathematics/",
+    "https://plato.sydney.edu.au/entries/descartes-works/",
+    "https://www.ias.edu/sites/default/files/video/ams/1999/The%20Practice%20of%20Mathematics/The%20Practice%20of%20Mathematics%20-%20Part%204%20-%20Langlands.pdf"
+  ],
+  "build": {
+    "date": "2026-12-16",
+    "reviewer": "Codex (AI)",
+    "reviewKind": "ai",
+    "command": "hugo --contentDir <temporary content directory containing these five reviewed article bundles> --destination <temporary output> --minify --disableKinds home,section,taxonomy,term,RSS,sitemap,robotsTXT",
+    "hugoVersion": "0.139.0 extended windows/amd64",
+    "result": "success",
+    "generatedLocalizedArticlePages": 13,
+    "staticHtmlChecks": "All pages passed language, canonical, 14 unique hreflang and target, image-alt, duplicate-ID, and replacement-character checks.",
+    "evidence": "docs/translation-review/post/descartes/render-2026-12-16.json",
+    "limitations": [
+      "Build contained five isolated article bundles; not a full production-site build.",
+      "No browser, assistive-technology, deployed-page, or post-publication review was performed."
+    ]
+  }
+}

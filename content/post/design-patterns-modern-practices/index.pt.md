@@ -24,7 +24,7 @@ Neste artigo, aprofundaremos a posição dos padrões GoF no desenvolvimento de 
 
 Padrões de projeto são **"soluções gerais para problemas que ocorrem frequentemente em contextos específicos"**. Muitos dos problemas que o GoF tentou resolver eram, na verdade, soluções alternativas (workarounds) para compensar a "falta de recursos das linguagens da época".
 
-Por exemplo, em linguagens que não possuíam funções de primeira classe (First-class functions), padrões como `Strategy` e `Command` eram necessários para encapsular o comportamento como objetos. No entanto, em linguagens modernas onde funções podem ser passadas diretamente, esses padrões não passam de um código repetitivo (boilerplate) redundante. Por exemplo, quando temos o número de classes $C$ e o número de interfaces $I$, a complexidade tradicional do GoF pode ser expressa como $\mathcal{O}(C \times I)$, mas com uma abordagem funcional, isso diminui drasticamente.
+Com funções de primeira classe, uma Strategy simples pode ser passada como função. Um Command ainda pode ser um objeto se precisar guardar estado, entrar em fila ou ser serializado, ou oferecer desfazer. A quantidade de código repetitivo depende da linguagem e dos requisitos; não há uma fórmula geral de complexidade como O(C × I) para os padrões GoF.
 
 ## 3. Reavaliação moderna e alternativas dos padrões GoF
 
@@ -34,7 +34,7 @@ Aqui, abordaremos alguns padrões GoF representativos e veremos como eles estão
 
 O padrão `Strategy` define uma família de algoritmos, encapsula cada um deles e os torna intercambiáveis.
 
-**Abordagem tradicional no estilo GoF (estilo [Java](https://kenji.blog/pt/p/programming-languages-history-paradigm-evolution/))**
+Para uma Strategy simples, muitas vezes basta passar uma função. Classes e interfaces continuam úteis quando a estratégia precisa de estado, várias operações ou um tipo explícito.
 
 ```java
 // Definição da interface
@@ -104,10 +104,12 @@ sequenceDiagram
 
 **Na abordagem tradicional do GoF**, era necessária uma implementação deselegante onde o Observer era registrado no Subject, e iterava-se um loop para chamar o método `update()`.
 
-**Abordagem moderna (Kotlin Flow)**
+Bibliotecas como Kotlin Flow e APIs de fluxo da plataforma podem fornecer mecanismos de notificação; assim, muitas vezes a aplicação não precisa implementá-los do zero. O suporte varia conforme a linguagem e as bibliotecas.
 
 ```kotlin
-// Gerenciamento de estado reativo usando Flow
+import kotlinx.coroutines.*
+import kotlinx.coroutines.flow.*
+
 class WeatherStation {
     private val _temperature = MutableStateFlow(0.0)
     val temperature: StateFlow<Double> = _temperature.asStateFlow()
@@ -117,11 +119,15 @@ class WeatherStation {
     }
 }
 
-// Lado observador (Observer)
-coroutineScope.launch {
-    weatherStation.temperature.collect { temp ->
-        println("Temperature updated: $temp")
+fun main() = runBlocking {
+    val weatherStation = WeatherStation()
+    val observer = launch {
+        weatherStation.temperature.collect { temp ->
+            println("Temperature updated: $temp")
+        }
     }
+    weatherStation.updateTemperature(20.0)
+    observer.cancelAndJoin()
 }
 ```
 
@@ -131,9 +137,9 @@ Como fluxos assíncronos são suportados no nível da linguagem, não há necess
 
 O padrão `Visitor` separa a estrutura de dados das operações sobre ela, mas tinha o problema de sua implementação ser extremamente complexa e contra-intuitiva (exigindo double dispatch).
 
-Hoje em dia, usando linguagens (como [Rust](https://kenji.blog/pt/p/webassembly-wasm-current-future/), Kotlin, Swift, Scala, etc.) que possuem **Tipos de Dados Algébricos (ADT)** e **Correspondência de padrões (Pattern matching)**, esse problema é resolvido de maneira elegante.
+Tipos algébricos e pattern matching podem substituir Visitor quando o conjunto de variantes é fechado. Eles facilitam verificar todas as variantes ao adicionar uma; Visitor costuma facilitar adicionar operações sem mudar os tipos. A escolha depende de qual parte do projeto deve evoluir.
 
-**Abordagem moderna (Enums e Pattern match no [Rust](https://kenji.blog/pt/p/programming-languages-history-paradigm-evolution/))**
+Com um conjunto fechado de variantes, o pattern matching pode evitar a cadeia de double dispatch `accept`/`visit`. Verificações de exaustividade ajudam quando o compilador consegue enumerar todas as variantes.
 
 ```rust
 // Tipo de dados algébrico (Enum com variantes)
@@ -155,7 +161,7 @@ Dessa forma, a cadeia de chamadas aos métodos `accept` e `visit` torna-se compl
 
 ### 3.4. Padrão Singleton: O pior antipadrão?
 
-O padrão `Singleton` cria um estado global, dificulta os testes e é um foco de bugs em ambientes multithreaded, por isso é frequentemente considerado um **antipadrão** atualmente.
+Um Singleton baseado em classe com um ponto de acesso global como `getInstance()` pode ocultar dependências e dificultar testes. Compartilhar uma instância não é automaticamente um antipadrão; o risco depende do acesso e do ciclo de vida.
 
 Nas melhores práticas modernas, a **Injeção de Dependência (Dependency Injection: DI)** é usada para gerenciar o ciclo de vida.
 
@@ -167,17 +173,17 @@ graph TD
     E["Serviço B"] -->|"Depende de"| B
 ```
 
-Como contêineres de DI como Spring Framework ([Java](https://kenji.blog/pt/p/programming-languages-history-paradigm-evolution/)), NestJS (TypeScript) e Dagger/Hilt (Android) gerenciam a criação e destruição de instâncias, você não deve escrever a lógica de Singleton (`getInstance()` ou construtores privados) na própria classe.
+Contêineres DI como Spring, NestJS e Dagger/Hilt podem gerenciar uma instância compartilhada com escopo Singleton. Isso difere de uma classe que fornece seu próprio ponto global de acesso. A segurança em acessos concorrentes também depende dos requisitos.
 
 ## 4. Padrões de projeto na Programação Funcional
 
-No mundo da programação funcional, existem "padrões" em uma dimensão diferente do GoF. Eles são apoiados pela teoria das categorias matemáticas (Category Theory).
+A programação funcional também possui abstrações de projeto reutilizáveis. Algumas, como monads, têm raízes na teoria das categorias, mas nem todo padrão funcional deriva dela. Aqui o foco é como compor computações em programas.
 
 ### 4.1. Controle de efeitos colaterais com [Monad](https://kenji.blog/pt/p/functional-programming-concepts-pure-functions-monads/)
 
-Enquanto os padrões GoF assumem "mutação de estado", a abordagem funcional confina os efeitos colaterais (exceções, processamento assíncrono, possibilidade de Null) no sistema de tipos.
+`Maybe`/`Option` pode representar a ausência de um valor, e `Either`/`Result`, sucesso ou falha. `bind` encadeia computações que carregam esse contexto. Isso não substitui Null Object ou tratamento de exceções de forma direta, nem confina todos os efeitos colaterais aos tipos.
 
-Por exemplo, o padrão Null Object e o tratamento de exceções são substituídos por mônadas como `Maybe` (Optional) e `Either` (Result).
+`Maybe` (ou `Option`) representa um valor ausente; `Either` (ou `Result`), um de dois resultados, geralmente um valor ou erro. Como monads, permitem encadear computações que consideram ausência ou falha.
 
 $$
 f: A \rightarrow M[B]
@@ -201,7 +207,10 @@ fn divide(numerator: f64, denominator: f64) -> Result<f64, String> {
 }
 
 // Composição do tratamento de erros (flatMap / and_then)
-let result = divide(10.0, 2.0).and_then(|res| divide(res, 2.0));
+fn main() {
+    let result = divide(10.0, 2.0).and_then(|res| divide(res, 2.0));
+    println!("{result:?}");
+}
 ```
 
 ## 5. Padrões GoF que sobrevivem ou evoluíram até hoje
@@ -210,7 +219,7 @@ Nem todos os padrões GoF morreram. Padrões que operam nas fronteiras da arquit
 
 1. **Facade**: O conceito de fornecer uma interface simples para um subsistema complexo escalou como um [API Gateway](https://kenji.blog/pt/p/microservices-architecture-bff-api-gateway/) (BFF: [Backend for Frontend](https://kenji.blog/pt/p/microservices-architecture-bff-api-gateway/)) em arquiteturas de microsserviços.
 2. **Adapter**: É a chave para manter o baixo acoplamento do sistema, integrando sistemas externos e atuando como "portas e adaptadores" na arquitetura limpa e hexagonal.
-3. **Decorator**: Em Python e TypeScript, foi elevado a um recurso de linguagem como a funcionalidade de metaprogramação baseada em anotação `@Decorator`.
+3. **Decorator**: O Decorator GoF envolve um objeto para acrescentar comportamento. Decorators `@` do Python e TypeScript são recursos da linguagem que envolvem ou transformam funções e classes. A ideia é semelhante, mas os mecanismos não são idênticos.
 
 ## 6. Conclusão: Aceitando a mudança de paradigma
 
@@ -220,10 +229,10 @@ Os designs que antes exigiam dezenas de linhas de hierarquia de classes podem ag
 
 As melhores práticas modernas são as seguintes:
 
-- **Composição sobre herança (uma verdade universal do GoF)**
-- **Funções sobre classes (uso de funções de primeira classe)**
-- **Correspondência de padrões e ADTs sobre o padrão Visitor**
-- **Contêineres de DI sobre Singleton**
+- **Composição em vez de herança**, quando reduz o acoplamento entre responsabilidades
+- **Funções em vez de classes Strategy de uma única operação**, quando estado ou várias operações não são necessários
+- **ADT e pattern matching para variantes fechadas**; Visitor é adequado a tipos estáveis com operações variáveis
+- **Gerenciamento do ciclo de vida por DI em vez de classes Singleton globais autogeridas**
 - **Imutabilidade e funções puras sobre a mutação de estado**
 
 Os padrões de projeto não estão mortos. Eles apenas se transformaram em formas mais refinadas, acompanhando a evolução das linguagens de programação.

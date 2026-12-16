@@ -26,13 +26,13 @@ In diesem Artikel werden wir anhand von Codebeispielen und Diagrammen tiefgreife
 
 Design-Muster sind **"allgemeine Lösungen für häufig auftretende Probleme in einem bestimmten Kontext"**. Viele der Probleme, die GoF zu lösen versuchte, waren in Wirklichkeit Workarounds für "fehlende Sprachfunktionen" der damaligen Zeit.
 
-Zum Beispiel waren in Sprachen ohne First-Class-Funktionen das `Strategy`- oder das `Command`-Muster erforderlich, um Verhalten als Objekte zu kapseln. In modernen Sprachen, in denen Funktionen direkt übergeben werden können, sind diese Muster jedoch nichts weiter als redundanter Boilerplate-Code. Wenn es beispielsweise $C$ Klassen und $I$ Schnittstellen gibt, kann die herkömmliche GoF-Komplexität als $\mathcal{O}(C \times I)$ ausgedrückt werden, aber ein funktionaler Ansatz reduziert dies drastisch.
+Bei First-Class-Funktionen lässt sich eine einfache Strategy oft als Funktion übergeben. Ein Command kann ein Objekt bleiben, wenn es Zustand speichern, in eine Warteschlange gestellt oder serialisiert werden oder Rückgängig-Funktionen unterstützen soll. Der Boilerplate-Aufwand hängt von Sprache und Anforderungen ab; eine allgemeine Komplexitätsformel wie O(C × I) für GoF-Muster gibt es nicht.
 
 ## 3. Moderne Neubewertung von GoF-Mustern und Alternativen
 
 Hier werden wir typische GoF-Muster betrachten und sehen, wie sie in modernen Sprachen (TypeScript, Kotlin, [Rust](https://kenji.blog/de/p/webassembly-wasm-current-future/) usw.) ersetzt werden.
 
-### 3.1. Strategy-Muster: Verdrängt durch First-Class-Funktionen
+### 3.1. Strategy-Muster: Mit First-Class-Funktionen oft einfacher
 
 Das `Strategy`-Muster definiert eine Familie von Algorithmen, kapselt jeden einzelnen und macht sie austauschbar.
 
@@ -67,7 +67,7 @@ class ShoppingCart {
 
 **Der moderne Ansatz (TypeScript / Funktional)**
 
-In modernen Sprachen wird dies einfach dadurch gelöst, dass die Funktion selbst als Argument übergeben wird (Funktion höherer Ordnung). Es ist keine Hierarchie von Schnittstellen oder Klassen erforderlich.
+Für eine einfache Strategy genügt oft die Übergabe einer Funktion. Klassen und Schnittstellen bleiben sinnvoll, wenn eine Strategy Zustand, mehrere Operationen oder einen expliziten Typ benötigt.
 
 ```typescript
 // Ein Typ-Alias ist ausreichend
@@ -109,7 +109,9 @@ sequenceDiagram
 **Der moderne Ansatz (Kotlin Flow)**
 
 ```kotlin
-// Reaktive Zustandsverwaltung mit Flow
+import kotlinx.coroutines.*
+import kotlinx.coroutines.flow.*
+
 class WeatherStation {
     private val _temperature = MutableStateFlow(0.0)
     val temperature: StateFlow<Double> = _temperature.asStateFlow()
@@ -119,21 +121,25 @@ class WeatherStation {
     }
 }
 
-// Beobachtende Seite (Observer)
-coroutineScope.launch {
-    weatherStation.temperature.collect { temp ->
-        println("Temperature updated: $temp")
+fun main() = runBlocking {
+    val weatherStation = WeatherStation()
+    val observer = launch {
+        weatherStation.temperature.collect { temp ->
+            println("Temperature updated: $temp")
+        }
     }
+    weatherStation.updateTemperature(20.0)
+    observer.cancelAndJoin()
 }
 ```
 
-Da asynchrone Streams auf Sprachebene unterstützt werden, muss kein eigener Benachrichtigungsmechanismus erstellt werden.
+Bibliotheken wie Kotlin Flow und plattformspezifische Stream-APIs können Benachrichtigungsmechanismen bereitstellen. Anwendungen müssen diese daher oft nicht selbst implementieren. Die Unterstützung hängt von Sprache und Bibliotheken ab.
 
-### 3.3. Visitor-Muster: Pattern Matching und Algebraische Datentypen (ADT)
+### 3.3. Visitor-Muster: Wann ADT und Pattern Matching passen
 
 Das `Visitor`-Muster wurde entwickelt, um die Datenstruktur von der Verarbeitung zu trennen. Das Problem war jedoch, dass die Implementierung sehr komplex und kontraintuitiv ist (da sie Double Dispatch erfordert).
 
-Heutzutage wird dieses Problem elegant durch Sprachen gelöst ([Rust](https://kenji.blog/de/p/webassembly-wasm-current-future/), Kotlin, Swift, Scala usw.), die über **Algebraische Datentypen (ADT)** und **Pattern Matching** verfügen.
+Algebraische Datentypen und Pattern Matching können Visitor bei einer abgeschlossenen Menge von Varianten ersetzen. Beim Hinzufügen einer Operation lässt sich damit leichter jede Variante prüfen; mit Visitor lassen sich oft leichter Operationen ergänzen, ohne die Datentypen zu ändern. Entscheidend ist, welcher Teil des Designs wachsen soll.
 
 **Der moderne Ansatz ([Rust](https://kenji.blog/de/p/programming-languages-history-paradigm-evolution/) Enums und Pattern Matching)**
 
@@ -153,11 +159,11 @@ fn calculate_area(shape: &Shape) -> f64 {
 }
 ```
 
-Auf diese Weise wird die Kette von `accept`- und `visit`-Methoden völlig unnötig und die Absicht des Codes wird klar. Da der Compiler die Erschöpfung (ob alle Fälle behandelt werden) überprüft, wird auch die Sicherheit drastisch verbessert.
+Bei einer abgeschlossenen Variantenmenge kann Pattern Matching die `accept`-/`visit`-Kette mit Double Dispatch vermeiden. Exhaustiveness-Prüfungen helfen, wenn der Compiler alle Varianten aufzählen kann.
 
-### 3.4. Singleton-Muster: Das schlimmste Anti-Pattern?
+### 3.4. Klassenbasierte Singletons und DI-Container-Scope
 
-Das `Singleton`-Muster wird heute oft als **Anti-Pattern** angesehen, da es globalen [Zustand](https://kenji.blog/de/p/state-management-history-redux-context-recoil-zustand/) schafft, das Testen erschwert und eine Brutstätte für Fehler in Multithread-Umgebungen ist.
+Ein klassenbasierter Singleton mit globalem Zugriffspunkt wie `getInstance()` kann Abhängigkeiten verbergen und Tests erschweren. Eine gemeinsam genutzte Instanz ist nicht automatisch ein Anti-Pattern; das Risiko hängt von Zugriff und Lebensdauer ab.
 
 In modernen Best Practices wird die **Dependency Injection (DI)** zur Verwaltung des Lebenszyklus verwendet.
 
@@ -169,17 +175,17 @@ graph TD
     E["Dienst B"] -->|"Hängt ab von"| B
 ```
 
-Da DI-[Container](https://kenji.blog/de/p/docker-container-namespace-cgroups-layers/) wie das Spring Framework ([Java](https://kenji.blog/de/p/programming-languages-history-paradigm-evolution/)), NestJS (TypeScript) oder Dagger/Hilt (Android) die Erstellung und Zerstörung von Instanzen verwalten, sollte man keine Singleton-Logik (`getInstance()` oder `private constructor`) in die Klasse selbst schreiben.
+DI-Container wie Spring, NestJS und Dagger/Hilt können eine gemeinsam genutzte Instanz mit Singleton-Scope verwalten. Das unterscheidet sich davon, wenn eine Klasse selbst einen globalen Singleton-Zugriffspunkt bereitstellt. Bei parallelen Zugriffen ist auch die Thread-Sicherheit gemeinsamer Objekte zu beachten.
 
 ## 4. Design-Muster in der funktionalen Programmierung
 
-In der Welt der funktionalen Programmierung gibt es "Muster" in einer anderen Dimension als GoF. Diese werden durch die mathematische Kategorientheorie (Category Theory) untermauert.
+Auch die funktionale Programmierung kennt wiederverwendbare Entwurfsabstraktionen. Einige, etwa Monaden, haben Grundlagen in der Kategorientheorie; nicht jedes funktionale Muster stammt jedoch daher. Hier geht es darum, wie diese Abstraktionen Berechnungen in Programmen zusammensetzen.
 
 ### 4.1. Kontrolle von Nebenwirkungen durch Monaden
 
-Während GoF-Muster von einer "[Zustand](https://kenji.blog/de/p/state-management-history-redux-context-recoil-zustand/)smutation" ausgehen, schließt der funktionale Ansatz Nebenwirkungen (Ausnahmen, asynchrone Verarbeitung, Möglichkeit von Null) in das Typsystem ein.
+`Maybe`/`Option` kann das Fehlen eines Werts darstellen, `Either`/`Result` einen Erfolg oder Fehler. Mit `bind` lassen sich Berechnungen verketten, die einen solchen Kontext mitführen. Das ersetzt Null Object oder Ausnahmebehandlung nicht eins zu eins; auch lassen sich nicht alle Nebenwirkungen allein durch Typen einschließen.
 
-Beispielsweise werden das Null-Objekt-Muster oder die Ausnahmebehandlung durch Monaden wie `Maybe` (Optional) oder `Either` (Result) ersetzt.
+`Maybe` (oder `Option`) stellt etwa einen fehlenden Wert dar, `Either` (oder `Result`) eines von zwei Ergebnissen, oft einen Wert oder Fehler. Als Monaden ermöglichen sie das Verketten von Berechnungen, die Abwesenheit oder Fehler berücksichtigen.
 
 $$
 f: A \rightarrow M[B]
@@ -203,7 +209,10 @@ fn divide(numerator: f64, denominator: f64) -> Result<f64, String> {
 }
 
 // Komposition der Fehlerbehandlung (flatMap / and_then)
-let result = divide(10.0, 2.0).and_then(|res| divide(res, 2.0));
+fn main() {
+    let result = divide(10.0, 2.0).and_then(|res| divide(res, 2.0));
+    println!("{result:?}");
+}
 ```
 
 ## 5. GoF-Muster, die heute noch existieren oder sich weiterentwickelt haben
@@ -212,7 +221,7 @@ Nicht alle GoF-Muster sind ausgestorben. Muster, die an den Grenzen von Architek
 
 1. **Facade (Fassade)**: Das Konzept, eine einfache Schnittstelle zu einem komplexen Subsystem bereitzustellen, wurde als API-Gateway ([BFF](https://kenji.blog/de/p/microservices-architecture-bff-api-gateway/): Backend for Frontend) in [Microservice](https://kenji.blog/de/p/microservices-architecture-bff-api-gateway/)-Architekturen skaliert.
 2. **Adapter**: Als Grundlage für die Integration externer Systeme oder als "Ports und Adapter" in einer sauberen oder hexagonalen Architektur ist es der Schlüssel zur losen Kopplung von Systemen.
-3. **Decorator (Dekorierer)**: In Python und TypeScript hat es sich zu einer Sprachfunktion als annotationsbasierte Metaprogrammierungsfunktion `@Decorator` weiterentwickelt.
+3. **Decorator**: Der GoF-Decorator umhüllt ein Objekt, um Verhalten hinzuzufügen. Python-Decoratoren und TypeScript-Decoratoren mit `@` sind Sprachfunktionen, die Funktionen oder Klassen umhüllen oder verändern. Die Idee ist ähnlich, die Mechanismen sind jedoch nicht identisch.
 
 ## 6. Zusammenfassung: Den Paradigmenwechsel akzeptieren
 
@@ -222,10 +231,10 @@ Ein Design, das früher Dutzende Zeilen von Klassenhierarchien erforderte, kann 
 
 Die heutigen Best Practices sind wie folgt:
 
-- **Komposition statt Vererbung (dies ist eine universelle Wahrheit aus GoF)**
-- **Funktionen statt Klassen (Nutzung von First-Class-Funktionen)**
-- **Pattern Matching und ADTs statt des Visitor-Musters**
-- **DI-[Container](https://kenji.blog/de/p/docker-container-namespace-cgroups-layers/) statt Singletons**
+- **Komposition vor Vererbung**, wenn dadurch Verantwortlichkeiten lose gekoppelt bleiben
+- **Funktionen statt Strategy-Klassen mit nur einer Operation**, sofern weder Zustand noch mehrere Operationen nötig sind
+- **ADT und Pattern Matching für abgeschlossene Datenvarianten**; Visitor eignet sich für stabile Typen mit wechselnden Operationen
+- **Lebenszyklusverwaltung durch DI statt selbstverwalteter globaler Singleton-Klassen**
 - **Unveränderlichkeit (Immutability) und reine Funktionen statt [Zustand](https://kenji.blog/de/p/state-management-history-redux-context-recoil-zustand/)smutationen**
 
 Design-Muster sind nicht tot. Sie haben mit der Evolution der Programmiersprachen lediglich eine verfeinertere Form angenommen.

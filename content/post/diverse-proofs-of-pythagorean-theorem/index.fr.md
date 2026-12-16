@@ -15,13 +15,9 @@ tags:
 
 ## Introduction
 
-L'un des théorèmes les plus célèbres des mathématiques, et l'un de ceux pour lesquels il existe le plus grand nombre de preuves, est le **théorème de [Pythagore](/fr/p/pythagoras/)**. Ce théorème, qui décrit la relation entre les trois côtés d'un triangle rectangle, porte le nom de l'ancien philosophe grec [Pythagore](/fr/p/pythagoras/), bien qu'il ait été connu à Babylone, en Chine et ailleurs bien avant son époque.
+Le théorème de Pythagore relie les longueurs des côtés d’un triangle rectangle. [Des documents babyloniens](https://plato.stanford.edu/archives/sum2022/entries/pythagoras/) contiennent des exemples de triplets d’entiers aujourd’hui appelés triplets pythagoriciens, mais on ignore qui a formulé ou démontré en premier la relation générale. La proposition I.47 des *Éléments* d’Euclide est un ancien raisonnement systématique qui nous est parvenu.
 
-L'affirmation de ce théorème est très simple. Lorsque la longueur de l'hypoténuse d'un triangle rectangle est $c$, et que les longueurs des deux autres côtés sont $a$ et $b$, la relation suivante est vérifiée :
-
-$$ a^2 + b^2 = c^2 $$
-
-Étonnamment, il existe des centaines de façons différentes de prouver cette formule mathématique d'apparence simple. Dans cet article, nous explorerons les profondeurs de ce théorème sous diverses perspectives, allant des preuves géométriques classiques et des approches algébriques à une preuve par un président américain et une preuve intuitive par un jeune Albert Einstein.
+Cet article présente la preuve par les aires d’Euclide, une preuve par similitude, la preuve par trapèze de James Garfield et une reconstruction inspirée du souvenir d’Einstein. Le nombre de preuves connues dépend de la manière de compter les variantes ; « des centaines » n’est pas un total définitif.
 
 ```mermaid
 graph TD
@@ -43,9 +39,9 @@ L'ancien mathématicien grec [Euclide](https://kenji.blog/fr/p/euclid/) a fourni
 
 Tracez trois carrés, chacun utilisant l'un des côtés du triangle rectangle comme côté. La preuve utilise la congruence des triangles et l'équivalence des aires pour montrer que l'aire du plus grand carré (celui sur l'hypoténuse $c$) est égale à la somme des aires des deux autres carrés (sur les côtés $a$ et $b$).
 
-1. Tracez une perpendiculaire du sommet de l'angle droit vers l'hypoténuse, divisant le carré sur l'hypoténuse en deux rectangles.
-2. Prouvez que l'aire du petit carré $a^2$ est égale à l'aire de l'un des rectangles divisés en utilisant des transformations de cisaillement (transformations préservant l'aire).
-3. De même, montrez que l'aire du carré moyen $b^2$ est égale à l'aire de l'autre rectangle.
+1. Tracez, par le sommet de l'angle droit, une droite parallèle à un côté du carré construit sur l'hypoténuse. Elle divise ce carré en deux parallélogrammes.
+2. Dans la preuve d'Euclide, la congruence de triangles permet de montrer que l'aire du petit carré $a^2$ est égale à celle du parallélogramme correspondant.
+3. De même, l'aire du carré moyen $b^2$ est égale à celle de l'autre parallélogramme.
 4. En conséquence, $a^2 + b^2$ correspond exactement à l'aire du grand carré $c^2$.
 
 Bien que cette méthode paraisse complexe en raison des nombreuses lignes auxiliares, c'est une preuve profondément magnifique réalisée entièrement par la géométrie pure.
@@ -93,9 +89,9 @@ Ainsi, le théorème est prouvé. Cette approche démontre brillamment la fusion
 
 ## 3. La preuve du président James A. Garfield
 
-Étonnamment, James A. Garfield, le 20e président des États-Unis, a prouvé ce théorème en utilisant sa propre approche unique en 1876. Il a utilisé **l'aire d'un trapèze**.
+James A. Garfield était un homme politique qui devint plus tard le vingtième président des États-Unis. En 1876, alors qu’il était membre du Congrès, une démonstration de sa part calculant l’aire d’un trapèze de deux façons fut publiée. La configuration et les calculs sont présentés ci-dessous. Voir [l’explication de la Mathematical Association of America](https://old.maa.org/press/periodicals/convergence/mathematical-treasure-james-a-garfields-proof-of-the-pythagorean-theorem).
 
-### Approche utilisant un trapèze
+Garfield place deux triangles rectangles congruents dans un trapèze de manière à y délimiter un triangle rectangle isocèle dont les côtés de l’angle droit sont les hypoténuses $c$. Les côtés parallèles du trapèze mesurent $a$ et $b$, et sa hauteur vaut $a+b$.
 
 Placez deux triangles rectangles congruents (avec des longueurs de côté $a, b, c$) en ligne droite le long d'un seul axe, et connectez leurs sommets pour former un trapèze.
 
@@ -125,43 +121,32 @@ La preuve de Garfield, créée par quelqu'un qui était à la fois un politicien
 
 ---
 
-## 4. Preuve d'Albert Einstein par analyse dimensionnelle
+## 4. Reconstruction de la preuve d’Einstein par similitude et rapports d’aires
 
-Albert Einstein, le plus grand physicien du 20e siècle, aurait également prouvé le théorème de [Pythagore](/fr/p/pythagoras/) à sa manière pendant son enfance. Son approche utilisait le concept **d'analyse dimensionnelle**, une méthode très intuitive caractéristique d'un physicien.
+### De la similitude au rapport d’aires
 
-### Idée de l'analyse dimensionnelle
+Dans ses notes autobiographiques, Einstein raconte qu’aux environs de douze ans il a trouvé seul une « démonstration » du théorème de [Pythagore](/fr/p/pythagoras/) à l’aide de triangles semblables. Il n’a toutefois pas laissé cette démonstration par écrit. L’argument ci-dessous est une reconstruction couramment présentée, fondée sur la similitude et les rapports d’aires ; ce n’est pas une copie vérifiée de sa preuve originale. Voir [cette présentation de la reconstruction](https://www.newyorker.com/tech/annals-of-technology/einsteins-first-proof-pythagorean-theorem).
 
-L'aire $E$ de tout triangle rectangle est proportionnelle au carré de la longueur de son hypoténuse $c$. C'est parce que l'aire a la dimension d'une "longueur au carré", et une fois que la forme (les angles) du triangle est déterminée, sa taille est définie de manière unique par le carré d'un seul paramètre de longueur (ici, l'hypoténuse).
+Dans un triangle rectangle, abaissons une hauteur du sommet de l’angle droit jusqu’à l’hypoténuse. Le triangle initial est ainsi partagé en deux triangles rectangles plus petits, et les trois triangles sont semblables.
 
-Par conséquent, l'aire $E$ peut être exprimée en utilisant une constante de proportionnalité inconnue $m$ comme suit :
+Pour des triangles semblables, le rapport entre l’aire du triangle et celle du carré construit sur son hypoténuse est constant. Appelons ce rapport positif $f$. Les aires des triangles dont les hypoténuses mesurent $c$, $a$ et $b$ sont alors $fc^2$, $fa^2$ et $fb^2$.
 
-$$ E = m \cdot c^2 $$
+L’aire du grand triangle est la somme des aires des deux petits ; ainsi,
 
-Maintenant, de manière similaire à la preuve utilisant la similitude mentionnée précédemment, tracez une perpendiculaire du sommet de l'angle droit vers l'hypoténuse pour diviser le triangle d'origine en deux triangles rectangles plus petits. Parce que ces petits triangles sont semblables à l'original, leurs hypoténuses sont respectivement $a$ et $b$.
+$$
+fc^2=fa^2+fb^2
+$$
 
-Ainsi, les aires $E_a$ et $E_b$ de ces deux triangles plus petits peuvent également être exprimées en utilisant la même constante de proportionnalité $m$ :
+En divisant par $f$, on obtient
 
-$$ E_a = m \cdot a^2 $$
-$$ E_b = m \cdot b^2 $$
+$$
+c^2=a^2+b^2
+$$
 
-Puisque l'aire du grand triangle d'origine est égale à la somme des aires des deux triangles plus petits :
-
-$$ E = E_a + E_b $$
-
-En substituant les équations précédentes dans celle-ci, on obtient :
-
-$$ m \cdot c^2 = m \cdot a^2 + m \cdot b^2 $$
-
-Diviser les deux côtés par la constante commune $m$ donne la relation :
-
-$$ c^2 = a^2 + b^2 $$
-
-Cette preuve n'a pas été déduite en jouant avec des formules, mais à partir d'une **intuition des dimensions physiques**, offrant un aperçu du génie extraordinaire d'Einstein.
+Le raisonnement repose sur le rapport d’aires commun aux triangles semblables et sur l’additivité de l’aire ; l’analyse dimensionnelle seule ne suffit pas à établir ce rapport.
 
 ---
 
 ## Conclusion
 
-Le théorème de [Pythagore](/fr/p/pythagoras/) n'est pas simplement une formule mathématique à mémoriser. C'est un merveilleux exemple de l'essence des mathématiques, qui peut être abordée sous **différentes perspectives**, y compris des énigmes géométriques, la manipulation d'équations algébriques, et même le concept physique des dimensions.
-
-Au-delà des quatre preuves présentées ici, il existe d'innombrables approches à travers le monde, telles qu'une preuve par Léonard de Vinci et des preuves utilisant l'origami. N'hésitez pas à essayer d'explorer de nouvelles méthodes de preuve par vous-même. Le monde des mathématiques est toujours plein de nouvelles découvertes.
+Le théorème de Pythagore peut se démontrer à l’aide d’idées différentes : aires de carrés, triangles semblables ou comparaison des aires d’un trapèze. La section sur Einstein est une reconstruction inspirée de son souvenir, et non un original de sa preuve qui aurait été conservé. Le nombre de démonstrations dépend de la manière de compter les variantes. Les comparer montre comment une même relation apparaît sous plusieurs angles mathématiques.

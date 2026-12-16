@@ -15,13 +15,9 @@ tags:
 
 ## Einleitung
 
-Einer der berühmtesten Sätze der Mathematik, für den es auch die meisten Beweise gibt, ist der **Satz des [Pythagoras](https://kenji.blog/de/p/pythagoras/)**. Dieser Satz, der die Beziehung zwischen den drei Seiten eines rechtwinkligen Dreiecks beschreibt, ist nach dem antiken griechischen Philosophen [Pythagoras](https://kenji.blog/de/p/pythagoras/) benannt, obwohl er schon lange vor seiner Zeit in Babylonien, China und anderswo bekannt war.
+Der Satz des Pythagoras verknüpft die Seitenlängen eines rechtwinkligen Dreiecks. [Babylonische Aufzeichnungen](https://plato.stanford.edu/archives/sum2022/entries/pythagoras/) enthalten Beispiele ganzzahliger Zahlentripel, die heute pythagoreische Tripel heißen. Wer die allgemeine Beziehung zuerst formulierte oder bewies, ist jedoch nicht bekannt. Euklids *Elemente* I.47 enthält einen der systematischen antiken Beweise, die erhalten geblieben sind.
 
-Die Aussage des Satzes ist sehr einfach. Wenn die Länge der Hypotenuse eines rechtwinkligen Dreiecks $c$ ist und die Längen der anderen beiden Seiten $a$ und $b$ sind, gilt die folgende Beziehung:
-
-$$ a^2 + b^2 = c^2 $$
-
-Erstaunlicherweise gibt es Hunderte von verschiedenen Möglichkeiten, diese scheinbar einfache mathematische Formel zu beweisen. In diesem Artikel werden wir die Tiefen dieses Satzes aus verschiedenen Perspektiven erforschen, angefangen bei klassischen geometrischen Beweisen über algebraische Ansätze bis hin zu einem Beweis durch einen amerikanischen Präsidenten und einem intuitiven Beweis des jungen Albert Einstein.
+Dieser Artikel stellt Euklids Flächenbeweis, einen Ähnlichkeitsbeweis, James Garfields Trapezbeweis und eine Rekonstruktion eines von Einsteins Erinnerungen angeregten Beweises vor. Die Zahl bekannter Beweise hängt davon ab, wie Varianten gezählt werden; „Hunderte“ ist keine abschließende genaue Gesamtzahl.
 
 ```mermaid
 graph TD
@@ -43,9 +39,9 @@ Der antike griechische Mathematiker [Euklid](https://kenji.blog/de/p/euclid/) li
 
 Zeichnen Sie drei Quadrate, die jeweils eine der Seiten des rechtwinkligen Dreiecks als Seite haben. Der Beweis nutzt die Kongruenz von Dreiecken und die Äquivalenz von Flächen, um zu zeigen, dass die Fläche des größten Quadrats (das an der Hypotenuse $c$) gleich der Summe der Flächen der beiden anderen Quadrate (an den Seiten $a$ und $b$) ist.
 
-1. Fällen Sie ein Lot vom rechtwinkligen Scheitelpunkt auf die Hypotenuse, wodurch das Quadrat auf der Hypotenuse in zwei Rechtecke geteilt wird.
-2. Beweisen Sie mit Hilfe von Scherungen (flächentreuen Transformationen), dass die Fläche des kleinen Quadrats $a^2$ gleich der Fläche eines der geteilten Rechtecke ist.
-3. Zeigen Sie auf ähnliche Weise, dass die Fläche des mittleren Quadrats $b^2$ gleich der Fläche des anderen Rechtecks ist.
+1. Ziehen Sie durch den Scheitelpunkt des rechten Winkels eine Parallele zu einer Seite des Quadrats auf der Hypotenuse. Dadurch wird dieses Quadrat in zwei Parallelogramme geteilt.
+2. In Euklids Beweis zeigen kongruente Dreiecke, dass die Fläche des kleinen Quadrats $a^2$ gleich der Fläche des zugehörigen Parallelogramms ist.
+3. Ebenso ist die Fläche des mittleren Quadrats $b^2$ gleich der Fläche des anderen Parallelogramms.
 4. Als Ergebnis entspricht $a^2 + b^2$ genau der Fläche des großen Quadrats $c^2$.
 
 Obwohl diese Methode aufgrund der vielen Hilfslinien komplex aussieht, ist sie ein zutiefst schöner Beweis, der vollständig durch reine Geometrie erbracht wird.
@@ -93,9 +89,9 @@ Damit ist der Satz bewiesen. Dieser Ansatz demonstriert auf brillante Weise die 
 
 ## 3. Der Beweis von Präsident James A. Garfield
 
-Erstaunlicherweise hat James A. Garfield, der 20. Präsident der Vereinigten Staaten, diesen Satz 1876 mit seinem eigenen, einzigartigen Ansatz bewiesen. Er nutzte die **Fläche eines Trapezes**.
+James A. Garfield war Politiker und wurde später der 20. Präsident der Vereinigten Staaten. 1876, während seiner Zeit als Abgeordneter, wurde ein Beweis von ihm veröffentlicht, der die Fläche eines Trapezes auf zwei Arten berechnet. Die folgende Darstellung zeigt die Anordnung und die Rechnung. Siehe die [Erläuterung der Mathematical Association of America](https://old.maa.org/press/periodicals/convergence/mathematical-treasure-james-a-garfields-proof-of-the-pythagorean-theorem).
 
-### Ansatz mit einem Trapez
+Garfield ordnet zwei kongruente rechtwinklige Dreiecke in einem Trapez so an, dass sie ein rechtwinklig-gleichschenkliges Dreieck einschließen, dessen Katheten die Hypotenusen $c$ sind. Die parallelen Seiten des Trapezes haben die Längen $a$ und $b$, seine Höhe beträgt $a+b$.
 
 Legen Sie zwei kongruente rechtwinklige Dreiecke (mit den Seitenlängen $a, b, c$) in einer geraden Linie auf eine Achse und verbinden Sie ihre Eckpunkte zu einem Trapez.
 
@@ -125,43 +121,32 @@ Garfields Beweis, der von jemandem stammt, der sowohl Politiker als auch mathema
 
 ---
 
-## 4. Albert Einsteins Beweis durch Dimensionsanalyse
+## 4. Einsteins Beweis, rekonstruiert mit Ähnlichkeit und Flächenverhältnissen
 
-Albert Einstein, der größte Physiker des 20. Jahrhunderts, soll den Satz des [Pythagoras](https://kenji.blog/de/p/pythagoras/) in seiner Kindheit ebenfalls auf seine eigene Art bewiesen haben. Sein Ansatz nutzte das Konzept der **Dimensionsanalyse**, eine sehr intuitive, für einen Physiker charakteristische Methode.
+### Von der Ähnlichkeit zum Flächenverhältnis
 
-### Idee der Dimensionsanalyse
+Einstein erinnerte sich in autobiografischen Aufzeichnungen, dass er im Alter von etwa zwölf Jahren mithilfe ähnlicher Dreiecke selbst einen „Beweis“ des Satzes von [Pythagoras](https://kenji.blog/de/p/pythagoras/) gefunden habe. Den Beweis selbst hinterließ er jedoch nicht schriftlich. Der folgende Text zeigt eine verbreitete Rekonstruktion mit Ähnlichkeit und Flächenverhältnissen, nicht ein gesichertes Original von Einstein. Siehe diese [Darstellung der Rekonstruktion](https://www.newyorker.com/tech/annals-of-technology/einsteins-first-proof-pythagorean-theorem).
 
-Die Fläche $E$ eines beliebigen rechtwinkligen Dreiecks ist proportional zum Quadrat seiner Hypotenusenlänge $c$. Das liegt daran, dass die Fläche die Dimension "Länge im Quadrat" hat, und sobald die Form (Winkel) des Dreiecks bestimmt ist, wird seine Größe eindeutig durch das Quadrat eines einzigen Längenparameters (hier der Hypotenuse) definiert.
+Fällt man vom rechten Eckpunkt eines rechtwinkligen Dreiecks das Lot auf die Hypotenuse, zerfällt das Ausgangsdreieck in zwei kleinere rechtwinklige Dreiecke. Alle drei Dreiecke sind zueinander ähnlich.
 
-Daher kann die Fläche $E$ mit einer unbekannten Proportionalitätskonstante $m$ wie folgt ausgedrückt werden:
+Bei ähnlichen Dreiecken ist das Verhältnis zwischen der Dreiecksfläche und der Fläche des Quadrats über seiner Hypotenuse gleich. Bezeichnen wir dieses positive Verhältnis mit $f$, so sind die Flächen der Dreiecke mit Hypotenusen $c$, $a$ und $b$ gleich $fc^2$, $fa^2$ und $fb^2$.
 
-$$ E = m \cdot c^2 $$
+Die Fläche des großen Dreiecks ist die Summe der Flächen der beiden kleinen Dreiecke. Daher gilt:
 
-Fällen Sie nun, ähnlich wie bei dem zuvor erwähnten Ähnlichkeitsbeweis, ein Lot vom rechtwinkligen Scheitelpunkt auf die Hypotenuse, um das ursprüngliche Dreieck in zwei kleinere rechtwinklige Dreiecke zu unterteilen. Da diese kleineren Dreiecke dem ursprünglichen ähnlich sind, sind ihre Hypotenusen $a$ bzw. $b$.
+$$
+fc^2=fa^2+fb^2
+$$
 
-Somit können auch die Flächen $E_a$ und $E_b$ dieser beiden kleineren Dreiecke mit derselben Proportionalitätskonstante $m$ ausgedrückt werden:
+Division durch $f$ ergibt:
 
-$$ E_a = m \cdot a^2 $$
-$$ E_b = m \cdot b^2 $$
+$$
+c^2=a^2+b^2
+$$
 
-Da die Fläche des ursprünglichen großen Dreiecks gleich der Summe der Flächen der beiden kleineren Dreiecke ist:
-
-$$ E = E_a + E_b $$
-
-Setzt man die vorherigen Gleichungen in diese ein, ergibt sich:
-
-$$ m \cdot c^2 = m \cdot a^2 + m \cdot b^2 $$
-
-Teilt man beide Seiten durch die gemeinsame Konstante $m$, erhält man die Beziehung:
-
-$$ c^2 = a^2 + b^2 $$
-
-Dieser Beweis wurde nicht durch das Herumspielen mit Formeln abgeleitet, sondern aus einer **Intuition der physikalischen Dimensionen**, was einen Einblick in Einsteins außergewöhnliches Genie bietet.
+Der Schluss verwendet das gemeinsame Flächenverhältnis ähnlicher Dreiecke und die Additivität der Fläche; eine Dimensionsanalyse allein wäre dafür nicht ausreichend.
 
 ---
 
 ## Fazit
 
-Der Satz des [Pythagoras](https://kenji.blog/de/p/pythagoras/) ist nicht bloß eine auswendig zu lernende mathematische Formel. Er ist ein wunderbares Beispiel für das Wesen der Mathematik, dem man sich aus **verschiedenen Perspektiven** nähern kann, einschließlich geometrischer Rätsel, der Manipulation algebraischer Gleichungen und sogar dem physikalischen Konzept der Dimensionen.
-
-Neben den vier hier vorgestellten Beweisen gibt es weltweit unzählige weitere Ansätze, etwa einen Beweis von Leonardo da Vinci und Beweise mittels Origami. Versuchen Sie auf jeden Fall, selbst neue Beweismethoden zu erforschen. Die Welt der Mathematik ist immer voller neuer Entdeckungen.
+Der Satz des Pythagoras lässt sich mit unterschiedlichen Ideen beweisen, etwa mit Quadratflächen, ähnlichen Dreiecken und dem Flächenvergleich eines Trapezes. Der Abschnitt zu Einstein ist eine von seinen Erinnerungen angeregte Rekonstruktion, kein erhaltenes Original seines Beweises. Die Zahl der Beweise hängt davon ab, wie Varianten gezählt werden. Der Vergleich zeigt, wie dieselbe Beziehung aus verschiedenen mathematischen Blickwinkeln sichtbar wird.

@@ -25345,6 +25345,606 @@
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/demarcation-problem-science-pseudoscience-popper-falsifiability-lakatos/review.json",
       "evidenceHash": "62849e116563b8d00c46fd0c2c83f93d82572027008b933fe71eb266ba4089ba"
+    },
+    "post/descartes/index.en.md": {
+      "source": "post/descartes/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "ab10fa698ea575afd28867e81903e33be3dcfb3af7f920643c74b0aa496bcb76",
+      "translationHash": "d08ec81a750e9ce8a7049ef84884b5060a6e7718a96cd4dd5bf64e1c7eef530c",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/descartes/review.json",
+      "evidenceHash": "e05360835a0730b79a631a71f6bdc54e223b2fe3e534b600abbdce79f8df60fe"
+    },
+    "post/descartes/index.de.md": {
+      "source": "post/descartes/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "ab10fa698ea575afd28867e81903e33be3dcfb3af7f920643c74b0aa496bcb76",
+      "translationHash": "7330ad14c918c25ba17c2d045b6988b764b7e9895e18f2979b234b32615d7557",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/descartes/review.json",
+      "evidenceHash": "e05360835a0730b79a631a71f6bdc54e223b2fe3e534b600abbdce79f8df60fe"
+    },
+    "post/descartes/index.fr.md": {
+      "source": "post/descartes/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "ab10fa698ea575afd28867e81903e33be3dcfb3af7f920643c74b0aa496bcb76",
+      "translationHash": "d480b5738d4a5a04c2a83f33fae2cb883b659bf49b20720b3373b23146dd6578",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/descartes/review.json",
+      "evidenceHash": "e05360835a0730b79a631a71f6bdc54e223b2fe3e534b600abbdce79f8df60fe"
+    },
+    "post/descartes/index.es.md": {
+      "source": "post/descartes/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "ab10fa698ea575afd28867e81903e33be3dcfb3af7f920643c74b0aa496bcb76",
+      "translationHash": "604360d7cf8deb93312dfc33d78e20ca3608c76e5bfae9f9abb99dd59a6f47f9",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/descartes/review.json",
+      "evidenceHash": "e05360835a0730b79a631a71f6bdc54e223b2fe3e534b600abbdce79f8df60fe"
+    },
+    "post/descartes/index.pt.md": {
+      "source": "post/descartes/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "ab10fa698ea575afd28867e81903e33be3dcfb3af7f920643c74b0aa496bcb76",
+      "translationHash": "bea9d9e75fc4abe5b2f7829f386890c5e512766354676b55a05dba5c490062e4",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/descartes/review.json",
+      "evidenceHash": "e05360835a0730b79a631a71f6bdc54e223b2fe3e534b600abbdce79f8df60fe"
+    },
+    "post/descartes/index.zh-cn.md": {
+      "source": "post/descartes/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "ab10fa698ea575afd28867e81903e33be3dcfb3af7f920643c74b0aa496bcb76",
+      "translationHash": "800c827165a78a3f4d343a2621fa09fff3387b632dd493bf9fc507a44c0caee3",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/descartes/review.json",
+      "evidenceHash": "e05360835a0730b79a631a71f6bdc54e223b2fe3e534b600abbdce79f8df60fe"
+    },
+    "post/descartes/index.ko.md": {
+      "source": "post/descartes/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "ab10fa698ea575afd28867e81903e33be3dcfb3af7f920643c74b0aa496bcb76",
+      "translationHash": "b0ca2bb6bada36297c5b768b95a60a29a61bf6fb27a860bc8e0f426b45945775",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/descartes/review.json",
+      "evidenceHash": "e05360835a0730b79a631a71f6bdc54e223b2fe3e534b600abbdce79f8df60fe"
+    },
+    "post/descartes/index.ar.md": {
+      "source": "post/descartes/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "ab10fa698ea575afd28867e81903e33be3dcfb3af7f920643c74b0aa496bcb76",
+      "translationHash": "8ae42ed4912141d7ed6b53501e75b5ab37601fbe6477b83dd3d7445f0a3f609a",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/descartes/review.json",
+      "evidenceHash": "e05360835a0730b79a631a71f6bdc54e223b2fe3e534b600abbdce79f8df60fe"
+    },
+    "post/descartes/index.zh-tw.md": {
+      "source": "post/descartes/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "ab10fa698ea575afd28867e81903e33be3dcfb3af7f920643c74b0aa496bcb76",
+      "translationHash": "d98a8b0761606babb83cf3a64d5ad57ebea628f4236132436893c6e160f8dd67",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/descartes/review.json",
+      "evidenceHash": "e05360835a0730b79a631a71f6bdc54e223b2fe3e534b600abbdce79f8df60fe"
+    },
+    "post/descartes/index.id.md": {
+      "source": "post/descartes/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "ab10fa698ea575afd28867e81903e33be3dcfb3af7f920643c74b0aa496bcb76",
+      "translationHash": "cacc5cc969a20b01791ccfadaa5109482149710d1cbdc6b608a8723f02a0198d",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/descartes/review.json",
+      "evidenceHash": "e05360835a0730b79a631a71f6bdc54e223b2fe3e534b600abbdce79f8df60fe"
+    },
+    "post/descartes/index.hi.md": {
+      "source": "post/descartes/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "ab10fa698ea575afd28867e81903e33be3dcfb3af7f920643c74b0aa496bcb76",
+      "translationHash": "d007390d33f9baf017b4f83ad47823520b20c702f5260aadf47d60f418fc0dc9",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/descartes/review.json",
+      "evidenceHash": "e05360835a0730b79a631a71f6bdc54e223b2fe3e534b600abbdce79f8df60fe"
+    },
+    "post/descartes/index.ru.md": {
+      "source": "post/descartes/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "ab10fa698ea575afd28867e81903e33be3dcfb3af7f920643c74b0aa496bcb76",
+      "translationHash": "a67bec5293c88e4fc5c3dfe89cf4bfd08d3afbad4c71ff1d829f7118d9cc78bd",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/descartes/review.json",
+      "evidenceHash": "e05360835a0730b79a631a71f6bdc54e223b2fe3e534b600abbdce79f8df60fe"
+    },
+    "post/design-patterns-modern-practices/index.en.md": {
+      "source": "post/design-patterns-modern-practices/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "19c2a46fd1413bf8da7d5923bb038ef6007d50b08a59b96101407b5a84ec71e9",
+      "translationHash": "74b204ccad0470cb9d9870ee86c27132ca4540fb9bc84f46a58548cbf59e2197",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/design-patterns-modern-practices/review.json",
+      "evidenceHash": "366762a9024ba3ba5c418c3e32f6c0fb406027fe417fcc9d5a7b6c89cd790a4a"
+    },
+    "post/design-patterns-modern-practices/index.de.md": {
+      "source": "post/design-patterns-modern-practices/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "19c2a46fd1413bf8da7d5923bb038ef6007d50b08a59b96101407b5a84ec71e9",
+      "translationHash": "baddca3b01a059f7a5ceba55b1bbf9f6681b997d9bcf7222568c64d34b2adfed",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/design-patterns-modern-practices/review.json",
+      "evidenceHash": "366762a9024ba3ba5c418c3e32f6c0fb406027fe417fcc9d5a7b6c89cd790a4a"
+    },
+    "post/design-patterns-modern-practices/index.fr.md": {
+      "source": "post/design-patterns-modern-practices/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "19c2a46fd1413bf8da7d5923bb038ef6007d50b08a59b96101407b5a84ec71e9",
+      "translationHash": "4d64ccbc9e0efaaa79d10f80bc8c6fe0888258648c8d96dbc1037602f17eea09",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/design-patterns-modern-practices/review.json",
+      "evidenceHash": "366762a9024ba3ba5c418c3e32f6c0fb406027fe417fcc9d5a7b6c89cd790a4a"
+    },
+    "post/design-patterns-modern-practices/index.es.md": {
+      "source": "post/design-patterns-modern-practices/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "19c2a46fd1413bf8da7d5923bb038ef6007d50b08a59b96101407b5a84ec71e9",
+      "translationHash": "70fae555cf4ce382849dfaa4025a0c11bb03969402463e8dc37d7a76bf075e5b",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/design-patterns-modern-practices/review.json",
+      "evidenceHash": "366762a9024ba3ba5c418c3e32f6c0fb406027fe417fcc9d5a7b6c89cd790a4a"
+    },
+    "post/design-patterns-modern-practices/index.pt.md": {
+      "source": "post/design-patterns-modern-practices/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "19c2a46fd1413bf8da7d5923bb038ef6007d50b08a59b96101407b5a84ec71e9",
+      "translationHash": "d203a9643bc4ebfed4012814aabb94923b66eebace1f8a863d746a639845e375",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/design-patterns-modern-practices/review.json",
+      "evidenceHash": "366762a9024ba3ba5c418c3e32f6c0fb406027fe417fcc9d5a7b6c89cd790a4a"
+    },
+    "post/design-patterns-modern-practices/index.zh-cn.md": {
+      "source": "post/design-patterns-modern-practices/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "19c2a46fd1413bf8da7d5923bb038ef6007d50b08a59b96101407b5a84ec71e9",
+      "translationHash": "be34bb5c2d7742d4f4bd0871306ee1e39be2307f770ba1c603cee8cef92807bd",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/design-patterns-modern-practices/review.json",
+      "evidenceHash": "366762a9024ba3ba5c418c3e32f6c0fb406027fe417fcc9d5a7b6c89cd790a4a"
+    },
+    "post/design-patterns-modern-practices/index.ko.md": {
+      "source": "post/design-patterns-modern-practices/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "19c2a46fd1413bf8da7d5923bb038ef6007d50b08a59b96101407b5a84ec71e9",
+      "translationHash": "d22352ef1cb3f8424318ff3cb2b680ca14e8c3f2426a28575a23e93c38dbae48",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/design-patterns-modern-practices/review.json",
+      "evidenceHash": "366762a9024ba3ba5c418c3e32f6c0fb406027fe417fcc9d5a7b6c89cd790a4a"
+    },
+    "post/design-patterns-modern-practices/index.ar.md": {
+      "source": "post/design-patterns-modern-practices/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "19c2a46fd1413bf8da7d5923bb038ef6007d50b08a59b96101407b5a84ec71e9",
+      "translationHash": "6cb52184624da28f36e6de80b68f92a7ff30360acfeea018b54cb08c126d0698",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/design-patterns-modern-practices/review.json",
+      "evidenceHash": "366762a9024ba3ba5c418c3e32f6c0fb406027fe417fcc9d5a7b6c89cd790a4a"
+    },
+    "post/design-patterns-modern-practices/index.zh-tw.md": {
+      "source": "post/design-patterns-modern-practices/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "19c2a46fd1413bf8da7d5923bb038ef6007d50b08a59b96101407b5a84ec71e9",
+      "translationHash": "b6e91b31181aaf2147df467b448e40679200a9fad021db3738017930942a86bd",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/design-patterns-modern-practices/review.json",
+      "evidenceHash": "366762a9024ba3ba5c418c3e32f6c0fb406027fe417fcc9d5a7b6c89cd790a4a"
+    },
+    "post/design-patterns-modern-practices/index.id.md": {
+      "source": "post/design-patterns-modern-practices/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "19c2a46fd1413bf8da7d5923bb038ef6007d50b08a59b96101407b5a84ec71e9",
+      "translationHash": "5343e62cf7e846257229c6361b808625c89e4504ffe1fa8a72d1242e36546075",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/design-patterns-modern-practices/review.json",
+      "evidenceHash": "366762a9024ba3ba5c418c3e32f6c0fb406027fe417fcc9d5a7b6c89cd790a4a"
+    },
+    "post/design-patterns-modern-practices/index.hi.md": {
+      "source": "post/design-patterns-modern-practices/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "19c2a46fd1413bf8da7d5923bb038ef6007d50b08a59b96101407b5a84ec71e9",
+      "translationHash": "1d3f325702aa0f1103980804eb62e57445e4a7bc4fdea7e9c49f4d1183dca75d",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/design-patterns-modern-practices/review.json",
+      "evidenceHash": "366762a9024ba3ba5c418c3e32f6c0fb406027fe417fcc9d5a7b6c89cd790a4a"
+    },
+    "post/design-patterns-modern-practices/index.ru.md": {
+      "source": "post/design-patterns-modern-practices/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "19c2a46fd1413bf8da7d5923bb038ef6007d50b08a59b96101407b5a84ec71e9",
+      "translationHash": "9b9eb405062929a15d398def02225a145812f8b19158ecee8f041486d235d42b",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/design-patterns-modern-practices/review.json",
+      "evidenceHash": "366762a9024ba3ba5c418c3e32f6c0fb406027fe417fcc9d5a7b6c89cd790a4a"
+    },
+    "post/diagonalization-and-jordan-normal-form/index.en.md": {
+      "source": "post/diagonalization-and-jordan-normal-form/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "818baf81e3a9c604f899621d1c22c8ad555d24efbb065089b9f47325da37a515",
+      "translationHash": "8c8975978e5e837ffaff9c826b4ac04b2ab77e752be5ecbf9fd82ea0756b76f1",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/diagonalization-and-jordan-normal-form/review.json",
+      "evidenceHash": "caf8b8230ef4e624d06ffaf172a412d2a5fa9259d255147f296796001bb4475c"
+    },
+    "post/diagonalization-and-jordan-normal-form/index.es.md": {
+      "source": "post/diagonalization-and-jordan-normal-form/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "818baf81e3a9c604f899621d1c22c8ad555d24efbb065089b9f47325da37a515",
+      "translationHash": "110810ec2532d4108cdfc9a860559872c6dcd421ab3c67467e1f8e2857ddd838",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/diagonalization-and-jordan-normal-form/review.json",
+      "evidenceHash": "caf8b8230ef4e624d06ffaf172a412d2a5fa9259d255147f296796001bb4475c"
+    },
+    "post/diagonalization-and-jordan-normal-form/index.zh-cn.md": {
+      "source": "post/diagonalization-and-jordan-normal-form/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "818baf81e3a9c604f899621d1c22c8ad555d24efbb065089b9f47325da37a515",
+      "translationHash": "8b8ad85ff06c3e2265300161ea7dabc7f12d48d48b2d06473ba8ec1eed2aed32",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/diagonalization-and-jordan-normal-form/review.json",
+      "evidenceHash": "caf8b8230ef4e624d06ffaf172a412d2a5fa9259d255147f296796001bb4475c"
+    },
+    "post/diagonalization-and-jordan-normal-form/index.de.md": {
+      "source": "post/diagonalization-and-jordan-normal-form/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "818baf81e3a9c604f899621d1c22c8ad555d24efbb065089b9f47325da37a515",
+      "translationHash": "b6a9b6bcdc897e0cf7b72b573080424d2ea68d6a161ef2c578a425580bfac1ae",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/diagonalization-and-jordan-normal-form/review.json",
+      "evidenceHash": "caf8b8230ef4e624d06ffaf172a412d2a5fa9259d255147f296796001bb4475c"
+    },
+    "post/diagonalization-and-jordan-normal-form/index.fr.md": {
+      "source": "post/diagonalization-and-jordan-normal-form/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "818baf81e3a9c604f899621d1c22c8ad555d24efbb065089b9f47325da37a515",
+      "translationHash": "9f6d26978fa6ee0226ad0f4ce7870c640a65469814fe846a694e0e371ee816eb",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/diagonalization-and-jordan-normal-form/review.json",
+      "evidenceHash": "caf8b8230ef4e624d06ffaf172a412d2a5fa9259d255147f296796001bb4475c"
+    },
+    "post/diagonalization-and-jordan-normal-form/index.pt.md": {
+      "source": "post/diagonalization-and-jordan-normal-form/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "818baf81e3a9c604f899621d1c22c8ad555d24efbb065089b9f47325da37a515",
+      "translationHash": "bea25f4c2a87798e539cc889fac8e25ce4505417a10461df986bf54d90404cdb",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/diagonalization-and-jordan-normal-form/review.json",
+      "evidenceHash": "caf8b8230ef4e624d06ffaf172a412d2a5fa9259d255147f296796001bb4475c"
+    },
+    "post/diagonalization-and-jordan-normal-form/index.ar.md": {
+      "source": "post/diagonalization-and-jordan-normal-form/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "818baf81e3a9c604f899621d1c22c8ad555d24efbb065089b9f47325da37a515",
+      "translationHash": "d7ea53e8883ac08a76f336f8884181776a2cab42c608f53d452d1bee54bdaf78",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/diagonalization-and-jordan-normal-form/review.json",
+      "evidenceHash": "caf8b8230ef4e624d06ffaf172a412d2a5fa9259d255147f296796001bb4475c"
+    },
+    "post/diagonalization-and-jordan-normal-form/index.hi.md": {
+      "source": "post/diagonalization-and-jordan-normal-form/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "818baf81e3a9c604f899621d1c22c8ad555d24efbb065089b9f47325da37a515",
+      "translationHash": "0dd9b0e24a9ba81a67ed385b71966fd91783177bf78d8a475632d59245737d4a",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/diagonalization-and-jordan-normal-form/review.json",
+      "evidenceHash": "caf8b8230ef4e624d06ffaf172a412d2a5fa9259d255147f296796001bb4475c"
+    },
+    "post/diagonalization-and-jordan-normal-form/index.id.md": {
+      "source": "post/diagonalization-and-jordan-normal-form/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "818baf81e3a9c604f899621d1c22c8ad555d24efbb065089b9f47325da37a515",
+      "translationHash": "dd89bb52b0d2493a97a18aeca75ab39a1030133ab56f778f0f6fd10682bb21ce",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/diagonalization-and-jordan-normal-form/review.json",
+      "evidenceHash": "caf8b8230ef4e624d06ffaf172a412d2a5fa9259d255147f296796001bb4475c"
+    },
+    "post/diagonalization-and-jordan-normal-form/index.ko.md": {
+      "source": "post/diagonalization-and-jordan-normal-form/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "818baf81e3a9c604f899621d1c22c8ad555d24efbb065089b9f47325da37a515",
+      "translationHash": "4c596fd29c1876b1111cbdb3da3e9f05f6314f8d89ce5601387c71ffc9ecde69",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/diagonalization-and-jordan-normal-form/review.json",
+      "evidenceHash": "caf8b8230ef4e624d06ffaf172a412d2a5fa9259d255147f296796001bb4475c"
+    },
+    "post/diagonalization-and-jordan-normal-form/index.ru.md": {
+      "source": "post/diagonalization-and-jordan-normal-form/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "818baf81e3a9c604f899621d1c22c8ad555d24efbb065089b9f47325da37a515",
+      "translationHash": "0572966c8c6071c80495d2b1fdda118ad3851ea36de69e242ba5e06b8e38bb07",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/diagonalization-and-jordan-normal-form/review.json",
+      "evidenceHash": "caf8b8230ef4e624d06ffaf172a412d2a5fa9259d255147f296796001bb4475c"
+    },
+    "post/diagonalization-and-jordan-normal-form/index.zh-tw.md": {
+      "source": "post/diagonalization-and-jordan-normal-form/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "818baf81e3a9c604f899621d1c22c8ad555d24efbb065089b9f47325da37a515",
+      "translationHash": "aa98332215c3b4d5c6e25f1da48eb66237b0f22a3fcc30244dfcbf3062752127",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/diagonalization-and-jordan-normal-form/review.json",
+      "evidenceHash": "caf8b8230ef4e624d06ffaf172a412d2a5fa9259d255147f296796001bb4475c"
+    },
+    "post/diophantus/index.ar.md": {
+      "source": "post/diophantus/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "9fd2428ed014a665d4bdd295fd2b6232157e9098b798d795cc6d5660639ba1a0",
+      "translationHash": "7c7b054769db7d8e0cca9ed429820d64cee818368411287542d437bc57274800",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/diophantus/review.json",
+      "evidenceHash": "d3f4cedd09c49298d69e4147184e3227ff734ce73cfb9d1af8c48b10aad82c3c"
+    },
+    "post/diophantus/index.de.md": {
+      "source": "post/diophantus/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "9fd2428ed014a665d4bdd295fd2b6232157e9098b798d795cc6d5660639ba1a0",
+      "translationHash": "c81b348eddd165fdef1964a8f917c24f69eb1aac0494928877b5331a9ed740ea",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/diophantus/review.json",
+      "evidenceHash": "d3f4cedd09c49298d69e4147184e3227ff734ce73cfb9d1af8c48b10aad82c3c"
+    },
+    "post/diophantus/index.en.md": {
+      "source": "post/diophantus/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "9fd2428ed014a665d4bdd295fd2b6232157e9098b798d795cc6d5660639ba1a0",
+      "translationHash": "85685bc8997a02355296e8501fcfa7bda28da199d0a06b8c05efebc7eaa12ea8",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/diophantus/review.json",
+      "evidenceHash": "d3f4cedd09c49298d69e4147184e3227ff734ce73cfb9d1af8c48b10aad82c3c"
+    },
+    "post/diophantus/index.es.md": {
+      "source": "post/diophantus/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "9fd2428ed014a665d4bdd295fd2b6232157e9098b798d795cc6d5660639ba1a0",
+      "translationHash": "1899a7624a1bd66ca8af53cded760ffa1034a5c6ad6b086fa307d7195640792d",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/diophantus/review.json",
+      "evidenceHash": "d3f4cedd09c49298d69e4147184e3227ff734ce73cfb9d1af8c48b10aad82c3c"
+    },
+    "post/diophantus/index.fr.md": {
+      "source": "post/diophantus/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "9fd2428ed014a665d4bdd295fd2b6232157e9098b798d795cc6d5660639ba1a0",
+      "translationHash": "c6dfa134b2b67529f4acfd8f170f6072be6870946db49e661a9746e803282cd0",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/diophantus/review.json",
+      "evidenceHash": "d3f4cedd09c49298d69e4147184e3227ff734ce73cfb9d1af8c48b10aad82c3c"
+    },
+    "post/diophantus/index.hi.md": {
+      "source": "post/diophantus/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "9fd2428ed014a665d4bdd295fd2b6232157e9098b798d795cc6d5660639ba1a0",
+      "translationHash": "4b223db21fa1cef74d06bb8bafd3d1d5ea9830c65c0cb810db0aec93590999d9",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/diophantus/review.json",
+      "evidenceHash": "d3f4cedd09c49298d69e4147184e3227ff734ce73cfb9d1af8c48b10aad82c3c"
+    },
+    "post/diophantus/index.id.md": {
+      "source": "post/diophantus/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "9fd2428ed014a665d4bdd295fd2b6232157e9098b798d795cc6d5660639ba1a0",
+      "translationHash": "f141e73e57814aa3d8a8c94969ff49f349553b4e87cafb2488d62bf639658e1d",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/diophantus/review.json",
+      "evidenceHash": "d3f4cedd09c49298d69e4147184e3227ff734ce73cfb9d1af8c48b10aad82c3c"
+    },
+    "post/diophantus/index.ko.md": {
+      "source": "post/diophantus/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "9fd2428ed014a665d4bdd295fd2b6232157e9098b798d795cc6d5660639ba1a0",
+      "translationHash": "1b7033bba4c361d6c3f299d5fc2c7345f71ab282a7a4f64b73dbfd4cce33aac4",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/diophantus/review.json",
+      "evidenceHash": "d3f4cedd09c49298d69e4147184e3227ff734ce73cfb9d1af8c48b10aad82c3c"
+    },
+    "post/diophantus/index.pt.md": {
+      "source": "post/diophantus/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "9fd2428ed014a665d4bdd295fd2b6232157e9098b798d795cc6d5660639ba1a0",
+      "translationHash": "7ec15bec5b6f7d6ab7a9277db7d4fc280a0c9ed9988ce3be515b238dca5b35ff",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/diophantus/review.json",
+      "evidenceHash": "d3f4cedd09c49298d69e4147184e3227ff734ce73cfb9d1af8c48b10aad82c3c"
+    },
+    "post/diophantus/index.ru.md": {
+      "source": "post/diophantus/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "9fd2428ed014a665d4bdd295fd2b6232157e9098b798d795cc6d5660639ba1a0",
+      "translationHash": "71ec8f70e700edaa0909bd1bdbe7fe4c628b33cb7b6a99b81f814bd53dafd026",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/diophantus/review.json",
+      "evidenceHash": "d3f4cedd09c49298d69e4147184e3227ff734ce73cfb9d1af8c48b10aad82c3c"
+    },
+    "post/diophantus/index.zh-cn.md": {
+      "source": "post/diophantus/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "9fd2428ed014a665d4bdd295fd2b6232157e9098b798d795cc6d5660639ba1a0",
+      "translationHash": "6ec74b7e2ee9bce48bc842fe275cc06c04a0892b3824e1cf7452ba00237235a3",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/diophantus/review.json",
+      "evidenceHash": "d3f4cedd09c49298d69e4147184e3227ff734ce73cfb9d1af8c48b10aad82c3c"
+    },
+    "post/diophantus/index.zh-tw.md": {
+      "source": "post/diophantus/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "9fd2428ed014a665d4bdd295fd2b6232157e9098b798d795cc6d5660639ba1a0",
+      "translationHash": "74bc5103522744ab7ea734c72f7d4e95acbaa87f8e07610c07e372cea8a1aa48",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/diophantus/review.json",
+      "evidenceHash": "d3f4cedd09c49298d69e4147184e3227ff734ce73cfb9d1af8c48b10aad82c3c"
+    },
+    "post/diverse-proofs-of-pythagorean-theorem/index.ar.md": {
+      "source": "post/diverse-proofs-of-pythagorean-theorem/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "c85b6ad4007de6b121219eee69153f96efb94608866135fc7091ce112f17a384",
+      "translationHash": "eac0d8f9305f84c2f5e1e440c307ded03ad53ecc8fe3948512d0191db5b3e003",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/diverse-proofs-of-pythagorean-theorem/review.json",
+      "evidenceHash": "cff921433a4725757e44944f697d3db5e6c747ba0836719c61b16ac9ca3de81b"
+    },
+    "post/diverse-proofs-of-pythagorean-theorem/index.de.md": {
+      "source": "post/diverse-proofs-of-pythagorean-theorem/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "c85b6ad4007de6b121219eee69153f96efb94608866135fc7091ce112f17a384",
+      "translationHash": "1d41ccfbd17b59b666ef4a9692be07cf5d84696b6b1e7d6aaf64599efc253f6c",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/diverse-proofs-of-pythagorean-theorem/review.json",
+      "evidenceHash": "cff921433a4725757e44944f697d3db5e6c747ba0836719c61b16ac9ca3de81b"
+    },
+    "post/diverse-proofs-of-pythagorean-theorem/index.en.md": {
+      "source": "post/diverse-proofs-of-pythagorean-theorem/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "c85b6ad4007de6b121219eee69153f96efb94608866135fc7091ce112f17a384",
+      "translationHash": "9c0943fcc00de20686ceebf56d4c76565215ea8a2d68eda97b6e4ecf6ff41f9a",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/diverse-proofs-of-pythagorean-theorem/review.json",
+      "evidenceHash": "cff921433a4725757e44944f697d3db5e6c747ba0836719c61b16ac9ca3de81b"
+    },
+    "post/diverse-proofs-of-pythagorean-theorem/index.es.md": {
+      "source": "post/diverse-proofs-of-pythagorean-theorem/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "c85b6ad4007de6b121219eee69153f96efb94608866135fc7091ce112f17a384",
+      "translationHash": "c7e86fb4fe1c8d42890a1454ebc83bb729044c8365d6d4a4a1b44bcd1a786cb7",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/diverse-proofs-of-pythagorean-theorem/review.json",
+      "evidenceHash": "cff921433a4725757e44944f697d3db5e6c747ba0836719c61b16ac9ca3de81b"
+    },
+    "post/diverse-proofs-of-pythagorean-theorem/index.fr.md": {
+      "source": "post/diverse-proofs-of-pythagorean-theorem/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "c85b6ad4007de6b121219eee69153f96efb94608866135fc7091ce112f17a384",
+      "translationHash": "229384f00d232252dc9e76acf38bd61a261ec1825e02baffc86262391e480fae",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/diverse-proofs-of-pythagorean-theorem/review.json",
+      "evidenceHash": "cff921433a4725757e44944f697d3db5e6c747ba0836719c61b16ac9ca3de81b"
+    },
+    "post/diverse-proofs-of-pythagorean-theorem/index.hi.md": {
+      "source": "post/diverse-proofs-of-pythagorean-theorem/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "c85b6ad4007de6b121219eee69153f96efb94608866135fc7091ce112f17a384",
+      "translationHash": "db5e8a819aa2b7d4db57bde5dcce0f6d528dda31f941c5be8cb91240a5ff7053",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/diverse-proofs-of-pythagorean-theorem/review.json",
+      "evidenceHash": "cff921433a4725757e44944f697d3db5e6c747ba0836719c61b16ac9ca3de81b"
+    },
+    "post/diverse-proofs-of-pythagorean-theorem/index.id.md": {
+      "source": "post/diverse-proofs-of-pythagorean-theorem/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "c85b6ad4007de6b121219eee69153f96efb94608866135fc7091ce112f17a384",
+      "translationHash": "6668f3216a8847d47e888a92390be510be8d4928e138d6316e28032ba5b07f50",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/diverse-proofs-of-pythagorean-theorem/review.json",
+      "evidenceHash": "cff921433a4725757e44944f697d3db5e6c747ba0836719c61b16ac9ca3de81b"
+    },
+    "post/diverse-proofs-of-pythagorean-theorem/index.ko.md": {
+      "source": "post/diverse-proofs-of-pythagorean-theorem/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "c85b6ad4007de6b121219eee69153f96efb94608866135fc7091ce112f17a384",
+      "translationHash": "4b65cca62118617c553c287e9aa4069a94fd2af0d7d5fed61d00c54b7226936c",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/diverse-proofs-of-pythagorean-theorem/review.json",
+      "evidenceHash": "cff921433a4725757e44944f697d3db5e6c747ba0836719c61b16ac9ca3de81b"
+    },
+    "post/diverse-proofs-of-pythagorean-theorem/index.pt.md": {
+      "source": "post/diverse-proofs-of-pythagorean-theorem/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "c85b6ad4007de6b121219eee69153f96efb94608866135fc7091ce112f17a384",
+      "translationHash": "437bf738b40afd41ed9781538eed2d80f54725ce20e8cf833cafb5d80c5e937c",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/diverse-proofs-of-pythagorean-theorem/review.json",
+      "evidenceHash": "cff921433a4725757e44944f697d3db5e6c747ba0836719c61b16ac9ca3de81b"
+    },
+    "post/diverse-proofs-of-pythagorean-theorem/index.ru.md": {
+      "source": "post/diverse-proofs-of-pythagorean-theorem/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "c85b6ad4007de6b121219eee69153f96efb94608866135fc7091ce112f17a384",
+      "translationHash": "da334b6c818fb98246c36e875ce86a877e8edce9d592f745ed1047e33dd483e2",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/diverse-proofs-of-pythagorean-theorem/review.json",
+      "evidenceHash": "cff921433a4725757e44944f697d3db5e6c747ba0836719c61b16ac9ca3de81b"
+    },
+    "post/diverse-proofs-of-pythagorean-theorem/index.zh-cn.md": {
+      "source": "post/diverse-proofs-of-pythagorean-theorem/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "c85b6ad4007de6b121219eee69153f96efb94608866135fc7091ce112f17a384",
+      "translationHash": "5d9b012d713289639bb107d669fcd829e2e8ab05c0477aa4285cfc9b99bd21b6",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/diverse-proofs-of-pythagorean-theorem/review.json",
+      "evidenceHash": "cff921433a4725757e44944f697d3db5e6c747ba0836719c61b16ac9ca3de81b"
+    },
+    "post/diverse-proofs-of-pythagorean-theorem/index.zh-tw.md": {
+      "source": "post/diverse-proofs-of-pythagorean-theorem/index.md",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "c85b6ad4007de6b121219eee69153f96efb94608866135fc7091ce112f17a384",
+      "translationHash": "67e2f2426e969e90d9ecd57ef6b0ae27da6297030d0125ac25cc0297c13d69e5",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/diverse-proofs-of-pythagorean-theorem/review.json",
+      "evidenceHash": "cff921433a4725757e44944f697d3db5e6c747ba0836719c61b16ac9ca3de81b"
     }
   }
 }

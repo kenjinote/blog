@@ -24,13 +24,13 @@ Dans cet article, nous explorerons en profondeur la position des patrons GoF dan
 
 Les patrons de conception sont **« des solutions générales à des problèmes qui surviennent fréquemment dans un contexte donné »**. La plupart des problèmes que le GoF tentait de résoudre étaient en fait des solutions de contournement (workarounds) pour compenser le « manque de fonctionnalités des langages de l'époque ».
 
-Par exemple, dans les langages sans fonctions de première classe (First-class functions), les patrons `Strategy` et `Command` étaient nécessaires pour encapsuler le comportement en tant qu'objet. Cependant, dans les langages modernes où les fonctions peuvent être passées directement, ces patrons ne sont que du code standard redondant (boilerplate). Par exemple, avec un nombre de classes $C$ et un nombre d'interfaces $I$, la complexité traditionnelle du GoF peut être exprimée comme $\mathcal{O}(C \times I)$, mais cette complexité est considérablement réduite avec l'approche fonctionnelle.
+Avec des fonctions de première classe, une Strategy simple peut souvent être passée comme fonction. Une Command peut rester un objet si elle doit conserver un état, être mise en file ou sérialisée, ou permettre une annulation. Le code répétitif dépend du langage et des besoins ; il n’existe pas de formule générale telle que O(C × I) pour les patrons GoF.
 
 ## 3. Réévaluation moderne des patrons GoF et alternatives
 
 Ici, nous examinerons certains patrons GoF représentatifs et comment ils ont été remplacés dans les langages modernes (TypeScript, Kotlin, [Rust](https://kenji.blog/fr/p/webassembly-wasm-current-future/), etc.).
 
-### 3.1. Le patron Strategy : L'élimination par les fonctions de première classe
+### 3.1. Patron Strategy : souvent simplifié par les fonctions de première classe
 
 Le patron `Strategy` définit une famille d'algorithmes, encapsule chacun d'eux et les rend interchangeables.
 
@@ -65,7 +65,7 @@ class ShoppingCart {
 
 **L'approche moderne (TypeScript / Fonctionnelle)**
 
-Dans les langages modernes, il suffit de passer la fonction elle-même en argument (fonction d'ordre supérieur). Aucune hiérarchie d'interfaces ou de classes n'est requise.
+Pour une Strategy simple, passer une fonction suffit souvent. Classes et interfaces restent utiles si une stratégie a besoin d’un état, de plusieurs opérations ou d’un type explicite.
 
 ```typescript
 // Un alias de type suffit
@@ -107,7 +107,9 @@ Dans **l'approche GoF traditionnelle**, une implémentation lourde était néces
 **L'approche moderne (Kotlin Flow)**
 
 ```kotlin
-// Gestion réactive de l'état avec Flow
+import kotlinx.coroutines.*
+import kotlinx.coroutines.flow.*
+
 class WeatherStation {
     private val _temperature = MutableStateFlow(0.0)
     val temperature: StateFlow<Double> = _temperature.asStateFlow()
@@ -117,21 +119,25 @@ class WeatherStation {
     }
 }
 
-// Côté observateur (Observer)
-coroutineScope.launch {
-    weatherStation.temperature.collect { temp ->
-        println("Température mise à jour : $temp")
+fun main() = runBlocking {
+    val weatherStation = WeatherStation()
+    val observer = launch {
+        weatherStation.temperature.collect { temp ->
+            println("Temperature updated: $temp")
+        }
     }
+    weatherStation.updateTemperature(20.0)
+    observer.cancelAndJoin()
 }
 ```
 
-Puisque les flux asynchrones sont pris en charge au niveau du langage, il n'est pas nécessaire de créer son propre mécanisme de notification.
+Des bibliothèques comme Kotlin Flow et les API de flux des plateformes peuvent fournir des mécanismes de notification ; les applications n’ont donc souvent pas à les réimplémenter. Les possibilités varient selon le langage et les bibliothèques.
 
-### 3.3. Le patron Visitor : Pattern Matching et Types de Données Algébriques (ADT)
+### 3.3. Patron Visitor : quand les ADT et le pattern matching conviennent
 
 Le patron `Visitor` est un patron pour séparer les structures de données du traitement qui leur est appliqué, mais il présentait le problème d'avoir une implémentation très complexe et contre-intuitive (nécessitant un double dispatch).
 
-Aujourd'hui, ce problème est élégamment résolu en utilisant des langages ([Rust](https://kenji.blog/fr/p/webassembly-wasm-current-future/), Kotlin, Swift, Scala, etc.) dotés de **types de données algébriques (ADT)** et de **pattern matching**.
+Les ADT et le pattern matching peuvent remplacer Visitor lorsque l’ensemble des variantes est fermé. Ils facilitent la vérification de chaque variante lors de l’ajout d’une opération ; Visitor facilite souvent l’ajout d’opérations sans modifier les types de données. Le choix dépend de la partie du modèle susceptible d’évoluer.
 
 **L'approche moderne (Énumérations et Pattern Match de [Rust](https://kenji.blog/fr/p/programming-languages-history-paradigm-evolution/))**
 
@@ -151,11 +157,11 @@ fn calculate_area(shape: &Shape) -> f64 {
 }
 ```
 
-De cette façon, l'enchaînement des méthodes `accept` ou `visit` devient totalement inutile, rendant l'intention du code claire. Étant donné que le compilateur vérifie l'exhaustivité (si tous les cas sont traités), la sécurité est également grandement améliorée.
+Avec un ensemble fermé de variantes, le pattern matching peut éviter la chaîne `accept`/`visit` et le double dispatch. La vérification d’exhaustivité n’aide que si le compilateur peut énumérer les variantes.
 
-### 3.4. Le patron Singleton : Le pire anti-patron ?
+### 3.4. Singletons définis dans les classes et scopes des conteneurs DI
 
-Le patron `Singleton` est souvent considéré aujourd'hui comme un **anti-patron** car il crée un état global, rend les tests difficiles et constitue un foyer de bugs dans les environnements multithreads.
+Un Singleton défini dans une classe avec un point d’accès global comme `getInstance()` peut masquer les dépendances et compliquer les tests. Une instance partagée n’est pas automatiquement un anti-patron ; les risques dépendent de la gestion de l’accès et de sa durée de vie.
 
 Dans les meilleures pratiques modernes, l'**injection de dépendances (Dependency Injection : DI)** est utilisée pour gérer le cycle de vie.
 
@@ -167,17 +173,17 @@ graph TD
     E["Service B"] -->|"Dépend de"| B
 ```
 
-Étant donné que les conteneurs DI tels que Spring Framework ([Java](https://kenji.blog/fr/p/programming-languages-history-paradigm-evolution/)), NestJS (TypeScript) et Dagger/Hilt (Android) gèrent la création et la destruction des instances, vous ne devriez pas écrire de logique Singleton (`getInstance()` ou `private constructor`) dans la classe elle-même.
+Les conteneurs DI comme Spring, NestJS et Dagger/Hilt peuvent gérer une instance partagée avec un scope Singleton. C’est différent d’une classe qui fournit elle-même un point d’accès global. Pour les objets partagés, la sécurité des accès concurrents reste à considérer.
 
 ## 4. Les patrons de conception dans la programmation fonctionnelle
 
-Le monde de la programmation fonctionnelle possède des « patrons » d'une dimension différente de ceux du GoF. Ceux-ci s'appuient sur la théorie mathématique des catégories (Category Theory).
+La programmation fonctionnelle possède aussi des abstractions réutilisables. Certaines, comme les monades, s’appuient sur la théorie des catégories, mais tous les patrons fonctionnels n’en découlent pas. Nous nous concentrons ici sur la composition de calculs dans les programmes.
 
 ### 4.1. Contrôle des effets secondaires avec les Monades
 
-Alors que les patrons GoF supposent une « mutation de l'état », l'approche fonctionnelle confine les effets secondaires (exceptions, traitements asynchrones, possibilité de Null) dans le système de types.
+`Maybe`/`Option` peut représenter une absence, tandis que `Either`/`Result` représente un succès ou un échec. `bind` compose des calculs porteurs d’un tel contexte. Ce n’est pas un remplacement terme à terme de Null Object ou de la gestion des exceptions, et les types ne contiennent pas à eux seuls tous les effets de bord.
 
-Par exemple, le patron Null Object ou la gestion des exceptions sont remplacés par des monades telles que `Maybe` (Optional) ou `Either` (Result).
+`Maybe` (ou `Option`) représente une valeur absente ; `Either` (ou `Result`) représente l’un de deux résultats, souvent une valeur ou une erreur. Comme monades, ils enchaînent des calculs qui tiennent compte de l’absence ou de l’échec.
 
 $$
 f: A \rightarrow M[B]
@@ -201,7 +207,10 @@ fn divide(numerator: f64, denominator: f64) -> Result<f64, String> {
 }
 
 // Composition de la gestion des erreurs (flatMap / and_then)
-let result = divide(10.0, 2.0).and_then(|res| divide(res, 2.0));
+fn main() {
+    let result = divide(10.0, 2.0).and_then(|res| divide(res, 2.0));
+    println!("{result:?}");
+}
 ```
 
 ## 5. Les patrons GoF qui survivent ou ont évolué aujourd'hui
@@ -210,7 +219,7 @@ Tous les patrons GoF ne sont pas morts. Les patrons qui opèrent aux limites arc
 
 1. **Facade (Façade)** : Le concept de fournir une interface simple à un sous-système complexe a été mis à l'échelle sous forme d'[API Gateway](https://kenji.blog/fr/p/microservices-architecture-bff-api-gateway/) (BFF : [Backend for Frontend](https://kenji.blog/fr/p/microservices-architecture-bff-api-gateway/)) dans l'architecture de microservices.
 2. **Adapter (Adaptateur)** : Il sert de pierre angulaire pour l'intégration avec des systèmes externes et pour maintenir le système faiblement couplé, comme les « ports et adaptateurs » dans l'architecture propre (Clean Architecture) ou l'architecture hexagonale.
-3. **Decorator (Décorateur)** : Dans Python et TypeScript, il a été sublimé en une fonctionnalité de métaprogrammation basée sur des annotations, `@Decorator`, au niveau du langage.
+3. **Decorator** : Le Decorator GoF enveloppe un objet pour lui ajouter un comportement. Les décorateurs Python et TypeScript `@` sont des fonctionnalités du langage qui enveloppent ou transforment fonctions et classes. L’idée est proche, mais les mécanismes diffèrent.
 
 ## 6. Conclusion : Accepter le changement de paradigme
 
@@ -220,10 +229,10 @@ Des conceptions qui nécessitaient autrefois des dizaines de lignes de hiérarch
 
 Les meilleures pratiques modernes sont les suivantes :
 
-- **La composition plutôt que l'héritage (C'est une vérité universelle issue du GoF)**
-- **Des fonctions plutôt que des classes (Utilisation de fonctions de première classe)**
-- **Le pattern matching et les ADT plutôt que le patron Visitor**
-- **Les conteneurs DI plutôt que les Singletons**
+- **La composition plutôt que l’héritage**, lorsqu’elle réduit le couplage des responsabilités
+- **Des fonctions plutôt que des classes Strategy à opération unique**, quand état et opérations multiples ne sont pas nécessaires
+- **ADT et pattern matching pour les variantes fermées** ; Visitor convient aux types stables avec des opérations évolutives
+- **La gestion du cycle de vie par DI plutôt que des classes Singleton globales autogérées**
 - **L'immuabilité (Immutability) et les fonctions pures plutôt que la mutation d'état**
 
 Les patrons de conception ne sont pas morts. Ils ont simplement pris une forme plus raffinée avec l'évolution des langages de programmation.
