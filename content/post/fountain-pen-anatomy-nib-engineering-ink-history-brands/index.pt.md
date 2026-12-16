@@ -166,7 +166,7 @@ O material do corpo pode influenciar peso, toque e aparência; equilíbrio e dur
 
 ## 6. Propriedades quimicas das tintas para caneta-tinteiro
 
-A tinta para caneta-tinteiro e uma composicao coloidal meticulosamente dosada que concilia corantes soluveis, substâncias tensoativas e reacoes redox.
+As tintas para caneta-tinteiro variam conforme o produto quanto a corantes, aditivos, canetas compatíveis e cuidados necessários. Este capítulo apresenta tipos comuns de tinta e pontos a verificar durante o uso.
 
 As tintas para caneta-tinteiro variam conforme o produto. As tintas corantes contêm corantes dissolvidos, enquanto as pigmentadas contêm partículas dispersas. Ambas podem deixar resíduos ou causar problemas de fluxo em certas condições; nenhuma tem garantia de nunca entupir ou de sempre sair apenas com água. Siga as instruções do fabricante da tinta e da caneta, sobretudo para tintas pigmentadas e ferrogálicas.
 
@@ -176,10 +176,7 @@ As tintas ferrogálicas tradicionais geralmente combinam taninos vegetais com sa
 
 ### 6.2 Limpeza e manutenção de rotina
 
-Preservar uma caneta-tinteiro funcional por toda a existencia pressupoe compreender as interfaces entre fluido, metal e papel.
-
-[DinamSiga as orientações de cuidado da caneta e da tinta; normalmente, a limpeza começa com água limpa ou morna. Enxágue a tinta restante antes de trocar de cor ou guardar a caneta por muito tempo, sem desmontá-la à força. Não use vitamina C, amônia nem limpadores caseiros ácidos ou alcalinos com tintas ferrogálicas ou pigmentadas, salvo recomendação expressa do fabricante. Para resíduos persistentes, use um produto aprovado para o modelo ou procure o serviço autorizado.
-
+Siga as instruções de limpeza específicas da caneta e da tinta. A Pilot recomenda lavagem com água na manutenção habitual e alerta para não retirar a pena e o alimentador da seção nem usar álcool na superfície. Para tintas pigmentadas e ferrogálicas, consulte as instruções do produto; não use vitamina C, amônia ou limpadores ácidos/alcalinos caseiros, a menos que o fabricante recomende expressamente. Se os resíduos persistirem, use um produto aprovado para o modelo ou procure a assistência do fabricante. [Orientações de cuidado da Pilot](https://www.pilot.co.jp/support/fountain/1122817726639.html).
 
 ### 6.3 Fisica e engenharia de papeis para escrita: Tomoe River e papel Foolscap
 

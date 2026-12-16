@@ -166,7 +166,7 @@ El material del cuerpo puede influir en el peso, el tacto y el aspecto; el equil
 
 ## 6. Propiedades quimicas de las tintas para estilografica
 
-La tinta de estilografica es una formulacion coloidal equilibrada que combina tintes organicos, agentes tensoactivos y procesos de oxidorreduccion.
+Las tintas para estilográfica varían según el producto en colorantes, aditivos, plumas compatibles y cuidados necesarios. Este capítulo presenta tipos habituales de tinta y aspectos que conviene comprobar al usarlos.
 
 Las tintas para estilográfica varían según el producto. Las tintas de colorante contienen colorantes disueltos, mientras que las pigmentadas contienen partículas dispersas. Ambas pueden dejar depósitos o causar problemas de flujo en ciertas condiciones; ninguna garantiza que nunca obstruya ni que siempre se elimine solo con agua. Siga las instrucciones del fabricante de la tinta y de la pluma, especialmente con tintas pigmentadas y ferrogálicas.
 
@@ -176,10 +176,7 @@ Las tintas ferrogálicas tradicionales suelen combinar taninos vegetales con sal
 
 ### 6.2 Limpieza y mantenimiento habitual
 
-Para preservar una estilografica a lo largo de toda una vida, resulta imprescindible conocer las reacciones de contacto entre tinta, metal y papel.
-
-[MecaniSiga las instrucciones de cuidado de la pluma y la tinta; normalmente se empieza con agua limpia o tibia. Enjuague la tinta restante antes de cambiar de color o guardar la pluma durante mucho tiempo y no la desmonte a la fuerza. No use vitamina C, amoniaco ni limpiadores caseros ácidos o alcalinos con tintas ferrogálicas o pigmentadas, salvo recomendación expresa del fabricante. Para residuos persistentes, use un limpiador aprobado para el modelo o consulte al servicio técnico.
-
+Siga las instrucciones de limpieza específicas de la pluma y la tinta. Pilot recomienda lavar con agua para el mantenimiento habitual y advierte que no se deben extraer el plumín y el alimentador de la sección ni limpiar la superficie con alcohol. Para tintas pigmentadas y ferrogálicas, consulte las instrucciones del producto; no use vitamina C, amoníaco ni limpiadores caseros ácidos o alcalinos salvo que el fabricante lo recomiende expresamente. Si persisten los depósitos, use un limpiador aprobado para el modelo o contacte con el servicio técnico. [Instrucciones de cuidado de Pilot](https://www.pilot.co.jp/support/fountain/1122817726639.html).
 
 ### 6.3 Fisica e ingenieria del papel para estilografica: Tomoe River y papel Foolscap
 

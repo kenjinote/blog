@@ -166,7 +166,7 @@ Bahan bodi dapat memengaruhi bobot, rasa sentuh, dan tampilan; keseimbangan sert
 
 ## 6. Sifat Kimia Tinta Pena Bulu
 
-Tinta pena bulu bukanlah sekadar air berwarna, melainkan larutan mikrofluida terkayasa yang memadukan kimia zat warna organik, kimia antarmuka koloid, dan reaksi reduksi-oksidasi.
+Tinta pena fountain berbeda menurut produk dalam hal zat warna, bahan tambahan, pena yang kompatibel, dan perawatannya. Bab ini memperkenalkan jenis tinta yang umum serta hal-hal yang perlu diperiksa saat menggunakannya.
 
 Tinta untuk pena fountain berbeda menurut produknya. Tinta dye mengandung pewarna terlarut, sedangkan tinta pigmen mengandung partikel yang terdispersi. Keduanya dapat meninggalkan endapan atau mengganggu aliran dalam kondisi tertentu; tidak ada jaminan bahwa tinta tak akan menyumbat atau selalu bersih hanya dengan air. Ikuti petunjuk produsen tinta dan pena, terutama untuk tinta pigmen dan iron-gall.
 
@@ -176,10 +176,7 @@ Tinta iron-gall tradisional umumnya memadukan tanin tumbuhan dengan garam besi, 
 
 ### 6.2 Pembersihan dan perawatan rutin
 
-Merawat pena bulu agar awet seumur hidup menuntut pemahaman mendalam tentang interaksi kimia antara tinta, logam, dan serat kertas.
-
-[Mekanisme KIkuti petunjuk perawatan untuk pena dan tinta yang digunakan; biasanya pembersihan dimulai dengan air bersih atau suam-suam kuku. Bilas sisa tinta sebelum mengganti warna atau menyimpan pena lama, dan jangan membongkarnya dengan paksa. Jangan gunakan vitamin C, amonia, atau pembersih asam/basa racikan sendiri untuk tinta iron-gall atau pigmen kecuali produsen menganjurkannya secara tegas. Untuk sisa yang membandel, gunakan pembersih yang disetujui bagi model tersebut atau hubungi layanan produsen.
-
+Ikuti petunjuk pembersihan khusus untuk pena dan tintanya. Pilot menganjurkan pencucian dengan air untuk perawatan rutin serta memperingatkan agar nib dan feed tidak ditarik dari section dan permukaan pena tidak dibersihkan dengan alkohol. Untuk tinta pigmen dan iron-gall, periksa petunjuk produk; jangan gunakan vitamin C, amonia, atau pembersih asam/basa buatan sendiri kecuali secara tegas dianjurkan produsen. Jika endapan menetap, gunakan cairan pembersih yang disetujui untuk model tersebut atau hubungi layanan produsen. [Petunjuk perawatan Pilot](https://www.pilot.co.jp/support/fountain/1122817726639.html).
 
 ### 6.3 Rekayasa Material Kertas Khusus Pena Bulu: Tomoe River dan Kertas Foolscap
 

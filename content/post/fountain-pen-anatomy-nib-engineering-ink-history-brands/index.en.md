@@ -166,7 +166,7 @@ Barrel material can affect weight, feel, and appearance, while balance and durab
 
 ## 6. Chemical Nature of Fountain Pen Inks
 
-Fountain pen ink is an engineered colloidal suspension combining dye chemistry, surfactant interface mechanics, and redox reactions.
+Fountain-pen inks vary by product in their colorants, additives, compatible pens, and care requirements. This chapter introduces common ink types and points to check when using them.
 
 Fountain pen inks vary by product. Dye inks contain dissolved colorants, while pigment inks contain dispersed particles. Either type can leave deposits or cause flow problems under some conditions, so neither is guaranteed never to clog or always to rinse out with water alone. Follow the ink and pen makers’ instructions, especially for pigment and iron gall inks.
 
@@ -178,10 +178,7 @@ Conservation research on historical documents identifies both acid hydrolysis an
 
 ### 6.2 Cleaning and routine maintenance
 
-To maintain a fountain pen across a human lifespan, one must respect the interface chemistry governing ink, metal, and cellulose.
-
-[Chemical Clogging MechanismsFollow the care instructions for the specific pen and ink; cleaning usually starts with clean or lukewarm water. Flush out remaining ink before changing colors or storing a pen for a long time, and do not force it apart. Do not use vitamin C, ammonia, or homemade acidic or alkaline cleaners with iron-gall or pigment inks unless the manufacturer explicitly recommends them. For stubborn residue, use a cleaner approved for that model or contact its service team.
-
+Follow the cleaning instructions for the specific pen and ink. Pilot recommends water washing for routine care and warns against pulling the nib and feed from the section or using alcohol on the pen’s surface. For pigment and iron-gall inks, check product-specific instructions; do not use vitamin C, ammonia, or homemade acidic or alkaline cleaners unless the maker explicitly recommends them. For persistent deposits, use a cleaner approved for the model or contact the maker’s service center. [Pilot care instructions](https://www.pilot.co.jp/support/fountain/1122817726639.html).
 
 ### 6.3 Physical Properties and Engineering of Fountain Pen Paper: Tomoe River and Foolscap
 

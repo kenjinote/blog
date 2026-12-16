@@ -166,7 +166,7 @@ Le matériau du corps peut influer sur le poids, le toucher et l’apparence ; l
 
 ## 6. Proprietes chimiques des encres pour stylos-plumes
 
-L'encre pour stylo-plume est une formulation colloidale complexe qui associe chimie organique, tensioactifs de surface et processus redox.
+Les encres pour stylo-plume varient selon les produits par leurs colorants, additifs, stylos compatibles et exigences d’entretien. Ce chapitre présente des types courants d’encre et les points à vérifier lors de leur utilisation.
 
 Les encres pour stylo-plume varient selon le produit. Les encres à colorant contiennent des colorants dissous, tandis que les encres pigmentaires contiennent des particules dispersées. Les deux peuvent laisser des dépôts ou perturber le débit dans certaines conditions ; aucune n’est garantie incolmatable ni toujours lavable à l’eau seule. Suivez les instructions du fabricant de l’encre et du stylo, en particulier pour les encres pigmentaires et ferro-galliques.
 
@@ -176,10 +176,7 @@ Les encres ferro-galliques traditionnelles associent généralement des tanins v
 
 ### 6.2 Nettoyage et entretien courant
 
-Pour perenniser un stylo-plume sur plusieurs generations, il est crucial de maîtriser les interactions chimiques entre fluide, metal et fibres.
-
-[ProcessuSuivez les consignes correspondant au stylo et à l’encre ; le nettoyage commence généralement à l’eau propre ou tiède. Rincez l’encre restante avant un changement de couleur ou un rangement prolongé et ne démontez pas le stylo de force. N’utilisez pas de vitamine C, d’ammoniaque ni de nettoyant acide ou alcalin fait maison avec des encres ferro-galliques ou pigmentaires, sauf recommandation explicite du fabricant. En cas de dépôt persistant, utilisez un produit approuvé pour le modèle ou contactez le service après-vente.
-
+Suivez les consignes de nettoyage propres au stylo et à l’encre. Pilot recommande un rinçage à l’eau pour l’entretien courant et déconseille de retirer la plume et le conduit de la section ou d’utiliser de l’alcool sur la surface. Pour les encres pigmentaires et ferro-galliques, consultez les instructions du produit ; n’utilisez pas de vitamine C, d’ammoniaque ni de nettoyant acide ou alcalin fait maison, sauf recommandation explicite du fabricant. En cas de dépôts persistants, utilisez un nettoyant approuvé pour le modèle ou contactez le service après-vente. [Conseils d’entretien de Pilot](https://www.pilot.co.jp/support/fountain/1122817726639.html).
 
 ### 6.3 Physique et ingenierie des papiers pour plume : Tomoe River et papier Foolscap
 

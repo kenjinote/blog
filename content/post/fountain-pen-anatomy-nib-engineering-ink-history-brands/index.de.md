@@ -166,7 +166,7 @@ Das Schaftmaterial kann Gewicht, Haptik und Aussehen beeinflussen. Balance und H
 
 ## 6. Chemische Eigenschaften von Fuellfedertinten
 
-Fuellfedertinte ist eine hochentwickelte kolloidale Dispersion, die Farbstoffchemie, Grenzflaechenphysik und Redoxreaktionen vereint.
+Füllhaltertinten unterscheiden sich je nach Produkt in Farbstoffen, Zusätzen, kompatiblen Füllern und Pflegeanforderungen. Dieses Kapitel stellt gängige Tintentypen und wichtige Hinweise zur Verwendung vor.
 
 Tinten für Füllhalter unterscheiden sich je nach Produkt. Farbstofftinten enthalten gelöste Farbstoffe, Pigmenttinten verteilte Partikel. Beide können unter bestimmten Bedingungen Ablagerungen oder Durchflussprobleme verursachen; keine Tinte ist garantiert verstopfungsfrei oder stets allein mit Wasser entfernbar. Beachten Sie besonders bei Pigment- und Eisengallustinte die Hinweise des Tinten- und Füllhalterherstellers.
 
@@ -176,10 +176,7 @@ Traditionelle Eisengallustinten verbinden meist pflanzliche Gerbstoffe mit Eisen
 
 ### 6.2 Reinigung und regelmäßige Pflege
 
-Soll ein Fuellfederhalter Generationen ueberdauern, bedarf es werkstoffgerechter Pflege.
-
-[Chemische VerstopfungsmechanismBefolgen Sie die Pflegehinweise für den jeweiligen Füllhalter und die Tinte; üblicherweise wird mit sauberem oder lauwarmem Wasser gespült. Spülen Sie Tintenreste vor einem Farbwechsel oder längerer Lagerung aus und zerlegen Sie den Füllhalter nicht gewaltsam. Verwenden Sie bei Eisen-Gallus- oder Pigmenttinte kein Vitamin C, Ammoniak und keine selbst gemischten Säure- oder Laugenreiniger, sofern der Hersteller sie nicht ausdrücklich empfiehlt. Bei Rückständen nutzen Sie einen für das Modell freigegebenen Reiniger oder den Kundendienst.
-
+Befolgen Sie die Reinigungsanleitung des jeweiligen Füllers und der Tinte. Pilot empfiehlt zur normalen Pflege das Spülen mit Wasser und rät davon ab, Feder und Tintenleiter aus dem Griffstück zu ziehen oder die Oberfläche mit Alkohol zu reinigen. Beachten Sie bei Pigment- und Eisengallustinten die produktspezifischen Hinweise; verwenden Sie Vitamin C, Ammoniak oder selbst angesetzte saure bzw. alkalische Reiniger nur, wenn der Hersteller dies ausdrücklich empfiehlt. Bei hartnäckigen Ablagerungen verwenden Sie einen für das Modell zugelassenen Reiniger oder wenden Sie sich an den Kundendienst. [Pflegehinweise von Pilot](https://www.pilot.co.jp/support/fountain/1122817726639.html).
 
 ### 6.3 Papierphysik und -technik: Tomoe River Papier und Foolscap
 
