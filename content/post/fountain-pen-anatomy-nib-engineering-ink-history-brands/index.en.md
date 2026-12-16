@@ -49,8 +49,6 @@ Pelikan says it acquired Hungarian engineer Theodor Kovacs’s patented differen
 
 ## 3. Anatomy and Physical Architecture of the Fountain Pen
 
-Every individual component of a fountain pen is engineered to satisfy strict mechanical and fluidic boundary conditions.
-
 
 ### 3.1 Nib Geometry: Fluid Dynamics of the Slit and Breather Hole
 
@@ -75,7 +73,7 @@ This claim does not establish compatibility with every ink, including pigment in
 
 Nib materials include gold alloys and stainless steel. Writing feel and durability depend on more than material alone: geometry, manufacture, and use also matter. The sections below describe materials and grinds in general terms, while noting model-specific differences.
 
-### 4.1 Metallurgy of Gold Alloys (14K, 18K, 21K) and Young's Modulus Dynamics
+### 4.1 Gold Alloys (14K, 18K, 21K) and Nib Properties
 
 The 14K, 18K, and 21K marks indicate the gold content of an alloy, but they do not by themselves determine nib stiffness, flexibility, or writing feel. Those also depend on other alloying elements, thickness, geometry, heat treatment, and design. A gold nib is still an alloy component. Pilot describes the gold alloys used in its own nibs; those details should not be generalized to other makers’ products. [Pilot’s explanation](https://www.pilot-custom.jp/en/feature/penpoint.html).
 

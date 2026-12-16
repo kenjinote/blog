@@ -49,8 +49,6 @@ A Pelikan informa que adquiriu a patente do mecanismo de pistão diferencial do 
 
 ## 3. Anatomia e arquitetura fisica da caneta-tinteiro
 
-Todos os componentes de uma caneta-tinteiro sao concebidos para cumprir rigorosos parâmetros mecânicos e hidrodinâmicos.
-
 
 ### 3.1 Geometria da pena: dinâmica dos fluidos da fenda e do respiro
 
@@ -75,7 +73,7 @@ Essa informação não garante compatibilidade com todas as tintas, inclusive as
 
 As penas podem ser feitas, entre outros materiais, de ligas de ouro e aço inoxidável. A sensação ao escrever e a durabilidade também dependem da geometria, da fabricação e do uso. As seções seguintes apresentam materiais e formatos de lapidação em termos gerais, considerando as diferenças entre modelos.
 
-### 4.1 Metalurgia das ligas de ouro (14K, 18K, 21K) e dinâmica do modulo de Young
+### 4.1 Ligas de ouro (14K, 18K, 21K) e características da pena
 
 As marcações 14K, 18K e 21K indicam o teor de ouro de uma liga, mas não determinam sozinhas a rigidez, a flexibilidade ou a sensação ao escrever. Esses fatores também dependem dos demais elementos da liga, da espessura, da geometria, do tratamento térmico e do projeto. Uma pena de ouro continua sendo uma peça de liga. A Pilot descreve as ligas usadas em suas próprias penas; esses dados não devem ser generalizados para produtos de outros fabricantes. [Explicação da Pilot](https://www.pilot-custom.jp/en/feature/penpoint.html).
 

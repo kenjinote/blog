@@ -49,8 +49,6 @@ Pelikan indique avoir acquis le brevet du mécanisme à piston différentiel de 
 
 ## 3. Anatomie et architecture physique du stylo-plume
 
-Chaque composant d'un stylo-plume est usine pour satisfaire des contraintes physiques et fluidiques de haute precision.
-
 
 ### 3.1 Geometrie de la plume : mecanique des fluides de la fente et de l'event
 
@@ -75,7 +73,7 @@ Cette indication ne garantit ni la compatibilité avec toutes les encres, y comp
 
 Les plumes sont fabriquées notamment en alliages d’or et en acier inoxydable. Le confort d’écriture et la durabilité dépendent aussi de la géométrie, de la fabrication et de l’usage. Les sections suivantes présentent les matériaux et les tailles de manière générale, en tenant compte des différences entre modèles.
 
-### 4.1 Metallurgie des alliages d'or (14K, 18K, 21K) et dynamique du module d'Young
+### 4.1 Alliages aurifères (14K, 18K, 21K) et propriétés de la plume
 
 Les mentions 14K, 18K et 21K indiquent la teneur en or d’un alliage, mais ne déterminent pas à elles seules la rigidité, la souplesse ni le toucher d’une plume. Ceux-ci dépendent aussi des autres éléments d’alliage, de l’épaisseur, de la géométrie, du traitement thermique et de la conception. Une plume en or reste un composant en alliage. Pilot décrit les alliages de ses propres plumes ; ces informations ne s’appliquent pas automatiquement aux produits d’autres fabricants. [Explication de Pilot](https://www.pilot-custom.jp/en/feature/penpoint.html).
 

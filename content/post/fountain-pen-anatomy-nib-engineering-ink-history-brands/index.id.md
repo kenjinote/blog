@@ -49,8 +49,6 @@ Pelikan menyatakan bahwa mereka memperoleh paten mekanisme piston diferensial da
 
 ## 3. Anatomi dan Arsitektur Fisik Pena Bulu
 
-Setiap komponen mikro yang menyusun pena bulu dirancang dengan cermat untuk memenuhi tuntutan fisika mekanis dan dinamika fluida mikro.
-
 
 ### 3.1 Geometri Mata Pena: Dinamika Fluida Celah dan Lubang Pernapasan
 
@@ -75,7 +73,7 @@ Keterangan ini tidak menjamin kompatibilitas dengan semua tinta, termasuk tinta 
 
 Mata pena dibuat dari berbagai bahan, termasuk paduan emas dan baja tahan karat. Rasa menulis dan daya tahan tidak hanya ditentukan oleh bahan, tetapi juga geometri, proses pembuatan, dan pemakaian. Bagian berikut membahas bahan dan bentuk asahan secara umum serta perbedaan antarmodel.
 
-### 4.1 Metalurgi Paduan Emas (14K, 18K, 21K) dan Modulus Young
+### 4.1 Paduan emas (14K, 18K, 21K) dan sifat mata pena
 
 Tanda 14K, 18K, dan 21K menunjukkan kadar emas dalam suatu paduan, tetapi tidak dengan sendirinya menentukan kekakuan, kelenturan, atau rasa menulis. Hal-hal tersebut juga dipengaruhi unsur paduan lain, ketebalan, geometri, perlakuan panas, dan desain. Nib emas tetap merupakan komponen paduan. Pilot menjelaskan paduan emas pada nib buatannya sendiri; keterangan itu tidak berlaku umum untuk produk produsen lain. [Penjelasan Pilot](https://www.pilot-custom.jp/en/feature/penpoint.html).
 

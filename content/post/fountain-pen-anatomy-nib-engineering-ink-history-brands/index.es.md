@@ -49,8 +49,6 @@ Pelikan indica que adquirió la patente del mecanismo de pistón diferencial del
 
 ## 3. Anatomia y arquitectura fisica de la pluma estilografica
 
-Cada pieza constitutiva de una estilografica esta disenada para cumplir rigurosas exigencias mecanicas y fluidodinamicas.
-
 
 ### 3.1 Geometria del plumin: dinamica de fluidos de la hendidura y el respiradero
 
@@ -75,7 +73,7 @@ Esto no garantiza la compatibilidad con todas las tintas, incluidas las pigmenta
 
 Los plumines se fabrican, entre otros materiales, con aleaciones de oro y acero inoxidable. La sensación al escribir y la durabilidad dependen también de la geometría, la fabricación y el uso. A continuación se describen materiales y tallados en términos generales, teniendo en cuenta las diferencias entre modelos.
 
-### 4.1 Metalurgia de las aleaciones de oro (14K, 18K, 21K) y dinamica del modulo de Young
+### 4.1 Aleaciones de oro (14K, 18K, 21K) y propiedades del plumín
 
 Las marcas 14K, 18K y 21K indican el contenido de oro de una aleación, pero no determinan por sí solas la rigidez, la flexibilidad ni la sensación al escribir. También influyen otros elementos de la aleación, el grosor, la geometría, el tratamiento térmico y el diseño. Un plumín de oro sigue siendo una pieza de aleación. Pilot describe las aleaciones de oro de sus propios plumines; esos datos no deben generalizarse a productos de otras marcas. [Explicación de Pilot](https://www.pilot-custom.jp/en/feature/penpoint.html).
 

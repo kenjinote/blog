@@ -49,8 +49,6 @@ Pelikan zufolge erwarb das Unternehmen das Patent des ungarischen Ingenieurs The
 
 ## 3. Anatomie und physikalische Architektur des Fuellfederhalters
 
-Jedes einzelne Bauteil eines Füllfederhalters ist darauf ausgelegt, hoechste praezisionsmechanische und stroemungstechnische Randbedingungen zu erfuellen.
-
 
 ### 3.1 Geometrie der Schreibfeder: Stroemungsdynamik von Federspalt und Atemloch
 
@@ -75,7 +73,7 @@ Diese Angabe garantiert weder die Verträglichkeit mit jeder Tinte, einschließl
 
 Für Federn werden unter anderem Goldlegierungen und Edelstahl verwendet. Schreibgefühl und Haltbarkeit hängen nicht nur vom Material, sondern auch von Geometrie, Fertigung und Nutzung ab. Die folgenden Abschnitte beschreiben Materialien und Schliffe allgemein und berücksichtigen Unterschiede zwischen Modellen.
 
-### 4.1 Metallurgie der Goldlegierungen (14K, 18K, 21K) und Elastizitaetsmodul
+### 4.1 Goldlegierungen (14K, 18K, 21K) und Eigenschaften der Feder
 
 Die Angaben 14K, 18K und 21K bezeichnen den Goldanteil einer Legierung, bestimmen aber für sich genommen weder Steifigkeit und Flexibilität noch das Schreibgefühl. Diese hängen auch von weiteren Legierungselementen, Dicke, Geometrie, Wärmebehandlung und Konstruktion ab. Auch eine Goldfeder ist ein Legierungsbauteil. Pilot beschreibt die Goldlegierungen der eigenen Federn; diese Angaben lassen sich nicht auf Produkte anderer Hersteller übertragen. [Erklärung von Pilot](https://www.pilot-custom.jp/en/feature/penpoint.html).
 
