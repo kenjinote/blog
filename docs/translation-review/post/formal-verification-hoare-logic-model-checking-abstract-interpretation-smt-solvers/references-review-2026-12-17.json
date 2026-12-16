@@ -1,0 +1,126 @@
+{
+  "date": "2026-12-17",
+  "article": "post/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers",
+  "reviewer": "Codex (AI)",
+  "reviewKind": "ai",
+  "scope": "Reference and citation structure checked across all 13 editions. The Japanese and English detailed editions each have an 11-entry bibliography; the 11 concise editions use inline citations instead of a separate bibliography. Verified the citation metadata for the reviewed foundational papers and checked current external URL coverage, including changes since the prior link snapshot. This does not repeat each technical claim review; those are recorded by section.",
+  "sources": [
+    "https://research.tue.nl/nl/publications/notes-on-structured-programming-2/",
+    "https://www.cs.utexas.edu/~EWD/transcriptions/EWD04xx/EWD472.html",
+    "https://www.cs.cmu.edu/~emc/papers/Papers%20In%20Refereed%20Journals/Automatic%20verification%20of%20finite-state%20concurrent%20systems%20using%20temporal%20logic%20specifications.pdf",
+    "https://www.di.ens.fr/~cousot/AI/",
+    "https://www.amazon.science/publications/how-amazon-web-services-uses-formal-methods",
+    "https://xavierleroy.org/bibrefs/leroy_bib.html",
+    "https://trustworthy.systems/projects/OLD/l4.verified/numbers",
+    "https://www.flux.utah.edu/paper/yang-pldi11/",
+    "https://doi.org/10.1007/978-3-540-78800-3_24",
+    "https://refs.drheap.org/king1976symbolic/",
+    "https://doi.org/10.1145/5397.5399",
+    "https://doi.org/10.1145/2699417"
+  ],
+  "corrections": "Fixed a Markdown rendering defect in the Japanese Alpern–Schneider DOI link: the previous destination’s parentheses caused Hugo output to omit the href. Wrapped the URL in angle brackets; the rendered Japanese page now contains the link. No citation metadata correction was needed. The two detailed bibliographies align on the same 11 works. Retrieved publisher/author metadata confirmed representative journal and conference entries, including Dijkstra 1970 (report 70-WSK-03), Dijkstra 1975 (CACM 18(8), 453–457), Clarke et al. 1986 (TOPLAS 8(2), 244–263), Cousot and Cousot 1977 (POPL, 238–252), Newcombe et al. 2015 (CACM 58(4), 66–73), and Leroy 2009 (CACM 52(7), 107–115). The current link audit records 48 unique URLs: 47 returned HTTP 200/202/206 in the combined checks; one canonical ACM DOI received HTTP 403 to automated GET but its bibliographic identity was confirmed from a Crossref-derived record.",
+  "checks": {
+    "bibliography": "The EN and JA detailed bibliographies each contain 11 items with matching works and ordering. Concise editions preserve inline citations; no separate bibliography is present in those editions.",
+    "links": "Current source URLs from all 13 editions are represented in links-current-2026-12-17.json; the prior snapshot’s replaced HOSC06 host is noted. Per-edition source URL counts are recorded.",
+    "render": "Rebuilt all 13 article pages after repairing the Japanese parenthesized DOI link; all source external URLs are now present in rendered hrefs, html lang values match, all pages have 14 unique hreflang values, and all alternate targets exist.",
+    "limitations": "HTTP status checks establish response behavior only. The ACM DOI’s 403 is an automated access restriction, not a verified broken target; browser search identified its canonical record. No live-site navigation or publication check is claimed."
+  },
+  "editions": {
+    "ja": {
+      "file": "index.ja.md",
+      "sha256": "f0959a205ddd40f678552fdcfb752fb7cfd6775e380e36e9b4b16b64e94b26cc",
+      "uniqueSourceUrls": 45,
+      "separateBibliographyItems": 11,
+      "citationStyle": "numbered bibliography"
+    },
+    "en": {
+      "file": "index.en.md",
+      "sha256": "015d593884c9cc1482680f13f652882b67f1555e2dc3b8679de2a56ea19fa169",
+      "uniqueSourceUrls": 44,
+      "separateBibliographyItems": 11,
+      "citationStyle": "numbered bibliography"
+    },
+    "ar": {
+      "file": "index.ar.md",
+      "sha256": "75f5fae2fb0a11a68795105e36b15a356a8edac20ecb522ce90617316bf59ddf",
+      "uniqueSourceUrls": 33,
+      "separateBibliographyItems": 0,
+      "citationStyle": "inline citations"
+    },
+    "de": {
+      "file": "index.de.md",
+      "sha256": "006d6e8fa36da8f56db6a4f7388115bdda7a411079aa13d41aac30179eefb7b7",
+      "uniqueSourceUrls": 33,
+      "separateBibliographyItems": 0,
+      "citationStyle": "inline citations"
+    },
+    "es": {
+      "file": "index.es.md",
+      "sha256": "8b7b02fcd42b396c0511101b0417cab57e2f0436072c4430c852796f7d078304",
+      "uniqueSourceUrls": 33,
+      "separateBibliographyItems": 0,
+      "citationStyle": "inline citations"
+    },
+    "fr": {
+      "file": "index.fr.md",
+      "sha256": "5c5cc1a9b37ac1594559143596a7b01c2765bcf136449d6f54234a452c11884e",
+      "uniqueSourceUrls": 33,
+      "separateBibliographyItems": 0,
+      "citationStyle": "inline citations"
+    },
+    "hi": {
+      "file": "index.hi.md",
+      "sha256": "2e869dcc15b5eed48a1c7726ebf6ea2ff49b576416fed1862253b881b789f5d8",
+      "uniqueSourceUrls": 33,
+      "separateBibliographyItems": 0,
+      "citationStyle": "inline citations"
+    },
+    "id": {
+      "file": "index.id.md",
+      "sha256": "ab70340881c68fcf3e788254c6fc408ae579d55efe30d388b60865f3d3315467",
+      "uniqueSourceUrls": 33,
+      "separateBibliographyItems": 0,
+      "citationStyle": "inline citations"
+    },
+    "ko": {
+      "file": "index.ko.md",
+      "sha256": "d15ef0c180c0296c85f1dd2e42fdbd43eca20004ae086504f9a576c4b95818ec",
+      "uniqueSourceUrls": 33,
+      "separateBibliographyItems": 0,
+      "citationStyle": "inline citations"
+    },
+    "pt": {
+      "file": "index.pt.md",
+      "sha256": "5cc13c2412e6bac671a7b01cd78829562741f12af9de13d033e93a09e00a8d8f",
+      "uniqueSourceUrls": 33,
+      "separateBibliographyItems": 0,
+      "citationStyle": "inline citations"
+    },
+    "ru": {
+      "file": "index.ru.md",
+      "sha256": "0f49eb0947df7f4033eb823191e2f19355adf6b8e3d253392ad6e55f02e507e7",
+      "uniqueSourceUrls": 33,
+      "separateBibliographyItems": 0,
+      "citationStyle": "inline citations"
+    },
+    "zh-cn": {
+      "file": "index.zh-cn.md",
+      "sha256": "d27ad75981cdb76a0bd7426f718c6d2d1c64eb1502375a2c287611b819850205",
+      "uniqueSourceUrls": 33,
+      "separateBibliographyItems": 0,
+      "citationStyle": "inline citations"
+    },
+    "zh-tw": {
+      "file": "index.zh-tw.md",
+      "sha256": "8946525be47c7163d4e5c99dc2805a119c4ec997b94252488f8e284d9a5539b8",
+      "uniqueSourceUrls": 33,
+      "separateBibliographyItems": 0,
+      "citationStyle": "inline citations"
+    }
+  },
+  "limitations": [
+    "AI review only; no native-language human sign-off.",
+    "Technical assertions are covered by the section-level records; this record covers citation/reference scope.",
+    "Publication and post-publication live verification remain pending."
+  ]
+}

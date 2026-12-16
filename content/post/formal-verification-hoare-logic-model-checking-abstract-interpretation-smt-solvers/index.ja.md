@@ -342,7 +342,7 @@ $$M = (S, S_0, R, L)$$
 
 CTLではさらに、これらの時相演算子の直前に<strong>経路量化子（Path Quantifiers）</strong>である <strong>$\mathbf{A}$（All paths：その状態から出るすべての可能な実行経路において）</strong> または <strong>$\mathbf{E}$（Exists a path：その状態から出る少なくとも1本の実行経路において）</strong> を組み合わせる（例：$\mathbf{AG}\,\varphi, \mathbf{EF}\,\varphi, \mathbf{AF}\,\varphi$）。
 
-AlpernとSchneiderの古典的な結果は、無限実行列上の任意の性質を<strong>安全性（Safety）</strong>と<strong>活性（Liveness）</strong>の性質の共通部分として表せることを示す（[Alpern and Schneider, “Defining Liveness”](https://doi.org/10.1016/0020-0190(85)90056-0)）。
+AlpernとSchneiderの古典的な結果は、無限実行列上の任意の性質を<strong>安全性（Safety）</strong>と<strong>活性（Liveness）</strong>の性質の共通部分として表せることを示す（[Alpern and Schneider, “Defining Liveness”](<https://doi.org/10.1016/0020-0190(85)90056-0>)）。
 
 #### ① 安全性（Safety Property）：「悪いことは決して起きない（Nothing bad ever happens）」
 

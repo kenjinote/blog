@@ -1,0 +1,131 @@
+{
+  "date": "2026-12-17",
+  "article": "post/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers",
+  "buildCommand": "hugo --contentDir <temporary content directory containing only the article bundle> --destination <temporary output> --minify --disableKinds home,section,taxonomy,term,RSS,sitemap,robotsTXT",
+  "exitCode": 0,
+  "generatedLocalizedArticlePages": 13,
+  "pages": [
+    {
+      "locale": "ar",
+      "route": "ar/p/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/index.html",
+      "htmlLangMatchesSource": true,
+      "uniqueAlternateCount": 14,
+      "allAlternateTargetsExist": true,
+      "sourceExternalUrlCount": 33,
+      "missingSourceExternalUrls": []
+    },
+    {
+      "locale": "de",
+      "route": "de/p/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/index.html",
+      "htmlLangMatchesSource": true,
+      "uniqueAlternateCount": 14,
+      "allAlternateTargetsExist": true,
+      "sourceExternalUrlCount": 33,
+      "missingSourceExternalUrls": []
+    },
+    {
+      "locale": "en",
+      "route": "en/p/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/index.html",
+      "htmlLangMatchesSource": true,
+      "uniqueAlternateCount": 14,
+      "allAlternateTargetsExist": true,
+      "sourceExternalUrlCount": 44,
+      "missingSourceExternalUrls": []
+    },
+    {
+      "locale": "es",
+      "route": "es/p/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/index.html",
+      "htmlLangMatchesSource": true,
+      "uniqueAlternateCount": 14,
+      "allAlternateTargetsExist": true,
+      "sourceExternalUrlCount": 33,
+      "missingSourceExternalUrls": []
+    },
+    {
+      "locale": "fr",
+      "route": "fr/p/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/index.html",
+      "htmlLangMatchesSource": true,
+      "uniqueAlternateCount": 14,
+      "allAlternateTargetsExist": true,
+      "sourceExternalUrlCount": 33,
+      "missingSourceExternalUrls": []
+    },
+    {
+      "locale": "hi",
+      "route": "hi/p/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/index.html",
+      "htmlLangMatchesSource": true,
+      "uniqueAlternateCount": 14,
+      "allAlternateTargetsExist": true,
+      "sourceExternalUrlCount": 33,
+      "missingSourceExternalUrls": []
+    },
+    {
+      "locale": "id",
+      "route": "id/p/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/index.html",
+      "htmlLangMatchesSource": true,
+      "uniqueAlternateCount": 14,
+      "allAlternateTargetsExist": true,
+      "sourceExternalUrlCount": 33,
+      "missingSourceExternalUrls": []
+    },
+    {
+      "locale": "ko",
+      "route": "ko/p/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/index.html",
+      "htmlLangMatchesSource": true,
+      "uniqueAlternateCount": 14,
+      "allAlternateTargetsExist": true,
+      "sourceExternalUrlCount": 33,
+      "missingSourceExternalUrls": []
+    },
+    {
+      "locale": "ja",
+      "route": "p/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/index.html",
+      "htmlLangMatchesSource": true,
+      "uniqueAlternateCount": 14,
+      "allAlternateTargetsExist": true,
+      "sourceExternalUrlCount": 44,
+      "missingSourceExternalUrls": []
+    },
+    {
+      "locale": "pt",
+      "route": "pt/p/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/index.html",
+      "htmlLangMatchesSource": true,
+      "uniqueAlternateCount": 14,
+      "allAlternateTargetsExist": true,
+      "sourceExternalUrlCount": 33,
+      "missingSourceExternalUrls": []
+    },
+    {
+      "locale": "ru",
+      "route": "ru/p/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/index.html",
+      "htmlLangMatchesSource": true,
+      "uniqueAlternateCount": 14,
+      "allAlternateTargetsExist": true,
+      "sourceExternalUrlCount": 33,
+      "missingSourceExternalUrls": []
+    },
+    {
+      "locale": "zh-cn",
+      "route": "zh-cn/p/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/index.html",
+      "htmlLangMatchesSource": true,
+      "uniqueAlternateCount": 14,
+      "allAlternateTargetsExist": true,
+      "sourceExternalUrlCount": 33,
+      "missingSourceExternalUrls": []
+    },
+    {
+      "locale": "zh-tw",
+      "route": "zh-tw/p/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/index.html",
+      "htmlLangMatchesSource": true,
+      "uniqueAlternateCount": 14,
+      "allAlternateTargetsExist": true,
+      "sourceExternalUrlCount": 33,
+      "missingSourceExternalUrls": []
+    }
+  ],
+  "notes": [
+    "The initial output exposed a Japanese Markdown link whose parenthesized DOI was omitted; the Markdown was repaired and the article slice rebuilt.",
+    "Hugo emitted existing missing Portuguese UI translation-string warnings; build completed with exit code 0.",
+    "This was an article-slice build; no full-site or live-site verification was performed."
+  ]
+}
