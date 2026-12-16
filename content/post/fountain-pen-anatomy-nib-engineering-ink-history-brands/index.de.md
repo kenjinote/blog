@@ -186,29 +186,9 @@ Tomoe River FP ist auch in einer Grammatur von 52 g/m² erhältlich. Das geringe
 
 ## 7. Fuehrende globale und japanische Fuellhalter-Manufakturen
 
-Im letzten Jahrhundert haben sich einige Haeuser durch kompromisslose Fertigungstiefe Unsterblichkeit erworben.
+Dieses Kapitel stellt ausgewählte Beispiele europäischer, amerikanischer und japanischer Hersteller vor. Spezifikationen und Verfügbarkeit unterscheiden sich je nach Modell, Generation und Markt; die Beispiele sind keine Rangliste.
 
-```
-[Bedeutende europaeische und japanische Manufakturen und ihre Ikonen]
-
-+--------------------+-----------+---------------------------+-------------------------------------------------------+
-| Manufaktur         | Herkunft  | Praegendes Flaggschiff    | Historische und technische Merkmale                   |
-+--------------------+-----------+---------------------------+-------------------------------------------------------+
-| Montblanc          | Deutschl. | Meisterstueck 149         | Weisser Stern, monumentale 18K Bi-Color-Feder         |
-+--------------------+-----------+---------------------------+-------------------------------------------------------+
-| Pelikan            | Deutschl. | Souveraen M800 / M1000    | Gruengestreiftes Zelluloseacetat, Messingkolbentrieb  |
-+--------------------+-----------+---------------------------+-------------------------------------------------------+
-| Parker             | GB / USA  | Duofold Centennial        | Big Red-Erbe, 18K Ace-Feder, Pfeilclip                |
-+--------------------+-----------+---------------------------+-------------------------------------------------------+
-| Sailor             | Japan     | Profit 21 / King of Pens  | Japans erste Goldfeder, exklusives 21K, Naginata-Togi |
-+--------------------+-----------+---------------------------+-------------------------------------------------------+
-| Pilot (Namiki)     | Japan     | Custom 845 / Capless      | Ebonit-Urushi, Namiki-Maki-e, Druckmechanik           |
-+--------------------+-----------+---------------------------+-------------------------------------------------------+
-| Platinum           | Japan     | #3776 Century             | Slip & Seal-Dichtung, Mt. Fuji-Atemloch               |
-+--------------------+-----------+---------------------------+-------------------------------------------------------+
-```
-
-### 7.1 Die drei grossen Weltmarken: Hoechstes Prestige
+### 7.1 Ausgewählte europäische und amerikanische Hersteller
 
 1. **Montblanc — Meisterstück 149**: Die Meisterstück-Reihe kam 1924 auf den Markt; das Modell 149 folgte 1952. Der weiße Stern ist das Markenzeichen und steht laut Unternehmen für den schneebedeckten Gipfel des Mont Blanc. „4810“ bezieht sich in der Markenbeschreibung auf die Höhe des Berges. Der 149 ist der größte Füllhalter der heutigen Meisterstück-Kollektion. [Geschichte und Kollektion von Montblanc](https://www.montblanc.com/en-us/discover/edit/meisterstuck-100-years.html).
 
@@ -218,7 +198,7 @@ Im letzten Jahrhundert haben sich einige Haeuser durch kompromisslose Fertigungs
 
 ---
 
-### 7.2 Japans drei grosse Hersteller und ihre handwerkliche Vollendung
+### 7.2 Bedeutende japanische Hersteller und Beispiele
 
 1. **Sailor Pen**: 1911 in Kure (Präfektur Hiroshima) als Sakata-Manufaktur gegründet, begann das Unternehmen mit der Herstellung von Füllhaltern in Japan. Heutige Modelle umfassen 21K-Goldfedern und den Schliff Naginata-Togi, dessen Strichbreite sich mit dem Schreibwinkel verändert. Das sind modellspezifische Merkmale; der Goldanteil allein sagt weder Flexibilität noch Allergierisiko voraus. [Sailor-Geschichte](https://en.sailor.co.jp/company/our-history/); [Naginata-Togi-Modell](https://en.sailor.co.jp/product/10-7121/).
 
@@ -228,7 +208,7 @@ Im letzten Jahrhundert haben sich einige Haeuser durch kompromisslose Fertigungs
 
 ---
 
-### 7.3 Feinabstimmung durch den Federdoktor und Zenit der Maki-e-Lackkunst
+### 7.3 Probleme mit der Feder und fachgerechte Reparatur
 
 Wenn eine Feder nicht wie erwartet schreibt, kommen unter anderem eine Fehlstellung der Federschenkel, die Position von Feder und Tintenleiter, Rückstände, Beschädigungen oder eine ungeeignete Tinte infrage. Prüfung und Einstellung hängen von Feder und Zustand ab. Federschenkel zu biegen, den Schlitz mit Werkzeugen zu weiten oder die Spitze zu schleifen, kann den Füllhalter beschädigen und die Garantie beeinflussen. Lassen Sie ihn vom Hersteller oder einer qualifizierten Fachwerkstatt prüfen. Pilot rät ausdrücklich davon ab, Präzisionsteile selbst zu reparieren, und bietet einen Reparaturservice an. [Pilot-Reparaturservice](https://www.pilot.co.jp/service/repair_receipt/index.html); [Pflege- und Garantiehinweise](https://www.pilot.co.jp/support/warranty/en/fountain/custom823.html).
 
@@ -242,10 +222,10 @@ Für die Verzierung von Lackobjekten gibt es mehrere Techniken. Bei Maki-e werde
 
 ## 8. Fazit: Warum wir den Fuellfederhalter im digitalen Zeitalter lieben
 
-In einer Gegenwart, die von Bildschirmen und Tastaturen beherrscht wird, mag ein Füllfederhalter, der manuelles Nachfuellen, Spuelen und Bedacht erfordert, auf den ersten Blick wie ein Anachronismus wirken.
+Mit Tastatur und Smartphone lassen sich Texte schnell eingeben und teilen. Ein Füllfederhalter bietet eine andere Möglichkeit, von Hand auf Papier zu schreiben und dabei Gewicht und Bewegung der Feder wahrzunehmen.
 
-Doch gerade in dieser bewussten Entschleunigung liegt sein wahrer Wert.
+Schreibtempo und Schreibgefühl hängen von Füller, Tinte, Papier und schreibender Person ab. Füllhalter müssen außerdem nachgefüllt und regelmäßig gereinigt werden.
 
-Wer mit einem Fuellfederhalter schreibt, daempft das Tempo seiner Gedanken und begegnet jedem Wort mit Respekt. Zu beobachten, wie feuchte Tinte ueber die Goldfeder auf das Papier fliesst und binnen Sekundenbruchteilen oxidierend aushaertet, verbindet uns mit der verstreichenden Zeit--eine organische Erfahrung, die kein Pixel erzeugen kann.
+Manche Füllhalter können bei geeigneter Pflege viele Jahre genutzt werden; Haltbarkeit und Reparierbarkeit hängen jedoch vom Modell und Zustand ab. Eine Feder passt sich nicht zwangsläufig jeder Hand an und wird nicht immer über Generationen weitergegeben.
 
-Ein liebevoll gepflegter Füllhalter ueberdauert Generationen, passt sich der Hand seines Schreibers an und wird zum lebenslangen Gefaehrten. In diesem kleinen Verbund aus Gold, Ebonit und Kapillaren lebt die Summe menschlicher Ingenieurskunst, Werkstoffweisheit und schoepferischer Hingabe fort.
+Ein Füllhalter verbindet Material, Tintenversorgung und Federdesign. Wer ein passendes Modell auswählt und es gemäß Herstellerhinweisen pflegt, kann es mit Freude im Alltag verwenden.

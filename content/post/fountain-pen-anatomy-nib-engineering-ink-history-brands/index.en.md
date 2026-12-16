@@ -188,29 +188,9 @@ Tomoe River FP is available in a 52 g/m² grade. Thinness alone does not determi
 
 ## 7. Renowned Global and Japanese Fountain Pen Maisons
 
-Over the past century, a handful of manufacturers have achieved legendary stature through mechanical prowess and uncompromising artisanal devotion.
+This chapter looks at selected examples from European, American, and Japanese makers. Specifications and availability vary by model, generation, and market; the examples are not a ranking.
 
-```
-[Representative Global and Japanese Fountain Pen Maisons and Flagships]
-
-+--------------------+-----------+---------------------------+-------------------------------------------------------+
-| Brand Maison       | Origin    | Iconic Flagship Model     | Historical and Technical Hallmarks                    |
-+--------------------+-----------+---------------------------+-------------------------------------------------------+
-| Montblanc          | Germany   | Meisterstuck 149          | White Star emblem, massive 18K bi-color tri-tone nib  |
-+--------------------+-----------+---------------------------+-------------------------------------------------------+
-| Pelikan            | Germany   | Souveran M800 / M1000     | Green-striped cellulose acetate, brass piston chassis |
-+--------------------+-----------+---------------------------+-------------------------------------------------------+
-| Parker             | UK / USA  | Duofold Centennial        | Big Red legacy, 18K Ace nib, arrow pocket clip        |
-+--------------------+-----------+---------------------------+-------------------------------------------------------+
-| Sailor             | Japan     | Profit 21 / King of Pens  | Japan's first gold nib, 21K alloy, Naginata-Togi      |
-+--------------------+-----------+---------------------------+-------------------------------------------------------+
-| Pilot (Namiki)     | Japan     | Custom 845 / Capless      | Ebonite Urushi, maki-e art, retractable push-button   |
-+--------------------+-----------+---------------------------+-------------------------------------------------------+
-| Platinum           | Japan     | #3776 Century             | Slip & Seal mechanism, Mt. Fuji breather hole profile |
-+--------------------+-----------+---------------------------+-------------------------------------------------------+
-```
-
-### 7.1 The Big Three Global Fountain Pen Brands: Supreme Prestige
+### 7.1 Selected European and American makers
 
 1. **Montblanc — Meisterstück 149**: The Meisterstück line debuted in 1924; the 149 joined it in 1952. The white star is the brand’s emblem representing the snow-covered summit of Mont Blanc, and “4810” refers to the mountain’s height in the brand’s description. The 149 is the largest fountain pen in the current Meisterstück collection. [Montblanc history and collection](https://www.montblanc.com/en-us/discover/edit/meisterstuck-100-years.html).
 
@@ -220,7 +200,7 @@ Over the past century, a handful of manufacturers have achieved legendary statur
 
 ---
 
-### 7.2 The Big Three Japanese Manufacturers and Their Virtuosity
+### 7.2 Major Japanese makers and examples
 
 1. **Sailor Pen**: Founded as Sakata Manufacturing in Kure, Hiroshima, in 1911, the company began making fountain pens in Japan. Current models include 21K nibs and Naginata-Togi grinds, whose line width varies with writing angle. These are model-specific features; gold content alone does not predict flexibility or allergy risk. [Sailor history](https://en.sailor.co.jp/company/our-history/); [Naginata-Togi model](https://en.sailor.co.jp/product/10-7121/).
 
@@ -230,7 +210,7 @@ Over the past century, a handful of manufacturers have achieved legendary statur
 
 ---
 
-### 7.3 Nib Doctor Micro-Tuning Technology and the Zenith of Maki-e Craftsmanship
+### 7.3 Nib problems and professional repair
 
 When a nib does not write as expected, possible causes include tine alignment, nib-to-feed positioning, residue, damage, or ink compatibility. Inspection and adjustment depend on the nib and its condition. Bending tines, widening a slit with tools, or grinding the tip can damage the pen or affect its warranty; have the maker or a qualified repairer assess it. Pilot explicitly advises owners not to repair precision parts themselves and provides a repair service. [Pilot repair service](https://www.pilot.co.jp/service/repair_receipt/index.html); [care and warranty instructions](https://www.pilot.co.jp/support/warranty/en/fountain/custom823.html).
 
@@ -244,10 +224,10 @@ Traditional lacquer decoration includes several distinct techniques. In maki-e, 
 
 ## 8. Conclusion: Why We Love Fountain Pens in the Digital Age
 
-In a contemporary world dominated by glass touchscreens and plastic keyboards, the fountain pen--requiring deliberate ink refills, periodic cleaning flushes, and patient handling--might appear to an outsider as an obsolete relic of an inefficient past.
+Keyboards and smartphones make it easy to enter and share text quickly. A fountain pen offers another way to write on paper by hand, with the weight of the tool and movement of the nib as part of the experience.
 
-Yet within that very "deliberation" and "ritual" lies the everlasting magic of the fountain pen.
+Writing speed and feel vary with the pen, ink, paper, and writer. Fountain pens also need refilling and periodic cleaning.
 
-When we hold a fountain pen, we deliberately slow the frantic pace of our thoughts to synchronize with the motion of our hand. Watching liquid ink emerge from a gold nib, wet the surface of the paper, and oxidize into its permanent hue over several seconds is a visual reminder of lived time--an organic intimacy that no digital pixel can ever emulate.
+Some pens can remain in use for many years with suitable care, but durability and repairability depend on the model and its condition. A nib will not necessarily adapt to every writer or be passed down through generations.
 
-A thoughtfully tended fountain pen survives for decades, subtly reshaping its tipping to mirror its owner's hand, becoming a faithful lifelong companion. Passed down from parent to child across generations, this small device of gold, ebonite, and capillary fluid dynamic channels embodies the ultimate union of human engineering, metallurgical art, and philosophical reflection.
+A fountain pen brings together materials, ink delivery, and nib design. Choosing a pen that suits you and caring for it as its maker recommends can make writing an enjoyable part of daily life.

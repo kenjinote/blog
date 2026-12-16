@@ -186,29 +186,9 @@ Tomoe River FP existe en un grammage de 52 g/m². La faible grammage ne détermi
 
 ## 7. Grandes manufactures historiques mondiales et japonaises
 
-Au fil des decennies, certaines fabriques ont conquis une reputation mythique par leur rigueur technique et leur sens inegalable du detail.
+Ce chapitre présente quelques exemples de fabricants européens, américains et japonais. Les caractéristiques et la disponibilité varient selon le modèle, la génération et le marché ; ces exemples ne constituent pas un classement.
 
-```
-[Grandes manufactures mondiales et japonaises et leurs fleurons]
-
-+--------------------+-----------+---------------------------+-------------------------------------------------------+
-| Maison             | Origine   | Modèle emblematique       | Reperes historiques et identite technique             |
-+--------------------+-----------+---------------------------+-------------------------------------------------------+
-| Montblanc          | Allemagne | Meisterstuck 149          | Etoile blanche, plume monumentale 18K bicolore        |
-+--------------------+-----------+---------------------------+-------------------------------------------------------+
-| Pelikan            | Allemagne | Souveran M800 / M1000     | Fût raye en acétate de cellulose, piston laiton       |
-+--------------------+-----------+---------------------------+-------------------------------------------------------+
-| Parker             | GB / USA  | Duofold Centennial        | Heritage Big Red, plume 18K As de pique, clip flèche  |
-+--------------------+-----------+---------------------------+-------------------------------------------------------+
-| Sailor             | Japon     | Profit 21 / King of Pens  | Première plume d'or japonaise, alliage 21K, Naginata  |
-+--------------------+-----------+---------------------------+-------------------------------------------------------+
-| Pilot (Namiki)     | Japon     | Custom 845 / Capless      | Ebonite laquee Urushi, art Maki-e, plume retractable  |
-+--------------------+-----------+---------------------------+-------------------------------------------------------+
-| Platinum           | Japon     | #3776 Century             | Hermeticite Slip & Seal, event profile Mont Fuji      |
-+--------------------+-----------+---------------------------+-------------------------------------------------------+
-```
-
-### 7.1 Les trois grands geants mondiaux : prestige absolu
+### 7.1 Quelques fabricants européens et américains
 
 1. **Montblanc — Meisterstück 149** : la gamme Meisterstück a été lancée en 1924 et le modèle 149 l’a rejointe en 1952. L’étoile blanche est l’emblème de la marque et représente le sommet enneigé du mont Blanc ; le nombre « 4810 » renvoie à l’altitude selon la description de la marque. Le 149 est le plus grand stylo-plume de la collection Meisterstück actuelle. [Histoire et collection Montblanc](https://www.montblanc.com/en-us/discover/edit/meisterstuck-100-years.html).
 
@@ -218,7 +198,7 @@ Au fil des decennies, certaines fabriques ont conquis une reputation mythique pa
 
 ---
 
-### 7.2 Les trois grands constructeurs japonais et leur virtuosite artisanale
+### 7.2 Principaux fabricants japonais et exemples
 
 1. **Sailor Pen** : fondée sous le nom de Sakata Manufacturing à Kure (Hiroshima) en 1911, l’entreprise a commencé à fabriquer des stylos-plumes au Japon. Les modèles actuels comprennent des plumes en or 21K et la taille Naginata-Togi, dont la largeur de trait varie selon l’angle d’écriture. Il s’agit de caractéristiques propres à certains modèles ; la teneur en or ne permet pas, à elle seule, de prédire la souplesse ou le risque d’allergie. [Histoire de Sailor](https://en.sailor.co.jp/company/our-history/) ; [modèle Naginata-Togi](https://en.sailor.co.jp/product/10-7121/).
 
@@ -228,7 +208,7 @@ Au fil des decennies, certaines fabriques ont conquis une reputation mythique pa
 
 ---
 
-### 7.3 Techniques de micro-ajustement des maîtres de plume et apogee de la laque Maki-e
+### 7.3 Problèmes de plume et réparation professionnelle
 
 Une plume qui écrit mal peut présenter des becs désalignés, un mauvais positionnement par rapport au conduit, des résidus, un dommage ou une incompatibilité d’encre. Le diagnostic et le réglage dépendent du modèle et de son état. Plier les becs, élargir la fente avec un outil ou poncer la pointe risque d’endommager le stylo ou d’affecter la garantie ; demandez l’avis du fabricant ou d’un réparateur qualifié. Pilot déconseille explicitement aux utilisateurs de réparer eux-mêmes les pièces de précision et propose un service de réparation. [Service de réparation Pilot](https://www.pilot.co.jp/service/repair_receipt/index.html) ; [consignes d’entretien et de garantie](https://www.pilot.co.jp/support/warranty/en/fountain/custom823.html).
 
@@ -242,10 +222,10 @@ La décoration traditionnelle sur laque comprend plusieurs techniques distinctes
 
 ## 8. Conclusion : Pourquoi nous cherissons le stylo-plume a l'ère numerique
 
-A une epoque gouvernee par les ecrans de verre et les claviers inertes, le stylo-plume--qui exige de recharger manuellement son encre, de rincer soigneusement ses conduits et d'ecrire avec attention--pourrait sembler a un regard hâtif une curiosite anachronique.
+Les claviers et les téléphones permettent de saisir et de partager rapidement des textes. Le stylo-plume offre une autre façon d’écrire à la main sur le papier, en ressentant le poids de l’instrument et le mouvement de la plume.
 
-C'est pourtant dans cette exigence meme que réside sa magie impérissable.
+La vitesse et le confort d’écriture varient selon le stylo, l’encre, le papier et la personne. Un stylo-plume doit aussi être rechargé et nettoyé périodiquement.
 
-Poser un stylo-plume sur une page nous invite a ralentir deliberement la course de nos pensees pour nous accorder au rythme de notre main. Observer l'encre liquide jaillir de la plume d'or, mouiller les fibres et s'oxyder pendant quelques secondes pour fixer sa teinte definitive est un hommage au temps vecu--une experience charnelle qu'aucun pixel ne saura reproduire.
+Certains modèles peuvent servir pendant de nombreuses années avec un entretien adapté, mais leur durabilité et leur réparabilité dépendent du modèle et de son état. Une plume ne s’adapte pas nécessairement à chaque personne et un stylo n’est pas toujours transmis entre générations.
 
-Entretenu avec amour, le stylo-plume defie les annees, s'adaptant intimement a son scripteur pour devenir un compagnon de route unique, transmis de generation en generation. Ce petit instrument d'or, d'ebonite et de conduits capillaires rassemble tout ce que le genie humain a su condenser en matière d'ingenierie, d'artisanat d'art et de spiritualite.
+Le stylo-plume associe matériaux, alimentation en encre et conception de la plume. Choisir un modèle qui convient et l’entretenir selon les consignes du fabricant peut en faire un compagnon agréable au quotidien.

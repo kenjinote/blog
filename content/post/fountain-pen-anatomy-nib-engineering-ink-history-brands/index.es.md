@@ -186,29 +186,9 @@ Tomoe River FP se ofrece en un gramaje de 52 g/m². El bajo gramaje por sí solo
 
 ## 7. Grandes casas y manufacturas historicas mundiales y japonesas
 
-En el ultimo siglo, unas pocas firmas han alcanzado la inmortalidad gracias a su exigencia mecanica y su devocion por el oficio.
+Este capítulo presenta ejemplos seleccionados de fabricantes europeos, estadounidenses y japoneses. Las especificaciones y la disponibilidad varían según el modelo, la generación y el mercado; los ejemplos no constituyen una clasificación.
 
-```
-[Casas de renombre y modelos de referencia mundiales y japoneses]
-
-+--------------------+-----------+---------------------------+-------------------------------------------------------+
-| Manufactura        | Origen    | Modelo insignia           | Rasgos historicos e identidad tecnica                 |
-+--------------------+-----------+---------------------------+-------------------------------------------------------+
-| Montblanc          | Alemania  | Meisterstuck 149          | Estrella blanca, plumin colosal 18K bicolor           |
-+--------------------+-----------+---------------------------+-------------------------------------------------------+
-| Pelikan            | Alemania  | Souveran M800 / M1000     | Fuste estriado en acetato celulosa, embolo de laton   |
-+--------------------+-----------+---------------------------+-------------------------------------------------------+
-| Parker             | GB / EE.UU| Duofold Centennial        | Herencia Big Red, plumin 18K As de picas, clip flecha |
-+--------------------+-----------+---------------------------+-------------------------------------------------------+
-| Sailor             | Japon     | Profit 21 / King of Pens  | Primer plumin de oro nipon, aleacion 21K, Naginata   |
-+--------------------+-----------+---------------------------+-------------------------------------------------------+
-| Pilot (Namiki)     | Japon     | Custom 845 / Capless      | Ebonita con laca Urushi, arte Maki-e, plumin retractil|
-+--------------------+-----------+---------------------------+-------------------------------------------------------+
-| Platinum           | Japon     | #3776 Century             | Hermeticidad Slip & Seal, respiradero Monte Fuji      |
-+--------------------+-----------+---------------------------+-------------------------------------------------------+
-```
-
-### 7.1 Las tres grandes casas mundiales: maximo prestigio
+### 7.1 Fabricantes europeos y estadounidenses seleccionados
 
 1. **Montblanc — Meisterstück 149**: La línea Meisterstück apareció en 1924 y el modelo 149 se incorporó en 1952. La estrella blanca es el emblema de la marca y representa la cumbre nevada del Mont Blanc; el número «4810» alude a la altura de la montaña según la descripción de la marca. El 149 es la estilográfica más grande de la colección Meisterstück actual. [Historia y colección de Montblanc](https://www.montblanc.com/en-us/discover/edit/meisterstuck-100-years.html).
 
@@ -218,7 +198,7 @@ En el ultimo siglo, unas pocas firmas han alcanzado la inmortalidad gracias a su
 
 ---
 
-### 7.2 Los tres grandes fabricantes japoneses y su virtuosismo artesanal
+### 7.2 Principales fabricantes japoneses y ejemplos
 
 1. **Sailor Pen**: Fundada como Sakata Manufacturing en Kure (Hiroshima) en 1911, comenzó a fabricar estilográficas en Japón. Sus modelos actuales incluyen plumines de oro de 21K y el tallado Naginata-Togi, cuyo ancho de línea cambia según el ángulo de escritura. Son características de modelos concretos; el contenido de oro por sí solo no permite predecir la flexibilidad ni el riesgo de alergia. [Historia de Sailor](https://en.sailor.co.jp/company/our-history/); [modelo Naginata-Togi](https://en.sailor.co.jp/product/10-7121/).
 
@@ -228,7 +208,7 @@ En el ultimo siglo, unas pocas firmas han alcanzado la inmortalidad gracias a su
 
 ---
 
-### 7.3 Tecnicas de microajuste de plumines y el cenit del lacado Maki-e
+### 7.3 Problemas del plumín y reparación profesional
 
 Una escritura irregular puede deberse a la alineación de los gavilanes, la posición del plumín y el alimentador, residuos, daños o incompatibilidad de tinta. La inspección y el ajuste dependen del tipo y estado del plumín. Doblar los gavilanes, ensanchar la ranura con herramientas o lijar la punta puede dañar la pluma o afectar a la garantía; conviene acudir al fabricante o a un reparador cualificado. Pilot aconseja no reparar por cuenta propia las piezas de precisión y ofrece un servicio de reparación. [Servicio de reparación de Pilot](https://www.pilot.co.jp/service/repair_receipt/index.html); [instrucciones de cuidado y garantía](https://www.pilot.co.jp/support/warranty/en/fountain/custom823.html).
 
@@ -242,10 +222,10 @@ La decoración tradicional de la laca comprende técnicas distintas. En maki-e s
 
 ## 8. Conclusion: Por que amamos la pluma estilografica en la era digital
 
-En un mundo dominado por pantallas de cristal templado y teclados de plastico, la pluma estilografica--que demanda reponer su tinta manualmente, lavar con mimo sus piezas y sostenerse con atencion--podria considerarse un vestigio ineficiente del pasado.
+Los teclados y los teléfonos permiten escribir y compartir textos con rapidez. La estilográfica ofrece otra forma de escribir a mano sobre papel, en la que también se perciben el peso del instrumento y el movimiento del plumín.
 
-Sin embargo, es precisamente en esa deliberada lentitud donde anida su valor imperecedero.
+La velocidad y la sensación al escribir dependen de la pluma, la tinta, el papel y quien escribe. Además, las estilográficas necesitan recarga y limpieza periódica.
 
-Sostener una pluma estilografica nos invita a sosegar el ritmo de nuestros pensamientos para acompasarlo al movimiento de la mano. Observar como la tinta liquida brota del plumin de oro, empapa el papel y se oxida en el lapso de unos segundos para asentar su color definitivo es una comunion viva con el tiempo--un vinculo sensorial que ningun pixel lograra emular jamas.
+Algunos modelos pueden durar muchos años con los cuidados adecuados, pero la durabilidad y la posibilidad de reparación dependen del modelo y de su estado. El plumín no siempre se adapta a cada persona ni la pluma se transmite necesariamente entre generaciones.
 
-Una pluma estilografica cuidada con esmero sobrevive durante decadas, amoldando su punto a la impronta de su dueno para convertirse en un companero de viaje irremplazable, legado de padres a hijos. En este pequeno universo de oro, ebonita y capilares hidraulicos late condensada toda la ingenieria, el arte y la busqueda estetica del ser humano.
+Una estilográfica combina materiales, suministro de tinta y diseño del plumín. Elegir un modelo adecuado y cuidarlo según las indicaciones del fabricante puede hacer agradable su uso cotidiano.

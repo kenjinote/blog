@@ -186,29 +186,9 @@ Tomoe River FP está disponível na gramatura de 52 g/m². A baixa gramatura, po
 
 ## 7. Grandes casas e manufaturas historicas mundiais e japonesas
 
-No ultimo seculo, um rol seleto de marcas imortalizou-se atraves de seu rigor construtivo e sensibilidade artesanal.
+Este capítulo apresenta exemplos selecionados de fabricantes europeus, norte-americanos e japoneses. As especificações e a disponibilidade variam conforme o modelo, a geração e o mercado; os exemplos não formam um ranking.
 
-```
-[Casas de destaque e modelos emblematicos mundiais e japoneses]
-
-+--------------------+-----------+---------------------------+-------------------------------------------------------+
-| Manufatura         | Origem    | Modelo insigne            | Tracos historicos e expressao tecnica                 |
-+--------------------+-----------+---------------------------+-------------------------------------------------------+
-| Montblanc          | Alemanha  | Meisterstuck 149          | Estrela branca, monumental pena 18K bicolor           |
-+--------------------+-----------+---------------------------+-------------------------------------------------------+
-| Pelikan            | Alemanha  | Souveran M800 / M1000     | Fuste listrado de acetato celulose, embolo de latao   |
-+--------------------+-----------+---------------------------+-------------------------------------------------------+
-| Parker             | GB / EUA  | Duofold Centennial        | Heranca Big Red, pena 18K As de espadas, clipe flecha |
-+--------------------+-----------+---------------------------+-------------------------------------------------------+
-| Sailor             | Japao     | Profit 21 / King of Pens  | Primeira pena de ouro nipo, liga 21K, Naginata-Togi  |
-+--------------------+-----------+---------------------------+-------------------------------------------------------+
-| Pilot (Namiki)     | Japao     | Custom 845 / Capless      | Ebonite laqueada Urushi, arte Maki-e, pena retratil   |
-+--------------------+-----------+---------------------------+-------------------------------------------------------+
-| Platinum           | Japao     | #3776 Century             | Vedacao Slip & Seal, orificio respiro Monte Fuji      |
-+--------------------+-----------+---------------------------+-------------------------------------------------------+
-```
-
-### 7.1 As tres grandes marcas globais: prestigio absoluto
+### 7.1 Fabricantes europeus e norte-americanos selecionados
 
 1. **Montblanc — Meisterstück 149**: A linha Meisterstück surgiu em 1924, e o modelo 149 foi incluído em 1952. A estrela branca é o emblema da marca e representa o cume nevado do Mont Blanc; “4810” refere-se à altura da montanha na descrição da marca. O 149 é a maior caneta-tinteiro da coleção Meisterstück atual. [História e coleção da Montblanc](https://www.montblanc.com/en-us/discover/edit/meisterstuck-100-years.html).
 
@@ -218,7 +198,7 @@ No ultimo seculo, um rol seleto de marcas imortalizou-se atraves de seu rigor co
 
 ---
 
-### 7.2 Os tres grandes fabricantes japoneses e sua virtuosidade artesanal
+### 7.2 Principais fabricantes japoneses e exemplos
 
 1. **Sailor Pen**: Fundada como Sakata Manufacturing em Kure, Hiroshima, em 1911, a empresa começou a fabricar canetas-tinteiro no Japão. Os modelos atuais incluem penas de ouro 21K e a afiação Naginata-Togi, cuja largura do traço varia com o ângulo de escrita. São características de modelos específicos; o teor de ouro, por si só, não prevê flexibilidade nem risco de alergia. [História da Sailor](https://en.sailor.co.jp/company/our-history/); [modelo Naginata-Togi](https://en.sailor.co.jp/product/10-7121/).
 
@@ -228,7 +208,7 @@ No ultimo seculo, um rol seleto de marcas imortalizou-se atraves de seu rigor co
 
 ---
 
-### 7.3 Tecnicas de microajuste de penas e o apogeu da arte Maki-e
+### 7.3 Problemas na pena e reparo profissional
 
 Uma escrita irregular pode resultar do desalinhamento das pontas, do posicionamento entre pena e alimentador, de resíduos, danos ou incompatibilidade da tinta. A inspeção e o ajuste dependem do tipo e do estado da pena. Dobrar as pontas, alargar a fenda com ferramentas ou lixar a extremidade pode danificar a caneta ou afetar a garantia; procure o fabricante ou um reparador qualificado. A Pilot recomenda que o usuário não repare componentes de precisão por conta própria e oferece serviço de reparo. [Serviço de reparo Pilot](https://www.pilot.co.jp/service/repair_receipt/index.html); [orientações de cuidados e garantia](https://www.pilot.co.jp/support/warranty/en/fountain/custom823.html).
 
@@ -242,10 +222,10 @@ A decoração tradicional em laca inclui técnicas distintas. No maki-e, desenha
 
 ## 8. Conclusao: Por que amamos a caneta-tinteiro na era digital
 
-Em um mundo regido pela agilidade dos teclados e pela frieza das telas touch, a caneta-tinteiro--que demanda cuidados para recarregar, lavagens cuidadosas e uma postura atenta--poderia soar a um olhar desatento como um anacronismo ultrapassado.
+Teclados e celulares facilitam digitar e compartilhar textos rapidamente. A caneta-tinteiro oferece outra forma de escrever à mão no papel, percebendo o peso do instrumento e o movimento da pena.
 
-No entanto, e nessa deliberada lentidao que repousa seu encanto eterno.
+A velocidade e a sensação ao escrever variam conforme a caneta, a tinta, o papel e quem escreve. A caneta-tinteiro também precisa ser reabastecida e limpa periodicamente.
 
-Escrever com uma caneta-tinteiro convida-nos a abrandar o turbilhao dos pensamentos para alinha-los ao compasso da mao. Presenciar a tinta liquida emanar da pena dourada, banhar as fibras da pagina e oxidar-se ao longo de breves segundos para firmar sua tonalidade definitiva e um tributo a passagem do tempo--um elo tátil que o universo digital jamais alcancara.
+Com cuidados adequados, alguns modelos podem ser usados por muitos anos, mas durabilidade e possibilidade de reparo dependem do modelo e de seu estado. A pena não necessariamente se adapta a toda pessoa, nem a caneta é sempre passada entre gerações.
 
-Zelosamente mantida, uma caneta-tinteiro ultrapassa decadas, adaptando sua ponta aos habitos de seu dono para tornar-se uma fiel companheira de vida, transmitida atraves das geracoes. Nesse pequeno artefato de ouro, ebonite e canais capilares permanece viva a uniao entre engenharia, tradicao material e a busca humana pela expressao da beleza.
+A caneta-tinteiro reúne materiais, alimentação de tinta e projeto da pena. Escolher um modelo adequado e cuidar dele conforme as instruções do fabricante pode tornar agradável o uso cotidiano.

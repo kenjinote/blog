@@ -186,29 +186,9 @@ Tomoe River FP tersedia dalam gramatur 52 g/m². Bobot yang tipis saja tidak men
 
 ## 7. Ulasan Merek Pena Bulu Ternama Dunia dan Jepang
 
-Perjalanan sejarah selama satu abad telah melahirkan rumah-rumah produksi pena legendaris yang memadukan rekayasa presisi dengan seni kriya murni.
+Bab ini membahas beberapa contoh dari produsen Eropa, Amerika, dan Jepang. Spesifikasi serta ketersediaan berbeda menurut model, generasi, dan pasar; contoh ini bukan peringkat.
 
-```
-[Produsen Pena Bulu Terkemuka Dunia dan Model Andalan]
-
-┌───────────────────┬─────────┬──────────────────────────┬────────────────────────────────────────┐
-│       Merek       │  Negara │      Model Andalan       │       Identitas Sejarah dan Teknis     │
-├───────────────────┼─────────┼──────────────────────────┼────────────────────────────────────────┤
-│ Montblanc         │ Jerman  │ Meisterstück 149         │ Emblem White Star, nib 18K bi-color megah│
-├───────────────────┼─────────┼──────────────────────────┼────────────────────────────────────────┤
-│ Pelikan           │ Jerman  │ Souverän M800 / M1000    │ Bodi selulosa bergaris hijau, piston kuningan │
-├───────────────────┼─────────┼──────────────────────────┼────────────────────────────────────────┤
-│ Parker            │ Inggris/AS│ Duofold Centennial     │ Warisan Big Red, nib 18K Ace, klip panah│
-├───────────────────┼─────────┼──────────────────────────┼────────────────────────────────────────┤
-│ Sailor            │ Jepang  │ Profit 21 / King of Pens │ Pembuat nib emas pertama Jepang, nib 21K, Naginata│
-├───────────────────┼─────────┼──────────────────────────┼────────────────────────────────────────┤
-│ Pilot (Namiki)    │ Jepang  │ Custom 845 / Capless     │ Ebonit berlapis Urushi, seni maki-e, Capless otomatis│
-├───────────────────┼─────────┼──────────────────────────┼────────────────────────────────────────┤
-│ Platinum          │ Jepang  │ #3776 Century             │ Mekanisme Slip & Seal, lubang Gunung Fuji, nib UEF│
-└───────────────────┴─────────┴──────────────────────────┴────────────────────────────────────────┘
-```
-
-### 7.1 Tiga Merek Utama Pena Bulu Dunia: Prestise Tertinggi
+### 7.1 Pilihan produsen Eropa dan Amerika
 
 1. **Montblanc — Meisterstück 149**: Seri Meisterstück diperkenalkan pada 1924 dan model 149 menyusul pada 1952. Bintang putih adalah lambang merek yang mewakili puncak Mont Blanc yang tertutup salju; angka “4810” merujuk pada ketinggian gunung menurut keterangan merek. 149 merupakan pena fountain terbesar dalam koleksi Meisterstück saat ini. [Sejarah dan koleksi Montblanc](https://www.montblanc.com/en-us/discover/edit/meisterstuck-100-years.html).
 
@@ -218,7 +198,7 @@ Perjalanan sejarah selama satu abad telah melahirkan rumah-rumah produksi pena l
 
 ---
 
-### 7.2 Tiga Raksasa Jepang dan Keterampilan Kriya Luar Biasa
+### 7.2 Produsen utama Jepang dan contohnya
 
 1. **Sailor Pen**: Didirikan sebagai Sakata Manufacturing di Kure, Hiroshima, pada 1911, perusahaan ini mulai memproduksi pena fountain di Jepang. Model masa kini mencakup nib emas 21K dan asahan Naginata-Togi, dengan lebar garis yang berubah menurut sudut menulis. Ini merupakan ciri model tertentu; kadar emas saja tidak menentukan kelenturan atau risiko alergi. [Sejarah Sailor](https://en.sailor.co.jp/company/our-history/); [model Naginata-Togi](https://en.sailor.co.jp/product/10-7121/).
 
@@ -228,7 +208,7 @@ Perjalanan sejarah selama satu abad telah melahirkan rumah-rumah produksi pena l
 
 ---
 
-### 7.3 Teknologi Penyetelan Mikro "Nib Doctor" dan Puncak Kriya Maki-e
+### 7.3 Masalah mata pena dan perbaikan profesional
 
 Penulisan yang tidak lancar dapat disebabkan oleh ketidakselarasan tine, posisi nib dan feed, residu, kerusakan, atau ketidakcocokan tinta. Pemeriksaan dan penyetelan bergantung pada jenis serta kondisi nib. Membengkokkan tine, melebarkan celah dengan alat, atau menggerinda ujung nib dapat merusak pena atau memengaruhi garansi; mintalah pemeriksaan produsen atau reparasi yang kompeten. Pilot secara khusus menyarankan agar pengguna tidak memperbaiki sendiri komponen presisi dan menyediakan layanan perbaikan. [Layanan reparasi Pilot](https://www.pilot.co.jp/service/repair_receipt/index.html); [panduan perawatan dan garansi](https://www.pilot.co.jp/support/warranty/en/fountain/custom823.html).
 
@@ -242,10 +222,10 @@ Hiasan pernis tradisional mencakup beberapa teknik. Pada maki-e, motif digambar 
 
 ## 8. Penutup: Mengapa Kita Tetap Mencintai Pena Bulu di Era Digital
 
-Di era informasi serba digital saat ini, di mana layar sentuh dan papan ketik fisik mendominasi aktivitas pengetikan harian, pena bulu—yang kecepatan inputnya kalah cepat dibanding ketukan jari, serta menuntut pengisian tinta dan pembersihan air secara berkala—mungkin tampak seperti peninggalan usang dari masa lalu jika dipandang dari kacamata efisiensi mutlak.
+Papan ketik dan ponsel memudahkan kita mengetik dan membagikan teks dengan cepat. Pena fountain menawarkan cara lain untuk menulis tangan di atas kertas, sambil merasakan bobot alat dan gerakan mata penanya.
 
-Namun, justru di dalam "kelambatan" dan "ritual" itulah terletak daya pikat abadi pena bulu yang terus memikat umat manusia.
+Kecepatan dan rasa menulis bergantung pada pena, tinta, kertas, dan penulisnya. Pena fountain juga perlu diisi ulang dan dibersihkan secara berkala.
 
-Saat kita menulis dengan pena bulu, kita secara sadar memperlambat laju pikiran kita yang berkejaran, meresapi setiap kata dengan perenungan yang mendalam. Menyaksikan tinta cair mengalir dari ujung emas, membasahi kertas putih, lalu perlahan teroksidasi dan mengendap dalam hitungan detik adalah jejak waktu hidup itu sendiri—sebuah keintiman organik yang tidak akan pernah bisa dihadirkan oleh piksel dingin pada layar gawai.
+Dengan perawatan yang sesuai, sebagian pena dapat digunakan selama bertahun-tahun, tetapi ketahanan dan kemudahan perbaikannya bergantung pada model serta kondisinya. Mata pena tidak selalu menyesuaikan diri dengan setiap penulis dan pena tidak selalu diwariskan lintas generasi.
 
-Pena bulu yang dirawat dengan penuh kasih akan setia menemani selama berpuluh-puluh tahun, menyesuaikan bentuk ujungnya dengan tangan sang pemilik, dan bermetamorfosis menjadi mitra hidup yang tak tergantikan. Bahkan, ia dapat diwariskan dari orang tua kepada anak lintas generasi. Di dalam instrumen mungil yang tersusun dari paduan emas, ebonit, dan saluran kapiler fluida ini, terangkum seluruh dedikasi manusia terhadap rekayasa mekanis, metalurgi material, dan estetika spiritual.
+Pena fountain memadukan bahan, sistem aliran tinta, dan desain mata pena. Memilih model yang cocok dan merawatnya sesuai petunjuk produsen dapat membuat kegiatan menulis sehari-hari lebih menyenangkan.
