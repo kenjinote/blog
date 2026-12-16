@@ -1,6 +1,6 @@
 ---
 title: "Warum winzige Schrift gestochen scharf bleibt: Die Mathematik von Font-Rendering, Bézierkurven, Hinting-VMs und Subpixel-Antialiasing"
-description: "Eine tiefgehende mathematische und systemtechnische Analyse moderner Schriftdarstellung: Bernstein-Polynome, quadratische vs. kubische Bézierkurven, De-Casteljau-Algorithmus, Non-Zero-Winding-Topologie, analytische Trapezflächenintegration, die stapelbasierte TrueType-Hinting-VM, 5-Tap-FIR-Subpixelfilter (ClearType), gammakorrektes lineares Alpha-Blending sowie GPU-basierte Multi-Channel Signed Distance Fields (MSDF) und direkte Bézier-Shader (Slug)."
+description: "Ein technischer Überblick über Bézier-Konturen, Rasterisierung, optionales TrueType-Hinting, LCD-Subpixel-Filter, Farbkomposition sowie SDF/MSDF und GPU-Rendering mit ihren jeweiligen Grenzen."
 slug: "font-rendering-bezier-curves-hinting-subpixel-antialiasing-signed-distance-fields"
 date: "2026-10-18T08:00:00+09:00"
 image: "eyecatch.jpg"
@@ -16,13 +16,9 @@ math: true
 draft: false
 ---
 
-Betrachten wir den Text auf diesem Bildschirm gedanklich durch eine starke Lupe. Bei einer typischen Fließtextgröße von $12\,\text{px}$ ($9\,\text{pt}$ auf einem klassischen $96\,\text{DPI}$-Monitor) steht für einen gesamten Buchstaben lediglich ein diskretes Schachbrett von $12 \times 12 = 144$ winzigen Leuchtpixeln zur Verfügung.
+Bei kleiner Schrift können dünne Striche im Pixelraster unterschiedlich stark erscheinen, verschwinden oder miteinander verschmelzen. Renderer kombinieren je nach Schrift und Ausgabegerät Konturverarbeitung, optionales Hinting und Antialiasing, um Lesbarkeit und Formtreue abzuwägen. Ein Glyphenentwurf belegt dabei nicht zwingend ein quadratisches Raster der nominellen Schriftgröße.
 
-Dennoch zeichnet das Betriebssystem in dieses extrem enge $12 \times 12$-Raster zehntausende Male pro Sekunde komplexe Glyphen wie das aus $29$ Strichen bestehende Kanji „鬱“, das doppelstöckige lateinische Serif-„`g`“ oder das kleine „`m`“ mit seinen drei identischen vertikalen Grundstrichen (Stems). Jeder vertikale Strich besitzt exakt dieselbe Schärfe und Schwärze, feine Querstriche verschmelzen weder zu einem schwarzen Klecks noch fallen sie durch das Abtastraster (Dropout), und diagonale Kurven zeigen keinerlei Treppeneffekte (Jaggies).
-
-Aus Sicht der <strong>Informationstheorie</strong> und der <strong>digitalen Signalverarbeitung (DSP)</strong> grenzt dies an ein Wunder im Kampf gegen das <strong>Nyquist-Shannon-Abtasttheorem</strong>. Würde man hochauflösende Vektorkonturen naiv verkleinern und auf ein $12 \times 12$-Gitter projizieren, würden hohe Ortsfrequenzen oberhalb der Nyquist-Grenze als massives Aliasing zurückfalten und die Schrift in einen unleserlichen grauen Nebel verwandeln.
-
-Hinter der scheinbar selbstverständlichen Lesbarkeit kleiner Bildschirmschrift verbirgt sich ein halbes Jahrhundert brillanter Informatik: <strong>Algorithmische Geometrie</strong> (Bernstein-Polynome und Bézier-Splines), <strong>algebraische Topologie</strong> (Umlaufzahlen orientierter Randkurven), <strong>Virtuelle Maschinen</strong> (ausführbarer Bytecode in jeder `.ttf`-Datei), <strong>Psychophysik des menschlichen Sehens und FIR-Filtertheorie</strong> (ClearType-Subpixel-Rendering), <strong>Radiometrie</strong> (lineares Gamma-Blending) sowie <strong>GPU-Shader-Algorithmen</strong> (MSDF und direkte Bézier-Auswertung).
+Font-Rendering hebt die Grenzen der Abtastung nicht auf. Dieser Beitrag beschreibt ausgewählte geometrische, rasterbasierte und GPU-gestützte Verfahren. Die konkrete Verarbeitung hängt von Schrift, Renderer, Einstellungen und Display ab.
 
 ---
 
@@ -30,16 +26,16 @@ Hinter der scheinbar selbstverständlichen Lesbarkeit kleiner Bildschirmschrift 
 
 Frühe Computersysteme nutzten <strong>Bitmap-Schriften</strong>, die jede Glyphe als binäre Matrix $M \in \{0, 1\}^{H \times W}$ speicherten. Obwohl handoptimierte Bitmaps bei ihrer Nennauflösung scharf waren, litten sie unter <strong>Auflösungsabhängigkeit</strong>: Skalierung oder Rotation führte zu Treppenstufen, und $72\,\text{DPI}$-Bildschirmbitmaps waren für $300\,\text{DPI}$-Laserdrucker oder $2400\,\text{DPI}$-Belichter unbrauchbar.
 
-Den Durchbruch brachten <strong>John Warnock</strong> und <strong>Chuck Geschke</strong> (Adobe) mit <strong>PostScript Type 1</strong> (1984, basierend auf kubischen Bézierkurven) sowie Apple und Microsoft mit <strong>TrueType</strong> (`.ttf`, 1991, basierend auf quadratischen Bézierkurven und einer offenen stapelbasierten Hinting-VM), bevor beide Welten 1996 im <strong>OpenType</strong>-Standard (`glyf`- und `CFF`/`CFF2`-Tabellen) vereint wurden.
+Den Durchbruch brachten <strong>John Warnock</strong> und <strong>Chuck Geschke</strong> (Adobe) mit <strong>PostScript Type 1</strong> (1984, basierend auf kubischen Bézierkurven) sowie Apple und Microsoft mit <strong>TrueType</strong> (1991, mit quadratischen Bézierkurven im `glyf`-Format und optionalen Hintingprogrammen). Ein TrueType-Rasterizer kann diese Programme in einer stackbasierten VM ausführen. OpenType unterstützt TrueType- (`glyf`) und CFF-Konturen (`CFF`/`CFF2`).
 
 ```mermaid
 flowchart TD
-    A["OpenType-Schriftdatei (.ttf / .otf)<br/>SFNT-Tabellen: head, cmap, GSUB/GPOS, glyf oder CFF"] --> B["1. Text-Shaping (HarfBuzz / DirectWrite / CoreText)<br/>Unicode-Codepoints → Glyphen-IDs & Positionen"]
-    B --> C["2. Konturextraktion & Affine Transformation<br/>Skalierung vom EM-Quadrat (2048 upem) auf Ziel-PPEM-Gitter"]
-    C --> D["3. Grid-Fitting / Hinting-Ausführung<br/>TrueType-Bytecode-VM (fpgm, prep, cvt) oder FreeType-Autohinter<br/>Ausrichtung der Stems auf ganzzahlige Pixelgrenzen"]
-    D --> E["4. Kurvenabflachung & Scanline-Topologie<br/>De-Casteljau-Unterteilung / Wang-Formel + Non-Zero-Winding-Regel"]
-    E --> F["5. Analytische Trapezflächenintegration & Subpixelfilterung<br/>3x horizontales Oversampling + 5-Tap-FIR-Tiefpassfilter"]
-    F --> G["6. Gammakorrektes Alpha-Blending im linearen Lichtraum<br/>sRGB-zu-Linear-Transformation → Framebuffer-Ausgabe"]
+    A["OpenType-Schriftdatei<br/>(.ttf oder .otf)"] --> B["① Text-Shaping<br/>Unicode → Glyph-IDs<br/>und Positionen"]
+    B --> C["② Konturen extrahieren<br/>und skalieren: EM → Pixel"]
+    C --> D["③ Optionales Hinting<br/>abhängig von Schrift und Renderer"]
+    D --> E["④ Kurven rasterisieren<br/>Näherung und Füllregel"]
+    E --> F["⑤ Pixeldeckung schätzen<br/>Graustufen oder optional LCD"]
+    F --> G["⑥ Farben mischen und ausgeben<br/>abhängig vom Farbmanagement"]
 ```
 
 ---
@@ -48,14 +44,14 @@ flowchart TD
 
 ### Die vier fundamentalen Eigenschaften der Bernstein-Polynome
 
-Explizite Polynome in der Monombasis $y = a_3 x^3 + a_2 x^2 + a_1 x + a_0$ können keine vertikalen Tangenten darstellen und sind unter Rotation numerisch instabil. <strong>Paul de Casteljau</strong> (Citroën, 1959) und <strong>Pierre Bézier</strong> (Renault, 1962) formulierten parametrische Kurven über <strong>Bernstein-Basispolynome</strong> vom Grad $n$ mit Kontrollpunkten $\mathbf{P}_0, \dots, \mathbf{P}_n \in \mathbb{R}^2$:
+Eine Darstellung als Funktion $y=f(x)$ kann vertikale Tangenten nicht direkt erfassen. Parametrische Polynomkurven wie Bézierkurven können das; verschiedene Basen bieten dabei unterschiedliche numerische und gestalterische Eigenschaften. <strong>Paul de Casteljau</strong> (Citroën, 1959) und <strong>Pierre Bézier</strong> (Renault, 1962) formulierten parametrische Kurven über <strong>Bernstein-Basispolynome</strong> vom Grad $n$ mit Kontrollpunkten $\mathbf{P}_0, \dots, \mathbf{P}_n \in \mathbb{R}^2$:
 
 $$\mathbf{B}_n(t) = \sum_{i=0}^{n} B_{i,n}(t)\,\mathbf{P}_i, \qquad B_{i,n}(t) = \binom{n}{i} (1 - t)^{n - i} t^i, \qquad t \in [0, 1]$$
 
 1. <strong>Nichtnegativität, Zerlegung der Eins und Eigenschaft der konvexen Hülle</strong>:
    Für alle $t \in [0, 1]$ gilt $B_{i,n}(t) \ge 0$, und nach dem binomischen Lehrsatz ist die Summe aller Basisfunktionen identisch $1$:
    $$\sum_{i=0}^{n} B_{i,n}(t) = \bigl((1 - t) + t\bigr)^n = 1$$
-   Als konvexe Kombination liegt die gesamte Kurve $\mathbf{B}_n(t)$ vollständig innerhalb der <strong>konvexen Hülle (Convex Hull)</strong> ihrer Kontrollpunkte, was extrem schnelles Bounding-Box-Culling in $O(1)$ ermöglicht.
+   Als konvexe Kombination liegt die Kurve $\mathbf{B}_n(t)$ vollständig innerhalb der <strong>konvexen Hülle (Convex Hull)</strong> ihrer Kontrollpunkte. Diese Hülle liefert eine Schranke für die Kurve; ihre Berechnung hängt von der Zahl der Kontrollpunkte ab.
 2. <strong>Affine Invarianz</strong>:
    Für jede affine Abbildung $\Phi(\mathbf{x}) = A\mathbf{x} + \mathbf{b}$ gilt $\Phi(\mathbf{B}_n(t)) = \sum B_{i,n}(t)\,\Phi(\mathbf{P}_i)$: Es genügt, nur die wenigen Kontrollpunkte zu transformieren.
 3. <strong>Endpunktinterpolation und Tangentenvektoren</strong>:
@@ -69,7 +65,7 @@ $$\mathbf{B}_n(t) = \sum_{i=0}^{n} B_{i,n}(t)\,\mathbf{P}_i, \qquad B_{i,n}(t) =
 
 - <strong>Quadratische Bézierkurven ($n=2$, TrueType `glyf`)</strong>:
   $$\mathbf{B}_2(t) = (1-t)^2 \mathbf{P}_0 + 2(1-t)t \mathbf{P}_1 + t^2 \mathbf{P}_2$$
-  Scanline-Schnittpunkte lassen sich direkt über die quadratische Lösungsformel berechnen. Zudem nutzt TrueType <strong>implizite On-Curve-Mittelpunkte</strong>: Folgen zwei Off-Curve-Kontrollpunkte $\mathbf{P}_1, \mathbf{P}_2$ direkt aufeinander, ergänzt der Decoder automatisch den Mittelpunkt $\mathbf{M} = \frac{1}{2}(\mathbf{P}_1 + \mathbf{P}_2)$ als On-Curve-Punkt, was exakte $C^1$-Stetigkeit garantiert und rund $30\%$ Speicherplatz spart.
+  Scanline-Schnittpunkte lassen sich direkt über die quadratische Lösungsformel berechnen. Zudem nutzt TrueType <strong>implizite On-Curve-Mittelpunkte</strong>: Folgen zwei Off-Curve-Kontrollpunkte $\mathbf{P}_1, \mathbf{P}_2$ direkt aufeinander, wird ihr Mittelpunkt $\mathbf{M} = \frac{1}{2}(\mathbf{P}_1 + \mathbf{P}_2)$ als impliziter On-Curve-Punkt behandelt. Das ermöglicht dort anschließende quadratische Segmente mit gemeinsamem Tangentenverlauf; die Speicherersparnis hängt von der Kontur und Kodierung ab.
 - <strong>Kubische Bézierkurven ($n=3$, PostScript / OpenType `CFF`)</strong>:
   $$\mathbf{B}_3(t) = (1-t)^3 \mathbf{P}_0 + 3(1-t)^2 t \mathbf{P}_1 + 3(1-t)t^2 \mathbf{P}_2 + t^3 \mathbf{P}_3$$
   Da die zweite Ableitung einer quadratischen Kurve konstant ist ($\mathbf{B}_2''(t) = \text{const}$), kann ein einzelnes quadratisches Segment niemals einen <strong>Wendepunkt (Inflection Point, z. B. im Buchstaben „`S`“)</strong> darstellen. Kubische Kurven besitzen eine lineare zweite Ableitung und erlauben Wendepunkte sowie unabhängige $G^2$-Krümmungskontrolle an beiden Enden.
@@ -81,53 +77,55 @@ $$\mathbf{B}_n(t) = \sum_{i=0}^{n} B_{i,n}(t)\,\mathbf{P}_i, \qquad B_{i,n}(t) =
 | <strong>Freiheitsgrade bei festen Tangenten</strong> | $0$ ($\mathbf{P}_1$ liegt fest am Tangentenschnittpunkt) | $2$ (unabhängige $G^2$-Krümmungssteuerung über Hebellängen) |
 | <strong>Binäre Kompression</strong> | Implizite Mittelpunkte $\mathbf{M} = \frac{1}{2}(\mathbf{P}_1 + \mathbf{P}_2)$ | Stapelbasierte CFF-CharString-Subroutinen |
 
-Über den <strong>De-Casteljau-Algorithmus</strong> $\mathbf{P}_i^{(r)}(t) = (1-t)\mathbf{P}_i^{(r-1)}(t) + t\mathbf{P}_{i+1}^{(r-1)}(t)$ (bei $t = \frac{1}{2}$ reine Bit-Shifts `>> 1`) und die <strong>Formel von Wang (1985)</strong>
+Der <strong>De-Casteljau-Algorithmus</strong> berechnet Teilkurven durch wiederholte Interpolation. Bei ganzzahligen Mittelpunkten können Addition und Rechtsverschiebung eingesetzt werden; dabei ist eine Rundungsregel nötig. Die <strong>Formel von Wang</strong> bietet eine Möglichkeit, die Segmentzahl für eine vorgegebene geometrische Toleranz abzuschätzen:
 
 $$N = \left\lceil \sqrt{ \frac{n(n-1)}{8\tau} \max_{0 \le i \le n-2} \|\mathbf{P}_{i+2} - 2\mathbf{P}_{i+1} + \mathbf{P}_i\| } \right\rceil$$
 
-werden die Kurven ohne Rekursions-Overhead in Liniensegmente innerhalb der Fehlertoleranz $\tau$ zerlegt.
+Die Formel setzt voraus, dass Kontrollpunkte und Toleranz $\tau$ in derselben Koordinateneinheit angegeben sind. Renderer verwenden unterschiedliche Abflachungsverfahren; die Gleichung garantiert nicht, dass eine Implementierung rekursionsfrei arbeitet.
 
 ---
 
-## 3. Scanline-Rasterisierung: Umlaufzahl und analytische Trapezflächenintegration
+## 3. Scanline-Rasterisierung: Füllregeln und Pixeldeckung
 
 ### Even-Odd-Regel vs. Non-Zero-Winding-Regel
 
-Um das Innere einer Glyphe von den Punzen (Hohlräumen in „`O`“ oder „`8`“) zu unterscheiden, versagt die einfache <strong>Even-Odd-Regel</strong> bei sich überlappenden Teilstrichen (etwa in <strong>Variable Fonts</strong>), da dort eine gerade Schnittzahl ($2$) entsteht und weiße Löcher aufklaffen. Moderne Rasterizer nutzen daher die topologische <strong>Umlaufzahl (Non-Zero Winding Rule)</strong>:
+Die <strong>Even-Odd-Regel</strong> zählt Grenzübertritte modulo zwei. Bei überlappenden Konturen können dadurch Bereiche als außen gelten; ob dies eine sichtbare Lücke erzeugt, hängt von der Konturkonstruktion und der verwendeten Füllregel ab. Die <strong>Non-Zero-Winding-Regel</strong> addiert die vorzeichenbehafteten Übertritte und füllt Punkte mit einer von null verschiedenen Umlaufzahl.
 
-$$w(P) = \frac{1}{2\pi} \oint_{\partial\Gamma} d\theta = \sum_{\text{crossings}} \operatorname{sgn}(\Delta y) \ne 0$$
+$$w(P) = \frac{1}{2\pi} \oint_{\partial\Gamma} d\theta, \qquad w(P)=\sum_{\text{crossings}}\operatorname{sgn}(\Delta y), \qquad \text{gefüllt, wenn } w(P)\ne 0$$
 
-Aufsteigende Kanten ($\Delta y > 0$) zählen $+1$, absteigende ($\Delta y < 0$) zählen $-1$. Da Außenkonturen in TrueType im Uhrzeigersinn (CW) und innere Löcher gegen den Uhrzeigersinn (CCW) verlaufen, hebt sich die Summe in Punzen zu $w(P) = 0$ auf, während überlappende gleichsinnige Striche mit $w(P) = -2 \ne 0$ lückenlos gefüllt bleiben.
+Bei gleich orientierten überlappenden Konturen addieren sich ihre Beiträge. Die konkrete Konturorientierung und das Ergebnis hängen vom Fontformat und der Gestaltung ab; aus der Füllregel allein folgt keine bestimmte Variable-Font- oder Glyphenform.
 
-### Exakte analytische Trapezflächenintegration (FreeType `ftgrays` / `stb_truetype`)
+### Flächenschätzung für angenäherte Konturen
 
-Statt langsamem Supersampling berechnen moderne Engines (Libart, AGG, FreeType `ftgrays.c`, `stb_truetype`, `font-rs`) für jedes Kantensegment in Pixel $(i, j)$ mit vertikaler Spanne $\Delta y = y_1 - y_0$ und horizontalem Mittelpunkt $\bar{x} \in [0, 1]$ exakt die vorzeichenbehaftete Trapezfläche $\text{delta\_area}[i] \mathrel{+}= (1 - \bar{x})\Delta y$ sowie den vollen Streifenbeitrag $\text{delta\_cover}[i+1] \mathrel{+}= \Delta y$ für alle rechts liegenden Pixel. Ein einziger linearer <strong>Präfixsummen-Durchlauf (Prefix Sum)</strong> von links nach rechts liefert die exakte 256-stufige Pixelabdeckung $\alpha_i$:
+Einige Rasterizer summieren vorzeichenbehaftete Flächenbeiträge der bereits angenäherten Kontur und rekonstruieren daraus Zeilenwerte mit einer Präfixsumme. Für ein innerhalb einer Pixelspalte liegendes Liniensegment mit vertikaler Spanne $\Delta y$ und normierter horizontaler Mittellage $\bar{x}$ können die Beiträge beispielsweise als
 
-$$C_i = C_{i-1} + \text{delta\_cover}[i], \qquad A_i = C_i + \text{delta\_area}[i], \qquad \alpha_i = \min\bigl(1.0,\; |A_i|\bigr)$$
+$$\text{delta\_area}[i] \mathrel{+}= (1-\bar{x})\Delta y, \qquad \text{delta\_cover}[i+1] \mathrel{+}= \Delta y$$
 
----
-
-## 4. Die versteckte Virtuelle Maschine: Grid-Fitting (Hinting) und die drei Designphilosophien
-
-Ohne Hinting fallen die drei identischen vertikalen Stems eines „`m`“ bei $12\,\text{px}$ mit unterschiedlicher Phasenlage auf das Pixelgitter: Der erste Strich trifft ein einzelnes Pixel ($\alpha = 0.80$, scharfes Schwarz), während der zweite Strich eine Pixelgrenze schneidet und zu einem $2\,\text{px}$ breiten grauen Streifen ($\alpha = 0.60$ und $\alpha = 0.20$) verschmiert!
-
-Deshalb enthält jede TrueType-Schrift ein ausführbares Bytecode-Programm (`cvt `, `fpgm`, `prep`, `glyf`) für eine <strong>stapelbasierte Virtuelle Maschine</strong> in $26.6$-Festkommaarithmetik. Über den <strong>Projektionsvektor ($\mathbf{P}$)</strong> und den <strong>Freiheitsvektor ($\mathbf{F}$)</strong> rasten Befehle wie `MDAP` und `MIRP` die Stems auf ganzzahlige Pixelgrenzen ein, erzwingen über die `cvt`-Tabelle identische Strichstärken sowie Mindestabstände gegen Dropouts, korrigieren Einzelfälle per `DELTAP1` und interpolieren alle übrigen Kurvenpunkte glatt mittels `IUP[0]` / `IUP[1]`.
-
-- <strong>Microsoft (GDI / ClearType)</strong>: Maximale Schärfe und Kontrast durch aggressives Einrasten auf das Pixelgitter, selbst wenn sich Glyphenproportionen leicht verändern.
-- <strong>Apple (Quartz / CoreText)</strong>: Kompromisslose Treue zum Originalentwurf des Schriftgestalters (WYSIWYG) durch Ignorieren von Bytecode-Hints – perfektioniert auf hochauflösenden Retina-Displays.
-- <strong>FreeType Autohinter (`autofit`) & Y-only Hinting</strong>: Automatische geometrische Erkennung von Stems und Blue Zones zur Laufzeit; heute dominiert leichtes vertikales Hinting (Y-Achse) kombiniert mit freier Subpixel-Positionierung in X-Richtung.
+akkumuliert werden. Die Flächenrechnung bezieht sich auf die Liniensegment-Geometrie; die Abflachung der Bézierkurven und numerische Rundung bleiben Fehlerquellen. Implementierungen und die Umwandlung in Pixeldeckung unterscheiden sich, daher folgt daraus weder eine exakte Abdeckung der ursprünglichen Kurve noch eine feste Zahl von 256 Deckungsstufen.
 
 ---
 
-## 5. Subpixel-Rendering (ClearType) und gammakorrektes Alpha-Blending
+## 4. Optionales TrueType-Hinting und die virtuelle Maschine
 
-Ein LCD-Pixel besteht physisch aus drei vertikalen Farb-Subpixeln ($R, G, B$) im Abstand von $\frac{1}{3}$ Pixel. Da das menschliche Auge für Helligkeit ($Y = 0.2126R + 0.7152G + 0.0722B$) eine weitaus höhere Ortsauflösung besitzt als für Farbkontraste, tastet Subpixel-Rendering die Glyphe horizontal mit <strong>$3\times$ Auflösung</strong> ab. Um farbige Säume (Color Fringing) an harten Kanten zu unterdrücken, wird das Signal mit dem <strong>symmetrischen 5-Tap-Gibson-FIR-Tiefpassfilter</strong> gefaltet (der Faltung zweier Box-Filter $\frac{1}{3}[1,1,1] * \frac{1}{3}[1,1,1]$):
+Ein vereinfachtes Beispiel zeigt, wie die Lage einer dünnen Kontur zum Pixelraster ihre Deckungswerte verändert: Ein $0{,}8$ Pixel breiter Strich kann fast in einer Spalte liegen oder eine Spaltengrenze überdecken und dadurch auf zwei Pixel verteilt werden. Die konkreten Werte hängen von Font und Renderer ab.
 
-$$h_{\text{Gibson}} = \left[\frac{1}{9},\; \frac{2}{9},\; \frac{3}{9},\; \frac{2}{9},\; \frac{1}{9}\right]$$
+Die TrueType-VM ist Teil eines kompatiblen Rasterizers. Fonts können optionale Programme in `fpgm`, `prep` und den Glyphendaten enthalten; ob und wie sie ausgeführt werden, hängt von Font, Rasterizer und Einstellungen ab. Nicht jede TrueType-Schrift enthält Hinting-Bytecode.
 
-Da jede Modulo-3-Gruppe exakt $\frac{3}{9} = \frac{2}{9} + \frac{1}{9} = \frac{1}{3}$ ergibt, wird jeder Impuls farbneutral auf $R, G$ und $B$ verteilt. Abschließend muss das Alpha-Blending zwingend im <strong>linearen Lichtraum</strong> ($\gamma \approx 2.2$) erfolgen, da direktes sRGB-Blending die Strichstärken zwischen Hell- und Dunkelmodus massiv verfälscht:
+Betriebssysteme und Bibliotheken kombinieren Hinting, Graustufen-Antialiasing, Subpixel-Positionierung und LCD-Filter unterschiedlich. Verhalten und Standardoptionen können sich nach Version, Font und Display unterscheiden; pauschale Aussagen über ein gesamtes Betriebssystem beschreiben keine feste Rendering-Pipeline.
 
-$$C_{\text{out}, c} = \Bigl( \alpha_c \, C_{\text{fg}, c}^{\gamma} + (1 - \alpha_c) \, C_{\text{bg}, c}^{\gamma} \Bigr)^{1/\gamma}, \qquad c \in \{R, G, B\},\; \gamma \approx 2.2$$
+---
+
+## 5. LCD-Subpixel-Rendering und Farbkomposition
+
+Einige LCD-Panels besitzen regelmäßige RGB-Streifen. Auf geeigneten Displays kann Subpixel-Rendering die horizontale Positionierung von Glyphenkanten feiner abstufen. Das erhöht nicht die allgemeine horizontale Bildschirmauflösung um den Faktor drei; Filterung, Betrachtungsbedingungen und Panelgeometrie beeinflussen das Ergebnis.
+
+Ungefilterte Subpixel-Deckungen können Farbsäume erzeugen. LCD-Filter sind implementationsspezifische Kompromisse und kein universeller ClearType-Kern. FreeType stellt konfigurierbare Filter bereit; der Standardfilter `FT_LCD_FILTER_DEFAULT` verwendet fünf Gewichte $\frac{1}{256}[8,77,86,77,8]$. Andere Filter sind ebenfalls verfügbar.
+
+Bei der Farbkomposition sind Farbraum und Renderpipeline zu berücksichtigen. sRGB besitzt eine stückweise definierte Übertragungsfunktion; ein Potenzgesetz mit $\gamma\approx2.2$ ist nur eine Näherung. Für eine Komposition im linearen Lichtraum wird zunächst decodiert, dann mit der Deckung gemischt und anschließend für die Ausgabe codiert:
+
+$$C_{\mathrm{out},c}=T_{\mathrm{sRGB}}\!\left(\alpha_c T_{\mathrm{sRGB}}^{-1}(C_{\mathrm{fg},c})+(1-\alpha_c)T_{\mathrm{sRGB}}^{-1}(C_{\mathrm{bg},c})\right), \quad c\in\{R,G,B\}$$
+
+Ein Beispiel mit Schwarz und Weiß verdeutlicht den Unterschied: Bei einer Deckung von $0{,}5$ ergibt direktes Mitteln der sRGB-Codewerte $0{,}5$; das Mitteln im linearen Licht und anschließende sRGB-Codieren ergibt ungefähr $0{,}735$. Welche Pipeline eine Anwendung nutzt, ist implementationsabhängig; die wahrgenommene Strichstärke lässt sich nicht auf einen einzigen Gammaeffekt zurückführen.
 
 ---
 
@@ -136,16 +134,16 @@ $$C_{\text{out}, c} = \Bigl( \alpha_c \, C_{\text{fg}, c}^{\gamma} + (1 - \alpha
 ```mermaid
 flowchart TD
     subgraph CPU["CPU-Rasterisierung (FreeType / DirectWrite)"]
-        C1["Bézierkurven + Hinting-VM"] --> C2["Analytische Trapezintegration + 5-Tap-FIR-Filter"]
-        C2 --> C3["Größenspezifischer Bitmap-Cache<br/>Vorteil: Unschlagbare Schärfe bei 10–14px<br/>Nachteil: Unschärfe oder Neuberechnung bei 3D-Zoom"]
+        C1["Konturen und optionales Hinting"] --> C2["Rasterisierung und Deckungsschätzung; Verfahren variieren"]
+        C2 --> C3["Glyphen-Bitmap oder Cache<br/>Skalierung kann erneutes Rasterisieren erfordern"]
     end
     subgraph MSDF["GPU-Distanzfelder (Valve SDF / Chlumský MSDF)"]
         S1["Offline-Berechnung vorzeichenbehafteter Distanzfelder"] --> S2["MSDF: RGB-Kantencodierung zur Eckenerhaltung"]
-        S2 --> S3["Fragment-Shader: d = median(r, g, b) + smoothstep<br/>Vorteil: Gestochen scharfe Ecken bei beliebigem Zoom"]
+S2 --> S3["d = median(r, g, b), Kanten glätten<br/>Ecken bleiben oft besser erhalten; Auflösung begrenzt"]
     end
-    subgraph Slug["Direkte GPU-Bézier-Shader (Eric Lengyel 'Slug' / 'Vello')"]
-        G1["Bézier-Kontrollpunkte direkt im GPU-Puffer"] --> G2["Räumliche Unterteilung in horizontale/vertikale Bänder"]
-        G2 --> G3["Analytische Gleichungslösung & Umlaufzahl pro Pixel im Shader<br/>Vorteil: Kein Texturatlas nötig, perfekt für 50.000 CJK-Glyphen"]
+    subgraph Slug["GPU-Rendering (unterschiedliche Projekte und Verfahren)"]
+        G1["Slug: Vektorkonturen direkt auf der GPU"] --> G2["Qualität und Leistung sind implementationsabhängig"]
+        V1["Vello: separates 2D-Renderingprojekt"]
     end
 ```
 
@@ -153,4 +151,15 @@ Für 3D-Engines führte <strong>Chris Green (Valve, 2007)</strong> <strong>Signe
 
 $$d_{\text{MSDF}} = \operatorname{median}(r, g, b) = \max\Bigl(\min(r, g),\; \min\bigl(\max(r, g),\; b\bigr)\Bigr)$$
 
-messerscharfe Ecken rekonstruiert. Für extrem komplexe Schriften berechnen moderne GPU-Verfahren wie <strong>Eric Lengyels `Slug` (2017)</strong> und <strong>Raph Leviens `Vello`</strong> die Schnitte mit den quadratischen Bézierkurven und die Umlaufzahl direkt im Fragment- bzw. Compute-Shader – vollkommen ohne Texturatlas und mit unendlicher Präzision.
+`Slug` von Eric Lengyel rendert Vektorpfade direkt auf der GPU ohne vorab berechneten Glyphenatlas. `Vello` ist ein unabhängiges 2D-Renderingprojekt mit anderer Architektur. Qualität und Leistung hängen von Implementierung und Szene ab; artefaktfreie Ergebnisse für alle Bedingungen sind nicht garantiert.
+## Quellen
+
+- [Microsoft OpenType: TrueType fundamentals](https://learn.microsoft.com/en-us/typography/opentype/spec/ttch01)
+- [Microsoft: ClearType antialiasing and supported LCD layout](https://learn.microsoft.com/en-us/windows/win32/gdi/cleartype-antialiasing)
+- [FreeType API: LCD subpixel rendering and filter weights](https://freetype.org/freetype2/docs/reference/ft2-lcd_rendering.html)
+- [Chlumský, Sloup, and Šimeček: Improved Corners with Multi-Channel Signed Distance Fields (2018)](https://dcgi.fel.cvut.cz/en/publications/2018/sloup-cgf-msdf/)
+- [Lengyel: GPU-Centered Font Rendering Directly from Glyph Outlines (JCGT, 2017)](https://jcgt.org/published/0006/02/02/)
+- [Lengyel: A Decade of Slug (2026)](https://terathon.com/blog/decade-slug.html)
+- [Vello renderer architecture](https://github.com/linebender/vello/blob/main/ARCHITECTURE.md)
+- [W3C CSS Color 4: sRGB und lineares Licht](https://www.w3.org/TR/css-color-4/)
+- [Khronos: GLSL-Definition von `smoothstep`](https://registry.khronos.org/OpenGL/specs/gl/GLSLangSpec.1.20.pdf)

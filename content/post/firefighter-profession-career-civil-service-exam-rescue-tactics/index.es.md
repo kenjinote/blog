@@ -1,6 +1,6 @@
 ---
-title: "La Misión del Bombero Profesional y la Ciencia Táctica de Extinción: Guía Integral de Funciones Operativas, Rescate Técnico, Termodinámica del Fuego, Oposiciones y Carrera"
-description: "Un compendio técnico exhaustivo sobre la legislación contra incendios, la organización de los cuerpos de bomberos municipales, las cuatro grandes divisiones operativas, la termodinámica del flashover y backdraft, preparación de oposiciones públicas, formación en academias y jerarquía en 10 grados."
+title: "El servicio de bomberos en Japón: funciones, ciencia del fuego, selección y carrera"
+description: "Panorama del servicio de bomberos de Japón, sus funciones, el comportamiento del fuego, la selección, la formación y las trayectorias profesionales, con fuentes oficiales y notas sobre las diferencias locales."
 date: "2026-10-03T21:25:00+09:00"
 slug: "firefighter-profession-career-civil-service-exam-rescue-tactics"
 categories:
@@ -17,610 +17,217 @@ image: "eyecatch.jpg"
 ---
 
 
-## 1. Introducción: Orgullosos guardianes en primera línea ante el fuego y las catástrofes
+## 1. El trabajo de los servicios de bomberos y el alcance de este artículo
 
-Allí donde el instinto humano primario impulsa a huir de la furia de las llamas devoradoras y la asfixia del humo negro impenetrable, existen profesionales que dan un paso al frente por propia voluntad y firme convicción: los bomberos profesionales.
+Los servicios de bomberos realizan más tareas que la extinción de incendios. Su labor puede incluir rescate, atención de emergencias médicas, prevención y preparación ante desastres. Las funciones y competencias concretas dependen de la legislación aplicable y de la organización de cada municipio y servicio. Las intervenciones corresponden a personal formado y se realizan conforme al mando y a los procedimientos de seguridad de cada organismo; este artículo es una introducción, no un manual operativo.
 
-Las responsabilidades de un cuerpo de bomberos moderno trascienden con creces la extinción de incendios estructurales. Desde la excarcelación técnica de personas atrapadas en amasijos de hierro en graves accidentes de tráfico hasta complejas operaciones de rescate en terremotos, colapsos de edificios y corrimientos de tierra; desde la atención sanitaria prehospitalaria crítica y la reanimación cardiopulmonar avanzada practicada por técnicos en emergencias médicas y paramédicos (ELST) hasta la fiscalización técnica de proyectos arquitectónicos, la inspección preventiva de sistemas contra incendios y la investigación científica pericial del origen y causa de los siniestros, los bomberos constituyen el núcleo operativo del sistema integral de protección civil y gestión de crisis de la sociedad contemporánea.
-
-```
-[Visión global del sistema integral de gestión de crisis y bomberos]
-
-1. Marco legislativo y gobernanza organizativa:
-   - Principio de autonomía municipal fundamentado en la Ley de Organización de Bomberos y la Ley de Servicios de Bomberos
-   - Más de 700 departamentos y jefaturas de bomberos municipales, liderados por el Departamento de Bomberos de Tokio (TFD)
-   - Estructura dual: Bomberos profesionales (aprox. 170.000 funcionarios) y Cuerpos de bomberos voluntarios (aprox. 700.000 efectivos especiales)
-   - Red de auxilio interestatal: Equipos de Respuesta a Emergencias de Incendios (EFRT) ante catástrofes a gran escala
-
-2. Las cuatro grandes áreas operativas sobre el terreno:
-   - [Dotaciones de extinción / Autobombas]: Abastecimiento hídrico, tendido de mangueras, ataque interior coordinado, protección de propagaciones
-   - [Dotaciones de rescate técnico / Escuadras "Naranjas"]: Salvamento de vidas, rescate urbano pesado, fuerzas de élite (Hyper Rescue)
-   - [Servicio de emergencias médicas / Paramédicos ELST]: Procedimientos médicos invasivos autorizados (vía aérea, vía venosa, adrenalina), triaje
-   - [Prevención e investigación forense]: Aprobación de proyectos de edificación, auditorías de seguridad, investigación pericial de causas
-
-3. Táctica científica y fisicoquímica de la combustión:
-   - El tetraedro del fuego y la dinámica de incendios en compartimentos
-   - Mecanismos termodinámicos del flashover (combustión súbita generalizada) y del backdraft (explosión de humos)
-   - Tácticas modernas para incendios controlados por la ventilación y técnica de pulsos de agua 3D (enfriamiento de gases)
-
-4. Carrera profesional, procesos selectivos y formación:
-   - Oposiciones de acceso a la función pública (pruebas psicotécnicas, ensayo temático, pruebas físicas eliminatorias, entrevista personal)
-   - Formación básica selectiva en régimen de internado en la Escuela de Bomberos (disciplina, manejo de material, desarrollo psicofísico)
-   - Cursos de especialización, habilitación de maquinistas-conductores, buceadores, titulación de paramédico y ascenso en los 10 grados
-```
-
-La profesión de bombero exige muchísimo más que una fortaleza física sobrehumana y un temple imperturbable. Requiere a un profesional con perfil técnico-científico que integre conocimientos de mecánica de fluidos, termodinámica, resistencia estructural, farmacología de urgencias, derecho administrativo y psicología conductual para tomar decisiones tácticas capitales bajo condiciones de estrés extremo.
-
-Este tratado técnico ofrece un análisis exhaustivo y riguroso de la estructura institucional, las cuatro funciones operativas, las doctrinas de extinción basadas en la combustión aplicada, las estrategias para superar las competitivas oposiciones públicas y el itinerario formativo y jerárquico desde el ingreso en la academia hasta los puestos de alto mando.
+El artículo presenta los fundamentos del sistema japonés, las principales áreas de trabajo, conceptos generales de la ciencia del fuego y una visión de la selección, la formación y la carrera profesional. Para conocer requisitos vigentes, normas y decisiones operativas, consulte al servicio de bomberos o a la autoridad competente.
 
 ---
 
 ## 2. Estructura fundamental y bases jurídicas del servicio de bomberos
 
-### 2.1 La Ley de Servicios de Bomberos y el principio de descentralización municipal
+### 2.1 La Ley de Organización del Servicio de Bomberos y la responsabilidad municipal
 
-El marco actual del servicio de extinción de incendios y salvamento se estableció en 1948 mediante la **Ley de Organización de Bomberos** y la **Ley de Servicios de Bomberos**.
+El sistema japonés de bomberos se rige, entre otras normas, por la **Ley de Organización de los Servicios de Bomberos (1947)** y la **Ley de Servicios de Bomberos (1948)**. El artículo 6 de la primera atribuye a cada municipio la responsabilidad de prestar adecuadamente los servicios de bomberos en su territorio. La Agencia de Gestión de Incendios y Desastres (FDMA) es un organismo nacional que desarrolla sistemas y normas y coordina la ayuda supramunicipal; no dirige de forma ordinaria a los servicios municipales.
 
-Dichas leyes disolvieron el sistema centralizado de preguerra, en el cual las dotaciones de bomberos estaban adscritas al aparato policial del Estado, consolidando el **«Principio de Responsabilidad y Autonomía Municipal de Bomberos»**. El artículo 6 de la Ley de Organización de Bomberos estipula con claridad: «Los municipios tienen la responsabilidad ineludible de atender y ejecutar de forma suficiente las funciones de prevención y extinción de incendios dentro de su término territorial.»
+Cada municipio establece todas o algunas de las instituciones necesarias: una jefatura de bomberos, estaciones y un cuerpo de bomberos voluntarios. Los nombres, departamentos, instalaciones y relaciones organizativas varían según el lugar; no existe un único organigrama válido para todo el país. Consulte la [Ley de Organización (en japonés)](https://laws.e-gov.go.jp/law/322AC0000000226) y la [descripción de la FDMA sobre la organización](https://www.fdma.go.jp/publication/hakusho/r6/chapter2/section1/67992.html). ([Japan Fire Service Act](https://laws.e-gov.go.jp/law/323AC1000000186))
 
-```
-[Estructura organizativa y niveles jurisdiccionales de la protección contra incendios]
+### 2.2 Coordinación entre los servicios profesionales y los cuerpos de bomberos a tiempo parcial
 
-           [Agencia de Gestión de Incendios y Desastres (FDMA) - Ministerio de Asuntos Internos]
-           (Organismo estatal: Reformas legales, fijación de normas técnicas, coordinación nacional de catástrofes.
-            Órgano técnico y asesor, sin mando operativo directo sobre los cuerpos de bomberos locales)
-                                │
-                                ▼
-           [Administraciones locales (Ciudades / Municipios / Mancomunidades comarcales)]
-                                │
-                                ▼
-           [Jefaturas de bomberos / Departamentos municipales (ej. Tokyo Fire Department)]
-                                ├─ Cuartel general (Administración, Operaciones, Emergencias médicas, Prevención, Central de alarmas)
-                                │
-                                ▼
-           [Parques de bomberos principales (Fire Stations)]
-                                ├─ Sección de operaciones, Sección sanitaria, Sección de prevención
-                                │
-                                ▼
-           [Subparques / Puestos de avanzada]
-           (Dotados de autobombas y ambulancias para una salida inmediata con tiempos de respuesta reducidos)
-```
+La protección contra incendios en Japón se apoya en la coordinación entre el personal profesional de los servicios de bomberos y los cuerpos voluntarios locales. El Libro Blanco de la FDMA de 2025 registra 169.730 empleados y 732.223 miembros voluntarios a 1 de abril de 2025. La dotación, los turnos, las tareas voluntarias, la compensación y las competencias dependen de los sistemas locales.
 
-- **La condición singular del Departamento de Bomberos de Tokio (Tokyo Fire Department - TFD)**:
-  El TFD es la mayor organización municipal de bomberos del mundo. Presta cobertura unificada a los 23 Distritos Especiales de Tokio y a casi la totalidad del área metropolitana occidental de Tama (mediante convenios de encomienda de gestión, excluyendo islas remotas y el municipio de Inagi). Aunque administrativamente depende del Gobierno Metropolitano de Tokio, conserva la denominación histórica de «Agencia» (Cho) y está bajo el mando del Superintendente General de Bomberos, coordinando a unos 18.000 funcionarios uniformados.
-- **Mancomunidades y concentración de recursos**:
-  Dado que los municipios pequeños carecen de presupuesto para adquirir furgones de rescate pesado, autoescalas de gran altura o mantener centrales de control 24/7, los ayuntamientos de todo el país se asocian habitualmente en mancomunidades de servicios para crear jefaturas comarcales conjuntas.
+Los servicios profesionales son gestionados por municipios o asociaciones intermunicipales. Los cuerpos de bomberos son organizaciones municipales voluntarias en las que participa la población local. Ambos colaboran en la respuesta local, pero su condición jurídica, funciones y competencias no son idénticas.
 
-### 2.2 Bomberos profesionales y bomberos voluntarios: El sistema de doble pilar
+Sus integrantes tienen la condición de empleados públicos locales en cargos especiales a tiempo parcial; muchos mantienen además otra ocupación principal. Su participación combina esa condición pública con un carácter voluntario.[Descripción de la condición y el papel de los cuerpos de bomberos (FDMA)](https://www.fdma.go.jp/relocation/syobodan/about/role/)
 
-La capacidad de intervención se articula a través de dos componentes inseparables: aproximadamente 170.000 **bomberos profesionales (funcionarios de carrera a tiempo completo)** que cubren guardias rotatorias continuadas de 24 horas, y unos 700.000 **bomberos voluntarios (personal laboral o autónomo con estatuto de funcionario especial a tiempo parcial)** que ejercen sus profesiones en el ámbito civil (comercio, agricultura, industria) y se movilizan de inmediato al activarse el sistema de alerta.
-
-```
-[Comparación: Bomberos profesionales vs. Bomberos voluntarios]
-
-+--------------------+------------------------------------+------------------------------------+
-| Parámetro          | Bomberos profesionales (Carrera)   | Bomberos voluntarios (Auxiliares)  |
-+--------------------+------------------------------------+------------------------------------+
-| Estatuto jurídico  | Funcionarios públicos locales fijos| Empleados públicos especiales a    |
-|                    | en régimen general                 | tiempo parcial                     |
-| Régimen de trabajo | Turnos de 24 horas continuadas     | Actividad profesional privada;     |
-|                    | (Guardia activa, retén, descanso)  | activación por localizador/alarma  |
-| Misión principal   | Ataque interior inmediato, rescate | Abastecimiento hídrico, remate de  |
-|                    | técnico pesado, soporte vital (ALS)| rescoldos, vigilancia, rastreo     |
-| Parque móvil       | Bombas pesadas urbanas, autoescalas| Vehículos ligeros todoterreno,     |
-|                    | automáticas, furgones de rescate   | motobombas portátiles, EPI básicos |
-| Atribuciones       | Establecimiento de perímetros,     | Cortes de tráfico, balizamiento,   |
-| legales            | entrada forzada, actas de clausura | apoyo a la evacuación vecinal      |
-+--------------------+------------------------------------+------------------------------------+
-```
-
-En grandes terremotos, tsunamis o graves inundaciones, las dotaciones profesionales se ven desbordadas físicamente ante la multitud de siniestros simultáneos. El conocimiento minucioso de la orografía, las vías de comunicación y los censos vecinales que poseen los bomberos voluntarios resulta un baluarte insustituible para la protección de la comunidad.
+[Estadísticas de la organización de bomberos de la FDMA](https://www.fdma.go.jp/publication/hakusho/r7/items/r7_kihonkoumoku.pdf#page=6)
 
 ### 2.3 Equipos de Respuesta a Emergencias de Incendios (EFRT)
 
-Concebidos tras la dolorosa experiencia del terremoto de Kobe de 1995, los **Emergency Fire Response Teams (EFRT)** configuran una red estatal de apoyo interjurisdiccional. Ante siniestros que desbordan las capacidades comarcales (como el Gran Terremoto del Este de Japón en 2011, los seísmos de Kumamoto o el de la península de Noto en 2024), el comisionado de la FDMA dicta la orden de activación, desplazando hacia la zona afectada miles de efectivos procedentes de parques de bomberos de las 47 prefecturas del país.
+Los equipos japoneses de respuesta nacional ante emergencias se crearon en 1995 a partir de las lecciones del gran terremoto de Hanshin-Awaji. Según el artículo 44 de la Ley de Organización del Servicio de Bomberos, pueden desplegarse a petición de la prefectura afectada o cuando el director general de la FDMA solicite u ordene el despliegue sin esperar dicha petición. La FDMA registraba 6.731 equipos a 1 de abril de 2025; el tipo y tamaño del despliegue dependen del desastre y del plan de respuesta.
 
-Esta fuerza combina batallones de extinción estructural, unidades de rescate técnico de choque, agrupaciones sanitarias medicalizadas, equipos de intervención en riesgos químicos y radiológicos (NRBQ/CBRNE), helicópteros de salvamento y columnas de aprovisionamiento logístico autosuficiente, capaces de operar durante semanas en aislamiento operativo.
+[Libro Blanco FDMA 2025: equipos de respuesta nacional](https://www.fdma.go.jp/publication/hakusho/r7/report3/69204.html)
 
----
+### 2.4 Centros de despacho y coordinación de la información
 
-## 2.4 Ingeniería de comunicaciones de emergencia y gestión de flotas AVM
+Los centros de coordinación reciben llamadas al 119, movilizan unidades y coordinan información mediante radio y otros sistemas. Las herramientas para localizar vehículos o a las personas que llaman, compartir vídeo y gestionar las operaciones varían según el municipio, el servicio y los equipos instalados. La selección automática de vehículos y la precisión de la ubicación no son funciones universales; cada servicio aplica sus sistemas y procedimientos.
 
-Detrás de cada intervención con salida en menos de sesenta segundos opera el **Centro de Coordinación Operativa e Información y Comunicaciones (Central de Alarmas 119)**.
+## 3. Funciones principales de los servicios de bomberos
 
-```
-[Tecnología digital de despacho en las centrales de bomberos]
+Entre las funciones habituales se encuentran la extinción, el rescate, la atención de emergencias médicas y la prevención o investigación. Los nombres de las unidades, la estructura y las competencias varían según el municipio y el servicio. La asignación del personal y la combinación de funciones tampoco son uniformes.
 
-1. Sistema de seguimiento y control de flotas AVM (Automatic Vehicle Monitoring):
-   - Cada vehículo de primera salida y ambulancia porta módulos telemáticos GPS/GNSS que reportan en tiempo real su posición y estado operativo (en parque, respondiendo, en el lugar del siniestro, regresando) en videowalls cartográficos interactivos.
-   - Al recibirse una llamada al 119, algoritmos de geolocalización procesan de inmediato el número telefónico fijo o las coordenadas del terminal móvil del alertante, asignando y despachando de forma automática a los vehículos más idóneos y cercanos a la escena.
+### 3.1 Funciones de los equipos de extinción
 
-2. Radiocomunicaciones digitales encriptadas y retransmisión de vídeo en directo:
-   - Canales digitales encriptados de alta seguridad impiden escuchas no autorizadas y garantizan una inteligibilidad acústica sobresaliente entre el estruendo de las bombas y ventiladores.
-   - Cámaras térmicas y ópticas de alta definición montadas en vehículos de mando, drones tácticos y cámaras de casco transmiten imágenes en tiempo real tanto a la central como a la jefatura de guardia, facilitando la toma de decisiones estratégicas.
-```
+Los equipos de extinción pueden encargarse de apagar incendios, evitar su propagación y apoyar las operaciones de rescate. El tamaño de la dotación, los vehículos, el agua disponible y el equipo varían según el servicio y el tipo de vehículo.
 
----
+La elección de la fuente de agua y las tácticas, incluida la entrada y el uso de mangueras, dependen de las condiciones, el mando del incidente, la formación y los procedimientos locales. Este artículo es una introducción general, no un manual operativo.
 
-## 3. Las cuatro grandes áreas de especialización operativa
+### 3.2 Equipos de rescate y formación
 
-Al incorporarse a los parques de bomberos tras superar la academia, los efectivos se especializan en cuatro áreas operativas: Extinción de Incendios, Rescate y Salvamento, Asistencia Sanitaria y Prevención/Investigación Pericial.
+Los equipos de rescate intervienen en accidentes de tráfico, derrumbes, emergencias acuáticas y otros incidentes. El equipo —como herramientas hidráulicas, cuerdas y dispositivos de búsqueda— depende de los recursos del servicio y de los riesgos previstos; no todas las unidades tienen el mismo material.
 
-```
-[Esquema de áreas operativas del servicio de bomberos]
+Los criterios de selección, la experiencia o acreditaciones previas y el contenido y duración de la formación varían según el servicio y la academia. No existe una prueba nacional única ni un periodo de formación fijo; consulte la información vigente del servicio correspondiente.
 
-                    [Llamada de emergencia 119 / Central de alarmas]
-                                         │
-          ┌──────────────────────────────┼──────────────────────────────┐
-          ▼                              ▼                              ▼
-    [Dotación de extinción]     [Dotación de rescate]         [Dotación sanitaria]
-    - Ataque a incendios        - Excarcelación pesada        - Soporte vital avanzado (SVA)
-    - Abastecimiento hídrico,   - Rescate vertical y en agua  - Fármacos de urgencia (PCR)
-      tendido de mangueras      - Búsqueda en colapsos        - Evacuación hospitalaria
-    - Búsqueda y ataque interior- Unidades Hyper Rescue       - Triaje de catástrofes (START)
-          │                              │                              │
-          └──────────────────────────────┼──────────────────────────────┘
-                                         ▼
-                     [Área de Prevención e Investigación de Incendios]
-                     - Determinación pericial del origen y causa
-                     - Inspecciones preventivas de edificios y locales
-```
+### 3.3 Servicios médicos de emergencia y técnicos de emergencias (ELST)
 
-### 3.1 Dotaciones de extinción (Autobombas): La vanguardia operativa
+En Japón, una ambulancia terrestre suele contar con al menos tres profesionales y al menos un técnico de emergencias con licencia; la organización puede variar según la región.
 
-La dotación de la autobomba urbana es la primera en intervenir ante cualquier incendio de edificación. Su tripulación estándar se compone de cuatro bomberos: un cabo o sargento al mando de la dotación, un bombero conductor-maquinista de bomba y dos bomberos en el binomio de ataque interior.
+Las actuaciones permitidas están definidas por ley y dependen de la licencia, acreditaciones, indicaciones médicas y coordinación sanitaria local. El ámbito puede cambiar; consulte la guía oficial vigente. El triaje y los traslados en incidentes con múltiples víctimas siguen el mando y los planes regionales.
 
-1. **Emplazamiento de la autobomba y abastecimiento hídrico**:
-   - Al llegar, el conductor estaciona la autobomba en una posición óptima cercana al siniestro, asegurando que los viales de acceso permanezcan despejados para el emplazamiento de las autoescalas.
-   - Se asegura un flujo continuo de agua conectando el mangote de aspiración a un hidrante subterráneo o depósito de agua contra incendios, o bien se inicia la primera descarga utilizando la cisterna interna del vehículo (de 1.500 a 2.000 litros).
 
-2. **Despliegue de mangueras y penetración ofensiva interior**:
-   - La dotación tiende líneas de alimentación de 65 mm y líneas de ataque interior de 50 mm o 45 mm dotadas de lanzas de caudal variable.
-   - En incendios de interior en estructuras cerradas, arrojar agua indiscriminadamente desde el exterior a través de ventanas o puertas rompe la estratificación térmica y empuja vapor y gases a más de 300 °C sobre las posibles víctimas. La doctrina impone el **ataque interior ofensivo coordinado bajo ERA**: los bomberos equipados con protección respiratoria acceden al inmueble, avanzan por debajo del plano neutro y proyectan el agua directamente en la base del fuego.
-
-### 3.2 Dotaciones de rescate técnico (Las escuadras "Naranjas"): Especialistas en el límite
-
-Identificados por sus buzos naranjas ignífugos de alta resistencia mecánica, los **bomberos de rescate (Special Rescue Teams)** actúan en situaciones de extremo peligro. Por encima de ellos se sitúan las unidades tácticas de élite, como las **Hyper Rescue** de Tokio y los Grupos de Rescate Especial de las grandes capitales.
-
-```
-[Herramientas especializadas y cometidos del rescate técnico]
-
-1. Equipos hidráulicos pesados de corte y separación:
-   - Cizallas y separadores hidráulicos con presiones de trabajo superiores a 700 bar y fuerzas de decenas de toneladas para cortar pilares de acero al boro en vehículos modernos.
-   - Cojines de elevación neumáticos de alta presión (aramida vulcanizada): con un espesor de pocos milímetros, elevan masas de hormigón de hasta 70 toneladas mediante aire comprimido a 8-10 bar.
-
-2. Rescate vertical, en altura y espacios confinados:
-   - Escaleras correderas extensibles, tirolinas de salvamento horizontales, camillas nido y perchas de izado.
-   - Polipastos desmultiplicadores de esfuerzo (sistemas 3:1, 5:1, 9:1), cabrestantes mecánicos pesados y dispositivos anticaídas y descendedores automáticos.
-
-3. Sensores y equipos de localización técnica:
-   - Cámaras telescópicas de exploración (Searchcam) con cabezal articulado 360° para inspeccionar oquedades en derrumbes.
-   - Geófonos sísmicos y acústicos de alta precisión: captadores ultrasensibles que filtran el ruido ambiental para detectar golpes y latidos cardíacos bajo los escombros.
-   - Cámaras térmicas infrarrojas (TIC): indispensables para localizar víctimas en humo denso y seguir la propagación invisible del calor.
-
-4. Intervención en riesgos tecnológicos y materiales peligrosos (NRBQ / CBRNE):
-   - Trajes de protección química herméticos a gases (Nivel A / Tipo 1a) con el ERA integrado en el interior.
-   - Detectores multigas y de fotoionización (PID), radiómetros digitales, tiendas y duchas modulares de descontaminación rápida.
-```
-
-Para ingresar en estas escuadras de rescate se requiere haber acumulado años de servicio activo en dotaciones de extinción, superar rigurosas pruebas de selección psicofísica (dominadas, trepa de cuerda lisa, resistencia en laberintos confinados sin visibilidad) y superar con éxito el exigente **Curso de Especialización en Rescate** de la Escuela de Bomberos.
-
-### 3.3 Asistencia sanitaria prehospitalaria y paramédicos (ELST): UCI sobre ruedas
-
-Las ambulancias de soporte vital avanzado están cubiertas por una dotación de tres efectivos: jefe de dotación sanitaria, bombero conductor y bombero sanitario. La ley exige que al menos uno de ellos cuente con el título oficial de **Técnico en Salvamento Médico de Emergencia (Paramédico ELST)**. Lejos de ser un transporte de enfermos, la ambulancia constituye una unidad de cuidados intensivos móvil dotada de monitor-desfibrilador multiparamétrico, respirador volumétrico y medicación crítica.
-
-Bajo protocolos clínicos delegados y control médico directo (Medical Control), los paramédicos ELST están autorizados legalmente para ejecutar procedimientos invasivos de soporte vital avanzado:
-
-```
-[Actuaciones médicas invasivas autorizadas a los paramédicos ELST]
-
-1. Desfibrilación eléctrica semiautomática inmediata en ritmos desfibrilables (Fibrilación ventricular FV y taquicardia ventricular sin pulso TVSP)
-2. Aislamiento de vía aérea mediante dispositivos supraglóticos (Mascarilla laríngea, tubo laríngeo, i-gel)
-3. [Procedimiento médico avanzado acreditado]: Intubación orotraqueal directa mediante videolaringoscopio en parada cardiorrespiratoria (PCR)
-4. [Procedimiento médico avanzado acreditado]: Canalización de vía venosa periférica y reposición volumétrica de fluidos con solución de Ringer lactato
-5. [Procedimiento médico avanzado acreditado]: Administración intravenosa de fármacos de reanimación (Adrenalina / Epinefrina en PCR)
-6. Glucemia capilar mediante tiras reactivas e infusión intravenosa de suero glucosado concentrado ante cuadros de coma hipoglucémico profundo
-7. Terapia inhalatoria asistida en crisis asmáticas agudas graves y administración asistida de autoinyectores de adrenalina (EpiPen) en choque anafiláctico previo a la parada
-```
-
-En accidentes de múltiples víctimas o grandes catástrofes, los equipos sanitarios aplican el método de triaje **START (Simple Triage and Rapid Treatment)**, evaluando la marcha, respiración, pulso y estado mental en menos de 30 segundos para asignar a los afectados cuatro códigos de gravedad: Rojo (Prioridad absoluta), Amarillo (Tratamiento demorable), Verde (Leves) y Negro (Fallecidos o irrecuperables).
-
-### 3.4 Prevención e investigación forense de incendios
-
-La mayor victoria contra el fuego es evitar que se produzca. La sección de prevención e investigación ejerce potestades administrativas de gran calado:
-
-1. **Revisión de proyectos arquitectónicos y visado de seguridad**:
-   Por mandato normativo que enlaza el Código Técnico de la Edificación y la Ley de Servicios de Bomberos, ningún ayuntamiento puede conceder licencia de obras a un edificio de uso público o industrial sin el informe favorable vinculante del cuerpo de bomberos. Se auditan sectores de incendio, escaleras protegidas, rociadores automáticos, redes de bocas de incendio equipadas (BIE) y control de humos.
-2. **Inspecciones técnicas de seguridad (Auditorías preventivas)**:
-   Los inspectores realizan inspecciones no programadas en hoteles, residencias, locales de ocio nocturno y hospitales. Si comprueban anomalías graves (salidas de emergencia bloqueadas, puertas cortafuegos inutilizadas), imponen actas sancionadoras o ejecutan la **orden de precinto y clausura inmediata de la actividad**.
-3. **Investigación pericial de causas de incendios**:
-   Tras la extinción, los peritos forenses analizan las evidencias físicas. Mediante el estudio de las marcas de carbonización, el análisis microscópico de perlas de cobre en circuitos eléctricos (distinguiendo perlas de arco primario que causaron el fuego de las secundarias generadas por el calor ambiental) y el análisis de acelerantes mediante cromatografía de gases acoplada a espectrometría de masas (GC-MS), se esclarece con rigor judicial la causa del siniestro.
+Fuentes: [Directriz de la FDMA sobre capacidad de los servicios de bomberos (en japonés)](https://www.fdma.go.jp/laws/kokuji/post4/) · [Comité del Ministerio de Salud sobre procedimientos de emergencia](https://www.mhlw.go.jp/stf/newpage_71011.html) ([FDMA EMS White Paper](https://www.fdma.go.jp/publication/hakusho/r6/chapter2/section5/68134.html)) ([MHLW emergency-care scope](https://www.mhlw.go.jp/content/10802000/001138505.pdf))
 
 ---
 
-## 4. Táctica de extinción y ciencias de la combustión
+### 3.4 Prevención e investigación de incendios
 
-Combatir un incendio confinado con garantías de seguridad exige el dominio riguroso de la termodinámica y las leyes fisicoquímicas que rigen la propagación del fuego.
+Los servicios de bomberos realizan tareas de prevención, participan en revisiones relacionadas con edificios, inspeccionan instalaciones e investigan incendios conforme a la Ley de Servicios de Bomberos de Japón y otras normas. Las competencias, los procedimientos y las posibles medidas correctivas o de restricción de uso se rigen por la ley y los sistemas locales; una infracción no implica automáticamente una orden idéntica en todos los casos. ([Japan Fire Service Act](https://laws.e-gov.go.jp/law/323AC1000000186))
+
+La investigación de incendios analiza indicios del lugar y documentos relacionados con métodos adecuados al caso. Ninguna técnica forense determina por sí sola la causa en todos los incidentes; deben documentarse las conclusiones y sus límites.
+
+## 4. Comportamiento del fuego y ciencia de la combustión
+
+Este apartado presenta conceptos básicos de combustión y evolución del fuego, así como factores generales que influyen en la extinción. Las tácticas y actuaciones concretas deben seguir la evaluación, el mando y los procedimientos del servicio.
 
 ### 4.1 Dinámica de la combustión: Del triángulo al tetraedro del fuego
 
-La combustión se define como una reacción química de oxidación rápida y fuertemente exotérmica entre una sustancia combustible y un comburente, acompañada por la emisión de energía térmica y radiación lumínica visible.
+La combustión puede describirse como una reacción de oxidación entre un combustible y un agente oxidante que libera calor. En los incendios habituales, el oxígeno del aire es el oxidante; según las condiciones, también puede producirse luz.
 
 ```
 [El Tetraedro del Fuego]
 
                      [Combustible]
                            │
-                           ├───────── [Comburente (Oxígeno O2 ~21 %)]
+                           ├───────── [Comburente (en incendios comunes, oxígeno)]
                            │
                            ├───────── [Energía de activación / Calor]
                            │
                            └───────── [Reacción en cadena ininterrumpida]
 ```
 
-La extinción se logra al interrumpir al menos uno de estos cuatro factores indispensables:
-- **Enfriamiento**: Aplicación de agua sobre las superficies incandescentes. El agua absorbe enormes cantidades de calor gracias a su altísimo calor latente de vaporización (aprox. 2.257 kJ/kg a 100 °C), rebajando la temperatura del combustible por debajo de su punto de ignición.
-- **Sofocación**: Reducción de la concentración de oxígeno atmosférico por debajo del 15 % mediante CO2, mantos de espuma o la violenta expansión volumétrica del vapor de agua (un litro de agua líquida genera unos 1.700 litros de vapor al evaporarse a 100 °C).
-- **Desalimentación (Eliminación del combustible)**: Corte de válvulas de suministro de gas o retirada física de cargas de fuego próximas a las llamas.
-- **Inhibición química (Catálisis negativa)**: Proyección de polvo químico seco (bicarbonato sódico) que secuestra los radicales libres hidroxilo (OH·) e hidrógeno (H·), haciendo colapsar la reacción en cadena.
+La extinción interrumpe una o varias condiciones que mantienen la combustión mediante métodos adecuados al incendio.
+- **Enfriamiento:** El agua absorbe calor al calentarse y evaporarse. Como referencia, el calor latente de vaporización del agua es de unos 2.257 kJ/kg a 100 °C y presión atmosférica estándar. La absorción real depende de la temperatura del agua, la presión, la cantidad evaporada y el contacto. ([water-property reference](https://chem.libretexts.org/Ancillary_Materials/Reference/Reference_Tables/Solvents/S2%3A_Properties_of_Water))
+- **Sofocación:** Cuando proceda, se reduce el aporte de oxígeno u otro oxidante. El método depende del combustible, el espacio y las instalaciones.
+- **Retirada o corte del combustible:** Solo cuando sea seguro y apropiado.
+- **Inhibición química:** Algunos agentes inhiben las reacciones de la llama. La elección depende del incendio y del entorno.
 
 ### 4.2 Fases del incendio en interiores y fenómenos térmicos extremos
 
-El comportamiento de las llamas en recintos modernos con alto aislamiento térmico y cerramientos estancos difiere radicalmente de un fuego al aire libre.
+Los incendios en recintos suelen describirse en fases de crecimiento, desarrollo completo y decaimiento. Su evolución real depende del combustible, las aberturas, la geometría, el viento y la extinción; no sigue un calendario ni una temperatura fijos.
 
-```
-[Evolución temporal de un incendio en compartimento: Tasa de liberación de calor (HRR)]
+El flashover es una transición peligrosa en la que las condiciones térmicas cambian rápidamente y las superficies combustibles expuestas se encienden casi al mismo tiempo. El backdraft es una combustión rápida cuando entra aire en un recinto caliente y pobre en oxígeno que contiene gases sin quemar. Las condiciones y señales varían; el aspecto del humo o de las ventanas no basta para determinar que el lugar sea seguro.
 
- Tasa de liberación de calor (kW)
-  10.000 +                                    [Totalmente desarrollado / Subventilado]
-         |                                           /─────────────────\
-         |                                          /                   \
-   5.000 |                       [Flashover]       /                     \
-         |                           /|           /                       \
-         |                          / |          /                         \
-   1.000 |       [Crecimiento]     /  |         /                           \ [Fase de decaimiento]
-         |             /──────────/   |        /                             \
-     100 |   .__.─────/               |       /                               \________
-         +───┴────────────────────────┴───────┴─────────────────────────────────────────> Tiempo
-          Ignición             Aporte de ventilación / Rotura
-```
-
-1. **Fase inicial o conato (Incipient Stage)**: Foco de fuego inicial con suficiente oxígeno libre.
-2. **Fase de crecimiento (Growth Stage)**: Se genera un penacho térmico convectivo que asciende hasta el techo y se despliega horizontalmente (Ceiling Jet). Los gases calientes de pirólisis se acumulan en la parte superior, creándose dos zonas separadas por una frontera térmica: el **Plano Neutro**.
-3. **El fenómeno de Flashover (Combustión súbita generalizada)**:
-   - Cuando la radiación térmica emitida por la capa de humo supera los 20 kW/m², todos los elementos combustibles del suelo alcanzan de golpe su temperatura de pirólisis (500 a 600 °C).
-   - **En cuestión de un segundo, la totalidad del contenido del recinto se incendia al unísono**. El incendio pasa a estar totalmente desarrollado, con temperaturas que superan instantáneamente los 1.000 °C. La probabilidad de supervivencia de cualquier atrapado se reduce a cero, y los bomberos presentes en el interior deben retirarse de inmediato para no perecer.
-4. **La amenaza del Backdraft (Explosión de gases de incendio)**:
-   - Al agotarse el oxígeno en una habitación sellada, las llamas abiertas se extinguen, pero la descomposición pirolítica continúa latente por el calor acumulado, saturando el ambiente de monóxido de carbono e hidrocarburos gaseosos.
-   - Si los bomberos abren una puerta sin control o revienta una ventana por tensión térmica, el aire fresco cargado de oxígeno penetra velozmente hacia la zona de bajas presiones.
-   - **Tras una leve aspiración sonora («respiración» del recinto), el comburente se mezcla con los gases inflamables, desencadenando una deflagración explosiva que lanza una destructiva bola de fuego a través de la abertura.**
-   - **Indicios precursores de un backdraft**: Cristales ennegrecidos y embadurnados de hollín aceitoso; humo amarillento que entra y sale a impulsos rítmicos por las rendijas; silbidos provocados por la aspiración de aire; picaportes extremadamente calientes.
-
-### 4.3 Doctrinas modernas: Incendios subventilados y enfriamiento tridimensional de gases
-
-En las edificaciones contemporáneas, los incendios pasan rápidamente a estar **controlados por la ventilación (Ventilation-Controlled Fire)**. Provocar una ventilación precipitada equivale a inducir un flashover o una explosión de humo catastrófica.
-
-La doctrina táctica moderna se basa en el **control de las vías de flujo (Antiventilación)** y la técnica del **enfriamiento tridimensional de gases (3D Water Fog)**.
-
-```
-[Mecanismo del enfriamiento tridimensional de gases con lanza de caudal variable]
-
-1. Configuración de la lanza de incendios:
-   - Se ajusta la boquilla a un cono de niebla medio (45 a 60 grados), fragmentando el agua en microgotas de aproximadamente 0,3 mm.
-
-2. Pulsos cortos dirigidos al colchón de gases calientes:
-   - El bombero lanza descargas breves y secas de 1 a 2 segundos («chis-chis») hacia la capa superior de humos calientes, evitando impactar en techo o paredes.
-
-3. Respuesta física conseguida:
-   - Las microgotas se evaporan en suspensión, absorbiendo energía térmica masiva y desplomando la temperatura de los humos cientos de grados.
-   - El vapor resultante diluye e inertiza los gases inflamables, neutralizando la posibilidad de flashover.
-   - Apenas precipita agua al suelo, evitando daños colaterales por inundación en el mobiliario.
-```
+Ambos fenómenos ponen vidas en peligro. Esta explicación no permite predecirlos. Las actuaciones deben seguir la formación, la evaluación del incidente, el mando y los procedimientos de seguridad del servicio.
 
 ---
 
-## 4.5 Mecatrónica aplicada a vehículos de bomberos y equipos de salvamento
+### 4.3 Ciencia del fuego en recintos y coordinación de tácticas
 
-La capacidad operativa de un cuerpo de bomberos descansa sobre ingeniería automotriz de gran tonelaje, sistemas hidráulicos avanzados y electrónica de control automatizado.
+La evolución del incendio y del humo depende del combustible, la geometría del recinto, las aberturas, el viento, la construcción y la extinción. Abrir puertas o ventanas cambia el flujo de aire; no existe una regla universal simple a favor o en contra de la ventilación.
 
-```
-[Sistemas mecatrónicos de los principales vehículos de bomberos]
-
-1. Autoescalas automáticas pivotantes (30 a 50 metros articuladas):
-   - Estructura: Celosía de acero de alta resistencia o perfiles tubulares soldados.
-   - Tramo superior articulado: Permite salvar obstáculos como aleros de tejados, barandillas y tendidos eléctricos para aproximar la cesta a las ventanas.
-   - Estabilización y amortiguación electrónica: Sensores de presión en los gatos y giróscopos evalúan en tiempo real la velocidad del viento y las cargas en la cesta, compensando automáticamente las oscilaciones.
-   - Ascensor de salvamento: Cabina guiada sobre rieles acoplada al tramo de la escala que permite evacuar a varias personas en viajes sucesivos continuos.
-
-2. Vehículos nodriza pesados y bombas químicas industriales:
-   - Escenario: Incendios de líquidos inflamables (Clase B) en polígonos petroquímicos y accidentes aéreos.
-   - Proporcionadores automáticos de espumógeno: Dosificación exacta de agentes filmógenos (AFFF) con porcentajes controlados del 3 % al 6 %.
-   - Sistemas de espuma de aire comprimido (CAFS): Inyectan aire comprimido de alta presión a la mezcla de agua y espumógeno, formando una espuma de textura muy compacta similar a la espuma de afeitar. Este sistema reduce el consumo de agua entre un 60 % y un 80 %, sella la balsa de combustible y se pega a fachadas verticales cortando la radiación térmica.
-
-3. Vehículos de rescate pesado de dotaciones especiales (Hyper Rescue):
-   - Sistema de corte por chorro de agua abrasivo hiperbárico: Bomba que proyecta agua a 400 bar cargada de microdiamante abrasivo capaz de cortar hormigón armado y blindajes de acero sin generar chispas en atmósferas con peligro de explosión.
-   - Vehículo ventilador de gran caudal: Enormes turbinas que impulsan cientos de miles de m³/h de aire fresco para desalojar humos en túneles de metro y centros comerciales subterráneos, integrando boquillas de agua nebulizada para abatir gases letales.
-```
+La ventilación, la extinción, la búsqueda y el rescate deben coordinarse. La táctica depende de la evaluación del incidente, el mando y los procedimientos locales. La niebla de agua o el enfriamiento de gases no tienen un ajuste de boquilla o duración de pulso válido para todos los casos. Este apartado es una introducción general, no formación ni instrucciones operativas. ([NIST fire-dynamics research](https://www.nist.gov/publications/fire-dynamics-science-fire-fighting))
 
 ---
 
-## 4.6 Sistema de Gestión de Emergencias (ICS) y apoyo psicológico ante incidentes críticos
+### 4.4 Ropa de protección y protección respiratoria
 
-Para dirigir con éxito siniestros de gran envergadura en los que intervienen decenas de unidades, la herramienta rectora de mando es el **Sistema de Gestión de Incidentes (Incident Command System - ICS)**.
+El equipo de protección de los bomberos se elige según la evaluación de riesgos como el calor, las llamas, el humo y la contaminación. La ropa de intervención no elimina los peligros; su protección depende de la norma, el diseño, el estado, el ajuste y la exposición. Aún puede haber estrés térmico y contaminación, por lo que son importantes la colocación correcta, las comprobaciones entre compañeros, la gestión de la exposición y la descontaminación. ([CDC/NIOSH PPE guidance](https://www.cdc.gov/niosh/ppe/protective-clothing/)) ([contaminated-gear guidance](https://www.cdc.gov/niosh/bulletin/2026/contaminated-ff-gear.html))
 
-```
-[Organigrama del Puesto de Mando Avanzado (PMA / Incident Command Post)]
+#### Equipo de respiración autónoma (ERA/SCBA)
 
-                        [Mando Principal de la Intervención]
-                        (Responsabilidad operativa máxima, estrategia general,
-                         orden exclusiva de repliegue táctico)
-                                     │
-          ┌──────────────────────────┼──────────────────────────┐
-          ▼                          ▼                          ▼
-   [Sección Operativa y Táctica]  [Oficial de Seguridad]   [Gabinete de Enlace y Prensa]
-   - Previsiones de propagación  - Riesgo de colapsos      - Coordinación con policía,
-   - Control de equipos en ERA   - Detección de backdraft    sanidad, ejército y autoridades
-   - Gestión de abastecimientos  - Capacidad exclusiva:
-                                   ORDEN INMEDIATA DE RETIRADA
-```
+El SCBA suministra aire respirable en humo u otras atmósferas peligrosas. El tiempo de uso varía según la intensidad del trabajo, la persona, la capacidad de la botella y el diseño del equipo. Deben seguirse los procedimientos y la formación del servicio, incluidas las alertas de aire bajo y la planificación de la salida, junto con las instrucciones del fabricante.
 
-El **Oficial de Seguridad (Safety Officer)** posee una atribución decisiva: ante cualquier riesgo inminente de derrumbe estructural o síntomas de explosión de humo, tiene la autoridad directa de ordenar por radio la **interrupción inmediata de la intervención y la evacuación de todos los equipos del interior**, sin requerir autorización previa de los mandos superiores.
+### 4.5 Vehículos de bomberos y equipos de rescate
 
-### Salud mental en los servicios de bomberos: El estrés por incidentes críticos (CIS)
+Los vehículos y equipos se eligen según el tamaño del servicio, los riesgos locales, las condiciones de calles y edificios y los acuerdos de ayuda mutua. Entre los ejemplos están autobombas, vehículos de escala, unidades de rescate, equipos para materiales peligrosos y vehículos de mando y comunicaciones. Sus funciones varían por modelo y entidad.
 
-Los bomberos se enfrentan con asiduidad a escenas traumáticas extremas: accidentes de tráfico con múltiples fallecidos, rescate de cadáveres calcinados, muertes infantiles o compañeros gravemente heridos. El riesgo de sufrir trastorno de estrés postraumático (TEPT) o depresión clínica es elevado.
-
-Los departamentos de bomberos modernos disponen de protocolos de apoyo estructurados:
-1. **«Defusing» (Desactivación emocional inmediata)**: Sesión grupal que se celebra al regresar a parque tras una intervención traumática, donde los intervinientes desahogan sus emociones en un ambiente seguro y distendido mientras toman una bebida caliente.
-2. **CISD (Critical Incident Stress Debriefing)**: Debriefing psicológico en siete fases realizado entre 24 y 72 horas posteriores al suceso, moderado por psicólogos especialistas en trauma y bomberos de la propia plantilla acreditados en apoyo entre iguales.
-3. **Erradicación de estigmas**: Desterrar viejos conceptos de falsa dureza emocional y promover una cultura donde solicitar ayuda psicológica sea reconocido como una muestra de madurez profesional y responsabilidad operativa.
+La espuma, la espuma con aire comprimido, los cortadores por chorro de agua y los grandes ventiladores también tienen límites que dependen del equipo, el agente, el incidente, la formación y los procedimientos locales. No generalice porcentajes fijos de ahorro de agua, protección térmica completa, ausencia de chispas ni prestaciones universales; siga las indicaciones del fabricante y del mando.
 
 ---
 
-## 4.7 Intervenciones complejas en la urbe moderna: Rascacielos, túneles y baterías de litio
+### 4.6 Mando de incidentes y seguridad
 
-La concentración urbana y las nuevas tecnologías plantean escenarios tácticos inéditos.
+Los sistemas de mando proporcionan un marco para coordinar objetivos, personal y recursos, intercambio de información y seguridad. Los cargos, la dotación, las responsabilidades y la autoridad o los procedimientos para detener operaciones varían según el servicio y el incidente. En Japón se siguen las normas de rescate de la FDMA y la cadena de mando local. ([FDMA rescue activity standards](https://www.fdma.go.jp/laws/kokuji/post77/))
 
-```
-[Tres retos tácticos del entorno urbano moderno]
+#### Salud mental de los bomberos
 
-1. Incendios en edificios de gran altura (Rascacielos) y columnas secas:
-   - Problema: Las autoescalas solo alcanzan hasta una altura de 30 a 40 metros (pisos 10 a 12).
-   - Táctica: Utilización de las columnas secas y húmedas del propio edificio. En la base, las autobombas se conectan en serie elevando la presión de descarga a 20-30 bar. Se calculan las pérdidas de carga hidrodinámicas y el desnivel geométrico para abastecer las mangueras que los bomberos conectan a las tomas de los pisos superiores.
+Los bomberos pueden enfrentarse a situaciones de gran impacto psicológico, como accidentes graves, desastres y lesiones o muertes de compañeros. Las reacciones y las necesidades de apoyo varían según la persona y la situación.
 
-2. Incendios en túneles e infraestructuras subterráneas:
-   - Problema: Los humos ascienden a velocidades de 3 a 5 m/s por los tiros de escalera por efecto chimenea, atrapando a los usuarios en su huida.
-   - Táctica: Ventilación táctica por presión positiva (PPV). Se canalizan caudales ingentes de aire fresco hacia los accesos para mantener las escaleras libres de humo, permitiendo la evacuación de personas y el descenso seguro de las dotaciones de ataque.
-
-3. Fuego en baterías de iones de litio en vehículos eléctricos (VE):
-   - Problema: Un daño mecánico o defecto interno desencadena el «Embalamiento Térmico» (Thermal Runaway). La reacción exotérmica genera su propio oxígeno, calor descontrolado y gases venenosos inflamables (ácido fluorhídrico, monóxido de carbono). La extinción superficial no detiene el proceso y las reigniciones pueden sucederse durante días.
-   - Estrategias de vanguardia:
-     - Enfriamiento continuado con caudales masivos de 10.000 a 30.000 litros de agua.
-     - Empleo de lanzas perforantes especiales que atraviesan la coraza de la batería para inyectar agua directamente en las celdas afectadas.
-     - Contención bajo mantas de extinción para vehículos a alta temperatura o inmersión completa del automóvil en contenedores estancos de inundación transportados por camión grúa.
-```
+Los programas de apoyo varían según la organización. Entre las respuestas útiles pueden estar el descanso, la ayuda práctica y el acceso a apoyo confidencial elegido por la propia persona. No se debe presionar a nadie para que relate lo ocurrido ni presentar una sesión grupal de debriefing psicológico de duración limitada como forma de prevenir el TEPT u otros síntomas. La OMS desaconseja utilizar el debriefing psicológico con ese fin preventivo después de un trauma reciente. Las organizaciones deben ofrecer vías de acceso a salud laboral y a atención clínica cualificada cuando los síntomas persistan, interfieran con la vida diaria o la persona solicite ayuda. ([WHO debriefing recommendation](https://www.who.int/teams/mental-health-and-substance-use/treatment-care/mental-health-gap-action-programme/evidence-centre/other-significant-emotional-and-medical-unexplained-somatic-complaints/psychological-debriefing-in-people-exposed-to-a-recent-traumatic-event)) ([WHO Psychological First Aid guide](https://www.who.int/publications-detail-redirect/9789241548205))
 
 ---
 
-## 5. El proceso selectivo de acceso a los cuerpos de bomberos
+### 4.7 Incendios en edificios altos, espacios subterráneos y vehículos eléctricos
 
-Las pruebas de selección para acceder a los cuerpos de bomberos son de las más reñidas del empleo público, situándose las ratios de competencia habitualmente entre **10 y 20 aspirantes por cada plaza convocada**.
+1. Incendios en edificios altos: La actuación depende de los sistemas del edificio, el suministro de agua, los vehículos y el personal disponibles y las condiciones del incidente. La presión y el bombeo necesarios varían según el edificio y los procedimientos locales.
 
-```
-[Fases de la oposición para el ingreso en el cuerpo de bomberos]
+2. Incendios en espacios subterráneos y túneles: El movimiento del humo depende del fuego, la geometría, las aberturas, el viento y las instalaciones. La ventilación debe coordinarse con la extinción, la evacuación y la búsqueda bajo el mando del incidente.
 
-[Fase 1: Pruebas de selección inicial]
-  ├─ 1. Examen psicotécnico y de conocimientos teóricos (Test de 40 a 50 preguntas / 2h a 2h30)
-  ├─ 2. Examen técnico específico (según categoría de titulación)
-  └─ 3. Ejercicio de redacción / ensayo monográfico (Tema práctico / 1h a 1h30, 800 a 1.200 palabras)
-        │
-        ▼ (Aspirantes aprobados)
-[Fase 2: Pruebas de aptitud personal]
-  ├─ 4. Pruebas de aptitud física eliminatorias (Flexiones, salto, abdominales, carrera, Course-Navette)
-  ├─ 5. Reconocimiento médico exhaustivo (Agudeza visual, audiometría, analítica, prueba de esfuerzo)
-  ├─ 6. Batería de test de personalidad y aptitud laboral
-  └─ 7. Entrevista personal estructurada ante el tribunal calificador - ¡Máximo peso evaluador!
-        │
-        ▼ (Publicación de aprobados definitivos -> Nombramiento como funcionarios en prácticas)
-[Ingreso en la Escuela de Bomberos (Promociones de abril u octubre)]
-```
+3. Incendios de baterías de vehículos eléctricos: Una batería dañada puede sufrir fuga térmica o volver a encenderse; también deben considerarse la alta tensión y los gases peligrosos. La FDMA señala precauciones eléctricas y que puede necesitarse mucha agua para enfriar la batería y reducir el riesgo de reignición. La aplicación, cantidad, aislamiento y vigilancia dependen del vehículo, el incidente y los procedimientos locales. Siga la información específica del vehículo, los procedimientos del servicio y el mando del incidente. ([FDMA vehicle-fire guidance](https://www.fdma.go.jp/publication/hakusho/r6/report8/68736.html))
 
-### 5.1 Categorías de acceso y preparación del temario teórico
+## 5. Selección y preparación
 
-Las convocatorias se estructuran según titulación académica: Grupo A (Grados universitarios e ingenierías para mandos superiores), Grupo B (Técnicos superiores) y Grupo C (Bachillerato o titulación de formación profesional de grado medio para plazas operativas de bombero).
+La selección de personal de bomberos la realiza el gobierno local o el servicio de bomberos correspondiente. Los requisitos, las pruebas, los métodos de evaluación, los criterios físicos, las plazas y la competencia varían según la entidad, el puesto y el año. Consulte la convocatoria oficial más reciente del organismo al que desea presentarse.
 
-El examen teórico evalúa dos grandes bloques de aptitudes:
-1. **Aptitud analítica y psicotécnica (50 % al 60 % de la puntuación)**:
-   - **Razonamiento lógico y espacial**: Series numéricas, desarrollo de cuerpos geométricos tridimensionales, lógica deductiva y cálculo matemático aplicado.
-   - **Comprensión lectora y capacidad de síntesis**.
-2. **Conocimientos generales y normativa aplicable (40 % al 50 % de la puntuación)**:
-   - Derecho constitucional, régimen local, legislación contra incendios y nociones de física, química elemental, hidráulica básica y primeros auxilios.
+Las pruebas, su orden y los criterios de evaluación varían según el organismo convocante y el año. Consulte la convocatoria vigente.
 
-### 5.2 El ejercicio de redacción: Criterios de corrección y temáticas comunes
+### 5.1 Categorías de acceso y pruebas escritas
 
-Este ejercicio valora la madurez de criterio, el equilibrio ético, el conocimiento de los protocolos de protección civil y la capacidad para diseñar propuestas de actuación viables.
+Las categorías de acceso, los requisitos, las materias y la ponderación varían según la entidad y el año. El proceso puede combinar aptitudes generales o básicas, conocimientos técnicos, redacción, entrevista, pruebas físicas o médicas y pruebas de aptitud; no existe un formato universal. Consulte la convocatoria vigente del organismo elegido y, si se publican oficialmente, utilice sus exámenes anteriores para preparar el estudio.
 
-- **Temas propuestos habituales**:
-  - «El impacto del cambio climático en los incendios de interfaz urbano-forestal y el papel de los bomberos en la prevención territorial.»
-  - «Medidas organizativas para optimizar el servicio sanitario de bomberos ante el incremento de demandas asistenciales en una población envejecida.»
-  - «La relevancia del trabajo en equipo, la obediencia debida y la coordinación interinstitucional en intervenciones de emergencia.»
-  - «Principios éticos y de servicio público que deben regir la conducta diaria del bombero profesional.»
-- **Recomendaciones de examen**:
-  - Estructuración estricta en tres actos: Introducción contextual -> Análisis con planteamiento de soluciones técnicas -> Conclusión institucional.
-  - Dominio y uso preciso del léxico profesional y normativo del sector.
-  - Evitar posturas emocionales y argumentar con criterios de eficacia operativa y servicio a la ciudadanía.
+### 5.2 Preparación de respuestas escritas
 
-### 5.3 Baremos de las pruebas físicas y preparación deportiva
+La inclusión de una redacción en el proceso, así como el tema, la extensión, el tiempo y los criterios de evaluación, varía según el servicio y el año. Si se exige, siga las instrucciones de la convocatoria y practique responder con claridad, ordenar las ideas y apoyarlas con razones o ejemplos. La prevención comunitaria, la demanda de emergencias, el trabajo en equipo y la ética pública son temas de práctica, no afirmaciones sobre su frecuencia real ni sobre los criterios de puntuación.
 
-El trabajo diario de un bombero es eminentemente físico. Quien no supere las marcas mínimas en cualquiera de los ejercicios queda eliminado de inmediato del proceso selectivo.
+### 5.3 Pruebas físicas y preparación
 
-```
-[Baremos físicos orientativos de referencia para opositores]
+La existencia de pruebas físicas, sus ejercicios, criterios y forma de puntuación varían según la entidad y el año. Consulte la convocatoria vigente. Desarrolle progresivamente la resistencia cardiovascular, la fuerza y resistencia muscular de todo el cuerpo, la movilidad y el equilibrio; no entrene con equipo de intervención y respiración autónoma sin supervisión cualificada.
 
-+-------------------------------+-----------------------+-----------------------+
-| Ejercicio físico              | Hombres (Objetivo)    | Mujeres (Objetivo)    |
-+-------------------------------+-----------------------+-----------------------+
-| Flexiones de brazos en suelo  | 35 a 40+ repeticiones | 20 a 25+ repeticiones |
-| Abdominales (en 30 segundos)  | 30 a 35+ repeticiones | 25 a 28+ repeticiones |
-| Fuerza de agarre dinamométrico| 45 a 50+ kg           | 30 a 35+ kg           |
-| Salto horizontal sin carrera  | 240 a 250+ cm         | 190 a 200+ cm         |
-| Desplazamientos laterales (20s| 55 a 60+ apoyos       | 48 a 52+ apoyos       |
-| Test de Course-Navette        | Periodo 10 a 11+      | Periodo 8 a 9+        |
-| Carrera de 1.500 metros       | Menos de 5:00 a 5:30  | Menos de 6:00 a 6:30  |
-+-------------------------------+-----------------------+-----------------------+
-```
+### 5.4 Preparación de la entrevista
 
-El entrenamiento no debe orientarse al culturismo estético, sino a la **resistencia funcional y la potencia aeróbica (VO2 máx elevado)**, garantizando la capacidad de trabajar intensamente cargando con los 20 kg de peso que suman el traje estructural y el equipo de respiración.
-
-### 5.4 La entrevista personal: Cómo evalúa el tribunal calificador
-
-La entrevista es la prueba de mayor peso en la decisión final. Mandos de bomberos experimentados comprueban si el aspirante posee la madurez emocional y el perfil personal requeridos para encomendarle la vida de sus propios compañeros.
-
-- **Factores evaluados**:
-  1. **Porte y templanza**: Compostura recta, corrección en el trato y expresión verbal clara, enérgica y asertiva.
-  2. **Estabilidad ante la presión**: Respuestas serenas y reflexivas frente a preguntas capciosas o agresivas («¿Por qué no ha optado a la policía?», «¿Qué hará si no supera hoy esta entrevista?», «¿Cómo controlará el miedo si queda atrapado en un derrumbe?»).
-  3. **Espíritu de equipo y disciplina**: Total lealtad a la estructura jerárquica frente a actitudes individualistas.
-
----
+La celebración de una entrevista, su ponderación y evaluación varían según la entidad y el año. Prepárese según el proceso publicado y explique con ejemplos concretos su motivación, su comprensión de la comunidad, el trabajo en equipo y su enfoque de la seguridad.
 
 ## 6. Formación en la Escuela de Bomberos y desarrollo de carrera
 
-Quienes superan el proceso selectivo ingresan como alumnos en la **Escuela de Bomberos**. Es el inicio de su forja profesional.
+Tras la contratación, el personal de nuevo ingreso recibe formación inicial en una escuela de bomberos antes de su destino. El organismo formador, calendario y contenido varían según el servicio y el año.
 
-### 6.1 El periodo formativo básico: Disciplina, automatismos y rigor físico
+### 6.1 Formación inicial de bomberos
 
-La estancia en la academia oscila entre los seis meses (para promociones con titulación universitaria superior) y el año completo, desarrollándose en régimen de internado estricto.
+Según la Agencia de Gestión de Incendios y Desastres de Japón (FDMA), los nuevos bomberos realizan una formación inicial residencial de aproximadamente seis meses antes de ser destinados a un parque. La enseñanza básica, los contenidos profesionales y las prácticas proporcionan los fundamentos de conocimientos, habilidades y condición física. El horario y el plan de estudios varían según la escuela y el año, por lo que no existe un calendario diario único que pueda presentarse como universal. ([FDMA fire-academy overview](https://www.fdma.go.jp/relocation/josei_shokuin/become/academy.html))
 
-```
-[Jornada habitual de un alumno bombero en la academia]
+### 6.2 Formación especializada y de mando
 
-  06:00 Diana, formación en patio, revista de orden y limpieza de habitaciones
-  06:30 Activación física matinal (Carrera continua de 3 a 5 km, tablas gimnásticas)
-  07:30 Desayuno e higiene
-  08:30 Parte de novedades, izado de bandera, revista de vestuario reglamentario
-  09:00 [Instrucción teórica y maniobras matinales]
-        - Clases: Legislación, hidráulica, física del fuego, emergencias médicas, NRBQ
-        - Maniobras: Orden cerrado, despliegue de mangueras, manejo de escalas, nudos
-  12:00 Almuerzo
-  13:00 [Instrucción práctica vespertina]
-        - Galería de humos bajo ERA, rastreo en laberinto sin visibilidad,
-          adiestramiento en contenedor de fuego real (flashover), tirolinas en torre
-  17:00 Final de maniobras, mantenimiento y limpieza de vehículos y herramientas
-  17:30 Cena y aseo personal
-  19:00 Horas de estudio obligatorio (Repaso de procedimientos y preparación física)
-  22:00 Recuento nocturno
-  22:30 Silencio y descanso obligatorio
-```
+Las escuelas de bomberos ofrecen formación especializada para distintas funciones y cursos de mando sobre dirección de incidentes y gestión de equipos. El contenido, los requisitos y el momento de cursos de atención sanitaria, rescate, prevención o investigación de incendios dependen del servicio y del centro formativo. Un curso no garantiza automáticamente una titulación ni un destino concreto.
 
-El principio pedagógico nuclear es **grabar las maniobras hasta convertirlas en reflejos motrices automáticos**. En un incendio donde la visibilidad es nula y el calor extremo quema a través del traje, un bombero no puede dudar: comprobar la presión del manómetro, asegurar una línea de vida o arrastrar a una persona inconsciente deben ser actos puramente instintivos.
+### 6.3 Rangos y ascensos
 
-### 6.2 Especialización y formación continua
+La norma de referencia de la FDMA establece nueve rangos para los bomberos en Japón, desde el comisionado de bomberos hasta el bombero. De acuerdo con la Ley de Organización del Servicio de Bomberos, cada municipio concreta en sus reglamentos qué rangos se aplican; también puede dividir el rango de bombero en suboficial adjunto y bombero. La correspondencia entre rango y puesto, los destinos y los requisitos, plazos y métodos de ascenso dependen de cada servicio. No hay un número nacional fijo de años ni un único formato de examen de promoción; consulte la normativa vigente del servicio correspondiente. ([FDMA rank standard](https://www.fdma.go.jp/laws/kokuji/post12/))
 
-Tras años de servicio en dotaciones de primera intervención, los bomberos completan cursos de perfeccionamiento:
-- **Rescate técnico de desastres**: Para incorporarse a unidades de rescate urbano en terremotos.
-- **Formación sanitaria avanzada**: Para acreditarse como paramédico oficial ELST.
-- **Prevención e inspección técnica**: Para ejercer de perito de seguridad e investigador pericial.
-- **Maquinista de bombas y vehículos especiales**: Control de grupos de presión y autoescalas.
-- **Unidades subacuáticas y helitransportadas**: Obtención de licencias de buceo profesional e intervención en helicóptero.
+### 6.4 Competición Nacional de Técnicas de Rescate
 
-### 6.3 Escalafón jerárquico y promoción interna
+La Competición Nacional de Técnicas de Rescate de Japón ofrece una oportunidad para desarrollar las capacidades físicas, mentales y técnicas necesarias en el rescate, y para que equipos de distintas regiones aprendan mediante la competición y el intercambio. Las pruebas, los requisitos de participación y las reglas deben consultarse en la información de cada edición. Los resultados son ejemplos de rendimiento en entrenamiento; no garantizan la seguridad ni los resultados en emergencias reales. ([FDMA competition overview](https://www.fdma.go.jp/publication/hakusho/r5/chapter2/section6/66975.html))
 
-La Ley de Organización de Bomberos fija un escalafón estricto de 10 categorías que preserva la unidad de mando y la disciplina en las operaciones.
+## 7. Conclusión: Conocimientos y coordinación en los servicios de bomberos
 
-```
-[La pirámide jerárquica de 10 grados del cuerpo de bomberos]
+Los servicios de bomberos desempeñan diversas funciones para proteger a las personas y sus bienes, con responsabilidades repartidas entre municipios y organismos. El trabajo requiere conocimientos y formación profesional, además de coordinación y decisiones basadas en la seguridad y las circunstancias de cada situación.
 
-  ▲ [Superintendente General de Bomberos] (Máximo mando, exclusivo del TFD de Tokio)
-  │
-  ├─ [Comisario General / Director de Bomberos] (Jefes de bomberos de grandes capitales)
-  │
-  ├─ [Comisario de Bomberos / Jefe de Servicio] (Directores territoriales y directores de escuela)
-  │
-  ├─ [Subcomisario / Inspector Jefe] (Jefes de parques principales y jefes de área)
-  │
-  ├─ [Inspector de Bomberos / Oficial Superior] (Mandos de parques comarcales y jefes de guardia)
-  │
-  ├─ [Subinspector / Capitán de Bomberos] (Oficiales de intervención de primera línea)
-  │
-  ├─ [Suboficial / Teniente de Bomberos] (Mandos de dotación, oficiales de retén)
-  │
-  ├─ [Sargento de Bomberos] (Suboficiales al mando de vehículo, maquinistas veteranos)
-  │
-  ├─ [Cabo de Bomberos] (Bomberos veteranos y especialistas de dotación)
-  │
-  ▼ [Bombero] (Bomberos tras graduarse de la escuela de formación)
-```
+Los requisitos de acceso, las condiciones laborales y las funciones varían según el lugar y el año. Quienes quieran presentarse deben consultar la información oficial vigente del servicio elegido. Las decisiones operativas deben ajustarse a las normas y al mando de la organización competente.
 
-- **Promoción interna reglada y meritocrática**:
-  El ascenso de categoría no depende de amistades ni de la discrecionalidad política. Cumplidos los años de antigüedad preceptivos (por ejemplo, 2 años para titulados superiores o 4 para la escala básica), todo funcionario tiene derecho a concurrir a los **exámenes de promoción interna**, consistentes en pruebas teóricas sobre legislación y mando, evaluación de su historial de servicio y entrevistas ante tribunales de oficiales.
+## Referencias
 
----
+- [Ley de Servicios de Bomberos de Japón (e-Gov)](https://laws.e-gov.go.jp/law/323AC1000000186)
+- [Agencia de Gestión de Incendios y Desastres de Japón: Libro blanco de 2024, nuevos retos e incidentes con vehículos](https://www.fdma.go.jp/publication/hakusho/r6/report8/68736.html)
+- [Agencia de Gestión de Incendios y Desastres de Japón: Normas para las actividades de rescate](https://www.fdma.go.jp/laws/kokuji/post77/)
+- [Agencia japonesa de incendios y desastres: Libro blanco de 2024 sobre servicios de emergencia médica](https://www.fdma.go.jp/publication/hakusho/r6/chapter2/section5/68134.html)
+- [Ministerio de Salud de Japón: alcance de las actuaciones de los técnicos de emergencias](https://www.mhlw.go.jp/content/10802000/001138505.pdf)
+- [NIST: Dinámica del fuego: ciencia de la lucha contra incendios](https://www.nist.gov/publications/fire-dynamics-science-fire-fighting)
+- [OMS: recomendación sobre el debriefing psicológico tras un trauma reciente](https://www.who.int/teams/mental-health-and-substance-use/treatment-care/mental-health-gap-action-programme/evidence-centre/other-significant-emotional-and-medical-unexplained-somatic-complaints/psychological-debriefing-in-people-exposed-to-a-recent-traumatic-event)
+- [OMS: Primeros auxilios psicológicos, guía para trabajadores de campo](https://www.who.int/publications-detail-redirect/9789241548205)
+- [CDC/NIOSH: ropa y conjuntos de protección](https://www.cdc.gov/niosh/ppe/protective-clothing/)
+- [FDMA: Fire academy training and rank standards](https://www.fdma.go.jp/relocation/josei_shokuin/become/academy.html) · [FDMA rank standard](https://www.fdma.go.jp/laws/kokuji/post12/)
+- [FDMA: National Fire Rescue Technical Competition](https://www.fdma.go.jp/publication/hakusho/r5/chapter2/section6/66975.html)
+- [Water vaporization data (CRC Handbook values)](https://chem.libretexts.org/Ancillary_Materials/Reference/Reference_Tables/Solvents/S2%3A_Properties_of_Water)
+- [CDC/NIOSH: Reducción de la exposición por equipos de bomberos contaminados](https://www.cdc.gov/niosh/bulletin/2026/contaminated-ff-gear.html)
 
-## 3.5 Materiales del traje de intervención y fisiología térmica del bombero
-
-El bombero puede avanzar en ambientes con temperaturas de varios cientos de grados gracias a que su traje de intervención es una obra cumbre de la ciencia textil aplicada.
-
-```
-[Estructura tricapa del traje de intervención para fuegos estructurales]
-
-1. Tejido exterior (Protección frente a la llama directa, el calor y la abrasión):
-   - Material: Fibras de meta-aramida (Nomex), para-aramida (Kevlar) y polibencimidazol (PBI).
-   - Índice Límite de Oxígeno (LOI): Superior a 30 (no propaga la combustión en aire normal).
-   - Comportamiento térmico: No funde ni gotea a 400-500 °C, carbonizándose para formar una coraza protectora.
-
-2. Membrana intermedia (Barrera impermeable y transpirable):
-   - Material: Película microporosa de politetrafluoroetileno expandido (ePTFE / Gore-Tex) sobre base de aramida.
-   - Función esencial: Frena al 100 % la entrada de agua contaminada, agentes químicos y patógenos sanguíneos, permitiendo a la par la evacuación del sudor del bombero.
-   - Seguridad crítica: Si el agua exterior calara el traje, el calor la transformaría de inmediato en vapor hirviendo, provocando gravísimas quemaduras internas por vapor («steam burns»).
-
-3. Forro interior (Barrera térmica aislante):
-   - Material: Guata no tejida acolchada de fibras de aramida.
-   - Funcionamiento: Atrapa grandes volúmenes de aire estanco, minimizando la transferencia de calor por conducción y radiación hacia el cuerpo.
-```
-
-### El Equipo de Respiración Autónoma (ERA / SCBA) y los límites de autonomía
-
-En atmósferas viciadas de monóxido de carbono, cianuro de hidrógeno y ácido clorhídrico, el **Equipo de Respiración Autónoma (ERA)** constituye el seguro de vida del bombero.
-
-- **Botellas de material compuesto de fibra de carbono (CFRP)**:
-  Fabricadas con un cuerpo interior de aluminio recubierto de fibra de carbono compactada con resinas epoxi. A una presión de carga de 300 bar, una botella ligera de 6,8 litros almacena unos 1.800 litros de aire respirable a presión atmosférica.
-- **Consumo real de aire y tiempos efectivos de trabajo**:
-  Mientras que una persona en reposo consume de 10 a 15 litros de aire por minuto, el esfuerzo extremo de un bombero que arrastra mangueras presurizadas subiendo escaleras con 20 kg de equipo eleva su consumo a **40-80 litros por minuto**.
-  Por ello, una botella de 300 bar ofrece en una intervención real una autonomía útil de tan solo **20 a 25 minutos**. Al descender la reserva a 50 bar, salta la alarma sonora del manómetro (silbato de baja presión). La regla de seguridad operativa es inmutable: **El binomio debe haber salido al exterior y alcanzado una atmósfera limpia antes de que comience a sonar el silbato de reserva.**
-
----
-
-## 6.5 La Competición Nacional de Destrezas de Rescate
-
-La excelencia técnica del personal de salvamento se pone a prueba cada año en el **Campeonato Nacional de Maniobras de Rescate de Bomberos**. Las dotaciones más destacadas de cada demarcación se reúnen para medir sus habilidades operativas en pruebas cronometradas al milímetro y a la centésima de segundo.
-
-```
-[Pruebas destacadas de la competición nacional de rescate]
-
-1. Trepa de escala de ganchos:
-   - Un bombero escala a máxima velocidad una escalera vertical de 15 metros asegurado únicamente por una línea de vida.
-   - Los participantes punteros completan el ascenso de los 15 metros (equivalente a un 5.º piso) en apenas 13 segundos.
-
-2. Rescate sobre puente de cuerdas (Tirolina):
-   - Desplazamiento por un tendido horizontal de cuerdas de 20 metros para acondicionar a una víctima simulada en una camilla y trasladarla de vuelta mediante tracción rápida.
-   - Cualquier error de nudo, descuido en los mosquetones o falta de confirmación vocal («¡Yoshi!») supone penalizaciones directas.
-
-3. Pista de obstáculos por escuadras de cinco componentes:
-   - Una dotación de 5 bomberos supera muros de asalto de 3 metros, repta por conductos estrechos y resuelve pasos de cuerdas en un circuito conjunto de alta exigencia.
-```
-
-Este constante entrenamiento de precisión es el que marca la diferencia entre la vida y la muerte en rescates reales bajo condiciones adversas.
-
----
-
-## 7. Conclusión: La sagrada vocación de salvar vidas humanas
-
-Ser bombero profesional no es un camino sencillo.
-Supone guardias continuadas de 24 horas, llamadas de emergencia en mitad de la noche, agotamiento físico severo y el impacto emocional constante de enfrentarse cara a cara con el sufrimiento ajeno y la tragedia. El peligro de perder la vida en acto de servicio es una realidad latente en cada salida.
-
-Sin embargo, cuando una dotación pone en juego su preparación, su pericia y su entereza para arrancar a una persona viva de las fauces de un incendio desatado, cuando logra recuperar el pulso de alguien en parada cardiorrespiratoria o cuando entrega un superviviente sano y salvo a sus familiares, las palabras de sincero agradecimiento recibidas reconfortan el espíritu como ninguna otra profesión puede hacerlo.
-
-La verdadera valentía del bombero no consiste en carecer de miedo.
-Consiste en comprender la colosal fuerza destructiva del fuego mejor que nadie, vencer el temor a través de la ciencia, la táctica aprendida y la confianza ciega en sus compañeros, y mantenerse firme en la defensa de la seguridad de sus conciudadanos.
-
-Para aquellos que sueñan con vestir este uniforme, y para la sociedad a la que sirven, las autobombas rojas y los buzos naranjas que acuden a la llamada encarnan una conmovedora epopeya humana en la que la tecnología punta y la abnegación se unen para salvaguardar la vida.
+Este artículo es una introducción general, no un manual operativo ni un sustituto de las convocatorias vigentes. Los criterios de selección, equipos, formación y tácticas varían según la entidad, el año y el incidente. Siga las normas y orientaciones actuales del organismo competente.

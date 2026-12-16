@@ -1,6 +1,5 @@
 ---
 title: "Algoritmo de Deteção de Ciclos de Robert Floyd (Algoritmo da Lebre e da Tartaruga)"
-date: "2026-09-24T19:44:38+09:00"
 image: "eyecatch.jpg"
 date: 2026-09-14T00:00:00+09:00
 description: "Explicaremos detalhadamente o famoso 'Algoritmo de Deteção de Ciclos de Robert Floyd' (Algoritmo da Lebre e da Tartaruga), utilizado para detetar ciclos em listas ou grafos, utilizando diagramas, fórmulas matemáticas e implementações em C++ e Rust."
@@ -17,13 +16,13 @@ slug: "floyds-cycle-finding"
 
 Na ciência da computação, é extremamente importante detetar se existe um "ciclo" inesperado numa estrutura de dados, por exemplo, para evitar loops infinitos. Um dos métodos mais elegantes para resolver este problema é o **Algoritmo de Deteção de Ciclos de Robert Floyd** (Floyd's cycle-finding algorithm).
 
-Este algoritmo utiliza dois ponteiros que se movem a velocidades diferentes (frequentemente chamados de "lebre" e "tartaruga"), sendo por isso amplamente conhecido como o **Algoritmo da Lebre e da Tartaruga** (Tortoise and Hare Algorithm).
+Este algoritmo utiliza [dois ponteiros](https://kenji.blog/pt/p/c-language-pointers-memory-management-stack-heap/) que se movem a velocidades diferentes (frequentemente chamados de "lebre" e "tartaruga"), sendo por isso amplamente conhecido como o **Algoritmo da Lebre e da Tartaruga** (Tortoise and Hare Algorithm).
 
 Neste artigo, explicaremos detalhadamente o mecanismo deste algoritmo, o seu contexto matemático e exemplos concretos de implementação usando C++ e [Rust](https://kenji.blog/pt/p/webassembly-wasm-current-future/).
 
 ## O que é a deteção de ciclos?
 
-Numa lista ligada simples (Singly Linked List) ou num grafo de transição de estados, a estrutura onde, ao seguir os nós, se chega novamente a um nó já visitado é chamada de **ciclo** (ou loop).
+Numa lista ligada simples (Singly Linked List) ou num [grafo de transição de estados](https://kenji.blog/pt/p/tree-graph-data-structures-search-dfs-bfs-dijkstra/), a estrutura onde, ao seguir os nós, se chega novamente a um nó já visitado é chamada de **ciclo** (ou loop).
 
 Por exemplo, considere a seguinte lista ligada.
 
@@ -90,7 +89,7 @@ Portanto, o comprimento total do ciclo é $C = y + z$.
 Quando a tartaruga e a lebre colidem, as distâncias percorridas por cada um são as seguintes:
 
 - Distância percorrida pela tartaruga: $d_T = x + y$
-- Distância percorrida pela lebre: $d_H = x + y + kC$ (onde $k$ é o número de voltas completadas pela lebre no ciclo)
+- Distância percorrida pela lebre: $d_H = x + y + kC$ (em que $k \ge 1$ conta quantos comprimentos completos do ciclo a lebre percorreu a mais do que a tartaruga)
 
 Como a lebre se move a duas vezes a velocidade da tartaruga, a seguinte equação é verdadeira:
 
@@ -303,9 +302,9 @@ fn main() {
 
 Este algoritmo tem características de desempenho excecionais.
 
-- **Complexidade de tempo**: $O(N)$
-  A lebre move-se um máximo de $N$ passos até entrar no ciclo e, uma vez dentro do ciclo, move-se um máximo de $C$ (comprimento do ciclo) passos até alcançar a tartaruga. Como $C \le N$, o número total de passos é concluído num tempo linear.
-- **Complexidade de espaço**: $O(1)$
+- **Complexidade de tempo**: [$O(N)$](https://kenji.blog/pt/p/time-space-complexity-big-o-notation-examples/)
+  Seja $\mu$ o número de nós antes da entrada do ciclo e $C$ o comprimento do ciclo; o número total de nós é, portanto, $N = \mu + C$. A tartaruga alcança o ciclo em, no máximo, $\mu$ iterações, momento em que a lebre também já está no ciclo. Depois de ambos entrarem no ciclo, a distância relativa entre eles diminui um nó por iteração, pelo que se encontram em, no máximo, mais $C$ iterações. Assim, a colisão ocorre em até $\mu + C = N$ iterações, e o tempo é $O(N)$.
+- **Complexidade de espaço**: [$O(1)$](https://kenji.blog/pt/p/time-space-complexity-big-o-notation-examples/)
   Não há necessidade de lembrar os nós visitados num conjunto hash ou similar, e como apenas duas variáveis de ponteiro são mantidas, o uso de memória adicional requer apenas um espaço constante.
 
 ## Outras aplicações
@@ -313,7 +312,7 @@ Este algoritmo tem características de desempenho excecionais.
 O algoritmo de deteção de ciclos de Floyd não se limita a detetar ciclos em listas ligadas, mas também é aplicado a vários outros algoritmos.
 
 1. **Método $\rho$ (rho) de Pollard para fatorização de inteiros**:
-   Um algoritmo que usa o facto de a sequência de saída de um gerador de números aleatórios formar um ciclo para encontrar eficientemente os fatores primos de um grande número composto. É um algoritmo poderoso de fatorização utilizado no campo da criptografia.
+   O método rho de Pollard itera uma função módulo $n$, produzindo uma sequência num espaço de estados finito que acaba por se tornar periódica. Combina a deteção do ciclo com o cálculo do máximo divisor comum entre $n$ e a diferença de dois termos da sequência para encontrar um fator não trivial de um número composto. O método de Floyd pode ser usado para detetar o ciclo ([Wolfram MathWorld](https://mathworld.wolfram.com/PollardRhoFactorizationMethod.html)).
 2. **Deteção de números duplicados (Find the Duplicate Number)**:
    Por exemplo, suponha que haja um array com $N+1$ elementos, onde o valor de cada elemento está entre $1$ e $N$. Pelo Princípio da Casa dos Pombos, pelo menos um número está repetido. Tratando os elementos no array como "ponteiros para o próximo índice", este método pode ser aplicado para encontrar valores repetidos (o ponto inicial do ciclo) enquanto mantém o espaço de memória do array em $O(1)$. É frequentemente perguntado em famosas entrevistas de codificação, como as do LeetCode.
    Especificamente, dado um array `nums`, defina a transição de estados como `next_node = nums[current_node]`. A existência de valores duplicados significa que há transições de vários índices diferentes para o mesmo valor (ou seja, o mesmo nó seguinte), e isso forma o início de um ciclo. Portanto, aplicando o algoritmo da lebre e da tartaruga diretamente, o valor duplicado (ponto inicial do ciclo) pode ser identificado com complexidade de tempo $O(N)$ e complexidade de espaço $O(1)$.

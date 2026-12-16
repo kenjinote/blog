@@ -1,6 +1,5 @@
 ---
 title: "استكشاف هياكل الشجرة والرسوم البيانية (DFS, BFS, خوارزمية ديكسترا)"
-date: "2026-09-24T19:44:38+09:00"
 description: "هياكل الشجرة والرسوم البيانية لتمثيل علاقات البيانات المعقدة. شرح شامل من بحث العمق أولاً (DFS)، بحث العرض أولاً (BFS) إلى مشكلة المسار الأقصر (خوارزمية ديكسترا)."
 slug: "tree-graph-data-structures-search-dfs-bfs-dijkstra"
 date: 2026-09-22T03:00:00+09:00
@@ -89,7 +88,8 @@ bfs_tree(root)
 ```
 
 ## 4. أساسيات هيكل الرسم البياني (Graph)
-يتكون هيكل الرسم البياني من مجموعة من العقد (Vertex) والحواف (Edge). هيكل الشجرة هو أيضًا نوع من الرسم البياني (رسم بياني غير موجه لا يحتوي على دورات، أو رسم بياني موجه)، ولكن الرسم البياني العام قد يحتوي على دورة (Cycle)، ويمكن أن يكون له آباء متعددون.
+
+الشجرة غير الموجهة رسم بياني متصل بلا دورات. ويمكن تمثيل الشجرة ذات الجذر كرسم موجه تتجه حوافه من الآباء إلى الأبناء، ولكل عقدة غير الجذر أب واحد بالضبط. يتكون الرسم البياني من رؤوس (عقد) وحواف تصل بينها.
 
 هناك الأنواع التالية من الرسوم البيانية:
 - **رسم بياني غير موجه** (Undirected Graph): رسم بياني ليس لحوافه اتجاه.
@@ -106,37 +106,45 @@ graph LR
   D -- "3" --> E
 ```
 
+قد تحتوي الرسوم البيانية العامة على دورات؛ لذلك ينبغي أن يسجل DFS وBFS العقد التي زاراها، مثلًا في مجموعة `visited`، لتجنب تكرار الزيارة بلا نهاية. تفترض أمثلة الشجرة أن المدخل بلا دورات.
+
 ## 5. خوارزمية ديكسترا (Dijkstra's Algorithm)
 خوارزمية ديكسترا هي خوارزمية لإيجاد أقصر مسار من نقطة بداية إلى جميع القمم الأخرى في رسم بياني مرجح. ومع ذلك، يجب أن تكون أوزان الحواف غير سالبة (0 أو أكثر).
 
-باستخدام طابور الأولوية (Priority Queue)، يمكنك إجراء البحث بكفاءة. كتعبير رياضي، إذا كان $ d(v) $ هو المسار الأقصر من نقطة البداية إلى القمة $ v $، فبالنسبة للوزن $ w(u, v) $ للحافة $ (u, v) $، نقوم بالتحديث كـ $ d(v) = \min(d(v), d(u) + w(u, v)) $. كصيغة، فإنه يلبي الخاصية $ d(v) \le d(u) + w(u, v) $. هنا، نختار المسار حيث تكون $ \text{التكلفة} $ في الحد الأدنى.
+يساعد طابور الأولوية على تسريع اختيار العقدة التالية. عند معالجة حافة $(u,v)$ وزنها $w(u,v)$، تحدّث عملية الإرخاء المسافة المؤقتة وفق $d(v) = \min(d(v), d(u) + w(u,v))$. وبعد تثبيت المسافات الأقصر، تحقق كل حافة تخرج من رأس يمكن الوصول إليه العلاقة $d(v) \le d(u) + w(u,v)$.
 
 ### مثال على تنفيذ خوارزمية ديكسترا باستخدام Python
 
 ```python
 import heapq
+from itertools import count
 
 def dijkstra(graph, start):
-    # تهيئة المسافة الأقصر إلى ما لا نهاية
+    if start not in graph:
+        raise ValueError("start must be a vertex in graph")
+    for edges in graph.values():
+        for neighbor, weight in edges.items():
+            if neighbor not in graph:
+                raise ValueError(f"{neighbor!r} is not a vertex in graph")
+            if weight < 0:
+                raise ValueError("Dijkstra's algorithm requires non-negative weights")
+
     distances = {node: float('inf') for node in graph}
     distances[start] = 0
-    priority_queue = [(0, start)]
-
+    tie_breaker = count()
+    priority_queue = [(0, next(tie_breaker), start)]
     while priority_queue:
-        current_distance, current_node = heapq.heappop(priority_queue)
-
+        current_distance, _, current_node = heapq.heappop(priority_queue)
         if current_distance > distances[current_node]:
             continue
-
         for neighbor, weight in graph[current_node].items():
             distance = current_distance + weight
             if distance < distances[neighbor]:
                 distances[neighbor] = distance
-                heapq.heappush(priority_queue, (distance, neighbor))
-
+                heapq.heappush(priority_queue, (distance, next(tie_breaker), neighbor))
     return distances
 
-# تعريف الرسم البياني (تنسيق قائمة المجاورة)
+# Definition of the graph (adjacency list format)
 graph = {
     'A': {'B': 5, 'C': 2},
     'B': {'D': 1},
@@ -144,10 +152,17 @@ graph = {
     'D': {'E': 3},
     'E': {}
 }
-
 start_node = 'A'
 shortest_paths = dijkstra(graph, start_node)
 print(f"Shortest paths from {start_node}: {shortest_paths}")
 ```
 
-لمزيد من الشرح التفصيلي للخوارزميات والملاحظات الإضافية، نضيف المزيد من الوصف أدناه. هذه في غاية الأهمية.
+## 6. مقارنة الخوارزميات واختيارها
+
+يتعمق DFS في المسار ويُستخدم للاستكشاف والتراجع؛ أما BFS فيستكشف مستوىً بعد آخر ويعثر على المسارات ذات أقل عدد من الحواف في الرسوم غير المرجحة؛ ويحسب Dijkstra أقصر المسارات عندما تكون الأوزان غير سالبة. باستخدام قوائم المجاورة، تبلغ كلفة DFS وBFS مقدار O(V + E)، وتبلغ كلفة Dijkstra مع كومة ثنائية O((V + E) log V) في الرسم البسيط.
+
+## 7. الخلاصة
+
+تمثل الأشجار والرسوم البيانية العلاقات الهرمية والشبكات. يساعد اختيار طريقة الاستكشاف المناسبة والتحقق من شروطها، مثل أوزان الحواف، على بناء تطبيقات أكبر.
+
+مراجع: توثيق Python لكل من [deque](https://docs.python.org/3/library/collections.html#collections.deque) و[طوابير الأولوية في heapq](https://docs.python.org/3/library/heapq.html#priority-queue-implementation-notes).

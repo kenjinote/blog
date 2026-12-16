@@ -1,0 +1,252 @@
+{
+  "article": "post/font-rendering-bezier-curves-hinting-subpixel-antialiasing-signed-distance-fields",
+  "date": "2026-12-16",
+  "auditor": "Codex (AI)",
+  "status": "full_scope_ai_review_integrated_unpublished",
+  "source": "index.ja.md",
+  "existingTranslations": 12,
+  "locales": [
+    "ar",
+    "de",
+    "en",
+    "es",
+    "fr",
+    "hi",
+    "id",
+    "ko",
+    "pt",
+    "ru",
+    "zh-cn",
+    "zh-tw"
+  ],
+  "currentHashesAtPartialReview": {
+    "index.ar.md": "72d5d74370f7560d649cea9cb9c352b3e885c5ead8c5c5583447820086f05c20",
+    "index.de.md": "6f425c4a0854e6b8767ed520786cc9a05961295d1a11adbd77ead10a0a88a65b",
+    "index.en.md": "216eced4b5d5143ee9f287597f6d2f26d905f40992d03727639f1f63038b3db1",
+    "index.es.md": "d36e9b2f86c732a20b786433014185e866c65c373a06277682730a8a542a4e65",
+    "index.fr.md": "d1edd611561617e1118a319fd0aa38bff9c12f7a0fc61680a721ee237e166fef",
+    "index.hi.md": "70c82eee5fc26c6df44147225d63dd0ff37b68129728241408134051a9f03150",
+    "index.id.md": "861e79635b434bb30eb93f0d7d0a9b0bb63352a6d7c6744adcdcc3a158fbe137",
+    "index.ja.md": "fcd1a9340ebc09291bc001994f209ed8461d874747fefe2e1f878b148e26fe6f",
+    "index.ko.md": "ebe6acf64890c1d61e20af1150ef2497d064072cb0dc9ea673073212474c42f3",
+    "index.pt.md": "61d5ef99098b8d3c8c1e5d97f0569c45df5f98d284d6c382918ca4b2362ac39c",
+    "index.ru.md": "6405406f082978668fc8b4d88423d5cbf21548758739c0955a767c736f3ac3dd",
+    "index.zh-cn.md": "7ae762469eb69956076f45713a3fed6bc39c0fe9c6e560a3b01c656d7a51c814",
+    "index.zh-tw.md": "27cbc21c689e7af0941bc8522a8f74801759d9ed18f8697c3a832985c84eb0f7"
+  },
+  "reviewedAreas": [
+    "日本語・英語の主要説明を照合し、標本化と画素格子、TrueType命令の任意性、中点整数丸め、偶奇塗りの適用範囲、FreeType既定LCD係数、sRGB合成、SDF smoothstep式を部分確認して修正。",
+    "ドイツ語版全体を原文と照合。意味・専門用語・数式・Mermaid図・参考資料表記を確認し、技術上の断定を修正。",
+    "全13版の現行SHA-256を部分校閲スナップショットとして保存。",
+    "アラビア語、ポルトガル語、ロシア語、ヒンディー語、インドネシア語の各版を全文対照し、主要な技術的誤断定と図表記述を修正。",
+    "スペイン語・フランス語の前回全文対照後の内容を進捗として明記。韓国語・中国語簡体字/繁体字版は一部のみ確認し、未完了の範囲を保持。",
+    "韓国語・中国語簡体字・中国語繁体字の本文を全文対照し、本文/図の整合、技術用語、式、重複記述を修正。",
+    "日本語・英語版の残り本文を全文照合。英語版のビットマップ変換の断定と小サイズ文字の数値例を修正し、被覆率と知覚上の見え方を区別。",
+    "全13版の第1Mermaidパイプライン図で、ノードラベル先頭の「1.」形式がMermaid Markdownパーサーにリストとして解釈され、6ノードがエラーテキストへ置換されることを現行ビルドのEdge表示で発見。丸数字を使う短いローカライズ済みラベルへ修正し、図の情報量を本文説明に合わせて保持。日本語・英語・アラビア語はスクリーンショットで視覚確認。全13ページでKaTeX/Mermaidの実描画、HTML lang、canonical、hreflang、フラグメント、重複ID、JavaScriptエラーを再検査。簡体字中国語版の重複段落と簡体字/繁体字中国語版の重複参考文献を削除。",
+    "現行ビルドの13言語記事本文からリンクを抽出し、全版に含まれる外部参考URL 10種類をHTTPで到達確認（200またはRange 206）。本文中の同一サイトリンク・画像・フラグメントリンクはなし。対象外ページを含むサイト全体のリンク検査と公開後確認は未実施。"
+  ],
+  "checks": {
+    "meaning": {
+      "status": "content_reviewed_all_existing_editions; diagram_labels_rechecked_after_revision",
+      "note": "日本語原文と既存12翻訳を全文対照し、意味のずれと過度な一般化を修正。AI校閲のみで、母語話者による文体・意味の独立確認は未実施。 Rechecked all localized pipeline diagram labels after visual repair; removed the duplicate Slug paragraph in zh-cn."
+    },
+    "terminology": {
+      "status": "content_reviewed_all_existing_editions; localized_diagram_labels_rechecked",
+      "note": "全13版の本文・見出し・図表説明で主要技術用語を対照。用語対応の内容確認は完了。サイト内全記事を横断する用語集との統一検査は別途未実施。 Pipeline stage labels were localized consistently across all 13 editions and shortened to improve legibility."
+    },
+    "mathematics": {
+      "status": "rendered_in_edge_all_13_editions_no_katex_errors",
+      "note": "全13版の数式の意味・記号・説明を本文対照で確認。数式レンダラーを通した表示確認は未実施。 Current isolated build was rendered in Edge across all 13 pages; each had KaTeX nodes and zero rendering errors."
+    },
+    "code": {
+      "status": "isolated_hugo_build_and_edge_diagram_render_passed_all_13_editions",
+      "note": "Hugo記事単独ビルドで13言語ルートを生成。全13ページでhtml lang属性が一致し、14個のhreflang値は重複せず全対応先を生成。Markdownフェンス/数式区切りも全版で均衡。ブラウザ実行によるKaTeX/Mermaid描画・視覚検査は未実施。 Fixed ordered-list markdown parsing in the first Mermaid pipeline diagram by replacing list-like prefixes and shortening labels. All current pages rendered the expected diagrams as SVG with zero diagram errors, page errors, or duplicate IDs. The 13-page isolated Hugo build succeeded; it reported expected missing homepage/search/archive templates and Portuguese translation strings because only this article bundle was staged. Exact per-page results are in render-current-2026-12-16.json."
+    },
+    "links": {
+      "status": "all_current_article_external_links_reachable; internal_page_structure_and_hreflang_passed",
+      "note": "記事単独ビルドの全13ページでhreflang 14値（x-defaultを含む）に重複なし、全ローカル対象ルートの生成を確認。全13版の本文内リンクと外部URL到達性は未確認。 Current isolated build: 10 unique external URL targets all returned HTTP 200 or partial-content 206. No body links to this site, local images, or fragment links were present. The 13 pages each had one canonical, matching html lang, 14 unique hreflang targets (including x-default), and all 13 localized target files existed. See links-current-2026-12-16.json and page-links-current-2026-12-16.json. Sitewide routes and live post-publication links remain pending."
+    }
+  },
+  "verifiedCorrections": [
+    "フォント描画は標本化定理の限界を解消するわけではなく、可読性と輪郭忠実度の実用的な折り合いである。",
+    "媒介変数曲線は垂直接線を表現でき、べき基底がアフィン変換に非対応という説明を撤回。",
+    "TrueType glyfは二次曲線と任意のヒンティング命令を使い、全TrueTypeファイルに命令が含まれるとは限らない。",
+    "線分近似された輪郭に対する面積計算と元のBezier曲線の厳密な被覆率を区別。全実装に同一アルゴリズムや性能を帰属させる断定を削除。",
+    "ClearTypeを垂直RGBストライプ等の対応レイアウトに限定し、通常の水平解像度が3倍になるという説明を修正。",
+    "sRGBの区分的伝達関数と簡略γ近似を区別し、ライト/ダーク背景での文字太さを単一原因で説明する表現を削除。",
+    "MSDFは角の再現を改善する近似であり、全図形・全倍率で完全復元しない。",
+    "SlugとVelloを別プロジェクト・別アーキテクチャとして説明し、NVIDIA主導の標準化、50,000 CJK瞬時描画、普遍的なアーティファクトなし保証の記述を削除。",
+    "De Casteljau中点分割の整数加算と右シフトは、奇数和で丸めが生じる点を日本語・英語で明記。",
+    "重なり輪郭の偶奇塗りの説明を一般化し、可変フォントに固有の挙動とする断定を削除。",
+    "FreeType既定LCDフィルタの係数を[8,77,86,77,8]/256に一本化し、別の三角カーネル導出との混同を除去。",
+    "sRGBを区分伝達関数として説明し、γ≈2.2を近似として扱い、ダークモードの文字太さを単一原因に結び付けない表現へ修正。",
+    "SDFのsmoothstepを正しいt²(3−2t)形に修正。",
+    "第1Mermaidパイプライン図の「1.」から始まるノード文字列がMarkdown箇条書きとして処理されるため、全13版の短いローカライズ済みラベルに丸数字を採用して描画不具合を解消。簡体字中国語の重複Slug段落を削除し、簡体字・繁体字中国語の重複参考文献を削除。",
+    "全13版の現行記事単独ビルドをEdgeで描画し、13ページ全てHTTP 200、数式描画あり、KaTeX/Mermaidエラー・重複ID・ページ例外ゼロ、言語別に期待されるMermaid図1点（EN）または2点（他12版）を確認。外部参考URL 10種類はHTTP 200/206で応答。"
+  ],
+  "remainingWork": [
+    "記事の全ページをスクリーンショットで視覚確認（現在はJA/EN/ARの初期表示と図を確認）。",
+    "サイト全体統合ビルドを実行し、サイト内全ページ/リンク/描画を確認する。",
+    "公開と公開後の実ページ・リンク検証。",
+    "AI校閲のみ。翻訳各言語の母語話者・専門家による独立確認は未実施。"
+  ],
+  "limitations": [
+    "AIによる内容校閲。母語話者および専門家の独立確認なし。",
+    "13版の隔離Hugoビルド・Edgeブラウザ描画（数式とMermaid SVG）を確認。視覚的な初期表示確認は日本語・英語・アラビア語の3版。",
+    "外部参考リンクは現行記事内の10種類を確認し、内部記事リンクは存在しない。全サイトのリンク・ビルドは未確認。",
+    "本番公開・公開後確認は未実施。サイト全体の完了ゲートは未達。"
+  ],
+  "editionProgress": {
+    "de": {
+      "source": "index.ja.md",
+      "translation": "index.de.md",
+      "status": "content_reviewed; isolated_build_render_and_links_passed; sitewide_build_publication_pending",
+      "reviewer": "Codex (AI)",
+      "reviewedAt": "2026-12-16",
+      "scope": "ドイツ語版全体を日本語原文と照合。意味、用語、数式、2つのMermaid図とMarkdownコードフェンス、参考資料の対応を確認。全TrueTypeにVMバイトコードがある、固定サイズ格子、無条件のO(1)凸包計算、正確な256階調、Gibsonフィルタの普遍性、画面解像度3倍、OS別レンダリングの固定的特徴などを修正。FreeType既定係数・sRGB伝達・CFF/TrueType差は公式資料と照合。 2026-12-16: diagram-label repair, duplicate-reference cleanup where present, fresh isolated build and browser/link verification recorded.",
+      "remaining": "全サイト統合ビルド・公開後確認と母語話者による文体校閲は未実施。",
+      "translationHash": "6f425c4a0854e6b8767ed520786cc9a05961295d1a11adbd77ead10a0a88a65b",
+      "sourceHash": "fcd1a9340ebc09291bc001994f209ed8461d874747fefe2e1f878b148e26fe6f"
+    },
+    "ja": {
+      "sourceHash": "fcd1a9340ebc09291bc001994f209ed8461d874747fefe2e1f878b148e26fe6f",
+      "translation": "index.ja.md",
+      "status": "source_reviewed; isolated_build_render_and_links_passed; sitewide_build_publication_pending",
+      "reviewer": "Codex (AI)",
+      "reviewedAt": "2026-12-16",
+      "scope": "日本語原文を全文読み直し、専門用語、数式、走査線被覆率、TrueType、LCDサブピクセル、sRGB、SDF/MSDF、Slug/Vello、図と参考資料を確認。標本化・描画性能・一般化に関する過剰な断定を修正。 2026-12-16: pipeline diagram localization/legibility repair and duplicate-text cleanup where present; isolated Edge/render/link checks passed.",
+      "remaining": "全サイト統合ビルド・公開後確認と母語話者/専門家の独立確認は未実施。",
+      "translationHash": "fcd1a9340ebc09291bc001994f209ed8461d874747fefe2e1f878b148e26fe6f"
+    },
+    "en": {
+      "sourceHash": "fcd1a9340ebc09291bc001994f209ed8461d874747fefe2e1f878b148e26fe6f",
+      "translation": "index.en.md",
+      "status": "content_reviewed; isolated_build_render_and_links_passed; sitewide_build_publication_pending",
+      "reviewer": "Codex (AI)",
+      "reviewedAt": "2026-12-16",
+      "scope": "英語版を日本語原文と全文照合し、意味、用語、数式、図表、参考資料を確認。小サイズ文字の幾何例を単純化モデルとして明記し、ビットマップ変換と視覚効果の断定を修正。 2026-12-16: diagram-label repair, duplicate-reference cleanup where present, fresh isolated build and browser/link verification recorded.",
+      "remaining": "全サイト統合ビルド・公開後確認と母語話者による文体校閲は未実施。",
+      "translationHash": "216eced4b5d5143ee9f287597f6d2f26d905f40992d03727639f1f63038b3db1"
+    },
+    "ar": {
+      "source": "index.ja.md",
+      "translation": "index.ar.md",
+      "status": "content_reviewed; isolated_build_render_and_links_passed; sitewide_build_publication_pending",
+      "reviewer": "Codex (AI)",
+      "reviewedAt": "2026-12-16",
+      "scope": "アラビア語版全体を原文と照合し、導入説明、図、基底性質、偶奇/非ゼロ塗り、走査線被覆、TrueTypeヒンティング、LCD処理、sRGB説明、Slug/Vello説明と参考資料節を確認・修正。 2026-12-16: diagram-label repair, duplicate-reference cleanup where present, fresh isolated build and browser/link verification recorded.",
+      "remaining": "全サイト統合ビルド・公開後確認と母語話者による文体校閲は未実施。",
+      "translationHash": "72d5d74370f7560d649cea9cb9c352b3e885c5ead8c5c5583447820086f05c20",
+      "sourceHash": "fcd1a9340ebc09291bc001994f209ed8461d874747fefe2e1f878b148e26fe6f"
+    },
+    "hi": {
+      "source": "index.ja.md",
+      "translation": "index.hi.md",
+      "status": "content_reviewed; isolated_build_render_and_links_passed; sitewide_build_publication_pending",
+      "reviewer": "Codex (AI)",
+      "reviewedAt": "2026-12-16",
+      "scope": "ヒンディー語版全文を原文と照合し、導入、図、凸包計算量、塗り規則と式、被覆率、TrueType命令の任意性、LCD処理とsRGB説明を確認・修正。 2026-12-16: diagram-label repair, duplicate-reference cleanup where present, fresh isolated build and browser/link verification recorded.",
+      "remaining": "全サイト統合ビルド・公開後確認と母語話者による文体校閲は未実施。",
+      "translationHash": "70c82eee5fc26c6df44147225d63dd0ff37b68129728241408134051a9f03150",
+      "sourceHash": "fcd1a9340ebc09291bc001994f209ed8461d874747fefe2e1f878b148e26fe6f"
+    },
+    "id": {
+      "source": "index.ja.md",
+      "translation": "index.id.md",
+      "status": "content_reviewed; isolated_build_render_and_links_passed; sitewide_build_publication_pending",
+      "reviewer": "Codex (AI)",
+      "reviewedAt": "2026-12-16",
+      "scope": "インドネシア語版全文を原文と照合し、導入、図、凸包計算量、中点丸め、塗り規則と式、被覆率、任意ヒンティング、LCD係数と色変換を確認・修正。 2026-12-16: diagram-label repair, duplicate-reference cleanup where present, fresh isolated build and browser/link verification recorded.",
+      "remaining": "全サイト統合ビルド・公開後確認と母語話者による文体校閲は未実施。",
+      "translationHash": "861e79635b434bb30eb93f0d7d0a9b0bb63352a6d7c6744adcdcc3a158fbe137",
+      "sourceHash": "fcd1a9340ebc09291bc001994f209ed8461d874747fefe2e1f878b148e26fe6f"
+    },
+    "pt": {
+      "source": "index.ja.md",
+      "translation": "index.pt.md",
+      "status": "content_reviewed; isolated_build_render_and_links_passed; sitewide_build_publication_pending",
+      "reviewer": "Codex (AI)",
+      "reviewedAt": "2026-12-16",
+      "scope": "ポルトガル語版全体を原文と照合し、導入、図、Bezierの性質と整数中点丸め、塗り規則、被覆率、ヒンティング、LCDフィルター、sRGB/ガンマ説明を確認・修正。 2026-12-16: diagram-label repair, duplicate-reference cleanup where present, fresh isolated build and browser/link verification recorded.",
+      "remaining": "全サイト統合ビルド・公開後確認と母語話者による文体校閲は未実施。",
+      "translationHash": "61d5ef99098b8d3c8c1e5d97f0569c45df5f98d284d6c382918ca4b2362ac39c",
+      "sourceHash": "fcd1a9340ebc09291bc001994f209ed8461d874747fefe2e1f878b148e26fe6f"
+    },
+    "ru": {
+      "source": "index.ja.md",
+      "translation": "index.ru.md",
+      "status": "content_reviewed; isolated_build_render_and_links_passed; sitewide_build_publication_pending",
+      "reviewer": "Codex (AI)",
+      "reviewedAt": "2026-12-16",
+      "scope": "ロシア語版全文を原文と照合し、導入、図、凸包計算量、中点丸め、塗り規則と式、被覆率、任意ヒンティング、LCD係数と色変換を確認・修正。 2026-12-16: diagram-label repair, duplicate-reference cleanup where present, fresh isolated build and browser/link verification recorded.",
+      "remaining": "全サイト統合ビルド・公開後確認と母語話者による文体校閲は未実施。",
+      "translationHash": "6405406f082978668fc8b4d88423d5cbf21548758739c0955a767c736f3ac3dd",
+      "sourceHash": "fcd1a9340ebc09291bc001994f209ed8461d874747fefe2e1f878b148e26fe6f"
+    },
+    "ko": {
+      "source": "index.ja.md",
+      "translation": "index.ko.md",
+      "status": "content_reviewed; isolated_build_render_and_links_passed; sitewide_build_publication_pending",
+      "reviewer": "Codex (AI)",
+      "reviewedAt": "2026-12-16",
+      "scope": "韓国語版全文を照合し、凸包の計算量、ベンダー固定説明、見出しとSDF段落の破損を修正。 2026-12-16: diagram-label repair, duplicate-reference cleanup where present, fresh isolated build and browser/link verification recorded.",
+      "remaining": "全サイト統合ビルド・公開後確認と母語話者による文体校閲は未実施。",
+      "translationHash": "ebe6acf64890c1d61e20af1150ef2497d064072cb0dc9ea673073212474c42f3",
+      "sourceHash": "fcd1a9340ebc09291bc001994f209ed8461d874747fefe2e1f878b148e26fe6f"
+    },
+    "zh-cn": {
+      "source": "index.ja.md",
+      "translation": "index.zh-cn.md",
+      "status": "content_reviewed; isolated_build_render_and_links_passed; sitewide_build_publication_pending",
+      "reviewer": "Codex (AI)",
+      "reviewedAt": "2026-12-16",
+      "scope": "中国語簡体字版全文を照合し、凸包境界、G1/C1連続性、式、塗り規則、画素被覆、ヒンティング、色合成、SDF/Slug/Velloの説明と図を確認。 2026-12-16: diagram-label repair, duplicate-reference cleanup where present, fresh isolated build and browser/link verification recorded.",
+      "remaining": "全サイト統合ビルド・公開後確認と母語話者による文体校閲は未実施。",
+      "translationHash": "7ae762469eb69956076f45713a3fed6bc39c0fe9c6e560a3b01c656d7a51c814",
+      "sourceHash": "fcd1a9340ebc09291bc001994f209ed8461d874747fefe2e1f878b148e26fe6f"
+    },
+    "zh-tw": {
+      "source": "index.ja.md",
+      "translation": "index.zh-tw.md",
+      "status": "content_reviewed; isolated_build_render_and_links_passed; sitewide_build_publication_pending",
+      "reviewer": "Codex (AI)",
+      "reviewedAt": "2026-12-16",
+      "scope": "中国語繁体字版全文を照合し、凸包境界、G1/C1連続性、式、塗り規則、画素被覆、ヒンティング、色合成、SDF/Slug/Velloの重複と参考資料を整理。 2026-12-16: diagram-label repair, duplicate-reference cleanup where present, fresh isolated build and browser/link verification recorded.",
+      "remaining": "全サイト統合ビルド・公開後確認と母語話者による文体校閲は未実施。",
+      "translationHash": "27cbc21c689e7af0941bc8522a8f74801759d9ed18f8697c3a832985c84eb0f7",
+      "sourceHash": "fcd1a9340ebc09291bc001994f209ed8461d874747fefe2e1f878b148e26fe6f"
+    },
+    "es": {
+      "source": "index.ja.md",
+      "translation": "index.es.md",
+      "status": "content_reviewed; isolated_build_render_and_links_passed; sitewide_build_publication_pending",
+      "reviewer": "Codex (AI)",
+      "reviewedAt": "2026-12-16",
+      "scope": "翻訳全体を日本語原文と照合し、専門用語、数式、技術的断定、図と参考資料の対応を確認・修正。 2026-12-16: diagram-label repair, duplicate-reference cleanup where present, fresh isolated build and browser/link verification recorded.",
+      "remaining": "全サイト統合ビルド・公開後確認と母語話者による文体校閲は未実施。",
+      "translationHash": "d36e9b2f86c732a20b786433014185e866c65c373a06277682730a8a542a4e65",
+      "sourceHash": "fcd1a9340ebc09291bc001994f209ed8461d874747fefe2e1f878b148e26fe6f"
+    },
+    "fr": {
+      "source": "index.ja.md",
+      "translation": "index.fr.md",
+      "status": "content_reviewed; isolated_build_render_and_links_passed; sitewide_build_publication_pending",
+      "reviewer": "Codex (AI)",
+      "reviewedAt": "2026-12-16",
+      "scope": "翻訳全体を日本語原文と照合し、専門用語、数式、技術的断定、図と参考資料の対応を確認・修正。 2026-12-16: diagram-label repair, duplicate-reference cleanup where present, fresh isolated build and browser/link verification recorded.",
+      "remaining": "全サイト統合ビルド・公開後確認と母語話者による文体校閲は未実施。",
+      "translationHash": "d1edd611561617e1118a319fd0aa38bff9c12f7a0fc61680a721ee237e166fef",
+      "sourceHash": "fcd1a9340ebc09291bc001994f209ed8461d874747fefe2e1f878b148e26fe6f"
+    }
+  },
+  "renderChecks": {
+    "date": "2026-12-16",
+    "articleOnlyBuildExitCode": 0,
+    "localizedPages": 13,
+    "htmlLanguageAndHreflang": "13 routes generated; html lang matched; 14 unique hreflang values per route and all local targets present",
+    "browserVisualReview": "pending",
+    "fullSiteBuild": "stopped after approximately 8 GB memory use; not verified"
+  },
+  "updatedAt": "2026-12-16",
+  "buildEvidence": "docs/translation-review/post/font-rendering-bezier-curves-hinting-subpixel-antialiasing-signed-distance-fields/render-2026-12-16.json"
+}

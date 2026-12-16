@@ -1,6 +1,5 @@
 ---
 title: "Robert Floyd's Cycle-Finding Algorithm (Tortoise and Hare Algorithm)"
-date: "2026-09-24T19:44:38+09:00"
 image: "eyecatch.jpg"
 date: 2026-09-14T00:00:00+09:00
 description: "A detailed explanation of the famous 'Robert Floyd's cycle-finding algorithm (Tortoise and Hare Algorithm)' for detecting cycles in lists and graphs, featuring diagrams, mathematical proofs, and implementation in C++ and Rust."
@@ -17,13 +16,13 @@ slug: "floyds-cycle-finding"
 
 In computer science, it is extremely important to detect whether unexpected "cycles" exist within data structures to prevent infinite loops. One of the most elegant methods to solve this problem is **Floyd's cycle-finding algorithm**.
 
-Since this algorithm uses two pointers moving at different speeds (often pseudo-named "Hare" and "Tortoise"), it is also widely known as the **Tortoise and Hare Algorithm**.
+Since this algorithm uses [two pointers](https://kenji.blog/en/p/c-language-pointers-memory-management-stack-heap/) moving at different speeds (often pseudo-named "Hare" and "Tortoise"), it is also widely known as the **Tortoise and Hare Algorithm**.
 
 In this article, we will explain in detail the mechanism of this algorithm, its mathematical background, and concrete implementation examples using C++ and [Rust](https://kenji.blog/en/p/webassembly-wasm-current-future/).
 
 ## What is Cycle Detection?
 
-In a Singly Linked List or a state transition graph, a structure where tracing from a certain node eventually brings you back to a previously visited node is called a **cycle**.
+In a Singly Linked List or a [state transition graph](https://kenji.blog/en/p/tree-graph-data-structures-search-dfs-bfs-dijkstra/), a structure where tracing from a certain node eventually brings you back to a previously visited node is called a **cycle**.
 
 For example, consider the following linked list.
 
@@ -90,7 +89,7 @@ Therefore, the total length of the cycle is $C = y + z$.
 When the Tortoise and the Hare collide, their respective travel distances are as follows:
 
 - Tortoise's travel distance: $d_T = x + y$
-- Hare's travel distance: $d_H = x + y + kC$ (where $k$ is the number of times the Hare has completed the cycle)
+- Hare's travel distance: $d_H = x + y + kC$ (where $k \ge 1$ counts the additional full cycle lengths traveled by the Hare beyond the Tortoise)
 
 Since the Hare is moving twice as fast as the Tortoise, the following equation holds:
 
@@ -235,7 +234,7 @@ fn has_cycle(arr: &Vec<usize>, start_idx: usize) -> bool {
         if fast >= arr.len() { break; }
         fast = arr[fast];
         
-        // 衝突判定
+        // Check for a collision
         if slow == fast {
             return true;
         }
@@ -303,9 +302,9 @@ fn main() {
 
 This algorithm has very excellent performance characteristics.
 
-- **Time Complexity**: $O(N)$
-  The Hare moves at most $N$ steps before entering the cycle, and after entering the cycle, it moves at most cycle length $C$ steps before catching up with the Tortoise. Since $C \le N$, the total number of steps is linear.
-- **Space Complexity**: $O(1)$
+- **Time Complexity**: [$O(N)$](https://kenji.blog/en/p/time-space-complexity-big-o-notation-examples/)
+  Let $\mu$ be the number of nodes before the cycle entry and $C$ the cycle length, so the total number of nodes is $N = \mu + C$. Within at most $\mu$ iterations, the tortoise reaches the cycle, and the hare is already in it. Once both pointers are in the cycle, their relative position closes by one node per iteration, so they meet within at most $C$ more iterations. Thus the collision occurs within $\mu + C = N$ iterations, giving $O(N)$ time.
+- **Space Complexity**: [$O(1)$](https://kenji.blog/en/p/time-space-complexity-big-o-notation-examples/)
   Since there is no need to memorize visited nodes with a hash set and it is sufficient to maintain just two pointer variables, the additional memory usage is constant space.
 
 ## Other Applications
@@ -313,7 +312,7 @@ This algorithm has very excellent performance characteristics.
 Floyd's cycle-finding algorithm is applied to various algorithms, not just simple cycle detection in linked lists.
 
 1. **Pollard's $\rho$ (rho) algorithm**:
-   An algorithm that efficiently finds prime factors of large composite numbers by taking advantage of the fact that the output sequence of a random number generator enters a cycle. It is a powerful prime factorization algorithm also used in the field of cryptography.
+   Pollard’s rho iterates a function modulo $n$, producing a sequence in a finite state space that eventually becomes periodic. It combines cycle detection with a greatest-common-divisor check on differences between sequence values to find a nontrivial factor of a composite number. Floyd’s method can be used for the cycle detection ([Wolfram MathWorld](https://mathworld.wolfram.com/PollardRhoFactorizationMethod.html)).
 2. **Find the Duplicate Number**:
    For example, suppose you have an array with $N+1$ elements, and the value of each element is in the range from $1$ to $N$. According to the pigeonhole principle, at least one number is duplicated. By treating the elements in the array as "pointers to the next index", it can be applied to a method of finding the duplicate element as the starting point of a cycle, while keeping the array space at $O(1)$. It frequently appears in famous coding interview problems such as LeetCode.
    Specifically, when the array `nums` is given, the state transition is defined as `next_node = nums[current_node]`. The existence of a duplicate value means that there are transitions from multiple different indices to the same value (that is, the same next node), which forms the entrance to the cycle. Therefore, by applying the Tortoise and Hare algorithm as is, you can identify the duplicate value (the start of the cycle) with a time complexity of $O(N)$ and a space complexity of $O(1)$.

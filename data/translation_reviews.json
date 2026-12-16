@@ -28345,6 +28345,606 @@
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/finite-projective-planes-fano-plane-combinatorial-design-dobble-mathematics/review.json",
       "evidenceHash": "330b4ff0503ef23c1c740799668f521c9ec6a3ec81c85e34eb7dcda88adda6a5"
+    },
+    "post/firefighter-profession-career-civil-service-exam-rescue-tactics/index.en.md": {
+      "source": "post/firefighter-profession-career-civil-service-exam-rescue-tactics/index.md",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "de47773859f6e963c89a7b6717b5168e6b2111cc685282e364139ee9ec2cc86d",
+      "translationHash": "e3a4cc4e84b220a397b9c8d2809c7e33a96884b7221943dec23b524d118ba404",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/firefighter-profession-career-civil-service-exam-rescue-tactics/review.json",
+      "evidenceHash": "b3198933e8105f3b0bd9a4264164f09e94d8e37b42be6280dc9e1a7bf1aee55b"
+    },
+    "post/firefighter-profession-career-civil-service-exam-rescue-tactics/index.zh-cn.md": {
+      "source": "post/firefighter-profession-career-civil-service-exam-rescue-tactics/index.md",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "de47773859f6e963c89a7b6717b5168e6b2111cc685282e364139ee9ec2cc86d",
+      "translationHash": "349dd0b84ace3a924e76cc27ff8076126079241ae712f58d3ff2e9205154f8d0",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/firefighter-profession-career-civil-service-exam-rescue-tactics/review.json",
+      "evidenceHash": "b3198933e8105f3b0bd9a4264164f09e94d8e37b42be6280dc9e1a7bf1aee55b"
+    },
+    "post/firefighter-profession-career-civil-service-exam-rescue-tactics/index.es.md": {
+      "source": "post/firefighter-profession-career-civil-service-exam-rescue-tactics/index.md",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "de47773859f6e963c89a7b6717b5168e6b2111cc685282e364139ee9ec2cc86d",
+      "translationHash": "36bf805a5099e14f3992317c83c0080be509c40657b4682d31b5396d42f7d254",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/firefighter-profession-career-civil-service-exam-rescue-tactics/review.json",
+      "evidenceHash": "b3198933e8105f3b0bd9a4264164f09e94d8e37b42be6280dc9e1a7bf1aee55b"
+    },
+    "post/firefighter-profession-career-civil-service-exam-rescue-tactics/index.ko.md": {
+      "source": "post/firefighter-profession-career-civil-service-exam-rescue-tactics/index.md",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "de47773859f6e963c89a7b6717b5168e6b2111cc685282e364139ee9ec2cc86d",
+      "translationHash": "eca24762fe3bc0dc6575ab94ac2bb1330dfb0610ee0e9b12fae5f99511889e00",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/firefighter-profession-career-civil-service-exam-rescue-tactics/review.json",
+      "evidenceHash": "b3198933e8105f3b0bd9a4264164f09e94d8e37b42be6280dc9e1a7bf1aee55b"
+    },
+    "post/firefighter-profession-career-civil-service-exam-rescue-tactics/index.pt.md": {
+      "source": "post/firefighter-profession-career-civil-service-exam-rescue-tactics/index.md",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "de47773859f6e963c89a7b6717b5168e6b2111cc685282e364139ee9ec2cc86d",
+      "translationHash": "5d3f4cb3707fcc33d9fc4ab0c9c72d7569c1396426849192d90a51f46f3c12b8",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/firefighter-profession-career-civil-service-exam-rescue-tactics/review.json",
+      "evidenceHash": "b3198933e8105f3b0bd9a4264164f09e94d8e37b42be6280dc9e1a7bf1aee55b"
+    },
+    "post/firefighter-profession-career-civil-service-exam-rescue-tactics/index.zh-tw.md": {
+      "source": "post/firefighter-profession-career-civil-service-exam-rescue-tactics/index.md",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "de47773859f6e963c89a7b6717b5168e6b2111cc685282e364139ee9ec2cc86d",
+      "translationHash": "a81775c6bfae2b0da99d4e37b407f884148652e869e96cd573ea63fab5dbe7f8",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/firefighter-profession-career-civil-service-exam-rescue-tactics/review.json",
+      "evidenceHash": "b3198933e8105f3b0bd9a4264164f09e94d8e37b42be6280dc9e1a7bf1aee55b"
+    },
+    "post/firefighter-profession-career-civil-service-exam-rescue-tactics/index.hi.md": {
+      "source": "post/firefighter-profession-career-civil-service-exam-rescue-tactics/index.md",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "de47773859f6e963c89a7b6717b5168e6b2111cc685282e364139ee9ec2cc86d",
+      "translationHash": "4f2dca044513fcc34e7d9b0c1e6ef2712b7c7ce266baec644fedcb7b7bb1fb05",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/firefighter-profession-career-civil-service-exam-rescue-tactics/review.json",
+      "evidenceHash": "b3198933e8105f3b0bd9a4264164f09e94d8e37b42be6280dc9e1a7bf1aee55b"
+    },
+    "post/firefighter-profession-career-civil-service-exam-rescue-tactics/index.fr.md": {
+      "source": "post/firefighter-profession-career-civil-service-exam-rescue-tactics/index.md",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "de47773859f6e963c89a7b6717b5168e6b2111cc685282e364139ee9ec2cc86d",
+      "translationHash": "dd1a6d68e4ca9c97face8a2aa2f0e0ca17e8012522dabdda3082d8ee6a3cc096",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/firefighter-profession-career-civil-service-exam-rescue-tactics/review.json",
+      "evidenceHash": "b3198933e8105f3b0bd9a4264164f09e94d8e37b42be6280dc9e1a7bf1aee55b"
+    },
+    "post/firefighter-profession-career-civil-service-exam-rescue-tactics/index.de.md": {
+      "source": "post/firefighter-profession-career-civil-service-exam-rescue-tactics/index.md",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "de47773859f6e963c89a7b6717b5168e6b2111cc685282e364139ee9ec2cc86d",
+      "translationHash": "13e49733f8b3e510decd9f6727cd76be909975d17f2d1236ef5ab2c50f9a573c",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/firefighter-profession-career-civil-service-exam-rescue-tactics/review.json",
+      "evidenceHash": "b3198933e8105f3b0bd9a4264164f09e94d8e37b42be6280dc9e1a7bf1aee55b"
+    },
+    "post/firefighter-profession-career-civil-service-exam-rescue-tactics/index.ar.md": {
+      "source": "post/firefighter-profession-career-civil-service-exam-rescue-tactics/index.md",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "de47773859f6e963c89a7b6717b5168e6b2111cc685282e364139ee9ec2cc86d",
+      "translationHash": "ebb824b28cfbfbcb58e746ae4ff72aa254eb24fce24860632c37289a94e80694",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/firefighter-profession-career-civil-service-exam-rescue-tactics/review.json",
+      "evidenceHash": "b3198933e8105f3b0bd9a4264164f09e94d8e37b42be6280dc9e1a7bf1aee55b"
+    },
+    "post/firefighter-profession-career-civil-service-exam-rescue-tactics/index.ru.md": {
+      "source": "post/firefighter-profession-career-civil-service-exam-rescue-tactics/index.md",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "de47773859f6e963c89a7b6717b5168e6b2111cc685282e364139ee9ec2cc86d",
+      "translationHash": "63de0e37a87edfe2e11ebb7d0d51091ce99aeaad592bb1d06011cabe7fd507cd",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/firefighter-profession-career-civil-service-exam-rescue-tactics/review.json",
+      "evidenceHash": "b3198933e8105f3b0bd9a4264164f09e94d8e37b42be6280dc9e1a7bf1aee55b"
+    },
+    "post/firefighter-profession-career-civil-service-exam-rescue-tactics/index.id.md": {
+      "source": "post/firefighter-profession-career-civil-service-exam-rescue-tactics/index.md",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "de47773859f6e963c89a7b6717b5168e6b2111cc685282e364139ee9ec2cc86d",
+      "translationHash": "138ca9d7934a40c296f3d2f7742e76ea1e45404d4148433e143b7597ebf685b1",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/firefighter-profession-career-civil-service-exam-rescue-tactics/review.json",
+      "evidenceHash": "b3198933e8105f3b0bd9a4264164f09e94d8e37b42be6280dc9e1a7bf1aee55b"
+    },
+    "post/floyds-cycle-finding/index.ar.md": {
+      "source": "post/floyds-cycle-finding/index.md",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "424079edafedece9aa8d2fcce586799e9898f24251170821c9796ad1e59ea93c",
+      "translationHash": "23917fd1618cc2aae6b795c434a8ed431d74cdc479dc6c97bb41ff65dd842b2b",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/floyds-cycle-finding/review.json",
+      "evidenceHash": "17b9ee0698b5776f71fe08fca4be08906cd7c3a6f412b7b5ae2eb88a32168b13"
+    },
+    "post/floyds-cycle-finding/index.de.md": {
+      "source": "post/floyds-cycle-finding/index.md",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "424079edafedece9aa8d2fcce586799e9898f24251170821c9796ad1e59ea93c",
+      "translationHash": "b5e0f8fc420581ebeb6ca6e42e8976f88ea8c056abf0d456e5c761312dfea58b",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/floyds-cycle-finding/review.json",
+      "evidenceHash": "17b9ee0698b5776f71fe08fca4be08906cd7c3a6f412b7b5ae2eb88a32168b13"
+    },
+    "post/floyds-cycle-finding/index.en.md": {
+      "source": "post/floyds-cycle-finding/index.md",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "424079edafedece9aa8d2fcce586799e9898f24251170821c9796ad1e59ea93c",
+      "translationHash": "6c7b70c23544b849ae19fcaf0f12ecc1798fba3f0f383bcd2dd62a44f4c97437",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/floyds-cycle-finding/review.json",
+      "evidenceHash": "17b9ee0698b5776f71fe08fca4be08906cd7c3a6f412b7b5ae2eb88a32168b13"
+    },
+    "post/floyds-cycle-finding/index.es.md": {
+      "source": "post/floyds-cycle-finding/index.md",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "424079edafedece9aa8d2fcce586799e9898f24251170821c9796ad1e59ea93c",
+      "translationHash": "34744d89768721dd872a37099296ae1f6b7e58d3210749f7bc37c1501307c4a9",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/floyds-cycle-finding/review.json",
+      "evidenceHash": "17b9ee0698b5776f71fe08fca4be08906cd7c3a6f412b7b5ae2eb88a32168b13"
+    },
+    "post/floyds-cycle-finding/index.fr.md": {
+      "source": "post/floyds-cycle-finding/index.md",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "424079edafedece9aa8d2fcce586799e9898f24251170821c9796ad1e59ea93c",
+      "translationHash": "00449b701372bf2f4ddb7c1eb2e8f09c5a962f8ae66047293ee748e5e7ee79d5",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/floyds-cycle-finding/review.json",
+      "evidenceHash": "17b9ee0698b5776f71fe08fca4be08906cd7c3a6f412b7b5ae2eb88a32168b13"
+    },
+    "post/floyds-cycle-finding/index.hi.md": {
+      "source": "post/floyds-cycle-finding/index.md",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "424079edafedece9aa8d2fcce586799e9898f24251170821c9796ad1e59ea93c",
+      "translationHash": "80e90ead0f3e4a5145f6021d97753c70623f2170d0faad1d1e2271fe34267082",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/floyds-cycle-finding/review.json",
+      "evidenceHash": "17b9ee0698b5776f71fe08fca4be08906cd7c3a6f412b7b5ae2eb88a32168b13"
+    },
+    "post/floyds-cycle-finding/index.id.md": {
+      "source": "post/floyds-cycle-finding/index.md",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "424079edafedece9aa8d2fcce586799e9898f24251170821c9796ad1e59ea93c",
+      "translationHash": "7bd7fff84eae866ff371d197b762df2154852911f17f2ea4b5f50f03e73ee50c",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/floyds-cycle-finding/review.json",
+      "evidenceHash": "17b9ee0698b5776f71fe08fca4be08906cd7c3a6f412b7b5ae2eb88a32168b13"
+    },
+    "post/floyds-cycle-finding/index.ko.md": {
+      "source": "post/floyds-cycle-finding/index.md",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "424079edafedece9aa8d2fcce586799e9898f24251170821c9796ad1e59ea93c",
+      "translationHash": "6a7345d97130348d1b5087eabc2e9e6dd21ad650f9f44da10f209406174cc7ea",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/floyds-cycle-finding/review.json",
+      "evidenceHash": "17b9ee0698b5776f71fe08fca4be08906cd7c3a6f412b7b5ae2eb88a32168b13"
+    },
+    "post/floyds-cycle-finding/index.pt.md": {
+      "source": "post/floyds-cycle-finding/index.md",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "424079edafedece9aa8d2fcce586799e9898f24251170821c9796ad1e59ea93c",
+      "translationHash": "fb3849ed65cb1ac65a8edf961bf074dfa824bcae594267ac08782af1ee27e25e",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/floyds-cycle-finding/review.json",
+      "evidenceHash": "17b9ee0698b5776f71fe08fca4be08906cd7c3a6f412b7b5ae2eb88a32168b13"
+    },
+    "post/floyds-cycle-finding/index.ru.md": {
+      "source": "post/floyds-cycle-finding/index.md",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "424079edafedece9aa8d2fcce586799e9898f24251170821c9796ad1e59ea93c",
+      "translationHash": "e4bc6f7d3460bf53c945666bb7c2b0c39ce02012ba7f2d338d93370116d364ad",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/floyds-cycle-finding/review.json",
+      "evidenceHash": "17b9ee0698b5776f71fe08fca4be08906cd7c3a6f412b7b5ae2eb88a32168b13"
+    },
+    "post/floyds-cycle-finding/index.zh-cn.md": {
+      "source": "post/floyds-cycle-finding/index.md",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "424079edafedece9aa8d2fcce586799e9898f24251170821c9796ad1e59ea93c",
+      "translationHash": "6ea334caa756df43d09a22d38d2118ad980df24930a1538e4254e981b8935c8a",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/floyds-cycle-finding/review.json",
+      "evidenceHash": "17b9ee0698b5776f71fe08fca4be08906cd7c3a6f412b7b5ae2eb88a32168b13"
+    },
+    "post/floyds-cycle-finding/index.zh-tw.md": {
+      "source": "post/floyds-cycle-finding/index.md",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "424079edafedece9aa8d2fcce586799e9898f24251170821c9796ad1e59ea93c",
+      "translationHash": "838f6ed3d795d0c233ff29772ab78ce3742b4a10b385308eed918fc2ddc412f7",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/floyds-cycle-finding/review.json",
+      "evidenceHash": "17b9ee0698b5776f71fe08fca4be08906cd7c3a6f412b7b5ae2eb88a32168b13"
+    },
+    "post/font-rendering-bezier-curves-hinting-subpixel-antialiasing-signed-distance-fields/index.ar.md": {
+      "source": "post/font-rendering-bezier-curves-hinting-subpixel-antialiasing-signed-distance-fields/index.ja.md",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "fcd1a9340ebc09291bc001994f209ed8461d874747fefe2e1f878b148e26fe6f",
+      "translationHash": "72d5d74370f7560d649cea9cb9c352b3e885c5ead8c5c5583447820086f05c20",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/font-rendering-bezier-curves-hinting-subpixel-antialiasing-signed-distance-fields/review.json",
+      "evidenceHash": "c3bc953ab58ffb676d8a265b2c115ee7ac08961b95378a162ca16f8556307654"
+    },
+    "post/font-rendering-bezier-curves-hinting-subpixel-antialiasing-signed-distance-fields/index.de.md": {
+      "source": "post/font-rendering-bezier-curves-hinting-subpixel-antialiasing-signed-distance-fields/index.ja.md",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "fcd1a9340ebc09291bc001994f209ed8461d874747fefe2e1f878b148e26fe6f",
+      "translationHash": "6f425c4a0854e6b8767ed520786cc9a05961295d1a11adbd77ead10a0a88a65b",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/font-rendering-bezier-curves-hinting-subpixel-antialiasing-signed-distance-fields/review.json",
+      "evidenceHash": "c3bc953ab58ffb676d8a265b2c115ee7ac08961b95378a162ca16f8556307654"
+    },
+    "post/font-rendering-bezier-curves-hinting-subpixel-antialiasing-signed-distance-fields/index.en.md": {
+      "source": "post/font-rendering-bezier-curves-hinting-subpixel-antialiasing-signed-distance-fields/index.ja.md",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "fcd1a9340ebc09291bc001994f209ed8461d874747fefe2e1f878b148e26fe6f",
+      "translationHash": "216eced4b5d5143ee9f287597f6d2f26d905f40992d03727639f1f63038b3db1",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/font-rendering-bezier-curves-hinting-subpixel-antialiasing-signed-distance-fields/review.json",
+      "evidenceHash": "c3bc953ab58ffb676d8a265b2c115ee7ac08961b95378a162ca16f8556307654"
+    },
+    "post/font-rendering-bezier-curves-hinting-subpixel-antialiasing-signed-distance-fields/index.es.md": {
+      "source": "post/font-rendering-bezier-curves-hinting-subpixel-antialiasing-signed-distance-fields/index.ja.md",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "fcd1a9340ebc09291bc001994f209ed8461d874747fefe2e1f878b148e26fe6f",
+      "translationHash": "d36e9b2f86c732a20b786433014185e866c65c373a06277682730a8a542a4e65",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/font-rendering-bezier-curves-hinting-subpixel-antialiasing-signed-distance-fields/review.json",
+      "evidenceHash": "c3bc953ab58ffb676d8a265b2c115ee7ac08961b95378a162ca16f8556307654"
+    },
+    "post/font-rendering-bezier-curves-hinting-subpixel-antialiasing-signed-distance-fields/index.fr.md": {
+      "source": "post/font-rendering-bezier-curves-hinting-subpixel-antialiasing-signed-distance-fields/index.ja.md",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "fcd1a9340ebc09291bc001994f209ed8461d874747fefe2e1f878b148e26fe6f",
+      "translationHash": "d1edd611561617e1118a319fd0aa38bff9c12f7a0fc61680a721ee237e166fef",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/font-rendering-bezier-curves-hinting-subpixel-antialiasing-signed-distance-fields/review.json",
+      "evidenceHash": "c3bc953ab58ffb676d8a265b2c115ee7ac08961b95378a162ca16f8556307654"
+    },
+    "post/font-rendering-bezier-curves-hinting-subpixel-antialiasing-signed-distance-fields/index.hi.md": {
+      "source": "post/font-rendering-bezier-curves-hinting-subpixel-antialiasing-signed-distance-fields/index.ja.md",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "fcd1a9340ebc09291bc001994f209ed8461d874747fefe2e1f878b148e26fe6f",
+      "translationHash": "70c82eee5fc26c6df44147225d63dd0ff37b68129728241408134051a9f03150",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/font-rendering-bezier-curves-hinting-subpixel-antialiasing-signed-distance-fields/review.json",
+      "evidenceHash": "c3bc953ab58ffb676d8a265b2c115ee7ac08961b95378a162ca16f8556307654"
+    },
+    "post/font-rendering-bezier-curves-hinting-subpixel-antialiasing-signed-distance-fields/index.id.md": {
+      "source": "post/font-rendering-bezier-curves-hinting-subpixel-antialiasing-signed-distance-fields/index.ja.md",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "fcd1a9340ebc09291bc001994f209ed8461d874747fefe2e1f878b148e26fe6f",
+      "translationHash": "861e79635b434bb30eb93f0d7d0a9b0bb63352a6d7c6744adcdcc3a158fbe137",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/font-rendering-bezier-curves-hinting-subpixel-antialiasing-signed-distance-fields/review.json",
+      "evidenceHash": "c3bc953ab58ffb676d8a265b2c115ee7ac08961b95378a162ca16f8556307654"
+    },
+    "post/font-rendering-bezier-curves-hinting-subpixel-antialiasing-signed-distance-fields/index.ko.md": {
+      "source": "post/font-rendering-bezier-curves-hinting-subpixel-antialiasing-signed-distance-fields/index.ja.md",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "fcd1a9340ebc09291bc001994f209ed8461d874747fefe2e1f878b148e26fe6f",
+      "translationHash": "ebe6acf64890c1d61e20af1150ef2497d064072cb0dc9ea673073212474c42f3",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/font-rendering-bezier-curves-hinting-subpixel-antialiasing-signed-distance-fields/review.json",
+      "evidenceHash": "c3bc953ab58ffb676d8a265b2c115ee7ac08961b95378a162ca16f8556307654"
+    },
+    "post/font-rendering-bezier-curves-hinting-subpixel-antialiasing-signed-distance-fields/index.pt.md": {
+      "source": "post/font-rendering-bezier-curves-hinting-subpixel-antialiasing-signed-distance-fields/index.ja.md",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "fcd1a9340ebc09291bc001994f209ed8461d874747fefe2e1f878b148e26fe6f",
+      "translationHash": "61d5ef99098b8d3c8c1e5d97f0569c45df5f98d284d6c382918ca4b2362ac39c",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/font-rendering-bezier-curves-hinting-subpixel-antialiasing-signed-distance-fields/review.json",
+      "evidenceHash": "c3bc953ab58ffb676d8a265b2c115ee7ac08961b95378a162ca16f8556307654"
+    },
+    "post/font-rendering-bezier-curves-hinting-subpixel-antialiasing-signed-distance-fields/index.ru.md": {
+      "source": "post/font-rendering-bezier-curves-hinting-subpixel-antialiasing-signed-distance-fields/index.ja.md",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "fcd1a9340ebc09291bc001994f209ed8461d874747fefe2e1f878b148e26fe6f",
+      "translationHash": "6405406f082978668fc8b4d88423d5cbf21548758739c0955a767c736f3ac3dd",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/font-rendering-bezier-curves-hinting-subpixel-antialiasing-signed-distance-fields/review.json",
+      "evidenceHash": "c3bc953ab58ffb676d8a265b2c115ee7ac08961b95378a162ca16f8556307654"
+    },
+    "post/font-rendering-bezier-curves-hinting-subpixel-antialiasing-signed-distance-fields/index.zh-cn.md": {
+      "source": "post/font-rendering-bezier-curves-hinting-subpixel-antialiasing-signed-distance-fields/index.ja.md",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "fcd1a9340ebc09291bc001994f209ed8461d874747fefe2e1f878b148e26fe6f",
+      "translationHash": "7ae762469eb69956076f45713a3fed6bc39c0fe9c6e560a3b01c656d7a51c814",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/font-rendering-bezier-curves-hinting-subpixel-antialiasing-signed-distance-fields/review.json",
+      "evidenceHash": "c3bc953ab58ffb676d8a265b2c115ee7ac08961b95378a162ca16f8556307654"
+    },
+    "post/font-rendering-bezier-curves-hinting-subpixel-antialiasing-signed-distance-fields/index.zh-tw.md": {
+      "source": "post/font-rendering-bezier-curves-hinting-subpixel-antialiasing-signed-distance-fields/index.ja.md",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "fcd1a9340ebc09291bc001994f209ed8461d874747fefe2e1f878b148e26fe6f",
+      "translationHash": "27cbc21c689e7af0941bc8522a8f74801759d9ed18f8697c3a832985c84eb0f7",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/font-rendering-bezier-curves-hinting-subpixel-antialiasing-signed-distance-fields/review.json",
+      "evidenceHash": "c3bc953ab58ffb676d8a265b2c115ee7ac08961b95378a162ca16f8556307654"
+    },
+    "post/fractal-dimension-hausdorff-measure/index.ar.md": {
+      "source": "post/fractal-dimension-hausdorff-measure/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "06b556729401524f423f5d4e409e6d60a1b9aceab2cdcb6c2dbafe3e1d9c1dee",
+      "translationHash": "bda217396aa507cc0fafbfce3b0fb28c2266538cfb063e4f7db7489c8b0879e0",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/fractal-dimension-hausdorff-measure/review.json",
+      "evidenceHash": "44410f421a9f9366ec81ffb40c4783c4757df9c730aeb827c547eb303df0b52f"
+    },
+    "post/fractal-dimension-hausdorff-measure/index.hi.md": {
+      "source": "post/fractal-dimension-hausdorff-measure/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "06b556729401524f423f5d4e409e6d60a1b9aceab2cdcb6c2dbafe3e1d9c1dee",
+      "translationHash": "f548f84ff735889905149f89bc0fb3a99141934262e9ee9c9e2dab5c8fc10259",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/fractal-dimension-hausdorff-measure/review.json",
+      "evidenceHash": "44410f421a9f9366ec81ffb40c4783c4757df9c730aeb827c547eb303df0b52f"
+    },
+    "post/fractal-dimension-hausdorff-measure/index.id.md": {
+      "source": "post/fractal-dimension-hausdorff-measure/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "06b556729401524f423f5d4e409e6d60a1b9aceab2cdcb6c2dbafe3e1d9c1dee",
+      "translationHash": "cb3edbd343b00ecd368347941562977c0fb9129aa983f4473eaf67d500e3e024",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/fractal-dimension-hausdorff-measure/review.json",
+      "evidenceHash": "44410f421a9f9366ec81ffb40c4783c4757df9c730aeb827c547eb303df0b52f"
+    },
+    "post/fractal-dimension-hausdorff-measure/index.ko.md": {
+      "source": "post/fractal-dimension-hausdorff-measure/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "06b556729401524f423f5d4e409e6d60a1b9aceab2cdcb6c2dbafe3e1d9c1dee",
+      "translationHash": "ab9162f333ad877d9c521c40583651198221cb7fc6c675c8ec334e3143823ffe",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/fractal-dimension-hausdorff-measure/review.json",
+      "evidenceHash": "44410f421a9f9366ec81ffb40c4783c4757df9c730aeb827c547eb303df0b52f"
+    },
+    "post/fractal-dimension-hausdorff-measure/index.en.md": {
+      "source": "post/fractal-dimension-hausdorff-measure/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "06b556729401524f423f5d4e409e6d60a1b9aceab2cdcb6c2dbafe3e1d9c1dee",
+      "translationHash": "cf29aa6beff9b3f16aaebce53e500fc046904cc983df8f83720eb00ded2f93a5",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/fractal-dimension-hausdorff-measure/review.json",
+      "evidenceHash": "44410f421a9f9366ec81ffb40c4783c4757df9c730aeb827c547eb303df0b52f"
+    },
+    "post/fractal-dimension-hausdorff-measure/index.de.md": {
+      "source": "post/fractal-dimension-hausdorff-measure/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "06b556729401524f423f5d4e409e6d60a1b9aceab2cdcb6c2dbafe3e1d9c1dee",
+      "translationHash": "c0b122fe36c637e02a385fa0fbf0319767ed3fde8749a2ce0ed2172a5506ce72",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/fractal-dimension-hausdorff-measure/review.json",
+      "evidenceHash": "44410f421a9f9366ec81ffb40c4783c4757df9c730aeb827c547eb303df0b52f"
+    },
+    "post/fractal-dimension-hausdorff-measure/index.es.md": {
+      "source": "post/fractal-dimension-hausdorff-measure/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "06b556729401524f423f5d4e409e6d60a1b9aceab2cdcb6c2dbafe3e1d9c1dee",
+      "translationHash": "cf1f7611df3a4ad8f0cb7afe77e7744b2a0bdd86c119c69153f71b8d39735e83",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/fractal-dimension-hausdorff-measure/review.json",
+      "evidenceHash": "44410f421a9f9366ec81ffb40c4783c4757df9c730aeb827c547eb303df0b52f"
+    },
+    "post/fractal-dimension-hausdorff-measure/index.fr.md": {
+      "source": "post/fractal-dimension-hausdorff-measure/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "06b556729401524f423f5d4e409e6d60a1b9aceab2cdcb6c2dbafe3e1d9c1dee",
+      "translationHash": "79153689e7edbaa363b499fb4356ce08ff13dbb75478abb02c05f41d57ba47f4",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/fractal-dimension-hausdorff-measure/review.json",
+      "evidenceHash": "44410f421a9f9366ec81ffb40c4783c4757df9c730aeb827c547eb303df0b52f"
+    },
+    "post/fractal-dimension-hausdorff-measure/index.pt.md": {
+      "source": "post/fractal-dimension-hausdorff-measure/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "06b556729401524f423f5d4e409e6d60a1b9aceab2cdcb6c2dbafe3e1d9c1dee",
+      "translationHash": "64232ee23b1962356c826dae9b9b34d37a6ceac05f80ae54e65bb40c44c81e34",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/fractal-dimension-hausdorff-measure/review.json",
+      "evidenceHash": "44410f421a9f9366ec81ffb40c4783c4757df9c730aeb827c547eb303df0b52f"
+    },
+    "post/fractal-dimension-hausdorff-measure/index.ru.md": {
+      "source": "post/fractal-dimension-hausdorff-measure/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "06b556729401524f423f5d4e409e6d60a1b9aceab2cdcb6c2dbafe3e1d9c1dee",
+      "translationHash": "9b75dc1188a1e1ae23b99e7bebff79c1f82a59bc537ae662b7a426cdc1db6529",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/fractal-dimension-hausdorff-measure/review.json",
+      "evidenceHash": "44410f421a9f9366ec81ffb40c4783c4757df9c730aeb827c547eb303df0b52f"
+    },
+    "post/fractal-dimension-hausdorff-measure/index.zh-cn.md": {
+      "source": "post/fractal-dimension-hausdorff-measure/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "06b556729401524f423f5d4e409e6d60a1b9aceab2cdcb6c2dbafe3e1d9c1dee",
+      "translationHash": "8986d8852fd9e2798814b5c647e4375a55f5e6ef9b2e341e8e7f1801388c4a7a",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/fractal-dimension-hausdorff-measure/review.json",
+      "evidenceHash": "44410f421a9f9366ec81ffb40c4783c4757df9c730aeb827c547eb303df0b52f"
+    },
+    "post/fractal-dimension-hausdorff-measure/index.zh-tw.md": {
+      "source": "post/fractal-dimension-hausdorff-measure/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "06b556729401524f423f5d4e409e6d60a1b9aceab2cdcb6c2dbafe3e1d9c1dee",
+      "translationHash": "2adbe5ee4fc78dcf849ec32278b059be39f97ac1366da44d64e5c00b1a5366fc",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/fractal-dimension-hausdorff-measure/review.json",
+      "evidenceHash": "44410f421a9f9366ec81ffb40c4783c4757df9c730aeb827c547eb303df0b52f"
+    },
+    "post/tree-graph-data-structures-search-dfs-bfs-dijkstra/index.en.md": {
+      "source": "post/tree-graph-data-structures-search-dfs-bfs-dijkstra/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "3c322562c0e0b0bf233a1a4f5037c83c2b502329f803a198ded5ac23bbad0eb6",
+      "translationHash": "9324de86f33642357cd8e2da9cc3f04d8b0b5f8ab69fb4d1fa4034b287e34649",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/tree-graph-data-structures-search-dfs-bfs-dijkstra/review.json",
+      "evidenceHash": "083901a6a2a510e34a5df20eae3ee9d07576e448af8c484fae33af0769ad4245"
+    },
+    "post/tree-graph-data-structures-search-dfs-bfs-dijkstra/index.ar.md": {
+      "source": "post/tree-graph-data-structures-search-dfs-bfs-dijkstra/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "3c322562c0e0b0bf233a1a4f5037c83c2b502329f803a198ded5ac23bbad0eb6",
+      "translationHash": "a8576e4174a08b308a66fff63c6d6d039ba208671c30ef35684ea703a9fcad39",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/tree-graph-data-structures-search-dfs-bfs-dijkstra/review.json",
+      "evidenceHash": "083901a6a2a510e34a5df20eae3ee9d07576e448af8c484fae33af0769ad4245"
+    },
+    "post/tree-graph-data-structures-search-dfs-bfs-dijkstra/index.de.md": {
+      "source": "post/tree-graph-data-structures-search-dfs-bfs-dijkstra/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "3c322562c0e0b0bf233a1a4f5037c83c2b502329f803a198ded5ac23bbad0eb6",
+      "translationHash": "2772c97b75901ad5f77027a8eab6877afa2c6311068f97cabea0c286cdd3bc00",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/tree-graph-data-structures-search-dfs-bfs-dijkstra/review.json",
+      "evidenceHash": "083901a6a2a510e34a5df20eae3ee9d07576e448af8c484fae33af0769ad4245"
+    },
+    "post/tree-graph-data-structures-search-dfs-bfs-dijkstra/index.es.md": {
+      "source": "post/tree-graph-data-structures-search-dfs-bfs-dijkstra/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "3c322562c0e0b0bf233a1a4f5037c83c2b502329f803a198ded5ac23bbad0eb6",
+      "translationHash": "d9d0e58bb4838569aa9c91eeda14a96607a0c9438e747ae28427f5e79d4bb374",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/tree-graph-data-structures-search-dfs-bfs-dijkstra/review.json",
+      "evidenceHash": "083901a6a2a510e34a5df20eae3ee9d07576e448af8c484fae33af0769ad4245"
+    },
+    "post/tree-graph-data-structures-search-dfs-bfs-dijkstra/index.fr.md": {
+      "source": "post/tree-graph-data-structures-search-dfs-bfs-dijkstra/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "3c322562c0e0b0bf233a1a4f5037c83c2b502329f803a198ded5ac23bbad0eb6",
+      "translationHash": "dc9aed77fc5f823cbcd7fca08849b68a3498a7956f3e36d92ea00da3d0e321e4",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/tree-graph-data-structures-search-dfs-bfs-dijkstra/review.json",
+      "evidenceHash": "083901a6a2a510e34a5df20eae3ee9d07576e448af8c484fae33af0769ad4245"
+    },
+    "post/tree-graph-data-structures-search-dfs-bfs-dijkstra/index.hi.md": {
+      "source": "post/tree-graph-data-structures-search-dfs-bfs-dijkstra/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "3c322562c0e0b0bf233a1a4f5037c83c2b502329f803a198ded5ac23bbad0eb6",
+      "translationHash": "f57b2510d8a95e3a20dd3f3c38e6e0d729fe2be036f93ae02e18436b7769938b",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/tree-graph-data-structures-search-dfs-bfs-dijkstra/review.json",
+      "evidenceHash": "083901a6a2a510e34a5df20eae3ee9d07576e448af8c484fae33af0769ad4245"
+    },
+    "post/tree-graph-data-structures-search-dfs-bfs-dijkstra/index.id.md": {
+      "source": "post/tree-graph-data-structures-search-dfs-bfs-dijkstra/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "3c322562c0e0b0bf233a1a4f5037c83c2b502329f803a198ded5ac23bbad0eb6",
+      "translationHash": "df0b151336547740573926e773ae65d1a291c7ba943b7cc871848ff1d034c0df",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/tree-graph-data-structures-search-dfs-bfs-dijkstra/review.json",
+      "evidenceHash": "083901a6a2a510e34a5df20eae3ee9d07576e448af8c484fae33af0769ad4245"
+    },
+    "post/tree-graph-data-structures-search-dfs-bfs-dijkstra/index.ko.md": {
+      "source": "post/tree-graph-data-structures-search-dfs-bfs-dijkstra/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "3c322562c0e0b0bf233a1a4f5037c83c2b502329f803a198ded5ac23bbad0eb6",
+      "translationHash": "73e9566987066bcae72ae42118b71ed2e7cc3fe17388804ddfd205841a17c587",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/tree-graph-data-structures-search-dfs-bfs-dijkstra/review.json",
+      "evidenceHash": "083901a6a2a510e34a5df20eae3ee9d07576e448af8c484fae33af0769ad4245"
+    },
+    "post/tree-graph-data-structures-search-dfs-bfs-dijkstra/index.pt.md": {
+      "source": "post/tree-graph-data-structures-search-dfs-bfs-dijkstra/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "3c322562c0e0b0bf233a1a4f5037c83c2b502329f803a198ded5ac23bbad0eb6",
+      "translationHash": "5b98235852ae86509fa860840cdcae86e0adc4f6667d9e3124705bfbedd7fda6",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/tree-graph-data-structures-search-dfs-bfs-dijkstra/review.json",
+      "evidenceHash": "083901a6a2a510e34a5df20eae3ee9d07576e448af8c484fae33af0769ad4245"
+    },
+    "post/tree-graph-data-structures-search-dfs-bfs-dijkstra/index.ru.md": {
+      "source": "post/tree-graph-data-structures-search-dfs-bfs-dijkstra/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "3c322562c0e0b0bf233a1a4f5037c83c2b502329f803a198ded5ac23bbad0eb6",
+      "translationHash": "69635030e16098e2bb2eedd9085a280387395e57db14a76e2a7a116c96adfbf4",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/tree-graph-data-structures-search-dfs-bfs-dijkstra/review.json",
+      "evidenceHash": "083901a6a2a510e34a5df20eae3ee9d07576e448af8c484fae33af0769ad4245"
+    },
+    "post/tree-graph-data-structures-search-dfs-bfs-dijkstra/index.zh-cn.md": {
+      "source": "post/tree-graph-data-structures-search-dfs-bfs-dijkstra/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "3c322562c0e0b0bf233a1a4f5037c83c2b502329f803a198ded5ac23bbad0eb6",
+      "translationHash": "8a0b0c3082bc8400db5fefe4432779e29ad2344abc04bb073838766b2f687ada",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/tree-graph-data-structures-search-dfs-bfs-dijkstra/review.json",
+      "evidenceHash": "083901a6a2a510e34a5df20eae3ee9d07576e448af8c484fae33af0769ad4245"
+    },
+    "post/tree-graph-data-structures-search-dfs-bfs-dijkstra/index.zh-tw.md": {
+      "source": "post/tree-graph-data-structures-search-dfs-bfs-dijkstra/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "3c322562c0e0b0bf233a1a4f5037c83c2b502329f803a198ded5ac23bbad0eb6",
+      "translationHash": "8cd9f0ddaa5ad3ac7c3a63531f5745cb24f6f1b46987d523418ae7a11d34b1e9",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/tree-graph-data-structures-search-dfs-bfs-dijkstra/review.json",
+      "evidenceHash": "083901a6a2a510e34a5df20eae3ee9d07576e448af8c484fae33af0769ad4245"
     }
   }
 }

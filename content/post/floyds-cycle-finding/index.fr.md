@@ -1,6 +1,5 @@
 ---
 title: "Algorithme de détection de cycle de Robert Floyd (Algorithme du lièvre et de la tortue)"
-date: "2026-09-24T19:44:38+09:00"
 image: "eyecatch.jpg"
 date: 2026-09-14T00:00:00+09:00
 description: "Une explication détaillée de l'« Algorithme de détection de cycle de Robert Floyd (Algorithme du lièvre et de la tortue) », un algorithme célèbre pour détecter des cycles dans les listes et les graphes, illustrée par des schémas, des formules mathématiques et des implémentations en C++ et Rust."
@@ -17,13 +16,13 @@ slug: "floyds-cycle-finding"
 
 En informatique, il est extrêmement important de détecter la présence d'un éventuel « cycle » inattendu dans une structure de données afin d'éviter les boucles infinies. L'une des méthodes les plus élégantes pour résoudre ce problème est l'**algorithme de détection de cycle de Robert Floyd** (Floyd's cycle-finding algorithm).
 
-Cet algorithme utilise deux pointeurs qui se déplacent à des vitesses différentes (souvent appelés le « lièvre » et la « tortue ») et est donc largement connu sous le nom d'**algorithme du lièvre et de la tortue** (Tortoise and Hare Algorithm).
+Cet algorithme utilise [deux pointeurs](https://kenji.blog/fr/p/c-language-pointers-memory-management-stack-heap/) qui se déplacent à des vitesses différentes (souvent appelés le « lièvre » et la « tortue ») et est donc largement connu sous le nom d'**algorithme du lièvre et de la tortue** (Tortoise and Hare Algorithm).
 
 Cet article explique en détail le fonctionnement de cet algorithme, ses fondements mathématiques, ainsi que des exemples concrets d'implémentation en C++ et en [Rust](https://kenji.blog/fr/p/webassembly-wasm-current-future/).
 
 ## Qu'est-ce que la détection de cycle ?
 
-Dans une liste chaînée simple (Singly Linked List) ou un graphe de transition d'états, si l'on parcourt les nœuds à partir d'un certain point et que l'on atteint de nouveau un nœud déjà visité, cette structure forme ce qu'on appelle un **cycle**.
+Dans une liste chaînée simple (Singly Linked List) ou un [graphe de transition d'états](https://kenji.blog/fr/p/tree-graph-data-structures-search-dfs-bfs-dijkstra/), si l'on parcourt les nœuds à partir d'un certain point et que l'on atteint de nouveau un nœud déjà visité, cette structure forme ce qu'on appelle un **cycle**.
 
 Prenons l'exemple de la liste chaînée ci-dessous.
 
@@ -90,7 +89,7 @@ Par conséquent, la longueur totale du cycle est $C = y + z$.
 Lorsque la tortue et le lièvre entrent en collision, leurs distances parcourues sont les suivantes :
 
 - Distance de la tortue : $d_T = x + y$
-- Distance du lièvre : $d_H = x + y + kC$ ($k$ étant le nombre de tours de cycle effectués par le lièvre)
+- Distance du lièvre : $d_H = x + y + kC$ ($k \ge 1$ indique le nombre de longueurs complètes du cycle parcourues en plus par le lièvre par rapport à la tortue)
 
 Puisque le lièvre se déplace deux fois plus vite que la tortue, l'équation suivante est vérifiée :
 
@@ -303,9 +302,9 @@ fn main() {
 
 Cet algorithme présente de très bonnes caractéristiques de performance.
 
-- **Complexité temporelle** : $O(N)$
-  Le lièvre se déplace au maximum de $N$ étapes avant d'entrer dans le cycle, et une fois dans le cycle, il effectue au maximum $C$ (la longueur du cycle) étapes avant de rattraper la tortue. Comme $C \le N$, le nombre total d'étapes reste en temps linéaire.
-- **Complexité spatiale** : $O(1)$
+- **Complexité temporelle** : [$O(N)$](https://kenji.blog/fr/p/time-space-complexity-big-o-notation-examples/)
+  Soit $\mu$ le nombre de nœuds avant l’entrée dans le cycle et $C$ la longueur du cycle ; le nombre total de nœuds est donc $N = \mu + C$. La tortue atteint le cycle en au plus $\mu$ itérations ; à ce moment-là, le lièvre s’y trouve déjà. Une fois les deux pointeurs dans le cycle, leur écart relatif diminue d’un nœud à chaque itération : ils se rencontrent donc en au plus $C$ itérations supplémentaires. La collision survient ainsi en au plus $\mu + C = N$ itérations, soit un temps de $O(N)$.
+- **Complexité spatiale** : [$O(1)$](https://kenji.blog/fr/p/time-space-complexity-big-o-notation-examples/)
   Il n'est pas nécessaire de stocker les nœuds visités dans une structure comme un ensemble de hachage. Seuls deux pointeurs doivent être maintenus, ce qui limite l'utilisation de mémoire supplémentaire à un espace constant.
 
 ## Autres applications
@@ -313,7 +312,7 @@ Cet algorithme présente de très bonnes caractéristiques de performance.
 L'algorithme de détection de cycle de Floyd ne se limite pas aux listes chaînées, mais est également appliqué à d'autres algorithmes.
 
 1. **L'algorithme de factorisation rho ($\rho$) de Pollard** :
-   C'est un algorithme pour trouver efficacement les facteurs premiers d'un grand nombre composite, en exploitant le fait que la séquence de sortie d'un générateur de nombres aléatoires finit par entrer dans un cycle. Il s'agit d'un puissant algorithme de factorisation, très utilisé en cryptographie.
+   La méthode rho de Pollard itère une fonction modulo $n$, ce qui produit une suite dans un espace d’états fini qui devient finalement périodique. Elle combine la détection du cycle et le calcul du plus grand commun diviseur entre $n$ et la différence de deux termes de la suite afin de trouver un facteur non trivial d’un nombre composé. La méthode de Floyd peut servir à détecter le cycle ([Wolfram MathWorld](https://mathworld.wolfram.com/PollardRhoFactorizationMethod.html)).
 2. **Détection du nombre dupliqué (Find the Duplicate Number)** :
    Supposons par exemple qu'il existe un tableau de taille $N+1$ dont les éléments sont compris entre $1$ et $N$. D'après le principe des tiroirs de Dirichlet (ou principe des pigeons), au moins un nombre est dupliqué en double. En considérant les éléments du tableau comme des « pointeurs vers l'indice suivant », on peut conserver une complexité spatiale de $O(1)$ et détecter le doublon en cherchant le point de départ du cycle. C'est un exercice fréquent dans les entretiens de programmation sur LeetCode, etc.
    Concrètement, si on a un tableau `nums`, la transition d'état est définie par `next_node = nums[current_node]`. La présence d'une valeur dupliquée signifie qu'il y a des transitions menant à la même valeur (donc au même nœud suivant) à partir d'indices différents, formant l'entrée du cycle. Ainsi, en appliquant directement l'algorithme du lièvre et de la tortue, on peut déterminer la valeur dupliquée (le point de départ du cycle) avec une complexité temporelle $O(N)$ et spatiale $O(1)$.

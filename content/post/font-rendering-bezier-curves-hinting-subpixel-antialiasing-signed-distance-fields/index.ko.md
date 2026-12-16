@@ -1,6 +1,6 @@
 ---
 title: "작은 글씨는 왜 뭉개지지 않고 선명하게 읽힐까: 폰트 렌더링, 베지어 곡선, 힌팅 가상머신과 서브픽셀 안티에일리어싱의 수학"
-description: "12×12 픽셀의 좁은 격자 안에 복잡한 한자와 정교한 세리프 글꼴을 선명하게 그려내는 현대 폰트 렌더링의 수리와 시스템 공학: 번스타인 기저 다항식, 2차 및 3차 베지어 곡선, 드 카스텔조 분할 알고리즘, 비제로 와인딩 규칙과 해석적 사다리꼴 면적 적분, TrueType 스택 기반 힌팅 가상머신(VM), ClearType 5탭 FIR 서브픽셀 필터와 감마 보정 선형 블렌딩, 그리고 GPU 시대의 MSDF와 Slug 셰이더까지 완벽 해설."
+description: "베지어 윤곽, 래스터화, 선택적 TrueType 힌팅, LCD 서브픽셀 필터링, 색 합성과 SDF·MSDF 및 GPU 렌더링의 특성과 한계를 설명합니다."
 slug: "font-rendering-bezier-curves-hinting-subpixel-antialiasing-signed-distance-fields"
 date: "2026-10-18T08:00:00+09:00"
 image: "eyecatch.jpg"
@@ -16,13 +16,11 @@ math: true
 draft: false
 ---
 
-지금 여러분이 읽고 있는 화면 속 글자를 고배율 돋보기로 확대해 본다고 상상해 보자. 일반적인 데스크톱 모니터($96\,\text{DPI}$)에서 본문 크기로 흔히 쓰이는 $12\,\text{px}$($9\,\text{pt}$)이라는 글자 틀은 가로 $12$개, 세로 $12$개, 합쳐서 고작 $144$개의 미세한 정사각형 픽셀들로 이루어진 작은 체스판에 불과하다.
+작은 글자를 표시할 때는 가는 획이 픽셀 격자에서 위치에 따라 다르게 덮이거나, 사라지거나, 서로 붙을 수 있다. 렌더러는 글꼴과 표시 장치에 따라 윤곽 처리, 선택적 힌팅, 안티앨리어싱을 조합해 가독성과 형태 충실도의 균형을 잡는다. 명목 글자 크기가 모든 글리프의 경계 상자가 같은 크기의 정사각형이라는 뜻은 아니다.
 
-하지만 이 협소한 $12 \times 12$ 격자 위에 운영체제는 29획의 한자 ‘鬱’이나 복잡한 한글 음절(‘뷁’, ‘쓩’), 혹은 정교한 라틴 소문자 세리프 ‘`g`’와 세 개의 수직 줄기(Stem)가 나란히 서 있는 ‘`m`’을 매초 수만 글자씩 실시간으로 그려낸다. 놀랍게도 모든 수직 획은 균일한 굵기와 진하기를 유지하며, 촘촘한 수평 획들은 서로 엉겨 붙어 검은 덩어리로 뭉개지지도 않고 픽셀 사이의 빈틈으로 빠져 증발(Dropout)하지도 않는다. 대각선과 곡선에서는 계단 현상(Jaggies)조차 찾아볼 수 없다.
+폰트 렌더링이 샘플링의 한계를 없애는 것은 아니다. 이 글은 곡선 기하, 래스터화와 GPU 방식의 대표적인 기법을 다루며, 실제 처리는 글꼴, 렌더러, 설정과 디스플레이에 따라 달라진다.
 
-<strong>정보이론</strong>과 <strong>디지털 신호처리(DSP)</strong>의 관점에서 볼 때, 이는 <strong>나이퀴스트-섀넌 표본화 정리(Nyquist-Shannon Sampling Theorem)</strong>의 물리적 한계를 정면으로 돌파한 공학적 기적에 가깝다. 만약 고해상도 마스터 디자인을 단순한 기하학적 축소만으로 $12 \times 12$ 이산 격자에 사영한다면, 나이퀴스트 주파수를 초과하는 고주파 공간 성분들이 심각한 에일리어싱(Aliasing)을 일으켜 글자는 판독 불가능한 회색 얼룩으로 붕괴하고 말 것이다.
 
-우리가 매일 당연하게 누리는 ‘작고 선명한 텍스트’의 이면에는 반세기에 걸쳐 축적된 컴퓨터 과학의 정수가 집약되어 있다. 본고에서는 `.ttf` 및 `.otf` 폰트 파일 내부의 수학적 곡선이 디스플레이의 RGB 서브픽셀 발광 휘도로 변환되기까지의 전 파이프라인을 엄밀한 수식과 함께 해부한다.
 
 ---
 
@@ -34,19 +32,19 @@ draft: false
 
 ```mermaid
 flowchart TD
-    A["OpenType 폰트 파일 (.ttf / .otf)<br/>SFNT 테이블: head, cmap, GSUB/GPOS, glyf 또는 CFF"] --> B["1. 텍스트 셰이핑 (HarfBuzz / DirectWrite / CoreText)<br/>Unicode 코드포인트 → 글리프 ID 및 배치 좌표 결정"]
-    B --> C["2. 외곽선 추출 및 아핀 변환<br/>마스터 좌표계 (2048 upem)에서 목표 PPEM 픽셀 격자로 스케일링"]
-    C --> D["3. 그리드 피팅 / 힌팅 실행 (Hinting)<br/>TrueType VM 바이트코드 (fpgm, prep, cvt) 또는 FreeType 오토힌터<br/>제어점을 정수 픽셀 경계에 스냅하여 획 굵기 균일화"]
-    D --> E["4. 곡선 평탄화 및 스캔라인 위상 판정<br/>드 카스텔조 분할 / 왕의 공식 + 비제로 와인딩 규칙"]
-    E --> F["5. 해석적 사다리꼴 면적 적분 및 서브픽셀 필터링<br/>수평 3배 오버샘플링 + 5탭 FIR 저역통과 필터 (ClearType)"]
-    F --> G["6. 감마 보정 선형 광 공간 알파 블렌딩<br/>sRGB → 선형 휘도 공간 합성 → 프레임버퍼 출력"]
+    A["OpenType 글꼴 파일<br/>(.ttf 또는 .otf)"] --> B["① 텍스트 셰이핑<br/>Unicode → 글리프 ID<br/>및 배치"]
+    B --> C["② 윤곽 추출과 크기 조정<br/>EM → 픽셀 격자"]
+    C --> D["③ 선택적 힌팅<br/>글꼴과 렌더러에 따라 다름"]
+    D --> E["④ 곡선 래스터화<br/>곡선 근사와 채우기 규칙"]
+    E --> F["⑤ 픽셀 커버리지<br/>그레이스케일 또는 LCD"]
+    F --> G["⑥ 색 합성과 출력<br/>색 관리에 따라 다름"]
 ```
 
 ---
 
 ## 2. 외곽선 폰트의 계산기하학: 번스타인 기저 다항식과 베지어 곡선
 
-### 번스타인 기저의 4대 수학적 불변성
+### 번스타인 기저의 일반적인 성질
 
 일반적인 멱기저 다항식 $y = a_3 x^3 + a_2 x^2 + a_1 x + a_0$는 수직 접선($dx = 0$)을 표현할 수 없고 회전 변환에 수치적으로 불안정하다. 시트로엥의 <strong>Paul de Casteljau(1959)</strong>와 르노의 <strong>Pierre Bézier(1962)</strong>는 $n+1$개의 제어점 $\mathbf{P}_0, \dots, \mathbf{P}_n \in \mathbb{R}^2$과 <strong>번스타인 기저 다항식(Bernstein Basis Polynomials)</strong> $B_{i,n}(t)$의 선형 결합으로 매개변수 곡선을 정의했다:
 
@@ -55,7 +53,7 @@ $$\mathbf{B}_n(t) = \sum_{i=0}^{n} B_{i,n}(t)\,\mathbf{P}_i, \qquad B_{i,n}(t) =
 1. <strong>비음수성과 1의 분할(Partition of Unity)에 의한 볼록 껍질 성질(Convex Hull Property)</strong>:
    $t \in [0, 1]$에서 $B_{i,n}(t) \ge 0$이며, 이항정리에 의해 가중치의 총합은 항등적으로 $1$이다:
    $$\sum_{i=0}^{n} B_{i,n}(t) = \bigl((1 - t) + t\bigr)^n = 1$$
-   따라서 곡선 위의 모든 점은 제어점들의 <strong>볼록 결합(Convex Combination)</strong>이며, 곡선 전체는 제어점들이 이루는 <strong>볼록 껍질(Convex Hull)</strong> 내부에 완전히 갇힌다. 래스터라이저는 제어점의 최소·최대 경계 상자(Bounding Box)만 검사하여 현재 스캔라인과 교차하지 않는 곡선을 $O(1)$에 컬링할 수 있다.
+   따라서 곡선 위의 모든 점은 제어점들의 <strong>볼록 결합(Convex Combination)</strong>이며, 곡선 전체는 제어점들이 이루는 <strong>볼록 껍질(Convex Hull)</strong> 안에 있다. 제어점의 경계는 일부 곡선을 제외하는 데 사용할 수 있지만, 검사 비용은 곡선 차수와 구현에 따라 달라진다.
 2. <strong>아핀 불변성(Affine Invariance)</strong>:
    임의의 아핀 변환 $\Phi(\mathbf{x}) = A\mathbf{x} + \mathbf{b}$에 대해 $\Phi(\mathbf{B}_n(t)) = \sum B_{i,n}(t)\,\Phi(\mathbf{P}_i)$가 성립하므로, 곡선 위의 무수한 점 대신 몇 개의 제어점만 변환하면 된다.
 3. <strong>끝점 보간 및 접선 벡터 제어</strong>:
@@ -69,7 +67,7 @@ $$\mathbf{B}_n(t) = \sum_{i=0}^{n} B_{i,n}(t)\,\mathbf{P}_i, \qquad B_{i,n}(t) =
 
 - <strong>2차 베지어 곡선($n=2$, TrueType `glyf` 테이블)</strong>:
   $$\mathbf{B}_2(t) = (1-t)^2 \mathbf{P}_0 + 2(1-t)t \mathbf{P}_1 + t^2 \mathbf{P}_2$$
-  스캔라인 $y = y_s$와의 교점을 2차 방정식 근의 공식으로 즉시 구할 수 있으며, 두 오프커브 제어점 $\mathbf{P}_1, \mathbf{P}_2$가 연속될 때 그 중점 $\mathbf{M} = \frac{1}{2}(\mathbf{P}_1 + \mathbf{P}_2)$에 온커브 접합점을 자동으로 생성하는 <strong>암묵적 중점(Implicit Midpoint)</strong> 기법으로 $C^1$ 연속성을 보장하면서 파일 크기를 약 $30\%$ 절감한다.
+TrueType `glyf` 형식에서는 연속된 두 오프커브 제어점의 중점을 암묵적인 온커브 점으로 취급한다. 따라서 해당 좌표를 별도로 저장하지 않아도 된다. 실제 파일 크기 절감은 글꼴 윤곽과 인코딩에 따라 달라진다.
 - <strong>3차 베지어 곡선($n=3$, PostScript / OpenType `CFF` 테이블)</strong>:
   $$\mathbf{B}_3(t) = (1-t)^3 \mathbf{P}_0 + 3(1-t)^2 t \mathbf{P}_1 + 3(1-t)t^2 \mathbf{P}_2 + t^3 \mathbf{P}_3$$
   2차 곡선은 2계 도함수 $\mathbf{B}_2''(t) = 2(\mathbf{P}_0 - 2\mathbf{P}_1 + \mathbf{P}_2)$가 상수이므로 단일 세그먼트 내에서 곡률의 부호가 바뀌는 <strong>변곡점(Inflection Point, 예: ‘`S`’의 등뼈 곡선)</strong>을 절대 표현할 수 없다. 반면 3차 곡선은 2계 도함수가 $t$에 대해 선형이므로 단일 세그먼트로 변곡점과 $G^2$ 곡률 연속성을 자유자재로 표현한다.
@@ -83,7 +81,7 @@ $$\mathbf{B}_n(t) = \sum_{i=0}^{n} B_{i,n}(t)\,\mathbf{P}_i, \qquad B_{i,n}(t) =
 
 ### 드 카스텔조(De Casteljau) 알고리즘과 왕의 평탄화 공식
 
-재귀적 선형 보간 $\mathbf{P}_i^{(r)}(t) = (1-t)\mathbf{P}_i^{(r-1)}(t) + t\mathbf{P}_{i+1}^{(r-1)}(t)$을 중점 $t = \frac{1}{2}$에서 수행하면 덧셈과 비트 우측 시프트(`>> 1`)만으로 곡선을 정확히 이등분할 수 있다. 나아가 현대 래스터라이저는 재귀 분기 없이 허용 오차 $\tau$ 이내로 평탄화하기 위한 분할 횟수 $N$을 <strong>왕의 공식(Wang's Formula, 1985)</strong>으로 사전 계산한다:
+드 카스텔조 알고리즘은 반복 보간으로 곡선을 평가하고 분할한다. $t=\frac{1}{2}$에서는 각 단계가 평균이 된다. 정수 좌표에서는 덧셈과 우측 시프트를 쓸 수 있지만 홀수 좌표 합을 처리할 반올림 규칙이 필요하다. 왕의 공식은 기하 오차 허용치에 필요한 분할 수를 추정하는 한 방법이다:
 
 $$N = \left\lceil \sqrt{ \frac{n(n-1)}{8\tau} \max_{0 \le i \le n-2} \|\mathbf{P}_{i+2} - 2\mathbf{P}_{i+1} + \mathbf{P}_i\| } \right\rceil$$
 
@@ -91,54 +89,54 @@ $$N = \left\lceil \sqrt{ \frac{n(n-1)}{8\tau} \max_{0 \le i \le n-2} \|\mathbf{P
 
 ## 3. 스캔라인 래스터화: 비제로 와인딩 규칙과 해석적 사다리꼴 면적 적분
 
-### 기우 규칙(Even-Odd) vs. 비제로 와인딩 규칙(Non-Zero Winding)
+### 기우 규칙과 비제로 와인딩 규칙
 
-점 $P$가 글자 내부인지 ‘`O`’, ‘`8`’의 속공간(Counter)인지 판별할 때, 단순 교차 횟수의 홀짝만 보는 <strong>기우 규칙</strong>은 가변 폰트(Variable Fonts)나 한자 ‘`十`’처럼 두 획의 윤곽선이 겹치는 교차 영역에서 교차수가 짝수($2$)가 되어 <strong>획이 겹친 자리에 하얀 구멍이 뚫리는 결함</strong>을 일으킨다.
-따라서 폰트 엔진은 윤곽선에 방향을 부여하여 위상수학적 <strong>와인딩 수(Winding Number)</strong>를 계산하는 <strong>비제로 와인딩 규칙</strong>을 사용한다:
+<strong>기우 규칙(Even-Odd)</strong>은 윤곽선 교차 횟수를 홀짝으로 판정한다. 겹친 윤곽선이 있는 영역은 바깥으로 분류될 수 있지만, 실제로 흰 틈이 보이는지는 도형의 구성과 채우기 규칙에 달려 있다. <strong>비제로 와인딩 규칙</strong>은 방향이 있는 교차를 합산하고 와인딩 수가 0이 아닌 지점을 채운다.
 
-$$w(P) = \frac{1}{2\pi} \oint_{\partial\Gamma} d\theta = \sum_{\text{crossings}} \operatorname{sgn}(\Delta y) \ne 0$$
+$$w(P)=\frac{1}{2\pi}\oint_{\partial\Gamma}d\theta, \qquad w(P)=\sum_{\text{crossings}}\operatorname{sgn}(\Delta y), \qquad \text{채움 조건: }w(P)\ne0$$
 
-외곽선(시계 방향 CW, $-1$)과 내측 구멍(반시계 방향 CCW, $+1$)은 부호가 상쇄되어 $w(P) = 0$(빈 구멍)이 되고, 같은 방향의 두 획이 겹친 영역은 $w(P) = -2 \ne 0$이 되어 완벽하게 채워진다.
+같은 방향의 윤곽선이 겹치면 와인딩 기여가 더해진다. 실제 윤곽 방향과 결과는 글꼴 형식과 디자인에 달려 있으며, 이 규칙만으로 가변 폰트의 동작을 단정할 수 없다.
 
-### 해석적 사다리꼴 면적 적분 (FreeType `ftgrays` / `stb_truetype`)
+### 근사된 윤곽선의 픽셀 커버리지
 
-초기의 $4 \times 4$ 슈퍼샘플링은 17단계의 거친 계조만 생성했다. Raph Levien의 Libart에서 출발해 FreeType `ftgrays.c`와 `stb_truetype`의 핵심이 된 <strong>해석적 부호화 사다리꼴 면적 적분</strong>은 선분이 픽셀 $(i, j)$를 가로지를 때($\Delta y = y_1 - y_0$, 수평 중점 $\bar{x}$), 해당 픽셀 내부의 사다리꼴 면적 $\text{delta\_area}[i] \mathrel{+}= (1 - \bar{x})\Delta y$와 우측 픽셀 전체에 대한 직사각형 덮임 증분 $\text{delta\_cover}[i+1] \mathrel{+}= \Delta y$를 기록한 뒤, 좌에서 우로 단 한 번의 <strong>누적합(Prefix Sum)</strong>을 수행하여 256계조 알파값 $\alpha_i$를 정확히 산출한다:
+일부 래스터라이저는 이미 근사된 윤곽선의 부호 있는 면적 기여를 누적하고, 접두 합으로 행별 값을 재구성한다. 픽셀 열 하나에 들어가는 선분의 수직 변화량을 $\Delta y$, 픽셀 내 정규화된 수평 중간 위치를 $\bar{x}$라 하면 예를 들어 다음처럼 기여할 수 있다:
 
-$$C_i = C_{i-1} + \text{delta\_cover}[i], \qquad A_i = C_i + \text{delta\_area}[i], \qquad \alpha_i = \min\bigl(1.0,\; |A_i|\bigr)$$
+$$\text{delta\_area}[i] \mathrel{+}= (1-\bar{x})\Delta y, \qquad \text{delta\_cover}[i+1] \mathrel{+}= \Delta y$$
 
----
+이 면적은 근사된 선분 기하에 대한 값이다. 베지어 곡선 평탄화와 수치 반올림에 따른 오차가 남고, 구현마다 픽셀 커버리지 변환 방식도 다르다. 원래 곡선의 정확한 커버리지나 고정된 256단계 정밀도를 보장하지 않는다.
 
-## 4. 폰트 속의 바이트코드 가상머신: 그리드 피팅(Hinting)과 3대 렌더링 철학
 
-### 저해상도 샘플링 위상 참사와 TrueType VM
-
-힌팅 없이 소문자 ‘`m`’($0.8\,\text{px}$ 줄기 3개, 간격 $1.5\,\text{px}$)을 $12\,\text{px}$ 격자에 그리면 첫 줄기는 픽셀 $1$ 안에 들어가 선명한 검은 선($\alpha=0.8$)이 되지만, 두 번째 줄기는 픽셀 경계 $x=4.0$에 걸쳐 $\alpha=0.6$과 $\alpha=0.2$의 흐릿한 2픽셀 회색 띠로 퍼져버린다.
-
-이를 막기 위해 TrueType 폰트는 `cvt `(기준 치수 테이블), `fpgm`(폰트 프로그램), `prep`(초기화 프로그램), `glyf`(글리프 명령)로 구성된 <strong>스택 기반 가상머신(TrueType VM) 바이트코드</strong>를 내장하고 있다. VM은 $26.6$ 고정소수점 정밀도에서 <strong>투영 벡터($\mathbf{P}$)</strong>와 <strong>자유 벡터($\mathbf{F}$)</strong>를 사용해 `MDAP`(제어점을 정수 격자에 스냅), `MIRP`(`cvt` 표준 굵기를 적용하고 최소 거리 $1\,\text{px}$를 보장하여 드롭아웃 방지), `DELTAP1`(특정 픽셀 크기 전용 예외 보정), `IUP`(터치되지 않은 나머지 곡선 제어점들의 선형 보간) 명령을 순차 실행한다.
-
-- <strong>Microsoft 철학(GDI / ClearType)</strong>: 글자 모양이 약간 변형되더라도 모든 획을 픽셀 격자에 강력하게 스냅시켜 최상의 대비와 가독성을 확보한다.
-- <strong>Apple 철학(Quartz / CoreText)</strong>: 바이트코드 힌팅을 무시하고 서체 디자이너의 원본 비례와 조판 일관성(WYSIWYG)을 최우선으로 보존한다.
-- <strong>FreeType 오토힌터(`autofit`)와 Y축 전용 힌팅</strong>: 실행 시간에 윤곽선에서 줄기와 블루존(Blue Zones)을 자동 추출하며, 수직(Y) 방향으로만 격자에 스냅하고 수평(X) 방향은 서브픽셀 렌더링에 맡기는 하이브리드 방식을 취한다.
 
 ---
 
-## 5. 서브픽셀 렌더링(ClearType)과 감마 보정 선형 알파 블렌딩
+## 4. 선택적인 TrueType 힌팅과 가상 머신
 
-### 5탭 Gibson FIR 저역통과 필터
+### 픽셀 격자에서 획의 위치가 달라지는 효과
 
-LCD 패널의 한 픽셀은 수평으로 $\frac{1}{3}$ 픽셀씩 떨어진 $R, G, B$ 세 개의 수직 스트라이프 서브픽셀로 구성된다. 인간 시각계가 <strong>휘도($Y = 0.2126R + 0.7152G + 0.0722B$)에는 공간 해상도가 매우 높고 색도(Chrominance)에는 둔감하다</strong>는 점을 이용해 수평 방향으로 <strong>$3\times$ 오버샘플링</strong>을 수행하면 수평 해상도가 3배로 도약한다.
+간단한 예로, 폭이 $0.8$픽셀인 획은 한 열 안에 거의 들어갈 수도 있고 픽셀 경계를 걸쳐 두 픽셀에 나뉠 수도 있다. 실제 커버리지 값은 글꼴과 렌더러에 따라 달라진다.
 
-이때 발생하는 무지개색 색수차(Color Fringing)를 제거하기 위해, 3서브픽셀 박스 필터 $\frac{1}{3}[1, 1, 1]$를 자기 합성곱(Auto-convolution)한 <strong>5탭 대칭 삼각 FIR 필터(Gibson Filter)</strong>를 적용한다:
+TrueType 래스터라이저는 스택 기반 가상 머신에서 선택적 힌팅 프로그램을 실행할 수 있다. `fpgm`과 `prep` 같은 글꼴 전역 프로그램과 `glyf`의 글리프별 명령은 선택 사항이며, 모든 TrueType 글꼴에 바이트코드가 들어 있는 것은 아니다. 명령 동작과 수치 표현은 가상 머신 상태와 렌더러 지원에 따라 달라진다.
 
-$$h_{\text{Gibson}} = \left[\frac{1}{3},\; \frac{1}{3},\; \frac{1}{3}\right] * \left[\frac{1}{3},\; \frac{1}{3},\; \frac{1}{3}\right] = \left[\frac{1}{9},\; \frac{2}{9},\; \frac{3}{9},\; \frac{2}{9},\; \frac{1}{9}\right]$$
+운영체제와 라이브러리는 힌팅, 그레이스케일 안티앨리어싱, 서브픽셀 배치와 LCD 필터를 서로 다르게 조합한다. 동작은 버전, 글꼴, 설정과 화면에 따라 달라지므로 운영체제 이름만으로 고정된 렌더링 방식을 설명할 수 없다.
+일부 렌더러는 글꼴에 포함된 명령을 실행하고, 다른 경우 자동 힌팅을 사용하거나 힌팅을 비활성화할 수 있다. 선택지는 플랫폼과 설정에 따라 달라지며, 제품별 동작을 하나의 고정된 정책으로 일반화할 수 없다.
 
-모듈로 3 간격의 합이 모두 $\frac{3}{9} = \frac{2}{9}+\frac{1}{9} = \frac{1}{3}$로 일치하므로, 어떤 서브픽셀 임펄스도 $R, G, B$에 동일한 에너지를 분배하여 색 번짐을 수학적으로 완전히 상쇄한다.
+---
 
-### 감마 보정 선형 광 공간 합성
+## 5. LCD 서브픽셀 처리와 색 합성
 
-면적 적분으로 구한 $\alpha$는 물리적 광자 비율(선형 휘도 $L$)이지만, sRGB 프레임버퍼는 비선형 전압 $V = L^{1/\gamma}$($\gamma \approx 2.2$)를 저장한다. sRGB 공간에서 직접 블렌딩하면 $\alpha = 0.5$가 물리 휘도 $0.5^{2.2} \approx 21.8\%$로 어두워져 라이트 모드의 검은 글씨는 가늘어지고 다크 모드의 흰 글씨는 비정상적으로 두꺼워진다. 따라서 반드시 <strong>선형 광 공간(Linear Light Space)</strong>에서 각 서브픽셀 채널을 합성해야 한다:
+### LCD 필터의 한 예
 
-$$C_{\text{out}, c} = \Bigl( \alpha_c \, C_{\text{fg}, c}^{\gamma} + (1 - \alpha_c) \, C_{\text{bg}, c}^{\gamma} \Bigr)^{1/\gamma}, \qquad c \in \{R, G, B\},\; \gamma \approx 2.2$$
+일부 LCD 패널은 규칙적인 RGB 스트라이프 구조를 가진다. 호환되는 화면에서는 서브픽셀 렌더링으로 글리프 경계의 수평 위치를 더 세밀하게 표현할 수 있다. 화면 전체의 수평 해상도가 3배가 되는 것은 아니며, 패널 배열, 필터와 관찰 조건이 결과에 영향을 준다.
+
+필터링하지 않은 서브픽셀 커버리지는 색 프린지를 만들 수 있다. LCD 필터는 구현별 선택이며, 모든 ClearType 렌더러가 공유하는 단일 커널은 없다. FreeType은 설정 가능한 필터를 제공하고, 기본 `FT_LCD_FILTER_DEFAULT`의 5탭 계수는 $\frac{1}{256}[8,77,86,77,8]$이다.
+
+색을 합성할 때는 색 공간과 출력 파이프라인을 고려해야 한다. sRGB 전달 함수는 구간별로 정의되며, $\gamma\approx2.2$ 거듭제곱식은 근사다. 선형광에서 합성하려면 먼저 색을 선형화하고 커버리지를 적용한 뒤 출력 색 공간으로 다시 변환한다:
+
+$$C_{\mathrm{out},c}=T_{\mathrm{sRGB}}\!\left(\alpha_c T_{\mathrm{sRGB}}^{-1}(C_{\mathrm{fg},c})+(1-\alpha_c)T_{\mathrm{sRGB}}^{-1}(C_{\mathrm{bg},c})\right), \quad c\in\{R,G,B\}$$
+
+흑백과 커버리지 $0.5$의 예에서 sRGB 값을 직접 평균하면 $0.5$가 되지만, 선형광에서 평균한 뒤 sRGB로 변환하면 약 $0.735$가 된다. 실제 사용되는 파이프라인은 구현마다 다르며, 글자의 겉보기 굵기 변화를 하나의 감마 효과만으로 설명할 수 없다.
+
+
 
 ---
 
@@ -147,23 +145,33 @@ $$C_{\text{out}, c} = \Bigl( \alpha_c \, C_{\text{fg}, c}^{\gamma} + (1 - \alpha
 ```mermaid
 flowchart TD
     subgraph CPU["CPU 래스터화 방식 (FreeType / DirectWrite)"]
-        C1["베지어 곡선 + Hinting VM"] --> C2["해석적 사다리꼴 적분 + 5탭 FIR 서브픽셀 필터"]
-        C2 --> C3["크기별 비트맵 아틀라스 캐싱<br/>장점: 10~14px 소형 텍스트에서 최고의 가독성<br/>한계: 3D 확대·회전 시 블러 또는 재계산 필요"]
+        C1["윤곽과 선택적 힌팅"] --> C2["래스터화 및 커버리지 추정; 구현마다 다름"]
+        C2 --> C3["글리프 비트맵 또는 캐시<br/>크기 변경 시 재래스터화가 필요할 수 있음"]
     end
     subgraph MSDF["GPU 다채널 거리장 방식 (Valve SDF / Chlumský MSDF)"]
         S1["윤곽선까지의 부호화 거리장 오프라인 베이킹"] --> S2["MSDF: 모서리 간선을 RGB 3채널로 분할 색칠"]
-        S2 --> S3["프래그먼트 셰이더: d = median(r, g, b) + smoothstep<br/>장점: 저해상도 텍스처로 무한 확대해도 뾰족한 모서리 완벽 유지"]
+S2 --> S3["d = median(r, g, b) 후 에지 평활화<br/>모서리 보존에 유리하나 해상도에 따라 달라짐"]
     end
-    subgraph Slug["GPU 직접 베지어 평가 방식 (Eric Lengyel 'Slug' / 'Vello')"]
-        G1["베지어 제어점을 GPU 버퍼(SSBO)에 직접 저장"] --> G2["수평·수직 공간 밴드(Bands) 분할 컬링"]
-        G2 --> G3["셰이더 내에서 2차 방정식과 와인딩 수를 실시간 해석 계산<br/>장점: 텍스처 아틀라스 불필요, 수만 자의 한자·한글 즉시 완벽 렌더링"]
+    subgraph Slug["GPU 렌더링: 서로 다른 프로젝트와 방식"]
+        G1["Slug: GPU에서 벡터 윤곽을 직접 렌더링"] --> G2["품질과 성능은 구현에 따라 다름"]
+        V1["Vello: 별도 2D 렌더링 프로젝트"]
     end
 ```
 
-3D 게임과 VR/AR 환경을 위해 <strong>Chris Green(Valve, 2007)</strong>은 텍스처에 알파값 대신 윤곽선까지의 부호화 유클리드 거리 $d(\mathbf{p})$를 저장하는 <strong>부호화 거리장(SDF)</strong> 기법을 도입했다. 직선 경계의 거리 함수는 선형 평면이므로 저해상도 텍스처를 쌍선형 보간해도 영등위면 $d(\mathbf{p}) = 0$이 칼날처럼 날카롭게 복원되며, `smoothstep(-w, +w, d)`($w \approx 0.5\,\operatorname{fwidth}(d)$)로 안티에일리어싱과 외곽선·그림자 효과를 단 한 번의 패스로 처리한다.
+SDF(부호 거리장)는 윤곽까지의 부호 있는 거리를 텍스처에 저장한다. 가장 가까운 윤곽이 직선인 영역에서는 거리가 선형으로 변하므로 쌍선형 보간으로 거리를 복원할 수 있지만, 곡선과 모서리에서는 유한 해상도 텍스처가 근사이므로 세부를 항상 정확히 복원하지는 않는다. 셰이더는 거리와 픽셀 도함수를 이용해 `smoothstep` 같은 함수로 경계를 부드럽게 할 수 있다.
 
-단일 채널 SDF에서 뾰족한 모서리가 둥글게 깎이는 문제는 <strong>Viktor Chlumský(2015)</strong>의 <strong>다채널 SDF(MSDF / `msdfgen`)</strong>가 해결했다. 모서리를 이루는 두 간선의 방향별 의사 거리를 RGB 3채널에 나누어 담고 셰이더에서 <strong>중앙값(Median)</strong>을 취함으로써 두 반평면의 불리언 교집합과 합집합을 완벽히 복원한다:
+단일 채널 SDF에서 뾰족한 모서리가 둥글게 깎이는 문제는 <strong>Viktor Chlumský(2015)</strong>의 <strong>다채널 SDF(MSDF / `msdfgen`)</strong>가 해결했다. 모서리를 이루는 두 간선의 방향별 의사 거리를 RGB 3채널에 나누어 담고 셰이더에서 <strong>중앙값(Median)</strong>을 사용해 단일 채널 방식보다 모서리 재구성을 개선한다. 결과는 해상도와 모서리 색칠, 보간에 따라 달라진다:
 
 $$d_{\text{MSDF}} = \operatorname{median}(r, g, b) = \max\Bigl(\min(r, g),\; \min\bigl(\max(r, g),\; b\bigr)\Bigr)$$
 
-나아가 획이 극도로 밀집된 한자까지 텍스처 없이 완벽히 그리기 위해, <strong>Eric Lengyel의 `Slug` 알고리즘(2017)</strong>과 <strong>Raph Levien의 `Vello`</strong>는 베지어 제어점을 직접 GPU 버퍼에 올리고 3비트 동치류 마스크를 이용해 프래그먼트 셰이더 내부에서 곡선 교차점과 와인딩 수를 직접 계산하여 해상도 독립적 타이포그래피의 궁극에 도달했다.
+Eric Lengyel의 `Slug`는 미리 만든 글리프 아틀라스 없이 벡터 윤곽선을 GPU에서 직접 렌더링한다. `Vello`는 구조가 다른 독립적인 2D 렌더링 프로젝트다. 품질과 성능은 구현과 장면에 따라 다르며 모든 조건에서 아티팩트가 없다고 보장하지 않는다.
+## 참고 자료
+- [Microsoft OpenType: TrueType fundamentals](https://learn.microsoft.com/en-us/typography/opentype/spec/ttch01)
+- [Microsoft: ClearType antialiasing and supported LCD layout](https://learn.microsoft.com/en-us/windows/win32/gdi/cleartype-antialiasing)
+- [FreeType API: LCD subpixel rendering and filter weights](https://freetype.org/freetype2/docs/reference/ft2-lcd_rendering.html)
+- [Chlumský, Sloup, and Šimeček: Improved Corners with Multi-Channel Signed Distance Fields (2018)](https://dcgi.fel.cvut.cz/en/publications/2018/sloup-cgf-msdf/)
+- [Lengyel: GPU-Centered Font Rendering Directly from Glyph Outlines (JCGT, 2017)](https://jcgt.org/published/0006/02/02/)
+- [Lengyel: A Decade of Slug (2026)](https://terathon.com/blog/decade-slug.html)
+- [Vello renderer architecture](https://github.com/linebender/vello/blob/main/ARCHITECTURE.md)
+- [W3C CSS Color 4: sRGB와 선형광](https://www.w3.org/TR/css-color-4/)
+- [Khronos: GLSL `smoothstep` 정의](https://registry.khronos.org/OpenGL/specs/gl/GLSLangSpec.1.20.pdf)

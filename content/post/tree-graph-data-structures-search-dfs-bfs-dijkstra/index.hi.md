@@ -1,6 +1,5 @@
 ---
 title: "ट्री और ग्राफ डेटा संरचनाओं की खोज (DFS, BFS, डिजक्स्ट्रा एल्गोरिदम)"
-date: "2026-09-24T19:44:38+09:00"
 description: "ट्री और ग्राफ संरचनाएं जो जटिल डेटा संबंधों का प्रतिनिधित्व करती हैं। गहराई-प्रथम खोज (DFS), चौड़ाई-प्रथम खोज (BFS) से लेकर सबसे छोटे पथ की समस्या (डिजक्स्ट्रा एल्गोरिदम) तक विस्तृत विवरण।"
 slug: "tree-graph-data-structures-search-dfs-bfs-dijkstra"
 date: 2026-09-22T03:00:00+09:00
@@ -88,7 +87,8 @@ bfs_tree(root)
 ```
 
 ## 4. ग्राफ संरचना (Graph) की मूल बातें
-ग्राफ संरचना नोड्स (शीर्ष: Vertex) और एजेज (किनारे: Edge) के एक सेट से बनी होती है। ट्री संरचना भी एक प्रकार का ग्राफ है (बिना चक्र वाला एक अप्रत्यक्ष ग्राफ, या एक निर्देशित ग्राफ), लेकिन एक सामान्य ग्राफ में चक्र (Cycle) हो सकते हैं और कई पैरेंट्स का होना भी संभव है।
+
+अनिर्देशित ट्री एक संयोजित और चक्र-रहित ग्राफ होता है। Rooted tree को निर्देशित ग्राफ के रूप में भी दिखाया जा सकता है, जिसमें किनारे parent से children की ओर जाते हैं और root को छोड़कर हर node का ठीक एक parent होता है। ग्राफ में vertices (nodes) और उन्हें जोड़ने वाले edges होते हैं।
 
 ग्राफ के निम्नलिखित प्रकार होते हैं:
 - **अप्रत्यक्ष ग्राफ** (Undirected Graph): ऐसा ग्राफ जिसमें एजेज की कोई दिशा नहीं होती है
@@ -105,37 +105,45 @@ graph LR
   D -- "3" --> E
 ```
 
+सामान्य ग्राफ में cycles हो सकते हैं, इसलिए DFS और BFS को बार-बार घूमने से बचने के लिए `visited` जैसे set में देखे गए nodes दर्ज करने चाहिए। ट्री के उदाहरण मानते हैं कि input में cycle नहीं है।
+
 ## 5. डिजक्स्ट्रा एल्गोरिदम (Dijkstra's Algorithm)
 डिजक्स्ट्रा एल्गोरिदम एक वेटेड ग्राफ में, किसी दिए गए प्रारंभिक बिंदु से अन्य सभी शीर्षों तक के सबसे छोटे पथ को खोजने के लिए एक एल्गोरिदम है। हालाँकि, एजेज का वजन गैर-नकारात्मक (0 या अधिक) होना चाहिए।
 
-प्राथमिकता कतार (Priority Queue) का उपयोग करके, आप कुशलता से खोज कर सकते हैं। गणितीय अभिव्यक्ति के रूप में, यदि $ d(v) $ प्रारंभिक बिंदु से शीर्ष $ v $ तक की सबसे छोटी दूरी है, तो एज $ (u, v) $ के वजन $ w(u, v) $ के लिए, हम इसे $ d(v) = \min(d(v), d(u) + w(u, v)) $ के रूप में अपडेट करते हैं। गणितीय सूत्र के रूप में, यह गुण $ d(v) \le d(u) + w(u, v) $ को संतुष्ट करता है। यहाँ, वह पथ चुना जाता है जहाँ $ \text{लागत} $ न्यूनतम हो।
+Priority queue बार-बार न्यूनतम दूरी वाला node चुनने को तेज़ करती है। $(u,v)$ वजन $w(u,v)$ वाली edge को देखते समय relaxation अस्थायी दूरी को $d(v) = \min(d(v), d(u) + w(u,v))$ से अपडेट करता है। न्यूनतम दूरियाँ तय होने पर, पहुँच योग्य vertex से निकलने वाली हर edge के लिए $d(v) \le d(u) + w(u,v)$ होता है।
 
 ### डिजक्स्ट्रा एल्गोरिदम का Python कार्यान्वयन उदाहरण
 
 ```python
 import heapq
+from itertools import count
 
 def dijkstra(graph, start):
-    # सबसे छोटी दूरी को अनंत पर इनिशियलाइज़ करें
+    if start not in graph:
+        raise ValueError("start must be a vertex in graph")
+    for edges in graph.values():
+        for neighbor, weight in edges.items():
+            if neighbor not in graph:
+                raise ValueError(f"{neighbor!r} is not a vertex in graph")
+            if weight < 0:
+                raise ValueError("Dijkstra's algorithm requires non-negative weights")
+
     distances = {node: float('inf') for node in graph}
     distances[start] = 0
-    priority_queue = [(0, start)]
-
+    tie_breaker = count()
+    priority_queue = [(0, next(tie_breaker), start)]
     while priority_queue:
-        current_distance, current_node = heapq.heappop(priority_queue)
-
+        current_distance, _, current_node = heapq.heappop(priority_queue)
         if current_distance > distances[current_node]:
             continue
-
         for neighbor, weight in graph[current_node].items():
             distance = current_distance + weight
             if distance < distances[neighbor]:
                 distances[neighbor] = distance
-                heapq.heappush(priority_queue, (distance, neighbor))
-
+                heapq.heappush(priority_queue, (distance, next(tie_breaker), neighbor))
     return distances
 
-# ग्राफ की परिभाषा (एडजेसेंसी सूची प्रारूप)
+# Definition of the graph (adjacency list format)
 graph = {
     'A': {'B': 5, 'C': 2},
     'B': {'D': 1},
@@ -143,8 +151,17 @@ graph = {
     'D': {'E': 3},
     'E': {}
 }
-
 start_node = 'A'
 shortest_paths = dijkstra(graph, start_node)
 print(f"Shortest paths from {start_node}: {shortest_paths}")
 ```
+
+## 6. एल्गोरिदम की तुलना और चयन
+
+DFS गहराई में खोजता है और traversal तथा backtracking के लिए उपयोगी है; BFS स्तर-दर-स्तर खोजता है और बिना भार वाले ग्राफ में न्यूनतम किनारों वाला मार्ग देता है; Dijkstra गैर-ऋणात्मक edge weights पर shortest paths निकालता है। Adjacency list में DFS और BFS की समय जटिलता O(V + E), जबकि सरल ग्राफ में binary heap वाला Dijkstra O((V + E) log V) लेता है।
+
+## 7. निष्कर्ष
+
+ट्री और ग्राफ पदानुक्रमित संबंधों तथा नेटवर्क को दर्शाते हैं। समस्या के अनुसार traversal चुनना और edge weights जैसी शर्तों की जाँच करना बड़े अनुप्रयोगों के लिए उपयोगी आधार देता है।
+
+संदर्भ: Python दस्तावेज़ में [deque](https://docs.python.org/3/library/collections.html#collections.deque) और [heapq priority queues](https://docs.python.org/3/library/heapq.html#priority-queue-implementation-notes)।

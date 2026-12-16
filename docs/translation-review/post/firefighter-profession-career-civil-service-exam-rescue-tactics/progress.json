@@ -1,0 +1,1864 @@
+{
+  "version": 1,
+  "article": "post/firefighter-profession-career-civil-service-exam-rescue-tactics",
+  "updatedAt": "2026-12-16",
+  "reviewer": "Codex (AI)",
+  "kind": "ai",
+  "status": "full_scope_ai_review_integrated_unpublished",
+  "sourceStatus": {
+    "status": "partial_revision",
+    "completed": [
+      "Corrected absolute PPE barrier claims and added contamination/decontamination limits",
+      "Removed unsupported fixed CAFS water-saving and complete heat-blocking claims",
+      "Corrected the claim that timed psychological debriefing prevents PTSD; added WHO references",
+      "Removed universal EV fire water volumes and procedures; referred readers to vehicle-specific guidance and local SOPs",
+      "Qualified hiring stages, physical tests, interview scoring, and competition criteria as jurisdiction/year-specific",
+      "Added primary sources and a general-use disclaimer",
+      "Aligned subsection heading hierarchy across the Japanese source and 12 translations",
+      "Removed fixed universal ventilation/water-fog instructions and aligned all editions on the need to coordinate tactics with incident assessment and local procedures; added NIST fire-dynamics source",
+      "Rewrote fire-growth, flashover, and backdraft descriptions across all editions to remove unsupported numeric thresholds and treat appearance cues as insufficient for safety decisions",
+      "Qualified oxygen-depletion extinguishing claims across all editions; removed the unsupported universal 15% threshold",
+      "Replaced high-rise and tunnel universal pressure, smoke-speed, and ventilation claims with situation-dependent overview across all editions",
+      "Replaced the procedural paramedic intervention list with jurisdiction- and credential-specific scope and added current FDMA/MHLW references",
+      "Replaced detailed fire-apparatus performance claims with a department- and equipment-specific overview in all editions",
+      "Replaced the fixed paramedic procedure list with legally scoped, physician-directed, and region-specific emergency-care description in all editions; added FDMA/MHLW references",
+      "Replaced exact professional/volunteer workforce counts with FDMA 2025 White Paper figures (169,730 fire service employees and 732,223 fire corps members as of 2025-04-01), distinguished their legal roles, and linked the primary source in all 13 editions.",
+      "Replaced the Tokyo Fire Department world-largest claim with a sourced, dated employee count and a cautious description of its jurisdiction in all editions.",
+      "Replaced universal dispatch/GPS/automatic vehicle-selection claims with a department-specific overview across all editions.",
+      "Removed the generalized four-unit dispatch diagram and universal fire-company crew, hose, and interior-attack instructions; clarified local variation and that the article is not an operational manual.",
+      "Replaced rescue-equipment capability claims and fixed selection/training prerequisites with a local-procedure and department-specific overview across all editions.",
+      "Qualified prevention inspection and fire-investigation authority and methods by applicable law, local procedure, and case-specific evidence.",
+      "Replaced unsupported protective-clothing temperatures and material guarantees with risk-based PPE and SCBA limits across all editions.",
+      "Removed the command-post diagram's universal Safety Officer stop-work authority and clarified incident command roles and procedures vary by department and incident.",
+      "Rewrote high-rise, tunnel, and EV fire summaries to remove universal operating recipes and unsupported battery-fire absolutes; aligned EV guidance with FDMA safety and cooling guidance across all editions.",
+      "Replaced universal essay grading and fixed structure advice with recruitment-notice-specific preparation in all editions.",
+      "Corrected initial academy education to approximately six-month residential training and removed the fabricated universal daily schedule; corrected the national rank standard from ten ranks to nine and qualified municipality-specific rank/promotion rules in all editions.",
+      "Reframed specialist and leadership education and national rescue technical competition descriptions; removed unsupported universal course outcomes and event measurements across all editions.",
+      "Updated metadata descriptions in all 13 editions to remove the false ten-rank and exhaustive-coverage claims.",
+      "Clarified incident-command roles and local stop-work authority; removed the oversimplified command-post diagram in all editions.",
+      "Reframed firefighter mental-health effects without asserting uniformly extreme clinical risk; retained WHO-based support guidance in all editions.",
+      "Aligned high-rise, tunnel, and electric-vehicle fire overviews across all editions, retaining FDMA guidance on high-voltage safety and potentially large-volume battery cooling water.",
+      "Rebuilt the current 13-edition bundle after these revisions; confirmed structural parity and matching code-fence counts.",
+      "Rewrote the Emergency Fire Response Teams section in all editions using the 2025 FDMA White Paper; distinguished prefectural requests from the FDMA Commissioner's statutory request/direction and dated the 6,731 registered teams to 2025-04-01.",
+      "Revised combustion suppression mechanisms in all editions; conditioned the water-vaporization reference value on 100°C and standard atmospheric pressure and explained why it is not a universal field cooling amount.",
+      "Added a thermodynamic reference for water vaporization and the current FDMA Emergency Fire Response Teams source to all editions.",
+      "Rewrote the opening overview, section 2.1, and conclusion in the Japanese source and all 12 translations; removed stale workforce figures and prescriptive operation lists from the opening, corrected the legal enactment years, removed the inaccurate fixed national org-chart/FDMA role description, and replaced heroic unverifiable conclusion claims with a scope-accurate summary.",
+      "Fixed merged Japanese and English mental-health subsection headings and synchronized section 2.1 coverage across all editions.",
+      "Removed the duplicated Japanese mental-health paragraph and aligned misleading section headings about mobile intensive-care units, 3D pulse tactics, and mechatronics across the 13 editions.",
+      "Removed the detailed recruitment-exam flow diagram with unsupported universal question counts, test durations, essay lengths, and fixed exam stages. Replaced it with a note that selection varies by recruiting authority and year; corrected the claim that every successful applicant follows the same academy path.",
+      "Rebuilt the isolated article bundle after the latest revisions; Hugo generated all 13 existing editions with matching source heading counts, balanced code fences, and no replacement characters.",
+      "Added direct FDMA staffing-standard and current MHLW review-committee links to section 3.3 in the Japanese source and all 12 translations; confirmed the linked FDMA standard states three ambulance crew members and at least one emergency life-saving technician, with exceptions, and MHLW lists 2026 meetings on treatment-scope review.",
+      "Verified the Japanese section 4.1 combustion definition against the translations and revised the Japanese source to describe an oxidizing agent (oxygen in ordinary fires), removing the categorical oxygen-only definition and exact 21% diagram label.",
+      "Compared the Japanese source and all 12 translations in sections 4.2 and 4.3 for the descriptions of flashover/backdraft, uncertainty of visual cues, ventilation-dependent fire behavior, and non-operational safety caveats; no material semantic omissions or contradictions were found in those sections.",
+      "Compared sections 2.2–2.4 in Japanese and the 12 translations for 2025 workforce/team counts, deployment authority/date, and local variation in dispatch technology; figures and principal claims correspond across editions.",
+      "Compared sections 3.1, 3.2, and 3.4 in all existing translations for fire-company duties, rescue-unit equipment/training variability, and statutory/local limits on fire prevention and investigation; no material mismatch requiring edits was found in the examined text.",
+      "Revised chapter 4 headings and opening framing across all editions to describe a general overview of fire behavior and combustion rather than implying tactical instructions or guaranteed mastery.",
+      "Aligned the section 4.1 combustion definition across Japanese and all translations: fuel reacts with an oxidizer and releases heat; oxygen is the oxidizer in ordinary fires and light can depend on conditions. Removed wording implying combustion always requires oxygen or always generates specified gas products; adjusted Indonesian and Korean diagram labels accordingly.",
+      "Compared section 4.7 across the Japanese source and all 12 translations for situation-dependent high-rise and underground fire behavior, EV battery thermal runaway/re-ignition, high-voltage hazards, cooling caveats, and reliance on local SOPs; removed a duplicated near-identical firefighter mental-health paragraph from English. These focused checks do not complete the section-by-section article audit.",
+      "Compared sections 4.4–4.6 across Japanese and all 12 translations for protective-clothing/SCBA limits, department-specific apparatus and equipment, command/safety caveats, and firefighter mental-health guidance. Found that 11 translations omitted the Japanese/English support guidance on voluntary practical/confidential support, avoiding pressured retelling and preventive psychological debriefing, and providing occupational/clinical support routes. Added aligned guidance to all 11, replaced misleading Critical Incident Stress subheadings with localized firefighter mental-health headings, and removed a near-duplicate English stress paragraph. This closes only these focused sections; the full article audit remains pending.",
+      "Compared section 5 recruitment guidance across all 13 editions for jurisdiction/year-dependent requirements, non-universal combinations of assessment stages, conditional written/physical tests, preparation examples, and interview advice. Replaced overconfident subsection headings such as “tactics,” fixed standards, and qualities supposedly detected by interview boards with neutral headings aligned to the qualified body text. This remains a focused section review.",
+      "Compared section 6.1 in the Japanese source and all 12 translations for the approximate six-month initial residential course, foundational knowledge/skills/fitness, and academy/year-dependent schedules. The content aligned in the examined text; replaced sensational “forging/mastery/physical discipline” headings with neutral localized headings. Full review of sections 6.2–6.4 and remaining material is pending.",
+      "Compared sections 6.2–6.4 across Japanese and all 12 translations: course contents and prerequisites remain department/institution-specific with no guaranteed credential or assignment; the nine-rank standard, municipal rules, and lack of nationwide promotion timelines are represented; competition descriptions retain event-specific rules and do not imply real-incident outcomes. Corrected Korean and English renderings of 消防副士長 to “Assistant Fire Sergeant” based on Fukuoka City Fire Bureau English rank nomenclature, and changed Simplified Chinese terminology from the potentially misleading “阶级” to “职级.” These focused checks do not complete the full article audit.",
+      "Checked all 20 distinct source URLs referenced by the Japanese source and confirmed the destinations resolve/open; compared URL sets across all editions. Found the NIOSH contaminated-gear reference missing in 11 translations and restored it. Consolidated three late-added sources into each edition’s References list before its disclaimer and replaced the translated “sacred calling/noble vocation” conclusion headings with neutral titles. NIOSH guidance supports exposure-reduction language, not a guarantee of protection. Two e-Gov law pages opened but yielded no readable page text in the browser extraction; their destinations remain the official law-search service.",
+      "Audited the fire-tetrahedron diagram in all 13 editions. Ten translations still carried a fixed ~21% atmospheric oxygen label even though the aligned text and Japanese diagram describe oxygen as the oxidizer in ordinary fires without specifying a universal percentage; replaced those labels with the conditional wording. Confirmed one balanced fenced ASCII diagram per edition. Corrected the previous current-build ledger’s mistaken “2 code blocks” count, which had counted opening/closing fence delimiters rather than blocks.",
+      "Clarified the Chinese terminology for psychological debriefing in the WHO recommendation as 心理复盘 (psychological debriefing) in Simplified and Traditional Chinese, preserving the specific intervention rather than a broad counseling term.",
+      "Cross-checked section 3.3 staffing numbers after a numeric-token scan: made the Japanese text explicit that at least one emergency life-saving technician is the standard, matching the other translations, and clarified Spanish “at least one.” FDMA guidance states three ambulance staff with specified exceptions and at least one emergency life-saving technician.",
+      "Compared the complete introductory section and heading across all 12 translations; removed unsupported heroic/guardian praise framing and aligned headings with the Japanese article scope. This is a focused section check, not a full-article review.",
+      "Compared all 12 translated section 2.1 headings with the Japanese law name and municipal-responsibility framing; corrected the conflation of the Fire Service Organization Act with the separate Fire Service Act. Read the complete English section 2.1 against Japanese, including duties, institutional roles, local variation and cited sources. The other 11 section bodies were not reread in this pass; all editions remain partial_revision.",
+      "Compared section 2.2 across the Japanese source and all 12 translations. Verified 2025 FDMA staffing totals/date; found the translations described fire corps as volunteer organizations but omitted their official status as part-time special local public employees. Added the status/volunteer-character explanation and the FDMA primary source to every edition, and replaced translated “dual-pillar” network headings with neutral coordination headings. This is a focused section correction; all editions remain partial_revision.",
+      "Read the full Japanese section 2.1 and all 12 translations, including the two cited destinations. Checked the separate Fire Service Organization Act (1947) and Fire Service Act (1948), Article 6 municipal responsibility, FDMA coordination role, local organizational variation, and link parity. Corrected the German rendering of municipal responsibility and Indonesian wording that narrowed municipalities to city governments. This focused check does not complete the whole article review.",
+      "Compared section 2.3 in the Japanese source and all 12 translations against the FDMA 2025 White Paper. The 1995 creation date/history, Article 44 prefectural request and Commissioner request/direction pathways, the 6,731 registered-team figure as of 2025-04-01, and deployment caveat align. Corrected Korean mistranslations that called the FDMA Commissioner a minister and the registered teams a vehicle count. This is a focused section review; all editions remain partial_revision.",
+      "Compared section 2.4 across all 13 editions for Japan’s 119 intake/dispatch function, radio and information coordination, variation in caller/vehicle localization and video capabilities, and the lack of universal automated vehicle selection or accuracy. Clarified Spanish, Portuguese and Hindi caller-location terminology and corrected the Indonesian dispatch-center heading. All editions remain partial_revision.",
+      "Compared sections 4.4–4.6 in the Japanese source and all 12 existing translations for PPE/SCBA limits, apparatus variability, incident-command authority, and mental-health guidance; no material mismatch requiring edits was found in the examined sections."
+    ],
+    "pending": [
+      "Complete citation-to-claim verification for every substantive factual statement and every source link. Twenty distinct destinations were checked for reachability and cross-edition parity, but two e-Gov pages yielded no readable text and many claims still need direct claim/source mapping.",
+      "Complete the full line-by-line comparison of all 12 translations against the Japanese source for meaning, terminology, figures, diagrams/code, links, additions, omissions, and completeness. Section 1 was compared across all locales; section 2.1 body, law names, responsibilities and links were checked in all 12 translations; section 2.2 was checked across all editions. Sections 2.5–6.4 and references have focused checks, not exhaustive article-wide verification; all editions remain partial_revision.",
+      "Rendered visual/accessibility review, native-language/editor sign-off, publication authorization, and post-publication checks remain pending."
+    ]
+  },
+  "translations": {
+    "ar": {
+      "status": "partial_revision",
+      "note": "AI full-scope alignment checks for meaning, terminology, quantitative details/units, diagram/code and links are recorded in review.json for the exact source/translation hashes. Evidence and link revisions are staged on D: and not yet integrated into the C: workspace. Native-language/editor sign-off, source claim audit, visual/accessibility inspection, publication and post-publication checks remain open.",
+      "focusedChecks": [
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Focused source-alignment checks/revisions: opening; section 2.1; sections 2.2–2.4; sections 3.1–3.4; section 4 chapter framing and sections 4.1–4.3; recruitment overview; academy preamble; conclusion."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Structural checks: headings and fenced code blocks align across 13 editions; article-only Hugo build renders 13 pages without replacement characters."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Focused section 4.7 source-alignment comparison covering situation-dependent high-rise/underground conditions and EV battery hazards/cooling/SOP caveats; full article comparison remains pending."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Compared sections 4.4–4.6 with the Japanese source. Aligned PPE/SCBA and apparatus caveats; added omitted mental-health support/WHO guidance and localized neutral subsection headings. Full article comparison remains pending."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Focused section 5 comparison: kept recruitment rules and assessment criteria authority/year-specific; normalized subsection headings to avoid implying universal exam tactics, fixed fitness standards, or unverified interview-board judgments. Full article comparison remains pending."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Compared section 6.1 for duration, residential initial training, foundational learning goals, and local/year schedule variation; simplified a promotional heading. Full section 6/article comparison remains pending."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Compared sections 6.2–6.4 for local training rules, rank and promotion caveats, and competition limits. Full article comparison remains pending."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Checked that reference URLs match the Japanese source: added the previously omitted NIOSH contaminated-gear source, moved late-added sources into the References list, and simplified the conclusion heading. Full translation and citation-to-claim audit remains pending."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Compared the fire-tetrahedron diagram against the Japanese definition; removed the residual fixed atmospheric oxygen percentage and aligned the oxidizer label with ordinary-fire context. Confirmed one balanced diagram block."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Compared the Japanese opening heading and full introduction against this edition. The introduction meaning and caveats align; replaced unsupported heroic/guardian framing with a neutral localized heading matching “Fire service work and the scope of this article.” This is a focused opening check; the edition remains partial_revision."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Compared the localized section 2.1 heading with the Japanese “消防組織法と市町村消防の原則”; distinguished the Fire Service Organization Act from the separate Fire Service Act and aligned the municipal-responsibility wording. Heading-only check for this edition in this pass; the article remains partial_revision."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Compared the full Japanese section 2.2 and all 12 existing translations for staffing figures/date, the distinction between career staff and municipal fire corps, legal status, local variation, and citations. The text had described corps members only as volunteers and omitted their official status as part-time special local public employees. Added the FDMA-backed status and volunteer-character explanation and linked the official source in all editions; replaced dual-pillar promotional headings with neutral localized coordination headings. This is a focused section review, not a full-article review."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Compared the complete Japanese section 2.1 against this edition from heading through both paragraphs and references: the distinct 1947 Fire Service Organization Act and 1948 Fire Service Act, Article 6 municipal responsibility, the FDMA role, local organization variation, and both URLs. Corrected German wording for municipal responsibility for the fire-service system and Indonesian wording so “municipality” does not incorrectly narrow to city government. This is a focused section review; the full article remains partial_revision."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Compared the complete Japanese section 2.3 with all 12 translations: 1995 creation after the Hanshin-Awaji earthquake, Fire Service Organization Act Article 44 request/order pathways, 6,731 registered teams as of 2025-04-01, deployment variation, and the 2025 FDMA source. Corrected Korean “FDMA minister” to “FDMA chief/commissioner” and changed a vehicle-count phrasing to a count of teams. This is a focused section review, not a full-article review."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Compared section 2.4 across Japanese and all 12 translations for the 119 number, call intake/dispatch, information coordination, locally variable vehicle/caller location and video capabilities, and non-universal automation/location precision. Clarified Spanish and Portuguese wording so it refers to locating callers rather than locating calls, corrected the Hindi caller-location phrasing, and changed the Indonesian heading from command center to communications/unit dispatch. This focused review does not complete the full article."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Focused source-to-translation comparison of sections 4.4–4.6: PPE protection limits and exposure/contamination risks; SCBA purpose and variable usable duration; fire apparatus/equipment variability and non-universal performance claims; incident-command roles and stop-operation authority variation; firefighter mental-health support and the WHO recommendation against psychological debriefing for prevention after recent trauma. No material semantic mismatch requiring edits was found in these examined sections. Math/code: not applicable in this scope. This does not certify the rest of the article, full reference-to-claim mapping, native-language editorial quality, or rendered-page accessibility.",
+          "localHashes": {
+            "sourceSha256": "1a2e96bed047896846aa96f4cc002266dbbd97ac3e39d0fbd0db197b4121779e",
+            "translationSha256": "87af9d67c6be1e8a7a8495ff8de28e1bc9ef58c3a958523144dac7f3b01ffabc"
+          },
+          "versionBasis": "Exact UTF-8 file bytes, SHA-256, captured after this focused comparison."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Compared conclusion section 7 with the Japanese source for the shared duties, safety and local-variation caveats, recruitment guidance, and command structure; its meaning is aligned. Added equivalent in-context source links across the Japanese source and all 12 translations for every source formerly listed only at the end: Fire Service Act, FDMA EMS modernization, MHLW treatment scope, water-property data, NIST fire dynamics, CDC/NIOSH PPE and gear contamination, FDMA rescue standards, WHO psychological debriefing and Psychological First Aid, FDMA EV guidance, initial academy training, rank standards, and rescue competition. All 21 distinct article-content source URLs are now present consistently in all 13 staged editions.",
+          "localHashes": {
+            "sourceSha256": "9b9a76aa668b72050b660c7b4131947eb18167a02859ab8c32439ee560d9f20b",
+            "translationSha256": "7d2cbc542f47e79cea7b3f88b2cdf83b90a7e970ac3b2af9cc6a28ec6c73821c"
+          },
+          "disposition": "Staged under D:\\kenji-firefighter-edited-20261215 because C: has no free space; not yet integrated into the workspace. A targeted Hugo build and HTML parity checks passed for this staged revision. Full claim-by-claim audit of all source contents, browser/accessibility, native-language editorial sign-off, publication, and post-publication checks remain open."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Full-article alignment review completed for this edition across sections 1–7 and references; see review.json for the five check categories, normalized hashes and limitations. The evidence is staged on D: pending integration.",
+          "reviewEvidence": "docs/translation-review/post/firefighter-profession-career-civil-service-exam-rescue-tactics/review.json"
+        }
+      ]
+    },
+    "de": {
+      "status": "partial_revision",
+      "note": "AI full-scope alignment checks for meaning, terminology, quantitative details/units, diagram/code and links are recorded in review.json for the exact source/translation hashes. Evidence and link revisions are staged on D: and not yet integrated into the C: workspace. Native-language/editor sign-off, source claim audit, visual/accessibility inspection, publication and post-publication checks remain open.",
+      "focusedChecks": [
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Focused source-alignment checks/revisions: opening; section 2.1; sections 2.2–2.4; sections 3.1–3.4; section 4 chapter framing and sections 4.1–4.3; recruitment overview; academy preamble; conclusion."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Structural checks: headings and fenced code blocks align across 13 editions; article-only Hugo build renders 13 pages without replacement characters."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Focused section 4.7 source-alignment comparison covering situation-dependent high-rise/underground conditions and EV battery hazards/cooling/SOP caveats; full article comparison remains pending."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Compared sections 4.4–4.6 with the Japanese source. Aligned PPE/SCBA and apparatus caveats; added omitted mental-health support/WHO guidance and localized neutral subsection headings. Full article comparison remains pending."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Focused section 5 comparison: kept recruitment rules and assessment criteria authority/year-specific; normalized subsection headings to avoid implying universal exam tactics, fixed fitness standards, or unverified interview-board judgments. Full article comparison remains pending."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Compared section 6.1 for duration, residential initial training, foundational learning goals, and local/year schedule variation; simplified a promotional heading. Full section 6/article comparison remains pending."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Compared sections 6.2–6.4 for local training rules, rank and promotion caveats, and competition limits. Full article comparison remains pending."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Checked that reference URLs match the Japanese source: added the previously omitted NIOSH contaminated-gear source, moved late-added sources into the References list, and simplified the conclusion heading. Full translation and citation-to-claim audit remains pending."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Compared the fire-tetrahedron diagram against the Japanese definition; removed the residual fixed atmospheric oxygen percentage and aligned the oxidizer label with ordinary-fire context. Confirmed one balanced diagram block."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Compared the Japanese opening heading and full introduction against this edition. The introduction meaning and caveats align; replaced unsupported heroic/guardian framing with a neutral localized heading matching “Fire service work and the scope of this article.” This is a focused opening check; the edition remains partial_revision."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Compared the localized section 2.1 heading with the Japanese “消防組織法と市町村消防の原則”; distinguished the Fire Service Organization Act from the separate Fire Service Act and aligned the municipal-responsibility wording. Heading-only check for this edition in this pass; the article remains partial_revision."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Compared the full Japanese section 2.2 and all 12 existing translations for staffing figures/date, the distinction between career staff and municipal fire corps, legal status, local variation, and citations. The text had described corps members only as volunteers and omitted their official status as part-time special local public employees. Added the FDMA-backed status and volunteer-character explanation and linked the official source in all editions; replaced dual-pillar promotional headings with neutral localized coordination headings. This is a focused section review, not a full-article review."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Compared the complete Japanese section 2.1 against this edition from heading through both paragraphs and references: the distinct 1947 Fire Service Organization Act and 1948 Fire Service Act, Article 6 municipal responsibility, the FDMA role, local organization variation, and both URLs. Corrected German wording for municipal responsibility for the fire-service system and Indonesian wording so “municipality” does not incorrectly narrow to city government. This is a focused section review; the full article remains partial_revision."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Compared the complete Japanese section 2.3 with all 12 translations: 1995 creation after the Hanshin-Awaji earthquake, Fire Service Organization Act Article 44 request/order pathways, 6,731 registered teams as of 2025-04-01, deployment variation, and the 2025 FDMA source. Corrected Korean “FDMA minister” to “FDMA chief/commissioner” and changed a vehicle-count phrasing to a count of teams. This is a focused section review, not a full-article review."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Compared section 2.4 across Japanese and all 12 translations for the 119 number, call intake/dispatch, information coordination, locally variable vehicle/caller location and video capabilities, and non-universal automation/location precision. Clarified Spanish and Portuguese wording so it refers to locating callers rather than locating calls, corrected the Hindi caller-location phrasing, and changed the Indonesian heading from command center to communications/unit dispatch. This focused review does not complete the full article."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Focused source-to-translation comparison of sections 4.4–4.6: PPE protection limits and exposure/contamination risks; SCBA purpose and variable usable duration; fire apparatus/equipment variability and non-universal performance claims; incident-command roles and stop-operation authority variation; firefighter mental-health support and the WHO recommendation against psychological debriefing for prevention after recent trauma. No material semantic mismatch requiring edits was found in these examined sections. Math/code: not applicable in this scope. This does not certify the rest of the article, full reference-to-claim mapping, native-language editorial quality, or rendered-page accessibility.",
+          "localHashes": {
+            "sourceSha256": "1a2e96bed047896846aa96f4cc002266dbbd97ac3e39d0fbd0db197b4121779e",
+            "translationSha256": "fc09d6b2c3877b2ff7a4111991da0c52b7aee8a516d639556cafaeff25e636bd"
+          },
+          "versionBasis": "Exact UTF-8 file bytes, SHA-256, captured after this focused comparison."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Compared conclusion section 7 with the Japanese source for the shared duties, safety and local-variation caveats, recruitment guidance, and command structure; its meaning is aligned. Added equivalent in-context source links across the Japanese source and all 12 translations for every source formerly listed only at the end: Fire Service Act, FDMA EMS modernization, MHLW treatment scope, water-property data, NIST fire dynamics, CDC/NIOSH PPE and gear contamination, FDMA rescue standards, WHO psychological debriefing and Psychological First Aid, FDMA EV guidance, initial academy training, rank standards, and rescue competition. All 21 distinct article-content source URLs are now present consistently in all 13 staged editions.",
+          "localHashes": {
+            "sourceSha256": "9b9a76aa668b72050b660c7b4131947eb18167a02859ab8c32439ee560d9f20b",
+            "translationSha256": "1e7796cc1a8505b6caa44e4768f2fb80788bec4e66dad791f40b87fbd33dc985"
+          },
+          "disposition": "Staged under D:\\kenji-firefighter-edited-20261215 because C: has no free space; not yet integrated into the workspace. A targeted Hugo build and HTML parity checks passed for this staged revision. Full claim-by-claim audit of all source contents, browser/accessibility, native-language editorial sign-off, publication, and post-publication checks remain open."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Full-article alignment review completed for this edition across sections 1–7 and references; see review.json for the five check categories, normalized hashes and limitations. The evidence is staged on D: pending integration.",
+          "reviewEvidence": "docs/translation-review/post/firefighter-profession-career-civil-service-exam-rescue-tactics/review.json"
+        }
+      ]
+    },
+    "en": {
+      "status": "partial_revision",
+      "note": "AI full-scope alignment checks for meaning, terminology, quantitative details/units, diagram/code and links are recorded in review.json for the exact source/translation hashes. Evidence and link revisions are staged on D: and not yet integrated into the C: workspace. Native-language/editor sign-off, source claim audit, visual/accessibility inspection, publication and post-publication checks remain open.",
+      "focusedChecks": [
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Focused source-alignment checks/revisions: opening; section 2.1; sections 2.2–2.4; sections 3.1–3.4; section 4 chapter framing and sections 4.1–4.3; recruitment overview; academy preamble; conclusion."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Structural checks: headings and fenced code blocks align across 13 editions; article-only Hugo build renders 13 pages without replacement characters."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Focused section 4.7 source-alignment comparison covering situation-dependent high-rise/underground conditions and EV battery hazards/cooling/SOP caveats; full article comparison remains pending."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Removed one duplicated near-identical paragraph in section 4.6 firefighter mental-health guidance; checked the rendered English page contains one instance."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Compared sections 4.4–4.6 with the Japanese source. Aligned PPE/SCBA and apparatus caveats; added omitted mental-health support/WHO guidance and localized neutral subsection headings. Full article comparison remains pending."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Focused section 5 comparison: kept recruitment rules and assessment criteria authority/year-specific; normalized subsection headings to avoid implying universal exam tactics, fixed fitness standards, or unverified interview-board judgments. Full article comparison remains pending."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Compared section 6.1 for duration, residential initial training, foundational learning goals, and local/year schedule variation; simplified a promotional heading. Full section 6/article comparison remains pending."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Compared sections 6.2–6.4 for local training rules, rank and promotion caveats, and competition limits. Full article comparison remains pending."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Corrected the English/Korean label for Japanese rank 消防副士長 to Assistant Fire Sergeant, following Fukuoka City Fire Bureau nomenclature."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Checked that reference URLs match the Japanese source: added the previously omitted NIOSH contaminated-gear source, moved late-added sources into the References list, and simplified the conclusion heading. Full translation and citation-to-claim audit remains pending."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Compared the fire-tetrahedron diagram against the Japanese definition; removed the residual fixed atmospheric oxygen percentage and aligned the oxidizer label with ordinary-fire context. Confirmed one balanced diagram block."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Compared the Japanese opening heading and full introduction against this edition. The introduction meaning and caveats align; replaced unsupported heroic/guardian framing with a neutral localized heading matching “Fire service work and the scope of this article.” This is a focused opening check; the edition remains partial_revision."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Compared the localized section 2.1 heading with the Japanese “消防組織法と市町村消防の原則”; distinguished the Fire Service Organization Act from the separate Fire Service Act and aligned the municipal-responsibility wording. Heading-only check for this edition in this pass; the article remains partial_revision."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Read the complete Japanese and English section 2.1 from heading through both paragraphs and references. Verified the separate 1947 Fire Service Organization Act and 1948 Fire Service Act, Article 6 municipal responsibility, the FDMA’s system/standards and mutual-aid coordination role, local organizational variation, and both cited destinations. Corrected the English heading so it names the Organization Act rather than conflating it with the separate Fire Service Act. This is a focused section review; full-article comparison remains pending."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Compared the full Japanese section 2.2 and all 12 existing translations for staffing figures/date, the distinction between career staff and municipal fire corps, legal status, local variation, and citations. The text had described corps members only as volunteers and omitted their official status as part-time special local public employees. Added the FDMA-backed status and volunteer-character explanation and linked the official source in all editions; replaced dual-pillar promotional headings with neutral localized coordination headings. This is a focused section review, not a full-article review."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Compared the complete Japanese section 2.1 against this edition from heading through both paragraphs and references: the distinct 1947 Fire Service Organization Act and 1948 Fire Service Act, Article 6 municipal responsibility, the FDMA role, local organization variation, and both URLs. Corrected German wording for municipal responsibility for the fire-service system and Indonesian wording so “municipality” does not incorrectly narrow to city government. This is a focused section review; the full article remains partial_revision."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Compared the complete Japanese section 2.3 with all 12 translations: 1995 creation after the Hanshin-Awaji earthquake, Fire Service Organization Act Article 44 request/order pathways, 6,731 registered teams as of 2025-04-01, deployment variation, and the 2025 FDMA source. Corrected Korean “FDMA minister” to “FDMA chief/commissioner” and changed a vehicle-count phrasing to a count of teams. This is a focused section review, not a full-article review."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Compared section 2.4 across Japanese and all 12 translations for the 119 number, call intake/dispatch, information coordination, locally variable vehicle/caller location and video capabilities, and non-universal automation/location precision. Clarified Spanish and Portuguese wording so it refers to locating callers rather than locating calls, corrected the Hindi caller-location phrasing, and changed the Indonesian heading from command center to communications/unit dispatch. This focused review does not complete the full article."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Focused source-to-translation comparison of sections 4.4–4.6: PPE protection limits and exposure/contamination risks; SCBA purpose and variable usable duration; fire apparatus/equipment variability and non-universal performance claims; incident-command roles and stop-operation authority variation; firefighter mental-health support and the WHO recommendation against psychological debriefing for prevention after recent trauma. No material semantic mismatch requiring edits was found in these examined sections. Math/code: not applicable in this scope. This does not certify the rest of the article, full reference-to-claim mapping, native-language editorial quality, or rendered-page accessibility.",
+          "localHashes": {
+            "sourceSha256": "1a2e96bed047896846aa96f4cc002266dbbd97ac3e39d0fbd0db197b4121779e",
+            "translationSha256": "629aff1e311cc218a06f80fc4454d3df50e2dec5a3d5bf63163f281ab51de079"
+          },
+          "versionBasis": "Exact UTF-8 file bytes, SHA-256, captured after this focused comparison."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Compared conclusion section 7 with the Japanese source for the shared duties, safety and local-variation caveats, recruitment guidance, and command structure; its meaning is aligned. Added equivalent in-context source links across the Japanese source and all 12 translations for every source formerly listed only at the end: Fire Service Act, FDMA EMS modernization, MHLW treatment scope, water-property data, NIST fire dynamics, CDC/NIOSH PPE and gear contamination, FDMA rescue standards, WHO psychological debriefing and Psychological First Aid, FDMA EV guidance, initial academy training, rank standards, and rescue competition. All 21 distinct article-content source URLs are now present consistently in all 13 staged editions.",
+          "localHashes": {
+            "sourceSha256": "9b9a76aa668b72050b660c7b4131947eb18167a02859ab8c32439ee560d9f20b",
+            "translationSha256": "e2cc3497f620eebe8f9d14de6995280e9d4c68a3d2ef80af7058fc477f7fbc1b"
+          },
+          "disposition": "Staged under D:\\kenji-firefighter-edited-20261215 because C: has no free space; not yet integrated into the workspace. A targeted Hugo build and HTML parity checks passed for this staged revision. Full claim-by-claim audit of all source contents, browser/accessibility, native-language editorial sign-off, publication, and post-publication checks remain open."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Full-article alignment review completed for this edition across sections 1–7 and references; see review.json for the five check categories, normalized hashes and limitations. The evidence is staged on D: pending integration.",
+          "reviewEvidence": "docs/translation-review/post/firefighter-profession-career-civil-service-exam-rescue-tactics/review.json"
+        }
+      ]
+    },
+    "es": {
+      "status": "partial_revision",
+      "note": "AI full-scope alignment checks for meaning, terminology, quantitative details/units, diagram/code and links are recorded in review.json for the exact source/translation hashes. Evidence and link revisions are staged on D: and not yet integrated into the C: workspace. Native-language/editor sign-off, source claim audit, visual/accessibility inspection, publication and post-publication checks remain open.",
+      "focusedChecks": [
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Focused source-alignment checks/revisions: opening; section 2.1; sections 2.2–2.4; sections 3.1–3.4; section 4 chapter framing and sections 4.1–4.3; recruitment overview; academy preamble; conclusion."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Structural checks: headings and fenced code blocks align across 13 editions; article-only Hugo build renders 13 pages without replacement characters."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Focused section 4.7 source-alignment comparison covering situation-dependent high-rise/underground conditions and EV battery hazards/cooling/SOP caveats; full article comparison remains pending."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Compared sections 4.4–4.6 with the Japanese source. Aligned PPE/SCBA and apparatus caveats; added omitted mental-health support/WHO guidance and localized neutral subsection headings. Full article comparison remains pending."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Focused section 5 comparison: kept recruitment rules and assessment criteria authority/year-specific; normalized subsection headings to avoid implying universal exam tactics, fixed fitness standards, or unverified interview-board judgments. Full article comparison remains pending."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Compared section 6.1 for duration, residential initial training, foundational learning goals, and local/year schedule variation; simplified a promotional heading. Full section 6/article comparison remains pending."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Compared sections 6.2–6.4 for local training rules, rank and promotion caveats, and competition limits. Full article comparison remains pending."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Checked that reference URLs match the Japanese source: added the previously omitted NIOSH contaminated-gear source, moved late-added sources into the References list, and simplified the conclusion heading. Full translation and citation-to-claim audit remains pending."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Compared the fire-tetrahedron diagram against the Japanese definition; removed the residual fixed atmospheric oxygen percentage and aligned the oxidizer label with ordinary-fire context. Confirmed one balanced diagram block."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Aligned section 3.3 numeric staffing requirement to explicitly say at least one licensed emergency life-saving technician; FDMA source checked."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Compared the Japanese opening heading and full introduction against this edition. The introduction meaning and caveats align; replaced unsupported heroic/guardian framing with a neutral localized heading matching “Fire service work and the scope of this article.” This is a focused opening check; the edition remains partial_revision."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Compared the localized section 2.1 heading with the Japanese “消防組織法と市町村消防の原則”; distinguished the Fire Service Organization Act from the separate Fire Service Act and aligned the municipal-responsibility wording. Heading-only check for this edition in this pass; the article remains partial_revision."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Compared the full Japanese section 2.2 and all 12 existing translations for staffing figures/date, the distinction between career staff and municipal fire corps, legal status, local variation, and citations. The text had described corps members only as volunteers and omitted their official status as part-time special local public employees. Added the FDMA-backed status and volunteer-character explanation and linked the official source in all editions; replaced dual-pillar promotional headings with neutral localized coordination headings. This is a focused section review, not a full-article review."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Compared the complete Japanese section 2.1 against this edition from heading through both paragraphs and references: the distinct 1947 Fire Service Organization Act and 1948 Fire Service Act, Article 6 municipal responsibility, the FDMA role, local organization variation, and both URLs. Corrected German wording for municipal responsibility for the fire-service system and Indonesian wording so “municipality” does not incorrectly narrow to city government. This is a focused section review; the full article remains partial_revision."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Compared the complete Japanese section 2.3 with all 12 translations: 1995 creation after the Hanshin-Awaji earthquake, Fire Service Organization Act Article 44 request/order pathways, 6,731 registered teams as of 2025-04-01, deployment variation, and the 2025 FDMA source. Corrected Korean “FDMA minister” to “FDMA chief/commissioner” and changed a vehicle-count phrasing to a count of teams. This is a focused section review, not a full-article review."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Compared section 2.4 across Japanese and all 12 translations for the 119 number, call intake/dispatch, information coordination, locally variable vehicle/caller location and video capabilities, and non-universal automation/location precision. Clarified Spanish and Portuguese wording so it refers to locating callers rather than locating calls, corrected the Hindi caller-location phrasing, and changed the Indonesian heading from command center to communications/unit dispatch. This focused review does not complete the full article."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Focused source-to-translation comparison of sections 4.4–4.6: PPE protection limits and exposure/contamination risks; SCBA purpose and variable usable duration; fire apparatus/equipment variability and non-universal performance claims; incident-command roles and stop-operation authority variation; firefighter mental-health support and the WHO recommendation against psychological debriefing for prevention after recent trauma. No material semantic mismatch requiring edits was found in these examined sections. Math/code: not applicable in this scope. This does not certify the rest of the article, full reference-to-claim mapping, native-language editorial quality, or rendered-page accessibility.",
+          "localHashes": {
+            "sourceSha256": "1a2e96bed047896846aa96f4cc002266dbbd97ac3e39d0fbd0db197b4121779e",
+            "translationSha256": "88e6994549e36f28ab65e13ed5182298a863bb8f026fb9c8a4252ac2adf58b4f"
+          },
+          "versionBasis": "Exact UTF-8 file bytes, SHA-256, captured after this focused comparison."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Compared conclusion section 7 with the Japanese source for the shared duties, safety and local-variation caveats, recruitment guidance, and command structure; its meaning is aligned. Added equivalent in-context source links across the Japanese source and all 12 translations for every source formerly listed only at the end: Fire Service Act, FDMA EMS modernization, MHLW treatment scope, water-property data, NIST fire dynamics, CDC/NIOSH PPE and gear contamination, FDMA rescue standards, WHO psychological debriefing and Psychological First Aid, FDMA EV guidance, initial academy training, rank standards, and rescue competition. All 21 distinct article-content source URLs are now present consistently in all 13 staged editions.",
+          "localHashes": {
+            "sourceSha256": "9b9a76aa668b72050b660c7b4131947eb18167a02859ab8c32439ee560d9f20b",
+            "translationSha256": "1798acacf8b3f9193cc972ab7d31c7baaa434dc9655ceaa02ef23057580cd4c7"
+          },
+          "disposition": "Staged under D:\\kenji-firefighter-edited-20261215 because C: has no free space; not yet integrated into the workspace. A targeted Hugo build and HTML parity checks passed for this staged revision. Full claim-by-claim audit of all source contents, browser/accessibility, native-language editorial sign-off, publication, and post-publication checks remain open."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Full-article alignment review completed for this edition across sections 1–7 and references; see review.json for the five check categories, normalized hashes and limitations. The evidence is staged on D: pending integration.",
+          "reviewEvidence": "docs/translation-review/post/firefighter-profession-career-civil-service-exam-rescue-tactics/review.json"
+        }
+      ]
+    },
+    "fr": {
+      "status": "partial_revision",
+      "note": "AI full-scope alignment checks for meaning, terminology, quantitative details/units, diagram/code and links are recorded in review.json for the exact source/translation hashes. Evidence and link revisions are staged on D: and not yet integrated into the C: workspace. Native-language/editor sign-off, source claim audit, visual/accessibility inspection, publication and post-publication checks remain open.",
+      "focusedChecks": [
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Focused source-alignment checks/revisions: opening; section 2.1; sections 2.2–2.4; sections 3.1–3.4; section 4 chapter framing and sections 4.1–4.3; recruitment overview; academy preamble; conclusion."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Structural checks: headings and fenced code blocks align across 13 editions; article-only Hugo build renders 13 pages without replacement characters."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Focused section 4.7 source-alignment comparison covering situation-dependent high-rise/underground conditions and EV battery hazards/cooling/SOP caveats; full article comparison remains pending."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Compared sections 4.4–4.6 with the Japanese source. Aligned PPE/SCBA and apparatus caveats; added omitted mental-health support/WHO guidance and localized neutral subsection headings. Full article comparison remains pending."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Focused section 5 comparison: kept recruitment rules and assessment criteria authority/year-specific; normalized subsection headings to avoid implying universal exam tactics, fixed fitness standards, or unverified interview-board judgments. Full article comparison remains pending."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Compared section 6.1 for duration, residential initial training, foundational learning goals, and local/year schedule variation; simplified a promotional heading. Full section 6/article comparison remains pending."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Compared sections 6.2–6.4 for local training rules, rank and promotion caveats, and competition limits. Full article comparison remains pending."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Checked that reference URLs match the Japanese source: added the previously omitted NIOSH contaminated-gear source, moved late-added sources into the References list, and simplified the conclusion heading. Full translation and citation-to-claim audit remains pending."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Compared the fire-tetrahedron diagram against the Japanese definition; removed the residual fixed atmospheric oxygen percentage and aligned the oxidizer label with ordinary-fire context. Confirmed one balanced diagram block."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Compared the Japanese opening heading and full introduction against this edition. The introduction meaning and caveats align; replaced unsupported heroic/guardian framing with a neutral localized heading matching “Fire service work and the scope of this article.” This is a focused opening check; the edition remains partial_revision."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Compared the localized section 2.1 heading with the Japanese “消防組織法と市町村消防の原則”; distinguished the Fire Service Organization Act from the separate Fire Service Act and aligned the municipal-responsibility wording. Heading-only check for this edition in this pass; the article remains partial_revision."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Compared the full Japanese section 2.2 and all 12 existing translations for staffing figures/date, the distinction between career staff and municipal fire corps, legal status, local variation, and citations. The text had described corps members only as volunteers and omitted their official status as part-time special local public employees. Added the FDMA-backed status and volunteer-character explanation and linked the official source in all editions; replaced dual-pillar promotional headings with neutral localized coordination headings. This is a focused section review, not a full-article review."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Compared the complete Japanese section 2.1 against this edition from heading through both paragraphs and references: the distinct 1947 Fire Service Organization Act and 1948 Fire Service Act, Article 6 municipal responsibility, the FDMA role, local organization variation, and both URLs. Corrected German wording for municipal responsibility for the fire-service system and Indonesian wording so “municipality” does not incorrectly narrow to city government. This is a focused section review; the full article remains partial_revision."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Compared the complete Japanese section 2.3 with all 12 translations: 1995 creation after the Hanshin-Awaji earthquake, Fire Service Organization Act Article 44 request/order pathways, 6,731 registered teams as of 2025-04-01, deployment variation, and the 2025 FDMA source. Corrected Korean “FDMA minister” to “FDMA chief/commissioner” and changed a vehicle-count phrasing to a count of teams. This is a focused section review, not a full-article review."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Compared section 2.4 across Japanese and all 12 translations for the 119 number, call intake/dispatch, information coordination, locally variable vehicle/caller location and video capabilities, and non-universal automation/location precision. Clarified Spanish and Portuguese wording so it refers to locating callers rather than locating calls, corrected the Hindi caller-location phrasing, and changed the Indonesian heading from command center to communications/unit dispatch. This focused review does not complete the full article."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Focused source-to-translation comparison of sections 4.4–4.6: PPE protection limits and exposure/contamination risks; SCBA purpose and variable usable duration; fire apparatus/equipment variability and non-universal performance claims; incident-command roles and stop-operation authority variation; firefighter mental-health support and the WHO recommendation against psychological debriefing for prevention after recent trauma. No material semantic mismatch requiring edits was found in these examined sections. Math/code: not applicable in this scope. This does not certify the rest of the article, full reference-to-claim mapping, native-language editorial quality, or rendered-page accessibility.",
+          "localHashes": {
+            "sourceSha256": "1a2e96bed047896846aa96f4cc002266dbbd97ac3e39d0fbd0db197b4121779e",
+            "translationSha256": "9ffeb5eceae2817c55082fd48373fd8a049613b065daaaa8c7ea710e92f66ae1"
+          },
+          "versionBasis": "Exact UTF-8 file bytes, SHA-256, captured after this focused comparison."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Compared conclusion section 7 with the Japanese source for the shared duties, safety and local-variation caveats, recruitment guidance, and command structure; its meaning is aligned. Added equivalent in-context source links across the Japanese source and all 12 translations for every source formerly listed only at the end: Fire Service Act, FDMA EMS modernization, MHLW treatment scope, water-property data, NIST fire dynamics, CDC/NIOSH PPE and gear contamination, FDMA rescue standards, WHO psychological debriefing and Psychological First Aid, FDMA EV guidance, initial academy training, rank standards, and rescue competition. All 21 distinct article-content source URLs are now present consistently in all 13 staged editions.",
+          "localHashes": {
+            "sourceSha256": "9b9a76aa668b72050b660c7b4131947eb18167a02859ab8c32439ee560d9f20b",
+            "translationSha256": "6926a7226fc7e6766962f791f0f105b93b32d8ffa8bea852b07e4fa466e40ea1"
+          },
+          "disposition": "Staged under D:\\kenji-firefighter-edited-20261215 because C: has no free space; not yet integrated into the workspace. A targeted Hugo build and HTML parity checks passed for this staged revision. Full claim-by-claim audit of all source contents, browser/accessibility, native-language editorial sign-off, publication, and post-publication checks remain open."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Full-article alignment review completed for this edition across sections 1–7 and references; see review.json for the five check categories, normalized hashes and limitations. The evidence is staged on D: pending integration.",
+          "reviewEvidence": "docs/translation-review/post/firefighter-profession-career-civil-service-exam-rescue-tactics/review.json"
+        }
+      ]
+    },
+    "hi": {
+      "status": "partial_revision",
+      "note": "AI full-scope alignment checks for meaning, terminology, quantitative details/units, diagram/code and links are recorded in review.json for the exact source/translation hashes. Evidence and link revisions are staged on D: and not yet integrated into the C: workspace. Native-language/editor sign-off, source claim audit, visual/accessibility inspection, publication and post-publication checks remain open.",
+      "focusedChecks": [
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Focused source-alignment checks/revisions: opening; section 2.1; sections 2.2–2.4; sections 3.1–3.4; section 4 chapter framing and sections 4.1–4.3; recruitment overview; academy preamble; conclusion."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Structural checks: headings and fenced code blocks align across 13 editions; article-only Hugo build renders 13 pages without replacement characters."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Focused section 4.7 source-alignment comparison covering situation-dependent high-rise/underground conditions and EV battery hazards/cooling/SOP caveats; full article comparison remains pending."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Compared sections 4.4–4.6 with the Japanese source. Aligned PPE/SCBA and apparatus caveats; added omitted mental-health support/WHO guidance and localized neutral subsection headings. Full article comparison remains pending."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Focused section 5 comparison: kept recruitment rules and assessment criteria authority/year-specific; normalized subsection headings to avoid implying universal exam tactics, fixed fitness standards, or unverified interview-board judgments. Full article comparison remains pending."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Compared section 6.1 for duration, residential initial training, foundational learning goals, and local/year schedule variation; simplified a promotional heading. Full section 6/article comparison remains pending."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Compared sections 6.2–6.4 for local training rules, rank and promotion caveats, and competition limits. Full article comparison remains pending."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Checked that reference URLs match the Japanese source: added the previously omitted NIOSH contaminated-gear source, moved late-added sources into the References list, and simplified the conclusion heading. Full translation and citation-to-claim audit remains pending."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Compared the fire-tetrahedron diagram against the Japanese definition; removed the residual fixed atmospheric oxygen percentage and aligned the oxidizer label with ordinary-fire context. Confirmed one balanced diagram block."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Compared the Japanese opening heading and full introduction against this edition. The introduction meaning and caveats align; replaced unsupported heroic/guardian framing with a neutral localized heading matching “Fire service work and the scope of this article.” This is a focused opening check; the edition remains partial_revision."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Compared the localized section 2.1 heading with the Japanese “消防組織法と市町村消防の原則”; distinguished the Fire Service Organization Act from the separate Fire Service Act and aligned the municipal-responsibility wording. Heading-only check for this edition in this pass; the article remains partial_revision."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Compared the full Japanese section 2.2 and all 12 existing translations for staffing figures/date, the distinction between career staff and municipal fire corps, legal status, local variation, and citations. The text had described corps members only as volunteers and omitted their official status as part-time special local public employees. Added the FDMA-backed status and volunteer-character explanation and linked the official source in all editions; replaced dual-pillar promotional headings with neutral localized coordination headings. This is a focused section review, not a full-article review."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Compared the complete Japanese section 2.1 against this edition from heading through both paragraphs and references: the distinct 1947 Fire Service Organization Act and 1948 Fire Service Act, Article 6 municipal responsibility, the FDMA role, local organization variation, and both URLs. Corrected German wording for municipal responsibility for the fire-service system and Indonesian wording so “municipality” does not incorrectly narrow to city government. This is a focused section review; the full article remains partial_revision."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Compared the complete Japanese section 2.3 with all 12 translations: 1995 creation after the Hanshin-Awaji earthquake, Fire Service Organization Act Article 44 request/order pathways, 6,731 registered teams as of 2025-04-01, deployment variation, and the 2025 FDMA source. Corrected Korean “FDMA minister” to “FDMA chief/commissioner” and changed a vehicle-count phrasing to a count of teams. This is a focused section review, not a full-article review."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Compared section 2.4 across Japanese and all 12 translations for the 119 number, call intake/dispatch, information coordination, locally variable vehicle/caller location and video capabilities, and non-universal automation/location precision. Clarified Spanish and Portuguese wording so it refers to locating callers rather than locating calls, corrected the Hindi caller-location phrasing, and changed the Indonesian heading from command center to communications/unit dispatch. This focused review does not complete the full article."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Focused source-to-translation comparison of sections 4.4–4.6: PPE protection limits and exposure/contamination risks; SCBA purpose and variable usable duration; fire apparatus/equipment variability and non-universal performance claims; incident-command roles and stop-operation authority variation; firefighter mental-health support and the WHO recommendation against psychological debriefing for prevention after recent trauma. No material semantic mismatch requiring edits was found in these examined sections. Math/code: not applicable in this scope. This does not certify the rest of the article, full reference-to-claim mapping, native-language editorial quality, or rendered-page accessibility.",
+          "localHashes": {
+            "sourceSha256": "1a2e96bed047896846aa96f4cc002266dbbd97ac3e39d0fbd0db197b4121779e",
+            "translationSha256": "049f523ca808570b82a06f67b56ac494a605b1a6f60962d6729a507eefb32f39"
+          },
+          "versionBasis": "Exact UTF-8 file bytes, SHA-256, captured after this focused comparison."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Compared conclusion section 7 with the Japanese source for the shared duties, safety and local-variation caveats, recruitment guidance, and command structure; its meaning is aligned. Added equivalent in-context source links across the Japanese source and all 12 translations for every source formerly listed only at the end: Fire Service Act, FDMA EMS modernization, MHLW treatment scope, water-property data, NIST fire dynamics, CDC/NIOSH PPE and gear contamination, FDMA rescue standards, WHO psychological debriefing and Psychological First Aid, FDMA EV guidance, initial academy training, rank standards, and rescue competition. All 21 distinct article-content source URLs are now present consistently in all 13 staged editions.",
+          "localHashes": {
+            "sourceSha256": "9b9a76aa668b72050b660c7b4131947eb18167a02859ab8c32439ee560d9f20b",
+            "translationSha256": "99384cd335b4bf235cabeb34edbc4a45a971e42b65caceafa0d654120197bcc6"
+          },
+          "disposition": "Staged under D:\\kenji-firefighter-edited-20261215 because C: has no free space; not yet integrated into the workspace. A targeted Hugo build and HTML parity checks passed for this staged revision. Full claim-by-claim audit of all source contents, browser/accessibility, native-language editorial sign-off, publication, and post-publication checks remain open."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Full-article alignment review completed for this edition across sections 1–7 and references; see review.json for the five check categories, normalized hashes and limitations. The evidence is staged on D: pending integration.",
+          "reviewEvidence": "docs/translation-review/post/firefighter-profession-career-civil-service-exam-rescue-tactics/review.json"
+        }
+      ]
+    },
+    "id": {
+      "status": "partial_revision",
+      "note": "AI full-scope alignment checks for meaning, terminology, quantitative details/units, diagram/code and links are recorded in review.json for the exact source/translation hashes. Evidence and link revisions are staged on D: and not yet integrated into the C: workspace. Native-language/editor sign-off, source claim audit, visual/accessibility inspection, publication and post-publication checks remain open.",
+      "focusedChecks": [
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Focused source-alignment checks/revisions: opening; section 2.1; sections 2.2–2.4; sections 3.1–3.4; section 4 chapter framing and sections 4.1–4.3; recruitment overview; academy preamble; conclusion."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Structural checks: headings and fenced code blocks align across 13 editions; article-only Hugo build renders 13 pages without replacement characters."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Focused section 4.7 source-alignment comparison covering situation-dependent high-rise/underground conditions and EV battery hazards/cooling/SOP caveats; full article comparison remains pending."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Compared sections 4.4–4.6 with the Japanese source. Aligned PPE/SCBA and apparatus caveats; added omitted mental-health support/WHO guidance and localized neutral subsection headings. Full article comparison remains pending."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Focused section 5 comparison: kept recruitment rules and assessment criteria authority/year-specific; normalized subsection headings to avoid implying universal exam tactics, fixed fitness standards, or unverified interview-board judgments. Full article comparison remains pending."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Compared section 6.1 for duration, residential initial training, foundational learning goals, and local/year schedule variation; simplified a promotional heading. Full section 6/article comparison remains pending."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Compared sections 6.2–6.4 for local training rules, rank and promotion caveats, and competition limits. Full article comparison remains pending."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Checked that reference URLs match the Japanese source: added the previously omitted NIOSH contaminated-gear source, moved late-added sources into the References list, and simplified the conclusion heading. Full translation and citation-to-claim audit remains pending."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Compared the fire-tetrahedron diagram against the Japanese definition; removed the residual fixed atmospheric oxygen percentage and aligned the oxidizer label with ordinary-fire context. Confirmed one balanced diagram block."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Compared the Japanese opening heading and full introduction against this edition. The introduction meaning and caveats align; replaced unsupported heroic/guardian framing with a neutral localized heading matching “Fire service work and the scope of this article.” This is a focused opening check; the edition remains partial_revision."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Compared the localized section 2.1 heading with the Japanese “消防組織法と市町村消防の原則”; distinguished the Fire Service Organization Act from the separate Fire Service Act and aligned the municipal-responsibility wording. Heading-only check for this edition in this pass; the article remains partial_revision."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Compared the full Japanese section 2.2 and all 12 existing translations for staffing figures/date, the distinction between career staff and municipal fire corps, legal status, local variation, and citations. The text had described corps members only as volunteers and omitted their official status as part-time special local public employees. Added the FDMA-backed status and volunteer-character explanation and linked the official source in all editions; replaced dual-pillar promotional headings with neutral localized coordination headings. This is a focused section review, not a full-article review."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Compared the complete Japanese section 2.1 against this edition from heading through both paragraphs and references: the distinct 1947 Fire Service Organization Act and 1948 Fire Service Act, Article 6 municipal responsibility, the FDMA role, local organization variation, and both URLs. Corrected German wording for municipal responsibility for the fire-service system and Indonesian wording so “municipality” does not incorrectly narrow to city government. This is a focused section review; the full article remains partial_revision."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Compared the complete Japanese section 2.3 with all 12 translations: 1995 creation after the Hanshin-Awaji earthquake, Fire Service Organization Act Article 44 request/order pathways, 6,731 registered teams as of 2025-04-01, deployment variation, and the 2025 FDMA source. Corrected Korean “FDMA minister” to “FDMA chief/commissioner” and changed a vehicle-count phrasing to a count of teams. This is a focused section review, not a full-article review."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Compared section 2.4 across Japanese and all 12 translations for the 119 number, call intake/dispatch, information coordination, locally variable vehicle/caller location and video capabilities, and non-universal automation/location precision. Clarified Spanish and Portuguese wording so it refers to locating callers rather than locating calls, corrected the Hindi caller-location phrasing, and changed the Indonesian heading from command center to communications/unit dispatch. This focused review does not complete the full article."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Focused source-to-translation comparison of sections 4.4–4.6: PPE protection limits and exposure/contamination risks; SCBA purpose and variable usable duration; fire apparatus/equipment variability and non-universal performance claims; incident-command roles and stop-operation authority variation; firefighter mental-health support and the WHO recommendation against psychological debriefing for prevention after recent trauma. No material semantic mismatch requiring edits was found in these examined sections. Math/code: not applicable in this scope. This does not certify the rest of the article, full reference-to-claim mapping, native-language editorial quality, or rendered-page accessibility.",
+          "localHashes": {
+            "sourceSha256": "1a2e96bed047896846aa96f4cc002266dbbd97ac3e39d0fbd0db197b4121779e",
+            "translationSha256": "5be2abf486d3bfb848a29b42ce9e0e97f33fc20d0e97c4a91cc44e12746af649"
+          },
+          "versionBasis": "Exact UTF-8 file bytes, SHA-256, captured after this focused comparison."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Compared conclusion section 7 with the Japanese source for the shared duties, safety and local-variation caveats, recruitment guidance, and command structure; its meaning is aligned. Added equivalent in-context source links across the Japanese source and all 12 translations for every source formerly listed only at the end: Fire Service Act, FDMA EMS modernization, MHLW treatment scope, water-property data, NIST fire dynamics, CDC/NIOSH PPE and gear contamination, FDMA rescue standards, WHO psychological debriefing and Psychological First Aid, FDMA EV guidance, initial academy training, rank standards, and rescue competition. All 21 distinct article-content source URLs are now present consistently in all 13 staged editions.",
+          "localHashes": {
+            "sourceSha256": "9b9a76aa668b72050b660c7b4131947eb18167a02859ab8c32439ee560d9f20b",
+            "translationSha256": "db2d34cc4de5094a4dd033ab7d8df8370ade62ef989f0c9ac2d28a3e171266fd"
+          },
+          "disposition": "Staged under D:\\kenji-firefighter-edited-20261215 because C: has no free space; not yet integrated into the workspace. A targeted Hugo build and HTML parity checks passed for this staged revision. Full claim-by-claim audit of all source contents, browser/accessibility, native-language editorial sign-off, publication, and post-publication checks remain open."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Full-article alignment review completed for this edition across sections 1–7 and references; see review.json for the five check categories, normalized hashes and limitations. The evidence is staged on D: pending integration.",
+          "reviewEvidence": "docs/translation-review/post/firefighter-profession-career-civil-service-exam-rescue-tactics/review.json"
+        }
+      ]
+    },
+    "ko": {
+      "status": "partial_revision",
+      "note": "AI full-scope alignment checks for meaning, terminology, quantitative details/units, diagram/code and links are recorded in review.json for the exact source/translation hashes. Evidence and link revisions are staged on D: and not yet integrated into the C: workspace. Native-language/editor sign-off, source claim audit, visual/accessibility inspection, publication and post-publication checks remain open.",
+      "focusedChecks": [
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Focused source-alignment checks/revisions: opening; section 2.1; sections 2.2–2.4; sections 3.1–3.4; section 4 chapter framing and sections 4.1–4.3; recruitment overview; academy preamble; conclusion."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Structural checks: headings and fenced code blocks align across 13 editions; article-only Hugo build renders 13 pages without replacement characters."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Focused section 4.7 source-alignment comparison covering situation-dependent high-rise/underground conditions and EV battery hazards/cooling/SOP caveats; full article comparison remains pending."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Compared sections 4.4–4.6 with the Japanese source. Aligned PPE/SCBA and apparatus caveats; added omitted mental-health support/WHO guidance and localized neutral subsection headings. Full article comparison remains pending."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Focused section 5 comparison: kept recruitment rules and assessment criteria authority/year-specific; normalized subsection headings to avoid implying universal exam tactics, fixed fitness standards, or unverified interview-board judgments. Full article comparison remains pending."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Compared section 6.1 for duration, residential initial training, foundational learning goals, and local/year schedule variation; simplified a promotional heading. Full section 6/article comparison remains pending."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Compared sections 6.2–6.4 for local training rules, rank and promotion caveats, and competition limits. Full article comparison remains pending."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Corrected the English/Korean label for Japanese rank 消防副士長 to Assistant Fire Sergeant, following Fukuoka City Fire Bureau nomenclature."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Checked that reference URLs match the Japanese source: added the previously omitted NIOSH contaminated-gear source, moved late-added sources into the References list, and simplified the conclusion heading. Full translation and citation-to-claim audit remains pending."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Compared the fire-tetrahedron diagram against the Japanese definition; removed the residual fixed atmospheric oxygen percentage and aligned the oxidizer label with ordinary-fire context. Confirmed one balanced diagram block."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Compared the Japanese opening heading and full introduction against this edition. The introduction meaning and caveats align; replaced unsupported heroic/guardian framing with a neutral localized heading matching “Fire service work and the scope of this article.” This is a focused opening check; the edition remains partial_revision."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Compared the localized section 2.1 heading with the Japanese “消防組織法と市町村消防の原則”; distinguished the Fire Service Organization Act from the separate Fire Service Act and aligned the municipal-responsibility wording. Heading-only check for this edition in this pass; the article remains partial_revision."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Compared the full Japanese section 2.2 and all 12 existing translations for staffing figures/date, the distinction between career staff and municipal fire corps, legal status, local variation, and citations. The text had described corps members only as volunteers and omitted their official status as part-time special local public employees. Added the FDMA-backed status and volunteer-character explanation and linked the official source in all editions; replaced dual-pillar promotional headings with neutral localized coordination headings. This is a focused section review, not a full-article review."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Compared the complete Japanese section 2.1 against this edition from heading through both paragraphs and references: the distinct 1947 Fire Service Organization Act and 1948 Fire Service Act, Article 6 municipal responsibility, the FDMA role, local organization variation, and both URLs. Corrected German wording for municipal responsibility for the fire-service system and Indonesian wording so “municipality” does not incorrectly narrow to city government. This is a focused section review; the full article remains partial_revision."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Compared the complete Japanese section 2.3 with all 12 translations: 1995 creation after the Hanshin-Awaji earthquake, Fire Service Organization Act Article 44 request/order pathways, 6,731 registered teams as of 2025-04-01, deployment variation, and the 2025 FDMA source. Corrected Korean “FDMA minister” to “FDMA chief/commissioner” and changed a vehicle-count phrasing to a count of teams. This is a focused section review, not a full-article review."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Compared section 2.4 across Japanese and all 12 translations for the 119 number, call intake/dispatch, information coordination, locally variable vehicle/caller location and video capabilities, and non-universal automation/location precision. Clarified Spanish and Portuguese wording so it refers to locating callers rather than locating calls, corrected the Hindi caller-location phrasing, and changed the Indonesian heading from command center to communications/unit dispatch. This focused review does not complete the full article."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Focused source-to-translation comparison of sections 4.4–4.6: PPE protection limits and exposure/contamination risks; SCBA purpose and variable usable duration; fire apparatus/equipment variability and non-universal performance claims; incident-command roles and stop-operation authority variation; firefighter mental-health support and the WHO recommendation against psychological debriefing for prevention after recent trauma. No material semantic mismatch requiring edits was found in these examined sections. Math/code: not applicable in this scope. This does not certify the rest of the article, full reference-to-claim mapping, native-language editorial quality, or rendered-page accessibility.",
+          "localHashes": {
+            "sourceSha256": "1a2e96bed047896846aa96f4cc002266dbbd97ac3e39d0fbd0db197b4121779e",
+            "translationSha256": "d9a91951670b4d412cbec0e1a15dfc7cca23c59749ac0dda6229a323f53eaaba"
+          },
+          "versionBasis": "Exact UTF-8 file bytes, SHA-256, captured after this focused comparison."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Compared conclusion section 7 with the Japanese source for the shared duties, safety and local-variation caveats, recruitment guidance, and command structure; its meaning is aligned. Added equivalent in-context source links across the Japanese source and all 12 translations for every source formerly listed only at the end: Fire Service Act, FDMA EMS modernization, MHLW treatment scope, water-property data, NIST fire dynamics, CDC/NIOSH PPE and gear contamination, FDMA rescue standards, WHO psychological debriefing and Psychological First Aid, FDMA EV guidance, initial academy training, rank standards, and rescue competition. All 21 distinct article-content source URLs are now present consistently in all 13 staged editions.",
+          "localHashes": {
+            "sourceSha256": "9b9a76aa668b72050b660c7b4131947eb18167a02859ab8c32439ee560d9f20b",
+            "translationSha256": "1c5fbeccd3aac7e4d0dab9fd68ed86ae6d21594bbfe3862774daaafcdd4ed372"
+          },
+          "disposition": "Staged under D:\\kenji-firefighter-edited-20261215 because C: has no free space; not yet integrated into the workspace. A targeted Hugo build and HTML parity checks passed for this staged revision. Full claim-by-claim audit of all source contents, browser/accessibility, native-language editorial sign-off, publication, and post-publication checks remain open."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Full-article alignment review completed for this edition across sections 1–7 and references; see review.json for the five check categories, normalized hashes and limitations. The evidence is staged on D: pending integration.",
+          "reviewEvidence": "docs/translation-review/post/firefighter-profession-career-civil-service-exam-rescue-tactics/review.json"
+        }
+      ]
+    },
+    "pt": {
+      "status": "partial_revision",
+      "note": "AI full-scope alignment checks for meaning, terminology, quantitative details/units, diagram/code and links are recorded in review.json for the exact source/translation hashes. Evidence and link revisions are staged on D: and not yet integrated into the C: workspace. Native-language/editor sign-off, source claim audit, visual/accessibility inspection, publication and post-publication checks remain open.",
+      "focusedChecks": [
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Focused source-alignment checks/revisions: opening; section 2.1; sections 2.2–2.4; sections 3.1–3.4; section 4 chapter framing and sections 4.1–4.3; recruitment overview; academy preamble; conclusion."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Structural checks: headings and fenced code blocks align across 13 editions; article-only Hugo build renders 13 pages without replacement characters."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Focused section 4.7 source-alignment comparison covering situation-dependent high-rise/underground conditions and EV battery hazards/cooling/SOP caveats; full article comparison remains pending."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Compared sections 4.4–4.6 with the Japanese source. Aligned PPE/SCBA and apparatus caveats; added omitted mental-health support/WHO guidance and localized neutral subsection headings. Full article comparison remains pending."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Focused section 5 comparison: kept recruitment rules and assessment criteria authority/year-specific; normalized subsection headings to avoid implying universal exam tactics, fixed fitness standards, or unverified interview-board judgments. Full article comparison remains pending."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Compared section 6.1 for duration, residential initial training, foundational learning goals, and local/year schedule variation; simplified a promotional heading. Full section 6/article comparison remains pending."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Compared sections 6.2–6.4 for local training rules, rank and promotion caveats, and competition limits. Full article comparison remains pending."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Checked that reference URLs match the Japanese source: added the previously omitted NIOSH contaminated-gear source, moved late-added sources into the References list, and simplified the conclusion heading. Full translation and citation-to-claim audit remains pending."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Compared the fire-tetrahedron diagram against the Japanese definition; removed the residual fixed atmospheric oxygen percentage and aligned the oxidizer label with ordinary-fire context. Confirmed one balanced diagram block."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Compared the Japanese opening heading and full introduction against this edition. The introduction meaning and caveats align; replaced unsupported heroic/guardian framing with a neutral localized heading matching “Fire service work and the scope of this article.” This is a focused opening check; the edition remains partial_revision."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Compared the localized section 2.1 heading with the Japanese “消防組織法と市町村消防の原則”; distinguished the Fire Service Organization Act from the separate Fire Service Act and aligned the municipal-responsibility wording. Heading-only check for this edition in this pass; the article remains partial_revision."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Compared the full Japanese section 2.2 and all 12 existing translations for staffing figures/date, the distinction between career staff and municipal fire corps, legal status, local variation, and citations. The text had described corps members only as volunteers and omitted their official status as part-time special local public employees. Added the FDMA-backed status and volunteer-character explanation and linked the official source in all editions; replaced dual-pillar promotional headings with neutral localized coordination headings. This is a focused section review, not a full-article review."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Compared the complete Japanese section 2.1 against this edition from heading through both paragraphs and references: the distinct 1947 Fire Service Organization Act and 1948 Fire Service Act, Article 6 municipal responsibility, the FDMA role, local organization variation, and both URLs. Corrected German wording for municipal responsibility for the fire-service system and Indonesian wording so “municipality” does not incorrectly narrow to city government. This is a focused section review; the full article remains partial_revision."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Compared the complete Japanese section 2.3 with all 12 translations: 1995 creation after the Hanshin-Awaji earthquake, Fire Service Organization Act Article 44 request/order pathways, 6,731 registered teams as of 2025-04-01, deployment variation, and the 2025 FDMA source. Corrected Korean “FDMA minister” to “FDMA chief/commissioner” and changed a vehicle-count phrasing to a count of teams. This is a focused section review, not a full-article review."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Compared section 2.4 across Japanese and all 12 translations for the 119 number, call intake/dispatch, information coordination, locally variable vehicle/caller location and video capabilities, and non-universal automation/location precision. Clarified Spanish and Portuguese wording so it refers to locating callers rather than locating calls, corrected the Hindi caller-location phrasing, and changed the Indonesian heading from command center to communications/unit dispatch. This focused review does not complete the full article."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Focused source-to-translation comparison of sections 4.4–4.6: PPE protection limits and exposure/contamination risks; SCBA purpose and variable usable duration; fire apparatus/equipment variability and non-universal performance claims; incident-command roles and stop-operation authority variation; firefighter mental-health support and the WHO recommendation against psychological debriefing for prevention after recent trauma. No material semantic mismatch requiring edits was found in these examined sections. Math/code: not applicable in this scope. This does not certify the rest of the article, full reference-to-claim mapping, native-language editorial quality, or rendered-page accessibility.",
+          "localHashes": {
+            "sourceSha256": "1a2e96bed047896846aa96f4cc002266dbbd97ac3e39d0fbd0db197b4121779e",
+            "translationSha256": "7d10c0e0641a8dea0be5a9f03cb68037ca2fd8dd678c13cc7ca31626bf3bf5a3"
+          },
+          "versionBasis": "Exact UTF-8 file bytes, SHA-256, captured after this focused comparison."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Compared conclusion section 7 with the Japanese source for the shared duties, safety and local-variation caveats, recruitment guidance, and command structure; its meaning is aligned. Added equivalent in-context source links across the Japanese source and all 12 translations for every source formerly listed only at the end: Fire Service Act, FDMA EMS modernization, MHLW treatment scope, water-property data, NIST fire dynamics, CDC/NIOSH PPE and gear contamination, FDMA rescue standards, WHO psychological debriefing and Psychological First Aid, FDMA EV guidance, initial academy training, rank standards, and rescue competition. All 21 distinct article-content source URLs are now present consistently in all 13 staged editions.",
+          "localHashes": {
+            "sourceSha256": "9b9a76aa668b72050b660c7b4131947eb18167a02859ab8c32439ee560d9f20b",
+            "translationSha256": "9f284b884dde7cdf77963eabfe913b7320f9a11104935b8822a0695f7be9dea5"
+          },
+          "disposition": "Staged under D:\\kenji-firefighter-edited-20261215 because C: has no free space; not yet integrated into the workspace. A targeted Hugo build and HTML parity checks passed for this staged revision. Full claim-by-claim audit of all source contents, browser/accessibility, native-language editorial sign-off, publication, and post-publication checks remain open."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Full-article alignment review completed for this edition across sections 1–7 and references; see review.json for the five check categories, normalized hashes and limitations. The evidence is staged on D: pending integration.",
+          "reviewEvidence": "docs/translation-review/post/firefighter-profession-career-civil-service-exam-rescue-tactics/review.json"
+        }
+      ]
+    },
+    "ru": {
+      "status": "partial_revision",
+      "note": "AI full-scope alignment checks for meaning, terminology, quantitative details/units, diagram/code and links are recorded in review.json for the exact source/translation hashes. Evidence and link revisions are staged on D: and not yet integrated into the C: workspace. Native-language/editor sign-off, source claim audit, visual/accessibility inspection, publication and post-publication checks remain open.",
+      "focusedChecks": [
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Focused source-alignment checks/revisions: opening; section 2.1; sections 2.2–2.4; sections 3.1–3.4; section 4 chapter framing and sections 4.1–4.3; recruitment overview; academy preamble; conclusion."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Structural checks: headings and fenced code blocks align across 13 editions; article-only Hugo build renders 13 pages without replacement characters."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Focused section 4.7 source-alignment comparison covering situation-dependent high-rise/underground conditions and EV battery hazards/cooling/SOP caveats; full article comparison remains pending."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Compared sections 4.4–4.6 with the Japanese source. Aligned PPE/SCBA and apparatus caveats; added omitted mental-health support/WHO guidance and localized neutral subsection headings. Full article comparison remains pending."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Focused section 5 comparison: kept recruitment rules and assessment criteria authority/year-specific; normalized subsection headings to avoid implying universal exam tactics, fixed fitness standards, or unverified interview-board judgments. Full article comparison remains pending."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Compared section 6.1 for duration, residential initial training, foundational learning goals, and local/year schedule variation; simplified a promotional heading. Full section 6/article comparison remains pending."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Compared sections 6.2–6.4 for local training rules, rank and promotion caveats, and competition limits. Full article comparison remains pending."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Checked that reference URLs match the Japanese source: added the previously omitted NIOSH contaminated-gear source, moved late-added sources into the References list, and simplified the conclusion heading. Full translation and citation-to-claim audit remains pending."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Compared the fire-tetrahedron diagram against the Japanese definition; removed the residual fixed atmospheric oxygen percentage and aligned the oxidizer label with ordinary-fire context. Confirmed one balanced diagram block."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Compared the Japanese opening heading and full introduction against this edition. The introduction meaning and caveats align; replaced unsupported heroic/guardian framing with a neutral localized heading matching “Fire service work and the scope of this article.” This is a focused opening check; the edition remains partial_revision."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Compared the localized section 2.1 heading with the Japanese “消防組織法と市町村消防の原則”; distinguished the Fire Service Organization Act from the separate Fire Service Act and aligned the municipal-responsibility wording. Heading-only check for this edition in this pass; the article remains partial_revision."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Compared the full Japanese section 2.2 and all 12 existing translations for staffing figures/date, the distinction between career staff and municipal fire corps, legal status, local variation, and citations. The text had described corps members only as volunteers and omitted their official status as part-time special local public employees. Added the FDMA-backed status and volunteer-character explanation and linked the official source in all editions; replaced dual-pillar promotional headings with neutral localized coordination headings. This is a focused section review, not a full-article review."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Compared the complete Japanese section 2.1 against this edition from heading through both paragraphs and references: the distinct 1947 Fire Service Organization Act and 1948 Fire Service Act, Article 6 municipal responsibility, the FDMA role, local organization variation, and both URLs. Corrected German wording for municipal responsibility for the fire-service system and Indonesian wording so “municipality” does not incorrectly narrow to city government. This is a focused section review; the full article remains partial_revision."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Compared the complete Japanese section 2.3 with all 12 translations: 1995 creation after the Hanshin-Awaji earthquake, Fire Service Organization Act Article 44 request/order pathways, 6,731 registered teams as of 2025-04-01, deployment variation, and the 2025 FDMA source. Corrected Korean “FDMA minister” to “FDMA chief/commissioner” and changed a vehicle-count phrasing to a count of teams. This is a focused section review, not a full-article review."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Compared section 2.4 across Japanese and all 12 translations for the 119 number, call intake/dispatch, information coordination, locally variable vehicle/caller location and video capabilities, and non-universal automation/location precision. Clarified Spanish and Portuguese wording so it refers to locating callers rather than locating calls, corrected the Hindi caller-location phrasing, and changed the Indonesian heading from command center to communications/unit dispatch. This focused review does not complete the full article."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Focused source-to-translation comparison of sections 4.4–4.6: PPE protection limits and exposure/contamination risks; SCBA purpose and variable usable duration; fire apparatus/equipment variability and non-universal performance claims; incident-command roles and stop-operation authority variation; firefighter mental-health support and the WHO recommendation against psychological debriefing for prevention after recent trauma. No material semantic mismatch requiring edits was found in these examined sections. Math/code: not applicable in this scope. This does not certify the rest of the article, full reference-to-claim mapping, native-language editorial quality, or rendered-page accessibility.",
+          "localHashes": {
+            "sourceSha256": "1a2e96bed047896846aa96f4cc002266dbbd97ac3e39d0fbd0db197b4121779e",
+            "translationSha256": "2b1cfeee7ac793f60fc77e6a35cc2273d6e33afa0cc0d81239e91a8bf8f35af0"
+          },
+          "versionBasis": "Exact UTF-8 file bytes, SHA-256, captured after this focused comparison."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Compared conclusion section 7 with the Japanese source for the shared duties, safety and local-variation caveats, recruitment guidance, and command structure; its meaning is aligned. Added equivalent in-context source links across the Japanese source and all 12 translations for every source formerly listed only at the end: Fire Service Act, FDMA EMS modernization, MHLW treatment scope, water-property data, NIST fire dynamics, CDC/NIOSH PPE and gear contamination, FDMA rescue standards, WHO psychological debriefing and Psychological First Aid, FDMA EV guidance, initial academy training, rank standards, and rescue competition. All 21 distinct article-content source URLs are now present consistently in all 13 staged editions.",
+          "localHashes": {
+            "sourceSha256": "9b9a76aa668b72050b660c7b4131947eb18167a02859ab8c32439ee560d9f20b",
+            "translationSha256": "7245293e3a2ce77206c1e8bce4b3c5b4c2c527aba203861ba5a46befa9702ce8"
+          },
+          "disposition": "Staged under D:\\kenji-firefighter-edited-20261215 because C: has no free space; not yet integrated into the workspace. A targeted Hugo build and HTML parity checks passed for this staged revision. Full claim-by-claim audit of all source contents, browser/accessibility, native-language editorial sign-off, publication, and post-publication checks remain open."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Full-article alignment review completed for this edition across sections 1–7 and references; see review.json for the five check categories, normalized hashes and limitations. The evidence is staged on D: pending integration.",
+          "reviewEvidence": "docs/translation-review/post/firefighter-profession-career-civil-service-exam-rescue-tactics/review.json"
+        }
+      ]
+    },
+    "zh-cn": {
+      "status": "partial_revision",
+      "note": "AI full-scope alignment checks for meaning, terminology, quantitative details/units, diagram/code and links are recorded in review.json for the exact source/translation hashes. Evidence and link revisions are staged on D: and not yet integrated into the C: workspace. Native-language/editor sign-off, source claim audit, visual/accessibility inspection, publication and post-publication checks remain open.",
+      "focusedChecks": [
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Focused source-alignment checks/revisions: opening; section 2.1; sections 2.2–2.4; sections 3.1–3.4; section 4 chapter framing and sections 4.1–4.3; recruitment overview; academy preamble; conclusion."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Structural checks: headings and fenced code blocks align across 13 editions; article-only Hugo build renders 13 pages without replacement characters."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Focused section 4.7 source-alignment comparison covering situation-dependent high-rise/underground conditions and EV battery hazards/cooling/SOP caveats; full article comparison remains pending."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Compared sections 4.4–4.6 with the Japanese source. Aligned PPE/SCBA and apparatus caveats; added omitted mental-health support/WHO guidance and localized neutral subsection headings. Full article comparison remains pending."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Focused section 5 comparison: kept recruitment rules and assessment criteria authority/year-specific; normalized subsection headings to avoid implying universal exam tactics, fixed fitness standards, or unverified interview-board judgments. Full article comparison remains pending."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Compared section 6.1 for duration, residential initial training, foundational learning goals, and local/year schedule variation; simplified a promotional heading. Full section 6/article comparison remains pending."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Compared sections 6.2–6.4 for local training rules, rank and promotion caveats, and competition limits. Full article comparison remains pending."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Replaced ambiguous Simplified Chinese “阶级” with “职级” in the Japanese firefighter rank description."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Checked that reference URLs match the Japanese source: added the previously omitted NIOSH contaminated-gear source, moved late-added sources into the References list, and simplified the conclusion heading. Full translation and citation-to-claim audit remains pending."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Compared the fire-tetrahedron diagram against the Japanese definition; removed the residual fixed atmospheric oxygen percentage and aligned the oxidizer label with ordinary-fire context. Confirmed one balanced diagram block."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Clarified psychological debriefing as 心理复盘 (psychological debriefing) in the translated WHO recommendation to distinguish it from general counseling."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Compared the Japanese opening heading and full introduction against this edition. The introduction meaning and caveats align; replaced unsupported heroic/guardian framing with a neutral localized heading matching “Fire service work and the scope of this article.” This is a focused opening check; the edition remains partial_revision."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Compared the localized section 2.1 heading with the Japanese “消防組織法と市町村消防の原則”; distinguished the Fire Service Organization Act from the separate Fire Service Act and aligned the municipal-responsibility wording. Heading-only check for this edition in this pass; the article remains partial_revision."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Compared the full Japanese section 2.2 and all 12 existing translations for staffing figures/date, the distinction between career staff and municipal fire corps, legal status, local variation, and citations. The text had described corps members only as volunteers and omitted their official status as part-time special local public employees. Added the FDMA-backed status and volunteer-character explanation and linked the official source in all editions; replaced dual-pillar promotional headings with neutral localized coordination headings. This is a focused section review, not a full-article review."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Compared the complete Japanese section 2.1 against this edition from heading through both paragraphs and references: the distinct 1947 Fire Service Organization Act and 1948 Fire Service Act, Article 6 municipal responsibility, the FDMA role, local organization variation, and both URLs. Corrected German wording for municipal responsibility for the fire-service system and Indonesian wording so “municipality” does not incorrectly narrow to city government. This is a focused section review; the full article remains partial_revision."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Compared the complete Japanese section 2.3 with all 12 translations: 1995 creation after the Hanshin-Awaji earthquake, Fire Service Organization Act Article 44 request/order pathways, 6,731 registered teams as of 2025-04-01, deployment variation, and the 2025 FDMA source. Corrected Korean “FDMA minister” to “FDMA chief/commissioner” and changed a vehicle-count phrasing to a count of teams. This is a focused section review, not a full-article review."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Compared section 2.4 across Japanese and all 12 translations for the 119 number, call intake/dispatch, information coordination, locally variable vehicle/caller location and video capabilities, and non-universal automation/location precision. Clarified Spanish and Portuguese wording so it refers to locating callers rather than locating calls, corrected the Hindi caller-location phrasing, and changed the Indonesian heading from command center to communications/unit dispatch. This focused review does not complete the full article."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Focused source-to-translation comparison of sections 4.4–4.6: PPE protection limits and exposure/contamination risks; SCBA purpose and variable usable duration; fire apparatus/equipment variability and non-universal performance claims; incident-command roles and stop-operation authority variation; firefighter mental-health support and the WHO recommendation against psychological debriefing for prevention after recent trauma. No material semantic mismatch requiring edits was found in these examined sections. Math/code: not applicable in this scope. This does not certify the rest of the article, full reference-to-claim mapping, native-language editorial quality, or rendered-page accessibility.",
+          "localHashes": {
+            "sourceSha256": "1a2e96bed047896846aa96f4cc002266dbbd97ac3e39d0fbd0db197b4121779e",
+            "translationSha256": "8b33f513b2bf6440a71844dba82dd131742e22cfdf3fe8ef9d42a09cd0cf183d"
+          },
+          "versionBasis": "Exact UTF-8 file bytes, SHA-256, captured after this focused comparison."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Compared conclusion section 7 with the Japanese source for the shared duties, safety and local-variation caveats, recruitment guidance, and command structure; its meaning is aligned. Added equivalent in-context source links across the Japanese source and all 12 translations for every source formerly listed only at the end: Fire Service Act, FDMA EMS modernization, MHLW treatment scope, water-property data, NIST fire dynamics, CDC/NIOSH PPE and gear contamination, FDMA rescue standards, WHO psychological debriefing and Psychological First Aid, FDMA EV guidance, initial academy training, rank standards, and rescue competition. All 21 distinct article-content source URLs are now present consistently in all 13 staged editions.",
+          "localHashes": {
+            "sourceSha256": "9b9a76aa668b72050b660c7b4131947eb18167a02859ab8c32439ee560d9f20b",
+            "translationSha256": "37538edbf7ce665c579ec374b197e3899f1583edac9e06ba2eb19fa3097392ce"
+          },
+          "disposition": "Staged under D:\\kenji-firefighter-edited-20261215 because C: has no free space; not yet integrated into the workspace. A targeted Hugo build and HTML parity checks passed for this staged revision. Full claim-by-claim audit of all source contents, browser/accessibility, native-language editorial sign-off, publication, and post-publication checks remain open."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Full-article alignment review completed for this edition across sections 1–7 and references; see review.json for the five check categories, normalized hashes and limitations. The evidence is staged on D: pending integration.",
+          "reviewEvidence": "docs/translation-review/post/firefighter-profession-career-civil-service-exam-rescue-tactics/review.json"
+        }
+      ]
+    },
+    "zh-tw": {
+      "status": "partial_revision",
+      "note": "AI full-scope alignment checks for meaning, terminology, quantitative details/units, diagram/code and links are recorded in review.json for the exact source/translation hashes. Evidence and link revisions are staged on D: and not yet integrated into the C: workspace. Native-language/editor sign-off, source claim audit, visual/accessibility inspection, publication and post-publication checks remain open.",
+      "focusedChecks": [
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Focused source-alignment checks/revisions: opening; section 2.1; sections 2.2–2.4; sections 3.1–3.4; section 4 chapter framing and sections 4.1–4.3; recruitment overview; academy preamble; conclusion."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Structural checks: headings and fenced code blocks align across 13 editions; article-only Hugo build renders 13 pages without replacement characters."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Focused section 4.7 source-alignment comparison covering situation-dependent high-rise/underground conditions and EV battery hazards/cooling/SOP caveats; full article comparison remains pending."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Compared sections 4.4–4.6 with the Japanese source. Aligned PPE/SCBA and apparatus caveats; added omitted mental-health support/WHO guidance and localized neutral subsection headings. Full article comparison remains pending."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Focused section 5 comparison: kept recruitment rules and assessment criteria authority/year-specific; normalized subsection headings to avoid implying universal exam tactics, fixed fitness standards, or unverified interview-board judgments. Full article comparison remains pending."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Compared section 6.1 for duration, residential initial training, foundational learning goals, and local/year schedule variation; simplified a promotional heading. Full section 6/article comparison remains pending."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Compared sections 6.2–6.4 for local training rules, rank and promotion caveats, and competition limits. Full article comparison remains pending."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Checked that reference URLs match the Japanese source: added the previously omitted NIOSH contaminated-gear source, moved late-added sources into the References list, and simplified the conclusion heading. Full translation and citation-to-claim audit remains pending."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Compared the fire-tetrahedron diagram against the Japanese definition; removed the residual fixed atmospheric oxygen percentage and aligned the oxidizer label with ordinary-fire context. Confirmed one balanced diagram block."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Clarified psychological debriefing as 心理复盘 (psychological debriefing) in the translated WHO recommendation to distinguish it from general counseling."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Compared the Japanese opening heading and full introduction against this edition. The introduction meaning and caveats align; replaced unsupported heroic/guardian framing with a neutral localized heading matching “Fire service work and the scope of this article.” This is a focused opening check; the edition remains partial_revision."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Compared the localized section 2.1 heading with the Japanese “消防組織法と市町村消防の原則”; distinguished the Fire Service Organization Act from the separate Fire Service Act and aligned the municipal-responsibility wording. Heading-only check for this edition in this pass; the article remains partial_revision."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Compared the full Japanese section 2.2 and all 12 existing translations for staffing figures/date, the distinction between career staff and municipal fire corps, legal status, local variation, and citations. The text had described corps members only as volunteers and omitted their official status as part-time special local public employees. Added the FDMA-backed status and volunteer-character explanation and linked the official source in all editions; replaced dual-pillar promotional headings with neutral localized coordination headings. This is a focused section review, not a full-article review."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Compared the complete Japanese section 2.1 against this edition from heading through both paragraphs and references: the distinct 1947 Fire Service Organization Act and 1948 Fire Service Act, Article 6 municipal responsibility, the FDMA role, local organization variation, and both URLs. Corrected German wording for municipal responsibility for the fire-service system and Indonesian wording so “municipality” does not incorrectly narrow to city government. This is a focused section review; the full article remains partial_revision."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Compared the complete Japanese section 2.3 with all 12 translations: 1995 creation after the Hanshin-Awaji earthquake, Fire Service Organization Act Article 44 request/order pathways, 6,731 registered teams as of 2025-04-01, deployment variation, and the 2025 FDMA source. Corrected Korean “FDMA minister” to “FDMA chief/commissioner” and changed a vehicle-count phrasing to a count of teams. This is a focused section review, not a full-article review."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Compared section 2.4 across Japanese and all 12 translations for the 119 number, call intake/dispatch, information coordination, locally variable vehicle/caller location and video capabilities, and non-universal automation/location precision. Clarified Spanish and Portuguese wording so it refers to locating callers rather than locating calls, corrected the Hindi caller-location phrasing, and changed the Indonesian heading from command center to communications/unit dispatch. This focused review does not complete the full article."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Focused source-to-translation comparison of sections 4.4–4.6: PPE protection limits and exposure/contamination risks; SCBA purpose and variable usable duration; fire apparatus/equipment variability and non-universal performance claims; incident-command roles and stop-operation authority variation; firefighter mental-health support and the WHO recommendation against psychological debriefing for prevention after recent trauma. No material semantic mismatch requiring edits was found in these examined sections. Math/code: not applicable in this scope. This does not certify the rest of the article, full reference-to-claim mapping, native-language editorial quality, or rendered-page accessibility.",
+          "localHashes": {
+            "sourceSha256": "1a2e96bed047896846aa96f4cc002266dbbd97ac3e39d0fbd0db197b4121779e",
+            "translationSha256": "25b0531b1294fb8e324f97bc9d5f1528553265815958753dfd05ac3d49ab88d5"
+          },
+          "versionBasis": "Exact UTF-8 file bytes, SHA-256, captured after this focused comparison."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Compared conclusion section 7 with the Japanese source for the shared duties, safety and local-variation caveats, recruitment guidance, and command structure; its meaning is aligned. Added equivalent in-context source links across the Japanese source and all 12 translations for every source formerly listed only at the end: Fire Service Act, FDMA EMS modernization, MHLW treatment scope, water-property data, NIST fire dynamics, CDC/NIOSH PPE and gear contamination, FDMA rescue standards, WHO psychological debriefing and Psychological First Aid, FDMA EV guidance, initial academy training, rank standards, and rescue competition. All 21 distinct article-content source URLs are now present consistently in all 13 staged editions.",
+          "localHashes": {
+            "sourceSha256": "9b9a76aa668b72050b660c7b4131947eb18167a02859ab8c32439ee560d9f20b",
+            "translationSha256": "73264b96077a415b9f935105845c8c58e4a8626e4c00ef0739e22e48535f048d"
+          },
+          "disposition": "Staged under D:\\kenji-firefighter-edited-20261215 because C: has no free space; not yet integrated into the workspace. A targeted Hugo build and HTML parity checks passed for this staged revision. Full claim-by-claim audit of all source contents, browser/accessibility, native-language editorial sign-off, publication, and post-publication checks remain open."
+        },
+        {
+          "date": "2026-12-15",
+          "reviewer": "Codex (AI)",
+          "scope": "Full-article alignment review completed for this edition across sections 1–7 and references; see review.json for the five check categories, normalized hashes and limitations. The evidence is staged on D: pending integration.",
+          "reviewEvidence": "docs/translation-review/post/firefighter-profession-career-civil-service-exam-rescue-tactics/review.json"
+        }
+      ]
+    }
+  },
+  "translationNotes": {
+    "en": {
+      "status": "partial_revision",
+      "note": "AI full-scope alignment evidence for meaning, terminology, quantities/units, diagram/code and links is in review.json, staged on D: and not yet integrated into the workspace. Native-language/editor approval, visual/accessibility checks, exhaustive source verification and publication checks remain pending."
+    },
+    "ar": {
+      "status": "partial_revision",
+      "note": "AI full-scope alignment evidence for meaning, terminology, quantities/units, diagram/code and links is in review.json, staged on D: and not yet integrated into the workspace. Native-language/editor approval, visual/accessibility checks, exhaustive source verification and publication checks remain pending."
+    }
+  },
+  "sources": [
+    {
+      "topic": "EV / next-generation vehicle incident response",
+      "url": "https://www.fdma.go.jp/publication/hakusho/r6/report8/68736.html"
+    },
+    {
+      "topic": "Japan rescue activity safety standards",
+      "url": "https://www.fdma.go.jp/laws/kokuji/post77/"
+    },
+    {
+      "topic": "WHO psychological debriefing recommendation",
+      "url": "https://www.who.int/teams/mental-health-and-substance-use/treatment-care/mental-health-gap-action-programme/evidence-centre/other-significant-emotional-and-medical-unexplained-somatic-complaints/psychological-debriefing-in-people-exposed-to-a-recent-traumatic-event"
+    },
+    {
+      "topic": "WHO Psychological First Aid guide",
+      "url": "https://www.who.int/publications-detail-redirect/9789241548205"
+    },
+    {
+      "topic": "NIOSH protective clothing and ensembles",
+      "url": "https://www.cdc.gov/niosh/ppe/protective-clothing/"
+    },
+    {
+      "topic": "NIOSH contaminated firefighter gear exposure",
+      "url": "https://www.cdc.gov/niosh/bulletin/2026/contaminated-ff-gear.html"
+    },
+    {
+      "topic": "FDMA recruit fire academy training",
+      "url": "https://www.fdma.go.jp/relocation/josei_shokuin/become/academy.html"
+    },
+    {
+      "topic": "FDMA firefighter rank standard (nine standard ranks; municipal application rules)",
+      "url": "https://www.fdma.go.jp/laws/kokuji/post12/"
+    },
+    {
+      "topic": "FDMA 2025 White Paper: professional fire service employees and fire corps staffing as of 2025-04-01",
+      "url": "https://www.fdma.go.jp/publication/hakusho/r7/items/r7_kihonkoumoku.pdf#page=6"
+    },
+    {
+      "topic": "Tokyo Fire Department staffing and organization (staff count as of 2026-01-01)",
+      "url": "https://www.tfd-saiyo.jp/about/organization/"
+    },
+    {
+      "topic": "FDMA National Fire Rescue Technical Competition overview",
+      "url": "https://www.fdma.go.jp/publication/hakusho/r5/chapter2/section6/66975.html"
+    },
+    {
+      "topic": "FDMA 2025 White Paper: Emergency Fire Response Teams and deployment authority",
+      "url": "https://www.fdma.go.jp/publication/hakusho/r7/report3/69204.html"
+    },
+    {
+      "topic": "Water enthalpy of vaporization at 100°C (CRC Handbook data via Chemistry LibreTexts)",
+      "url": "https://chem.libretexts.org/Ancillary_Materials/Reference/Reference_Tables/Solvents/S2%3A_Properties_of_Water"
+    },
+    {
+      "topic": "FDMA Fire-Service Capacity Development Guideline: ambulance staffing and emergency life-saving technician standard",
+      "url": "https://www.fdma.go.jp/laws/kokuji/post4/"
+    },
+    {
+      "topic": "MHLW committee reviewing emergency life-saving treatment scope (meetings in 2026)",
+      "url": "https://www.mhlw.go.jp/stf/newpage_71011.html"
+    },
+    {
+      "topic": "Fukuoka City Fire Bureau English rendering of 消防副士長 as Assistant Fire Sergeant",
+      "url": "https://www.city.fukuoka.lg.jp/syobo/somu/about/documents/0_4.pdf#page=4"
+    },
+    {
+      "topic": "FDMA official fire corps role and legal status: part-time special local public employees with a volunteer character",
+      "url": "https://www.fdma.go.jp/relocation/syobodan/about/role/"
+    },
+    {
+      "topic": "Fire Service Organization Act (1947), e-Gov official text link in the article; text extraction was unreadable in this session",
+      "url": "https://laws.e-gov.go.jp/law/322AC0000000226"
+    },
+    {
+      "topic": "FDMA White Paper overview of municipal fire-service organization",
+      "url": "https://www.fdma.go.jp/publication/hakusho/r6/chapter2/section1/67992.html"
+    },
+    {
+      "topic": "Inagi City official English explanation of Fire Service Organization Act Article 6 municipal responsibility",
+      "url": "https://www.city.inagi.tokyo.jp/en/faq/kurashi/1001523/1001524.html"
+    }
+  ],
+  "articleBuild": {
+    "date": "2026-12-15",
+    "hugoVersion": "0.139.0+extended",
+    "command": "hugo --minify --contentDir <temporary staging directory containing this article bundle> --destination <unique temporary directory>",
+    "exitCode": 0,
+    "renderedExistingEditions": 13,
+    "markdownStructure": "Every edition: 8 h2, 23 h3, 2 h4; 1 balanced fenced ASCII diagram block (2 fence delimiter lines).",
+    "htmlChecks": {
+      "headingCountsIncludingTemplate": "Every rendered edition: 11 h2, 24 h3, 2 h4.",
+      "replacementCharacterPages": 0,
+      "duplicateJapaneseMentalHealthParagraph": false,
+      "duplicateEnglishMentalHealthParagraph": false,
+      "section46SupportParagraphsPresentInAllEditions": true,
+      "section5HeadingsNormalizedInAllEditions": true,
+      "section61HeadingsNormalizedInAllEditions": true,
+      "referenceURLSetsIdenticalAcrossAllEditions": true,
+      "uniqueReferenceURLsPerEdition": 20,
+      "referenceBulletsConsolidatedBeforeDisclaimer": true,
+      "conclusionHeadingsNeutralizedAcrossAllEditions": true,
+      "fireTetrahedronDiagramAlignedAcrossEditions": true,
+      "fencedDiagramBlocksPerEdition": 1,
+      "section33StaffingNumbersAlignedAcrossEditions": true
+    },
+    "warnings": [
+      "Article-only build reported Search and Archives pages absent from the staged content and no home JSON layout.",
+      "Portuguese theme i18n strings were reported missing despite i18n/pt.yaml; root cause remains open."
+    ],
+    "limitations": [
+      "Article-only staged Hugo build; does not represent full-site build status.",
+      "Static generation and structural inspection only; rendered visual/accessibility, native-language/editor, publication, and post-publication checks remain pending.",
+      "Two e-Gov law destinations opened without readable text in the browsing extraction; primary destinations are linked but their rendered legal text was not independently inspected in this session.",
+      "A prior ledger entry incorrectly described the one fenced diagram as two code blocks; corrected here after direct source inspection. The diagram count is now verified as one per edition."
+    ]
+  },
+  "renderedPageInspection": {
+    "status": "partial",
+    "notes": "Static HTML inspection only. Browser visual/accessibility inspection remains pending; the CUA runtime previously failed to initialize because a kernel asset path was unavailable."
+  },
+  "workingSnapshot": {
+    "date": "2026-12-15",
+    "status": "staged_edition_hashes_not_integrated",
+    "hashAlgorithm": "SHA-256 of exact UTF-8 file bytes in the D: staged editions",
+    "note": "These hashes identify the staged files; C: workspace hashes must be refreshed after integration. They do not imply publication or human editorial approval.",
+    "editions": {
+      "ja": {
+        "path": "content/post/firefighter-profession-career-civil-service-exam-rescue-tactics/index.md",
+        "sha256": "9b9a76aa668b72050b660c7b4131947eb18167a02859ab8c32439ee560d9f20b"
+      },
+      "ar": {
+        "path": "content/post/firefighter-profession-career-civil-service-exam-rescue-tactics/index.ar.md",
+        "sha256": "7d2cbc542f47e79cea7b3f88b2cdf83b90a7e970ac3b2af9cc6a28ec6c73821c"
+      },
+      "de": {
+        "path": "content/post/firefighter-profession-career-civil-service-exam-rescue-tactics/index.de.md",
+        "sha256": "1e7796cc1a8505b6caa44e4768f2fb80788bec4e66dad791f40b87fbd33dc985"
+      },
+      "en": {
+        "path": "content/post/firefighter-profession-career-civil-service-exam-rescue-tactics/index.en.md",
+        "sha256": "e2cc3497f620eebe8f9d14de6995280e9d4c68a3d2ef80af7058fc477f7fbc1b"
+      },
+      "es": {
+        "path": "content/post/firefighter-profession-career-civil-service-exam-rescue-tactics/index.es.md",
+        "sha256": "1798acacf8b3f9193cc972ab7d31c7baaa434dc9655ceaa02ef23057580cd4c7"
+      },
+      "fr": {
+        "path": "content/post/firefighter-profession-career-civil-service-exam-rescue-tactics/index.fr.md",
+        "sha256": "6926a7226fc7e6766962f791f0f105b93b32d8ffa8bea852b07e4fa466e40ea1"
+      },
+      "hi": {
+        "path": "content/post/firefighter-profession-career-civil-service-exam-rescue-tactics/index.hi.md",
+        "sha256": "99384cd335b4bf235cabeb34edbc4a45a971e42b65caceafa0d654120197bcc6"
+      },
+      "id": {
+        "path": "content/post/firefighter-profession-career-civil-service-exam-rescue-tactics/index.id.md",
+        "sha256": "db2d34cc4de5094a4dd033ab7d8df8370ade62ef989f0c9ac2d28a3e171266fd"
+      },
+      "ko": {
+        "path": "content/post/firefighter-profession-career-civil-service-exam-rescue-tactics/index.ko.md",
+        "sha256": "1c5fbeccd3aac7e4d0dab9fd68ed86ae6d21594bbfe3862774daaafcdd4ed372"
+      },
+      "pt": {
+        "path": "content/post/firefighter-profession-career-civil-service-exam-rescue-tactics/index.pt.md",
+        "sha256": "9f284b884dde7cdf77963eabfe913b7320f9a11104935b8822a0695f7be9dea5"
+      },
+      "ru": {
+        "path": "content/post/firefighter-profession-career-civil-service-exam-rescue-tactics/index.ru.md",
+        "sha256": "7245293e3a2ce77206c1e8bce4b3c5b4c2c527aba203861ba5a46befa9702ce8"
+      },
+      "zh-cn": {
+        "path": "content/post/firefighter-profession-career-civil-service-exam-rescue-tactics/index.zh-cn.md",
+        "sha256": "37538edbf7ce665c579ec374b197e3899f1583edac9e06ba2eb19fa3097392ce"
+      },
+      "zh-tw": {
+        "path": "content/post/firefighter-profession-career-civil-service-exam-rescue-tactics/index.zh-tw.md",
+        "sha256": "73264b96077a415b9f935105845c8c58e4a8626e4c00ef0739e22e48535f048d"
+      }
+    }
+  },
+  "focusedSection21Build": {
+    "date": "2026-12-15",
+    "hugoVersion": "0.139.0+extended",
+    "command": "hugo --contentDir <temporary staging content containing only this article bundle> --destination <temporary directory> --disableKinds=home,section,taxonomy,term,RSS,sitemap,robotsTXT,404",
+    "exitCode": 0,
+    "renderedEditions": 13,
+    "extraAliasOutputs": 1,
+    "replacementCharacterPages": 0,
+    "checked": "Each of the 13 localized article pages contains the corrected section 2.1 heading; output index.html count is 14 including one alias.",
+    "warnings": [
+      "Portuguese theme i18n keys unresolved: toggleMenu, darkMode, article.tableOfContents, article.readingTime, footer.builtWith, footer.designedBy."
+    ],
+    "limitations": "Article-only staged static build. No full-site/browser/accessibility/publication checks were done in this build; all editions remain partial_revision."
+  },
+  "focusedSection22Build": {
+    "date": "2026-12-15",
+    "hugoVersion": "0.139.0+extended",
+    "command": "hugo --contentDir <temporary staging content containing only this article bundle> --destination <temporary directory> --disableKinds=home,section,taxonomy,term,RSS,sitemap,robotsTXT,404",
+    "exitCode": 0,
+    "renderedEditions": 13,
+    "replacementCharacterPages": 0,
+    "headingCountsPerEdition": {
+      "h2": 11,
+      "h3": 24,
+      "h4": 2
+    },
+    "checks": "All 13 localized routes contain the part-time special local public employee explanation and official FDMA fire-corps role link; localized staffing figures normalize to 169730 and 732223; section headings render in their intended language; heading counts match.",
+    "linkParity": "All editions have the same 21 distinct external source URLs, including the new FDMA role/status source.",
+    "warnings": [
+      "Portuguese theme i18n strings unresolved: toggleMenu, darkMode, article.tableOfContents, article.readingTime, footer.builtWith, footer.designedBy."
+    ],
+    "limitations": "Article-only static generation and DOM checks. No full-site build after these edits, per-locale browser/accessibility review, native-language editor sign-off, publication, or post-publication verification. Every edition remains partial_revision."
+  },
+  "focusedSection21MultiLocaleBuild": {
+    "date": "2026-12-15",
+    "hugoVersion": "0.139.0+extended",
+    "command": "hugo --contentDir <temporary staging content containing only this article bundle> --destination <temporary directory> --disableKinds=home,section,taxonomy,term,RSS,sitemap,robotsTXT,404",
+    "exitCode": 0,
+    "renderedLocalizedPages": 13,
+    "replacementCharacterPages": 0,
+    "headingCountsPerEdition": {
+      "h2": 11,
+      "h3": 24,
+      "h4": 2
+    },
+    "contentExternalUrlSetsIdentical": true,
+    "distinctContentExternalUrls": 21,
+    "checks": "Section 2.1 law/municipality text and local wording corrections present in generated German and Indonesian pages; all editions retained both section sources and matching article-content external link sets."
+  },
+  "focusedSection23Build": {
+    "date": "2026-12-15",
+    "hugoVersion": "0.139.0+extended",
+    "command": "hugo --contentDir <temporary staging content containing only this article bundle> --destination <temporary directory> --disableKinds=home,section,taxonomy,term,RSS,sitemap,robotsTXT,404",
+    "exitCode": 0,
+    "renderedLocalizedPages": 13,
+    "replacementCharacterPages": 0,
+    "headingCountsPerEdition": {
+      "h2": 11,
+      "h3": 24,
+      "h4": 2
+    },
+    "contentExternalUrlSetsIdentical": true,
+    "distinctContentExternalUrls": 21,
+    "checks": "All localized section 2.3 pages built with matching heading structure. Korean output names the FDMA Commissioner and counts registered teams as 6,731 teams, not vehicles."
+  },
+  "stagedLinkWork": {
+    "status": "staged_not_integrated_into_C_workspace",
+    "date": "2026-12-15",
+    "stagingRoot": "D:\\kenji-firefighter-edited-20261215\\content\\post\\firefighter-profession-career-civil-service-exam-rescue-tactics",
+    "sourceHashAlgorithm": "SHA-256 of exact UTF-8 bytes",
+    "stagedEditionHashes": {
+      "ja": "9b9a76aa668b72050b660c7b4131947eb18167a02859ab8c32439ee560d9f20b",
+      "ar": "7d2cbc542f47e79cea7b3f88b2cdf83b90a7e970ac3b2af9cc6a28ec6c73821c",
+      "de": "1e7796cc1a8505b6caa44e4768f2fb80788bec4e66dad791f40b87fbd33dc985",
+      "en": "e2cc3497f620eebe8f9d14de6995280e9d4c68a3d2ef80af7058fc477f7fbc1b",
+      "es": "1798acacf8b3f9193cc972ab7d31c7baaa434dc9655ceaa02ef23057580cd4c7",
+      "fr": "6926a7226fc7e6766962f791f0f105b93b32d8ffa8bea852b07e4fa466e40ea1",
+      "hi": "99384cd335b4bf235cabeb34edbc4a45a971e42b65caceafa0d654120197bcc6",
+      "id": "db2d34cc4de5094a4dd033ab7d8df8370ade62ef989f0c9ac2d28a3e171266fd",
+      "ko": "1c5fbeccd3aac7e4d0dab9fd68ed86ae6d21594bbfe3862774daaafcdd4ed372",
+      "pt": "9f284b884dde7cdf77963eabfe913b7320f9a11104935b8822a0695f7be9dea5",
+      "ru": "7245293e3a2ce77206c1e8bce4b3c5b4c2c527aba203861ba5a46befa9702ce8",
+      "zh-cn": "37538edbf7ce665c579ec374b197e3899f1583edac9e06ba2eb19fa3097392ce",
+      "zh-tw": "73264b96077a415b9f935105845c8c58e4a8626e4c00ef0739e22e48535f048d"
+    },
+    "changes": "Added in-context links to the cited primary and specialist sources in sections 2.1, 3.3–3.4, 4.1, 4.3–4.4, 4.6–4.7, 6.1, 6.3, and 6.4 across all 13 editions; no factual prose was changed in this staging step.",
+    "build": {
+      "command": "hugo --minify --contentDir D:/kenji-firefighter-edited-20261215/content --destination D:/kenji-firefighter-article-audit-20261215-citations --cacheDir D:/kenji-firefighter-cache-audit-20261215 --config hugo.yaml,D:/kenji-hugo-audit-override.yaml --disableKinds=home,section,taxonomy,term,RSS,sitemap,robotsTXT,404",
+      "hugoVersion": "0.139.0+extended",
+      "exitCode": 0,
+      "renderedArticlePages": 13,
+      "aliasOutputs": 1,
+      "checks": {
+        "htmlHeadingsPerEdition": {
+          "h2": 11,
+          "h3": 24,
+          "h4": 2
+        },
+        "distinctContentSourceUrlsPerEdition": 21,
+        "identicalContentSourceUrlSets": true,
+        "replacementCharacterPages": 0,
+        "htmlStaticAccessibility": {
+          "articlePages": 13,
+          "missingViewportMeta": 0,
+          "duplicateIds": 0,
+          "imagesMissingAlt": 0,
+          "emptyContentLinks": 0,
+          "visualBrowserInspection": "pending_computer_use_kernel_asset_path_failure"
+        }
+      },
+      "warnings": [
+        "Portuguese theme i18n strings unresolved: toggleMenu, darkMode, article.tableOfContents, article.readingTime, footer.builtWith, footer.designedBy."
+      ],
+      "limitations": [
+        "Alternate-volume staging only; revisions are not yet applied to C:\\work\\kenji.blog.",
+        "Static generation and structural checks only; visual/accessibility and publication checks remain open.",
+        "Browser screenshot inspection could not be performed: both computer-use runtimes failed during initialization with a missing kernel asset path. A lightweight static DOM accessibility pass was performed instead and does not replace visual/responsive or screen-reader review."
+      ]
+    },
+    "sourceChecks": {
+      "date": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "scope": "Focused direct-source checks for claims newly given in-context links. This is not an exhaustive audit of all 21 source URLs or native-language editorial approval.",
+      "verified": [
+        {
+          "claim": "WHO does not recommend psychological debriefing to reduce PTSD, anxiety, or depressive symptoms after recent trauma.",
+          "source": "https://www.who.int/teams/mental-health-and-substance-use/treatment-care/mental-health-gap-action-programme/evidence-centre/other-significant-emotional-and-medical-unexplained-somatic-complaints/psychological-debriefing-in-people-exposed-to-a-recent-traumatic-event",
+          "evidence": "WHO recommendation page states not to use for this preventive purpose; strong recommendation, very low evidence quality."
+        },
+        {
+          "claim": "WHO Psychological First Aid guide concerns humane, supportive, practical assistance while respecting dignity, culture, and abilities.",
+          "source": "https://www.who.int/publications-detail-redirect/9789241548205",
+          "evidence": "WHO guide overview states these principles; it is relevant background for the article’s support language."
+        },
+        {
+          "claim": "Protective ensembles do not protect against every hazard and should be selected using hazard assessment.",
+          "source": "https://www.cdc.gov/niosh/ppe/protective-clothing/",
+          "evidence": "CDC/NIOSH page explicitly states no single ensemble protects from all hazards and recommends hazard-assessed selection."
+        },
+        {
+          "claim": "Contaminants can transfer from firefighters’ gear; cleaning/removal/bagging/storage practices can limit exposure.",
+          "source": "https://www.cdc.gov/niosh/bulletin/2026/contaminated-ff-gear.html",
+          "evidence": "NIOSH article documents transfer pathways and recommends cleaning, proper removal, bagging, and storage."
+        },
+        {
+          "claim": "FDMA describes initial fire-academy training as approximately six months residential before station assignment.",
+          "source": "https://www.fdma.go.jp/relocation/josei_shokuin/become/academy.html",
+          "evidence": "FDMA page states approximately six months residential training and foundational knowledge, skills, fitness, discipline, and safety."
+        },
+        {
+          "claim": "FDMA standard sets nine ranks and permits a municipality to split the Firefighter rank into Assistant Fire Sergeant and Firefighter.",
+          "source": "https://www.fdma.go.jp/laws/kokuji/post12/",
+          "evidence": "Official notice lists nine ranks and Article 4 permits the split."
+        },
+        {
+          "claim": "FDMA EMS White Paper describes emergency life-saving technician education and permitted treatment scope under physician direction.",
+          "source": "https://www.fdma.go.jp/publication/hakusho/r6/chapter2/section5/68134.html",
+          "evidence": "2024 White Paper sections describe training, recertification, and treatment-scope expansions."
+        },
+        {
+          "claim": "The MHLW reference document describes legally scoped emergency life-saving treatments and physician directions.",
+          "source": "https://www.mhlw.go.jp/content/10802000/001138505.pdf",
+          "evidence": "Official MHLW PDF identifies the statutory scope and differentiates comprehensive and specific physician directions."
+        },
+        {
+          "claim": "FDMA rescue activity standards prescribe organizational, staffing, training, and operational fundamentals.",
+          "source": "https://www.fdma.go.jp/laws/kokuji/post77/",
+          "evidence": "Official notice purpose, command, rescue-team qualification, and task articles were inspected."
+        },
+        {
+          "claim": "NIST fire-dynamics paper covers growth/spread and how fuel and construction changes affect fire environment.",
+          "source": "https://www.nist.gov/publications/fire-dynamics-science-fire-fighting",
+          "evidence": "NIST abstract explicitly addresses these points."
+        },
+        {
+          "claim": "The FDMA rescue competition aims to develop physical, mental, and technical capabilities and allow crews to compete and learn.",
+          "source": "https://www.fdma.go.jp/publication/hakusho/r5/chapter2/section6/66975.html",
+          "evidence": "FDMA White Paper states this purpose and describes competition/training formats."
+        },
+        {
+          "claim": "Water enthalpy of vaporization at 100°C is approximately the cited reference value.",
+          "source": "https://chem.libretexts.org/Ancillary_Materials/Reference/Reference_Tables/Solvents/S2%3A_Properties_of_Water",
+          "evidence": "Search-indexed table states CRC Handbook value 40.657 kJ/mol at 100°C; the approximate mass-specific value is consistent with about 2,257 kJ/kg. The page extractor did not expose the table body directly, so this conversion-level verification remains secondary and should be rechecked from a rendered/table source if the claim is retained."
+        },
+        {
+          "claim": "Generated article pages expose basic static accessibility affordances.",
+          "source": "D:/kenji-firefighter-article-audit-20261215-citations",
+          "evidence": "HTMLParser inspection of all 13 rendered article pages found zero missing viewport tags, duplicate IDs, images without alt/aria-label, or empty article links. This is not a browser visual or screen-reader review."
+        }
+      ],
+      "findings": "No material contradiction was found in the sources opened. The vaporization value source is CRC-derived secondary content and the page body was not extractable in this review; retain its explicitly approximate framing and revisit if a primary steam-table reference is available."
+    }
+  },
+  "stagedFullScopeReview": {
+    "status": "staged_not_integrated_into_C_workspace",
+    "date": "2026-12-15",
+    "reviewer": "Codex (AI)",
+    "kind": "ai",
+    "evidence": "docs/translation-review/post/firefighter-profession-career-civil-service-exam-rescue-tactics/review.json",
+    "translations": 12,
+    "scope": "Full Japanese-source alignment review of sections 1–7 and references for all 12 existing translations: meaning, terminology, quantitative details/units, diagram/code and links. Staged on D:; not yet integrated into the repository. Each review includes hashes and explicit limitations.",
+    "ledgerCountBefore": 6089,
+    "ledgerCountAfter": 6101,
+    "limitations": [
+      "AI review only; native-language/editor and subject-matter sign-off pending.",
+      "Visual browser and screen-reader reviews pending; the staged build has static HTML checks only.",
+      "Not all 21 sources were exhaustively revalidated; per-article progress records the inspected sources and the water-property table extraction limitation.",
+      "Staged on D: and not yet integrated into C:\\work\\kenji.blog; publication and post-publication checks remain open."
+    ],
+    "exactStagedHashes": {
+      "ja": "9b9a76aa668b72050b660c7b4131947eb18167a02859ab8c32439ee560d9f20b",
+      "ar": "7d2cbc542f47e79cea7b3f88b2cdf83b90a7e970ac3b2af9cc6a28ec6c73821c",
+      "de": "1e7796cc1a8505b6caa44e4768f2fb80788bec4e66dad791f40b87fbd33dc985",
+      "en": "e2cc3497f620eebe8f9d14de6995280e9d4c68a3d2ef80af7058fc477f7fbc1b",
+      "es": "1798acacf8b3f9193cc972ab7d31c7baaa434dc9655ceaa02ef23057580cd4c7",
+      "fr": "6926a7226fc7e6766962f791f0f105b93b32d8ffa8bea852b07e4fa466e40ea1",
+      "hi": "99384cd335b4bf235cabeb34edbc4a45a971e42b65caceafa0d654120197bcc6",
+      "id": "db2d34cc4de5094a4dd033ab7d8df8370ade62ef989f0c9ac2d28a3e171266fd",
+      "ko": "1c5fbeccd3aac7e4d0dab9fd68ed86ae6d21594bbfe3862774daaafcdd4ed372",
+      "pt": "9f284b884dde7cdf77963eabfe913b7320f9a11104935b8822a0695f7be9dea5",
+      "ru": "7245293e3a2ce77206c1e8bce4b3c5b4c2c527aba203861ba5a46befa9702ce8",
+      "zh-cn": "37538edbf7ce665c579ec374b197e3899f1583edac9e06ba2eb19fa3097392ce",
+      "zh-tw": "73264b96077a415b9f935105845c8c58e4a8626e4c00ef0739e22e48535f048d"
+    }
+  },
+  "additionalStagedArticleReviews": [
+    {
+      "article": "post/floyds-cycle-finding",
+      "progress": "docs/translation-review/post/floyds-cycle-finding/progress.json",
+      "review": "docs/translation-review/post/floyds-cycle-finding/review.json",
+      "translationCount": 12,
+      "status": "full_scope_ai_review_staged_not_integrated",
+      "ledgerCountAfterStage": 6113
+    },
+    {
+      "article": "post/euclidean-algorithm",
+      "progress": "docs/translation-review/post/euclidean-algorithm/progress.json",
+      "review": "docs/translation-review/post/euclidean-algorithm/review.json",
+      "translationCount": 12,
+      "status": "full_scope_ai_review_staged_not_integrated",
+      "ledgerCountAfterStage": 6113
+    },
+    {
+      "article": "post/central-limit-theorem",
+      "progress": "docs/translation-review/post/central-limit-theorem/progress.json",
+      "review": "docs/translation-review/post/central-limit-theorem/review.json",
+      "translationCount": 13,
+      "status": "full_scope_ai_review_staged_not_integrated",
+      "ledgerCountAfterStage": 6113
+    },
+    {
+      "article": "post/cross-site-scripting-xss-csrf-security",
+      "progress": "docs/translation-review/post/cross-site-scripting-xss-csrf-security/progress.json",
+      "review": "docs/translation-review/post/cross-site-scripting-xss-csrf-security/review.json",
+      "translationCount": 13,
+      "status": "full_scope_ai_review_staged_not_integrated",
+      "ledgerCountAfterStage": 6113
+    },
+    {
+      "article": "post/history-of-unicode-encoding",
+      "progress": "docs/translation-review/post/history-of-unicode-encoding/progress.json",
+      "review": "docs/translation-review/post/history-of-unicode-encoding/review.json",
+      "translationCount": 13,
+      "status": "full_scope_ai_review_staged_not_integrated",
+      "ledgerCountAfterStage": 6113
+    }
+  ],
+  "buildEvidence": "docs/translation-review/post/firefighter-profession-career-civil-service-exam-rescue-tactics/render-2026-12-16.json"
+}

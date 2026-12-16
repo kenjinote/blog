@@ -18,11 +18,11 @@ draft: false
 
 Imagine observar o texto que você está lendo agora na tela através de uma lupa de alta potência. Em um tamanho de corpo padrão de $12\,\text{px}$ ($9\,\text{pt}$ em um monitor convencional de $96\,\text{DPI}$), a célula inteira de um caractere não passa de um minúsculo tabuleiro de xadrez discreto medindo apenas $12$ pixels de largura por $12$ pixels de altura — um total de apenas $144$ pequenos quadrados emissores de luz.
 
-No entanto, dentro dessa grade apertada de $12 \times 12$, seu sistema operacional desenha em tempo real dezenas de milhares de glifos por segundo: desde o complexo kanji «鬱» de $29$ traços até a minúscula latina com serifa «`g`» de dois andares ou o «`m`» com suas três hastes verticais (Stems) equidistantes. Cada haste vertical mantém espessura e escuridão uniformes, barras horizontais densas nunca se fundem em um borrão preto ilegível nem desaparecem entre os centros dos pixels (Dropout), e curvas diagonais fluem sem serrilhados em forma de escada (Jaggies).
+Em tamanhos pequenos, detalhes de glifos podem cair entre os centros dos pixels, e hastes semelhantes podem parecer diferentes dependendo da grade e do renderizador. O desenho da fonte, o hinting e a estimativa de cobertura ajudam a equilibrar legibilidade e fidelidade; nenhum desses resultados é garantido para todo glifo e ambiente.
 
-Do ponto de vista da <strong>Teoria da Informação</strong> e do <strong>Processamento Digital de Sinais (DSP)</strong>, essa façanha cotidiana é um verdadeiro milagre matemático diante do <strong>Teorema da Amostragem de Nyquist-Shannon</strong>. Se projetássemos diretamente um contorno vetorial de alta resolução sobre uma grade de $12 \times 12$ pixels por simples redução geométrica, as altas frequências espaciais acima do limite de Nyquist produziriam um severo serrilhado (Aliasing), reduzindo o texto a uma mancha cinza irreconhecível.
+A renderização de fontes não elimina os limites da amostragem. Uma grade pequena de pixels não preserva todos os detalhes; por isso, conforme a fonte e o renderizador, combinam-se desenho tipográfico, hinting, estimativa de cobertura e antialiasing para equilibrar legibilidade e fidelidade ao contorno. A quantidade de traços, por si só, não determina a legibilidade.
 
-Por trás da leitura nítida de letras pequenas esconde-se meio século de ciência da computação: <strong>geometria computacional</strong> (polinômios de Bernstein e curvas de Bézier), <strong>topologia algébrica</strong> (números de giros), <strong>máquinas virtuais</strong> (bytecode executável dentro de cada arquivo `.ttf`), <strong>psicofísica visual e filtros digitais FIR</strong> (renderização subpixel ClearType), <strong>radiometria</strong> (mistura alfa em espaço de luz linear) e <strong>algoritmos de shaders em GPU</strong> (MSDF e avaliação direta `Slug`).
+Renderização de fontes combina geometria computacional, regras de preenchimento de contornos, hinting opcional, estimativa de cobertura, antialiasing e composição de cores. Técnicas de GPU incluem MSDF e renderização vetorial direta. Os detalhes variam conforme a fonte, o sistema e o renderizador.
 
 ---
 
@@ -34,19 +34,19 @@ A revolução veio com as <strong>fontes vetoriais de contorno (Outline Fonts)</
 
 ```mermaid
 flowchart TD
-    A["Arquivo de Fonte OpenType (.ttf / .otf)<br/>Tabelas SFNT: head, cmap, GSUB/GPOS, glyf ou CFF"] --> B["1. Modelagem de Texto (HarfBuzz / DirectWrite / CoreText)<br/>Codepoints Unicode → IDs de Glifo e Posições"]
-    B --> C["2. Extração de Contornos e Transformação Afim<br/>Escalonamento do Quadrado EM (2048 upem) para a Grade PPEM"]
-    C --> D["3. Execução de Grid-Fitting / Hinting<br/>VM de Bytecode TrueType (fpgm, prep, cvt) ou Autohinter FreeType<br/>Alinhamento de hastes às fronteiras inteiras de pixel"]
-    D --> E["4. Achatamento de Curvas e Topologia de Varredura<br/>Subdivisão de De Casteljau / Fórmula de Wang + Regra de Giros Não Nulo"]
-    E --> F["5. Integração Analítica de Área Trapezoidal e Filtragem Subpixel<br/>Superamostragem Horizontal 3x + Filtro Passa-Baixas FIR de 5 Tomadas"]
-    F --> G["6. Composição Alfa Linear com Correção Gama<br/>Conversão de sRGB para Luminância Linear → Framebuffer"]
+    A["Arquivo de fonte OpenType<br/>(.ttf ou .otf)"] --> B["① Modelagem de texto<br/>Unicode → IDs de glifos<br/>e posições"]
+    B --> C["② Extrair e escalar contornos<br/>EM → grade de pixels"]
+    C --> D["③ Hinting opcional<br/>Depende da fonte e do renderizador"]
+    D --> E["④ Rasterizar curvas<br/>Aproximação e regra de preenchimento"]
+    E --> F["⑤ Cobertura de pixels<br/>Escala de cinza ou LCD opcional"]
+    F --> G["⑥ Composição de cor<br/>Saída depende da gestão de cores"]
 ```
 
 ---
 
 ## 2. Geometria Computacional de Contornos: Polinômios de Bernstein e Curvas de Bézier
 
-### As quatro propriedades fundamentais da base de Bernstein
+### Propriedades comuns da base de Bernstein
 
 Polinômios explícitos na base de potências $y = a_3 x^3 + a_2 x^2 + a_1 x + a_0$ não conseguem representar tangentes verticais e são numericamente instáveis sob rotações. <strong>Paul de Casteljau</strong> (Citroën, 1959) e <strong>Pierre Bézier</strong> (Renault, 1962) definiram curvas paramétricas usando os <strong>polinômios base de Bernstein</strong> de grau $n$ e $n+1$ pontos de controle $\mathbf{P}_0, \dots, \mathbf{P}_n \in \mathbb{R}^2$:
 
@@ -55,7 +55,7 @@ $$\mathbf{B}_n(t) = \sum_{i=0}^{n} B_{i,n}(t)\,\mathbf{P}_i, \qquad B_{i,n}(t) =
 1. <strong>Não negatividade, partição da unidade e propriedade do fecho convexo</strong>:
    Para todo $t \in [0, 1]$ vale $B_{i,n}(t) \ge 0$, e pelo teorema binomial a soma de todos os polinômios base é identicamente $1$:
    $$\sum_{i=0}^{n} B_{i,n}(t) = \bigl((1 - t) + t\bigr)^n = 1$$
-   Por ser uma combinação convexa, toda a curva $\mathbf{B}_n(t)$ permanece estritamente dentro do <strong>fecho convexo (Convex Hull)</strong> de seus pontos de controle, permitindo descarte rápido por caixa delimitadora em tempo $O(1)$.
+   Por ser uma combinação convexa, a curva $\mathbf{B}_n(t)$ fica dentro do <strong>fecho convexo (Convex Hull)</strong> dos pontos de controle. Os limites desses pontos podem ajudar a descartar trechos; o custo depende do grau da curva e da implementação.
 2. <strong>Invariância afim</strong>:
    Para qualquer transformação afim $\Phi(\mathbf{x}) = A\mathbf{x} + \mathbf{b}$, vale $\Phi(\mathbf{B}_n(t)) = \sum B_{i,n}(t)\,\Phi(\mathbf{P}_i)$: basta transformar os pontos de controle.
 3. <strong>Interpolação das extremidades e controle de tangentes</strong>:
@@ -69,7 +69,7 @@ $$\mathbf{B}_n(t) = \sum_{i=0}^{n} B_{i,n}(t)\,\mathbf{P}_i, \qquad B_{i,n}(t) =
 
 - <strong>Curvas de Bézier quadráticas ($n=2$, tabela `glyf` do TrueType)</strong>:
   $$\mathbf{B}_2(t) = (1-t)^2 \mathbf{P}_0 + 2(1-t)t \mathbf{P}_1 + t^2 \mathbf{P}_2$$
-  Além de resolver interseções com linhas de varredura pela fórmula de Bhaskara, o TrueType emprega <strong>pontos médios implícitos na curva (Implicit On-Curve Midpoints)</strong>: quando dois pontos de controle fora da curva $\mathbf{P}_1, \mathbf{P}_2$ aparecem consecutivamente, o decodificador sintetiza automaticamente um ponto de junção em seu ponto médio exato $\mathbf{M} = \frac{1}{2}(\mathbf{P}_1 + \mathbf{P}_2)$, garantindo continuidade $C^1$ e reduzindo o tamanho do arquivo em cerca de $30\%$.
+No formato TrueType `glyf`, o ponto médio de dois pontos de controle fora da curva consecutivos é tratado como um ponto implícito sobre ela. Assim, suas coordenadas não precisam ser armazenadas separadamente; a economia real depende da fonte e da codificação.
 - <strong>Curvas de Bézier cúbicas ($n=3$, PostScript / tabela `CFF` do OpenType)</strong>:
   $$\mathbf{B}_3(t) = (1-t)^3 \mathbf{P}_0 + 3(1-t)^2 t \mathbf{P}_1 + 3(1-t)t^2 \mathbf{P}_2 + t^3 \mathbf{P}_3$$
   Como a segunda derivada de uma curva quadrática é constante ($\mathbf{B}_2''(t) = \text{const}$), um único segmento quadrático jamais pode conter um <strong>ponto de inflexão</strong> (como a espinha dorsal da letra «`S`»). As curvas cúbicas possuem segunda derivada linear em $t$, permitindo capturar pontos de inflexão em um único segmento e controlar independentemente a curvatura $G^2$ em ambas as extremidades.
@@ -81,7 +81,7 @@ $$\mathbf{B}_n(t) = \sum_{i=0}^{n} B_{i,n}(t)\,\mathbf{P}_i, \qquad B_{i,n}(t) =
 | <strong>Graus de liberdade (tangentes fixas)</strong> | $0$ ($\mathbf{P}_1$ travado na interseção das tangentes) | $2$ (comprimentos das alças ajustam a curvatura $G^2$) |
 | <strong>Compressão binária</strong> | Pontos médios implícitos $\mathbf{M} = \frac{1}{2}(\mathbf{P}_1 + \mathbf{P}_2)$ | Sub-rotinas CharString em pilha e codificação delta |
 
-O <strong>algoritmo de De Casteljau</strong> $\mathbf{P}_i^{(r)}(t) = (1-t)\mathbf{P}_i^{(r-1)}(t) + t\mathbf{P}_{i+1}^{(r-1)}(t)$ (que em $t = \frac{1}{2}$ requer apenas somas e deslocamentos de bits `>> 1`) e a <strong>fórmula de Wang (1985)</strong>
+O <strong>algoritmo de De Casteljau</strong> $\mathbf{P}_i^{(r)}(t) = (1-t)\mathbf{P}_i^{(r-1)}(t) + t\mathbf{P}_{i+1}^{(r-1)}(t)$ (que, na forma inteira e em $t = \frac{1}{2}$, pode usar médias com arredondamento) e a <strong>fórmula de Wang (1985)</strong>
 
 $$N = \left\lceil \sqrt{ \frac{n(n-1)}{8\tau} \max_{0 \le i \le n-2} \|\mathbf{P}_{i+2} - 2\mathbf{P}_{i+1} + \mathbf{P}_i\| } \right\rceil$$
 
@@ -93,41 +93,36 @@ permitem achatar as curvas em $N$ segmentos lineares dentro da tolerância $\tau
 
 ### Regra Par-Ímpar vs. Regra do Número de Giros Não Nulo
 
-Para distinguir o interior do glifo de seus espaços internos (os furos em «`O`» ou «`8`»), a <strong>regra par-ímpar (Even-Odd)</strong> falha quando dois traços se sobrepõem (como ocorre nas <strong>fontes variáveis OpenType</strong>), abrindo um buraco branco na interseção. Por isso utiliza-se a <strong>regra do número de giros não nulo (Non-Zero Winding Rule)</strong>:
+Para definir o interior e os espaços vazios de um contorno, podem ser usadas regras como a <strong>regra par-ímpar (Even-Odd)</strong> e a <strong>regra do número de giros não nulo (Non-Zero Winding Rule)</strong>. A primeira considera se o número de cruzamentos é par ou ímpar; a segunda considera a orientação dos cruzamentos. O comportamento depende dos dados da fonte e do renderizador, não sendo uma particularidade exclusiva de fontes variáveis.
 
-$$w(P) = \frac{1}{2\pi} \oint_{\partial\Gamma} d\theta = \sum_{\text{crossings}} \operatorname{sgn}(\Delta y) \ne 0$$
+$$w(P) = \frac{1}{2\pi} \oint_{\partial\Gamma} d\theta = \sum_{\text{crossings}} \operatorname{sgn}(\Delta y)$$
 
-Os contornos externos (sentido horário CW no TrueType, $-1$) e os furos internos (sentido anti-horário CCW, $+1$) cancelam-se ($w(P) = 0$) dentro dos furos, enquanto traços sobrepostos de mesma orientação somam $w(P) = -2 \ne 0$ e permanecem solidamente preenchidos.
+Uma região é preenchida pela regra de giros não nulos quando $w(P) \ne 0$, e fica fora quando $w(P) = 0$. O sinal depende da orientação convencionada para o contorno e não deve ser generalizado entre formatos.
 
-### Integração Analítica Exata de Área Trapezoidal (Libart / FreeType `ftgrays` / `stb_truetype`)
+### Acumulação da cobertura das células por varredura
 
-Em vez de usar superamostragem lenta, o algoritmo de Raph Levien (adotado no FreeType `ftgrays.c`, `stb_truetype` e `font-rs`) calcula para cada microssegmento dentro do pixel $(i, j)$ (com altura com sinal $\Delta y = y_1 - y_0$ e ponto médio horizontal $\bar{x} \in [0, 1]$) a área trapezoidal exata à sua direita $\text{delta\_area}[i] \mathrel{+}= (1 - \bar{x})\Delta y$ e o incremento de cobertura cheia $\text{delta\_cover}[i+1] \mathrel{+}= \Delta y$ para os pixels à direita. Uma única <strong>soma de prefixos (Prefix Sum)</strong> da esquerda para a direita obtém a cobertura exata $\alpha_i \in [0, 1]$ em 256 níveis de cinza:
+Alguns rasterizadores, como o FreeType `ftgrays`, acumulam contribuições dos segmentos ao longo de uma varredura para estimar a cobertura das células. O cálculo se refere à representação geométrica processada e pode incluir aproximações; não se deve descrevê-lo como cobertura exata da curva original nem atribuir o mesmo algoritmo a todas as bibliotecas. A cobertura é quantizada conforme o formato de saída.
 
-$$C_i = C_{i-1} + \text{delta\_cover}[i], \qquad A_i = C_i + \text{delta\_area}[i], \qquad \alpha_i = \min\bigl(1.0,\; |A_i|\bigr)$$
-
----
-
-## 4. A Máquina Virtual Secreta em Cada Fonte: Grid-Fitting (Hinting) e as Três Filosofias
-
-Sem hinting em $12\,\text{px}$, as três hastes verticais idênticas de um «`m`» caem com fases diferentes sobre a grade de pixels: a primeira cai dentro de um único pixel ($\alpha = 0.80$, preto nítido), enquanto a segunda cavalga sobre uma fronteira de pixel e se espalha em uma faixa cinza borrada de 2 pixels ($\alpha = 0.60$ e $\alpha = 0.20$).
-
-Para evitar isso, cada fonte TrueType inclui um programa em bytecode (`cvt `, `fpgm`, `prep`, `glyf`) executado por uma <strong>máquina virtual baseada em pilha</strong> em ponto fixo $26.6$. Por meio do <strong>vetor de projeção ($\mathbf{P}$)</strong> e do <strong>vetor de liberdade ($\mathbf{F}$)</strong>, instruções como `MDAP` e `MIRP` ajustam os pontos às fronteiras inteiras de pixel, unificam a espessura das hastes com a tabela global `cvt`, impõem distâncias mínimas contra desaparecimentos (Dropouts), aplicam ajustes cirúrgicos por tamanho com `DELTAP1` e interpolam suavemente o restante dos pontos não tocados mediante `IUP[0]` / `IUP[1]`.
-
-- <strong>Filosofia da Microsoft (GDI / ClearType)</strong>: Prioriza nitidez e contraste ajustando agressivamente as hastes à grade de pixels, mesmo que altere ligeiramente as proporções do desenho original.
-- <strong>Filosofia da Apple (Quartz / CoreText)</strong>: Preserva fielmente as formas originais do designer (WYSIWYG) ignorando o bytecode de hinting, atingindo a perfeição em telas Retina de alta densidade.
-- <strong>Autohinter do FreeType (`autofit`) e Hinting apenas em Y</strong>: Analisa geometricamente os contornos em tempo de execução para detectar hastes e zonas azuis (Blue Zones), alinhando suavemente apenas o eixo vertical Y e deixando o eixo horizontal X livre para o posicionamento subpixel.
+Os detalhes do cálculo e da quantização variam entre as implementações.
 
 ---
 
-## 5. Renderização Subpixel (ClearType) e Mistura Alfa Linear com Correção Gama
+## 4. Hinting e ajuste dos glifos à grade de pixels
 
-Cada pixel físico de um painel LCD consiste em três subpixels verticais ($R, G, B$) separados por $\frac{1}{3}$ de pixel horizontalmente. Aproveitando que a visão humana possui altíssima acuidade espacial para luminância ($Y = 0.2126R + 0.7152G + 0.0722B$), mas baixa para crominância, o rasterizador amostra o glifo com <strong>$3\times$ a resolução horizontal</strong>. Para suprimir franjas de cor (Color Fringing), aplica o <strong>filtro passa-baixas FIR simétrico de 5 tomadas de Gibson</strong> ($\frac{1}{3}[1,1,1] * \frac{1}{3}[1,1,1]$):
+Em tamanhos pequenos, hastes semelhantes podem parecer diferentes quando caem em posições distintas da grade de pixels. O hinting busca reduzir essa variação, mas seu efeito depende da fonte, do renderizador e das configurações.
 
-$$h_{\text{Gibson}} = \left[\frac{1}{9},\; \frac{2}{9},\; \frac{3}{9},\; \frac{2}{9},\; \frac{1}{9}\right]$$
+Contornos TrueType podem incluir instruções opcionais. Sua execução depende das tabelas da fonte e do rasterizador; nem toda fonte TrueType contém bytecode de hinting.
 
-Como cada grupo módulo 3 soma exatamente $\frac{3}{9} = \frac{2}{9} + \frac{1}{9} = \frac{1}{3}$, qualquer impulso distribui energia idêntica em $R, G$ e $B$. Finalmente, a composição alfa deve ser realizada no <strong>espaço de luz linear</strong> ($\gamma \approx 2.2$) para manter o peso visual correto tanto no modo claro quanto no modo escuro:
+- <strong>Hinting incorporado</strong>: o renderizador pode executar as instruções TrueType presentes na fonte para ajustar pontos do contorno ao tamanho de exibição.
+- <strong>Hinting automático ou desativado</strong>: alguns renderizadores oferecem alternativas que variam por plataforma e configuração; não há uma única política fixa para todo produto ou sistema.
 
-$$C_{\text{out}, c} = \Bigl( \alpha_c \, C_{\text{fg}, c}^{\gamma} + (1 - \alpha_c) \, C_{\text{bg}, c}^{\gamma} \Bigr)^{1/\gamma}, \qquad c \in \{R, G, B\},\; \gamma \approx 2.2$$
+---
+
+## 5. Renderização subpixel e composição de cores
+
+Em uma tela LCD com listras RGB verticais compatíveis, a renderização subpixel pode aproveitar a separação horizontal dos subpixels para melhorar o posicionamento horizontal aparente do texto. Isso não triplica a resolução horizontal da tela; o suporte e o resultado dependem do layout do painel, do sistema e do renderizador. Filtros podem reduzir franjas de cor. Por exemplo, o filtro LCD padrão do FreeType usa pesos $[8,77,86,77,8]/256$; outros filtros também podem ser escolhidos.
+
+Para conteúdo sRGB, a conversão precisa usa uma função de transferência por partes; $\gamma \approx 2.2$ é uma aproximação comum, não a fórmula exata. A aparência da composição depende também do gerenciamento de cores e do caminho de exibição.
 
 ---
 
@@ -141,11 +136,11 @@ flowchart TD
     end
     subgraph MSDF["Campos de Distância em GPU (Valve SDF / Chlumský MSDF)"]
         S1["Pré-cálculo Offline do Campo de Distância com Sinal"] --> S2["MSDF: Codificação RGB de Arestas para Preservar Cantos"]
-        S2 --> S3["Fragment Shader: d = median(r, g, b) + smoothstep<br/>Vantagem: Cantos afiados em qualquer nível de zoom"]
+S2 --> S3["d = median(r, g, b) e suavização da borda<br/>Ajuda a preservar cantos; qualidade depende da resolução"]
     end
-    subgraph Slug["Shaders GPU de Bézier Diretos (Eric Lengyel 'Slug' / 'Vello')"]
+    subgraph Slug["Shaders GPU de Bézier Diretos (Eric Lengyel 'Slug')"]
         G1["Pontos de Controle de Bézier em Buffer de GPU"] --> G2["Partição Espacial em Bandas Horizontais e Verticais"]
-        G2 --> G3["Interseção Quadrática e Número de Giros no Shader<br/>Vantagem: Sem atlas de texturas, ideal para 50.000 glifos CJK"]
+        G2 --> G3["Renderização vetorial direta<br/>Qualidade e desempenho dependem da implementação"]
     end
 ```
 
@@ -153,4 +148,12 @@ Para gráficos 3D em tempo real, <strong>Chris Green (Valve, 2007)</strong> intr
 
 $$d_{\text{MSDF}} = \operatorname{median}(r, g, b) = \max\Bigl(\min(r, g),\; \min\bigl(\max(r, g),\; b\bigr)\Bigr)$$
 
-Por fim, para ideogramas densos sem limite de resolução, motores GPU diretos como o <strong>`Slug` de Eric Lengyel (2017)</strong> e o <strong>`Vello` de Raph Levien</strong> avaliam diretamente as curvas de Bézier e o número de giros dentro do shader sem necessidade de texturas intermediárias.
+`Slug`, de Eric Lengyel, renderiza contornos vetoriais diretamente na GPU sem um atlas de glifos pré-calculado. `Vello` é um projeto separado de renderização 2D, com implementações para CPU, GPU e computação experimental na GPU. As arquiteturas são diferentes e nenhum garante resultados sem artefatos em qualquer escala, perspectiva ou carga de trabalho.
+## Referências
+- [Microsoft OpenType: TrueType fundamentals](https://learn.microsoft.com/en-us/typography/opentype/spec/ttch01)
+- [Microsoft: ClearType antialiasing and supported LCD layout](https://learn.microsoft.com/en-us/windows/win32/gdi/cleartype-antialiasing)
+- [FreeType API: LCD subpixel rendering and filter weights](https://freetype.org/freetype2/docs/reference/ft2-lcd_rendering.html)
+- [Chlumský, Sloup, and Šimeček: Improved Corners with Multi-Channel Signed Distance Fields (2018)](https://dcgi.fel.cvut.cz/en/publications/2018/sloup-cgf-msdf/)
+- [Lengyel: GPU-Centered Font Rendering Directly from Glyph Outlines (JCGT, 2017)](https://jcgt.org/published/0006/02/02/)
+- [Lengyel: A Decade of Slug (2026)](https://terathon.com/blog/decade-slug.html)
+- [Vello renderer architecture](https://github.com/linebender/vello/blob/main/ARCHITECTURE.md)

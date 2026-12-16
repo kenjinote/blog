@@ -1,0 +1,464 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/fractal-dimension-hausdorff-measure/index.ar.md": {
+      "source": "post/fractal-dimension-hausdorff-measure/index.md",
+      "sourceHash": "06b556729401524f423f5d4e409e6d60a1b9aceab2cdcb6c2dbafe3e1d9c1dee",
+      "translationHash": "bda217396aa507cc0fafbfce3b0fb28c2266538cfb063e4f7db7489c8b0879e0",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete introduction, six chapters, conclusion, and references with the Japanese source. Corrected verified omissions and mistranslations, including the Korean tree-branching term, eight missing coastline-measurement qualifiers, the Shishikura dimension/area overclaim, Brownian path area wording, translated Chapter 6 overclaims, and the lung-paper bibliographic error."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked locale terminology for fractal/self-similarity, Hausdorff measure and dimension, similarity/box/information/packing dimensions, Mandelbrot and Julia sets, turbulence, Brownian paths, cosmological homogeneity, and biological branching. AI review only; not a native-speaker sign-off."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared displayed equations and mathematical conditions across the full article: Richardson scaling law, self-similarity and Hausdorff/box/information/packing dimension definitions, similarity-dimension caveats, quadratic iteration and Mandelbrot/Julia set definitions, Shishikura theorem, and Brownian path dimension. Formula structures and conditions align after corrections."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code blocks occur in the source or translation editions."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked all eight bibliography URLs; the same URL set appears in the Japanese source and every translation. Verified bibliographic metadata against publisher, journal, arXiv, PubMed and institutional records. PubMed anti-bot and two DOI resolver pages prevented direct browser opening; alternate indexed records confirmed them. Browser rendering/link interaction and deployed targets remain pending."
+        }
+      },
+      "summary": "Full content review of the ar edition against the Japanese source: introduction, all six chapters, conclusion, mathematical notation, and references. Corrected verified content and bibliography issues; no executable code blocks are present. Build/rendering and publication checks remain pending.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-speaker or subject-specialist human editor has confirmed idiom or terminology.",
+        "Full site build, rendered page/image inspection, and publication/post-publication checks remain pending.",
+        "Direct browser access to PubMed and two DOI resolver URLs was blocked; bibliographic details were cross-checked against search-indexed PubMed, publisher and institutional records.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/fractal-dimension-hausdorff-measure/index.hi.md": {
+      "source": "post/fractal-dimension-hausdorff-measure/index.md",
+      "sourceHash": "06b556729401524f423f5d4e409e6d60a1b9aceab2cdcb6c2dbafe3e1d9c1dee",
+      "translationHash": "f548f84ff735889905149f89bc0fb3a99141934262e9ee9c9e2dab5c8fc10259",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete introduction, six chapters, conclusion, and references with the Japanese source. Corrected verified omissions and mistranslations, including the Korean tree-branching term, eight missing coastline-measurement qualifiers, the Shishikura dimension/area overclaim, Brownian path area wording, translated Chapter 6 overclaims, and the lung-paper bibliographic error."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked locale terminology for fractal/self-similarity, Hausdorff measure and dimension, similarity/box/information/packing dimensions, Mandelbrot and Julia sets, turbulence, Brownian paths, cosmological homogeneity, and biological branching. AI review only; not a native-speaker sign-off."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared displayed equations and mathematical conditions across the full article: Richardson scaling law, self-similarity and Hausdorff/box/information/packing dimension definitions, similarity-dimension caveats, quadratic iteration and Mandelbrot/Julia set definitions, Shishikura theorem, and Brownian path dimension. Formula structures and conditions align after corrections."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code blocks occur in the source or translation editions."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked all eight bibliography URLs; the same URL set appears in the Japanese source and every translation. Verified bibliographic metadata against publisher, journal, arXiv, PubMed and institutional records. PubMed anti-bot and two DOI resolver pages prevented direct browser opening; alternate indexed records confirmed them. Browser rendering/link interaction and deployed targets remain pending."
+        }
+      },
+      "summary": "Full content review of the hi edition against the Japanese source: introduction, all six chapters, conclusion, mathematical notation, and references. Corrected verified content and bibliography issues; no executable code blocks are present. Build/rendering and publication checks remain pending.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-speaker or subject-specialist human editor has confirmed idiom or terminology.",
+        "Full site build, rendered page/image inspection, and publication/post-publication checks remain pending.",
+        "Direct browser access to PubMed and two DOI resolver URLs was blocked; bibliographic details were cross-checked against search-indexed PubMed, publisher and institutional records.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/fractal-dimension-hausdorff-measure/index.id.md": {
+      "source": "post/fractal-dimension-hausdorff-measure/index.md",
+      "sourceHash": "06b556729401524f423f5d4e409e6d60a1b9aceab2cdcb6c2dbafe3e1d9c1dee",
+      "translationHash": "cb3edbd343b00ecd368347941562977c0fb9129aa983f4473eaf67d500e3e024",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete introduction, six chapters, conclusion, and references with the Japanese source. Corrected verified omissions and mistranslations, including the Korean tree-branching term, eight missing coastline-measurement qualifiers, the Shishikura dimension/area overclaim, Brownian path area wording, translated Chapter 6 overclaims, and the lung-paper bibliographic error."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked locale terminology for fractal/self-similarity, Hausdorff measure and dimension, similarity/box/information/packing dimensions, Mandelbrot and Julia sets, turbulence, Brownian paths, cosmological homogeneity, and biological branching. AI review only; not a native-speaker sign-off."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared displayed equations and mathematical conditions across the full article: Richardson scaling law, self-similarity and Hausdorff/box/information/packing dimension definitions, similarity-dimension caveats, quadratic iteration and Mandelbrot/Julia set definitions, Shishikura theorem, and Brownian path dimension. Formula structures and conditions align after corrections."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code blocks occur in the source or translation editions."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked all eight bibliography URLs; the same URL set appears in the Japanese source and every translation. Verified bibliographic metadata against publisher, journal, arXiv, PubMed and institutional records. PubMed anti-bot and two DOI resolver pages prevented direct browser opening; alternate indexed records confirmed them. Browser rendering/link interaction and deployed targets remain pending."
+        }
+      },
+      "summary": "Full content review of the id edition against the Japanese source: introduction, all six chapters, conclusion, mathematical notation, and references. Corrected verified content and bibliography issues; no executable code blocks are present. Build/rendering and publication checks remain pending.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-speaker or subject-specialist human editor has confirmed idiom or terminology.",
+        "Full site build, rendered page/image inspection, and publication/post-publication checks remain pending.",
+        "Direct browser access to PubMed and two DOI resolver URLs was blocked; bibliographic details were cross-checked against search-indexed PubMed, publisher and institutional records.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/fractal-dimension-hausdorff-measure/index.ko.md": {
+      "source": "post/fractal-dimension-hausdorff-measure/index.md",
+      "sourceHash": "06b556729401524f423f5d4e409e6d60a1b9aceab2cdcb6c2dbafe3e1d9c1dee",
+      "translationHash": "ab9162f333ad877d9c521c40583651198221cb7fc6c675c8ec334e3143823ffe",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete introduction, six chapters, conclusion, and references with the Japanese source. Corrected verified omissions and mistranslations, including the Korean tree-branching term, eight missing coastline-measurement qualifiers, the Shishikura dimension/area overclaim, Brownian path area wording, translated Chapter 6 overclaims, and the lung-paper bibliographic error."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked locale terminology for fractal/self-similarity, Hausdorff measure and dimension, similarity/box/information/packing dimensions, Mandelbrot and Julia sets, turbulence, Brownian paths, cosmological homogeneity, and biological branching. AI review only; not a native-speaker sign-off."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared displayed equations and mathematical conditions across the full article: Richardson scaling law, self-similarity and Hausdorff/box/information/packing dimension definitions, similarity-dimension caveats, quadratic iteration and Mandelbrot/Julia set definitions, Shishikura theorem, and Brownian path dimension. Formula structures and conditions align after corrections."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code blocks occur in the source or translation editions."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked all eight bibliography URLs; the same URL set appears in the Japanese source and every translation. Verified bibliographic metadata against publisher, journal, arXiv, PubMed and institutional records. PubMed anti-bot and two DOI resolver pages prevented direct browser opening; alternate indexed records confirmed them. Browser rendering/link interaction and deployed targets remain pending."
+        }
+      },
+      "summary": "Full content review of the ko edition against the Japanese source: introduction, all six chapters, conclusion, mathematical notation, and references. Corrected verified content and bibliography issues; no executable code blocks are present. Build/rendering and publication checks remain pending.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-speaker or subject-specialist human editor has confirmed idiom or terminology.",
+        "Full site build, rendered page/image inspection, and publication/post-publication checks remain pending.",
+        "Direct browser access to PubMed and two DOI resolver URLs was blocked; bibliographic details were cross-checked against search-indexed PubMed, publisher and institutional records.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/fractal-dimension-hausdorff-measure/index.en.md": {
+      "source": "post/fractal-dimension-hausdorff-measure/index.md",
+      "sourceHash": "06b556729401524f423f5d4e409e6d60a1b9aceab2cdcb6c2dbafe3e1d9c1dee",
+      "translationHash": "cf29aa6beff9b3f16aaebce53e500fc046904cc983df8f83720eb00ded2f93a5",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete introduction, six chapters, conclusion, and references with the Japanese source. Corrected verified omissions and mistranslations, including the Korean tree-branching term, eight missing coastline-measurement qualifiers, the Shishikura dimension/area overclaim, Brownian path area wording, translated Chapter 6 overclaims, and the lung-paper bibliographic error."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked locale terminology for fractal/self-similarity, Hausdorff measure and dimension, similarity/box/information/packing dimensions, Mandelbrot and Julia sets, turbulence, Brownian paths, cosmological homogeneity, and biological branching. AI review only; not a native-speaker sign-off."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared displayed equations and mathematical conditions across the full article: Richardson scaling law, self-similarity and Hausdorff/box/information/packing dimension definitions, similarity-dimension caveats, quadratic iteration and Mandelbrot/Julia set definitions, Shishikura theorem, and Brownian path dimension. Formula structures and conditions align after corrections."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code blocks occur in the source or translation editions."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked all eight bibliography URLs; the same URL set appears in the Japanese source and every translation. Verified bibliographic metadata against publisher, journal, arXiv, PubMed and institutional records. PubMed anti-bot and two DOI resolver pages prevented direct browser opening; alternate indexed records confirmed them. Browser rendering/link interaction and deployed targets remain pending."
+        }
+      },
+      "summary": "Full content review of the en edition against the Japanese source: introduction, all six chapters, conclusion, mathematical notation, and references. Corrected verified content and bibliography issues; no executable code blocks are present. Build/rendering and publication checks remain pending.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-speaker or subject-specialist human editor has confirmed idiom or terminology.",
+        "Full site build, rendered page/image inspection, and publication/post-publication checks remain pending.",
+        "Direct browser access to PubMed and two DOI resolver URLs was blocked; bibliographic details were cross-checked against search-indexed PubMed, publisher and institutional records.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/fractal-dimension-hausdorff-measure/index.de.md": {
+      "source": "post/fractal-dimension-hausdorff-measure/index.md",
+      "sourceHash": "06b556729401524f423f5d4e409e6d60a1b9aceab2cdcb6c2dbafe3e1d9c1dee",
+      "translationHash": "c0b122fe36c637e02a385fa0fbf0319767ed3fde8749a2ce0ed2172a5506ce72",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete introduction, six chapters, conclusion, and references with the Japanese source. Corrected verified omissions and mistranslations, including the Korean tree-branching term, eight missing coastline-measurement qualifiers, the Shishikura dimension/area overclaim, Brownian path area wording, translated Chapter 6 overclaims, and the lung-paper bibliographic error."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked locale terminology for fractal/self-similarity, Hausdorff measure and dimension, similarity/box/information/packing dimensions, Mandelbrot and Julia sets, turbulence, Brownian paths, cosmological homogeneity, and biological branching. AI review only; not a native-speaker sign-off."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared displayed equations and mathematical conditions across the full article: Richardson scaling law, self-similarity and Hausdorff/box/information/packing dimension definitions, similarity-dimension caveats, quadratic iteration and Mandelbrot/Julia set definitions, Shishikura theorem, and Brownian path dimension. Formula structures and conditions align after corrections."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code blocks occur in the source or translation editions."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked all eight bibliography URLs; the same URL set appears in the Japanese source and every translation. Verified bibliographic metadata against publisher, journal, arXiv, PubMed and institutional records. PubMed anti-bot and two DOI resolver pages prevented direct browser opening; alternate indexed records confirmed them. Browser rendering/link interaction and deployed targets remain pending."
+        }
+      },
+      "summary": "Full content review of the de edition against the Japanese source: introduction, all six chapters, conclusion, mathematical notation, and references. Corrected verified content and bibliography issues; no executable code blocks are present. Build/rendering and publication checks remain pending.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-speaker or subject-specialist human editor has confirmed idiom or terminology.",
+        "Full site build, rendered page/image inspection, and publication/post-publication checks remain pending.",
+        "Direct browser access to PubMed and two DOI resolver URLs was blocked; bibliographic details were cross-checked against search-indexed PubMed, publisher and institutional records.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/fractal-dimension-hausdorff-measure/index.es.md": {
+      "source": "post/fractal-dimension-hausdorff-measure/index.md",
+      "sourceHash": "06b556729401524f423f5d4e409e6d60a1b9aceab2cdcb6c2dbafe3e1d9c1dee",
+      "translationHash": "cf1f7611df3a4ad8f0cb7afe77e7744b2a0bdd86c119c69153f71b8d39735e83",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete introduction, six chapters, conclusion, and references with the Japanese source. Corrected verified omissions and mistranslations, including the Korean tree-branching term, eight missing coastline-measurement qualifiers, the Shishikura dimension/area overclaim, Brownian path area wording, translated Chapter 6 overclaims, and the lung-paper bibliographic error."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked locale terminology for fractal/self-similarity, Hausdorff measure and dimension, similarity/box/information/packing dimensions, Mandelbrot and Julia sets, turbulence, Brownian paths, cosmological homogeneity, and biological branching. AI review only; not a native-speaker sign-off."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared displayed equations and mathematical conditions across the full article: Richardson scaling law, self-similarity and Hausdorff/box/information/packing dimension definitions, similarity-dimension caveats, quadratic iteration and Mandelbrot/Julia set definitions, Shishikura theorem, and Brownian path dimension. Formula structures and conditions align after corrections."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code blocks occur in the source or translation editions."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked all eight bibliography URLs; the same URL set appears in the Japanese source and every translation. Verified bibliographic metadata against publisher, journal, arXiv, PubMed and institutional records. PubMed anti-bot and two DOI resolver pages prevented direct browser opening; alternate indexed records confirmed them. Browser rendering/link interaction and deployed targets remain pending."
+        }
+      },
+      "summary": "Full content review of the es edition against the Japanese source: introduction, all six chapters, conclusion, mathematical notation, and references. Corrected verified content and bibliography issues; no executable code blocks are present. Build/rendering and publication checks remain pending.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-speaker or subject-specialist human editor has confirmed idiom or terminology.",
+        "Full site build, rendered page/image inspection, and publication/post-publication checks remain pending.",
+        "Direct browser access to PubMed and two DOI resolver URLs was blocked; bibliographic details were cross-checked against search-indexed PubMed, publisher and institutional records.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/fractal-dimension-hausdorff-measure/index.fr.md": {
+      "source": "post/fractal-dimension-hausdorff-measure/index.md",
+      "sourceHash": "06b556729401524f423f5d4e409e6d60a1b9aceab2cdcb6c2dbafe3e1d9c1dee",
+      "translationHash": "79153689e7edbaa363b499fb4356ce08ff13dbb75478abb02c05f41d57ba47f4",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete introduction, six chapters, conclusion, and references with the Japanese source. Corrected verified omissions and mistranslations, including the Korean tree-branching term, eight missing coastline-measurement qualifiers, the Shishikura dimension/area overclaim, Brownian path area wording, translated Chapter 6 overclaims, and the lung-paper bibliographic error."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked locale terminology for fractal/self-similarity, Hausdorff measure and dimension, similarity/box/information/packing dimensions, Mandelbrot and Julia sets, turbulence, Brownian paths, cosmological homogeneity, and biological branching. AI review only; not a native-speaker sign-off."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared displayed equations and mathematical conditions across the full article: Richardson scaling law, self-similarity and Hausdorff/box/information/packing dimension definitions, similarity-dimension caveats, quadratic iteration and Mandelbrot/Julia set definitions, Shishikura theorem, and Brownian path dimension. Formula structures and conditions align after corrections."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code blocks occur in the source or translation editions."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked all eight bibliography URLs; the same URL set appears in the Japanese source and every translation. Verified bibliographic metadata against publisher, journal, arXiv, PubMed and institutional records. PubMed anti-bot and two DOI resolver pages prevented direct browser opening; alternate indexed records confirmed them. Browser rendering/link interaction and deployed targets remain pending."
+        }
+      },
+      "summary": "Full content review of the fr edition against the Japanese source: introduction, all six chapters, conclusion, mathematical notation, and references. Corrected verified content and bibliography issues; no executable code blocks are present. Build/rendering and publication checks remain pending.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-speaker or subject-specialist human editor has confirmed idiom or terminology.",
+        "Full site build, rendered page/image inspection, and publication/post-publication checks remain pending.",
+        "Direct browser access to PubMed and two DOI resolver URLs was blocked; bibliographic details were cross-checked against search-indexed PubMed, publisher and institutional records.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/fractal-dimension-hausdorff-measure/index.pt.md": {
+      "source": "post/fractal-dimension-hausdorff-measure/index.md",
+      "sourceHash": "06b556729401524f423f5d4e409e6d60a1b9aceab2cdcb6c2dbafe3e1d9c1dee",
+      "translationHash": "64232ee23b1962356c826dae9b9b34d37a6ceac05f80ae54e65bb40c44c81e34",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete introduction, six chapters, conclusion, and references with the Japanese source. Corrected verified omissions and mistranslations, including the Korean tree-branching term, eight missing coastline-measurement qualifiers, the Shishikura dimension/area overclaim, Brownian path area wording, translated Chapter 6 overclaims, and the lung-paper bibliographic error."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked locale terminology for fractal/self-similarity, Hausdorff measure and dimension, similarity/box/information/packing dimensions, Mandelbrot and Julia sets, turbulence, Brownian paths, cosmological homogeneity, and biological branching. AI review only; not a native-speaker sign-off."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared displayed equations and mathematical conditions across the full article: Richardson scaling law, self-similarity and Hausdorff/box/information/packing dimension definitions, similarity-dimension caveats, quadratic iteration and Mandelbrot/Julia set definitions, Shishikura theorem, and Brownian path dimension. Formula structures and conditions align after corrections."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code blocks occur in the source or translation editions."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked all eight bibliography URLs; the same URL set appears in the Japanese source and every translation. Verified bibliographic metadata against publisher, journal, arXiv, PubMed and institutional records. PubMed anti-bot and two DOI resolver pages prevented direct browser opening; alternate indexed records confirmed them. Browser rendering/link interaction and deployed targets remain pending."
+        }
+      },
+      "summary": "Full content review of the pt edition against the Japanese source: introduction, all six chapters, conclusion, mathematical notation, and references. Corrected verified content and bibliography issues; no executable code blocks are present. Build/rendering and publication checks remain pending.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-speaker or subject-specialist human editor has confirmed idiom or terminology.",
+        "Full site build, rendered page/image inspection, and publication/post-publication checks remain pending.",
+        "Direct browser access to PubMed and two DOI resolver URLs was blocked; bibliographic details were cross-checked against search-indexed PubMed, publisher and institutional records.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/fractal-dimension-hausdorff-measure/index.ru.md": {
+      "source": "post/fractal-dimension-hausdorff-measure/index.md",
+      "sourceHash": "06b556729401524f423f5d4e409e6d60a1b9aceab2cdcb6c2dbafe3e1d9c1dee",
+      "translationHash": "9b75dc1188a1e1ae23b99e7bebff79c1f82a59bc537ae662b7a426cdc1db6529",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete introduction, six chapters, conclusion, and references with the Japanese source. Corrected verified omissions and mistranslations, including the Korean tree-branching term, eight missing coastline-measurement qualifiers, the Shishikura dimension/area overclaim, Brownian path area wording, translated Chapter 6 overclaims, and the lung-paper bibliographic error."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked locale terminology for fractal/self-similarity, Hausdorff measure and dimension, similarity/box/information/packing dimensions, Mandelbrot and Julia sets, turbulence, Brownian paths, cosmological homogeneity, and biological branching. AI review only; not a native-speaker sign-off."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared displayed equations and mathematical conditions across the full article: Richardson scaling law, self-similarity and Hausdorff/box/information/packing dimension definitions, similarity-dimension caveats, quadratic iteration and Mandelbrot/Julia set definitions, Shishikura theorem, and Brownian path dimension. Formula structures and conditions align after corrections."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code blocks occur in the source or translation editions."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked all eight bibliography URLs; the same URL set appears in the Japanese source and every translation. Verified bibliographic metadata against publisher, journal, arXiv, PubMed and institutional records. PubMed anti-bot and two DOI resolver pages prevented direct browser opening; alternate indexed records confirmed them. Browser rendering/link interaction and deployed targets remain pending."
+        }
+      },
+      "summary": "Full content review of the ru edition against the Japanese source: introduction, all six chapters, conclusion, mathematical notation, and references. Corrected verified content and bibliography issues; no executable code blocks are present. Build/rendering and publication checks remain pending.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-speaker or subject-specialist human editor has confirmed idiom or terminology.",
+        "Full site build, rendered page/image inspection, and publication/post-publication checks remain pending.",
+        "Direct browser access to PubMed and two DOI resolver URLs was blocked; bibliographic details were cross-checked against search-indexed PubMed, publisher and institutional records.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/fractal-dimension-hausdorff-measure/index.zh-cn.md": {
+      "source": "post/fractal-dimension-hausdorff-measure/index.md",
+      "sourceHash": "06b556729401524f423f5d4e409e6d60a1b9aceab2cdcb6c2dbafe3e1d9c1dee",
+      "translationHash": "8986d8852fd9e2798814b5c647e4375a55f5e6ef9b2e341e8e7f1801388c4a7a",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete introduction, six chapters, conclusion, and references with the Japanese source. Corrected verified omissions and mistranslations, including the Korean tree-branching term, eight missing coastline-measurement qualifiers, the Shishikura dimension/area overclaim, Brownian path area wording, translated Chapter 6 overclaims, and the lung-paper bibliographic error."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked locale terminology for fractal/self-similarity, Hausdorff measure and dimension, similarity/box/information/packing dimensions, Mandelbrot and Julia sets, turbulence, Brownian paths, cosmological homogeneity, and biological branching. AI review only; not a native-speaker sign-off."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared displayed equations and mathematical conditions across the full article: Richardson scaling law, self-similarity and Hausdorff/box/information/packing dimension definitions, similarity-dimension caveats, quadratic iteration and Mandelbrot/Julia set definitions, Shishikura theorem, and Brownian path dimension. Formula structures and conditions align after corrections."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code blocks occur in the source or translation editions."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked all eight bibliography URLs; the same URL set appears in the Japanese source and every translation. Verified bibliographic metadata against publisher, journal, arXiv, PubMed and institutional records. PubMed anti-bot and two DOI resolver pages prevented direct browser opening; alternate indexed records confirmed them. Browser rendering/link interaction and deployed targets remain pending."
+        }
+      },
+      "summary": "Full content review of the zh-cn edition against the Japanese source: introduction, all six chapters, conclusion, mathematical notation, and references. Corrected verified content and bibliography issues; no executable code blocks are present. Build/rendering and publication checks remain pending.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-speaker or subject-specialist human editor has confirmed idiom or terminology.",
+        "Full site build, rendered page/image inspection, and publication/post-publication checks remain pending.",
+        "Direct browser access to PubMed and two DOI resolver URLs was blocked; bibliographic details were cross-checked against search-indexed PubMed, publisher and institutional records.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/fractal-dimension-hausdorff-measure/index.zh-tw.md": {
+      "source": "post/fractal-dimension-hausdorff-measure/index.md",
+      "sourceHash": "06b556729401524f423f5d4e409e6d60a1b9aceab2cdcb6c2dbafe3e1d9c1dee",
+      "translationHash": "2adbe5ee4fc78dcf849ec32278b059be39f97ac1366da44d64e5c00b1a5366fc",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete introduction, six chapters, conclusion, and references with the Japanese source. Corrected verified omissions and mistranslations, including the Korean tree-branching term, eight missing coastline-measurement qualifiers, the Shishikura dimension/area overclaim, Brownian path area wording, translated Chapter 6 overclaims, and the lung-paper bibliographic error."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked locale terminology for fractal/self-similarity, Hausdorff measure and dimension, similarity/box/information/packing dimensions, Mandelbrot and Julia sets, turbulence, Brownian paths, cosmological homogeneity, and biological branching. AI review only; not a native-speaker sign-off."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared displayed equations and mathematical conditions across the full article: Richardson scaling law, self-similarity and Hausdorff/box/information/packing dimension definitions, similarity-dimension caveats, quadratic iteration and Mandelbrot/Julia set definitions, Shishikura theorem, and Brownian path dimension. Formula structures and conditions align after corrections."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code blocks occur in the source or translation editions."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked all eight bibliography URLs; the same URL set appears in the Japanese source and every translation. Verified bibliographic metadata against publisher, journal, arXiv, PubMed and institutional records. PubMed anti-bot and two DOI resolver pages prevented direct browser opening; alternate indexed records confirmed them. Browser rendering/link interaction and deployed targets remain pending."
+        }
+      },
+      "summary": "Full content review of the zh-tw edition against the Japanese source: introduction, all six chapters, conclusion, mathematical notation, and references. Corrected verified content and bibliography issues; no executable code blocks are present. Build/rendering and publication checks remain pending.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-speaker or subject-specialist human editor has confirmed idiom or terminology.",
+        "Full site build, rendered page/image inspection, and publication/post-publication checks remain pending.",
+        "Direct browser access to PubMed and two DOI resolver URLs was blocked; bibliographic details were cross-checked against search-indexed PubMed, publisher and institutional records.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    }
+  },
+  "build": {
+    "date": "2026-12-16",
+    "reviewer": "Codex (AI)",
+    "reviewKind": "ai",
+    "command": "hugo --contentDir <temporary content directory containing these five reviewed article bundles> --destination <temporary output> --minify --disableKinds home,section,taxonomy,term,RSS,sitemap,robotsTXT",
+    "hugoVersion": "0.139.0 extended windows/amd64",
+    "result": "success",
+    "generatedLocalizedArticlePages": 13,
+    "staticHtmlChecks": "All pages passed language, canonical, 14 unique hreflang and target, image-alt, duplicate-ID, and replacement-character checks.",
+    "evidence": "docs/translation-review/post/fractal-dimension-hausdorff-measure/render-2026-12-16.json",
+    "limitations": [
+      "Build contained five isolated article bundles; not a full production-site build.",
+      "No browser, assistive-technology, deployed-page, or post-publication review was performed."
+    ]
+  }
+}

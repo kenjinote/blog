@@ -1,6 +1,5 @@
 ---
 title: "Exploração de Estruturas de Dados de Árvore e Grafo (DFS, BFS, Dijkstra)"
-date: "2026-09-24T19:44:38+09:00"
 description: "Estruturas de árvore e grafo para representar relações complexas de dados. Explicaremos detalhadamente desde a Busca em Profundidade (DFS) e Busca em Largura (BFS) até o problema do caminho mais curto (Algoritmo de Dijkstra)."
 slug: "tree-graph-data-structures-search-dfs-bfs-dijkstra"
 date: 2026-09-22T03:00:00+09:00
@@ -88,7 +87,8 @@ bfs_tree(root)
 ```
 
 ## 4. O básico da estrutura de grafo (Graph)
-A estrutura de grafo consiste em um conjunto de nós (vértices: Vertex) e arestas (bordas: Edge). Uma estrutura de árvore também é um tipo de grafo (um grafo não direcionado sem ciclos, ou um grafo direcionado), mas um grafo geral pode ter ciclos (Cycle) e também é possível ter múltiplos pais.
+
+Uma árvore não direcionada é um grafo conexo e sem ciclos. Uma árvore enraizada também pode ser representada por um grafo direcionado, com arestas do pai para os filhos e exatamente um pai para cada nó que não seja a raiz. Um grafo é formado por vértices (nós) e pelas arestas que os conectam.
 
 Existem os seguintes tipos de grafos:
 - **Grafo não direcionado** (Undirected Graph): Um grafo onde as arestas não têm direção
@@ -105,37 +105,45 @@ graph LR
   D -- "3" --> E
 ```
 
+Grafos gerais podem ter ciclos; por isso, DFS e BFS devem registrar os vértices visitados, por exemplo em um conjunto `visited`, para evitar visitas repetidas sem fim. Os exemplos de árvore pressupõem uma entrada sem ciclos.
+
 ## 5. Algoritmo de Dijkstra (Dijkstra's Algorithm)
 O algoritmo de Dijkstra é um algoritmo para encontrar o caminho mais curto de um ponto de partida para todos os outros vértices em um grafo ponderado. No entanto, o peso da aresta deve ser não negativo (0 ou mais).
 
-O uso de uma fila de prioridade (Priority Queue) permite que a busca seja realizada de forma eficiente. Como representação matemática, se $ d(v) $ for a distância mais curta do ponto de partida ao vértice $ v $, atualizamos para $ d(v) = \min(d(v), d(u) + w(u, v)) $ em relação ao peso $ w(u, v) $ da aresta $ (u, v) $. Matematicamente, isso satisfaz a propriedade $ d(v) \le d(u) + w(u, v) $. Aqui, escolhemos o caminho em que o $ \text{custo} $ é mínimo.
+Uma fila de prioridade agiliza as seleções sucessivas. Ao processar uma aresta $(u,v)$ com peso $w(u,v)$, a relaxação atualiza a distância provisória por $d(v) = \min(d(v), d(u) + w(u,v))$. Quando as distâncias mínimas estão definidas, cada aresta que parte de um vértice alcançável satisfaz $d(v) \le d(u) + w(u,v)$.
 
 ### Exemplo de implementação em Python do algoritmo de Dijkstra
 
 ```python
 import heapq
+from itertools import count
 
 def dijkstra(graph, start):
-    # Inicializa as distâncias mais curtas como infinito
+    if start not in graph:
+        raise ValueError("start must be a vertex in graph")
+    for edges in graph.values():
+        for neighbor, weight in edges.items():
+            if neighbor not in graph:
+                raise ValueError(f"{neighbor!r} is not a vertex in graph")
+            if weight < 0:
+                raise ValueError("Dijkstra's algorithm requires non-negative weights")
+
     distances = {node: float('inf') for node in graph}
     distances[start] = 0
-    priority_queue = [(0, start)]
-
+    tie_breaker = count()
+    priority_queue = [(0, next(tie_breaker), start)]
     while priority_queue:
-        current_distance, current_node = heapq.heappop(priority_queue)
-
+        current_distance, _, current_node = heapq.heappop(priority_queue)
         if current_distance > distances[current_node]:
             continue
-
         for neighbor, weight in graph[current_node].items():
             distance = current_distance + weight
             if distance < distances[neighbor]:
                 distances[neighbor] = distance
-                heapq.heappush(priority_queue, (distance, neighbor))
-
+                heapq.heappush(priority_queue, (distance, next(tie_breaker), neighbor))
     return distances
 
-# Definição do grafo (formato de lista de adjacência)
+# Definition of the graph (adjacency list format)
 graph = {
     'A': {'B': 5, 'C': 2},
     'B': {'D': 1},
@@ -143,10 +151,17 @@ graph = {
     'D': {'E': 3},
     'E': {}
 }
-
 start_node = 'A'
 shortest_paths = dijkstra(graph, start_node)
-print(f"Caminhos mais curtos de {start_node}: {shortest_paths}")
+print(f"Shortest paths from {start_node}: {shortest_paths}")
 ```
 
-Adicionaremos mais descrições abaixo sobre explicações detalhadas do algoritmo e notas suplementares. Estes são extremamente importantes.
+## 6. Comparação e escolha dos algoritmos
+
+DFS explora primeiro em profundidade e é útil para percursos e retrocesso; BFS explora por níveis e encontra caminhos com o menor número de arestas em grafos sem pesos; Dijkstra calcula caminhos mínimos com pesos não negativos. Com listas de adjacência, DFS e BFS custam O(V + E); Dijkstra com heap binário custa O((V + E) log V) em um grafo simples.
+
+## 7. Conclusão
+
+Árvores e grafos representam relações hierárquicas e redes. Escolher a busca adequada e verificar pressupostos como os pesos das arestas fornece uma base para aplicações maiores.
+
+Referências: documentação do Python para [deque](https://docs.python.org/3/library/collections.html#collections.deque) e [filas de prioridade heapq](https://docs.python.org/3/library/heapq.html#priority-queue-implementation-notes).

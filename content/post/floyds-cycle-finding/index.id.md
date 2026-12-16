@@ -1,6 +1,5 @@
 ---
 title: "Algoritma Deteksi Siklus Robert Floyd (Algoritma Kura-kura dan Kelinci)"
-date: "2026-09-24T19:44:38+09:00"
 image: "eyecatch.jpg"
 date: 2026-09-14T00:00:00+09:00
 description: "Penjelasan mendetail mengenai algoritma terkenal untuk mendeteksi siklus (putaran) dalam daftar (list) atau graf, yaitu 'Algoritma Deteksi Siklus Robert Floyd (Algoritma Kura-kura dan Kelinci)', disertai dengan ilustrasi, rumus matematika, dan implementasi dalam C++ dan Rust."
@@ -23,7 +22,7 @@ Dalam artikel ini, kita akan membahas secara detail mulai dari cara kerja algori
 
 ## Apa itu Deteksi Siklus?
 
-Dalam senarai berantai tunggal (Singly Linked List) atau graf transisi status, struktur di mana saat kita menelusuri dari suatu node lalu kembali lagi ke node yang telah dikunjungi sebelumnya disebut dengan **siklus** (cycle).
+Dalam senarai berantai tunggal (Singly Linked List) atau [graf transisi](https://kenji.blog/id/p/tree-graph-data-structures-search-dfs-bfs-dijkstra/) status, struktur di mana saat kita menelusuri dari suatu node lalu kembali lagi ke node yang telah dikunjungi sebelumnya disebut dengan **siklus** (cycle).
 
 Sebagai contoh, mari kita pertimbangkan linked list berikut:
 
@@ -46,7 +45,7 @@ Salah satu cara untuk mengatasinya adalah dengan merekam node yang telah dikunju
 
 Ide algoritma ini sangat intuitif. Bayangkan dua pelari berlari di lintasan yang sama dengan kecepatan berbeda. Jika lintasannya lurus, pelari yang cepat akan terus meninggalkan pelari yang lambat. Namun, jika lintasannya memiliki sirkuit putaran (siklus), pelari yang cepat pada akhirnya akan "melewati satu putaran penuh" (overlapping) dari pelari yang lambat, dan menyusulnya dari belakang.
 
-Secara khusus, kita menggunakan dua pointer berikut:
+Secara khusus, kita menggunakan [dua pointer](https://kenji.blog/id/p/c-language-pointers-memory-management-stack-heap/) berikut:
 
 1. **Kura-kura (Tortoise)**: Maju ke 1 node berikutnya pada setiap langkah.
 2. **Kelinci (Hare)**: Maju ke 2 node berikutnya pada setiap langkah.
@@ -90,7 +89,7 @@ Oleh karena itu, panjang total siklus adalah $C = y + z$.
 Saat Kura-kura dan Kelinci bertumbukan, jarak yang ditempuh masing-masing adalah:
 
 - Jarak tempuh Kura-kura: $d_T = x + y$
-- Jarak tempuh Kelinci: $d_H = x + y + kC$ ($k$ adalah jumlah putaran yang dilakukan Kelinci pada siklus)
+- Jarak tempuh Kelinci: $d_H = x + y + kC$ ($k \ge 1$ menyatakan jumlah panjang siklus penuh tambahan yang ditempuh Kelinci dibandingkan Kura-kura)
 
 Karena Kelinci bergerak dua kali lebih cepat dari Kura-kura, maka persamaan berikut berlaku:
 
@@ -303,9 +302,9 @@ fn main() {
 
 Algoritma ini memiliki karakteristik performa yang sangat baik.
 
-- **Kompleksitas Waktu**: $O(N)$
-  Kelinci berpindah hingga maksimum $N$ langkah untuk memasuki siklus, dan setelah masuk siklus, akan butuh maksimum $C$ langkah untuk menyusul Kura-kura (di mana $C$ adalah panjang siklus). Karena $C \le N$, jumlah total langkah berada dalam waktu linier.
-- **Kompleksitas Ruang**: $O(1)$
+- **Kompleksitas Waktu**: [$O(N)$](https://kenji.blog/id/p/time-space-complexity-big-o-notation-examples/)
+  Misalkan $\mu$ adalah jumlah node sebelum titik masuk siklus dan $C$ adalah panjang siklus, sehingga jumlah total node $N = \mu + C$. Kura-kura mencapai siklus dalam paling banyak $\mu$ iterasi; pada saat itu, Kelinci juga sudah berada di dalam siklus. Setelah keduanya berada di siklus, jarak relatifnya berkurang satu node setiap iterasi, sehingga mereka bertemu dalam paling banyak $C$ iterasi tambahan. Jadi, tabrakan terjadi dalam paling banyak $\mu + C = N$ iterasi, sehingga waktunya $O(N)$.
+- **Kompleksitas Ruang**: [$O(1)$](https://kenji.blog/id/p/time-space-complexity-big-o-notation-examples/)
   Tidak perlu mengingat node yang dikunjungi menggunakan hash set dan sebagainya, cukup menyimpan 2 variabel pointer, sehingga penggunaan memori tambahannya adalah ruang konstan.
 
 ## Contoh Aplikasi Lainnya
@@ -313,7 +312,7 @@ Algoritma ini memiliki karakteristik performa yang sangat baik.
 Algoritma Deteksi Siklus Floyd bukan hanya untuk mendeteksi siklus dalam linked list, melainkan juga diterapkan dalam berbagai algoritma lain.
 
 1. **Faktorisasi prima $\rho$ (rho) dari Pollard**:
-   Algoritma untuk menemukan faktor prima dari angka komposit yang sangat besar secara efisien, dengan memanfaatkan fakta bahwa deret keluaran generator angka acak memasuki siklus. Ini adalah algoritma faktorisasi prima yang sangat kuat yang juga digunakan di bidang kriptografi.
+   Metode rho Pollard mengiterasi suatu fungsi modulo $n$ sehingga menghasilkan deret dalam ruang keadaan berhingga yang pada akhirnya menjadi periodik. Metode ini menggabungkan deteksi siklus dengan perhitungan faktor persekutuan terbesar antara $n$ dan selisih dua suku deret untuk mencari faktor nontrivial dari bilangan komposit. Metode Floyd dapat digunakan untuk mendeteksi siklus tersebut ([Wolfram MathWorld](https://mathworld.wolfram.com/PollardRhoFactorizationMethod.html)).
 2. **Mendeteksi angka yang berulang (Find the Duplicate Number)**:
    Misalnya terdapat array berukuran $N+1$ dengan nilai tiap elemen dari rentang $1$ hingga $N$. Menurut prinsip Sarang Merpati (Pigeonhole principle), pasti ada setidaknya satu angka yang berulang. Dengan memperlakukan elemen array sebagai "pointer ke indeks berikutnya", kita bisa mendeteksi elemen berulang sebagai titik awal dari siklus dan menjaga ruang array tetap $O(1)$. Ini sering muncul sebagai soal wawancara coding populer di LeetCode.
    Secara khusus, dengan array `nums`, kita dapat mendefinisikan transisi state sebagai `next_node = nums[current_node]`. Fakta adanya nilai yang berulang mengimplikasikan adanya transisi dari indeks-indeks yang berbeda ke nilai yang sama (artinya node yang dituju sama), sehingga membentuk pintu masuk ke siklus. Oleh karena itu, kita dapat langsung menerapkan algoritma Kura-kura dan Kelinci untuk menentukan nilai berulang tersebut (titik awal siklus) dengan kompleksitas waktu $O(N)$ dan ruang $O(1)$.

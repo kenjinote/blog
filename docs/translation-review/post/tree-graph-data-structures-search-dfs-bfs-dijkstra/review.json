@@ -1,0 +1,483 @@
+{
+  "version": 1,
+  "article": "post/tree-graph-data-structures-search-dfs-bfs-dijkstra",
+  "reviewer": "Codex (AI)",
+  "reviewedAt": "2026-12-13",
+  "source": "post/tree-graph-data-structures-search-dfs-bfs-dijkstra/index.md",
+  "sourceHash": "3c322562c0e0b0bf233a1a4f5037c83c2b502329f803a198ded5ac23bbad0eb6",
+  "translations": [
+    "en",
+    "ar",
+    "de",
+    "es",
+    "fr",
+    "hi",
+    "id",
+    "ko",
+    "pt",
+    "ru",
+    "zh-cn",
+    "zh-tw"
+  ],
+  "reviews": {
+    "post/tree-graph-data-structures-search-dfs-bfs-dijkstra/index.en.md": {
+      "source": "post/tree-graph-data-structures-search-dfs-bfs-dijkstra/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "3c322562c0e0b0bf233a1a4f5037c83c2b502329f803a198ded5ac23bbad0eb6",
+      "translationHash": "9324de86f33642357cd8e2da9cc3f04d8b0b5f8ab69fb4d1fa4034b287e34649",
+      "reviewKind": "ai",
+      "summary": "Read the complete en translation and compared tree/graph definitions, DFS and BFS behavior, Dijkstra requirements, formulas, complexity, code examples, and links with the Japanese source. Removed repeated generated filler and duplicated Dijkstra code, supplied the missing comparison/conclusion, clarified graph-cycle handling and mathematical scope, and synchronized the guarded implementation with the source.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete final translation and compared its concepts and examples against the complete Japanese source. Clarified the formal distinction between an undirected tree and a rooted directed tree, cycle handling in graph traversals, the unweighted-graph condition for BFS shortest paths, and Dijkstra’s non-negative-weight requirement."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terms for tree/root/leaf, vertex/node/edge, directed/undirected/weighted graph, DFS, BFS, queue, stack, relaxation, priority queue, and shortest path."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the relaxation equation and shortest-distance inequality, non-negative edge-weight precondition, and adjacency-list complexity: O(V+E) for DFS/BFS and O((V+E) log V) for binary-heap Dijkstra on a simple graph. No numerical examples require calculation."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically inspected the source and translated Python examples. Unified the Dijkstra example across locales; it validates the start and neighbor vertices and rejects negative weights, and a counter avoids comparing nodes on equal priorities. Reviewed tree examples and Mermaid diagrams as source. No code was executed and diagrams were not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the localized internal Stack article links and added the same Python documentation references for deque endpoint complexity and heap priority-queue tie handling to all translations and the source."
+        }
+      },
+      "limitations": [
+        "AI-only review; no native-language editor or algorithms specialist independently confirmed wording.",
+        "Python code was statically inspected but not executed; Mermaid diagrams were inspected as source and not rendered.",
+        "Production site build, publication, and post-publication verification remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/tree-graph-data-structures-search-dfs-bfs-dijkstra/index.ar.md": {
+      "source": "post/tree-graph-data-structures-search-dfs-bfs-dijkstra/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "3c322562c0e0b0bf233a1a4f5037c83c2b502329f803a198ded5ac23bbad0eb6",
+      "translationHash": "a8576e4174a08b308a66fff63c6d6d039ba208671c30ef35684ea703a9fcad39",
+      "reviewKind": "ai",
+      "summary": "Read the complete ar translation and compared tree/graph definitions, DFS and BFS behavior, Dijkstra requirements, formulas, complexity, code examples, and links with the Japanese source. Removed repeated generated filler and duplicated Dijkstra code, supplied the missing comparison/conclusion, clarified graph-cycle handling and mathematical scope, and synchronized the guarded implementation with the source.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete final translation and compared its concepts and examples against the complete Japanese source. Clarified the formal distinction between an undirected tree and a rooted directed tree, cycle handling in graph traversals, the unweighted-graph condition for BFS shortest paths, and Dijkstra’s non-negative-weight requirement."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terms for tree/root/leaf, vertex/node/edge, directed/undirected/weighted graph, DFS, BFS, queue, stack, relaxation, priority queue, and shortest path."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the relaxation equation and shortest-distance inequality, non-negative edge-weight precondition, and adjacency-list complexity: O(V+E) for DFS/BFS and O((V+E) log V) for binary-heap Dijkstra on a simple graph. No numerical examples require calculation."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically inspected the source and translated Python examples. Unified the Dijkstra example across locales; it validates the start and neighbor vertices and rejects negative weights, and a counter avoids comparing nodes on equal priorities. Reviewed tree examples and Mermaid diagrams as source. No code was executed and diagrams were not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the localized internal Stack article links and added the same Python documentation references for deque endpoint complexity and heap priority-queue tie handling to all translations and the source."
+        }
+      },
+      "limitations": [
+        "AI-only review; no native-language editor or algorithms specialist independently confirmed wording.",
+        "Python code was statically inspected but not executed; Mermaid diagrams were inspected as source and not rendered.",
+        "Production site build, publication, and post-publication verification remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/tree-graph-data-structures-search-dfs-bfs-dijkstra/index.de.md": {
+      "source": "post/tree-graph-data-structures-search-dfs-bfs-dijkstra/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "3c322562c0e0b0bf233a1a4f5037c83c2b502329f803a198ded5ac23bbad0eb6",
+      "translationHash": "2772c97b75901ad5f77027a8eab6877afa2c6311068f97cabea0c286cdd3bc00",
+      "reviewKind": "ai",
+      "summary": "Read the complete de translation and compared tree/graph definitions, DFS and BFS behavior, Dijkstra requirements, formulas, complexity, code examples, and links with the Japanese source. Removed repeated generated filler and duplicated Dijkstra code, supplied the missing comparison/conclusion, clarified graph-cycle handling and mathematical scope, and synchronized the guarded implementation with the source.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete final translation and compared its concepts and examples against the complete Japanese source. Clarified the formal distinction between an undirected tree and a rooted directed tree, cycle handling in graph traversals, the unweighted-graph condition for BFS shortest paths, and Dijkstra’s non-negative-weight requirement."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terms for tree/root/leaf, vertex/node/edge, directed/undirected/weighted graph, DFS, BFS, queue, stack, relaxation, priority queue, and shortest path."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the relaxation equation and shortest-distance inequality, non-negative edge-weight precondition, and adjacency-list complexity: O(V+E) for DFS/BFS and O((V+E) log V) for binary-heap Dijkstra on a simple graph. No numerical examples require calculation."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically inspected the source and translated Python examples. Unified the Dijkstra example across locales; it validates the start and neighbor vertices and rejects negative weights, and a counter avoids comparing nodes on equal priorities. Reviewed tree examples and Mermaid diagrams as source. No code was executed and diagrams were not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the localized internal Stack article links and added the same Python documentation references for deque endpoint complexity and heap priority-queue tie handling to all translations and the source."
+        }
+      },
+      "limitations": [
+        "AI-only review; no native-language editor or algorithms specialist independently confirmed wording.",
+        "Python code was statically inspected but not executed; Mermaid diagrams were inspected as source and not rendered.",
+        "Production site build, publication, and post-publication verification remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/tree-graph-data-structures-search-dfs-bfs-dijkstra/index.es.md": {
+      "source": "post/tree-graph-data-structures-search-dfs-bfs-dijkstra/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "3c322562c0e0b0bf233a1a4f5037c83c2b502329f803a198ded5ac23bbad0eb6",
+      "translationHash": "d9d0e58bb4838569aa9c91eeda14a96607a0c9438e747ae28427f5e79d4bb374",
+      "reviewKind": "ai",
+      "summary": "Read the complete es translation and compared tree/graph definitions, DFS and BFS behavior, Dijkstra requirements, formulas, complexity, code examples, and links with the Japanese source. Removed repeated generated filler and duplicated Dijkstra code, supplied the missing comparison/conclusion, clarified graph-cycle handling and mathematical scope, and synchronized the guarded implementation with the source.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete final translation and compared its concepts and examples against the complete Japanese source. Clarified the formal distinction between an undirected tree and a rooted directed tree, cycle handling in graph traversals, the unweighted-graph condition for BFS shortest paths, and Dijkstra’s non-negative-weight requirement."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terms for tree/root/leaf, vertex/node/edge, directed/undirected/weighted graph, DFS, BFS, queue, stack, relaxation, priority queue, and shortest path."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the relaxation equation and shortest-distance inequality, non-negative edge-weight precondition, and adjacency-list complexity: O(V+E) for DFS/BFS and O((V+E) log V) for binary-heap Dijkstra on a simple graph. No numerical examples require calculation."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically inspected the source and translated Python examples. Unified the Dijkstra example across locales; it validates the start and neighbor vertices and rejects negative weights, and a counter avoids comparing nodes on equal priorities. Reviewed tree examples and Mermaid diagrams as source. No code was executed and diagrams were not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the localized internal Stack article links and added the same Python documentation references for deque endpoint complexity and heap priority-queue tie handling to all translations and the source."
+        }
+      },
+      "limitations": [
+        "AI-only review; no native-language editor or algorithms specialist independently confirmed wording.",
+        "Python code was statically inspected but not executed; Mermaid diagrams were inspected as source and not rendered.",
+        "Production site build, publication, and post-publication verification remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/tree-graph-data-structures-search-dfs-bfs-dijkstra/index.fr.md": {
+      "source": "post/tree-graph-data-structures-search-dfs-bfs-dijkstra/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "3c322562c0e0b0bf233a1a4f5037c83c2b502329f803a198ded5ac23bbad0eb6",
+      "translationHash": "dc9aed77fc5f823cbcd7fca08849b68a3498a7956f3e36d92ea00da3d0e321e4",
+      "reviewKind": "ai",
+      "summary": "Read the complete fr translation and compared tree/graph definitions, DFS and BFS behavior, Dijkstra requirements, formulas, complexity, code examples, and links with the Japanese source. Removed repeated generated filler and duplicated Dijkstra code, supplied the missing comparison/conclusion, clarified graph-cycle handling and mathematical scope, and synchronized the guarded implementation with the source.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete final translation and compared its concepts and examples against the complete Japanese source. Clarified the formal distinction between an undirected tree and a rooted directed tree, cycle handling in graph traversals, the unweighted-graph condition for BFS shortest paths, and Dijkstra’s non-negative-weight requirement."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terms for tree/root/leaf, vertex/node/edge, directed/undirected/weighted graph, DFS, BFS, queue, stack, relaxation, priority queue, and shortest path."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the relaxation equation and shortest-distance inequality, non-negative edge-weight precondition, and adjacency-list complexity: O(V+E) for DFS/BFS and O((V+E) log V) for binary-heap Dijkstra on a simple graph. No numerical examples require calculation."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically inspected the source and translated Python examples. Unified the Dijkstra example across locales; it validates the start and neighbor vertices and rejects negative weights, and a counter avoids comparing nodes on equal priorities. Reviewed tree examples and Mermaid diagrams as source. No code was executed and diagrams were not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the localized internal Stack article links and added the same Python documentation references for deque endpoint complexity and heap priority-queue tie handling to all translations and the source."
+        }
+      },
+      "limitations": [
+        "AI-only review; no native-language editor or algorithms specialist independently confirmed wording.",
+        "Python code was statically inspected but not executed; Mermaid diagrams were inspected as source and not rendered.",
+        "Production site build, publication, and post-publication verification remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/tree-graph-data-structures-search-dfs-bfs-dijkstra/index.hi.md": {
+      "source": "post/tree-graph-data-structures-search-dfs-bfs-dijkstra/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "3c322562c0e0b0bf233a1a4f5037c83c2b502329f803a198ded5ac23bbad0eb6",
+      "translationHash": "f57b2510d8a95e3a20dd3f3c38e6e0d729fe2be036f93ae02e18436b7769938b",
+      "reviewKind": "ai",
+      "summary": "Read the complete hi translation and compared tree/graph definitions, DFS and BFS behavior, Dijkstra requirements, formulas, complexity, code examples, and links with the Japanese source. Removed repeated generated filler and duplicated Dijkstra code, supplied the missing comparison/conclusion, clarified graph-cycle handling and mathematical scope, and synchronized the guarded implementation with the source.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete final translation and compared its concepts and examples against the complete Japanese source. Clarified the formal distinction between an undirected tree and a rooted directed tree, cycle handling in graph traversals, the unweighted-graph condition for BFS shortest paths, and Dijkstra’s non-negative-weight requirement."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terms for tree/root/leaf, vertex/node/edge, directed/undirected/weighted graph, DFS, BFS, queue, stack, relaxation, priority queue, and shortest path."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the relaxation equation and shortest-distance inequality, non-negative edge-weight precondition, and adjacency-list complexity: O(V+E) for DFS/BFS and O((V+E) log V) for binary-heap Dijkstra on a simple graph. No numerical examples require calculation."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically inspected the source and translated Python examples. Unified the Dijkstra example across locales; it validates the start and neighbor vertices and rejects negative weights, and a counter avoids comparing nodes on equal priorities. Reviewed tree examples and Mermaid diagrams as source. No code was executed and diagrams were not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the localized internal Stack article links and added the same Python documentation references for deque endpoint complexity and heap priority-queue tie handling to all translations and the source."
+        }
+      },
+      "limitations": [
+        "AI-only review; no native-language editor or algorithms specialist independently confirmed wording.",
+        "Python code was statically inspected but not executed; Mermaid diagrams were inspected as source and not rendered.",
+        "Production site build, publication, and post-publication verification remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/tree-graph-data-structures-search-dfs-bfs-dijkstra/index.id.md": {
+      "source": "post/tree-graph-data-structures-search-dfs-bfs-dijkstra/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "3c322562c0e0b0bf233a1a4f5037c83c2b502329f803a198ded5ac23bbad0eb6",
+      "translationHash": "df0b151336547740573926e773ae65d1a291c7ba943b7cc871848ff1d034c0df",
+      "reviewKind": "ai",
+      "summary": "Read the complete id translation and compared tree/graph definitions, DFS and BFS behavior, Dijkstra requirements, formulas, complexity, code examples, and links with the Japanese source. Removed repeated generated filler and duplicated Dijkstra code, supplied the missing comparison/conclusion, clarified graph-cycle handling and mathematical scope, and synchronized the guarded implementation with the source.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete final translation and compared its concepts and examples against the complete Japanese source. Clarified the formal distinction between an undirected tree and a rooted directed tree, cycle handling in graph traversals, the unweighted-graph condition for BFS shortest paths, and Dijkstra’s non-negative-weight requirement."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terms for tree/root/leaf, vertex/node/edge, directed/undirected/weighted graph, DFS, BFS, queue, stack, relaxation, priority queue, and shortest path."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the relaxation equation and shortest-distance inequality, non-negative edge-weight precondition, and adjacency-list complexity: O(V+E) for DFS/BFS and O((V+E) log V) for binary-heap Dijkstra on a simple graph. No numerical examples require calculation."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically inspected the source and translated Python examples. Unified the Dijkstra example across locales; it validates the start and neighbor vertices and rejects negative weights, and a counter avoids comparing nodes on equal priorities. Reviewed tree examples and Mermaid diagrams as source. No code was executed and diagrams were not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the localized internal Stack article links and added the same Python documentation references for deque endpoint complexity and heap priority-queue tie handling to all translations and the source."
+        }
+      },
+      "limitations": [
+        "AI-only review; no native-language editor or algorithms specialist independently confirmed wording.",
+        "Python code was statically inspected but not executed; Mermaid diagrams were inspected as source and not rendered.",
+        "Production site build, publication, and post-publication verification remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/tree-graph-data-structures-search-dfs-bfs-dijkstra/index.ko.md": {
+      "source": "post/tree-graph-data-structures-search-dfs-bfs-dijkstra/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "3c322562c0e0b0bf233a1a4f5037c83c2b502329f803a198ded5ac23bbad0eb6",
+      "translationHash": "73e9566987066bcae72ae42118b71ed2e7cc3fe17388804ddfd205841a17c587",
+      "reviewKind": "ai",
+      "summary": "Read the complete ko translation and compared tree/graph definitions, DFS and BFS behavior, Dijkstra requirements, formulas, complexity, code examples, and links with the Japanese source. Removed repeated generated filler and duplicated Dijkstra code, supplied the missing comparison/conclusion, clarified graph-cycle handling and mathematical scope, and synchronized the guarded implementation with the source.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete final translation and compared its concepts and examples against the complete Japanese source. Clarified the formal distinction between an undirected tree and a rooted directed tree, cycle handling in graph traversals, the unweighted-graph condition for BFS shortest paths, and Dijkstra’s non-negative-weight requirement."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terms for tree/root/leaf, vertex/node/edge, directed/undirected/weighted graph, DFS, BFS, queue, stack, relaxation, priority queue, and shortest path."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the relaxation equation and shortest-distance inequality, non-negative edge-weight precondition, and adjacency-list complexity: O(V+E) for DFS/BFS and O((V+E) log V) for binary-heap Dijkstra on a simple graph. No numerical examples require calculation."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically inspected the source and translated Python examples. Unified the Dijkstra example across locales; it validates the start and neighbor vertices and rejects negative weights, and a counter avoids comparing nodes on equal priorities. Reviewed tree examples and Mermaid diagrams as source. No code was executed and diagrams were not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the localized internal Stack article links and added the same Python documentation references for deque endpoint complexity and heap priority-queue tie handling to all translations and the source."
+        }
+      },
+      "limitations": [
+        "AI-only review; no native-language editor or algorithms specialist independently confirmed wording.",
+        "Python code was statically inspected but not executed; Mermaid diagrams were inspected as source and not rendered.",
+        "Production site build, publication, and post-publication verification remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/tree-graph-data-structures-search-dfs-bfs-dijkstra/index.pt.md": {
+      "source": "post/tree-graph-data-structures-search-dfs-bfs-dijkstra/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "3c322562c0e0b0bf233a1a4f5037c83c2b502329f803a198ded5ac23bbad0eb6",
+      "translationHash": "5b98235852ae86509fa860840cdcae86e0adc4f6667d9e3124705bfbedd7fda6",
+      "reviewKind": "ai",
+      "summary": "Read the complete pt translation and compared tree/graph definitions, DFS and BFS behavior, Dijkstra requirements, formulas, complexity, code examples, and links with the Japanese source. Removed repeated generated filler and duplicated Dijkstra code, supplied the missing comparison/conclusion, clarified graph-cycle handling and mathematical scope, and synchronized the guarded implementation with the source.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete final translation and compared its concepts and examples against the complete Japanese source. Clarified the formal distinction between an undirected tree and a rooted directed tree, cycle handling in graph traversals, the unweighted-graph condition for BFS shortest paths, and Dijkstra’s non-negative-weight requirement."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terms for tree/root/leaf, vertex/node/edge, directed/undirected/weighted graph, DFS, BFS, queue, stack, relaxation, priority queue, and shortest path."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the relaxation equation and shortest-distance inequality, non-negative edge-weight precondition, and adjacency-list complexity: O(V+E) for DFS/BFS and O((V+E) log V) for binary-heap Dijkstra on a simple graph. No numerical examples require calculation."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically inspected the source and translated Python examples. Unified the Dijkstra example across locales; it validates the start and neighbor vertices and rejects negative weights, and a counter avoids comparing nodes on equal priorities. Reviewed tree examples and Mermaid diagrams as source. No code was executed and diagrams were not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the localized internal Stack article links and added the same Python documentation references for deque endpoint complexity and heap priority-queue tie handling to all translations and the source."
+        }
+      },
+      "limitations": [
+        "AI-only review; no native-language editor or algorithms specialist independently confirmed wording.",
+        "Python code was statically inspected but not executed; Mermaid diagrams were inspected as source and not rendered.",
+        "Production site build, publication, and post-publication verification remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/tree-graph-data-structures-search-dfs-bfs-dijkstra/index.ru.md": {
+      "source": "post/tree-graph-data-structures-search-dfs-bfs-dijkstra/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "3c322562c0e0b0bf233a1a4f5037c83c2b502329f803a198ded5ac23bbad0eb6",
+      "translationHash": "69635030e16098e2bb2eedd9085a280387395e57db14a76e2a7a116c96adfbf4",
+      "reviewKind": "ai",
+      "summary": "Read the complete ru translation and compared tree/graph definitions, DFS and BFS behavior, Dijkstra requirements, formulas, complexity, code examples, and links with the Japanese source. Removed repeated generated filler and duplicated Dijkstra code, supplied the missing comparison/conclusion, clarified graph-cycle handling and mathematical scope, and synchronized the guarded implementation with the source.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete final translation and compared its concepts and examples against the complete Japanese source. Clarified the formal distinction between an undirected tree and a rooted directed tree, cycle handling in graph traversals, the unweighted-graph condition for BFS shortest paths, and Dijkstra’s non-negative-weight requirement."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terms for tree/root/leaf, vertex/node/edge, directed/undirected/weighted graph, DFS, BFS, queue, stack, relaxation, priority queue, and shortest path."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the relaxation equation and shortest-distance inequality, non-negative edge-weight precondition, and adjacency-list complexity: O(V+E) for DFS/BFS and O((V+E) log V) for binary-heap Dijkstra on a simple graph. No numerical examples require calculation."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically inspected the source and translated Python examples. Unified the Dijkstra example across locales; it validates the start and neighbor vertices and rejects negative weights, and a counter avoids comparing nodes on equal priorities. Reviewed tree examples and Mermaid diagrams as source. No code was executed and diagrams were not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the localized internal Stack article links and added the same Python documentation references for deque endpoint complexity and heap priority-queue tie handling to all translations and the source."
+        }
+      },
+      "limitations": [
+        "AI-only review; no native-language editor or algorithms specialist independently confirmed wording.",
+        "Python code was statically inspected but not executed; Mermaid diagrams were inspected as source and not rendered.",
+        "Production site build, publication, and post-publication verification remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/tree-graph-data-structures-search-dfs-bfs-dijkstra/index.zh-cn.md": {
+      "source": "post/tree-graph-data-structures-search-dfs-bfs-dijkstra/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "3c322562c0e0b0bf233a1a4f5037c83c2b502329f803a198ded5ac23bbad0eb6",
+      "translationHash": "8a0b0c3082bc8400db5fefe4432779e29ad2344abc04bb073838766b2f687ada",
+      "reviewKind": "ai",
+      "summary": "Read the complete zh-cn translation and compared tree/graph definitions, DFS and BFS behavior, Dijkstra requirements, formulas, complexity, code examples, and links with the Japanese source. Removed repeated generated filler and duplicated Dijkstra code, supplied the missing comparison/conclusion, clarified graph-cycle handling and mathematical scope, and synchronized the guarded implementation with the source.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete final translation and compared its concepts and examples against the complete Japanese source. Clarified the formal distinction between an undirected tree and a rooted directed tree, cycle handling in graph traversals, the unweighted-graph condition for BFS shortest paths, and Dijkstra’s non-negative-weight requirement."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terms for tree/root/leaf, vertex/node/edge, directed/undirected/weighted graph, DFS, BFS, queue, stack, relaxation, priority queue, and shortest path."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the relaxation equation and shortest-distance inequality, non-negative edge-weight precondition, and adjacency-list complexity: O(V+E) for DFS/BFS and O((V+E) log V) for binary-heap Dijkstra on a simple graph. No numerical examples require calculation."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically inspected the source and translated Python examples. Unified the Dijkstra example across locales; it validates the start and neighbor vertices and rejects negative weights, and a counter avoids comparing nodes on equal priorities. Reviewed tree examples and Mermaid diagrams as source. No code was executed and diagrams were not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the localized internal Stack article links and added the same Python documentation references for deque endpoint complexity and heap priority-queue tie handling to all translations and the source."
+        }
+      },
+      "limitations": [
+        "AI-only review; no native-language editor or algorithms specialist independently confirmed wording.",
+        "Python code was statically inspected but not executed; Mermaid diagrams were inspected as source and not rendered.",
+        "Production site build, publication, and post-publication verification remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    },
+    "post/tree-graph-data-structures-search-dfs-bfs-dijkstra/index.zh-tw.md": {
+      "source": "post/tree-graph-data-structures-search-dfs-bfs-dijkstra/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "3c322562c0e0b0bf233a1a4f5037c83c2b502329f803a198ded5ac23bbad0eb6",
+      "translationHash": "8cd9f0ddaa5ad3ac7c3a63531f5745cb24f6f1b46987d523418ae7a11d34b1e9",
+      "reviewKind": "ai",
+      "summary": "Read the complete zh-tw translation and compared tree/graph definitions, DFS and BFS behavior, Dijkstra requirements, formulas, complexity, code examples, and links with the Japanese source. Removed repeated generated filler and duplicated Dijkstra code, supplied the missing comparison/conclusion, clarified graph-cycle handling and mathematical scope, and synchronized the guarded implementation with the source.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete final translation and compared its concepts and examples against the complete Japanese source. Clarified the formal distinction between an undirected tree and a rooted directed tree, cycle handling in graph traversals, the unweighted-graph condition for BFS shortest paths, and Dijkstra’s non-negative-weight requirement."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terms for tree/root/leaf, vertex/node/edge, directed/undirected/weighted graph, DFS, BFS, queue, stack, relaxation, priority queue, and shortest path."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the relaxation equation and shortest-distance inequality, non-negative edge-weight precondition, and adjacency-list complexity: O(V+E) for DFS/BFS and O((V+E) log V) for binary-heap Dijkstra on a simple graph. No numerical examples require calculation."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically inspected the source and translated Python examples. Unified the Dijkstra example across locales; it validates the start and neighbor vertices and rejects negative weights, and a counter avoids comparing nodes on equal priorities. Reviewed tree examples and Mermaid diagrams as source. No code was executed and diagrams were not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the localized internal Stack article links and added the same Python documentation references for deque endpoint complexity and heap priority-queue tie handling to all translations and the source."
+        }
+      },
+      "limitations": [
+        "AI-only review; no native-language editor or algorithms specialist independently confirmed wording.",
+        "Python code was statically inspected but not executed; Mermaid diagrams were inspected as source and not rendered.",
+        "Production site build, publication, and post-publication verification remain pending.",
+        "An isolated article-slice build passed; full production build, browser or assistive-technology review, publication and live verification remain outstanding."
+      ]
+    }
+  },
+  "build": {
+    "date": "2026-12-16",
+    "reviewer": "Codex (AI)",
+    "reviewKind": "ai",
+    "command": "hugo --contentDir <temporary content directory containing these five reviewed article bundles> --destination <temporary output> --minify --disableKinds home,section,taxonomy,term,RSS,sitemap,robotsTXT",
+    "hugoVersion": "0.139.0 extended windows/amd64",
+    "result": "success",
+    "generatedLocalizedArticlePages": 13,
+    "staticHtmlChecks": "All pages passed language, canonical, 14 unique hreflang and target, image-alt, duplicate-ID, and replacement-character checks.",
+    "evidence": "docs/translation-review/post/tree-graph-data-structures-search-dfs-bfs-dijkstra/render-2026-12-16.json",
+    "limitations": [
+      "Build contained five isolated article bundles; not a full production-site build.",
+      "No browser, assistive-technology, deployed-page, or post-publication review was performed."
+    ]
+  }
+}
