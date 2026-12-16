@@ -368,14 +368,14 @@ $$\text{CTL}: \quad \mathbf{AG}\,(\mathbf{EF}\,\text{reset})$$
 
 では、SPINのようなオートマトン理論的LTLモデル検査器は、$M \models \varphi$（クリプキ構造 $M$ のすべての初期状態からの無限実行経路がLTL論理式 $\varphi$ を満たすこと）をどう自動判定するのか？ ここでは、<a href="https://spinroot.com/spin/Man/ltl.html">SPINの公式資料</a>にも示されるオートマトン理論的アプローチを説明する。
 
-1. 無限語（$\omega$-word、無限に続く状態列）を受理する有限オートマトンである<strong>ビュヒ・オートマトン（Büchi Automaton）</strong>を用いる。ビュヒ・オートマトンは、「受理状態集合 $F$ に属する状態を<strong>無限回（Infinitely Often）</strong>通過する無限経路」を受理する。
+1. 無限語（$\omega$-word、無限に続く状態列）を入力とする有限オートマトンである<strong>ビュヒ・オートマトン（Büchi Automaton）</strong>を用いる。オートマトンは、その入力列に対して受理状態集合 $F$ の状態を<strong>無限回</strong>訪れる実行経路が少なくとも1本あるとき、その列を受理する。
 2. 証明したい仕様 $\varphi$ の<strong>否定 $\neg \varphi$</strong>（すなわち「仕様に違反する振る舞い」）を受理するビュヒ・オートマトン $A_{\neg \varphi}$ を機械的に構築する。
 3. システムのクリプキ構造 $M$ と、違反オートマトン $A_{\neg \varphi}$ の<strong>同期積オートマトン（Synchronous Product）</strong> $M \times A_{\neg \varphi}$ を構成する。
 4. 判定問題は、<strong>「積オートマトン $M \times A_{\neg \varphi}$ が受理する無限語が空集合（Empty）であるか？」</strong>というグラフ理論の閉路探索問題に完全に帰着する！
 
 $$\mathcal{L}(M) \subseteq \mathcal{L}(\varphi) \iff \mathcal{L}(M) \cap \mathcal{L}(\neg \varphi) = \emptyset \iff \mathcal{L}(M \times A_{\neg \varphi}) = \emptyset$$
 
-もし $M \times A_{\neg \varphi}$ の中に、初期状態から到達可能でかつ受理状態を含む<strong>強連結成分（SCC: Strongly Connected Component / 投げ縄型サイクル Lasso）</strong>が見つかれば、そこに至る経路とサイクルを出力する。モデル上の違反を示す<strong>反例トレース（Counterexample Trace）</strong>として、その状態列と遷移を確認できる（アルゴリズム的にはロバート・タージャンの強連結成分分解や、Nested Depth-First Search (NDFS) によって状態数に対して線形時間 $O(|M| \cdot 2^{|\varphi|})$ で解ける）。
+もし積の中に、初期状態から到達可能で、受理状態を無限回通るサイクルを含む<strong>強連結成分（SCC: Strongly Connected Component）</strong>があれば、初期状態からそのサイクルまでの有限経路と、繰り返し可能なサイクルからなる<strong>投げ縄型経路（Lasso）</strong>を構成できる。これはモデル内の仕様違反を示す<strong>反例トレース（Counterexample Trace）</strong>であり、実装上で再現できるかはモデルと実装の対応に依存する。タージャンの強連結成分分解やNested Depth-First Search (NDFS) などを使えば、積グラフの大きさに対して線形時間で探索できる。標準的なLTLからビュヒ・オートマトンへの変換では、積グラフの大きさはモデルの大きさに対して式の長さに指数的に増える。
 
 ### 3.4 状態爆発問題（State Explosion Problem）と記号モデル検査（BDD・BMC・IC3）
 

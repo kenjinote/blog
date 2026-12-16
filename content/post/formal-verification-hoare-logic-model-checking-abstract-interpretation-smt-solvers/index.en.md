@@ -357,7 +357,7 @@ $$\text{CTL}: \quad \mathbf{AG}\, (\mathbf{EF}\, \text{reset})$$
 
 How does an automata-theoretic LTL model checker such as Gerard Holzmann's <strong>SPIN</strong> algorithmically decide whether a Kripke structure $M$ satisfies an LTL formula $\varphi$ ($M \models \varphi$)?
 
-In this automata-theoretic approach, illustrated by <strong><a href="https://spinroot.com/spin/Man/ltl.html">SPIN</a></strong>, the verifier translates the logical verification problem into a graph-theoretic emptiness check over <strong>Büchi Automata</strong>—finite-state automata over infinite words ($\omega$-automata) that accept an infinite trace if and only if the trace visits the set of accepting states $F$ <strong>infinitely often</strong>:
+In this automata-theoretic approach, illustrated by <strong><a href="https://spinroot.com/spin/Man/ltl.html">SPIN</a></strong>, the verifier translates the logical verification problem into a graph-theoretic emptiness check over <strong>Büchi automata</strong>—finite-state automata over infinite words ($\omega$-automata). A Büchi automaton accepts an input trace exactly when it has a run on that trace that visits its accepting-state set $F$ <strong>infinitely often</strong>:
 
 1. Negate the specification $\varphi$ to obtain $\neg \varphi$ (describing all *bad* infinite executions that violate the specification).
 2. Construct a Büchi automaton $A_{\neg \varphi}$ that accepts precisely the infinite traces satisfying $\neg \varphi$.
@@ -366,7 +366,7 @@ In this automata-theoretic approach, illustrated by <strong><a href="https://spi
 
 $$\mathcal{L}(M) \subseteq \mathcal{L}(\varphi) \iff \mathcal{L}(M) \cap \mathcal{L}(\neg \varphi) = \emptyset \iff \mathcal{L}(M \times A_{\neg \varphi}) = \emptyset$$
 
-In a finite graph, an infinite path visits an accepting state $f \in F$ infinitely often if and only if there is a reachable cycle containing $f$—a <strong>lasso-shaped path</strong> (a finite stem from $s_0$ to $f$, followed by a cycle from $f$ back to $f$). Using Robert Tarjan's Strongly Connected Components (SCC) algorithm or Nested Depth-First Search (NDFS), the model checker searches $M \times A_{\neg \varphi}$ in linear time $O(|M| \cdot 2^{|\varphi|})$. If a lasso cycle is found, the model checker prints out the exact sequence of states and transitions as a <strong>step-by-step reproducible counterexample trace</strong>!
+In a finite graph, an accepting run exists exactly when the product has a reachable cycle that can visit an accepting state $f \in F$ infinitely often. This gives a <strong>lasso-shaped path</strong>: a finite stem from an initial product state to the cycle, followed by the cycle repeated indefinitely. Using algorithms such as Tarjan's Strongly Connected Components (SCC) algorithm or Nested Depth-First Search (NDFS), a model checker can search the product in time linear in its size, which is exponential in $|\varphi|$ for the standard LTL-to-Büchi construction. If such a lasso exists, the checker reports a counterexample trace in the model; whether that trace can be reproduced in an implementation depends on how faithfully the model represents it.
 
 ### 3.4 Taming the State Explosion Problem: BDDs, BMC, and IC3 / PDR
 

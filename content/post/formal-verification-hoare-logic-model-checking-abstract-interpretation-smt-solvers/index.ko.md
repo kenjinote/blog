@@ -169,7 +169,7 @@ SMT 솔버는 불리언 SAT 탐색을 선형 산술, 미해석 함수의 등식,
 
 ### 3.2 뷰히 오토마타(Büchi Automata), 기호 모델 체킹(BDD/IC3), 그리고 AWS의 TLA+ 혁신
 
-<a href="https://spinroot.com/spin/Man/ltl.html">SPIN</a>과 같은 오토마톤 기반 LTL 모델 체커는 명세의 부정 $\neg \varphi$를 수리하는 <strong>뷰히 오토마타(Büchi Automaton)</strong> $A_{\neg \varphi}$를 생성한 뒤, 동기 곱 오토마타의 공집합 여부($\mathcal{L}(M \times A_{\neg \varphi}) = \emptyset$)를 검사한다. 위반 사이클이 발견되면 구체적인 <strong>반례 실행 경로(Counterexample Trace)</strong>를 즉시 출력한다.
+<a href="https://spinroot.com/spin/Man/ltl.html">SPIN</a>과 같은 오토마톤 기반 LTL 모델 체커는 명세의 부정 $\neg \varphi$를 수리하는 <strong>뷰히 오토마타(Büchi Automaton)</strong> $A_{\neg \varphi}$를 생성한 뒤, 동기 곱 오토마타의 공집합 여부($\mathcal{L}(M \times A_{\neg \varphi}) = \emptyset$)를 검사한다. 위반 사이클이 발견되면 모델 안의 구체적인 <strong>반례 실행 경로(Counterexample Trace)</strong>를 출력한다. 실제 구현에서도 재현될지는 모델과 구현의 대응 관계에 달려 있다.
 
 기호 모델 체킹은 BDD 같은 표현으로 상태 집합과 전이를 나타내고 각 상태를 하나씩 열거하지 않고 도달 가능성을 계산할 수 있다. 표현의 크기는 모델 구조와 변수 순서에 크게 좌우된다. 일부 문제에서는 BDD가 작지만, 다른 문제에서는 크게 늘어날 수 있으므로 일반적인 상태 수 한계나 성능 보장은 없다.
 
