@@ -94,7 +94,7 @@ This claim does not establish compatibility with every ink, including pigment in
 
 ## 4. Metallurgy and Elasticity Mechanics of the Nib
 
-The nib is the beating heart of the fountain pen. Gold alloys have reigned supreme in nib manufacturing for over a century due to precise mechanical and chemical properties.
+Nib materials include gold alloys and stainless steel. Writing feel and durability depend on more than material alone: geometry, manufacture, and use also matter. The sections below describe materials and grinds in general terms, while noting model-specific differences.
 
 ### 4.1 Metallurgy of Gold Alloys (14K, 18K, 21K) and Young's Modulus Dynamics
 
@@ -102,20 +102,19 @@ The 14K, 18K, and 21K marks describe gold content; they do not determine nib sti
 
 Gold resists corrosion, but a gold nib is still an alloyed component and may include other materials or finishes. Do not assume universal compatibility with a particular ink; follow the pen maker’s ink and care guidance.
 
-### 4.2 Super-Hard Precious Metal Alloy Tipping and Artisan Hand-Grinding
+### 4.2 Tipping materials and finishing
 
 A hard tipping material is attached to the nib tip to reduce wear. Its composition varies by maker and period, and modern tipping should not all be assumed to contain iridium or osmiridium. “Iridium point” is also used as a historical or conventional name.
 
 Attachment and grinding methods differ among manufacturers, and detailed processes are not always public. This section therefore does not present a particular powder recipe, hardness, weld duration, or pellet size as a universal specification.
 
-### 4.3 Nib Widths (EF to BB) and Grinding Philosophies: Mechanics of Stub and Naginata-Togi
+### 4.3 Nib widths and tipping grinds
 
-The geometric profile of the tipping pellet governs line quality:
+Width labels such as EF, F, M, and B are not fully standardized across manufacturers and product lines. The written line and shading also depend on tipping geometry, ink, paper, writing angle, and stroke direction.
 
-- **Extra Fine / Fine (EF / F)**: Microscopic spherical geometry. Suited for compact kanji notation, intricate mathematical symbols, and ledger entries.
-- **Medium / Broad / Double Broad (M / B / BB)**: Generous surface area providing low contact pressure. Highlights ink shading and chromatic depth.
-- **Stub and Italic**: Ground into an elongated flat chisel with broad transverse edges and narrow longitudinal thickness. Yields hairline horizontals and wide downstrokes, producing natural calligraphic flourishes without tine flex.
-- **Naginata-Togi (Sailor's Signature Grind)**: Contoured like the blade of a traditional Japanese pole weapon (*naginata*). Line width varies smoothly according to the pen's inclination angle: holding the pen upright renders crisp, hairline strokes, while dropping the angle widens the track progressively. This geometry captures the expressive brushwork of Asian calligraphy (*tome*, *hane*, *harai*) with unparalleled nuance.
+- **EF / F**: Labels for finer widths, though actual line width varies by product.
+- **Stub / Italic**: Broad-edged grinds that can create line variation depending on nib orientation and stroke direction. Edge shape and results vary by grind.
+- **Naginata-Togi**: A Sailor specialty nib. Sailor says it tends to write broader when held at a low angle and finer when held upright, and is designed to render kanji strokes expressively. [Sailor product description](https://en.sailor.co.jp/product/10-7121/).
 
 ---
 

@@ -34,16 +34,17 @@
     "Replaced the unverified DIY nib-tuning protocol with maker/professional inspection guidance, citing Pilot’s repair information; replaced generic craft claims with source-backed descriptions of maki-e, chinkin, and raden from Namiki. Localized both subsections and citations across all 13 editions.",
     "Reviewed subsections 3.1–3.2 in the Japanese source and all 12 existing translations. Replaced the universal capillary-flow explanation with a qualified account of geometry and ink properties, and clarified that breather-hole roles, feed channels, fin capacity, and pressure behavior vary by design. Added a fluid-mechanics study and patent examples. Static checks confirm each edition has one 3.1 and one 3.2 heading and 12 balanced fence delimiters; remaining chapter 3 content is not fully audited.",
     "Revised subsection 3.3 in the Japanese source and all 12 translations against Platinum’s published Slip & Seal description. Removed unsupported universal drying timelines, “complete solution” and worldwide-patent wording; bounded the storage claim by pen, ink, and conditions and linked the manufacturer. Removed detailed cross-section diagrams whose spring, material, and sealing assertions were not verified. This is a partial section review; the article and translations remain unaudited overall.",
-    "Rewrote and compared the introduction in the Japanese source and all 12 translations. Removed unsupported universal claims about zero writing pressure, precise nib/feed materials and fabrication, pressure-buffering fins, lifelong wear adapting to the writer, and exhaustive article length. Replaced them with a model-dependent overview of nib, feed, reservoir, and cap, citing Pilot’s explanation of ink flow and air exchange. This checks the revised introduction only; chapters 2–8 and the rest of each edition remain under review."
+    "Rewrote and compared the introduction in the Japanese source and all 12 translations. Removed unsupported universal claims about zero writing pressure, precise nib/feed materials and fabrication, pressure-buffering fins, lifelong wear adapting to the writer, and exhaustive article length. Replaced them with a model-dependent overview of nib, feed, reservoir, and cap, citing Pilot’s explanation of ink flow and air exchange. This checks the revised introduction only; chapters 2–8 and the rest of each edition remain under review.",
+    "Compared chapter 4 framing and subsection 4.3 in the Japanese source and all 12 translations. Replaced claims that gold universally dominates nibs and that width categories produce fixed results with model-dependent descriptions. Clarified that width labels vary, broad-edge grinds depend on orientation and strokes, and Sailor describes Naginata-Togi as broader at a low angle and finer upright; added Sailor’s product source in all editions. The rest of chapters 4.1–4.2 still needs full sentence-level and source review."
   ],
   "checks": {
     "meaning": {
       "status": "partial",
-      "note": "Corrected and sourced high-impact claims across the introduction and reviewed invention, flagship, Japanese-brand, nib-care, craft, ink, paper, maintenance, and chapter 3 sections. Full sentence-level comparison of the entire article remains pending."
+      "note": "Corrected and sourced high-impact claims across the introduction, chapter 4 framing and 4.3, and reviewed invention, flagship, Japanese-brand, nib-care, craft, ink, paper, maintenance, and chapter 3 sections. Full sentence-level comparison of the entire article remains pending."
     },
     "terminology": {
       "status": "partial",
-      "note": "Normalized core part names in the introduction and reviewed mechanisms, nib care, lacquer techniques, ink, paper, and product-history sections. Full terminology comparison remains pending."
+      "note": "Normalized core part names in the introduction and terminology for nib widths and grinds in chapter 4.3, alongside previously reviewed mechanisms, nib care, lacquer techniques, ink, paper, and product-history sections. Full terminology comparison remains pending."
     },
     "mathematics": {
       "status": "partial",
@@ -55,7 +56,7 @@
     },
     "links": {
       "status": "partial",
-      "note": "Reviewed sections have localized manufacturer, patent, scientific, or conservation citations, including a Pilot feed explanation in the introduction. Remaining article sections and full claim-to-source/link parity still need review."
+      "note": "Reviewed sections have localized manufacturer, patent, scientific, or conservation citations, including Pilot on feed operation and Sailor on Naginata-Togi. Remaining article sections and full claim-to-source/link parity still need review."
     }
   },
   "findings": [
@@ -73,11 +74,11 @@
   ],
   "limitations": [
     "This is a partial claim correction, not a completed translation review. No translation has been marked reviewed in the ledger.",
-    "The full article has not been compared sentence by sentence across the 13 editions. Chapters 2–8, unreviewed mechanisms/material claims, formulas, tables, and remaining links still need a full audit.",
+    "The full article has not been compared sentence by sentence across the 13 editions. Chapters 2, 5–8, and the remainder of chapter 4, unreviewed mechanisms/material claims, formulas, tables, and remaining links still need a full audit.",
     "The material is AI-generated or AI-edited and still requires native-language editorial review.",
     "Thai edition is absent and was not reviewed."
   ],
-  "nextAction": "Continue the article-wide comparison with chapter 4 across the Japanese source and all 12 translations, then audit every remaining mechanism, equation, table, claim, and link before recording any edition as reviewed.",
+  "nextAction": "Continue the article-wide comparison with chapter 4.1–4.2 and then chapter 5 across the Japanese source and all 12 translations, auditing every remaining mechanism, equation, table, claim, and link before recording any edition as reviewed.",
   "renderedBuildCheck": {
     "date": "2026-12-17",
     "build": "Earlier structural milestone: Hugo article-slice build exit 0 with 13 pages. Current static checks pass for matching numbered headings and balanced fenced blocks; current edits have not had a rendered build.",

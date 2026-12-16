@@ -94,24 +94,23 @@ Essa informação não garante compatibilidade com todas as tintas, inclusive as
 
 ## 4. Metalurgia e mecanica elastica da pena
 
-A pena constitui a alma da caneta-tinteiro. As ligas de ouro ostentam soberania incontestavel ha mais de cem anos por conta de virtudes metalurgicas especificas.
+As penas podem ser feitas, entre outros materiais, de ligas de ouro e aço inoxidável. A sensação ao escrever e a durabilidade também dependem da geometria, da fabricação e do uso. As seções seguintes apresentam materiais e formatos de lapidação em termos gerais, considerando as diferenças entre modelos.
 
 ### 4.1 Metalurgia das ligas de ouro (14K, 18K, 21K) e dinâmica do modulo de Young
 
 As marcações 14K, 18K e 21K indicam o teor de ouro, mas não determinam sozinhas a rigidez ou a flexibilidade da pena. O comportamento elástico e a sensação ao escrever também dependem dos demais elementos da liga, da espessura, da geometria, do tratamento térmico e do projeto, que variam por fabricante e modelo. Portanto, não se inferem valores universais de módulo de Young ou limite de escoamento apenas pelos quilates. O ouro resiste à corrosão, mas a pena continua sendo uma liga; siga as orientações do fabricante sobre tinta e cuidados.
 
-### 4.2 Ponto de escrita em liga ultradura e lapidacao manual artesanal
+### 4.2 Materiais e acabamento da ponta
 
 Um material duro é fixado na ponta da pena para reduzir o desgaste. A composição varia conforme fabricante e época; não se deve presumir que todos os pontos modernos contenham irídio ou osmirídio. “Ponta de irídio” também é um nome histórico ou convencional. Os métodos de fixação e desbaste variam e nem sempre são públicos; por isso, não apresentamos uma receita de pó, dureza, duração de solda ou dimensão como especificação universal.
 
-### 4.3 Graduacoes de pena (EF a BB) e formatos de lapidacao: Stub e Naginata-Togi
+### 4.3 Larguras e formatos de pena
 
-A geometria da ponta estabelece a textura do traco no papel:
+As indicações EF, F, M e B não são totalmente padronizadas entre fabricantes e linhas. O traço e o sombreamento também dependem da geometria da ponta, da tinta, do papel, do ângulo e da direção do movimento.
 
-- **Extra Fina / Fina (EF / F)**: Microesfera calibrada. Ideal para ideogramas condensados, formulismos matematicos e agendas de bolso.
-- **Media / Larga / Dupla Larga (M / B / BB)**: Superficie de contato espessa, menor pressao sobre o papel. Realca o sombreamento tonal das tintas ("shading").
-- **Stub e Italica**: Desbastadas em formato de formão plano retangular. Entregam linhas horizontais esguias e verticais encorpadas sem exigir forca da mão.
-- **Naginata-Togi (A lapidacao insigne da Sailor)**: Inspirada na lâmina arqueada de uma espada tradicional japonesa (*naginata*). A largura da linha varia gradualmente de acordo com o ângulo de inclinacao: posicao ereta produz tracos capilares finos; ângulo inclinado alarga o traco com exuberância. Replica com graca as modulacoes dos pinceis orientais (*tome*, *hane*, *harai*).
+- **EF / F**: indicam larguras finas, mas o traço real varia conforme o produto.
+- **Stub / Italic**: lapidações de borda larga que podem criar variação conforme a orientação da pena e a direção do traço. A borda e o resultado dependem da lapidação.
+- **Naginata-Togi**: pena especial da Sailor. Segundo a fabricante, tende a produzir traços mais largos em ângulo baixo e mais finos quando mantida ereta; foi projetada para expressar os traços dos kanji. [Descrição do produto Sailor](https://en.sailor.co.jp/product/10-7121/).
 
 ---
 

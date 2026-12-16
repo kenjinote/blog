@@ -94,24 +94,23 @@ Esto no garantiza la compatibilidad con todas las tintas, incluidas las pigmenta
 
 ## 4. Metalurgia y mecanica elastica del plumin
 
-El plumin encarna el corazon palpitante de la pluma. Las aleaciones de oro han reinado sin rival en este campo durante mas de un siglo debido a propiedades metalurgicas insustituibles.
+Los plumines se fabrican, entre otros materiales, con aleaciones de oro y acero inoxidable. La sensación al escribir y la durabilidad dependen también de la geometría, la fabricación y el uso. A continuación se describen materiales y tallados en términos generales, teniendo en cuenta las diferencias entre modelos.
 
 ### 4.1 Metalurgia de las aleaciones de oro (14K, 18K, 21K) y dinamica del modulo de Young
 
 Las marcas 14K, 18K y 21K indican el contenido de oro, pero no determinan por sí solas la rigidez ni la flexibilidad del plumín. También influyen los demás elementos de aleación, el grosor, la geometría, el tratamiento térmico y el diseño, que varían según el fabricante y el modelo. Por ello, no se deducen valores universales del módulo de Young o del límite elástico solo a partir de los quilates. El oro resiste la corrosión, pero el plumín sigue siendo una aleación; siga las instrucciones del fabricante sobre tinta y cuidado.
 
-### 4.2 Punto de escritura de aleacion ultradura y tallado artesanal a mano
+### 4.2 Material y acabado del punto de contacto
 
 En la punta del plumín se fija un material duro para reducir el desgaste. Su composición varía según el fabricante y la época; no debe suponerse que todos los puntos modernos contienen iridio u osmiridio. «Punta de iridio» también es un nombre histórico o convencional. Los métodos de fijación y pulido varían y sus detalles no siempre son públicos, por lo que aquí no se presentan una receta de polvo, dureza, duración de soldadura o tamaño como especificaciones universales.
 
-### 4.3 Graduaciones de punto (EF a BB) y estilos de tallado: Stub y Naginata-Togi
+### 4.3 Anchuras de plumín y tallados
 
-La forma geometrica del grano dicta el trazo en la hoja:
+Las etiquetas EF, F, M y B no siguen un estándar idéntico entre fabricantes y gamas. El trazo y el sombreado también dependen de la geometría del punto, la tinta, el papel, el ángulo y la dirección de escritura.
 
-- **Extra Fino / Fino (EF / F)**: Geometria esferica diminuta. Idoneo para ideogramas tupidos, notaciones tecnicas y agendas de bolsillo.
-- **Medio / Grueso / Doble Grueso (M / B / BB)**: Amplia huella sobre el papel, presion suave. Exalta los gradientes y el sombreado cromático de la tinta ("shading").
-- **Stub e Italico**: Tallados planos en forma de cincel rectangular. Trazan lineas horizontales capilares y verticales rotundas sin necesidad de forzar los gavilanes.
-- **Naginata-Togi (La obra cumbre de Sailor)**: Perfil tallado a imitacion del sable curvo tradicional japones (*naginata*). El grosor del trazo varia de forma continua con la inclinacion de la mano: sostenida en posicion vertical produce trazos extrafinos; al acostar el angulo, el trazo se engrosa con majestuosidad. Permite reproducir la cadencia pictorica de los pinceles orientales (*tome*, *hane*, *harai*).
+- **EF / F**: indican anchuras finas, aunque el grosor real varía según el producto.
+- **Stub / Italic**: tallados de borde ancho que pueden producir variación según la orientación del plumín y la dirección del trazo. La forma del borde y el resultado dependen del tallado.
+- **Naginata-Togi**: un plumín especial de Sailor. Según el fabricante, produce trazos más anchos con el plumín bajo y más finos al sostenerlo erguido; está diseñado para expresar los trazos del kanji. [Descripción del producto de Sailor](https://en.sailor.co.jp/product/10-7121/).
 
 ---
 

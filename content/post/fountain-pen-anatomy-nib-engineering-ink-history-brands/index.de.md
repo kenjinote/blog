@@ -94,24 +94,23 @@ Diese Angabe garantiert weder die Verträglichkeit mit jeder Tinte, einschließl
 
 ## 4. Metallurgie und Elastizitaetsmechanik der Schreibfeder
 
-Die Feder ist das schlagende Herz des Fuellfederhalters. Goldlegierungen dominieren diesen Bereich seit ueber 100 Jahren aufgrund einzigartiger werkstoffkundlicher Eigenschaften.
+Für Federn werden unter anderem Goldlegierungen und Edelstahl verwendet. Schreibgefühl und Haltbarkeit hängen nicht nur vom Material, sondern auch von Geometrie, Fertigung und Nutzung ab. Die folgenden Abschnitte beschreiben Materialien und Schliffe allgemein und berücksichtigen Unterschiede zwischen Modellen.
 
 ### 4.1 Metallurgie der Goldlegierungen (14K, 18K, 21K) und Elastizitaetsmodul
 
 Die Kennzeichnungen 14K, 18K und 21K geben den Goldanteil an, bestimmen aber nicht allein Steifigkeit oder Flexibilität einer Feder. Das elastische Verhalten und Schreibgefühl hängen auch von den übrigen Legierungselementen, Blechdicke, Geometrie, Wärmebehandlung und Konstruktion ab und unterscheiden sich je nach Hersteller und Modell. Deshalb lassen sich aus dem Karatwert keine allgemeinen Werte für Elastizitätsmodul oder Streckgrenze ableiten. Gold ist korrosionsbeständig, eine Goldfeder bleibt jedoch eine Legierung. Beachten Sie die Tinten- und Pflegehinweise des Herstellers.
 
-### 4.2 Ultrahartes Edelmetall-Schreibkorn und meisterhafter Handschliff
+### 4.2 Schreibkorn: Materialien und Oberflächenbearbeitung
 
 An der Federspitze sitzt ein hartes Schreibkorn, das den Verschleiß verringert. Die Zusammensetzung variiert nach Hersteller und Epoche; moderne Schreibkörner enthalten nicht zwangsläufig Iridium oder Osmiridium. „Iridiumspitze“ wird auch als historische oder gebräuchliche Bezeichnung verwendet. Befestigung und Schliff unterscheiden sich, und Details sind nicht immer öffentlich. Daher werden hier keine bestimmte Pulvermischung, Härte, Schweißdauer oder Abmessung als allgemeine Spezifikation angegeben.
 
-### 4.3 Strichbreiten (EF bis BB) und Schleifphilosophien: Stub und Naginata-Togi
+### 4.3 Federbreiten und Anschliffe
 
-Die Geometrie des Korns bestimmt die kalligrafische Dynamik:
+Breitenangaben wie EF, F, M und B sind hersteller- und modellübergreifend nicht vollständig einheitlich. Strichbreite und Schattierung hängen außerdem von Schreibkorn, Tinte, Papier, Schreibwinkel und Strichrichtung ab.
 
-- **Extra Fein / Fein (EF / F)**: Punktfoermig geschliffene Mikrokugel. Perfekt fuer kleinste Schriftzeichen, mathematische Indizes und Registerfuehrung.
-- **Medium / Breit / Doppelbreit (M / B / BB)**: Grosse Auflageflaeche, minimaler Druck. Laesst Tintenschattierungen ("Shading") brillant hervortreten.
-- **Stub und Italic**: Zu einem flachen Meisselprofil geschliffen. Erzeugt hauchfeine Quer- und kraeftig breite Laengsstriche fuer natuerliche Kalligrafie ohne Druckaufwand.
-- **Naginata-Togi (Sailors legendaerer Schwertschliff)**: Nach dem Vorbild der Klinge eines traditionellen japanischen Naginata-Schwerts geformt. Die Strichbreite aendert sich stufenlos mit dem Neigungswinkel: Steil gehalten zieht sie feinste Haarlinien; flacher geneigt verbreitert sich der Strich zusehends. Ideal, um die Dynamik fernoestlicher Kalligrafie (*Tome*, *Hane*, *Harai*) abzubilden.
+- **EF / F**: Bezeichnungen für feinere Breiten; die tatsächliche Strichbreite variiert je nach Modell.
+- **Stub / Italic**: Breite Schreibkanten, die je nach Federstellung und Strichrichtung unterschiedliche Strichbreiten erzeugen können. Form und Ergebnis hängen vom Schliff ab.
+- **Naginata-Togi**: Eine Spezialfeder von Sailor. Laut Hersteller schreibt sie bei flachem Winkel breiter und aufrechter gehalten feiner; sie ist für ausdrucksstarke Kanji-Striche ausgelegt. [Produktbeschreibung von Sailor](https://en.sailor.co.jp/product/10-7121/).
 
 ---
 

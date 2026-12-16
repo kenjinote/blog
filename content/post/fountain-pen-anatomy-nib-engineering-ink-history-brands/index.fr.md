@@ -94,24 +94,23 @@ Cette indication ne garantit ni la compatibilité avec toutes les encres, y comp
 
 ## 4. Metallurgie et mecanique de l'elasticite de la plume
 
-La plume incarne l'âme du stylo. Les alliages d'or regnent sans partage sur cet art depuis plus d'un siècle pour des raisons metallurgiques et rheologiques precises.
+Les plumes sont fabriquées notamment en alliages d’or et en acier inoxydable. Le confort d’écriture et la durabilité dépendent aussi de la géométrie, de la fabrication et de l’usage. Les sections suivantes présentent les matériaux et les tailles de manière générale, en tenant compte des différences entre modèles.
 
 ### 4.1 Metallurgie des alliages d'or (14K, 18K, 21K) et dynamique du module d'Young
 
 Les mentions 14K, 18K et 21K indiquent la teneur en or, mais ne déterminent pas à elles seules la rigidité ou la souplesse de la plume. Le comportement élastique et le toucher dépendent aussi des autres éléments d’alliage, de l’épaisseur, de la géométrie, du traitement thermique et de la conception, variables selon le fabricant et le modèle. On ne peut donc pas déduire de valeurs universelles du module de Young ou de la limite d’élasticité du seul titre en carats. L’or résiste à la corrosion, mais une plume en or reste un alliage ; suivez les conseils du fabricant concernant l’encre et l’entretien.
 
-### 4.2 Pointes d'ecriture en alliage dur et meulage artisanal manuel
+### 4.2 Matériaux et finition de la pointe
 
 Un matériau dur est fixé à la pointe de la plume pour réduire l’usure. Sa composition varie selon le fabricant et l’époque ; il ne faut pas supposer que toutes les pointes modernes contiennent de l’iridium ou de l’osmiridium. « Pointe en iridium » est aussi une appellation historique ou courante. Les méthodes de fixation et de meulage varient et leurs détails ne sont pas toujours publics ; aucune recette de poudre, dureté, durée de soudage ou dimension n’est donc donnée ici comme spécification universelle.
 
-### 4.3 Largeurs de becs (EF a BB) et ecoles de taille : Stub et Naginata-Togi
+### 4.3 Largeurs et tailles de plume
 
-La taille geometrique du grain gouverne l'expression scripturale :
+Les indications EF, F, M et B ne sont pas entièrement normalisées entre fabricants et gammes. Le trait et ses nuances dépendent aussi de la géométrie de la pointe, de l’encre, du papier, de l’angle et du sens du tracé.
 
-- **Extra Fine / Fine (EF / F)** : Sphere infime. Adaptee aux ideogrammes denses, a la micro-notation mathematique et aux carnets de poche.
-- **Moyenne / Large / Double Large (M / B / BB)** : Large empreinte au sol. Valorise le phenomène d'ombrage ("shading") des encres.
-- **Stub et Italique** : Meules en biseau rectangulaire sans pointe arrondie. Generent naturellement des horizontales filiformes et des verticales larges sans recourir a la pression de la main.
-- **Naginata-Togi (La taille emblematique de Sailor)** : Profil sculpte a la ressemblance de la lame courbe d'une faucharde japonaise (*naginata*). L'epaisseur du trait evolue continûment selon l'inclinaison de tenue : tenue droite = ligne ultrafine ; inclinaison rabaissée = trait majestueusement epaissi. Elle restitue magistralement l'expressivite calligraphique orientale (*tome*, *hane*, *harai*).
+- **EF / F** : désignent des largeurs fines, mais le trait réel varie selon le produit.
+- **Stub / Italic** : tailles à bord large pouvant créer des variations selon l’orientation de la plume et le sens du tracé. La forme du bord et le résultat dépendent de la taille.
+- **Naginata-Togi** : plume spéciale de Sailor. Selon le fabricant, elle trace plus large lorsqu’elle est tenue à faible angle et plus fin lorsqu’elle est tenue droite ; elle est conçue pour rendre les traits des kanji avec expressivité. [Description du produit Sailor](https://en.sailor.co.jp/product/10-7121/).
 
 ---
 

@@ -94,24 +94,23 @@ Keterangan ini tidak menjamin kompatibilitas dengan semua tinta, termasuk tinta 
 
 ## 4. Metalurgi dan Mekanika Elastisitas Mata Pena
 
-Mata pena adalah "jiwa" dari sebuah pena bulu. Mengapa emas (Gold) tetap bertakhta sebagai material tertinggi selama lebih dari satu abad? Jawabannya terletak pada karakteristik metalurgi mikro dan mekanika kontinum.
+Mata pena dibuat dari berbagai bahan, termasuk paduan emas dan baja tahan karat. Rasa menulis dan daya tahan tidak hanya ditentukan oleh bahan, tetapi juga geometri, proses pembuatan, dan pemakaian. Bagian berikut membahas bahan dan bentuk asahan secara umum serta perbedaan antarmodel.
 
 ### 4.1 Metalurgi Paduan Emas (14K, 18K, 21K) dan Modulus Young
 
 Tanda 14K, 18K, dan 21K menunjukkan kadar emas, tetapi tidak sendirinya menentukan kekakuan atau kelenturan nib. Perilaku elastis dan rasa saat menulis juga dipengaruhi unsur paduan lain, ketebalan, geometri, perlakuan panas, dan desain yang berbeda menurut produsen dan model. Karena itu, nilai universal modulus Young atau kekuatan luluh tidak dapat disimpulkan dari kadar karat saja. Emas tahan korosi, tetapi nib emas tetap merupakan paduan; ikuti panduan tinta dan perawatan dari produsen.
 
-### 4.2 Paduan Logam Mulia Superkeras pada Tipping dan Pengasahan Manual
+### 4.2 Bahan tipping dan penyelesaian ujung
 
 Bahan keras dipasang pada ujung nib untuk mengurangi keausan. Komposisinya berbeda menurut produsen dan masa; tidak semua tipping modern dapat diasumsikan mengandung iridium atau osmiridium. “Titik iridium” juga merupakan sebutan historis atau umum. Cara pemasangan dan penggerindaan berbeda dan rinciannya tidak selalu dipublikasikan, sehingga resep serbuk, kekerasan, durasi las, atau ukuran tertentu tidak disajikan sebagai spesifikasi universal.
 
-### 4.3 Lebar Goresan (EF hingga BB) dan Filosofi Asahan: Mekanika Stub dan Naginata-Togi
+### 4.3 Lebar mata pena dan bentuk asahan
 
-Geometri pengasahan pelet tipping menentukan karakter garis tulisan secara dramatis:
+Label lebar seperti EF, F, M, dan B tidak sepenuhnya seragam di antara produsen dan lini produk. Lebar garis dan shading juga dipengaruhi bentuk tipping, tinta, kertas, sudut pena, dan arah goresan.
 
-- **Ekstra Halus / Halus (EF / F)**: Pelet diasah menjadi bola mikro kecil simetris. Sangat ideal untuk menulis huruf detail, notasi matematika, dan pembukuan pada buku bergaris rapat.
-- **Sedang / Lebar / Ekstra Lebar (M / B / BB)**: Memiliki bidang kontak kertas yang luas, menyebarkan tekanan ke area yang lebih besar untuk menghasilkan sensasi meluncur yang mulus. Mengeluarkan gradasi kepekatan warna tinta (shading) secara maksimal.
-- **Asahan Stub dan Italik (Stub / Italic)**: Tidak dibentuk bulat, melainkan dipapas pipih seperti obeng minus. Garis mendatar menjadi sangat tipis sedangkan tarikan vertikal menjadi tebal, menghasilkan kaligrafi elegan secara otomatis tanpa perlu menekan nib.
-- **Naginata-Togi (Asahan Khusus Sailor Pen)**: Mahakarya asahan dari seniman Jepang yang membentuk pelet menyerupai mata pedang tradisional Jepang (*naginata*). Garis bervariasi secara kontinu sesuai sudut kemiringan pena: saat dipegang tegak menghasilkan garis tipis tajam, dan saat dimiringkan rendah garis melebar drastis. Geometri ini mampu mereproduksi sapuan kuas kaligrafi Asia timur (*tome, hane, harai*) dengan presisi luar biasa.
+- **EF / F**: label untuk lebar yang lebih halus, tetapi hasil garis berbeda menurut produk.
+- **Stub / Italic**: asahan bertepi lebar yang dapat menghasilkan variasi garis sesuai orientasi mata pena dan arah goresan. Bentuk tepi dan hasilnya bergantung pada asahan.
+- **Naginata-Togi**: mata pena khusus Sailor. Menurut produsennya, garis cenderung lebih lebar saat pena dipegang pada sudut rendah dan lebih halus saat ditegakkan; desainnya ditujukan untuk mengekspresikan goresan kanji. [Deskripsi produk Sailor](https://en.sailor.co.jp/product/10-7121/).
 
 ---
 
