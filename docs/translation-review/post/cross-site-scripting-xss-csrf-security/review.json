@@ -1,0 +1,486 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/cross-site-scripting-xss-csrf-security/index.en.md": {
+      "source": "post/cross-site-scripting-xss-csrf-security/index.md",
+      "sourceHash": "784d6d68ead52aaa2e8194504a807e233bbb5b191fa2784c1b5c15b3d4c2944e",
+      "translationHash": "c085fefe7a7410a1a1d742972633336efd2a92d26ddad99324f10c3cc2f3561a",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared this edition section by section with Japanese, including stored/reflected/DOM-based XSS, same-origin script impact, CSRF flow assumptions, defense options, and the XSS/CSRF relationship."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked local terms for output encoding/context, CSP, HttpOnly, CSRF synchronizer token, double-submit, same-site vs same-origin, and SameSite cookie modes."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no mathematical equations or quantitative derivations."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the CSP header and nested HTML auto-submit form after whitespace normalization across editions; checked Mermaid attack-flow edges. Snippets are illustrative and were not executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "All six OWASP and MDN reference URLs match Japanese across editions and were opened successfully; no localized internal article links occur."
+        }
+      },
+      "summary": "Completed a full-scope AI comparison of the en edition against Japanese. Security mechanisms, mitigation caveats, examples and references align. Confirmed that the third-party-cookie assumptions and limits of SameSite are retained. Native-editor sign-off is still needed.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-speaking security editor has signed off.",
+        "Code examples were checked statically but not executed; no vulnerable application was deployed or tested.",
+        "Rendered HTML was structurally checked, but no browser visual, screen-reader or deployed-page review was performed.",
+        "Changes and evidence are staged on D: only; they have not been integrated into C: or published."
+      ]
+    },
+    "post/cross-site-scripting-xss-csrf-security/index.zh-cn.md": {
+      "source": "post/cross-site-scripting-xss-csrf-security/index.md",
+      "sourceHash": "784d6d68ead52aaa2e8194504a807e233bbb5b191fa2784c1b5c15b3d4c2944e",
+      "translationHash": "cf3b43313460446fe5cdf1635a965ddc0886aefdcfdeab4af8fc5c1cbf50bf52",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared this edition section by section with Japanese, including stored/reflected/DOM-based XSS, same-origin script impact, CSRF flow assumptions, defense options, and the XSS/CSRF relationship."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked local terms for output encoding/context, CSP, HttpOnly, CSRF synchronizer token, double-submit, same-site vs same-origin, and SameSite cookie modes."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no mathematical equations or quantitative derivations."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the CSP header and nested HTML auto-submit form after whitespace normalization across editions; checked Mermaid attack-flow edges. Snippets are illustrative and were not executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "All six OWASP and MDN reference URLs match Japanese across editions and were opened successfully; no localized internal article links occur."
+        }
+      },
+      "summary": "Completed a full-scope AI comparison of the zh-cn edition against Japanese. Security mechanisms, mitigation caveats, examples and references align. Confirmed that the third-party-cookie assumptions and limits of SameSite are retained. Native-editor sign-off is still needed.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-speaking security editor has signed off.",
+        "Code examples were checked statically but not executed; no vulnerable application was deployed or tested.",
+        "Rendered HTML was structurally checked, but no browser visual, screen-reader or deployed-page review was performed.",
+        "Changes and evidence are staged on D: only; they have not been integrated into C: or published."
+      ]
+    },
+    "post/cross-site-scripting-xss-csrf-security/index.es.md": {
+      "source": "post/cross-site-scripting-xss-csrf-security/index.md",
+      "sourceHash": "784d6d68ead52aaa2e8194504a807e233bbb5b191fa2784c1b5c15b3d4c2944e",
+      "translationHash": "71f262c3ccadfaf3bbfc367c32a55fdc50ef6c3b727627ecb3bf73b70268774e",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared this edition section by section with Japanese, including stored/reflected/DOM-based XSS, same-origin script impact, CSRF flow assumptions, defense options, and the XSS/CSRF relationship."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked local terms for output encoding/context, CSP, HttpOnly, CSRF synchronizer token, double-submit, same-site vs same-origin, and SameSite cookie modes."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no mathematical equations or quantitative derivations."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the CSP header and nested HTML auto-submit form after whitespace normalization across editions; checked Mermaid attack-flow edges. Snippets are illustrative and were not executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "All six OWASP and MDN reference URLs match Japanese across editions and were opened successfully; no localized internal article links occur."
+        }
+      },
+      "summary": "Completed a full-scope AI comparison of the es edition against Japanese. Security mechanisms, mitigation caveats, examples and references align. Confirmed that the third-party-cookie assumptions and limits of SameSite are retained. Native-editor sign-off is still needed.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-speaking security editor has signed off.",
+        "Code examples were checked statically but not executed; no vulnerable application was deployed or tested.",
+        "Rendered HTML was structurally checked, but no browser visual, screen-reader or deployed-page review was performed.",
+        "Changes and evidence are staged on D: only; they have not been integrated into C: or published."
+      ]
+    },
+    "post/cross-site-scripting-xss-csrf-security/index.ko.md": {
+      "source": "post/cross-site-scripting-xss-csrf-security/index.md",
+      "sourceHash": "784d6d68ead52aaa2e8194504a807e233bbb5b191fa2784c1b5c15b3d4c2944e",
+      "translationHash": "ca2f91433635c3b000f1bad32b81ae4fdcf7a010d14537612a1da4436fd30029",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared this edition section by section with Japanese, including stored/reflected/DOM-based XSS, same-origin script impact, CSRF flow assumptions, defense options, and the XSS/CSRF relationship."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked local terms for output encoding/context, CSP, HttpOnly, CSRF synchronizer token, double-submit, same-site vs same-origin, and SameSite cookie modes."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no mathematical equations or quantitative derivations."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the CSP header and nested HTML auto-submit form after whitespace normalization across editions; checked Mermaid attack-flow edges. Snippets are illustrative and were not executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "All six OWASP and MDN reference URLs match Japanese across editions and were opened successfully; no localized internal article links occur."
+        }
+      },
+      "summary": "Completed a full-scope AI comparison of the ko edition against Japanese. Security mechanisms, mitigation caveats, examples and references align. Confirmed that the third-party-cookie assumptions and limits of SameSite are retained. Native-editor sign-off is still needed.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-speaking security editor has signed off.",
+        "Code examples were checked statically but not executed; no vulnerable application was deployed or tested.",
+        "Rendered HTML was structurally checked, but no browser visual, screen-reader or deployed-page review was performed.",
+        "Changes and evidence are staged on D: only; they have not been integrated into C: or published."
+      ]
+    },
+    "post/cross-site-scripting-xss-csrf-security/index.pt.md": {
+      "source": "post/cross-site-scripting-xss-csrf-security/index.md",
+      "sourceHash": "784d6d68ead52aaa2e8194504a807e233bbb5b191fa2784c1b5c15b3d4c2944e",
+      "translationHash": "f6fcbf3f5860c04d912d706d790f37e365a22ddb89d6a49fc61ecbd65a8e6338",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared this edition section by section with Japanese, including stored/reflected/DOM-based XSS, same-origin script impact, CSRF flow assumptions, defense options, and the XSS/CSRF relationship."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked local terms for output encoding/context, CSP, HttpOnly, CSRF synchronizer token, double-submit, same-site vs same-origin, and SameSite cookie modes."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no mathematical equations or quantitative derivations."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the CSP header and nested HTML auto-submit form after whitespace normalization across editions; checked Mermaid attack-flow edges. Snippets are illustrative and were not executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "All six OWASP and MDN reference URLs match Japanese across editions and were opened successfully; no localized internal article links occur."
+        }
+      },
+      "summary": "Completed a full-scope AI comparison of the pt edition against Japanese. Security mechanisms, mitigation caveats, examples and references align. Confirmed that the third-party-cookie assumptions and limits of SameSite are retained. Native-editor sign-off is still needed.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-speaking security editor has signed off.",
+        "Code examples were checked statically but not executed; no vulnerable application was deployed or tested.",
+        "Rendered HTML was structurally checked, but no browser visual, screen-reader or deployed-page review was performed.",
+        "Changes and evidence are staged on D: only; they have not been integrated into C: or published."
+      ]
+    },
+    "post/cross-site-scripting-xss-csrf-security/index.th.md": {
+      "source": "post/cross-site-scripting-xss-csrf-security/index.md",
+      "sourceHash": "784d6d68ead52aaa2e8194504a807e233bbb5b191fa2784c1b5c15b3d4c2944e",
+      "translationHash": "bad54d907b9f5cfea667b98e9b622cbbb753441e9ddc8ed4b7fb4c9346683b30",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared this edition section by section with Japanese, including stored/reflected/DOM-based XSS, same-origin script impact, CSRF flow assumptions, defense options, and the XSS/CSRF relationship."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked local terms for output encoding/context, CSP, HttpOnly, CSRF synchronizer token, double-submit, same-site vs same-origin, and SameSite cookie modes."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no mathematical equations or quantitative derivations."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the CSP header and nested HTML auto-submit form after whitespace normalization across editions; checked Mermaid attack-flow edges. Snippets are illustrative and were not executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "All six OWASP and MDN reference URLs match Japanese across editions and were opened successfully; no localized internal article links occur."
+        }
+      },
+      "summary": "Completed a full-scope AI comparison of the th edition against Japanese. Security mechanisms, mitigation caveats, examples and references align. Confirmed that the third-party-cookie assumptions and limits of SameSite are retained. Native-editor sign-off is still needed.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-speaking security editor has signed off.",
+        "Code examples were checked statically but not executed; no vulnerable application was deployed or tested.",
+        "Rendered HTML was structurally checked, but no browser visual, screen-reader or deployed-page review was performed.",
+        "Changes and evidence are staged on D: only; they have not been integrated into C: or published."
+      ]
+    },
+    "post/cross-site-scripting-xss-csrf-security/index.zh-tw.md": {
+      "source": "post/cross-site-scripting-xss-csrf-security/index.md",
+      "sourceHash": "784d6d68ead52aaa2e8194504a807e233bbb5b191fa2784c1b5c15b3d4c2944e",
+      "translationHash": "d71f10bb8b3563e055c3c752962075fb3ac578957e12114db018b3b3025a099c",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared this edition section by section with Japanese, including stored/reflected/DOM-based XSS, same-origin script impact, CSRF flow assumptions, defense options, and the XSS/CSRF relationship."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked local terms for output encoding/context, CSP, HttpOnly, CSRF synchronizer token, double-submit, same-site vs same-origin, and SameSite cookie modes."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no mathematical equations or quantitative derivations."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the CSP header and nested HTML auto-submit form after whitespace normalization across editions; checked Mermaid attack-flow edges. Snippets are illustrative and were not executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "All six OWASP and MDN reference URLs match Japanese across editions and were opened successfully; no localized internal article links occur."
+        }
+      },
+      "summary": "Completed a full-scope AI comparison of the zh-tw edition against Japanese. Security mechanisms, mitigation caveats, examples and references align. Confirmed that the third-party-cookie assumptions and limits of SameSite are retained. Native-editor sign-off is still needed.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-speaking security editor has signed off.",
+        "Code examples were checked statically but not executed; no vulnerable application was deployed or tested.",
+        "Rendered HTML was structurally checked, but no browser visual, screen-reader or deployed-page review was performed.",
+        "Changes and evidence are staged on D: only; they have not been integrated into C: or published."
+      ]
+    },
+    "post/cross-site-scripting-xss-csrf-security/index.hi.md": {
+      "source": "post/cross-site-scripting-xss-csrf-security/index.md",
+      "sourceHash": "784d6d68ead52aaa2e8194504a807e233bbb5b191fa2784c1b5c15b3d4c2944e",
+      "translationHash": "769ad711c78f5fce998d1edeacc1725ae5058b75d97a31e2da28db9aa741b873",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared this edition section by section with Japanese, including stored/reflected/DOM-based XSS, same-origin script impact, CSRF flow assumptions, defense options, and the XSS/CSRF relationship."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked local terms for output encoding/context, CSP, HttpOnly, CSRF synchronizer token, double-submit, same-site vs same-origin, and SameSite cookie modes."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no mathematical equations or quantitative derivations."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the CSP header and nested HTML auto-submit form after whitespace normalization across editions; checked Mermaid attack-flow edges. Snippets are illustrative and were not executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "All six OWASP and MDN reference URLs match Japanese across editions and were opened successfully; no localized internal article links occur."
+        }
+      },
+      "summary": "Completed a full-scope AI comparison of the hi edition against Japanese. Security mechanisms, mitigation caveats, examples and references align. Confirmed that the third-party-cookie assumptions and limits of SameSite are retained. Native-editor sign-off is still needed.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-speaking security editor has signed off.",
+        "Code examples were checked statically but not executed; no vulnerable application was deployed or tested.",
+        "Rendered HTML was structurally checked, but no browser visual, screen-reader or deployed-page review was performed.",
+        "Changes and evidence are staged on D: only; they have not been integrated into C: or published."
+      ]
+    },
+    "post/cross-site-scripting-xss-csrf-security/index.fr.md": {
+      "source": "post/cross-site-scripting-xss-csrf-security/index.md",
+      "sourceHash": "784d6d68ead52aaa2e8194504a807e233bbb5b191fa2784c1b5c15b3d4c2944e",
+      "translationHash": "31478a0f110f619dbbb8486a41d94b047cddbc8e8ea946dc38c699772f5a2d22",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared this edition section by section with Japanese, including stored/reflected/DOM-based XSS, same-origin script impact, CSRF flow assumptions, defense options, and the XSS/CSRF relationship."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked local terms for output encoding/context, CSP, HttpOnly, CSRF synchronizer token, double-submit, same-site vs same-origin, and SameSite cookie modes."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no mathematical equations or quantitative derivations."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the CSP header and nested HTML auto-submit form after whitespace normalization across editions; checked Mermaid attack-flow edges. Snippets are illustrative and were not executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "All six OWASP and MDN reference URLs match Japanese across editions and were opened successfully; no localized internal article links occur."
+        }
+      },
+      "summary": "Completed a full-scope AI comparison of the fr edition against Japanese. Security mechanisms, mitigation caveats, examples and references align. Confirmed that the third-party-cookie assumptions and limits of SameSite are retained. Native-editor sign-off is still needed.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-speaking security editor has signed off.",
+        "Code examples were checked statically but not executed; no vulnerable application was deployed or tested.",
+        "Rendered HTML was structurally checked, but no browser visual, screen-reader or deployed-page review was performed.",
+        "Changes and evidence are staged on D: only; they have not been integrated into C: or published."
+      ]
+    },
+    "post/cross-site-scripting-xss-csrf-security/index.de.md": {
+      "source": "post/cross-site-scripting-xss-csrf-security/index.md",
+      "sourceHash": "784d6d68ead52aaa2e8194504a807e233bbb5b191fa2784c1b5c15b3d4c2944e",
+      "translationHash": "4402b8996b1d962194adcfa157df3463652326f33400f255e373e86fe8254868",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared this edition section by section with Japanese, including stored/reflected/DOM-based XSS, same-origin script impact, CSRF flow assumptions, defense options, and the XSS/CSRF relationship."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked local terms for output encoding/context, CSP, HttpOnly, CSRF synchronizer token, double-submit, same-site vs same-origin, and SameSite cookie modes."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no mathematical equations or quantitative derivations."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the CSP header and nested HTML auto-submit form after whitespace normalization across editions; checked Mermaid attack-flow edges. Snippets are illustrative and were not executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "All six OWASP and MDN reference URLs match Japanese across editions and were opened successfully; no localized internal article links occur."
+        }
+      },
+      "summary": "Completed a full-scope AI comparison of the de edition against Japanese. Security mechanisms, mitigation caveats, examples and references align. Confirmed that the third-party-cookie assumptions and limits of SameSite are retained. Native-editor sign-off is still needed.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-speaking security editor has signed off.",
+        "Code examples were checked statically but not executed; no vulnerable application was deployed or tested.",
+        "Rendered HTML was structurally checked, but no browser visual, screen-reader or deployed-page review was performed.",
+        "Changes and evidence are staged on D: only; they have not been integrated into C: or published."
+      ]
+    },
+    "post/cross-site-scripting-xss-csrf-security/index.ar.md": {
+      "source": "post/cross-site-scripting-xss-csrf-security/index.md",
+      "sourceHash": "784d6d68ead52aaa2e8194504a807e233bbb5b191fa2784c1b5c15b3d4c2944e",
+      "translationHash": "96878509a92878346568202812abccf3591d1b8194c9913ee0f50af591683097",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared this edition section by section with Japanese, including stored/reflected/DOM-based XSS, same-origin script impact, CSRF flow assumptions, defense options, and the XSS/CSRF relationship."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked local terms for output encoding/context, CSP, HttpOnly, CSRF synchronizer token, double-submit, same-site vs same-origin, and SameSite cookie modes."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no mathematical equations or quantitative derivations."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the CSP header and nested HTML auto-submit form after whitespace normalization across editions; checked Mermaid attack-flow edges. Snippets are illustrative and were not executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "All six OWASP and MDN reference URLs match Japanese across editions and were opened successfully; no localized internal article links occur."
+        }
+      },
+      "summary": "Completed a full-scope AI comparison of the ar edition against Japanese. Security mechanisms, mitigation caveats, examples and references align. Confirmed that the third-party-cookie assumptions and limits of SameSite are retained. Native-editor sign-off is still needed.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-speaking security editor has signed off.",
+        "Code examples were checked statically but not executed; no vulnerable application was deployed or tested.",
+        "Rendered HTML was structurally checked, but no browser visual, screen-reader or deployed-page review was performed.",
+        "Changes and evidence are staged on D: only; they have not been integrated into C: or published."
+      ]
+    },
+    "post/cross-site-scripting-xss-csrf-security/index.ru.md": {
+      "source": "post/cross-site-scripting-xss-csrf-security/index.md",
+      "sourceHash": "784d6d68ead52aaa2e8194504a807e233bbb5b191fa2784c1b5c15b3d4c2944e",
+      "translationHash": "a7a95ac7db04c1295c0ad0bf645aadf6158926b40e4c90cee44b10dc4f9aceb3",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared this edition section by section with Japanese, including stored/reflected/DOM-based XSS, same-origin script impact, CSRF flow assumptions, defense options, and the XSS/CSRF relationship."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked local terms for output encoding/context, CSP, HttpOnly, CSRF synchronizer token, double-submit, same-site vs same-origin, and SameSite cookie modes."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no mathematical equations or quantitative derivations."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the CSP header and nested HTML auto-submit form after whitespace normalization across editions; checked Mermaid attack-flow edges. Snippets are illustrative and were not executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "All six OWASP and MDN reference URLs match Japanese across editions and were opened successfully; no localized internal article links occur."
+        }
+      },
+      "summary": "Completed a full-scope AI comparison of the ru edition against Japanese. Security mechanisms, mitigation caveats, examples and references align. Confirmed that the third-party-cookie assumptions and limits of SameSite are retained. Native-editor sign-off is still needed.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-speaking security editor has signed off.",
+        "Code examples were checked statically but not executed; no vulnerable application was deployed or tested.",
+        "Rendered HTML was structurally checked, but no browser visual, screen-reader or deployed-page review was performed.",
+        "Changes and evidence are staged on D: only; they have not been integrated into C: or published."
+      ]
+    },
+    "post/cross-site-scripting-xss-csrf-security/index.id.md": {
+      "source": "post/cross-site-scripting-xss-csrf-security/index.md",
+      "sourceHash": "784d6d68ead52aaa2e8194504a807e233bbb5b191fa2784c1b5c15b3d4c2944e",
+      "translationHash": "9265ca20aaaa6e000fd38ef6289eb47918815bf07a2c9dae4e6be2c67040dad2",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared this edition section by section with Japanese, including stored/reflected/DOM-based XSS, same-origin script impact, CSRF flow assumptions, defense options, and the XSS/CSRF relationship."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked local terms for output encoding/context, CSP, HttpOnly, CSRF synchronizer token, double-submit, same-site vs same-origin, and SameSite cookie modes."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no mathematical equations or quantitative derivations."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the CSP header and nested HTML auto-submit form after whitespace normalization across editions; checked Mermaid attack-flow edges. Snippets are illustrative and were not executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "All six OWASP and MDN reference URLs match Japanese across editions and were opened successfully; no localized internal article links occur."
+        }
+      },
+      "summary": "Completed a full-scope AI comparison of the id edition against Japanese. Security mechanisms, mitigation caveats, examples and references align. Confirmed that the third-party-cookie assumptions and limits of SameSite are retained. Native-editor sign-off is still needed.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-speaking security editor has signed off.",
+        "Code examples were checked statically but not executed; no vulnerable application was deployed or tested.",
+        "Rendered HTML was structurally checked, but no browser visual, screen-reader or deployed-page review was performed.",
+        "Changes and evidence are staged on D: only; they have not been integrated into C: or published."
+      ]
+    }
+  }
+}
