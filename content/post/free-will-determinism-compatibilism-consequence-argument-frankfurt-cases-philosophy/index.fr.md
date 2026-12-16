@@ -125,9 +125,9 @@ Toutefois, <strong>Galen Strawson</strong> a démontré en 1994 avec son <strong
 
 Pour <strong>Thomas Hobbes</strong> et <strong>David Hume</strong> (*Enquête sur l'entendement humain*, 1748, Section VIII), la liberté ne s'oppose pas à la nécessité causale, mais à la <strong>contrainte extérieure (chaînes, prison, coercition)</strong>. Mieux encore : seule une action causée par le caractère durable et les motifs d'une personne permet de lui imputer une responsabilité morale !
 
-### La réfutation du Principe des Possibilités Alternatives (PAP) par Harry Frankfurt (1969)
+### La mise à l’épreuve du Principe des Possibilités Alternatives (PAP) par Harry Frankfurt (1969)
 
-En 1969, dans son article historique *« Alternate Possibilities and Moral Responsibility »*, <strong>Harry Frankfurt</strong> a réfuté l'axiome bimillénaire du <strong>Principe des Possibilités Alternatives (PAP : $\text{Resp}(S,A) \implies \Diamond \neg A$)</strong> grâce à l'expérience de pensée de <strong>Black et Jones</strong> :
+En 1969, dans son article *« Alternate Possibilities and Moral Responsibility »*, <strong>Harry Frankfurt</strong> a mis en question le <strong>Principe des Possibilités Alternatives (PAP : $\text{Resp}(S,A) \implies \Diamond \neg A$)</strong> au moyen de l’expérience de pensée de <strong>Black et Jones</strong> :
 * Le neurochirurgien <strong>Black</strong> veut que <strong>Jones</strong> vote pour le candidat $X$ et implante secrètement une puce dans son cerveau.
 * <strong>Protocole contrefactuel</strong> : Si Jones montre le signe neurologique précurseur $T$ indiquant qu'il va voter pour $Y$, la puce s'active et force électroniquement Jones à voter pour $X$. Si Jones montre le signe $\neg T$ et décide de lui-même de voter pour $X$, la puce reste <strong>totalement dormante</strong>.
 * <strong>Séquence actuelle</strong> : Jones délibère seul et vote de plein gré pour $X$ ; la puce de Black n'intervient jamais !
@@ -141,10 +141,10 @@ flowchart TD
     ACT --> VOTE_ACT["Jones vote pour X pour ses propres raisons<br/>(Harmonie des désirs de 1er et 2nd ordres)"]
     CF -.-> VOTE_CF["Jones est forcé par la puce à voter pour X"]
 
-    VOTE_ACT --> RESP["Conclusion : Jones ne pouvait pas agir autrement (¬◊¬X),<br/>mais il est 100 % moralement responsable car la séquence actuelle<br/>passe par sa propre raison — le PAP est FAUX !"]
+    VOTE_ACT --> RESP["Conclusion visée par Frankfurt : une responsabilité pourrait subsister sans possibilités alternatives.<br/>La réussite du cas comme réfutation du PAP reste débattue."]
 ```
 
-Bien que Jones n'ait eu aucune possibilité d'agir autrement ($\neg \Diamond \neg X$), il est <strong>100 % moralement responsable</strong> parce que la puce n'a joué aucun rôle dans la <strong>séquence causale actuelle</strong> ! C'est le fondement du <strong>semi-compatibilisme</strong> de <strong>John Martin Fischer</strong>.
+Le cas vise à montrer que Jones pourrait être responsable même s’il ne pouvait pas agir autrement, puisque la puce n’intervient pas dans la <strong>séquence causale effective</strong>. La question de savoir si cela réfute le PAP reste débattue. Le <strong>semi-compatibilisme</strong> de <strong>John Martin Fischer</strong> distingue le *contrôle régulateur* du *contrôle de guidage (Guidance Control)*.
 
 
 <strong>Nuance :</strong> Les cas de Frankfurt ont été proposés comme contre-exemples au PAP, mais la question de savoir s’ils excluent réellement les possibilités alternatives et si la responsabilité subsiste dans ces conditions reste débattue. À eux seuls, ils n’établissent ni la fausseté du PAP ni une théorie où la responsabilité dépend uniquement de la séquence causale effective. La <a href="https://plato.stanford.edu/entries/alternative-possibilities/">Stanford Encyclopedia of Philosophy</a> présente les objections et les réponses.

@@ -125,9 +125,9 @@ Não obstante, <strong>Galen Strawson</strong> demonstrou em 1994 com seu <stron
 
 Para <strong>Thomas Hobbes</strong> e <strong>David Hume</strong> (*Investigação sobre o entendimento humano*, 1748, Seção VIII), a liberdade não se opõe à necessidade causal, mas à <strong>coerção externa (correntes, prisão, ameaças)</strong>. Mais ainda: somente quando um ato brota causalmente do caráter duradouro e dos motivos do agente podemos atribuir-lhe responsabilidade moral!
 
-### A refutação do Princípio das Possibilidades Alternativas (PAP) por Harry Frankfurt (1969)
+### O desafio de Harry Frankfurt ao Princípio das Possibilidades Alternativas (PAP, 1969)
 
-Em 1969, em seu célebre artigo *«Alternate Possibilities and Moral Responsibility»*, <strong>Harry Frankfurt</strong> refutou o <strong>Princípio das Possibilidades Alternativas (PAP: $\text{Resp}(S,A) \implies \Diamond \neg A$)</strong> por meio do caso de <strong>Black e Jones</strong>:
+Em 1969, no artigo *«Alternate Possibilities and Moral Responsibility»*, <strong>Harry Frankfurt</strong> questionou o <strong>Princípio das Possibilidades Alternativas (PAP: $\text{Resp}(S,A) \implies \Diamond \neg A$)</strong> por meio do caso de <strong>Black e Jones</strong>:
 * O neurocirurgião <strong>Black</strong> quer que <strong>Jones</strong> vote no candidato $X$ e implanta secretamente um chip em seu cérebro.
 * <strong>Protocolo contrafactual</strong>: Se Jones mostrar o sinal neurológico prévio $T$ de que vai votar em $Y$, o chip ativa-se imediatamente e força eletronicamente Jones a votar em $X$. Se Jones mostrar o sinal $\neg T$ e decidir por si mesmo votar em $X$, o chip permanece <strong>completamente inativo (dormant)</strong>.
 * <strong>Sequência atual</strong>: Jones delibera por conta própria e vota voluntariamente em $X$; o chip de Black nunca se ativa!
@@ -141,10 +141,10 @@ flowchart TD
     ACT --> VOTE_ACT["Jones vota em X por suas próprias razões<br/>(Harmonia entre desejos de 1.ª e 2.ª ordem)"]
     CF -.-> VOTE_CF["Jones é forçado pelo chip a votar em X"]
 
-    VOTE_ACT --> RESP["Conclusão: Jones não podia agir de outro modo (¬◊¬X),<br/>mas é 100% moralmente responsável porque a sequência atual<br/>passou por sua própria razão — o PAP é FALSO!"]
+    VOTE_ACT --> RESP["Conclusão pretendida por Frankfurt: pode haver responsabilidade mesmo sem alternativas.<br/>Se o caso consegue refutar o PAP continua em debate."]
 ```
 
-Embora Jones não tivesse nenhuma possibilidade de fazer outra coisa ($\neg \Diamond \neg X$), ele é <strong>100% moralmente responsável</strong> porque o chip não desempenhou nenhum papel na <strong>sequência causal atual</strong>. Com base nisso, <strong>John Martin Fischer</strong> formulou seu <strong>semicompatibilismo</strong> (distinguindo o *controle regulativo* do *controle de orientação / Guidance Control*).
+O caso pretende mostrar que Jones talvez seja responsável mesmo sem poder agir de outro modo, pois o chip não interveio na <strong>sequência causal efetiva</strong>. Se isso basta para refutar o PAP continua em debate. O <strong>semicompatibilismo de John Martin Fischer</strong> distingue *controle regulativo* e *controle de orientação (Guidance Control)*.
 
 
 <strong>Ressalva:</strong> Os casos de Frankfurt foram propostos como contraexemplos ao PAP, mas ainda se discute se realmente eliminam as alternativas e se a responsabilidade persiste nessas condições. Por si sós, não demonstram que o PAP é falso nem que a responsabilidade depende apenas da sequência causal efetiva. A <a href="https://plato.stanford.edu/entries/alternative-possibilities/">Stanford Encyclopedia of Philosophy</a> reúne objeções e respostas.

@@ -126,13 +126,13 @@ Doch <strong>Galen Strawson</strong> bewies 1994 mit seinem <strong>Basisargumen
 
 Für <strong>Thomas Hobbes</strong> und <strong>David Hume</strong> (*Eine Untersuchung über den menschlichen Verstand*, 1748, Abschnitt VIII) ist der Gegensatz zu Freiheit nicht kausale Notwendigkeit, sondern <strong>äußerer Zwang (Ketten, Gefängnis, Bedrohung)</strong>. Mehr noch: Nur wenn eine Tat kausal aus dem beständigen Charakter einer Person hervorgeht, kann die Person für sie verantwortlich gemacht werden!
 
-### Harry Frankfurts Widerlegung des Prinzips der alternativen Möglichkeiten (PAP, 1969)
+### Harry Frankfurts Herausforderung des Prinzips der alternativen Möglichkeiten (PAP, 1969)
 
 Über zwei Jahrtausende galt das <strong>Prinzip der alternativen Möglichkeiten (Principle of Alternate Possibilities, PAP)</strong> als unantastbares Axiom:
 
 $$\mathbf{PAP}: \quad \text{Ein Akteur } S \text{ ist für Handlung } A \text{ nur dann moralisch verantwortlich, wenn er auch anders hätte handeln können } (\Diamond \neg A).$$
 
-1969 widerlegte <strong>Harry Frankfurt</strong> in seinem bahnbrechenden Aufsatz *„Alternate Possibilities and Moral Responsibility“* das PAP durch das Gedankenexperiment von <strong>Black und Jones</strong>:
+1969 stellte <strong>Harry Frankfurt</strong> in seinem Aufsatz *„Alternate Possibilities and Moral Responsibility“* mit dem Gedankenexperiment von <strong>Black und Jones</strong> das PAP infrage:
 * Der Neurochirurg <strong>Black</strong> möchte, dass <strong>Jones</strong> für Kandidat $X$ stimmt, und implantiert ihm heimlich einen Neuro-Chip.
 * <strong>Kontrafaktisches Protokoll</strong>: Zeigt Jones das neurologische Vorzeichen $T$ für eine Entscheidung zugunsten von $Y$, aktiviert sich der Chip sofort und zwingt Jones elektronisch dazu, $X$ zu wählen. Zeigt Jones hingegen $\neg T$ und entscheidet sich aus freien Stücken selbst für $X$, bleibt der Chip <strong>vollkommen inaktiv (dormant)</strong>.
 * <strong>Aktuale Sequenz</strong>: Jones wägt seine eigenen Gründe ab und wählt vollkommen freiwillig $X$; Blacks Chip greift zu keinem Zeitpunkt ein!
@@ -146,10 +146,10 @@ flowchart TD
     ACT --> VOTE_ACT["Jones wählt Kandidat X aus eigenen bejahten Gründen<br/>(Einklang von Wünschen 1. & 2. Stufe)"]
     CF -.-> VOTE_CF["Jones wird vom Chip gezwungen, X zu wählen"]
 
-    VOTE_ACT --> RESP["Fazit: Jones konnte nicht anders handeln (¬◊¬X),<br/>trägt aber 100 % moralische Verantwortung, da die aktuale<br/>Kausalsequenz allein durch seine eigene Vernunft lief — PAP ist falsch!"]
+    VOTE_ACT --> RESP["Frankfurts beabsichtigter Schluss: Verantwortung könnte trotz fehlender Alternativen bestehen.<br/>Ob das Beispiel PAP widerlegt, bleibt umstritten."]
 ```
 
-Jones konnte nicht anders handeln ($\neg \Diamond \neg X$), ist aber dennoch zu 100 % moralisch verantwortlich, weil der Chip in der <strong>aktualen Kausalsequenz</strong> keinerlei Rolle spielte! Darauf aufbauend entwickelte <strong>John Martin Fischer</strong> seinen <strong>Semikompatibilismus</strong>, der zwischen *regulativer Kontrolle* (Andershandelnkönnen) und *Steuerungskontrolle (Guidance Control)* unterscheidet.
+Frankfurts Fall soll zeigen, dass Jones womöglich verantwortlich ist, obwohl er nicht anders handeln konnte, weil der Chip in der <strong>aktualen Kausalsequenz</strong> nicht eingriff. Ob das PAP damit widerlegt ist, bleibt umstritten. <strong>John Martin Fischers Semikompatibilismus</strong> unterscheidet zwischen *regulativer Kontrolle* (anders handeln können) und *Steuerungskontrolle (Guidance Control)*.
 
 
 <strong>Einordnung:</strong> Frankfurt-Fälle wurden als Gegenbeispiele zum PAP vorgeschlagen. Ob sie alternative Handlungsmöglichkeiten tatsächlich ausschließen und ob unter diesen Bedingungen Verantwortung besteht, ist umstritten. Allein daraus folgt weder, dass das PAP widerlegt ist, noch dass Verantwortung nur von der tatsächlichen Kausalsequenz abhängt. Die <a href="https://plato.stanford.edu/entries/alternative-possibilities/">Stanford Encyclopedia of Philosophy</a> stellt Einwände und Antworten dar.

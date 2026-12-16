@@ -125,9 +125,9 @@ Namun, <strong>Galen Strawson</strong> membuktikan pada tahun 1994 melalui <stro
 
 Bagi <strong>Thomas Hobbes</strong> dan <strong>David Hume</strong> (*An Enquiry Concerning Human Understanding*, 1748, Bagian VIII), kebebasan tidak bertentangan dengan keniscayaan kausal, melainkan dengan <strong>paksaan eksternal (rantai, penjara, ancaman)</strong>. Lebih jauh lagi: hanya ketika suatu tindakan mengalir secara kausal dari karakter dan motif agen yang menetap, barulah kita dapat meminta pertanggungjawaban moral darinya!
 
-### Pembantahan Prinsip Kemungkinan Alternatif (PAP) oleh Harry Frankfurt (1969)
+### Tantangan Harry Frankfurt terhadap Prinsip Kemungkinan Alternatif (PAP, 1969)
 
-Pada tahun 1969, dalam makalah terkenalnya *«Alternate Possibilities and Moral Responsibility»*, <strong>Harry Frankfurt</strong> membantah <strong>Prinsip Kemungkinan Alternatif (PAP: $\text{Resp}(S,A) \implies \Diamond \neg A$)</strong> melalui eksperimen pikiran <strong>Black dan Jones</strong>:
+Pada 1969, melalui eksperimen pikiran <strong>Black dan Jones</strong> dalam artikelnya *«Alternate Possibilities and Moral Responsibility»*, <strong>Harry Frankfurt</strong> menantang <strong>Prinsip Kemungkinan Alternatif (PAP: $\text{Resp}(S,A) \implies \Diamond \neg A$)</strong>:
 * Ahli bedah saraf <strong>Black</strong> ingin <strong>Jones</strong> memilih kandidat $X$ dan secara diam-diam menanamkan cip di otaknya.
 * <strong>Protokol kontrafaktual</strong>: Jika Jones menunjukkan tanda neurologis awal $T$ bahwa ia akan memilih $Y$, cip tersebut langsung aktif dan memaksa Jones secara elektronik untuk memilih $X$. Jika Jones menunjukkan tanda $\neg T$ dan memutuskan sendiri untuk memilih $X$, cip tersebut tetap <strong>sepenuhnya tidak aktif (dormant)</strong>.
 * <strong>Urutan aktual</strong>: Jones mempertimbangkan alasannya sendiri dan secara sukarela memilih $X$; cip Black tidak pernah aktif sama sekali!
@@ -141,10 +141,10 @@ flowchart TD
     ACT --> VOTE_ACT["Jones Memilih X karena Alasannya Sendiri<br/>(Keselarasan Keinginan Orde Ke-1 & Ke-2)"]
     CF -.-> VOTE_CF["Jones Dipaksa oleh Cip untuk Memilih X"]
 
-    VOTE_ACT --> RESP["Kesimpulan: Jones tidak bisa bertindak lain (¬◊¬X),<br/>tetapi 100% bertanggung jawab secara moral karena urutan aktual<br/>melalui akal sehatnya sendiri — PAP SALAH!"]
+    VOTE_ACT --> RESP["Kesimpulan yang hendak ditunjukkan Frankfurt: tanggung jawab mungkin tetap ada tanpa alternatif.<br/>Apakah kasus ini berhasil membantah PAP masih diperdebatkan."]
 ```
 
-Meskipun Jones tidak memiliki kemungkinan untuk bertindak lain ($\neg \Diamond \neg X$), ia tetap <strong>100% bertanggung jawab secara moral</strong> karena cip tersebut tidak berperan apa pun dalam <strong>urutan kausal aktual</strong>. Atas dasar ini, <strong>John Martin Fischer</strong> merumuskan <strong>semikompatibilisme</strong> (membedakan *kontrol regulatif* dari *kontrol pemandu / Guidance Control*).
+Kasus ini dimaksudkan untuk menunjukkan bahwa Jones mungkin tetap bertanggung jawab meski tidak dapat bertindak lain, karena cip tidak ikut campur dalam <strong>urutan kausal aktual</strong>. Apakah ini cukup untuk membantah PAP masih diperdebatkan. <strong>Semikompatibilisme John Martin Fischer</strong> membedakan *kontrol regulatif* dan *kontrol pemandu (Guidance Control)*.
 
 
 <strong>Catatan:</strong> Kasus Frankfurt diajukan sebagai contoh tandingan terhadap PAP, tetapi apakah kasus itu benar-benar meniadakan kemungkinan alternatif dan apakah tanggung jawab tetap ada dalam kondisi tersebut masih diperdebatkan. Kasus itu sendiri tidak membuktikan bahwa PAP salah atau bahwa tanggung jawab hanya bergantung pada urutan kausal aktual. <a href="https://plato.stanford.edu/entries/alternative-possibilities/">Stanford Encyclopedia of Philosophy</a> merangkum keberatan dan jawabannya.
