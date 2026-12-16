@@ -2,7 +2,7 @@
   "article": "post/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers",
   "date": "2026-12-17",
   "auditor": "Codex (AI)",
-  "status": "partial_passage_reviews_only_full_edition_audit_pending",
+  "status": "all_12_existing_translations_full_edition_ai_reviewed_thai_missing_sitewide_and_live_checks_pending",
   "source": "index.ja.md",
   "existingTranslations": 12,
   "locales": [
@@ -1382,7 +1382,7 @@
     },
     "interpretation": "Structural signal only; missing headings do not prove omitted meaning because content may be consolidated under other headings. Full paragraph-level comparison remains required."
   },
-  "nextAction": "Continue the full article audit. The existing 11 translation records are explicitly scope-incomplete; the English edition is not yet recorded, Thai has no translation file, and no edition should be treated as fully reviewed until paragraph-level comparison, terminology, math, code, links, and required render checks are complete.",
+  "nextAction": "Continue to the next prioritized article in the sitewide review queue. All 12 existing translations for this article have current full-edition AI review evidence; Thai translation is absent. Full-site build, publication, and post-publication verification remain pending.",
   "renderedBuildCheck": {
     "date": "2026-12-16",
     "command": "hugo --contentDir <temporary content directory containing the article bundle> --destination <temporary output> --minify --disableKinds home,section,taxonomy,term,RSS,sitemap,robotsTXT",
@@ -1398,21 +1398,6 @@
     "attempt": "Tried initializing the Windows browser inspection runtime twice and after a kernel reset. node_repl returned “failed to write kernel assets: path not found (os error 3)” before listing apps or opening a page. No browser actions occurred. Attempted a fresh read-only desktop/browser inventory with cua.getState() for the local preview; initialization failed before listing browser surfaces because kernel assets could not be written (path not found, OS error 3). No browser navigation or visual inspection occurred.",
     "requiredFollowUp": "Retry in a working browser runtime. Static HTML link/anchor and page-generation checks are recorded separately and do not substitute for visual rendering."
   },
-  "partialReviewEditions": [
-    "ja",
-    "en",
-    "ar",
-    "de",
-    "es",
-    "fr",
-    "hi",
-    "id",
-    "ko",
-    "pt",
-    "ru",
-    "zh-cn",
-    "zh-tw"
-  ],
   "renderedBuildChecks": [
     {
       "date": "2026-12-17",
@@ -1425,6 +1410,103 @@
         "Thai translation file is absent; the 13 checked pages are Japanese plus 12 existing translation files.",
         "Native-language editorial review remains pending."
       ]
+    },
+    {
+      "date": "2026-12-17",
+      "evidence": "docs/translation-review/post/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/continuation-render-2026-12-17.json",
+      "build": "Hugo article-slice build exit 0; 13 existing localized pages generated.",
+      "browser": "13/13 pages HTTP 200; 0 KaTeX errors, 0 Mermaid errors, 0 duplicate IDs, 0 page errors. English math 339 elements; 2 diagrams.",
+      "englishLinks": "45 unique external URLs; 45 covered by inventory and 45 present as rendered href targets.",
+      "limitations": [
+        "Isolated article-bundle build only; no full-site build, deployment, or live-page verification.",
+        "Thai translation file absent.",
+        "AI review only; no native-language editors have signed off."
+      ],
+      "reviewedEditions": [
+        "ar",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "hi",
+        "id",
+        "ko",
+        "pt",
+        "ru",
+        "zh-cn",
+        "zh-tw"
+      ],
+      "hashComparison": "All 12 existing translation hashes match under CRLF-to-LF normalization."
     }
-  ]
+  ],
+  "reviewedEditions": [
+    "ar",
+    "de",
+    "en",
+    "es",
+    "fr",
+    "hi",
+    "id",
+    "ko",
+    "pt",
+    "ru",
+    "zh-cn",
+    "zh-tw"
+  ],
+  "currentHashesAtFullEditionReview": {
+    "index.ar.md": "58ff8d48a641fbf3e750f52522d17e57c178d7c2016f9fa5497b5fb00b83b80d",
+    "index.de.md": "5acc9b2d2eb5eb4732b3edd2e104d0ab222d0ce374025fede480b350f94f50ff",
+    "index.en.md": "608e3a6481832785a39cb985b870f5b380eafe06abb6283940c2e7a4d4e87760",
+    "index.es.md": "726ff122e4a209b290cf8802eee751d52dbcefdddd8d7c34b05c0951c9f4d857",
+    "index.fr.md": "740f746cb96f85e556ccf4b45ff1a5964093c807b0627b5a4498f63922900dc5",
+    "index.hi.md": "4d2e4a3d690d90530d81ca58465385d1c7731d9c2232c4af6042b0e077921217",
+    "index.id.md": "d7dc9d9abdc5d14d5ec4f19a2212edfdfbd6adfa1453d2d5351df667812c3f02",
+    "index.ko.md": "ff2dbcb81c167fc0e3b44fb76a08c328599b907ae6ff19c4632ebdd1a37258e8",
+    "index.pt.md": "f5e92fa2ecf83f4af2e827b99414094d26df2a5c47b4b5c44de0e7889712a37b",
+    "index.ru.md": "2da28fc6c32f283f4a4cb4138664ad1d6a8d9131f9c026e7e858b656cd4e057c",
+    "index.zh-cn.md": "02251ad17558815ea4947a436fea71e8e1dc450222caf1ee2f4973e798789c96",
+    "index.zh-tw.md": "4b3974eac0ae7b9b8d8dd883fb40be351c0f15ff2bfdebaf48d9f0334898f9ab"
+  },
+  "sourceHashAtFullEditionReview": "f0959a205ddd40f678552fdcfb752fb7cfd6775e380e36e9b4b16b64e94b26cc",
+  "editionReviewEvidence": {
+    "ar": "docs/translation-review/post/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/edition-ar-review-2026-12-17.json",
+    "de": "docs/translation-review/post/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/edition-de-review-2026-12-17.json",
+    "en": "docs/translation-review/post/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/edition-en-review-2026-12-17.json",
+    "es": "docs/translation-review/post/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/edition-es-review-2026-12-17.json",
+    "fr": "docs/translation-review/post/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/edition-fr-review-2026-12-17.json",
+    "hi": "docs/translation-review/post/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/edition-hi-review-2026-12-17.json",
+    "id": "docs/translation-review/post/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/edition-id-review-2026-12-17.json",
+    "ko": "docs/translation-review/post/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/edition-ko-review-2026-12-17.json",
+    "pt": "docs/translation-review/post/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/edition-pt-review-2026-12-17.json",
+    "ru": "docs/translation-review/post/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/edition-ru-review-2026-12-17.json",
+    "zh-cn": "docs/translation-review/post/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/edition-zh-cn-review-2026-12-17.json",
+    "zh-tw": "docs/translation-review/post/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/edition-zh-tw-review-2026-12-17.json"
+  },
+  "editionReviewEvidenceStatus": {
+    "ar": "Full-edition AI review evidence matches the current translation hash using the ledger newline-normalization rules.",
+    "de": "Full-edition AI review evidence matches the current translation hash using the ledger newline-normalization rules.",
+    "en": "Full-edition AI review evidence matches the current translation hash using the ledger newline-normalization rules.",
+    "es": "Full-edition AI review evidence matches the current translation hash using the ledger newline-normalization rules.",
+    "fr": "Full-edition AI review evidence matches the current translation hash using the ledger newline-normalization rules.",
+    "hi": "Full-edition AI review evidence matches the current translation hash using the ledger newline-normalization rules.",
+    "id": "Full-edition AI review evidence matches the current translation hash using the ledger newline-normalization rules.",
+    "ko": "Full-edition AI review evidence matches the current translation hash using the ledger newline-normalization rules.",
+    "pt": "Full-edition AI review evidence matches the current translation hash using the ledger newline-normalization rules.",
+    "ru": "Full-edition AI review evidence matches the current translation hash using the ledger newline-normalization rules.",
+    "zh-cn": "Full-edition AI review evidence matches the current translation hash using the ledger newline-normalization rules.",
+    "zh-tw": "Full-edition AI review evidence matches the current translation hash using the ledger newline-normalization rules."
+  },
+  "latestReviewAdjudication": {
+    "date": "2026-12-17",
+    "reviewer": "Codex (AI)",
+    "note": "Revalidated every translation hash using the review ledger rules, which normalize CRLF to LF. All 11 pre-existing language review records match their current translation files; the earlier apparent seven-file mismatch was an artifact of comparing raw Windows line endings. The English edition has now also been fully reviewed and recorded against its current hash. Therefore all 12 existing translations for this article have current full-edition AI review evidence. Thai translation is absent.",
+    "completedEnglishCorrections": [
+      "§2.3 weakest-precondition verification condition",
+      "§2.4 binary-search invariant",
+      "§4.1 Ariane 5 alignment timing",
+      "§4.3 interval arithmetic, concretization, widening, and relational domains, with Markdown structure corrected after render inspection",
+      "§5.2 CompCert defined-C and target-architecture scope"
+    ],
+    "validation": "Article-slice build generated 13 pages; browser check reported 13/13 HTTP 200, zero math/diagram errors, zero duplicate IDs/page errors. English static external URL checks: 45/45 inventoried and rendered. Full-site integration, deployment, and live checks remain pending."
+  }
 }

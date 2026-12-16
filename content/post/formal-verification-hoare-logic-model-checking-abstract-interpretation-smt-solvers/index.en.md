@@ -478,44 +478,61 @@ flowchart TD
 
 ### 4.3 Numerical Abstract Domains (Intervals, Octagons, Polyhedra) and Widening ($\nabla$)
 
-The choice of abstract domain $\mathcal{A}$ governs the balance between <strong>precision</strong> (how much it can reduce false alarms) and <strong>analysis cost</strong>, which varies with the program, implementation, and configuration:
+The choice of abstract domain $\mathcal{A}$ governs the balance between <strong>precision</strong> (how much it can reduce false alarms) and <strong>analysis cost</strong>, which varies with the program, implementation, and configuration.
 
-1. <strong>The Interval Domain ($\text{Intervals}$, Cousot & Cousot 1976)</strong>:
-   Approximates each variable $x_i$ independently by a bounding interval $[l_i, u_i]$ with $l_i, u_i \in \mathbb{Z} \cup \{-\infty, +\infty\}$. For example, $S = \{1, 5, 6, 10\}$ is abstracted to the smallest interval that fills its gaps:
+#### 1. The Interval Domain (Cousot & Cousot, 1976)
+
+The interval domain tracks each variable $x_i$ independently as a closed interval $[l_i, u_i]$, where $l_i, u_i \in \mathbb{Z} \cup \{-\infty, +\infty\}$. For the concrete set $S = \{1, 5, 6, 10\}$, its most precise interval abstraction fills the gaps:
 
 $$\alpha(S) = [1, 10], \qquad \gamma([1, 10]) = \{1, 2, 3, 4, 5, 6, 7, 8, 9, 10\}$$
 
-Interval arithmetic computes:
-   $$\begin{aligned}
-   [a, b] +^\# [c, d] &= [a + c,\; b + d] \\
-   [a, b] -^\# [c, d] &= [a - d,\; b - c] \\
-   [a, b] \times^\# [c, d] &= [\min(ac, ad, bc, bd),\; \max(ac, ad, bc, bd)]
-   \end{aligned}$$
-   For multiplication, finite endpoints use ordinary multiplication; infinite endpoints follow sign rules, with $0 \times (+\infty) = 0 \times (-\infty) = 0$ ([Miné's interval-arithmetic lecture notes](https://www.di.ens.fr/~rival/semverif-2014/sem-10-ia.pdf)).
+The abstract arithmetic operations on intervals include:
 
-   Interval analysis tracks bounds for each variable and can report when a computed range exceeds the safe range of a machine integer type. Establishing bounds for a specific Ariane 5 input requires an analysis configured with the implementation, input range, and numerical model. No measured Ariane 5 analysis result or run time is claimed here.
+$$\begin{aligned}
+[a, b] +^\# [c, d] &= [a + c,\; b + d] \\
+[a, b] -^\# [c, d] &= [a - d,\; b - c] \\
+[a, b] \times^\# [c, d] &= [\min(ac, ad, bc, bd),\; \max(ac, ad, bc, bd)]
+\end{aligned}$$
 
-   For example, consider this loop:
+For multiplication, finite endpoints use ordinary multiplication; infinite endpoints follow sign rules, with $0 \times (+\infty) = 0 \times (-\infty) = 0$ ([Miné's interval-arithmetic lecture notes](https://www.di.ens.fr/~rival/semverif-2014/sem-10-ia.pdf)).
 
-   ```c
-   int main(void) {
-       int x = 0;
-       while (x < 1000000) {
-           x = x + 1;
-       }
-       return 0;
-   }
-   ```
+Interval analysis tracks bounds for each variable and can report when a computed range exceeds the safe range of a machine integer type. Establishing bounds for a specific Ariane 5 input requires an analysis configured with the implementation, input range, and numerical model. No measured Ariane 5 analysis result or run time is claimed here.
 
-   A naive iteration from $I_0 = [0, 0]$ gives $I_1 = [0, 0] \sqcup^\# [1, 1] = [0, 1]$, then $I_2 = [0, 2]$, and continues growing. Reaching a stable interval by iteration alone can take many steps. Cousot & Cousot introduced the <strong>Widening Operator ($\nabla$)</strong> to extrapolate growing bounds directly to $\pm\infty$:
-   $$[a, b] \nabla [c, d] = \Big[\text{if } c < a \text{ then } -\infty \text{ else } a, \quad \text{if } d > b \text{ then } +\infty \text{ else } b\Big]$$
-   A widening can make this analysis converge to a finite post-fixpoint without iterating one million times. A narrowing strategy may recover a tighter interval for this example, but the result and number of iterations depend on the transfer functions, widening/narrowing choices, and iteration schedule; neither exactness nor a fixed iteration count is guaranteed in general.
-2. <strong>The <a href="https://mine.perso.lip6.fr/publi/article-mine-HOSC06.pdf">Octagon Domain</a> (Antoine Miné)</strong>:
-   Intervals are *non-relational*: if $x \in [0, 10]$ and we execute `y := x; z := x - y;`, the Interval domain forgets that $x = y$ and computes $z \in [0, 10] -^\# [0, 10] = [-10, 10]$. The <strong>Octagon domain</strong> tracks all two-variable relational inequalities of the form:
-   $$\pm x_i \pm x_j \le c$$
-   The constraints can be stored in Difference Bound Matrices (DBMs); a standard closure operation uses the Floyd-Warshall shortest-path algorithm in $O(n^3)$ time for rational or real constraints; a high-precision integer treatment can have an $O(n^4)$ worst case. In the example, after `y := x`, the octagon retains $x = y$, so the transfer for `z := x - y` yields $z = 0$.
-3. <strong>The <a href="https://doi.org/10.1016/j.entcs.2018.03.004">Convex Polyhedra Domain</a> (Cousot & Halbwachs 1978)</strong>:
-   Represents arbitrary linear inequalities over $n$ variables, such as $\sum_{i=1}^n a_i x_i \le c$. This can express rich linear relations, but worst-case cost can grow exponentially with dimension; the exact cost depends on the representation and operation.
+#### 2. Widening ($\nabla$) for Finite Convergence
+
+Consider a loop that increments an integer from 0 to 1,000,000:
+
+```c
+int main(void) {
+    int x = 0;
+    while (x < 1000000) {
+        x = x + 1;
+    }
+    return 0;
+}
+```
+
+Naive interval iteration gives $I_0 = [0, 0]$, then $I_1 = [0, 0] \sqcup^\# [1, 1] = [0, 1]$, followed by $I_2 = [0, 2]$, and continues to grow. Reaching a stable interval by iteration alone can take many steps. The widening operator extrapolates growing bounds directly to $\pm\infty$ so an analysis can reach a sound post-fixpoint in finitely many steps:
+
+$$[a, b] \nabla [c, d] = \Big[\text{if } c < a \text{ then } -\infty \text{ else } a, \quad \text{if } d > b \text{ then } +\infty \text{ else } b\Big]$$
+
+A narrowing strategy may recover a tighter interval for this example. The result and number of iterations depend on the transfer functions, widening/narrowing choices, and iteration schedule; exactness or a fixed iteration count is not guaranteed in general.
+
+#### 3. Relational Domains: Octagons and Convex Polyhedra
+
+The interval domain is <em>non-relational</em>: it cannot retain relationships between variables. If $x \in [0, 10]$ and we execute `y := x; z := x - y;`, interval analysis records $x \in [0, 10]$ and $y \in [0, 10]$, then computes:
+
+$$z \in [0, 10] -^\# [0, 10] = [-10, 10]$$
+
+The analysis has lost the fact that $x = y$ and therefore that $z = 0$. Relational domains retain constraints between variables.
+
+The <strong>Octagon domain</strong>, introduced by Antoine Miné, tracks two-variable constraints of the form:
+
+$$\pm x_i \pm x_j \le c$$
+
+These constraints can be stored in Difference Bound Matrices (DBMs). A standard closure operation uses the Floyd-Warshall shortest-path algorithm in $O(n^3)$ time for rational or real constraints; a high-precision integer treatment can have an $O(n^4)$ worst case. In the example above, the octagon domain retains $x = y$, so the transfer for `z := x - y` yields $z = 0$ ([Miné, *The Octagon Abstract Domain*](https://mine.perso.lip6.fr/publi/article-mine-HOSC06.pdf)).
+
+The <strong>convex polyhedra domain</strong> (Cousot & Halbwachs, 1978) represents arbitrary linear inequalities over $n$ variables, such as $\sum_{i=1}^n a_i x_i \le c$. It can express rich linear relationships, but its worst-case cost can grow exponentially with dimension; the exact cost depends on the representation and operation ([Cousot & Halbwachs, 1978](https://doi.org/10.1016/j.entcs.2018.03.004)).
 
 | Abstract Domain | Mathematical Constraint Form | Relational? | Illustrative operation cost ($n$ vars) | Primary Strength & Trade-off |
 | :--- | :--- | :--- | :--- | :--- |

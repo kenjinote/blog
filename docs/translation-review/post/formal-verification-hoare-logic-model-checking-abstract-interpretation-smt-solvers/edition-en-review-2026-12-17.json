@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/index.en.md": {
+      "source": "post/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/index.ja.md",
+      "reviewedAt": "2026-12-17",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "sourceHash": "f0959a205ddd40f678552fdcfb752fb7cfd6775e380e36e9b4b16b64e94b26cc",
+      "translationHash": "608e3a6481832785a39cb985b870f5b380eafe06abb6283940c2e7a4d4e87760",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full English edition with the Japanese source from front matter through references. Checked the testing example, Rice/halting argument, Hoare rules and wp, Dafny binary-search specification, SMT/symbolic execution, temporal logic and model checking, AWS case study, Ariane 5 causal chain, abstract interpretation, numerical domains, proof assistants, CompCert/seL4, comparison table, and conclusion. Restored omitted source explanations/equations in §§2.3–2.4, 4.1, 4.3, and 5.2; §4.3 Markdown was rebuilt as explicit subsections after the article-slice HTML exposed content hidden by the prior list structure."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked English use of partial/total correctness, weakest preconditions, ranking functions, sound over-approximation, Kripke structures, LTL/CTL, fairness, Büchi automata, BMC/IC3, Galois connections, post-fixpoints, widening, octagons, convex polyhedra, dependent types, semantic preservation, and proof-kernel trust boundaries against the Japanese source and article topic evidence."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the 39 English display-math blocks and related inline claims with the source or equivalent exposition, including the 2^128 input estimate, Rice theorem scope, Hoare/wp rules, VCs, binary-search invariants and termination measure, temporal formulas, BMC bound, Galois connection/post-fixpoint, interval arithmetic, octagon complexity, and CompCert behavior inclusion. Restored the general wp VC, binary-search invariant, concretization example, and interval multiplication rule. Browser render produced 339 KaTeX elements on EN with zero math errors; both article diagrams rendered without errors."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared Java, Dafny, C, and Python-like simulation examples with the Japanese source, ignoring localized comments/formatting; executable example bodies match and the Python pseudocode preserves the same reduction. The Dafny binary-search example has prior recorded verification with Dafny 4.11.0/Z3 4.12.1. Java, C, and Python-like snippets were statically reviewed, not executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "The English source contains 45 unique external URLs; all are covered by the article-wide 48-URL inventory and all 45 appeared as external href targets in the regenerated English HTML. The inventory records response checks; one DOI request was blocked (403) and its bibliographic identity was separately checked through Crossref-derived metadata. The restored Miné interval-arithmetic link was verified against the cited lecture notes."
+        }
+      },
+      "summary": "Completed a full-edition AI comparison of the current English translation against Japanese and article source evidence. Restored omitted proof obligations, mathematical examples, the Ariane 5 timing detail, interval arithmetic and convergence material, and CompCert scope. Restructured §4.3 so Hugo renders its entire prose, equations, code, and domain discussion. The updated English page and all other existing locale pages pass the article-slice render checks.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native English editor or subject-matter expert has signed off.",
+        "Java, C, and Python-like examples were statically reviewed rather than executed; only the Dafny binary-search example has a recorded tool run.",
+        "The English edition was checked in an isolated article-bundle build; no full-site integration build, deployment, or post-publication live verification was performed.",
+        "The site has no Thai translation file for this article; this review covers the existing English edition and does not imply a Thai translation exists."
+      ]
+    }
+  }
+}

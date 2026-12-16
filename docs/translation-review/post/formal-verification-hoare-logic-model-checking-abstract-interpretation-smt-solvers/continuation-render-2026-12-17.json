@@ -36,7 +36,7 @@
       "path": "en/p/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/index.html",
       "httpStatus": 200,
       "mermaidDiagrams": 2,
-      "renderedMathElements": 329,
+      "renderedMathElements": 339,
       "mathErrors": 0,
       "diagramErrors": 0,
       "duplicateIds": 0,
@@ -153,13 +153,31 @@
       "pageErrors": []
     }
   ],
+  "englishStaticChecks": {
+    "externalUrlsInMarkdown": 45,
+    "urlsCoveredByCurrentInventory": 45,
+    "renderedExternalHrefTargets": 45,
+    "section43ContentProbesMissing": [],
+    "codeFenceLanguages": {
+      "java": 1,
+      "python": 1,
+      "dafny": 1,
+      "c": 1
+    },
+    "normalizedCodeBodiesMatchJapaneseSource": {
+      "java": true,
+      "python": true,
+      "dafny": true,
+      "c": true
+    }
+  },
   "warnings": [
-    "Portuguese theme UI lacks existing translated strings for toggleMenu, darkMode, notFound.title, notFound.subtitle, footer.builtWith, footer.designedBy, article.tableOfContents, article.readingTime. Article content pages generated successfully."
+    "Portuguese theme UI lacks existing translated strings: toggleMenu, darkMode, notFound.title, notFound.subtitle, footer.builtWith, footer.designedBy, article.tableOfContents, article.readingTime. Article pages generated successfully."
   ],
   "limitations": [
-    "Isolated article-bundle build only; no full-site integration build or deployment check.",
-    "This verifies rendering, not full translation equivalence or external link reachability.",
-    "Thai translation file is absent; the 13 checked pages are Japanese plus 12 existing translation files.",
-    "Native-language editorial review remains pending."
+    "Article-slice build only; no full-site integration build, deployment, or live-page verification.",
+    "Rendering verifies output and syntax, not translation meaning or source accuracy.",
+    "Thai translation file is absent.",
+    "No native-language editor or subject-matter expert sign-off."
   ]
 }

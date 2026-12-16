@@ -30874,8 +30874,7 @@
       "translationHash": "58ff8d48a641fbf3e750f52522d17e57c178d7c2016f9fa5497b5fb00b83b80d",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/edition-ar-review-2026-12-17.json",
-      "evidenceHash": "8f05d30376e2a042e1b6e8de3f0a2dacb18f7429d86b5217822d371d67b73628",
-      "scopeIncomplete": true
+      "evidenceHash": "8f05d30376e2a042e1b6e8de3f0a2dacb18f7429d86b5217822d371d67b73628"
     },
     "post/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/index.de.md": {
       "source": "post/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/index.ja.md",
@@ -30885,8 +30884,7 @@
       "translationHash": "5acc9b2d2eb5eb4732b3edd2e104d0ab222d0ce374025fede480b350f94f50ff",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/edition-de-review-2026-12-17.json",
-      "evidenceHash": "a7185d76522cffef2853bc174c3740b25c7e8132b6a74463281391776d43f2ce",
-      "scopeIncomplete": true
+      "evidenceHash": "a7185d76522cffef2853bc174c3740b25c7e8132b6a74463281391776d43f2ce"
     },
     "post/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/index.es.md": {
       "source": "post/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/index.ja.md",
@@ -30896,8 +30894,7 @@
       "translationHash": "726ff122e4a209b290cf8802eee751d52dbcefdddd8d7c34b05c0951c9f4d857",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/edition-es-review-2026-12-17.json",
-      "evidenceHash": "e647c383eb724413a67ebd8d905c615b897863b3cc9046468ba42eff4d06bf7f",
-      "scopeIncomplete": true
+      "evidenceHash": "e647c383eb724413a67ebd8d905c615b897863b3cc9046468ba42eff4d06bf7f"
     },
     "post/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/index.fr.md": {
       "source": "post/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/index.ja.md",
@@ -30907,8 +30904,7 @@
       "translationHash": "740f746cb96f85e556ccf4b45ff1a5964093c807b0627b5a4498f63922900dc5",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/edition-fr-review-2026-12-17.json",
-      "evidenceHash": "aa7fd606f742076e4a06eb39b47bf715b9ce21fc2529c0aa2b64a068937b5502",
-      "scopeIncomplete": true
+      "evidenceHash": "aa7fd606f742076e4a06eb39b47bf715b9ce21fc2529c0aa2b64a068937b5502"
     },
     "post/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/index.hi.md": {
       "source": "post/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/index.ja.md",
@@ -30918,8 +30914,7 @@
       "translationHash": "4d2e4a3d690d90530d81ca58465385d1c7731d9c2232c4af6042b0e077921217",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/edition-hi-review-2026-12-17.json",
-      "evidenceHash": "5e7618744d1c0fe45b96fd1511dc8867b3b3430dbaeff5b98355b11db6e81eb6",
-      "scopeIncomplete": true
+      "evidenceHash": "5e7618744d1c0fe45b96fd1511dc8867b3b3430dbaeff5b98355b11db6e81eb6"
     },
     "post/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/index.id.md": {
       "source": "post/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/index.ja.md",
@@ -30929,8 +30924,7 @@
       "translationHash": "d7dc9d9abdc5d14d5ec4f19a2212edfdfbd6adfa1453d2d5351df667812c3f02",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/edition-id-review-2026-12-17.json",
-      "evidenceHash": "f986dc40b44d4172ac5831c2b43a14173b3aa931d13128714c852ac43b778fe1",
-      "scopeIncomplete": true
+      "evidenceHash": "f986dc40b44d4172ac5831c2b43a14173b3aa931d13128714c852ac43b778fe1"
     },
     "post/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/index.ko.md": {
       "source": "post/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/index.ja.md",
@@ -30940,8 +30934,7 @@
       "translationHash": "ff2dbcb81c167fc0e3b44fb76a08c328599b907ae6ff19c4632ebdd1a37258e8",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/edition-ko-review-2026-12-17.json",
-      "evidenceHash": "3b012ec3c2966fac452bfbc8cc96a45d797b8e84ce53cdfcfb50e60a4204dde5",
-      "scopeIncomplete": true
+      "evidenceHash": "3b012ec3c2966fac452bfbc8cc96a45d797b8e84ce53cdfcfb50e60a4204dde5"
     },
     "post/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/index.pt.md": {
       "source": "post/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/index.ja.md",
@@ -30951,8 +30944,7 @@
       "translationHash": "f5e92fa2ecf83f4af2e827b99414094d26df2a5c47b4b5c44de0e7889712a37b",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/edition-pt-review-2026-12-17.json",
-      "evidenceHash": "922f81d9dc6790e5cf621b95269cd57597e7c60f538eea64cea1a521f5268386",
-      "scopeIncomplete": true
+      "evidenceHash": "922f81d9dc6790e5cf621b95269cd57597e7c60f538eea64cea1a521f5268386"
     },
     "post/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/index.ru.md": {
       "source": "post/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/index.ja.md",
@@ -30962,8 +30954,7 @@
       "translationHash": "2da28fc6c32f283f4a4cb4138664ad1d6a8d9131f9c026e7e858b656cd4e057c",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/edition-ru-review-2026-12-17.json",
-      "evidenceHash": "9352d4d3b6c0d9e134da50beb118e088129abb7df7c3033c1b7992c2f677272e",
-      "scopeIncomplete": true
+      "evidenceHash": "9352d4d3b6c0d9e134da50beb118e088129abb7df7c3033c1b7992c2f677272e"
     },
     "post/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/index.zh-cn.md": {
       "source": "post/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/index.ja.md",
@@ -30973,8 +30964,7 @@
       "translationHash": "02251ad17558815ea4947a436fea71e8e1dc450222caf1ee2f4973e798789c96",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/edition-zh-cn-review-2026-12-17.json",
-      "evidenceHash": "69941710e0e9ada430825e25a1ad97613145fc83b0b5d645e260160d9d7e7810",
-      "scopeIncomplete": true
+      "evidenceHash": "69941710e0e9ada430825e25a1ad97613145fc83b0b5d645e260160d9d7e7810"
     },
     "post/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/index.zh-tw.md": {
       "source": "post/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/index.ja.md",
@@ -30984,8 +30974,7 @@
       "translationHash": "4b3974eac0ae7b9b8d8dd883fb40be351c0f15ff2bfdebaf48d9f0334898f9ab",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/edition-zh-tw-review-2026-12-17.json",
-      "evidenceHash": "a3d76ee502a29e0666e8bc061069a612c91263bfd5276f75a9fd117ffaeb9963",
-      "scopeIncomplete": true
+      "evidenceHash": "a3d76ee502a29e0666e8bc061069a612c91263bfd5276f75a9fd117ffaeb9963"
     },
     "post/mechanism-of-aging-biology/index.en.md": {
       "source": "post/mechanism-of-aging-biology/index.md",
@@ -31430,6 +31419,16 @@
         "This educational article is not individualized medical advice.",
         "The Hugo build used an article slice, not a full production build or post-deployment live-site verification."
       ]
+    },
+    "post/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/index.en.md": {
+      "source": "post/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/index.ja.md",
+      "reviewedAt": "2026-12-17",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "f0959a205ddd40f678552fdcfb752fb7cfd6775e380e36e9b4b16b64e94b26cc",
+      "translationHash": "608e3a6481832785a39cb985b870f5b380eafe06abb6283940c2e7a4d4e87760",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/edition-en-review-2026-12-17.json",
+      "evidenceHash": "ef8147f41ab70a8ab9fcaff880edddab10134310e36c288c2f6a11d0511152df"
     }
   }
 }
