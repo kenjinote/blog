@@ -1,10 +1,10 @@
 {
   "version": 1,
   "article": "post/central-limit-theorem",
-  "updatedAt": "2026-12-16",
+  "updatedAt": "2026-12-17",
   "reviewer": "Codex (AI)",
   "kind": "ai",
-  "status": "full_scope_ai_review_complete_pending_updated_build_and_publication",
+  "status": "full_scope_ai_review_complete_target_build_verified_pending_full_site_integration_publication_and_postpublication_check",
   "source": {
     "file": "post/central-limit-theorem/index.md",
     "hash": "3c9f641bcb5fa75c09f5e22349b492bcb8be4829782c3265b166e0c0e0fac3c6",
@@ -233,5 +233,18 @@
   "publication": {
     "status": "not_published",
     "postPublicationChecks": "pending integration, release and deployment"
+  },
+  "buildVerification": {
+    "date": "2026-12-17",
+    "reviewer": "Codex (AI)",
+    "tool": "Hugo v0.139.0 --minify",
+    "scope": "Built an isolated content slice containing post/central-limit-theorem and rendered the Japanese source plus all 13 translations. Inspected each of the 14 article routes for the theorem expression, Mermaid diagram source, Python sample, Lindeberg DOI and law-of-large-numbers internal reference.",
+    "result": "pass",
+    "renderedArticleRoutes": 14,
+    "limitations": [
+      "This was a target content-slice build, not a full-site integration build.",
+      "The live site still serves the earlier diagram and Appendix 2 wording; reviewed branch changes have not been published to production.",
+      "Browser visual review, production deployment and post-publication confirmation remain pending."
+    ]
   }
 }

@@ -497,7 +497,21 @@
     "limitations": [
       "AI review only; native-language editorial sign-off remains outstanding.",
       "Code was compared statically across all 13 translations and was not executed.",
-      "Updated output still requires a Hugo build, rendered HTML check, and browser visual review before publication."
+      "The target content-slice build passed and rendered 14 article routes (Japanese plus 13 translations); the equations, diagrams, Python sample and selected references were present in the generated pages.",
+      "A full-site integration build, browser visual review, production deployment and post-publication confirmation remain pending. The current public site still shows the earlier diagram and Appendix 2 wording."
+    ]
+  },
+  "buildVerification": {
+    "date": "2026-12-17",
+    "reviewer": "Codex (AI)",
+    "tool": "Hugo v0.139.0 --minify",
+    "scope": "Built an isolated content slice containing post/central-limit-theorem and rendered the Japanese source plus all 13 translations. Inspected each of the 14 article routes for the theorem expression, Mermaid diagram source, Python sample, Lindeberg DOI and law-of-large-numbers internal reference.",
+    "result": "pass",
+    "renderedArticleRoutes": 14,
+    "limitations": [
+      "This was a target content-slice build, not a full-site integration build.",
+      "The live site still serves the earlier diagram and Appendix 2 wording; reviewed branch changes have not been published to production.",
+      "Browser visual review, production deployment and post-publication confirmation remain pending."
     ]
   }
 }

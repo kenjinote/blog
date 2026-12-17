@@ -51,10 +51,10 @@ Nietzsche investiga el origen terrenal y psicológico de las valoraciones morale
 - **Moral de esclavos (Bueno y Malvado)**: Impulsada por el **resentimiento**. Los débiles, incapaces de rebelarse en la acción real, califican primero al fuerte de «malvado» y, por antítesis reactiva, ensalzan su propia impotencia y sumisión como virtudes santas.
 
 ## 4. La voluntad de poder y el perspectivismo
-La esencia de la vida no es la autoconservación darwiniana, sino la **Voluntad de poder (Wille zur Macht)**: el impulso intrínseco de expandirse, vencer obstáculos y sublimar las pasiones en creación artística y espiritual. Su epistemología, el **perspectivismo**, sentencia: «No hay hechos, solo interpretaciones».
+La esencia de la vida no consiste en la mera autoconservación ni se reduce a la «supervivencia del más apto». Nietzsche propone la **voluntad de poder (Wille zur Macht)**: el impulso de desplegar la propia fuerza, superar resistencias y sublimar las pasiones en creación artística y espiritual. En el plano del conocimiento, el **perspectivismo** cuestiona la idea de una mirada absolutamente neutral: toda interpretación parte de una perspectiva.
 
 ## 5. El eterno retorno y el Amor Fati
-La revelación de Sils-Maria plantea el **Eterno retorno de lo idéntico**: la posibilidad de revivir la misma vida, con cada dolor y alegría, infinitas veces. Esta prueba extrema de la voluntad halla su respuesta en el **Amor Fati**: amar el propio destino sin desear cambiar ni un solo instante en toda la eternidad.
+La revelación de Sils-Maria plantea el **eterno retorno de lo idéntico**: la hipótesis de que esta misma vida, con cada dolor, alegría y acontecimiento en idéntica sucesión, volvería innumerables veces. Esta prueba extrema de la existencia halla su respuesta en el **amor fati**: amar el propio destino sin desear que nada sea distinto, ni hacia delante ni hacia atrás, por toda la eternidad.
 
 ## 6. El Superhombre y las tres transformaciones
 En *Zaratustra*, el ser humano es un puente tendido hacia el **Superhombre (Übermensch)**. Las tres transformaciones del espíritu son:
@@ -62,5 +62,45 @@ En *Zaratustra*, el ser humano es un puente tendido hacia el **Superhombre (Übe
 2. **El León («Yo quiero»)**: Destruye el mandato del dragón y conquista la libertad negativa.
 3. **El Niño («Un santo decir sí»)**: Inocencia, juego creador, nuevo comienzo y afirmación plena.
 
-## 7. Relevancia en el siglo XXI
-Rescatado por pensadores como Deleuze, Foucault y Vattimo, Nietzsche interpela directamente a nuestro presente digital. Frente a las promesas del transhumanismo y la anestesia consumista, su filosofía nos convoca a rechazar el resentimiento y a abrazar la existencia con audacia creadora.
+## 7. Lo apolíneo y lo dionisíaco: de *El nacimiento de la tragedia* al pensamiento tardío
+
+### 7.1 Dos impulsos artísticos: forma y unión extática
+En su primer libro, *El nacimiento de la tragedia*, Nietzsche presentó los conceptos emparejados de **lo apolíneo** y **lo dionisíaco**. No solo sirven para analizar la cultura griega antigua: también ayudan a comprender la dinámica de la vida que atraviesa su filosofía.
+
+| Concepto | Símbolo divino | Ámbito artístico | Estado y principio | Función existencial |
+| :--- | :--- | :--- | :--- | :--- |
+| **Impulso apolíneo** | Apolo, asociado con el sol, la luz, la profecía y la forma | Escultura, arquitectura, poesía épica y artes visuales | **Sueño y principio de individuación** (*principium individuationis*): contornos definidos, armonía, proporción, orden y límites | Extiende una bella apariencia sobre una realidad dura y aterradora, y así hace la vida soportable. |
+| **Impulso dionisíaco** | Dioniso, asociado con el vino, la fertilidad, el frenesí y la renovación | Música, danza y coro trágico | **Embriaguez** (*Rausch*) y disolución del individuo en la unidad primordial: quiebra del yo, éxtasis, caos, destrucción y renovación | Rompe la separación individual y permite experimentar la unión con la inmensa corriente vital de la naturaleza. |
+
+### 7.2 La tragedia griega y el giro socrático
+Para Nietzsche, la grandeza de las tragedias de Esquilo y Sófocles residía en el equilibrio excepcional entre esos impulsos aparentemente opuestos. La música dionisíaca del coro disolvía los límites del yo; la apariencia apolínea de la acción dramática daba al terror una forma visible. Nietzsche veía en esa unión una fuente de afirmación y catarsis.
+
+Nietzsche sostuvo que Eurípides y la influencia que asoció con Sócrates contribuyeron al declive de ese espíritu trágico. La confianza socrática en que el conocimiento es virtud y en que la razón puede hacer plenamente comprensible el mundo situaba la explicación racional por encima del misterio, el caos y las energías indómitas de la vida. Esta es la genealogía polémica de Nietzsche, no una descripción neutral consensuada de la tragedia griega.
+
+En su obra tardía, Nietzsche profundizó la afirmación dionisíaca y se llamó a sí mismo «discípulo de Dioniso». Esta figura llegó a expresar un espíritu dispuesto a afirmar y celebrar el mundo real, con su sufrimiento y su destrucción, sin apelar a un supuesto mundo mejor.
+
+## 8. Obras principales: guía analítica de ocho textos
+
+Nietzsche escribió aforismos, poemas, parábolas y polémicas, además de obras filosóficas. Estos ocho libros permiten seguir algunos momentos clave de su trayectoria:
+
+1. ***Humano, demasiado humano* (1878)**: comienzo del espíritu libre y examen psicológico del arte, la religión y la metafísica.
+2. ***Aurora* (1881)**: crítica de los prejuicios morales y reconsideración de la corporalidad y el instinto.
+3. ***La gaya ciencia* (1882)**: afirmación de la vida y desarrollo de los motivos de la «muerte de Dios» y el «eterno retorno».
+4. ***Así habló Zaratustra* (1883–1885)**: obra poética que enlaza el Übermensch, la voluntad de poder y el eterno retorno.
+5. ***Más allá del bien y del mal* (1886)**: desarrollo del perspectivismo y crítica de la mediocridad democrática moderna.
+6. ***La genealogía de la moral* (1887)**: análisis del resentimiento, la culpa y los ideales ascéticos.
+7. ***El crepúsculo de los ídolos* y *El Anticristo* (1888)**: diagnósticos polémicos de las ideas rectoras de Occidente.
+8. ***Ecce Homo* (1888)**: singular autobiografía intelectual y lectura que Nietzsche hace de su propia obra.
+
+## 9. Recepción de Nietzsche y recuperación crítica en el siglo XX
+Después de la Segunda Guerra Mundial, Walter Kaufmann en Estados Unidos y Giorgio Colli y Mazzino Montinari en Europa contribuyeron a revisar las interpretaciones que habían acercado a Nietzsche al nazismo. Más tarde se convirtió en una referencia decisiva para la filosofía continental:
+- **Martin Heidegger**: leyó a Nietzsche como culminación de la metafísica occidental.
+- **Karl Jaspers**: contribuyó a una lectura existencial y filosófica de Nietzsche.
+- **Gilles Deleuze**: destacó en él la diferencia, la multiplicidad y la afirmación radical frente a la dialéctica hegeliana.
+- **Michel Foucault**: retomó la genealogía nietzscheana para estudiar cómo se forman relaciones de poder en las instituciones.
+- **Jacques Derrida**: analizó la pluralidad de estilos de Nietzsche como un antecedente importante de la deconstrucción.
+
+## 10. Nietzsche en el siglo XXI: posverdad, IA y transhumanismo
+En el mundo contemporáneo, el perspectivismo de Nietzsche se interpreta a veces erróneamente como permiso para el cinismo de la posverdad y las teorías conspirativas. Su crítica de la verdad absoluta no implica que todas las interpretaciones valgan lo mismo; también cabe preguntar cómo afectan a la vida.
+
+Algunos defensores del transhumanismo presentan la modificación tecnológica del ser humano como realización del Übermensch. Nietzsche podría haber visto la búsqueda de una existencia sin dolor ni riesgo, prolongada indefinidamente, como una victoria del «Último Hombre». El desafío sigue siendo la autosuperación y la afirmación de la existencia en un mundo desencantado.

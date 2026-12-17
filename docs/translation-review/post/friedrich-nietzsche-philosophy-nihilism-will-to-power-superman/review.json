@@ -1,0 +1,179 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/friedrich-nietzsche-philosophy-nihilism-will-to-power-superman/index.en.md": {
+      "source": "post/friedrich-nietzsche-philosophy-nihilism-will-to-power-superman/index.ja.md",
+      "sourceHash": "1797146bb61bca62dc9be1c2638fd2a4e906141b71915422d1dcf73adc87d8bb",
+      "translationHash": "71282b56e0c44fb60391180a3f42a2e10d0e373de724357c27c3261e2e9c030d",
+      "reviewedAt": "2026-12-17",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Targeted source-to-translation comparison of Chapter 7 found the whole Apollonian/Dionysian discussion missing from English. Added a translation covering both drives, their role in Greek tragedy, the Socratic turn, and the later Dionysian affirmation. This is not a full article-level meaning pass."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked terminology in the added section for Apollonian, Dionysian, principle of individuation, ecstasy, tragic chorus, and Socratic rationalism against the Japanese headings and section text. Terminology elsewhere remains unreviewed."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical expressions are present in the English edition."
+        },
+        "code": {
+          "status": "checked",
+          "note": "The edition contains two Mermaid diagrams and no executable samples. Diagram bodies were left unchanged; syntax and rendered appearance were not checked."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "No Markdown links are present in the English edition."
+        }
+      },
+      "summary": "Partial AI review only. Added the omitted Chapter 7 material to English and renumbered subsequent chapters to match the Japanese source. The overall edition remains scope-incomplete: other sections were not fully compared, the Mermaid diagrams were not rendered, and all other translations remain unreviewed.",
+      "limitations": [
+        "AI reviewer; native English editor has not signed off.",
+        "This was a targeted structural and terminology pass, not a full sentence-by-sentence review of the English article.",
+        "Mermaid syntax and visual output were not validated.",
+        "The other 11 translated editions are unreviewed; initial heading comparison shows major chapter omissions in each.",
+        "No rendered browser or deployed-page review has been performed."
+      ],
+      "buildVerification": {
+        "command": "hugo --contentDir .tmp/nietzsche-review-20261217/content --destination .tmp/nietzsche-review-20261217/public --minify",
+        "hugoVersion": "v0.139.0 extended",
+        "exitCode": 0,
+        "localizedArticlePages": 12,
+        "renderedChecks": "English and German article pages were generated; English output contains the added Chapter 7, aligned Chapters 8–10, and key translated terminology.",
+        "warnings": [
+          "Article-only build reports absent search/archive/JSON home layouts.",
+          "Portuguese theme translation warnings remain.",
+          "No browser visual, assistive-technology, or deployed-page review was performed."
+        ]
+      }
+    },
+    "post/friedrich-nietzsche-philosophy-nihilism-will-to-power-superman/index.de.md": {
+      "source": "post/friedrich-nietzsche-philosophy-nihilism-will-to-power-superman/index.ja.md",
+      "sourceHash": "1797146bb61bca62dc9be1c2638fd2a4e906141b71915422d1dcf73adc87d8bb",
+      "translationHash": "d45a9d47b225d0aa6f87d9302c0a391712c7b957e6d78ba3fd47eef0cbd82104",
+      "reviewedAt": "2026-12-17",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Targeted full-text comparison identified and corrected the introductory “Dynamit/Schicksal” sentence, the claim that Elisabeth simply forged the estate, and the implication that slave-moral actors lacked capacity to act. Added German coverage of the omitted Apollonian/Dionysian chapter and major-works guide; separated reception and contemporary relevance into chapters 9 and 10. The edition remains a concise adaptation and was not checked sentence by sentence."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked German terms for Apollonian/Dionysian drives, principle of individuation, ressentiment, master/slave morality, eternal recurrence, and Übermensch. Recast the Socratic explanation explicitly as Nietzsche’s polemical genealogy."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical expressions occur in this edition."
+        },
+        "code": {
+          "status": "checked",
+          "note": "The only code-like content is an existing Mermaid overview diagram; it was not changed. Its syntax and rendered appearance were not validated."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "No Markdown links are present in this edition."
+        }
+      },
+      "summary": "Partial AI review. Corrected three meaning issues and added material corresponding to source chapters 7–10. This remains scope-incomplete because the German edition is still substantially abridged relative to the Japanese source, and a sentence-level review of all remaining sections has not been completed.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native German editor has signed off.",
+        "This was a targeted semantic and terminology comparison, not a full sentence-by-sentence review.",
+        "The German edition remains shorter than the source and still omits many source sub-sections and examples.",
+        "Mermaid syntax and visual output were not validated.",
+        "No browser visual, assistive-technology, or deployed-page review was performed."
+      ],
+      "sources": [
+        {
+          "title": "Nietzsche’s Aesthetics, Stanford Encyclopedia of Philosophy",
+          "url": "https://plato.stanford.edu/entries/nietzsche-aesthetics/"
+        },
+        {
+          "title": "Friedrich Nietzsche, Stanford Encyclopedia of Philosophy",
+          "url": "https://plato.stanford.edu/entries/nietzsche/"
+        },
+        {
+          "title": "Digital Critical Edition of Nietzsche’s Works and Letters (eKGWB), Nietzsche Source",
+          "url": "https://doc.nietzschesource.org/en/ekgwb"
+        }
+      ],
+      "buildVerification": {
+        "command": "hugo --contentDir .tmp/nietzsche-review-20261217/content --destination .tmp/nietzsche-review-20261217/public --minify",
+        "hugoVersion": "v0.139.0 extended",
+        "exitCode": 0,
+        "generatedTranslatedArticlePages": 12,
+        "renderedChecks": "German output contains new sections 7 and 8, reception and contemporary chapters 9 and 10, and the corrected direct-retaliation phrasing.",
+        "warnings": [
+          "Article-only build warns about absent search/archive/JSON home layouts.",
+          "Portuguese theme translation warnings remain.",
+          "No browser visual, assistive-technology, or deployed-page review was performed."
+        ]
+      }
+    },
+    "post/friedrich-nietzsche-philosophy-nihilism-will-to-power-superman/index.es.md": {
+      "source": "post/friedrich-nietzsche-philosophy-nihilism-will-to-power-superman/index.ja.md",
+      "sourceHash": "1797146bb61bca62dc9be1c2638fd2a4e906141b71915422d1dcf73adc87d8bb",
+      "translationHash": "44c3cfe5e72c5839926d10ee806b7ecfd49dfd72bd1f50a340a39983f5dccaf6",
+      "reviewedAt": "2026-12-17",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Targeted comparison corrected the claim that will to power opposes “Darwinian self-preservation,” clarifying the source contrast with mere survival of the fittest; recast eternal recurrence as the hypothesis of the identical sequence returning, rather than “reviving” a life; removed the unmatched reference to Vattimo and aligned the reception section with the source; and added missing chapters on the artistic drives and major works. This is not a full sentence-level comparison."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Spanish usage for lo apolíneo, lo dionisíaco, principio de individuación, embriaguez, coro trágico, voluntad de poder, eterno retorno, amor fati, and Übermensch."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical expressions occur in this edition."
+        },
+        "code": {
+          "status": "checked",
+          "note": "The edition contains one Mermaid overview diagram and no executable code. The diagram was not changed; its syntax and rendered appearance were not validated."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "No Markdown links are present in this edition."
+        }
+      },
+      "summary": "Partial AI review. Corrected two semantic distortions, removed an unmatched modern-philosopher attribution, added missing discussion of the Apollonian/Dionysian drives and eight major works, and separated reception history from the 21st-century outlook. The Spanish edition remains scope-incomplete relative to the Japanese source.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native Spanish editor has signed off.",
+        "This was a targeted semantic and terminology pass, not a complete sentence-by-sentence comparison.",
+        "The Spanish edition still omits many source sub-sections, quotations, examples, and details.",
+        "Mermaid syntax and visual output were not validated.",
+        "No browser visual, assistive-technology, or deployed-page review was performed."
+      ],
+      "sources": [
+        {
+          "title": "Nietzsche’s Aesthetics, Stanford Encyclopedia of Philosophy",
+          "url": "https://plato.stanford.edu/entries/nietzsche-aesthetics/"
+        },
+        {
+          "title": "Friedrich Nietzsche, Stanford Encyclopedia of Philosophy",
+          "url": "https://plato.stanford.edu/entries/nietzsche/"
+        }
+      ],
+      "buildVerification": {
+        "command": "hugo --contentDir .tmp/nietzsche-review-20261217/content --destination .tmp/nietzsche-review-20261217/public --minify",
+        "hugoVersion": "v0.139.0 extended",
+        "exitCode": 0,
+        "generatedTranslatedArticlePages": 12,
+        "renderedChecks": "Spanish output contains the added Apollonian/Dionysian and major-works sections, the separated reception/contemporary chapters, and the revised eternal-recurrence wording.",
+        "warnings": [
+          "Article-only build warns about absent search/archive/JSON home layouts.",
+          "Portuguese theme translation warnings remain.",
+          "No browser visual, assistive-technology, or deployed-page review was performed."
+        ]
+      }
+    }
+  }
+}
