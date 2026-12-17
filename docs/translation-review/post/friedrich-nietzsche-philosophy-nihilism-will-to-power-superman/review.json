@@ -114,6 +114,66 @@
           "No browser visual, assistive-technology, or deployed-page review was performed."
         ]
       }
+    },
+    "post/friedrich-nietzsche-philosophy-nihilism-will-to-power-superman/index.es.md": {
+      "source": "post/friedrich-nietzsche-philosophy-nihilism-will-to-power-superman/index.ja.md",
+      "sourceHash": "1797146bb61bca62dc9be1c2638fd2a4e906141b71915422d1dcf73adc87d8bb",
+      "translationHash": "44c3cfe5e72c5839926d10ee806b7ecfd49dfd72bd1f50a340a39983f5dccaf6",
+      "reviewedAt": "2026-12-17",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Targeted comparison corrected the claim that will to power opposes “Darwinian self-preservation,” clarifying the source contrast with mere survival of the fittest; recast eternal recurrence as the hypothesis of the identical sequence returning, rather than “reviving” a life; removed the unmatched reference to Vattimo and aligned the reception section with the source; and added missing chapters on the artistic drives and major works. This is not a full sentence-level comparison."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Spanish usage for lo apolíneo, lo dionisíaco, principio de individuación, embriaguez, coro trágico, voluntad de poder, eterno retorno, amor fati, and Übermensch."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical expressions occur in this edition."
+        },
+        "code": {
+          "status": "checked",
+          "note": "The edition contains one Mermaid overview diagram and no executable code. The diagram was not changed; its syntax and rendered appearance were not validated."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "No Markdown links are present in this edition."
+        }
+      },
+      "summary": "Partial AI review. Corrected two semantic distortions, removed an unmatched modern-philosopher attribution, added missing discussion of the Apollonian/Dionysian drives and eight major works, and separated reception history from the 21st-century outlook. The Spanish edition remains scope-incomplete relative to the Japanese source.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native Spanish editor has signed off.",
+        "This was a targeted semantic and terminology pass, not a complete sentence-by-sentence comparison.",
+        "The Spanish edition still omits many source sub-sections, quotations, examples, and details.",
+        "Mermaid syntax and visual output were not validated.",
+        "No browser visual, assistive-technology, or deployed-page review was performed."
+      ],
+      "sources": [
+        {
+          "title": "Nietzsche’s Aesthetics, Stanford Encyclopedia of Philosophy",
+          "url": "https://plato.stanford.edu/entries/nietzsche-aesthetics/"
+        },
+        {
+          "title": "Friedrich Nietzsche, Stanford Encyclopedia of Philosophy",
+          "url": "https://plato.stanford.edu/entries/nietzsche/"
+        }
+      ],
+      "buildVerification": {
+        "command": "hugo --contentDir .tmp/nietzsche-review-20261217/content --destination .tmp/nietzsche-review-20261217/public --minify",
+        "hugoVersion": "v0.139.0 extended",
+        "exitCode": 0,
+        "generatedTranslatedArticlePages": 12,
+        "renderedChecks": "Spanish output contains the added Apollonian/Dionysian and major-works sections, the separated reception/contemporary chapters, and the revised eternal-recurrence wording.",
+        "warnings": [
+          "Article-only build warns about absent search/archive/JSON home layouts.",
+          "Portuguese theme translation warnings remain.",
+          "No browser visual, assistive-technology, or deployed-page review was performed."
+        ]
+      }
     }
   }
 }

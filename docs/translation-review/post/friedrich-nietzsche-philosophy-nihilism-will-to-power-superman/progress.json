@@ -17,13 +17,16 @@
       "The other 11 translations have substantially shorter heading structures (seven top-level sections each) and appear to omit multiple Japanese chapters; their coverage and meaning remain unreviewed.",
       "German wording that implied Nietzsche exposed philosophical traditions “as dynamite and fate” was clarified; the sentence now separates his self-description from his critique.",
       "German wording that attributed a lack of capacity for action to the oppressed was corrected to the source meaning: inability to retaliate directly.",
-      "German claims about the posthumous Will to Power compilation were made more precise, and German chapters on the Apollonian/Dionysian drives and the major works were added."
+      "German claims about the posthumous Will to Power compilation were made more precise, and German chapters on the Apollonian/Dionysian drives and the major works were added.",
+      "Spanish wording that conflated Darwinian self-preservation with mere survival of the fittest was corrected.",
+      "The eternal-recurrence description was changed from “reviving” the same life to the hypothesis that the identical sequence returns.",
+      "An unmatched attribution to Vattimo was removed; source-aligned reception, Apollonian/Dionysian, and major-works sections were added."
     ],
     "translations": {
       "ar": "unreviewed",
       "de": "scope_incomplete",
       "en": "scope_incomplete",
-      "es": "unreviewed",
+      "es": "scope_incomplete",
       "fr": "unreviewed",
       "hi": "unreviewed",
       "id": "unreviewed",
@@ -39,14 +42,16 @@
     "Renumbered existing English Chapters 7–9 to Chapters 8–10.",
     "Recorded a targeted AI review against exact current source and translation hashes.",
     "Corrected three German semantic distortions and added German sections corresponding to source chapters 7 and 8.",
-    "Separated German reception history and contemporary relevance into chapters 9 and 10."
+    "Separated German reception history and contemporary relevance into chapters 9 and 10.",
+    "Corrected Spanish semantic distortions around will to power and eternal recurrence.",
+    "Added Spanish sections corresponding to source chapters 7 and 8 and aligned reception/contemporary topics with chapters 9 and 10."
   ],
   "build": {
     "command": "hugo --contentDir .tmp/nietzsche-review-20261217/content --destination .tmp/nietzsche-review-20261217/public --minify",
     "hugoVersion": "v0.139.0 extended",
     "exitCode": 0,
     "generatedTranslatedArticlePages": 12,
-    "renderedChecks": "The English and German article pages were generated. English output includes new Chapter 7 and aligned Chapters 8–10; German output includes the new chapters, corrected slave-morality wording, and reception/contemporary chapters.",
+    "renderedChecks": "English, German, and Spanish article pages were generated. Each includes its corrected or added material and aligned chapter structure.",
     "limitations": [
       "Japanese output uses the unprefixed route; 12 translated routes were generated.",
       "Article-only build warns about absent search/archive/JSON home layouts.",
@@ -67,6 +72,7 @@
     "Inspect Mermaid diagrams and verify internal/external links.",
     "Run cumulative/full-site integration build and post-publication checks.",
     "Obtain native-language editor review where available.",
-    "Complete a full sentence-level comparison of the German edition and verify the Mermaid diagram."
+    "Complete a full sentence-level comparison of the German edition and verify the Mermaid diagram.",
+    "Complete a full sentence-level comparison of the Spanish edition and verify its Mermaid diagram."
   ]
 }

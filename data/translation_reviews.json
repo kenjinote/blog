@@ -31833,6 +31833,17 @@
       "evidence": "docs/translation-review/post/friedrich-nietzsche-philosophy-nihilism-will-to-power-superman/review.json",
       "evidenceHash": "bc117bd5c7e6f75f61edeed732e29ccf2d7bb374a8df85afed2f09c0063b5205",
       "scopeIncomplete": true
+    },
+    "post/friedrich-nietzsche-philosophy-nihilism-will-to-power-superman/index.es.md": {
+      "source": "post/friedrich-nietzsche-philosophy-nihilism-will-to-power-superman/index.ja.md",
+      "reviewedAt": "2026-12-17",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "1797146bb61bca62dc9be1c2638fd2a4e906141b71915422d1dcf73adc87d8bb",
+      "translationHash": "44c3cfe5e72c5839926d10ee806b7ecfd49dfd72bd1f50a340a39983f5dccaf6",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/friedrich-nietzsche-philosophy-nihilism-will-to-power-superman/review.json",
+      "evidenceHash": "c4422eb83eb764434a5a6dda6a0ff1d454ba8d461a8cb9a11f89507f684a9fdc",
+      "scopeIncomplete": true
     }
   }
 }
