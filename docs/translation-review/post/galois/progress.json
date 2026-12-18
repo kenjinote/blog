@@ -51,6 +51,20 @@
         "code": "not_applicable",
         "links": "targeted_checked"
       }
+    },
+    "post/galois/index.es.md": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "d11713e6a131913d3d536372bfeb5c0ac64071b0c45e243765d535c419c37d25",
+      "translationHash": "1faab32c92bf8815cd4c5869769415571913673cd69385eda0717ba38a516d4c",
+      "status": "scope_incomplete",
+      "checks": {
+        "meaning": "targeted_checked",
+        "terminology": "targeted_checked",
+        "mathematics": "targeted_checked",
+        "code": "not_applicable",
+        "links": "targeted_checked"
+      }
     }
   },
   "findings": [
@@ -63,7 +77,6 @@
     "English edition received the same historical and mathematical scope corrections as the Arabic edition; seven linked English article routes were generated and checked."
   ],
   "remainingLanguages": [
-    "es",
     "fr",
     "hi",
     "id",
@@ -80,10 +93,11 @@
     "Run resource-bounded full-site integration and, after an authorized release, deployed-page checks.",
     "Complete sentence-by-sentence comparisons of the Arabic and English editions and review the remaining 10 locales.",
     "Verify all remaining historical claims and external links; render the Mermaid diagram and check RTL/browser presentation.",
-    "Complete a sentence-by-sentence German-to-Japanese comparison and verify remaining historical details and external links."
+    "Complete a sentence-by-sentence German-to-Japanese comparison and verify remaining historical details and external links.",
+    "Complete a sentence-by-sentence Spanish-to-Japanese comparison and verify remaining historical details and external links."
   ],
   "integration": {
-    "status": "targeted_arabic_english_and_german_article_link_bundle_builds_passed"
+    "status": "targeted_arabic_english_german_and_spanish_article_link_bundle_builds_passed"
   },
   "publication": {
     "status": "not_published",

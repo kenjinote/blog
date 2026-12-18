@@ -32240,6 +32240,17 @@
       "evidence": "docs/translation-review/post/galois/review.json",
       "evidenceHash": "22a9e79609b8c380a22e6845c471639b9b798bc69e8be56a4f856c3227a57bf5",
       "scopeIncomplete": true
+    },
+    "post/galois/index.es.md": {
+      "source": "post/galois/index.md",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "d11713e6a131913d3d536372bfeb5c0ac64071b0c45e243765d535c419c37d25",
+      "translationHash": "1faab32c92bf8815cd4c5869769415571913673cd69385eda0717ba38a516d4c",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/galois/review.json",
+      "evidenceHash": "be9860d77f5a4282aaeef7d408abb067adb1c546f4604c3bbe164011465716a1",
+      "scopeIncomplete": true
     }
   }
 }
