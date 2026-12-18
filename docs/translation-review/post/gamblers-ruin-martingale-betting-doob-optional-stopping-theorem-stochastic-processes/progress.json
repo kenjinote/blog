@@ -22,15 +22,15 @@
       "ko": 4,
       "pt": 4,
       "ru": 4,
-      "zh-cn": 4,
+      "zh-cn": 8,
       "zh-tw": 4
     },
     "findings": [
       "English has the same 8 top-level sections as Japanese.",
       "Japanese and English contain 8 display equations in Chapter 1. Each of the other 11 translations contains only 2 display equations there.",
       "Chapter 1 contains a Mermaid flowchart in all 13 editions; its 8 directed edges were counted, but only Japanese and English labels were compared semantically.",
-      "Ten non-English editions other than Spanish still have only 4 top-level sections; Chapters 4–7 are absent.",
-      "Spanish now contains the introduction and Chapters 1–7; Chapters 1–3 were expanded and compared sentence by sentence with Japanese. Chapter-specific evidence records current checks."
+      "Spanish now contains the introduction and Chapters 1–7; Chapters 1–3 were expanded and compared sentence by sentence with Japanese. Chapter-specific evidence records current checks.",
+      "Nine non-English editions other than Spanish and Simplified Chinese still omit Chapters 4–7. Simplified Chinese now has the introduction and Chapters 1–7; all sections were compared with Japanese, with historically inaccurate and mathematically overbroad claims corrected. The Chinese article-level record remains scope-incomplete pending visual, site, and publication checks."
     ]
   },
   "sectionReviews": {
@@ -307,6 +307,137 @@
       "limitations": [
         "AI review; no native-language editor signed off. Diagrams checked statically, not visually rendered; no deployed-page verification."
       ]
+    },
+    "introduction_zh_cn": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "Simplified Chinese title, description, and introduction compared with Japanese, including the Casanova/Wells history, strategy setup, and probability-one statement.",
+      "findings": [
+        "Qualified the claim about who is attracted to the strategy; removed a blanket claim that all modern quant traders or funds are destroyed.",
+        "Corrected the Wells narrative so it does not attribute his losses to the Law of Large Numbers; retained the source chronology and later fraud conviction."
+      ],
+      "sourceHash": "b6016fabe4e441acc02a78d10cfcda369c381451634fd0faa4831b08521f610e",
+      "translationHash": "af076561c541a4209483a10a578bcbf6cd841a284badf4e1e3f69bd0bc557638",
+      "limitations": [
+        "Chinese translation is AI-reviewed; no native-language editor has signed off. Mermaid diagrams were checked statically, not visually rendered. No deployed-page verification."
+      ]
+    },
+    "chapter1_zh_cn": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "Simplified Chinese Chapter 1 compared with Japanese, including the bankroll/table-limit example, complete loss table, 10-loss waiting-time calculation, finite-cycle expectation, expected turnover, infinite expected final wager, diagram, and tail-risk analogy.",
+      "findings": [
+        "Added the missing k=3 row, 1,610-spin/32-hour expected waiting estimate, and Chapter 1.3 expected-turnover derivation.",
+        "Recalculated q=19/37 powers and corrected displayed k=15/k=20 frequencies (about 21,965 and 615,124 trials).",
+        "Checked E[ΔW]=1−(2q)^K and the expected turnover examples K=1,10,20; qualified the Barings/LTCM analogy as leveraged tail risk, not casino Martingale."
+      ],
+      "sourceHash": "b6016fabe4e441acc02a78d10cfcda369c381451634fd0faa4831b08521f610e",
+      "translationHash": "af076561c541a4209483a10a578bcbf6cd841a284badf4e1e3f69bd0bc557638",
+      "limitations": [
+        "Chinese translation is AI-reviewed; no native-language editor has signed off. Mermaid diagrams were checked statically, not visually rendered. No deployed-page verification."
+      ],
+      "mathCheck": "Calculated q^k for k=5,10,15,20,30; checked the geometric waiting-time expression, bankroll sums, and roulette expected losses."
+    },
+    "chapter2_zh_cn": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "Simplified Chinese Chapter 2 compared with Japanese: Pascal/Fermat/Huygens chronology, absorbing random-walk setup, stopping time, first-step recurrence, boundary values, telescoping solution, fair/biased cases, and q/p→1 limit.",
+      "findings": [
+        "Expanded the abbreviated text to retain the historical path and derivation details.",
+        "Verified the fair formula P_k=k/N and biased formula [1−(q/p)^k]/[1−(q/p)^N], with R_k=1−P_k."
+      ],
+      "sourceHash": "b6016fabe4e441acc02a78d10cfcda369c381451634fd0faa4831b08521f610e",
+      "translationHash": "af076561c541a4209483a10a578bcbf6cd841a284badf4e1e3f69bd0bc557638",
+      "limitations": [
+        "Chinese translation is AI-reviewed; no native-language editor has signed off. Mermaid diagrams were checked statically, not visually rendered. No deployed-page verification."
+      ],
+      "mathCheck": "Checked recurrence and boundaries, geometric-sum derivation, both cases, and continuity at q/p=1."
+    },
+    "chapter3_zh_cn": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "Simplified Chinese Chapter 3 compared with Japanese and corrected English, including infinite-house limits, Pólya recurrence explanation, European/American roulette values and table, and the Dubins–Savage Bold Play claim.",
+      "findings": [
+        "Added the missing three consequences chapter.",
+        "Corrected the Bold Play statement: the probability formula and Law of Large Numbers do not alone establish optimality; the theorem is restricted to the classical unlimited-horizon, no-house-limit model.",
+        "Rechecked the roulette success/ruin values and table percentages."
+      ],
+      "sourceHash": "b6016fabe4e441acc02a78d10cfcda369c381451634fd0faa4831b08521f610e",
+      "translationHash": "af076561c541a4209483a10a578bcbf6cd841a284badf4e1e3f69bd0bc557638",
+      "limitations": [
+        "Chinese translation is AI-reviewed; no native-language editor has signed off. Mermaid diagrams were checked statically, not visually rendered. No deployed-page verification."
+      ],
+      "mathCheck": "Calculated (19/18)^100 and (10/9)^100 and corresponding success/ruin probabilities; checked the q/p limits."
+    },
+    "chapter4_zh_cn": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "Simplified Chinese Chapter 4 compared with Japanese and corrected English: terminology history, filtration/adaptation, martingale classes, conditional expectation, predictable strategies, martingale transform, and theorem assumptions.",
+      "findings": [
+        "Separated the historical betting system from the stochastic-process term and retained the Ville/Doob chronology.",
+        "Corrected H_k to be F_(k−1)-measurable and limited expectation preservation to bounded predictable strategies under the stated conditions."
+      ],
+      "sourceHash": "b6016fabe4e441acc02a78d10cfcda369c381451634fd0faa4831b08521f610e",
+      "translationHash": "af076561c541a4209483a10a578bcbf6cd841a284badf4e1e3f69bd0bc557638",
+      "limitations": [
+        "Chinese translation is AI-reviewed; no native-language editor has signed off. Mermaid diagrams were checked statically, not visually rendered. No deployed-page verification."
+      ],
+      "mathCheck": "Checked the martingale-transform equation and conditional-expectation argument for fair and nonnegative betting in a supermartingale game."
+    },
+    "chapter5_zh_cn": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "Simplified Chinese Chapter 5 compared with Japanese and corrected English: stopping-time definition, fixed truncations, UI, three sufficient OST conditions, doubling tail calculation, and Mermaid diagram.",
+      "findings": [
+        "Removed the false “expectation equality iff UI” formulation; UI is stated as a sufficient route to L1 convergence, and equality alone does not imply UI.",
+        "Added the active-event indicator to the third OST condition and clarified that failure to verify listed sufficient conditions does not decide whether expectations agree.",
+        "Checked the doubling example’s finite-time zero expectation, terminal expectation +1, and non-UI tail."
+      ],
+      "sourceHash": "b6016fabe4e441acc02a78d10cfcda369c381451634fd0faa4831b08521f610e",
+      "translationHash": "af076561c541a4209483a10a578bcbf6cd841a284badf4e1e3f69bd0bc557638",
+      "limitations": [
+        "Chinese translation is AI-reviewed; no native-language editor has signed off. Mermaid diagrams were checked statically, not visually rendered. No deployed-page verification."
+      ],
+      "mathCheck": "Verified E[τ]=2, P(τ>t)=2^(−t), and the surviving tail contribution."
+    },
+    "chapter6_zh_cn": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "Simplified Chinese Chapter 6 compared with Japanese and corrected English: the fair and biased ruin-probability martingales, quadratic martingale, convergence arguments, and Wald identity.",
+      "findings": [
+        "Expanded the combined former Chapter 3 summary into separate proofs for fair and biased ruin probabilities and expected duration.",
+        "Retained the finite/infinite upper-barrier distinction and required finite expected stopping time with bounded increments for the biased Wald application."
+      ],
+      "sourceHash": "b6016fabe4e441acc02a78d10cfcda369c381451634fd0faa4831b08521f610e",
+      "translationHash": "af076561c541a4209483a10a578bcbf6cd841a284badf4e1e3f69bd0bc557638",
+      "limitations": [
+        "Chinese translation is AI-reviewed; no native-language editor has signed off. Mermaid diagrams were checked statically, not visually rendered. No deployed-page verification."
+      ],
+      "mathCheck": "Checked conditional expectation of (q/p)^X_t, P_k formula, M_t=X_t^2−t, Eτ=k(N−k), drift-adjusted identity, and infinite-house limits."
+    },
+    "chapter7_zh_cn": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "Simplified Chinese Chapter 7 compared with Japanese and corrected English: four-regime summary table, OST condition scope, FTAP, risk-neutral valuation, and Kelly model.",
+      "findings": [
+        "Added the missing synthesis table and finance conclusion.",
+        "Qualified FTAP to semimartingale-market and trading assumptions and distinguished local martingales from true martingales.",
+        "Restricted f*=p−q to independent even-money bets and retained practical constraints and repeated-cycle risk caveats."
+      ],
+      "sourceHash": "b6016fabe4e441acc02a78d10cfcda369c381451634fd0faa4831b08521f610e",
+      "translationHash": "af076561c541a4209483a10a578bcbf6cd841a284badf4e1e3f69bd0bc557638",
+      "limitations": [
+        "Chinese translation is AI-reviewed; no native-language editor has signed off. Mermaid diagrams were checked statically, not visually rendered. No deployed-page verification."
+      ],
+      "mathCheck": "Checked table entries against Chapters 1–6 and differentiated g(f)=p log(1+f)+q log(1−f) to verify f*=p−q for p+q=1."
     }
   },
   "targetedEdits": {
@@ -356,7 +487,8 @@
       "status": "unreviewed"
     },
     "post/gamblers-ruin-martingale-betting-doob-optional-stopping-theorem-stochastic-processes/index.zh-cn.md": {
-      "status": "unreviewed"
+      "status": "scope_incomplete",
+      "note": "Introduction and Chapters 1–7 reviewed against Japanese; AI reviewer. Static diagram and article-only rendering checks only; no native-language sign-off, full-site verification, or deployed check."
     },
     "post/gamblers-ruin-martingale-betting-doob-optional-stopping-theorem-stochastic-processes/index.zh-tw.md": {
       "status": "unreviewed"
@@ -367,12 +499,12 @@
     "hugoVersion": "v0.139.0 extended",
     "exitCode": 0,
     "generatedArticlePages": 13,
-    "renderedChecks": "Fresh article-only build after current edits. Confirmed Japanese/English/Spanish routes (and all 13 localized routes) generate; generated English and Spanish pages include the corrected k=20 frequency 615,124/615.124 and do not contain stale 614,327/614.327. Spanish Chapter 7 is present. No deployed-page, browser visual, or full-site review completed.",
+    "renderedChecks": "Fresh article-only build after final Simplified Chinese revision generated all 13 localized article routes. The generated zh-cn route contains Chapters 1–7, the 1,610-spin waiting estimate, corrected roulette values, and the Mermaid source. Static output checks passed; no browser visual or deployed-page checks.",
     "warnings": [
-      "Article-only build reports missing search, archives and JSON home layouts.",
+      "Article-only build warns about missing search, archive, and JSON home layouts.",
       "Portuguese theme translation warnings remain.",
-      "A full-site Hugo build was attempted but stopped after several minutes with high memory use before completion; do not treat as passed.",
-      "No browser visual, accessibility, or deployed-page review was performed."
+      "A full-site Hugo build was stopped after several minutes with high memory usage; it did not complete.",
+      "No assistive-technology or deployed-page review."
     ]
   },
   "integration": {
@@ -384,10 +516,10 @@
     "postPublicationChecks": "Pending integration into publication branch, deployment, and deployed-page verification."
   },
   "remaining": [
-    "Review all other 10 non-English editions sentence by sentence and expand missing Chapters 4–7 before recording full-review status.",
-    "Review all translations’ formulas, examples, diagrams, terminology, and links; targeted edits are not full reviews.",
-    "Visually inspect diagrams and rendered pages, run full-site integration checks, and verify deployment.",
-    "Seek native-language editorial review where available; current records identify AI as reviewer."
+    "Review and expand Chapters 4–7 in the other nine non-English translations that still lack them; review each whole article before changing its language status.",
+    "Complete native-language/editorial review if available, visually inspect Mermaid diagrams, and run full-site integration checks.",
+    "Verify published pages and links after deployment.",
+    "Continue auditing the remaining articles and all of their translations; this record covers only this priority article."
   ],
   "targetedCorrections": {
     "european_roulette_11_locales": {
