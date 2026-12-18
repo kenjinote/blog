@@ -15,7 +15,7 @@
       "en": 8,
       "ar": 4,
       "de": 4,
-      "es": 4,
+      "es": 5,
       "fr": 4,
       "hi": 4,
       "id": 4,
@@ -29,7 +29,8 @@
       "English has the same 8 top-level sections as Japanese.",
       "All other 11 translations have only 4 top-level sections (introduction plus Chapters 1–3); Chapters 4–7 are structurally absent.",
       "Japanese and English contain 8 display equations in Chapter 1. Each of the other 11 translations contains only 2 display equations there.",
-      "Chapter 1 contains a Mermaid flowchart in all 13 editions; its 8 directed edges were counted, but only Japanese and English labels were compared semantically."
+      "Chapter 1 contains a Mermaid flowchart in all 13 editions; its 8 directed edges were counted, but only Japanese and English labels were compared semantically.",
+      "Spanish Chapter 4 sections 4.1–4.3 were added and compared with the Japanese source; the other ten non-English editions still structurally omit Chapters 4–7."
     ]
   },
   "sectionReviews": {
@@ -157,6 +158,24 @@
         "Delbaen and Schachermayer, Fundamental Theorem of Asset Pricing for Unbounded Stochastic Processes: https://people.math.ethz.ch/~delbaen/ftp/preprints/NLB.pdf",
         "Kelly (1956), A New Interpretation of Information Rate: https://onlinelibrary.wiley.com/doi/10.1002/j.1538-7305.1956.tb03809.x"
       ]
+    },
+    "chapter4_es": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "Spanish sections 4.1–4.3 translated and compared with the Japanese source and the English chapter previously compared against Japanese. Checked the historical terminology distinction, filtration/adaptation definitions, martingale classes and conditional-mean inequalities, tower property, predictability condition, martingale-transform equation, bounded-strategy theorem and proof.",
+      "findings": [
+        "Added the chapter that was absent from Spanish, including all three subsections and the formal conditional-expectation and betting-strategy results.",
+        "Preserved the distinction between the historical Martingale betting system and a martingale stochastic process.",
+        "Bounded predictable strategies imply fixed-time expectation preservation under the stated integrability assumptions; the text does not generalize this to unbounded bets or arbitrary stopping times.",
+        "Added the source explanation relating sub/super terminology to subharmonic/superharmonic functions."
+      ],
+      "limitations": [
+        "The Spanish article remains incomplete: Chapters 5–7 are absent, and Chapters 1–3 have not received a full sentence-by-sentence review in this pass. This section review is not an article-level review."
+      ],
+      "sourceHash": "79d56fb91267b08349d4ab15e6713202d165b869f993d2cb323ccf5ed527e0d7",
+      "translationHash": "4f870fad7a3b9cfa02ea781fbdd7db3a2b3c51d934f24b4bb5a9fe21a5ed877d",
+      "equations": "Compared the 8 displayed equation blocks in Spanish sections 4.1–4.3 with the corresponding chapter. The Japanese version has an additional separately displayed absolute-integrability condition, which is stated inline in Spanish; the mathematical condition is retained."
     }
   },
   "targetedEdits": {
@@ -293,7 +312,8 @@
         }
       },
       "statusRule": "All 11 translation status entries remain unreviewed; this targeted correction is not a full proofreading record.",
-      "build": "Article-only Hugo v0.139.0 build succeeded. Japanese and all 12 translated routes were generated; the corrected 0.447%/0,447% success figure was confirmed in all 11 affected rendered translations. This is a render check, not a full article review or deployed-site check."
+      "build": "Article-only Hugo v0.139.0 build succeeded. Japanese and all 12 translated routes were generated; the corrected 0.447%/0,447% success figure was confirmed in all 11 affected rendered translations. This is a render check, not a full article review or deployed-site check.",
+      "hashScopeNote": "translationHash records the file revision at the time of this targeted check; the subsequent addition of Spanish Chapter 4 changed the full-file hash but did not alter the already checked passages."
     },
     "spanish_chapter3_claims": {
       "reviewedAt": "2026-12-19",
@@ -307,7 +327,8 @@
         "Qualified the Bold Play claim to the classical unlimited-horizon, no-table-limit gambler’s-ruin model."
       ],
       "sourceHash": "79d56fb91267b08349d4ab15e6713202d165b869f993d2cb323ccf5ed527e0d7",
-      "translationHash": "341d61a7793cead41d6407f068a6085f7bb14dfcd88ae2770e244c07ef67c3e0"
+      "translationHash": "341d61a7793cead41d6407f068a6085f7bb14dfcd88ae2770e244c07ef67c3e0",
+      "hashScopeNote": "translationHash records the file revision at the time of this targeted check; the subsequent addition of Spanish Chapter 4 changed the full-file hash but did not alter the already checked passages."
     }
   }
 }

@@ -107,3 +107,66 @@ En el juego justo ($p = 1/2$), aplicando el Teorema de Parada Opcional a la mart
 $$\mathbb{E}[X_\tau^2 - \tau] = k^2 \implies \mathbb{E}[\tau] = k(N - k)$$
 
 Cuando $N \to \infty$, $\mathbb{E}[\tau] = \infty$: ¡la ruina ocurre con probabilidad $1$, pero el tiempo esperado hasta arruinarse es infinito! Para $p \ne q$, la identidad de Wald arroja $\mathbb{E}[\tau] = \frac{k - N P_k}{q - p}$.
+
+---
+
+## Capítulo 4: Paul Lévy y Joseph Leo Doob y la teoría moderna de las martingalas
+
+### 4.1 Del sistema de apuestas del siglo XVIII al proceso estocástico del siglo XX
+
+Hasta ahora hemos analizado las apuestas que se duplican (capítulo 1) y las apuestas constantes (capítulos 2 y 3). ¿Qué ocurre si el jugador sigue una regla de apuestas compleja y dependiente de la trayectoria $H_t$, como la progresión de Fibonacci, el sistema de cancelación de Labouchère, el sistema de D'Alembert o una red neuronal que ajusta las cantidades según los últimos 50 resultados?
+
+La teoría moderna de las <strong>martingalas</strong>, desarrollada mediante los trabajos de <strong>Jean Ville</strong>, <strong>Paul Lévy</strong> y <strong>Joseph Leo Doob</strong>, ofrece un marco preciso para analizar esta pregunta. Bajo condiciones adecuadas de integrabilidad, muestra que una estrategia de apuestas predecible y acotada no puede aumentar la riqueza esperada en un instante fijo, ni en un juego justo ni en uno desfavorable para el jugador.
+
+La historia del término es más matizada que la anécdota habitual. Ville empleó «martingala» para procesos de capital de apuestas en su libro de 1939. Doob llamó «propiedad E» a una condición relacionada en su artículo de 1940 y más tarde adoptó el término de Ville al desarrollar sistemáticamente la teoría. Por ello, no es correcto afirmar que Ville y Doob acuñaran el nombre específicamente para anunciar que los sistemas de apuestas dobladas no pueden vencer a un juego justo. Aquí, «sistema de apuestas Martingala» designa la estrategia histórica de apuestas; «martingala» designa el proceso estocástico.
+
+### 4.2 Filtraciones, martingalas, submartingalas y supermartingalas
+
+Sea $(\Omega, \mathcal{F}, \mathbb{P})$ un espacio de probabilidad provisto de una <strong>filtración</strong> en tiempo discreto $\{\mathcal{F}_t\}_{t \ge 0}$:
+
+$$\mathcal{F}_0 \subseteq \mathcal{F}_1 \subseteq \mathcal{F}_2 \subseteq \cdots \subseteq \mathcal{F}_t \subseteq \cdots \subseteq \mathcal{F}$$
+
+donde cada sub-$\sigma$-álgebra $\mathcal{F}_t$ representa toda la información histórica observable hasta el instante $t$. Un proceso estocástico $\{M_t\}_{t \ge 0}$ es <strong>adaptado</strong> a $\{\mathcal{F}_t\}$ si $M_t$ es medible respecto de $\mathcal{F}_t$ para cada $t \ge 0$ (es decir, su valor se conoce en el instante $t$).
+
+> <strong>Definición (martingala, submartingala y supermartingala)</strong>:
+> Un proceso real adaptado en tiempo discreto $\{M_t\}_{t \ge 0}$ sobre $(\Omega, \mathcal{F}, \{\mathcal{F}_t\}, \mathbb{P})$, integrable ($\mathbb{E}[|M_t|] < \infty$ para todo $t \ge 0$), se llama:
+> - <strong>Martingala</strong> (*juego justo*) si para todo $t \ge 0$:
+>
+>   $$\mathbb{E}[M_{t+1} \mid \mathcal{F}_t] = M_t \quad \text{casi seguramente}$$
+>
+> - <strong>Submartingala</strong> (*juego favorable*, esperanza no decreciente) si para todo $t \ge 0$:
+>
+>   $$\mathbb{E}[M_{t+1} \mid \mathcal{F}_t] \ge M_t \quad \text{casi seguramente}$$
+>
+> - <strong>Supermartingala</strong> (*juego desfavorable o de casino*, esperanza no creciente) si para todo $t \ge 0$:
+>
+>   $$\mathbb{E}[M_{t+1} \mid \mathcal{F}_t] \le M_t \quad \text{casi seguramente}$$
+
+La nomenclatura «sub/super» también refleja la analogía con las funciones subarmónicas y superarmónicas de la teoría del potencial: para una función subarmónica, su valor interior no supera el promedio de sus valores en la frontera; para una superarmónica, la desigualdad se invierte.
+
+Por la <strong>propiedad de torre</strong> de la esperanza condicional ($\mathbb{E}[\mathbb{E}[M_t \mid \mathcal{F}_t] \mid \mathcal{F}_s] = \mathbb{E}[M_t \mid \mathcal{F}_s]$ para $s < t$), toda martingala satisface $\mathbb{E}[M_t \mid \mathcal{F}_s] = M_s$ y, por tanto, conserva la esperanza no condicionada en todos los instantes deterministas $t \ge 0$:
+
+$$\mathbb{E}[M_t] = \mathbb{E}[M_0] \qquad (\forall t \ge 0)$$
+
+### 4.3 Integral estocástica discreta (transformada de martingala) e imposibilidad de los sistemas de apuestas
+
+Supongamos que $\{M_t\}_{t \ge 0}$ representa la ganancia acumulada de un juego con apuesta unitaria y que el jugador varía dinámicamente su apuesta $H_k$ en la ronda $k$. Como no puede conocer el futuro, la apuesta $H_k$ de esa ronda debe depender únicamente de la información observada hasta la ronda $k-1$:
+
+$$H_k\text{ es medible respecto de }\mathcal{F}_{k-1} \qquad (\forall k \ge 1)$$
+
+Una sucesión $\{H_k\}_{k \ge 1}$ con esta propiedad se denomina <strong>proceso predecible</strong> (o previsible). La riqueza $W_n$ del jugador en el instante $n$, a partir de una riqueza inicial $W_0$, viene dada por la <strong>transformada de martingala (integral estocástica discreta)</strong>:
+
+$$W_n = W_0 + (H \cdot M)_n = W_0 + \sum_{k=1}^n H_k (M_k - M_{k-1})$$
+
+> <strong>Teorema (conservación de la equidad con estrategias predecibles)</strong>:
+> Sea $\{H_k\}_{k \ge 1}$ un proceso predecible y acotado ($H_k$ es medible respecto de $\mathcal{F}_{k-1}$).
+> 1. Si $\{M_t\}$ es una martingala, el proceso de riqueza transformado $W_n = W_0 + (H \cdot M)_n$ también es una <strong>martingala</strong>, por lo que $\mathbb{E}[W_n] = W_0$ para todo $n \ge 0$.
+> 2. Si $\{M_t\}$ es una supermartingala (juego de casino desfavorable) y el jugador solo puede hacer apuestas no negativas ($H_k \ge 0$), entonces $W_n$ también es una <strong>supermartingala</strong>, y $\mathbb{E}[W_n] \le W_0$ para todo $n \ge 0$.
+
+<strong>Demostración</strong>: Como $H_n$ es medible respecto de $\mathcal{F}_{n-1}$, podemos sacarlo de la esperanza condicional dada $\mathcal{F}_{n-1}$:
+
+$$\mathbb{E}[W_n - W_{n-1} \mid \mathcal{F}_{n-1}] = \mathbb{E}[H_n (M_n - M_{n-1}) \mid \mathcal{F}_{n-1}] = H_n \mathbb{E}[M_n - M_{n-1} \mid \mathcal{F}_{n-1}]$$
+
+Si $\{M_t\}$ es una martingala, $\mathbb{E}[M_n - M_{n-1} \mid \mathcal{F}_{n-1}] = 0$, así que $\mathbb{E}[W_n \mid \mathcal{F}_{n-1}] = W_{n-1}$. Si $\{M_t\}$ es una supermartingala y $H_n \ge 0$, el producto es $\le 0$ y se obtiene $\mathbb{E}[W_n \mid \mathcal{F}_{n-1}] \le W_{n-1}$. $\blacksquare$
+
+Esta demostración muestra que, bajo las condiciones indicadas, una estrategia predecible acotada no puede mejorar la riqueza esperada en un instante fijo. No establece una conclusión incondicional para apuestas no acotadas ni para tiempos de parada arbitrarios; esos casos requieren comprobar por separado las condiciones de integrabilidad y de parada.
