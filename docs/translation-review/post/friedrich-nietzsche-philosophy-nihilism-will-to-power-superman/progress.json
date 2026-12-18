@@ -36,7 +36,10 @@
       "Hindi biography did not preserve the source’s Schulpforta-to-Leipzig education and extraordinary professorship before a submitted doctoral dissertation; corrected.",
       "Hindi used “jealousy” for Ressentiment and implied general inability to act; terminology and the inability-to-retaliate meaning were corrected.",
       "Hindi will-to-power and recurrence summaries were narrowed/ambiguous; clarified power expansion, overcoming resistance, and identical recurrence.",
-      "Added Hindi sections on the artistic drives and eight works, and aligned reception and contemporary chapters."
+      "Added Hindi sections on the artistic drives and eight works, and aligned reception and contemporary chapters.",
+      "Indonesian slave-morality wording was clarified from general powerlessness to the inability to retaliate directly.",
+      "The eternal-recurrence description now specifies that the same life returns in the same sequence.",
+      "Added Indonesian chapters on Apollonian/Dionysian drives and major works, and aligned reception and contemporary material."
     ],
     "translations": {
       "ar": "scope_incomplete",
@@ -45,7 +48,7 @@
       "es": "scope_incomplete",
       "fr": "scope_incomplete",
       "hi": "scope_incomplete",
-      "id": "unreviewed",
+      "id": "scope_incomplete",
       "ko": "unreviewed",
       "pt": "unreviewed",
       "ru": "scope_incomplete",
@@ -68,14 +71,16 @@
     "Corrected Arabic factual/semantic and terminology issues, including the professorship, moral distinctions, perspectivism, and eternal recurrence.",
     "Added Arabic coverage corresponding to source chapters 7 and 8 and aligned chapters 9 and 10.",
     "Corrected Hindi semantic and terminology issues, including biography, Ressentiment, will to power, and eternal recurrence.",
-    "Added Hindi coverage corresponding to source chapters 7 and 8 and aligned chapters 9 and 10."
+    "Added Hindi coverage corresponding to source chapters 7 and 8 and aligned chapters 9 and 10.",
+    "Corrected Indonesian meaning around Ressentiment and eternal recurrence.",
+    "Added Indonesian coverage corresponding to source chapters 7 and 8 and aligned chapters 9 and 10."
   ],
   "build": {
     "command": "hugo --contentDir .tmp/nietzsche-review-20261217/content --destination .tmp/nietzsche-review-20261217/public --minify",
     "hugoVersion": "v0.139.0 extended",
     "exitCode": 0,
     "generatedTranslatedArticlePages": 12,
-    "renderedChecks": "English, German, Spanish, French, Russian, Arabic, and Hindi pages were generated and checked for added sections/corrected wording.",
+    "renderedChecks": "English, German, Spanish, French, Russian, Arabic, Hindi, and Indonesian output pages were generated and checked for their additions/corrections.",
     "limitations": [
       "Japanese output uses the unprefixed route; 12 translated routes were generated.",
       "Article-only build warns about absent search/archive/JSON home layouts.",
@@ -101,6 +106,7 @@
     "Complete a full sentence-level comparison of the French edition and verify its Mermaid diagram.",
     "Complete a full sentence-level comparison of the Russian edition and verify its Mermaid diagram.",
     "Complete a full sentence-level comparison of the Arabic edition and verify Arabic right-to-left and Mermaid rendering.",
-    "Complete a full sentence-level comparison of the Hindi edition and verify its Mermaid rendering."
+    "Complete a full sentence-level comparison of the Hindi edition and verify its Mermaid rendering.",
+    "Complete a full sentence-level comparison of the Indonesian edition and verify its Mermaid diagram."
   ]
 }
