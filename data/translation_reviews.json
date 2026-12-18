@@ -164,7 +164,7 @@
       "translationHash": "3668878100cae8a1a1b85afd63a9d47f70715120753acff39109867a9131e057",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/history-of-unicode-encoding/review.json",
-      "evidenceHash": "a2ce11bf851808f0c5de64ccbd2861cba87a9185b4242e259682fdb2ab09fe6b"
+      "evidenceHash": "b7c4dd203a4752a2954010f93bad8ac22594e11b303e33f4f960882575d0beec"
     },
     "post/history-of-unicode-encoding/index.zh-cn.md": {
       "source": "post/history-of-unicode-encoding/index.md",
@@ -174,7 +174,7 @@
       "translationHash": "ae00e97d7df06d8315e5f32c76f5a40abc321ea770d4bdaaea527764273cd1e3",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/history-of-unicode-encoding/review.json",
-      "evidenceHash": "a2ce11bf851808f0c5de64ccbd2861cba87a9185b4242e259682fdb2ab09fe6b"
+      "evidenceHash": "bd72e11baa16152c942b34a8be07626f2a609b6249e143abb59260668ce9b97b"
     },
     "post/history-of-unicode-encoding/index.zh-tw.md": {
       "source": "post/history-of-unicode-encoding/index.md",
@@ -184,7 +184,7 @@
       "translationHash": "6e07f82f8d41153d9ab04bc3480138255498664f414f9f95918a27dec95284ca",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/history-of-unicode-encoding/review.json",
-      "evidenceHash": "a2ce11bf851808f0c5de64ccbd2861cba87a9185b4242e259682fdb2ab09fe6b"
+      "evidenceHash": "54834ec951091df802adc37a330a30455a784df9a4758a4ebcf30b7acee42990"
     },
     "post/cross-site-scripting-xss-csrf-security/index.es.md": {
       "source": "post/cross-site-scripting-xss-csrf-security/index.md",
@@ -284,7 +284,7 @@
       "translationHash": "da3f91791445137bc6017ac527dad09bd63ca8377cc496f887fdd14d983dada8",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/history-of-unicode-encoding/review.json",
-      "evidenceHash": "a2ce11bf851808f0c5de64ccbd2861cba87a9185b4242e259682fdb2ab09fe6b"
+      "evidenceHash": "0be34a96418cfc34014484d9263946df46cfb92ccde8ca55d515d3e70f2a04d7"
     },
     "post/history-of-unicode-encoding/index.ko.md": {
       "source": "post/history-of-unicode-encoding/index.md",
@@ -294,7 +294,7 @@
       "translationHash": "45fb5c6b993004381c884b8622fd8c7a67fe9931ccf0f6114e531423f1bef4ab",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/history-of-unicode-encoding/review.json",
-      "evidenceHash": "a2ce11bf851808f0c5de64ccbd2861cba87a9185b4242e259682fdb2ab09fe6b"
+      "evidenceHash": "5791913c281d7edcce243cfd664020516aebfba02f63e4af7ba8d1ac57f20494"
     },
     "post/history-of-unicode-encoding/index.pt.md": {
       "source": "post/history-of-unicode-encoding/index.md",
@@ -304,7 +304,7 @@
       "translationHash": "368dbfba1919a69b56fd8a401c166f96a7f9f072d94f276252a18017b2378f9c",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/history-of-unicode-encoding/review.json",
-      "evidenceHash": "a2ce11bf851808f0c5de64ccbd2861cba87a9185b4242e259682fdb2ab09fe6b"
+      "evidenceHash": "db556c0104742d59476fce3eafac444d31559883b2e4550090abc65391760d0d"
     },
     "post/history-of-unicode-encoding/index.hi.md": {
       "source": "post/history-of-unicode-encoding/index.md",
@@ -314,7 +314,7 @@
       "translationHash": "8e193fb349c7b23ee245c47e5fc3f9c6ac63ad6d46eabe5838f02b2ce0035e92",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/history-of-unicode-encoding/review.json",
-      "evidenceHash": "a2ce11bf851808f0c5de64ccbd2861cba87a9185b4242e259682fdb2ab09fe6b"
+      "evidenceHash": "72184898fe981c82f55377e41dc32dd9a4b267852f6774d5b1282128b69b89c1"
     },
     "post/history-of-unicode-encoding/index.fr.md": {
       "source": "post/history-of-unicode-encoding/index.md",
@@ -324,7 +324,7 @@
       "translationHash": "da66eb5d3a39523229c64f75c3a08e41896ceeaac1d50fd8c3259ce4094815ef",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/history-of-unicode-encoding/review.json",
-      "evidenceHash": "a2ce11bf851808f0c5de64ccbd2861cba87a9185b4242e259682fdb2ab09fe6b"
+      "evidenceHash": "1e07771eba70a596416be05273e7da04be33dcf586436c20211b2c84b4c5a28f"
     },
     "post/history-of-unicode-encoding/index.de.md": {
       "source": "post/history-of-unicode-encoding/index.md",
@@ -334,7 +334,7 @@
       "translationHash": "20f679bf99fb8f88b2a90a467a9813cb2dbd37a22402fc9d033e5c4129843e24",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/history-of-unicode-encoding/review.json",
-      "evidenceHash": "a2ce11bf851808f0c5de64ccbd2861cba87a9185b4242e259682fdb2ab09fe6b"
+      "evidenceHash": "481ba2d65b4920cb514117680e372b6af11620780db7c49f3915ce793087fa15"
     },
     "post/history-of-unicode-encoding/index.ar.md": {
       "source": "post/history-of-unicode-encoding/index.md",
@@ -344,7 +344,7 @@
       "translationHash": "e15bf08d569684cca786802c45822f32cba9c409297bb798f2303d93a365b4af",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/history-of-unicode-encoding/review.json",
-      "evidenceHash": "f5d61edb75b8b7c0addc35114ea688c81714f87f64c4096731f57424050b9f03"
+      "evidenceHash": "c65a6e0d0660b0f1f2c00c397b978809d966bda4dd2f3d7cc7e4f90e403ceae9"
     },
     "post/history-of-unicode-encoding/index.ru.md": {
       "source": "post/history-of-unicode-encoding/index.md",
@@ -354,7 +354,7 @@
       "translationHash": "04180ecf270c3ae1c6dd26fe20420ccf953af218c51850ac2879b40eaf66f8d7",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/history-of-unicode-encoding/review.json",
-      "evidenceHash": "a2ce11bf851808f0c5de64ccbd2861cba87a9185b4242e259682fdb2ab09fe6b"
+      "evidenceHash": "70c6cd2276a3f99f81a7ca41be750bb6d7ec003137bf9002e6b570515dd0b6d0"
     },
     "post/history-of-unicode-encoding/index.id.md": {
       "source": "post/history-of-unicode-encoding/index.md",
@@ -364,7 +364,7 @@
       "translationHash": "6ddf2611a49c651cd5b58d5cae2df5b06276a6a471dd3e6657c0171c72457e52",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/history-of-unicode-encoding/review.json",
-      "evidenceHash": "a2ce11bf851808f0c5de64ccbd2861cba87a9185b4242e259682fdb2ab09fe6b"
+      "evidenceHash": "5b08a3b19615f2da5adb420393983062a59df8133d5d2fcabcc0b6b1da3c5c49"
     },
     "post/law-of-large-numbers/index.en.md": {
       "source": "post/law-of-large-numbers/index.md",
@@ -24254,7 +24254,7 @@
       "translationHash": "6abcbd0fcd8b9bb85aee52ae423f6b27d496de6d30c0efed008de5f98a7e1fcb",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/history-of-unicode-encoding/review.json",
-      "evidenceHash": "a2ce11bf851808f0c5de64ccbd2861cba87a9185b4242e259682fdb2ab09fe6b"
+      "evidenceHash": "f97321e5924cac302c863212da1da1b72ff895dca387a326c929f77687cba97b"
     },
     "post/cross-site-scripting-xss-csrf-security/index.th.md": {
       "source": "post/cross-site-scripting-xss-csrf-security/index.md",
