@@ -3,7 +3,7 @@
   "article": "post/history-of-meta-facebook",
   "updatedAt": "2026-12-19",
   "reviewer": "Codex (AI)",
-  "status": "ten_translations_complete_two_locales_incomplete",
+  "status": "translation_comparison_complete_article_scope_incomplete",
   "source": {
     "file": "post/history-of-meta-facebook/index.md",
     "hash": "fe42175eab018d2350a24a1877b405550332736fbd7842728710f58a3d49fee0",
@@ -14,7 +14,7 @@
     "sourceTopLevelSections": 7,
     "translationTopLevelSections": {
       "en": 7,
-      "ar": 2,
+      "ar": 7,
       "de": 7,
       "es": 7,
       "fr": 7,
@@ -22,12 +22,12 @@
       "id": 7,
       "ko": 7,
       "pt": 7,
-      "ru": 2,
+      "ru": 7,
       "zh-cn": 7,
       "zh-tw": 7
     },
     "findings": [
-      "English, Spanish, French, German, Portuguese, Simplified Chinese, Traditional Chinese, Korean, Indonesian, and Hindi now cover the Japanese introduction and all seven sections. Arabic and Russian still contain only two sections each and remain unreviewed/unfixed."
+      "All 12 translation editions now cover the Japanese introduction and all seven sections; each prior two-section summary has been replaced by a complete translation in this review pass."
     ]
   },
   "sectionReviews": {
@@ -670,11 +670,141 @@
       "scope": "HI compared with Japanese: Section 7: monthly-use claim, changing communication formats, company mission, and uncertainty about the metaverse bet.",
       "sourceHash": "fe42175eab018d2350a24a1877b405550332736fbd7842728710f58a3d49fee0",
       "translationHash": "aefeb876018dc3c58dee24535576fd15785b60cba031bdec7d75120d601581ab"
+    },
+    "section0_ar": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "AR compared with Japanese: Introduction: Meta's evolution from a student project to a global platform and its stated metaverse/AI ambitions.",
+      "sourceHash": "fe42175eab018d2350a24a1877b405550332736fbd7842728710f58a3d49fee0",
+      "translationHash": "e5a1fada4bcf7667c12c6ebc2c1a1641f1da048b3869cb90785e94c989930ebe"
+    },
+    "section1_ar": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "AR compared with Japanese: Section 1: February 2004 launch, co-founders, Harvard-only start, early expansion, Palo Alto move, Sean Parker, name/domain change, and 2005 registration expansion.",
+      "sourceHash": "fe42175eab018d2350a24a1877b405550332736fbd7842728710f58a3d49fee0",
+      "translationHash": "e5a1fada4bcf7667c12c6ebc2c1a1641f1da048b3869cb90785e94c989930ebe"
+    },
+    "section2_ar": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "AR compared with Japanese: Section 2: September 2006 general availability, News Feed's function and user backlash, privacy response, 2008 localization, and Facebook Platform.",
+      "sourceHash": "fe42175eab018d2350a24a1877b405550332736fbd7842728710f58a3d49fee0",
+      "translationHash": "e5a1fada4bcf7667c12c6ebc2c1a1641f1da048b3869cb90785e94c989930ebe"
+    },
+    "section3_ar": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "AR compared with Japanese: Section 3: mobile transition and monetization, Instagram/WhatsApp/Oculus acquisitions and valuations, and May 2012 IPO.",
+      "sourceHash": "fe42175eab018d2350a24a1877b405550332736fbd7842728710f58a3d49fee0",
+      "translationHash": "e5a1fada4bcf7667c12c6ebc2c1a1641f1da048b3869cb90785e94c989930ebe"
+    },
+    "section4_ar": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "AR compared with Japanese: Section 4: 2016 election misinformation concerns, Cambridge Analytica and the 87-million estimate, congressional testimony, GDPR/privacy response, and youth mental-health criticism.",
+      "sourceHash": "fe42175eab018d2350a24a1877b405550332736fbd7842728710f58a3d49fee0",
+      "translationHash": "e5a1fada4bcf7667c12c6ebc2c1a1641f1da048b3869cb90785e94c989930ebe"
+    },
+    "section5_ar": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "AR compared with Japanese: Section 5: October 2021 company rebrand, stated metaverse vision, Reality Labs investments, and strategic interpretation of platform dependence.",
+      "sourceHash": "fe42175eab018d2350a24a1877b405550332736fbd7842728710f58a3d49fee0",
+      "translationHash": "e5a1fada4bcf7667c12c6ebc2c1a1641f1da048b3869cb90785e94c989930ebe"
+    },
+    "section6_ar": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "AR compared with Japanese: Section 6: 2022 layoffs/efficiency framing, generative AI, Llama's conditional availability, Meta AI/Advantage+, Quest 3 and Ray-Ban Meta claims.",
+      "sourceHash": "fe42175eab018d2350a24a1877b405550332736fbd7842728710f58a3d49fee0",
+      "translationHash": "e5a1fada4bcf7667c12c6ebc2c1a1641f1da048b3869cb90785e94c989930ebe"
+    },
+    "section7_ar": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "AR compared with Japanese: Section 7: monthly-use claim, changing communication formats, company mission, and uncertainty about the metaverse bet.",
+      "sourceHash": "fe42175eab018d2350a24a1877b405550332736fbd7842728710f58a3d49fee0",
+      "translationHash": "e5a1fada4bcf7667c12c6ebc2c1a1641f1da048b3869cb90785e94c989930ebe"
+    },
+    "section0_ru": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "RU compared with Japanese: Introduction: Meta's evolution from a student project to a global platform and its stated metaverse/AI ambitions.",
+      "sourceHash": "fe42175eab018d2350a24a1877b405550332736fbd7842728710f58a3d49fee0",
+      "translationHash": "7cce35b184d13411c880aa4846f9c8030e808a5350df383998b5bd1b89325547"
+    },
+    "section1_ru": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "RU compared with Japanese: Section 1: February 2004 launch, co-founders, Harvard-only start, early expansion, Palo Alto move, Sean Parker, name/domain change, and 2005 registration expansion.",
+      "sourceHash": "fe42175eab018d2350a24a1877b405550332736fbd7842728710f58a3d49fee0",
+      "translationHash": "7cce35b184d13411c880aa4846f9c8030e808a5350df383998b5bd1b89325547"
+    },
+    "section2_ru": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "RU compared with Japanese: Section 2: September 2006 general availability, News Feed's function and user backlash, privacy response, 2008 localization, and Facebook Platform.",
+      "sourceHash": "fe42175eab018d2350a24a1877b405550332736fbd7842728710f58a3d49fee0",
+      "translationHash": "7cce35b184d13411c880aa4846f9c8030e808a5350df383998b5bd1b89325547"
+    },
+    "section3_ru": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "RU compared with Japanese: Section 3: mobile transition and monetization, Instagram/WhatsApp/Oculus acquisitions and valuations, and May 2012 IPO.",
+      "sourceHash": "fe42175eab018d2350a24a1877b405550332736fbd7842728710f58a3d49fee0",
+      "translationHash": "7cce35b184d13411c880aa4846f9c8030e808a5350df383998b5bd1b89325547"
+    },
+    "section4_ru": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "RU compared with Japanese: Section 4: 2016 election misinformation concerns, Cambridge Analytica and the 87-million estimate, congressional testimony, GDPR/privacy response, and youth mental-health criticism.",
+      "sourceHash": "fe42175eab018d2350a24a1877b405550332736fbd7842728710f58a3d49fee0",
+      "translationHash": "7cce35b184d13411c880aa4846f9c8030e808a5350df383998b5bd1b89325547"
+    },
+    "section5_ru": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "RU compared with Japanese: Section 5: October 2021 company rebrand, stated metaverse vision, Reality Labs investments, and strategic interpretation of platform dependence.",
+      "sourceHash": "fe42175eab018d2350a24a1877b405550332736fbd7842728710f58a3d49fee0",
+      "translationHash": "7cce35b184d13411c880aa4846f9c8030e808a5350df383998b5bd1b89325547"
+    },
+    "section6_ru": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "RU compared with Japanese: Section 6: 2022 layoffs/efficiency framing, generative AI, Llama's conditional availability, Meta AI/Advantage+, Quest 3 and Ray-Ban Meta claims.",
+      "sourceHash": "fe42175eab018d2350a24a1877b405550332736fbd7842728710f58a3d49fee0",
+      "translationHash": "7cce35b184d13411c880aa4846f9c8030e808a5350df383998b5bd1b89325547"
+    },
+    "section7_ru": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "RU compared with Japanese: Section 7: monthly-use claim, changing communication formats, company mission, and uncertainty about the metaverse bet.",
+      "sourceHash": "fe42175eab018d2350a24a1877b405550332736fbd7842728710f58a3d49fee0",
+      "translationHash": "7cce35b184d13411c880aa4846f9c8030e808a5350df383998b5bd1b89325547"
     }
   },
   "remaining": [
-    "ar",
-    "ru"
+    "Independent fact-check of the source's acquisition values, News Feed description, Cambridge Analytica estimate, and current scale/strategy claims.",
+    "Native-language editorial review for all 12 translations.",
+    "Full-site build and accessibility/visual checks.",
+    "Deployed-page verification after publication."
   ],
   "scopeIncomplete": true
 }

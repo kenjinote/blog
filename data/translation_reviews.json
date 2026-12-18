@@ -32581,6 +32581,28 @@
       "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/history-of-meta-facebook/review.json",
       "evidenceHash": "a5b5889b9a37b1a8d19ea510e3672b919706caaf603d095dd482bcaddc45541b"
+    },
+    "post/history-of-meta-facebook/index.ar.md": {
+      "source": "post/history-of-meta-facebook/index.md",
+      "sourceHash": "fe42175eab018d2350a24a1877b405550332736fbd7842728710f58a3d49fee0",
+      "translationHash": "e5a1fada4bcf7667c12c6ebc2c1a1641f1da048b3869cb90785e94c989930ebe",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "evidence": "docs/translation-review/post/history-of-meta-facebook/review.json",
+      "evidenceHash": "aafbb72f15326dadd399e95be3a2864314af9f44dbb04d7db0ae7171b9570046"
+    },
+    "post/history-of-meta-facebook/index.ru.md": {
+      "source": "post/history-of-meta-facebook/index.md",
+      "sourceHash": "fe42175eab018d2350a24a1877b405550332736fbd7842728710f58a3d49fee0",
+      "translationHash": "7cce35b184d13411c880aa4846f9c8030e808a5350df383998b5bd1b89325547",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "evidence": "docs/translation-review/post/history-of-meta-facebook/review.json",
+      "evidenceHash": "e0fd1b34f51f2d3283cb1b6c3817dd0f67cbc30ce568837ba72cd029d1d6b7f3"
     }
   }
 }
