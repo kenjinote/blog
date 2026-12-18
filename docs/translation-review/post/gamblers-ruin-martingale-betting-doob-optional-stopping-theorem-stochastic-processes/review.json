@@ -11,28 +11,28 @@
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the English introduction and Chapter 1 (sections 1.1–1.3) with Japanese. Corrected an unsupported claim that casino table limits are specifically engineered to defeat Martingale, and corrected the expected wait for a ten-loss run from roughly 15 hours to about 32 hours at the stated 50 spins/hour assumption. Other chapters remain unreviewed."
+          "note": "Compared the English introduction and Chapters 1–2 with Japanese. Corrected an unsupported claim that casino table limits are specifically engineered to defeat Martingale, and corrected the expected wait for a ten-loss run from roughly 15 hours to about 32 hours at the stated 50 spins/hour assumption. Chapter 2's recurrence derivation and historical summary were checked; no meaning-changing mismatch was found. Chapters 3–7 remain unreviewed."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked the Chapter 1 use of Martingale cycle, bankroll, table limit, losing streak, and expected waiting time against the Japanese source. Review is limited to the introduction and Chapter 1."
+          "note": "Checked terminology in the introduction and Chapters 1–2, including gambler's ruin, absorbing barriers, first-step analysis, and the difference equation. Review remains limited to these sections."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Compared all eight Chapter 1 display equations in Japanese and English; they match exactly. Independently calculated q^10 for q=19/37 and E[T_10]=(1-q^10)/((1-q)q^10)=about 1,610 spins, or 32.2 hours at 50 spins/hour. The earlier 15-hour estimate was incorrect."
+          "note": "Compared all eight Chapter 1 display equations exactly. In Chapter 2, checked the 14 English display-math blocks against the Japanese derivation; the equations and probability conclusions agree, with Japanese including extra intermediate displays. Independently calculated q^10 for q=19/37 and E[T_10]=(1-q^10)/((1-q)q^10)=about 1,610 spins, or 32.2 hours at 50 spins/hour. The earlier 15-hour estimate was incorrect."
         },
         "code": {
           "status": "checked",
-          "note": "Compared the Chapter 1 Mermaid betting-cycle diagram with Japanese: the 8 directed transitions and outcome labels align. Static review only; visual rendering is pending. No executable code appears in this chapter."
+          "note": "Compared the Chapter 1 Mermaid betting-cycle diagram with Japanese: the 8 directed transitions and outcome labels align. Chapters 1–2 contain no executable code. Static diagram review only; visual rendering is pending."
         },
         "links": {
           "status": "not_applicable",
-          "note": "The reviewed introduction and Chapter 1 passage contain no links. References and links in Chapters 2–7 remain unaudited."
+          "note": "The reviewed introduction and Chapters 1–2 contain no links. References and links in Chapters 3–7 remain unaudited."
         }
       },
-      "summary": "Partial AI review of the English introduction and Chapter 1 against Japanese. Corrected the run-wait estimate and an unsupported table-limit claim. This does not constitute an article-level review.",
+      "summary": "Partial AI review of the English introduction and Chapters 1–2 against Japanese. Corrected the run-wait estimate and an unsupported table-limit claim. Chapter 2 formulas and historical summary were checked without finding a meaning-changing mismatch. This does not constitute an article-level review.",
       "limitations": [
-        "Chapters 2–7 have not been compared sentence by sentence.",
+        "Chapters 3–7 have not been compared sentence by sentence.",
         "The other 11 translated editions remain unreviewed; their structural headings show chapters 4–7 are absent and require expansion.",
         "References in later chapters and whole-article terminology remain unaudited.",
         "The Mermaid diagram was checked statically but not visually rendered; no full-site or deployed-page review was performed.",

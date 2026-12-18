@@ -44,6 +44,20 @@
       "sourceHash": "80b21c5d2958f75dcd832faefe348af8dfe17600e4ebb7fd33db2a8505bbdeea",
       "translationHash": "b39e734f094e9bdac65fa5cf0ed69020d2678e7ab82fb3e2fa154c6f5803846d"
     },
+    "chapter2_en": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "English Chapter 2 compared sentence by sentence with the Japanese source, including the setup, boundary conditions, recurrence derivation, both probability formulas, and the historical summary.",
+      "findings": [
+        "The equations and probability conclusions agree. English uses a more compact display for the geometric-difference recurrence and omits an intermediate displayed substitution that is stated in prose; this does not change the derivation or result.",
+        "The historical summary is shorter in English (it does not name Carcavi), but it retains the 1656 transmission date and does not reverse the source's chronology."
+      ],
+      "sourceHash": "80b21c5d2958f75dcd832faefe348af8dfe17600e4ebb7fd33db2a8505bbdeea",
+      "translationHash": "b39e734f094e9bdac65fa5cf0ed69020d2678e7ab82fb3e2fa154c6f5803846d",
+      "mathCheck": "Compared the 14 English display-math blocks with the corresponding Japanese derivation; equations and conclusions agree, with extra explanatory displays in Japanese.",
+      "links": "No links in Chapter 2; citations and references later in the article are not yet reviewed."
+    },
     "targeted_ost_es": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
