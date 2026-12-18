@@ -64,7 +64,7 @@ Untuk mencegah XSS, pendekatan pertahanan berlapis (Defense in Depth) sangat pen
 Langkah yang paling dasar dan penting adalah proses escape (encoding) yang mengubah input pengguna menjadi string yang tidak berbahaya saat menampilkannya di halaman web. Hal yang penting adalah memilih metode escape yang sesuai dengan **konteks (teks HTML, atribut HTML, di dalam JavaScript, di dalam CSS, di dalam URL, dll.)** tempat data tersebut dikeluarkan. Banyak framework web modern (React, Vue, Angular, dll.) melakukan HTML escape secara default, namun kehati-hatian tetap diperlukan.
 
 #### 2. Implementasi CSP (Content Security Policy)
-CSP adalah mekanisme pertahanan yang sangat kuat terhadap XSS yang menggunakan header HTTP untuk menentukan daftar putih (whitelist) sumber daya yang diizinkan untuk dimuat dan dijalankan oleh browser.
+CSP membatasi skrip dan sumber daya lain yang boleh dimuat atau dijalankan browser; ini merupakan lapisan pertahanan tambahan yang dapat membatasi dampak XSS.
 ```http
 Content-Security-Policy: default-src 'self'; script-src 'self' https://trusted.cdn.com;
 ```

@@ -64,7 +64,7 @@ DOM-based XSS 發生於用戶端JavaScript透過不安全的接收點處理不�
 最基本也是最重要的對策，就是在將使用者的輸入輸出到網頁時，進行轉換為無害字串的跳脫（編碼）處理。重點在於，必須根據資料輸出的**上下文（HTML 本文、HTML 屬性、JavaScript 內、CSS 內、URL 內等）**，選擇適當的跳脫方式。現代許多的 Web 框架（如 React, Vue, Angular 等）預設都會進行 HTML 跳脫，但仍需要多加留意。
 
 #### 2. 導入 CSP (Content Security Policy)
-CSP 是一種針對 XSS 非常強大的防禦機制，它在 HTTP 標頭中定義了瀏覽器允許載入及執行的資源白名單。
+CSP 會限制瀏覽器可載入或執行的指令碼及其他資源，是可降低 XSS 影響的額外防禦層。
 ```http
 Content-Security-Policy: default-src 'self'; script-src 'self' https://trusted.cdn.com;
 ```

@@ -64,7 +64,7 @@ Um XSS zu verhindern, ist ein mehrstufiger Verteidigungsansatz (Defense in Depth
 Die grundlegendste und wichtigste Maßnahme ist das Escaping (Encoding), das Benutzereingaben in harmlose Zeichenfolgen umwandelt, wenn sie auf einer Webseite ausgegeben werden. Wichtig ist, die geeignete Escaping-Methode abhängig vom **Kontext (HTML-Text, HTML-Attribute, in JavaScript, in CSS, in URLs usw.)**, in dem die Daten ausgegeben werden, auszuwählen. Viele moderne Web-Frameworks (React, Vue, Angular usw.) führen standardmäßig HTML-Escaping durch, aber dennoch ist Vorsicht geboten.
 
 #### 2. Einführung von CSP (Content Security Policy)
-CSP ist ein sehr starker Abwehrmechanismus gegen XSS, der eine Whitelist der Ressourcen definiert, die der Browser laden und ausführen darf, über HTTP-Header.
+CSP beschränkt, welche Skripte und anderen Ressourcen der Browser laden oder ausführen darf, und bildet so eine zusätzliche Schutzschicht, die die Auswirkungen von XSS begrenzen kann.
 ```http
 Content-Security-Policy: default-src 'self'; script-src 'self' https://trusted.cdn.com;
 ```

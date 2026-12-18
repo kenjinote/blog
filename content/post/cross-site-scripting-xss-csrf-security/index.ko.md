@@ -64,7 +64,7 @@ XSS를 방지하기 위해서는 심층 방어 (Defense in Depth) 접근 방식�
 가장 기본적이고 중요한 대책은 사용자로부터의 입력을 웹 페이지에 출력할 때 무해한 문자열로 변환하는 이스케이프(인코딩) 처리입니다. 중요한 것은 데이터가 출력되는 **컨텍스트(HTML 본문, HTML 속성, JavaScript 내부, CSS 내부, URL 내부 등)**에 따라 적절한 이스케이프 방식을 선택하는 것입니다. 현대의 많은 웹 프레임워크(React, Vue, Angular 등)는 기본적으로 HTML 이스케이프를 수행하지만, 그래도 주의가 필요합니다.
 
 #### 2. CSP (Content Security Policy) 도입
-CSP는 XSS에 대한 매우 강력한 방어 메커니즘으로, 브라우저가 로드 및 실행을 허용하는 리소스의 화이트리스트를 HTTP 헤더로 정의합니다.
+CSP는 브라우저가 불러오거나 실행할 수 있는 스크립트와 기타 리소스를 제한하여 XSS의 영향을 줄이는 추가 방어 계층을 제공합니다.
 ```http
 Content-Security-Policy: default-src 'self'; script-src 'self' https://trusted.cdn.com;
 ```

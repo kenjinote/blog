@@ -64,7 +64,7 @@ Para prevenir o XSS, uma abordagem de Defesa em Profundidade (Defense in Depth) 
 A medida mais fundamental e importante é o processamento de escape (codificação) que converte a entrada do usuário em strings inofensivas ao emiti-la em uma página da Web. O importante é escolher o método de escape apropriado de acordo com o **contexto (corpo HTML, atributos HTML, dentro de JavaScript, dentro de CSS, dentro de URL, etc.)** onde os dados são gerados. Muitos frameworks da web modernos (React, Vue, Angular, etc.) realizam escape de HTML por padrão, mas ainda requerem atenção.
 
 #### 2. Introdução de CSP (Content Security Policy)
-O CSP é um mecanismo de defesa muito poderoso contra XSS, definindo no cabeçalho HTTP uma lista branca (whitelist) de recursos que o navegador está autorizado a carregar e executar.
+O CSP restringe quais scripts e outros recursos o navegador pode carregar ou executar, acrescentando uma camada de defesa que pode limitar o impacto do XSS.
 ```http
 Content-Security-Policy: default-src 'self'; script-src 'self' https://trusted.cdn.com;
 ```

@@ -64,7 +64,7 @@ Pour prévenir le XSS, une approche de défense en profondeur (Defense in Depth)
 La mesure la plus fondamentale et importante est le processus d'échappement (encodage) qui convertit les entrées de l'utilisateur en chaînes inoffensives lors de leur affichage sur une page Web. Ce qui est important, c'est de choisir la méthode d'échappement appropriée en fonction du **contexte où les données sont affichées (corps HTML, attributs HTML, dans du JavaScript, dans du CSS, dans une URL, etc.)**. De nombreux frameworks Web modernes (React, Vue, Angular, etc.) effectuent un échappement HTML par défaut, mais la prudence reste de mise.
 
 #### 2. Introduction de la CSP (Content Security Policy)
-La CSP est un mécanisme de défense très puissant contre le XSS, définissant une liste blanche de ressources que le navigateur est autorisé à charger et exécuter, via les en-têtes HTTP.
+La CSP limite les scripts et autres ressources que le navigateur peut charger ou exécuter ; elle constitue une couche de défense supplémentaire qui peut réduire l’impact du XSS.
 ```http
 Content-Security-Policy: default-src 'self'; script-src 'self' https://trusted.cdn.com;
 ```
