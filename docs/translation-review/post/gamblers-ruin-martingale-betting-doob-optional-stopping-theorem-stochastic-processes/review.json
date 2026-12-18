@@ -463,6 +463,49 @@
         "UK Board of Banking Supervision, Barings inquiry: https://www.gov.uk/government/publications/report-into-the-collapse-of-barings-bank",
         "U.S. President’s Working Group, LTCM report: https://home.treasury.gov/system/files/236/hedgfund.pdf"
       ]
+    },
+    "post/gamblers-ruin-martingale-betting-doob-optional-stopping-theorem-stochastic-processes/index.ar.md": {
+      "source": "post/gamblers-ruin-martingale-betting-doob-optional-stopping-theorem-stochastic-processes/index.ja.md",
+      "sourceHash": "b6016fabe4e441acc02a78d10cfcda369c381451634fd0faa4831b08521f610e",
+      "translationHash": "6e48565efefef4259a894db3da6640388ce40fd3a0b6c05b015ef8c45569d7b3",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the Arabic introduction and Chapters 1–7 with Japanese. Corrected Charles Wells’s history; all 12 non-English editions now have the full chapter structure, while other review limitations remain."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Arabic terminology for the Martingale betting system versus martingale process, gambler’s ruin, stopping time, filtration, uniform integrability, FTAP, and Kelly."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Rechecked roulette run-wait/tail values, roulette probabilities, gambler’s-ruin recurrence, OST assumptions, duration/Wald formulas, synthesis table, and Kelly result under stated assumptions."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code. Both Mermaid diagrams and math notation checked statically and in generated HTML; no browser visual rendering."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "No direct hyperlinks in the Arabic article. Barings and LTCM claims checked against official UK and U.S. reports; deployed links were not checked."
+        }
+      },
+      "summary": "AI section-by-section review of the Arabic introduction and Chapters 1–7 against Japanese. Corrected the Wells history, checked roulette waiting calculations, formulas, and theorem assumptions, and generated the Arabic route. Scope remains incomplete pending editorial, visual, integration, and publication checks.",
+      "limitations": [
+        "AI reviewer; no native-language editor sign-off.",
+        "Mermaid diagrams checked statically, not visually rendered.",
+        "Full-site Hugo build did not complete due high memory use.",
+        "No deployed-page or accessibility verification.",
+        "This record covers one article and one language only; remaining sitewide article reviews are outstanding."
+      ],
+      "referencesChecked": [
+        "UK Board of Banking Supervision, Barings inquiry: https://www.gov.uk/government/publications/report-into-the-collapse-of-barings-bank",
+        "U.S. President’s Working Group, LTCM report: https://home.treasury.gov/system/files/236/hedgfund.pdf"
+      ]
     }
   }
 }
