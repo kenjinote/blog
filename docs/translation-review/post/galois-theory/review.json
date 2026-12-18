@@ -198,6 +198,68 @@
           "No browser visual, accessibility, RTL, or deployed-page review was performed."
         ]
       }
+    },
+    "post/galois-theory/index.fr.md": {
+      "source": "post/galois-theory/index.md",
+      "sourceHash": "39f1f48c68650dd092329dd28b0cb7b9b4166b3f46fad4557356f2e29e21a540",
+      "translationHash": "403d8f4e33b9f0282163b39603f5217ba05b2d88ca02cd274a4bc8dfbbca7e75",
+      "reviewedAt": "2026-12-18",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Targeted comparison corrected the scope of the general S_n claim, solvable-group factors, Galois-correspondence conditions, and finite-field application wording. Not a sentence-by-sentence review."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked French terminology in revised passages for Galois group, normal subgroup, quotient group, solvability, field extension, and splitting field; other terminology remains unchecked."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked a != 0 for the quadratic formula, subnormal series with abelian factors, finite Galois correspondence, and generic-polynomial versus specific-polynomial distinction. A5/S5 argument checked against cited university notes; remaining claims not fully verified."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code appears in the article. Mermaid diagrams were not independently validated."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked retained French links and added Euler and cryptography-history links. Existing Abel, Cauchy and Galois links point to French routes; remaining links were not audited sentence by sentence."
+        }
+      },
+      "summary": "Partial AI review. Corrected mathematical overgeneralizations in the Japanese source and French edition and checked principal internal links. The French edition remains scope-incomplete.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native French editor has signed off.",
+        "Targeted technical review only; the article was not compared sentence by sentence.",
+        "Historical claims and other unreviewed passages remain unverified.",
+        "Mermaid diagrams were not independently validated; no browser visual or deployed-page review was performed."
+      ],
+      "sources": [
+        {
+          "title": "MIT lecture notes on Galois theory and solvable groups",
+          "url": "https://math.mit.edu/classes/18.095/2015IAP/lecture10/lect_notes.pdf"
+        },
+        {
+          "title": "MIT notes: Number Fields and Galois Theory",
+          "url": "https://math.mit.edu/research/highschool/primes/circle/documents/2021/Choe_Rastogi.pdf"
+        },
+        {
+          "title": "MIT PRIMES: Galois Theory and the Insolvability of the Quintic",
+          "url": "https://math.mit.edu/research/highschool/primes/materials/2022/May/6-1-Guo-Lee-Seetharaman.pdf"
+        }
+      ],
+      "buildVerification": {
+        "command": "hugo --contentDir .tmp/fuzz-review/content --destination .tmp/galois-review/public --minify",
+        "hugoVersion": "v0.139.0 extended",
+        "exitCode": 0,
+        "generatedFrenchArticlePage": true,
+        "renderedChecks": "The French route was generated. Decoded HTML contains the characteristic-zero, subnormal-series, finite-Galois-extension and generic-polynomial clarifications; Euler, Abel, Cauchy, and cryptography-history routes are present.",
+        "warnings": [
+          "Article-only build warns about absent search/archive/JSON home layouts and untranslated Portuguese UI strings.",
+          "No browser visual, accessibility, or deployed-page review was performed."
+        ]
+      }
     }
   }
 }

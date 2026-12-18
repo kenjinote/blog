@@ -32106,7 +32106,17 @@
       "translationHash": "0b8e2bf50c5692f79da754cc2c8fea62c650d169a8c83807850373e6d6b4a1c3",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/galois-theory/review.json",
-      "evidenceHash": "19a174665fcd7e9d6fd80d3d676606eec317273bcedbb7f2c385d4e2dab4e1ca",
+      "evidenceHash": "19a174665fcd7e9d6fd80d3d676606eec317273bcedbb7f2c385d4e2dab4e1ca"
+    },
+    "post/galois-theory/index.fr.md": {
+      "source": "post/galois-theory/index.md",
+      "reviewedAt": "2026-12-18",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "39f1f48c68650dd092329dd28b0cb7b9b4166b3f46fad4557356f2e29e21a540",
+      "translationHash": "403d8f4e33b9f0282163b39603f5217ba05b2d88ca02cd274a4bc8dfbbca7e75",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/galois-theory/review.json",
+      "evidenceHash": "c419418017294c41bbe289c582242e8ecf679194fd4d4b31cb7c7b60917048c7",
       "scopeIncomplete": true
     }
   }
