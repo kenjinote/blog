@@ -93,6 +93,20 @@
         "code": "not_applicable",
         "links": "targeted_checked"
       }
+    },
+    "post/galois-theory/index.ko.md": {
+      "reviewedAt": "2026-12-18",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "39f1f48c68650dd092329dd28b0cb7b9b4166b3f46fad4557356f2e29e21a540",
+      "translationHash": "b5899c4fac21e0e82892d1890e79ae027a91f541c9fe48ef22472cc37d02f08f",
+      "status": "scope_incomplete",
+      "checks": {
+        "meaning": "targeted_checked",
+        "terminology": "targeted_checked",
+        "mathematics": "targeted_checked",
+        "code": "not_applicable",
+        "links": "targeted_checked"
+      }
     }
   },
   "findings": [
@@ -105,7 +119,8 @@
     "The solvable-group definition now specifies a subnormal series with each term normal in the next and abelian factor groups; the source, Arabic, German, and English editions agree on this condition.",
     "French edition corrected the general-versus-specific polynomial distinction, subnormal-series definition, finite Galois correspondence, and finite-field applications; relevant French links were added.",
     "Hindi edition corrected the quadratic-formula condition, solvable-group definition, finite Galois correspondence, general-versus-specific polynomial distinction, and finite-field application wording; principal Hindi routes were checked.",
-    "Indonesian edition corrected the quadratic-formula condition, solvable-group definition, finite Galois correspondence, general-versus-specific polynomial distinction, and finite-field application wording; principal Indonesian routes were checked."
+    "Indonesian edition corrected the quadratic-formula condition, solvable-group definition, finite Galois correspondence, general-versus-specific polynomial distinction, and finite-field application wording; principal Indonesian routes were checked.",
+    "Korean edition corrected the quadratic-formula condition, solvable-group definition, finite Galois correspondence, general-versus-specific polynomial distinction, and finite-field application wording; retained Galois and Liouville routes were checked."
   ],
   "integration": {
     "status": "workspace_changes_pending_commit_and_push"
@@ -123,11 +138,11 @@
     "Complete sentence-by-sentence English comparison, verify remaining historical claims and mathematics, and obtain native English proofreading.",
     "Complete sentence-by-sentence French comparison, verify remaining historical claims and mathematics, and obtain native French proofreading.",
     "Complete sentence-by-sentence Hindi comparison, verify remaining historical claims and mathematics, and obtain native Hindi proofreading.",
-    "Complete sentence-by-sentence Indonesian comparison, verify remaining historical claims and mathematics, and obtain native Indonesian proofreading."
+    "Complete sentence-by-sentence Indonesian comparison, verify remaining historical claims and mathematics, and obtain native Indonesian proofreading.",
+    "Complete sentence-by-sentence Korean comparison, verify remaining historical claims and mathematics, and obtain native Korean proofreading."
   ],
   "remainingLanguages": [
     "es",
-    "ko",
     "pt",
     "ru",
     "zh-cn",
