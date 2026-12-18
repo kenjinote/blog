@@ -32264,11 +32264,10 @@
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "sourceHash": "d11713e6a131913d3d536372bfeb5c0ac64071b0c45e243765d535c419c37d25",
-      "translationHash": "fe90bb96d499e6714a36c1322e836b591cc30feab606445f3b7562ce967a8f17",
+      "translationHash": "631fce774ccc79cf4843d98e85a3cfeed8ea31471dd7e4a54464f73b75e5eeeb",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/galois/review.json",
-      "evidenceHash": "054d186c1fd6bae8783e296ec6ca9d1670c5b6c430b9c0db77a7305dd959e2ad",
-      "scopeIncomplete": true
+      "evidenceHash": "5c3d25ec56b778bad81a78e5127475a2871d61a74db8d587b4d71fe005ad9aea"
     },
     "post/galois/index.id.md": {
       "source": "post/galois/index.md",
