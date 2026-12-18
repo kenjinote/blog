@@ -667,6 +667,80 @@
           "As rotas globais /author/ e /pt/privacy/ ficaram fora do conjunto. O Mermaid não foi validado visualmente; não houve build total nem verificação após publicação."
         ]
       }
+    },
+    "post/galois/index.ru.md": {
+      "source": "post/galois/index.md",
+      "sourceHash": "d11713e6a131913d3d536372bfeb5c0ac64071b0c45e243765d535c419c37d25",
+      "translationHash": "8958b2f396a8948d49fafc93bc2cc9108e49281b2878ae5a88b42aa26d315fcd",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "При целевом сопоставлении японского оригинала и русского перевода исправлены хронология экзаменов, обстоятельства смерти отца, история представления работ, неопределенность обстоятельств дуэли, рассказ о записи на полях, анекдот о последних словах и границы утверждения об общем многочлене. Весь текст еще не сопоставлен предложение за предложением."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Проверена терминология для разрешимости в радикалах, полей характеристики ноль, поля разложения, конечного расширения Галуа, соответствия Галуа и общего многочлена; остальные разделы еще требуют проверки."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Проверены критерий разрешимости в характеристике ноль, соответствие Галуа для конечного расширения с Gal(L/M), различие общего многочлена и конкретного многочлена, а также неразрешимость S5."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code appears. The Mermaid correspondence diagram is present but has not been parsed or visually rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "В целевом Hugo-build сгенерированы семь русских ссылок на страницы Галуа, теории Галуа, Лежандра, Коши, Абеля, Лиувилля и групп/колец/полей. Общие ссылки /author/ и /ru/privacy/ и внешние URL не проверялись."
+        }
+      },
+      "summary": "Частичная проверка ИИ. В японском оригинале и русском переводе исправлены проверенные исторические преувеличения и основные математические условия; также сгенерированы основные связанные страницы на русском. Полная проверка перевода не завершена.",
+      "limitations": [
+        "Проверяющий — Codex (ИИ); носитель русского языка не подтверждал текст.",
+        "Проверены только отдельные фрагменты; полное сопоставление статьи предложение за предложением не выполнено.",
+        "Другие исторические детали и внешние URL не проверялись.",
+        "Диаграмма Mermaid не была разобрана или визуально отрисована; полная сборка сайта и проверка опубликованных страниц не выполнялись."
+      ],
+      "sources": [
+        {
+          "title": "MacTutor History of Mathematics: Évariste Galois biography",
+          "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Galois/"
+        },
+        {
+          "title": "T. Rothman, “Genius and Biographers: The Fictionalization of Évariste Galois,” American Mathematical Monthly 89 (1982)",
+          "url": "https://bpb-us-e1.wpmucdn.com/sites.tufts.edu/dist/8/3572/files/2015/11/rothman.pdf"
+        },
+        {
+          "title": "MIT lecture notes on Galois theory and solvable groups",
+          "url": "https://math.mit.edu/classes/18.095/2015IAP/lecture10/lect_notes.pdf"
+        },
+        {
+          "title": "MIT notes: Number Fields and Galois Theory",
+          "url": "https://math.mit.edu/research/highschool/primes/circle/documents/2021/Choe_Rastogi.pdf"
+        }
+      ],
+      "buildVerification": {
+        "command": "hugo --contentDir .tmp/galois-bio-ru-content --destination .tmp/galois-bio-ru-review/public --minify",
+        "hugoVersion": "v0.139.0 extended",
+        "exitCode": 0,
+        "generatedReviewedRoutes": [
+          "/ru/p/galois/",
+          "/ru/p/galois-theory/",
+          "/ru/p/legendre/",
+          "/ru/p/cauchy/",
+          "/ru/p/abel/",
+          "/ru/p/liouville/",
+          "/ru/p/groups-rings-and-fields/"
+        ],
+        "renderedChecks": "Статья о Галуа и все семь связанных русских страниц сгенерированы. Сборка завершилась; отсутствующие макеты в ограниченной сборке и непереведенные строки интерфейса на португальском вызвали предупреждения.",
+        "warnings": [
+          "В сборке только выбранных статей отсутствуют макеты search/archive/JSON и некоторые строки интерфейса на португальском.",
+          "Общие маршруты /author/ и /ru/privacy/ не входили в ограниченную сборку. Визуальная проверка Mermaid, полная сборка и проверка опубликованной версии не выполнялись."
+        ]
+      }
     }
   }
 }
