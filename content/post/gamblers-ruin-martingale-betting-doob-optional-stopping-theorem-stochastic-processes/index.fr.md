@@ -30,7 +30,7 @@ Puisque la probabilité de perdre éternellement est nulle ($\lim_{k \to \infty}
 
 ## 1. Le piège du capital fini et le « rouleau compresseur » de Taleb
 
-Dans le monde réel, tout joueur dispose d'un capital fini $B$ et tout casino impose une mise maximale (*table limit*). Si le joueur peut supporter au plus $K$ défaites consécutives, son capital total engagé est :
+En pratique, le capital d’un joueur est fini et une table peut imposer une mise maximale. Pour illustrer cet effet, supposons une table de roulette avec une mise minimale de $1$ dollar et maximale de $1 000$ dollars. Dans cet exemple, la limite borne le nombre de doublements possibles. Pour supporter jusqu’à $K$ défaites consécutives, il faut un capital total de :
 
 $$B_K = \sum_{j=0}^{K-1} 2^j = 2^K - 1$$
 

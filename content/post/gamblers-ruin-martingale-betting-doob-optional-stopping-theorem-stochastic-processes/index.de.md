@@ -30,7 +30,7 @@ Da die Wahrscheinlichkeit, für immer zu verlieren, gegen Null strebt ($\lim_{k 
 
 ## 1. Die Falle des endlichen Kapitals und Talebs „Dampfwalze“
 
-In der Realität besitzt jeder Spieler nur ein endliches Kapital $B$, und jedes Casino setzt ein striktes Tischlimit. Kann der Spieler maximal $K$ aufeinanderfolgende Verluste verkraften, benötigt er ein Gesamtkapital von:
+In der Praxis ist das Kapital eines Spielers endlich; ein Tisch kann außerdem einen Höchsteinsatz festlegen. Zur Veranschaulichung nehmen wir einen Roulette-Tisch mit $1$ Dollar Mindesteinsatz und $1.000$ Dollar Höchsteinsatz an. In diesem Beispiel begrenzt das Tischlimit die Zahl möglicher Verdopplungen. Um bis zu $K$ aufeinanderfolgende Verluste abzudecken, benötigt der Spieler insgesamt:
 
 $$B_K = \sum_{j=0}^{K-1} 2^j = 2^K - 1$$
 

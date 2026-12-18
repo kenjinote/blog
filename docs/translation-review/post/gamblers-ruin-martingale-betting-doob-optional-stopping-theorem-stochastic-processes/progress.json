@@ -1,0 +1,121 @@
+{
+  "version": 1,
+  "article": "post/gamblers-ruin-martingale-betting-doob-optional-stopping-theorem-stochastic-processes",
+  "updatedAt": "2026-12-19",
+  "reviewer": "Codex (AI)",
+  "status": "partial_review_incomplete_scope",
+  "source": {
+    "file": "post/gamblers-ruin-martingale-betting-doob-optional-stopping-theorem-stochastic-processes/index.ja.md",
+    "hash": "80b21c5d2958f75dcd832faefe348af8dfe17600e4ebb7fd33db2a8505bbdeea"
+  },
+  "structuralAudit": {
+    "method": "Compared top-level Markdown headings and Chapter 1 display-equation counts; this is a coverage screen, not a full translation review.",
+    "sourceTopLevelSections": 8,
+    "translationTopLevelSections": {
+      "en": 8,
+      "ar": 4,
+      "de": 4,
+      "es": 4,
+      "fr": 4,
+      "hi": 4,
+      "id": 4,
+      "ko": 4,
+      "pt": 4,
+      "ru": 4,
+      "zh-cn": 4,
+      "zh-tw": 4
+    },
+    "findings": [
+      "English has the same 8 top-level sections as Japanese.",
+      "All other 11 translations have only 4 top-level sections (introduction plus Chapters 1–3); Chapters 4–7 are structurally absent.",
+      "Japanese and English contain 8 display equations in Chapter 1. Each of the other 11 translations contains only 2 display equations there.",
+      "Chapter 1 contains a Mermaid flowchart in all 13 editions; its 8 directed edges were counted, but only Japanese and English labels were compared semantically."
+    ]
+  },
+  "sectionReviews": {
+    "chapter1_en": {
+      "reviewedAt": "2026-12-19",
+      "scope": "English introduction and Chapter 1 sections 1.1–1.3 compared against the Japanese source, including all 8 displayed equations and the chapter’s Mermaid flowchart.",
+      "findings": [
+        "The table-limit paragraph added an unsupported claim that casinos specifically design limits to cap Martingale progression; the Japanese source and English edition now frame the limit as an illustrative example.",
+        "The reported 10-loss expected waiting time was corrected from roughly 15 hours to about 32 hours at 50 spins/hour.",
+        "Chapter 1 equations match exactly between Japanese and English."
+      ],
+      "sourceHash": "80b21c5d2958f75dcd832faefe348af8dfe17600e4ebb7fd33db2a8505bbdeea",
+      "translationHash": "b39e734f094e9bdac65fa5cf0ed69020d2678e7ab82fb3e2fa154c6f5803846d"
+    }
+  },
+  "targetedEdits": {
+    "ja": "Corrected the table-limit framing and ten-loss expected-wait estimate.",
+    "en": "Aligned the table-limit explanation with the source and corrected the expected-wait estimate.",
+    "de": "Changed the universal casino table-limit claim to a qualified example.",
+    "fr": "Changed the universal casino table-limit claim to a qualified example.",
+    "ko": "Changed the universal casino table-limit claim to a qualified example.",
+    "zh-cn": "Changed the universal casino table-limit claim to a qualified example.",
+    "zh-tw": "Changed the universal casino table-limit claim to a qualified example."
+  },
+  "translations": {
+    "post/gamblers-ruin-martingale-betting-doob-optional-stopping-theorem-stochastic-processes/index.en.md": {
+      "status": "scope_incomplete"
+    },
+    "post/gamblers-ruin-martingale-betting-doob-optional-stopping-theorem-stochastic-processes/index.ar.md": {
+      "status": "unreviewed"
+    },
+    "post/gamblers-ruin-martingale-betting-doob-optional-stopping-theorem-stochastic-processes/index.de.md": {
+      "status": "unreviewed"
+    },
+    "post/gamblers-ruin-martingale-betting-doob-optional-stopping-theorem-stochastic-processes/index.es.md": {
+      "status": "unreviewed"
+    },
+    "post/gamblers-ruin-martingale-betting-doob-optional-stopping-theorem-stochastic-processes/index.fr.md": {
+      "status": "unreviewed"
+    },
+    "post/gamblers-ruin-martingale-betting-doob-optional-stopping-theorem-stochastic-processes/index.hi.md": {
+      "status": "unreviewed"
+    },
+    "post/gamblers-ruin-martingale-betting-doob-optional-stopping-theorem-stochastic-processes/index.id.md": {
+      "status": "unreviewed"
+    },
+    "post/gamblers-ruin-martingale-betting-doob-optional-stopping-theorem-stochastic-processes/index.ko.md": {
+      "status": "unreviewed"
+    },
+    "post/gamblers-ruin-martingale-betting-doob-optional-stopping-theorem-stochastic-processes/index.pt.md": {
+      "status": "unreviewed"
+    },
+    "post/gamblers-ruin-martingale-betting-doob-optional-stopping-theorem-stochastic-processes/index.ru.md": {
+      "status": "unreviewed"
+    },
+    "post/gamblers-ruin-martingale-betting-doob-optional-stopping-theorem-stochastic-processes/index.zh-cn.md": {
+      "status": "unreviewed"
+    },
+    "post/gamblers-ruin-martingale-betting-doob-optional-stopping-theorem-stochastic-processes/index.zh-tw.md": {
+      "status": "unreviewed"
+    }
+  },
+  "build": {
+    "command": "hugo --contentDir .tmp/martingale-review-20261219/content --destination .tmp/martingale-review-20261219/public",
+    "hugoVersion": "v0.139.0 extended",
+    "exitCode": 0,
+    "generatedArticlePages": 13,
+    "renderedChecks": "All 13 localized routes generated; corrected estimate appears in Japanese and English HTML.",
+    "warnings": [
+      "Article-only build warns about missing search, archives and JSON home layouts.",
+      "Portuguese theme translation warnings remain.",
+      "No browser visual, full-site, assistive-technology or deployed-page review was performed."
+    ]
+  },
+  "integration": {
+    "status": "review_branch_unpublished",
+    "note": "The article and partial-review evidence are committed on codex/review-all-translations; this is not a production deployment."
+  },
+  "publication": {
+    "status": "not_published",
+    "postPublicationChecks": "Pending integration into publication branch, deployment, and deployed-page verification."
+  },
+  "remaining": [
+    "Complete English Chapters 2–7 sentence-level review.",
+    "Expand and review the missing Chapters 4–7 in each of the 11 non-English translations.",
+    "Review all formulas, examples, diagrams, terminology, and links in every edition.",
+    "Run full-site integration and post-publication checks."
+  ]
+}

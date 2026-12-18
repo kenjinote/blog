@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/gamblers-ruin-martingale-betting-doob-optional-stopping-theorem-stochastic-processes/index.en.md": {
+      "source": "post/gamblers-ruin-martingale-betting-doob-optional-stopping-theorem-stochastic-processes/index.ja.md",
+      "sourceHash": "80b21c5d2958f75dcd832faefe348af8dfe17600e4ebb7fd33db2a8505bbdeea",
+      "translationHash": "b39e734f094e9bdac65fa5cf0ed69020d2678e7ab82fb3e2fa154c6f5803846d",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the English introduction and Chapter 1 (sections 1.1–1.3) with Japanese. Corrected an unsupported claim that casino table limits are specifically engineered to defeat Martingale, and corrected the expected wait for a ten-loss run from roughly 15 hours to about 32 hours at the stated 50 spins/hour assumption. Other chapters remain unreviewed."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the Chapter 1 use of Martingale cycle, bankroll, table limit, losing streak, and expected waiting time against the Japanese source. Review is limited to the introduction and Chapter 1."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all eight Chapter 1 display equations in Japanese and English; they match exactly. Independently calculated q^10 for q=19/37 and E[T_10]=(1-q^10)/((1-q)q^10)=about 1,610 spins, or 32.2 hours at 50 spins/hour. The earlier 15-hour estimate was incorrect."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the Chapter 1 Mermaid betting-cycle diagram with Japanese: the 8 directed transitions and outcome labels align. Static review only; visual rendering is pending. No executable code appears in this chapter."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "The reviewed introduction and Chapter 1 passage contain no links. References and links in Chapters 2–7 remain unaudited."
+        }
+      },
+      "summary": "Partial AI review of the English introduction and Chapter 1 against Japanese. Corrected the run-wait estimate and an unsupported table-limit claim. This does not constitute an article-level review.",
+      "limitations": [
+        "Chapters 2–7 have not been compared sentence by sentence.",
+        "The other 11 translated editions remain unreviewed; their structural headings show chapters 4–7 are absent and require expansion.",
+        "References in later chapters and whole-article terminology remain unaudited.",
+        "The Mermaid diagram was checked statically but not visually rendered; no full-site or deployed-page review was performed.",
+        "Reviewer is AI; no native-language editor has signed off."
+      ]
+    }
+  }
+}

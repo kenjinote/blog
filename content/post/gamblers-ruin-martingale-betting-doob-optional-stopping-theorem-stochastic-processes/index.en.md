@@ -66,7 +66,7 @@ The seductive claim that the Martingale doubling strategy yields $+\$1$ with pro
 1. <strong>Infinite Bankroll ($B = \infty$)</strong>: The gambler possesses unlimited capital and credit to keep doubling through any losing streak of arbitrary length.
 2. <strong>No Table Limit ($M_{\max} = \infty$)</strong>: The casino willingly accepts wagers of arbitrary size $\$2^{k-1} \to \infty$.
 
-In the physical and financial universe, neither infinity exists. Every human being, corporation, and sovereign wealth fund operates under a strictly finite capital constraint, and every casino on Earth enforces a strict <strong>Table Limit</strong> (for instance, a minimum bet of $\$1$ and a maximum bet of $\$1,000$). Casino operators do not post maximum bet signs merely out of conservatism; the ratio between the table maximum and minimum is specifically engineered to cap the maximum number of consecutive doublings $K$ at around $7$ to $10$ steps.
+In practice, a gambler has finite capital, and a table may impose a maximum wager. To illustrate the effect, suppose a roulette table has a $\$1$ minimum and a $\$1,000$ maximum bet. In this example, the table limit bounds how many consecutive doublings are possible; the example does not imply that casino limits are specifically designed to target the Martingale strategy.
 
 Suppose a gambler has enough total capital (or table-limit headroom) to sustain at most <strong>$K$ consecutive bets</strong> in a single Martingale cycle. To place the $K$-th wager of $b_K = 2^{K-1}$ after losing the first $K - 1$ bets, the gambler must possess a <strong>total cumulative bankroll $B_K$</strong> equal to:
 
@@ -84,7 +84,7 @@ Let us examine how violently the required bet size $b_k = 2^{k-1}$ and total com
 | $k = 20$ | $\$524,288$ | $\$1,048,575$ | $+\$1$ | $0.000095\%$ ($1$ in $1.05\text{M}$) | $0.000163\%$ ($1$ in $614,327$) |
 | $k = 30$ | $\$536,870,912$ | $\$1,073,741,823$ | $+\$1$ | $9.31 \times 10^{-10}$ | $2.09 \times 10^{-9}$ |
 
-The arithmetic is unforgiving. Merely to survive up to $K = 10$ rounds, you must put $\$1,023$ on the line to chase a $+\$1$ reward—and in European Roulette, a 10-spin losing streak occurs once every $784$ cycles (roughly once every 15 hours of play). To survive $K = 20$ consecutive losses, you must risk over <strong>$\$1.048\text{ million}$</strong> to win a single dollar!
+The arithmetic is unforgiving. To reach the $K = 10$ wager ($\$512$), the gambler needs $\$1,023$ in capital. In European roulette, the probability of ten consecutive losses in one cycle is $q^{10} = (19/37)^{10} \approx 0.1276\%$, or about one in $784$ cycles. At $50$ spins per hour, the expected waiting time until a run of ten consecutive losses first occurs is $\mathbb{E}[T_{10}] = \frac{1-q^{10}}{(1-q)q^{10}} \approx 1{,}610$ spins, or about $32$ hours. This is an expectation, not a regular interval. To survive $K = 20$ consecutive losses, you must risk over <strong>$\$1.048\text{ million}$</strong> to win a single dollar!
 
 ### 1.2 Exact Expected Value of a Single Cycle Under Finite Capacity $K$
 
