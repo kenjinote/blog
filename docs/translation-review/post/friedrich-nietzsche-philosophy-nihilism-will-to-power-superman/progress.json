@@ -130,8 +130,9 @@
       "reviewedAt": "2026-12-19",
       "scope": "Targeted cross-language comparison of Schopenhauer/self-preservation and perspectivism/no-facts passages where present; not a full chapter or article review.",
       "localesChanged": [
-        "en",
+        "ar",
         "de",
+        "en",
         "es",
         "fr",
         "hi",
@@ -142,13 +143,12 @@
         "zh-cn",
         "zh-tw"
       ],
-      "pendingLocales": [
-        "ar"
-      ],
+      "pendingLocales": [],
       "findings": [
         "Corrected the Japanese BGE §13 quotation to “indirect and most frequent”; aligned English and Chinese versions.",
         "Removed Darwinian “survival of the fittest” conflation from English, Spanish, Hindi, Korean, Portuguese, and Russian summaries.",
-        "Added the 1880s unpublished-notebook provenance and the interpretive-priority debate for the “no facts” formulation."
+        "Added the 1880s unpublished-notebook provenance and the interpretive-priority debate for the “no facts” formulation.",
+        "Corrected the Arabic Chapter 4 summary: removed the Darwinian comparison, aligned self-preservation with BGE §13, and added notebook provenance and the interpretive caveat."
       ],
       "sources": [
         "https://www.gutenberg.org/files/4363/4363-h/4363-h.htm",

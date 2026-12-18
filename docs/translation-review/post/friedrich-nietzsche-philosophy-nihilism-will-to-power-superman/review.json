@@ -316,18 +316,18 @@
     "post/friedrich-nietzsche-philosophy-nihilism-will-to-power-superman/index.ar.md": {
       "source": "post/friedrich-nietzsche-philosophy-nihilism-will-to-power-superman/index.ja.md",
       "sourceHash": "531cbdbadea3d630d3bcdf8d50f0734731172a8961033068e9be72770190871d",
-      "translationHash": "5c81a7053261df3ae92caf4c2cf900cb84f57dd33050aec30c87242d64e6f8ee",
+      "translationHash": "7fcf8ed59bf72fbd6f40351827984c55fd4dae7d658d84b36747686dd8517bed",
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Targeted comparison corrected “two centuries” to the source’s two millennia, specified Nietzsche’s extraordinary professorship before a doctoral dissertation, narrowed the slave-morality wording from general inability to act to inability to retaliate directly, corrected the “no absolute facts” paraphrase to the source claim about facts and interpretations, and clarified eternal recurrence as the same life returning in the same sequence. Added omitted sections on the two artistic drives and major works, with aligned reception and contemporary chapters. This is not a full sentence-level review. The Arabic Chapter 4 summary was not changed in this pass; sentence-level comparison remains pending."
+          "note": "Targeted comparison corrected “two centuries” to the source’s two millennia, specified Nietzsche’s extraordinary professorship before a doctoral dissertation, narrowed the slave-morality wording from general inability to act to inability to retaliate directly, corrected the “no absolute facts” paraphrase to the source claim about facts and interpretations, and clarified eternal recurrence as the same life returning in the same sequence. Added omitted sections on the two artistic drives and major works, with aligned reception and contemporary chapters. This is not a full sentence-level review. The Arabic Chapter 4 summary was not changed in this pass; sentence-level comparison remains pending. Chapter 4 Arabic summary compared with the Japanese section: removed the Darwin comparison absent from the source and aligned the account of self-preservation with BGE §13."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked Arabic terms for master/slave morality, ضغينة / Ressentiment, الإرادة إلى القوة, المنظورية, النزعتين الأبولونية والديونيسية, مبدأ التفرّد, العود الأبدي, حب القدر, and الإنسان الأعلى; aligned description terminology with the body. Chapter 4 terminology was checked only in the targeted passages described above; other sections remain unreviewed."
+          "note": "Checked Arabic terms for master/slave morality, ضغينة / Ressentiment, الإرادة إلى القوة, المنظورية, النزعتين الأبولونية والديونيسية, مبدأ التفرّد, العود الأبدي, حب القدر, and الإنسان الأعلى; aligned description terminology with the body. Chapter 4 terminology was checked only in the targeted passages described above; other sections remain unreviewed. The Arabic terms for will to power, self-preservation, and perspectivism were checked in the targeted Chapter 4 passage; other sections remain unreviewed."
         },
         "mathematics": {
           "status": "not_applicable",
@@ -339,17 +339,18 @@
         },
         "links": {
           "status": "not_applicable",
-          "note": "No Markdown links are present in this edition."
+          "note": "No Markdown links are present in this edition. Opened and checked the primary BGE §13 text and SEP source added to the Arabic Chapter 4 passage; other article links remain unaudited."
         }
       },
-      "summary": "Partial AI review. Corrected semantic and terminology issues, added Arabic sections corresponding to source chapters 7 and 8, and aligned reception and contemporary material with chapters 9 and 10. The Arabic edition remains scope-incomplete relative to the Japanese source. Targeted Chapter 4 comparison on 2026-12-19 corrected source-alignment issues where present; this remains a partial review, not an article-complete approval.",
+      "summary": "Partial AI review. Corrected semantic and terminology issues, added Arabic sections corresponding to source chapters 7 and 8, and aligned reception and contemporary material with chapters 9 and 10. The Arabic edition remains scope-incomplete relative to the Japanese source. Targeted Chapter 4 comparison on 2026-12-19 corrected source-alignment issues where present; this remains a partial review, not an article-complete approval. Compared the Arabic Chapter 4 summary with the Japanese source on 2026-12-19; removed the unsupported Darwinian “survival of the fittest” framing, aligned the self-preservation point with BGE §13, and added notebook provenance and the interpretive caveat for the perspectivism formulation. This remains a targeted partial review.",
       "limitations": [
         "Reviewer was Codex (AI); no native Arabic editor has signed off.",
         "This was a targeted semantic and terminology pass, not a complete sentence-by-sentence comparison.",
         "The Arabic edition still omits many source sub-sections, quotations, examples, and details.",
         "Mermaid syntax, right-to-left rendering, and visual appearance were not checked in a browser.",
         "No assistive-technology or deployed-page review has been performed.",
-        "This update covers only targeted Chapter 4 passages and is not a full sentence-by-sentence review of the article. Chapter-level omissions outside this scope, remaining terminology, diagrams/rendering, most links, whole-site integration, and publication checks remain pending."
+        "This update covers only targeted Chapter 4 passages and is not a full sentence-by-sentence review of the article. Chapter-level omissions outside this scope, remaining terminology, diagrams/rendering, most links, whole-site integration, and publication checks remain pending.",
+        "This update reviews only the targeted Arabic Chapter 4 summary; it does not complete the Arabic article review, RTL/browser review, or diagram rendering check."
       ],
       "sources": [
         {
