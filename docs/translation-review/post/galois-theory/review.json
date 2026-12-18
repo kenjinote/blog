@@ -163,15 +163,15 @@
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Targeted comparison corrected the scope of the general S_n claim, solvable-group factors, conditions on Galois correspondence, and finite-field application wording. Not a sentence-by-sentence review."
+          "note": "Compared all 6 major sections and 5 subsections paragraph by paragraph with the Japanese source, including the mathematical explanations. The principal formulas and claims were checked against the cited university notes; historical claims still need independent verification."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked English terminology in revised passages for Galois group, normal subgroup, quotient group, solvability, field extension, and splitting field; other terminology remains unchecked."
+          "note": "Reviewed English terminology across the article for polynomial roots, Galois groups, solvability by radicals, subnormal series, quotient groups, fields, and the Galois correspondence. No native English editor has signed off."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Checked the quadratic-formula condition a != 0, normal series with each term normal in the next and abelian factor groups, finite Galois correspondence, and generic-polynomial versus specific-polynomial distinction. A5/S5 argument checked against cited university notes; remaining mathematical claims are not all verified."
+          "note": "Checked the quadratic formula condition a != 0, solvability criterion over characteristic zero, subnormal-series definition, finite Galois correspondence and Gal(L/M), generic-polynomial distinction, A5/S5 argument, and field diagram labels. Remaining historical claims are not fully verified."
         },
         "code": {
           "status": "not_applicable",
@@ -179,7 +179,7 @@
         },
         "links": {
           "status": "checked",
-          "note": "Checked retained English internal links, added Euler and linked the cryptography statement to the history-of-cryptography article. Other links were not audited sentence by sentence."
+          "note": "Verified the eight unique English article links: each has a corresponding index.en.md and was generated in the targeted Hugo build. Site-wide /author/ and /en/privacy/ links were not included in that article-bundle build; external URLs were not audited."
         }
       },
       "summary": "Partial AI review. Corrected mathematical overgeneralizations in the Japanese source and English edition and checked key internal links. The English edition remains scope-incomplete.",
@@ -204,28 +204,24 @@
         }
       ],
       "buildVerification": {
-        "command": "hugo --contentDir .tmp/fuzz-review/content --destination .tmp/galois-diagrams-review/public --minify",
+        "command": "hugo --contentDir .tmp/fuzz-review/content --destination .tmp/galois-en-link-review/public --minify",
         "hugoVersion": "v0.139.0 extended",
         "exitCode": 0,
         "generatedReviewedRoutes": [
-          "/p/galois-theory/",
-          "/ar/p/galois-theory/",
-          "/de/p/galois-theory/",
           "/en/p/galois-theory/",
-          "/es/p/galois-theory/",
-          "/fr/p/galois-theory/",
-          "/hi/p/galois-theory/",
-          "/id/p/galois-theory/",
-          "/ko/p/galois-theory/",
-          "/pt/p/galois-theory/",
-          "/ru/p/galois-theory/",
-          "/zh-cn/p/galois-theory/",
-          "/zh-tw/p/galois-theory/"
+          "/en/p/galois/",
+          "/en/p/euler/",
+          "/en/p/lagrange/",
+          "/en/p/abel/",
+          "/en/p/cauchy/",
+          "/en/p/liouville/",
+          "/en/p/history-of-cryptography-enigma-to-rsa/"
         ],
-        "renderedChecks": "Decoded HTML for all 13 generated routes contains the consistent E–M–K field chain, with E corresponding to {e}, M to H, and K to G. The Japanese, Arabic, German, English, Spanish, French, Hindi, Indonesian, Korean, Portuguese, Russian, Simplified Chinese, and Traditional Chinese routes were checked.",
+        "renderedChecks": "The Japanese and English articles each have 6 major sections, 5 subsections, and 38 non-code paragraphs. Decoded HTML for all eight English article routes exists. The Galois correspondence graph labels and field-to-subgroup arrows are structurally consistent.",
         "warnings": [
-          "Article-only build warns about absent search/archive/JSON home layouts and untranslated Portuguese UI strings.",
-          "Mermaid.js visual rendering, accessibility, RTL/browser, and deployed-page review were not performed."
+          "The targeted article-bundle build omits site-wide /author/ and /en/privacy/ pages.",
+          "A full-site Hugo build was stopped after the Hugo process reached approximately 6.8 GB working set; full-site integration and deployed-page checks remain pending.",
+          "No English native editor or browser visual review was involved."
         ]
       }
     },

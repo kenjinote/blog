@@ -196,10 +196,12 @@
     "Traditional Chinese edition corrected the quadratic-formula condition, solvable-group definition, finite Galois correspondence, general-versus-specific polynomial distinction, and finite-field application wording; principal Traditional Chinese routes were checked.",
     "Russian edition corrected the quadratic-formula condition, solvable-group definition, finite Galois correspondence, general-versus-specific polynomial distinction, and finite-field application wording; the retained Russian Galois route was checked.",
     "Spanish edition corrected the quadratic-formula condition, solvable-group definition, finite Galois correspondence, general-versus-specific polynomial distinction, and finite-field application wording; principal Spanish routes were checked.",
-    "Corrected the Galois-correspondence diagram in the Japanese source and all 12 translations so the extension field is E, the base field is K, and each field corresponds to its intended subgroup; all 13 generated pages preserve the same graph structure."
+    "Corrected the Galois-correspondence diagram in the Japanese source and all 12 translations so the extension field is E, the base field is K, and each field corresponds to its intended subgroup; all 13 generated pages preserve the same graph structure.",
+    "English prose was compared paragraph by paragraph across all 6 sections and 5 subsections; all eight unique English article links resolve to source files and generated routes. Two site-wide navigation links were outside the targeted build."
   ],
   "integration": {
-    "status": "diagram_fix_built_and_locale_routes_verified"
+    "status": "article_bundle_build_passed_full_site_build_stopped_resource_limit",
+    "fullSiteBuild": "Stopped after the Hugo process reached approximately 6.8 GB working set; global integration and deployed-page checks remain pending."
   },
   "publication": {
     "status": "not_published",
