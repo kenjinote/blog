@@ -741,6 +741,80 @@
           "Общие маршруты /author/ и /ru/privacy/ не входили в ограниченную сборку. Визуальная проверка Mermaid, полная сборка и проверка опубликованной версии не выполнялись."
         ]
       }
+    },
+    "post/galois/index.zh-cn.md": {
+      "source": "post/galois/index.md",
+      "sourceHash": "d11713e6a131913d3d536372bfeb5c0ac64071b0c45e243765d535c419c37d25",
+      "translationHash": "a6086bec36ce9ff2f36eae1bfdee7dad30dc26a5ceb18c9ae9a2d05f9656b717",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "针对日文原文与简体中文版进行了重点对照，修正了考试时间线、父亲自杀的背景、论文提交经过、决斗的不确定性、手稿边注故事、遗言轶事及一般多项式结论的适用范围。全文逐句核对尚未完成。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "核对了根式可解、特征为零的域、分裂域、有限伽罗瓦扩张、伽罗瓦对应和一般多项式等术语；其他部分仍待核查。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "核对了特征零下的可解性判据、带有 Gal(L/M) 的有限伽罗瓦对应、一般多项式与具体多项式的区别，以及 S5 不可解。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code appears. The Mermaid correspondence diagram is present but has not been parsed or visually rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "定向 Hugo 构建生成了通往伽罗瓦、伽罗瓦理论、勒让德、柯西、阿贝尔、刘维尔以及群环域的七个简体中文页面。全站 /author/、/zh-cn/privacy/ 路径及外部 URL 未审计。"
+        }
+      },
+      "summary": "AI 部分校阅：在日文原文和简体中文版中修正了已核实的历史过度陈述与关键数学条件，并检查了主要简体中文文章路径。全文校阅尚未完成。",
+      "limitations": [
+        "校阅者为 Codex（AI）；尚无简体中文母语编辑确认。",
+        "仅核对重点段落；全文逐句对照仍未完成。",
+        "其他历史细节及外部 URL 尚未验证。",
+        "Mermaid 图未解析或进行视觉渲染；未执行全站构建或发布后页面检查。"
+      ],
+      "sources": [
+        {
+          "title": "MacTutor History of Mathematics: Évariste Galois biography",
+          "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Galois/"
+        },
+        {
+          "title": "T. Rothman, “Genius and Biographers: The Fictionalization of Évariste Galois,” American Mathematical Monthly 89 (1982)",
+          "url": "https://bpb-us-e1.wpmucdn.com/sites.tufts.edu/dist/8/3572/files/2015/11/rothman.pdf"
+        },
+        {
+          "title": "MIT lecture notes on Galois theory and solvable groups",
+          "url": "https://math.mit.edu/classes/18.095/2015IAP/lecture10/lect_notes.pdf"
+        },
+        {
+          "title": "MIT notes: Number Fields and Galois Theory",
+          "url": "https://math.mit.edu/research/highschool/primes/circle/documents/2021/Choe_Rastogi.pdf"
+        }
+      ],
+      "buildVerification": {
+        "command": "hugo --contentDir .tmp/galois-bio-zh-cn-content --destination .tmp/galois-bio-zh-cn-review/public --minify",
+        "hugoVersion": "v0.139.0 extended",
+        "exitCode": 0,
+        "generatedReviewedRoutes": [
+          "/zh-cn/p/galois/",
+          "/zh-cn/p/galois-theory/",
+          "/zh-cn/p/legendre/",
+          "/zh-cn/p/cauchy/",
+          "/zh-cn/p/abel/",
+          "/zh-cn/p/liouville/",
+          "/zh-cn/p/groups-rings-and-fields/"
+        ],
+        "renderedChecks": "伽罗瓦文章及其链接的七个简体中文文章路径均已生成。构建成功；部分文章构建缺少布局以及葡萄牙语界面翻译产生警告。",
+        "warnings": [
+          "仅构建部分文章时，search/archive/JSON 首页布局缺失，并提示葡萄牙语界面字符串未翻译。",
+          "全站 /author/ 和 /zh-cn/privacy/ 路径不在此次构建范围内。未做 Mermaid 视觉检查、全站构建或发布后检查。"
+        ]
+      }
     }
   }
 }

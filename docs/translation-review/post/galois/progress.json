@@ -149,6 +149,20 @@
         "code": "not_applicable",
         "links": "targeted_checked"
       }
+    },
+    "post/galois/index.zh-cn.md": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "d11713e6a131913d3d536372bfeb5c0ac64071b0c45e243765d535c419c37d25",
+      "translationHash": "a6086bec36ce9ff2f36eae1bfdee7dad30dc26a5ceb18c9ae9a2d05f9656b717",
+      "status": "scope_incomplete",
+      "checks": {
+        "meaning": "targeted_checked",
+        "terminology": "targeted_checked",
+        "mathematics": "targeted_checked",
+        "code": "not_applicable",
+        "links": "targeted_checked"
+      }
     }
   },
   "findings": [
@@ -161,7 +175,6 @@
     "English edition received the same historical and mathematical scope corrections as the Arabic edition; seven linked English article routes were generated and checked."
   ],
   "remainingLanguages": [
-    "zh-cn",
     "zh-tw"
   ],
   "remaining": [
@@ -178,10 +191,11 @@
     "Complete a sentence-by-sentence Indonesian-to-Japanese comparison and verify remaining historical details and external links.",
     "Complete a sentence-by-sentence Korean-to-Japanese comparison and verify remaining historical details and external links.",
     "Complete a sentence-by-sentence Portuguese-to-Japanese comparison and verify remaining historical details and external links.",
-    "Complete a sentence-by-sentence Russian-to-Japanese comparison and verify remaining historical details and external links."
+    "Complete a sentence-by-sentence Russian-to-Japanese comparison and verify remaining historical details and external links.",
+    "Complete a sentence-by-sentence Simplified Chinese-to-Japanese comparison and verify remaining historical details and external links."
   ],
   "integration": {
-    "status": "targeted_arabic_english_german_spanish_french_hindi_indonesian_korean_portuguese_and_russian_article_link_bundle_builds_passed"
+    "status": "targeted_arabic_english_german_spanish_french_hindi_indonesian_korean_portuguese_russian_and_simplified_chinese_article_link_bundle_builds_passed"
   },
   "publication": {
     "status": "not_published",
