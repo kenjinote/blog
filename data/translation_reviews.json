@@ -32273,6 +32273,17 @@
       "evidence": "docs/translation-review/post/galois/review.json",
       "evidenceHash": "054d186c1fd6bae8783e296ec6ca9d1670c5b6c430b9c0db77a7305dd959e2ad",
       "scopeIncomplete": true
+    },
+    "post/galois/index.id.md": {
+      "source": "post/galois/index.md",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "d11713e6a131913d3d536372bfeb5c0ac64071b0c45e243765d535c419c37d25",
+      "translationHash": "df564cd1788726d95d129334c32ca6081efe544d66c8b61e885b30c73d0caa69",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/galois/review.json",
+      "evidenceHash": "b8bd82a9ff8196b9ece686df902953c56e5d302a72d698a6246d5869d098000f",
+      "scopeIncomplete": true
     }
   }
 }

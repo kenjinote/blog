@@ -445,6 +445,80 @@
           "Site-wide /author/ and /hi/privacy/ routes were outside the targeted bundle. No Mermaid.js visual, full-site, or deployed-page review was performed."
         ]
       }
+    },
+    "post/galois/index.id.md": {
+      "source": "post/galois/index.md",
+      "sourceHash": "d11713e6a131913d3d536372bfeb5c0ac64071b0c45e243765d535c419c37d25",
+      "translationHash": "df564cd1788726d95d129334c32ca6081efe544d66c8b61e885b30c73d0caa69",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Perbandingan Jepang–Indonesia terarah memperbaiki kronologi ujian, konteks kematian ayah, pengajuan makalah, ketidakpastian duel, kisah catatan pinggir, anekdot kata-kata terakhir, dan batas klaim polinomial umum. Seluruh artikel belum dibandingkan kalimat demi kalimat."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Memeriksa istilah Indonesia untuk penyelesaian dengan radikal, medan berkarakteristik nol, medan pemisah, ekstensi Galois hingga, korespondensi Galois, dan polinomial umum; bagian lain belum diperiksa."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Memeriksa kriteria karakteristik nol, korespondensi Galois hingga dengan Gal(L/M), perbedaan polinomial generik dan polinomial tertentu, serta ketakterselesaian S5."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code appears. The Mermaid correspondence diagram is present but has not been parsed or visually rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Tujuh tautan artikel bahasa Indonesia ke Galois, teori Galois, Legendre, Cauchy, Abel, Liouville, dan grup/cincin/medan dihasilkan dalam build Hugo terarah. Tautan global /author/ dan /id/privacy/ serta URL eksternal belum diaudit."
+        }
+      },
+      "summary": "Tinjauan AI parsial. Pernyataan sejarah berlebihan yang telah diverifikasi dan kondisi matematika utama diperbaiki dalam sumber Jepang dan edisi Indonesia; rute artikel utama juga diperiksa. Edisi Indonesia masih belum ditinjau sepenuhnya.",
+      "limitations": [
+        "Peninjau adalah Codex (AI); belum ada persetujuan editor penutur asli bahasa Indonesia.",
+        "Hanya bagian tertentu yang dibandingkan; perbandingan kalimat demi kalimat seluruh artikel masih diperlukan.",
+        "Detail sejarah lain dan URL eksternal belum diverifikasi.",
+        "Diagram Mermaid belum diurai atau dirender secara visual; build penuh dan pemeriksaan halaman terbit belum dilakukan."
+      ],
+      "sources": [
+        {
+          "title": "MacTutor History of Mathematics: Évariste Galois biography",
+          "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Galois/"
+        },
+        {
+          "title": "T. Rothman, “Genius and Biographers: The Fictionalization of Évariste Galois,” American Mathematical Monthly 89 (1982)",
+          "url": "https://bpb-us-e1.wpmucdn.com/sites.tufts.edu/dist/8/3572/files/2015/11/rothman.pdf"
+        },
+        {
+          "title": "MIT lecture notes on Galois theory and solvable groups",
+          "url": "https://math.mit.edu/classes/18.095/2015IAP/lecture10/lect_notes.pdf"
+        },
+        {
+          "title": "MIT notes: Number Fields and Galois Theory",
+          "url": "https://math.mit.edu/research/highschool/primes/circle/documents/2021/Choe_Rastogi.pdf"
+        }
+      ],
+      "buildVerification": {
+        "command": "hugo --contentDir .tmp/galois-bio-id-content --destination .tmp/galois-bio-id-review/public --minify",
+        "hugoVersion": "v0.139.0 extended",
+        "exitCode": 0,
+        "generatedReviewedRoutes": [
+          "/id/p/galois/",
+          "/id/p/galois-theory/",
+          "/id/p/legendre/",
+          "/id/p/cauchy/",
+          "/id/p/abel/",
+          "/id/p/liouville/",
+          "/id/p/groups-rings-and-fields/"
+        ],
+        "renderedChecks": "Artikel Galois dan ketujuh rute artikel bahasa Indonesia yang ditautkan berhasil dibuat. Build selesai; layout build artikel saja dan terjemahan UI bahasa Portugis yang hilang menghasilkan peringatan.",
+        "warnings": [
+          "Build artikel saja memberi peringatan untuk layout search/archive/JSON yang tidak tersedia dan string UI Portugis yang belum diterjemahkan.",
+          "Rute global /author/ dan /id/privacy/ tidak termasuk bundle terarah. Mermaid tidak ditinjau secara visual; build penuh dan halaman terbit belum diperiksa."
+        ]
+      }
     }
   }
 }

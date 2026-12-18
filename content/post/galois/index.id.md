@@ -8,7 +8,7 @@ categories: ["mathematics", "biography"]
 tags: ["Teori Galois", "Aljabar", "Teori Grup", "Sejarah"]
 ---
 
-Dalam sejarah matematika, hanya sedikit yang menjalani kehidupan yang begitu dramatis dan tragis seperti [Évariste Galois](https://kenji.blog/id/p/galois/) (1811–1832). Pemuda Prancis ini, yang kehilangan nyawanya dalam duel pada usia muda 20 tahun, meletakkan dasar bagi teori luar biasa yang pada dasarnya akan mengubah matematika selanjutnya dalam sebuah surat yang ditulis pada malam kematiannya. Dalam artikel ini, kita menyelami lebih dalam kehidupan Galois yang bergejolak dan warisan terbesarnya, **Teori [Galois](https://kenji.blog/id/p/galois/)**.
+Dalam sejarah matematika, hanya sedikit yang menjalani kehidupan sedramatis dan setragis [Évariste Galois](https://kenji.blog/id/p/galois/) (1811–1832). Pemuda Prancis ini meninggal dalam duel pada usia 20 tahun. Dalam surat yang ditulis pada malam sebelum duel, ia merangkum gagasan matematika yang telah dikerjakannya dan kemudian menjadi bagian dari teori yang menyandang namanya. Artikel ini membahas kehidupannya yang bergejolak dan warisan terbesarnya, **Teori Galois**.
 
 ## 1. Kehidupan yang Bergejolak: Semangat dan Frustrasi
 
@@ -22,7 +22,7 @@ Kehidupan sekolah di lycée membosankan baginya, tetapi hidupnya berubah total p
 
 [Galois](https://kenji.blog/id/p/galois/) sangat ingin masuk ke École Polytechnique, institusi akademik tertinggi tempat berkumpulnya matematikawan terbaik di Prancis saat itu. Namun, ia **gagal dalam ujian masuk dua kali**.
 
-Kegagalan pertama karena kurang persiapan, tetapi yang kedua lebih tragis. Legenda mengatakan bahwa penguji tidak dapat memahami intuisi matematika [Galois](https://kenji.blog/id/p/galois/) yang dalam, dan [Galois](https://kenji.blog/id/p/galois/) yang kesal melempar penghapus papan tulis (atau lap) ke arah penguji. Yang memperburuk keadaan, tepat sebelum percobaan kedua ini, ia menderita tragedi bunuh diri ayah tercintanya setelah terjerat dalam konspirasi politik.
+Galois gagal dalam ujian masuk pada 1828 dan kembali gagal pada 1829. Kisah yang sering diceritakan bahwa ia melempar penghapus papan tulis kepada penguji belum terkonfirmasi. Tidak lama sebelum ujian kedua, ayahnya bunuh diri setelah imam setempat menyebarkan tulisan fitnah tentang dirinya; tidak ada bukti bahwa peristiwa itu disebabkan konspirasi politik.
 
 Pada akhirnya, ia mendaftar di École Normale, yang dianggap selangkah di bawah École Polytechnique.
 
@@ -30,9 +30,9 @@ Pada akhirnya, ia mendaftar di École Normale, yang dianggap selangkah di bawah 
 
 [Galois](https://kenji.blog/id/p/galois/) merangkum penemuan matematikanya ke dalam makalah dan menyerahkannya ke Akademi Sains Prancis. Namun, serangkaian peristiwa malang pun terjadi.
 
-Makalah pertama yang diserahkan jatuh ke tangan matematikawan hebat [Cauchy](https://kenji.blog/id/p/cauchy/), yang menghilangkannya (atau, seperti yang dikatakan beberapa orang, mengembalikannya dengan menyarankan agar [Galois](https://kenji.blog/id/p/galois/) memasukkannya ke dalam makalah lain). Makalah berikutnya dikirim ke Fourier, tetapi Fourier meninggal mendadak tak lama kemudian, dan makalah itu pun hilang lagi.
+Makalah pertamanya sampai kepada [Cauchy](https://kenji.blog/id/p/cauchy/), yang menyarankan agar Galois merevisi dan menggabungkannya dengan makalah lain. Pada 1830, Galois mengajukan makalah untuk hadiah Akademi; setelah Fourier meninggal, naskah itu tidak ditemukan. Pada 1831, Poisson menilai makalah lain yang lebih panjang. Ia menganggap argumennya belum cukup jelas dan berkembang, tetapi mendorong Galois untuk menyajikan uraian yang lebih lengkap.
 
-Makalah ketiga yang diserahkan ditinjau oleh Poisson tetapi ditolak dengan alasan bahwa "buktinya tidak jelas dan tidak dapat dipahami." Teori [Galois](https://kenji.blog/id/p/galois/) begitu melampaui zamannya sehingga matematikawan sezamannya tidak dapat memahami nilai sebenarnya.
+Penolakan Poisson tidak membuktikan bahwa ia gagal memahami nilai teori tersebut: ia menilai argumennya belum cukup jelas dan berkembang, lalu mendorong Galois untuk memberikan uraian yang lebih lengkap.
 
 ### Aktivisme Politik dan Pemenjaraan
 
@@ -42,21 +42,21 @@ Setelah itu, ia bergabung dengan artileri Garda Nasional, tetapi karena aktivita
 
 ### Duel Fatal dan Wasiatnya
 
-Pada tahun 1832, [Galois](https://kenji.blog/id/p/galois/), yang dibebaskan bersyarat karena wabah kolera, jatuh cinta pada seorang wanita (Stéphanie-Félicie). Namun, karena hubungan asmara ini, ia ditantang berduel. Lawan dan alasan pasti duel tersebut masih diselimuti misteri hingga saat ini, dengan teori-teori mulai dari konspirasi politik hingga keterikatan romantis.
+Selama wabah kolera, Galois dipindahkan ke tempat perawatan dan bertemu Stéphanie-Félicie du Motel di sana. Pada 30 Mei 1832, ia terluka dalam sebuah duel. Keadaan pastinya tidak jelas; duel itu dikaitkan dengan Stéphanie, tetapi penjelasan yang lebih terperinci belum dapat dipastikan.
 
-Pada malam sebelum duel, dengan firasat akan kematiannya, [Galois](https://kenji.blog/id/p/galois/) menulis surat panjang kepada sahabat karibnya Auguste Chevalier, menuliskan penemuan matematikanya. Di margin surat itu, ia meninggalkan kata-kata yang memilukan, "Saya tidak punya waktu."
+Pada malam sebelum duel, Galois menulis kepada sahabatnya Auguste Chevalier dan merangkum beberapa gagasan matematika. Di tepi sebuah naskah, ia menulis bahwa masih ada bagian pembuktian yang perlu dilengkapi dan ia tidak punya waktu. Kisah bahwa ia menulis seluruh teorinya pada malam itu dilebih-lebihkan; ia telah mengerjakannya sebelumnya.
 
-Keesokan paginya, 30 Mei 1832, [Galois](https://kenji.blog/id/p/galois/) ditembak di perut dan meninggal keesokan harinya. Ia berusia 20 tahun. Kata-kata terakhirnya kepada adik laki-lakinya yang menangis adalah, "Jangan menangis. Aku butuh seluruh keberanianku untuk mati di usia dua puluh."
+Pada 30 Mei 1832, Galois ditembak di bagian perut dan meninggal keesokan harinya pada usia 20 tahun. Kata-kata yang sering dikisahkan sebagai ucapan terakhirnya kepada sang adik sebaiknya diperlakukan sebagai anekdot yang dituturkan kemudian.
 
 ## 2. Pencapaian Matematika: Apa itu Teori [Galois](https://kenji.blog/id/p/galois/)?
 
-Warisan terbesar [Galois](https://kenji.blog/id/p/galois/) adalah apa yang sekarang disebut **Teori [Galois](https://kenji.blog/id/p/galois/)**. Ini memberikan jawaban yang lengkap dan mendasar untuk masalah matematika yang sudah berlangsung lama: "Mengapa persamaan derajat 5 atau lebih tinggi tidak dapat diselesaikan secara aljabar?"
+Warisan terbesar Galois adalah apa yang kini disebut **Teori Galois**. Teori ini memberikan jawaban struktural tentang polinomial mana yang dapat diselesaikan dengan radikal. Polinomial umum berderajat 5 atau lebih tidak dapat diselesaikan dengan radikal, meskipun beberapa polinomial tertentu dengan derajat tersebut dapat diselesaikan.
 
 ### Akar Persamaan dan Simetri
 
 Ada "rumus kuadrat" yang terkenal untuk persamaan kuadrat. Persamaan kubik dan kuartik juga memiliki rumus akar, meskipun lebih kompleks (ditemukan oleh Cardano dan Ferrari). Namun, untuk persamaan kuintik, banyak matematikawan berjuang selama berabad-abad untuk menemukan rumus, tetapi tidak ada yang berhasil.
 
-Pada awal abad ke-19, Ruffini dan [Abel](https://kenji.blog/id/p/abel/) membuktikan bahwa "tidak ada rumus untuk persamaan umum derajat 5 atau lebih tinggi yang hanya menggunakan empat operasi aritmatika dasar dan ekstraksi akar (radikal)" (teorema [Abel](https://kenji.blog/id/p/abel/)-Ruffini). Namun, struktur yang lebih dalam seperti "Lalu persamaan macam apa yang bisa diselesaikan?" dan "Mengapa tidak bisa diselesaikan jika derajatnya 5 atau lebih tinggi?" tetap tidak dapat dijelaskan.
+Pada awal abad ke-19, Ruffini dan [Abel](https://kenji.blog/id/p/abel/) membuktikan bahwa tidak ada rumus radikal untuk polinomial umum berderajat 5 atau lebih (teorema Abel–Ruffini). Namun, pertanyaan struktural tentang polinomial mana yang dapat diselesaikan dengan radikal masih terbuka.
 
 [Galois](https://kenji.blog/id/p/galois/) berfokus pada **simetri** yang tersembunyi di balik akar persamaan. Dia mempertimbangkan kumpulan operasi yang mengubah akar-akarnya (yang kita sebut sebagai **grup** hari ini) dan menemukan bahwa menyelidiki struktur grup itu menentukan apakah suatu persamaan dapat diselesaikan.
 
@@ -67,7 +67,7 @@ Inti dari Teori [Galois](https://kenji.blog/id/p/galois/) terletak pada pembukti
 - **Lapangan (Field)**: Himpunan angka di mana empat operasi aritmatika dasar (penjumlahan, pengurangan, perkalian, pembagian) dapat dilakukan secara bebas. Ini mewakili perluasan ruang yang berisi koefisien dan akar suatu persamaan.
 - **Grup (Group)**: Kumpulan simetri atau transformasi. Ini mewakili struktur operasi (automorfisme) yang mengubah akar-akar persamaan.
 
-[Galois](https://kenji.blog/id/p/galois/) membuktikan bahwa terdapat korespondensi satu-ke-satu ( **korespondensi Galois** ) antara lapangan perantara dari perluasan lapangan yang berisi semua akar persamaan (perluasan Galois) dan subgrup dari grup [Galois](https://kenji.blog/id/p/galois/) yang mewakili simetri perluasan tersebut.
+Untuk perluasan Galois berhingga $L/K$, terdapat **korespondensi Galois** antara lapangan perantara $M$ dengan $K \subseteq M \subseteq L$ dan subgrup $H$ dari $\mathrm{Gal}(L/K)$. Lapangan $M$ berpadanan dengan subgrup $\mathrm{Gal}(L/M)$.
 
 Di bawah ini adalah diagram (Mermaid) yang menggambarkan korespondensi yang indah ini.
 
@@ -100,13 +100,13 @@ Seperti yang ditunjukkan diagram ini, lapangan yang membesar (dari bawah ke atas
 
 ### Kondisi Keterpecahan oleh Radikal
 
-[Galois](https://kenji.blog/id/p/galois/) mencirikan kondisi perlu dan cukup agar sebuah persamaan dapat diselesaikan dengan operasi aritmatika dasar dan radikal (dapat diselesaikan secara aljabar) sebagai sifat grup Galois-nya. Secara khusus, dia menunjukkan bahwa sebuah persamaan yang dapat diselesaikan ekuivalen dengan grup [Galois](https://kenji.blog/id/p/galois/)-nya sebagai **grup yang dapat diselesaikan** (Solvable group).
+Untuk polinomial di atas lapangan berkarakteristik nol, polinomial dapat diselesaikan dengan radikal jika dan hanya jika grup Galois dari lapangan pemisahnya merupakan **grup yang dapat diselesaikan**.
 
 $$
-\text{Persamaan dapat diselesaikan secara aljabar} \iff \text{Grup [Galois](https://kenji.blog/id/p/galois/) adalah grup yang dapat diselesaikan}
+\text{Polinomial di atas lapangan berkarakteristik nol dapat diselesaikan dengan radikal} \iff \text{grup Galois lapangan pemisahnya dapat diselesaikan}
 $$
 
-Grup [Galois](https://kenji.blog/id/p/galois/) dari persamaan umum berderajat $n$ adalah grup simetris $S_n$, yang merupakan kumpulan permutasi dari $n$ huruf. Fakta penting dalam teori grup adalah bahwa untuk $n \ge 5$, grup bolak-balik (alternating group) $A_n$, yang merupakan subgrup dari grup simetris $S_n$, menjadi **grup sederhana** (Simple group) dan non-komutatif. Dengan kata lain, grup simetris $S_n$ untuk $n \ge 5$ bukanlah grup yang dapat diselesaikan.
+Grup Galois dari polinomial umum berderajat $n$ dengan koefisien independen adalah grup simetris $S_n$, yang memuat semua permutasi dari $n$ akarnya. Polinomial tertentu dapat memiliki subgrup sejati dari $S_n$ sebagai grup Galois-nya. Untuk $n \ge 5$, grup alternasi $A_n$ adalah grup sederhana non-Abelian sehingga tidak dapat diselesaikan. Secara khusus, grup $S_5$ dari kuintik umum tidak dapat diselesaikan.
 
 Jadi, fakta bahwa "persamaan umum derajat 5 atau lebih tinggi tidak dapat diselesaikan secara aljabar" telah dibuktikan sepenuhnya dari perspektif struktur grup yang sangat jelas.
 
@@ -116,4 +116,4 @@ Setelah kematian [Galois](https://kenji.blog/id/p/galois/), surat-suratnya disim
 
 Konsep "grup" yang diperkenalkan oleh [Galois](https://kenji.blog/id/p/galois/) kemudian menjadi bahasa dasar bukan hanya untuk aljabar tetapi untuk semua bidang ilmiah, termasuk geometri, topologi, dan fisika (seperti fisika partikel dan kristalografi). Saat ini, aljabar abstrak, yang mempelajari sistem aljabar seperti "[grup, gelanggang, dan lapangan](/id/p/groups-rings-and-fields/)", telah menjadi salah satu pilar terpenting matematika modern.
 
-[Évariste Galois](https://kenji.blog/id/p/galois/) meninggal di usia muda, 20 tahun. Namun, pencapaian monumental yang ia capai selama hidupnya yang singkat belum pudar bahkan setelah hampir 200 tahun, dan terus memancarkan cahaya kuat yang menerangi kedalaman matematika modern. Kata-kata terakhirnya, "Saya tidak punya waktu," seakan sangat mengonfrontasi kita dengan ketidakterbatasan kecerdasan manusia dan singkatnya kehidupan.
+[Évariste Galois](https://kenji.blog/id/p/galois/) meninggal pada usia 20 tahun. Karyanya masih memengaruhi matematika modern hampir dua abad kemudian. Kalimat yang dikaitkan dengannya, "Saya tidak punya waktu," berasal dari kisah yang dituturkan kemudian dan sebaiknya dipahami sebagai anekdot.
