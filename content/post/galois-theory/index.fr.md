@@ -73,10 +73,10 @@ Pour étudier les racines d'un polynôme, on peut étendre un corps de base tel 
 ```mermaid
 graph LR
     subgraph "Extension de corps"
-        F["Corps d'extension E"]
+        E["Corps d'extension E"]
         M["Corps intermédiaire M"]
-        K["Corps de base F"]
-        F --- M
+        K["Corps de base K"]
+        E --- M
         M --- K
     end
     subgraph "Groupe de Galois"
@@ -86,7 +86,7 @@ graph LR
         I --- H
         H --- G
     end
-    F -.->|"Correspondance"| I
+    E -.->|"Correspondance"| I
     M -.->|"Correspondance"| H
     K -.->|"Correspondance"| G
 ```

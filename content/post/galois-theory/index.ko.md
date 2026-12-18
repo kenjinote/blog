@@ -75,10 +75,10 @@ graph TD
 ```mermaid
 graph LR
     subgraph "체의 확대"
-        F["확대체 E"]
+        E["확대체 E"]
         M["중간체 M"]
-        K["기초체 F"]
-        F --- M
+        K["기초체 K"]
+        E --- M
         M --- K
     end
     subgraph "갈루아 군"
@@ -88,7 +88,7 @@ graph LR
         I --- H
         H --- G
     end
-    F -.->|"대응"| I
+    E -.->|"대응"| I
     M -.->|"대응"| H
     K -.->|"대응"| G
 ```

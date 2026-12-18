@@ -75,10 +75,10 @@ Pada perluasan Galois berhingga $L/K$, terdapat korespondensi yang membalik inkl
 ```mermaid
 graph LR
     subgraph "Perluasan Lapangan"
-        F["Lapangan Perluasan E"]
+        E["Lapangan Perluasan E"]
         M["Lapangan Menengah M"]
-        K["Lapangan Dasar F"]
-        F --- M
+        K["Lapangan Dasar K"]
+        E --- M
         M --- K
     end
     subgraph "Grup Galois"
@@ -88,7 +88,7 @@ graph LR
         I --- H
         H --- G
     end
-    F -.->|"Korespondensi"| I
+    E -.->|"Korespondensi"| I
     M -.->|"Korespondensi"| H
     K -.->|"Korespondensi"| G
 ```

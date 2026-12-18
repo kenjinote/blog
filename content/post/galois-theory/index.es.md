@@ -75,10 +75,10 @@ En una extensión de Galois finita $L/K$, existe una correspondencia que inviert
 ```mermaid
 graph LR
     subgraph "Extensión de campos"
-        F["Campo de extensión E"]
+        E["Campo de extensión E"]
         M["Campo intermedio M"]
-        K["Campo base F"]
-        F --- M
+        K["Campo base K"]
+        E --- M
         M --- K
     end
     subgraph "Grupo de Galois"
@@ -88,7 +88,7 @@ graph LR
         I --- H
         H --- G
     end
-    F -.->|"Correspondencia"| I
+    E -.->|"Correspondencia"| I
     M -.->|"Correspondencia"| H
     K -.->|"Correspondencia"| G
 ```

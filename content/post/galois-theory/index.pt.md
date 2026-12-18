@@ -75,10 +75,10 @@ Em uma extensão de Galois finita $L/K$, há uma correspondência que inverte as
 ```mermaid
 graph LR
     subgraph "Extensão de corpos"
-        F["Corpo de extensão E"]
+        E["Corpo de extensão E"]
         M["Corpo intermediário M"]
-        K["Corpo base F"]
-        F --- M
+        K["Corpo base K"]
+        E --- M
         M --- K
     end
     subgraph "Grupo de Galois"
@@ -88,7 +88,7 @@ graph LR
         I --- H
         H --- G
     end
-    F -.->|"Correspondência"| I
+    E -.->|"Correspondência"| I
     M -.->|"Correspondência"| H
     K -.->|"Correspondência"| G
 ```

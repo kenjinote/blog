@@ -73,10 +73,10 @@ graph TD
 ```mermaid
 graph LR
     subgraph "体の拡大"
-        F["拡大体 E"]
+        E["拡大体 E"]
         M["中間体 M"]
-        K["基礎体 F"]
-        F --- M
+        K["基礎体 K"]
+        E --- M
         M --- K
     end
     subgraph "ガロア群"
@@ -86,7 +86,7 @@ graph LR
         I --- H
         H --- G
     end
-    F -.->|"対応"| I
+    E -.->|"対応"| I
     M -.->|"対応"| H
     K -.->|"対応"| G
 ```

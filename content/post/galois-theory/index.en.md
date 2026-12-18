@@ -73,10 +73,10 @@ To study the roots of a polynomial, we can extend a base field such as the ratio
 ```mermaid
 graph LR
     subgraph "Field Extension"
-        F["Extension Field E"]
+        E["Extension Field E"]
         M["Intermediate Field M"]
-        K["Base Field F"]
-        F --- M
+        K["Base Field K"]
+        E --- M
         M --- K
     end
     subgraph "Galois Group"
@@ -86,7 +86,7 @@ graph LR
         I --- H
         H --- G
     end
-    F -.->|"Correspondence"| I
+    E -.->|"Correspondence"| I
     M -.->|"Correspondence"| H
     K -.->|"Correspondence"| G
 ```

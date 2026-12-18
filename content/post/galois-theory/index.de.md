@@ -73,10 +73,10 @@ Zur Untersuchung der Wurzeln erweitert man einen Grundkörper wie den Körper de
 ```mermaid
 graph LR
     subgraph "Körpererweiterung"
-        F["Erweiterungskörper E"]
+        E["Erweiterungskörper E"]
         M["Zwischenkörper M"]
-        K["Grundkörper F"]
-        F --- M
+        K["Grundkörper K"]
+        E --- M
         M --- K
     end
     subgraph "Galoisgruppe"
@@ -86,7 +86,7 @@ graph LR
         I --- H
         H --- G
     end
-    F -.->|"Korrespondenz"| I
+    E -.->|"Korrespondenz"| I
     M -.->|"Korrespondenz"| H
     K -.->|"Korrespondenz"| G
 ```

@@ -75,10 +75,10 @@ graph TD
 ```mermaid
 graph LR
     subgraph "域的扩张"
-        F["扩张域 E"]
+        E["扩张域 E"]
         M["中间域 M"]
-        K["基础域 F"]
-        F --- M
+        K["基础域 K"]
+        E --- M
         M --- K
     end
     subgraph "伽罗瓦群"
@@ -88,7 +88,7 @@ graph LR
         I --- H
         H --- G
     end
-    F -.->|"对应"| I
+    E -.->|"对应"| I
     M -.->|"对应"| H
     K -.->|"对应"| G
 ```

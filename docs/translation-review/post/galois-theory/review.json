@@ -3,8 +3,8 @@
   "reviews": {
     "post/galois-theory/index.ar.md": {
       "source": "post/galois-theory/index.md",
-      "sourceHash": "39f1f48c68650dd092329dd28b0cb7b9b4166b3f46fad4557356f2e29e21a540",
-      "translationHash": "1326ec88bf1b28ea0e8b279c621cddc804a697fd442c42b61009f3ac656da058",
+      "sourceHash": "c65fafd304ef5ff7d10df59e1a871d6aa059df5da5750526f3ce3b913d8a0bb9",
+      "translationHash": "412c41d6a901e0751e228ca582767ed4dece61d2a27169ed2b22880b23f92b49",
       "reviewedAt": "2026-12-18",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
@@ -23,7 +23,7 @@
         },
         "code": {
           "status": "not_applicable",
-          "note": "No executable code appears in this article. Mermaid diagrams were not independently validated."
+          "note": "No executable code is present. The Mermaid graph labels, vertices, containment edges, and correspondence edges were checked structurally in all 13 editions. A Mermaid.js renderer/browser visual check was not performed."
         },
         "links": {
           "status": "checked",
@@ -35,7 +35,7 @@
         "Reviewer was Codex (AI); no native Arabic editor has signed off.",
         "Targeted technical review only; the article was not compared sentence by sentence.",
         "Historical claims about Galois, the full set of applications, and other unreviewed passages remain unverified.",
-        "Mermaid diagrams were not independently validated; no RTL/browser or deployed-page review was performed."
+        "Mermaid graphs were checked structurally in generated HTML, but were not rendered in a browser; no deployed-page review was performed."
       ],
       "sources": [
         {
@@ -52,25 +52,35 @@
         }
       ],
       "buildVerification": {
-        "command": "hugo --contentDir .tmp/fuzz-review/content --destination .tmp/galois-review/public --minify",
+        "command": "hugo --contentDir .tmp/fuzz-review/content --destination .tmp/galois-diagrams-review/public --minify",
         "hugoVersion": "v0.139.0 extended",
         "exitCode": 0,
         "generatedReviewedRoutes": [
+          "/p/galois-theory/",
           "/ar/p/galois-theory/",
           "/de/p/galois-theory/",
-          "/en/p/galois-theory/"
+          "/en/p/galois-theory/",
+          "/es/p/galois-theory/",
+          "/fr/p/galois-theory/",
+          "/hi/p/galois-theory/",
+          "/id/p/galois-theory/",
+          "/ko/p/galois-theory/",
+          "/pt/p/galois-theory/",
+          "/ru/p/galois-theory/",
+          "/zh-cn/p/galois-theory/",
+          "/zh-tw/p/galois-theory/"
         ],
-        "renderedChecks": "Decoded HTML for all three routes contains the revised solvable-group series, finite-Galois-extension condition, and generic-versus-specific polynomial distinction. German/Arabic contextual links and the English cryptography history link are present.",
+        "renderedChecks": "Decoded HTML for all 13 generated routes contains the consistent E–M–K field chain, with E corresponding to {e}, M to H, and K to G. The Japanese, Arabic, German, English, Spanish, French, Hindi, Indonesian, Korean, Portuguese, Russian, Simplified Chinese, and Traditional Chinese routes were checked.",
         "warnings": [
           "Article-only build warns about absent search/archive/JSON home layouts and untranslated Portuguese UI strings.",
-          "No browser visual, accessibility, RTL, or deployed-page review was performed."
+          "Mermaid.js visual rendering, accessibility, RTL/browser, and deployed-page review were not performed."
         ]
       }
     },
     "post/galois-theory/index.de.md": {
       "source": "post/galois-theory/index.md",
-      "sourceHash": "39f1f48c68650dd092329dd28b0cb7b9b4166b3f46fad4557356f2e29e21a540",
-      "translationHash": "0237406e0a9fc5684a6d3d6bbbd30a9551f939ff02d90c57eb98cd8c8bdddc25",
+      "sourceHash": "c65fafd304ef5ff7d10df59e1a871d6aa059df5da5750526f3ce3b913d8a0bb9",
+      "translationHash": "51775ccc9fe0c050ce24bca37898e0bcfb60a40bb460d583e4ed41c70fd47964",
       "reviewedAt": "2026-12-18",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
@@ -89,7 +99,7 @@
         },
         "code": {
           "status": "not_applicable",
-          "note": "No executable code appears in the article. Mermaid diagrams were not independently validated."
+          "note": "No executable code is present. The Mermaid graph labels, vertices, containment edges, and correspondence edges were checked structurally in all 13 editions. A Mermaid.js renderer/browser visual check was not performed."
         },
         "links": {
           "status": "checked",
@@ -101,7 +111,7 @@
         "Reviewer was Codex (AI); no native German editor has signed off.",
         "Targeted technical review only; the article was not compared sentence by sentence.",
         "Historical claims and other unreviewed passages remain unverified.",
-        "Mermaid diagrams were not independently validated; no browser visual or deployed-page review was performed."
+        "Mermaid graphs were checked structurally in generated HTML, but were not rendered in a browser; no deployed-page review was performed."
       ],
       "sources": [
         {
@@ -118,25 +128,35 @@
         }
       ],
       "buildVerification": {
-        "command": "hugo --contentDir .tmp/fuzz-review/content --destination .tmp/galois-review/public --minify",
+        "command": "hugo --contentDir .tmp/fuzz-review/content --destination .tmp/galois-diagrams-review/public --minify",
         "hugoVersion": "v0.139.0 extended",
         "exitCode": 0,
         "generatedReviewedRoutes": [
+          "/p/galois-theory/",
           "/ar/p/galois-theory/",
           "/de/p/galois-theory/",
-          "/en/p/galois-theory/"
+          "/en/p/galois-theory/",
+          "/es/p/galois-theory/",
+          "/fr/p/galois-theory/",
+          "/hi/p/galois-theory/",
+          "/id/p/galois-theory/",
+          "/ko/p/galois-theory/",
+          "/pt/p/galois-theory/",
+          "/ru/p/galois-theory/",
+          "/zh-cn/p/galois-theory/",
+          "/zh-tw/p/galois-theory/"
         ],
-        "renderedChecks": "Decoded HTML for all three routes contains the revised solvable-group series, finite-Galois-extension condition, and generic-versus-specific polynomial distinction. German/Arabic contextual links and the English cryptography history link are present.",
+        "renderedChecks": "Decoded HTML for all 13 generated routes contains the consistent E–M–K field chain, with E corresponding to {e}, M to H, and K to G. The Japanese, Arabic, German, English, Spanish, French, Hindi, Indonesian, Korean, Portuguese, Russian, Simplified Chinese, and Traditional Chinese routes were checked.",
         "warnings": [
           "Article-only build warns about absent search/archive/JSON home layouts and untranslated Portuguese UI strings.",
-          "No browser visual, accessibility, RTL, or deployed-page review was performed."
+          "Mermaid.js visual rendering, accessibility, RTL/browser, and deployed-page review were not performed."
         ]
       }
     },
     "post/galois-theory/index.en.md": {
       "source": "post/galois-theory/index.md",
-      "sourceHash": "39f1f48c68650dd092329dd28b0cb7b9b4166b3f46fad4557356f2e29e21a540",
-      "translationHash": "0b8e2bf50c5692f79da754cc2c8fea62c650d169a8c83807850373e6d6b4a1c3",
+      "sourceHash": "c65fafd304ef5ff7d10df59e1a871d6aa059df5da5750526f3ce3b913d8a0bb9",
+      "translationHash": "1cb6d45e92e89fc5e737e37357b04e9eae9da322f5a0543493faf43ca3ce7747",
       "reviewedAt": "2026-12-18",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
@@ -155,7 +175,7 @@
         },
         "code": {
           "status": "not_applicable",
-          "note": "No executable code appears in the article. Mermaid diagrams were not independently validated."
+          "note": "No executable code is present. The Mermaid graph labels, vertices, containment edges, and correspondence edges were checked structurally in all 13 editions. A Mermaid.js renderer/browser visual check was not performed."
         },
         "links": {
           "status": "checked",
@@ -167,7 +187,7 @@
         "Reviewer was Codex (AI); no native English editor has signed off.",
         "Targeted technical review only; the article was not compared sentence by sentence.",
         "Historical claims and other unreviewed passages remain unverified.",
-        "Mermaid diagrams were not independently validated; no browser visual or deployed-page review was performed."
+        "Mermaid graphs were checked structurally in generated HTML, but were not rendered in a browser; no deployed-page review was performed."
       ],
       "sources": [
         {
@@ -184,25 +204,35 @@
         }
       ],
       "buildVerification": {
-        "command": "hugo --contentDir .tmp/fuzz-review/content --destination .tmp/galois-review/public --minify",
+        "command": "hugo --contentDir .tmp/fuzz-review/content --destination .tmp/galois-diagrams-review/public --minify",
         "hugoVersion": "v0.139.0 extended",
         "exitCode": 0,
         "generatedReviewedRoutes": [
+          "/p/galois-theory/",
           "/ar/p/galois-theory/",
           "/de/p/galois-theory/",
-          "/en/p/galois-theory/"
+          "/en/p/galois-theory/",
+          "/es/p/galois-theory/",
+          "/fr/p/galois-theory/",
+          "/hi/p/galois-theory/",
+          "/id/p/galois-theory/",
+          "/ko/p/galois-theory/",
+          "/pt/p/galois-theory/",
+          "/ru/p/galois-theory/",
+          "/zh-cn/p/galois-theory/",
+          "/zh-tw/p/galois-theory/"
         ],
-        "renderedChecks": "Decoded HTML for all three routes contains the revised solvable-group series, finite-Galois-extension condition, and generic-versus-specific polynomial distinction. German/Arabic contextual links and the English cryptography history link are present.",
+        "renderedChecks": "Decoded HTML for all 13 generated routes contains the consistent E–M–K field chain, with E corresponding to {e}, M to H, and K to G. The Japanese, Arabic, German, English, Spanish, French, Hindi, Indonesian, Korean, Portuguese, Russian, Simplified Chinese, and Traditional Chinese routes were checked.",
         "warnings": [
           "Article-only build warns about absent search/archive/JSON home layouts and untranslated Portuguese UI strings.",
-          "No browser visual, accessibility, RTL, or deployed-page review was performed."
+          "Mermaid.js visual rendering, accessibility, RTL/browser, and deployed-page review were not performed."
         ]
       }
     },
     "post/galois-theory/index.fr.md": {
       "source": "post/galois-theory/index.md",
-      "sourceHash": "39f1f48c68650dd092329dd28b0cb7b9b4166b3f46fad4557356f2e29e21a540",
-      "translationHash": "403d8f4e33b9f0282163b39603f5217ba05b2d88ca02cd274a4bc8dfbbca7e75",
+      "sourceHash": "c65fafd304ef5ff7d10df59e1a871d6aa059df5da5750526f3ce3b913d8a0bb9",
+      "translationHash": "54403fe2dca0464142777595e07065e7bb9286d4f15416f0ba6906bc8aff9c5b",
       "reviewedAt": "2026-12-18",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
@@ -221,7 +251,7 @@
         },
         "code": {
           "status": "not_applicable",
-          "note": "No executable code appears in the article. Mermaid diagrams were not independently validated."
+          "note": "No executable code is present. The Mermaid graph labels, vertices, containment edges, and correspondence edges were checked structurally in all 13 editions. A Mermaid.js renderer/browser visual check was not performed."
         },
         "links": {
           "status": "checked",
@@ -233,7 +263,7 @@
         "Reviewer was Codex (AI); no native French editor has signed off.",
         "Targeted technical review only; the article was not compared sentence by sentence.",
         "Historical claims and other unreviewed passages remain unverified.",
-        "Mermaid diagrams were not independently validated; no browser visual or deployed-page review was performed."
+        "Mermaid graphs were checked structurally in generated HTML, but were not rendered in a browser; no deployed-page review was performed."
       ],
       "sources": [
         {
@@ -250,21 +280,35 @@
         }
       ],
       "buildVerification": {
-        "command": "hugo --contentDir .tmp/fuzz-review/content --destination .tmp/galois-review/public --minify",
+        "command": "hugo --contentDir .tmp/fuzz-review/content --destination .tmp/galois-diagrams-review/public --minify",
         "hugoVersion": "v0.139.0 extended",
         "exitCode": 0,
-        "generatedFrenchArticlePage": true,
-        "renderedChecks": "The French route was generated. Decoded HTML contains the characteristic-zero, subnormal-series, finite-Galois-extension and generic-polynomial clarifications; Euler, Abel, Cauchy, and cryptography-history routes are present.",
+        "generatedReviewedRoutes": [
+          "/p/galois-theory/",
+          "/ar/p/galois-theory/",
+          "/de/p/galois-theory/",
+          "/en/p/galois-theory/",
+          "/es/p/galois-theory/",
+          "/fr/p/galois-theory/",
+          "/hi/p/galois-theory/",
+          "/id/p/galois-theory/",
+          "/ko/p/galois-theory/",
+          "/pt/p/galois-theory/",
+          "/ru/p/galois-theory/",
+          "/zh-cn/p/galois-theory/",
+          "/zh-tw/p/galois-theory/"
+        ],
+        "renderedChecks": "Decoded HTML for all 13 generated routes contains the consistent E–M–K field chain, with E corresponding to {e}, M to H, and K to G. The Japanese, Arabic, German, English, Spanish, French, Hindi, Indonesian, Korean, Portuguese, Russian, Simplified Chinese, and Traditional Chinese routes were checked.",
         "warnings": [
           "Article-only build warns about absent search/archive/JSON home layouts and untranslated Portuguese UI strings.",
-          "No browser visual, accessibility, or deployed-page review was performed."
+          "Mermaid.js visual rendering, accessibility, RTL/browser, and deployed-page review were not performed."
         ]
       }
     },
     "post/galois-theory/index.hi.md": {
       "source": "post/galois-theory/index.md",
-      "sourceHash": "39f1f48c68650dd092329dd28b0cb7b9b4166b3f46fad4557356f2e29e21a540",
-      "translationHash": "21c0660240780ecae705d4c5b19ffe9ee1f7d4a70929c575501257b4b8223983",
+      "sourceHash": "c65fafd304ef5ff7d10df59e1a871d6aa059df5da5750526f3ce3b913d8a0bb9",
+      "translationHash": "9db68608e58095f23a2f95552af7c0a6331a7c69ac48a5d3d55f40ee79e90af4",
       "reviewedAt": "2026-12-18",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
@@ -283,7 +327,7 @@
         },
         "code": {
           "status": "not_applicable",
-          "note": "No executable code appears in the article. Mermaid diagrams were not independently validated."
+          "note": "No executable code is present. The Mermaid graph labels, vertices, containment edges, and correspondence edges were checked structurally in all 13 editions. A Mermaid.js renderer/browser visual check was not performed."
         },
         "links": {
           "status": "checked",
@@ -295,7 +339,7 @@
         "Reviewer was Codex (AI); no native Hindi editor has signed off.",
         "Targeted technical review only; the article was not compared sentence by sentence.",
         "Historical claims and other unreviewed passages remain unverified.",
-        "Mermaid diagrams were not independently validated; no browser visual or deployed-page review was performed."
+        "Mermaid graphs were checked structurally in generated HTML, but were not rendered in a browser; no deployed-page review was performed."
       ],
       "sources": [
         {
@@ -312,23 +356,35 @@
         }
       ],
       "buildVerification": {
-        "command": "hugo --contentDir .tmp/fuzz-review/content --destination .tmp/galois-hi-review/public --minify",
+        "command": "hugo --contentDir .tmp/fuzz-review/content --destination .tmp/galois-diagrams-review/public --minify",
         "hugoVersion": "v0.139.0 extended",
         "exitCode": 0,
         "generatedReviewedRoutes": [
-          "/hi/p/galois-theory/"
+          "/p/galois-theory/",
+          "/ar/p/galois-theory/",
+          "/de/p/galois-theory/",
+          "/en/p/galois-theory/",
+          "/es/p/galois-theory/",
+          "/fr/p/galois-theory/",
+          "/hi/p/galois-theory/",
+          "/id/p/galois-theory/",
+          "/ko/p/galois-theory/",
+          "/pt/p/galois-theory/",
+          "/ru/p/galois-theory/",
+          "/zh-cn/p/galois-theory/",
+          "/zh-tw/p/galois-theory/"
         ],
-        "renderedChecks": "Decoded HTML contains the a != 0 condition, characteristic-zero criterion, subnormal-series and quotient-group definition, finite-Galois-extension condition, generic-polynomial distinction, and revised finite-field wording. Galois, Liouville, and Galois-theory Hindi routes are present.",
+        "renderedChecks": "Decoded HTML for all 13 generated routes contains the consistent E–M–K field chain, with E corresponding to {e}, M to H, and K to G. The Japanese, Arabic, German, English, Spanish, French, Hindi, Indonesian, Korean, Portuguese, Russian, Simplified Chinese, and Traditional Chinese routes were checked.",
         "warnings": [
           "Article-only build warns about absent search/archive/JSON home layouts and untranslated Portuguese UI strings.",
-          "No browser visual, accessibility, or deployed-page review was performed."
+          "Mermaid.js visual rendering, accessibility, RTL/browser, and deployed-page review were not performed."
         ]
       }
     },
     "post/galois-theory/index.id.md": {
       "source": "post/galois-theory/index.md",
-      "sourceHash": "39f1f48c68650dd092329dd28b0cb7b9b4166b3f46fad4557356f2e29e21a540",
-      "translationHash": "c8917810f1964a2d7075b6527aa019bba708b3beb826049d23cae31262659994",
+      "sourceHash": "c65fafd304ef5ff7d10df59e1a871d6aa059df5da5750526f3ce3b913d8a0bb9",
+      "translationHash": "8aa27d38f8a580c07c461ebcd4ef6e47a9bdb52b79ffd48ef4fb02b8476b1558",
       "reviewedAt": "2026-12-18",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
@@ -347,7 +403,7 @@
         },
         "code": {
           "status": "not_applicable",
-          "note": "No executable code appears in the article. Mermaid diagrams were not independently validated."
+          "note": "No executable code is present. The Mermaid graph labels, vertices, containment edges, and correspondence edges were checked structurally in all 13 editions. A Mermaid.js renderer/browser visual check was not performed."
         },
         "links": {
           "status": "checked",
@@ -359,7 +415,7 @@
         "Reviewer was Codex (AI); no native Indonesian editor has signed off.",
         "Targeted technical review only; the article was not compared sentence by sentence.",
         "Historical claims and other unreviewed passages remain unverified.",
-        "Mermaid diagrams were not independently validated; no browser visual or deployed-page review was performed."
+        "Mermaid graphs were checked structurally in generated HTML, but were not rendered in a browser; no deployed-page review was performed."
       ],
       "sources": [
         {
@@ -376,23 +432,35 @@
         }
       ],
       "buildVerification": {
-        "command": "hugo --contentDir .tmp/fuzz-review/content --destination .tmp/galois-id-review/public --minify",
+        "command": "hugo --contentDir .tmp/fuzz-review/content --destination .tmp/galois-diagrams-review/public --minify",
         "hugoVersion": "v0.139.0 extended",
         "exitCode": 0,
         "generatedReviewedRoutes": [
-          "/id/p/galois-theory/"
+          "/p/galois-theory/",
+          "/ar/p/galois-theory/",
+          "/de/p/galois-theory/",
+          "/en/p/galois-theory/",
+          "/es/p/galois-theory/",
+          "/fr/p/galois-theory/",
+          "/hi/p/galois-theory/",
+          "/id/p/galois-theory/",
+          "/ko/p/galois-theory/",
+          "/pt/p/galois-theory/",
+          "/ru/p/galois-theory/",
+          "/zh-cn/p/galois-theory/",
+          "/zh-tw/p/galois-theory/"
         ],
-        "renderedChecks": "Decoded HTML contains a != 0, the characteristic-zero criterion, subnormal-series and quotient-group definition, finite-Galois-extension condition, generic-polynomial distinction, and corrected finite-field wording. Galois, Lagrange, Abel, Cauchy, and Liouville Indonesian routes are present.",
+        "renderedChecks": "Decoded HTML for all 13 generated routes contains the consistent E–M–K field chain, with E corresponding to {e}, M to H, and K to G. The Japanese, Arabic, German, English, Spanish, French, Hindi, Indonesian, Korean, Portuguese, Russian, Simplified Chinese, and Traditional Chinese routes were checked.",
         "warnings": [
           "Article-only build warns about absent search/archive/JSON home layouts and untranslated Portuguese UI strings.",
-          "No browser visual, accessibility, or deployed-page review was performed."
+          "Mermaid.js visual rendering, accessibility, RTL/browser, and deployed-page review were not performed."
         ]
       }
     },
     "post/galois-theory/index.ko.md": {
       "source": "post/galois-theory/index.md",
-      "sourceHash": "39f1f48c68650dd092329dd28b0cb7b9b4166b3f46fad4557356f2e29e21a540",
-      "translationHash": "b5899c4fac21e0e82892d1890e79ae027a91f541c9fe48ef22472cc37d02f08f",
+      "sourceHash": "c65fafd304ef5ff7d10df59e1a871d6aa059df5da5750526f3ce3b913d8a0bb9",
+      "translationHash": "56aa0cbed031941c75e8bf27bc6965fc418b63796699ded043cb9b255635dece",
       "reviewedAt": "2026-12-18",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
@@ -411,7 +479,7 @@
         },
         "code": {
           "status": "not_applicable",
-          "note": "No executable code appears in the article. Mermaid diagrams were not independently validated."
+          "note": "No executable code is present. The Mermaid graph labels, vertices, containment edges, and correspondence edges were checked structurally in all 13 editions. A Mermaid.js renderer/browser visual check was not performed."
         },
         "links": {
           "status": "checked",
@@ -423,7 +491,7 @@
         "Reviewer was Codex (AI); no native Korean editor has signed off.",
         "Targeted technical review only; the article was not compared sentence by sentence.",
         "Historical claims and other unreviewed passages remain unverified.",
-        "Mermaid diagrams were not independently validated; no browser visual or deployed-page review was performed."
+        "Mermaid graphs were checked structurally in generated HTML, but were not rendered in a browser; no deployed-page review was performed."
       ],
       "sources": [
         {
@@ -440,23 +508,35 @@
         }
       ],
       "buildVerification": {
-        "command": "hugo --contentDir .tmp/fuzz-review/content --destination .tmp/galois-ko-review/public --minify",
+        "command": "hugo --contentDir .tmp/fuzz-review/content --destination .tmp/galois-diagrams-review/public --minify",
         "hugoVersion": "v0.139.0 extended",
         "exitCode": 0,
         "generatedReviewedRoutes": [
-          "/ko/p/galois-theory/"
+          "/p/galois-theory/",
+          "/ar/p/galois-theory/",
+          "/de/p/galois-theory/",
+          "/en/p/galois-theory/",
+          "/es/p/galois-theory/",
+          "/fr/p/galois-theory/",
+          "/hi/p/galois-theory/",
+          "/id/p/galois-theory/",
+          "/ko/p/galois-theory/",
+          "/pt/p/galois-theory/",
+          "/ru/p/galois-theory/",
+          "/zh-cn/p/galois-theory/",
+          "/zh-tw/p/galois-theory/"
         ],
-        "renderedChecks": "Decoded HTML contains a != 0, the characteristic-zero criterion, normal-series and quotient-group definition, finite-Galois-extension condition, generic-polynomial distinction, and corrected finite-field wording. Galois and Liouville Korean routes are present.",
+        "renderedChecks": "Decoded HTML for all 13 generated routes contains the consistent E–M–K field chain, with E corresponding to {e}, M to H, and K to G. The Japanese, Arabic, German, English, Spanish, French, Hindi, Indonesian, Korean, Portuguese, Russian, Simplified Chinese, and Traditional Chinese routes were checked.",
         "warnings": [
           "Article-only build warns about absent search/archive/JSON home layouts and untranslated Portuguese UI strings.",
-          "No browser visual, accessibility, or deployed-page review was performed."
+          "Mermaid.js visual rendering, accessibility, RTL/browser, and deployed-page review were not performed."
         ]
       }
     },
     "post/galois-theory/index.pt.md": {
       "source": "post/galois-theory/index.md",
-      "sourceHash": "39f1f48c68650dd092329dd28b0cb7b9b4166b3f46fad4557356f2e29e21a540",
-      "translationHash": "b0f3582d7fc36b560e1fb5f37744cfa006764cec13a940388e5f2e04a0c99a8c",
+      "sourceHash": "c65fafd304ef5ff7d10df59e1a871d6aa059df5da5750526f3ce3b913d8a0bb9",
+      "translationHash": "2f55706eb233b4f68d719e0781a4bebda6a0dbc3218f2ac8f757844df4e24724",
       "reviewedAt": "2026-12-18",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
@@ -475,7 +555,7 @@
         },
         "code": {
           "status": "not_applicable",
-          "note": "No executable code appears in the article. Mermaid diagrams were not independently validated."
+          "note": "No executable code is present. The Mermaid graph labels, vertices, containment edges, and correspondence edges were checked structurally in all 13 editions. A Mermaid.js renderer/browser visual check was not performed."
         },
         "links": {
           "status": "checked",
@@ -487,7 +567,7 @@
         "Reviewer was Codex (AI); no native Portuguese editor has signed off.",
         "Targeted technical review only; the article was not compared sentence by sentence.",
         "Historical claims and other unreviewed passages remain unverified.",
-        "Mermaid diagrams were not independently validated; no browser visual or deployed-page review was performed."
+        "Mermaid graphs were checked structurally in generated HTML, but were not rendered in a browser; no deployed-page review was performed."
       ],
       "sources": [
         {
@@ -504,23 +584,35 @@
         }
       ],
       "buildVerification": {
-        "command": "hugo --contentDir .tmp/fuzz-review/content --destination .tmp/galois-pt-review/public --minify",
+        "command": "hugo --contentDir .tmp/fuzz-review/content --destination .tmp/galois-diagrams-review/public --minify",
         "hugoVersion": "v0.139.0 extended",
         "exitCode": 0,
         "generatedReviewedRoutes": [
-          "/pt/p/galois-theory/"
+          "/p/galois-theory/",
+          "/ar/p/galois-theory/",
+          "/de/p/galois-theory/",
+          "/en/p/galois-theory/",
+          "/es/p/galois-theory/",
+          "/fr/p/galois-theory/",
+          "/hi/p/galois-theory/",
+          "/id/p/galois-theory/",
+          "/ko/p/galois-theory/",
+          "/pt/p/galois-theory/",
+          "/ru/p/galois-theory/",
+          "/zh-cn/p/galois-theory/",
+          "/zh-tw/p/galois-theory/"
         ],
-        "renderedChecks": "Decoded HTML contains a != 0, the characteristic-zero criterion, subnormal-series and quotient-group definition, finite-Galois-extension condition, generic-polynomial distinction, and corrected finite-field wording. Galois theory, Galois, Lagrange, Abel, Cauchy, and Liouville Portuguese routes are present.",
+        "renderedChecks": "Decoded HTML for all 13 generated routes contains the consistent E–M–K field chain, with E corresponding to {e}, M to H, and K to G. The Japanese, Arabic, German, English, Spanish, French, Hindi, Indonesian, Korean, Portuguese, Russian, Simplified Chinese, and Traditional Chinese routes were checked.",
         "warnings": [
           "Article-only build warns about absent search/archive/JSON home layouts and untranslated Portuguese UI strings.",
-          "No browser visual, accessibility, or deployed-page review was performed."
+          "Mermaid.js visual rendering, accessibility, RTL/browser, and deployed-page review were not performed."
         ]
       }
     },
     "post/galois-theory/index.zh-cn.md": {
       "source": "post/galois-theory/index.md",
-      "sourceHash": "39f1f48c68650dd092329dd28b0cb7b9b4166b3f46fad4557356f2e29e21a540",
-      "translationHash": "341f3ab085313802c290fe9d826f6fa44967ea8546894f1785540c92139649ab",
+      "sourceHash": "c65fafd304ef5ff7d10df59e1a871d6aa059df5da5750526f3ce3b913d8a0bb9",
+      "translationHash": "f5864847e8fc1c2395d7b94fbc534e3500047d320b73c8ec91b7fb0f54b070cb",
       "reviewedAt": "2026-12-18",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
@@ -539,7 +631,7 @@
         },
         "code": {
           "status": "not_applicable",
-          "note": "No executable code appears in the article. Mermaid diagrams were not independently validated."
+          "note": "No executable code is present. The Mermaid graph labels, vertices, containment edges, and correspondence edges were checked structurally in all 13 editions. A Mermaid.js renderer/browser visual check was not performed."
         },
         "links": {
           "status": "checked",
@@ -551,7 +643,7 @@
         "Reviewer was Codex (AI); no native Simplified Chinese editor has signed off.",
         "Targeted technical review only; the article was not compared sentence by sentence.",
         "Historical claims and other unreviewed passages remain unverified.",
-        "Mermaid diagrams were not independently validated; no browser visual or deployed-page review was performed."
+        "Mermaid graphs were checked structurally in generated HTML, but were not rendered in a browser; no deployed-page review was performed."
       ],
       "sources": [
         {
@@ -568,23 +660,35 @@
         }
       ],
       "buildVerification": {
-        "command": "hugo --contentDir .tmp/fuzz-review/content --destination .tmp/galois-zhcn-review/public --minify",
+        "command": "hugo --contentDir .tmp/fuzz-review/content --destination .tmp/galois-diagrams-review/public --minify",
         "hugoVersion": "v0.139.0 extended",
         "exitCode": 0,
         "generatedReviewedRoutes": [
-          "/zh-cn/p/galois-theory/"
+          "/p/galois-theory/",
+          "/ar/p/galois-theory/",
+          "/de/p/galois-theory/",
+          "/en/p/galois-theory/",
+          "/es/p/galois-theory/",
+          "/fr/p/galois-theory/",
+          "/hi/p/galois-theory/",
+          "/id/p/galois-theory/",
+          "/ko/p/galois-theory/",
+          "/pt/p/galois-theory/",
+          "/ru/p/galois-theory/",
+          "/zh-cn/p/galois-theory/",
+          "/zh-tw/p/galois-theory/"
         ],
-        "renderedChecks": "Decoded HTML contains a != 0, characteristic-zero criterion, subnormal-series and quotient-group definition, finite-Galois-extension condition, generic-polynomial distinction, and corrected finite-field wording. Galois and Liouville Simplified Chinese routes are present.",
+        "renderedChecks": "Decoded HTML for all 13 generated routes contains the consistent E–M–K field chain, with E corresponding to {e}, M to H, and K to G. The Japanese, Arabic, German, English, Spanish, French, Hindi, Indonesian, Korean, Portuguese, Russian, Simplified Chinese, and Traditional Chinese routes were checked.",
         "warnings": [
           "Article-only build warns about absent search/archive/JSON home layouts and untranslated Portuguese UI strings.",
-          "No browser visual, accessibility, or deployed-page review was performed."
+          "Mermaid.js visual rendering, accessibility, RTL/browser, and deployed-page review were not performed."
         ]
       }
     },
     "post/galois-theory/index.zh-tw.md": {
       "source": "post/galois-theory/index.md",
-      "sourceHash": "39f1f48c68650dd092329dd28b0cb7b9b4166b3f46fad4557356f2e29e21a540",
-      "translationHash": "4b23b4ad5e526ca4e448e1c8d580027e596b91d25e0e27e18b1108e5abd531b5",
+      "sourceHash": "c65fafd304ef5ff7d10df59e1a871d6aa059df5da5750526f3ce3b913d8a0bb9",
+      "translationHash": "a6735c0813db793d721cd4b51098970e896cd4e2063da4dd40d7a9c37b7f8b00",
       "reviewedAt": "2026-12-18",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
@@ -603,7 +707,7 @@
         },
         "code": {
           "status": "not_applicable",
-          "note": "No executable code appears in the article. Mermaid diagrams were not independently validated."
+          "note": "No executable code is present. The Mermaid graph labels, vertices, containment edges, and correspondence edges were checked structurally in all 13 editions. A Mermaid.js renderer/browser visual check was not performed."
         },
         "links": {
           "status": "checked",
@@ -615,7 +719,7 @@
         "Reviewer was Codex (AI); no native Traditional Chinese editor has signed off.",
         "Targeted technical review only; the article was not compared sentence by sentence.",
         "Historical claims and other unreviewed passages remain unverified.",
-        "Mermaid diagrams were not independently validated; no browser visual or deployed-page review was performed."
+        "Mermaid graphs were checked structurally in generated HTML, but were not rendered in a browser; no deployed-page review was performed."
       ],
       "sources": [
         {
@@ -632,23 +736,35 @@
         }
       ],
       "buildVerification": {
-        "command": "hugo --contentDir .tmp/fuzz-review/content --destination .tmp/galois-zhtw-review/public --minify",
+        "command": "hugo --contentDir .tmp/fuzz-review/content --destination .tmp/galois-diagrams-review/public --minify",
         "hugoVersion": "v0.139.0 extended",
         "exitCode": 0,
         "generatedReviewedRoutes": [
+          "/p/galois-theory/",
+          "/ar/p/galois-theory/",
+          "/de/p/galois-theory/",
+          "/en/p/galois-theory/",
+          "/es/p/galois-theory/",
+          "/fr/p/galois-theory/",
+          "/hi/p/galois-theory/",
+          "/id/p/galois-theory/",
+          "/ko/p/galois-theory/",
+          "/pt/p/galois-theory/",
+          "/ru/p/galois-theory/",
+          "/zh-cn/p/galois-theory/",
           "/zh-tw/p/galois-theory/"
         ],
-        "renderedChecks": "Decoded HTML contains a != 0, characteristic-zero criterion, subnormal-series and quotient-group definition, finite-Galois-extension condition, generic-polynomial distinction, and corrected finite-field wording. Galois and Liouville Traditional Chinese routes are present.",
+        "renderedChecks": "Decoded HTML for all 13 generated routes contains the consistent E–M–K field chain, with E corresponding to {e}, M to H, and K to G. The Japanese, Arabic, German, English, Spanish, French, Hindi, Indonesian, Korean, Portuguese, Russian, Simplified Chinese, and Traditional Chinese routes were checked.",
         "warnings": [
           "Article-only build warns about absent search/archive/JSON home layouts and untranslated Portuguese UI strings.",
-          "No browser visual, accessibility, or deployed-page review was performed."
+          "Mermaid.js visual rendering, accessibility, RTL/browser, and deployed-page review were not performed."
         ]
       }
     },
     "post/galois-theory/index.ru.md": {
       "source": "post/galois-theory/index.md",
-      "sourceHash": "39f1f48c68650dd092329dd28b0cb7b9b4166b3f46fad4557356f2e29e21a540",
-      "translationHash": "42efe9978f777a12d4429c8fd8a00c74d40e19ffb23693920d5166da7f9644f6",
+      "sourceHash": "c65fafd304ef5ff7d10df59e1a871d6aa059df5da5750526f3ce3b913d8a0bb9",
+      "translationHash": "8546169ec53db203e57984c8c7a90c26893261d8fcd6b5d2316bbcebd695189f",
       "reviewedAt": "2026-12-18",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
@@ -667,7 +783,7 @@
         },
         "code": {
           "status": "not_applicable",
-          "note": "No executable code appears in the article. Mermaid diagrams were not independently validated."
+          "note": "No executable code is present. The Mermaid graph labels, vertices, containment edges, and correspondence edges were checked structurally in all 13 editions. A Mermaid.js renderer/browser visual check was not performed."
         },
         "links": {
           "status": "checked",
@@ -679,7 +795,7 @@
         "Reviewer was Codex (AI); no native Russian editor has signed off.",
         "Targeted technical review only; the article was not compared sentence by sentence.",
         "Historical claims and other unreviewed passages remain unverified.",
-        "Mermaid diagrams were not independently validated; no browser visual or deployed-page review was performed."
+        "Mermaid graphs were checked structurally in generated HTML, but were not rendered in a browser; no deployed-page review was performed."
       ],
       "sources": [
         {
@@ -696,23 +812,35 @@
         }
       ],
       "buildVerification": {
-        "command": "hugo --contentDir .tmp/fuzz-review/content --destination .tmp/galois-ru-review/public --minify",
+        "command": "hugo --contentDir .tmp/fuzz-review/content --destination .tmp/galois-diagrams-review/public --minify",
         "hugoVersion": "v0.139.0 extended",
         "exitCode": 0,
         "generatedReviewedRoutes": [
-          "/ru/p/galois-theory/"
+          "/p/galois-theory/",
+          "/ar/p/galois-theory/",
+          "/de/p/galois-theory/",
+          "/en/p/galois-theory/",
+          "/es/p/galois-theory/",
+          "/fr/p/galois-theory/",
+          "/hi/p/galois-theory/",
+          "/id/p/galois-theory/",
+          "/ko/p/galois-theory/",
+          "/pt/p/galois-theory/",
+          "/ru/p/galois-theory/",
+          "/zh-cn/p/galois-theory/",
+          "/zh-tw/p/galois-theory/"
         ],
-        "renderedChecks": "Decoded HTML contains a != 0, characteristic-zero criterion, subnormal-series and factor-group definition, finite-Galois-extension condition, generic-polynomial distinction, and corrected finite-field wording. The Galois Russian route is present.",
+        "renderedChecks": "Decoded HTML for all 13 generated routes contains the consistent E–M–K field chain, with E corresponding to {e}, M to H, and K to G. The Japanese, Arabic, German, English, Spanish, French, Hindi, Indonesian, Korean, Portuguese, Russian, Simplified Chinese, and Traditional Chinese routes were checked.",
         "warnings": [
           "Article-only build warns about absent search/archive/JSON home layouts and untranslated Portuguese UI strings.",
-          "No browser visual, accessibility, or deployed-page review was performed."
+          "Mermaid.js visual rendering, accessibility, RTL/browser, and deployed-page review were not performed."
         ]
       }
     },
     "post/galois-theory/index.es.md": {
       "source": "post/galois-theory/index.md",
-      "sourceHash": "39f1f48c68650dd092329dd28b0cb7b9b4166b3f46fad4557356f2e29e21a540",
-      "translationHash": "9379da33cc1b1f676784713e68ac2f9a79962bccfdb2ec662a4efab34076b444",
+      "sourceHash": "c65fafd304ef5ff7d10df59e1a871d6aa059df5da5750526f3ce3b913d8a0bb9",
+      "translationHash": "09dc14d56d1c1de761fefe53a5ab16ff9f7f8372be3d0678e5eaed26b8374cfb",
       "reviewedAt": "2026-12-18",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
@@ -731,7 +859,7 @@
         },
         "code": {
           "status": "not_applicable",
-          "note": "No executable code appears in the article. Mermaid diagrams were not independently validated."
+          "note": "No executable code is present. The Mermaid graph labels, vertices, containment edges, and correspondence edges were checked structurally in all 13 editions. A Mermaid.js renderer/browser visual check was not performed."
         },
         "links": {
           "status": "checked",
@@ -743,7 +871,7 @@
         "Reviewer was Codex (AI); no native Spanish editor has signed off.",
         "Targeted technical review only; the article was not compared sentence by sentence.",
         "Historical claims and other unreviewed passages remain unverified.",
-        "Mermaid diagrams were not independently validated; no browser visual or deployed-page review was performed."
+        "Mermaid graphs were checked structurally in generated HTML, but were not rendered in a browser; no deployed-page review was performed."
       ],
       "sources": [
         {
@@ -760,16 +888,28 @@
         }
       ],
       "buildVerification": {
-        "command": "hugo --contentDir .tmp/fuzz-review/content --destination .tmp/galois-es-review/public --minify",
+        "command": "hugo --contentDir .tmp/fuzz-review/content --destination .tmp/galois-diagrams-review/public --minify",
         "hugoVersion": "v0.139.0 extended",
         "exitCode": 0,
         "generatedReviewedRoutes": [
-          "/es/p/galois-theory/"
+          "/p/galois-theory/",
+          "/ar/p/galois-theory/",
+          "/de/p/galois-theory/",
+          "/en/p/galois-theory/",
+          "/es/p/galois-theory/",
+          "/fr/p/galois-theory/",
+          "/hi/p/galois-theory/",
+          "/id/p/galois-theory/",
+          "/ko/p/galois-theory/",
+          "/pt/p/galois-theory/",
+          "/ru/p/galois-theory/",
+          "/zh-cn/p/galois-theory/",
+          "/zh-tw/p/galois-theory/"
         ],
-        "renderedChecks": "Decoded HTML contains a != 0, characteristic-zero criterion, subnormal-series and quotient-group definition, finite-Galois-extension condition, generic-polynomial distinction, and corrected finite-field wording. Galois, Lagrange, Abel, Cauchy, and Liouville Spanish routes are present.",
+        "renderedChecks": "Decoded HTML for all 13 generated routes contains the consistent E–M–K field chain, with E corresponding to {e}, M to H, and K to G. The Japanese, Arabic, German, English, Spanish, French, Hindi, Indonesian, Korean, Portuguese, Russian, Simplified Chinese, and Traditional Chinese routes were checked.",
         "warnings": [
           "Article-only build warns about absent search/archive/JSON home layouts and untranslated Portuguese UI strings.",
-          "No browser visual, accessibility, or deployed-page review was performed."
+          "Mermaid.js visual rendering, accessibility, RTL/browser, and deployed-page review were not performed."
         ]
       }
     }
