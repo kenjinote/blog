@@ -3,7 +3,7 @@
   "article": "post/history-of-microsoft",
   "updatedAt": "2026-12-19",
   "reviewer": "Codex (AI)",
-  "status": "eight_translations_complete_four_locales_incomplete",
+  "status": "all_translations_compared_article_scope_incomplete",
   "source": {
     "file": "post/history-of-microsoft/index.md",
     "hash": "ab1a9bfa6cfc1972b79cf14a146be4d83ef95f3e74025e627bfc9d491ad1d6d2",
@@ -21,13 +21,14 @@
       "ru": 7,
       "id": 7,
       "hi": 7,
-      "ar": 2,
-      "zh-cn": 2,
-      "zh-tw": 2,
-      "ko": 2
+      "ar": 7,
+      "ko": 7,
+      "zh-cn": 7,
+      "zh-tw": 7
     },
     "findings": [
-      "English, Spanish, French, German, Portuguese, Russian, Indonesian, and Hindi now cover the Japanese introduction, all six numbered sections, and the four section 4 subheadings. Arabic, Simplified Chinese, Traditional Chinese, and Korean still contain only two top-level sections each and remain unreviewed/unfixed."
+      "All 12 available translation editions now cover the Japanese introduction, all six numbered sections, and the four section 4 subsections. Each edition and its two localized internal links has an AI article-scope comparison record.",
+      "The comparison does not provide native-language sign-off or comprehensive independent verification of historical claims in the Japanese source."
     ]
   },
   "sectionReviews": {
@@ -35,7 +36,7 @@
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
-      "scope": "EN compared with Japanese: Introduction: Microsoft’s Office, Windows, Azure, Copilot, long history, lost decade framing, and coverage of cloud/AI.",
+      "scope": "EN compared with Japanese: Introduction: products and services, company timeline, lost-decade framing, and cloud/AI coverage.",
       "sourceHash": "ab1a9bfa6cfc1972b79cf14a146be4d83ef95f3e74025e627bfc9d491ad1d6d2",
       "translationHash": "8355da9ede48644450b8b5ce524d4773e00f40f77712d2e3185af867f59d5999"
     },
@@ -43,7 +44,7 @@
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
-      "scope": "EN compared with Japanese: Section 1: 1975 founders and Altair BASIC, 1980 IBM PC OS request, 86-DOS acquisition/adaptation, MS-DOS licensing model and compatibility ecosystem.",
+      "scope": "EN compared with Japanese: Section 1: founders, Altair BASIC, IBM PC request, 86-DOS acquisition/adaptation, and MS-DOS licensing model.",
       "sourceHash": "ab1a9bfa6cfc1972b79cf14a146be4d83ef95f3e74025e627bfc9d491ad1d6d2",
       "translationHash": "8355da9ede48644450b8b5ce524d4773e00f40f77712d2e3185af867f59d5999"
     },
@@ -51,7 +52,7 @@
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
-      "scope": "EN compared with Japanese: Section 2: GUI transition, Windows 1.0/3.x/95 milestones, Start/taskbar/Plug and Play, IE/Netscape browser competition, Office dominance, and U.S./EU antitrust cases.",
+      "scope": "EN compared with Japanese: Section 2: GUI, Windows releases, IE/browser competition, Office, and antitrust proceedings.",
       "sourceHash": "ab1a9bfa6cfc1972b79cf14a146be4d83ef95f3e74025e627bfc9d491ad1d6d2",
       "translationHash": "8355da9ede48644450b8b5ce524d4773e00f40f77712d2e3185af867f59d5999"
     },
@@ -59,7 +60,7 @@
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
-      "scope": "EN compared with Japanese: Section 3: Ballmer succession, XP/server/Xbox successes, mobile shift, iPhone/Android, Windows Mobile/Phone, Nokia deal/write-downs, Vista and Windows 8, and internal silos.",
+      "scope": "EN compared with Japanese: Section 3: Ballmer period, XP/server/Xbox, smartphone shift, Windows Mobile/Phone, Nokia, Vista/Windows 8, and organizational silos.",
       "sourceHash": "ab1a9bfa6cfc1972b79cf14a146be4d83ef95f3e74025e627bfc9d491ad1d6d2",
       "translationHash": "8355da9ede48644450b8b5ce524d4773e00f40f77712d2e3185af867f59d5999"
     },
@@ -67,7 +68,7 @@
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
-      "scope": "EN compared with Japanese: Section 4: Nadella appointment and mobile/cloud-first vision; Azure position; Linux/open source and iOS/Android Office; GitHub acquisition; Microsoft 365 subscription; growth mindset.",
+      "scope": "EN compared with Japanese: Section 4: Nadella appointment/strategy; Azure; competitor platforms/open source; GitHub; Microsoft 365; growth mindset.",
       "sourceHash": "ab1a9bfa6cfc1972b79cf14a146be4d83ef95f3e74025e627bfc9d491ad1d6d2",
       "translationHash": "8355da9ede48644450b8b5ce524d4773e00f40f77712d2e3185af867f59d5999"
     },
@@ -75,7 +76,7 @@
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
-      "scope": "EN compared with Japanese: Section 5: OpenAI partnership, 2019 initial investment and Azure relationship, later investment/computing collaboration, ChatGPT, GPT-4, Copilot product integration, Bing AI, and Copilot+ PCs/NPU.",
+      "scope": "EN compared with Japanese: Section 5: OpenAI partnership/investment, Azure, ChatGPT/GPT-4, Copilot integrations, Bing, and Copilot+ PC/NPU.",
       "sourceHash": "ab1a9bfa6cfc1972b79cf14a146be4d83ef95f3e74025e627bfc9d491ad1d6d2",
       "translationHash": "8355da9ede48644450b8b5ce524d4773e00f40f77712d2e3185af867f59d5999"
     },
@@ -83,7 +84,7 @@
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
-      "scope": "EN compared with Japanese: Section 6: historical periods, mission statement, AI infrastructure, quantum computing, and AGI outlook.",
+      "scope": "EN compared with Japanese: Section 6: historical summary, mission statement, AI infrastructure, quantum computing, and AGI outlook.",
       "sourceHash": "ab1a9bfa6cfc1972b79cf14a146be4d83ef95f3e74025e627bfc9d491ad1d6d2",
       "translationHash": "8355da9ede48644450b8b5ce524d4773e00f40f77712d2e3185af867f59d5999"
     },
@@ -91,7 +92,7 @@
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
-      "scope": "ES compared with Japanese: Introduction: Microsoft’s Office, Windows, Azure, Copilot, long history, lost decade framing, and coverage of cloud/AI.",
+      "scope": "ES compared with Japanese: Introduction: products and services, company timeline, lost-decade framing, and cloud/AI coverage.",
       "sourceHash": "ab1a9bfa6cfc1972b79cf14a146be4d83ef95f3e74025e627bfc9d491ad1d6d2",
       "translationHash": "d01c84fa00a72c068853f64b486ea8da2e444451a0dc4f600cecdac22e9caa03"
     },
@@ -99,7 +100,7 @@
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
-      "scope": "ES compared with Japanese: Section 1: 1975 founders and Altair BASIC, 1980 IBM PC OS request, 86-DOS acquisition/adaptation, MS-DOS licensing model and compatibility ecosystem.",
+      "scope": "ES compared with Japanese: Section 1: founders, Altair BASIC, IBM PC request, 86-DOS acquisition/adaptation, and MS-DOS licensing model.",
       "sourceHash": "ab1a9bfa6cfc1972b79cf14a146be4d83ef95f3e74025e627bfc9d491ad1d6d2",
       "translationHash": "d01c84fa00a72c068853f64b486ea8da2e444451a0dc4f600cecdac22e9caa03"
     },
@@ -107,7 +108,7 @@
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
-      "scope": "ES compared with Japanese: Section 2: GUI transition, Windows 1.0/3.x/95 milestones, Start/taskbar/Plug and Play, IE/Netscape browser competition, Office dominance, and U.S./EU antitrust cases.",
+      "scope": "ES compared with Japanese: Section 2: GUI, Windows releases, IE/browser competition, Office, and antitrust proceedings.",
       "sourceHash": "ab1a9bfa6cfc1972b79cf14a146be4d83ef95f3e74025e627bfc9d491ad1d6d2",
       "translationHash": "d01c84fa00a72c068853f64b486ea8da2e444451a0dc4f600cecdac22e9caa03"
     },
@@ -115,7 +116,7 @@
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
-      "scope": "ES compared with Japanese: Section 3: Ballmer succession, XP/server/Xbox successes, mobile shift, iPhone/Android, Windows Mobile/Phone, Nokia deal/write-downs, Vista and Windows 8, and internal silos.",
+      "scope": "ES compared with Japanese: Section 3: Ballmer period, XP/server/Xbox, smartphone shift, Windows Mobile/Phone, Nokia, Vista/Windows 8, and organizational silos.",
       "sourceHash": "ab1a9bfa6cfc1972b79cf14a146be4d83ef95f3e74025e627bfc9d491ad1d6d2",
       "translationHash": "d01c84fa00a72c068853f64b486ea8da2e444451a0dc4f600cecdac22e9caa03"
     },
@@ -123,7 +124,7 @@
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
-      "scope": "ES compared with Japanese: Section 4: Nadella appointment and mobile/cloud-first vision; Azure position; Linux/open source and iOS/Android Office; GitHub acquisition; Microsoft 365 subscription; growth mindset.",
+      "scope": "ES compared with Japanese: Section 4: Nadella appointment/strategy; Azure; competitor platforms/open source; GitHub; Microsoft 365; growth mindset.",
       "sourceHash": "ab1a9bfa6cfc1972b79cf14a146be4d83ef95f3e74025e627bfc9d491ad1d6d2",
       "translationHash": "d01c84fa00a72c068853f64b486ea8da2e444451a0dc4f600cecdac22e9caa03"
     },
@@ -131,7 +132,7 @@
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
-      "scope": "ES compared with Japanese: Section 5: OpenAI partnership, 2019 initial investment and Azure relationship, later investment/computing collaboration, ChatGPT, GPT-4, Copilot product integration, Bing AI, and Copilot+ PCs/NPU.",
+      "scope": "ES compared with Japanese: Section 5: OpenAI partnership/investment, Azure, ChatGPT/GPT-4, Copilot integrations, Bing, and Copilot+ PC/NPU.",
       "sourceHash": "ab1a9bfa6cfc1972b79cf14a146be4d83ef95f3e74025e627bfc9d491ad1d6d2",
       "translationHash": "d01c84fa00a72c068853f64b486ea8da2e444451a0dc4f600cecdac22e9caa03"
     },
@@ -139,7 +140,7 @@
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
-      "scope": "ES compared with Japanese: Section 6: historical periods, mission statement, AI infrastructure, quantum computing, and AGI outlook.",
+      "scope": "ES compared with Japanese: Section 6: historical summary, mission statement, AI infrastructure, quantum computing, and AGI outlook.",
       "sourceHash": "ab1a9bfa6cfc1972b79cf14a146be4d83ef95f3e74025e627bfc9d491ad1d6d2",
       "translationHash": "d01c84fa00a72c068853f64b486ea8da2e444451a0dc4f600cecdac22e9caa03"
     },
@@ -147,7 +148,7 @@
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
-      "scope": "FR compared with Japanese: Introduction: Microsoft’s Office, Windows, Azure, Copilot, long history, lost decade framing, and coverage of cloud/AI.",
+      "scope": "FR compared with Japanese: Introduction: products and services, company timeline, lost-decade framing, and cloud/AI coverage.",
       "sourceHash": "ab1a9bfa6cfc1972b79cf14a146be4d83ef95f3e74025e627bfc9d491ad1d6d2",
       "translationHash": "c280d44d9f6551a454c98fe39f23b2e1dfd02a1cf69882fe73a02f4c1afcf5fc"
     },
@@ -155,7 +156,7 @@
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
-      "scope": "FR compared with Japanese: Section 1: 1975 founders and Altair BASIC, 1980 IBM PC OS request, 86-DOS acquisition/adaptation, MS-DOS licensing model and compatibility ecosystem.",
+      "scope": "FR compared with Japanese: Section 1: founders, Altair BASIC, IBM PC request, 86-DOS acquisition/adaptation, and MS-DOS licensing model.",
       "sourceHash": "ab1a9bfa6cfc1972b79cf14a146be4d83ef95f3e74025e627bfc9d491ad1d6d2",
       "translationHash": "c280d44d9f6551a454c98fe39f23b2e1dfd02a1cf69882fe73a02f4c1afcf5fc"
     },
@@ -163,7 +164,7 @@
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
-      "scope": "FR compared with Japanese: Section 2: GUI transition, Windows 1.0/3.x/95 milestones, Start/taskbar/Plug and Play, IE/Netscape browser competition, Office dominance, and U.S./EU antitrust cases.",
+      "scope": "FR compared with Japanese: Section 2: GUI, Windows releases, IE/browser competition, Office, and antitrust proceedings.",
       "sourceHash": "ab1a9bfa6cfc1972b79cf14a146be4d83ef95f3e74025e627bfc9d491ad1d6d2",
       "translationHash": "c280d44d9f6551a454c98fe39f23b2e1dfd02a1cf69882fe73a02f4c1afcf5fc"
     },
@@ -171,7 +172,7 @@
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
-      "scope": "FR compared with Japanese: Section 3: Ballmer succession, XP/server/Xbox successes, mobile shift, iPhone/Android, Windows Mobile/Phone, Nokia deal/write-downs, Vista and Windows 8, and internal silos.",
+      "scope": "FR compared with Japanese: Section 3: Ballmer period, XP/server/Xbox, smartphone shift, Windows Mobile/Phone, Nokia, Vista/Windows 8, and organizational silos.",
       "sourceHash": "ab1a9bfa6cfc1972b79cf14a146be4d83ef95f3e74025e627bfc9d491ad1d6d2",
       "translationHash": "c280d44d9f6551a454c98fe39f23b2e1dfd02a1cf69882fe73a02f4c1afcf5fc"
     },
@@ -179,7 +180,7 @@
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
-      "scope": "FR compared with Japanese: Section 4: Nadella appointment and mobile/cloud-first vision; Azure position; Linux/open source and iOS/Android Office; GitHub acquisition; Microsoft 365 subscription; growth mindset.",
+      "scope": "FR compared with Japanese: Section 4: Nadella appointment/strategy; Azure; competitor platforms/open source; GitHub; Microsoft 365; growth mindset.",
       "sourceHash": "ab1a9bfa6cfc1972b79cf14a146be4d83ef95f3e74025e627bfc9d491ad1d6d2",
       "translationHash": "c280d44d9f6551a454c98fe39f23b2e1dfd02a1cf69882fe73a02f4c1afcf5fc"
     },
@@ -187,7 +188,7 @@
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
-      "scope": "FR compared with Japanese: Section 5: OpenAI partnership, 2019 initial investment and Azure relationship, later investment/computing collaboration, ChatGPT, GPT-4, Copilot product integration, Bing AI, and Copilot+ PCs/NPU.",
+      "scope": "FR compared with Japanese: Section 5: OpenAI partnership/investment, Azure, ChatGPT/GPT-4, Copilot integrations, Bing, and Copilot+ PC/NPU.",
       "sourceHash": "ab1a9bfa6cfc1972b79cf14a146be4d83ef95f3e74025e627bfc9d491ad1d6d2",
       "translationHash": "c280d44d9f6551a454c98fe39f23b2e1dfd02a1cf69882fe73a02f4c1afcf5fc"
     },
@@ -195,7 +196,7 @@
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
-      "scope": "FR compared with Japanese: Section 6: historical periods, mission statement, AI infrastructure, quantum computing, and AGI outlook.",
+      "scope": "FR compared with Japanese: Section 6: historical summary, mission statement, AI infrastructure, quantum computing, and AGI outlook.",
       "sourceHash": "ab1a9bfa6cfc1972b79cf14a146be4d83ef95f3e74025e627bfc9d491ad1d6d2",
       "translationHash": "c280d44d9f6551a454c98fe39f23b2e1dfd02a1cf69882fe73a02f4c1afcf5fc"
     },
@@ -203,7 +204,7 @@
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
-      "scope": "DE compared with Japanese: Introduction: Microsoft’s Office, Windows, Azure, Copilot, long history, lost decade framing, and coverage of cloud/AI.",
+      "scope": "DE compared with Japanese: Introduction: products and services, company timeline, lost-decade framing, and cloud/AI coverage.",
       "sourceHash": "ab1a9bfa6cfc1972b79cf14a146be4d83ef95f3e74025e627bfc9d491ad1d6d2",
       "translationHash": "6b9d88b04eeb51bc47321bd2268ec2e539fc0037f61ee8c7d85dc59cab4daaad"
     },
@@ -211,7 +212,7 @@
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
-      "scope": "DE compared with Japanese: Section 1: 1975 founders and Altair BASIC, 1980 IBM PC OS request, 86-DOS acquisition/adaptation, MS-DOS licensing model and compatibility ecosystem.",
+      "scope": "DE compared with Japanese: Section 1: founders, Altair BASIC, IBM PC request, 86-DOS acquisition/adaptation, and MS-DOS licensing model.",
       "sourceHash": "ab1a9bfa6cfc1972b79cf14a146be4d83ef95f3e74025e627bfc9d491ad1d6d2",
       "translationHash": "6b9d88b04eeb51bc47321bd2268ec2e539fc0037f61ee8c7d85dc59cab4daaad"
     },
@@ -219,7 +220,7 @@
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
-      "scope": "DE compared with Japanese: Section 2: GUI transition, Windows 1.0/3.x/95 milestones, Start/taskbar/Plug and Play, IE/Netscape browser competition, Office dominance, and U.S./EU antitrust cases.",
+      "scope": "DE compared with Japanese: Section 2: GUI, Windows releases, IE/browser competition, Office, and antitrust proceedings.",
       "sourceHash": "ab1a9bfa6cfc1972b79cf14a146be4d83ef95f3e74025e627bfc9d491ad1d6d2",
       "translationHash": "6b9d88b04eeb51bc47321bd2268ec2e539fc0037f61ee8c7d85dc59cab4daaad"
     },
@@ -227,7 +228,7 @@
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
-      "scope": "DE compared with Japanese: Section 3: Ballmer succession, XP/server/Xbox successes, mobile shift, iPhone/Android, Windows Mobile/Phone, Nokia deal/write-downs, Vista and Windows 8, and internal silos.",
+      "scope": "DE compared with Japanese: Section 3: Ballmer period, XP/server/Xbox, smartphone shift, Windows Mobile/Phone, Nokia, Vista/Windows 8, and organizational silos.",
       "sourceHash": "ab1a9bfa6cfc1972b79cf14a146be4d83ef95f3e74025e627bfc9d491ad1d6d2",
       "translationHash": "6b9d88b04eeb51bc47321bd2268ec2e539fc0037f61ee8c7d85dc59cab4daaad"
     },
@@ -235,7 +236,7 @@
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
-      "scope": "DE compared with Japanese: Section 4: Nadella appointment and mobile/cloud-first vision; Azure position; Linux/open source and iOS/Android Office; GitHub acquisition; Microsoft 365 subscription; growth mindset.",
+      "scope": "DE compared with Japanese: Section 4: Nadella appointment/strategy; Azure; competitor platforms/open source; GitHub; Microsoft 365; growth mindset.",
       "sourceHash": "ab1a9bfa6cfc1972b79cf14a146be4d83ef95f3e74025e627bfc9d491ad1d6d2",
       "translationHash": "6b9d88b04eeb51bc47321bd2268ec2e539fc0037f61ee8c7d85dc59cab4daaad"
     },
@@ -243,7 +244,7 @@
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
-      "scope": "DE compared with Japanese: Section 5: OpenAI partnership, 2019 initial investment and Azure relationship, later investment/computing collaboration, ChatGPT, GPT-4, Copilot product integration, Bing AI, and Copilot+ PCs/NPU.",
+      "scope": "DE compared with Japanese: Section 5: OpenAI partnership/investment, Azure, ChatGPT/GPT-4, Copilot integrations, Bing, and Copilot+ PC/NPU.",
       "sourceHash": "ab1a9bfa6cfc1972b79cf14a146be4d83ef95f3e74025e627bfc9d491ad1d6d2",
       "translationHash": "6b9d88b04eeb51bc47321bd2268ec2e539fc0037f61ee8c7d85dc59cab4daaad"
     },
@@ -251,7 +252,7 @@
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
-      "scope": "DE compared with Japanese: Section 6: historical periods, mission statement, AI infrastructure, quantum computing, and AGI outlook.",
+      "scope": "DE compared with Japanese: Section 6: historical summary, mission statement, AI infrastructure, quantum computing, and AGI outlook.",
       "sourceHash": "ab1a9bfa6cfc1972b79cf14a146be4d83ef95f3e74025e627bfc9d491ad1d6d2",
       "translationHash": "6b9d88b04eeb51bc47321bd2268ec2e539fc0037f61ee8c7d85dc59cab4daaad"
     },
@@ -259,7 +260,7 @@
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
-      "scope": "PT compared with Japanese: Introduction: Microsoft’s Office, Windows, Azure, Copilot, long history, lost decade framing, and coverage of cloud/AI.",
+      "scope": "PT compared with Japanese: Introduction: products and services, company timeline, lost-decade framing, and cloud/AI coverage.",
       "sourceHash": "ab1a9bfa6cfc1972b79cf14a146be4d83ef95f3e74025e627bfc9d491ad1d6d2",
       "translationHash": "b7c1c997c7fa4184aef5384c65267d416ca2a48762da563a31f44d1ff1d93985"
     },
@@ -267,7 +268,7 @@
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
-      "scope": "PT compared with Japanese: Section 1: 1975 founders and Altair BASIC, 1980 IBM PC OS request, 86-DOS acquisition/adaptation, MS-DOS licensing model and compatibility ecosystem.",
+      "scope": "PT compared with Japanese: Section 1: founders, Altair BASIC, IBM PC request, 86-DOS acquisition/adaptation, and MS-DOS licensing model.",
       "sourceHash": "ab1a9bfa6cfc1972b79cf14a146be4d83ef95f3e74025e627bfc9d491ad1d6d2",
       "translationHash": "b7c1c997c7fa4184aef5384c65267d416ca2a48762da563a31f44d1ff1d93985"
     },
@@ -275,7 +276,7 @@
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
-      "scope": "PT compared with Japanese: Section 2: GUI transition, Windows 1.0/3.x/95 milestones, Start/taskbar/Plug and Play, IE/Netscape browser competition, Office dominance, and U.S./EU antitrust cases.",
+      "scope": "PT compared with Japanese: Section 2: GUI, Windows releases, IE/browser competition, Office, and antitrust proceedings.",
       "sourceHash": "ab1a9bfa6cfc1972b79cf14a146be4d83ef95f3e74025e627bfc9d491ad1d6d2",
       "translationHash": "b7c1c997c7fa4184aef5384c65267d416ca2a48762da563a31f44d1ff1d93985"
     },
@@ -283,7 +284,7 @@
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
-      "scope": "PT compared with Japanese: Section 3: Ballmer succession, XP/server/Xbox successes, mobile shift, iPhone/Android, Windows Mobile/Phone, Nokia deal/write-downs, Vista and Windows 8, and internal silos.",
+      "scope": "PT compared with Japanese: Section 3: Ballmer period, XP/server/Xbox, smartphone shift, Windows Mobile/Phone, Nokia, Vista/Windows 8, and organizational silos.",
       "sourceHash": "ab1a9bfa6cfc1972b79cf14a146be4d83ef95f3e74025e627bfc9d491ad1d6d2",
       "translationHash": "b7c1c997c7fa4184aef5384c65267d416ca2a48762da563a31f44d1ff1d93985"
     },
@@ -291,7 +292,7 @@
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
-      "scope": "PT compared with Japanese: Section 4: Nadella appointment and mobile/cloud-first vision; Azure position; Linux/open source and iOS/Android Office; GitHub acquisition; Microsoft 365 subscription; growth mindset.",
+      "scope": "PT compared with Japanese: Section 4: Nadella appointment/strategy; Azure; competitor platforms/open source; GitHub; Microsoft 365; growth mindset.",
       "sourceHash": "ab1a9bfa6cfc1972b79cf14a146be4d83ef95f3e74025e627bfc9d491ad1d6d2",
       "translationHash": "b7c1c997c7fa4184aef5384c65267d416ca2a48762da563a31f44d1ff1d93985"
     },
@@ -299,7 +300,7 @@
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
-      "scope": "PT compared with Japanese: Section 5: OpenAI partnership, 2019 initial investment and Azure relationship, later investment/computing collaboration, ChatGPT, GPT-4, Copilot product integration, Bing AI, and Copilot+ PCs/NPU.",
+      "scope": "PT compared with Japanese: Section 5: OpenAI partnership/investment, Azure, ChatGPT/GPT-4, Copilot integrations, Bing, and Copilot+ PC/NPU.",
       "sourceHash": "ab1a9bfa6cfc1972b79cf14a146be4d83ef95f3e74025e627bfc9d491ad1d6d2",
       "translationHash": "b7c1c997c7fa4184aef5384c65267d416ca2a48762da563a31f44d1ff1d93985"
     },
@@ -307,7 +308,7 @@
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
-      "scope": "PT compared with Japanese: Section 6: historical periods, mission statement, AI infrastructure, quantum computing, and AGI outlook.",
+      "scope": "PT compared with Japanese: Section 6: historical summary, mission statement, AI infrastructure, quantum computing, and AGI outlook.",
       "sourceHash": "ab1a9bfa6cfc1972b79cf14a146be4d83ef95f3e74025e627bfc9d491ad1d6d2",
       "translationHash": "b7c1c997c7fa4184aef5384c65267d416ca2a48762da563a31f44d1ff1d93985"
     },
@@ -315,7 +316,7 @@
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
-      "scope": "RU compared with Japanese: Introduction: Microsoft’s Office, Windows, Azure, Copilot, long history, lost decade framing, and coverage of cloud/AI.",
+      "scope": "RU compared with Japanese: Introduction: products and services, company timeline, lost-decade framing, and cloud/AI coverage.",
       "sourceHash": "ab1a9bfa6cfc1972b79cf14a146be4d83ef95f3e74025e627bfc9d491ad1d6d2",
       "translationHash": "ee0617765f0edc9771372fc73c33891bf36fa574f5d1222084abbc9a719bafa7"
     },
@@ -323,7 +324,7 @@
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
-      "scope": "RU compared with Japanese: Section 1: 1975 founders and Altair BASIC, 1980 IBM PC OS request, 86-DOS acquisition/adaptation, MS-DOS licensing model and compatibility ecosystem.",
+      "scope": "RU compared with Japanese: Section 1: founders, Altair BASIC, IBM PC request, 86-DOS acquisition/adaptation, and MS-DOS licensing model.",
       "sourceHash": "ab1a9bfa6cfc1972b79cf14a146be4d83ef95f3e74025e627bfc9d491ad1d6d2",
       "translationHash": "ee0617765f0edc9771372fc73c33891bf36fa574f5d1222084abbc9a719bafa7"
     },
@@ -331,7 +332,7 @@
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
-      "scope": "RU compared with Japanese: Section 2: GUI transition, Windows 1.0/3.x/95 milestones, Start/taskbar/Plug and Play, IE/Netscape browser competition, Office dominance, and U.S./EU antitrust cases.",
+      "scope": "RU compared with Japanese: Section 2: GUI, Windows releases, IE/browser competition, Office, and antitrust proceedings.",
       "sourceHash": "ab1a9bfa6cfc1972b79cf14a146be4d83ef95f3e74025e627bfc9d491ad1d6d2",
       "translationHash": "ee0617765f0edc9771372fc73c33891bf36fa574f5d1222084abbc9a719bafa7"
     },
@@ -339,7 +340,7 @@
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
-      "scope": "RU compared with Japanese: Section 3: Ballmer succession, XP/server/Xbox successes, mobile shift, iPhone/Android, Windows Mobile/Phone, Nokia deal/write-downs, Vista and Windows 8, and internal silos.",
+      "scope": "RU compared with Japanese: Section 3: Ballmer period, XP/server/Xbox, smartphone shift, Windows Mobile/Phone, Nokia, Vista/Windows 8, and organizational silos.",
       "sourceHash": "ab1a9bfa6cfc1972b79cf14a146be4d83ef95f3e74025e627bfc9d491ad1d6d2",
       "translationHash": "ee0617765f0edc9771372fc73c33891bf36fa574f5d1222084abbc9a719bafa7"
     },
@@ -347,7 +348,7 @@
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
-      "scope": "RU compared with Japanese: Section 4: Nadella appointment and mobile/cloud-first vision; Azure position; Linux/open source and iOS/Android Office; GitHub acquisition; Microsoft 365 subscription; growth mindset.",
+      "scope": "RU compared with Japanese: Section 4: Nadella appointment/strategy; Azure; competitor platforms/open source; GitHub; Microsoft 365; growth mindset.",
       "sourceHash": "ab1a9bfa6cfc1972b79cf14a146be4d83ef95f3e74025e627bfc9d491ad1d6d2",
       "translationHash": "ee0617765f0edc9771372fc73c33891bf36fa574f5d1222084abbc9a719bafa7"
     },
@@ -355,7 +356,7 @@
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
-      "scope": "RU compared with Japanese: Section 5: OpenAI partnership, 2019 initial investment and Azure relationship, later investment/computing collaboration, ChatGPT, GPT-4, Copilot product integration, Bing AI, and Copilot+ PCs/NPU.",
+      "scope": "RU compared with Japanese: Section 5: OpenAI partnership/investment, Azure, ChatGPT/GPT-4, Copilot integrations, Bing, and Copilot+ PC/NPU.",
       "sourceHash": "ab1a9bfa6cfc1972b79cf14a146be4d83ef95f3e74025e627bfc9d491ad1d6d2",
       "translationHash": "ee0617765f0edc9771372fc73c33891bf36fa574f5d1222084abbc9a719bafa7"
     },
@@ -363,7 +364,7 @@
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
-      "scope": "RU compared with Japanese: Section 6: historical periods, mission statement, AI infrastructure, quantum computing, and AGI outlook.",
+      "scope": "RU compared with Japanese: Section 6: historical summary, mission statement, AI infrastructure, quantum computing, and AGI outlook.",
       "sourceHash": "ab1a9bfa6cfc1972b79cf14a146be4d83ef95f3e74025e627bfc9d491ad1d6d2",
       "translationHash": "ee0617765f0edc9771372fc73c33891bf36fa574f5d1222084abbc9a719bafa7"
     },
@@ -371,7 +372,7 @@
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
-      "scope": "ID compared with Japanese: Introduction: Microsoft’s Office, Windows, Azure, Copilot, long history, lost decade framing, and coverage of cloud/AI.",
+      "scope": "ID compared with Japanese: Introduction: products and services, company timeline, lost-decade framing, and cloud/AI coverage.",
       "sourceHash": "ab1a9bfa6cfc1972b79cf14a146be4d83ef95f3e74025e627bfc9d491ad1d6d2",
       "translationHash": "6cb5bc570af89858134b8ff777e9fd9ee3e58b5a7601c752d7870d05c9b2fc11"
     },
@@ -379,7 +380,7 @@
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
-      "scope": "ID compared with Japanese: Section 1: 1975 founders and Altair BASIC, 1980 IBM PC OS request, 86-DOS acquisition/adaptation, MS-DOS licensing model and compatibility ecosystem.",
+      "scope": "ID compared with Japanese: Section 1: founders, Altair BASIC, IBM PC request, 86-DOS acquisition/adaptation, and MS-DOS licensing model.",
       "sourceHash": "ab1a9bfa6cfc1972b79cf14a146be4d83ef95f3e74025e627bfc9d491ad1d6d2",
       "translationHash": "6cb5bc570af89858134b8ff777e9fd9ee3e58b5a7601c752d7870d05c9b2fc11"
     },
@@ -387,7 +388,7 @@
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
-      "scope": "ID compared with Japanese: Section 2: GUI transition, Windows 1.0/3.x/95 milestones, Start/taskbar/Plug and Play, IE/Netscape browser competition, Office dominance, and U.S./EU antitrust cases.",
+      "scope": "ID compared with Japanese: Section 2: GUI, Windows releases, IE/browser competition, Office, and antitrust proceedings.",
       "sourceHash": "ab1a9bfa6cfc1972b79cf14a146be4d83ef95f3e74025e627bfc9d491ad1d6d2",
       "translationHash": "6cb5bc570af89858134b8ff777e9fd9ee3e58b5a7601c752d7870d05c9b2fc11"
     },
@@ -395,7 +396,7 @@
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
-      "scope": "ID compared with Japanese: Section 3: Ballmer succession, XP/server/Xbox successes, mobile shift, iPhone/Android, Windows Mobile/Phone, Nokia deal/write-downs, Vista and Windows 8, and internal silos.",
+      "scope": "ID compared with Japanese: Section 3: Ballmer period, XP/server/Xbox, smartphone shift, Windows Mobile/Phone, Nokia, Vista/Windows 8, and organizational silos.",
       "sourceHash": "ab1a9bfa6cfc1972b79cf14a146be4d83ef95f3e74025e627bfc9d491ad1d6d2",
       "translationHash": "6cb5bc570af89858134b8ff777e9fd9ee3e58b5a7601c752d7870d05c9b2fc11"
     },
@@ -403,7 +404,7 @@
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
-      "scope": "ID compared with Japanese: Section 4: Nadella appointment and mobile/cloud-first vision; Azure position; Linux/open source and iOS/Android Office; GitHub acquisition; Microsoft 365 subscription; growth mindset.",
+      "scope": "ID compared with Japanese: Section 4: Nadella appointment/strategy; Azure; competitor platforms/open source; GitHub; Microsoft 365; growth mindset.",
       "sourceHash": "ab1a9bfa6cfc1972b79cf14a146be4d83ef95f3e74025e627bfc9d491ad1d6d2",
       "translationHash": "6cb5bc570af89858134b8ff777e9fd9ee3e58b5a7601c752d7870d05c9b2fc11"
     },
@@ -411,7 +412,7 @@
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
-      "scope": "ID compared with Japanese: Section 5: OpenAI partnership, 2019 initial investment and Azure relationship, later investment/computing collaboration, ChatGPT, GPT-4, Copilot product integration, Bing AI, and Copilot+ PCs/NPU.",
+      "scope": "ID compared with Japanese: Section 5: OpenAI partnership/investment, Azure, ChatGPT/GPT-4, Copilot integrations, Bing, and Copilot+ PC/NPU.",
       "sourceHash": "ab1a9bfa6cfc1972b79cf14a146be4d83ef95f3e74025e627bfc9d491ad1d6d2",
       "translationHash": "6cb5bc570af89858134b8ff777e9fd9ee3e58b5a7601c752d7870d05c9b2fc11"
     },
@@ -419,7 +420,7 @@
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
-      "scope": "ID compared with Japanese: Section 6: historical periods, mission statement, AI infrastructure, quantum computing, and AGI outlook.",
+      "scope": "ID compared with Japanese: Section 6: historical summary, mission statement, AI infrastructure, quantum computing, and AGI outlook.",
       "sourceHash": "ab1a9bfa6cfc1972b79cf14a146be4d83ef95f3e74025e627bfc9d491ad1d6d2",
       "translationHash": "6cb5bc570af89858134b8ff777e9fd9ee3e58b5a7601c752d7870d05c9b2fc11"
     },
@@ -427,7 +428,7 @@
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
-      "scope": "HI compared with Japanese: Introduction: Microsoft’s Office, Windows, Azure, Copilot, long history, lost decade framing, and coverage of cloud/AI.",
+      "scope": "HI compared with Japanese: Introduction: products and services, company timeline, lost-decade framing, and cloud/AI coverage.",
       "sourceHash": "ab1a9bfa6cfc1972b79cf14a146be4d83ef95f3e74025e627bfc9d491ad1d6d2",
       "translationHash": "09a2cf8350110cc7b1614abd841acfc720b22cd99a3b4112d260de83574be19c"
     },
@@ -435,7 +436,7 @@
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
-      "scope": "HI compared with Japanese: Section 1: 1975 founders and Altair BASIC, 1980 IBM PC OS request, 86-DOS acquisition/adaptation, MS-DOS licensing model and compatibility ecosystem.",
+      "scope": "HI compared with Japanese: Section 1: founders, Altair BASIC, IBM PC request, 86-DOS acquisition/adaptation, and MS-DOS licensing model.",
       "sourceHash": "ab1a9bfa6cfc1972b79cf14a146be4d83ef95f3e74025e627bfc9d491ad1d6d2",
       "translationHash": "09a2cf8350110cc7b1614abd841acfc720b22cd99a3b4112d260de83574be19c"
     },
@@ -443,7 +444,7 @@
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
-      "scope": "HI compared with Japanese: Section 2: GUI transition, Windows 1.0/3.x/95 milestones, Start/taskbar/Plug and Play, IE/Netscape browser competition, Office dominance, and U.S./EU antitrust cases.",
+      "scope": "HI compared with Japanese: Section 2: GUI, Windows releases, IE/browser competition, Office, and antitrust proceedings.",
       "sourceHash": "ab1a9bfa6cfc1972b79cf14a146be4d83ef95f3e74025e627bfc9d491ad1d6d2",
       "translationHash": "09a2cf8350110cc7b1614abd841acfc720b22cd99a3b4112d260de83574be19c"
     },
@@ -451,7 +452,7 @@
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
-      "scope": "HI compared with Japanese: Section 3: Ballmer succession, XP/server/Xbox successes, mobile shift, iPhone/Android, Windows Mobile/Phone, Nokia deal/write-downs, Vista and Windows 8, and internal silos.",
+      "scope": "HI compared with Japanese: Section 3: Ballmer period, XP/server/Xbox, smartphone shift, Windows Mobile/Phone, Nokia, Vista/Windows 8, and organizational silos.",
       "sourceHash": "ab1a9bfa6cfc1972b79cf14a146be4d83ef95f3e74025e627bfc9d491ad1d6d2",
       "translationHash": "09a2cf8350110cc7b1614abd841acfc720b22cd99a3b4112d260de83574be19c"
     },
@@ -459,7 +460,7 @@
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
-      "scope": "HI compared with Japanese: Section 4: Nadella appointment and mobile/cloud-first vision; Azure position; Linux/open source and iOS/Android Office; GitHub acquisition; Microsoft 365 subscription; growth mindset.",
+      "scope": "HI compared with Japanese: Section 4: Nadella appointment/strategy; Azure; competitor platforms/open source; GitHub; Microsoft 365; growth mindset.",
       "sourceHash": "ab1a9bfa6cfc1972b79cf14a146be4d83ef95f3e74025e627bfc9d491ad1d6d2",
       "translationHash": "09a2cf8350110cc7b1614abd841acfc720b22cd99a3b4112d260de83574be19c"
     },
@@ -467,7 +468,7 @@
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
-      "scope": "HI compared with Japanese: Section 5: OpenAI partnership, 2019 initial investment and Azure relationship, later investment/computing collaboration, ChatGPT, GPT-4, Copilot product integration, Bing AI, and Copilot+ PCs/NPU.",
+      "scope": "HI compared with Japanese: Section 5: OpenAI partnership/investment, Azure, ChatGPT/GPT-4, Copilot integrations, Bing, and Copilot+ PC/NPU.",
       "sourceHash": "ab1a9bfa6cfc1972b79cf14a146be4d83ef95f3e74025e627bfc9d491ad1d6d2",
       "translationHash": "09a2cf8350110cc7b1614abd841acfc720b22cd99a3b4112d260de83574be19c"
     },
@@ -475,16 +476,272 @@
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
-      "scope": "HI compared with Japanese: Section 6: historical periods, mission statement, AI infrastructure, quantum computing, and AGI outlook.",
+      "scope": "HI compared with Japanese: Section 6: historical summary, mission statement, AI infrastructure, quantum computing, and AGI outlook.",
       "sourceHash": "ab1a9bfa6cfc1972b79cf14a146be4d83ef95f3e74025e627bfc9d491ad1d6d2",
       "translationHash": "09a2cf8350110cc7b1614abd841acfc720b22cd99a3b4112d260de83574be19c"
+    },
+    "section0_ar": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "AR compared with Japanese: Introduction: products and services, company timeline, lost-decade framing, and cloud/AI coverage.",
+      "sourceHash": "ab1a9bfa6cfc1972b79cf14a146be4d83ef95f3e74025e627bfc9d491ad1d6d2",
+      "translationHash": "b303f86deafd49b02402a7410c39a78e8abef9eb3b72f42eb3ccb85ec9a4d0dd"
+    },
+    "section1_ar": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "AR compared with Japanese: Section 1: founders, Altair BASIC, IBM PC request, 86-DOS acquisition/adaptation, and MS-DOS licensing model.",
+      "sourceHash": "ab1a9bfa6cfc1972b79cf14a146be4d83ef95f3e74025e627bfc9d491ad1d6d2",
+      "translationHash": "b303f86deafd49b02402a7410c39a78e8abef9eb3b72f42eb3ccb85ec9a4d0dd"
+    },
+    "section2_ar": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "AR compared with Japanese: Section 2: GUI, Windows releases, IE/browser competition, Office, and antitrust proceedings.",
+      "sourceHash": "ab1a9bfa6cfc1972b79cf14a146be4d83ef95f3e74025e627bfc9d491ad1d6d2",
+      "translationHash": "b303f86deafd49b02402a7410c39a78e8abef9eb3b72f42eb3ccb85ec9a4d0dd"
+    },
+    "section3_ar": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "AR compared with Japanese: Section 3: Ballmer period, XP/server/Xbox, smartphone shift, Windows Mobile/Phone, Nokia, Vista/Windows 8, and organizational silos.",
+      "sourceHash": "ab1a9bfa6cfc1972b79cf14a146be4d83ef95f3e74025e627bfc9d491ad1d6d2",
+      "translationHash": "b303f86deafd49b02402a7410c39a78e8abef9eb3b72f42eb3ccb85ec9a4d0dd"
+    },
+    "section4_ar": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "AR compared with Japanese: Section 4: Nadella appointment/strategy; Azure; competitor platforms/open source; GitHub; Microsoft 365; growth mindset.",
+      "sourceHash": "ab1a9bfa6cfc1972b79cf14a146be4d83ef95f3e74025e627bfc9d491ad1d6d2",
+      "translationHash": "b303f86deafd49b02402a7410c39a78e8abef9eb3b72f42eb3ccb85ec9a4d0dd"
+    },
+    "section5_ar": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "AR compared with Japanese: Section 5: OpenAI partnership/investment, Azure, ChatGPT/GPT-4, Copilot integrations, Bing, and Copilot+ PC/NPU.",
+      "sourceHash": "ab1a9bfa6cfc1972b79cf14a146be4d83ef95f3e74025e627bfc9d491ad1d6d2",
+      "translationHash": "b303f86deafd49b02402a7410c39a78e8abef9eb3b72f42eb3ccb85ec9a4d0dd"
+    },
+    "section6_ar": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "AR compared with Japanese: Section 6: historical summary, mission statement, AI infrastructure, quantum computing, and AGI outlook.",
+      "sourceHash": "ab1a9bfa6cfc1972b79cf14a146be4d83ef95f3e74025e627bfc9d491ad1d6d2",
+      "translationHash": "b303f86deafd49b02402a7410c39a78e8abef9eb3b72f42eb3ccb85ec9a4d0dd"
+    },
+    "section0_ko": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "KO compared with Japanese: Introduction: products and services, company timeline, lost-decade framing, and cloud/AI coverage.",
+      "sourceHash": "ab1a9bfa6cfc1972b79cf14a146be4d83ef95f3e74025e627bfc9d491ad1d6d2",
+      "translationHash": "126a22378513eb6432cbd35b70f24061872d7afbcd55f64ded3e8b707853a395"
+    },
+    "section1_ko": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "KO compared with Japanese: Section 1: founders, Altair BASIC, IBM PC request, 86-DOS acquisition/adaptation, and MS-DOS licensing model.",
+      "sourceHash": "ab1a9bfa6cfc1972b79cf14a146be4d83ef95f3e74025e627bfc9d491ad1d6d2",
+      "translationHash": "126a22378513eb6432cbd35b70f24061872d7afbcd55f64ded3e8b707853a395"
+    },
+    "section2_ko": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "KO compared with Japanese: Section 2: GUI, Windows releases, IE/browser competition, Office, and antitrust proceedings.",
+      "sourceHash": "ab1a9bfa6cfc1972b79cf14a146be4d83ef95f3e74025e627bfc9d491ad1d6d2",
+      "translationHash": "126a22378513eb6432cbd35b70f24061872d7afbcd55f64ded3e8b707853a395"
+    },
+    "section3_ko": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "KO compared with Japanese: Section 3: Ballmer period, XP/server/Xbox, smartphone shift, Windows Mobile/Phone, Nokia, Vista/Windows 8, and organizational silos.",
+      "sourceHash": "ab1a9bfa6cfc1972b79cf14a146be4d83ef95f3e74025e627bfc9d491ad1d6d2",
+      "translationHash": "126a22378513eb6432cbd35b70f24061872d7afbcd55f64ded3e8b707853a395"
+    },
+    "section4_ko": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "KO compared with Japanese: Section 4: Nadella appointment/strategy; Azure; competitor platforms/open source; GitHub; Microsoft 365; growth mindset.",
+      "sourceHash": "ab1a9bfa6cfc1972b79cf14a146be4d83ef95f3e74025e627bfc9d491ad1d6d2",
+      "translationHash": "126a22378513eb6432cbd35b70f24061872d7afbcd55f64ded3e8b707853a395"
+    },
+    "section5_ko": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "KO compared with Japanese: Section 5: OpenAI partnership/investment, Azure, ChatGPT/GPT-4, Copilot integrations, Bing, and Copilot+ PC/NPU.",
+      "sourceHash": "ab1a9bfa6cfc1972b79cf14a146be4d83ef95f3e74025e627bfc9d491ad1d6d2",
+      "translationHash": "126a22378513eb6432cbd35b70f24061872d7afbcd55f64ded3e8b707853a395"
+    },
+    "section6_ko": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "KO compared with Japanese: Section 6: historical summary, mission statement, AI infrastructure, quantum computing, and AGI outlook.",
+      "sourceHash": "ab1a9bfa6cfc1972b79cf14a146be4d83ef95f3e74025e627bfc9d491ad1d6d2",
+      "translationHash": "126a22378513eb6432cbd35b70f24061872d7afbcd55f64ded3e8b707853a395"
+    },
+    "section0_zh-cn": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "ZH-CN compared with Japanese: Introduction: products and services, company timeline, lost-decade framing, and cloud/AI coverage.",
+      "sourceHash": "ab1a9bfa6cfc1972b79cf14a146be4d83ef95f3e74025e627bfc9d491ad1d6d2",
+      "translationHash": "caa7f70c4a2c6cfd1a9be8c99f0b54a6e50c45167fb3f3d450a1416bf375bf9f"
+    },
+    "section1_zh-cn": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "ZH-CN compared with Japanese: Section 1: founders, Altair BASIC, IBM PC request, 86-DOS acquisition/adaptation, and MS-DOS licensing model.",
+      "sourceHash": "ab1a9bfa6cfc1972b79cf14a146be4d83ef95f3e74025e627bfc9d491ad1d6d2",
+      "translationHash": "caa7f70c4a2c6cfd1a9be8c99f0b54a6e50c45167fb3f3d450a1416bf375bf9f"
+    },
+    "section2_zh-cn": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "ZH-CN compared with Japanese: Section 2: GUI, Windows releases, IE/browser competition, Office, and antitrust proceedings.",
+      "sourceHash": "ab1a9bfa6cfc1972b79cf14a146be4d83ef95f3e74025e627bfc9d491ad1d6d2",
+      "translationHash": "caa7f70c4a2c6cfd1a9be8c99f0b54a6e50c45167fb3f3d450a1416bf375bf9f"
+    },
+    "section3_zh-cn": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "ZH-CN compared with Japanese: Section 3: Ballmer period, XP/server/Xbox, smartphone shift, Windows Mobile/Phone, Nokia, Vista/Windows 8, and organizational silos.",
+      "sourceHash": "ab1a9bfa6cfc1972b79cf14a146be4d83ef95f3e74025e627bfc9d491ad1d6d2",
+      "translationHash": "caa7f70c4a2c6cfd1a9be8c99f0b54a6e50c45167fb3f3d450a1416bf375bf9f"
+    },
+    "section4_zh-cn": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "ZH-CN compared with Japanese: Section 4: Nadella appointment/strategy; Azure; competitor platforms/open source; GitHub; Microsoft 365; growth mindset.",
+      "sourceHash": "ab1a9bfa6cfc1972b79cf14a146be4d83ef95f3e74025e627bfc9d491ad1d6d2",
+      "translationHash": "caa7f70c4a2c6cfd1a9be8c99f0b54a6e50c45167fb3f3d450a1416bf375bf9f"
+    },
+    "section5_zh-cn": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "ZH-CN compared with Japanese: Section 5: OpenAI partnership/investment, Azure, ChatGPT/GPT-4, Copilot integrations, Bing, and Copilot+ PC/NPU.",
+      "sourceHash": "ab1a9bfa6cfc1972b79cf14a146be4d83ef95f3e74025e627bfc9d491ad1d6d2",
+      "translationHash": "caa7f70c4a2c6cfd1a9be8c99f0b54a6e50c45167fb3f3d450a1416bf375bf9f"
+    },
+    "section6_zh-cn": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "ZH-CN compared with Japanese: Section 6: historical summary, mission statement, AI infrastructure, quantum computing, and AGI outlook.",
+      "sourceHash": "ab1a9bfa6cfc1972b79cf14a146be4d83ef95f3e74025e627bfc9d491ad1d6d2",
+      "translationHash": "caa7f70c4a2c6cfd1a9be8c99f0b54a6e50c45167fb3f3d450a1416bf375bf9f"
+    },
+    "section0_zh-tw": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "ZH-TW compared with Japanese: Introduction: products and services, company timeline, lost-decade framing, and cloud/AI coverage.",
+      "sourceHash": "ab1a9bfa6cfc1972b79cf14a146be4d83ef95f3e74025e627bfc9d491ad1d6d2",
+      "translationHash": "91f43bdcbf7bb75c98a8f28023424f2f48f34c322aaaa9709cec6ac067bf7cde"
+    },
+    "section1_zh-tw": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "ZH-TW compared with Japanese: Section 1: founders, Altair BASIC, IBM PC request, 86-DOS acquisition/adaptation, and MS-DOS licensing model.",
+      "sourceHash": "ab1a9bfa6cfc1972b79cf14a146be4d83ef95f3e74025e627bfc9d491ad1d6d2",
+      "translationHash": "91f43bdcbf7bb75c98a8f28023424f2f48f34c322aaaa9709cec6ac067bf7cde"
+    },
+    "section2_zh-tw": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "ZH-TW compared with Japanese: Section 2: GUI, Windows releases, IE/browser competition, Office, and antitrust proceedings.",
+      "sourceHash": "ab1a9bfa6cfc1972b79cf14a146be4d83ef95f3e74025e627bfc9d491ad1d6d2",
+      "translationHash": "91f43bdcbf7bb75c98a8f28023424f2f48f34c322aaaa9709cec6ac067bf7cde"
+    },
+    "section3_zh-tw": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "ZH-TW compared with Japanese: Section 3: Ballmer period, XP/server/Xbox, smartphone shift, Windows Mobile/Phone, Nokia, Vista/Windows 8, and organizational silos.",
+      "sourceHash": "ab1a9bfa6cfc1972b79cf14a146be4d83ef95f3e74025e627bfc9d491ad1d6d2",
+      "translationHash": "91f43bdcbf7bb75c98a8f28023424f2f48f34c322aaaa9709cec6ac067bf7cde"
+    },
+    "section4_zh-tw": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "ZH-TW compared with Japanese: Section 4: Nadella appointment/strategy; Azure; competitor platforms/open source; GitHub; Microsoft 365; growth mindset.",
+      "sourceHash": "ab1a9bfa6cfc1972b79cf14a146be4d83ef95f3e74025e627bfc9d491ad1d6d2",
+      "translationHash": "91f43bdcbf7bb75c98a8f28023424f2f48f34c322aaaa9709cec6ac067bf7cde"
+    },
+    "section5_zh-tw": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "ZH-TW compared with Japanese: Section 5: OpenAI partnership/investment, Azure, ChatGPT/GPT-4, Copilot integrations, Bing, and Copilot+ PC/NPU.",
+      "sourceHash": "ab1a9bfa6cfc1972b79cf14a146be4d83ef95f3e74025e627bfc9d491ad1d6d2",
+      "translationHash": "91f43bdcbf7bb75c98a8f28023424f2f48f34c322aaaa9709cec6ac067bf7cde"
+    },
+    "section6_zh-tw": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "ZH-TW compared with Japanese: Section 6: historical summary, mission statement, AI infrastructure, quantum computing, and AGI outlook.",
+      "sourceHash": "ab1a9bfa6cfc1972b79cf14a146be4d83ef95f3e74025e627bfc9d491ad1d6d2",
+      "translationHash": "91f43bdcbf7bb75c98a8f28023424f2f48f34c322aaaa9709cec6ac067bf7cde"
     }
   },
   "remaining": [
-    "ar",
-    "ko",
-    "zh-cn",
-    "zh-tw"
+    "Independent human verification of historical claims in the Japanese source and translations.",
+    "Native-language editorial review for meaning, terminology, and naturalness in all 12 editions.",
+    "Full-site build, accessibility, visual, and performance review.",
+    "Deployed-page verification after publication."
   ],
-  "scopeIncomplete": true
+  "scopeIncomplete": true,
+  "articleBuildVerification": {
+    "command": "hugo --contentDir .tmp/microsoft-review-20261219/content --destination .tmp/microsoft-review-20261219/public --noBuildLock --minify --buildFuture --baseURL https://kenji.blog/",
+    "hugoVersion": "v0.139.0 extended",
+    "exitCode": 0,
+    "generatedReviewedRoutes": [
+      "/en/p/history-of-microsoft/",
+      "/es/p/history-of-microsoft/",
+      "/fr/p/history-of-microsoft/",
+      "/de/p/history-of-microsoft/",
+      "/pt/p/history-of-microsoft/",
+      "/ru/p/history-of-microsoft/",
+      "/id/p/history-of-microsoft/",
+      "/hi/p/history-of-microsoft/",
+      "/ar/p/history-of-microsoft/",
+      "/ko/p/history-of-microsoft/",
+      "/zh-cn/p/history-of-microsoft/",
+      "/zh-tw/p/history-of-microsoft/"
+    ],
+    "renderedChecks": "All 12 language pages contain at least seven rendered h2 sections and the two correctly localized internal hrefs (iPhone history and search-engine article). Live routes for both destinations returned HTTP 200 in all 12 locales across this and the preceding batch.",
+    "warnings": [
+      "Article-only content build reports absent search/archive/JSON home layouts and missing Portuguese theme strings.",
+      "No full-site, accessibility, visual, performance, or deployed-page check was performed."
+    ]
+  },
+  "localizedInternalLinks": {
+    "destinations": [
+      "/p/history-of-iphone/",
+      "/p/how-search-engines-work/"
+    ],
+    "liveHttpStatus": "200 for both destinations in all 12 locales, checked in two batches.",
+    "rendered": "Both hrefs are localized to the article language in all 12 generated pages."
+  }
 }
