@@ -108,10 +108,10 @@ flowchart LR
 ```
 
 ### 3.3 The Mechanics of Ressentiment
-Ressentiment is not simple envy; it is poisoned, festering hostility that cannot discharge itself in action and instead takes refuge in imaginary, metaphysical revenge. The weak invent hellfire for the strong and paradise for the humble, converting biological incapacity into moral superiority.
+Ressentiment is not simple envy; it is poisoned, festering hostility that cannot discharge itself in direct retaliation and instead takes refuge in imagined revenge. Through this revaluation of values, the powerful are called evil, while weakness, poverty, patience, and forgiveness are recast as good. Nietzsche interprets the spread of this moral inversion as a slave revolt in values ([SEP: Friedrich Nietzsche](https://plato.stanford.edu/entries/nietzsche/)).
 
 ### 3.4 Ascetic Ideals and the Guilt of Bad Conscience
-When primitive instincts of cruelty and aggression were curbed by the rise of state structures, humans turned their violent drives inward upon themselves. This internal torture gave birth to "bad conscience" (guilt). The ascetic priest capitalized on this internal wound, telling sufferers that their agony was their own fault—the punishment for "sin."
+When primitive instincts of cruelty and aggression were curbed by the rise of state structures, humans turned their violent drives inward upon themselves. This internalization gave rise to "bad conscience" (guilt). Nietzsche argues that people struggle not with pain itself so much as with suffering that seems meaningless. The ascetic priest gives that suffering an explanation—sin and punishment—so it can be endured, but at the cost of turning against the body, sexuality, desire, and earthly life. The priest thus channels an internal wound into self-denial ([SEP: Friedrich Nietzsche](https://plato.stanford.edu/entries/nietzsche/)).
 
 ## Chapter 4: The Will to Power (Wille zur Macht)
 

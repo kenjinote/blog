@@ -4,18 +4,18 @@
     "post/friedrich-nietzsche-philosophy-nihilism-will-to-power-superman/index.en.md": {
       "source": "post/friedrich-nietzsche-philosophy-nihilism-will-to-power-superman/index.ja.md",
       "sourceHash": "1797146bb61bca62dc9be1c2638fd2a4e906141b71915422d1dcf73adc87d8bb",
-      "translationHash": "f3f446f0c494160c9b079ba125a54ca2d836aea2fe5dbe9bc06260b71008e0e6",
+      "translationHash": "6d1339b1b4dce56c16d76e79c7fb92183add6bc7ab743cf896894571b6eac0cf",
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Targeted source-to-translation comparison of Chapter 7 found the whole Apollonian/Dionysian discussion missing from English. Added a translation covering both drives, their role in Greek tragedy, the Socratic turn, and the later Dionysian affirmation. This is not a full article-level meaning pass. Compared the English introduction and Chapter 1 with the Japanese source. Removed an unsupported claim that Nietzsche exposed truth and morality as psychological defense mechanisms, restored the source topics of Schicksal and contemporary AI/biotechnology, and aligned the active-nihilism diagram. Restored the omitted Lou von Salomé episode without asserting it caused Zarathustra; softened the horse-collapse anecdote and the description of the posthumous Will to Power compilation. Compared Chapter 2 with the Japanese source: aligned the explanation of the death of God with the erosion of transcendent standards through critical inquiry, restored the source’s explanation of fictive values and loss of meaning, and removed an unsupported causal claim about the Last Man. The nihilism quote is now attributed to an unpublished note."
+          "note": "Targeted source-to-translation comparison of Chapter 7 found the whole Apollonian/Dionysian discussion missing from English. Added a translation covering both drives, their role in Greek tragedy, the Socratic turn, and the later Dionysian affirmation. This is not a full article-level meaning pass. Compared the English introduction and Chapter 1 with the Japanese source. Removed an unsupported claim that Nietzsche exposed truth and morality as psychological defense mechanisms, restored the source topics of Schicksal and contemporary AI/biotechnology, and aligned the active-nihilism diagram. Restored the omitted Lou von Salomé episode without asserting it caused Zarathustra; softened the horse-collapse anecdote and the description of the posthumous Will to Power compilation. Compared Chapter 2 with the Japanese source: aligned the explanation of the death of God with the erosion of transcendent standards through critical inquiry, restored the source’s explanation of fictive values and loss of meaning, and removed an unsupported causal claim about the Last Man. The nihilism quote is now attributed to an unpublished note. Compared Chapter 3 with the Japanese source. Replaced the inaccurate “biological incapacity” explanation of ressentiment with inability to retaliate directly, and restored the source distinction that people struggle with meaningless suffering and that the ascetic interpretation gives suffering meaning while turning people against embodied life."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked terminology in the added section for Apollonian, Dionysian, principle of individuation, ecstasy, tragic chorus, and Socratic rationalism against the Japanese headings and section text. Terminology elsewhere remains unreviewed. In this scope, aligned the English terms for Schicksal/destiny, active nihilism as destruction and revaluation of existing values, and the posthumous compilation of Nietzsche’s notes. Replaced the grammatical error “destruction, overcome” with “destruction, self-overcoming”; aligned active nihilism and passive nihilism table examples with the Japanese source."
+          "note": "Checked terminology in the added section for Apollonian, Dionysian, principle of individuation, ecstasy, tragic chorus, and Socratic rationalism against the Japanese headings and section text. Terminology elsewhere remains unreviewed. In this scope, aligned the English terms for Schicksal/destiny, active nihilism as destruction and revaluation of existing values, and the posthumous compilation of Nietzsche’s notes. Replaced the grammatical error “destruction, overcome” with “destruction, self-overcoming”; aligned active nihilism and passive nihilism table examples with the Japanese source. In Chapter 3, corrected ressentiment and bad-conscience terminology and aligned the ascetic-priest discussion with the source’s account of sin, guilt, and self-denial."
         },
         "mathematics": {
           "status": "not_applicable",
@@ -27,22 +27,22 @@
         },
         "links": {
           "status": "checked",
-          "note": "Added and opened the SEP biography for the Lou Salomé/collapse context and the Nietzsche Source Digital Critical Edition for KGW/KSA and notebook provenance. Other article links remain unaudited. The new biography and notebook references were checked against the SEP entry, Cambridge biography chapter, and Nietzsche Source digital critical edition. Links elsewhere in the article remain unaudited."
+          "note": "Added and opened the SEP biography for the Lou Salomé/collapse context and the Nietzsche Source Digital Critical Edition for KGW/KSA and notebook provenance. Other article links remain unaudited. The new biography and notebook references were checked against the SEP entry, Cambridge biography chapter, and Nietzsche Source digital critical edition. Links elsewhere in the article remain unaudited. Added the SEP Nietzsche overview for the revised Chapter 3 account of ressentiment and ascetic interpretation; the destination was opened during this review. Other article links remain unaudited."
         }
       },
-      "summary": "Partial AI review only. Added the omitted Chapter 7 material to English and renumbered subsequent chapters to match the Japanese source. The overall edition remains scope-incomplete: other sections were not fully compared, the Mermaid diagrams were not rendered, and all other translations remain unreviewed. A further partial pass compared the introduction and all of Chapter 1 with the Japanese source. Corrected overstatement and omissions in the introduction, restored the Lou von Salomé episode, qualified the possibly anecdotal horse-collapse story, and described The Will to Power as a posthumous compilation of notes rather than a forged finished book. Added SEP and Nietzsche Source references. The rest of English and all other editions remain scope-incomplete. A partial Chapter 2 comparison corrected claims about the death of God, the provenance of Nietzsche’s nihilism note, and the Last Man; restored the source’s fictive-values explanation and repaired the active-nihilism terminology. The English introduction and Chapter 1 were also compared: unsupported psychological-defense claims and modern-context additions were corrected, Salomé coverage restored with a qualified account of its significance, the horse episode qualified as possibly anecdotal, and The Will to Power described as a posthumous compilation. Added SEP, Cambridge, and Nietzsche Source references. The remaining article and 11 translations remain scope-incomplete.",
+      "summary": "Partial AI review only. Added the omitted Chapter 7 material to English and renumbered subsequent chapters to match the Japanese source. The overall edition remains scope-incomplete: other sections were not fully compared, the Mermaid diagrams were not rendered, and all other translations remain unreviewed. A further partial pass compared the introduction and all of Chapter 1 with the Japanese source. Corrected overstatement and omissions in the introduction, restored the Lou von Salomé episode, qualified the possibly anecdotal horse-collapse story, and described The Will to Power as a posthumous compilation of notes rather than a forged finished book. Added SEP and Nietzsche Source references. The rest of English and all other editions remain scope-incomplete. A partial Chapter 2 comparison corrected claims about the death of God, the provenance of Nietzsche’s nihilism note, and the Last Man; restored the source’s fictive-values explanation and repaired the active-nihilism terminology. The English introduction and Chapter 1 were also compared: unsupported psychological-defense claims and modern-context additions were corrected, Salomé coverage restored with a qualified account of its significance, the horse episode qualified as possibly anecdotal, and The Will to Power described as a posthumous compilation. Added SEP, Cambridge, and Nietzsche Source references. The remaining article and 11 translations remain scope-incomplete. A partial Chapter 3 comparison corrected the biological-incapacity wording about ressentiment and restored the source’s distinction between pain and meaningless suffering, including the ascetic priest’s role and self-denial. Added a link to the SEP Nietzsche overview. English Chapters 4–10 and all other editions remain scope-incomplete.",
       "limitations": [
-        "Partial AI-only review. This pass covers the English introduction and Chapters 1–2 only; Chapters 3–10 and the other 11 translations still require sentence-level review.",
+        "Partial AI-only review. This pass covers the English introduction and Chapters 1–3 only; Chapters 4–10 and the other 11 translations still require sentence-level review.",
         "No native English editor or Nietzsche subject-matter expert has signed off.",
         "A Hugo 0.139 article-slice build succeeded, but Mermaid diagrams were not visually rendered and no full-site, browser, or deployed-page review was performed.",
         "The article’s broader Japanese framing may also contain claims requiring source review; this pass did not independently fact-check every source claim."
       ],
       "buildVerification": {
-        "command": "hugo --contentDir .tmp/nietzsche-review-continuation-20261219c/content --destination .tmp/nietzsche-review-continuation-20261219c/public --minify",
+        "command": "hugo --contentDir .tmp/nietzsche-review-continuation-20261219d/content --destination .tmp/nietzsche-review-continuation-20261219d/public --minify",
         "hugoVersion": "v0.139.0 extended",
         "exitCode": 0,
         "localizedArticlePages": 12,
-        "renderedChecks": "English article generated; revised introduction and Chapters 1–2, corrected Mermaid label, and added SEP/Cambridge/Nietzsche Source references are present in rendered HTML.",
+        "renderedChecks": "English article generated; reviewed introduction and Chapters 1–3, corrected Mermaid label, and links are present in rendered HTML.",
         "warnings": [
           "Article-only build reports absent search/archive/JSON home layouts.",
           "Portuguese theme translation warnings remain.",
@@ -52,7 +52,8 @@
       "sources": [
         "https://plato.stanford.edu/archives/spr2024/entries/nietzsche-life-works/",
         "https://www.cambridge.org/core/books/abs/nietzsche/lou-salome/AB90BD96F7D044190C97B1D467CD6703",
-        "https://doc.nietzschesource.org/en/ekgwb"
+        "https://doc.nietzschesource.org/en/ekgwb",
+        "https://plato.stanford.edu/entries/nietzsche/"
       ]
     },
     "post/friedrich-nietzsche-philosophy-nihilism-will-to-power-superman/index.de.md": {
