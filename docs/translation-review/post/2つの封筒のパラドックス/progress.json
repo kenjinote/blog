@@ -18,10 +18,11 @@
       "zh-tw": 9,
       "fr": 9,
       "es": 9,
-      "ko": 9
+      "ko": 9,
+      "de": 9
     },
     "findings": [
-      "All 12 translations have nine top-level sections; English, Simplified Chinese, Traditional Chinese, French, Spanish, and Korean have been reviewed in this pass. The other six translations remain unreviewed."
+      "All 12 translations have nine top-level sections; English, Simplified Chinese, Traditional Chinese, French, Spanish, Korean, and German have been reviewed in this pass. The other five translations remain unreviewed."
     ]
   },
   "sectionReviews": {
@@ -456,6 +457,78 @@
       "scope": "9절의 역수이자 종속적인 교환비, 원래 봉투로 돌아옴, 관측 후 정보 변화와 의사결정 결론의 한계를 확인.",
       "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
       "translationHash": "ba1726107e4f185cfd7938b4945b3b7383e875817d65cfcd99421afcda93d3ad"
+    },
+    "section1_de": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "Deutscher Abschnitt 1 mit Japanisch verglichen: Auswahlmodell, faire unabhängige Wahl, endliche Einzelrealisierungen und Abgrenzung zum endlichen Erwartungswert.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "61694e2a7ec98a53e72fc6bb4df631c2ec004d7f6293b4a9695715182b5faf97"
+    },
+    "section2_de": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "Abschnitt 2 geprüft: verlockende 25%-Rechnung, unbegründete gleiche Posteriorwahrscheinlichkeit, Zirkelschlussdiagramm und Konditionierungsfehler.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "61694e2a7ec98a53e72fc6bb4df631c2ec004d7f6293b4a9695715182b5faf97"
+    },
+    "section3_de": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "Abschnitt 3 geprüft: Symmetrie vor dem Öffnen, gleiche Verteilung von X/Y, Folgerung bei endlichem Erwartungswert und Grenze der Subtraktion unendlicher Werte.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "61694e2a7ec98a53e72fc6bb4df631c2ec004d7f6293b4a9695715182b5faf97"
+    },
+    "section4_de": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "Abschnitt 4 mit Bayes geprüft: diskrete A-priori-Masse, q(x)-Formel, bedingter Tauschgewinn, Träger und positiver Nenner.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "61694e2a7ec98a53e72fc6bb4df631c2ec004d7f6293b4a9695715182b5faf97"
+    },
+    "section5_de": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "Abschnitt 5 geprüft: 5.000/10.000-Yen-Prior, bedingte Wahrscheinlichkeiten, Erwartungswert 12.500, Gesamtverteilung und Nullmittel, endliches-Budget-Gegenbeispiel.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "61694e2a7ec98a53e72fc6bb4df631c2ec004d7f6293b4a9695715182b5faf97"
+    },
+    "section6_de": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "Abschnitt 6 geprüft: Integrierbarkeit von g(X) bei endlichem Erwartungswert und Satz vom totalen Erwartungswert; MIT-Unterlagen bestätigen die Bedingungen.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "61694e2a7ec98a53e72fc6bb4df631c2ec004d7f6293b4a9695715182b5faf97"
+    },
+    "section7_de": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "Abschnitt 7 mit Broome abgeglichen: normierter geometrischer Prior, unendlicher Erwartungswert, Posterior 2/5, positiver bedingter Vorteil auf dem Träger, beide signierten Teile unendlich und Differenzerwartungswert undefiniert.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "61694e2a7ec98a53e72fc6bb4df631c2ec004d7f6293b4a9695715182b5faf97"
+    },
+    "section8_de": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "Abschnitt 8 mit Broome-Herleitung abgeglichen: Variablentransformationsfaktor, bedingte Dichte, Normierung/unendlicher Mittelwert und q(x)>1/3.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "61694e2a7ec98a53e72fc6bb4df631c2ec004d7f6293b4a9695715182b5faf97"
+    },
+    "section9_de": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "Abschnitt 9 geprüft: reziproke abhängige Tauschverhältnisse, Rücktausch, Informationsänderung und Reichweite der Entscheidungsaussage.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "61694e2a7ec98a53e72fc6bb4df631c2ec004d7f6293b4a9695715182b5faf97"
     }
   },
   "translations": {
@@ -482,6 +555,10 @@
     "post/2つの封筒のパラドックス/index.ko.md": {
       "status": "scope_incomplete",
       "note": "한국어 9개 절을 일본어 원문과 대조했습니다. 다른 6개 번역은 미검토이며, 기사 단독 빌드는 통과했습니다. 원어민 검토, 브라우저 시각 검토, 전체 사이트 빌드와 배포 확인은 남아 있습니다."
+    },
+    "post/2つの封筒のパラドックス/index.de.md": {
+      "status": "scope_incomplete",
+      "note": "Alle neun deutschen Abschnitte mit dem japanischen Original verglichen. Fünf Übersetzungen bleiben ungeprüft; der Artikel-Einzelbuild war erfolgreich. Keine muttersprachliche Abnahme, visuelle Browserprüfung, vollständiger Site-Build oder Deployment-Check."
     }
   },
   "build": {
