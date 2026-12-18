@@ -21,10 +21,11 @@
       "ko": 9,
       "de": 9,
       "ru": 9,
-      "pt": 9
+      "pt": 9,
+      "id": 9
     },
     "findings": [
-      "All 12 translations have nine top-level sections; English, Simplified Chinese, Traditional Chinese, French, Spanish, Korean, German, Russian, and Portuguese have been reviewed in this pass. The other three translations remain unreviewed."
+      "All 12 translations have nine top-level sections; English, Simplified Chinese, Traditional Chinese, French, Spanish, Korean, German, Russian, Portuguese, and Indonesian have been reviewed in this pass. Hindi and Arabic remain unreviewed."
     ]
   },
   "sectionReviews": {
@@ -675,6 +676,78 @@
       "scope": "Seção 9 verificada: razões recíprocas dependentes, retorno ao envelope original, mudança de informação e limites da conclusão decisória.",
       "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
       "translationHash": "0dab21bf3e06c3f56045d2aa331c0f5c15de61606ed14d29074a9ba1527d52b0"
+    },
+    "section1_id": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "Bagian Indonesia 1 dibandingkan dengan Jepang: model pemilihan amplop, pemilihan adil dan independen, realisasi berhingga dan perbedaannya dari nilai harapan berhingga.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "922416e6e3dbe0e09670e192f539e41586f49a3991f9ad968cff7bbafbea35ef"
+    },
+    "section2_id": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "Bagian 2 diperiksa: hitungan 25% yang menggoda, asumsi posterior setara tanpa dasar, diagram penalaran melingkar, dan kesalahan pengondisian.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "922416e6e3dbe0e09670e192f539e41586f49a3991f9ad968cff7bbafbea35ef"
+    },
+    "section3_id": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "Bagian 3 diperiksa: simetri sebelum dibuka, distribusi X/Y yang sama, hasil ketika nilai harapan berhingga, dan batas pengurangan dua tak terhingga.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "922416e6e3dbe0e09670e192f539e41586f49a3991f9ad968cff7bbafbea35ef"
+    },
+    "section4_id": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "Bagian 4 diperiksa dengan Bayes: prior diskret, rumus q(x), keuntungan bersyarat, support, dan penyebut positif.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "922416e6e3dbe0e09670e192f539e41586f49a3991f9ad968cff7bbafbea35ef"
+    },
+    "section5_id": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "Bagian 5 diperiksa: prior 5.000/10.000 yen, peluang bersyarat, harapan 12.500, distribusi pengamatan keseluruhan, keuntungan rata-rata nol, dan contoh anggaran berhingga.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "922416e6e3dbe0e09670e192f539e41586f49a3991f9ad968cff7bbafbea35ef"
+    },
+    "section6_id": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "Bagian 6 diperiksa: integrabilitas g(X) pada nilai harapan berhingga, hukum nilai harapan total, dan keuntungan rata-rata nol; catatan MIT mengonfirmasi syaratnya.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "922416e6e3dbe0e09670e192f539e41586f49a3991f9ad968cff7bbafbea35ef"
+    },
+    "section7_id": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "Bagian 7 dibandingkan dengan Broome: prior geometrik ternormalisasi yang proper, nilai harapan tak terhingga, posterior 2/5, keuntungan bersyarat positif pada support, bagian positif/negatif tak terhingga dan selisih bertanda tak terdefinisi.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "922416e6e3dbe0e09670e192f539e41586f49a3991f9ad968cff7bbafbea35ef"
+    },
+    "section8_id": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "Bagian 8 dibandingkan dengan derivasi Broome: faktor perubahan variabel, rumus densitas bersyarat, normalisasi/nilai harapan tak terhingga, dan q(x)>1/3.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "922416e6e3dbe0e09670e192f539e41586f49a3991f9ad968cff7bbafbea35ef"
+    },
+    "section9_id": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "Bagian 9 diperiksa: rasio pertukaran saling berkebalikan dan dependen, kembali ke amplop awal, perubahan informasi, dan batas kesimpulan keputusan.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "922416e6e3dbe0e09670e192f539e41586f49a3991f9ad968cff7bbafbea35ef"
     }
   },
   "translations": {
@@ -713,6 +786,10 @@
     "post/2つの封筒のパラドックス/index.pt.md": {
       "status": "scope_incomplete",
       "note": "As nove seções em português foram comparadas ao original japonês. Três traduções ainda não foram revistas; a compilação isolada do artigo passou. Faltam revisão nativa, inspeção visual no navegador, compilação completa e verificação após publicação."
+    },
+    "post/2つの封筒のパラドックス/index.id.md": {
+      "status": "scope_incomplete",
+      "note": "Kesembilan bagian bahasa Indonesia dibandingkan dengan naskah Jepang. Hindi dan Arab belum ditinjau; build artikel terisolasi berhasil. Belum ada persetujuan peninjau asli, pemeriksaan visual browser, build seluruh situs, atau verifikasi publikasi."
     }
   },
   "build": {
