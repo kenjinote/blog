@@ -128,6 +128,9 @@ Hobbes dan Hume membedakan kebebasan dari paksaan eksternal; bagi Hume, keniscay
 ### Tantangan Harry Frankfurt terhadap Prinsip Kemungkinan Alternatif (PAP, 1969)
 
 Pada 1969, melalui eksperimen pikiran <strong>Black dan Jones</strong> dalam artikelnya *«Alternate Possibilities and Moral Responsibility»*, <strong>Harry Frankfurt</strong> menantang <strong>Prinsip Kemungkinan Alternatif (PAP: $\text{Resp}(S,A) \implies \Diamond \neg A$)</strong>:
+
+Uraian berikut adalah varian skematis untuk menjelaskan argumen, bukan rekonstruksi harfiah kasus asli Frankfurt. Rincian cip saraf dan tanda neurologis merupakan asumsi dalam eksperimen pikiran ini.
+
 * Ahli bedah saraf <strong>Black</strong> ingin <strong>Jones</strong> memilih kandidat $X$ dan secara diam-diam menanamkan cip di otaknya.
 * <strong>Protokol kontrafaktual</strong>: Jika Jones menunjukkan tanda neurologis awal $T$ bahwa ia akan memilih $Y$, cip tersebut langsung aktif dan memaksa Jones secara elektronik untuk memilih $X$. Jika Jones menunjukkan tanda $\neg T$ dan memutuskan sendiri untuk memilih $X$, cip tersebut tetap <strong>sepenuhnya tidak aktif (dormant)</strong>.
 * <strong>Urutan aktual</strong>: Jones mempertimbangkan alasannya sendiri dan secara sukarela memilih $X$; cip Black tidak pernah aktif sama sekali!

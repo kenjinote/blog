@@ -128,6 +128,9 @@ Hobbes et Hume distinguent la liberté de la contrainte extérieure ; pour Hume,
 ### La mise à l’épreuve du Principe des Possibilités Alternatives (PAP) par Harry Frankfurt (1969)
 
 En 1969, dans son article *« Alternate Possibilities and Moral Responsibility »*, <strong>Harry Frankfurt</strong> a mis en question le <strong>Principe des Possibilités Alternatives (PAP : $\text{Resp}(S,A) \implies \Diamond \neg A$)</strong> au moyen de l’expérience de pensée de <strong>Black et Jones</strong> :
+
+La description qui suit est une variante schématique destinée à éclairer l’argument, et non une reconstitution littérale du cas original de Frankfurt. La puce neuronale et les signes neurologiques sont des hypothèses de cette expérience de pensée.
+
 * Le neurochirurgien <strong>Black</strong> veut que <strong>Jones</strong> vote pour le candidat $X$ et implante secrètement une puce dans son cerveau.
 * <strong>Protocole contrefactuel</strong> : Si Jones montre le signe neurologique précurseur $T$ indiquant qu'il va voter pour $Y$, la puce s'active et force électroniquement Jones à voter pour $X$. Si Jones montre le signe $\neg T$ et décide de lui-même de voter pour $X$, la puce reste <strong>totalement dormante</strong>.
 * <strong>Séquence actuelle</strong> : Jones délibère seul et vote de plein gré pour $X$ ; la puce de Black n'intervient jamais !

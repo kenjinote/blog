@@ -156,6 +156,9 @@ $$|\psi\rangle = c_1 |\text{放电：选择行为 } A\rangle + c_2 |\text{不放
 
 其他行动可能性原理（PAP）在哲学史上得到广泛支持，但并非始终普遍接受。在自由意志与决定论的讨论中，直到约20世纪中叶，双方才常把它作为前提。哈里·法兰克福于1969年发表论文，对这一原理提出挑战（<a href="https://plato.stanford.edu/entries/alternative-possibilities/">SEP：PAP的历史与争论</a>）：
 
+以下是为说明论点而作的示意性改写，并非对法兰克福原始案例的逐字重构。神经芯片和神经先兆的细节均是这一思想实验的设定。
+
+
 $$\mathbf{PAP}: \quad \text{行动者 } S \text{ 对行为 } A \text{ 负有道德责任} \implies S \text{ 当时本可以采取其他行动 } (\Diamond \neg A).$$
 
 1969年，美国哲学家<strong>哈里·法兰克福（Harry Frankfurt）</strong>在论文《采取其他行动的可能性与道德责任》中提出<strong>布莱克与琼斯</strong>的思想实验，借此挑战PAP：布莱克只在琼斯将要选择另一行动时才准备介入；实际情形中，琼斯自行作出选择，装置没有介入。

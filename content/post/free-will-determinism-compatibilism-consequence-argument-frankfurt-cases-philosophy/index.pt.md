@@ -128,6 +128,9 @@ Hobbes e Hume distinguem liberdade de coerção externa; para Hume, a necessidad
 ### O desafio de Harry Frankfurt ao Princípio das Possibilidades Alternativas (PAP, 1969)
 
 Em 1969, no artigo *«Alternate Possibilities and Moral Responsibility»*, <strong>Harry Frankfurt</strong> questionou o <strong>Princípio das Possibilidades Alternativas (PAP: $\text{Resp}(S,A) \implies \Diamond \neg A$)</strong> por meio do caso de <strong>Black e Jones</strong>:
+
+A descrição a seguir é uma variante esquemática para esclarecer o argumento, não uma reconstrução literal do caso original de Frankfurt. O neurochip e os sinais neurológicos são pressupostos deste experimento mental.
+
 * O neurocirurgião <strong>Black</strong> quer que <strong>Jones</strong> vote no candidato $X$ e implanta secretamente um chip em seu cérebro.
 * <strong>Protocolo contrafactual</strong>: Se Jones mostrar o sinal neurológico prévio $T$ de que vai votar em $Y$, o chip ativa-se imediatamente e força eletronicamente Jones a votar em $X$. Se Jones mostrar o sinal $\neg T$ e decidir por si mesmo votar em $X$, o chip permanece <strong>completamente inativo (dormant)</strong>.
 * <strong>Sequência atual</strong>: Jones delibera por conta própria e vota voluntariamente em $X$; o chip de Black nunca se ativa!

@@ -128,6 +128,9 @@ Hobbes y Hume distinguen la libertad de la coacción externa; para Hume, la nece
 ### El desafío de Harry Frankfurt al Principio de Posibilidades Alternativas (PAP, 1969)
 
 En 1969, en su artículo *«Alternate Possibilities and Moral Responsibility»*, <strong>Harry Frankfurt</strong> cuestionó el <strong>Principio de Posibilidades Alternativas (PAP: $\text{Resp}(S,A) \implies \Diamond \neg A$)</strong> mediante el caso de <strong>Black y Jones</strong>:
+
+La siguiente es una variante esquemática para ilustrar el argumento, no una reconstrucción literal del caso original de Frankfurt. El neurochip y los signos neurológicos son supuestos de este experimento mental.
+
 * El neurocirujano <strong>Black</strong> quiere que <strong>Jones</strong> vote por el candidato $X$ e implanta en secreto un chip en su cerebro.
 * <strong>Protocolo contrafáctico</strong>: Si Jones muestra el signo neurológico previo $T$ de que va a votar por $Y$, el chip se activa de inmediato y fuerza electrónicamente a Jones a votar por $X$. Si Jones muestra el signo $\neg T$ y decide por sí mismo votar por $X$, el chip permanece <strong>completamente inactivo (dormant)</strong>.
 * <strong>Secuencia actual</strong>: Jones delibera por su cuenta y vota voluntariamente por $X$; ¡el chip de Black nunca se activa!

@@ -130,6 +130,9 @@ Hobbes und Hume unterscheiden Freiheit von äußerem Zwang; Hume zufolge schlie�
 
 Das <strong>Prinzip der alternativen Möglichkeiten (PAP)</strong> fand in der Philosophiegeschichte breite, aber keine universelle Zustimmung. In den Debatten über Willensfreiheit und Determinismus wurde es bis etwa zur Mitte des 20. Jahrhunderts häufig von beiden Seiten vorausgesetzt. Harry Frankfurt stellte das Prinzip 1969 in seinem Aufsatz *„Alternate Possibilities and Moral Responsibility“* infrage (<a href="https://plato.stanford.edu/entries/alternative-possibilities/">SEP: Geschichte und Debatte des PAP</a>):
 
+Die folgende Darstellung ist eine schematische Variante zur Erläuterung des Arguments, keine wortgetreue Rekonstruktion von Frankfurts Originalfall. Der Neurochip und die neurologischen Anzeichen sind Annahmen dieses Gedankenexperiments.
+
+
 $$\mathbf{PAP}: \quad \text{Ein Akteur } S \text{ ist für Handlung } A \text{ nur dann moralisch verantwortlich, wenn er auch anders hätte handeln können } (\Diamond \neg A).$$
 
 1969 stellte <strong>Harry Frankfurt</strong> in seinem Aufsatz *„Alternate Possibilities and Moral Responsibility“* mit dem Gedankenexperiment von <strong>Black und Jones</strong> das PAP infrage:
