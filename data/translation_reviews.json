@@ -32647,6 +32647,50 @@
       "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/history-of-microsoft/review.json",
       "evidenceHash": "3b6efe050b8a427f4b315b2603f6c39b20a5d60ffb2b448235386637c81b766f"
+    },
+    "post/history-of-microsoft/index.pt.md": {
+      "source": "post/history-of-microsoft/index.md",
+      "sourceHash": "ab1a9bfa6cfc1972b79cf14a146be4d83ef95f3e74025e627bfc9d491ad1d6d2",
+      "translationHash": "b7c1c997c7fa4184aef5384c65267d416ca2a48762da563a31f44d1ff1d93985",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "evidence": "docs/translation-review/post/history-of-microsoft/review.json",
+      "evidenceHash": "4c204777ed81d8df7241f7ee50ce1162ee9c33032fd8bfb2ef13ffb21ea9938a"
+    },
+    "post/history-of-microsoft/index.ru.md": {
+      "source": "post/history-of-microsoft/index.md",
+      "sourceHash": "ab1a9bfa6cfc1972b79cf14a146be4d83ef95f3e74025e627bfc9d491ad1d6d2",
+      "translationHash": "ee0617765f0edc9771372fc73c33891bf36fa574f5d1222084abbc9a719bafa7",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "evidence": "docs/translation-review/post/history-of-microsoft/review.json",
+      "evidenceHash": "387fdca075bbdd7ee4831bb7571d0db750d0d67d083dee3b37cc9f77856f9dca"
+    },
+    "post/history-of-microsoft/index.id.md": {
+      "source": "post/history-of-microsoft/index.md",
+      "sourceHash": "ab1a9bfa6cfc1972b79cf14a146be4d83ef95f3e74025e627bfc9d491ad1d6d2",
+      "translationHash": "6cb5bc570af89858134b8ff777e9fd9ee3e58b5a7601c752d7870d05c9b2fc11",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "evidence": "docs/translation-review/post/history-of-microsoft/review.json",
+      "evidenceHash": "98b2c4d64270a09198d6552cbc6828776e19bca286aa2c06df52dc70c9c5296d"
+    },
+    "post/history-of-microsoft/index.hi.md": {
+      "source": "post/history-of-microsoft/index.md",
+      "sourceHash": "ab1a9bfa6cfc1972b79cf14a146be4d83ef95f3e74025e627bfc9d491ad1d6d2",
+      "translationHash": "09a2cf8350110cc7b1614abd841acfc720b22cd99a3b4112d260de83574be19c",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "evidence": "docs/translation-review/post/history-of-microsoft/review.json",
+      "evidenceHash": "c5548e219e03e9517c6bb863cd06f27d00d7b82d69f1e478641fd54872499eb2"
     }
   }
 }

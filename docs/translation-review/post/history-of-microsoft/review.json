@@ -192,6 +192,198 @@
         "Internal DE iPhone history: https://kenji.blog/de/p/history-of-iphone/",
         "Internal DE search-engine article: https://kenji.blog/de/p/how-search-engines-work/"
       ]
+    },
+    "post/history-of-microsoft/index.pt.md": {
+      "source": "post/history-of-microsoft/index.md",
+      "sourceHash": "ab1a9bfa6cfc1972b79cf14a146be4d83ef95f3e74025e627bfc9d491ad1d6d2",
+      "translationHash": "b7c1c997c7fa4184aef5384c65267d416ca2a48762da563a31f44d1ff1d93985",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the PT edition with the Japanese introduction and all six numbered sections, including the four subsections under section 4. Replaced the former two-section summary with complete coverage of the source; no additional omission or meaning change was found."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Altair BASIC, interpreter, operating system, MS-DOS, GUI, antitrust, mobile-first/cloud-first, hybrid cloud, open source, subscriptions, growth mindset, LLM, Copilot, NPU, quantum computing, and AGI."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical derivations or formulas. Dates, valuations, and quantities were checked for faithful transfer from the Japanese source, but not every underlying historical claim was independently verified."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code or diagrams appear in the Japanese source or the revised translation."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Localized both internal links (iPhone history and search-engine article); the PT routes returned HTTP 200. Consulted primary Microsoft timeline, Nadella appointment, OpenAI partnership, Copilot+ PC and U.S. DOJ antitrust sources."
+        }
+      },
+      "summary": "AI comparison of the PT edition against the Japanese source. Replaced the former two-section summary with a complete translation of the introduction and six sections, preserving the section 4 subheadings and localizing both internal links. Four other editions remain abbreviated and unreviewed.",
+      "limitations": [
+        "AI reviewer; no native-language editor sign-off.",
+        "Only English, Spanish, French, German, Portuguese, Russian, Indonesian, and Hindi have been expanded and reviewed; four other translations remain abbreviated/unreviewed.",
+        "Historical claims were not comprehensively fact-checked, including the exact MS-DOS transaction terms, antitrust remedy history, Nokia impairment amount, Azure market ranking, and current product claims.",
+        "No full-site build, accessibility review, visual review, or deployed-page check."
+      ],
+      "referencesChecked": [
+        "Microsoft, The History of Microsoft - 1975: https://learn.microsoft.com/en-us/shows/history/history-of-microsoft-1975",
+        "Microsoft, Facts About Microsoft: https://news.microsoft.com/facts-about-microsoft/",
+        "Microsoft, Introducing Microsoft’s new CEO: Satya Nadella (2014): https://blogs.microsoft.com/blog/2014/02/04/introducing-microsofts-new-ceo-satya-nadella/",
+        "Microsoft, Microsoft and OpenAI extend partnership (2023): https://blogs.microsoft.com/blog/2023/01/23/microsoftandopenaiextendpartnership/",
+        "Microsoft, Introducing Copilot+ PCs (2024): https://blogs.microsoft.com/blog/2024/05/20/introducing-Copilot-pcs/",
+        "U.S. Department of Justice, Microsoft antitrust settlement (2001): https://www.justice.gov/archive/opa/pr/2001/November/01_at_569.htm",
+        "Internal PT iPhone history: https://kenji.blog/pt/p/history-of-iphone/",
+        "Internal PT search-engine article: https://kenji.blog/pt/p/how-search-engines-work/"
+      ]
+    },
+    "post/history-of-microsoft/index.ru.md": {
+      "source": "post/history-of-microsoft/index.md",
+      "sourceHash": "ab1a9bfa6cfc1972b79cf14a146be4d83ef95f3e74025e627bfc9d491ad1d6d2",
+      "translationHash": "ee0617765f0edc9771372fc73c33891bf36fa574f5d1222084abbc9a719bafa7",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the RU edition with the Japanese introduction and all six numbered sections, including the four subsections under section 4. Replaced the former two-section summary with complete coverage of the source; no additional omission or meaning change was found."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Altair BASIC, interpreter, operating system, MS-DOS, GUI, antitrust, mobile-first/cloud-first, hybrid cloud, open source, subscriptions, growth mindset, LLM, Copilot, NPU, quantum computing, and AGI."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical derivations or formulas. Dates, valuations, and quantities were checked for faithful transfer from the Japanese source, but not every underlying historical claim was independently verified."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code or diagrams appear in the Japanese source or the revised translation."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Localized both internal links (iPhone history and search-engine article); the RU routes returned HTTP 200. Consulted primary Microsoft timeline, Nadella appointment, OpenAI partnership, Copilot+ PC and U.S. DOJ antitrust sources."
+        }
+      },
+      "summary": "AI comparison of the RU edition against the Japanese source. Replaced the former two-section summary with a complete translation of the introduction and six sections, preserving the section 4 subheadings and localizing both internal links. Four other editions remain abbreviated and unreviewed.",
+      "limitations": [
+        "AI reviewer; no native-language editor sign-off.",
+        "Only English, Spanish, French, German, Portuguese, Russian, Indonesian, and Hindi have been expanded and reviewed; four other translations remain abbreviated/unreviewed.",
+        "Historical claims were not comprehensively fact-checked, including the exact MS-DOS transaction terms, antitrust remedy history, Nokia impairment amount, Azure market ranking, and current product claims.",
+        "No full-site build, accessibility review, visual review, or deployed-page check."
+      ],
+      "referencesChecked": [
+        "Microsoft, The History of Microsoft - 1975: https://learn.microsoft.com/en-us/shows/history/history-of-microsoft-1975",
+        "Microsoft, Facts About Microsoft: https://news.microsoft.com/facts-about-microsoft/",
+        "Microsoft, Introducing Microsoft’s new CEO: Satya Nadella (2014): https://blogs.microsoft.com/blog/2014/02/04/introducing-microsofts-new-ceo-satya-nadella/",
+        "Microsoft, Microsoft and OpenAI extend partnership (2023): https://blogs.microsoft.com/blog/2023/01/23/microsoftandopenaiextendpartnership/",
+        "Microsoft, Introducing Copilot+ PCs (2024): https://blogs.microsoft.com/blog/2024/05/20/introducing-Copilot-pcs/",
+        "U.S. Department of Justice, Microsoft antitrust settlement (2001): https://www.justice.gov/archive/opa/pr/2001/November/01_at_569.htm",
+        "Internal RU iPhone history: https://kenji.blog/ru/p/history-of-iphone/",
+        "Internal RU search-engine article: https://kenji.blog/ru/p/how-search-engines-work/"
+      ]
+    },
+    "post/history-of-microsoft/index.id.md": {
+      "source": "post/history-of-microsoft/index.md",
+      "sourceHash": "ab1a9bfa6cfc1972b79cf14a146be4d83ef95f3e74025e627bfc9d491ad1d6d2",
+      "translationHash": "6cb5bc570af89858134b8ff777e9fd9ee3e58b5a7601c752d7870d05c9b2fc11",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the ID edition with the Japanese introduction and all six numbered sections, including the four subsections under section 4. Replaced the former two-section summary with complete coverage of the source; no additional omission or meaning change was found."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Altair BASIC, interpreter, operating system, MS-DOS, GUI, antitrust, mobile-first/cloud-first, hybrid cloud, open source, subscriptions, growth mindset, LLM, Copilot, NPU, quantum computing, and AGI."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical derivations or formulas. Dates, valuations, and quantities were checked for faithful transfer from the Japanese source, but not every underlying historical claim was independently verified."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code or diagrams appear in the Japanese source or the revised translation."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Localized both internal links (iPhone history and search-engine article); the ID routes returned HTTP 200. Consulted primary Microsoft timeline, Nadella appointment, OpenAI partnership, Copilot+ PC and U.S. DOJ antitrust sources."
+        }
+      },
+      "summary": "AI comparison of the ID edition against the Japanese source. Replaced the former two-section summary with a complete translation of the introduction and six sections, preserving the section 4 subheadings and localizing both internal links. Four other editions remain abbreviated and unreviewed.",
+      "limitations": [
+        "AI reviewer; no native-language editor sign-off.",
+        "Only English, Spanish, French, German, Portuguese, Russian, Indonesian, and Hindi have been expanded and reviewed; four other translations remain abbreviated/unreviewed.",
+        "Historical claims were not comprehensively fact-checked, including the exact MS-DOS transaction terms, antitrust remedy history, Nokia impairment amount, Azure market ranking, and current product claims.",
+        "No full-site build, accessibility review, visual review, or deployed-page check."
+      ],
+      "referencesChecked": [
+        "Microsoft, The History of Microsoft - 1975: https://learn.microsoft.com/en-us/shows/history/history-of-microsoft-1975",
+        "Microsoft, Facts About Microsoft: https://news.microsoft.com/facts-about-microsoft/",
+        "Microsoft, Introducing Microsoft’s new CEO: Satya Nadella (2014): https://blogs.microsoft.com/blog/2014/02/04/introducing-microsofts-new-ceo-satya-nadella/",
+        "Microsoft, Microsoft and OpenAI extend partnership (2023): https://blogs.microsoft.com/blog/2023/01/23/microsoftandopenaiextendpartnership/",
+        "Microsoft, Introducing Copilot+ PCs (2024): https://blogs.microsoft.com/blog/2024/05/20/introducing-Copilot-pcs/",
+        "U.S. Department of Justice, Microsoft antitrust settlement (2001): https://www.justice.gov/archive/opa/pr/2001/November/01_at_569.htm",
+        "Internal ID iPhone history: https://kenji.blog/id/p/history-of-iphone/",
+        "Internal ID search-engine article: https://kenji.blog/id/p/how-search-engines-work/"
+      ]
+    },
+    "post/history-of-microsoft/index.hi.md": {
+      "source": "post/history-of-microsoft/index.md",
+      "sourceHash": "ab1a9bfa6cfc1972b79cf14a146be4d83ef95f3e74025e627bfc9d491ad1d6d2",
+      "translationHash": "09a2cf8350110cc7b1614abd841acfc720b22cd99a3b4112d260de83574be19c",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the HI edition with the Japanese introduction and all six numbered sections, including the four subsections under section 4. Replaced the former two-section summary with complete coverage of the source; no additional omission or meaning change was found."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Altair BASIC, interpreter, operating system, MS-DOS, GUI, antitrust, mobile-first/cloud-first, hybrid cloud, open source, subscriptions, growth mindset, LLM, Copilot, NPU, quantum computing, and AGI."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical derivations or formulas. Dates, valuations, and quantities were checked for faithful transfer from the Japanese source, but not every underlying historical claim was independently verified."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code or diagrams appear in the Japanese source or the revised translation."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Localized both internal links (iPhone history and search-engine article); the HI routes returned HTTP 200. Consulted primary Microsoft timeline, Nadella appointment, OpenAI partnership, Copilot+ PC and U.S. DOJ antitrust sources."
+        }
+      },
+      "summary": "AI comparison of the HI edition against the Japanese source. Replaced the former two-section summary with a complete translation of the introduction and six sections, preserving the section 4 subheadings and localizing both internal links. Four other editions remain abbreviated and unreviewed.",
+      "limitations": [
+        "AI reviewer; no native-language editor sign-off.",
+        "Only English, Spanish, French, German, Portuguese, Russian, Indonesian, and Hindi have been expanded and reviewed; four other translations remain abbreviated/unreviewed.",
+        "Historical claims were not comprehensively fact-checked, including the exact MS-DOS transaction terms, antitrust remedy history, Nokia impairment amount, Azure market ranking, and current product claims.",
+        "No full-site build, accessibility review, visual review, or deployed-page check."
+      ],
+      "referencesChecked": [
+        "Microsoft, The History of Microsoft - 1975: https://learn.microsoft.com/en-us/shows/history/history-of-microsoft-1975",
+        "Microsoft, Facts About Microsoft: https://news.microsoft.com/facts-about-microsoft/",
+        "Microsoft, Introducing Microsoft’s new CEO: Satya Nadella (2014): https://blogs.microsoft.com/blog/2014/02/04/introducing-microsofts-new-ceo-satya-nadella/",
+        "Microsoft, Microsoft and OpenAI extend partnership (2023): https://blogs.microsoft.com/blog/2023/01/23/microsoftandopenaiextendpartnership/",
+        "Microsoft, Introducing Copilot+ PCs (2024): https://blogs.microsoft.com/blog/2024/05/20/introducing-Copilot-pcs/",
+        "U.S. Department of Justice, Microsoft antitrust settlement (2001): https://www.justice.gov/archive/opa/pr/2001/November/01_at_569.htm",
+        "Internal HI iPhone history: https://kenji.blog/hi/p/history-of-iphone/",
+        "Internal HI search-engine article: https://kenji.blog/hi/p/how-search-engines-work/"
+      ]
     }
   }
 }
