@@ -22,7 +22,7 @@ Das Schulleben am Lycée war für ihn langweilig, aber sein Leben veränderte si
 
 [Galois](https://kenji.blog/de/p/galois/) wollte unbedingt in die École Polytechnique eintreten, die höchste akademische Einrichtung, in der sich damals die besten Mathematiker Frankreichs versammelten. Er ist jedoch **zweimal durch die Aufnahmeprüfung gefallen**.
 
-Das erste Scheitern war auf mangelnde Vorbereitung zurückzuführen, aber das zweite war tragischer. Die Legende besagt, dass der Prüfer die tiefe mathematische Intuition von [Galois](https://kenji.blog/de/p/galois/) nicht verstehen konnte und ein irritierter [Galois](https://kenji.blog/de/p/galois/) einen Tafelwischer (oder einen Lappen) nach dem Prüfer warf. Erschwerend kam hinzu, dass er kurz vor diesem zweiten Versuch die Tragödie erlebte, dass sein geliebter Vater nach Verstrickungen in eine politische Verschwörung Selbstmord beging.
+Galois scheiterte 1828 und 1829 an der Aufnahmeprüfung. Die oft erzählte Geschichte, er habe einen Tafelschwamm nach einem Prüfer geworfen, ist nicht belegt. Kurz vor dem zweiten Versuch hatte sich sein Vater nach einer verleumderischen Schrift des örtlichen Priesters das Leben genommen; eine politische Verschwörung als Ursache ist nicht belegt.
 
 Letztendlich schrieb er sich an der École Normale ein, die als eine Stufe unter der École Polytechnique angesehen wurde.
 
@@ -30,9 +30,9 @@ Letztendlich schrieb er sich an der École Normale ein, die als eine Stufe unter
 
 [Galois](https://kenji.blog/de/p/galois/) fasste seine mathematischen Entdeckungen in Arbeiten zusammen und reichte sie bei der französischen Akademie der Wissenschaften ein. Es folgte jedoch eine Reihe unglücklicher Ereignisse.
 
-Die erste eingereichte Arbeit fiel in die Hände des großen Mathematikers [Cauchy](https://kenji.blog/de/p/cauchy/), der sie verlor (oder, wie einige sagen, zurückgab und [Galois](https://kenji.blog/de/p/galois/) riet, sie in eine andere Arbeit einzubauen). Die nächste eingereichte Arbeit wurde an Fourier geschickt, aber Fourier starb kurz darauf plötzlich, und das Papier verschwand erneut.
+Die erste Arbeit fiel [Cauchy](https://kenji.blog/de/p/cauchy/) zu, der Galois empfahl, sie zu überarbeiten und mit einer weiteren Arbeit zusammenzuführen. Galois reichte 1830 eine Arbeit für einen Preis der Akademie ein; nach Fouriers Tod wurde das Manuskript nicht gefunden. 1831 beurteilte Poisson eine weitere, umfangreichere Abhandlung als nicht hinreichend klar und ausgearbeitet, bat Galois jedoch, eine vollständigere Darstellung einzureichen.
 
-Die dritte eingereichte Arbeit wurde von Poisson überprüft, aber mit der Begründung abgelehnt, dass "sein Beweis unklar und unverständlich ist". Die Theorie von [Galois](https://kenji.blog/de/p/galois/) war ihrer Zeit so weit voraus, dass die zeitgenössischen Mathematiker ihren wahren Wert nicht verstehen konnten.
+Poissons Zurückweisung belegt nicht, dass er den Wert der Theorie nicht verstand: Er beanstandete, dass die Argumentation nicht hinreichend klar und ausgearbeitet sei, und ermutigte Galois, sie vollständiger darzustellen.
 
 ### Politischer Aktivismus und Inhaftierung
 
@@ -42,21 +42,21 @@ Danach trat er der Artillerie der Nationalgarde bei, wurde jedoch aufgrund seine
 
 ### Das tödliche Duell und sein Testament
 
-Im Jahr 1832 verliebte sich [Galois](https://kenji.blog/de/p/galois/), der aufgrund einer Cholera-Epidemie auf Bewährung freigelassen worden war, in eine Frau (Stéphanie-Félicie). Aufgrund dieser romantischen Beziehung wurde er jedoch zu einem Duell herausgefordert. Der Gegner und die genauen Gründe für das Duell bleiben bis heute in ein Geheimnis gehüllt, wobei die Theorien von einer politischen Verschwörung bis zu einer romantischen Verstrickung reichen.
+Während einer Cholera-Epidemie wurde Galois in eine Pflegeeinrichtung verlegt und lernte dort Stéphanie-Félicie du Motel kennen. Am 30. Mai 1832 wurde er bei einem Duell verwundet. Die genauen Umstände sind ungeklärt; überliefert ist ein Zusammenhang mit Stéphanie, während weitergehende Erklärungen unsicher bleiben.
 
-Am Vorabend des Duells, im Vorahnung seines Todes, schrieb [Galois](https://kenji.blog/de/p/galois/) einen langen Brief an seinen engen Freund Auguste Chevalier, in dem er seine mathematischen Entdeckungen festhielt. Am Rand dieses Briefes hinterließ er die herzzerreißenden Worte: "Ich habe keine Zeit."
+In der Nacht vor dem Duell schrieb Galois an seinen Freund Auguste Chevalier und fasste mathematische Ideen zusammen. Am Rand eines Manuskripts steht sinngemäß, dass im Beweis noch etwas zu ergänzen sei und ihm die Zeit fehle. Die Erzählung, er habe seine gesamte Theorie in dieser Nacht niedergeschrieben, übertreibt: Er hatte bereits zuvor daran gearbeitet.
 
-Am nächsten Morgen, dem 30. Mai 1832, wurde [Galois](https://kenji.blog/de/p/galois/) in den Bauch geschossen und starb am folgenden Tag. Er war 20 Jahre alt. Seine letzten Worte an seinen weinenden jüngeren Bruder waren: "Weine nicht. Ich brauche all meinen Mut, um mit zwanzig Jahren zu sterben."
+Galois wurde am 30. Mai 1832 in den Bauch geschossen und starb am folgenden Tag im Alter von 20 Jahren. Die oft zitierten letzten Worte an seinen Bruder sind als überlieferte Anekdote zu behandeln.
 
 ## 2. Mathematische Errungenschaften: Was ist die [Galois](https://kenji.blog/de/p/galois/)-Theorie?
 
-Das größte Erbe von [Galois](https://kenji.blog/de/p/galois/) ist das, was heute als **[Galois](https://kenji.blog/de/p/galois/)-Theorie** bezeichnet wird. Diese lieferte eine vollständige und grundlegende Antwort auf ein langjähriges mathematisches Problem: "Warum können Gleichungen vom Grad 5 oder höher nicht algebraisch gelöst werden?"
+Das größte Erbe von [Galois](https://kenji.blog/de/p/galois/) ist das, was heute als **[Galois](https://kenji.blog/de/p/galois/)-Theorie** bezeichnet wird. Sie gab eine strukturelle Antwort auf die Frage, wann Polynome durch Radikale lösbar sind. Das allgemeine Polynom vom Grad 5 oder höher ist nicht durch Radikale lösbar; einzelne Polynome höheren Grades können es durchaus sein.
 
 ### Gleichungswurzeln und Symmetrie
 
 Es gibt eine berühmte "Mitternachtsformel" für quadratische Gleichungen. Auch für kubische und quartische Gleichungen gibt es Wurzelformeln, wenn auch komplexere (entdeckt von Cardano und Ferrari). Für Gleichungen fünften Grades kämpften viele Mathematiker jahrhundertelang darum, eine Formel zu finden, aber niemand hatte Erfolg.
 
-Im frühen 19. Jahrhundert bewiesen Ruffini und [Abel](https://kenji.blog/de/p/abel/), dass "es keine Formel für allgemeine Gleichungen vom Grad 5 oder höher gibt, die nur die vier Grundrechenarten und das Ziehen von Wurzeln (Radikalen) verwendet" (der Satz von [Abel](https://kenji.blog/de/p/abel/)-Ruffini). Die tieferen Strukturen wie "Welche Art von Gleichungen können dann gelöst werden?" und "Warum können sie nicht gelöst werden, wenn der Grad 5 oder höher ist?" blieben jedoch ungeklärt.
+Im frühen 19. Jahrhundert bewiesen Ruffini und [Abel](https://kenji.blog/de/p/abel/), dass es keine Radikalformel für das allgemeine Polynom fünften oder höheren Grades gibt (der Satz von Abel-Ruffini). Offen blieb jedoch die strukturelle Frage, welche Polynome durch Radikale lösbar sind.
 
 [Galois](https://kenji.blog/de/p/galois/) konzentrierte sich auf die **Symmetrie**, die sich hinter den Wurzeln einer Gleichung verbirgt. Er betrachtete die Sammlung von Operationen, die die Wurzeln permutieren (was wir heute eine **Gruppe** nennen), und entdeckte, dass die Untersuchung der Struktur dieser Gruppe bestimmt, ob eine Gleichung lösbar ist.
 
@@ -67,7 +67,7 @@ Der Kern der [Galois](https://kenji.blog/de/p/galois/)-Theorie besteht darin, zu
 - **Körper (Field)**: Eine Menge von Zahlen, bei der die vier Grundrechenarten (Addition, Subtraktion, Multiplikation, Division) frei durchgeführt werden können. Er repräsentiert die Ausdehnung des Raumes, der die Koeffizienten und Wurzeln einer Gleichung enthält.
 - **Gruppe (Group)**: Eine Sammlung von Symmetrien oder Transformationen. Sie repräsentiert die Struktur der Operationen (Automorphismen), die die Wurzeln einer Gleichung permutieren.
 
-[Galois](https://kenji.blog/de/p/galois/) bewies, dass es eine Eins-zu-eins-Korrespondenz (die **Galois-Korrespondenz**) gibt zwischen den Zwischenkörpern einer Körpererweiterung, die alle Wurzeln einer Gleichung enthält (eine Galois-Erweiterung), und den Untergruppen der [Galois](https://kenji.blog/de/p/galois/)-Gruppe, die die Symmetrien dieser Erweiterung darstellt.
+Für eine endliche Galois-Erweiterung $L/K$ gibt es eine **Galois-Korrespondenz** zwischen den Zwischenkörpern $M$ mit $K \subseteq M \subseteq L$ und den Untergruppen $H$ der Gruppe $\mathrm{Gal}(L/K)$. Dabei entspricht $M$ der Untergruppe $\mathrm{Gal}(L/M)$.
 
 Unten sehen Sie ein Diagramm (Mermaid), das diese wunderbare Korrespondenz veranschaulicht.
 
@@ -100,13 +100,13 @@ Wie dieses Diagramm zeigt, entspricht die Vergrößerung des Körpers (von unten
 
 ### Bedingungen für die Lösbarkeit durch Radikale
 
-[Galois](https://kenji.blog/de/p/galois/) charakterisierte die notwendige und hinreichende Bedingung dafür, dass eine Gleichung durch Grundrechenarten und Radikale gelöst werden kann (algebraisch lösbar ist), als Eigenschaft der zugehörigen Galois-Gruppe. Insbesondere zeigte er, dass die Lösbarkeit einer Gleichung äquivalent dazu ist, dass ihre [Galois](https://kenji.blog/de/p/galois/)-Gruppe eine **auflösbare Gruppe** ist.
+Für ein Polynom über einem Körper der Charakteristik 0 ist Lösbarkeit durch Radikale äquivalent dazu, dass die Galois-Gruppe seines Zerfällungskörpers eine **auflösbare Gruppe** ist.
 
 $$
-\text{Die Gleichung ist algebraisch lösbar} \iff \text{Die [Galois](https://kenji.blog/de/p/galois/)-Gruppe ist auflösbar}
+\text{Polynom über einem Körper der Charakteristik 0 durch Radikale lösbar} \iff \text{Galois-Gruppe des Zerfällungskörpers auflösbar}
 $$
 
-Die [Galois](https://kenji.blog/de/p/galois/)-Gruppe einer allgemeinen Gleichung vom Grad $n$ ist die symmetrische Gruppe $S_n$, die eine Sammlung von Permutationen von $n$ Buchstaben ist. Eine wichtige Tatsache in der Gruppentheorie ist, dass für $n \ge 5$ die alternierende Gruppe $A_n$, die eine Untergruppe der symmetrischen Gruppe $S_n$ ist, eine **einfache Gruppe** und nicht kommutativ wird. Mit anderen Worten: Die symmetrische Gruppe $S_n$ für $n \ge 5$ ist keine auflösbare Gruppe.
+Die Galois-Gruppe des allgemeinen Polynoms vom Grad $n$ mit unabhängigen Koeffizienten ist die symmetrische Gruppe $S_n$, die alle Permutationen seiner $n$ Wurzeln enthält. Ein bestimmtes Polynom kann eine echte Untergruppe von $S_n$ als Galois-Gruppe haben. Für $n \ge 5$ ist die alternierende Gruppe $A_n$ eine nichtabelsche einfache Gruppe und daher nicht auflösbar. Insbesondere ist die Galois-Gruppe $S_5$ des allgemeinen Polynoms fünften Grades nicht auflösbar.
 
 So wurde die Tatsache, dass "allgemeine Gleichungen vom Grad 5 oder höher nicht algebraisch gelöst werden können", aus der höchst klaren Perspektive der Gruppenstruktur vollständig bewiesen.
 
