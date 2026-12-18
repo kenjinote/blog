@@ -62,7 +62,7 @@ Wie <strong>Nassim Nicholas Taleb</strong> betont, verändert das Martingal-Syst
 | Fehlversuche $k$ | Einsatz $b_k = 2^{k-1}$ | Benötigtes Kapital $B_k = 2^k - 1$ | Nettogewinn bei Sieg | Wahrscheinlichkeit $q^k$ (Fair $q=0.5$) | Wahrscheinlichkeit $q^k$ (Roulette $q=19/37$) |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | $k = 1$ | $\$1$ | $\$1$ | $+\$1$ | $50,000\%$ | $51,351\%$ |
-| $k = 5$ | $\$16$ | $\$31$ | $+\$1$ | $3,125\%$ | $3,570\%$ |
+| $k = 5$ | $\$16$ | $\$31$ | $+\$1$ | $3,125\%$ | $3,571\%$ |
 | $k = 10$ | $\$512$ | $\$1.023$ | $+\$1$ | $0,098\%$ ($1$ zu $1.024$) | $0,128\%$ ($1$ zu $784$) |
 | $k = 20$ | $\$524.288$ | $\$1.048.575$ | $+\$1$ | $0,000095\%$ | $0,000163\%$ |
 

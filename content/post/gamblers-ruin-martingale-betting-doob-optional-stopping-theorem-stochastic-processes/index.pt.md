@@ -58,7 +58,7 @@ Isso converte um passeio aleatório suave no que <strong>Nassim Nicholas Taleb</
 | Sequência de derrotas $k$ | Aposta $b_k = 2^{k-1}$ | Banca necessária $B_k = 2^k - 1$ | Lucro ao vencer | Probabilidade $q^k$ (Moeda $q=0.5$) | Probabilidade $q^k$ (Roleta $q=19/37$) |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | $k = 1$ | $\$1$ | $\$1$ | $+\$1$ | $50,000\%$ | $51,351\%$ |
-| $k = 5$ | $\$16$ | $\$31$ | $+\$1$ | $3,125\%$ | $3,570\%$ |
+| $k = 5$ | $\$16$ | $\$31$ | $+\$1$ | $3,125\%$ | $3,571\%$ |
 | $k = 10$ | $\$512$ | $\$1.023$ | $+\$1$ | $0,098\%$ ($1$ em $1.024$) | $0,128\%$ ($1$ em $784$) |
 | $k = 20$ | $\$524.288$ | $\$1.048.575$ | $+\$1$ | $0,000095\%$ | $0,000163\%$ |
 

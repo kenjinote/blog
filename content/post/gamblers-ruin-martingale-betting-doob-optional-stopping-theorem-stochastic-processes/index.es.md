@@ -16,97 +16,298 @@ math: true
 draft: false
 ---
 
-## Introducción: El seductor mito de los casinos del siglo XVIII
+## Introducción: El seductor mito del casino del siglo XVIII sobre un «sistema infalible»
 
-En 1754, en los salones de Venecia, <strong>Giacomo Casanova</strong> intentó vencer al juego de cartas *Faro* utilizando la estrategia de doblar la apuesta tras cada derrota (<strong>sistema Martingala</strong>). Tras empeñar los diamantes de su amante, una racha adversa le hizo perder 5.000 cequíes en una sola tarde. En 1891, <strong>Charles Wells</strong> («el hombre que quebró la banca en Montecarlo») vivió un espejismo similar en la ruleta antes de perder toda su fortuna y morir en la indigencia en París en 1922.
+En 1754, en los salones de juego venecianos, el aventurero y escritor <strong>Giacomo Casanova</strong> probó en el juego de cartas *Faro* un sistema de apuestas que consistía en doblar la apuesta después de cada derrota. Empeñó los diamantes de su amante y, tras una racha adversa, perdió 5.000 cequíes en una tarde. Más de un siglo después, en 1891, el estafador y jugador británico <strong>Charles Wells</strong> —inmortalizado en la canción *«El hombre que quebró la banca de Montecarlo»*— agotó doce veces las reservas de una mesa de ruleta en once horas y se marchó con un millón de francos. Cuando volvió para repetir la hazaña, otra racha adversa acabó con su fortuna; murió sin dinero en París en 1922.
 
-En un juego binario con pago $1:1$, probabilidad de éxito $p \in (0, 1)$ y de fracaso $q = 1 - p$, el jugador apuesta $\$1$ en la ronda $1$ y duplica la apuesta tras cada pérdida: $\$2, \$4, \dots, \$2^{k-1}$. En el instante en que logra su primera victoria en la ronda $k$, su beneficio neto es:
+¿Por qué algunos jugadores y especuladores se sienten atraídos por la <strong>estrategia Martingala de doblar la apuesta</strong>? Las ganancias frecuentes a corto plazo pueden confundirse con una ventaja fiable.
+
+La razón está en una identidad aritmética sencilla y seductora. Consideremos un juego binario con pago par ($1:1$), como apostar al rojo o negro en la ruleta o lanzar una moneda. En cada ronda independiente se gana con probabilidad $p \in (0,1)$ y se pierde con probabilidad $q = 1-p$. Se sigue este algoritmo:
+
+1. En la ronda $1$, apostar $b_1 = \$1$. Si se gana, se obtiene $+\$1$ y termina el ciclo.
+2. Si se pierde, doblar la apuesta: $b_2 = \$2$ en la ronda $2$.
+3. Si se sigue perdiendo, continuar doblando: $b_3 = \$4$, $b_4 = \$8$, y así sucesivamente hasta $b_k = 2^{k-1}$ en la ronda $k$.
+4. <strong>Terminar el ciclo en la primera victoria (por ejemplo, en la ronda $k \ge 1$)</strong> y volver a apostar $\$1$ en el ciclo siguiente.
+
+Supongamos que se pierden las primeras $k-1$ rondas y se gana la ronda $k$. La pérdida acumulada de las primeras $k-1$ apuestas es la suma de una progresión geométrica finita de razón $2$:
+
+$$L_{k-1} = \sum_{j=0}^{k-2} 2^j = 2^{k-1} - 1$$
+
+La apuesta ganadora de la ronda $k$, $b_k = \$2^{k-1}$, produce una ganancia de $+2^{k-1}$. Por tanto, la <strong>ganancia neta $\Delta W$ de todo el ciclo</strong> cuando llega la primera victoria es:
 
 $$\Delta W = 2^{k-1} - \sum_{j=0}^{k-2} 2^j = 2^{k-1} - (2^{k-1} - 1) = +\$1$$
 
-Como la probabilidad de perder para siempre es $\lim_{k \to \infty} q^k = 0$, ¡parece una máquina garantizada de ganar $+\$1$ con probabilidad $1$! ¿Por qué colapsa en la realidad?
+Tanto si se gana en la primera ronda ($k=1$), después de diez derrotas consecutivas ($k=11$), como después de cien ($k=101$), <strong>una sola victoria recupera las pérdidas anteriores y deja una ganancia neta de exactamente $+\$1$</strong>.
+
+Además, la probabilidad de perder para siempre y no ganar nunca es cero: como cada ronda se pierde de forma independiente con probabilidad $q < 1$, la probabilidad de perder $k$ veces seguidas es $q^k$, y
+
+$$\lim_{k \to \infty} \mathbb{P}(\text{perder las primeras } k \text{ rondas}) = \lim_{k \to \infty} q^k = 0$$
+
+Así, el tiempo de parada $\tau = \inf\{k \ge 1 : \text{se gana en la ronda } k\}$ es finito con probabilidad $1$ ($\mathbb{P}(\tau < \infty)=1$, casi seguramente).
+
+Aquí está la paradoja que ha acompañado a la teoría de la probabilidad durante siglos: <strong>si cada ronda tiene esperanza nula o negativa, ¿cómo puede fracasar una estrategia que parece ganar $+\$1$ con probabilidad $1$?</strong>
+
+En este artículo la analizamos desde tres niveles matemáticos: los límites de capital finito y de mesa, que destruyen la ilusión de una ganancia segura; el problema de la ruina del jugador de Huygens y Pascal; y la teoría moderna de martingalas y el teorema de parada opcional, que explican el aparente salto de $\mathbb{E}[W_\tau]$ frente a la pérdida de integrabilidad uniforme.
 
 ---
 
-## 1. La trampa del capital finito y la «apisonadora» de Taleb
+## Capítulo 1: Anatomía matemática de la trampa Martingala: capital finito, límites de mesa y la apisonadora de Taleb
 
-Todo jugador real posee un capital finito $B$ (o se enfrenta al límite de mesa del casino) que soporta a lo sumo $K$ derrotas consecutivas, requiriendo un capital acumulado de:
+### 1.1 El crecimiento exponencial del capital necesario y los límites de mesa
+
+La afirmación seductora de que la Martingala produce $+\$1$ con probabilidad $1$ oculta dos hipótesis de infinitud:
+
+1. <strong>Capital infinito ($B = \infty$)</strong>: el jugador dispone de dinero y crédito ilimitados para seguir doblando después de cualquier racha de derrotas.
+2. <strong>Sin límite de mesa ($M_{\max} = \infty$)</strong>: el casino acepta apuestas de tamaño arbitrario $\$2^{k-1}$.
+
+En la práctica, el jugador tiene capital finito y la mesa puede imponer una apuesta máxima. Para ilustrarlo, supongamos una ruleta con una apuesta mínima de $\$1$ y máxima de $\$1.000$. En este ejemplo, el límite de mesa restringe cuántas duplicaciones pueden hacerse; no implica que los casinos fijen sus límites específicamente para impedir la Martingala.
+
+Supongamos que el jugador tiene capital total (o margen permitido por la mesa) para hacer como máximo <strong>$K$ apuestas consecutivas</strong> en un ciclo. Para colocar la apuesta $K$, de importe $b_K = 2^{K-1}$, después de perder las $K-1$ anteriores, necesita un <strong>capital acumulado total $B_K$</strong> de:
 
 $$B_K = \sum_{j=0}^{K-1} 2^j = 2^K - 1$$
 
-En un solo ciclo existen únicamente dos resultados posibles: ganar $+\$1$ con probabilidad $1 - q^K$, o sufrir una ruina catastrófica de $-\$(2^K - 1)$ con probabilidad $q^K$. El valor esperado exacto $\mathbb{E}[\Delta W]$ es:
+La tabla muestra cómo crecen la apuesta $b_k = 2^{k-1}$ y el capital total comprometido $B_k = 2^k - 1$ a medida que se prolonga la racha de derrotas. Compara una <strong>moneda justa ($p=q=0,5$)</strong> con la <strong>ruleta europea ($p=18/37 \approx 0,4865$, $q=19/37 \approx 0,5135$ por el único cero verde)</strong>:
 
-$$\mathbb{E}[\Delta W] = 1 \cdot (1 - q^K) - (2^K - 1) q^K = 1 - (2q)^K \le 0 \quad \left(\text{para } q \ge \frac{1}{2}\right)$$
+| Racha de derrotas $k$ | Apuesta de la ronda $k$: $b_k=2^{k-1}$ | Capital acumulado necesario: $B_k=2^k-1$ | Ganancia neta si se gana | Probabilidad $q^k$ (moneda justa $q=0,5$) | Probabilidad $q^k$ (ruleta europea $q=19/37$) |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| $k=1$ | $\$1$ | $\$1$ | $+\$1$ | $50,000\%$ | $51,351\%$ |
+| $k=3$ | $\$4$ | $\$7$ | $+\$1$ | $12,500\%$ | $13,541\%$ |
+| $k=5$ | $\$16$ | $\$31$ | $+\$1$ | $3,125\%$ | $3,571\%$ |
+| $k=10$ | $\$512$ | $\$1.023$ | $+\$1$ | $0,0977\%$ (1 entre 1.024) | $0,1275\%$ (1 entre 784) |
+| $k=15$ | $\$16.384$ | $\$32.767$ | $+\$1$ | $0,00305\%$ (1 entre 32.768) | $0,004553\%$ (1 entre 21.965) |
+| $k=20$ | $\$524.288$ | $\$1.048.575$ | $+\$1$ | $0,000095\%$ (1 entre 1,05 millones) | $0,000163\%$ (1 entre 615.124) |
+| $k=30$ | $\$536.870.912$ | $\$1.073.741.823$ | $+\$1$ | $9,31 \times 10^{-10}$ | $2,07 \times 10^{-9}$ |
 
-- <strong>Juego justo ($p = q = 1/2$)</strong>: $2q = 1 \implies \mathbb{E}[\Delta W] = 0$ para cualquier $K$, mientras que la apuesta máxima esperada sin límite es infinita: $\mathbb{E}[2^{\tau-1}] = \sum_{k=1}^\infty 2^{k-1}(1/2)^k = \infty$.
-- <strong>Juego con ventaja de la casa ($q > 1/2$)</strong>: $2q > 1 \implies \mathbb{E}[\Delta W] = 1 - (2q)^K < 0$, empeorando exponencialmente cuanto mayor sea tu capital $K$.
+Para llegar a la apuesta $K=10$ ($\$512$), hacen falta $\$1.023$ de capital. En la ruleta europea, la probabilidad de perder diez veces seguidas en un ciclo es $q^{10}=(19/37)^{10} \approx 0,1275\%$, aproximadamente una vez cada 784 ciclos. A 50 tiradas por hora, el tiempo esperado hasta que aparezca por primera vez una racha de diez derrotas consecutivas es $\mathbb{E}[T_{10}] = \frac{1-q^{10}}{(1-q)q^{10}} \approx 1.610$ tiradas, o unas 32 horas. Es una esperanza, no un intervalo regular. Para resistir 20 derrotas seguidas, hay que arriesgar más de <strong>un millón de dólares</strong> con la esperanza de ganar un solo dólar.
+
+### 1.2 Valor esperado exacto de un ciclo con capacidad finita $K$
+
+Calculemos el cambio esperado exacto de riqueza $\mathbb{E}[\Delta W]$ en un ciclo Martingala cuando el capital del jugador (o el límite de mesa) permite como máximo $K$ apuestas consecutivas ($B=2^K-1$ unidades).
+
+En un ciclo solo hay dos resultados mutuamente excluyentes:
+
+1. <strong>Éxito: se gana al menos una vez en las primeras $K$ rondas.</strong> Es el complemento de perder las $K$ rondas, así que ocurre con probabilidad $1-q^K$ y deja una ganancia neta de $+\$1$.
+2. <strong>Quiebra catastrófica: se pierden las $K$ rondas.</strong> Ocurre con probabilidad $q^K$; el jugador pierde todo el capital comprometido, $-\$(2^K-1)$, y ya no puede doblar la apuesta.
+
+Al ponderar cada resultado por su probabilidad se obtiene el valor esperado exacto de un ciclo:
+
+$$\mathbb{E}[\Delta W] = (+1) \cdot (1-q^K) + \left(-(2^K-1)\right) \cdot q^K$$
+
+Al desarrollar los términos, $-q^K$ y $+q^K$ se cancelan:
+
+$$\mathbb{E}[\Delta W] = 1-q^K-2^K q^K+q^K = 1-(2q)^K \le 0 \quad \left(\text{si }q \ge \frac{1}{2}\right)$$
+
+Esta fórmula aclara el resultado en los distintos regímenes:
+
+#### Régimen 1: juego justo ($p=q=1/2$)
+
+Si $q=1/2$, entonces $2q=1$ y
+
+$$\mathbb{E}[\Delta W] = 1-1^K = 0$$
+
+Tanto si $K=3$ (capital de $\$7$) como si $K=30$ (capital de unos $\$1.070$ millones), <strong>el valor esperado del ciclo Martingala en un juego justo es exactamente cero</strong>. La pequeña probabilidad $q^K=2^{-K}$ de sufrir una pérdida catastrófica queda compensada por su magnitud exponencial $-(2^K-1)$.
+
+#### Régimen 2: juego desfavorable para el jugador ($p<1/2 \iff q>1/2$)
+
+Si la casa tiene ventaja ($q>1/2$), entonces $2q>1$ y
+
+$$\mathbb{E}[\Delta W] = 1-(2q)^K < 0$$
+
+Como $(2q)^K$ crece exponencialmente, cuanto mayor sea el capital $K$ que el jugador lleva para «hacer más seguro el sistema», <strong>más negativo resulta el beneficio esperado por ciclo</strong>.
+
+¿Por qué disponer de más capital empeora el valor esperado por ciclo? Calculemos la <strong>acción total esperada (el total de dólares apostados), $\mathbb{E}[S_K]$</strong>. Se llega a la ronda $j$ ($1 \le j \le K$) si se perdieron las primeras $j-1$ rondas, con probabilidad $q^{j-1}$; entonces se apuesta $2^{j-1}$. Por tanto:
+
+$$\mathbb{E}[S_K] = \sum_{j=1}^K 2^{j-1}q^{j-1} = \sum_{j=0}^{K-1}(2q)^j = \frac{(2q)^K-1}{2q-1}$$
+
+Por cada dólar apostado, la ventaja de la casa implica un retorno esperado neto de $p-q=-(2q-1)$. Así, el beneficio esperado es ese retorno por la acción total esperada:
+
+$$\mathbb{E}[\Delta W] = -(2q-1)\cdot\mathbb{E}[S_K] = -(2q-1)\cdot\frac{(2q)^K-1}{2q-1} = 1-(2q)^K$$
+
+En la ruleta europea ($q=19/37$, por lo que $2q=38/37 \approx 1,02703$):
+
+- Una apuesta fija de $\$1$ ($K=1$) tiene esperanza $\mathbb{E}[\Delta W]=1-38/37=-\$0,0270$ (−2,7 centavos).
+- Un ciclo de 10 pasos ($K=10$, capital necesario $\$1.023$) tiene esperanza $1-(38/37)^{10} \approx -\$0,3056$ por ciclo, más de <strong>11 veces peor</strong> que una apuesta fija.
+- Un ciclo de 20 pasos ($K=20$, capital necesario $\$1.048.575$) tiene esperanza $1-(38/37)^{20} \approx -\$0,7046$ por ciclo.
+
+### 1.3 Capital comprometido esperado infinito y la transformación asimétrica de la «apisonadora» de Taleb
+
+Supongamos ahora que, en un juego justo ($p=q=1/2$), un jugador hipotético dispone de crédito ilimitado ($K=\infty$). ¿Cuál es el <strong>importe esperado de la apuesta ganadora final $b_\tau=2^{\tau-1}$</strong> necesaria para completar el ciclo?
+
+El tiempo de parada $\tau$ sigue una distribución geométrica, $\mathbb{P}(\tau=k)=(1/2)^k$ para $k=1,2,\dots$. La apuesta máxima esperada del ciclo es:
+
+$$\mathbb{E}[b_\tau] = \sum_{k=1}^{\infty} 2^{k-1}\mathbb{P}(\tau=k) = \sum_{k=1}^{\infty} 2^{k-1}\left(\frac{1}{2}\right)^k = \sum_{k=1}^{\infty}\frac{1}{2} = \frac{1}{2}+\frac{1}{2}+\frac{1}{2}+\cdots = +\infty$$
+
+Por tanto, incluso en un universo ideal sin límites, obtener $+\$1$ con la Martingala exige un <strong>capital comprometido esperado infinito</strong>, el dual exacto de la <strong>paradoja de San Petersburgo</strong> de Daniel Bernoulli (1738).
 
 ```mermaid
 flowchart TD
-    Start["Inicio del ciclo Martingala<br/>Apuesta b₁ = $1, Capital B = 2^K - 1"] --> Round["Ronda k: Apuesta b_k = 2^(k-1)"]
-    Round -->|"Victoria (Probabilidad p)"| Win["¡Pérdidas previas (2^(k-1) - 1) recuperadas!<br/>Beneficio neto ΔW = +$1 (Prob: 1 - q^K)"]
-    Round -->|"Derrota (Probabilidad q)"| Check{"¿Se alcanzó el límite k = K?<br/>(Capital o límite de mesa agotado)"}
-    Check -->|"No (k < K)"| Double["Doblar apuesta: b_(k+1) = 2^k"]
+    Start["Inicio del ciclo Martingala<br/>Apuesta inicial b₁ = $1, capital total B = 2^K - 1"] --> Round["Jugar ronda k<br/>Apuesta actual b_k = 2^(k-1)"]
+    Round -->|"Victoria (probabilidad p)"| Win["Recuperar las pérdidas anteriores (2^(k-1) - 1)<br/>Asegurar ganancia neta ΔW = +$1 (prob.: 1 - q^K)"]
+    Round -->|"Derrota (probabilidad q = 1 - p)"| Check{"¿La racha k alcanzó<br/>el límite K?"}
+    Check -->|"No (k < K)<br/>Capital y límite de mesa disponibles"| Double["Doblar apuesta<br/>k ← k + 1, b_(k+1) = 2^k"]
     Double --> Round
-    Check -->|"Sí (k = K)"| Ruin["¡Ruina catastrófica de cola!<br/>Pérdida total ΔW = -(2^K - 1) (Prob: q^K)"]
-    Win --> Expect["Esperanza exacta del ciclo:<br/>E[ΔW] = 1 - (2q)^K ≤ 0"]
+    Check -->|"Sí (k = K)<br/>Capital agotado o límite de mesa alcanzado"| Ruin["Quiebra catastrófica de cola izquierda<br/>Pérdida total ΔW = -(2^K - 1) (prob.: q^K)"]
+    Win --> Expect["Esperanza exacta del ciclo:<br/>E[ΔW] = (+1)(1 - q^K) - (2^K - 1)q^K = 1 - (2q)^K ≤ 0"]
     Ruin --> Expect
 ```
 
-Esto transforma un paseo aleatorio suave en lo que <strong>Nassim Nicholas Taleb</strong> denomina <strong>«recoger centavos frente a una apisonadora»</strong> (asimetría negativa extrema / riesgo de cola).
+Desde la estadística matemática y las finanzas cuantitativas, la estrategia Martingala no altera el primer momento (la deriva) de un juego justo: transforma radicalmente su <strong>asimetría (tercer momento central)</strong>. Concentra aproximadamente el $99,9\%$ de la probabilidad ($1-q^K$) en una pequeña ganancia de $+\$1$ y desplaza el riesgo acumulado a una pérdida catastrófica de cola izquierda, $-\$(2^K-1)$, que ocurre con probabilidad $q^K \approx 0,1\%$.
 
-| Racha de derrotas $k$ | Apuesta $b_k = 2^{k-1}$ | Capital requerido $B_k = 2^k - 1$ | Beneficio al ganar | Probabilidad $q^k$ (Moneda $q=0.5$) | Probabilidad $q^k$ (Ruleta $q=19/37$) |
+El operador de opciones y filósofo <strong>Nassim Nicholas Taleb</strong> describió este perfil de rentabilidad como <strong>«recoger centavos frente a una apisonadora»</strong>. Una sucesión de pequeñas ganancias puede hacer que el rendimiento y el índice de Sharpe parezcan atractivos hasta que una pérdida grande y poco frecuente borra los beneficios acumulados. Barings y LTCM ilustran la exposición apalancada a pérdidas extremas, pero no son sistemas Martingala de casino: la investigación del gobierno británico documentó las posiciones no autorizadas de Nick Leeson en futuros y opciones de Barings, incluida la gran posición larga en futuros del Nikkei que construyó después del terremoto de Kobe; el grupo de trabajo del Presidente de EE. UU. relacionó la casi quiebra de LTCM con el apalancamiento excesivo. La comparación se limita al apalancamiento y al riesgo de pérdidas de cola, no a afirmar que esos episodios siguieran este modelo de apuestas.
+
+---
+
+## Capítulo 2: El problema de la ruina del jugador de Huygens y Pascal (1657): cadenas de Markov absorbentes y ecuaciones en diferencias exactas
+
+### 2.1 Origen histórico y formulación como paseo aleatorio absorbente
+
+Después de ver por qué doblar las apuestas puede llevar rápidamente a la ruina, surge una pregunta natural: ¿qué ocurre si el jugador apuesta una unidad fija ($b_t=\$1$) en cada ronda hasta alcanzar una fortuna objetivo $N$ o quedarse sin dinero en $0$?
+
+Este es el clásico <strong>problema de la ruina del jugador</strong>, uno de los pilares de la teoría de la probabilidad. <strong>Blaise Pascal</strong> se lo planteó a Pierre de Fermat; en 1656 llegó al matemático y físico neerlandés <strong>Christiaan Huygens</strong> y apareció como el quinto problema de su tratado de 1657 *De ratiociniis in ludo aleae* (*Sobre el razonamiento en los juegos de azar*). Más tarde, <strong>Jacob Bernoulli</strong> desarrolló una solución general en *Ars Conjectandi* (1713), y <strong>Abraham de Moivre</strong> en *The Doctrine of Chances* (1718).
+
+Formulemos el problema como una <strong>cadena de Markov absorbente</strong> en tiempo discreto, es decir, un paseo aleatorio unidimensional entre dos barreras absorbentes:
+
+- El jugador empieza en el instante $t=0$ con capital inicial $X_0=k$ unidades, donde $k \in \{1,2,\dots,N-1\}$.
+- La banca dispone de $N-k$ unidades; por tanto, la riqueza total del sistema cerrado es $N$.
+- En cada paso discreto $t=1,2,\dots$, el jugador apuesta una unidad y gana $+1$ con probabilidad $p$ o pierde $-1$ con probabilidad $q=1-p$:
+
+$$X_t = X_{t-1} + \xi_t, \qquad \mathbb{P}(\xi_t = +1) = p, \quad \mathbb{P}(\xi_t = -1) = q = 1-p$$
+
+- El juego continúa hasta el tiempo de parada aleatorio $\tau = \inf\{t \ge 0 : X_t \in \{0,N\}\}$, cuando la riqueza alcanza una de las dos <strong>barreras absorbentes</strong>:
+  - <strong>$X_\tau=0$</strong>: ruina del jugador, que se queda sin dinero.
+  - <strong>$X_\tau=N$</strong>: se alcanza la meta y la banca pierde todo su capital.
+
+Buscamos la expresión exacta de la <strong>probabilidad de victoria</strong> desde el capital $k$:
+
+$$P_k = \mathbb{P}(X_\tau = N \mid X_0 = k) \qquad (0 \le k \le N)$$
+
+y también la <strong>probabilidad de ruina</strong>, que es su complementaria: $R_k = \mathbb{P}(X_\tau=0 \mid X_0=k)=1-P_k$.
+
+### 2.2 Construcción y solución de la ecuación lineal en diferencias de segundo orden
+
+Mediante el <strong>análisis del primer paso</strong> —condicionando por el resultado de la primera apuesta $\xi_1$, según la ley de la probabilidad total y la propiedad de Markov—, desde el estado $k$ ($1 \le k \le N-1$) se pasa a:
+
+1. El estado $k+1$ con probabilidad $p$; desde allí, la probabilidad de llegar finalmente a $N$ es $P_{k+1}$.
+2. El estado $k-1$ con probabilidad $q$; desde allí, esa probabilidad es $P_{k-1}$.
+
+Por tanto, la sucesión $\{P_k\}_{k=0}^N$ satisface la <strong>ecuación lineal homogénea en diferencias de segundo orden</strong>:
+
+$$P_k = p P_{k+1} + q P_{k-1} \qquad (1 \le k \le N-1)$$
+
+con las dos <strong>condiciones de frontera absorbentes</strong>:
+
+$$P_0 = 0, \qquad P_N = 1$$
+
+Resolvamos este problema de contorno desde los primeros principios usando diferencias progresivas telescópicas. Como $p+q=1$, podemos escribir $P_k=(p+q)P_k$:
+
+$$(p+q)P_k = pP_{k+1} + qP_{k-1}$$
+
+Agrupando los términos con $p$ y $q$:
+
+$$p(P_{k+1}-P_k) = q(P_k-P_{k-1}) \implies P_{k+1}-P_k = \left(\frac{q}{p}\right)(P_k-P_{k-1})$$
+
+La diferencia progresiva $\Delta_k=P_{k+1}-P_k$ forma una progresión geométrica de razón $r=q/p$. Aplicando la relación de manera inductiva y usando la condición inferior $P_0=0$:
+
+$$P_{j+1}-P_j = \left(\frac{q}{p}\right)^j(P_1-P_0) = \left(\frac{q}{p}\right)^jP_1$$
+
+Al sumar desde $j=0$ hasta $j=k-1$, los términos intermedios se cancelan:
+
+$$P_k-P_0 = \sum_{j=0}^{k-1}(P_{j+1}-P_j) = P_1\sum_{j=0}^{k-1}\left(\frac{q}{p}\right)^j$$
+
+Como $P_0=0$, la suma geométrica da dos casos, según $q/p=1$ o $q/p\ne 1$:
+
+#### Caso A: juego justo ($p=q=1/2 \iff q/p=1$)
+
+Cada término de la suma vale $1$:
+
+$$P_k = P_1\sum_{j=0}^{k-1}1^j = kP_1$$
+
+La condición superior $P_N=1$ da $1=NP_1$, es decir, $P_1=1/N$. Al sustituirlo:
+
+$$P_k = \frac{k}{N}, \qquad R_k = 1-P_k = \frac{N-k}{N}$$
+
+#### Caso B: juego sesgado ($p\ne q \iff q/p\ne 1$)
+
+Si $q/p\ne 1$, sumamos la progresión geométrica finita:
+
+$$P_k = P_1\frac{1-(q/p)^k}{1-(q/p)}$$
+
+La condición superior $P_N=1$ determina $P_1$:
+
+$$1=P_N=P_1\frac{1-(q/p)^N}{1-(q/p)} \implies P_1=\frac{1-(q/p)}{1-(q/p)^N}$$
+
+Al sustituir $P_1$ en $P_k$, se cancela el factor $1-(q/p)$ y se obtiene la fórmula exponencial:
+
+$$P_k = \frac{1-(q/p)^k}{1-(q/p)^N}$$
+
+En conjunto, la solución exacta del problema de la ruina del jugador es:
+
+$$P_k = \begin{cases} \dfrac{k}{N} & \text{si } p=q=\dfrac{1}{2} \;\text{(juego justo)} \\[12pt] \dfrac{1-(q/p)^k}{1-(q/p)^N} & \text{si } p\ne q \;\text{(juego sesgado)} \end{cases}$$
+
+---
+
+## Capítulo 3: Tres consecuencias sorprendentes de la fórmula de la ruina del jugador
+
+### 3.1 Consecuencia 1: frente a una banca infinita ($N \to \infty$), incluso un juego totalmente justo conduce a la ruina
+
+Supongamos que un jugador con capital inicial finito $k$ juega frente a un casino (o mercado financiero) cuyo capital es efectivamente infinito ($N \to \infty$). Equivalentemente, el jugador sigue jugando indefinidamente sin fijar una meta superior para retirarse.
+
+¿Qué ocurre en un <strong>juego totalmente justo ($p=q=1/2$)</strong>, sin ventaja de la casa? Tomando el límite en la fórmula $P_k=k/N$:
+
+$$\lim_{N \to \infty}P_k = \lim_{N \to \infty}\frac{k}{N}=0 \implies \lim_{N \to \infty}R_k = \lim_{N \to \infty}\left(1-\frac{k}{N}\right)=1 \quad (\text{ruina segura})$$
+
+Incluso si el juego es completamente justo, un jugador con capital finito que juega indefinidamente contra una banca infinita acabará arruinado con probabilidad $1$.
+
+¿Por qué una moneda justa conduce a la bancarrota? Según el conocido teorema de George Pólya de 1921, un paseo aleatorio simple, simétrico y unidimensional sobre $\mathbb{Z}$ es <strong>recurrente</strong> (más precisamente, <strong>nulo recurrente</strong>): sus trayectorias oscilan sin cota ($\limsup_{t\to\infty}X_t=+\infty$ y $\liminf_{t\to\infty}X_t=-\infty$ casi seguramente). El jugador tiene una barrera absorbente en $X=0$, mientras que la banca no tiene barrera superior ($N=\infty$). Las excursiones hacia abajo acabarán tocando $0$ con probabilidad $1$; en ese instante el jugador queda eliminado para siempre. La causa es la <strong>asimetría entre el capital finito del jugador y el capital infinito de la banca</strong>, no solo la ventaja de la casa.
+
+*(¿Y si el jugador tiene una ventaja real, con $p>1/2$ y por tanto $q/p<1$, como quien cuenta cartas en el blackjack? Puesto que $(q/p)^N \to 0$ cuando $N\to\infty$):*
+
+$$\lim_{N \to \infty}P_k = 1-\left(\frac{q}{p}\right)^k \implies \lim_{N \to \infty}R_k = \left(\frac{q}{p}\right)^k$$
+
+*Así, con ventaja positiva hay una probabilidad estrictamente positiva de sobrevivir para siempre; aun así, queda una probabilidad no nula de ruina, $(q/p)^k$, si el capital inicial $k$ es pequeño en relación con la apuesta unitaria.*
+
+### 3.2 Consecuencia 2: el muro exponencial de la ventaja de la casa — probabilidad de hasta 99,997 % de no duplicar $\$100$
+
+Consideremos un casino real con una pequeña ventaja de la casa ($p<1/2 \iff q/p>1$). Supongamos que se entra con <strong>$k=\$100$</strong> y una meta moderada: <strong>duplicar el dinero hasta $N=\$200$ y retirarse</strong>.
+
+Comparemos dos estrategias:
+
+1. <strong>Juego audaz (apostar los $\$100$ de una vez)</strong>: se apuesta todo al rojo en una sola tirada. La probabilidad de alcanzar $\$200$ es $p$:
+   - <strong>Ruleta europea</strong> (18 casillas rojas, 18 negras y un cero verde; $p=18/37$): $P_{\text{bold}}=18/37 \approx 48,65\%$.
+   - <strong>Ruleta americana</strong> (18 rojas, 18 negras y dos ceros verdes, `0` y `00`; $p=18/38=9/19$): $P_{\text{bold}}=18/38 \approx 47,37\%$.
+2. <strong>Juego prudente (apuestas de $\$1$ para pasar de $k=100$ a $N=200$)</strong>: si apostar $\$100$ de una vez parece demasiado arriesgado, se apuesta $\$1$ por ronda. Al sustituir $k=100$, $N=2k=200$ en la fórmula y factorizar $1-(q/p)^{200}=[1-(q/p)^{100}][1+(q/p)^{100}]$:
+
+$$P_{100} = \frac{1-(q/p)^{100}}{1-(q/p)^{200}} = \frac{1}{1+(q/p)^{100}}$$
+
+Sustituyamos las probabilidades reales de la ruleta:
+
+- <strong>Ruleta europea</strong> ($p=18/37$, $q=19/37$, por tanto $q/p=19/18 \approx 1,055556$): aunque $19/18$ apenas supera $1$, su potencia 100 es $(19/18)^{100} \approx 222,900$. Así,
+
+  $$P_{100}=\frac{1}{1+222,900} \approx 0,004466 \quad (\mathbf{0,447\%}\text{ de probabilidad de éxito})$$
+
+  La probabilidad de arruinarse antes de alcanzar $\$200$ es <strong>$99,553\%$</strong>. Con apuestas de $\$0,50$ ($k=200$, $N=400$), $(19/18)^{200} \approx 49.684,3$ y $P_{200} \approx 0,00201\%$, es decir, la probabilidad de ruina es <strong>$99,998\%$</strong>.
+- <strong>Ruleta americana</strong> ($p=18/38$, $q=20/38$, por tanto $q/p=20/18=10/9 \approx 1,111111$): para duplicar $\$100$ hasta $\$200$ con apuestas de $\$1$, $(10/9)^{100} \approx 37.648,62$ y
+
+  $$P_{100}=\frac{1}{1+37.648,62} \approx 0,00002656 \quad (\mathbf{0,00266\%}\text{ de probabilidad de éxito})$$
+
+  La probabilidad de perder los $\$100$ es <strong>$99,9973\%$</strong> (solo una persona de cada 37.650 alcanza la meta).
+
+| Juego y estrategia | Probabilidad de ganar $p$ | Razón $q/p$ | Capital inicial $k$ / meta $N$ | Probabilidad de éxito $P_k$ | Probabilidad de ruina $R_k=1-P_k$ |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| $k = 1$ | $\$1$ | $\$1$ | $+\$1$ | $50,000\%$ | $51,351\%$ |
-| $k = 5$ | $\$16$ | $\$31$ | $+\$1$ | $3,125\%$ | $3,570\%$ |
-| $k = 10$ | $\$512$ | $\$1.023$ | $+\$1$ | $0,098\%$ ($1$ en $1.024$) | $0,128\%$ ($1$ en $784$) |
-| $k = 20$ | $\$524.288$ | $\$1.048.575$ | $+\$1$ | $0,000095\%$ | $0,000163\%$ |
+| <strong>Moneda justa</strong> (unidades de $\$1$) | $0,5000$ | $1,0000$ | $k=100, N=200$ | <strong>$50,000\%$</strong> | $50,000\%$ |
+| <strong>Ruleta europea (juego audaz: todo a $\$100$)</strong> | $18/37 \approx 0,4865$ | $19/18 \approx 1,0556$ | $k=1, N=2$ | <strong>$48,649\%$</strong> | $51,351\%$ |
+| <strong>Ruleta europea (apuestas de $\$5$)</strong> | $18/37 \approx 0,4865$ | $19/18 \approx 1,0556$ | $k=20, N=40$ | <strong>$25,325\%$</strong> | $74,675\%$ |
+| <strong>Ruleta europea (apuestas de $\$1$)</strong> | $18/37 \approx 0,4865$ | $19/18 \approx 1,0556$ | $k=100, N=200$ | <strong>$0,447\%$</strong> | <strong>$99,553\%$</strong> |
+| <strong>Ruleta europea (apuestas de $\$0,50$)</strong> | $18/37 \approx 0,4865$ | $19/18 \approx 1,0556$ | $k=200, N=400$ | <strong>$0,00201\%$</strong> | <strong>$99,998\%$</strong> |
+| <strong>Ruleta americana (apuestas de $\$1$)</strong> | $18/38 \approx 0,4737$ | $10/9 \approx 1,1111$ | $k=100, N=200$ | <strong>$0,0027\%$</strong> | <strong>$99,997\%$</strong> |
 
----
+### 3.3 Consecuencia 3: el teorema de Dubins y Savage (1965) — por qué el juego audaz es óptimo en juegos desfavorables
 
-## 2. El problema de la ruina del jugador de Huygens y Pascal (1657)
+¿Por qué pasar de una sola apuesta audaz, con un 48,65 % de probabilidad de duplicar el dinero, a apuestas de $\$1$ puede elevar tanto la probabilidad de ruina?
 
-Si un jugador empieza con $k$ unidades frente a un casino con $N - k$ unidades (barreras absorbentes en $0$ y $N$), apostando $1$ unidad por turno, la probabilidad de alcanzar $N$ antes de arruinarse en $0$, $P_k = \mathbb{P}(X_\tau = N \mid X_0 = k)$, satisface la ecuación en diferencias lineal de segundo orden:
+La comparación se basa directamente en la fórmula de probabilidad de ruina del jugador; la ley de los grandes números, por sí sola, no demuestra qué estrategia es óptima. Con apuestas independientes de pago par y probabilidad de ganar $p<1/2$, las apuestas pequeñas requieren más rondas para alcanzar la meta, y la tasa de victorias observada se concentra cerca de $p$ a lo largo de muchas rondas. La variabilidad no desaparece. En este modelo, la fórmula exacta del capítulo 2 muestra que la probabilidad de alcanzar la meta con apuestas fijas puede ser mucho menor que con una sola apuesta audaz.
 
-$$P_k = p P_{k+1} + q P_{k-1}, \qquad P_0 = 0, \quad P_N = 1$$
-
-Mediante la suma telescópica de $P_{j+1} - P_j = (q/p)^j P_1$, obtenemos las soluciones exactas:
-
-$$P_k = \begin{cases} \dfrac{k}{N} & \text{si } p = q = \dfrac{1}{2} \;\text{(Juego justo)} \\[10pt] \dfrac{1 - (q/p)^k}{1 - (q/p)^N} & \text{si } p \ne q \;\text{(Juego sesgado)} \end{cases}$$
-
-### Consecuencias devastadoras:
-1. <strong>Ruina del 100% frente a un casino infinitamente rico ($N \to \infty$)</strong>:
-   Incluso en un <strong>juego 100% justo ($p = 1/2$)</strong>, la probabilidad de ruina eventual es $\lim_{N \to \infty} (1 - k/N) = 1$ (<strong>ruina segura al 100%</strong>).
-2. <strong>El muro exponencial en la ruleta</strong>:
-   Intentar duplicar $k = \$100$ a $N = \$200$ mediante apuestas de $\$1$ da $P_{100} = \frac{1}{1 + (q/p)^{100}}$. En la ruleta europea ($p = 18/37$), el éxito es de solo $0,447\%$ ($99,553\%$ de ruina; con apuestas de $\$0,50$ es del <strong>$99,998\%$</strong>), y en la ruleta americana ($p = 18/38, q/p = 10/9$), ¡fracasa con una probabilidad del <strong>$99,997\%$</strong>! En el modelo clásico de ruina del jugador con horizonte ilimitado y sin límites de mesa, el teorema de <strong>Dubins y Savage (1965)</strong> establece que el juego audaz (*Bold Play*) maximiza la probabilidad de alcanzar la meta cuando $p < 1/2$; no es una conclusión general para partidas con límites prácticos.
-
----
-
-## 3. Teoría de martingalas de Lévy y Doob y el Teorema de Parada Opcional
-
-Dada una filtración $\{\mathcal{F}_t\}_{t \ge 0}$, un proceso adaptado integrable $\{M_t\}_{t \ge 0}$ ($\mathbb{E}[|M_t|] < \infty$) es una <strong>Martingala</strong> si $\mathbb{E}[M_{t+1} \mid \mathcal{F}_t] = M_t$, una <strong>Submartingala</strong> si $\ge M_t$, y una <strong>Supermartingala</strong> si $\le M_t$. La <strong>integral estocástica discreta (transformada de martingala)</strong> $(H \cdot M)_n = \sum_{k=1}^n H_k (M_k - M_{k-1})$ conserva el carácter de martingala cuando $M$ es una martingala y $H$ es predecible y acotada (es decir, $H_k$ es medible respecto de $\mathcal{F}_{k-1}$). Por tanto, en un juego justo la esperanza del capital en cualquier instante fijo sigue siendo la inicial; esta conclusión requiere esas condiciones y no cubre sin más estrategias no acotadas ni tiempos de parada arbitrarios.
-
-El <strong>Teorema de Parada Opcional de Doob (OST)</strong> garantiza que, para una martingala $M_t$ y un tiempo de parada finito casi seguramente $\tau$, se conserva la esperanza, $\mathbb{E}[M_\tau] = \mathbb{E}[M_0]$, si se cumple <strong>al menos una</strong> de estas tres condiciones suficientes:
-1. $\tau$ está acotado casi seguramente ($\tau \le C < \infty$), O
-2. $|M_{t \wedge \tau}| \le K < \infty$ está uniformemente acotado (capital finito), O
-3. $\mathbb{E}[\tau] < \infty$ y existe $c < \infty$ tal que $\mathbf{1}_{\{\tau > t\}}\,\mathbb{E}[|M_{t+1} - M_t| \mid \mathcal{F}_t] \le c$ casi seguramente para todo $t$.
-
-Estas condiciones son suficientes, pero no necesarias: si ninguna se cumple, el teorema por sí solo no permite concluir si las esperanzas son iguales. Una formulación general usa la integrabilidad uniforme del proceso detenido $\{M_{t \wedge \tau}\}$ como criterio suficiente para pasar al límite.
-
-```mermaid
-flowchart TD
-    Start["Martingala {M_t} y tiempo de parada τ (P(τ < ∞) = 1)"] --> CheckUI{"Teorema de Parada Opcional de Doob (OST)<br/>Verificación de las 3 condiciones de integrabilidad uniforme"}
-    CheckUI -->|"1. τ ≤ C c.s. (Tiempo acotado)"| Valid["¡Integrabilidad uniforme satisfecha!<br/>Se conserva E[M_τ] = E[M_0]"]
-    CheckUI -->|"2. |M_(t∧τ)| ≤ K c.s. (Capital finito / Límite)"| Valid
-    CheckUI -->|"3. E[τ] < ∞ y 1_{τ>t} E[|ΔM| | F_t] ≤ c"| Valid
-    CheckUI -->|"Ninguna condición verificada"| Unknown["Estas condiciones no bastan para concluir si E[M_τ] = E[M_0]"]
-```
-
-En el juego justo ($p = 1/2$), aplicando el Teorema de Parada Opcional a la martingala cuadrática $M_t = X_t^2 - t$ obtenemos la <strong>duración esperada hasta la ruina</strong>:
-
-$$\mathbb{E}[X_\tau^2 - \tau] = k^2 \implies \mathbb{E}[\tau] = k(N - k)$$
-
-Cuando $N \to \infty$, $\mathbb{E}[\tau] = \infty$: ¡la ruina ocurre con probabilidad $1$, pero el tiempo esperado hasta arruinarse es infinito! Para $p \ne q$, la identidad de Wald arroja $\mathbb{E}[\tau] = \frac{k - N P_k}{q - p}$.
+En su monografía de 1965 *How to Gamble If You Must: Inequalities for Stochastic Processes*, <strong>Lester Dubins</strong> y <strong>Leonard J. Savage</strong> demostraron la optimalidad del <strong>juego audaz (*Bold Play*)</strong> en el modelo clásico desfavorable de rojo y negro: apuestas independientes e idénticamente distribuidas, de pago par, que continúan sin límite de rondas ni de tamaño de apuesta hasta alcanzar la meta o la ruina. En cada turno, el juego audaz apuesta $\min(X_t,N-X_t)$. Este resultado no debe trasladarse sin cambios a modelos con horizonte temporal finito o límites impuestos por la casa.
 
 ---
 

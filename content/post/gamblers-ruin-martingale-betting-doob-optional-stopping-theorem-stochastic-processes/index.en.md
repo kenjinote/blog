@@ -22,7 +22,7 @@ In 1754, in the candlelit *ridotti* (casinos) of Venice, the legendary adventure
 
 More than a century later, in the summer of 1891, the British fraudster and gambler <strong>Charles Wells</strong>—immortalized in the music-hall anthem *"The Man Who Broke the Bank at Monte Carlo"*—used an aggressive progression system at the Monte Carlo roulette tables, exhausting the table's reserve cash twelve times over eleven hours and walking away with a million francs. Yet mathematics is an unforgiving creditor. When Wells returned to Monte Carlo to repeat his triumph, a ruthless run of opposing outcomes wiped out his entire fortune. He eventually died penniless in Paris in 1922.
 
-Why have centuries of gamblers, Enlightenment intellectuals, and modern algorithmic foreign-exchange (FX) traders and hedge funds fallen under the spell of the <strong>Martingale Doubling Strategy</strong>, only to meet the exact same catastrophic end?
+Why do some gamblers and speculators find the <strong>Martingale Doubling Strategy</strong> compelling? Its frequent short-term wins can be mistaken for a reliable edge.
 
 The reason lies in an elementary arithmetic identity so clean and seductive that it feels like a loophole in the laws of nature. Consider a binary game paying even money ($1:1$), such as betting on Red or Black in roulette or flipping a coin. On each independent round, you win with probability $p \in (0, 1)$ and lose with probability $q = 1 - p$.
 
@@ -78,13 +78,13 @@ Let us examine how violently the required bet size $b_k = 2^{k-1}$ and total com
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | $k = 1$ | $\$1$ | $\$1$ | $+\$1$ | $50.000\%$ | $51.351\%$ |
 | $k = 3$ | $\$4$ | $\$7$ | $+\$1$ | $12.500\%$ | $13.541\%$ |
-| $k = 5$ | $\$16$ | $\$31$ | $+\$1$ | $3.125\%$ | $3.570\%$ |
-| $k = 10$ | $\$512$ | $\$1,023$ | $+\$1$ | $0.0977\%$ ($1$ in $1,024$) | $0.1276\%$ ($1$ in $784$) |
-| $k = 15$ | $\$16,384$ | $\$32,767$ | $+\$1$ | $0.00305\%$ ($1$ in $32,768$) | $0.00456\%$ ($1$ in $21,946$) |
-| $k = 20$ | $\$524,288$ | $\$1,048,575$ | $+\$1$ | $0.000095\%$ ($1$ in $1.05\text{M}$) | $0.000163\%$ ($1$ in $614,327$) |
-| $k = 30$ | $\$536,870,912$ | $\$1,073,741,823$ | $+\$1$ | $9.31 \times 10^{-10}$ | $2.09 \times 10^{-9}$ |
+| $k = 5$ | $\$16$ | $\$31$ | $+\$1$ | $3.125\%$ | $3.571\%$ |
+| $k = 10$ | $\$512$ | $\$1,023$ | $+\$1$ | $0.0977\%$ ($1$ in $1,024$) | $0.1275\%$ ($1$ in $784$) |
+| $k = 15$ | $\$16,384$ | $\$32,767$ | $+\$1$ | $0.00305\%$ ($1$ in $32,768$) | $0.004553\%$ ($1$ in $21,965$) |
+| $k = 20$ | $\$524,288$ | $\$1,048,575$ | $+\$1$ | $0.000095\%$ ($1$ in $1.05\text{M}$) | $0.000163\%$ ($1$ in $615,124$) |
+| $k = 30$ | $\$536,870,912$ | $\$1,073,741,823$ | $+\$1$ | $9.31 \times 10^{-10}$ | $2.07 \times 10^{-9}$ |
 
-The arithmetic is unforgiving. To reach the $K = 10$ wager ($\$512$), the gambler needs $\$1,023$ in capital. In European roulette, the probability of ten consecutive losses in one cycle is $q^{10} = (19/37)^{10} \approx 0.1276\%$, or about one in $784$ cycles. At $50$ spins per hour, the expected waiting time until a run of ten consecutive losses first occurs is $\mathbb{E}[T_{10}] = \frac{1-q^{10}}{(1-q)q^{10}} \approx 1{,}610$ spins, or about $32$ hours. This is an expectation, not a regular interval. To survive $K = 20$ consecutive losses, you must risk over <strong>$\$1.048\text{ million}$</strong> to win a single dollar!
+The arithmetic is unforgiving. To reach the $K = 10$ wager ($\$512$), the gambler needs $\$1,023$ in capital. In European roulette, the probability of ten consecutive losses in one cycle is $q^{10} = (19/37)^{10} \approx 0.1275\%$, or about one in $784$ cycles. At $50$ spins per hour, the expected waiting time until a run of ten consecutive losses first occurs is $\mathbb{E}[T_{10}] = \frac{1-q^{10}}{(1-q)q^{10}} \approx 1{,}610$ spins, or about $32$ hours. This is an expectation, not a regular interval. To survive $K = 20$ consecutive losses, you must risk over <strong>$\$1.048\text{ million}$</strong> to win a single dollar!
 
 ### 1.2 Exact Expected Value of a Single Cycle Under Finite Capacity $K$
 
@@ -157,7 +157,7 @@ flowchart TD
 
 From the standpoint of mathematical statistics and quantitative finance, the Martingale betting strategy does not alter the first moment (drift) of a fair game; it executes a radical <strong>skewness transformation (third central moment distortion)</strong>. It takes a symmetric, zero-mean random walk and compresses $1 - q^K \approx 99.9\%$ of the probability mass into a tiny positive outcome ($+\$1$), while sweeping all the accumulated risk into a catastrophic left-tail singularity of $-\$(2^K - 1)$ occurring with probability $q^K \approx 0.1\%$.
 
-Option trader and philosopher <strong>Nassim Nicholas Taleb</strong> famously dubbed this return profile <strong>"picking up pennies in front of a steamroller."</strong> For weeks or months, a Martingale trader generates a deceptively smooth, upward-sloping equity curve with a near-100% win rate and an artificially inflated Sharpe ratio—until a routine $K$-sigma tail event arrives, and the steamroller obliterates years of accumulated pennies in a single afternoon. From Nick Leeson's 1995 collapse of <strong>Barings Bank</strong> (doubling down on Nikkei 225 futures straddles after the Kobe earthquake) to the 1998 implosion of <strong>Long-Term Capital Management (LTCM)</strong> and modern retail FX "grid/Martingale" trading bots, the mathematical tombstone is always inscribed with $\mathbb{E}[\Delta W] = 1 - (2q)^K$.
+Option trader and philosopher <strong>Nassim Nicholas Taleb</strong> described this return profile as <strong>"picking up pennies in front of a steamroller."</strong> A stream of small gains can make returns and the Sharpe ratio look attractive until a rare, large loss erases accumulated profits. Barings and LTCM are examples of leveraged tail-risk exposure, not casino Martingale systems: the UK government inquiry records Nick Leeson’s unauthorized futures and options positions at Barings, including the large Nikkei futures long position he built after the Kobe earthquake, while the U.S. President’s Working Group describes LTCM’s near-collapse and excessive leverage. The analogy here concerns leverage and severe tail losses; it does not claim that either episode followed this gambler’s-ruin betting model.
 
 ---
 

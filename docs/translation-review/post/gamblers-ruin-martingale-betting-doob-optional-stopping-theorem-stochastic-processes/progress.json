@@ -6,7 +6,7 @@
   "status": "partial_review_incomplete_scope",
   "source": {
     "file": "post/gamblers-ruin-martingale-betting-doob-optional-stopping-theorem-stochastic-processes/index.ja.md",
-    "hash": "aee797b934aeed0a1f2825f322d73f2403bb6dd06dac802c6c1cd935684c166c"
+    "hash": "b6016fabe4e441acc02a78d10cfcda369c381451634fd0faa4831b08521f610e"
   },
   "structuralAudit": {
     "method": "Compared top-level Markdown headings and Chapter 1 display-equation counts; this is a coverage screen, not a full translation review.",
@@ -27,27 +27,29 @@
     },
     "findings": [
       "English has the same 8 top-level sections as Japanese.",
-      "All other 11 translations have only 4 top-level sections (introduction plus Chapters 1–3); Chapters 4–7 are structurally absent.",
       "Japanese and English contain 8 display equations in Chapter 1. Each of the other 11 translations contains only 2 display equations there.",
       "Chapter 1 contains a Mermaid flowchart in all 13 editions; its 8 directed edges were counted, but only Japanese and English labels were compared semantically.",
-      "Spanish Chapter 4 sections 4.1–4.3 were added and compared with the Japanese source; the other ten non-English editions still structurally omit Chapters 4–7.",
-      "Spanish Chapter 5 sections 5.1–5.3 were added and compared with Japanese, including the optional-stopping hypotheses, the stopped-process tail calculation, and the UI criterion; the other ten non-English editions still structurally omit Chapters 4–7.",
-      "Spanish Chapter 6 sections 6.1–6.3 were added and compared with Japanese, including fair and biased ruin probabilities, the quadratic martingale duration calculation, the infinite-house limit, and the biased-game Wald application; ten other non-English editions still structurally omit Chapters 4–7.",
-      "Spanish Chapter 7 was added and compared with the Japanese source. The synthesis table now clarifies that the bounded-stopped-process condition holds for finite N but need not hold in the N→∞ limit."
+      "Ten non-English editions other than Spanish still have only 4 top-level sections; Chapters 4–7 are absent.",
+      "Spanish now contains the introduction and Chapters 1–7; Chapters 1–3 were expanded and compared sentence by sentence with Japanese. Chapter-specific evidence records current checks."
     ]
   },
   "sectionReviews": {
     "chapter1_en": {
       "reviewedAt": "2026-12-19",
-      "scope": "English introduction and Chapter 1 sections 1.1–1.3 compared against the Japanese source, including all 8 displayed equations and the chapter’s Mermaid flowchart.",
+      "scope": "English introduction and Chapter 1 compared against Japanese, including all display equations, Mermaid flowchart, roulette-loss table, and Barings/LTCM comparison.",
       "findings": [
         "The table-limit paragraph added an unsupported claim that casinos specifically design limits to cap Martingale progression; the Japanese source and English edition now frame the limit as an illustrative example.",
         "The reported 10-loss expected waiting time was corrected from roughly 15 hours to about 32 hours at 50 spins/hour.",
-        "Chapter 1 equations match exactly between Japanese and English."
+        "Chapter 1 equations match exactly between Japanese and English.",
+        "Recalculated q=19/37 tail probabilities for k=5,10,15,20,30 and corrected rounded frequencies for k=15 and k=20.",
+        "Corrected the Barings/LTCM analogy using official government reports: unauthorized Barings futures/options including a large post-Kobe long Nikkei futures position, and LTCM’s leveraged near-collapse. The comparison is limited to leveraged tail risk, not casino Martingale equivalence."
       ],
-      "sourceHash": "79d56fb91267b08349d4ab15e6713202d165b869f993d2cb323ccf5ed527e0d7",
-      "translationHash": "436370678240275cde4cb313d299ee4eb9bf486d58bc6a05b9f11243fa5ab73c",
-      "sourceHashScopeNote": "sourceHash is the exact Japanese file revision used for this section review; a later edit changed only the Chapter 7 synthesis-table condition-scope wording."
+      "sourceHash": "b6016fabe4e441acc02a78d10cfcda369c381451634fd0faa4831b08521f610e",
+      "translationHash": "96e5959fc1507b0d1e2b3c994a5c9e7cb77736ec7d4b27fd45da9378fc89ea42",
+      "referencesChecked": [
+        "UK Board of Banking Supervision Barings inquiry: https://www.gov.uk/government/publications/report-into-the-collapse-of-barings-bank",
+        "U.S. President’s Working Group LTCM report: https://home.treasury.gov/system/files/236/hedgfund.pdf"
+      ]
     },
     "chapter2_en": {
       "reviewedAt": "2026-12-19",
@@ -67,7 +69,7 @@
     "targeted_ost_es": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
-      "status": "targeted_correction_only_scope_incomplete",
+      "status": "historical_targeted_review_superseded_by_chapter5_es",
       "scope": "Spanish Chapter 3 OST summary and Mermaid diagram compared against the Japanese source's optional-stopping conditions and a university probability course reference; this is not a full Spanish article review.",
       "findings": [
         "The diagram incorrectly implied that failure to meet all three sufficient OST conditions entails failure of expectation preservation. The three conditions are sufficient, not necessary; when none applies, those conditions alone do not decide whether expectations agree.",
@@ -76,7 +78,8 @@
       "sourceHash": "79d56fb91267b08349d4ab15e6713202d165b869f993d2cb323ccf5ed527e0d7",
       "translationHash": "14617d893edc06ea767cc6b3e33fbd6f5ee452ba3946dcfaf48109894e4f6b087",
       "build": "Article-only Hugo v0.139.0 build succeeded and generated the Spanish route; article scope remains incomplete.",
-      "sourceHashScopeNote": "sourceHash is the exact Japanese file revision used for this section review; a later edit changed only the Chapter 7 synthesis-table condition-scope wording."
+      "sourceHashScopeNote": "sourceHash is the exact Japanese file revision used for this section review; a later edit changed only the Chapter 7 synthesis-table condition-scope wording.",
+      "hashScopeNote": "Historical targeted check of former abbreviated Chapter 3, retained for audit history; current Chapter 5 is recorded in chapter5_es."
     },
     "chapter3_en": {
       "reviewedAt": "2026-12-19",
@@ -159,10 +162,11 @@
         "Limited the Kelly fraction f*=p−q to independent even-money bets and clarified that zero probability of hitting exactly zero is a property of this idealized model, not a practical no-ruin guarantee.",
         "Replaced broad claims about all hedge funds and bettors with qualified descriptions of tail-risk strategies and model constraints.",
         "The synthesis table matches the Japanese formulas and reflects the corrected roulette probabilities and chapter-5 sufficient-condition caveat.",
-        "Clarified that the biased flat-betting row satisfies Conditions 2 and 3 for finite N; as N→∞, boundedness in Condition 2 is lost, while Condition 3 remains valid for p<q."
+        "Clarified that the biased flat-betting row satisfies Conditions 2 and 3 for finite N; as N→∞, boundedness in Condition 2 is lost, while Condition 3 remains valid for p<q.",
+        "Also rechecked the corrected Chapter 1 tail-table values and historical comparison, detailed under chapter1_en."
       ],
-      "sourceHash": "aee797b934aeed0a1f2825f322d73f2403bb6dd06dac802c6c1cd935684c166c",
-      "translationHash": "0d9df8a2c6521d8f65151db242eb4be9a1999337bedfde191917da5ddcb80f6c",
+      "sourceHash": "b6016fabe4e441acc02a78d10cfcda369c381451634fd0faa4831b08521f610e",
+      "translationHash": "96e5959fc1507b0d1e2b3c994a5c9e7cb77736ec7d4b27fd45da9378fc89ea42",
       "mathCheck": "Differentiating g(f)=p log(1+f)+q log(1−f) gives f*=p−q for p+q=1; for 0<f*<1 each finite-step wealth factor is positive. Checked the table against the Chapter 1 and Chapter 6 formulas. Rechecked the finite/infinite upper-barrier scope of the boundedness condition.",
       "referencesChecked": [
         "Harrison and Kreps (1979), Martingales and arbitrage in multiperiod securities markets: https://www.sciencedirect.com/science/article/abs/pii/0022053179900437",
@@ -182,13 +186,14 @@
         "Added the source explanation relating sub/super terminology to subharmonic/superharmonic functions."
       ],
       "limitations": [
-        "The Spanish article remains incomplete: Chapters 5–7 are absent, and Chapters 1–3 have not received a full sentence-by-sentence review in this pass. This section review is not an article-level review."
+        "The Spanish article remains incomplete: Chapters 5–7 are absent, and Chapters 1–3 have not received a full sentence-by-sentence review in this pass. This section review is not an article-level review.",
+        "Section-scoped record only; no native-language editor sign-off, visual diagram rendering, or deployed-page verification."
       ],
       "sourceHash": "79d56fb91267b08349d4ab15e6713202d165b869f993d2cb323ccf5ed527e0d7",
       "translationHash": "4f870fad7a3b9cfa02ea781fbdd7db3a2b3c51d934f24b4bb5a9fe21a5ed877d",
       "equations": "Compared the 8 displayed equation blocks in Spanish sections 4.1–4.3 with the corresponding chapter. The Japanese version has an additional separately displayed absolute-integrability condition, which is stated inline in Spanish; the mathematical condition is retained.",
-      "hashScopeNote": "translationHash identifies the file revision when this chapter was reviewed; later chapters were appended without changing this chapter.",
-      "sourceHashScopeNote": "sourceHash is the exact Japanese file revision used for this section review; a later edit changed only the Chapter 7 synthesis-table condition-scope wording."
+      "hashScopeNote": "translationHash records the exact revision at that section review; later edits expanded Chapters 1–3 and corrected the introduction and Chapter 1 table without changing this section.",
+      "sourceHashScopeNote": "sourceHash records the source revision used; later edits were confined to the introduction, Chapter 1, and Chapter 7 synthesis table."
     },
     "chapter5_es": {
       "reviewedAt": "2026-12-19",
@@ -202,13 +207,13 @@
         "Retained the stopped-active indicator in Condition 3 and the diagram so the bound applies only before stopping."
       ],
       "limitations": [
-        "The Spanish article remains incomplete: Chapters 6–7 are absent, and Chapters 1–3 have not received a full sentence-by-sentence review in this pass. This section review is not an article-level review."
+        "Section-scoped record only; no native-language editor sign-off, visual diagram rendering, or deployed-page verification."
       ],
       "sourceHash": "79d56fb91267b08349d4ab15e6713202d165b869f993d2cb323ccf5ed527e0d7",
       "translationHash": "f95ce71e1063096bd068c28c3393df09d76efa8efbbeee8eb999ed82056114bc",
       "mathCheck": "Compared the formula statements with Japanese: stopped expectation is 0 at every finite truncation, terminal expectation is +1, and the active-tail expectation is 1 - 2^(-t), tending to 1.",
-      "hashScopeNote": "translationHash identifies the file revision when this chapter was reviewed; later chapters were appended without changing this chapter.",
-      "sourceHashScopeNote": "sourceHash is the exact Japanese file revision used for this section review; a later edit changed only the Chapter 7 synthesis-table condition-scope wording."
+      "hashScopeNote": "translationHash records the exact revision at that section review; later edits expanded Chapters 1–3 and corrected the introduction and Chapter 1 table without changing this section.",
+      "sourceHashScopeNote": "sourceHash records the source revision used; later edits were confined to the introduction, Chapter 1, and Chapter 7 synthesis table."
     },
     "chapter6_es": {
       "reviewedAt": "2026-12-19",
@@ -222,12 +227,13 @@
         "The fair infinite-house case has ruin probability one but infinite expected duration; the biased house-edge limit has finite expected duration k/(q-p)."
       ],
       "limitations": [
-        "The Spanish article remains incomplete: Chapter 7 is absent, and Chapters 1–3 have not received a full sentence-by-sentence review in this pass. This section review is not an article-level review."
+        "Section-scoped record only; no native-language editor sign-off, visual diagram rendering, or deployed-page verification."
       ],
       "sourceHash": "79d56fb91267b08349d4ab15e6713202d165b869f993d2cb323ccf5ed527e0d7",
       "translationHash": "853edec3f814d6932f9653903c5aba763c86ca527ac8d57214249b2f97d8b682",
       "mathCheck": "Verified sign equivalence of the biased duration expressions and checked the fair-duration substitution P_k=k/N and the infinite-house limit.",
-      "sourceHashScopeNote": "sourceHash is the exact Japanese file revision used for this section review; a later edit changed only the Chapter 7 synthesis-table condition-scope wording."
+      "sourceHashScopeNote": "sourceHash records the source revision used; later edits were confined to the introduction, Chapter 1, and Chapter 7 synthesis table.",
+      "hashScopeNote": "translationHash records the exact revision at that section review; later edits expanded Chapters 1–3 and corrected the introduction and Chapter 1 table without changing this section."
     },
     "chapter7_es": {
       "reviewedAt": "2026-12-19",
@@ -241,11 +247,66 @@
         "Specified independent repeated cycles with a fixed positive catastrophic-loss probability in the eventual-ruin conclusion."
       ],
       "limitations": [
-        "Chapters 1–3 remain abbreviated compared with the Japanese original and have not received a full sentence-by-sentence review in this pass. The other ten non-English translations still lack Chapters 4–7. Static checks do not establish visual quality or deployed-site correctness."
+        "Section-scoped record only; no native-language editor sign-off, visual diagram rendering, or deployed-page verification."
       ],
       "sourceHash": "aee797b934aeed0a1f2825f322d73f2403bb6dd06dac802c6c1cd935684c166c",
       "translationHash": "5fd9059aebce259af54ba49cc04ffd2227861ad7b1bc022142956892553dda21",
-      "mathCheck": "Checked all four table regimes against the formulas in Chapters 1, 3, 5, and 6; checked the Kelly growth expression and f*=p-q for p+q=1."
+      "mathCheck": "Checked all four table regimes against the formulas in Chapters 1, 3, 5, and 6; checked the Kelly growth expression and f*=p-q for p+q=1.",
+      "hashScopeNote": "translationHash records the exact revision at that section review; later edits expanded Chapters 1–3 and corrected the introduction and Chapter 1 table without changing this section.",
+      "sourceHashScopeNote": "sourceHash records the source revision used; later edits were confined to the introduction, Chapter 1, and Chapter 7 synthesis table."
+    },
+    "chapter1_es": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "Spanish introduction and Chapter 1 compared sentence by sentence against Japanese, including display equations, diagram labels, roulette-loss table, and Barings/LTCM comparison.",
+      "findings": [
+        "Expanded the abbreviated section to preserve finite-capital and catastrophic-loss reasoning.",
+        "Recalculated q=19/37 tail values and corrected k=15/k=20 frequencies using Spanish number conventions.",
+        "Corrected the historical comparison to a limited leveraged-tail-risk analogy, supported by official reports."
+      ],
+      "mathematics": "Recalculated q^k for k=5,10,15,20,30; checked rounded percentages, frequencies, bankroll and waiting-time calculations.",
+      "sourceHash": "b6016fabe4e441acc02a78d10cfcda369c381451634fd0faa4831b08521f610e",
+      "translationHash": "c1639bd75491f7e8925919415e0187589f9d51164b8ef0dea212435c4849581e",
+      "limitations": [
+        "AI review; no native-language editor signed off. Diagrams checked statically, not visually rendered; no deployed-page verification."
+      ],
+      "referencesChecked": [
+        "UK Board of Banking Supervision Barings inquiry: https://www.gov.uk/government/publications/report-into-the-collapse-of-barings-bank",
+        "U.S. President’s Working Group LTCM report: https://home.treasury.gov/system/files/236/hedgfund.pdf"
+      ]
+    },
+    "chapter2_es": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "Spanish Chapter 2 compared sentence by sentence against Japanese, including historical account, absorbing Markov chain, boundaries, recurrence, probability derivation, and equations.",
+      "findings": [
+        "Expanded the previously abbreviated section to retain the full source derivation.",
+        "Compared recurrence, boundary values, and ruin probability with Japanese."
+      ],
+      "mathematics": "Checked displayed recurrence and finite-state gambler’s-ruin solution against Japanese.",
+      "sourceHash": "b6016fabe4e441acc02a78d10cfcda369c381451634fd0faa4831b08521f610e",
+      "translationHash": "c1639bd75491f7e8925919415e0187589f9d51164b8ef0dea212435c4849581e",
+      "limitations": [
+        "AI review; no native-language editor signed off. Diagrams checked statically, not visually rendered; no deployed-page verification."
+      ]
+    },
+    "chapter3_es": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "Spanish Chapter 3 compared sentence by sentence against Japanese, including fair/biased ruin formulas, roulette calculations and table, Bold Play assumptions, and conclusion.",
+      "findings": [
+        "Expanded the abbreviated section to retain the source consequences and derivations.",
+        "Checked roulette values and limited Bold Play claims to the classic unlimited-horizon model without house limits."
+      ],
+      "mathematics": "Recalculated roulette success/ruin probabilities and compared Bold Play and gambler’s-ruin formulas with Japanese.",
+      "sourceHash": "b6016fabe4e441acc02a78d10cfcda369c381451634fd0faa4831b08521f610e",
+      "translationHash": "c1639bd75491f7e8925919415e0187589f9d51164b8ef0dea212435c4849581e",
+      "limitations": [
+        "AI review; no native-language editor signed off. Diagrams checked statically, not visually rendered; no deployed-page verification."
+      ]
     }
   },
   "targetedEdits": {
@@ -306,11 +367,12 @@
     "hugoVersion": "v0.139.0 extended",
     "exitCode": 0,
     "generatedArticlePages": 13,
-    "renderedChecks": "All 13 localized routes generated; current Japanese and English pages include reviewed/corrected content through Chapter 7. No deployed-page, browser visual, or full-site review has been completed.",
+    "renderedChecks": "Fresh article-only build after current edits. Confirmed Japanese/English/Spanish routes (and all 13 localized routes) generate; generated English and Spanish pages include the corrected k=20 frequency 615,124/615.124 and do not contain stale 614,327/614.327. Spanish Chapter 7 is present. No deployed-page, browser visual, or full-site review completed.",
     "warnings": [
-      "Article-only build warns about missing search, archives and JSON home layouts.",
+      "Article-only build reports missing search, archives and JSON home layouts.",
       "Portuguese theme translation warnings remain.",
-      "No browser visual, full-site, assistive-technology or deployed-page review was performed."
+      "A full-site Hugo build was attempted but stopped after several minutes with high memory use before completion; do not treat as passed.",
+      "No browser visual, accessibility, or deployed-page review was performed."
     ]
   },
   "integration": {
@@ -322,10 +384,10 @@
     "postPublicationChecks": "Pending integration into publication branch, deployment, and deployed-page verification."
   },
   "remaining": [
-    "Complete English Chapter 7 sentence-level review.",
-    "Expand and review the missing Chapters 4–7 in each of the 11 non-English translations.",
-    "Review all formulas, examples, diagrams, terminology, and links in every edition.",
-    "Run full-site integration and post-publication checks."
+    "Review all other 10 non-English editions sentence by sentence and expand missing Chapters 4–7 before recording full-review status.",
+    "Review all translations’ formulas, examples, diagrams, terminology, and links; targeted edits are not full reviews.",
+    "Visually inspect diagrams and rendered pages, run full-site integration checks, and verify deployment.",
+    "Seek native-language editorial review where available; current records identify AI as reviewer."
   ],
   "targetedCorrections": {
     "european_roulette_11_locales": {
@@ -389,7 +451,7 @@
     "spanish_chapter3_claims": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
-      "status": "targeted_corrections_only_not_full_review",
+      "status": "historical_targeted_review_superseded_by_chapter4_es_and_chapter6_es",
       "scope": "Targeted comparison of the Spanish Chapter 3 summary claims on predictable betting, the optional-stopping increment condition, quadratic-martingale duration, and Bold Play against the Japanese source and the corrected English treatment. This did not review the rest of the Spanish article.",
       "findings": [
         "Changed H_k in F_(k-1) to the correct measurability statement and qualified the fair-game expectation claim to bounded predictable strategies at fixed times.",
@@ -399,8 +461,105 @@
       ],
       "sourceHash": "79d56fb91267b08349d4ab15e6713202d165b869f993d2cb323ccf5ed527e0d7",
       "translationHash": "341d61a7793cead41d6407f068a6085f7bb14dfcd88ae2770e244c07ef67c3e0",
-      "hashScopeNote": "translationHash records the file revision at the time of this targeted check; the subsequent addition of Spanish Chapter 4 changed the full-file hash but did not alter the already checked passages.",
+      "hashScopeNote": "Historical check of former abbreviated Chapter 3; current material is expanded and reviewed in chapter4_es and chapter6_es.",
       "sourceHashScopeNote": "sourceHash identifies the Japanese source at the time of the targeted check; a later edit only clarified the Chapter 7 finite-versus-infinite-N table row."
+    },
+    "martingale_tail_table_all_translations": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "targeted_numerical_correction_only_not_full_review",
+      "scope": "Searched all 12 translated editions for the Chapter 1 tail table and corrected stale k=15/k=20 frequencies where present. This did not review other claims or elevate any language to full-review status.",
+      "sourceHash": "b6016fabe4e441acc02a78d10cfcda369c381451634fd0faa4831b08521f610e",
+      "calculation": "For q=19/37: q^5=0.0357074950, q^10=0.00127502520, q^15=0.0000455279560, q^20=0.00000162568930, q^30=2.07279478e-9. Rounded reciprocals at k=15 and 20 are 21,965 and 615,124.",
+      "languages": {
+        "ar": {
+          "translationHash": "5974038b3f985733de359812e0183b3b238bc3f4252343d0202f4060ec825403",
+          "scope": "Searched the Chapter 1 tail table; corrected stale displayed frequency if present. No full article review."
+        },
+        "de": {
+          "translationHash": "63722d9d53824339bb8092816f2475d9f344b732b90600d0005dcc43b870778b",
+          "scope": "Searched the Chapter 1 tail table; corrected stale displayed frequency if present. No full article review."
+        },
+        "en": {
+          "translationHash": "96e5959fc1507b0d1e2b3c994a5c9e7cb77736ec7d4b27fd45da9378fc89ea42",
+          "scope": "Searched the Chapter 1 tail table; corrected stale displayed frequency if present. No full article review."
+        },
+        "es": {
+          "translationHash": "c1639bd75491f7e8925919415e0187589f9d51164b8ef0dea212435c4849581e",
+          "scope": "Searched the Chapter 1 tail table; corrected stale displayed frequency if present. No full article review."
+        },
+        "fr": {
+          "translationHash": "d570dbcff2442a59f66099433b7a5dcfe518cae956054dafd2df3ca3112523e2",
+          "scope": "Searched the Chapter 1 tail table; corrected stale displayed frequency if present. No full article review."
+        },
+        "hi": {
+          "translationHash": "e07ef3088e7a2e8148910ba19a198f73d3e553dfb26edc170e3908dbe66752e0",
+          "scope": "Searched the Chapter 1 tail table; corrected stale displayed frequency if present. No full article review."
+        },
+        "id": {
+          "translationHash": "adffc011fcc4a7cf37833f326fd77567c7236fd4b2caf6e20641e8f10ba302dc",
+          "scope": "Searched the Chapter 1 tail table; corrected stale displayed frequency if present. No full article review."
+        },
+        "ko": {
+          "translationHash": "7051fc7e60e14fa7176ac464fe7bcd1e7edcbca2c6125088d676056c2f482f36",
+          "scope": "Searched the Chapter 1 tail table; corrected stale displayed frequency if present. No full article review."
+        },
+        "pt": {
+          "translationHash": "3aa99098189909d89426a0f9557ddf853173fea00c187faa502cb0af378f99d4",
+          "scope": "Searched the Chapter 1 tail table; corrected stale displayed frequency if present. No full article review."
+        },
+        "ru": {
+          "translationHash": "0f462033bc8377ac11533859d8d7188d143e18041f6fe202d4ec6749771ff1a5",
+          "scope": "Searched the Chapter 1 tail table; corrected stale displayed frequency if present. No full article review."
+        },
+        "zh-cn": {
+          "translationHash": "1eba37259b4558a0728fe3e9f97c942f7cb690f3db9191ade4c1f75123bc5467",
+          "scope": "Searched the Chapter 1 tail table; corrected stale displayed frequency if present. No full article review."
+        },
+        "zh-tw": {
+          "translationHash": "fef269613b66f64bfcfcbac15d9569b7dc9e861788cd0a999ba8363695b8a363",
+          "scope": "Searched the Chapter 1 tail table; corrected stale displayed frequency if present. No full article review."
+        }
+      },
+      "statusRule": "All language review states remain unchanged except Spanish’s separately evidenced scope-incomplete article review."
+    },
+    "barings_ltcm_historical_comparison_5_editions": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "targeted_historical_claim_correction_only_not_full_review",
+      "scope": "Corrected only the introduction in Japanese, English, Spanish, Simplified Chinese, and Traditional Chinese.",
+      "sourceHash": "b6016fabe4e441acc02a78d10cfcda369c381451634fd0faa4831b08521f610e",
+      "languages": {
+        "ja": {
+          "translationHash": "b6016fabe4e441acc02a78d10cfcda369c381451634fd0faa4831b08521f610e",
+          "scope": "Introduction historical comparison only; not a full review."
+        },
+        "en": {
+          "translationHash": "96e5959fc1507b0d1e2b3c994a5c9e7cb77736ec7d4b27fd45da9378fc89ea42",
+          "scope": "Introduction historical comparison only; not a full review."
+        },
+        "es": {
+          "translationHash": "c1639bd75491f7e8925919415e0187589f9d51164b8ef0dea212435c4849581e",
+          "scope": "Introduction historical comparison only; not a full review."
+        },
+        "zh-cn": {
+          "translationHash": "1eba37259b4558a0728fe3e9f97c942f7cb690f3db9191ade4c1f75123bc5467",
+          "scope": "Introduction historical comparison only; not a full review."
+        },
+        "zh-tw": {
+          "translationHash": "fef269613b66f64bfcfcbac15d9569b7dc9e861788cd0a999ba8363695b8a363",
+          "scope": "Introduction historical comparison only; not a full review."
+        }
+      },
+      "referencesChecked": [
+        "UK Board of Banking Supervision: https://www.gov.uk/government/publications/report-into-the-collapse-of-barings-bank",
+        "U.S. President’s Working Group: https://home.treasury.gov/system/files/236/hedgfund.pdf"
+      ],
+      "findings": [
+        "Barings included unauthorized futures/options, including a large post-Kobe long Nikkei futures position.",
+        "LTCM’s near-collapse was tied to excessive leverage and market stress.",
+        "Text limits the analogy to broad leveraged tail risk, not casino Martingale betting."
+      ]
     }
   }
 }
