@@ -516,6 +516,70 @@
           "No browser visual, accessibility, or deployed-page review was performed."
         ]
       }
+    },
+    "post/galois-theory/index.zh-cn.md": {
+      "source": "post/galois-theory/index.md",
+      "sourceHash": "39f1f48c68650dd092329dd28b0cb7b9b4166b3f46fad4557356f2e29e21a540",
+      "translationHash": "341f3ab085313802c290fe9d826f6fa44967ea8546894f1785540c92139649ab",
+      "reviewedAt": "2026-12-18",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Targeted comparison corrected the quadratic-formula condition, characteristic-zero solvability criterion, definition of solvable groups, finite Galois correspondence, generic-versus-specific polynomial distinction, and finite-field application wording. Not a sentence-by-sentence review."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Simplified Chinese terms in revised passages for internal binary operation, subnormal series, quotient group, solvability, splitting field, and finite Galois extension; other terminology remains unchecked."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked a != 0, subnormal series with each term normal in the next and abelian factors, correspondence for finite Galois extensions with subgroup Gal(L/M), generic-polynomial statement, and A5/S5 argument against cited university notes. Other claims remain unverified."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code appears in the article. Mermaid diagrams were not independently validated."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked retained Simplified Chinese links to Galois and Liouville; these routes are generated. Other link occurrences were not audited sentence by sentence."
+        }
+      },
+      "summary": "Partial AI review. Corrected mathematical overgeneralizations in the Japanese source and Simplified Chinese edition, and checked principal internal links. The Simplified Chinese edition remains scope-incomplete.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native Simplified Chinese editor has signed off.",
+        "Targeted technical review only; the article was not compared sentence by sentence.",
+        "Historical claims and other unreviewed passages remain unverified.",
+        "Mermaid diagrams were not independently validated; no browser visual or deployed-page review was performed."
+      ],
+      "sources": [
+        {
+          "title": "MIT lecture notes on Galois theory and solvable groups",
+          "url": "https://math.mit.edu/classes/18.095/2015IAP/lecture10/lect_notes.pdf"
+        },
+        {
+          "title": "MIT notes: Number Fields and Galois Theory",
+          "url": "https://math.mit.edu/research/highschool/primes/circle/documents/2021/Choe_Rastogi.pdf"
+        },
+        {
+          "title": "MIT PRIMES: Galois Theory and the Insolvability of the Quintic",
+          "url": "https://math.mit.edu/research/highschool/primes/materials/2022/May/6-1-Guo-Lee-Seetharaman.pdf"
+        }
+      ],
+      "buildVerification": {
+        "command": "hugo --contentDir .tmp/fuzz-review/content --destination .tmp/galois-zhcn-review/public --minify",
+        "hugoVersion": "v0.139.0 extended",
+        "exitCode": 0,
+        "generatedReviewedRoutes": [
+          "/zh-cn/p/galois-theory/"
+        ],
+        "renderedChecks": "Decoded HTML contains a != 0, characteristic-zero criterion, subnormal-series and quotient-group definition, finite-Galois-extension condition, generic-polynomial distinction, and corrected finite-field wording. Galois and Liouville Simplified Chinese routes are present.",
+        "warnings": [
+          "Article-only build warns about absent search/archive/JSON home layouts and untranslated Portuguese UI strings.",
+          "No browser visual, accessibility, or deployed-page review was performed."
+        ]
+      }
     }
   }
 }
