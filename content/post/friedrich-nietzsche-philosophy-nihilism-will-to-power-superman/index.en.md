@@ -20,16 +20,18 @@ description: "A comprehensive exploration of Friedrich Nietzsche's philosophy. D
 
 ## Introduction: The Philosopher with a Hammer and the Twilight of Western Metaphysics
 
-In the late nineteenth century, as European civilization basked in the technological triumphs of the Industrial Revolution and the perceived moral supremacy of Christian humanism, a solitary thinker shattered the foundations of Western thought: Friedrich Wilhelm Nietzsche (1844–1900).
+In the late nineteenth century, as European civilization celebrated unprecedented scientific and technological advances and the benefits of the Industrial Revolution, Christian humanism and bourgeois morality were reaching a high point. In this setting, one solitary thinker sought to unsettle the foundations of Western thought: Friedrich Wilhelm Nietzsche (1844–1900).
 
-Declaring that he was "dynamite" and resolved to "philosophize with a hammer," Nietzsche dismantled two millennia of metaphysical assumptions rooted in Plato and Christian theology. He exposed absolute truth, transcendent morality, and universal teleology as psychological defense mechanisms born of human weakness. Today, in an era marked by digital atomization, post-truth politics, institutional decadence, algorithmic echo chambers, and transhumanist aspirations, Nietzsche's radical existential critique resonates with unprecedented urgency.
+Nietzsche described himself as "destiny" (*Schicksal*) and "dynamite," and declared that he would "philosophize with a hammer." He challenged the transcendent value systems—"objective truth," God, and universal morality—that had shaped Western metaphysics since Plato. His questions reach beyond academic criticism to the existential conditions of modern life.
+
+In the twenty-first century, amid social stagnation, loss of meaning, the spread of populism, intensified ressentiment on social media, and rapid advances in AI and biotechnology that unsettle the definition of the human, Nietzsche's thought is being revisited with renewed urgency. This article traces his life and major works and examines concepts including the death of God, nihilism, the critique of ressentiment, the will to power, eternal recurrence, the Übermensch, and amor fati, along with their implications for contemporary society.
 
 ```mermaid
 flowchart TD
     A["Crisis of European Metaphysics<br/>(Absolute Morality & Truth Faith)"] --> B["【The Death of God】<br/>Collapse of Transcendent Norms"]
     B --> C["【Arrival of Nihilism】"]
     C --> D1["Passive Nihilism<br/>(The Last Man, Cynicism, Decadence)"]
-    C --> D2["Active Nihilism<br/>(Destruction of False Idols)"]
+    C --> D2["Active Nihilism<br/>(Destruction and Revaluation of Existing Values)"]
     D2 --> E["【Critique of Ressentiment】<br/>Deconstructing Slave Morality"]
     E --> F["【Will to Power】<br/>Dynamic Self-Overcoming"]
     F --> G["【Trial of Eternal Recurrence】<br/>Amor Fati: Supreme Affirmation"]
@@ -51,12 +53,14 @@ Simultaneously, Nietzsche forged a tempestuous friendship with Richard Wagner in
 ### 1.3 Solitude, Chronic Agony, and the Engadin Heights
 Disillusioned by Wagner's nationalist pandering and Christian redemption motif in *Parsifal*, Nietzsche broke decisively with the composer in 1876. Crippled by excruciating migraines, violent gastric spasms, and near-blindness, he resigned from Basel in 1879.
 
+In 1882 Nietzsche met Lou von Salomé, a Russian-born student of philosophy and theology in Zurich, through their mutual friend Paul Rée. They shared an intense intellectual relationship, but it deteriorated after Salomé and Rée left Nietzsche and moved to Berlin. Nietzsche was already working toward *Thus Spoke Zarathustra* in this period; the breakup should not be treated as the single cause of the book ([SEP: Nietzsche’s Life and Works](https://plato.stanford.edu/archives/spr2024/entries/nietzsche-life-works/)).
+
 Living on a modest university pension, Nietzsche became a wandering philosopher, migrating between alpine summers in Sils-Maria (Upper Engadin) and Mediterranean winters in Genoa, Nice, and Turin. It was amid severe physical suffering that he composed his most revolutionary aphoristic works: *Human, All Too Human* (1878), *Daybreak* (1881), *The Gay Science* (1882), *Thus Spoke Zarathustra* (1883–1885), *Beyond Good and Evil* (1886), *On the Genealogy of Morality* (1887), *Twilight of the Idols* (1888), and *Ecce Homo* (1888).
 
 ### 1.4 Collapse in Turin and the Archive's Betrayal
-On January 3, 1889, in Turin's Piazza Carlo Alberto, Nietzsche saw a carriage driver brutally flogging an exhausted horse. Weeping uncontrollably, he flung his arms around the animal's neck and collapsed into irreversible madness. 
+On January 3, 1889, Nietzsche suffered a mental collapse in Turin. A familiar but possibly anecdotal account says that he saw a coachman whip a horse in Piazza Carlo Alberto, embraced it, and collapsed. He was taken to a hospital in Basel and later cared for by his mother and sister. He did not regain mental clarity and died in Weimar on August 25, 1900, at the age of 55 ([SEP: Nietzsche’s Life and Works](https://plato.stanford.edu/archives/spr2024/entries/nietzsche-life-works/)).
 
-Cared for by his mother and sister Elisabeth Förster-Nietzsche until his death on August 25, 1900, Nietzsche remained oblivious to his posthumous fame. Elisabeth, an ardent anti-Semite married to a prominent nationalist, hijacked the Nietzsche-Archiv in Weimar. She forged and mutilated his late notebooks into the fraudulent volume *The Will to Power*, presenting her brother as a proto-fascist imperialist. Only the monumental critical edition (KGW/KSA) by Giorgio Colli and Mazzino Montinari in the late 1960s restored Nietzsche's authentic philosophical legacy.
+After Nietzsche's death, his sister Elisabeth Förster-Nietzsche, an anti-Semite and nationalist, took control of the Nietzsche-Archiv in Weimar. She and her collaborators selected and arranged unpublished notes into the posthumous volume *The Will to Power*, which Nietzsche had never completed as a book for publication. Later nationalist and Nazi appropriations shaped his reception. The critical editions by Giorgio Colli and Mazzino Montinari (KGW/KSA), begun in the 1960s, made it possible to study the notebooks in a documented chronological order ([Nietzsche Source: Digital Critical Edition](https://doc.nietzschesource.org/en/ekgwb)).
 
 ## Chapter 2: "God is Dead" and the Pathology of Modern Nihilism
 
