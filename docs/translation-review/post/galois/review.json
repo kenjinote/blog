@@ -371,6 +371,80 @@
           "Les routes transversales /author/ et /fr/privacy/ ne faisaient pas partie de ce build. Aucun rendu visuel Mermaid, build complet ou contrôle après publication."
         ]
       }
+    },
+    "post/galois/index.hi.md": {
+      "source": "post/galois/index.md",
+      "sourceHash": "d11713e6a131913d3d536372bfeb5c0ac64071b0c45e243765d535c419c37d25",
+      "translationHash": "fe90bb96d499e6714a36c1322e836b591cc30feab606445f3b7562ce967a8f17",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Targeted Japanese-to-Hindi comparison corrected the exam chronology, father’s death context, Academy submissions, duel uncertainty, manuscript-margin story, final-words anecdote, and scope of the general-polynomial claim. The entire article has not yet received a sentence-by-sentence comparison."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked revised Hindi wording for solvability by radicals, characteristic-zero fields, splitting fields, finite Galois extensions, Galois correspondence, and generic polynomials; other sections remain unchecked."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the characteristic-zero solvability criterion, finite Galois correspondence with Gal(L/M), generic degree-n polynomial versus a particular polynomial, and non-solvability of S5."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code appears. The Mermaid correspondence diagram is present but has not been parsed or visually rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "The seven Hindi article links to Galois, Galois theory, Legendre, Cauchy, Abel, Liouville, and groups/rings/fields were generated in a targeted Hugo build. Site-wide /author/ and /hi/privacy/ links and external URLs were not audited."
+        }
+      },
+      "summary": "Partial AI review. Corrected verified historical overstatements and key mathematical conditions in the Japanese source and Hindi edition, and checked principal Hindi article routes. The Hindi edition remains scope-incomplete.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native Hindi editor has signed off.",
+        "Targeted passages only; a full sentence-by-sentence comparison of the whole article remains.",
+        "Other historical details and external URLs remain unverified.",
+        "The Mermaid diagram was not parsed or visually rendered; no full-site or deployed-page review was performed."
+      ],
+      "sources": [
+        {
+          "title": "MacTutor History of Mathematics: Évariste Galois biography",
+          "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Galois/"
+        },
+        {
+          "title": "T. Rothman, “Genius and Biographers: The Fictionalization of Évariste Galois,” American Mathematical Monthly 89 (1982)",
+          "url": "https://bpb-us-e1.wpmucdn.com/sites.tufts.edu/dist/8/3572/files/2015/11/rothman.pdf"
+        },
+        {
+          "title": "MIT lecture notes on Galois theory and solvable groups",
+          "url": "https://math.mit.edu/classes/18.095/2015IAP/lecture10/lect_notes.pdf"
+        },
+        {
+          "title": "MIT notes: Number Fields and Galois Theory",
+          "url": "https://math.mit.edu/research/highschool/primes/circle/documents/2021/Choe_Rastogi.pdf"
+        }
+      ],
+      "buildVerification": {
+        "command": "hugo --contentDir .tmp/galois-bio-hi-content --destination .tmp/galois-bio-hi-review/public --minify",
+        "hugoVersion": "v0.139.0 extended",
+        "exitCode": 0,
+        "generatedReviewedRoutes": [
+          "/hi/p/galois/",
+          "/hi/p/galois-theory/",
+          "/hi/p/legendre/",
+          "/hi/p/cauchy/",
+          "/hi/p/abel/",
+          "/hi/p/liouville/",
+          "/hi/p/groups-rings-and-fields/"
+        ],
+        "renderedChecks": "Generated the Galois article and all seven linked Hindi article routes. Build completed; article-only layout and missing Portuguese site UI translations generated warnings.",
+        "warnings": [
+          "Article-only build warns about absent search/archive/JSON home layouts and untranslated Portuguese UI strings.",
+          "Site-wide /author/ and /hi/privacy/ routes were outside the targeted bundle. No Mermaid.js visual, full-site, or deployed-page review was performed."
+        ]
+      }
     }
   }
 }
