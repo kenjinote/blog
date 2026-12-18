@@ -1,7 +1,7 @@
 {
   "article": "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.ja.md",
   "status": "scope_incomplete",
-  "updatedAt": "2026-12-17",
+  "updatedAt": "2026-12-19",
   "reviewer": "Codex (AI)",
   "reviewedScope": [
     "Section 1 opening: qualified the Sense of Agency/legal-punishment framing and corrected the Japanese human-brain atom-count sentence.",
@@ -18,7 +18,8 @@
     "Section 4 detailed PAP/Frankfurt Black/Jones passage: in JA/EN, clarified that the chip-and-signal scenario is a schematic variant rather than a verbatim reconstruction, separated it from Frankfurt’s hierarchical Mesh theory, and stated Frankfurt’s intended responsibility inference while retaining the dispute over excluding alternatives and responsibility. The corresponding detailed-passage alignment in the other 11 translations remains pending; their summaries/diagrams retain only the previously reviewed caveats.",
     "Section 5 philosophical pillars in JA/EN: distinguished Frankfurt’s hierarchical account of freedom of the will from a settled verdict on moral responsibility; separated Pereboom’s Four-Case Argument from related manipulation arguments; qualified Fischer–Ravizza’s regular receptivity, weak reactivity, and ownership conditions; narrowed Strawson’s claims about the reactive attitudes; and described Dennett’s determinism/fatalism distinction as a compatibilist argument. Cited current SEP overviews. Other translations have not yet been aligned to these detailed revisions.",
     "Section 5 theoretical summaries in all 13 editions: revised to present Frankfurt, Fischer–Ravizza, Strawson, and Dennett as distinct debated proposals; clarified that hierarchical desire alignment alone does not settle moral responsibility, described regular reasons-receptivity/weak reactivity plus historical ownership as Fischer–Ravizza’s proposed conditions, qualified Strawson’s argument about the reactive attitudes, and added the previously omitted Dennett summary in 11 translations. Added SEP links for compatibilism and moral responsibility. In five translations, removed duplicate introductory wording in the Libet citation.",
-    "Section 6 conclusion in all 13 editions: distinguished the Consequence, Luck, and Galen Strawson Basic arguments and attributed their disputed conclusions; narrowed the criminal-justice proposal to Pereboom/Caruso’s normative skeptical position and described Caruso’s public-health/quarantine model without equating people with pathogens; presented compatibilist accounts as distinct contested proposals; removed the AI heading because the section contains no AI discussion; added SEP and Cambridge references in all editions."
+    "Section 6 conclusion in all 13 editions: distinguished the Consequence, Luck, and Galen Strawson Basic arguments and attributed their disputed conclusions; narrowed the criminal-justice proposal to Pereboom/Caruso’s normative skeptical position and described Caruso’s public-health/quarantine model without equating people with pathogens; presented compatibilist accounts as distinct contested proposals; removed the AI heading because the section contains no AI discussion; added SEP and Cambridge references in all editions.",
+    "English edition: completed a full section 6 comparison and revised overconfident framing in sections 1, 2, and 5 about Laplace, compatibilism history, Strawson, and Libet. A Hugo 0.139 minified content-slice build generated all available locales. Whole-article and remaining-language audits, external-link verification, full-site integration, visual review, publication, and post-publication checks remain pending."
   ],
   "pending": [
     "Continue section 4 review: audit the remaining classical arguments, Locke example, and other Black/Jones claims across every existing edition, plus remaining equations, diagrams, and links.",
@@ -38,7 +39,7 @@
   "translationHashes": {
     "index.ar.md": "381ae80d94c40f9f19436c1b9c6744664fbdd129f297a5363464dab5dcf098da",
     "index.de.md": "d9003716f08979c263aca47e672f877c46b2561a44a32634650708ff625f4c55",
-    "index.en.md": "87fefca747997868ece35da27980ec7ef1223bd57d079b700bd9109e04fa5a57",
+    "index.en.md": "d47765a1bc8986fa6f46ac42c6264f9eb778355a489dfa6d31671e788542ab4a",
     "index.es.md": "85c562222503af80b696e780fe63483602fdc1c69aa6682d9d88337cbfc26097",
     "index.fr.md": "0990e088676ce97c77554777617a3455e6f53a240a68178496115de61cd7dea5",
     "index.hi.md": "a6f1ffe674be7556fc256104ad8e2d7747cc074afae8bd46a7393f6207109377",

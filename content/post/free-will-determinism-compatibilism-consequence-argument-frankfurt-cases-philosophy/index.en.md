@@ -26,7 +26,7 @@ In a famous 1674 letter (Letter 58 to Schuller), the seventeenth-century rationa
 
 ### Laplace's Demon and the Modal Formalization of Causal Determinism
 
-In 1814, the French mathematician and physicist <strong>Pierre-Simon Laplace</strong> gave the definitive classical formulation of universal determinism in the introduction to his *Essai philosophique sur les probabilités* (*A Philosophical Essay on Probabilities*), invoking a hypothetical super-intelligence that posterity dubbed <strong>Laplace's Demon</strong>:
+In 1814, the French mathematician and physicist <strong>Pierre-Simon Laplace</strong> presented a thought experiment that came to symbolize the deterministic worldview of classical mechanics:
 
 > *"We may regard the present state of the universe as the effect of its past and the cause of its future. An intellect which at a certain moment would know all forces that set nature in motion, and all positions of all items of which nature is composed, if this intellect were also vast enough to submit these data to analysis, it would embrace in a single formula the movements of the greatest bodies of the universe and those of the tiniest atom; for such an intellect nothing would be uncertain and the future just like the past would be present before its eyes."*
 
@@ -80,9 +80,9 @@ In the sections that follow, we will rigorously examine each stage of this diale
 
 ---
 
-## 2. Peter van Inwagen's Master Argument for Incompatibilism: The Consequence Argument
+## 2. Peter van Inwagen's Consequence Argument for Incompatibilism
 
-For much of the mid-twentieth century, Anglo-American analytic philosophy was dominated by a confident compatibilism that dismissed the traditional problem of free will as a linguistic confusion. That complacency was shattered in the 1970s and early 1980s when <strong>Peter van Inwagen</strong> (building on parallel insights by Carl Ginet and David Wiggins) published his landmark monograph *An Essay on Free Will* (1983). At its center stood a formal deductive argument that came to be known as <strong>The Consequence Argument</strong>.
+Before the 1970s, classical compatibilism—the view that freedom consists in acting according to one’s desires without coercion—was prominent in Anglo-American analytic philosophy. A major challenge to its dominance came from <strong>Peter van Inwagen</strong>, who formulated <strong>The Consequence Argument</strong> in his 1983 book *An Essay on Free Will*. Carl Ginet and David Wiggins developed related arguments around the same time.
 
 Van Inwagen stated the informal heart of the argument in three deceptively simple sentences:
 
@@ -335,7 +335,7 @@ See the <a href="https://plato.stanford.edu/entries/alternative-possibilities/">
 
 ## 5. Hierarchical Volitions, Reasons-Responsiveness, Reactive Attitudes, and the Neuroscience of Free Will
 
-Once Frankfurt liberated compatibilism from the burden of proving counterfactual "alternate possibilities," the central task of philosophy of action shifted to <strong>Actual-Sequence Compatibilism</strong>: *What exact psychological, structural, and interpersonal properties must the actual causal history of an action possess in order for the agent to be free and morally responsible?* Four monumental theories define the contemporary answer, followed by a decisive engagement with experimental neuroscience.
+Alongside debates about alternative possibilities, contemporary compatibilists have proposed several accounts of the conditions under which actions count as free. This section introduces Frankfurt’s hierarchical account, Fischer and Ravizza’s reasons-responsiveness, P. F. Strawson’s reactive-attitudes view, and Dennett’s compatibilism, then discusses the debate over Libet’s experiments. These are distinct theories; there is no settled account of the conditions for freedom and responsibility.
 
 ### Pillar 1: Harry Frankfurt's Hierarchical Mesh Theory of the Will (1971)
 
@@ -375,7 +375,7 @@ On this account, an action in a deterministic world can still issue from a mecha
 
 ### Pillar 3: P.F. Strawson's *"Freedom and Resentment"* (1962) and the Interpersonal Turn
 
-Alongside Frankfurt, the single most influential essay on free will in the twentieth century is <strong>Sir Peter Frederick Strawson's</strong> 1962 British Academy lecture <strong>*"Freedom and Resentment"</strong>*. Whereas traditional metaphysicians asked whether an external metaphysical fact (like indeterminism) justifies our practices of praise and blame, Strawson argued that this entire question puts the cart before the horse—indulging in what he memorably diagnosed as <strong>"panicky metaphysics."</strong>
+One influential twentieth-century essay on free will is <strong>Peter F. Strawson's</strong> 1962 British Academy lecture <strong>*"Freedom and Resentment"*</strong>. Rather than asking whether an external metaphysical fact such as indeterminism justifies our practices of praise and blame, Strawson examined the interpersonal attitudes that shape those practices and criticized what he called <strong>"panicky metaphysics."</strong>
 
 Strawson redirected philosophy's gaze toward the concrete moral psychology of interpersonal human life, governed by what he called the <strong>Participant Reactive Attitudes</strong>:
 * When we interact with other human beings as fellow members of a moral community, we naturally and inevitably care about the <strong>quality of their wills</strong> toward us and others—whether they bear us goodwill, malice, or callous indifference.
@@ -395,7 +395,7 @@ Strawson asks whether a general theoretical conviction in determinism would lead
 
 ### The Neuroscience Debate: Libet's Readiness Potential and Schurger's Stochastic Accumulator Model
 
-Beginning in the 1980s, a new threat to free will emerged not from modal metaphysics, but from cognitive neuroscience. In a famous 1983 study published in *Brain*, the neurophysiologist <strong>Benjamin Libet</strong> asked whether our conscious intention to act is the true causal initiator of bodily movement, or merely a post-hoc epiphenomenon generated *after* the brain has already unconsciously decided.
+Beginning in the 1980s, experimental neuroscience raised questions about what brain activity preceding conscious intention might mean for free will. In a famous 1983 study, the physiologist <strong>Benjamin Libet</strong> examined the timing of readiness potentials and participants’ reported awareness of an intention to move. The findings prompted debate about conscious intention; they did not establish that the brain had already settled a choice before awareness.
 
 #### Libet's Experimental Paradigm and Timeline
 
@@ -415,9 +415,9 @@ Libet proposed that conscious awareness might still veto a prepared movement. Hi
 
 The interpretation of Libet-style experiments remains debated. The following are influential objections and alternative models, not a settled proof for or against free will:
 
-1. <strong>Philosophical Critique (Alfred Mele, *Effective Intentions*, 2009; Daniel Dennett, *Freedom Evolves*, 2003)</strong>:
-   * <strong>Arbitrary Picking vs. Rational Moral Deliberation</strong>: Libet explicitly forbade his subjects from thinking ahead or acting for reasons! Flicking one's wrist at a random moment for no reason whatsoever is a classic case of <strong>"Buridan's Ass" arbitrary picking</strong>, which has almost nothing in common with real-world moral and practical agency (where we deliberate over days or weeks about complex reasons, weigh evidence, and form <strong>distal intentions</strong>). In a 2019 EEG study, <strong>Uri Maoz, Gideon Yaffe, Christof Koch, and Liad Mudrik</strong> compared deliberate choices between real charities for a donation with arbitrary left/right choices that produced the same donation. In their small sample, RP amplitude in the deliberate condition was not statistically distinguishable from zero, while an RP was observed in the arbitrary condition. This supports a difference between these tasks; it does not show that RP is absent in all meaningful decisions or that deliberate choices have no preceding neural processes ([Maoz et al., 2019](https://elifesciences.org/articles/39787)).
-   * <strong>The Fallacy of Dualistic "Brain-vs.-Self" Alienation</strong>: Saying *"Your brain decided 350 milliseconds before YOU did!"* commits a crude <strong>Cartesian Homunculus Fallacy</strong>. It presupposes that "You" are a disembodied ghostly spectator sitting in a Cartesian Theater waiting to issue an uncaused miracle, while your physical brain is an external rival usurping your authority. On any scientifically informed, compatibilist view of the mind, <strong>you ARE the integrated neural system of your brain!</strong> Of course conscious awareness of a proximal urge at $-200\text{ ms}$ is preceded by unconscious neural processing of motives, attention, and motor preparation at $-550\text{ ms}$; if your conscious intention popped into existence without prior neural preparation in your own brain, *that* would be an inexplicable miracle!
+1. <strong>Philosophical critiques (Alfred Mele, *Effective Intentions*, 2009; Daniel Dennett, *Freedom Evolves*, 2003)</strong>:
+   * <strong>Arbitrary wrist movements and practical deliberation</strong>: The Libet task involved making a simple movement at a self-chosen time, without a reason or decision criterion. That differs from practical deliberation in which people weigh evidence and reasons over time and form <strong>distal intentions</strong>, such as deciding whether to change jobs or report wrongdoing. The tasks may therefore involve different processes, but this contrast alone does not show that one is free and the other is not. In a 2019 EEG study, <strong>Uri Maoz, Gideon Yaffe, Christof Koch, and Liad Mudrik</strong> compared deliberate choices between real charities for a donation with arbitrary left/right choices that produced the same donation. In their small sample, RP amplitude in the deliberate condition was not statistically distinguishable from zero, while an RP was observed in the arbitrary condition. This supports a difference between these tasks; it does not show that RP is absent in all meaningful decisions or that deliberate choices have no preceding neural processes ([Maoz et al., 2019](https://elifesciences.org/articles/39787)).
+   * <strong>Interpreting the relationship between the person and the brain</strong>: The claim that “the brain decided before the person did” can suggest that the person is separate from the brain’s physical processes. A physicalist or compatibilist view instead treats neural activity, beliefs, desires, and values as processes of the person. On that view, brain activity preceding a reported conscious intention need not mean that an external brain acted against the person. This is one philosophical interpretation; Libet’s timing results alone do not resolve the mind–brain relationship or settle the free-will debate.
 
 2. <strong>Schurger and colleagues' stochastic accumulator model (2012, *PNAS*)</strong>:
    Schurger, Sitt, and Dehaene proposed a stochastic accumulator model to explain the readiness potential before self-initiated movements. In the model, spontaneous neural fluctuations and a gradual task-related expectation to move feed an accumulator; movement occurs when its activity crosses a threshold. Aligning trials to movement and averaging can then produce a slow pre-movement waveform even when no single trial contains the same ramp. This is an influential alternative to treating the entire RP as a specific motor command. It does not prove that the RP is merely noise, exclude all preparatory processes, or establish that conscious intention always coincides with a threshold crossing. The interpretation of the RP and the relevant single-trial processes remain under investigation ([Schurger et al., 2012](https://pubmed.ncbi.nlm.nih.gov/22869750/); [Saigle et al., 2018](https://pmc.ncbi.nlm.nih.gov/articles/PMC6307533/)).
