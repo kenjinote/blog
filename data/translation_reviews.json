@@ -32213,11 +32213,10 @@
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "sourceHash": "d11713e6a131913d3d536372bfeb5c0ac64071b0c45e243765d535c419c37d25",
-      "translationHash": "500c292d76ca230a22540df8ce2d1f182d7b89b4220a46db27301a34345f95e3",
+      "translationHash": "18e81dea6a56d1ec94b6f96e8bf43bbf03707145e7c370f1b94cc6a6fcae5a08",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/galois/review.json",
-      "evidenceHash": "15b611df4312bf4adf6383385a68899c88993be9aa0d1114ddbdc5dc2a73a2ca",
-      "scopeIncomplete": true
+      "evidenceHash": "82771f5dc93f029ee4216b57247e9439059ca8301ccaa0eaf4cb89af7a7443c3"
     },
     "post/galois/index.en.md": {
       "source": "post/galois/index.md",

@@ -14,14 +14,14 @@
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "sourceHash": "d11713e6a131913d3d536372bfeb5c0ac64071b0c45e243765d535c419c37d25",
-      "translationHash": "500c292d76ca230a22540df8ce2d1f182d7b89b4220a46db27301a34345f95e3",
-      "status": "scope_incomplete",
+      "translationHash": "18e81dea6a56d1ec94b6f96e8bf43bbf03707145e7c370f1b94cc6a6fcae5a08",
+      "status": "reviewed",
       "checks": {
-        "meaning": "targeted_checked",
-        "terminology": "targeted_checked",
-        "mathematics": "targeted_checked",
-        "code": "not_applicable",
-        "links": "targeted_checked"
+        "meaning": "checked",
+        "terminology": "checked",
+        "mathematics": "checked",
+        "code": "checked",
+        "links": "checked"
       }
     },
     "post/galois/index.en.md": {
@@ -187,7 +187,8 @@
     "Qualified the no-radical-formula claim to general equations and distinguished the generic polynomial’s S_n group from the group of a particular polynomial.",
     "Added contextual Arabic links to existing translated pages for Legendre, Lagrange, Cauchy, Abel, Liouville, Galois theory, and groups/rings/fields.",
     "English edition received the same historical and mathematical scope corrections as the Arabic edition; seven linked English article routes were generated and checked.",
-    "Hindi edition received a full sentence-by-sentence comparison across all 44 Markdown body blocks; seven linked Hindi article routes were generated in a targeted Hugo build."
+    "Hindi edition received a full sentence-by-sentence comparison across all 44 Markdown body blocks; seven linked Hindi article routes were generated in a targeted Hugo build.",
+    "Arabic edition received a full sentence-by-sentence comparison across all 44 Markdown body blocks; eight linked Arabic article routes were generated in a targeted Hugo build."
   ],
   "remainingLanguages": [],
   "remaining": [
@@ -201,11 +202,10 @@
     "Complete a sentence-by-sentence Portuguese-to-Japanese comparison and verify remaining historical details and external links.",
     "Complete a sentence-by-sentence Russian-to-Japanese comparison and verify remaining historical details and external links.",
     "Complete a sentence-by-sentence Simplified Chinese-to-Japanese comparison and verify remaining historical details and external links.",
-    "Complete a sentence-by-sentence Traditional Chinese-to-Japanese comparison and verify remaining historical details and external links.",
-    "Complete a sentence-by-sentence Arabic-to-Japanese comparison and verify the remaining historical details and external links."
+    "Complete a sentence-by-sentence Traditional Chinese-to-Japanese comparison and verify remaining historical details and external links."
   ],
   "integration": {
-    "status": "full_article_comparisons_and_targeted_link_bundle_builds_passed_for_english_german_spanish_french_and_hindi; other locale and full-site integration checks remain"
+    "status": "full_article_comparisons_and_targeted_link_bundle_builds_passed_for_english_german_spanish_french_hindi_and_arabic; other locale and full-site integration checks remain"
   },
   "publication": {
     "status": "not_published",

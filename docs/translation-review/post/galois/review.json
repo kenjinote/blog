@@ -4,38 +4,38 @@
     "post/galois/index.ar.md": {
       "source": "post/galois/index.md",
       "sourceHash": "d11713e6a131913d3d536372bfeb5c0ac64071b0c45e243765d535c419c37d25",
-      "translationHash": "500c292d76ca230a22540df8ce2d1f182d7b89b4220a46db27301a34345f95e3",
+      "translationHash": "18e81dea6a56d1ec94b6f96e8bf43bbf03707145e7c370f1b94cc6a6fcae5a08",
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Targeted Japanese-to-Arabic comparison corrected the examination chronology, father’s death context, paper-submission history, duel uncertainty, and the manuscript-margin legend. This is not yet a sentence-by-sentence review of the entire biography."
+          "note": "Completed a sentence-by-sentence comparison of all 44 Markdown body blocks with the Japanese source. Corrected the examination and father-death context, Academy submission chronology, duel heading and uncertainty, manuscript-note anecdote, and final-words account."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked Arabic terminology in the revised mathematical passages for finite Galois extension, intermediate field, Galois correspondence, solvability by radicals, splitting field, and quotient/subgroup wording; other prose terminology remains unchecked."
+          "note": "Checked Arabic mathematical and historical terminology throughout, including Galois correspondence, fields and groups, splitting fields, finite Galois extensions, radical solvability, and generic polynomials."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Corrected the characteristic-zero condition for solvability by radicals, limited Galois correspondence to finite Galois extensions and named Gal(L/M), and distinguished generic degree-n polynomials from specific polynomials. Checked the A_n simplicity/non-abelian claim for n >= 5 against university notes."
+          "note": "Compared all mathematical statements, formulas, and Mermaid node/arrow relationships with the source; checked finite Galois correspondence with Gal(L/M), reversed inclusion, the characteristic-zero criterion, and the generic S_n versus specific-polynomial subgroup distinction."
         },
         "code": {
-          "status": "not_applicable",
-          "note": "No executable code appears. The Mermaid correspondence graph was present in generated HTML but was not parsed or visually rendered."
+          "status": "checked",
+          "note": "The article contains no executable code. Compared the Mermaid diagram text and graph structure with the source and confirmed Hugo generated the page; no Mermaid renderer was run."
         },
         "links": {
           "status": "checked",
-          "note": "Added and checked Arabic routes for Legendre, Lagrange, Cauchy, Abel, Liouville, Galois theory, and groups/rings/fields. The targeted build generated these article routes. Site-wide /author/ and /ar/privacy/ navigation routes and external links were not audited."
+          "note": "Audited all article links. The eight unique Arabic routes for Galois, Galois theory, Legendre, Lagrange, Cauchy, Abel, Liouville, and groups/rings/fields were generated in the targeted Hugo build. Site-wide navigation and external URLs were outside this check."
         }
       },
-      "summary": "Partial AI review. Corrected verified historical overstatements and key mathematical conditions in the Japanese source and Arabic edition, and checked the principal Arabic article links. The Arabic edition remains scope-incomplete.",
+      "summary": "Full AI sentence-by-sentence comparison of the Arabic translation with the Japanese source across all 44 Markdown body blocks. Corrected historical phrasing and Arabic math terminology, checked formulas and diagram structure, and verified all linked article routes in a targeted Hugo build.",
       "limitations": [
         "Reviewer was Codex (AI); no native Arabic editor has signed off.",
-        "Targeted passages were compared; the biography has not yet been checked sentence by sentence.",
-        "Other historical details and external links remain unverified.",
-        "The Mermaid diagram was not parsed or visually rendered; no full-site or deployed-page review was performed."
+        "Historical claims outside corrected passages were checked for translation fidelity but not all independently re-researched.",
+        "The Mermaid diagram was compared structurally but not rendered by a Mermaid renderer; no RTL visual review was performed.",
+        "No full-site build or deployed-page review was performed; site-wide navigation and external links were outside the targeted route check."
       ],
       "sources": [
         {
@@ -56,7 +56,7 @@
         }
       ],
       "buildVerification": {
-        "command": "hugo --contentDir .tmp/fuzz-review/content --destination .tmp/galois-bio-ar-review/public --minify",
+        "command": "hugo --contentDir .tmp/galois-bio-ar-content --destination .tmp/galois-bio-ar-review/public --minify",
         "hugoVersion": "v0.139.0 extended",
         "exitCode": 0,
         "generatedReviewedRoutes": [
@@ -69,10 +69,10 @@
           "/ar/p/liouville/",
           "/ar/p/groups-rings-and-fields/"
         ],
-        "renderedChecks": "Decoded HTML for /ar/p/galois/ contains the revised characteristic-zero criterion, finite-Galois-extension qualification, Gal(L/M), the qualified general-equation statement, and the updated historical wording. Internal article routes were generated; only site-wide /author/ and /ar/privacy/ links were absent from this targeted bundle.",
+        "renderedChecks": "All eight unique linked Arabic article routes were generated. Rendered Galois HTML contains the corrected Arabic term for splitting field, the Galois-correspondence heading and diagram labels, and the corrected historical wording.",
         "warnings": [
           "Article-only build warns about absent search/archive/JSON home layouts and untranslated Portuguese UI strings.",
-          "No Mermaid.js rendering, accessibility, RTL visual, full-site, or deployed-page review was performed."
+          "Site-wide routes were outside the targeted bundle. No Mermaid visual, RTL browser, full-site, or deployed-page review was performed."
         ]
       }
     },
