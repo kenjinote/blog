@@ -3,7 +3,7 @@
   "article": "post/2つの封筒のパラドックス",
   "updatedAt": "2026-12-19",
   "reviewer": "Codex (AI)",
-  "status": "english_review_complete_article_scope_incomplete",
+  "status": "translation_review_in_progress_article_scope_incomplete",
   "source": {
     "file": "post/2つの封筒のパラドックス/index.md",
     "hash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
@@ -22,10 +22,11 @@
       "de": 9,
       "ru": 9,
       "pt": 9,
-      "id": 9
+      "id": 9,
+      "hi": 9
     },
     "findings": [
-      "All 12 translations have nine top-level sections; English, Simplified Chinese, Traditional Chinese, French, Spanish, Korean, German, Russian, Portuguese, and Indonesian have been reviewed in this pass. Hindi and Arabic remain unreviewed."
+      "All 12 translations have nine top-level sections. English, Simplified Chinese, Traditional Chinese, French, Spanish, Korean, German, Russian, Portuguese, Indonesian, and Hindi have been reviewed in this pass; Arabic remains unreviewed."
     ]
   },
   "sectionReviews": {
@@ -748,6 +749,78 @@
       "scope": "Bagian 9 diperiksa: rasio pertukaran saling berkebalikan dan dependen, kembali ke amplop awal, perubahan informasi, dan batas kesimpulan keputusan.",
       "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
       "translationHash": "922416e6e3dbe0e09670e192f539e41586f49a3991f9ad968cff7bbafbea35ef"
+    },
+    "section1_hi": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "Hindi section 1 compared with Japanese: Section 1: envelope-generation model, positive finite realized amounts, independent fair choice, and finite realization versus finite mean.",
+      "sourceHash": "e25fd2a4d60bfcf2696057fa5012476e769313d28471a3c92db98f36e5fc6e26",
+      "translationHash": "c8d5a871a46b7c8096bed89cea2d7cd13af04af1a9f87abf226d45742e2ab0ab"
+    },
+    "section2_hi": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "Hindi section 2 compared with Japanese: Section 2: tempting 25% calculation, unsupported equal posterior probabilities, reasoning-cycle diagram, and conditioning error.",
+      "sourceHash": "e25fd2a4d60bfcf2696057fa5012476e769313d28471a3c92db98f36e5fc6e26",
+      "translationHash": "c8d5a871a46b7c8096bed89cea2d7cd13af04af1a9f87abf226d45742e2ab0ab"
+    },
+    "section3_hi": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "Hindi section 3 compared with Japanese: Section 3: symmetry before opening, equality of X/Y distributions, finite-mean consequence, and infinite-expectation limitation.",
+      "sourceHash": "e25fd2a4d60bfcf2696057fa5012476e769313d28471a3c92db98f36e5fc6e26",
+      "translationHash": "c8d5a871a46b7c8096bed89cea2d7cd13af04af1a9f87abf226d45742e2ab0ab"
+    },
+    "section4_hi": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "Hindi section 4 compared with Japanese: Section 4: discrete prior masses, support convention, q(x), conditional switching gain, and denominator/support conditions.",
+      "sourceHash": "e25fd2a4d60bfcf2696057fa5012476e769313d28471a3c92db98f36e5fc6e26",
+      "translationHash": "c8d5a871a46b7c8096bed89cea2d7cd13af04af1a9f87abf226d45742e2ab0ab"
+    },
+    "section5_hi": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "Hindi section 5 compared with Japanese: Section 5: 5,000/10,000-yen prior, 12,500 conditional expectation, observation probabilities, zero unconditional gain, and finite-budget counterexample.",
+      "sourceHash": "e25fd2a4d60bfcf2696057fa5012476e769313d28471a3c92db98f36e5fc6e26",
+      "translationHash": "c8d5a871a46b7c8096bed89cea2d7cd13af04af1a9f87abf226d45742e2ab0ab"
+    },
+    "section6_hi": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "Hindi section 6 compared with Japanese: Section 6: integrability under finite mean, law of total expectation, and zero expected conditional switching gain.",
+      "sourceHash": "e25fd2a4d60bfcf2696057fa5012476e769313d28471a3c92db98f36e5fc6e26",
+      "translationHash": "c8d5a871a46b7c8096bed89cea2d7cd13af04af1a9f87abf226d45742e2ab0ab"
+    },
+    "section7_hi": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "Hindi section 7 compared with Japanese: Section 7: normalized geometric prior, infinite mean, 2/5 posterior, 11x/10 conditional value, infinite positive/negative parts, and undefined signed expectation.",
+      "sourceHash": "e25fd2a4d60bfcf2696057fa5012476e769313d28471a3c92db98f36e5fc6e26",
+      "translationHash": "c8d5a871a46b7c8096bed89cea2d7cd13af04af1a9f87abf226d45742e2ab0ab"
+    },
+    "section8_hi": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "Hindi section 8 compared with Japanese: Section 8: continuous change-of-variables factor, conditional density, normalization/infinite mean, and q(x)>1/3.",
+      "sourceHash": "e25fd2a4d60bfcf2696057fa5012476e769313d28471a3c92db98f36e5fc6e26",
+      "translationHash": "c8d5a871a46b7c8096bed89cea2d7cd13af04af1a9f87abf226d45742e2ab0ab"
+    },
+    "section9_hi": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "Hindi section 9 compared with Japanese: Section 9: dependent reciprocal switching ratios, return to original amount, information after observing both amounts, and decision-theory limits.",
+      "sourceHash": "e25fd2a4d60bfcf2696057fa5012476e769313d28471a3c92db98f36e5fc6e26",
+      "translationHash": "c8d5a871a46b7c8096bed89cea2d7cd13af04af1a9f87abf226d45742e2ab0ab"
     }
   },
   "translations": {
