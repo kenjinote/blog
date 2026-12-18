@@ -83,14 +83,15 @@
     "Corrected Portuguese semantic issues and added source-aligned chapters 7–10; recorded a targeted review against exact source and translation hashes.",
     "Corrected Simplified Chinese semantic issues and added source-aligned chapters 7–10; recorded a targeted review against exact source and translation hashes.",
     "Corrected Traditional Chinese semantic issues and added source-aligned chapters 7–10; recorded a targeted review against exact source and translation hashes.",
-    "Compared the English introduction and Chapter 1 with the Japanese source; corrected the active-nihilism chart, softened overclaiming about Nietzsche’s critique, restored contemporary AI/biotechnology context and the Lou von Salomé episode, qualified the possibly anecdotal horse story, and described The Will to Power as a posthumous note compilation. Added and checked SEP and Nietzsche Source references."
+    "Compared the English introduction and Chapter 1 with the Japanese source; corrected the active-nihilism chart, softened overclaiming about Nietzsche’s critique, restored contemporary AI/biotechnology context and the Lou von Salomé episode, qualified the possibly anecdotal horse story, and described The Will to Power as a posthumous note compilation. Added and checked SEP and Nietzsche Source references.",
+    "Compared the English introduction and Chapters 1–2 with the Japanese source; corrected overclaiming and gaps in the death-of-God/nihilism discussion, restored Lou von Salomé and contemporary AI/biotechnology coverage, qualified the horse-collapse story, clarified the posthumous Will to Power compilation, and repaired the active-nihilism table. Added SEP, Cambridge, and Nietzsche Source references."
   ],
   "build": {
-    "command": "hugo --contentDir .tmp/nietzsche-review-continuation-20261219/content --destination .tmp/nietzsche-review-continuation-20261219/public --minify",
+    "command": "hugo --contentDir .tmp/nietzsche-review-continuation-20261219c/content --destination .tmp/nietzsche-review-continuation-20261219c/public --minify",
     "hugoVersion": "v0.139.0 extended",
     "exitCode": 0,
     "generatedTranslatedArticlePages": 12,
-    "renderedChecks": "English article generated; revised introduction and Chapter 1, Mermaid label, and added links are present in rendered HTML.",
+    "renderedChecks": "English article generated with corrected introduction and Chapters 1–2; new citations and changed table text are present in rendered HTML.",
     "limitations": [
       "Article-only build warns about absent search/archive/JSON home layouts.",
       "Portuguese theme translation warnings remain.",
@@ -121,6 +122,6 @@
     "Complete a full sentence-level comparison of the Portuguese edition and verify its Mermaid diagram.",
     "Complete a full sentence-level comparison of the Simplified Chinese edition and verify its Mermaid diagram.",
     "Complete a full sentence-level comparison of the Traditional Chinese edition and verify its Mermaid diagram.",
-    "Complete sentence-level comparison of the English introduction and Chapters 2–10; the current pass covers only its introduction and Chapter 1."
+    "Complete sentence-level comparison of the English introduction and Chapters 1–2 (the current pass) and Chapters 3–10."
   ]
 }

@@ -53,7 +53,7 @@ Simultaneously, Nietzsche forged a tempestuous friendship with Richard Wagner in
 ### 1.3 Solitude, Chronic Agony, and the Engadin Heights
 Disillusioned by Wagner's nationalist pandering and Christian redemption motif in *Parsifal*, Nietzsche broke decisively with the composer in 1876. Crippled by excruciating migraines, violent gastric spasms, and near-blindness, he resigned from Basel in 1879.
 
-In 1882 Nietzsche met Lou von Salomé, a Russian-born student of philosophy and theology in Zurich, through their mutual friend Paul Rée. They shared an intense intellectual relationship, but it deteriorated after Salomé and Rée left Nietzsche and moved to Berlin. Nietzsche was already working toward *Thus Spoke Zarathustra* in this period; the breakup should not be treated as the single cause of the book ([SEP: Nietzsche’s Life and Works](https://plato.stanford.edu/archives/spr2024/entries/nietzsche-life-works/)).
+In 1882 Nietzsche met Lou von Salomé, a Russian-born student of philosophy and theology in Zurich, through their mutual friend Paul Rée. They shared an intense intellectual relationship, but it deteriorated after Salomé and Rée left Nietzsche and moved to Berlin. Nietzsche had already begun work toward *Thus Spoke Zarathustra* by the summer of 1882; one biographical account cautions against treating the Salomé episode as determinative of his later work ([SEP: Nietzsche’s Life and Works](https://plato.stanford.edu/archives/spr2024/entries/nietzsche-life-works/); [Cambridge: “Lou Salome”](https://www.cambridge.org/core/books/abs/nietzsche/lou-salome/AB90BD96F7D044190C97B1D467CD6703)).
 
 Living on a modest university pension, Nietzsche became a wandering philosopher, migrating between alpine summers in Sils-Maria (Upper Engadin) and Mediterranean winters in Genoa, Nice, and Turin. It was amid severe physical suffering that he composed his most revolutionary aphoristic works: *Human, All Too Human* (1878), *Daybreak* (1881), *The Gay Science* (1882), *Thus Spoke Zarathustra* (1883–1885), *Beyond Good and Evil* (1886), *On the Genealogy of Morality* (1887), *Twilight of the Idols* (1888), and *Ecce Homo* (1888).
 
@@ -69,21 +69,23 @@ In Section 125 of *The Gay Science*, Nietzsche introduces the Madman who runs in
 
 > "Whither is God? I will tell you. We have killed him—you and I! All of us are his murderers! But how did we do this? How could we drink up the sea? Who gave us the sponge to wipe away the entire horizon? What were we doing when we unchained this earth from its sun? Whither is it moving now? Away from all suns? Are we not plunging continually? Backward, sideward, forward, in all directions? Is there still any up or down? Are we not straying as through an infinite nothing?"
 
-The death of God does not merely signify secular skepticism. It announces the structural collapse of all transcendental coordinates: Platonic Ideals, Cartesian foundations, Kantian moral laws, and Hegelian historical teleology. When humanity eliminated transcendent anchors through scientific rationality, it dissolved the horizon of objective meaning.
+The death of God does not merely signify secular skepticism. It points to the erosion of transcendent standards that had supplied meaning, purpose, order, and foundations: Platonic Forms, Christian heaven, Cartesian guarantees of reason, Kantian moral law, Hegelian absolute spirit, and modern faith in objective truth or inevitable progress. Nietzsche presents this erosion as a consequence of critical inquiry and the development of science, which turn reason against the standards that once supported it.
 
 ### 2.2 Passive versus Active Nihilism
-Nietzsche defined nihilism with surgical precision: "What does nihilism mean? That the highest values devaluate themselves. The aim is lacking; 'why?' finds no answer."
+In an unpublished note, Nietzsche described nihilism this way: "What does nihilism mean? That the highest values devalue themselves. The aim is lacking; 'why?' finds no answer."
+
+For a long time, people had relied on imagined values—such as a heaven beyond this life, a future utopia, or universal morality—to make suffering and absurdity bearable and to ground life’s meaning. When these values lose credibility, the world can seem to lose meaning and purpose. This is one way Nietzsche’s account explains nihilism’s existential force.
 
 | Category | Fundamental Posture | Psychological Dynamics | Societal Manifestation |
 | :--- | :--- | :--- | :--- |
-| **Passive Nihilism** | Weariness, retreat, resignation | Paralyzed by the void; clings to trivial comforts and avoids conflict. | **The "Last Man"**<br/>Consumerism, moral cynicism, risk aversion, therapeutic escapism |
-| **Active Nihilism** | Vitality, destruction, overcome | Deliberate shattering of outworn dogmas; embracing groundlessness to forge new values. | **Bridge to the Übermensch**<br/>Transvaluation of values, bold existential experimentation |
+| **Passive Nihilism** | Weariness, retreat, resignation | Paralyzed by the void; clings to trivial comforts and avoids conflict. | **The "Last Man"**<br/>Hedonism, consumerism, conflict avoidance, cynicism, risk aversion |
+| **Active Nihilism** | Vitality, destruction, self-overcoming | Deliberate shattering of outworn dogmas; embracing groundlessness to forge new values. | **Bridge to the Übermensch**<br/>Transvaluation of values, bold existential experimentation |
 
 ### 2.3 The Portrait of the "Last Man" (Der Letzte Mensch)
 In *Zarathustra*, Nietzsche sketches the tragic archetype of the Last Man:
 > "'What is love? What is creation? What is longing? What is a star?' thus asks the Last Man, and he blinks. The earth has become small, and upon it hops the Last Man, who makes everything small... 'We have discovered happiness,' say the Last Men, and they blink."
 
-The Last Man seeks only frictionless survival, moderate entertainment, and painless health. He detests greatness because greatness requires suffering. Nietzsche saw in the Last Man the ultimate danger: a sanitized cultural desert devoid of creative fire.
+The Last Man settles for small pleasures, safety, and comfort rather than great passions or the difficult work of self-overcoming. Nietzsche presents this figure as a danger: a society content with ease and mediocrity may lose the capacity for ambitious creation.
 
 ## Chapter 3: The Anatomy of Ressentiment and Slave Morality
 
