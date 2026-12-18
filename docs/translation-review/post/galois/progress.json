@@ -23,6 +23,20 @@
         "code": "not_applicable",
         "links": "targeted_checked"
       }
+    },
+    "post/galois/index.en.md": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "d11713e6a131913d3d536372bfeb5c0ac64071b0c45e243765d535c419c37d25",
+      "translationHash": "7edf2937969d62485e5f53abd3d9fb74fc7bcb09f174df21b1586079635f3134",
+      "status": "scope_incomplete",
+      "checks": {
+        "meaning": "targeted_checked",
+        "terminology": "targeted_checked",
+        "mathematics": "targeted_checked",
+        "code": "not_applicable",
+        "links": "targeted_checked"
+      }
     }
   },
   "findings": [
@@ -31,11 +45,11 @@
     "Corrected the submission chronology: Cauchy advised revisions, Fourier’s death left the 1830 prize memoir missing, and Poisson’s 1831 report said the argument was not sufficiently clear or developed.",
     "Limited the radical-solvability criterion to polynomials over characteristic-zero fields and stated Galois correspondence for finite Galois extensions with subgroup Gal(L/M).",
     "Qualified the no-radical-formula claim to general equations and distinguished the generic polynomial’s S_n group from the group of a particular polynomial.",
-    "Added contextual Arabic links to existing translated pages for Legendre, Lagrange, Cauchy, Abel, Liouville, Galois theory, and groups/rings/fields."
+    "Added contextual Arabic links to existing translated pages for Legendre, Lagrange, Cauchy, Abel, Liouville, Galois theory, and groups/rings/fields.",
+    "English edition received the same historical and mathematical scope corrections as the Arabic edition; seven linked English article routes were generated and checked."
   ],
   "remainingLanguages": [
     "de",
-    "en",
     "es",
     "fr",
     "hi",
@@ -47,11 +61,12 @@
     "zh-tw"
   ],
   "remaining": [
-    "Compare the Arabic edition sentence by sentence with the Japanese source and review the remaining 11 locales.",
     "Verify remaining historical claims and application examples against primary or scholarly references.",
     "Validate the Mermaid graph with a renderer and check Arabic RTL/browser presentation.",
     "Audit all external and site-wide links in all editions.",
-    "Run resource-bounded full-site integration and, after an authorized release, deployed-page checks."
+    "Run resource-bounded full-site integration and, after an authorized release, deployed-page checks.",
+    "Complete sentence-by-sentence comparisons of the Arabic and English editions and review the remaining 10 locales.",
+    "Verify all remaining historical claims and external links; render the Mermaid diagram and check RTL/browser presentation."
   ],
   "integration": {
     "status": "targeted_arabic_article_and_link_bundle_build_passed"
