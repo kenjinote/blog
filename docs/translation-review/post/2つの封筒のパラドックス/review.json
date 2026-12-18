@@ -315,6 +315,51 @@
         "Internal German Bayes theorem: https://kenji.blog/de/p/bayes-theorem/",
         "Internal German St. Petersburg paradox: https://kenji.blog/de/p/st-petersburg-paradox/"
       ]
+    },
+    "post/2つの封筒のパラドックス/index.ru.md": {
+      "source": "post/2つの封筒のパラドックス/index.md",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "b67640ffe895321915ee7a50ac96b59eda6df23bf38613ca70f98e4666e5c973",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all nine Russian sections with Japanese. Conditional-probability models, finite/infinite expectation distinction, continuous example, and decision caveats agree. Four other translations remain unreviewed."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Russian terminology for априорное распределение, условное математическое ожидание, носитель, интегрируемость, положительную/отрицательную части, плотность and отношение обмена."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Recalculated q(x), 12,500-yen conditional expectation, zero unconditional gain, normalized geometric prior/infinite mean, 2/5 posterior and 11x/10 result, infinite signed parts, and density change-of-variables factor."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code blocks. Both Mermaid diagrams checked against prose and generated HTML; no browser visual rendering."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked Broome’s Oxford-hosted paper, MIT recitation on total expectation, Berkeley measure-theory page, and live localized Russian Bayes/St. Petersburg internal links. Deployed article links remain unchecked."
+        }
+      },
+      "summary": "AI review of all nine Russian sections against Japanese. No translation defect requiring a text edit was found. Rechecked Bayes calculations, infinite-mean examples, diagrams, and linked sources. Scope remains incomplete pending four other translations and publication-level checks.",
+      "limitations": [
+        "AI reviewer; no native Russian editor sign-off.",
+        "Mermaid diagrams checked statically and in generated HTML, not visually in a browser.",
+        "No full-site build, accessibility review, or deployed-page check.",
+        "The other four translations remain unreviewed."
+      ],
+      "referencesChecked": [
+        "John Broome, “The Two-Envelope Paradox,” Analysis 55(1), 1995, pp. 6–11: https://users.ox.ac.uk/~sfop0060/pdf/Two%20envelope%20paradox.pdf",
+        "MIT 6.436J/15.085J, Recitation 3, total expectation: https://ocw.mit.edu/courses/6-436j-fundamentals-of-probability-fall-2018/c1ab69cb198badcebee42d5880784439_MIT6_436JF18_rec3.pdf",
+        "Will Fithian, Measure Theory Basics: https://www.stat.berkeley.edu/~wfithian/courses/stat210a/measure-theory-basics.html",
+        "Internal Russian Bayes theorem: https://kenji.blog/ru/p/bayes-theorem/",
+        "Internal Russian St. Petersburg paradox: https://kenji.blog/ru/p/st-petersburg-paradox/"
+      ]
     }
   }
 }

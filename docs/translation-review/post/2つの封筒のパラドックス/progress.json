@@ -19,10 +19,11 @@
       "fr": 9,
       "es": 9,
       "ko": 9,
-      "de": 9
+      "de": 9,
+      "ru": 9
     },
     "findings": [
-      "All 12 translations have nine top-level sections; English, Simplified Chinese, Traditional Chinese, French, Spanish, Korean, and German have been reviewed in this pass. The other five translations remain unreviewed."
+      "All 12 translations have nine top-level sections; English, Simplified Chinese, Traditional Chinese, French, Spanish, Korean, German, and Russian have been reviewed in this pass. The other four translations remain unreviewed."
     ]
   },
   "sectionReviews": {
@@ -529,6 +530,78 @@
       "scope": "Abschnitt 9 geprüft: reziproke abhängige Tauschverhältnisse, Rücktausch, Informationsänderung und Reichweite der Entscheidungsaussage.",
       "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
       "translationHash": "61694e2a7ec98a53e72fc6bb4df631c2ec004d7f6293b4a9695715182b5faf97"
+    },
+    "section1_ru": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "Русский раздел 1 сравнен с японским: модель выбора конверта, независимый честный выбор, конечные реализации и отличие конечной реализации от конечного ожидания.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "b67640ffe895321915ee7a50ac96b59eda6df23bf38613ca70f98e4666e5c973"
+    },
+    "section2_ru": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "Раздел 2 проверен: соблазнительный расчёт 25 %, необоснованная равновероятность после наблюдения, диаграмма кругового рассуждения и ошибка условного распределения.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "b67640ffe895321915ee7a50ac96b59eda6df23bf38613ca70f98e4666e5c973"
+    },
+    "section3_ru": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "Раздел 3 проверен: симметрия до открытия, одинаковые распределения X/Y, следствие конечного ожидания и ограничение вычитания бесконечностей.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "b67640ffe895321915ee7a50ac96b59eda6df23bf38613ca70f98e4666e5c973"
+    },
+    "section4_ru": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "Раздел 4 проверен по Байесу: дискретный априорный закон, формула q(x), условный выигрыш при обмене, носитель и положительный знаменатель.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "b67640ffe895321915ee7a50ac96b59eda6df23bf38613ca70f98e4666e5c973"
+    },
+    "section5_ru": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "Раздел 5 проверен: закон 5000/10000 иен, условные вероятности, ожидание 12500, общая вероятность наблюдений, нулевой средний выигрыш и пример с конечным бюджетом.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "b67640ffe895321915ee7a50ac96b59eda6df23bf38613ca70f98e4666e5c973"
+    },
+    "section6_ru": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "Раздел 6 проверен: интегрируемость g(X) при конечном ожидании, формула полного ожидания и нулевой средний выигрыш; условия сопоставлены с MIT.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "b67640ffe895321915ee7a50ac96b59eda6df23bf38613ca70f98e4666e5c973"
+    },
+    "section7_ru": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "Раздел 7 сопоставлен с Broome: нормированный геометрический закон, бесконечное ожидание, апостериорная вероятность 2/5, положительное условное преимущество на носителе, бесконечные положительная/отрицательная части и неопределённость знакопеременного ожидания.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "b67640ffe895321915ee7a50ac96b59eda6df23bf38613ca70f98e4666e5c973"
+    },
+    "section8_ru": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "Раздел 8 сверён с выводом Broome: множитель замены переменной, условная плотность, нормировка/бесконечное ожидание и q(x)>1/3.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "b67640ffe895321915ee7a50ac96b59eda6df23bf38613ca70f98e4666e5c973"
+    },
+    "section9_ru": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "Раздел 9 проверен: обратные зависимые отношения обмена, возврат к исходному конверту, изменение информации и ограничения выводов о решении.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "b67640ffe895321915ee7a50ac96b59eda6df23bf38613ca70f98e4666e5c973"
     }
   },
   "translations": {
@@ -559,6 +632,10 @@
     "post/2つの封筒のパラドックス/index.de.md": {
       "status": "scope_incomplete",
       "note": "Alle neun deutschen Abschnitte mit dem japanischen Original verglichen. Fünf Übersetzungen bleiben ungeprüft; der Artikel-Einzelbuild war erfolgreich. Keine muttersprachliche Abnahme, visuelle Browserprüfung, vollständiger Site-Build oder Deployment-Check."
+    },
+    "post/2つの封筒のパラドックス/index.ru.md": {
+      "status": "scope_incomplete",
+      "note": "Все девять разделов на русском сопоставлены с японским оригиналом. Четыре перевода остаются непроверенными; изолированная сборка статьи прошла. Нет проверки носителем языка, визуальной проверки диаграмм, полной сборки сайта или проверки публикации."
     }
   },
   "build": {
