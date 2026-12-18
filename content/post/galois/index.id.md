@@ -8,7 +8,7 @@ categories: ["mathematics", "biography"]
 tags: ["Teori Galois", "Aljabar", "Teori Grup", "Sejarah"]
 ---
 
-Dalam sejarah matematika, hanya sedikit yang menjalani kehidupan sedramatis dan setragis [Évariste Galois](https://kenji.blog/id/p/galois/) (1811–1832). Pemuda Prancis ini meninggal dalam duel pada usia 20 tahun. Dalam surat yang ditulis pada malam sebelum duel, ia merangkum gagasan matematika yang telah dikerjakannya dan kemudian menjadi bagian dari teori yang menyandang namanya. Artikel ini membahas kehidupannya yang bergejolak dan warisan terbesarnya, **Teori Galois**.
+Dalam sejarah matematika, hanya sedikit yang menjalani kehidupan sedramatis dan setragis [Évariste Galois](https://kenji.blog/id/p/galois/) (1811–1832). Pemuda Prancis ini meninggal dalam duel pada usia 20 tahun. Dalam surat yang ditulis pada malam sebelum duel, ia merangkum gagasan matematika yang telah dikerjakannya dan kemudian menjadi bagian dari teori yang menyandang namanya. Artikel ini membahas kehidupannya yang bergejolak dan warisan terbesarnya, **[Teori Galois](https://kenji.blog/id/p/galois-theory/)**.
 
 ## 1. Kehidupan yang Bergejolak: Semangat dan Frustrasi
 
@@ -22,17 +22,17 @@ Kehidupan sekolah di lycée membosankan baginya, tetapi hidupnya berubah total p
 
 [Galois](https://kenji.blog/id/p/galois/) sangat ingin masuk ke École Polytechnique, institusi akademik tertinggi tempat berkumpulnya matematikawan terbaik di Prancis saat itu. Namun, ia **gagal dalam ujian masuk dua kali**.
 
-Galois gagal dalam ujian masuk pada 1828 dan kembali gagal pada 1829. Kisah yang sering diceritakan bahwa ia melempar penghapus papan tulis kepada penguji belum terkonfirmasi. Tidak lama sebelum ujian kedua, ayahnya bunuh diri setelah imam setempat menyebarkan tulisan fitnah tentang dirinya; tidak ada bukti bahwa peristiwa itu disebabkan konspirasi politik.
+Galois gagal dalam ujian masuk pertamanya pada 1828. Ia kembali mengikuti ujian pada 1829, beberapa minggu setelah ayahnya bunuh diri, dan gagal lagi. Ayahnya bunuh diri setelah imam setempat memalsukan dan menyebarkan tulisan yang mencemarkan nama keluarganya. Kisah bahwa Galois melempar penghapus papan tulis pada ujian kedua memang beredar, tetapi tidak dapat dipastikan sebagai fakta. Duka atas kematian ayahnya dan kesulitan menjelaskan gagasan matematika yang mendalam secara lisan mungkin memengaruhi hasil ujian.
 
 Pada akhirnya, ia mendaftar di École Normale, yang dianggap selangkah di bawah École Polytechnique.
 
-### Makalah yang Hilang dan Diabaikan oleh Akademi
+### Pengajuan dan Penilaian Makalah
 
 [Galois](https://kenji.blog/id/p/galois/) merangkum penemuan matematikanya ke dalam makalah dan menyerahkannya ke Akademi Sains Prancis. Namun, serangkaian peristiwa malang pun terjadi.
 
-Makalah pertamanya sampai kepada [Cauchy](https://kenji.blog/id/p/cauchy/), yang menyarankan agar Galois merevisi dan menggabungkannya dengan makalah lain. Pada 1830, Galois mengajukan makalah untuk hadiah Akademi; setelah Fourier meninggal, naskah itu tidak ditemukan. Pada 1831, Poisson menilai makalah lain yang lebih panjang. Ia menganggap argumennya belum cukup jelas dan berkembang, tetapi mendorong Galois untuk menyajikan uraian yang lebih lengkap.
+Makalah-makalah awal Galois ditelaah oleh [Cauchy](https://kenji.blog/id/p/cauchy/). Setelah mengetahui bahwa beberapa hasilnya beririsan dengan karya [Abel](https://kenji.blog/id/p/abel/), Galois merevisi makalahnya atas saran Cauchy. Naskah yang dikirimnya kepada Fourier untuk hadiah Akademi tahun 1830 tidak ditemukan setelah Fourier meninggal, sehingga tidak pernah dinilai.
 
-Penolakan Poisson tidak membuktikan bahwa ia gagal memahami nilai teori tersebut: ia menilai argumennya belum cukup jelas dan berkembang, lalu mendorong Galois untuk memberikan uraian yang lebih lengkap.
+Poisson menilai makalah yang diajukan Galois pada 1831. Ia menulis bahwa argumennya belum cukup jelas dan berkembang untuk menilai ketelitiannya, tetapi mendorong Galois agar menerbitkan uraian yang lebih lengkap.
 
 ### Aktivisme Politik dan Pemenjaraan
 
@@ -40,17 +40,17 @@ Era tersebut berada tepat di tengah-tengah "Revolusi Juli" tahun 1830. Sebagai s
 
 Setelah itu, ia bergabung dengan artileri Garda Nasional, tetapi karena aktivitas politik radikalnya, ia ditangkap dan dipenjara. Bahkan di penjara, ia melanjutkan penelitian matematikanya, tetapi ia menjadi kelelahan secara fisik dan mental.
 
-### Duel Fatal dan Wasiatnya
+### Duel Fatal dan Surat Terakhirnya
 
-Selama wabah kolera, Galois dipindahkan ke tempat perawatan dan bertemu Stéphanie-Félicie du Motel di sana. Pada 30 Mei 1832, ia terluka dalam sebuah duel. Keadaan pastinya tidak jelas; duel itu dikaitkan dengan Stéphanie, tetapi penjelasan yang lebih terperinci belum dapat dipastikan.
+Selama wabah kolera, Galois dipindahkan dari penjara ke tempat perawatan dan bertemu Stéphanie-Félicie du Motel, putri seorang dokter. Pada 30 Mei 1832, ia berduel dengan sesama Republikan, Perscheux d’Herbinville. Rincian tepatnya tidak diketahui; duel itu dikaitkan dengan Stéphanie.
 
-Pada malam sebelum duel, Galois menulis kepada sahabatnya Auguste Chevalier dan merangkum beberapa gagasan matematika. Di tepi sebuah naskah, ia menulis bahwa masih ada bagian pembuktian yang perlu dilengkapi dan ia tidak punya waktu. Kisah bahwa ia menulis seluruh teorinya pada malam itu dilebih-lebihkan; ia telah mengerjakannya sebelumnya.
+Pada malam sebelum duel, Galois menulis kepada sahabatnya Auguste Chevalier dan merangkum beberapa gagasan matematika. Di tepi sebuah naskah, ia menulis bahwa masih ada bagian pembuktian yang perlu dilengkapi dan ia tidak punya waktu. Dari catatan di tepi naskah itu muncul legenda bahwa ia menulis seluruh teorinya dalam satu malam. Namun, ia telah menyerahkan makalah terkait pada 1831, sehingga cerita tersebut dianggap berlebihan.
 
-Pada 30 Mei 1832, Galois ditembak di bagian perut dan meninggal keesokan harinya pada usia 20 tahun. Kata-kata yang sering dikisahkan sebagai ucapan terakhirnya kepada sang adik sebaiknya diperlakukan sebagai anekdot yang dituturkan kemudian.
+Galois tertembak di perut dalam duel pada 30 Mei 1832 dan meninggal keesokan harinya, pada usia 20 tahun. Konon, ia berkata kepada adiknya Alfred, “Jangan menangis. Aku membutuhkan seluruh keberanianku untuk mati pada usia 20 tahun.”
 
-## 2. Pencapaian Matematika: Apa itu Teori [Galois](https://kenji.blog/id/p/galois/)?
+## 2. Pencapaian Matematika: Apa Itu [Teori Galois](https://kenji.blog/id/p/galois-theory/)?
 
-Warisan terbesar Galois adalah apa yang kini disebut **Teori Galois**. Teori ini memberikan jawaban struktural tentang polinomial mana yang dapat diselesaikan dengan radikal. Polinomial umum berderajat 5 atau lebih tidak dapat diselesaikan dengan radikal, meskipun beberapa polinomial tertentu dengan derajat tersebut dapat diselesaikan.
+Warisan terbesar Galois adalah apa yang kini disebut **[Teori Galois](https://kenji.blog/id/p/galois-theory/)**. Teori ini memberikan jawaban struktural tentang polinomial mana yang dapat diselesaikan dengan radikal. Polinomial umum berderajat 5 atau lebih tidak dapat diselesaikan dengan radikal, meskipun beberapa polinomial tertentu dengan derajat tersebut dapat diselesaikan.
 
 ### Akar Persamaan dan Simetri
 
@@ -60,14 +60,14 @@ Pada awal abad ke-19, Ruffini dan [Abel](https://kenji.blog/id/p/abel/) membukti
 
 [Galois](https://kenji.blog/id/p/galois/) berfokus pada **simetri** yang tersembunyi di balik akar persamaan. Dia mempertimbangkan kumpulan operasi yang mengubah akar-akarnya (yang kita sebut sebagai **grup** hari ini) dan menemukan bahwa menyelidiki struktur grup itu menentukan apakah suatu persamaan dapat diselesaikan.
 
-### Grup dan Lapangan (Fields): Korespondensi [Galois](https://kenji.blog/id/p/galois/)
+### Grup dan Lapangan (Fields): [Korespondensi Galois](https://kenji.blog/id/p/galois-theory/)
 
-Inti dari Teori [Galois](https://kenji.blog/id/p/galois/) terletak pada pembuktian bahwa terdapat korespondensi yang indah antara dua objek matematika yang tampaknya sama sekali berbeda: "Lapangan" (Fields) dan "Grup" (Groups).
+Inti dari [Teori Galois](https://kenji.blog/id/p/galois-theory/) terletak pada pembuktian bahwa terdapat korespondensi yang indah antara dua objek matematika yang tampaknya sama sekali berbeda: "Lapangan" (Fields) dan "Grup" (Groups).
 
-- **Lapangan (Field)**: Himpunan angka di mana empat operasi aritmatika dasar (penjumlahan, pengurangan, perkalian, pembagian) dapat dilakukan secara bebas. Ini mewakili perluasan ruang yang berisi koefisien dan akar suatu persamaan.
+- **Lapangan (Field)**: Himpunan angka di mana empat operasi aritmatika dasar (penjumlahan, pengurangan, perkalian, pembagian) dapat dilakukan secara bebas. Ini menggambarkan perluasan lapangan yang memuat koefisien dan akar-akar persamaan.
 - **Grup (Group)**: Kumpulan simetri atau transformasi. Ini mewakili struktur operasi (automorfisme) yang mengubah akar-akar persamaan.
 
-Untuk perluasan Galois berhingga $L/K$, terdapat **korespondensi Galois** antara lapangan perantara $M$ dengan $K \subseteq M \subseteq L$ dan subgrup $H$ dari $\mathrm{Gal}(L/K)$. Lapangan $M$ berpadanan dengan subgrup $\mathrm{Gal}(L/M)$.
+Untuk perluasan Galois berhingga $L/K$, terdapat korespondensi satu-satu yang membalik hubungan inklusi antara lapangan perantara $M$ dengan $K \subseteq M \subseteq L$ dan subgrup dari grup Galois $\mathrm{Gal}(L/K)$. Lapangan $M$ berpadanan dengan subgrup $\mathrm{Gal}(L/M)$.
 
 Di bawah ini adalah diagram (Mermaid) yang menggambarkan korespondensi yang indah ini.
 

@@ -449,38 +449,38 @@
     "post/galois/index.id.md": {
       "source": "post/galois/index.md",
       "sourceHash": "d11713e6a131913d3d536372bfeb5c0ac64071b0c45e243765d535c419c37d25",
-      "translationHash": "df564cd1788726d95d129334c32ca6081efe544d66c8b61e885b30c73d0caa69",
+      "translationHash": "deed9f7246d9e76665efabcaf5fc08aac39cfa61655387079a5c9f0c8bea0f6d",
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Perbandingan Jepang–Indonesia terarah memperbaiki kronologi ujian, konteks kematian ayah, pengajuan makalah, ketidakpastian duel, kisah catatan pinggir, anekdot kata-kata terakhir, dan batas klaim polinomial umum. Seluruh artikel belum dibandingkan kalimat demi kalimat."
+          "note": "Completed a sentence-by-sentence comparison of all 44 Markdown body blocks with the Japanese source. Corrected the father-death chronology and context, Academy submission and review history, duel participants and uncertainty, manuscript-margin legend, and final-words anecdote."
         },
         "terminology": {
           "status": "checked",
-          "note": "Memeriksa istilah Indonesia untuk penyelesaian dengan radikal, medan berkarakteristik nol, medan pemisah, ekstensi Galois hingga, korespondensi Galois, dan polinomial umum; bagian lain belum diperiksa."
+          "note": "Checked Indonesian terminology throughout, including fields/lapangan, groups/grup, Galois correspondence, splitting fields, finite Galois extensions, radical solvability, and generic polynomials."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Memeriksa kriteria karakteristik nol, korespondensi Galois hingga dengan Gal(L/M), perbedaan polinomial generik dan polinomial tertentu, serta ketakterselesaian S5."
+          "note": "Compared mathematical explanations and formulas with the source; checked finite Galois correspondence with Gal(L/M) and reversed inclusion, the characteristic-zero criterion, and the generic S_n versus specific-polynomial subgroup distinction."
         },
         "code": {
-          "status": "not_applicable",
-          "note": "No executable code appears. The Mermaid correspondence diagram is present but has not been parsed or visually rendered."
+          "status": "checked",
+          "note": "There is no executable source code. Compared the Mermaid flowchart text and nodes/arrows against the Japanese source; Hugo generated the page, but the diagram was not independently rendered."
         },
         "links": {
           "status": "checked",
-          "note": "Tujuh tautan artikel bahasa Indonesia ke Galois, teori Galois, Legendre, Cauchy, Abel, Liouville, dan grup/cincin/medan dihasilkan dalam build Hugo terarah. Tautan global /author/ dan /id/privacy/ serta URL eksternal belum diaudit."
+          "note": "Audited all article links. The seven unique Indonesian routes for Galois, Galois theory, Legendre, Cauchy, Abel, Liouville, and groups/rings/fields were generated in the targeted Hugo build. Site-wide navigation and external URLs were outside this check."
         }
       },
-      "summary": "Tinjauan AI parsial. Pernyataan sejarah berlebihan yang telah diverifikasi dan kondisi matematika utama diperbaiki dalam sumber Jepang dan edisi Indonesia; rute artikel utama juga diperiksa. Edisi Indonesia masih belum ditinjau sepenuhnya.",
+      "summary": "Full AI sentence-by-sentence comparison of the Indonesian translation with the Japanese source across all 44 Markdown body blocks. Corrected historical wording, checked mathematical terminology and scope, compared diagram structure, and verified all linked article routes in a targeted Hugo build.",
       "limitations": [
-        "Peninjau adalah Codex (AI); belum ada persetujuan editor penutur asli bahasa Indonesia.",
-        "Hanya bagian tertentu yang dibandingkan; perbandingan kalimat demi kalimat seluruh artikel masih diperlukan.",
-        "Detail sejarah lain dan URL eksternal belum diverifikasi.",
-        "Diagram Mermaid belum diurai atau dirender secara visual; build penuh dan pemeriksaan halaman terbit belum dilakukan."
+        "Reviewer was Codex (AI); no native Indonesian editor has signed off.",
+        "Historical claims outside the corrected passages were checked for translation fidelity but not all independently re-researched.",
+        "The Mermaid diagram was compared structurally but not rendered by a Mermaid renderer.",
+        "No full-site build or deployed-page review was performed; site-wide navigation and external links were outside the targeted route check."
       ],
       "sources": [
         {
@@ -513,10 +513,10 @@
           "/id/p/liouville/",
           "/id/p/groups-rings-and-fields/"
         ],
-        "renderedChecks": "Artikel Galois dan ketujuh rute artikel bahasa Indonesia yang ditautkan berhasil dibuat. Build selesai; layout build artikel saja dan terjemahan UI bahasa Portugis yang hilang menghasilkan peringatan.",
+        "renderedChecks": "All seven unique linked Indonesian article routes were generated. Rendered Galois HTML contains the corrected splitting-field term, Galois-correspondence title, and revised historical chronology.",
         "warnings": [
-          "Build artikel saja memberi peringatan untuk layout search/archive/JSON yang tidak tersedia dan string UI Portugis yang belum diterjemahkan.",
-          "Rute global /author/ dan /id/privacy/ tidak termasuk bundle terarah. Mermaid tidak ditinjau secara visual; build penuh dan halaman terbit belum diperiksa."
+          "Article-only build warns about absent search/archive/JSON home layouts and untranslated Portuguese UI strings.",
+          "Site-wide routes were outside the targeted bundle. The Mermaid diagram was not independently rendered; no full-site or deployed-page review was performed."
         ]
       }
     },
