@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "article": "post/galois",
+  "updatedAt": "2026-12-19",
+  "reviewer": "Codex (AI)",
+  "status": "partial_review_incomplete_scope",
+  "source": {
+    "file": "post/galois/index.md",
+    "hash": "d11713e6a131913d3d536372bfeb5c0ac64071b0c45e243765d535c419c37d25",
+    "editions": 1
+  },
+  "translations": {
+    "post/galois/index.ar.md": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "d11713e6a131913d3d536372bfeb5c0ac64071b0c45e243765d535c419c37d25",
+      "translationHash": "500c292d76ca230a22540df8ce2d1f182d7b89b4220a46db27301a34345f95e3",
+      "status": "scope_incomplete",
+      "checks": {
+        "meaning": "targeted_checked",
+        "terminology": "targeted_checked",
+        "mathematics": "targeted_checked",
+        "code": "not_applicable",
+        "links": "targeted_checked"
+      }
+    }
+  },
+  "findings": [
+    "Corrected the account of Galois’s father: contemporary historical summaries attribute his suicide to a defamatory campaign involving forged writings by the local priest, not an unspecified political conspiracy.",
+    "Qualified the blackboard-eraser anecdote and the story that Galois wrote his entire theory on the night before the duel; the manuscript margin note concerns an unfinished proof, and related work had been submitted earlier.",
+    "Corrected the submission chronology: Cauchy advised revisions, Fourier’s death left the 1830 prize memoir missing, and Poisson’s 1831 report said the argument was not sufficiently clear or developed.",
+    "Limited the radical-solvability criterion to polynomials over characteristic-zero fields and stated Galois correspondence for finite Galois extensions with subgroup Gal(L/M).",
+    "Qualified the no-radical-formula claim to general equations and distinguished the generic polynomial’s S_n group from the group of a particular polynomial.",
+    "Added contextual Arabic links to existing translated pages for Legendre, Lagrange, Cauchy, Abel, Liouville, Galois theory, and groups/rings/fields."
+  ],
+  "remainingLanguages": [
+    "de",
+    "en",
+    "es",
+    "fr",
+    "hi",
+    "id",
+    "ko",
+    "pt",
+    "ru",
+    "zh-cn",
+    "zh-tw"
+  ],
+  "remaining": [
+    "Compare the Arabic edition sentence by sentence with the Japanese source and review the remaining 11 locales.",
+    "Verify remaining historical claims and application examples against primary or scholarly references.",
+    "Validate the Mermaid graph with a renderer and check Arabic RTL/browser presentation.",
+    "Audit all external and site-wide links in all editions.",
+    "Run resource-bounded full-site integration and, after an authorized release, deployed-page checks."
+  ],
+  "integration": {
+    "status": "targeted_arabic_article_and_link_bundle_build_passed"
+  },
+  "publication": {
+    "status": "not_published",
+    "postPublicationChecks": "Pending full-site integration, release, deployment, and deployed-page verification."
+  }
+}
