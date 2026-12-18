@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "article": "post/galois-theory",
+  "updatedAt": "2026-12-18",
+  "reviewer": "Codex (AI)",
+  "status": "partial_review_incomplete_scope",
+  "source": {
+    "file": "post/galois-theory/index.md",
+    "hash": "a89d4487325a5564a7a7e5742bf98ecb3c64b911b9f4e4c6258ca88bb9415474",
+    "editions": 1
+  },
+  "translations": {
+    "post/galois-theory/index.ar.md": {
+      "reviewedAt": "2026-12-18",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "a89d4487325a5564a7a7e5742bf98ecb3c64b911b9f4e4c6258ca88bb9415474",
+      "translationHash": "22fa707ea4d28440dee5b2dca35cf58572e2ea28cb534e64a525cd573520b752",
+      "status": "scope_incomplete",
+      "checks": {
+        "meaning": "targeted_checked",
+        "terminology": "targeted_checked",
+        "mathematics": "targeted_checked",
+        "code": "not_applicable",
+        "links": "targeted_checked"
+      }
+    }
+  },
+  "findings": [
+    "The source incorrectly generalized S_n to every specific degree-n polynomial; the statement is now limited to the general polynomial with independent coefficients, and the Arabic edition reflects that distinction.",
+    "The solvable-group explanation now uses a normal series with abelian quotients, rather than saying the factors must be cyclic.",
+    "The Galois correspondence is stated for finite Galois extensions; the Arabic text names the corresponding subgroup Gal(L/M).",
+    "Finite-field applications are described as related to field theory rather than all being direct applications of Galois theory.",
+    "Restored contextual Arabic links to Euler, Abel, and Cauchy; remaining repeated links were not fully audited."
+  ],
+  "integration": {
+    "status": "workspace_changes_pending_commit_and_push"
+  },
+  "publication": {
+    "status": "not_published",
+    "postPublicationChecks": "Pending full-site build, release, deployment, and deployed-page verification."
+  },
+  "remaining": [
+    "Compare every Arabic sentence with the Japanese source and review all remaining locales: de, en, es, fr, hi, id, ko, pt, ru, zh-cn, zh-tw.",
+    "Verify remaining historical claims, application examples, and all mathematical details against primary references.",
+    "Validate Mermaid diagrams, obtain native Arabic proofreading, and check RTL/browser presentation.",
+    "Run full-site integration and post-publication checks."
+  ],
+  "remainingLanguages": [
+    "de",
+    "en",
+    "es",
+    "fr",
+    "hi",
+    "id",
+    "ko",
+    "pt",
+    "ru",
+    "zh-cn",
+    "zh-tw"
+  ]
+}

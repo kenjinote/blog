@@ -32075,6 +32075,17 @@
       "evidence": "docs/translation-review/post/fuzzing-coverage-guided-mutation-afl-sanitizers-vulnerability-discovery/review.json",
       "evidenceHash": "a11bcb8d536cc7ce167e55bdecb8e96e87187d20e6908a9c524c964e8c24805c",
       "scopeIncomplete": true
+    },
+    "post/galois-theory/index.ar.md": {
+      "source": "post/galois-theory/index.md",
+      "reviewedAt": "2026-12-18",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "a89d4487325a5564a7a7e5742bf98ecb3c64b911b9f4e4c6258ca88bb9415474",
+      "translationHash": "22fa707ea4d28440dee5b2dca35cf58572e2ea28cb534e64a525cd573520b752",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/galois-theory/review.json",
+      "evidenceHash": "810078a8aa4a40e3516166b482819d78bc30ec6e2120ea947aef50a7635a1642",
+      "scopeIncomplete": true
     }
   }
 }
