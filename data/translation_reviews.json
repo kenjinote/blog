@@ -32515,5 +32515,49 @@
       "Internal Hindi Bayes theorem: https://kenji.blog/hi/p/bayes-theorem/",
       "Internal Hindi St. Petersburg paradox: https://kenji.blog/hi/p/st-petersburg-paradox/"
     ]
+  },
+  "post/2つの封筒のパラドックス/index.ar.md": {
+    "source": "post/2つの封筒のパラドックス/index.md",
+    "sourceHash": "e25fd2a4d60bfcf2696057fa5012476e769313d28471a3c92db98f36e5fc6e26",
+    "translationHash": "d391c942ef0cdb86b2802b7734b87e8626deac72f42b977f8ccf8c3fc5d8cae5",
+    "reviewedAt": "2026-12-19",
+    "reviewer": "Codex (AI)",
+    "reviewKind": "ai",
+    "scopeIncomplete": true,
+    "checks": {
+      "meaning": {
+        "status": "checked",
+        "note": "Compared all nine Arabic sections with Japanese. Conditional-probability models, finite/infinite expectation distinction, continuous example, and decision caveats agree."
+      },
+      "terminology": {
+        "status": "checked",
+        "note": "Checked Arabic terms for التوزيع المسبق (prior distribution), الاحتمال الشرطي (conditional probability), القيمة المتوقعة (expectation), قابل للتكامل (integrable), الجزأين الموجب والسالب (positive/negative parts), and الكثافة (density)."
+      },
+      "mathematics": {
+        "status": "checked",
+        "note": "Recalculated q(x), 12,500-yen conditional expectation, zero unconditional gain, normalized geometric prior/infinite mean, 2/5 posterior and 11x/10 result, infinite signed parts, and continuous change-of-variables factor."
+      },
+      "code": {
+        "status": "not_applicable",
+        "note": "No executable code blocks. Both Mermaid diagrams checked against prose and generated HTML; no browser visual rendering."
+      },
+      "links": {
+        "status": "checked",
+        "note": "Checked Broome's Oxford-hosted paper, MIT total-expectation recitation, Berkeley measure-theory page, and live Arabic Bayes/St. Petersburg internal routes (HTTP 200). Deployed article page remains unchecked."
+      }
+    },
+    "summary": "AI review of all nine Arabic sections against Japanese. No translation defect requiring a text edit was found. Rechecked formulas, terminology, diagrams, and linked references. This completes the article's 12-language translation comparison; publication-level checks remain outstanding.",
+    "limitations": [
+      "AI reviewer; no native Arabic editor sign-off.",
+      "Mermaid diagrams checked statically and in generated HTML, not visually in a browser.",
+      "No full-site build, accessibility review, or deployed article-page check."
+    ],
+    "referencesChecked": [
+      "John Broome, “The Two-Envelope Paradox,” Analysis 55(1), 1995, pp. 6–11: https://users.ox.ac.uk/~sfop0060/pdf/Two%20envelope%20paradox.pdf",
+      "MIT 6.436J/15.085J, Recitation 3, total expectation: https://ocw.mit.edu/courses/6-436j-fundamentals-of-probability-fall-2018/c1ab69cb198badcebee42d5880784439_MIT6_436JF18_rec3.pdf",
+      "Will Fithian, Measure Theory Basics: https://www.stat.berkeley.edu/~wfithian/courses/stat210a/measure-theory-basics.html",
+      "Internal Arabic Bayes theorem: https://kenji.blog/ar/p/bayes-theorem/",
+      "Internal Arabic St. Petersburg paradox: https://kenji.blog/ar/p/st-petersburg-paradox/"
+    ]
   }
 }
