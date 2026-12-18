@@ -661,7 +661,7 @@ $$\mathbb{E}[\tau] = kN - k^2 = k(N - k)$$
 
 $$M_t = X_t - (p - q) t$$
 
-はマルチンゲールとなる。これにドゥーブの任意停止定理を適用すると（これは統計的逐次解析における<strong>ウォールドの第1恒等式 / Wald's First Identity</strong> $\mathbb{E}[\sum_{i=1}^\tau \xi_i] = \mathbb{E}[\xi_1] \mathbb{E}[\tau]$ と完全に同値である）、
+はマルチンゲールとなる。これにドゥーブの任意停止定理を適用すると、ウォールドの第1恒等式 $\mathbb{E}[\sum_{i=1}^\tau \xi_i] = \mathbb{E}[\xi_1] \mathbb{E}[\tau]$ のこの設定での適用が得られる。有限期待時間と有界な増分のもとでは、この関係を任意停止定理から導ける：
 
 $$\mathbb{E}[X_\tau - (p - q) \tau] = \mathbb{E}[X_0] = k \implies \mathbb{E}[X_\tau] - k = (p - q) \mathbb{E}[\tau]$$
 

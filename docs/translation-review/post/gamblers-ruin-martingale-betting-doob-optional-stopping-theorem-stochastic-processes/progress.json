@@ -6,7 +6,7 @@
   "status": "partial_review_incomplete_scope",
   "source": {
     "file": "post/gamblers-ruin-martingale-betting-doob-optional-stopping-theorem-stochastic-processes/index.ja.md",
-    "hash": "f8e278008a121f478ac15a6833ae356ed4c8cc6cfe31a7bddb84a4938000fcfb"
+    "hash": "53a2876ed50a45ee7a367b09855f513b4b1de68d25334ba826010128be13abea"
   },
   "structuralAudit": {
     "method": "Compared top-level Markdown headings and Chapter 1 display-equation counts; this is a coverage screen, not a full translation review.",
@@ -41,8 +41,8 @@
         "The reported 10-loss expected waiting time was corrected from roughly 15 hours to about 32 hours at 50 spins/hour.",
         "Chapter 1 equations match exactly between Japanese and English."
       ],
-      "sourceHash": "f8e278008a121f478ac15a6833ae356ed4c8cc6cfe31a7bddb84a4938000fcfb",
-      "translationHash": "ede36bba2d87423bf902919d9cf9eb0ce974b1d5f51098b35fa8fdd3e2b55e5a"
+      "sourceHash": "53a2876ed50a45ee7a367b09855f513b4b1de68d25334ba826010128be13abea",
+      "translationHash": "e6bdfbc4e6e0bb826189b23bb7e52339225af961cb382b3057008f3d731d8a6c"
     },
     "chapter2_en": {
       "reviewedAt": "2026-12-19",
@@ -53,8 +53,8 @@
         "The equations and probability conclusions agree. English uses a more compact display for the geometric-difference recurrence and omits an intermediate displayed substitution that is stated in prose; this does not change the derivation or result.",
         "The historical summary is shorter in English (it does not name Carcavi), but it retains the 1656 transmission date and does not reverse the source's chronology."
       ],
-      "sourceHash": "f8e278008a121f478ac15a6833ae356ed4c8cc6cfe31a7bddb84a4938000fcfb",
-      "translationHash": "ede36bba2d87423bf902919d9cf9eb0ce974b1d5f51098b35fa8fdd3e2b55e5a",
+      "sourceHash": "53a2876ed50a45ee7a367b09855f513b4b1de68d25334ba826010128be13abea",
+      "translationHash": "e6bdfbc4e6e0bb826189b23bb7e52339225af961cb382b3057008f3d731d8a6c",
       "mathCheck": "Compared the 14 English display-math blocks with the corresponding Japanese derivation; equations and conclusions agree, with extra explanatory displays in Japanese.",
       "links": "No links in Chapter 2; citations and references later in the article are not yet reviewed."
     },
@@ -67,7 +67,7 @@
         "The diagram incorrectly implied that failure to meet all three sufficient OST conditions entails failure of expectation preservation. The three conditions are sufficient, not necessary; when none applies, those conditions alone do not decide whether expectations agree.",
         "The prose now limits the conclusion to what the sufficient conditions guarantee and notes uniform integrability as a general sufficient criterion."
       ],
-      "sourceHash": "f8e278008a121f478ac15a6833ae356ed4c8cc6cfe31a7bddb84a4938000fcfb",
+      "sourceHash": "53a2876ed50a45ee7a367b09855f513b4b1de68d25334ba826010128be13abea",
       "translationHash": "14617d893edc06ea767cc6b3e33fbd6f5ee452ba3946dcfaf48109894e4f6b087",
       "build": "Article-only Hugo v0.139.0 build succeeded and generated the Spanish route; article scope remains incomplete."
     },
@@ -82,8 +82,8 @@
         "Removed an unsupported claim about casino hospitality being designed to induce timid play.",
         "Corrected European-roulette calculations: (19/18)^100 ≈ 222.900, success ≈ 0.4466%, and the $5-unit table value ≈ 25.325%. The recalculated $0.50-unit values are also recorded accurately."
       ],
-      "sourceHash": "f8e278008a121f478ac15a6833ae356ed4c8cc6cfe31a7bddb84a4938000fcfb",
-      "translationHash": "ede36bba2d87423bf902919d9cf9eb0ce974b1d5f51098b35fa8fdd3e2b55e5a",
+      "sourceHash": "53a2876ed50a45ee7a367b09855f513b4b1de68d25334ba826010128be13abea",
+      "translationHash": "e6bdfbc4e6e0bb826189b23bb7e52339225af961cb382b3057008f3d731d8a6c",
       "mathCheck": "Independently recalculated (19/18)^k and (10/9)^100, bold-play probabilities, and success/ruin percentages with Python; display values now agree after rounding.",
       "links": "No hyperlinks in Chapter 3; the cited Dubins–Savage result was checked against academic sources. Later references remain unaudited.",
       "referencesChecked": [
@@ -100,8 +100,8 @@
         "Changed the condition on H_k from the inaccurate set-membership notation H_k ∈ F_(k−1) to measurability with respect to that sigma-algebra.",
         "Limited the theorem’s conclusion to bounded predictable strategies at fixed times under the stated assumptions; arbitrary unbounded stakes and stopping times need additional conditions."
       ],
-      "sourceHash": "f8e278008a121f478ac15a6833ae356ed4c8cc6cfe31a7bddb84a4938000fcfb",
-      "translationHash": "ede36bba2d87423bf902919d9cf9eb0ce974b1d5f51098b35fa8fdd3e2b55e5a",
+      "sourceHash": "53a2876ed50a45ee7a367b09855f513b4b1de68d25334ba826010128be13abea",
+      "translationHash": "e6bdfbc4e6e0bb826189b23bb7e52339225af961cb382b3057008f3d731d8a6c",
       "mathematics": "Reviewed definitions and discrete transform equations; the English formulas match the Japanese exposition. Boundedness/integrability conditions are now stated with the conclusion.",
       "referencesChecked": [
         "Jean Ville, Étude critique de la notion de collectif (1939), digitized thesis record: https://www.numdam.org/item/THESE_1939__218__1_0/",
@@ -118,12 +118,25 @@
         "Made the third OST sufficient condition explicitly apply to increments while the process has not yet stopped.",
         "Corrected the Mermaid diagram so failure to verify the three listed sufficient conditions does not automatically imply OST failure. For the doubling example, non-UI is instead shown by the tail-expectation calculation."
       ],
-      "sourceHash": "f8e278008a121f478ac15a6833ae356ed4c8cc6cfe31a7bddb84a4938000fcfb",
-      "translationHash": "ede36bba2d87423bf902919d9cf9eb0ce974b1d5f51098b35fa8fdd3e2b55e5a",
+      "sourceHash": "53a2876ed50a45ee7a367b09855f513b4b1de68d25334ba826010128be13abea",
+      "translationHash": "e6bdfbc4e6e0bb826189b23bb7e52339225af961cb382b3057008f3d731d8a6c",
       "mathCheck": "Checked E[tau]=2, the stopped expectation identity at finite t, and (2^t−1)·2^(−t)=1−2^(−t); equations agree between Japanese and English.",
       "referencesChecked": [
         "Durham University, Stochastic Processes lecture notes, Optional Stopping Theorem and standard sufficient conditions: https://www.maths.dur.ac.uk/stats/courses/StochProc34/1718Martingales34.pdf#page=6"
       ]
+    },
+    "chapter6_en": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "English Chapter 6 compared sentence by sentence with Japanese, including fair and biased ruin probabilities, the quadratic martingale, finite/infinite-house duration results, and Wald’s identity.",
+      "findings": [
+        "The formulas and conclusions agree. Replaced “equivalent to Wald’s First Identity” with the precise description that the drift-adjusted OST calculation gives this instance of Wald’s identity; Wald’s identity is a special result, not equivalent to the full OST."
+      ],
+      "sourceHash": "53a2876ed50a45ee7a367b09855f513b4b1de68d25334ba826010128be13abea",
+      "translationHash": "e6bdfbc4e6e0bb826189b23bb7e52339225af961cb382b3057008f3d731d8a6c",
+      "mathCheck": "Checked the fair-game result E[tau]=k(N−k), the biased probability P_k, the biased expected duration (k−NP_k)/(q−p), and the q>p infinite-house limit k/(q−p).",
+      "links": "No hyperlinks in Chapter 6; references and links elsewhere are not part of this section review."
     }
   },
   "targetedEdits": {
@@ -178,7 +191,7 @@
     "hugoVersion": "v0.139.0 extended",
     "exitCode": 0,
     "generatedArticlePages": 13,
-    "renderedChecks": "All 13 localized routes generated; corrected ten-loss estimate, Chapter 3 roulette values, Chapter 4 history/notation, and Chapter 5 OST caveat appear in Japanese and English HTML.",
+    "renderedChecks": "All 13 localized routes generated; corrected ten-loss estimate, Chapter 3 roulette values, Chapters 4–5 qualifications, and Chapter 6 wording appear in Japanese and English HTML.",
     "warnings": [
       "Article-only build warns about missing search, archives and JSON home layouts.",
       "Portuguese theme translation warnings remain.",
@@ -194,7 +207,7 @@
     "postPublicationChecks": "Pending integration into publication branch, deployment, and deployed-page verification."
   },
   "remaining": [
-    "Complete English Chapters 6–7 sentence-level review.",
+    "Complete English Chapter 7 sentence-level review.",
     "Expand and review the missing Chapters 4–7 in each of the 11 non-English translations.",
     "Review all formulas, examples, diagrams, terminology, and links in every edition.",
     "Run full-site integration and post-publication checks."

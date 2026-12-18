@@ -509,7 +509,7 @@ This remarkable formula $\mathbb{E}[\tau] = k(N - k)$ reveals three profound ins
    Here lies one of the most famous counterintuitive results in stochastic processes: against an infinitely wealthy house in a fair game ($p = 1/2$), <strong>ruin occurs with $100\%$ certainty ($\mathbb{P}(\tau_0 < \infty) = 1$), yet the expected time until ruin is infinite ($\mathbb{E}[\tau_0] = +\infty$)</strong>! Why? By the Reflection Principle, the first-hitting time $\tau_0$ to $0$ has a heavy power-law tail $\mathbb{P}(\tau_0 > t) \sim \sqrt{\frac{2}{\pi}} k t^{-1/2}$, whose sum diverges. And this infinite expected time $\mathbb{E}[\tau_0] = \infty$ is precisely why flat betting against an infinite house violates <strong>Condition 3</strong> of Doob's OST!
 
 #### (2) Biased Game ($p \ne q$) via Wald's First Identity
-When $p \ne q$, each step has drift $\mu = p - q \ne 0$, so $M_t = X_t - (p - q) t$ is a martingale. Applying Doob's OST (which is equivalent to <strong>Wald's First Identity</strong> $\mathbb{E}[X_\tau - X_0] = (p - q) \mathbb{E}[\tau]$) yields:
+When $p \ne q$, each step has drift $\mu = p - q \ne 0$, so $M_t = X_t - (p - q) t$ is a martingale. Applying Doob's OST gives this instance of <strong>Wald's First Identity</strong>, $\mathbb{E}[X_\tau - X_0] = (p - q) \mathbb{E}[\tau]$. With finite expected stopping time and bounded increments, this identity follows by applying OST to the drift-adjusted martingale:
 
 $$\mathbb{E}[X_\tau] - k = (p - q) \mathbb{E}[\tau] \implies \mathbb{E}[\tau] = \frac{N P_k - k}{p - q} = \frac{1}{q - p} \left( k - N \frac{1 - (q/p)^k}{1 - (q/p)^N} \right)$$
 
