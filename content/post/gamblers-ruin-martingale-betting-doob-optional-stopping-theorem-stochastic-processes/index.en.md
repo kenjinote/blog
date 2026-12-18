@@ -410,13 +410,13 @@ The answer is codified in <strong>Doob's Optional Stopping Theorem (OST)</strong
 >
 > $$\mathbb{E}[M_\tau] = \mathbb{E}[M_0]$$
 >
-> holds <strong>if and only if</strong> the stopped family $\{M_{t \wedge \tau}\}_{t \ge 0}$ is <strong>uniformly integrable (UI)</strong>—which is guaranteed whenever <strong>at least one</strong> of the following three sufficient conditions is satisfied:
+> is guaranteed if the stopped family $\{M_{t \wedge \tau}\}_{t \ge 0}$ is <strong>uniformly integrable (UI)</strong>. Under almost-sure convergence, UI is equivalent to convergence in $L^1$; equality of expectations alone does not imply UI. In particular, UI and expectation preservation follow whenever <strong>at least one</strong> of the following three sufficient conditions is satisfied:
 >
 > 1. <strong>[Condition 1: Bounded Stopping Time]</strong> $\tau$ is bounded almost surely: there exists a deterministic constant $C < \infty$ such that $\mathbb{P}(\tau \le C) = 1$.
 > 2. <strong>[Condition 2: Bounded Stopped Process]</strong> The stopped process is uniformly bounded almost surely: there exists a deterministic constant $K < \infty$ such that $|M_{t \wedge \tau}| \le K$ a.s. for all $t \ge 0$.
 > 3. <strong>[Condition 3: Integrable Stopping Time with Bounded Conditional Increments]</strong> The expected stopping time is finite, $\mathbb{E}[\tau] < \infty$, AND there exists a deterministic constant $c < \infty$ such that on the event $\{\tau > t\}$:
 >
->    $$\mathbb{E}[\tau] < \infty \quad \text{and} \quad \mathbb{E}\big[|M_{t+1} - M_t| \;\big|\; \mathcal{F}_t\big] \le c \;\;\text{a.s. for all } t \ge 0$$
+>    $$\mathbb{E}[\tau] < \infty \quad \text{and} \quad \mathbf{1}_{\{\tau > t\}}\,\mathbb{E}\big[|M_{t+1} - M_t| \;\big|\; \mathcal{F}_t\big] \le c \quad\text{a.s. for all }t \ge 0$$
 
 ### 5.3 Diagnosing the Unbounded Martingale Doubling Strategy Against Doob's Three Conditions
 
@@ -441,7 +441,7 @@ Taking $t \to \infty$ outside versus inside the expectation reveals the disconti
 
 $$\lim_{t \to \infty} \mathbb{E}[W_{t \wedge \tau}] = 0 \quad \ne \quad +1 = \mathbb{E}\left[\lim_{t \to \infty} W_{t \wedge \tau}\right] = \mathbb{E}[W_\tau]$$
 
-Because a vanishing probability mass $2^{-t}$ carries an exponentially exploding debt $-(2^t - 1)$, their product remains $-1$ all the way to $t \to \infty$ ("probability mass escaping to infinity"), violating uniform integrability!
+Because a vanishing probability mass $2^{-t}$ carries an exponentially exploding debt $-(2^t - 1)$, its contribution remains close to $-1$ as $t \to \infty$ ("probability mass escaping to infinity"), violating uniform integrability!
 
 ```mermaid
 flowchart TD
@@ -449,7 +449,8 @@ flowchart TD
     CheckUI -->|"Condition 1: τ ≤ C a.s.<br/>(Bounded Time Horizon / Max Rounds)"| Valid["Uniform Integrability Holds!<br/>lim E[M_(t∧τ)] = E[M_τ] = E[M_0]<br/>(Conservation of Expectation Guaranteed)"]
     CheckUI -->|"Condition 2: |M_(t∧τ)| ≤ K a.s.<br/>(Finite Bankroll B or Table Limit)"| Valid
     CheckUI -->|"Condition 3: E[τ] < ∞ AND E[|ΔM_t| | F_t] ≤ c<br/>(Finite Expected Duration & Bounded Bet Size)"| Valid
-    CheckUI -->|"All 3 Conditions Violated (Unphysical Infinity)"| Invalid["Uniform Integrability Fails: lim E[M_(t∧τ)] ≠ E[M_τ]"]
+    CheckUI -->|"None of these sufficient conditions applies"| Unknown["These conditions alone do not decide whether expectations agree;<br/>check UI or another OST criterion"]
+    CheckUI -->|"Tail calculation for this example"| Invalid["This example is not uniformly integrable"]
     Invalid --> CaseA["Pathology A: Unbounded Martingale Doubling<br/>E[τ] = 2 < ∞, but Bet Size |ΔW_t| = 2^t → ∞<br/>In Reality: Slammed Back into Condition 2 by Finite Bankroll"]
     Invalid --> CaseB["Pathology B: Flat Betting vs Infinite House (N → ∞)<br/>Bet Size |ΔX_t| = 1 ≤ c, but Expected Time E[τ] = ∞<br/>In Reality: Slammed Back into Condition 1 by Finite Lifespan"]
 ```

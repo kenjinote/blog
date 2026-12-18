@@ -3,39 +3,39 @@
   "reviews": {
     "post/gamblers-ruin-martingale-betting-doob-optional-stopping-theorem-stochastic-processes/index.en.md": {
       "source": "post/gamblers-ruin-martingale-betting-doob-optional-stopping-theorem-stochastic-processes/index.ja.md",
-      "sourceHash": "33f4a1d707c133135399f857f1cb642a75b75ed2ad81f339e00a21c5212bc641",
-      "translationHash": "d5b8f9dbe43f8d025c16eaa3808742cf8a0ca69e8c5bcb90be9f69668b5207e9",
+      "sourceHash": "f8e278008a121f478ac15a6833ae356ed4c8cc6cfe31a7bddb84a4938000fcfb",
+      "translationHash": "ede36bba2d87423bf902919d9cf9eb0ce974b1d5f51098b35fa8fdd3e2b55e5a",
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the English introduction and Chapters 1–4 with Japanese. Corrected Chapter 1's ten-loss wait estimate and table-limit framing; Chapter 3's roulette probabilities, variance explanation, and Bold Play assumptions; and Chapter 4's inaccurate naming anecdote and overbroad betting-system conclusion. Chapters 5–7 remain unreviewed."
+          "note": "Compared the English introduction and Chapters 1–5 with Japanese. Corrected the ten-loss estimate, Chapter 3 roulette probabilities and model assumptions, Chapter 4 historical/notation issues, and Chapter 5's overclaim about UI and OST failure. Chapters 6–7 remain unreviewed."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked Martingale betting system versus martingale process, gambler's ruin, absorbing barriers, subfair game, Bold Play, filtration, and predictable process in the introduction and Chapters 1–4. Later chapters remain unchecked."
+          "note": "Checked Martingale betting system versus martingale process, gambler's ruin, absorbing barriers, subfair game, Bold Play, filtration, predictable process, stopping time, and uniform integrability in the introduction and Chapters 1–5. Chapters 6–7 remain unchecked."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Compared Chapter 1's display equations and Chapter 2's ruin derivation; independently recalculated Chapter 3 roulette powers and probabilities and corrected rounded values. Reviewed Chapter 4's martingale definitions and predictable-transform proof; the equations align and the bounded/integrability assumptions are now explicit."
+          "note": "Compared Chapter 1 equations and Chapter 2 gambler's-ruin derivation; recalculated Chapter 3 roulette values. Reviewed Chapter 4 martingale-transform assumptions and Chapter 5 OST conditions. Corrected the UI equivalence claim and limited the increment bound to times before stopping; verified the doubling example tail expectation (2^t−1)2^(−t)=1−2^(−t)."
         },
         "code": {
           "status": "checked",
-          "note": "Compared Chapter 1's Mermaid cycle diagram with Japanese (8 directed transitions); Chapters 2–4 contain no executable code or diagrams. Static diagram review only; visual rendering is pending."
+          "note": "Compared the Chapter 1 and Chapter 5 Mermaid diagrams with Japanese, including their branches and outcome labels. No executable code appears in Chapters 2–4. Static review only; no visual rendering."
         },
         "links": {
           "status": "not_applicable",
-          "note": "No hyperlinks occur in the reviewed introduction and Chapters 1–4. Chapter 4's historical claims were checked against Ville's digitized 1939 thesis record and Doob's obituary in Annals of Probability. Later references and links remain unaudited."
+          "note": "No hyperlinks occur in the reviewed introduction and Chapters 1–5. Chapter 4 historical claims were checked against Ville's digitized 1939 thesis and an Annals of Probability obituary for Doob; Chapter 5's standard OST conditions were checked against Durham University lecture notes. Later references remain unaudited."
         }
       },
-      "summary": "Partial AI review of the English introduction and Chapters 1–4 against Japanese. Corrected roulette values, clarified the scope of stochastic and gambling claims, and corrected the history and notation in Chapter 4. This does not constitute an article-level review.",
+      "summary": "Partial AI review of the English introduction and Chapters 1–5 against Japanese. Corrected numerical, historical, notation, and optional-stopping issues. This does not constitute an article-level review.",
       "limitations": [
-        "Chapters 5–7 have not been compared sentence by sentence.",
+        "Chapters 6–7 have not been compared sentence by sentence.",
         "The other 11 translated editions remain unreviewed; their structural headings show chapters 4–7 are absent and require expansion.",
         "References in later chapters and whole-article terminology remain unaudited.",
-        "The Chapter 1 Mermaid diagram was checked statically but not visually rendered; no full-site or deployed-page review was performed.",
+        "The Chapter 1 and Chapter 5 Mermaid diagrams were checked statically but not visually rendered; no full-site or deployed-page review was performed.",
         "Reviewer is AI; no native-language editor has signed off."
       ]
     }

@@ -489,7 +489,7 @@ $$\mathbb{E}[W_\tau] = +1 \ne 0 = \mathbb{E}[W_0]$$
 
 すなわち、「時刻 $t$ までにゲームを停止したかどうか（$\tau \le t$）」が、時刻 $t$ までに得られた情報 $\mathcal{F}_t$ だけから完全に判定できる（未来の情報を必要としない）ようなランダムな時刻が停止時刻である。「初めて資産が $+1$ になった瞬間にやめる」という時刻 $\tau = \inf\{t \ge 0 : W_t = +1\}$ は明らかに正当な停止時刻である（一方、「今日の最高値をつけた瞬間に売る」という時刻は、その日の終わりまで未来を見なければ最高値かどうか判定できないため、停止時刻ではない）。
 
-では、マルチンゲール $\{M_t\}$ と停止時刻 $\tau$ に対して、いつ $\mathbb{E}[M_\tau] = \mathbb{E}[M_0]$ が成り立ち、いつ破綻するのだろうか？ ドゥーブの任意停止定理は、その<strong>必要十分条件（一様可積分性）</strong>と、実用上極めて重要な<strong>3つの十分条件</strong>を次のように与えている：
+では、マルチンゲール $\{M_t\}$ と停止時刻 $\tau$ に対して、いつ $\mathbb{E}[M_\tau] = \mathbb{E}[M_0]$ が成り立ち、いつ破綻するのだろうか？ 停止過程の一様可積分性は期待値保存を保証する基準の一つであり、任意停止定理には実用上重要な<strong>3つの十分条件</strong>がある：
 
 > <strong>定理（ドゥーブの任意停止定理 / Doob's Optional Stopping Theorem）</strong>：
 > $\{M_t\}_{t \ge 0}$ をフィルトレーション $\{\mathcal{F}_t\}$ に関するマルチンゲールとし、$\tau$ をほとんど確実に有限な停止時刻（$\mathbb{P}(\tau < \infty) = 1$）とする。
@@ -501,7 +501,7 @@ $$\mathbb{E}[W_\tau] = +1 \ne 0 = \mathbb{E}[W_0]$$
 >
 > $$\mathbb{E}[M_\tau] = \mathbb{E}[M_0]$$
 >
-> が成り立つための必要十分条件は、停止されたマルチンゲール族 $\{M_{t \wedge \tau}\}_{t \ge 0}$ が<strong>一様可積分（Uniformly Integrable, UI）</strong>であることである。特に、以下の<strong>3つの十分条件のうち少なくとも1つ</strong>が満たされれば、$\{M_{t \wedge \tau}\}$ は一様可積分となり、確実に $\mathbb{E}[M_\tau] = \mathbb{E}[M_0]$ が成立する：
+> 停止過程の族 $\{M_{t \wedge \tau}\}_{t \ge 0}$ が<strong>一様可積分</strong>なら、ほとんど確実収束のもとで $L^1$ 収束し、$\mathbb{E}[M_\tau] = \mathbb{E}[M_0]$ が成立する。一様可積分性はこの収束の必要十分条件だが、期待値が等しいことだけから一様可積分性が従うわけではない。特に、以下の<strong>3つの十分条件のうち少なくとも1つ</strong>が満たされれば、停止過程は一様可積分となり、期待値が保存される：
 >
 > 1. <strong>【条件1：停止時刻の有界性（Bounded Stopping Time）】</strong>
 >    ある決定論的な有限定数 $C < \infty$ が存在して、$\mathbb{P}(\tau \le C) = 1$ が成り立つ（すなわち、最長でも時刻 $C$ までに必ずゲームを打ち切る）。
@@ -510,7 +510,7 @@ $$\mathbb{E}[W_\tau] = +1 \ne 0 = \mathbb{E}[W_0]$$
 > 3. <strong>【条件3：停止時刻の可積分性と条件付き増分の有界性（Integrable Stopping Time & Bounded Increments）】</strong>
 >    停止時刻の期待値が有限 $\mathbb{E}[\tau] < \infty$ であり、かつある有限定数 $c < \infty$ が存在して、$\tau > t$ なるすべての時刻 $t$ で1ステップあたりの条件付き期待変動幅が一様に有界である：
 >
->    $$\mathbb{E}[\tau] < \infty \quad \text{かつ} \quad \mathbb{E}\big[|M_{t+1} - M_t| \;\big|\; \mathcal{F}_t\big] \le c \;\;\text{a.s.}$$
+>    $$\mathbb{E}[\tau] < \infty \quad \text{かつ} \quad \mathbf{1}_{\{\tau > t\}}\,\mathbb{E}\big[|M_{t+1} - M_t| \;\big|\; \mathcal{F}_t\big] \le c \quad\text{a.s. for all }t \ge 0$$
 
 ### 5.3 無制限マーチンゲール倍賭け法が「3つの条件すべて」を破壊するメカニズム
 
@@ -538,7 +538,7 @@ $$\mathbb{E}[W_{t \wedge \tau}] = (+1) \cdot \mathbb{P}(\tau \le t) + \left(-(2^
 
 $$\lim_{t \to \infty} \mathbb{E}[W_{t \wedge \tau}] = \lim_{t \to \infty} 0 = 0 \quad \ne \quad +1 = \mathbb{E}\left[\lim_{t \to \infty} W_{t \wedge \tau}\right] = \mathbb{E}[W_\tau]$$
 
-測度論（ルベーグ積分論）における<strong>ヴィタリの収束定理（Vitali Convergence Theorem）</strong>が教える通り、$\lim_{t \to \infty} \mathbb{E}[X_t] = \mathbb{E}[\lim_{t \to \infty} X_t]$ と極限を積分記号の中に入れられるための必要十分条件こそが<strong>一様可積分性（Uniform Integrability）</strong>
+測度論（ルベーグ積分論）における<strong>ヴィタリの収束定理（Vitali Convergence Theorem）</strong>によれば、$X_t$ がほとんど確実に $X$ へ収束するとき、$\mathbb{E}[|X_t-X|] \to 0$（したがって期待値を極限の中へ移せる）ための必要十分条件は、族 $\{X_t\}$ の<strong>一様可積分性（Uniform Integrability）</strong>である：
 
 $$\lim_{M \to \infty} \sup_{t \ge 0} \mathbb{E}\big[|W_{t \wedge \tau}| \cdot \mathbb{I}_{\{|W_{t \wedge \tau}| \ge M\}}\big] = 0$$
 
@@ -554,7 +554,8 @@ flowchart TD
     CheckUI -->|"条件1: τ ≤ C (有界な停止時間)<br/>例：制限時間・最大試行回数"| Valid["一様可積分性が成立！<br/>lim E[M_(t∧τ)] = E[M_τ] = E[M_0]<br/>（期待値保存則が厳密に成立）"]
     CheckUI -->|"条件2: |M_(t∧τ)| ≤ K (有界な資産変動)<br/>例：有限の自己資金 B・テーブルリミット"| Valid
     CheckUI -->|"条件3: E[τ] < ∞ かつ E[|ΔM_t| | F_t] ≤ c<br/>例：上限付きのベット額で有限期待時間"| Valid
-    CheckUI -->|"3条件すべて破綻（非現実的な無限仮定）"| Invalid["一様可積分性の破綻（極限と期待値の交換不能）"]
+    CheckUI -->|"この3条件のいずれも確認できない"| Unknown["これらの十分条件だけでは結論できない<br/>一様可積分性などを別途確認"]
+    CheckUI -->|"倍賭け例では尾部期待値が消えない"| Invalid["この例では一様可積分性が成立しない"]
     Invalid --> CaseA["パターンA：無制限マーチンゲール倍賭け<br/>E[τ] = 2 < ∞ だが賭け金 ΔW_t = 2^t → ∞<br/>現実には『有限資金（条件2）』の壁に激突して破産"]
     Invalid --> CaseB["パターンB：無限胴元 (N → ∞) に対する定額ベット<br/>賭け金 |ΔX_t| = 1 ≤ c だが期待時間 E[τ] = ∞<br/>現実には『有限の寿命・時間（条件1）』の壁に激突"]
 ```
