@@ -19,23 +19,23 @@
         },
         "mathematics": {
           "status": "checked",
-          "note": "Checked the four display equations against the Japanese source: CLT normalization, sample-mean expectation/variance/standard error, characteristic-function expansion, and limit. Verified the Cauchy and perfectly dependent counterexamples; the claims match the classical iid finite-variance theorem."
+          "note": "Checked the four display equations against the Japanese source: CLT normalization, sample-mean expectation/variance/standard error, characteristic-function expansion, and limit. Verified the Cauchy and perfectly dependent counterexamples; the claims match the classical iid finite-variance theorem. Supplemental cross-edition check on 2026-12-19: all four displayed equations were compared across the Japanese source and 13 translations; eqs. 2–4 are identical, and eq. 1 differs only in the localized “as n tends to infinity” wording."
         },
         "code": {
           "status": "checked",
-          "note": "Compared the Python simulation syntax tree across all 13 translations; executable statements are identical. The sample generation, sample means, standard error scaling and normal density overlay match the described experiment. Code was not run."
+          "note": "Compared the Python simulation AST across all 13 translations; executable statements are identical and differences are comments only. On 2026-12-19, executed the Japanese source block with CPython, NumPy and Matplotlib using the non-interactive Agg backend; it completed successfully. The expected non-interactive plt.show warning occurred; chart appearance was not visually checked."
         },
         "links": {
           "status": "checked",
           "note": "Checked localized internal links to the Gaussian distribution, Taylor series, law of large numbers and Cauchy article; all corresponding locale targets exist. The MIT lecture and Lindeberg DOI references are present."
         }
       },
-      "summary": "Completed a full-scope AI comparison of the en edition against the Japanese source. Confirmed meaning, terminology, mathematics, code and links. Corrected the process diagram so readers standardize sample means before the CLT normal-limit conclusion. The translation remains subject to native-editor review. Revalidated the current edition hash on 2026-12-16, including the qualified theorem scope, the iid finite-variance diagram precondition, the law-of-large-numbers comparison, and the Lindeberg bibliography entry.",
+      "summary": "Completed a full-scope AI comparison of the en edition against the Japanese source. Confirmed meaning, terminology, mathematics, code and links. Corrected the process diagram so readers standardize sample means before the CLT normal-limit conclusion. The translation remains subject to native-editor review. Revalidated the current edition hash on 2026-12-16, including the qualified theorem scope, the iid finite-variance diagram precondition, the law-of-large-numbers comparison, and the Lindeberg bibliography entry. Supplemental validation on 2026-12-19: rechecked the four display equations across all editions, confirmed identical executable Python ASTs in all 13 translations, and ran the shared source code successfully.",
       "limitations": [
         "Reviewer was Codex (AI); a native-speaking editor has not signed off.",
-        "Code was compared statically but not executed; no Python environment/runtime check was performed.",
+        "The Python source block ran successfully under the non-interactive Agg backend; visual review of the resulting figure, article browser rendering and assistive-technology behavior remain pending.",
         "Rendered output has not yet received browser visual, screen-reader or deployed-page review.",
-        "Changes and evidence are staged on D: only; they have not been integrated into the C: workspace or published."
+        "The reviewed revisions and evidence are committed and pushed on branch codex/review-all-translations; the article has not been published, and deployed-page checks remain pending."
       ]
     },
     "post/central-limit-theorem/index.zh-cn.md": {
@@ -56,23 +56,23 @@
         },
         "mathematics": {
           "status": "checked",
-          "note": "Checked the four display equations against the Japanese source: CLT normalization, sample-mean expectation/variance/standard error, characteristic-function expansion, and limit. Verified the Cauchy and perfectly dependent counterexamples; the claims match the classical iid finite-variance theorem."
+          "note": "Checked the four display equations against the Japanese source: CLT normalization, sample-mean expectation/variance/standard error, characteristic-function expansion, and limit. Verified the Cauchy and perfectly dependent counterexamples; the claims match the classical iid finite-variance theorem. Supplemental cross-edition check on 2026-12-19: all four displayed equations were compared across the Japanese source and 13 translations; eqs. 2–4 are identical, and eq. 1 differs only in the localized “as n tends to infinity” wording."
         },
         "code": {
           "status": "checked",
-          "note": "Compared the Python simulation syntax tree across all 13 translations; executable statements are identical. The sample generation, sample means, standard error scaling and normal density overlay match the described experiment. Code was not run."
+          "note": "Compared the Python simulation AST across all 13 translations; executable statements are identical and differences are comments only. On 2026-12-19, executed the Japanese source block with CPython, NumPy and Matplotlib using the non-interactive Agg backend; it completed successfully. The expected non-interactive plt.show warning occurred; chart appearance was not visually checked."
         },
         "links": {
           "status": "checked",
           "note": "Checked localized internal links to the Gaussian distribution, Taylor series, law of large numbers and Cauchy article; all corresponding locale targets exist. The MIT lecture and Lindeberg DOI references are present."
         }
       },
-      "summary": "Completed a full-scope AI comparison of the zh-cn edition against the Japanese source. Confirmed meaning, terminology, mathematics, code and links. Corrected the process diagram so readers standardize sample means before the CLT normal-limit conclusion. The translation remains subject to native-editor review. Revalidated the current edition hash on 2026-12-16, including the qualified theorem scope, the iid finite-variance diagram precondition, the law-of-large-numbers comparison, and the Lindeberg bibliography entry.",
+      "summary": "Completed a full-scope AI comparison of the zh-cn edition against the Japanese source. Confirmed meaning, terminology, mathematics, code and links. Corrected the process diagram so readers standardize sample means before the CLT normal-limit conclusion. The translation remains subject to native-editor review. Revalidated the current edition hash on 2026-12-16, including the qualified theorem scope, the iid finite-variance diagram precondition, the law-of-large-numbers comparison, and the Lindeberg bibliography entry. Supplemental validation on 2026-12-19: rechecked the four display equations across all editions, confirmed identical executable Python ASTs in all 13 translations, and ran the shared source code successfully.",
       "limitations": [
         "Reviewer was Codex (AI); a native-speaking editor has not signed off.",
-        "Code was compared statically but not executed; no Python environment/runtime check was performed.",
+        "The Python source block ran successfully under the non-interactive Agg backend; visual review of the resulting figure, article browser rendering and assistive-technology behavior remain pending.",
         "Rendered output has not yet received browser visual, screen-reader or deployed-page review.",
-        "Changes and evidence are staged on D: only; they have not been integrated into the C: workspace or published."
+        "The reviewed revisions and evidence are committed and pushed on branch codex/review-all-translations; the article has not been published, and deployed-page checks remain pending."
       ]
     },
     "post/central-limit-theorem/index.es.md": {
@@ -93,23 +93,23 @@
         },
         "mathematics": {
           "status": "checked",
-          "note": "Checked the four display equations against the Japanese source: CLT normalization, sample-mean expectation/variance/standard error, characteristic-function expansion, and limit. Verified the Cauchy and perfectly dependent counterexamples; the claims match the classical iid finite-variance theorem."
+          "note": "Checked the four display equations against the Japanese source: CLT normalization, sample-mean expectation/variance/standard error, characteristic-function expansion, and limit. Verified the Cauchy and perfectly dependent counterexamples; the claims match the classical iid finite-variance theorem. Supplemental cross-edition check on 2026-12-19: all four displayed equations were compared across the Japanese source and 13 translations; eqs. 2–4 are identical, and eq. 1 differs only in the localized “as n tends to infinity” wording."
         },
         "code": {
           "status": "checked",
-          "note": "Compared the Python simulation syntax tree across all 13 translations; executable statements are identical. The sample generation, sample means, standard error scaling and normal density overlay match the described experiment. Code was not run."
+          "note": "Compared the Python simulation AST across all 13 translations; executable statements are identical and differences are comments only. On 2026-12-19, executed the Japanese source block with CPython, NumPy and Matplotlib using the non-interactive Agg backend; it completed successfully. The expected non-interactive plt.show warning occurred; chart appearance was not visually checked."
         },
         "links": {
           "status": "checked",
           "note": "Checked localized internal links to the Gaussian distribution, Taylor series, law of large numbers and Cauchy article; all corresponding locale targets exist. The MIT lecture and Lindeberg DOI references are present."
         }
       },
-      "summary": "Completed a full-scope AI comparison of the es edition against the Japanese source. Confirmed meaning, terminology, mathematics, code and links. Corrected the process diagram so readers standardize sample means before the CLT normal-limit conclusion. The translation remains subject to native-editor review. Revalidated the current edition hash on 2026-12-16, including the qualified theorem scope, the iid finite-variance diagram precondition, the law-of-large-numbers comparison, and the Lindeberg bibliography entry.",
+      "summary": "Completed a full-scope AI comparison of the es edition against the Japanese source. Confirmed meaning, terminology, mathematics, code and links. Corrected the process diagram so readers standardize sample means before the CLT normal-limit conclusion. The translation remains subject to native-editor review. Revalidated the current edition hash on 2026-12-16, including the qualified theorem scope, the iid finite-variance diagram precondition, the law-of-large-numbers comparison, and the Lindeberg bibliography entry. Supplemental validation on 2026-12-19: rechecked the four display equations across all editions, confirmed identical executable Python ASTs in all 13 translations, and ran the shared source code successfully.",
       "limitations": [
         "Reviewer was Codex (AI); a native-speaking editor has not signed off.",
-        "Code was compared statically but not executed; no Python environment/runtime check was performed.",
+        "The Python source block ran successfully under the non-interactive Agg backend; visual review of the resulting figure, article browser rendering and assistive-technology behavior remain pending.",
         "Rendered output has not yet received browser visual, screen-reader or deployed-page review.",
-        "Changes and evidence are staged on D: only; they have not been integrated into the C: workspace or published."
+        "The reviewed revisions and evidence are committed and pushed on branch codex/review-all-translations; the article has not been published, and deployed-page checks remain pending."
       ]
     },
     "post/central-limit-theorem/index.ko.md": {
@@ -130,23 +130,23 @@
         },
         "mathematics": {
           "status": "checked",
-          "note": "Checked the four display equations against the Japanese source: CLT normalization, sample-mean expectation/variance/standard error, characteristic-function expansion, and limit. Verified the Cauchy and perfectly dependent counterexamples; the claims match the classical iid finite-variance theorem."
+          "note": "Checked the four display equations against the Japanese source: CLT normalization, sample-mean expectation/variance/standard error, characteristic-function expansion, and limit. Verified the Cauchy and perfectly dependent counterexamples; the claims match the classical iid finite-variance theorem. Supplemental cross-edition check on 2026-12-19: all four displayed equations were compared across the Japanese source and 13 translations; eqs. 2–4 are identical, and eq. 1 differs only in the localized “as n tends to infinity” wording."
         },
         "code": {
           "status": "checked",
-          "note": "Compared the Python simulation syntax tree across all 13 translations; executable statements are identical. The sample generation, sample means, standard error scaling and normal density overlay match the described experiment. Code was not run."
+          "note": "Compared the Python simulation AST across all 13 translations; executable statements are identical and differences are comments only. On 2026-12-19, executed the Japanese source block with CPython, NumPy and Matplotlib using the non-interactive Agg backend; it completed successfully. The expected non-interactive plt.show warning occurred; chart appearance was not visually checked."
         },
         "links": {
           "status": "checked",
           "note": "Checked localized internal links to the Gaussian distribution, Taylor series, law of large numbers and Cauchy article; all corresponding locale targets exist. The MIT lecture and Lindeberg DOI references are present."
         }
       },
-      "summary": "Completed a full-scope AI comparison of the ko edition against the Japanese source. Confirmed meaning, terminology, mathematics, code and links. Corrected the process diagram so readers standardize sample means before the CLT normal-limit conclusion. The translation remains subject to native-editor review. Revalidated the current edition hash on 2026-12-16, including the qualified theorem scope, the iid finite-variance diagram precondition, the law-of-large-numbers comparison, and the Lindeberg bibliography entry.",
+      "summary": "Completed a full-scope AI comparison of the ko edition against the Japanese source. Confirmed meaning, terminology, mathematics, code and links. Corrected the process diagram so readers standardize sample means before the CLT normal-limit conclusion. The translation remains subject to native-editor review. Revalidated the current edition hash on 2026-12-16, including the qualified theorem scope, the iid finite-variance diagram precondition, the law-of-large-numbers comparison, and the Lindeberg bibliography entry. Supplemental validation on 2026-12-19: rechecked the four display equations across all editions, confirmed identical executable Python ASTs in all 13 translations, and ran the shared source code successfully.",
       "limitations": [
         "Reviewer was Codex (AI); a native-speaking editor has not signed off.",
-        "Code was compared statically but not executed; no Python environment/runtime check was performed.",
+        "The Python source block ran successfully under the non-interactive Agg backend; visual review of the resulting figure, article browser rendering and assistive-technology behavior remain pending.",
         "Rendered output has not yet received browser visual, screen-reader or deployed-page review.",
-        "Changes and evidence are staged on D: only; they have not been integrated into the C: workspace or published."
+        "The reviewed revisions and evidence are committed and pushed on branch codex/review-all-translations; the article has not been published, and deployed-page checks remain pending."
       ]
     },
     "post/central-limit-theorem/index.pt.md": {
@@ -167,23 +167,23 @@
         },
         "mathematics": {
           "status": "checked",
-          "note": "Checked the four display equations against the Japanese source: CLT normalization, sample-mean expectation/variance/standard error, characteristic-function expansion, and limit. Verified the Cauchy and perfectly dependent counterexamples; the claims match the classical iid finite-variance theorem."
+          "note": "Checked the four display equations against the Japanese source: CLT normalization, sample-mean expectation/variance/standard error, characteristic-function expansion, and limit. Verified the Cauchy and perfectly dependent counterexamples; the claims match the classical iid finite-variance theorem. Supplemental cross-edition check on 2026-12-19: all four displayed equations were compared across the Japanese source and 13 translations; eqs. 2–4 are identical, and eq. 1 differs only in the localized “as n tends to infinity” wording."
         },
         "code": {
           "status": "checked",
-          "note": "Compared the Python simulation syntax tree across all 13 translations; executable statements are identical. The sample generation, sample means, standard error scaling and normal density overlay match the described experiment. Code was not run."
+          "note": "Compared the Python simulation AST across all 13 translations; executable statements are identical and differences are comments only. On 2026-12-19, executed the Japanese source block with CPython, NumPy and Matplotlib using the non-interactive Agg backend; it completed successfully. The expected non-interactive plt.show warning occurred; chart appearance was not visually checked."
         },
         "links": {
           "status": "checked",
           "note": "Checked localized internal links to the Gaussian distribution, Taylor series, law of large numbers and Cauchy article; all corresponding locale targets exist. The MIT lecture and Lindeberg DOI references are present."
         }
       },
-      "summary": "Completed a full-scope AI comparison of the pt edition against the Japanese source. Confirmed meaning, terminology, mathematics, code and links. Corrected the process diagram so readers standardize sample means before the CLT normal-limit conclusion. The translation remains subject to native-editor review. Revalidated the current edition hash on 2026-12-16, including the qualified theorem scope, the iid finite-variance diagram precondition, the law-of-large-numbers comparison, and the Lindeberg bibliography entry.",
+      "summary": "Completed a full-scope AI comparison of the pt edition against the Japanese source. Confirmed meaning, terminology, mathematics, code and links. Corrected the process diagram so readers standardize sample means before the CLT normal-limit conclusion. The translation remains subject to native-editor review. Revalidated the current edition hash on 2026-12-16, including the qualified theorem scope, the iid finite-variance diagram precondition, the law-of-large-numbers comparison, and the Lindeberg bibliography entry. Supplemental validation on 2026-12-19: rechecked the four display equations across all editions, confirmed identical executable Python ASTs in all 13 translations, and ran the shared source code successfully.",
       "limitations": [
         "Reviewer was Codex (AI); a native-speaking editor has not signed off.",
-        "Code was compared statically but not executed; no Python environment/runtime check was performed.",
+        "The Python source block ran successfully under the non-interactive Agg backend; visual review of the resulting figure, article browser rendering and assistive-technology behavior remain pending.",
         "Rendered output has not yet received browser visual, screen-reader or deployed-page review.",
-        "Changes and evidence are staged on D: only; they have not been integrated into the C: workspace or published."
+        "The reviewed revisions and evidence are committed and pushed on branch codex/review-all-translations; the article has not been published, and deployed-page checks remain pending."
       ]
     },
     "post/central-limit-theorem/index.th.md": {
@@ -204,23 +204,23 @@
         },
         "mathematics": {
           "status": "checked",
-          "note": "Checked the four display equations against the Japanese source: CLT normalization, sample-mean expectation/variance/standard error, characteristic-function expansion, and limit. Verified the Cauchy and perfectly dependent counterexamples; the claims match the classical iid finite-variance theorem."
+          "note": "Checked the four display equations against the Japanese source: CLT normalization, sample-mean expectation/variance/standard error, characteristic-function expansion, and limit. Verified the Cauchy and perfectly dependent counterexamples; the claims match the classical iid finite-variance theorem. Supplemental cross-edition check on 2026-12-19: all four displayed equations were compared across the Japanese source and 13 translations; eqs. 2–4 are identical, and eq. 1 differs only in the localized “as n tends to infinity” wording."
         },
         "code": {
           "status": "checked",
-          "note": "Compared the Python simulation syntax tree across all 13 translations; executable statements are identical. The sample generation, sample means, standard error scaling and normal density overlay match the described experiment. Code was not run."
+          "note": "Compared the Python simulation AST across all 13 translations; executable statements are identical and differences are comments only. On 2026-12-19, executed the Japanese source block with CPython, NumPy and Matplotlib using the non-interactive Agg backend; it completed successfully. The expected non-interactive plt.show warning occurred; chart appearance was not visually checked."
         },
         "links": {
           "status": "checked",
           "note": "Checked localized internal links to the Gaussian distribution, Taylor series, law of large numbers and Cauchy article; all corresponding locale targets exist. The MIT lecture and Lindeberg DOI references are present."
         }
       },
-      "summary": "Completed a full-scope AI comparison of the th edition against the Japanese source. Confirmed meaning, terminology, mathematics, code and links. Corrected the process diagram so readers standardize sample means before the CLT normal-limit conclusion. The translation remains subject to native-editor review. Revalidated the current edition hash on 2026-12-16, including the qualified theorem scope, the iid finite-variance diagram precondition, the law-of-large-numbers comparison, and the Lindeberg bibliography entry.",
+      "summary": "Completed a full-scope AI comparison of the th edition against the Japanese source. Confirmed meaning, terminology, mathematics, code and links. Corrected the process diagram so readers standardize sample means before the CLT normal-limit conclusion. The translation remains subject to native-editor review. Revalidated the current edition hash on 2026-12-16, including the qualified theorem scope, the iid finite-variance diagram precondition, the law-of-large-numbers comparison, and the Lindeberg bibliography entry. Supplemental validation on 2026-12-19: rechecked the four display equations across all editions, confirmed identical executable Python ASTs in all 13 translations, and ran the shared source code successfully.",
       "limitations": [
         "Reviewer was Codex (AI); a native-speaking editor has not signed off.",
-        "Code was compared statically but not executed; no Python environment/runtime check was performed.",
+        "The Python source block ran successfully under the non-interactive Agg backend; visual review of the resulting figure, article browser rendering and assistive-technology behavior remain pending.",
         "Rendered output has not yet received browser visual, screen-reader or deployed-page review.",
-        "Changes and evidence are staged on D: only; they have not been integrated into the C: workspace or published."
+        "The reviewed revisions and evidence are committed and pushed on branch codex/review-all-translations; the article has not been published, and deployed-page checks remain pending."
       ]
     },
     "post/central-limit-theorem/index.zh-tw.md": {
@@ -241,23 +241,23 @@
         },
         "mathematics": {
           "status": "checked",
-          "note": "Checked the four display equations against the Japanese source: CLT normalization, sample-mean expectation/variance/standard error, characteristic-function expansion, and limit. Verified the Cauchy and perfectly dependent counterexamples; the claims match the classical iid finite-variance theorem."
+          "note": "Checked the four display equations against the Japanese source: CLT normalization, sample-mean expectation/variance/standard error, characteristic-function expansion, and limit. Verified the Cauchy and perfectly dependent counterexamples; the claims match the classical iid finite-variance theorem. Supplemental cross-edition check on 2026-12-19: all four displayed equations were compared across the Japanese source and 13 translations; eqs. 2–4 are identical, and eq. 1 differs only in the localized “as n tends to infinity” wording."
         },
         "code": {
           "status": "checked",
-          "note": "Compared the Python simulation syntax tree across all 13 translations; executable statements are identical. The sample generation, sample means, standard error scaling and normal density overlay match the described experiment. Code was not run."
+          "note": "Compared the Python simulation AST across all 13 translations; executable statements are identical and differences are comments only. On 2026-12-19, executed the Japanese source block with CPython, NumPy and Matplotlib using the non-interactive Agg backend; it completed successfully. The expected non-interactive plt.show warning occurred; chart appearance was not visually checked."
         },
         "links": {
           "status": "checked",
           "note": "Checked localized internal links to the Gaussian distribution, Taylor series, law of large numbers and Cauchy article; all corresponding locale targets exist. The MIT lecture and Lindeberg DOI references are present."
         }
       },
-      "summary": "Completed a full-scope AI comparison of the zh-tw edition against the Japanese source. Confirmed meaning, terminology, mathematics, code and links. Corrected the process diagram so readers standardize sample means before the CLT normal-limit conclusion. The translation remains subject to native-editor review. Revalidated the current edition hash on 2026-12-16, including the qualified theorem scope, the iid finite-variance diagram precondition, the law-of-large-numbers comparison, and the Lindeberg bibliography entry.",
+      "summary": "Completed a full-scope AI comparison of the zh-tw edition against the Japanese source. Confirmed meaning, terminology, mathematics, code and links. Corrected the process diagram so readers standardize sample means before the CLT normal-limit conclusion. The translation remains subject to native-editor review. Revalidated the current edition hash on 2026-12-16, including the qualified theorem scope, the iid finite-variance diagram precondition, the law-of-large-numbers comparison, and the Lindeberg bibliography entry. Supplemental validation on 2026-12-19: rechecked the four display equations across all editions, confirmed identical executable Python ASTs in all 13 translations, and ran the shared source code successfully.",
       "limitations": [
         "Reviewer was Codex (AI); a native-speaking editor has not signed off.",
-        "Code was compared statically but not executed; no Python environment/runtime check was performed.",
+        "The Python source block ran successfully under the non-interactive Agg backend; visual review of the resulting figure, article browser rendering and assistive-technology behavior remain pending.",
         "Rendered output has not yet received browser visual, screen-reader or deployed-page review.",
-        "Changes and evidence are staged on D: only; they have not been integrated into the C: workspace or published."
+        "The reviewed revisions and evidence are committed and pushed on branch codex/review-all-translations; the article has not been published, and deployed-page checks remain pending."
       ]
     },
     "post/central-limit-theorem/index.hi.md": {
@@ -278,23 +278,23 @@
         },
         "mathematics": {
           "status": "checked",
-          "note": "Checked the four display equations against the Japanese source: CLT normalization, sample-mean expectation/variance/standard error, characteristic-function expansion, and limit. Verified the Cauchy and perfectly dependent counterexamples; the claims match the classical iid finite-variance theorem."
+          "note": "Checked the four display equations against the Japanese source: CLT normalization, sample-mean expectation/variance/standard error, characteristic-function expansion, and limit. Verified the Cauchy and perfectly dependent counterexamples; the claims match the classical iid finite-variance theorem. Supplemental cross-edition check on 2026-12-19: all four displayed equations were compared across the Japanese source and 13 translations; eqs. 2–4 are identical, and eq. 1 differs only in the localized “as n tends to infinity” wording."
         },
         "code": {
           "status": "checked",
-          "note": "Compared the Python simulation syntax tree across all 13 translations; executable statements are identical. The sample generation, sample means, standard error scaling and normal density overlay match the described experiment. Code was not run."
+          "note": "Compared the Python simulation AST across all 13 translations; executable statements are identical and differences are comments only. On 2026-12-19, executed the Japanese source block with CPython, NumPy and Matplotlib using the non-interactive Agg backend; it completed successfully. The expected non-interactive plt.show warning occurred; chart appearance was not visually checked."
         },
         "links": {
           "status": "checked",
           "note": "Checked localized internal links to the Gaussian distribution, Taylor series, law of large numbers and Cauchy article; all corresponding locale targets exist. The MIT lecture and Lindeberg DOI references are present."
         }
       },
-      "summary": "Completed a full-scope AI comparison of the hi edition against the Japanese source. Confirmed meaning, terminology, mathematics, code and links. Corrected the process diagram so readers standardize sample means before the CLT normal-limit conclusion. The translation remains subject to native-editor review. Revalidated the current edition hash on 2026-12-16, including the qualified theorem scope, the iid finite-variance diagram precondition, the law-of-large-numbers comparison, and the Lindeberg bibliography entry.",
+      "summary": "Completed a full-scope AI comparison of the hi edition against the Japanese source. Confirmed meaning, terminology, mathematics, code and links. Corrected the process diagram so readers standardize sample means before the CLT normal-limit conclusion. The translation remains subject to native-editor review. Revalidated the current edition hash on 2026-12-16, including the qualified theorem scope, the iid finite-variance diagram precondition, the law-of-large-numbers comparison, and the Lindeberg bibliography entry. Supplemental validation on 2026-12-19: rechecked the four display equations across all editions, confirmed identical executable Python ASTs in all 13 translations, and ran the shared source code successfully.",
       "limitations": [
         "Reviewer was Codex (AI); a native-speaking editor has not signed off.",
-        "Code was compared statically but not executed; no Python environment/runtime check was performed.",
+        "The Python source block ran successfully under the non-interactive Agg backend; visual review of the resulting figure, article browser rendering and assistive-technology behavior remain pending.",
         "Rendered output has not yet received browser visual, screen-reader or deployed-page review.",
-        "Changes and evidence are staged on D: only; they have not been integrated into the C: workspace or published."
+        "The reviewed revisions and evidence are committed and pushed on branch codex/review-all-translations; the article has not been published, and deployed-page checks remain pending."
       ]
     },
     "post/central-limit-theorem/index.fr.md": {
@@ -315,23 +315,23 @@
         },
         "mathematics": {
           "status": "checked",
-          "note": "Checked the four display equations against the Japanese source: CLT normalization, sample-mean expectation/variance/standard error, characteristic-function expansion, and limit. Verified the Cauchy and perfectly dependent counterexamples; the claims match the classical iid finite-variance theorem."
+          "note": "Checked the four display equations against the Japanese source: CLT normalization, sample-mean expectation/variance/standard error, characteristic-function expansion, and limit. Verified the Cauchy and perfectly dependent counterexamples; the claims match the classical iid finite-variance theorem. Supplemental cross-edition check on 2026-12-19: all four displayed equations were compared across the Japanese source and 13 translations; eqs. 2–4 are identical, and eq. 1 differs only in the localized “as n tends to infinity” wording."
         },
         "code": {
           "status": "checked",
-          "note": "Compared the Python simulation syntax tree across all 13 translations; executable statements are identical. The sample generation, sample means, standard error scaling and normal density overlay match the described experiment. Code was not run."
+          "note": "Compared the Python simulation AST across all 13 translations; executable statements are identical and differences are comments only. On 2026-12-19, executed the Japanese source block with CPython, NumPy and Matplotlib using the non-interactive Agg backend; it completed successfully. The expected non-interactive plt.show warning occurred; chart appearance was not visually checked."
         },
         "links": {
           "status": "checked",
           "note": "Checked localized internal links to the Gaussian distribution, Taylor series, law of large numbers and Cauchy article; all corresponding locale targets exist. The MIT lecture and Lindeberg DOI references are present."
         }
       },
-      "summary": "Completed a full-scope AI comparison of the fr edition against the Japanese source. Confirmed meaning, terminology, mathematics, code and links. Corrected the process diagram so readers standardize sample means before the CLT normal-limit conclusion. The translation remains subject to native-editor review. Revalidated the current edition hash on 2026-12-16, including the qualified theorem scope, the iid finite-variance diagram precondition, the law-of-large-numbers comparison, and the Lindeberg bibliography entry.",
+      "summary": "Completed a full-scope AI comparison of the fr edition against the Japanese source. Confirmed meaning, terminology, mathematics, code and links. Corrected the process diagram so readers standardize sample means before the CLT normal-limit conclusion. The translation remains subject to native-editor review. Revalidated the current edition hash on 2026-12-16, including the qualified theorem scope, the iid finite-variance diagram precondition, the law-of-large-numbers comparison, and the Lindeberg bibliography entry. Supplemental validation on 2026-12-19: rechecked the four display equations across all editions, confirmed identical executable Python ASTs in all 13 translations, and ran the shared source code successfully.",
       "limitations": [
         "Reviewer was Codex (AI); a native-speaking editor has not signed off.",
-        "Code was compared statically but not executed; no Python environment/runtime check was performed.",
+        "The Python source block ran successfully under the non-interactive Agg backend; visual review of the resulting figure, article browser rendering and assistive-technology behavior remain pending.",
         "Rendered output has not yet received browser visual, screen-reader or deployed-page review.",
-        "Changes and evidence are staged on D: only; they have not been integrated into the C: workspace or published."
+        "The reviewed revisions and evidence are committed and pushed on branch codex/review-all-translations; the article has not been published, and deployed-page checks remain pending."
       ]
     },
     "post/central-limit-theorem/index.de.md": {
@@ -352,23 +352,23 @@
         },
         "mathematics": {
           "status": "checked",
-          "note": "Checked the four display equations against the Japanese source: CLT normalization, sample-mean expectation/variance/standard error, characteristic-function expansion, and limit. Verified the Cauchy and perfectly dependent counterexamples; the claims match the classical iid finite-variance theorem."
+          "note": "Checked the four display equations against the Japanese source: CLT normalization, sample-mean expectation/variance/standard error, characteristic-function expansion, and limit. Verified the Cauchy and perfectly dependent counterexamples; the claims match the classical iid finite-variance theorem. Supplemental cross-edition check on 2026-12-19: all four displayed equations were compared across the Japanese source and 13 translations; eqs. 2–4 are identical, and eq. 1 differs only in the localized “as n tends to infinity” wording."
         },
         "code": {
           "status": "checked",
-          "note": "Compared the Python simulation syntax tree across all 13 translations; executable statements are identical. The sample generation, sample means, standard error scaling and normal density overlay match the described experiment. Code was not run."
+          "note": "Compared the Python simulation AST across all 13 translations; executable statements are identical and differences are comments only. On 2026-12-19, executed the Japanese source block with CPython, NumPy and Matplotlib using the non-interactive Agg backend; it completed successfully. The expected non-interactive plt.show warning occurred; chart appearance was not visually checked."
         },
         "links": {
           "status": "checked",
           "note": "Checked localized internal links to the Gaussian distribution, Taylor series, law of large numbers and Cauchy article; all corresponding locale targets exist. The MIT lecture and Lindeberg DOI references are present."
         }
       },
-      "summary": "Completed a full-scope AI comparison of the de edition against the Japanese source. Confirmed meaning, terminology, mathematics, code and links. Corrected the process diagram so readers standardize sample means before the CLT normal-limit conclusion. The translation remains subject to native-editor review. Revalidated the current edition hash on 2026-12-16, including the qualified theorem scope, the iid finite-variance diagram precondition, the law-of-large-numbers comparison, and the Lindeberg bibliography entry.",
+      "summary": "Completed a full-scope AI comparison of the de edition against the Japanese source. Confirmed meaning, terminology, mathematics, code and links. Corrected the process diagram so readers standardize sample means before the CLT normal-limit conclusion. The translation remains subject to native-editor review. Revalidated the current edition hash on 2026-12-16, including the qualified theorem scope, the iid finite-variance diagram precondition, the law-of-large-numbers comparison, and the Lindeberg bibliography entry. Supplemental validation on 2026-12-19: rechecked the four display equations across all editions, confirmed identical executable Python ASTs in all 13 translations, and ran the shared source code successfully.",
       "limitations": [
         "Reviewer was Codex (AI); a native-speaking editor has not signed off.",
-        "Code was compared statically but not executed; no Python environment/runtime check was performed.",
+        "The Python source block ran successfully under the non-interactive Agg backend; visual review of the resulting figure, article browser rendering and assistive-technology behavior remain pending.",
         "Rendered output has not yet received browser visual, screen-reader or deployed-page review.",
-        "Changes and evidence are staged on D: only; they have not been integrated into the C: workspace or published."
+        "The reviewed revisions and evidence are committed and pushed on branch codex/review-all-translations; the article has not been published, and deployed-page checks remain pending."
       ]
     },
     "post/central-limit-theorem/index.ar.md": {
@@ -389,23 +389,23 @@
         },
         "mathematics": {
           "status": "checked",
-          "note": "Checked the four display equations against the Japanese source: CLT normalization, sample-mean expectation/variance/standard error, characteristic-function expansion, and limit. Verified the Cauchy and perfectly dependent counterexamples; the claims match the classical iid finite-variance theorem."
+          "note": "Checked the four display equations against the Japanese source: CLT normalization, sample-mean expectation/variance/standard error, characteristic-function expansion, and limit. Verified the Cauchy and perfectly dependent counterexamples; the claims match the classical iid finite-variance theorem. Supplemental cross-edition check on 2026-12-19: all four displayed equations were compared across the Japanese source and 13 translations; eqs. 2–4 are identical, and eq. 1 differs only in the localized “as n tends to infinity” wording."
         },
         "code": {
           "status": "checked",
-          "note": "Compared the Python simulation syntax tree across all 13 translations; executable statements are identical. The sample generation, sample means, standard error scaling and normal density overlay match the described experiment. Code was not run."
+          "note": "Compared the Python simulation AST across all 13 translations; executable statements are identical and differences are comments only. On 2026-12-19, executed the Japanese source block with CPython, NumPy and Matplotlib using the non-interactive Agg backend; it completed successfully. The expected non-interactive plt.show warning occurred; chart appearance was not visually checked."
         },
         "links": {
           "status": "checked",
           "note": "Checked localized internal links to the Gaussian distribution, Taylor series, law of large numbers and Cauchy article; all corresponding locale targets exist. The MIT lecture and Lindeberg DOI references are present."
         }
       },
-      "summary": "Completed a full-scope AI comparison of the ar edition against the Japanese source. Confirmed meaning, terminology, mathematics, code and links. Corrected the process diagram so readers standardize sample means before the CLT normal-limit conclusion. The translation remains subject to native-editor review. Revalidated the current edition hash on 2026-12-16, including the qualified theorem scope, the iid finite-variance diagram precondition, the law-of-large-numbers comparison, and the Lindeberg bibliography entry.",
+      "summary": "Completed a full-scope AI comparison of the ar edition against the Japanese source. Confirmed meaning, terminology, mathematics, code and links. Corrected the process diagram so readers standardize sample means before the CLT normal-limit conclusion. The translation remains subject to native-editor review. Revalidated the current edition hash on 2026-12-16, including the qualified theorem scope, the iid finite-variance diagram precondition, the law-of-large-numbers comparison, and the Lindeberg bibliography entry. Supplemental validation on 2026-12-19: rechecked the four display equations across all editions, confirmed identical executable Python ASTs in all 13 translations, and ran the shared source code successfully.",
       "limitations": [
         "Reviewer was Codex (AI); a native-speaking editor has not signed off.",
-        "Code was compared statically but not executed; no Python environment/runtime check was performed.",
+        "The Python source block ran successfully under the non-interactive Agg backend; visual review of the resulting figure, article browser rendering and assistive-technology behavior remain pending.",
         "Rendered output has not yet received browser visual, screen-reader or deployed-page review.",
-        "Changes and evidence are staged on D: only; they have not been integrated into the C: workspace or published."
+        "The reviewed revisions and evidence are committed and pushed on branch codex/review-all-translations; the article has not been published, and deployed-page checks remain pending."
       ]
     },
     "post/central-limit-theorem/index.ru.md": {
@@ -426,23 +426,23 @@
         },
         "mathematics": {
           "status": "checked",
-          "note": "Checked the four display equations against the Japanese source: CLT normalization, sample-mean expectation/variance/standard error, characteristic-function expansion, and limit. Verified the Cauchy and perfectly dependent counterexamples; the claims match the classical iid finite-variance theorem."
+          "note": "Checked the four display equations against the Japanese source: CLT normalization, sample-mean expectation/variance/standard error, characteristic-function expansion, and limit. Verified the Cauchy and perfectly dependent counterexamples; the claims match the classical iid finite-variance theorem. Supplemental cross-edition check on 2026-12-19: all four displayed equations were compared across the Japanese source and 13 translations; eqs. 2–4 are identical, and eq. 1 differs only in the localized “as n tends to infinity” wording."
         },
         "code": {
           "status": "checked",
-          "note": "Compared the Python simulation syntax tree across all 13 translations; executable statements are identical. The sample generation, sample means, standard error scaling and normal density overlay match the described experiment. Code was not run."
+          "note": "Compared the Python simulation AST across all 13 translations; executable statements are identical and differences are comments only. On 2026-12-19, executed the Japanese source block with CPython, NumPy and Matplotlib using the non-interactive Agg backend; it completed successfully. The expected non-interactive plt.show warning occurred; chart appearance was not visually checked."
         },
         "links": {
           "status": "checked",
           "note": "Checked localized internal links to the Gaussian distribution, Taylor series, law of large numbers and Cauchy article; all corresponding locale targets exist. The MIT lecture and Lindeberg DOI references are present."
         }
       },
-      "summary": "Completed a full-scope AI comparison of the ru edition against the Japanese source. Confirmed meaning, terminology, mathematics, code and links. Corrected the process diagram so readers standardize sample means before the CLT normal-limit conclusion. The translation remains subject to native-editor review. Revalidated the current edition hash on 2026-12-16, including the qualified theorem scope, the iid finite-variance diagram precondition, the law-of-large-numbers comparison, and the Lindeberg bibliography entry.",
+      "summary": "Completed a full-scope AI comparison of the ru edition against the Japanese source. Confirmed meaning, terminology, mathematics, code and links. Corrected the process diagram so readers standardize sample means before the CLT normal-limit conclusion. The translation remains subject to native-editor review. Revalidated the current edition hash on 2026-12-16, including the qualified theorem scope, the iid finite-variance diagram precondition, the law-of-large-numbers comparison, and the Lindeberg bibliography entry. Supplemental validation on 2026-12-19: rechecked the four display equations across all editions, confirmed identical executable Python ASTs in all 13 translations, and ran the shared source code successfully.",
       "limitations": [
         "Reviewer was Codex (AI); a native-speaking editor has not signed off.",
-        "Code was compared statically but not executed; no Python environment/runtime check was performed.",
+        "The Python source block ran successfully under the non-interactive Agg backend; visual review of the resulting figure, article browser rendering and assistive-technology behavior remain pending.",
         "Rendered output has not yet received browser visual, screen-reader or deployed-page review.",
-        "Changes and evidence are staged on D: only; they have not been integrated into the C: workspace or published."
+        "The reviewed revisions and evidence are committed and pushed on branch codex/review-all-translations; the article has not been published, and deployed-page checks remain pending."
       ]
     },
     "post/central-limit-theorem/index.id.md": {
@@ -463,23 +463,23 @@
         },
         "mathematics": {
           "status": "checked",
-          "note": "Checked the four display equations against the Japanese source: CLT normalization, sample-mean expectation/variance/standard error, characteristic-function expansion, and limit. Verified the Cauchy and perfectly dependent counterexamples; the claims match the classical iid finite-variance theorem."
+          "note": "Checked the four display equations against the Japanese source: CLT normalization, sample-mean expectation/variance/standard error, characteristic-function expansion, and limit. Verified the Cauchy and perfectly dependent counterexamples; the claims match the classical iid finite-variance theorem. Supplemental cross-edition check on 2026-12-19: all four displayed equations were compared across the Japanese source and 13 translations; eqs. 2–4 are identical, and eq. 1 differs only in the localized “as n tends to infinity” wording."
         },
         "code": {
           "status": "checked",
-          "note": "Compared the Python simulation syntax tree across all 13 translations; executable statements are identical. The sample generation, sample means, standard error scaling and normal density overlay match the described experiment. Code was not run."
+          "note": "Compared the Python simulation AST across all 13 translations; executable statements are identical and differences are comments only. On 2026-12-19, executed the Japanese source block with CPython, NumPy and Matplotlib using the non-interactive Agg backend; it completed successfully. The expected non-interactive plt.show warning occurred; chart appearance was not visually checked."
         },
         "links": {
           "status": "checked",
           "note": "Checked localized internal links to the Gaussian distribution, Taylor series, law of large numbers and Cauchy article; all corresponding locale targets exist. The MIT lecture and Lindeberg DOI references are present."
         }
       },
-      "summary": "Completed a full-scope AI comparison of the id edition against the Japanese source. Confirmed meaning, terminology, mathematics, code and links. Corrected the process diagram so readers standardize sample means before the CLT normal-limit conclusion. The translation remains subject to native-editor review. Revalidated the current edition hash on 2026-12-16, including the qualified theorem scope, the iid finite-variance diagram precondition, the law-of-large-numbers comparison, and the Lindeberg bibliography entry.",
+      "summary": "Completed a full-scope AI comparison of the id edition against the Japanese source. Confirmed meaning, terminology, mathematics, code and links. Corrected the process diagram so readers standardize sample means before the CLT normal-limit conclusion. The translation remains subject to native-editor review. Revalidated the current edition hash on 2026-12-16, including the qualified theorem scope, the iid finite-variance diagram precondition, the law-of-large-numbers comparison, and the Lindeberg bibliography entry. Supplemental validation on 2026-12-19: rechecked the four display equations across all editions, confirmed identical executable Python ASTs in all 13 translations, and ran the shared source code successfully.",
       "limitations": [
         "Reviewer was Codex (AI); a native-speaking editor has not signed off.",
-        "Code was compared statically but not executed; no Python environment/runtime check was performed.",
+        "The Python source block ran successfully under the non-interactive Agg backend; visual review of the resulting figure, article browser rendering and assistive-technology behavior remain pending.",
         "Rendered output has not yet received browser visual, screen-reader or deployed-page review.",
-        "Changes and evidence are staged on D: only; they have not been integrated into the C: workspace or published."
+        "The reviewed revisions and evidence are committed and pushed on branch codex/review-all-translations; the article has not been published, and deployed-page checks remain pending."
       ]
     }
   },
