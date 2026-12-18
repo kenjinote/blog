@@ -1,0 +1,127 @@
+{
+  "version": 1,
+  "article": "post/2つの封筒のパラドックス",
+  "updatedAt": "2026-12-19",
+  "reviewer": "Codex (AI)",
+  "status": "english_review_complete_article_scope_incomplete",
+  "source": {
+    "file": "post/2つの封筒のパラドックス/index.md",
+    "hash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+    "editions": 1
+  },
+  "structuralAudit": {
+    "method": "Compared top-level sections and checked every English section against the Japanese source; all checks are article/language scoped.",
+    "sourceTopLevelSections": 9,
+    "translationTopLevelSections": {
+      "en": 9
+    },
+    "findings": [
+      "All 12 translations have nine top-level sections, but only English has been reviewed in this pass; the other 11 translations remain unreviewed."
+    ]
+  },
+  "sectionReviews": {
+    "section1_en": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "English section 1 compared with Japanese: envelope-selection mechanism, positive finite realized amounts, fair coin independent of contents, and distinction between realized amount and finite mean.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "ddfa92c7410d730faf52017272f67828cc533640604bca83a19fb86b5573d870"
+    },
+    "section2_en": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "English section 2 checked against Japanese: tempting 25% calculation, unsupported equal posterior probabilities, reasoning-cycle diagram, and explanation of the actual conditioning error.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "ddfa92c7410d730faf52017272f67828cc533640604bca83a19fb86b5573d870"
+    },
+    "section3_en": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "English section 3 compared with Japanese: symmetry before opening, equality of X/Y distributions, finite-mean consequence, and limitation when expectations are infinite.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "ddfa92c7410d730faf52017272f67828cc533640604bca83a19fb86b5573d870"
+    },
+    "section4_en": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "English section 4 checked against Japanese and Bayes rule: discrete prior masses, support convention, q(x) posterior, conditional-switch gain formula, and denominator/support conditions.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "ddfa92c7410d730faf52017272f67828cc533640604bca83a19fb86b5573d870"
+    },
+    "section5_en": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "English section 5 checked against Japanese: 5,000/10,000-yen prior, conditional probabilities and 12,500 expected other amount, full observation probabilities, zero unconditional gain, and finite-budget prior counterexample.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "ddfa92c7410d730faf52017272f67828cc533640604bca83a19fb86b5573d870"
+    },
+    "section6_en": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "English section 6 checked against Japanese and MIT conditional-expectation recitation: integrability under a finite mean and the zero expected conditional switching gain.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "ddfa92c7410d730faf52017272f67828cc533640604bca83a19fb86b5573d870"
+    },
+    "section7_en": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "English section 7 checked against Broome’s original paper: normalized geometric prior, infinite mean, 2/5 posterior, positive conditional gain at every supported observation, positive/negative parts both infinite, and the distinction between nonnegative total expectation and undefined signed expectation.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "ddfa92c7410d730faf52017272f67828cc533640604bca83a19fb86b5573d870"
+    },
+    "section8_en": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "English section 8 checked against Broome’s derivation: continuous change-of-variables factor, conditional density formula, density normalization/infinite mean, and q(x)>1/3 result.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "ddfa92c7410d730faf52017272f67828cc533640604bca83a19fb86b5573d870"
+    },
+    "section9_en": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "English section 9 checked against Japanese: reciprocal switching ratios are dependent, two switches return to original amount, observed amounts remove the uncertainty, and decision-theory conclusion is appropriately limited.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "ddfa92c7410d730faf52017272f67828cc533640604bca83a19fb86b5573d870"
+    }
+  },
+  "translations": {
+    "post/2つの封筒のパラドックス/index.en.md": {
+      "status": "scope_incomplete",
+      "note": "English sections 1–9 compared against Japanese. Other 11 translations remain unreviewed; article-only build passed. No native-language sign-off, visual diagram review, full-site build, or deployment verification."
+    }
+  },
+  "build": {
+    "command": "hugo --contentDir .tmp/envelopes-review-20261219/content --destination .tmp/envelopes-review-20261219/public",
+    "hugoVersion": "v0.139.0 extended",
+    "exitCode": 0,
+    "generatedLocalizedArticlePages": 13,
+    "renderedChecks": "Article-only Hugo build generated the English route and localized article routes. Inspected English HTML for the conditional-probability discussion, infinite-mean prior, variable-change section, and two Mermaid blocks. No browser visual review.",
+    "warnings": [
+      "Article-only build warns about missing search, archives, and JSON home layouts.",
+      "Portuguese theme translation warnings remain.",
+      "Full-site build and deployed-page verification not performed."
+    ]
+  },
+  "integration": {
+    "status": "review_branch_unpublished",
+    "note": "The English review evidence is committed only after review; production publication and deployed checks remain pending."
+  },
+  "publication": {
+    "status": "not_published",
+    "postPublicationChecks": "Pending publication and verification of deployed localized pages."
+  },
+  "remaining": [
+    "Review the other 11 translations against the Japanese source and record each locale separately; do not mark them reviewed until completed.",
+    "Obtain native-language review where available and visually inspect both Mermaid diagrams.",
+    "Run full-site integration checks and verify published pages and links."
+  ]
+}

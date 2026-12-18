@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/2つの封筒のパラドックス/index.en.md": {
+      "source": "post/2つの封筒のパラドックス/index.md",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "ddfa92c7410d730faf52017272f67828cc533640604bca83a19fb86b5573d870",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all nine English sections with Japanese. Conditional-probability models, finite/infinite mean distinction, discrete and continuous counterexamples, and decision-theory qualifications agree. Eleven other translations remain unreviewed."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked prior distribution, conditional expectation, support, integrability, positive/negative parts, continuous density, and switching-ratio terminology."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Recalculated q(x), the 12,500-yen conditional expectation, the zero unconditional gain, geometric normalization/infinite mean, 2/5 posterior and 11x/10 conditional mean, both-infinite signed parts, and the density change-of-variables factor."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code blocks. The two Mermaid diagrams were inspected against surrounding claims and checked in generated HTML; no browser visual rendering."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the Oxford-hosted Broome PDF for the discrete/continuous examples, MIT course PDF for total expectation, Berkeley course page, and localized English internal Bayes and St. Petersburg links. Deployed links remain unchecked."
+        }
+      },
+      "summary": "AI review of all nine English sections against Japanese. No translation defect requiring an English text edit was found. Checked the discrete and continuous Bayes calculations, infinite-mean examples, Mermaid diagram claims, and linked references. Scope remains incomplete because 11 translations and publication-level checks remain.",
+      "limitations": [
+        "AI reviewer; no native-English editor sign-off.",
+        "Mermaid diagrams checked statically and in generated HTML, not visually in a browser.",
+        "No full-site build, accessibility review, or deployed-page check.",
+        "The other 11 translations of this article remain unreviewed."
+      ],
+      "referencesChecked": [
+        "John Broome, “The Two-Envelope Paradox,” Analysis 55(1), 1995, pp. 6–11 (Oxford/JSTOR archive): https://users.ox.ac.uk/~sfop0060/pdf/Two%20envelope%20paradox.pdf",
+        "MIT 6.436J/15.085J, Fundamentals of Probability, Recitation 3, total expectation theorem: https://ocw.mit.edu/courses/6-436j-fundamentals-of-probability-fall-2018/c1ab69cb198badcebee42d5880784439_MIT6_436JF18_rec3.pdf",
+        "Will Fithian, Measure Theory Basics: https://www.stat.berkeley.edu/~wfithian/courses/stat210a/measure-theory-basics.html",
+        "Internal English Bayes theorem page: https://kenji.blog/en/p/bayes-theorem/",
+        "Internal English St. Petersburg paradox page: https://kenji.blog/en/p/st-petersburg-paradox/"
+      ]
+    }
+  }
+}
