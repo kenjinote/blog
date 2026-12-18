@@ -3,7 +3,7 @@
   "article": "post/galois",
   "updatedAt": "2026-12-19",
   "reviewer": "Codex (AI)",
-  "status": "partial_review_incomplete_scope",
+  "status": "all_translation_comparisons_complete_integration_pending",
   "source": {
     "file": "post/galois/index.md",
     "hash": "d11713e6a131913d3d536372bfeb5c0ac64071b0c45e243765d535c419c37d25",
@@ -168,14 +168,14 @@
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "sourceHash": "d11713e6a131913d3d536372bfeb5c0ac64071b0c45e243765d535c419c37d25",
-      "translationHash": "b2571eb4670b43f9d460a8075f8edde8e00f87f1bc7503bddeda7f1cf01f7cba",
-      "status": "scope_incomplete",
+      "translationHash": "7040fa1ac6619103165132909a1a12b222bc413432be5c07cd00a1a2815e72d7",
+      "status": "reviewed",
       "checks": {
-        "meaning": "targeted_checked",
-        "terminology": "targeted_checked",
-        "mathematics": "targeted_checked",
-        "code": "not_applicable",
-        "links": "targeted_checked"
+        "meaning": "checked",
+        "terminology": "checked",
+        "mathematics": "checked",
+        "code": "checked",
+        "links": "checked"
       }
     }
   },
@@ -193,7 +193,8 @@
     "Korean edition received a full sentence-by-sentence comparison across all 44 Markdown body blocks; seven linked Korean article routes were generated in a targeted Hugo build.",
     "Portuguese edition received a full sentence-by-sentence comparison across all 44 Markdown body blocks; seven linked Portuguese article routes were generated in a targeted Hugo build.",
     "Russian edition received a full sentence-by-sentence comparison across all 44 Markdown body blocks; seven linked Russian article routes were generated in a targeted Hugo build.",
-    "Simplified Chinese edition received a full sentence-by-sentence comparison across all 44 Markdown body blocks; seven linked Simplified Chinese article routes were generated in a targeted Hugo build."
+    "Simplified Chinese edition received a full sentence-by-sentence comparison across all 44 Markdown body blocks; seven linked Simplified Chinese article routes were generated in a targeted Hugo build.",
+    "Traditional Chinese edition received a full sentence-by-sentence comparison across all 44 Markdown body blocks; seven linked Traditional Chinese article routes were generated in a targeted Hugo build."
   ],
   "remainingLanguages": [],
   "remaining": [
@@ -201,11 +202,10 @@
     "Validate the Mermaid graph with a renderer and check Arabic RTL/browser presentation.",
     "Audit all external and site-wide links in all editions.",
     "Run resource-bounded full-site integration and, after an authorized release, deployed-page checks.",
-    "Verify all remaining historical claims and external links; render the Mermaid diagram and check RTL/browser presentation.",
-    "Complete a sentence-by-sentence Traditional Chinese-to-Japanese comparison and verify remaining historical details and external links."
+    "Verify all remaining historical claims and external links; render the Mermaid diagram and check RTL/browser presentation."
   ],
   "integration": {
-    "status": "full_article_comparisons_and_targeted_link_bundle_builds_passed_for_english_german_spanish_french_hindi_arabic_indonesian_korean_portuguese_russian_and_simplified_chinese; traditional Chinese and full-site integration checks remain"
+    "status": "full_article_comparisons_and_targeted_link_bundle_builds_passed_for_all_12_translated_editions; independent source checks, Mermaid rendering, comprehensive external/site-wide link audit, and full-site integration remain"
   },
   "publication": {
     "status": "not_published",

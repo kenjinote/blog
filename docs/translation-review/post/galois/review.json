@@ -819,38 +819,38 @@
     "post/galois/index.zh-tw.md": {
       "source": "post/galois/index.md",
       "sourceHash": "d11713e6a131913d3d536372bfeb5c0ac64071b0c45e243765d535c419c37d25",
-      "translationHash": "b2571eb4670b43f9d460a8075f8edde8e00f87f1bc7503bddeda7f1cf01f7cba",
+      "translationHash": "7040fa1ac6619103165132909a1a12b222bc413432be5c07cd00a1a2815e72d7",
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "針對日文原文與繁體中文版進行重點對照，修正考試時間線、父親自殺背景、論文投稿經過、決鬥的不確定性、手稿邊註故事、遺言軼事，以及一般多項式結論的適用範圍。全文逐句核對尚未完成。"
+          "note": "Completed a sentence-by-sentence comparison of all 44 Markdown body blocks with the Japanese source. Corrected the examination chronology and family context, Academy submission and review history, duel participants and uncertainty, manuscript-margin legend, and final-words anecdote."
         },
         "terminology": {
           "status": "checked",
-          "note": "核對根式可解、特徵為零的域、分裂域、有限伽羅瓦擴張、伽羅瓦對應和一般多項式等術語；其他段落仍待核查。"
+          "note": "Checked Traditional Chinese mathematical and historical terminology throughout, including 域, 群, 伽羅瓦對應, 分裂域, 有限伽羅瓦擴張, 根式可解性, and 一般多項式."
         },
         "mathematics": {
           "status": "checked",
-          "note": "核對特徵零下的可解性判準、含 Gal(L/M) 的有限伽羅瓦對應、一般多項式與特定多項式的區別，以及 S5 不可解。"
+          "note": "Compared mathematical explanations and formulas with the source; checked finite Galois correspondence with Gal(L/M) and reversed inclusion, the characteristic-zero criterion, and the generic S_n versus specific-polynomial subgroup distinction."
         },
         "code": {
-          "status": "not_applicable",
-          "note": "No executable code appears. The Mermaid correspondence diagram is present but has not been parsed or visually rendered."
+          "status": "checked",
+          "note": "There is no executable source code. Compared Mermaid diagram text, nodes, and arrow relationships with the Japanese source; Hugo generated the page, but the diagram was not independently rendered."
         },
         "links": {
           "status": "checked",
-          "note": "定向 Hugo 建置生成通往伽羅瓦、伽羅瓦理論、勒讓德、柯西、阿貝爾、劉維爾及群環域的七個繁體中文頁面。全站 /author/、/zh-tw/privacy/ 路徑和外部 URL 未稽核。"
+          "note": "Audited all article links. The seven unique Traditional Chinese routes for Galois, Galois theory, Legendre, Cauchy, Abel, Liouville, and groups/rings/fields were generated in the targeted Hugo build. Site-wide navigation and external URLs were outside this check."
         }
       },
-      "summary": "AI 部分校閱：在日文原文與繁體中文版中修正已查證的歷史過度陳述及主要數學條件，並檢查主要繁體中文文章路徑。全文校閱尚未完成。",
+      "summary": "Full AI sentence-by-sentence comparison of the Traditional Chinese translation with the Japanese source across all 44 Markdown body blocks. Corrected historical wording, checked mathematical terminology and scope, compared diagram structure, and verified all linked article routes in a targeted Hugo build.",
       "limitations": [
-        "校閱者為 Codex（AI）；尚無繁體中文母語編輯確認。",
-        "僅核對重點段落；全文逐句比對仍未完成。",
-        "其他歷史細節及外部 URL 尚未查證。",
-        "Mermaid 圖尚未解析或視覺渲染；未執行全站建置或發布後頁面檢查。"
+        "Reviewer was Codex (AI); no native Traditional Chinese editor has signed off.",
+        "Historical claims outside corrected passages were checked for translation fidelity but not all independently re-researched.",
+        "The Mermaid diagram was compared structurally but not rendered by a Mermaid renderer.",
+        "No full-site build or deployed-page review was performed; site-wide navigation and external links were outside the targeted route check."
       ],
       "sources": [
         {
@@ -883,10 +883,10 @@
           "/zh-tw/p/liouville/",
           "/zh-tw/p/groups-rings-and-fields/"
         ],
-        "renderedChecks": "伽羅瓦文章及其連結的七個繁體中文文章路徑均已生成。建置成功；部分文章建置缺少版型，以及葡萄牙語介面翻譯警告。",
+        "renderedChecks": "All seven unique linked Traditional Chinese article routes were generated. Rendered Galois HTML contains the inclusion-reversing correspondence, named duel participant, revised 1831 manuscript chronology, and linked Galois theory page.",
         "warnings": [
-          "僅建置部分文章時，search/archive/JSON 首頁版型缺失，並提示葡萄牙語介面字串未翻譯。",
-          "全站 /author/ 和 /zh-tw/privacy/ 路徑不在本次建置範圍。未進行 Mermaid 視覺檢查、全站建置或發布後檢查。"
+          "Article-only build warns about absent search/archive/JSON home layouts and untranslated Portuguese UI strings.",
+          "Site-wide routes were outside the targeted bundle. The Mermaid diagram was not independently rendered; no full-site or deployed-page review was performed."
         ]
       }
     }
