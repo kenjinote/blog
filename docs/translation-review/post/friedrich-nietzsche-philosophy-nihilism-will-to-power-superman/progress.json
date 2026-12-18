@@ -43,7 +43,8 @@
       "Korean recurrence wording now specifies the same events returning in the same sequence.",
       "Added Korean source topics absent from the edition: Apollonian/Dionysian art, the eight major works, twentieth-century reception, and a distinct contemporary chapter.",
       "Portuguese introduction, slave-morality, will-to-power, and eternal-recurrence wording were corrected; source topics on artistic drives, major works, reception, and contemporary relevance were added.",
-      "Simplified Chinese introduction, slave-morality, and perspectivism claims were narrowed; the child metamorphosis was clarified, and source topics on artistic drives, major works, reception, and contemporary relevance were added."
+      "Simplified Chinese introduction, slave-morality, and perspectivism claims were narrowed; the child metamorphosis was clarified, and source topics on artistic drives, major works, reception, and contemporary relevance were added.",
+      "Traditional Chinese introduction, slave-morality, and perspectivism claims were narrowed; the child metamorphosis was clarified, and source topics on artistic drives, major works, reception, and contemporary relevance were added."
     ],
     "translations": {
       "ar": "scope_incomplete",
@@ -57,7 +58,7 @@
       "pt": "scope_incomplete",
       "ru": "scope_incomplete",
       "zh-cn": "scope_incomplete",
-      "zh-tw": "unreviewed"
+      "zh-tw": "scope_incomplete"
     }
   },
   "completedWork": [
@@ -80,14 +81,15 @@
     "Added Indonesian coverage corresponding to source chapters 7 and 8 and aligned chapters 9 and 10.",
     "Clarified Korean eternal-recurrence terminology and added source-aligned chapters 7–10.",
     "Corrected Portuguese semantic issues and added source-aligned chapters 7–10; recorded a targeted review against exact source and translation hashes.",
-    "Corrected Simplified Chinese semantic issues and added source-aligned chapters 7–10; recorded a targeted review against exact source and translation hashes."
+    "Corrected Simplified Chinese semantic issues and added source-aligned chapters 7–10; recorded a targeted review against exact source and translation hashes.",
+    "Corrected Traditional Chinese semantic issues and added source-aligned chapters 7–10; recorded a targeted review against exact source and translation hashes."
   ],
   "build": {
     "command": "hugo --contentDir .tmp/nietzsche-review-20261217/content --destination .tmp/nietzsche-review-20261217/public --minify",
     "hugoVersion": "v0.139.0 extended",
     "exitCode": 0,
     "generatedTranslatedArticlePages": 12,
-    "renderedChecks": "English, German, Spanish, French, Russian, Arabic, Hindi, Indonesian, Korean, Portuguese, and Simplified Chinese pages were generated and checked for additions/corrections.",
+    "renderedChecks": "English, German, Spanish, French, Russian, Arabic, Hindi, Indonesian, Korean, Portuguese, Simplified Chinese, and Traditional Chinese pages were generated and checked for additions/corrections.",
     "limitations": [
       "Japanese output uses the unprefixed route; 12 translated routes were generated.",
       "Article-only build warns about absent search/archive/JSON home layouts.",
@@ -117,6 +119,7 @@
     "Complete a full sentence-level comparison of the Indonesian edition and verify its Mermaid diagram.",
     "Complete a full sentence-level comparison of the Korean edition and verify its Mermaid diagrams.",
     "Complete a full sentence-level comparison of the Portuguese edition and verify its Mermaid diagram.",
-    "Complete a full sentence-level comparison of the Simplified Chinese edition and verify its Mermaid diagram."
+    "Complete a full sentence-level comparison of the Simplified Chinese edition and verify its Mermaid diagram.",
+    "Complete a full sentence-level comparison of the Traditional Chinese edition and verify its Mermaid diagram."
   ]
 }
