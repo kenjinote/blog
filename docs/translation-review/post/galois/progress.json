@@ -121,6 +121,20 @@
         "code": "not_applicable",
         "links": "targeted_checked"
       }
+    },
+    "post/galois/index.pt.md": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "d11713e6a131913d3d536372bfeb5c0ac64071b0c45e243765d535c419c37d25",
+      "translationHash": "05a6b1f01c5a6adcb2e7e132324d49ee7a47a0f4568fb29a833f68251d336053",
+      "status": "scope_incomplete",
+      "checks": {
+        "meaning": "targeted_checked",
+        "terminology": "targeted_checked",
+        "mathematics": "targeted_checked",
+        "code": "not_applicable",
+        "links": "targeted_checked"
+      }
     }
   },
   "findings": [
@@ -133,7 +147,6 @@
     "English edition received the same historical and mathematical scope corrections as the Arabic edition; seven linked English article routes were generated and checked."
   ],
   "remainingLanguages": [
-    "pt",
     "ru",
     "zh-cn",
     "zh-tw"
@@ -150,10 +163,11 @@
     "Complete a sentence-by-sentence French-to-Japanese comparison and verify remaining historical details and external links.",
     "Complete a sentence-by-sentence Hindi-to-Japanese comparison and verify remaining historical details and external links.",
     "Complete a sentence-by-sentence Indonesian-to-Japanese comparison and verify remaining historical details and external links.",
-    "Complete a sentence-by-sentence Korean-to-Japanese comparison and verify remaining historical details and external links."
+    "Complete a sentence-by-sentence Korean-to-Japanese comparison and verify remaining historical details and external links.",
+    "Complete a sentence-by-sentence Portuguese-to-Japanese comparison and verify remaining historical details and external links."
   ],
   "integration": {
-    "status": "targeted_arabic_english_german_spanish_french_hindi_indonesian_and_korean_article_link_bundle_builds_passed"
+    "status": "targeted_arabic_english_german_spanish_french_hindi_indonesian_korean_and_portuguese_article_link_bundle_builds_passed"
   },
   "publication": {
     "status": "not_published",

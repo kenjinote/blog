@@ -8,7 +8,7 @@ categories: ["mathematics", "biography"]
 tags: ["Teoria de Galois", "Álgebra", "Teoria dos grupos", "História"]
 ---
 
-Na história da matemática, poucos tiveram uma vida tão dramática e trágica quanto [Évariste Galois](https://kenji.blog/pt/p/galois/) (1811-1832). Este jovem francês, que perdeu a vida em um duelo na tenra idade de 20 anos, lançou as bases de uma magnífica teoria que mudaria fundamentalmente a matemática posterior em uma carta escrita na véspera de sua morte. Neste artigo, mergulhamos profundamente na vida turbulenta de Galois e no seu maior legado, a **[Teoria de Galois](https://kenji.blog/pt/p/galois-theory/)**.
+Na história da matemática, poucos tiveram uma vida tão dramática e trágica quanto [Évariste Galois](https://kenji.blog/pt/p/galois/) (1811–1832). Esse jovem francês morreu em um duelo aos 20 anos. Em uma carta escrita na noite anterior ao duelo, ele resumiu ideias matemáticas nas quais já trabalhava e que mais tarde integrariam a teoria que leva seu nome. Neste artigo, examinamos sua vida turbulenta e seu maior legado, a **Teoria de Galois**.
 
 ## 1. Uma vida turbulenta: Paixão e frustração
 
@@ -22,7 +22,7 @@ A vida escolar no liceu era monótona para ele, mas sua vida mudou completamente
 
 [Galois](https://kenji.blog/pt/p/galois/) queria desesperadamente entrar na École Polytechnique, a mais alta instituição acadêmica onde se reuniam os melhores matemáticos da França da época. No entanto, ele **falhou duas vezes no exame de admissão**.
 
-A primeira falha deveu-se à falta de preparação, mas a segunda foi mais trágica. A lenda conta que o examinador não conseguiu entender a profunda intuição matemática de [Galois](https://kenji.blog/pt/p/galois/), e um [Galois](https://kenji.blog/pt/p/galois/) irritado atirou um apagador de quadro-negro (ou um pano) no examinador. Para piorar a situação, pouco antes desta segunda tentativa, ele sofreu a tragédia do suicídio de seu amado pai após se envolver em uma conspiração política.
+Galois foi reprovado no exame de admissão em 1828 e novamente em 1829. A história, muitas vezes repetida, de que ele teria atirado um apagador em um examinador não foi confirmada. Pouco antes da segunda tentativa, seu pai se suicidou depois que o padre local divulgou textos difamatórios sobre ele; não há evidências de que isso tenha sido resultado de uma conspiração política.
 
 No final das contas, ele se matriculou na École Normale, que era considerada um degrau abaixo da École Polytechnique.
 
@@ -30,9 +30,9 @@ No final das contas, ele se matriculou na École Normale, que era considerada um
 
 [Galois](https://kenji.blog/pt/p/galois/) resumiu suas descobertas matemáticas em artigos e as enviou à Academia Francesa de Ciências. No entanto, uma série de eventos infelizes se seguiu.
 
-O primeiro artigo enviado caiu nas mãos do grande matemático [Cauchy](https://kenji.blog/pt/p/cauchy/), que o perdeu (ou, como alguns dizem, devolveu aconselhando [Galois](https://kenji.blog/pt/p/galois/) a incorporá-lo em outro artigo). O artigo seguinte enviado foi encaminhado a Fourier, mas Fourier morreu repentinamente logo depois, e o documento mais uma vez desapareceu.
+O primeiro trabalho foi entregue a [Cauchy](https://kenji.blog/pt/p/cauchy/), que aconselhou Galois a revisá-lo e combiná-lo com outro trabalho. Em 1830, Galois submeteu uma memória a um prêmio da Academia; após a morte de Fourier, o manuscrito não foi encontrado. Em 1831, Poisson avaliou outra memória, mais extensa. Considerou a argumentação insuficientemente clara e desenvolvida, mas incentivou Galois a apresentar uma exposição mais completa.
 
-O terceiro artigo enviado foi revisado por Poisson, mas foi rejeitado com o argumento de que "sua demonstração é obscura e incompreensível". A teoria de [Galois](https://kenji.blog/pt/p/galois/) estava tão à frente de seu tempo que os matemáticos contemporâneos não podiam entender seu verdadeiro valor.
+A rejeição de Poisson não prova que ele não tenha compreendido o valor da teoria: ele considerou a argumentação insuficientemente clara e desenvolvida e incentivou Galois a apresentar uma exposição mais completa.
 
 ### Ativismo político e prisão
 
@@ -42,21 +42,21 @@ Depois, juntou-se à artilharia da Guarda Nacional, mas devido às suas atividad
 
 ### O duelo fatal e seu testamento
 
-Em 1832, [Galois](https://kenji.blog/pt/p/galois/), em liberdade condicional devido a uma epidemia de cólera, apaixonou-se por uma mulher (Stéphanie-Félicie). No entanto, devido a esse relacionamento romântico, ele foi desafiado para um duelo. O oponente e os motivos exatos do duelo permanecem envoltos em mistério hoje, com teorias variando de uma conspiração política a um emaranhado amoroso.
+Durante uma epidemia de cólera, Galois foi transferido para uma instituição de cuidados, onde conheceu Stéphanie-Félicie du Motel. Em 30 de maio de 1832, foi ferido em um duelo. As circunstâncias exatas não são claras; há relatos que relacionam o duelo a Stéphanie, mas explicações mais detalhadas permanecem incertas.
 
-Na véspera do duelo, tendo a premonição de sua morte, [Galois](https://kenji.blog/pt/p/galois/) escreveu uma longa carta a seu amigo íntimo Auguste Chevalier, anotando suas descobertas matemáticas. Nas margens dessa carta, ele deixou as palavras de partir o coração: "Não tenho tempo".
+Na noite anterior ao duelo, Galois escreveu a seu amigo Auguste Chevalier e resumiu algumas ideias matemáticas. Na margem de um manuscrito, anotou, em essência, que ainda faltava completar algo na demonstração e que não tinha tempo. A história de que escreveu toda a sua teoria naquela noite é exagerada: ele já trabalhava nela antes.
 
-Na manhã seguinte, em 30 de maio de 1832, [Galois](https://kenji.blog/pt/p/galois/) foi baleado no abdômen e morreu no dia seguinte. Tinha 20 anos. Suas últimas palavras ao seu irmão mais novo que chorava foram: "Não chore. Preciso de toda a minha coragem para morrer aos vinte".
+Em 30 de maio de 1832, Galois foi baleado no abdômen e morreu no dia seguinte, aos 20 anos. As palavras frequentemente atribuídas a ele ao falar com o irmão devem ser tratadas como uma anedota transmitida posteriormente.
 
 ## 2. Realizações matemáticas: O que é a [Teoria de Galois](https://kenji.blog/pt/p/galois-theory/)?
 
-O maior legado de [Galois](https://kenji.blog/pt/p/galois/) é o que agora chamamos de **[Teoria de Galois](https://kenji.blog/pt/p/galois-theory/)**. Ela forneceu uma resposta completa e fundamental para um problema matemático de longa data: "Por que as equações de grau 5 ou superior não podem ser resolvidas algebricamente?"
+O maior legado de Galois é o que hoje se chama **Teoria de Galois**. Ela oferece uma resposta estrutural sobre quais polinômios podem ser resolvidos por radicais. O polinômio geral de grau 5 ou superior não pode ser resolvido por radicais, embora alguns polinômios específicos desses graus possam.
 
 ### Raízes de equações e simetria
 
 Existe uma famosa "fórmula quadrática" para as equações de segundo grau. As equações cúbicas e quárticas também possuem fórmulas para as raízes, embora mais complexas (descobertas por Cardano e Ferrari). No entanto, para as equações quínticas, muitos matemáticos lutaram por séculos para encontrar uma fórmula, mas ninguém obteve sucesso.
 
-No início do século XIX, Ruffini e [Abel](https://kenji.blog/pt/p/abel/) provaram que "não há fórmula para as equações gerais de grau 5 ou superior usando apenas as quatro operações aritméticas básicas e a extração de raízes (radicais)" (o teorema de [Abel](https://kenji.blog/pt/p/abel/)-Ruffini). No entanto, as estruturas mais profundas como "Então, que tipo de equações podem ser resolvidas?" e "Por que não podem ser resolvidas quando o grau é 5 ou superior?" permaneceram sem explicação.
+No início do século XIX, Ruffini e [Abel](https://kenji.blog/pt/p/abel/) provaram que não existe uma fórmula por radicais para o polinômio geral de grau 5 ou superior (teorema de Abel–Ruffini). Ainda permanecia em aberto a questão estrutural de quais polinômios podem ser resolvidos por radicais.
 
 [Galois](https://kenji.blog/pt/p/galois/) se concentrou na **simetria** escondida por trás das raízes de uma equação. Ele considerou o conjunto de operações que permutam as raízes (o que hoje chamamos de **grupo**) e descobriu que investigar a estrutura desse grupo determina se uma equação pode ser resolvida.
 
@@ -67,7 +67,7 @@ O núcleo da [Teoria de Galois](https://kenji.blog/pt/p/galois-theory/) reside e
 - **Corpo (Field)**: Um conjunto de números onde as quatro operações aritméticas básicas (adição, subtração, multiplicação, divisão) podem ser realizadas livremente. Ele representa a extensão do espaço que contém os coeficientes e as raízes de uma equação.
 - **Grupo (Group)**: Uma coleção de simetrias ou transformações. Ele representa a estrutura das operações (automorfismos) que permutam as raízes de uma equação.
 
-[Galois](https://kenji.blog/pt/p/galois/) provou que há uma correspondência biunívoca (a **correspondência de Galois**) entre os corpos intermediários de uma extensão de corpo que contém todas as raízes de uma equação (uma extensão de Galois) e os subgrupos do grupo de [Galois](https://kenji.blog/pt/p/galois/) que representam as simetrias dessa extensão.
+Para uma extensão de Galois finita $L/K$, há uma **correspondência de Galois** entre os corpos intermediários $M$, com $K \subseteq M \subseteq L$, e os subgrupos $H$ de $\mathrm{Gal}(L/K)$. Ao corpo $M$ corresponde o subgrupo $\mathrm{Gal}(L/M)$.
 
 Abaixo está um diagrama (Mermaid) ilustrando essa bela correspondência.
 
@@ -100,13 +100,13 @@ Como este diagrama mostra, o corpo se tornando maior (de baixo para cima) corres
 
 ### Condições para a resolubilidade por radicais
 
-[Galois](https://kenji.blog/pt/p/galois/) caracterizou a condição necessária e suficiente para que uma equação seja resolvida por operações aritméticas básicas e radicais (algebricamente solúvel) como uma propriedade do seu grupo de Galois correspondente. Especificamente, ele mostrou que o fato de uma equação ser resolúvel é equivalente ao seu grupo de [Galois](https://kenji.blog/pt/p/galois/) ser um **grupo solúvel**.
+Para um polinômio sobre um corpo de característica zero, ser solúvel por radicais equivale a que o grupo de Galois de seu corpo de decomposição seja um **grupo solúvel**.
 
 $$
-\text{A equação é solúvel algebricamente} \iff \text{O grupo de [Galois](https://kenji.blog/pt/p/galois/) é um grupo solúvel}
+\text{Polinômio sobre corpo de característica zero solúvel por radicais} \iff \text{grupo de Galois do corpo de decomposição solúvel}
 $$
 
-O grupo de [Galois](https://kenji.blog/pt/p/galois/) de uma equação geral de grau $n$ é o grupo simétrico $S_n$, que é uma coleção de permutações de $n$ letras. Um fato importante na teoria dos grupos é que para $n \ge 5$, o grupo alternante $A_n$, que é um subgrupo do grupo simétrico $S_n$, torna-se um **grupo simples** e não comutativo. Em outras palavras, o grupo simétrico $S_n$ para $n \ge 5$ não é um grupo solúvel.
+O grupo de Galois do polinômio geral de grau $n$ com coeficientes independentes é o grupo simétrico $S_n$, que contém todas as permutações de suas $n$ raízes. Um polinômio específico pode ter como grupo de Galois um subgrupo próprio de $S_n$. Para $n \ge 5$, o grupo alternado $A_n$ é simples não abeliano e, portanto, não é solúvel. Em particular, o grupo $S_5$ do polinômio geral de quinto grau não é solúvel.
 
 Assim, o fato de que "equações gerais de grau 5 ou superior não podem ser resolvidas algebricamente" foi completamente provado a partir da perspectiva muito clara da estrutura de grupos.
 
@@ -116,4 +116,4 @@ Após a morte de [Galois](https://kenji.blog/pt/p/galois/), suas cartas foram gu
 
 O conceito de "grupo" introduzido por [Galois](https://kenji.blog/pt/p/galois/) tornou-se posteriormente a linguagem fundamental não apenas da álgebra, mas de todos os campos científicos, incluindo geometria, topologia e física (como a física de partículas e a cristalografia). Hoje, a álgebra abstrata, que estuda sistemas algébricos como "[grupos, anéis e corpos](/pt/p/groups-rings-and-fields/)", tornou-se um dos pilares mais importantes da matemática moderna.
 
-[Évariste Galois](https://kenji.blog/pt/p/galois/) faleceu na tenra idade de 20 anos. No entanto, a obra monumental que ele estabeleceu durante sua curta vida não desapareceu, mesmo após quase 200 anos, e continua a brilhar com uma luz poderosa iluminando as profundezas da matemática moderna. Suas últimas palavras, "Não tenho tempo", parecem nos confrontar fortemente com a infinitude do intelecto humano e a brevidade da vida.
+[Évariste Galois](https://kenji.blog/pt/p/galois/) morreu aos 20 anos. Seu trabalho continua influenciando a matemática moderna quase dois séculos depois. A frase que lhe é atribuída, "Não tenho tempo", vem de relatos transmitidos posteriormente e deve ser lida como uma anedota.
