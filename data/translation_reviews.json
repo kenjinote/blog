@@ -3013,9 +3013,9 @@
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
+      "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/2つの封筒のパラドックス/review.json",
-      "evidenceHash": "d54ad489ed40389c62fbf65871d898d17318ddeda4770e93422f4863edc8651a",
-      "scopeIncomplete": true
+      "evidenceHash": "d54ad489ed40389c62fbf65871d898d17318ddeda4770e93422f4863edc8651a"
     },
     "post/2つの封筒のパラドックス/index.zh-cn.md": {
       "source": "post/2つの封筒のパラドックス/index.md",
@@ -3024,9 +3024,9 @@
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
+      "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/2つの封筒のパラドックス/review.json",
-      "evidenceHash": "790f531d59e5353a90bf11574426d0d61e5b5d2c32eb072c20cd0d330da0755f",
-      "scopeIncomplete": true
+      "evidenceHash": "790f531d59e5353a90bf11574426d0d61e5b5d2c32eb072c20cd0d330da0755f"
     },
     "post/2つの封筒のパラドックス/index.zh-tw.md": {
       "source": "post/2つの封筒のパラドックス/index.md",
@@ -3035,9 +3035,9 @@
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
+      "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/2つの封筒のパラドックス/review.json",
-      "evidenceHash": "cde141c9105801947a1733917ff8587f8d611dc3aaa6350f350781d9efe65454",
-      "scopeIncomplete": true
+      "evidenceHash": "cde141c9105801947a1733917ff8587f8d611dc3aaa6350f350781d9efe65454"
     },
     "post/2つの封筒のパラドックス/index.es.md": {
       "source": "post/2つの封筒のパラドックス/index.md",
@@ -3046,9 +3046,9 @@
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
+      "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/2つの封筒のパラドックス/review.json",
-      "evidenceHash": "c38e56fdd45d01970dbc676de62a94e4493ccce074c886a95e4966eeac51229e",
-      "scopeIncomplete": true
+      "evidenceHash": "c38e56fdd45d01970dbc676de62a94e4493ccce074c886a95e4966eeac51229e"
     },
     "post/2つの封筒のパラドックス/index.ko.md": {
       "source": "post/2つの封筒のパラドックス/index.md",
@@ -3057,9 +3057,9 @@
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
+      "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/2つの封筒のパラドックス/review.json",
-      "evidenceHash": "d47f0ad31ed2a7922ae7d3fae1d5e6c17d3b1ffdf0c66b9949dd71e957c0501a",
-      "scopeIncomplete": true
+      "evidenceHash": "d47f0ad31ed2a7922ae7d3fae1d5e6c17d3b1ffdf0c66b9949dd71e957c0501a"
     },
     "post/2つの封筒のパラドックス/index.pt.md": {
       "source": "post/2つの封筒のパラドックス/index.md",
@@ -3068,9 +3068,9 @@
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
+      "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/2つの封筒のパラドックス/review.json",
-      "evidenceHash": "2056497cca960378e6e68332194e6ed7c8edcbf1d0842254bff58e1aa6aa8bcb",
-      "scopeIncomplete": true
+      "evidenceHash": "2056497cca960378e6e68332194e6ed7c8edcbf1d0842254bff58e1aa6aa8bcb"
     },
     "post/2つの封筒のパラドックス/index.fr.md": {
       "source": "post/2つの封筒のパラドックス/index.md",
@@ -3079,9 +3079,9 @@
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
+      "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/2つの封筒のパラドックス/review.json",
-      "evidenceHash": "1da893839a29275b8ab2878bda600952162094bdd8cbe6f89b1addf2bbe061ab",
-      "scopeIncomplete": true
+      "evidenceHash": "1da893839a29275b8ab2878bda600952162094bdd8cbe6f89b1addf2bbe061ab"
     },
     "post/2つの封筒のパラドックス/index.de.md": {
       "source": "post/2つの封筒のパラドックス/index.md",
@@ -3090,9 +3090,9 @@
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
+      "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/2つの封筒のパラドックス/review.json",
-      "evidenceHash": "9db36578469f6090c32c5489049729610afc34c742787f2eaab14ef6f4149c4b",
-      "scopeIncomplete": true
+      "evidenceHash": "9db36578469f6090c32c5489049729610afc34c742787f2eaab14ef6f4149c4b"
     },
     "post/2つの封筒のパラドックス/index.id.md": {
       "source": "post/2つの封筒のパラドックス/index.md",
@@ -3101,9 +3101,9 @@
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
+      "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/2つの封筒のパラドックス/review.json",
-      "evidenceHash": "1ca9e5ee620c097825615336539e3ce041023fcd62b726dc662f1570fa42f767",
-      "scopeIncomplete": true
+      "evidenceHash": "ec316b9ff89a593af15ad78586ca8aa574d73690cfe6e220218e01f6109b1c43"
     },
     "post/2つの封筒のパラドックス/index.hi.md": {
       "source": "post/2つの封筒のパラドックス/index.md",
@@ -3113,42 +3113,8 @@
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "scopeIncomplete": true,
-      "checks": {
-        "meaning": {
-          "status": "checked",
-          "note": "Compared all nine Hindi sections with Japanese. The finite/infinite expectation distinction, conditional-probability models, continuous example, and decision caveats agree. Arabic remains unreviewed."
-        },
-        "terminology": {
-          "status": "checked",
-          "note": "Checked Hindi terms for पूर्व वितरण (prior), सशर्त प्रायिकता (conditional probability), प्रत्याशा (expectation), समाकलनीय (integrable), धन/ऋण भाग (positive/negative parts), and प्रायिकता घनत्व (probability density). Corrected one plural reference to match the singular density."
-        },
-        "mathematics": {
-          "status": "checked",
-          "note": "Recalculated q(x), 12,500-yen conditional expectation, zero unconditional gain, normalized geometric prior/infinite mean, 2/5 posterior and 11x/10 result, infinite signed parts, and continuous change-of-variables factor."
-        },
-        "code": {
-          "status": "not_applicable",
-          "note": "No executable code blocks. Both Mermaid diagrams checked against the article and generated HTML; no browser visual rendering."
-        },
-        "links": {
-          "status": "checked",
-          "note": "Checked Broome's Oxford-hosted paper, MIT total-expectation recitation, Berkeley measure-theory page, and live Hindi Bayes/St. Petersburg internal routes (HTTP 200). Deployed article page remains unchecked."
-        }
-      },
-      "summary": "AI review of all nine Hindi sections against Japanese. Corrected one singular/plural mismatch in the continuous-density explanation; no mathematical or substantive translation defect found. Rechecked formulas, diagrams, and linked references. Scope remains incomplete pending Arabic and publication-level checks.",
-      "limitations": [
-        "AI reviewer; no native Hindi editor sign-off.",
-        "Mermaid diagrams checked statically and in generated HTML, not visually in a browser.",
-        "No full-site build, accessibility review, or deployed article-page check.",
-        "Arabic translation remains unreviewed."
-      ],
-      "referencesChecked": [
-        "John Broome, “The Two-Envelope Paradox,” Analysis 55(1), 1995, pp. 6–11: https://users.ox.ac.uk/~sfop0060/pdf/Two%20envelope%20paradox.pdf",
-        "MIT 6.436J/15.085J, Recitation 3, total expectation: https://ocw.mit.edu/courses/6-436j-fundamentals-of-probability-fall-2018/c1ab69cb198badcebee42d5880784439_MIT6_436JF18_rec3.pdf",
-        "Will Fithian, Measure Theory Basics: https://www.stat.berkeley.edu/~wfithian/courses/stat210a/measure-theory-basics.html",
-        "Internal Hindi Bayes theorem: https://kenji.blog/hi/p/bayes-theorem/",
-        "Internal Hindi St. Petersburg paradox: https://kenji.blog/hi/p/st-petersburg-paradox/"
-      ]
+      "evidence": "docs/translation-review/post/2つの封筒のパラドックス/review.json",
+      "evidenceHash": "04767bf58c93df359c9da6598e3174c211a8039abc2a82321df682a308cb7e5f"
     },
     "post/2つの封筒のパラドックス/index.ru.md": {
       "source": "post/2つの封筒のパラドックス/index.md",
@@ -3157,9 +3123,9 @@
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
+      "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/2つの封筒のパラドックス/review.json",
-      "evidenceHash": "4453a9d9db8cbd6ed04c5efef4a982fc6c08ddf1df3c75339bf4b4778b568745",
-      "scopeIncomplete": true
+      "evidenceHash": "4453a9d9db8cbd6ed04c5efef4a982fc6c08ddf1df3c75339bf4b4778b568745"
     },
     "post/2つの封筒のパラドックス/index.ar.md": {
       "source": "post/2つの封筒のパラドックス/index.md",
@@ -3169,41 +3135,8 @@
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "scopeIncomplete": true,
-      "checks": {
-        "meaning": {
-          "status": "checked",
-          "note": "Compared all nine Arabic sections with Japanese. Conditional-probability models, finite/infinite expectation distinction, continuous example, and decision caveats agree."
-        },
-        "terminology": {
-          "status": "checked",
-          "note": "Checked Arabic terms for التوزيع المسبق (prior distribution), الاحتمال الشرطي (conditional probability), القيمة المتوقعة (expectation), قابل للتكامل (integrable), الجزأين الموجب والسالب (positive/negative parts), and الكثافة (density)."
-        },
-        "mathematics": {
-          "status": "checked",
-          "note": "Recalculated q(x), 12,500-yen conditional expectation, zero unconditional gain, normalized geometric prior/infinite mean, 2/5 posterior and 11x/10 result, infinite signed parts, and continuous change-of-variables factor."
-        },
-        "code": {
-          "status": "not_applicable",
-          "note": "No executable code blocks. Both Mermaid diagrams checked against prose and generated HTML; no browser visual rendering."
-        },
-        "links": {
-          "status": "checked",
-          "note": "Checked Broome's Oxford-hosted paper, MIT total-expectation recitation, Berkeley measure-theory page, and live Arabic Bayes/St. Petersburg internal routes (HTTP 200). Deployed article page remains unchecked."
-        }
-      },
-      "summary": "AI review of all nine Arabic sections against Japanese. No translation defect requiring a text edit was found. Rechecked formulas, terminology, diagrams, and linked references. This completes the article's 12-language translation comparison; publication-level checks remain outstanding.",
-      "limitations": [
-        "AI reviewer; no native Arabic editor sign-off.",
-        "Mermaid diagrams checked statically and in generated HTML, not visually in a browser.",
-        "No full-site build, accessibility review, or deployed article-page check."
-      ],
-      "referencesChecked": [
-        "John Broome, “The Two-Envelope Paradox,” Analysis 55(1), 1995, pp. 6–11: https://users.ox.ac.uk/~sfop0060/pdf/Two%20envelope%20paradox.pdf",
-        "MIT 6.436J/15.085J, Recitation 3, total expectation: https://ocw.mit.edu/courses/6-436j-fundamentals-of-probability-fall-2018/c1ab69cb198badcebee42d5880784439_MIT6_436JF18_rec3.pdf",
-        "Will Fithian, Measure Theory Basics: https://www.stat.berkeley.edu/~wfithian/courses/stat210a/measure-theory-basics.html",
-        "Internal Arabic Bayes theorem: https://kenji.blog/ar/p/bayes-theorem/",
-        "Internal Arabic St. Petersburg paradox: https://kenji.blog/ar/p/st-petersburg-paradox/"
-      ]
+      "evidence": "docs/translation-review/post/2つの封筒のパラドックス/review.json",
+      "evidenceHash": "915ef67b1a8089f0b411f5a18fb5d8043d965e42e66ff557573fd429c81f3865"
     },
     "post/bayes-theorem/index.en.md": {
       "source": "post/bayes-theorem/index.md",
