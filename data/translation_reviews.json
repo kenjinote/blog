@@ -32526,6 +32526,39 @@
       "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/history-of-meta-facebook/review.json",
       "evidenceHash": "a214b8c4ca390bef87ebf5250262ecfda1fb08cd5722c6ea9f768662c9d546f0"
+    },
+    "post/history-of-meta-facebook/index.zh-cn.md": {
+      "source": "post/history-of-meta-facebook/index.md",
+      "sourceHash": "fe42175eab018d2350a24a1877b405550332736fbd7842728710f58a3d49fee0",
+      "translationHash": "cf5e83ddb80fadb21f50173350143ade3acf46400eb479a28f434d98d2c11a1d",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "evidence": "docs/translation-review/post/history-of-meta-facebook/review.json",
+      "evidenceHash": "f8479269afddc77c33b108590b6a8a5d32e74fa3ec98c260926af102907674d1"
+    },
+    "post/history-of-meta-facebook/index.zh-tw.md": {
+      "source": "post/history-of-meta-facebook/index.md",
+      "sourceHash": "fe42175eab018d2350a24a1877b405550332736fbd7842728710f58a3d49fee0",
+      "translationHash": "15e2c98a87fcf33b021f289c8f907ebefa7d8b0b4d95534f481aabaf34e5ab59",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "evidence": "docs/translation-review/post/history-of-meta-facebook/review.json",
+      "evidenceHash": "0b1bef5fbac5758fffed107f64f02a769d644459f89713280d08a3cdfbc9e993"
+    },
+    "post/history-of-meta-facebook/index.ko.md": {
+      "source": "post/history-of-meta-facebook/index.md",
+      "sourceHash": "fe42175eab018d2350a24a1877b405550332736fbd7842728710f58a3d49fee0",
+      "translationHash": "c2053c01385a7b6f77e4c7958edeab309e6be79b8c108b9241c8f92a968a1db2",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "evidence": "docs/translation-review/post/history-of-meta-facebook/review.json",
+      "evidenceHash": "62b36ec3ec9a2c629329e4730c8a62e96b56270cf9a7ea31e412b64bb6d915d1"
     }
   }
 }
