@@ -60,7 +60,7 @@ Eine Gruppe $G$ ist eine Menge mit einer abgeschlossenen zweistelligen Verknüpf
 2. **Existenz des neutralen Elements**: Es existiert ein Element $e \in G$, sodass für jedes $a \in G$ gilt: $a \cdot e = e \cdot a = a$.
 3. **Existenz des inversen Elements**: Für jedes $a \in G$ existiert ein $a^{-1} \in G$, sodass $a \cdot a^{-1} = a^{-1} \cdot a = e$ gilt.
 
-Für Polynome über einem Körper der Charakteristik 0 ist Lösbarkeit durch Radikale äquivalent dazu, dass die Galoisgruppe des Zerfällungskörpers auflösbar ist. Eine Gruppe $G$ heißt auflösbar, wenn es eine Reihe von Normalteilern $\{e\}=G_0 \triangleleft G_1 \triangleleft \cdots \triangleleft G_m=G$ gibt, deren Faktorgruppen $G_{i+1}/G_i$ abelsch sind. Diese Faktorgruppen müssen nicht zyklisch sein.
+Für Polynome über einem Körper der Charakteristik 0 ist Lösbarkeit durch Radikale äquivalent dazu, dass die Galoisgruppe des Zerfällungskörpers auflösbar ist. Eine Gruppe $G$ heißt auflösbar, wenn es eine subnormale Reihe $\{e\}=G_0 \triangleleft G_1 \triangleleft \cdots \triangleleft G_m=G$ gibt, in der jedes $G_i$ ein Normalteiler von $G_{i+1}$ ist und die Faktorgruppen $G_{i+1}/G_i$ abelsch sind. Diese Faktorgruppen müssen nicht zyklisch sein.
 
 # 3. Warum sind Gleichungen 5. Grades unlösbar?
 

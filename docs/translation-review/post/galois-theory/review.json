@@ -3,15 +3,15 @@
   "reviews": {
     "post/galois-theory/index.ar.md": {
       "source": "post/galois-theory/index.md",
-      "sourceHash": "a89d4487325a5564a7a7e5742bf98ecb3c64b911b9f4e4c6258ca88bb9415474",
-      "translationHash": "22fa707ea4d28440dee5b2dca35cf58572e2ea28cb534e64a525cd573520b752",
+      "sourceHash": "39f1f48c68650dd092329dd28b0cb7b9b4166b3f46fad4557356f2e29e21a540",
+      "translationHash": "1326ec88bf1b28ea0e8b279c621cddc804a697fd442c42b61009f3ac656da058",
       "reviewedAt": "2026-12-18",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Targeted source/translation comparison corrected the scope of the general S_n claim, the definition of solvable groups, the conditions on Galois correspondence, and finite-field application wording. This is not a sentence-by-sentence review."
+          "note": "Targeted source/translation comparison corrected the scope of the general S_n claim, the definition of solvable groups, the conditions on Galois correspondence, and finite-field application wording. This is not a sentence-by-sentence review. The definition now explicitly states that each subgroup in the series is normal in the next."
         },
         "terminology": {
           "status": "checked",
@@ -19,7 +19,7 @@
         },
         "mathematics": {
           "status": "checked",
-          "note": "Checked the quadratic-formula condition a != 0, normal series with abelian quotients, finite Galois correspondence, and the generic-polynomial versus specific-polynomial distinction. A5/S5 argument was compared with the cited university notes; not every historical or application claim was verified."
+          "note": "Checked the quadratic-formula condition a != 0, normal series with abelian quotients, finite Galois correspondence, and the generic-polynomial versus specific-polynomial distinction. A5/S5 argument was compared with the cited university notes; not every historical or application claim was verified. Confirmed the subnormal-series condition: each G_i is normal in G_{i+1}, and each factor group is abelian."
         },
         "code": {
           "status": "not_applicable",
@@ -55,8 +55,12 @@
         "command": "hugo --contentDir .tmp/fuzz-review/content --destination .tmp/galois-review/public --minify",
         "hugoVersion": "v0.139.0 extended",
         "exitCode": 0,
-        "generatedArabicArticlePage": true,
-        "renderedChecks": "The Arabic article route was generated. Decoded HTML contains revised normal-series, finite-Galois-extension, and S_n-scope text; Arabic Euler, Abel, and Cauchy links are present.",
+        "generatedReviewedRoutes": [
+          "/ar/p/galois-theory/",
+          "/de/p/galois-theory/",
+          "/en/p/galois-theory/"
+        ],
+        "renderedChecks": "Decoded HTML for all three routes contains the revised solvable-group series, finite-Galois-extension condition, and generic-versus-specific polynomial distinction. German/Arabic contextual links and the English cryptography history link are present.",
         "warnings": [
           "Article-only build warns about absent search/archive/JSON home layouts and untranslated Portuguese UI strings.",
           "No browser visual, accessibility, RTL, or deployed-page review was performed."
@@ -65,15 +69,15 @@
     },
     "post/galois-theory/index.de.md": {
       "source": "post/galois-theory/index.md",
-      "sourceHash": "a89d4487325a5564a7a7e5742bf98ecb3c64b911b9f4e4c6258ca88bb9415474",
-      "translationHash": "f25942d1c9702b1464bb52a013d8e082efdb236355ed2d68fbb1c13685c42c1e",
+      "sourceHash": "39f1f48c68650dd092329dd28b0cb7b9b4166b3f46fad4557356f2e29e21a540",
+      "translationHash": "0237406e0a9fc5684a6d3d6bbbd30a9551f939ff02d90c57eb98cd8c8bdddc25",
       "reviewedAt": "2026-12-18",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Targeted comparison corrected the scope of the general S_n claim, solvable-group factors, conditions on Galois correspondence, and finite-field application wording. Not a sentence-by-sentence review."
+          "note": "Targeted comparison corrected the scope of the general S_n claim, solvable-group factors, conditions on Galois correspondence, and finite-field application wording. Not a sentence-by-sentence review. The definition now explicitly states that each subgroup in the series is normal in the next."
         },
         "terminology": {
           "status": "checked",
@@ -81,7 +85,7 @@
         },
         "mathematics": {
           "status": "checked",
-          "note": "Checked the quadratic-formula condition a != 0, normal series with abelian quotients, finite Galois correspondence, and generic-polynomial versus specific-polynomial distinction. A5/S5 argument checked against cited university notes; other historical/math claims remain unverified."
+          "note": "Checked the quadratic-formula condition a != 0, normal series with abelian quotients, finite Galois correspondence, and generic-polynomial versus specific-polynomial distinction. A5/S5 argument checked against cited university notes; other historical/math claims remain unverified. Confirmed the subnormal-series condition: each G_i is normal in G_{i+1}, and each factor group is abelian."
         },
         "code": {
           "status": "not_applicable",
@@ -117,11 +121,81 @@
         "command": "hugo --contentDir .tmp/fuzz-review/content --destination .tmp/galois-review/public --minify",
         "hugoVersion": "v0.139.0 extended",
         "exitCode": 0,
-        "generatedGermanArticlePage": true,
-        "renderedChecks": "The German route was generated. Decoded HTML contains the normal-series, finite-Galois-extension, and general-versus-specific polynomial clarifications; Euler, Abel, and Cauchy routes are present.",
+        "generatedReviewedRoutes": [
+          "/ar/p/galois-theory/",
+          "/de/p/galois-theory/",
+          "/en/p/galois-theory/"
+        ],
+        "renderedChecks": "Decoded HTML for all three routes contains the revised solvable-group series, finite-Galois-extension condition, and generic-versus-specific polynomial distinction. German/Arabic contextual links and the English cryptography history link are present.",
         "warnings": [
           "Article-only build warns about absent search/archive/JSON home layouts and untranslated Portuguese UI strings.",
-          "No browser visual, accessibility, or deployed-page review was performed."
+          "No browser visual, accessibility, RTL, or deployed-page review was performed."
+        ]
+      }
+    },
+    "post/galois-theory/index.en.md": {
+      "source": "post/galois-theory/index.md",
+      "sourceHash": "39f1f48c68650dd092329dd28b0cb7b9b4166b3f46fad4557356f2e29e21a540",
+      "translationHash": "0b8e2bf50c5692f79da754cc2c8fea62c650d169a8c83807850373e6d6b4a1c3",
+      "reviewedAt": "2026-12-18",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Targeted comparison corrected the scope of the general S_n claim, solvable-group factors, conditions on Galois correspondence, and finite-field application wording. Not a sentence-by-sentence review."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked English terminology in revised passages for Galois group, normal subgroup, quotient group, solvability, field extension, and splitting field; other terminology remains unchecked."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the quadratic-formula condition a != 0, normal series with each term normal in the next and abelian factor groups, finite Galois correspondence, and generic-polynomial versus specific-polynomial distinction. A5/S5 argument checked against cited university notes; remaining mathematical claims are not all verified."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code appears in the article. Mermaid diagrams were not independently validated."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked retained English internal links, added Euler and linked the cryptography statement to the history-of-cryptography article. Other links were not audited sentence by sentence."
+        }
+      },
+      "summary": "Partial AI review. Corrected mathematical overgeneralizations in the Japanese source and English edition and checked key internal links. The English edition remains scope-incomplete.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native English editor has signed off.",
+        "Targeted technical review only; the article was not compared sentence by sentence.",
+        "Historical claims and other unreviewed passages remain unverified.",
+        "Mermaid diagrams were not independently validated; no browser visual or deployed-page review was performed."
+      ],
+      "sources": [
+        {
+          "title": "MIT lecture notes on Galois theory and solvable groups",
+          "url": "https://math.mit.edu/classes/18.095/2015IAP/lecture10/lect_notes.pdf"
+        },
+        {
+          "title": "MIT notes: Number Fields and Galois Theory",
+          "url": "https://math.mit.edu/research/highschool/primes/circle/documents/2021/Choe_Rastogi.pdf"
+        },
+        {
+          "title": "MIT PRIMES: Galois Theory and the Insolvability of the Quintic",
+          "url": "https://math.mit.edu/research/highschool/primes/materials/2022/May/6-1-Guo-Lee-Seetharaman.pdf"
+        }
+      ],
+      "buildVerification": {
+        "command": "hugo --contentDir .tmp/fuzz-review/content --destination .tmp/galois-review/public --minify",
+        "hugoVersion": "v0.139.0 extended",
+        "exitCode": 0,
+        "generatedReviewedRoutes": [
+          "/ar/p/galois-theory/",
+          "/de/p/galois-theory/",
+          "/en/p/galois-theory/"
+        ],
+        "renderedChecks": "Decoded HTML for all three routes contains the revised solvable-group series, finite-Galois-extension condition, and generic-versus-specific polynomial distinction. German/Arabic contextual links and the English cryptography history link are present.",
+        "warnings": [
+          "Article-only build warns about absent search/archive/JSON home layouts and untranslated Portuguese UI strings.",
+          "No browser visual, accessibility, RTL, or deployed-page review was performed."
         ]
       }
     }

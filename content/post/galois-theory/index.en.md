@@ -28,10 +28,10 @@ $$
 x = \frac{-b \pm \sqrt{b^2 - 4ac}}{2a}
 $$
 
-This formula shows that for the coefficients $a, b, c$, you can always derive a solution for any quadratic equation just by applying the four arithmetic operations (addition, subtraction, multiplication, division) and roots (square roots, cube roots, etc.) a finite number of times.
+Here, assume $a \ne 0$. The formula expresses the solutions of a quadratic equation using finitely many arithmetic and root operations on its coefficients $a, b, c.
 For cubic and quartic equations, although more complex, similar solution formulas using the four arithmetic operations and roots exist, which were discovered by 16th-century Italian mathematicians (Cardano, Tartaglia, Ferrari, etc.). These were major breakthroughs in the history of mathematics.
 
-However, for the **quintic equation** $ax^5 + bx^4 + cx^3 + dx^2 + ex + f = 0$, many genius mathematicians over the centuries, such as Euler and [Lagrange](https://kenji.blog/en/p/lagrange/), attempted to find a solution formula, but no one succeeded. Lagrange focused on the permutations of solutions and caught a clue to the solution, but did not reach a complete proof. Later, Ruffini and Abel proved that "there is no general solution formula for equations of degree 5 or higher" (the [Abel](https://kenji.blog/en/p/abel/)-Ruffini theorem), but they could not provide a fundamental criterion for which equations can be solved and which cannot.
+However, for the **quintic equation** $ax^5 + bx^4 + cx^3 + dx^2 + ex + f = 0$, many genius mathematicians over the centuries, such as [Euler](https://kenji.blog/en/p/euler/) and [Lagrange](https://kenji.blog/en/p/lagrange/), attempted to find a solution formula, but no one succeeded. Lagrange focused on the permutations of solutions and caught a clue to the solution, but did not reach a complete proof. Later, Ruffini and Abel proved that "there is no general solution formula for equations of degree 5 or higher" (the [Abel](https://kenji.blog/en/p/abel/)-Ruffini theorem), but they could not provide a fundamental criterion for which equations can be solved and which cannot.
 
 # 2. Symmetry and the Birth of Group Theory
 
@@ -54,13 +54,13 @@ graph TD
 ## 2.2 Basics of Group Theory and Solvable Groups
 
 Here, let's introduce the basic concepts of group theory.
-A group $G$ is a set with a single operation (e.g., multiplication or composition) defined, satisfying the following three conditions:
+A group $G$ is a set equipped with a closed binary operation (such as multiplication or composition) satisfying the following three conditions:
 
 1. **Associative law**: For any $a, b, c \in G$, $(a \cdot b) \cdot c = a \cdot (b \cdot c)$ holds.
 2. **Existence of an identity element**: There exists an element $e \in G$ such that for any $a \in G$, $a \cdot e = e \cdot a = a$ holds.
 3. **Existence of an inverse element**: For any $a \in G$, there exists an $a^{-1} \in G$ such that $a \cdot a^{-1} = a^{-1} \cdot a = e$ holds.
 
-[Galois](https://kenji.blog/en/p/galois/) proved that an equation being "solvable by radicals" (the solutions can be expressed by combinations of the four arithmetic operations and roots) and its [Galois](https://kenji.blog/en/p/galois/) group having a special property called a **Solvable Group** are perfectly equivalent. Roughly speaking, a solvable group is a group that, when broken down into smaller and smaller pieces, eventually leads to the simplest commutative groups (cyclic groups).
+For polynomials over a field of characteristic zero, solvability by radicals is equivalent to the Galois group of the splitting field being solvable. A group $G$ is solvable if it has a subnormal series $\{e\}=G_0 \triangleleft G_1 \triangleleft \cdots \triangleleft G_m=G$, where each $G_i$ is normal in $G_{i+1}$ and every factor group $G_{i+1}/G_i$ is abelian. These factor groups need not be cyclic.
 
 # 3. Why Can't Quintic Equations Be Solved?
 
@@ -68,10 +68,7 @@ By using [Galois theory](https://kenji.blog/en/p/galois-theory/), the reason why
 
 ## 3.1 Field Extensions and the [Galois](https://kenji.blog/en/p/galois/) Correspondence
 
-The process of solving an equation can be seen as a process of gradually expanding a set of numbers (a **Field**). A field is a set where the four arithmetic operations can be freely performed (e.g., the set of all rational numbers, the set of all real numbers, etc.).
-For example, starting from the set of rational numbers $\mathbb{Q}$, we create a new field by adding roots which are components of the equation's solutions. This is called a **field extension**.
-
-The fundamental theorem, which is the heart of [Galois theory](https://kenji.blog/en/p/galois-theory/), shows that there is a beautiful one-to-one correspondence (**Galois correspondence**) between "intermediate fields of a field extension" and "subgroups of a [Galois](https://kenji.blog/en/p/galois/) group". A magnificent inverse relationship exists, where a larger field corresponds to a smaller group, and a smaller field corresponds to a larger group.
+To study the roots of a polynomial, we can extend a base field such as the rational numbers $\mathbb{Q}$. The smallest field containing all the roots is called its splitting field. For a finite Galois extension $L/K$, there is an inclusion-reversing correspondence (**Galois correspondence**) between the intermediate fields $K \subseteq M \subseteq L$ and the subgroups of $\mathrm{Gal}(L/K)$. The field $M$ corresponds to the subgroup $\mathrm{Gal}(L/M)$. The theorem requires the extension to be finite and Galois.
 
 ```mermaid
 graph LR
@@ -96,7 +93,7 @@ graph LR
 
 ## 3.2 Insolvability of the Alternating Group of Degree 5
 
-The [Galois](https://kenji.blog/en/p/galois/) group of a general equation of degree $n$ is the **symmetric group** $S_n$ consisting of all permutations of the $n$ solutions.
+The general degree-$n$ polynomial with independent coefficients has symmetric group $S_n$ as its Galois group; this group consists of all permutations of its roots. A particular polynomial may instead have a proper subgroup of $S_n$ as its Galois group.
 For $n=2, 3, 4$, the symmetric group $S_n$ is known to be a solvable group. This corresponds to the existence of solution formulas for quadratic, cubic, and quartic equations.
 
 However, for $n \ge 5$, the structure of the symmetric group $S_n$ changes significantly. The **alternating group** $A_5$ (a group consisting only of even permutations) contained in $S_5$ is a "simple group" that has no normal subgroups other than the trivial ones, and it is non-abelian (non-commutative).
@@ -130,7 +127,7 @@ The abstract seeds of "groups" and "field extensions" that [Galois](https://kenj
 It is no exaggeration to say that modern **abstract algebra** developed with [Galois theory](https://kenji.blog/en/p/galois-theory/) as its starting point. The style of finding structures in collections of all kinds of objects—not just numbers, but polynomials, matrices, and functions—and studying them has become firmly established.
 
 Furthermore, the idea of capturing symmetry as a group plays a fundamental role not only in mathematics but also in a wide range of fields such as physics, chemistry, and information science.
-For example, the Standard Model of particle physics is built on the continuous group theory called Lie groups. [Crypto](https://kenji.blog/en/p/cryptocurrency-and-bitcoin/)graphic theories that support the security of information communication, and coding theories that correct errors in data communication (for instance, the Reed-Solomon codes used in CDs, DVDs, QR codes, etc.) are also direct applications of [Galois theory](https://kenji.blog/en/p/galois-theory/) over finite fields.
+For example, the Standard Model of particle physics is built on the continuous group theory called Lie groups. Cryptographic systems that help secure communications and error-correcting codes (such as Reed–Solomon codes used in CDs, DVDs, and QR codes) use arithmetic over finite fields. They are related to finite-field theory, but are not all direct applications of Galois theory itself. For more on cryptography, see [this history of cryptography](https://kenji.blog/en/p/history-of-cryptography-enigma-to-rsa/).
 
 # 6. Conclusion and Outlook
 

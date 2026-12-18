@@ -32080,21 +32080,33 @@
       "source": "post/galois-theory/index.md",
       "reviewedAt": "2026-12-18",
       "reviewer": "Codex (AI)",
-      "sourceHash": "a89d4487325a5564a7a7e5742bf98ecb3c64b911b9f4e4c6258ca88bb9415474",
-      "translationHash": "22fa707ea4d28440dee5b2dca35cf58572e2ea28cb534e64a525cd573520b752",
+      "sourceHash": "39f1f48c68650dd092329dd28b0cb7b9b4166b3f46fad4557356f2e29e21a540",
+      "translationHash": "1326ec88bf1b28ea0e8b279c621cddc804a697fd442c42b61009f3ac656da058",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/galois-theory/review.json",
-      "evidenceHash": "810078a8aa4a40e3516166b482819d78bc30ec6e2120ea947aef50a7635a1642"
+      "evidenceHash": "370ee4c0525201356a5ab234a93e94e6b75763a3062a2af02f0141e06c1b3d6f",
+      "scopeIncomplete": true
     },
     "post/galois-theory/index.de.md": {
       "source": "post/galois-theory/index.md",
       "reviewedAt": "2026-12-18",
       "reviewer": "Codex (AI)",
-      "sourceHash": "a89d4487325a5564a7a7e5742bf98ecb3c64b911b9f4e4c6258ca88bb9415474",
-      "translationHash": "f25942d1c9702b1464bb52a013d8e082efdb236355ed2d68fbb1c13685c42c1e",
+      "sourceHash": "39f1f48c68650dd092329dd28b0cb7b9b4166b3f46fad4557356f2e29e21a540",
+      "translationHash": "0237406e0a9fc5684a6d3d6bbbd30a9551f939ff02d90c57eb98cd8c8bdddc25",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/galois-theory/review.json",
-      "evidenceHash": "8ada5b69340cced07256685eccf7b57da49d32371c56a8898bdccb60cfedb5c4",
+      "evidenceHash": "2defa1d0692fe5a669090e1e048a67e16b4653feef34e86afdad0044bd02c186",
+      "scopeIncomplete": true
+    },
+    "post/galois-theory/index.en.md": {
+      "source": "post/galois-theory/index.md",
+      "reviewedAt": "2026-12-18",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "39f1f48c68650dd092329dd28b0cb7b9b4166b3f46fad4557356f2e29e21a540",
+      "translationHash": "0b8e2bf50c5692f79da754cc2c8fea62c650d169a8c83807850373e6d6b4a1c3",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/galois-theory/review.json",
+      "evidenceHash": "19a174665fcd7e9d6fd80d3d676606eec317273bcedbb7f2c385d4e2dab4e1ca",
       "scopeIncomplete": true
     }
   }
