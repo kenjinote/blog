@@ -162,11 +162,17 @@
   "targetedEdits": {
     "ja": "Corrected the table-limit framing and ten-loss expected-wait estimate.",
     "en": "Corrected table-limit and expected-wait claims, roulette probabilities, the law-of-large-numbers explanation, martingale history and notation, optional-stopping/Wald wording, and qualified FTAP/Kelly claims.",
-    "de": "Changed the universal casino table-limit claim to a qualified example.",
-    "fr": "Changed the universal casino table-limit claim to a qualified example.",
-    "ko": "Changed the universal casino table-limit claim to a qualified example.",
-    "zh-cn": "Changed the universal casino table-limit claim to a qualified example.",
-    "zh-tw": "Changed the universal casino table-limit claim to a qualified example."
+    "de": "Changed the universal casino table-limit claim to a qualified example. Corrected the Chapter 3 European-roulette calculation (success 0.447%, ruin 99.553%; matching locale decimal convention). Corrected the Chapter 3 European-roulette calculation (success 0.447%, ruin 99.553%; locale decimal separator preserved). Corrected the displayed (19/18)^100 approximation.",
+    "fr": "Changed the universal casino table-limit claim to a qualified example. Corrected the Chapter 3 European-roulette calculation (success 0.447%, ruin 99.553%; matching locale decimal convention). Corrected the Chapter 3 European-roulette calculation (success 0.447%, ruin 99.553%; locale decimal separator preserved).",
+    "ko": "Changed the universal casino table-limit claim to a qualified example. Corrected the Chapter 3 European-roulette calculation (success 0.447%, ruin 99.553%; matching locale decimal convention). Corrected the Chapter 3 European-roulette calculation (success 0.447%, ruin 99.553%; locale decimal separator preserved).",
+    "zh-cn": "Changed the universal casino table-limit claim to a qualified example. Corrected the Chapter 3 European-roulette calculation (success 0.447%, ruin 99.553%; matching locale decimal convention). Corrected the Chapter 3 European-roulette calculation (success 0.447%, ruin 99.553%; locale decimal separator preserved). Corrected the displayed (19/18)^100 approximation.",
+    "zh-tw": "Changed the universal casino table-limit claim to a qualified example. Corrected the Chapter 3 European-roulette calculation (success 0.447%, ruin 99.553%; matching locale decimal convention). Corrected the Chapter 3 European-roulette calculation (success 0.447%, ruin 99.553%; locale decimal separator preserved). Corrected the displayed (19/18)^100 approximation.",
+    "ar": "Corrected the Chapter 3 European-roulette calculation (success 0.447%, ruin 99.553%; matching locale decimal convention). Corrected the Chapter 3 European-roulette calculation (success 0.447%, ruin 99.553%; locale decimal separator preserved).",
+    "es": "Corrected the Chapter 3 European-roulette calculation (success 0.447%, ruin 99.553%; matching locale decimal convention). Corrected the Chapter 3 European-roulette calculation (success 0.447%, ruin 99.553%; locale decimal separator preserved).",
+    "hi": "Corrected the Chapter 3 European-roulette calculation (success 0.447%, ruin 99.553%; matching locale decimal convention). Corrected the Chapter 3 European-roulette calculation (success 0.447%, ruin 99.553%; locale decimal separator preserved).",
+    "id": "Corrected the Chapter 3 European-roulette calculation (success 0.447%, ruin 99.553%; matching locale decimal convention). Corrected the Chapter 3 European-roulette calculation (success 0.447%, ruin 99.553%; locale decimal separator preserved).",
+    "pt": "Corrected the Chapter 3 European-roulette calculation (success 0.447%, ruin 99.553%; matching locale decimal convention). Corrected the Chapter 3 European-roulette calculation (success 0.447%, ruin 99.553%; locale decimal separator preserved).",
+    "ru": "Corrected the Chapter 3 European-roulette calculation (success 0.447%, ruin 99.553%; matching locale decimal convention). Corrected the Chapter 3 European-roulette calculation (success 0.447%, ruin 99.553%; locale decimal separator preserved)."
   },
   "translations": {
     "post/gamblers-ruin-martingale-betting-doob-optional-stopping-theorem-stochastic-processes/index.en.md": {
@@ -231,5 +237,63 @@
     "Expand and review the missing Chapters 4–7 in each of the 11 non-English translations.",
     "Review all formulas, examples, diagrams, terminology, and links in every edition.",
     "Run full-site integration and post-publication checks."
-  ]
+  ],
+  "targetedCorrections": {
+    "european_roulette_11_locales": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "targeted_numerical_correction_only_not_full_review",
+      "scope": "Searched all 11 non-English translations for the known European-roulette values and corrected the Chapter 3 success/ruin percentages; German and both Chinese editions also had the 100th-power approximation corrected. No other article claims or sections were reviewed in this pass.",
+      "sourceHash": "79d56fb91267b08349d4ab15e6713202d165b869f993d2cb323ccf5ed527e0d7",
+      "calculation": "1/(1+(19/18)^100)=0.446628...% success, 99.553371...% ruin; (19/18)^100=222.89975... . Displayed as 0.447% and 99.553%.",
+      "languages": {
+        "ar": {
+          "translationHash": "a047b23cd78d4d8f18de60ae96d46dd8a47f4ef2828d6db0ee6530d8cdf9fb08",
+          "scope": "Chapter 3 European roulette success/ruin percentages."
+        },
+        "de": {
+          "translationHash": "c387f1edd7ab392635d90fefc00333a09a9e4ad14c9d101f9869cfd31edded31",
+          "scope": "Chapter 3 European roulette success/ruin percentages; also corrected the displayed (19/18)^100 approximation."
+        },
+        "es": {
+          "translationHash": "325e45fd48455e086cd79a5f402ba190f38b40ddda6cf96768c32a51decfa73f",
+          "scope": "Chapter 3 European roulette success/ruin percentages."
+        },
+        "fr": {
+          "translationHash": "cde6ffeaf2093325d9a16275789739a350947b16f2cec600fd73f965b9f4f780",
+          "scope": "Chapter 3 European roulette success/ruin percentages."
+        },
+        "hi": {
+          "translationHash": "5e3ee6e41daf9813f625ad4c644f73e5cf742a5354f5e04e4bc7c4c2d4e23974",
+          "scope": "Chapter 3 European roulette success/ruin percentages."
+        },
+        "id": {
+          "translationHash": "8142bf0c94c7d7df55b6c56309d62d753968ea67a4d330567b79d69a57ac23bb",
+          "scope": "Chapter 3 European roulette success/ruin percentages."
+        },
+        "ko": {
+          "translationHash": "da7ca3db37dc1d5bdf5b3f0eea73bb5f857678691bfaaff0af00fa917067b4db",
+          "scope": "Chapter 3 European roulette success/ruin percentages."
+        },
+        "pt": {
+          "translationHash": "234cba7ec90adc5fa5b3e99afbff115f258d416ec065db3b790165b52ec18b1c",
+          "scope": "Chapter 3 European roulette success/ruin percentages."
+        },
+        "ru": {
+          "translationHash": "ffdd641687a8513a5af29a477d6c0dc8b9d87feb8502510d066447b348b11f68",
+          "scope": "Chapter 3 European roulette success/ruin percentages."
+        },
+        "zh-cn": {
+          "translationHash": "4f3bcde53075b09d800066d76c1416a1f22606ef4e0deb2118c0b43fb7d06212",
+          "scope": "Chapter 3 European roulette success/ruin percentages; also corrected the displayed (19/18)^100 approximation."
+        },
+        "zh-tw": {
+          "translationHash": "b31620e2d9811be32672d88eadc82c64e7335a3e480f4deaa4765647e43eee76",
+          "scope": "Chapter 3 European roulette success/ruin percentages; also corrected the displayed (19/18)^100 approximation."
+        }
+      },
+      "statusRule": "All 11 translation status entries remain unreviewed; this targeted correction is not a full proofreading record.",
+      "build": "Article-only Hugo v0.139.0 build succeeded. Japanese and all 12 translated routes were generated; the corrected 0.447%/0,447% success figure was confirmed in all 11 affected rendered translations. This is a render check, not a full article review or deployed-site check."
+    }
+  }
 }

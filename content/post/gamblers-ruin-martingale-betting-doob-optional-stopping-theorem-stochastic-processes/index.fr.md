@@ -82,7 +82,7 @@ $$P_k = \begin{cases} \dfrac{k}{N} & \text{si } p = q = \dfrac{1}{2} \;\text{(Je
 1. <strong>Ruine certaine face à un casino infiniment riche ($N \to \infty$)</strong> :
    Même dans un <strong>jeu 100 % équitable ($p = 1/2$)</strong>, $\lim_{N \to \infty} (1 - k/N) = 1$ (<strong>100 % de probabilité de ruine</strong>).
 2. <strong>Le mur exponentiel de la roulette</strong> :
-   Pour doubler $k = \$100$ en $N = \$200$ par mises de $\$1$, $P_{100} = \frac{1}{1 + (q/p)^{100}}$. À la roulette européenne ($p = 18/37$), $P_{100} \approx 0,448\%$ ($99,55\%$ de ruine ; et <strong>$99,998\%$ de ruine</strong> avec des mises de $\$0,50$). À la roulette américaine ($p = 18/38$), la probabilité d'échec atteint <strong>$99,997\%$</strong> ! D'après le théorème de <strong>Dubins et Savage (1965)</strong>, le jeu audacieux (*Bold Play*, tout miser d'un coup) est optimal lorsque $p < 1/2$.
+   Pour doubler $k = \$100$ en $N = \$200$ par mises de $\$1$, $P_{100} = \frac{1}{1 + (q/p)^{100}}$. À la roulette européenne ($p = 18/37$), $P_{100} \approx 0,447\%$ ($99,553\%$ de ruine ; et <strong>$99,998\%$ de ruine</strong> avec des mises de $\$0,50$). À la roulette américaine ($p = 18/38$), la probabilité d'échec atteint <strong>$99,997\%$</strong> ! D'après le théorème de <strong>Dubins et Savage (1965)</strong>, le jeu audacieux (*Bold Play*, tout miser d'un coup) est optimal lorsque $p < 1/2$.
 
 ---
 

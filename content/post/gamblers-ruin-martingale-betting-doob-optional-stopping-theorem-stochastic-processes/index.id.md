@@ -78,7 +78,7 @@ $$P_k = \begin{cases} \dfrac{k}{N} & \text{jika } p = q = \dfrac{1}{2} \;\text{(
 1. <strong>Kehancuran 100% Melawan Kasino dengan Kekayaan Tak Terbatas ($N \to \infty$)</strong>:
    Bahkan dalam <strong>permainan yang 100% adil ($p = 1/2$)</strong>, probabilitas kebangkrutan pada akhirnya adalah $\lim_{N \to \infty} (1 - k/N) = 1$ (<strong>100% pasti bangkrut</strong>).
 2. <strong>Dinding Eksponensial di Meja Rolet</strong>:
-   Mencoba menggandakan $k = \$100$ menjadi $N = \$200$ melalui taruhan $\$1$ menghasilkan $P_{100} = \frac{1}{1 + (q/p)^{100}}$. Dalam Rolet Eropa ($p = 18/37$), peluang sukses hanya $0,448\%$ ($99,55\%$ bangkrut; dan <strong>$99,998\%$</strong> untuk taruhan $\$0,50$), sedangkan dalam Rolet Amerika ($p = 18/38, q/p = 10/9$), gagal dengan probabilitas <strong>$99,997\%$</strong>! Menurut teorema <strong>Dubins dan Savage (1965)</strong>, *Bold Play* (taruhan penuh sekaligus) adalah strategi optimal saat $p < 1/2$.
+   Mencoba menggandakan $k = \$100$ menjadi $N = \$200$ melalui taruhan $\$1$ menghasilkan $P_{100} = \frac{1}{1 + (q/p)^{100}}$. Dalam Rolet Eropa ($p = 18/37$), peluang sukses hanya $0,447\%$ ($99,553\%$ bangkrut; dan <strong>$99,998\%$</strong> untuk taruhan $\$0,50$), sedangkan dalam Rolet Amerika ($p = 18/38, q/p = 10/9$), gagal dengan probabilitas <strong>$99,997\%$</strong>! Menurut teorema <strong>Dubins dan Savage (1965)</strong>, *Bold Play* (taruhan penuh sekaligus) adalah strategi optimal saat $p < 1/2$.
 
 ---
 

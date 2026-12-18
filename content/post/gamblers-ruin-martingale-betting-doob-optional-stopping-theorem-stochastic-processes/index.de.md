@@ -89,7 +89,7 @@ $$P_k = \begin{cases} \dfrac{k}{N} & \text{falls } p = q = \dfrac{1}{2} \;\text{
    Da die eindimensionale symmetrische Irrfahrt rekurrent ist, trifft sie die absorbierende Wand bei $0$ mit Wahrscheinlichkeit $1$.
 2. <strong>Die exponentielle Wand des Hausvorteils im Roulette</strong>:
    Versucht ein Spieler mit $k = \$100$, sein Geld durch $\$1$-Einsätze auf $N = \$200$ zu verdoppeln, gilt $P_{100} = \frac{1}{1 + (q/p)^{100}}$.
-   - Im <strong>Europäischen Roulette</strong> ($p = 18/37, q/p = 19/18$) ist $(19/18)^{100} \approx 222,26$, also $P_{100} \approx 0,448\%$ (Ruinwahrscheinlichkeit <strong>$99,552\%$</strong>; bei $\$0,50$-Einsätzen $k=200, N=400$ sogar <strong>$99,998\%$</strong>!).
+   - Im <strong>Europäischen Roulette</strong> ($p = 18/37, q/p = 19/18$) ist $(19/18)^{100} \approx 222,90$, also $P_{100} \approx 0,447\%$ (Ruinwahrscheinlichkeit <strong>$99,553\%$</strong>; bei $\$0,50$-Einsätzen $k=200, N=400$ sogar <strong>$99,998\%$</strong>!).
    - Im <strong>Amerikanischen Roulette</strong> ($p = 18/38, q/p = 10/9$) ist $(10/9)^{100} \approx 37.648,6$, also $P_{100} \approx 0,00266\%$ — eine <strong>Ruinwahrscheinlichkeit von $99,997\%$</strong>! Nach dem Satz von <strong>Dubins und Savage (1965)</strong> ist bei $p < 1/2$ daher *Bold Play* (Alles-auf-eine-Karte, Gewinnchance $18/37 \approx 48,65\%$) optimal.
 
 ---

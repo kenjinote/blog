@@ -78,7 +78,7 @@ $$P_k = \begin{cases} \dfrac{k}{N} & \text{se } p = q = \dfrac{1}{2} \;\text{(Jo
 1. <strong>Ruína de 100% contra um cassino infinitamente rico ($N \to \infty$)</strong>:
    Mesmo em um <strong>jogo 100% justo ($p = 1/2$)</strong>, a probabilidade de ruína eventual é $\lim_{N \to \infty} (1 - k/N) = 1$ (<strong>100% de ruína certa</strong>).
 2. <strong>A parede exponencial na roleta</strong>:
-   Tentar dobrar $k = \$100$ para $N = \$200$ via apostas de $\$1$ fornece $P_{100} = \frac{1}{1 + (q/p)^{100}}$. Na roleta europeia ($p = 18/37$), a chance de sucesso é de apenas $0,448\%$ ($99,55\%$ de ruína; e <strong>$99,998\%$</strong> com apostas de $\$0,50$), e na roleta americana ($p = 18/38, q/p = 10/9$), falha com probabilidade de <strong>$99,997\%$</strong>! Pelo teorema de <strong>Dubins e Savage (1965)</strong>, a aposta ousada (*Bold Play*) é ótima quando $p < 1/2$.
+   Tentar dobrar $k = \$100$ para $N = \$200$ via apostas de $\$1$ fornece $P_{100} = \frac{1}{1 + (q/p)^{100}}$. Na roleta europeia ($p = 18/37$), a chance de sucesso é de apenas $0,447\%$ ($99,553\%$ de ruína; e <strong>$99,998\%$</strong> com apostas de $\$0,50$), e na roleta americana ($p = 18/38, q/p = 10/9$), falha com probabilidade de <strong>$99,997\%$</strong>! Pelo teorema de <strong>Dubins e Savage (1965)</strong>, a aposta ousada (*Bold Play*) é ótima quando $p < 1/2$.
 
 ---
 

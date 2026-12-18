@@ -125,7 +125,7 @@ $$P_k = \begin{cases} \dfrac{k}{N} & \text{若 } p = q = \dfrac{1}{2} \;\text{�
 2. <strong>微小的赌场优势构筑的指数级高墙（轮盘赌翻倍失败率高达 $99.997\%$）</strong>：
    假设你带着 $k = \$100$ 走进赌场，希望翻倍到 $N = \$200$ 就离场。若采取一把全押（<strong>大胆博弈 / Bold Play</strong>），在欧洲轮盘（$p = 18/37$）中成功率高达 <strong>$48.65\%$</strong>。
    但若你每次谨慎地下注 $\$1$（<strong>保守博弈 / Timid Play</strong>，$k = 100, N = 200$），成功概率变为 $P_{100} = \frac{1}{1 + (q/p)^{100}}$：
-   - 在<strong>欧洲轮盘</strong>（$p = 18/37, q/p = 19/18 \approx 1.0556$）中，$(19/18)^{100} \approx 222.26$，成功率仅为 <strong>$0.448\%$</strong>（破产率 <strong>$99.552\%$</strong>；若每次押 $\$0.50$ 即 $k=200, N=400$，破产率高达 <strong>$99.998\%$</strong>）！
+   - 在<strong>欧洲轮盘</strong>（$p = 18/37, q/p = 19/18 \approx 1.0556$）中，$(19/18)^{100} \approx 222.90$，成功率仅为 <strong>$0.447\%$</strong>（破产率 <strong>$99.553\%$</strong>；若每次押 $\$0.50$ 即 $k=200, N=400$，破产率高达 <strong>$99.998\%$</strong>）！
    - 在<strong>美式轮盘</strong>（$p = 18/38, q/p = 10/9 \approx 1.1111$）中，$(10/9)^{100} \approx 37,648.6$，成功率仅为 <strong>$0.00266\%$</strong>，<strong>破产概率高达惊人的 $99.9973\%$</strong>！这正是著名的<strong>杜宾斯-萨维奇定理（Dubins-Savage Theorem, 1965）</strong>：在负期望博弈中，分割赌注会激活大数定律，使你必死无疑；唯有尽量减少博弈次数的“大胆全押”才是最优策略。
 
 ---

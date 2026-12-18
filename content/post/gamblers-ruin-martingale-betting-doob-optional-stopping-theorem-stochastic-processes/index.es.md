@@ -78,7 +78,7 @@ $$P_k = \begin{cases} \dfrac{k}{N} & \text{si } p = q = \dfrac{1}{2} \;\text{(Ju
 1. <strong>Ruina del 100% frente a un casino infinitamente rico ($N \to \infty$)</strong>:
    Incluso en un <strong>juego 100% justo ($p = 1/2$)</strong>, la probabilidad de ruina eventual es $\lim_{N \to \infty} (1 - k/N) = 1$ (<strong>ruina segura al 100%</strong>).
 2. <strong>El muro exponencial en la ruleta</strong>:
-   Intentar duplicar $k = \$100$ a $N = \$200$ mediante apuestas de $\$1$ da $P_{100} = \frac{1}{1 + (q/p)^{100}}$. En la ruleta europea ($p = 18/37$), el éxito es de solo $0,448\%$ ($99,55\%$ de ruina; con apuestas de $\$0,50$ es del <strong>$99,998\%$</strong>), y en la ruleta americana ($p = 18/38, q/p = 10/9$), ¡fracasa con una probabilidad del <strong>$99,997\%$</strong>! Por el teorema de <strong>Dubins y Savage (1965)</strong>, el juego audaz (*Bold Play*) es óptimo cuando $p < 1/2$.
+   Intentar duplicar $k = \$100$ a $N = \$200$ mediante apuestas de $\$1$ da $P_{100} = \frac{1}{1 + (q/p)^{100}}$. En la ruleta europea ($p = 18/37$), el éxito es de solo $0,447\%$ ($99,553\%$ de ruina; con apuestas de $\$0,50$ es del <strong>$99,998\%$</strong>), y en la ruleta americana ($p = 18/38, q/p = 10/9$), ¡fracasa con una probabilidad del <strong>$99,997\%$</strong>! Por el teorema de <strong>Dubins y Savage (1965)</strong>, el juego audaz (*Bold Play*) es óptimo cuando $p < 1/2$.
 
 ---
 
