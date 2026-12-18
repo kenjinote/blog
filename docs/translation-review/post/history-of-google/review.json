@@ -1,0 +1,605 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/history-of-google/index.en.md": {
+      "source": "post/history-of-google/index.md",
+      "sourceHash": "9738ff46353147148c198434e44e5d8aedc96cd2275392f01e6e824b4fe6faf9",
+      "translationHash": "90106f270797ad7348424644996bceaaabf671402c4bde97af30957701224497",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the en edition against the Japanese source across the introduction, all seven numbered sections, and the conclusion. The former four-section summary was expanded to cover all nine source sections; checked the people, events, chronology, causal relationships, product descriptions, and takeaways."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked locale-specific wording for PageRank, BackRub, googol (10^100), search ranking, AdWords, CPC, Ajax, Android/open source, Chrome/V8, Alphabet, deep learning, neural machine translation (GNMT), Transformer/attention, generative AI, multimodal input, and Gemini."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "No derivations or equations occur in the source. Checked the mathematical term googol = 10^100 and retained numerical/date details including 1 GB, the US$1.65 billion YouTube acquisition, dates, and CPC without changing their magnitude. Historical claims were not comprehensively independently fact-checked."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The Japanese source and this translation contain no executable code or code examples."
+        },
+        "links": {
+          "status": "checked",
+          "note": "All six internal search-engine article links use the en route. The localized href appears in the article-only Hugo render, and the live destination returned HTTP 200."
+        }
+      },
+      "summary": "Completed an AI full-section comparison of the en edition with the Japanese source. Replaced the former four-section abbreviated summary with a translation covering all nine source sections, checked terminology and numeric details, and localized all six internal links.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "This review checks translation fidelity against the Japanese source; it does not comprehensively fact-check the source history claims, including market-share superlatives, advertising chronology, the YouTube acquisition characterization, or present-day competitive claims.",
+        "An article-only static build and route check were completed; no full-site, accessibility, visual, performance, or deployed-edition review was performed.",
+        "The article bundle has no Thai edition; only the 12 existing translated editions are included in this review."
+      ],
+      "referencesChecked": [
+        "Google, Our story: https://about.google/company-info/our-story/",
+        "Google, Hitting send on the next 15 years of Gmail: https://blog.google/products-and-platforms/products/gmail/hitting-send-on-the-next-15-years-of-gmail/",
+        "Google, G is for Google (Alphabet announcement): https://blog.google/alphabet/google-alphabet/",
+        "Google DeepMind, AlphaGo: https://deepmind.google/research/alphago/",
+        "Google Research, Attention Is All You Need: https://research.google/pubs/attention-is-all-you-need/",
+        "Sundar Pichai, A personal Google, just for you (mobile first to AI first): https://blog.google/products-and-platforms/products/assistant/personal-google-just-you/",
+        "Google, Found in translation: Neural Machine Translation: https://blog.google/products-and-platforms/products/translate/found-translation-more-accurate-fluent-sentences-google-translate/",
+        "Google, Bard gets its biggest upgrade yet with Gemini: https://blog.google/products-and-platforms/products/gemini/google-bard-try-gemini-ai/",
+        "Google, Chrome: The browser you love, reimagined with AI (2008 launch retrospective): https://blog.google/products-and-platforms/products/chrome/chrome-reimagined-with-ai/",
+        "Internal en search-engine article: https://kenji.blog/en/p/how-search-engines-work/"
+      ]
+    },
+    "post/history-of-google/index.es.md": {
+      "source": "post/history-of-google/index.md",
+      "sourceHash": "9738ff46353147148c198434e44e5d8aedc96cd2275392f01e6e824b4fe6faf9",
+      "translationHash": "bc9c99c0a1541fa814c7c4a0ff8c7519094ab9c7309b82888c9a0f3ce1291671",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the es edition against the Japanese source across the introduction, all seven numbered sections, and the conclusion. The former four-section summary was expanded to cover all nine source sections; checked the people, events, chronology, causal relationships, product descriptions, and takeaways."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked locale-specific wording for PageRank, BackRub, googol (10^100), search ranking, AdWords, CPC, Ajax, Android/open source, Chrome/V8, Alphabet, deep learning, neural machine translation (GNMT), Transformer/attention, generative AI, multimodal input, and Gemini."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "No derivations or equations occur in the source. Checked the mathematical term googol = 10^100 and retained numerical/date details including 1 GB, the US$1.65 billion YouTube acquisition, dates, and CPC without changing their magnitude. Historical claims were not comprehensively independently fact-checked."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The Japanese source and this translation contain no executable code or code examples."
+        },
+        "links": {
+          "status": "checked",
+          "note": "All six internal search-engine article links use the es route. The localized href appears in the article-only Hugo render, and the live destination returned HTTP 200."
+        }
+      },
+      "summary": "Completed an AI full-section comparison of the es edition with the Japanese source. Replaced the former four-section abbreviated summary with a translation covering all nine source sections, checked terminology and numeric details, and localized all six internal links.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "This review checks translation fidelity against the Japanese source; it does not comprehensively fact-check the source history claims, including market-share superlatives, advertising chronology, the YouTube acquisition characterization, or present-day competitive claims.",
+        "An article-only static build and route check were completed; no full-site, accessibility, visual, performance, or deployed-edition review was performed.",
+        "The article bundle has no Thai edition; only the 12 existing translated editions are included in this review."
+      ],
+      "referencesChecked": [
+        "Google, Our story: https://about.google/company-info/our-story/",
+        "Google, Hitting send on the next 15 years of Gmail: https://blog.google/products-and-platforms/products/gmail/hitting-send-on-the-next-15-years-of-gmail/",
+        "Google, G is for Google (Alphabet announcement): https://blog.google/alphabet/google-alphabet/",
+        "Google DeepMind, AlphaGo: https://deepmind.google/research/alphago/",
+        "Google Research, Attention Is All You Need: https://research.google/pubs/attention-is-all-you-need/",
+        "Sundar Pichai, A personal Google, just for you (mobile first to AI first): https://blog.google/products-and-platforms/products/assistant/personal-google-just-you/",
+        "Google, Found in translation: Neural Machine Translation: https://blog.google/products-and-platforms/products/translate/found-translation-more-accurate-fluent-sentences-google-translate/",
+        "Google, Bard gets its biggest upgrade yet with Gemini: https://blog.google/products-and-platforms/products/gemini/google-bard-try-gemini-ai/",
+        "Google, Chrome: The browser you love, reimagined with AI (2008 launch retrospective): https://blog.google/products-and-platforms/products/chrome/chrome-reimagined-with-ai/",
+        "Internal es search-engine article: https://kenji.blog/es/p/how-search-engines-work/"
+      ]
+    },
+    "post/history-of-google/index.fr.md": {
+      "source": "post/history-of-google/index.md",
+      "sourceHash": "9738ff46353147148c198434e44e5d8aedc96cd2275392f01e6e824b4fe6faf9",
+      "translationHash": "8f63a13d350cfbbcb0c2cbaec87ecf8d5904e78f39d5b2755ab6700bde34fde5",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the fr edition against the Japanese source across the introduction, all seven numbered sections, and the conclusion. The former four-section summary was expanded to cover all nine source sections; checked the people, events, chronology, causal relationships, product descriptions, and takeaways."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked locale-specific wording for PageRank, BackRub, googol (10^100), search ranking, AdWords, CPC, Ajax, Android/open source, Chrome/V8, Alphabet, deep learning, neural machine translation (GNMT), Transformer/attention, generative AI, multimodal input, and Gemini."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "No derivations or equations occur in the source. Checked the mathematical term googol = 10^100 and retained numerical/date details including 1 GB, the US$1.65 billion YouTube acquisition, dates, and CPC without changing their magnitude. Historical claims were not comprehensively independently fact-checked."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The Japanese source and this translation contain no executable code or code examples."
+        },
+        "links": {
+          "status": "checked",
+          "note": "All six internal search-engine article links use the fr route. The localized href appears in the article-only Hugo render, and the live destination returned HTTP 200."
+        }
+      },
+      "summary": "Completed an AI full-section comparison of the fr edition with the Japanese source. Replaced the former four-section abbreviated summary with a translation covering all nine source sections, checked terminology and numeric details, and localized all six internal links.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "This review checks translation fidelity against the Japanese source; it does not comprehensively fact-check the source history claims, including market-share superlatives, advertising chronology, the YouTube acquisition characterization, or present-day competitive claims.",
+        "An article-only static build and route check were completed; no full-site, accessibility, visual, performance, or deployed-edition review was performed.",
+        "The article bundle has no Thai edition; only the 12 existing translated editions are included in this review."
+      ],
+      "referencesChecked": [
+        "Google, Our story: https://about.google/company-info/our-story/",
+        "Google, Hitting send on the next 15 years of Gmail: https://blog.google/products-and-platforms/products/gmail/hitting-send-on-the-next-15-years-of-gmail/",
+        "Google, G is for Google (Alphabet announcement): https://blog.google/alphabet/google-alphabet/",
+        "Google DeepMind, AlphaGo: https://deepmind.google/research/alphago/",
+        "Google Research, Attention Is All You Need: https://research.google/pubs/attention-is-all-you-need/",
+        "Sundar Pichai, A personal Google, just for you (mobile first to AI first): https://blog.google/products-and-platforms/products/assistant/personal-google-just-you/",
+        "Google, Found in translation: Neural Machine Translation: https://blog.google/products-and-platforms/products/translate/found-translation-more-accurate-fluent-sentences-google-translate/",
+        "Google, Bard gets its biggest upgrade yet with Gemini: https://blog.google/products-and-platforms/products/gemini/google-bard-try-gemini-ai/",
+        "Google, Chrome: The browser you love, reimagined with AI (2008 launch retrospective): https://blog.google/products-and-platforms/products/chrome/chrome-reimagined-with-ai/",
+        "Internal fr search-engine article: https://kenji.blog/fr/p/how-search-engines-work/"
+      ]
+    },
+    "post/history-of-google/index.de.md": {
+      "source": "post/history-of-google/index.md",
+      "sourceHash": "9738ff46353147148c198434e44e5d8aedc96cd2275392f01e6e824b4fe6faf9",
+      "translationHash": "e6ad28340192f8efede041ad2ced049e4564907436bd7050262271690fbb0987",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the de edition against the Japanese source across the introduction, all seven numbered sections, and the conclusion. The former four-section summary was expanded to cover all nine source sections; checked the people, events, chronology, causal relationships, product descriptions, and takeaways."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked locale-specific wording for PageRank, BackRub, googol (10^100), search ranking, AdWords, CPC, Ajax, Android/open source, Chrome/V8, Alphabet, deep learning, neural machine translation (GNMT), Transformer/attention, generative AI, multimodal input, and Gemini."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "No derivations or equations occur in the source. Checked the mathematical term googol = 10^100 and retained numerical/date details including 1 GB, the US$1.65 billion YouTube acquisition, dates, and CPC without changing their magnitude. Historical claims were not comprehensively independently fact-checked."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The Japanese source and this translation contain no executable code or code examples."
+        },
+        "links": {
+          "status": "checked",
+          "note": "All six internal search-engine article links use the de route. The localized href appears in the article-only Hugo render, and the live destination returned HTTP 200."
+        }
+      },
+      "summary": "Completed an AI full-section comparison of the de edition with the Japanese source. Replaced the former four-section abbreviated summary with a translation covering all nine source sections, checked terminology and numeric details, and localized all six internal links.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "This review checks translation fidelity against the Japanese source; it does not comprehensively fact-check the source history claims, including market-share superlatives, advertising chronology, the YouTube acquisition characterization, or present-day competitive claims.",
+        "An article-only static build and route check were completed; no full-site, accessibility, visual, performance, or deployed-edition review was performed.",
+        "The article bundle has no Thai edition; only the 12 existing translated editions are included in this review."
+      ],
+      "referencesChecked": [
+        "Google, Our story: https://about.google/company-info/our-story/",
+        "Google, Hitting send on the next 15 years of Gmail: https://blog.google/products-and-platforms/products/gmail/hitting-send-on-the-next-15-years-of-gmail/",
+        "Google, G is for Google (Alphabet announcement): https://blog.google/alphabet/google-alphabet/",
+        "Google DeepMind, AlphaGo: https://deepmind.google/research/alphago/",
+        "Google Research, Attention Is All You Need: https://research.google/pubs/attention-is-all-you-need/",
+        "Sundar Pichai, A personal Google, just for you (mobile first to AI first): https://blog.google/products-and-platforms/products/assistant/personal-google-just-you/",
+        "Google, Found in translation: Neural Machine Translation: https://blog.google/products-and-platforms/products/translate/found-translation-more-accurate-fluent-sentences-google-translate/",
+        "Google, Bard gets its biggest upgrade yet with Gemini: https://blog.google/products-and-platforms/products/gemini/google-bard-try-gemini-ai/",
+        "Google, Chrome: The browser you love, reimagined with AI (2008 launch retrospective): https://blog.google/products-and-platforms/products/chrome/chrome-reimagined-with-ai/",
+        "Internal de search-engine article: https://kenji.blog/de/p/how-search-engines-work/"
+      ]
+    },
+    "post/history-of-google/index.pt.md": {
+      "source": "post/history-of-google/index.md",
+      "sourceHash": "9738ff46353147148c198434e44e5d8aedc96cd2275392f01e6e824b4fe6faf9",
+      "translationHash": "71da5b3da891a235ebe70a8ad748851041904cd2bcc7535d32129b6cc566eb31",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the pt edition against the Japanese source across the introduction, all seven numbered sections, and the conclusion. The former four-section summary was expanded to cover all nine source sections; checked the people, events, chronology, causal relationships, product descriptions, and takeaways."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked locale-specific wording for PageRank, BackRub, googol (10^100), search ranking, AdWords, CPC, Ajax, Android/open source, Chrome/V8, Alphabet, deep learning, neural machine translation (GNMT), Transformer/attention, generative AI, multimodal input, and Gemini."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "No derivations or equations occur in the source. Checked the mathematical term googol = 10^100 and retained numerical/date details including 1 GB, the US$1.65 billion YouTube acquisition, dates, and CPC without changing their magnitude. Historical claims were not comprehensively independently fact-checked."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The Japanese source and this translation contain no executable code or code examples."
+        },
+        "links": {
+          "status": "checked",
+          "note": "All six internal search-engine article links use the pt route. The localized href appears in the article-only Hugo render, and the live destination returned HTTP 200."
+        }
+      },
+      "summary": "Completed an AI full-section comparison of the pt edition with the Japanese source. Replaced the former four-section abbreviated summary with a translation covering all nine source sections, checked terminology and numeric details, and localized all six internal links.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "This review checks translation fidelity against the Japanese source; it does not comprehensively fact-check the source history claims, including market-share superlatives, advertising chronology, the YouTube acquisition characterization, or present-day competitive claims.",
+        "An article-only static build and route check were completed; no full-site, accessibility, visual, performance, or deployed-edition review was performed.",
+        "The article bundle has no Thai edition; only the 12 existing translated editions are included in this review."
+      ],
+      "referencesChecked": [
+        "Google, Our story: https://about.google/company-info/our-story/",
+        "Google, Hitting send on the next 15 years of Gmail: https://blog.google/products-and-platforms/products/gmail/hitting-send-on-the-next-15-years-of-gmail/",
+        "Google, G is for Google (Alphabet announcement): https://blog.google/alphabet/google-alphabet/",
+        "Google DeepMind, AlphaGo: https://deepmind.google/research/alphago/",
+        "Google Research, Attention Is All You Need: https://research.google/pubs/attention-is-all-you-need/",
+        "Sundar Pichai, A personal Google, just for you (mobile first to AI first): https://blog.google/products-and-platforms/products/assistant/personal-google-just-you/",
+        "Google, Found in translation: Neural Machine Translation: https://blog.google/products-and-platforms/products/translate/found-translation-more-accurate-fluent-sentences-google-translate/",
+        "Google, Bard gets its biggest upgrade yet with Gemini: https://blog.google/products-and-platforms/products/gemini/google-bard-try-gemini-ai/",
+        "Google, Chrome: The browser you love, reimagined with AI (2008 launch retrospective): https://blog.google/products-and-platforms/products/chrome/chrome-reimagined-with-ai/",
+        "Internal pt search-engine article: https://kenji.blog/pt/p/how-search-engines-work/"
+      ]
+    },
+    "post/history-of-google/index.ru.md": {
+      "source": "post/history-of-google/index.md",
+      "sourceHash": "9738ff46353147148c198434e44e5d8aedc96cd2275392f01e6e824b4fe6faf9",
+      "translationHash": "651648854baa28315f5c9b790619c5bbad0abb71f30177a58d1c1f41f2c68cc1",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the ru edition against the Japanese source across the introduction, all seven numbered sections, and the conclusion. The former four-section summary was expanded to cover all nine source sections; checked the people, events, chronology, causal relationships, product descriptions, and takeaways."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked locale-specific wording for PageRank, BackRub, googol (10^100), search ranking, AdWords, CPC, Ajax, Android/open source, Chrome/V8, Alphabet, deep learning, neural machine translation (GNMT), Transformer/attention, generative AI, multimodal input, and Gemini."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "No derivations or equations occur in the source. Checked the mathematical term googol = 10^100 and retained numerical/date details including 1 GB, the US$1.65 billion YouTube acquisition, dates, and CPC without changing their magnitude. Historical claims were not comprehensively independently fact-checked."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The Japanese source and this translation contain no executable code or code examples."
+        },
+        "links": {
+          "status": "checked",
+          "note": "All six internal search-engine article links use the ru route. The localized href appears in the article-only Hugo render, and the live destination returned HTTP 200."
+        }
+      },
+      "summary": "Completed an AI full-section comparison of the ru edition with the Japanese source. Replaced the former four-section abbreviated summary with a translation covering all nine source sections, checked terminology and numeric details, and localized all six internal links.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "This review checks translation fidelity against the Japanese source; it does not comprehensively fact-check the source history claims, including market-share superlatives, advertising chronology, the YouTube acquisition characterization, or present-day competitive claims.",
+        "An article-only static build and route check were completed; no full-site, accessibility, visual, performance, or deployed-edition review was performed.",
+        "The article bundle has no Thai edition; only the 12 existing translated editions are included in this review."
+      ],
+      "referencesChecked": [
+        "Google, Our story: https://about.google/company-info/our-story/",
+        "Google, Hitting send on the next 15 years of Gmail: https://blog.google/products-and-platforms/products/gmail/hitting-send-on-the-next-15-years-of-gmail/",
+        "Google, G is for Google (Alphabet announcement): https://blog.google/alphabet/google-alphabet/",
+        "Google DeepMind, AlphaGo: https://deepmind.google/research/alphago/",
+        "Google Research, Attention Is All You Need: https://research.google/pubs/attention-is-all-you-need/",
+        "Sundar Pichai, A personal Google, just for you (mobile first to AI first): https://blog.google/products-and-platforms/products/assistant/personal-google-just-you/",
+        "Google, Found in translation: Neural Machine Translation: https://blog.google/products-and-platforms/products/translate/found-translation-more-accurate-fluent-sentences-google-translate/",
+        "Google, Bard gets its biggest upgrade yet with Gemini: https://blog.google/products-and-platforms/products/gemini/google-bard-try-gemini-ai/",
+        "Google, Chrome: The browser you love, reimagined with AI (2008 launch retrospective): https://blog.google/products-and-platforms/products/chrome/chrome-reimagined-with-ai/",
+        "Internal ru search-engine article: https://kenji.blog/ru/p/how-search-engines-work/"
+      ]
+    },
+    "post/history-of-google/index.id.md": {
+      "source": "post/history-of-google/index.md",
+      "sourceHash": "9738ff46353147148c198434e44e5d8aedc96cd2275392f01e6e824b4fe6faf9",
+      "translationHash": "8623b7824afe751c1fcf1a962670e6040b57db415700de1304fb0c75862d79d7",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the id edition against the Japanese source across the introduction, all seven numbered sections, and the conclusion. The former four-section summary was expanded to cover all nine source sections; checked the people, events, chronology, causal relationships, product descriptions, and takeaways."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked locale-specific wording for PageRank, BackRub, googol (10^100), search ranking, AdWords, CPC, Ajax, Android/open source, Chrome/V8, Alphabet, deep learning, neural machine translation (GNMT), Transformer/attention, generative AI, multimodal input, and Gemini."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "No derivations or equations occur in the source. Checked the mathematical term googol = 10^100 and retained numerical/date details including 1 GB, the US$1.65 billion YouTube acquisition, dates, and CPC without changing their magnitude. Historical claims were not comprehensively independently fact-checked."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The Japanese source and this translation contain no executable code or code examples."
+        },
+        "links": {
+          "status": "checked",
+          "note": "All six internal search-engine article links use the id route. The localized href appears in the article-only Hugo render, and the live destination returned HTTP 200."
+        }
+      },
+      "summary": "Completed an AI full-section comparison of the id edition with the Japanese source. Replaced the former four-section abbreviated summary with a translation covering all nine source sections, checked terminology and numeric details, and localized all six internal links.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "This review checks translation fidelity against the Japanese source; it does not comprehensively fact-check the source history claims, including market-share superlatives, advertising chronology, the YouTube acquisition characterization, or present-day competitive claims.",
+        "An article-only static build and route check were completed; no full-site, accessibility, visual, performance, or deployed-edition review was performed.",
+        "The article bundle has no Thai edition; only the 12 existing translated editions are included in this review."
+      ],
+      "referencesChecked": [
+        "Google, Our story: https://about.google/company-info/our-story/",
+        "Google, Hitting send on the next 15 years of Gmail: https://blog.google/products-and-platforms/products/gmail/hitting-send-on-the-next-15-years-of-gmail/",
+        "Google, G is for Google (Alphabet announcement): https://blog.google/alphabet/google-alphabet/",
+        "Google DeepMind, AlphaGo: https://deepmind.google/research/alphago/",
+        "Google Research, Attention Is All You Need: https://research.google/pubs/attention-is-all-you-need/",
+        "Sundar Pichai, A personal Google, just for you (mobile first to AI first): https://blog.google/products-and-platforms/products/assistant/personal-google-just-you/",
+        "Google, Found in translation: Neural Machine Translation: https://blog.google/products-and-platforms/products/translate/found-translation-more-accurate-fluent-sentences-google-translate/",
+        "Google, Bard gets its biggest upgrade yet with Gemini: https://blog.google/products-and-platforms/products/gemini/google-bard-try-gemini-ai/",
+        "Google, Chrome: The browser you love, reimagined with AI (2008 launch retrospective): https://blog.google/products-and-platforms/products/chrome/chrome-reimagined-with-ai/",
+        "Internal id search-engine article: https://kenji.blog/id/p/how-search-engines-work/"
+      ]
+    },
+    "post/history-of-google/index.hi.md": {
+      "source": "post/history-of-google/index.md",
+      "sourceHash": "9738ff46353147148c198434e44e5d8aedc96cd2275392f01e6e824b4fe6faf9",
+      "translationHash": "e5da89e8713c51a67876fd8f19d563e8bc3c194310706a0d0840682a0e1c981a",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the hi edition against the Japanese source across the introduction, all seven numbered sections, and the conclusion. The former four-section summary was expanded to cover all nine source sections; checked the people, events, chronology, causal relationships, product descriptions, and takeaways."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked locale-specific wording for PageRank, BackRub, googol (10^100), search ranking, AdWords, CPC, Ajax, Android/open source, Chrome/V8, Alphabet, deep learning, neural machine translation (GNMT), Transformer/attention, generative AI, multimodal input, and Gemini."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "No derivations or equations occur in the source. Checked the mathematical term googol = 10^100 and retained numerical/date details including 1 GB, the US$1.65 billion YouTube acquisition, dates, and CPC without changing their magnitude. Historical claims were not comprehensively independently fact-checked."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The Japanese source and this translation contain no executable code or code examples."
+        },
+        "links": {
+          "status": "checked",
+          "note": "All six internal search-engine article links use the hi route. The localized href appears in the article-only Hugo render, and the live destination returned HTTP 200."
+        }
+      },
+      "summary": "Completed an AI full-section comparison of the hi edition with the Japanese source. Replaced the former four-section abbreviated summary with a translation covering all nine source sections, checked terminology and numeric details, and localized all six internal links.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "This review checks translation fidelity against the Japanese source; it does not comprehensively fact-check the source history claims, including market-share superlatives, advertising chronology, the YouTube acquisition characterization, or present-day competitive claims.",
+        "An article-only static build and route check were completed; no full-site, accessibility, visual, performance, or deployed-edition review was performed.",
+        "The article bundle has no Thai edition; only the 12 existing translated editions are included in this review."
+      ],
+      "referencesChecked": [
+        "Google, Our story: https://about.google/company-info/our-story/",
+        "Google, Hitting send on the next 15 years of Gmail: https://blog.google/products-and-platforms/products/gmail/hitting-send-on-the-next-15-years-of-gmail/",
+        "Google, G is for Google (Alphabet announcement): https://blog.google/alphabet/google-alphabet/",
+        "Google DeepMind, AlphaGo: https://deepmind.google/research/alphago/",
+        "Google Research, Attention Is All You Need: https://research.google/pubs/attention-is-all-you-need/",
+        "Sundar Pichai, A personal Google, just for you (mobile first to AI first): https://blog.google/products-and-platforms/products/assistant/personal-google-just-you/",
+        "Google, Found in translation: Neural Machine Translation: https://blog.google/products-and-platforms/products/translate/found-translation-more-accurate-fluent-sentences-google-translate/",
+        "Google, Bard gets its biggest upgrade yet with Gemini: https://blog.google/products-and-platforms/products/gemini/google-bard-try-gemini-ai/",
+        "Google, Chrome: The browser you love, reimagined with AI (2008 launch retrospective): https://blog.google/products-and-platforms/products/chrome/chrome-reimagined-with-ai/",
+        "Internal hi search-engine article: https://kenji.blog/hi/p/how-search-engines-work/"
+      ]
+    },
+    "post/history-of-google/index.ar.md": {
+      "source": "post/history-of-google/index.md",
+      "sourceHash": "9738ff46353147148c198434e44e5d8aedc96cd2275392f01e6e824b4fe6faf9",
+      "translationHash": "c70c7138f6126dc8f06e7eb842c925477d206b15786344a0f8663258c692de82",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the ar edition against the Japanese source across the introduction, all seven numbered sections, and the conclusion. The former four-section summary was expanded to cover all nine source sections; checked the people, events, chronology, causal relationships, product descriptions, and takeaways."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked locale-specific wording for PageRank, BackRub, googol (10^100), search ranking, AdWords, CPC, Ajax, Android/open source, Chrome/V8, Alphabet, deep learning, neural machine translation (GNMT), Transformer/attention, generative AI, multimodal input, and Gemini."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "No derivations or equations occur in the source. Checked the mathematical term googol = 10^100 and retained numerical/date details including 1 GB, the US$1.65 billion YouTube acquisition, dates, and CPC without changing their magnitude. Historical claims were not comprehensively independently fact-checked."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The Japanese source and this translation contain no executable code or code examples."
+        },
+        "links": {
+          "status": "checked",
+          "note": "All six internal search-engine article links use the ar route. The localized href appears in the article-only Hugo render, and the live destination returned HTTP 200."
+        }
+      },
+      "summary": "Completed an AI full-section comparison of the ar edition with the Japanese source. Replaced the former four-section abbreviated summary with a translation covering all nine source sections, checked terminology and numeric details, and localized all six internal links.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "This review checks translation fidelity against the Japanese source; it does not comprehensively fact-check the source history claims, including market-share superlatives, advertising chronology, the YouTube acquisition characterization, or present-day competitive claims.",
+        "An article-only static build and route check were completed; no full-site, accessibility, visual, performance, or deployed-edition review was performed.",
+        "The article bundle has no Thai edition; only the 12 existing translated editions are included in this review."
+      ],
+      "referencesChecked": [
+        "Google, Our story: https://about.google/company-info/our-story/",
+        "Google, Hitting send on the next 15 years of Gmail: https://blog.google/products-and-platforms/products/gmail/hitting-send-on-the-next-15-years-of-gmail/",
+        "Google, G is for Google (Alphabet announcement): https://blog.google/alphabet/google-alphabet/",
+        "Google DeepMind, AlphaGo: https://deepmind.google/research/alphago/",
+        "Google Research, Attention Is All You Need: https://research.google/pubs/attention-is-all-you-need/",
+        "Sundar Pichai, A personal Google, just for you (mobile first to AI first): https://blog.google/products-and-platforms/products/assistant/personal-google-just-you/",
+        "Google, Found in translation: Neural Machine Translation: https://blog.google/products-and-platforms/products/translate/found-translation-more-accurate-fluent-sentences-google-translate/",
+        "Google, Bard gets its biggest upgrade yet with Gemini: https://blog.google/products-and-platforms/products/gemini/google-bard-try-gemini-ai/",
+        "Google, Chrome: The browser you love, reimagined with AI (2008 launch retrospective): https://blog.google/products-and-platforms/products/chrome/chrome-reimagined-with-ai/",
+        "Internal ar search-engine article: https://kenji.blog/ar/p/how-search-engines-work/"
+      ]
+    },
+    "post/history-of-google/index.ko.md": {
+      "source": "post/history-of-google/index.md",
+      "sourceHash": "9738ff46353147148c198434e44e5d8aedc96cd2275392f01e6e824b4fe6faf9",
+      "translationHash": "b64f45aa0a169b32f1fb85c879fe23c43e925c21e6978adb14d1e36f9880d3b7",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the ko edition against the Japanese source across the introduction, all seven numbered sections, and the conclusion. The former four-section summary was expanded to cover all nine source sections; checked the people, events, chronology, causal relationships, product descriptions, and takeaways."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked locale-specific wording for PageRank, BackRub, googol (10^100), search ranking, AdWords, CPC, Ajax, Android/open source, Chrome/V8, Alphabet, deep learning, neural machine translation (GNMT), Transformer/attention, generative AI, multimodal input, and Gemini."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "No derivations or equations occur in the source. Checked the mathematical term googol = 10^100 and retained numerical/date details including 1 GB, the US$1.65 billion YouTube acquisition, dates, and CPC without changing their magnitude. Historical claims were not comprehensively independently fact-checked."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The Japanese source and this translation contain no executable code or code examples."
+        },
+        "links": {
+          "status": "checked",
+          "note": "All six internal search-engine article links use the ko route. The localized href appears in the article-only Hugo render, and the live destination returned HTTP 200."
+        }
+      },
+      "summary": "Completed an AI full-section comparison of the ko edition with the Japanese source. Replaced the former four-section abbreviated summary with a translation covering all nine source sections, checked terminology and numeric details, and localized all six internal links.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "This review checks translation fidelity against the Japanese source; it does not comprehensively fact-check the source history claims, including market-share superlatives, advertising chronology, the YouTube acquisition characterization, or present-day competitive claims.",
+        "An article-only static build and route check were completed; no full-site, accessibility, visual, performance, or deployed-edition review was performed.",
+        "The article bundle has no Thai edition; only the 12 existing translated editions are included in this review."
+      ],
+      "referencesChecked": [
+        "Google, Our story: https://about.google/company-info/our-story/",
+        "Google, Hitting send on the next 15 years of Gmail: https://blog.google/products-and-platforms/products/gmail/hitting-send-on-the-next-15-years-of-gmail/",
+        "Google, G is for Google (Alphabet announcement): https://blog.google/alphabet/google-alphabet/",
+        "Google DeepMind, AlphaGo: https://deepmind.google/research/alphago/",
+        "Google Research, Attention Is All You Need: https://research.google/pubs/attention-is-all-you-need/",
+        "Sundar Pichai, A personal Google, just for you (mobile first to AI first): https://blog.google/products-and-platforms/products/assistant/personal-google-just-you/",
+        "Google, Found in translation: Neural Machine Translation: https://blog.google/products-and-platforms/products/translate/found-translation-more-accurate-fluent-sentences-google-translate/",
+        "Google, Bard gets its biggest upgrade yet with Gemini: https://blog.google/products-and-platforms/products/gemini/google-bard-try-gemini-ai/",
+        "Google, Chrome: The browser you love, reimagined with AI (2008 launch retrospective): https://blog.google/products-and-platforms/products/chrome/chrome-reimagined-with-ai/",
+        "Internal ko search-engine article: https://kenji.blog/ko/p/how-search-engines-work/"
+      ]
+    },
+    "post/history-of-google/index.zh-cn.md": {
+      "source": "post/history-of-google/index.md",
+      "sourceHash": "9738ff46353147148c198434e44e5d8aedc96cd2275392f01e6e824b4fe6faf9",
+      "translationHash": "9cadba30893ecb9be0fbaf9de9cc102fa226da03bcd75ff9f03c945fb13439bf",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the zh-cn edition against the Japanese source across the introduction, all seven numbered sections, and the conclusion. The former four-section summary was expanded to cover all nine source sections; checked the people, events, chronology, causal relationships, product descriptions, and takeaways."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked locale-specific wording for PageRank, BackRub, googol (10^100), search ranking, AdWords, CPC, Ajax, Android/open source, Chrome/V8, Alphabet, deep learning, neural machine translation (GNMT), Transformer/attention, generative AI, multimodal input, and Gemini."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "No derivations or equations occur in the source. Checked the mathematical term googol = 10^100 and retained numerical/date details including 1 GB, the US$1.65 billion YouTube acquisition, dates, and CPC without changing their magnitude. Historical claims were not comprehensively independently fact-checked."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The Japanese source and this translation contain no executable code or code examples."
+        },
+        "links": {
+          "status": "checked",
+          "note": "All six internal search-engine article links use the zh-cn route. The localized href appears in the article-only Hugo render, and the live destination returned HTTP 200."
+        }
+      },
+      "summary": "Completed an AI full-section comparison of the zh-cn edition with the Japanese source. Replaced the former four-section abbreviated summary with a translation covering all nine source sections, checked terminology and numeric details, and localized all six internal links.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "This review checks translation fidelity against the Japanese source; it does not comprehensively fact-check the source history claims, including market-share superlatives, advertising chronology, the YouTube acquisition characterization, or present-day competitive claims.",
+        "An article-only static build and route check were completed; no full-site, accessibility, visual, performance, or deployed-edition review was performed.",
+        "The article bundle has no Thai edition; only the 12 existing translated editions are included in this review."
+      ],
+      "referencesChecked": [
+        "Google, Our story: https://about.google/company-info/our-story/",
+        "Google, Hitting send on the next 15 years of Gmail: https://blog.google/products-and-platforms/products/gmail/hitting-send-on-the-next-15-years-of-gmail/",
+        "Google, G is for Google (Alphabet announcement): https://blog.google/alphabet/google-alphabet/",
+        "Google DeepMind, AlphaGo: https://deepmind.google/research/alphago/",
+        "Google Research, Attention Is All You Need: https://research.google/pubs/attention-is-all-you-need/",
+        "Sundar Pichai, A personal Google, just for you (mobile first to AI first): https://blog.google/products-and-platforms/products/assistant/personal-google-just-you/",
+        "Google, Found in translation: Neural Machine Translation: https://blog.google/products-and-platforms/products/translate/found-translation-more-accurate-fluent-sentences-google-translate/",
+        "Google, Bard gets its biggest upgrade yet with Gemini: https://blog.google/products-and-platforms/products/gemini/google-bard-try-gemini-ai/",
+        "Google, Chrome: The browser you love, reimagined with AI (2008 launch retrospective): https://blog.google/products-and-platforms/products/chrome/chrome-reimagined-with-ai/",
+        "Internal zh-cn search-engine article: https://kenji.blog/zh-cn/p/how-search-engines-work/"
+      ]
+    },
+    "post/history-of-google/index.zh-tw.md": {
+      "source": "post/history-of-google/index.md",
+      "sourceHash": "9738ff46353147148c198434e44e5d8aedc96cd2275392f01e6e824b4fe6faf9",
+      "translationHash": "92922a6105163e446f6e6e0e9ecd088df2f6c8eeb58c47a6c31157376e0bf7f7",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the zh-tw edition against the Japanese source across the introduction, all seven numbered sections, and the conclusion. The former four-section summary was expanded to cover all nine source sections; checked the people, events, chronology, causal relationships, product descriptions, and takeaways."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked locale-specific wording for PageRank, BackRub, googol (10^100), search ranking, AdWords, CPC, Ajax, Android/open source, Chrome/V8, Alphabet, deep learning, neural machine translation (GNMT), Transformer/attention, generative AI, multimodal input, and Gemini."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "No derivations or equations occur in the source. Checked the mathematical term googol = 10^100 and retained numerical/date details including 1 GB, the US$1.65 billion YouTube acquisition, dates, and CPC without changing their magnitude. Historical claims were not comprehensively independently fact-checked."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The Japanese source and this translation contain no executable code or code examples."
+        },
+        "links": {
+          "status": "checked",
+          "note": "All six internal search-engine article links use the zh-tw route. The localized href appears in the article-only Hugo render, and the live destination returned HTTP 200."
+        }
+      },
+      "summary": "Completed an AI full-section comparison of the zh-tw edition with the Japanese source. Replaced the former four-section abbreviated summary with a translation covering all nine source sections, checked terminology and numeric details, and localized all six internal links.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "This review checks translation fidelity against the Japanese source; it does not comprehensively fact-check the source history claims, including market-share superlatives, advertising chronology, the YouTube acquisition characterization, or present-day competitive claims.",
+        "An article-only static build and route check were completed; no full-site, accessibility, visual, performance, or deployed-edition review was performed.",
+        "The article bundle has no Thai edition; only the 12 existing translated editions are included in this review."
+      ],
+      "referencesChecked": [
+        "Google, Our story: https://about.google/company-info/our-story/",
+        "Google, Hitting send on the next 15 years of Gmail: https://blog.google/products-and-platforms/products/gmail/hitting-send-on-the-next-15-years-of-gmail/",
+        "Google, G is for Google (Alphabet announcement): https://blog.google/alphabet/google-alphabet/",
+        "Google DeepMind, AlphaGo: https://deepmind.google/research/alphago/",
+        "Google Research, Attention Is All You Need: https://research.google/pubs/attention-is-all-you-need/",
+        "Sundar Pichai, A personal Google, just for you (mobile first to AI first): https://blog.google/products-and-platforms/products/assistant/personal-google-just-you/",
+        "Google, Found in translation: Neural Machine Translation: https://blog.google/products-and-platforms/products/translate/found-translation-more-accurate-fluent-sentences-google-translate/",
+        "Google, Bard gets its biggest upgrade yet with Gemini: https://blog.google/products-and-platforms/products/gemini/google-bard-try-gemini-ai/",
+        "Google, Chrome: The browser you love, reimagined with AI (2008 launch retrospective): https://blog.google/products-and-platforms/products/chrome/chrome-reimagined-with-ai/",
+        "Internal zh-tw search-engine article: https://kenji.blog/zh-tw/p/how-search-engines-work/"
+      ]
+    }
+  }
+}
