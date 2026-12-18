@@ -33,7 +33,11 @@ X_i = \begin{cases}
 \end{cases}
 $$
 
-Die Position nach $n$ Schritten ist $S_n = \sum_{i=1}^n X_i$.
+Die Position nach $n$ Schritten ist die Summe aller einzelnen Verschiebungen:
+
+$$
+S_n = X_1 + X_2 + \dots + X_n = \sum_{i=1}^n X_i
+$$
 
 ```mermaid
 flowchart LR
@@ -48,6 +52,12 @@ flowchart LR
 
 ### Binomialverteilung
 
+Geht die Teilchen bei $n$ Schritten $k$-mal nach rechts und $n-k$-mal nach links, ist seine Position:
+
+$$
+S_n = k \times (+1) + (n-k) \times (-1) = 2k - n
+$$
+
 Die Wahrscheinlichkeit $P(S_n = m)$ für Position $m$ nach $n$ Schritten ist:
 
 $$
@@ -57,10 +67,21 @@ $$
 ## Erwartungswert und Varianz
 
 $$
-E[X_i] = 0, \quad V(X_i) = 1
+E[X_i] = (+1) \times \frac{1}{2} + (-1) \times \frac{1}{2} = 0
 $$
+
 $$
-E[S_n] = 0, \quad V(S_n) = n
+V(X_i) = E[X_i^2] - (E[X_i])^2 = (1)^2 \times \frac{1}{2} + (-1)^2 \times \frac{1}{2} - 0 = 1
+$$
+
+Da die Schritte unabhängig sind, gilt:
+
+$$
+E[S_n] = \sum_{i=1}^n E[X_i] = 0
+$$
+
+$$
+V(S_n) = \sum_{i=1}^n V(X_i) = n
 $$
 
 Im Durchschnitt bleibt man bei 0, aber die Streuung ist $\sqrt{n}$. Das ist das Hauptmerkmal des [Random Walk](https://kenji.blog/de/p/random-walk/)s.
@@ -73,9 +94,29 @@ $$
 f(x, n) \approx \frac{1}{\sqrt{2\pi n}} \exp\left( - \frac{x^2}{2n} \right)
 $$
 
+Genau genommen beschreibt der zentrale Grenzwertsatz die Konvergenz nach Zentrierung und Skalierung. Die Formel oben nähert die Dichte der nicht standardisierten Summe $S_n$ mit Varianz $n$ an.
+
 ## Ableitung der Diffusionsgleichung
 
-Im kontinuierlichen Grenzwert ($\Delta x \to 0, \Delta t \to 0$) ergibt sich die **Diffusionsgleichung** (Wärmeleitungsgleichung):
+Teilen wir den Raum in Intervalle $\Delta x$ und die Zeit in Intervalle $\Delta t$. Sei $P(x,t)$ die Wahrscheinlichkeit, das Teilchen zur Zeit $t$ am Ort $x$ zu finden. Es erreicht $x$ zur Zeit $t+\Delta t$ von $x-\Delta x$ oder $x+\Delta x$ aus:
+
+$$
+P(x, t + \Delta t) = \frac{1}{2} P(x - \Delta x, t) + \frac{1}{2} P(x + \Delta x, t)
+$$
+
+Subtrahieren wir $P(x,t)$ auf beiden Seiten:
+
+$$
+P(x, t + \Delta t) - P(x, t) = \frac{1}{2} \left[ P(x - \Delta x, t) - 2P(x, t) + P(x + \Delta x, t) \right]
+$$
+
+Nun teilen wir durch $\Delta t$ und multiplizieren die rechte Seite mit $(\Delta x)^2/(\Delta x)^2$:
+
+$$
+\frac{P(x, t + \Delta t) - P(x, t)}{\Delta t} = \frac{(\Delta x)^2}{2 \Delta t} \frac{P(x - \Delta x, t) - 2P(x, t) + P(x + \Delta x, t)}{(\Delta x)^2}
+$$
+
+Im Grenzwert $\Delta x \to 0$ und $\Delta t \to 0$ ergibt sich die **Diffusionsgleichung** (Wärmeleitungsgleichung). Dabei sei $D=\lim (\Delta x)^2/(2\Delta t)$ eine endliche Konstante, der Diffusionskoeffizient:
 
 $$
 \frac{\partial P}{\partial t} = D \frac{\partial^2 P}{\partial x^2}
@@ -102,8 +143,12 @@ Albert Einstein erklärte 1905 die Brownsche Bewegung der Pollen als [Random Wal
 
 ## Pólyas Rekurrenzsatz
 
+Für den einfachen symmetrischen Nächste-Nachbar-Walk auf dem Gitter $\mathbb{Z}^d$, bei dem jeder der $2d$ Nachbarpunkte gleich wahrscheinlich ist, hängt die Rückkehrwahrscheinlichkeit von der Dimension ab:
+
+
+Für den einfachen symmetrischen Nächste-Nachbar-Walk auf dem Gitter $\mathbb{Z}^d$, bei dem jeder der $2d$ Nachbarpunkte gleich wahrscheinlich ist, hängt die Rückkehrwahrscheinlichkeit von der Dimension ab:
 - **1D und 2D**: Rückkehrwahrscheinlichkeit zum Ursprung ist $1$ (100%).
-- **3D oder höher**: Wahrscheinlichkeit $< 1$. Man kann sich "verirren".
+- **3D oder höher**: Wahrscheinlichkeit $< 1$ (in 3D etwa $0.3405$). Es besteht eine positive Wahrscheinlichkeit, nie zum Ursprung zurückzukehren.
 
 > "A drunk man will find his way home, but a drunk bird may get lost forever."
 

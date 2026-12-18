@@ -33131,6 +33131,138 @@
       "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/history-of-nvidia/review.json",
       "evidenceHash": "e2018b33d4a1f3455c3ac68921516452c758a8417534227a7263cd609b4082fa"
+    },
+    "post/random-walk/index.en.md": {
+      "source": "post/random-walk/index.md",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "f28593211b0f83075de8d1d47f5e4a81c01275a4bb210fd80e94ffebf19f8648",
+      "translationHash": "1b6ca66f09a6086a1a995c2faee49f5683e3a0f39795b6a0f083616fba6e654f",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "evidence": "docs/translation-review/post/random-walk/review.json",
+      "evidenceHash": "b2621401fa1fe688cbb0f9fefc028a89a1923d5e7bfc011a4e7c47793fdaaf24"
+    },
+    "post/random-walk/index.es.md": {
+      "source": "post/random-walk/index.md",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "f28593211b0f83075de8d1d47f5e4a81c01275a4bb210fd80e94ffebf19f8648",
+      "translationHash": "c621f5c2b3414de42a29073301c0e2bc43b8a68f6f58f895d3f18b5c51bb6249",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "evidence": "docs/translation-review/post/random-walk/review.json",
+      "evidenceHash": "21907f8774c2c66edcfe2e738f5ebe5642c25fc298b5ffce57d825483b533497"
+    },
+    "post/random-walk/index.fr.md": {
+      "source": "post/random-walk/index.md",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "f28593211b0f83075de8d1d47f5e4a81c01275a4bb210fd80e94ffebf19f8648",
+      "translationHash": "db04594f340d3a22315339e9ef574ccb5c5c1f21cf7a2dba9a189f71a0941c48",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "evidence": "docs/translation-review/post/random-walk/review.json",
+      "evidenceHash": "127f511c24769c040386d404c8885c6f3173f38e8d0c628a5f21ad6a134a8bca"
+    },
+    "post/random-walk/index.de.md": {
+      "source": "post/random-walk/index.md",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "f28593211b0f83075de8d1d47f5e4a81c01275a4bb210fd80e94ffebf19f8648",
+      "translationHash": "d67eb96e235528db7fc0fd105cbb76fd098b267d2c53508810be730b6a7c82d7",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "evidence": "docs/translation-review/post/random-walk/review.json",
+      "evidenceHash": "426a5c70668ccf5442d7a52d3135e0b09e0ad68b832703bb0afc002f71f042cb"
+    },
+    "post/random-walk/index.pt.md": {
+      "source": "post/random-walk/index.md",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "f28593211b0f83075de8d1d47f5e4a81c01275a4bb210fd80e94ffebf19f8648",
+      "translationHash": "495844924ebb0c654cdd5f30481b434475251e3786b2e303c4bab9da6c710a3c",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "evidence": "docs/translation-review/post/random-walk/review.json",
+      "evidenceHash": "67562237e2131cbafa86ff2f17a8827ff564204a16b8c898f005f6e80f6ef330"
+    },
+    "post/random-walk/index.ru.md": {
+      "source": "post/random-walk/index.md",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "f28593211b0f83075de8d1d47f5e4a81c01275a4bb210fd80e94ffebf19f8648",
+      "translationHash": "97a89060f80c34cb97493e7eeb3932f1a0c62bcc393ac8cf99b7c67c01763609",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "evidence": "docs/translation-review/post/random-walk/review.json",
+      "evidenceHash": "90c7d7a6cc4808131a66f114df616f0375f1a8fd6fecde296369705b22871009"
+    },
+    "post/random-walk/index.id.md": {
+      "source": "post/random-walk/index.md",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "f28593211b0f83075de8d1d47f5e4a81c01275a4bb210fd80e94ffebf19f8648",
+      "translationHash": "d0b76c0650c580dbf79a45f3cbf652f9df28ce7a9624421b7fb17d2a1bc56e4c",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "evidence": "docs/translation-review/post/random-walk/review.json",
+      "evidenceHash": "a21878a6362452cf7072ba27006f515417ad73d3a31c396a699ae8ebcec3c46c"
+    },
+    "post/random-walk/index.hi.md": {
+      "source": "post/random-walk/index.md",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "f28593211b0f83075de8d1d47f5e4a81c01275a4bb210fd80e94ffebf19f8648",
+      "translationHash": "54efd186f518efd7e253807493839cf7d569279d6c221cac22bfccccc9fd28b4",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "evidence": "docs/translation-review/post/random-walk/review.json",
+      "evidenceHash": "728f11cb42e490d7b894e2ed7a38be3874651c75c0949680045fdec51d9379ae"
+    },
+    "post/random-walk/index.ar.md": {
+      "source": "post/random-walk/index.md",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "f28593211b0f83075de8d1d47f5e4a81c01275a4bb210fd80e94ffebf19f8648",
+      "translationHash": "46f2e41d3103bc8005aa9f8ec8e032ed4278e601e9eb92acf87e823434dd7d87",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "evidence": "docs/translation-review/post/random-walk/review.json",
+      "evidenceHash": "080aaf2d1e5f34a184a08b46953d7d4036a6bb3251740809dce90f25a4486fae"
+    },
+    "post/random-walk/index.ko.md": {
+      "source": "post/random-walk/index.md",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "f28593211b0f83075de8d1d47f5e4a81c01275a4bb210fd80e94ffebf19f8648",
+      "translationHash": "4dea51e5ebca0a0f2bc2f29675a8833fbc1da76b4861ed5eeb6828b13cd56df1",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "evidence": "docs/translation-review/post/random-walk/review.json",
+      "evidenceHash": "00d43f5b6e97faf1982626eb70de326848c1c94d3f5a3d0031fc227b8be4d9a0"
+    },
+    "post/random-walk/index.zh-cn.md": {
+      "source": "post/random-walk/index.md",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "f28593211b0f83075de8d1d47f5e4a81c01275a4bb210fd80e94ffebf19f8648",
+      "translationHash": "643e0c38bcc2b7e445aac51659c92ac6ec065c312b351761de25dc76d98f6cc6",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "evidence": "docs/translation-review/post/random-walk/review.json",
+      "evidenceHash": "dfce1ef434d0d0832a46084d816ad8edd9c913b30edb2d8d55a10ab268ce534f"
+    },
+    "post/random-walk/index.zh-tw.md": {
+      "source": "post/random-walk/index.md",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "f28593211b0f83075de8d1d47f5e4a81c01275a4bb210fd80e94ffebf19f8648",
+      "translationHash": "7d23aabb3e153768fd388847f4c56557d4554fe19543d3fecc83f6f67cc4c4dd",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "evidence": "docs/translation-review/post/random-walk/review.json",
+      "evidenceHash": "85b152048f076b05a81113a0745ddd30c51c5c4f189961778f4ba2a585c10698"
     }
   }
 }

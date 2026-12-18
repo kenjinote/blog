@@ -31,11 +31,13 @@ Considérons la marche aléatoire unidimensionnelle la plus simple. Supposons qu
 Soit $X_i$ la variable aléatoire représentant le déplacement à l'étape $i$, alors $X_i$ prend les valeurs suivantes :
 
 $$
-X_i = \begin{cases} 
-+1 & (\text{probabilité } 1/2) \\ 
--1 & (\text{probabilité } 1/2) 
+X_i = \begin{cases}
++1 & (\text{probabilité } 1/2) \\
+-1 & (\text{probabilité } 1/2)
 \end{cases}
 $$
+
+
 
 La position $S_n$ de la particule après $n$ pas est exprimée comme la somme des déplacements à chaque étape :
 
@@ -104,6 +106,8 @@ $$
 f(x, n) \approx \frac{1}{\sqrt{2\pi n}} \exp\left( - \frac{x^2}{2n} \right)
 $$
 
+À proprement parler, le théorème central limite décrit la convergence après centrage et réduction. La formule ci-dessus approche la densité de la somme non standardisée $S_n$, dont la variance vaut $n$.
+
 Ceci est l'expression directe du [Théorème Central Limite](https://kenji.blog/fr/p/central-limit-theorem/).
 
 ## Dérivation de l'Équation de Diffusion (Équation de la Chaleur)
@@ -124,6 +128,10 @@ P(x, t + \Delta t) - P(x, t) = \frac{1}{2} \left[ P(x - \Delta x, t) - 2P(x, t) 
 $$
 
 En divisant par $\Delta t$ et en multipliant le côté droit par $(\Delta x)^2 / (\Delta x)^2$, puis en prenant la limite $\Delta x \to 0$ et $\Delta t \to 0$, avec une constante $D = \lim \frac{(\Delta x)^2}{2 \Delta t}$ :
+
+$$
+\frac{P(x, t + \Delta t) - P(x, t)}{\Delta t} = \frac{(\Delta x)^2}{2 \Delta t} \frac{P(x - \Delta x, t) - 2P(x, t) + P(x + \Delta x, t)}{(\Delta x)^2}
+$$
 
 $$
 \frac{\partial P}{\partial t} = D \frac{\partial^2 P}{\partial x^2}
@@ -160,6 +168,8 @@ Albert Einstein, en 1905, a expliqué mathématiquement le mouvement brownien d�
 
 Le **Théorème de récurrence de Pólya** (1921) montre que la probabilité de revenir à l'origine (probabilité de récurrence) dépend de la dimension :
 
+
+Pour la marche simple symétrique sur le réseau $\mathbb{Z}^d$, où chacun des $2d$ sites voisins est choisi avec la même probabilité, la probabilité de retour dépend de la dimension :
 - **1D et 2D** : Probabilité de $1$ (100%). Retour certain.
 - **3D et plus** : Probabilité inférieure à $1$ (environ $0.3405$ en 3D). Il se peut qu'elle ne revienne jamais.
 
