@@ -377,6 +377,49 @@
         "UK Board of Banking Supervision, Barings inquiry: https://www.gov.uk/government/publications/report-into-the-collapse-of-barings-bank",
         "U.S. President’s Working Group, LTCM report: https://home.treasury.gov/system/files/236/hedgfund.pdf"
       ]
+    },
+    "post/gamblers-ruin-martingale-betting-doob-optional-stopping-theorem-stochastic-processes/index.id.md": {
+      "source": "post/gamblers-ruin-martingale-betting-doob-optional-stopping-theorem-stochastic-processes/index.ja.md",
+      "sourceHash": "b6016fabe4e441acc02a78d10cfcda369c381451634fd0faa4831b08521f610e",
+      "translationHash": "297c59874bda54bcf105a7773697e6c9e4b05faf21c156224fcc9865044e1c0d",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the Indonesian introduction and Chapters 1–7 with Japanese. Corrected Charles Wells’s history; Arabic and Hindi editions still omit Chapters 4–7."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Indonesian terminology for Martingale betting versus martingale process, gambler’s ruin, stopping time, filtration, uniform integrability, FTAP, and Kelly."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Rechecked roulette run-wait and tail calculations, roulette probabilities, gambler’s-ruin recurrence, OST assumptions, duration/Wald formulas, synthesis table, and Kelly result under stated assumptions."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code. Both Mermaid diagrams and mathematical markup checked statically and in generated HTML; no browser visual rendering."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "No direct hyperlinks in the Indonesian article. Barings and LTCM claims checked against official UK and U.S. reports; deployed links were not checked."
+        }
+      },
+      "summary": "AI section-by-section review of the Indonesian introduction and Chapters 1–7 against Japanese. Corrected the Wells history, added consecutive-loss expected-wait calculations, checked formulas and theorem assumptions, and generated the Indonesian route. Scope remains incomplete.",
+      "limitations": [
+        "AI reviewer; no native-language editor sign-off.",
+        "Mermaid diagrams checked statically, not visually rendered.",
+        "Full-site Hugo build did not complete due high memory use.",
+        "No deployed-page or accessibility verification.",
+        "Two other non-English translations still omit Chapters 4–7; this review covers only this article/language."
+      ],
+      "referencesChecked": [
+        "UK Board of Banking Supervision, Barings inquiry: https://www.gov.uk/government/publications/report-into-the-collapse-of-barings-bank",
+        "U.S. President’s Working Group, LTCM report: https://home.treasury.gov/system/files/236/hedgfund.pdf"
+      ]
     }
   }
 }
