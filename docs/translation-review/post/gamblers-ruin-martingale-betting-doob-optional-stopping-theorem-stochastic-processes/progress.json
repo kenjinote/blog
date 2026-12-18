@@ -6,7 +6,7 @@
   "status": "partial_review_incomplete_scope",
   "source": {
     "file": "post/gamblers-ruin-martingale-betting-doob-optional-stopping-theorem-stochastic-processes/index.ja.md",
-    "hash": "53a2876ed50a45ee7a367b09855f513b4b1de68d25334ba826010128be13abea"
+    "hash": "79d56fb91267b08349d4ab15e6713202d165b869f993d2cb323ccf5ed527e0d7"
   },
   "structuralAudit": {
     "method": "Compared top-level Markdown headings and Chapter 1 display-equation counts; this is a coverage screen, not a full translation review.",
@@ -41,8 +41,8 @@
         "The reported 10-loss expected waiting time was corrected from roughly 15 hours to about 32 hours at 50 spins/hour.",
         "Chapter 1 equations match exactly between Japanese and English."
       ],
-      "sourceHash": "53a2876ed50a45ee7a367b09855f513b4b1de68d25334ba826010128be13abea",
-      "translationHash": "e6bdfbc4e6e0bb826189b23bb7e52339225af961cb382b3057008f3d731d8a6c"
+      "sourceHash": "79d56fb91267b08349d4ab15e6713202d165b869f993d2cb323ccf5ed527e0d7",
+      "translationHash": "436370678240275cde4cb313d299ee4eb9bf486d58bc6a05b9f11243fa5ab73c"
     },
     "chapter2_en": {
       "reviewedAt": "2026-12-19",
@@ -53,8 +53,8 @@
         "The equations and probability conclusions agree. English uses a more compact display for the geometric-difference recurrence and omits an intermediate displayed substitution that is stated in prose; this does not change the derivation or result.",
         "The historical summary is shorter in English (it does not name Carcavi), but it retains the 1656 transmission date and does not reverse the source's chronology."
       ],
-      "sourceHash": "53a2876ed50a45ee7a367b09855f513b4b1de68d25334ba826010128be13abea",
-      "translationHash": "e6bdfbc4e6e0bb826189b23bb7e52339225af961cb382b3057008f3d731d8a6c",
+      "sourceHash": "79d56fb91267b08349d4ab15e6713202d165b869f993d2cb323ccf5ed527e0d7",
+      "translationHash": "436370678240275cde4cb313d299ee4eb9bf486d58bc6a05b9f11243fa5ab73c",
       "mathCheck": "Compared the 14 English display-math blocks with the corresponding Japanese derivation; equations and conclusions agree, with extra explanatory displays in Japanese.",
       "links": "No links in Chapter 2; citations and references later in the article are not yet reviewed."
     },
@@ -67,7 +67,7 @@
         "The diagram incorrectly implied that failure to meet all three sufficient OST conditions entails failure of expectation preservation. The three conditions are sufficient, not necessary; when none applies, those conditions alone do not decide whether expectations agree.",
         "The prose now limits the conclusion to what the sufficient conditions guarantee and notes uniform integrability as a general sufficient criterion."
       ],
-      "sourceHash": "53a2876ed50a45ee7a367b09855f513b4b1de68d25334ba826010128be13abea",
+      "sourceHash": "79d56fb91267b08349d4ab15e6713202d165b869f993d2cb323ccf5ed527e0d7",
       "translationHash": "14617d893edc06ea767cc6b3e33fbd6f5ee452ba3946dcfaf48109894e4f6b087",
       "build": "Article-only Hugo v0.139.0 build succeeded and generated the Spanish route; article scope remains incomplete."
     },
@@ -82,8 +82,8 @@
         "Removed an unsupported claim about casino hospitality being designed to induce timid play.",
         "Corrected European-roulette calculations: (19/18)^100 ≈ 222.900, success ≈ 0.4466%, and the $5-unit table value ≈ 25.325%. The recalculated $0.50-unit values are also recorded accurately."
       ],
-      "sourceHash": "53a2876ed50a45ee7a367b09855f513b4b1de68d25334ba826010128be13abea",
-      "translationHash": "e6bdfbc4e6e0bb826189b23bb7e52339225af961cb382b3057008f3d731d8a6c",
+      "sourceHash": "79d56fb91267b08349d4ab15e6713202d165b869f993d2cb323ccf5ed527e0d7",
+      "translationHash": "436370678240275cde4cb313d299ee4eb9bf486d58bc6a05b9f11243fa5ab73c",
       "mathCheck": "Independently recalculated (19/18)^k and (10/9)^100, bold-play probabilities, and success/ruin percentages with Python; display values now agree after rounding.",
       "links": "No hyperlinks in Chapter 3; the cited Dubins–Savage result was checked against academic sources. Later references remain unaudited.",
       "referencesChecked": [
@@ -100,8 +100,8 @@
         "Changed the condition on H_k from the inaccurate set-membership notation H_k ∈ F_(k−1) to measurability with respect to that sigma-algebra.",
         "Limited the theorem’s conclusion to bounded predictable strategies at fixed times under the stated assumptions; arbitrary unbounded stakes and stopping times need additional conditions."
       ],
-      "sourceHash": "53a2876ed50a45ee7a367b09855f513b4b1de68d25334ba826010128be13abea",
-      "translationHash": "e6bdfbc4e6e0bb826189b23bb7e52339225af961cb382b3057008f3d731d8a6c",
+      "sourceHash": "79d56fb91267b08349d4ab15e6713202d165b869f993d2cb323ccf5ed527e0d7",
+      "translationHash": "436370678240275cde4cb313d299ee4eb9bf486d58bc6a05b9f11243fa5ab73c",
       "mathematics": "Reviewed definitions and discrete transform equations; the English formulas match the Japanese exposition. Boundedness/integrability conditions are now stated with the conclusion.",
       "referencesChecked": [
         "Jean Ville, Étude critique de la notion de collectif (1939), digitized thesis record: https://www.numdam.org/item/THESE_1939__218__1_0/",
@@ -118,8 +118,8 @@
         "Made the third OST sufficient condition explicitly apply to increments while the process has not yet stopped.",
         "Corrected the Mermaid diagram so failure to verify the three listed sufficient conditions does not automatically imply OST failure. For the doubling example, non-UI is instead shown by the tail-expectation calculation."
       ],
-      "sourceHash": "53a2876ed50a45ee7a367b09855f513b4b1de68d25334ba826010128be13abea",
-      "translationHash": "e6bdfbc4e6e0bb826189b23bb7e52339225af961cb382b3057008f3d731d8a6c",
+      "sourceHash": "79d56fb91267b08349d4ab15e6713202d165b869f993d2cb323ccf5ed527e0d7",
+      "translationHash": "436370678240275cde4cb313d299ee4eb9bf486d58bc6a05b9f11243fa5ab73c",
       "mathCheck": "Checked E[tau]=2, the stopped expectation identity at finite t, and (2^t−1)·2^(−t)=1−2^(−t); equations agree between Japanese and English.",
       "referencesChecked": [
         "Durham University, Stochastic Processes lecture notes, Optional Stopping Theorem and standard sufficient conditions: https://www.maths.dur.ac.uk/stats/courses/StochProc34/1718Martingales34.pdf#page=6"
@@ -133,15 +133,35 @@
       "findings": [
         "The formulas and conclusions agree. Replaced “equivalent to Wald’s First Identity” with the precise description that the drift-adjusted OST calculation gives this instance of Wald’s identity; Wald’s identity is a special result, not equivalent to the full OST."
       ],
-      "sourceHash": "53a2876ed50a45ee7a367b09855f513b4b1de68d25334ba826010128be13abea",
-      "translationHash": "e6bdfbc4e6e0bb826189b23bb7e52339225af961cb382b3057008f3d731d8a6c",
+      "sourceHash": "79d56fb91267b08349d4ab15e6713202d165b869f993d2cb323ccf5ed527e0d7",
+      "translationHash": "436370678240275cde4cb313d299ee4eb9bf486d58bc6a05b9f11243fa5ab73c",
       "mathCheck": "Checked the fair-game result E[tau]=k(N−k), the biased probability P_k, the biased expected duration (k−NP_k)/(q−p), and the q>p infinite-house limit k/(q−p).",
       "links": "No hyperlinks in Chapter 6; references and links elsewhere are not part of this section review."
+    },
+    "chapter7_en": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "English Chapter 7 compared with Japanese, including the synthesis table, FTAP statement, financial-strategy discussion, Kelly fraction, log-growth formula, and conclusion.",
+      "findings": [
+        "Qualified the FTAP equivalence by stating the semimartingale-market and trading assumptions; in the general setting the equivalent measure makes discounted prices local martingales, with true martingale status requiring added integrability.",
+        "Limited the Kelly fraction f*=p−q to independent even-money bets and clarified that zero probability of hitting exactly zero is a property of this idealized model, not a practical no-ruin guarantee.",
+        "Replaced broad claims about all hedge funds and bettors with qualified descriptions of tail-risk strategies and model constraints.",
+        "The synthesis table matches the Japanese formulas and reflects the corrected roulette probabilities and chapter-5 sufficient-condition caveat."
+      ],
+      "sourceHash": "79d56fb91267b08349d4ab15e6713202d165b869f993d2cb323ccf5ed527e0d7",
+      "translationHash": "436370678240275cde4cb313d299ee4eb9bf486d58bc6a05b9f11243fa5ab73c",
+      "mathCheck": "Differentiating g(f)=p log(1+f)+q log(1−f) gives f*=p−q for p+q=1; for 0<f*<1 each finite-step wealth factor is positive. Checked the table against the Chapter 1 and Chapter 6 formulas.",
+      "referencesChecked": [
+        "Harrison and Kreps (1979), Martingales and arbitrage in multiperiod securities markets: https://www.sciencedirect.com/science/article/abs/pii/0022053179900437",
+        "Delbaen and Schachermayer, Fundamental Theorem of Asset Pricing for Unbounded Stochastic Processes: https://people.math.ethz.ch/~delbaen/ftp/preprints/NLB.pdf",
+        "Kelly (1956), A New Interpretation of Information Rate: https://onlinelibrary.wiley.com/doi/10.1002/j.1538-7305.1956.tb03809.x"
+      ]
     }
   },
   "targetedEdits": {
     "ja": "Corrected the table-limit framing and ten-loss expected-wait estimate.",
-    "en": "Aligned the table-limit explanation, corrected the expected-wait estimate, and corrected Chapter 3 probability values and model assumptions.",
+    "en": "Corrected table-limit and expected-wait claims, roulette probabilities, the law-of-large-numbers explanation, martingale history and notation, optional-stopping/Wald wording, and qualified FTAP/Kelly claims.",
     "de": "Changed the universal casino table-limit claim to a qualified example.",
     "fr": "Changed the universal casino table-limit claim to a qualified example.",
     "ko": "Changed the universal casino table-limit claim to a qualified example.",
@@ -191,7 +211,7 @@
     "hugoVersion": "v0.139.0 extended",
     "exitCode": 0,
     "generatedArticlePages": 13,
-    "renderedChecks": "All 13 localized routes generated; corrected ten-loss estimate, Chapter 3 roulette values, Chapters 4–5 qualifications, and Chapter 6 wording appear in Japanese and English HTML.",
+    "renderedChecks": "All 13 localized routes generated; current Japanese and English pages include reviewed/corrected content through Chapter 7. No deployed-page, browser visual, or full-site review has been completed.",
     "warnings": [
       "Article-only build warns about missing search, archives and JSON home layouts.",
       "Portuguese theme translation warnings remain.",

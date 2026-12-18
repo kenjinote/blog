@@ -3,39 +3,38 @@
   "reviews": {
     "post/gamblers-ruin-martingale-betting-doob-optional-stopping-theorem-stochastic-processes/index.en.md": {
       "source": "post/gamblers-ruin-martingale-betting-doob-optional-stopping-theorem-stochastic-processes/index.ja.md",
-      "sourceHash": "53a2876ed50a45ee7a367b09855f513b4b1de68d25334ba826010128be13abea",
-      "translationHash": "e6bdfbc4e6e0bb826189b23bb7e52339225af961cb382b3057008f3d731d8a6c",
+      "sourceHash": "79d56fb91267b08349d4ab15e6713202d165b869f993d2cb323ccf5ed527e0d7",
+      "translationHash": "436370678240275cde4cb313d299ee4eb9bf486d58bc6a05b9f11243fa5ab73c",
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the English introduction and Chapters 1–6 with Japanese. Corrected the run-wait estimate, roulette values and assumptions, historical and notation issues, OST qualifications, and the description of Wald's identity. Chapter 7 remains unreviewed."
+          "note": "Compared the English introduction and Chapters 1–7 with Japanese. Corrected numerical and conceptual errors in Chapters 1, 3, 4, 5, and 6; Chapter 7's FTAP and Kelly claims are now qualified to the relevant models and assumptions. The article's other 11 translations remain unreviewed."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked betting-system/process terminology, gambler's ruin, absorbing barriers, subfair game, Bold Play, filtration, predictable process, stopping time, uniform integrability, and Wald's First Identity through Chapter 6. Chapter 7 remains unchecked."
+          "note": "Checked terminology throughout the English introduction and Chapters 1–7, including gambling strategy versus martingale process, ruin/stopping terms, FTAP, local martingale, and Kelly fraction. Remaining translated editions are unreviewed."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Compared Chapter 1 equations, Chapter 2 ruin derivation, Chapter 3 roulette calculations, Chapter 4 transform proof, Chapter 5 OST conditions and tail expectation, and Chapter 6 fair/biased ruin and duration formulas. Corrected the overclaim that Doob's OST is equivalent to Wald's First Identity; Chapter 6 formulas were checked algebraically."
+          "note": "Compared display equations throughout English Chapters 1–7 with Japanese; recalculated the Chapter 1 wait estimate and Chapter 3 roulette values; checked Chapters 2, 4–6 probability, stopping, and duration formulas; differentiated the Kelly growth function to verify f*=p−q."
         },
         "code": {
           "status": "checked",
-          "note": "Compared the Chapter 1 and Chapter 5 Mermaid diagrams with Japanese. Chapters 2–4 and 6 contain no executable code or diagrams. Static diagram review only; no visual rendering."
+          "note": "Compared Chapter 1 and Chapter 5 Mermaid diagrams with Japanese; no executable code occurs in the English article. Diagram checks were static; no browser visual rendering was done."
         },
         "links": {
           "status": "not_applicable",
-          "note": "No hyperlinks occur in the reviewed introduction and Chapters 1–6. Chapter 4 history and Chapter 5 OST conditions were checked against academic/university sources. Chapter 7 references and links remain unaudited."
+          "note": "No direct hyperlinks occur in the reviewed English article. The cited sources for martingale history, OST, FTAP, and Kelly were checked against academic or primary sources. The remaining 11 translations and deployed-page links have not been audited."
         }
       },
-      "summary": "Partial AI review of the English introduction and Chapters 1–6 against Japanese. Corrected numerical, historical, notation, stopping-theorem, and Wald-identity issues. This does not constitute an article-level review.",
+      "summary": "Full sentence-level AI review of the English introduction and Chapters 1–7 against Japanese, with corrections to mathematical values and overbroad theorem claims. The overall article translation-review objective remains incomplete because the other 11 editions, visual integration, and deployed page have not been reviewed.",
       "limitations": [
-        "Chapter 7 has not been compared sentence by sentence.",
-        "The other 11 translated editions remain unreviewed; their structural headings show chapters 4–7 are absent and require expansion.",
-        "References in Chapter 7 and whole-article terminology remain unaudited.",
-        "The Chapter 1 and Chapter 5 Mermaid diagrams were checked statically but not visually rendered; no full-site or deployed-page review was performed.",
+        "The other 11 translated editions remain unreviewed; each is structurally abbreviated and lacks Chapters 4–7.",
+        "The Chapter 1 and Chapter 5 Mermaid diagrams were checked statically but not visually rendered.",
+        "No full-site build, assistive-technology review, or deployed-page verification was performed.",
         "Reviewer is AI; no native-language editor has signed off."
       ]
     }
