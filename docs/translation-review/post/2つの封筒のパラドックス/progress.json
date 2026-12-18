@@ -14,10 +14,11 @@
     "sourceTopLevelSections": 9,
     "translationTopLevelSections": {
       "en": 9,
-      "zh-cn": 9
+      "zh-cn": 9,
+      "zh-tw": 9
     },
     "findings": [
-      "All 12 translations have nine top-level sections; English and Simplified Chinese have been reviewed in this pass. The other 10 translations remain unreviewed."
+      "All 12 translations have nine top-level sections; English, Simplified Chinese, and Traditional Chinese have been reviewed in this pass. The other nine translations remain unreviewed."
     ]
   },
   "sectionReviews": {
@@ -164,6 +165,78 @@
       "scope": "第9节核对倒数交换比率的依赖关系、往返交换、信息变化和决策结论的适用范围。",
       "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
       "translationHash": "91423e62eb767c9a3140c041b7e004791bf8988c417855b61be3193743880ceb"
+    },
+    "section1_zh-tw": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "繁體中文第1節對照日文：信封選擇機制、公平且獨立的選擇、正且有限的單次金額實現值，以及該實現值不代表均值有限。",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "b8592684364f320823f7f2d1d9b1492437786067e89c147a0d1f607a4184a6c6"
+    },
+    "section2_zh-tw": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "第2節核對25%誘人計算、觀測後等機率假設無根據、錯誤推理循環圖和真正的條件機率錯誤。",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "b8592684364f320823f7f2d1d9b1492437786067e89c147a0d1f607a4184a6c6"
+    },
+    "section3_zh-tw": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "第3節核對開封前對稱性、X/Y同分配、有限期望值結論，以及無窮期望值下不可相減的限制。",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "b8592684364f320823f7f2d1d9b1492437786067e89c147a0d1f607a4184a6c6"
+    },
+    "section4_zh-tw": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "第4節依離散先驗與貝氏定理核對q(x)、條件交換利得公式、支持集和分母條件。",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "b8592684364f320823f7f2d1d9b1492437786067e89c147a0d1f607a4184a6c6"
+    },
+    "section5_zh-tw": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "第5節核對5000/10000日圓先驗、觀測後條件機率、12500期望值、整體觀測機率與零平均利得，以及有限預算反例。",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "b8592684364f320823f7f2d1d9b1492437786067e89c147a0d1f607a4184a6c6"
+    },
+    "section6_zh-tw": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "第6節核對有限期望值下g(X)可積、全期望法則與平均交換利得為零；MIT課程講義支持定理條件。",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "b8592684364f320823f7f2d1d9b1492437786067e89c147a0d1f607a4184a6c6"
+    },
+    "section7_zh-tw": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "第7節對照Broome原文核對正規化幾何先驗、無窮期望值、2/5後驗、所有支持點的正條件利得、正負部均無窮及帶正負號期望未定義。",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "b8592684364f320823f7f2d1d9b1492437786067e89c147a0d1f607a4184a6c6"
+    },
+    "section8_zh-tw": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "第8節對照Broome推導核對連續變數變換係數、條件密度、密度正規化/無窮期望值與q(x)>1/3。",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "b8592684364f320823f7f2d1d9b1492437786067e89c147a0d1f607a4184a6c6"
+    },
+    "section9_zh-tw": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "第9節核對倒數交換比率彼此相依、往返交換、觀察後資訊改變，以及決策結論的適用範圍。",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "b8592684364f320823f7f2d1d9b1492437786067e89c147a0d1f607a4184a6c6"
     }
   },
   "translations": {
@@ -174,6 +247,10 @@
     "post/2つの封筒のパラドックス/index.zh-cn.md": {
       "status": "scope_incomplete",
       "note": "简体中文版全部9节与日文原文逐节核对。其他10种译文仍未校阅；文章单独构建成功。暂无母语编辑签字、图表浏览器目视、全站构建或上线核查。"
+    },
+    "post/2つの封筒のパラドックス/index.zh-tw.md": {
+      "status": "scope_incomplete",
+      "note": "繁體中文版全部9節與日文原文逐節核對。其他9種譯文仍未校閱；文章單獨構建成功。尚無母語編輯簽核、圖表瀏覽器目視、全站構建或上線確認。"
     }
   },
   "build": {

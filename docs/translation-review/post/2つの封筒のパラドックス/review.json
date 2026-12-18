@@ -90,6 +90,51 @@
         "Internal Simplified Chinese Bayes theorem: https://kenji.blog/zh-cn/p/bayes-theorem/",
         "Internal Simplified Chinese St. Petersburg paradox: https://kenji.blog/zh-cn/p/st-petersburg-paradox/"
       ]
+    },
+    "post/2つの封筒のパラドックス/index.zh-tw.md": {
+      "source": "post/2つの封筒のパラドックス/index.md",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "b8592684364f320823f7f2d1d9b1492437786067e89c147a0d1f607a4184a6c6",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all nine Traditional Chinese sections with Japanese. Conditional-probability models, finite/infinite mean distinction, continuous-density example, and decision caveats agree. Nine other translations remain unreviewed."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Taiwan Traditional Chinese usage for 事前分配、條件期望值、支持集、可積分、正部/負部、連續密度 and 交換比率."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Recalculated q(x), 12,500-yen conditional expectation, zero unconditional gain, normalized geometric prior/infinite mean, 2/5 posterior and 11x/10 result, infinite positive/negative parts, and density change-of-variables factor."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code blocks. Both Mermaid diagrams were checked against the text and generated HTML; no browser visual rendering."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked Broome’s Oxford-hosted article, MIT recitation on total expectation, Berkeley measure-theory page, and the live localized Traditional Chinese Bayes and St. Petersburg internal links. Deployed article links remain unchecked."
+        }
+      },
+      "summary": "AI review of all nine Traditional Chinese sections against Japanese. No translation defect needing a text change was found. Rechecked the Bayes calculations, infinite-mean examples, diagram logic and references. Scope remains incomplete pending nine other translations and publication-level checks.",
+      "limitations": [
+        "AI reviewer; no native Taiwan Traditional Chinese editor sign-off.",
+        "Mermaid diagrams checked statically and in generated HTML, not visually in a browser.",
+        "No full-site build, accessibility review, or deployed-page check.",
+        "The other nine translations remain unreviewed."
+      ],
+      "referencesChecked": [
+        "John Broome, “The Two-Envelope Paradox,” Analysis 55(1), 1995, pp. 6–11: https://users.ox.ac.uk/~sfop0060/pdf/Two%20envelope%20paradox.pdf",
+        "MIT 6.436J/15.085J, Recitation 3, total expectation: https://ocw.mit.edu/courses/6-436j-fundamentals-of-probability-fall-2018/c1ab69cb198badcebee42d5880784439_MIT6_436JF18_rec3.pdf",
+        "Will Fithian, Measure Theory Basics: https://www.stat.berkeley.edu/~wfithian/courses/stat210a/measure-theory-basics.html",
+        "Internal Traditional Chinese Bayes theorem: https://kenji.blog/zh-tw/p/bayes-theorem/",
+        "Internal Traditional Chinese St. Petersburg paradox: https://kenji.blog/zh-tw/p/st-petersburg-paradox/"
+      ]
     }
   }
 }
