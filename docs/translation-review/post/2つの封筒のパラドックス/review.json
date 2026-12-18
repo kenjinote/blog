@@ -225,6 +225,51 @@
         "Internal Spanish Bayes theorem: https://kenji.blog/es/p/bayes-theorem/",
         "Internal Spanish St. Petersburg paradox: https://kenji.blog/es/p/st-petersburg-paradox/"
       ]
+    },
+    "post/2つの封筒のパラドックス/index.ko.md": {
+      "source": "post/2つの封筒のパラドックス/index.md",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "ba1726107e4f185cfd7938b4945b3b7383e875817d65cfcd99421afcda93d3ad",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all nine Korean sections with Japanese. The conditional-probability models, finite/infinite expectation distinction, continuous example, and decision caveats agree. Six other translations remain unreviewed."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Korean terminology for 사전 분포, 조건부 기댓값, 지지집합, 적분 가능성, 양/음 부분, 연속 밀도, and 교환 비율."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Recalculated q(x), 12,500-yen conditional expectation, zero unconditional gain, normalized geometric prior/infinite mean, 2/5 posterior and 11x/10 result, infinite signed parts, and continuous change-of-variables factor."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code blocks. Both Mermaid diagrams checked against the article and generated HTML; no browser visual rendering."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked Broome’s Oxford-hosted article, MIT total-expectation recitation, Berkeley measure-theory page, and live localized Korean Bayes/St. Petersburg internal links. Deployed article links remain unchecked."
+        }
+      },
+      "summary": "AI review of all nine Korean sections against Japanese. No translation defect requiring a text edit was found. Rechecked Bayes calculations, infinite-mean examples, diagrams, and references. Scope remains incomplete pending six other translations and publication-level checks.",
+      "limitations": [
+        "AI reviewer; no native Korean editor sign-off.",
+        "Mermaid diagrams checked statically and in generated HTML, not visually in a browser.",
+        "No full-site build, accessibility review, or deployed-page check.",
+        "The other six translations remain unreviewed."
+      ],
+      "referencesChecked": [
+        "John Broome, “The Two-Envelope Paradox,” Analysis 55(1), 1995, pp. 6–11: https://users.ox.ac.uk/~sfop0060/pdf/Two%20envelope%20paradox.pdf",
+        "MIT 6.436J/15.085J, Recitation 3, total expectation: https://ocw.mit.edu/courses/6-436j-fundamentals-of-probability-fall-2018/c1ab69cb198badcebee42d5880784439_MIT6_436JF18_rec3.pdf",
+        "Will Fithian, Measure Theory Basics: https://www.stat.berkeley.edu/~wfithian/courses/stat210a/measure-theory-basics.html",
+        "Internal Korean Bayes theorem: https://kenji.blog/ko/p/bayes-theorem/",
+        "Internal Korean St. Petersburg paradox: https://kenji.blog/ko/p/st-petersburg-paradox/"
+      ]
     }
   }
 }

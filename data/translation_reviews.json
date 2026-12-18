@@ -3052,13 +3052,14 @@
     },
     "post/2つの封筒のパラドックス/index.ko.md": {
       "source": "post/2つの封筒のパラドックス/index.md",
-      "reviewedAt": "2026-10-30",
-      "reviewer": "Codex (AI)",
       "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
       "translationHash": "ba1726107e4f185cfd7938b4945b3b7383e875817d65cfcd99421afcda93d3ad",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
       "reviewKind": "ai",
-      "evidence": "docs/translation-review/batch-025.json",
-      "evidenceHash": "e0b32666c6b0d9bf7cb9fe52e4f07d7792ed59ef1ccc6041bdd5c16c2121d862"
+      "evidence": "docs/translation-review/post/2つの封筒のパラドックス/review.json",
+      "evidenceHash": "d47f0ad31ed2a7922ae7d3fae1d5e6c17d3b1ffdf0c66b9949dd71e957c0501a",
+      "scopeIncomplete": true
     },
     "post/2つの封筒のパラドックス/index.pt.md": {
       "source": "post/2つの封筒のパラドックス/index.md",

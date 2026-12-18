@@ -17,10 +17,11 @@
       "zh-cn": 9,
       "zh-tw": 9,
       "fr": 9,
-      "es": 9
+      "es": 9,
+      "ko": 9
     },
     "findings": [
-      "All 12 translations have nine top-level sections; English, Simplified Chinese, Traditional Chinese, French, and Spanish have been reviewed in this pass. The other seven translations remain unreviewed."
+      "All 12 translations have nine top-level sections; English, Simplified Chinese, Traditional Chinese, French, Spanish, and Korean have been reviewed in this pass. The other six translations remain unreviewed."
     ]
   },
   "sectionReviews": {
@@ -383,6 +384,78 @@
       "scope": "Sección 9 comprobada: cocientes recíprocos dependientes, vuelta al sobre inicial, cambio de información y límites de la conclusión decisional.",
       "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
       "translationHash": "4b113e688b49d2f21fa5d9253ef01f22119b3f8540c43e77bd1b83ab02446a9f"
+    },
+    "section1_ko": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "한국어 1절을 일본어 원문과 비교: 봉투 생성 방식, 공정·독립 선택, 매회 유한한 실현액과 유한 기대값의 구분.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "ba1726107e4f185cfd7938b4945b3b7383e875817d65cfcd99421afcda93d3ad"
+    },
+    "section2_ko": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "2절의 25% 계산, 관측 후 등확률 가정의 근거 부족, 잘못된 순환 추론도와 조건화 오류를 확인.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "ba1726107e4f185cfd7938b4945b3b7383e875817d65cfcd99421afcda93d3ad"
+    },
+    "section3_ko": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "3절의 개봉 전 대칭성, X/Y의 동일 분포, 유한 기대값 결론과 무한대 차감의 한계를 확인.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "ba1726107e4f185cfd7938b4945b3b7383e875817d65cfcd99421afcda93d3ad"
+    },
+    "section4_ko": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "4절의 이산 사전분포, 베이즈 식 q(x), 조건부 교환 이득 식, 지지집합과 양의 분모 조건을 확인.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "ba1726107e4f185cfd7938b4945b3b7383e875817d65cfcd99421afcda93d3ad"
+    },
+    "section5_ko": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "5절의 5,000/10,000엔 사전분포, 조건부 확률, 12,500엔 기대값, 전체 관측 확률과 평균 이득 0, 유한 예산 반례를 확인.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "ba1726107e4f185cfd7938b4945b3b7383e875817d65cfcd99421afcda93d3ad"
+    },
+    "section6_ko": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "6절의 유한 기대값하 g(X)의 적분 가능성, 전체 기댓값 법칙, 평균 교환 이득 0을 확인; MIT 강의 노트로 조건 확인.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "ba1726107e4f185cfd7938b4945b3b7383e875817d65cfcd99421afcda93d3ad"
+    },
+    "section7_ko": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "7절을 Broome 원문과 대조: 정규화된 기하 사전분포, 무한 기대값, 2/5 사후확률, 지지집합 전반의 양의 조건부 이득, 양·음 부분의 무한대와 부호 있는 차이의 미정의성을 확인.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "ba1726107e4f185cfd7938b4945b3b7383e875817d65cfcd99421afcda93d3ad"
+    },
+    "section8_ko": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "8절을 Broome 유도와 대조: 연속 변수변환 계수, 조건부 밀도 공식, 정규화/무한 기대값, q(x)>1/3을 확인.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "ba1726107e4f185cfd7938b4945b3b7383e875817d65cfcd99421afcda93d3ad"
+    },
+    "section9_ko": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "9절의 역수이자 종속적인 교환비, 원래 봉투로 돌아옴, 관측 후 정보 변화와 의사결정 결론의 한계를 확인.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "ba1726107e4f185cfd7938b4945b3b7383e875817d65cfcd99421afcda93d3ad"
     }
   },
   "translations": {
@@ -405,6 +478,10 @@
     "post/2つの封筒のパラドックス/index.es.md": {
       "status": "scope_incomplete",
       "note": "Las nueve secciones en español se compararon con el original japonés. Las otras siete traducciones siguen sin revisar; la compilación del artículo aislado pasó. Sin revisión nativa, inspección visual en navegador, compilación completa ni comprobación de publicación."
+    },
+    "post/2つの封筒のパラドックス/index.ko.md": {
+      "status": "scope_incomplete",
+      "note": "한국어 9개 절을 일본어 원문과 대조했습니다. 다른 6개 번역은 미검토이며, 기사 단독 빌드는 통과했습니다. 원어민 검토, 브라우저 시각 검토, 전체 사이트 빌드와 배포 확인은 남아 있습니다."
     }
   },
   "build": {
