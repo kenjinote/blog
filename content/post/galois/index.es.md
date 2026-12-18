@@ -22,17 +22,17 @@ La vida escolar en el liceo era aburrida para él, pero su vida cambió por comp
 
 [Galois](https://kenji.blog/es/p/galois/) quería desesperadamente ingresar a la École Polytechnique, la institución académica más alta donde se reunían los mejores matemáticos de Francia en ese momento. Sin embargo, **fracasó dos veces en el examen de ingreso**.
 
-Galois suspendió el examen de ingreso en 1828 y volvió a suspenderlo en 1829. La conocida historia de que arrojó un borrador de pizarra a un examinador no está confirmada. Poco antes del segundo intento, su padre se suicidó después de que el sacerdote local difundiera escritos difamatorios sobre él; no hay pruebas de que se debiera a una conspiración política.
+Galois suspendió el examen de ingreso en 1828 y volvió a suspenderlo en 1829, pocas semanas después del suicidio de su padre. Su padre se había quitado la vida después de que el sacerdote local difundiera escritos falsificados que difamaban a la familia. La conocida historia de que Galois arrojó un borrador de pizarra durante el segundo examen no está confirmada. El duelo por su padre y la dificultad para exponer oralmente sus ideas matemáticas pudieron influir en el resultado.
 
 En última instancia, se inscribió en la École Normale, que se consideraba un escalón por debajo de la École Polytechnique.
 
-### Papeles perdidos y el desprecio de la Academia
+### Presentación y evaluación de sus trabajos
 
 [Galois](https://kenji.blog/es/p/galois/) resumió sus descubrimientos matemáticos en artículos y los presentó a la Academia de Ciencias de Francia. Sin embargo, siguió una serie de eventos desafortunados.
 
-El primer trabajo llegó a manos de [Cauchy](https://kenji.blog/es/p/cauchy/), quien aconsejó a Galois revisarlo y combinarlo con otro trabajo. En 1830 Galois presentó una memoria para un premio de la Academia; tras la muerte de Fourier, el manuscrito no apareció. En 1831, Poisson evaluó otra memoria más extensa: consideró que el argumento no estaba suficientemente claro ni desarrollado, pero animó a Galois a presentar una exposición más completa.
+[Cauchy](https://kenji.blog/es/p/cauchy/) estuvo a cargo de evaluar los primeros trabajos de Galois. Más tarde, al enterarse de que algunos resultados coincidían con investigaciones de Abel, Galois revisó su trabajo siguiendo el consejo de Cauchy. La memoria que envió a Fourier para el premio de la Academia de 1830 no se encontró tras la muerte de Fourier y no llegó a ser evaluada.
 
-El rechazo de Poisson no demuestra que no comprendiera el valor de la teoría: señaló que el argumento no estaba suficientemente claro ni desarrollado y animó a Galois a presentarlo de forma más completa.
+Poisson evaluó la memoria que Galois presentó en 1831 y dijo que el argumento no era suficientemente claro ni estaba suficientemente desarrollado para poder juzgar su rigor. Sin embargo, recomendó a Galois publicar su investigación en una forma más completa.
 
 ### Activismo político y encarcelamiento
 
@@ -40,15 +40,15 @@ La época estaba en medio de la "Revolución de Julio" de 1830. Un ardiente repu
 
 Posteriormente, se unió a la artillería de la Guardia Nacional, pero debido a sus actividades políticas radicales, fue arrestado y encarcelado. Incluso en prisión, continuó su investigación matemática, pero se agotó física y mentalmente.
 
-### El duelo fatal y su testamento
+### El duelo fatal y su última carta
 
-Durante una epidemia de cólera, Galois fue trasladado a un centro de atención, donde conoció a Stéphanie-Félicie du Motel. El 30 de mayo de 1832 resultó herido en un duelo. Las circunstancias exactas no están claras; se ha relacionado el duelo con Stéphanie, pero otras explicaciones siguen siendo inciertas.
+Durante una epidemia de cólera, Galois fue trasladado fuera de la prisión y conoció a Stéphanie-Félicie du Motel, hija de un médico. El 30 de mayo de 1832 se batió en duelo con el republicano Perscheux d’Herbinville. Las circunstancias exactas no están claras; se ha relacionado el duelo con Stéphanie.
 
-La noche anterior al duelo, Galois escribió a su amigo Auguste Chevalier y resumió algunas ideas matemáticas. En el margen de un manuscrito anotó, en esencia, que aún quedaba algo por completar en la demostración y que no tenía tiempo. La historia de que escribió toda su teoría esa noche es exagerada: ya había trabajado en ella antes.
+La noche anterior al duelo, Galois dejó por escrito sus resultados matemáticos para su íntimo amigo Auguste Chevalier. En el margen del manuscrito anotó, en esencia, que aún quedaba algo por completar en la demostración y que no tenía tiempo. Esa nota dio origen a la leyenda de que escribió toda su teoría en una sola noche; como ya había presentado un trabajo relacionado en 1831, se considera que la historia es exagerada.
 
 El 30 de mayo de 1832, Galois recibió un disparo en el abdomen y murió al día siguiente, a los 20 años. Las palabras que se suelen atribuirle al dirigirse a su hermano deben tratarse como una anécdota transmitida posteriormente.
 
-## 2. Logros matemáticos: ¿Qué es la Teoría de [Galois](https://kenji.blog/es/p/galois/)?
+## 2. Logros matemáticos: ¿Qué es la [Teoría de Galois](https://kenji.blog/es/p/galois-theory/)?
 
 El mayor legado de Galois es lo que hoy se llama la **Teoría de Galois**. Esta ofrece una respuesta estructural a cuándo un polinomio se puede resolver por radicales. El polinomio general de grado 5 o superior no se puede resolver por radicales, aunque sí existen polinomios concretos de esos grados que son resolubles.
 
@@ -62,12 +62,12 @@ A principios del siglo XIX, Ruffini y [Abel](https://kenji.blog/es/p/abel/) demo
 
 ### Grupos y cuerpos: La correspondencia de [Galois](https://kenji.blog/es/p/galois/)
 
-El núcleo de la Teoría de [Galois](https://kenji.blog/es/p/galois/) radica en mostrar que existe una hermosa correspondencia entre dos objetos matemáticos aparentemente completamente diferentes: los "Cuerpos" (Campos) y los "Grupos".
+El núcleo de la [Teoría de Galois](https://kenji.blog/es/p/galois-theory/) consiste en mostrar que existe una correspondencia entre dos objetos matemáticos que parecen muy diferentes: los cuerpos y los grupos.
 
 - **Cuerpo (Field)**: Un conjunto de números donde las cuatro operaciones aritméticas básicas (suma, resta, multiplicación, división) se pueden realizar libremente. Representa la extensión del espacio que contiene los coeficientes y las raíces de una ecuación.
 - **Grupo (Group)**: Una colección de simetrías o transformaciones. Representa la estructura de las operaciones (automorfismos) que permutan las raíces de una ecuación.
 
-Para una extensión de Galois finita $L/K$, existe una **correspondencia de Galois** entre los cuerpos intermedios $M$, con $K \subseteq M \subseteq L$, y los subgrupos $H$ de $\mathrm{Gal}(L/K)$. A $M$ le corresponde el subgrupo $\mathrm{Gal}(L/M)$.
+Para una extensión de Galois finita $L/K$, existe una **correspondencia de Galois** que invierte el orden de inclusión entre los cuerpos intermedios $M$, con $K \subseteq M \subseteq L$, y los subgrupos $H$ de $\mathrm{Gal}(L/K)$. A $M$ le corresponde el subgrupo $\mathrm{Gal}(L/M)$.
 
 A continuación se muestra un diagrama (Mermaid) que ilustra esta hermosa correspondencia.
 
