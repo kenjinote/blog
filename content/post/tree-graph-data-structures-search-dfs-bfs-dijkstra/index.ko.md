@@ -37,7 +37,7 @@ graph TD
 트리 구조에서의 탐색의 기본으로서 깊이 우선 탐색(DFS)과 너비 우선 탐색(BFS)이 있습니다.
 
 ## 2. 깊이 우선 탐색(DFS: Depth-First Search)
-깊이 우선 탐색은 어느 노드에서 출발하여 가능한 한 깊이 나아가고, 막다른 곳에 도달하면 하나 전의 노드로 돌아가서 탐색을 계속하는 알고리즘입니다. 재귀 함수를 이용함으로써 매우 단순하게 구현할 수 있습니다. 스택([Stack](https://kenji.blog/ko/p/c-language-pointers-memory-management-stack-heap/))이라고 불리는 데이터 구조를 이용하기도 합니다.
+깊이 우선 탐색은 어느 노드에서 출발하여 가능한 한 깊이 나아가고, 막다른 곳에 도달하면 하나 전의 노드로 돌아가서 탐색을 계속하는 알고리즘입니다. 재귀 함수를 이용함으로써 매우 단순하게 구현할 수 있습니다. 스택(Stack)이라고 불리는 데이터 구조를 이용하기도 합니다.
 
 ### 트리 구조에서의 DFS의 Python 구현 예
 
@@ -111,6 +111,8 @@ graph LR
 ## 5. 다익스트라 알고리즘(Dijkstra's Algorithm)
 다익스트라 알고리즘은 가중치 그래프에서 어느 시작점으로부터 다른 모든 정점까지의 최단 경로를 구하는 알고리즘입니다. 단, 에지의 가중치가 비음수(0 이상)이어야 합니다.
 
+알고리즘의 이름이 된 인물에 대해서는 [에츠허르 다익스트라](https://kenji.blog/ko/p/biography-edsger-dijkstra/)의 소개를 참고하세요.
+
 우선순위 큐는 매번 최소 거리를 선택하는 작업을 효율적으로 만듭니다. 가중치가 $w(u,v)$인 간선 $(u,v)$를 처리할 때 완화(relaxation)는 임시 거리를 $d(v) = \min(d(v), d(u) + w(u,v))$로 갱신합니다. 최단 거리가 확정되면 도달 가능한 정점에서 나가는 각 간선에 대해 $d(v) \le d(u) + w(u,v)$가 성립합니다.
 
 ### 다익스트라 알고리즘의 Python 구현 예
@@ -166,3 +168,5 @@ DFS는 깊이 우선으로 탐색하며 순회와 백트래킹에 유용합니�
 트리와 그래프는 계층 관계와 네트워크를 표현합니다. 문제에 맞는 탐색 방법을 고르고 간선 가중치 등의 전제를 확인하면 더 큰 응용 프로그램을 만드는 기반이 됩니다.
 
 참고: Python 문서의 [deque](https://docs.python.org/3/library/collections.html#collections.deque) 및 [heapq 우선순위 큐](https://docs.python.org/3/library/heapq.html#priority-queue-implementation-notes).
+
+더 넓은 개요는 관련 [탐색 알고리즘](https://kenji.blog/ko/p/search-algorithms-linear-binary-hash-table-principles/) 안내에서 확인할 수 있습니다.

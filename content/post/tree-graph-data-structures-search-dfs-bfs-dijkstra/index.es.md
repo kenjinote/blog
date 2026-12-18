@@ -37,7 +37,7 @@ graph TD
 Como conceptos básicos de búsqueda en la estructura de árbol, existen la búsqueda en profundidad (DFS) y la búsqueda en anchura (BFS).
 
 ## 2. Búsqueda en profundidad (DFS: Depth-First Search)
-La búsqueda en profundidad es un algoritmo que parte de un cierto nodo, avanza lo más profundo posible, y al llegar a un callejón sin salida, regresa al nodo anterior para continuar la búsqueda. Se puede implementar de manera muy simple utilizando funciones recursivas. También se suele utilizar una estructura de datos llamada pila ([Stack](https://kenji.blog/es/p/c-language-pointers-memory-management-stack-heap/)).
+La búsqueda en profundidad es un algoritmo que parte de un cierto nodo, avanza lo más profundo posible, y al llegar a un callejón sin salida, regresa al nodo anterior para continuar la búsqueda. Se puede implementar de manera muy simple utilizando funciones recursivas. También se suele utilizar una estructura de datos llamada pila (Stack).
 
 ### Ejemplo de implementación en Python de DFS en una estructura de árbol
 
@@ -111,6 +111,8 @@ En los grafos generales puede haber ciclos; por eso DFS y BFS deben registrar lo
 ## 5. Algoritmo de Dijkstra (Dijkstra's Algorithm)
 El algoritmo de Dijkstra es un algoritmo que encuentra el camino más corto desde un punto de inicio a todos los demás vértices en un grafo ponderado. Sin embargo, los pesos de las aristas deben ser no negativos (0 o más).
 
+Para saber más sobre el creador del algoritmo: [Edsger Dijkstra](https://kenji.blog/es/p/biography-edsger-dijkstra/).
+
 Una cola de prioridad agiliza la selección repetida. Al procesar una arista $(u,v)$ de peso $w(u,v)$, la relajación actualiza la distancia provisional mediante $d(v) = \min(d(v), d(u) + w(u,v))$. Una vez fijadas las distancias mínimas, para cada arista que parte de un vértice alcanzable se cumple $d(v) \le d(u) + w(u,v)$.
 
 ### Ejemplo de implementación en Python del algoritmo de Dijkstra
@@ -166,3 +168,5 @@ DFS explora primero en profundidad y sirve para recorridos y retroceso; BFS expl
 Los árboles y los grafos representan relaciones jerárquicas y redes. Elegir el recorrido adecuado y comprobar sus requisitos, como los pesos de las aristas, permite usar estos algoritmos como base de aplicaciones mayores.
 
 Referencias: documentación de Python sobre [deque](https://docs.python.org/3/library/collections.html#collections.deque) y [colas de prioridad heapq](https://docs.python.org/3/library/heapq.html#priority-queue-implementation-notes).
+
+Para una introducción más amplia, consulta la guía relacionada sobre [algoritmos de búsqueda](https://kenji.blog/es/p/search-algorithms-linear-binary-hash-table-principles/).

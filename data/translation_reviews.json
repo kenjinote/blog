@@ -28840,123 +28840,135 @@
     },
     "post/tree-graph-data-structures-search-dfs-bfs-dijkstra/index.en.md": {
       "source": "post/tree-graph-data-structures-search-dfs-bfs-dijkstra/index.md",
-      "reviewedAt": "2026-12-13",
+      "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "sourceHash": "3c322562c0e0b0bf233a1a4f5037c83c2b502329f803a198ded5ac23bbad0eb6",
-      "translationHash": "9324de86f33642357cd8e2da9cc3f04d8b0b5f8ab69fb4d1fa4034b287e34649",
+      "translationHash": "eacc2a138032087ec74e7a2066f1da78a6545971a1ef9dd4bc92eb202fb5dabc",
       "reviewKind": "ai",
+      "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/tree-graph-data-structures-search-dfs-bfs-dijkstra/review.json",
-      "evidenceHash": "083901a6a2a510e34a5df20eae3ee9d07576e448af8c484fae33af0769ad4245"
+      "evidenceHash": "73063274abb1fe52052668f2237ef7eb66a70254f5896702bf24c3baf0f36538"
     },
     "post/tree-graph-data-structures-search-dfs-bfs-dijkstra/index.ar.md": {
       "source": "post/tree-graph-data-structures-search-dfs-bfs-dijkstra/index.md",
-      "reviewedAt": "2026-12-13",
+      "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "sourceHash": "3c322562c0e0b0bf233a1a4f5037c83c2b502329f803a198ded5ac23bbad0eb6",
-      "translationHash": "a8576e4174a08b308a66fff63c6d6d039ba208671c30ef35684ea703a9fcad39",
+      "translationHash": "a9f41a103c7a0be866c1dbadaf03e83a354b040e73163837c95f6df707c08a67",
       "reviewKind": "ai",
+      "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/tree-graph-data-structures-search-dfs-bfs-dijkstra/review.json",
-      "evidenceHash": "083901a6a2a510e34a5df20eae3ee9d07576e448af8c484fae33af0769ad4245"
+      "evidenceHash": "eb66e84862f24e82d842d477acd796d22cb44a574470317aa4079453a53d2019"
     },
     "post/tree-graph-data-structures-search-dfs-bfs-dijkstra/index.de.md": {
       "source": "post/tree-graph-data-structures-search-dfs-bfs-dijkstra/index.md",
-      "reviewedAt": "2026-12-13",
+      "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "sourceHash": "3c322562c0e0b0bf233a1a4f5037c83c2b502329f803a198ded5ac23bbad0eb6",
-      "translationHash": "2772c97b75901ad5f77027a8eab6877afa2c6311068f97cabea0c286cdd3bc00",
+      "translationHash": "e3830902a41e5fc1b25317d3b34047b431b6ff4490f11bb6ba6c3b98ba141485",
       "reviewKind": "ai",
+      "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/tree-graph-data-structures-search-dfs-bfs-dijkstra/review.json",
-      "evidenceHash": "083901a6a2a510e34a5df20eae3ee9d07576e448af8c484fae33af0769ad4245"
+      "evidenceHash": "aa90dac308fefd96231943018abb299e84a5bd95903f5993a88798f04af1c0d0"
     },
     "post/tree-graph-data-structures-search-dfs-bfs-dijkstra/index.es.md": {
       "source": "post/tree-graph-data-structures-search-dfs-bfs-dijkstra/index.md",
-      "reviewedAt": "2026-12-13",
+      "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "sourceHash": "3c322562c0e0b0bf233a1a4f5037c83c2b502329f803a198ded5ac23bbad0eb6",
-      "translationHash": "d9d0e58bb4838569aa9c91eeda14a96607a0c9438e747ae28427f5e79d4bb374",
+      "translationHash": "e6825c45e9b749c5856b56b924c3f78de99a2b0e31688178b2036366c9800594",
       "reviewKind": "ai",
+      "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/tree-graph-data-structures-search-dfs-bfs-dijkstra/review.json",
-      "evidenceHash": "083901a6a2a510e34a5df20eae3ee9d07576e448af8c484fae33af0769ad4245"
+      "evidenceHash": "2c717e87045c599fb68e8b53e35f9616f88ead9a41284738585e3aa91a814b32"
     },
     "post/tree-graph-data-structures-search-dfs-bfs-dijkstra/index.fr.md": {
       "source": "post/tree-graph-data-structures-search-dfs-bfs-dijkstra/index.md",
-      "reviewedAt": "2026-12-13",
+      "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "sourceHash": "3c322562c0e0b0bf233a1a4f5037c83c2b502329f803a198ded5ac23bbad0eb6",
-      "translationHash": "dc9aed77fc5f823cbcd7fca08849b68a3498a7956f3e36d92ea00da3d0e321e4",
+      "translationHash": "f35afee24c2daab5d8f6800edcd7ed6bc1cb9d7134dbc3deb72a0427091bc24a",
       "reviewKind": "ai",
+      "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/tree-graph-data-structures-search-dfs-bfs-dijkstra/review.json",
-      "evidenceHash": "083901a6a2a510e34a5df20eae3ee9d07576e448af8c484fae33af0769ad4245"
+      "evidenceHash": "2016eddc87372569782c59375b8464600bb27cb8e03f3ce3795266d777944c6b"
     },
     "post/tree-graph-data-structures-search-dfs-bfs-dijkstra/index.hi.md": {
       "source": "post/tree-graph-data-structures-search-dfs-bfs-dijkstra/index.md",
-      "reviewedAt": "2026-12-13",
+      "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "sourceHash": "3c322562c0e0b0bf233a1a4f5037c83c2b502329f803a198ded5ac23bbad0eb6",
-      "translationHash": "f57b2510d8a95e3a20dd3f3c38e6e0d729fe2be036f93ae02e18436b7769938b",
+      "translationHash": "c103433574f429b3b60645d1d69eea7ca00c4c86e6dc0b6fc56f5f87fcaf504c",
       "reviewKind": "ai",
+      "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/tree-graph-data-structures-search-dfs-bfs-dijkstra/review.json",
-      "evidenceHash": "083901a6a2a510e34a5df20eae3ee9d07576e448af8c484fae33af0769ad4245"
+      "evidenceHash": "6b9b8792e5f892e5c1338a1883f8012a8287e76b632333e31480bcbb2432fc7f"
     },
     "post/tree-graph-data-structures-search-dfs-bfs-dijkstra/index.id.md": {
       "source": "post/tree-graph-data-structures-search-dfs-bfs-dijkstra/index.md",
-      "reviewedAt": "2026-12-13",
+      "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "sourceHash": "3c322562c0e0b0bf233a1a4f5037c83c2b502329f803a198ded5ac23bbad0eb6",
-      "translationHash": "df0b151336547740573926e773ae65d1a291c7ba943b7cc871848ff1d034c0df",
+      "translationHash": "78971e955b61584a0a2b44709917cb339562937f729e4d3dd0088ad9c75fbaca",
       "reviewKind": "ai",
+      "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/tree-graph-data-structures-search-dfs-bfs-dijkstra/review.json",
-      "evidenceHash": "083901a6a2a510e34a5df20eae3ee9d07576e448af8c484fae33af0769ad4245"
+      "evidenceHash": "526ea97c911fb68bfdbddda01a229534db754019f9a1bca4548ea9a61f84be9f"
     },
     "post/tree-graph-data-structures-search-dfs-bfs-dijkstra/index.ko.md": {
       "source": "post/tree-graph-data-structures-search-dfs-bfs-dijkstra/index.md",
-      "reviewedAt": "2026-12-13",
+      "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "sourceHash": "3c322562c0e0b0bf233a1a4f5037c83c2b502329f803a198ded5ac23bbad0eb6",
-      "translationHash": "73e9566987066bcae72ae42118b71ed2e7cc3fe17388804ddfd205841a17c587",
+      "translationHash": "a4645ab1ee999fff8a380aa5b3fed2f4cba11b8bd4880d065a42bcf5337340cc",
       "reviewKind": "ai",
+      "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/tree-graph-data-structures-search-dfs-bfs-dijkstra/review.json",
-      "evidenceHash": "083901a6a2a510e34a5df20eae3ee9d07576e448af8c484fae33af0769ad4245"
+      "evidenceHash": "eed272067a4362c3ad43aad3c6fec2c8626187fa68c4613d096eaa09863f0763"
     },
     "post/tree-graph-data-structures-search-dfs-bfs-dijkstra/index.pt.md": {
       "source": "post/tree-graph-data-structures-search-dfs-bfs-dijkstra/index.md",
-      "reviewedAt": "2026-12-13",
+      "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "sourceHash": "3c322562c0e0b0bf233a1a4f5037c83c2b502329f803a198ded5ac23bbad0eb6",
-      "translationHash": "5b98235852ae86509fa860840cdcae86e0adc4f6667d9e3124705bfbedd7fda6",
+      "translationHash": "ab95e85c3255491298f2ce9416f4ce090f2f0001f9fc35f0f6b1cef6fa04de44",
       "reviewKind": "ai",
+      "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/tree-graph-data-structures-search-dfs-bfs-dijkstra/review.json",
-      "evidenceHash": "083901a6a2a510e34a5df20eae3ee9d07576e448af8c484fae33af0769ad4245"
+      "evidenceHash": "3ff88f680257e2cc542167e41fdbfd8559a622c44fba1691aaf469f49139bc18"
     },
     "post/tree-graph-data-structures-search-dfs-bfs-dijkstra/index.ru.md": {
       "source": "post/tree-graph-data-structures-search-dfs-bfs-dijkstra/index.md",
-      "reviewedAt": "2026-12-13",
+      "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "sourceHash": "3c322562c0e0b0bf233a1a4f5037c83c2b502329f803a198ded5ac23bbad0eb6",
-      "translationHash": "69635030e16098e2bb2eedd9085a280387395e57db14a76e2a7a116c96adfbf4",
+      "translationHash": "d26c9e6a45d48e0c9adb55b7392cf5f5e313a19133cb661cd39aad2d3a52ffa5",
       "reviewKind": "ai",
+      "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/tree-graph-data-structures-search-dfs-bfs-dijkstra/review.json",
-      "evidenceHash": "083901a6a2a510e34a5df20eae3ee9d07576e448af8c484fae33af0769ad4245"
+      "evidenceHash": "2e59b4b8149cded7048c484a04ecb81f1cc2f5828bd9c63e1aab7e53b063cec6"
     },
     "post/tree-graph-data-structures-search-dfs-bfs-dijkstra/index.zh-cn.md": {
       "source": "post/tree-graph-data-structures-search-dfs-bfs-dijkstra/index.md",
-      "reviewedAt": "2026-12-13",
+      "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "sourceHash": "3c322562c0e0b0bf233a1a4f5037c83c2b502329f803a198ded5ac23bbad0eb6",
-      "translationHash": "8a0b0c3082bc8400db5fefe4432779e29ad2344abc04bb073838766b2f687ada",
+      "translationHash": "159914fe518dfb1c7d7b579d74c4c89d1456f60ee7f5ab7656eab926a0128b4c",
       "reviewKind": "ai",
+      "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/tree-graph-data-structures-search-dfs-bfs-dijkstra/review.json",
-      "evidenceHash": "083901a6a2a510e34a5df20eae3ee9d07576e448af8c484fae33af0769ad4245"
+      "evidenceHash": "e72b23f9758ca42041cd6a195c5d310a958a75c57c90c3e669381edfab9df715"
     },
     "post/tree-graph-data-structures-search-dfs-bfs-dijkstra/index.zh-tw.md": {
       "source": "post/tree-graph-data-structures-search-dfs-bfs-dijkstra/index.md",
-      "reviewedAt": "2026-12-13",
+      "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "sourceHash": "3c322562c0e0b0bf233a1a4f5037c83c2b502329f803a198ded5ac23bbad0eb6",
-      "translationHash": "8cd9f0ddaa5ad3ac7c3a63531f5745cb24f6f1b46987d523418ae7a11d34b1e9",
+      "translationHash": "e4a9257eab6c00e5d9f984413cc2362ba7235b66d44e8d746a1e9e23c1bb2668",
       "reviewKind": "ai",
+      "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/tree-graph-data-structures-search-dfs-bfs-dijkstra/review.json",
-      "evidenceHash": "083901a6a2a510e34a5df20eae3ee9d07576e448af8c484fae33af0769ad4245"
+      "evidenceHash": "d5d6c79a85a2a0882e515542a900d23345f33429e34f35eb5dc3ef75a78eb86c"
     },
     "post/network-5g/index.en.md": {
       "source": "post/network-5g/index.md",

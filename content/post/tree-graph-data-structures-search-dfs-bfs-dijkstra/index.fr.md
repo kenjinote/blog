@@ -37,7 +37,7 @@ graph TD
 Comme base de l'exploration dans une structure en arbre, il y a la recherche en profondeur (DFS) et la recherche en largeur (BFS).
 
 ## 2. Recherche en profondeur (DFS: Depth-First Search)
-La recherche en profondeur est un algorithme qui part d'un certain nœud, va aussi loin que possible et, lorsqu'il atteint une impasse, retourne au nœud précédent pour continuer la recherche. En utilisant une fonction récursive, il peut être implémenté très simplement. Il utilise parfois aussi une structure de données appelée pile ([Stack](https://kenji.blog/fr/p/c-language-pointers-memory-management-stack-heap/)).
+La recherche en profondeur est un algorithme qui part d'un certain nœud, va aussi loin que possible et, lorsqu'il atteint une impasse, retourne au nœud précédent pour continuer la recherche. En utilisant une fonction récursive, il peut être implémenté très simplement. Il utilise parfois aussi une structure de données appelée pile (Stack).
 
 ### Exemple d'implémentation Python de DFS pour une structure en arbre
 
@@ -111,6 +111,8 @@ Les graphes généraux peuvent contenir des cycles ; DFS et BFS doivent donc mé
 ## 5. Algorithme de Dijkstra (Dijkstra's Algorithm)
 L'algorithme de Dijkstra est un algorithme permettant de trouver le plus court chemin d'un point de départ à tous les autres sommets dans un graphe pondéré. Cependant, les poids des arêtes doivent être non négatifs (0 ou plus).
 
+Pour en savoir plus sur le concepteur de l’algorithme : [Edsger Dijkstra](https://kenji.blog/fr/p/biography-edsger-dijkstra/).
+
 Une file de priorité accélère les sélections successives. Lors du traitement d’une arête $(u,v)$ de poids $w(u,v)$, la relaxation met à jour la distance provisoire avec $d(v) = \min(d(v), d(u) + w(u,v))$. Une fois les distances minimales établies, chaque arête issue d’un sommet accessible vérifie $d(v) \le d(u) + w(u,v)$.
 
 ### Exemple d'implémentation Python de l'algorithme de Dijkstra
@@ -166,3 +168,5 @@ DFS explore en profondeur et sert aux parcours et au retour arrière ; BFS explo
 Les arbres et les graphes représentent des relations hiérarchiques et des réseaux. Choisir le parcours adapté et vérifier ses hypothèses, notamment sur les poids des arêtes, fournit des bases utiles pour des applications plus vastes.
 
 Références : documentation Python sur [deque](https://docs.python.org/3/library/collections.html#collections.deque) et les [files de priorité heapq](https://docs.python.org/3/library/heapq.html#priority-queue-implementation-notes).
+
+Pour une introduction plus générale, consultez le guide associé sur les [algorithmes de recherche](https://kenji.blog/fr/p/search-algorithms-linear-binary-hash-table-principles/).

@@ -37,7 +37,7 @@ graph TD
 Als Grundlage für die Suche in Baumstrukturen gibt es die Tiefensuche (DFS) und die Breitensuche (BFS).
 
 ## 2. Tiefensuche (DFS: Depth-First Search)
-Die Tiefensuche ist ein Algorithmus, der an einem bestimmten Knoten beginnt, so tief wie möglich vordringt und bei einer Sackgasse zum vorherigen Knoten zurückkehrt, um die Suche fortzusetzen. Durch die Verwendung rekursiver Funktionen kann er sehr einfach implementiert werden. Manchmal wird auch eine Datenstruktur namens Stapel ([Stack](https://kenji.blog/de/p/c-language-pointers-memory-management-stack-heap/)) verwendet.
+Die Tiefensuche ist ein Algorithmus, der an einem bestimmten Knoten beginnt, so tief wie möglich vordringt und bei einer Sackgasse zum vorherigen Knoten zurückkehrt, um die Suche fortzusetzen. Durch die Verwendung rekursiver Funktionen kann er sehr einfach implementiert werden. Manchmal wird auch eine Datenstruktur namens Stapel (Stack) verwendet.
 
 ### Python-Implementierungsbeispiel für DFS in einer Baumstruktur
 
@@ -111,6 +111,8 @@ In allgemeinen Graphen können Zyklen auftreten. DFS und BFS sollten daher besuc
 ## 5. Dijkstra-Algorithmus (Dijkstra's Algorithm)
 Der Dijkstra-Algorithmus ist ein Algorithmus, um in einem gewichteten Graphen den kürzesten Weg von einem Startknoten zu allen anderen Knoten zu finden. Die Kantengewichte müssen jedoch nicht-negativ (0 oder größer) sein.
 
+Mehr über den Namensgeber des Algorithmus: [Edsger Dijkstra](https://kenji.blog/de/p/biography-edsger-dijkstra/).
+
 Eine Prioritätswarteschlange beschleunigt die wiederholte Auswahl. Beim Bearbeiten einer Kante $(u,v)$ mit Gewicht $w(u,v)$ aktualisiert die Relaxierung die vorläufige Distanz mit $d(v) = \min(d(v), d(u) + w(u,v))$. Sobald die kürzesten Distanzen feststehen, gilt für jede Kante von einem erreichbaren Knoten $d(v) \le d(u) + w(u,v)$.
 
 ### Python-Implementierungsbeispiel für den Dijkstra-Algorithmus
@@ -166,3 +168,5 @@ DFS geht zunächst in die Tiefe und eignet sich für Traversierung und Backtrack
 Bäume und Graphen bilden hierarchische Beziehungen und Netzwerke ab. Wer den Algorithmus passend zur Aufgabe auswählt und Voraussetzungen wie Kantengewichte prüft, erhält nützliche Bausteine für größere Anwendungen.
 
 Quellen: Python-Dokumentation zu [deque](https://docs.python.org/3/library/collections.html#collections.deque) und [heapq-Prioritätswarteschlangen](https://docs.python.org/3/library/heapq.html#priority-queue-implementation-notes).
+
+Einen breiteren Überblick bietet der zugehörige Leitfaden zu [Suchalgorithmen](https://kenji.blog/de/p/search-algorithms-linear-binary-hash-table-principles/).

@@ -1,0 +1,274 @@
+{
+  "date": "2026-12-19",
+  "article": "post/tree-graph-data-structures-search-dfs-bfs-dijkstra",
+  "routeSlug": "tree-graph-data-structures-search-dfs-bfs-dijkstra",
+  "reviewer": "Codex (AI)",
+  "reviewKind": "ai",
+  "command": "hugo --contentDir .tmp/tree-graph-link-review-20261219/content --destination .tmp/tree-graph-link-review-20261219/public --noBuildLock --minify --buildFuture --baseURL https://kenji.blog/",
+  "hugoVersion": "0.139.0 extended windows/amd64",
+  "buildResult": "success",
+  "generatedArticlePages": 13,
+  "expectedArticlePages": 13,
+  "checks": [
+    "Article-slice Hugo build success",
+    "HTML lang and canonical URL",
+    "alternate hreflang presence and uniqueness",
+    "all alternate targets exist in the generated slice",
+    "duplicate IDs",
+    "image alt attributes",
+    "10 locale-specific internal destinations render with correct targets and no wrong language prefix"
+  ],
+  "pages": [
+    {
+      "locale": "ja",
+      "route": "p/tree-graph-data-structures-search-dfs-bfs-dijkstra/",
+      "lang": "ja",
+      "canonical": "https://kenji.blog/p/tree-graph-data-structures-search-dfs-bfs-dijkstra/",
+      "alternateCount": 14,
+      "uniqueAlternates": true,
+      "allAlternateTargetsExist": true,
+      "duplicateIds": 0,
+      "images": 2,
+      "imagesMissingAlt": 0,
+      "articleH2": 5,
+      "internalArticleLinks": [
+        "/p/biography-edsger-dijkstra/",
+        "/p/search-algorithms-linear-binary-hash-table-principles/"
+      ],
+      "internalLinksMatchExpected": true,
+      "wrongLocaleLink": false
+    },
+    {
+      "locale": "en",
+      "route": "en/p/tree-graph-data-structures-search-dfs-bfs-dijkstra/",
+      "lang": "en",
+      "canonical": "https://kenji.blog/en/p/tree-graph-data-structures-search-dfs-bfs-dijkstra/",
+      "alternateCount": 14,
+      "uniqueAlternates": true,
+      "allAlternateTargetsExist": true,
+      "duplicateIds": 0,
+      "images": 2,
+      "imagesMissingAlt": 0,
+      "articleH2": 8,
+      "internalArticleLinks": [
+        "https://kenji.blog/en/p/biography-edsger-dijkstra/",
+        "https://kenji.blog/en/p/search-algorithms-linear-binary-hash-table-principles/"
+      ],
+      "internalLinksMatchExpected": true,
+      "wrongLocaleLink": false
+    },
+    {
+      "locale": "ar",
+      "route": "ar/p/tree-graph-data-structures-search-dfs-bfs-dijkstra/",
+      "lang": "ar",
+      "canonical": "https://kenji.blog/ar/p/tree-graph-data-structures-search-dfs-bfs-dijkstra/",
+      "alternateCount": 14,
+      "uniqueAlternates": true,
+      "allAlternateTargetsExist": true,
+      "duplicateIds": 0,
+      "images": 2,
+      "imagesMissingAlt": 0,
+      "articleH2": 8,
+      "internalArticleLinks": [
+        "https://kenji.blog/ar/p/biography-edsger-dijkstra/",
+        "https://kenji.blog/ar/p/search-algorithms-linear-binary-hash-table-principles/"
+      ],
+      "internalLinksMatchExpected": true,
+      "wrongLocaleLink": false
+    },
+    {
+      "locale": "de",
+      "route": "de/p/tree-graph-data-structures-search-dfs-bfs-dijkstra/",
+      "lang": "de",
+      "canonical": "https://kenji.blog/de/p/tree-graph-data-structures-search-dfs-bfs-dijkstra/",
+      "alternateCount": 14,
+      "uniqueAlternates": true,
+      "allAlternateTargetsExist": true,
+      "duplicateIds": 0,
+      "images": 2,
+      "imagesMissingAlt": 0,
+      "articleH2": 8,
+      "internalArticleLinks": [
+        "https://kenji.blog/de/p/biography-edsger-dijkstra/",
+        "https://kenji.blog/de/p/search-algorithms-linear-binary-hash-table-principles/"
+      ],
+      "internalLinksMatchExpected": true,
+      "wrongLocaleLink": false
+    },
+    {
+      "locale": "es",
+      "route": "es/p/tree-graph-data-structures-search-dfs-bfs-dijkstra/",
+      "lang": "es",
+      "canonical": "https://kenji.blog/es/p/tree-graph-data-structures-search-dfs-bfs-dijkstra/",
+      "alternateCount": 14,
+      "uniqueAlternates": true,
+      "allAlternateTargetsExist": true,
+      "duplicateIds": 0,
+      "images": 2,
+      "imagesMissingAlt": 0,
+      "articleH2": 8,
+      "internalArticleLinks": [
+        "https://kenji.blog/es/p/biography-edsger-dijkstra/",
+        "https://kenji.blog/es/p/search-algorithms-linear-binary-hash-table-principles/"
+      ],
+      "internalLinksMatchExpected": true,
+      "wrongLocaleLink": false
+    },
+    {
+      "locale": "fr",
+      "route": "fr/p/tree-graph-data-structures-search-dfs-bfs-dijkstra/",
+      "lang": "fr",
+      "canonical": "https://kenji.blog/fr/p/tree-graph-data-structures-search-dfs-bfs-dijkstra/",
+      "alternateCount": 14,
+      "uniqueAlternates": true,
+      "allAlternateTargetsExist": true,
+      "duplicateIds": 0,
+      "images": 2,
+      "imagesMissingAlt": 0,
+      "articleH2": 8,
+      "internalArticleLinks": [
+        "https://kenji.blog/fr/p/biography-edsger-dijkstra/",
+        "https://kenji.blog/fr/p/search-algorithms-linear-binary-hash-table-principles/"
+      ],
+      "internalLinksMatchExpected": true,
+      "wrongLocaleLink": false
+    },
+    {
+      "locale": "hi",
+      "route": "hi/p/tree-graph-data-structures-search-dfs-bfs-dijkstra/",
+      "lang": "hi",
+      "canonical": "https://kenji.blog/hi/p/tree-graph-data-structures-search-dfs-bfs-dijkstra/",
+      "alternateCount": 14,
+      "uniqueAlternates": true,
+      "allAlternateTargetsExist": true,
+      "duplicateIds": 0,
+      "images": 2,
+      "imagesMissingAlt": 0,
+      "articleH2": 8,
+      "internalArticleLinks": [
+        "https://kenji.blog/hi/p/biography-edsger-dijkstra/",
+        "https://kenji.blog/hi/p/search-algorithms-linear-binary-hash-table-principles/"
+      ],
+      "internalLinksMatchExpected": true,
+      "wrongLocaleLink": false
+    },
+    {
+      "locale": "id",
+      "route": "id/p/tree-graph-data-structures-search-dfs-bfs-dijkstra/",
+      "lang": "id",
+      "canonical": "https://kenji.blog/id/p/tree-graph-data-structures-search-dfs-bfs-dijkstra/",
+      "alternateCount": 14,
+      "uniqueAlternates": true,
+      "allAlternateTargetsExist": true,
+      "duplicateIds": 0,
+      "images": 2,
+      "imagesMissingAlt": 0,
+      "articleH2": 8,
+      "internalArticleLinks": [
+        "https://kenji.blog/id/p/biography-edsger-dijkstra/",
+        "https://kenji.blog/id/p/search-algorithms-linear-binary-hash-table-principles/"
+      ],
+      "internalLinksMatchExpected": true,
+      "wrongLocaleLink": false
+    },
+    {
+      "locale": "ko",
+      "route": "ko/p/tree-graph-data-structures-search-dfs-bfs-dijkstra/",
+      "lang": "ko",
+      "canonical": "https://kenji.blog/ko/p/tree-graph-data-structures-search-dfs-bfs-dijkstra/",
+      "alternateCount": 14,
+      "uniqueAlternates": true,
+      "allAlternateTargetsExist": true,
+      "duplicateIds": 0,
+      "images": 2,
+      "imagesMissingAlt": 0,
+      "articleH2": 8,
+      "internalArticleLinks": [
+        "https://kenji.blog/ko/p/biography-edsger-dijkstra/",
+        "https://kenji.blog/ko/p/search-algorithms-linear-binary-hash-table-principles/"
+      ],
+      "internalLinksMatchExpected": true,
+      "wrongLocaleLink": false
+    },
+    {
+      "locale": "pt",
+      "route": "pt/p/tree-graph-data-structures-search-dfs-bfs-dijkstra/",
+      "lang": "pt",
+      "canonical": "https://kenji.blog/pt/p/tree-graph-data-structures-search-dfs-bfs-dijkstra/",
+      "alternateCount": 14,
+      "uniqueAlternates": true,
+      "allAlternateTargetsExist": true,
+      "duplicateIds": 0,
+      "images": 2,
+      "imagesMissingAlt": 0,
+      "articleH2": 8,
+      "internalArticleLinks": [
+        "https://kenji.blog/pt/p/biography-edsger-dijkstra/",
+        "https://kenji.blog/pt/p/search-algorithms-linear-binary-hash-table-principles/"
+      ],
+      "internalLinksMatchExpected": true,
+      "wrongLocaleLink": false
+    },
+    {
+      "locale": "ru",
+      "route": "ru/p/tree-graph-data-structures-search-dfs-bfs-dijkstra/",
+      "lang": "ru",
+      "canonical": "https://kenji.blog/ru/p/tree-graph-data-structures-search-dfs-bfs-dijkstra/",
+      "alternateCount": 14,
+      "uniqueAlternates": true,
+      "allAlternateTargetsExist": true,
+      "duplicateIds": 0,
+      "images": 2,
+      "imagesMissingAlt": 0,
+      "articleH2": 8,
+      "internalArticleLinks": [
+        "https://kenji.blog/ru/p/biography-edsger-dijkstra/",
+        "https://kenji.blog/ru/p/search-algorithms-linear-binary-hash-table-principles/"
+      ],
+      "internalLinksMatchExpected": true,
+      "wrongLocaleLink": false
+    },
+    {
+      "locale": "zh-cn",
+      "route": "zh-cn/p/tree-graph-data-structures-search-dfs-bfs-dijkstra/",
+      "lang": "zh-cn",
+      "canonical": "https://kenji.blog/zh-cn/p/tree-graph-data-structures-search-dfs-bfs-dijkstra/",
+      "alternateCount": 14,
+      "uniqueAlternates": true,
+      "allAlternateTargetsExist": true,
+      "duplicateIds": 0,
+      "images": 2,
+      "imagesMissingAlt": 0,
+      "articleH2": 8,
+      "internalArticleLinks": [
+        "https://kenji.blog/zh-cn/p/biography-edsger-dijkstra/",
+        "https://kenji.blog/zh-cn/p/search-algorithms-linear-binary-hash-table-principles/"
+      ],
+      "internalLinksMatchExpected": true,
+      "wrongLocaleLink": false
+    },
+    {
+      "locale": "zh-tw",
+      "route": "zh-tw/p/tree-graph-data-structures-search-dfs-bfs-dijkstra/",
+      "lang": "zh-tw",
+      "canonical": "https://kenji.blog/zh-tw/p/tree-graph-data-structures-search-dfs-bfs-dijkstra/",
+      "alternateCount": 14,
+      "uniqueAlternates": true,
+      "allAlternateTargetsExist": true,
+      "duplicateIds": 0,
+      "images": 2,
+      "imagesMissingAlt": 0,
+      "articleH2": 8,
+      "internalArticleLinks": [
+        "https://kenji.blog/zh-tw/p/biography-edsger-dijkstra/",
+        "https://kenji.blog/zh-tw/p/search-algorithms-linear-binary-hash-table-principles/"
+      ],
+      "internalLinksMatchExpected": true,
+      "wrongLocaleLink": false
+    }
+  ],
+  "limitations": [
+    "This is an isolated article-slice build, not a full production build.",
+    "The changed translations have not been deployed from this branch; live route checks found the prior C-memory Stack links still present in translated pages."
+  ]
+}
