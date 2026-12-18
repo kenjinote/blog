@@ -163,6 +163,20 @@
         "code": "not_applicable",
         "links": "targeted_checked"
       }
+    },
+    "post/galois/index.zh-tw.md": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "d11713e6a131913d3d536372bfeb5c0ac64071b0c45e243765d535c419c37d25",
+      "translationHash": "b2571eb4670b43f9d460a8075f8edde8e00f87f1bc7503bddeda7f1cf01f7cba",
+      "status": "scope_incomplete",
+      "checks": {
+        "meaning": "targeted_checked",
+        "terminology": "targeted_checked",
+        "mathematics": "targeted_checked",
+        "code": "not_applicable",
+        "links": "targeted_checked"
+      }
     }
   },
   "findings": [
@@ -174,9 +188,7 @@
     "Added contextual Arabic links to existing translated pages for Legendre, Lagrange, Cauchy, Abel, Liouville, Galois theory, and groups/rings/fields.",
     "English edition received the same historical and mathematical scope corrections as the Arabic edition; seven linked English article routes were generated and checked."
   ],
-  "remainingLanguages": [
-    "zh-tw"
-  ],
+  "remainingLanguages": [],
   "remaining": [
     "Verify remaining historical claims and application examples against primary or scholarly references.",
     "Validate the Mermaid graph with a renderer and check Arabic RTL/browser presentation.",
@@ -192,10 +204,11 @@
     "Complete a sentence-by-sentence Korean-to-Japanese comparison and verify remaining historical details and external links.",
     "Complete a sentence-by-sentence Portuguese-to-Japanese comparison and verify remaining historical details and external links.",
     "Complete a sentence-by-sentence Russian-to-Japanese comparison and verify remaining historical details and external links.",
-    "Complete a sentence-by-sentence Simplified Chinese-to-Japanese comparison and verify remaining historical details and external links."
+    "Complete a sentence-by-sentence Simplified Chinese-to-Japanese comparison and verify remaining historical details and external links.",
+    "Complete a sentence-by-sentence Traditional Chinese-to-Japanese comparison and verify remaining historical details and external links."
   ],
   "integration": {
-    "status": "targeted_arabic_english_german_spanish_french_hindi_indonesian_korean_portuguese_russian_and_simplified_chinese_article_link_bundle_builds_passed"
+    "status": "targeted_article_and_link_bundle_builds_passed_for_arabic_english_german_spanish_french_hindi_indonesian_korean_portuguese_russian_simplified_chinese_and_traditional_chinese"
   },
   "publication": {
     "status": "not_published",
