@@ -62,6 +62,68 @@
           "No browser visual, accessibility, RTL, or deployed-page review was performed."
         ]
       }
+    },
+    "post/galois-theory/index.de.md": {
+      "source": "post/galois-theory/index.md",
+      "sourceHash": "a89d4487325a5564a7a7e5742bf98ecb3c64b911b9f4e4c6258ca88bb9415474",
+      "translationHash": "f25942d1c9702b1464bb52a013d8e082efdb236355ed2d68fbb1c13685c42c1e",
+      "reviewedAt": "2026-12-18",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Targeted comparison corrected the scope of the general S_n claim, solvable-group factors, conditions on Galois correspondence, and finite-field application wording. Not a sentence-by-sentence review."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked German terminology in revised passages for Galois group, normal subgroup, quotient group, solvability, field extension, and splitting field; other terminology remains unchecked."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the quadratic-formula condition a != 0, normal series with abelian quotients, finite Galois correspondence, and generic-polynomial versus specific-polynomial distinction. A5/S5 argument checked against cited university notes; other historical/math claims remain unverified."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code appears in the article. Mermaid diagrams were not independently validated."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked retained German internal links and added the Euler link; routes for Euler, Abel, and Cauchy exist. Some repeated source links are omitted; not all link occurrences were audited."
+        }
+      },
+      "summary": "Partial AI review. Corrected mathematical overgeneralizations in the Japanese source and German edition, and checked principal internal links. The German edition remains scope-incomplete.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native German editor has signed off.",
+        "Targeted technical review only; the article was not compared sentence by sentence.",
+        "Historical claims and other unreviewed passages remain unverified.",
+        "Mermaid diagrams were not independently validated; no browser visual or deployed-page review was performed."
+      ],
+      "sources": [
+        {
+          "title": "MIT lecture notes on Galois theory and solvable groups",
+          "url": "https://math.mit.edu/classes/18.095/2015IAP/lecture10/lect_notes.pdf"
+        },
+        {
+          "title": "MIT notes: Number Fields and Galois Theory",
+          "url": "https://math.mit.edu/research/highschool/primes/circle/documents/2021/Choe_Rastogi.pdf"
+        },
+        {
+          "title": "MIT PRIMES: Galois Theory and the Insolvability of the Quintic",
+          "url": "https://math.mit.edu/research/highschool/primes/materials/2022/May/6-1-Guo-Lee-Seetharaman.pdf"
+        }
+      ],
+      "buildVerification": {
+        "command": "hugo --contentDir .tmp/fuzz-review/content --destination .tmp/galois-review/public --minify",
+        "hugoVersion": "v0.139.0 extended",
+        "exitCode": 0,
+        "generatedGermanArticlePage": true,
+        "renderedChecks": "The German route was generated. Decoded HTML contains the normal-series, finite-Galois-extension, and general-versus-specific polynomial clarifications; Euler, Abel, and Cauchy routes are present.",
+        "warnings": [
+          "Article-only build warns about absent search/archive/JSON home layouts and untranslated Portuguese UI strings.",
+          "No browser visual, accessibility, or deployed-page review was performed."
+        ]
+      }
     }
   }
 }

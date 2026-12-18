@@ -23,6 +23,20 @@
         "code": "not_applicable",
         "links": "targeted_checked"
       }
+    },
+    "post/galois-theory/index.de.md": {
+      "reviewedAt": "2026-12-18",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "a89d4487325a5564a7a7e5742bf98ecb3c64b911b9f4e4c6258ca88bb9415474",
+      "translationHash": "f25942d1c9702b1464bb52a013d8e082efdb236355ed2d68fbb1c13685c42c1e",
+      "status": "scope_incomplete",
+      "checks": {
+        "meaning": "targeted_checked",
+        "terminology": "targeted_checked",
+        "mathematics": "targeted_checked",
+        "code": "not_applicable",
+        "links": "targeted_checked"
+      }
     }
   },
   "findings": [
@@ -30,7 +44,8 @@
     "The solvable-group explanation now uses a normal series with abelian quotients, rather than saying the factors must be cyclic.",
     "The Galois correspondence is stated for finite Galois extensions; the Arabic text names the corresponding subgroup Gal(L/M).",
     "Finite-field applications are described as related to field theory rather than all being direct applications of Galois theory.",
-    "Restored contextual Arabic links to Euler, Abel, and Cauchy; remaining repeated links were not fully audited."
+    "Restored contextual Arabic links to Euler, Abel, and Cauchy; remaining repeated links were not fully audited.",
+    "German edition corrected to distinguish generic polynomials from specific polynomials, define solvable groups by abelian factor groups, qualify the Galois correspondence, and describe finite-field applications more precisely."
   ],
   "integration": {
     "status": "workspace_changes_pending_commit_and_push"
@@ -43,10 +58,10 @@
     "Compare every Arabic sentence with the Japanese source and review all remaining locales: de, en, es, fr, hi, id, ko, pt, ru, zh-cn, zh-tw.",
     "Verify remaining historical claims, application examples, and all mathematical details against primary references.",
     "Validate Mermaid diagrams, obtain native Arabic proofreading, and check RTL/browser presentation.",
-    "Run full-site integration and post-publication checks."
+    "Run full-site integration and post-publication checks.",
+    "Complete sentence-by-sentence German comparison, verify remaining historical claims and mathematics, and obtain native German proofreading."
   ],
   "remainingLanguages": [
-    "de",
     "en",
     "es",
     "fr",
