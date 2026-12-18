@@ -13,10 +13,11 @@
     "method": "Compared top-level sections and checked every English section against the Japanese source; all checks are article/language scoped.",
     "sourceTopLevelSections": 9,
     "translationTopLevelSections": {
-      "en": 9
+      "en": 9,
+      "zh-cn": 9
     },
     "findings": [
-      "All 12 translations have nine top-level sections, but only English has been reviewed in this pass; the other 11 translations remain unreviewed."
+      "All 12 translations have nine top-level sections; English and Simplified Chinese have been reviewed in this pass. The other 10 translations remain unreviewed."
     ]
   },
   "sectionReviews": {
@@ -91,12 +92,88 @@
       "scope": "English section 9 checked against Japanese: reciprocal switching ratios are dependent, two switches return to original amount, observed amounts remove the uncertainty, and decision-theory conclusion is appropriately limited.",
       "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
       "translationHash": "ddfa92c7410d730faf52017272f67828cc533640604bca83a19fb86b5573d870"
+    },
+    "section1_zh-cn": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "简体中文第1节对照日文原文：信封生成模型、公平独立选择、正且有限的单次金额实现值，以及实现值不意味着均值有限。",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "91423e62eb767c9a3140c041b7e004791bf8988c417855b61be3193743880ceb"
+    },
+    "section2_zh-cn": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "第2节核对25%诱人计算、观测后等概率假设无依据、错误推理循环图及真正的条件概率错误。",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "91423e62eb767c9a3140c041b7e004791bf8988c417855b61be3193743880ceb"
+    },
+    "section3_zh-cn": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "第3节核对开封前对称性、X/Y同分布、有限均值结论和无限均值下不能相减的限制。",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "91423e62eb767c9a3140c041b7e004791bf8988c417855b61be3193743880ceb"
+    },
+    "section4_zh-cn": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "第4节根据离散先验和贝叶斯公式核对q(x)、后验切换收益公式、支持集和分母条件。",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "91423e62eb767c9a3140c041b7e004791bf8988c417855b61be3193743880ceb"
+    },
+    "section5_zh-cn": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "第5节核对5000/10000日元先验、观测条件概率、12500期望、总体概率与零平均收益，以及有限预算的先验反例。",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "91423e62eb767c9a3140c041b7e004791bf8988c417855b61be3193743880ceb"
+    },
+    "section6_zh-cn": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "第6节核对有限均值下g(X)可积、全期望公式和平均切换收益为零；MIT课程讲义确认相关定理条件。",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "91423e62eb767c9a3140c041b7e004791bf8988c417855b61be3193743880ceb"
+    },
+    "section7_zh-cn": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "第7节对照Broome原文核对规范化几何先验、无穷均值、2/5后验、所有支持点上的正条件收益、正负部均为无穷及有符号期望未定义。",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "91423e62eb767c9a3140c041b7e004791bf8988c417855b61be3193743880ceb"
+    },
+    "section8_zh-cn": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "第8节对照Broome推导核对连续变量变换因子、条件密度、积分为1/均值无穷及q(x)>1/3。",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "91423e62eb767c9a3140c041b7e004791bf8988c417855b61be3193743880ceb"
+    },
+    "section9_zh-cn": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "第9节核对倒数交换比率的依赖关系、往返交换、信息变化和决策结论的适用范围。",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "91423e62eb767c9a3140c041b7e004791bf8988c417855b61be3193743880ceb"
     }
   },
   "translations": {
     "post/2つの封筒のパラドックス/index.en.md": {
       "status": "scope_incomplete",
       "note": "English sections 1–9 compared against Japanese. Other 11 translations remain unreviewed; article-only build passed. No native-language sign-off, visual diagram review, full-site build, or deployment verification."
+    },
+    "post/2つの封筒のパラドックス/index.zh-cn.md": {
+      "status": "scope_incomplete",
+      "note": "简体中文版全部9节与日文原文逐节核对。其他10种译文仍未校阅；文章单独构建成功。暂无母语编辑签字、图表浏览器目视、全站构建或上线核查。"
     }
   },
   "build": {
