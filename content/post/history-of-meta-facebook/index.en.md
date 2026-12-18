@@ -20,7 +20,7 @@ Meta, formerly Facebook, is one of the companies that has had the greatest influ
 
 ## 1. The early years: A social networking revolution begins in a Harvard dorm (2004–2005)
 
-On February 4, 2004, Harvard sophomore [Mark Zuckerberg](/p/biography-mark-zuckerberg/) launched a service called “Thefacebook” with his roommates Eduardo Saverin, Andrew McCollum, Dustin Moskovitz, and Chris Hughes. At first, it was a closed network for Harvard students. Its simple but innovative features—creating a profile, connecting with friends, and exchanging messages—quickly caught on across campus.
+On February 4, 2004, Harvard sophomore [Mark Zuckerberg](/en/p/biography-mark-zuckerberg/) launched a service called “Thefacebook” with his roommates Eduardo Saverin, Andrew McCollum, Dustin Moskovitz, and Chris Hughes. At first, it was a closed network for Harvard students. Its simple but innovative features—creating a profile, connecting with friends, and exchanging messages—quickly caught on across campus.
 
 Within a few weeks, more than half of Harvard’s students had registered. The service then expanded to other Ivy League schools and universities across the United States, including Stanford and MIT. In the summer of 2004, the company moved to Palo Alto, in Silicon Valley, and brought in Sean Parker, a co-founder of Napster, as its first president. On his advice, “The” was dropped from the name, which became “Facebook,” and the company acquired the domain name “facebook.com” for $200,000.
 
@@ -68,7 +68,7 @@ The name change was more than a rebrand. It also reflected an ambitious strategy
 
 The enormous investment in the metaverse hurt short-term earnings. In 2022, Meta’s stock price fell sharply, and the company carried out large-scale layoffs. Meta faced a difficult business environment that it called its “year of efficiency.” As expectations grew that the metaverse would take longer than anticipated to become widely used, generative AI swept the world.
 
-With the AI boom sparked by ChatGPT, Meta has also emerged as a major player in AI. One notable part of its approach is its “open-source AI strategy.” Meta’s large language model (LLM) family, [Llama](/p/large-language-models-llm-transformer-prompt-engineering/) (Large Language Model Meta AI), has been made available to researchers and developers at no charge, subject to license terms, and has spread widely through the open-source community. While competitors such as OpenAI and Google have pursued closed strategies that keep their models private, Meta aims to make Llama a de facto industry standard and gain long-term influence over the ecosystem.
+With the AI boom sparked by ChatGPT, Meta has also emerged as a major player in AI. One notable part of its approach is its “open-source AI strategy.” Meta’s large language model (LLM) family, [Llama](/en/p/large-language-models-llm-transformer-prompt-engineering/) (Large Language Model Meta AI), has been made available to researchers and developers at no charge, subject to license terms, and has spread widely through the open-source community. While competitors such as OpenAI and Google have pursued closed strategies that keep their models private, Meta aims to make Llama a de facto industry standard and gain long-term influence over the ecosystem.
 
 Today, Meta’s strategy is driven by both AI and the metaverse.
 
