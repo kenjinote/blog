@@ -20,7 +20,7 @@
       "hi": 4,
       "id": 4,
       "ko": 4,
-      "pt": 4,
+      "pt": 8,
       "ru": 4,
       "zh-cn": 8,
       "zh-tw": 8
@@ -30,7 +30,7 @@
       "Japanese and English contain 8 display equations in Chapter 1. Each of the other 11 translations contains only 2 display equations there.",
       "Chapter 1 contains a Mermaid flowchart in all 13 editions; its 8 directed edges were counted, but only Japanese and English labels were compared semantically.",
       "Spanish now contains the introduction and Chapters 1–7; Chapters 1–3 were expanded and compared sentence by sentence with Japanese. Chapter-specific evidence records current checks.",
-      "Six non-English editions (ar, hi, id, ko, pt, ru) still omit Chapters 4–7. Spanish, Simplified/Traditional Chinese, French, and German now have the full seven-chapter structure; their review records remain AI-only and scope-incomplete pending visual and publication checks."
+      "Five non-English editions (ar, hi, id, ko, ru) still omit Chapters 4–7. Portuguese now contains the introduction and Chapters 1–7; its AI review is recorded as scope-incomplete pending native-language, visual, full-site, and publication checks."
     ]
   },
   "sectionReviews": {
@@ -824,6 +824,97 @@
         "AI review; no native German editor sign-off. Mermaid diagrams statically checked, not visually rendered. No deployed-page verification."
       ],
       "mathCheck": "Checked table values against Chapters 1–6 and the maximum of g(f) at f=p−q."
+    },
+    "introduction_pt": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "Portuguese introduction compared sentence by sentence with Japanese, including the Casanova and Charles Wells account and the Martingale setup; corrected Wells’s return, losses, fraud conviction, and death.",
+      "findings": [
+        "Corrected the Portuguese introduction’s inaccurate summary of Charles Wells: he returned in 1892, lost his fortune, was later imprisoned for fraud, and died in poverty in 1922. The revised wording was compared with the Japanese account."
+      ],
+      "sourceHash": "b6016fabe4e441acc02a78d10cfcda369c381451634fd0faa4831b08521f610e",
+      "translationHash": "e369ac2f151d4c37774a9112567288c19f0e501ebe21ab7f8f9bd068be54c44e",
+      "referencesChecked": [
+        "UK Board of Banking Supervision Barings inquiry: https://www.gov.uk/government/publications/report-into-the-collapse-of-barings-bank"
+      ]
+    },
+    "chapter1_pt": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "Portuguese Chapter 1 checked against Japanese, including capital requirements, exact cycle expectation, roulette-loss tail table, turnover, both Mermaid paths, and Barings/LTCM scope.",
+      "findings": [
+        "Compared the section with the Japanese source and checked the mathematical statements and terminology within the recorded scope."
+      ],
+      "sourceHash": "b6016fabe4e441acc02a78d10cfcda369c381451634fd0faa4831b08521f610e",
+      "translationHash": "e369ac2f151d4c37774a9112567288c19f0e501ebe21ab7f8f9bd068be54c44e"
+    },
+    "chapter2_pt": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "Portuguese Chapter 2 checked against Japanese, including historical chronology, absorbing random walk, recurrence derivation, boundary conditions, and fair/biased probability formulas.",
+      "findings": [
+        "Compared the section with the Japanese source and checked the mathematical statements and terminology within the recorded scope."
+      ],
+      "sourceHash": "b6016fabe4e441acc02a78d10cfcda369c381451634fd0faa4831b08521f610e",
+      "translationHash": "e369ac2f151d4c37774a9112567288c19f0e501ebe21ab7f8f9bd068be54c44e"
+    },
+    "chapter3_pt": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "Portuguese Chapter 3 checked against Japanese, including infinite-house limits, roulette probabilities/table values, and classic-model scope for Bold Play.",
+      "findings": [
+        "Compared the section with the Japanese source and checked the mathematical statements and terminology within the recorded scope."
+      ],
+      "sourceHash": "b6016fabe4e441acc02a78d10cfcda369c381451634fd0faa4831b08521f610e",
+      "translationHash": "e369ac2f151d4c37774a9112567288c19f0e501ebe21ab7f8f9bd068be54c44e"
+    },
+    "chapter4_pt": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "Portuguese Chapter 4 checked against Japanese, including Ville/Doob terminology history, filtrations, martingale classes, predictability, transform, and bounded-strategy assumptions.",
+      "findings": [
+        "Compared the section with the Japanese source and checked the mathematical statements and terminology within the recorded scope."
+      ],
+      "sourceHash": "b6016fabe4e441acc02a78d10cfcda369c381451634fd0faa4831b08521f610e",
+      "translationHash": "e369ac2f151d4c37774a9112567288c19f0e501ebe21ab7f8f9bd068be54c44e"
+    },
+    "chapter5_pt": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "Portuguese Chapter 5 checked against Japanese, including stopping-time definition, UI implication, all three sufficient conditions, active-event indicator, doubling-tail calculation, and Mermaid decision branches.",
+      "findings": [
+        "Compared the section with the Japanese source and checked the mathematical statements and terminology within the recorded scope."
+      ],
+      "sourceHash": "b6016fabe4e441acc02a78d10cfcda369c381451634fd0faa4831b08521f610e",
+      "translationHash": "e369ac2f151d4c37774a9112567288c19f0e501ebe21ab7f8f9bd068be54c44e"
+    },
+    "chapter6_pt": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "Portuguese Chapter 6 checked against Japanese, including fair/biased ruin formulas, quadratic and exponential martingales, expected duration, Wald conditions, and infinite-house limit.",
+      "findings": [
+        "Compared the section with the Japanese source and checked the mathematical statements and terminology within the recorded scope."
+      ],
+      "sourceHash": "b6016fabe4e441acc02a78d10cfcda369c381451634fd0faa4831b08521f610e",
+      "translationHash": "e369ac2f151d4c37774a9112567288c19f0e501ebe21ab7f8f9bd068be54c44e"
+    },
+    "chapter7_pt": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "Portuguese Chapter 7 checked against Japanese, including synthesis table, finite/infinite barrier OST conditions, FTAP assumptions, Kelly fraction, and logarithmic growth.",
+      "findings": [
+        "Compared the section with the Japanese source and checked the mathematical statements and terminology within the recorded scope."
+      ],
+      "sourceHash": "b6016fabe4e441acc02a78d10cfcda369c381451634fd0faa4831b08521f610e",
+      "translationHash": "e369ac2f151d4c37774a9112567288c19f0e501ebe21ab7f8f9bd068be54c44e"
     }
   },
   "targetedEdits": {
@@ -869,7 +960,8 @@
       "status": "unreviewed"
     },
     "post/gamblers-ruin-martingale-betting-doob-optional-stopping-theorem-stochastic-processes/index.pt.md": {
-      "status": "unreviewed"
+      "status": "scope_incomplete",
+      "note": "Portuguese introduction and Chapters 1–7 compared with Japanese; corrected the Wells history. Article-only route generated; Mermaid diagrams checked statically. No native-language sign-off, full-site build, or deployed check."
     },
     "post/gamblers-ruin-martingale-betting-doob-optional-stopping-theorem-stochastic-processes/index.ru.md": {
       "status": "unreviewed"
@@ -888,12 +980,12 @@
     "hugoVersion": "v0.139.0 extended",
     "exitCode": 0,
     "generatedArticlePages": 13,
-    "renderedChecks": "Fresh article-only build generated 13 localized routes. German page contains Chapters 1–7, checked roulette values, Barings/LTCM text, Kelly section, and two Mermaid blocks. No browser visual/deployed-page check.",
+    "renderedChecks": "Fresh article-only Hugo build generated the Portuguese route and 13 localized article pages. Verified rendered Chapters 1–7, Kelly section, and two Mermaid blocks in HTML; static text inspection only, not browser visual review.",
     "warnings": [
       "Article-only build warns about missing search/archive/JSON home layouts.",
       "Portuguese theme translation warnings remain.",
       "Full-site Hugo build did not complete due high memory use.",
-      "No accessibility or publication verification."
+      "No accessibility or deployed-page verification."
     ]
   },
   "integration": {
@@ -905,7 +997,7 @@
     "postPublicationChecks": "Pending integration into publication branch, deployment, and deployed-page verification."
   },
   "remaining": [
-    "Review and expand Chapters 4–7 in the six non-English translations still missing them; review each whole article before changing its language status.",
+    "Expand and review Chapters 4–7 in the five non-English translations still missing them (ar, hi, id, ko, ru); review each whole article before changing its language status.",
     "Obtain native-language review where available and visually inspect Mermaid diagrams.",
     "Run full-site integration checks and verify published pages/links.",
     "Continue auditing the remaining articles and translations; this record covers one priority article."

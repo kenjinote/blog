@@ -248,6 +248,49 @@
         "U.S. President’s Working Group LTCM report: https://home.treasury.gov/system/files/236/hedgfund.pdf",
         "Heath, Pruitt, and Sudderth, “Subfair red-and-black with a limit,” Proc. AMS 35 (1972): https://scispace.com/pdf/subfair-red-and-black-with-a-limit-45sto1m0cy.pdf"
       ]
+    },
+    "post/gamblers-ruin-martingale-betting-doob-optional-stopping-theorem-stochastic-processes/index.pt.md": {
+      "source": "post/gamblers-ruin-martingale-betting-doob-optional-stopping-theorem-stochastic-processes/index.ja.md",
+      "sourceHash": "b6016fabe4e441acc02a78d10cfcda369c381451634fd0faa4831b08521f610e",
+      "translationHash": "e369ac2f151d4c37774a9112567288c19f0e501ebe21ab7f8f9bd068be54c44e",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the Portuguese introduction and Chapters 1–7 section by section with Japanese. Corrected the Wells history; the five other non-English editions (ar, hi, id, ko, ru) still omit Chapters 4–7."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked terminology for the Martingale betting system versus martingale process, gambler’s ruin, stopping time, filtration, uniform integrability, FTAP, and Kelly throughout the Portuguese article."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Rechecked loss-tail/cycle formulas, roulette probabilities, gambler’s-ruin recurrence and solutions, OST assumptions, duration/Wald formulas, synthesis table, and Kelly optimum under stated assumptions."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code blocks. Both Mermaid diagrams and mathematical markup were checked statically and in generated HTML; no browser visual rendering."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "No direct hyperlinks in the Portuguese article. Barings and LTCM historical claims were checked against official UK and U.S. reports; deployed links were not checked."
+        }
+      },
+      "summary": "AI sentence-level review of the Portuguese introduction and Chapters 1–7 against Japanese. Corrected the historical summary of Charles Wells, checked calculations and theorem assumptions, and generated the Portuguese article route. Overall scope remains incomplete.",
+      "limitations": [
+        "AI reviewer; no native-language editor sign-off.",
+        "Mermaid diagrams checked statically, not visually rendered.",
+        "Portuguese theme translation warnings remain in the article-only build; full-site build did not complete due high memory use.",
+        "No deployed-page or accessibility verification.",
+        "Five other non-English translations still omit Chapters 4–7; this review covers only this article/language."
+      ],
+      "referencesChecked": [
+        "UK Board of Banking Supervision, Barings inquiry: https://www.gov.uk/government/publications/report-into-the-collapse-of-barings-bank",
+        "U.S. President’s Working Group, LTCM report: https://home.treasury.gov/system/files/236/hedgfund.pdf"
+      ]
     }
   }
 }
