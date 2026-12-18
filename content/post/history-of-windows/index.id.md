@@ -1,6 +1,6 @@
 ---
-title: "Sejarah OS: Silsilah Windows (Dari MS-DOS hingga Selesainya Arsitektur NT)"
-description: "Sejarah evolusi Windows yang dimulai dari MS-DOS berbasis CUI, beralih ke GUI, dan mencapai arsitektur NT yang tangguh."
+title: "Sejarah Windows: dari MS-DOS hingga arsitektur NT"
+description: "Evolusi Windows dari baris perintah menjadi sistem modern berbasis NT"
 slug: "history-of-windows"
 date: "2026-09-23T02:00:00+09:00"
 image: "eyecatch.jpg"
@@ -12,68 +12,118 @@ tags:
     - "microsoft"
     - "os"
     - "history"
-    - "history"
 ---
-## 1. MS-DOS dan Windows 1.0〜3.1
-Windows versi awal bukanlah OS yang berdiri sendiri, melainkan hanya lingkungan shell GUI yang berjalan di atas MS-DOS. Namun, popularitas Windows 3.1 memastikan transisi PC ke arah GUI.
 
-## 2. Dampak Windows 95
-Pada tahun 1995, Windows 95 dirilis. Dengan diperkenalkannya tombol Start dan taskbar, serta fungsi koneksi internet yang disertakan sebagai standar, sistem operasi ini mencatat kesuksesan luar biasa di seluruh dunia.
+Windows berperan besar dalam sejarah komputasi pribadi. Sistem ini digunakan di seluruh dunia untuk pekerjaan kantor, gim PC, dan pengembangan perangkat lunak. Artikel ini menelusuri perkembangannya dari baris perintah ke antarmuka grafis dan arsitektur NT yang menjadi dasar Windows modern.
+
+## 1. Masa awal: MS-DOS dan lahirnya Windows
+
+Untuk memahami Windows, kita perlu memulai dari MS-DOS. Pada awal 1980-an, komputer pribadi biasanya dioperasikan dengan mengetikkan perintah melalui papan ketik dan antarmuka berbasis karakter (CUI). Microsoft mengembangkan MS-DOS untuk IBM PC, dan sistem ini menjadi platform dominan di pasar PC.
+
+Setelah Apple memperkenalkan Macintosh pada 1984 dan menunjukkan potensi antarmuka pengguna grafis (GUI) yang dikendalikan dengan tetikus, Microsoft pun perlu menawarkan cara penggunaan serupa.
+
+### Windows 1.0 (1985)
+
+Microsoft merilis Windows 1.0 pada 1985. Ini bukan sistem operasi mandiri dalam pengertian modern, melainkan lingkungan grafis yang berjalan di atas MS-DOS. Jendelanya tidak bisa saling bertumpuk dan harus disusun berdampingan. Meski terbatas, Windows 1.0 membawa interaksi dengan tetikus dan gagasan multitugas ke dunia PC yang kompatibel dengan IBM.
+
+### Windows 2.0 (1987) dan Windows 3.0 (1990)
+
+Windows 2.0 akhirnya mendukung jendela yang saling bertumpuk. Penggunaan untuk bisnis meningkat secara bertahap seiring hadirnya aplikasi andal seperti Excel dan Word.
+
+Windows 3.0 yang dirilis pada 1990 mendukung grafis VGA dan antarmuka yang lebih matang. Ini merupakan versi Windows pertama yang meraih keberhasilan komersial besar dan mengukuhkan peralihan PC ke GUI.
+
+### Windows 3.1 (1992)
+
+Windows 3.1 meningkatkan kemampuan multimedia dan mendukung font TrueType, sehingga PC dengan GUI semakin banyak digunakan di rumah. Di Jepang, kombinasi DOS/V dan Windows 3.1 turut memicu perubahan bersejarah: dominasi seri NEC PC-9800 mulai melemah.
+
+## 2. Revolusi: Windows 95 dan awal era internet
+
+Tahun 1995 dikenang sebagai salah satu tahun paling menggairahkan di industri teknologi. Windows 95 menjadi pusat perhatian.
+
+### Antarmuka pengguna yang benar-benar baru
+
+Windows 95 menggantikan Program Manager dan File Manager dengan konsep yang masih dikenal saat ini: tombol Start, taskbar, dan desktop. Pengguna pemula pun lebih mudah membuka aplikasi dan mengelola berkas.
+
+### Plug and Play dan peralihan ke 32 bit
+
+Plug and Play (PnP) memungkinkan sistem mendeteksi dan mengonfigurasi perangkat keras saat disambungkan, sehingga penambahan periferal jauh lebih mudah. Pada masa awal masih sering muncul masalah, sehingga muncul lelucon “Plug and Pray”. Windows 95 juga memperluas dukungan 32 bit dan menyediakan multitugas preemptif untuk aplikasi 32 bit. Kompatibilitas dengan aplikasi 16 bit tetap dipertahankan, jadi tidak semua program menggunakan model multitugas yang sama.
+
+### Koneksi ke internet
+
+Internet Explorer disertakan pada rilis Windows 95 yang lebih akhir, seperti OSR2, dan melalui paket tambahan Microsoft Plus!. Hal ini membantu menjadikan akses internet bagian biasa dari penggunaan PC.
 
 ```mermaid
 graph TD
-    DOS["MS-DOS"] --> W95["Windows 95/98/Me (kernel 9x)"]
-    VMS["Konsep OS VMS"] --> NT["Windows NT (Kernel NT)"]
-    W95 --> WXP["Windows XP"]
-    NT --> WXP
+    DOS["MS-DOS"] --> W95["Windows 95 (kernel 9x)"]
+    W95 --> W98["Windows 98"]
+    W98 --> WME["Windows Me (rilis 9x terakhir)"]
+    VMS["Konsep OS VMS"] --> NT["Windows NT (kernel NT)"]
+    NT --> W2K["Windows 2000"]
+    W2K --> WXP["Windows XP (penyatuan berbasis NT)"]
 ```
 
-## 3. Integrasi ke Arsitektur NT
-Kernel seri 9x untuk konsumen tidak stabil, sementara Windows NT untuk bisnis sangat tangguh. Melalui "Windows XP" pada tahun 2001, keduanya akhirnya diintegrasikan ke dalam kernel NT.
+## 3. Akhir lini 9x dan kebangkitan NT
 
-## 4. Windows 10/11 dan Masa Kini
-Saat ini, Windows terus berevolusi sebagai Windows as a Service, dan dengan disematkannya WSL (Windows Subsystem for Linux), lingkungan ini telah banyak berubah menjadi lebih ramah pengembang.
+Setelah Windows 95 sukses, Microsoft mengembangkan dua keluarga secara bersamaan: lini 9x untuk konsumen dan lini NT untuk bisnis.
 
+### Windows 98 (1998) dan Windows Me (2000)
 
-## Bagian Verifikasi Teknologi Tambahan 1
+Windows 98 menyempurnakan Windows 95 dengan dukungan USB yang lebih luas dan integrasi internet yang lebih erat, termasuk Active Desktop. Windows Me (Millennium Edition) menambahkan fitur untuk pengguna rumahan, seperti System Restore dan pemutar media yang lebih baik.
 
+Keluarga 9x tetap kompatibel dengan MS-DOS dan memiliki keterbatasan dalam pengelolaan sumber daya serta desain kernel. Akibatnya, sistem dapat tidak stabil dan rentan mengalami crash serta layar biru.
 
-## Bagian Verifikasi Teknologi Tambahan 2
+### Perkembangan Windows NT
 
+Windows NT (New Technology), yang dirilis pada 1993, memiliki rancangan berbeda. Microsoft merekrut David Cutler, insinyur yang terlibat dalam perancangan VMS milik DEC, untuk memimpin pengembangan kernel sistem operasi baru.
 
-## Bagian Verifikasi Teknologi Tambahan 3
+NT dirancang untuk beban kerja berat, dengan arsitektur 32 bit, perlindungan memori, fitur keamanan, dan dukungan multiprosesor. Persyaratan perangkat kerasnya pada awalnya terlalu tinggi untuk banyak PC rumahan. Windows NT 4.0 kemudian mendapat antarmuka mirip Windows 95, sementara Windows 2000 menyempurnakan stabilitas dan kemampuannya. NT memperoleh reputasi kuat sebagai sistem klien dan server untuk perusahaan.
 
+## 4. Penyatuan bersejarah: Windows XP dan kernel NT
 
-## Bagian Verifikasi Teknologi Tambahan 4
+Pada 2001, Microsoft merilis Windows XP, tonggak penting dalam sejarah PC.
 
+Pencapaian utamanya adalah menghentikan kernel 9x dan menyatukan edisi konsumen serta bisnis di atas kernel NT. Sebagai produk konsumen, XP menggantikan Windows Me, tetapi basis teknisnya berasal dari keluarga NT, sama seperti Windows 2000; XP tidak mewarisi kernel Me. Dengan demikian, PC rumahan juga menggunakan platform berbasis NT.
 
-## Bagian Verifikasi Teknologi Tambahan 5
+XP memperkenalkan antarmuka “Luna” yang penuh warna dan ramah, kemampuan multimedia yang lebih baik, serta dukungan untuk kamera digital dan jaringan nirkabel. Sistem ini menjadi dasar gaya hidup PC modern dan tetap populer selama bertahun-tahun setelah versi Windows berikutnya dirilis.
 
+## 5. Keamanan dan modernisasi: dari Vista ke Windows 7
 
-## Bagian Verifikasi Teknologi Tambahan 6
+Saat Windows XP masih banyak digunakan, ancaman internet seperti malware dan spyware berkembang pesat. Arsitektur keamanan awal XP semakin sulit mengimbanginya.
 
+### Windows Vista (2006)
 
-## Bagian Verifikasi Teknologi Tambahan 7
+Windows Vista dirancang untuk memperkuat keamanan sistem, antara lain dengan Kontrol Akun Pengguna (UAC), dan memperkenalkan antarmuka transparan Aero. Namun, peringatan keamanan yang sering muncul mengganggu sebagian pengguna, sedangkan kebutuhan perangkat kerasnya tinggi untuk banyak PC pada masa itu. Vista dikritik karena terasa lambat dan kurang berhasil secara komersial.
 
+### Windows 7 (2009)
 
-## Bagian Verifikasi Teknologi Tambahan 8
+Windows 7 menyempurnakan arsitektur Vista dan meningkatkan kinerja secara signifikan. Taskbar serta antarmukanya juga diperbaiki. Banyak pengguna menganggapnya penerus Windows XP yang cepat, stabil, dan mudah digunakan. Banyak perusahaan menjadikannya sistem standar dan menggunakannya dalam waktu lama.
 
+## 6. Eksperimen antarmuka sentuh: dari Windows 8 ke Windows 10
 
-## Bagian Verifikasi Teknologi Tambahan 9
+Pada 2010-an, tablet seperti iPad dari Apple dan ponsel cerdas menjadikan interaksi sentuh tren baru dalam komputasi.
 
+### Windows 8 (2012) dan Windows 8.1 (2013)
 
-## Bagian Verifikasi Teknologi Tambahan 10
+Microsoft mencoba menyatukan tablet dan PC melalui Windows 8. Tombol Start dihapus dan digantikan antarmuka ubin layar penuh yang saat itu disebut Modern UI. Banyak pengguna PC lama menolaknya. Windows 8.1 mengembalikan tombol Start sebagian, tetapi upaya ambisius menyatukan kedua jenis perangkat ini sempat membingungkan pengguna.
 
+### Windows 10 (2015)
 
-## Bagian Verifikasi Teknologi Tambahan 11
+Dengan mengambil pelajaran dari Windows 8, Microsoft menyeimbangkan desktop tradisional dengan fitur sentuh di Windows 10. Menu Start kembali, dan fitur produktivitas seperti desktop virtual ditambahkan.
 
+Windows 10 juga memperkenalkan “Windows as a Service”. Alih-alih merilis versi utama baru setiap beberapa tahun, pada awalnya Microsoft menyediakan pembaruan fitur gratis beberapa kali setahun. Dukungan Windows 10 Home dan Pro berakhir pada 14 Oktober 2025; sejumlah edisi, termasuk rilis layanan jangka panjang, mengikuti siklus berbeda.
 
-## Bagian Verifikasi Teknologi Tambahan 12
+Bagi pengembang, Windows Subsystem for Linux (WSL) memungkinkan Linux dijalankan langsung di Windows. Ini membuat Windows lebih menarik bagi pengembang web dan ilmuwan data. Lihat [panduan penyiapan WSL](/id/p/wsl2-ultimate-development-setup-guide/).
 
+## 7. Masa kini: Windows 11 dan AI
 
-## Bagian Verifikasi Teknologi Tambahan 13
+Dirilis pada 2021, Windows 11 mempertahankan fondasi Windows 10 sambil merombak banyak bagian antarmukanya. Tombol Start dipindahkan ke tengah, sudut membulat digunakan, dan sejumlah perubahan visual lain membuat tampilannya lebih modern.
 
+Microsoft juga menambahkan AI ke Windows. Aplikasi Copilot tersedia di Windows 11, sedangkan PC Copilot+ menyertakan fitur AI yang dijalankan di perangkat. Ketersediaan fitur bergantung pada edisi, perangkat, wilayah, dan pembaruan; integrasi Windows dengan AI terus berkembang.
 
-## Bagian Verifikasi Teknologi Tambahan 14
+## Kesimpulan
 
+Windows bermula sebagai lingkungan grafis yang berjalan di atas MS-DOS dan selama lebih dari tiga dekade berkembang menjadi platform luas yang digunakan di seluruh dunia.
 
+Ketidakstabilan lini 9x digantikan fondasi NT yang menyatukan edisi konsumen dan bisnis. Windows terus berkembang bersama layanan cloud, AI, dan integrasinya dengan Linux.
+
+Hanya sedikit platform perangkat lunak yang bertahan begitu lama di garis depan sambil menyesuaikan diri dengan perubahan teknologi dan komputasi sehari-hari. Di balik tombol Start yang kita klik begitu saja terdapat sejarah panjang tantangan rekayasa dan pembaruan produk.

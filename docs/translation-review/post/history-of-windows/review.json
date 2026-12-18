@@ -1,0 +1,581 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/history-of-windows/index.en.md": {
+      "source": "post/history-of-windows/index.md",
+      "sourceHash": "ee577ede6f1db6a434cc9934ab1c147b6327febb2bb699e864db97a413c4918a",
+      "translationHash": "ae88233f2aa9956522aea1bb0f56882fdb300652081fc1fcd910d6e62a6bbb38",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the en translation with the current Japanese source across the introduction, all seven numbered sections, all twelve subsections, and the conclusion. Expanded the former short summary to full coverage and retained the historical sequence, distinctions between product lines, and explanatory qualifications."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked CUI/GUI, MS-DOS, Windows 9x, NT kernel, preemptive multitasking, Plug and Play, UAC, Windows as a Service, WSL, Copilot, and Copilot+ PC terminology."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no equations or mathematical derivations. Checked edition numbers, dates, and version chronology against the Japanese source; Windows 10 Home/Pro end-of-support date is separately checked against Microsoft Lifecycle."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the Mermaid diagram structure across the Japanese source and all 12 translations: the same eight nodes and four arrows are retained, with localized labels. Corrected the misleading direct Windows Me-to-XP arrow; the diagram now shows Windows 2000 to XP on the NT lineage, while prose clarifies that XP succeeded Me as a product but did not inherit its kernel. Article-only output preserves the Mermaid block."
+        },
+        "links": {
+          "status": "checked",
+          "note": "The WSL internal link is localized to en; the live locale route returned HTTP 200, and the article-only rendered page contains the localized href."
+        }
+      },
+      "summary": "Completed an AI full-section comparison of the en edition against the Japanese source. Expanded the former abbreviated overview to all eight major sections and twelve subsections, checked the Mermaid lineage diagram and localized WSL link, and incorporated source corrections about Windows 95 multitasking, XP/NT lineage, Windows 10 support, and Windows 11 AI availability.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "Only selected historical and current claims were checked against Microsoft sources; the full history, regional PC-market claims, and all product evaluations were not independently fact-checked.",
+        "No complete visual or browser review of the Mermaid diagram was performed; its graph structure and rendered code block were checked.",
+        "The article bundle has no Thai edition. No full-site build, accessibility, performance, or deployed-page verification was performed."
+      ],
+      "referencesChecked": [
+        "Microsoft, Windows Command-Line: The Evolution of the Windows Command-Line: https://devblogs.microsoft.com/commandline/windows-command-line-the-evolution-of-the-windows-command-line/",
+        "Microsoft Learn, Windows Sockets: Blocking (32-bit Windows/preemptive multitasking context): https://learn.microsoft.com/en-us/cpp/mfc/windows-sockets-blocking?view=msvc-170",
+        "Microsoft Security Blog, Evolving the Windows User Model – A Look to the Past (XP unified consumer and enterprise on NT): https://techcommunity.microsoft.com/blog/microsoft-security-blog/evolving-the-windows-user-model-%E2%80%93-a-look-to-the-past/4369642",
+        "Microsoft Learn, Windows 10 Home and Pro lifecycle: https://learn.microsoft.com/en-us/lifecycle/products/windows-10-home-and-pro",
+        "Microsoft Support, Access Microsoft Copilot on Windows: https://support.microsoft.com/en-us/microsoft-365-copilot/access-microsoft-365-copilot-on-windows",
+        "Windows Experience Blog, Making every Windows 11 PC an AI PC: https://blogs.windows.com/windowsexperience/2025/10/16/making-every-windows-11-pc-an-ai-pc/",
+        "Microsoft, Windows 95 launch (Start button and taskbar): https://news.microsoft.com/announcement/launch-of-windows-95/",
+        "Internal en WSL setup guide: https://kenji.blog/en/p/wsl2-ultimate-development-setup-guide/"
+      ]
+    },
+    "post/history-of-windows/index.es.md": {
+      "source": "post/history-of-windows/index.md",
+      "sourceHash": "ee577ede6f1db6a434cc9934ab1c147b6327febb2bb699e864db97a413c4918a",
+      "translationHash": "1c56271c0d554e86f1c5e29cf45f568ea297a3a9a8e85fba93269c857d9da52b",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the es translation with the current Japanese source across the introduction, all seven numbered sections, all twelve subsections, and the conclusion. Expanded the former short summary to full coverage and retained the historical sequence, distinctions between product lines, and explanatory qualifications."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked CUI/GUI, MS-DOS, Windows 9x, NT kernel, preemptive multitasking, Plug and Play, UAC, Windows as a Service, WSL, Copilot, and Copilot+ PC terminology."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no equations or mathematical derivations. Checked edition numbers, dates, and version chronology against the Japanese source; Windows 10 Home/Pro end-of-support date is separately checked against Microsoft Lifecycle."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the Mermaid diagram structure across the Japanese source and all 12 translations: the same eight nodes and four arrows are retained, with localized labels. Corrected the misleading direct Windows Me-to-XP arrow; the diagram now shows Windows 2000 to XP on the NT lineage, while prose clarifies that XP succeeded Me as a product but did not inherit its kernel. Article-only output preserves the Mermaid block."
+        },
+        "links": {
+          "status": "checked",
+          "note": "The WSL internal link is localized to es; the live locale route returned HTTP 200, and the article-only rendered page contains the localized href."
+        }
+      },
+      "summary": "Completed an AI full-section comparison of the es edition against the Japanese source. Expanded the former abbreviated overview to all eight major sections and twelve subsections, checked the Mermaid lineage diagram and localized WSL link, and incorporated source corrections about Windows 95 multitasking, XP/NT lineage, Windows 10 support, and Windows 11 AI availability.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "Only selected historical and current claims were checked against Microsoft sources; the full history, regional PC-market claims, and all product evaluations were not independently fact-checked.",
+        "No complete visual or browser review of the Mermaid diagram was performed; its graph structure and rendered code block were checked.",
+        "The article bundle has no Thai edition. No full-site build, accessibility, performance, or deployed-page verification was performed."
+      ],
+      "referencesChecked": [
+        "Microsoft, Windows Command-Line: The Evolution of the Windows Command-Line: https://devblogs.microsoft.com/commandline/windows-command-line-the-evolution-of-the-windows-command-line/",
+        "Microsoft Learn, Windows Sockets: Blocking (32-bit Windows/preemptive multitasking context): https://learn.microsoft.com/en-us/cpp/mfc/windows-sockets-blocking?view=msvc-170",
+        "Microsoft Security Blog, Evolving the Windows User Model – A Look to the Past (XP unified consumer and enterprise on NT): https://techcommunity.microsoft.com/blog/microsoft-security-blog/evolving-the-windows-user-model-%E2%80%93-a-look-to-the-past/4369642",
+        "Microsoft Learn, Windows 10 Home and Pro lifecycle: https://learn.microsoft.com/en-us/lifecycle/products/windows-10-home-and-pro",
+        "Microsoft Support, Access Microsoft Copilot on Windows: https://support.microsoft.com/en-us/microsoft-365-copilot/access-microsoft-365-copilot-on-windows",
+        "Windows Experience Blog, Making every Windows 11 PC an AI PC: https://blogs.windows.com/windowsexperience/2025/10/16/making-every-windows-11-pc-an-ai-pc/",
+        "Microsoft, Windows 95 launch (Start button and taskbar): https://news.microsoft.com/announcement/launch-of-windows-95/",
+        "Internal es WSL setup guide: https://kenji.blog/es/p/wsl2-ultimate-development-setup-guide/"
+      ]
+    },
+    "post/history-of-windows/index.fr.md": {
+      "source": "post/history-of-windows/index.md",
+      "sourceHash": "ee577ede6f1db6a434cc9934ab1c147b6327febb2bb699e864db97a413c4918a",
+      "translationHash": "0e91af7c29b5c2afcc7baa16c5e17bff758e88b7925515432867e904e4720d90",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the fr translation with the current Japanese source across the introduction, all seven numbered sections, all twelve subsections, and the conclusion. Expanded the former short summary to full coverage and retained the historical sequence, distinctions between product lines, and explanatory qualifications."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked CUI/GUI, MS-DOS, Windows 9x, NT kernel, preemptive multitasking, Plug and Play, UAC, Windows as a Service, WSL, Copilot, and Copilot+ PC terminology."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no equations or mathematical derivations. Checked edition numbers, dates, and version chronology against the Japanese source; Windows 10 Home/Pro end-of-support date is separately checked against Microsoft Lifecycle."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the Mermaid diagram structure across the Japanese source and all 12 translations: the same eight nodes and four arrows are retained, with localized labels. Corrected the misleading direct Windows Me-to-XP arrow; the diagram now shows Windows 2000 to XP on the NT lineage, while prose clarifies that XP succeeded Me as a product but did not inherit its kernel. Article-only output preserves the Mermaid block."
+        },
+        "links": {
+          "status": "checked",
+          "note": "The WSL internal link is localized to fr; the live locale route returned HTTP 200, and the article-only rendered page contains the localized href."
+        }
+      },
+      "summary": "Completed an AI full-section comparison of the fr edition against the Japanese source. Expanded the former abbreviated overview to all eight major sections and twelve subsections, checked the Mermaid lineage diagram and localized WSL link, and incorporated source corrections about Windows 95 multitasking, XP/NT lineage, Windows 10 support, and Windows 11 AI availability.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "Only selected historical and current claims were checked against Microsoft sources; the full history, regional PC-market claims, and all product evaluations were not independently fact-checked.",
+        "No complete visual or browser review of the Mermaid diagram was performed; its graph structure and rendered code block were checked.",
+        "The article bundle has no Thai edition. No full-site build, accessibility, performance, or deployed-page verification was performed."
+      ],
+      "referencesChecked": [
+        "Microsoft, Windows Command-Line: The Evolution of the Windows Command-Line: https://devblogs.microsoft.com/commandline/windows-command-line-the-evolution-of-the-windows-command-line/",
+        "Microsoft Learn, Windows Sockets: Blocking (32-bit Windows/preemptive multitasking context): https://learn.microsoft.com/en-us/cpp/mfc/windows-sockets-blocking?view=msvc-170",
+        "Microsoft Security Blog, Evolving the Windows User Model – A Look to the Past (XP unified consumer and enterprise on NT): https://techcommunity.microsoft.com/blog/microsoft-security-blog/evolving-the-windows-user-model-%E2%80%93-a-look-to-the-past/4369642",
+        "Microsoft Learn, Windows 10 Home and Pro lifecycle: https://learn.microsoft.com/en-us/lifecycle/products/windows-10-home-and-pro",
+        "Microsoft Support, Access Microsoft Copilot on Windows: https://support.microsoft.com/en-us/microsoft-365-copilot/access-microsoft-365-copilot-on-windows",
+        "Windows Experience Blog, Making every Windows 11 PC an AI PC: https://blogs.windows.com/windowsexperience/2025/10/16/making-every-windows-11-pc-an-ai-pc/",
+        "Microsoft, Windows 95 launch (Start button and taskbar): https://news.microsoft.com/announcement/launch-of-windows-95/",
+        "Internal fr WSL setup guide: https://kenji.blog/fr/p/wsl2-ultimate-development-setup-guide/"
+      ]
+    },
+    "post/history-of-windows/index.de.md": {
+      "source": "post/history-of-windows/index.md",
+      "sourceHash": "ee577ede6f1db6a434cc9934ab1c147b6327febb2bb699e864db97a413c4918a",
+      "translationHash": "f7645eceeea02abc730392409d367fab1d3d8324491fc646e9375a51b1ec0944",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the de translation with the current Japanese source across the introduction, all seven numbered sections, all twelve subsections, and the conclusion. Expanded the former short summary to full coverage and retained the historical sequence, distinctions between product lines, and explanatory qualifications."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked CUI/GUI, MS-DOS, Windows 9x, NT kernel, preemptive multitasking, Plug and Play, UAC, Windows as a Service, WSL, Copilot, and Copilot+ PC terminology."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no equations or mathematical derivations. Checked edition numbers, dates, and version chronology against the Japanese source; Windows 10 Home/Pro end-of-support date is separately checked against Microsoft Lifecycle."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the Mermaid diagram structure across the Japanese source and all 12 translations: the same eight nodes and four arrows are retained, with localized labels. Corrected the misleading direct Windows Me-to-XP arrow; the diagram now shows Windows 2000 to XP on the NT lineage, while prose clarifies that XP succeeded Me as a product but did not inherit its kernel. Article-only output preserves the Mermaid block."
+        },
+        "links": {
+          "status": "checked",
+          "note": "The WSL internal link is localized to de; the live locale route returned HTTP 200, and the article-only rendered page contains the localized href."
+        }
+      },
+      "summary": "Completed an AI full-section comparison of the de edition against the Japanese source. Expanded the former abbreviated overview to all eight major sections and twelve subsections, checked the Mermaid lineage diagram and localized WSL link, and incorporated source corrections about Windows 95 multitasking, XP/NT lineage, Windows 10 support, and Windows 11 AI availability.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "Only selected historical and current claims were checked against Microsoft sources; the full history, regional PC-market claims, and all product evaluations were not independently fact-checked.",
+        "No complete visual or browser review of the Mermaid diagram was performed; its graph structure and rendered code block were checked.",
+        "The article bundle has no Thai edition. No full-site build, accessibility, performance, or deployed-page verification was performed."
+      ],
+      "referencesChecked": [
+        "Microsoft, Windows Command-Line: The Evolution of the Windows Command-Line: https://devblogs.microsoft.com/commandline/windows-command-line-the-evolution-of-the-windows-command-line/",
+        "Microsoft Learn, Windows Sockets: Blocking (32-bit Windows/preemptive multitasking context): https://learn.microsoft.com/en-us/cpp/mfc/windows-sockets-blocking?view=msvc-170",
+        "Microsoft Security Blog, Evolving the Windows User Model – A Look to the Past (XP unified consumer and enterprise on NT): https://techcommunity.microsoft.com/blog/microsoft-security-blog/evolving-the-windows-user-model-%E2%80%93-a-look-to-the-past/4369642",
+        "Microsoft Learn, Windows 10 Home and Pro lifecycle: https://learn.microsoft.com/en-us/lifecycle/products/windows-10-home-and-pro",
+        "Microsoft Support, Access Microsoft Copilot on Windows: https://support.microsoft.com/en-us/microsoft-365-copilot/access-microsoft-365-copilot-on-windows",
+        "Windows Experience Blog, Making every Windows 11 PC an AI PC: https://blogs.windows.com/windowsexperience/2025/10/16/making-every-windows-11-pc-an-ai-pc/",
+        "Microsoft, Windows 95 launch (Start button and taskbar): https://news.microsoft.com/announcement/launch-of-windows-95/",
+        "Internal de WSL setup guide: https://kenji.blog/de/p/wsl2-ultimate-development-setup-guide/"
+      ]
+    },
+    "post/history-of-windows/index.pt.md": {
+      "source": "post/history-of-windows/index.md",
+      "sourceHash": "ee577ede6f1db6a434cc9934ab1c147b6327febb2bb699e864db97a413c4918a",
+      "translationHash": "4779cf060189ef31ebeb100786cde4fa5e255b2babd0ca961e42b54369ced949",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the pt translation with the current Japanese source across the introduction, all seven numbered sections, all twelve subsections, and the conclusion. Expanded the former short summary to full coverage and retained the historical sequence, distinctions between product lines, and explanatory qualifications."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked CUI/GUI, MS-DOS, Windows 9x, NT kernel, preemptive multitasking, Plug and Play, UAC, Windows as a Service, WSL, Copilot, and Copilot+ PC terminology."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no equations or mathematical derivations. Checked edition numbers, dates, and version chronology against the Japanese source; Windows 10 Home/Pro end-of-support date is separately checked against Microsoft Lifecycle."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the Mermaid diagram structure across the Japanese source and all 12 translations: the same eight nodes and four arrows are retained, with localized labels. Corrected the misleading direct Windows Me-to-XP arrow; the diagram now shows Windows 2000 to XP on the NT lineage, while prose clarifies that XP succeeded Me as a product but did not inherit its kernel. Article-only output preserves the Mermaid block."
+        },
+        "links": {
+          "status": "checked",
+          "note": "The WSL internal link is localized to pt; the live locale route returned HTTP 200, and the article-only rendered page contains the localized href."
+        }
+      },
+      "summary": "Completed an AI full-section comparison of the pt edition against the Japanese source. Expanded the former abbreviated overview to all eight major sections and twelve subsections, checked the Mermaid lineage diagram and localized WSL link, and incorporated source corrections about Windows 95 multitasking, XP/NT lineage, Windows 10 support, and Windows 11 AI availability.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "Only selected historical and current claims were checked against Microsoft sources; the full history, regional PC-market claims, and all product evaluations were not independently fact-checked.",
+        "No complete visual or browser review of the Mermaid diagram was performed; its graph structure and rendered code block were checked.",
+        "The article bundle has no Thai edition. No full-site build, accessibility, performance, or deployed-page verification was performed."
+      ],
+      "referencesChecked": [
+        "Microsoft, Windows Command-Line: The Evolution of the Windows Command-Line: https://devblogs.microsoft.com/commandline/windows-command-line-the-evolution-of-the-windows-command-line/",
+        "Microsoft Learn, Windows Sockets: Blocking (32-bit Windows/preemptive multitasking context): https://learn.microsoft.com/en-us/cpp/mfc/windows-sockets-blocking?view=msvc-170",
+        "Microsoft Security Blog, Evolving the Windows User Model – A Look to the Past (XP unified consumer and enterprise on NT): https://techcommunity.microsoft.com/blog/microsoft-security-blog/evolving-the-windows-user-model-%E2%80%93-a-look-to-the-past/4369642",
+        "Microsoft Learn, Windows 10 Home and Pro lifecycle: https://learn.microsoft.com/en-us/lifecycle/products/windows-10-home-and-pro",
+        "Microsoft Support, Access Microsoft Copilot on Windows: https://support.microsoft.com/en-us/microsoft-365-copilot/access-microsoft-365-copilot-on-windows",
+        "Windows Experience Blog, Making every Windows 11 PC an AI PC: https://blogs.windows.com/windowsexperience/2025/10/16/making-every-windows-11-pc-an-ai-pc/",
+        "Microsoft, Windows 95 launch (Start button and taskbar): https://news.microsoft.com/announcement/launch-of-windows-95/",
+        "Internal pt WSL setup guide: https://kenji.blog/pt/p/wsl2-ultimate-development-setup-guide/"
+      ]
+    },
+    "post/history-of-windows/index.ru.md": {
+      "source": "post/history-of-windows/index.md",
+      "sourceHash": "ee577ede6f1db6a434cc9934ab1c147b6327febb2bb699e864db97a413c4918a",
+      "translationHash": "3feda1a241a0b7f76f0467296e357c627d30dd4326c7a19449ea239db3f4f0dc",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the ru translation with the current Japanese source across the introduction, all seven numbered sections, all twelve subsections, and the conclusion. Expanded the former short summary to full coverage and retained the historical sequence, distinctions between product lines, and explanatory qualifications."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked CUI/GUI, MS-DOS, Windows 9x, NT kernel, preemptive multitasking, Plug and Play, UAC, Windows as a Service, WSL, Copilot, and Copilot+ PC terminology."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no equations or mathematical derivations. Checked edition numbers, dates, and version chronology against the Japanese source; Windows 10 Home/Pro end-of-support date is separately checked against Microsoft Lifecycle."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the Mermaid diagram structure across the Japanese source and all 12 translations: the same eight nodes and four arrows are retained, with localized labels. Corrected the misleading direct Windows Me-to-XP arrow; the diagram now shows Windows 2000 to XP on the NT lineage, while prose clarifies that XP succeeded Me as a product but did not inherit its kernel. Article-only output preserves the Mermaid block."
+        },
+        "links": {
+          "status": "checked",
+          "note": "The WSL internal link is localized to ru; the live locale route returned HTTP 200, and the article-only rendered page contains the localized href."
+        }
+      },
+      "summary": "Completed an AI full-section comparison of the ru edition against the Japanese source. Expanded the former abbreviated overview to all eight major sections and twelve subsections, checked the Mermaid lineage diagram and localized WSL link, and incorporated source corrections about Windows 95 multitasking, XP/NT lineage, Windows 10 support, and Windows 11 AI availability.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "Only selected historical and current claims were checked against Microsoft sources; the full history, regional PC-market claims, and all product evaluations were not independently fact-checked.",
+        "No complete visual or browser review of the Mermaid diagram was performed; its graph structure and rendered code block were checked.",
+        "The article bundle has no Thai edition. No full-site build, accessibility, performance, or deployed-page verification was performed."
+      ],
+      "referencesChecked": [
+        "Microsoft, Windows Command-Line: The Evolution of the Windows Command-Line: https://devblogs.microsoft.com/commandline/windows-command-line-the-evolution-of-the-windows-command-line/",
+        "Microsoft Learn, Windows Sockets: Blocking (32-bit Windows/preemptive multitasking context): https://learn.microsoft.com/en-us/cpp/mfc/windows-sockets-blocking?view=msvc-170",
+        "Microsoft Security Blog, Evolving the Windows User Model – A Look to the Past (XP unified consumer and enterprise on NT): https://techcommunity.microsoft.com/blog/microsoft-security-blog/evolving-the-windows-user-model-%E2%80%93-a-look-to-the-past/4369642",
+        "Microsoft Learn, Windows 10 Home and Pro lifecycle: https://learn.microsoft.com/en-us/lifecycle/products/windows-10-home-and-pro",
+        "Microsoft Support, Access Microsoft Copilot on Windows: https://support.microsoft.com/en-us/microsoft-365-copilot/access-microsoft-365-copilot-on-windows",
+        "Windows Experience Blog, Making every Windows 11 PC an AI PC: https://blogs.windows.com/windowsexperience/2025/10/16/making-every-windows-11-pc-an-ai-pc/",
+        "Microsoft, Windows 95 launch (Start button and taskbar): https://news.microsoft.com/announcement/launch-of-windows-95/",
+        "Internal ru WSL setup guide: https://kenji.blog/ru/p/wsl2-ultimate-development-setup-guide/"
+      ]
+    },
+    "post/history-of-windows/index.id.md": {
+      "source": "post/history-of-windows/index.md",
+      "sourceHash": "ee577ede6f1db6a434cc9934ab1c147b6327febb2bb699e864db97a413c4918a",
+      "translationHash": "eb967c904e6a20af0d33d445b00c7bc656c10833235de53fe41a874d670afae4",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the id translation with the current Japanese source across the introduction, all seven numbered sections, all twelve subsections, and the conclusion. Expanded the former short summary to full coverage and retained the historical sequence, distinctions between product lines, and explanatory qualifications."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked CUI/GUI, MS-DOS, Windows 9x, NT kernel, preemptive multitasking, Plug and Play, UAC, Windows as a Service, WSL, Copilot, and Copilot+ PC terminology."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no equations or mathematical derivations. Checked edition numbers, dates, and version chronology against the Japanese source; Windows 10 Home/Pro end-of-support date is separately checked against Microsoft Lifecycle."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the Mermaid diagram structure across the Japanese source and all 12 translations: the same eight nodes and four arrows are retained, with localized labels. Corrected the misleading direct Windows Me-to-XP arrow; the diagram now shows Windows 2000 to XP on the NT lineage, while prose clarifies that XP succeeded Me as a product but did not inherit its kernel. Article-only output preserves the Mermaid block."
+        },
+        "links": {
+          "status": "checked",
+          "note": "The WSL internal link is localized to id; the live locale route returned HTTP 200, and the article-only rendered page contains the localized href."
+        }
+      },
+      "summary": "Completed an AI full-section comparison of the id edition against the Japanese source. Expanded the former abbreviated overview to all eight major sections and twelve subsections, checked the Mermaid lineage diagram and localized WSL link, and incorporated source corrections about Windows 95 multitasking, XP/NT lineage, Windows 10 support, and Windows 11 AI availability.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "Only selected historical and current claims were checked against Microsoft sources; the full history, regional PC-market claims, and all product evaluations were not independently fact-checked.",
+        "No complete visual or browser review of the Mermaid diagram was performed; its graph structure and rendered code block were checked.",
+        "The article bundle has no Thai edition. No full-site build, accessibility, performance, or deployed-page verification was performed."
+      ],
+      "referencesChecked": [
+        "Microsoft, Windows Command-Line: The Evolution of the Windows Command-Line: https://devblogs.microsoft.com/commandline/windows-command-line-the-evolution-of-the-windows-command-line/",
+        "Microsoft Learn, Windows Sockets: Blocking (32-bit Windows/preemptive multitasking context): https://learn.microsoft.com/en-us/cpp/mfc/windows-sockets-blocking?view=msvc-170",
+        "Microsoft Security Blog, Evolving the Windows User Model – A Look to the Past (XP unified consumer and enterprise on NT): https://techcommunity.microsoft.com/blog/microsoft-security-blog/evolving-the-windows-user-model-%E2%80%93-a-look-to-the-past/4369642",
+        "Microsoft Learn, Windows 10 Home and Pro lifecycle: https://learn.microsoft.com/en-us/lifecycle/products/windows-10-home-and-pro",
+        "Microsoft Support, Access Microsoft Copilot on Windows: https://support.microsoft.com/en-us/microsoft-365-copilot/access-microsoft-365-copilot-on-windows",
+        "Windows Experience Blog, Making every Windows 11 PC an AI PC: https://blogs.windows.com/windowsexperience/2025/10/16/making-every-windows-11-pc-an-ai-pc/",
+        "Microsoft, Windows 95 launch (Start button and taskbar): https://news.microsoft.com/announcement/launch-of-windows-95/",
+        "Internal id WSL setup guide: https://kenji.blog/id/p/wsl2-ultimate-development-setup-guide/"
+      ]
+    },
+    "post/history-of-windows/index.hi.md": {
+      "source": "post/history-of-windows/index.md",
+      "sourceHash": "ee577ede6f1db6a434cc9934ab1c147b6327febb2bb699e864db97a413c4918a",
+      "translationHash": "add587f507846a24086e3c78f05dcf41ac95589b75437bc3ab8a48c0de71011e",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the hi translation with the current Japanese source across the introduction, all seven numbered sections, all twelve subsections, and the conclusion. Expanded the former short summary to full coverage and retained the historical sequence, distinctions between product lines, and explanatory qualifications."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked CUI/GUI, MS-DOS, Windows 9x, NT kernel, preemptive multitasking, Plug and Play, UAC, Windows as a Service, WSL, Copilot, and Copilot+ PC terminology."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no equations or mathematical derivations. Checked edition numbers, dates, and version chronology against the Japanese source; Windows 10 Home/Pro end-of-support date is separately checked against Microsoft Lifecycle."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the Mermaid diagram structure across the Japanese source and all 12 translations: the same eight nodes and four arrows are retained, with localized labels. Corrected the misleading direct Windows Me-to-XP arrow; the diagram now shows Windows 2000 to XP on the NT lineage, while prose clarifies that XP succeeded Me as a product but did not inherit its kernel. Article-only output preserves the Mermaid block."
+        },
+        "links": {
+          "status": "checked",
+          "note": "The WSL internal link is localized to hi; the live locale route returned HTTP 200, and the article-only rendered page contains the localized href."
+        }
+      },
+      "summary": "Completed an AI full-section comparison of the hi edition against the Japanese source. Expanded the former abbreviated overview to all eight major sections and twelve subsections, checked the Mermaid lineage diagram and localized WSL link, and incorporated source corrections about Windows 95 multitasking, XP/NT lineage, Windows 10 support, and Windows 11 AI availability.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "Only selected historical and current claims were checked against Microsoft sources; the full history, regional PC-market claims, and all product evaluations were not independently fact-checked.",
+        "No complete visual or browser review of the Mermaid diagram was performed; its graph structure and rendered code block were checked.",
+        "The article bundle has no Thai edition. No full-site build, accessibility, performance, or deployed-page verification was performed."
+      ],
+      "referencesChecked": [
+        "Microsoft, Windows Command-Line: The Evolution of the Windows Command-Line: https://devblogs.microsoft.com/commandline/windows-command-line-the-evolution-of-the-windows-command-line/",
+        "Microsoft Learn, Windows Sockets: Blocking (32-bit Windows/preemptive multitasking context): https://learn.microsoft.com/en-us/cpp/mfc/windows-sockets-blocking?view=msvc-170",
+        "Microsoft Security Blog, Evolving the Windows User Model – A Look to the Past (XP unified consumer and enterprise on NT): https://techcommunity.microsoft.com/blog/microsoft-security-blog/evolving-the-windows-user-model-%E2%80%93-a-look-to-the-past/4369642",
+        "Microsoft Learn, Windows 10 Home and Pro lifecycle: https://learn.microsoft.com/en-us/lifecycle/products/windows-10-home-and-pro",
+        "Microsoft Support, Access Microsoft Copilot on Windows: https://support.microsoft.com/en-us/microsoft-365-copilot/access-microsoft-365-copilot-on-windows",
+        "Windows Experience Blog, Making every Windows 11 PC an AI PC: https://blogs.windows.com/windowsexperience/2025/10/16/making-every-windows-11-pc-an-ai-pc/",
+        "Microsoft, Windows 95 launch (Start button and taskbar): https://news.microsoft.com/announcement/launch-of-windows-95/",
+        "Internal hi WSL setup guide: https://kenji.blog/hi/p/wsl2-ultimate-development-setup-guide/"
+      ]
+    },
+    "post/history-of-windows/index.ar.md": {
+      "source": "post/history-of-windows/index.md",
+      "sourceHash": "ee577ede6f1db6a434cc9934ab1c147b6327febb2bb699e864db97a413c4918a",
+      "translationHash": "de39974a13eccf4111fe0069943f7475ea760087962378653cfd30f87af99a7c",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the ar translation with the current Japanese source across the introduction, all seven numbered sections, all twelve subsections, and the conclusion. Expanded the former short summary to full coverage and retained the historical sequence, distinctions between product lines, and explanatory qualifications."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked CUI/GUI, MS-DOS, Windows 9x, NT kernel, preemptive multitasking, Plug and Play, UAC, Windows as a Service, WSL, Copilot, and Copilot+ PC terminology."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no equations or mathematical derivations. Checked edition numbers, dates, and version chronology against the Japanese source; Windows 10 Home/Pro end-of-support date is separately checked against Microsoft Lifecycle."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the Mermaid diagram structure across the Japanese source and all 12 translations: the same eight nodes and four arrows are retained, with localized labels. Corrected the misleading direct Windows Me-to-XP arrow; the diagram now shows Windows 2000 to XP on the NT lineage, while prose clarifies that XP succeeded Me as a product but did not inherit its kernel. Article-only output preserves the Mermaid block."
+        },
+        "links": {
+          "status": "checked",
+          "note": "The WSL internal link is localized to ar; the live locale route returned HTTP 200, and the article-only rendered page contains the localized href."
+        }
+      },
+      "summary": "Completed an AI full-section comparison of the ar edition against the Japanese source. Expanded the former abbreviated overview to all eight major sections and twelve subsections, checked the Mermaid lineage diagram and localized WSL link, and incorporated source corrections about Windows 95 multitasking, XP/NT lineage, Windows 10 support, and Windows 11 AI availability.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "Only selected historical and current claims were checked against Microsoft sources; the full history, regional PC-market claims, and all product evaluations were not independently fact-checked.",
+        "No complete visual or browser review of the Mermaid diagram was performed; its graph structure and rendered code block were checked.",
+        "The article bundle has no Thai edition. No full-site build, accessibility, performance, or deployed-page verification was performed."
+      ],
+      "referencesChecked": [
+        "Microsoft, Windows Command-Line: The Evolution of the Windows Command-Line: https://devblogs.microsoft.com/commandline/windows-command-line-the-evolution-of-the-windows-command-line/",
+        "Microsoft Learn, Windows Sockets: Blocking (32-bit Windows/preemptive multitasking context): https://learn.microsoft.com/en-us/cpp/mfc/windows-sockets-blocking?view=msvc-170",
+        "Microsoft Security Blog, Evolving the Windows User Model – A Look to the Past (XP unified consumer and enterprise on NT): https://techcommunity.microsoft.com/blog/microsoft-security-blog/evolving-the-windows-user-model-%E2%80%93-a-look-to-the-past/4369642",
+        "Microsoft Learn, Windows 10 Home and Pro lifecycle: https://learn.microsoft.com/en-us/lifecycle/products/windows-10-home-and-pro",
+        "Microsoft Support, Access Microsoft Copilot on Windows: https://support.microsoft.com/en-us/microsoft-365-copilot/access-microsoft-365-copilot-on-windows",
+        "Windows Experience Blog, Making every Windows 11 PC an AI PC: https://blogs.windows.com/windowsexperience/2025/10/16/making-every-windows-11-pc-an-ai-pc/",
+        "Microsoft, Windows 95 launch (Start button and taskbar): https://news.microsoft.com/announcement/launch-of-windows-95/",
+        "Internal ar WSL setup guide: https://kenji.blog/ar/p/wsl2-ultimate-development-setup-guide/"
+      ]
+    },
+    "post/history-of-windows/index.ko.md": {
+      "source": "post/history-of-windows/index.md",
+      "sourceHash": "ee577ede6f1db6a434cc9934ab1c147b6327febb2bb699e864db97a413c4918a",
+      "translationHash": "5af8b7cacd9dad4a50e258d967bd6aa1d2401c2b3020a0035adc5ded32b3209d",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the ko translation with the current Japanese source across the introduction, all seven numbered sections, all twelve subsections, and the conclusion. Expanded the former short summary to full coverage and retained the historical sequence, distinctions between product lines, and explanatory qualifications."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked CUI/GUI, MS-DOS, Windows 9x, NT kernel, preemptive multitasking, Plug and Play, UAC, Windows as a Service, WSL, Copilot, and Copilot+ PC terminology."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no equations or mathematical derivations. Checked edition numbers, dates, and version chronology against the Japanese source; Windows 10 Home/Pro end-of-support date is separately checked against Microsoft Lifecycle."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the Mermaid diagram structure across the Japanese source and all 12 translations: the same eight nodes and four arrows are retained, with localized labels. Corrected the misleading direct Windows Me-to-XP arrow; the diagram now shows Windows 2000 to XP on the NT lineage, while prose clarifies that XP succeeded Me as a product but did not inherit its kernel. Article-only output preserves the Mermaid block."
+        },
+        "links": {
+          "status": "checked",
+          "note": "The WSL internal link is localized to ko; the live locale route returned HTTP 200, and the article-only rendered page contains the localized href."
+        }
+      },
+      "summary": "Completed an AI full-section comparison of the ko edition against the Japanese source. Expanded the former abbreviated overview to all eight major sections and twelve subsections, checked the Mermaid lineage diagram and localized WSL link, and incorporated source corrections about Windows 95 multitasking, XP/NT lineage, Windows 10 support, and Windows 11 AI availability.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "Only selected historical and current claims were checked against Microsoft sources; the full history, regional PC-market claims, and all product evaluations were not independently fact-checked.",
+        "No complete visual or browser review of the Mermaid diagram was performed; its graph structure and rendered code block were checked.",
+        "The article bundle has no Thai edition. No full-site build, accessibility, performance, or deployed-page verification was performed."
+      ],
+      "referencesChecked": [
+        "Microsoft, Windows Command-Line: The Evolution of the Windows Command-Line: https://devblogs.microsoft.com/commandline/windows-command-line-the-evolution-of-the-windows-command-line/",
+        "Microsoft Learn, Windows Sockets: Blocking (32-bit Windows/preemptive multitasking context): https://learn.microsoft.com/en-us/cpp/mfc/windows-sockets-blocking?view=msvc-170",
+        "Microsoft Security Blog, Evolving the Windows User Model – A Look to the Past (XP unified consumer and enterprise on NT): https://techcommunity.microsoft.com/blog/microsoft-security-blog/evolving-the-windows-user-model-%E2%80%93-a-look-to-the-past/4369642",
+        "Microsoft Learn, Windows 10 Home and Pro lifecycle: https://learn.microsoft.com/en-us/lifecycle/products/windows-10-home-and-pro",
+        "Microsoft Support, Access Microsoft Copilot on Windows: https://support.microsoft.com/en-us/microsoft-365-copilot/access-microsoft-365-copilot-on-windows",
+        "Windows Experience Blog, Making every Windows 11 PC an AI PC: https://blogs.windows.com/windowsexperience/2025/10/16/making-every-windows-11-pc-an-ai-pc/",
+        "Microsoft, Windows 95 launch (Start button and taskbar): https://news.microsoft.com/announcement/launch-of-windows-95/",
+        "Internal ko WSL setup guide: https://kenji.blog/ko/p/wsl2-ultimate-development-setup-guide/"
+      ]
+    },
+    "post/history-of-windows/index.zh-cn.md": {
+      "source": "post/history-of-windows/index.md",
+      "sourceHash": "ee577ede6f1db6a434cc9934ab1c147b6327febb2bb699e864db97a413c4918a",
+      "translationHash": "9823929cb3269fb5285e06a73e100c66fc3f555519f1bce5edbc61f218f2c6ff",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the zh-cn translation with the current Japanese source across the introduction, all seven numbered sections, all twelve subsections, and the conclusion. Expanded the former short summary to full coverage and retained the historical sequence, distinctions between product lines, and explanatory qualifications."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked CUI/GUI, MS-DOS, Windows 9x, NT kernel, preemptive multitasking, Plug and Play, UAC, Windows as a Service, WSL, Copilot, and Copilot+ PC terminology."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no equations or mathematical derivations. Checked edition numbers, dates, and version chronology against the Japanese source; Windows 10 Home/Pro end-of-support date is separately checked against Microsoft Lifecycle."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the Mermaid diagram structure across the Japanese source and all 12 translations: the same eight nodes and four arrows are retained, with localized labels. Corrected the misleading direct Windows Me-to-XP arrow; the diagram now shows Windows 2000 to XP on the NT lineage, while prose clarifies that XP succeeded Me as a product but did not inherit its kernel. Article-only output preserves the Mermaid block."
+        },
+        "links": {
+          "status": "checked",
+          "note": "The WSL internal link is localized to zh-cn; the live locale route returned HTTP 200, and the article-only rendered page contains the localized href."
+        }
+      },
+      "summary": "Completed an AI full-section comparison of the zh-cn edition against the Japanese source. Expanded the former abbreviated overview to all eight major sections and twelve subsections, checked the Mermaid lineage diagram and localized WSL link, and incorporated source corrections about Windows 95 multitasking, XP/NT lineage, Windows 10 support, and Windows 11 AI availability.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "Only selected historical and current claims were checked against Microsoft sources; the full history, regional PC-market claims, and all product evaluations were not independently fact-checked.",
+        "No complete visual or browser review of the Mermaid diagram was performed; its graph structure and rendered code block were checked.",
+        "The article bundle has no Thai edition. No full-site build, accessibility, performance, or deployed-page verification was performed."
+      ],
+      "referencesChecked": [
+        "Microsoft, Windows Command-Line: The Evolution of the Windows Command-Line: https://devblogs.microsoft.com/commandline/windows-command-line-the-evolution-of-the-windows-command-line/",
+        "Microsoft Learn, Windows Sockets: Blocking (32-bit Windows/preemptive multitasking context): https://learn.microsoft.com/en-us/cpp/mfc/windows-sockets-blocking?view=msvc-170",
+        "Microsoft Security Blog, Evolving the Windows User Model – A Look to the Past (XP unified consumer and enterprise on NT): https://techcommunity.microsoft.com/blog/microsoft-security-blog/evolving-the-windows-user-model-%E2%80%93-a-look-to-the-past/4369642",
+        "Microsoft Learn, Windows 10 Home and Pro lifecycle: https://learn.microsoft.com/en-us/lifecycle/products/windows-10-home-and-pro",
+        "Microsoft Support, Access Microsoft Copilot on Windows: https://support.microsoft.com/en-us/microsoft-365-copilot/access-microsoft-365-copilot-on-windows",
+        "Windows Experience Blog, Making every Windows 11 PC an AI PC: https://blogs.windows.com/windowsexperience/2025/10/16/making-every-windows-11-pc-an-ai-pc/",
+        "Microsoft, Windows 95 launch (Start button and taskbar): https://news.microsoft.com/announcement/launch-of-windows-95/",
+        "Internal zh-cn WSL setup guide: https://kenji.blog/zh-cn/p/wsl2-ultimate-development-setup-guide/"
+      ]
+    },
+    "post/history-of-windows/index.zh-tw.md": {
+      "source": "post/history-of-windows/index.md",
+      "sourceHash": "ee577ede6f1db6a434cc9934ab1c147b6327febb2bb699e864db97a413c4918a",
+      "translationHash": "fe24b02446fdfe558fe77afd8af4d5b0ebab82166a2cc9485c413069b9b7f035",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the zh-tw translation with the current Japanese source across the introduction, all seven numbered sections, all twelve subsections, and the conclusion. Expanded the former short summary to full coverage and retained the historical sequence, distinctions between product lines, and explanatory qualifications."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked CUI/GUI, MS-DOS, Windows 9x, NT kernel, preemptive multitasking, Plug and Play, UAC, Windows as a Service, WSL, Copilot, and Copilot+ PC terminology."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no equations or mathematical derivations. Checked edition numbers, dates, and version chronology against the Japanese source; Windows 10 Home/Pro end-of-support date is separately checked against Microsoft Lifecycle."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the Mermaid diagram structure across the Japanese source and all 12 translations: the same eight nodes and four arrows are retained, with localized labels. Corrected the misleading direct Windows Me-to-XP arrow; the diagram now shows Windows 2000 to XP on the NT lineage, while prose clarifies that XP succeeded Me as a product but did not inherit its kernel. Article-only output preserves the Mermaid block."
+        },
+        "links": {
+          "status": "checked",
+          "note": "The WSL internal link is localized to zh-tw; the live locale route returned HTTP 200, and the article-only rendered page contains the localized href."
+        }
+      },
+      "summary": "Completed an AI full-section comparison of the zh-tw edition against the Japanese source. Expanded the former abbreviated overview to all eight major sections and twelve subsections, checked the Mermaid lineage diagram and localized WSL link, and incorporated source corrections about Windows 95 multitasking, XP/NT lineage, Windows 10 support, and Windows 11 AI availability.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "Only selected historical and current claims were checked against Microsoft sources; the full history, regional PC-market claims, and all product evaluations were not independently fact-checked.",
+        "No complete visual or browser review of the Mermaid diagram was performed; its graph structure and rendered code block were checked.",
+        "The article bundle has no Thai edition. No full-site build, accessibility, performance, or deployed-page verification was performed."
+      ],
+      "referencesChecked": [
+        "Microsoft, Windows Command-Line: The Evolution of the Windows Command-Line: https://devblogs.microsoft.com/commandline/windows-command-line-the-evolution-of-the-windows-command-line/",
+        "Microsoft Learn, Windows Sockets: Blocking (32-bit Windows/preemptive multitasking context): https://learn.microsoft.com/en-us/cpp/mfc/windows-sockets-blocking?view=msvc-170",
+        "Microsoft Security Blog, Evolving the Windows User Model – A Look to the Past (XP unified consumer and enterprise on NT): https://techcommunity.microsoft.com/blog/microsoft-security-blog/evolving-the-windows-user-model-%E2%80%93-a-look-to-the-past/4369642",
+        "Microsoft Learn, Windows 10 Home and Pro lifecycle: https://learn.microsoft.com/en-us/lifecycle/products/windows-10-home-and-pro",
+        "Microsoft Support, Access Microsoft Copilot on Windows: https://support.microsoft.com/en-us/microsoft-365-copilot/access-microsoft-365-copilot-on-windows",
+        "Windows Experience Blog, Making every Windows 11 PC an AI PC: https://blogs.windows.com/windowsexperience/2025/10/16/making-every-windows-11-pc-an-ai-pc/",
+        "Microsoft, Windows 95 launch (Start button and taskbar): https://news.microsoft.com/announcement/launch-of-windows-95/",
+        "Internal zh-tw WSL setup guide: https://kenji.blog/zh-tw/p/wsl2-ultimate-development-setup-guide/"
+      ]
+    }
+  }
+}

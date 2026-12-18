@@ -1,6 +1,6 @@
 ---
-title: "History of OS: Genealogy of Windows (From MS-DOS to the Completion of the NT Architecture)"
-description: "The history of Windows evolution, starting from the CUI-based MS-DOS, transitioning to GUI, and reaching the robust NT architecture."
+title: "The History of Windows: From MS-DOS to the NT Architecture"
+description: "How Windows evolved from a command-line environment to a modern operating system built on NT"
 slug: "history-of-windows"
 date: "2026-09-23T02:00:00+09:00"
 image: "eyecatch.jpg"
@@ -12,26 +12,118 @@ tags:
     - "microsoft"
     - "os"
     - "history"
-    - "history"
 ---
-## 1. MS-DOS and Windows 1.0 - 3.1
-Early Windows was not an independent OS, but merely a GUI shell environment running on MS-DOS. However, the widespread use of Windows 3.1 decisively established the GUI transition for PCs.
 
-## 2. The Impact of Windows 95
-In 1995, Windows 95 was released. The introduction of the Start button and taskbar, along with internet connectivity features included as standard, led to it recording a massive hit worldwide.
+Windows has played a defining role in personal computing. It is used around the world for office work, PC games, and software development. This article follows Windows from the command-line era to graphical interfaces and the NT architecture that underpins modern Windows.
+
+## 1. Early days: MS-DOS and the birth of Windows
+
+To understand Windows, it helps to begin with MS-DOS. In the early 1980s, people usually operated personal computers by typing commands at a keyboard through a character-based user interface (CUI). Microsoft developed MS-DOS for IBM PCs, and it became a dominant platform in the PC market.
+
+After Apple introduced the Macintosh in 1984 and demonstrated the appeal of a mouse-driven graphical user interface (GUI), Microsoft faced pressure to offer a similar way to use a PC.
+
+### Windows 1.0 (1985)
+
+Microsoft released Windows 1.0 in 1985. It was not a standalone operating system in the modern sense, but a graphical operating environment that ran on MS-DOS. Its windows could not overlap; they had to be tiled. Although limited, it brought mouse-based interaction and multitasking concepts to the IBM PC-compatible market.
+
+### Windows 2.0 (1987) and Windows 3.0 (1990)
+
+Windows 2.0 added overlapping windows. Business use gradually grew as applications such as Excel and Word became available.
+
+Windows 3.0, released in 1990, supported VGA graphics and offered a more polished interface. It became the first Windows version to achieve major commercial success, making the transition to graphical PCs difficult to reverse.
+
+### Windows 3.1 (1992)
+
+Windows 3.1 improved multimedia support and added TrueType fonts, helping bring graphical PCs into more homes. In Japan, the combination of DOS/V and Windows 3.1 also contributed to a historic shift in the PC market, as NEC’s PC-9800 series began to lose its strong position.
+
+## 2. A revolution: Windows 95 and the dawn of the internet era
+
+The technology industry remembers 1995 as an unusually exciting year. Windows 95 was at the center of it.
+
+### A completely new user interface
+
+Windows 95 replaced Program Manager and File Manager with interface concepts that remain familiar today: the Start button, taskbar, and desktop. These changes made it easier for new users to launch applications and manage files.
+
+### Plug and Play and the move to 32-bit computing
+
+Plug and Play (PnP) let the operating system detect and configure hardware when it was connected, making it much easier to add peripherals. Early setup could still be troublesome, prompting the joke “Plug and Pray.” Windows 95 also expanded 32-bit support and provided preemptive multitasking for 32-bit applications. It retained compatibility with 16-bit applications, so not every program ran under the same multitasking model.
+
+### Connecting to the internet
+
+Internet Explorer was distributed with later Windows 95 releases, such as OSR2, and through the Microsoft Plus! add-on. This helped make internet access a routine part of using a PC.
 
 ```mermaid
 graph TD
-    DOS["MS-DOS"] --> W95["Windows 95/98/Me (9x kernel)"]
+    DOS["MS-DOS"] --> W95["Windows 95 (9x kernel)"]
+    W95 --> W98["Windows 98"]
+    W98 --> WME["Windows Me (last 9x release)"]
     VMS["VMS OS concepts"] --> NT["Windows NT (NT Kernel)"]
-    W95 --> WXP["Windows XP"]
-    NT --> WXP
+    NT --> W2K["Windows 2000"]
+    W2K --> WXP["Windows XP (NT-based convergence)"]
 ```
 
-## 3. Integration into the NT Architecture
-The 9x kernel for consumers was unstable, whereas the business-oriented Windows NT was robust. In 2001, with "Windows XP", both were finally integrated into the NT kernel.
+## 3. The end of the 9x line and the rise of NT
 
-## 4. Windows 10/11 and the Present
-Currently, it continues to evolve as Windows as a Service, changing significantly into a developer-friendly environment by incorporating WSL (Windows Subsystem for Linux), among other features.
+After the success of Windows 95, Microsoft developed two Windows families in parallel: the consumer-oriented 9x line and the business-oriented NT line.
 
+### Windows 98 (1998) and Windows Me (2000)
 
+Windows 98 built on Windows 95 with broader USB support and closer integration with the internet, including features such as Active Desktop. Windows Me (Millennium Edition) added consumer features such as System Restore and an improved media player.
+
+The 9x family retained compatibility with MS-DOS and had limitations in resource management and kernel design. As a result, it could be unstable, with crashes and blue screens among its well-known problems.
+
+### The development of Windows NT
+
+Windows NT (New Technology), first released in 1993, followed a separate design. Microsoft hired David Cutler, an engineer who had helped design DEC’s VMS, to lead development of a new operating-system kernel.
+
+NT was designed for demanding workloads, with a 32-bit architecture, memory protection, security features, and multiprocessor support. Its hardware requirements initially made it less suitable for home PCs. Windows NT 4.0 later adopted an interface similar to Windows 95, and Windows 2000 further developed the platform’s stability and capabilities. NT earned a strong reputation as a business client and server operating system.
+
+## 4. A historic convergence: Windows XP and the NT kernel
+
+In 2001, Microsoft released Windows XP, a major milestone in PC history.
+
+Its key change was to retire the 9x kernel and bring consumer and business editions onto the NT kernel. Windows XP succeeded Windows Me as a consumer product, but its technical foundation came from the NT family, as did Windows 2000; it did not inherit the Me kernel. This brought an NT-based platform to home PCs as well as business computers.
+
+XP introduced the colorful, approachable “Luna” interface, stronger multimedia support, and features for digital cameras and wireless networking. It became a foundation for modern PC use and remained popular for years after later Windows versions arrived.
+
+## 5. Security and modernization: from Vista to Windows 7
+
+While Windows XP remained in use, online threats such as malware and spyware grew more sophisticated. Its early security design was increasingly difficult to maintain against those threats.
+
+### Windows Vista (2006)
+
+Windows Vista focused on strengthening system security, including through User Account Control (UAC), and introduced the translucent Aero interface. However, frequent security prompts frustrated some users, and Vista’s hardware requirements were demanding for many PCs of the time. It was widely criticized for feeling slow and struggled commercially.
+
+### Windows 7 (2009)
+
+Windows 7 refined the architecture introduced with Vista and substantially improved performance. It also polished the taskbar and interface. Many users saw it as a fast, stable, and approachable successor to Windows XP. It became a standard in many businesses and enjoyed a long period of use.
+
+## 6. Exploring touch interfaces: Windows 8 to Windows 10
+
+In the 2010s, tablets such as Apple’s iPad and smartphones made touch interaction a major computing trend.
+
+### Windows 8 (2012) and Windows 8.1 (2013)
+
+Microsoft tried to combine tablets and PCs in Windows 8. It removed the Start button and emphasized a full-screen tiled interface, then called Modern UI. Many traditional PC users strongly objected. Windows 8.1 partially restored the Start button, but the ambitious convergence initially caused confusion.
+
+### Windows 10 (2015)
+
+Learning from Windows 8, Microsoft balanced the traditional desktop with touch-oriented features in Windows 10. The Start menu returned, and features such as virtual desktops supported productivity.
+
+Windows 10 also introduced “Windows as a Service.” Instead of relying on a new major release every few years, Microsoft initially delivered free feature updates several times a year. Support for Windows 10 Home and Pro ended on October 14, 2025; some editions, such as long-term servicing releases, follow separate lifecycles.
+
+For developers, Windows Subsystem for Linux (WSL) made it possible to run a Linux environment directly on Windows. This helped make Windows more useful to web developers and data scientists. See the [WSL development setup guide](/en/p/wsl2-ultimate-development-setup-guide/).
+
+## 7. Today: Windows 11 and AI
+
+Released in 2021, Windows 11 kept the foundation of Windows 10 while redesigning much of the interface. The Start button moved to the center, and rounded corners and other visual changes gave the system a more modern appearance.
+
+Microsoft has also been adding AI to Windows. The Copilot app is available on Windows 11, while Copilot+ PCs include on-device AI features. What is available varies by edition, device, region, and update, and the relationship between Windows and AI continues to evolve.
+
+## Conclusion
+
+Windows began as a graphical environment running on MS-DOS and, over more than three decades, became a broad platform used by people around the world.
+
+The instability associated with the 9x line gave way to the NT-based foundation that unified consumer and business editions. Windows continues to change alongside cloud services, AI, and its integration with Linux.
+
+Few software platforms have remained so prominent for so long while adapting to changes in technology and everyday computing. Behind the Start button people click without a second thought lies a long history of engineering challenges and product reinvention.

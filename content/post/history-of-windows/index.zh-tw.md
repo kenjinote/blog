@@ -1,6 +1,6 @@
 ---
-title: "OS 歷史：Windows 的系譜 (從 MS-DOS 到 NT 架構的完成)"
-description: "從 CUI 的 MS-DOS 開始，過渡到 GUI，最終演變成堅固的 NT 架構，這是 Windows 的演進歷史。"
+title: "Windows 發展史：從 MS-DOS 到 NT 架構"
+description: "Windows 從命令列環境演進為以 NT 為基礎的現代作業系統"
 slug: "history-of-windows"
 date: "2026-09-23T02:00:00+09:00"
 image: "eyecatch.jpg"
@@ -12,68 +12,118 @@ tags:
     - "microsoft"
     - "os"
     - "history"
-    - "history"
 ---
-## 1. MS-DOS 與 Windows 1.0〜3.1
-早期的 Windows 並非獨立的 OS，而只是在 MS-DOS 上運行的 GUI 殼層環境。然而，隨著 Windows 3.1 的普及，確立了個人電腦的 GUI 化。
 
-## 2. Windows 95 的衝擊
-1995 年，Windows 95 發售。導入了開始按鈕與工作列，並標準配備了連接網際網路的功能，在世界各地創下了爆炸性的銷售紀錄。
+Windows 在個人電腦發展史上扮演重要角色。如今世界各地的人們使用它處理辦公工作、玩 PC 遊戲及開發軟體。本文回顧 Windows 從命令列到圖形介面，再到現代版本所依賴的 NT 架構的演進。
+
+## 1. 初期：MS-DOS 與 Windows 的誕生
+
+要了解 Windows，得先從 MS-DOS 談起。1980 年代初期，人們通常透過鍵盤輸入命令，以字元介面（CUI）操作個人電腦。Microsoft 為 IBM PC 開發 MS-DOS，這套系統後來成為 PC 市場的主要平台。
+
+Apple 在 1984 年推出 Macintosh，展示了以滑鼠操作圖形使用者介面（GUI）的潛力。Microsoft 因此也需要提供相似的使用方式。
+
+### Windows 1.0（1985 年）
+
+Microsoft 於 1985 年推出 Windows 1.0。它不是現代意義下的獨立作業系統，而是執行於 MS-DOS 上的圖形操作環境。視窗無法彼此重疊，只能並排排列。雖然功能有限，它仍將滑鼠操作與多工概念帶入 IBM 相容 PC 的世界。
+
+### Windows 2.0（1987 年）與 Windows 3.0（1990 年）
+
+Windows 2.0 終於支援視窗重疊。隨著 Excel 和 Word 等強大應用程式問世，商業用途也逐漸增加。
+
+1990 年推出的 Windows 3.0 支援 VGA 繪圖，介面也更加成熟。這是第一個取得重大商業成功的 Windows 版本，讓 PC 轉向圖形介面的趨勢確立下來。
+
+### Windows 3.1（1992 年）
+
+Windows 3.1 強化多媒體功能並支援 TrueType 字型，促使圖形 PC 進入更多家庭。在日本，DOS/V 與 Windows 3.1 的組合也推動了 PC 市場的歷史性轉變，NEC PC-9800 系列的強勢地位開始動搖。
+
+## 2. 革命：Windows 95 與網際網路時代揭幕
+
+1995 年是科技產業最令人振奮的年份之一，而 Windows 95 正是當年的焦點。
+
+### 全新的使用者介面
+
+Windows 95 以至今仍熟悉的「開始」按鈕、工作列和桌面，取代 Program Manager 與 File Manager。即使是初學者，也更容易啟動應用程式與管理檔案。
+
+### 隨插即用與邁向 32 位元
+
+隨插即用（PnP）讓作業系統在硬體接上時自動偵測並設定裝置，大幅簡化周邊設備的安裝。早期仍常發生問題，因此有人戲稱為「Plug and Pray」（插上再祈禱）。Windows 95 也擴大 32 位元支援，並為 32 位元應用程式提供搶先式多工處理。它同時保留 16 位元應用程式的相容性，因此並非所有程式都採用相同的多工模式。
+
+### 連上網際網路
+
+Internet Explorer 隨 Windows 95 後期版本（例如 OSR2）及 Microsoft Plus! 擴充套件提供，讓 PC 上網逐漸成為日常。
 
 ```mermaid
 graph TD
-    DOS["MS-DOS"] --> W95["Windows 95/98/Me (9x 核心)"]
-    VMS["VMS OS 概念"] --> NT["Windows NT (NT 核心)"]
-    W95 --> WXP["Windows XP"]
-    NT --> WXP
+    DOS["MS-DOS"] --> W95["Windows 95（9x 核心）"]
+    W95 --> W98["Windows 98"]
+    W98 --> WME["Windows Me（最後一版 9x）"]
+    VMS["VMS 作業系統概念"] --> NT["Windows NT（NT 核心）"]
+    NT --> W2K["Windows 2000"]
+    W2K --> WXP["Windows XP（以 NT 為基礎的整合）"]
 ```
 
-## 3. 整合至 NT 架構
-針對消費者的 9x 系列核心並不穩定，但針對企業的 Windows NT 卻非常堅固。透過 2001 年的「Windows XP」，兩者終於被整合到了 NT 核心中。
+## 3. 9x 系列的終結與 NT 的崛起
 
-## 4. Windows 10/11 與現在
-現在則作為 Windows as a Service 持續進化，搭載了 WSL (Windows Subsystem for Linux) 等，正大幅轉變為對開發者友善的環境。
+Windows 95 大獲成功後，Microsoft 同時開發兩個產品系列：面向消費者的 9x 系列，以及面向企業的 NT 系列。
 
+### Windows 98（1998 年）與 Windows Me（2000 年）
 
-## 追加技術驗證部分 1
+Windows 98 延續 Windows 95，擴大 USB 支援並加強網際網路整合，例如加入 Active Desktop。Windows Me（Millennium Edition）則增添系統還原與改良版媒體播放器等家庭使用者功能。
 
+9x 系列保留 MS-DOS 相容性，在資源管理與核心設計上有其限制，因此容易不穩定，當機和藍色畫面都是常見問題。
 
-## 追加技術驗證部分 2
+### Windows NT 的發展
 
+1993 年推出的 Windows NT（New Technology）採取不同的設計。Microsoft 聘請參與 DEC VMS 設計的工程師 David Cutler，領導新作業系統核心的開發。
 
-## 追加技術驗證部分 3
+NT 為高負載工作而設計，具備 32 位元架構、記憶體保護、安全功能與多處理器支援。初期硬體需求對家用 PC 而言偏高。後來 Windows NT 4.0 採用近似 Windows 95 的介面，Windows 2000 則進一步提升穩定性與功能。NT 因此成為企業用戶端與伺服器作業系統中的可靠選擇。
 
+## 4. 歷史性的整合：Windows XP 與 NT 核心
 
-## 追加技術驗證部分 4
+2001 年，Microsoft 推出 Windows XP，成為 PC 發展史上的重要里程碑。
 
+它的主要成就是淘汰 9x 核心，並將消費者版與企業版統一建構在 NT 核心上。作為消費者產品，XP 接替 Windows Me；但它的技術基礎與 Windows 2000 一樣來自 NT 系列，並未繼承 Me 的核心。家用 PC 因而也採用了 NT 平台。
 
-## 追加技術驗證部分 5
+XP 帶來色彩鮮明、親切易用的「Luna」介面，改善多媒體功能，並支援數位相機與無線網路。它奠定現代 PC 使用體驗的基礎，即使後續 Windows 版本推出多年後仍深受使用者喜愛。
 
+## 5. 安全與現代化：從 Vista 到 Windows 7
 
-## 追加技術驗證部分 6
+Windows XP 持續普及的同時，惡意軟體與間諜軟體等網路威脅迅速演變。XP 初期的安全架構愈來愈難以應付。
 
+### Windows Vista（2006 年）
 
-## 追加技術驗證部分 7
+Windows Vista 著重強化系統安全，例如導入使用者帳戶控制（UAC），並推出半透明的 Aero 介面。然而，頻繁的安全警告令部分使用者困擾，當時許多 PC 也難以滿足其硬體需求。Vista 因速度慢而遭批評，商業表現不佳。
 
+### Windows 7（2009 年）
 
-## 追加技術驗證部分 8
+Windows 7 改良了 Vista 引入的架構，效能大幅提升，工作列與介面也經過調整。許多使用者將它視為 Windows XP 之後快速、穩定且容易上手的後繼者。許多企業採用它作為標準系統，並長期使用。
 
+## 6. 觸控介面的探索：從 Windows 8 到 Windows 10
 
-## 追加技術驗證部分 9
+2010 年代，Apple iPad 等平板電腦與智慧型手機興起，觸控操作成為新的運算趨勢。
 
+### Windows 8（2012 年）與 Windows 8.1（2013 年）
 
-## 追加技術驗證部分 10
+Microsoft 試圖透過 Windows 8 無縫整合平板與 PC。它移除「開始」按鈕，並以當時稱為 Modern UI 的全螢幕磚塊介面為主。傳統 PC 使用者強烈反彈。Windows 8.1 部分恢復開始按鈕，但這項大膽的整合嘗試一開始造成混亂。
 
+### Windows 10（2015 年）
 
-## 追加技術驗證部分 11
+吸取 Windows 8 的教訓後，Microsoft 在 Windows 10 中重新平衡傳統桌面與觸控功能。開始功能表回歸，並加入虛擬桌面等生產力功能。
 
+Windows 10 也引入「Windows 即服務」（Windows as a Service）的概念。Microsoft 不再每隔數年推出全新主要版本，而是在初期每年多次免費提供功能更新。Windows 10 Home 與 Pro 已於 2025 年 10 月 14 日終止支援；長期服務版本等部分版本則依各自週期提供支援。
 
-## 追加技術驗證部分 12
+開發者可透過適用於 Linux 的 Windows 子系統（WSL），直接在 Windows 執行 Linux 環境。這也讓 Windows 對網頁開發者與資料科學家更具吸引力。請參閱 [WSL 設定指南](/zh-tw/p/wsl2-ultimate-development-setup-guide/)。
 
+## 7. 當代：Windows 11 與 AI
 
-## 追加技術驗證部分 13
+Windows 11 於 2021 年推出，沿用 Windows 10 穩固的基礎，同時大幅重新設計介面。開始按鈕移至中央，圓角及其他視覺變化也讓外觀更現代。
 
+Microsoft 也持續將 AI 加入 Windows。Windows 11 提供 Copilot 應用程式，Copilot+ PC 則包含在裝置本機執行的 AI 功能。可用功能會因版本、裝置、地區及更新狀況而異；Windows 與 AI 的整合仍在演進。
 
-## 追加技術驗證部分 14
+## 結語
 
+Windows 最初是執行於 MS-DOS 上的圖形環境，經過三十多年發展，成為全球廣泛使用的平台。
 
+9x 系列的不穩定性後來由 NT 基礎取代，消費者版與企業版也因此整合。Windows 持續隨雲端服務、AI，以及與 Linux 的整合而發展。
+
+能在科技與日常運算不斷變化的情況下，長期維持重要地位的軟體平台並不多。那顆我們不假思索就會點擊的「開始」按鈕背後，藏著漫長的工程挑戰與產品革新歷史。

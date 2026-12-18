@@ -1,6 +1,6 @@
 ---
-title: "Histoire de l'OS : La généalogie de Windows (de MS-DOS à l'achèvement de l'architecture NT)"
-description: "L'histoire de l'évolution de Windows, en commençant par le CUI de MS-DOS, le passage à la GUI, jusqu'à l'architecture NT robuste."
+title: "Histoire de Windows : de MS-DOS à l’architecture NT"
+description: "L’évolution de Windows, de la ligne de commande à un système moderne fondé sur NT"
 slug: "history-of-windows"
 date: "2026-09-23T02:00:00+09:00"
 image: "eyecatch.jpg"
@@ -12,68 +12,118 @@ tags:
     - "microsoft"
     - "os"
     - "history"
-    - "history"
 ---
-## 1. MS-DOS et Windows 1.0 à 3.1
-Les premières versions de Windows n'étaient pas des systèmes d'exploitation indépendants, mais seulement des environnements shell GUI fonctionnant sur MS-DOS. Cependant, la diffusion de Windows 3.1 a définitivement marqué l'adoption de la GUI pour les PC.
 
-## 2. Le choc de Windows 95
-En 1995, Windows 95 est sorti. L'introduction du bouton Démarrer et de la barre des tâches, ainsi que l'intégration standard des fonctionnalités de connexion à Internet, en ont fait un succès explosif dans le monde entier.
+Windows a profondément marqué l’informatique personnelle. Il est utilisé dans le monde entier pour les tâches de bureau, les jeux sur PC et le développement logiciel. Cet article retrace son évolution, de la ligne de commande aux interfaces graphiques et à l’architecture NT qui constitue le socle des versions modernes.
+
+## 1. Les débuts : MS-DOS et la naissance de Windows
+
+Pour comprendre Windows, il faut commencer par MS-DOS. Au début des années 1980, on utilisait généralement un ordinateur personnel en saisissant des commandes au clavier dans une interface en mode caractère (CUI). Microsoft a développé MS-DOS pour les IBM PC, et le système est devenu une plateforme dominante sur le marché des PC.
+
+Après la présentation du Macintosh par Apple en 1984, qui montrait l’intérêt d’une interface graphique (GUI) à la souris, Microsoft a dû proposer une expérience similaire.
+
+### Windows 1.0 (1985)
+
+Microsoft a lancé Windows 1.0 en 1985. Il ne s’agissait pas d’un système d’exploitation autonome au sens actuel, mais d’un environnement graphique qui fonctionnait sur MS-DOS. Les fenêtres ne pouvaient pas se chevaucher : elles devaient être juxtaposées. Malgré ses limites, Windows 1.0 a introduit l’usage de la souris et des notions de multitâche dans l’univers des PC compatibles IBM.
+
+### Windows 2.0 (1987) et Windows 3.0 (1990)
+
+Windows 2.0 a enfin permis de superposer les fenêtres. L’usage professionnel s’est progressivement développé avec l’arrivée d’applications puissantes comme Excel et Word.
+
+Sorti en 1990, Windows 3.0 prenait en charge les graphismes VGA et proposait une interface plus aboutie. Il a rencontré un premier grand succès commercial et rendu le passage des PC à l’interface graphique difficilement réversible.
+
+### Windows 3.1 (1992)
+
+Windows 3.1 a amélioré le multimédia et pris en charge les polices TrueType, contribuant à diffuser les PC graphiques dans les foyers. Au Japon, l’association de DOS/V et de Windows 3.1 a également marqué un tournant : la série PC-9800 de NEC a commencé à perdre sa position dominante.
+
+## 2. Une révolution : Windows 95 et l’aube d’Internet
+
+L’année 1995 reste l’une des plus marquantes de l’histoire de l’informatique. Windows 95 en a été l’un des grands symboles.
+
+### Une interface entièrement nouvelle
+
+Windows 95 a remplacé Program Manager et File Manager par des éléments encore familiers aujourd’hui : le bouton Démarrer, la barre des tâches et le bureau. Ils ont facilité le lancement d’applications et la gestion de fichiers, même pour les débutants.
+
+### Plug and Play et transition vers le 32 bits
+
+Plug and Play (PnP) permettait au système de détecter et de configurer automatiquement les périphériques connectés. Leur ajout est devenu beaucoup plus simple, même si les premiers réglages pouvaient être problématiques — d’où la plaisanterie « Plug and Pray ». Windows 95 a également élargi la prise en charge du 32 bits et proposé le multitâche préemptif pour les applications 32 bits. La compatibilité avec les applications 16 bits étant maintenue, tous les programmes ne suivaient pas le même modèle de multitâche.
+
+### Connexion à Internet
+
+Internet Explorer a été distribué avec les versions tardives de Windows 95, comme OSR2, et avec l’extension Microsoft Plus!. Cette diffusion a contribué à faire de l’accès à Internet un usage courant sur PC.
 
 ```mermaid
 graph TD
-    DOS["MS-DOS"] --> W95["Windows 95/98/Me (noyau 9x)"]
-    VMS["Concepts de l'OS VMS"] --> NT["Windows NT (noyau NT)"]
-    W95 --> WXP["Windows XP"]
-    NT --> WXP
+    DOS["MS-DOS"] --> W95["Windows 95 (noyau 9x)"]
+    W95 --> W98["Windows 98"]
+    W98 --> WME["Windows Me (dernière version 9x)"]
+    VMS["Concepts du système VMS"] --> NT["Windows NT (noyau NT)"]
+    NT --> W2K["Windows 2000"]
+    W2K --> WXP["Windows XP (convergence sur NT)"]
 ```
 
-## 3. L'intégration dans l'architecture NT
-Le noyau de la série 9x destiné au grand public était instable, tandis que Windows NT, destiné aux entreprises, était robuste. En 2001, avec « Windows XP », les deux ont finalement été unifiés sous le noyau NT.
+## 3. Fin de la branche 9x et essor de NT
 
-## 4. Windows 10/11 et le présent
-Aujourd'hui, il continue d'évoluer en tant que Windows as a Service et s'est considérablement transformé en un environnement convivial pour les développeurs, intégrant notamment WSL (Windows Subsystem for Linux).
+Après le succès de Windows 95, Microsoft a développé en parallèle deux familles : la branche 9x destinée au grand public et la branche NT destinée aux entreprises.
 
+### Windows 98 (1998) et Windows Me (2000)
 
-## Partie de vérification technique supplémentaire 1
+Windows 98 a étendu Windows 95 avec une meilleure prise en charge de l’USB et une intégration plus poussée d’Internet, notamment avec Active Desktop. Windows Me (Millennium Edition) a ajouté des fonctions pour le grand public, telles que la restauration du système et un lecteur multimédia amélioré.
 
+La famille 9x conservait la compatibilité avec MS-DOS et présentait des limites de gestion des ressources et de conception du noyau. Elle pouvait donc manquer de stabilité, avec des plantages et des écrans bleus parmi ses problèmes connus.
 
-## Partie de vérification technique supplémentaire 2
+### Évolution de Windows NT
 
+Windows NT (New Technology), lancé en 1993, reposait sur une conception distincte. Microsoft a recruté David Cutler, ingénieur ayant participé à la conception de VMS chez DEC, pour diriger le développement d’un nouveau noyau.
 
-## Partie de vérification technique supplémentaire 3
+NT a été conçu pour des usages exigeants, avec une architecture 32 bits, la protection de la mémoire, des fonctions de sécurité et la prise en charge du multiprocesseur. Ses exigences matérielles le rendaient initialement moins adapté aux PC domestiques. Windows NT 4.0 a ensuite adopté une interface proche de Windows 95, puis Windows 2000 a renforcé la stabilité et les capacités de la plateforme. NT a acquis une solide réputation comme système client et serveur en entreprise.
 
+## 4. Une convergence historique : Windows XP et le noyau NT
 
-## Partie de vérification technique supplémentaire 4
+En 2001, Microsoft a lancé Windows XP, une étape majeure de l’histoire du PC.
 
+Sa principale avancée a été d’abandonner le noyau 9x et d’unifier les éditions grand public et professionnelles autour du noyau NT. Windows XP a succédé à Windows Me comme produit grand public, mais sa base technique provenait de la famille NT, comme celle de Windows 2000 ; il n’a pas hérité du noyau de Me. Les PC domestiques ont ainsi bénéficié d’une plateforme fondée sur NT.
 
-## Partie de vérification technique supplémentaire 5
+XP a introduit l’interface colorée et conviviale « Luna », amélioré le multimédia et pris en charge les appareils photo numériques et les réseaux sans fil. Il a posé les bases de l’informatique personnelle moderne et est resté populaire longtemps après l’arrivée de versions ultérieures de Windows.
 
+## 5. Sécurité et modernisation : de Vista à Windows 7
 
-## Partie de vérification technique supplémentaire 6
+Pendant que Windows XP restait très utilisé, les menaces en ligne, comme les logiciels malveillants et espions, devenaient plus sophistiquées. L’architecture de sécurité initiale de XP répondait de plus en plus difficilement à ces risques.
 
+### Windows Vista (2006)
 
-## Partie de vérification technique supplémentaire 7
+Windows Vista visait à renforcer la sécurité du système, notamment grâce au contrôle de compte d’utilisateur (UAC), et a introduit l’interface translucide Aero. Toutefois, les alertes fréquentes ont agacé certains utilisateurs et ses exigences matérielles étaient élevées pour de nombreux PC de l’époque. Critiqué pour sa lenteur, Vista a connu des difficultés commerciales.
 
+### Windows 7 (2009)
 
-## Partie de vérification technique supplémentaire 8
+Windows 7 a affiné l’architecture inaugurée avec Vista et nettement amélioré les performances. La barre des tâches et l’interface ont également été retravaillées. Beaucoup l’ont considéré comme un successeur rapide, stable et simple d’utilisation à Windows XP. Il est devenu un système standard dans de nombreuses entreprises et a été utilisé pendant longtemps.
 
+## 6. Exploration du tactile : de Windows 8 à Windows 10
 
-## Partie de vérification technique supplémentaire 9
+Dans les années 2010, les tablettes comme l’iPad d’Apple et les smartphones ont fait du tactile une nouvelle tendance informatique.
 
+### Windows 8 (2012) et Windows 8.1 (2013)
 
-## Partie de vérification technique supplémentaire 10
+Microsoft a tenté de rapprocher tablettes et PC avec Windows 8. Le bouton Démarrer a disparu au profit d’une interface plein écran en tuiles, alors appelée Modern UI. De nombreux utilisateurs traditionnels de PC ont vivement réagi. Windows 8.1 a réintroduit en partie le bouton, mais cette tentative ambitieuse de convergence a d’abord créé de la confusion.
 
+### Windows 10 (2015)
 
-## Partie de vérification technique supplémentaire 11
+Après les critiques de Windows 8, Microsoft a cherché à équilibrer le bureau traditionnel et les fonctions tactiles. Windows 10 a rétabli le menu Démarrer et ajouté des outils de productivité comme les bureaux virtuels.
 
+Windows 10 a aussi introduit « Windows as a Service ». Au lieu de publier une version majeure tous les quelques ans, Microsoft a d’abord fourni gratuitement plusieurs mises à jour fonctionnelles par an. Le support de Windows 10 Home et Pro a pris fin le 14 octobre 2025 ; certaines éditions, notamment celles à maintenance à long terme, suivent un cycle différent.
 
-## Partie de vérification technique supplémentaire 12
+Pour les développeurs, Windows Subsystem for Linux (WSL) permet d’exécuter directement un environnement Linux sous Windows. Cette possibilité a rendu Windows plus attrayant pour le développement Web et la science des données. Voir le [guide de configuration WSL](/fr/p/wsl2-ultimate-development-setup-guide/).
 
+## 7. Aujourd’hui : Windows 11 et l’IA
 
-## Partie de vérification technique supplémentaire 13
+Sorti en 2021, Windows 11 a conservé la base de Windows 10 tout en remaniant largement l’interface. Le bouton Démarrer a été recentré et les angles arrondis ainsi que d’autres changements lui ont donné un aspect plus moderne.
 
+Microsoft ajoute également des fonctions d’IA à Windows. L’application Copilot est disponible sur Windows 11, tandis que les PC Copilot+ proposent des fonctions d’IA exécutées sur l’appareil. Les fonctions disponibles varient selon l’édition, l’appareil, la région et les mises à jour ; l’intégration de l’IA à Windows continue d’évoluer.
 
-## Partie de vérification technique supplémentaire 14
+## Conclusion
 
+Windows a commencé comme un environnement graphique fonctionnant sur MS-DOS et est devenu, en plus de trente ans, une vaste plateforme utilisée dans le monde entier.
 
+L’instabilité associée à la branche 9x a laissé place à la base NT, qui a unifié les éditions grand public et professionnelles. Windows continue d’évoluer avec le cloud, l’IA et son intégration avec Linux.
+
+Peu de plateformes logicielles sont restées aussi longtemps au premier plan tout en s’adaptant aux changements technologiques et aux usages quotidiens. Derrière le bouton Démarrer que l’on clique machinalement se cachent des décennies de défis d’ingénierie et de transformations.

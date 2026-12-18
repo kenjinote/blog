@@ -1,0 +1,860 @@
+{
+  "version": 1,
+  "article": "post/history-of-windows",
+  "updatedAt": "2026-12-19",
+  "reviewer": "Codex (AI)",
+  "status": "all_translations_compared_article_scope_incomplete",
+  "source": {
+    "file": "post/history-of-windows/index.md",
+    "hash": "ee577ede6f1db6a434cc9934ab1c147b6327febb2bb699e864db97a413c4918a",
+    "editions": 1
+  },
+  "structuralAudit": {
+    "method": "Compared the Japanese source with each existing edition section by section, including all subsections, dates, terminology, source qualifications, Mermaid graph structure, and internal links.",
+    "sourceTopLevelSections": 8,
+    "sourceSubsections": 12,
+    "translationTopLevelSections": {
+      "en": 8,
+      "es": 8,
+      "fr": 8,
+      "de": 8,
+      "pt": 8,
+      "ru": 8,
+      "id": 8,
+      "hi": 8,
+      "ar": 8,
+      "ko": 8,
+      "zh-cn": 8,
+      "zh-tw": 8
+    },
+    "translationSubsections": {
+      "en": 12,
+      "es": 12,
+      "fr": 12,
+      "de": 12,
+      "pt": 12,
+      "ru": 12,
+      "id": 12,
+      "hi": 12,
+      "ar": 12,
+      "ko": 12,
+      "zh-cn": 12,
+      "zh-tw": 12
+    },
+    "findings": [
+      "All 12 existing translations were short summaries. Each has been expanded to cover the introduction, seven numbered sections, twelve subsections, and conclusion.",
+      "The Mermaid diagram uses the same eight nodes and four edges in all editions. Removed an incorrect direct Windows Me-to-XP edge and clarified that XP used the NT lineage even though it succeeded Me as a consumer product.",
+      "Clarified that Windows 95 provided preemptive multitasking for 32-bit apps while preserving 16-bit compatibility, and added the Windows 10 Home/Pro support end date (2025-10-14) and qualifications for Windows 11 AI feature availability.",
+      "Each translation has one localized WSL link. All 12 target routes returned HTTP 200 and generated pages preserve the locale-specific href.",
+      "No Thai translation file exists in this article bundle; only the 12 editions present were reviewed."
+    ]
+  },
+  "sectionReviews": {
+    "section0_en": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "EN compared with Japanese: Introduction and section 1: Windows use, MS-DOS/CUI, Macintosh GUI influence, and Windows 1.0, 2.0, 3.0 and 3.1 milestones.",
+      "sourceHash": "ee577ede6f1db6a434cc9934ab1c147b6327febb2bb699e864db97a413c4918a",
+      "translationHash": "ae88233f2aa9956522aea1bb0f56882fdb300652081fc1fcd910d6e62a6bbb38"
+    },
+    "section1_en": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "EN compared with Japanese: Section 2: Windows 95 interface, PnP, distinction between preemptive multitasking for 32-bit apps and retained 16-bit compatibility, Internet Explorer distribution, and Mermaid family diagram.",
+      "sourceHash": "ee577ede6f1db6a434cc9934ab1c147b6327febb2bb699e864db97a413c4918a",
+      "translationHash": "ae88233f2aa9956522aea1bb0f56882fdb300652081fc1fcd910d6e62a6bbb38"
+    },
+    "section2_en": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "EN compared with Japanese: Section 3: parallel consumer 9x and business NT families; Windows 98/Me capabilities and limitations; Dave Cutler/VMS background and NT/NT 4.0/Windows 2000 architecture history.",
+      "sourceHash": "ee577ede6f1db6a434cc9934ab1c147b6327febb2bb699e864db97a413c4918a",
+      "translationHash": "ae88233f2aa9956522aea1bb0f56882fdb300652081fc1fcd910d6e62a6bbb38"
+    },
+    "section3_en": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "EN compared with Japanese: Section 4: Windows XP unified consumer and business product lines on NT; XP followed Me as a product but did not inherit the Me kernel; Luna and device/media support.",
+      "sourceHash": "ee577ede6f1db6a434cc9934ab1c147b6327febb2bb699e864db97a413c4918a",
+      "translationHash": "ae88233f2aa9956522aea1bb0f56882fdb300652081fc1fcd910d6e62a6bbb38"
+    },
+    "section4_en": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "EN compared with Japanese: Section 5: changing security threats, Vista UAC/Aero tradeoffs, and Windows 7 performance and adoption.",
+      "sourceHash": "ee577ede6f1db6a434cc9934ab1c147b6327febb2bb699e864db97a413c4918a",
+      "translationHash": "ae88233f2aa9956522aea1bb0f56882fdb300652081fc1fcd910d6e62a6bbb38"
+    },
+    "section5_en": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "EN compared with Japanese: Section 6: tablet/touch shift, Windows 8/8.1 interface response, Windows 10 desktop/touch balance, Windows as a Service, 2025 support end, and WSL.",
+      "sourceHash": "ee577ede6f1db6a434cc9934ab1c147b6327febb2bb699e864db97a413c4918a",
+      "translationHash": "ae88233f2aa9956522aea1bb0f56882fdb300652081fc1fcd910d6e62a6bbb38"
+    },
+    "section6_en": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "EN compared with Japanese: Section 7: Windows 11 release and interface, Copilot app, Copilot+ on-device AI, and feature-availability qualification.",
+      "sourceHash": "ee577ede6f1db6a434cc9934ab1c147b6327febb2bb699e864db97a413c4918a",
+      "translationHash": "ae88233f2aa9956522aea1bb0f56882fdb300652081fc1fcd910d6e62a6bbb38"
+    },
+    "section7_en": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "EN compared with Japanese: Conclusion: Windows evolution from DOS environment to NT-based platform and continued changes with cloud, AI, and Linux.",
+      "sourceHash": "ee577ede6f1db6a434cc9934ab1c147b6327febb2bb699e864db97a413c4918a",
+      "translationHash": "ae88233f2aa9956522aea1bb0f56882fdb300652081fc1fcd910d6e62a6bbb38"
+    },
+    "section0_es": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "ES compared with Japanese: Introduction and section 1: Windows use, MS-DOS/CUI, Macintosh GUI influence, and Windows 1.0, 2.0, 3.0 and 3.1 milestones.",
+      "sourceHash": "ee577ede6f1db6a434cc9934ab1c147b6327febb2bb699e864db97a413c4918a",
+      "translationHash": "1c56271c0d554e86f1c5e29cf45f568ea297a3a9a8e85fba93269c857d9da52b"
+    },
+    "section1_es": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "ES compared with Japanese: Section 2: Windows 95 interface, PnP, distinction between preemptive multitasking for 32-bit apps and retained 16-bit compatibility, Internet Explorer distribution, and Mermaid family diagram.",
+      "sourceHash": "ee577ede6f1db6a434cc9934ab1c147b6327febb2bb699e864db97a413c4918a",
+      "translationHash": "1c56271c0d554e86f1c5e29cf45f568ea297a3a9a8e85fba93269c857d9da52b"
+    },
+    "section2_es": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "ES compared with Japanese: Section 3: parallel consumer 9x and business NT families; Windows 98/Me capabilities and limitations; Dave Cutler/VMS background and NT/NT 4.0/Windows 2000 architecture history.",
+      "sourceHash": "ee577ede6f1db6a434cc9934ab1c147b6327febb2bb699e864db97a413c4918a",
+      "translationHash": "1c56271c0d554e86f1c5e29cf45f568ea297a3a9a8e85fba93269c857d9da52b"
+    },
+    "section3_es": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "ES compared with Japanese: Section 4: Windows XP unified consumer and business product lines on NT; XP followed Me as a product but did not inherit the Me kernel; Luna and device/media support.",
+      "sourceHash": "ee577ede6f1db6a434cc9934ab1c147b6327febb2bb699e864db97a413c4918a",
+      "translationHash": "1c56271c0d554e86f1c5e29cf45f568ea297a3a9a8e85fba93269c857d9da52b"
+    },
+    "section4_es": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "ES compared with Japanese: Section 5: changing security threats, Vista UAC/Aero tradeoffs, and Windows 7 performance and adoption.",
+      "sourceHash": "ee577ede6f1db6a434cc9934ab1c147b6327febb2bb699e864db97a413c4918a",
+      "translationHash": "1c56271c0d554e86f1c5e29cf45f568ea297a3a9a8e85fba93269c857d9da52b"
+    },
+    "section5_es": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "ES compared with Japanese: Section 6: tablet/touch shift, Windows 8/8.1 interface response, Windows 10 desktop/touch balance, Windows as a Service, 2025 support end, and WSL.",
+      "sourceHash": "ee577ede6f1db6a434cc9934ab1c147b6327febb2bb699e864db97a413c4918a",
+      "translationHash": "1c56271c0d554e86f1c5e29cf45f568ea297a3a9a8e85fba93269c857d9da52b"
+    },
+    "section6_es": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "ES compared with Japanese: Section 7: Windows 11 release and interface, Copilot app, Copilot+ on-device AI, and feature-availability qualification.",
+      "sourceHash": "ee577ede6f1db6a434cc9934ab1c147b6327febb2bb699e864db97a413c4918a",
+      "translationHash": "1c56271c0d554e86f1c5e29cf45f568ea297a3a9a8e85fba93269c857d9da52b"
+    },
+    "section7_es": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "ES compared with Japanese: Conclusion: Windows evolution from DOS environment to NT-based platform and continued changes with cloud, AI, and Linux.",
+      "sourceHash": "ee577ede6f1db6a434cc9934ab1c147b6327febb2bb699e864db97a413c4918a",
+      "translationHash": "1c56271c0d554e86f1c5e29cf45f568ea297a3a9a8e85fba93269c857d9da52b"
+    },
+    "section0_fr": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "FR compared with Japanese: Introduction and section 1: Windows use, MS-DOS/CUI, Macintosh GUI influence, and Windows 1.0, 2.0, 3.0 and 3.1 milestones.",
+      "sourceHash": "ee577ede6f1db6a434cc9934ab1c147b6327febb2bb699e864db97a413c4918a",
+      "translationHash": "0e91af7c29b5c2afcc7baa16c5e17bff758e88b7925515432867e904e4720d90"
+    },
+    "section1_fr": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "FR compared with Japanese: Section 2: Windows 95 interface, PnP, distinction between preemptive multitasking for 32-bit apps and retained 16-bit compatibility, Internet Explorer distribution, and Mermaid family diagram.",
+      "sourceHash": "ee577ede6f1db6a434cc9934ab1c147b6327febb2bb699e864db97a413c4918a",
+      "translationHash": "0e91af7c29b5c2afcc7baa16c5e17bff758e88b7925515432867e904e4720d90"
+    },
+    "section2_fr": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "FR compared with Japanese: Section 3: parallel consumer 9x and business NT families; Windows 98/Me capabilities and limitations; Dave Cutler/VMS background and NT/NT 4.0/Windows 2000 architecture history.",
+      "sourceHash": "ee577ede6f1db6a434cc9934ab1c147b6327febb2bb699e864db97a413c4918a",
+      "translationHash": "0e91af7c29b5c2afcc7baa16c5e17bff758e88b7925515432867e904e4720d90"
+    },
+    "section3_fr": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "FR compared with Japanese: Section 4: Windows XP unified consumer and business product lines on NT; XP followed Me as a product but did not inherit the Me kernel; Luna and device/media support.",
+      "sourceHash": "ee577ede6f1db6a434cc9934ab1c147b6327febb2bb699e864db97a413c4918a",
+      "translationHash": "0e91af7c29b5c2afcc7baa16c5e17bff758e88b7925515432867e904e4720d90"
+    },
+    "section4_fr": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "FR compared with Japanese: Section 5: changing security threats, Vista UAC/Aero tradeoffs, and Windows 7 performance and adoption.",
+      "sourceHash": "ee577ede6f1db6a434cc9934ab1c147b6327febb2bb699e864db97a413c4918a",
+      "translationHash": "0e91af7c29b5c2afcc7baa16c5e17bff758e88b7925515432867e904e4720d90"
+    },
+    "section5_fr": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "FR compared with Japanese: Section 6: tablet/touch shift, Windows 8/8.1 interface response, Windows 10 desktop/touch balance, Windows as a Service, 2025 support end, and WSL.",
+      "sourceHash": "ee577ede6f1db6a434cc9934ab1c147b6327febb2bb699e864db97a413c4918a",
+      "translationHash": "0e91af7c29b5c2afcc7baa16c5e17bff758e88b7925515432867e904e4720d90"
+    },
+    "section6_fr": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "FR compared with Japanese: Section 7: Windows 11 release and interface, Copilot app, Copilot+ on-device AI, and feature-availability qualification.",
+      "sourceHash": "ee577ede6f1db6a434cc9934ab1c147b6327febb2bb699e864db97a413c4918a",
+      "translationHash": "0e91af7c29b5c2afcc7baa16c5e17bff758e88b7925515432867e904e4720d90"
+    },
+    "section7_fr": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "FR compared with Japanese: Conclusion: Windows evolution from DOS environment to NT-based platform and continued changes with cloud, AI, and Linux.",
+      "sourceHash": "ee577ede6f1db6a434cc9934ab1c147b6327febb2bb699e864db97a413c4918a",
+      "translationHash": "0e91af7c29b5c2afcc7baa16c5e17bff758e88b7925515432867e904e4720d90"
+    },
+    "section0_de": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "DE compared with Japanese: Introduction and section 1: Windows use, MS-DOS/CUI, Macintosh GUI influence, and Windows 1.0, 2.0, 3.0 and 3.1 milestones.",
+      "sourceHash": "ee577ede6f1db6a434cc9934ab1c147b6327febb2bb699e864db97a413c4918a",
+      "translationHash": "f7645eceeea02abc730392409d367fab1d3d8324491fc646e9375a51b1ec0944"
+    },
+    "section1_de": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "DE compared with Japanese: Section 2: Windows 95 interface, PnP, distinction between preemptive multitasking for 32-bit apps and retained 16-bit compatibility, Internet Explorer distribution, and Mermaid family diagram.",
+      "sourceHash": "ee577ede6f1db6a434cc9934ab1c147b6327febb2bb699e864db97a413c4918a",
+      "translationHash": "f7645eceeea02abc730392409d367fab1d3d8324491fc646e9375a51b1ec0944"
+    },
+    "section2_de": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "DE compared with Japanese: Section 3: parallel consumer 9x and business NT families; Windows 98/Me capabilities and limitations; Dave Cutler/VMS background and NT/NT 4.0/Windows 2000 architecture history.",
+      "sourceHash": "ee577ede6f1db6a434cc9934ab1c147b6327febb2bb699e864db97a413c4918a",
+      "translationHash": "f7645eceeea02abc730392409d367fab1d3d8324491fc646e9375a51b1ec0944"
+    },
+    "section3_de": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "DE compared with Japanese: Section 4: Windows XP unified consumer and business product lines on NT; XP followed Me as a product but did not inherit the Me kernel; Luna and device/media support.",
+      "sourceHash": "ee577ede6f1db6a434cc9934ab1c147b6327febb2bb699e864db97a413c4918a",
+      "translationHash": "f7645eceeea02abc730392409d367fab1d3d8324491fc646e9375a51b1ec0944"
+    },
+    "section4_de": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "DE compared with Japanese: Section 5: changing security threats, Vista UAC/Aero tradeoffs, and Windows 7 performance and adoption.",
+      "sourceHash": "ee577ede6f1db6a434cc9934ab1c147b6327febb2bb699e864db97a413c4918a",
+      "translationHash": "f7645eceeea02abc730392409d367fab1d3d8324491fc646e9375a51b1ec0944"
+    },
+    "section5_de": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "DE compared with Japanese: Section 6: tablet/touch shift, Windows 8/8.1 interface response, Windows 10 desktop/touch balance, Windows as a Service, 2025 support end, and WSL.",
+      "sourceHash": "ee577ede6f1db6a434cc9934ab1c147b6327febb2bb699e864db97a413c4918a",
+      "translationHash": "f7645eceeea02abc730392409d367fab1d3d8324491fc646e9375a51b1ec0944"
+    },
+    "section6_de": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "DE compared with Japanese: Section 7: Windows 11 release and interface, Copilot app, Copilot+ on-device AI, and feature-availability qualification.",
+      "sourceHash": "ee577ede6f1db6a434cc9934ab1c147b6327febb2bb699e864db97a413c4918a",
+      "translationHash": "f7645eceeea02abc730392409d367fab1d3d8324491fc646e9375a51b1ec0944"
+    },
+    "section7_de": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "DE compared with Japanese: Conclusion: Windows evolution from DOS environment to NT-based platform and continued changes with cloud, AI, and Linux.",
+      "sourceHash": "ee577ede6f1db6a434cc9934ab1c147b6327febb2bb699e864db97a413c4918a",
+      "translationHash": "f7645eceeea02abc730392409d367fab1d3d8324491fc646e9375a51b1ec0944"
+    },
+    "section0_pt": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "PT compared with Japanese: Introduction and section 1: Windows use, MS-DOS/CUI, Macintosh GUI influence, and Windows 1.0, 2.0, 3.0 and 3.1 milestones.",
+      "sourceHash": "ee577ede6f1db6a434cc9934ab1c147b6327febb2bb699e864db97a413c4918a",
+      "translationHash": "4779cf060189ef31ebeb100786cde4fa5e255b2babd0ca961e42b54369ced949"
+    },
+    "section1_pt": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "PT compared with Japanese: Section 2: Windows 95 interface, PnP, distinction between preemptive multitasking for 32-bit apps and retained 16-bit compatibility, Internet Explorer distribution, and Mermaid family diagram.",
+      "sourceHash": "ee577ede6f1db6a434cc9934ab1c147b6327febb2bb699e864db97a413c4918a",
+      "translationHash": "4779cf060189ef31ebeb100786cde4fa5e255b2babd0ca961e42b54369ced949"
+    },
+    "section2_pt": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "PT compared with Japanese: Section 3: parallel consumer 9x and business NT families; Windows 98/Me capabilities and limitations; Dave Cutler/VMS background and NT/NT 4.0/Windows 2000 architecture history.",
+      "sourceHash": "ee577ede6f1db6a434cc9934ab1c147b6327febb2bb699e864db97a413c4918a",
+      "translationHash": "4779cf060189ef31ebeb100786cde4fa5e255b2babd0ca961e42b54369ced949"
+    },
+    "section3_pt": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "PT compared with Japanese: Section 4: Windows XP unified consumer and business product lines on NT; XP followed Me as a product but did not inherit the Me kernel; Luna and device/media support.",
+      "sourceHash": "ee577ede6f1db6a434cc9934ab1c147b6327febb2bb699e864db97a413c4918a",
+      "translationHash": "4779cf060189ef31ebeb100786cde4fa5e255b2babd0ca961e42b54369ced949"
+    },
+    "section4_pt": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "PT compared with Japanese: Section 5: changing security threats, Vista UAC/Aero tradeoffs, and Windows 7 performance and adoption.",
+      "sourceHash": "ee577ede6f1db6a434cc9934ab1c147b6327febb2bb699e864db97a413c4918a",
+      "translationHash": "4779cf060189ef31ebeb100786cde4fa5e255b2babd0ca961e42b54369ced949"
+    },
+    "section5_pt": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "PT compared with Japanese: Section 6: tablet/touch shift, Windows 8/8.1 interface response, Windows 10 desktop/touch balance, Windows as a Service, 2025 support end, and WSL.",
+      "sourceHash": "ee577ede6f1db6a434cc9934ab1c147b6327febb2bb699e864db97a413c4918a",
+      "translationHash": "4779cf060189ef31ebeb100786cde4fa5e255b2babd0ca961e42b54369ced949"
+    },
+    "section6_pt": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "PT compared with Japanese: Section 7: Windows 11 release and interface, Copilot app, Copilot+ on-device AI, and feature-availability qualification.",
+      "sourceHash": "ee577ede6f1db6a434cc9934ab1c147b6327febb2bb699e864db97a413c4918a",
+      "translationHash": "4779cf060189ef31ebeb100786cde4fa5e255b2babd0ca961e42b54369ced949"
+    },
+    "section7_pt": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "PT compared with Japanese: Conclusion: Windows evolution from DOS environment to NT-based platform and continued changes with cloud, AI, and Linux.",
+      "sourceHash": "ee577ede6f1db6a434cc9934ab1c147b6327febb2bb699e864db97a413c4918a",
+      "translationHash": "4779cf060189ef31ebeb100786cde4fa5e255b2babd0ca961e42b54369ced949"
+    },
+    "section0_ru": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "RU compared with Japanese: Introduction and section 1: Windows use, MS-DOS/CUI, Macintosh GUI influence, and Windows 1.0, 2.0, 3.0 and 3.1 milestones.",
+      "sourceHash": "ee577ede6f1db6a434cc9934ab1c147b6327febb2bb699e864db97a413c4918a",
+      "translationHash": "3feda1a241a0b7f76f0467296e357c627d30dd4326c7a19449ea239db3f4f0dc"
+    },
+    "section1_ru": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "RU compared with Japanese: Section 2: Windows 95 interface, PnP, distinction between preemptive multitasking for 32-bit apps and retained 16-bit compatibility, Internet Explorer distribution, and Mermaid family diagram.",
+      "sourceHash": "ee577ede6f1db6a434cc9934ab1c147b6327febb2bb699e864db97a413c4918a",
+      "translationHash": "3feda1a241a0b7f76f0467296e357c627d30dd4326c7a19449ea239db3f4f0dc"
+    },
+    "section2_ru": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "RU compared with Japanese: Section 3: parallel consumer 9x and business NT families; Windows 98/Me capabilities and limitations; Dave Cutler/VMS background and NT/NT 4.0/Windows 2000 architecture history.",
+      "sourceHash": "ee577ede6f1db6a434cc9934ab1c147b6327febb2bb699e864db97a413c4918a",
+      "translationHash": "3feda1a241a0b7f76f0467296e357c627d30dd4326c7a19449ea239db3f4f0dc"
+    },
+    "section3_ru": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "RU compared with Japanese: Section 4: Windows XP unified consumer and business product lines on NT; XP followed Me as a product but did not inherit the Me kernel; Luna and device/media support.",
+      "sourceHash": "ee577ede6f1db6a434cc9934ab1c147b6327febb2bb699e864db97a413c4918a",
+      "translationHash": "3feda1a241a0b7f76f0467296e357c627d30dd4326c7a19449ea239db3f4f0dc"
+    },
+    "section4_ru": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "RU compared with Japanese: Section 5: changing security threats, Vista UAC/Aero tradeoffs, and Windows 7 performance and adoption.",
+      "sourceHash": "ee577ede6f1db6a434cc9934ab1c147b6327febb2bb699e864db97a413c4918a",
+      "translationHash": "3feda1a241a0b7f76f0467296e357c627d30dd4326c7a19449ea239db3f4f0dc"
+    },
+    "section5_ru": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "RU compared with Japanese: Section 6: tablet/touch shift, Windows 8/8.1 interface response, Windows 10 desktop/touch balance, Windows as a Service, 2025 support end, and WSL.",
+      "sourceHash": "ee577ede6f1db6a434cc9934ab1c147b6327febb2bb699e864db97a413c4918a",
+      "translationHash": "3feda1a241a0b7f76f0467296e357c627d30dd4326c7a19449ea239db3f4f0dc"
+    },
+    "section6_ru": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "RU compared with Japanese: Section 7: Windows 11 release and interface, Copilot app, Copilot+ on-device AI, and feature-availability qualification.",
+      "sourceHash": "ee577ede6f1db6a434cc9934ab1c147b6327febb2bb699e864db97a413c4918a",
+      "translationHash": "3feda1a241a0b7f76f0467296e357c627d30dd4326c7a19449ea239db3f4f0dc"
+    },
+    "section7_ru": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "RU compared with Japanese: Conclusion: Windows evolution from DOS environment to NT-based platform and continued changes with cloud, AI, and Linux.",
+      "sourceHash": "ee577ede6f1db6a434cc9934ab1c147b6327febb2bb699e864db97a413c4918a",
+      "translationHash": "3feda1a241a0b7f76f0467296e357c627d30dd4326c7a19449ea239db3f4f0dc"
+    },
+    "section0_id": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "ID compared with Japanese: Introduction and section 1: Windows use, MS-DOS/CUI, Macintosh GUI influence, and Windows 1.0, 2.0, 3.0 and 3.1 milestones.",
+      "sourceHash": "ee577ede6f1db6a434cc9934ab1c147b6327febb2bb699e864db97a413c4918a",
+      "translationHash": "eb967c904e6a20af0d33d445b00c7bc656c10833235de53fe41a874d670afae4"
+    },
+    "section1_id": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "ID compared with Japanese: Section 2: Windows 95 interface, PnP, distinction between preemptive multitasking for 32-bit apps and retained 16-bit compatibility, Internet Explorer distribution, and Mermaid family diagram.",
+      "sourceHash": "ee577ede6f1db6a434cc9934ab1c147b6327febb2bb699e864db97a413c4918a",
+      "translationHash": "eb967c904e6a20af0d33d445b00c7bc656c10833235de53fe41a874d670afae4"
+    },
+    "section2_id": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "ID compared with Japanese: Section 3: parallel consumer 9x and business NT families; Windows 98/Me capabilities and limitations; Dave Cutler/VMS background and NT/NT 4.0/Windows 2000 architecture history.",
+      "sourceHash": "ee577ede6f1db6a434cc9934ab1c147b6327febb2bb699e864db97a413c4918a",
+      "translationHash": "eb967c904e6a20af0d33d445b00c7bc656c10833235de53fe41a874d670afae4"
+    },
+    "section3_id": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "ID compared with Japanese: Section 4: Windows XP unified consumer and business product lines on NT; XP followed Me as a product but did not inherit the Me kernel; Luna and device/media support.",
+      "sourceHash": "ee577ede6f1db6a434cc9934ab1c147b6327febb2bb699e864db97a413c4918a",
+      "translationHash": "eb967c904e6a20af0d33d445b00c7bc656c10833235de53fe41a874d670afae4"
+    },
+    "section4_id": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "ID compared with Japanese: Section 5: changing security threats, Vista UAC/Aero tradeoffs, and Windows 7 performance and adoption.",
+      "sourceHash": "ee577ede6f1db6a434cc9934ab1c147b6327febb2bb699e864db97a413c4918a",
+      "translationHash": "eb967c904e6a20af0d33d445b00c7bc656c10833235de53fe41a874d670afae4"
+    },
+    "section5_id": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "ID compared with Japanese: Section 6: tablet/touch shift, Windows 8/8.1 interface response, Windows 10 desktop/touch balance, Windows as a Service, 2025 support end, and WSL.",
+      "sourceHash": "ee577ede6f1db6a434cc9934ab1c147b6327febb2bb699e864db97a413c4918a",
+      "translationHash": "eb967c904e6a20af0d33d445b00c7bc656c10833235de53fe41a874d670afae4"
+    },
+    "section6_id": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "ID compared with Japanese: Section 7: Windows 11 release and interface, Copilot app, Copilot+ on-device AI, and feature-availability qualification.",
+      "sourceHash": "ee577ede6f1db6a434cc9934ab1c147b6327febb2bb699e864db97a413c4918a",
+      "translationHash": "eb967c904e6a20af0d33d445b00c7bc656c10833235de53fe41a874d670afae4"
+    },
+    "section7_id": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "ID compared with Japanese: Conclusion: Windows evolution from DOS environment to NT-based platform and continued changes with cloud, AI, and Linux.",
+      "sourceHash": "ee577ede6f1db6a434cc9934ab1c147b6327febb2bb699e864db97a413c4918a",
+      "translationHash": "eb967c904e6a20af0d33d445b00c7bc656c10833235de53fe41a874d670afae4"
+    },
+    "section0_hi": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "HI compared with Japanese: Introduction and section 1: Windows use, MS-DOS/CUI, Macintosh GUI influence, and Windows 1.0, 2.0, 3.0 and 3.1 milestones.",
+      "sourceHash": "ee577ede6f1db6a434cc9934ab1c147b6327febb2bb699e864db97a413c4918a",
+      "translationHash": "add587f507846a24086e3c78f05dcf41ac95589b75437bc3ab8a48c0de71011e"
+    },
+    "section1_hi": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "HI compared with Japanese: Section 2: Windows 95 interface, PnP, distinction between preemptive multitasking for 32-bit apps and retained 16-bit compatibility, Internet Explorer distribution, and Mermaid family diagram.",
+      "sourceHash": "ee577ede6f1db6a434cc9934ab1c147b6327febb2bb699e864db97a413c4918a",
+      "translationHash": "add587f507846a24086e3c78f05dcf41ac95589b75437bc3ab8a48c0de71011e"
+    },
+    "section2_hi": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "HI compared with Japanese: Section 3: parallel consumer 9x and business NT families; Windows 98/Me capabilities and limitations; Dave Cutler/VMS background and NT/NT 4.0/Windows 2000 architecture history.",
+      "sourceHash": "ee577ede6f1db6a434cc9934ab1c147b6327febb2bb699e864db97a413c4918a",
+      "translationHash": "add587f507846a24086e3c78f05dcf41ac95589b75437bc3ab8a48c0de71011e"
+    },
+    "section3_hi": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "HI compared with Japanese: Section 4: Windows XP unified consumer and business product lines on NT; XP followed Me as a product but did not inherit the Me kernel; Luna and device/media support.",
+      "sourceHash": "ee577ede6f1db6a434cc9934ab1c147b6327febb2bb699e864db97a413c4918a",
+      "translationHash": "add587f507846a24086e3c78f05dcf41ac95589b75437bc3ab8a48c0de71011e"
+    },
+    "section4_hi": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "HI compared with Japanese: Section 5: changing security threats, Vista UAC/Aero tradeoffs, and Windows 7 performance and adoption.",
+      "sourceHash": "ee577ede6f1db6a434cc9934ab1c147b6327febb2bb699e864db97a413c4918a",
+      "translationHash": "add587f507846a24086e3c78f05dcf41ac95589b75437bc3ab8a48c0de71011e"
+    },
+    "section5_hi": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "HI compared with Japanese: Section 6: tablet/touch shift, Windows 8/8.1 interface response, Windows 10 desktop/touch balance, Windows as a Service, 2025 support end, and WSL.",
+      "sourceHash": "ee577ede6f1db6a434cc9934ab1c147b6327febb2bb699e864db97a413c4918a",
+      "translationHash": "add587f507846a24086e3c78f05dcf41ac95589b75437bc3ab8a48c0de71011e"
+    },
+    "section6_hi": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "HI compared with Japanese: Section 7: Windows 11 release and interface, Copilot app, Copilot+ on-device AI, and feature-availability qualification.",
+      "sourceHash": "ee577ede6f1db6a434cc9934ab1c147b6327febb2bb699e864db97a413c4918a",
+      "translationHash": "add587f507846a24086e3c78f05dcf41ac95589b75437bc3ab8a48c0de71011e"
+    },
+    "section7_hi": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "HI compared with Japanese: Conclusion: Windows evolution from DOS environment to NT-based platform and continued changes with cloud, AI, and Linux.",
+      "sourceHash": "ee577ede6f1db6a434cc9934ab1c147b6327febb2bb699e864db97a413c4918a",
+      "translationHash": "add587f507846a24086e3c78f05dcf41ac95589b75437bc3ab8a48c0de71011e"
+    },
+    "section0_ar": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "AR compared with Japanese: Introduction and section 1: Windows use, MS-DOS/CUI, Macintosh GUI influence, and Windows 1.0, 2.0, 3.0 and 3.1 milestones.",
+      "sourceHash": "ee577ede6f1db6a434cc9934ab1c147b6327febb2bb699e864db97a413c4918a",
+      "translationHash": "de39974a13eccf4111fe0069943f7475ea760087962378653cfd30f87af99a7c"
+    },
+    "section1_ar": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "AR compared with Japanese: Section 2: Windows 95 interface, PnP, distinction between preemptive multitasking for 32-bit apps and retained 16-bit compatibility, Internet Explorer distribution, and Mermaid family diagram.",
+      "sourceHash": "ee577ede6f1db6a434cc9934ab1c147b6327febb2bb699e864db97a413c4918a",
+      "translationHash": "de39974a13eccf4111fe0069943f7475ea760087962378653cfd30f87af99a7c"
+    },
+    "section2_ar": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "AR compared with Japanese: Section 3: parallel consumer 9x and business NT families; Windows 98/Me capabilities and limitations; Dave Cutler/VMS background and NT/NT 4.0/Windows 2000 architecture history.",
+      "sourceHash": "ee577ede6f1db6a434cc9934ab1c147b6327febb2bb699e864db97a413c4918a",
+      "translationHash": "de39974a13eccf4111fe0069943f7475ea760087962378653cfd30f87af99a7c"
+    },
+    "section3_ar": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "AR compared with Japanese: Section 4: Windows XP unified consumer and business product lines on NT; XP followed Me as a product but did not inherit the Me kernel; Luna and device/media support.",
+      "sourceHash": "ee577ede6f1db6a434cc9934ab1c147b6327febb2bb699e864db97a413c4918a",
+      "translationHash": "de39974a13eccf4111fe0069943f7475ea760087962378653cfd30f87af99a7c"
+    },
+    "section4_ar": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "AR compared with Japanese: Section 5: changing security threats, Vista UAC/Aero tradeoffs, and Windows 7 performance and adoption.",
+      "sourceHash": "ee577ede6f1db6a434cc9934ab1c147b6327febb2bb699e864db97a413c4918a",
+      "translationHash": "de39974a13eccf4111fe0069943f7475ea760087962378653cfd30f87af99a7c"
+    },
+    "section5_ar": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "AR compared with Japanese: Section 6: tablet/touch shift, Windows 8/8.1 interface response, Windows 10 desktop/touch balance, Windows as a Service, 2025 support end, and WSL.",
+      "sourceHash": "ee577ede6f1db6a434cc9934ab1c147b6327febb2bb699e864db97a413c4918a",
+      "translationHash": "de39974a13eccf4111fe0069943f7475ea760087962378653cfd30f87af99a7c"
+    },
+    "section6_ar": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "AR compared with Japanese: Section 7: Windows 11 release and interface, Copilot app, Copilot+ on-device AI, and feature-availability qualification.",
+      "sourceHash": "ee577ede6f1db6a434cc9934ab1c147b6327febb2bb699e864db97a413c4918a",
+      "translationHash": "de39974a13eccf4111fe0069943f7475ea760087962378653cfd30f87af99a7c"
+    },
+    "section7_ar": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "AR compared with Japanese: Conclusion: Windows evolution from DOS environment to NT-based platform and continued changes with cloud, AI, and Linux.",
+      "sourceHash": "ee577ede6f1db6a434cc9934ab1c147b6327febb2bb699e864db97a413c4918a",
+      "translationHash": "de39974a13eccf4111fe0069943f7475ea760087962378653cfd30f87af99a7c"
+    },
+    "section0_ko": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "KO compared with Japanese: Introduction and section 1: Windows use, MS-DOS/CUI, Macintosh GUI influence, and Windows 1.0, 2.0, 3.0 and 3.1 milestones.",
+      "sourceHash": "ee577ede6f1db6a434cc9934ab1c147b6327febb2bb699e864db97a413c4918a",
+      "translationHash": "5af8b7cacd9dad4a50e258d967bd6aa1d2401c2b3020a0035adc5ded32b3209d"
+    },
+    "section1_ko": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "KO compared with Japanese: Section 2: Windows 95 interface, PnP, distinction between preemptive multitasking for 32-bit apps and retained 16-bit compatibility, Internet Explorer distribution, and Mermaid family diagram.",
+      "sourceHash": "ee577ede6f1db6a434cc9934ab1c147b6327febb2bb699e864db97a413c4918a",
+      "translationHash": "5af8b7cacd9dad4a50e258d967bd6aa1d2401c2b3020a0035adc5ded32b3209d"
+    },
+    "section2_ko": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "KO compared with Japanese: Section 3: parallel consumer 9x and business NT families; Windows 98/Me capabilities and limitations; Dave Cutler/VMS background and NT/NT 4.0/Windows 2000 architecture history.",
+      "sourceHash": "ee577ede6f1db6a434cc9934ab1c147b6327febb2bb699e864db97a413c4918a",
+      "translationHash": "5af8b7cacd9dad4a50e258d967bd6aa1d2401c2b3020a0035adc5ded32b3209d"
+    },
+    "section3_ko": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "KO compared with Japanese: Section 4: Windows XP unified consumer and business product lines on NT; XP followed Me as a product but did not inherit the Me kernel; Luna and device/media support.",
+      "sourceHash": "ee577ede6f1db6a434cc9934ab1c147b6327febb2bb699e864db97a413c4918a",
+      "translationHash": "5af8b7cacd9dad4a50e258d967bd6aa1d2401c2b3020a0035adc5ded32b3209d"
+    },
+    "section4_ko": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "KO compared with Japanese: Section 5: changing security threats, Vista UAC/Aero tradeoffs, and Windows 7 performance and adoption.",
+      "sourceHash": "ee577ede6f1db6a434cc9934ab1c147b6327febb2bb699e864db97a413c4918a",
+      "translationHash": "5af8b7cacd9dad4a50e258d967bd6aa1d2401c2b3020a0035adc5ded32b3209d"
+    },
+    "section5_ko": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "KO compared with Japanese: Section 6: tablet/touch shift, Windows 8/8.1 interface response, Windows 10 desktop/touch balance, Windows as a Service, 2025 support end, and WSL.",
+      "sourceHash": "ee577ede6f1db6a434cc9934ab1c147b6327febb2bb699e864db97a413c4918a",
+      "translationHash": "5af8b7cacd9dad4a50e258d967bd6aa1d2401c2b3020a0035adc5ded32b3209d"
+    },
+    "section6_ko": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "KO compared with Japanese: Section 7: Windows 11 release and interface, Copilot app, Copilot+ on-device AI, and feature-availability qualification.",
+      "sourceHash": "ee577ede6f1db6a434cc9934ab1c147b6327febb2bb699e864db97a413c4918a",
+      "translationHash": "5af8b7cacd9dad4a50e258d967bd6aa1d2401c2b3020a0035adc5ded32b3209d"
+    },
+    "section7_ko": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "KO compared with Japanese: Conclusion: Windows evolution from DOS environment to NT-based platform and continued changes with cloud, AI, and Linux.",
+      "sourceHash": "ee577ede6f1db6a434cc9934ab1c147b6327febb2bb699e864db97a413c4918a",
+      "translationHash": "5af8b7cacd9dad4a50e258d967bd6aa1d2401c2b3020a0035adc5ded32b3209d"
+    },
+    "section0_zh-cn": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "ZH-CN compared with Japanese: Introduction and section 1: Windows use, MS-DOS/CUI, Macintosh GUI influence, and Windows 1.0, 2.0, 3.0 and 3.1 milestones.",
+      "sourceHash": "ee577ede6f1db6a434cc9934ab1c147b6327febb2bb699e864db97a413c4918a",
+      "translationHash": "9823929cb3269fb5285e06a73e100c66fc3f555519f1bce5edbc61f218f2c6ff"
+    },
+    "section1_zh-cn": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "ZH-CN compared with Japanese: Section 2: Windows 95 interface, PnP, distinction between preemptive multitasking for 32-bit apps and retained 16-bit compatibility, Internet Explorer distribution, and Mermaid family diagram.",
+      "sourceHash": "ee577ede6f1db6a434cc9934ab1c147b6327febb2bb699e864db97a413c4918a",
+      "translationHash": "9823929cb3269fb5285e06a73e100c66fc3f555519f1bce5edbc61f218f2c6ff"
+    },
+    "section2_zh-cn": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "ZH-CN compared with Japanese: Section 3: parallel consumer 9x and business NT families; Windows 98/Me capabilities and limitations; Dave Cutler/VMS background and NT/NT 4.0/Windows 2000 architecture history.",
+      "sourceHash": "ee577ede6f1db6a434cc9934ab1c147b6327febb2bb699e864db97a413c4918a",
+      "translationHash": "9823929cb3269fb5285e06a73e100c66fc3f555519f1bce5edbc61f218f2c6ff"
+    },
+    "section3_zh-cn": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "ZH-CN compared with Japanese: Section 4: Windows XP unified consumer and business product lines on NT; XP followed Me as a product but did not inherit the Me kernel; Luna and device/media support.",
+      "sourceHash": "ee577ede6f1db6a434cc9934ab1c147b6327febb2bb699e864db97a413c4918a",
+      "translationHash": "9823929cb3269fb5285e06a73e100c66fc3f555519f1bce5edbc61f218f2c6ff"
+    },
+    "section4_zh-cn": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "ZH-CN compared with Japanese: Section 5: changing security threats, Vista UAC/Aero tradeoffs, and Windows 7 performance and adoption.",
+      "sourceHash": "ee577ede6f1db6a434cc9934ab1c147b6327febb2bb699e864db97a413c4918a",
+      "translationHash": "9823929cb3269fb5285e06a73e100c66fc3f555519f1bce5edbc61f218f2c6ff"
+    },
+    "section5_zh-cn": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "ZH-CN compared with Japanese: Section 6: tablet/touch shift, Windows 8/8.1 interface response, Windows 10 desktop/touch balance, Windows as a Service, 2025 support end, and WSL.",
+      "sourceHash": "ee577ede6f1db6a434cc9934ab1c147b6327febb2bb699e864db97a413c4918a",
+      "translationHash": "9823929cb3269fb5285e06a73e100c66fc3f555519f1bce5edbc61f218f2c6ff"
+    },
+    "section6_zh-cn": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "ZH-CN compared with Japanese: Section 7: Windows 11 release and interface, Copilot app, Copilot+ on-device AI, and feature-availability qualification.",
+      "sourceHash": "ee577ede6f1db6a434cc9934ab1c147b6327febb2bb699e864db97a413c4918a",
+      "translationHash": "9823929cb3269fb5285e06a73e100c66fc3f555519f1bce5edbc61f218f2c6ff"
+    },
+    "section7_zh-cn": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "ZH-CN compared with Japanese: Conclusion: Windows evolution from DOS environment to NT-based platform and continued changes with cloud, AI, and Linux.",
+      "sourceHash": "ee577ede6f1db6a434cc9934ab1c147b6327febb2bb699e864db97a413c4918a",
+      "translationHash": "9823929cb3269fb5285e06a73e100c66fc3f555519f1bce5edbc61f218f2c6ff"
+    },
+    "section0_zh-tw": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "ZH-TW compared with Japanese: Introduction and section 1: Windows use, MS-DOS/CUI, Macintosh GUI influence, and Windows 1.0, 2.0, 3.0 and 3.1 milestones.",
+      "sourceHash": "ee577ede6f1db6a434cc9934ab1c147b6327febb2bb699e864db97a413c4918a",
+      "translationHash": "fe24b02446fdfe558fe77afd8af4d5b0ebab82166a2cc9485c413069b9b7f035"
+    },
+    "section1_zh-tw": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "ZH-TW compared with Japanese: Section 2: Windows 95 interface, PnP, distinction between preemptive multitasking for 32-bit apps and retained 16-bit compatibility, Internet Explorer distribution, and Mermaid family diagram.",
+      "sourceHash": "ee577ede6f1db6a434cc9934ab1c147b6327febb2bb699e864db97a413c4918a",
+      "translationHash": "fe24b02446fdfe558fe77afd8af4d5b0ebab82166a2cc9485c413069b9b7f035"
+    },
+    "section2_zh-tw": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "ZH-TW compared with Japanese: Section 3: parallel consumer 9x and business NT families; Windows 98/Me capabilities and limitations; Dave Cutler/VMS background and NT/NT 4.0/Windows 2000 architecture history.",
+      "sourceHash": "ee577ede6f1db6a434cc9934ab1c147b6327febb2bb699e864db97a413c4918a",
+      "translationHash": "fe24b02446fdfe558fe77afd8af4d5b0ebab82166a2cc9485c413069b9b7f035"
+    },
+    "section3_zh-tw": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "ZH-TW compared with Japanese: Section 4: Windows XP unified consumer and business product lines on NT; XP followed Me as a product but did not inherit the Me kernel; Luna and device/media support.",
+      "sourceHash": "ee577ede6f1db6a434cc9934ab1c147b6327febb2bb699e864db97a413c4918a",
+      "translationHash": "fe24b02446fdfe558fe77afd8af4d5b0ebab82166a2cc9485c413069b9b7f035"
+    },
+    "section4_zh-tw": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "ZH-TW compared with Japanese: Section 5: changing security threats, Vista UAC/Aero tradeoffs, and Windows 7 performance and adoption.",
+      "sourceHash": "ee577ede6f1db6a434cc9934ab1c147b6327febb2bb699e864db97a413c4918a",
+      "translationHash": "fe24b02446fdfe558fe77afd8af4d5b0ebab82166a2cc9485c413069b9b7f035"
+    },
+    "section5_zh-tw": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "ZH-TW compared with Japanese: Section 6: tablet/touch shift, Windows 8/8.1 interface response, Windows 10 desktop/touch balance, Windows as a Service, 2025 support end, and WSL.",
+      "sourceHash": "ee577ede6f1db6a434cc9934ab1c147b6327febb2bb699e864db97a413c4918a",
+      "translationHash": "fe24b02446fdfe558fe77afd8af4d5b0ebab82166a2cc9485c413069b9b7f035"
+    },
+    "section6_zh-tw": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "ZH-TW compared with Japanese: Section 7: Windows 11 release and interface, Copilot app, Copilot+ on-device AI, and feature-availability qualification.",
+      "sourceHash": "ee577ede6f1db6a434cc9934ab1c147b6327febb2bb699e864db97a413c4918a",
+      "translationHash": "fe24b02446fdfe558fe77afd8af4d5b0ebab82166a2cc9485c413069b9b7f035"
+    },
+    "section7_zh-tw": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "ZH-TW compared with Japanese: Conclusion: Windows evolution from DOS environment to NT-based platform and continued changes with cloud, AI, and Linux.",
+      "sourceHash": "ee577ede6f1db6a434cc9934ab1c147b6327febb2bb699e864db97a413c4918a",
+      "translationHash": "fe24b02446fdfe558fe77afd8af4d5b0ebab82166a2cc9485c413069b9b7f035"
+    }
+  },
+  "localizedInternalLinks": {
+    "destination": "/p/wsl2-ultimate-development-setup-guide/",
+    "countPerEdition": 1,
+    "liveStatus": "HTTP 200 for all 12 locale routes.",
+    "rendered": "Every generated page contains its language-specific href."
+  },
+  "articleBuildVerification": {
+    "command": "hugo --contentDir .tmp/windows-review-20261219/content --destination .tmp/windows-review-20261219/public --noBuildLock --minify --buildFuture --baseURL https://kenji.blog/",
+    "hugoVersion": "v0.139.0 extended",
+    "exitCode": 0,
+    "generatedReviewedRoutes": [
+      "/en/p/history-of-windows/",
+      "/es/p/history-of-windows/",
+      "/fr/p/history-of-windows/",
+      "/de/p/history-of-windows/",
+      "/pt/p/history-of-windows/",
+      "/ru/p/history-of-windows/",
+      "/id/p/history-of-windows/",
+      "/hi/p/history-of-windows/",
+      "/ar/p/history-of-windows/",
+      "/ko/p/history-of-windows/",
+      "/zh-cn/p/history-of-windows/",
+      "/zh-tw/p/history-of-windows/"
+    ],
+    "renderedChecks": "Each output page has eight h2 sections, twelve h3 subsections, one localized WSL href, and the corrected Mermaid graph block.",
+    "warnings": [
+      "Article-only build warns that search/archive/JSON home layouts are absent and Portuguese theme strings are missing.",
+      "No complete visual Mermaid review or full-site/accessibility/performance/deployed-page review was performed."
+    ]
+  },
+  "remaining": [
+    "Independent fact-check of the entire historical narrative and regional market claims.",
+    "Native-language editorial review of all 12 editions.",
+    "No Thai edition exists in the article bundle; it remains absent and unreviewed.",
+    "Full-site build, accessibility, performance, and visual review.",
+    "Deployed-page verification after publication."
+  ],
+  "scopeIncomplete": true
+}
