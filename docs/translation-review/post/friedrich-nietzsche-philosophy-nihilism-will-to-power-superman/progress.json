@@ -6,7 +6,7 @@
   "status": "partial_review_incomplete_scope",
   "source": {
     "file": "post/friedrich-nietzsche-philosophy-nihilism-will-to-power-superman/index.ja.md",
-    "hash": "1797146bb61bca62dc9be1c2638fd2a4e906141b71915422d1dcf73adc87d8bb"
+    "hash": "531cbdbadea3d630d3bcdf8d50f0734731172a8961033068e9be72770190871d"
   },
   "structuralAudit": {
     "method": "Compared top-level and subsection Markdown headings across the Japanese edition and all 12 translations; this is a coverage screen, not a sentence-level translation review.",
@@ -124,5 +124,36 @@
     "Complete a full sentence-level comparison of the Simplified Chinese edition and verify its Mermaid diagram.",
     "Complete a full sentence-level comparison of the Traditional Chinese edition and verify its Mermaid diagram.",
     "Complete sentence-level comparison of the English introduction and Chapters 1–3 (current pass) and Chapters 4–10."
-  ]
+  ],
+  "sectionReviews": {
+    "chapter4": {
+      "reviewedAt": "2026-12-19",
+      "scope": "Targeted cross-language comparison of Schopenhauer/self-preservation and perspectivism/no-facts passages where present; not a full chapter or article review.",
+      "localesChanged": [
+        "en",
+        "de",
+        "es",
+        "fr",
+        "hi",
+        "id",
+        "ko",
+        "pt",
+        "ru",
+        "zh-cn",
+        "zh-tw"
+      ],
+      "pendingLocales": [
+        "ar"
+      ],
+      "findings": [
+        "Corrected the Japanese BGE §13 quotation to “indirect and most frequent”; aligned English and Chinese versions.",
+        "Removed Darwinian “survival of the fittest” conflation from English, Spanish, Hindi, Korean, Portuguese, and Russian summaries.",
+        "Added the 1880s unpublished-notebook provenance and the interpretive-priority debate for the “no facts” formulation."
+      ],
+      "sources": [
+        "https://www.gutenberg.org/files/4363/4363-h/4363-h.htm",
+        "https://plato.stanford.edu/archives/spr2024/entries/nietzsche-life-works/"
+      ]
+    }
+  }
 }

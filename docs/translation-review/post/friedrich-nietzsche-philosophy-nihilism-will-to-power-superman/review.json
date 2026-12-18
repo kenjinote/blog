@@ -3,19 +3,19 @@
   "reviews": {
     "post/friedrich-nietzsche-philosophy-nihilism-will-to-power-superman/index.en.md": {
       "source": "post/friedrich-nietzsche-philosophy-nihilism-will-to-power-superman/index.ja.md",
-      "sourceHash": "1797146bb61bca62dc9be1c2638fd2a4e906141b71915422d1dcf73adc87d8bb",
-      "translationHash": "6d1339b1b4dce56c16d76e79c7fb92183add6bc7ab743cf896894571b6eac0cf",
+      "sourceHash": "531cbdbadea3d630d3bcdf8d50f0734731172a8961033068e9be72770190871d",
+      "translationHash": "9a9bee50cec2ec7ae496f805e5aff2c9e3923f28beb46fd479e68eab81cb27e3",
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Targeted source-to-translation comparison of Chapter 7 found the whole Apollonian/Dionysian discussion missing from English. Added a translation covering both drives, their role in Greek tragedy, the Socratic turn, and the later Dionysian affirmation. This is not a full article-level meaning pass. Compared the English introduction and Chapter 1 with the Japanese source. Removed an unsupported claim that Nietzsche exposed truth and morality as psychological defense mechanisms, restored the source topics of Schicksal and contemporary AI/biotechnology, and aligned the active-nihilism diagram. Restored the omitted Lou von Salomé episode without asserting it caused Zarathustra; softened the horse-collapse anecdote and the description of the posthumous Will to Power compilation. Compared Chapter 2 with the Japanese source: aligned the explanation of the death of God with the erosion of transcendent standards through critical inquiry, restored the source’s explanation of fictive values and loss of meaning, and removed an unsupported causal claim about the Last Man. The nihilism quote is now attributed to an unpublished note. Compared Chapter 3 with the Japanese source. Replaced the inaccurate “biological incapacity” explanation of ressentiment with inability to retaliate directly, and restored the source distinction that people struggle with meaningless suffering and that the ascetic interpretation gives suffering meaning while turning people against embodied life."
+          "note": "Targeted source-to-translation comparison of Chapter 7 found the whole Apollonian/Dionysian discussion missing from English. Added a translation covering both drives, their role in Greek tragedy, the Socratic turn, and the later Dionysian affirmation. This is not a full article-level meaning pass. Compared the English introduction and Chapter 1 with the Japanese source. Removed an unsupported claim that Nietzsche exposed truth and morality as psychological defense mechanisms, restored the source topics of Schicksal and contemporary AI/biotechnology, and aligned the active-nihilism diagram. Restored the omitted Lou von Salomé episode without asserting it caused Zarathustra; softened the horse-collapse anecdote and the description of the posthumous Will to Power compilation. Compared Chapter 2 with the Japanese source: aligned the explanation of the death of God with the erosion of transcendent standards through critical inquiry, restored the source’s explanation of fictive values and loss of meaning, and removed an unsupported causal claim about the Last Man. The nihilism quote is now attributed to an unpublished note. Compared Chapter 3 with the Japanese source. Replaced the inaccurate “biological incapacity” explanation of ressentiment with inability to retaliate directly, and restored the source distinction that people struggle with meaningless suffering and that the ascetic interpretation gives suffering meaning while turning people against embodied life. Compared the Japanese and English Chapter 4 account of Schopenhauer and BGE §13; corrected the self-preservation quotation and removed the unsupported Darwin comparison. Added notebook provenance and interpretive caveat for the “no facts” formulation."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked terminology in the added section for Apollonian, Dionysian, principle of individuation, ecstasy, tragic chorus, and Socratic rationalism against the Japanese headings and section text. Terminology elsewhere remains unreviewed. In this scope, aligned the English terms for Schicksal/destiny, active nihilism as destruction and revaluation of existing values, and the posthumous compilation of Nietzsche’s notes. Replaced the grammatical error “destruction, overcome” with “destruction, self-overcoming”; aligned active nihilism and passive nihilism table examples with the Japanese source. In Chapter 3, corrected ressentiment and bad-conscience terminology and aligned the ascetic-priest discussion with the source’s account of sin, guilt, and self-denial."
+          "note": "Checked terminology in the added section for Apollonian, Dionysian, principle of individuation, ecstasy, tragic chorus, and Socratic rationalism against the Japanese headings and section text. Terminology elsewhere remains unreviewed. In this scope, aligned the English terms for Schicksal/destiny, active nihilism as destruction and revaluation of existing values, and the posthumous compilation of Nietzsche’s notes. Replaced the grammatical error “destruction, overcome” with “destruction, self-overcoming”; aligned active nihilism and passive nihilism table examples with the Japanese source. In Chapter 3, corrected ressentiment and bad-conscience terminology and aligned the ascetic-priest discussion with the source’s account of sin, guilt, and self-denial. Chapter 4 terminology was checked only in the targeted passages described above; other sections remain unreviewed."
         },
         "mathematics": {
           "status": "not_applicable",
@@ -27,15 +27,16 @@
         },
         "links": {
           "status": "checked",
-          "note": "Added and opened the SEP biography for the Lou Salomé/collapse context and the Nietzsche Source Digital Critical Edition for KGW/KSA and notebook provenance. Other article links remain unaudited. The new biography and notebook references were checked against the SEP entry, Cambridge biography chapter, and Nietzsche Source digital critical edition. Links elsewhere in the article remain unaudited. Added the SEP Nietzsche overview for the revised Chapter 3 account of ressentiment and ascetic interpretation; the destination was opened during this review. Other article links remain unaudited."
+          "note": "Added and opened the SEP biography for the Lou Salomé/collapse context and the Nietzsche Source Digital Critical Edition for KGW/KSA and notebook provenance. Other article links remain unaudited. The new biography and notebook references were checked against the SEP entry, Cambridge biography chapter, and Nietzsche Source digital critical edition. Links elsewhere in the article remain unaudited. Added the SEP Nietzsche overview for the revised Chapter 3 account of ressentiment and ascetic interpretation; the destination was opened during this review. Other article links remain unaudited. Added/used primary text and SEP links for this Chapter 4 scope; only these destinations were checked, and other article links remain unaudited."
         }
       },
-      "summary": "Partial AI review only. Added the omitted Chapter 7 material to English and renumbered subsequent chapters to match the Japanese source. The overall edition remains scope-incomplete: other sections were not fully compared, the Mermaid diagrams were not rendered, and all other translations remain unreviewed. A further partial pass compared the introduction and all of Chapter 1 with the Japanese source. Corrected overstatement and omissions in the introduction, restored the Lou von Salomé episode, qualified the possibly anecdotal horse-collapse story, and described The Will to Power as a posthumous compilation of notes rather than a forged finished book. Added SEP and Nietzsche Source references. The rest of English and all other editions remain scope-incomplete. A partial Chapter 2 comparison corrected claims about the death of God, the provenance of Nietzsche’s nihilism note, and the Last Man; restored the source’s fictive-values explanation and repaired the active-nihilism terminology. The English introduction and Chapter 1 were also compared: unsupported psychological-defense claims and modern-context additions were corrected, Salomé coverage restored with a qualified account of its significance, the horse episode qualified as possibly anecdotal, and The Will to Power described as a posthumous compilation. Added SEP, Cambridge, and Nietzsche Source references. The remaining article and 11 translations remain scope-incomplete. A partial Chapter 3 comparison corrected the biological-incapacity wording about ressentiment and restored the source’s distinction between pain and meaningless suffering, including the ascetic priest’s role and self-denial. Added a link to the SEP Nietzsche overview. English Chapters 4–10 and all other editions remain scope-incomplete.",
+      "summary": "Partial AI review only. Added the omitted Chapter 7 material to English and renumbered subsequent chapters to match the Japanese source. The overall edition remains scope-incomplete: other sections were not fully compared, the Mermaid diagrams were not rendered, and all other translations remain unreviewed. A further partial pass compared the introduction and all of Chapter 1 with the Japanese source. Corrected overstatement and omissions in the introduction, restored the Lou von Salomé episode, qualified the possibly anecdotal horse-collapse story, and described The Will to Power as a posthumous compilation of notes rather than a forged finished book. Added SEP and Nietzsche Source references. The rest of English and all other editions remain scope-incomplete. A partial Chapter 2 comparison corrected claims about the death of God, the provenance of Nietzsche’s nihilism note, and the Last Man; restored the source’s fictive-values explanation and repaired the active-nihilism terminology. The English introduction and Chapter 1 were also compared: unsupported psychological-defense claims and modern-context additions were corrected, Salomé coverage restored with a qualified account of its significance, the horse episode qualified as possibly anecdotal, and The Will to Power described as a posthumous compilation. Added SEP, Cambridge, and Nietzsche Source references. The remaining article and 11 translations remain scope-incomplete. A partial Chapter 3 comparison corrected the biological-incapacity wording about ressentiment and restored the source’s distinction between pain and meaningless suffering, including the ascetic priest’s role and self-denial. Added a link to the SEP Nietzsche overview. English Chapters 4–10 and all other editions remain scope-incomplete. Targeted Chapter 4 comparison on 2026-12-19 corrected source-alignment issues where present; this remains a partial review, not an article-complete approval.",
       "limitations": [
         "Partial AI-only review. This pass covers the English introduction and Chapters 1–3 only; Chapters 4–10 and the other 11 translations still require sentence-level review.",
         "No native English editor or Nietzsche subject-matter expert has signed off.",
         "A Hugo 0.139 article-slice build succeeded, but Mermaid diagrams were not visually rendered and no full-site, browser, or deployed-page review was performed.",
-        "The article’s broader Japanese framing may also contain claims requiring source review; this pass did not independently fact-check every source claim."
+        "The article’s broader Japanese framing may also contain claims requiring source review; this pass did not independently fact-check every source claim.",
+        "This update covers only targeted Chapter 4 passages and is not a full sentence-by-sentence review of the article. Chapter-level omissions outside this scope, remaining terminology, diagrams/rendering, most links, whole-site integration, and publication checks remain pending."
       ],
       "buildVerification": {
         "command": "hugo --contentDir .tmp/nietzsche-review-continuation-20261219d/content --destination .tmp/nietzsche-review-continuation-20261219d/public --minify",
@@ -58,19 +59,19 @@
     },
     "post/friedrich-nietzsche-philosophy-nihilism-will-to-power-superman/index.de.md": {
       "source": "post/friedrich-nietzsche-philosophy-nihilism-will-to-power-superman/index.ja.md",
-      "sourceHash": "1797146bb61bca62dc9be1c2638fd2a4e906141b71915422d1dcf73adc87d8bb",
-      "translationHash": "d45a9d47b225d0aa6f87d9302c0a391712c7b957e6d78ba3fd47eef0cbd82104",
-      "reviewedAt": "2026-12-17",
+      "sourceHash": "531cbdbadea3d630d3bcdf8d50f0734731172a8961033068e9be72770190871d",
+      "translationHash": "5b8ec718ae6af636ec0707c60b2c6878117ee27837a961b07463a64b9776432a",
+      "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Targeted full-text comparison identified and corrected the introductory “Dynamit/Schicksal” sentence, the claim that Elisabeth simply forged the estate, and the implication that slave-moral actors lacked capacity to act. Added German coverage of the omitted Apollonian/Dionysian chapter and major-works guide; separated reception and contemporary relevance into chapters 9 and 10. The edition remains a concise adaptation and was not checked sentence by sentence."
+          "note": "Targeted full-text comparison identified and corrected the introductory “Dynamit/Schicksal” sentence, the claim that Elisabeth simply forged the estate, and the implication that slave-moral actors lacked capacity to act. Added German coverage of the omitted Apollonian/Dionysian chapter and major-works guide; separated reception and contemporary relevance into chapters 9 and 10. The edition remains a concise adaptation and was not checked sentence by sentence. Compared the German Chapter 4 summary with the Japanese source; clarified the BGE §13 self-preservation point and added the unpublished-notebook provenance and interpretive caveat for perspectivism."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked German terms for Apollonian/Dionysian drives, principle of individuation, ressentiment, master/slave morality, eternal recurrence, and Übermensch. Recast the Socratic explanation explicitly as Nietzsche’s polemical genealogy."
+          "note": "Checked German terms for Apollonian/Dionysian drives, principle of individuation, ressentiment, master/slave morality, eternal recurrence, and Übermensch. Recast the Socratic explanation explicitly as Nietzsche’s polemical genealogy. Chapter 4 terminology was checked only in the targeted passages described above; other sections remain unreviewed."
         },
         "mathematics": {
           "status": "not_applicable",
@@ -82,16 +83,17 @@
         },
         "links": {
           "status": "not_applicable",
-          "note": "No Markdown links are present in this edition."
+          "note": "No Markdown links are present in this edition. Added/used primary text and SEP links for this Chapter 4 scope; only these destinations were checked, and other article links remain unaudited."
         }
       },
-      "summary": "Partial AI review. Corrected three meaning issues and added material corresponding to source chapters 7–10. This remains scope-incomplete because the German edition is still substantially abridged relative to the Japanese source, and a sentence-level review of all remaining sections has not been completed.",
+      "summary": "Partial AI review. Corrected three meaning issues and added material corresponding to source chapters 7–10. This remains scope-incomplete because the German edition is still substantially abridged relative to the Japanese source, and a sentence-level review of all remaining sections has not been completed. Targeted Chapter 4 comparison on 2026-12-19 corrected source-alignment issues where present; this remains a partial review, not an article-complete approval.",
       "limitations": [
         "Reviewer was Codex (AI); no native German editor has signed off.",
         "This was a targeted semantic and terminology comparison, not a full sentence-by-sentence review.",
         "The German edition remains shorter than the source and still omits many source sub-sections and examples.",
         "Mermaid syntax and visual output were not validated.",
-        "No browser visual, assistive-technology, or deployed-page review was performed."
+        "No browser visual, assistive-technology, or deployed-page review was performed.",
+        "This update covers only targeted Chapter 4 passages and is not a full sentence-by-sentence review of the article. Chapter-level omissions outside this scope, remaining terminology, diagrams/rendering, most links, whole-site integration, and publication checks remain pending."
       ],
       "sources": [
         {
@@ -122,19 +124,19 @@
     },
     "post/friedrich-nietzsche-philosophy-nihilism-will-to-power-superman/index.es.md": {
       "source": "post/friedrich-nietzsche-philosophy-nihilism-will-to-power-superman/index.ja.md",
-      "sourceHash": "1797146bb61bca62dc9be1c2638fd2a4e906141b71915422d1dcf73adc87d8bb",
-      "translationHash": "44c3cfe5e72c5839926d10ee806b7ecfd49dfd72bd1f50a340a39983f5dccaf6",
-      "reviewedAt": "2026-12-17",
+      "sourceHash": "531cbdbadea3d630d3bcdf8d50f0734731172a8961033068e9be72770190871d",
+      "translationHash": "0bb27762c08b1cf23b9a1356ed6d2568628b070e66cb3452aebb727b3bbc1efe",
+      "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Targeted comparison corrected the claim that will to power opposes “Darwinian self-preservation,” clarifying the source contrast with mere survival of the fittest; recast eternal recurrence as the hypothesis of the identical sequence returning, rather than “reviving” a life; removed the unmatched reference to Vattimo and aligned the reception section with the source; and added missing chapters on the artistic drives and major works. This is not a full sentence-level comparison."
+          "note": "Targeted comparison corrected the claim that will to power opposes “Darwinian self-preservation,” clarifying the source contrast with mere survival of the fittest; recast eternal recurrence as the hypothesis of the identical sequence returning, rather than “reviving” a life; removed the unmatched reference to Vattimo and aligned the reception section with the source; and added missing chapters on the artistic drives and major works. This is not a full sentence-level comparison. Compared the Chapter 4 life-drive summary with the Japanese source; removed the added Darwinian “survival of the fittest” comparison."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked Spanish usage for lo apolíneo, lo dionisíaco, principio de individuación, embriaguez, coro trágico, voluntad de poder, eterno retorno, amor fati, and Übermensch."
+          "note": "Checked Spanish usage for lo apolíneo, lo dionisíaco, principio de individuación, embriaguez, coro trágico, voluntad de poder, eterno retorno, amor fati, and Übermensch. Chapter 4 terminology was checked only in the targeted passages described above; other sections remain unreviewed."
         },
         "mathematics": {
           "status": "not_applicable",
@@ -149,13 +151,14 @@
           "note": "No Markdown links are present in this edition."
         }
       },
-      "summary": "Partial AI review. Corrected two semantic distortions, removed an unmatched modern-philosopher attribution, added missing discussion of the Apollonian/Dionysian drives and eight major works, and separated reception history from the 21st-century outlook. The Spanish edition remains scope-incomplete relative to the Japanese source.",
+      "summary": "Partial AI review. Corrected two semantic distortions, removed an unmatched modern-philosopher attribution, added missing discussion of the Apollonian/Dionysian drives and eight major works, and separated reception history from the 21st-century outlook. The Spanish edition remains scope-incomplete relative to the Japanese source. Targeted Chapter 4 comparison on 2026-12-19 corrected source-alignment issues where present; this remains a partial review, not an article-complete approval.",
       "limitations": [
         "Reviewer was Codex (AI); no native Spanish editor has signed off.",
         "This was a targeted semantic and terminology pass, not a complete sentence-by-sentence comparison.",
         "The Spanish edition still omits many source sub-sections, quotations, examples, and details.",
         "Mermaid syntax and visual output were not validated.",
-        "No browser visual, assistive-technology, or deployed-page review was performed."
+        "No browser visual, assistive-technology, or deployed-page review was performed.",
+        "This update covers only targeted Chapter 4 passages and is not a full sentence-by-sentence review of the article. Chapter-level omissions outside this scope, remaining terminology, diagrams/rendering, most links, whole-site integration, and publication checks remain pending."
       ],
       "sources": [
         {
@@ -182,19 +185,19 @@
     },
     "post/friedrich-nietzsche-philosophy-nihilism-will-to-power-superman/index.fr.md": {
       "source": "post/friedrich-nietzsche-philosophy-nihilism-will-to-power-superman/index.ja.md",
-      "sourceHash": "1797146bb61bca62dc9be1c2638fd2a4e906141b71915422d1dcf73adc87d8bb",
-      "translationHash": "6e7f7b68d75ed167f635cd3926b425687e680ebdb62b6669d8e6f2a155964225",
-      "reviewedAt": "2026-12-17",
+      "sourceHash": "531cbdbadea3d630d3bcdf8d50f0734731172a8961033068e9be72770190871d",
+      "translationHash": "0973b703c928b5fae42d42906911b4afc542f370ceec2d12e571a2d2c19fb5a6",
+      "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Targeted comparison corrected “incapable of acting” to the source meaning of being unable to retaliate directly; reframed eternal recurrence from wanting to relive each second to the hypothesis that this identical life returns; removed an unsupported claim that Deleuze and Foucault denounced fascist appropriation; added source-aligned sections on Apollonian/Dionysian art and the major works, and aligned the reception and contemporary chapters. This is not a full sentence-level review."
+          "note": "Targeted comparison corrected “incapable of acting” to the source meaning of being unable to retaliate directly; reframed eternal recurrence from wanting to relive each second to the hypothesis that this identical life returns; removed an unsupported claim that Deleuze and Foucault denounced fascist appropriation; added source-aligned sections on Apollonian/Dionysian art and the major works, and aligned the reception and contemporary chapters. This is not a full sentence-level review. Compared the Chapter 4 perspectivism formulation with the Japanese source; added its unpublished-notebook provenance and the interpretive caveat."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked French terms for l’apollinien, le dionysiaque, principe d’individuation, ivresse, chœur tragique, ressentiment, volonté de puissance, éternel retour, amor fati, and Surhomme."
+          "note": "Checked French terms for l’apollinien, le dionysiaque, principe d’individuation, ivresse, chœur tragique, ressentiment, volonté de puissance, éternel retour, amor fati, and Surhomme. Chapter 4 terminology was checked only in the targeted passages described above; other sections remain unreviewed."
         },
         "mathematics": {
           "status": "not_applicable",
@@ -206,16 +209,17 @@
         },
         "links": {
           "status": "not_applicable",
-          "note": "No Markdown links are present in this edition."
+          "note": "No Markdown links are present in this edition. Added/used primary text and SEP links for this Chapter 4 scope; only these destinations were checked, and other article links remain unaudited."
         }
       },
-      "summary": "Partial AI review. Corrected three meaning issues, fixed a grammatical error in the Mermaid label, added the omitted Apollonian/Dionysian discussion and major-works guide, and aligned the reception/contemporary sections with the source. The French edition remains scope-incomplete relative to the Japanese source.",
+      "summary": "Partial AI review. Corrected three meaning issues, fixed a grammatical error in the Mermaid label, added the omitted Apollonian/Dionysian discussion and major-works guide, and aligned the reception/contemporary sections with the source. The French edition remains scope-incomplete relative to the Japanese source. Targeted Chapter 4 comparison on 2026-12-19 corrected source-alignment issues where present; this remains a partial review, not an article-complete approval.",
       "limitations": [
         "Reviewer was Codex (AI); no native French editor has signed off.",
         "This was a targeted semantic and terminology pass, not a full sentence-by-sentence comparison.",
         "The French edition still omits many source sub-sections, quotations, examples, and details.",
         "Mermaid syntax and visual output were not validated.",
-        "No browser visual, assistive-technology, or deployed-page review was performed."
+        "No browser visual, assistive-technology, or deployed-page review was performed.",
+        "This update covers only targeted Chapter 4 passages and is not a full sentence-by-sentence review of the article. Chapter-level omissions outside this scope, remaining terminology, diagrams/rendering, most links, whole-site integration, and publication checks remain pending."
       ],
       "sources": [
         {
@@ -246,19 +250,19 @@
     },
     "post/friedrich-nietzsche-philosophy-nihilism-will-to-power-superman/index.ru.md": {
       "source": "post/friedrich-nietzsche-philosophy-nihilism-will-to-power-superman/index.ja.md",
-      "sourceHash": "1797146bb61bca62dc9be1c2638fd2a4e906141b71915422d1dcf73adc87d8bb",
-      "translationHash": "138f4d066e3b9d9d095a9cd92b2e9814053fbb29875332e7d7fcd2fe1bd71d16",
-      "reviewedAt": "2026-12-17",
+      "sourceHash": "531cbdbadea3d630d3bcdf8d50f0734731172a8961033068e9be72770190871d",
+      "translationHash": "c71f18dc6f44cbfc6cfa306009d8401847733c49893d855d9ad962c289933215",
+      "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Targeted comparison corrected the master-morality description so “bad” is a secondary distinction without vindictive malice; clarified that slave-moral actors cannot retaliate directly; separated will to power from mere survival of the fittest; and described eternal recurrence as the same life returning in the same sequence. Added the omitted Apollonian/Dionysian and major-works chapters, plus aligned reception and contemporary chapters. This is not a full sentence-level review."
+          "note": "Targeted comparison corrected the master-morality description so “bad” is a secondary distinction without vindictive malice; clarified that slave-moral actors cannot retaliate directly; separated will to power from mere survival of the fittest; and described eternal recurrence as the same life returning in the same sequence. Added the omitted Apollonian/Dionysian and major-works chapters, plus aligned reception and contemporary chapters. This is not a full sentence-level review. Compared the Chapter 4 summary with the Japanese source; removed the added Darwinian “survival of the fittest” comparison."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked Russian terms for мораль господ/рабов, ресентимент, аполлоническое/дионисийское, принцип индивидуации, вечное возвращение, amor fati, and Сверхчеловек; changed “fragment 125” to the more accurate “aphorism 125” and normalized the title «Весёлая наука»."
+          "note": "Checked Russian terms for мораль господ/рабов, ресентимент, аполлоническое/дионисийское, принцип индивидуации, вечное возвращение, amor fati, and Сверхчеловек; changed “fragment 125” to the more accurate “aphorism 125” and normalized the title «Весёлая наука». Chapter 4 terminology was checked only in the targeted passages described above; other sections remain unreviewed."
         },
         "mathematics": {
           "status": "not_applicable",
@@ -273,13 +277,14 @@
           "note": "No Markdown links are present in this edition."
         }
       },
-      "summary": "Partial AI review. Corrected meaning and terminology issues, added the source topics on the two artistic drives and eight major works, and aligned reception history and the 21st-century section. The Russian edition remains scope-incomplete relative to the Japanese source.",
+      "summary": "Partial AI review. Corrected meaning and terminology issues, added the source topics on the two artistic drives and eight major works, and aligned reception history and the 21st-century section. The Russian edition remains scope-incomplete relative to the Japanese source. Targeted Chapter 4 comparison on 2026-12-19 corrected source-alignment issues where present; this remains a partial review, not an article-complete approval.",
       "limitations": [
         "Reviewer was Codex (AI); no native Russian editor has signed off.",
         "This was a targeted semantic and terminology pass, not a complete sentence-by-sentence comparison.",
         "The Russian edition still omits many source sub-sections, quotations, examples, and details.",
         "Mermaid syntax and visual output were not validated.",
-        "No browser visual, assistive-technology, or deployed-page review was performed."
+        "No browser visual, assistive-technology, or deployed-page review was performed.",
+        "This update covers only targeted Chapter 4 passages and is not a full sentence-by-sentence review of the article. Chapter-level omissions outside this scope, remaining terminology, diagrams/rendering, most links, whole-site integration, and publication checks remain pending."
       ],
       "sources": [
         {
@@ -310,19 +315,19 @@
     },
     "post/friedrich-nietzsche-philosophy-nihilism-will-to-power-superman/index.ar.md": {
       "source": "post/friedrich-nietzsche-philosophy-nihilism-will-to-power-superman/index.ja.md",
-      "sourceHash": "1797146bb61bca62dc9be1c2638fd2a4e906141b71915422d1dcf73adc87d8bb",
+      "sourceHash": "531cbdbadea3d630d3bcdf8d50f0734731172a8961033068e9be72770190871d",
       "translationHash": "5c81a7053261df3ae92caf4c2cf900cb84f57dd33050aec30c87242d64e6f8ee",
-      "reviewedAt": "2026-12-17",
+      "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Targeted comparison corrected “two centuries” to the source’s two millennia, specified Nietzsche’s extraordinary professorship before a doctoral dissertation, narrowed the slave-morality wording from general inability to act to inability to retaliate directly, corrected the “no absolute facts” paraphrase to the source claim about facts and interpretations, and clarified eternal recurrence as the same life returning in the same sequence. Added omitted sections on the two artistic drives and major works, with aligned reception and contemporary chapters. This is not a full sentence-level review."
+          "note": "Targeted comparison corrected “two centuries” to the source’s two millennia, specified Nietzsche’s extraordinary professorship before a doctoral dissertation, narrowed the slave-morality wording from general inability to act to inability to retaliate directly, corrected the “no absolute facts” paraphrase to the source claim about facts and interpretations, and clarified eternal recurrence as the same life returning in the same sequence. Added omitted sections on the two artistic drives and major works, with aligned reception and contemporary chapters. This is not a full sentence-level review. The Arabic Chapter 4 summary was not changed in this pass; sentence-level comparison remains pending."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked Arabic terms for master/slave morality, ضغينة / Ressentiment, الإرادة إلى القوة, المنظورية, النزعتين الأبولونية والديونيسية, مبدأ التفرّد, العود الأبدي, حب القدر, and الإنسان الأعلى; aligned description terminology with the body."
+          "note": "Checked Arabic terms for master/slave morality, ضغينة / Ressentiment, الإرادة إلى القوة, المنظورية, النزعتين الأبولونية والديونيسية, مبدأ التفرّد, العود الأبدي, حب القدر, and الإنسان الأعلى; aligned description terminology with the body. Chapter 4 terminology was checked only in the targeted passages described above; other sections remain unreviewed."
         },
         "mathematics": {
           "status": "not_applicable",
@@ -337,13 +342,14 @@
           "note": "No Markdown links are present in this edition."
         }
       },
-      "summary": "Partial AI review. Corrected semantic and terminology issues, added Arabic sections corresponding to source chapters 7 and 8, and aligned reception and contemporary material with chapters 9 and 10. The Arabic edition remains scope-incomplete relative to the Japanese source.",
+      "summary": "Partial AI review. Corrected semantic and terminology issues, added Arabic sections corresponding to source chapters 7 and 8, and aligned reception and contemporary material with chapters 9 and 10. The Arabic edition remains scope-incomplete relative to the Japanese source. Targeted Chapter 4 comparison on 2026-12-19 corrected source-alignment issues where present; this remains a partial review, not an article-complete approval.",
       "limitations": [
         "Reviewer was Codex (AI); no native Arabic editor has signed off.",
         "This was a targeted semantic and terminology pass, not a complete sentence-by-sentence comparison.",
         "The Arabic edition still omits many source sub-sections, quotations, examples, and details.",
         "Mermaid syntax, right-to-left rendering, and visual appearance were not checked in a browser.",
-        "No assistive-technology or deployed-page review has been performed."
+        "No assistive-technology or deployed-page review has been performed.",
+        "This update covers only targeted Chapter 4 passages and is not a full sentence-by-sentence review of the article. Chapter-level omissions outside this scope, remaining terminology, diagrams/rendering, most links, whole-site integration, and publication checks remain pending."
       ],
       "sources": [
         {
@@ -362,19 +368,19 @@
     },
     "post/friedrich-nietzsche-philosophy-nihilism-will-to-power-superman/index.hi.md": {
       "source": "post/friedrich-nietzsche-philosophy-nihilism-will-to-power-superman/index.ja.md",
-      "sourceHash": "1797146bb61bca62dc9be1c2638fd2a4e906141b71915422d1dcf73adc87d8bb",
-      "translationHash": "91c210bea7085b1d885d0e03978e9c5e753edb599d051a1d8416c56d86057f83",
-      "reviewedAt": "2026-12-17",
+      "sourceHash": "531cbdbadea3d630d3bcdf8d50f0734731172a8961033068e9be72770190871d",
+      "translationHash": "dd3dfeb35dda282a934110553936780a16c7000828c9d33f35f99d48295a328b",
+      "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Targeted comparison corrected the biography’s educational path and extraordinary professorship, narrowed “unable to act” to inability to retaliate directly, expanded will to power beyond self-improvement alone, and clarified eternal recurrence as the same sequence returning. Added the omitted Apollonian/Dionysian and major-works discussions, with reception and contemporary chapters aligned to the source. This is not a full sentence-level review."
+          "note": "Targeted comparison corrected the biography’s educational path and extraordinary professorship, narrowed “unable to act” to inability to retaliate directly, expanded will to power beyond self-improvement alone, and clarified eternal recurrence as the same sequence returning. Added the omitted Apollonian/Dionysian and major-works discussions, with reception and contemporary chapters aligned to the source. This is not a full sentence-level review. Compared the Chapter 4 summary with the Japanese source; removed the Darwinian comparison, aligned self-preservation with BGE §13, and added the unpublished-notebook context and interpretive caveat."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked Hindi terms for स्वामी/दास नैतिकता, रिसेंटिमेंट (Ressentiment), शक्ति की इच्छा, दृष्टिकोणवाद, अपोलोनियन/डायोनिसियन, व्यक्तिकरण का सिद्धांत, शाश्वत पुनरावृत्ति, अमोर फाती, and अतिमानव."
+          "note": "Checked Hindi terms for स्वामी/दास नैतिकता, रिसेंटिमेंट (Ressentiment), शक्ति की इच्छा, दृष्टिकोणवाद, अपोलोनियन/डायोनिसियन, व्यक्तिकरण का सिद्धांत, शाश्वत पुनरावृत्ति, अमोर फाती, and अतिमानव. Chapter 4 terminology was checked only in the targeted passages described above; other sections remain unreviewed."
         },
         "mathematics": {
           "status": "not_applicable",
@@ -386,16 +392,17 @@
         },
         "links": {
           "status": "not_applicable",
-          "note": "No Markdown links are present in this edition."
+          "note": "No Markdown links are present in this edition. Added/used primary text and SEP links for this Chapter 4 scope; only these destinations were checked, and other article links remain unaudited."
         }
       },
-      "summary": "Partial AI review. Corrected meaning and terminology, added Hindi sections corresponding to source chapters 7 and 8, and aligned reception and contemporary topics with chapters 9 and 10. The Hindi edition remains scope-incomplete relative to the Japanese source.",
+      "summary": "Partial AI review. Corrected meaning and terminology, added Hindi sections corresponding to source chapters 7 and 8, and aligned reception and contemporary topics with chapters 9 and 10. The Hindi edition remains scope-incomplete relative to the Japanese source. Targeted Chapter 4 comparison on 2026-12-19 corrected source-alignment issues where present; this remains a partial review, not an article-complete approval.",
       "limitations": [
         "Reviewer was Codex (AI); no native Hindi editor has signed off.",
         "This was a targeted semantic and terminology pass, not a complete sentence-by-sentence comparison.",
         "The Hindi edition still omits many source sub-sections, quotations, examples, and details.",
         "Mermaid syntax and visual output were not validated.",
-        "No browser visual, assistive-technology, or deployed-page review was performed."
+        "No browser visual, assistive-technology, or deployed-page review was performed.",
+        "This update covers only targeted Chapter 4 passages and is not a full sentence-by-sentence review of the article. Chapter-level omissions outside this scope, remaining terminology, diagrams/rendering, most links, whole-site integration, and publication checks remain pending."
       ],
       "sources": [
         {
@@ -426,19 +433,19 @@
     },
     "post/friedrich-nietzsche-philosophy-nihilism-will-to-power-superman/index.id.md": {
       "source": "post/friedrich-nietzsche-philosophy-nihilism-will-to-power-superman/index.ja.md",
-      "sourceHash": "1797146bb61bca62dc9be1c2638fd2a4e906141b71915422d1dcf73adc87d8bb",
-      "translationHash": "8dcd4e4ee571efb1e682188cb1489e98dbecbc19e9922dacdc129f8e13557e74",
-      "reviewedAt": "2026-12-17",
+      "sourceHash": "531cbdbadea3d630d3bcdf8d50f0734731172a8961033068e9be72770190871d",
+      "translationHash": "5cf747b5cb1eb9525f3688a5916a6855682059994be53f50ed097a8247f64f8b",
+      "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Targeted comparison corrected the implication that the oppressed are generally unable to act, specifying their inability to retaliate directly; clarified eternal recurrence as the identical life returning in the same sequence; and added the omitted Apollonian/Dionysian and major-works sections with source-aligned reception and contemporary chapters. This is not a full sentence-level review."
+          "note": "Targeted comparison corrected the implication that the oppressed are generally unable to act, specifying their inability to retaliate directly; clarified eternal recurrence as the identical life returning in the same sequence; and added the omitted Apollonian/Dionysian and major-works sections with source-aligned reception and contemporary chapters. This is not a full sentence-level review. Compared the Chapter 4 perspectivism formulation with the Japanese source; added its unpublished-notebook provenance and the interpretive caveat."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked Indonesian terms for moralitas tuan/budak, Ressentiment, kehendak untuk berkuasa, perspektivisme, Apollonian/Dionysian, prinsip individuasi, pengulangan abadi, amor fati, and Übermensch."
+          "note": "Checked Indonesian terms for moralitas tuan/budak, Ressentiment, kehendak untuk berkuasa, perspektivisme, Apollonian/Dionysian, prinsip individuasi, pengulangan abadi, amor fati, and Übermensch. Chapter 4 terminology was checked only in the targeted passages described above; other sections remain unreviewed."
         },
         "mathematics": {
           "status": "not_applicable",
@@ -450,16 +457,17 @@
         },
         "links": {
           "status": "not_applicable",
-          "note": "No Markdown links are present in this edition."
+          "note": "No Markdown links are present in this edition. Added/used primary text and SEP links for this Chapter 4 scope; only these destinations were checked, and other article links remain unaudited."
         }
       },
-      "summary": "Partial AI review. Corrected meaning and terminology, added Indonesian sections corresponding to source chapters 7 and 8, and aligned reception and contemporary topics with chapters 9 and 10. The Indonesian edition remains scope-incomplete relative to the Japanese source.",
+      "summary": "Partial AI review. Corrected meaning and terminology, added Indonesian sections corresponding to source chapters 7 and 8, and aligned reception and contemporary topics with chapters 9 and 10. The Indonesian edition remains scope-incomplete relative to the Japanese source. Targeted Chapter 4 comparison on 2026-12-19 corrected source-alignment issues where present; this remains a partial review, not an article-complete approval.",
       "limitations": [
         "Reviewer was Codex (AI); no native Indonesian editor has signed off.",
         "This was a targeted semantic and terminology pass, not a complete sentence-by-sentence comparison.",
         "The Indonesian edition still omits many source sub-sections, quotations, examples, and details.",
         "Mermaid syntax and visual output were not validated.",
-        "No browser visual, assistive-technology, or deployed-page review was performed."
+        "No browser visual, assistive-technology, or deployed-page review was performed.",
+        "This update covers only targeted Chapter 4 passages and is not a full sentence-by-sentence review of the article. Chapter-level omissions outside this scope, remaining terminology, diagrams/rendering, most links, whole-site integration, and publication checks remain pending."
       ],
       "sources": [
         {
@@ -490,19 +498,19 @@
     },
     "post/friedrich-nietzsche-philosophy-nihilism-will-to-power-superman/index.ko.md": {
       "source": "post/friedrich-nietzsche-philosophy-nihilism-will-to-power-superman/index.ja.md",
-      "sourceHash": "1797146bb61bca62dc9be1c2638fd2a4e906141b71915422d1dcf73adc87d8bb",
-      "translationHash": "a5bf83d46a4df44679e1875e236b6e93a87110188f13149b9e5e7572e714d8b6",
-      "reviewedAt": "2026-12-17",
+      "sourceHash": "531cbdbadea3d630d3bcdf8d50f0734731172a8961033068e9be72770190871d",
+      "translationHash": "e32ab00b22098ff9fd49b3fb033b871483a9693770c44d5cc9ebd7726a0f3e2a",
+      "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Targeted comparison corrected the recurrence passage to specify that the same life returns in the same sequence and added the omitted Apollonian/Dionysian and major-works chapters, plus source-aligned reception and contemporary chapters. The will-to-power and perspectivism summary was also checked. This is not a full sentence-level comparison."
+          "note": "Targeted comparison corrected the recurrence passage to specify that the same life returns in the same sequence and added the omitted Apollonian/Dionysian and major-works chapters, plus source-aligned reception and contemporary chapters. The will-to-power and perspectivism summary was also checked. This is not a full sentence-level comparison. Compared the Chapter 4 summary with the Japanese source; removed the Darwinian comparison, aligned self-preservation with BGE §13, and added the unpublished-notebook context and interpretive caveat."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked Korean terminology for 힘에의 의지, 원근법주의, 르상티망, 아폴론적인 것/디오니소스적인 것, 개별화의 원리, 영원회귀, 아모르 파티, and 위버멘쉬; maintained the established Korean titles for Nietzsche’s major books."
+          "note": "Checked Korean terminology for 힘에의 의지, 원근법주의, 르상티망, 아폴론적인 것/디오니소스적인 것, 개별화의 원리, 영원회귀, 아모르 파티, and 위버멘쉬; maintained the established Korean titles for Nietzsche’s major books. Chapter 4 terminology was checked only in the targeted passages described above; other sections remain unreviewed."
         },
         "mathematics": {
           "status": "not_applicable",
@@ -514,16 +522,17 @@
         },
         "links": {
           "status": "not_applicable",
-          "note": "No Markdown links are present in this edition."
+          "note": "No Markdown links are present in this edition. Added/used primary text and SEP links for this Chapter 4 scope; only these destinations were checked, and other article links remain unaudited."
         }
       },
-      "summary": "Partial AI review. Clarified eternal recurrence and added the missing artistic, major-works, reception, and contemporary sections. The Korean edition remains scope-incomplete relative to the Japanese source.",
+      "summary": "Partial AI review. Clarified eternal recurrence and added the missing artistic, major-works, reception, and contemporary sections. The Korean edition remains scope-incomplete relative to the Japanese source. Targeted Chapter 4 comparison on 2026-12-19 corrected source-alignment issues where present; this remains a partial review, not an article-complete approval.",
       "limitations": [
         "Reviewer was Codex (AI); no native Korean editor has signed off.",
         "This was a targeted semantic and terminology comparison, not a full sentence-by-sentence review.",
         "The Korean edition still omits many source sub-sections, quotations, examples, and details.",
         "Mermaid syntax and visual rendering were not validated.",
-        "No browser visual, assistive-technology, or deployed-page review was performed."
+        "No browser visual, assistive-technology, or deployed-page review was performed.",
+        "This update covers only targeted Chapter 4 passages and is not a full sentence-by-sentence review of the article. Chapter-level omissions outside this scope, remaining terminology, diagrams/rendering, most links, whole-site integration, and publication checks remain pending."
       ],
       "sources": [
         {
@@ -554,19 +563,19 @@
     },
     "post/friedrich-nietzsche-philosophy-nihilism-will-to-power-superman/index.pt.md": {
       "source": "post/friedrich-nietzsche-philosophy-nihilism-will-to-power-superman/index.ja.md",
-      "sourceHash": "1797146bb61bca62dc9be1c2638fd2a4e906141b71915422d1dcf73adc87d8bb",
-      "translationHash": "e99466299e39d385e20a1412e3c638b1322665dff05ee685b7894204304c87ff",
-      "reviewedAt": "2026-12-18",
+      "sourceHash": "531cbdbadea3d630d3bcdf8d50f0734731172a8961033068e9be72770190871d",
+      "translationHash": "358b64743591d1f900604c0eb2bda54b10547ff741735251360eb07295078a85",
+      "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Targeted comparison corrected the introduction’s overly strong claim that universal ideals were born of ressentiment; clarified that slave morality concerns inability to retaliate directly; distinguished will to power from Darwinian mere survival; and specified eternal recurrence of the same life in the same sequence. Added source-aligned sections on the Apollonian/Dionysian drives, eight major works, reception, and contemporary interpretations. This is not a full sentence-by-sentence review."
+          "note": "Targeted comparison corrected the introduction’s overly strong claim that universal ideals were born of ressentiment; clarified that slave morality concerns inability to retaliate directly; distinguished will to power from Darwinian mere survival; and specified eternal recurrence of the same life in the same sequence. Added source-aligned sections on the Apollonian/Dionysian drives, eight major works, reception, and contemporary interpretations. This is not a full sentence-by-sentence review. Compared the Chapter 4 summary with the Japanese source; removed the Darwinian comparison, aligned self-preservation with BGE §13, and added the unpublished-notebook context and interpretive caveat."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked the revised sections and key terms for apolíneo/dionisíaco, princípio de individuação, ressentiment, moral de senhores/escravos, vontade de poder, eterno retorno do mesmo, amor fati, perspectivismo, and Além-do-Homem. Other phrasing remains unreviewed."
+          "note": "Checked the revised sections and key terms for apolíneo/dionisíaco, princípio de individuação, ressentiment, moral de senhores/escravos, vontade de poder, eterno retorno do mesmo, amor fati, perspectivismo, and Além-do-Homem. Other phrasing remains unreviewed. Chapter 4 terminology was checked only in the targeted passages described above; other sections remain unreviewed."
         },
         "mathematics": {
           "status": "not_applicable",
@@ -578,16 +587,17 @@
         },
         "links": {
           "status": "not_applicable",
-          "note": "No Markdown links occur in the Portuguese edition."
+          "note": "No Markdown links occur in the Portuguese edition. Added/used primary text and SEP links for this Chapter 4 scope; only these destinations were checked, and other article links remain unaudited."
         }
       },
-      "summary": "Partial AI review. Corrected targeted semantic issues and added material corresponding to Japanese chapters 7–10. The Portuguese edition remains scope-incomplete: it is abridged, not every sentence and subsection was compared, and the Mermaid diagram was not rendered.",
+      "summary": "Partial AI review. Corrected targeted semantic issues and added material corresponding to Japanese chapters 7–10. The Portuguese edition remains scope-incomplete: it is abridged, not every sentence and subsection was compared, and the Mermaid diagram was not rendered. Targeted Chapter 4 comparison on 2026-12-19 corrected source-alignment issues where present; this remains a partial review, not an article-complete approval.",
       "limitations": [
         "Reviewer was Codex (AI); no native Portuguese editor has signed off.",
         "This was a targeted semantic, terminology, and structural comparison, not a complete sentence-by-sentence review.",
         "The Portuguese edition still omits source sub-sections, quotations, examples, and detail.",
         "Mermaid syntax and visual output were not validated.",
-        "No browser visual, assistive-technology, or deployed-page review was performed."
+        "No browser visual, assistive-technology, or deployed-page review was performed.",
+        "This update covers only targeted Chapter 4 passages and is not a full sentence-by-sentence review of the article. Chapter-level omissions outside this scope, remaining terminology, diagrams/rendering, most links, whole-site integration, and publication checks remain pending."
       ],
       "sources": [
         {
@@ -618,19 +628,19 @@
     },
     "post/friedrich-nietzsche-philosophy-nihilism-will-to-power-superman/index.zh-cn.md": {
       "source": "post/friedrich-nietzsche-philosophy-nihilism-will-to-power-superman/index.ja.md",
-      "sourceHash": "1797146bb61bca62dc9be1c2638fd2a4e906141b71915422d1dcf73adc87d8bb",
-      "translationHash": "64f6b75d250cba78fee914db7df41963e035726ee2aa754e1df0b4b8a2916ac1",
-      "reviewedAt": "2026-12-18",
+      "sourceHash": "531cbdbadea3d630d3bcdf8d50f0734731172a8961033068e9be72770190871d",
+      "translationHash": "f9734d4330644bfdce79a860f4f46caf51639273cf18dbae11dfd5472be0d1d8",
+      "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Targeted comparison corrected the overly broad claim that Nietzsche reduced transcendent values to psychological consolation, clarified that master/slave morality concerns inability to retaliate directly, and changed “founded perspectivism” to a more cautious account. Eternal recurrence already specified the same sequence. Added source-aligned sections on the Apollonian/Dionysian drives, major books, reception, and contemporary interpretation. This is not a full sentence-by-sentence review."
+          "note": "Targeted comparison corrected the overly broad claim that Nietzsche reduced transcendent values to psychological consolation, clarified that master/slave morality concerns inability to retaliate directly, and changed “founded perspectivism” to a more cautious account. Eternal recurrence already specified the same sequence. Added source-aligned sections on the Apollonian/Dionysian drives, major books, reception, and contemporary interpretation. This is not a full sentence-by-sentence review. Compared the Chapter 4 summary with the Japanese source; corrected the BGE §13 self-preservation quotation and added the unpublished-notebook provenance and interpretive caveat."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked revised wording for ressentiment, master/slave morality, will to power, perspectivism, eternal recurrence, Amor fati, Apollonian/Dionysian drives, and Übermensch. Other phrasing remains unreviewed."
+          "note": "Checked revised wording for ressentiment, master/slave morality, will to power, perspectivism, eternal recurrence, Amor fati, Apollonian/Dionysian drives, and Übermensch. Other phrasing remains unreviewed. Chapter 4 terminology was checked only in the targeted passages described above; other sections remain unreviewed."
         },
         "mathematics": {
           "status": "not_applicable",
@@ -642,16 +652,17 @@
         },
         "links": {
           "status": "not_applicable",
-          "note": "No Markdown links occur in the Simplified Chinese edition."
+          "note": "No Markdown links occur in the Simplified Chinese edition. Added/used primary text and SEP links for this Chapter 4 scope; only these destinations were checked, and other article links remain unaudited."
         }
       },
-      "summary": "Partial AI review. Corrected targeted semantic issues and added source-aligned chapters 7–10. The Simplified Chinese edition remains scope-incomplete: it is abridged, most sections were not compared sentence by sentence, and the Mermaid diagram was not rendered.",
+      "summary": "Partial AI review. Corrected targeted semantic issues and added source-aligned chapters 7–10. The Simplified Chinese edition remains scope-incomplete: it is abridged, most sections were not compared sentence by sentence, and the Mermaid diagram was not rendered. Targeted Chapter 4 comparison on 2026-12-19 corrected source-alignment issues where present; this remains a partial review, not an article-complete approval.",
       "limitations": [
         "Reviewer was Codex (AI); no native Simplified Chinese editor has signed off.",
         "This was a targeted semantic, terminology, and structural comparison, not a complete sentence-by-sentence review.",
         "The edition still omits many source sub-sections, quotations, examples, and details.",
         "Mermaid syntax and visual output were not validated.",
-        "No browser visual, assistive-technology, or deployed-page review was performed."
+        "No browser visual, assistive-technology, or deployed-page review was performed.",
+        "This update covers only targeted Chapter 4 passages and is not a full sentence-by-sentence review of the article. Chapter-level omissions outside this scope, remaining terminology, diagrams/rendering, most links, whole-site integration, and publication checks remain pending."
       ],
       "sources": [
         {
@@ -682,19 +693,19 @@
     },
     "post/friedrich-nietzsche-philosophy-nihilism-will-to-power-superman/index.zh-tw.md": {
       "source": "post/friedrich-nietzsche-philosophy-nihilism-will-to-power-superman/index.ja.md",
-      "sourceHash": "1797146bb61bca62dc9be1c2638fd2a4e906141b71915422d1dcf73adc87d8bb",
-      "translationHash": "1a0cac9a313e940fa9d55f0b69db00d08f168150eb30fc6bb0b0e5b6c4e17c6d",
-      "reviewedAt": "2026-12-18",
+      "sourceHash": "531cbdbadea3d630d3bcdf8d50f0734731172a8961033068e9be72770190871d",
+      "translationHash": "1fc753f6e7ea8b847e2d3c49636e87634a89a230b8aeb0aa844ccb1372b216b3",
+      "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Targeted comparison clarified Nietzsche’s self-descriptions as “fate” and “dynamite” rather than conflating them, narrowed the claim about transcendent values, specified inability to retaliate directly in slave morality, and changed “founded perspectivism” to a cautious description. Eternal recurrence already specified the same sequence. Added source-aligned sections on Apollonian/Dionysian drives, major works, reception, and contemporary debate. This is not a full sentence-by-sentence review."
+          "note": "Targeted comparison clarified Nietzsche’s self-descriptions as “fate” and “dynamite” rather than conflating them, narrowed the claim about transcendent values, specified inability to retaliate directly in slave morality, and changed “founded perspectivism” to a cautious description. Eternal recurrence already specified the same sequence. Added source-aligned sections on Apollonian/Dionysian drives, major works, reception, and contemporary debate. This is not a full sentence-by-sentence review. Compared the Chapter 4 summary with the Japanese source; corrected the BGE §13 self-preservation quotation and added the unpublished-notebook provenance and interpretive caveat."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked revised terms for 怨恨, 主人道德／奴隸道德, 權力意志, 視角主義, 永恆輪迴, 命運之愛, 阿波羅／狄俄尼索斯精神, and 超人. Other phrasing remains unreviewed."
+          "note": "Checked revised terms for 怨恨, 主人道德／奴隸道德, 權力意志, 視角主義, 永恆輪迴, 命運之愛, 阿波羅／狄俄尼索斯精神, and 超人. Other phrasing remains unreviewed. Chapter 4 terminology was checked only in the targeted passages described above; other sections remain unreviewed."
         },
         "mathematics": {
           "status": "not_applicable",
@@ -706,16 +717,17 @@
         },
         "links": {
           "status": "not_applicable",
-          "note": "No Markdown links occur in the Traditional Chinese edition."
+          "note": "No Markdown links occur in the Traditional Chinese edition. Added/used primary text and SEP links for this Chapter 4 scope; only these destinations were checked, and other article links remain unaudited."
         }
       },
-      "summary": "Partial AI review. Corrected targeted semantic issues and added source-aligned chapters 7–10. The Traditional Chinese edition remains scope-incomplete: it is abridged, most sections were not compared sentence by sentence, and the Mermaid diagram was not rendered.",
+      "summary": "Partial AI review. Corrected targeted semantic issues and added source-aligned chapters 7–10. The Traditional Chinese edition remains scope-incomplete: it is abridged, most sections were not compared sentence by sentence, and the Mermaid diagram was not rendered. Targeted Chapter 4 comparison on 2026-12-19 corrected source-alignment issues where present; this remains a partial review, not an article-complete approval.",
       "limitations": [
         "Reviewer was Codex (AI); no native Traditional Chinese editor has signed off.",
         "This was a targeted semantic, terminology, and structural comparison, not a complete sentence-by-sentence review.",
         "The edition still omits many source sub-sections, quotations, examples, and details.",
         "Mermaid syntax and visual output were not validated.",
-        "No browser visual, assistive-technology, or deployed-page review was performed."
+        "No browser visual, assistive-technology, or deployed-page review was performed.",
+        "This update covers only targeted Chapter 4 passages and is not a full sentence-by-sentence review of the article. Chapter-level omissions outside this scope, remaining terminology, diagrams/rendering, most links, whole-site integration, and publication checks remain pending."
       ],
       "sources": [
         {

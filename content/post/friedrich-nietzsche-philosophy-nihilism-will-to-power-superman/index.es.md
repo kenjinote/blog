@@ -51,7 +51,7 @@ Nietzsche investiga el origen terrenal y psicológico de las valoraciones morale
 - **Moral de esclavos (Bueno y Malvado)**: Impulsada por el **resentimiento**. Los débiles, incapaces de rebelarse en la acción real, califican primero al fuerte de «malvado» y, por antítesis reactiva, ensalzan su propia impotencia y sumisión como virtudes santas.
 
 ## 4. La voluntad de poder y el perspectivismo
-La esencia de la vida no consiste en la mera autoconservación ni se reduce a la «supervivencia del más apto». Nietzsche propone la **voluntad de poder (Wille zur Macht)**: el impulso de desplegar la propia fuerza, superar resistencias y sublimar las pasiones en creación artística y espiritual. En el plano del conocimiento, el **perspectivismo** cuestiona la idea de una mirada absolutamente neutral: toda interpretación parte de una perspectiva.
+Nietzsche sostiene que la vida no se reduce a la autoconservación: propone la **voluntad de poder (Wille zur Macht)**, el impulso de desplegar la propia fuerza, superar resistencias y sublimar las pasiones en creación artística y espiritual. En el plano del conocimiento, el **perspectivismo** cuestiona la idea de una mirada absolutamente neutral: toda interpretación parte de una perspectiva.
 
 ## 5. El eterno retorno y el Amor Fati
 La revelación de Sils-Maria plantea el **eterno retorno de lo idéntico**: la hipótesis de que esta misma vida, con cada dolor, alegría y acontecimiento en idéntica sucesión, volvería innumerables veces. Esta prueba extrema de la existencia halla su respuesta en el **amor fati**: amar el propio destino sin desear que nada sea distinto, ni hacia delante ni hacia atrás, por toda la eternidad.

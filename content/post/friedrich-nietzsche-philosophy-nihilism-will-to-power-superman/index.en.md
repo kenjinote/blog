@@ -116,14 +116,14 @@ When primitive instincts of cruelty and aggression were curbed by the rise of st
 ## Chapter 4: The Will to Power (Wille zur Macht)
 
 ### 4.1 Beyond Schopenhauer's Self-Preservation
-Rejecting Schopenhauer's passive "Will to Live" and Darwin's mere "survival of the fittest," Nietzsche insisted that life's primal drive is not self-preservation, but self-expansion and overcoming resistance:
+While Schopenhauer's concept of a "Will to Live" influenced Nietzsche's early thought, Nietzsche later cautioned against treating self-preservation as the cardinal drive of an organism. In *Beyond Good and Evil* §13, he wrote ([text of §13](https://www.gutenberg.org/files/4363/4363-h/4363-h.htm)):
 > "A living thing seeks above all to discharge its strength—life itself is Will to Power; self-preservation is only one of the indirect and most frequent results."
 
 ### 4.2 Spiritualized Power vs. Coarse Brutality
 Contrary to vulgar fascist distortions, Nietzsche regarded physical violence as the lowest, most defective expression of power. True mastery is internal: the aesthetic shaping of chaotic passions into sublime creative achievements (Sublimation / *Sublimierung*). Goethe, Beethoven, and Shakespeare embody the highest Will to Power.
 
 ### 4.3 Perspectivism: The Epistemological Revolution
-Nietzsche abolished the metaphysical illusion of absolute objective truth: "There are no facts, only interpretations." Knowledge is always perspectival—an interpretive schema forged by a specific organism to enhance its vitality and command over reality.
+Nietzsche's perspectivism challenges the idea of an absolute, view-from-nowhere account of knowledge. One often-quoted formulation—"There are no facts, only interpretations"—appears in his 1880s notebooks, not in a published treatise. How much interpretive priority to give the notebooks over published works is debated; the line alone does not show that all interpretations are equally well supported ([SEP: Nietzsche’s Life and Works](https://plato.stanford.edu/archives/spr2024/entries/nietzsche-life-works/)). For Nietzsche, knowledge is perspectival: a living form interprets from its own standpoint and interests.
 
 ## Chapter 5: The Eternal Recurrence and Amor Fati
 

@@ -55,10 +55,10 @@ In *Zur Genealogie der Moral* (1887) untersucht Nietzsche die psychologische Ent
 - **Sklavenmoral (Gut und Böse)**: Entsteht aus dem giftigen **Ressentiment** der Unterdrückten. Weil sie sich nicht unmittelbar durch eine Tat rächen können, stempeln sie den starken Herren zuerst zum „Bösen“ ab und werten anschließend eigene Eigenschaften wie Demut und Wehrlosigkeit reaktiv zu moralischem „Gut“ um.
 
 ## 4. Der Wille zur Macht und der Perspektivismus
-Gegen Schopenhauers bloße Selbsterhaltung setzt Nietzsche den **Willen zur Macht**:
+In *Jenseits von Gut und Böse* §13 wendet sich Nietzsche dagegen, Selbsterhaltung als grundlegenden Trieb des Organismus anzusehen; sie sei vielmehr eine indirekte und häufige Folge des Lebens ([Originaltext §13](https://www.gutenberg.org/files/4363/4363-h/4363-h.htm)).
 > „Alles Leben ist Wille zur Macht.“
 
-Damit meint Nietzsche keine rohe physische Gewaltherrschaft, sondern die Selbstüberwindung und Sublimierung der Triebe zur geistigen und künstlerischen Vollendung. Erkenntnistheoretisch mündet dies im **Perspektivismus**: Es gibt keine Tatsachen an sich, sondern nur Interpretationen aus der Perspektive eines bestimmten Lebenswillens.
+Damit meint Nietzsche keine rohe physische Gewaltherrschaft, sondern die Selbstüberwindung und Sublimierung der Triebe zur geistigen und künstlerischen Vollendung. Erkenntnistheoretisch wird der **Perspektivismus** oft mit der Formel „Es gibt keine Tatsachen, nur Interpretationen“ verbunden. Sie stammt aus Nietzsches unveröffentlichten Notizbüchern der 1880er Jahre, nicht aus einem veröffentlichten Werk. Welchen interpretativen Vorrang diese Notizen gegenüber den veröffentlichten Schriften haben, ist umstritten; die Formel allein besagt nicht, dass alle Interpretationen gleich gut begründet sind ([SEP: Nietzsche’s Life and Works](https://plato.stanford.edu/archives/spr2024/entries/nietzsche-life-works/)).
 
 ## 5. Die Ewige Wiederkunft und Amor Fati
 In Sils-Maria erlebte Nietzsche den Gedanken der **ewigen Wiederkunft des Gleichen**: dass dieses Leben mit all seinen Freuden und Qualen unendlich oft identisch wiederkehren müsse. Dieser Gedanke dient als härtester Prüfstein der Existenz. Wer ihn jubelnd bejahen kann, erreicht die Haltung des **Amor Fati** (Liebe zum Schicksal): nichts anders haben zu wollen, vorwärts nicht, rückwärts nicht, in alle Ewigkeit.
