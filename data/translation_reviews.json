@@ -32283,11 +32283,10 @@
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "sourceHash": "d11713e6a131913d3d536372bfeb5c0ac64071b0c45e243765d535c419c37d25",
-      "translationHash": "a92041fd2d9e98a5b35f565f0105f6dee2ccf79333b773c66907138ef61dca2b",
+      "translationHash": "faac78291a9e825082c01a4f37ffb1beb6ab020f3dfe32b65d67494edf6a26f1",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/galois/review.json",
-      "evidenceHash": "3dc3a321c29fd2b808785e790e2f21ccf07fca7d65ea5351ed50bb8a310607c9",
-      "scopeIncomplete": true
+      "evidenceHash": "9b7e3e93bfbd51e79e474f262ebf8e888f904eadefc8faa56623b9da06f32833"
     },
     "post/galois/index.pt.md": {
       "source": "post/galois/index.md",

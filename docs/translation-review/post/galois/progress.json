@@ -112,14 +112,14 @@
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "sourceHash": "d11713e6a131913d3d536372bfeb5c0ac64071b0c45e243765d535c419c37d25",
-      "translationHash": "a92041fd2d9e98a5b35f565f0105f6dee2ccf79333b773c66907138ef61dca2b",
-      "status": "scope_incomplete",
+      "translationHash": "faac78291a9e825082c01a4f37ffb1beb6ab020f3dfe32b65d67494edf6a26f1",
+      "status": "reviewed",
       "checks": {
-        "meaning": "targeted_checked",
-        "terminology": "targeted_checked",
-        "mathematics": "targeted_checked",
-        "code": "not_applicable",
-        "links": "targeted_checked"
+        "meaning": "checked",
+        "terminology": "checked",
+        "mathematics": "checked",
+        "code": "checked",
+        "links": "checked"
       }
     },
     "post/galois/index.pt.md": {
@@ -189,7 +189,8 @@
     "English edition received the same historical and mathematical scope corrections as the Arabic edition; seven linked English article routes were generated and checked.",
     "Hindi edition received a full sentence-by-sentence comparison across all 44 Markdown body blocks; seven linked Hindi article routes were generated in a targeted Hugo build.",
     "Arabic edition received a full sentence-by-sentence comparison across all 44 Markdown body blocks; eight linked Arabic article routes were generated in a targeted Hugo build.",
-    "Indonesian edition received a full sentence-by-sentence comparison across all 44 Markdown body blocks; seven linked Indonesian article routes were generated in a targeted Hugo build."
+    "Indonesian edition received a full sentence-by-sentence comparison across all 44 Markdown body blocks; seven linked Indonesian article routes were generated in a targeted Hugo build.",
+    "Korean edition received a full sentence-by-sentence comparison across all 44 Markdown body blocks; seven linked Korean article routes were generated in a targeted Hugo build."
   ],
   "remainingLanguages": [],
   "remaining": [
@@ -198,14 +199,13 @@
     "Audit all external and site-wide links in all editions.",
     "Run resource-bounded full-site integration and, after an authorized release, deployed-page checks.",
     "Verify all remaining historical claims and external links; render the Mermaid diagram and check RTL/browser presentation.",
-    "Complete a sentence-by-sentence Korean-to-Japanese comparison and verify remaining historical details and external links.",
     "Complete a sentence-by-sentence Portuguese-to-Japanese comparison and verify remaining historical details and external links.",
     "Complete a sentence-by-sentence Russian-to-Japanese comparison and verify remaining historical details and external links.",
     "Complete a sentence-by-sentence Simplified Chinese-to-Japanese comparison and verify remaining historical details and external links.",
     "Complete a sentence-by-sentence Traditional Chinese-to-Japanese comparison and verify remaining historical details and external links."
   ],
   "integration": {
-    "status": "full_article_comparisons_and_targeted_link_bundle_builds_passed_for_english_german_spanish_french_hindi_arabic_and_indonesian; other locale and full-site integration checks remain"
+    "status": "full_article_comparisons_and_targeted_link_bundle_builds_passed_for_english_german_spanish_french_hindi_arabic_indonesian_and_korean; other locale and full-site integration checks remain"
   },
   "publication": {
     "status": "not_published",

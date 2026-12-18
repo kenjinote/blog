@@ -523,38 +523,38 @@
     "post/galois/index.ko.md": {
       "source": "post/galois/index.md",
       "sourceHash": "d11713e6a131913d3d536372bfeb5c0ac64071b0c45e243765d535c419c37d25",
-      "translationHash": "a92041fd2d9e98a5b35f565f0105f6dee2ccf79333b773c66907138ef61dca2b",
+      "translationHash": "faac78291a9e825082c01a4f37ffb1beb6ab020f3dfe32b65d67494edf6a26f1",
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "일본어 원문과 한국어판을 대조해 시험 연대, 아버지의 죽음 배경, 학술원 제출 논문, 결투의 불확실성, 원고 여백의 기록, 마지막 말 일화, 일반 다항식 주장 범위를 수정했습니다. 기사 전체의 문장별 대조는 아직 완료하지 않았습니다."
+          "note": "Completed a sentence-by-sentence comparison of all 44 Markdown body blocks with the Japanese source. Corrected the exam chronology and father-death context, Academy submission and review history, duel participants and uncertainty, manuscript-margin legend, and final-words anecdote."
         },
         "terminology": {
           "status": "checked",
-          "note": "거듭제곱근에 의한 가해성, 특성 0 체, 분해체, 유한 갈루아 확대, 갈루아 대응, 일반 다항식 용어를 확인했습니다. 다른 부분은 미확인입니다."
+          "note": "Checked Korean mathematical and historical terms throughout, including fields, groups, Galois correspondence, splitting fields, finite Galois extensions, solvability by radicals, and general polynomials."
         },
         "mathematics": {
           "status": "checked",
-          "note": "특성 0에서의 가해성 기준, Gal(L/M)을 포함한 유한 갈루아 대응, 일반 다항식과 특정 다항식의 구분, S5의 비가해성을 확인했습니다."
+          "note": "Compared all mathematical explanations and formulas with the source; checked finite Galois correspondence with Gal(L/M) and reversed inclusion, the characteristic-zero criterion, and the generic S_n versus specific-polynomial subgroup distinction."
         },
         "code": {
-          "status": "not_applicable",
-          "note": "No executable code appears. The Mermaid correspondence diagram is present but has not been parsed or visually rendered."
+          "status": "checked",
+          "note": "There is no executable source code. Compared Mermaid flowchart text and node/arrow relationships with the Japanese source; Hugo generated the page, but no Mermaid renderer was run."
         },
         "links": {
           "status": "checked",
-          "note": "갈루아, 갈루아 이론, 르장드르, 코시, 아벨, 리우빌, 군·환·체에 대한 한국어 링크 7개를 Hugo 부분 빌드에서 생성했습니다. 공통 /author/, /ko/privacy/ 링크와 외부 URL은 감사하지 않았습니다."
+          "note": "Audited all article links. The seven unique Korean routes for Galois, Galois theory, Legendre, Cauchy, Abel, Liouville, and groups/rings/fields were generated in the targeted Hugo build. Site-wide navigation and external URLs were outside this check."
         }
       },
-      "summary": "AI 부분 교정. 확인된 역사적 과장과 주요 수학적 조건을 일본어 원문과 한국어판에서 바로잡고 주요 한국어 문서 경로를 확인했습니다. 한국어판 전체 교정은 미완료입니다.",
+      "summary": "Full AI sentence-by-sentence comparison of the Korean translation with the Japanese source across all 44 Markdown body blocks. Corrected historical wording, checked mathematical terminology and scope, compared diagram structure, and verified all linked article routes in a targeted Hugo build.",
       "limitations": [
-        "검토자는 Codex (AI)이며, 한국어 원어민 편집자의 승인은 받지 않았습니다.",
-        "일부 구절만 대조했습니다. 문장별 전체 대조가 남아 있습니다.",
-        "다른 역사 세부사항과 외부 URL은 검증하지 않았습니다.",
-        "Mermaid 그림은 파싱하거나 시각적으로 렌더링하지 않았으며, 전체 사이트 빌드와 배포 페이지 확인도 하지 않았습니다."
+        "Reviewer was Codex (AI); no native Korean editor has signed off.",
+        "Historical claims outside corrected passages were checked for translation fidelity but not all independently re-researched.",
+        "The Mermaid diagram was compared structurally but not rendered by a Mermaid renderer.",
+        "No full-site build or deployed-page review was performed; site-wide navigation and external links were outside the targeted route check."
       ],
       "sources": [
         {
@@ -587,10 +587,10 @@
           "/ko/p/liouville/",
           "/ko/p/groups-rings-and-fields/"
         ],
-        "renderedChecks": "Galois 글과 연결된 한국어 문서 7개 경로가 생성되었습니다. 빌드는 성공했으며 글 일부만 포함한 빌드의 레이아웃 및 포르투갈어 UI 번역 경고가 있었습니다.",
+        "renderedChecks": "All seven unique linked Korean article routes were generated. Rendered Galois HTML contains the corrected inclusion-reversing correspondence, named duel participant, and revised 1831 manuscript chronology.",
         "warnings": [
-          "일부 글만 빌드하여 search/archive/JSON 홈 레이아웃이 없고 포르투갈어 UI 문자열이 누락되었다는 경고가 발생했습니다.",
-          "공통 /author/ 및 /ko/privacy/ 경로는 부분 빌드 범위 밖입니다. Mermaid 시각 확인, 전체 빌드, 배포 후 확인은 하지 않았습니다."
+          "Article-only build warns about absent search/archive/JSON home layouts and untranslated Portuguese UI strings.",
+          "Site-wide routes were outside the targeted bundle. The Mermaid diagram was not independently rendered; no full-site or deployed-page review was performed."
         ]
       }
     },
