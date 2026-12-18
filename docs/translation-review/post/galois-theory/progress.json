@@ -149,6 +149,20 @@
         "code": "not_applicable",
         "links": "targeted_checked"
       }
+    },
+    "post/galois-theory/index.ru.md": {
+      "reviewedAt": "2026-12-18",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "39f1f48c68650dd092329dd28b0cb7b9b4166b3f46fad4557356f2e29e21a540",
+      "translationHash": "42efe9978f777a12d4429c8fd8a00c74d40e19ffb23693920d5166da7f9644f6",
+      "status": "scope_incomplete",
+      "checks": {
+        "meaning": "targeted_checked",
+        "terminology": "targeted_checked",
+        "mathematics": "targeted_checked",
+        "code": "not_applicable",
+        "links": "targeted_checked"
+      }
     }
   },
   "findings": [
@@ -165,7 +179,8 @@
     "Korean edition corrected the quadratic-formula condition, solvable-group definition, finite Galois correspondence, general-versus-specific polynomial distinction, and finite-field application wording; retained Galois and Liouville routes were checked.",
     "Portuguese edition corrected the quadratic-formula condition, solvable-group definition, finite Galois correspondence, general-versus-specific polynomial distinction, and finite-field application wording; principal Portuguese routes were checked.",
     "Simplified Chinese edition corrected the quadratic-formula condition, solvable-group definition, finite Galois correspondence, general-versus-specific polynomial distinction, and finite-field application wording; principal Simplified Chinese routes were checked.",
-    "Traditional Chinese edition corrected the quadratic-formula condition, solvable-group definition, finite Galois correspondence, general-versus-specific polynomial distinction, and finite-field application wording; principal Traditional Chinese routes were checked."
+    "Traditional Chinese edition corrected the quadratic-formula condition, solvable-group definition, finite Galois correspondence, general-versus-specific polynomial distinction, and finite-field application wording; principal Traditional Chinese routes were checked.",
+    "Russian edition corrected the quadratic-formula condition, solvable-group definition, finite Galois correspondence, general-versus-specific polynomial distinction, and finite-field application wording; the retained Russian Galois route was checked."
   ],
   "integration": {
     "status": "workspace_changes_pending_commit_and_push"
@@ -187,10 +202,10 @@
     "Complete sentence-by-sentence Korean comparison, verify remaining historical claims and mathematics, and obtain native Korean proofreading.",
     "Complete sentence-by-sentence Portuguese comparison, verify remaining historical claims and mathematics, and obtain native Portuguese proofreading.",
     "Complete sentence-by-sentence Simplified Chinese comparison, verify remaining historical claims and mathematics, and obtain native Simplified Chinese proofreading.",
-    "Complete sentence-by-sentence Traditional Chinese comparison, verify remaining historical claims and mathematics, and obtain native Traditional Chinese proofreading."
+    "Complete sentence-by-sentence Traditional Chinese comparison, verify remaining historical claims and mathematics, and obtain native Traditional Chinese proofreading.",
+    "Complete sentence-by-sentence Russian comparison, verify remaining historical claims and mathematics, and obtain native Russian proofreading."
   ],
   "remainingLanguages": [
-    "es",
-    "ru"
+    "es"
   ]
 }

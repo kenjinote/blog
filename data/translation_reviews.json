@@ -32184,6 +32184,17 @@
       "evidence": "docs/translation-review/post/galois-theory/review.json",
       "evidenceHash": "2d7b9d39130b39de63023d8916b8a8b20e74a18d9a2af72915914357099c3169",
       "scopeIncomplete": true
+    },
+    "post/galois-theory/index.ru.md": {
+      "source": "post/galois-theory/index.md",
+      "reviewedAt": "2026-12-18",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "39f1f48c68650dd092329dd28b0cb7b9b4166b3f46fad4557356f2e29e21a540",
+      "translationHash": "42efe9978f777a12d4429c8fd8a00c74d40e19ffb23693920d5166da7f9644f6",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/galois-theory/review.json",
+      "evidenceHash": "c596af676c4628977b4f6d8624cf22d120afdafd6918046d427704e98fa97279",
+      "scopeIncomplete": true
     }
   }
 }
