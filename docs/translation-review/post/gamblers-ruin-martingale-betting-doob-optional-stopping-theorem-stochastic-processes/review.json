@@ -3,39 +3,39 @@
   "reviews": {
     "post/gamblers-ruin-martingale-betting-doob-optional-stopping-theorem-stochastic-processes/index.en.md": {
       "source": "post/gamblers-ruin-martingale-betting-doob-optional-stopping-theorem-stochastic-processes/index.ja.md",
-      "sourceHash": "80b21c5d2958f75dcd832faefe348af8dfe17600e4ebb7fd33db2a8505bbdeea",
-      "translationHash": "b39e734f094e9bdac65fa5cf0ed69020d2678e7ab82fb3e2fa154c6f5803846d",
+      "sourceHash": "8d96e89bdb37adde07f9ba9eea1ab6bc261a1d0f7b71ea877c975cf801c7ec41",
+      "translationHash": "20b0c9ad27e07ae74df34f45ba3f51ae5cca2670ba33561327348754fc6d3e7c",
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the English introduction and Chapters 1–2 with Japanese. Corrected an unsupported claim that casino table limits are specifically engineered to defeat Martingale, and corrected the expected wait for a ten-loss run from roughly 15 hours to about 32 hours at the stated 50 spins/hour assumption. Chapter 2's recurrence derivation and historical summary were checked; no meaning-changing mismatch was found. Chapters 3–7 remain unreviewed."
+          "note": "Compared the English introduction and Chapters 1–3 with Japanese. Corrected the ten-loss wait estimate and unsupported table-limit claim in Chapter 1. In Chapter 3, corrected the Law of Large Numbers explanation, qualified the Bold Play theorem's model assumptions, and removed an unsupported casino-practice claim. Chapters 4–7 remain unreviewed."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked terminology in the introduction and Chapters 1–2, including gambler's ruin, absorbing barriers, first-step analysis, and the difference equation. Review remains limited to these sections."
+          "note": "Checked Martingale-cycle and bankroll terms, gambler's ruin, absorbing barriers, first-step analysis, subfair game, and Bold Play across the introduction and Chapters 1–3. Later chapters remain unchecked."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Compared all eight Chapter 1 display equations exactly. In Chapter 2, checked the 14 English display-math blocks against the Japanese derivation; the equations and probability conclusions agree, with Japanese including extra intermediate displays. Independently calculated q^10 for q=19/37 and E[T_10]=(1-q^10)/((1-q)q^10)=about 1,610 spins, or 32.2 hours at 50 spins/hour. The earlier 15-hour estimate was incorrect."
+          "note": "Compared Chapter 1's eight display equations and Chapter 2's gambler's-ruin derivation. Independently recalculated Chapter 3 roulette powers and probabilities: (19/18)^100≈222.900, European $1 success≈0.4466%, $5-unit success≈25.325%, and (10/9)^100≈37,648.62. Corrected mismatched European values. Also recalculated the ten-loss expected wait as about 1,610 spins (32.2 hours at 50 spins/hour)."
         },
         "code": {
           "status": "checked",
-          "note": "Compared the Chapter 1 Mermaid betting-cycle diagram with Japanese: the 8 directed transitions and outcome labels align. Chapters 1–2 contain no executable code. Static diagram review only; visual rendering is pending."
+          "note": "Compared the Chapter 1 Mermaid cycle diagram with Japanese (8 directed transitions); Chapters 2–3 contain no executable code or diagrams. Static review only; visual rendering is pending."
         },
         "links": {
           "status": "not_applicable",
-          "note": "The reviewed introduction and Chapters 1–2 contain no links. References and links in Chapters 3–7 remain unaudited."
+          "note": "No hyperlinks occur in the reviewed introduction and Chapters 1–3. The Dubins–Savage book claim was checked against academic sources; later references and links remain unaudited."
         }
       },
-      "summary": "Partial AI review of the English introduction and Chapters 1–2 against Japanese. Corrected the run-wait estimate and an unsupported table-limit claim. Chapter 2 formulas and historical summary were checked without finding a meaning-changing mismatch. This does not constitute an article-level review.",
+      "summary": "Partial AI review of the English introduction and Chapters 1–3 against Japanese. Corrected the run-wait estimate, a roulette probability table, an overstatement about variance, and the scope of the Bold Play theorem. This does not constitute an article-level review.",
       "limitations": [
-        "Chapters 3–7 have not been compared sentence by sentence.",
+        "Chapters 4–7 have not been compared sentence by sentence.",
         "The other 11 translated editions remain unreviewed; their structural headings show chapters 4–7 are absent and require expansion.",
         "References in later chapters and whole-article terminology remain unaudited.",
-        "The Mermaid diagram was checked statically but not visually rendered; no full-site or deployed-page review was performed.",
+        "The Chapter 1 Mermaid diagram was checked statically but not visually rendered; no full-site or deployed-page review was performed.",
         "Reviewer is AI; no native-language editor has signed off."
       ]
     }

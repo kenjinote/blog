@@ -289,11 +289,11 @@ $$P_{100} = \frac{1 - (q/p)^{100}}{1 - (q/p)^{200}} = \frac{1}{1 + (q/p)^{100}}$
 Let us plug in the actual roulette probabilities:
 
 - <strong>In European Roulette ($p = 18/37, q = 19/37 \implies q/p = 19/18 \approx 1.055556$)</strong>:
-  Although $19/18$ is barely above $1$, raising it to the $100$-th power yields $(19/18)^{100} \approx 222.258$. Therefore:
+  Although $19/18$ is barely above $1$, raising it to the $100$-th power yields $(19/18)^{100} \approx 222.900$. Therefore:
 
-  $$P_{100} = \frac{1}{1 + 222.258} \approx 0.004479 \quad (\mathbf{0.448\%}\text{ chance of success!})$$
+  $$P_{100} = \frac{1}{1 + 222.900} \approx 0.004466 \quad (\mathbf{0.447\%}\text{ chance of success!})$$
 
-  Your probability of going broke before reaching $\$200$ is <strong>$99.552\%$</strong>! And if you bet $\$0.50$ units ($k = 200, N = 400$), $(19/18)^{200} \approx 49,398.7$, so $P_{200} \approx 0.00202\%$—a <strong>$99.998\%$ probability of ruin</strong>!
+  Your probability of going broke before reaching $\$200$ is <strong>$99.553\%$</strong>! And if you bet $\$0.50$ units ($k = 200, N = 400$), $(19/18)^{200} \approx 49,684.3$, so $P_{200} \approx 0.00201\%$—a <strong>$99.998\%$ probability of ruin</strong>!
 
 - <strong>In American Roulette ($p = 18/38, q = 20/38 \implies q/p = 20/18 = 10/9 \approx 1.111111$)</strong>:
   Trying to double $\$100$ to $\$200$ via $\$1$ bets ($k = 100, N = 200$) runs headfirst into $(10/9)^{100} \approx 37,648.62$:
@@ -306,17 +306,17 @@ Let us plug in the actual roulette probabilities:
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | <strong>Fair Coin Toss</strong> ($\$1$ units) | $0.5000$ | $1.0000$ | $k = 100, N = 200$ | <strong>$50.000\%$</strong> | $50.000\%$ |
 | <strong>European Roulette (Bold Play: $\$100$ All-In)</strong> | $18/37 \approx 0.4865$ | $19/18 \approx 1.0556$ | $k = 1, N = 2$ | <strong>$48.649\%$</strong> | $51.351\%$ |
-| <strong>European Roulette ($\$5$ Bets)</strong> | $18/37 \approx 0.4865$ | $19/18 \approx 1.0556$ | $k = 20, N = 40$ | <strong>$25.335\%$</strong> | $74.665\%$ |
-| <strong>European Roulette ($\$1$ Bets)</strong> | $18/37 \approx 0.4865$ | $19/18 \approx 1.0556$ | $k = 100, N = 200$ | <strong>$0.448\%$</strong> | <strong>$99.552\%$</strong> |
-| <strong>European Roulette ($\$0.50$ Bets)</strong> | $18/37 \approx 0.4865$ | $19/18 \approx 1.0556$ | $k = 200, N = 400$ | <strong>$0.0020\%$</strong> | <strong>$99.998\%$</strong> |
+| <strong>European Roulette ($\$5$ Bets)</strong> | $18/37 \approx 0.4865$ | $19/18 \approx 1.0556$ | $k = 20, N = 40$ | <strong>$25.325\%$</strong> | $74.675\%$ |
+| <strong>European Roulette ($\$1$ Bets)</strong> | $18/37 \approx 0.4865$ | $19/18 \approx 1.0556$ | $k = 100, N = 200$ | <strong>$0.447\%$</strong> | <strong>$99.553\%$</strong> |
+| <strong>European Roulette ($\$0.50$ Bets)</strong> | $18/37 \approx 0.4865$ | $19/18 \approx 1.0556$ | $k = 200, N = 400$ | <strong>$0.00201\%$</strong> | <strong>$99.998\%$</strong> |
 | <strong>American Roulette ($\$1$ Bets)</strong> | $18/38 \approx 0.4737$ | $10/9 \approx 1.1111$ | $k = 100, N = 200$ | <strong>$0.0027\%$</strong> | <strong>$99.997\%$</strong> |
 
 ### 3.3 Consequence 3: Dubins and Savage's Theorem (1965) — Why Bold Play Is Optimal in Subfair Games
 
 Why does grinding small $\$1$ bets turn a $48.65\%$ chance of doubling your money into a $99.55\%$–$99.997\%$ certainty of ruin?
-Because in any game with negative drift ($p < 1/2$), <strong>the Law of Large Numbers is your mortal enemy</strong>. Splitting your capital into hundreds of small wagers forces the empirical win rate to converge tightly around $p < 1/2$, eliminating the variance you desperately need to overcome the negative drift.
+The direct basis for this comparison is the <strong>gambler's ruin probability formula</strong>; the Law of Large Numbers alone does not establish which strategy is optimal. In independent even-money bets with win probability $p < 1/2$, using small stakes requires more rounds to reach a target, and over many rounds the observed win rate concentrates near $p$. Its fluctuations do not disappear. In this model, the exact chance of reaching the target with flat bets follows from Chapter 2 and, as the table shows, can be far below the chance from one bold wager.
 
-In their landmark 1965 monograph *How to Gamble If You Must: Inequalities for Stochastic Processes*, <strong>Lester Dubins</strong> and <strong>Leonard J. Savage</strong> proved that in any subfair game ($p < 1/2$), the strategy that maximizes the probability of reaching a target fortune $N$ from initial fortune $k$ is <strong>Bold Play</strong>—wagering the maximum possible amount $\min(X_t, N - X_t)$ on every single turn so as to minimize the total number of trials exposed to the house edge.
+In their 1965 monograph *How to Gamble If You Must: Inequalities for Stochastic Processes*, <strong>Lester Dubins</strong> and <strong>Leonard J. Savage</strong> proved the optimality of <strong>Bold Play</strong> for the classic subfair red-and-black model: independent, identically distributed even-money bets continue without a limit on the number of rounds or bet size until the target or ruin. Bold Play wagers $\min(X_t, N - X_t)$ at each turn. The result should not be transferred unchanged to models with finite time horizons or house-imposed limits.
 
 ---
 
