@@ -32471,6 +32471,17 @@
       "evidence": "docs/translation-review/post/gamblers-ruin-martingale-betting-doob-optional-stopping-theorem-stochastic-processes/review.json",
       "evidenceHash": "5a0c2a40ece17266c7b329ec3afc19a9ab53b774a713ea6fba6c78fea22ae3a2",
       "scopeIncomplete": true
+    },
+    "post/history-of-meta-facebook/index.en.md": {
+      "source": "post/history-of-meta-facebook/index.md",
+      "sourceHash": "fe42175eab018d2350a24a1877b405550332736fbd7842728710f58a3d49fee0",
+      "translationHash": "e977d4203abb39f4c67594a4819ac4cdbb516f0ac4aead1e03e5315b9bb7099c",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "evidence": "docs/translation-review/post/history-of-meta-facebook/review.json",
+      "evidenceHash": "db25fff5cbf1e3384bf11bf5e86719e5a2bbf268792f4bfbb9abb25c694445bd"
     }
   }
 }

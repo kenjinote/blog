@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/history-of-meta-facebook/index.en.md": {
+      "source": "post/history-of-meta-facebook/index.md",
+      "sourceHash": "fe42175eab018d2350a24a1877b405550332736fbd7842728710f58a3d49fee0",
+      "translationHash": "e977d4203abb39f4c67594a4819ac4cdbb516f0ac4aead1e03e5315b9bb7099c",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the English translation with the Japanese introduction and all seven sections. The previous two-section summary omitted most of the article; the English edition has now been expanded to cover each section. The other 11 translations remain abbreviated and unreviewed."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked names and terms including News Feed, Facebook Platform, mobile feed ads, metaverse, Reality Labs, VR/AR, mixed reality, large language model, Llama, open-source strategy, and Advantage+. Llama availability remains subject to license terms as stated."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical derivations or formulas. Dates, counts, valuations, and scale claims were checked for faithful transfer from the Japanese source, but not all historical claims were independently fact-checked."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code or diagrams are present in the Japanese source or the revised English edition."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Preserved the two internal links to Mark Zuckerberg's biography and the LLM article; both live routes returned HTTP 200. Consulted official Meta pages on 2006 registration expansion, the 2021 company introduction, Llama 2's license terms, and Ray-Ban Meta features."
+        }
+      },
+      "summary": "AI comparison of the English translation with the Japanese source. Replaced the incomplete two-section summary with a full translation of the introduction and all seven sections. The other 11 language editions remain short summaries and are not marked reviewed.",
+      "limitations": [
+        "AI reviewer; no native English editor sign-off.",
+        "Only the English edition was reviewed in this pass; 11 other translations remain incomplete/unreviewed.",
+        "The source's historical figures and interpretive claims were not comprehensively fact-checked, including acquisition valuations, News Feed characterization, the Cambridge Analytica estimate, and current scale claims.",
+        "No full-site build, accessibility review, visual review, or deployed-page check."
+      ],
+      "referencesChecked": [
+        "Meta, Facebook Expansion Enables More People to Connect with Friends in a Trusted Environment (2006): https://about.fb.com/news/2006/09/facebook-expansion-enables-more-people-to-connect-with-friends-in-a-trusted-environment/",
+        "Meta, The Facebook Company Is Now Meta (2021): https://about.fb.com/news/2021/10/facebook-company-is-now-meta/",
+        "Meta, Meta and Microsoft Introduce the Next Generation of Llama (2023): https://about.fb.com/news/2023/07/llama-2/",
+        "Meta, New Ray-Ban | Meta Smart Glasses Styles and Meta AI Updates (2024): https://about.fb.com/news/2024/04/new-ray-ban-meta-smart-glasses-styles-and-meta-ai-updates/",
+        "Internal Mark Zuckerberg biography: https://kenji.blog/p/biography-mark-zuckerberg/",
+        "Internal LLM article: https://kenji.blog/p/large-language-models-llm-transformer-prompt-engineering/"
+      ]
+    }
+  }
+}
