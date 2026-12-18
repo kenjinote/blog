@@ -301,38 +301,38 @@
     "post/galois/index.fr.md": {
       "source": "post/galois/index.md",
       "sourceHash": "d11713e6a131913d3d536372bfeb5c0ac64071b0c45e243765d535c419c37d25",
-      "translationHash": "9b0ed891a729424f49f4ad95b9018debd2ca4fa51ceec9b1104a9f1ac74bf687",
+      "translationHash": "dd7c8e8e18198f287823276a1da60c73ffd87e7f9fa176505394817a9ca6791f",
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Comparaison ciblée japonais-français : correction de la chronologie des examens, du contexte du suicide du père, des soumissions à l’Académie, des incertitudes sur le duel, de la note marginale, de l’anecdote des derniers mots et de la portée du résultat sur le polynôme général. La comparaison phrase par phrase de tout l’article reste à faire."
+          "note": "Comparaison phrase par phrase terminée pour les 44 blocs Markdown. Corrections : contexte et chronologie de l’examen et du suicide du père, processus d’évaluation par Cauchy/Fourier/Poisson, participants et incertitudes du duel, légende de la note marginale et anecdote des derniers mots."
         },
         "terminology": {
           "status": "checked",
-          "note": "Vérification ciblée de résolubilité par radicaux, corps de caractéristique zéro, corps de décomposition, extension de Galois finie, correspondance de Galois et polynôme général ; les autres sections restent à vérifier."
+          "note": "Terminologie vérifiée dans tout l’article : corps, groupes, corps intermédiaires et de décomposition, extensions finies de Galois, résolubilité par radicaux, caractéristique zéro et polynômes généraux."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Vérification du critère en caractéristique zéro, de la correspondance de Galois finie avec Gal(L/M), de la distinction entre polynôme générique et polynôme particulier, et de la non-résolubilité de S5."
+          "note": "Toutes les explications et formules ont été comparées à la source ; vérification de la correspondance de Galois finie avec Gal(L/M) et l’inversion de l’inclusion, du critère en caractéristique zéro et de la distinction entre le groupe S_n générique et les sous-groupes de polynômes particuliers."
         },
         "code": {
-          "status": "not_applicable",
-          "note": "No executable code appears. The Mermaid correspondence diagram is present but has not been parsed or visually rendered."
+          "status": "checked",
+          "note": "L’article ne contient pas de code source exécutable. La structure et le texte du diagramme Mermaid ont été comparés à la source japonaise ; Hugo a généré la page, mais le diagramme n’a pas été traité par un moteur Mermaid."
         },
         "links": {
           "status": "checked",
-          "note": "Les sept liens français vers Galois, théorie de Galois, Legendre, Cauchy, Abel, Liouville et groupes/anneaux/corps ont été inclus dans un build Hugo ciblé. Les liens transversaux /author/ et /fr/privacy/ ainsi que les URL externes n’ont pas été audités."
+          "note": "Tous les liens de l’article ont été vérifiés : les sept routes françaises distinctes vers Galois, théorie de Galois, Legendre, Cauchy, Abel, Liouville et groupes/anneaux/corps ont été générées. Aucun lien vers un hôte externe ne figure dans l’article."
         }
       },
-      "summary": "Relecture partielle par IA. Les exagérations historiques vérifiées et les conditions mathématiques principales ont été corrigées dans la source japonaise et la version française ; les principales routes françaises ont été générées. La version française reste incomplètement relue.",
+      "summary": "Comparaison complète par IA, phrase par phrase, des 44 blocs Markdown de la version française avec la source japonaise. La chronologie et la portée historique ont été corrigées, les termes et formules vérifiés, et toutes les routes liées générées dans un build Hugo ciblé.",
       "limitations": [
-        "Relecteur : Codex (IA) ; aucun relecteur francophone natif n’a validé le texte.",
-        "Passages ciblés uniquement ; la comparaison phrase par phrase de l’article entier reste à faire.",
-        "D’autres détails historiques et les URL externes restent à vérifier.",
-        "Le diagramme Mermaid n’a pas été analysé ni rendu visuellement ; aucun contrôle complet du site ou de la version publiée n’a été effectué."
+        "Relecteur : Codex (IA) ; aucun éditeur francophone natif n’a validé le texte.",
+        "Les affirmations historiques hors des passages corrigés ont été vérifiées quant à leur traduction, mais n’ont pas toutes été recherchées à nouveau indépendamment.",
+        "Le diagramme Mermaid a été comparé structurellement, mais n’a pas été rendu par un moteur Mermaid.",
+        "Aucun build complet du site ni contrôle de la page publiée n’a été effectué."
       ],
       "sources": [
         {
@@ -365,10 +365,10 @@
           "/fr/p/liouville/",
           "/fr/p/groups-rings-and-fields/"
         ],
-        "renderedChecks": "L’article Galois et les sept routes françaises liées ont été générés. Le build a réussi ; les avertissements portent sur les layouts incomplets du build ciblé et des traductions d’interface portugaises manquantes.",
+        "renderedChecks": "Les sept routes françaises distinctes liées ont été générées. Le HTML rendu contient les corrections sur l’évaluation des mémoires de Fourier et Poisson ainsi que le nom du participant au duel ; les 44 blocs sont alignés avec la source. Aucun hôte externe n’est lié depuis l’article.",
         "warnings": [
           "Le build limité à quelques articles signale des layouts search/archive/JSON absents et des chaînes d’interface portugaises non traduites.",
-          "Les routes transversales /author/ et /fr/privacy/ ne faisaient pas partie de ce build. Aucun rendu visuel Mermaid, build complet ou contrôle après publication."
+          "Les routes globales sont hors du bundle. Le diagramme Mermaid n’a pas été traité ni rendu ; aucun build complet ou contrôle après publication."
         ]
       }
     },

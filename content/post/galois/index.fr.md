@@ -22,17 +22,17 @@ La vie scolaire au lycée l'ennuyait, mais sa vie a complètement changé à l'�
 
 [Galois](https://kenji.blog/fr/p/galois/) souhaitait désespérément entrer à l'École polytechnique, la plus haute institution académique où se réunissaient les meilleurs mathématiciens de France à l'époque. Cependant, il a **échoué deux fois à l'examen d'entrée**.
 
-Galois échoua à l'examen d'entrée en 1828, puis de nouveau en 1829. L'histoire souvent racontée selon laquelle il aurait lancé un effaceur à un examinateur n'est pas attestée. Peu avant cette seconde tentative, son père s'était suicidé après que le prêtre local eut diffusé des écrits diffamatoires à son sujet ; rien ne permet d'attribuer ce suicide à un complot politique.
+Galois échoua à l'examen d'entrée en 1828, puis de nouveau en 1829, quelques semaines après le suicide de son père. Celui-ci s'était donné la mort après que le prêtre local eut diffusé des écrits falsifiés diffamant la famille. L'histoire souvent racontée selon laquelle Galois aurait lancé un effaceur à un examinateur lors de cette seconde épreuve n'est pas attestée. Le deuil de son père et la difficulté à présenter ses idées mathématiques à l'oral ont pu influencer le résultat.
 
 Finalement, il s'est inscrit à l'École normale, considérée comme un cran en dessous de l'École polytechnique.
 
-### Papiers perdus et ignorance par l'Académie
+### Soumission et examen de ses travaux
 
 [Galois](https://kenji.blog/fr/p/galois/) a résumé ses découvertes mathématiques dans des articles et les a soumis à l'Académie des sciences française. Cependant, une série d'événements malheureux a suivi.
 
-Le premier mémoire fut confié à [Cauchy](https://kenji.blog/fr/p/cauchy/), qui conseilla à Galois de le réviser et de le réunir à un autre travail. En 1830, Galois soumit un mémoire pour un prix de l'Académie ; après la mort de Fourier, le manuscrit resta introuvable. En 1831, Poisson examina un autre mémoire plus développé : il jugea l'argumentation insuffisamment claire et élaborée, mais encouragea Galois à présenter un exposé plus complet.
+La relecture des premiers travaux de Galois fut confiée à [Cauchy](https://kenji.blog/fr/p/cauchy/). Plus tard, après avoir appris que certains résultats recoupaient ceux d'Abel, Galois remania son travail sur les conseils de Cauchy. Le mémoire envoyé à Fourier pour le prix de l'Académie de 1830 ne fut pas retrouvé après la mort de Fourier et ne put donc être examiné.
 
-Le rejet de Poisson ne prouve pas qu'il n'ait pas compris la valeur de la théorie : il estimait l'argumentation insuffisamment claire et élaborée, et encourageait Galois à fournir un exposé plus complet.
+Poisson examina le mémoire soumis par Galois en 1831 et estima que l'argumentation n'était pas assez claire ni assez développée pour qu'il puisse en juger la rigueur. Il recommanda toutefois à Galois de publier ses recherches sous une forme plus complète.
 
 ### Activisme politique et emprisonnement
 
@@ -40,15 +40,15 @@ L'époque était en plein milieu de la "Révolution de Juillet" de 1830. Fervent
 
 Par la suite, il a rejoint l'artillerie de la Garde nationale, mais en raison de ses activités politiques radicales, il a été arrêté et emprisonné. Même en prison, il a continué ses recherches mathématiques, mais il est devenu physiquement et mentalement épuisé.
 
-### Le duel fatal et son testament
+### Le duel fatal et sa dernière lettre
 
-Lors d'une épidémie de choléra, Galois fut transféré dans un établissement de soins, où il rencontra Stéphanie-Félicie du Motel. Le 30 mai 1832, il fut blessé lors d'un duel. Les circonstances exactes restent incertaines ; un lien avec Stéphanie est rapporté, mais les explications plus détaillées ne sont pas établies.
+Lors d'une épidémie de choléra, Galois fut transféré hors de la prison et rencontra Stéphanie-Félicie du Motel, fille d'un médecin. Le 30 mai 1832, il se battit en duel contre le républicain Perscheux d’Herbinville. Les circonstances exactes ne sont pas établies ; le duel est associé à Stéphanie.
 
-La nuit précédant le duel, Galois écrivit à son ami Auguste Chevalier et résuma certaines idées mathématiques. Dans la marge d'un manuscrit, il nota en substance qu'il restait quelque chose à compléter dans la démonstration et qu'il manquait de temps. Le récit selon lequel il aurait écrit toute sa théorie cette nuit-là est exagéré : il y travaillait déjà auparavant.
+La nuit précédant le duel, Galois confia ses résultats mathématiques à son ami proche Auguste Chevalier. Dans la marge d'un manuscrit, il nota en substance qu'il restait quelque chose à compléter dans la démonstration et qu'il manquait de temps. Cette note a donné naissance à la légende selon laquelle il aurait écrit toute sa théorie en une nuit ; comme il avait déjà soumis un travail lié à ces recherches en 1831, ce récit est considéré comme exagéré.
 
 Le 30 mai 1832, Galois reçut une balle dans l'abdomen et mourut le lendemain, à l'âge de 20 ans. Les paroles souvent rapportées à son frère doivent être considérées comme une anecdote transmise par des récits ultérieurs.
 
-## 2. Réalisations mathématiques : Qu'est-ce que la théorie de [Galois](https://kenji.blog/fr/p/galois/) ?
+## 2. Réalisations mathématiques : Qu'est-ce que la [théorie de Galois](https://kenji.blog/fr/p/galois-theory/) ?
 
 Le plus grand héritage de Galois est ce qu'on appelle aujourd'hui la **théorie de Galois**. Elle apporte une réponse structurelle à la question de savoir quels polynômes sont résolubles par radicaux. Le polynôme général de degré 5 ou plus ne l'est pas, même si certains polynômes particuliers de ces degrés le sont.
 
@@ -62,12 +62,12 @@ Au début du XIXe siècle, Ruffini et [Abel](https://kenji.blog/fr/p/abel/) ont 
 
 ### Groupes et corps : Correspondance de [Galois](https://kenji.blog/fr/p/galois/)
 
-Le cœur de la théorie de [Galois](https://kenji.blog/fr/p/galois/) consiste à montrer qu'il existe une belle correspondance entre deux objets mathématiques en apparence complètement différents : les "corps" et les "groupes".
+Le cœur de la [théorie de Galois](https://kenji.blog/fr/p/galois-theory/) consiste à montrer qu'il existe une correspondance entre deux objets mathématiques en apparence très différents : les corps et les groupes.
 
 - **Corps (Field)** : Un ensemble de nombres où les quatre opérations arithmétiques de base (addition, soustraction, multiplication, division) peuvent être effectuées librement. Il représente l'étendue de l'espace contenant les coefficients et les racines d'une équation.
 - **Groupe (Group)** : Un ensemble de symétries ou de transformations. Il représente la structure des opérations (automorphismes) qui permutent les racines d'une équation.
 
-Pour une extension de Galois finie $L/K$, il existe une **correspondance de Galois** entre les corps intermédiaires $M$, tels que $K \subseteq M \subseteq L$, et les sous-groupes $H$ de $\mathrm{Gal}(L/K)$. Le corps $M$ correspond au sous-groupe $\mathrm{Gal}(L/M)$.
+Pour une extension de Galois finie $L/K$, il existe une **correspondance de Galois** qui renverse l'ordre d'inclusion entre les corps intermédiaires $M$, tels que $K \subseteq M \subseteq L$, et les sous-groupes $H$ de $\mathrm{Gal}(L/K)$. Le corps $M$ correspond au sous-groupe $\mathrm{Gal}(L/M)$.
 
 Voici un diagramme (Mermaid) illustrant cette belle correspondance.
 
