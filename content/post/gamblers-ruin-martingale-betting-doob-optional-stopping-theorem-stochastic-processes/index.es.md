@@ -78,18 +78,18 @@ $$P_k = \begin{cases} \dfrac{k}{N} & \text{si } p = q = \dfrac{1}{2} \;\text{(Ju
 1. <strong>Ruina del 100% frente a un casino infinitamente rico ($N \to \infty$)</strong>:
    Incluso en un <strong>juego 100% justo ($p = 1/2$)</strong>, la probabilidad de ruina eventual es $\lim_{N \to \infty} (1 - k/N) = 1$ (<strong>ruina segura al 100%</strong>).
 2. <strong>El muro exponencial en la ruleta</strong>:
-   Intentar duplicar $k = \$100$ a $N = \$200$ mediante apuestas de $\$1$ da $P_{100} = \frac{1}{1 + (q/p)^{100}}$. En la ruleta europea ($p = 18/37$), el éxito es de solo $0,447\%$ ($99,553\%$ de ruina; con apuestas de $\$0,50$ es del <strong>$99,998\%$</strong>), y en la ruleta americana ($p = 18/38, q/p = 10/9$), ¡fracasa con una probabilidad del <strong>$99,997\%$</strong>! Por el teorema de <strong>Dubins y Savage (1965)</strong>, el juego audaz (*Bold Play*) es óptimo cuando $p < 1/2$.
+   Intentar duplicar $k = \$100$ a $N = \$200$ mediante apuestas de $\$1$ da $P_{100} = \frac{1}{1 + (q/p)^{100}}$. En la ruleta europea ($p = 18/37$), el éxito es de solo $0,447\%$ ($99,553\%$ de ruina; con apuestas de $\$0,50$ es del <strong>$99,998\%$</strong>), y en la ruleta americana ($p = 18/38, q/p = 10/9$), ¡fracasa con una probabilidad del <strong>$99,997\%$</strong>! En el modelo clásico de ruina del jugador con horizonte ilimitado y sin límites de mesa, el teorema de <strong>Dubins y Savage (1965)</strong> establece que el juego audaz (*Bold Play*) maximiza la probabilidad de alcanzar la meta cuando $p < 1/2$; no es una conclusión general para partidas con límites prácticos.
 
 ---
 
 ## 3. Teoría de martingalas de Lévy y Doob y el Teorema de Parada Opcional
 
-Dada una filtración $\{\mathcal{F}_t\}_{t \ge 0}$, un proceso adaptado integrable $\{M_t\}_{t \ge 0}$ ($\mathbb{E}[|M_t|] < \infty$) es una <strong>Martingala</strong> si $\mathbb{E}[M_{t+1} \mid \mathcal{F}_t] = M_t$, una <strong>Submartingala</strong> si $\ge M_t$, y una <strong>Supermartingala</strong> si $\le M_t$. La <strong>integral estocástica discreta (transformada de martingala)</strong> $(H \cdot M)_n = \sum_{k=1}^n H_k (M_k - M_{k-1})$ demuestra que ninguna estrategia predecible $H_k \in \mathcal{F}_{k-1}$ puede vencer a un juego justo.
+Dada una filtración $\{\mathcal{F}_t\}_{t \ge 0}$, un proceso adaptado integrable $\{M_t\}_{t \ge 0}$ ($\mathbb{E}[|M_t|] < \infty$) es una <strong>Martingala</strong> si $\mathbb{E}[M_{t+1} \mid \mathcal{F}_t] = M_t$, una <strong>Submartingala</strong> si $\ge M_t$, y una <strong>Supermartingala</strong> si $\le M_t$. La <strong>integral estocástica discreta (transformada de martingala)</strong> $(H \cdot M)_n = \sum_{k=1}^n H_k (M_k - M_{k-1})$ conserva el carácter de martingala cuando $M$ es una martingala y $H$ es predecible y acotada (es decir, $H_k$ es medible respecto de $\mathcal{F}_{k-1}$). Por tanto, en un juego justo la esperanza del capital en cualquier instante fijo sigue siendo la inicial; esta conclusión requiere esas condiciones y no cubre sin más estrategias no acotadas ni tiempos de parada arbitrarios.
 
 El <strong>Teorema de Parada Opcional de Doob (OST)</strong> garantiza que, para una martingala $M_t$ y un tiempo de parada finito casi seguramente $\tau$, se conserva la esperanza, $\mathbb{E}[M_\tau] = \mathbb{E}[M_0]$, si se cumple <strong>al menos una</strong> de estas tres condiciones suficientes:
 1. $\tau$ está acotado casi seguramente ($\tau \le C < \infty$), O
 2. $|M_{t \wedge \tau}| \le K < \infty$ está uniformemente acotado (capital finito), O
-3. $\mathbb{E}[\tau] < \infty$ y $\mathbb{E}[|M_{t+1} - M_t| \mid \mathcal{F}_t] \le c < \infty$.
+3. $\mathbb{E}[\tau] < \infty$ y existe $c < \infty$ tal que $\mathbf{1}_{\{\tau > t\}}\,\mathbb{E}[|M_{t+1} - M_t| \mid \mathcal{F}_t] \le c$ casi seguramente para todo $t$.
 
 Estas condiciones son suficientes, pero no necesarias: si ninguna se cumple, el teorema por sí solo no permite concluir si las esperanzas son iguales. Una formulación general usa la integrabilidad uniforme del proceso detenido $\{M_{t \wedge \tau}\}$ como criterio suficiente para pasar al límite.
 
@@ -98,11 +98,11 @@ flowchart TD
     Start["Martingala {M_t} y tiempo de parada τ (P(τ < ∞) = 1)"] --> CheckUI{"Teorema de Parada Opcional de Doob (OST)<br/>Verificación de las 3 condiciones de integrabilidad uniforme"}
     CheckUI -->|"1. τ ≤ C c.s. (Tiempo acotado)"| Valid["¡Integrabilidad uniforme satisfecha!<br/>Se conserva E[M_τ] = E[M_0]"]
     CheckUI -->|"2. |M_(t∧τ)| ≤ K c.s. (Capital finito / Límite)"| Valid
-    CheckUI -->|"3. E[τ] < ∞ e incrementos |ΔM_t| ≤ c"| Valid
+    CheckUI -->|"3. E[τ] < ∞ y 1_{τ>t} E[|ΔM| | F_t] ≤ c"| Valid
     CheckUI -->|"Ninguna condición verificada"| Unknown["Estas condiciones no bastan para concluir si E[M_τ] = E[M_0]"]
 ```
 
-Finalmente, usando la <strong>Identidad de Wald</strong> y la martingala cuadrática $M_t = X_t^2 - t$ en el juego justo ($p = 1/2$), obtenemos al instante la <strong>duración esperada hasta la ruina</strong>:
+En el juego justo ($p = 1/2$), aplicando el Teorema de Parada Opcional a la martingala cuadrática $M_t = X_t^2 - t$ obtenemos la <strong>duración esperada hasta la ruina</strong>:
 
 $$\mathbb{E}[X_\tau^2 - \tau] = k^2 \implies \mathbb{E}[\tau] = k(N - k)$$
 

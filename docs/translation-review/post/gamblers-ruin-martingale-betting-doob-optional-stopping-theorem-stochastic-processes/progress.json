@@ -294,6 +294,20 @@
       },
       "statusRule": "All 11 translation status entries remain unreviewed; this targeted correction is not a full proofreading record.",
       "build": "Article-only Hugo v0.139.0 build succeeded. Japanese and all 12 translated routes were generated; the corrected 0.447%/0,447% success figure was confirmed in all 11 affected rendered translations. This is a render check, not a full article review or deployed-site check."
+    },
+    "spanish_chapter3_claims": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "targeted_corrections_only_not_full_review",
+      "scope": "Targeted comparison of the Spanish Chapter 3 summary claims on predictable betting, the optional-stopping increment condition, quadratic-martingale duration, and Bold Play against the Japanese source and the corrected English treatment. This did not review the rest of the Spanish article.",
+      "findings": [
+        "Changed H_k in F_(k-1) to the correct measurability statement and qualified the fair-game expectation claim to bounded predictable strategies at fixed times.",
+        "Added the stopped-active indicator to the optional-stopping increment bound and reflected it in the diagram.",
+        "Separated the fair-game duration derivation via optional stopping on X_t^2-t from the biased-game application of Wald’s identity.",
+        "Qualified the Bold Play claim to the classical unlimited-horizon, no-table-limit gambler’s-ruin model."
+      ],
+      "sourceHash": "79d56fb91267b08349d4ab15e6713202d165b869f993d2cb323ccf5ed527e0d7",
+      "translationHash": "341d61a7793cead41d6407f068a6085f7bb14dfcd88ae2770e244c07ef67c3e0"
     }
   }
 }
