@@ -15,7 +15,7 @@
       "en": 8,
       "ar": 4,
       "de": 4,
-      "es": 6,
+      "es": 7,
       "fr": 4,
       "hi": 4,
       "id": 4,
@@ -31,7 +31,8 @@
       "Japanese and English contain 8 display equations in Chapter 1. Each of the other 11 translations contains only 2 display equations there.",
       "Chapter 1 contains a Mermaid flowchart in all 13 editions; its 8 directed edges were counted, but only Japanese and English labels were compared semantically.",
       "Spanish Chapter 4 sections 4.1–4.3 were added and compared with the Japanese source; the other ten non-English editions still structurally omit Chapters 4–7.",
-      "Spanish Chapter 5 sections 5.1–5.3 were added and compared with Japanese, including the optional-stopping hypotheses, the stopped-process tail calculation, and the UI criterion; the other ten non-English editions still structurally omit Chapters 4–7."
+      "Spanish Chapter 5 sections 5.1–5.3 were added and compared with Japanese, including the optional-stopping hypotheses, the stopped-process tail calculation, and the UI criterion; the other ten non-English editions still structurally omit Chapters 4–7.",
+      "Spanish Chapter 6 sections 6.1–6.3 were added and compared with Japanese, including fair and biased ruin probabilities, the quadratic martingale duration calculation, the infinite-house limit, and the biased-game Wald application; ten other non-English editions still structurally omit Chapters 4–7."
     ]
   },
   "sectionReviews": {
@@ -177,7 +178,7 @@
       "sourceHash": "79d56fb91267b08349d4ab15e6713202d165b869f993d2cb323ccf5ed527e0d7",
       "translationHash": "4f870fad7a3b9cfa02ea781fbdd7db3a2b3c51d934f24b4bb5a9fe21a5ed877d",
       "equations": "Compared the 8 displayed equation blocks in Spanish sections 4.1–4.3 with the corresponding chapter. The Japanese version has an additional separately displayed absolute-integrability condition, which is stated inline in Spanish; the mathematical condition is retained.",
-      "hashScopeNote": "translationHash identifies the file revision when Chapter 4 was reviewed; Chapter 5 was added afterward without changing Chapter 4."
+      "hashScopeNote": "translationHash identifies the file revision when this chapter was reviewed; later chapters were appended without changing this chapter."
     },
     "chapter5_es": {
       "reviewedAt": "2026-12-19",
@@ -195,7 +196,26 @@
       ],
       "sourceHash": "79d56fb91267b08349d4ab15e6713202d165b869f993d2cb323ccf5ed527e0d7",
       "translationHash": "f95ce71e1063096bd068c28c3393df09d76efa8efbbeee8eb999ed82056114bc",
-      "mathCheck": "Compared the formula statements with Japanese: stopped expectation is 0 at every finite truncation, terminal expectation is +1, and the active-tail expectation is 1 - 2^(-t), tending to 1."
+      "mathCheck": "Compared the formula statements with Japanese: stopped expectation is 0 at every finite truncation, terminal expectation is +1, and the active-tail expectation is 1 - 2^(-t), tending to 1.",
+      "hashScopeNote": "translationHash identifies the file revision when this chapter was reviewed; later chapters were appended without changing this chapter."
+    },
+    "chapter6_es": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "Spanish sections 6.1–6.3 translated and compared with the Japanese source and the corrected English chapter. Checked the bounded stopped-process condition, both ruin-probability martingales and conditional-expectation equations, bounded convergence/monotone convergence for the quadratic martingale, duration examples and infinite-house tail, and the drift-adjusted martingale/Wald derivation for p != q.",
+      "findings": [
+        "The fair-game ruin probability is derived as P_k=k/N using X_t; the biased-game formula follows from the exponential martingale (q/p)^X_t.",
+        "The fair duration formula E[tau]=k(N-k) is derived from X_t^2-t, with bounded convergence for the stopped position and monotone convergence for the stopping time.",
+        "The biased-game expected-time equation is expressed as (N P_k-k)/(p-q), equivalently (k-N P_k)/(q-p), and requires finite expected stopping time and bounded increments.",
+        "The fair infinite-house case has ruin probability one but infinite expected duration; the biased house-edge limit has finite expected duration k/(q-p)."
+      ],
+      "limitations": [
+        "The Spanish article remains incomplete: Chapter 7 is absent, and Chapters 1–3 have not received a full sentence-by-sentence review in this pass. This section review is not an article-level review."
+      ],
+      "sourceHash": "79d56fb91267b08349d4ab15e6713202d165b869f993d2cb323ccf5ed527e0d7",
+      "translationHash": "853edec3f814d6932f9653903c5aba763c86ca527ac8d57214249b2f97d8b682",
+      "mathCheck": "Verified sign equivalence of the biased duration expressions and checked the fair-duration substitution P_k=k/N and the infinite-house limit."
     }
   },
   "targetedEdits": {

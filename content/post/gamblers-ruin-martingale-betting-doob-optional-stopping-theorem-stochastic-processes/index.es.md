@@ -254,3 +254,67 @@ flowchart TD
     Invalid --> CaseA["Patología A: apuestas Martingala sin límites<br/>E[τ] = 2 < ∞, pero |ΔW_t| = 2^t → ∞<br/>En la práctica: el capital finito impone la condición 2"]
     Invalid --> CaseB["Patología B: apuesta fija frente a una banca infinita (N → ∞)<br/>|ΔX_t| = 1 ≤ c, pero E[τ] = ∞<br/>En la práctica: una duración limitada impone la condición 1"]
 ```
+
+---
+
+## Capítulo 6: Ruina del jugador y duración esperada mediante martingalas y la identidad de Wald
+
+Con el teorema de parada opcional de Doob podemos derivar tanto las probabilidades de ruina del jugador $P_k$ como la <strong>duración esperada del juego $\mathbb{E}[\tau]$</strong>. Para ello, construimos tres martingalas clásicas en el intervalo absorbente $\{0, 1, \dots, N\}$, con $\tau = \inf\{t \ge 0 : X_t \in \{0, N\}\}$.
+
+### 6.1 Primera martingala $M_t^{(1)} = X_t$: demostración breve de la ruina en el juego justo
+
+En un juego justo ($p = q = 1/2$) que comienza en $X_0 = k$, $X_t$ es una martingala y $|X_{t \wedge \tau}| \le N$ está acotado uniformemente (se cumple la <strong>condición 2</strong>). Por el teorema de parada opcional de Doob:
+
+$$\mathbb{E}[X_\tau] = \mathbb{E}[X_0] = k$$
+
+Como $X_\tau \in \{0, N\}$, con $\mathbb{P}(X_\tau = N) = P_k$ y $\mathbb{P}(X_\tau = 0) = 1 - P_k$:
+
+$$\mathbb{E}[X_\tau] = N P_k + 0 (1 - P_k) = k \implies P_k = \frac{k}{N}$$
+
+### 6.2 Segunda martingala $M_t^{(2)} = (q/p)^{X_t}$: martingala exponencial de De Moivre para juegos sesgados
+
+Cuando $p \ne q$, definimos la <strong>martingala exponencial de De Moivre</strong> $M_t = (q/p)^{X_t}$. Su esperanza condicional se calcula así:
+
+$$\mathbb{E}[M_{t+1} \mid \mathcal{F}_t] = p \left(\frac{q}{p}\right)^{X_t + 1} + q \left(\frac{q}{p}\right)^{X_t - 1} = \left(\frac{q}{p}\right)^{X_t} \left(p \cdot \frac{q}{p} + q \cdot \frac{p}{q}\right) = M_t (q + p) = M_t$$
+
+Por tanto, $M_t = (q/p)^{X_t}$ es una martingala. Como $0 \le X_{t \wedge \tau} \le N$, $M_{t \wedge \tau}$ queda acotada por $\max(1, (q/p)^N)$ (se cumple la <strong>condición 2</strong>). Al aplicar el teorema de parada opcional de Doob ($\mathbb{E}[M_\tau] = \mathbb{E}[M_0]$) se obtiene directamente:
+
+$$P_k \left(\frac{q}{p}\right)^N + (1 - P_k) \left(\frac{q}{p}\right)^0 = \left(\frac{q}{p}\right)^k \implies P_k = \frac{1 - (q/p)^k}{1 - (q/p)^N}$$
+
+### 6.3 Tercera martingala $M_t^{(3)} = X_t^2 - t$ e identidad de Wald: duración esperada hasta la ruina $\mathbb{E}[\tau]$
+
+¿Cuántos pasos dura en promedio la partida antes de que una de las partes llegue a la ruina?
+
+#### (1) Juego justo ($p = q = 1/2$): martingala cuadrática $M_t = X_t^2 - t$
+
+En un paseo aleatorio simple y justo, cada incremento $\xi_{t+1} \in \{+1, -1\}$ tiene esperanza condicional $\mathbb{E}[\xi_{t+1} \mid \mathcal{F}_t] = 0$ y varianza condicional $\mathbb{E}[\xi_{t+1}^2 \mid \mathcal{F}_t] = 1$. Consideremos el proceso cuadrático compensado:
+
+$$M_t = X_t^2 - t$$
+
+Al calcular su esperanza condicional dada $\mathcal{F}_t$:
+
+$$\mathbb{E}[X_{t+1}^2 - (t + 1) \mid \mathcal{F}_t] = \mathbb{E}\big[X_t^2 + 2 X_t \xi_{t+1} + \xi_{t+1}^2 - t - 1 \;\big|\; \mathcal{F}_t\big] = X_t^2 + 0 + 1 - t - 1 = X_t^2 - t = M_t$$
+
+Por tanto, $M_t = X_t^2 - t$ es una martingala. Aplicamos el teorema de parada opcional al tiempo acotado $t \wedge \tau$ y obtenemos $\mathbb{E}[X_{t \wedge \tau}^2 - (t \wedge \tau)] = \mathbb{E}[X_0^2] = k^2$. Cuando $t \to \infty$, $t \wedge \tau$ crece hasta $\tau$ y se aplica el teorema de convergencia monótona; además, $X_{t \wedge \tau}^2 \le N^2$ permite aplicar convergencia acotada:
+
+$$\mathbb{E}[\tau] = \mathbb{E}[X_\tau^2] - k^2 = N^2 P_k + 0^2 (1 - P_k) - k^2 = N^2 \left(\frac{k}{N}\right) - k^2 = k(N - k)$$
+
+La fórmula $\mathbb{E}[\tau] = k(N - k)$ revela tres aspectos importantes:
+
+1. <strong>La duración crece cuadráticamente</strong>: si se empieza con $k = \$100$ y se intenta llegar a $N = \$200$ con apuestas justas de $\$1$, la partida dura en promedio $\mathbb{E}[\tau] = 100 \times (200 - 100) = 10{,}000$ rondas.
+2. <strong>Persistencia asimétrica</strong>: incluso empezando con solo $k = \$1$ frente a un casino con $N - k = \$999{,}999$, la duración esperada es $\mathbb{E}[\tau] = 1 \times 999{,}999 \approx 1{,}000{,}000$ rondas.
+3. <strong>Por qué $\mathbb{E}[\tau] = \infty$ frente a un casino infinito ($N \to \infty$)</strong>: al tomar el límite en $\mathbb{E}[\tau] = k(N - k)$:
+
+   $$\lim_{N \to \infty} \mathbb{E}[\tau] = \lim_{N \to \infty} k(N - k) = +\infty$$
+
+   Este es uno de los resultados contraintuitivos más conocidos de los procesos estocásticos: frente a una banca infinita en un juego justo ($p = 1/2$), <strong>la ruina ocurre con certeza ($\mathbb{P}(\tau_0 < \infty) = 1$), pero el tiempo esperado hasta la ruina es infinito ($\mathbb{E}[\tau_0] = +\infty$)</strong>. Por el principio de reflexión, el tiempo de primera llegada a $0$, $\tau_0$, tiene una cola de potencia pesada, $\mathbb{P}(\tau_0 > t) \sim \sqrt{\frac{2}{\pi}}\,k\,t^{-1/2}$, cuya suma diverge. Esta duración esperada infinita explica precisamente por qué las apuestas fijas frente a una banca infinita incumplen la <strong>condición 3</strong> del teorema de parada opcional de Doob.
+
+#### (2) Juego sesgado ($p \ne q$): identidad primera de Wald
+
+Cuando $p \ne q$, cada paso tiene deriva $\mu = p - q \ne 0$, por lo que $M_t = X_t - (p - q)t$ es una martingala. Al aplicar el teorema de parada opcional se obtiene esta aplicación de la <strong>primera identidad de Wald</strong>, $\mathbb{E}[X_\tau - X_0] = (p - q)\mathbb{E}[\tau]$. Con tiempo de parada de esperanza finita e incrementos acotados, la relación se deduce del teorema aplicado a la martingala ajustada por la deriva:
+
+$$\mathbb{E}[X_\tau] - k = (p - q) \mathbb{E}[\tau] \implies \mathbb{E}[\tau] = \frac{N P_k - k}{p - q} = \frac{1}{q - p} \left( k - N \frac{1 - (q/p)^k}{1 - (q/p)^N} \right)$$
+
+Frente a un casino de riqueza infinita ($N \to \infty$, de modo que $P_k \to 0$) con ventaja de la casa $q > p$, el tiempo esperado hasta la bancarrota es finito:
+
+$$\lim_{N \to \infty} \mathbb{E}[\tau] = \frac{k}{q - p} < \infty$$
