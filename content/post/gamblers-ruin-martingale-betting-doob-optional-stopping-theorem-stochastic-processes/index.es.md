@@ -170,3 +170,87 @@ $$\mathbb{E}[W_n - W_{n-1} \mid \mathcal{F}_{n-1}] = \mathbb{E}[H_n (M_n - M_{n-
 Si $\{M_t\}$ es una martingala, $\mathbb{E}[M_n - M_{n-1} \mid \mathcal{F}_{n-1}] = 0$, así que $\mathbb{E}[W_n \mid \mathcal{F}_{n-1}] = W_{n-1}$. Si $\{M_t\}$ es una supermartingala y $H_n \ge 0$, el producto es $\le 0$ y se obtiene $\mathbb{E}[W_n \mid \mathcal{F}_{n-1}] \le W_{n-1}$. $\blacksquare$
 
 Esta demostración muestra que, bajo las condiciones indicadas, una estrategia predecible acotada no puede mejorar la riqueza esperada en un instante fijo. No establece una conclusión incondicional para apuestas no acotadas ni para tiempos de parada arbitrarios; esos casos requieren comprobar por separado las condiciones de integrabilidad y de parada.
+
+---
+
+## Capítulo 5: El teorema de parada opcional de Doob — resolución de la paradoja
+
+### 5.1 El núcleo de la paradoja: ¿por qué $\mathbb{E}[W_n] = 0$ mientras que $\mathbb{E}[W_\tau] = +1$?
+
+Aquí aparece una pregunta matemática fundamental. Por el teorema de la transformada de martingala del capítulo anterior, en un juego justo de cara o cruz ($p = q = 1/2$), el proceso de riqueza $W_n$ de la estrategia Martingala de doblar la apuesta ($H_k = 2^{k-1} \mathbb{I}_{\{\tau \ge k\}}$), con riqueza inicial $W_0 = 0$, es una auténtica martingala. Por tanto, $\mathbb{E}[W_n] = 0$ en cada instante determinista $n \ge 0$.
+
+Sin embargo, en el instante aleatorio de parada $\tau = \inf\{n \ge 1 : W_n = +1\}$ (la primera victoria), se cumple $\mathbb{P}(\tau < \infty) = 1$ y $W_\tau = +1$ casi seguramente. Así pues:
+
+$$\mathbb{E}[W_\tau] = +1 \ne 0 = \mathbb{E}[W_0]$$
+
+¿Cómo puede una martingala cuya esperanza es $0$ en cada instante fijo $n = 1, 2, 3, \dots$ tener de repente esperanza $+1$ al evaluarla en el tiempo aleatorio $\tau$?
+
+La respuesta está en el <strong>teorema de parada opcional de Doob (OST)</strong>, que delimita cuándo las reglas de parada conservan la esperanza y cuándo pueden fallar los esquemas idealizados sin límites.
+
+### 5.2 Tiempos de parada y enunciado preciso del teorema de parada opcional
+
+> <strong>Definición (tiempo de parada)</strong>:
+> Una variable aleatoria $\tau : \Omega \to \{0, 1, 2, \dots\} \cup \{\infty\}$ es un <strong>tiempo de parada</strong> respecto de la filtración $\{\mathcal{F}_t\}_{t \ge 0}$ si, para cada instante determinista $t \ge 0$:
+>
+> $$\{\omega \in \Omega : \tau(\omega) \le t\} \in \mathcal{F}_t$$
+>
+> Es decir, con la información disponible en el instante $t$ se puede determinar si la regla ya se ha activado; no hace falta conocer el futuro.
+
+> <strong>Teorema (parada opcional de Doob / teorema de muestreo opcional)</strong>:
+> Sea $\{M_t\}_{t \ge 0}$ una martingala respecto de $\{\mathcal{F}_t\}_{t \ge 0}$ y sea $\tau$ un tiempo de parada finito casi seguramente ($\mathbb{P}(\tau < \infty) = 1$).
+> Para todo instante determinista $t \ge 0$, el tiempo de parada truncado $t \wedge \tau = \min(t, \tau)$ satisface $\mathbb{E}[M_{t \wedge \tau}] = \mathbb{E}[M_0]$.
+> Además, en el tiempo terminal $\tau$, la igualdad
+>
+> $$\mathbb{E}[M_\tau] = \mathbb{E}[M_0]$$
+>
+> queda garantizada si la familia detenida $\{M_{t \wedge \tau}\}_{t \ge 0}$ es <strong>uniformemente integrable (UI)</strong>. Bajo convergencia casi segura, la integrabilidad uniforme equivale a la convergencia en $L^1$; que las esperanzas sean iguales no basta para demostrar integrabilidad uniforme. En particular, la UI y la conservación de la esperanza se cumplen si se satisface <strong>al menos una</strong> de estas tres condiciones suficientes:
+>
+> 1. <strong>[Condición 1: tiempo de parada acotado]</strong> $\tau$ está acotado casi seguramente: existe una constante determinista $C < \infty$ tal que $\mathbb{P}(\tau \le C) = 1$.
+> 2. <strong>[Condición 2: proceso detenido acotado]</strong> Existe una constante determinista $K < \infty$ tal que $|M_{t \wedge \tau}| \le K$ casi seguramente para todo $t \ge 0$.
+> 3. <strong>[Condición 3: tiempo de parada integrable e incrementos condicionales acotados]</strong> La esperanza del tiempo de parada es finita, $\mathbb{E}[\tau] < \infty$, y existe una constante determinista $c < \infty$ tal que, en el evento $\{\tau > t\}$:
+>
+>    $$\mathbb{E}[\tau] < \infty \quad \text{y} \quad \mathbf{1}_{\{\tau > t\}}\,\mathbb{E}\big[|M_{t+1} - M_t| \;\big|\; \mathcal{F}_t\big] \le c \quad\text{casi seguramente para todo }t \ge 0$$
+
+### 5.3 Por qué la estrategia Martingala sin límites incumple las tres condiciones de Doob
+
+Comprobemos las tres condiciones para la estrategia idealizada de doblar la apuesta sin límites ($W_0 = 0$, $\tau = \inf\{t \ge 1 : W_t = +1\}$):
+
+- <strong>¿Se cumple la condición 1 ($\tau \le C$)? No.</strong> Aunque $\mathbb{P}(\tau < \infty) = 1$, cualquier racha finita de derrotas tiene probabilidad positiva: $\mathbb{P}(\tau > k) = 2^{-k} > 0$. Por ello, $\tau$ no tiene una cota determinista finita. En la práctica, la duración de la vida o el horario de cierre del casino imponen un límite temporal $C < \infty$, con lo que sí se cumple la condición 1.
+- <strong>¿Se cumple la condición 2 ($|W_{t \wedge \tau}| \le K$)? No.</strong> Tras $t$ derrotas consecutivas antes de $\tau$, la pérdida acumulada es $W_t = -(2^t - 1)$ y no está acotada inferiormente cuando $t \to \infty$. En la práctica, un capital finito $B = 2^K - 1$ o el límite de la mesa acota $W_{t \wedge \tau} \ge -(2^K - 1)$, y restaura la condición 2 y la igualdad $\mathbb{E}[W_{\tau \wedge K}] = 0$.
+- <strong>¿Se cumple la condición 3 ($\mathbb{E}[\tau] < \infty$ e incrementos condicionales acotados)? No.</strong> Curiosamente, el tiempo esperado hasta la primera victoria sí es finito y pequeño:
+
+  $$\mathbb{E}[\tau] = \sum_{k=1}^{\infty} k \left(\frac{1}{2}\right)^k = 2 < \infty$$
+
+  La condición falla por la segunda parte: los incrementos condicionales no están acotados. En el evento $\{\tau > t\}$, la siguiente apuesta es $|W_{t+1} - W_t| = 2^t$, que crece sin límite y no puede quedar por debajo de ninguna constante finita $c$.
+
+Veamos cómo la falta de <strong>integrabilidad uniforme (teorema de convergencia de Vitali)</strong> impide intercambiar el límite $t \to \infty$ con la esperanza. Para cada tiempo finito de truncamiento $t$, el tiempo $t \wedge \tau \le t$ está acotado y se aplica el teorema de parada opcional:
+
+$$\mathbb{E}[W_{t \wedge \tau}] = (+1)\left(1 - \frac{1}{2^t}\right) + \left(-(2^t - 1)\right)\left(\frac{1}{2^t}\right) = 1 - \frac{1}{2^t} - 1 + \frac{1}{2^t} = 0$$
+
+Al comparar el límite fuera y dentro de la esperanza aparece la discrepancia:
+
+$$\lim_{t \to \infty} \mathbb{E}[W_{t \wedge \tau}] = 0 \quad \ne \quad +1 = \mathbb{E}\left[\lim_{t \to \infty} W_{t \wedge \tau}\right] = \mathbb{E}[W_\tau]$$
+
+Una masa de probabilidad $2^{-t}$ que tiende a cero carga con una deuda $-(2^t - 1)$ que crece exponencialmente. Su contribución sigue siendo cercana a $-1$ cuando $t \to \infty$ («masa de probabilidad que escapa al infinito»), por lo que la familia no es uniformemente integrable.
+
+En general, si $X_t$ converge casi seguramente a $X$, la convergencia $\mathbb{E}[|X_t-X|] \to 0$ —que permite intercambiar límite y esperanza— equivale a que la familia $\{X_t\}$ sea uniformemente integrable. En este ejemplo, puede verse el fallo mediante el criterio de colas:
+
+$$\lim_{M \to \infty} \sup_{t \ge 0} \mathbb{E}\big[|W_{t \wedge \tau}| \cdot \mathbb{I}_{\{|W_{t \wedge \tau}| \ge M\}}\big] = 0$$
+
+Ese criterio no se satisface: la contribución de la cola en el evento $\{\tau > t\}$ es
+
+$$\mathbb{E}\big[|W_{t \wedge \tau}| \cdot \mathbb{I}_{\{\tau > t\}}\big] = (2^t - 1) \cdot \frac{1}{2^t} = 1 - \frac{1}{2^t} \xrightarrow{t \to \infty} 1 \ne 0$$
+
+La pérdida de integrabilidad uniforme explica por qué la estrategia parece generar $+1$ aunque la riqueza esperada siga siendo cero en cada instante fijo.
+
+```mermaid
+flowchart TD
+    Start["Martingala {M_t} y tiempo de parada τ (P(τ < ∞) = 1)"] --> CheckUI{"Teorema de Parada Opcional de Doob (OST)<br/>Comprobar las 3 condiciones suficientes de integrabilidad uniforme (UI)"}
+    CheckUI -->|"Condición 1: τ ≤ C c.s.<br/>(Horizonte temporal / número máximo de rondas)"| Valid["¡Se cumple la integrabilidad uniforme!<br/>lim E[M_(t∧τ)] = E[M_τ] = E[M_0]<br/>(La esperanza se conserva)"]
+    CheckUI -->|"Condición 2: |M_(t∧τ)| ≤ K c.s.<br/>(Capital finito o límite de mesa)"| Valid
+    CheckUI -->|"Condición 3: E[τ] < ∞ y 1_{τ>t} E[|ΔM_t| | F_t] ≤ c"| Valid
+    CheckUI -->|"No se cumple ninguna de estas condiciones suficientes"| Unknown["Por sí solas, estas condiciones no determinan si las esperanzas son iguales;<br/>hay que comprobar la UI u otro criterio de parada opcional"]
+    CheckUI -->|"Cálculo de la cola para este ejemplo"| Invalid["Esta familia no es uniformemente integrable"]
+    Invalid --> CaseA["Patología A: apuestas Martingala sin límites<br/>E[τ] = 2 < ∞, pero |ΔW_t| = 2^t → ∞<br/>En la práctica: el capital finito impone la condición 2"]
+    Invalid --> CaseB["Patología B: apuesta fija frente a una banca infinita (N → ∞)<br/>|ΔX_t| = 1 ≤ c, pero E[τ] = ∞<br/>En la práctica: una duración limitada impone la condición 1"]
+```
