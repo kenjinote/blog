@@ -597,38 +597,38 @@
     "post/galois/index.pt.md": {
       "source": "post/galois/index.md",
       "sourceHash": "d11713e6a131913d3d536372bfeb5c0ac64071b0c45e243765d535c419c37d25",
-      "translationHash": "05a6b1f01c5a6adcb2e7e132324d49ee7a47a0f4568fb29a833f68251d336053",
+      "translationHash": "b8ae49ecda5bb25e23f9dfe1be058244fcb828503b914540c7a067df6b29802c",
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Comparação direcionada japonês-português: corrigiu a cronologia dos exames, o contexto da morte do pai, os trabalhos submetidos à Academia, a incerteza do duelo, a nota no manuscrito, a anedota das últimas palavras e o alcance da afirmação sobre o polinômio geral. O artigo inteiro ainda não foi comparado frase a frase."
+          "note": "Completed a sentence-by-sentence comparison of all 44 Markdown body blocks with the Japanese source. Corrected the exam and father-death chronology, Academy submission and review history, duel participants and uncertainty, the manuscript-margin legend, and final-words anecdote."
         },
         "terminology": {
           "status": "checked",
-          "note": "Verificados os termos para resolução por radicais, corpos de característica zero, corpos de decomposição, extensões de Galois finitas, correspondência de Galois e polinômios gerais; outras seções continuam pendentes."
+          "note": "Checked Portuguese mathematical and historical terminology throughout, including corpos, grupos, correspondência de Galois, corpo de decomposição, extensões finitas, solvabilidade por radicais, and polinômios gerais."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Verificados o critério em característica zero, a correspondência de Galois finita com Gal(L/M), a distinção entre polinômio genérico e polinômio específico e a não solubilidade de S5."
+          "note": "Compared all mathematical explanations and formulas with the source; checked finite Galois correspondence with Gal(L/M) and reversed inclusion, the characteristic-zero criterion, and generic S_n versus specific-polynomial subgroups."
         },
         "code": {
-          "status": "not_applicable",
-          "note": "No executable code appears. The Mermaid correspondence diagram is present but has not been parsed or visually rendered."
+          "status": "checked",
+          "note": "The article contains no executable source code. Compared the Mermaid flowchart text, nodes, and arrow relationships with the source; Hugo generated the page, but the diagram was not independently rendered."
         },
         "links": {
           "status": "checked",
-          "note": "Os sete links em português para Galois, teoria de Galois, Legendre, Cauchy, Abel, Liouville e grupos/anéis/corpos foram gerados em um build Hugo direcionado. Os links globais /author/ e /pt/privacy/ e as URLs externas não foram auditados."
+          "note": "Audited all article links. The seven unique Portuguese routes for Galois, Galois theory, Legendre, Cauchy, Abel, Liouville, and groups/rings/fields were generated in the targeted Hugo build. Site-wide navigation and external URLs were outside this check."
         }
       },
-      "summary": "Revisão parcial por IA. Exageros históricos verificados e condições matemáticas principais foram corrigidos na fonte japonesa e na edição em português; as principais rotas de artigos em português também foram geradas. A edição continua com revisão incompleta.",
+      "summary": "Full AI sentence-by-sentence comparison of the Portuguese translation with the Japanese source across all 44 Markdown body blocks. Corrected historical wording, checked mathematical terminology and scope, compared diagram structure, and verified all linked article routes in a targeted Hugo build.",
       "limitations": [
-        "Revisor: Codex (IA); nenhum editor nativo de português aprovou o texto.",
-        "Foram comparados trechos específicos; a comparação frase a frase do artigo inteiro ainda precisa ser feita.",
-        "Outros detalhes históricos e URLs externas continuam sem verificação.",
-        "O diagrama Mermaid não foi analisado nem renderizado visualmente; não houve build completo do site nem verificação da versão publicada."
+        "Reviewer was Codex (AI); no native Portuguese editor has signed off.",
+        "Historical claims outside corrected passages were checked for translation fidelity but not all independently re-researched.",
+        "The Mermaid diagram was compared structurally but not rendered by a Mermaid renderer.",
+        "No full-site build or deployed-page review was performed; site-wide navigation and external links were outside the targeted route check."
       ],
       "sources": [
         {
@@ -661,10 +661,10 @@
           "/pt/p/liouville/",
           "/pt/p/groups-rings-and-fields/"
         ],
-        "renderedChecks": "O artigo Galois e as sete rotas de artigos em português vinculadas foram gerados. O build terminou; layouts ausentes no build parcial e traduções ausentes da interface em português geraram avisos.",
+        "renderedChecks": "All seven unique linked Portuguese article routes were generated. Rendered Galois HTML includes the revised submission chronology, named duel participant, and finite inclusion-reversing correspondence with Gal(L/M).",
         "warnings": [
-          "Build limitado aos artigos: layouts search/archive/JSON ausentes e strings de interface em português ausentes.",
-          "As rotas globais /author/ e /pt/privacy/ ficaram fora do conjunto. O Mermaid não foi validado visualmente; não houve build total nem verificação após publicação."
+          "Article-only build warns about absent search/archive/JSON home layouts and untranslated Portuguese site UI strings.",
+          "Site-wide routes were outside the targeted bundle. The Mermaid diagram was not independently rendered; no full-site or deployed-page review was performed."
         ]
       }
     },
