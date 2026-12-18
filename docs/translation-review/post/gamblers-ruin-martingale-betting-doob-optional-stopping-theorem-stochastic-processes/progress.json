@@ -43,6 +43,19 @@
       ],
       "sourceHash": "80b21c5d2958f75dcd832faefe348af8dfe17600e4ebb7fd33db2a8505bbdeea",
       "translationHash": "b39e734f094e9bdac65fa5cf0ed69020d2678e7ab82fb3e2fa154c6f5803846d"
+    },
+    "targeted_ost_es": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "targeted_correction_only_scope_incomplete",
+      "scope": "Spanish Chapter 3 OST summary and Mermaid diagram compared against the Japanese source's optional-stopping conditions and a university probability course reference; this is not a full Spanish article review.",
+      "findings": [
+        "The diagram incorrectly implied that failure to meet all three sufficient OST conditions entails failure of expectation preservation. The three conditions are sufficient, not necessary; when none applies, those conditions alone do not decide whether expectations agree.",
+        "The prose now limits the conclusion to what the sufficient conditions guarantee and notes uniform integrability as a general sufficient criterion."
+      ],
+      "sourceHash": "80b21c5d2958f75dcd832faefe348af8dfe17600e4ebb7fd33db2a8505bbdeea",
+      "translationHash": "14617d893edc06ea767cc6b3e33fbd6f5ee452ba3946dcfaf48109894e4f6b087",
+      "build": "Article-only Hugo v0.139.0 build succeeded and generated the Spanish route; article scope remains incomplete."
     }
   },
   "targetedEdits": {

@@ -86,10 +86,12 @@ $$P_k = \begin{cases} \dfrac{k}{N} & \text{si } p = q = \dfrac{1}{2} \;\text{(Ju
 
 Dada una filtración $\{\mathcal{F}_t\}_{t \ge 0}$, un proceso adaptado integrable $\{M_t\}_{t \ge 0}$ ($\mathbb{E}[|M_t|] < \infty$) es una <strong>Martingala</strong> si $\mathbb{E}[M_{t+1} \mid \mathcal{F}_t] = M_t$, una <strong>Submartingala</strong> si $\ge M_t$, y una <strong>Supermartingala</strong> si $\le M_t$. La <strong>integral estocástica discreta (transformada de martingala)</strong> $(H \cdot M)_n = \sum_{k=1}^n H_k (M_k - M_{k-1})$ demuestra que ninguna estrategia predecible $H_k \in \mathcal{F}_{k-1}$ puede vencer a un juego justo.
 
-El <strong>Teorema de Parada Opcional de Doob (OST)</strong> establece que para un tiempo de parada $\tau$, $\mathbb{E}[M_\tau] = \mathbb{E}[M_0]$ se cumple <strong>si y solo si</strong> $\{M_{t \wedge \tau}\}$ es uniformemente integrable, lo cual está garantizado si se cumple <strong>al menos una</strong> de estas tres condiciones:
+El <strong>Teorema de Parada Opcional de Doob (OST)</strong> garantiza que, para una martingala $M_t$ y un tiempo de parada finito casi seguramente $\tau$, se conserva la esperanza, $\mathbb{E}[M_\tau] = \mathbb{E}[M_0]$, si se cumple <strong>al menos una</strong> de estas tres condiciones suficientes:
 1. $\tau$ está acotado casi seguramente ($\tau \le C < \infty$), O
 2. $|M_{t \wedge \tau}| \le K < \infty$ está uniformemente acotado (capital finito), O
 3. $\mathbb{E}[\tau] < \infty$ y $\mathbb{E}[|M_{t+1} - M_t| \mid \mathcal{F}_t] \le c < \infty$.
+
+Estas condiciones son suficientes, pero no necesarias: si ninguna se cumple, el teorema por sí solo no permite concluir si las esperanzas son iguales. Una formulación general usa la integrabilidad uniforme del proceso detenido $\{M_{t \wedge \tau}\}$ como criterio suficiente para pasar al límite.
 
 ```mermaid
 flowchart TD
@@ -97,7 +99,7 @@ flowchart TD
     CheckUI -->|"1. τ ≤ C c.s. (Tiempo acotado)"| Valid["¡Integrabilidad uniforme satisfecha!<br/>Se conserva E[M_τ] = E[M_0]"]
     CheckUI -->|"2. |M_(t∧τ)| ≤ K c.s. (Capital finito / Límite)"| Valid
     CheckUI -->|"3. E[τ] < ∞ e incrementos |ΔM_t| ≤ c"| Valid
-    CheckUI -->|"Las 3 condiciones violadas (Infinito irreal)"| Invalid["Colapso del OST: lim E[M_(t∧τ)] ≠ E[M_τ]"]
+    CheckUI -->|"Ninguna condición verificada"| Unknown["Estas condiciones no bastan para concluir si E[M_τ] = E[M_0]"]
 ```
 
 Finalmente, usando la <strong>Identidad de Wald</strong> y la martingala cuadrática $M_t = X_t^2 - t$ en el juego justo ($p = 1/2$), obtenemos al instante la <strong>duración esperada hasta la ruina</strong>:
