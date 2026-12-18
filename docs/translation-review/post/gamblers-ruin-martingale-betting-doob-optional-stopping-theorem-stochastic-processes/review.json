@@ -162,6 +162,49 @@
         "U.S. President’s Working Group, LTCM report: https://home.treasury.gov/system/files/236/hedgfund.pdf",
         "Heath, Pruitt, and Sudderth, “Subfair red-and-black with a limit,” Proc. AMS 35 (1972): https://scispace.com/pdf/subfair-red-and-black-with-a-limit-45sto1m0cy.pdf"
       ]
+    },
+    "post/gamblers-ruin-martingale-betting-doob-optional-stopping-theorem-stochastic-processes/index.fr.md": {
+      "source": "post/gamblers-ruin-martingale-betting-doob-optional-stopping-theorem-stochastic-processes/index.ja.md",
+      "sourceHash": "b6016fabe4e441acc02a78d10cfcda369c381451634fd0faa4831b08521f610e",
+      "translationHash": "dd3826dee337a5fa4126048106a413ec665255481a02bfaf873869413fd58c04",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the French title/introduction and Chapters 1–7 against Japanese. Expanded missing derivations/sections and corrected the Wells history, Bold Play scope, and Barings/LTCM analogy."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked terms for the Martingale betting system versus martingale process, filtration, stopping time, uniform integrability, gambler’s ruin, FTAP, and Kelly."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Recalculated q=19/37 loss probabilities, waiting time and roulette outcomes; checked gambler’s-ruin recurrence, OST conditions, duration formulas, synthesis table, and Kelly optimum."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code. Chapter 1 and Chapter 5 Mermaid diagrams were checked statically against the surrounding claims; no browser visual rendering."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "No direct hyperlinks in the French article. Historical claims were checked against official UK/U.S. reports; deployed links were not audited."
+        }
+      },
+      "summary": "AI review of the French title/introduction and Chapters 1–7 against Japanese. Expanded missing content, corrected numerical/historical/theorem overclaims, and added the full martingale, optional-stopping, duration, and finance chapters. Overall scope remains incomplete pending native-language review, visual diagram inspection, full-site integration, and deployment checks.",
+      "limitations": [
+        "AI reviewer; no native French editor signed off.",
+        "Mermaid diagrams checked statically and not visually rendered.",
+        "Only an article-only Hugo build passed; the full-site build did not complete due high memory use.",
+        "No deployed-page verification."
+      ],
+      "referencesChecked": [
+        "UK Board of Banking Supervision Barings inquiry: https://www.gov.uk/government/publications/report-into-the-collapse-of-barings-bank",
+        "U.S. President’s Working Group LTCM report: https://home.treasury.gov/system/files/236/hedgfund.pdf",
+        "Heath, Pruitt, and Sudderth, “Subfair red-and-black with a limit,” Proc. AMS 35 (1972): https://scispace.com/pdf/subfair-red-and-black-with-a-limit-45sto1m0cy.pdf"
+      ]
     }
   }
 }

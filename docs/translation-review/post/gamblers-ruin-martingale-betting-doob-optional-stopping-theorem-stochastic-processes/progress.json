@@ -16,7 +16,7 @@
       "ar": 4,
       "de": 4,
       "es": 8,
-      "fr": 4,
+      "fr": 8,
       "hi": 4,
       "id": 4,
       "ko": 4,
@@ -30,7 +30,7 @@
       "Japanese and English contain 8 display equations in Chapter 1. Each of the other 11 translations contains only 2 display equations there.",
       "Chapter 1 contains a Mermaid flowchart in all 13 editions; its 8 directed edges were counted, but only Japanese and English labels were compared semantically.",
       "Spanish now contains the introduction and Chapters 1–7; Chapters 1–3 were expanded and compared sentence by sentence with Japanese. Chapter-specific evidence records current checks.",
-      "Eight non-English editions (ar, de, fr, hi, id, ko, pt, ru) still omit Chapters 4–7. Spanish, Simplified Chinese, and Traditional Chinese now have all seven chapters; both Chinese editions were compared with Japanese, but remain AI-only pending visual and publication checks."
+      "Seven non-English editions (ar, de, hi, id, ko, pt, ru) still omit Chapters 4–7. Spanish, Simplified Chinese, Traditional Chinese, and French now contain the full seven-chapter structure, but all remain AI-only and require visual/publication checks."
     ]
   },
   "sectionReviews": {
@@ -564,6 +564,136 @@
       "limitations": [
         "No native-language editor sign-off. Diagrams checked statically, not visually rendered. No deployed-page verification."
       ]
+    },
+    "introduction_fr": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "French title, description, and introduction compared with Japanese, including Casanova and Charles Wells history, the double-bet setup, and the probability-one statement.",
+      "findings": [
+        "Removed the inaccurate claim that Wells was ruined by the Law of Large Numbers.",
+        "Replaced a blanket claim about modern traders with a qualified explanation that short-term wins can be mistaken for an edge."
+      ],
+      "sourceHash": "b6016fabe4e441acc02a78d10cfcda369c381451634fd0faa4831b08521f610e",
+      "translationHash": "dd3826dee337a5fa4126048106a413ec665255481a02bfaf873869413fd58c04",
+      "limitations": [
+        "AI reviewer; no native French editor sign-off. Mermaid diagrams checked statically, not visually rendered. No deployed-page verification."
+      ]
+    },
+    "chapter1_fr": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "French Chapter 1 compared against Japanese: bankroll and table-limit model, loss table, waiting-time formula, finite-cycle expectation, total turnover, infinite expected last stake, Mermaid diagram, and historical tail-risk analogy.",
+      "findings": [
+        "Added missing k rows and expected 1,610-spin/32-hour waiting-time estimate.",
+        "Corrected the q=19/37 table frequencies and verified reciprocal counts at k=15 and k=20.",
+        "Checked E[ΔW]=1−(2q)^K, expected turnover, and roulette examples; qualified Barings/LTCM as leveraged tail-risk cases, not casino Martingale systems."
+      ],
+      "sourceHash": "b6016fabe4e441acc02a78d10cfcda369c381451634fd0faa4831b08521f610e",
+      "translationHash": "dd3826dee337a5fa4126048106a413ec665255481a02bfaf873869413fd58c04",
+      "limitations": [
+        "AI reviewer; no native French editor sign-off. Mermaid diagrams checked statically, not visually rendered. No deployed-page verification."
+      ],
+      "mathCheck": "Calculated q^k at k=5,10,15,20,30, waiting time, turnover, and expected cycle results."
+    },
+    "chapter2_fr": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "French Chapter 2 compared with Japanese: Pascal/Fermat/Huygens chronology, absorbing random walk, boundaries, stopping time, first-step recurrence, difference sequence, telescoping solution, fair and biased cases, and q/p→1 limit.",
+      "findings": [
+        "Expanded the abbreviated history and derivation, including Carcavi, the 1657 text, and later Bernoulli/de Moivre work.",
+        "Verified P_k=k/N and P_k=[1−(q/p)^k]/[1−(q/p)^N], with ruin probability 1−P_k."
+      ],
+      "sourceHash": "b6016fabe4e441acc02a78d10cfcda369c381451634fd0faa4831b08521f610e",
+      "translationHash": "dd3826dee337a5fa4126048106a413ec665255481a02bfaf873869413fd58c04",
+      "limitations": [
+        "AI reviewer; no native French editor sign-off. Mermaid diagrams checked statically, not visually rendered. No deployed-page verification."
+      ],
+      "mathCheck": "Checked recurrence, boundary values, geometric sum, fair/biased formulas, and continuous limit."
+    },
+    "chapter3_fr": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "French Chapter 3 compared with Japanese and corrected English: infinite-house fair and positive-edge limits, European/American roulette calculations, comparison table, and Dubins–Savage statement.",
+      "findings": [
+        "Added the missing three-consequence chapter.",
+        "Restricted Bold Play optimality to the classic independent even-money model with unlimited horizon and no house limit; the Law of Large Numbers alone is not presented as proof.",
+        "Recalculated roulette success and ruin probabilities."
+      ],
+      "sourceHash": "b6016fabe4e441acc02a78d10cfcda369c381451634fd0faa4831b08521f610e",
+      "translationHash": "dd3826dee337a5fa4126048106a413ec665255481a02bfaf873869413fd58c04",
+      "limitations": [
+        "AI reviewer; no native French editor sign-off. Mermaid diagrams checked statically, not visually rendered. No deployed-page verification."
+      ],
+      "mathCheck": "Recalculated (19/18)^100 and (10/9)^100 and their success/ruin percentages."
+    },
+    "chapter4_fr": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "French Chapter 4 compared with Japanese and corrected English: Ville/Doob history, filtration, adaptation, martingale classes, predictable process, martingale transform, and strategy theorem.",
+      "findings": [
+        "Separated betting-system terminology from stochastic-process terminology and corrected the historical account.",
+        "Qualified fixed-time expectation preservation to bounded predictable strategies and the stated integrability assumptions."
+      ],
+      "sourceHash": "b6016fabe4e441acc02a78d10cfcda369c381451634fd0faa4831b08521f610e",
+      "translationHash": "dd3826dee337a5fa4126048106a413ec665255481a02bfaf873869413fd58c04",
+      "limitations": [
+        "AI reviewer; no native French editor sign-off. Mermaid diagrams checked statically, not visually rendered. No deployed-page verification."
+      ],
+      "mathCheck": "Checked conditional-expectation transform and fair/supermartingale conclusions."
+    },
+    "chapter5_fr": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "French Chapter 5 compared with Japanese and corrected English: stopping-time definition, UI, three sufficient OST conditions, bounded truncations, doubling-tail example, and Mermaid diagram.",
+      "findings": [
+        "Removed the false “expectation equality iff UI” statement.",
+        "Added the active-event indicator to condition 3 and clarified that failure to establish listed sufficient conditions is inconclusive.",
+        "Checked the finite-time/terminal expectation discrepancy and tail explanation."
+      ],
+      "sourceHash": "b6016fabe4e441acc02a78d10cfcda369c381451634fd0faa4831b08521f610e",
+      "translationHash": "dd3826dee337a5fa4126048106a413ec665255481a02bfaf873869413fd58c04",
+      "limitations": [
+        "AI reviewer; no native French editor sign-off. Mermaid diagrams checked statically, not visually rendered. No deployed-page verification."
+      ],
+      "mathCheck": "Verified E[τ]=2 and the non-vanishing tail-expectation argument."
+    },
+    "chapter6_fr": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "French Chapter 6 compared with Japanese: fair and biased ruin probabilities, exponential martingale, quadratic martingale, convergence arguments, and Wald identity.",
+      "findings": [
+        "Expanded the formerly combined summary into separate probability and expected-duration derivations.",
+        "Retained finite/infinite barrier distinction and Wald assumptions."
+      ],
+      "sourceHash": "b6016fabe4e441acc02a78d10cfcda369c381451634fd0faa4831b08521f610e",
+      "translationHash": "dd3826dee337a5fa4126048106a413ec665255481a02bfaf873869413fd58c04",
+      "limitations": [
+        "AI reviewer; no native French editor sign-off. Mermaid diagrams checked statically, not visually rendered. No deployed-page verification."
+      ],
+      "mathCheck": "Checked (q/p)^X_t martingale, P_k formulas, Eτ=k(N−k), and biased drift identity."
+    },
+    "chapter7_fr": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "French Chapter 7 compared with Japanese and corrected English: synthesis table, finite/infinite OST scope, FTAP, local martingales, risk-neutral valuation, Kelly assumptions, and repeated-cycle risk.",
+      "findings": [
+        "Qualified FTAP to standard semimartingale and trading assumptions; distinguished local and true martingales.",
+        "Restricted f*=p−q to independent even-money bets and retained practical constraints."
+      ],
+      "sourceHash": "b6016fabe4e441acc02a78d10cfcda369c381451634fd0faa4831b08521f610e",
+      "translationHash": "dd3826dee337a5fa4126048106a413ec665255481a02bfaf873869413fd58c04",
+      "limitations": [
+        "AI reviewer; no native French editor sign-off. Mermaid diagrams checked statically, not visually rendered. No deployed-page verification."
+      ],
+      "mathCheck": "Checked table entries against Chapters 1–6; verified f*=p−q from the log-growth objective for p+q=1."
     }
   },
   "targetedEdits": {
@@ -595,7 +725,8 @@
       "status": "unreviewed"
     },
     "post/gamblers-ruin-martingale-betting-doob-optional-stopping-theorem-stochastic-processes/index.fr.md": {
-      "status": "unreviewed"
+      "status": "scope_incomplete",
+      "note": "French title/introduction and Chapters 1–7 compared with Japanese; math and source claims checked. Mermaid diagrams were static checks; no native-language sign-off, full-site build, or deployed check."
     },
     "post/gamblers-ruin-martingale-betting-doob-optional-stopping-theorem-stochastic-processes/index.hi.md": {
       "status": "unreviewed"
@@ -626,12 +757,12 @@
     "hugoVersion": "v0.139.0 extended",
     "exitCode": 0,
     "generatedArticlePages": 13,
-    "renderedChecks": "Fresh article-only build generated all 13 localized article routes. Verified the Traditional Chinese route includes Chapters 1–7, waiting-time estimate, expected roulette values, Kelly section, and Mermaid source. Static route checks passed.",
+    "renderedChecks": "Fresh article-only build generated all 13 localized article routes. French route contains Chapters 1–7; verified roulette values, Kelly conclusion, and both Mermaid blocks in generated HTML. No browser visual or deployed-page verification.",
     "warnings": [
-      "Article-only build reports missing search/archive/JSON home layouts.",
+      "Article-only build warns about missing search/archive/JSON home layouts.",
       "Portuguese theme translation warnings remain.",
-      "Full-site Hugo build did not complete due high memory use.",
-      "No browser visual, accessibility, or deployed-page check."
+      "Full-site build did not complete due high memory use.",
+      "No accessibility or deployment check."
     ]
   },
   "integration": {
@@ -643,10 +774,10 @@
     "postPublicationChecks": "Pending integration into publication branch, deployment, and deployed-page verification."
   },
   "remaining": [
-    "Review and expand Chapters 4–7 in the other eight non-English translations that still omit them; review each entire translation before changing language status.",
-    "Obtain native-language review where available; visually inspect all Mermaid diagrams and rendered pages.",
-    "Run full-site integration and verify pages and links after deployment.",
-    "Continue auditing all remaining articles and translations; this evidence covers one priority article."
+    "Review and expand Chapters 4–7 in the other seven non-English translations that still omit them; review each entire translation before changing language status.",
+    "Obtain native-language editorial review where available and visually inspect all Mermaid diagrams.",
+    "Run full-site integration checks and verify pages/links after deployment.",
+    "Continue auditing every remaining article and translation; this record covers one priority article."
   ],
   "targetedCorrections": {
     "european_roulette_11_locales": {
@@ -671,7 +802,8 @@
         },
         "fr": {
           "translationHash": "cde6ffeaf2093325d9a16275789739a350947b16f2cec600fd73f965b9f4f780",
-          "scope": "Chapter 3 European roulette success/ruin percentages."
+          "scope": "Chapter 3 European roulette success/ruin percentages.",
+          "hashScopeNote": "Historical targeted check hash for the earlier abbreviated French edition. Current expanded French Chapters 1 and 3 were checked against Japanese and supersede that limited record."
         },
         "hi": {
           "translationHash": "5e3ee6e41daf9813f625ad4c644f73e5cf742a5354f5e04e4bc7c4c2d4e23974",
@@ -749,7 +881,8 @@
         },
         "fr": {
           "translationHash": "d570dbcff2442a59f66099433b7a5dcfe518cae956054dafd2df3ca3112523e2",
-          "scope": "Searched the Chapter 1 tail table; corrected stale displayed frequency if present. No full article review."
+          "scope": "Searched the Chapter 1 tail table; corrected stale displayed frequency if present. No full article review.",
+          "hashScopeNote": "Historical targeted check hash for the earlier abbreviated French edition. Current expanded French Chapters 1 and 3 were checked against Japanese and supersede that limited record."
         },
         "hi": {
           "translationHash": "e07ef3088e7a2e8148910ba19a198f73d3e553dfb26edc170e3908dbe66752e0",
