@@ -686,7 +686,7 @@ $$\lim_{N \to \infty} \mathbb{E}[\tau] = \frac{k}{q - p} < \infty$$
 | <strong>① 無制限マーチンゲール倍賭け法</strong>（理想空間：$B = \infty$） | $p = q = 1/2$<br/>賭け金 $b_t = 2^{t-1}$ | $1$ ($100\%$) | $0$ ($0\%$) | $+1$ （見かけ上のパラドックス） | $\mathbb{E}[\tau] = \frac{1}{p} = 2$ | <strong>3つの十分条件はいずれも不成立</strong>（尾部期待値が消えず、一様可積分ではない） |
 | <strong>② 現実のマーチンゲール倍賭け法</strong>（有限資金 $B = 2^K - 1$） | 任意の $p, q$<br/>最大 $K$ 連敗まで | $1 - q^K$ | $q^K$ | $1 - (2q)^K \le 0$<br/>（公平なら $0$、カジノなら負で $K$ と共に悪化） | $\frac{1 - q^K}{p}$ | <strong>条件1・条件2が成立</strong>（有界性により期待値保存則が完全に復活） |
 | <strong>③ ギャンブラーの破産（公平な定額ベット）</strong> | $p = q = 1/2$<br/>賭け金 $b_t = 1$ | $\dfrac{k}{N}$<br/>（$N \to \infty$ で $0$） | $1 - \dfrac{k}{N}$<br/>（$N \to \infty$ で <strong>$100\%$</strong>） | $0$ | $k(N - k)$<br/>（$N \to \infty$ で <strong>$\infty$</strong>） | 有限 $N$ なら<strong>条件2成立</strong>。<br/>$N \to \infty$ では $\mathbb{E}[\tau] = \infty$ により<strong>条件3が破綻</strong> |
-| <strong>④ ギャンブラーの破産（不利な定額ベット）</strong> | $p < q$<br/>賭け金 $b_t = 1$ | $\dfrac{1 - (q/p)^k}{1 - (q/p)^N}$<br/>（指数関数的に減衰） | $1 - P_k$<br/>（$k=100, N=200$ ルーレットで <strong>$99.55\% \sim 99.997\%$</strong>） | $(p - q)\mathbb{E}[\tau] < 0$ | $\dfrac{k - N P_k}{q - p}$<br/>（$N \to \infty$ で $\dfrac{k}{q - p}$） | 優マルチンゲールかつ<strong>条件2・3が成立</strong>（時間はかかるほど確実に負ける） |
+| <strong>④ ギャンブラーの破産（不利な定額ベット）</strong> | $p < q$<br/>賭け金 $b_t = 1$ | $\dfrac{1 - (q/p)^k}{1 - (q/p)^N}$<br/>（指数関数的に減衰） | $1 - P_k$<br/>（$k=100, N=200$ ルーレットで <strong>$99.55\% \sim 99.997\%$</strong>） | $(p - q)\mathbb{E}[\tau] < 0$ | $\dfrac{k - N P_k}{q - p}$<br/>（$N \to \infty$ で $\dfrac{k}{q - p}$） | 優マルチンゲール。$N$ が有限なら<strong>条件2・3が成立</strong>する。$N \to \infty$ では条件2の有界性は失われる一方、$p < q$ なら条件3の有限期待時間・有界増分は保たれる。 |
 
 ### 7.1 資産価格付けの基本定理（FTAP）とケリー基準（Kelly Criterion）への昇華
 

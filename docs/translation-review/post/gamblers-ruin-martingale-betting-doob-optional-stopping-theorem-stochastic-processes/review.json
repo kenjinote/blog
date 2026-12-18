@@ -3,15 +3,15 @@
   "reviews": {
     "post/gamblers-ruin-martingale-betting-doob-optional-stopping-theorem-stochastic-processes/index.en.md": {
       "source": "post/gamblers-ruin-martingale-betting-doob-optional-stopping-theorem-stochastic-processes/index.ja.md",
-      "sourceHash": "79d56fb91267b08349d4ab15e6713202d165b869f993d2cb323ccf5ed527e0d7",
-      "translationHash": "436370678240275cde4cb313d299ee4eb9bf486d58bc6a05b9f11243fa5ab73c",
+      "sourceHash": "aee797b934aeed0a1f2825f322d73f2403bb6dd06dac802c6c1cd935684c166c",
+      "translationHash": "0d9df8a2c6521d8f65151db242eb4be9a1999337bedfde191917da5ddcb80f6c",
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the English introduction and Chapters 1–7 with Japanese. Corrected numerical and conceptual errors in Chapters 1, 3, 4, 5, and 6; Chapter 7's FTAP and Kelly claims are now qualified to the relevant models and assumptions. The article's other 11 translations remain unreviewed."
+          "note": "Compared the English introduction and Chapters 1–7 with Japanese. Corrected numerical and conceptual errors in Chapters 1, 3, 4, 5, and 6; Chapter 7's FTAP and Kelly claims are now qualified to the relevant models and assumptions. The article's other 11 translations remain unreviewed. The biased flat-betting row now distinguishes finite N (conditions 2 and 3) from the N→∞ limit (condition 2 no longer applies; condition 3 remains valid for p<q)."
         },
         "terminology": {
           "status": "checked",
@@ -19,7 +19,7 @@
         },
         "mathematics": {
           "status": "checked",
-          "note": "Compared display equations throughout English Chapters 1–7 with Japanese; recalculated the Chapter 1 wait estimate and Chapter 3 roulette values; checked Chapters 2, 4–6 probability, stopping, and duration formulas; differentiated the Kelly growth function to verify f*=p−q."
+          "note": "Compared display equations throughout English Chapters 1–7 with Japanese; recalculated the Chapter 1 wait estimate and Chapter 3 roulette values; checked Chapters 2, 4–6 probability, stopping, and duration formulas; differentiated the Kelly growth function to verify f*=p−q. Rechecked the biased-game OST condition row against boundedness for finite versus infinite upper barriers."
         },
         "code": {
           "status": "checked",
@@ -30,7 +30,7 @@
           "note": "No direct hyperlinks occur in the reviewed English article. The cited sources for martingale history, OST, FTAP, and Kelly were checked against academic or primary sources. The remaining 11 translations and deployed-page links have not been audited."
         }
       },
-      "summary": "Full sentence-level AI review of the English introduction and Chapters 1–7 against Japanese, with corrections to mathematical values and overbroad theorem claims. The overall article translation-review objective remains incomplete because the other 11 editions, visual integration, and deployed page have not been reviewed.",
+      "summary": "Full sentence-level AI review of the English introduction and Chapters 1–7 against Japanese, with corrections to mathematical values and overbroad theorem claims. The overall article translation-review objective remains incomplete because the other 11 editions, visual integration, and deployed page have not been reviewed. The synthesis table now states which sufficient OST conditions apply for finite N and in the N→∞ limit.",
       "limitations": [
         "The other 11 translated editions remain unreviewed; each is structurally abbreviated and lacks Chapters 4–7.",
         "The Chapter 1 and Chapter 5 Mermaid diagrams were checked statically but not visually rendered.",

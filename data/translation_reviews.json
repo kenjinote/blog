@@ -32332,11 +32332,11 @@
       "source": "post/gamblers-ruin-martingale-betting-doob-optional-stopping-theorem-stochastic-processes/index.ja.md",
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
-      "sourceHash": "79d56fb91267b08349d4ab15e6713202d165b869f993d2cb323ccf5ed527e0d7",
-      "translationHash": "436370678240275cde4cb313d299ee4eb9bf486d58bc6a05b9f11243fa5ab73c",
+      "sourceHash": "aee797b934aeed0a1f2825f322d73f2403bb6dd06dac802c6c1cd935684c166c",
+      "translationHash": "0d9df8a2c6521d8f65151db242eb4be9a1999337bedfde191917da5ddcb80f6c",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/gamblers-ruin-martingale-betting-doob-optional-stopping-theorem-stochastic-processes/review.json",
-      "evidenceHash": "5820eea352f2c12aba69bb2f1f63c2e2fa1b75a6a68f41bdc0fd6bf18e7521e9",
+      "evidenceHash": "c25e4886292b30077a33a387d097bfa765f030ab8845f7f1e35149718d2e49fb",
       "scopeIncomplete": true
     }
   }

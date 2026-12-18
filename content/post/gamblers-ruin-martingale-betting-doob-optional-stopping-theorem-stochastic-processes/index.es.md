@@ -318,3 +318,28 @@ $$\mathbb{E}[X_\tau] - k = (p - q) \mathbb{E}[\tau] \implies \mathbb{E}[\tau] = 
 Frente a un casino de riqueza infinita ($N \to \infty$, de modo que $P_k \to 0$) con ventaja de la casa $q > p$, el tiempo esperado hasta la bancarrota es finito:
 
 $$\lim_{N \to \infty} \mathbb{E}[\tau] = \frac{k}{q - p} < \infty$$
+
+---
+
+## Capítulo 7: Síntesis y perspectivas para las finanzas matemáticas — del teorema fundamental de valoración de activos al criterio de Kelly
+
+Resumamos en una tabla comparativa las propiedades de cuatro regímenes canónicos de la riqueza estocástica:
+
+| Estrategia y régimen del juego | Dinámica por paso | Probabilidad de alcanzar la meta $P_k$ | Probabilidad de ruina $R_k$ | Beneficio neto esperado $\mathbb{E}[\Delta W]$ | Duración esperada $\mathbb{E}[\tau]$ | Teorema de parada opcional de Doob (integrabilidad uniforme) |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| <strong>1. Doblar la apuesta Martingala sin límites</strong> (idealización $B = \infty$) | $p = q = 1/2$<br/>Apuesta $b_t = 2^{t-1}$ | $1$ ($100\%$) | $0$ ($0\%$) | $+1$ (paradoja aparente) | $\mathbb{E}[\tau] = \frac{1}{p} = 2$ | <strong>No se cumple ninguna de las 3 condiciones suficientes</strong> (la contribución de la cola no desaparece y la familia detenida no es UI) |
+| <strong>2. Doblar la apuesta Martingala en la práctica</strong> (capital finito $B = 2^K - 1$) | Cualesquiera $p,q$<br/>Máximo $K$ derrotas | $1 - q^K$ | $q^K$ | $1 - (2q)^K \le 0$<br/>($0$ si el juego es justo; negativo y empeora con $K$ si $q > 1/2$) | $\dfrac{1 - q^K}{p}$ | <strong>Cumple las condiciones 1 y 2</strong> (la acotación restaura la conservación de la esperanza) |
+| <strong>3. Ruina del jugador: apuestas fijas en un juego justo</strong> | $p = q = 1/2$<br/>Apuesta $b_t = 1$ | $\dfrac{k}{N}$<br/>($0$ cuando $N \to \infty$) | $1 - \dfrac{k}{N}$<br/>(<strong>$100\%$</strong> cuando $N \to \infty$) | $0$ | $k(N - k)$<br/>(<strong>$\infty$</strong> cuando $N \to \infty$) | <strong>Cumple la condición 2</strong> si $N$ es finito; <strong>incumple la condición 3</strong> ($\mathbb{E}[\tau] = \infty$) cuando $N \to \infty$ |
+| <strong>4. Ruina del jugador: apuestas fijas en un juego sesgado</strong> | $p < q$<br/>Apuesta $b_t = 1$ | $\dfrac{1 - (q/p)^k}{1 - (q/p)^N}$<br/>(decrece exponencialmente) | $1 - P_k$<br/>(<strong>$99,55\%$–$99,997\%$</strong> en la ruleta con $k=100, N=200$) | $(p - q)\mathbb{E}[\tau] < 0$ | $\dfrac{k - N P_k}{q - p}$<br/>($\dfrac{k}{q - p}$ cuando $N \to \infty$) | Es una supermartingala; <strong>para $N$ finito cumple las condiciones 2 y 3.</strong> Cuando $N \to \infty$, deja de cumplirse la condición 2, mientras que la condición 3 se mantiene si $p < q$. |
+
+### 7.1 El teorema fundamental de valoración de activos (FTAP) y el criterio de Kelly
+
+El marco de martingalas de Joseph Doob ocupa un lugar central en las <strong>finanzas cuantitativas</strong> modernas. Bajo los supuestos estándar de un mercado semimartingala y restricciones de negociación adecuadas, el <strong>primer teorema fundamental de valoración de activos (FTAP)</strong> —desarrollado en trabajos de Harrison y Kreps (1979), y de Delbaen y Schachermayer (1994)— establece que la ausencia de <strong>almuerzos gratis con riesgo que tiende a cero (No Free Lunch with Vanishing Risk, NFLVR)</strong> equivale a la existencia de una medida de probabilidad $\mathbb{Q}$ equivalente a $\mathbb{P}$ bajo la cual los precios descontados de los activos son martingalas locales. Con condiciones adicionales de integrabilidad, son martingalas verdaderas.
+
+La valoración de Black–Scholes y la de derivados modernos emplean esperanzas de pagos descontados bajo una medida neutral al riesgo, de acuerdo con los supuestos del modelo elegido. Algunas estrategias de promediar a la baja y de vender opciones pueden generar ganancias pequeñas frecuentes, pero también pérdidas grandes y poco frecuentes. Una tasa de aciertos alta no demuestra por sí sola que exista arbitraje ni que el riesgo sea bajo: importan el modelo, la integrabilidad, la admisibilidad de las estrategias y las restricciones de capital, así como la diferencia entre una martingala local y una martingala verdadera.
+
+¿Qué ocurre si se tiene una ventaja real en un juego independiente de pago par con probabilidad de ganar $p > 1/2$? ¿Cómo conviene dimensionar las apuestas para maximizar el crecimiento a largo plazo en este modelo idealizado?
+
+En 1956, el físico de Bell Labs <strong>John L. Kelly Jr.</strong>, basándose en la teoría de la información de Claude Shannon, obtuvo la fracción óptima para este modelo de pago par: <strong>apostar en cada ronda una fracción fija $f^* = p - q$ del capital actual $X_t$</strong> (reducir la apuesta después de las pérdidas y aumentarla después de las ganancias). La riqueza evoluciona según $X_t = X_0 \prod_{i=1}^t (1 + f^* \xi_i)$ y permanece positiva en cada instante finito; por tanto, en este modelo la probabilidad de alcanzar exactamente cero es <strong>nula</strong>. Esto no garantiza que se evite la ruina en la práctica, donde hay costes, límites o apuestas mínimas. La fracción maximiza la tasa asintótica de crecimiento logarítmico $g(f) = p \log(1 + f) + q \log(1 - f)$.
+
+Si, con capital finito, se repite indefinidamente una estrategia cuyos ciclos independientes tienen una probabilidad positiva fija de pérdida catastrófica, la ruina acaba siendo segura. En cambio, en el modelo idealizado de Kelly las apuestas proporcionales maximizan el crecimiento logarítmico a largo plazo; los resultados reales siguen dependiendo de los supuestos y las restricciones del mercado.

@@ -6,7 +6,7 @@
   "status": "partial_review_incomplete_scope",
   "source": {
     "file": "post/gamblers-ruin-martingale-betting-doob-optional-stopping-theorem-stochastic-processes/index.ja.md",
-    "hash": "79d56fb91267b08349d4ab15e6713202d165b869f993d2cb323ccf5ed527e0d7"
+    "hash": "aee797b934aeed0a1f2825f322d73f2403bb6dd06dac802c6c1cd935684c166c"
   },
   "structuralAudit": {
     "method": "Compared top-level Markdown headings and Chapter 1 display-equation counts; this is a coverage screen, not a full translation review.",
@@ -15,7 +15,7 @@
       "en": 8,
       "ar": 4,
       "de": 4,
-      "es": 7,
+      "es": 8,
       "fr": 4,
       "hi": 4,
       "id": 4,
@@ -32,7 +32,8 @@
       "Chapter 1 contains a Mermaid flowchart in all 13 editions; its 8 directed edges were counted, but only Japanese and English labels were compared semantically.",
       "Spanish Chapter 4 sections 4.1–4.3 were added and compared with the Japanese source; the other ten non-English editions still structurally omit Chapters 4–7.",
       "Spanish Chapter 5 sections 5.1–5.3 were added and compared with Japanese, including the optional-stopping hypotheses, the stopped-process tail calculation, and the UI criterion; the other ten non-English editions still structurally omit Chapters 4–7.",
-      "Spanish Chapter 6 sections 6.1–6.3 were added and compared with Japanese, including fair and biased ruin probabilities, the quadratic martingale duration calculation, the infinite-house limit, and the biased-game Wald application; ten other non-English editions still structurally omit Chapters 4–7."
+      "Spanish Chapter 6 sections 6.1–6.3 were added and compared with Japanese, including fair and biased ruin probabilities, the quadratic martingale duration calculation, the infinite-house limit, and the biased-game Wald application; ten other non-English editions still structurally omit Chapters 4–7.",
+      "Spanish Chapter 7 was added and compared with the Japanese source. The synthesis table now clarifies that the bounded-stopped-process condition holds for finite N but need not hold in the N→∞ limit."
     ]
   },
   "sectionReviews": {
@@ -45,7 +46,8 @@
         "Chapter 1 equations match exactly between Japanese and English."
       ],
       "sourceHash": "79d56fb91267b08349d4ab15e6713202d165b869f993d2cb323ccf5ed527e0d7",
-      "translationHash": "436370678240275cde4cb313d299ee4eb9bf486d58bc6a05b9f11243fa5ab73c"
+      "translationHash": "436370678240275cde4cb313d299ee4eb9bf486d58bc6a05b9f11243fa5ab73c",
+      "sourceHashScopeNote": "sourceHash is the exact Japanese file revision used for this section review; a later edit changed only the Chapter 7 synthesis-table condition-scope wording."
     },
     "chapter2_en": {
       "reviewedAt": "2026-12-19",
@@ -59,7 +61,8 @@
       "sourceHash": "79d56fb91267b08349d4ab15e6713202d165b869f993d2cb323ccf5ed527e0d7",
       "translationHash": "436370678240275cde4cb313d299ee4eb9bf486d58bc6a05b9f11243fa5ab73c",
       "mathCheck": "Compared the 14 English display-math blocks with the corresponding Japanese derivation; equations and conclusions agree, with extra explanatory displays in Japanese.",
-      "links": "No links in Chapter 2; citations and references later in the article are not yet reviewed."
+      "links": "No links in Chapter 2; citations and references later in the article are not yet reviewed.",
+      "sourceHashScopeNote": "sourceHash is the exact Japanese file revision used for this section review; a later edit changed only the Chapter 7 synthesis-table condition-scope wording."
     },
     "targeted_ost_es": {
       "reviewedAt": "2026-12-19",
@@ -72,7 +75,8 @@
       ],
       "sourceHash": "79d56fb91267b08349d4ab15e6713202d165b869f993d2cb323ccf5ed527e0d7",
       "translationHash": "14617d893edc06ea767cc6b3e33fbd6f5ee452ba3946dcfaf48109894e4f6b087",
-      "build": "Article-only Hugo v0.139.0 build succeeded and generated the Spanish route; article scope remains incomplete."
+      "build": "Article-only Hugo v0.139.0 build succeeded and generated the Spanish route; article scope remains incomplete.",
+      "sourceHashScopeNote": "sourceHash is the exact Japanese file revision used for this section review; a later edit changed only the Chapter 7 synthesis-table condition-scope wording."
     },
     "chapter3_en": {
       "reviewedAt": "2026-12-19",
@@ -91,7 +95,8 @@
       "links": "No hyperlinks in Chapter 3; the cited Dubins–Savage result was checked against academic sources. Later references remain unaudited.",
       "referencesChecked": [
         "Heath, Pruitt, and Sudderth, ‘Subfair red-and-black with a limit,’ Proceedings of the American Mathematical Society 35 (1972), pp. 555–560. This counterexample motivates limiting the Bold Play claim to the classic model without house-imposed limits. https://scispace.com/pdf/subfair-red-and-black-with-a-limit-45sto1m0cy.pdf"
-      ]
+      ],
+      "sourceHashScopeNote": "sourceHash is the exact Japanese file revision used for this section review; a later edit changed only the Chapter 7 synthesis-table condition-scope wording."
     },
     "chapter4_en": {
       "reviewedAt": "2026-12-19",
@@ -109,7 +114,8 @@
       "referencesChecked": [
         "Jean Ville, Étude critique de la notion de collectif (1939), digitized thesis record: https://www.numdam.org/item/THESE_1939__218__1_0/",
         "Joseph L. Doob obituary, Annals of Probability (2003), records “property E” in 1940 and Doob’s later return to Ville’s term: https://www.cambridge.org/core/services/aop-cambridge-core/content/view/2ED62E40A8D6E6F714AD8C76BEE00892/S002190020000019Xa.pdf"
-      ]
+      ],
+      "sourceHashScopeNote": "sourceHash is the exact Japanese file revision used for this section review; a later edit changed only the Chapter 7 synthesis-table condition-scope wording."
     },
     "chapter5_en": {
       "reviewedAt": "2026-12-19",
@@ -126,7 +132,8 @@
       "mathCheck": "Checked E[tau]=2, the stopped expectation identity at finite t, and (2^t−1)·2^(−t)=1−2^(−t); equations agree between Japanese and English.",
       "referencesChecked": [
         "Durham University, Stochastic Processes lecture notes, Optional Stopping Theorem and standard sufficient conditions: https://www.maths.dur.ac.uk/stats/courses/StochProc34/1718Martingales34.pdf#page=6"
-      ]
+      ],
+      "sourceHashScopeNote": "sourceHash is the exact Japanese file revision used for this section review; a later edit changed only the Chapter 7 synthesis-table condition-scope wording."
     },
     "chapter6_en": {
       "reviewedAt": "2026-12-19",
@@ -139,7 +146,8 @@
       "sourceHash": "79d56fb91267b08349d4ab15e6713202d165b869f993d2cb323ccf5ed527e0d7",
       "translationHash": "436370678240275cde4cb313d299ee4eb9bf486d58bc6a05b9f11243fa5ab73c",
       "mathCheck": "Checked the fair-game result E[tau]=k(N−k), the biased probability P_k, the biased expected duration (k−NP_k)/(q−p), and the q>p infinite-house limit k/(q−p).",
-      "links": "No hyperlinks in Chapter 6; references and links elsewhere are not part of this section review."
+      "links": "No hyperlinks in Chapter 6; references and links elsewhere are not part of this section review.",
+      "sourceHashScopeNote": "sourceHash is the exact Japanese file revision used for this section review; a later edit changed only the Chapter 7 synthesis-table condition-scope wording."
     },
     "chapter7_en": {
       "reviewedAt": "2026-12-19",
@@ -150,11 +158,12 @@
         "Qualified the FTAP equivalence by stating the semimartingale-market and trading assumptions; in the general setting the equivalent measure makes discounted prices local martingales, with true martingale status requiring added integrability.",
         "Limited the Kelly fraction f*=p−q to independent even-money bets and clarified that zero probability of hitting exactly zero is a property of this idealized model, not a practical no-ruin guarantee.",
         "Replaced broad claims about all hedge funds and bettors with qualified descriptions of tail-risk strategies and model constraints.",
-        "The synthesis table matches the Japanese formulas and reflects the corrected roulette probabilities and chapter-5 sufficient-condition caveat."
+        "The synthesis table matches the Japanese formulas and reflects the corrected roulette probabilities and chapter-5 sufficient-condition caveat.",
+        "Clarified that the biased flat-betting row satisfies Conditions 2 and 3 for finite N; as N→∞, boundedness in Condition 2 is lost, while Condition 3 remains valid for p<q."
       ],
-      "sourceHash": "79d56fb91267b08349d4ab15e6713202d165b869f993d2cb323ccf5ed527e0d7",
-      "translationHash": "436370678240275cde4cb313d299ee4eb9bf486d58bc6a05b9f11243fa5ab73c",
-      "mathCheck": "Differentiating g(f)=p log(1+f)+q log(1−f) gives f*=p−q for p+q=1; for 0<f*<1 each finite-step wealth factor is positive. Checked the table against the Chapter 1 and Chapter 6 formulas.",
+      "sourceHash": "aee797b934aeed0a1f2825f322d73f2403bb6dd06dac802c6c1cd935684c166c",
+      "translationHash": "0d9df8a2c6521d8f65151db242eb4be9a1999337bedfde191917da5ddcb80f6c",
+      "mathCheck": "Differentiating g(f)=p log(1+f)+q log(1−f) gives f*=p−q for p+q=1; for 0<f*<1 each finite-step wealth factor is positive. Checked the table against the Chapter 1 and Chapter 6 formulas. Rechecked the finite/infinite upper-barrier scope of the boundedness condition.",
       "referencesChecked": [
         "Harrison and Kreps (1979), Martingales and arbitrage in multiperiod securities markets: https://www.sciencedirect.com/science/article/abs/pii/0022053179900437",
         "Delbaen and Schachermayer, Fundamental Theorem of Asset Pricing for Unbounded Stochastic Processes: https://people.math.ethz.ch/~delbaen/ftp/preprints/NLB.pdf",
@@ -178,7 +187,8 @@
       "sourceHash": "79d56fb91267b08349d4ab15e6713202d165b869f993d2cb323ccf5ed527e0d7",
       "translationHash": "4f870fad7a3b9cfa02ea781fbdd7db3a2b3c51d934f24b4bb5a9fe21a5ed877d",
       "equations": "Compared the 8 displayed equation blocks in Spanish sections 4.1–4.3 with the corresponding chapter. The Japanese version has an additional separately displayed absolute-integrability condition, which is stated inline in Spanish; the mathematical condition is retained.",
-      "hashScopeNote": "translationHash identifies the file revision when this chapter was reviewed; later chapters were appended without changing this chapter."
+      "hashScopeNote": "translationHash identifies the file revision when this chapter was reviewed; later chapters were appended without changing this chapter.",
+      "sourceHashScopeNote": "sourceHash is the exact Japanese file revision used for this section review; a later edit changed only the Chapter 7 synthesis-table condition-scope wording."
     },
     "chapter5_es": {
       "reviewedAt": "2026-12-19",
@@ -197,7 +207,8 @@
       "sourceHash": "79d56fb91267b08349d4ab15e6713202d165b869f993d2cb323ccf5ed527e0d7",
       "translationHash": "f95ce71e1063096bd068c28c3393df09d76efa8efbbeee8eb999ed82056114bc",
       "mathCheck": "Compared the formula statements with Japanese: stopped expectation is 0 at every finite truncation, terminal expectation is +1, and the active-tail expectation is 1 - 2^(-t), tending to 1.",
-      "hashScopeNote": "translationHash identifies the file revision when this chapter was reviewed; later chapters were appended without changing this chapter."
+      "hashScopeNote": "translationHash identifies the file revision when this chapter was reviewed; later chapters were appended without changing this chapter.",
+      "sourceHashScopeNote": "sourceHash is the exact Japanese file revision used for this section review; a later edit changed only the Chapter 7 synthesis-table condition-scope wording."
     },
     "chapter6_es": {
       "reviewedAt": "2026-12-19",
@@ -215,7 +226,26 @@
       ],
       "sourceHash": "79d56fb91267b08349d4ab15e6713202d165b869f993d2cb323ccf5ed527e0d7",
       "translationHash": "853edec3f814d6932f9653903c5aba763c86ca527ac8d57214249b2f97d8b682",
-      "mathCheck": "Verified sign equivalence of the biased duration expressions and checked the fair-duration substitution P_k=k/N and the infinite-house limit."
+      "mathCheck": "Verified sign equivalence of the biased duration expressions and checked the fair-duration substitution P_k=k/N and the infinite-house limit.",
+      "sourceHashScopeNote": "sourceHash is the exact Japanese file revision used for this section review; a later edit changed only the Chapter 7 synthesis-table condition-scope wording."
+    },
+    "chapter7_es": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "Spanish Chapter 7 compared with the Japanese source and corrected English chapter, including the four-regime synthesis table, the FTAP assumptions and local-martingale conclusion, financial-strategy caveats, Kelly fraction and wealth model, log-growth expression, and conclusion.",
+      "findings": [
+        "Qualified the FTAP statement to semimartingale-market assumptions and suitable trading constraints; retained the distinction between an equivalent local-martingale measure and true-martingale integrability.",
+        "Limited f*=p-q to the independent even-money Kelly model and clarified that positive wealth at each finite time does not guarantee freedom from practical ruin.",
+        "Clarified that the biased flat-betting row meets Conditions 2 and 3 for finite N, but Condition 2 no longer applies as N tends to infinity; Condition 3 remains valid for p<q.",
+        "Specified independent repeated cycles with a fixed positive catastrophic-loss probability in the eventual-ruin conclusion."
+      ],
+      "limitations": [
+        "Chapters 1–3 remain abbreviated compared with the Japanese original and have not received a full sentence-by-sentence review in this pass. The other ten non-English translations still lack Chapters 4–7. Static checks do not establish visual quality or deployed-site correctness."
+      ],
+      "sourceHash": "aee797b934aeed0a1f2825f322d73f2403bb6dd06dac802c6c1cd935684c166c",
+      "translationHash": "5fd9059aebce259af54ba49cc04ffd2227861ad7b1bc022142956892553dda21",
+      "mathCheck": "Checked all four table regimes against the formulas in Chapters 1, 3, 5, and 6; checked the Kelly growth expression and f*=p-q for p+q=1."
     }
   },
   "targetedEdits": {
@@ -353,7 +383,8 @@
       },
       "statusRule": "All 11 translation status entries remain unreviewed; this targeted correction is not a full proofreading record.",
       "build": "Article-only Hugo v0.139.0 build succeeded. Japanese and all 12 translated routes were generated; the corrected 0.447%/0,447% success figure was confirmed in all 11 affected rendered translations. This is a render check, not a full article review or deployed-site check.",
-      "hashScopeNote": "translationHash records the file revision at the time of this targeted check; the subsequent addition of Spanish Chapter 4 changed the full-file hash but did not alter the already checked passages."
+      "hashScopeNote": "translationHash records the file revision at the time of this targeted check; the subsequent addition of Spanish Chapter 4 changed the full-file hash but did not alter the already checked passages.",
+      "sourceHashScopeNote": "sourceHash identifies the Japanese source at the time of the targeted check; a later edit only clarified the Chapter 7 finite-versus-infinite-N table row."
     },
     "spanish_chapter3_claims": {
       "reviewedAt": "2026-12-19",
@@ -368,7 +399,8 @@
       ],
       "sourceHash": "79d56fb91267b08349d4ab15e6713202d165b869f993d2cb323ccf5ed527e0d7",
       "translationHash": "341d61a7793cead41d6407f068a6085f7bb14dfcd88ae2770e244c07ef67c3e0",
-      "hashScopeNote": "translationHash records the file revision at the time of this targeted check; the subsequent addition of Spanish Chapter 4 changed the full-file hash but did not alter the already checked passages."
+      "hashScopeNote": "translationHash records the file revision at the time of this targeted check; the subsequent addition of Spanish Chapter 4 changed the full-file hash but did not alter the already checked passages.",
+      "sourceHashScopeNote": "sourceHash identifies the Japanese source at the time of the targeted check; a later edit only clarified the Chapter 7 finite-versus-infinite-N table row."
     }
   }
 }
