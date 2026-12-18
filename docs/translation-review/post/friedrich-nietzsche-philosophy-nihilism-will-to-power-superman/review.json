@@ -546,6 +546,70 @@
           "No browser visual, assistive-technology, or deployed-page review was performed."
         ]
       }
+    },
+    "post/friedrich-nietzsche-philosophy-nihilism-will-to-power-superman/index.pt.md": {
+      "source": "post/friedrich-nietzsche-philosophy-nihilism-will-to-power-superman/index.ja.md",
+      "sourceHash": "1797146bb61bca62dc9be1c2638fd2a4e906141b71915422d1dcf73adc87d8bb",
+      "translationHash": "e99466299e39d385e20a1412e3c638b1322665dff05ee685b7894204304c87ff",
+      "reviewedAt": "2026-12-18",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Targeted comparison corrected the introduction’s overly strong claim that universal ideals were born of ressentiment; clarified that slave morality concerns inability to retaliate directly; distinguished will to power from Darwinian mere survival; and specified eternal recurrence of the same life in the same sequence. Added source-aligned sections on the Apollonian/Dionysian drives, eight major works, reception, and contemporary interpretations. This is not a full sentence-by-sentence review."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the revised sections and key terms for apolíneo/dionisíaco, princípio de individuação, ressentiment, moral de senhores/escravos, vontade de poder, eterno retorno do mesmo, amor fati, perspectivismo, and Além-do-Homem. Other phrasing remains unreviewed."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical expressions occur in the Portuguese edition."
+        },
+        "code": {
+          "status": "checked",
+          "note": "The edition includes an existing Mermaid overview diagram and no executable code. The diagram was not changed; its syntax and rendered appearance were not validated."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "No Markdown links occur in the Portuguese edition."
+        }
+      },
+      "summary": "Partial AI review. Corrected targeted semantic issues and added material corresponding to Japanese chapters 7–10. The Portuguese edition remains scope-incomplete: it is abridged, not every sentence and subsection was compared, and the Mermaid diagram was not rendered.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native Portuguese editor has signed off.",
+        "This was a targeted semantic, terminology, and structural comparison, not a complete sentence-by-sentence review.",
+        "The Portuguese edition still omits source sub-sections, quotations, examples, and detail.",
+        "Mermaid syntax and visual output were not validated.",
+        "No browser visual, assistive-technology, or deployed-page review was performed."
+      ],
+      "sources": [
+        {
+          "title": "Nietzsche’s Aesthetics, Stanford Encyclopedia of Philosophy",
+          "url": "https://plato.stanford.edu/entries/nietzsche-aesthetics/"
+        },
+        {
+          "title": "Friedrich Nietzsche, Stanford Encyclopedia of Philosophy",
+          "url": "https://plato.stanford.edu/entries/nietzsche/"
+        },
+        {
+          "title": "Digital Critical Edition of Nietzsche’s Works and Letters (eKGWB), Nietzsche Source",
+          "url": "https://doc.nietzschesource.org/en/ekgwb"
+        }
+      ],
+      "buildVerification": {
+        "command": "hugo --contentDir .tmp/nietzsche-review-20261217/content --destination .tmp/nietzsche-review-20261217/public --minify",
+        "hugoVersion": "v0.139.0 extended",
+        "exitCode": 0,
+        "generatedTranslatedArticlePages": 12,
+        "renderedChecks": "Portuguese article route generated; decoded rendered HTML contains the Apollonian/Dionysian section, major works, Nietzsche reception, 21st-century section, and eternal-recurrence wording.",
+        "warnings": [
+          "Article-only build warns about absent search/archive/JSON home layouts.",
+          "Portuguese theme UI translation warnings remain.",
+          "No browser visual, assistive-technology, or deployed-page review was performed."
+        ]
+      }
     }
   }
 }

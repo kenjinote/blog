@@ -1,7 +1,7 @@
 {
   "version": 1,
   "article": "post/friedrich-nietzsche-philosophy-nihilism-will-to-power-superman",
-  "updatedAt": "2026-12-17",
+  "updatedAt": "2026-12-18",
   "reviewer": "Codex (AI)",
   "status": "partial_review_incomplete_scope",
   "source": {
@@ -41,7 +41,8 @@
       "The eternal-recurrence description now specifies that the same life returns in the same sequence.",
       "Added Indonesian chapters on Apollonian/Dionysian drives and major works, and aligned reception and contemporary material.",
       "Korean recurrence wording now specifies the same events returning in the same sequence.",
-      "Added Korean source topics absent from the edition: Apollonian/Dionysian art, the eight major works, twentieth-century reception, and a distinct contemporary chapter."
+      "Added Korean source topics absent from the edition: Apollonian/Dionysian art, the eight major works, twentieth-century reception, and a distinct contemporary chapter.",
+      "Portuguese introduction, slave-morality, will-to-power, and eternal-recurrence wording were corrected; source topics on artistic drives, major works, reception, and contemporary relevance were added."
     ],
     "translations": {
       "ar": "scope_incomplete",
@@ -52,7 +53,7 @@
       "hi": "scope_incomplete",
       "id": "scope_incomplete",
       "ko": "scope_incomplete",
-      "pt": "unreviewed",
+      "pt": "scope_incomplete",
       "ru": "scope_incomplete",
       "zh-cn": "unreviewed",
       "zh-tw": "unreviewed"
@@ -76,14 +77,15 @@
     "Added Hindi coverage corresponding to source chapters 7 and 8 and aligned chapters 9 and 10.",
     "Corrected Indonesian meaning around Ressentiment and eternal recurrence.",
     "Added Indonesian coverage corresponding to source chapters 7 and 8 and aligned chapters 9 and 10.",
-    "Clarified Korean eternal-recurrence terminology and added source-aligned chapters 7–10."
+    "Clarified Korean eternal-recurrence terminology and added source-aligned chapters 7–10.",
+    "Corrected Portuguese semantic issues and added source-aligned chapters 7–10; recorded a targeted review against exact source and translation hashes."
   ],
   "build": {
     "command": "hugo --contentDir .tmp/nietzsche-review-20261217/content --destination .tmp/nietzsche-review-20261217/public --minify",
     "hugoVersion": "v0.139.0 extended",
     "exitCode": 0,
     "generatedTranslatedArticlePages": 12,
-    "renderedChecks": "English, German, Spanish, French, Russian, Arabic, Hindi, Indonesian, and Korean pages were generated and checked for additions/corrections.",
+    "renderedChecks": "English, German, Spanish, French, Russian, Arabic, Hindi, Indonesian, Korean, and Portuguese pages were generated and checked for additions/corrections.",
     "limitations": [
       "Japanese output uses the unprefixed route; 12 translated routes were generated.",
       "Article-only build warns about absent search/archive/JSON home layouts.",
@@ -111,6 +113,7 @@
     "Complete a full sentence-level comparison of the Arabic edition and verify Arabic right-to-left and Mermaid rendering.",
     "Complete a full sentence-level comparison of the Hindi edition and verify its Mermaid rendering.",
     "Complete a full sentence-level comparison of the Indonesian edition and verify its Mermaid diagram.",
-    "Complete a full sentence-level comparison of the Korean edition and verify its Mermaid diagrams."
+    "Complete a full sentence-level comparison of the Korean edition and verify its Mermaid diagrams.",
+    "Complete a full sentence-level comparison of the Portuguese edition and verify its Mermaid diagram."
   ]
 }
