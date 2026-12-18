@@ -1,0 +1,557 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/history-of-nvidia/index.en.md": {
+      "source": "post/history-of-nvidia/index.md",
+      "sourceHash": "b2c3b8c4b4e4d91c7f38b9f5fe2a635444a86c0830edf75e77ac51ea10e3996e",
+      "translationHash": "d88800f4d26f673a9a0ca130be239a4c2216902100e5779b2dfe14f234a971d0",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete en edition against the current Japanese article, including the introduction, all seven main sections, chronology, causal relationships, conclusion, and qualifications. The prior abbreviated edition was replaced with a full article translation."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked consistent rendering and retention of NVIDIA, Jensen Huang, NV1, DirectX, RIVA 128, GeForce 256, GPU/GPGPU, CUDA, ImageNet/AlexNet, GTX 580, cuDNN, TensorFlow/PyTorch, Volta/Ampere/Hopper, A100/H100, ChatGPT, LLM, Grace, InfiniBand, DGX, Omniverse, and DRIVE."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no equations or derivations. Compared the important dates, quantities, model names, and units with the Japanese source; only selected historical claims were independently checked against cited primary sources."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The source and editions contain no executable code or mathematical code samples."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the localized internal links present in the edition for Meta/Facebook, large language models, and deep learning. All three locale-specific target routes returned HTTP 200 (36 of 36 route checks across 12 locales); the article-only Hugo output contains the same locale-specific hrefs."
+        }
+      },
+      "summary": "Full AI comparison of the en edition with the Japanese source. The edition covers all seven source sections; key product names, dates and quantities were retained, and its localized internal routes were verified in rendered output and on the live site.",
+      "limitations": [
+        "Review was performed by Codex (AI); no native-language editor has signed off.",
+        "Only selected dates and milestones were independently checked against primary sources; all historical claims, market-cap rankings, quotes, and product descriptions were not independently fact-checked.",
+        "No visual, accessibility, or full-site review was performed. The article-only Hugo build emitted existing missing search/archive/json-home layout and Portuguese theme-string warnings.",
+        "This article bundle contains 12 translation editions and no Thai edition. The live route checks validate linked destination availability, not deployed rendering of this article."
+      ],
+      "referencesChecked": [
+        "NVIDIA, Corporate Timeline: https://www.nvidia.com/en-us/about-nvidia/corporate-timeline/",
+        "NVIDIA, GeForce 256 timeline: https://www.nvidia.com/content/timeline/time_99.html",
+        "Krizhevsky, Sutskever, Hinton, ImageNet Classification with Deep Convolutional Neural Networks: https://arxiv.org/abs/1207.0580",
+        "OpenAI, Introducing ChatGPT (November 30, 2022): https://openai.com/index/chatgpt/",
+        "NVIDIA, A100 in full production (2020): https://nvidianews.nvidia.com/news/nvidias-new-ampere-data-center-gpu-in-full-production",
+        "NVIDIA, Hopper architecture announcement (March 22, 2022): https://nvidianews.nvidia.com/news/nvidia-announces-hopper-architecture-the-next-generation-of-accelerated-computing"
+      ]
+    },
+    "post/history-of-nvidia/index.es.md": {
+      "source": "post/history-of-nvidia/index.md",
+      "sourceHash": "b2c3b8c4b4e4d91c7f38b9f5fe2a635444a86c0830edf75e77ac51ea10e3996e",
+      "translationHash": "0230e910feeb2fbc38340474e087227b43c3918bd15878fce4aca1f847ff4df1",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete es edition against the current Japanese article, including the introduction, all seven main sections, chronology, causal relationships, conclusion, and qualifications. The prior abbreviated edition was replaced with a full article translation."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked consistent rendering and retention of NVIDIA, Jensen Huang, NV1, DirectX, RIVA 128, GeForce 256, GPU/GPGPU, CUDA, ImageNet/AlexNet, GTX 580, cuDNN, TensorFlow/PyTorch, Volta/Ampere/Hopper, A100/H100, ChatGPT, LLM, Grace, InfiniBand, DGX, Omniverse, and DRIVE."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no equations or derivations. Compared the important dates, quantities, model names, and units with the Japanese source; only selected historical claims were independently checked against cited primary sources."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The source and editions contain no executable code or mathematical code samples."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the localized internal links present in the edition for Meta/Facebook, large language models, and deep learning. All three locale-specific target routes returned HTTP 200 (36 of 36 route checks across 12 locales); the article-only Hugo output contains the same locale-specific hrefs."
+        }
+      },
+      "summary": "Full AI comparison of the es edition with the Japanese source. The edition covers all seven source sections; key product names, dates and quantities were retained, and its localized internal routes were verified in rendered output and on the live site.",
+      "limitations": [
+        "Review was performed by Codex (AI); no native-language editor has signed off.",
+        "Only selected dates and milestones were independently checked against primary sources; all historical claims, market-cap rankings, quotes, and product descriptions were not independently fact-checked.",
+        "No visual, accessibility, or full-site review was performed. The article-only Hugo build emitted existing missing search/archive/json-home layout and Portuguese theme-string warnings.",
+        "This article bundle contains 12 translation editions and no Thai edition. The live route checks validate linked destination availability, not deployed rendering of this article."
+      ],
+      "referencesChecked": [
+        "NVIDIA, Corporate Timeline: https://www.nvidia.com/en-us/about-nvidia/corporate-timeline/",
+        "NVIDIA, GeForce 256 timeline: https://www.nvidia.com/content/timeline/time_99.html",
+        "Krizhevsky, Sutskever, Hinton, ImageNet Classification with Deep Convolutional Neural Networks: https://arxiv.org/abs/1207.0580",
+        "OpenAI, Introducing ChatGPT (November 30, 2022): https://openai.com/index/chatgpt/",
+        "NVIDIA, A100 in full production (2020): https://nvidianews.nvidia.com/news/nvidias-new-ampere-data-center-gpu-in-full-production",
+        "NVIDIA, Hopper architecture announcement (March 22, 2022): https://nvidianews.nvidia.com/news/nvidia-announces-hopper-architecture-the-next-generation-of-accelerated-computing"
+      ]
+    },
+    "post/history-of-nvidia/index.fr.md": {
+      "source": "post/history-of-nvidia/index.md",
+      "sourceHash": "b2c3b8c4b4e4d91c7f38b9f5fe2a635444a86c0830edf75e77ac51ea10e3996e",
+      "translationHash": "596d7778e8ae9bd91ef71a0fd354ed4073a4a23fd0786f513d6ca08bc57ee9fa",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete fr edition against the current Japanese article, including the introduction, all seven main sections, chronology, causal relationships, conclusion, and qualifications. The prior abbreviated edition was replaced with a full article translation."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked consistent rendering and retention of NVIDIA, Jensen Huang, NV1, DirectX, RIVA 128, GeForce 256, GPU/GPGPU, CUDA, ImageNet/AlexNet, GTX 580, cuDNN, TensorFlow/PyTorch, Volta/Ampere/Hopper, A100/H100, ChatGPT, LLM, Grace, InfiniBand, DGX, Omniverse, and DRIVE."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no equations or derivations. Compared the important dates, quantities, model names, and units with the Japanese source; only selected historical claims were independently checked against cited primary sources."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The source and editions contain no executable code or mathematical code samples."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the localized internal links present in the edition for Meta/Facebook, large language models, and deep learning. All three locale-specific target routes returned HTTP 200 (36 of 36 route checks across 12 locales); the article-only Hugo output contains the same locale-specific hrefs."
+        }
+      },
+      "summary": "Full AI comparison of the fr edition with the Japanese source. The edition covers all seven source sections; key product names, dates and quantities were retained, and its localized internal routes were verified in rendered output and on the live site.",
+      "limitations": [
+        "Review was performed by Codex (AI); no native-language editor has signed off.",
+        "Only selected dates and milestones were independently checked against primary sources; all historical claims, market-cap rankings, quotes, and product descriptions were not independently fact-checked.",
+        "No visual, accessibility, or full-site review was performed. The article-only Hugo build emitted existing missing search/archive/json-home layout and Portuguese theme-string warnings.",
+        "This article bundle contains 12 translation editions and no Thai edition. The live route checks validate linked destination availability, not deployed rendering of this article."
+      ],
+      "referencesChecked": [
+        "NVIDIA, Corporate Timeline: https://www.nvidia.com/en-us/about-nvidia/corporate-timeline/",
+        "NVIDIA, GeForce 256 timeline: https://www.nvidia.com/content/timeline/time_99.html",
+        "Krizhevsky, Sutskever, Hinton, ImageNet Classification with Deep Convolutional Neural Networks: https://arxiv.org/abs/1207.0580",
+        "OpenAI, Introducing ChatGPT (November 30, 2022): https://openai.com/index/chatgpt/",
+        "NVIDIA, A100 in full production (2020): https://nvidianews.nvidia.com/news/nvidias-new-ampere-data-center-gpu-in-full-production",
+        "NVIDIA, Hopper architecture announcement (March 22, 2022): https://nvidianews.nvidia.com/news/nvidia-announces-hopper-architecture-the-next-generation-of-accelerated-computing"
+      ]
+    },
+    "post/history-of-nvidia/index.de.md": {
+      "source": "post/history-of-nvidia/index.md",
+      "sourceHash": "b2c3b8c4b4e4d91c7f38b9f5fe2a635444a86c0830edf75e77ac51ea10e3996e",
+      "translationHash": "bc289e57d33769052817c39209aae7a8e3fc847a6a46daffd75ee0a1ebbbb1c7",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete de edition against the current Japanese article, including the introduction, all seven main sections, chronology, causal relationships, conclusion, and qualifications. The prior abbreviated edition was replaced with a full article translation."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked consistent rendering and retention of NVIDIA, Jensen Huang, NV1, DirectX, RIVA 128, GeForce 256, GPU/GPGPU, CUDA, ImageNet/AlexNet, GTX 580, cuDNN, TensorFlow/PyTorch, Volta/Ampere/Hopper, A100/H100, ChatGPT, LLM, Grace, InfiniBand, DGX, Omniverse, and DRIVE."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no equations or derivations. Compared the important dates, quantities, model names, and units with the Japanese source; only selected historical claims were independently checked against cited primary sources."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The source and editions contain no executable code or mathematical code samples."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the localized internal links present in the edition for Meta/Facebook, large language models, and deep learning. All three locale-specific target routes returned HTTP 200 (36 of 36 route checks across 12 locales); the article-only Hugo output contains the same locale-specific hrefs."
+        }
+      },
+      "summary": "Full AI comparison of the de edition with the Japanese source. The edition covers all seven source sections; key product names, dates and quantities were retained, and its localized internal routes were verified in rendered output and on the live site.",
+      "limitations": [
+        "Review was performed by Codex (AI); no native-language editor has signed off.",
+        "Only selected dates and milestones were independently checked against primary sources; all historical claims, market-cap rankings, quotes, and product descriptions were not independently fact-checked.",
+        "No visual, accessibility, or full-site review was performed. The article-only Hugo build emitted existing missing search/archive/json-home layout and Portuguese theme-string warnings.",
+        "This article bundle contains 12 translation editions and no Thai edition. The live route checks validate linked destination availability, not deployed rendering of this article."
+      ],
+      "referencesChecked": [
+        "NVIDIA, Corporate Timeline: https://www.nvidia.com/en-us/about-nvidia/corporate-timeline/",
+        "NVIDIA, GeForce 256 timeline: https://www.nvidia.com/content/timeline/time_99.html",
+        "Krizhevsky, Sutskever, Hinton, ImageNet Classification with Deep Convolutional Neural Networks: https://arxiv.org/abs/1207.0580",
+        "OpenAI, Introducing ChatGPT (November 30, 2022): https://openai.com/index/chatgpt/",
+        "NVIDIA, A100 in full production (2020): https://nvidianews.nvidia.com/news/nvidias-new-ampere-data-center-gpu-in-full-production",
+        "NVIDIA, Hopper architecture announcement (March 22, 2022): https://nvidianews.nvidia.com/news/nvidia-announces-hopper-architecture-the-next-generation-of-accelerated-computing"
+      ]
+    },
+    "post/history-of-nvidia/index.pt.md": {
+      "source": "post/history-of-nvidia/index.md",
+      "sourceHash": "b2c3b8c4b4e4d91c7f38b9f5fe2a635444a86c0830edf75e77ac51ea10e3996e",
+      "translationHash": "fbee817f9cecb3deced104782278f29fd6be677b4d8b373a75b918c68a4c7a08",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete pt edition against the current Japanese article, including the introduction, all seven main sections, chronology, causal relationships, conclusion, and qualifications. The prior abbreviated edition was replaced with a full article translation."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked consistent rendering and retention of NVIDIA, Jensen Huang, NV1, DirectX, RIVA 128, GeForce 256, GPU/GPGPU, CUDA, ImageNet/AlexNet, GTX 580, cuDNN, TensorFlow/PyTorch, Volta/Ampere/Hopper, A100/H100, ChatGPT, LLM, Grace, InfiniBand, DGX, Omniverse, and DRIVE."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no equations or derivations. Compared the important dates, quantities, model names, and units with the Japanese source; only selected historical claims were independently checked against cited primary sources."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The source and editions contain no executable code or mathematical code samples."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the localized internal links present in the edition for Meta/Facebook, large language models, and deep learning. All three locale-specific target routes returned HTTP 200 (36 of 36 route checks across 12 locales); the article-only Hugo output contains the same locale-specific hrefs."
+        }
+      },
+      "summary": "Full AI comparison of the pt edition with the Japanese source. The edition covers all seven source sections; key product names, dates and quantities were retained, and its localized internal routes were verified in rendered output and on the live site.",
+      "limitations": [
+        "Review was performed by Codex (AI); no native-language editor has signed off.",
+        "Only selected dates and milestones were independently checked against primary sources; all historical claims, market-cap rankings, quotes, and product descriptions were not independently fact-checked.",
+        "No visual, accessibility, or full-site review was performed. The article-only Hugo build emitted existing missing search/archive/json-home layout and Portuguese theme-string warnings.",
+        "This article bundle contains 12 translation editions and no Thai edition. The live route checks validate linked destination availability, not deployed rendering of this article."
+      ],
+      "referencesChecked": [
+        "NVIDIA, Corporate Timeline: https://www.nvidia.com/en-us/about-nvidia/corporate-timeline/",
+        "NVIDIA, GeForce 256 timeline: https://www.nvidia.com/content/timeline/time_99.html",
+        "Krizhevsky, Sutskever, Hinton, ImageNet Classification with Deep Convolutional Neural Networks: https://arxiv.org/abs/1207.0580",
+        "OpenAI, Introducing ChatGPT (November 30, 2022): https://openai.com/index/chatgpt/",
+        "NVIDIA, A100 in full production (2020): https://nvidianews.nvidia.com/news/nvidias-new-ampere-data-center-gpu-in-full-production",
+        "NVIDIA, Hopper architecture announcement (March 22, 2022): https://nvidianews.nvidia.com/news/nvidia-announces-hopper-architecture-the-next-generation-of-accelerated-computing"
+      ]
+    },
+    "post/history-of-nvidia/index.ru.md": {
+      "source": "post/history-of-nvidia/index.md",
+      "sourceHash": "b2c3b8c4b4e4d91c7f38b9f5fe2a635444a86c0830edf75e77ac51ea10e3996e",
+      "translationHash": "ca59449b81c95be124b0d4171fab2736ebda9876d9ef20d1ab1a52d04294c73e",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete ru edition against the current Japanese article, including the introduction, all seven main sections, chronology, causal relationships, conclusion, and qualifications. The prior abbreviated edition was replaced with a full article translation."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked consistent rendering and retention of NVIDIA, Jensen Huang, NV1, DirectX, RIVA 128, GeForce 256, GPU/GPGPU, CUDA, ImageNet/AlexNet, GTX 580, cuDNN, TensorFlow/PyTorch, Volta/Ampere/Hopper, A100/H100, ChatGPT, LLM, Grace, InfiniBand, DGX, Omniverse, and DRIVE."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no equations or derivations. Compared the important dates, quantities, model names, and units with the Japanese source; only selected historical claims were independently checked against cited primary sources."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The source and editions contain no executable code or mathematical code samples."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the localized internal links present in the edition for Meta/Facebook, large language models, and deep learning. All three locale-specific target routes returned HTTP 200 (36 of 36 route checks across 12 locales); the article-only Hugo output contains the same locale-specific hrefs."
+        }
+      },
+      "summary": "Full AI comparison of the ru edition with the Japanese source. The edition covers all seven source sections; key product names, dates and quantities were retained, and its localized internal routes were verified in rendered output and on the live site.",
+      "limitations": [
+        "Review was performed by Codex (AI); no native-language editor has signed off.",
+        "Only selected dates and milestones were independently checked against primary sources; all historical claims, market-cap rankings, quotes, and product descriptions were not independently fact-checked.",
+        "No visual, accessibility, or full-site review was performed. The article-only Hugo build emitted existing missing search/archive/json-home layout and Portuguese theme-string warnings.",
+        "This article bundle contains 12 translation editions and no Thai edition. The live route checks validate linked destination availability, not deployed rendering of this article."
+      ],
+      "referencesChecked": [
+        "NVIDIA, Corporate Timeline: https://www.nvidia.com/en-us/about-nvidia/corporate-timeline/",
+        "NVIDIA, GeForce 256 timeline: https://www.nvidia.com/content/timeline/time_99.html",
+        "Krizhevsky, Sutskever, Hinton, ImageNet Classification with Deep Convolutional Neural Networks: https://arxiv.org/abs/1207.0580",
+        "OpenAI, Introducing ChatGPT (November 30, 2022): https://openai.com/index/chatgpt/",
+        "NVIDIA, A100 in full production (2020): https://nvidianews.nvidia.com/news/nvidias-new-ampere-data-center-gpu-in-full-production",
+        "NVIDIA, Hopper architecture announcement (March 22, 2022): https://nvidianews.nvidia.com/news/nvidia-announces-hopper-architecture-the-next-generation-of-accelerated-computing"
+      ]
+    },
+    "post/history-of-nvidia/index.id.md": {
+      "source": "post/history-of-nvidia/index.md",
+      "sourceHash": "b2c3b8c4b4e4d91c7f38b9f5fe2a635444a86c0830edf75e77ac51ea10e3996e",
+      "translationHash": "2bfeef909ab57651d06d4e9f0f89e450c78e67a92b0a3a6de34e0ac3d296d962",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete id edition against the current Japanese article, including the introduction, all seven main sections, chronology, causal relationships, conclusion, and qualifications. The prior abbreviated edition was replaced with a full article translation."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked consistent rendering and retention of NVIDIA, Jensen Huang, NV1, DirectX, RIVA 128, GeForce 256, GPU/GPGPU, CUDA, ImageNet/AlexNet, GTX 580, cuDNN, TensorFlow/PyTorch, Volta/Ampere/Hopper, A100/H100, ChatGPT, LLM, Grace, InfiniBand, DGX, Omniverse, and DRIVE."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no equations or derivations. Compared the important dates, quantities, model names, and units with the Japanese source; only selected historical claims were independently checked against cited primary sources."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The source and editions contain no executable code or mathematical code samples."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the localized internal links present in the edition for Meta/Facebook, large language models, and deep learning. All three locale-specific target routes returned HTTP 200 (36 of 36 route checks across 12 locales); the article-only Hugo output contains the same locale-specific hrefs."
+        }
+      },
+      "summary": "Full AI comparison of the id edition with the Japanese source. The edition covers all seven source sections; key product names, dates and quantities were retained, and its localized internal routes were verified in rendered output and on the live site.",
+      "limitations": [
+        "Review was performed by Codex (AI); no native-language editor has signed off.",
+        "Only selected dates and milestones were independently checked against primary sources; all historical claims, market-cap rankings, quotes, and product descriptions were not independently fact-checked.",
+        "No visual, accessibility, or full-site review was performed. The article-only Hugo build emitted existing missing search/archive/json-home layout and Portuguese theme-string warnings.",
+        "This article bundle contains 12 translation editions and no Thai edition. The live route checks validate linked destination availability, not deployed rendering of this article."
+      ],
+      "referencesChecked": [
+        "NVIDIA, Corporate Timeline: https://www.nvidia.com/en-us/about-nvidia/corporate-timeline/",
+        "NVIDIA, GeForce 256 timeline: https://www.nvidia.com/content/timeline/time_99.html",
+        "Krizhevsky, Sutskever, Hinton, ImageNet Classification with Deep Convolutional Neural Networks: https://arxiv.org/abs/1207.0580",
+        "OpenAI, Introducing ChatGPT (November 30, 2022): https://openai.com/index/chatgpt/",
+        "NVIDIA, A100 in full production (2020): https://nvidianews.nvidia.com/news/nvidias-new-ampere-data-center-gpu-in-full-production",
+        "NVIDIA, Hopper architecture announcement (March 22, 2022): https://nvidianews.nvidia.com/news/nvidia-announces-hopper-architecture-the-next-generation-of-accelerated-computing"
+      ]
+    },
+    "post/history-of-nvidia/index.hi.md": {
+      "source": "post/history-of-nvidia/index.md",
+      "sourceHash": "b2c3b8c4b4e4d91c7f38b9f5fe2a635444a86c0830edf75e77ac51ea10e3996e",
+      "translationHash": "0a4cdadbbad8c16b3206fee47ae3dec4b91572c16f89265c29546163e559117e",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete hi edition against the current Japanese article, including the introduction, all seven main sections, chronology, causal relationships, conclusion, and qualifications. The prior abbreviated edition was replaced with a full article translation."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked consistent rendering and retention of NVIDIA, Jensen Huang, NV1, DirectX, RIVA 128, GeForce 256, GPU/GPGPU, CUDA, ImageNet/AlexNet, GTX 580, cuDNN, TensorFlow/PyTorch, Volta/Ampere/Hopper, A100/H100, ChatGPT, LLM, Grace, InfiniBand, DGX, Omniverse, and DRIVE."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no equations or derivations. Compared the important dates, quantities, model names, and units with the Japanese source; only selected historical claims were independently checked against cited primary sources."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The source and editions contain no executable code or mathematical code samples."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the localized internal links present in the edition for Meta/Facebook, large language models, and deep learning. All three locale-specific target routes returned HTTP 200 (36 of 36 route checks across 12 locales); the article-only Hugo output contains the same locale-specific hrefs."
+        }
+      },
+      "summary": "Full AI comparison of the hi edition with the Japanese source. The edition covers all seven source sections; key product names, dates and quantities were retained, and its localized internal routes were verified in rendered output and on the live site.",
+      "limitations": [
+        "Review was performed by Codex (AI); no native-language editor has signed off.",
+        "Only selected dates and milestones were independently checked against primary sources; all historical claims, market-cap rankings, quotes, and product descriptions were not independently fact-checked.",
+        "No visual, accessibility, or full-site review was performed. The article-only Hugo build emitted existing missing search/archive/json-home layout and Portuguese theme-string warnings.",
+        "This article bundle contains 12 translation editions and no Thai edition. The live route checks validate linked destination availability, not deployed rendering of this article."
+      ],
+      "referencesChecked": [
+        "NVIDIA, Corporate Timeline: https://www.nvidia.com/en-us/about-nvidia/corporate-timeline/",
+        "NVIDIA, GeForce 256 timeline: https://www.nvidia.com/content/timeline/time_99.html",
+        "Krizhevsky, Sutskever, Hinton, ImageNet Classification with Deep Convolutional Neural Networks: https://arxiv.org/abs/1207.0580",
+        "OpenAI, Introducing ChatGPT (November 30, 2022): https://openai.com/index/chatgpt/",
+        "NVIDIA, A100 in full production (2020): https://nvidianews.nvidia.com/news/nvidias-new-ampere-data-center-gpu-in-full-production",
+        "NVIDIA, Hopper architecture announcement (March 22, 2022): https://nvidianews.nvidia.com/news/nvidia-announces-hopper-architecture-the-next-generation-of-accelerated-computing"
+      ]
+    },
+    "post/history-of-nvidia/index.ar.md": {
+      "source": "post/history-of-nvidia/index.md",
+      "sourceHash": "b2c3b8c4b4e4d91c7f38b9f5fe2a635444a86c0830edf75e77ac51ea10e3996e",
+      "translationHash": "8aa6710a635bec6b0d64151b4dc7df0fd74482cd15f379c05a8840b7e6cba5be",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete ar edition against the current Japanese article, including the introduction, all seven main sections, chronology, causal relationships, conclusion, and qualifications. The prior abbreviated edition was replaced with a full article translation."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked consistent rendering and retention of NVIDIA, Jensen Huang, NV1, DirectX, RIVA 128, GeForce 256, GPU/GPGPU, CUDA, ImageNet/AlexNet, GTX 580, cuDNN, TensorFlow/PyTorch, Volta/Ampere/Hopper, A100/H100, ChatGPT, LLM, Grace, InfiniBand, DGX, Omniverse, and DRIVE."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no equations or derivations. Compared the important dates, quantities, model names, and units with the Japanese source; only selected historical claims were independently checked against cited primary sources."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The source and editions contain no executable code or mathematical code samples."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the localized internal links present in the edition for Meta/Facebook, large language models, and deep learning. All three locale-specific target routes returned HTTP 200 (36 of 36 route checks across 12 locales); the article-only Hugo output contains the same locale-specific hrefs."
+        }
+      },
+      "summary": "Full AI comparison of the ar edition with the Japanese source. The edition covers all seven source sections; key product names, dates and quantities were retained, and its localized internal routes were verified in rendered output and on the live site.",
+      "limitations": [
+        "Review was performed by Codex (AI); no native-language editor has signed off.",
+        "Only selected dates and milestones were independently checked against primary sources; all historical claims, market-cap rankings, quotes, and product descriptions were not independently fact-checked.",
+        "No visual, accessibility, or full-site review was performed. The article-only Hugo build emitted existing missing search/archive/json-home layout and Portuguese theme-string warnings.",
+        "This article bundle contains 12 translation editions and no Thai edition. The live route checks validate linked destination availability, not deployed rendering of this article."
+      ],
+      "referencesChecked": [
+        "NVIDIA, Corporate Timeline: https://www.nvidia.com/en-us/about-nvidia/corporate-timeline/",
+        "NVIDIA, GeForce 256 timeline: https://www.nvidia.com/content/timeline/time_99.html",
+        "Krizhevsky, Sutskever, Hinton, ImageNet Classification with Deep Convolutional Neural Networks: https://arxiv.org/abs/1207.0580",
+        "OpenAI, Introducing ChatGPT (November 30, 2022): https://openai.com/index/chatgpt/",
+        "NVIDIA, A100 in full production (2020): https://nvidianews.nvidia.com/news/nvidias-new-ampere-data-center-gpu-in-full-production",
+        "NVIDIA, Hopper architecture announcement (March 22, 2022): https://nvidianews.nvidia.com/news/nvidia-announces-hopper-architecture-the-next-generation-of-accelerated-computing"
+      ]
+    },
+    "post/history-of-nvidia/index.ko.md": {
+      "source": "post/history-of-nvidia/index.md",
+      "sourceHash": "b2c3b8c4b4e4d91c7f38b9f5fe2a635444a86c0830edf75e77ac51ea10e3996e",
+      "translationHash": "ee501444b8e2348b77d3cead250f07f9e028ba1189bcfc2e206822cb048d0eb4",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete ko edition against the current Japanese article, including the introduction, all seven main sections, chronology, causal relationships, conclusion, and qualifications. The prior abbreviated edition was replaced with a full article translation."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked consistent rendering and retention of NVIDIA, Jensen Huang, NV1, DirectX, RIVA 128, GeForce 256, GPU/GPGPU, CUDA, ImageNet/AlexNet, GTX 580, cuDNN, TensorFlow/PyTorch, Volta/Ampere/Hopper, A100/H100, ChatGPT, LLM, Grace, InfiniBand, DGX, Omniverse, and DRIVE."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no equations or derivations. Compared the important dates, quantities, model names, and units with the Japanese source; only selected historical claims were independently checked against cited primary sources."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The source and editions contain no executable code or mathematical code samples."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the localized internal links present in the edition for Meta/Facebook, large language models, and deep learning. All three locale-specific target routes returned HTTP 200 (36 of 36 route checks across 12 locales); the article-only Hugo output contains the same locale-specific hrefs."
+        }
+      },
+      "summary": "Full AI comparison of the ko edition with the Japanese source. The edition covers all seven source sections; key product names, dates and quantities were retained, and its localized internal routes were verified in rendered output and on the live site.",
+      "limitations": [
+        "Review was performed by Codex (AI); no native-language editor has signed off.",
+        "Only selected dates and milestones were independently checked against primary sources; all historical claims, market-cap rankings, quotes, and product descriptions were not independently fact-checked.",
+        "No visual, accessibility, or full-site review was performed. The article-only Hugo build emitted existing missing search/archive/json-home layout and Portuguese theme-string warnings.",
+        "This article bundle contains 12 translation editions and no Thai edition. The live route checks validate linked destination availability, not deployed rendering of this article."
+      ],
+      "referencesChecked": [
+        "NVIDIA, Corporate Timeline: https://www.nvidia.com/en-us/about-nvidia/corporate-timeline/",
+        "NVIDIA, GeForce 256 timeline: https://www.nvidia.com/content/timeline/time_99.html",
+        "Krizhevsky, Sutskever, Hinton, ImageNet Classification with Deep Convolutional Neural Networks: https://arxiv.org/abs/1207.0580",
+        "OpenAI, Introducing ChatGPT (November 30, 2022): https://openai.com/index/chatgpt/",
+        "NVIDIA, A100 in full production (2020): https://nvidianews.nvidia.com/news/nvidias-new-ampere-data-center-gpu-in-full-production",
+        "NVIDIA, Hopper architecture announcement (March 22, 2022): https://nvidianews.nvidia.com/news/nvidia-announces-hopper-architecture-the-next-generation-of-accelerated-computing"
+      ]
+    },
+    "post/history-of-nvidia/index.zh-cn.md": {
+      "source": "post/history-of-nvidia/index.md",
+      "sourceHash": "b2c3b8c4b4e4d91c7f38b9f5fe2a635444a86c0830edf75e77ac51ea10e3996e",
+      "translationHash": "a698941441b2b5763c177d2af8d36b6532bc20b99f109c1f81d7467f4c57cb57",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete zh-cn edition against the current Japanese article, including the introduction, all seven main sections, chronology, causal relationships, conclusion, and qualifications. The prior abbreviated edition was replaced with a full article translation."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked consistent rendering and retention of NVIDIA, Jensen Huang, NV1, DirectX, RIVA 128, GeForce 256, GPU/GPGPU, CUDA, ImageNet/AlexNet, GTX 580, cuDNN, TensorFlow/PyTorch, Volta/Ampere/Hopper, A100/H100, ChatGPT, LLM, Grace, InfiniBand, DGX, Omniverse, and DRIVE."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no equations or derivations. Compared the important dates, quantities, model names, and units with the Japanese source; only selected historical claims were independently checked against cited primary sources."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The source and editions contain no executable code or mathematical code samples."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the localized internal links present in the edition for Meta/Facebook, large language models, and deep learning. All three locale-specific target routes returned HTTP 200 (36 of 36 route checks across 12 locales); the article-only Hugo output contains the same locale-specific hrefs."
+        }
+      },
+      "summary": "Full AI comparison of the zh-cn edition with the Japanese source. The edition covers all seven source sections; key product names, dates and quantities were retained, and its localized internal routes were verified in rendered output and on the live site.",
+      "limitations": [
+        "Review was performed by Codex (AI); no native-language editor has signed off.",
+        "Only selected dates and milestones were independently checked against primary sources; all historical claims, market-cap rankings, quotes, and product descriptions were not independently fact-checked.",
+        "No visual, accessibility, or full-site review was performed. The article-only Hugo build emitted existing missing search/archive/json-home layout and Portuguese theme-string warnings.",
+        "This article bundle contains 12 translation editions and no Thai edition. The live route checks validate linked destination availability, not deployed rendering of this article."
+      ],
+      "referencesChecked": [
+        "NVIDIA, Corporate Timeline: https://www.nvidia.com/en-us/about-nvidia/corporate-timeline/",
+        "NVIDIA, GeForce 256 timeline: https://www.nvidia.com/content/timeline/time_99.html",
+        "Krizhevsky, Sutskever, Hinton, ImageNet Classification with Deep Convolutional Neural Networks: https://arxiv.org/abs/1207.0580",
+        "OpenAI, Introducing ChatGPT (November 30, 2022): https://openai.com/index/chatgpt/",
+        "NVIDIA, A100 in full production (2020): https://nvidianews.nvidia.com/news/nvidias-new-ampere-data-center-gpu-in-full-production",
+        "NVIDIA, Hopper architecture announcement (March 22, 2022): https://nvidianews.nvidia.com/news/nvidia-announces-hopper-architecture-the-next-generation-of-accelerated-computing"
+      ]
+    },
+    "post/history-of-nvidia/index.zh-tw.md": {
+      "source": "post/history-of-nvidia/index.md",
+      "sourceHash": "b2c3b8c4b4e4d91c7f38b9f5fe2a635444a86c0830edf75e77ac51ea10e3996e",
+      "translationHash": "46b8f32e7bd41f10eaf4c1892488af5be18dd7b9a32cf62163be76c570ec98a2",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete zh-tw edition against the current Japanese article, including the introduction, all seven main sections, chronology, causal relationships, conclusion, and qualifications. The prior abbreviated edition was replaced with a full article translation."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked consistent rendering and retention of NVIDIA, Jensen Huang, NV1, DirectX, RIVA 128, GeForce 256, GPU/GPGPU, CUDA, ImageNet/AlexNet, GTX 580, cuDNN, TensorFlow/PyTorch, Volta/Ampere/Hopper, A100/H100, ChatGPT, LLM, Grace, InfiniBand, DGX, Omniverse, and DRIVE."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no equations or derivations. Compared the important dates, quantities, model names, and units with the Japanese source; only selected historical claims were independently checked against cited primary sources."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The source and editions contain no executable code or mathematical code samples."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the localized internal links present in the edition for Meta/Facebook, large language models, and deep learning. All three locale-specific target routes returned HTTP 200 (36 of 36 route checks across 12 locales); the article-only Hugo output contains the same locale-specific hrefs."
+        }
+      },
+      "summary": "Full AI comparison of the zh-tw edition with the Japanese source. The edition covers all seven source sections; key product names, dates and quantities were retained, and its localized internal routes were verified in rendered output and on the live site.",
+      "limitations": [
+        "Review was performed by Codex (AI); no native-language editor has signed off.",
+        "Only selected dates and milestones were independently checked against primary sources; all historical claims, market-cap rankings, quotes, and product descriptions were not independently fact-checked.",
+        "No visual, accessibility, or full-site review was performed. The article-only Hugo build emitted existing missing search/archive/json-home layout and Portuguese theme-string warnings.",
+        "This article bundle contains 12 translation editions and no Thai edition. The live route checks validate linked destination availability, not deployed rendering of this article."
+      ],
+      "referencesChecked": [
+        "NVIDIA, Corporate Timeline: https://www.nvidia.com/en-us/about-nvidia/corporate-timeline/",
+        "NVIDIA, GeForce 256 timeline: https://www.nvidia.com/content/timeline/time_99.html",
+        "Krizhevsky, Sutskever, Hinton, ImageNet Classification with Deep Convolutional Neural Networks: https://arxiv.org/abs/1207.0580",
+        "OpenAI, Introducing ChatGPT (November 30, 2022): https://openai.com/index/chatgpt/",
+        "NVIDIA, A100 in full production (2020): https://nvidianews.nvidia.com/news/nvidias-new-ampere-data-center-gpu-in-full-production",
+        "NVIDIA, Hopper architecture announcement (March 22, 2022): https://nvidianews.nvidia.com/news/nvidia-announces-hopper-architecture-the-next-generation-of-accelerated-computing"
+      ]
+    }
+  }
+}

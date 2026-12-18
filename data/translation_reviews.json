@@ -32999,6 +32999,138 @@
       "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/history-of-windows/review.json",
       "evidenceHash": "a760b06ec5850272b91ec83fedd9ce5ad88b33eae26bebee45ef1c6864c871bb"
+    },
+    "post/history-of-nvidia/index.en.md": {
+      "source": "post/history-of-nvidia/index.md",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "b2c3b8c4b4e4d91c7f38b9f5fe2a635444a86c0830edf75e77ac51ea10e3996e",
+      "translationHash": "d88800f4d26f673a9a0ca130be239a4c2216902100e5779b2dfe14f234a971d0",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "evidence": "docs/translation-review/post/history-of-nvidia/review.json",
+      "evidenceHash": "5fc95ee5bd8cee74b559b0cbb4c63bf49ee63ac725f514dd51ff8f472526267c"
+    },
+    "post/history-of-nvidia/index.es.md": {
+      "source": "post/history-of-nvidia/index.md",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "b2c3b8c4b4e4d91c7f38b9f5fe2a635444a86c0830edf75e77ac51ea10e3996e",
+      "translationHash": "0230e910feeb2fbc38340474e087227b43c3918bd15878fce4aca1f847ff4df1",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "evidence": "docs/translation-review/post/history-of-nvidia/review.json",
+      "evidenceHash": "9d53f7eb4d94a12573469ce17cd25eea47f618aa84132cac323287cbd1c46a0f"
+    },
+    "post/history-of-nvidia/index.fr.md": {
+      "source": "post/history-of-nvidia/index.md",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "b2c3b8c4b4e4d91c7f38b9f5fe2a635444a86c0830edf75e77ac51ea10e3996e",
+      "translationHash": "596d7778e8ae9bd91ef71a0fd354ed4073a4a23fd0786f513d6ca08bc57ee9fa",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "evidence": "docs/translation-review/post/history-of-nvidia/review.json",
+      "evidenceHash": "b0818c213f7855ea4b27d8928328af1557572e99ae18c1fa16a97c67c0a16e08"
+    },
+    "post/history-of-nvidia/index.de.md": {
+      "source": "post/history-of-nvidia/index.md",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "b2c3b8c4b4e4d91c7f38b9f5fe2a635444a86c0830edf75e77ac51ea10e3996e",
+      "translationHash": "bc289e57d33769052817c39209aae7a8e3fc847a6a46daffd75ee0a1ebbbb1c7",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "evidence": "docs/translation-review/post/history-of-nvidia/review.json",
+      "evidenceHash": "87a32357abaa72957a61f7482d7bb973f45bf456c28f1afb310695e0757e8db7"
+    },
+    "post/history-of-nvidia/index.pt.md": {
+      "source": "post/history-of-nvidia/index.md",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "b2c3b8c4b4e4d91c7f38b9f5fe2a635444a86c0830edf75e77ac51ea10e3996e",
+      "translationHash": "fbee817f9cecb3deced104782278f29fd6be677b4d8b373a75b918c68a4c7a08",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "evidence": "docs/translation-review/post/history-of-nvidia/review.json",
+      "evidenceHash": "cc6efd12f148f5a8075848baefc9413b29959b44df3879e606903b3c3788a13c"
+    },
+    "post/history-of-nvidia/index.ru.md": {
+      "source": "post/history-of-nvidia/index.md",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "b2c3b8c4b4e4d91c7f38b9f5fe2a635444a86c0830edf75e77ac51ea10e3996e",
+      "translationHash": "ca59449b81c95be124b0d4171fab2736ebda9876d9ef20d1ab1a52d04294c73e",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "evidence": "docs/translation-review/post/history-of-nvidia/review.json",
+      "evidenceHash": "4ffb225dca78abda8d011623c077029a68489ecd75544b5ad07ea5912190a4cf"
+    },
+    "post/history-of-nvidia/index.id.md": {
+      "source": "post/history-of-nvidia/index.md",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "b2c3b8c4b4e4d91c7f38b9f5fe2a635444a86c0830edf75e77ac51ea10e3996e",
+      "translationHash": "2bfeef909ab57651d06d4e9f0f89e450c78e67a92b0a3a6de34e0ac3d296d962",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "evidence": "docs/translation-review/post/history-of-nvidia/review.json",
+      "evidenceHash": "a2c5ca97d5389baef947524bcd22636211c7381c9d134a9d682db322dfb53b7e"
+    },
+    "post/history-of-nvidia/index.hi.md": {
+      "source": "post/history-of-nvidia/index.md",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "b2c3b8c4b4e4d91c7f38b9f5fe2a635444a86c0830edf75e77ac51ea10e3996e",
+      "translationHash": "0a4cdadbbad8c16b3206fee47ae3dec4b91572c16f89265c29546163e559117e",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "evidence": "docs/translation-review/post/history-of-nvidia/review.json",
+      "evidenceHash": "0ddb1e65328c10f88dcf6d7dd9af344711d6ee5cecf3ba284cd2007f8830083c"
+    },
+    "post/history-of-nvidia/index.ar.md": {
+      "source": "post/history-of-nvidia/index.md",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "b2c3b8c4b4e4d91c7f38b9f5fe2a635444a86c0830edf75e77ac51ea10e3996e",
+      "translationHash": "8aa6710a635bec6b0d64151b4dc7df0fd74482cd15f379c05a8840b7e6cba5be",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "evidence": "docs/translation-review/post/history-of-nvidia/review.json",
+      "evidenceHash": "3d3f0cd62db943956864cecf24977aade993e84a4c732c60324fafb5ffb45123"
+    },
+    "post/history-of-nvidia/index.ko.md": {
+      "source": "post/history-of-nvidia/index.md",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "b2c3b8c4b4e4d91c7f38b9f5fe2a635444a86c0830edf75e77ac51ea10e3996e",
+      "translationHash": "ee501444b8e2348b77d3cead250f07f9e028ba1189bcfc2e206822cb048d0eb4",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "evidence": "docs/translation-review/post/history-of-nvidia/review.json",
+      "evidenceHash": "bfa72fc9981ad7fd09c075af9d4a6066b9f90a7bc1cf5a6ebf0c8510c74452b0"
+    },
+    "post/history-of-nvidia/index.zh-cn.md": {
+      "source": "post/history-of-nvidia/index.md",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "b2c3b8c4b4e4d91c7f38b9f5fe2a635444a86c0830edf75e77ac51ea10e3996e",
+      "translationHash": "a698941441b2b5763c177d2af8d36b6532bc20b99f109c1f81d7467f4c57cb57",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "evidence": "docs/translation-review/post/history-of-nvidia/review.json",
+      "evidenceHash": "aa9b9b5d09c6fe4388b61f3e8b92c469af152f8305b94daad87b850ced2c4ff8"
+    },
+    "post/history-of-nvidia/index.zh-tw.md": {
+      "source": "post/history-of-nvidia/index.md",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "b2c3b8c4b4e4d91c7f38b9f5fe2a635444a86c0830edf75e77ac51ea10e3996e",
+      "translationHash": "46b8f32e7bd41f10eaf4c1892488af5be18dd7b9a32cf62163be76c570ec98a2",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "evidence": "docs/translation-review/post/history-of-nvidia/review.json",
+      "evidenceHash": "e2018b33d4a1f3455c3ac68921516452c758a8417534227a7263cd609b4082fa"
     }
   }
 }
