@@ -65,6 +65,20 @@
         "code": "not_applicable",
         "links": "targeted_checked"
       }
+    },
+    "post/galois-theory/index.hi.md": {
+      "reviewedAt": "2026-12-18",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "39f1f48c68650dd092329dd28b0cb7b9b4166b3f46fad4557356f2e29e21a540",
+      "translationHash": "21c0660240780ecae705d4c5b19ffe9ee1f7d4a70929c575501257b4b8223983",
+      "status": "scope_incomplete",
+      "checks": {
+        "meaning": "targeted_checked",
+        "terminology": "targeted_checked",
+        "mathematics": "targeted_checked",
+        "code": "not_applicable",
+        "links": "targeted_checked"
+      }
     }
   },
   "findings": [
@@ -75,7 +89,8 @@
     "Restored contextual Arabic links to Euler, Abel, and Cauchy; remaining repeated links were not fully audited.",
     "German edition corrected to distinguish generic polynomials from specific polynomials, define solvable groups by abelian factor groups, qualify the Galois correspondence, and describe finite-field applications more precisely.",
     "The solvable-group definition now specifies a subnormal series with each term normal in the next and abelian factor groups; the source, Arabic, German, and English editions agree on this condition.",
-    "French edition corrected the general-versus-specific polynomial distinction, subnormal-series definition, finite Galois correspondence, and finite-field applications; relevant French links were added."
+    "French edition corrected the general-versus-specific polynomial distinction, subnormal-series definition, finite Galois correspondence, and finite-field applications; relevant French links were added.",
+    "Hindi edition corrected the quadratic-formula condition, solvable-group definition, finite Galois correspondence, general-versus-specific polynomial distinction, and finite-field application wording; principal Hindi routes were checked."
   ],
   "integration": {
     "status": "workspace_changes_pending_commit_and_push"
@@ -91,11 +106,11 @@
     "Run full-site integration and post-publication checks.",
     "Complete sentence-by-sentence German comparison, verify remaining historical claims and mathematics, and obtain native German proofreading.",
     "Complete sentence-by-sentence English comparison, verify remaining historical claims and mathematics, and obtain native English proofreading.",
-    "Complete sentence-by-sentence French comparison, verify remaining historical claims and mathematics, and obtain native French proofreading."
+    "Complete sentence-by-sentence French comparison, verify remaining historical claims and mathematics, and obtain native French proofreading.",
+    "Complete sentence-by-sentence Hindi comparison, verify remaining historical claims and mathematics, and obtain native Hindi proofreading."
   ],
   "remainingLanguages": [
     "es",
-    "hi",
     "id",
     "ko",
     "pt",
