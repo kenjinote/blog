@@ -15,10 +15,11 @@
     "translationTopLevelSections": {
       "en": 9,
       "zh-cn": 9,
-      "zh-tw": 9
+      "zh-tw": 9,
+      "fr": 9
     },
     "findings": [
-      "All 12 translations have nine top-level sections; English, Simplified Chinese, and Traditional Chinese have been reviewed in this pass. The other nine translations remain unreviewed."
+      "All 12 translations have nine top-level sections; English, Simplified Chinese, Traditional Chinese, and French have been reviewed in this pass. The other eight translations remain unreviewed."
     ]
   },
   "sectionReviews": {
@@ -237,6 +238,78 @@
       "scope": "第9節核對倒數交換比率彼此相依、往返交換、觀察後資訊改變，以及決策結論的適用範圍。",
       "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
       "translationHash": "b8592684364f320823f7f2d1d9b1492437786067e89c147a0d1f607a4184a6c6"
+    },
+    "section1_fr": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "Section française 1 comparée au japonais : mécanisme de choix des enveloppes, tirage équitable indépendant, réalisations finies et distinction entre montant réalisé et espérance finie.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "5b647de1a4fa97eb51cc13dd6f5178f32f6ee4ad5b2b141d23f76b022d950b54"
+    },
+    "section2_fr": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "Section 2 vérifiée : calcul tentant de 25 %, hypothèse injustifiée de probabilités égales après observation, diagramme du raisonnement circulaire et erreur de conditionnement.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "5b647de1a4fa97eb51cc13dd6f5178f32f6ee4ad5b2b141d23f76b022d950b54"
+    },
+    "section3_fr": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "Section 3 vérifiée : symétrie avant ouverture, égalité des lois de X et Y, conséquence d’une espérance finie et limite de la soustraction en cas d’espérances infinies.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "5b647de1a4fa97eb51cc13dd6f5178f32f6ee4ad5b2b141d23f76b022d950b54"
+    },
+    "section4_fr": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "Section 4 vérifiée avec Bayes : masse a priori discrète, formule q(x), gain conditionnel, support et condition sur le dénominateur.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "5b647de1a4fa97eb51cc13dd6f5178f32f6ee4ad5b2b141d23f76b022d950b54"
+    },
+    "section5_fr": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "Section 5 vérifiée : loi 5 000/10 000 yens, probabilités conditionnelles, moyenne 12 500, probabilités globales, gain moyen nul et contre-exemple avec budget fini.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "5b647de1a4fa97eb51cc13dd6f5178f32f6ee4ad5b2b141d23f76b022d950b54"
+    },
+    "section6_fr": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "Section 6 vérifiée : intégrabilité de g(X) sous une espérance finie, loi de l’espérance totale et gain moyen d’échange nul; les notes MIT confirment les conditions.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "5b647de1a4fa97eb51cc13dd6f5178f32f6ee4ad5b2b141d23f76b022d950b54"
+    },
+    "section7_fr": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "Section 7 comparée à Broome : loi géométrique propre normalisée, espérance infinie, postérieure 2/5, gains conditionnels positifs sur le support, parties positive et négative infinies, différence signée non définie.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "5b647de1a4fa97eb51cc13dd6f5178f32f6ee4ad5b2b141d23f76b022d950b54"
+    },
+    "section8_fr": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "Section 8 comparée à la dérivation de Broome : facteur de changement de variable, formule de densité conditionnelle, normalisation/espérance infinie et résultat q(x)>1/3.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "5b647de1a4fa97eb51cc13dd6f5178f32f6ee4ad5b2b141d23f76b022d950b54"
+    },
+    "section9_fr": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "Section 9 vérifiée : rapports d’échange réciproques et dépendants, retour à l’enveloppe initiale, changement d’information et limites des conclusions décisionnelles.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "5b647de1a4fa97eb51cc13dd6f5178f32f6ee4ad5b2b141d23f76b022d950b54"
     }
   },
   "translations": {
@@ -251,6 +324,10 @@
     "post/2つの封筒のパラドックス/index.zh-tw.md": {
       "status": "scope_incomplete",
       "note": "繁體中文版全部9節與日文原文逐節核對。其他9種譯文仍未校閱；文章單獨構建成功。尚無母語編輯簽核、圖表瀏覽器目視、全站構建或上線確認。"
+    },
+    "post/2つの封筒のパラドックス/index.fr.md": {
+      "status": "scope_incomplete",
+      "note": "Sections 1–9 in French compared one by one with Japanese. Eight other translations remain unreviewed; article-only build passed. No native-editor sign-off, visual browser review, full-site build, or deployment check."
     }
   },
   "build": {

@@ -3071,13 +3071,14 @@
     },
     "post/2つの封筒のパラドックス/index.fr.md": {
       "source": "post/2つの封筒のパラドックス/index.md",
-      "reviewedAt": "2026-10-30",
-      "reviewer": "Codex (AI)",
       "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
       "translationHash": "5b647de1a4fa97eb51cc13dd6f5178f32f6ee4ad5b2b141d23f76b022d950b54",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
       "reviewKind": "ai",
-      "evidence": "docs/translation-review/batch-025.json",
-      "evidenceHash": "1ec77dd16fc11385e2a0687cc2280f3871e67671c2c9b3ffbaeeee0d80c6780c"
+      "evidence": "docs/translation-review/post/2つの封筒のパラドックス/review.json",
+      "evidenceHash": "1da893839a29275b8ab2878bda600952162094bdd8cbe6f89b1addf2bbe061ab",
+      "scopeIncomplete": true
     },
     "post/2つの封筒のパラドックス/index.de.md": {
       "source": "post/2つの封筒のパラドックス/index.md",
