@@ -27,7 +27,7 @@ flowchart TD
     A["Crise de la métaphysique occidentale<br/>(Illusion de vérités absolues)"] --> B["【La Mort de Dieu】<br/>Perte des repères transcendants"]
     B --> C["【Arrivée du Nihilisme】"]
     C --> D1["Nihilisme passif<br/>(Le Dernier Homme, démission)"]
-    C --> D2["Nihilisme actif<br/>(Destruction des faux idoles)"]
+    C --> D2["Nihilisme actif<br/>(Destruction des fausses idoles)"]
     D2 --> E["【Critique du Ressentiment】<br/>Morale d'esclaves déconstruite"]
     E --> F["【Volonté de Puissance】<br/>Dépassement de soi vital"]
     F --> G["【L'Éternel Retour】<br/>Amor Fati : Affirmation suprême"]
@@ -48,13 +48,13 @@ La disparition des vérités absolues plonge l'humanité dans le **nihilisme** :
 ## 3. La Généalogie de la morale et le ressentiment
 Nietzsche démontre que les notions morales ne sont pas d'origine divine mais résultent de conflits historiques :
 - **Morale des maîtres (Bon et Mauvais)** : Les forts affirment spontanément leur noblesse comme « bonne », considérant les faibles avec un mépris bienveillant comme « mauvais ».
-- **Morale des esclaves (Bon et Mal)** : Née du **ressentiment**, poison psychologique des impuissants. Incapables d'agir, ils posent d'abord le maître puissant comme « mauvais/maléfique », puis déclarent par ruse leur propre faiblesse comme « bonne » et vertueuse.
+- **Morale des esclaves (Bien et Mal)** : Née du **ressentiment**, poison psychologique des opprimés. Incapables de se venger directement par l'action, ils qualifient d'abord le maître puissant de « mal », puis présentent par réaction leur propre impuissance et leur soumission comme des vertus.
 
 ## 4. La Volonté de puissance et le perspectivisme
 La vie n'est pas simple conservation de soi, mais **Volonté de puissance (Wille zur Macht)** : pulsion d'expansion, de dépassement et de sublimation des forces intérieures. Sur le plan de la connaissance, le perspectivisme nietzschéen affirme : « Il n'y a pas de faits, seulement des interprétations. »
 
 ## 5. L'Éternel retour et l'Amor Fati
-L'idée de l'**Éternel retour du même** confronte l'homme à une épreuve absolue : vouloir revivre chaque seconde de son existence, avec ses joies et ses atrocités, une infinité de fois. L'affirmer relève de l'**Amor Fati** (l'amour du destin) : accepter la nécessité sans réserve et bénir la vie dans toute sa dureté.
+L'idée de l'**éternel retour du même** confronte l'être humain à une épreuve radicale : imaginer que cette même vie, avec chacune de ses joies et de ses souffrances, reviendrait à l'identique une infinité de fois. L'affirmer relève de l'**amor fati** (l'amour du destin) : ne rien vouloir de différent, ni en avant ni en arrière, et aimer la nécessité dans toute sa dureté.
 
 ## 6. Le Surhomme et les trois métamorphoses
 Dans *Zarathoustra*, l'homme est défini comme un pont tendu entre l'animal et le **Surhomme (Übermensch)**. L'esprit accomplit trois métamorphoses :
@@ -62,5 +62,45 @@ Dans *Zarathoustra*, l'homme est défini comme un pont tendu entre l'animal et l
 2. **Le Lion** : Détruit l'autorité du dragon pour conquérir sa liberté (« Je veux »).
 3. **L'Enfant** : Innocence, oubli bienheureux, jeu sacré et création pure.
 
-## 7. Portée contemporaine au XXIe siècle
-Après les dérives fascistes dénoncées par Deleuze et Foucault, la pensée de Nietzsche résonne puissamment face aux algorithmes modernes et au transhumanisme. Nietzsche nous rappelle que la véritable grandeur ne réside pas dans l'évitement technologique de la souffrance, mais dans le courage héroïque d'affirmer la vie ici et maintenant.
+## 7. L'apollinien et le dionysiaque : de *La Naissance de la tragédie* à la pensée tardive
+
+### 7.1 Deux pulsions artistiques : la forme et l'ivresse
+Dans son premier livre, *La Naissance de la tragédie*, Nietzsche présente les notions complémentaires de **l'apollinien** et du **dionysiaque**. Elles ne servent pas seulement à analyser la culture grecque antique : elles éclairent aussi le dynamisme de la vie qui traverse sa philosophie.
+
+| Notion | Symbole divin | Domaine artistique | État et principe | Fonction existentielle |
+| :--- | :--- | :--- | :--- | :--- |
+| **Pulsion apollinienne** | Apollon, associé au soleil, à la lumière, à la prophétie et à la forme | Sculpture, architecture, poésie épique et arts visuels | **Rêve et principe d'individuation** (*principium individuationis*) : contours nets, harmonie, proportion, ordre et limites | Étend une belle apparence sur une réalité dure et terrifiante, afin de rendre la vie supportable. |
+| **Pulsion dionysiaque** | Dionysos, associé au vin, à la fertilité, à la frénésie et au renouveau | Musique, danse et chœur tragique | **Ivresse** (*Rausch*) et dissolution de l'individu dans l'unité primordiale : effondrement du moi, extase, chaos, destruction et renouveau | Brise l'isolement de l'individu et lui fait éprouver son unité avec le puissant courant de vie de la nature. |
+
+### 7.2 La tragédie grecque et le tournant socratique
+Pour Nietzsche, la grandeur des tragédies d'Eschyle et de Sophocle venait de l'équilibre remarquable entre ces deux pulsions apparemment opposées. La musique dionysiaque du chœur dissolvait les limites du moi, tandis que l'apparence apollinienne de l'action dramatique donnait une forme visible à la terreur. Nietzsche voyait dans leur union une source d'affirmation et de catharsis.
+
+Nietzsche soutenait qu'Euripide et l'influence qu'il associait à Socrate avaient contribué au déclin de cet esprit tragique. La confiance socratique dans l'idée que le savoir est vertu et que la raison peut rendre le monde pleinement intelligible plaçait l'explication rationnelle au-dessus du mystère, du chaos et des forces indociles de la vie. Cette généalogie polémique est celle de Nietzsche ; elle ne constitue pas un consensus historique neutre sur le théâtre grec.
+
+Dans ses écrits tardifs, Nietzsche approfondit l'affirmation dionysiaque et se présente comme un « disciple de Dionysos ». La figure exprime alors un esprit prêt à affirmer et à célébrer le monde réel, avec sa souffrance et sa destruction, sans se réfugier dans un monde supposé meilleur.
+
+## 8. Les œuvres majeures : guide analytique de huit textes
+
+Nietzsche a écrit des aphorismes, des poèmes, des paraboles et des textes polémiques, ainsi que des ouvrages philosophiques. Ces huit livres jalonnent des moments importants de son parcours :
+
+1. ***Humain, trop humain* (1878)** : l'éveil de l'esprit libre et l'examen psychologique de l'art, de la religion et de la métaphysique.
+2. ***Aurore* (1881)** : la critique des préjugés moraux et une nouvelle réflexion sur le corps et l'instinct.
+3. ***Le Gai Savoir* (1882)** : l'affirmation joyeuse de la vie et les thèmes de la « mort de Dieu » et de l'éternel retour.
+4. ***Ainsi parlait Zarathoustra* (1883–1885)** : l'œuvre poétique qui met en relation le Surhomme, la volonté de puissance et l'éternel retour.
+5. ***Par-delà bien et mal* (1886)** : le développement du perspectivisme et la critique de la médiocrité démocratique moderne.
+6. ***La Généalogie de la morale* (1887)** : l'analyse du ressentiment, de la culpabilité et de l'idéal ascétique.
+7. ***Le Crépuscule des idoles* et *L'Antéchrist* (1888)** : des diagnostics polémiques visant les valeurs dominantes de l'Occident.
+8. ***Ecce Homo* (1888)** : une autobiographie intellectuelle singulière et une interprétation de sa propre œuvre.
+
+## 9. La réception de Nietzsche et sa relecture au XXe siècle
+Après la Seconde Guerre mondiale, Walter Kaufmann aux États-Unis, ainsi que Giorgio Colli et Mazzino Montinari en Europe, ont contribué à distinguer la pensée de Nietzsche de ses récupérations nationalistes et nazies. Nietzsche est ensuite devenu une référence majeure de la philosophie continentale :
+- **Martin Heidegger** : l'a lu comme l'aboutissement de la métaphysique occidentale.
+- **Karl Jaspers** : a contribué à une lecture existentielle et philosophique de Nietzsche.
+- **Gilles Deleuze** : a mis en avant la différence, la multiplicité et l'affirmation radicale contre la dialectique hégélienne.
+- **Michel Foucault** : a repris la généalogie nietzschéenne pour étudier la formation des rapports de pouvoir dans les institutions.
+- **Jacques Derrida** : a analysé la pluralité des styles de Nietzsche comme un point de départ important de la déconstruction.
+
+## 10. Nietzsche au XXIe siècle : post-vérité, IA et transhumanisme
+À l'époque contemporaine, le perspectivisme de Nietzsche est parfois interprété à tort comme une autorisation du cynisme de la post-vérité et des théories du complot. Sa critique de la vérité absolue ne signifie pas que toutes les interprétations se valent ; elle invite aussi à examiner leurs effets sur la vie.
+
+Certains partisans du transhumanisme présentent la modification technologique de l'être humain comme une réalisation du Surhomme. Nietzsche aurait peut-être rapproché la quête d'une existence sans douleur ni risque et indéfiniment prolongée du triomphe du « Dernier Homme ». Le défi demeure celui du dépassement de soi et de l'affirmation de l'existence dans un monde désenchanté.

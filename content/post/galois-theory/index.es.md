@@ -28,7 +28,7 @@ $$
 x = \frac{-b \pm \sqrt{b^2 - 4ac}}{2a}
 $$
 
-Esta fórmula muestra que para los coeficientes $a, b, c$, aplicando las cuatro operaciones aritméticas (suma, resta, multiplicación, división) y extracción de raíces (raíz cuadrada, raíz cúbica, etc.) un número finito de veces, siempre se puede encontrar una solución para cualquier ecuación cuadrática.
+Suponiendo $a \ne 0$, esta fórmula expresa las soluciones de la ecuación cuadrática aplicando un número finito de veces a los coeficientes $a, b, c$ las operaciones aritméticas (suma, resta, multiplicación y división) y la extracción de raíces.
 Matemáticos italianos del siglo XVI (Cardano, Tartaglia, Ferrari, etc.) descubrieron que las ecuaciones de tercer y cuarto grado también tienen fórmulas de resolución utilizando las cuatro operaciones aritméticas y extracción de raíces, aunque de forma más compleja. Estos fueron grandes avances en la historia de las matemáticas.
 
 Sin embargo, para la **ecuación de quinto grado** $ax^5 + bx^4 + cx^3 + dx^2 + ex + f = 0$, muchos genios matemáticos como Euler y [Lagrange](https://kenji.blog/es/p/lagrange/) intentaron encontrar una fórmula durante siglos, pero nadie lo logró. Lagrange se centró en las permutaciones de las soluciones y encontró una pista para la resolución, pero no logró una prueba completa. Posteriormente, Ruffini y Abel demostraron que "no existe una fórmula general para ecuaciones de grado 5 o superior" (Teorema de [Abel](https://kenji.blog/es/p/abel/)-Ruffini), pero no pudieron dar un criterio fundamental sobre qué tipo de ecuaciones se pueden resolver y cuáles no.
@@ -54,13 +54,13 @@ graph TD
 ## 2.2 Fundamentos de la teoría de grupos y grupos solubles
 
 Ahora, introduzcamos los conceptos básicos de la teoría de grupos.
-Un grupo $G$ es un conjunto con una sola operación (como multiplicación o composición) definida, que cumple las siguientes 3 condiciones:
+Un grupo $G$ es un conjunto con una operación binaria interna (por ejemplo, la multiplicación o la composición de aplicaciones) que es asociativa, tiene elemento neutro y para la cual cada elemento tiene inverso:
 
 1. **Ley asociativa**: Para cualesquiera $a, b, c \in G$, se cumple $(a \cdot b) \cdot c = a \cdot (b \cdot c)$.
 2. **Existencia del elemento neutro**: Existe un elemento $e \in G$ tal que, para cualquier $a \in G$, se cumple $a \cdot e = e \cdot a = a$.
 3. **Existencia del elemento inverso**: Para cualquier $a \in G$, existe un $a^{-1} \in G$ tal que $a \cdot a^{-1} = a^{-1} \cdot a = e$.
 
-[Galois](https://kenji.blog/es/p/galois/) demostró que el hecho de que una ecuación se pueda "resolver por radicales (las soluciones se pueden expresar como una combinación de las cuatro operaciones aritméticas y extracción de raíces)" es completamente equivalente a que el grupo de [Galois](https://kenji.blog/es/p/galois/) de la ecuación tenga una propiedad especial llamada **grupo soluble** (Solvable Group). En términos generales, un grupo soluble es un grupo que, al descomponerse en partes cada vez más pequeñas, finalmente llega al grupo abeliano (grupo cíclico) más simple.
+Para un polinomio sobre un campo de característica cero, poder resolverlo por radicales equivale a que el grupo de Galois de su campo de descomposición sea soluble. Un grupo $G$ es soluble si existe una serie subnormal $\{e\}=G_0 \triangleleft G_1 \triangleleft \cdots \triangleleft G_m=G$, donde cada $G_i$ es un subgrupo normal de $G_{i+1}$ y cada grupo cociente $G_{i+1}/G_i$ es abeliano. Estos grupos cociente no tienen por qué ser cíclicos.
 
 # 3. ¿Por qué las ecuaciones de quinto grado son irresolubles?
 
@@ -68,18 +68,17 @@ Usando la Teoría de [Galois](https://kenji.blog/es/p/galois/), resulta sorprend
 
 ## 3.1 Extensión de campos y la correspondencia de [Galois](https://kenji.blog/es/p/galois/)
 
-El proceso de resolver una ecuación se puede ver como el proceso de expandir gradualmente un conjunto de números (**campo**, Field). Un campo es un conjunto donde se pueden realizar las cuatro operaciones aritméticas libremente (ej. el conjunto de todos los números racionales, todos los números reales, etc.).
-Por ejemplo, comenzando con el conjunto de números racionales $\mathbb{Q}$, creamos un nuevo campo agregando las raíces que son componentes de la solución de la ecuación. Esto se llama **extensión de campos**.
+Para estudiar un campo que contenga todas las raíces de una ecuación, construimos extensiones a partir de un campo base, como el campo de los racionales $\mathbb{Q}$. El campo más pequeño que contiene todas las raíces de un polinomio se llama su campo de descomposición.
 
-El teorema fundamental, el corazón de la Teoría de [Galois](https://kenji.blog/es/p/galois/), muestra que hay una hermosa correspondencia biunívoca (**correspondencia de Galois**) entre los "campos intermedios de una extensión de campos" y los "subgrupos del grupo de [Galois](https://kenji.blog/es/p/galois/)". Existe una brillante relación inversa donde los campos más grandes corresponden a los grupos más pequeños, y los campos más pequeños corresponden a los grupos más grandes.
+En una extensión de Galois finita $L/K$, existe una correspondencia que invierte las inclusiones entre los campos intermedios $K \subseteq M \subseteq L$ y los subgrupos del grupo de Galois $\mathrm{Gal}(L/K)$ (**correspondencia de Galois**). Al campo intermedio $M$ le corresponde el subgrupo $\mathrm{Gal}(L/M)$. Para aplicar este teorema, la extensión debe ser una extensión de Galois finita.
 
 ```mermaid
 graph LR
     subgraph "Extensión de campos"
-        F["Campo de extensión E"]
+        E["Campo de extensión E"]
         M["Campo intermedio M"]
-        K["Campo base F"]
-        F --- M
+        K["Campo base K"]
+        E --- M
         M --- K
     end
     subgraph "Grupo de Galois"
@@ -89,14 +88,14 @@ graph LR
         I --- H
         H --- G
     end
-    F -.->|"Correspondencia"| I
+    E -.->|"Correspondencia"| I
     M -.->|"Correspondencia"| H
     K -.->|"Correspondencia"| G
 ```
 
 ## 3.2 Insolubilidad del grupo alternante de grado 5
 
-El grupo de [Galois](https://kenji.blog/es/p/galois/) de una ecuación general de grado $n$ es el **grupo simétrico** $S_n$ compuesto por todas las permutaciones de $n$ soluciones.
+El grupo de Galois del polinomio general de grado $n$ con coeficientes independientes es el **grupo simétrico** $S_n$, formado por todas las permutaciones de sus $n$ raíces. El grupo de Galois de un polinomio particular puede ser un subgrupo propio de $S_n$; no siempre es $S_n$.
 Para $n=2, 3, 4$, se sabe que el grupo simétrico $S_n$ es un grupo soluble. Esto corresponde al hecho de que existen fórmulas para las ecuaciones de segundo, tercer y cuarto grado.
 
 Sin embargo, para $n \ge 5$, la estructura del grupo simétrico $S_n$ cambia enormemente. El **grupo alternante** $A_5$ (grupo compuesto solo por permutaciones pares) contenido en $S_5$ es un "grupo simple" que no tiene subgrupos normales distintos del trivial, y también es no abeliano (no conmutativo).
@@ -127,10 +126,10 @@ Las crípticas notas que dejó fueron cuidadosamente descifradas y organizadas p
 # 5. El impacto de la Teoría de [Galois](https://kenji.blog/es/p/galois/) en las matemáticas modernas
 
 Las semillas abstractas de "grupo" y "extensión de campos" sembradas por [Galois](https://kenji.blog/es/p/galois/) transformaron radicalmente las matemáticas posteriores.
-No es una exageración decir que el **álgebra abstracta** moderna se desarrolló con la Teoría de [Galois](https://kenji.blog/es/p/galois/) como punto de partida. Se estableció el estilo de encontrar estructuras no solo en los números, sino en colecciones de todos los objetos, como polinomios, matrices y funciones, y estudiarlas.
+La Teoría de Galois contribuyó de forma importante al desarrollo del **álgebra abstracta** moderna mediante conceptos como los grupos y las extensiones de campos. Se estableció el estilo de encontrar estructuras no solo en los números, sino en colecciones de todos los objetos, como polinomios, matrices y funciones, y estudiarlas.
 
 Además, la idea de capturar la simetría como un grupo juega un papel fundamental no solo en matemáticas, sino en una amplia gama de campos como la física, la química y la informática.
-Por ejemplo, el modelo estándar de la física de partículas elementales se construye sobre la teoría de grupos continuos llamados grupos de Lie, y la teoría criptográfica que sustenta la seguridad de las comunicaciones de información, así como la teoría de códigos para corregir errores de transmisión de datos (por ejemplo, los códigos Reed-Solomon utilizados en CD, DVD, códigos QR, etc.) son aplicaciones directas de la Teoría de [Galois](https://kenji.blog/es/p/galois/) sobre campos finitos.
+Por ejemplo, el modelo estándar de la física de partículas se basa en la teoría de los grupos continuos llamados grupos de Lie. La criptografía relacionada con la seguridad de las comunicaciones y los códigos de corrección de errores (como los códigos Reed-Solomon utilizados en CD, DVD y códigos QR) emplean las matemáticas de los campos finitos. Estos temas se relacionan con la teoría de campos finitos, pero no es preciso describirlos todos como aplicaciones directas de la propia Teoría de Galois.
 
 # 6. Conclusión y perspectivas
 

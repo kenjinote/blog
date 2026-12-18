@@ -28,10 +28,10 @@ $$
 x = \frac{-b \pm \sqrt{b^2 - 4ac}}{2a}
 $$
 
-Diese Formel zeigt, dass man für die Koeffizienten $a, b, c$ durch eine endliche Anzahl von Grundrechenarten (Addition, Subtraktion, Multiplikation, Division) und Wurzelziehen (Quadratwurzel, Kubikwurzel usw.) immer die Lösung finden kann, egal um welche quadratische Gleichung es sich handelt.
+Hier gelte $a \ne 0$. Die Formel zeigt, dass sich die Lösungen einer quadratischen Gleichung durch endlich viele Grundrechenarten und Wurzeloperationen auf den Koeffizienten $a, b, c$ ausdrücken lassen.
 Für Gleichungen dritten und vierten Grades fanden italienische Mathematiker im 16. Jahrhundert (Cardano, Tartaglia, Ferrari usw.) heraus, dass es, wenn auch komplexer, ebenfalls Lösungsformeln unter Verwendung von Grundrechenarten und Wurzeln gibt. Dies waren große Durchbrüche in der Geschichte der Mathematik.
 
-Für die **Gleichung 5. Grades** $ax^5 + bx^4 + cx^3 + dx^2 + ex + f = 0$ jedoch versuchten viele geniale Mathematiker wie Euler und [Lagrange](https://kenji.blog/de/p/lagrange/) jahrhundertelang, eine Lösungsformel zu finden, aber niemand war erfolgreich. Lagrange konzentrierte sich auf die Permutation von Lösungen und fand einen Ansatzpunkt zur Lösung, kam aber nicht zu einem vollständigen Beweis. Später bewiesen Ruffini und Abel, dass "es keine allgemeine Lösungsformel für Gleichungen 5. und höheren Grades gibt" (Satz von [Abel](https://kenji.blog/de/p/abel/)-Ruffini), aber sie konnten kein grundlegendes Kriterium dafür liefern, welche Gleichungen lösbar sind und welche nicht.
+Für die **Gleichung 5. Grades** $ax^5 + bx^4 + cx^3 + dx^2 + ex + f = 0$ jedoch versuchten viele geniale Mathematiker wie [Euler](https://kenji.blog/de/p/euler/) und [Lagrange](https://kenji.blog/de/p/lagrange/) jahrhundertelang, eine Lösungsformel zu finden, aber niemand war erfolgreich. Lagrange konzentrierte sich auf die Permutation von Lösungen und fand einen Ansatzpunkt zur Lösung, kam aber nicht zu einem vollständigen Beweis. Später bewiesen Ruffini und Abel, dass "es keine allgemeine Lösungsformel für Gleichungen 5. und höheren Grades gibt" (Satz von [Abel](https://kenji.blog/de/p/abel/)-Ruffini), aber sie konnten kein grundlegendes Kriterium dafür liefern, welche Gleichungen lösbar sind und welche nicht.
 
 # 2. Symmetrie und die Geburt der Gruppentheorie
 
@@ -54,13 +54,13 @@ graph TD
 ## 2.2 Grundlagen der Gruppentheorie und auflösbare Gruppen
 
 Lassen Sie uns hier die grundlegenden Konzepte der Gruppentheorie vorstellen.
-Eine Gruppe $G$ ist eine Menge, auf der eine einzige Operation (z.B. Multiplikation oder Verknüpfung) definiert ist und die die folgenden 3 Bedingungen erfüllt:
+Eine Gruppe $G$ ist eine Menge mit einer abgeschlossenen zweistelligen Verknüpfung (z.B. Multiplikation oder Komposition), die die folgenden drei Bedingungen erfüllt:
 
 1. **Assoziativgesetz**: Für beliebige $a, b, c \in G$ gilt $(a \cdot b) \cdot c = a \cdot (b \cdot c)$.
 2. **Existenz des neutralen Elements**: Es existiert ein Element $e \in G$, sodass für jedes $a \in G$ gilt: $a \cdot e = e \cdot a = a$.
 3. **Existenz des inversen Elements**: Für jedes $a \in G$ existiert ein $a^{-1} \in G$, sodass $a \cdot a^{-1} = a^{-1} \cdot a = e$ gilt.
 
-[Galois](https://kenji.blog/de/p/galois/) bewies, dass die Tatsache, dass eine Gleichung "durch Radikale auflösbar ist" (die Lösung kann als Kombination von Grundrechenarten und Wurzeln ausgedrückt werden), völlig äquivalent dazu ist, dass die [Galois](https://kenji.blog/de/p/galois/)gruppe der Gleichung eine spezielle Eigenschaft hat, die als **auflösbare Gruppe** (Solvable Group) bezeichnet wird. Eine auflösbare Gruppe ist, grob gesagt, eine Gruppe, die, wenn man sie immer weiter zerlegt, letztendlich bei der einfachsten kommutativen Gruppe (zyklischen Gruppe) ankommt.
+Für Polynome über einem Körper der Charakteristik 0 ist Lösbarkeit durch Radikale äquivalent dazu, dass die Galoisgruppe des Zerfällungskörpers auflösbar ist. Eine Gruppe $G$ heißt auflösbar, wenn es eine subnormale Reihe $\{e\}=G_0 \triangleleft G_1 \triangleleft \cdots \triangleleft G_m=G$ gibt, in der jedes $G_i$ ein Normalteiler von $G_{i+1}$ ist und die Faktorgruppen $G_{i+1}/G_i$ abelsch sind. Diese Faktorgruppen müssen nicht zyklisch sein.
 
 # 3. Warum sind Gleichungen 5. Grades unlösbar?
 
@@ -68,18 +68,15 @@ Mithilfe der [Galois](https://kenji.blog/de/p/galois/)-Theorie wird erstaunlich 
 
 ## 3.1 Körpererweiterung und [Galois](https://kenji.blog/de/p/galois/)korrespondenz
 
-Der Prozess des Lösens einer Gleichung kann als ein Prozess der allmählichen Erweiterung einer Menge von Zahlen (eines **Körpers**, Field) verstanden werden. Ein Körper ist eine Menge, in der die vier Grundrechenarten frei ausgeführt werden können (z.B. die Menge aller rationalen Zahlen, aller reellen Zahlen usw.).
-Wir beginnen beispielsweise mit der Menge der rationalen Zahlen $\mathbb{Q}$ und bilden einen neuen Körper, indem wir Wurzeln hinzufügen, die Bestandteile der Lösungen der Gleichung sind. Dies wird als **Körpererweiterung** bezeichnet.
-
-Der Hauptsatz, das Herzstück der [Galois](https://kenji.blog/de/p/galois/)-Theorie, zeigt, dass es eine wunderschöne 1-zu-1-Korrespondenz (**Galoiskorrespondenz**) zwischen den "Zwischenkörpern der Körpererweiterung" und den "Untergruppen der [Galois](https://kenji.blog/de/p/galois/)gruppe" gibt. Es existiert eine brillante umgekehrte Beziehung: Ein größerer Körper entspricht einer kleineren Gruppe, und ein kleinerer Körper entspricht einer größeren Gruppe.
+Zur Untersuchung der Wurzeln erweitert man einen Grundkörper wie den Körper der rationalen Zahlen $\mathbb{Q}$. Der kleinste Körper, der alle Wurzeln eines Polynoms enthält, heißt Zerfällungskörper. Für eine endliche Galoiserweiterung $L/K$ besteht eine inklusionsumkehrende Korrespondenz zwischen den Zwischenkörpern $K \subseteq M \subseteq L$ und den Untergruppen von $\mathrm{Gal}(L/K)$ (**Galoiskorrespondenz**). Dem Zwischenkörper $M$ entspricht die Untergruppe $\mathrm{Gal}(L/M)$. Voraussetzung für diesen Satz ist, dass die Erweiterung endlich und galoissch ist.
 
 ```mermaid
 graph LR
     subgraph "Körpererweiterung"
-        F["Erweiterungskörper E"]
+        E["Erweiterungskörper E"]
         M["Zwischenkörper M"]
-        K["Grundkörper F"]
-        F --- M
+        K["Grundkörper K"]
+        E --- M
         M --- K
     end
     subgraph "Galoisgruppe"
@@ -89,14 +86,14 @@ graph LR
         I --- H
         H --- G
     end
-    F -.->|"Korrespondenz"| I
+    E -.->|"Korrespondenz"| I
     M -.->|"Korrespondenz"| H
     K -.->|"Korrespondenz"| G
 ```
 
 ## 3.2 Die Unauflösbarkeit der alternierenden Gruppe vom Grad 5
 
-Die [Galois](https://kenji.blog/de/p/galois/)gruppe einer allgemeinen Gleichung $n$-ten Grades ist die **symmetrische Gruppe** $S_n$, die aus allen Permutationen der $n$ Lösungen besteht.
+Das allgemeine Polynom vom Grad $n$ mit unabhängigen Koeffizienten hat die symmetrische Gruppe $S_n$ als Galoisgruppe; sie besteht aus allen Permutationen seiner Wurzeln. Ein konkretes Polynom kann jedoch eine echte Untergruppe von $S_n$ als Galoisgruppe haben.
 Für $n=2, 3, 4$ ist bekannt, dass die symmetrische Gruppe $S_n$ eine auflösbare Gruppe ist. Dies entspricht der Tatsache, dass es Lösungsformeln für Gleichungen 2., 3. und 4. Grades gibt.
 
 Für $n \ge 5$ ändert sich die Struktur der symmetrischen Gruppe $S_n$ jedoch dramatisch. Die in $S_5$ enthaltene **alternierende Gruppe** $A_5$ (die Gruppe, die nur aus geraden Permutationen besteht) ist eine "einfache Gruppe", die nur triviale Normalteiler hat, und sie ist nicht-abelsch (nicht-kommutativ).
@@ -130,7 +127,7 @@ Die abstrakten Samen wie "Gruppe" und "Körpererweiterung", die [Galois](https:/
 Es ist keine Übertreibung zu sagen, dass sich die moderne **abstrakte Algebra** mit der [Galois](https://kenji.blog/de/p/galois/)-Theorie als Ausgangspunkt entwickelt hat. Der Ansatz, Strukturen in Ansammlungen von beliebigen Objekten (nicht nur Zahlen, sondern auch Polynome, Matrizen, Funktionen usw.) zu finden und zu studieren, etablierte sich.
 
 Darüber hinaus spielt der Gedanke, Symmetrie als Gruppe zu begreifen, eine grundlegende Rolle nicht nur in der Mathematik, sondern in einer Vielzahl von Bereichen wie Physik, Chemie und Informatik.
-Zum Beispiel ist das Standardmodell der Teilchenphysik auf der Theorie der kontinuierlichen Gruppen, den sogenannten Lie-Gruppen, aufgebaut. Auch die Kryptographie, die die Sicherheit der Informationskommunikation gewährleistet, und die Kodierungstheorie zur Korrektur von Fehlern in der Datenkommunikation (wie der Reed-Solomon-Code, der für CDs, DVDs und QR-Codes verwendet wird) sind direkte Anwendungen der [Galois](https://kenji.blog/de/p/galois/)-Theorie über endlichen Körpern.
+Zum Beispiel ist das Standardmodell der Teilchenphysik auf der Theorie der kontinuierlichen Gruppen, den sogenannten Lie-Gruppen, aufgebaut. Auch die Kryptographie, die die Sicherheit der Informationskommunikation gewährleistet, und die Kodierungstheorie zur Korrektur von Fehlern in der Datenkommunikation (wie der Reed-Solomon-Code, der für CDs, DVDs und QR-Codes verwendet wird) verwenden Rechnungen in endlichen Körpern. Sie stehen mit der Theorie endlicher Körper in Verbindung, sind aber nicht alle direkte Anwendungen der Galoistheorie selbst.
 
 # 6. Zusammenfassung und Ausblick
 

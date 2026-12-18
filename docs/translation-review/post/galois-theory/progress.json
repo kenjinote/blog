@@ -1,0 +1,226 @@
+{
+  "version": 1,
+  "article": "post/galois-theory",
+  "updatedAt": "2026-12-18",
+  "reviewer": "Codex (AI)",
+  "status": "partial_review_incomplete_scope",
+  "source": {
+    "file": "post/galois-theory/index.md",
+    "hash": "c65fafd304ef5ff7d10df59e1a871d6aa059df5da5750526f3ce3b913d8a0bb9",
+    "editions": 1
+  },
+  "translations": {
+    "post/galois-theory/index.ar.md": {
+      "reviewedAt": "2026-12-18",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "c65fafd304ef5ff7d10df59e1a871d6aa059df5da5750526f3ce3b913d8a0bb9",
+      "translationHash": "412c41d6a901e0751e228ca582767ed4dece61d2a27169ed2b22880b23f92b49",
+      "status": "scope_incomplete",
+      "checks": {
+        "meaning": "targeted_checked",
+        "terminology": "targeted_checked",
+        "mathematics": "targeted_checked",
+        "code": "not_applicable",
+        "links": "targeted_checked"
+      }
+    },
+    "post/galois-theory/index.de.md": {
+      "reviewedAt": "2026-12-18",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "c65fafd304ef5ff7d10df59e1a871d6aa059df5da5750526f3ce3b913d8a0bb9",
+      "translationHash": "51775ccc9fe0c050ce24bca37898e0bcfb60a40bb460d583e4ed41c70fd47964",
+      "status": "scope_incomplete",
+      "checks": {
+        "meaning": "targeted_checked",
+        "terminology": "targeted_checked",
+        "mathematics": "targeted_checked",
+        "code": "not_applicable",
+        "links": "targeted_checked"
+      }
+    },
+    "post/galois-theory/index.en.md": {
+      "reviewedAt": "2026-12-18",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "c65fafd304ef5ff7d10df59e1a871d6aa059df5da5750526f3ce3b913d8a0bb9",
+      "translationHash": "1cb6d45e92e89fc5e737e37357b04e9eae9da322f5a0543493faf43ca3ce7747",
+      "status": "scope_incomplete",
+      "checks": {
+        "meaning": "targeted_checked",
+        "terminology": "targeted_checked",
+        "mathematics": "targeted_checked",
+        "code": "not_applicable",
+        "links": "targeted_checked"
+      }
+    },
+    "post/galois-theory/index.fr.md": {
+      "reviewedAt": "2026-12-18",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "c65fafd304ef5ff7d10df59e1a871d6aa059df5da5750526f3ce3b913d8a0bb9",
+      "translationHash": "54403fe2dca0464142777595e07065e7bb9286d4f15416f0ba6906bc8aff9c5b",
+      "status": "scope_incomplete",
+      "checks": {
+        "meaning": "targeted_checked",
+        "terminology": "targeted_checked",
+        "mathematics": "targeted_checked",
+        "code": "not_applicable",
+        "links": "targeted_checked"
+      }
+    },
+    "post/galois-theory/index.hi.md": {
+      "reviewedAt": "2026-12-18",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "c65fafd304ef5ff7d10df59e1a871d6aa059df5da5750526f3ce3b913d8a0bb9",
+      "translationHash": "9db68608e58095f23a2f95552af7c0a6331a7c69ac48a5d3d55f40ee79e90af4",
+      "status": "scope_incomplete",
+      "checks": {
+        "meaning": "targeted_checked",
+        "terminology": "targeted_checked",
+        "mathematics": "targeted_checked",
+        "code": "not_applicable",
+        "links": "targeted_checked"
+      }
+    },
+    "post/galois-theory/index.id.md": {
+      "reviewedAt": "2026-12-18",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "c65fafd304ef5ff7d10df59e1a871d6aa059df5da5750526f3ce3b913d8a0bb9",
+      "translationHash": "8aa27d38f8a580c07c461ebcd4ef6e47a9bdb52b79ffd48ef4fb02b8476b1558",
+      "status": "scope_incomplete",
+      "checks": {
+        "meaning": "targeted_checked",
+        "terminology": "targeted_checked",
+        "mathematics": "targeted_checked",
+        "code": "not_applicable",
+        "links": "targeted_checked"
+      }
+    },
+    "post/galois-theory/index.ko.md": {
+      "reviewedAt": "2026-12-18",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "c65fafd304ef5ff7d10df59e1a871d6aa059df5da5750526f3ce3b913d8a0bb9",
+      "translationHash": "56aa0cbed031941c75e8bf27bc6965fc418b63796699ded043cb9b255635dece",
+      "status": "scope_incomplete",
+      "checks": {
+        "meaning": "targeted_checked",
+        "terminology": "targeted_checked",
+        "mathematics": "targeted_checked",
+        "code": "not_applicable",
+        "links": "targeted_checked"
+      }
+    },
+    "post/galois-theory/index.pt.md": {
+      "reviewedAt": "2026-12-18",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "c65fafd304ef5ff7d10df59e1a871d6aa059df5da5750526f3ce3b913d8a0bb9",
+      "translationHash": "2f55706eb233b4f68d719e0781a4bebda6a0dbc3218f2ac8f757844df4e24724",
+      "status": "scope_incomplete",
+      "checks": {
+        "meaning": "targeted_checked",
+        "terminology": "targeted_checked",
+        "mathematics": "targeted_checked",
+        "code": "not_applicable",
+        "links": "targeted_checked"
+      }
+    },
+    "post/galois-theory/index.zh-cn.md": {
+      "reviewedAt": "2026-12-18",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "c65fafd304ef5ff7d10df59e1a871d6aa059df5da5750526f3ce3b913d8a0bb9",
+      "translationHash": "f5864847e8fc1c2395d7b94fbc534e3500047d320b73c8ec91b7fb0f54b070cb",
+      "status": "scope_incomplete",
+      "checks": {
+        "meaning": "targeted_checked",
+        "terminology": "targeted_checked",
+        "mathematics": "targeted_checked",
+        "code": "not_applicable",
+        "links": "targeted_checked"
+      }
+    },
+    "post/galois-theory/index.zh-tw.md": {
+      "reviewedAt": "2026-12-18",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "c65fafd304ef5ff7d10df59e1a871d6aa059df5da5750526f3ce3b913d8a0bb9",
+      "translationHash": "a6735c0813db793d721cd4b51098970e896cd4e2063da4dd40d7a9c37b7f8b00",
+      "status": "scope_incomplete",
+      "checks": {
+        "meaning": "targeted_checked",
+        "terminology": "targeted_checked",
+        "mathematics": "targeted_checked",
+        "code": "not_applicable",
+        "links": "targeted_checked"
+      }
+    },
+    "post/galois-theory/index.ru.md": {
+      "reviewedAt": "2026-12-18",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "c65fafd304ef5ff7d10df59e1a871d6aa059df5da5750526f3ce3b913d8a0bb9",
+      "translationHash": "8546169ec53db203e57984c8c7a90c26893261d8fcd6b5d2316bbcebd695189f",
+      "status": "scope_incomplete",
+      "checks": {
+        "meaning": "targeted_checked",
+        "terminology": "targeted_checked",
+        "mathematics": "targeted_checked",
+        "code": "not_applicable",
+        "links": "targeted_checked"
+      }
+    },
+    "post/galois-theory/index.es.md": {
+      "reviewedAt": "2026-12-18",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "c65fafd304ef5ff7d10df59e1a871d6aa059df5da5750526f3ce3b913d8a0bb9",
+      "translationHash": "09dc14d56d1c1de761fefe53a5ab16ff9f7f8372be3d0678e5eaed26b8374cfb",
+      "status": "scope_incomplete",
+      "checks": {
+        "meaning": "targeted_checked",
+        "terminology": "targeted_checked",
+        "mathematics": "targeted_checked",
+        "code": "not_applicable",
+        "links": "targeted_checked"
+      }
+    }
+  },
+  "findings": [
+    "The source incorrectly generalized S_n to every specific degree-n polynomial; the statement is now limited to the general polynomial with independent coefficients, and the Arabic edition reflects that distinction.",
+    "The solvable-group explanation now uses a normal series with abelian quotients, rather than saying the factors must be cyclic.",
+    "The Galois correspondence is stated for finite Galois extensions; the Arabic text names the corresponding subgroup Gal(L/M).",
+    "Finite-field applications are described as related to field theory rather than all being direct applications of Galois theory.",
+    "Restored contextual Arabic links to Euler, Abel, and Cauchy; remaining repeated links were not fully audited.",
+    "German edition corrected to distinguish generic polynomials from specific polynomials, define solvable groups by abelian factor groups, qualify the Galois correspondence, and describe finite-field applications more precisely.",
+    "The solvable-group definition now specifies a subnormal series with each term normal in the next and abelian factor groups; the source, Arabic, German, and English editions agree on this condition.",
+    "French edition corrected the general-versus-specific polynomial distinction, subnormal-series definition, finite Galois correspondence, and finite-field applications; relevant French links were added.",
+    "Hindi edition corrected the quadratic-formula condition, solvable-group definition, finite Galois correspondence, general-versus-specific polynomial distinction, and finite-field application wording; principal Hindi routes were checked.",
+    "Indonesian edition corrected the quadratic-formula condition, solvable-group definition, finite Galois correspondence, general-versus-specific polynomial distinction, and finite-field application wording; principal Indonesian routes were checked.",
+    "Korean edition corrected the quadratic-formula condition, solvable-group definition, finite Galois correspondence, general-versus-specific polynomial distinction, and finite-field application wording; retained Galois and Liouville routes were checked.",
+    "Portuguese edition corrected the quadratic-formula condition, solvable-group definition, finite Galois correspondence, general-versus-specific polynomial distinction, and finite-field application wording; principal Portuguese routes were checked.",
+    "Simplified Chinese edition corrected the quadratic-formula condition, solvable-group definition, finite Galois correspondence, general-versus-specific polynomial distinction, and finite-field application wording; principal Simplified Chinese routes were checked.",
+    "Traditional Chinese edition corrected the quadratic-formula condition, solvable-group definition, finite Galois correspondence, general-versus-specific polynomial distinction, and finite-field application wording; principal Traditional Chinese routes were checked.",
+    "Russian edition corrected the quadratic-formula condition, solvable-group definition, finite Galois correspondence, general-versus-specific polynomial distinction, and finite-field application wording; the retained Russian Galois route was checked.",
+    "Spanish edition corrected the quadratic-formula condition, solvable-group definition, finite Galois correspondence, general-versus-specific polynomial distinction, and finite-field application wording; principal Spanish routes were checked.",
+    "Corrected the Galois-correspondence diagram in the Japanese source and all 12 translations so the extension field is E, the base field is K, and each field corresponds to its intended subgroup; all 13 generated pages preserve the same graph structure."
+  ],
+  "integration": {
+    "status": "diagram_fix_built_and_locale_routes_verified"
+  },
+  "publication": {
+    "status": "not_published",
+    "postPublicationChecks": "Pending full-site build, release, deployment, and deployed-page verification."
+  },
+  "remaining": [
+    "Verify remaining historical claims, application examples, and all mathematical details against primary references.",
+    "Validate Mermaid diagrams, obtain native Arabic proofreading, and check RTL/browser presentation.",
+    "Run full-site integration and post-publication checks.",
+    "Complete sentence-by-sentence German comparison, verify remaining historical claims and mathematics, and obtain native German proofreading.",
+    "Complete sentence-by-sentence English comparison, verify remaining historical claims and mathematics, and obtain native English proofreading.",
+    "Complete sentence-by-sentence French comparison, verify remaining historical claims and mathematics, and obtain native French proofreading.",
+    "Complete sentence-by-sentence Hindi comparison, verify remaining historical claims and mathematics, and obtain native Hindi proofreading.",
+    "Complete sentence-by-sentence Indonesian comparison, verify remaining historical claims and mathematics, and obtain native Indonesian proofreading.",
+    "Complete sentence-by-sentence Korean comparison, verify remaining historical claims and mathematics, and obtain native Korean proofreading.",
+    "Complete sentence-by-sentence Portuguese comparison, verify remaining historical claims and mathematics, and obtain native Portuguese proofreading.",
+    "Complete sentence-by-sentence Simplified Chinese comparison, verify remaining historical claims and mathematics, and obtain native Simplified Chinese proofreading.",
+    "Complete sentence-by-sentence Traditional Chinese comparison, verify remaining historical claims and mathematics, and obtain native Traditional Chinese proofreading.",
+    "Complete sentence-by-sentence Russian comparison, verify remaining historical claims and mathematics, and obtain native Russian proofreading.",
+    "Complete sentence-by-sentence comparison for all 12 translations, verify remaining historical claims and mathematics, and obtain native-language proofreading for each edition.",
+    "Render Mermaid diagrams in a browser and check diagram accessibility; only graph structure and generated HTML were verified."
+  ],
+  "remainingLanguages": []
+}

@@ -1,0 +1,917 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/galois-theory/index.ar.md": {
+      "source": "post/galois-theory/index.md",
+      "sourceHash": "c65fafd304ef5ff7d10df59e1a871d6aa059df5da5750526f3ce3b913d8a0bb9",
+      "translationHash": "412c41d6a901e0751e228ca582767ed4dece61d2a27169ed2b22880b23f92b49",
+      "reviewedAt": "2026-12-18",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Targeted source/translation comparison corrected the scope of the general S_n claim, the definition of solvable groups, the conditions on Galois correspondence, and finite-field application wording. This is not a sentence-by-sentence review. The definition now explicitly states that each subgroup in the series is normal in the next."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Arabic mathematical terms in the revised passages for Galois group, normal subgroup, quotient group, solvability, field extension, and splitting field; other terminology remains unchecked."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the quadratic-formula condition a != 0, normal series with abelian quotients, finite Galois correspondence, and the generic-polynomial versus specific-polynomial distinction. A5/S5 argument was compared with the cited university notes; not every historical or application claim was verified. Confirmed the subnormal-series condition: each G_i is normal in G_{i+1}, and each factor group is abelian."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code is present. The Mermaid graph labels, vertices, containment edges, and correspondence edges were checked structurally in all 13 editions. A Mermaid.js renderer/browser visual check was not performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the retained Arabic internal links and restored contextual Arabic links to Euler, Abel, and Cauchy. Several repeated source links are omitted in the Arabic edition; the remaining link set was not audited sentence by sentence."
+        }
+      },
+      "summary": "Partial AI review. Corrected mathematical overgeneralizations in the Japanese source and Arabic edition, and checked the principal Arabic links. The Arabic edition remains scope-incomplete.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native Arabic editor has signed off.",
+        "Targeted technical review only; the article was not compared sentence by sentence.",
+        "Historical claims about Galois, the full set of applications, and other unreviewed passages remain unverified.",
+        "Mermaid graphs were checked structurally in generated HTML, but were not rendered in a browser; no deployed-page review was performed."
+      ],
+      "sources": [
+        {
+          "title": "MIT lecture notes on Galois theory and solvable groups",
+          "url": "https://math.mit.edu/classes/18.095/2015IAP/lecture10/lect_notes.pdf"
+        },
+        {
+          "title": "MIT notes: Number Fields and Galois Theory",
+          "url": "https://math.mit.edu/research/highschool/primes/circle/documents/2021/Choe_Rastogi.pdf"
+        },
+        {
+          "title": "MIT PRIMES: Galois Theory and the Insolvability of the Quintic",
+          "url": "https://math.mit.edu/research/highschool/primes/materials/2022/May/6-1-Guo-Lee-Seetharaman.pdf"
+        }
+      ],
+      "buildVerification": {
+        "command": "hugo --contentDir .tmp/fuzz-review/content --destination .tmp/galois-diagrams-review/public --minify",
+        "hugoVersion": "v0.139.0 extended",
+        "exitCode": 0,
+        "generatedReviewedRoutes": [
+          "/p/galois-theory/",
+          "/ar/p/galois-theory/",
+          "/de/p/galois-theory/",
+          "/en/p/galois-theory/",
+          "/es/p/galois-theory/",
+          "/fr/p/galois-theory/",
+          "/hi/p/galois-theory/",
+          "/id/p/galois-theory/",
+          "/ko/p/galois-theory/",
+          "/pt/p/galois-theory/",
+          "/ru/p/galois-theory/",
+          "/zh-cn/p/galois-theory/",
+          "/zh-tw/p/galois-theory/"
+        ],
+        "renderedChecks": "Decoded HTML for all 13 generated routes contains the consistent E–M–K field chain, with E corresponding to {e}, M to H, and K to G. The Japanese, Arabic, German, English, Spanish, French, Hindi, Indonesian, Korean, Portuguese, Russian, Simplified Chinese, and Traditional Chinese routes were checked.",
+        "warnings": [
+          "Article-only build warns about absent search/archive/JSON home layouts and untranslated Portuguese UI strings.",
+          "Mermaid.js visual rendering, accessibility, RTL/browser, and deployed-page review were not performed."
+        ]
+      }
+    },
+    "post/galois-theory/index.de.md": {
+      "source": "post/galois-theory/index.md",
+      "sourceHash": "c65fafd304ef5ff7d10df59e1a871d6aa059df5da5750526f3ce3b913d8a0bb9",
+      "translationHash": "51775ccc9fe0c050ce24bca37898e0bcfb60a40bb460d583e4ed41c70fd47964",
+      "reviewedAt": "2026-12-18",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Targeted comparison corrected the scope of the general S_n claim, solvable-group factors, conditions on Galois correspondence, and finite-field application wording. Not a sentence-by-sentence review. The definition now explicitly states that each subgroup in the series is normal in the next."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked German terminology in revised passages for Galois group, normal subgroup, quotient group, solvability, field extension, and splitting field; other terminology remains unchecked."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the quadratic-formula condition a != 0, normal series with abelian quotients, finite Galois correspondence, and generic-polynomial versus specific-polynomial distinction. A5/S5 argument checked against cited university notes; other historical/math claims remain unverified. Confirmed the subnormal-series condition: each G_i is normal in G_{i+1}, and each factor group is abelian."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code is present. The Mermaid graph labels, vertices, containment edges, and correspondence edges were checked structurally in all 13 editions. A Mermaid.js renderer/browser visual check was not performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked retained German internal links and added the Euler link; routes for Euler, Abel, and Cauchy exist. Some repeated source links are omitted; not all link occurrences were audited."
+        }
+      },
+      "summary": "Partial AI review. Corrected mathematical overgeneralizations in the Japanese source and German edition, and checked principal internal links. The German edition remains scope-incomplete.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native German editor has signed off.",
+        "Targeted technical review only; the article was not compared sentence by sentence.",
+        "Historical claims and other unreviewed passages remain unverified.",
+        "Mermaid graphs were checked structurally in generated HTML, but were not rendered in a browser; no deployed-page review was performed."
+      ],
+      "sources": [
+        {
+          "title": "MIT lecture notes on Galois theory and solvable groups",
+          "url": "https://math.mit.edu/classes/18.095/2015IAP/lecture10/lect_notes.pdf"
+        },
+        {
+          "title": "MIT notes: Number Fields and Galois Theory",
+          "url": "https://math.mit.edu/research/highschool/primes/circle/documents/2021/Choe_Rastogi.pdf"
+        },
+        {
+          "title": "MIT PRIMES: Galois Theory and the Insolvability of the Quintic",
+          "url": "https://math.mit.edu/research/highschool/primes/materials/2022/May/6-1-Guo-Lee-Seetharaman.pdf"
+        }
+      ],
+      "buildVerification": {
+        "command": "hugo --contentDir .tmp/fuzz-review/content --destination .tmp/galois-diagrams-review/public --minify",
+        "hugoVersion": "v0.139.0 extended",
+        "exitCode": 0,
+        "generatedReviewedRoutes": [
+          "/p/galois-theory/",
+          "/ar/p/galois-theory/",
+          "/de/p/galois-theory/",
+          "/en/p/galois-theory/",
+          "/es/p/galois-theory/",
+          "/fr/p/galois-theory/",
+          "/hi/p/galois-theory/",
+          "/id/p/galois-theory/",
+          "/ko/p/galois-theory/",
+          "/pt/p/galois-theory/",
+          "/ru/p/galois-theory/",
+          "/zh-cn/p/galois-theory/",
+          "/zh-tw/p/galois-theory/"
+        ],
+        "renderedChecks": "Decoded HTML for all 13 generated routes contains the consistent E–M–K field chain, with E corresponding to {e}, M to H, and K to G. The Japanese, Arabic, German, English, Spanish, French, Hindi, Indonesian, Korean, Portuguese, Russian, Simplified Chinese, and Traditional Chinese routes were checked.",
+        "warnings": [
+          "Article-only build warns about absent search/archive/JSON home layouts and untranslated Portuguese UI strings.",
+          "Mermaid.js visual rendering, accessibility, RTL/browser, and deployed-page review were not performed."
+        ]
+      }
+    },
+    "post/galois-theory/index.en.md": {
+      "source": "post/galois-theory/index.md",
+      "sourceHash": "c65fafd304ef5ff7d10df59e1a871d6aa059df5da5750526f3ce3b913d8a0bb9",
+      "translationHash": "1cb6d45e92e89fc5e737e37357b04e9eae9da322f5a0543493faf43ca3ce7747",
+      "reviewedAt": "2026-12-18",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Targeted comparison corrected the scope of the general S_n claim, solvable-group factors, conditions on Galois correspondence, and finite-field application wording. Not a sentence-by-sentence review."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked English terminology in revised passages for Galois group, normal subgroup, quotient group, solvability, field extension, and splitting field; other terminology remains unchecked."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the quadratic-formula condition a != 0, normal series with each term normal in the next and abelian factor groups, finite Galois correspondence, and generic-polynomial versus specific-polynomial distinction. A5/S5 argument checked against cited university notes; remaining mathematical claims are not all verified."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code is present. The Mermaid graph labels, vertices, containment edges, and correspondence edges were checked structurally in all 13 editions. A Mermaid.js renderer/browser visual check was not performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked retained English internal links, added Euler and linked the cryptography statement to the history-of-cryptography article. Other links were not audited sentence by sentence."
+        }
+      },
+      "summary": "Partial AI review. Corrected mathematical overgeneralizations in the Japanese source and English edition and checked key internal links. The English edition remains scope-incomplete.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native English editor has signed off.",
+        "Targeted technical review only; the article was not compared sentence by sentence.",
+        "Historical claims and other unreviewed passages remain unverified.",
+        "Mermaid graphs were checked structurally in generated HTML, but were not rendered in a browser; no deployed-page review was performed."
+      ],
+      "sources": [
+        {
+          "title": "MIT lecture notes on Galois theory and solvable groups",
+          "url": "https://math.mit.edu/classes/18.095/2015IAP/lecture10/lect_notes.pdf"
+        },
+        {
+          "title": "MIT notes: Number Fields and Galois Theory",
+          "url": "https://math.mit.edu/research/highschool/primes/circle/documents/2021/Choe_Rastogi.pdf"
+        },
+        {
+          "title": "MIT PRIMES: Galois Theory and the Insolvability of the Quintic",
+          "url": "https://math.mit.edu/research/highschool/primes/materials/2022/May/6-1-Guo-Lee-Seetharaman.pdf"
+        }
+      ],
+      "buildVerification": {
+        "command": "hugo --contentDir .tmp/fuzz-review/content --destination .tmp/galois-diagrams-review/public --minify",
+        "hugoVersion": "v0.139.0 extended",
+        "exitCode": 0,
+        "generatedReviewedRoutes": [
+          "/p/galois-theory/",
+          "/ar/p/galois-theory/",
+          "/de/p/galois-theory/",
+          "/en/p/galois-theory/",
+          "/es/p/galois-theory/",
+          "/fr/p/galois-theory/",
+          "/hi/p/galois-theory/",
+          "/id/p/galois-theory/",
+          "/ko/p/galois-theory/",
+          "/pt/p/galois-theory/",
+          "/ru/p/galois-theory/",
+          "/zh-cn/p/galois-theory/",
+          "/zh-tw/p/galois-theory/"
+        ],
+        "renderedChecks": "Decoded HTML for all 13 generated routes contains the consistent E–M–K field chain, with E corresponding to {e}, M to H, and K to G. The Japanese, Arabic, German, English, Spanish, French, Hindi, Indonesian, Korean, Portuguese, Russian, Simplified Chinese, and Traditional Chinese routes were checked.",
+        "warnings": [
+          "Article-only build warns about absent search/archive/JSON home layouts and untranslated Portuguese UI strings.",
+          "Mermaid.js visual rendering, accessibility, RTL/browser, and deployed-page review were not performed."
+        ]
+      }
+    },
+    "post/galois-theory/index.fr.md": {
+      "source": "post/galois-theory/index.md",
+      "sourceHash": "c65fafd304ef5ff7d10df59e1a871d6aa059df5da5750526f3ce3b913d8a0bb9",
+      "translationHash": "54403fe2dca0464142777595e07065e7bb9286d4f15416f0ba6906bc8aff9c5b",
+      "reviewedAt": "2026-12-18",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Targeted comparison corrected the scope of the general S_n claim, solvable-group factors, Galois-correspondence conditions, and finite-field application wording. Not a sentence-by-sentence review."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked French terminology in revised passages for Galois group, normal subgroup, quotient group, solvability, field extension, and splitting field; other terminology remains unchecked."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked a != 0 for the quadratic formula, subnormal series with abelian factors, finite Galois correspondence, and generic-polynomial versus specific-polynomial distinction. A5/S5 argument checked against cited university notes; remaining claims not fully verified."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code is present. The Mermaid graph labels, vertices, containment edges, and correspondence edges were checked structurally in all 13 editions. A Mermaid.js renderer/browser visual check was not performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked retained French links and added Euler and cryptography-history links. Existing Abel, Cauchy and Galois links point to French routes; remaining links were not audited sentence by sentence."
+        }
+      },
+      "summary": "Partial AI review. Corrected mathematical overgeneralizations in the Japanese source and French edition and checked principal internal links. The French edition remains scope-incomplete.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native French editor has signed off.",
+        "Targeted technical review only; the article was not compared sentence by sentence.",
+        "Historical claims and other unreviewed passages remain unverified.",
+        "Mermaid graphs were checked structurally in generated HTML, but were not rendered in a browser; no deployed-page review was performed."
+      ],
+      "sources": [
+        {
+          "title": "MIT lecture notes on Galois theory and solvable groups",
+          "url": "https://math.mit.edu/classes/18.095/2015IAP/lecture10/lect_notes.pdf"
+        },
+        {
+          "title": "MIT notes: Number Fields and Galois Theory",
+          "url": "https://math.mit.edu/research/highschool/primes/circle/documents/2021/Choe_Rastogi.pdf"
+        },
+        {
+          "title": "MIT PRIMES: Galois Theory and the Insolvability of the Quintic",
+          "url": "https://math.mit.edu/research/highschool/primes/materials/2022/May/6-1-Guo-Lee-Seetharaman.pdf"
+        }
+      ],
+      "buildVerification": {
+        "command": "hugo --contentDir .tmp/fuzz-review/content --destination .tmp/galois-diagrams-review/public --minify",
+        "hugoVersion": "v0.139.0 extended",
+        "exitCode": 0,
+        "generatedReviewedRoutes": [
+          "/p/galois-theory/",
+          "/ar/p/galois-theory/",
+          "/de/p/galois-theory/",
+          "/en/p/galois-theory/",
+          "/es/p/galois-theory/",
+          "/fr/p/galois-theory/",
+          "/hi/p/galois-theory/",
+          "/id/p/galois-theory/",
+          "/ko/p/galois-theory/",
+          "/pt/p/galois-theory/",
+          "/ru/p/galois-theory/",
+          "/zh-cn/p/galois-theory/",
+          "/zh-tw/p/galois-theory/"
+        ],
+        "renderedChecks": "Decoded HTML for all 13 generated routes contains the consistent E–M–K field chain, with E corresponding to {e}, M to H, and K to G. The Japanese, Arabic, German, English, Spanish, French, Hindi, Indonesian, Korean, Portuguese, Russian, Simplified Chinese, and Traditional Chinese routes were checked.",
+        "warnings": [
+          "Article-only build warns about absent search/archive/JSON home layouts and untranslated Portuguese UI strings.",
+          "Mermaid.js visual rendering, accessibility, RTL/browser, and deployed-page review were not performed."
+        ]
+      }
+    },
+    "post/galois-theory/index.hi.md": {
+      "source": "post/galois-theory/index.md",
+      "sourceHash": "c65fafd304ef5ff7d10df59e1a871d6aa059df5da5750526f3ce3b913d8a0bb9",
+      "translationHash": "9db68608e58095f23a2f95552af7c0a6331a7c69ac48a5d3d55f40ee79e90af4",
+      "reviewedAt": "2026-12-18",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Targeted comparison corrected the quadratic-formula condition, the characteristic-zero solvability criterion, the definition of a solvable group, finite Galois correspondence, the generic-versus-specific polynomial distinction, and finite-field application wording. This is not a sentence-by-sentence review."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Hindi terms in revised passages for internal binary operation, normal subgroup, quotient group, solvability, splitting field, and finite Galois extension; terminology elsewhere remains unchecked."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked a != 0, the subnormal series with each term normal in the next and abelian factors, correspondence for a finite Galois extension with subgroup Gal(L/M), the generic-polynomial statement, and the A5/S5 argument against the cited university notes. Other claims remain unverified."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code is present. The Mermaid graph labels, vertices, containment edges, and correspondence edges were checked structurally in all 13 editions. A Mermaid.js renderer/browser visual check was not performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the retained Hindi links to Galois theory, Galois, and Liouville; these Hindi routes are generated. Other links and link occurrences were not audited sentence by sentence."
+        }
+      },
+      "summary": "Partial AI review. Corrected mathematical overgeneralizations in the Japanese source and Hindi edition, and checked principal Hindi internal links. The Hindi edition remains scope-incomplete.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native Hindi editor has signed off.",
+        "Targeted technical review only; the article was not compared sentence by sentence.",
+        "Historical claims and other unreviewed passages remain unverified.",
+        "Mermaid graphs were checked structurally in generated HTML, but were not rendered in a browser; no deployed-page review was performed."
+      ],
+      "sources": [
+        {
+          "title": "MIT lecture notes on Galois theory and solvable groups",
+          "url": "https://math.mit.edu/classes/18.095/2015IAP/lecture10/lect_notes.pdf"
+        },
+        {
+          "title": "MIT notes: Number Fields and Galois Theory",
+          "url": "https://math.mit.edu/research/highschool/primes/circle/documents/2021/Choe_Rastogi.pdf"
+        },
+        {
+          "title": "MIT PRIMES: Galois Theory and the Insolvability of the Quintic",
+          "url": "https://math.mit.edu/research/highschool/primes/materials/2022/May/6-1-Guo-Lee-Seetharaman.pdf"
+        }
+      ],
+      "buildVerification": {
+        "command": "hugo --contentDir .tmp/fuzz-review/content --destination .tmp/galois-diagrams-review/public --minify",
+        "hugoVersion": "v0.139.0 extended",
+        "exitCode": 0,
+        "generatedReviewedRoutes": [
+          "/p/galois-theory/",
+          "/ar/p/galois-theory/",
+          "/de/p/galois-theory/",
+          "/en/p/galois-theory/",
+          "/es/p/galois-theory/",
+          "/fr/p/galois-theory/",
+          "/hi/p/galois-theory/",
+          "/id/p/galois-theory/",
+          "/ko/p/galois-theory/",
+          "/pt/p/galois-theory/",
+          "/ru/p/galois-theory/",
+          "/zh-cn/p/galois-theory/",
+          "/zh-tw/p/galois-theory/"
+        ],
+        "renderedChecks": "Decoded HTML for all 13 generated routes contains the consistent E–M–K field chain, with E corresponding to {e}, M to H, and K to G. The Japanese, Arabic, German, English, Spanish, French, Hindi, Indonesian, Korean, Portuguese, Russian, Simplified Chinese, and Traditional Chinese routes were checked.",
+        "warnings": [
+          "Article-only build warns about absent search/archive/JSON home layouts and untranslated Portuguese UI strings.",
+          "Mermaid.js visual rendering, accessibility, RTL/browser, and deployed-page review were not performed."
+        ]
+      }
+    },
+    "post/galois-theory/index.id.md": {
+      "source": "post/galois-theory/index.md",
+      "sourceHash": "c65fafd304ef5ff7d10df59e1a871d6aa059df5da5750526f3ce3b913d8a0bb9",
+      "translationHash": "8aa27d38f8a580c07c461ebcd4ef6e47a9bdb52b79ffd48ef4fb02b8476b1558",
+      "reviewedAt": "2026-12-18",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Targeted comparison corrected the quadratic-formula condition, the characteristic-zero solvability criterion, definition of solvable groups, finite Galois correspondence, generic-versus-specific polynomial distinction, and finite-field application wording. Not a sentence-by-sentence review."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Indonesian terms in revised passages for internal binary operation, normal subgroup, quotient group, solvability, splitting field, and finite Galois extension; other terminology remains unchecked."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked a != 0, subnormal series with each term normal in the next and abelian factors, correspondence for finite Galois extensions with subgroup Gal(L/M), generic-polynomial statement, and A5/S5 argument against cited university notes. Other claims remain unverified."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code is present. The Mermaid graph labels, vertices, containment edges, and correspondence edges were checked structurally in all 13 editions. A Mermaid.js renderer/browser visual check was not performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked retained Indonesian links to Galois, Lagrange, Abel, Cauchy, and Liouville; all routes are generated. Other links and occurrences were not audited sentence by sentence."
+        }
+      },
+      "summary": "Partial AI review. Corrected mathematical overgeneralizations in the Japanese source and Indonesian edition, and checked principal Indonesian internal links. The Indonesian edition remains scope-incomplete.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native Indonesian editor has signed off.",
+        "Targeted technical review only; the article was not compared sentence by sentence.",
+        "Historical claims and other unreviewed passages remain unverified.",
+        "Mermaid graphs were checked structurally in generated HTML, but were not rendered in a browser; no deployed-page review was performed."
+      ],
+      "sources": [
+        {
+          "title": "MIT lecture notes on Galois theory and solvable groups",
+          "url": "https://math.mit.edu/classes/18.095/2015IAP/lecture10/lect_notes.pdf"
+        },
+        {
+          "title": "MIT notes: Number Fields and Galois Theory",
+          "url": "https://math.mit.edu/research/highschool/primes/circle/documents/2021/Choe_Rastogi.pdf"
+        },
+        {
+          "title": "MIT PRIMES: Galois Theory and the Insolvability of the Quintic",
+          "url": "https://math.mit.edu/research/highschool/primes/materials/2022/May/6-1-Guo-Lee-Seetharaman.pdf"
+        }
+      ],
+      "buildVerification": {
+        "command": "hugo --contentDir .tmp/fuzz-review/content --destination .tmp/galois-diagrams-review/public --minify",
+        "hugoVersion": "v0.139.0 extended",
+        "exitCode": 0,
+        "generatedReviewedRoutes": [
+          "/p/galois-theory/",
+          "/ar/p/galois-theory/",
+          "/de/p/galois-theory/",
+          "/en/p/galois-theory/",
+          "/es/p/galois-theory/",
+          "/fr/p/galois-theory/",
+          "/hi/p/galois-theory/",
+          "/id/p/galois-theory/",
+          "/ko/p/galois-theory/",
+          "/pt/p/galois-theory/",
+          "/ru/p/galois-theory/",
+          "/zh-cn/p/galois-theory/",
+          "/zh-tw/p/galois-theory/"
+        ],
+        "renderedChecks": "Decoded HTML for all 13 generated routes contains the consistent E–M–K field chain, with E corresponding to {e}, M to H, and K to G. The Japanese, Arabic, German, English, Spanish, French, Hindi, Indonesian, Korean, Portuguese, Russian, Simplified Chinese, and Traditional Chinese routes were checked.",
+        "warnings": [
+          "Article-only build warns about absent search/archive/JSON home layouts and untranslated Portuguese UI strings.",
+          "Mermaid.js visual rendering, accessibility, RTL/browser, and deployed-page review were not performed."
+        ]
+      }
+    },
+    "post/galois-theory/index.ko.md": {
+      "source": "post/galois-theory/index.md",
+      "sourceHash": "c65fafd304ef5ff7d10df59e1a871d6aa059df5da5750526f3ce3b913d8a0bb9",
+      "translationHash": "56aa0cbed031941c75e8bf27bc6965fc418b63796699ded043cb9b255635dece",
+      "reviewedAt": "2026-12-18",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Targeted comparison corrected the quadratic-formula condition, characteristic-zero solvability criterion, definition of solvable groups, finite Galois correspondence, generic-versus-specific polynomial distinction, and finite-field application wording. Not a sentence-by-sentence review."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Korean terms in revised passages for internal binary operation, normal series, quotient group, solvability, splitting field, and finite Galois extension; other terminology remains unchecked."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked a != 0, normal series with each term normal in the next and abelian factors, correspondence for finite Galois extensions with subgroup Gal(L/M), generic-polynomial statement, and A5/S5 argument against cited university notes. Other claims remain unverified."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code is present. The Mermaid graph labels, vertices, containment edges, and correspondence edges were checked structurally in all 13 editions. A Mermaid.js renderer/browser visual check was not performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked retained Korean links to Galois and Liouville; those routes are generated. Lagrange, Abel, and Cauchy are unlinked in this edition; no complete link parity audit was performed."
+        }
+      },
+      "summary": "Partial AI review. Corrected mathematical overgeneralizations in the Japanese source and Korean edition, and checked the retained Korean internal links. The Korean edition remains scope-incomplete.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native Korean editor has signed off.",
+        "Targeted technical review only; the article was not compared sentence by sentence.",
+        "Historical claims and other unreviewed passages remain unverified.",
+        "Mermaid graphs were checked structurally in generated HTML, but were not rendered in a browser; no deployed-page review was performed."
+      ],
+      "sources": [
+        {
+          "title": "MIT lecture notes on Galois theory and solvable groups",
+          "url": "https://math.mit.edu/classes/18.095/2015IAP/lecture10/lect_notes.pdf"
+        },
+        {
+          "title": "MIT notes: Number Fields and Galois Theory",
+          "url": "https://math.mit.edu/research/highschool/primes/circle/documents/2021/Choe_Rastogi.pdf"
+        },
+        {
+          "title": "MIT PRIMES: Galois Theory and the Insolvability of the Quintic",
+          "url": "https://math.mit.edu/research/highschool/primes/materials/2022/May/6-1-Guo-Lee-Seetharaman.pdf"
+        }
+      ],
+      "buildVerification": {
+        "command": "hugo --contentDir .tmp/fuzz-review/content --destination .tmp/galois-diagrams-review/public --minify",
+        "hugoVersion": "v0.139.0 extended",
+        "exitCode": 0,
+        "generatedReviewedRoutes": [
+          "/p/galois-theory/",
+          "/ar/p/galois-theory/",
+          "/de/p/galois-theory/",
+          "/en/p/galois-theory/",
+          "/es/p/galois-theory/",
+          "/fr/p/galois-theory/",
+          "/hi/p/galois-theory/",
+          "/id/p/galois-theory/",
+          "/ko/p/galois-theory/",
+          "/pt/p/galois-theory/",
+          "/ru/p/galois-theory/",
+          "/zh-cn/p/galois-theory/",
+          "/zh-tw/p/galois-theory/"
+        ],
+        "renderedChecks": "Decoded HTML for all 13 generated routes contains the consistent E–M–K field chain, with E corresponding to {e}, M to H, and K to G. The Japanese, Arabic, German, English, Spanish, French, Hindi, Indonesian, Korean, Portuguese, Russian, Simplified Chinese, and Traditional Chinese routes were checked.",
+        "warnings": [
+          "Article-only build warns about absent search/archive/JSON home layouts and untranslated Portuguese UI strings.",
+          "Mermaid.js visual rendering, accessibility, RTL/browser, and deployed-page review were not performed."
+        ]
+      }
+    },
+    "post/galois-theory/index.pt.md": {
+      "source": "post/galois-theory/index.md",
+      "sourceHash": "c65fafd304ef5ff7d10df59e1a871d6aa059df5da5750526f3ce3b913d8a0bb9",
+      "translationHash": "2f55706eb233b4f68d719e0781a4bebda6a0dbc3218f2ac8f757844df4e24724",
+      "reviewedAt": "2026-12-18",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Targeted comparison corrected the quadratic-formula condition, characteristic-zero solvability criterion, definition of solvable groups, finite Galois correspondence, generic-versus-specific polynomial distinction, and finite-field application wording. Not a sentence-by-sentence review."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Portuguese terms in revised passages for internal binary operation, normal series, quotient group, solvability, splitting field, and finite Galois extension; other terminology remains unchecked."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked a != 0, subnormal series with each term normal in the next and abelian factors, correspondence for finite Galois extensions with subgroup Gal(L/M), generic-polynomial statement, and A5/S5 argument against cited university notes. Other claims remain unverified."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code is present. The Mermaid graph labels, vertices, containment edges, and correspondence edges were checked structurally in all 13 editions. A Mermaid.js renderer/browser visual check was not performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked retained Portuguese links to Galois theory, Galois, Lagrange, Abel, Cauchy, and Liouville; these routes are generated. Other link occurrences were not audited sentence by sentence."
+        }
+      },
+      "summary": "Partial AI review. Corrected mathematical overgeneralizations in the Japanese source and Portuguese edition, and checked principal Portuguese internal links. The Portuguese edition remains scope-incomplete.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native Portuguese editor has signed off.",
+        "Targeted technical review only; the article was not compared sentence by sentence.",
+        "Historical claims and other unreviewed passages remain unverified.",
+        "Mermaid graphs were checked structurally in generated HTML, but were not rendered in a browser; no deployed-page review was performed."
+      ],
+      "sources": [
+        {
+          "title": "MIT lecture notes on Galois theory and solvable groups",
+          "url": "https://math.mit.edu/classes/18.095/2015IAP/lecture10/lect_notes.pdf"
+        },
+        {
+          "title": "MIT notes: Number Fields and Galois Theory",
+          "url": "https://math.mit.edu/research/highschool/primes/circle/documents/2021/Choe_Rastogi.pdf"
+        },
+        {
+          "title": "MIT PRIMES: Galois Theory and the Insolvability of the Quintic",
+          "url": "https://math.mit.edu/research/highschool/primes/materials/2022/May/6-1-Guo-Lee-Seetharaman.pdf"
+        }
+      ],
+      "buildVerification": {
+        "command": "hugo --contentDir .tmp/fuzz-review/content --destination .tmp/galois-diagrams-review/public --minify",
+        "hugoVersion": "v0.139.0 extended",
+        "exitCode": 0,
+        "generatedReviewedRoutes": [
+          "/p/galois-theory/",
+          "/ar/p/galois-theory/",
+          "/de/p/galois-theory/",
+          "/en/p/galois-theory/",
+          "/es/p/galois-theory/",
+          "/fr/p/galois-theory/",
+          "/hi/p/galois-theory/",
+          "/id/p/galois-theory/",
+          "/ko/p/galois-theory/",
+          "/pt/p/galois-theory/",
+          "/ru/p/galois-theory/",
+          "/zh-cn/p/galois-theory/",
+          "/zh-tw/p/galois-theory/"
+        ],
+        "renderedChecks": "Decoded HTML for all 13 generated routes contains the consistent E–M–K field chain, with E corresponding to {e}, M to H, and K to G. The Japanese, Arabic, German, English, Spanish, French, Hindi, Indonesian, Korean, Portuguese, Russian, Simplified Chinese, and Traditional Chinese routes were checked.",
+        "warnings": [
+          "Article-only build warns about absent search/archive/JSON home layouts and untranslated Portuguese UI strings.",
+          "Mermaid.js visual rendering, accessibility, RTL/browser, and deployed-page review were not performed."
+        ]
+      }
+    },
+    "post/galois-theory/index.zh-cn.md": {
+      "source": "post/galois-theory/index.md",
+      "sourceHash": "c65fafd304ef5ff7d10df59e1a871d6aa059df5da5750526f3ce3b913d8a0bb9",
+      "translationHash": "f5864847e8fc1c2395d7b94fbc534e3500047d320b73c8ec91b7fb0f54b070cb",
+      "reviewedAt": "2026-12-18",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Targeted comparison corrected the quadratic-formula condition, characteristic-zero solvability criterion, definition of solvable groups, finite Galois correspondence, generic-versus-specific polynomial distinction, and finite-field application wording. Not a sentence-by-sentence review."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Simplified Chinese terms in revised passages for internal binary operation, subnormal series, quotient group, solvability, splitting field, and finite Galois extension; other terminology remains unchecked."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked a != 0, subnormal series with each term normal in the next and abelian factors, correspondence for finite Galois extensions with subgroup Gal(L/M), generic-polynomial statement, and A5/S5 argument against cited university notes. Other claims remain unverified."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code is present. The Mermaid graph labels, vertices, containment edges, and correspondence edges were checked structurally in all 13 editions. A Mermaid.js renderer/browser visual check was not performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked retained Simplified Chinese links to Galois and Liouville; these routes are generated. Other link occurrences were not audited sentence by sentence."
+        }
+      },
+      "summary": "Partial AI review. Corrected mathematical overgeneralizations in the Japanese source and Simplified Chinese edition, and checked principal internal links. The Simplified Chinese edition remains scope-incomplete.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native Simplified Chinese editor has signed off.",
+        "Targeted technical review only; the article was not compared sentence by sentence.",
+        "Historical claims and other unreviewed passages remain unverified.",
+        "Mermaid graphs were checked structurally in generated HTML, but were not rendered in a browser; no deployed-page review was performed."
+      ],
+      "sources": [
+        {
+          "title": "MIT lecture notes on Galois theory and solvable groups",
+          "url": "https://math.mit.edu/classes/18.095/2015IAP/lecture10/lect_notes.pdf"
+        },
+        {
+          "title": "MIT notes: Number Fields and Galois Theory",
+          "url": "https://math.mit.edu/research/highschool/primes/circle/documents/2021/Choe_Rastogi.pdf"
+        },
+        {
+          "title": "MIT PRIMES: Galois Theory and the Insolvability of the Quintic",
+          "url": "https://math.mit.edu/research/highschool/primes/materials/2022/May/6-1-Guo-Lee-Seetharaman.pdf"
+        }
+      ],
+      "buildVerification": {
+        "command": "hugo --contentDir .tmp/fuzz-review/content --destination .tmp/galois-diagrams-review/public --minify",
+        "hugoVersion": "v0.139.0 extended",
+        "exitCode": 0,
+        "generatedReviewedRoutes": [
+          "/p/galois-theory/",
+          "/ar/p/galois-theory/",
+          "/de/p/galois-theory/",
+          "/en/p/galois-theory/",
+          "/es/p/galois-theory/",
+          "/fr/p/galois-theory/",
+          "/hi/p/galois-theory/",
+          "/id/p/galois-theory/",
+          "/ko/p/galois-theory/",
+          "/pt/p/galois-theory/",
+          "/ru/p/galois-theory/",
+          "/zh-cn/p/galois-theory/",
+          "/zh-tw/p/galois-theory/"
+        ],
+        "renderedChecks": "Decoded HTML for all 13 generated routes contains the consistent E–M–K field chain, with E corresponding to {e}, M to H, and K to G. The Japanese, Arabic, German, English, Spanish, French, Hindi, Indonesian, Korean, Portuguese, Russian, Simplified Chinese, and Traditional Chinese routes were checked.",
+        "warnings": [
+          "Article-only build warns about absent search/archive/JSON home layouts and untranslated Portuguese UI strings.",
+          "Mermaid.js visual rendering, accessibility, RTL/browser, and deployed-page review were not performed."
+        ]
+      }
+    },
+    "post/galois-theory/index.zh-tw.md": {
+      "source": "post/galois-theory/index.md",
+      "sourceHash": "c65fafd304ef5ff7d10df59e1a871d6aa059df5da5750526f3ce3b913d8a0bb9",
+      "translationHash": "a6735c0813db793d721cd4b51098970e896cd4e2063da4dd40d7a9c37b7f8b00",
+      "reviewedAt": "2026-12-18",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Targeted comparison corrected the quadratic-formula condition, characteristic-zero solvability criterion, definition of solvable groups, finite Galois correspondence, generic-versus-specific polynomial distinction, and finite-field application wording. Not a sentence-by-sentence review."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Traditional Chinese terms in revised passages for internal binary operation, subnormal series, quotient group, solvability, splitting field, and finite Galois extension; other terminology remains unchecked."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked a != 0, subnormal series with each term normal in the next and abelian factors, correspondence for finite Galois extensions with subgroup Gal(L/M), generic-polynomial statement, and A5/S5 argument against cited university notes. Other claims remain unverified."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code is present. The Mermaid graph labels, vertices, containment edges, and correspondence edges were checked structurally in all 13 editions. A Mermaid.js renderer/browser visual check was not performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked retained Traditional Chinese links to Galois and Liouville; these routes are generated. Other link occurrences were not audited sentence by sentence."
+        }
+      },
+      "summary": "Partial AI review. Corrected mathematical overgeneralizations in the Japanese source and Traditional Chinese edition, and checked principal internal links. The Traditional Chinese edition remains scope-incomplete.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native Traditional Chinese editor has signed off.",
+        "Targeted technical review only; the article was not compared sentence by sentence.",
+        "Historical claims and other unreviewed passages remain unverified.",
+        "Mermaid graphs were checked structurally in generated HTML, but were not rendered in a browser; no deployed-page review was performed."
+      ],
+      "sources": [
+        {
+          "title": "MIT lecture notes on Galois theory and solvable groups",
+          "url": "https://math.mit.edu/classes/18.095/2015IAP/lecture10/lect_notes.pdf"
+        },
+        {
+          "title": "MIT notes: Number Fields and Galois Theory",
+          "url": "https://math.mit.edu/research/highschool/primes/circle/documents/2021/Choe_Rastogi.pdf"
+        },
+        {
+          "title": "MIT PRIMES: Galois Theory and the Insolvability of the Quintic",
+          "url": "https://math.mit.edu/research/highschool/primes/materials/2022/May/6-1-Guo-Lee-Seetharaman.pdf"
+        }
+      ],
+      "buildVerification": {
+        "command": "hugo --contentDir .tmp/fuzz-review/content --destination .tmp/galois-diagrams-review/public --minify",
+        "hugoVersion": "v0.139.0 extended",
+        "exitCode": 0,
+        "generatedReviewedRoutes": [
+          "/p/galois-theory/",
+          "/ar/p/galois-theory/",
+          "/de/p/galois-theory/",
+          "/en/p/galois-theory/",
+          "/es/p/galois-theory/",
+          "/fr/p/galois-theory/",
+          "/hi/p/galois-theory/",
+          "/id/p/galois-theory/",
+          "/ko/p/galois-theory/",
+          "/pt/p/galois-theory/",
+          "/ru/p/galois-theory/",
+          "/zh-cn/p/galois-theory/",
+          "/zh-tw/p/galois-theory/"
+        ],
+        "renderedChecks": "Decoded HTML for all 13 generated routes contains the consistent E–M–K field chain, with E corresponding to {e}, M to H, and K to G. The Japanese, Arabic, German, English, Spanish, French, Hindi, Indonesian, Korean, Portuguese, Russian, Simplified Chinese, and Traditional Chinese routes were checked.",
+        "warnings": [
+          "Article-only build warns about absent search/archive/JSON home layouts and untranslated Portuguese UI strings.",
+          "Mermaid.js visual rendering, accessibility, RTL/browser, and deployed-page review were not performed."
+        ]
+      }
+    },
+    "post/galois-theory/index.ru.md": {
+      "source": "post/galois-theory/index.md",
+      "sourceHash": "c65fafd304ef5ff7d10df59e1a871d6aa059df5da5750526f3ce3b913d8a0bb9",
+      "translationHash": "8546169ec53db203e57984c8c7a90c26893261d8fcd6b5d2316bbcebd695189f",
+      "reviewedAt": "2026-12-18",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Targeted comparison corrected the quadratic-formula condition, characteristic-zero solvability criterion, definition of solvable groups, finite Galois correspondence, generic-versus-specific polynomial distinction, and finite-field application wording. Not a sentence-by-sentence review."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Russian terms in revised passages for internal binary operation, subnormal series, factor group, solvability, splitting field, and finite Galois extension; other terminology remains unchecked."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked a != 0, subnormal series with each term normal in the next and abelian factors, correspondence for finite Galois extensions with subgroup Gal(L/M), generic-polynomial statement, and A5/S5 argument against cited university notes. Other claims remain unverified."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code is present. The Mermaid graph labels, vertices, containment edges, and correspondence edges were checked structurally in all 13 editions. A Mermaid.js renderer/browser visual check was not performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the retained Russian link to Galois; its route is generated. Other link occurrences were not audited sentence by sentence."
+        }
+      },
+      "summary": "Partial AI review. Corrected mathematical overgeneralizations in the Japanese source and Russian edition, and checked the retained Russian internal link. The Russian edition remains scope-incomplete.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native Russian editor has signed off.",
+        "Targeted technical review only; the article was not compared sentence by sentence.",
+        "Historical claims and other unreviewed passages remain unverified.",
+        "Mermaid graphs were checked structurally in generated HTML, but were not rendered in a browser; no deployed-page review was performed."
+      ],
+      "sources": [
+        {
+          "title": "MIT lecture notes on Galois theory and solvable groups",
+          "url": "https://math.mit.edu/classes/18.095/2015IAP/lecture10/lect_notes.pdf"
+        },
+        {
+          "title": "MIT notes: Number Fields and Galois Theory",
+          "url": "https://math.mit.edu/research/highschool/primes/circle/documents/2021/Choe_Rastogi.pdf"
+        },
+        {
+          "title": "MIT PRIMES: Galois Theory and the Insolvability of the Quintic",
+          "url": "https://math.mit.edu/research/highschool/primes/materials/2022/May/6-1-Guo-Lee-Seetharaman.pdf"
+        }
+      ],
+      "buildVerification": {
+        "command": "hugo --contentDir .tmp/fuzz-review/content --destination .tmp/galois-diagrams-review/public --minify",
+        "hugoVersion": "v0.139.0 extended",
+        "exitCode": 0,
+        "generatedReviewedRoutes": [
+          "/p/galois-theory/",
+          "/ar/p/galois-theory/",
+          "/de/p/galois-theory/",
+          "/en/p/galois-theory/",
+          "/es/p/galois-theory/",
+          "/fr/p/galois-theory/",
+          "/hi/p/galois-theory/",
+          "/id/p/galois-theory/",
+          "/ko/p/galois-theory/",
+          "/pt/p/galois-theory/",
+          "/ru/p/galois-theory/",
+          "/zh-cn/p/galois-theory/",
+          "/zh-tw/p/galois-theory/"
+        ],
+        "renderedChecks": "Decoded HTML for all 13 generated routes contains the consistent E–M–K field chain, with E corresponding to {e}, M to H, and K to G. The Japanese, Arabic, German, English, Spanish, French, Hindi, Indonesian, Korean, Portuguese, Russian, Simplified Chinese, and Traditional Chinese routes were checked.",
+        "warnings": [
+          "Article-only build warns about absent search/archive/JSON home layouts and untranslated Portuguese UI strings.",
+          "Mermaid.js visual rendering, accessibility, RTL/browser, and deployed-page review were not performed."
+        ]
+      }
+    },
+    "post/galois-theory/index.es.md": {
+      "source": "post/galois-theory/index.md",
+      "sourceHash": "c65fafd304ef5ff7d10df59e1a871d6aa059df5da5750526f3ce3b913d8a0bb9",
+      "translationHash": "09dc14d56d1c1de761fefe53a5ab16ff9f7f8372be3d0678e5eaed26b8374cfb",
+      "reviewedAt": "2026-12-18",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Targeted comparison corrected the quadratic-formula condition, characteristic-zero solvability criterion, definition of solvable groups, finite Galois correspondence, generic-versus-specific polynomial distinction, and finite-field application wording. Not a sentence-by-sentence review."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Spanish terms in revised passages for internal binary operation, subnormal series, quotient group, solvability, splitting field, and finite Galois extension; other terminology remains unchecked."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked a != 0, subnormal series with each term normal in the next and abelian factors, correspondence for finite Galois extensions with subgroup Gal(L/M), generic-polynomial statement, and A5/S5 argument against cited university notes. Other claims remain unverified."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code is present. The Mermaid graph labels, vertices, containment edges, and correspondence edges were checked structurally in all 13 editions. A Mermaid.js renderer/browser visual check was not performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked retained Spanish links to Galois, Lagrange, Abel, Cauchy, and Liouville; these routes are generated. Other link occurrences were not audited sentence by sentence."
+        }
+      },
+      "summary": "Partial AI review. Corrected mathematical overgeneralizations in the Japanese source and Spanish edition, and checked principal Spanish internal links. The Spanish edition remains scope-incomplete.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native Spanish editor has signed off.",
+        "Targeted technical review only; the article was not compared sentence by sentence.",
+        "Historical claims and other unreviewed passages remain unverified.",
+        "Mermaid graphs were checked structurally in generated HTML, but were not rendered in a browser; no deployed-page review was performed."
+      ],
+      "sources": [
+        {
+          "title": "MIT lecture notes on Galois theory and solvable groups",
+          "url": "https://math.mit.edu/classes/18.095/2015IAP/lecture10/lect_notes.pdf"
+        },
+        {
+          "title": "MIT notes: Number Fields and Galois Theory",
+          "url": "https://math.mit.edu/research/highschool/primes/circle/documents/2021/Choe_Rastogi.pdf"
+        },
+        {
+          "title": "MIT PRIMES: Galois Theory and the Insolvability of the Quintic",
+          "url": "https://math.mit.edu/research/highschool/primes/materials/2022/May/6-1-Guo-Lee-Seetharaman.pdf"
+        }
+      ],
+      "buildVerification": {
+        "command": "hugo --contentDir .tmp/fuzz-review/content --destination .tmp/galois-diagrams-review/public --minify",
+        "hugoVersion": "v0.139.0 extended",
+        "exitCode": 0,
+        "generatedReviewedRoutes": [
+          "/p/galois-theory/",
+          "/ar/p/galois-theory/",
+          "/de/p/galois-theory/",
+          "/en/p/galois-theory/",
+          "/es/p/galois-theory/",
+          "/fr/p/galois-theory/",
+          "/hi/p/galois-theory/",
+          "/id/p/galois-theory/",
+          "/ko/p/galois-theory/",
+          "/pt/p/galois-theory/",
+          "/ru/p/galois-theory/",
+          "/zh-cn/p/galois-theory/",
+          "/zh-tw/p/galois-theory/"
+        ],
+        "renderedChecks": "Decoded HTML for all 13 generated routes contains the consistent E–M–K field chain, with E corresponding to {e}, M to H, and K to G. The Japanese, Arabic, German, English, Spanish, French, Hindi, Indonesian, Korean, Portuguese, Russian, Simplified Chinese, and Traditional Chinese routes were checked.",
+        "warnings": [
+          "Article-only build warns about absent search/archive/JSON home layouts and untranslated Portuguese UI strings.",
+          "Mermaid.js visual rendering, accessibility, RTL/browser, and deployed-page review were not performed."
+        ]
+      }
+    }
+  }
+}

@@ -28,7 +28,7 @@ $$
 x = \frac{-b \pm \sqrt{b^2 - 4ac}}{2a}
 $$
 
-Esta fórmula mostra que, aplicando as quatro operações aritméticas (adição, subtração, multiplicação, divisão) e a radiciação (raiz quadrada, raiz cúbica, etc.) um número finito de vezes aos coeficientes $a, b, c$, podemos sempre encontrar as soluções de qualquer equação do 2º grau.
+Para $a \ne 0$, esta fórmula expressa as soluções da equação do 2º grau aplicando um número finito de vezes as operações aritméticas (adição, subtração, multiplicação e divisão) e a extração de raízes aos coeficientes $a, b, c$.
 Para equações de 3º e 4º graus, embora sejam mais complexas, matemáticos italianos do século XVI (como Cardano, Tartaglia e Ferrari) descobriram que também existem fórmulas de resolução usando as quatro operações e raízes. Esses foram grandes avanços na história da matemática.
 
 No entanto, para a **equação do 5º grau** $ax^5 + bx^4 + cx^3 + dx^2 + ex + f = 0$, muitos matemáticos geniais como Euler e [Lagrange](https://kenji.blog/pt/p/lagrange/) tentaram encontrar uma fórmula de resolução durante séculos, mas nenhum deles teve sucesso. Lagrange focou na permutação das raízes e encontrou uma pista para a solução, mas não chegou a uma prova completa. Posteriormente, Ruffini e Abel provaram que "não existe fórmula de resolução geral para equações de grau 5 ou superior" (Teorema de [Abel](https://kenji.blog/pt/p/abel/)-Ruffini), mas não conseguiram fornecer um critério fundamental de quais equações poderiam ser resolvidas e quais não poderiam.
@@ -54,13 +54,13 @@ graph TD
 ## 2.2 Fundamentos da teoria dos grupos e Grupos Solúveis
 
 Aqui, vamos introduzir os conceitos básicos da teoria dos grupos.
-Um grupo $G$ é um conjunto onde é definida uma operação (por exemplo, multiplicação ou composição) que satisfaz as seguintes três condições:
+Um grupo $G$ é um conjunto com uma operação binária interna (por exemplo, multiplicação ou composição de aplicações) que é associativa, possui um elemento identidade e para a qual todo elemento tem inverso.
 
 1. **Associatividade**: Para quaisquer $a, b, c \in G$, temos $(a \cdot b) \cdot c = a \cdot (b \cdot c)$.
 2. **Existência do elemento neutro**: Existe um elemento $e \in G$ tal que, para qualquer $a \in G$, temos $a \cdot e = e \cdot a = a$.
 3. **Existência do elemento inverso**: Para qualquer $a \in G$, existe um $a^{-1} \in G$ tal que $a \cdot a^{-1} = a^{-1} \cdot a = e$.
 
-[Galois](https://kenji.blog/pt/p/galois/) provou que uma equação "pode ser resolvida por radicais" (as soluções podem ser expressas por uma combinação das quatro operações básicas e raízes) é completamente equivalente ao fato do Grupo de [Galois](https://kenji.blog/pt/p/galois/) da equação ter uma propriedade especial, sendo chamado de **Grupo Solúvel**. Em termos simples, um grupo solúvel é um grupo que, ao ser decomposto repetidamente, eventualmente resulta no grupo comutativo (grupo cíclico) mais simples possível.
+Para um polinômio sobre um corpo de característica zero, ser solúvel por radicais é equivalente a o grupo de Galois de seu corpo de decomposição ser solúvel. Um grupo $G$ é solúvel quando possui uma série subnormal $\{e\}=G_0 \triangleleft G_1 \triangleleft \cdots \triangleleft G_m=G$, em que cada $G_i$ é normal em $G_{i+1}$ e cada grupo quociente $G_{i+1}/G_i$ é abeliano. Esses grupos quocientes não precisam ser cíclicos.
 
 # 3. Por que a equação do 5º grau não pode ser resolvida?
 
@@ -68,18 +68,17 @@ Usando a [Teoria de Galois](https://kenji.blog/pt/p/galois-theory/), fica surpre
 
 ## 3.1 Extensão de Corpos e Correspondência de [Galois](https://kenji.blog/pt/p/galois/)
 
-O processo de resolver uma equação pode ser visto como o processo de expandir gradualmente um conjunto de números (**Corpo**). Um corpo é um conjunto onde as quatro operações aritméticas podem ser realizadas livremente (ex: conjunto dos números racionais, conjunto dos números reais).
-Por exemplo, começando com o conjunto dos números racionais $\mathbb{Q}$ e adicionando as raízes que são componentes das soluções da equação, criamos um novo corpo. Isso é chamado de **Extensão de corpo**.
+Para estudar um corpo que contenha as raízes de uma equação, construímos extensões a partir de um corpo base, como o corpo dos racionais $\mathbb{Q}$. O menor corpo que contém todas as raízes de um polinômio é chamado de seu corpo de decomposição.
 
-O Teorema Fundamental, que é o coração da [Teoria de Galois](https://kenji.blog/pt/p/galois-theory/), mostra que existe uma bela correspondência biunívoca (**Correspondência de Galois**) entre os "corpos intermediários da extensão de corpos" e os "subgrupos do Grupo de [Galois](https://kenji.blog/pt/p/galois/)". Existe uma magnífica relação inversa: corpos maiores correspondem a grupos menores, e corpos menores correspondem a grupos maiores.
+Em uma extensão de Galois finita $L/K$, há uma correspondência que inverte as inclusões entre os corpos intermediários $K \subseteq M \subseteq L$ e os subgrupos do grupo de Galois $\mathrm{Gal}(L/K)$ (**correspondência de Galois**). O subgrupo correspondente ao corpo intermediário $M$ é $\mathrm{Gal}(L/M)$. O teorema exige que a extensão seja uma extensão de Galois finita.
 
 ```mermaid
 graph LR
     subgraph "Extensão de corpos"
-        F["Corpo de extensão E"]
+        E["Corpo de extensão E"]
         M["Corpo intermediário M"]
-        K["Corpo base F"]
-        F --- M
+        K["Corpo base K"]
+        E --- M
         M --- K
     end
     subgraph "Grupo de Galois"
@@ -89,14 +88,14 @@ graph LR
         I --- H
         H --- G
     end
-    F -.->|"Correspondência"| I
+    E -.->|"Correspondência"| I
     M -.->|"Correspondência"| H
     K -.->|"Correspondência"| G
 ```
 
 ## 3.2 Insolubilidade do Grupo Alternante de grau 5
 
-O Grupo de [Galois](https://kenji.blog/pt/p/galois/) da equação geral de grau $n$ é o **Grupo Simétrico** $S_n$, que consiste em todas as permutações de suas $n$ raízes.
+O grupo de Galois do polinômio geral de grau $n$ com coeficientes independentes é o **grupo simétrico** $S_n$, formado por todas as permutações das $n$ raízes. O grupo de Galois de um polinômio específico pode ser um subgrupo próprio de $S_n$; não é sempre $S_n$.
 Para $n=2, 3, 4$, sabe-se que o grupo simétrico $S_n$ é um grupo solúvel. Isso corresponde à existência de fórmulas de resolução para as equações de 2º, 3º e 4º graus.
 
 No entanto, para $n \ge 5$, a estrutura do grupo simétrico $S_n$ muda significativamente. O **Grupo Alternante** $A_5$ (grupo formado apenas por permutações pares) contido em $S_5$ é um "grupo simples", que possui apenas subgrupos normais triviais, e é não-abeliano (não comutativo).
@@ -127,10 +126,10 @@ As anotações difíceis que ele deixou foram cuidadosamente decifradas e organi
 # 5. O Impacto da [Teoria de Galois](https://kenji.blog/pt/p/galois-theory/) na Matemática Moderna
 
 As sementes abstratas de "grupo" e "extensão de corpos" que [Galois](https://kenji.blog/pt/p/galois/) plantou transformaram grandemente a matemática subsequente.
-Não é exagero dizer que a **Álgebra Abstrata** moderna se desenvolveu a partir da [Teoria de Galois](https://kenji.blog/pt/p/galois-theory/). Estabeleceu-se a abordagem de encontrar e estudar as estruturas não apenas em conjuntos de números, mas em coleções de qualquer objeto, como polinômios, matrizes ou funções.
+A [Teoria de Galois](https://kenji.blog/pt/p/galois-theory/) contribuiu significativamente para o desenvolvimento da **álgebra abstrata** moderna por meio de conceitos como grupos e extensões de corpos. Estabeleceu-se a abordagem de encontrar e estudar as estruturas não apenas em conjuntos de números, mas em coleções de qualquer objeto, como polinômios, matrizes ou funções.
 
 Além disso, a ideia de entender a simetria como um grupo desempenha um papel fundamental em uma ampla gama de campos, não apenas na matemática, mas também na física, na química e na ciência da informação.
-Por exemplo, o Modelo Padrão da física de partículas é construído sobre a teoria de grupos contínuos chamados Grupos de Lie, e a criptografia, que garante a segurança da comunicação de informações, bem como a teoria de códigos de correção de erros para comunicação de dados (como os códigos Reed-Solomon usados em CDs, DVDs, códigos QR, etc.), são aplicações diretas da [Teoria de Galois](https://kenji.blog/pt/p/galois-theory/) sobre corpos finitos.
+Por exemplo, o Modelo Padrão da física de partículas se baseia na teoria dos grupos contínuos chamados grupos de Lie. A criptografia relacionada à segurança das comunicações e os códigos de correção de erros (como os códigos Reed–Solomon usados em CDs, DVDs e códigos QR) utilizam a matemática dos corpos finitos. Esses temas se relacionam à teoria dos corpos finitos, mas não é preciso descrevê-los todos como aplicações diretas da própria Teoria de Galois.
 
 # 6. Resumo e Perspectivas
 

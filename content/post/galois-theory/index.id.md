@@ -28,7 +28,7 @@ $$
 x = \frac{-b \pm \sqrt{b^2 - 4ac}}{2a}
 $$
 
-Rumus ini menunjukkan bahwa untuk koefisien $a, b, c$, dengan hanya menerapkan empat operasi aritmetika dasar (penjumlahan, pengurangan, perkalian, pembagian) dan akar pangkat (akar kuadrat, akar pangkat tiga, dll.) dalam jumlah terbatas, kita pasti dapat memperoleh solusi untuk persamaan kuadrat apa pun.
+Dengan mengasumsikan $a \ne 0$, rumus ini menyatakan solusi persamaan kuadrat melalui sejumlah terbatas operasi aritmetika (penjumlahan, pengurangan, perkalian, pembagian) dan ekstraksi akar pada koefisien $a, b, c$.
 Untuk persamaan pangkat tiga (kubik) dan pangkat empat (kuartik), meskipun lebih rumit, rumus solusi menggunakan empat operasi aritmetika dan akar pangkat yang serupa ditemukan oleh para matematikawan Italia pada abad ke-16 (seperti Cardano, Tartaglia, dan Ferrari). Ini merupakan terobosan besar dalam sejarah matematika.
 
 Namun, untuk **persamaan pangkat lima** (kuintik) $ax^5 + bx^4 + cx^3 + dx^2 + ex + f = 0$, selama berabad-abad, banyak matematikawan jenius seperti Euler dan [Lagrange](https://kenji.blog/id/p/lagrange/) mencoba menemukan rumus solusinya, tetapi tidak satu pun berhasil. Lagrange berfokus pada permutasi solusi dan menangkap petunjuk untuk pemecahan, tetapi tidak mencapai pembuktian yang lengkap. Setelah itu, Ruffini dan Abel membuktikan bahwa "tidak ada rumus solusi umum untuk persamaan derajat 5 atau lebih" (Teorema [Abel](https://kenji.blog/id/p/abel/)-Ruffini), tetapi mereka tidak dapat memberikan kriteria mendasar mengenai persamaan seperti apa yang dapat dipecahkan dan persamaan seperti apa yang tidak dapat dipecahkan.
@@ -54,13 +54,13 @@ graph TD
 ## 2.2 Dasar-dasar Teori Grup dan Grup Solvabel
 
 Di sini, mari kita perkenalkan konsep dasar teori grup.
-Grup $G$ adalah suatu himpunan di mana satu operasi (misalnya, perkalian atau komposisi) didefinisikan, dan memenuhi tiga kondisi berikut:
+Grup $G$ adalah himpunan dengan operasi biner internal (misalnya, perkalian atau komposisi pemetaan) yang asosiatif, memiliki elemen identitas, dan setiap elemennya memiliki invers.
 
 1. **Hukum Asosiatif** : Untuk sembarang $a, b, c \in G$, berlaku $(a \cdot b) \cdot c = a \cdot (b \cdot c)$.
 2. **Eksistensi Elemen Identitas** : Terdapat suatu elemen $e \in G$ sehingga untuk sembarang $a \in G$ berlaku $a \cdot e = e \cdot a = a$.
 3. **Eksistensi Elemen Invers** : Untuk sembarang $a \in G$, terdapat $a^{-1} \in G$ sehingga $a \cdot a^{-1} = a^{-1} \cdot a = e$.
 
-[Galois](https://kenji.blog/id/p/galois/) membuktikan bahwa sebuah persamaan "dapat dipecahkan dengan akar" (solusi dapat diekspresikan dengan kombinasi empat operasi aritmetika dan akar pangkat) ekuivalen sepenuhnya dengan sifat khusus yang disebut **Grup Solvabel** (Solvable Group) pada grup [Galois](https://kenji.blog/id/p/galois/) persamaan tersebut. Secara kasar, grup solvabel adalah grup yang, jika kita terus memecahnya menjadi bagian yang lebih kecil, pada akhirnya kita akan mencapai grup komutatif (grup siklik) yang paling sederhana.
+Untuk polinomial di atas lapangan berkarakteristik nol, dapat dipecahkan dengan akar ekuivalen dengan grup Galois dari lapangan pemisahnya bersifat solvabel. Grup $G$ disebut solvabel jika memiliki deret subnormal $\{e\}=G_0 \triangleleft G_1 \triangleleft \cdots \triangleleft G_m=G$, dengan setiap $G_i$ merupakan subgrup normal dari $G_{i+1}$ dan setiap grup hasil bagi $G_{i+1}/G_i$ bersifat abelian. Grup hasil bagi tersebut tidak harus siklik.
 
 # 3. Mengapa Persamaan Pangkat Lima Tidak Dapat Dipecahkan?
 
@@ -68,18 +68,17 @@ Dengan menggunakan Teori [Galois](https://kenji.blog/id/p/galois/), menjadi sang
 
 ## 3.1 Perluasan Lapangan dan Korespondensi [Galois](https://kenji.blog/id/p/galois/)
 
-Proses menyelesaikan persamaan dapat dipahami sebagai proses memperluas himpunan bilangan (**Lapangan**, Field) secara bertahap. Lapangan adalah himpunan di mana empat operasi aritmetika dasar dapat dilakukan secara bebas (contoh: himpunan seluruh bilangan rasional, himpunan seluruh bilangan real, dll.).
-Misalnya, kita mulai dari himpunan bilangan rasional $\mathbb{Q}$, lalu menambahkan akar pangkat yang merupakan komponen solusi dari persamaan untuk membuat lapangan baru. Ini disebut **Perluasan Lapangan** (Field Extension).
+Untuk mempelajari lapangan yang memuat akar-akar suatu persamaan, kita membentuk perluasan dari lapangan dasar seperti lapangan bilangan rasional $\mathbb{Q}$. Lapangan terkecil yang memuat semua akar suatu polinomial disebut lapangan pemisahnya.
 
-Teorema fundamental, yang merupakan jantung dari Teori [Galois](https://kenji.blog/id/p/galois/), menunjukkan bahwa terdapat korespondensi satu-satu yang indah (**Korespondensi Galois**) antara "lapangan menengah dari perluasan lapangan" dan "subgrup dari grup [Galois](https://kenji.blog/id/p/galois/)". Terdapat hubungan inversi yang luar biasa, di mana lapangan yang besar berkorespondensi dengan grup yang kecil, dan lapangan yang kecil berkorespondensi dengan grup yang besar.
+Pada perluasan Galois berhingga $L/K$, terdapat korespondensi yang membalik inklusi antara lapangan antara $K \subseteq M \subseteq L$ dan subgrup dari grup Galois $\mathrm{Gal}(L/K)$ (**korespondensi Galois**). Subgrup yang berkorespondensi dengan lapangan antara $M$ adalah $\mathrm{Gal}(L/M)$. Teorema ini mensyaratkan perluasannya merupakan perluasan Galois berhingga.
 
 ```mermaid
 graph LR
     subgraph "Perluasan Lapangan"
-        F["Lapangan Perluasan E"]
+        E["Lapangan Perluasan E"]
         M["Lapangan Menengah M"]
-        K["Lapangan Dasar F"]
-        F --- M
+        K["Lapangan Dasar K"]
+        E --- M
         M --- K
     end
     subgraph "Grup Galois"
@@ -89,14 +88,14 @@ graph LR
         I --- H
         H --- G
     end
-    F -.->|"Korespondensi"| I
+    E -.->|"Korespondensi"| I
     M -.->|"Korespondensi"| H
     K -.->|"Korespondensi"| G
 ```
 
 ## 3.2 Sifat Non-Solvabel dari Grup Alternating Derajat 5
 
-Grup [Galois](https://kenji.blog/id/p/galois/) dari persamaan derajat $n$ umum adalah **Grup Simetrik** $S_n$ yang terdiri dari semua permutasi dari $n$ buah solusi.
+Grup Galois polinomial umum berderajat $n$ dengan koefisien independen adalah **grup simetrik** $S_n$, yang terdiri dari seluruh permutasi atas $n$ akar. Grup Galois suatu polinomial tertentu dapat berupa subgrup sejati dari $S_n$; tidak selalu sama dengan $S_n$.
 Untuk $n=2, 3, 4$, diketahui bahwa grup simetrik $S_n$ adalah grup solvabel. Ini berkorespondensi dengan adanya rumus solusi untuk persamaan derajat 2, 3, dan 4.
 
 Namun, untuk $n \ge 5$, struktur grup simetrik $S_n$ berubah drastis. **Grup Alternating** $A_5$ (grup yang hanya terdiri dari permutasi genap) yang terdapat dalam $S_5$ adalah "grup simpel" yang hanya memiliki subgrup normal yang trivial, dan bersifat non-abelian (non-komutatif).
@@ -127,10 +126,10 @@ Catatan-catatan sulit yang ditinggalkannya baru diuraikan dan disusun secara hat
 # 5. Pengaruh Teori [Galois](https://kenji.blog/id/p/galois/) terhadap Matematika Modern
 
 Benih-benih abstrak seperti "grup" dan "perluasan lapangan" yang ditaburkan oleh [Galois](https://kenji.blog/id/p/galois/) telah mengubah wajah matematika secara signifikan setelahnya.
-Tidak berlebihan untuk mengatakan bahwa **Aljabar Abstrak** modern berkembang dengan Teori [Galois](https://kenji.blog/id/p/galois/) sebagai titik tolaknya. Tidak hanya bilangan, tetapi polinomial, matriks, fungsi, dan himpunan objek apa pun kini dianalisis strukturnya, dan gaya penelitian ini menjadi mapan.
+Teori Galois memberikan kontribusi besar terhadap perkembangan **aljabar abstrak** modern melalui konsep seperti grup dan perluasan lapangan. Tidak hanya bilangan, tetapi polinomial, matriks, fungsi, dan himpunan objek apa pun kini dianalisis strukturnya, dan gaya penelitian ini menjadi mapan.
 
 Selain itu, gagasan untuk menganggap simetri sebagai grup memainkan peran fundamental di berbagai bidang luas, bukan hanya di matematika, melainkan juga di fisika, kimia, dan ilmu komputer.
-Misalnya, Model Standar dalam fisika partikel dibangun di atas teori grup kontinu yang disebut Grup Lie; dan teori kriptografi yang mendukung keamanan komunikasi informasi, serta teori pengkodean yang mengoreksi kesalahan komunikasi data (misalnya kode Reed-Solomon yang digunakan dalam CD, DVD, kode QR, dll.), adalah aplikasi langsung dari Teori [Galois](https://kenji.blog/id/p/galois/) pada lapangan berhingga.
+Misalnya, Model Standar dalam fisika partikel dibangun berdasarkan teori grup kontinu yang disebut grup Lie. Kriptografi yang berkaitan dengan keamanan komunikasi dan kode koreksi kesalahan (seperti kode Reed–Solomon yang digunakan pada CD, DVD, dan kode QR) memanfaatkan matematika lapangan berhingga. Hal-hal ini terkait dengan teori lapangan berhingga, tetapi tidak tepat jika semuanya disebut aplikasi langsung Teori Galois.
 
 # 6. Kesimpulan dan Prospek
 

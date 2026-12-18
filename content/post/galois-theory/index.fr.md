@@ -28,10 +28,10 @@ $$
 x = \frac{-b \pm \sqrt{b^2 - 4ac}}{2a}
 $$
 
-Cette formule montre qu'en appliquant un nombre fini d'opérations arithmétiques (addition, soustraction, multiplication, division) et de racines (racine carrée, racine cubique, etc.) aux coefficients $a, b, c$, il est toujours possible de trouver les solutions de n'importe quelle équation du second degré.
+On suppose ici que $a \ne 0$. Cette formule exprime les solutions d'une équation du second degré à l'aide d'un nombre fini d'opérations arithmétiques et d'extractions de racines appliquées aux coefficients $a, b, c$.
 Pour les équations du troisième et quatrième degré, bien que plus complexes, des formules de résolution similaires utilisant les opérations arithmétiques et les racines existent, comme l'ont découvert les mathématiciens italiens du 16ème siècle (Cardan, Tartaglia, Ferrari, etc.). Celles-ci représentaient des avancées majeures dans l'histoire des mathématiques.
 
-Cependant, en ce qui concerne les **équations du cinquième degré** $ax^5 + bx^4 + cx^3 + dx^2 + ex + f = 0$, pendant des siècles, de nombreux mathématiciens de génie comme Euler et [Lagrange](https://kenji.blog/fr/p/lagrange/) ont tenté de trouver une formule de résolution, mais personne n'a réussi. Lagrange s'est concentré sur les permutations des racines et a trouvé un début de solution, mais n'est pas parvenu à une preuve complète. Plus tard, Ruffini et Abel ont prouvé qu'« il n'y a pas de formule de résolution générale pour les équations de degré 5 ou plus » (théorème d'[Abel](https://kenji.blog/fr/p/abel/)-Ruffini), mais ils n'ont pas pu donner de critère fondamental pour déterminer quelles équations pouvaient être résolues et lesquelles ne le pouvaient pas.
+Cependant, en ce qui concerne les **équations du cinquième degré** $ax^5 + bx^4 + cx^3 + dx^2 + ex + f = 0$, pendant des siècles, de nombreux mathématiciens de génie comme [Euler](https://kenji.blog/fr/p/euler/) et [Lagrange](https://kenji.blog/fr/p/lagrange/) ont tenté de trouver une formule de résolution, mais personne n'a réussi. Lagrange s'est concentré sur les permutations des racines et a trouvé un début de solution, mais n'est pas parvenu à une preuve complète. Plus tard, Ruffini et Abel ont prouvé qu'« il n'y a pas de formule de résolution générale pour les équations de degré 5 ou plus » (théorème d'[Abel](https://kenji.blog/fr/p/abel/)-Ruffini), mais ils n'ont pas pu donner de critère fondamental pour déterminer quelles équations pouvaient être résolues et lesquelles ne le pouvaient pas.
 
 # 2. La symétrie et la naissance de la théorie des groupes
 
@@ -54,13 +54,13 @@ graph TD
 ## 2.2 Bases de la théorie des groupes et groupes résolubles
 
 Introduisons ici les concepts fondamentaux de la théorie des groupes.
-Un groupe $G$ est un ensemble sur lequel est définie une opération (par exemple la multiplication ou la composition) et qui satisfait aux trois conditions suivantes :
+Un groupe $G$ est un ensemble muni d'une opération binaire interne (par exemple la multiplication ou la composition) qui satisfait aux trois conditions suivantes :
 
 1. **Associativité** : Pour tout $a, b, c \in G$, on a $(a \cdot b) \cdot c = a \cdot (b \cdot c)$.
 2. **Existence de l'élément neutre** : Il existe un élément $e \in G$ tel que pour tout $a \in G$, on a $a \cdot e = e \cdot a = a$.
 3. **Existence de l'élément inverse** : Pour tout $a \in G$, il existe $a^{-1} \in G$ tel que $a \cdot a^{-1} = a^{-1} \cdot a = e$.
 
-[Galois](https://kenji.blog/fr/p/galois/) a prouvé que le fait qu'une équation soit « résoluble par radicaux (les solutions peuvent être exprimées par une combinaison d'opérations arithmétiques et de racines) » est parfaitement équivalent au fait que le groupe de [Galois](https://kenji.blog/fr/p/galois/) de cette équation possède une propriété spéciale et est appelé un **groupe résoluble** (Solvable Group). En gros, un groupe résoluble est un groupe qui, lorsqu'il est décomposé en parties de plus en plus petites, aboutit finalement au groupe commutatif le plus simple (groupe cyclique).
+Pour les polynômes sur un corps de caractéristique zéro, la résolubilité par radicaux équivaut à la résolubilité du groupe de Galois du corps de décomposition. Un groupe $G$ est résoluble s'il existe une suite sous-normale $\{e\}=G_0 \triangleleft G_1 \triangleleft \cdots \triangleleft G_m=G$, où chaque $G_i$ est normal dans $G_{i+1}$ et chaque quotient $G_{i+1}/G_i$ est abélien. Ces quotients ne sont pas nécessairement cycliques.
 
 # 3. Pourquoi les équations de degré 5 ne peuvent-elles pas être résolues ?
 
@@ -68,18 +68,15 @@ En utilisant la théorie de [Galois](https://kenji.blog/fr/p/galois/), la raison
 
 ## 3.1 Extension de corps et correspondance de [Galois](https://kenji.blog/fr/p/galois/)
 
-Le processus de résolution d'une équation peut être vu comme le processus d'élargissement progressif d'un ensemble de nombres (**corps**, Field). Un corps est un ensemble où les opérations arithmétiques peuvent être effectuées librement (ex : l'ensemble des nombres rationnels, l'ensemble des nombres réels, etc.).
-Par exemple, en partant de l'ensemble des nombres rationnels $\mathbb{Q}$, on crée un nouveau corps en ajoutant les racines qui composent les solutions de l'équation. C'est ce qu'on appelle une **extension de corps**.
-
-Le théorème fondamental, qui est le cœur de la théorie de [Galois](https://kenji.blog/fr/p/galois/), montre qu'il existe une belle correspondance biunivoque (**correspondance de Galois**) entre les « corps intermédiaires de l'extension de corps » et les « sous-groupes du groupe de [Galois](https://kenji.blog/fr/p/galois/) ». Il existe une magnifique relation d'inversion : un grand corps correspond à un petit groupe, et un petit corps correspond à un grand groupe.
+Pour étudier les racines d'un polynôme, on peut étendre un corps de base tel que celui des nombres rationnels $\mathbb{Q}$. Le plus petit corps contenant toutes les racines est appelé corps de décomposition. Pour une extension galoisienne finie $L/K$, il existe une correspondance inversant les inclusions (**correspondance de Galois**) entre les corps intermédiaires $K \subseteq M \subseteq L$ et les sous-groupes de $\mathrm{Gal}(L/K)$. Le corps $M$ correspond au sous-groupe $\mathrm{Gal}(L/M)$. Ce théorème exige que l'extension soit finie et galoisienne.
 
 ```mermaid
 graph LR
     subgraph "Extension de corps"
-        F["Corps d'extension E"]
+        E["Corps d'extension E"]
         M["Corps intermédiaire M"]
-        K["Corps de base F"]
-        F --- M
+        K["Corps de base K"]
+        E --- M
         M --- K
     end
     subgraph "Groupe de Galois"
@@ -89,14 +86,14 @@ graph LR
         I --- H
         H --- G
     end
-    F -.->|"Correspondance"| I
+    E -.->|"Correspondance"| I
     M -.->|"Correspondance"| H
     K -.->|"Correspondance"| G
 ```
 
 ## 3.2 Non-résolubilité du groupe alterné de degré 5
 
-Le groupe de [Galois](https://kenji.blog/fr/p/galois/) d'une équation générale de degré $n$ est le **groupe symétrique** $S_n$ composé de toutes les permutations des $n$ solutions.
+Le polynôme général de degré $n$ à coefficients indépendants a pour groupe de Galois le groupe symétrique $S_n$, constitué de toutes les permutations de ses racines. Un polynôme particulier peut toutefois avoir un sous-groupe strict de $S_n$ pour groupe de Galois.
 Pour $n=2, 3, 4$, on sait que le groupe symétrique $S_n$ est un groupe résoluble. Cela correspond à l'existence de formules de résolution pour les équations des 2ème, 3ème et 4ème degrés.
 
 Cependant, lorsque $n \ge 5$, la structure du groupe symétrique $S_n$ change considérablement. Le **groupe alterné** $A_5$ (le groupe composé uniquement de permutations paires) inclus dans $S_5$ est un « groupe simple » qui n'a que des sous-groupes normaux triviaux, et il est non abélien (non commutatif).
@@ -127,10 +124,10 @@ Les notes complexes qu'il a laissées ont été soigneusement déchiffrées et o
 # 5. L'impact de la théorie de [Galois](https://kenji.blog/fr/p/galois/) sur les mathématiques modernes
 
 Les graines abstraites semées par [Galois](https://kenji.blog/fr/p/galois/), comme les concepts de « groupe » et d'« extension de corps », ont considérablement transformé les mathématiques par la suite.
-Il n'est pas exagéré de dire que l'**algèbre abstraite** moderne s'est développée à partir de la théorie de [Galois](https://kenji.blog/fr/p/galois/) en tant que point de départ. Le style de recherche consistant à trouver des structures dans toutes sortes de collections d'objets – non seulement des nombres, mais aussi des polynômes, des matrices, des fonctions, etc. – et à les étudier, s'est imposé.
+La théorie de [Galois](https://kenji.blog/fr/p/galois/) a fortement contribué au développement de l'**algèbre abstraite** moderne, grâce à des notions comme les groupes et les extensions de corps. Le style de recherche consistant à trouver des structures dans toutes sortes de collections d'objets – non seulement des nombres, mais aussi des polynômes, des matrices, des fonctions, etc. – et à les étudier, s'est imposé.
 
 De plus, l'idée d'appréhender la symétrie en tant que groupe joue un rôle fondamental non seulement en mathématiques, mais aussi dans un large éventail de domaines tels que la physique, la chimie et l'informatique.
-Par exemple, le modèle standard de la physique des particules est construit sur la théorie des groupes continus appelés groupes de Lie, et la cryptographie qui assure la sécurité des communications de l'information, ainsi que la théorie du codage qui corrige les erreurs de transmission de données (par exemple, les codes Reed-Solomon utilisés dans les CD, DVD, codes QR, etc.) sont des applications directes de la théorie de [Galois](https://kenji.blog/fr/p/galois/) sur les corps finis.
+Par exemple, le modèle standard de la physique des particules est construit sur la théorie des groupes continus appelés groupes de Lie, et la cryptographie qui assure la sécurité des communications de l'information, ainsi que la théorie du codage qui corrige les erreurs de transmission de données (par exemple, les codes Reed-Solomon utilisés dans les CD, DVD, codes QR, etc.) utilisent des opérations dans des corps finis. Elles sont liées à la théorie des corps finis, mais ne sont pas toutes des applications directes de la théorie de Galois elle-même. Pour en savoir plus sur la cryptographie, voir [cet article sur son histoire](https://kenji.blog/fr/p/history-of-cryptography-enigma-to-rsa/).
 
 # 6. Conclusion et perspectives
 
