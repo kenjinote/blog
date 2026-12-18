@@ -146,7 +146,7 @@ flowchart TD
     START -->|"Aktuale Kausalsequenz (Actual Sequence):<br/>Jones zeigt freiwilliges Vorzeichen ¬T"| ACT["Blacks Chip bleibt zu 100 % inaktiv (Null Eingriff)"]
     START -.->|"Kontrafaktische Sequenz:<br/>Hätte Jones Vorzeichen T für Kandidat Y gezeigt"| CF["Chip aktiviert sich sofort und erzwingt Wahl von X"]
 
-    ACT --> VOTE_ACT["Jones wählt Kandidat X aus eigenen bejahten Gründen<br/>(Einklang von Wünschen 1. & 2. Stufe)"]
+    ACT --> VOTE_ACT["Jones stimmt für Kandidat X aus eigenen Gründen und nach eigener Abwägung"]
     CF -.-> VOTE_CF["Jones wird vom Chip gezwungen, X zu wählen"]
 
     VOTE_ACT --> RESP["Frankfurts beabsichtigter Schluss: Verantwortung könnte trotz fehlender Alternativen bestehen.<br/>Ob das Beispiel PAP widerlegt, bleibt umstritten."]

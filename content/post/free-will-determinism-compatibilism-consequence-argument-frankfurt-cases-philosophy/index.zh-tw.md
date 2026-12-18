@@ -173,7 +173,7 @@ flowchart TD
     START -->|"現實因果序列 (Actual Sequence)：<br/>瓊斯表現出自發選擇 X 的先兆 ¬T"| ACT["晶片保持100%休眠狀態（零因果干預）"]
     START -.->|"反事實序列 (Counterfactual Sequence)：<br/>若瓊斯表現出傾向於 Y 的先兆 T"| CF["晶片立即激活並強行電子接管大腦"]
 
-    ACT --> VOTE_ACT["瓊斯完全出於自身認同的理由與二階志願<br/>主動投票給候選人 X"]
+    ACT --> VOTE_ACT["瓊斯基於自身理由並經審慎考量，投票給候選人 X"]
     CF -.-> VOTE_CF["瓊斯被晶片強迫投票給候選人 X"]
 
     VOTE_ACT --> RESP["法蘭克福希望說明：沒有其他可能時，責任仍可能成立。<br/>此案例能否成功反駁PAP，仍有爭論。"]

@@ -141,7 +141,7 @@ flowchart TD
     START -->|"Urutan Kausal Aktual:<br/>Jones Menunjukkan Tanda Sukarela ¬T"| ACT["Cip Tetap 100% Tidak Aktif (Nol Intervensi)"]
     START -.->|"Urutan Kontrafaktual:<br/>Jika Jones Menunjukkan Tanda T ke Kandidat Y"| CF["Cip Langsung Aktif dan Memaksa Pilihan X"]
 
-    ACT --> VOTE_ACT["Jones Memilih X karena Alasannya Sendiri<br/>(Keselarasan Keinginan Orde Ke-1 & Ke-2)"]
+    ACT --> VOTE_ACT["Jones memilih X berdasarkan alasan dan pertimbangannya sendiri"]
     CF -.-> VOTE_CF["Jones Dipaksa oleh Cip untuk Memilih X"]
 
     VOTE_ACT --> RESP["Kesimpulan yang hendak ditunjukkan Frankfurt: tanggung jawab mungkin tetap ada tanpa alternatif.<br/>Apakah kasus ini berhasil membantah PAP masih diperdebatkan."]

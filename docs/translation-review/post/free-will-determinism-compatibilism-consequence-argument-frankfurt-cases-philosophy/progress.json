@@ -20,7 +20,8 @@
     "Section 5 theoretical summaries in all 13 editions: revised to present Frankfurt, Fischer–Ravizza, Strawson, and Dennett as distinct debated proposals; clarified that hierarchical desire alignment alone does not settle moral responsibility, described regular reasons-receptivity/weak reactivity plus historical ownership as Fischer–Ravizza’s proposed conditions, qualified Strawson’s argument about the reactive attitudes, and added the previously omitted Dennett summary in 11 translations. Added SEP links for compatibilism and moral responsibility. In five translations, removed duplicate introductory wording in the Libet citation.",
     "Section 6 conclusion in all 13 editions: distinguished the Consequence, Luck, and Galen Strawson Basic arguments and attributed their disputed conclusions; narrowed the criminal-justice proposal to Pereboom/Caruso’s normative skeptical position and described Caruso’s public-health/quarantine model without equating people with pathogens; presented compatibilist accounts as distinct contested proposals; removed the AI heading because the section contains no AI discussion; added SEP and Cambridge references in all editions.",
     "English edition: completed a full section 6 comparison and revised overconfident framing in sections 1, 2, and 5 about Laplace, compatibilism history, Strawson, and Libet. A Hugo 0.139 minified content-slice build generated all available locales. Whole-article and remaining-language audits, external-link verification, full-site integration, visual review, publication, and post-publication checks remain pending.",
-    "Section 4 Black/Jones case framing in all 11 translations: added a localized caveat that the neural-chip/sign setup is a schematic thought-experiment variant, not a literal reconstruction of Frankfurt’s 1969 case. Compared T/¬T actual and counterfactual diagram branches; Hugo 0.139 slice build generated all localized article pages and confirmed each caveat in rendered HTML. The rest of each translation and full visual rendering remain unaudited."
+    "Section 4 Black/Jones case framing in all 11 translations: added a localized caveat that the neural-chip/sign setup is a schematic thought-experiment variant, not a literal reconstruction of Frankfurt’s 1969 case. Compared T/¬T actual and counterfactual diagram branches; Hugo 0.139 slice build generated all localized article pages and confirmed each caveat in rendered HTML. The rest of each translation and full visual rendering remain unaudited.",
+    "Second pass over section 4 Mermaid ACT nodes in all 11 translations found a false Mesh/first- and second-order desire attribution to the Black/Jones case. Replaced it with the source-aligned statement that Jones acts for his own reasons after deliberation; a Hugo slice build generated the localized articles and confirmed every corrected label in rendered HTML. Other section content and diagram visuals remain unaudited."
   ],
   "pending": [
     "Continue section 4 review: audit the remaining classical arguments, Locke example, and other Black/Jones claims across every existing edition, plus remaining equations, diagrams, and links.",
@@ -38,17 +39,17 @@
   ],
   "sourceHash": "3d2b547ae53d502cd64aa27e0098184a4cf4ab53ffb825b4f99a7f096656bdfc",
   "translationHashes": {
-    "index.ar.md": "4a1cde56a3421150776e4d05ea92f1b96f542ad056e66ac1e5613ccff50efc51",
-    "index.de.md": "e63acd57d99259663ece126242e63ec1f0a063e3420e914e991c96aa6900ac73",
+    "index.ar.md": "8ba0a239854e5244550464c355c7897ac5af83d6528c88d61e144610db070284",
+    "index.de.md": "cd804e165ec098c494b165bbef341cf2cfbfa4f970bc3867b98bc7f743072d02",
     "index.en.md": "d47765a1bc8986fa6f46ac42c6264f9eb778355a489dfa6d31671e788542ab4a",
-    "index.es.md": "07ffe1ae7a6dc77e0ddc3ad58019cbeef1da44f3beac66cf2521dbdc53894c70",
-    "index.fr.md": "4f35a959d5d4936a286a8eed6964e3efa7e6848b1321af0783d968be33755f73",
-    "index.hi.md": "b7ffd5f83462669075b6d38b9e33ce0483bbd389b219d8bd9d600c31c5ecd034",
-    "index.id.md": "07e571b05424b265f74bb91ed15e852dab5fdae476f78c90881edd5e4b951ac7",
-    "index.ko.md": "255e83a84d8177feef0c15504a7628f33970db91641b5cd051e85320e7df1c07",
-    "index.pt.md": "e0d3178228a5284ffdead40da96fc8df2708eda8ae7821788c2a10a91c117c04",
-    "index.ru.md": "dae4672259031ca99444c9fcb6273c792f2e275d3935131df1193f77a9e30f93",
-    "index.zh-cn.md": "1c1974fc3e93229a1206012f6b5ce661af9e6e14f726660fb36bf953d286a2a8",
-    "index.zh-tw.md": "12668ad4a579361bb9fe9371eb00545e902ebdffdb9bd8eacc4e1e3274ccaa9f"
+    "index.es.md": "0f265a06b5a2106f82ac2e56fbcc3f46ec14326954d11c282d5e0b3a1682ddc3",
+    "index.fr.md": "bdefb703a86b2a2dd33b7355a6ee1946818c7deafde0b5f4f514259fd8e7d38f",
+    "index.hi.md": "a02cc29b3c234d28b1617b691d09637a3c1bde5f1c76349b1d9a7ff91c863abf",
+    "index.id.md": "dd27fae9bfe9d44c284c9d83403647f8d304d6f8b8e0facfee275fd8a090b530",
+    "index.ko.md": "4246ae052e73176595ad0f61924c4a83a024c138e2c7cbcb8bd5cbac1ec02cac",
+    "index.pt.md": "39ff3b8f6095cad6ab153f82753431e4df99b5b0a71988916d9d1b1b5217c3cf",
+    "index.ru.md": "b36bd90032f1a1188917770d95a45ad7f757406d1a9f8ada786e0d72e7c3fa4d",
+    "index.zh-cn.md": "f9327a9626a9a3df5cce0f35ed7279c85a76708e9baefd05e42e17479fc1ad90",
+    "index.zh-tw.md": "126405c1d3b83c18bb341009987f80ab7d0443746c277c317cbb33d15fe6fe10"
   }
 }

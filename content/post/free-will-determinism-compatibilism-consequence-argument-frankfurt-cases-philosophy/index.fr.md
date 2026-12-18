@@ -141,7 +141,7 @@ flowchart TD
     START -->|"Séquence causale actuelle :<br/>Jones montre le signe volontaire ¬T"| ACT["La puce reste 100 % dormante (Zéro interférence)"]
     START -.->|"Séquence contrefactuelle :<br/>Si Jones avait montré le signe T vers le candidat Y"| CF["La puce s'active immédiatement et force le vote X"]
 
-    ACT --> VOTE_ACT["Jones vote pour X pour ses propres raisons<br/>(Harmonie des désirs de 1er et 2nd ordres)"]
+    ACT --> VOTE_ACT["Jones vote pour X pour ses propres raisons, après délibération"]
     CF -.-> VOTE_CF["Jones est forcé par la puce à voter pour X"]
 
     VOTE_ACT --> RESP["Conclusion visée par Frankfurt : une responsabilité pourrait subsister sans possibilités alternatives.<br/>La réussite du cas comme réfutation du PAP reste débattue."]

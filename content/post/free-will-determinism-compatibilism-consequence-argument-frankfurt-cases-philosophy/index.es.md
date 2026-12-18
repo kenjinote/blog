@@ -141,7 +141,7 @@ flowchart TD
     START -->|"Secuencia causal actual:<br/>Jones muestra el signo voluntario ¬T"| ACT["El chip permanece 100% inactivo (Cero interferencia)"]
     START -.->|"Secuencia contrafáctica:<br/>Si Jones hubiera mostrado el signo T hacia el candidato Y"| CF["El chip se activa de inmediato y fuerza el voto por X"]
 
-    ACT --> VOTE_ACT["Jones vota por X por sus propias razones<br/>(Armonía entre deseos de 1.er y 2.º orden)"]
+    ACT --> VOTE_ACT["Jones vota por X por sus propias razones y tras deliberar"]
     CF -.-> VOTE_CF["Jones es forzado por el chip a votar por X"]
 
     VOTE_ACT --> RESP["Conclusión que Frankfurt propone: podría haber responsabilidad aunque no existan alternativas.<br/>Que el caso logre refutar el PAP sigue en debate."]
