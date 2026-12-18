@@ -163,6 +163,20 @@
         "code": "not_applicable",
         "links": "targeted_checked"
       }
+    },
+    "post/galois-theory/index.es.md": {
+      "reviewedAt": "2026-12-18",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "39f1f48c68650dd092329dd28b0cb7b9b4166b3f46fad4557356f2e29e21a540",
+      "translationHash": "9379da33cc1b1f676784713e68ac2f9a79962bccfdb2ec662a4efab34076b444",
+      "status": "scope_incomplete",
+      "checks": {
+        "meaning": "targeted_checked",
+        "terminology": "targeted_checked",
+        "mathematics": "targeted_checked",
+        "code": "not_applicable",
+        "links": "targeted_checked"
+      }
     }
   },
   "findings": [
@@ -180,17 +194,17 @@
     "Portuguese edition corrected the quadratic-formula condition, solvable-group definition, finite Galois correspondence, general-versus-specific polynomial distinction, and finite-field application wording; principal Portuguese routes were checked.",
     "Simplified Chinese edition corrected the quadratic-formula condition, solvable-group definition, finite Galois correspondence, general-versus-specific polynomial distinction, and finite-field application wording; principal Simplified Chinese routes were checked.",
     "Traditional Chinese edition corrected the quadratic-formula condition, solvable-group definition, finite Galois correspondence, general-versus-specific polynomial distinction, and finite-field application wording; principal Traditional Chinese routes were checked.",
-    "Russian edition corrected the quadratic-formula condition, solvable-group definition, finite Galois correspondence, general-versus-specific polynomial distinction, and finite-field application wording; the retained Russian Galois route was checked."
+    "Russian edition corrected the quadratic-formula condition, solvable-group definition, finite Galois correspondence, general-versus-specific polynomial distinction, and finite-field application wording; the retained Russian Galois route was checked.",
+    "Spanish edition corrected the quadratic-formula condition, solvable-group definition, finite Galois correspondence, general-versus-specific polynomial distinction, and finite-field application wording; principal Spanish routes were checked."
   ],
   "integration": {
-    "status": "workspace_changes_pending_commit_and_push"
+    "status": "partial_locale_reviews_pushed"
   },
   "publication": {
     "status": "not_published",
     "postPublicationChecks": "Pending full-site build, release, deployment, and deployed-page verification."
   },
   "remaining": [
-    "Compare every Arabic sentence with the Japanese source and review all remaining locales: de, en, es, fr, hi, id, ko, pt, ru, zh-cn, zh-tw.",
     "Verify remaining historical claims, application examples, and all mathematical details against primary references.",
     "Validate Mermaid diagrams, obtain native Arabic proofreading, and check RTL/browser presentation.",
     "Run full-site integration and post-publication checks.",
@@ -203,9 +217,9 @@
     "Complete sentence-by-sentence Portuguese comparison, verify remaining historical claims and mathematics, and obtain native Portuguese proofreading.",
     "Complete sentence-by-sentence Simplified Chinese comparison, verify remaining historical claims and mathematics, and obtain native Simplified Chinese proofreading.",
     "Complete sentence-by-sentence Traditional Chinese comparison, verify remaining historical claims and mathematics, and obtain native Traditional Chinese proofreading.",
-    "Complete sentence-by-sentence Russian comparison, verify remaining historical claims and mathematics, and obtain native Russian proofreading."
+    "Complete sentence-by-sentence Russian comparison, verify remaining historical claims and mathematics, and obtain native Russian proofreading.",
+    "Complete sentence-by-sentence comparison for all 12 translations, verify remaining historical claims and mathematics, and obtain native-language proofreading for each edition.",
+    "Validate all Mermaid diagrams and audit every internal link in every edition."
   ],
-  "remainingLanguages": [
-    "es"
-  ]
+  "remainingLanguages": []
 }
