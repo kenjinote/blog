@@ -20,14 +20,18 @@
       "German claims about the posthumous Will to Power compilation were made more precise, and German chapters on the Apollonian/Dionysian drives and the major works were added.",
       "Spanish wording that conflated Darwinian self-preservation with mere survival of the fittest was corrected.",
       "The eternal-recurrence description was changed from “reviving” the same life to the hypothesis that the identical sequence returns.",
-      "An unmatched attribution to Vattimo was removed; source-aligned reception, Apollonian/Dionysian, and major-works sections were added."
+      "An unmatched attribution to Vattimo was removed; source-aligned reception, Apollonian/Dionysian, and major-works sections were added.",
+      "French wording implying that enslaved-moral actors were simply “incapable of acting” was corrected to inability to retaliate directly.",
+      "The eternal-recurrence paragraph now describes the same life returning identically, rather than a person wanting to relive every second.",
+      "An unsupported attribution of anti-fascist denunciation to Deleuze and Foucault was removed; omitted artistic and major-works chapters were added.",
+      "A French agreement error in the Mermaid label “fausses idoles” was corrected."
     ],
     "translations": {
       "ar": "unreviewed",
       "de": "scope_incomplete",
       "en": "scope_incomplete",
       "es": "scope_incomplete",
-      "fr": "unreviewed",
+      "fr": "scope_incomplete",
       "hi": "unreviewed",
       "id": "unreviewed",
       "ko": "unreviewed",
@@ -44,14 +48,16 @@
     "Corrected three German semantic distortions and added German sections corresponding to source chapters 7 and 8.",
     "Separated German reception history and contemporary relevance into chapters 9 and 10.",
     "Corrected Spanish semantic distortions around will to power and eternal recurrence.",
-    "Added Spanish sections corresponding to source chapters 7 and 8 and aligned reception/contemporary topics with chapters 9 and 10."
+    "Added Spanish sections corresponding to source chapters 7 and 8 and aligned reception/contemporary topics with chapters 9 and 10.",
+    "Corrected French meaning and grammar issues and added sections corresponding to source chapters 7 and 8.",
+    "Aligned French reception and contemporary discussion with source chapters 9 and 10."
   ],
   "build": {
     "command": "hugo --contentDir .tmp/nietzsche-review-20261217/content --destination .tmp/nietzsche-review-20261217/public --minify",
     "hugoVersion": "v0.139.0 extended",
     "exitCode": 0,
     "generatedTranslatedArticlePages": 12,
-    "renderedChecks": "English, German, and Spanish article pages were generated. Each includes its corrected or added material and aligned chapter structure.",
+    "renderedChecks": "English, German, Spanish, and French output pages were verified for their new sections and corrected wording.",
     "limitations": [
       "Japanese output uses the unprefixed route; 12 translated routes were generated.",
       "Article-only build warns about absent search/archive/JSON home layouts.",
@@ -73,6 +79,7 @@
     "Run cumulative/full-site integration build and post-publication checks.",
     "Obtain native-language editor review where available.",
     "Complete a full sentence-level comparison of the German edition and verify the Mermaid diagram.",
-    "Complete a full sentence-level comparison of the Spanish edition and verify its Mermaid diagram."
+    "Complete a full sentence-level comparison of the Spanish edition and verify its Mermaid diagram.",
+    "Complete a full sentence-level comparison of the French edition and verify its Mermaid diagram."
   ]
 }
