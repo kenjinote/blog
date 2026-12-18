@@ -32060,7 +32060,17 @@
       "translationHash": "02994e8cf753e262db74f6d947797dd97db1d8048531913632eb2976c1066219",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/fuzzing-coverage-guided-mutation-afl-sanitizers-vulnerability-discovery/review.json",
-      "evidenceHash": "5cfbb6739acc537e903e91a6973c651733b85944eb5e71f0743ff6cdbd05637c",
+      "evidenceHash": "5cfbb6739acc537e903e91a6973c651733b85944eb5e71f0743ff6cdbd05637c"
+    },
+    "post/fuzzing-coverage-guided-mutation-afl-sanitizers-vulnerability-discovery/index.zh-tw.md": {
+      "source": "post/fuzzing-coverage-guided-mutation-afl-sanitizers-vulnerability-discovery/index.ja.md",
+      "reviewedAt": "2026-12-18",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "3784a2215646c2160e8a07dc14c12d5ac783ab93f837a38955a051450c216f38",
+      "translationHash": "c0f11fdc69cf76652fd7b1ed353493baeaec7ee2bfe86faace10c176f93724f5",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/fuzzing-coverage-guided-mutation-afl-sanitizers-vulnerability-discovery/review.json",
+      "evidenceHash": "411f677495d74a548cdb9dc9dfbc84584042f86395a2b8bcc60f3bd00054a84a",
       "scopeIncomplete": true
     }
   }
