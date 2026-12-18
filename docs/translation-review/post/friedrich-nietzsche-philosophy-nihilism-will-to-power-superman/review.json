@@ -302,6 +302,58 @@
           "No browser visual, assistive-technology, or deployed-page review was performed."
         ]
       }
+    },
+    "post/friedrich-nietzsche-philosophy-nihilism-will-to-power-superman/index.ar.md": {
+      "source": "post/friedrich-nietzsche-philosophy-nihilism-will-to-power-superman/index.ja.md",
+      "sourceHash": "1797146bb61bca62dc9be1c2638fd2a4e906141b71915422d1dcf73adc87d8bb",
+      "translationHash": "5c81a7053261df3ae92caf4c2cf900cb84f57dd33050aec30c87242d64e6f8ee",
+      "reviewedAt": "2026-12-17",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Targeted comparison corrected “two centuries” to the source’s two millennia, specified Nietzsche’s extraordinary professorship before a doctoral dissertation, narrowed the slave-morality wording from general inability to act to inability to retaliate directly, corrected the “no absolute facts” paraphrase to the source claim about facts and interpretations, and clarified eternal recurrence as the same life returning in the same sequence. Added omitted sections on the two artistic drives and major works, with aligned reception and contemporary chapters. This is not a full sentence-level review."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Arabic terms for master/slave morality, ضغينة / Ressentiment, الإرادة إلى القوة, المنظورية, النزعتين الأبولونية والديونيسية, مبدأ التفرّد, العود الأبدي, حب القدر, and الإنسان الأعلى; aligned description terminology with the body."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical expressions occur in this edition."
+        },
+        "code": {
+          "status": "checked",
+          "note": "The edition contains one Mermaid overview diagram and no executable code. The diagram was not changed; its syntax and rendered appearance were not validated."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "No Markdown links are present in this edition."
+        }
+      },
+      "summary": "Partial AI review. Corrected semantic and terminology issues, added Arabic sections corresponding to source chapters 7 and 8, and aligned reception and contemporary material with chapters 9 and 10. The Arabic edition remains scope-incomplete relative to the Japanese source.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native Arabic editor has signed off.",
+        "This was a targeted semantic and terminology pass, not a complete sentence-by-sentence comparison.",
+        "The Arabic edition still omits many source sub-sections, quotations, examples, and details.",
+        "Mermaid syntax, right-to-left rendering, and visual appearance were not checked in a browser.",
+        "No assistive-technology or deployed-page review has been performed."
+      ],
+      "sources": [
+        {
+          "title": "Nietzsche’s Aesthetics, Stanford Encyclopedia of Philosophy",
+          "url": "https://plato.stanford.edu/entries/nietzsche-aesthetics/"
+        },
+        {
+          "title": "Friedrich Nietzsche, Stanford Encyclopedia of Philosophy",
+          "url": "https://plato.stanford.edu/entries/nietzsche/"
+        },
+        {
+          "title": "Digital Critical Edition of Nietzsche’s Works and Letters, Nietzsche Source",
+          "url": "https://doc.nietzschesource.org/en/ekgwb"
+        }
+      ]
     }
   }
 }

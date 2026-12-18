@@ -28,10 +28,14 @@
       "Russian master morality had described the weak as “bad” without preserving that this is secondary and non-vindictive; corrected.",
       "Russian “incapable of acting” wording was narrowed to the source meaning that the oppressed cannot retaliate directly.",
       "Russian will-to-power and eternal-recurrence summaries were clarified to avoid conflating power with mere survival and recurrence with a vague repeated life.",
-      "Added Russian sections on the two artistic drives and eight works; separated reception history and contemporary relevance."
+      "Added Russian sections on the two artistic drives and eight works; separated reception history and contemporary relevance.",
+      "Arabic introduction said two centuries instead of the source’s two millennia; corrected.",
+      "Arabic biography now specifies the extraordinary professorship and absence of a submitted doctoral dissertation.",
+      "Arabic master/slave morality wording now preserves the secondary, non-vindictive master distinction and the slaves’ inability to retaliate directly.",
+      "Arabic perspectivism and eternal-recurrence explanations now preserve the source concepts more precisely; added artistic-drive and major-works chapters."
     ],
     "translations": {
-      "ar": "unreviewed",
+      "ar": "scope_incomplete",
       "de": "scope_incomplete",
       "en": "scope_incomplete",
       "es": "scope_incomplete",
@@ -56,14 +60,16 @@
     "Corrected French meaning and grammar issues and added sections corresponding to source chapters 7 and 8.",
     "Aligned French reception and contemporary discussion with source chapters 9 and 10.",
     "Corrected Russian semantic and terminology issues, including the aphorism number/title spelling.",
-    "Added Russian coverage corresponding to source chapters 7 and 8 and aligned chapters 9 and 10."
+    "Added Russian coverage corresponding to source chapters 7 and 8 and aligned chapters 9 and 10.",
+    "Corrected Arabic factual/semantic and terminology issues, including the professorship, moral distinctions, perspectivism, and eternal recurrence.",
+    "Added Arabic coverage corresponding to source chapters 7 and 8 and aligned chapters 9 and 10."
   ],
   "build": {
     "command": "hugo --contentDir .tmp/nietzsche-review-20261217/content --destination .tmp/nietzsche-review-20261217/public --minify",
     "hugoVersion": "v0.139.0 extended",
     "exitCode": 0,
     "generatedTranslatedArticlePages": 12,
-    "renderedChecks": "English, German, Spanish, French, and Russian output pages were verified for their added sections and corrected wording.",
+    "renderedChecks": "English, German, Spanish, French, Russian, and Arabic output pages were generated; Arabic output contains its new sections and corrected wording.",
     "limitations": [
       "Japanese output uses the unprefixed route; 12 translated routes were generated.",
       "Article-only build warns about absent search/archive/JSON home layouts.",
@@ -87,6 +93,7 @@
     "Complete a full sentence-level comparison of the German edition and verify the Mermaid diagram.",
     "Complete a full sentence-level comparison of the Spanish edition and verify its Mermaid diagram.",
     "Complete a full sentence-level comparison of the French edition and verify its Mermaid diagram.",
-    "Complete a full sentence-level comparison of the Russian edition and verify its Mermaid diagram."
+    "Complete a full sentence-level comparison of the Russian edition and verify its Mermaid diagram.",
+    "Complete a full sentence-level comparison of the Arabic edition and verify Arabic right-to-left and Mermaid rendering."
   ]
 }
