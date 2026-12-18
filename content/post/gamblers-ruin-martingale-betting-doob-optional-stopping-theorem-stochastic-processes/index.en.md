@@ -326,8 +326,8 @@ In their 1965 monograph *How to Gamble If You Must: Inequalities for Stochastic 
 
 So far we have analyzed doubling bets (Chapter 1) and constant bets (Chapters 2–3). But what if a gambler uses a complex, path-dependent betting rule $H_t$—such as the Fibonacci progression, the Labouchère cancellation system, D'Alembert's system, or a neural network that adjusts bet sizes based on the last 50 outcomes?
 
-To prove once and for all that <strong>no dynamic betting system can ever turn a fair or subfair game into a winning one</strong>, 20th-century mathematicians <strong>Jean Ville (1939)</strong>, <strong>Paul Lévy (1934–1937)</strong>, and <strong>Joseph Leo Doob (1940–1953)</strong> forged the modern measure-theoretic theory of <strong>Martingales</strong>.
-In a delightful stroke of historical irony, Ville and Doob named the mathematical concept of a "fair stochastic process" a <strong>martingale</strong> specifically because their theorems proved the futility of the 18th-century martingale betting strategy!
+The modern measure-theoretic theory of <strong>martingales</strong>, developed through the work of <strong>Jean Ville</strong>, <strong>Paul Lévy</strong>, and <strong>Joseph Leo Doob</strong>, provides a precise framework for analyzing this question. Under suitable integrability conditions, it shows that bounded predictable betting strategies cannot raise expected wealth at a fixed time in a fair game, or in a game unfavorable to the player.
+The history of the term is more nuanced than that familiar anecdote suggests. Ville used "martingale" for betting capital processes in his 1939 book. Doob called a related condition "property E" in his 1940 paper, and later adopted Ville's term as he developed the theory systematically. It is therefore inaccurate to say that Ville and Doob coined the name specifically to announce that doubling systems cannot beat a fair game. Here, "Martingale betting system" refers to the historical staking strategy, while "martingale" refers to the stochastic process.
 
 ### 4.2 Filtrations, Martingales, Submartingales, and Supermartingales
 
@@ -359,14 +359,14 @@ $$\mathbb{E}[M_t] = \mathbb{E}[M_0] \qquad (\forall t \ge 0)$$
 
 Suppose $\{M_t\}_{t \ge 0}$ represents the cumulative payoff of a unit-stake game, and a gambler dynamically varies their bet size $H_k$ on round $k$. Because the gambler cannot see into the future, the wager $H_k$ placed on round $k$ must be determined solely by the history observed up to round $k - 1$:
 
-$$H_k \in \mathcal{F}_{k-1} \qquad (\forall k \ge 1)$$
+$$H_k\text{ is }\mathcal{F}_{k-1}\text{-measurable} \qquad (\forall k \ge 1)$$
 
 Such a sequence $\{H_k\}_{k \ge 1}$ is called a <strong>predictable (or previsible) process</strong>. The gambler's wealth $W_n$ at time $n$ starting from initial wealth $W_0$ is given by the <strong>Martingale Transform (Discrete Stochastic Integral)</strong>:
 
 $$W_n = W_0 + (H \cdot M)_n = W_0 + \sum_{k=1}^n H_k (M_k - M_{k-1})$$
 
 > <strong>Theorem (Conservation of Fairness Under Predictable Betting Strategies)</strong>:
-> Let $\{H_k\}_{k \ge 1}$ be a bounded predictable process ($H_k \in \mathcal{F}_{k-1}$).
+> Let $\{H_k\}_{k \ge 1}$ be a bounded predictable process ($H_k$ is $\mathcal{F}_{k-1}$-measurable).
 > 1. If $\{M_t\}$ is a martingale, then the transformed wealth process $W_n = W_0 + (H \cdot M)_n$ is also a <strong>martingale</strong>, so $\mathbb{E}[W_n] = W_0$ for all $n \ge 0$.
 > 2. If $\{M_t\}$ is a supermartingale (subfair casino game) and the gambler can only place non-negative bets ($H_k \ge 0$), then $W_n$ is also a <strong>supermartingale</strong>, so $\mathbb{E}[W_n] \le W_0$ for all $n \ge 0$.
 
@@ -376,7 +376,7 @@ $$\mathbb{E}[W_n - W_{n-1} \mid \mathcal{F}_{n-1}] = \mathbb{E}[H_n (M_n - M_{n-
 
 If $\{M_t\}$ is a martingale, $\mathbb{E}[M_n - M_{n-1} \mid \mathcal{F}_{n-1}] = 0$, so $\mathbb{E}[W_n \mid \mathcal{F}_{n-1}] = W_{n-1}$. If $\{M_t\}$ is a supermartingale and $H_n \ge 0$, the product is $\le 0$, so $\mathbb{E}[W_n \mid \mathcal{F}_{n-1}] \le W_{n-1}$. $\blacksquare$
 
-This three-line proof is the mathematical death knell for every betting progression ever invented: <strong>multiplying a zero-expectation increment by any history-dependent bet size $H_n \in \mathcal{F}_{n-1}$ still yields zero conditional expectation.</strong>
+This proof shows that a bounded predictable strategy cannot improve expected wealth at a fixed time under the stated assumptions. It does not give an unconditional result for unbounded stakes or arbitrary stopping times; those cases require separate integrability and stopping conditions.
 
 ---
 

@@ -6,7 +6,7 @@
   "status": "partial_review_incomplete_scope",
   "source": {
     "file": "post/gamblers-ruin-martingale-betting-doob-optional-stopping-theorem-stochastic-processes/index.ja.md",
-    "hash": "8d96e89bdb37adde07f9ba9eea1ab6bc261a1d0f7b71ea877c975cf801c7ec41"
+    "hash": "33f4a1d707c133135399f857f1cb642a75b75ed2ad81f339e00a21c5212bc641"
   },
   "structuralAudit": {
     "method": "Compared top-level Markdown headings and Chapter 1 display-equation counts; this is a coverage screen, not a full translation review.",
@@ -41,8 +41,8 @@
         "The reported 10-loss expected waiting time was corrected from roughly 15 hours to about 32 hours at 50 spins/hour.",
         "Chapter 1 equations match exactly between Japanese and English."
       ],
-      "sourceHash": "8d96e89bdb37adde07f9ba9eea1ab6bc261a1d0f7b71ea877c975cf801c7ec41",
-      "translationHash": "20b0c9ad27e07ae74df34f45ba3f51ae5cca2670ba33561327348754fc6d3e7c"
+      "sourceHash": "33f4a1d707c133135399f857f1cb642a75b75ed2ad81f339e00a21c5212bc641",
+      "translationHash": "d5b8f9dbe43f8d025c16eaa3808742cf8a0ca69e8c5bcb90be9f69668b5207e9"
     },
     "chapter2_en": {
       "reviewedAt": "2026-12-19",
@@ -53,8 +53,8 @@
         "The equations and probability conclusions agree. English uses a more compact display for the geometric-difference recurrence and omits an intermediate displayed substitution that is stated in prose; this does not change the derivation or result.",
         "The historical summary is shorter in English (it does not name Carcavi), but it retains the 1656 transmission date and does not reverse the source's chronology."
       ],
-      "sourceHash": "8d96e89bdb37adde07f9ba9eea1ab6bc261a1d0f7b71ea877c975cf801c7ec41",
-      "translationHash": "20b0c9ad27e07ae74df34f45ba3f51ae5cca2670ba33561327348754fc6d3e7c",
+      "sourceHash": "33f4a1d707c133135399f857f1cb642a75b75ed2ad81f339e00a21c5212bc641",
+      "translationHash": "d5b8f9dbe43f8d025c16eaa3808742cf8a0ca69e8c5bcb90be9f69668b5207e9",
       "mathCheck": "Compared the 14 English display-math blocks with the corresponding Japanese derivation; equations and conclusions agree, with extra explanatory displays in Japanese.",
       "links": "No links in Chapter 2; citations and references later in the article are not yet reviewed."
     },
@@ -67,7 +67,7 @@
         "The diagram incorrectly implied that failure to meet all three sufficient OST conditions entails failure of expectation preservation. The three conditions are sufficient, not necessary; when none applies, those conditions alone do not decide whether expectations agree.",
         "The prose now limits the conclusion to what the sufficient conditions guarantee and notes uniform integrability as a general sufficient criterion."
       ],
-      "sourceHash": "8d96e89bdb37adde07f9ba9eea1ab6bc261a1d0f7b71ea877c975cf801c7ec41",
+      "sourceHash": "33f4a1d707c133135399f857f1cb642a75b75ed2ad81f339e00a21c5212bc641",
       "translationHash": "14617d893edc06ea767cc6b3e33fbd6f5ee452ba3946dcfaf48109894e4f6b087",
       "build": "Article-only Hugo v0.139.0 build succeeded and generated the Spanish route; article scope remains incomplete."
     },
@@ -82,12 +82,30 @@
         "Removed an unsupported claim about casino hospitality being designed to induce timid play.",
         "Corrected European-roulette calculations: (19/18)^100 ≈ 222.900, success ≈ 0.4466%, and the $5-unit table value ≈ 25.325%. The recalculated $0.50-unit values are also recorded accurately."
       ],
-      "sourceHash": "8d96e89bdb37adde07f9ba9eea1ab6bc261a1d0f7b71ea877c975cf801c7ec41",
-      "translationHash": "20b0c9ad27e07ae74df34f45ba3f51ae5cca2670ba33561327348754fc6d3e7c",
+      "sourceHash": "33f4a1d707c133135399f857f1cb642a75b75ed2ad81f339e00a21c5212bc641",
+      "translationHash": "d5b8f9dbe43f8d025c16eaa3808742cf8a0ca69e8c5bcb90be9f69668b5207e9",
       "mathCheck": "Independently recalculated (19/18)^k and (10/9)^100, bold-play probabilities, and success/ruin percentages with Python; display values now agree after rounding.",
       "links": "No hyperlinks in Chapter 3; the cited Dubins–Savage result was checked against academic sources. Later references remain unaudited.",
       "referencesChecked": [
         "Heath, Pruitt, and Sudderth, ‘Subfair red-and-black with a limit,’ Proceedings of the American Mathematical Society 35 (1972), pp. 555–560. This counterexample motivates limiting the Bold Play claim to the classic model without house-imposed limits. https://scispace.com/pdf/subfair-red-and-black-with-a-limit-45sto1m0cy.pdf"
+      ]
+    },
+    "chapter4_en": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "English Chapter 4 compared sentence by sentence with Japanese, including the historical note, filtration definitions, martingale classes, predictable betting strategies, martingale-transform theorem, and proof.",
+      "findings": [
+        "Removed the unsupported story that Ville and Doob named martingales specifically to show that doubling systems fail. Clarified Ville’s 1939 terminology, Doob’s 1940 “property E”, and Doob’s later adoption of Ville’s term.",
+        "Changed the condition on H_k from the inaccurate set-membership notation H_k ∈ F_(k−1) to measurability with respect to that sigma-algebra.",
+        "Limited the theorem’s conclusion to bounded predictable strategies at fixed times under the stated assumptions; arbitrary unbounded stakes and stopping times need additional conditions."
+      ],
+      "sourceHash": "33f4a1d707c133135399f857f1cb642a75b75ed2ad81f339e00a21c5212bc641",
+      "translationHash": "d5b8f9dbe43f8d025c16eaa3808742cf8a0ca69e8c5bcb90be9f69668b5207e9",
+      "mathematics": "Reviewed definitions and discrete transform equations; the English formulas match the Japanese exposition. Boundedness/integrability conditions are now stated with the conclusion.",
+      "referencesChecked": [
+        "Jean Ville, Étude critique de la notion de collectif (1939), digitized thesis record: https://www.numdam.org/item/THESE_1939__218__1_0/",
+        "Joseph L. Doob obituary, Annals of Probability (2003), records “property E” in 1940 and Doob’s later return to Ville’s term: https://www.cambridge.org/core/services/aop-cambridge-core/content/view/2ED62E40A8D6E6F714AD8C76BEE00892/S002190020000019Xa.pdf"
       ]
     }
   },
@@ -143,7 +161,7 @@
     "hugoVersion": "v0.139.0 extended",
     "exitCode": 0,
     "generatedArticlePages": 13,
-    "renderedChecks": "All 13 localized routes generated; corrected ten-loss estimate and Chapter 3 roulette values appear in Japanese and English HTML. Stale European-roulette values are absent from both source files.",
+    "renderedChecks": "All 13 localized routes generated; corrected ten-loss estimate, Chapter 3 roulette values, and Chapter 4 history/notation corrections appear in Japanese and English HTML. Stale roulette values and the incorrect naming anecdote are absent.",
     "warnings": [
       "Article-only build warns about missing search, archives and JSON home layouts.",
       "Portuguese theme translation warnings remain.",
@@ -159,7 +177,7 @@
     "postPublicationChecks": "Pending integration into publication branch, deployment, and deployed-page verification."
   },
   "remaining": [
-    "Complete English Chapters 4–7 sentence-level review.",
+    "Complete English Chapters 5–7 sentence-level review.",
     "Expand and review the missing Chapters 4–7 in each of the 11 non-English translations.",
     "Review all formulas, examples, diagrams, terminology, and links in every edition.",
     "Run full-site integration and post-publication checks."
