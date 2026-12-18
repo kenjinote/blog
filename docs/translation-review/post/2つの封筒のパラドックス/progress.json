@@ -16,10 +16,11 @@
       "en": 9,
       "zh-cn": 9,
       "zh-tw": 9,
-      "fr": 9
+      "fr": 9,
+      "es": 9
     },
     "findings": [
-      "All 12 translations have nine top-level sections; English, Simplified Chinese, Traditional Chinese, and French have been reviewed in this pass. The other eight translations remain unreviewed."
+      "All 12 translations have nine top-level sections; English, Simplified Chinese, Traditional Chinese, French, and Spanish have been reviewed in this pass. The other seven translations remain unreviewed."
     ]
   },
   "sectionReviews": {
@@ -310,6 +311,78 @@
       "scope": "Section 9 vérifiée : rapports d’échange réciproques et dépendants, retour à l’enveloppe initiale, changement d’information et limites des conclusions décisionnelles.",
       "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
       "translationHash": "5b647de1a4fa97eb51cc13dd6f5178f32f6ee4ad5b2b141d23f76b022d950b54"
+    },
+    "section1_es": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "Sección española 1 comparada con japonés: modelo de elección, selección justa e independiente, realizaciones finitas y distinción entre importe realizado y esperanza finita.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "4b113e688b49d2f21fa5d9253ef01f22119b3f8540c43e77bd1b83ab02446a9f"
+    },
+    "section2_es": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "Sección 2 comprobada: cálculo tentador del 25 %, equiprobabilidad posterior injustificada, diagrama circular y error de condicionamiento.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "4b113e688b49d2f21fa5d9253ef01f22119b3f8540c43e77bd1b83ab02446a9f"
+    },
+    "section3_es": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "Sección 3 comprobada: simetría antes de abrir, igualdad de distribuciones de X/Y, consecuencia de esperanza finita y límite al restar infinitos.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "4b113e688b49d2f21fa5d9253ef01f22119b3f8540c43e77bd1b83ab02446a9f"
+    },
+    "section4_es": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "Sección 4 comprobada con Bayes: prior discreto, fórmula q(x), ganancia condicional, soporte y denominador positivo.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "4b113e688b49d2f21fa5d9253ef01f22119b3f8540c43e77bd1b83ab02446a9f"
+    },
+    "section5_es": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "Sección 5 comprobada: prior 5 000/10 000 yenes, probabilidades condicionales, media 12 500, distribución global, ganancia media cero y contraejemplo de presupuesto finito.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "4b113e688b49d2f21fa5d9253ef01f22119b3f8540c43e77bd1b83ab02446a9f"
+    },
+    "section6_es": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "Sección 6 comprobada: integrabilidad de g(X) con esperanza finita, ley de esperanza total y ganancia media cero; las notas MIT respaldan las condiciones.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "4b113e688b49d2f21fa5d9253ef01f22119b3f8540c43e77bd1b83ab02446a9f"
+    },
+    "section7_es": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "Sección 7 comparada con Broome: prior geométrico propio normalizado, esperanza infinita, posterior 2/5, ganancia positiva en todo el soporte, partes positiva/negativa infinitas y diferencia con signo indefinida.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "4b113e688b49d2f21fa5d9253ef01f22119b3f8540c43e77bd1b83ab02446a9f"
+    },
+    "section8_es": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "Sección 8 comparada con la derivación de Broome: factor de cambio de variable, fórmula de densidad condicional, normalización/media infinita y q(x)>1/3.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "4b113e688b49d2f21fa5d9253ef01f22119b3f8540c43e77bd1b83ab02446a9f"
+    },
+    "section9_es": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "Sección 9 comprobada: cocientes recíprocos dependientes, vuelta al sobre inicial, cambio de información y límites de la conclusión decisional.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "4b113e688b49d2f21fa5d9253ef01f22119b3f8540c43e77bd1b83ab02446a9f"
     }
   },
   "translations": {
@@ -328,6 +401,10 @@
     "post/2つの封筒のパラドックス/index.fr.md": {
       "status": "scope_incomplete",
       "note": "Sections 1–9 in French compared one by one with Japanese. Eight other translations remain unreviewed; article-only build passed. No native-editor sign-off, visual browser review, full-site build, or deployment check."
+    },
+    "post/2つの封筒のパラドックス/index.es.md": {
+      "status": "scope_incomplete",
+      "note": "Las nueve secciones en español se compararon con el original japonés. Las otras siete traducciones siguen sin revisar; la compilación del artículo aislado pasó. Sin revisión nativa, inspección visual en navegador, compilación completa ni comprobación de publicación."
     }
   },
   "build": {

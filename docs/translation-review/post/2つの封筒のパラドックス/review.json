@@ -180,6 +180,51 @@
         "Internal French Bayes theorem: https://kenji.blog/fr/p/bayes-theorem/",
         "Internal French St. Petersburg paradox: https://kenji.blog/fr/p/st-petersburg-paradox/"
       ]
+    },
+    "post/2つの封筒のパラドックス/index.es.md": {
+      "source": "post/2つの封筒のパラドックス/index.md",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "4b113e688b49d2f21fa5d9253ef01f22119b3f8540c43e77bd1b83ab02446a9f",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all nine Spanish sections with Japanese. The conditional-probability models, finite/infinite expectation distinction, continuous example, and decision caveats agree. Seven other translations remain unreviewed."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Spanish terminology for distribución a priori, esperanza condicional, soporte, integrabilidad, partes positiva/negativa, densidad continua, and cociente de intercambio."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Recalculated q(x), conditional expectation 12,500 yen, zero unconditional gain, normalized geometric prior/infinite mean, 2/5 posterior and 11x/10 result, infinite signed parts, and density change-of-variables factor."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code. Both Mermaid diagrams checked against the article and generated HTML; no browser visual rendering."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked Broome’s Oxford-hosted article, MIT recitation on total expectation, Berkeley measure-theory page, and live localized Spanish Bayes/St. Petersburg internal links. Deployed links remain unchecked."
+        }
+      },
+      "summary": "AI review of all nine Spanish sections against Japanese. No translation defect requiring a text edit was found. Rechecked Bayes calculations, infinite-mean examples, diagrams, and links. Scope remains incomplete pending seven other translations and publication-level checks.",
+      "limitations": [
+        "AI reviewer; no native Spanish editor sign-off.",
+        "Mermaid diagrams checked statically and in generated HTML, not visually in a browser.",
+        "No full-site build, accessibility review, or deployed-page check.",
+        "The other seven translations remain unreviewed."
+      ],
+      "referencesChecked": [
+        "John Broome, “The Two-Envelope Paradox,” Analysis 55(1), 1995, pp. 6–11: https://users.ox.ac.uk/~sfop0060/pdf/Two%20envelope%20paradox.pdf",
+        "MIT 6.436J/15.085J, Recitation 3, total expectation: https://ocw.mit.edu/courses/6-436j-fundamentals-of-probability-fall-2018/c1ab69cb198badcebee42d5880784439_MIT6_436JF18_rec3.pdf",
+        "Will Fithian, Measure Theory Basics: https://www.stat.berkeley.edu/~wfithian/courses/stat210a/measure-theory-basics.html",
+        "Internal Spanish Bayes theorem: https://kenji.blog/es/p/bayes-theorem/",
+        "Internal Spanish St. Petersburg paradox: https://kenji.blog/es/p/st-petersburg-paradox/"
+      ]
     }
   }
 }
