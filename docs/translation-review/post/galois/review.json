@@ -671,38 +671,38 @@
     "post/galois/index.ru.md": {
       "source": "post/galois/index.md",
       "sourceHash": "d11713e6a131913d3d536372bfeb5c0ac64071b0c45e243765d535c419c37d25",
-      "translationHash": "8958b2f396a8948d49fafc93bc2cc9108e49281b2878ae5a88b42aa26d315fcd",
+      "translationHash": "b255f45e1cd9cf552b23e8b9c5c6a1bafdca5b63f0b53e0a9b3788b50a961b72",
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "При целевом сопоставлении японского оригинала и русского перевода исправлены хронология экзаменов, обстоятельства смерти отца, история представления работ, неопределенность обстоятельств дуэли, рассказ о записи на полях, анекдот о последних словах и границы утверждения об общем многочлене. Весь текст еще не сопоставлен предложение за предложением."
+          "note": "Completed a sentence-by-sentence comparison of all 44 Markdown body blocks with the Japanese source. Corrected the exam chronology and father-death context, Academy submission and review history, duel participants and uncertainty, manuscript-margin legend, and final-words anecdote."
         },
         "terminology": {
           "status": "checked",
-          "note": "Проверена терминология для разрешимости в радикалах, полей характеристики ноль, поля разложения, конечного расширения Галуа, соответствия Галуа и общего многочлена; остальные разделы еще требуют проверки."
+          "note": "Checked Russian mathematical and historical terminology throughout, including fields, groups, Galois correspondence, splitting fields, finite Galois extensions, radical solvability, and general polynomials."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Проверены критерий разрешимости в характеристике ноль, соответствие Галуа для конечного расширения с Gal(L/M), различие общего многочлена и конкретного многочлена, а также неразрешимость S5."
+          "note": "Compared all mathematical explanations and formulas with the source; checked finite Galois correspondence with Gal(L/M) and reversed inclusion, the characteristic-zero criterion, and the generic S_n versus specific-polynomial subgroup distinction."
         },
         "code": {
-          "status": "not_applicable",
-          "note": "No executable code appears. The Mermaid correspondence diagram is present but has not been parsed or visually rendered."
+          "status": "checked",
+          "note": "There is no executable source code. Compared Mermaid diagram text, nodes, and arrow relationships with the Japanese source; Hugo generated the page, but the diagram was not independently rendered."
         },
         "links": {
           "status": "checked",
-          "note": "В целевом Hugo-build сгенерированы семь русских ссылок на страницы Галуа, теории Галуа, Лежандра, Коши, Абеля, Лиувилля и групп/колец/полей. Общие ссылки /author/ и /ru/privacy/ и внешние URL не проверялись."
+          "note": "Audited all article links. The seven unique Russian routes for Galois, Galois theory, Legendre, Cauchy, Abel, Liouville, and groups/rings/fields were generated in the targeted Hugo build. Site-wide navigation and external URLs were outside this check."
         }
       },
-      "summary": "Частичная проверка ИИ. В японском оригинале и русском переводе исправлены проверенные исторические преувеличения и основные математические условия; также сгенерированы основные связанные страницы на русском. Полная проверка перевода не завершена.",
+      "summary": "Full AI sentence-by-sentence comparison of the Russian translation with the Japanese source across all 44 Markdown body blocks. Corrected historical wording, checked mathematical terminology and scope, compared diagram structure, and verified all linked article routes in a targeted Hugo build.",
       "limitations": [
-        "Проверяющий — Codex (ИИ); носитель русского языка не подтверждал текст.",
-        "Проверены только отдельные фрагменты; полное сопоставление статьи предложение за предложением не выполнено.",
-        "Другие исторические детали и внешние URL не проверялись.",
-        "Диаграмма Mermaid не была разобрана или визуально отрисована; полная сборка сайта и проверка опубликованных страниц не выполнялись."
+        "Reviewer was Codex (AI); no native Russian editor has signed off.",
+        "Historical claims outside corrected passages were checked for translation fidelity but not all independently re-researched.",
+        "The Mermaid diagram was compared structurally but not rendered by a Mermaid renderer.",
+        "No full-site build or deployed-page review was performed; site-wide navigation and external links were outside the targeted route check."
       ],
       "sources": [
         {
@@ -735,10 +735,10 @@
           "/ru/p/liouville/",
           "/ru/p/groups-rings-and-fields/"
         ],
-        "renderedChecks": "Статья о Галуа и все семь связанных русских страниц сгенерированы. Сборка завершилась; отсутствующие макеты в ограниченной сборке и непереведенные строки интерфейса на португальском вызвали предупреждения.",
+        "renderedChecks": "All seven unique linked Russian article routes were generated. Rendered Galois HTML contains the complete Legendre passage, the corrected duel participant, finite inclusion-reversing correspondence, and revised 1831 manuscript chronology.",
         "warnings": [
-          "В сборке только выбранных статей отсутствуют макеты search/archive/JSON и некоторые строки интерфейса на португальском.",
-          "Общие маршруты /author/ и /ru/privacy/ не входили в ограниченную сборку. Визуальная проверка Mermaid, полная сборка и проверка опубликованной версии не выполнялись."
+          "Article-only build warns about absent search/archive/JSON home layouts and untranslated Portuguese UI strings.",
+          "Site-wide routes were outside the targeted bundle. The Mermaid diagram was not independently rendered; no full-site or deployed-page review was performed."
         ]
       }
     },
