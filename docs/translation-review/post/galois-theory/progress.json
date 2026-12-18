@@ -107,6 +107,20 @@
         "code": "not_applicable",
         "links": "targeted_checked"
       }
+    },
+    "post/galois-theory/index.pt.md": {
+      "reviewedAt": "2026-12-18",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "39f1f48c68650dd092329dd28b0cb7b9b4166b3f46fad4557356f2e29e21a540",
+      "translationHash": "b0f3582d7fc36b560e1fb5f37744cfa006764cec13a940388e5f2e04a0c99a8c",
+      "status": "scope_incomplete",
+      "checks": {
+        "meaning": "targeted_checked",
+        "terminology": "targeted_checked",
+        "mathematics": "targeted_checked",
+        "code": "not_applicable",
+        "links": "targeted_checked"
+      }
     }
   },
   "findings": [
@@ -120,7 +134,8 @@
     "French edition corrected the general-versus-specific polynomial distinction, subnormal-series definition, finite Galois correspondence, and finite-field applications; relevant French links were added.",
     "Hindi edition corrected the quadratic-formula condition, solvable-group definition, finite Galois correspondence, general-versus-specific polynomial distinction, and finite-field application wording; principal Hindi routes were checked.",
     "Indonesian edition corrected the quadratic-formula condition, solvable-group definition, finite Galois correspondence, general-versus-specific polynomial distinction, and finite-field application wording; principal Indonesian routes were checked.",
-    "Korean edition corrected the quadratic-formula condition, solvable-group definition, finite Galois correspondence, general-versus-specific polynomial distinction, and finite-field application wording; retained Galois and Liouville routes were checked."
+    "Korean edition corrected the quadratic-formula condition, solvable-group definition, finite Galois correspondence, general-versus-specific polynomial distinction, and finite-field application wording; retained Galois and Liouville routes were checked.",
+    "Portuguese edition corrected the quadratic-formula condition, solvable-group definition, finite Galois correspondence, general-versus-specific polynomial distinction, and finite-field application wording; principal Portuguese routes were checked."
   ],
   "integration": {
     "status": "workspace_changes_pending_commit_and_push"
@@ -139,11 +154,11 @@
     "Complete sentence-by-sentence French comparison, verify remaining historical claims and mathematics, and obtain native French proofreading.",
     "Complete sentence-by-sentence Hindi comparison, verify remaining historical claims and mathematics, and obtain native Hindi proofreading.",
     "Complete sentence-by-sentence Indonesian comparison, verify remaining historical claims and mathematics, and obtain native Indonesian proofreading.",
-    "Complete sentence-by-sentence Korean comparison, verify remaining historical claims and mathematics, and obtain native Korean proofreading."
+    "Complete sentence-by-sentence Korean comparison, verify remaining historical claims and mathematics, and obtain native Korean proofreading.",
+    "Complete sentence-by-sentence Portuguese comparison, verify remaining historical claims and mathematics, and obtain native Portuguese proofreading."
   ],
   "remainingLanguages": [
     "es",
-    "pt",
     "ru",
     "zh-cn",
     "zh-tw"
