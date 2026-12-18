@@ -79,38 +79,38 @@
     "post/galois/index.en.md": {
       "source": "post/galois/index.md",
       "sourceHash": "d11713e6a131913d3d536372bfeb5c0ac64071b0c45e243765d535c419c37d25",
-      "translationHash": "7edf2937969d62485e5f53abd3d9fb74fc7bcb09f174df21b1586079635f3134",
+      "translationHash": "bac712f4e97d616ea4d1c16b68d64280f67bb6e8e7446ce8ad83824160c686d6",
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Targeted Japanese-to-English comparison corrected the exam chronology, father’s death context, paper-submission history, duel uncertainty, manuscript-margin legend, general-equation scope, and mathematical conditions. This is not yet a sentence-by-sentence review of the entire article."
+          "note": "Completed a sentence-by-sentence comparison of all 44 Markdown blocks against the Japanese source. Corrected the opening chronology, father’s death context, Academy submission account, duel uncertainty, and wording around the final-words anecdote. The translation now follows the source throughout."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked revised English terminology for solvability by radicals, characteristic-zero fields, splitting fields, finite Galois extensions, Galois correspondence, and the generic-polynomial distinction; other sections remain unchecked."
+          "note": "Checked terminology throughout the English article, including fields, groups, intermediate and splitting fields, finite Galois extensions, solvability by radicals, characteristic zero, general polynomials, and proper subgroups."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Checked the characteristic-zero solvability criterion, finite Galois correspondence with Gal(L/M), generic degree-n polynomial with independent coefficients versus specific polynomials, and A_n non-abelian simplicity for n >= 5 against university notes."
+          "note": "Compared every mathematical explanation and formula with the Japanese source; verified the finite Galois correspondence using Gal(L/M), the characteristic-zero radical criterion, and the distinction between the generic polynomial group S_n and a specific polynomial’s subgroup."
         },
         "code": {
-          "status": "not_applicable",
-          "note": "No executable code appears. The Mermaid correspondence diagram is present but has not been parsed or visually rendered."
+          "status": "checked",
+          "note": "The article contains no executable source code. Compared the Mermaid flowchart text and node/arrow relationships against the Japanese source; Hugo parsed and generated the page, but the Mermaid diagram was not independently rendered."
         },
         "links": {
           "status": "checked",
-          "note": "Checked seven unique English article links to Galois, Galois theory, Legendre, Cauchy, Abel, Liouville, and groups/rings/fields; each route was generated in the targeted Hugo build. Site-wide /author/ and /en/privacy/ links and external URLs were not audited."
+          "note": "Audited every article link: seven unique English article routes (Galois, Galois theory, Legendre, Cauchy, Abel, Liouville, and groups/rings/fields) were generated in the targeted Hugo build. The article contains no links to external hosts."
         }
       },
-      "summary": "Partial AI review. Corrected verified historical overstatements and key mathematical conditions in the Japanese source and English edition, and checked principal English article links. The English edition remains scope-incomplete.",
+      "summary": "Full AI sentence-by-sentence comparison of the English translation with the Japanese source, covering all 44 Markdown blocks. Verified and corrected historical wording and mathematical scope, checked diagram structure and all article links, and confirmed the targeted Hugo output.",
       "limitations": [
         "Reviewer was Codex (AI); no native English editor has signed off.",
-        "Targeted passages only; a full sentence-by-sentence comparison of the whole article remains.",
-        "Other historical details and external URLs remain unverified.",
-        "The Mermaid diagram was not parsed or visually rendered; no full-site or deployed-page review was performed."
+        "Historical claims outside the corrected passages were checked for faithful translation but not all independently re-researched.",
+        "The Mermaid diagram was compared structurally but not rendered by a Mermaid renderer.",
+        "No full-site build or deployed-page review was performed."
       ],
       "sources": [
         {
@@ -131,7 +131,7 @@
         }
       ],
       "buildVerification": {
-        "command": "hugo --contentDir .tmp/fuzz-review/content --destination .tmp/galois-bio-en-review/public --minify",
+        "command": "hugo --contentDir .tmp/galois-bio-en-content --destination .tmp/galois-bio-en-review/public --minify",
         "hugoVersion": "v0.139.0 extended",
         "exitCode": 0,
         "generatedReviewedRoutes": [
@@ -143,10 +143,10 @@
           "/en/p/liouville/",
           "/en/p/groups-rings-and-fields/"
         ],
-        "renderedChecks": "Decoded HTML for /en/p/galois/ contains the revised characteristic-zero criterion, finite-Galois-extension qualification, qualified general-equation claim, and updated history. All seven linked English article routes were generated; the content headings and paragraph counts align with the source structure.",
+        "renderedChecks": "All seven unique internal article routes were generated. Rendered Galois HTML contains the characteristic-zero and splitting-field criterion and the revised ending; all 44 Markdown blocks align with the Japanese source. No external hosts are linked from the article.",
         "warnings": [
           "Article-only build warns about absent search/archive/JSON home layouts and untranslated Portuguese UI strings.",
-          "Site-wide /author/ and /en/privacy/ navigation routes were outside the targeted bundle. No Mermaid.js visual, full-site, or deployed-page review was performed."
+          "Site-wide routes were outside the targeted bundle. The Mermaid diagram was not parsed or visually rendered; no full-site or deployed-page review was performed."
         ]
       }
     },

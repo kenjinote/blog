@@ -28,14 +28,14 @@
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "sourceHash": "d11713e6a131913d3d536372bfeb5c0ac64071b0c45e243765d535c419c37d25",
-      "translationHash": "7edf2937969d62485e5f53abd3d9fb74fc7bcb09f174df21b1586079635f3134",
-      "status": "scope_incomplete",
+      "translationHash": "bac712f4e97d616ea4d1c16b68d64280f67bb6e8e7446ce8ad83824160c686d6",
+      "status": "reviewed",
       "checks": {
-        "meaning": "targeted_checked",
-        "terminology": "targeted_checked",
-        "mathematics": "targeted_checked",
-        "code": "not_applicable",
-        "links": "targeted_checked"
+        "meaning": "checked",
+        "terminology": "checked",
+        "mathematics": "checked",
+        "code": "checked",
+        "links": "checked"
       }
     },
     "post/galois/index.de.md": {
@@ -194,7 +194,6 @@
     "Validate the Mermaid graph with a renderer and check Arabic RTL/browser presentation.",
     "Audit all external and site-wide links in all editions.",
     "Run resource-bounded full-site integration and, after an authorized release, deployed-page checks.",
-    "Complete sentence-by-sentence comparisons of the Arabic and English editions and review the remaining 10 locales.",
     "Verify all remaining historical claims and external links; render the Mermaid diagram and check RTL/browser presentation.",
     "Complete a sentence-by-sentence German-to-Japanese comparison and verify remaining historical details and external links.",
     "Complete a sentence-by-sentence Spanish-to-Japanese comparison and verify remaining historical details and external links.",
@@ -205,10 +204,11 @@
     "Complete a sentence-by-sentence Portuguese-to-Japanese comparison and verify remaining historical details and external links.",
     "Complete a sentence-by-sentence Russian-to-Japanese comparison and verify remaining historical details and external links.",
     "Complete a sentence-by-sentence Simplified Chinese-to-Japanese comparison and verify remaining historical details and external links.",
-    "Complete a sentence-by-sentence Traditional Chinese-to-Japanese comparison and verify remaining historical details and external links."
+    "Complete a sentence-by-sentence Traditional Chinese-to-Japanese comparison and verify remaining historical details and external links.",
+    "Complete a sentence-by-sentence Arabic-to-Japanese comparison and verify the remaining historical details and external links."
   ],
   "integration": {
-    "status": "targeted_article_and_link_bundle_builds_passed_for_arabic_english_german_spanish_french_hindi_indonesian_korean_portuguese_russian_simplified_chinese_and_traditional_chinese"
+    "status": "english_full_article_comparison_and_targeted_link_bundle_build_passed; other locale and full-site integration checks remain"
   },
   "publication": {
     "status": "not_published",

@@ -32224,11 +32224,10 @@
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "sourceHash": "d11713e6a131913d3d536372bfeb5c0ac64071b0c45e243765d535c419c37d25",
-      "translationHash": "7edf2937969d62485e5f53abd3d9fb74fc7bcb09f174df21b1586079635f3134",
+      "translationHash": "bac712f4e97d616ea4d1c16b68d64280f67bb6e8e7446ce8ad83824160c686d6",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/galois/review.json",
-      "evidenceHash": "d2ec249cc4ec07ea5d9301cb816b726eb3fd5b50d36de77e05b55c7682df862e",
-      "scopeIncomplete": true
+      "evidenceHash": "9d5140d1546bfc25e8ffa7eb174639cd94632dcb4455924fbfc1acd31bce5a02"
     },
     "post/galois/index.de.md": {
       "source": "post/galois/index.md",
