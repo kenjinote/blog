@@ -31965,6 +31965,17 @@
       "evidence": "docs/translation-review/post/fuzzing-coverage-guided-mutation-afl-sanitizers-vulnerability-discovery/review.json",
       "evidenceHash": "0767ea3d3620dbb10db84b04f9a8ddab9a9ce9c105d62002d1097a83fa5a1b8d",
       "scopeIncomplete": true
+    },
+    "post/fuzzing-coverage-guided-mutation-afl-sanitizers-vulnerability-discovery/index.en.md": {
+      "source": "post/fuzzing-coverage-guided-mutation-afl-sanitizers-vulnerability-discovery/index.ja.md",
+      "reviewedAt": "2026-12-18",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "3784a2215646c2160e8a07dc14c12d5ac783ab93f837a38955a051450c216f38",
+      "translationHash": "0f6b9acde1d1fd610f1417f5e14821e451a5f2778abb5953d342d5714ee822b6",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/fuzzing-coverage-guided-mutation-afl-sanitizers-vulnerability-discovery/review.json",
+      "evidenceHash": "1f3c5b3ffbf82f76faf3e4ba456fb36d05b60e6ea3d4a3a9dc495d02d49e9080",
+      "scopeIncomplete": true
     }
   }
 }
