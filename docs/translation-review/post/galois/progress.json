@@ -42,14 +42,14 @@
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "sourceHash": "d11713e6a131913d3d536372bfeb5c0ac64071b0c45e243765d535c419c37d25",
-      "translationHash": "a868760d276d0d63e9d4f99c07aefa7c8ed78b8ef736bb0b0c3ee2b297e23f73",
-      "status": "scope_incomplete",
+      "translationHash": "dea8bd5f4d2cbb4a205b152be5948aae6ea723805c019d3a331d1d3356ba526d",
+      "status": "reviewed",
       "checks": {
-        "meaning": "targeted_checked",
-        "terminology": "targeted_checked",
-        "mathematics": "targeted_checked",
-        "code": "not_applicable",
-        "links": "targeted_checked"
+        "meaning": "checked",
+        "terminology": "checked",
+        "mathematics": "checked",
+        "code": "checked",
+        "links": "checked"
       }
     },
     "post/galois/index.es.md": {
@@ -195,7 +195,6 @@
     "Audit all external and site-wide links in all editions.",
     "Run resource-bounded full-site integration and, after an authorized release, deployed-page checks.",
     "Verify all remaining historical claims and external links; render the Mermaid diagram and check RTL/browser presentation.",
-    "Complete a sentence-by-sentence German-to-Japanese comparison and verify remaining historical details and external links.",
     "Complete a sentence-by-sentence Spanish-to-Japanese comparison and verify remaining historical details and external links.",
     "Complete a sentence-by-sentence French-to-Japanese comparison and verify remaining historical details and external links.",
     "Complete a sentence-by-sentence Hindi-to-Japanese comparison and verify remaining historical details and external links.",
@@ -208,7 +207,7 @@
     "Complete a sentence-by-sentence Arabic-to-Japanese comparison and verify the remaining historical details and external links."
   ],
   "integration": {
-    "status": "english_full_article_comparison_and_targeted_link_bundle_build_passed; other locale and full-site integration checks remain"
+    "status": "full_article_comparisons_and_targeted_link_bundle_builds_passed_for_english_and_german; other locale and full-site integration checks remain"
   },
   "publication": {
     "status": "not_published",

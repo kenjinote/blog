@@ -8,7 +8,7 @@ categories: ["mathematics", "biography"]
 tags: ["Galois-Theorie", "Algebra", "Gruppentheorie", "Geschichte"]
 ---
 
-In der Geschichte der Mathematik gibt es nur wenige, deren Leben so dramatisch und tragisch verlief wie das von [Évariste Galois](https://kenji.blog/de/p/galois/) (1811–1832). Dieser junge Franzose, der im Alter von nur 20 Jahren in einem Duell sein Leben verlor, legte in einem Brief, den er am Vorabend seines Todes schrieb, den Grundstein für eine großartige Theorie, die die nachfolgende Mathematik grundlegend verändern sollte. In diesem Artikel tauchen wir tief in das turbulente Leben von Galois und sein größtes Erbe, die **[Galois](https://kenji.blog/de/p/galois/)-Theorie**, ein.
+In der Geschichte der Mathematik gibt es nur wenige, deren Leben so dramatisch und tragisch verlief wie das von [Évariste Galois](https://kenji.blog/de/p/galois/) (1811–1832). Dieser junge Franzose starb im Alter von 20 Jahren bei einem Duell. In einem Brief, den er in der Nacht vor dem Duell schrieb, fasste er mathematische Ideen zusammen, an denen er bereits gearbeitet hatte und die später Teil der nach ihm benannten Theorie wurden. Dieser Artikel beleuchtet Galois' bewegtes Leben und sein bedeutendstes Vermächtnis: die **Galois-Theorie**.
 
 ## 1. Ein turbulentes Leben: Leidenschaft und Frustration
 
@@ -22,17 +22,17 @@ Das Schulleben am Lycée war für ihn langweilig, aber sein Leben veränderte si
 
 [Galois](https://kenji.blog/de/p/galois/) wollte unbedingt in die École Polytechnique eintreten, die höchste akademische Einrichtung, in der sich damals die besten Mathematiker Frankreichs versammelten. Er ist jedoch **zweimal durch die Aufnahmeprüfung gefallen**.
 
-Galois scheiterte 1828 und 1829 an der Aufnahmeprüfung. Die oft erzählte Geschichte, er habe einen Tafelschwamm nach einem Prüfer geworfen, ist nicht belegt. Kurz vor dem zweiten Versuch hatte sich sein Vater nach einer verleumderischen Schrift des örtlichen Priesters das Leben genommen; eine politische Verschwörung als Ursache ist nicht belegt.
+Galois scheiterte 1828 und erneut 1829 an der Aufnahmeprüfung, nur wenige Wochen nach dem Suizid seines Vaters. Dieser hatte sich das Leben genommen, nachdem der örtliche Priester gefälschte Schriften verbreitet hatte, die die Familie verleumdeten. Die oft erzählte Geschichte, Galois habe bei der zweiten Prüfung einen Tafelschwamm geworfen, ist nicht belegt. Die Trauer um seinen Vater und die Schwierigkeit, seine mathematischen Ideen mündlich zu vermitteln, könnten sein Prüfungsergebnis beeinflusst haben.
 
 Letztendlich schrieb er sich an der École Normale ein, die als eine Stufe unter der École Polytechnique angesehen wurde.
 
-### Verlorene Papiere und die Ignoranz der Akademie
+### Einreichung und Begutachtung der Arbeiten
 
 [Galois](https://kenji.blog/de/p/galois/) fasste seine mathematischen Entdeckungen in Arbeiten zusammen und reichte sie bei der französischen Akademie der Wissenschaften ein. Es folgte jedoch eine Reihe unglücklicher Ereignisse.
 
-Die erste Arbeit fiel [Cauchy](https://kenji.blog/de/p/cauchy/) zu, der Galois empfahl, sie zu überarbeiten und mit einer weiteren Arbeit zusammenzuführen. Galois reichte 1830 eine Arbeit für einen Preis der Akademie ein; nach Fouriers Tod wurde das Manuskript nicht gefunden. 1831 beurteilte Poisson eine weitere, umfangreichere Abhandlung als nicht hinreichend klar und ausgearbeitet, bat Galois jedoch, eine vollständigere Darstellung einzureichen.
+Für Galois' frühe Arbeiten war [Cauchy](https://kenji.blog/de/p/cauchy/) als Gutachter zuständig. Als Galois später erfuhr, dass sich einige Ergebnisse mit Abels Forschung überschnitten, überarbeitete er seine Arbeit auf Cauchys Rat. Das Manuskript, das er 1830 für einen Preis der Akademie an Fourier schickte, wurde nach Fouriers Tod nicht gefunden und daher nicht begutachtet.
 
-Poissons Zurückweisung belegt nicht, dass er den Wert der Theorie nicht verstand: Er beanstandete, dass die Argumentation nicht hinreichend klar und ausgearbeitet sei, und ermutigte Galois, sie vollständiger darzustellen.
+Poisson begutachtete die 1831 eingereichte Arbeit und urteilte, die Argumentation sei nicht klar und ausgearbeitet genug, um ihre Strenge beurteilen zu können. Er empfahl Galois jedoch, seine Forschung in vollständigerer Form zu veröffentlichen.
 
 ### Politischer Aktivismus und Inhaftierung
 
@@ -40,15 +40,15 @@ Die Ära befand sich mitten in der "Julirevolution" von 1830. Als glühender Rep
 
 Danach trat er der Artillerie der Nationalgarde bei, wurde jedoch aufgrund seiner radikalen politischen Aktivitäten verhaftet und inhaftiert. Selbst im Gefängnis setzte er seine mathematischen Forschungen fort, aber er war körperlich und geistig erschöpft.
 
-### Das tödliche Duell und sein Testament
+### Das tödliche Duell und sein letzter Brief
 
-Während einer Cholera-Epidemie wurde Galois in eine Pflegeeinrichtung verlegt und lernte dort Stéphanie-Félicie du Motel kennen. Am 30. Mai 1832 wurde er bei einem Duell verwundet. Die genauen Umstände sind ungeklärt; überliefert ist ein Zusammenhang mit Stéphanie, während weitergehende Erklärungen unsicher bleiben.
+Während einer Cholera-Epidemie wurde Galois aus dem Gefängnis in eine Pflegeeinrichtung verlegt und lernte dort Stéphanie-Félicie du Motel, die Tochter eines Arztes, kennen. Am 30. Mai 1832 duellierte er sich mit dem Republikaner Perscheux d’Herbinville. Die genauen Umstände sind ungeklärt; überliefert ist ein Zusammenhang mit Stéphanie.
 
-In der Nacht vor dem Duell schrieb Galois an seinen Freund Auguste Chevalier und fasste mathematische Ideen zusammen. Am Rand eines Manuskripts steht sinngemäß, dass im Beweis noch etwas zu ergänzen sei und ihm die Zeit fehle. Die Erzählung, er habe seine gesamte Theorie in dieser Nacht niedergeschrieben, übertreibt: Er hatte bereits zuvor daran gearbeitet.
+In der Nacht vor dem Duell schrieb Galois seinem engen Freund Auguste Chevalier über seine mathematischen Ergebnisse. Am Rand eines Manuskripts steht sinngemäß, dass im Beweis noch etwas zu ergänzen sei und ihm die Zeit fehle. Diese Notiz gab Anlass zu der Legende, Galois habe seine gesamte Theorie in einer Nacht niedergeschrieben. Da er bereits 1831 eine verwandte Arbeit eingereicht hatte, gilt diese Erzählung als übertrieben.
 
 Galois wurde am 30. Mai 1832 in den Bauch geschossen und starb am folgenden Tag im Alter von 20 Jahren. Die oft zitierten letzten Worte an seinen Bruder sind als überlieferte Anekdote zu behandeln.
 
-## 2. Mathematische Errungenschaften: Was ist die [Galois](https://kenji.blog/de/p/galois/)-Theorie?
+## 2. Mathematische Errungenschaften: Was ist die [Galois-Theorie](https://kenji.blog/de/p/galois-theory/)?
 
 Das größte Erbe von [Galois](https://kenji.blog/de/p/galois/) ist das, was heute als **[Galois](https://kenji.blog/de/p/galois/)-Theorie** bezeichnet wird. Sie gab eine strukturelle Antwort auf die Frage, wann Polynome durch Radikale lösbar sind. Das allgemeine Polynom vom Grad 5 oder höher ist nicht durch Radikale lösbar; einzelne Polynome höheren Grades können es durchaus sein.
 
@@ -67,7 +67,7 @@ Der Kern der [Galois](https://kenji.blog/de/p/galois/)-Theorie besteht darin, zu
 - **Körper (Field)**: Eine Menge von Zahlen, bei der die vier Grundrechenarten (Addition, Subtraktion, Multiplikation, Division) frei durchgeführt werden können. Er repräsentiert die Ausdehnung des Raumes, der die Koeffizienten und Wurzeln einer Gleichung enthält.
 - **Gruppe (Group)**: Eine Sammlung von Symmetrien oder Transformationen. Sie repräsentiert die Struktur der Operationen (Automorphismen), die die Wurzeln einer Gleichung permutieren.
 
-Für eine endliche Galois-Erweiterung $L/K$ gibt es eine **Galois-Korrespondenz** zwischen den Zwischenkörpern $M$ mit $K \subseteq M \subseteq L$ und den Untergruppen $H$ der Gruppe $\mathrm{Gal}(L/K)$. Dabei entspricht $M$ der Untergruppe $\mathrm{Gal}(L/M)$.
+Für eine endliche Galois-Erweiterung $L/K$ gibt es eine **Galois-Korrespondenz** zwischen den Zwischenkörpern $M$ mit $K \subseteq M \subseteq L$ und den Untergruppen $H$ der Gruppe $\mathrm{Gal}(L/K)$; dabei kehrt sich die Inklusionsordnung um. Dem Zwischenkörper $M$ entspricht die Untergruppe $\mathrm{Gal}(L/M)$.
 
 Unten sehen Sie ein Diagramm (Mermaid), das diese wunderbare Korrespondenz veranschaulicht.
 
@@ -116,4 +116,4 @@ Nach dem Tod von [Galois](https://kenji.blog/de/p/galois/) wurden seine Briefe v
 
 Das von [Galois](https://kenji.blog/de/p/galois/) eingeführte Konzept der "Gruppe" wurde in der Folge nicht nur zur Grundsprache der Algebra, sondern aller wissenschaftlichen Bereiche, einschließlich der Geometrie, der Topologie und der Physik (wie der Teilchenphysik und der Kristallographie). Heute ist die abstrakte Algebra, die algebraische Systeme wie "[Gruppen, Ringe und Körper](https://kenji.blog/de/p/groups-rings-and-fields/)" untersucht, zu einer der wichtigsten Säulen der modernen Mathematik geworden.
 
-[Évariste Galois](https://kenji.blog/de/p/galois/) verstarb im jungen Alter von 20 Jahren. Das monumentale Werk, das er in seinem kurzen Leben geschaffen hat, ist jedoch selbst nach fast 200 Jahren nicht verblasst und strahlt weiterhin ein starkes Licht aus, das die Tiefen der modernen Mathematik beleuchtet. Seine letzten Worte: "Ich habe keine Zeit", scheinen uns stark mit der Grenzenlosigkeit des menschlichen Intellekts und der Kürze des Lebens zu konfrontieren.
+[Évariste Galois](https://kenji.blog/de/p/galois/) starb im Alter von 20 Jahren. Seine Arbeit beeinflusst die moderne Mathematik auch fast zwei Jahrhunderte später noch. Der Satz „Ich habe keine Zeit“, der ihm häufig zugeschrieben wird, stammt aus später überlieferten Berichten und ist als Anekdote zu verstehen.

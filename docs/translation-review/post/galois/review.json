@@ -153,38 +153,38 @@
     "post/galois/index.de.md": {
       "source": "post/galois/index.md",
       "sourceHash": "d11713e6a131913d3d536372bfeb5c0ac64071b0c45e243765d535c419c37d25",
-      "translationHash": "a868760d276d0d63e9d4f99c07aefa7c8ed78b8ef736bb0b0c3ee2b297e23f73",
+      "translationHash": "dea8bd5f4d2cbb4a205b152be5948aae6ea723805c019d3a331d1d3356ba526d",
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Targeted Japanese-to-German comparison corrected the exam chronology, father’s death context, submission history, duel uncertainty, manuscript-margin story, final-words anecdote, and scope of the general-equation claim. The entire article has not yet received a sentence-by-sentence comparison."
+          "note": "Completed a sentence-by-sentence comparison of all 44 Markdown blocks against the Japanese source. Corrected the opening chronology, exam context and oral-communication caveat, Academy submission timeline, Poisson review, duel participants and uncertainty, the manuscript-note legend, and the final-words anecdote."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked revised German wording for solvability by radicals, characteristic-zero fields, splitting fields, finite Galois extensions, Galois correspondence, and generic polynomials; other sections remain unchecked."
+          "note": "Checked terminology throughout the German article, including fields, groups, intermediate and splitting fields, finite Galois extensions, solvability by radicals, characteristic zero, and general polynomials."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Checked the characteristic-zero solvability criterion, finite Galois correspondence with Gal(L/M), generic degree-n polynomial versus a specific polynomial, and non-solvability of S5."
+          "note": "Compared all mathematical explanations and formulas with the source; checked finite Galois correspondence with Gal(L/M), its inclusion-reversing property, the characteristic-zero radical criterion, and the distinction between the generic polynomial group S_n and specific-polynomial subgroups."
         },
         "code": {
-          "status": "not_applicable",
-          "note": "No executable code appears. The Mermaid correspondence diagram is present but has not been parsed or visually rendered."
+          "status": "checked",
+          "note": "There is no executable source code. The Mermaid flowchart and its nodes/arrows were compared structurally with the Japanese source; Hugo generated the page, but no Mermaid renderer was run."
         },
         "links": {
           "status": "checked",
-          "note": "The seven German article links to Galois, Galois theory, Legendre, Cauchy, Abel, Liouville, and groups/rings/fields were generated in a targeted Hugo build. Site-wide /author/ and /de/privacy/ links and external URLs were not audited."
+          "note": "Audited all article links: the seven unique German routes for Galois, Galois theory, Legendre, Cauchy, Abel, Liouville, and groups/rings/fields were generated. The article contains no links to external hosts."
         }
       },
-      "summary": "Partial AI review. Corrected verified historical overstatements and key mathematical conditions in the Japanese source and German edition, and checked principal German article routes. The German edition remains scope-incomplete.",
+      "summary": "Full AI sentence-by-sentence comparison of the German translation with the Japanese source across all 44 Markdown blocks. Corrected historical timeline and scope, checked mathematical language and formulas, compared the diagram structure, and verified all article routes in a targeted Hugo build.",
       "limitations": [
         "Reviewer was Codex (AI); no native German editor has signed off.",
-        "Targeted passages only; a full sentence-by-sentence comparison of the whole article remains.",
-        "Other historical details and external URLs remain unverified.",
-        "The Mermaid diagram was not parsed or visually rendered; no full-site or deployed-page review was performed."
+        "Historical claims outside the corrected passages were checked for faithful translation but not all independently re-researched.",
+        "The Mermaid diagram was compared structurally but not rendered by a Mermaid renderer.",
+        "No full-site build or deployed-page review was performed."
       ],
       "sources": [
         {
@@ -217,10 +217,10 @@
           "/de/p/liouville/",
           "/de/p/groups-rings-and-fields/"
         ],
-        "renderedChecks": "Generated the Galois article and all seven linked German article routes. Build completed; article-only layout and missing German site UI translations generated warnings.",
+        "renderedChecks": "All seven unique German article routes were generated. Rendered Galois HTML contains the corrected Poisson-review passage and named duel participant; all 44 Markdown blocks align with the Japanese source. No external hosts are linked from the article.",
         "warnings": [
           "Article-only build warns about absent search/archive/JSON home layouts and untranslated Portuguese UI strings.",
-          "Site-wide /author/ and /de/privacy/ routes were outside the targeted bundle. No Mermaid.js visual, full-site, or deployed-page review was performed."
+          "Site-wide routes were outside the targeted bundle. The Mermaid diagram was not parsed or visually rendered; no full-site or deployed-page review was performed."
         ]
       }
     },
