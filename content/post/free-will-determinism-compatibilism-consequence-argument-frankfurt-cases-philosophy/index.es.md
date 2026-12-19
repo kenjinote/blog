@@ -34,6 +34,12 @@ donde $\Box$ denota la necesidad metafísica (*«verdadero en todos los mundos p
 
 ### Principales posturas en el debate sobre el libre albedrío
 
+Esta formulación plantea el trilema clásico del libre albedrío: las tres tesis siguientes parecen plausibles, pero no pueden ser verdaderas a la vez.
+1. <strong>Tesis del determinismo causal</strong>: Todos los acontecimientos, incluidas las decisiones y los movimientos corporales humanos, están causados por el estado pasado $P_0$ y las leyes de la naturaleza $L$.
+2. <strong>Tesis incompatibilista</strong>: Si todos los acontecimientos están determinados por el pasado y las leyes, las personas carecen tanto de la capacidad de actuar de otro modo como de ser el origen último de sus acciones; por tanto, no tienen libre albedrío.
+3. <strong>Tesis de la responsabilidad moral</strong>: Las personas tienen libre albedrío en al menos algunas acciones y, por ello, son moralmente responsables de ellas y merecen elogio o reproche, y quizá castigo.
+Según qué tesis se acepte o se rechace, el debate se divide en dos grandes corrientes —incompatibilismo y compatibilismo— y varias posiciones filosóficas.
+
 ```mermaid
 flowchart TD
     Q1["Pregunta 1: ¿Son compatibles el determinismo causal y el libre albedrío?"]

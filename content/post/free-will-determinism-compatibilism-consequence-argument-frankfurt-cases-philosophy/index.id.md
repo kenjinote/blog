@@ -34,6 +34,12 @@ di mana $\Box$ melambangkan keniscayaan metafisik (*«benar di semua dunia yang 
 
 ### Posisi Utama dalam Perdebatan Kehendak Bebas
 
+Perumusan ini memunculkan trilema klasik tentang kehendak bebas: tiga tesis berikut tampak masuk akal, tetapi tidak mungkin semuanya benar sekaligus.
+1. <strong>Tesis determinisme kausal</strong>: Semua peristiwa, termasuk keputusan dan gerakan tubuh manusia, ditentukan secara kausal oleh keadaan masa lalu $P_0$ dan hukum alam $L$.
+2. <strong>Tesis inkompatibilis</strong>: Jika semua peristiwa ditentukan oleh masa lalu dan hukum alam, manusia tidak mampu bertindak dengan cara lain dan bukan sumber utama dari tindakannya sendiri; karena itu, mereka tidak memiliki kehendak bebas.
+3. <strong>Tesis tanggung jawab moral</strong>: Manusia memiliki kehendak bebas dalam setidaknya sebagian tindakannya dan karenanya bertanggung jawab secara moral, sehingga layak dipuji atau dicela dan, dalam konteks tertentu, dihukum.
+Posisi dalam perdebatan ini bergantung pada tesis mana yang diterima atau ditolak; dua kubu utamanya adalah inkompatibilisme dan kompatibilisme, dengan beberapa posisi filosofis penting.
+
 ```mermaid
 flowchart TD
     Q1["Pertanyaan 1: Apakah Determinisme Kausal dan Kehendak Bebas Kompatibel?"]

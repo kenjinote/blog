@@ -34,6 +34,12 @@ wobei $\Box$ für metaphysische Notwendigkeit (*„in allen möglichen Welten wa
 
 ### Hauptpositionen in der Debatte über Willensfreiheit
 
+Diese Formulierung führt zum klassischen Trilemma des freien Willens: Die folgenden drei Thesen wirken jeweils plausibel, können aber nicht alle zugleich wahr sein.
+1. <strong>These des kausalen Determinismus</strong>: Alle Ereignisse, einschließlich menschlicher Entscheidungen und Körperbewegungen, werden kausal durch den vergangenen Zustand $P_0$ und die Naturgesetze $L$ bestimmt.
+2. <strong>Inkompatibilistische These</strong>: Wenn alle Ereignisse durch Vergangenheit und Naturgesetze festgelegt sind, können Menschen weder anders handeln noch letztlich Urheber ihrer Handlungen sein; daher besitzen sie keinen freien Willen.
+3. <strong>These der moralischen Verantwortung</strong>: Menschen haben für zumindest einige Handlungen einen freien Willen und sind deshalb moralisch verantwortlich, also lobens- oder tadelnswert und gegebenenfalls strafwürdig.
+Je nachdem, welche dieser Thesen man bejaht oder verwirft, unterscheidet die Debatte zwischen den beiden Lagern Inkompatibilismus und Kompatibilismus sowie mehreren wichtigen Positionen.
+
 ```mermaid
 flowchart TD
     Q1["Frage 1: Sind kausaler Determinismus und freier Wille vereinbar?"]

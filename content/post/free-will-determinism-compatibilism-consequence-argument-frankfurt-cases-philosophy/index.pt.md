@@ -34,6 +34,12 @@ onde $\Box$ denota a necessidade metafísica (*«verdadeiro em todos os mundos p
 
 ### Principais posições no debate sobre o livre-arbítrio
 
+Esta formulação apresenta o trilema clássico do livre-arbítrio: as três teses a seguir parecem plausíveis, mas não podem ser todas verdadeiras ao mesmo tempo.
+1. <strong>Tese do determinismo causal</strong>: Todos os acontecimentos, inclusive as decisões humanas e os movimentos do corpo, são determinados causalmente pelo estado passado $P_0$ e pelas leis da natureza $L$.
+2. <strong>Tese incompatibilista</strong>: Se todos os acontecimentos são determinados pelo passado e pelas leis, as pessoas não têm a capacidade de agir de outro modo nem são a fonte última de suas ações; portanto, não possuem livre-arbítrio.
+3. <strong>Tese da responsabilidade moral</strong>: As pessoas têm livre-arbítrio em pelo menos algumas ações e, por isso, são moralmente responsáveis por elas, podendo merecer elogio ou censura e, em certos casos, punição.
+Conforme se aceitem ou rejeitem essas teses, o debate se divide em duas correntes principais — incompatibilismo e compatibilismo — e várias posições filosóficas.
+
 ```mermaid
 flowchart TD
     Q1["Questão 1: O determinismo causal e o livre-arbítrio são compatíveis?"]

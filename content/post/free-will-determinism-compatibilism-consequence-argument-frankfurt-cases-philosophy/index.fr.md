@@ -34,6 +34,12 @@ où $\Box$ désigne la nécessité métaphysique (*« vrai dans tous les mondes 
 
 ### Principales positions dans le débat sur le libre arbitre
 
+Cette formulation fait apparaître le trilemme classique du libre arbitre : les trois thèses suivantes semblent plausibles, mais ne peuvent pas être vraies toutes ensemble.
+1. <strong>Thèse du déterminisme causal</strong> : tous les événements, y compris les décisions humaines et les mouvements du corps, sont déterminés causalement par l’état passé $P_0$ et les lois de la nature $L$.
+2. <strong>Thèse incompatibiliste</strong> : si tous les événements sont déterminés par le passé et les lois, les êtres humains n’ont ni la capacité d’agir autrement ni la qualité de source ultime de leurs actes ; ils n’ont donc pas de libre arbitre.
+3. <strong>Thèse de la responsabilité morale</strong> : les êtres humains disposent du libre arbitre pour au moins certains actes et en sont donc moralement responsables, au sens où ils peuvent mériter éloge, blâme ou peine.
+Selon les thèses que l’on accepte ou rejette, le débat se répartit entre deux grands courants — incompatibilisme et compatibilisme — et plusieurs positions philosophiques.
+
 ```mermaid
 flowchart TD
     Q1["Question 1 : Le déterminisme causal et le libre arbitre sont-ils compatibles ?"]
