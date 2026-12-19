@@ -50,7 +50,7 @@ Windows 95 以至今仍熟悉的「開始」按鈕、工作列和桌面，取代
 
 ### 連上網際網路
 
-Internet Explorer 隨 Windows 95 後期版本（例如 OSR2）及 Microsoft Plus! 擴充套件提供，讓 PC 上網逐漸成為日常。
+Internet Explorer 1 隨 Windows 95 第一個 OEM 版本提供，後續的 OSR1 則搭載 Internet Explorer 2。瀏覽器隨系統提供，也促進了 PC 網頁使用環境的擴展。
 
 ```mermaid
 graph TD

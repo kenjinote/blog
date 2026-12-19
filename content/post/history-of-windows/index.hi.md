@@ -50,7 +50,7 @@ Plug and Play (PnP) से OS जुड़े हार्डवेयर को
 
 ### इंटरनेट से जुड़ाव
 
-Internet Explorer Windows 95 के बाद के संस्करणों, जैसे OSR2, और Microsoft Plus! पैकेज के जरिए उपलब्ध कराया गया। इससे PC पर इंटरनेट का उपयोग आम होने लगा।
+Internet Explorer 1 को Windows 95 के पहले OEM संस्करण के साथ दिया गया; बाद में Internet Explorer 2, OSR1 के साथ आया। ब्राउज़र को साथ देने से PC पर वेब तक पहुँच का विस्तार हुआ।
 
 ```mermaid
 graph TD

@@ -50,7 +50,7 @@ Windows 95用如今依然熟悉的“开始”按钮、任务栏和桌面取代�
 
 ### 连接互联网
 
-Internet Explorer随Windows 95后期版本（如OSR2）以及Microsoft Plus!扩展包一同提供，帮助互联网接入逐渐成为PC使用的常态。
+Internet Explorer 1随Windows 95首个OEM版本捆绑提供，后续OSR1则捆绑了Internet Explorer 2。浏览器与系统一同提供，也推动了PC网络浏览环境的普及。
 
 ```mermaid
 graph TD

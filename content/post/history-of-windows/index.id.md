@@ -50,7 +50,7 @@ Plug and Play (PnP) memungkinkan sistem mendeteksi dan mengonfigurasi perangkat 
 
 ### Koneksi ke internet
 
-Internet Explorer disertakan pada rilis Windows 95 yang lebih akhir, seperti OSR2, dan melalui paket tambahan Microsoft Plus!. Hal ini membantu menjadikan akses internet bagian biasa dari penggunaan PC.
+Internet Explorer 1 disertakan dalam Windows 95 versi OEM pertama; Internet Explorer 2 kemudian disertakan dalam OSR1. Penyertaan peramban ini turut memperluas akses web di PC.
 
 ```mermaid
 graph TD

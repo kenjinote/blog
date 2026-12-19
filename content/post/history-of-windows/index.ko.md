@@ -50,7 +50,7 @@ Windows 95는 Program Manager와 File Manager를 없애고 지금도 익숙한 �
 
 ### 인터넷 연결
 
-Internet Explorer는 OSR2 같은 후기 Windows 95 버전과 추가 패키지 Microsoft Plus!를 통해 배포되었습니다. 이로 인해 PC에서 인터넷에 접속하는 일이 보편화되었습니다.
+Internet Explorer 1은 Windows 95의 첫 OEM 버전에 포함되었고, 이후 OSR1에는 Internet Explorer 2가 포함되었습니다. 브라우저를 함께 제공한 것도 PC에서 웹을 이용하는 환경을 넓히는 데 기여했습니다.
 
 ```mermaid
 graph TD

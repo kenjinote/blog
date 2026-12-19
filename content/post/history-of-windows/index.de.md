@@ -50,7 +50,7 @@ Plug and Play (PnP) ließ das Betriebssystem angeschlossene Hardware automatisch
 
 ### Verbindung mit dem Internet
 
-Internet Explorer wurde mit späteren Windows-95-Versionen wie OSR2 und über das Zusatzpaket Microsoft Plus! verbreitet. So wurde der Internetzugang für PC-Nutzer zunehmend selbstverständlich.
+Internet Explorer 1 lag der ersten Windows-95-OEM-Version bei; Internet Explorer 2 wurde anschließend mit OSR1 gebündelt. Die Browser-Bündelung trug dazu bei, den Webzugang auf PCs auszuweiten.
 
 ```mermaid
 graph TD

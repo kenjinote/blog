@@ -50,7 +50,7 @@ Plug and Play (PnP) let the operating system detect and configure hardware when 
 
 ### Connecting to the internet
 
-Internet Explorer was distributed with later Windows 95 releases, such as OSR2, and through the Microsoft Plus! add-on. This helped make internet access a routine part of using a PC.
+Internet Explorer 1 was bundled with the first OEM version of Windows 95; Internet Explorer 2 followed with OSR1. Bundling the browser helped expand web access on PCs.
 
 ```mermaid
 graph TD

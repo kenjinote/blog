@@ -50,7 +50,7 @@ O Plug and Play (PnP) permitiu que o sistema detectasse e configurasse automatic
 
 ### Conexão à internet
 
-O Internet Explorer foi distribuído em versões posteriores do Windows 95, como a OSR2, e pelo pacote adicional Microsoft Plus!. Isso ajudou a tornar o acesso à internet algo comum nos PCs.
+O Internet Explorer 1 foi incluído na primeira versão OEM do Windows 95; o Internet Explorer 2 veio depois com o OSR1. A distribuição do navegador junto com o sistema ajudou a ampliar o acesso à web nos PCs.
 
 ```mermaid
 graph TD
