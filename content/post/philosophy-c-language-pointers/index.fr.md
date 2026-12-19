@@ -49,8 +49,8 @@ graph LR
 Cette philosophie de "gestion manuelle de la mémoire" crée divers risques (bugs liés à la mémoire) tels que :
 
 - **Fuite de mémoire (Memory Leak)** : Un phénomène où les ressources du système s'épuisent progressivement en oubliant de libérer la mémoire allouée.
-- **Pointeur fou (Dangling Pointer)** : Un pointeur qui continue de pointer vers une zone mémoire qui a déjà été libérée. Tenter d'y accéder provoque un comportement imprévisible et des vulnérabilités de sécurité (Use-After-Free).
-- **[Dépassement](/fr/p/hegel%E3%81%AEdialectique/) de tampon (Buffer Overrun)** : Un phénomène d'écriture de données au-delà des limites de la zone mémoire allouée. Dans l'histoire, c'est l'une des causes qui a créé le plus de failles de sécurité.
+- **Pointeur pendant (Dangling Pointer)** : Un pointeur qui continue de pointer vers une zone mémoire qui a déjà été libérée. Tenter d'y accéder provoque un comportement imprévisible et des vulnérabilités de sécurité (Use-After-Free).
+- **Dépassement de tampon (Buffer Overrun)** : Un phénomène d'écriture de données au-delà des limites de la zone mémoire allouée. Dans l'histoire, c'est l'une des causes qui a créé le plus de failles de sécurité.
 
 Ces problèmes se produisent rarement dans les langages modernes équipés d'un ramasse-miettes. Alors pourquoi le C continue-t-il à maintenir une conception aussi dangereuse ? C'est pour rechercher la "prévisibilité des performances" et "l'optimisation extrême". Il est difficile de prédire quand le ramasse-miettes s'exécutera (pauses GC), ce qui le rend parfois inadapté aux systèmes nécessitant des performances en temps réel ou au développement du noyau de l'OS. En C, "seul ce que le programmeur écrit se produit", ce qui permet une maîtrise complète du comportement de l'ensemble du système.
 

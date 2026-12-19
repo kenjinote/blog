@@ -33407,6 +33407,138 @@
       "evidence": "docs/translation-review/post/paradox-grandfather-paradox/review.json",
       "evidenceHash": "99a4d74e8077649a53e4d99a4f7ebba86eef28e7f5da2c9c2f226a834ac34172",
       "scopeIncomplete": true
+    },
+    "post/philosophy-c-language-pointers/index.ar.md": {
+      "source": "post/philosophy-c-language-pointers/index.md",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "130f38c256580d34fcd9f21d2ad4c116bebac3b85c7105aafbc91684947fbd45",
+      "translationHash": "004cd3b7a517d4f71ba6f9466ba77f2dd4120f2618bdcb6ab0b1875930629dce",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/philosophy-c-language-pointers/review.json",
+      "evidenceHash": "b6c5b41132eedc90702e1cf2e775f6624ac4f5380180ddbdbe9751008ea9f20a",
+      "scopeIncomplete": true
+    },
+    "post/philosophy-c-language-pointers/index.de.md": {
+      "source": "post/philosophy-c-language-pointers/index.md",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "130f38c256580d34fcd9f21d2ad4c116bebac3b85c7105aafbc91684947fbd45",
+      "translationHash": "38399dcb32798a33f8c285ca554e8ef99f2db853c03a1b83b0d95aefe895abe1",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/philosophy-c-language-pointers/review.json",
+      "evidenceHash": "c88b330e8b4b01c7fe408a73c1c0c8c4fc0df6c4698932c1e1ffe6b8101b0545",
+      "scopeIncomplete": true
+    },
+    "post/philosophy-c-language-pointers/index.en.md": {
+      "source": "post/philosophy-c-language-pointers/index.md",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "130f38c256580d34fcd9f21d2ad4c116bebac3b85c7105aafbc91684947fbd45",
+      "translationHash": "4a4c4827a6448c65417f65e08a500b4595f42471731e4d2bdf465f1b0356e30b",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/philosophy-c-language-pointers/review.json",
+      "evidenceHash": "ed96b451e5b40b2c922bbeab2fc21779e4f84f3a523cfd2363e850ae7e255f7d",
+      "scopeIncomplete": true
+    },
+    "post/philosophy-c-language-pointers/index.es.md": {
+      "source": "post/philosophy-c-language-pointers/index.md",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "130f38c256580d34fcd9f21d2ad4c116bebac3b85c7105aafbc91684947fbd45",
+      "translationHash": "a7dc83ac70895b651ed2414981de8348ea1aa817dfa16af3b5ea8c4080214e48",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/philosophy-c-language-pointers/review.json",
+      "evidenceHash": "2004e7987fbaa2232706334a29e821b281844aeb9de6e223b81ddb76a1f1080a",
+      "scopeIncomplete": true
+    },
+    "post/philosophy-c-language-pointers/index.fr.md": {
+      "source": "post/philosophy-c-language-pointers/index.md",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "130f38c256580d34fcd9f21d2ad4c116bebac3b85c7105aafbc91684947fbd45",
+      "translationHash": "758464ff52d69907eda4f7890a693852d62b7c02c1415aad9aaa33ea73ada67f",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/philosophy-c-language-pointers/review.json",
+      "evidenceHash": "2dfbdf9cf4cb0579cc9c1614f575ec0251a6be5e0c19fa396e432dd77c384757",
+      "scopeIncomplete": true
+    },
+    "post/philosophy-c-language-pointers/index.hi.md": {
+      "source": "post/philosophy-c-language-pointers/index.md",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "130f38c256580d34fcd9f21d2ad4c116bebac3b85c7105aafbc91684947fbd45",
+      "translationHash": "6d249341c4c9426290f9cfb2fe86dd15979d759001d05c48291f48bde24218b9",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/philosophy-c-language-pointers/review.json",
+      "evidenceHash": "d62e06adc28169210c47ba84039b76da74da122de458933de04dd0b725205b01",
+      "scopeIncomplete": true
+    },
+    "post/philosophy-c-language-pointers/index.id.md": {
+      "source": "post/philosophy-c-language-pointers/index.md",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "130f38c256580d34fcd9f21d2ad4c116bebac3b85c7105aafbc91684947fbd45",
+      "translationHash": "5637b0adafe91ee6afc5390d3b7c0359c9a4b8d2df2479b84c8e3cba76d9ea58",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/philosophy-c-language-pointers/review.json",
+      "evidenceHash": "b3cd6f9967000cc8898b2aa7a1dc6ad8163f3c1cd8d4e687847a364a77ffa1e3",
+      "scopeIncomplete": true
+    },
+    "post/philosophy-c-language-pointers/index.ko.md": {
+      "source": "post/philosophy-c-language-pointers/index.md",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "130f38c256580d34fcd9f21d2ad4c116bebac3b85c7105aafbc91684947fbd45",
+      "translationHash": "0dbd60b60c4e06c492323e557629eddb9f48392163c4f205a557749f03adbc15",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/philosophy-c-language-pointers/review.json",
+      "evidenceHash": "428055396313342a0658bb1a7395aa3ea2849791de3c62f24f454007f9e74462",
+      "scopeIncomplete": true
+    },
+    "post/philosophy-c-language-pointers/index.pt.md": {
+      "source": "post/philosophy-c-language-pointers/index.md",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "130f38c256580d34fcd9f21d2ad4c116bebac3b85c7105aafbc91684947fbd45",
+      "translationHash": "81f8fadecada68665e6d28698076b217964c4d18df276c91f4eee1cd8fbf90dc",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/philosophy-c-language-pointers/review.json",
+      "evidenceHash": "2d2ae34a4c436406aed3809d4bb6c1283848d3f68a70db227d220aa1b245817c",
+      "scopeIncomplete": true
+    },
+    "post/philosophy-c-language-pointers/index.ru.md": {
+      "source": "post/philosophy-c-language-pointers/index.md",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "130f38c256580d34fcd9f21d2ad4c116bebac3b85c7105aafbc91684947fbd45",
+      "translationHash": "4e8ae366bf5b67ed03ce1b25d3b22b6029b557e54b79eb2eb160023b4f0600a1",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/philosophy-c-language-pointers/review.json",
+      "evidenceHash": "9d8b5116575629ad1ad12b484d6dd029dbb3c895f74030e128fe7170d5287ed0",
+      "scopeIncomplete": true
+    },
+    "post/philosophy-c-language-pointers/index.zh-cn.md": {
+      "source": "post/philosophy-c-language-pointers/index.md",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "130f38c256580d34fcd9f21d2ad4c116bebac3b85c7105aafbc91684947fbd45",
+      "translationHash": "fa6d0041824c602bdf781f20d62d994dbba52a55148061a507878c1c6491c663",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/philosophy-c-language-pointers/review.json",
+      "evidenceHash": "9fff797bd524dfdbc95fe4f275f5fe12f8e10738e92200c5701670db18c6e021",
+      "scopeIncomplete": true
+    },
+    "post/philosophy-c-language-pointers/index.zh-tw.md": {
+      "source": "post/philosophy-c-language-pointers/index.md",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "130f38c256580d34fcd9f21d2ad4c116bebac3b85c7105aafbc91684947fbd45",
+      "translationHash": "ce7ed5b28f372ea2a98c4dfc5a836542bfe6eae4f5db8b92c9031800575bbae0",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/philosophy-c-language-pointers/review.json",
+      "evidenceHash": "faf46bed8f8a791e8a85b9855e684041e6d0102e03c1f2e4e17ccde123d77910",
+      "scopeIncomplete": true
     }
   }
 }

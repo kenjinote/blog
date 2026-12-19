@@ -1,0 +1,188 @@
+{
+  "date": "2026-12-19",
+  "build": "Hugo article-slice build",
+  "scope": {
+    "articlePagesChecked": 13,
+    "targetBundlesIncluded": [
+      "biography-dennis-ritchie",
+      "c-language-pointers-memory-management-stack-heap",
+      "automata-formal-language-theory"
+    ],
+    "linkTargetsGenerated": 25
+  },
+  "sourceStructure": {
+    "h2": 6,
+    "mermaidDiagrams": 2,
+    "directedEdgesPerDiagram": [
+      3,
+      3
+    ]
+  },
+  "locales": {
+    "ja": {
+      "articlePageGenerated": true,
+      "h2": 6,
+      "mermaidDiagrams": 2,
+      "directedEdgesPerDiagram": [
+        3,
+        3
+      ],
+      "biographyHref": "/p/biography-dennis-ritchie/",
+      "pointerGuideHref": "/p/c-language-pointers-memory-management-stack-heap/",
+      "linkedTargetsGenerated": true
+    },
+    "ar": {
+      "articlePageGenerated": true,
+      "h2": 6,
+      "mermaidDiagrams": 2,
+      "directedEdgesPerDiagram": [
+        3,
+        3
+      ],
+      "biographyHref": "/ar/p/biography-dennis-ritchie/",
+      "pointerGuideHref": "/ar/p/c-language-pointers-memory-management-stack-heap/",
+      "linkedTargetsGenerated": true
+    },
+    "de": {
+      "articlePageGenerated": true,
+      "h2": 6,
+      "mermaidDiagrams": 2,
+      "directedEdgesPerDiagram": [
+        3,
+        3
+      ],
+      "biographyHref": "/de/p/biography-dennis-ritchie/",
+      "pointerGuideHref": "/de/p/c-language-pointers-memory-management-stack-heap/",
+      "linkedTargetsGenerated": true
+    },
+    "en": {
+      "articlePageGenerated": true,
+      "h2": 6,
+      "mermaidDiagrams": 2,
+      "directedEdgesPerDiagram": [
+        3,
+        3
+      ],
+      "biographyHref": "/en/p/biography-dennis-ritchie/",
+      "pointerGuideHref": "/en/p/c-language-pointers-memory-management-stack-heap/",
+      "linkedTargetsGenerated": true
+    },
+    "es": {
+      "articlePageGenerated": true,
+      "h2": 6,
+      "mermaidDiagrams": 2,
+      "directedEdgesPerDiagram": [
+        3,
+        3
+      ],
+      "biographyHref": "/es/p/biography-dennis-ritchie/",
+      "pointerGuideHref": "/es/p/c-language-pointers-memory-management-stack-heap/",
+      "linkedTargetsGenerated": true
+    },
+    "fr": {
+      "articlePageGenerated": true,
+      "h2": 6,
+      "mermaidDiagrams": 2,
+      "directedEdgesPerDiagram": [
+        3,
+        3
+      ],
+      "biographyHref": "/fr/p/biography-dennis-ritchie/",
+      "pointerGuideHref": "/fr/p/c-language-pointers-memory-management-stack-heap/",
+      "linkedTargetsGenerated": true
+    },
+    "hi": {
+      "articlePageGenerated": true,
+      "h2": 6,
+      "mermaidDiagrams": 2,
+      "directedEdgesPerDiagram": [
+        3,
+        3
+      ],
+      "biographyHref": "/hi/p/biography-dennis-ritchie/",
+      "pointerGuideHref": "/hi/p/c-language-pointers-memory-management-stack-heap/",
+      "linkedTargetsGenerated": true
+    },
+    "id": {
+      "articlePageGenerated": true,
+      "h2": 6,
+      "mermaidDiagrams": 2,
+      "directedEdgesPerDiagram": [
+        3,
+        3
+      ],
+      "biographyHref": "/id/p/biography-dennis-ritchie/",
+      "pointerGuideHref": "/id/p/c-language-pointers-memory-management-stack-heap/",
+      "linkedTargetsGenerated": true
+    },
+    "ko": {
+      "articlePageGenerated": true,
+      "h2": 6,
+      "mermaidDiagrams": 2,
+      "directedEdgesPerDiagram": [
+        3,
+        3
+      ],
+      "biographyHref": "/ko/p/biography-dennis-ritchie/",
+      "pointerGuideHref": "/ko/p/c-language-pointers-memory-management-stack-heap/",
+      "linkedTargetsGenerated": true
+    },
+    "pt": {
+      "articlePageGenerated": true,
+      "h2": 6,
+      "mermaidDiagrams": 2,
+      "directedEdgesPerDiagram": [
+        3,
+        3
+      ],
+      "biographyHref": "/pt/p/biography-dennis-ritchie/",
+      "pointerGuideHref": "/pt/p/c-language-pointers-memory-management-stack-heap/",
+      "linkedTargetsGenerated": true
+    },
+    "ru": {
+      "articlePageGenerated": true,
+      "h2": 6,
+      "mermaidDiagrams": 2,
+      "directedEdgesPerDiagram": [
+        3,
+        3
+      ],
+      "biographyHref": "/ru/p/biography-dennis-ritchie/",
+      "pointerGuideHref": "/ru/p/c-language-pointers-memory-management-stack-heap/",
+      "linkedTargetsGenerated": true,
+      "additionalVerifiedHref": "/ru/p/automata-formal-language-theory/"
+    },
+    "zh-cn": {
+      "articlePageGenerated": true,
+      "h2": 6,
+      "mermaidDiagrams": 2,
+      "directedEdgesPerDiagram": [
+        3,
+        3
+      ],
+      "biographyHref": "/zh-cn/p/biography-dennis-ritchie/",
+      "pointerGuideHref": "/zh-cn/p/c-language-pointers-memory-management-stack-heap/",
+      "linkedTargetsGenerated": true
+    },
+    "zh-tw": {
+      "articlePageGenerated": true,
+      "h2": 6,
+      "mermaidDiagrams": 2,
+      "directedEdgesPerDiagram": [
+        3,
+        3
+      ],
+      "biographyHref": "/zh-tw/p/biography-dennis-ritchie/",
+      "pointerGuideHref": "/zh-tw/p/c-language-pointers-memory-management-stack-heap/",
+      "linkedTargetsGenerated": true
+    }
+  },
+  "warnings": [
+    "Existing missing search, archives, and home JSON layouts.",
+    "Existing missing Portuguese theme translation strings."
+  ],
+  "limitations": [
+    "The isolated build included only this article and the linked target bundles; it does not verify the full site.",
+    "Local generated pages do not confirm the live deployment."
+  ]
+}
