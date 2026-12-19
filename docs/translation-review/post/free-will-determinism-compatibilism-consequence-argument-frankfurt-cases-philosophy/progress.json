@@ -30,56 +30,73 @@
     "Section 4 es follow-up: aligned classical compatibilism and conditional-analysis objections, Locke/Hume framing, PAP context, Black/Jones responsibility questions, Dilemma Defense horns, blockage/buffer replies, Pereboom Tax Evasion, and Fischer semicompatibilism with Japanese; added SEP Compatibilism link. Full article scope remains incomplete.",
     "Section 4 fr follow-up: aligned classical compatibilism and conditional-analysis objections, Locke/Hume framing, PAP context, Black/Jones responsibility questions, Dilemma Defense horns, blockage/buffer replies, Pereboom Tax Evasion, and Fischer semicompatibilism with Japanese; added SEP Compatibilism link. Full article scope remains incomplete.",
     "Section 4 hi follow-up: aligned classical compatibilism and conditional-analysis objections, Locke/Hume framing, PAP context, Black/Jones responsibility questions, Dilemma Defense horns, blockage/buffer cases, Pereboom Tax Evasion, and Fischer semicompatibilism with Japanese; added SEP Compatibilism link. Full article scope remains incomplete.",
-    "Section 4 id follow-up: aligned classical compatibilism and conditional-analysis objections, Locke/Hume framing, PAP context, Black/Jones responsibility questions, Dilemma Defense horns, blockage/buffer cases, Pereboom Tax Evasion, and Fischer semicompatibilism with Japanese; added SEP Compatibilism link. Full article scope remains incomplete."
+    "Section 4 id follow-up: aligned classical compatibilism and conditional-analysis objections, Locke/Hume framing, PAP context, Black/Jones responsibility questions, Dilemma Defense horns, blockage/buffer cases, Pereboom Tax Evasion, and Fischer semicompatibilism with Japanese; added SEP Compatibilism link. Full article scope remains incomplete.",
+    "Section 4 de follow-up completed: classical conditional analysis and coercion objections, Locke/Hume framing, PAP, Black/Jones questions, Dilemma Defense horns, blockage/buffer cases, Pereboom Tax Evasion, and Fischer semicompatibilism compared with Japanese.",
+    "Section 4 ko follow-up completed: classical conditional analysis and coercion objections, Locke/Hume framing, PAP, Black/Jones questions, Dilemma Defense horns, blockage/buffer cases, Pereboom Tax Evasion, and Fischer semicompatibilism compared with Japanese.",
+    "Section 4 pt follow-up completed: classical conditional analysis and coercion objections, Locke/Hume framing, PAP, Black/Jones questions, Dilemma Defense horns, blockage/buffer cases, Pereboom Tax Evasion, and Fischer semicompatibilism compared with Japanese.",
+    "Section 4 ru follow-up completed: classical conditional analysis and coercion objections, Locke/Hume framing, PAP, Black/Jones questions, Dilemma Defense horns, blockage/buffer cases, Pereboom Tax Evasion, and Fischer semicompatibilism compared with Japanese.",
+    "Section 4 detailed comparison completed across all 12 translations and Japanese: classical compatibilism/conditional-analysis objections, PAP history, Black/Jones actual and counterfactual sequences and responsibility questions, Dilemma Defense horns, blockage/buffer responses, Pereboom Tax Evasion, and semicompatibilism. Sitewide/article-wide completion remains pending."
   ],
   "pending": [
-    "Continue detailed Section 4 alignment of the classical arguments, Locke example, and remaining Black/Jones/Dilemma Defense claims across the other 4 non-English translations; audit remaining equations, diagrams, and links.",
+    "Complete line-by-line meaning and terminology review of the remaining portions of sections 1–3 and 5–6 across all editions; audit all remaining equations, diagrams, and links.",
     "Native-speaker and subject-matter expert review.",
     "Browser visual/accessibility review of math and Mermaid rendering.",
     "Full-site integration build, publication, and post-publication verification."
   ],
   "limitations": [
-    "Partial AI review only: section 1 opening/position map, section 2 proof and selected replies, selected section 3 passages, section 4 selected PAP/Frankfurt claims, and section 5 neuroscience. The article is not fully reviewed and ledger entries remain scope-incomplete.",
-    "Other claims and arguments in section 3 were not all independently checked. The translated scope notes are AI drafts and await native-speaker review.",
-    "Hugo 0.139 minified article-slice build generated all 13 editions and all 13 rendered pages contained the section 3 SEP references. No full-site build, browser visual/accessibility inspection, deployment, or post-publication verification was completed.",
-    "Section 4 review is partial. The categorical PAP/Frankfurt claims and conclusion diagrams in the Japanese source, English edition, and 11 translated summaries were qualified; remaining section 4 arguments, equations, links, and details still require audit. Native-speaker and expert review is pending.",
-    "The dilemma-defense/Pereboom passage was directly audited only in Japanese and English, the editions containing the detailed exposition. Other editions are abbreviated and still need a full comparison of their own section 4 content. This AI review is not native-speaker or expert sign-off.",
-    "The classical compatibilism review covered the selected Hume summary in all 13 editions and the detailed conditional-analysis discussion in JA/EN only. Other historical claims and examples in section 4 remain unaudited; no native-speaker/expert sign-off has been obtained."
+    "Partial AI review only: selected passages in sections 1–3 and 5–6, plus a detailed cross-language comparison of the Section 4 topics listed in reviewedScope. The article remains incomplete and all ledger entries remain scope-incomplete.",
+    "Other claims and arguments in sections 1–4 were not all independently checked. The translated scope notes are AI drafts and await native-speaker review.",
+    "The isolated Hugo builds cover article slices only. Full-site integration, browser visual/accessibility inspection, deployment, and post-publication verification remain pending.",
+    "Some Section 4 arguments, examples, equations, links, and diagrams beyond the listed follow-up scope remain unaudited; no native-speaker or subject-matter-expert sign-off has been obtained."
   ],
   "sourceHash": "3d2b547ae53d502cd64aa27e0098184a4cf4ab53ffb825b4f99a7f096656bdfc",
   "translationHashes": {
     "index.ar.md": "62afcfe0f12362d0917ff69a70b45591c1b3b3306877170ef9f357a8896e6845",
-    "index.de.md": "cd804e165ec098c494b165bbef341cf2cfbfa4f970bc3867b98bc7f743072d02",
+    "index.de.md": "9f08bd34c41a7b41dea36b8d4a2c293b9a6f9786d465f1baa56bac359638a368",
     "index.en.md": "d47765a1bc8986fa6f46ac42c6264f9eb778355a489dfa6d31671e788542ab4a",
     "index.es.md": "04313e0e3a500b09c9aed074edba55edfbdfbfb3364ae29ac2a53b36b97173fd",
     "index.fr.md": "7a49eccce94fbb83a7f63f1d3465ca3d6995a27d2966f1b46f4f26123db3bdbd",
     "index.hi.md": "9b8d4f4863ed66d5443093045b92f05d2554edde2092b1d30b3a9089c9ada133",
     "index.id.md": "64ef141823c323d582a2b06627a70fb40e0299758a21b5261aaf8bda6fdae27d",
-    "index.ko.md": "4246ae052e73176595ad0f61924c4a83a024c138e2c7cbcb8bd5cbac1ec02cac",
-    "index.pt.md": "39ff3b8f6095cad6ab153f82753431e4df99b5b0a71988916d9d1b1b5217c3cf",
-    "index.ru.md": "b36bd90032f1a1188917770d95a45ad7f757406d1a9f8ada786e0d72e7c3fa4d",
+    "index.ko.md": "b7a7b585ce4d4fdb5476d525710a4fba9532ddf6cf870e5d953cd2f9e10e2c83",
+    "index.pt.md": "580dee9cd9a27d6dacff4534096b3ff5483f1bbd9bb04098ae7a1e6e77055be6",
+    "index.ru.md": "b208f5a14e80d0a819f6447c8629247a8d584941b64d3cda16e0ebcf7504cde7",
     "index.zh-cn.md": "414c5f318bd8f179f6357ef587645446703fa71596bf0db5e236df123bfc5050",
     "index.zh-tw.md": "27b541f7e84f8fdd2b696fc72032e5893a0b2b954fb3da321a21dd8cc2c457f9"
   },
   "buildVerification": {
     "date": "2026-12-19",
-    "command": "hugo --contentDir .review-build-freewill-southasia-section4-20261219/content --destination .review-build-freewill-southasia-section4-20261219/public --cleanDestinationDir --minify",
+    "command": "hugo --contentDir .review-build-freewill-fourlanguages-section4-20261219/content --destination .review-build-freewill-fourlanguages-section4-20261219/public --cleanDestinationDir --minify",
     "exitCode": 0,
     "generatedLocalizedArticlePages": 13,
     "renderedLocaleChecks": {
-      "hi": [
+      "de": [
         "conditional analysis and coercion objections",
-        "PAP context",
-        "Black/Jones responsibility questions",
+        "PAP and Black/Jones questions",
         "Dilemma Defense and both horns",
         "Pereboom Tax Evasion",
         "regulative/guidance control",
         "SEP Compatibilism URL"
       ],
-      "id": [
+      "ko": [
         "conditional analysis and coercion objections",
-        "PAP context",
-        "Black/Jones responsibility questions",
+        "PAP and Black/Jones questions",
+        "Dilemma Defense and both horns",
+        "Pereboom Tax Evasion",
+        "regulative/guidance control",
+        "SEP Compatibilism URL"
+      ],
+      "pt": [
+        "conditional analysis and coercion objections",
+        "PAP and Black/Jones questions",
+        "Dilemma Defense and both horns",
+        "Pereboom Tax Evasion",
+        "regulative/guidance control",
+        "SEP Compatibilism URL"
+      ],
+      "ru": [
+        "conditional analysis and coercion objections",
+        "PAP and Black/Jones questions",
         "Dilemma Defense and both horns",
         "Pereboom Tax Evasion",
         "regulative/guidance control",

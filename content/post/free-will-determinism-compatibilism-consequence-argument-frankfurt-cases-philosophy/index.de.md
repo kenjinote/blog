@@ -126,6 +126,10 @@ Doch <strong>Galen Strawson</strong> bewies 1994 mit seinem <strong>Basisargumen
 
 Hobbes und Hume unterscheiden Freiheit von äußerem Zwang; Hume zufolge schließen kausale Notwendigkeit und Handeln nach dem eigenen Willen einander nicht aus. Er verbindet die Zurechnung einer Handlung mit ihren regelmäßigen Beziehungen zu Motiven und Charakter. Wie seine Notwendigkeitslehre genau Verantwortung begründet, wird unterschiedlich interpretiert; sie ist keine allgemein anerkannte These, dass Determinismus allein für Verantwortung genügt. Siehe <a href="https://plato.stanford.edu/entries/hume-freewill/">SEP: Hume on Free Will</a>.
 
+Die Positionen von Hobbes und Hume sind nicht identisch. Auch John Lockes Beispiel eines Mannes, der unwissentlich in einem verschlossenen Zimmer sitzt, wurde für die spätere Debatte über alternative Handlungsmöglichkeiten wichtig. In der ersten Hälfte des 20. Jahrhunderts diskutierten G. E. Moore und A. J. Ayer konditionale Analysen: Vereinfacht bedeutet die Aussage, ein Akteur $S$ hätte anders als $A$ handeln können, dass er die andere Handlung hätte ausführen können, wenn er sie gewählt hätte. Das ist keine allgemein anerkannte Einheitsdefinition.
+
+Gegen solche Analysen wurden Einwände erhoben: Eine Person kann die Bedingung „Wenn sie anders gewählt hätte, hätte sie anders handeln können“ erfüllen und dennoch wegen eines Zwangs außerstande sein, diese Wahl überhaupt zu bilden. Die Beispiele von Austin und Lehrer zeigen, dass ein einfacher Konditionalsatz Fähigkeiten nicht immer erfasst. Auch das Fehlen äußerer Hindernisse erklärt möglicherweise nicht, wie innere Zwänge die Bildung und Kontrolle von Wünschen beeinflussen. Siehe <a href="https://plato.stanford.edu/entries/compatibilism/">SEP: Compatibilism</a>.
+
 ### Harry Frankfurts Herausforderung des Prinzips der alternativen Möglichkeiten (PAP, 1969)
 
 Das <strong>Prinzip der alternativen Möglichkeiten (PAP)</strong> fand in der Philosophiegeschichte breite, aber keine universelle Zustimmung. In den Debatten über Willensfreiheit und Determinismus wurde es bis etwa zur Mitte des 20. Jahrhunderts häufig von beiden Seiten vorausgesetzt. Harry Frankfurt stellte das Prinzip 1969 in seinem Aufsatz *„Alternate Possibilities and Moral Responsibility“* infrage (<a href="https://plato.stanford.edu/entries/alternative-possibilities/">SEP: Geschichte und Debatte des PAP</a>):
@@ -152,7 +156,22 @@ flowchart TD
     VOTE_ACT --> RESP["Frankfurts beabsichtigter Schluss: Verantwortung könnte trotz fehlender Alternativen bestehen.<br/>Ob das Beispiel PAP widerlegt, bleibt umstritten."]
 ```
 
-Frankfurts Fall soll zeigen, dass Jones womöglich verantwortlich ist, obwohl er nicht anders handeln konnte, weil der Chip in der <strong>aktualen Kausalsequenz</strong> nicht eingriff. Ob das PAP damit widerlegt ist, bleibt umstritten. <strong>John Martin Fischers Semikompatibilismus</strong> unterscheidet zwischen *regulativer Kontrolle* (anders handeln können) und *Steuerungskontrolle (Guidance Control)*.
+Der Fall wirft zwei Fragen auf. <strong>Hätte Jones für jemand anderen als $X$ stimmen können?</strong> Der Annahme zufolge würde Black eingreifen und ihn zu einer Stimme für $X$ zwingen, falls Jones $Y$ wählen wollte; ob solche Fälle alle relevanten Alternativen ausschließen, bleibt umstritten. <strong>Ist Jones moralisch dafür verantwortlich, für $X$ gestimmt zu haben?</strong> Frankfurts vorgeschlagene Antwort lautet ja: Der Chip griff nicht ein, und Jones handelte aus eigenen Gründen nach eigener Abwägung. Sowohl diese Intuition als auch der Erfolg des Falls beim Ausschluss von Alternativen sind umstritten.
+
+Frankfurt-Fälle lenken die Aufmerksamkeit darauf, wie eine Handlung tatsächlich zustande kam. Sie entscheiden jedoch weder allein die Debatte über Determinismus noch begründen sie eine allgemeine Verantwortungstheorie, die ausschließlich auf der aktualen Kausalsequenz beruht.
+
+### Die Dilemma-Verteidigung und ihre Antworten
+
+Die mit Robert Kane, David Widerker und Carl Ginet verbundene <strong>Dilemma-Verteidigung</strong> fragt, ob ein Frankfurt-Fall zugleich Jones’ Verantwortung und das Fehlen alternativer Handlungsmöglichkeiten sichern kann:
+
+* Bestimmt das vorherige Anzeichen Jones’ Wahl kausal, können Inkompatibilisten seine Verantwortung bestreiten; sie vorauszusetzen würde die strittige Frage bereits entscheiden.
+* Bestimmt das Anzeichen die Wahl nicht, scheint Jones eine echte Alternative zu behalten. Das ist der zweite Arm des Dilemmas; er hängt nicht von der Behauptung ab, der Apparat könne im letzten Moment nicht rechtzeitig eingreifen.
+
+Die <strong>Blockierungsfälle</strong> von Mele und Robb sowie Hunts <strong>Pufferfälle</strong> versuchen, Alternativen ohne ein kausal hinreichendes Vorzeichen auszuschließen. Ein Einwand lautet, dass bereits die Blockierung die Wahl kausal festlegen und so den ersten Arm des Dilemmas wieder aufgreifen könnte.
+
+Derk Perebooms <strong>Steuerhinterziehungsfall</strong> bietet eine Antwort vom Typ der Pufferfälle. Joe besitzt libertarische Freiheit und erwägt einen illegalen Steuerabzug. Ein starker moralischer Grund könnte ihn umstimmen; ob ein solcher Grund auftritt, ist jedoch nicht festgelegt, und sein Auftreten garantiert für sich genommen nicht, dass Joe die Steuer zahlt. Blacks Gerät soll eingreifen, wenn es einen moralischen Grund bestimmter Stärke erkennt. Im tatsächlichen Ablauf tritt kein solcher Grund auf, Joe hinterzieht Steuern und das Gerät bleibt inaktiv. Der Fall soll zeigen, dass Verantwortung bestehen könnte, obwohl das Gerät die Alternative verhindert hätte. Umstritten bleibt, ob er Alternativen ausschließt, ohne ihr Fehlen kausal festzulegen, und ob er das Verantwortungsurteil stützt.
+
+Fischers <strong>Semikompatibilismus</strong> betrifft die Vereinbarkeit moralischer Verantwortung mit Determinismus, nicht die Vereinbarkeit jeder Freiheitsauffassung mit Determinismus. Er unterscheidet <strong>regulative Kontrolle</strong> (anders handeln zu können) von <strong>Steuerungskontrolle</strong> durch den für Gründe empfänglichen Mechanismus des Akteurs. Diese Unterscheidung richtet den Blick auf den tatsächlichen Handlungsprozess, löst aber nicht für sich alle Einwände gegen Frankfurt-Fälle. Siehe <a href="https://plato.stanford.edu/entries/alternative-possibilities/">SEP: alternative Möglichkeiten, Dilemma und Antworten</a>.
 
 
 <strong>Einordnung:</strong> Frankfurt-Fälle wurden als Gegenbeispiele zum PAP vorgeschlagen. Ob sie alternative Handlungsmöglichkeiten tatsächlich ausschließen und ob unter diesen Bedingungen Verantwortung besteht, ist umstritten. Allein daraus folgt weder, dass das PAP widerlegt ist, noch dass Verantwortung nur von der tatsächlichen Kausalsequenz abhängt. Die <a href="https://plato.stanford.edu/entries/alternative-possibilities/">Stanford Encyclopedia of Philosophy</a> stellt Einwände und Antworten dar.
