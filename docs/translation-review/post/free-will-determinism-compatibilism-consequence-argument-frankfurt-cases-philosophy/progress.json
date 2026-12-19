@@ -43,14 +43,15 @@
     "Section 6 heading alignment: removed the unsupported Laplace-demon and criminal-justice-reform wording from the 11 localized headings; corrected Chinese Markdown link punctuation and verified all 12 translations link to the same four references as Japanese.",
     "Section 6 full conclusion pass across Japanese and all 12 translations: restored the closing distinction between causal explanation of human action and the normative question of social response; checked meaning, terminology, and the four shared references.",
     "Section 1: restored the missing three-proposition free-will trilemma exposition before the diagram in 11 translations and aligned terminology with Japanese.",
-    "Section 1 follow-up across all translations: aligned the estimated 10^26 brain-atom detail with Japanese and added the cited PMC source in all 12 language editions; removed neuron-count additions absent from the source in EN/KO/ZH."
+    "Section 1 follow-up across all translations: aligned the estimated 10^26 brain-atom detail with Japanese and added the cited PMC source in all 12 language editions; removed neuron-count additions absent from the source in EN/KO/ZH.",
+    "Section 1 formalization across 8 translations: corrected the event described by $P$ to occur at a later/future time t, matching Japanese and preserving the remote-past/future structure of the definition."
   ],
   "pending": [
     "Complete line-by-line meaning and terminology review of the remaining portions of sections 1–3 and 5 across all editions; audit all remaining equations, diagrams, and links. Sections 4 and 6 have completed targeted all-edition comparisons, while other review gates remain open.",
     "Native-speaker and subject-matter expert review.",
     "Browser visual/accessibility review of math and Mermaid rendering.",
     "Full-site integration build, publication, and post-publication verification.",
-    "Rerun the isolated article build and verify the corrected section 1 text and PMC citation in all 13 editions; the recorded render predates these edits."
+    "Rerun the isolated article build and verify the corrected section 1 exposition, P timing, and PMC citation in all 13 editions; the recorded render predates these edits."
   ],
   "limitations": [
     "Partial AI review only: selected passages in sections 1–3 and 5–6, plus a detailed cross-language comparison of the Section 4 topics listed in reviewedScope. The article remains incomplete and all ledger entries remain scope-incomplete.",
@@ -60,16 +61,16 @@
   ],
   "sourceHash": "b41a6d04336f6c8cd750a70c9c2d0f0511e8afd343739ac2612632e3dd959c54",
   "translationHashes": {
-    "index.ar.md": "cf7d37da28c642acc44654490750180383dc42d0ab1ea8583e6b4b31450f09f6",
-    "index.de.md": "d3c5246074aade05ddd1b8ae142532ab5b430183f43a123335fd8c03f667d929",
+    "index.ar.md": "6d9badb3044f88ecaadeaa839f03c48b6991b78139387bc0dae3d60fe8c4dd69",
+    "index.de.md": "0348a850ed403fc8677269d0c6bfd0bc7ba086d4d17000de4c23c6188a847cd4",
     "index.en.md": "da68966094c8a776ccfdb0bd9453b1273e82fad44b9e85ffdfaaa18ea3bdd351",
-    "index.es.md": "1e3fc05250690b7ddce27a9593417087f06faddb760f46dd2dcefa1f71543dc2",
-    "index.fr.md": "3bd21a54512ebbba256d3585fd43ef6dc8c4e8684004607bb5762172434e934e",
-    "index.hi.md": "4e5447998db9146f23afbc4e519cd7862939cf67a38e8917871cdf9327b06589",
-    "index.id.md": "682e16581f4a107caaf5d7ae179550f7c242d3c9583bae0436ace5f3cb68e582",
+    "index.es.md": "9fc994c68564ca1e8ff82b97ff528d6ec9b9f97b185083c383f2c4ff66ae3988",
+    "index.fr.md": "4791492306fc8f6693675645727ffc76c67a00c26763dcd806a9bd7806ca2b1c",
+    "index.hi.md": "eafa0411a0eac4ccc2d1b30501938b1933fd218ed8f53e9cf219c67dfcadfde0",
+    "index.id.md": "dcb6537ece6f286c667e07cdb4d848c846422c754180d4f6d67841382ab8fbf2",
     "index.ko.md": "05ac7a0420a51b0c4ae036b735e47c34a1e7a89195503f99e236cf9365afa401",
-    "index.pt.md": "8d2d917ca4389bc75fab6e49174cc56d7fbf97c519f4aa449df77207fb191ebf",
-    "index.ru.md": "0628129b652967690eb21e0c068f625e77f0ec2d0f9bd37f30292217f26a6f36",
+    "index.pt.md": "4cd3899bcaaa747b1ca8c2cc6f8756e9ac191ecc1092b6f35c0b6c09b8e8512d",
+    "index.ru.md": "d35e2f2ba4fb1b8ab76eef422b7e9e53787ebdba34bef60e76e791a53d1f88df",
     "index.zh-cn.md": "71bdab4aa9b75a1c144d8cf2d817d99e9fa1267ac6a8299de682c9d79d739519",
     "index.zh-tw.md": "e9693f2162e22bd94ebdb1c301493e0716678ef1499919714daf02a7ba89a98a"
   },
@@ -145,7 +146,7 @@
       "No browser visual/accessibility, full-site integration, publication, or post-publication checks."
     ],
     "staleAfterContentEdits": true,
-    "staleReason": "The recorded Hugo content-slice build predates both 2026-12-19 section 1 changes: the three-proposition trilemma restoration in 11 translations and the cited brain-atom estimate alignment in all 12 translations."
+    "staleReason": "The recorded Hugo content-slice build predates all 2026-12-19 section 1 corrections: the trilemma exposition in 11 translations, brain-atom estimate/citation alignment in 12 translations, and future-time wording for P in 8 translations."
   },
   "buildVerificationHistory": [
     {

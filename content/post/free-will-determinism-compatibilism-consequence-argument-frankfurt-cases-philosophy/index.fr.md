@@ -26,7 +26,7 @@ Pourtant, dès que nous considérons l'être humain à travers le prisme des sci
 
 En 1814, dans son *Essai philosophique sur les probabilités*, <strong>Pierre-Simon Laplace</strong> formula l'expérience de pensée du <strong>démon de Laplace</strong> : une intelligence qui connaîtrait à un instant donné toutes les forces qui animent la nature et la position de tous les êtres qui la composent embrasserait dans une même formule les mouvements des plus grands corps de l'univers et ceux du plus léger atome ; rien ne serait incertain pour elle, et l'avenir comme le passé serait présent à ses yeux.
 
-En métaphysique analytique contemporaine, le <strong>déterminisme causal</strong> se définit formellement en logique modale. Soit $P_0$ une proposition vraie décrivant l'état microphysique complet de l'univers à un instant $t_0$ du passé lointain (par exemple il y a un milliard d'années), soit $L$ la conjonction de toutes les lois fondamentales de la nature, et soit $P$ une proposition vraie décrivant une action humaine à l'instant présent $t$ (ex. : *« Vous levez la main droite à l'instant $t$ »*). Le déterminisme affirme l'implication stricte suivante :
+En métaphysique analytique contemporaine, le <strong>déterminisme causal</strong> se définit formellement en logique modale. Soit $P_0$ une proposition vraie décrivant l'état microphysique complet de l'univers à un instant $t_0$ du passé lointain (par exemple il y a un milliard d'années), soit $L$ la conjonction de toutes les lois fondamentales de la nature, et soit $P$ une proposition vraie décrivant une action humaine à un instant ultérieur $t$ (ex. : *« Vous lèverez la main droite à l'instant $t$ »*). Le déterminisme affirme l'implication stricte suivante :
 
 $$\Box \bigl( (P_0 \land L) \to P \bigr)$$
 

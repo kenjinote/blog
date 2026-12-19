@@ -26,7 +26,7 @@ Contudo, assim que observamos o ser humano sob a ótica das ciências naturais, 
 
 Em 1814, em seu *Ensaio filosófico sobre as probabilidades*, <strong>Pierre-Simon Laplace</strong> formulou o célebre experimento mental do <strong>Demônio de Laplace</strong>: uma inteligência que em um dado instante conhecesse todas as forças que animam a natureza e as posições de todos os seres que a compõem abrangeria em uma única fórmula os movimentos dos maiores corpos do universo e os do átomo mais leve; nada seria incerto para ela, e tanto o futuro quanto o passado estariam presentes diante de seus olhos.
 
-Na metafísica analítica contemporânea, o <strong>determinismo causal</strong> é definido rigorosamente por meio da lógica modal. Seja $P_0$ uma proposição verdadeira que descreve o estado microfísico completo do universo em um instante $t_0$ do passado remoto (por exemplo, há um bilhão de anos), seja $L$ a conjunção de todas as leis fundamentais verdadeiras da natureza, e seja $P$ uma proposição verdadeira que descreve uma ação humana no instante atual $t$ (ex.: *«Você levanta a mão direita no instante $t$»*). O determinismo afirma:
+Na metafísica analítica contemporânea, o <strong>determinismo causal</strong> é definido rigorosamente por meio da lógica modal. Seja $P_0$ uma proposição verdadeira que descreve o estado microfísico completo do universo em um instante $t_0$ do passado remoto (por exemplo, há um bilhão de anos), seja $L$ a conjunção de todas as leis fundamentais verdadeiras da natureza, e seja $P$ uma proposição verdadeira que descreve uma ação humana em um instante futuro $t$ (ex.: *«Você levantará a mão direita no instante $t$»*). O determinismo afirma:
 
 $$\Box \bigl( (P_0 \land L) \to P \bigr)$$
 
