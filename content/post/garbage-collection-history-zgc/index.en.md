@@ -20,7 +20,7 @@ In this article, we will unravel the history of memory management in computer sc
 
 ## 1. The Era of Chaos: Manual Memory Management and Its Limitations
 
-In the era before garbage collection existed (and even today in domains where languages like C, C++, and Rust thrive), memory management was the complete responsibility of the programmer. It was a process where the program secured memory from the OS when needed, and explicitly returned it to the OS when it was no longer needed.
+In environments that do not use tracing garbage collection, such as C and C++, programmers explicitly manage allocation and object lifetimes. Rust uses a different approach, with the compiler checking ownership and borrowing rules.
 
 ### The World of `malloc` and `free`
 
@@ -48,7 +48,7 @@ void process_data() {
 }
 ```
 
-The biggest advantages of this approach are "control" and "performance." Programmers could know exactly when and where memory was allocated and when it was freed, down to the millisecond. In early computer systems with severe hardware constraints, this absolute control was essential.
+The biggest advantages of this approach are "control" and "performance." Programmers explicitly request and release memory. In C, `malloc` usually obtains memory from a process allocator, and `free` returns the block to that allocator; whether the allocator returns it to the OS depends on its implementation and the situation. Explicit control was especially valuable in early computer systems with severe hardware constraints.
 
 ### The Three Deadly Sins Caused by Manual Management
 
@@ -103,7 +103,7 @@ graph TD;
 2. **Distribution of Pause Time:** The overhead of freeing memory is spread across the entire execution of the program, making it less likely to cause massive pause times like "Stop-The-World (STW)," which we will discuss later.
 
 **Cons:**
-1. **Counter Update Overhead:** Every time a pointer assignment occurs, increment and decrement instructions must be executed. In a multi-threaded environment, these counter updates must be atomic operations (like locks), becoming a major performance bottleneck.
+1. **Counter Update Overhead:** Adding or dropping a reference requires counter bookkeeping. When an object is shared across threads, atomic operations or other synchronization may be needed, and this management cost can affect performance.
 2. **The Fatal Flaw of Circular References:** This is its greatest weakness. If Object A references Object B, and Object B references Object A, even if neither A nor B is accessible from anywhere else in the program, their counts will never reach `0` because they reference each other, resulting in a permanent memory leak.
 
 To resolve circular references, developers had to explicitly use "Weak References," but this meant that "developers still had to be aware of memory dependencies," which ultimately meant it wasn't a completely automated solution.
@@ -150,7 +150,7 @@ graph TD;
 Mark and Sweep seemed like a perfect method for solving circular references, but it came with significant costs.
 
 The first cost is **Stop-The-World (STW)**.
-While the mark process is ongoing, if application threads (called mutators) change object reference relationships, there is a risk of missing live objects. Therefore, early GCs required completely stopping all application threads during the mark and sweep phases. The larger the heap size, the longer this pause time stretched—from seconds to tens of minutes—which was fatal for systems requiring real-time responsiveness.
+If application threads (mutators) change object references during marking, a collector may miss live objects. Simple stop-the-world implementations therefore pause application threads during GC to preserve consistency. Pause duration depends on the collector, heap, and application; large heaps can make it substantial.
 
 The second cost is **Memory Fragmentation**.
 The sites where garbage is collected during the sweep phase are scattered throughout the heap like Swiss cheese. Even if the total free space is sufficient, large contiguous memory blocks cannot be allocated, resulting in an OutOfMemoryError.
@@ -183,8 +183,8 @@ Based on this hypothesis, Generational GC logically divides the heap memory.
    Because there are many short-lived objects, the number of surviving objects in the Young generation is very small, allowing the copying to finish quickly and keeping STW times extremely short.
 
 2. **Old Generation (Tenured):**
-   The area where long-surviving objects are placed. When the Old generation fills up, a **Major GC (Full GC)** targeting the entire heap occurs.
-   Full GC takes time, but since short-lived objects have already been wiped out by Minor GCs in the Young generation, the frequency of Full GCs can be drastically reduced.
+   The area where long-surviving objects are placed. In classic generational collectors, collection of the Old generation or the whole heap depends on occupancy, available space, and collector-specific conditions. The rule "Old fills up, then Full GC" is a simplification; the terms Major GC and Full GC and their triggers vary by collector.
+   A Full GC can take time. Generational collection reclaims short-lived objects in the Young generation and aims to reduce how often the Old generation needs collection, but actual frequency depends on the application and collector.
 
 ```mermaid
 graph TD;
@@ -205,7 +205,7 @@ graph TD;
 
 There was another technical challenge to realizing Generational GC: "If an object in the Old generation references an object in the Young generation, how can we safely execute a GC solely on the Young generation (Minor GC)?" Tracing only from the GC roots would necessitate scanning the entire Old generation.
 
-To resolve this, a data structure called a "Card Table" was introduced. The Old generation is divided into small pages (cards), and when a write occurs creating a reference from Old to Young, a special piece of code called a Write Barrier is inserted to mark the corresponding card as "Dirty." During a Minor GC, only these Dirty cards need to be scanned in addition to the GC roots, completely eliminating the cost of scanning the entire Old generation.
+To resolve this, a data structure called a "Card Table" was introduced. The Old generation is divided into small pages (cards), and a Write Barrier records a card as "Dirty" when a reference from Old to Young is written. A Minor GC scans these Dirty cards in addition to the GC roots, reducing the need to scan the entire Old generation every time.
 
 With the advent of Generational GC (such as CMS: Concurrent Mark Sweep), Java gained an overwhelming market share in the enterprise space.
 
@@ -234,7 +234,7 @@ During GC, instead of compacting the entire heap at once, G1GC **"prioritizes co
 
 Furthermore, G1GC features soft real-time capabilities, attempting to adhere to a "pause time target" specified by the user (e.g., 200 milliseconds). Based on historical GC statistical data, it heuristically calculates "how many regions can be collected (copied) this time within 200 milliseconds" and dynamically determines the number of regions to collect (CSet: Collection Set).
 
-This made it possible to operate with predictable, short STW times even with heap sizes in the tens of gigabytes.
+This allows a pause-time target to be set, but the target is not a guarantee. Actual pauses vary with factors such as the root set, collection set, and heap state.
 
 ---
 
@@ -242,7 +242,7 @@ This made it possible to operate with predictable, short STW times even with hea
 
 While the introduction of G1GC drastically improved the issue of massive heaps, the fundamental problem—"as the heap size grows, the STW time will eventually increase proportionally" (especially during pointer updates during object relocation/compaction)—was not completely solved.
 
-To meet the strict requirements of financial systems, high-frequency trading, or massive real-time game servers where **"pauses of more than a few milliseconds are unacceptable under any circumstances,"** ultimate GC architectures were born that keep STW under 1 millisecond (sub-millisecond) even for heaps of several terabytes (TB). These are **ZGC (Z Garbage Collector)** and **Shenandoah GC**.
+ZGC and Shenandoah perform most of their collection work concurrently with the application and aim to keep pauses short even with large heaps. Oracle's JDK 24 guide says ZGC pauses do not exceed one millisecond. OpenJDK's Shenandoah documentation, by contrast, reports pauses of 0–10 ms in most cases and notes that results depend on the application, workload, and root set. These figures describe performance characteristics; neither collector provides a hard real-time deadline guarantee.
 
 ### The Magic of Concurrent Relocation
 
@@ -252,9 +252,9 @@ ZGC and Shenandoah accomplished the magical feat of performing even this **"obje
 
 ### ZGC's Core Technology: Colored Pointers and Load Barriers
 
-ZGC, spearheaded by Oracle, employs a revolutionary technology called **Colored Pointers**, maximizing the characteristics of 64-bit architectures.
+ZGC, spearheaded by Oracle, employs a technology called **Colored Pointers** that uses characteristics of 64-bit architectures. In JDK 24 and later, ZGC is generational; its non-generational mode was removed (JEP 490).
 
-Out of the 64-bit pointer space, only the lower 44 bits (up to 16TB) are actually used as memory addresses. ZGC uses some of the remaining upper bits as "metadata (color)."
+In the colored-pointer scheme used by ZGC on supported 64-bit configurations, 44 bits are used for addresses, allowing an address space of up to 16 TB. The usable range depends on the JVM implementation and platform. The diagram below is a simplified illustration of this design.
 These color bits record states such as "Is this pointer already marked?" or "Is the object this pointer refers to being relocated?"
 
 ```
@@ -262,7 +262,7 @@ These color bits record states such as "Is this pointer already marked?" or "Is 
    ...          1           0           0              0        1010101010101010...
 ```
 
-Furthermore, a very tiny assembly instruction called a **Load Barrier** is dynamically inserted at every place where the application reads (loads) a reference to an object.
+When an object reference is loaded, JIT/compiler-generated code applies a load barrier to inspect the pointer metadata. The barrier is implemented with machine instructions, but it is misleading to describe it as a tiny assembly instruction dynamically inserted at every source-code read.
 
 **How the Load Barrier Works:**
 1. An application thread reads a pointer.
@@ -271,7 +271,7 @@ Furthermore, a very tiny assembly instruction called a **Load Barrier** is dynam
 4. It looks up the "Forwarding Table" managed by ZGC and retrieves the correct new address.
 5. It rewrites the pointer itself to the new address (Self-Healing) and returns the object at the new address to the application.
 
-Thanks to this self-healing mechanism, even while GC threads are busy moving objects in the background, application threads can always safely access the "correct, up-to-date objects." STW is restricted to extremely limited phases like "GC root scanning" (usually under 1 millisecond), and the pause time remains the same whether the heap size is 10MB or 16TB.
+Thanks to this self-healing mechanism, application threads can access the correct object while GC threads move objects in the background. ZGC performs expensive GC work concurrently, and Oracle's guide says its pause times are independent of heap size. This does not mean that a 10 MB heap and a 16 TB heap have identical pause durations: pauses still vary with stop-the-world work such as root scanning and with the workload. Shenandoah also aims for short pauses, but OpenJDK reports 0–10 ms in most cases and notes that factors such as the root set affect them.
 
 ### Shenandoah's Core Technology: Brooks Pointers
 
@@ -295,4 +295,4 @@ While other approaches like static memory management via "compile-time ownership
 Perhaps it is worth taking a moment occasionally to reflect on the algorithms of GC, quietly but with transcendent skill, continuing to manage memory in the background.
 
 ---
-*Reference: The Garbage Collection Handbook, OpenJDK Wiki, various JEPs (JEP 333, JEP 189)*
+*References: [Oracle JDK 24 ZGC guide](https://docs.oracle.com/en/java/javase/24/gctuning/z-garbage-collector.html), [OpenJDK Shenandoah performance guidelines](https://wiki.openjdk.org/display/shenandoah/Main), [JEP 333](https://openjdk.org/jeps/333), [JEP 189](https://openjdk.org/jeps/189), [JEP 439](https://openjdk.org/jeps/439), and [JEP 490](https://openjdk.org/jeps/490).*

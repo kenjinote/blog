@@ -20,7 +20,7 @@ image: eyecatch.jpg
 
 ## 1. 混沌時代：手動記憶體管理及其極限
 
-在垃圾回收不存在的時代（以及現在 C、C++、Rust 等語言活躍的領域），記憶體管理完全是程式設計師的責任。這是一個程式需要時向作業系統（OS）申請配置記憶體，不再需要時明確歸還給 OS 的過程。
+在 C 和 C++ 等不使用追蹤式垃圾回收的環境中，程式設計師需要明確管理記憶體配置與物件生命週期。Rust 採取不同方式，由編譯器檢查所有權與借用規則。
 
 ### `malloc` 與 `free` 的世界
 
@@ -102,9 +102,7 @@ graph TD;
 1. **決定性的釋放:** 由於在參考歸零的瞬間就會釋放記憶體，資源的生命週期容易預測。
 2. **分散停頓時間 (Pause Time):** 釋放記憶體的負擔被分散到整個程式的執行過程中，不易發生後述的「Stop-The-World (STW)」那樣長時間的停頓。
 
-**缺點：**
-1. **計數器更新的額外負擔:** 每次發生指標賦值時，都必須執行遞增和遞減的指令。在多執行緒環境中，必須以原子操作（Atomic Operation，如鎖）來更新計數器，這會成為效能上的重大瓶頸。
-2. **循環參考 (Circular Reference) 的致命缺陷:** 這是最大的弱點。如果物件 A 指向物件 B，且物件 B 指向物件 A，即使程式中再也無法存取 A 和 B，因為互相參考的關係，它們的計數永遠不會變成 `0`，導致永久的記憶體洩漏。
+1. **計數器更新的額外負擔:** 新增或移除參考時都需要更新計數器。若物件由多個執行緒共用，可能需要原子操作或其他同步機制，這些管理成本會影響效能。
 
 為解決循環參考，開發者必須明確使用「弱參考 (Weak Reference)」。但歸根結底，這意味著「開發者必須意識到記憶體的依賴關係」，無法稱之為完全的自動化。
 
@@ -183,8 +181,7 @@ IBM 等研究人員對各種應用程式進行了記憶體效能分析（Profili
    因為短命物件很多，Young 區域內存活的物件非常少，複製過程能迅速完成，可將 STW 時間壓得極短。
 
 2. **老年代 (Old Generation / Tenured):**
-   放置長期存活物件的區域。當 Old 區域滿了時，會觸發針對整個 Heap 的 **Major GC (Full GC)**。
-   Full GC 雖然耗時，但短命的物件早已在 Young 區域的 Minor GC 中被一掃而空，因此 Full GC 發生的頻率得以大幅降低。
+   放置長期存活物件的區域。在傳統分代收集器中，是否回收老年代或整個 Heap，取決於使用量、可用空間和收集器本身的條件。「Old 區滿了就執行 Full GC」是簡化說法；Major GC 和 Full GC 的意思與觸發條件會因收集器而異。Full GC 可能耗時，實際頻率仍取決於應用程式與收集器。
 
 ```mermaid
 graph TD;
@@ -205,7 +202,7 @@ graph TD;
 
 為實現分代 GC，還面臨著另一個技術挑戰：「當 Old 區域的物件參考了 Young 區域的物件時，如何安全地只針對 Young 區域執行 GC (Minor GC)？」如果只從 GC Root 走訪，就必須掃描整個 Old 區域。
 
-為解決此問題，引入了名為「記憶卡表 (Card Table)」的資料結構。將 Old 區域分割為細小的分頁（卡片），當發生從 Old 到 Young 的參考寫入時，插入稱為寫入屏障 (Write Barrier) 的特殊程式碼，將該卡片標記為「髒的 (Dirty)」。在 Minor GC 時，除了 GC Root 以外，只需掃描這些 Dirty 卡片即可，完全消除了掃描整個 Old 區域的成本。
+為此引入了記憶卡表 (Card Table)。Old 區域會切分成小卡片；從 Old 寫入參考至 Young 時，寫入屏障會將對應卡片標記為 Dirty。Minor GC 除了 GC Root 之外也會檢查這些 Dirty 卡片，減少每次掃描整個 Old 區域的需要。
 
 隨著分代 GC（如 CMS: Concurrent Mark Sweep 等）的出現，Java 在企業級領域獲得了壓倒性的市占率。
 
@@ -234,7 +231,11 @@ G1GC 透過並行標記 (Concurrent Marking，與應用程式執行平行進行�
 
 此外，G1GC 具有軟即時性 (Soft Real-time)，會努力遵守使用者指定的「目標停頓時間（例如：200 毫秒）」。它會根據過去 GC 的統計資料，透過啟發式方法計算「在 200 毫秒內，這次能回收（複製）多少個 Region」，藉此動態決定要回收的 Region 數量（CSet: Collection Set）。
 
-有了這個機制，即使面對數十 GB 的 Heap 大小，也能以可預測的短暫 STW 來進行運作。
+---
+
+
+
+G1GC 可設定停頓時間目標，但不保證一定達成。實際停頓會受根集合、回收集合與 Heap 狀態等因素影響。
 
 ---
 
@@ -242,7 +243,7 @@ G1GC 透過並行標記 (Concurrent Marking，與應用程式執行平行進行�
 
 雖然 G1GC 的出現大幅改善了巨大 Heap 的問題，但「Heap 越大，STW 的時間終究會成正比增加」的根本問題（尤其是物件重新配置與壓縮時的指標更新）並未完全解決。
 
-金融系統、高頻交易、大規模即時遊戲伺服器等領域，有著**「在任何情況下都不允許超過幾毫秒的停頓」**的嚴格要求。為了滿足這些需求，即使是數 Terabytes (TB) 的 Heap，也能將 STW 壓制在 1 毫秒以下（次毫秒級別）的究極 GC 架構誕生了，那就是 **ZGC (Z Garbage Collector)** 與 **Shenandoah GC**。
+ZGC 與 Shenandoah 會與應用程式並行執行大部分 GC 工作，以縮短停頓。Oracle 的 JDK 24 指南指出，ZGC 停頓不超過 1 毫秒；OpenJDK 指出 Shenandoah 多數情況為 0–10 毫秒，且會受應用程式、負載與根集合影響。這些是效能特性，並非嚴格即時期限保證。
 
 ### 並行重定位 (Concurrent Relocation) 的魔法
 
@@ -252,17 +253,16 @@ ZGC 和 Shenandoah 達成了如同魔法般的偉業，也就是**「就連物�
 
 ### ZGC 的核心技術：著色指標 (Colored Pointers) 與載入屏障 (Load Barrier)
 
-由 Oracle 主導開發的 ZGC，採用了發揮 64 位元架構特性到極致的劃時代技術：**著色指標 (Colored Pointers)**。
+由 Oracle 主導開發的 ZGC，採用了發揮 64 位元架構特性到極致的劃時代技術：**著色指標 (Colored Pointers)**。 從 JDK 24 起，ZGC 為分代式 GC；非分代模式已移除（JEP 490）。
 
-在 64 位元的指標空間中，實際用作記憶體位址的只有較低的 44 個位元（最大 16TB）左右。ZGC 利用剩下的較高位元的一部分作為「中繼資料 (Metadata，即顏色)」。
-這些顏色位元會記錄如「這個指標是否已標記？」、「這個指標所指向的物件是否正在移動 (Relocated) 中？」等狀態。
+在支援的 64 位元組態中，ZGC 著色指標設計使用 44 個位元表示位址，可處理最大 16 TB 的位址空間。可用範圍取決於 JVM 與平台。圖示為簡化說明。
 
 ```
 [ Unused ] [ Marked0 ] [ Marked1 ] [ Remapped ] [ Finalizable ] [   Object Address (44 bits)   ]
    ...          1           0           0              0        1010101010101010...
 ```
 
-此外，在應用程式讀取（Load）物件參考的所有地方，都會動態插入被稱為 **載入屏障 (Load Barrier)** 的極少量組合語言指令。
+讀取物件參考時，JIT／編譯器產生的程式碼會套用載入屏障檢查指標中繼資料。載入屏障以機器指令實作，並非在原始碼每個讀取位置動態插入一條極小的組合語言指令。
 
 **載入屏障的運作方式:**
 1. 應用程式執行緒讀取指標。
@@ -271,7 +271,7 @@ ZGC 和 Shenandoah 達成了如同魔法般的偉業，也就是**「就連物�
 4. 參照 ZGC 管理的「轉發表 (Forwarding Table)」，取得新的正確位址。
 5. 將指標本身更新為新位址（自我修復 Self-Healing），並將新位址的物件回傳給應用程式。
 
-藉由這個自我修復機制，即使 GC 執行緒正在背景拼命移動物件，應用程式執行緒也始終能安全地存取「正確且最新的物件」。STW 被限制在「掃描 GC Root」等極小範圍的階段（通常在 1 毫秒以下），無論 Heap 大小是 10MB 還是 16TB，停頓時間都不會改變。
+Oracle 指出 ZGC 停頓時間與 Heap 大小無關，但這不代表 10 MB 與 16 TB Heap 的停頓時長完全相同；根掃描等 STW 工作和實際負載仍會造成影響。Shenandoah 也會受根集合等因素影響；OpenJDK 指出多數情況為 0–10 毫秒。
 
 ### Shenandoah 的核心技術：布魯克斯指標 (Brooks Pointers)
 
@@ -295,4 +295,4 @@ Shenandoah 會在所有物件的標頭區域前方，配置一個稱為 **布魯
 偶爾，不妨也對那些在背後默默地、卻以超凡技巧持續管理著記憶體的 GC 演算法，寄予一些敬意吧。
 
 ---
-*Reference: The Garbage Collection Handbook, OpenJDK Wiki, various JEPs (JEP 333, JEP 189)*
+*References: [Oracle JDK 24 ZGC guide](https://docs.oracle.com/en/java/javase/24/gctuning/z-garbage-collector.html), [OpenJDK Shenandoah performance guidelines](https://wiki.openjdk.org/display/shenandoah/Main), [JEP 333](https://openjdk.org/jeps/333), [JEP 189](https://openjdk.org/jeps/189), [JEP 439](https://openjdk.org/jeps/439), and [JEP 490](https://openjdk.org/jeps/490).*

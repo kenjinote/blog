@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "article": "post/garbage-collection-history-zgc",
+  "reviewedAt": "2026-12-19",
+  "reviewer": "Codex (AI)",
+  "source": "post/garbage-collection-history-zgc/index.md",
+  "translations": [
+    "post/garbage-collection-history-zgc/index.ar.md",
+    "post/garbage-collection-history-zgc/index.de.md",
+    "post/garbage-collection-history-zgc/index.en.md",
+    "post/garbage-collection-history-zgc/index.es.md",
+    "post/garbage-collection-history-zgc/index.fr.md",
+    "post/garbage-collection-history-zgc/index.hi.md",
+    "post/garbage-collection-history-zgc/index.id.md",
+    "post/garbage-collection-history-zgc/index.ko.md",
+    "post/garbage-collection-history-zgc/index.pt.md",
+    "post/garbage-collection-history-zgc/index.ru.md",
+    "post/garbage-collection-history-zgc/index.zh-cn.md",
+    "post/garbage-collection-history-zgc/index.zh-tw.md"
+  ],
+  "targetedPass": {
+    "sections": [
+      1,
+      2,
+      4,
+      5,
+      6
+    ],
+    "areas": [
+      "meaning of corrected high-risk claims",
+      "terminology in changed technical passages",
+      "C code body equivalence",
+      "external reference URL parity",
+      "GC performance claims cross-checked to primary documentation"
+    ]
+  },
+  "completeArticleReview": false,
+  "remaining": [
+    "Line-by-line meaning and terminology review for every paragraph of sections 1–6 in all editions",
+    "Full internal-link target validation",
+    "Browser and accessibility review of all locale renderings",
+    "Native-speaker review and deployed-page post-publication checks"
+  ]
+}

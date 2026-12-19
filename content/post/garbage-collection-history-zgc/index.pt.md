@@ -20,7 +20,7 @@ Neste artigo, vamos desvendar a história do gerenciamento de memória na ciênc
 
 ## 1. A Era do Caos: Gerenciamento Manual de Memória e Suas Limitações
 
-Na era em que a coleta de lixo não existia (e mesmo hoje em áreas onde linguagens como C, C++ e Rust ainda são predominantes), o gerenciamento de memória era de total responsabilidade do programador. O processo consistia no programa solicitando memória do SO (Sistema Operacional) quando necessário e retornando-a explicitamente ao SO quando não era mais precisa.
+Em ambientes sem coleta de lixo por rastreamento, como C e C++, os programadores gerenciam explicitamente a alocação de memória e o tempo de vida dos objetos. Rust adota outra abordagem: o compilador verifica as regras de propriedade e empréstimo.
 
 ### O Mundo de `malloc` e `free`
 
@@ -103,7 +103,7 @@ graph TD;
 2. **Distribuição do Tempo de Pausa (Pause Time):** Como a carga da liberação de memória é distribuída ao longo da execução do programa, grandes tempos de pausa, como o "Stop-The-World (STW)" discutido posteriormente, são menos propensos a ocorrer.
 
 **Desvantagens:**
-1. **Sobrecarga de Atualização do Contador (Overhead):** Toda vez que uma atribuição de ponteiro ocorre, instruções de incremento e decremento devem ser executadas. Em um ambiente multithread, essa atualização de contador deve ser feita por meio de operações atômicas (como locks), tornando-se um grande gargalo de desempenho.
+1. **Sobrecarga de Atualização do Contador (Overhead):** Adicionar ou remover uma referência exige atualizar o contador. Se um objeto for compartilhado entre threads, operações atômicas ou outra sincronização podem ser necessárias, e esse custo pode afetar o desempenho.
 2. **Falha Fatal de Referência Circular (Circular Reference):** Essa é a maior fraqueza. Se o Objeto A referencia o Objeto B, e o Objeto B referencia o Objeto A, mesmo que nem A nem B estejam acessíveis de qualquer lugar do programa, os contadores nunca chegarão a `0` porque eles continuam referenciando um ao outro, resultando em um vazamento de memória permanente.
 
 Para resolver a referência circular, os desenvolvedores precisam usar explicitamente "Referências Fracas (Weak References)", mas isso significa que "os desenvolvedores ainda devem estar cientes das dependências de memória", o que falha em ser uma automação completa.
@@ -183,8 +183,7 @@ Com base nesta hipótese, o GC Geracional divide o heap logicamente em geraçõe
    Como existem muitos objetos de vida curta, pouquíssimos objetos sobrevivem na Geração Jovem. As cópias são completadas de forma extremamente rápida, mantendo o tempo de STW extremamente curto.
 
 2. **Geração Antiga (Old Generation / Tenured):**
-   É a área onde os objetos que sobreviveram por longos períodos de tempo são colocados. Quando a Geração Antiga fica cheia, um **Major GC (Full GC)**, direcionado a todo o heap, ocorre.
-   Um Full GC leva muito tempo, mas uma vez que a maioria dos objetos de curta duração já foi varrida durante o Minor GC na Geração Jovem, a frequência do próprio Full GC pode ser drasticamente reduzida.
+   É a área dos objetos longevos. Em coletores geracionais clássicos, a coleta da geração Old ou de todo o heap depende da ocupação, do espaço livre e das condições do coletor. A regra “Old cheia, então ocorre Full GC” é uma simplificação; o significado e os gatilhos de Major GC e Full GC variam conforme o coletor. Um Full GC pode levar tempo. O GC geracional busca reduzir a frequência de coleta da geração Old, mas a frequência real depende da aplicação e do coletor.
 
 ```mermaid
 graph TD;
@@ -205,7 +204,7 @@ graph TD;
 
 Para realizar o GC Geracional, havia outro desafio técnico: "Quando um objeto na Geração Antiga referencia um objeto na Geração Jovem, como executar com segurança um GC visando apenas a Geração Jovem (Minor GC)?". Rastreando a partir das raízes do GC, você seria forçado a escanear a Geração Antiga inteira.
 
-Para resolver isso, foi introduzida uma estrutura de dados chamada "Tabela de Cartões (Card Table)". A Geração Antiga é dividida em pequenas páginas (cartões). Quando há uma gravação de referência da Geração Antiga para a Jovem, um código especial chamado Barreira de Gravação (Write Barrier) é inserido, marcando o cartão específico como "Sujo (Dirty)". Durante um Minor GC, além das raízes do GC, apenas esses cartões "Sujos" precisam ser escaneados. O custo de escanear toda a Geração Antiga foi completamente eliminado.
+Para isso, foi introduzida a estrutura Card Table. A geração Old é dividida em cartões pequenos. Uma Write Barrier marca um cartão como Dirty ao gravar uma referência de Old para Young. Um Minor GC verifica esses cartões junto com as raízes do GC, reduzindo a necessidade de percorrer toda a geração Old a cada vez.
 
 Com o advento dos GCs Geracionais (como CMS: Concurrent Mark Sweep), a linguagem Java obteve grande domínio de participação em ambientes corporativos (Enterprise).
 
@@ -234,7 +233,9 @@ Durante um GC, em vez de compactar o heap inteiro de uma vez, o G1GC recupera as
 
 Ainda além, o G1GC suporta abordagens de "soft real-time" que tentam se adequar aos "tempos de pausa almejados (por ex., 200 milissegundos)" estabelecidos pelo usuário. Ao basear as estatísticas nos ciclos GC anteriores, ele utiliza heurísticas para estimar "quantas regiões nós podemos coletar (copiar) nos 200 ms disponíveis desta vez", definindo dinamicamente o número de regiões a coletar (CSet: Collection Set).
 
-Isso possibilitou rodar heaps de dezenas de GBs, entregando tempos de STW previsíveis e curtos.
+
+
+O G1GC permite definir um objetivo de pausa, mas não o garante. A duração real varia conforme fatores como o conjunto de raízes, o conjunto de coleta e o estado do heap.
 
 ---
 
@@ -242,7 +243,7 @@ Isso possibilitou rodar heaps de dezenas de GBs, entregando tempos de STW previs
 
 O advento do G1GC ajudou em muito o problema do tamanho massivo de heap. Porém, o problema básico, de que "conforme os tamanhos do heap aumentam, os tempos de STW acabarão aumentando proporcionalmente" (em particular devido às atualizações de ponteiros durante a re-alocação e compactação do objeto), permaneceu não completamente resolvido.
 
-Sistemas financeiros, de negociação de alta frequência e servidores de jogos massivos em tempo real têm o rigoroso requisito de que **"Nenhuma pausa acima de um ou alguns milissegundos é aceitável, não importa em que condições."** Visando atender esses gargalos, arquiteturas definitivas de GC foram criadas para restringir STW ao nível sub-milissegundo, mesmo com heaps de centenas de terabytes (TB). Estes são o **ZGC (Z Garbage Collector)** e o **Shenandoah GC**.
+ZGC e Shenandoah executam a maior parte do trabalho de GC em paralelo com a aplicação para reduzir pausas. O guia da Oracle para JDK 24 diz que as pausas do ZGC não excedem um milissegundo; o OpenJDK informa que as do Shenandoah ficam entre 0 e 10 ms na maioria dos casos e dependem da aplicação, da carga e do conjunto de raízes. São características de desempenho, não garantia de prazo rígido de tempo real.
 
 ### A Mágica do Reposicionamento Concorrente (Concurrent Relocation)
 
@@ -252,17 +253,16 @@ ZGC e Shenandoah superaram isso fazendo até mesmo a **"movimentação dos objet
 
 ### A Tecnologia Central do ZGC: Ponteiros Coloridos (Colored Pointers) e Barreiras de Leitura (Load Barriers)
 
-O ZGC, liderado em desenvolvimento pela Oracle, explorou plenamente e implementou uma tecnologia surpreendente de características para arquiteturas 64 bits chamadas **Ponteiros Coloridos (Colored Pointers)**.
+O ZGC, liderado em desenvolvimento pela Oracle, explorou plenamente e implementou uma tecnologia surpreendente de características para arquiteturas 64 bits chamadas **Ponteiros Coloridos (Colored Pointers)**. A partir do JDK 24, o ZGC é geracional; seu modo não geracional foi removido (JEP 490).
 
-Na extensão dos endereços do espaço de ponteiros de 64 bits, apenas as posições dos 44 bits mais baixos são verdadeiramente usados ​​como os endereços de memória (em um arranjo máximo de cerca de 16TB). O ZGC se apropria de um pouco dos resíduos "altos" transformando em uma extensão para armazenamento "metadados" ("cor").
-Esses bits da cor abrigam situações de estado tais como "Este ponteiro já foi marcado (Marked)?", ou "O objeto ao qual ele aponta foi movido (Relocated)?".
+Nas configurações de 64 bits compatíveis, o esquema de ponteiros coloridos do ZGC usa 44 bits para endereços e permite espaço de até 16 TB. O intervalo disponível depende da JVM e da plataforma. O diagrama é simplificado.
 
 ```
 [ Não Usado ] [ Marked0 ] [ Marked1 ] [ Remapped ] [ Finalizable ] [   Endereço do Objeto (44 bits)   ]
    ...            1           0           0              0        1010101010101010...
 ```
 
-Adicionalmente, nas etapas em que uma aplicação vai carregar (Ler - Load) as referências a tais objetos, é dinamicamente inserida a instrução assemble bem curta apelidada de **Barreira de Leitura (Load Barrier)**.
+Ao carregar uma referência de objeto, o código gerado pelo JIT/compilador aplica uma barreira de leitura para verificar os metadados do ponteiro. Ela usa instruções de máquina; não é uma pequena instrução assembly inserida dinamicamente em cada leitura do código-fonte.
 
 **Como Funciona a Barreira de Leitura:**
 1. As threads da aplicação leem os ponteiros.
@@ -271,7 +271,7 @@ Adicionalmente, nas etapas em que uma aplicação vai carregar (Ler - Load) as r
 4. Ele adquire/checa o atual Endereço de repasse (Forwarding Table) gerenciado pelo ZGC para descobrir sua localidade definitiva correta.
 5. O ponteiro é diretamente atualizado em endereço com destino na nova localidade (Tratativa própria do método chamada: Auto-Cura / Self-Healing) entregando perfeitamente às aplicações, seus objetos nos novos endereços.
 
-Pelos propósitos desse mecanismo Auto-Curativo (Self-Healing), mesmo havendo momentos nos quais linhas (threads) de GC estão vigorosamente no plano de fundo fazendo a locomoção de muitos objetos, o fluxo da aplicação se comunica segura e estritamente rumo a acessar "objetos da localidade realística mais exata/modernizada e validada". Os períodos STW permanecem drasticamente reduzidos ao que se restringe pelas "varreduras curtas e breves originando das GC Roots" (muitas vezes abaixo de 1 milissegundo de duração) – O que faz esse curto tempo de recusa persistir igual não variando sobre qual for o cenário: a dimensão do heap (10MBs ou 16TBs).
+A Oracle diz que as pausas do ZGC independem do tamanho do heap, mas isso não significa durações idênticas entre 10 MB e 16 TB: a varredura das raízes e a carga também influenciam. As pausas do Shenandoah dependem de fatores como o conjunto de raízes; o OpenJDK relata 0 a 10 ms na maioria dos casos.
 
 ### A Tecnologia Central de Shenandoah: Ponteiros de Brooks (Brooks Pointers)
 
@@ -295,4 +295,4 @@ Outras abordagens, como o gerenciamento estático de memória baseado em um "mod
 Ocasionalmente, você pode querer reservar um momento para refletir sobre os algoritmos GC, trabalhando silenciosamente nos bastidores com extrema técnica e habilidade, continuando a gerenciar perfeitamente a memória.
 
 ---
-*Referência: The Garbage Collection Handbook, OpenJDK Wiki, vários JEPs (JEP 333, JEP 189)*
+*References: [Oracle JDK 24 ZGC guide](https://docs.oracle.com/en/java/javase/24/gctuning/z-garbage-collector.html), [OpenJDK Shenandoah performance guidelines](https://wiki.openjdk.org/display/shenandoah/Main), [JEP 333](https://openjdk.org/jeps/333), [JEP 189](https://openjdk.org/jeps/189), [JEP 439](https://openjdk.org/jeps/439), and [JEP 490](https://openjdk.org/jeps/490).*

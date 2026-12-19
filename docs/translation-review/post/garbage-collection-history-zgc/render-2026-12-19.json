@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "article": "post/garbage-collection-history-zgc",
+  "builtAt": "2026-12-19",
+  "command": "hugo --contentDir .review-build-gc-zgc-20261219-milestone/content --destination .review-build-gc-zgc-20261219-milestone/public --cleanDestinationDir",
+  "hugo": "v0.139.0 extended windows/amd64",
+  "result": "success",
+  "articleHtmlPageCount": 13,
+  "articleHtmlPages": [
+    "ar/p/garbage-collection-history-zgc/index.html",
+    "de/p/garbage-collection-history-zgc/index.html",
+    "en/p/garbage-collection-history-zgc/index.html",
+    "es/p/garbage-collection-history-zgc/index.html",
+    "fr/p/garbage-collection-history-zgc/index.html",
+    "hi/p/garbage-collection-history-zgc/index.html",
+    "id/p/garbage-collection-history-zgc/index.html",
+    "ko/p/garbage-collection-history-zgc/index.html",
+    "p/garbage-collection-history-zgc/index.html",
+    "pt/p/garbage-collection-history-zgc/index.html",
+    "ru/p/garbage-collection-history-zgc/index.html",
+    "zh-cn/p/garbage-collection-history-zgc/index.html",
+    "zh-tw/p/garbage-collection-history-zgc/index.html"
+  ],
+  "checks": [
+    "13 locale article pages plus Japanese alias rendered",
+    "all 6 expected reference URLs present in each rendered article",
+    "Mermaid markup present in each rendered article",
+    "source audit: 7 H2, 15 H3, 12 fence delimiters and 3 Mermaid blocks in all 13 editions"
+  ],
+  "warnings": [
+    "Slice build reports missing search/archive and JSON-home layouts because unrelated site content was omitted from the isolated contentDir.",
+    "Portuguese translation-string warnings for existing theme labels were emitted."
+  ],
+  "notChecked": [
+    "Browser visual appearance",
+    "Accessibility/screen-reader behavior",
+    "Deployed production pages"
+  ]
+}

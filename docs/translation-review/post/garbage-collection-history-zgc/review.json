@@ -1,0 +1,569 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/garbage-collection-history-zgc/index.ar.md": {
+      "source": "post/garbage-collection-history-zgc/index.md",
+      "sourceHash": "20d83c903bcd74107c447a2aa7ac49f0cbac229f3d0c2c1f26e12a9fd5176e3d",
+      "translationHash": "fd1d37c431fdaaf5c57a9f332919f8040895822dc4c0307fb88df98319e5d44a",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the Japanese source and this edition in the corrected high-risk passages: manual-memory ownership framing, reference-count synchronization cost, generational collection terminology, card-table scanning scope, G1 pause-target guarantee, and ZGC/Shenandoah pause behavior and limits. Full prose-by-prose review of every section is still pending."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terminology in the revised passages for reference counting, Old/Young generations, Major/Full GC, card table and write barrier, pause targets, colored pointers, load barriers, and collector-specific behavior. Remaining article sections have not all received a full terminology pass."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no mathematical equations or quantitative derivations to compare; performance figures and technical claims were checked against the listed primary documentation."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both C code blocks with the Japanese source in all 13 editions. After removing localized // comments and whitespace, both code bodies match exactly. Mermaid block structure was also checked; code was not executed and rendered diagrams were not visually reviewed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Confirmed all six external reference URLs are present in all 13 editions, including Oracle JDK 24 ZGC, OpenJDK Shenandoah, and the cited JEPs. Internal links and every link destination have not yet received a full target-by-target audit."
+        }
+      },
+      "summary": "Partial AI review of the ar edition: corrected and cross-checked high-risk GC explanations across all 13 editions, including Java 24 ZGC/Shenandoah performance qualifications and matching C code bodies and references. This is not a full-article proofreading sign-off; unreviewed prose, internal link targets, rendered-page inspection, and native-speaker review remain open.",
+      "limitations": [
+        "This is a partial technical review. Every paragraph in all sections has not been compared line by line with the source; the ledger entry remains scope-incomplete.",
+        "Reviewer was Codex (AI); native-speaking editorial review has not been completed.",
+        "C code bodies were compared but not executed. Mermaid diagrams were structurally checked but not visually reviewed in the browser.",
+        "Six external URLs were compared across editions; a full internal-link target audit remains pending.",
+        "The article has not been published from this review milestone; deployed-page and post-publication checks remain pending."
+      ],
+      "referencesChecked": [
+        "https://docs.oracle.com/en/java/javase/24/gctuning/z-garbage-collector.html",
+        "https://wiki.openjdk.org/display/shenandoah/Main",
+        "https://openjdk.org/jeps/333",
+        "https://openjdk.org/jeps/189",
+        "https://openjdk.org/jeps/439",
+        "https://openjdk.org/jeps/490"
+      ]
+    },
+    "post/garbage-collection-history-zgc/index.de.md": {
+      "source": "post/garbage-collection-history-zgc/index.md",
+      "sourceHash": "20d83c903bcd74107c447a2aa7ac49f0cbac229f3d0c2c1f26e12a9fd5176e3d",
+      "translationHash": "504b0a17b70670bef583479779fed621fae4d657736b5eebff96c261ec221f3a",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the Japanese source and this edition in the corrected high-risk passages: manual-memory ownership framing, reference-count synchronization cost, generational collection terminology, card-table scanning scope, G1 pause-target guarantee, and ZGC/Shenandoah pause behavior and limits. Full prose-by-prose review of every section is still pending."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terminology in the revised passages for reference counting, Old/Young generations, Major/Full GC, card table and write barrier, pause targets, colored pointers, load barriers, and collector-specific behavior. Remaining article sections have not all received a full terminology pass."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no mathematical equations or quantitative derivations to compare; performance figures and technical claims were checked against the listed primary documentation."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both C code blocks with the Japanese source in all 13 editions. After removing localized // comments and whitespace, both code bodies match exactly. Mermaid block structure was also checked; code was not executed and rendered diagrams were not visually reviewed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Confirmed all six external reference URLs are present in all 13 editions, including Oracle JDK 24 ZGC, OpenJDK Shenandoah, and the cited JEPs. Internal links and every link destination have not yet received a full target-by-target audit."
+        }
+      },
+      "summary": "Partial AI review of the de edition: corrected and cross-checked high-risk GC explanations across all 13 editions, including Java 24 ZGC/Shenandoah performance qualifications and matching C code bodies and references. This is not a full-article proofreading sign-off; unreviewed prose, internal link targets, rendered-page inspection, and native-speaker review remain open.",
+      "limitations": [
+        "This is a partial technical review. Every paragraph in all sections has not been compared line by line with the source; the ledger entry remains scope-incomplete.",
+        "Reviewer was Codex (AI); native-speaking editorial review has not been completed.",
+        "C code bodies were compared but not executed. Mermaid diagrams were structurally checked but not visually reviewed in the browser.",
+        "Six external URLs were compared across editions; a full internal-link target audit remains pending.",
+        "The article has not been published from this review milestone; deployed-page and post-publication checks remain pending."
+      ],
+      "referencesChecked": [
+        "https://docs.oracle.com/en/java/javase/24/gctuning/z-garbage-collector.html",
+        "https://wiki.openjdk.org/display/shenandoah/Main",
+        "https://openjdk.org/jeps/333",
+        "https://openjdk.org/jeps/189",
+        "https://openjdk.org/jeps/439",
+        "https://openjdk.org/jeps/490"
+      ]
+    },
+    "post/garbage-collection-history-zgc/index.en.md": {
+      "source": "post/garbage-collection-history-zgc/index.md",
+      "sourceHash": "20d83c903bcd74107c447a2aa7ac49f0cbac229f3d0c2c1f26e12a9fd5176e3d",
+      "translationHash": "408bb9e94e93c96743245aadeed325cfa822f9d7485f942de04bf8c2cb136b4b",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the Japanese source and this edition in the corrected high-risk passages: manual-memory ownership framing, reference-count synchronization cost, generational collection terminology, card-table scanning scope, G1 pause-target guarantee, and ZGC/Shenandoah pause behavior and limits. Full prose-by-prose review of every section is still pending."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terminology in the revised passages for reference counting, Old/Young generations, Major/Full GC, card table and write barrier, pause targets, colored pointers, load barriers, and collector-specific behavior. Remaining article sections have not all received a full terminology pass."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no mathematical equations or quantitative derivations to compare; performance figures and technical claims were checked against the listed primary documentation."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both C code blocks with the Japanese source in all 13 editions. After removing localized // comments and whitespace, both code bodies match exactly. Mermaid block structure was also checked; code was not executed and rendered diagrams were not visually reviewed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Confirmed all six external reference URLs are present in all 13 editions, including Oracle JDK 24 ZGC, OpenJDK Shenandoah, and the cited JEPs. Internal links and every link destination have not yet received a full target-by-target audit."
+        }
+      },
+      "summary": "Partial AI review of the en edition: corrected and cross-checked high-risk GC explanations across all 13 editions, including Java 24 ZGC/Shenandoah performance qualifications and matching C code bodies and references. This is not a full-article proofreading sign-off; unreviewed prose, internal link targets, rendered-page inspection, and native-speaker review remain open.",
+      "limitations": [
+        "This is a partial technical review. Every paragraph in all sections has not been compared line by line with the source; the ledger entry remains scope-incomplete.",
+        "Reviewer was Codex (AI); native-speaking editorial review has not been completed.",
+        "C code bodies were compared but not executed. Mermaid diagrams were structurally checked but not visually reviewed in the browser.",
+        "Six external URLs were compared across editions; a full internal-link target audit remains pending.",
+        "The article has not been published from this review milestone; deployed-page and post-publication checks remain pending."
+      ],
+      "referencesChecked": [
+        "https://docs.oracle.com/en/java/javase/24/gctuning/z-garbage-collector.html",
+        "https://wiki.openjdk.org/display/shenandoah/Main",
+        "https://openjdk.org/jeps/333",
+        "https://openjdk.org/jeps/189",
+        "https://openjdk.org/jeps/439",
+        "https://openjdk.org/jeps/490"
+      ]
+    },
+    "post/garbage-collection-history-zgc/index.es.md": {
+      "source": "post/garbage-collection-history-zgc/index.md",
+      "sourceHash": "20d83c903bcd74107c447a2aa7ac49f0cbac229f3d0c2c1f26e12a9fd5176e3d",
+      "translationHash": "7e71a90e7ffff33e827d0746257e0545c4bcbd16930d18c0af1703bf157c9dfc",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the Japanese source and this edition in the corrected high-risk passages: manual-memory ownership framing, reference-count synchronization cost, generational collection terminology, card-table scanning scope, G1 pause-target guarantee, and ZGC/Shenandoah pause behavior and limits. Full prose-by-prose review of every section is still pending."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terminology in the revised passages for reference counting, Old/Young generations, Major/Full GC, card table and write barrier, pause targets, colored pointers, load barriers, and collector-specific behavior. Remaining article sections have not all received a full terminology pass."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no mathematical equations or quantitative derivations to compare; performance figures and technical claims were checked against the listed primary documentation."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both C code blocks with the Japanese source in all 13 editions. After removing localized // comments and whitespace, both code bodies match exactly. Mermaid block structure was also checked; code was not executed and rendered diagrams were not visually reviewed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Confirmed all six external reference URLs are present in all 13 editions, including Oracle JDK 24 ZGC, OpenJDK Shenandoah, and the cited JEPs. Internal links and every link destination have not yet received a full target-by-target audit."
+        }
+      },
+      "summary": "Partial AI review of the es edition: corrected and cross-checked high-risk GC explanations across all 13 editions, including Java 24 ZGC/Shenandoah performance qualifications and matching C code bodies and references. This is not a full-article proofreading sign-off; unreviewed prose, internal link targets, rendered-page inspection, and native-speaker review remain open.",
+      "limitations": [
+        "This is a partial technical review. Every paragraph in all sections has not been compared line by line with the source; the ledger entry remains scope-incomplete.",
+        "Reviewer was Codex (AI); native-speaking editorial review has not been completed.",
+        "C code bodies were compared but not executed. Mermaid diagrams were structurally checked but not visually reviewed in the browser.",
+        "Six external URLs were compared across editions; a full internal-link target audit remains pending.",
+        "The article has not been published from this review milestone; deployed-page and post-publication checks remain pending."
+      ],
+      "referencesChecked": [
+        "https://docs.oracle.com/en/java/javase/24/gctuning/z-garbage-collector.html",
+        "https://wiki.openjdk.org/display/shenandoah/Main",
+        "https://openjdk.org/jeps/333",
+        "https://openjdk.org/jeps/189",
+        "https://openjdk.org/jeps/439",
+        "https://openjdk.org/jeps/490"
+      ]
+    },
+    "post/garbage-collection-history-zgc/index.fr.md": {
+      "source": "post/garbage-collection-history-zgc/index.md",
+      "sourceHash": "20d83c903bcd74107c447a2aa7ac49f0cbac229f3d0c2c1f26e12a9fd5176e3d",
+      "translationHash": "3c8ad652ff1a0a8060ea4cf90de64a94b26beb44361a21e90f6207caeab041c0",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the Japanese source and this edition in the corrected high-risk passages: manual-memory ownership framing, reference-count synchronization cost, generational collection terminology, card-table scanning scope, G1 pause-target guarantee, and ZGC/Shenandoah pause behavior and limits. Full prose-by-prose review of every section is still pending."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terminology in the revised passages for reference counting, Old/Young generations, Major/Full GC, card table and write barrier, pause targets, colored pointers, load barriers, and collector-specific behavior. Remaining article sections have not all received a full terminology pass."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no mathematical equations or quantitative derivations to compare; performance figures and technical claims were checked against the listed primary documentation."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both C code blocks with the Japanese source in all 13 editions. After removing localized // comments and whitespace, both code bodies match exactly. Mermaid block structure was also checked; code was not executed and rendered diagrams were not visually reviewed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Confirmed all six external reference URLs are present in all 13 editions, including Oracle JDK 24 ZGC, OpenJDK Shenandoah, and the cited JEPs. Internal links and every link destination have not yet received a full target-by-target audit."
+        }
+      },
+      "summary": "Partial AI review of the fr edition: corrected and cross-checked high-risk GC explanations across all 13 editions, including Java 24 ZGC/Shenandoah performance qualifications and matching C code bodies and references. This is not a full-article proofreading sign-off; unreviewed prose, internal link targets, rendered-page inspection, and native-speaker review remain open.",
+      "limitations": [
+        "This is a partial technical review. Every paragraph in all sections has not been compared line by line with the source; the ledger entry remains scope-incomplete.",
+        "Reviewer was Codex (AI); native-speaking editorial review has not been completed.",
+        "C code bodies were compared but not executed. Mermaid diagrams were structurally checked but not visually reviewed in the browser.",
+        "Six external URLs were compared across editions; a full internal-link target audit remains pending.",
+        "The article has not been published from this review milestone; deployed-page and post-publication checks remain pending."
+      ],
+      "referencesChecked": [
+        "https://docs.oracle.com/en/java/javase/24/gctuning/z-garbage-collector.html",
+        "https://wiki.openjdk.org/display/shenandoah/Main",
+        "https://openjdk.org/jeps/333",
+        "https://openjdk.org/jeps/189",
+        "https://openjdk.org/jeps/439",
+        "https://openjdk.org/jeps/490"
+      ]
+    },
+    "post/garbage-collection-history-zgc/index.hi.md": {
+      "source": "post/garbage-collection-history-zgc/index.md",
+      "sourceHash": "20d83c903bcd74107c447a2aa7ac49f0cbac229f3d0c2c1f26e12a9fd5176e3d",
+      "translationHash": "97004c3413938b680953f520a8362222eb7cc3f280d4cfc6b8d918c56ac9d321",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the Japanese source and this edition in the corrected high-risk passages: manual-memory ownership framing, reference-count synchronization cost, generational collection terminology, card-table scanning scope, G1 pause-target guarantee, and ZGC/Shenandoah pause behavior and limits. Full prose-by-prose review of every section is still pending."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terminology in the revised passages for reference counting, Old/Young generations, Major/Full GC, card table and write barrier, pause targets, colored pointers, load barriers, and collector-specific behavior. Remaining article sections have not all received a full terminology pass."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no mathematical equations or quantitative derivations to compare; performance figures and technical claims were checked against the listed primary documentation."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both C code blocks with the Japanese source in all 13 editions. After removing localized // comments and whitespace, both code bodies match exactly. Mermaid block structure was also checked; code was not executed and rendered diagrams were not visually reviewed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Confirmed all six external reference URLs are present in all 13 editions, including Oracle JDK 24 ZGC, OpenJDK Shenandoah, and the cited JEPs. Internal links and every link destination have not yet received a full target-by-target audit."
+        }
+      },
+      "summary": "Partial AI review of the hi edition: corrected and cross-checked high-risk GC explanations across all 13 editions, including Java 24 ZGC/Shenandoah performance qualifications and matching C code bodies and references. This is not a full-article proofreading sign-off; unreviewed prose, internal link targets, rendered-page inspection, and native-speaker review remain open.",
+      "limitations": [
+        "This is a partial technical review. Every paragraph in all sections has not been compared line by line with the source; the ledger entry remains scope-incomplete.",
+        "Reviewer was Codex (AI); native-speaking editorial review has not been completed.",
+        "C code bodies were compared but not executed. Mermaid diagrams were structurally checked but not visually reviewed in the browser.",
+        "Six external URLs were compared across editions; a full internal-link target audit remains pending.",
+        "The article has not been published from this review milestone; deployed-page and post-publication checks remain pending."
+      ],
+      "referencesChecked": [
+        "https://docs.oracle.com/en/java/javase/24/gctuning/z-garbage-collector.html",
+        "https://wiki.openjdk.org/display/shenandoah/Main",
+        "https://openjdk.org/jeps/333",
+        "https://openjdk.org/jeps/189",
+        "https://openjdk.org/jeps/439",
+        "https://openjdk.org/jeps/490"
+      ]
+    },
+    "post/garbage-collection-history-zgc/index.id.md": {
+      "source": "post/garbage-collection-history-zgc/index.md",
+      "sourceHash": "20d83c903bcd74107c447a2aa7ac49f0cbac229f3d0c2c1f26e12a9fd5176e3d",
+      "translationHash": "09840d597e8d0a0d162d0399b91c6a7fa4b1893ce9576507511f46f42839c822",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the Japanese source and this edition in the corrected high-risk passages: manual-memory ownership framing, reference-count synchronization cost, generational collection terminology, card-table scanning scope, G1 pause-target guarantee, and ZGC/Shenandoah pause behavior and limits. Full prose-by-prose review of every section is still pending."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terminology in the revised passages for reference counting, Old/Young generations, Major/Full GC, card table and write barrier, pause targets, colored pointers, load barriers, and collector-specific behavior. Remaining article sections have not all received a full terminology pass."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no mathematical equations or quantitative derivations to compare; performance figures and technical claims were checked against the listed primary documentation."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both C code blocks with the Japanese source in all 13 editions. After removing localized // comments and whitespace, both code bodies match exactly. Mermaid block structure was also checked; code was not executed and rendered diagrams were not visually reviewed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Confirmed all six external reference URLs are present in all 13 editions, including Oracle JDK 24 ZGC, OpenJDK Shenandoah, and the cited JEPs. Internal links and every link destination have not yet received a full target-by-target audit."
+        }
+      },
+      "summary": "Partial AI review of the id edition: corrected and cross-checked high-risk GC explanations across all 13 editions, including Java 24 ZGC/Shenandoah performance qualifications and matching C code bodies and references. This is not a full-article proofreading sign-off; unreviewed prose, internal link targets, rendered-page inspection, and native-speaker review remain open.",
+      "limitations": [
+        "This is a partial technical review. Every paragraph in all sections has not been compared line by line with the source; the ledger entry remains scope-incomplete.",
+        "Reviewer was Codex (AI); native-speaking editorial review has not been completed.",
+        "C code bodies were compared but not executed. Mermaid diagrams were structurally checked but not visually reviewed in the browser.",
+        "Six external URLs were compared across editions; a full internal-link target audit remains pending.",
+        "The article has not been published from this review milestone; deployed-page and post-publication checks remain pending."
+      ],
+      "referencesChecked": [
+        "https://docs.oracle.com/en/java/javase/24/gctuning/z-garbage-collector.html",
+        "https://wiki.openjdk.org/display/shenandoah/Main",
+        "https://openjdk.org/jeps/333",
+        "https://openjdk.org/jeps/189",
+        "https://openjdk.org/jeps/439",
+        "https://openjdk.org/jeps/490"
+      ]
+    },
+    "post/garbage-collection-history-zgc/index.ko.md": {
+      "source": "post/garbage-collection-history-zgc/index.md",
+      "sourceHash": "20d83c903bcd74107c447a2aa7ac49f0cbac229f3d0c2c1f26e12a9fd5176e3d",
+      "translationHash": "328ac365defbd503ef0e39f001a28e3993ba2a1b68f534b89aa1ecadab4b00e7",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the Japanese source and this edition in the corrected high-risk passages: manual-memory ownership framing, reference-count synchronization cost, generational collection terminology, card-table scanning scope, G1 pause-target guarantee, and ZGC/Shenandoah pause behavior and limits. Full prose-by-prose review of every section is still pending."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terminology in the revised passages for reference counting, Old/Young generations, Major/Full GC, card table and write barrier, pause targets, colored pointers, load barriers, and collector-specific behavior. Remaining article sections have not all received a full terminology pass."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no mathematical equations or quantitative derivations to compare; performance figures and technical claims were checked against the listed primary documentation."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both C code blocks with the Japanese source in all 13 editions. After removing localized // comments and whitespace, both code bodies match exactly. Mermaid block structure was also checked; code was not executed and rendered diagrams were not visually reviewed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Confirmed all six external reference URLs are present in all 13 editions, including Oracle JDK 24 ZGC, OpenJDK Shenandoah, and the cited JEPs. Internal links and every link destination have not yet received a full target-by-target audit."
+        }
+      },
+      "summary": "Partial AI review of the ko edition: corrected and cross-checked high-risk GC explanations across all 13 editions, including Java 24 ZGC/Shenandoah performance qualifications and matching C code bodies and references. This is not a full-article proofreading sign-off; unreviewed prose, internal link targets, rendered-page inspection, and native-speaker review remain open.",
+      "limitations": [
+        "This is a partial technical review. Every paragraph in all sections has not been compared line by line with the source; the ledger entry remains scope-incomplete.",
+        "Reviewer was Codex (AI); native-speaking editorial review has not been completed.",
+        "C code bodies were compared but not executed. Mermaid diagrams were structurally checked but not visually reviewed in the browser.",
+        "Six external URLs were compared across editions; a full internal-link target audit remains pending.",
+        "The article has not been published from this review milestone; deployed-page and post-publication checks remain pending."
+      ],
+      "referencesChecked": [
+        "https://docs.oracle.com/en/java/javase/24/gctuning/z-garbage-collector.html",
+        "https://wiki.openjdk.org/display/shenandoah/Main",
+        "https://openjdk.org/jeps/333",
+        "https://openjdk.org/jeps/189",
+        "https://openjdk.org/jeps/439",
+        "https://openjdk.org/jeps/490"
+      ]
+    },
+    "post/garbage-collection-history-zgc/index.pt.md": {
+      "source": "post/garbage-collection-history-zgc/index.md",
+      "sourceHash": "20d83c903bcd74107c447a2aa7ac49f0cbac229f3d0c2c1f26e12a9fd5176e3d",
+      "translationHash": "9e464c4c4061091f41b8fb08830a13d1c17d374629be3688cd6562fdc63ed908",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the Japanese source and this edition in the corrected high-risk passages: manual-memory ownership framing, reference-count synchronization cost, generational collection terminology, card-table scanning scope, G1 pause-target guarantee, and ZGC/Shenandoah pause behavior and limits. Full prose-by-prose review of every section is still pending."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terminology in the revised passages for reference counting, Old/Young generations, Major/Full GC, card table and write barrier, pause targets, colored pointers, load barriers, and collector-specific behavior. Remaining article sections have not all received a full terminology pass."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no mathematical equations or quantitative derivations to compare; performance figures and technical claims were checked against the listed primary documentation."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both C code blocks with the Japanese source in all 13 editions. After removing localized // comments and whitespace, both code bodies match exactly. Mermaid block structure was also checked; code was not executed and rendered diagrams were not visually reviewed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Confirmed all six external reference URLs are present in all 13 editions, including Oracle JDK 24 ZGC, OpenJDK Shenandoah, and the cited JEPs. Internal links and every link destination have not yet received a full target-by-target audit."
+        }
+      },
+      "summary": "Partial AI review of the pt edition: corrected and cross-checked high-risk GC explanations across all 13 editions, including Java 24 ZGC/Shenandoah performance qualifications and matching C code bodies and references. This is not a full-article proofreading sign-off; unreviewed prose, internal link targets, rendered-page inspection, and native-speaker review remain open.",
+      "limitations": [
+        "This is a partial technical review. Every paragraph in all sections has not been compared line by line with the source; the ledger entry remains scope-incomplete.",
+        "Reviewer was Codex (AI); native-speaking editorial review has not been completed.",
+        "C code bodies were compared but not executed. Mermaid diagrams were structurally checked but not visually reviewed in the browser.",
+        "Six external URLs were compared across editions; a full internal-link target audit remains pending.",
+        "The article has not been published from this review milestone; deployed-page and post-publication checks remain pending."
+      ],
+      "referencesChecked": [
+        "https://docs.oracle.com/en/java/javase/24/gctuning/z-garbage-collector.html",
+        "https://wiki.openjdk.org/display/shenandoah/Main",
+        "https://openjdk.org/jeps/333",
+        "https://openjdk.org/jeps/189",
+        "https://openjdk.org/jeps/439",
+        "https://openjdk.org/jeps/490"
+      ]
+    },
+    "post/garbage-collection-history-zgc/index.ru.md": {
+      "source": "post/garbage-collection-history-zgc/index.md",
+      "sourceHash": "20d83c903bcd74107c447a2aa7ac49f0cbac229f3d0c2c1f26e12a9fd5176e3d",
+      "translationHash": "221d6995cb655e739f80c32294af13b4a7d1292a14bb9e4876c71e136acfdea8",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the Japanese source and this edition in the corrected high-risk passages: manual-memory ownership framing, reference-count synchronization cost, generational collection terminology, card-table scanning scope, G1 pause-target guarantee, and ZGC/Shenandoah pause behavior and limits. Full prose-by-prose review of every section is still pending."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terminology in the revised passages for reference counting, Old/Young generations, Major/Full GC, card table and write barrier, pause targets, colored pointers, load barriers, and collector-specific behavior. Remaining article sections have not all received a full terminology pass."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no mathematical equations or quantitative derivations to compare; performance figures and technical claims were checked against the listed primary documentation."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both C code blocks with the Japanese source in all 13 editions. After removing localized // comments and whitespace, both code bodies match exactly. Mermaid block structure was also checked; code was not executed and rendered diagrams were not visually reviewed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Confirmed all six external reference URLs are present in all 13 editions, including Oracle JDK 24 ZGC, OpenJDK Shenandoah, and the cited JEPs. Internal links and every link destination have not yet received a full target-by-target audit."
+        }
+      },
+      "summary": "Partial AI review of the ru edition: corrected and cross-checked high-risk GC explanations across all 13 editions, including Java 24 ZGC/Shenandoah performance qualifications and matching C code bodies and references. This is not a full-article proofreading sign-off; unreviewed prose, internal link targets, rendered-page inspection, and native-speaker review remain open.",
+      "limitations": [
+        "This is a partial technical review. Every paragraph in all sections has not been compared line by line with the source; the ledger entry remains scope-incomplete.",
+        "Reviewer was Codex (AI); native-speaking editorial review has not been completed.",
+        "C code bodies were compared but not executed. Mermaid diagrams were structurally checked but not visually reviewed in the browser.",
+        "Six external URLs were compared across editions; a full internal-link target audit remains pending.",
+        "The article has not been published from this review milestone; deployed-page and post-publication checks remain pending."
+      ],
+      "referencesChecked": [
+        "https://docs.oracle.com/en/java/javase/24/gctuning/z-garbage-collector.html",
+        "https://wiki.openjdk.org/display/shenandoah/Main",
+        "https://openjdk.org/jeps/333",
+        "https://openjdk.org/jeps/189",
+        "https://openjdk.org/jeps/439",
+        "https://openjdk.org/jeps/490"
+      ]
+    },
+    "post/garbage-collection-history-zgc/index.zh-cn.md": {
+      "source": "post/garbage-collection-history-zgc/index.md",
+      "sourceHash": "20d83c903bcd74107c447a2aa7ac49f0cbac229f3d0c2c1f26e12a9fd5176e3d",
+      "translationHash": "1a715a9548efedf4bc753b270e95dd2382f50a61f50cf8a728a787bf0a9d0994",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the Japanese source and this edition in the corrected high-risk passages: manual-memory ownership framing, reference-count synchronization cost, generational collection terminology, card-table scanning scope, G1 pause-target guarantee, and ZGC/Shenandoah pause behavior and limits. Full prose-by-prose review of every section is still pending."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terminology in the revised passages for reference counting, Old/Young generations, Major/Full GC, card table and write barrier, pause targets, colored pointers, load barriers, and collector-specific behavior. Remaining article sections have not all received a full terminology pass."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no mathematical equations or quantitative derivations to compare; performance figures and technical claims were checked against the listed primary documentation."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both C code blocks with the Japanese source in all 13 editions. After removing localized // comments and whitespace, both code bodies match exactly. Mermaid block structure was also checked; code was not executed and rendered diagrams were not visually reviewed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Confirmed all six external reference URLs are present in all 13 editions, including Oracle JDK 24 ZGC, OpenJDK Shenandoah, and the cited JEPs. Internal links and every link destination have not yet received a full target-by-target audit."
+        }
+      },
+      "summary": "Partial AI review of the zh-cn edition: corrected and cross-checked high-risk GC explanations across all 13 editions, including Java 24 ZGC/Shenandoah performance qualifications and matching C code bodies and references. This is not a full-article proofreading sign-off; unreviewed prose, internal link targets, rendered-page inspection, and native-speaker review remain open.",
+      "limitations": [
+        "This is a partial technical review. Every paragraph in all sections has not been compared line by line with the source; the ledger entry remains scope-incomplete.",
+        "Reviewer was Codex (AI); native-speaking editorial review has not been completed.",
+        "C code bodies were compared but not executed. Mermaid diagrams were structurally checked but not visually reviewed in the browser.",
+        "Six external URLs were compared across editions; a full internal-link target audit remains pending.",
+        "The article has not been published from this review milestone; deployed-page and post-publication checks remain pending."
+      ],
+      "referencesChecked": [
+        "https://docs.oracle.com/en/java/javase/24/gctuning/z-garbage-collector.html",
+        "https://wiki.openjdk.org/display/shenandoah/Main",
+        "https://openjdk.org/jeps/333",
+        "https://openjdk.org/jeps/189",
+        "https://openjdk.org/jeps/439",
+        "https://openjdk.org/jeps/490"
+      ]
+    },
+    "post/garbage-collection-history-zgc/index.zh-tw.md": {
+      "source": "post/garbage-collection-history-zgc/index.md",
+      "sourceHash": "20d83c903bcd74107c447a2aa7ac49f0cbac229f3d0c2c1f26e12a9fd5176e3d",
+      "translationHash": "ec0a6028ec575bfd159718f1276da33249e893fac0c97fba9e01436964337eee",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the Japanese source and this edition in the corrected high-risk passages: manual-memory ownership framing, reference-count synchronization cost, generational collection terminology, card-table scanning scope, G1 pause-target guarantee, and ZGC/Shenandoah pause behavior and limits. Full prose-by-prose review of every section is still pending."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terminology in the revised passages for reference counting, Old/Young generations, Major/Full GC, card table and write barrier, pause targets, colored pointers, load barriers, and collector-specific behavior. Remaining article sections have not all received a full terminology pass."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no mathematical equations or quantitative derivations to compare; performance figures and technical claims were checked against the listed primary documentation."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both C code blocks with the Japanese source in all 13 editions. After removing localized // comments and whitespace, both code bodies match exactly. Mermaid block structure was also checked; code was not executed and rendered diagrams were not visually reviewed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Confirmed all six external reference URLs are present in all 13 editions, including Oracle JDK 24 ZGC, OpenJDK Shenandoah, and the cited JEPs. Internal links and every link destination have not yet received a full target-by-target audit."
+        }
+      },
+      "summary": "Partial AI review of the zh-tw edition: corrected and cross-checked high-risk GC explanations across all 13 editions, including Java 24 ZGC/Shenandoah performance qualifications and matching C code bodies and references. This is not a full-article proofreading sign-off; unreviewed prose, internal link targets, rendered-page inspection, and native-speaker review remain open.",
+      "limitations": [
+        "This is a partial technical review. Every paragraph in all sections has not been compared line by line with the source; the ledger entry remains scope-incomplete.",
+        "Reviewer was Codex (AI); native-speaking editorial review has not been completed.",
+        "C code bodies were compared but not executed. Mermaid diagrams were structurally checked but not visually reviewed in the browser.",
+        "Six external URLs were compared across editions; a full internal-link target audit remains pending.",
+        "The article has not been published from this review milestone; deployed-page and post-publication checks remain pending."
+      ],
+      "referencesChecked": [
+        "https://docs.oracle.com/en/java/javase/24/gctuning/z-garbage-collector.html",
+        "https://wiki.openjdk.org/display/shenandoah/Main",
+        "https://openjdk.org/jeps/333",
+        "https://openjdk.org/jeps/189",
+        "https://openjdk.org/jeps/439",
+        "https://openjdk.org/jeps/490"
+      ]
+    }
+  }
+}

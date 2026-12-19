@@ -20,7 +20,7 @@ In diesem Artikel beleuchten wir die Geschichte der Speicherverwaltung in der In
 
 ## 1. Die Ära des Chaos: Manuelle Speicherverwaltung und ihre Grenzen
 
-In der Zeit vor der Erfindung der Garbage Collection (und auch heute noch in Bereichen, in denen Sprachen wie C, C++ oder Rust dominieren) lag die Speicherverwaltung vollständig in der Verantwortung des Programmierers. Es war ein Prozess, bei dem das Programm bei Bedarf Speicher vom Betriebssystem anforderte und ihn explizit an das Betriebssystem zurückgab, wenn er nicht mehr benötigt wurde.
+In Umgebungen ohne Trace-Garbage-Collection, etwa C und C++, verwalten Programmierer Speicherzuweisungen und Objektlebenszeiten ausdrücklich. Rust verwendet einen anderen Ansatz: Der Compiler prüft Regeln zu Besitz und Ausleihen.
 
 ### Die Welt von `malloc` und `free`
 
@@ -102,9 +102,7 @@ graph TD;
 1. **Deterministische Freigabe:** Da der Speicher in dem Moment freigegeben wird, in dem die Referenz null erreicht, ist der Lebenszyklus von Ressourcen leicht vorhersehbar.
 2. **Verteilung der Pausenzeit (Pause Time):** Da die Last der Speicherfreigabe über die gesamte Ausführung des Programms verteilt ist, treten massive Pausenzeiten wie das später beschriebene "Stop-The-World" (STW) seltener auf.
 
-**Nachteile:**
-1. **Overhead der Zähleraktualisierung:** Jedes Mal, wenn eine Zeigerzuweisung erfolgt, müssen Inkrement- und Dekrementbefehle ausgeführt werden. In Multithread-Umgebungen muss diese Zähleraktualisierung als atomare Operation (z. B. durch Sperren) durchgeführt werden, was zu einem großen Leistungsengpass wird.
-2. **Der fatale Fehler von zirkulären Referenzen (Circular Reference):** Dies ist die größte Schwäche. Wenn Objekt A auf Objekt B und Objekt B auf Objekt A verweist, selbst wenn A und B von nirgendwo im Programm mehr erreichbar sind, referenzieren sie sich weiterhin gegenseitig. Folglich wird der Zähler niemals `0` erreichen, was zu einem permanenten Speicherleck führt.
+1. **Overhead der Zähleraktualisierung:** Das Hinzufügen oder Entfernen einer Referenz erfordert Zählerverwaltung. Wenn ein Objekt von mehreren Threads gemeinsam genutzt wird, können atomare Operationen oder andere Synchronisierung nötig sein; dieser Aufwand kann die Leistung beeinflussen.
 
 Um zirkuläre Referenzen zu lösen, müssen Entwickler explizit "Schwache Referenzen (Weak References)" verwenden. Da dies letztendlich bedeutet, dass "Entwickler sich der Speicherabhängigkeiten bewusst sein müssen", kann man nicht von einer vollständigen Automatisierung sprechen.
 
@@ -182,9 +180,7 @@ Basierend auf dieser Hypothese teilt die Generationen-GC den Heap-Speicher logis
    Der Minor GC führt Mark & Copy nur innerhalb der Young-Region durch. Überlebende Objekte werden in den Survivor-Bereich verschoben, und nur Objekte, die mehrere Minor GCs überlebt haben (ein bestimmtes Alter erreicht haben), werden als "langlebige Objekte" in die Old-Region "befördert" (Promotion).
    Da es so viele kurzlebige Objekte gibt, ist die Anzahl der überlebenden Objekte im Young-Bereich sehr gering. Der Kopiervorgang ist sehr schnell abgeschlossen, und die STW-Zeit kann extrem kurz gehalten werden.
 
-2. **Alte Generation (Old Generation / Tenured):**
-   Der Bereich, in dem langlebige Objekte platziert werden. Wenn die Old-Region voll ist, wird ein **Major GC (Full GC)** ausgelöst, der auf den gesamten Heap abzielt.
-   Ein Full GC dauert lange, aber da kurzlebige Objekte bereits durch die Minor GCs der Young-Region beseitigt wurden, wird die Häufigkeit von Full GCs selbst drastisch reduziert.
+Der Bereich für langlebige Objekte. In klassischen Generations-GCs hängt es von Belegung, freiem Speicher und dem jeweiligen Collector ab, ob die Old Generation oder der gesamte Heap gesammelt wird. Die Regel „Old ist voll, dann Full GC“ ist eine Vereinfachung; Bedeutung und Auslöser von Major GC und Full GC unterscheiden sich je nach Collector.
 
 ```mermaid
 graph TD;
@@ -205,7 +201,7 @@ graph TD;
 
 Um die Generationen-GC zu realisieren, gab es noch eine weitere technische Herausforderung: "Wie kann man sicher einen GC nur für den Young-Bereich (Minor GC) ausführen, wenn Objekte der Old-Region auf Objekte der Young-Region verweisen?" Würde man nur den GC-Roots folgen, müsste man die gesamte Old-Region scannen.
 
-Um dies zu lösen, wurde eine Datenstruktur namens "Card Table" eingeführt. Die Old-Region wird in kleine Seiten (Cards) unterteilt. Wenn eine Referenz von Old nach Young geschrieben wird, fügt ein spezieller Code namens Write Barrier (Schreibbarriere) ein und markiert die entsprechende Karte als "Dirty" (schmutzig). Beim Minor GC müssen dann zusätzlich zu den GC Roots nur diese Dirty-Cards gescannt werden, wodurch die Kosten für das Scannen der gesamten Old-Region vollständig entfallen.
+Zur Lösung wurde eine Datenstruktur namens „Card Table“ eingeführt. Die Old Generation wird in kleine Cards unterteilt. Eine Write Barrier markiert eine Card als „Dirty“, wenn eine Referenz von Old nach Young geschrieben wird. Bei einem Minor GC werden neben den GC Roots diese Dirty Cards untersucht; dadurch muss die gesamte Old Generation nicht jedes Mal gescannt werden.
 
 Mit dem Aufkommen von Generationen-GC (z. B. CMS: Concurrent Mark Sweep) errang Java im Unternehmenssektor (Enterprise) einen überwältigenden Marktanteil.
 
@@ -234,7 +230,9 @@ Während eines GC kompaktiert G1GC nicht den gesamten Heap auf einmal. Stattdess
 
 Darüber hinaus verfügt G1GC über eine "Soft Real-Time"-Eigenschaft, die versucht, eine vom Benutzer spezifizierte "Ziel-Pausenzeit" (z. B. 200 Millisekunden) einzuhalten. Basierend auf statistischen Daten vergangener GCs berechnet G1GC heuristisch, "wie viele Regionen dieses Mal innerhalb von 200 Millisekunden gesammelt (kopiert) werden können", und bestimmt dynamisch die Anzahl der zu sammelnden Regionen (CSet: Collection Set).
 
-Dadurch ist es möglich geworden, selbst Heap-Größen von mehreren Dutzend GB mit vorhersehbar kurzen STWs zu betreiben.
+
+
+G1GC ermöglicht ein Pausenziel, garantiert es aber nicht. Die tatsächliche Dauer hängt unter anderem von Root Set, Collection Set und Heap-Zustand ab.
 
 ---
 
@@ -242,7 +240,7 @@ Dadurch ist es möglich geworden, selbst Heap-Größen von mehreren Dutzend GB m
 
 Obwohl das Problem massiver Heaps durch G1GC stark verbessert wurde, war das grundlegende Problem, "dass die STW-Zeit mit wachsender Heap-Größe unweigerlich proportional zunimmt" (insbesondere bei Zeigeraktualisierungen während Objektverschiebungen/Kompaktierungen), nicht vollständig gelöst.
 
-Um den strengen Anforderungen von Finanzsystemen, Hochfrequenzhandel oder großen Echtzeit-Gaming-Servern gerecht zu werden, bei denen "unter keinen Umständen Pausen von mehr als wenigen Millisekunden toleriert werden können", wurden ultimative GC-Architekturen geschaffen. Diese können das STW selbst bei mehreren Terabyte (TB) Heap-Größe auf unter eine Millisekunde (Sub-Millisekunde) reduzieren. Diese GCs sind der **ZGC (Z Garbage Collector)** und **Shenandoah GC**.
+ZGC und Shenandoah führen den Großteil der GC-Arbeit parallel zur Anwendung aus, um Pausen zu verkürzen. Laut Oracle-Leitfaden für JDK 24 überschreiten ZGC-Pausen eine Millisekunde nicht; OpenJDK nennt für Shenandoah in den meisten Fällen 0 bis 10 ms und weist auf Einflüsse von Anwendung, Last und Root-Set hin. Das sind Leistungsmerkmale, keine Garantie für harte Echtzeitfristen.
 
 ### Die Magie der Concurrent Relocation (Nebenläufige Verschiebung)
 
@@ -252,17 +250,16 @@ ZGC und Shenandoah haben das magische Kunststück vollbracht, **selbst diese Obj
 
 ### Die Kerntechnologie von ZGC: Colored Pointers (Farbige Zeiger) und Load Barriers
 
-Der von Oracle entwickelte ZGC nutzt in hohem Maße eine bahnbrechende Technologie namens **Colored Pointers**, die die Eigenschaften der 64-Bit-Architektur maximal ausnutzt.
+Der von Oracle entwickelte ZGC nutzt in hohem Maße eine bahnbrechende Technologie namens **Colored Pointers**, die die Eigenschaften der 64-Bit-Architektur maximal ausnutzt. Ab JDK 24 ist ZGC ein Generational GC; der nicht-generationale Modus wurde entfernt (JEP 490).
 
-Von dem 64-Bit-Zeigerraum werden nur die unteren 44 Bit (ca. 16 TB) tatsächlich für Speicheradressen verwendet. ZGC verwendet einige der verbleibenden höheren Bits als "Metadaten (Farben)".
-Diese Farbbits speichern Zustände wie "Ist dieser Zeiger bereits markiert?" oder "Wird das Objekt, auf das dieser Zeiger verweist, gerade verschoben (Relocated)?".
+In unterstützten 64-Bit-Konfigurationen verwendet ZGCs Colored-Pointer-Verfahren 44 Bit für Adressen und ermöglicht so bis zu 16 TB Adressraum. Der nutzbare Bereich hängt von JVM und Plattform ab. Die Abbildung ist vereinfacht.
 
 ```
 [ Unused ] [ Marked0 ] [ Marked1 ] [ Remapped ] [ Finalizable ] [   Object Address (44 bits)   ]
    ...          1           0           0              0        1010101010101010...
 ```
 
-Zusätzlich wird eine winzige Menge Assembly-Code, eine sogenannte **Load Barrier (Ladebarriere)**, dynamisch an allen Stellen eingefügt, an denen die Anwendung einen Objektzeiger liest (Load).
+Beim Laden einer Objektreferenz prüft eine vom JIT/Compiler erzeugte Load Barrier die Zeigermetadaten. Sie wird mit Maschinenbefehlen umgesetzt, aber nicht als kleine Assembly-Anweisung dynamisch an jeder Quellcode-Lesestelle eingefügt.
 
 **Wie die Load Barrier funktioniert:**
 1. Ein Anwendungsthread liest einen Zeiger.
@@ -271,7 +268,7 @@ Zusätzlich wird eine winzige Menge Assembly-Code, eine sogenannte **Load Barrie
 4. Sie fragt die von ZGC verwaltete "Forwarding Table" ab, um die neue, korrekte Adresse zu erhalten.
 5. Der Zeiger selbst wird auf die neue Adresse aktualisiert (Self-Healing / Selbstreparatur), und dem Anwendungsthread wird das Objekt an der neuen Adresse zurückgegeben.
 
-Dank dieses Selbstreparaturmechanismus können Anwendungsthreads immer sicher auf das "korrekte und aktuellste Objekt" zugreifen, selbst während der GC-Thread im Hintergrund fleißig Objekte verschiebt. Das STW beschränkt sich auf sehr begrenzte Phasen wie das "Scannen der GC Roots" (typischerweise unter einer Millisekunde), und die Pausenzeit bleibt konstant, unabhängig davon, ob der Heap 10 MB oder 16 TB groß ist.
+Laut Oracle sind ZGC-Pausen unabhängig von der Heap-Größe. Das bedeutet nicht, dass sie bei 10 MB und 16 TB identisch sind: Root-Scanning und Arbeitslast wirken sich weiterhin aus. Auch Shenandoah-Pausen hängen unter anderem vom Root-Set ab; OpenJDK nennt in den meisten Fällen 0 bis 10 ms.
 
 ### Die Kerntechnologie von Shenandoah: Brooks Pointers
 
@@ -295,4 +292,4 @@ Obwohl ein anderer Ansatz der statischen Speicherverwaltung basierend auf einem 
 Wie wäre es, ab und zu über die Algorithmen jener GC nachzudenken, die im Hintergrund stillschweigend, aber mit unübertroffener Meisterschaft unseren Speicher verwaltet?
 
 ---
-*Reference: The Garbage Collection Handbook, OpenJDK Wiki, various JEPs (JEP 333, JEP 189)*
+*References: [Oracle JDK 24 ZGC guide](https://docs.oracle.com/en/java/javase/24/gctuning/z-garbage-collector.html), [OpenJDK Shenandoah performance guidelines](https://wiki.openjdk.org/display/shenandoah/Main), [JEP 333](https://openjdk.org/jeps/333), [JEP 189](https://openjdk.org/jeps/189), [JEP 439](https://openjdk.org/jeps/439), and [JEP 490](https://openjdk.org/jeps/490).*
