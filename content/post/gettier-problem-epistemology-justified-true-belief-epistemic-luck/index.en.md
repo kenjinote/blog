@@ -172,7 +172,7 @@ Many epistemologists hold that this kind of epistemic luck undermines knowledge.
 
 ---
 
-## 3. The Quest for the Fourth Condition: Half a Century of Philosophical War
+## 3. Responses to the Gettier Problem
 
 The publication of Gettier's paper triggered an intellectual gold rush. Epistemologists worldwide scrambled to discover the missing <strong>"Fourth Condition $X$"</strong> that would repair the formula:
 $$\text{Knowledge} = \text{Justified} + \text{True} + \text{Belief} + X$$
@@ -286,7 +286,7 @@ Thus, on Nozick’s account, you can know that you have hands and know that havi
 
 ## 4. Modern Epistemology: Virtues, Safety, and the Function of Knowledge
 
-Frustrated by the endless cycle of proposed definitions and immediate counterexamples (dubbed the "Gettier Industry"), contemporary epistemology executed a series of radical paradigm shifts.
+The Gettier cases prompted several kinds of response. Some proposals add a condition to justified true belief; others revise or reject that analysis.
 
 ### 4.1 Virtue Epistemology: Sosa's AAA Model
 
