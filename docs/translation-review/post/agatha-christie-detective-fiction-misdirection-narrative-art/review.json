@@ -225,6 +225,96 @@
         "ATSDR, Thallium ToxFAQs: https://wwwn.cdc.gov/tsp/ToxFAQs/ToxFAQsDetails.aspx?faqid=308&toxid=49",
         "Simons and Chabris, Gorillas in Our Midst: https://doi.org/10.1068/p281059"
       ]
+    },
+    "post/agatha-christie-detective-fiction-misdirection-narrative-art/index.hi.md": {
+      "source": "post/agatha-christie-detective-fiction-misdirection-narrative-art/index.ja.md",
+      "sourceHash": "6ad630ea385548fb45abe2e4a9b4c9add6ecb9cfd723677ca08d84a585a9e05a",
+      "translationHash": "b0a97ec0f002ad0f9f0c3ee01a06858d476f2abfce2fae14771a5daaa21554ab",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Hindi edition with the current Japanese source section by section: opening claims, cognitive-bias discussion, four novel summaries, Poirot and Miss Marple, wartime pharmacy work, all three thallium cases, language examples, Shin-Honkaku comparison, and conclusion. Corrected an ungrammatical sentence about stage misdirection and clarified that the medical clue helped link the poisonings with Young."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked detective-fiction vocabulary, confirmation bias, inattentional blindness, fair play, narrator, focalization, the historical Assistant to an Apothecary Certificate, and thallium terminology against the Japanese source."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no equations, calculations, or mathematical argument."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The six Mermaid blocks are explanatory diagrams, not code examples; their labels and relationships were compared with the Japanese source."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the six shared external destinations: official Christie sources, National WWI Museum, PubMed primary case-report record, ATSDR, and the Simons–Chabris DOI. This edition contains no internal links."
+        }
+      },
+      "summary": "Revalidated the complete Hindi edition against the revised Japanese source, including all sections, six diagrams, terminology, plot summaries, and references. Corrected an ungrammatical sentence about stage misdirection and clarified that the medical clue helped link the poisonings with Young.",
+      "limitations": [
+        "AI-only review; no independent native-speaking editor or Christie-studies specialist has signed off.",
+        "The original Christie novels were not collated line by line; plot summaries were compared with the Japanese source and cited official accounts.",
+        "The local rendered article and public page have not been reviewed; publication remains pending."
+      ],
+      "referencesChecked": [
+        "Agatha Christie Limited, About Agatha Christie: https://www.agathachristielimited.com/about",
+        "Agatha Christie Limited, The Pale Horse: https://www.agathachristie.com/stories/the-pale-horse",
+        "Agatha Christie, 100 Facts About Agatha Christie: https://www.agathachristie.com/en/news/2020/100-facts-about-agatha-christie",
+        "National WWI Museum and Memorial, A Mysterious Museum Affair: https://www.theworldwar.org/learn/about-wwi/mysterious-museum-affair",
+        "Matthews and Dubowitz, Diagnostic mousetrap, PubMed PMID 880422: https://pubmed.ncbi.nlm.nih.gov/880422/",
+        "ATSDR, Thallium ToxFAQs: https://wwwn.cdc.gov/tsp/ToxFAQs/ToxFAQsDetails.aspx?faqid=308&toxid=49",
+        "Simons and Chabris, Gorillas in Our Midst: https://doi.org/10.1068/p281059"
+      ]
+    },
+    "post/agatha-christie-detective-fiction-misdirection-narrative-art/index.id.md": {
+      "source": "post/agatha-christie-detective-fiction-misdirection-narrative-art/index.ja.md",
+      "sourceHash": "6ad630ea385548fb45abe2e4a9b4c9add6ecb9cfd723677ca08d84a585a9e05a",
+      "translationHash": "e28cdbf7304375ccdacfdcbca7e44a4f3451a349cde7bddcba15bd2b255e1b03",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Indonesian edition with the current Japanese source section by section: opening claims, cognitive-bias discussion, four novel summaries, Poirot and Miss Marple, wartime pharmacy work, all three thallium cases, language examples, Shin-Honkaku comparison, and conclusion. Clarified that the remembered novel supplied a clue that helped investigators connect the poisonings with Young, without implying a direct causal lead."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked detective-fiction vocabulary, confirmation bias, inattentional blindness, fair play, narrator, focalization, the historical Assistant to an Apothecary Certificate, and thallium terminology against the Japanese source."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no equations, calculations, or mathematical argument."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The six Mermaid blocks are explanatory diagrams, not code examples; their labels and relationships were compared with the Japanese source."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the six shared external destinations: official Christie sources, National WWI Museum, PubMed primary case-report record, ATSDR, and the Simons–Chabris DOI. This edition contains no internal links."
+        }
+      },
+      "summary": "Revalidated the complete Indonesian edition against the revised Japanese source, including all sections, six diagrams, terminology, plot summaries, and references. Clarified that the remembered novel supplied a clue that helped investigators connect the poisonings with Young, without implying a direct causal lead.",
+      "limitations": [
+        "AI-only review; no independent native-speaking editor or Christie-studies specialist has signed off.",
+        "The original Christie novels were not collated line by line; plot summaries were compared with the Japanese source and cited official accounts.",
+        "The local rendered article and public page have not been reviewed; publication remains pending."
+      ],
+      "referencesChecked": [
+        "Agatha Christie Limited, About Agatha Christie: https://www.agathachristielimited.com/about",
+        "Agatha Christie Limited, The Pale Horse: https://www.agathachristie.com/stories/the-pale-horse",
+        "Agatha Christie, 100 Facts About Agatha Christie: https://www.agathachristie.com/en/news/2020/100-facts-about-agatha-christie",
+        "National WWI Museum and Memorial, A Mysterious Museum Affair: https://www.theworldwar.org/learn/about-wwi/mysterious-museum-affair",
+        "Matthews and Dubowitz, Diagnostic mousetrap, PubMed PMID 880422: https://pubmed.ncbi.nlm.nih.gov/880422/",
+        "ATSDR, Thallium ToxFAQs: https://wwwn.cdc.gov/tsp/ToxFAQs/ToxFAQsDetails.aspx?faqid=308&toxid=49",
+        "Simons and Chabris, Gorillas in Our Midst: https://doi.org/10.1068/p281059"
+      ]
     }
   },
   "updatedAt": "2026-12-19"

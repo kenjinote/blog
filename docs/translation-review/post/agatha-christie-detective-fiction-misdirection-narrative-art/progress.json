@@ -11,20 +11,20 @@
     "de",
     "es",
     "fr",
+    "hi",
+    "id",
     "pt"
   ],
   "pendingLocales": [
     "ar",
-    "hi",
-    "id",
     "ko",
     "ru",
     "zh-cn",
     "zh-tw"
   ],
-  "completedScope": "Revalidated the complete English, German, Spanish, French, and Portuguese editions against the current Japanese source, including all sections, diagrams, terminology, plot summaries, shared external links, and referenced historical/medical claims. Added and checked the primary 1977 case report and ATSDR source.",
+  "completedScope": "Revalidated the complete English, German, Spanish, French, Hindi, Indonesian, and Portuguese editions against the current Japanese source, including all sections, diagrams, terminology, plot summaries, shared external links, and referenced historical/medical claims. Corrected translation wording and clarified the 1971 poisoning-investigation clue.",
   "remainingScope": [
-    "Recheck the other seven existing translations against the revised Japanese source before refreshing their hashes: ar, hi, id, ko, ru, zh-cn, zh-tw.",
+    "Recheck the other five existing translations against the revised Japanese source before refreshing their hashes: ar, ko, ru, zh-cn, zh-tw.",
     "Independent native-speaker and Christie-studies editorial review is not recorded.",
     "Rendered and public-page verification is pending; no publication was performed."
   ]
