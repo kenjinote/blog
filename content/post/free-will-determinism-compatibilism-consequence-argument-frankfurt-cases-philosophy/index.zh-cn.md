@@ -141,12 +141,12 @@ $$|\psi\rangle = c_1 |\text{放电：选择行为 } A\rangle + c_2 |\text{不放
 1. <strong>罗伯特·凯恩（Robert Kane）的自我形成行为（SFA）</strong>：他的理论认为，在某些动机冲突中，未被决定的意志努力会参与选择但不决定选择。凯恩于2024年修订了早先的“同时双重努力”回应，改为在思考过程中先后出现不同努力的模型。这能否回应运气论证仍有争论（[SEP](https://plato.stanford.edu/entries/incompatibilism-theories/)）。
 2. <strong>奇泽姆与奥康纳（Chisholm & O'Connor）的“行动者因果（Agent-Causation）”</strong>：拒绝将一切因果还原为“事件导致事件（$E_1 \to E_2$）”，主张作为理性实体的自我（Agent $S$）能够作为“不被推动的第一推动者（Prime Mover Unmoved）”直接启动新的因果链（$S \xrightarrow{\text{agent-causes}} A$）。
 
-然而，英国哲学家<strong>盖伦·斯特劳森（Galen Strawson, 1994）</strong>提出了超越物理学之争的<strong>“基本论证（The Basic Argument）”</strong>，证明终极道德责任在逻辑上是不可能的：
+然而，英国哲学家<strong>盖伦·斯特劳森（Galen Strawson）</strong>在1994年提出<strong>“基本论证（The Basic Argument）”</strong>，主张无论决定论为真还是为假，终极道德责任都不可能成立。这一结论取决于有争议的哲学前提，该论证也受到批评并引发了回应：
 1. 你采取行为 $A$，是因为你在心理与品格上是某种特定的人（心理状态 $M_1$）。
 2. 要对行为 $A$ 负有终极道德责任，你必须对自己成为 $M_1$ 这样的人负有终极责任。
 3. 但要对 $M_1$ 负责，你必须在过去有意识地选择将自己塑造成 $M_1$，而这又预设了你当时已经拥有一套据以进行选择的先前价值原则 $M_0$。
-4. 要对 $M_0$ 负责，你又必须基于更早的 $M_{-1}$ 选择了 $M_0$……从而陷入<strong>恶性无限倒退（$A \leftarrow M_1 \leftarrow M_0 \leftarrow M_{-1} \leftarrow \cdots$）</strong>，最终必然追溯到你出生时的基因与早期童年环境——而那绝不是你自己选择的！
-5. <strong>结论</strong>：没有任何存在能够成为<strong>“自因（*Causa Sui*，自我创造的原因）”</strong>。因此，无论宇宙是决定论还是非决定论，终极道德责任在逻辑上都不可能成立。
+4. 要对 $M_0$ 负责，你又必须依据更早的 $M_{-1}$ 选择 $M_0$，如此形成<strong>无限倒退（$A \leftarrow M_1 \leftarrow M_0 \leftarrow M_{-1} \leftarrow \cdots$）</strong>。斯特劳森认为，追问人格如何形成会回溯到遗传、早期经历等未由个人选择的条件；若要据此否定一切形式的责任，还需要额外论证。
+5. <strong>结论</strong>：斯特劳森认为，若接受其论证前提，就没有存在能够成为<strong>“自因（*Causa Sui*，自我创造的原因）”</strong>；因此，终极道德责任不可能成立。该结论及其前提仍有争议。
 
 ---
 

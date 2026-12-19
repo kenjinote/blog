@@ -122,10 +122,10 @@ Se a sua decisão moral entre denunciar uma fraude ($A$) ou aceitar um suborno (
 
 Uma resposta libertária são as <strong>ações autoformadoras (SFA)</strong> de Robert Kane: em alguns conflitos, um esforço de vontade indeterminado contribuiria para a escolha sem determiná-la. Em 2024, Kane revisou sua antiga resposta de dois esforços simultâneos para propor esforços sucessivos durante a deliberação. Se isso responde à objeção da sorte continua em debate ([SEP](https://plato.stanford.edu/entries/incompatibilism-theories/)). Outra resposta é a <strong>causalidade do agente</strong> de Chisholm e O’Connor ($S \xrightarrow{\text{agent-causes}} A$).
 
-Não obstante, <strong>Galen Strawson</strong> demonstrou em 1994 com seu <strong>Argumento Básico (The Basic Argument)</strong> que a responsabilidade moral última é <strong>logicamente impossível</strong>, seja o universo determinista ou indeterminista:
+Não obstante, em 1994 <strong>Galen Strawson</strong> apresentou o <strong>Argumento Básico (The Basic Argument)</strong> para defender que a responsabilidade moral última seria impossível, seja o universo determinista ou indeterminista. Essa conclusão depende de premissas filosóficas controversas, e o argumento recebeu críticas e respostas:
 1. Quando você age ($A$), faz o que faz devido ao modo como é mental e caracterologicamente ($M_1$).
 2. Para ser ultimamente responsável por $A$, deve ser ultimamente responsável por ser $M_1$.
-3. Mas para ser responsável por $M_1$, teria de ter escolhido intencionalmente tornar-se $M_1$ no passado com base em princípios avaliativos prévios $M_0$, e para ser responsável por $M_0$ teria precisado de $M_{-1}$, gerando um <strong>regresso infinito vicioso ($A \leftarrow M_1 \leftarrow M_0 \leftarrow M_{-1} \leftarrow \cdots$)</strong> que termina inevitavelmente em sua dotação genética e ambiente infantil inicial $M_{\text{init}}$, que você jamais escolheu. Nada pode ser <strong>*Causa Sui</strong>* (causa de si mesmo).
+3. Para ser responsável por $M_1$, seria preciso tê-lo escolhido com base em princípios anteriores $M_0$; a responsabilidade por $M_0$ exigiria $M_{-1}$, e assim por diante, em um <strong>regresso infinito ($A \leftarrow M_1 \leftarrow M_0 \leftarrow M_{-1} \leftarrow \cdots$)</strong>. Para Strawson, essa reflexão remete a condições que não escolhemos, como hereditariedade e experiências iniciais. É preciso argumentar mais para concluir que inexiste toda forma de responsabilidade. Nada pode ser <strong>*Causa Sui</strong>* (causa de si mesmo).
 
 ---
 

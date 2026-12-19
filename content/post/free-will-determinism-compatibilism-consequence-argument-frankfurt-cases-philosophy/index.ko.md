@@ -138,11 +138,11 @@ $$|\psi\rangle = c_1 |\text{발화: 행위 } A\text{ 선택}\rangle + c_2 |\text
 1. <strong>로버트 케인(Robert Kane)의 자기형성적 행위(SFA)</strong>: 일부 동기 갈등에서 불확정적인 의지의 노력이 선택에 기여하지만 선택을 결정하지 않는다는 설명이다. 케인은 2024년에 동시적 이중 노력에 관한 종전의 답변을 숙고 과정에서 서로 다른 시점에 노력이 이어지는 설명으로 수정했다. 이것이 운 논증에 답하는지는 여전히 논쟁 중이다([SEP](https://plato.stanford.edu/entries/incompatibilism-theories/)).
 2. <strong>치점과 오코너(Chisholm & O'Connor)의 '행위자 인과(Agent-Causation)'</strong>: 사건이 사건을 일으키는 사건인과($E_1 \to E_2$)와 별개로, 실체로서의 자아 $S$가 '움직여지지 않는 제1동자(Prime Mover Unmoved)'로서 새로운 인과 사슬을 직접 기동한다($S \xrightarrow{\text{agent-causes}} A$).
 
-그러나 영국의 철학자 <strong>갤런 스트로슨(Galen Strawson, 1994)</strong>은 <strong>'기본 논증(The Basic Argument)'</strong>을 통해 결정론 여부와 무관하게 궁극적 도덕적 책임은 <strong>논리적으로 불가능</strong>함을 증명했다.
+그러나 영국의 철학자 <strong>갤런 스트로슨(Galen Strawson)</strong>은 1994년 <strong>‘기본 논증(The Basic Argument)’</strong>을 제시해, 결정론이 참이든 거짓이든 궁극적 도덕적 책임은 불가능하다고 주장했다. 이 결론은 논쟁적인 철학적 전제에 의존하며, 해당 논증은 비판과 반론의 대상이다.
 1. 당신이 행위 $A$를 하는 것은 당신의 현재 정신적·성격적 상태 $M_1$ 때문이다.
 2. 행위 $A$에 대해 궁극적 책임을 지려면, 당신은 자신이 $M_1$이라는 사람인 것에 대해서도 궁극적 책임을 져야 한다.
 3. 그러나 $M_1$에 책임을 지려면 과거에 의도적으로 자신을 $M_1$으로 만들기로 선택했어야 하며, 이는 그 선택의 기준이 된 선행 정신 상태 $M_0$가 이미 존재했음을 전제한다.
-4. $M_0$에 책임을 지려면 그 이전의 $M_{-1}$이 필요하며, 이는 <strong>무한 후퇴($A \leftarrow M_1 \leftarrow M_0 \leftarrow M_{-1} \leftarrow \cdots$)</strong>에 빠져 결국 당신이 결코 선택하지 않은 태어날 때의 유전자와 초기 양육 환경 $M_{\text{init}}$에 도달한다.
+4. 스트로슨에 따르면, 자신이 어떻게 형성되었는지 되짚으면 유전과 어린 시절의 경험처럼 스스로 선택하지 않은 조건에 이르게 된다. 이후의 자기형성적 선택이 성격을 바꾸더라도 그 노력과 방향 역시 앞선 조건을 배경으로 한다. 그렇다고 모든 형태의 책임이 없다고 결론 내리려면 추가 논증이 필요하다.
 5. <strong>결론</strong>: 그 무엇도 <strong>자기원인(*Causa Sui*, 스스로를 무에서 창조하는 원인)</strong>이 될 수 없으므로, 궁극적 도덕적 책임은 논리적으로 불가능하다.
 
 ---

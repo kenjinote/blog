@@ -122,11 +122,11 @@ Der Einwand des Glücksarguments lautet: Wenn eine indeterministische Entscheidu
 
 Libertarier verweisen etwa auf Robert Kanes <strong>Self-Forming Actions (SFAs)</strong>: In manchen Konfliktsituationen soll eine unbestimmte Willensanstrengung an der Wahl mitwirken, ohne sie festzulegen. Kane änderte seine frühere Erklärung gleichzeitiger doppelter Anstrengungen 2024 zu zeitlich aufeinanderfolgenden Anstrengungen. Ob dies den Einwand des Zufalls entkräftet, bleibt umstritten ([SEP](https://plato.stanford.edu/entries/incompatibilism-theories/)). Andere vertreten die <strong>Akteurskausalität</strong> von Chisholm und O’Connor ($S \xrightarrow{\text{agent-causes}} A$).
 
-Doch <strong>Galen Strawson</strong> bewies 1994 mit seinem <strong>Basisargument (The Basic Argument)</strong>, dass letzte moralische Verantwortung unabhängig von Determinismus oder Indeterminismus <strong>logisch unmöglich</strong> ist:
+Doch <strong>Galen Strawson</strong> argumentierte 1994 mit seinem <strong>Basisargument (The Basic Argument)</strong>, dass letztgültige moralische Verantwortung unabhängig von Determinismus oder Indeterminismus unmöglich sei, sofern seine umstrittenen Prämissen zutreffen. Das Argument wurde kritisiert und verteidigt:
 1. Man tut, was man tut ($A$), aufgrund dessen, wie man geistig und charakterlich beschaffen ist ($M_1$).
 2. Um für $A$ letztverantwortlich zu sein, müsste man für seine eigene Beschaffenheit $M_1$ letztverantwortlich sein.
 3. Dazu hätte man $M_1$ in der Vergangenheit absichtlich wählen müssen – was bereits frühere Bewertungsprinzipien $M_0$ voraussetzt, für die man wiederum $M_{-1}$ gebraucht hätte (*infinitiver Regress*: $A \leftarrow M_1 \leftarrow M_0 \leftarrow M_{-1} \leftarrow \cdots$).
-4. Da der Mensch endlich ist, endet jede Kette bei den ungewählten Genen und der frühkindlichen Umwelt $M_{\text{init}}$. Nichts kann <strong>*Causa Sui</strong>* (Ursache seiner selbst) sein!
+4. Strawson zufolge führt die Frage, wie wir geworden sind, zu Bedingungen, die wir nicht gewählt haben, etwa Vererbung und frühe Erfahrungen. Spätere selbstformende Handlungen können den Charakter ändern, setzen aber ebenfalls frühere Bedingungen voraus. Daraus folgt nicht ohne weitere Argumente, dass jede Form von Verantwortung entfällt. Nichts kann <strong>*Causa Sui</strong>* (Ursache seiner selbst) sein.
 
 ---
 
