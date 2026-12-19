@@ -42,10 +42,10 @@ A análise JTB tornou-se um tema central nos debates sobre a definição do conh
 ## 1. Os contraexemplos originais de Gettier
 
 ### Caso 1: Smith, Jones e as dez moedas
-Smith e Jones competem por uma vaga de emprego. O diretor da empresa afirma a Smith que Jones será contratado. Minutos antes, Smith viu Jones colocar dez moedas no bolso. Smith deduz formalmente:
+Smith e Jones se candidataram à mesma vaga. O presidente da empresa assegura a Smith que Jones será escolhido. Dez minutos antes, Smith havia contado as dez moedas no bolso de Jones. Smith deduz formalmente:
 > *(e) O homem que conseguirá o emprego tem dez moedas no bolso.*
 
-A reviravolta: a diretoria contrata <strong>Smith</strong>. E sem que Smith soubesse, ele próprio carregava <strong>exatamente dez moedas</strong> no bolso.
+Sem que Smith soubesse, ele próprio — e não Jones — conseguiu a vaga. Ele também não sabia que tinha <strong>exatamente dez moedas</strong> no bolso.
 A proposição *(e)* é verdadeira, acreditada por Smith e plenamente justificada. Contudo, Smith sabia disso? <strong>Não!</strong> Foi um mero golpe de sorte.
 
 ---

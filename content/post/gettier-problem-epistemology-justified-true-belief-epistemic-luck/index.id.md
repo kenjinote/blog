@@ -42,10 +42,10 @@ Analisis JTB menjadi pokok perdebatan pada pertengahan abad ke-20. Pada <strong>
 ## 1. Kasus Tandingan Orisinal Gettier
 
 ### Kasus 1: Smith, Jones, dan Sepuluh Koin
-Smith dan Jones melamar pekerjaan yang sama. Direktur perusahaan memberi tahu Smith bahwa Jones yang akan diterima. Beberapa menit sebelumnya, Smith melihat Jones menghitung sepuluh koin di sakunya. Smith menyimpulkan secara logis:
+Smith dan Jones melamar pekerjaan yang sama. Direktur perusahaan memberi tahu Smith bahwa Jones yang akan diterima. Sepuluh menit sebelumnya, Smith telah menghitung sepuluh koin di saku Jones. Smith menyimpulkan secara logis:
 > *(e) Orang yang akan mendapatkan pekerjaan memiliki sepuluh koin di sakunya.*
 
-Tak terduga, direksi berubah pikiran dan menerima <strong>Smith sendiri</strong>. Tanpa disadari, di saku Smith <strong>kebetulan ada tepat sepuluh koin</strong>!
+Namun tanpa sepengetahuan Smith, ia sendiri—bukan Jones—yang mendapat pekerjaan itu. Ia juga tidak menyadari bahwa sakunya sendiri berisi <strong>tepat sepuluh koin</strong>.
 Pernyataan *(e)* bernilai benar, diyakini Smith, dan terjustifikasi penuh. Namun apakah Smith tahu? <strong>Tidak!</strong> Itu hanyalah kebetulan murni.
 
 ---

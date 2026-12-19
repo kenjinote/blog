@@ -42,10 +42,10 @@ Die JTB-Analyse wurde Mitte des 20. Jahrhunderts in Debatten über Wissensbeding
 ## 1. Gettiers klassische Gegenbeispiele
 
 ### Fall 1: Smith, Jones und die zehn Münzen
-Smith bewirbt sich mit Jones um eine Stelle. Der Firmenchef versichert Smith persönlich: „Jones wird den Job bekommen.“ Kurz zuvor sah Smith, wie Jones zehn Münzen in seine Hosentasche steckte. Smith schließt logisch vollkommen korrekt:
+Smith und Jones bewerben sich um dieselbe Stelle. Der Firmenchef versichert Smith, dass Jones die Stelle bekommen werde. Smith hatte zehn Minuten zuvor die zehn Münzen in Jones’ Tasche gezählt. Smith schließt logisch vollkommen korrekt:
 > *(e) Der Mann, der den Job bekommt, hat zehn Münzen in der Tasche.*
 
-Die Wendung: Die Firmenleitung ernennt überraschend <strong>Smith selbst</strong>. Und völlig unbewusst trägt Smith <strong>ebenfalls genau zehn Münzen</strong> in seiner Tasche!
+Doch ohne Smiths Wissen bekommt er selbst die Stelle, nicht Jones. Außerdem hat Smith unbemerkt <strong>ebenfalls genau zehn Münzen</strong> in seiner Tasche.
 Smiths Überzeugung *(e)* ist wahr, fest geglaubt und durch Zeugnis und Wahrnehmung gerechtfertigt. Doch wusste er es? <strong>Nein!</strong> Es war ein reiner Zufallstreffer.
 
 ---

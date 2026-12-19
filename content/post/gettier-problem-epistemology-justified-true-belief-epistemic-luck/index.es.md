@@ -45,7 +45,7 @@ Pero en <strong>junio de 1963</strong>, un artículo de <strong>apenas tres pág
 ## 1. Los contraejemplos originales de Gettier
 
 ### Caso 1: Smith, Jones y las diez monedas
-Smith y Jones aspiran al mismo puesto laboral. El presidente de la compañía asegura a Smith que Jones obtendrá el trabajo. Además, Smith vio a Jones contar diez monedas en su bolsillo. Smith infiere lógicamente:
+Smith y Jones aspiran al mismo puesto laboral. El presidente de la compañía asegura a Smith que Jones obtendrá el trabajo. Diez minutos antes, Smith había contado las diez monedas que estaban en el bolsillo de Jones. Smith infiere lógicamente:
 > *(e) El hombre que obtendrá el trabajo tiene diez monedas en el bolsillo.*
 
 Sin que Smith lo supiera, él mismo —y no Jones— obtuvo el puesto. Y sin que Smith lo supiera, él mismo llevaba <strong>exactamente diez monedas</strong> en su pantalón.

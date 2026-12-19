@@ -44,10 +44,10 @@ Puis, en <strong>juin 1963</strong>, un article de <strong>trois pages seulement
 ## 1. Les contre-exemples originaux de Gettier
 
 ### Cas 1 : Smith, Jones et les dix pièces de monnaie
-Smith et Jones postulent pour le même poste. Le directeur de l'entreprise assure formellement à Smith que Jones sera embauché. Peu avant, Smith a vu Jones compter dix pièces de monnaie et les ranger dans sa poche. Smith déduit alors logiquement :
+Smith et Jones postulent pour le même poste. Le président de l’entreprise assure à Smith que Jones sera finalement choisi. Dix minutes auparavant, Smith avait compté les dix pièces dans la poche de Jones. Smith déduit alors logiquement :
 > *(e) L'homme qui obtiendra le travail a dix pièces dans sa poche.*
 
-Coup de théâtre : la direction change d'avis et embauche <strong>Smith lui-même</strong> ! Or, sans s'en douter, Smith possède <strong>lui aussi exactement dix pièces</strong> dans sa propre poche.
+Mais, à l’insu de Smith, c’est lui qui obtient le poste, et non Jones. Il ignore aussi qu’il a lui-même <strong>exactement dix pièces</strong> dans sa poche.
 La proposition *(e)* est vraie, crue par Smith, et pleinement justifiée par des déductions logiques valides. Mais Smith le savait-il ? <strong>Non !</strong> Ce n'est qu'une pure coïncidence fortuite.
 
 ---

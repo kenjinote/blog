@@ -67,28 +67,24 @@ With these two innocent principles in hand, Gettier constructed his two masterst
 
 ### 1.1 Case I: Smith, Jones, and the Ten Coins
 
-Two job applicants, Smith and Jones, are awaiting the decision of a hiring committee for a single vacant position.
+Smith and Jones had applied for a job.
 
-Smith has overwhelming, impeccably justified evidence for the following conjunctive proposition $(d)$:
+Smith has strong evidence for the following conjunctive proposition $(d)$:
 > <strong>$(d)$ Jones is the man who will get the job, and Jones has ten coins in his pocket.</strong>
 
-Smith's justification for $(d)$ is rock-solid:
-- The president of the company told Smith: "We have decided to offer the position to Mr. Jones."
-- Shortly before, Smith watched Jones count ten coins and put them in his pocket.
+Smith’s evidence for $(d)$ might include the company president’s assurance that Jones would ultimately be selected, and Smith’s own count of the ten coins in Jones’s pocket ten minutes earlier.
 
 From proposition $(d)$, Smith validly infers proposition $(e)$: because $(d)$ says Jones will get the job and Jones has ten coins, it entails that the man who will get the job has ten coins:
 > <strong>$(e)$ The man who will get the job has ten coins in his pocket.</strong>
 
 Smith accepts and firmly believes $(e)$ based entirely on his deduction from $(d)$.
 
-Now, the dramatic epistemic catastrophe unfolds:
-1. In fact, the job is awarded not to Jones but to <strong>Smith himself</strong>.
-2. Furthermore, completely unknown to Smith, he happens to have <strong>exactly ten coins in his own trouser pocket</strong>.
+In fact, Smith, not Jones, gets the job. Unknown to Smith, he also has <strong>exactly ten coins in his own pocket</strong>.
 
 ```mermaid
 flowchart TD
     subgraph Evidence ["Smith's Justified Ground (False)"]
-        D["Proposition (d):<br/>Jones will get the job, and Jones has 10 coins.<br/>(Backed by the company president's testimony and Smith's observation)"]
+        D["Proposition (d):<br/>Jones will get the job, and Jones has 10 coins.<br/>(Based on the president's assurance and Smith's earlier count)"]
     end
     subgraph Logic ["Valid Deductive Inference"]
         E["Proposition (e):<br/>The man who will get the job has 10 coins."]
@@ -102,10 +98,10 @@ flowchart TD
     E --> Verdict{"JTB Audit:<br/>1. Does Smith believe (e)? → YES<br/>2. Is (e) factually true? → YES<br/>3. Is Smith justified in believing (e)? → YES<br/><br/>Does Smith KNOW that (e)?<br/>→ RESOUNDING NO!"}
 ```
 
-Let us audit Smith's epistemic status regarding proposition $(e)$ against the sacred JTB triad:
-1. <strong>Is $(e)$ true?</strong> Yes! The man who gets the job (Smith) indeed has ten coins in his pocket.
+We can check Smith’s belief in proposition $(e)$ against the three JTB conditions:
+1. <strong>Is $(e)$ true?</strong> Yes! The person who gets the job—Smith—does have ten coins in his pocket.
 2. <strong>Does Smith believe $(e)$?</strong> Yes! He explicitly deduced it and assented to it.
-3. <strong>Is Smith justified in believing $(e)$?</strong> Yes! He deduced it via valid formal logic from $(d)$, for which he possessed immaculate testimonial and observational evidence.
+3. <strong>Is Smith justified in believing $(e)$?</strong> Yes! He inferred it validly from $(d)$, for which he had strong testimonial and observational evidence.
 
 Every condition of the classical definition of knowledge is satisfied to the letter. 
 
