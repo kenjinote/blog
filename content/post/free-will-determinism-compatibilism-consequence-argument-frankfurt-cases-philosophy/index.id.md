@@ -125,11 +125,17 @@ Namun, <strong>Galen Strawson</strong> membuktikan pada tahun 1994 melalui <stro
 
 Hobbes dan Hume membedakan kebebasan dari paksaan eksternal; bagi Hume, keniscayaan kausal tidak meniadakan tindakan menurut kehendak sendiri. Ia menghubungkan atribusi tindakan dengan keteraturan relasinya terhadap motif dan karakter. Penafsiran tentang bagaimana doktrin keniscayaan Hume mendasari tanggung jawab masih diperdebatkan; ini bukan tesis umum yang tak terbantahkan bahwa determinisme saja cukup bagi tanggung jawab. Lihat <a href="https://plato.stanford.edu/entries/hume-freewill/">SEP: Hume on Free Will</a>.
 
+Pandangan Hobbes dan Hume tidak sama. Contoh John Locke tentang seseorang yang terkunci di sebuah ruangan tanpa menyadarinya juga menjadi penting dalam perdebatan selanjutnya mengenai kemungkinan alternatif. Pada paruh pertama abad ke-20, G. E. Moore dan A. J. Ayer mengajukan analisis kondisional: secara sederhana, mengatakan bahwa agen $S$ bisa melakukan hal selain $A$ kira-kira sama dengan mengatakan bahwa jika ia memilih tindakan lain, ia mampu melakukannya. Ini bukan satu-satunya definisi yang disepakati.
+
+Analisis tersebut mendapat keberatan: seseorang dapat memenuhi kalimat bersyarat “jika memilih tindakan lain, ia dapat melakukannya”, tetapi tetap tidak mampu membentuk pilihan itu karena paksaan. Contoh dari Austin dan Lehrer menunjukkan bahwa kalimat bersyarat sederhana tidak selalu menjelaskan kemampuan bertindak. Tidak adanya hambatan eksternal saja juga mungkin tidak cukup untuk menjelaskan bagaimana kompulsi internal memengaruhi pembentukan dan kendali atas keinginan. Lihat <a href="https://plato.stanford.edu/entries/compatibilism/">SEP: Compatibilism</a>.
+
 ### Tantangan Harry Frankfurt terhadap Prinsip Kemungkinan Alternatif (PAP, 1969)
 
 Pada 1969, melalui eksperimen pikiran <strong>Black dan Jones</strong> dalam artikelnya *«Alternate Possibilities and Moral Responsibility»*, <strong>Harry Frankfurt</strong> menantang <strong>Prinsip Kemungkinan Alternatif (PAP: $\text{Resp}(S,A) \implies \Diamond \neg A$)</strong>:
 
 Uraian berikut adalah varian skematis untuk menjelaskan argumen, bukan rekonstruksi harfiah kasus asli Frankfurt. Rincian cip saraf dan tanda neurologis merupakan asumsi dalam eksperimen pikiran ini.
+
+PAP mendapat dukungan luas sepanjang sejarah, tetapi tidak pernah diterima secara universal. Hingga sekitar pertengahan abad ke-20, kedua pihak dalam perdebatan kehendak bebas dan determinisme sering menerimanya sebagai premis. Inkompatibilis berpendapat tanggung jawab memerlukan alternatif nyata yang disingkirkan oleh determinisme; kompatibilis klasik memahami alternatif secara kondisional. Frankfurt mengusulkan bahwa jika kasusnya berhasil, tanggung jawab mungkin tetap ada meskipun agen tidak dapat bertindak lain (<a href="https://plato.stanford.edu/entries/alternative-possibilities/">SEP: sejarah dan perdebatan PAP</a>).
 
 * Ahli bedah saraf <strong>Black</strong> ingin <strong>Jones</strong> memilih kandidat $X$ dan secara diam-diam menanamkan cip di otaknya.
 * <strong>Protokol kontrafaktual</strong>: Jika Jones menunjukkan tanda neurologis awal $T$ bahwa ia akan memilih $Y$, cip tersebut langsung aktif dan memaksa Jones secara elektronik untuk memilih $X$. Jika Jones menunjukkan tanda $\neg T$ dan memutuskan sendiri untuk memilih $X$, cip tersebut tetap <strong>sepenuhnya tidak aktif (dormant)</strong>.
@@ -147,7 +153,22 @@ flowchart TD
     VOTE_ACT --> RESP["Kesimpulan yang hendak ditunjukkan Frankfurt: tanggung jawab mungkin tetap ada tanpa alternatif.<br/>Apakah kasus ini berhasil membantah PAP masih diperdebatkan."]
 ```
 
-Kasus ini dimaksudkan untuk menunjukkan bahwa Jones mungkin tetap bertanggung jawab meski tidak dapat bertindak lain, karena cip tidak ikut campur dalam <strong>urutan kausal aktual</strong>. Apakah ini cukup untuk membantah PAP masih diperdebatkan. <strong>Semikompatibilisme John Martin Fischer</strong> membedakan *kontrol regulatif* dan *kontrol pemandu (Guidance Control)*.
+Kasus ini mengajukan dua pertanyaan. <strong>Dapatkah Jones memilih kandidat selain $X$?</strong> Menurut skenario, jika ia hendak memilih $Y$, Black akan campur tangan dan memaksanya memilih $X$; apakah kasus seperti ini benar-benar menyingkirkan semua alternatif yang relevan masih diperdebatkan. <strong>Apakah Jones bertanggung jawab secara moral karena memilih $X$?</strong> Jawaban yang diajukan Frankfurt adalah ya: cip tidak ikut campur dan Jones bertindak berdasarkan alasannya sendiri setelah mempertimbangkan pilihannya. Intuisi ini dan keberhasilan kasus dalam menyingkirkan alternatif sama-sama diperdebatkan.
+
+Kasus Frankfurt mengarahkan perhatian pada bagaimana tindakan benar-benar terjadi, tetapi kasus itu sendiri tidak menyelesaikan perdebatan determinisme dan tidak menetapkan teori umum bahwa tanggung jawab hanya bergantung pada urutan kausal aktual.
+
+### Pembelaan Dilema dan Tanggapannya
+
+<strong>Pembelaan Dilema</strong>, yang dikaitkan dengan Robert Kane, David Widerker, dan Carl Ginet, mempertanyakan apakah kasus Frankfurt dapat sekaligus mempertahankan tanggung jawab Jones dan meniadakan kemungkinan alternatif:
+
+* Jika tanda sebelumnya secara kausal menentukan pilihan Jones, inkompatibilis dapat menolak bahwa ia bertanggung jawab; menganggap tanggung jawab itu sudah terbukti berarti mengasumsikan hal yang sedang diperdebatkan.
+* Jika tanda itu tidak menentukan pilihannya, Jones tampaknya masih memiliki alternatif yang nyata. Inilah sisi kedua dilema; argumen ini tidak bergantung pada klaim bahwa perangkat tidak sempat campur tangan pada detik terakhir.
+
+<strong>Kasus penghalangan</strong> dari Mele dan Robb serta <strong>kasus penyangga</strong> dari Hunt mencoba menutup alternatif tanpa tanda awal yang cukup kuat untuk menentukan pilihan secara kausal. Salah satu keberatan menyatakan penghalangan itu sendiri dapat membuat pilihan menjadi ditentukan secara kausal sehingga sisi pertama dilema muncul kembali.
+
+<strong>Kasus penghindaran pajak</strong> Derk Pereboom menawarkan tanggapan jenis penyangga. Joe memiliki kebebasan libertarian dan sedang mempertimbangkan pengurangan pajak yang ilegal. Alasan moral yang kuat mungkin mengubah pikirannya, tetapi kemunculan alasan itu tidak ditentukan dan alasan itu sendiri tidak menjamin ia akan membayar pajak. Perangkat Black diatur untuk campur tangan bila mendeteksi alasan moral dengan intensitas tertentu. Dalam urutan aktual, alasan seperti itu tidak muncul, Joe menghindari pajak, dan perangkat tetap tidak aktif. Kasus ini dimaksudkan untuk menunjukkan bahwa tanggung jawab mungkin tetap ada meski perangkat akan mencegah alternatif; keberhasilannya meniadakan alternatif tanpa menentukannya secara kausal, dan menopang penilaian tanggung jawab, tetap diperdebatkan.
+
+<strong>Semikompatibilisme John Martin Fischer</strong> membahas apakah tanggung jawab moral kompatibel dengan determinisme, bukan apakah setiap bentuk kebebasan kompatibel dengannya. Fischer membedakan <strong>kendali regulatif</strong> (kemampuan bertindak lain) dari <strong>kendali pemandu</strong> melalui mekanisme agen yang tanggap terhadap alasan. Perbedaan ini mengalihkan perhatian ke proses aktual tindakan, tetapi tidak dengan sendirinya menjawab semua keberatan terhadap kasus Frankfurt. Lihat <a href="https://plato.stanford.edu/entries/alternative-possibilities/">SEP: kemungkinan alternatif, dilema, dan tanggapannya</a>.
 
 
 <strong>Catatan:</strong> Kasus Frankfurt diajukan sebagai contoh tandingan terhadap PAP, tetapi apakah kasus itu benar-benar meniadakan kemungkinan alternatif dan apakah tanggung jawab tetap ada dalam kondisi tersebut masih diperdebatkan. Kasus itu sendiri tidak membuktikan bahwa PAP salah atau bahwa tanggung jawab hanya bergantung pada urutan kausal aktual. <a href="https://plato.stanford.edu/entries/alternative-possibilities/">Stanford Encyclopedia of Philosophy</a> merangkum keberatan dan jawabannya.
