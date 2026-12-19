@@ -35349,6 +35349,138 @@
       "evidence": "docs/translation-review/post/git-internal-architecture/review.json",
       "evidenceHash": "06df3cd8ba9f589f889a3a7bc58477d5d0ca0c251d34179ff5fa50a510d138ea",
       "scopeIncomplete": true
+    },
+    "post/github-actions-cpp/index.ar.md": {
+      "source": "post/github-actions-cpp/index.md",
+      "sourceHash": "c125aa04a976efecb8c9541ce302f7dad50087378204fdef353b027746d37c8a",
+      "translationHash": "2ee6f8701761794d81598030a3f792bf58b5ad5f999657d57bb0a06ec247ed6b",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/github-actions-cpp/review.json",
+      "evidenceHash": "b64e89e0c14e964505f340beed0f8c2ece2d087c936f96fa78bb0b2409abce31",
+      "scopeIncomplete": true
+    },
+    "post/github-actions-cpp/index.de.md": {
+      "source": "post/github-actions-cpp/index.md",
+      "sourceHash": "c125aa04a976efecb8c9541ce302f7dad50087378204fdef353b027746d37c8a",
+      "translationHash": "78d28cad706df56cf65f57ea52e1cc4ec4eb6f3e0f9618919aa1f4da68f4691c",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/github-actions-cpp/review.json",
+      "evidenceHash": "6f9ee13a2b1626f97a71af93d7ca9c6acafe1c66685abaf98f72b831333f4152",
+      "scopeIncomplete": true
+    },
+    "post/github-actions-cpp/index.en.md": {
+      "source": "post/github-actions-cpp/index.md",
+      "sourceHash": "c125aa04a976efecb8c9541ce302f7dad50087378204fdef353b027746d37c8a",
+      "translationHash": "1ab74aa703397bc7412d2c6037dd91b663f9a8a122eb670fd9341be6aa608540",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/github-actions-cpp/review.json",
+      "evidenceHash": "9c39f32c82320bad60824f8853cf54eef0ab2e8f3afe42a43211a998e6d7273f",
+      "scopeIncomplete": true
+    },
+    "post/github-actions-cpp/index.es.md": {
+      "source": "post/github-actions-cpp/index.md",
+      "sourceHash": "c125aa04a976efecb8c9541ce302f7dad50087378204fdef353b027746d37c8a",
+      "translationHash": "3f9b03de41d75ce3ff23245a637e871f37da81f21f27ac96cd505629b6a829ef",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/github-actions-cpp/review.json",
+      "evidenceHash": "935b49156875974cb18c5fda871cc4691308869e13d1d86fa6e21b52d0c53005",
+      "scopeIncomplete": true
+    },
+    "post/github-actions-cpp/index.fr.md": {
+      "source": "post/github-actions-cpp/index.md",
+      "sourceHash": "c125aa04a976efecb8c9541ce302f7dad50087378204fdef353b027746d37c8a",
+      "translationHash": "d307b642895713bcc5eb94ea4428349ccb0fdc599747eda5f442d215629e9fef",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/github-actions-cpp/review.json",
+      "evidenceHash": "ad865287aedf31e3845e551b028b58e6fdfacbc82a1143f2fda9aa27bfcda353",
+      "scopeIncomplete": true
+    },
+    "post/github-actions-cpp/index.hi.md": {
+      "source": "post/github-actions-cpp/index.md",
+      "sourceHash": "c125aa04a976efecb8c9541ce302f7dad50087378204fdef353b027746d37c8a",
+      "translationHash": "e2a1c6fbfdf285a4c11524a3784f0c08321697f90edf4b3022f837a4c8e93ae5",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/github-actions-cpp/review.json",
+      "evidenceHash": "698ec1ea97aa0047757cd3f1e9257e7f51165082ddcfdda4926a6ca7b9e9ff17",
+      "scopeIncomplete": true
+    },
+    "post/github-actions-cpp/index.id.md": {
+      "source": "post/github-actions-cpp/index.md",
+      "sourceHash": "c125aa04a976efecb8c9541ce302f7dad50087378204fdef353b027746d37c8a",
+      "translationHash": "e1ac439d5599a8be7e0bccabdc61c6025b2ab41f03559b9883e6b22ad44fd50d",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/github-actions-cpp/review.json",
+      "evidenceHash": "e0672cac6d995c66b0e593833b4e1158b0e55b3853d31450297e651e8fd78da8",
+      "scopeIncomplete": true
+    },
+    "post/github-actions-cpp/index.ko.md": {
+      "source": "post/github-actions-cpp/index.md",
+      "sourceHash": "c125aa04a976efecb8c9541ce302f7dad50087378204fdef353b027746d37c8a",
+      "translationHash": "ed1437c9c1dbce95647a5af507b00aa07a793ca6ed52c7dc383fd1e0212ab3cc",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/github-actions-cpp/review.json",
+      "evidenceHash": "10fa1b787168d033da52592b134d7bf7b40281a2de8263c0c7d8dcd0996e39b6",
+      "scopeIncomplete": true
+    },
+    "post/github-actions-cpp/index.pt.md": {
+      "source": "post/github-actions-cpp/index.md",
+      "sourceHash": "c125aa04a976efecb8c9541ce302f7dad50087378204fdef353b027746d37c8a",
+      "translationHash": "04f8c449705bc6279bfd321bec6e735d3adf826fdf75bafef14342c0e7092c8c",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/github-actions-cpp/review.json",
+      "evidenceHash": "2f5c5f2e88faa36476ca311543d09f13e27458bc84e4afe6a5949c614286b5a7",
+      "scopeIncomplete": true
+    },
+    "post/github-actions-cpp/index.ru.md": {
+      "source": "post/github-actions-cpp/index.md",
+      "sourceHash": "c125aa04a976efecb8c9541ce302f7dad50087378204fdef353b027746d37c8a",
+      "translationHash": "6c9b5dda59d772e0bfd17416ad0c731cbcb1b0298e15f79ca9f5c464b94a2603",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/github-actions-cpp/review.json",
+      "evidenceHash": "ab58c71d101cbeec1e699fc5015dcbcc3b9a516f194f0df46d6e0654c9d94c72",
+      "scopeIncomplete": true
+    },
+    "post/github-actions-cpp/index.zh-cn.md": {
+      "source": "post/github-actions-cpp/index.md",
+      "sourceHash": "c125aa04a976efecb8c9541ce302f7dad50087378204fdef353b027746d37c8a",
+      "translationHash": "860c35621d012890559bd0be49b2454530403ee512da7660c75cc50c9c9876cf",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/github-actions-cpp/review.json",
+      "evidenceHash": "1d53c3dc89d5c0d6458851cb748cacf550948bb6e205f55de07f5f6175666d73",
+      "scopeIncomplete": true
+    },
+    "post/github-actions-cpp/index.zh-tw.md": {
+      "source": "post/github-actions-cpp/index.md",
+      "sourceHash": "c125aa04a976efecb8c9541ce302f7dad50087378204fdef353b027746d37c8a",
+      "translationHash": "cf506f7480b730246651f733370ed2fa0c9a39d457db5ca1ab0dcf8fd54b9a5d",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/github-actions-cpp/review.json",
+      "evidenceHash": "517ed2aa4b7ea8314a4e755098de7aed07e0d1cf5cb4978f778a976d029ba77d",
+      "scopeIncomplete": true
     }
   }
 }

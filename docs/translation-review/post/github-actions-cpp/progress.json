@@ -1,0 +1,100 @@
+{
+  "version": 1,
+  "article": "post/github-actions-cpp",
+  "updatedAt": "2026-12-19",
+  "reviewer": "Codex (AI)",
+  "status": "partial_review_scope_incomplete",
+  "source": {
+    "file": "post/github-actions-cpp/index.md",
+    "hash": "c125aa04a976efecb8c9541ce302f7dad50087378204fdef353b027746d37c8a",
+    "editions": 1
+  },
+  "structureAudit": {
+    "sourceHeadings": 19,
+    "sourceFencedBlocks": 12,
+    "sourceDisplayMathBlocks": 3,
+    "translationFiles": 12,
+    "finding": "All 12 existing translations have matching counts of 19 headings, 12 fenced blocks, and 3 display-math blocks; display equations match the Japanese source."
+  },
+  "reviewedScope": "Corrected and compared the runner-CPU and Amdahl passages, action versions, release workflow and permissions, relevant metadata, and selected links in the Japanese source and all 12 translations.",
+  "translations": {
+    "ar": {
+      "file": "post/github-actions-cpp/index.ar.md",
+      "hash": "2ee6f8701761794d81598030a3f792bf58b5ad5f999657d57bb0a06ec247ed6b",
+      "status": "partial_scope_reviewed"
+    },
+    "de": {
+      "file": "post/github-actions-cpp/index.de.md",
+      "hash": "78d28cad706df56cf65f57ea52e1cc4ec4eb6f3e0f9618919aa1f4da68f4691c",
+      "status": "partial_scope_reviewed"
+    },
+    "en": {
+      "file": "post/github-actions-cpp/index.en.md",
+      "hash": "1ab74aa703397bc7412d2c6037dd91b663f9a8a122eb670fd9341be6aa608540",
+      "status": "partial_scope_reviewed"
+    },
+    "es": {
+      "file": "post/github-actions-cpp/index.es.md",
+      "hash": "3f9b03de41d75ce3ff23245a637e871f37da81f21f27ac96cd505629b6a829ef",
+      "status": "partial_scope_reviewed"
+    },
+    "fr": {
+      "file": "post/github-actions-cpp/index.fr.md",
+      "hash": "d307b642895713bcc5eb94ea4428349ccb0fdc599747eda5f442d215629e9fef",
+      "status": "partial_scope_reviewed"
+    },
+    "hi": {
+      "file": "post/github-actions-cpp/index.hi.md",
+      "hash": "e2a1c6fbfdf285a4c11524a3784f0c08321697f90edf4b3022f837a4c8e93ae5",
+      "status": "partial_scope_reviewed"
+    },
+    "id": {
+      "file": "post/github-actions-cpp/index.id.md",
+      "hash": "e1ac439d5599a8be7e0bccabdc61c6025b2ab41f03559b9883e6b22ad44fd50d",
+      "status": "partial_scope_reviewed"
+    },
+    "ko": {
+      "file": "post/github-actions-cpp/index.ko.md",
+      "hash": "ed1437c9c1dbce95647a5af507b00aa07a793ca6ed52c7dc383fd1e0212ab3cc",
+      "status": "partial_scope_reviewed"
+    },
+    "pt": {
+      "file": "post/github-actions-cpp/index.pt.md",
+      "hash": "04f8c449705bc6279bfd321bec6e735d3adf826fdf75bafef14342c0e7092c8c",
+      "status": "partial_scope_reviewed"
+    },
+    "ru": {
+      "file": "post/github-actions-cpp/index.ru.md",
+      "hash": "6c9b5dda59d772e0bfd17416ad0c731cbcb1b0298e15f79ca9f5c464b94a2603",
+      "status": "partial_scope_reviewed"
+    },
+    "zh-cn": {
+      "file": "post/github-actions-cpp/index.zh-cn.md",
+      "hash": "860c35621d012890559bd0be49b2454530403ee512da7660c75cc50c9c9876cf",
+      "status": "partial_scope_reviewed"
+    },
+    "zh-tw": {
+      "file": "post/github-actions-cpp/index.zh-tw.md",
+      "hash": "cf506f7480b730246651f733370ed2fa0c9a39d457db5ca1ab0dcf8fd54b9a5d",
+      "status": "partial_scope_reviewed"
+    }
+  },
+  "findings": [
+    "Removed a duplicate front-matter date from the Japanese article and all 12 translated editions, retaining the source-aligned publication date.",
+    "Replaced stale fixed OS/compiler labels and the inaccurate claim that a standard Linux runner always has two cores with runner-specific CPU guidance linked to GitHub documentation.",
+    "Clarified that the Amdahl S(2) result is an idealized theoretical value and that parallel job counts should reflect available runner resources.",
+    "Updated action references to actions/checkout@v7, codecov/codecov-action@v7, softprops/action-gh-release@v3, actions/upload-artifact@v7, and actions/download-artifact@v8.",
+    "Split release publishing into a tag-only job with contents:write, kept build jobs read-only, transferred uniquely named OS/compiler artifacts, and made package names unique.",
+    "Removed two Arabic links that led generic CI/CMake terms to an unrelated Windows-path article."
+  ],
+  "remainingWork": [
+    "Full semantic and terminology comparison of all remaining article sections in every locale.",
+    "Comprehensive code-example review and execution across OS/compiler combinations.",
+    "Check all remaining external/internal links and their deployed destinations.",
+    "Rendered-page, accessibility, and native-language review."
+  ],
+  "limitations": [
+    "This record is deliberately partial and does not mark any translation fully current.",
+    "Examples were not executed and generated pages were not inspected."
+  ]
+}

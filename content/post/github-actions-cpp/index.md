@@ -1,6 +1,5 @@
 ---
 title: 'GitHub Actionsを使ったC++プロジェクトのCI/CDパイプライン構築'
-date: "2026-09-24T19:44:38+09:00"
 slug: 'github-actions-cpp-cicd-pipeline'
 date: '2026-09-12T18:00:00+09:00'
 image: "eyecatch.jpg"
@@ -151,8 +150,8 @@ C++プロジェクトにおいて最も強力な機能が「マトリックス�
 ```mermaid
 graph TD
     A["Trigger Workflow"] --> B["Matrix Job Evaluation"]
-    B --> C["Ubuntu 22.04 (GCC 12)"]
-    B --> D["Ubuntu 22.04 (Clang 15)"]
+    B --> C["Ubuntu (GCC)"]
+    B --> D["Ubuntu (Clang)"]
     B --> E["Windows Server 2022 (MSVC)"]
     B --> F["macOS 14 (Apple Clang)"]
 ```
@@ -200,11 +199,11 @@ $$ S(N) = \frac{1}{(1 - P) + \frac{P}{N}} $$
 C++のビルドプロセスにおいて、ソースコードの各翻訳単位（Translation Unit: `.cpp` ファイル）のコンパイルは完全に独立しており、並列化が可能です。一方、CMakeのコンフィギュレーションや、最終的なバイナリのリンクフェーズは基本的に直列実行（並列化不可）となります。
 
 仮に、プロジェクトの全体ビルド時間のうち、80%がコンパイルフェーズ（$P = 0.8$）、20%が直列フェーズ（$1 - P = 0.2$）であるとします。
-[GitHub Actions](https://kenji.blog/p/cicd-pipeline-github-actions-best-practices/)の標準ランナー（Linux）は2コア（スレッド）を提供しています。したがって $N = 2$ の場合：
+GitHubホストランナーのCPU数は、リポジトリの公開範囲、プラン、ランナーラベルによって異なります。以下では例として $N = 2$ とします。実際のCPU数は[公式のランナー仕様](https://docs.github.com/en/actions/reference/runners/github-hosted-runners)で確認してください。
 
 $$ S(2) = \frac{1}{0.2 + \frac{0.8}{2}} = \frac{1}{0.2 + 0.4} = \frac{1}{0.6} \approx 1.67 $$
 
-2コアを使用するだけで、約1.67倍の速度向上が得られます。これを実現するためには、CMakeのビルドコマンドで `--parallel` オプションを指定することが不可欠です。
+このモデルでは $S(2) \approx 1.67$ ですが、これは理想化した理論値です。実際の短縮率はI/O、メモリ、依存関係、並列化の効率などで変わります。CMakeの `--parallel` に指定するジョブ数は、選択したランナーの資源に合わせて調整してください。
 
 ```yaml
     - name: "Build Project"
@@ -274,7 +273,7 @@ endif()
     name: "Test Coverage Analysis"
     runs-on: ubuntu-latest
     steps:
-    - uses: actions/checkout@v4
+    - uses: actions/checkout@v7
     
     - name: "Install lcov"
       run: sudo apt-get update && sudo apt-get install -y lcov
@@ -294,7 +293,7 @@ endif()
         lcov --remove coverage.info '/usr/*' '*_deps/*' '*tests/*' --output-file coverage.info
         
     - name: "Upload Coverage to Codecov"
-      uses: codecov/codecov-action@v3
+      uses: codecov/codecov-action@v7
       with:
         files: build/coverage.info
 ```
@@ -314,7 +313,7 @@ endif()
 
     - name: "Upload Release Assets"
       if: startsWith(github.ref, 'refs/tags/v')
-      uses: softprops/action-gh-release@v1
+      uses: softprops/action-gh-release@v3
       with:
         files: |
           build/*.tar.gz
@@ -325,7 +324,7 @@ endif()
         GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 ```
 
-この設定により、`git tag v1.0.0` と `git push origin v1.0.0` を実行するだけで、Windowsユーザー向けにはZIPファイルが、Linux/macOSユーザー向けにはTarballが、手動での介入なしに自動的にリリースベージに公開されるようになります。これはユーザーにソフトウェアを届ける上で極めて強力な機能です。
+この構成では、タグをpushするとビルド成果物を専用のリリースジョブに集め、リリースページに公開します。リリース作成には `contents: write` 権限が必要です。実運用ではこの権限をリリースジョブだけに付与し、ビルドやテストのジョブは `contents: read` に制限してください。
 
 ## 9. 完全な [Workflow](https://kenji.blog/p/cicd-pipeline-github-actions-best-practices/) YAML ファイル
 
@@ -340,6 +339,9 @@ on:
     tags: [ "v*.*.*" ]
   pull_request:
     branches: [ "main" ]
+
+permissions:
+  contents: read
 
 env:
   BUILD_TYPE: Release
@@ -371,7 +373,7 @@ jobs:
 
     steps:
     - name: "Checkout Repository"
-      uses: actions/checkout@v4
+      uses: actions/checkout@v7
 
     - name: "Configure CMake"
       env:
@@ -380,6 +382,7 @@ jobs:
       run: >
         cmake -B build
         -DCMAKE_BUILD_TYPE=${{ env.BUILD_TYPE }}
+        -DCPACK_PACKAGE_FILE_NAME=MyCppProject-${{ matrix.os }}-${{ matrix.compiler }}-${{ env.BUILD_TYPE }}
         -DENABLE_SANITIZERS=${{ matrix.os == 'ubuntu-latest' && 'ON' || 'OFF' }}
 
     - name: "Build Project"
@@ -397,13 +400,37 @@ jobs:
       working-directory: build
       run: cpack -C ${{ env.BUILD_TYPE }}
 
-    - name: "Create GitHub Release and Upload Assets"
+    - name: "Upload Release Packages"
       if: startsWith(github.ref, 'refs/tags/v')
-      uses: softprops/action-gh-release@v1
+      uses: actions/upload-artifact@v7
       with:
-        files: |
+        name: release-${{ matrix.os }}-${{ matrix.compiler }}
+        path: |
           build/*.tar.gz
           build/*.zip
+        if-no-files-found: error
+
+  release:
+    name: "Create GitHub Release"
+    runs-on: ubuntu-latest
+    needs: build-and-test
+    if: startsWith(github.ref, 'refs/tags/v')
+    permissions:
+      actions: read
+      contents: write
+    steps:
+    - name: "Download Release Packages"
+      uses: actions/download-artifact@v8
+      with:
+        pattern: release-*
+        path: release-assets
+
+    - name: "Create Release and Upload Assets"
+      uses: softprops/action-gh-release@v3
+      with:
+        files: |
+          release-assets/**/*.tar.gz
+          release-assets/**/*.zip
       env:
         GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
@@ -413,29 +440,29 @@ jobs:
     if: github.event_name == 'pull_request' || github.ref == 'refs/heads/main'
     steps:
     - name: "Checkout Repository"
-      uses: actions/checkout@v4
-      
+      uses: actions/checkout@v7
+
     - name: "Install lcov"
       run: sudo apt-get update && sudo apt-get install -y lcov
-      
+
     - name: "Configure CMake for Coverage"
       run: cmake -B build -DCMAKE_BUILD_TYPE=Debug -DENABLE_COVERAGE=ON
-      
+
     - name: "Build Project"
       run: cmake --build build --parallel 2
-      
+
     - name: "Run Tests"
       working-directory: build
       run: ctest --output-on-failure
-      
+
     - name: "Generate lcov Report"
       working-directory: build
       run: |
         lcov --capture --directory . --output-file coverage.info
         lcov --remove coverage.info '/usr/*' '*_deps/*' '*tests/*' --output-file coverage.info
-        
+
     - name: "Upload Coverage to Codecov"
-      uses: codecov/codecov-action@v3
+      uses: codecov/codecov-action@v7
       with:
         files: build/coverage.info
         fail_ci_if_error: false

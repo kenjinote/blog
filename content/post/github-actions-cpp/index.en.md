@@ -1,6 +1,5 @@
 ---
 title: 'Building a CI/CD Pipeline for C++ Projects Using GitHub Actions'
-date: "2026-09-24T19:44:38+09:00"
 slug: 'github-actions-cpp-cicd-pipeline'
 date: '2026-09-12T18:00:00+09:00'
 image: "eyecatch.jpg"
@@ -151,8 +150,8 @@ The most powerful feature for C++ projects is the "Matrix Strategy". This allows
 ```mermaid
 graph TD
     A["Trigger Workflow"] --> B["Matrix Job Evaluation"]
-    B --> C["Ubuntu 22.04 (GCC 12)"]
-    B --> D["Ubuntu 22.04 (Clang 15)"]
+    B --> C["Ubuntu (GCC)"]
+    B --> D["Ubuntu (Clang)"]
     B --> E["Windows Server 2022 (MSVC)"]
     B --> F["macOS 14 (Apple Clang)"]
 ```
@@ -200,11 +199,11 @@ $$ S(N) = \frac{1}{(1 - P) + \frac{P}{N}} $$
 In the C++ build process, compiling each translation unit (`.cpp` file) of the source code is completely independent and can be parallelized. On the other hand, CMake configuration and the final binary linking phase are fundamentally executed serially (cannot be parallelized).
 
 Suppose that out of the total build time of a project, 80% is the compilation phase ($P = 0.8$) and 20% is the serial phase ($1 - P = 0.2$).
-The standard [GitHub Actions](https://kenji.blog/en/p/cicd-pipeline-github-actions-best-practices/) runner (Linux) provides 2 cores (threads). Therefore, when $N = 2$:
+GitHub-hosted runner CPU counts vary by repository visibility, plan, and runner label. The calculation below uses $N = 2$ as an example; check the [official runner specifications](https://docs.github.com/en/actions/reference/runners/github-hosted-runners) for the runner you select.
 
 $$ S(2) = \frac{1}{0.2 + \frac{0.8}{2}} = \frac{1}{0.2 + 0.4} = \frac{1}{0.6} \approx 1.67 $$
 
-Using just 2 cores yields a speedup of about 1.67 times. To achieve this, it is essential to specify the `--parallel` option in the CMake build command.
+In this model, $S(2) \approx 1.67$ is an idealized theoretical value. Actual speedup depends on I/O, memory, dependencies, and parallel efficiency. Tune the job count passed to CMake’s `--parallel` option to the resources available on the selected runner.
 
 ```yaml
     - name: "Build Project"
@@ -274,7 +273,7 @@ Define an independent job for coverage measurement in [GitHub Actions](https://k
     name: "Test Coverage Analysis"
     runs-on: ubuntu-latest
     steps:
-    - uses: actions/checkout@v4
+    - uses: actions/checkout@v7
     
     - name: "Install lcov"
       run: sudo apt-get update && sudo apt-get install -y lcov
@@ -294,7 +293,7 @@ Define an independent job for coverage measurement in [GitHub Actions](https://k
         lcov --remove coverage.info '/usr/*' '*_deps/*' '*tests/*' --output-file coverage.info
         
     - name: "Upload Coverage to Codecov"
-      uses: codecov/codecov-action@v3
+      uses: codecov/codecov-action@v7
       with:
         files: build/coverage.info
 ```
@@ -315,7 +314,7 @@ In this step, we will use `CPack`, a packaging tool bundled with CMake.
 
     - name: "Upload Release Assets"
       if: startsWith(github.ref, 'refs/tags/v')
-      uses: softprops/action-gh-release@v1
+      uses: softprops/action-gh-release@v3
       with:
         files: |
           build/*.tar.gz
@@ -326,7 +325,7 @@ In this step, we will use `CPack`, a packaging tool bundled with CMake.
         GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 ```
 
-With this configuration, simply running `git tag v1.0.0` and `git push origin v1.0.0` will automatically publish ZIP files for Windows users and Tarballs for Linux/macOS users to the release page without manual intervention. This is an extremely powerful feature for delivering software to users.
+With this design, pushing a tag collects the build artifacts in a dedicated release job and publishes them on the release page. Creating a release requires `contents: write` permission. In production, grant that permission only to the release job and keep build and test jobs limited to `contents: read`.
 
 ## 9. Complete [Workflow](https://kenji.blog/en/p/cicd-pipeline-github-actions-best-practices/) YAML File
 
@@ -341,6 +340,9 @@ on:
     tags: [ "v*.*.*" ]
   pull_request:
     branches: [ "main" ]
+
+permissions:
+  contents: read
 
 env:
   BUILD_TYPE: Release
@@ -372,7 +374,7 @@ jobs:
 
     steps:
     - name: "Checkout Repository"
-      uses: actions/checkout@v4
+      uses: actions/checkout@v7
 
     - name: "Configure CMake"
       env:
@@ -381,6 +383,7 @@ jobs:
       run: >
         cmake -B build
         -DCMAKE_BUILD_TYPE=${{ env.BUILD_TYPE }}
+        -DCPACK_PACKAGE_FILE_NAME=MyCppProject-${{ matrix.os }}-${{ matrix.compiler }}-${{ env.BUILD_TYPE }}
         -DENABLE_SANITIZERS=${{ matrix.os == 'ubuntu-latest' && 'ON' || 'OFF' }}
 
     - name: "Build Project"
@@ -398,13 +401,37 @@ jobs:
       working-directory: build
       run: cpack -C ${{ env.BUILD_TYPE }}
 
-    - name: "Create GitHub Release and Upload Assets"
+    - name: "Upload Release Packages"
       if: startsWith(github.ref, 'refs/tags/v')
-      uses: softprops/action-gh-release@v1
+      uses: actions/upload-artifact@v7
       with:
-        files: |
+        name: release-${{ matrix.os }}-${{ matrix.compiler }}
+        path: |
           build/*.tar.gz
           build/*.zip
+        if-no-files-found: error
+
+  release:
+    name: "Create GitHub Release"
+    runs-on: ubuntu-latest
+    needs: build-and-test
+    if: startsWith(github.ref, 'refs/tags/v')
+    permissions:
+      actions: read
+      contents: write
+    steps:
+    - name: "Download Release Packages"
+      uses: actions/download-artifact@v8
+      with:
+        pattern: release-*
+        path: release-assets
+
+    - name: "Create Release and Upload Assets"
+      uses: softprops/action-gh-release@v3
+      with:
+        files: |
+          release-assets/**/*.tar.gz
+          release-assets/**/*.zip
       env:
         GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
@@ -414,29 +441,29 @@ jobs:
     if: github.event_name == 'pull_request' || github.ref == 'refs/heads/main'
     steps:
     - name: "Checkout Repository"
-      uses: actions/checkout@v4
-      
+      uses: actions/checkout@v7
+
     - name: "Install lcov"
       run: sudo apt-get update && sudo apt-get install -y lcov
-      
+
     - name: "Configure CMake for Coverage"
       run: cmake -B build -DCMAKE_BUILD_TYPE=Debug -DENABLE_COVERAGE=ON
-      
+
     - name: "Build Project"
       run: cmake --build build --parallel 2
-      
+
     - name: "Run Tests"
       working-directory: build
       run: ctest --output-on-failure
-      
+
     - name: "Generate lcov Report"
       working-directory: build
       run: |
         lcov --capture --directory . --output-file coverage.info
         lcov --remove coverage.info '/usr/*' '*_deps/*' '*tests/*' --output-file coverage.info
-        
+
     - name: "Upload Coverage to Codecov"
-      uses: codecov/codecov-action@v3
+      uses: codecov/codecov-action@v7
       with:
         files: build/coverage.info
         fail_ci_if_error: false
