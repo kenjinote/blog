@@ -53,6 +53,14 @@ La proposición *(e)* es verdadera, creída y plenamente justificada. ¿Pero lo 
 
 ---
 
+### Caso 2: El Ford y Brown en Barcelona
+
+Smith tiene pruebas sólidas para creer $(f)$, que Jones posee un Ford: por lo que Smith recuerda, Jones siempre había tenido un Ford y acababa de ofrecerle llevarlo en uno. Sin embargo, Smith no sabe dónde está su amigo Brown. A partir de su creencia justificada en $(f)$, Smith infiere:
+> <strong>$(h)$ Jones posee un Ford o Brown está en Barcelona.</strong>
+
+La inferencia de $(f)$ a $(h)$ es válida, así que Smith está justificado al creer $(h)$. Pero Jones no es dueño del coche que conduce en ese momento: es un vehículo alquilado. Por pura coincidencia, Brown sí está en Barcelona, sin que Smith lo sepa. Así, $(h)$ es verdadera, Smith la cree y está justificado al creerla; aun así, no sabe que sea verdadera. Su verdad depende de la ubicación desconocida de Brown, no de las pruebas de Smith sobre la propiedad del coche.
+
+---
 ## 2. Una interpretación influyente: la suerte epistémica (Epistemic Luck)
 
 El caso clásico de las diez monedas suele explicarse como una combinación de <strong>mala y buena suerte</strong>:

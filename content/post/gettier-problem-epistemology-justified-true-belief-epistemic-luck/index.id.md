@@ -50,6 +50,14 @@ Pernyataan *(e)* bernilai benar, diyakini Smith, dan terjustifikasi penuh. Namun
 
 ---
 
+### Kasus 2: Ford dan Brown di Barcelona
+
+Smith memiliki bukti kuat untuk mempercayai $(f)$, yaitu Jones memiliki mobil Ford: sejauh yang Smith ingat, Jones selalu memiliki mobil Ford dan baru saja menawarkan tumpangan kepadanya dengan mengendarai Ford. Namun, Smith tidak tahu di mana temannya, Brown, berada. Berdasarkan keyakinannya yang terjustifikasi pada $(f)$, Smith menyimpulkan:
+> <strong>$(h)$ Jones memiliki mobil Ford, atau Brown berada di Barcelona.</strong>
+
+Inferensi dari $(f)$ ke $(h)$ valid secara logis, sehingga keyakinan Smith pada $(h)$ terjustifikasi. Namun, mobil yang sedang dikendarai Jones bukan miliknya; mobil itu adalah mobil sewaan. Secara kebetulan, Brown memang berada di Barcelona, tanpa sepengetahuan Smith. Jadi, $(h)$ benar, dipercaya Smith, dan terjustifikasi. Meski demikian, Smith tidak mengetahui bahwa $(h)$ benar: kebenarannya bergantung pada lokasi Brown yang tidak diketahui Smith, bukan pada bukti Smith tentang kepemilikan mobil Jones.
+
+---
 ## 2. Salah Satu Tafsir Berpengaruh: Keberuntungan Epistemik (Epistemic Luck)
 
 Kasus klasik sepuluh koin sering dijelaskan sebagai perpaduan <strong>nasib buruk dan nasib baik</strong>:

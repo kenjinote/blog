@@ -50,6 +50,14 @@ A proposição *(e)* é verdadeira, acreditada por Smith e plenamente justificad
 
 ---
 
+### Caso 2: O Ford e Brown em Barcelona
+
+Smith tem fortes evidências para acreditar em $(f)$, isto é, que Jones possui um Ford: pelo que Smith consegue lembrar, Jones sempre teve um Ford e, pouco antes, ofereceu-lhe uma carona dirigindo um Ford. Smith, porém, não sabe onde está seu amigo Brown. Com base em sua crença justificada em $(f)$, Smith infere:
+> <strong>$(h)$ Jones possui um Ford, ou Brown está em Barcelona.</strong>
+
+A inferência de $(f)$ para $(h)$ é logicamente válida, portanto Smith está justificado ao acreditar em $(h)$. Mas Jones não é dono do carro que dirige naquele momento; trata-se de um carro alugado. Por pura coincidência, Brown está de fato em Barcelona, sem que Smith saiba. Assim, $(h)$ é verdadeira, acreditada por Smith e justificada. Ainda assim, Smith não sabe que ela é verdadeira: sua verdade depende da localização desconhecida de Brown, não das evidências de Smith sobre a propriedade do carro por Jones.
+
+---
 ## 2. Uma interpretação influente: sorte epistêmica (Epistemic Luck)
 
 O caso clássico das dez moedas costuma ser explicado pela combinação de <strong>má sorte e boa sorte</strong>:

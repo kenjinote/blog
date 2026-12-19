@@ -52,6 +52,14 @@ La proposition *(e)* est vraie, crue par Smith, et pleinement justifiée par des
 
 ---
 
+### Cas 2 : La Ford et Brown à Barcelone
+
+Smith dispose de solides raisons de croire la proposition $(f)$, selon laquelle Jones possède une Ford : autant que Smith s’en souvient, Jones a toujours eu une Ford et vient de lui proposer de le conduire dans une Ford. Smith ignore toutefois où se trouve son ami Brown. À partir de sa croyance justifiée en $(f)$, il déduit :
+> <strong>$(h)$ Jones possède une Ford, ou Brown se trouve à Barcelone.</strong>
+
+L’inférence de $(f)$ à $(h)$ est valide ; Smith est donc justifié à croire $(h)$. Pourtant, Jones ne possède pas la voiture qu’il conduit actuellement : c’est une voiture de location. Par pure coïncidence, Brown se trouve bien à Barcelone, à l’insu de Smith. La proposition $(h)$ est donc vraie, crue par Smith et justifiée. Mais Smith ne sait pas qu’elle est vraie : sa vérité dépend de l’endroit où se trouve Brown, que Smith ignore, et non de ses raisons concernant la propriété de la voiture par Jones.
+
+---
 ## 2. Une interprétation influente : la chance épistémique (Epistemic Luck)
 
 Le cas classique des dix pièces s’interprète souvent comme une combinaison de <strong>malchance et de chance</strong> :

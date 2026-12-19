@@ -50,6 +50,14 @@ Smiths Überzeugung *(e)* ist wahr, fest geglaubt und durch Zeugnis und Wahrnehm
 
 ---
 
+### Fall 2: Der Ford und Brown in Barcelona
+
+Smith hat starke Belege für die Annahme $(f)$, Jones besitze einen Ford: Soweit Smith sich erinnern kann, fuhr Jones stets einen Ford und bot ihm gerade erst eine Mitfahrt in einem Ford an. Smith weiß jedoch nicht, wo sich sein Freund Brown aufhält. Ausgehend von $(f)$ schließt Smith auf:
+> <strong>$(h)$ Jones besitzt einen Ford, oder Brown ist in Barcelona.</strong>
+
+Der Schluss von $(f)$ auf $(h)$ ist logisch gültig, daher ist Smiths Überzeugung von $(h)$ gerechtfertigt. Jones besitzt das Auto, das er gerade fährt, jedoch nicht; es ist ein Mietwagen. Und rein zufällig ist Brown tatsächlich in Barcelona, ohne dass Smith davon weiß. Somit ist $(h)$ wahr, von Smith geglaubt und gerechtfertigt. Trotzdem weiß Smith nicht, dass $(h)$ wahr ist: Die Wahrheit hängt von Browns unbekanntem Aufenthaltsort ab, nicht von Smiths Belegen zu Jones’ Autobesitz.
+
+---
 ## 2. Eine einflussreiche Deutung: epistemischer Zufall (Epistemic Luck)
 
 Gettiers klassischer Münzfall lässt sich als Zusammenspiel von <strong>Pech und Glück</strong> erklären:
