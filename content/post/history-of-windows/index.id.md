@@ -110,17 +110,17 @@ Windows 8 berupaya mendekatkan tablet dan PC. Tombol Start dihapus dan antarmuka
 
 ### Windows 10 (2015)
 
-Dengan mengambil pelajaran dari Windows 8, Microsoft menyeimbangkan desktop tradisional dengan fitur sentuh di Windows 10. Menu Start kembali, dan fitur produktivitas seperti desktop virtual ditambahkan.
+Windows 10 mempertahankan desktop tradisional dan mengembalikan menu Start. Sistem ini juga mendukung fitur sentuh serta menyertakan desktop virtual sebagai fitur bawaan.
 
-Windows 10 juga memperkenalkan “Windows as a Service”. Alih-alih merilis versi utama baru setiap beberapa tahun, pada awalnya Microsoft menyediakan pembaruan fitur gratis beberapa kali setahun. Dukungan Windows 10 Home dan Pro berakhir pada 14 Oktober 2025; sejumlah edisi, termasuk rilis layanan jangka panjang, mengikuti siklus berbeda.
+Microsoft menyatakan bahwa Windows 10 akan terus diperbarui sebagai layanan. Rencana awalnya adalah merilis pembaruan fitur dua kali setahun, tetapi frekuensinya kemudian berubah. Dukungan Windows 10 Home dan Pro berakhir pada 14 Oktober 2025; beberapa edisi, seperti rilis layanan jangka panjang, mengikuti siklus tersendiri.
 
-Bagi pengembang, Windows Subsystem for Linux (WSL) memungkinkan Linux dijalankan langsung di Windows. Ini membuat Windows lebih menarik bagi pengembang web dan ilmuwan data. Lihat [panduan penyiapan WSL](/id/p/wsl2-ultimate-development-setup-guide/).
+WSL ditambahkan ke Windows 10 melalui Anniversary Update pada 2016 sehingga alat baris perintah Linux dapat dijalankan di Windows. WSL 2 yang hadir kemudian menggunakan kernel Linux. Fitur dan implementasinya berbeda menurut versi. Pengembang dapat menggunakan alat Windows dan Linux secara berdampingan. Lihat [panduan penyiapan WSL](/id/p/wsl2-ultimate-development-setup-guide/).
 
 ## 7. Masa kini: Windows 11 dan AI
 
-Dirilis pada 2021, Windows 11 mempertahankan fondasi Windows 10 sambil merombak banyak bagian antarmukanya. Tombol Start dipindahkan ke tengah, sudut membulat digunakan, dan sejumlah perubahan visual lain membuat tampilannya lebih modern.
+Windows 11 tersedia secara umum pada 5 Oktober 2021. Microsoft mengubah banyak bagian antarmuka, termasuk Start dan bilah tugas; tombol Start ditempatkan di tengah dan sudut membulat digunakan.
 
-Microsoft juga menambahkan AI ke Windows. Aplikasi Copilot tersedia di Windows 11, sedangkan PC Copilot+ menyertakan fitur AI yang dijalankan di perangkat. Ketersediaan fitur bergantung pada edisi, perangkat, wilayah, dan pembaruan; integrasi Windows dengan AI terus berkembang.
+Microsoft terus menambahkan fitur terkait AI ke Windows 11. Aplikasi Copilot tersedia, sedangkan PC Copilot+ menawarkan fitur AI yang berjalan di perangkat. Ketersediaan fitur bergantung pada edisi, perangkat, wilayah, dan pembaruan.
 
 ## Kesimpulan
 

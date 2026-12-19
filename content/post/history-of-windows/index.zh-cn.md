@@ -110,18 +110,17 @@ Windows 8试图拉近平板电脑与PC的使用体验。它取消了“开始”
 
 ### Windows 10（2015年）
 
-吸取Windows 8的经验后，Microsoft在Windows 10中重新平衡了传统桌面和触控功能。开始菜单回归，并加入虚拟桌面等生产力功能。
+Windows 10保留了传统桌面并恢复了开始菜单，也支持触控功能，并将虚拟桌面作为系统内置功能加入。
 
-Windows 10还引入“Windows即服务”（Windows as a Service）的理念。Microsoft不再每隔几年发布新的主要版本，而是在最初阶段每年多次免费提供功能更新。Windows 10 Home和Pro已于2025年10月14日结束支持；长期服务版本等部分版本遵循不同的生命周期。
+Microsoft表示Windows 10将以服务形式持续更新。最初计划每年发布两次功能更新，但之后更新节奏有所变化。Windows 10 Home和Pro已于2025年10月14日结束支持；长期服务版本等部分版本遵循不同的生命周期。
 
-面向开发者，Windows Subsystem for Linux（WSL）可以直接在Windows上运行Linux环境。这也让Windows对Web开发者和数据科学从业者更有吸引力。参阅[WSL配置指南](/zh-cn/p/wsl2-ultimate-development-setup-guide/)。
+WSL于2016年随Windows 10 Anniversary Update加入，使Linux命令行工具可以在Windows上运行。之后推出的WSL 2使用Linux内核。功能和实现方式因版本而异，开发者可以配合使用Windows和Linux工具。参阅[WSL配置指南](/zh-cn/p/wsl2-ultimate-development-setup-guide/)。
 
 ## 7. 当下：Windows 11与AI
 
-2021年发布的Windows 11沿用了Windows 10的稳固基础，同时重新设计了许多界面。开始按钮移至中央，圆角等视觉变化让系统显得更加现代。
+Windows 11于2021年10月5日开始向公众提供。Microsoft调整了开始菜单、任务栏等多个界面部分；开始按钮移至中央，并采用了圆角设计。
 
-Microsoft也在Windows中加入AI。Windows 11提供Copilot应用，Copilot+ PC则包含在设备本地运行的AI功能。具体功能取决于版本、设备、地区和更新情况，Windows与AI的结合仍在持续演变。
-
+Microsoft继续为Windows 11添加AI相关功能。系统提供Copilot应用，Copilot+ PC则提供在设备本地运行的AI功能。功能可用性取决于版本、设备、地区和更新情况。
 ## 结语
 
 Windows最初是运行在MS-DOS之上的图形环境，在三十多年里发展成全球广泛使用的平台。

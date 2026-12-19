@@ -110,17 +110,17 @@ Windows 8은 태블릿과 PC를 하나의 경험으로 묶으려 했습니다. �
 
 ### Windows 10 (2015)
 
-Windows 8의 경험을 바탕으로 Microsoft는 Windows 10에서 전통적인 데스크톱과 터치 기능의 균형을 찾았습니다. 시작 메뉴가 돌아왔고 가상 데스크톱 같은 생산성 기능이 더해졌습니다.
+Windows 10은 기존 데스크톱을 유지하면서 시작 메뉴를 되살렸습니다. 터치 기능도 제공하고 가상 데스크톱을 기본 시스템 기능으로 추가했습니다.
 
-Windows 10은 “Windows as a Service”라는 개념도 도입했습니다. 몇 년마다 새 주 버전을 출시하는 대신 Microsoft는 초기에는 연중 여러 차례 무료 기능 업데이트를 제공했습니다. Windows 10 Home과 Pro 지원은 2025년 10월 14일 종료되었으며, 장기 서비스 채널 등 일부 에디션은 별도의 수명 주기를 따릅니다.
+Microsoft는 Windows 10을 지속적으로 업데이트되는 서비스로 제공하겠다고 밝혔습니다. 초기 계획은 기능 업데이트를 연 2회 제공하는 것이었지만 이후 주기가 바뀌었습니다. Windows 10 Home과 Pro 지원은 2025년 10월 14일 종료되었으며, 장기 서비스 채널 등 일부 에디션은 별도의 수명 주기를 따릅니다.
 
-개발자는 Windows Subsystem for Linux(WSL)를 통해 Windows에서 Linux 환경을 직접 실행할 수 있었습니다. 덕분에 웹 개발자와 데이터 과학자에게도 Windows가 매력적인 플랫폼이 되었습니다. [WSL 설정 안내](/ko/p/wsl2-ultimate-development-setup-guide/)를 참고하세요.
+2016년 Anniversary Update에서 Windows 10에 WSL이 추가되어 Linux 명령줄 도구를 Windows에서 실행할 수 있게 됐습니다. 이후 나온 WSL 2는 Linux 커널을 사용합니다. 기능과 구현 방식은 버전에 따라 다릅니다. 개발자는 Windows와 Linux 도구를 함께 사용할 수 있습니다. [WSL 설정 안내](/ko/p/wsl2-ultimate-development-setup-guide/)를 참고하세요.
 
 ## 7. 현재: Windows 11과 AI
 
-2021년 출시된 Windows 11은 Windows 10의 탄탄한 기반을 이어받으면서 인터페이스를 크게 새롭게 디자인했습니다. 시작 버튼이 중앙으로 이동하고 모서리가 둥글어지는 등 외관이 현대화되었습니다.
+Windows 11은 2021년 10월 5일 일반 제공을 시작했습니다. 시작 메뉴와 작업 표시줄을 포함해 인터페이스 여러 부분이 바뀌었으며, 시작 버튼은 중앙에 배치되고 둥근 모서리 디자인이 적용됐습니다.
 
-Microsoft는 Windows에 AI 기능도 추가하고 있습니다. Windows 11에서 Copilot 앱을 사용할 수 있으며, Copilot+ PC에는 기기 자체에서 실행되는 AI 기능이 포함됩니다. 기능은 에디션, 기기, 지역, 업데이트에 따라 다르며 Windows와 AI의 결합은 계속 변화하고 있습니다.
+Microsoft는 Windows 11에 AI 관련 기능을 계속 추가하고 있습니다. Copilot 앱을 사용할 수 있고 Copilot+ PC에서는 기기에서 실행되는 AI 기능을 제공합니다. 이용 가능 여부는 에디션, 기기, 지역, 업데이트에 따라 다릅니다.
 
 ## 맺음말
 

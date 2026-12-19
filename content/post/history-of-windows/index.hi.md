@@ -110,17 +110,17 @@ Windows 8 ने टैबलेट और PC को करीब लाने �
 
 ### Windows 10 (2015)
 
-Windows 8 से सीखकर Microsoft ने Windows 10 में पारंपरिक desktop और touch सुविधाओं का संतुलन बनाया। Start menu लौटा और virtual desktop जैसे उत्पादकता उपकरण जुड़े।
+Windows 10 ने पारंपरिक desktop बनाए रखा और Start menu वापस लाया। इसमें touch सुविधाएँ भी थीं और virtual desktops को सिस्टम की अंतर्निहित सुविधा के रूप में जोड़ा गया।
 
-Windows 10 ने “Windows as a Service” की अवधारणा भी शुरू की। हर कुछ वर्षों में नया बड़ा संस्करण जारी करने के बजाय, Microsoft ने शुरुआत में साल में कई बार मुफ्त feature updates दिए। Windows 10 Home और Pro का समर्थन 14 अक्टूबर 2025 को समाप्त हुआ; long-term servicing जैसे कुछ संस्करणों की समय-सीमा अलग है।
+Microsoft ने Windows 10 को ऐसी सेवा के रूप में बताया जिसे लगातार अपडेट मिलेंगे। शुरुआती योजना में साल में दो बार feature updates देने की बात थी, लेकिन बाद में यह समय-सीमा बदल गई। Windows 10 Home और Pro का समर्थन 14 अक्टूबर 2025 को समाप्त हुआ; long-term servicing जैसे कुछ संस्करणों की समय-सीमा अलग है।
 
-डेवलपर Windows Subsystem for Linux (WSL) से Windows पर सीधे Linux वातावरण चला सकते हैं। इससे वेब डेवलपर और डेटा वैज्ञानिकों के लिए Windows अधिक उपयोगी बना। [WSL सेटअप गाइड](/hi/p/wsl2-ultimate-development-setup-guide/) देखें।
+2016 के Anniversary Update के साथ Windows 10 में WSL जोड़ा गया, जिससे Linux command-line tools Windows पर चलाए जा सके। बाद में आए WSL 2 में Linux kernel का उपयोग होता है। सुविधाएँ और तकनीकी तरीका संस्करण के अनुसार अलग हैं। डेवलपर Windows और Linux के tools साथ इस्तेमाल कर सकते हैं। [WSL सेटअप गाइड](/hi/p/wsl2-ultimate-development-setup-guide/) देखें।
 
 ## 7. आज: Windows 11 और AI
 
-2021 में जारी Windows 11 ने Windows 10 की मजबूत नींव रखी, लेकिन इंटरफेस को काफी नया रूप दिया। Start बटन बीच में आया और गोल किनारों समेत अन्य बदलावों ने इसे आधुनिक रूप दिया।
+Windows 11 की सामान्य उपलब्धता 5 अक्टूबर 2021 को शुरू हुई। Start और taskbar सहित इंटरफेस के कई हिस्सों में बदलाव किए गए; Start button को बीच में रखा गया और rounded corners का उपयोग हुआ।
 
-Microsoft Windows में AI भी जोड़ रहा है। Copilot ऐप Windows 11 में उपलब्ध है, जबकि Copilot+ PC में डिवाइस पर चलने वाली AI सुविधाएँ हैं। उपलब्धता संस्करण, उपकरण, क्षेत्र और अपडेट पर निर्भर करती है; Windows और AI का संबंध बदलता जा रहा है।
+Microsoft Windows 11 में AI-संबंधित सुविधाएँ जोड़ रहा है। Copilot ऐप उपलब्ध है और Copilot+ PC में डिवाइस पर चलने वाली AI सुविधाएँ मिलती हैं। कौन-सी सुविधाएँ उपलब्ध हैं, यह संस्करण, डिवाइस, क्षेत्र और अपडेट पर निर्भर करता है।
 
 ## निष्कर्ष
 

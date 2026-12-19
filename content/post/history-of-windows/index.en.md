@@ -110,17 +110,17 @@ Windows 8 aimed to bring tablets and PCs together. It removed the Start button a
 
 ### Windows 10 (2015)
 
-Learning from Windows 8, Microsoft balanced the traditional desktop with touch-oriented features in Windows 10. The Start menu returned, and features such as virtual desktops supported productivity.
+Windows 10 retained the traditional desktop and brought back the Start menu. It also included touch-oriented features and added virtual desktops as a built-in system feature.
 
-Windows 10 also introduced “Windows as a Service.” Instead of relying on a new major release every few years, Microsoft initially delivered free feature updates several times a year. Support for Windows 10 Home and Pro ended on October 14, 2025; some editions, such as long-term servicing releases, follow separate lifecycles.
+Microsoft described Windows 10 as a service that would receive ongoing updates. Its initial plan called for feature updates twice a year, but the cadence changed later. Support for Windows 10 Home and Pro ended on October 14, 2025; some editions, such as long-term servicing releases, follow separate lifecycles.
 
-For developers, Windows Subsystem for Linux (WSL) made it possible to run a Linux environment directly on Windows. This helped make Windows more useful to web developers and data scientists. See the [WSL development setup guide](/en/p/wsl2-ultimate-development-setup-guide/).
+WSL was added to Windows 10 with the Anniversary Update in 2016, allowing Linux command-line tools to run on Windows. WSL 2, introduced later, uses the Linux kernel. Features and implementation differ by version. Developers can use Windows and Linux tools side by side. See the [WSL development setup guide](/en/p/wsl2-ultimate-development-setup-guide/).
 
 ## 7. Today: Windows 11 and AI
 
-Released in 2021, Windows 11 kept the foundation of Windows 10 while redesigning much of the interface. The Start button moved to the center, and rounded corners and other visual changes gave the system a more modern appearance.
+Windows 11 became generally available on October 5, 2021. Microsoft revised many parts of the interface, including Start and the taskbar; the Start button is centered, and the design uses rounded corners.
 
-Microsoft has also been adding AI to Windows. The Copilot app is available on Windows 11, while Copilot+ PCs include on-device AI features. What is available varies by edition, device, region, and update, and the relationship between Windows and AI continues to evolve.
+Microsoft continues to add AI-related features to Windows 11. The Copilot app is available, and Copilot+ PCs offer AI features that run on the device. Feature availability varies by edition, device, region, and update.
 
 ## Conclusion
 

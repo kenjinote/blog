@@ -110,18 +110,17 @@ O Windows 8 tentou aproximar tablets e PCs. O botão Iniciar foi removido e uma 
 
 ### Windows 10 (2015)
 
-Com as lições do Windows 8, a Microsoft buscou equilibrar a área de trabalho tradicional e os recursos de toque. O menu Iniciar voltou, e recursos como áreas de trabalho virtuais ampliaram a produtividade.
+O Windows 10 manteve a área de trabalho tradicional e trouxe o menu Iniciar de volta. Também incluiu recursos de toque e adicionou áreas de trabalho virtuais como função integrada do sistema.
 
-O Windows 10 também introduziu “Windows as a Service”. Em vez de lançar uma nova versão principal a cada poucos anos, a Microsoft inicialmente forneceu atualizações de recursos gratuitas várias vezes por ano. O suporte ao Windows 10 Home e Pro terminou em 14 de outubro de 2025; algumas edições, como as de manutenção de longo prazo, seguem ciclos próprios.
+A Microsoft descreveu o Windows 10 como um serviço que receberia atualizações contínuas. O plano inicial previa atualizações de recursos duas vezes por ano, mas a frequência mudou depois. O suporte ao Windows 10 Home e Pro terminou em 14 de outubro de 2025; algumas edições, como as de manutenção de longo prazo, seguem ciclos próprios.
 
-Para desenvolvedores, o Subsistema do Windows para Linux (WSL) permite executar Linux diretamente no Windows. Isso tornou a plataforma mais atraente para desenvolvimento web e ciência de dados. Veja o [guia de configuração do WSL](/pt/p/wsl2-ultimate-development-setup-guide/).
+O WSL foi adicionado ao Windows 10 com a Anniversary Update, em 2016, permitindo executar ferramentas de linha de comando do Linux no Windows. O WSL 2, lançado posteriormente, usa o kernel do Linux. Os recursos e a implementação variam conforme a versão. Desenvolvedores podem usar ferramentas do Windows e do Linux em conjunto. Veja o [guia de configuração do WSL](/pt/p/wsl2-ultimate-development-setup-guide/).
 
 ## 7. Hoje: Windows 11 e IA
 
-Lançado em 2021, o Windows 11 manteve a base do Windows 10 e redesenhou boa parte da interface. O botão Iniciar foi centralizado e cantos arredondados e outros ajustes deram ao sistema um visual mais moderno.
+O Windows 11 ficou disponível de forma geral em 5 de outubro de 2021. A Microsoft reformulou várias partes da interface, incluindo o menu Iniciar e a barra de tarefas; o botão Iniciar foi centralizado e o design adotou cantos arredondados.
 
-A Microsoft também está adicionando IA ao Windows. O aplicativo Copilot está disponível no Windows 11, enquanto os PCs Copilot+ oferecem recursos de IA executados no próprio dispositivo. A disponibilidade varia conforme edição, dispositivo, região e atualizações, e a integração da IA ao Windows continua evoluindo.
-
+A Microsoft continua adicionando recursos relacionados à IA ao Windows 11. O aplicativo Copilot está disponível, e os PCs Copilot+ oferecem recursos de IA executados no próprio dispositivo. A disponibilidade varia conforme edição, dispositivo, região e atualizações.
 ## Conclusão
 
 O Windows começou como um ambiente gráfico executado sobre o MS-DOS e, em mais de três décadas, tornou-se uma ampla plataforma usada no mundo inteiro.

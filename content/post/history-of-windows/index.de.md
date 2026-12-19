@@ -110,17 +110,17 @@ Windows 8 sollte Tablets und PCs näher zusammenbringen. Dafür entfiel die Star
 
 ### Windows 10 (2015)
 
-Aus den Erfahrungen mit Windows 8 heraus suchte Microsoft in Windows 10 ein Gleichgewicht zwischen klassischem Desktop und Touchfunktionen. Das Startmenü kehrte zurück, und virtuelle Desktops ergänzten die Produktivitätsfunktionen.
+Windows 10 behielt den klassischen Desktop bei und brachte das Startmenü zurück. Es unterstützte außerdem Touchfunktionen und integrierte virtuelle Desktops als Systemfunktion.
 
-Windows 10 führte außerdem „Windows as a Service“ ein. Statt alle paar Jahre eine neue Hauptversion herauszubringen, stellte Microsoft anfangs mehrmals im Jahr kostenlose Funktionsupdates bereit. Der Support für Windows 10 Home und Pro endete am 14. Oktober 2025; einige Editionen, etwa Long-Term-Servicing-Versionen, haben eigene Lebenszyklen.
+Microsoft kündigte an, Windows 10 als Dienst fortlaufend zu aktualisieren. Ursprünglich waren Funktionsupdates zweimal pro Jahr geplant; der Rhythmus änderte sich später. Der Support für Windows 10 Home und Pro endete am 14. Oktober 2025. Einige Editionen, etwa Long-Term-Servicing-Versionen, haben eigene Lebenszyklen.
 
-Mit dem Windows-Subsystem für Linux (WSL) konnten Entwickler eine Linux-Umgebung direkt unter Windows ausführen. Das machte Windows auch für Webentwickler und Data Scientists attraktiver. Siehe den [WSL-Einrichtungsleitfaden](/de/p/wsl2-ultimate-development-setup-guide/).
+WSL kam 2016 mit dem Anniversary Update zu Windows 10 und ermöglichte Linux-Befehlszeilenwerkzeuge unter Windows. Das spätere WSL 2 verwendet den Linux-Kernel. Funktionen und technische Umsetzung unterscheiden sich je nach Version. Entwickler können Windows- und Linux-Werkzeuge gemeinsam nutzen. Siehe den [WSL-Einrichtungsleitfaden](/de/p/wsl2-ultimate-development-setup-guide/).
 
 ## 7. Heute: Windows 11 und KI
 
-Windows 11 erschien 2021, übernahm die solide Grundlage von Windows 10 und gestaltete viele Teile der Oberfläche neu. Die Start-Schaltfläche wanderte in die Mitte; abgerundete Ecken und weitere Änderungen verliehen dem System ein moderneres Erscheinungsbild.
+Windows 11 wurde am 5. Oktober 2021 allgemein verfügbar. Viele Teile der Oberfläche, darunter Startmenü und Taskleiste, wurden überarbeitet; die Start-Schaltfläche befindet sich nun in der Mitte. Auch abgerundete Ecken kamen hinzu.
 
-Microsoft baut auch KI-Funktionen in Windows ein. Die Copilot-App ist für Windows 11 verfügbar; Copilot+ PCs bieten zusätzlich KI-Funktionen, die auf dem Gerät ausgeführt werden. Welche Funktionen verfügbar sind, hängt von Edition, Gerät, Region und Updates ab. Die Verbindung zwischen Windows und KI entwickelt sich weiter.
+Microsoft ergänzt Windows 11 um KI-Funktionen. Die Copilot-App ist verfügbar; Copilot+ PCs bieten außerdem KI-Funktionen, die auf dem Gerät ausgeführt werden. Welche Funktionen verfügbar sind, hängt von Edition, Gerät, Region und Updates ab.
 
 ## Fazit
 

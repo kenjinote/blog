@@ -110,17 +110,17 @@ Windows 8 cherchait à rapprocher tablettes et PC. Le bouton Démarrer a été s
 
 ### Windows 10 (2015)
 
-Après les critiques de Windows 8, Microsoft a cherché à équilibrer le bureau traditionnel et les fonctions tactiles. Windows 10 a rétabli le menu Démarrer et ajouté des outils de productivité comme les bureaux virtuels.
+Windows 10 a conservé le bureau traditionnel et rétabli le menu Démarrer. Il proposait également des fonctions tactiles et intégrait les bureaux virtuels au système.
 
-Windows 10 a aussi introduit « Windows as a Service ». Au lieu de publier une version majeure tous les quelques ans, Microsoft a d’abord fourni gratuitement plusieurs mises à jour fonctionnelles par an. Le support de Windows 10 Home et Pro a pris fin le 14 octobre 2025 ; certaines éditions, notamment celles à maintenance à long terme, suivent un cycle différent.
+Microsoft a présenté Windows 10 comme un service qui recevrait des mises à jour continues. Le plan initial prévoyait deux mises à jour fonctionnelles par an, mais la cadence a ensuite changé. Le support de Windows 10 Home et Pro a pris fin le 14 octobre 2025 ; certaines éditions, notamment celles à maintenance à long terme, suivent un cycle différent.
 
-Pour les développeurs, Windows Subsystem for Linux (WSL) permet d’exécuter directement un environnement Linux sous Windows. Cette possibilité a rendu Windows plus attrayant pour le développement Web et la science des données. Voir le [guide de configuration WSL](/fr/p/wsl2-ultimate-development-setup-guide/).
+WSL a été ajouté à Windows 10 avec l’Anniversary Update en 2016 et a permis d’exécuter des outils de ligne de commande Linux sous Windows. WSL 2, apparu plus tard, utilise le noyau Linux. Les fonctions et l’implémentation varient selon la version. Les développeurs peuvent utiliser ensemble des outils Windows et Linux. Voir le [guide de configuration WSL](/fr/p/wsl2-ultimate-development-setup-guide/).
 
 ## 7. Aujourd’hui : Windows 11 et l’IA
 
-Sorti en 2021, Windows 11 a conservé la base de Windows 10 tout en remaniant largement l’interface. Le bouton Démarrer a été recentré et les angles arrondis ainsi que d’autres changements lui ont donné un aspect plus moderne.
+Windows 11 a été mis à disposition du grand public le 5 octobre 2021. Microsoft a remanié plusieurs éléments de l’interface, dont le menu Démarrer et la barre des tâches ; le bouton Démarrer est centré et le design utilise des angles arrondis.
 
-Microsoft ajoute également des fonctions d’IA à Windows. L’application Copilot est disponible sur Windows 11, tandis que les PC Copilot+ proposent des fonctions d’IA exécutées sur l’appareil. Les fonctions disponibles varient selon l’édition, l’appareil, la région et les mises à jour ; l’intégration de l’IA à Windows continue d’évoluer.
+Microsoft continue d’ajouter des fonctions liées à l’IA à Windows 11. L’application Copilot est disponible, et les PC Copilot+ proposent des fonctions d’IA exécutées sur l’appareil. Leur disponibilité varie selon l’édition, l’appareil, la région et les mises à jour.
 
 ## Conclusion
 
