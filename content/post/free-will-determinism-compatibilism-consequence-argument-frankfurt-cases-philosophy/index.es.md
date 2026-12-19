@@ -20,7 +20,7 @@ draft: false
 
 Cuando decides ahora desplazarte por esta página o tomar tu taza de café, quizá experimentes el <strong>sentido de agencia (Sense of Agency)</strong>: la impresión de que cómo actúas depende de ti y de que había alternativas. Esta experiencia interviene en los debates sobre el elogio, el reproche y la responsabilidad moral, y algunas justificaciones filosóficas del castigo apelan a ella. Sin embargo, afirmar que toda condena presupone la capacidad metafísica de haber actuado de otro modo es una postura filosófica, no una descripción general de todos los sistemas jurídicos.
 
-Sin embargo, al observar al ser humano desde la perspectiva de las ciencias naturales, esta intuición choca frontalmente con la arquitectura causal del universo físico. La contracción de tus fibras musculares es producida por potenciales de acción neuronales desencadenados por la liberación de neurotransmisores en la corteza prefrontal y los ganglios basales, procesos regidos estrictamente por las ecuaciones de la electrodinámica, la termodinámica y la mecánica cuántica. Ya en 1674, <strong>Baruch Spinoza</strong> (Carta 58) comparó la ilusión humana del libre albedrío con una <strong>piedra lanzada al aire</strong> que de repente adquiriera conciencia: al ser consciente de su propio movimiento pero ignorante de la fuerza externa que la arrojó, la piedra creería volar por su propio libre albedrío.
+Sin embargo, al observar al ser humano desde la perspectiva de las ciencias naturales, esta intuición choca frontalmente con la arquitectura causal del universo físico. La contracción de tus fibras musculares es producida por potenciales de acción neuronales desencadenados por la liberación de neurotransmisores en la corteza prefrontal y los ganglios basales, procesos regidos estrictamente por las ecuaciones de la electrodinámica, la termodinámica y la mecánica cuántica. Ya en 1674, <strong>Baruch Spinoza</strong> (Carta 58) comparó la ilusión humana del libre albedrío con una <strong>piedra lanzada al aire</strong> que de repente adquiriera conciencia: al ser consciente de su propio movimiento pero ignorante de la fuerza externa que la arrojó, la piedra creería volar por su propio libre albedrío. (Texto primario: [carta 58 de Spinoza, en inglés](https://www.earlymoderntexts.com/assets/pdfs/spinoza1661part3.pdf).)
 
 ### El demonio de Laplace y la formalización modal del determinismo
 
@@ -30,7 +30,7 @@ En la metafísica analítica contemporánea, el <strong>determinismo causal</str
 
 $$\Box \bigl( (P_0 \land L) \to P \bigr)$$
 
-donde $\Box$ denota la necesidad metafísica (*«verdadero en todos los mundos posibles»*). En todo mundo posible que comparta exactamente el mismo pasado remoto $P_0$ y las mismas leyes naturales $L$ que el mundo actual, ocurre inexorablemente la misma acción $P$.
+donde $\Box$ denota la necesidad metafísica (*«verdadero en todos los mundos posibles»*). En todo mundo posible que comparta exactamente el mismo pasado remoto $P_0$ y las mismas leyes naturales $L$ que el mundo actual, ocurre inexorablemente la misma acción $P$. Para la definición habitual y su formulación como implicación, véase la entrada de la Stanford Encyclopedia of Philosophy sobre el [determinismo causal](https://plato.stanford.edu/entries/determinism-causal/).
 
 ### Principales posturas en el debate sobre el libre albedrío
 

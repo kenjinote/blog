@@ -20,7 +20,7 @@ draft: false
 
 Ketika Anda menggulir halaman ini atau meraih cangkir kopi, Anda mungkin merasakan <strong>rasa keagenan (Sense of Agency)</strong>: kesan bahwa cara Anda bertindak bergantung pada diri Anda dan bahwa ada pilihan lain. Pengalaman ini muncul dalam perdebatan tentang pujian, celaan, dan tanggung jawab moral; sebagian pembenaran filosofis atas hukuman juga merujuk kepadanya. Namun, klaim bahwa setiap putusan pidana mengandaikan kemampuan metafisik untuk bertindak lain adalah posisi filosofis, bukan gambaran umum semua sistem hukum.
 
-Namun, begitu kita memandang manusia melalui lensa ilmu pengetahuan alam, intuisi sehari-hari ini bertabrakan langsung dengan arsitektur kausal alam semesta fisik. Kontraksi serat otot di tangan Anda dipicu oleh potensial aksi neuron motorik yang disebabkan oleh pelepasan neurotransmiter di korteks prefrontal dan ganglia basal — proses elektrokimia yang tunduk secara ketat pada persamaan elektrodinamika, termodinamika, dan mekanika kuantum. Sejak tahun 1674, <strong>Baruch Spinoza</strong> (Surat 58) mengilustrasikan ilusi kehendak bebas manusia melalui analogi <strong>batu yang terbang</strong>: jika sebuah batu yang dilempar ke udara tiba-tiba memiliki kesadaran, karena ia hanya menyadari gerakannya sendiri tetapi tidak mengetahui kekuatan eksternal yang melemparkannya, batu itu akan dengan bangga menyimpulkan bahwa ia terbang atas kehendak bebasnya sendiri.
+Namun, begitu kita memandang manusia melalui lensa ilmu pengetahuan alam, intuisi sehari-hari ini bertabrakan langsung dengan arsitektur kausal alam semesta fisik. Kontraksi serat otot di tangan Anda dipicu oleh potensial aksi neuron motorik yang disebabkan oleh pelepasan neurotransmiter di korteks prefrontal dan ganglia basal — proses elektrokimia yang tunduk secara ketat pada persamaan elektrodinamika, termodinamika, dan mekanika kuantum. Sejak tahun 1674, <strong>Baruch Spinoza</strong> (Surat 58) mengilustrasikan ilusi kehendak bebas manusia melalui analogi <strong>batu yang terbang</strong>: jika sebuah batu yang dilempar ke udara tiba-tiba memiliki kesadaran, karena ia hanya menyadari gerakannya sendiri tetapi tidak mengetahui kekuatan eksternal yang melemparkannya, batu itu akan dengan bangga menyimpulkan bahwa ia terbang atas kehendak bebasnya sendiri. (Teks sumber: [Surat 58 Spinoza, terjemahan bahasa Inggris](https://www.earlymoderntexts.com/assets/pdfs/spinoza1661part3.pdf).)
 
 ### Iblis Laplace dan Formalisasi Modal Determinisme Kausal
 
@@ -30,7 +30,7 @@ Dalam metafisika analitik kontemporer, <strong>Determinisme Kausal</strong> dide
 
 $$\Box \bigl( (P_0 \land L) \to P \bigr)$$
 
-di mana $\Box$ melambangkan keniscayaan metafisik (*«benar di semua dunia yang mungkin»*). Di setiap dunia yang mungkin yang memiliki masa lalu $P_0$ dan hukum alam $L$ yang sama persis dengan dunia aktual, tindakan $P$ yang sama pasti terjadi.
+di mana $\Box$ melambangkan keniscayaan metafisik (*«benar di semua dunia yang mungkin»*). Di setiap dunia yang mungkin yang memiliki masa lalu $P_0$ dan hukum alam $L$ yang sama persis dengan dunia aktual, tindakan $P$ yang sama pasti terjadi. Untuk definisi baku dan rumus entailment-nya, lihat entri Stanford Encyclopedia of Philosophy tentang [determinisme kausal](https://plato.stanford.edu/entries/determinism-causal/).
 
 ### Posisi Utama dalam Perdebatan Kehendak Bebas
 

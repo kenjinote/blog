@@ -20,7 +20,7 @@ draft: false
 
 Wenn Sie jetzt auf dieser Seite weiterscrollen oder nach Ihrer Kaffeetasse greifen, erleben Sie möglicherweise das <strong>Urheberschaftsgefühl (Sense of Agency)</strong>: den Eindruck, dass Ihre Handlung von Ihnen abhängt und Alternativen offenstehen. Dieses Erleben spielt in Debatten über Lob, Tadel und moralische Verantwortung eine Rolle und wird in manchen philosophischen Rechtfertigungen von Strafe herangezogen. Die Behauptung, jede Verurteilung setze eine metaphysische Möglichkeit voraus, anders zu handeln, ist jedoch eine philosophische Position und keine allgemeine Beschreibung jeder Rechtsordnung.
 
-Betrachten wir den Menschen jedoch durch das Prisma der Naturwissenschaften, prallt dieses Selbstbild frontal auf die kausale Architektur des physikalischen Universums. Die Kontraktion Ihrer Muskelfasern wird durch Aktionspotentiale motorischer Neuronen ausgelöst, diese wiederum durch die Ausschüttung von Neurotransmittern an Synapsen im präfrontalen Kortex und in den Basalganglien – Prozesse, die streng den Differentialgleichungen der Elektrodynamik, Thermodynamik und Quantenmechanik gehorchen. Schon 1674 verglich <strong>Baruch de Spinoza</strong> (Brief 58) das menschliche Freiheitsgefühl mit einem <strong>fliegenden Stein</strong>, der nach einem äußeren Wurf plötzlich Bewusstsein erlangt: Da der Stein sich seiner eigenen Bewegung bewusst ist, aber die äußeren Ursachen seines Wurfs nicht kennt, hält er sich für vollkommen frei.
+Betrachten wir den Menschen jedoch durch das Prisma der Naturwissenschaften, prallt dieses Selbstbild frontal auf die kausale Architektur des physikalischen Universums. Die Kontraktion Ihrer Muskelfasern wird durch Aktionspotentiale motorischer Neuronen ausgelöst, diese wiederum durch die Ausschüttung von Neurotransmittern an Synapsen im präfrontalen Kortex und in den Basalganglien – Prozesse, die streng den Differentialgleichungen der Elektrodynamik, Thermodynamik und Quantenmechanik gehorchen. Schon 1674 verglich <strong>Baruch de Spinoza</strong> (Brief 58) das menschliche Freiheitsgefühl mit einem <strong>fliegenden Stein</strong>, der nach einem äußeren Wurf plötzlich Bewusstsein erlangt: Da der Stein sich seiner eigenen Bewegung bewusst ist, aber die äußeren Ursachen seines Wurfs nicht kennt, hält er sich für vollkommen frei. (Primärtext: [Spinozas Brief 58 (englische Übersetzung)](https://www.earlymoderntexts.com/assets/pdfs/spinoza1661part3.pdf).)
 
 ### Der Laplacesche Dämon und die modale Formalisierung des Determinismus
 
@@ -30,7 +30,7 @@ In der modernen analytischen Metaphysik wird der <strong>kausale Determinismus</
 
 $$\Box \bigl( (P_0 \land L) \to P \bigr)$$
 
-wobei $\Box$ für metaphysische Notwendigkeit (*„in allen möglichen Welten wahr“*) steht. In jeder möglichen Welt, die dieselbe Vergangenheit $P_0$ und dieselben Naturgesetze $L$ teilt wie unsere Welt, tritt unausweichlich dieselbe Handlung $P$ ein.
+wobei $\Box$ für metaphysische Notwendigkeit (*„in allen möglichen Welten wahr“*) steht. In jeder möglichen Welt, die dieselbe Vergangenheit $P_0$ und dieselben Naturgesetze $L$ teilt wie unsere Welt, tritt unausweichlich dieselbe Handlung $P$ ein. Zur üblichen Definition und ihrer Implikationsformulierung siehe den Eintrag der Stanford Encyclopedia of Philosophy zum [Kausaldeterminismus](https://plato.stanford.edu/entries/determinism-causal/).
 
 ### Hauptpositionen in der Debatte über Willensfreiheit
 

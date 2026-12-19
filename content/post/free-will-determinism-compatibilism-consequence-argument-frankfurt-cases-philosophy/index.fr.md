@@ -20,7 +20,7 @@ draft: false
 
 Lorsque vous faites défiler cette page ou prenez votre tasse de café, vous pouvez éprouver le <strong>sentiment d’agentivité (Sense of Agency)</strong> : l’impression que votre manière d’agir dépend de vous et que d’autres possibilités s’offraient. Cette expérience intervient dans les débats sur l’éloge, le blâme et la responsabilité morale ; certaines justifications philosophiques de la peine s’y réfèrent. Mais soutenir que toute condamnation présuppose une capacité métaphysique d’agir autrement est une position philosophique, et non une description générale de tous les systèmes juridiques.
 
-Pourtant, dès que nous considérons l'être humain à travers le prisme des sciences de la nature, cette intuition se heurte de plein fouet à la structure causale de l'univers physique. La contraction de vos fibres musculaires résulte de potentiels d'action neuronaux déclenchés par la libération de neurotransmetteurs dans le cortex préfrontal et les ganglions de la base — autant d'événements régis par les équations de l'électrodynamique, de la thermodynamique et de la mécanique quantique. Dès 1674, <strong>Baruch Spinoza</strong> (Lettre 58) comparait l'illusion humaine du libre arbitre à une <strong>pierre lancée dans les airs</strong> qui deviendrait soudainement consciente : consciente de son effort pour continuer son mouvement mais ignorante de la main qui l'a lancée, elle se croirait parfaitement libre.
+Pourtant, dès que nous considérons l'être humain à travers le prisme des sciences de la nature, cette intuition se heurte de plein fouet à la structure causale de l'univers physique. La contraction de vos fibres musculaires résulte de potentiels d'action neuronaux déclenchés par la libération de neurotransmetteurs dans le cortex préfrontal et les ganglions de la base — autant d'événements régis par les équations de l'électrodynamique, de la thermodynamique et de la mécanique quantique. Dès 1674, <strong>Baruch Spinoza</strong> (Lettre 58) comparait l'illusion humaine du libre arbitre à une <strong>pierre lancée dans les airs</strong> qui deviendrait soudainement consciente : consciente de son effort pour continuer son mouvement mais ignorante de la main qui l'a lancée, elle se croirait parfaitement libre. (Texte primaire : [lettre 58 de Spinoza, en anglais](https://www.earlymoderntexts.com/assets/pdfs/spinoza1661part3.pdf).)
 
 ### Le démon de Laplace et la formalisation modale du déterminisme
 
@@ -30,7 +30,7 @@ En métaphysique analytique contemporaine, le <strong>déterminisme causal</stro
 
 $$\Box \bigl( (P_0 \land L) \to P \bigr)$$
 
-où $\Box$ désigne la nécessité métaphysique (*« vrai dans tous les mondes possibles »*). Dans tout monde possible partageant exactement le même passé $P_0$ et les mêmes lois $L$ que le monde actuel, la même action $P$ se produit nécessairement.
+où $\Box$ désigne la nécessité métaphysique (*« vrai dans tous les mondes possibles »*). Dans tout monde possible partageant exactement le même passé $P_0$ et les mêmes lois $L$ que le monde actuel, la même action $P$ se produit nécessairement. Pour la définition courante et sa formulation en termes d’implication, voir l’article de la Stanford Encyclopedia of Philosophy sur le [déterminisme causal](https://plato.stanford.edu/entries/determinism-causal/).
 
 ### Principales positions dans le débat sur le libre arbitre
 
