@@ -67,7 +67,7 @@ Menurut diagnosis ini, kebenaran keyakinan bergantung pada kebetulan dan terlepa
 
 ---
 
-### 3.5 Paradigma Baru: 'Knowledge First' dari Timothy Williamson
+### 3.4 Paradigma Baru: 'Knowledge First' dari Timothy Williamson
 
 Setelah perdebatan tanpa henti selama puluhan tahun, filsuf Oxford Timothy Williamson melalui buku monumentalnya *Knowledge and Its Limits* (2000) mengajukan pendekatan revolusioner: <strong>Knowledge First</strong>. Bagi Williamson, pengetahuan menjadi dasar penjelasan, bukan gabungan keyakinan, kebenaran, dan justifikasi. Mengetahui adalah keadaan mental faktif: yang diketahui hanya hal yang benar. Keyakinan dan justifikasi dijelaskan dengan bertolak dari pengetahuan, bukan sebaliknya.
 
