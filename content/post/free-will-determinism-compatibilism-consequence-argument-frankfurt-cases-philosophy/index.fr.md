@@ -125,11 +125,17 @@ Toutefois, <strong>Galen Strawson</strong> a démontré en 1994 avec son <strong
 
 Hobbes et Hume distinguent la liberté de la contrainte extérieure ; pour Hume, la nécessité causale n’exclut pas le fait d’agir selon sa propre volonté. Hume relie l’imputation d’une action à ses rapports réguliers avec les motifs et le caractère. La manière dont sa doctrine de la nécessité fonde la responsabilité reste interprétée de différentes façons ; elle n’établit pas une thèse générale incontestée selon laquelle le déterminisme suffirait à lui seul. Voir le <a href="https://plato.stanford.edu/entries/hume-freewill/">SEP : Hume on Free Will</a>.
 
+Les positions de Hobbes et de Hume ne sont pas identiques. L’exemple de John Locke, celui d’un homme enfermé dans une pièce sans savoir que la porte est verrouillée, est également devenu important dans les débats ultérieurs sur les possibilités alternatives. Dans la première moitié du XXe siècle, G. E. Moore et A. J. Ayer ont proposé des analyses conditionnelles : dire qu’un agent $S$ aurait pu faire autre chose que $A$ reviendrait, dans une version simplifiée, à dire que s’il avait choisi une autre action, il aurait pu l’accomplir. Ce n’est pas une définition unique faisant consensus.
+
+Ces analyses ont suscité des objections : une personne peut satisfaire le conditionnel « si elle avait choisi autrement, elle aurait pu agir ainsi » tout en étant incapable de former ce choix en raison d’une compulsion. Les exemples d’Austin et Lehrer montrent qu’un simple conditionnel ne décrit pas toujours correctement une capacité d’agir. En outre, l’absence d’obstacle extérieur ne suffit peut-être pas à expliquer comment les compulsions internes influent sur la formation et le contrôle des désirs. Voir le <a href="https://plato.stanford.edu/entries/compatibilism/">SEP : Compatibilism</a>.
+
 ### La mise à l’épreuve du Principe des Possibilités Alternatives (PAP) par Harry Frankfurt (1969)
 
 En 1969, dans son article *« Alternate Possibilities and Moral Responsibility »*, <strong>Harry Frankfurt</strong> a mis en question le <strong>Principe des Possibilités Alternatives (PAP : $\text{Resp}(S,A) \implies \Diamond \neg A$)</strong> au moyen de l’expérience de pensée de <strong>Black et Jones</strong> :
 
 La description qui suit est une variante schématique destinée à éclairer l’argument, et non une reconstitution littérale du cas original de Frankfurt. La puce neuronale et les signes neurologiques sont des hypothèses de cette expérience de pensée.
+
+Le PAP a bénéficié d’un soutien historique large, mais jamais universel. Jusqu’au milieu du XXe siècle environ, les deux camps des débats sur le libre arbitre et le déterminisme le tenaient souvent pour acquis. Les incompatibilistes soutenaient que la responsabilité exige de véritables possibilités alternatives et que le déterminisme les exclut ; les compatibilistes classiques défendaient une interprétation conditionnelle de ces possibilités. Frankfurt a avancé que la responsabilité pourrait subsister même si l’agent ne pouvait pas agir autrement, à condition que son cas soit concluant (<a href="https://plato.stanford.edu/entries/alternative-possibilities/">SEP : histoire et débat autour du PAP</a>).
 
 * Le neurochirurgien <strong>Black</strong> veut que <strong>Jones</strong> vote pour le candidat $X$ et implante secrètement une puce dans son cerveau.
 * <strong>Protocole contrefactuel</strong> : Si Jones montre le signe neurologique précurseur $T$ indiquant qu'il va voter pour $Y$, la puce s'active et force électroniquement Jones à voter pour $X$. Si Jones montre le signe $\neg T$ et décide de lui-même de voter pour $X$, la puce reste <strong>totalement dormante</strong>.
@@ -147,7 +153,22 @@ flowchart TD
     VOTE_ACT --> RESP["Conclusion visée par Frankfurt : une responsabilité pourrait subsister sans possibilités alternatives.<br/>La réussite du cas comme réfutation du PAP reste débattue."]
 ```
 
-Le cas vise à montrer que Jones pourrait être responsable même s’il ne pouvait pas agir autrement, puisque la puce n’intervient pas dans la <strong>séquence causale effective</strong>. La question de savoir si cela réfute le PAP reste débattue. Le <strong>semi-compatibilisme</strong> de <strong>John Martin Fischer</strong> distingue le *contrôle régulateur* du *contrôle de guidage (Guidance Control)*.
+Le cas pose deux questions. <strong>Jones aurait-il pu voter pour quelqu’un d’autre que $X$ ?</strong> Selon l’hypothèse, si Jones s’apprêtait à choisir $Y$, Black interviendrait pour le contraindre à voter pour $X$ ; la question de savoir si ces cas éliminent toutes les possibilités pertinentes reste débattue. <strong>Jones est-il moralement responsable d’avoir voté pour $X$ ?</strong> La réponse proposée par Frankfurt est oui : la puce n’est pas intervenue et Jones a agi pour ses propres raisons, après délibération. Cette intuition et la réussite du cas à exclure les possibilités alternatives sont contestées.
+
+Les cas de Frankfurt attirent l’attention sur la manière dont l’action s’est effectivement produite, mais ils ne règlent à eux seuls ni le débat sur le déterminisme ni ne fondent une théorie générale de la responsabilité reposant uniquement sur la séquence causale effective.
+
+### La défense du dilemme et ses réponses
+
+La <strong>défense du dilemme</strong>, associée à Robert Kane, David Widerker et Carl Ginet, demande si un cas de Frankfurt peut préserver à la fois la responsabilité de Jones et l’absence de possibilités alternatives :
+
+* Si le signe préalable détermine causalement le choix de Jones, les incompatibilistes peuvent contester sa responsabilité ; la présupposer reviendrait à supposer vraie l’une des thèses en débat.
+* Si le signe ne détermine pas le choix, Jones semble conserver une véritable possibilité alternative. C’est le second volet du dilemme ; il ne repose pas sur l’affirmation que le dispositif n’aurait pas le temps d’intervenir à la dernière seconde.
+
+Les <strong>cas de blocage</strong> de Mele et Robb et les <strong>cas tampons</strong> de Hunt tentent de fermer les possibilités alternatives sans signe préalable causalement suffisant. Une objection est que le blocage lui-même pourrait déterminer causalement le choix et réintroduire le premier volet du dilemme.
+
+Le <strong>cas d’évasion fiscale</strong> de Derk Pereboom propose une réponse de type tampon. Joe jouit d’une liberté libertarienne et envisage de déclarer une déduction fiscale illégale. Une raison morale forte pourrait le faire changer d’avis, mais son apparition n’est pas déterminée et ne garantirait pas à elle seule qu’il paie l’impôt. Le dispositif de Black doit intervenir s’il détecte une raison morale atteignant une intensité donnée. Dans la séquence effective, aucune raison de ce type n’apparaît : Joe fraude le fisc et le dispositif reste inactif. Ce cas vise à montrer que la responsabilité pourrait subsister même si le dispositif avait empêché l’alternative ; il reste contesté qu’il exclue réellement les alternatives sans que leur absence soit causalement déterminée, et qu’il établisse la responsabilité.
+
+Le <strong>semi-compatibilisme de John Martin Fischer</strong> porte sur la compatibilité de la responsabilité morale avec le déterminisme, et non sur celle de toute forme de liberté. Fischer distingue le <strong>contrôle régulateur</strong> — la capacité d’agir autrement — du <strong>contrôle de guidage</strong>, exercé par le mécanisme de l’agent sensible aux raisons. Cette distinction déplace l’attention vers le processus effectif de l’action, mais ne répond pas à elle seule à toutes les objections visant les cas de Frankfurt. Voir le <a href="https://plato.stanford.edu/entries/alternative-possibilities/">SEP : possibilités alternatives, dilemme et réponses</a>.
 
 
 <strong>Nuance :</strong> Les cas de Frankfurt ont été proposés comme contre-exemples au PAP, mais la question de savoir s’ils excluent réellement les possibilités alternatives et si la responsabilité subsiste dans ces conditions reste débattue. À eux seuls, ils n’établissent ni la fausseté du PAP ni une théorie où la responsabilité dépend uniquement de la séquence causale effective. La <a href="https://plato.stanford.edu/entries/alternative-possibilities/">Stanford Encyclopedia of Philosophy</a> présente les objections et les réponses.

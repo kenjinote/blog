@@ -26,10 +26,12 @@
     "Section 4 Arabic follow-up: compared the classical conditional analysis and coercion objections, PAP framing/history, Black/Jones actual and counterfactual branches and responsibility questions, Dilemma Defense horns, blockage/buffer replies, Pereboom Tax Evasion case, and Fischer semicompatibilism with the current Japanese source; added SEP Compatibilism link. Arabic-only follow-up; the other 9 locales and rest of article remain incomplete.",
     "Section 4 Simplified Chinese follow-up: compared classical compatibilism and conditional-analysis objections, Locke/Hume framing, PAP context, Black/Jones responsibility questions, Dilemma Defense horns, blockage/buffer responses, Pereboom Tax Evasion, and Fischer semicompatibilism with Japanese; added SEP Compatibilism reference. Other 9 locales and remaining article sections are incomplete.",
     "Section 4 zh-cn follow-up: aligned classical compatibilism, conditional analysis and coercion objections, Locke/Hume framing, PAP, Black/Jones responsibility questions, Dilemma Defense horns, blockage/buffer cases, Pereboom Tax Evasion, and Fischer semicompatibilism. Added SEP Compatibilism reference. Remaining article sections are incomplete.",
-    "Section 4 zh-tw follow-up: aligned classical compatibilism, conditional analysis and coercion objections, Locke/Hume framing, PAP, Black/Jones responsibility questions, Dilemma Defense horns, blockage/buffer cases, Pereboom Tax Evasion, and Fischer semicompatibilism. Added SEP Compatibilism reference. Remaining article sections are incomplete."
+    "Section 4 zh-tw follow-up: aligned classical compatibilism, conditional analysis and coercion objections, Locke/Hume framing, PAP, Black/Jones responsibility questions, Dilemma Defense horns, blockage/buffer cases, Pereboom Tax Evasion, and Fischer semicompatibilism. Added SEP Compatibilism reference. Remaining article sections are incomplete.",
+    "Section 4 es follow-up: aligned classical compatibilism and conditional-analysis objections, Locke/Hume framing, PAP context, Black/Jones responsibility questions, Dilemma Defense horns, blockage/buffer replies, Pereboom Tax Evasion, and Fischer semicompatibilism with Japanese; added SEP Compatibilism link. Full article scope remains incomplete.",
+    "Section 4 fr follow-up: aligned classical compatibilism and conditional-analysis objections, Locke/Hume framing, PAP context, Black/Jones responsibility questions, Dilemma Defense horns, blockage/buffer replies, Pereboom Tax Evasion, and Fischer semicompatibilism with Japanese; added SEP Compatibilism link. Full article scope remains incomplete."
   ],
   "pending": [
-    "Continue detailed Section 4 alignment of the classical arguments, Locke example, and remaining Black/Jones/Dilemma Defense claims across the other 9 translations; audit remaining equations, diagrams, and links.",
+    "Continue detailed Section 4 alignment of the classical arguments, Locke example, and remaining Black/Jones/Dilemma Defense claims across the other 6 non-English translations; audit remaining equations, diagrams, and links.",
     "Native-speaker and subject-matter expert review.",
     "Browser visual/accessibility review of math and Mermaid rendering.",
     "Full-site integration build, publication, and post-publication verification."
@@ -47,8 +49,8 @@
     "index.ar.md": "62afcfe0f12362d0917ff69a70b45591c1b3b3306877170ef9f357a8896e6845",
     "index.de.md": "cd804e165ec098c494b165bbef341cf2cfbfa4f970bc3867b98bc7f743072d02",
     "index.en.md": "d47765a1bc8986fa6f46ac42c6264f9eb778355a489dfa6d31671e788542ab4a",
-    "index.es.md": "0f265a06b5a2106f82ac2e56fbcc3f46ec14326954d11c282d5e0b3a1682ddc3",
-    "index.fr.md": "bdefb703a86b2a2dd33b7355a6ee1946818c7deafde0b5f4f514259fd8e7d38f",
+    "index.es.md": "04313e0e3a500b09c9aed074edba55edfbdfbfb3364ae29ac2a53b36b97173fd",
+    "index.fr.md": "7a49eccce94fbb83a7f63f1d3465ca3d6995a27d2966f1b46f4f26123db3bdbd",
     "index.hi.md": "a02cc29b3c234d28b1617b691d09637a3c1bde5f1c76349b1d9a7ff91c863abf",
     "index.id.md": "dd27fae9bfe9d44c284c9d83403647f8d304d6f8b8e0facfee275fd8a090b530",
     "index.ko.md": "4246ae052e73176595ad0f61924c4a83a024c138e2c7cbcb8bd5cbac1ec02cac",
@@ -59,22 +61,24 @@
   },
   "buildVerification": {
     "date": "2026-12-19",
-    "command": "hugo --contentDir .review-build-freewill-chinese-section4-20261219/content --destination .review-build-freewill-chinese-section4-20261219/public --cleanDestinationDir --minify",
+    "command": "hugo --contentDir .review-build-freewill-romance-section4-20261219/content --destination .review-build-freewill-romance-section4-20261219/public --cleanDestinationDir --minify",
     "exitCode": 0,
     "generatedLocalizedArticlePages": 13,
-    "renderedChineseChecks": {
-      "zh-cn": [
-        "classical compatibilism and conditional analysis",
-        "PAP context",
-        "Dilemma Defense and both horns",
+    "renderedLocaleChecks": {
+      "es": [
+        "conditional analysis and coercion objections",
+        "PAP history",
+        "Black/Jones responsibility questions",
+        "Dilemma Defense and two horns",
         "Pereboom Tax Evasion",
         "regulative/guidance control",
         "SEP Compatibilism URL"
       ],
-      "zh-tw": [
-        "classical compatibilism and conditional analysis",
-        "PAP context",
-        "Dilemma Defense and both horns",
+      "fr": [
+        "conditional analysis and coercion objections",
+        "PAP history",
+        "Black/Jones responsibility questions",
+        "Dilemma Defense and two horns",
         "Pereboom Tax Evasion",
         "regulative/guidance control",
         "SEP Compatibilism URL"

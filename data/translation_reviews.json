@@ -31690,7 +31690,7 @@
       "translationHash": "62afcfe0f12362d0917ff69a70b45591c1b3b3306877170ef9f357a8896e6845",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/review.json",
-      "evidenceHash": "15b4fb9b7a82e98f9168fff4545c303758ebd5ad8523759bf956ba17f71dcd07",
+      "evidenceHash": "f4faff490fbf31ab462c51024ebbb9cbbf1414ebfbf3d26bf7c1e368936242f3",
       "scopeIncomplete": true
     },
     "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.de.md": {
@@ -31720,10 +31720,10 @@
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "sourceHash": "3d2b547ae53d502cd64aa27e0098184a4cf4ab53ffb825b4f99a7f096656bdfc",
-      "translationHash": "0f265a06b5a2106f82ac2e56fbcc3f46ec14326954d11c282d5e0b3a1682ddc3",
+      "translationHash": "04313e0e3a500b09c9aed074edba55edfbdfbfb3364ae29ac2a53b36b97173fd",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/review.json",
-      "evidenceHash": "a6f7e56af26be2a91f502140935432b1bfa4bb867b1fa8ba1d83d1a156cefcf0",
+      "evidenceHash": "609509076cc0cdd8b6aaf624769f4ce7b9de578432d8d91f8f8555bcb7c6b47e",
       "scopeIncomplete": true
     },
     "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.fr.md": {
@@ -31731,10 +31731,10 @@
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "sourceHash": "3d2b547ae53d502cd64aa27e0098184a4cf4ab53ffb825b4f99a7f096656bdfc",
-      "translationHash": "bdefb703a86b2a2dd33b7355a6ee1946818c7deafde0b5f4f514259fd8e7d38f",
+      "translationHash": "7a49eccce94fbb83a7f63f1d3465ca3d6995a27d2966f1b46f4f26123db3bdbd",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/review.json",
-      "evidenceHash": "1671aeec9bdcc60f790b0c064d5eadf8bb086ba6a7502a5cd6f2c2cf87b5a4a1",
+      "evidenceHash": "e0546f0a7bff49095a42297e83be1baa264027156651f619c9f3400b70465622",
       "scopeIncomplete": true
     },
     "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.hi.md": {
@@ -31800,7 +31800,7 @@
       "translationHash": "414c5f318bd8f179f6357ef587645446703fa71596bf0db5e236df123bfc5050",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/review.json",
-      "evidenceHash": "55de6fd1cea318413bfc833573db403cfe6d5ae333f2fb91254c4a290e9bb5f4",
+      "evidenceHash": "4293f428426bc2309b8ad63009c61031fe4579a6d5635f73294f4e527c6edbcc",
       "scopeIncomplete": true
     },
     "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.zh-tw.md": {
@@ -31811,7 +31811,7 @@
       "translationHash": "27b541f7e84f8fdd2b696fc72032e5893a0b2b954fb3da321a21dd8cc2c457f9",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/review.json",
-      "evidenceHash": "2c00bfd0e23180a209bc5efa4dbaaa7753950067fed7a2b7af40c4688ffaee46",
+      "evidenceHash": "5d4347e91d9d20dc41c4fc92b8fe6ffb9c43c36059f8247f89f10aa827183fc9",
       "scopeIncomplete": true
     },
     "post/central-limit-theorem/index.th.md": {

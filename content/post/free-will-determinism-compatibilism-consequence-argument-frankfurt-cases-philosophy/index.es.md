@@ -125,11 +125,17 @@ No obstante, <strong>Galen Strawson</strong> demostró en 1994 con su <strong>Ar
 
 Hobbes y Hume distinguen la libertad de la coacción externa; para Hume, la necesidad causal no excluye actuar según la propia voluntad. Hume relaciona la atribución de una acción con sus conexiones regulares con los motivos y el carácter. La interpretación de cómo su doctrina de la necesidad fundamenta la responsabilidad sigue debatida; no es una tesis general aceptada de que el determinismo baste por sí solo. Véase <a href="https://plato.stanford.edu/entries/hume-freewill/">SEP: Hume on Free Will</a>.
 
+Las posturas de Hobbes y Hume no son idénticas. El ejemplo de John Locke del hombre encerrado en una habitación sin saber que la puerta está cerrada también se volvió relevante para el debate posterior sobre las posibilidades alternativas. En la primera mitad del siglo XX, G. E. Moore y A. J. Ayer propusieron análisis condicionales: decir que un agente $S$ podría haber hecho algo distinto de $A$ equivaldría, de forma simplificada, a decir que, si hubiera elegido otra acción, habría podido realizarla. No se trata de una definición única aceptada por todos.
+
+Estos análisis recibieron objeciones: alguien puede cumplir el condicional «si hubiera elegido otra cosa, podría haberla hecho» y, aun así, ser incapaz de formar esa elección debido a una compulsión. Los ejemplos de Austin y Lehrer muestran que un condicional sencillo no siempre capta la capacidad de actuar. Además, la ausencia de obstáculos externos quizá no baste para explicar cómo las compulsiones internas afectan a la formación y al control de los deseos. Véase <a href="https://plato.stanford.edu/entries/compatibilism/">SEP: Compatibilism</a>.
+
 ### El desafío de Harry Frankfurt al Principio de Posibilidades Alternativas (PAP, 1969)
 
 En 1969, en su artículo *«Alternate Possibilities and Moral Responsibility»*, <strong>Harry Frankfurt</strong> cuestionó el <strong>Principio de Posibilidades Alternativas (PAP: $\text{Resp}(S,A) \implies \Diamond \neg A$)</strong> mediante el caso de <strong>Black y Jones</strong>:
 
 La siguiente es una variante esquemática para ilustrar el argumento, no una reconstrucción literal del caso original de Frankfurt. El neurochip y los signos neurológicos son supuestos de este experimento mental.
+
+El PAP tuvo un apoyo histórico amplio, aunque nunca universal. Hasta aproximadamente mediados del siglo XX, ambos lados del debate sobre el libre albedrío y el determinismo solían darlo por sentado. Los incompatibilistas sostenían que la responsabilidad requiere alternativas reales y que el determinismo las excluye; los compatibilistas clásicos defendían que las alternativas podían entenderse en sentido condicional. Frankfurt planteó que la responsabilidad quizá subsista aunque el agente no pueda actuar de otro modo, si el caso lo demuestra (<a href="https://plato.stanford.edu/entries/alternative-possibilities/">SEP: historia y debate del PAP</a>).
 
 * El neurocirujano <strong>Black</strong> quiere que <strong>Jones</strong> vote por el candidato $X$ e implanta en secreto un chip en su cerebro.
 * <strong>Protocolo contrafáctico</strong>: Si Jones muestra el signo neurológico previo $T$ de que va a votar por $Y$, el chip se activa de inmediato y fuerza electrónicamente a Jones a votar por $X$. Si Jones muestra el signo $\neg T$ y decide por sí mismo votar por $X$, el chip permanece <strong>completamente inactivo (dormant)</strong>.
@@ -147,7 +153,22 @@ flowchart TD
     VOTE_ACT --> RESP["Conclusión que Frankfurt propone: podría haber responsabilidad aunque no existan alternativas.<br/>Que el caso logre refutar el PAP sigue en debate."]
 ```
 
-El caso pretende mostrar que Jones podría ser responsable aunque no pudiera actuar de otro modo, pues el chip no intervino en la <strong>secuencia causal efectiva</strong>. Que esto baste para refutar el PAP sigue siendo objeto de debate. <strong>John Martin Fischer</strong> desarrolló el <strong>semicompatibilismo</strong>, que distingue entre *control regulativo* y *control de guía / Guidance Control*.
+El caso plantea dos preguntas. <strong>¿Podría Jones haber votado por alguien distinto de $X$?</strong> Según el supuesto, si fuera a elegir $Y$, Black intervendría y lo obligaría a votar por $X$; sigue en debate si estos casos eliminan todas las alternativas relevantes. <strong>¿Es Jones moralmente responsable de votar por $X$?</strong> La respuesta propuesta por Frankfurt es que sí: el chip no intervino y Jones actuó por sus propios motivos y tras deliberar. Se discuten tanto esta intuición como el éxito del caso para excluir alternativas.
+
+Los casos de Frankfurt dirigen la atención a cómo se produce realmente una acción, pero por sí solos no resuelven el debate sobre el determinismo ni establecen una teoría general de la responsabilidad basada únicamente en la secuencia causal efectiva.
+
+### La defensa del dilema y sus respuestas
+
+La <strong>defensa del dilema</strong>, asociada con Robert Kane, David Widerker y Carl Ginet, pregunta si un caso de Frankfurt puede asegurar a la vez que Jones es responsable y que carece de alternativas:
+
+* Si el signo previo determina causalmente la elección de Jones, los incompatibilistas pueden rechazar que sea responsable; dar por supuesta su responsabilidad sería presuponer precisamente lo que está en discusión.
+* Si el signo no determina la elección, parece que Jones conserva una alternativa robusta. Esta es la segunda parte del dilema y no depende de afirmar que el dispositivo no tendría tiempo de intervenir en el último instante.
+
+Los <strong>casos de bloqueo</strong> de Mele y Robb y los <strong>casos de amortiguación</strong> de Hunt intentan cerrar las alternativas sin recurrir a un signo previo causalmente suficiente. Una objeción es que el propio bloqueo podría volver causalmente determinada la elección y reabrir la primera parte del dilema.
+
+El <strong>caso de evasión fiscal</strong> de Derk Pereboom propone una respuesta de tipo amortiguador. Joe tiene libertad libertaria y se plantea reclamar una deducción fiscal ilegal. Una razón moral fuerte podría hacerle cambiar de opinión, pero no está determinado que aparezca y su aparición tampoco garantizaría que pagara los impuestos. El dispositivo de Black intervendría si detectara una razón moral de intensidad especificada. En la secuencia efectiva no aparece tal razón, Joe evade impuestos y el dispositivo permanece inactivo. El caso pretende mostrar que podría haber responsabilidad aunque el dispositivo hubiera impedido la alternativa; sigue discutido si realmente excluye las alternativas sin determinar causalmente su ausencia y si sustenta el juicio de responsabilidad.
+
+El <strong>semicompatibilismo de John Martin Fischer</strong> trata de la compatibilidad de la responsabilidad moral con el determinismo, no de la compatibilidad de toda forma de libertad. Fischer distingue el <strong>control regulativo</strong> —la capacidad de actuar de otro modo— del <strong>control de guía</strong>, ejercido mediante el mecanismo del agente sensible a razones. Esta distinción dirige la atención al proceso efectivo de la acción, pero no resuelve por sí sola todas las objeciones a los casos de Frankfurt. Véase <a href="https://plato.stanford.edu/entries/alternative-possibilities/">SEP: posibilidades alternativas, dilema y respuestas</a>.
 
 
 <strong>Matiz:</strong> Los casos de Frankfurt se propusieron como contraejemplos al PAP, pero sigue siendo controvertido si realmente excluyen las alternativas y si, en esas condiciones, persiste la responsabilidad. Por sí solos no demuestran que el PAP sea falso ni que la responsabilidad dependa únicamente de la secuencia causal efectiva. La <a href="https://plato.stanford.edu/entries/alternative-possibilities/">Stanford Encyclopedia of Philosophy</a> resume las objeciones y respuestas.
