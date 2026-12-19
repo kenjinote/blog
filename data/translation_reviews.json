@@ -34715,6 +34715,138 @@
       "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/genetically-modified-crops-biotechnology-agriculture-safety-future/review.json",
       "evidenceHash": "176f88ca820114ea35c92b537b0b1cbd8f748aebce09229802d8ffda9d549908"
+    },
+    "post/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/index.ar.md": {
+      "source": "post/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/index.ja.md",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "ab0b08e4807682ceb979c72e4fc100a72cfcc0fb808c3f22a82782996f35d747",
+      "translationHash": "e0f9fe6befb231c87321e42dde0f3ba66dd1c039bcd5c3b0acc2bba057d06578",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "evidence": "docs/translation-review/post/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/review.json",
+      "evidenceHash": "f7388ea3cba010059c167d2c7d2a66353749c5936295dd8cbcf5070b2a634733"
+    },
+    "post/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/index.de.md": {
+      "source": "post/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/index.ja.md",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "ab0b08e4807682ceb979c72e4fc100a72cfcc0fb808c3f22a82782996f35d747",
+      "translationHash": "77828d29108e9a3fbf7f98372c91fa7819e9c9a4adac447194cfb289bd029e63",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "evidence": "docs/translation-review/post/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/review.json",
+      "evidenceHash": "6c004554bc6839bad70875bc64576c8845a126e34e30971b2c7f17a98f4765de"
+    },
+    "post/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/index.en.md": {
+      "source": "post/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/index.ja.md",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "ab0b08e4807682ceb979c72e4fc100a72cfcc0fb808c3f22a82782996f35d747",
+      "translationHash": "bf5877d41c28259c5068b12321f5581fa32fd4296e8faf3fa01207018ae57234",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "evidence": "docs/translation-review/post/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/review.json",
+      "evidenceHash": "d6fee344ed11a3f3acc3d2c45e30d129966084176f68d41284a854ed99610678"
+    },
+    "post/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/index.es.md": {
+      "source": "post/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/index.ja.md",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "ab0b08e4807682ceb979c72e4fc100a72cfcc0fb808c3f22a82782996f35d747",
+      "translationHash": "0b5ef0584fa39de587fdb81b975ee25417da5b7ada861237fd470e82bb984d6e",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "evidence": "docs/translation-review/post/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/review.json",
+      "evidenceHash": "1d2ce4b3b392a28a1929663732e67d86b501702ceb5d0fbcd8365f8d743d36aa"
+    },
+    "post/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/index.fr.md": {
+      "source": "post/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/index.ja.md",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "ab0b08e4807682ceb979c72e4fc100a72cfcc0fb808c3f22a82782996f35d747",
+      "translationHash": "b66c0871b09a660e75d4b07a45c3578209d40e0e95c0666cf41feab13775142e",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "evidence": "docs/translation-review/post/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/review.json",
+      "evidenceHash": "d1258ccf8469a2a086be1b070ed0a4ae39d1979902d7a5fed7912d6c8c6ee9a9"
+    },
+    "post/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/index.hi.md": {
+      "source": "post/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/index.ja.md",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "ab0b08e4807682ceb979c72e4fc100a72cfcc0fb808c3f22a82782996f35d747",
+      "translationHash": "7993a8bd7034fa90df0b274e86ac91d854120901784835751c1beafe40f915b9",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "evidence": "docs/translation-review/post/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/review.json",
+      "evidenceHash": "2e3f41c30dd97b0b67b874489b51f8ed57be4caa4cf88cfb5c278e8217fa6235"
+    },
+    "post/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/index.id.md": {
+      "source": "post/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/index.ja.md",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "ab0b08e4807682ceb979c72e4fc100a72cfcc0fb808c3f22a82782996f35d747",
+      "translationHash": "7b1485931d572e3af322756172592e64528bcd14ba9e0c62c7b1c87b412d448f",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "evidence": "docs/translation-review/post/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/review.json",
+      "evidenceHash": "a5211c293bf993a1ae12b9fd401303039317aadf08a2a1908beef489e9c9e99d"
+    },
+    "post/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/index.ko.md": {
+      "source": "post/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/index.ja.md",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "ab0b08e4807682ceb979c72e4fc100a72cfcc0fb808c3f22a82782996f35d747",
+      "translationHash": "65ee20b3c1e82bec53a0fa7e8b389e46077e2dcbf322229427e3da04d499a768",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "evidence": "docs/translation-review/post/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/review.json",
+      "evidenceHash": "99e4d3142cca9a96a4a4f90c6be6737afef4fe95c2d8229d4dc71b99c7609449"
+    },
+    "post/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/index.pt.md": {
+      "source": "post/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/index.ja.md",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "ab0b08e4807682ceb979c72e4fc100a72cfcc0fb808c3f22a82782996f35d747",
+      "translationHash": "41adf3597109e0f0d07187754b84e0fbf911d8138673e01f9c9eac7f89e0990b",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "evidence": "docs/translation-review/post/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/review.json",
+      "evidenceHash": "a9a690cb5d54c3218de7f79a2c246c3edf49dac6df6a6ed72811c542205f6269"
+    },
+    "post/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/index.ru.md": {
+      "source": "post/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/index.ja.md",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "ab0b08e4807682ceb979c72e4fc100a72cfcc0fb808c3f22a82782996f35d747",
+      "translationHash": "f4d860a14633c69d696620a8447573fe6a09184946d21767dfdaf87311006f4a",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "evidence": "docs/translation-review/post/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/review.json",
+      "evidenceHash": "eea3cadb3cc1628582252f5fbc89f99e8b0abc5c3922725c0ff56ca6658d756a"
+    },
+    "post/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/index.zh-cn.md": {
+      "source": "post/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/index.ja.md",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "ab0b08e4807682ceb979c72e4fc100a72cfcc0fb808c3f22a82782996f35d747",
+      "translationHash": "1507d6e09bf4055f8a9bad0efbf8ce39d07fc295870c8b99bfc83e23619cadca",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "evidence": "docs/translation-review/post/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/review.json",
+      "evidenceHash": "407331a0dc9f56031d3de491eec22f6a3f7e36632577a1027e6bf571a6047198"
+    },
+    "post/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/index.zh-tw.md": {
+      "source": "post/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/index.ja.md",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "ab0b08e4807682ceb979c72e4fc100a72cfcc0fb808c3f22a82782996f35d747",
+      "translationHash": "9d08cfd271e53c2dfa788e81331c2bd6e5d3d18ff67394ad8033237867b23eda",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "evidence": "docs/translation-review/post/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/review.json",
+      "evidenceHash": "039587cdcc3104f450ec5055c7d710d2b61a395d1befeb49d72229d8a6cd7d61"
     }
   }
 }

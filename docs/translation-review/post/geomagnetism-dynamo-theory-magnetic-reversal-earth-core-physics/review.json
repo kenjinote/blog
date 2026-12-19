@@ -1,0 +1,569 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/index.ar.md": {
+      "source": "post/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/index.ja.md",
+      "sourceHash": "ab0b08e4807682ceb979c72e4fc100a72cfcc0fb808c3f22a82782996f35d747",
+      "translationHash": "e0f9fe6befb231c87321e42dde0f3ba66dd1c039bcd5c3b0acc2bba057d06578",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the Japanese opening and Section 1 with all 12 extant translations. Corrected the claim that temperatures at a fixed depth prove >99% of Earth's volume is demagnetized, the claim that crust contributes <1% of the observed field, and wording that attributed a solid lodestone interior to Gilbert. Clarified that the outer-core geodynamo generates the dominant large-scale field while lithospheric rocks contribute local anomalies. English-only historical/navigation embellishments were removed or qualified. Several editions condense the section; only the recorded introduction and Section 1 are in scope."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Curie temperature versus hematite's Néel temperature, spontaneous magnetization versus paramagnetism, conducting liquid outer core, geodynamo, lithosphere, remanent magnetization, and local magnetic anomaly across the localized passages."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the table conversions (iron 770 °C = 1,043 K; cobalt 1,115 °C = 1,388 K; nickel 358 °C = 631 K; magnetite 580 °C = 853 K; hematite about 680 °C = 953 K) and the stated NOAA field magnitudes and >95% main-field share against the cited sources. The core-temperature translation was aligned to the source's ~5,000–6,000 °C near-center range (about 5,300–6,300 K)."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code occurs in the reviewed passages. Inspected and corrected the English Mermaid diagram labels so they no longer state that Gilbert claimed a solid lodestone interior or use an unsupported mantle/core temperature range. The article-only Hugo build passed; Mermaid was not visually checked in a browser."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked NASA's core-temperature description, NOAA/NCEI's field-source and World Magnetic Model descriptions, GFZ's lithospheric-field summary, and the AGU papers on Curie transitions and Gilbert's geomagnetism history. Relevant citations are present on Japanese, English, Simplified Chinese, and Traditional Chinese pages; NASA temperature citations were added to all localized introductions. Other article links and deployed routes were not audited."
+        }
+      },
+      "summary": "Compared the opening and Section 1 across the Japanese source and all 12 translations; corrected factual and translation overstatements about Curie temperatures, crustal magnetization, and Gilbert's terrella model. This is not a full-article review.",
+      "limitations": [
+        "Partial content review only: the introduction and Section 1 were compared; the rest of the article and translations remains unreviewed.",
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "Localized editions differ in depth; most translations summarize the detailed explanation. This record covers only content present in the reviewed opening and Section 1.",
+        "The English Mermaid diagram was checked textually and through generated HTML, not visually in a browser or with assistive technology.",
+        "Full-site integration, deployment, and post-publication checks remain pending."
+      ],
+      "referencesChecked": [
+        "NASA Goddard, Earth's core temperature (up to 5,600 K): https://science.nasa.gov/svs/a-guide-to-cosmic-temperatures/",
+        "NOAA/NCEI, Sources of Magnetic Field (core field ~50,000 nT rms; lithospheric field ~150–200 nT rms): https://www.ngdc.noaa.gov/IAGA/vmod/papers/PositionPaperRevised_FLowes.pdf#page=2",
+        "NOAA/NCEI, World Magnetic Model (main field >95% of surface field strength): https://www.ncei.noaa.gov/products/world-magnetic-model",
+        "GFZ German Research Centre for Geosciences, Lithospheric Field (magnetic lithosphere thickness and local anomalies): https://www.gfz.de/en/section/geomagnetism/topics/sources-of-the-earths-magnetic-field/lithospheric-field",
+        "AGU, Measuring the Curie temperature (magnetite and hematite magnetic transition temperatures): https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2012GC004440",
+        "AGU Reviews of Geophysics, The study of Earth's magnetism (Gilbert and De Magnete): https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2006RG000198",
+        "AGU, Second-order magnetic phase transition (continuous vanishing of spontaneous magnetization): https://agupubs.onlinelibrary.wiley.com/doi/abs/10.1029/2005GL024199"
+      ]
+    },
+    "post/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/index.de.md": {
+      "source": "post/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/index.ja.md",
+      "sourceHash": "ab0b08e4807682ceb979c72e4fc100a72cfcc0fb808c3f22a82782996f35d747",
+      "translationHash": "77828d29108e9a3fbf7f98372c91fa7819e9c9a4adac447194cfb289bd029e63",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the Japanese opening and Section 1 with all 12 extant translations. Corrected the claim that temperatures at a fixed depth prove >99% of Earth's volume is demagnetized, the claim that crust contributes <1% of the observed field, and wording that attributed a solid lodestone interior to Gilbert. Clarified that the outer-core geodynamo generates the dominant large-scale field while lithospheric rocks contribute local anomalies. English-only historical/navigation embellishments were removed or qualified. Several editions condense the section; only the recorded introduction and Section 1 are in scope."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Curie temperature versus hematite's Néel temperature, spontaneous magnetization versus paramagnetism, conducting liquid outer core, geodynamo, lithosphere, remanent magnetization, and local magnetic anomaly across the localized passages."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the table conversions (iron 770 °C = 1,043 K; cobalt 1,115 °C = 1,388 K; nickel 358 °C = 631 K; magnetite 580 °C = 853 K; hematite about 680 °C = 953 K) and the stated NOAA field magnitudes and >95% main-field share against the cited sources. The core-temperature translation was aligned to the source's ~5,000–6,000 °C near-center range (about 5,300–6,300 K)."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code occurs in the reviewed passages. Inspected and corrected the English Mermaid diagram labels so they no longer state that Gilbert claimed a solid lodestone interior or use an unsupported mantle/core temperature range. The article-only Hugo build passed; Mermaid was not visually checked in a browser."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked NASA's core-temperature description, NOAA/NCEI's field-source and World Magnetic Model descriptions, GFZ's lithospheric-field summary, and the AGU papers on Curie transitions and Gilbert's geomagnetism history. Relevant citations are present on Japanese, English, Simplified Chinese, and Traditional Chinese pages; NASA temperature citations were added to all localized introductions. Other article links and deployed routes were not audited."
+        }
+      },
+      "summary": "Compared the opening and Section 1 across the Japanese source and all 12 translations; corrected factual and translation overstatements about Curie temperatures, crustal magnetization, and Gilbert's terrella model. This is not a full-article review.",
+      "limitations": [
+        "Partial content review only: the introduction and Section 1 were compared; the rest of the article and translations remains unreviewed.",
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "Localized editions differ in depth; most translations summarize the detailed explanation. This record covers only content present in the reviewed opening and Section 1.",
+        "The English Mermaid diagram was checked textually and through generated HTML, not visually in a browser or with assistive technology.",
+        "Full-site integration, deployment, and post-publication checks remain pending."
+      ],
+      "referencesChecked": [
+        "NASA Goddard, Earth's core temperature (up to 5,600 K): https://science.nasa.gov/svs/a-guide-to-cosmic-temperatures/",
+        "NOAA/NCEI, Sources of Magnetic Field (core field ~50,000 nT rms; lithospheric field ~150–200 nT rms): https://www.ngdc.noaa.gov/IAGA/vmod/papers/PositionPaperRevised_FLowes.pdf#page=2",
+        "NOAA/NCEI, World Magnetic Model (main field >95% of surface field strength): https://www.ncei.noaa.gov/products/world-magnetic-model",
+        "GFZ German Research Centre for Geosciences, Lithospheric Field (magnetic lithosphere thickness and local anomalies): https://www.gfz.de/en/section/geomagnetism/topics/sources-of-the-earths-magnetic-field/lithospheric-field",
+        "AGU, Measuring the Curie temperature (magnetite and hematite magnetic transition temperatures): https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2012GC004440",
+        "AGU Reviews of Geophysics, The study of Earth's magnetism (Gilbert and De Magnete): https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2006RG000198",
+        "AGU, Second-order magnetic phase transition (continuous vanishing of spontaneous magnetization): https://agupubs.onlinelibrary.wiley.com/doi/abs/10.1029/2005GL024199"
+      ]
+    },
+    "post/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/index.en.md": {
+      "source": "post/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/index.ja.md",
+      "sourceHash": "ab0b08e4807682ceb979c72e4fc100a72cfcc0fb808c3f22a82782996f35d747",
+      "translationHash": "bf5877d41c28259c5068b12321f5581fa32fd4296e8faf3fa01207018ae57234",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the Japanese opening and Section 1 with all 12 extant translations. Corrected the claim that temperatures at a fixed depth prove >99% of Earth's volume is demagnetized, the claim that crust contributes <1% of the observed field, and wording that attributed a solid lodestone interior to Gilbert. Clarified that the outer-core geodynamo generates the dominant large-scale field while lithospheric rocks contribute local anomalies. English-only historical/navigation embellishments were removed or qualified. Several editions condense the section; only the recorded introduction and Section 1 are in scope."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Curie temperature versus hematite's Néel temperature, spontaneous magnetization versus paramagnetism, conducting liquid outer core, geodynamo, lithosphere, remanent magnetization, and local magnetic anomaly across the localized passages."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the table conversions (iron 770 °C = 1,043 K; cobalt 1,115 °C = 1,388 K; nickel 358 °C = 631 K; magnetite 580 °C = 853 K; hematite about 680 °C = 953 K) and the stated NOAA field magnitudes and >95% main-field share against the cited sources. The core-temperature translation was aligned to the source's ~5,000–6,000 °C near-center range (about 5,300–6,300 K)."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code occurs in the reviewed passages. Inspected and corrected the English Mermaid diagram labels so they no longer state that Gilbert claimed a solid lodestone interior or use an unsupported mantle/core temperature range. The article-only Hugo build passed; Mermaid was not visually checked in a browser."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked NASA's core-temperature description, NOAA/NCEI's field-source and World Magnetic Model descriptions, GFZ's lithospheric-field summary, and the AGU papers on Curie transitions and Gilbert's geomagnetism history. Relevant citations are present on Japanese, English, Simplified Chinese, and Traditional Chinese pages; NASA temperature citations were added to all localized introductions. Other article links and deployed routes were not audited."
+        }
+      },
+      "summary": "Compared the opening and Section 1 across the Japanese source and all 12 translations; corrected factual and translation overstatements about Curie temperatures, crustal magnetization, and Gilbert's terrella model. This is not a full-article review.",
+      "limitations": [
+        "Partial content review only: the introduction and Section 1 were compared; the rest of the article and translations remains unreviewed.",
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "Localized editions differ in depth; most translations summarize the detailed explanation. This record covers only content present in the reviewed opening and Section 1.",
+        "The English Mermaid diagram was checked textually and through generated HTML, not visually in a browser or with assistive technology.",
+        "Full-site integration, deployment, and post-publication checks remain pending."
+      ],
+      "referencesChecked": [
+        "NASA Goddard, Earth's core temperature (up to 5,600 K): https://science.nasa.gov/svs/a-guide-to-cosmic-temperatures/",
+        "NOAA/NCEI, Sources of Magnetic Field (core field ~50,000 nT rms; lithospheric field ~150–200 nT rms): https://www.ngdc.noaa.gov/IAGA/vmod/papers/PositionPaperRevised_FLowes.pdf#page=2",
+        "NOAA/NCEI, World Magnetic Model (main field >95% of surface field strength): https://www.ncei.noaa.gov/products/world-magnetic-model",
+        "GFZ German Research Centre for Geosciences, Lithospheric Field (magnetic lithosphere thickness and local anomalies): https://www.gfz.de/en/section/geomagnetism/topics/sources-of-the-earths-magnetic-field/lithospheric-field",
+        "AGU, Measuring the Curie temperature (magnetite and hematite magnetic transition temperatures): https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2012GC004440",
+        "AGU Reviews of Geophysics, The study of Earth's magnetism (Gilbert and De Magnete): https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2006RG000198",
+        "AGU, Second-order magnetic phase transition (continuous vanishing of spontaneous magnetization): https://agupubs.onlinelibrary.wiley.com/doi/abs/10.1029/2005GL024199"
+      ]
+    },
+    "post/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/index.es.md": {
+      "source": "post/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/index.ja.md",
+      "sourceHash": "ab0b08e4807682ceb979c72e4fc100a72cfcc0fb808c3f22a82782996f35d747",
+      "translationHash": "0b5ef0584fa39de587fdb81b975ee25417da5b7ada861237fd470e82bb984d6e",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the Japanese opening and Section 1 with all 12 extant translations. Corrected the claim that temperatures at a fixed depth prove >99% of Earth's volume is demagnetized, the claim that crust contributes <1% of the observed field, and wording that attributed a solid lodestone interior to Gilbert. Clarified that the outer-core geodynamo generates the dominant large-scale field while lithospheric rocks contribute local anomalies. English-only historical/navigation embellishments were removed or qualified. Several editions condense the section; only the recorded introduction and Section 1 are in scope."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Curie temperature versus hematite's Néel temperature, spontaneous magnetization versus paramagnetism, conducting liquid outer core, geodynamo, lithosphere, remanent magnetization, and local magnetic anomaly across the localized passages."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the table conversions (iron 770 °C = 1,043 K; cobalt 1,115 °C = 1,388 K; nickel 358 °C = 631 K; magnetite 580 °C = 853 K; hematite about 680 °C = 953 K) and the stated NOAA field magnitudes and >95% main-field share against the cited sources. The core-temperature translation was aligned to the source's ~5,000–6,000 °C near-center range (about 5,300–6,300 K)."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code occurs in the reviewed passages. Inspected and corrected the English Mermaid diagram labels so they no longer state that Gilbert claimed a solid lodestone interior or use an unsupported mantle/core temperature range. The article-only Hugo build passed; Mermaid was not visually checked in a browser."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked NASA's core-temperature description, NOAA/NCEI's field-source and World Magnetic Model descriptions, GFZ's lithospheric-field summary, and the AGU papers on Curie transitions and Gilbert's geomagnetism history. Relevant citations are present on Japanese, English, Simplified Chinese, and Traditional Chinese pages; NASA temperature citations were added to all localized introductions. Other article links and deployed routes were not audited."
+        }
+      },
+      "summary": "Compared the opening and Section 1 across the Japanese source and all 12 translations; corrected factual and translation overstatements about Curie temperatures, crustal magnetization, and Gilbert's terrella model. This is not a full-article review.",
+      "limitations": [
+        "Partial content review only: the introduction and Section 1 were compared; the rest of the article and translations remains unreviewed.",
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "Localized editions differ in depth; most translations summarize the detailed explanation. This record covers only content present in the reviewed opening and Section 1.",
+        "The English Mermaid diagram was checked textually and through generated HTML, not visually in a browser or with assistive technology.",
+        "Full-site integration, deployment, and post-publication checks remain pending."
+      ],
+      "referencesChecked": [
+        "NASA Goddard, Earth's core temperature (up to 5,600 K): https://science.nasa.gov/svs/a-guide-to-cosmic-temperatures/",
+        "NOAA/NCEI, Sources of Magnetic Field (core field ~50,000 nT rms; lithospheric field ~150–200 nT rms): https://www.ngdc.noaa.gov/IAGA/vmod/papers/PositionPaperRevised_FLowes.pdf#page=2",
+        "NOAA/NCEI, World Magnetic Model (main field >95% of surface field strength): https://www.ncei.noaa.gov/products/world-magnetic-model",
+        "GFZ German Research Centre for Geosciences, Lithospheric Field (magnetic lithosphere thickness and local anomalies): https://www.gfz.de/en/section/geomagnetism/topics/sources-of-the-earths-magnetic-field/lithospheric-field",
+        "AGU, Measuring the Curie temperature (magnetite and hematite magnetic transition temperatures): https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2012GC004440",
+        "AGU Reviews of Geophysics, The study of Earth's magnetism (Gilbert and De Magnete): https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2006RG000198",
+        "AGU, Second-order magnetic phase transition (continuous vanishing of spontaneous magnetization): https://agupubs.onlinelibrary.wiley.com/doi/abs/10.1029/2005GL024199"
+      ]
+    },
+    "post/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/index.fr.md": {
+      "source": "post/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/index.ja.md",
+      "sourceHash": "ab0b08e4807682ceb979c72e4fc100a72cfcc0fb808c3f22a82782996f35d747",
+      "translationHash": "b66c0871b09a660e75d4b07a45c3578209d40e0e95c0666cf41feab13775142e",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the Japanese opening and Section 1 with all 12 extant translations. Corrected the claim that temperatures at a fixed depth prove >99% of Earth's volume is demagnetized, the claim that crust contributes <1% of the observed field, and wording that attributed a solid lodestone interior to Gilbert. Clarified that the outer-core geodynamo generates the dominant large-scale field while lithospheric rocks contribute local anomalies. English-only historical/navigation embellishments were removed or qualified. Several editions condense the section; only the recorded introduction and Section 1 are in scope."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Curie temperature versus hematite's Néel temperature, spontaneous magnetization versus paramagnetism, conducting liquid outer core, geodynamo, lithosphere, remanent magnetization, and local magnetic anomaly across the localized passages."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the table conversions (iron 770 °C = 1,043 K; cobalt 1,115 °C = 1,388 K; nickel 358 °C = 631 K; magnetite 580 °C = 853 K; hematite about 680 °C = 953 K) and the stated NOAA field magnitudes and >95% main-field share against the cited sources. The core-temperature translation was aligned to the source's ~5,000–6,000 °C near-center range (about 5,300–6,300 K)."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code occurs in the reviewed passages. Inspected and corrected the English Mermaid diagram labels so they no longer state that Gilbert claimed a solid lodestone interior or use an unsupported mantle/core temperature range. The article-only Hugo build passed; Mermaid was not visually checked in a browser."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked NASA's core-temperature description, NOAA/NCEI's field-source and World Magnetic Model descriptions, GFZ's lithospheric-field summary, and the AGU papers on Curie transitions and Gilbert's geomagnetism history. Relevant citations are present on Japanese, English, Simplified Chinese, and Traditional Chinese pages; NASA temperature citations were added to all localized introductions. Other article links and deployed routes were not audited."
+        }
+      },
+      "summary": "Compared the opening and Section 1 across the Japanese source and all 12 translations; corrected factual and translation overstatements about Curie temperatures, crustal magnetization, and Gilbert's terrella model. This is not a full-article review.",
+      "limitations": [
+        "Partial content review only: the introduction and Section 1 were compared; the rest of the article and translations remains unreviewed.",
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "Localized editions differ in depth; most translations summarize the detailed explanation. This record covers only content present in the reviewed opening and Section 1.",
+        "The English Mermaid diagram was checked textually and through generated HTML, not visually in a browser or with assistive technology.",
+        "Full-site integration, deployment, and post-publication checks remain pending."
+      ],
+      "referencesChecked": [
+        "NASA Goddard, Earth's core temperature (up to 5,600 K): https://science.nasa.gov/svs/a-guide-to-cosmic-temperatures/",
+        "NOAA/NCEI, Sources of Magnetic Field (core field ~50,000 nT rms; lithospheric field ~150–200 nT rms): https://www.ngdc.noaa.gov/IAGA/vmod/papers/PositionPaperRevised_FLowes.pdf#page=2",
+        "NOAA/NCEI, World Magnetic Model (main field >95% of surface field strength): https://www.ncei.noaa.gov/products/world-magnetic-model",
+        "GFZ German Research Centre for Geosciences, Lithospheric Field (magnetic lithosphere thickness and local anomalies): https://www.gfz.de/en/section/geomagnetism/topics/sources-of-the-earths-magnetic-field/lithospheric-field",
+        "AGU, Measuring the Curie temperature (magnetite and hematite magnetic transition temperatures): https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2012GC004440",
+        "AGU Reviews of Geophysics, The study of Earth's magnetism (Gilbert and De Magnete): https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2006RG000198",
+        "AGU, Second-order magnetic phase transition (continuous vanishing of spontaneous magnetization): https://agupubs.onlinelibrary.wiley.com/doi/abs/10.1029/2005GL024199"
+      ]
+    },
+    "post/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/index.hi.md": {
+      "source": "post/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/index.ja.md",
+      "sourceHash": "ab0b08e4807682ceb979c72e4fc100a72cfcc0fb808c3f22a82782996f35d747",
+      "translationHash": "7993a8bd7034fa90df0b274e86ac91d854120901784835751c1beafe40f915b9",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the Japanese opening and Section 1 with all 12 extant translations. Corrected the claim that temperatures at a fixed depth prove >99% of Earth's volume is demagnetized, the claim that crust contributes <1% of the observed field, and wording that attributed a solid lodestone interior to Gilbert. Clarified that the outer-core geodynamo generates the dominant large-scale field while lithospheric rocks contribute local anomalies. English-only historical/navigation embellishments were removed or qualified. Several editions condense the section; only the recorded introduction and Section 1 are in scope."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Curie temperature versus hematite's Néel temperature, spontaneous magnetization versus paramagnetism, conducting liquid outer core, geodynamo, lithosphere, remanent magnetization, and local magnetic anomaly across the localized passages."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the table conversions (iron 770 °C = 1,043 K; cobalt 1,115 °C = 1,388 K; nickel 358 °C = 631 K; magnetite 580 °C = 853 K; hematite about 680 °C = 953 K) and the stated NOAA field magnitudes and >95% main-field share against the cited sources. The core-temperature translation was aligned to the source's ~5,000–6,000 °C near-center range (about 5,300–6,300 K)."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code occurs in the reviewed passages. Inspected and corrected the English Mermaid diagram labels so they no longer state that Gilbert claimed a solid lodestone interior or use an unsupported mantle/core temperature range. The article-only Hugo build passed; Mermaid was not visually checked in a browser."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked NASA's core-temperature description, NOAA/NCEI's field-source and World Magnetic Model descriptions, GFZ's lithospheric-field summary, and the AGU papers on Curie transitions and Gilbert's geomagnetism history. Relevant citations are present on Japanese, English, Simplified Chinese, and Traditional Chinese pages; NASA temperature citations were added to all localized introductions. Other article links and deployed routes were not audited."
+        }
+      },
+      "summary": "Compared the opening and Section 1 across the Japanese source and all 12 translations; corrected factual and translation overstatements about Curie temperatures, crustal magnetization, and Gilbert's terrella model. This is not a full-article review.",
+      "limitations": [
+        "Partial content review only: the introduction and Section 1 were compared; the rest of the article and translations remains unreviewed.",
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "Localized editions differ in depth; most translations summarize the detailed explanation. This record covers only content present in the reviewed opening and Section 1.",
+        "The English Mermaid diagram was checked textually and through generated HTML, not visually in a browser or with assistive technology.",
+        "Full-site integration, deployment, and post-publication checks remain pending."
+      ],
+      "referencesChecked": [
+        "NASA Goddard, Earth's core temperature (up to 5,600 K): https://science.nasa.gov/svs/a-guide-to-cosmic-temperatures/",
+        "NOAA/NCEI, Sources of Magnetic Field (core field ~50,000 nT rms; lithospheric field ~150–200 nT rms): https://www.ngdc.noaa.gov/IAGA/vmod/papers/PositionPaperRevised_FLowes.pdf#page=2",
+        "NOAA/NCEI, World Magnetic Model (main field >95% of surface field strength): https://www.ncei.noaa.gov/products/world-magnetic-model",
+        "GFZ German Research Centre for Geosciences, Lithospheric Field (magnetic lithosphere thickness and local anomalies): https://www.gfz.de/en/section/geomagnetism/topics/sources-of-the-earths-magnetic-field/lithospheric-field",
+        "AGU, Measuring the Curie temperature (magnetite and hematite magnetic transition temperatures): https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2012GC004440",
+        "AGU Reviews of Geophysics, The study of Earth's magnetism (Gilbert and De Magnete): https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2006RG000198",
+        "AGU, Second-order magnetic phase transition (continuous vanishing of spontaneous magnetization): https://agupubs.onlinelibrary.wiley.com/doi/abs/10.1029/2005GL024199"
+      ]
+    },
+    "post/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/index.id.md": {
+      "source": "post/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/index.ja.md",
+      "sourceHash": "ab0b08e4807682ceb979c72e4fc100a72cfcc0fb808c3f22a82782996f35d747",
+      "translationHash": "7b1485931d572e3af322756172592e64528bcd14ba9e0c62c7b1c87b412d448f",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the Japanese opening and Section 1 with all 12 extant translations. Corrected the claim that temperatures at a fixed depth prove >99% of Earth's volume is demagnetized, the claim that crust contributes <1% of the observed field, and wording that attributed a solid lodestone interior to Gilbert. Clarified that the outer-core geodynamo generates the dominant large-scale field while lithospheric rocks contribute local anomalies. English-only historical/navigation embellishments were removed or qualified. Several editions condense the section; only the recorded introduction and Section 1 are in scope."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Curie temperature versus hematite's Néel temperature, spontaneous magnetization versus paramagnetism, conducting liquid outer core, geodynamo, lithosphere, remanent magnetization, and local magnetic anomaly across the localized passages."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the table conversions (iron 770 °C = 1,043 K; cobalt 1,115 °C = 1,388 K; nickel 358 °C = 631 K; magnetite 580 °C = 853 K; hematite about 680 °C = 953 K) and the stated NOAA field magnitudes and >95% main-field share against the cited sources. The core-temperature translation was aligned to the source's ~5,000–6,000 °C near-center range (about 5,300–6,300 K)."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code occurs in the reviewed passages. Inspected and corrected the English Mermaid diagram labels so they no longer state that Gilbert claimed a solid lodestone interior or use an unsupported mantle/core temperature range. The article-only Hugo build passed; Mermaid was not visually checked in a browser."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked NASA's core-temperature description, NOAA/NCEI's field-source and World Magnetic Model descriptions, GFZ's lithospheric-field summary, and the AGU papers on Curie transitions and Gilbert's geomagnetism history. Relevant citations are present on Japanese, English, Simplified Chinese, and Traditional Chinese pages; NASA temperature citations were added to all localized introductions. Other article links and deployed routes were not audited."
+        }
+      },
+      "summary": "Compared the opening and Section 1 across the Japanese source and all 12 translations; corrected factual and translation overstatements about Curie temperatures, crustal magnetization, and Gilbert's terrella model. This is not a full-article review.",
+      "limitations": [
+        "Partial content review only: the introduction and Section 1 were compared; the rest of the article and translations remains unreviewed.",
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "Localized editions differ in depth; most translations summarize the detailed explanation. This record covers only content present in the reviewed opening and Section 1.",
+        "The English Mermaid diagram was checked textually and through generated HTML, not visually in a browser or with assistive technology.",
+        "Full-site integration, deployment, and post-publication checks remain pending."
+      ],
+      "referencesChecked": [
+        "NASA Goddard, Earth's core temperature (up to 5,600 K): https://science.nasa.gov/svs/a-guide-to-cosmic-temperatures/",
+        "NOAA/NCEI, Sources of Magnetic Field (core field ~50,000 nT rms; lithospheric field ~150–200 nT rms): https://www.ngdc.noaa.gov/IAGA/vmod/papers/PositionPaperRevised_FLowes.pdf#page=2",
+        "NOAA/NCEI, World Magnetic Model (main field >95% of surface field strength): https://www.ncei.noaa.gov/products/world-magnetic-model",
+        "GFZ German Research Centre for Geosciences, Lithospheric Field (magnetic lithosphere thickness and local anomalies): https://www.gfz.de/en/section/geomagnetism/topics/sources-of-the-earths-magnetic-field/lithospheric-field",
+        "AGU, Measuring the Curie temperature (magnetite and hematite magnetic transition temperatures): https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2012GC004440",
+        "AGU Reviews of Geophysics, The study of Earth's magnetism (Gilbert and De Magnete): https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2006RG000198",
+        "AGU, Second-order magnetic phase transition (continuous vanishing of spontaneous magnetization): https://agupubs.onlinelibrary.wiley.com/doi/abs/10.1029/2005GL024199"
+      ]
+    },
+    "post/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/index.ko.md": {
+      "source": "post/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/index.ja.md",
+      "sourceHash": "ab0b08e4807682ceb979c72e4fc100a72cfcc0fb808c3f22a82782996f35d747",
+      "translationHash": "65ee20b3c1e82bec53a0fa7e8b389e46077e2dcbf322229427e3da04d499a768",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the Japanese opening and Section 1 with all 12 extant translations. Corrected the claim that temperatures at a fixed depth prove >99% of Earth's volume is demagnetized, the claim that crust contributes <1% of the observed field, and wording that attributed a solid lodestone interior to Gilbert. Clarified that the outer-core geodynamo generates the dominant large-scale field while lithospheric rocks contribute local anomalies. English-only historical/navigation embellishments were removed or qualified. Several editions condense the section; only the recorded introduction and Section 1 are in scope."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Curie temperature versus hematite's Néel temperature, spontaneous magnetization versus paramagnetism, conducting liquid outer core, geodynamo, lithosphere, remanent magnetization, and local magnetic anomaly across the localized passages."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the table conversions (iron 770 °C = 1,043 K; cobalt 1,115 °C = 1,388 K; nickel 358 °C = 631 K; magnetite 580 °C = 853 K; hematite about 680 °C = 953 K) and the stated NOAA field magnitudes and >95% main-field share against the cited sources. The core-temperature translation was aligned to the source's ~5,000–6,000 °C near-center range (about 5,300–6,300 K)."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code occurs in the reviewed passages. Inspected and corrected the English Mermaid diagram labels so they no longer state that Gilbert claimed a solid lodestone interior or use an unsupported mantle/core temperature range. The article-only Hugo build passed; Mermaid was not visually checked in a browser."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked NASA's core-temperature description, NOAA/NCEI's field-source and World Magnetic Model descriptions, GFZ's lithospheric-field summary, and the AGU papers on Curie transitions and Gilbert's geomagnetism history. Relevant citations are present on Japanese, English, Simplified Chinese, and Traditional Chinese pages; NASA temperature citations were added to all localized introductions. Other article links and deployed routes were not audited."
+        }
+      },
+      "summary": "Compared the opening and Section 1 across the Japanese source and all 12 translations; corrected factual and translation overstatements about Curie temperatures, crustal magnetization, and Gilbert's terrella model. This is not a full-article review.",
+      "limitations": [
+        "Partial content review only: the introduction and Section 1 were compared; the rest of the article and translations remains unreviewed.",
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "Localized editions differ in depth; most translations summarize the detailed explanation. This record covers only content present in the reviewed opening and Section 1.",
+        "The English Mermaid diagram was checked textually and through generated HTML, not visually in a browser or with assistive technology.",
+        "Full-site integration, deployment, and post-publication checks remain pending."
+      ],
+      "referencesChecked": [
+        "NASA Goddard, Earth's core temperature (up to 5,600 K): https://science.nasa.gov/svs/a-guide-to-cosmic-temperatures/",
+        "NOAA/NCEI, Sources of Magnetic Field (core field ~50,000 nT rms; lithospheric field ~150–200 nT rms): https://www.ngdc.noaa.gov/IAGA/vmod/papers/PositionPaperRevised_FLowes.pdf#page=2",
+        "NOAA/NCEI, World Magnetic Model (main field >95% of surface field strength): https://www.ncei.noaa.gov/products/world-magnetic-model",
+        "GFZ German Research Centre for Geosciences, Lithospheric Field (magnetic lithosphere thickness and local anomalies): https://www.gfz.de/en/section/geomagnetism/topics/sources-of-the-earths-magnetic-field/lithospheric-field",
+        "AGU, Measuring the Curie temperature (magnetite and hematite magnetic transition temperatures): https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2012GC004440",
+        "AGU Reviews of Geophysics, The study of Earth's magnetism (Gilbert and De Magnete): https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2006RG000198",
+        "AGU, Second-order magnetic phase transition (continuous vanishing of spontaneous magnetization): https://agupubs.onlinelibrary.wiley.com/doi/abs/10.1029/2005GL024199"
+      ]
+    },
+    "post/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/index.pt.md": {
+      "source": "post/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/index.ja.md",
+      "sourceHash": "ab0b08e4807682ceb979c72e4fc100a72cfcc0fb808c3f22a82782996f35d747",
+      "translationHash": "41adf3597109e0f0d07187754b84e0fbf911d8138673e01f9c9eac7f89e0990b",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the Japanese opening and Section 1 with all 12 extant translations. Corrected the claim that temperatures at a fixed depth prove >99% of Earth's volume is demagnetized, the claim that crust contributes <1% of the observed field, and wording that attributed a solid lodestone interior to Gilbert. Clarified that the outer-core geodynamo generates the dominant large-scale field while lithospheric rocks contribute local anomalies. English-only historical/navigation embellishments were removed or qualified. Several editions condense the section; only the recorded introduction and Section 1 are in scope."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Curie temperature versus hematite's Néel temperature, spontaneous magnetization versus paramagnetism, conducting liquid outer core, geodynamo, lithosphere, remanent magnetization, and local magnetic anomaly across the localized passages."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the table conversions (iron 770 °C = 1,043 K; cobalt 1,115 °C = 1,388 K; nickel 358 °C = 631 K; magnetite 580 °C = 853 K; hematite about 680 °C = 953 K) and the stated NOAA field magnitudes and >95% main-field share against the cited sources. The core-temperature translation was aligned to the source's ~5,000–6,000 °C near-center range (about 5,300–6,300 K)."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code occurs in the reviewed passages. Inspected and corrected the English Mermaid diagram labels so they no longer state that Gilbert claimed a solid lodestone interior or use an unsupported mantle/core temperature range. The article-only Hugo build passed; Mermaid was not visually checked in a browser."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked NASA's core-temperature description, NOAA/NCEI's field-source and World Magnetic Model descriptions, GFZ's lithospheric-field summary, and the AGU papers on Curie transitions and Gilbert's geomagnetism history. Relevant citations are present on Japanese, English, Simplified Chinese, and Traditional Chinese pages; NASA temperature citations were added to all localized introductions. Other article links and deployed routes were not audited."
+        }
+      },
+      "summary": "Compared the opening and Section 1 across the Japanese source and all 12 translations; corrected factual and translation overstatements about Curie temperatures, crustal magnetization, and Gilbert's terrella model. This is not a full-article review.",
+      "limitations": [
+        "Partial content review only: the introduction and Section 1 were compared; the rest of the article and translations remains unreviewed.",
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "Localized editions differ in depth; most translations summarize the detailed explanation. This record covers only content present in the reviewed opening and Section 1.",
+        "The English Mermaid diagram was checked textually and through generated HTML, not visually in a browser or with assistive technology.",
+        "Full-site integration, deployment, and post-publication checks remain pending."
+      ],
+      "referencesChecked": [
+        "NASA Goddard, Earth's core temperature (up to 5,600 K): https://science.nasa.gov/svs/a-guide-to-cosmic-temperatures/",
+        "NOAA/NCEI, Sources of Magnetic Field (core field ~50,000 nT rms; lithospheric field ~150–200 nT rms): https://www.ngdc.noaa.gov/IAGA/vmod/papers/PositionPaperRevised_FLowes.pdf#page=2",
+        "NOAA/NCEI, World Magnetic Model (main field >95% of surface field strength): https://www.ncei.noaa.gov/products/world-magnetic-model",
+        "GFZ German Research Centre for Geosciences, Lithospheric Field (magnetic lithosphere thickness and local anomalies): https://www.gfz.de/en/section/geomagnetism/topics/sources-of-the-earths-magnetic-field/lithospheric-field",
+        "AGU, Measuring the Curie temperature (magnetite and hematite magnetic transition temperatures): https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2012GC004440",
+        "AGU Reviews of Geophysics, The study of Earth's magnetism (Gilbert and De Magnete): https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2006RG000198",
+        "AGU, Second-order magnetic phase transition (continuous vanishing of spontaneous magnetization): https://agupubs.onlinelibrary.wiley.com/doi/abs/10.1029/2005GL024199"
+      ]
+    },
+    "post/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/index.ru.md": {
+      "source": "post/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/index.ja.md",
+      "sourceHash": "ab0b08e4807682ceb979c72e4fc100a72cfcc0fb808c3f22a82782996f35d747",
+      "translationHash": "f4d860a14633c69d696620a8447573fe6a09184946d21767dfdaf87311006f4a",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the Japanese opening and Section 1 with all 12 extant translations. Corrected the claim that temperatures at a fixed depth prove >99% of Earth's volume is demagnetized, the claim that crust contributes <1% of the observed field, and wording that attributed a solid lodestone interior to Gilbert. Clarified that the outer-core geodynamo generates the dominant large-scale field while lithospheric rocks contribute local anomalies. English-only historical/navigation embellishments were removed or qualified. Several editions condense the section; only the recorded introduction and Section 1 are in scope."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Curie temperature versus hematite's Néel temperature, spontaneous magnetization versus paramagnetism, conducting liquid outer core, geodynamo, lithosphere, remanent magnetization, and local magnetic anomaly across the localized passages."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the table conversions (iron 770 °C = 1,043 K; cobalt 1,115 °C = 1,388 K; nickel 358 °C = 631 K; magnetite 580 °C = 853 K; hematite about 680 °C = 953 K) and the stated NOAA field magnitudes and >95% main-field share against the cited sources. The core-temperature translation was aligned to the source's ~5,000–6,000 °C near-center range (about 5,300–6,300 K)."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code occurs in the reviewed passages. Inspected and corrected the English Mermaid diagram labels so they no longer state that Gilbert claimed a solid lodestone interior or use an unsupported mantle/core temperature range. The article-only Hugo build passed; Mermaid was not visually checked in a browser."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked NASA's core-temperature description, NOAA/NCEI's field-source and World Magnetic Model descriptions, GFZ's lithospheric-field summary, and the AGU papers on Curie transitions and Gilbert's geomagnetism history. Relevant citations are present on Japanese, English, Simplified Chinese, and Traditional Chinese pages; NASA temperature citations were added to all localized introductions. Other article links and deployed routes were not audited."
+        }
+      },
+      "summary": "Compared the opening and Section 1 across the Japanese source and all 12 translations; corrected factual and translation overstatements about Curie temperatures, crustal magnetization, and Gilbert's terrella model. This is not a full-article review.",
+      "limitations": [
+        "Partial content review only: the introduction and Section 1 were compared; the rest of the article and translations remains unreviewed.",
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "Localized editions differ in depth; most translations summarize the detailed explanation. This record covers only content present in the reviewed opening and Section 1.",
+        "The English Mermaid diagram was checked textually and through generated HTML, not visually in a browser or with assistive technology.",
+        "Full-site integration, deployment, and post-publication checks remain pending."
+      ],
+      "referencesChecked": [
+        "NASA Goddard, Earth's core temperature (up to 5,600 K): https://science.nasa.gov/svs/a-guide-to-cosmic-temperatures/",
+        "NOAA/NCEI, Sources of Magnetic Field (core field ~50,000 nT rms; lithospheric field ~150–200 nT rms): https://www.ngdc.noaa.gov/IAGA/vmod/papers/PositionPaperRevised_FLowes.pdf#page=2",
+        "NOAA/NCEI, World Magnetic Model (main field >95% of surface field strength): https://www.ncei.noaa.gov/products/world-magnetic-model",
+        "GFZ German Research Centre for Geosciences, Lithospheric Field (magnetic lithosphere thickness and local anomalies): https://www.gfz.de/en/section/geomagnetism/topics/sources-of-the-earths-magnetic-field/lithospheric-field",
+        "AGU, Measuring the Curie temperature (magnetite and hematite magnetic transition temperatures): https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2012GC004440",
+        "AGU Reviews of Geophysics, The study of Earth's magnetism (Gilbert and De Magnete): https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2006RG000198",
+        "AGU, Second-order magnetic phase transition (continuous vanishing of spontaneous magnetization): https://agupubs.onlinelibrary.wiley.com/doi/abs/10.1029/2005GL024199"
+      ]
+    },
+    "post/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/index.zh-cn.md": {
+      "source": "post/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/index.ja.md",
+      "sourceHash": "ab0b08e4807682ceb979c72e4fc100a72cfcc0fb808c3f22a82782996f35d747",
+      "translationHash": "1507d6e09bf4055f8a9bad0efbf8ce39d07fc295870c8b99bfc83e23619cadca",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the Japanese opening and Section 1 with all 12 extant translations. Corrected the claim that temperatures at a fixed depth prove >99% of Earth's volume is demagnetized, the claim that crust contributes <1% of the observed field, and wording that attributed a solid lodestone interior to Gilbert. Clarified that the outer-core geodynamo generates the dominant large-scale field while lithospheric rocks contribute local anomalies. English-only historical/navigation embellishments were removed or qualified. Several editions condense the section; only the recorded introduction and Section 1 are in scope."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Curie temperature versus hematite's Néel temperature, spontaneous magnetization versus paramagnetism, conducting liquid outer core, geodynamo, lithosphere, remanent magnetization, and local magnetic anomaly across the localized passages."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the table conversions (iron 770 °C = 1,043 K; cobalt 1,115 °C = 1,388 K; nickel 358 °C = 631 K; magnetite 580 °C = 853 K; hematite about 680 °C = 953 K) and the stated NOAA field magnitudes and >95% main-field share against the cited sources. The core-temperature translation was aligned to the source's ~5,000–6,000 °C near-center range (about 5,300–6,300 K)."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code occurs in the reviewed passages. Inspected and corrected the English Mermaid diagram labels so they no longer state that Gilbert claimed a solid lodestone interior or use an unsupported mantle/core temperature range. The article-only Hugo build passed; Mermaid was not visually checked in a browser."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked NASA's core-temperature description, NOAA/NCEI's field-source and World Magnetic Model descriptions, GFZ's lithospheric-field summary, and the AGU papers on Curie transitions and Gilbert's geomagnetism history. Relevant citations are present on Japanese, English, Simplified Chinese, and Traditional Chinese pages; NASA temperature citations were added to all localized introductions. Other article links and deployed routes were not audited."
+        }
+      },
+      "summary": "Compared the opening and Section 1 across the Japanese source and all 12 translations; corrected factual and translation overstatements about Curie temperatures, crustal magnetization, and Gilbert's terrella model. This is not a full-article review.",
+      "limitations": [
+        "Partial content review only: the introduction and Section 1 were compared; the rest of the article and translations remains unreviewed.",
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "Localized editions differ in depth; most translations summarize the detailed explanation. This record covers only content present in the reviewed opening and Section 1.",
+        "The English Mermaid diagram was checked textually and through generated HTML, not visually in a browser or with assistive technology.",
+        "Full-site integration, deployment, and post-publication checks remain pending."
+      ],
+      "referencesChecked": [
+        "NASA Goddard, Earth's core temperature (up to 5,600 K): https://science.nasa.gov/svs/a-guide-to-cosmic-temperatures/",
+        "NOAA/NCEI, Sources of Magnetic Field (core field ~50,000 nT rms; lithospheric field ~150–200 nT rms): https://www.ngdc.noaa.gov/IAGA/vmod/papers/PositionPaperRevised_FLowes.pdf#page=2",
+        "NOAA/NCEI, World Magnetic Model (main field >95% of surface field strength): https://www.ncei.noaa.gov/products/world-magnetic-model",
+        "GFZ German Research Centre for Geosciences, Lithospheric Field (magnetic lithosphere thickness and local anomalies): https://www.gfz.de/en/section/geomagnetism/topics/sources-of-the-earths-magnetic-field/lithospheric-field",
+        "AGU, Measuring the Curie temperature (magnetite and hematite magnetic transition temperatures): https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2012GC004440",
+        "AGU Reviews of Geophysics, The study of Earth's magnetism (Gilbert and De Magnete): https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2006RG000198",
+        "AGU, Second-order magnetic phase transition (continuous vanishing of spontaneous magnetization): https://agupubs.onlinelibrary.wiley.com/doi/abs/10.1029/2005GL024199"
+      ]
+    },
+    "post/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/index.zh-tw.md": {
+      "source": "post/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/index.ja.md",
+      "sourceHash": "ab0b08e4807682ceb979c72e4fc100a72cfcc0fb808c3f22a82782996f35d747",
+      "translationHash": "9d08cfd271e53c2dfa788e81331c2bd6e5d3d18ff67394ad8033237867b23eda",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the Japanese opening and Section 1 with all 12 extant translations. Corrected the claim that temperatures at a fixed depth prove >99% of Earth's volume is demagnetized, the claim that crust contributes <1% of the observed field, and wording that attributed a solid lodestone interior to Gilbert. Clarified that the outer-core geodynamo generates the dominant large-scale field while lithospheric rocks contribute local anomalies. English-only historical/navigation embellishments were removed or qualified. Several editions condense the section; only the recorded introduction and Section 1 are in scope."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Curie temperature versus hematite's Néel temperature, spontaneous magnetization versus paramagnetism, conducting liquid outer core, geodynamo, lithosphere, remanent magnetization, and local magnetic anomaly across the localized passages."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the table conversions (iron 770 °C = 1,043 K; cobalt 1,115 °C = 1,388 K; nickel 358 °C = 631 K; magnetite 580 °C = 853 K; hematite about 680 °C = 953 K) and the stated NOAA field magnitudes and >95% main-field share against the cited sources. The core-temperature translation was aligned to the source's ~5,000–6,000 °C near-center range (about 5,300–6,300 K)."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code occurs in the reviewed passages. Inspected and corrected the English Mermaid diagram labels so they no longer state that Gilbert claimed a solid lodestone interior or use an unsupported mantle/core temperature range. The article-only Hugo build passed; Mermaid was not visually checked in a browser."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked NASA's core-temperature description, NOAA/NCEI's field-source and World Magnetic Model descriptions, GFZ's lithospheric-field summary, and the AGU papers on Curie transitions and Gilbert's geomagnetism history. Relevant citations are present on Japanese, English, Simplified Chinese, and Traditional Chinese pages; NASA temperature citations were added to all localized introductions. Other article links and deployed routes were not audited."
+        }
+      },
+      "summary": "Compared the opening and Section 1 across the Japanese source and all 12 translations; corrected factual and translation overstatements about Curie temperatures, crustal magnetization, and Gilbert's terrella model. This is not a full-article review.",
+      "limitations": [
+        "Partial content review only: the introduction and Section 1 were compared; the rest of the article and translations remains unreviewed.",
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "Localized editions differ in depth; most translations summarize the detailed explanation. This record covers only content present in the reviewed opening and Section 1.",
+        "The English Mermaid diagram was checked textually and through generated HTML, not visually in a browser or with assistive technology.",
+        "Full-site integration, deployment, and post-publication checks remain pending."
+      ],
+      "referencesChecked": [
+        "NASA Goddard, Earth's core temperature (up to 5,600 K): https://science.nasa.gov/svs/a-guide-to-cosmic-temperatures/",
+        "NOAA/NCEI, Sources of Magnetic Field (core field ~50,000 nT rms; lithospheric field ~150–200 nT rms): https://www.ngdc.noaa.gov/IAGA/vmod/papers/PositionPaperRevised_FLowes.pdf#page=2",
+        "NOAA/NCEI, World Magnetic Model (main field >95% of surface field strength): https://www.ncei.noaa.gov/products/world-magnetic-model",
+        "GFZ German Research Centre for Geosciences, Lithospheric Field (magnetic lithosphere thickness and local anomalies): https://www.gfz.de/en/section/geomagnetism/topics/sources-of-the-earths-magnetic-field/lithospheric-field",
+        "AGU, Measuring the Curie temperature (magnetite and hematite magnetic transition temperatures): https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2012GC004440",
+        "AGU Reviews of Geophysics, The study of Earth's magnetism (Gilbert and De Magnete): https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2006RG000198",
+        "AGU, Second-order magnetic phase transition (continuous vanishing of spontaneous magnetization): https://agupubs.onlinelibrary.wiley.com/doi/abs/10.1029/2005GL024199"
+      ]
+    }
+  }
+}

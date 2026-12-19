@@ -24,11 +24,11 @@ Posez une boussole au creux de votre main : après quelques oscillations, son ai
 
 Pourtant, ce constat élémentaire cache un paradoxe physique fondamental : <strong>pourquoi l'intérieur de la Terre possède-t-il un champ magnétique ?</strong>
 
-On enseigne parfois que le centre de la Terre abrite un immense barreau aimanté. Mais en s'enfonçant vers les profondeurs terrestres, la température augmente rapidement. À la frontière du noyau, à 2 900 kilomètres sous terre, elle atteint <strong>4 000 à 5 000 Kelvin</strong>, une fournaise comparable à la surface du Soleil.
+Les manuels représentent parfois la Terre avec un immense barreau aimanté en son centre. En réalité, la température augmente avec la profondeur et atteindrait environ <strong>5 000 à 6 000 °C (soit quelque 5 300 à 6 300 K) près du centre</strong>, des valeurs comparables à la surface du Soleil. ([NASA](https://science.nasa.gov/svs/a-guide-to-cosmic-temperatures/))
 
 En physique de la matière condensée, tous les matériaux ferromagnétiques (comme le fer pur) perdent irrémédiablement leur aimantation spontanée au-delà d'une température critique appelée <strong>point de Curie ($T_C$)</strong>, qui n'est que de <strong>770 °C</strong> pour le fer. Au-delà, l'agitation thermique désordonne totalement les spins électroniques : la matière devient purement paramagnétique.
 
-Puisque les températures dépassent 1 000 °C dès quelques dizaines de kilomètres de profondeur, <strong>plus de 99 % du volume terrestre est bien trop chaud pour abriter le moindre aimant permanent</strong>.
+Le champ principal est produit par la géodynamo dans le noyau externe liquide et conducteur. Les roches aimantées de la lithosphère contribuent aussi à des anomalies locales ; la profondeur jusqu’à laquelle elles conservent leur aimantation varie avec le flux thermique et les minéraux présents.
 
 Comment notre planète parvient-elle à engendrer son champ magnétique depuis 3,5 milliards d'années ? Et pourquoi les pôles magnétiques se sont-ils <strong>inversés des centaines de fois</strong> au cours des temps géologiques ?
 
@@ -57,9 +57,9 @@ flowchart TD
 
 ## 1. La mort de l'aimant permanent : Gilbert et la limite de Curie
 
-En 1600, le médecin de la reine Élisabeth Ire, <strong>William Gilbert</strong>, publia son chef-d'œuvre *De Magnete*. En étudiant une sphère d'aimant naturel (la *terrella*), il prouva que la Terre se comporte comme un aimant sphérique.
+En 1600, le médecin de la reine Élisabeth Ire, <strong>William Gilbert</strong>, publia son chef-d'œuvre *De Magnete*. À l'aide d'une sphère d'aimant naturel (la *terrella*), il étaya l'idée que la Terre se comporte comme un grand aimant.
 
-Toutefois, Gilbert croyait que la Terre était un bloc de roche magnétique froide. En 1895, <strong>Pierre Curie</strong> démontra qu'au-dessus de $T_C$ (770 °C pour le fer), le ferromagnétisme s'évanouit. Le géomagnétisme ne provient donc pas d'un aimant solide statique, mais de <strong>courants électriques titanesques circulant au cœur de la Terre</strong>.
+Gilbert soutenait que la Terre se comporte comme un grand aimant, mais son analogie avec la terrella ne déterminait ni la composition de l'intérieur terrestre ni le mécanisme de génération du champ. En 1895, <strong>Pierre Curie</strong> montra qu'au-dessus de $T_C$ (770 °C pour le fer), l'aimantation spontanée disparaît. Le champ principal est produit par le mouvement du métal conducteur dans le noyau externe ; les roches aimantées de la lithosphère contribuent aussi aux anomalies locales.
 
 ---
 

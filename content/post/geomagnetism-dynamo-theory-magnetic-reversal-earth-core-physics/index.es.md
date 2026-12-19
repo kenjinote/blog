@@ -24,11 +24,11 @@ Sostenga una brújula en su mano y observe cómo la aguja imantada oscila brevem
 
 Sin embargo, la física de la materia condensada plantea una contradicción irreconciliable: <strong>¿cómo puede existir magnetismo en el abrasador corazón del planeta?</strong>
 
-A menudo se describe la Tierra como si contuviera una barra magnética sólida en su centro. No obstante, al descender hacia el interior, la temperatura asciende de forma implacable. En el límite del núcleo, a 2.900 kilómetros de profundidad, se alcanzan <strong>entre 4.000 y 5.000 Kelvin</strong>, un calor similar al de la superficie del Sol.
+A menudo se representa la Tierra con una barra magnética en su centro. En realidad, la temperatura aumenta con la profundidad y se estima en torno a <strong>5.000–6.000 °C (unos 5.300–6.300 K) cerca del centro</strong>, comparable a la de la superficie del Sol. ([NASA](https://science.nasa.gov/svs/a-guide-to-cosmic-temperatures/))
 
 Todo material ferromagnético (como el hierro metálico) posee una frontera térmica inmutable: la <strong>temperatura de Curie ($T_C$)</strong>, que para el hierro es de solo <strong>770 °C</strong>. Superado este umbral, la violencia del movimiento térmico destruye la alineación paralela de los espines electrónicos, haciendo desaparecer el ferromagnetismo.
 
-Dado que a pocas decenas de kilómetros de profundidad ya se superan los 1.000 °C, <strong>más del 99 % del volumen de la Tierra está demasiado caliente para albergar imanes permanentes</strong>.
+El campo principal se genera mediante la geodinamo en el núcleo externo líquido y conductor. Las rocas magnetizadas de la litosfera también producen anomalías locales; la profundidad a la que conservan su magnetización varía según el flujo térmico y los minerales presentes.
 
 ¿Cómo genera la Tierra su magnetismo y por qué los polos se han <strong>invertido cientos de veces</strong> a lo largo de las eras geológicas?
 
@@ -57,9 +57,9 @@ flowchart TD
 
 ## 1. La caída del imán permanente: Gilbert y la barrera de Curie
 
-En 1600, <strong>William Gilbert</strong> publicó *De Magnete*, demostrando con una esfera de magnetita (*terrella*) que la Tierra se comporta como un imán esférico.
+En 1600, <strong>William Gilbert</strong> publicó *De Magnete*, y usó una esfera de magnetita (*terrella*) para apoyar la idea de que la Tierra se comporta como un gran imán.
 
-Pero en 1895, <strong>Pierre Curie</strong> descubrió que por encima de los 770 °C el hierro pierde su magnetismo. El geomagnetismo no proviene de rocas magnetizadas, sino de <strong>gigantescas corrientes eléctricas en movimiento en el núcleo terrestre</strong>.
+En 1895, <strong>Pierre Curie</strong> mostró que el hierro pierde su magnetización espontánea por encima de 770 °C. El campo principal se genera por el movimiento del metal conductor en el núcleo externo; las rocas de la corteza también contribuyen con anomalías locales.
 
 ---
 

@@ -20,17 +20,17 @@ math: true
 draft: false
 ---
 
-Hold a compass in the palm of your hand, and its slender magnetized needle will pivot smoothly until it points unwaveringly toward the northern horizon. For over a millennium, this simple instrument guided Polynesian navigators across the open Pacific, steered the wooden caravels of the Age of Exploration across perilous oceans, and today enables the digital sensors within modern smartphones to orient interactive maps in the heart of dense metropolitan canyons.
+Hold a compass in the palm of your hand, and its slender magnetized needle will pivot smoothly until it points unwaveringly toward the northern horizon. For centuries, the compass has helped sailors navigate across oceans; today, magnetic sensors in smartphones help estimate a device’s orientation.
 
 Yet beneath this everyday familiarity lies a profound physical paradox: <strong>Why is the Earth a magnet at all?</strong>
 
-Every introductory school textbook offers the comforting analogy of a giant bar magnet embedded deep within the planet's interior, with its south magnetic pole tilted near the geographic north pole. However, as an explanation of reality, this picture is physically impossible. As one descends beneath the Earth's continental crust, temperature increases rapidly along the geothermal gradient. At the boundary of the Earth's core, nearly 2,900 kilometers below our feet, temperatures exceed <strong>4,000 to 5,000 Kelvin</strong>—comparable to the blistering surface of the Sun.
+Introductory textbooks sometimes depict a giant bar magnet embedded inside Earth. In reality, temperature rises with depth and is estimated at roughly <strong>5,000–6,000°C (about 5,300–6,300 K) near the center</strong>, comparable to the Sun’s surface. ([NASA](https://science.nasa.gov/svs/a-guide-to-cosmic-temperatures/))
 
 In classical condensed matter physics, all known ferromagnetic materials—iron, nickel, cobalt, and lodestone—possess a fundamental physical ceiling known as the <strong>Curie temperature</strong> (approximately $770^\circ\text{C}$ for pure iron). Above this threshold, intense thermal agitation violently scrambles the quantum exchange alignment of atomic magnetic moments, obliterating ferromagnetism and transforming the material into a non-magnetic paramagnetic state. 
 
-Therefore, there is not a single kilogram of solid permanent magnet inside the Earth's core. 
+A permanent bar magnet cannot account for Earth's dominant, large-scale magnetic field.
 
-How can a planetary sphere devoid of permanent magnets sustain an immense, self-generating magnetic field across billions of years? And why has this field repeatedly collapsed, dissolved into chaotic multipoles, and <strong>completely flipped its north and south magnetic poles</strong> throughout geological history—most recently recorded in the sediments of the Chibanian GSSP in Japan?
+How can a planet sustain an immense, self-generating magnetic field over geological timescales? And why has this field repeatedly collapsed, dissolved into chaotic multipoles, and <strong>completely flipped its north and south magnetic poles</strong> throughout geological history—most recently recorded in the sediments of the Chibanian GSSP in Japan?
 
 This comprehensive treatise delves into the mathematical, fluid-mechanical, and astrophysical foundations of <strong>Geodynamo Theory</strong> (the self-excited magnetic engine of rotating conductive fluids), exploring how turbulence in a molten sea of iron thousands of kilometers beneath our feet forms the invisible shield that preserves the oceans, atmosphere, and biosphere of our world.
 
@@ -64,39 +64,37 @@ The scientific study of geomagnetism began in 1600 with the publication of the s
 ### Gilbert’s Terrella
 Rejecting ancient superstitions that compasses were drawn toward the North Star or magnetic islands in polar seas, Gilbert crafted a sphere from natural lodestone (magnetite, $\text{Fe}_3\text{O}_4$), which he termed a <strong>terrella</strong> ("little Earth"). 
 
-By tracing the dip and azimuth of tiny magnetic needles across the surface of the terrella, Gilbert demonstrated that the orientation of the needle varied with latitude in exact correspondence with navigational observations on Earth. Gilbert made the revolutionary deductive leap: <strong>the Earth itself is a gigantic spherical magnet</strong>.
+By tracing the dip and azimuth of tiny magnetic needles across the surface of the terrella, Gilbert showed that its magnetic behavior qualitatively resembled observations on Earth. This supported his argument that <strong>the Earth itself behaves like a great magnet</strong>; the analogy did not establish the composition of Earth's interior or the mechanism that generates the field. ([Historical review of geomagnetism](https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2006RG000198))
 
 ```mermaid
 flowchart LR
     subgraph GILBERT_VS_CURIE ["The Classical Magnetism Crisis"]
         direction TB
-        GILBERT["William Gilbert (1600):\nEarth is a solid lodestone magnet!"] --> PROBLEM["Crisis of Geothermal Gradient (19th Century)"]
+        GILBERT["William Gilbert (1600):\nEarth behaves as a great magnet"] --> PROBLEM["Crisis of Geothermal Gradient (19th Century)"]
         PROBLEM --> CURIE["Pierre Curie (1895):\nFerromagnetism vanishes at Curie Temperature Tc!"]
-        CURIE --> VERDICT["Iron Tc = 770°C\nMantle & Core Temp > 1500°C - 5000°C\nCONCLUSION: Earth CANNOT be a permanent magnet!"]
+        CURIE --> VERDICT["Iron Tc = 770°C\nCore heat rules out a permanent-magnet model\nOuter-core geodynamo creates the main field\nCrustal magnetization adds local anomalies"]
     end
 ```
 
 ### Pierre Curie and the Quantum Breakdown of Ferromagnetism
-Gilbert assumed that the Earth's interior was solid, cold, and composed of lodestone. Three centuries later, this static hypothesis collapsed under the scrutiny of thermodynamics and atomic physics.
+Gilbert argued that Earth behaves as a great magnet, but his terrella analogy did not identify the modern field-generation mechanism. Later knowledge of Earth's interior temperatures and structure showed that a static permanent magnet cannot explain the dominant large-scale field.
 
 In 1895, French physicist <strong>Pierre Curie</strong> published his systematic experimental studies on the magnetic properties of substances at elevated temperatures. In ferromagnetic materials, quantum mechanical exchange interactions favor the parallel alignment of unpaired electron spins in neighboring atoms, forming macroscopic <strong>magnetic domains</strong>.
 
-However, thermal energy ($k_B T$) acts as an entropic disruptor. As temperature rises toward a critical material threshold known as the <strong>Curie temperature ($T_C$)</strong>, thermal kinetic fluctuations overcome the quantum exchange coupling. At $T = T_C$, the material undergoes a second-order phase transition: the spontaneous net magnetization drops discontinuously to zero, and the material becomes purely <strong>paramagnetic</strong>.
+However, thermal energy ($k_B T$) acts as an entropic disruptor. As temperature rises toward a critical material threshold known as the <strong>Curie temperature ($T_C$)</strong>, thermal kinetic fluctuations overcome the quantum exchange coupling. At $T = T_C$, the material undergoes a second-order phase transition: the spontaneous net magnetization approaches zero continuously, and above the transition it is <strong>paramagnetic</strong> (it can still acquire magnetization in an applied field).
 
 ```
-   Curie Temperatures of Common Ferromagnetic Substances:
+   Representative Magnetic Transition Temperatures:
    - Pure Metallic Iron (Fe)    : 770 °C  (1,043 K)
    - Metallic Cobalt (Co)       : 1,115 °C (1,388 K)
    - Metallic Nickel (Ni)       : 358 °C  (631 K)
    - Magnetite (Fe3O4)          : 580 °C  (853 K)
-   - Hematite (Fe2O3)           : 675 °C  (948 K)
+   - Hematite (Fe2O3)           : about 680 °C (953 K; Néel temperature)
 ```
 
-Direct borehole measurements and seismological thermal modeling reveal that the Earth’s temperature increases at a rate of roughly $20\text{ to }30 \, \text{K/km}$ in the upper crust. At depths of merely <strong>30 to 50 kilometers</strong>, temperatures exceed $800^\circ\text{C}$ to $1,000^\circ\text{C}$, completely surpassing the Curie point of all known magnetic minerals. 
+Temperature does not increase at one uniform rate throughout the crust and mantle, so a near-surface geothermal gradient cannot simply be extrapolated to tens of kilometers depth. The depth at which rocks lose most of their magnetic ordering varies with local heat flow and mineral composition; the magnetized lithosphere is typically about 10–50 km thick. The field measured at Earth's surface is a superposition of sources: NOAA's World Magnetic Model describes the main field as contributing over 95% of surface field strength, while lithospheric magnetization produces smaller but locally significant anomalies. A synthesis of field sources gives a typical surface lithospheric signal of about 150–200 nT rms, compared with about 50,000 nT rms for the main core field; major geological anomalies can reach several thousand nT. The core dynamo therefore explains the dominant large-scale field, while crustal magnetization remains a real, measurable component. ([NOAA field-source review](https://www.ngdc.noaa.gov/IAGA/vmod/papers/PositionPaperRevised_FLowes.pdf#page=2); [NOAA World Magnetic Model](https://www.ncei.noaa.gov/products/world-magnetic-model); [GFZ lithospheric field overview](https://www.gfz.de/en/section/geomagnetism/topics/sources-of-the-earths-magnetic-field/lithospheric-field))
 
-Except for a microscopically thin crustal rind—which accounts for less than 1% of the observed geomagnetic field—<strong>more than 99% of the Earth's volume is far too hot to possess permanent magnetization</strong>.
-
-If the Earth is not a permanent magnet, the magnetic field must be actively generated by <strong>dynamic electrical currents</strong>.
+The core dynamo generates the dominant large-scale geomagnetic field; localized magnetic anomalies in the crust also contribute to what instruments measure.
 
 ---
 

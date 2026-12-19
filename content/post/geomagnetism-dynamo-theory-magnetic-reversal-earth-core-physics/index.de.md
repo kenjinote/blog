@@ -24,11 +24,11 @@ Legen Sie einen gewöhnlichen Kompass auf Ihre flache Hand, so richtet sich die 
 
 Doch betrachtet man diesen Umstand aus der Perspektive der Festkörperphysik, stößt man auf ein tiefes Paradoxon: <strong>Warum ist das Erdinnere überhaupt magnetisch?</strong>
 
-In Schulbüchern findet sich oft die schematische Zeichnung eines riesigen Stabmagneten im Zentrum der Erde. Doch mit zunehmender Tiefe steigt die Temperatur drastisch an. An der Kern-Mantel-Grenze in 2.900 Kilometern Tiefe herrschen <strong>4.000 bis 5.000 Kelvin</strong> – Temperaturen, die denen der Sonnenoberfläche gleichen.
+Schulbücher zeigen die Erde manchmal mit einem riesigen Stabmagneten im Inneren. Tatsächlich steigt die Temperatur mit der Tiefe; nahe dem Erdzentrum wird sie auf etwa <strong>5.000 bis 6.000 °C (rund 5.300 bis 6.300 K)</strong> geschätzt und liegt damit in der Größenordnung der Sonnenoberfläche. ([NASA](https://science.nasa.gov/svs/a-guide-to-cosmic-temperatures/))
 
 Alle ferromagnetischen Stoffe (wie Eisen, Nickel oder Kobalt) besitzen eine fundamentale thermische Obergrenze: die <strong>Curie-Temperatur ($T_C$)</strong>. Für reines Eisen liegt dieser Wert bei lediglich <strong>770 °C</strong>. Oberhalb dieser Schwelle zerstört die thermische Bewegung die parallele Ausrichtung der Elektronenspins vollständig; der Ferromagnetismus bricht schlagartig zusammen und geht in gewöhnlichen Paramagnetismus über. 
 
-Da bereits in wenigen Dutzend Kilometern Tiefe Temperaturen von über 1.000 °C herrschen, <strong>ist mehr als 99 % des Erdvolumens viel zu heiß, um als Dauermagnet zu existieren</strong>.
+Das Hauptfeld entsteht durch den Geodynamo im flüssigen, elektrisch leitfähigen äußeren Kern. Magnetisierte Gesteine in der Lithosphäre tragen ebenfalls zu lokalen Anomalien bei; die Tiefe, bis zu der Gesteine magnetisiert bleiben, hängt von Wärmefluss und Mineralbestand ab.
 
 Wie kann ein Planet ohne Dauermagneten seit über 3,5 Milliarden Jahren ein stabiles globales Magnetfeld aufrechterhalten? Und warum hat sich dieses Feld im Laufe der Erdgeschichte hunderte Male <strong>vollständig umgepolt</strong>?
 
@@ -57,9 +57,9 @@ flowchart TD
 
 ## 1. Das Ende des Dauermagneten: Gilbert und die Curie-Schwelle
 
-Die wissenschaftliche Erforschung des Erdmagnetismus begann im Jahr 1600 mit dem Werk *De Magnete* des englischen Arztes <strong>William Gilbert</strong>. Anhand eines kugelförmigen Magnetit-Modells („Terrella“) bewies Gilbert, dass die Erde selbst wie ein riesiger magnetischer Himmelskörper wirkt.
+Die wissenschaftliche Erforschung des Erdmagnetismus begann im Jahr 1600 mit dem Werk *De Magnete* des englischen Arztes <strong>William Gilbert</strong>. Anhand eines kugelförmigen Magnetit-Modells („Terrella“) stützte Gilbert die These, dass die Erde selbst wie ein großer Magnet wirkt.
 
-Gilbert nahm jedoch an, das Erdinnere bestehe aus massivem, kaltem Magneteisenstein. 1895 widerlegte der französische Physiker <strong>Pierre Curie</strong> diese statische Vorstellung: Oberhalb der Curie-Temperatur $T_C$ (770 °C bei Eisen) bricht die spontane Magnetisierung zusammen. Da das Erdinnere flüssig und tausende Grad heiß ist, kann das Erdmagnetfeld nicht statisch sein, sondern muss durch <strong>permanente, gewaltige elektrische Ströme</strong> im Erdkern erzeugt werden.
+Gilbert argumentierte, dass die Erde wie ein großer Magnet wirkt; seine Terrella-Analogie bestimmte jedoch weder den inneren Aufbau der Erde noch den Entstehungsmechanismus des Feldes. 1895 zeigte der französische Physiker <strong>Pierre Curie</strong>, dass oberhalb der Curie-Temperatur $T_C$ (770 °C bei Eisen) die spontane Magnetisierung verschwindet. Der flüssige äußere Kern ist Tausende Grad heiß und elektrisch leitfähig; dort erzeugt die Bewegung des Metalls das Hauptfeld durch den Geodynamo. Magnetisierte Gesteine der Lithosphäre tragen ebenfalls lokale Anteile zum beobachteten Feld bei.
 
 ---
 

@@ -24,11 +24,11 @@ Letakkan kompas di telapak tangan Anda, dan jarum magnetnya akan berayun stabil 
 
 Namun, ditinjau dari fisika benda terkondensasi, sebuah paradoks besar muncul: <strong>mengapa bagian dalam Bumi bisa bersifat magnetis?</strong>
 
-Buku pelajaran sekolah kerap menggambarkan batang magnet permanen raksasa di dalam Bumi. Namun pada kenyataannya, temperatur meningkat tajam seiring kedalaman: di batas inti Bumi pada kedalaman 2.900 kilometer, suhunya mencapai <strong>4.000 hingga 5.000 Kelvin</strong>, sebanding dengan panas permukaan Matahari.
+Buku pelajaran kadang menggambarkan sebuah magnet batang raksasa di dalam Bumi. Kenyataannya, suhu meningkat seiring kedalaman dan diperkirakan mencapai sekitar <strong>5.000–6.000 °C (sekitar 5.300–6.300 K) di dekat pusat Bumi</strong>, sebanding dengan suhu permukaan Matahari. ([NASA](https://science.nasa.gov/svs/a-guide-to-cosmic-temperatures/))
 
 Semua material feromagnetik memiliki batas suhu mutlak yang disebut <strong>titik Curie ($T_C$)</strong>. Untuk besi murni, batas ini hanya <strong>770 °C</strong>. Di atas temperatur ini, agitasi termal menghancurkan penataan paralel spin elektron, melenyapkan feromagnetisme seketika dan mengubah logam menjadi paramagnetik biasa.
 
-Karena suhu sudah melampaui 1.000 °C pada kedalaman puluhan kilometer saja, <strong>lebih dari 99% volume Bumi terlalu panas untuk memuat magnet permanen</strong>.
+Medan utama Bumi dihasilkan oleh geodinamo dalam inti luar yang cair dan menghantarkan listrik. Batuan bermagnet di litosfer juga menimbulkan anomali lokal; kedalaman tempat batuan masih dapat mempertahankan magnetisasinya bergantung pada aliran panas dan komposisi mineral setempat.
 
 Bagaimana planet kita menghasilkan medan magnet global yang bertahan selama lebih dari 3,5 miliar tahun? Dan mengapa kutub magnet Bumi telah <strong>berbalik arah ratusan kali</strong> sepanjang sejarah geologi?
 
@@ -57,9 +57,9 @@ flowchart TD
 
 ## 1. Runtuhnya Model Magnet Permanen: Gilbert dan Titik Curie
 
-Kajian ilmiah geomagnetisme bermula pada tahun 1600 lewat buku *De Magnete* karya dokter Inggris <strong>William Gilbert</strong>. Melalui model bola magnetit (*terrella*), Gilbert membuktikan bahwa Bumi itu sendiri berperilaku seperti bola magnet.
+Kajian ilmiah geomagnetisme bermula pada tahun 1600 lewat buku *De Magnete* karya dokter Inggris <strong>William Gilbert</strong>. Melalui model bola magnetit (*terrella*), Gilbert mendukung gagasan bahwa Bumi sendiri berperilaku seperti sebuah magnet besar.
 
-Namun pada tahun 1895, <strong>Pierre Curie</strong> menemukan bahwa di atas $T_C$ (770 °C untuk besi), magnetisme spontan musnah total. Medan magnet Bumi bukanlah berasal dari batuan beku yang dingin, melainkan digerakkan oleh <strong>arus listrik fluida berskala masif di inti Bumi</strong>.
+Pada 1895, <strong>Pierre Curie</strong> menunjukkan bahwa magnetisasi spontan besi menghilang di atas $T_C$ (770 °C). Medan utama dihasilkan oleh gerak logam penghantar dalam inti luar; batuan kerak yang bermagnet juga menyumbang anomali lokal.
 
 ---
 
