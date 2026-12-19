@@ -21,21 +21,33 @@ tags:
 Microsoft est une entreprise technologique qui propose des produits et services comme Windows, Office, Azure et Xbox. Depuis sa création, elle a étendu ses activités des logiciels pour PC aux services cloud, aux jeux vidéo et à l’IA. Cet article retrace quelques étapes importantes de cette évolution.
 
 ## 1. Fondation et débuts du PC : de l’interpréteur BASIC à MS-DOS
+
 L’histoire de Microsoft commence en 1975 avec deux jeunes programmeurs, Bill Gates et Paul Allen. Fascinés par l’arrivée de l’Altair 8800, un kit informatique conçu par MITS et l’un des premiers kits d’ordinateur personnel de son genre, ils créent un interpréteur BASIC pour cette machine. Ce logiciel traduit les programmes écrits par des personnes en instructions compréhensibles par l’ordinateur. Il devient le premier produit de Microsoft et marque une étape historique : il démontre que le logiciel peut constituer une activité indépendante du matériel.
+
 En 1980, IBM demande à Microsoft de fournir un système d’exploitation pour l’IBM PC. Microsoft n’en possédait pas encore et a d’abord obtenu une licence de 86-DOS auprès de Seattle Computer Products (SCP), puis travaillé avec IBM à son adaptation pour le PC. En 1981, Microsoft a acquis l’ensemble des droits sur 86-DOS. L’IBM PC était livré avec PC DOS, tandis que Microsoft concédait MS-DOS sous licence aux autres fabricants de PC.
+
 L’accord conclu avec IBM permettait à Microsoft de concéder DOS sous licence à d’autres fabricants. Des entreprises comme Compaq ont ainsi pu proposer des ordinateurs compatibles IBM PC utilisant MS-DOS. Ce modèle de licence a contribué à la diffusion de MS-DOS sur les PC.
 
 ## 2. La domination de Windows et du bureau : âge d’or et épreuves antitrust
+
 Après le succès de MS-DOS, Microsoft devient un géant du secteur et se lance dans le développement de l’interface graphique (GUI), sa prochaine grande innovation. Le passage d’une interface en ligne de commande, où l’on saisit des commandes au clavier, à une GUI, qui permet de manipuler intuitivement des icônes à la souris, paraît inévitable.
+
 Microsoft lance le premier Windows, Windows 1.0, en 1985. Au départ, le système est lent et moins abouti que le Macintosh d’Apple. Mais les améliorations successives accélèrent son adoption avec Windows 3.0 en 1990, puis Windows 3.1.
+
 Lancé en 1995, Windows 95 intégrait le menu Démarrer et la barre des tâches. Par la suite, Microsoft a distribué Internet Explorer (IE) avec Windows ; l’inclusion et l’intégration du navigateur sont devenues des questions de concurrence.
+
 Aux États-Unis, le ministère de la Justice et d’autres plaignants ont poursuivi Microsoft en 1998. Le jugement de première instance de 2000 prévoyait notamment le démantèlement de l’entreprise, mais en 2001 la cour d’appel a confirmé certains constats de responsabilité, en a renvoyé d’autres et annulé la mesure de démantèlement. Après le renvoi, le ministère a indiqué qu’il ne demanderait pas ce démantèlement ; le jugement définitif de 2002 portait surtout sur des obligations de conduite. La procédure de la Commission européenne était distincte : en 2009, elle a accepté les engagements de Microsoft visant à offrir aux utilisateurs de Windows un choix de navigateur.
 
 ## 3. La « décennie perdue » et le retard dans l’ère mobile : le dilemme de l’innovateur
+
 En 2000, Bill Gates cède son poste de PDG à son proche collaborateur Steve Ballmer. Sous la direction commerciale énergique de Ballmer, Windows XP, lancé en 2001, devient un immense succès grâce à sa stabilité et à sa simplicité d’utilisation. Le chiffre d’affaires et les bénéfices continuent également de croître grâce aux serveurs d’entreprise, notamment Windows Server et SQL Server, ainsi qu’au lancement de la console Xbox.
+
 Pourtant, de la fin des années 2000 au début des années 2010, une grande partie de l’industrie technologique considère que Microsoft traverse une période de stagnation de l’innovation, surnommée sa « décennie perdue ». La principale raison est son retard face à un changement de paradigme majeur : le centre de gravité technologique passe du « PC posé sur le bureau » aux smartphones et tablettes que l’on tient dans la main.
+
 Apple a présenté l’iPhone en 2007. Google et l’Open Handset Alliance ont annoncé Android en novembre de la même année, puis le code source de la plateforme a été publié en octobre 2008. Microsoft a poursuivi avec Windows Phone après Windows Mobile et a finalisé en avril 2014 l’acquisition de la quasi-totalité des activités Devices and Services de Nokia. En juillet 2015, Microsoft a annoncé une dépréciation d’environ 7,6 milliards de dollars liée aux actifs de cette acquisition et la suppression prévue de jusqu’à 7 800 postes, principalement dans son activité téléphonique.
+
 Windows Vista a été proposé aux clients disposant de licences en volume en novembre 2006, puis au grand public en janvier 2007. Windows 8 est arrivé en octobre 2012 avec une interface repensée pour les PC et les tablettes.
+
 ## 4. Satya Nadella devient PDG et Microsoft change de cap
 
 Microsoft a nommé Satya Nadella PDG en février 2014. Il dirigeait auparavant le groupe Cloud and Enterprise. Nadella a décrit une orientation « mobile d’abord, cloud d’abord » ; Microsoft a développé ses services cloud, ses applications pour plusieurs appareils et ses outils destinés aux développeurs.
@@ -59,10 +71,12 @@ Microsoft classe la mentalité de croissance parmi ses attributs culturels et di
 ## 5. Microsoft et OpenAI : partenariat et produits Copilot
 
 L’un des tournants de la stratégie IA de Microsoft a été son partenariat avec OpenAI. En juillet 2019, Microsoft a annoncé un investissement d’un milliard de dollars et un accord pluriannuel pour développer des technologies de supercalcul IA sur Azure. Selon l’accord initial, Azure était le fournisseur exclusif de cloud computing d’OpenAI.
-Les deux entreprises ont ensuite modifié les conditions de leur accord. L’amendement d’avril 2026 maintient Microsoft comme principal partenaire cloud d’OpenAI, avec une mise à disposition initiale des produits sur Azure, sauf si Microsoft ne peut pas fournir les capacités nécessaires et choisit de ne pas le faire ; OpenAI peut proposer tous ses produits sur d’autres clouds. La licence de Microsoft sur la propriété intellectuelle des modèles et produits d’OpenAI a été prolongée jusqu’en 2032, mais elle n’est plus exclusive.
-Après la sortie de ChatGPT par OpenAI en novembre 2022, Microsoft a intégré progressivement des fonctions d’IA générative à plusieurs produits. En février 2023, l’entreprise a proposé en aperçu Edge et le [moteur de recherche Bing](/fr/p/how-search-engines-work/) avec un chat IA ; en novembre, Bing Chat a pris le nom de Microsoft Copilot. Microsoft 365 Copilot a été mis à la disposition générale des clients professionnels en novembre 2023, et Microsoft Security Copilot a été annoncé en mars de la même année. GitHub Copilot est un produit de programmation distinct, dont l’aperçu technique a commencé en 2021.
-En mai 2024, Microsoft a annoncé Copilot+ PC, une catégorie d’ordinateurs Windows conçue pour les tâches d’IA et équipée d’une unité de traitement neuronal (NPU). Les premiers appareils annoncés avaient des NPU d’au moins 40 TOPS et ont été commercialisés en juin 2024.
 
+Les deux entreprises ont ensuite modifié les conditions de leur accord. L’amendement d’avril 2026 maintient Microsoft comme principal partenaire cloud d’OpenAI, avec une mise à disposition initiale des produits sur Azure, sauf si Microsoft ne peut pas fournir les capacités nécessaires et choisit de ne pas le faire ; OpenAI peut proposer tous ses produits sur d’autres clouds. La licence de Microsoft sur la propriété intellectuelle des modèles et produits d’OpenAI a été prolongée jusqu’en 2032, mais elle n’est plus exclusive.
+
+Après la sortie de ChatGPT par OpenAI en novembre 2022, Microsoft a intégré progressivement des fonctions d’IA générative à plusieurs produits. En février 2023, l’entreprise a proposé en aperçu Edge et le [moteur de recherche Bing](/fr/p/how-search-engines-work/) avec un chat IA ; en novembre, Bing Chat a pris le nom de Microsoft Copilot. Microsoft 365 Copilot a été mis à la disposition générale des clients professionnels en novembre 2023, et Microsoft Security Copilot a été annoncé en mars de la même année. GitHub Copilot est un produit de programmation distinct, dont l’aperçu technique a commencé en 2021.
+
+En mai 2024, Microsoft a annoncé Copilot+ PC, une catégorie d’ordinateurs Windows conçue pour les tâches d’IA et équipée d’une unité de traitement neuronal (NPU). Les premiers appareils annoncés avaient des NPU d’au moins 40 TOPS et ont été commercialisés en juin 2024.
 
 ## 6. Conclusion
 L’histoire de Microsoft montre l’évolution de ses produits et activités, des logiciels pour PC aux services cloud, aux jeux vidéo et à l’IA. Chaque domaine a connu des résultats et des défis différents ; cette histoire ne se résume donc pas à un récit simple de réussite.

@@ -32608,133 +32608,133 @@
       "source": "post/history-of-microsoft/index.md",
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
-      "sourceHash": "6e0f772f9f5e5cd2b49cac0fbe74d72efdc451ec93615af3cf52691f572bd884",
-      "translationHash": "df9db2238fa424661a274891a07c246bbe7b303feb1789f878dc66b06a6a3f11",
+      "sourceHash": "ca0cf7feae98b531b12507874b27cb65871d3e8a5adab449b0a3c9a17edc0d4b",
+      "translationHash": "0db7dc9b6051b2728e2fb816abbe322cdbd47fa4d83f5ee68f45d85f4a0e0694",
       "reviewKind": "ai",
       "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/history-of-microsoft/review.json",
-      "evidenceHash": "09bcd902833b9eb287527b306d3009330ea6a38b9ad620704d235216cd71dd55"
+      "evidenceHash": "426f48d210437ae72ef22292993bb7decaa57da999c807324bd523d8d0ea2fc0"
     },
     "post/history-of-microsoft/index.es.md": {
       "source": "post/history-of-microsoft/index.md",
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
-      "sourceHash": "6e0f772f9f5e5cd2b49cac0fbe74d72efdc451ec93615af3cf52691f572bd884",
-      "translationHash": "8468b0ca6533639b0147cb90c60582e8b4c20bbf616ba6c5b70efdb4986e64c9",
+      "sourceHash": "ca0cf7feae98b531b12507874b27cb65871d3e8a5adab449b0a3c9a17edc0d4b",
+      "translationHash": "4c20bb6785032db0f326be93f79e3f928803dd8e219cf6b48a45385aab7b81d4",
       "reviewKind": "ai",
       "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/history-of-microsoft/review.json",
-      "evidenceHash": "36dee4c6c5081c42b36a6f3619113d2c0f7c45206f7b05c5033284d973f6f428"
+      "evidenceHash": "64686f9016f49479f63572d18c3f56b200da82763d9fe32302051386b4e6bb4d"
     },
     "post/history-of-microsoft/index.fr.md": {
       "source": "post/history-of-microsoft/index.md",
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
-      "sourceHash": "6e0f772f9f5e5cd2b49cac0fbe74d72efdc451ec93615af3cf52691f572bd884",
-      "translationHash": "8b3f56fdfdb8e83999b2c3ceecfde80fd60db3fb745c66579467ac9f60964838",
+      "sourceHash": "ca0cf7feae98b531b12507874b27cb65871d3e8a5adab449b0a3c9a17edc0d4b",
+      "translationHash": "9cbca2909b717e21edb418dbaaca665be9f4fa290db0e8d4bb41e6d59f7386e8",
       "reviewKind": "ai",
       "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/history-of-microsoft/review.json",
-      "evidenceHash": "e4b24e10ecc1725518dda72c4f70a5ee94844c1d5162ef024d6465e7fac38329"
+      "evidenceHash": "e04f6f3eff6f5184a4920e007e3587c8441ac8427a6ec30b0b4462769a0f4746"
     },
     "post/history-of-microsoft/index.de.md": {
       "source": "post/history-of-microsoft/index.md",
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
-      "sourceHash": "6e0f772f9f5e5cd2b49cac0fbe74d72efdc451ec93615af3cf52691f572bd884",
-      "translationHash": "f02feda8caf4c3c45cfbbef8e2b22ead1f18166448f76db79cc3afb1a33b77ff",
+      "sourceHash": "ca0cf7feae98b531b12507874b27cb65871d3e8a5adab449b0a3c9a17edc0d4b",
+      "translationHash": "5f567fbc4176b1de2e4f6f3e673207fa1fb1c0bea4dccb41c8f9a626edfbc81b",
       "reviewKind": "ai",
       "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/history-of-microsoft/review.json",
-      "evidenceHash": "dfca8c988ed5a56a01d9b7a092ae3695da9e986c43247b20d55f74d53cee8151"
+      "evidenceHash": "b935fbba712c2d31adb8ff3c40e1d0b2493189007b073ac389063a80335ad21d"
     },
     "post/history-of-microsoft/index.pt.md": {
       "source": "post/history-of-microsoft/index.md",
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
-      "sourceHash": "6e0f772f9f5e5cd2b49cac0fbe74d72efdc451ec93615af3cf52691f572bd884",
-      "translationHash": "d5870a7bc4691f88d1c230060c445b4ce186e14eea6a6fe053a072a1416a6116",
+      "sourceHash": "ca0cf7feae98b531b12507874b27cb65871d3e8a5adab449b0a3c9a17edc0d4b",
+      "translationHash": "fe4bbce58ee0ba4e48164ba9f5179c577c197cebecccbd470575fd30e06746e2",
       "reviewKind": "ai",
       "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/history-of-microsoft/review.json",
-      "evidenceHash": "c70c64cc6b710f110f8211464270dada14bb0358b1ab729cd44bebfc0f8fab91"
+      "evidenceHash": "aaddeb7b171e0b40447105d95f0cb649492a2d5f7a5d61c5be139df297aeeecf"
     },
     "post/history-of-microsoft/index.ru.md": {
       "source": "post/history-of-microsoft/index.md",
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
-      "sourceHash": "6e0f772f9f5e5cd2b49cac0fbe74d72efdc451ec93615af3cf52691f572bd884",
-      "translationHash": "0b8613e202fb6f811accf24a4be3e2cf99e5079c3976a011e7b69097bba9cf5e",
+      "sourceHash": "ca0cf7feae98b531b12507874b27cb65871d3e8a5adab449b0a3c9a17edc0d4b",
+      "translationHash": "c42524c40aea7bd2f623af02f4a9f22f81a762663a8ef3a2893843f8baad944a",
       "reviewKind": "ai",
       "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/history-of-microsoft/review.json",
-      "evidenceHash": "f801e83ecc77332a114a4920a9abbac8f546c3c499d7486f2701c2e028d6e3d0"
+      "evidenceHash": "faf945ad30aa147b36330e6834822651892a2470129552dcd08f3194a870df0c"
     },
     "post/history-of-microsoft/index.id.md": {
       "source": "post/history-of-microsoft/index.md",
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
-      "sourceHash": "6e0f772f9f5e5cd2b49cac0fbe74d72efdc451ec93615af3cf52691f572bd884",
-      "translationHash": "63e3431ef2303be489621687314cc514e2896c9bf2232c7c8f70693362753c72",
+      "sourceHash": "ca0cf7feae98b531b12507874b27cb65871d3e8a5adab449b0a3c9a17edc0d4b",
+      "translationHash": "79c880dc1ee72671de88076418cdd86b40538ddccb0d3da36a21ab145c6b959d",
       "reviewKind": "ai",
       "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/history-of-microsoft/review.json",
-      "evidenceHash": "74472da5dc36c6c59760911482eb6571247c6f898573fdbbcf993e54bd1bdcb6"
+      "evidenceHash": "8ec5bbc6f683b50ba7bf91ac0e78653a192ec7d5b25a52fe769729d932cc18fe"
     },
     "post/history-of-microsoft/index.hi.md": {
       "source": "post/history-of-microsoft/index.md",
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
-      "sourceHash": "6e0f772f9f5e5cd2b49cac0fbe74d72efdc451ec93615af3cf52691f572bd884",
-      "translationHash": "146496d7fe8b61c66c0a9652718e9f25358008706eb3d4212337e1926ecde838",
+      "sourceHash": "ca0cf7feae98b531b12507874b27cb65871d3e8a5adab449b0a3c9a17edc0d4b",
+      "translationHash": "58f72f80bd0bfa0187da4811ab81aae7dae15e026770b78589ad152f6eba685f",
       "reviewKind": "ai",
       "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/history-of-microsoft/review.json",
-      "evidenceHash": "2d9275acb35439329cfc59798d04e47dabdf34f0bc7c7c162c863641d4058efb"
+      "evidenceHash": "fb874e9e84a001521f6aad29718ff5d9a5d8fb35329bee4487c5ed6839cb1722"
     },
     "post/history-of-microsoft/index.ar.md": {
       "source": "post/history-of-microsoft/index.md",
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
-      "sourceHash": "6e0f772f9f5e5cd2b49cac0fbe74d72efdc451ec93615af3cf52691f572bd884",
-      "translationHash": "d10069040b980bde087decd7f6806c8d1daf259b5610f9107fb137c15b65b104",
+      "sourceHash": "ca0cf7feae98b531b12507874b27cb65871d3e8a5adab449b0a3c9a17edc0d4b",
+      "translationHash": "7ee69fc32ca65a78d065b5791861af497e2e288c879f0a8243e1768e70d29d04",
       "reviewKind": "ai",
       "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/history-of-microsoft/review.json",
-      "evidenceHash": "caae6b17b5509d13708ffb2fae1f43684bf7aabfaf744eed5c1884cab02b44e9"
+      "evidenceHash": "45a77c3a03bcd4fd0ec64879e3d96a501a65a3066c6ce1bf68f6278495181456"
     },
     "post/history-of-microsoft/index.ko.md": {
       "source": "post/history-of-microsoft/index.md",
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
-      "sourceHash": "6e0f772f9f5e5cd2b49cac0fbe74d72efdc451ec93615af3cf52691f572bd884",
-      "translationHash": "4425a428115b31ca2393018c32311949887e9b4af4ae29805191b2a8c590220a",
+      "sourceHash": "ca0cf7feae98b531b12507874b27cb65871d3e8a5adab449b0a3c9a17edc0d4b",
+      "translationHash": "80874c830c17d83d78ed2acd872828f35ec3f06d213f64b05df449898cfee395",
       "reviewKind": "ai",
       "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/history-of-microsoft/review.json",
-      "evidenceHash": "a5cf0a6b42d8b87a2b8a830845ac172426f4f8daeef32b4d19672c180c388545"
+      "evidenceHash": "94a711e8644e11a107a529ef1b727b8335c396b06c9d4cc129d8f8c478b52b4b"
     },
     "post/history-of-microsoft/index.zh-cn.md": {
       "source": "post/history-of-microsoft/index.md",
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
-      "sourceHash": "6e0f772f9f5e5cd2b49cac0fbe74d72efdc451ec93615af3cf52691f572bd884",
-      "translationHash": "29534b08f1b7439955c12db3b50e62b048b53e548bb332ee3cb8e51d0d01ab07",
+      "sourceHash": "ca0cf7feae98b531b12507874b27cb65871d3e8a5adab449b0a3c9a17edc0d4b",
+      "translationHash": "475d69fe74fffdfccc86350580166ed46ed176b849bc840e913735270a605ddc",
       "reviewKind": "ai",
       "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/history-of-microsoft/review.json",
-      "evidenceHash": "53e90d8613deb50cad176b110b8a4ec9d7dc61c1831252cd3e1ebdd549e03efd"
+      "evidenceHash": "05e4e2c684a8aed70e7b1f5254d78069b6e5a48a22d23470647ed5a78c3193d6"
     },
     "post/history-of-microsoft/index.zh-tw.md": {
       "source": "post/history-of-microsoft/index.md",
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
-      "sourceHash": "6e0f772f9f5e5cd2b49cac0fbe74d72efdc451ec93615af3cf52691f572bd884",
-      "translationHash": "80d4100d7746d6289ccf7b615803002495acc0a6cf266f3f5c94b8be3c098a82",
+      "sourceHash": "ca0cf7feae98b531b12507874b27cb65871d3e8a5adab449b0a3c9a17edc0d4b",
+      "translationHash": "2d46cf455a0fed43fa7ee312d86d185e462448dcef6cb4a1dd609d5f16fb1e9b",
       "reviewKind": "ai",
       "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/history-of-microsoft/review.json",
-      "evidenceHash": "f00f31d59e91821c353204983e6e00c1f649a0ff7316eef2ae3350fcb142da15"
+      "evidenceHash": "0d88b8a2de60984328aec019deffa37c812a2aa94fb5a600e4e5b746b6b2dc7e"
     },
     "post/history-of-google/index.en.md": {
       "source": "post/history-of-google/index.md",
