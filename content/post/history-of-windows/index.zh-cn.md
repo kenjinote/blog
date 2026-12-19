@@ -18,9 +18,9 @@ Windows在个人计算机发展史上发挥了重要作用，如今被世界各�
 
 ## 1. 早期：MS-DOS与Windows的诞生
 
-要理解Windows，先要了解MS-DOS。20世纪80年代初，人们通常通过键盘输入命令，并使用字符用户界面（CUI）操作个人电脑。Microsoft为IBM PC开发了MS-DOS，随后它成为PC市场的主导平台之一。
+要理解Windows，先要了解MS-DOS。20世纪80年代初，人们通常通过键盘输入命令，并使用字符用户界面（CUI）操作个人电脑。IBM请Microsoft为IBM PC提供操作系统。Microsoft取得了Seattle Computer Products开发的86-DOS许可，并与IBM合作将其调整为PC DOS 1.0。此后，Microsoft获得该操作系统的权利，并以MS-DOS之名授权给IBM兼容PC厂商。随着这类电脑普及，MS-DOS成为广泛使用的PC操作系统。
 
-1984年Apple发布Macintosh，展示了用鼠标操作图形用户界面（GUI）的潜力。Microsoft也因此需要提供类似的体验。
+Apple Lisa（1983年）和Macintosh（1984年）展示了在个人电脑上使用鼠标和图形界面的潜力。不过，Microsoft早在1983年就已宣布Windows，因此围绕图形界面的竞争早于Macintosh上市。
 
 ### Windows 1.0（1985年）
 
@@ -70,11 +70,11 @@ Windows 95大获成功后，Microsoft并行开发两条产品线：面向消费�
 
 Windows 98在Windows 95基础上扩大了USB支持，并通过Active Desktop等功能加强了与互联网的整合。Windows Me（Millennium Edition）则加入系统还原和增强型媒体播放器等家庭用户功能。
 
-9x系列保留了对MS-DOS的兼容性，在资源管理和内核设计方面存在局限，因此容易出现系统不稳定、崩溃和蓝屏等问题。
+9x系列延续了对既有软件的兼容性，包括MS-DOS和16位Windows代码。Windows 95比Windows 3.1更稳定，但16位应用仍共享同一地址空间并采用协作式多任务；32位应用则拥有独立地址空间并采用抢占式调度。应用或驱动程序故障可能影响整个系统，因此稳定性仍是一个挑战。
 
 ### Windows NT的发展
 
-1993年发布的Windows NT（New Technology）采用了完全不同的设计。Microsoft聘请参与DEC VMS设计的工程师David Cutler，负责开发新的操作系统内核。
+1993年发布的Windows NT（New Technology）采用了不同于9x系列的设计。Microsoft聘请参与DEC VMS开发的David Cutler，负责领导一种新型、可移植操作系统的开发。这项工作最终形成了Windows NT。
 
 NT面向高要求的工作负载，具有32位架构、内存保护、安全功能和多处理器支持。早期的硬件要求较高，不太适合家用PC。后来Windows NT 4.0采用了类似Windows 95的界面，Windows 2000则进一步提升了平台的稳定性和功能。NT由此成为企业客户端和服务器操作系统中的可靠选择。
 

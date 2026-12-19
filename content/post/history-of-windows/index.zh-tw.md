@@ -18,9 +18,9 @@ Windows 在個人電腦發展史上扮演重要角色。如今世界各地的人
 
 ## 1. 初期：MS-DOS 與 Windows 的誕生
 
-要了解 Windows，得先從 MS-DOS 談起。1980 年代初期，人們通常透過鍵盤輸入命令，以字元介面（CUI）操作個人電腦。Microsoft 為 IBM PC 開發 MS-DOS，這套系統後來成為 PC 市場的主要平台。
+要了解 Windows，得先從 MS-DOS 談起。1980 年代初期，人們通常透過鍵盤輸入命令，以字元介面（CUI）操作個人電腦。IBM 請 Microsoft 為 IBM PC 提供作業系統。Microsoft 取得 Seattle Computer Products 開發的 86-DOS 授權，並與 IBM 合作將其調整為 PC DOS 1.0。之後 Microsoft 取得該作業系統的權利，並以 MS-DOS 之名授權給 IBM 相容 PC 製造商。隨著這類電腦普及，MS-DOS 成為廣泛使用的 PC 作業系統。
 
-Apple 在 1984 年推出 Macintosh，展示了以滑鼠操作圖形使用者介面（GUI）的潛力。Microsoft 因此也需要提供相似的使用方式。
+Apple Lisa（1983 年）與 Macintosh（1984 年）展現了在個人電腦上使用滑鼠與圖形介面的可能性。不過，Microsoft 早在 1983 年就已宣布 Windows，因此圖形介面的競爭早於 Macintosh 上市。
 
 ### Windows 1.0（1985 年）
 
@@ -70,11 +70,11 @@ Windows 95 大獲成功後，Microsoft 同時開發兩個產品系列：面向�
 
 Windows 98 延續 Windows 95，擴大 USB 支援並加強網際網路整合，例如加入 Active Desktop。Windows Me（Millennium Edition）則增添系統還原與改良版媒體播放器等家庭使用者功能。
 
-9x 系列保留 MS-DOS 相容性，在資源管理與核心設計上有其限制，因此容易不穩定，當機和藍色畫面都是常見問題。
+9x 系列延續了對既有軟體的相容性，包括 MS-DOS 與 16 位元 Windows 程式碼。Windows 95 比 Windows 3.1 穩定，但 16 位元應用程式仍共用同一個位址空間並採用合作式多工；32 位元應用程式則有各自的位址空間，並採用先佔式排程。應用程式或驅動程式的錯誤可能影響整個系統，因此穩定性仍是挑戰。
 
 ### Windows NT 的發展
 
-1993 年推出的 Windows NT（New Technology）採取不同的設計。Microsoft 聘請參與 DEC VMS 設計的工程師 David Cutler，領導新作業系統核心的開發。
+1993 年推出的 Windows NT（New Technology）採取不同於 9x 系列的設計。Microsoft 聘請參與 DEC VMS 開發的 David Cutler，領導新型、可移植作業系統的開發。Windows NT 便由這項工作發展而來。
 
 NT 為高負載工作而設計，具備 32 位元架構、記憶體保護、安全功能與多處理器支援。初期硬體需求對家用 PC 而言偏高。後來 Windows NT 4.0 採用近似 Windows 95 的介面，Windows 2000 則進一步提升穩定性與功能。NT 因此成為企業用戶端與伺服器作業系統中的可靠選擇。
 

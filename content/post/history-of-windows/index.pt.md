@@ -18,9 +18,9 @@ O Windows teve um papel decisivo na história da computação pessoal. É usado 
 
 ## 1. Os primeiros tempos: MS-DOS e o nascimento do Windows
 
-Para entender o Windows, é importante começar pelo MS-DOS. No início dos anos 1980, as pessoas normalmente operavam computadores pessoais digitando comandos pelo teclado em uma interface de caracteres (CUI). A Microsoft desenvolveu o MS-DOS para os IBM PC, e o sistema se tornou uma plataforma dominante no mercado de computadores pessoais.
+Para entender o Windows, é importante começar pelo MS-DOS. No início dos anos 1980, as pessoas normalmente operavam computadores pessoais digitando comandos pelo teclado em uma interface de caracteres (CUI). A IBM pediu à Microsoft que fornecesse um sistema operacional para o IBM PC. A Microsoft licenciou o 86-DOS, desenvolvido pela Seattle Computer Products, e trabalhou com a IBM para adaptá-lo como PC DOS 1.0. Mais tarde, a Microsoft adquiriu os direitos do sistema e o licenciou como MS-DOS para fabricantes de PCs compatíveis com IBM. Com a expansão desses computadores, o MS-DOS tornou-se um sistema operacional amplamente usado em PCs.
 
-Depois que a Apple lançou o Macintosh em 1984 e demonstrou o potencial de uma interface gráfica (GUI) controlada pelo mouse, a Microsoft também precisou oferecer uma experiência semelhante.
+O Apple Lisa (1983) e o Macintosh (1984) demonstraram o potencial das interfaces gráficas controladas por mouse nos computadores pessoais. A Microsoft já havia anunciado o Windows em 1983; portanto, a disputa em torno das interfaces gráficas começou antes de o Macintosh chegar ao mercado.
 
 ### Windows 1.0 (1985)
 
@@ -70,11 +70,11 @@ Depois do sucesso do Windows 95, a Microsoft desenvolveu duas famílias em paral
 
 O Windows 98 ampliou o Windows 95 com suporte mais abrangente a USB e maior integração com a internet, incluindo recursos como Active Desktop. O Windows Me (Millennium Edition) adicionou funções para usuários domésticos, como Restauração do Sistema e um reprodutor de mídia aprimorado.
 
-A família 9x manteve compatibilidade com MS-DOS e tinha limitações de gerenciamento de recursos e de projeto do kernel. Por isso, podia ser instável, com travamentos e telas azuis entre os problemas conhecidos.
+A linha 9x manteve a compatibilidade com softwares existentes, incluindo MS-DOS e código do Windows de 16 bits. O Windows 95 melhorou a estabilidade em relação ao Windows 3.1, mas os aplicativos de 16 bits ainda compartilhavam o mesmo espaço de endereçamento e usavam multitarefa cooperativa; já os aplicativos de 32 bits tinham espaços separados e escalonamento preemptivo. Falhas em aplicativos ou drivers podiam afetar todo o sistema, por isso a estabilidade continuou sendo um desafio.
 
 ### A evolução do Windows NT
 
-O Windows NT (New Technology), lançado em 1993, seguia um projeto diferente. A Microsoft contratou David Cutler, engenheiro que participou do projeto do VMS da DEC, para liderar o desenvolvimento de um novo kernel.
+O Windows NT (New Technology), lançado em 1993, seguia um projeto diferente da linha 9x. A Microsoft contratou David Cutler, que havia trabalhado no VMS da DEC, para liderar o desenvolvimento de um novo sistema operacional portátil. Esse trabalho deu origem ao Windows NT.
 
 O NT foi projetado para cargas de trabalho exigentes, com arquitetura de 32 bits, proteção de memória, recursos de segurança e suporte a multiprocessadores. Seus requisitos de hardware inicialmente o tornavam menos adequado a PCs domésticos. O Windows NT 4.0 adotou depois uma interface semelhante à do Windows 95, e o Windows 2000 avançou em estabilidade e recursos. O NT conquistou reputação como sistema para estações e servidores empresariais.
 

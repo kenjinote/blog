@@ -18,9 +18,9 @@ Windows berperan besar dalam sejarah komputasi pribadi. Sistem ini digunakan di 
 
 ## 1. Masa awal: MS-DOS dan lahirnya Windows
 
-Untuk memahami Windows, kita perlu memulai dari MS-DOS. Pada awal 1980-an, komputer pribadi biasanya dioperasikan dengan mengetikkan perintah melalui papan ketik dan antarmuka berbasis karakter (CUI). Microsoft mengembangkan MS-DOS untuk IBM PC, dan sistem ini menjadi platform dominan di pasar PC.
+Untuk memahami Windows, kita perlu memulai dari MS-DOS. Pada awal 1980-an, komputer pribadi biasanya dioperasikan dengan mengetikkan perintah melalui papan ketik dan antarmuka berbasis karakter (CUI). IBM meminta Microsoft menyediakan sistem operasi untuk IBM PC. Microsoft melisensikan 86-DOS, yang dikembangkan oleh Seattle Computer Products, lalu bekerja sama dengan IBM untuk mengadaptasinya menjadi PC DOS 1.0. Microsoft kemudian memperoleh hak atas sistem operasi itu dan melisensikannya kepada pembuat PC kompatibel IBM dengan nama MS-DOS. Seiring meluasnya PC tersebut, MS-DOS menjadi sistem operasi PC yang banyak digunakan.
 
-Setelah Apple memperkenalkan Macintosh pada 1984 dan menunjukkan potensi antarmuka pengguna grafis (GUI) yang dikendalikan dengan tetikus, Microsoft pun perlu menawarkan cara penggunaan serupa.
+Apple Lisa (1983) dan Macintosh (1984) menunjukkan potensi antarmuka grafis yang dikendalikan dengan tetikus pada komputer pribadi. Microsoft telah mengumumkan Windows pada 1983, sehingga persaingan antarmuka grafis dimulai sebelum Macintosh dipasarkan.
 
 ### Windows 1.0 (1985)
 
@@ -70,11 +70,11 @@ Setelah Windows 95 sukses, Microsoft mengembangkan dua keluarga secara bersamaan
 
 Windows 98 menyempurnakan Windows 95 dengan dukungan USB yang lebih luas dan integrasi internet yang lebih erat, termasuk Active Desktop. Windows Me (Millennium Edition) menambahkan fitur untuk pengguna rumahan, seperti System Restore dan pemutar media yang lebih baik.
 
-Keluarga 9x tetap kompatibel dengan MS-DOS dan memiliki keterbatasan dalam pengelolaan sumber daya serta desain kernel. Akibatnya, sistem dapat tidak stabil dan rentan mengalami crash serta layar biru.
+Lini 9x mempertahankan kompatibilitas dengan perangkat lunak lama, termasuk MS-DOS dan kode Windows 16-bit. Windows 95 lebih stabil daripada Windows 3.1, tetapi aplikasi 16-bit masih berbagi ruang alamat dan menggunakan multitasking kooperatif; sebaliknya, aplikasi 32-bit memiliki ruang alamat terpisah dan penjadwalan preemptif. Gangguan pada aplikasi atau driver dapat memengaruhi seluruh sistem, sehingga stabilitas tetap menjadi tantangan.
 
 ### Perkembangan Windows NT
 
-Windows NT (New Technology), yang dirilis pada 1993, memiliki rancangan berbeda. Microsoft merekrut David Cutler, insinyur yang terlibat dalam perancangan VMS milik DEC, untuk memimpin pengembangan kernel sistem operasi baru.
+Windows NT (New Technology), yang dirilis pada 1993, memiliki rancangan berbeda dari lini 9x. Microsoft merekrut David Cutler, yang pernah mengerjakan VMS milik DEC, untuk memimpin pengembangan sistem operasi baru yang portabel. Dari pekerjaan itu lahirlah Windows NT.
 
 NT dirancang untuk beban kerja berat, dengan arsitektur 32 bit, perlindungan memori, fitur keamanan, dan dukungan multiprosesor. Persyaratan perangkat kerasnya pada awalnya terlalu tinggi untuk banyak PC rumahan. Windows NT 4.0 kemudian mendapat antarmuka mirip Windows 95, sementara Windows 2000 menyempurnakan stabilitas dan kemampuannya. NT memperoleh reputasi kuat sebagai sistem klien dan server untuk perusahaan.
 
