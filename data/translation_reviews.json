@@ -34187,6 +34187,138 @@
       "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/gauss/review.json",
       "evidenceHash": "0c9c17844bfd68af3a27910804d2067bab4e54a15db07ed2344b9ee22b419870"
+    },
+    "post/gautama-buddha-early-buddhism-dharma-four-noble-truths/index.ar.md": {
+      "source": "post/gautama-buddha-early-buddhism-dharma-four-noble-truths/index.md",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "c9aff9ad6312ffa767e2cbb020f5b019df0473dda854a2dd693209bb0cd396cb",
+      "translationHash": "7cbd95560782f32830a17f49c26b859b914ad087399ad011ba834ba1f32e11db",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "evidence": "docs/translation-review/post/gautama-buddha-early-buddhism-dharma-four-noble-truths/review.json",
+      "evidenceHash": "688d5c771ea06706b9a471120f2228c335f7720c544e249f7ef7c6d11bce9eb6"
+    },
+    "post/gautama-buddha-early-buddhism-dharma-four-noble-truths/index.de.md": {
+      "source": "post/gautama-buddha-early-buddhism-dharma-four-noble-truths/index.md",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "c9aff9ad6312ffa767e2cbb020f5b019df0473dda854a2dd693209bb0cd396cb",
+      "translationHash": "d4fc041406b0fe97e021a40bdcd8a903332be213fd68d9be447be165bea95ed5",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "evidence": "docs/translation-review/post/gautama-buddha-early-buddhism-dharma-four-noble-truths/review.json",
+      "evidenceHash": "d3996917fee6633c8b7cd5c78399c3c3ef0db0178fc7d44bb6405f526e5643e0"
+    },
+    "post/gautama-buddha-early-buddhism-dharma-four-noble-truths/index.en.md": {
+      "source": "post/gautama-buddha-early-buddhism-dharma-four-noble-truths/index.md",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "c9aff9ad6312ffa767e2cbb020f5b019df0473dda854a2dd693209bb0cd396cb",
+      "translationHash": "89934fb87c29014b9b40a241814697cd9e1d3f46862d099923d65cee3bfbc5ad",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "evidence": "docs/translation-review/post/gautama-buddha-early-buddhism-dharma-four-noble-truths/review.json",
+      "evidenceHash": "f441f6a304bc5fa89490cb13663f1634e3c26d02aef04a77fdb73865a69875ee"
+    },
+    "post/gautama-buddha-early-buddhism-dharma-four-noble-truths/index.es.md": {
+      "source": "post/gautama-buddha-early-buddhism-dharma-four-noble-truths/index.md",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "c9aff9ad6312ffa767e2cbb020f5b019df0473dda854a2dd693209bb0cd396cb",
+      "translationHash": "99c2cc4088811ca129c1c9ef87dffb48ae15442505816f2bcdbda923e13190d1",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "evidence": "docs/translation-review/post/gautama-buddha-early-buddhism-dharma-four-noble-truths/review.json",
+      "evidenceHash": "472d72dee744cef900730c3a8bf7fe9d2b4b18a8bb9d28bcf773fcf567656e3c"
+    },
+    "post/gautama-buddha-early-buddhism-dharma-four-noble-truths/index.fr.md": {
+      "source": "post/gautama-buddha-early-buddhism-dharma-four-noble-truths/index.md",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "c9aff9ad6312ffa767e2cbb020f5b019df0473dda854a2dd693209bb0cd396cb",
+      "translationHash": "f4f1925035a6e04b566303068610d6ed7db61b0ac09b6bb4a49af3604071a81b",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "evidence": "docs/translation-review/post/gautama-buddha-early-buddhism-dharma-four-noble-truths/review.json",
+      "evidenceHash": "198125ae90a3dcd741de740dc63a7bbefe4ab748bdc54e1951b8d90b1fe218c6"
+    },
+    "post/gautama-buddha-early-buddhism-dharma-four-noble-truths/index.hi.md": {
+      "source": "post/gautama-buddha-early-buddhism-dharma-four-noble-truths/index.md",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "c9aff9ad6312ffa767e2cbb020f5b019df0473dda854a2dd693209bb0cd396cb",
+      "translationHash": "371b8805501c8ac253114eb13bb260baab72afc994042fcd5fee057c16c80279",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "evidence": "docs/translation-review/post/gautama-buddha-early-buddhism-dharma-four-noble-truths/review.json",
+      "evidenceHash": "d1f8224feea1b9fb3557b4ae662c110a9ac4964225e60fe4ab85cfcad8ad2301"
+    },
+    "post/gautama-buddha-early-buddhism-dharma-four-noble-truths/index.id.md": {
+      "source": "post/gautama-buddha-early-buddhism-dharma-four-noble-truths/index.md",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "c9aff9ad6312ffa767e2cbb020f5b019df0473dda854a2dd693209bb0cd396cb",
+      "translationHash": "b90e87e7e7f4b0393d563791c505349b6e84ce1d21d0d2f9023a9bc114da21b3",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "evidence": "docs/translation-review/post/gautama-buddha-early-buddhism-dharma-four-noble-truths/review.json",
+      "evidenceHash": "fadd77475d5676e2ef7bb23a15de1a1761f1206aa888daa00428e736a7cdf27a"
+    },
+    "post/gautama-buddha-early-buddhism-dharma-four-noble-truths/index.ko.md": {
+      "source": "post/gautama-buddha-early-buddhism-dharma-four-noble-truths/index.md",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "c9aff9ad6312ffa767e2cbb020f5b019df0473dda854a2dd693209bb0cd396cb",
+      "translationHash": "d8ed26e5112774e2cc2671e9c37cea9f53191da14da8ab934ae1af794bf444c8",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "evidence": "docs/translation-review/post/gautama-buddha-early-buddhism-dharma-four-noble-truths/review.json",
+      "evidenceHash": "f29a169ee6b8a4a933e9552ceb76dfe975a1b891480b2ae9bdd47761c2c2c5c5"
+    },
+    "post/gautama-buddha-early-buddhism-dharma-four-noble-truths/index.pt.md": {
+      "source": "post/gautama-buddha-early-buddhism-dharma-four-noble-truths/index.md",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "c9aff9ad6312ffa767e2cbb020f5b019df0473dda854a2dd693209bb0cd396cb",
+      "translationHash": "ec572047aafeafbd6ee8e34e573badf05520c5a07544670803d17683054ee384",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "evidence": "docs/translation-review/post/gautama-buddha-early-buddhism-dharma-four-noble-truths/review.json",
+      "evidenceHash": "0259e1278a289e8841fd9252bb5b212ea1ab3e58bd11c24d0dbe574673228285"
+    },
+    "post/gautama-buddha-early-buddhism-dharma-four-noble-truths/index.ru.md": {
+      "source": "post/gautama-buddha-early-buddhism-dharma-four-noble-truths/index.md",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "c9aff9ad6312ffa767e2cbb020f5b019df0473dda854a2dd693209bb0cd396cb",
+      "translationHash": "0906166d40e1e85af7df382a52451bea1744a7730c2a03fbe2d47a9046f170de",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "evidence": "docs/translation-review/post/gautama-buddha-early-buddhism-dharma-four-noble-truths/review.json",
+      "evidenceHash": "81d408a028df0011163ac6c9c477ca23246b1a6c5fda327c862f5cfb4def61de"
+    },
+    "post/gautama-buddha-early-buddhism-dharma-four-noble-truths/index.zh-cn.md": {
+      "source": "post/gautama-buddha-early-buddhism-dharma-four-noble-truths/index.md",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "c9aff9ad6312ffa767e2cbb020f5b019df0473dda854a2dd693209bb0cd396cb",
+      "translationHash": "b8707fbbc12377e40fc9d993926dcdfa26de5588983990ea29745c61c55136f0",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "evidence": "docs/translation-review/post/gautama-buddha-early-buddhism-dharma-four-noble-truths/review.json",
+      "evidenceHash": "6caf29e1d49bde27638a50e676449a75cde8d6ed2490a51d20d2720fa32b5382"
+    },
+    "post/gautama-buddha-early-buddhism-dharma-four-noble-truths/index.zh-tw.md": {
+      "source": "post/gautama-buddha-early-buddhism-dharma-four-noble-truths/index.md",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "c9aff9ad6312ffa767e2cbb020f5b019df0473dda854a2dd693209bb0cd396cb",
+      "translationHash": "93d3efeefe84454e51abb75066df50b8afd36749e5b905b7518ee7068e685414",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "evidence": "docs/translation-review/post/gautama-buddha-early-buddhism-dharma-four-noble-truths/review.json",
+      "evidenceHash": "f865b98d649677471042a3a28a1eec57b987fe84fdbef71d9f739dd1e60335e8"
     }
   }
 }

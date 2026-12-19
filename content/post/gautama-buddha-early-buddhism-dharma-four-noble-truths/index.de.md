@@ -418,29 +418,28 @@ Diese Erkenntnis deckt sich bis ins Detail mit der frühbuddhistischen Kognition
 Die buddhistische Vipassanā-Meditation ist im Grunde eine hochentwickelte Kognitionstechnik, welche den automatisierten Übergang vom ersten zum zweiten Pfeil durchbricht, die kognitiven Verzerrungen entlarvt und emotionale Reaktionsmuster entschärft.
 
 ### 7.2 Die Entstehung von MBSR und die kognitiven Neurowissenschaften
-Im Jahre 1979 trennte der Molekularbiologe Jon Kabat-Zinn an der University of Massachusetts Medical School die frühbuddhistische Meditationspraxis des *Sati* (Achtsamkeit) von ihrem religiös-kulturellen Überbau und formte daraus ein standardisiertes medizinisches Interventionsprogramm: die **Mindfulness-Based Stress Reduction (MBSR)**.
+1979 entwickelte Jon Kabat-Zinn das Programm Mindfulness-Based Stress Reduction (MBSR) am University of Massachusetts Medical Center. MBSR ist ein achtwöchiges klinisches Programm, das Achtsamkeitsübungen und Yoga einsetzt. Es hat historische Bezüge zum buddhistischen Sati, ist aber nicht mit einer antiken buddhistischen Praxis gleichzusetzen ([Geschichte von UMass Memorial Health](https://www.ummhealth.org/services-treatments/center-mindfulness/about-center-mindfulness)).
 
 Achtsamkeit wird hierbei definiert als: **„Die absichtliche, nicht-wertende Lenkung der Aufmerksamkeit auf das unmittelbare Erleben im gegenwärtigen Augenblick.“**
 
 ```
-【Moderne Achtsamkeitsmeditation und neurologische Schaltkreis-Transformation】
+【Forschung zum DMN und zu Achtsamkeit richtig einordnen】
 
-［Hyperaktivität des Default Mode Network (DMN)］
-・Aktivierung des medialen präfrontalen Kortex und des posterioren cingulären Kortex
-・Gedankenschleifen: Grübeln über die Vergangenheit, Zukunftsängste, Ich-Fixierung (Ruminieren)
-・Verbraucht 60–80 % der Hirnenergie; Nährboden für Depressionen und Angststörungen
+［Default Mode Network (DMN)］
+・Eines der Hirnnetzwerke, die an Prozessen wie Ruhe und Selbstreflexion beteiligt sind.
+・Seine Aktivität hängt von Aufgabe und Kontext ab und ist nicht an sich krankhaft.
+・Die Schätzung, dass 60–80 % der Gehirnenergie die intrinsische neuronale Aktivität unterstützt, bezieht sich auf das gesamte Gehirn, nicht allein auf das DMN ([Raichle & Snyder, 2007](https://people.uncw.edu/tothj/PSY595/Raichle-A%20default%20mode%20of%20brain%20function-Ni-2007.pdf#page=5)).
   ↓
-［Praxis der Achtsamkeitsmeditation (Sati & Atemfokussierung)］
-・Aktivierung des Aufmerksamkeitskontrollnetzwerks (dorsolateraler präfrontaler Kortex, Insula)
-・Signifikante Dämpfung der DMN-Aktivität (Abschalten des mentalen Leerlaufs)
+［Studien zu Achtsamkeitsinterventionen］
+・Einige Studien berichten nach dem Training über Veränderungen der Konnektivität oder Aktivitätsmuster in Netzwerken, zu denen auch das DMN gehört.
+・Die Ergebnisse unterscheiden sich je nach Methode und Intervention; sie zeigen nicht, dass Achtsamkeit das DMN einfach „abschaltet“ ([Metaanalyse von 12 Studien](https://www.nature.com/articles/s41598-022-15195-6)).
   ↓
-［Strukturelle Neuroplastizität des Gehirns］
-・Volumenabnahme und Reaktivitätsminderung der Amygdala (Angst- und Stresszentrum)
-・Zunahme der Dichte der grauen Substanz im Hippocampus und im präfrontalen Kortex
-・Dramatische Verbesserung von Emotionsregulation, Konzentration und subjektivem Wohlbefinden
+［Studien zur Gehirnstruktur］
+・Eine kleine Studie berichtete nach MBSR über Veränderungen der Grausubstanzdichte in einigen Regionen.
+・Einzelne Studien belegen weder dauerhafte Veränderungen noch Wirkungen bei allen Menschen ([Hölzel et al., 2011](https://pmc.ncbi.nlm.nih.gov/articles/PMC3004979/)).
 ```
 
-Moderne Bildgebungsverfahren (fMRT) bestätigen heute empirisch, was der Buddha durch reine Introspektion erkannte: Kontemplative Übung verändert physisch die neuronale Architektur des Gehirns (Neuroplastizität). Das Default Mode Network – die neuroanatomische Heimat des zwanghaften Grübelns und des ängstlichen Ich-Bezugs – wird beruhigt, während Hirnareale für Mitgefühl und emotionale Stabilität messbar erstarken.
+Neurobildgebende Studien berichten über Veränderungen der Konnektivität von Hirnnetzwerken und einiger struktureller Messwerte im Zusammenhang mit Achtsamkeitstraining. Anzahl, Größe und Methoden der Studien begrenzen jedoch die Aussagekraft: Daraus lässt sich weder eine allgemeine Unterdrückung des DMN oder der Amygdala noch ein wörtliches „Neuverdrahten“ der Hirnschaltkreise ableiten. Studien zu modernem MBSR beweisen auch nicht, dass der Buddha vor etwa 2.500 Jahren dieselbe Methode praktizierte. (Quellen: [DMN und intrinsische Hirnaktivität](https://people.uncw.edu/tothj/PSY595/Raichle-A%20default%20mode%20of%20brain%20function-Ni-2007.pdf#page=5), [Metaanalyse zu Achtsamkeitstraining](https://www.nature.com/articles/s41598-022-15195-6), [Studie zur Gehirnstruktur nach MBSR](https://pmc.ncbi.nlm.nih.gov/articles/PMC3004979/))
 
 ### 7.3 Resonanz mit Phänomenologie und Enaktivismus: Francisco Varela und Jacques Derrida
 Auch auf dem Parkett der theoretischen Philosophie des 20. und 21. Jahrhunderts erweist sich die frühbuddhistische Erkenntnislehre als verblüffend aktuell.

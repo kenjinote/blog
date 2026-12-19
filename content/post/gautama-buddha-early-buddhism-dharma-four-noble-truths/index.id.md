@@ -459,30 +459,28 @@ Terapi kognitif menegaskan: "Bukan peristiwa itu sendiri yang menyiksa manusia, 
 Meditasi Vipassana (Perhatian Penuh / *Sammā-sati*) dalam Buddhisme adalah sebuah rekayasa kognitif tingkat tinggi yang melatih praktisi untuk memisahkan secara jernih antara input sensorik mentah (anak panah pertama) dan reaksi mental otomatis, delusi, atau narasi kecemasan yang menyusulnya (anak panah kedua), sehingga memutus rantai penderitaan sekunder pada akarnya.
 
 ### 7.2 Lahirnya Mindfulness (MBSR) dan Neurosains Otak
-Pada tahun 1979, Profesor Jon Kabat-Zinn dari Fakultas Kedokteran University of Massachusetts menyaring teknik meditasi "Sati" (*mindfulness*) dari Buddhisme awal, melepaskannya dari beban dogma keagamaan dan simbolisme budaya, lalu merumuskannya menjadi intervensi medis-ilmiah klinis yang dikenal luas sebagai **"Pengurangan Stres Berbasis Mindfulness (MBSR / Mindfulness-Based Stress Reduction)"**.
+Pada 1979, Jon Kabat-Zinn mengembangkan program Mindfulness-Based Stress Reduction (MBSR) di University of Massachusetts Medical Center. MBSR adalah program klinis delapan minggu yang menggunakan latihan mindfulness dan yoga. Program ini memiliki kaitan historis dengan sati dalam Buddhisme, tetapi MBSR modern tidak identik dengan praktik Buddhis kuno ([sejarah UMass Memorial Health](https://www.ummhealth.org/services-treatments/center-mindfulness/about-center-mindfulness)).
 
 *Mindfulness* didefinisikan secara operasional sebagai: **"Kesadaran yang timbul dari memberikan perhatian dengan sengaja, pada saat ini (di sini dan kini), tanpa menghakimi (non-judgmental)."**
 
 ```
-【Meditasi Mindfulness Modern dan Rekonfigurasi Sirkuit Saraf Otak】
+【Cara memahami penelitian tentang DMN dan mindfulness】
 
-［Hiperaktivitas Default Mode Network (DMN)］
-・Korteks prefrontal medial (mPFC) dan korteks cingulate posterior (PCC) aktif berlebihan
-・Perenungan berulang (ruminasi) atas penyesalan masa lalu, kecemasan masa depan,
-  dan kemelekatan ego ("Aku dan Milikku")
-・Mengonsumsi 60–80% energi basal otak; menjadi sarang depresi dan gangguan kecemasan
+［Default Mode Network (DMN)］
+・Salah satu jaringan otak yang terlibat dalam proses seperti istirahat dan introspeksi.
+・Aktivitasnya berubah menurut tugas dan konteks; aktivitas itu sendiri bukanlah kondisi patologis.
+・Perkiraan 60–80% energi otak mendukung aktivitas saraf intrinsik otak secara keseluruhan, bukan DMN saja ([Raichle & Snyder, 2007](https://people.uncw.edu/tothj/PSY595/Raichle-A%20default%20mode%20of%20brain%20function-Ni-2007.pdf#page=5)).
   ↓
-［Praksis Meditasi Mindfulness (Sati・Fokus Sadar pada Napas & Sensasi)］
-・Jejaring kontrol atensi (dorsolateral prefrontal cortex / dlPFC, insula) aktif
-・Aktivitas DMN ditekan secara signifikan (menghentikan "panas berlebih" pada sirkuit ego)
+［Studi intervensi mindfulness］
+・Sejumlah studi melaporkan perubahan konektivitas atau pola aktivitas jaringan yang mencakup DMN setelah pelatihan.
+・Hasilnya berbeda menurut metode dan intervensi, dan tidak menunjukkan bahwa mindfulness sekadar “mematikan” DMN ([meta-analisis 12 studi](https://www.nature.com/articles/s41598-022-15195-6)).
   ↓
-［Perubahan Struktural Otak (Neuroplastisitas / Neuroplasticity)］
-・Amigdala (pusat rasa takut, teror, dan reaktivitas stres) mengalami reduksi volume dan reaktivitas
-・Densitas materi abu-abu di hipokampus (regulasi emosi dan memori) dan korteks prefrontal meningkat
-・Peningkatan dramatis dalam stabilitas emosi, konsentrasi, dan kebahagiaan subjektif
+［Studi struktur otak］
+・Sebuah studi kecil melaporkan perubahan kepadatan materi abu-abu di beberapa area setelah MBSR.
+・Satu studi tidak membuktikan perubahan permanen atau efek yang berlaku bagi semua orang ([Hölzel et al., 2011](https://pmc.ncbi.nlm.nih.gov/articles/PMC3004979/)).
 ```
 
-Berbagai studi pencitraan otak fungsional modern (fMRI) membuktikan secara empiris bahwa teknik "meditasi pengamatan" (*vipassana*) yang ditemukan Sang Buddha di bawah pohon Bodhi 2.500 tahun silam sanggup meredam aktivitas DMN yang menjadi sarang ilusi ego, menenangkan amigdala dari alarm stres kronis, dan merajut ulang arsitektur jaringan saraf otak (*neuroplasticity*) secara nyata.
+Studi pencitraan otak melaporkan perubahan konektivitas jaringan otak dan beberapa ukuran struktur yang berkaitan dengan pelatihan mindfulness. Namun, jumlah, ukuran, dan metode studi membatasi kesimpulan: hasilnya tidak membenarkan generalisasi bahwa DMN atau amigdala selalu ditekan, maupun bahwa sirkuit otak secara harfiah “disambungkan ulang”. Studi MBSR modern juga tidak membuktikan secara ilmiah bahwa Buddha mempraktikkan metode yang sama sekitar 2.500 tahun lalu. (Sumber: [DMN dan aktivitas intrinsik otak](https://people.uncw.edu/tothj/PSY595/Raichle-A%20default%20mode%20of%20brain%20function-Ni-2007.pdf#page=5), [meta-analisis pelatihan mindfulness](https://www.nature.com/articles/s41598-022-15195-6), [studi struktur otak setelah MBSR](https://pmc.ncbi.nlm.nih.gov/articles/PMC3004979/))
 
 ### 7.3 Resonansi dengan Fenomenologi dan Enaktivisme: Varela dan Derrida
 Dalam ranah filsafat kontemporer, ontologi tanpa-diri dan kemunculan berkondisi dari ajaran Buddha bergaung kuat dengan garis depan pemikiran akhir abad ke-20 dan abad ke-21.

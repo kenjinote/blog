@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "article": "post/gautama-buddha-early-buddhism-dharma-four-noble-truths",
+  "status": "scope_incomplete",
+  "reviewedAt": "2026-12-19",
+  "reviewer": "Codex (AI)",
+  "reviewedScope": "Section 7.2 only: MBSR overview, neuroscience diagram, and concluding paragraph; Japanese source plus 12 translations.",
+  "pending": [
+    "Review every other section, doctrinal and historical claim, diagram, and citation against the source.",
+    "Arrange human/native-speaker checks.",
+    "Run full-site, live deployment, and browser/editor checks."
+  ],
+  "translationHashes": {
+    "post/gautama-buddha-early-buddhism-dharma-four-noble-truths/index.ar.md": "7cbd95560782f32830a17f49c26b859b914ad087399ad011ba834ba1f32e11db",
+    "post/gautama-buddha-early-buddhism-dharma-four-noble-truths/index.de.md": "d4fc041406b0fe97e021a40bdcd8a903332be213fd68d9be447be165bea95ed5",
+    "post/gautama-buddha-early-buddhism-dharma-four-noble-truths/index.en.md": "89934fb87c29014b9b40a241814697cd9e1d3f46862d099923d65cee3bfbc5ad",
+    "post/gautama-buddha-early-buddhism-dharma-four-noble-truths/index.es.md": "99c2cc4088811ca129c1c9ef87dffb48ae15442505816f2bcdbda923e13190d1",
+    "post/gautama-buddha-early-buddhism-dharma-four-noble-truths/index.fr.md": "f4f1925035a6e04b566303068610d6ed7db61b0ac09b6bb4a49af3604071a81b",
+    "post/gautama-buddha-early-buddhism-dharma-four-noble-truths/index.hi.md": "371b8805501c8ac253114eb13bb260baab72afc994042fcd5fee057c16c80279",
+    "post/gautama-buddha-early-buddhism-dharma-four-noble-truths/index.id.md": "b90e87e7e7f4b0393d563791c505349b6e84ce1d21d0d2f9023a9bc114da21b3",
+    "post/gautama-buddha-early-buddhism-dharma-four-noble-truths/index.ko.md": "d8ed26e5112774e2cc2671e9c37cea9f53191da14da8ab934ae1af794bf444c8",
+    "post/gautama-buddha-early-buddhism-dharma-four-noble-truths/index.pt.md": "ec572047aafeafbd6ee8e34e573badf05520c5a07544670803d17683054ee384",
+    "post/gautama-buddha-early-buddhism-dharma-four-noble-truths/index.ru.md": "0906166d40e1e85af7df382a52451bea1744a7730c2a03fbe2d47a9046f170de",
+    "post/gautama-buddha-early-buddhism-dharma-four-noble-truths/index.zh-cn.md": "b8707fbbc12377e40fc9d993926dcdfa26de5588983990ea29745c61c55136f0",
+    "post/gautama-buddha-early-buddhism-dharma-four-noble-truths/index.zh-tw.md": "93d3efeefe84454e51abb75066df50b8afd36749e5b905b7518ee7068e685414"
+  },
+  "sourceHash": "c9aff9ad6312ffa767e2cbb020f5b019df0473dda854a2dd693209bb0cd396cb",
+  "buildVerification": {
+    "tool": "Hugo 0.139.0 extended",
+    "result": "passed",
+    "scope": "Isolated article build; 12 translation routes rendered and each contained all four cited sources as links."
+  }
+}
