@@ -109,7 +109,7 @@ flowchart LR
 ## Chapitre 5 : Innocuité sanitaire et consensus scientifique
 - **Principe d'équivalence en substance** : Comparaison rigoureuse avec les lignées conventionnelles ayant un historique de consommation sans danger.
 - **Examens toxicologiques** : Toxicité orale aiguë, recherche d'homologies allergéniques et tests de digestion à la pepsine.
-- **Consensus mondial** : Les académies de médecine et de sciences mondiales (NAS, EFSA, OMS) affirment l'absence de risque sanitaire propre aux OGM homologués. Discrédit des études frauduleuses (Pusztai, Séralini).
+- **Interpréter deux études souvent citées** : La Royal Society a jugé l'étude de Pusztai méthodologiquement défaillante et impropre à toute conclusion ; l'article de Séralini a été rétracté en 2013, les données ayant été jugées non concluantes et ses conclusions peu fiables. Cela ne constitue pas une preuve de fraude et ne permet pas de généraliser à tous les aliments GM.
 
 ---
 

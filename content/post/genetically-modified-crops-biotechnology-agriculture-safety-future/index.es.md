@@ -109,7 +109,7 @@ flowchart LR
 ## Capítulo 5: Inocuidad para la salud humana y consenso científico
 - **Equivalencia sustancial**: Marco analítico OECD/WHO/Codex que compara la variedad biotecnológica con su contraparte convencional segura.
 - **Ensayos toxicológicos**: Ensayos de toxicidad aguda oral, análisis bioinformático de alérgenos y digestión rápida en pepsina gástrica.
-- **Consenso científico unánime**: Respaldado por la Academia Nacional de Ciencias de EE. UU. (NAS), EFSA y la OMS. Retracción formal de estudios defectuosos (Pusztai y Séralini).
+- **Cómo interpretar dos estudios citados con frecuencia**: La Royal Society consideró que el estudio de Pusztai tenía deficiencias metodológicas y no permitía extraer conclusiones; el artículo de Séralini fue retractado en 2013 porque los datos se consideraron no concluyentes y sus conclusiones, poco fiables. Esto no equivale a demostrar fraude ni permite generalizar sobre todos los alimentos GM.
 
 ---
 

@@ -108,7 +108,7 @@ flowchart LR
 ## Capítulo 5: Avaliação de segurança alimentar e consenso científico
 - **Equivalência substancial**: Comparação analítica da variedade biotecnológica com a linhagem convencional segura (Codex, OMS, FAO).
 - **Protocolos de ensaio**: Toxicidade oral aguda, alinhamentos de bioinformática com bancos de alérgenos e cinética de digestão gástrica em pepsina (<2 minutos).
-- **Consenso científico internacional**: Respaldado pela Academia Nacional de Ciências dos EUA (NAS), EFSA e OMS. Retratação formal de publicações falhas (estudos de Pusztai e Séralini).
+- **Como interpretar dois estudos frequentemente citados**: A Royal Society considerou que o estudo de Pusztai tinha falhas metodológicas e não permitia tirar conclusões; o artigo de Séralini foi retratado em 2013 porque os dados foram considerados inconclusivos e as conclusões, pouco fiáveis. Isso não demonstra fraude nem permite generalizar sobre todos os alimentos GM.
 
 ---
 
