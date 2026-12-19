@@ -24,7 +24,7 @@ Apple’s Lisa (1983) and Macintosh (1984) demonstrated the potential of mouse-d
 
 ### Windows 1.0 (1985)
 
-Microsoft released Windows 1.0 in 1985. It was not a standalone operating system in the modern sense, but a graphical operating environment that ran on MS-DOS. Its windows could not overlap; they had to be tiled. Although limited, it brought mouse-based interaction and multitasking concepts to the IBM PC-compatible market.
+Released in 1985, Windows 1.0 was a graphical operating environment that ran on MS-DOS. Its windows could not overlap and were arranged side by side. It provided a mouse-driven interface and limited multitasking for existing MS-DOS programs, but its capabilities were modest compared with later Windows versions.
 
 ### Windows 2.0 (1987) and Windows 3.0 (1990)
 

@@ -24,7 +24,7 @@ Apple Lisa (1983) y Macintosh (1984) mostraron las posibilidades de las interfac
 
 ### Windows 1.0 (1985)
 
-Microsoft lanzó Windows 1.0 en 1985. No era un sistema operativo independiente en el sentido actual, sino un entorno gráfico que funcionaba sobre MS-DOS. Sus ventanas no podían superponerse: debían colocarse en mosaico. Aunque limitado, llevó la interacción con ratón y la multitarea al mundo de los PC compatibles con IBM.
+Windows 1.0 apareció en 1985 como un entorno operativo gráfico que funcionaba sobre MS-DOS. Sus ventanas no podían superponerse y se organizaban en mosaico. Ofrecía una interfaz manejada con ratón y multitarea limitada para programas MS-DOS existentes, pero sus capacidades eran reducidas frente a versiones posteriores.
 
 ### Windows 2.0 (1987) y Windows 3.0 (1990)
 

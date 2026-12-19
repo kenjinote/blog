@@ -24,7 +24,7 @@ Apple Lisa (1983) dan Macintosh (1984) menunjukkan potensi antarmuka grafis yang
 
 ### Windows 1.0 (1985)
 
-Microsoft merilis Windows 1.0 pada 1985. Ini bukan sistem operasi mandiri dalam pengertian modern, melainkan lingkungan grafis yang berjalan di atas MS-DOS. Jendelanya tidak bisa saling bertumpuk dan harus disusun berdampingan. Meski terbatas, Windows 1.0 membawa interaksi dengan tetikus dan gagasan multitugas ke dunia PC yang kompatibel dengan IBM.
+Dirilis pada 1985, Windows 1.0 adalah lingkungan operasi grafis yang berjalan di atas MS-DOS. Jendelanya tidak dapat saling menimpa dan ditampilkan berdampingan. Sistem ini menyediakan antarmuka yang dikendalikan dengan mouse dan multitasking terbatas untuk program MS-DOS yang sudah ada, tetapi kemampuannya masih terbatas dibandingkan versi Windows berikutnya.
 
 ### Windows 2.0 (1987) dan Windows 3.0 (1990)
 

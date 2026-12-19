@@ -24,7 +24,7 @@ L’Apple Lisa (1983) et le Macintosh (1984) ont montré le potentiel des interf
 
 ### Windows 1.0 (1985)
 
-Microsoft a lancé Windows 1.0 en 1985. Il ne s’agissait pas d’un système d’exploitation autonome au sens actuel, mais d’un environnement graphique qui fonctionnait sur MS-DOS. Les fenêtres ne pouvaient pas se chevaucher : elles devaient être juxtaposées. Malgré ses limites, Windows 1.0 a introduit l’usage de la souris et des notions de multitâche dans l’univers des PC compatibles IBM.
+Lancé en 1985, Windows 1.0 était un environnement d’exploitation graphique fonctionnant sous MS-DOS. Les fenêtres ne pouvaient pas se chevaucher et étaient disposées côte à côte. Il proposait une interface pilotée à la souris et un multitâche limité pour les programmes MS-DOS existants, mais ses capacités restaient modestes par rapport aux versions ultérieures.
 
 ### Windows 2.0 (1987) et Windows 3.0 (1990)
 

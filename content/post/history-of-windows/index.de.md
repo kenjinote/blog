@@ -24,7 +24,7 @@ Apple Lisa (1983) und Macintosh (1984) zeigten das Potenzial mausgesteuerter gra
 
 ### Windows 1.0 (1985)
 
-Microsoft brachte Windows 1.0 im Jahr 1985 heraus. Es war kein eigenständiges Betriebssystem im heutigen Sinn, sondern eine grafische Betriebsumgebung, die unter MS-DOS lief. Fenster konnten sich nicht überlappen, sondern mussten nebeneinander angeordnet werden. Trotz seiner Einschränkungen brachte es Mausbedienung und Multitasking-Konzepte in die Welt der IBM-PC-kompatiblen Rechner.
+Windows 1.0 erschien 1985 als grafische Betriebsumgebung, die auf MS-DOS lief. Fenster konnten nicht überlappen, sondern wurden nebeneinander angeordnet. Die Umgebung bot eine mausgesteuerte Oberfläche und begrenztes Multitasking für vorhandene MS-DOS-Programme; ihre Möglichkeiten waren jedoch gegenüber späteren Windows-Versionen eingeschränkt.
 
 ### Windows 2.0 (1987) und Windows 3.0 (1990)
 
