@@ -3,8 +3,8 @@
   "reviews": {
     "post/history-of-microsoft/index.en.md": {
       "source": "post/history-of-microsoft/index.md",
-      "sourceHash": "47baadb9cbbb4de50b5ab91dbb2021923c123dd61f27d08360098c3745ab6e1f",
-      "translationHash": "999376b3001a3babae0d052ee491fa30e7dfe4e3afba2c29a7a75e8bf90a5e33",
+      "sourceHash": "436b220c12448f78393e77b3bb02128a5b1de68a979455a89708432b4ed84a10",
+      "translationHash": "e61a1589b005e40931b30c12f6866cad5b941be2c3ae10abe08ac385c350f4c5",
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
@@ -12,7 +12,7 @@
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the EN edition with the Japanese introduction and all six numbered sections, including the four subsections under section 4. Replaced the former two-section summary with complete coverage of the source; no additional omission or meaning change was found. On 2026-12-19, revised section 5 in all 12 editions to distinguish the 2019 Azure-exclusive partnership terms from the April 2026 amendment. The current amendment keeps Microsoft as primary cloud partner, permits OpenAI products on other clouds, and makes Microsoft’s model/product IP license non-exclusive through 2032. Also replaced sweeping integration and market-dominance claims with dated product announcements: ChatGPT release, Bing/Edge preview, Bing Chat rename, Microsoft 365 Copilot availability, Security Copilot announcement, GitHub Copilot’s earlier technical preview, and Copilot+ PC/NPU launch details. Checked against Microsoft, OpenAI, and GitHub primary sources."
+          "note": "Compared the EN edition with the Japanese introduction and all six numbered sections, including the four subsections under section 4. Replaced the former two-section summary with complete coverage of the source; no additional omission or meaning change was found. On 2026-12-19, revised section 5 in all 12 editions to distinguish the 2019 Azure-exclusive partnership terms from the April 2026 amendment. The current amendment keeps Microsoft as primary cloud partner, permits OpenAI products on other clouds, and makes Microsoft’s model/product IP license non-exclusive through 2032. Also replaced sweeping integration and market-dominance claims with dated product announcements: ChatGPT release, Bing/Edge preview, Bing Chat rename, Microsoft 365 Copilot availability, Security Copilot announcement, GitHub Copilot’s earlier technical preview, and Copilot+ PC/NPU launch details. Checked against Microsoft, OpenAI, and GitHub primary sources. On 2026-12-19, rechecked section 1 DOS chronology in Japanese and all 12 existing editions: Microsoft first licensed SCP's 86-DOS, acquired all rights in 1981, IBM shipped PC DOS, and Microsoft licensed MS-DOS to other manufacturers. Corrected the source and translations to distinguish these steps; checked against the Computer History Museum historical account and Microsoft Learn's 1981 chronology. Other founding/Altair claims remain outside this fact-check."
         },
         "terminology": {
           "status": "checked",
@@ -20,7 +20,7 @@
         },
         "mathematics": {
           "status": "not_applicable",
-          "note": "No mathematical derivations or formulas. Dates, valuations, and quantities were checked for faithful transfer from the Japanese source, but not every underlying historical claim was independently verified. Section 5 investment amount, dates, agreement term, and Copilot+ NPU figure were checked against first-party sources."
+          "note": "No mathematical derivations or formulas. Dates, valuations, and quantities were checked for faithful transfer from the Japanese source, but not every underlying historical claim was independently verified. Section 5 investment amount, dates, agreement term, and Copilot+ NPU figure were checked against first-party sources. Section 1 DOS dates and product names were checked for meaning and factual chronology; no exact contract wording or transaction amounts are claimed."
         },
         "code": {
           "status": "not_applicable",
@@ -31,11 +31,11 @@
           "note": "The two localized internal hrefs are present in the en source and still target the localized routes; the recorded live-route check predates the latest prose edits, so regenerate the article-only render before publication verification."
         }
       },
-      "summary": "AI comparison of the en edition against the Japanese source. The translation now covers the introduction and all six sections, with all four section 4 subsections and both localized internal links. On 2026-12-19, revised section 5 across all 12 existing translations to reflect the original 2019 Microsoft–OpenAI investment and Azure partnership, the current April 2026 amended cloud and IP terms, the dated 2021–24 Copilot product history, and Copilot+ PC NPU launch details. Removed unsourced market-rank, productivity, leadership, and hardware-standard claims. The Japanese source and translations now have matching four-paragraph coverage.",
+      "summary": "AI comparison of the en edition against the Japanese source. The translation now covers the introduction and all six sections, with all four section 4 subsections and both localized internal links. On 2026-12-19, revised section 5 across all 12 existing translations to reflect the original 2019 Microsoft–OpenAI investment and Azure partnership, the current April 2026 amended cloud and IP terms, the dated 2021–24 Copilot product history, and Copilot+ PC NPU launch details. Removed unsourced market-rank, productivity, leadership, and hardware-standard claims. The Japanese source and translations now have matching four-paragraph coverage. On 2026-12-19, corrected the section 1 86-DOS/MS-DOS chronology across the Japanese source and all 12 existing translations, distinguishing the initial SCP license, 1981 rights acquisition, IBM PC DOS, and MS-DOS licensing to other manufacturers.",
       "limitations": [
         "AI reviewer; no native-language editor sign-off.",
         "Review is article and translation-scope only; no full-site accessibility, visual, performance, or deployed-page review is recorded here.",
-        "This remains a targeted, incomplete historical fact-check. Section 5 partnership and product chronology was checked through April 2026; other claims still need verification, including exact MS-DOS transaction terms, antitrust remedy chronology, Nokia impairment amount, Azure market ranking, and remaining evolving product claims."
+        "This remains a targeted, incomplete historical fact-check. Section 1 DOS chronology and section 5 partnership/product chronology were checked; other claims still need verification, including antitrust remedy chronology, Nokia impairment details, Azure market ranking, and remaining evolving product claims."
       ],
       "referencesChecked": [
         "Microsoft, The History of Microsoft - 1975: https://learn.microsoft.com/en-us/shows/history/history-of-microsoft-1975",
@@ -53,13 +53,15 @@
         "Microsoft, Announcing Microsoft Copilot and Microsoft 365 Copilot availability (2023): https://blogs.microsoft.com/blog/2023/09/21/announcing-microsoft-copilot-your-everyday-ai-companion/",
         "Microsoft, Introducing Microsoft Security Copilot (2023): https://blogs.microsoft.com/blog/2023/03/28/introducing-microsoft-security-copilot-empowering-defenders-at-the-speed-of-ai/",
         "GitHub, Introducing GitHub Copilot (2021 technical preview): https://github.blog/news-insights/product-news/introducing-github-copilot-ai-pair-programmer/",
-        "Microsoft, Introducing Copilot+ PCs (2024): https://blogs.microsoft.com/blog/2024/05/20/introducing-copilot-pcs/"
+        "Microsoft, Introducing Copilot+ PCs (2024): https://blogs.microsoft.com/blog/2024/05/20/introducing-copilot-pcs/",
+        "Computer History Museum, Microsoft MS-DOS early source code and 86-DOS licensing history: https://computerhistory.org/blog/microsoft-ms-dos-early-source-code/",
+        "Microsoft Learn, The History of Microsoft - 1981 (IBM PC launch and Microsoft entry into OS business): https://learn.microsoft.com/en-us/shows/history/history-of-microsoft-1981"
       ]
     },
     "post/history-of-microsoft/index.es.md": {
       "source": "post/history-of-microsoft/index.md",
-      "sourceHash": "47baadb9cbbb4de50b5ab91dbb2021923c123dd61f27d08360098c3745ab6e1f",
-      "translationHash": "b040b38334a7a8d1e10822169d418e25761452444128e1ed2d37cd10cb3d1cf0",
+      "sourceHash": "436b220c12448f78393e77b3bb02128a5b1de68a979455a89708432b4ed84a10",
+      "translationHash": "f2cbcb68b7dd87500e9f344a68652e3a0654f98fd051832c085a10b73812d314",
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
@@ -67,7 +69,7 @@
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the ES edition with the Japanese introduction and all six numbered sections, including the four subsections under section 4. Replaced the former two-section summary with complete coverage of the source; no additional omission or meaning change was found. On 2026-12-19, revised section 5 in all 12 editions to distinguish the 2019 Azure-exclusive partnership terms from the April 2026 amendment. The current amendment keeps Microsoft as primary cloud partner, permits OpenAI products on other clouds, and makes Microsoft’s model/product IP license non-exclusive through 2032. Also replaced sweeping integration and market-dominance claims with dated product announcements: ChatGPT release, Bing/Edge preview, Bing Chat rename, Microsoft 365 Copilot availability, Security Copilot announcement, GitHub Copilot’s earlier technical preview, and Copilot+ PC/NPU launch details. Checked against Microsoft, OpenAI, and GitHub primary sources."
+          "note": "Compared the ES edition with the Japanese introduction and all six numbered sections, including the four subsections under section 4. Replaced the former two-section summary with complete coverage of the source; no additional omission or meaning change was found. On 2026-12-19, revised section 5 in all 12 editions to distinguish the 2019 Azure-exclusive partnership terms from the April 2026 amendment. The current amendment keeps Microsoft as primary cloud partner, permits OpenAI products on other clouds, and makes Microsoft’s model/product IP license non-exclusive through 2032. Also replaced sweeping integration and market-dominance claims with dated product announcements: ChatGPT release, Bing/Edge preview, Bing Chat rename, Microsoft 365 Copilot availability, Security Copilot announcement, GitHub Copilot’s earlier technical preview, and Copilot+ PC/NPU launch details. Checked against Microsoft, OpenAI, and GitHub primary sources. On 2026-12-19, rechecked section 1 DOS chronology in Japanese and all 12 existing editions: Microsoft first licensed SCP's 86-DOS, acquired all rights in 1981, IBM shipped PC DOS, and Microsoft licensed MS-DOS to other manufacturers. Corrected the source and translations to distinguish these steps; checked against the Computer History Museum historical account and Microsoft Learn's 1981 chronology. Other founding/Altair claims remain outside this fact-check."
         },
         "terminology": {
           "status": "checked",
@@ -75,7 +77,7 @@
         },
         "mathematics": {
           "status": "not_applicable",
-          "note": "No mathematical derivations or formulas. Dates, valuations, and quantities were checked for faithful transfer from the Japanese source, but not every underlying historical claim was independently verified. Section 5 investment amount, dates, agreement term, and Copilot+ NPU figure were checked against first-party sources."
+          "note": "No mathematical derivations or formulas. Dates, valuations, and quantities were checked for faithful transfer from the Japanese source, but not every underlying historical claim was independently verified. Section 5 investment amount, dates, agreement term, and Copilot+ NPU figure were checked against first-party sources. Section 1 DOS dates and product names were checked for meaning and factual chronology; no exact contract wording or transaction amounts are claimed."
         },
         "code": {
           "status": "not_applicable",
@@ -86,11 +88,11 @@
           "note": "The two localized internal hrefs are present in the es source and still target the localized routes; the recorded live-route check predates the latest prose edits, so regenerate the article-only render before publication verification."
         }
       },
-      "summary": "AI comparison of the es edition against the Japanese source. The translation now covers the introduction and all six sections, with all four section 4 subsections and both localized internal links. On 2026-12-19, revised section 5 across all 12 existing translations to reflect the original 2019 Microsoft–OpenAI investment and Azure partnership, the current April 2026 amended cloud and IP terms, the dated 2021–24 Copilot product history, and Copilot+ PC NPU launch details. Removed unsourced market-rank, productivity, leadership, and hardware-standard claims. The Japanese source and translations now have matching four-paragraph coverage.",
+      "summary": "AI comparison of the es edition against the Japanese source. The translation now covers the introduction and all six sections, with all four section 4 subsections and both localized internal links. On 2026-12-19, revised section 5 across all 12 existing translations to reflect the original 2019 Microsoft–OpenAI investment and Azure partnership, the current April 2026 amended cloud and IP terms, the dated 2021–24 Copilot product history, and Copilot+ PC NPU launch details. Removed unsourced market-rank, productivity, leadership, and hardware-standard claims. The Japanese source and translations now have matching four-paragraph coverage. On 2026-12-19, corrected the section 1 86-DOS/MS-DOS chronology across the Japanese source and all 12 existing translations, distinguishing the initial SCP license, 1981 rights acquisition, IBM PC DOS, and MS-DOS licensing to other manufacturers.",
       "limitations": [
         "AI reviewer; no native-language editor sign-off.",
         "Review is article and translation-scope only; no full-site accessibility, visual, performance, or deployed-page review is recorded here.",
-        "This remains a targeted, incomplete historical fact-check. Section 5 partnership and product chronology was checked through April 2026; other claims still need verification, including exact MS-DOS transaction terms, antitrust remedy chronology, Nokia impairment amount, Azure market ranking, and remaining evolving product claims."
+        "This remains a targeted, incomplete historical fact-check. Section 1 DOS chronology and section 5 partnership/product chronology were checked; other claims still need verification, including antitrust remedy chronology, Nokia impairment details, Azure market ranking, and remaining evolving product claims."
       ],
       "referencesChecked": [
         "Microsoft, The History of Microsoft - 1975: https://learn.microsoft.com/en-us/shows/history/history-of-microsoft-1975",
@@ -108,13 +110,15 @@
         "Microsoft, Announcing Microsoft Copilot and Microsoft 365 Copilot availability (2023): https://blogs.microsoft.com/blog/2023/09/21/announcing-microsoft-copilot-your-everyday-ai-companion/",
         "Microsoft, Introducing Microsoft Security Copilot (2023): https://blogs.microsoft.com/blog/2023/03/28/introducing-microsoft-security-copilot-empowering-defenders-at-the-speed-of-ai/",
         "GitHub, Introducing GitHub Copilot (2021 technical preview): https://github.blog/news-insights/product-news/introducing-github-copilot-ai-pair-programmer/",
-        "Microsoft, Introducing Copilot+ PCs (2024): https://blogs.microsoft.com/blog/2024/05/20/introducing-copilot-pcs/"
+        "Microsoft, Introducing Copilot+ PCs (2024): https://blogs.microsoft.com/blog/2024/05/20/introducing-copilot-pcs/",
+        "Computer History Museum, Microsoft MS-DOS early source code and 86-DOS licensing history: https://computerhistory.org/blog/microsoft-ms-dos-early-source-code/",
+        "Microsoft Learn, The History of Microsoft - 1981 (IBM PC launch and Microsoft entry into OS business): https://learn.microsoft.com/en-us/shows/history/history-of-microsoft-1981"
       ]
     },
     "post/history-of-microsoft/index.fr.md": {
       "source": "post/history-of-microsoft/index.md",
-      "sourceHash": "47baadb9cbbb4de50b5ab91dbb2021923c123dd61f27d08360098c3745ab6e1f",
-      "translationHash": "baafca57045166c22261698edc19485fbf279ce33f1804d21a78bfb1f2b84c3e",
+      "sourceHash": "436b220c12448f78393e77b3bb02128a5b1de68a979455a89708432b4ed84a10",
+      "translationHash": "c5db8ceaf6351aee14a6897cccc2d37bbab88c229831270d62f62891ae3650fd",
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
@@ -122,7 +126,7 @@
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the FR edition with the Japanese introduction and all six numbered sections, including the four subsections under section 4. Replaced the former two-section summary with complete coverage of the source; no additional omission or meaning change was found. On 2026-12-19, revised section 5 in all 12 editions to distinguish the 2019 Azure-exclusive partnership terms from the April 2026 amendment. The current amendment keeps Microsoft as primary cloud partner, permits OpenAI products on other clouds, and makes Microsoft’s model/product IP license non-exclusive through 2032. Also replaced sweeping integration and market-dominance claims with dated product announcements: ChatGPT release, Bing/Edge preview, Bing Chat rename, Microsoft 365 Copilot availability, Security Copilot announcement, GitHub Copilot’s earlier technical preview, and Copilot+ PC/NPU launch details. Checked against Microsoft, OpenAI, and GitHub primary sources."
+          "note": "Compared the FR edition with the Japanese introduction and all six numbered sections, including the four subsections under section 4. Replaced the former two-section summary with complete coverage of the source; no additional omission or meaning change was found. On 2026-12-19, revised section 5 in all 12 editions to distinguish the 2019 Azure-exclusive partnership terms from the April 2026 amendment. The current amendment keeps Microsoft as primary cloud partner, permits OpenAI products on other clouds, and makes Microsoft’s model/product IP license non-exclusive through 2032. Also replaced sweeping integration and market-dominance claims with dated product announcements: ChatGPT release, Bing/Edge preview, Bing Chat rename, Microsoft 365 Copilot availability, Security Copilot announcement, GitHub Copilot’s earlier technical preview, and Copilot+ PC/NPU launch details. Checked against Microsoft, OpenAI, and GitHub primary sources. On 2026-12-19, rechecked section 1 DOS chronology in Japanese and all 12 existing editions: Microsoft first licensed SCP's 86-DOS, acquired all rights in 1981, IBM shipped PC DOS, and Microsoft licensed MS-DOS to other manufacturers. Corrected the source and translations to distinguish these steps; checked against the Computer History Museum historical account and Microsoft Learn's 1981 chronology. Other founding/Altair claims remain outside this fact-check."
         },
         "terminology": {
           "status": "checked",
@@ -130,7 +134,7 @@
         },
         "mathematics": {
           "status": "not_applicable",
-          "note": "No mathematical derivations or formulas. Dates, valuations, and quantities were checked for faithful transfer from the Japanese source, but not every underlying historical claim was independently verified. Section 5 investment amount, dates, agreement term, and Copilot+ NPU figure were checked against first-party sources."
+          "note": "No mathematical derivations or formulas. Dates, valuations, and quantities were checked for faithful transfer from the Japanese source, but not every underlying historical claim was independently verified. Section 5 investment amount, dates, agreement term, and Copilot+ NPU figure were checked against first-party sources. Section 1 DOS dates and product names were checked for meaning and factual chronology; no exact contract wording or transaction amounts are claimed."
         },
         "code": {
           "status": "not_applicable",
@@ -141,11 +145,11 @@
           "note": "The two localized internal hrefs are present in the fr source and still target the localized routes; the recorded live-route check predates the latest prose edits, so regenerate the article-only render before publication verification."
         }
       },
-      "summary": "AI comparison of the fr edition against the Japanese source. The translation now covers the introduction and all six sections, with all four section 4 subsections and both localized internal links. On 2026-12-19, revised section 5 across all 12 existing translations to reflect the original 2019 Microsoft–OpenAI investment and Azure partnership, the current April 2026 amended cloud and IP terms, the dated 2021–24 Copilot product history, and Copilot+ PC NPU launch details. Removed unsourced market-rank, productivity, leadership, and hardware-standard claims. The Japanese source and translations now have matching four-paragraph coverage.",
+      "summary": "AI comparison of the fr edition against the Japanese source. The translation now covers the introduction and all six sections, with all four section 4 subsections and both localized internal links. On 2026-12-19, revised section 5 across all 12 existing translations to reflect the original 2019 Microsoft–OpenAI investment and Azure partnership, the current April 2026 amended cloud and IP terms, the dated 2021–24 Copilot product history, and Copilot+ PC NPU launch details. Removed unsourced market-rank, productivity, leadership, and hardware-standard claims. The Japanese source and translations now have matching four-paragraph coverage. On 2026-12-19, corrected the section 1 86-DOS/MS-DOS chronology across the Japanese source and all 12 existing translations, distinguishing the initial SCP license, 1981 rights acquisition, IBM PC DOS, and MS-DOS licensing to other manufacturers.",
       "limitations": [
         "AI reviewer; no native-language editor sign-off.",
         "Review is article and translation-scope only; no full-site accessibility, visual, performance, or deployed-page review is recorded here.",
-        "This remains a targeted, incomplete historical fact-check. Section 5 partnership and product chronology was checked through April 2026; other claims still need verification, including exact MS-DOS transaction terms, antitrust remedy chronology, Nokia impairment amount, Azure market ranking, and remaining evolving product claims."
+        "This remains a targeted, incomplete historical fact-check. Section 1 DOS chronology and section 5 partnership/product chronology were checked; other claims still need verification, including antitrust remedy chronology, Nokia impairment details, Azure market ranking, and remaining evolving product claims."
       ],
       "referencesChecked": [
         "Microsoft, The History of Microsoft - 1975: https://learn.microsoft.com/en-us/shows/history/history-of-microsoft-1975",
@@ -163,13 +167,15 @@
         "Microsoft, Announcing Microsoft Copilot and Microsoft 365 Copilot availability (2023): https://blogs.microsoft.com/blog/2023/09/21/announcing-microsoft-copilot-your-everyday-ai-companion/",
         "Microsoft, Introducing Microsoft Security Copilot (2023): https://blogs.microsoft.com/blog/2023/03/28/introducing-microsoft-security-copilot-empowering-defenders-at-the-speed-of-ai/",
         "GitHub, Introducing GitHub Copilot (2021 technical preview): https://github.blog/news-insights/product-news/introducing-github-copilot-ai-pair-programmer/",
-        "Microsoft, Introducing Copilot+ PCs (2024): https://blogs.microsoft.com/blog/2024/05/20/introducing-copilot-pcs/"
+        "Microsoft, Introducing Copilot+ PCs (2024): https://blogs.microsoft.com/blog/2024/05/20/introducing-copilot-pcs/",
+        "Computer History Museum, Microsoft MS-DOS early source code and 86-DOS licensing history: https://computerhistory.org/blog/microsoft-ms-dos-early-source-code/",
+        "Microsoft Learn, The History of Microsoft - 1981 (IBM PC launch and Microsoft entry into OS business): https://learn.microsoft.com/en-us/shows/history/history-of-microsoft-1981"
       ]
     },
     "post/history-of-microsoft/index.de.md": {
       "source": "post/history-of-microsoft/index.md",
-      "sourceHash": "47baadb9cbbb4de50b5ab91dbb2021923c123dd61f27d08360098c3745ab6e1f",
-      "translationHash": "228d940c0de50c3a27a2078a3a8ccbdf19e80947fc6f510ae24543120a73805a",
+      "sourceHash": "436b220c12448f78393e77b3bb02128a5b1de68a979455a89708432b4ed84a10",
+      "translationHash": "5f87a8aba8c2b1ec652e7dda4eee43138205a1be26b7cccdec53c23bb858905e",
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
@@ -177,7 +183,7 @@
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the DE edition with the Japanese introduction and all six numbered sections, including the four subsections under section 4. Replaced the former two-section summary with complete coverage of the source; no additional omission or meaning change was found. On 2026-12-19, revised section 5 in all 12 editions to distinguish the 2019 Azure-exclusive partnership terms from the April 2026 amendment. The current amendment keeps Microsoft as primary cloud partner, permits OpenAI products on other clouds, and makes Microsoft’s model/product IP license non-exclusive through 2032. Also replaced sweeping integration and market-dominance claims with dated product announcements: ChatGPT release, Bing/Edge preview, Bing Chat rename, Microsoft 365 Copilot availability, Security Copilot announcement, GitHub Copilot’s earlier technical preview, and Copilot+ PC/NPU launch details. Checked against Microsoft, OpenAI, and GitHub primary sources."
+          "note": "Compared the DE edition with the Japanese introduction and all six numbered sections, including the four subsections under section 4. Replaced the former two-section summary with complete coverage of the source; no additional omission or meaning change was found. On 2026-12-19, revised section 5 in all 12 editions to distinguish the 2019 Azure-exclusive partnership terms from the April 2026 amendment. The current amendment keeps Microsoft as primary cloud partner, permits OpenAI products on other clouds, and makes Microsoft’s model/product IP license non-exclusive through 2032. Also replaced sweeping integration and market-dominance claims with dated product announcements: ChatGPT release, Bing/Edge preview, Bing Chat rename, Microsoft 365 Copilot availability, Security Copilot announcement, GitHub Copilot’s earlier technical preview, and Copilot+ PC/NPU launch details. Checked against Microsoft, OpenAI, and GitHub primary sources. On 2026-12-19, rechecked section 1 DOS chronology in Japanese and all 12 existing editions: Microsoft first licensed SCP's 86-DOS, acquired all rights in 1981, IBM shipped PC DOS, and Microsoft licensed MS-DOS to other manufacturers. Corrected the source and translations to distinguish these steps; checked against the Computer History Museum historical account and Microsoft Learn's 1981 chronology. Other founding/Altair claims remain outside this fact-check."
         },
         "terminology": {
           "status": "checked",
@@ -185,7 +191,7 @@
         },
         "mathematics": {
           "status": "not_applicable",
-          "note": "No mathematical derivations or formulas. Dates, valuations, and quantities were checked for faithful transfer from the Japanese source, but not every underlying historical claim was independently verified. Section 5 investment amount, dates, agreement term, and Copilot+ NPU figure were checked against first-party sources."
+          "note": "No mathematical derivations or formulas. Dates, valuations, and quantities were checked for faithful transfer from the Japanese source, but not every underlying historical claim was independently verified. Section 5 investment amount, dates, agreement term, and Copilot+ NPU figure were checked against first-party sources. Section 1 DOS dates and product names were checked for meaning and factual chronology; no exact contract wording or transaction amounts are claimed."
         },
         "code": {
           "status": "not_applicable",
@@ -196,11 +202,11 @@
           "note": "The two localized internal hrefs are present in the de source and still target the localized routes; the recorded live-route check predates the latest prose edits, so regenerate the article-only render before publication verification."
         }
       },
-      "summary": "AI comparison of the de edition against the Japanese source. The translation now covers the introduction and all six sections, with all four section 4 subsections and both localized internal links. On 2026-12-19, revised section 5 across all 12 existing translations to reflect the original 2019 Microsoft–OpenAI investment and Azure partnership, the current April 2026 amended cloud and IP terms, the dated 2021–24 Copilot product history, and Copilot+ PC NPU launch details. Removed unsourced market-rank, productivity, leadership, and hardware-standard claims. The Japanese source and translations now have matching four-paragraph coverage.",
+      "summary": "AI comparison of the de edition against the Japanese source. The translation now covers the introduction and all six sections, with all four section 4 subsections and both localized internal links. On 2026-12-19, revised section 5 across all 12 existing translations to reflect the original 2019 Microsoft–OpenAI investment and Azure partnership, the current April 2026 amended cloud and IP terms, the dated 2021–24 Copilot product history, and Copilot+ PC NPU launch details. Removed unsourced market-rank, productivity, leadership, and hardware-standard claims. The Japanese source and translations now have matching four-paragraph coverage. On 2026-12-19, corrected the section 1 86-DOS/MS-DOS chronology across the Japanese source and all 12 existing translations, distinguishing the initial SCP license, 1981 rights acquisition, IBM PC DOS, and MS-DOS licensing to other manufacturers.",
       "limitations": [
         "AI reviewer; no native-language editor sign-off.",
         "Review is article and translation-scope only; no full-site accessibility, visual, performance, or deployed-page review is recorded here.",
-        "This remains a targeted, incomplete historical fact-check. Section 5 partnership and product chronology was checked through April 2026; other claims still need verification, including exact MS-DOS transaction terms, antitrust remedy chronology, Nokia impairment amount, Azure market ranking, and remaining evolving product claims."
+        "This remains a targeted, incomplete historical fact-check. Section 1 DOS chronology and section 5 partnership/product chronology were checked; other claims still need verification, including antitrust remedy chronology, Nokia impairment details, Azure market ranking, and remaining evolving product claims."
       ],
       "referencesChecked": [
         "Microsoft, The History of Microsoft - 1975: https://learn.microsoft.com/en-us/shows/history/history-of-microsoft-1975",
@@ -218,13 +224,15 @@
         "Microsoft, Announcing Microsoft Copilot and Microsoft 365 Copilot availability (2023): https://blogs.microsoft.com/blog/2023/09/21/announcing-microsoft-copilot-your-everyday-ai-companion/",
         "Microsoft, Introducing Microsoft Security Copilot (2023): https://blogs.microsoft.com/blog/2023/03/28/introducing-microsoft-security-copilot-empowering-defenders-at-the-speed-of-ai/",
         "GitHub, Introducing GitHub Copilot (2021 technical preview): https://github.blog/news-insights/product-news/introducing-github-copilot-ai-pair-programmer/",
-        "Microsoft, Introducing Copilot+ PCs (2024): https://blogs.microsoft.com/blog/2024/05/20/introducing-copilot-pcs/"
+        "Microsoft, Introducing Copilot+ PCs (2024): https://blogs.microsoft.com/blog/2024/05/20/introducing-copilot-pcs/",
+        "Computer History Museum, Microsoft MS-DOS early source code and 86-DOS licensing history: https://computerhistory.org/blog/microsoft-ms-dos-early-source-code/",
+        "Microsoft Learn, The History of Microsoft - 1981 (IBM PC launch and Microsoft entry into OS business): https://learn.microsoft.com/en-us/shows/history/history-of-microsoft-1981"
       ]
     },
     "post/history-of-microsoft/index.pt.md": {
       "source": "post/history-of-microsoft/index.md",
-      "sourceHash": "47baadb9cbbb4de50b5ab91dbb2021923c123dd61f27d08360098c3745ab6e1f",
-      "translationHash": "c2e6653e5278f6b07945c875b24bd8056d08f14fb190ca23561bc0d7a4e888c5",
+      "sourceHash": "436b220c12448f78393e77b3bb02128a5b1de68a979455a89708432b4ed84a10",
+      "translationHash": "b128943f1277442afd3316b3ed5060347377bbefce48f0107c5275c4939e899b",
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
@@ -232,7 +240,7 @@
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the PT edition with the Japanese introduction and all six numbered sections, including the four subsections under section 4. Replaced the former two-section summary with complete coverage of the source; no additional omission or meaning change was found. On 2026-12-19, revised section 5 in all 12 editions to distinguish the 2019 Azure-exclusive partnership terms from the April 2026 amendment. The current amendment keeps Microsoft as primary cloud partner, permits OpenAI products on other clouds, and makes Microsoft’s model/product IP license non-exclusive through 2032. Also replaced sweeping integration and market-dominance claims with dated product announcements: ChatGPT release, Bing/Edge preview, Bing Chat rename, Microsoft 365 Copilot availability, Security Copilot announcement, GitHub Copilot’s earlier technical preview, and Copilot+ PC/NPU launch details. Checked against Microsoft, OpenAI, and GitHub primary sources."
+          "note": "Compared the PT edition with the Japanese introduction and all six numbered sections, including the four subsections under section 4. Replaced the former two-section summary with complete coverage of the source; no additional omission or meaning change was found. On 2026-12-19, revised section 5 in all 12 editions to distinguish the 2019 Azure-exclusive partnership terms from the April 2026 amendment. The current amendment keeps Microsoft as primary cloud partner, permits OpenAI products on other clouds, and makes Microsoft’s model/product IP license non-exclusive through 2032. Also replaced sweeping integration and market-dominance claims with dated product announcements: ChatGPT release, Bing/Edge preview, Bing Chat rename, Microsoft 365 Copilot availability, Security Copilot announcement, GitHub Copilot’s earlier technical preview, and Copilot+ PC/NPU launch details. Checked against Microsoft, OpenAI, and GitHub primary sources. On 2026-12-19, rechecked section 1 DOS chronology in Japanese and all 12 existing editions: Microsoft first licensed SCP's 86-DOS, acquired all rights in 1981, IBM shipped PC DOS, and Microsoft licensed MS-DOS to other manufacturers. Corrected the source and translations to distinguish these steps; checked against the Computer History Museum historical account and Microsoft Learn's 1981 chronology. Other founding/Altair claims remain outside this fact-check."
         },
         "terminology": {
           "status": "checked",
@@ -240,7 +248,7 @@
         },
         "mathematics": {
           "status": "not_applicable",
-          "note": "No mathematical derivations or formulas. Dates, valuations, and quantities were checked for faithful transfer from the Japanese source, but not every underlying historical claim was independently verified. Section 5 investment amount, dates, agreement term, and Copilot+ NPU figure were checked against first-party sources."
+          "note": "No mathematical derivations or formulas. Dates, valuations, and quantities were checked for faithful transfer from the Japanese source, but not every underlying historical claim was independently verified. Section 5 investment amount, dates, agreement term, and Copilot+ NPU figure were checked against first-party sources. Section 1 DOS dates and product names were checked for meaning and factual chronology; no exact contract wording or transaction amounts are claimed."
         },
         "code": {
           "status": "not_applicable",
@@ -251,11 +259,11 @@
           "note": "The two localized internal hrefs are present in the pt source and still target the localized routes; the recorded live-route check predates the latest prose edits, so regenerate the article-only render before publication verification."
         }
       },
-      "summary": "AI comparison of the pt edition against the Japanese source. The translation now covers the introduction and all six sections, with all four section 4 subsections and both localized internal links. On 2026-12-19, revised section 5 across all 12 existing translations to reflect the original 2019 Microsoft–OpenAI investment and Azure partnership, the current April 2026 amended cloud and IP terms, the dated 2021–24 Copilot product history, and Copilot+ PC NPU launch details. Removed unsourced market-rank, productivity, leadership, and hardware-standard claims. The Japanese source and translations now have matching four-paragraph coverage.",
+      "summary": "AI comparison of the pt edition against the Japanese source. The translation now covers the introduction and all six sections, with all four section 4 subsections and both localized internal links. On 2026-12-19, revised section 5 across all 12 existing translations to reflect the original 2019 Microsoft–OpenAI investment and Azure partnership, the current April 2026 amended cloud and IP terms, the dated 2021–24 Copilot product history, and Copilot+ PC NPU launch details. Removed unsourced market-rank, productivity, leadership, and hardware-standard claims. The Japanese source and translations now have matching four-paragraph coverage. On 2026-12-19, corrected the section 1 86-DOS/MS-DOS chronology across the Japanese source and all 12 existing translations, distinguishing the initial SCP license, 1981 rights acquisition, IBM PC DOS, and MS-DOS licensing to other manufacturers.",
       "limitations": [
         "AI reviewer; no native-language editor sign-off.",
         "Review is article and translation-scope only; no full-site accessibility, visual, performance, or deployed-page review is recorded here.",
-        "This remains a targeted, incomplete historical fact-check. Section 5 partnership and product chronology was checked through April 2026; other claims still need verification, including exact MS-DOS transaction terms, antitrust remedy chronology, Nokia impairment amount, Azure market ranking, and remaining evolving product claims."
+        "This remains a targeted, incomplete historical fact-check. Section 1 DOS chronology and section 5 partnership/product chronology were checked; other claims still need verification, including antitrust remedy chronology, Nokia impairment details, Azure market ranking, and remaining evolving product claims."
       ],
       "referencesChecked": [
         "Microsoft, The History of Microsoft - 1975: https://learn.microsoft.com/en-us/shows/history/history-of-microsoft-1975",
@@ -273,13 +281,15 @@
         "Microsoft, Announcing Microsoft Copilot and Microsoft 365 Copilot availability (2023): https://blogs.microsoft.com/blog/2023/09/21/announcing-microsoft-copilot-your-everyday-ai-companion/",
         "Microsoft, Introducing Microsoft Security Copilot (2023): https://blogs.microsoft.com/blog/2023/03/28/introducing-microsoft-security-copilot-empowering-defenders-at-the-speed-of-ai/",
         "GitHub, Introducing GitHub Copilot (2021 technical preview): https://github.blog/news-insights/product-news/introducing-github-copilot-ai-pair-programmer/",
-        "Microsoft, Introducing Copilot+ PCs (2024): https://blogs.microsoft.com/blog/2024/05/20/introducing-copilot-pcs/"
+        "Microsoft, Introducing Copilot+ PCs (2024): https://blogs.microsoft.com/blog/2024/05/20/introducing-copilot-pcs/",
+        "Computer History Museum, Microsoft MS-DOS early source code and 86-DOS licensing history: https://computerhistory.org/blog/microsoft-ms-dos-early-source-code/",
+        "Microsoft Learn, The History of Microsoft - 1981 (IBM PC launch and Microsoft entry into OS business): https://learn.microsoft.com/en-us/shows/history/history-of-microsoft-1981"
       ]
     },
     "post/history-of-microsoft/index.ru.md": {
       "source": "post/history-of-microsoft/index.md",
-      "sourceHash": "47baadb9cbbb4de50b5ab91dbb2021923c123dd61f27d08360098c3745ab6e1f",
-      "translationHash": "4faa24fe9fad8d6418d586094b085602d14630d54e32f446a943de91955e4d23",
+      "sourceHash": "436b220c12448f78393e77b3bb02128a5b1de68a979455a89708432b4ed84a10",
+      "translationHash": "51dd0432a8086dd3ebdd5b346bf466851b8e7902b8b8dd81d8da0194e808baf2",
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
@@ -287,7 +297,7 @@
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the RU edition with the Japanese introduction and all six numbered sections, including the four subsections under section 4. Replaced the former two-section summary with complete coverage of the source; no additional omission or meaning change was found. On 2026-12-19, revised section 5 in all 12 editions to distinguish the 2019 Azure-exclusive partnership terms from the April 2026 amendment. The current amendment keeps Microsoft as primary cloud partner, permits OpenAI products on other clouds, and makes Microsoft’s model/product IP license non-exclusive through 2032. Also replaced sweeping integration and market-dominance claims with dated product announcements: ChatGPT release, Bing/Edge preview, Bing Chat rename, Microsoft 365 Copilot availability, Security Copilot announcement, GitHub Copilot’s earlier technical preview, and Copilot+ PC/NPU launch details. Checked against Microsoft, OpenAI, and GitHub primary sources."
+          "note": "Compared the RU edition with the Japanese introduction and all six numbered sections, including the four subsections under section 4. Replaced the former two-section summary with complete coverage of the source; no additional omission or meaning change was found. On 2026-12-19, revised section 5 in all 12 editions to distinguish the 2019 Azure-exclusive partnership terms from the April 2026 amendment. The current amendment keeps Microsoft as primary cloud partner, permits OpenAI products on other clouds, and makes Microsoft’s model/product IP license non-exclusive through 2032. Also replaced sweeping integration and market-dominance claims with dated product announcements: ChatGPT release, Bing/Edge preview, Bing Chat rename, Microsoft 365 Copilot availability, Security Copilot announcement, GitHub Copilot’s earlier technical preview, and Copilot+ PC/NPU launch details. Checked against Microsoft, OpenAI, and GitHub primary sources. On 2026-12-19, rechecked section 1 DOS chronology in Japanese and all 12 existing editions: Microsoft first licensed SCP's 86-DOS, acquired all rights in 1981, IBM shipped PC DOS, and Microsoft licensed MS-DOS to other manufacturers. Corrected the source and translations to distinguish these steps; checked against the Computer History Museum historical account and Microsoft Learn's 1981 chronology. Other founding/Altair claims remain outside this fact-check."
         },
         "terminology": {
           "status": "checked",
@@ -295,7 +305,7 @@
         },
         "mathematics": {
           "status": "not_applicable",
-          "note": "No mathematical derivations or formulas. Dates, valuations, and quantities were checked for faithful transfer from the Japanese source, but not every underlying historical claim was independently verified. Section 5 investment amount, dates, agreement term, and Copilot+ NPU figure were checked against first-party sources."
+          "note": "No mathematical derivations or formulas. Dates, valuations, and quantities were checked for faithful transfer from the Japanese source, but not every underlying historical claim was independently verified. Section 5 investment amount, dates, agreement term, and Copilot+ NPU figure were checked against first-party sources. Section 1 DOS dates and product names were checked for meaning and factual chronology; no exact contract wording or transaction amounts are claimed."
         },
         "code": {
           "status": "not_applicable",
@@ -306,11 +316,11 @@
           "note": "The two localized internal hrefs are present in the ru source and still target the localized routes; the recorded live-route check predates the latest prose edits, so regenerate the article-only render before publication verification."
         }
       },
-      "summary": "AI comparison of the ru edition against the Japanese source. The translation now covers the introduction and all six sections, with all four section 4 subsections and both localized internal links. On 2026-12-19, revised section 5 across all 12 existing translations to reflect the original 2019 Microsoft–OpenAI investment and Azure partnership, the current April 2026 amended cloud and IP terms, the dated 2021–24 Copilot product history, and Copilot+ PC NPU launch details. Removed unsourced market-rank, productivity, leadership, and hardware-standard claims. The Japanese source and translations now have matching four-paragraph coverage.",
+      "summary": "AI comparison of the ru edition against the Japanese source. The translation now covers the introduction and all six sections, with all four section 4 subsections and both localized internal links. On 2026-12-19, revised section 5 across all 12 existing translations to reflect the original 2019 Microsoft–OpenAI investment and Azure partnership, the current April 2026 amended cloud and IP terms, the dated 2021–24 Copilot product history, and Copilot+ PC NPU launch details. Removed unsourced market-rank, productivity, leadership, and hardware-standard claims. The Japanese source and translations now have matching four-paragraph coverage. On 2026-12-19, corrected the section 1 86-DOS/MS-DOS chronology across the Japanese source and all 12 existing translations, distinguishing the initial SCP license, 1981 rights acquisition, IBM PC DOS, and MS-DOS licensing to other manufacturers.",
       "limitations": [
         "AI reviewer; no native-language editor sign-off.",
         "Review is article and translation-scope only; no full-site accessibility, visual, performance, or deployed-page review is recorded here.",
-        "This remains a targeted, incomplete historical fact-check. Section 5 partnership and product chronology was checked through April 2026; other claims still need verification, including exact MS-DOS transaction terms, antitrust remedy chronology, Nokia impairment amount, Azure market ranking, and remaining evolving product claims."
+        "This remains a targeted, incomplete historical fact-check. Section 1 DOS chronology and section 5 partnership/product chronology were checked; other claims still need verification, including antitrust remedy chronology, Nokia impairment details, Azure market ranking, and remaining evolving product claims."
       ],
       "referencesChecked": [
         "Microsoft, The History of Microsoft - 1975: https://learn.microsoft.com/en-us/shows/history/history-of-microsoft-1975",
@@ -328,13 +338,15 @@
         "Microsoft, Announcing Microsoft Copilot and Microsoft 365 Copilot availability (2023): https://blogs.microsoft.com/blog/2023/09/21/announcing-microsoft-copilot-your-everyday-ai-companion/",
         "Microsoft, Introducing Microsoft Security Copilot (2023): https://blogs.microsoft.com/blog/2023/03/28/introducing-microsoft-security-copilot-empowering-defenders-at-the-speed-of-ai/",
         "GitHub, Introducing GitHub Copilot (2021 technical preview): https://github.blog/news-insights/product-news/introducing-github-copilot-ai-pair-programmer/",
-        "Microsoft, Introducing Copilot+ PCs (2024): https://blogs.microsoft.com/blog/2024/05/20/introducing-copilot-pcs/"
+        "Microsoft, Introducing Copilot+ PCs (2024): https://blogs.microsoft.com/blog/2024/05/20/introducing-copilot-pcs/",
+        "Computer History Museum, Microsoft MS-DOS early source code and 86-DOS licensing history: https://computerhistory.org/blog/microsoft-ms-dos-early-source-code/",
+        "Microsoft Learn, The History of Microsoft - 1981 (IBM PC launch and Microsoft entry into OS business): https://learn.microsoft.com/en-us/shows/history/history-of-microsoft-1981"
       ]
     },
     "post/history-of-microsoft/index.id.md": {
       "source": "post/history-of-microsoft/index.md",
-      "sourceHash": "47baadb9cbbb4de50b5ab91dbb2021923c123dd61f27d08360098c3745ab6e1f",
-      "translationHash": "6385098e5c6956c7c80ef918d43d6508d6944f967a115986ca960b36bc692d7a",
+      "sourceHash": "436b220c12448f78393e77b3bb02128a5b1de68a979455a89708432b4ed84a10",
+      "translationHash": "9a19c9f658943d2f06c02a415dda1b7162fde6783f06e14e8853f1047f31ce09",
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
@@ -342,7 +354,7 @@
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the ID edition with the Japanese introduction and all six numbered sections, including the four subsections under section 4. Replaced the former two-section summary with complete coverage of the source; no additional omission or meaning change was found. On 2026-12-19, revised section 5 in all 12 editions to distinguish the 2019 Azure-exclusive partnership terms from the April 2026 amendment. The current amendment keeps Microsoft as primary cloud partner, permits OpenAI products on other clouds, and makes Microsoft’s model/product IP license non-exclusive through 2032. Also replaced sweeping integration and market-dominance claims with dated product announcements: ChatGPT release, Bing/Edge preview, Bing Chat rename, Microsoft 365 Copilot availability, Security Copilot announcement, GitHub Copilot’s earlier technical preview, and Copilot+ PC/NPU launch details. Checked against Microsoft, OpenAI, and GitHub primary sources."
+          "note": "Compared the ID edition with the Japanese introduction and all six numbered sections, including the four subsections under section 4. Replaced the former two-section summary with complete coverage of the source; no additional omission or meaning change was found. On 2026-12-19, revised section 5 in all 12 editions to distinguish the 2019 Azure-exclusive partnership terms from the April 2026 amendment. The current amendment keeps Microsoft as primary cloud partner, permits OpenAI products on other clouds, and makes Microsoft’s model/product IP license non-exclusive through 2032. Also replaced sweeping integration and market-dominance claims with dated product announcements: ChatGPT release, Bing/Edge preview, Bing Chat rename, Microsoft 365 Copilot availability, Security Copilot announcement, GitHub Copilot’s earlier technical preview, and Copilot+ PC/NPU launch details. Checked against Microsoft, OpenAI, and GitHub primary sources. On 2026-12-19, rechecked section 1 DOS chronology in Japanese and all 12 existing editions: Microsoft first licensed SCP's 86-DOS, acquired all rights in 1981, IBM shipped PC DOS, and Microsoft licensed MS-DOS to other manufacturers. Corrected the source and translations to distinguish these steps; checked against the Computer History Museum historical account and Microsoft Learn's 1981 chronology. Other founding/Altair claims remain outside this fact-check."
         },
         "terminology": {
           "status": "checked",
@@ -350,7 +362,7 @@
         },
         "mathematics": {
           "status": "not_applicable",
-          "note": "No mathematical derivations or formulas. Dates, valuations, and quantities were checked for faithful transfer from the Japanese source, but not every underlying historical claim was independently verified. Section 5 investment amount, dates, agreement term, and Copilot+ NPU figure were checked against first-party sources."
+          "note": "No mathematical derivations or formulas. Dates, valuations, and quantities were checked for faithful transfer from the Japanese source, but not every underlying historical claim was independently verified. Section 5 investment amount, dates, agreement term, and Copilot+ NPU figure were checked against first-party sources. Section 1 DOS dates and product names were checked for meaning and factual chronology; no exact contract wording or transaction amounts are claimed."
         },
         "code": {
           "status": "not_applicable",
@@ -361,11 +373,11 @@
           "note": "The two localized internal hrefs are present in the id source and still target the localized routes; the recorded live-route check predates the latest prose edits, so regenerate the article-only render before publication verification."
         }
       },
-      "summary": "AI comparison of the id edition against the Japanese source. The translation now covers the introduction and all six sections, with all four section 4 subsections and both localized internal links. On 2026-12-19, revised section 5 across all 12 existing translations to reflect the original 2019 Microsoft–OpenAI investment and Azure partnership, the current April 2026 amended cloud and IP terms, the dated 2021–24 Copilot product history, and Copilot+ PC NPU launch details. Removed unsourced market-rank, productivity, leadership, and hardware-standard claims. The Japanese source and translations now have matching four-paragraph coverage.",
+      "summary": "AI comparison of the id edition against the Japanese source. The translation now covers the introduction and all six sections, with all four section 4 subsections and both localized internal links. On 2026-12-19, revised section 5 across all 12 existing translations to reflect the original 2019 Microsoft–OpenAI investment and Azure partnership, the current April 2026 amended cloud and IP terms, the dated 2021–24 Copilot product history, and Copilot+ PC NPU launch details. Removed unsourced market-rank, productivity, leadership, and hardware-standard claims. The Japanese source and translations now have matching four-paragraph coverage. On 2026-12-19, corrected the section 1 86-DOS/MS-DOS chronology across the Japanese source and all 12 existing translations, distinguishing the initial SCP license, 1981 rights acquisition, IBM PC DOS, and MS-DOS licensing to other manufacturers.",
       "limitations": [
         "AI reviewer; no native-language editor sign-off.",
         "Review is article and translation-scope only; no full-site accessibility, visual, performance, or deployed-page review is recorded here.",
-        "This remains a targeted, incomplete historical fact-check. Section 5 partnership and product chronology was checked through April 2026; other claims still need verification, including exact MS-DOS transaction terms, antitrust remedy chronology, Nokia impairment amount, Azure market ranking, and remaining evolving product claims."
+        "This remains a targeted, incomplete historical fact-check. Section 1 DOS chronology and section 5 partnership/product chronology were checked; other claims still need verification, including antitrust remedy chronology, Nokia impairment details, Azure market ranking, and remaining evolving product claims."
       ],
       "referencesChecked": [
         "Microsoft, The History of Microsoft - 1975: https://learn.microsoft.com/en-us/shows/history/history-of-microsoft-1975",
@@ -383,13 +395,15 @@
         "Microsoft, Announcing Microsoft Copilot and Microsoft 365 Copilot availability (2023): https://blogs.microsoft.com/blog/2023/09/21/announcing-microsoft-copilot-your-everyday-ai-companion/",
         "Microsoft, Introducing Microsoft Security Copilot (2023): https://blogs.microsoft.com/blog/2023/03/28/introducing-microsoft-security-copilot-empowering-defenders-at-the-speed-of-ai/",
         "GitHub, Introducing GitHub Copilot (2021 technical preview): https://github.blog/news-insights/product-news/introducing-github-copilot-ai-pair-programmer/",
-        "Microsoft, Introducing Copilot+ PCs (2024): https://blogs.microsoft.com/blog/2024/05/20/introducing-copilot-pcs/"
+        "Microsoft, Introducing Copilot+ PCs (2024): https://blogs.microsoft.com/blog/2024/05/20/introducing-copilot-pcs/",
+        "Computer History Museum, Microsoft MS-DOS early source code and 86-DOS licensing history: https://computerhistory.org/blog/microsoft-ms-dos-early-source-code/",
+        "Microsoft Learn, The History of Microsoft - 1981 (IBM PC launch and Microsoft entry into OS business): https://learn.microsoft.com/en-us/shows/history/history-of-microsoft-1981"
       ]
     },
     "post/history-of-microsoft/index.hi.md": {
       "source": "post/history-of-microsoft/index.md",
-      "sourceHash": "47baadb9cbbb4de50b5ab91dbb2021923c123dd61f27d08360098c3745ab6e1f",
-      "translationHash": "774532c3d83a96a4233d860a821bf83485571f640c7f82a8d3ad8f900e54bd6d",
+      "sourceHash": "436b220c12448f78393e77b3bb02128a5b1de68a979455a89708432b4ed84a10",
+      "translationHash": "9bdaad8924905ed5bab11ed40ebf6c3c20342cc5190c93a070c70890325b5f5a",
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
@@ -397,7 +411,7 @@
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the HI edition with the Japanese introduction and all six numbered sections, including the four subsections under section 4. Replaced the former two-section summary with complete coverage of the source; no additional omission or meaning change was found. On 2026-12-19, revised section 5 in all 12 editions to distinguish the 2019 Azure-exclusive partnership terms from the April 2026 amendment. The current amendment keeps Microsoft as primary cloud partner, permits OpenAI products on other clouds, and makes Microsoft’s model/product IP license non-exclusive through 2032. Also replaced sweeping integration and market-dominance claims with dated product announcements: ChatGPT release, Bing/Edge preview, Bing Chat rename, Microsoft 365 Copilot availability, Security Copilot announcement, GitHub Copilot’s earlier technical preview, and Copilot+ PC/NPU launch details. Checked against Microsoft, OpenAI, and GitHub primary sources."
+          "note": "Compared the HI edition with the Japanese introduction and all six numbered sections, including the four subsections under section 4. Replaced the former two-section summary with complete coverage of the source; no additional omission or meaning change was found. On 2026-12-19, revised section 5 in all 12 editions to distinguish the 2019 Azure-exclusive partnership terms from the April 2026 amendment. The current amendment keeps Microsoft as primary cloud partner, permits OpenAI products on other clouds, and makes Microsoft’s model/product IP license non-exclusive through 2032. Also replaced sweeping integration and market-dominance claims with dated product announcements: ChatGPT release, Bing/Edge preview, Bing Chat rename, Microsoft 365 Copilot availability, Security Copilot announcement, GitHub Copilot’s earlier technical preview, and Copilot+ PC/NPU launch details. Checked against Microsoft, OpenAI, and GitHub primary sources. On 2026-12-19, rechecked section 1 DOS chronology in Japanese and all 12 existing editions: Microsoft first licensed SCP's 86-DOS, acquired all rights in 1981, IBM shipped PC DOS, and Microsoft licensed MS-DOS to other manufacturers. Corrected the source and translations to distinguish these steps; checked against the Computer History Museum historical account and Microsoft Learn's 1981 chronology. Other founding/Altair claims remain outside this fact-check."
         },
         "terminology": {
           "status": "checked",
@@ -405,7 +419,7 @@
         },
         "mathematics": {
           "status": "not_applicable",
-          "note": "No mathematical derivations or formulas. Dates, valuations, and quantities were checked for faithful transfer from the Japanese source, but not every underlying historical claim was independently verified. Section 5 investment amount, dates, agreement term, and Copilot+ NPU figure were checked against first-party sources."
+          "note": "No mathematical derivations or formulas. Dates, valuations, and quantities were checked for faithful transfer from the Japanese source, but not every underlying historical claim was independently verified. Section 5 investment amount, dates, agreement term, and Copilot+ NPU figure were checked against first-party sources. Section 1 DOS dates and product names were checked for meaning and factual chronology; no exact contract wording or transaction amounts are claimed."
         },
         "code": {
           "status": "not_applicable",
@@ -416,11 +430,11 @@
           "note": "The two localized internal hrefs are present in the hi source and still target the localized routes; the recorded live-route check predates the latest prose edits, so regenerate the article-only render before publication verification."
         }
       },
-      "summary": "AI comparison of the hi edition against the Japanese source. The translation now covers the introduction and all six sections, with all four section 4 subsections and both localized internal links. On 2026-12-19, revised section 5 across all 12 existing translations to reflect the original 2019 Microsoft–OpenAI investment and Azure partnership, the current April 2026 amended cloud and IP terms, the dated 2021–24 Copilot product history, and Copilot+ PC NPU launch details. Removed unsourced market-rank, productivity, leadership, and hardware-standard claims. The Japanese source and translations now have matching four-paragraph coverage.",
+      "summary": "AI comparison of the hi edition against the Japanese source. The translation now covers the introduction and all six sections, with all four section 4 subsections and both localized internal links. On 2026-12-19, revised section 5 across all 12 existing translations to reflect the original 2019 Microsoft–OpenAI investment and Azure partnership, the current April 2026 amended cloud and IP terms, the dated 2021–24 Copilot product history, and Copilot+ PC NPU launch details. Removed unsourced market-rank, productivity, leadership, and hardware-standard claims. The Japanese source and translations now have matching four-paragraph coverage. On 2026-12-19, corrected the section 1 86-DOS/MS-DOS chronology across the Japanese source and all 12 existing translations, distinguishing the initial SCP license, 1981 rights acquisition, IBM PC DOS, and MS-DOS licensing to other manufacturers.",
       "limitations": [
         "AI reviewer; no native-language editor sign-off.",
         "Review is article and translation-scope only; no full-site accessibility, visual, performance, or deployed-page review is recorded here.",
-        "This remains a targeted, incomplete historical fact-check. Section 5 partnership and product chronology was checked through April 2026; other claims still need verification, including exact MS-DOS transaction terms, antitrust remedy chronology, Nokia impairment amount, Azure market ranking, and remaining evolving product claims."
+        "This remains a targeted, incomplete historical fact-check. Section 1 DOS chronology and section 5 partnership/product chronology were checked; other claims still need verification, including antitrust remedy chronology, Nokia impairment details, Azure market ranking, and remaining evolving product claims."
       ],
       "referencesChecked": [
         "Microsoft, The History of Microsoft - 1975: https://learn.microsoft.com/en-us/shows/history/history-of-microsoft-1975",
@@ -438,13 +452,15 @@
         "Microsoft, Announcing Microsoft Copilot and Microsoft 365 Copilot availability (2023): https://blogs.microsoft.com/blog/2023/09/21/announcing-microsoft-copilot-your-everyday-ai-companion/",
         "Microsoft, Introducing Microsoft Security Copilot (2023): https://blogs.microsoft.com/blog/2023/03/28/introducing-microsoft-security-copilot-empowering-defenders-at-the-speed-of-ai/",
         "GitHub, Introducing GitHub Copilot (2021 technical preview): https://github.blog/news-insights/product-news/introducing-github-copilot-ai-pair-programmer/",
-        "Microsoft, Introducing Copilot+ PCs (2024): https://blogs.microsoft.com/blog/2024/05/20/introducing-copilot-pcs/"
+        "Microsoft, Introducing Copilot+ PCs (2024): https://blogs.microsoft.com/blog/2024/05/20/introducing-copilot-pcs/",
+        "Computer History Museum, Microsoft MS-DOS early source code and 86-DOS licensing history: https://computerhistory.org/blog/microsoft-ms-dos-early-source-code/",
+        "Microsoft Learn, The History of Microsoft - 1981 (IBM PC launch and Microsoft entry into OS business): https://learn.microsoft.com/en-us/shows/history/history-of-microsoft-1981"
       ]
     },
     "post/history-of-microsoft/index.ar.md": {
       "source": "post/history-of-microsoft/index.md",
-      "sourceHash": "47baadb9cbbb4de50b5ab91dbb2021923c123dd61f27d08360098c3745ab6e1f",
-      "translationHash": "8e5f017a69d96f118b6249ea482c3b00295c224192e3dcf45d6a4e48725444d7",
+      "sourceHash": "436b220c12448f78393e77b3bb02128a5b1de68a979455a89708432b4ed84a10",
+      "translationHash": "dfa973b63f1c9a09059ae3b862a2d6f7e8fcd5d9ae4222dfaf98f17c7907d072",
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
@@ -452,7 +468,7 @@
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the ar edition with the Japanese introduction and all six numbered sections, including the four section 4 subsections. Expanded the former two-section summary to full source coverage; checked for omissions and material meaning changes. On 2026-12-19, revised section 5 in all 12 editions to distinguish the 2019 Azure-exclusive partnership terms from the April 2026 amendment. The current amendment keeps Microsoft as primary cloud partner, permits OpenAI products on other clouds, and makes Microsoft’s model/product IP license non-exclusive through 2032. Also replaced sweeping integration and market-dominance claims with dated product announcements: ChatGPT release, Bing/Edge preview, Bing Chat rename, Microsoft 365 Copilot availability, Security Copilot announcement, GitHub Copilot’s earlier technical preview, and Copilot+ PC/NPU launch details. Checked against Microsoft, OpenAI, and GitHub primary sources."
+          "note": "Compared the ar edition with the Japanese introduction and all six numbered sections, including the four section 4 subsections. Expanded the former two-section summary to full source coverage; checked for omissions and material meaning changes. On 2026-12-19, revised section 5 in all 12 editions to distinguish the 2019 Azure-exclusive partnership terms from the April 2026 amendment. The current amendment keeps Microsoft as primary cloud partner, permits OpenAI products on other clouds, and makes Microsoft’s model/product IP license non-exclusive through 2032. Also replaced sweeping integration and market-dominance claims with dated product announcements: ChatGPT release, Bing/Edge preview, Bing Chat rename, Microsoft 365 Copilot availability, Security Copilot announcement, GitHub Copilot’s earlier technical preview, and Copilot+ PC/NPU launch details. Checked against Microsoft, OpenAI, and GitHub primary sources. On 2026-12-19, rechecked section 1 DOS chronology in Japanese and all 12 existing editions: Microsoft first licensed SCP's 86-DOS, acquired all rights in 1981, IBM shipped PC DOS, and Microsoft licensed MS-DOS to other manufacturers. Corrected the source and translations to distinguish these steps; checked against the Computer History Museum historical account and Microsoft Learn's 1981 chronology. Other founding/Altair claims remain outside this fact-check."
         },
         "terminology": {
           "status": "checked",
@@ -460,7 +476,7 @@
         },
         "mathematics": {
           "status": "not_applicable",
-          "note": "No mathematical derivations or formulas. Dates, amounts, and quantities were compared with the Japanese source; underlying historical assertions were not comprehensively fact-checked. Section 5 investment amount, dates, agreement term, and Copilot+ NPU figure were checked against first-party sources."
+          "note": "No mathematical derivations or formulas. Dates, amounts, and quantities were compared with the Japanese source; underlying historical assertions were not comprehensively fact-checked. Section 5 investment amount, dates, agreement term, and Copilot+ NPU figure were checked against first-party sources. Section 1 DOS dates and product names were checked for meaning and factual chronology; no exact contract wording or transaction amounts are claimed."
         },
         "code": {
           "status": "not_applicable",
@@ -471,11 +487,11 @@
           "note": "The two localized internal hrefs are present in the ar source and still target the localized routes; the recorded live-route check predates the latest prose edits, so regenerate the article-only render before publication verification."
         }
       },
-      "summary": "AI comparison of the ar edition against the Japanese source. Replaced the former two-section summary with a full translation of the introduction and all six sections, including the four section 4 subsections, and localized both internal links. On 2026-12-19, revised section 5 across all 12 existing translations to reflect the original 2019 Microsoft–OpenAI investment and Azure partnership, the current April 2026 amended cloud and IP terms, the dated 2021–24 Copilot product history, and Copilot+ PC NPU launch details. Removed unsourced market-rank, productivity, leadership, and hardware-standard claims. The Japanese source and translations now have matching four-paragraph coverage.",
+      "summary": "AI comparison of the ar edition against the Japanese source. Replaced the former two-section summary with a full translation of the introduction and all six sections, including the four section 4 subsections, and localized both internal links. On 2026-12-19, revised section 5 across all 12 existing translations to reflect the original 2019 Microsoft–OpenAI investment and Azure partnership, the current April 2026 amended cloud and IP terms, the dated 2021–24 Copilot product history, and Copilot+ PC NPU launch details. Removed unsourced market-rank, productivity, leadership, and hardware-standard claims. The Japanese source and translations now have matching four-paragraph coverage. On 2026-12-19, corrected the section 1 86-DOS/MS-DOS chronology across the Japanese source and all 12 existing translations, distinguishing the initial SCP license, 1981 rights acquisition, IBM PC DOS, and MS-DOS licensing to other manufacturers.",
       "limitations": [
         "AI reviewer; no native-language editor sign-off.",
         "Review is article and translation-scope only; no full-site accessibility, visual, performance, or deployed-page review is recorded here.",
-        "This remains a targeted, incomplete historical fact-check. Section 5 partnership and product chronology was checked through April 2026; other claims still need verification, including exact MS-DOS transaction terms, antitrust remedy chronology, Nokia impairment amount, Azure market ranking, and remaining evolving product claims."
+        "This remains a targeted, incomplete historical fact-check. Section 1 DOS chronology and section 5 partnership/product chronology were checked; other claims still need verification, including antitrust remedy chronology, Nokia impairment details, Azure market ranking, and remaining evolving product claims."
       ],
       "referencesChecked": [
         "Microsoft Learn, The History of Microsoft - 1975: https://learn.microsoft.com/en-us/shows/history/history-of-microsoft-1975",
@@ -493,13 +509,15 @@
         "Microsoft, Announcing Microsoft Copilot and Microsoft 365 Copilot availability (2023): https://blogs.microsoft.com/blog/2023/09/21/announcing-microsoft-copilot-your-everyday-ai-companion/",
         "Microsoft, Introducing Microsoft Security Copilot (2023): https://blogs.microsoft.com/blog/2023/03/28/introducing-microsoft-security-copilot-empowering-defenders-at-the-speed-of-ai/",
         "GitHub, Introducing GitHub Copilot (2021 technical preview): https://github.blog/news-insights/product-news/introducing-github-copilot-ai-pair-programmer/",
-        "Microsoft, Introducing Copilot+ PCs (2024): https://blogs.microsoft.com/blog/2024/05/20/introducing-copilot-pcs/"
+        "Microsoft, Introducing Copilot+ PCs (2024): https://blogs.microsoft.com/blog/2024/05/20/introducing-copilot-pcs/",
+        "Computer History Museum, Microsoft MS-DOS early source code and 86-DOS licensing history: https://computerhistory.org/blog/microsoft-ms-dos-early-source-code/",
+        "Microsoft Learn, The History of Microsoft - 1981 (IBM PC launch and Microsoft entry into OS business): https://learn.microsoft.com/en-us/shows/history/history-of-microsoft-1981"
       ]
     },
     "post/history-of-microsoft/index.ko.md": {
       "source": "post/history-of-microsoft/index.md",
-      "sourceHash": "47baadb9cbbb4de50b5ab91dbb2021923c123dd61f27d08360098c3745ab6e1f",
-      "translationHash": "64b99a73bd8291403f20d746501e2dda2940c4d09c91320cda0b58a8c9a06765",
+      "sourceHash": "436b220c12448f78393e77b3bb02128a5b1de68a979455a89708432b4ed84a10",
+      "translationHash": "5f0d9111b2acf0137e2ee120945512a0e57884cc5675378ebc1da00fe1c9de83",
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
@@ -507,7 +525,7 @@
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the ko edition with the Japanese introduction and all six numbered sections, including the four section 4 subsections. Expanded the former two-section summary to full source coverage; checked for omissions and material meaning changes. On 2026-12-19, revised section 5 in all 12 editions to distinguish the 2019 Azure-exclusive partnership terms from the April 2026 amendment. The current amendment keeps Microsoft as primary cloud partner, permits OpenAI products on other clouds, and makes Microsoft’s model/product IP license non-exclusive through 2032. Also replaced sweeping integration and market-dominance claims with dated product announcements: ChatGPT release, Bing/Edge preview, Bing Chat rename, Microsoft 365 Copilot availability, Security Copilot announcement, GitHub Copilot’s earlier technical preview, and Copilot+ PC/NPU launch details. Checked against Microsoft, OpenAI, and GitHub primary sources."
+          "note": "Compared the ko edition with the Japanese introduction and all six numbered sections, including the four section 4 subsections. Expanded the former two-section summary to full source coverage; checked for omissions and material meaning changes. On 2026-12-19, revised section 5 in all 12 editions to distinguish the 2019 Azure-exclusive partnership terms from the April 2026 amendment. The current amendment keeps Microsoft as primary cloud partner, permits OpenAI products on other clouds, and makes Microsoft’s model/product IP license non-exclusive through 2032. Also replaced sweeping integration and market-dominance claims with dated product announcements: ChatGPT release, Bing/Edge preview, Bing Chat rename, Microsoft 365 Copilot availability, Security Copilot announcement, GitHub Copilot’s earlier technical preview, and Copilot+ PC/NPU launch details. Checked against Microsoft, OpenAI, and GitHub primary sources. On 2026-12-19, rechecked section 1 DOS chronology in Japanese and all 12 existing editions: Microsoft first licensed SCP's 86-DOS, acquired all rights in 1981, IBM shipped PC DOS, and Microsoft licensed MS-DOS to other manufacturers. Corrected the source and translations to distinguish these steps; checked against the Computer History Museum historical account and Microsoft Learn's 1981 chronology. Other founding/Altair claims remain outside this fact-check."
         },
         "terminology": {
           "status": "checked",
@@ -515,7 +533,7 @@
         },
         "mathematics": {
           "status": "not_applicable",
-          "note": "No mathematical derivations or formulas. Dates, amounts, and quantities were compared with the Japanese source; underlying historical assertions were not comprehensively fact-checked. Section 5 investment amount, dates, agreement term, and Copilot+ NPU figure were checked against first-party sources."
+          "note": "No mathematical derivations or formulas. Dates, amounts, and quantities were compared with the Japanese source; underlying historical assertions were not comprehensively fact-checked. Section 5 investment amount, dates, agreement term, and Copilot+ NPU figure were checked against first-party sources. Section 1 DOS dates and product names were checked for meaning and factual chronology; no exact contract wording or transaction amounts are claimed."
         },
         "code": {
           "status": "not_applicable",
@@ -526,11 +544,11 @@
           "note": "The two localized internal hrefs are present in the ko source and still target the localized routes; the recorded live-route check predates the latest prose edits, so regenerate the article-only render before publication verification."
         }
       },
-      "summary": "AI comparison of the ko edition against the Japanese source. Replaced the former two-section summary with a full translation of the introduction and all six sections, including the four section 4 subsections, and localized both internal links. On 2026-12-19, revised section 5 across all 12 existing translations to reflect the original 2019 Microsoft–OpenAI investment and Azure partnership, the current April 2026 amended cloud and IP terms, the dated 2021–24 Copilot product history, and Copilot+ PC NPU launch details. Removed unsourced market-rank, productivity, leadership, and hardware-standard claims. The Japanese source and translations now have matching four-paragraph coverage.",
+      "summary": "AI comparison of the ko edition against the Japanese source. Replaced the former two-section summary with a full translation of the introduction and all six sections, including the four section 4 subsections, and localized both internal links. On 2026-12-19, revised section 5 across all 12 existing translations to reflect the original 2019 Microsoft–OpenAI investment and Azure partnership, the current April 2026 amended cloud and IP terms, the dated 2021–24 Copilot product history, and Copilot+ PC NPU launch details. Removed unsourced market-rank, productivity, leadership, and hardware-standard claims. The Japanese source and translations now have matching four-paragraph coverage. On 2026-12-19, corrected the section 1 86-DOS/MS-DOS chronology across the Japanese source and all 12 existing translations, distinguishing the initial SCP license, 1981 rights acquisition, IBM PC DOS, and MS-DOS licensing to other manufacturers.",
       "limitations": [
         "AI reviewer; no native-language editor sign-off.",
         "Review is article and translation-scope only; no full-site accessibility, visual, performance, or deployed-page review is recorded here.",
-        "This remains a targeted, incomplete historical fact-check. Section 5 partnership and product chronology was checked through April 2026; other claims still need verification, including exact MS-DOS transaction terms, antitrust remedy chronology, Nokia impairment amount, Azure market ranking, and remaining evolving product claims."
+        "This remains a targeted, incomplete historical fact-check. Section 1 DOS chronology and section 5 partnership/product chronology were checked; other claims still need verification, including antitrust remedy chronology, Nokia impairment details, Azure market ranking, and remaining evolving product claims."
       ],
       "referencesChecked": [
         "Microsoft Learn, The History of Microsoft - 1975: https://learn.microsoft.com/en-us/shows/history/history-of-microsoft-1975",
@@ -548,13 +566,15 @@
         "Microsoft, Announcing Microsoft Copilot and Microsoft 365 Copilot availability (2023): https://blogs.microsoft.com/blog/2023/09/21/announcing-microsoft-copilot-your-everyday-ai-companion/",
         "Microsoft, Introducing Microsoft Security Copilot (2023): https://blogs.microsoft.com/blog/2023/03/28/introducing-microsoft-security-copilot-empowering-defenders-at-the-speed-of-ai/",
         "GitHub, Introducing GitHub Copilot (2021 technical preview): https://github.blog/news-insights/product-news/introducing-github-copilot-ai-pair-programmer/",
-        "Microsoft, Introducing Copilot+ PCs (2024): https://blogs.microsoft.com/blog/2024/05/20/introducing-copilot-pcs/"
+        "Microsoft, Introducing Copilot+ PCs (2024): https://blogs.microsoft.com/blog/2024/05/20/introducing-copilot-pcs/",
+        "Computer History Museum, Microsoft MS-DOS early source code and 86-DOS licensing history: https://computerhistory.org/blog/microsoft-ms-dos-early-source-code/",
+        "Microsoft Learn, The History of Microsoft - 1981 (IBM PC launch and Microsoft entry into OS business): https://learn.microsoft.com/en-us/shows/history/history-of-microsoft-1981"
       ]
     },
     "post/history-of-microsoft/index.zh-cn.md": {
       "source": "post/history-of-microsoft/index.md",
-      "sourceHash": "47baadb9cbbb4de50b5ab91dbb2021923c123dd61f27d08360098c3745ab6e1f",
-      "translationHash": "1be9d15eb394c4d1456c0d0419295ae05c1e1364aa95754a0c833338feb62b7c",
+      "sourceHash": "436b220c12448f78393e77b3bb02128a5b1de68a979455a89708432b4ed84a10",
+      "translationHash": "1eaf2e79b8a4dc06a00ae1c67fccb7166b499ef5c47fb21086b0941a505e7af5",
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
@@ -562,7 +582,7 @@
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the zh-cn edition with the Japanese introduction and all six numbered sections, including the four section 4 subsections. Expanded the former two-section summary to full source coverage; checked for omissions and material meaning changes. On 2026-12-19, revised section 5 in all 12 editions to distinguish the 2019 Azure-exclusive partnership terms from the April 2026 amendment. The current amendment keeps Microsoft as primary cloud partner, permits OpenAI products on other clouds, and makes Microsoft’s model/product IP license non-exclusive through 2032. Also replaced sweeping integration and market-dominance claims with dated product announcements: ChatGPT release, Bing/Edge preview, Bing Chat rename, Microsoft 365 Copilot availability, Security Copilot announcement, GitHub Copilot’s earlier technical preview, and Copilot+ PC/NPU launch details. Checked against Microsoft, OpenAI, and GitHub primary sources."
+          "note": "Compared the zh-cn edition with the Japanese introduction and all six numbered sections, including the four section 4 subsections. Expanded the former two-section summary to full source coverage; checked for omissions and material meaning changes. On 2026-12-19, revised section 5 in all 12 editions to distinguish the 2019 Azure-exclusive partnership terms from the April 2026 amendment. The current amendment keeps Microsoft as primary cloud partner, permits OpenAI products on other clouds, and makes Microsoft’s model/product IP license non-exclusive through 2032. Also replaced sweeping integration and market-dominance claims with dated product announcements: ChatGPT release, Bing/Edge preview, Bing Chat rename, Microsoft 365 Copilot availability, Security Copilot announcement, GitHub Copilot’s earlier technical preview, and Copilot+ PC/NPU launch details. Checked against Microsoft, OpenAI, and GitHub primary sources. On 2026-12-19, rechecked section 1 DOS chronology in Japanese and all 12 existing editions: Microsoft first licensed SCP's 86-DOS, acquired all rights in 1981, IBM shipped PC DOS, and Microsoft licensed MS-DOS to other manufacturers. Corrected the source and translations to distinguish these steps; checked against the Computer History Museum historical account and Microsoft Learn's 1981 chronology. Other founding/Altair claims remain outside this fact-check."
         },
         "terminology": {
           "status": "checked",
@@ -570,7 +590,7 @@
         },
         "mathematics": {
           "status": "not_applicable",
-          "note": "No mathematical derivations or formulas. Dates, amounts, and quantities were compared with the Japanese source; underlying historical assertions were not comprehensively fact-checked. Section 5 investment amount, dates, agreement term, and Copilot+ NPU figure were checked against first-party sources."
+          "note": "No mathematical derivations or formulas. Dates, amounts, and quantities were compared with the Japanese source; underlying historical assertions were not comprehensively fact-checked. Section 5 investment amount, dates, agreement term, and Copilot+ NPU figure were checked against first-party sources. Section 1 DOS dates and product names were checked for meaning and factual chronology; no exact contract wording or transaction amounts are claimed."
         },
         "code": {
           "status": "not_applicable",
@@ -581,11 +601,11 @@
           "note": "The two localized internal hrefs are present in the zh-cn source and still target the localized routes; the recorded live-route check predates the latest prose edits, so regenerate the article-only render before publication verification."
         }
       },
-      "summary": "AI comparison of the zh-cn edition against the Japanese source. Replaced the former two-section summary with a full translation of the introduction and all six sections, including the four section 4 subsections, and localized both internal links. On 2026-12-19, revised section 5 across all 12 existing translations to reflect the original 2019 Microsoft–OpenAI investment and Azure partnership, the current April 2026 amended cloud and IP terms, the dated 2021–24 Copilot product history, and Copilot+ PC NPU launch details. Removed unsourced market-rank, productivity, leadership, and hardware-standard claims. The Japanese source and translations now have matching four-paragraph coverage.",
+      "summary": "AI comparison of the zh-cn edition against the Japanese source. Replaced the former two-section summary with a full translation of the introduction and all six sections, including the four section 4 subsections, and localized both internal links. On 2026-12-19, revised section 5 across all 12 existing translations to reflect the original 2019 Microsoft–OpenAI investment and Azure partnership, the current April 2026 amended cloud and IP terms, the dated 2021–24 Copilot product history, and Copilot+ PC NPU launch details. Removed unsourced market-rank, productivity, leadership, and hardware-standard claims. The Japanese source and translations now have matching four-paragraph coverage. On 2026-12-19, corrected the section 1 86-DOS/MS-DOS chronology across the Japanese source and all 12 existing translations, distinguishing the initial SCP license, 1981 rights acquisition, IBM PC DOS, and MS-DOS licensing to other manufacturers.",
       "limitations": [
         "AI reviewer; no native-language editor sign-off.",
         "Review is article and translation-scope only; no full-site accessibility, visual, performance, or deployed-page review is recorded here.",
-        "This remains a targeted, incomplete historical fact-check. Section 5 partnership and product chronology was checked through April 2026; other claims still need verification, including exact MS-DOS transaction terms, antitrust remedy chronology, Nokia impairment amount, Azure market ranking, and remaining evolving product claims."
+        "This remains a targeted, incomplete historical fact-check. Section 1 DOS chronology and section 5 partnership/product chronology were checked; other claims still need verification, including antitrust remedy chronology, Nokia impairment details, Azure market ranking, and remaining evolving product claims."
       ],
       "referencesChecked": [
         "Microsoft Learn, The History of Microsoft - 1975: https://learn.microsoft.com/en-us/shows/history/history-of-microsoft-1975",
@@ -603,13 +623,15 @@
         "Microsoft, Announcing Microsoft Copilot and Microsoft 365 Copilot availability (2023): https://blogs.microsoft.com/blog/2023/09/21/announcing-microsoft-copilot-your-everyday-ai-companion/",
         "Microsoft, Introducing Microsoft Security Copilot (2023): https://blogs.microsoft.com/blog/2023/03/28/introducing-microsoft-security-copilot-empowering-defenders-at-the-speed-of-ai/",
         "GitHub, Introducing GitHub Copilot (2021 technical preview): https://github.blog/news-insights/product-news/introducing-github-copilot-ai-pair-programmer/",
-        "Microsoft, Introducing Copilot+ PCs (2024): https://blogs.microsoft.com/blog/2024/05/20/introducing-copilot-pcs/"
+        "Microsoft, Introducing Copilot+ PCs (2024): https://blogs.microsoft.com/blog/2024/05/20/introducing-copilot-pcs/",
+        "Computer History Museum, Microsoft MS-DOS early source code and 86-DOS licensing history: https://computerhistory.org/blog/microsoft-ms-dos-early-source-code/",
+        "Microsoft Learn, The History of Microsoft - 1981 (IBM PC launch and Microsoft entry into OS business): https://learn.microsoft.com/en-us/shows/history/history-of-microsoft-1981"
       ]
     },
     "post/history-of-microsoft/index.zh-tw.md": {
       "source": "post/history-of-microsoft/index.md",
-      "sourceHash": "47baadb9cbbb4de50b5ab91dbb2021923c123dd61f27d08360098c3745ab6e1f",
-      "translationHash": "356d50aaf32935b51cf12dbc6aee0131fd5808d0a0e6e93509cc2a27ba98f846",
+      "sourceHash": "436b220c12448f78393e77b3bb02128a5b1de68a979455a89708432b4ed84a10",
+      "translationHash": "d6d19979b3993fc914d4ba5d5b50563e260c2cba3c9699a39df4330f72c08efb",
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
@@ -617,7 +639,7 @@
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the zh-tw edition with the Japanese introduction and all six numbered sections, including the four section 4 subsections. Expanded the former two-section summary to full source coverage; checked for omissions and material meaning changes. On 2026-12-19, revised section 5 in all 12 editions to distinguish the 2019 Azure-exclusive partnership terms from the April 2026 amendment. The current amendment keeps Microsoft as primary cloud partner, permits OpenAI products on other clouds, and makes Microsoft’s model/product IP license non-exclusive through 2032. Also replaced sweeping integration and market-dominance claims with dated product announcements: ChatGPT release, Bing/Edge preview, Bing Chat rename, Microsoft 365 Copilot availability, Security Copilot announcement, GitHub Copilot’s earlier technical preview, and Copilot+ PC/NPU launch details. Checked against Microsoft, OpenAI, and GitHub primary sources."
+          "note": "Compared the zh-tw edition with the Japanese introduction and all six numbered sections, including the four section 4 subsections. Expanded the former two-section summary to full source coverage; checked for omissions and material meaning changes. On 2026-12-19, revised section 5 in all 12 editions to distinguish the 2019 Azure-exclusive partnership terms from the April 2026 amendment. The current amendment keeps Microsoft as primary cloud partner, permits OpenAI products on other clouds, and makes Microsoft’s model/product IP license non-exclusive through 2032. Also replaced sweeping integration and market-dominance claims with dated product announcements: ChatGPT release, Bing/Edge preview, Bing Chat rename, Microsoft 365 Copilot availability, Security Copilot announcement, GitHub Copilot’s earlier technical preview, and Copilot+ PC/NPU launch details. Checked against Microsoft, OpenAI, and GitHub primary sources. On 2026-12-19, rechecked section 1 DOS chronology in Japanese and all 12 existing editions: Microsoft first licensed SCP's 86-DOS, acquired all rights in 1981, IBM shipped PC DOS, and Microsoft licensed MS-DOS to other manufacturers. Corrected the source and translations to distinguish these steps; checked against the Computer History Museum historical account and Microsoft Learn's 1981 chronology. Other founding/Altair claims remain outside this fact-check."
         },
         "terminology": {
           "status": "checked",
@@ -625,7 +647,7 @@
         },
         "mathematics": {
           "status": "not_applicable",
-          "note": "No mathematical derivations or formulas. Dates, amounts, and quantities were compared with the Japanese source; underlying historical assertions were not comprehensively fact-checked. Section 5 investment amount, dates, agreement term, and Copilot+ NPU figure were checked against first-party sources."
+          "note": "No mathematical derivations or formulas. Dates, amounts, and quantities were compared with the Japanese source; underlying historical assertions were not comprehensively fact-checked. Section 5 investment amount, dates, agreement term, and Copilot+ NPU figure were checked against first-party sources. Section 1 DOS dates and product names were checked for meaning and factual chronology; no exact contract wording or transaction amounts are claimed."
         },
         "code": {
           "status": "not_applicable",
@@ -636,11 +658,11 @@
           "note": "The two localized internal hrefs are present in the zh-tw source and still target the localized routes; the recorded live-route check predates the latest prose edits, so regenerate the article-only render before publication verification."
         }
       },
-      "summary": "AI comparison of the zh-tw edition against the Japanese source. Replaced the former two-section summary with a full translation of the introduction and all six sections, including the four section 4 subsections, and localized both internal links. On 2026-12-19, revised section 5 across all 12 existing translations to reflect the original 2019 Microsoft–OpenAI investment and Azure partnership, the current April 2026 amended cloud and IP terms, the dated 2021–24 Copilot product history, and Copilot+ PC NPU launch details. Removed unsourced market-rank, productivity, leadership, and hardware-standard claims. The Japanese source and translations now have matching four-paragraph coverage.",
+      "summary": "AI comparison of the zh-tw edition against the Japanese source. Replaced the former two-section summary with a full translation of the introduction and all six sections, including the four section 4 subsections, and localized both internal links. On 2026-12-19, revised section 5 across all 12 existing translations to reflect the original 2019 Microsoft–OpenAI investment and Azure partnership, the current April 2026 amended cloud and IP terms, the dated 2021–24 Copilot product history, and Copilot+ PC NPU launch details. Removed unsourced market-rank, productivity, leadership, and hardware-standard claims. The Japanese source and translations now have matching four-paragraph coverage. On 2026-12-19, corrected the section 1 86-DOS/MS-DOS chronology across the Japanese source and all 12 existing translations, distinguishing the initial SCP license, 1981 rights acquisition, IBM PC DOS, and MS-DOS licensing to other manufacturers.",
       "limitations": [
         "AI reviewer; no native-language editor sign-off.",
         "Review is article and translation-scope only; no full-site accessibility, visual, performance, or deployed-page review is recorded here.",
-        "This remains a targeted, incomplete historical fact-check. Section 5 partnership and product chronology was checked through April 2026; other claims still need verification, including exact MS-DOS transaction terms, antitrust remedy chronology, Nokia impairment amount, Azure market ranking, and remaining evolving product claims."
+        "This remains a targeted, incomplete historical fact-check. Section 1 DOS chronology and section 5 partnership/product chronology were checked; other claims still need verification, including antitrust remedy chronology, Nokia impairment details, Azure market ranking, and remaining evolving product claims."
       ],
       "referencesChecked": [
         "Microsoft Learn, The History of Microsoft - 1975: https://learn.microsoft.com/en-us/shows/history/history-of-microsoft-1975",
@@ -658,7 +680,9 @@
         "Microsoft, Announcing Microsoft Copilot and Microsoft 365 Copilot availability (2023): https://blogs.microsoft.com/blog/2023/09/21/announcing-microsoft-copilot-your-everyday-ai-companion/",
         "Microsoft, Introducing Microsoft Security Copilot (2023): https://blogs.microsoft.com/blog/2023/03/28/introducing-microsoft-security-copilot-empowering-defenders-at-the-speed-of-ai/",
         "GitHub, Introducing GitHub Copilot (2021 technical preview): https://github.blog/news-insights/product-news/introducing-github-copilot-ai-pair-programmer/",
-        "Microsoft, Introducing Copilot+ PCs (2024): https://blogs.microsoft.com/blog/2024/05/20/introducing-copilot-pcs/"
+        "Microsoft, Introducing Copilot+ PCs (2024): https://blogs.microsoft.com/blog/2024/05/20/introducing-copilot-pcs/",
+        "Computer History Museum, Microsoft MS-DOS early source code and 86-DOS licensing history: https://computerhistory.org/blog/microsoft-ms-dos-early-source-code/",
+        "Microsoft Learn, The History of Microsoft - 1981 (IBM PC launch and Microsoft entry into OS business): https://learn.microsoft.com/en-us/shows/history/history-of-microsoft-1981"
       ]
     }
   },
@@ -684,6 +708,7 @@
     "warnings": [
       "Article-only content build reports absent search/archive/JSON home layouts and missing Portuguese theme strings.",
       "No full-site, accessibility, visual, performance, or deployed-page check was performed."
-    ]
+    ],
+    "status": "stale_after_prose_updates"
   }
 }

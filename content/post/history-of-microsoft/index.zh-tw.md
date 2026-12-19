@@ -23,14 +23,11 @@ tags:
 
 本文將從 PC 的黎明、網際網路崛起、錯失行動裝置轉型、雲端事業復甦，一路梳理到當代 AI 時代的 Microsoft 歷史與策略變化。
 
+
 ## 1. 創業與 PC 的黎明：從 BASIC 解譯器到 MS-DOS
-
 Microsoft 的故事始於 1975 年，由比爾・蓋茲與保羅・艾倫共同開創。兩人受到 MITS 推出的早期個人電腦套件 Altair 8800 啟發，為它開發 BASIC 解譯器。這是 Microsoft 的第一項產品，也證明軟體本身可以成為獨立的事業，而不必依附於硬體。
-
-1980 年，IBM 決定進軍快速成長的 PC 市場，並請 Microsoft 為 IBM PC 提供作業系統（OS）。當時沒有自有 OS 的 Microsoft，收購並修改了 Seattle Computer Products（SCP）開發的 86-DOS，接著以 MS-DOS（Microsoft Disk Operating System）之名授權給 IBM。
-
-關鍵在於 Microsoft 沒有把 MS-DOS 的專屬使用權交給 IBM，而是保留向其他廠商授權的權利。Compaq 等 IBM PC 相容機製造商因此採用 MS-DOS，讓它迅速成為 PC 作業系統的事實標準。Microsoft 由此建立以軟體平台而非硬體為核心的生態系。
-
+1980 年，IBM 請 Microsoft 為 IBM PC 提供作業系統。當時 Microsoft 尚無自有 OS，因此先向 Seattle Computer Products（SCP）取得 86-DOS 授權，再與 IBM 合作調整成適用於該 PC 的版本。1981 年，Microsoft 取得 86-DOS 的全部權利。IBM PC 搭載的是 PC DOS；Microsoft 則將 MS-DOS 授權給其他 PC 製造商。
+Microsoft 與 IBM 的協議允許 Microsoft 將 DOS 授權給其他製造商。因此，Compaq 等公司得以推出使用 MS-DOS 的 IBM PC 相容機。這種授權模式促成 MS-DOS 在 PC 上廣泛使用。
 ## 2. Windows 主導桌面市場：黃金時代與反托拉斯法考驗
 
 憑藉 MS-DOS 的成功，Microsoft 開始發展圖形化使用者介面（GUI）。使用者從輸入文字指令，逐步轉向以滑鼠直覺地操作畫面上的圖示。

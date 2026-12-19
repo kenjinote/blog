@@ -24,14 +24,11 @@ tags:
 
 本文将详细回顾Microsoft曲折的发展史及其战略转型：从PC诞生、互联网兴起，到未能及时跟上移动时代，再到借助云计算复兴，直至当下的AI时代。
 
+
 ## 1. 创立与PC的黎明：从BASIC解释器到MS-DOS
-
 Microsoft的故事始于1975年，当时比尔·盖茨和保罗·艾伦这两位年轻的程序员深受Altair 8800问世的启发。Altair 8800是MITS开发的计算机套件，也是早期个人电脑套件之一。两人为它开发了BASIC解释器，将人编写的程序转换成计算机能够理解的机器指令。这成为Microsoft的第一款产品，也是证明软件可以脱离硬件、独立成为一种商业模式的历史性开端。
-
-1980年，Microsoft迎来了一个重要转折。计算机行业巨头IBM决定正式进入快速发展的个人电脑市场，并邀请Microsoft为新款IBM PC提供操作系统（OS）。当时Microsoft还没有自己的OS，于是收购并改进了Seattle Computer Products（SCP）开发的86-DOS，再以MS-DOS（Microsoft Disk Operating System）的名称授权给IBM。
-
-年轻的比尔·盖茨作出了一项精明的商业决策，这一决定后来成为Microsoft取得优势的关键。他没有把MS-DOS的独家使用权交给IBM，而是谈成了允许Microsoft向其他公司授权该系统的协议。因此，包括Compaq在内的许多IBM PC兼容机厂商都采用了MS-DOS。它迅速成为PC操作系统的事实标准。Microsoft由此开创了IT行业一种全新的商业模式：掌控软件平台，而不是硬件。
-
+1980年，IBM请Microsoft为IBM PC提供操作系统。当时Microsoft还没有自己的OS，因此先从Seattle Computer Products（SCP）获得了86-DOS的许可，并与IBM合作为PC进行适配。1981年，Microsoft取得了86-DOS的全部权利。IBM PC搭载的是PC DOS，而Microsoft则向其他PC厂商授权MS-DOS。
+Microsoft与IBM的协议允许Microsoft向其他厂商授权DOS。因此，Compaq等公司可以推出使用MS-DOS的IBM PC兼容机。这种授权模式推动了MS-DOS在PC上的普及。
 ## 2. Windows的主导地位与桌面控制：黄金时代和反垄断考验
 
 凭借MS-DOS的成功，Microsoft成为行业巨头，并开始开发图形用户界面（GUI），作为下一项重大创新。从需要用键盘输入字符命令的界面，转向可以用鼠标直观操作屏幕图标的GUI，被视为大势所趋。

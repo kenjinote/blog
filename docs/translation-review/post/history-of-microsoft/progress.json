@@ -44,9 +44,9 @@
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
-      "scope": "EN compared with Japanese: Section 1: founders, Altair BASIC, IBM PC request, 86-DOS acquisition/adaptation, and MS-DOS licensing model.",
-      "sourceHash": "47baadb9cbbb4de50b5ab91dbb2021923c123dd61f27d08360098c3745ab6e1f",
-      "translationHash": "999376b3001a3babae0d052ee491fa30e7dfe4e3afba2c29a7a75e8bf90a5e33"
+      "scope": "EN compared with Japanese: section 1 founding/Altair wording and DOS chronology; specifically corrected the SCP 86-DOS license, 1981 rights acquisition, IBM PC DOS naming, and Microsoft licensing MS-DOS to other manufacturers. AI review; article remains incomplete.",
+      "sourceHash": "436b220c12448f78393e77b3bb02128a5b1de68a979455a89708432b4ed84a10",
+      "translationHash": "e61a1589b005e40931b30c12f6866cad5b941be2c3ae10abe08ac385c350f4c5"
     },
     "section2_en": {
       "reviewedAt": "2026-12-19",
@@ -100,9 +100,9 @@
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
-      "scope": "ES compared with Japanese: Section 1: founders, Altair BASIC, IBM PC request, 86-DOS acquisition/adaptation, and MS-DOS licensing model.",
-      "sourceHash": "47baadb9cbbb4de50b5ab91dbb2021923c123dd61f27d08360098c3745ab6e1f",
-      "translationHash": "b040b38334a7a8d1e10822169d418e25761452444128e1ed2d37cd10cb3d1cf0"
+      "scope": "ES compared with Japanese: section 1 founding/Altair wording and DOS chronology; specifically corrected the SCP 86-DOS license, 1981 rights acquisition, IBM PC DOS naming, and Microsoft licensing MS-DOS to other manufacturers. AI review; article remains incomplete.",
+      "sourceHash": "436b220c12448f78393e77b3bb02128a5b1de68a979455a89708432b4ed84a10",
+      "translationHash": "f2cbcb68b7dd87500e9f344a68652e3a0654f98fd051832c085a10b73812d314"
     },
     "section2_es": {
       "reviewedAt": "2026-12-19",
@@ -156,9 +156,9 @@
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
-      "scope": "FR compared with Japanese: Section 1: founders, Altair BASIC, IBM PC request, 86-DOS acquisition/adaptation, and MS-DOS licensing model.",
-      "sourceHash": "47baadb9cbbb4de50b5ab91dbb2021923c123dd61f27d08360098c3745ab6e1f",
-      "translationHash": "baafca57045166c22261698edc19485fbf279ce33f1804d21a78bfb1f2b84c3e"
+      "scope": "FR compared with Japanese: section 1 founding/Altair wording and DOS chronology; specifically corrected the SCP 86-DOS license, 1981 rights acquisition, IBM PC DOS naming, and Microsoft licensing MS-DOS to other manufacturers. AI review; article remains incomplete.",
+      "sourceHash": "436b220c12448f78393e77b3bb02128a5b1de68a979455a89708432b4ed84a10",
+      "translationHash": "c5db8ceaf6351aee14a6897cccc2d37bbab88c229831270d62f62891ae3650fd"
     },
     "section2_fr": {
       "reviewedAt": "2026-12-19",
@@ -212,9 +212,9 @@
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
-      "scope": "DE compared with Japanese: Section 1: founders, Altair BASIC, IBM PC request, 86-DOS acquisition/adaptation, and MS-DOS licensing model.",
-      "sourceHash": "47baadb9cbbb4de50b5ab91dbb2021923c123dd61f27d08360098c3745ab6e1f",
-      "translationHash": "228d940c0de50c3a27a2078a3a8ccbdf19e80947fc6f510ae24543120a73805a"
+      "scope": "DE compared with Japanese: section 1 founding/Altair wording and DOS chronology; specifically corrected the SCP 86-DOS license, 1981 rights acquisition, IBM PC DOS naming, and Microsoft licensing MS-DOS to other manufacturers. AI review; article remains incomplete.",
+      "sourceHash": "436b220c12448f78393e77b3bb02128a5b1de68a979455a89708432b4ed84a10",
+      "translationHash": "5f87a8aba8c2b1ec652e7dda4eee43138205a1be26b7cccdec53c23bb858905e"
     },
     "section2_de": {
       "reviewedAt": "2026-12-19",
@@ -268,9 +268,9 @@
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
-      "scope": "PT compared with Japanese: Section 1: founders, Altair BASIC, IBM PC request, 86-DOS acquisition/adaptation, and MS-DOS licensing model.",
-      "sourceHash": "47baadb9cbbb4de50b5ab91dbb2021923c123dd61f27d08360098c3745ab6e1f",
-      "translationHash": "c2e6653e5278f6b07945c875b24bd8056d08f14fb190ca23561bc0d7a4e888c5"
+      "scope": "PT compared with Japanese: section 1 founding/Altair wording and DOS chronology; specifically corrected the SCP 86-DOS license, 1981 rights acquisition, IBM PC DOS naming, and Microsoft licensing MS-DOS to other manufacturers. AI review; article remains incomplete.",
+      "sourceHash": "436b220c12448f78393e77b3bb02128a5b1de68a979455a89708432b4ed84a10",
+      "translationHash": "b128943f1277442afd3316b3ed5060347377bbefce48f0107c5275c4939e899b"
     },
     "section2_pt": {
       "reviewedAt": "2026-12-19",
@@ -324,9 +324,9 @@
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
-      "scope": "RU compared with Japanese: Section 1: founders, Altair BASIC, IBM PC request, 86-DOS acquisition/adaptation, and MS-DOS licensing model.",
-      "sourceHash": "47baadb9cbbb4de50b5ab91dbb2021923c123dd61f27d08360098c3745ab6e1f",
-      "translationHash": "4faa24fe9fad8d6418d586094b085602d14630d54e32f446a943de91955e4d23"
+      "scope": "RU compared with Japanese: section 1 founding/Altair wording and DOS chronology; specifically corrected the SCP 86-DOS license, 1981 rights acquisition, IBM PC DOS naming, and Microsoft licensing MS-DOS to other manufacturers. AI review; article remains incomplete.",
+      "sourceHash": "436b220c12448f78393e77b3bb02128a5b1de68a979455a89708432b4ed84a10",
+      "translationHash": "51dd0432a8086dd3ebdd5b346bf466851b8e7902b8b8dd81d8da0194e808baf2"
     },
     "section2_ru": {
       "reviewedAt": "2026-12-19",
@@ -380,9 +380,9 @@
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
-      "scope": "ID compared with Japanese: Section 1: founders, Altair BASIC, IBM PC request, 86-DOS acquisition/adaptation, and MS-DOS licensing model.",
-      "sourceHash": "47baadb9cbbb4de50b5ab91dbb2021923c123dd61f27d08360098c3745ab6e1f",
-      "translationHash": "6385098e5c6956c7c80ef918d43d6508d6944f967a115986ca960b36bc692d7a"
+      "scope": "ID compared with Japanese: section 1 founding/Altair wording and DOS chronology; specifically corrected the SCP 86-DOS license, 1981 rights acquisition, IBM PC DOS naming, and Microsoft licensing MS-DOS to other manufacturers. AI review; article remains incomplete.",
+      "sourceHash": "436b220c12448f78393e77b3bb02128a5b1de68a979455a89708432b4ed84a10",
+      "translationHash": "9a19c9f658943d2f06c02a415dda1b7162fde6783f06e14e8853f1047f31ce09"
     },
     "section2_id": {
       "reviewedAt": "2026-12-19",
@@ -436,9 +436,9 @@
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
-      "scope": "HI compared with Japanese: Section 1: founders, Altair BASIC, IBM PC request, 86-DOS acquisition/adaptation, and MS-DOS licensing model.",
-      "sourceHash": "47baadb9cbbb4de50b5ab91dbb2021923c123dd61f27d08360098c3745ab6e1f",
-      "translationHash": "774532c3d83a96a4233d860a821bf83485571f640c7f82a8d3ad8f900e54bd6d"
+      "scope": "HI compared with Japanese: section 1 founding/Altair wording and DOS chronology; specifically corrected the SCP 86-DOS license, 1981 rights acquisition, IBM PC DOS naming, and Microsoft licensing MS-DOS to other manufacturers. AI review; article remains incomplete.",
+      "sourceHash": "436b220c12448f78393e77b3bb02128a5b1de68a979455a89708432b4ed84a10",
+      "translationHash": "9bdaad8924905ed5bab11ed40ebf6c3c20342cc5190c93a070c70890325b5f5a"
     },
     "section2_hi": {
       "reviewedAt": "2026-12-19",
@@ -492,9 +492,9 @@
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
-      "scope": "AR compared with Japanese: Section 1: founders, Altair BASIC, IBM PC request, 86-DOS acquisition/adaptation, and MS-DOS licensing model.",
-      "sourceHash": "47baadb9cbbb4de50b5ab91dbb2021923c123dd61f27d08360098c3745ab6e1f",
-      "translationHash": "8e5f017a69d96f118b6249ea482c3b00295c224192e3dcf45d6a4e48725444d7"
+      "scope": "AR compared with Japanese: section 1 founding/Altair wording and DOS chronology; specifically corrected the SCP 86-DOS license, 1981 rights acquisition, IBM PC DOS naming, and Microsoft licensing MS-DOS to other manufacturers. AI review; article remains incomplete.",
+      "sourceHash": "436b220c12448f78393e77b3bb02128a5b1de68a979455a89708432b4ed84a10",
+      "translationHash": "dfa973b63f1c9a09059ae3b862a2d6f7e8fcd5d9ae4222dfaf98f17c7907d072"
     },
     "section2_ar": {
       "reviewedAt": "2026-12-19",
@@ -548,9 +548,9 @@
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
-      "scope": "KO compared with Japanese: Section 1: founders, Altair BASIC, IBM PC request, 86-DOS acquisition/adaptation, and MS-DOS licensing model.",
-      "sourceHash": "47baadb9cbbb4de50b5ab91dbb2021923c123dd61f27d08360098c3745ab6e1f",
-      "translationHash": "64b99a73bd8291403f20d746501e2dda2940c4d09c91320cda0b58a8c9a06765"
+      "scope": "KO compared with Japanese: section 1 founding/Altair wording and DOS chronology; specifically corrected the SCP 86-DOS license, 1981 rights acquisition, IBM PC DOS naming, and Microsoft licensing MS-DOS to other manufacturers. AI review; article remains incomplete.",
+      "sourceHash": "436b220c12448f78393e77b3bb02128a5b1de68a979455a89708432b4ed84a10",
+      "translationHash": "5f0d9111b2acf0137e2ee120945512a0e57884cc5675378ebc1da00fe1c9de83"
     },
     "section2_ko": {
       "reviewedAt": "2026-12-19",
@@ -604,9 +604,9 @@
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
-      "scope": "ZH-CN compared with Japanese: Section 1: founders, Altair BASIC, IBM PC request, 86-DOS acquisition/adaptation, and MS-DOS licensing model.",
-      "sourceHash": "47baadb9cbbb4de50b5ab91dbb2021923c123dd61f27d08360098c3745ab6e1f",
-      "translationHash": "1be9d15eb394c4d1456c0d0419295ae05c1e1364aa95754a0c833338feb62b7c"
+      "scope": "ZH-CN compared with Japanese: section 1 founding/Altair wording and DOS chronology; specifically corrected the SCP 86-DOS license, 1981 rights acquisition, IBM PC DOS naming, and Microsoft licensing MS-DOS to other manufacturers. AI review; article remains incomplete.",
+      "sourceHash": "436b220c12448f78393e77b3bb02128a5b1de68a979455a89708432b4ed84a10",
+      "translationHash": "1eaf2e79b8a4dc06a00ae1c67fccb7166b499ef5c47fb21086b0941a505e7af5"
     },
     "section2_zh-cn": {
       "reviewedAt": "2026-12-19",
@@ -660,9 +660,9 @@
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
-      "scope": "ZH-TW compared with Japanese: Section 1: founders, Altair BASIC, IBM PC request, 86-DOS acquisition/adaptation, and MS-DOS licensing model.",
-      "sourceHash": "47baadb9cbbb4de50b5ab91dbb2021923c123dd61f27d08360098c3745ab6e1f",
-      "translationHash": "356d50aaf32935b51cf12dbc6aee0131fd5808d0a0e6e93509cc2a27ba98f846"
+      "scope": "ZH-TW compared with Japanese: section 1 founding/Altair wording and DOS chronology; specifically corrected the SCP 86-DOS license, 1981 rights acquisition, IBM PC DOS naming, and Microsoft licensing MS-DOS to other manufacturers. AI review; article remains incomplete.",
+      "sourceHash": "436b220c12448f78393e77b3bb02128a5b1de68a979455a89708432b4ed84a10",
+      "translationHash": "d6d19979b3993fc914d4ba5d5b50563e260c2cba3c9699a39df4330f72c08efb"
     },
     "section2_zh-tw": {
       "reviewedAt": "2026-12-19",
@@ -734,7 +734,8 @@
     "warnings": [
       "Article-only content build reports absent search/archive/JSON home layouts and missing Portuguese theme strings.",
       "No full-site, accessibility, visual, performance, or deployed-page check was performed.",
-      "The article-only render predates the 2026-12-19 section 5 partnership and product chronology revisions; regenerate before publication verification."
+      "The article-only render predates the 2026-12-19 section 5 partnership and product chronology revisions; regenerate before publication verification.",
+      "The recorded article-only render predates the 2026-12-19 section 1 DOS chronology revisions; regenerate before publication verification."
     ],
     "status": "stale_after_prose_updates"
   },
@@ -778,6 +779,13 @@
       {
         "claim": "Microsoft announced Copilot+ PCs on 2024-05-20; the first announced devices used NPUs rated at 40+ TOPS and began availability on 2024-06-18.",
         "source": "https://blogs.microsoft.com/blog/2024/05/20/introducing-copilot-pcs/"
+      },
+      {
+        "claim": "Microsoft first licensed 86-DOS from Seattle Computer Products, later acquired all rights in 1981; IBM shipped the IBM PC with PC DOS, while Microsoft licensed MS-DOS to other manufacturers. This review does not assert exact transaction contract wording or amounts.",
+        "sources": [
+          "Computer History Museum, Microsoft MS-DOS early source code and 86-DOS licensing history: https://computerhistory.org/blog/microsoft-ms-dos-early-source-code/",
+          "Microsoft Learn, The History of Microsoft - 1981 (IBM PC launch and Microsoft entry into OS business): https://learn.microsoft.com/en-us/shows/history/history-of-microsoft-1981"
+        ]
       }
     ]
   }

@@ -24,14 +24,11 @@ Selama hampir setengah abad sejak didirikan pada 1975, Microsoft terus berada di
 
 Artikel ini menelusuri sejarah Microsoft yang penuh gejolak dan perubahan strateginya: dari awal era PC dan kebangkitan internet, melalui keterlambatan menghadapi era perangkat seluler, hingga kebangkitan melalui komputasi awan dan era AI saat ini.
 
+
 ## 1. Pendirian dan awal era PC: Dari interpreter BASIC hingga MS-DOS
-
 Kisah Microsoft dimulai pada 1975 dengan dua programmer muda, Bill Gates dan Paul Allen. Keduanya terkesan dengan hadirnya Altair 8800, kit komputer yang dikembangkan MITS dan termasuk salah satu kit komputer pribadi pertama. Mereka membuat interpreter BASIC untuk komputer tersebut. Perangkat lunak ini menerjemahkan program yang ditulis manusia menjadi instruksi mesin yang dapat dipahami komputer. Produk ini menjadi produk pertama Microsoft sekaligus langkah bersejarah yang membuktikan bahwa perangkat lunak dapat menjadi bisnis mandiri, terpisah dari perangkat keras.
-
-Titik balik besar terjadi pada 1980. IBM, raksasa industri komputer, memutuskan untuk serius memasuki pasar komputer pribadi yang sedang berkembang pesat dan meminta Microsoft menyediakan sistem operasi (OS) untuk IBM PC baru. Saat itu Microsoft belum memiliki OS sendiri. Karena itu, perusahaan mengakuisisi dan menyempurnakan 86-DOS, yang dikembangkan Seattle Computer Products (SCP), lalu melisensikannya kepada IBM dengan nama MS-DOS (Microsoft Disk Operating System).
-
-Keputusan bisnis cerdas yang diambil Bill Gates muda kemudian menentukan keunggulan Microsoft. Ia tidak menyerahkan hak eksklusif MS-DOS kepada IBM; sebaliknya, ia menegosiasikan perjanjian yang juga mengizinkan Microsoft melisensikan sistem itu kepada perusahaan lain. Akibatnya, banyak produsen komputer kompatibel IBM PC, termasuk Compaq, mengadopsi MS-DOS. Sistem ini dengan cepat menjadi standar de facto untuk OS PC. Pada saat itulah Microsoft membangun model bisnis baru bagi industri TI: menguasai platform perangkat lunak, bukan perangkat keras.
-
+Pada 1980, IBM meminta Microsoft menyediakan sistem operasi untuk IBM PC. Microsoft belum memiliki OS sendiri, sehingga mula-mula melisensikan 86-DOS dari Seattle Computer Products (SCP) dan bekerja sama dengan IBM untuk menyesuaikannya bagi PC tersebut. Pada 1981, Microsoft memperoleh seluruh hak atas 86-DOS. IBM PC dikirim dengan PC DOS, sedangkan Microsoft melisensikan MS-DOS kepada produsen PC lain.
+Perjanjian Microsoft dengan IBM mengizinkannya melisensikan DOS kepada produsen lain. Karena itu, perusahaan seperti Compaq dapat menawarkan komputer yang kompatibel dengan IBM PC dan menggunakan MS-DOS. Model lisensi ini turut membuat MS-DOS digunakan secara luas pada PC.
 ## 2. Dominasi Windows dan kendali atas desktop: Masa keemasan dan ujian antimonopoli
 
 Setelah sukses dengan MS-DOS, Microsoft menjadi raksasa industri dan mulai mengembangkan antarmuka pengguna grafis (GUI) sebagai inovasi besar berikutnya. Peralihan dari antarmuka berbasis karakter, yang mengharuskan pengguna mengetik perintah dengan papan ketik, ke GUI yang memungkinkan ikon di layar dioperasikan secara intuitif dengan tetikus, tampak tak terelakkan.

@@ -23,14 +23,11 @@ tags:
 
 이 글에서는 PC의 여명기부터 인터넷의 부상, 모바일 전환의 실패, 클라우드 사업의 부활, 오늘날의 AI 시대에 이르기까지 Microsoft의 역사와 그 배경이 된 전략 변화를 살펴봅니다.
 
+
 ## 1. 창업과 PC의 여명기: BASIC 인터프리터에서 MS-DOS까지
-
 Microsoft의 이야기는 1975년 빌 게이츠와 폴 앨런이 시작했습니다. 두 사람은 MITS가 만든 초기 개인용 컴퓨터 키트 Altair 8800에 깊은 인상을 받고, 이를 위한 BASIC 인터프리터를 개발했습니다. 이 소프트웨어는 Microsoft의 첫 제품이 되었으며, 하드웨어를 만들지 않고도 소프트웨어 자체를 독립적인 사업으로 만들 수 있음을 보여 주었습니다.
-
-1980년 IBM은 성장 중인 PC 시장에 진입하기로 하고 IBM PC용 운영체제(OS)를 Microsoft에 의뢰했습니다. 당시 자체 OS가 없던 Microsoft는 Seattle Computer Products(SCP)의 86-DOS를 인수해 수정한 뒤 MS-DOS(Microsoft Disk Operating System)라는 이름으로 IBM에 라이선스했습니다.
-
-중요한 결정은 IBM에 MS-DOS의 독점 사용권을 넘기지 않은 것이었습니다. 다른 제조사에도 라이선스할 수 있었기 때문에 Compaq 등 IBM PC 호환 기기 제조사들이 MS-DOS를 채택했습니다. 그 결과 MS-DOS는 PC OS의 사실상 표준이 되었고, Microsoft는 하드웨어 대신 소프트웨어 플랫폼을 중심으로 생태계를 구축했습니다.
-
+1980년 IBM은 IBM PC용 운영체제를 Microsoft에 요청했습니다. 당시 자체 OS가 없던 Microsoft는 먼저 Seattle Computer Products(SCP)에서 86-DOS를 라이선스한 뒤, IBM과 협력해 PC에 맞게 수정했습니다. Microsoft는 1981년에 86-DOS의 모든 권리를 인수했습니다. IBM PC에는 PC DOS가 제공되었고, Microsoft는 다른 PC 제조사에 MS-DOS를 라이선스했습니다.
+IBM과의 계약에 따라 Microsoft는 다른 제조사에도 DOS를 라이선스할 수 있었습니다. 이에 Compaq 같은 회사가 MS-DOS를 사용하는 IBM PC 호환 컴퓨터를 출시할 수 있었습니다. 이러한 라이선스 방식은 PC에서 MS-DOS가 널리 쓰이는 데 기여했습니다.
 ## 2. Windows의 지배와 데스크톱 시장: 황금기와 반독점법의 시련
 
 MS-DOS의 성공을 바탕으로 Microsoft는 그래픽 사용자 인터페이스(GUI) 개발에 나섰습니다. 명령어를 입력하는 문자 기반 인터페이스에서 마우스로 아이콘을 조작하는 방식으로 옮겨 가는 흐름이었습니다.

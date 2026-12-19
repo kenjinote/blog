@@ -24,14 +24,11 @@ Seit der Gründung 1975 steht Microsoft seit fast einem halben Jahrhundert an de
 
 Dieser Artikel zeichnet Microsofts bewegte Geschichte und strategische Kurswechsel nach: von den Anfängen des PC über den Aufstieg des Internets und das Verpassen des mobilen Wandels bis zur Rückkehr durch Cloud Computing und zur heutigen KI-Ära.
 
+
 ## 1. Gründung und Anfänge des PC: Vom BASIC-Interpreter zu MS-DOS
-
 Microsofts Geschichte begann 1975 mit den beiden jungen Programmierern Bill Gates und Paul Allen. Fasziniert von der Vorstellung des Altair 8800, eines von MITS entwickelten Computerbausatzes und eines der ersten Personal-Computer-Kits seiner Art, entwickelten sie dafür einen BASIC-Interpreter. Die Software übersetzte von Menschen geschriebene Programme in Maschinenbefehle, die der Computer verstehen konnte. Sie wurde Microsofts erstes Produkt und bewies als historischer Schritt, dass Software unabhängig von Hardware ein eigenes Geschäft sein konnte.
-
-Ein entscheidender Wendepunkt kam 1980. IBM, ein Computerriese, wollte ernsthaft in den rasant wachsenden PC-Markt einsteigen und bat Microsoft um ein Betriebssystem (OS) für den neuen IBM PC. Microsoft besaß damals noch kein eigenes OS. Das Unternehmen kaufte daher 86-DOS, das von Seattle Computer Products (SCP) entwickelt wurde, passte es an und lizenzierte es IBM als MS-DOS (Microsoft Disk Operating System).
-
-Eine kluge Geschäftsentscheidung des jungen Bill Gates sollte Microsofts späteren Vorsprung begründen. Er räumte IBM keine exklusiven Nutzungsrechte an MS-DOS ein, sondern handelte einen Vertrag aus, der Microsoft erlaubte, das System auch an andere Unternehmen zu lizenzieren. Dadurch übernahmen zahlreiche Hersteller von IBM-PC-kompatiblen Rechnern, darunter Compaq, MS-DOS. Es wurde rasch zum De-facto-Standard für PC-Betriebssysteme. Damit entstand ein neues Geschäftsmodell für die IT-Branche: die Softwareplattform statt der Hardware zu kontrollieren.
-
+1980 bat IBM Microsoft, ein Betriebssystem für den IBM PC zu liefern. Microsoft hatte noch kein eigenes Betriebssystem und lizenzierte daher zunächst 86-DOS von Seattle Computer Products (SCP). Gemeinsam mit IBM passte Microsoft das System für den PC an. 1981 erwarb Microsoft sämtliche Rechte an 86-DOS. Der IBM PC wurde mit PC DOS ausgeliefert; Microsoft lizenzierte MS-DOS an andere PC-Hersteller.
+Die Vereinbarung mit IBM erlaubte Microsoft, DOS auch an andere Hersteller zu lizenzieren. Dadurch konnten Unternehmen wie Compaq IBM-PC-kompatible Rechner mit MS-DOS anbieten. Dieses Lizenzmodell trug dazu bei, dass MS-DOS auf PCs weit verbreitet wurde.
 ## 2. Windows-Dominanz und Kontrolle des Desktops: Eine goldene Zeit und kartellrechtliche Prüfungen
 
 Nach dem Erfolg von MS-DOS stieg Microsoft zum Branchenriesen auf und begann als nächste große Innovation mit der Entwicklung grafischer Benutzeroberflächen (GUI). Der Wechsel von einer zeichenbasierten Oberfläche, in der Nutzer Befehle über die Tastatur eingaben, zu einer GUI, die eine intuitive Bedienung von Symbolen mit der Maus ermöglichte, schien unvermeidlich.
