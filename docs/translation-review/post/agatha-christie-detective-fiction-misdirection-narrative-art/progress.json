@@ -13,18 +13,18 @@
     "fr",
     "hi",
     "id",
-    "pt"
+    "pt",
+    "zh-cn",
+    "zh-tw"
   ],
   "pendingLocales": [
     "ar",
     "ko",
-    "ru",
-    "zh-cn",
-    "zh-tw"
+    "ru"
   ],
-  "completedScope": "Revalidated the complete English, German, Spanish, French, Hindi, Indonesian, and Portuguese editions against the current Japanese source, including all sections, diagrams, terminology, plot summaries, shared external links, and referenced historical/medical claims. Corrected translation wording and clarified the 1971 poisoning-investigation clue.",
+  "completedScope": "Revalidated the complete English, German, Spanish, French, Hindi, Indonesian, Portuguese, Simplified Chinese, and Traditional Chinese editions against the current Japanese source, including all sections, diagrams, terminology, plot summaries, shared external links, and referenced historical/medical claims. Corrected the 1971 poisoning-investigation wording across reviewed translations.",
   "remainingScope": [
-    "Recheck the other five existing translations against the revised Japanese source before refreshing their hashes: ar, ko, ru, zh-cn, zh-tw.",
+    "Recheck the other three existing translations against the revised Japanese source before refreshing their hashes: ar, ko, ru.",
     "Independent native-speaker and Christie-studies editorial review is not recorded.",
     "Rendered and public-page verification is pending; no publication was performed."
   ]
