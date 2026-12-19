@@ -78,17 +78,17 @@ Windows 98 延續 Windows 95，擴大 USB 支援並加強網際網路整合，�
 
 NT 被設計為 32 位元作業系統，具備記憶體保護、安全功能與多處理器支援，同時考量在不同硬體平台上的可攜性。初期較高的硬體需求限制了它在家用 PC 上的使用。Windows NT 4.0 採用近似 Windows 95 的介面。2000 年 2 月，Microsoft 在全球推出 Windows 2000 Professional、Server 與 Advanced Server，涵蓋企業 PC 與伺服器用途。
 
-## 4. 歷史性的整合：Windows XP 與 NT 核心
+## 4. Windows XP 與轉向 NT 平台
 
-2001 年，Microsoft 推出 Windows XP，成為 PC 發展史上的重要里程碑。
+2001 年，Microsoft 發表 Windows XP，提供家用的 Home Edition 與商用的 Professional。Microsoft 當時將它描述為把 Windows 2000 的基礎帶到家用 PC 的產品。
 
-它的主要成就是淘汰 9x 核心，並將消費者版與企業版統一建構在 NT 核心上。作為消費者產品，XP 接替 Windows Me；但它的技術基礎與 Windows 2000 一樣來自 NT 系列，並未繼承 Me 的核心。家用 PC 因而也採用了 NT 平台。
+Windows XP 作為消費者產品接替了 Windows Me；但它的技術基礎與 Windows 2000 一樣來自 NT 系列，並未繼承 Me 的核心。Home Edition 與 Professional 都以 NT 為基礎，讓家用 PC 也能使用 NT 平台。
 
 Windows XP 採用「Luna」介面，強化多媒體功能，並支援數位相機與無線網路。Microsoft 對 Windows XP 的延伸支援於 2014 年 4 月 8 日結束。
 
 ## 5. 安全與現代化：從 Vista 到 Windows 7
 
-Windows XP 持續普及的同時，惡意軟體與間諜軟體等網路威脅迅速演變。XP 初期的安全架構愈來愈難以應付。
+在 Windows XP 的生命週期中，Microsoft 持續進行安全改進。Microsoft 將 2004 年推出的 Service Pack 2 稱為提升 Windows 預設安全等級的重要措施。之後，Windows Vista 又加入 UAC 等安全功能。
 
 ### Windows Vista (2006–2007)
 

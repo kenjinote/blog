@@ -78,17 +78,17 @@ Windows NT (New Technology), yang dirilis pada 1993, memiliki rancangan berbeda 
 
 NT dirancang sebagai sistem operasi 32-bit dengan perlindungan memori, fitur keamanan, dan dukungan multiprosesor, serta agar dapat dijalankan pada berbagai platform perangkat keras. Persyaratan awalnya membatasi penggunaan di PC rumahan. Windows NT 4.0 mengadopsi antarmuka yang mirip dengan Windows 95. Pada Februari 2000, Microsoft menyediakan Windows 2000 Professional, Server, dan Advanced Server secara global untuk PC bisnis dan server.
 
-## 4. Penyatuan bersejarah: Windows XP dan kernel NT
+## 4. Windows XP dan peralihan ke NT
 
-Pada 2001, Microsoft merilis Windows XP, tonggak penting dalam sejarah PC.
+Pada 2001, Microsoft merilis Windows XP dalam edisi Home Edition untuk pengguna rumahan dan Professional untuk bisnis. Saat itu Microsoft menggambarkannya sebagai cara menghadirkan dasar Windows 2000 ke PC rumahan.
 
-Pencapaian utamanya adalah menghentikan kernel 9x dan menyatukan edisi konsumen serta bisnis di atas kernel NT. Sebagai produk konsumen, XP menggantikan Windows Me, tetapi basis teknisnya berasal dari keluarga NT, sama seperti Windows 2000; XP tidak mewarisi kernel Me. Dengan demikian, PC rumahan juga menggunakan platform berbasis NT.
+Windows XP menggantikan Windows Me sebagai produk konsumen, tetapi dasar teknisnya berasal dari keluarga NT, seperti Windows 2000; XP tidak mewarisi kernel Me. Home Edition dan Professional sama-sama berbasis NT, sehingga PC rumahan juga menggunakan lingkungan berbasis NT.
 
 Windows XP menghadirkan antarmuka “Luna”, kemampuan multimedia yang ditingkatkan, serta dukungan untuk kamera digital dan jaringan nirkabel. Dukungan lanjutan Microsoft untuk Windows XP berakhir pada 8 April 2014.
 
 ## 5. Keamanan dan modernisasi: dari Vista ke Windows 7
 
-Saat Windows XP masih banyak digunakan, ancaman internet seperti malware dan spyware berkembang pesat. Arsitektur keamanan awal XP semakin sulit mengimbanginya.
+Microsoft terus mengembangkan keamanan selama siklus hidup Windows XP. Microsoft menyebut Service Pack 2 yang dirilis pada 2004 sebagai upaya besar untuk meningkatkan tingkat keamanan bawaan Windows. Windows Vista kemudian menambahkan fitur keamanan seperti UAC.
 
 ### Windows Vista (2006–2007)
 

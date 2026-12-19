@@ -70,17 +70,17 @@ Windows 98は、95の拡張版としてUSBの本格サポートやインター�
 
 NTは、メモリ保護、セキュリティ機能、マルチプロセッサ対応を備え、異なるハードウェアへの移植性も考慮した32ビットOSとして設計されました。初期には必要なハードウェア要件が高く、家庭用PCへの導入は限られていました。Windows NT 4.0はWindows 95に似たUIを採用しました。2000年2月、MicrosoftはWindows 2000 Professional、Server、Advanced Serverを世界向けに提供し、NT製品を業務用PCからサーバーまで展開しました。
 
-## 4. 歴史的統合：Windows XPとNTカーネルの勝利
+## 4. Windows XPとNT系への移行
 
-2001年、MicrosoftはPCの歴史における重要なマイルストーンとなる「Windows XP」をリリースしました。
+2001年、MicrosoftはWindows XPを発売しました。家庭向けのHome Editionと企業向けのProfessionalが用意され、Microsoftは当時、Windows 2000の基盤を家庭用PCにももたらす製品と説明しました。
 
-Windows XPの最大の功績は、ついに不安定だった9x系カーネルを廃止し、コンシューマー向けOSとビジネス向けOSの製品ラインを「NTカーネル」に統合したことです。XPはWindows Meの後継製品でもありますが、技術的な基盤はWindows 2000と同じNT系統であり、Meからカーネルを引き継いだわけではありません。これにより、一般の家庭用PCでも、Windows 2000クラスの安定性を目指すOSを利用できるようになりました。
+Windows XPは消費者向け製品としてWindows Meの後を継ぎましたが、技術的な基盤はWindows 2000と同じNT系統であり、Meのカーネルを引き継いだわけではありません。Home EditionとProfessionalはいずれもNT系を基盤とし、家庭用PCにもNTベースの環境を提供しました。
 
 「Luna」と呼ばれるユーザーインターフェースや、マルチメディア機能、デジタルカメラと無線LANのサポートなどもWindows XPの特徴でした。Microsoftの製品ライフサイクルでは、Windows XPの延長サポートは2014年4月8日に終了しました。
 
 ## 5. セキュリティとモダン化：VistaからWindows 7へ
 
-Windows XPが長く使われる中で、インターネット上の脅威（マルウェアやスパイウェアなど）は急激に進化し、XPの初期のセキュリティアーキテクチャでは対応しきれない状況が生まれていました。
+Windows XPのライフサイクル中、Microsoftはセキュリティ強化を続けました。Microsoftは2004年のService Pack 2を、Windowsの標準セキュリティ水準を高める大規模な取り組みと説明しています。Windows Vistaでも、UACなどのセキュリティ機能が導入されました。
 
 ### Windows Vista (2006～2007年)
 

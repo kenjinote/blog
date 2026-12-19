@@ -78,17 +78,17 @@ Windows NT (New Technology), first released in 1993, followed a different design
 
 NT was designed as a 32-bit operating system with memory protection, security features, and multiprocessor support, while also aiming to run on different hardware platforms. Its initial hardware requirements limited its use on home PCs. Windows NT 4.0 adopted an interface similar to Windows 95. In February 2000, Microsoft made Windows 2000 Professional, Server, and Advanced Server available worldwide, covering business PCs and servers.
 
-## 4. A historic convergence: Windows XP and the NT kernel
+## 4. Windows XP and the move to NT
 
-In 2001, Microsoft released Windows XP, a major milestone in PC history.
+In 2001, Microsoft released Windows XP in Home Edition for home users and Professional for businesses. Microsoft described it at the time as bringing the foundation of Windows 2000 to home PCs.
 
-Its key change was to retire the 9x kernel and bring consumer and business editions onto the NT kernel. Windows XP succeeded Windows Me as a consumer product, but its technical foundation came from the NT family, as did Windows 2000; it did not inherit the Me kernel. This brought an NT-based platform to home PCs as well as business computers.
+Windows XP succeeded Windows Me as a consumer product, but its technical foundation came from the NT family, as did Windows 2000; it did not inherit the Me kernel. Both Home Edition and Professional were based on NT, bringing an NT-based environment to home PCs.
 
 Windows XP featured the “Luna” interface, enhanced multimedia capabilities, and support for digital cameras and wireless networking. Microsoft extended support for Windows XP ended on April 8, 2014.
 
 ## 5. Security and modernization: from Vista to Windows 7
 
-While Windows XP remained in use, online threats such as malware and spyware grew more sophisticated. Its early security design was increasingly difficult to maintain against those threats.
+Microsoft continued security work during Windows XP’s lifecycle. Microsoft described Service Pack 2, released in 2004, as a major effort to raise Windows’ default security level. Windows Vista later added security features such as UAC.
 
 ### Windows Vista (2006–2007)
 

@@ -78,17 +78,17 @@ O Windows NT (New Technology), lançado em 1993, seguia um projeto diferente da 
 
 O NT foi projetado como um sistema operacional de 32 bits com proteção de memória, recursos de segurança e suporte a multiprocessadores, além de ser portátil entre diferentes plataformas de hardware. Os requisitos iniciais limitaram seu uso em PCs domésticos. O Windows NT 4.0 adotou uma interface semelhante à do Windows 95. Em fevereiro de 2000, a Microsoft disponibilizou mundialmente o Windows 2000 Professional, Server e Advanced Server, voltados a PCs empresariais e servidores.
 
-## 4. Uma convergência histórica: Windows XP e o kernel NT
+## 4. Windows XP e a transição para NT
 
-Em 2001, a Microsoft lançou o Windows XP, um marco importante na história do PC.
+Em 2001, a Microsoft lançou o Windows XP nas edições Home Edition, para uso doméstico, e Professional, para empresas. Na época, a Microsoft o descreveu como uma forma de levar a base do Windows 2000 aos PCs domésticos.
 
-Sua principal mudança foi aposentar o kernel 9x e unificar as edições para consumidores e empresas sobre o kernel NT. Como produto para consumidores, o XP sucedeu o Windows Me; porém, sua base técnica vinha da família NT, assim como a do Windows 2000, e não herdou o kernel do Me. Com isso, PCs domésticos também passaram a usar uma plataforma baseada em NT.
+O Windows XP sucedeu o Windows Me como produto para consumidores, mas sua base técnica vinha da família NT, assim como a do Windows 2000; ele não herdou o kernel do Me. Tanto a Home Edition quanto a Professional eram baseadas em NT e levaram esse ambiente aos PCs domésticos.
 
 O Windows XP trouxe a interface “Luna”, recursos multimídia aprimorados e suporte a câmeras digitais e redes sem fio. O suporte estendido da Microsoft ao Windows XP terminou em 8 de abril de 2014.
 
 ## 5. Segurança e modernização: do Vista ao Windows 7
 
-Enquanto o Windows XP continuava em uso, ameaças online como malware e spyware evoluíam rapidamente. A arquitetura de segurança inicial do XP tinha cada vez mais dificuldade para lidar com elas.
+A Microsoft continuou trabalhando na segurança durante o ciclo de vida do Windows XP. A empresa descreveu o Service Pack 2, lançado em 2004, como um grande esforço para elevar o nível de segurança padrão do Windows. O Windows Vista acrescentou depois recursos de segurança como o UAC.
 
 ### Windows Vista (2006–2007)
 

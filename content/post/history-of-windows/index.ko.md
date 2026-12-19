@@ -78,17 +78,17 @@ Windows 98은 USB 지원을 넓히고 Active Desktop 등으로 인터넷 통합�
 
 NT는 메모리 보호, 보안 기능, 멀티프로세서 지원을 갖춘 32비트 운영체제로 설계됐으며 다양한 하드웨어 플랫폼에서 실행될 수 있도록 이식성도 고려했습니다. 초기 하드웨어 요구 사항이 높아 가정용 PC에서의 사용은 제한적이었습니다. Windows NT 4.0은 Windows 95와 비슷한 인터페이스를 채택했습니다. 2000년 2월 Microsoft는 Windows 2000 Professional, Server, Advanced Server를 전 세계에 출시해 기업용 PC와 서버를 지원했습니다.
 
-## 4. 역사적 통합: Windows XP와 NT 커널
+## 4. Windows XP와 NT 기반으로의 전환
 
-2001년 Microsoft는 PC 역사에서 중요한 이정표인 Windows XP를 출시했습니다.
+2001년 Microsoft는 가정용 Home Edition과 기업용 Professional 에디션으로 Windows XP를 출시했습니다. 당시 Microsoft는 Windows 2000의 기반을 가정용 PC에도 제공하는 제품이라고 설명했습니다.
 
-가장 큰 성과는 불안정한 9x 커널을 폐기하고 소비자용과 기업용 에디션을 NT 커널 기반으로 통합한 것입니다. XP는 소비자 제품으로 Windows Me의 후속작이지만, 기술적 기반은 Windows 2000과 마찬가지로 NT 계열이었으며 Me의 커널을 물려받지 않았습니다. 이를 통해 가정용 PC에도 NT 기반 플랫폼이 제공되었습니다.
+Windows XP는 소비자용 제품으로 Windows Me의 뒤를 이었지만, 기술적 기반은 Windows 2000과 마찬가지로 NT 계열이었으며 Me의 커널을 물려받지 않았습니다. Home Edition과 Professional은 모두 NT 기반이어서 가정용 PC에도 NT 기반 환경을 제공했습니다.
 
 Windows XP는 “Luna” 인터페이스와 향상된 멀티미디어 기능을 제공하고 디지털 카메라와 무선 네트워크를 지원했습니다. Windows XP에 대한 Microsoft의 연장 지원은 2014년 4월 8일 종료됐습니다.
 
 ## 5. 보안과 현대화: Vista에서 Windows 7까지
 
-Windows XP가 널리 사용되는 동안 악성코드와 스파이웨어 같은 온라인 위협은 빠르게 발전했습니다. XP 초기의 보안 구조로는 이에 대응하기 점점 어려워졌습니다.
+Microsoft는 Windows XP의 수명 주기 동안 보안 개선을 계속했습니다. Microsoft는 2004년에 출시된 Service Pack 2를 Windows의 기본 보안 수준을 높이기 위한 대규모 노력이라고 설명했습니다. 이후 Windows Vista에는 UAC와 같은 보안 기능이 추가됐습니다.
 
 ### Windows Vista (2006–2007)
 

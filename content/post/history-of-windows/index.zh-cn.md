@@ -78,17 +78,17 @@ Windows 98在Windows 95基础上扩大了USB支持，并通过Active Desktop等�
 
 NT被设计为32位操作系统，具备内存保护、安全功能和多处理器支持，同时考虑了在不同硬件平台上的可移植性。早期较高的硬件要求限制了它在家用PC上的使用。Windows NT 4.0采用了类似Windows 95的界面。2000年2月，Microsoft在全球推出Windows 2000 Professional、Server和Advanced Server，覆盖企业PC和服务器场景。
 
-## 4. 历史性整合：Windows XP与NT内核
+## 4. Windows XP与转向NT平台
 
-2001年，Microsoft发布了PC发展史上的重要里程碑Windows XP。
+2001年，Microsoft发布了Windows XP，包含面向家庭用户的Home Edition和面向企业的Professional。Microsoft当时将其描述为把Windows 2000的基础带到家用PC上的产品。
 
-它最重要的变化是淘汰9x内核，将消费者版和企业版统一到NT内核上。作为面向消费者的产品，XP接替了Windows Me；但它的技术基础与Windows 2000一样来自NT系列，并没有继承Me的内核。家用PC也因此转向NT平台。
+作为面向消费者的产品，Windows XP接替了Windows Me；但它的技术基础与Windows 2000一样来自NT系列，并没有继承Me的内核。Home Edition和Professional均基于NT，使家用PC也能使用NT平台。
 
 Windows XP采用了“Luna”界面，增强了多媒体功能，并支持数码相机和无线网络。Microsoft对Windows XP的扩展支持于2014年4月8日结束。
 
 ## 5. 安全与现代化：从Vista到Windows 7
 
-Windows XP仍在广泛使用时，恶意软件和间谍软件等网络威胁迅速演变。XP早期的安全架构越来越难以应对这些威胁。
+在Windows XP的生命周期内，Microsoft持续进行安全改进。Microsoft将2004年发布的Service Pack 2称为提升Windows默认安全级别的一项重要工作。之后，Windows Vista又加入了UAC等安全功能。
 
 ### Windows Vista (2006–2007)
 
