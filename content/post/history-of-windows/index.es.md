@@ -94,7 +94,7 @@ Mientras Windows XP seguía en uso, las amenazas en Internet, como el malware y 
 
 Windows Vista estuvo disponible para empresas mediante licencias por volumen desde el 30 de noviembre de 2006; su lanzamiento para consumidores fue el 30 de enero de 2007.
 
-Windows Vista se diseñó para reforzar la seguridad del sistema, entre otras cosas mediante el Control de cuentas de usuario (UAC), y estrenó la interfaz translúcida Aero. Sin embargo, las alertas de seguridad frecuentes molestaban a algunos usuarios y sus requisitos de hardware eran exigentes para muchos PC de la época. Fue criticado por su lentitud y tuvo dificultades comerciales.
+Windows Vista introdujo cambios de seguridad, como el Control de cuentas de usuario (UAC), y adoptó la interfaz translúcida Aero. A algunos usuarios les resultaban intrusivas las solicitudes de UAC, y se criticaron los requisitos de hardware cuando Vista funcionaba lentamente en ciertos PC de la época. Sin embargo, sería engañoso calificarlo sin más como un fracaso comercial: Microsoft informó que, poco más de un año después del lanzamiento, se habían instalado más de 140 millones de licencias de Vista.
 
 ### Windows 7 (2009)
 
@@ -106,7 +106,7 @@ En la década de 2010, las tabletas como el iPad de Apple y los teléfonos intel
 
 ### Windows 8 (2012) y Windows 8.1 (2013)
 
-Microsoft intentó integrar tabletas y PC en Windows 8. Eliminó el botón Inicio y dio prioridad a una interfaz de mosaicos a pantalla completa, entonces llamada Modern UI. Muchos usuarios tradicionales de PC protestaron. Windows 8.1 recuperó parcialmente el botón Inicio, pero el ambicioso intento de convergencia causó confusión al principio.
+Windows 8 buscó acercar las tabletas y los PC. Eliminó el botón Inicio y dio protagonismo a una interfaz de mosaicos a pantalla completa, llamada entonces Modern UI. A algunos usuarios de PC tradicionales les resultó confuso este cambio. Windows 8.1 recuperó el botón Inicio y ajustó la experiencia, aunque el diseño convergente seguía exigiendo nuevas formas de interacción.
 
 ### Windows 10 (2015)
 

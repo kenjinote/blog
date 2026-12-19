@@ -94,7 +94,7 @@ While Windows XP remained in use, online threats such as malware and spyware gre
 
 Volume-licensed availability for businesses began on November 30, 2006; the consumer launch followed on January 30, 2007.
 
-Windows Vista focused on strengthening system security, including through User Account Control (UAC), and introduced the translucent Aero interface. However, frequent security prompts frustrated some users, and Vista’s hardware requirements were demanding for many PCs of the time. It was widely criticized for feeling slow and struggled commercially.
+Windows Vista introduced security changes such as User Account Control (UAC) and adopted the translucent Aero interface. Some users found UAC prompts intrusive, and the hardware requirements drew criticism when Vista ran slowly on some PCs of the time. Still, calling Vista a commercial failure would be misleading: Microsoft reported that more than 140 million Vista licenses had been installed a little over a year after launch.
 
 ### Windows 7 (2009)
 
@@ -106,7 +106,7 @@ In the 2010s, tablets such as Apple’s iPad and smartphones made touch interact
 
 ### Windows 8 (2012) and Windows 8.1 (2013)
 
-Microsoft tried to combine tablets and PCs in Windows 8. It removed the Start button and emphasized a full-screen tiled interface, then called Modern UI. Many traditional PC users strongly objected. Windows 8.1 partially restored the Start button, but the ambitious convergence initially caused confusion.
+Windows 8 aimed to bring tablets and PCs together. It removed the Start button and foregrounded a full-screen tiled interface, then called Modern UI. Some traditional PC users found this change confusing. Windows 8.1 restored the Start button and adjusted the experience, but the converged design still asked users to adopt new interactions.
 
 ### Windows 10 (2015)
 

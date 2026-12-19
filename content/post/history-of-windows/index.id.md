@@ -94,7 +94,7 @@ Saat Windows XP masih banyak digunakan, ancaman internet seperti malware dan spy
 
 Windows Vista tersedia bagi pelanggan bisnis melalui lisensi volume mulai 30 November 2006; peluncuran untuk konsumen menyusul pada 30 Januari 2007.
 
-Windows Vista dirancang untuk memperkuat keamanan sistem, antara lain dengan Kontrol Akun Pengguna (UAC), dan memperkenalkan antarmuka transparan Aero. Namun, peringatan keamanan yang sering muncul mengganggu sebagian pengguna, sedangkan kebutuhan perangkat kerasnya tinggi untuk banyak PC pada masa itu. Vista dikritik karena terasa lambat dan kurang berhasil secara komersial.
+Windows Vista memperkenalkan perubahan keamanan seperti Kontrol Akun Pengguna (UAC) dan menggunakan antarmuka transparan Aero. Sebagian pengguna menganggap permintaan UAC mengganggu; persyaratan perangkat kerasnya juga dikritik karena membuat Vista terasa lambat pada sebagian PC saat itu. Namun, menyebutnya begitu saja sebagai kegagalan komersial tidak tepat: Microsoft melaporkan bahwa lebih dari 140 juta lisensi Vista telah terpasang sedikit lebih dari setahun setelah peluncuran.
 
 ### Windows 7 (2009)
 
@@ -106,7 +106,7 @@ Pada 2010-an, tablet seperti iPad dari Apple dan ponsel cerdas menjadikan intera
 
 ### Windows 8 (2012) dan Windows 8.1 (2013)
 
-Microsoft mencoba menyatukan tablet dan PC melalui Windows 8. Tombol Start dihapus dan digantikan antarmuka ubin layar penuh yang saat itu disebut Modern UI. Banyak pengguna PC lama menolaknya. Windows 8.1 mengembalikan tombol Start sebagian, tetapi upaya ambisius menyatukan kedua jenis perangkat ini sempat membingungkan pengguna.
+Windows 8 berupaya mendekatkan tablet dan PC. Tombol Start dihapus dan antarmuka ubin layar penuh yang saat itu disebut Modern UI lebih ditonjolkan. Sebagian pengguna PC tradisional merasa perubahan ini membingungkan. Windows 8.1 mengembalikan tombol Start dan menyesuaikan pengalaman penggunaan, tetapi desain gabungan itu tetap menuntut pengguna beradaptasi dengan cara interaksi baru.
 
 ### Windows 10 (2015)
 

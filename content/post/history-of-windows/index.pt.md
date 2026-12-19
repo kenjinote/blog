@@ -94,7 +94,7 @@ Enquanto o Windows XP continuava em uso, ameaças online como malware e spyware 
 
 O Windows Vista ficou disponível para empresas por meio de licenciamento por volume em 30 de novembro de 2006; o lançamento para consumidores ocorreu em 30 de janeiro de 2007.
 
-O Windows Vista foi desenvolvido para reforçar a segurança do sistema, inclusive com o Controle de Conta de Usuário (UAC), e introduziu a interface translúcida Aero. Porém, os avisos de segurança frequentes incomodavam alguns usuários e os requisitos de hardware eram altos para muitos computadores da época. Criticado pela lentidão, teve dificuldades comerciais.
+O Windows Vista introduziu mudanças de segurança, como o Controle de Conta de Usuário (UAC), e adotou a interface translúcida Aero. Alguns usuários consideravam intrusivos os avisos do UAC, e os requisitos de hardware foram criticados quando o sistema ficava lento em certos PCs da época. Ainda assim, chamá-lo simplesmente de fracasso comercial seria enganoso: a Microsoft informou que mais de 140 milhões de licenças do Vista haviam sido instaladas pouco mais de um ano após o lançamento.
 
 ### Windows 7 (2009)
 
@@ -106,7 +106,7 @@ Na década de 2010, tablets como o iPad da Apple e os smartphones fizeram da int
 
 ### Windows 8 (2012) e Windows 8.1 (2013)
 
-A Microsoft tentou integrar tablets e PCs no Windows 8. Removeu o botão Iniciar e priorizou uma interface de blocos em tela cheia, então chamada Modern UI. Muitos usuários tradicionais de PC reagiram com forte oposição. O Windows 8.1 restaurou parcialmente o botão, mas a tentativa de convergência causou confusão no início.
+O Windows 8 tentou aproximar tablets e PCs. O botão Iniciar foi removido e uma interface de blocos em tela cheia, então chamada Modern UI, ganhou destaque. Alguns usuários acostumados aos PCs tradicionais acharam a mudança confusa. O Windows 8.1 trouxe o botão Iniciar de volta e ajustou a experiência, mas o projeto convergente ainda exigia novas formas de interação.
 
 ### Windows 10 (2015)
 

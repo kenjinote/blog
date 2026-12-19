@@ -94,7 +94,7 @@ Während Windows XP lange genutzt wurde, entwickelten sich Bedrohungen im Intern
 
 Für Unternehmen wurde Windows Vista ab dem 30. November 2006 über Volumenlizenzen bereitgestellt; für Verbraucher erschien es am 30. Januar 2007.
 
-Windows Vista sollte die Systemsicherheit grundlegend verbessern, unter anderem durch die Benutzerkontensteuerung (UAC). Außerdem führte es die durchscheinende Aero-Oberfläche ein. Häufige Sicherheitsabfragen störten jedoch viele Nutzer, und die Hardware-Anforderungen waren für viele damalige PCs hoch. Vista wurde wegen seiner gefühlten Langsamkeit kritisiert und war kommerziell weniger erfolgreich.
+Windows Vista sollte die Systemsicherheit unter anderem mit der Benutzerkontensteuerung (UAC) stärken und führte die durchscheinende Aero-Oberfläche ein. Manche Nutzer empfanden die UAC-Abfragen als störend; außerdem wurden die Hardware-Anforderungen kritisiert, weil sie einige damalige PCs ausbremsten. Vista pauschal als kommerziellen Misserfolg zu bezeichnen, wäre jedoch unzutreffend: Microsoft meldete, dass etwas mehr als ein Jahr nach dem Start über 140 Millionen Vista-Lizenzen installiert waren.
 
 ### Windows 7 (2009)
 
@@ -106,7 +106,7 @@ In den 2010er-Jahren machten Tablets wie Apples iPad und Smartphones die Touchbe
 
 ### Windows 8 (2012) und Windows 8.1 (2013)
 
-Microsoft versuchte, Tablets und PCs mit Windows 8 nahtlos zu verbinden. Die Start-Schaltfläche verschwand; stattdessen stand eine kachelbasierte Vollbildoberfläche im Mittelpunkt, damals Modern UI genannt. Viele langjährige PC-Nutzer reagierten ablehnend. Windows 8.1 brachte die Schaltfläche teilweise zurück, doch der ehrgeizige Ansatz sorgte zunächst für Verwirrung.
+Windows 8 sollte Tablets und PCs näher zusammenbringen. Dafür entfiel die Start-Schaltfläche zugunsten einer kachelbasierten Vollbildoberfläche, die damals Modern UI hieß. Manche Nutzer klassischer PCs fanden diese Änderung verwirrend. Windows 8.1 brachte die Schaltfläche zurück und passte die Bedienung an; das konvergierte Design verlangte den Nutzern jedoch neue Interaktionsweisen ab.
 
 ### Windows 10 (2015)
 

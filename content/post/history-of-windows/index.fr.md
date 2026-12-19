@@ -94,7 +94,7 @@ Pendant que Windows XP restait très utilisé, les menaces en ligne, comme les l
 
 Windows Vista a été proposé aux entreprises via les licences en volume à partir du 30 novembre 2006 ; son lancement auprès du grand public a eu lieu le 30 janvier 2007.
 
-Windows Vista visait à renforcer la sécurité du système, notamment grâce au contrôle de compte d’utilisateur (UAC), et a introduit l’interface translucide Aero. Toutefois, les alertes fréquentes ont agacé certains utilisateurs et ses exigences matérielles étaient élevées pour de nombreux PC de l’époque. Critiqué pour sa lenteur, Vista a connu des difficultés commerciales.
+Windows Vista a introduit des mesures de sécurité comme le contrôle de compte d’utilisateur (UAC) et adopté l’interface translucide Aero. Certains utilisateurs ont trouvé les demandes de confirmation de l’UAC trop intrusives ; les exigences matérielles ont aussi été critiquées lorsque Vista ralentissait certains PC de l’époque. Il serait toutefois trompeur de le qualifier simplement d’échec commercial : Microsoft a indiqué que plus de 140 millions de licences Vista avaient été installées un peu plus d’un an après son lancement.
 
 ### Windows 7 (2009)
 
@@ -106,7 +106,7 @@ Dans les années 2010, les tablettes comme l’iPad d’Apple et les smartphones
 
 ### Windows 8 (2012) et Windows 8.1 (2013)
 
-Microsoft a tenté de rapprocher tablettes et PC avec Windows 8. Le bouton Démarrer a disparu au profit d’une interface plein écran en tuiles, alors appelée Modern UI. De nombreux utilisateurs traditionnels de PC ont vivement réagi. Windows 8.1 a réintroduit en partie le bouton, mais cette tentative ambitieuse de convergence a d’abord créé de la confusion.
+Windows 8 cherchait à rapprocher tablettes et PC. Le bouton Démarrer a été supprimé au profit d’une interface plein écran en tuiles, alors appelée Modern UI. Certains utilisateurs habitués aux PC traditionnels ont trouvé ce changement déroutant. Windows 8.1 a rétabli le bouton Démarrer et ajusté l’expérience, mais cette conception convergente demandait toujours aux utilisateurs d’adopter de nouvelles interactions.
 
 ### Windows 10 (2015)
 
