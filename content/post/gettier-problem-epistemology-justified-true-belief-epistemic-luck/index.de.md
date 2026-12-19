@@ -67,7 +67,7 @@ Nach dieser Deutung beruht die Wahrheit der Überzeugung auf einem Zufall und is
 
 ---
 
-## 3. Der Kampf um die vierte Bedingung
+## 3. Debatten um eine vierte Bedingung
 
 - <strong>Keine falschen Prämissen (No False Lemmas)</strong>: Die Regel gerät durch direkte Wahrnehmungsfälle wie die <strong>stehen gebliebene Uhr</strong> unter Druck (man blickt zufällig genau um 8:20 Uhr auf eine Uhr, die seit 24 Stunden stillsteht).
 - <strong>Goldmans Kausaltheorie</strong>: Verlangt eine geeignete Kausalverbindung zwischen Tatsache und Überzeugung. Das Gedankenexperiment <strong>Scheunen-Attrappen (Fake Barn Country)</strong> zeigt die Grenzen seiner früheren Analyse: Henry blickt zufällig auf eine echte Scheune in einer Gegend mit vielen Attrappen.

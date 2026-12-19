@@ -67,7 +67,7 @@ Segundo esse diagnóstico, a verdade da crença depende de uma coincidência e s
 
 ---
 
-## 3. A batalha pela quarta condição
+## 3. Debates sobre uma quarta condição
 
 - <strong>Eliminação de premissas falsas (No False Lemmas)</strong>: É questionada pelo caso do <strong>relógio parado</strong> (olhar às 8h20 para um relógio quebrado há 24 horas exatamente às 8h20).
 - <strong>Teoria causal de Goldman</strong>: Exige uma conexão causal adequada entre fato e crença; seus limites aparecem no caso do <strong>país dos celeiros falsos (Fake Barn Country)</strong>.
