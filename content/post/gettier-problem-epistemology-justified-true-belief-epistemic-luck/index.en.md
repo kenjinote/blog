@@ -295,7 +295,7 @@ Pioneered by <strong>Ernest Sosa</strong>, <strong>Linda Zagzebski</strong>, and
 Sosa formulated the famous <strong>AAA Archery Metaphor</strong>:
 Consider an archer shooting an arrow at a target:
 1. <strong>Accurate</strong>: Did the arrow hit the bullseye? (Corresponds to <strong>Truth</strong>).
-2. <strong>Adroit</strong>: Was the shot taken with genuine skill, proper form, and competence? (Corresponds to <strong>Justification</strong>).
+2. <strong>Adroit</strong>: Was the shot taken with genuine skill, proper form, and competence? (The archer displays skill; this is an analogy, not a one-to-one translation of JTB justification).
 3. <strong>Apt</strong>: Did the arrow hit the target <strong>BECAUSE of</strong> the archer's skill?
 
 ```mermaid
@@ -310,26 +310,24 @@ flowchart TD
 ```
 
 Now consider a Gettier scenario in archery:
-An archer shoots with world-class skill (Adroit). A freak gust of wind catches the arrow and knocks it completely off course (Bad Luck). But just before it hits the dirt, a stray goose flies into the arrow's path, deflecting it straight back into the bullseye (Good Luck)!
+An archer shoots skillfully (Adroit). A strong gust first blows the arrow off course; then a change in the wind redirects it toward the target. The arrow hits the bullseye, but the shifting wind, rather than the archer’s skill, explains the success.
 
-The shot was <strong>Accurate</strong> (it hit the mark), and it was <strong>Adroit</strong> (shot with skill), but it was emphatically <strong>NOT APT</strong>. The success is credited to the goose and the wind, not to the archer's competence.
+The shot was <strong>Accurate</strong> (it hit the mark) and <strong>Adroit</strong> (shot with skill), but not <strong>Apt</strong>: its accuracy was not due to the archer’s competence.
 
-According to Virtue Epistemology:
-$$\text{Knowledge is Apt Belief.}$$
-Knowledge is cognitive success attributable to the agent's intellectual virtues. This formulation effortlessly eliminates Gettier luck without falling into the trap of formalistic counterexamples.
+On Sosa’s account, knowledge is <strong>apt belief</strong>: true belief whose success is attributable to the agent’s competence. This offers one response to Gettier cases; virtue epistemology includes multiple approaches, and the adequacy of such accounts remains debated.
 
-### 4.2 Edward Craig and the Functional Approach: Why Do We Need "Knowledge"?
+### 4.2 Edward Craig’s Genealogical Account of the Concept of Knowledge
 
 In 1990, British philosopher <strong>Edward Craig</strong> published a revolutionary book titled *Knowledge and the State of Nature*. Craig proposed abandoning the traditional search for necessary and sufficient conditions:
-> *"Instead of asking what knowledge IS in the abstract, let us ask: <strong>Why did human language invent the concept of 'knowledge' in the first place? What practical function does it serve in human survival?</strong>"*
+Craig’s project is genealogical: rather than begin with necessary and sufficient conditions, he asks what social needs the concept of knowledge might serve.
 
-Craig argued that humans are social creatures who depend on pooled information for survival. When a tribal member returns from a scouting mission, the group needs to know: Is there water over the hill? Are there predators?
+Craig uses a hypothetical state of nature to explore how people might depend on others for information—for example, about water or predators. This is a philosophical account of the concept’s possible social function, not an established history of how the word “knowledge” arose.
 
-In this primitive state of nature, the community desperately requires a label to distinguish <strong>reliable informants</strong> from unreliable ones:
-- A person who makes a wild guess, or who happens to be right by pure accident (a Gettier agent), cannot be trusted tomorrow.
-- A person who possesses genuine cognitive competence, proper perceptual access, and reliable judgment CAN be trusted tomorrow.
+In Craig’s hypothetical state of nature, the concept of knowledge is examined in relation to the need to identify <strong>reliable informants</strong>:
+- A person who guesses, or happens to be right by accident, does not thereby provide grounds for trusting them in similar cases.
+- Craig’s hypothesis links the concept to identifying people who are likely to answer correctly and can be recognized as such.
 
-The concept of <strong>"knowing"</strong> was forged as an <strong>epistemic seal of approval</strong>—a social mechanism to identify, certify, and recommend <strong>trustworthy informants</strong>. The intuitive revulsion we feel toward Gettier cases stems from the fact that a Gettierized person is an epistemic hazard: someone who got it right today by a fluke, but who will lead the tribe off a cliff tomorrow.
+On Craig’s account, the concept of <strong>knowing</strong> helps identify and recommend <strong>reliable informants</strong>. This may help explain why a Gettier subject’s accidentally true belief does not provide the same assurance as a reliable source.
 
 ---
 

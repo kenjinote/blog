@@ -72,7 +72,7 @@ Según este diagnóstico, la verdad de la creencia depende de una coincidencia y
 
 ## 4. Epistemología de las virtudes y el dilema de la IA
 
-- <strong>El modelo AAA de Ernest Sosa</strong>: El conocimiento equivale a un disparo certero en tiro con arco: certero (Accurate), diestro (Adroit) y oportuno (Apt), donde el éxito se atribuye a la competencia y virtud del agente, no a una ráfaga de viento favorable.
+- <strong>El modelo AAA de Ernest Sosa</strong>: En el modelo de Sosa, el conocimiento se representa mediante un disparo de arco: certero (Accurate), diestro (Adroit) y oportuno (Apt), donde el éxito se atribuye a la competencia y virtud del agente, no a una ráfaga de viento favorable. Es una respuesta desde la epistemología de las virtudes, no una solución universalmente aceptada.
 - <strong>Modelos masivos de lenguaje (LLM)</strong>: Las inteligencias artificiales actuales generan respuestas médicamente correctas a partir de alucinaciones intermedias, comportándose como gigantescas máquinas de Gettier sin anclaje semántico en la realidad.
 
 ## Conclusión

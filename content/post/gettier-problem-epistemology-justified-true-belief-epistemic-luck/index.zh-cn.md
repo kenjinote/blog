@@ -116,8 +116,8 @@ flowchart TD
 
 ## 4. 德性认识论与知识的功能主义
 
-- <strong>索萨的德性认识论（Virtue Epistemology）</strong>：将知识比作射箭的“AAA模型”（Accurate 命中、Adroit 技艺精湛、Apt 适格）。知识是<strong>归因于主体智识德性与能力的认知成功</strong>，彻底排除了借由外力运气获得的正确。
-- <strong>爱德华·克雷格的功能主义</strong>：人类社会之所以发明“知道”这个词，是为了在群体中识别并标记<strong>“可靠的信息提供者（Good Informant）”</strong>。盖梯尔式的人物在未来无法重复提供可信情报，因此被语言共同体剥夺了“知识”这一荣誉称号。
+- <strong>索萨的德性认识论（Virtue Epistemology）</strong>：将知识比作射箭的“AAA模型”（Accurate 命中、Adroit 技艺精湛、Apt 适格）。知识是<strong>归因于主体智识德性与能力的认知成功</strong>，这一模型把知识解释为能力促成的认知成功，是应对盖梯尔案例的一种德性认识论思路。
+- <strong>爱德华·克雷格对知识概念的系谱解释</strong>：他以“自然状态”式的假设考察知识概念可能满足的社会需求。按照克雷格的解释，这一概念有助于识别和推荐<strong>可靠的信息提供者（Good Informant）</strong>；盖梯尔式的偶然正确并不能提供同样的可靠性保证。
 
 ---
 

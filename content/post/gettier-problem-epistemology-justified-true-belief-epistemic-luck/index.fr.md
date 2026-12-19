@@ -71,7 +71,7 @@ Selon cette analyse, la vérité de la croyance dépend d’une coïncidence et 
 
 ## 4. Épistémologie des vertus et modèles d'IA
 
-- <strong>Le modèle AAA d'Ernest Sosa</strong> : La connaissance est un tir à l'arc réussi : *précis* (Accurate), *compétent* (Adroit), et surtout *approprié* (Apt) – le succès doit découler du talent du tireur et non d'une bourrasque de vent bienveillante.
+- <strong>Le modèle AAA d'Ernest Sosa</strong> : Dans le modèle de Sosa, le savoir est illustré par un tir à l’arc : *précis* (Accurate), *compétent* (Adroit), et surtout *approprié* (Apt) – le succès doit découler du talent du tireur et non d'une bourrasque de vent bienveillante. C’est une réponse de l’épistémologie des vertus, pas une solution universellement admise.
 - <strong>Les grands modèles de langage (LLM)</strong> : Les IA modernes produisent régulièrement des conclusions médicales ou juridiques parfaitement exactes à partir de chaînes de raisonnement délirantes ou hallucinées. L'IA agit alors comme une formidable « machine de Gettier », privée de tout ancrage sémantique réel.
 
 ## Conclusion

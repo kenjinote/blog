@@ -114,8 +114,8 @@ flowchart TD
 
 ## 4. 德性認識論與知識的功能主義
 
-- <strong>索薩的德性認識論（Virtue Epistemology）</strong>：將知識比作射箭的「AAA模型」（Accurate 命中、Adroit 技藝精湛、Apt 適格）。知識是<strong>歸因於主體智識德性與能力的認知成功</strong>，徹底排除了借由外力運氣獲得的正確。
-- <strong>愛德華·克雷格的功能主義</strong>：人類社會之所以發明「知道」這個詞，是為了在群體中識別並標記<strong>「可靠的信息提供者（Good Informant）」</strong>。蓋梯爾式的人物在未來無法重複提供可信情報，因此被語言共同體剝奪了「知識」這一榮譽稱號。
+- <strong>索薩的德性認識論（Virtue Epistemology）</strong>：將知識比作射箭的「AAA模型」（Accurate 命中、Adroit 技藝精湛、Apt 適格）。知識是<strong>歸因於主體智識德性與能力的認知成功</strong>，此模型將知識解釋為能力促成的認知成功，是回應蓋梯爾案例的一種德性認識論思路。
+- <strong>愛德華·克雷格對知識概念的系譜解釋</strong>：他以「自然狀態」式的假設考察知識概念可能滿足的社會需求。按照克雷格的解釋，這個概念有助於識別和推薦<strong>可靠的資訊提供者（Good Informant）</strong>；蓋梯爾式的偶然正確，並不能提供同樣的可靠性保證。
 
 ---
 

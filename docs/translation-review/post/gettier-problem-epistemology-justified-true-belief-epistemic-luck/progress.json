@@ -4,7 +4,7 @@
   "status": "scope_incomplete",
   "updatedAt": "2026-12-19",
   "source": "index.ja.md",
-  "sourceHash": "2b537195ff69edbabd4a07299f17c84ea25b9dc41a90e5a3ce1ee0d2f21ba0e7",
+  "sourceHash": "b6192a6ccf93ce11c14a32601d43a977eee99553cc09797e64eef1fbd1cad4f1",
   "reviewedLocales": [
     "ar",
     "de",
@@ -19,7 +19,7 @@
     "zh-cn",
     "zh-tw"
   ],
-  "completedScope": "Japanese opening and Sections 1–2 with all 12 existing translations; Sections 3.1–3.3 with full Japanese and English cases and localized summaries; detailed coin and Ford/Barcelona examples in Japanese and English, and the ten-coin example where included in condensed editions.; Knowledge First section in Japanese, Arabic, Indonesian, Korean, and both Chinese editions (omitted in other localized editions).",
+  "completedScope": "Japanese opening and Sections 1–2 with all 12 existing translations; Sections 3.1–3.3 with full Japanese and English cases and localized summaries; detailed coin and Ford/Barcelona examples in Japanese and English, and the ten-coin example where included in condensed editions.; Knowledge First section in Japanese, Arabic, Indonesian, Korean, and both Chinese editions (omitted in other localized editions). Section 4.1 Sosa AAA in Japanese and English (full archery example) and compact summaries in all 12 locales; Section 4.2 Craig genealogical account in Japanese/English and summaries in Simplified/Traditional Chinese. Corrected the wind-shift example, separated adroitness from JTB justification, and framed Craig’s account as a philosophical hypothesis.",
   "remainingScope": "Sections 3.4/3.5 numbering and any omitted concepts across editions; remaining Sections 3–5 and conclusion in every language; complete reference/link audit; native-language editorial sign-off; rendered-site and post-publication review.",
   "corrections": [
     "Removed the unsupported claim that modern JTB was a Platonic formula accepted for 2,300 years.",
@@ -31,7 +31,11 @@
     "Aligned Goldman’s causal condition with an appropriate causal connection and qualified the barn-façade case using his 1976 paper; removed unsupported exact counts and film-set claims.",
     "Corrected the presentation of Nozick’s sensitivity/adherence conditions: they replace the JTB justification condition; separated adherence from safety and treated the closure consequence as a debated objection.",
     "Corrected the Knowledge First description using Williamson’s account of knowledge as a factive mental state and explanatory starting point; removed an unsourced direct quotation and exaggerated influence claim.",
-    "Removed two duplicate copies of the Knowledge First passage from the Japanese article."
+    "Removed two duplicate copies of the Knowledge First passage from the Japanese article.",
+    "Checked Sosa’s AAA model against his primary chapter; corrected the gusty-wind example and removed the misleading equation of adroitness with JTB justification.",
+    "Qualified the Sosa account as one virtue-epistemological response, not a settled solution to Gettier cases.",
+    "Recast Craig’s state-of-nature method as a philosophical genealogy hypothesizing a social function, not documented human prehistory; removed unsupported attribution to a historical tribe."
   ],
-  "evidence": "review.json"
+  "evidence": "review.json",
+  "hashConvention": "SHA-256 over UTF-8 text after normalizing line endings to LF."
 }
