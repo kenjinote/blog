@@ -31,33 +31,34 @@ Page y Brin idearon PageRank, un algoritmo inspirado en cómo las citas académi
 
 El 4 de septiembre de 1998 constituyeron Google Inc. El nombre procede de «googol», el término matemático para 10 elevado a 100, y reflejaba su ambición de organizar la información aparentemente ilimitada de la web. La primera oficina fue el garaje de una amiga en Menlo Park, California: Susan Wojcicki, quien más tarde sería CEO de YouTube.
 
-## 2. Más allá de las búsquedas: AdWords crea un modelo de negocio (principios de los 2000)
+## 2. Publicidad en línea e IPO: de AdWords a la salida a bolsa (2000–2004)
 
-La relevancia de sus resultados atrajo rápidamente a usuarios, pero al principio Google no tenía una fuente clara de ingresos. Ofrecer un buen [motor de búsqueda](/es/p/how-search-engines-work/) no bastaba para cubrir los costes de servidores y personal.
 
-Una solución decisiva fue Google AdWords, lanzado en octubre de 2000 y rebautizado posteriormente como Google Ads. El sistema mostraba anuncios de texto relacionados con la consulta del usuario en la página de resultados, un modelo que se conoce como publicidad en buscadores.
+En el primer trimestre de 2000, Google inició su primer programa publicitario: anuncios de texto relacionados con las búsquedas, facturados por impresiones. En octubre de ese año lanzó AdWords, un servicio de autoservicio para anunciantes que también cobraba inicialmente por impresiones.
 
-Al principio se cobraba por impresiones. En 2002 Google introdujo el coste por clic (CPC) y una subasta que también tenía en cuenta la calidad y pertinencia del anuncio. El modelo alineó varios intereses: los usuarios podían ver publicidad relacionada con lo que buscaban, los anunciantes llegaban de forma más eficiente a personas interesadas y Google obtenía ingresos importantes.
+Google introdujo el coste por clic (CPC) en el primer trimestre de 2002. Desde 2004 hasta el primer trimestre de 2005, CPC fue el único modelo de cobro de AdWords. Los métodos para ordenar anuncios, incluidos los factores de calidad y relevancia, siguieron cambiando después.
 
-Gracias a AdWords, Google reforzó sus finanzas y salió a bolsa en NASDAQ el 19 de agosto de 2004. La oferta pública fue un hito para el sector tecnológico y contribuyó a que Google se situara entre las empresas más valiosas del mundo.
+Google salió a bolsa en agosto de 2004. El folleto definitivo fijó el precio de oferta en 85 dólares por acción e indicó GOOG como símbolo de cotización en Nasdaq.
 
-## 3. Una cartera de productos más amplia: Gmail, Google Maps y YouTube (2004–2006)
 
-Con nuevos recursos, Google se expandió más allá de las búsquedas. Su misión consistía en organizar la información del mundo y hacerla accesible y útil para todos; esa información no se limitaba a las páginas web.
+## 3. Ampliación de productos: Gmail, Google Maps y YouTube (2004–2007)
 
-- **Gmail (2004):** Anunciado el Día de los Inocentes, Gmail sorprendió al ofrecer 1 GB de almacenamiento gratuito, una cantidad excepcional para la época. La búsqueda integrada y las conversaciones agrupadas cambiaron las expectativas sobre el correo electrónico.
-- **Google Maps (2005):** El servicio incorporó información geográfica al proyecto de organizar la información mundial. Su desplazamiento fluido, basado en Ajax (solicitudes web asíncronas), cambió lo que la gente esperaba de los mapas digitales. Más adelante se añadieron Google Earth y Street View, entre otras funciones, y el servicio se volvió útil para orientarse en el mundo físico.
-- **Compra de YouTube (2006):** Google adquirió por 1.650 millones de dólares la plataforma pionera de vídeos. Algunos críticos consideraron excesivo el precio y temieron que la empresa comprara un foco de infracciones de derechos de autor. YouTube se convirtió después en un negocio importante junto a las búsquedas y la publicidad, y la operación suele considerarse una de las adquisiciones más exitosas de la historia tecnológica.
+
+Además de la Búsqueda, Google desarrolló productos de correo electrónico, mapas y vídeo compartido.
+
+* **Gmail (2004):** Gmail se lanzó al público el 1 de abril de 2004, con 1 GB de almacenamiento y búsqueda de mensajes.
+* **Google Maps (2005):** La versión para escritorio de Google Maps se lanzó el 8 de febrero de 2005. Street View se añadió en 2007.
+* **Adquisición de YouTube (2006):** El 9 de octubre de 2006, Google acordó adquirir YouTube por 1.650 millones de dólares en acciones de Google. La operación se cerró en noviembre y YouTube siguió funcionando con su propia marca.
+
 
 ## 4. A la cabeza del cambio móvil: Android y Google Chrome (2007–década de 2010)
 
-Desde finales de los años 2000 hasta la década siguiente, el centro de la tecnología pasó rápidamente de los PC a los dispositivos móviles. La presentación del iPhone por Apple en 2007 contribuyó a inaugurar la era del Internet móvil.
+Desde finales de los años 2000 hasta la década de 2010 se extendieron los teléfonos inteligentes y los servicios de Internet se usaron cada vez más en dispositivos móviles. Apple presentó el iPhone en 2007; fue uno de los productos que influyeron en este cambio.
 
-Desde finales de los años 2000 hasta la década de 2010 se extendieron los teléfonos inteligentes y el uso de servicios de Internet en dispositivos móviles. Apple presentó el iPhone en enero de 2007; fue uno de los productos destacados de este cambio.
 
 Google adquirió Android Inc. en 2005. En 2007, Google y la Open Handset Alliance anunciaron Android como una plataforma móvil abierta. El código fuente de Android se publicó en octubre de 2008 y ese mismo mes salió a la venta el primer teléfono Android, el T-Mobile G1.
 
-Ese mismo año Google presentó su navegador web, Google Chrome. Diseñado para ser rápido y ligero y equipado con el motor JavaScript V8, Chrome ganó cuota rápidamente frente a Internet Explorer y se convirtió en el navegador más usado del mundo. Con el navegador, las búsquedas y los servicios, y un sistema operativo móvil, Google construyó una plataforma que abarcaba varias capas de Internet.
+En septiembre de 2008, Google publicó Chrome como versión beta para Windows y también publicó el código fuente del proyecto Chromium. Chrome incluía el motor JavaScript V8.
 
 ## 5. Alphabet y el relevo de Sundar Pichai (2015)
 

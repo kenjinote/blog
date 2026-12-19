@@ -31,33 +31,34 @@ Page dan Brin merancang PageRank, algoritma yang terinspirasi oleh gagasan bahwa
 
 Pada 4 September 1998, mereka mendirikan Google Inc. Namanya berasal dari “googol”, istilah matematika untuk 10 pangkat 100, dan mencerminkan ambisi untuk menata informasi web yang seolah tak terbatas. Kantor pertamanya adalah garasi seorang teman di Menlo Park, California: Susan Wojcicki, yang kemudian menjadi CEO YouTube.
 
-## 2. Melampaui pencarian: AdWords membangun model bisnis (awal 2000-an)
+## 2. Iklan online dan IPO: dari AdWords ke pencatatan saham (2000–2004)
 
-Relevansi hasil pencarian segera menarik banyak pengguna, tetapi pada awalnya Google belum memiliki sumber pendapatan yang jelas. Menyediakan [mesin pencari](/id/p/how-search-engines-work/) yang baik saja tidak cukup untuk membayar server dan pegawai.
 
-Salah satu jawaban penting adalah Google AdWords, yang diluncurkan pada Oktober 2000 dan kemudian berganti nama menjadi Google Ads. Layanan itu menampilkan iklan teks yang berkaitan dengan kata kunci pengguna di halaman hasil pencarian, membentuk model iklan berbasis pencarian.
+Pada kuartal pertama 2000, Google memulai program iklan pertamanya: iklan teks yang terkait dengan kueri penelusuran dan ditagihkan berdasarkan jumlah tayangan. Pada Oktober tahun itu, Google meluncurkan AdWords, layanan mandiri bagi pengiklan; pada awalnya biayanya juga dihitung berdasarkan tayangan.
 
-Pada awalnya, biaya iklan dihitung berdasarkan tayangan. Pada 2002, Google memperkenalkan biaya per klik (CPC) serta sistem lelang yang juga mempertimbangkan mutu dan relevansi iklan. Model ini menyelaraskan beberapa kepentingan: pengguna melihat iklan yang sesuai, pengiklan menjangkau calon pelanggan dengan lebih efisien, dan Google memperoleh pendapatan besar.
+Google memperkenalkan biaya per klik (CPC) pada kuartal pertama 2002. Dari 2004 hingga kuartal pertama 2005, CPC menjadi satu-satunya model harga AdWords. Sistem pemeringkatan iklan, termasuk faktor kualitas dan relevansi, terus berubah setelah itu.
 
-Dengan AdWords sebagai dasar keuangannya, Google melantai di NASDAQ pada 19 Agustus 2004. IPO itu menjadi tonggak penting bagi industri teknologi dan membantu Google masuk jajaran perusahaan paling bernilai di dunia.
+Google melakukan IPO pada Agustus 2004. Prospektus final menetapkan harga penawaran $85 per saham dan mencantumkan GOOG sebagai simbol sahamnya di Nasdaq.
 
-## 3. Portofolio produk yang lebih luas: Gmail, Google Maps, dan YouTube (2004–2006)
 
-Dengan sumber daya baru, Google merambah bidang selain pencarian. Misinya adalah menata informasi dunia agar dapat diakses dan bermanfaat bagi semua orang; informasi itu tidak hanya berupa halaman web.
+## 3. Perluasan produk: Gmail, Google Maps, dan YouTube (2004–2007)
 
-- **Gmail (2004):** Diumumkan pada Hari April Mop, Gmail mengejutkan pengguna dengan penyimpanan gratis sebesar 1 GB, kapasitas yang sangat besar pada saat itu. Fitur pencarian dan percakapan berutas mengubah ekspektasi terhadap email.
-- **Google Maps (2005):** Layanan ini membawa informasi geografis ke dalam upaya Google untuk menata pengetahuan. Pengguliran peta yang mulus dengan Ajax (permintaan web asinkron) mengubah pengalaman menggunakan peta digital. Google kemudian menambahkan Google Earth dan Street View, sehingga layanan ini juga membantu navigasi di dunia nyata.
-- **Akuisisi YouTube (2006):** Google membeli platform berbagi video perintis itu seharga US$1,65 miliar. Beberapa kritikus menilai harganya terlalu tinggi dan khawatir Google membeli sumber pelanggaran hak cipta. YouTube kemudian menjadi bisnis utama bersama pencarian dan iklan, dan akuisisi ini kerap dianggap salah satu yang paling sukses dalam sejarah teknologi.
+
+Selain Search, Google mengembangkan produk email, peta, dan berbagi video.
+
+* **Gmail (2004):** Gmail diluncurkan untuk publik pada 1 April 2004 dengan kapasitas 1 GB dan fitur pencarian pesan.
+* **Google Maps (2005):** Google Maps versi desktop diluncurkan pada 8 Februari 2005. Street View ditambahkan pada 2007.
+* **Akuisisi YouTube (2006):** Pada 9 Oktober 2006, Google sepakat mengakuisisi YouTube dengan saham Google senilai $1,65 miliar. Transaksi ditutup pada November dan YouTube tetap beroperasi dengan mereknya sendiri.
+
 
 ## 4. Memimpin peralihan ke perangkat seluler: Android dan Google Chrome (2007–2010-an)
 
-Sejak akhir 2000-an hingga 2010-an, pusat perkembangan teknologi bergeser cepat dari PC ke perangkat seluler. Pengumuman iPhone oleh Apple pada 2007 turut membuka era internet seluler.
+Sejak akhir 2000-an hingga 2010-an, penggunaan ponsel pintar meningkat dan layanan internet semakin banyak digunakan di perangkat seluler. Apple memperkenalkan iPhone pada 2007; produk itu turut membentuk perubahan ini.
 
-Sejak akhir 2000-an hingga 2010-an, ponsel pintar semakin umum dan layanan internet makin banyak digunakan melalui perangkat seluler. Apple memperkenalkan iPhone pada Januari 2007; produk itu menjadi salah satu penanda perubahan tersebut.
 
 Google mengakuisisi Android Inc. pada 2005. Pada 2007, Google dan Open Handset Alliance mengumumkan Android sebagai platform seluler terbuka. Kode sumber Android dirilis pada Oktober 2008, dan ponsel Android pertama, T-Mobile G1, mulai dijual pada bulan yang sama.
 
-Pada tahun yang sama Google memperkenalkan peramban Google Chrome. Dirancang ringan dan cepat serta dilengkapi mesin JavaScript V8, Chrome segera merebut pangsa dari Internet Explorer dan menjadi peramban paling banyak digunakan di dunia. Dengan peramban, pencarian dan layanan, serta sistem operasi seluler, Google membangun platform kuat di berbagai lapisan internet.
+Pada September 2008, Google merilis Chrome versi beta untuk Windows dan menerbitkan kode sumber proyek Chromium. Chrome menyertakan mesin JavaScript V8.
 
 ## 5. Alphabet dan peralihan kepemimpinan ke Sundar Pichai (2015)
 

@@ -31,33 +31,34 @@ Page e Brin criaram o PageRank, algoritmo inspirado na ideia de que citações i
 
 Em 4 de setembro de 1998, fundaram a Google Inc. O nome deriva de “googol”, termo matemático para 10 elevado a 100, e expressava a ambição de organizar a informação aparentemente ilimitada da web. O primeiro escritório foi a garagem de uma amiga em Menlo Park, na Califórnia: Susan Wojcicki, que mais tarde se tornaria CEO do YouTube.
 
-## 2. Além da busca: AdWords estabelece um modelo de negócios (início dos anos 2000)
+## 2. Publicidade on-line e IPO: do AdWords à abertura de capital (2000–2004)
 
-A relevância dos resultados atraiu usuários rapidamente, mas no início o Google não tinha uma fonte clara de receita. Oferecer um bom [mecanismo de busca](/pt/p/how-search-engines-work/) não cobria os altos custos de servidores e funcionários.
 
-Uma resposta decisiva foi o Google AdWords, lançado em outubro de 2000 e mais tarde renomeado Google Ads. Ele exibia anúncios de texto relacionados à consulta na página de resultados, criando o modelo de publicidade em buscas.
+No primeiro trimestre de 2000, o Google iniciou seu primeiro programa de publicidade: anúncios de texto relacionados às consultas de pesquisa, cobrados por impressão. Em outubro daquele ano, lançou o AdWords, um serviço de autoatendimento para anunciantes que também cobrava inicialmente por impressão.
 
-No começo, os anúncios eram cobrados por impressão. Em 2002, o Google introduziu o custo por clique (CPC) e um sistema de leilão que também levava em conta qualidade e relevância do anúncio. O modelo conciliava interesses: usuários viam publicidade relacionada ao que procuravam, anunciantes alcançavam pessoas interessadas com mais eficiência e o Google gerava receita substancial.
+O Google introduziu o custo por clique (CPC) no primeiro trimestre de 2002. De 2004 até o primeiro trimestre de 2005, o CPC foi o único modelo de cobrança do AdWords. Os métodos de classificação dos anúncios, incluindo fatores de qualidade e relevância, continuaram mudando depois.
 
-Com o AdWords fortalecendo suas finanças, o Google abriu capital na NASDAQ em 19 de agosto de 2004. A oferta foi um marco para o setor de tecnologia e ajudou a empresa a entrar para o grupo das mais valiosas do mundo.
+O Google abriu o capital em agosto de 2004. O prospecto final definiu o preço de oferta em US$ 85 por ação e indicou GOOG como símbolo de negociação na Nasdaq.
 
-## 3. Portfólio diversificado: Gmail, Google Maps e YouTube (2004–2006)
 
-Com mais recursos, o Google avançou para além das buscas. Sua missão era organizar as informações do mundo e torná-las acessíveis e úteis a todos — e isso incluía mais do que páginas da web.
+## 3. Expansão de produtos: Gmail, Google Maps e YouTube (2004–2007)
 
-- **Gmail (2004):** anunciado no Dia da Mentira, surpreendeu ao oferecer 1 GB de armazenamento gratuito, uma capacidade excepcional na época. A busca integrada e as conversas agrupadas mudaram as expectativas sobre e-mail.
-- **Google Maps (2005):** incorporou informações geográficas ao esforço de organizar o conhecimento. Sua navegação fluida, baseada em Ajax (requisições web assíncronas), mudou a experiência dos mapas digitais. Mais tarde, recursos como Google Earth e Street View ajudaram na orientação pelo mundo físico.
-- **Aquisição do YouTube (2006):** o Google comprou a plataforma pioneira de vídeos por US$ 1,65 bilhão. Alguns críticos consideraram o preço exagerado e recearam que a empresa comprasse uma fonte de violações de direitos autorais. O YouTube tornou-se depois um negócio importante ao lado da busca e da publicidade, e a aquisição costuma ser considerada uma das mais bem-sucedidas da história da tecnologia.
+
+Além da Busca, o Google desenvolveu produtos de e-mail, mapas e compartilhamento de vídeos.
+
+* **Gmail (2004):** O Gmail foi lançado ao público em 1º de abril de 2004, com 1 GB de armazenamento e busca nas mensagens.
+* **Google Maps (2005):** A versão para computador do Google Maps foi lançada em 8 de fevereiro de 2005. O Street View foi acrescentado em 2007.
+* **Aquisição do YouTube (2006):** Em 9 de outubro de 2006, o Google concordou em adquirir o YouTube por US$ 1,65 bilhão em ações do Google. A transação foi concluída em novembro, e o YouTube continuou operando com sua própria marca.
+
 
 ## 4. Liderança na transição móvel: Android e Google Chrome (2007–década de 2010)
 
-Do fim dos anos 2000 à década seguinte, o centro da tecnologia migrou rapidamente dos PCs para os dispositivos móveis. O anúncio do iPhone pela Apple, em 2007, ajudou a inaugurar a era da internet móvel.
+Do fim dos anos 2000 à década de 2010, o uso de smartphones cresceu e os serviços de internet passaram a ser usados cada vez mais em dispositivos móveis. A Apple apresentou o iPhone em 2007; ele foi um dos produtos que influenciaram essa mudança.
 
-Do fim dos anos 2000 à década de 2010, os smartphones se popularizaram e os serviços de internet passaram a ser usados cada vez mais em dispositivos móveis. A Apple apresentou o iPhone em janeiro de 2007; ele foi um dos produtos marcantes dessa mudança.
 
 O Google adquiriu a Android Inc. em 2005. Em 2007, o Google e a Open Handset Alliance anunciaram o Android como uma plataforma móvel aberta. O código-fonte do Android foi publicado em outubro de 2008, e o primeiro telefone Android, o T-Mobile G1, começou a ser vendido no mesmo mês.
 
-No mesmo ano, a empresa apresentou o navegador Google Chrome. Rápido, leve e equipado com o motor JavaScript V8, ele ganhou espaço sobre o Internet Explorer e se tornou o navegador mais usado no mundo. Com navegador, busca, serviços e um sistema operacional móvel, o Google construiu uma plataforma presente em várias camadas da internet.
+Em setembro de 2008, o Google lançou o Chrome em versão beta para Windows e publicou o código-fonte do projeto Chromium. O Chrome incluía o mecanismo JavaScript V8.
 
 ## 5. Alphabet e a transição para Sundar Pichai (2015)
 

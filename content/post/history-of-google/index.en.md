@@ -31,33 +31,34 @@ Page and Brin developed PageRank, an algorithm inspired by the way citations can
 
 On September 4, 1998, they incorporated Google Inc. The name came from “googol,” the mathematical term for 10 to the power of 100, reflecting their ambition to organize the web’s seemingly boundless information. The company’s first office was a friend’s garage in Menlo Park, California; that friend was Susan Wojcicki, who later became YouTube’s CEO.
 
-## 2. Beyond Search: AdWords Establishes a Business Model (Early 2000s)
+## 2. Online advertising and IPO: from AdWords to a public listing (2000–2004)
 
-Google’s highly relevant results attracted users quickly, but the company initially lacked a clear way to earn revenue. Providing a good [search engine](/en/p/how-search-engines-work/) alone could not cover its substantial server and staffing costs.
 
-A major answer was Google AdWords, launched in October 2000 and later renamed Google Ads. It placed text ads related to a user’s query on the search results page, creating what became known as search advertising.
+In the first quarter of 2000, Google began its first advertising program: text ads matched to search queries and billed by impressions. In October that year, it launched AdWords, a self-service program for advertisers that also initially billed by impressions.
 
-The early ad model charged by impressions. In 2002, Google introduced cost-per-click (CPC) pricing and an auction system that also considered ad quality and relevance. The model aligned several interests: users could see ads related to what they were looking for, advertisers could reach people more efficiently, and Google could earn substantial revenue.
+Google introduced cost-per-click (CPC) pricing in the first quarter of 2002. From 2004 through the first quarter of 2005, CPC was AdWords’ only pricing model. Ad ranking methods, including quality and relevance factors, continued to change later.
 
-With AdWords supporting its finances, Google went public on August 19, 2004, listing on NASDAQ. The IPO was a landmark for the technology industry and helped Google establish itself among the world’s most valuable companies.
+Google went public in August 2004. Its final prospectus set the offering price at $85 per share and identified GOOG as its Nasdaq ticker symbol.
 
-## 3. A Broader Product Portfolio: Gmail, Google Maps, and YouTube (2004–2006)
 
-With new financial resources, Google moved into areas beyond search. Its mission was to organize the world’s information and make it universally accessible and useful; that information was not limited to web pages.
+## 3. Product expansion: Gmail, Google Maps, and YouTube (2004–2007)
 
-- **Gmail (2004):** Announced on April Fools’ Day, Gmail surprised users by offering 1 GB of free storage—an unusually large amount at the time. Search tools and threaded conversations helped reshape expectations for email.
-- **Google Maps (2005):** Google Maps brought geographic information into the company’s effort to organize the world’s information. Its smooth scrolling interface used Ajax, or asynchronous web requests, and helped change what people expected from digital maps. Google later added services such as Google Earth and Street View, making the product useful for navigating the physical world.
-- **YouTube acquisition (2006):** Google bought the video-sharing pioneer YouTube for $1.65 billion. Some critics called the price excessive and worried about copyright infringement. YouTube later became a major business alongside Google Search and advertising, and the deal is often regarded as one of the technology industry’s most successful acquisitions.
+
+Alongside Search, Google developed products for email, maps, and video sharing.
+
+* **Gmail (2004):** Gmail launched to the public on April 1, 2004, with 1 GB of storage and search across messages.
+* **Google Maps (2005):** The desktop version of Google Maps launched on February 8, 2005. Street View was added in 2007.
+* **YouTube acquisition (2006):** On October 9, 2006, Google agreed to acquire YouTube for $1.65 billion in Google stock. The deal closed in November, and YouTube continued to operate under its own brand.
+
 
 ## 4. Leading the Mobile Shift: Android and Google Chrome (2007–2010s)
 
-From the late 2000s into the 2010s, technology’s center of gravity moved rapidly from PCs to mobile devices. Apple’s 2007 announcement of the iPhone helped usher in the mobile internet era.
+From the late 2000s into the 2010s, smartphone use grew and internet services increasingly moved onto mobile devices. Apple introduced the iPhone in 2007; it was one product that helped shape this shift.
 
-From the late 2000s into the 2010s, smartphones became more common and internet services were increasingly used on mobile devices. Apple introduced the iPhone in January 2007; it was one prominent product in this shift.
 
 Google acquired Android Inc. in 2005. In 2007, Google and the Open Handset Alliance announced Android as an open mobile platform. Android’s source code was released in October 2008, and the first Android phone, the T-Mobile G1, went on sale.
 
-Google also announced its own web browser, Google Chrome, in 2008. Designed to be fast and lightweight and equipped with the V8 JavaScript engine, Chrome quickly gained share from Internet Explorer and became the world’s most widely used browser. Through the browser, search and services, and a mobile operating system, Google assembled a powerful platform spanning several layers of the internet.
+In September 2008, Google released Chrome as a Windows beta and published the Chromium source code. Chrome included the V8 JavaScript engine.
 
 ## 5. Alphabet and the Transition to Sundar Pichai (2015)
 
