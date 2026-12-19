@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/biography-lewis-carroll/index.ko.md": {
+      "source": "post/biography-lewis-carroll/index.md",
+      "sourceHash": "302ff21492ca229d412765092c1552b0802ef56ac17d52591a77fee75ce2f604",
+      "translationHash": "310050c8c6de6f4e49b6abf8b413eabc8296d9618c49fc626f5ac6ffe1678ac9",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the entire article, including all prose sections and the translated Mermaid diagram, with Japanese; biographical chronology, works, philosophical claims and discussion of influence were checked."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked names, Christ Church, nonsense literature, determinants and philosophical terms. Both cross-references are localized."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations, mathematical formulas or derivations appear; mathematics is discussed historically."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The Mermaid diagram is conceptual and translated; no executable program code appears."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Both localized internal article links (determinants and Wittgenstein) resolve to existing ko target pages; the shared eyecatch image is present."
+        }
+      },
+      "summary": "Compared the complete Korean edition and translated diagram with Japanese; chronology, works, claims and both localized links are preserved. No verified defect required a change; duplicate date metadata was removed bundle-wide.",
+      "limitations": [
+        "AI-only review; no independent native-speaker or Lewis Carroll studies specialist review.",
+        "Public rendering and external-link verification remain pending."
+      ]
+    }
+  }
+}

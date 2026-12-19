@@ -34967,6 +34967,136 @@
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/gettier-problem-epistemology-justified-true-belief-epistemic-luck/review.json",
       "evidenceHash": "8b426b3b35fb7376fc014bb5242a302e2a236dce09b91a17dd896ec4e1774ba4"
+    },
+    "post/biography-lewis-carroll/index.ar.md": {
+      "source": "post/biography-lewis-carroll/index.md",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "302ff21492ca229d412765092c1552b0802ef56ac17d52591a77fee75ce2f604",
+      "translationHash": "a7ceb914151453bf4a9382db0065dcd6830ecddc44de0a15ea23080656779fd5",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/biography-lewis-carroll/index.ar.json",
+      "evidenceHash": "68db8280640763ccfc29e89192f487c2073f8f9cabb77769d788d96e426132b9"
+    },
+    "post/biography-lewis-carroll/index.en.md": {
+      "source": "post/biography-lewis-carroll/index.md",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "302ff21492ca229d412765092c1552b0802ef56ac17d52591a77fee75ce2f604",
+      "translationHash": "633a49870feec5513030bc270f0a122dc44ce27b9a5eb401c7438de2aebece3f",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/biography-lewis-carroll/index.en.json",
+      "evidenceHash": "3ac9d911ca83c3a129f1c9109873ab164b25f82d9c69b7dca2d203d7a478870d"
+    },
+    "post/biography-lewis-carroll/index.zh-cn.md": {
+      "source": "post/biography-lewis-carroll/index.md",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "302ff21492ca229d412765092c1552b0802ef56ac17d52591a77fee75ce2f604",
+      "translationHash": "7f9675c8fca1acdc223af5e365b2d4e80e546d4e6bca3c74223c683f58261b48",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/biography-lewis-carroll/index.zh-cn.json",
+      "evidenceHash": "5b100e27f7fdf1959c728e65c8a5f9742667b6ae2654487494e2940633f4e862"
+    },
+    "post/biography-lewis-carroll/index.es.md": {
+      "source": "post/biography-lewis-carroll/index.md",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "302ff21492ca229d412765092c1552b0802ef56ac17d52591a77fee75ce2f604",
+      "translationHash": "5c68d6696973b9668748335ab46aae150e25c61b48991fb24ae1c4e11de8d801",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/biography-lewis-carroll/index.es.json",
+      "evidenceHash": "d907aaf31f8f900bf68b5f63c0d59c8915d41e4b98832ea0d2e1036df6f5dded"
+    },
+    "post/biography-lewis-carroll/index.ko.md": {
+      "source": "post/biography-lewis-carroll/index.md",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "302ff21492ca229d412765092c1552b0802ef56ac17d52591a77fee75ce2f604",
+      "translationHash": "310050c8c6de6f4e49b6abf8b413eabc8296d9618c49fc626f5ac6ffe1678ac9",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/biography-lewis-carroll/index.ko.json",
+      "evidenceHash": "e0ba62829c48a84309150de312c384d3ed4eae5b71a81bb7a4f188247909e18f"
+    },
+    "post/biography-lewis-carroll/index.pt.md": {
+      "source": "post/biography-lewis-carroll/index.md",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "302ff21492ca229d412765092c1552b0802ef56ac17d52591a77fee75ce2f604",
+      "translationHash": "3196d8209f995dbbd41feacd207c347dd9bd3209f0382c6a4c05713a54cac045",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/biography-lewis-carroll/index.pt.json",
+      "evidenceHash": "5cb24532b0b1c3f57c133ecb770c5dab39b10d2dac182e8d6fceb57bfd3122b7"
+    },
+    "post/biography-lewis-carroll/index.zh-tw.md": {
+      "source": "post/biography-lewis-carroll/index.md",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "302ff21492ca229d412765092c1552b0802ef56ac17d52591a77fee75ce2f604",
+      "translationHash": "bb2302dbd6a1991974003d76dd0b9eec37d46d4aafe4d0d8116ee79a6f0d3861",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/biography-lewis-carroll/index.zh-tw.json",
+      "evidenceHash": "0f7353097ddc0f02ff74f779379be2f10c2241f6401df9e81a169bf5dd37df03"
+    },
+    "post/biography-lewis-carroll/index.hi.md": {
+      "source": "post/biography-lewis-carroll/index.md",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "302ff21492ca229d412765092c1552b0802ef56ac17d52591a77fee75ce2f604",
+      "translationHash": "2f1952f46159b0332edea4da4748ae35efb70828012ef024b350cd8e853e9874",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/biography-lewis-carroll/index.hi.json",
+      "evidenceHash": "d95eebc67266d6b44d06817bf7cec21314ba2969d59105ca168479958f29eac0"
+    },
+    "post/biography-lewis-carroll/index.fr.md": {
+      "source": "post/biography-lewis-carroll/index.md",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "302ff21492ca229d412765092c1552b0802ef56ac17d52591a77fee75ce2f604",
+      "translationHash": "3c910966788b109bf4fcd26a666859569cc270f40e959390e13f0f3f8f5c8eda",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/biography-lewis-carroll/index.fr.json",
+      "evidenceHash": "f4f1e6c379469f64ca0e20622bc2ed27497401b2835d8b9e80f076bd23ee37e4"
+    },
+    "post/biography-lewis-carroll/index.de.md": {
+      "source": "post/biography-lewis-carroll/index.md",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "302ff21492ca229d412765092c1552b0802ef56ac17d52591a77fee75ce2f604",
+      "translationHash": "bc18c68bd4d4a5b04712ca9152d64a35e8061343e116b170ebfd97df6b588998",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/biography-lewis-carroll/index.de.json",
+      "evidenceHash": "f36ba03f79e95c6dfec64fc950193db023ba7ad690121adace2e1b7eea7880df"
+    },
+    "post/biography-lewis-carroll/index.ru.md": {
+      "source": "post/biography-lewis-carroll/index.md",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "302ff21492ca229d412765092c1552b0802ef56ac17d52591a77fee75ce2f604",
+      "translationHash": "e20a7e92cc4502c0a8fc7e7176b6b29eb09d32e50250065c8dbf3d63120b0d5e",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/biography-lewis-carroll/index.ru.json",
+      "evidenceHash": "a89d3ce317e4180d35aaca60bbedb203c604aa94aa61b6ab777cdf4d3ba0f3d1"
+    },
+    "post/biography-lewis-carroll/index.id.md": {
+      "source": "post/biography-lewis-carroll/index.md",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "302ff21492ca229d412765092c1552b0802ef56ac17d52591a77fee75ce2f604",
+      "translationHash": "5d61e517089ef087abdd331ae931c022e9b072d9a6cdc6ee15d9e8cb329cadb1",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/biography-lewis-carroll/index.id.json",
+      "evidenceHash": "95724527e62c65daf265e99df84c8c861e0d74fee76a53b6b8db5de1513507c7"
+    },
+    "post/biography-lewis-carroll/index.th.md": {
+      "source": "post/biography-lewis-carroll/index.md",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "302ff21492ca229d412765092c1552b0802ef56ac17d52591a77fee75ce2f604",
+      "translationHash": "c440cfb933f74c6fd1cab2c090e6e6427ea018aeb31a7e5ff221c8d02d463a94",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/biography-lewis-carroll/index.th.json",
+      "evidenceHash": "d653238b66c685daefdb6a7ba2add41c0729763bb8bc44397db699ca27687db2"
     }
   }
 }

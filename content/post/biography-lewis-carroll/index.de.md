@@ -1,7 +1,6 @@
 ---
 title: "Lewis Carroll: Der Weg des Mathematikers und Logikers, der 'Alice im Wunderland' schuf"
 date: "2026-09-24T19:44:38+09:00"
-date: 2026-09-23T20:51:47+09:00
 categories: ["biography"]
 tags: ["lewis-carroll", "history"]
 image: "eyecatch.jpg"
@@ -27,7 +26,7 @@ Er wurde auch schnell auf die neu erfundene Fototechnik aufmerksam und wurde zu 
 
 Der größte Reiz von Lewis Carrolls Werk liegt in der Verschmelzung von „gründlicher Logik“ und „Nonsens“. Die Welt von Alice, die auf den ersten Blick absurd und irrational erscheint, ist in Wirklichkeit als Umkehrung hochgradig mathematischer und logischer Regeln konstruiert.
 
-Als Dodgson war er ein strenger Logiker, der Fachbücher wie „An Elementary Treatise on Determinants“ (1867) und „Symbolic Logic“ (1896) verfasste. Seine Nonsens-Literatur ist ein intellektuelles Spiel, das geschickt die Mehrdeutigkeit von Wörtern, syllogistische Fehlschlüsse und die Verzerrung von Zeit und Raum nutzt. Seine Technik, die absolute Bedeutung von „Wörtern“ zu demontieren und die Leser aus den Fesseln des gesunden Menschenverstands zu befreien, besitzt eine Tiefe, die an die moderne Sprachphilosophie anknüpft.
+Als Dodgson war er ein strenger Logiker, der Fachbücher wie „[Elementare Abhandlung über Determinanten](/de/p/geometric-meaning-of-determinant/)“ (1867) und „Symbolic Logic“ (1896) verfasste. Seine Nonsens-Literatur ist ein intellektuelles Spiel, das geschickt die Mehrdeutigkeit von Wörtern, syllogistische Fehlschlüsse und die Verzerrung von Zeit und Raum nutzt. Seine Technik, die absolute Bedeutung von „Wörtern“ zu demontieren und die Leser aus den Fesseln des gesunden Menschenverstands zu befreien, besitzt eine Tiefe, die an die moderne Sprachphilosophie anknüpft.
 
 Die berühmte Szene beispielsweise, in der Humpty Dumpty behauptet: „Wenn ich ein Wort verwende, dann bedeutet es genau das, was ich wähle, dass es bedeutet“, ist eine scharfsinnige Einsicht in die Willkürlichkeit der Sprache und die Natur der Kommunikation. Man sagt, dass dies spätere Philosophen wie [Ludwig Wittgenstein](/de/p/biography-ludwig-wittgenstein/) beeinflusste. Für ihn war „Logik“ sowohl das absolute Gesetz, das die Welt definierte, als auch das ultimative „Spielzeug“, das ein völlig anderes Paralleluniversum erschaffen konnte, indem man nur die Bedingungen leicht veränderte.
 
@@ -71,4 +70,4 @@ graph TD
 
 Lewis Carroll, oder Charles Lutwidge Dodgson, schuf ein „Universum der Worte“, das noch niemand zuvor erreicht hatte, indem er sein einzigartiges logisches Denken und seine reiche Vorstellungskraft in der strengen Gesellschaft des viktorianischen Zeitalters verband. Wenn man sein Leben verfolgt, kann man das Wunder miterleben, wie rigorose Mathematik und absurde Fantasien im Geist eines einzigen Menschen zusammenklingen konnten.
 
-Das Loch, in das er sprang, als er das weiße Kaninchen jagte, bleibt auch heute, über 150 Jahre später, völlig bodenlos. Wenn wir an die Grenzen des gesunden Menschenverstands und der Logik stoßen, werden die Texte, die Carroll hinterlassen hat, für immer als „Magie der Worte“ leuchten, um diese Mauern zu durchbrechen.
+Das Loch, in das er sprang, als er dem weißen Kaninchen folgte, scheint auch heute, über 150 Jahre später, keinen Boden zu haben. Wenn wir an die Grenzen des gesunden Menschenverstands und der Logik stoßen, werden die Texte, die Carroll hinterlassen hat, für immer als „Magie der Worte“ leuchten, um diese Mauern zu durchbrechen.

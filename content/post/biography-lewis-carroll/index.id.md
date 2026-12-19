@@ -1,7 +1,6 @@
 ---
 title: "Lewis Carroll: Jejak Matematikawan dan Ahli Logika Pencipta 'Alice in Wonderland'"
 date: "2026-09-24T19:44:38+09:00"
-date: 2026-09-23T20:51:47+09:00
 categories: ["biography"]
 tags: ["lewis-carroll", "history"]
 image: "eyecatch.jpg"
@@ -27,7 +26,7 @@ Ia juga dengan cepat memperhatikan teknologi fotografi yang baru ditemukan saat 
 
 Daya tarik terbesar karya Lewis Carroll terletak pada perpaduan antara "logika yang menyeluruh" dan "omong kosong" (nonsense). Dunia Alice, yang pada pandangan pertama tampak absurd dan tidak rasional, sebenarnya dibangun sebagai kebalikan dari aturan matematika dan logika tingkat tinggi.
 
-Sebagai Dodgson, ia adalah seorang ahli logika yang ketat dan menulis buku-buku khusus seperti "An Elementary Treatise on Determinants" (1867) dan "Symbolic Logic" (1896). Sastra omong kosongnya adalah permainan intelektual yang dengan cerdik memanfaatkan ambiguitas kata, kesalahan silogisme, serta distorsi ruang dan waktu. Tekniknya dalam membongkar makna absolut "kata-kata" dan membebaskan pembaca dari batas akal sehat memiliki kedalaman yang berhubungan dengan filsafat bahasa modern.
+Sebagai Dodgson, ia adalah seorang ahli logika yang ketat dan menulis buku-buku khusus seperti "[An Elementary Treatise on Determinants](/id/p/geometric-meaning-of-determinant/)" (1867) dan "Symbolic Logic" (1896). Sastra omong kosongnya adalah permainan intelektual yang dengan cerdik memanfaatkan ambiguitas kata, kesalahan silogisme, serta distorsi ruang dan waktu. Tekniknya dalam membongkar makna absolut "kata-kata" dan membebaskan pembaca dari batas akal sehat memiliki kedalaman yang berhubungan dengan filsafat bahasa modern.
 
 Misalnya, adegan terkenal di mana Humpty Dumpty menegaskan, "Ketika saya menggunakan sebuah kata, artinya tepat seperti yang saya pilih," adalah wawasan tajam tentang kesewenang-wenangan bahasa dan sifat komunikasi. Hal ini dikatakan telah memengaruhi filsuf-filsuf di kemudian hari seperti [Ludwig Wittgenstein](/id/p/biography-ludwig-wittgenstein/). Baginya, "logika" adalah hukum mutlak yang mendefinisikan dunia sekaligus "mainan" utama yang dapat menciptakan alam semesta paralel yang sama sekali berbeda hanya dengan sedikit mengubah kondisi.
 

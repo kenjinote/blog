@@ -1,0 +1,25 @@
+{
+  "status": "thirteen_of_thirteen_translations_ai_reviewed_staging_build_passed_publication_pending",
+  "reviewedAt": "2026-11-27",
+  "reviewer": "Codex (AI)",
+  "languagesReviewed": [
+    "en",
+    "zh-cn",
+    "es",
+    "ko",
+    "pt",
+    "th",
+    "zh-tw",
+    "hi",
+    "fr",
+    "de",
+    "ar",
+    "ru",
+    "id"
+  ],
+  "languagesPending": [],
+  "published": false,
+  "publicVerificationPending": true,
+  "stagingBuild": "passed",
+  "stagingBuildAt": "2026-11-27"
+}

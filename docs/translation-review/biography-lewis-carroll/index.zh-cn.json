@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/biography-lewis-carroll/index.zh-cn.md": {
+      "source": "post/biography-lewis-carroll/index.md",
+      "sourceHash": "302ff21492ca229d412765092c1552b0802ef56ac17d52591a77fee75ce2f604",
+      "translationHash": "7f9675c8fca1acdc223af5e365b2d4e80e546d4e6bca3c74223c683f58261b48",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Simplified Chinese text and translated Mermaid diagram with Japanese; biography, dates, works, philosophical discussion and cultural influence are retained."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Dodgson/Carroll, Christ Church, nonsense literature, determinants, Symbolic Logic, Humpty Dumpty and localized titles. “猎鲨记” is an established Chinese title for The Hunting of the Snark."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations, formulas or derivations appear; mathematics is discussed historically."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The single Mermaid diagram is conceptual, not executable program code."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Both localized internal article links (determinants and Wittgenstein) resolve to existing zh-cn pages; image is shared."
+        }
+      },
+      "summary": "Reviewed the entire Simplified Chinese edition against Japanese, including its conceptual diagram, terminology and both locale-specific internal links. No verified translation defect requiring an edit was found. Duplicate date metadata was removed bundle-wide.",
+      "limitations": [
+        "AI-only review; no independent native-speaker or subject-specialist review.",
+        "Public rendering and external-link verification remain pending."
+      ]
+    }
+  }
+}
