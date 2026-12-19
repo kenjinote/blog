@@ -44,7 +44,9 @@
     "Section 6 full conclusion pass across Japanese and all 12 translations: restored the closing distinction between causal explanation of human action and the normative question of social response; checked meaning, terminology, and the four shared references.",
     "Section 1: restored the missing three-proposition free-will trilemma exposition before the diagram in 11 translations and aligned terminology with Japanese.",
     "Section 1 follow-up across all translations: aligned the estimated 10^26 brain-atom detail with Japanese and added the cited PMC source in all 12 language editions; removed neuron-count additions absent from the source in EN/KO/ZH.",
-    "Section 1 formalization across 8 translations: corrected the event described by $P$ to occur at a later/future time t, matching Japanese and preserving the remote-past/future structure of the definition."
+    "Section 1 formalization across 8 translations: corrected the event described by $P$ to occur at a later/future time t, matching Japanese and preserving the remote-past/future structure of the definition.",
+    "Section 1 link parity: confirmed the same five external URLs in all 13 editions. SEP pages and the Spinoza Letter 58 translation open; the PMC atom-estimate page is indexed but direct automated access presented a CAPTCHA.",
+    "Section 2 mathematics: checked the seven-row formal derivation of the Consequence Argument across all 13 editions; each row has the same formula as Japanese."
   ],
   "pending": [
     "Complete line-by-line meaning and terminology review of the remaining portions of sections 1–3 and 5 across all editions; audit all remaining equations, diagrams, and links. Sections 4 and 6 have completed targeted all-edition comparisons, while other review gates remain open.",
