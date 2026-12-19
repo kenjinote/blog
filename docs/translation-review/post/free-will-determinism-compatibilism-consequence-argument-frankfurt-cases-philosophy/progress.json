@@ -48,7 +48,8 @@
     "Section 1 link parity: confirmed the same five external URLs in all 13 editions. SEP pages and the Spinoza Letter 58 translation open; the PMC atom-estimate page is indexed but direct automated access presented a CAPTCHA.",
     "Section 2 mathematics: checked the seven-row formal derivation of the Consequence Argument across all 13 editions; each row has the same formula as Japanese.",
     "Section 1 taxonomy follow-up (2026-12-19): compared Spinoza’s placement with the current Stanford Encyclopedia of Philosophy Free Will entry. Removed him from the contemporary hard-incompatibilist examples in the map and table across Japanese and all 12 translations, and added a localized caveat describing his strong necessitarianism and historical free-will skepticism as a departure from the modern debate. The same SEP URL is linked in all 13 editions. This targeted correction does not complete the article review.",
-    "Section 3 follow-up (2026-12-19): checked the Strawson Basic Argument framing against the Japanese source; corrected eleven translations that presented a contested argument as a proof, qualified the inference from regress to unchosen starting conditions, removed the unsupported neural-chaos account of Kane from Arabic, and reframed the Spanish/French quantum and rollback examples as thought experiments. The Traditional Chinese scope note is present. This pass did not restore the many omitted Section 3 details in the shorter editions; the article and all 12 translation reviews remain incomplete."
+    "Section 3 follow-up (2026-12-19): checked the Strawson Basic Argument framing against the Japanese source; corrected eleven translations that presented a contested argument as a proof, qualified the inference from regress to unchosen starting conditions, removed the unsupported neural-chaos account of Kane from Arabic, and reframed the Spanish/French quantum and rollback examples as thought experiments. The Traditional Chinese scope note is present. This pass did not restore the many omitted Section 3 details in the shorter editions; the article and all 12 translation reviews remain incomplete.",
+    "Section 3 full translation alignment in Spanish and French (2026-12-19): restored the quantum interpretation and Born-rule setup; Bell/Kochen–Specker limits; the hypothetical probability example; Rollback and Cross-World Luck cases; Kane’s SFAs and 2024 revision; agent-causation model and physical objections; Strawson’s seven-step Basic Argument with its premises and limits; Nietzsche’s causa-sui analogy; and section references. Checked the unique Section 3 URL set against Japanese, confirmed key notation and numbered steps in both editions, and verified the rendered pages. Native-speaker review remains pending; the other nine localized editions are still abbreviated."
   ],
   "pending": [
     "Complete line-by-line meaning and terminology review of the remaining portions of sections 1–3 and 5 across all editions; audit all remaining equations, diagrams, and links. Sections 4 and 6 have completed targeted all-edition comparisons, while other review gates remain open.",
@@ -56,7 +57,8 @@
     "Browser visual/accessibility review of math and Mermaid rendering.",
     "Full-site integration build, publication, and post-publication verification.",
     "The isolated article-slice build was rerun after the latest Section 1 edits and generated all 13 localized pages; full article review and full-site checks remain open.",
-    "Section 3 is materially abbreviated in 11 localized editions. Restore and compare the Japanese quantum interpretation/probability setup, rollback/cross-world case, full event-causal and agent-causal responses with objections, and the seven-step Basic Argument across all translations."
+    "Section 3 is materially abbreviated in 9 localized editions. Restore and compare the Japanese quantum interpretation/probability setup, rollback/cross-world case, full event-causal and agent-causal responses with objections, and the seven-step Basic Argument across all translations.",
+    "Restore and review the materially abbreviated Section 3 text in Arabic, German, Hindi, Indonesian, Korean, Portuguese, Russian, Simplified Chinese, and Traditional Chinese; compare its quantum interpretation, probabilities, rollback case, libertarian replies, Strawson derivation, and references against Japanese."
   ],
   "limitations": [
     "Partial AI review only: selected passages in sections 1–3 and 5–6, plus a detailed cross-language comparison of the Section 4 topics listed in reviewedScope. The article remains incomplete and all ledger entries remain scope-incomplete.",
@@ -69,8 +71,8 @@
     "index.ar.md": "b6d2084ce9c89558a5e36fe6866d8e7f6f8a9ad60991dd6020ca61cb5bcdb63c",
     "index.de.md": "6dba1d98efc51190cb93536acad07bb4c004d25a0bc907c237b3eeeec6aef06e",
     "index.en.md": "7a1b5f7d2f6b7bde4cf532e4a7c271cd096f627a94cd446b74933a13f8f7c971",
-    "index.es.md": "466a44731500a214062dc9363f784594791a5a2d2b911d9a16f85c5b2e3ff6fb",
-    "index.fr.md": "7d26e72769e12cd5060dc9acdc47337d13b757b585d2761bb14fa389b50f6e8a",
+    "index.es.md": "8d55a1409b1e71f77b20f2c46ee6ac0fed0b67e2ffd027df9ca49f3480c389a1",
+    "index.fr.md": "15fe66ac2ae8270f865bb7fd38c6d21551f8420d6550c430f251bb9255922340",
     "index.hi.md": "b3c7fcd66d4a34292340b54960679c446b780a9aca74f85bdb05ee03ca642ceb",
     "index.id.md": "5dc6b4fe892161c2abbb4683a0e5d4f185c15f838378c26cec3ea10a3e9e3584",
     "index.ko.md": "fac1603fa3eefb70d13fc217fc61abad1fc5402cbce78d592cac78154380fdf2",
@@ -87,55 +89,59 @@
     "renderedLocaleChecks": {
       "ar": {
         "section1ClassificationTableExcludesSpinoza": true,
-        "section1And3SEPLinksPresent": true
+        "sharedSEPLinksPresent": true
       },
       "de": {
         "section1ClassificationTableExcludesSpinoza": true,
-        "section1And3SEPLinksPresent": true
+        "sharedSEPLinksPresent": true
       },
       "en": {
         "section1ClassificationTableExcludesSpinoza": true,
-        "section1And3SEPLinksPresent": true
+        "sharedSEPLinksPresent": true
       },
       "es": {
         "section1ClassificationTableExcludesSpinoza": true,
-        "section1And3SEPLinksPresent": true
+        "sharedSEPLinksPresent": true,
+        "section3KeyArgumentsAndNotationPresent": true,
+        "section3UniqueURLSetMatchesJapanese": true
       },
       "fr": {
         "section1ClassificationTableExcludesSpinoza": true,
-        "section1And3SEPLinksPresent": true
+        "sharedSEPLinksPresent": true,
+        "section3KeyArgumentsAndNotationPresent": true,
+        "section3UniqueURLSetMatchesJapanese": true
       },
       "hi": {
         "section1ClassificationTableExcludesSpinoza": true,
-        "section1And3SEPLinksPresent": true
+        "sharedSEPLinksPresent": true
       },
       "id": {
         "section1ClassificationTableExcludesSpinoza": true,
-        "section1And3SEPLinksPresent": true
+        "sharedSEPLinksPresent": true
       },
       "ko": {
         "section1ClassificationTableExcludesSpinoza": true,
-        "section1And3SEPLinksPresent": true
+        "sharedSEPLinksPresent": true
       },
       "ja": {
         "section1ClassificationTableExcludesSpinoza": true,
-        "section1And3SEPLinksPresent": true
+        "sharedSEPLinksPresent": true
       },
       "pt": {
         "section1ClassificationTableExcludesSpinoza": true,
-        "section1And3SEPLinksPresent": true
+        "sharedSEPLinksPresent": true
       },
       "ru": {
         "section1ClassificationTableExcludesSpinoza": true,
-        "section1And3SEPLinksPresent": true
+        "sharedSEPLinksPresent": true
       },
       "zh-cn": {
         "section1ClassificationTableExcludesSpinoza": true,
-        "section1And3SEPLinksPresent": true
+        "sharedSEPLinksPresent": true
       },
       "zh-tw": {
         "section1ClassificationTableExcludesSpinoza": true,
-        "section1And3SEPLinksPresent": true
+        "sharedSEPLinksPresent": true
       }
     },
     "warnings": [
@@ -375,6 +381,71 @@
         }
       },
       "scope": "verified the section 1 classification table and shared SEP links in all 13 rendered pages after the Section 3 edits; remaining content and site-wide checks are incomplete."
+    },
+    {
+      "date": "2026-12-19",
+      "command": "hugo --contentDir .review-build-freewill-taxonomy-20261219/content --destination .review-build-freewill-taxonomy-20261219/public --cleanDestinationDir --minify",
+      "exitCode": 0,
+      "generatedLocalizedArticlePages": 13,
+      "renderedLocaleChecks": {
+        "ar": {
+          "section1ClassificationTableExcludesSpinoza": true,
+          "sharedSEPLinksPresent": true
+        },
+        "de": {
+          "section1ClassificationTableExcludesSpinoza": true,
+          "sharedSEPLinksPresent": true
+        },
+        "en": {
+          "section1ClassificationTableExcludesSpinoza": true,
+          "sharedSEPLinksPresent": true
+        },
+        "es": {
+          "section1ClassificationTableExcludesSpinoza": true,
+          "sharedSEPLinksPresent": true,
+          "section3KeyArgumentsAndNotationPresent": true,
+          "section3UniqueURLSetMatchesJapanese": true
+        },
+        "fr": {
+          "section1ClassificationTableExcludesSpinoza": true,
+          "sharedSEPLinksPresent": true,
+          "section3KeyArgumentsAndNotationPresent": true,
+          "section3UniqueURLSetMatchesJapanese": true
+        },
+        "hi": {
+          "section1ClassificationTableExcludesSpinoza": true,
+          "sharedSEPLinksPresent": true
+        },
+        "id": {
+          "section1ClassificationTableExcludesSpinoza": true,
+          "sharedSEPLinksPresent": true
+        },
+        "ko": {
+          "section1ClassificationTableExcludesSpinoza": true,
+          "sharedSEPLinksPresent": true
+        },
+        "ja": {
+          "section1ClassificationTableExcludesSpinoza": true,
+          "sharedSEPLinksPresent": true
+        },
+        "pt": {
+          "section1ClassificationTableExcludesSpinoza": true,
+          "sharedSEPLinksPresent": true
+        },
+        "ru": {
+          "section1ClassificationTableExcludesSpinoza": true,
+          "sharedSEPLinksPresent": true
+        },
+        "zh-cn": {
+          "section1ClassificationTableExcludesSpinoza": true,
+          "sharedSEPLinksPresent": true
+        },
+        "zh-tw": {
+          "section1ClassificationTableExcludesSpinoza": true,
+          "sharedSEPLinksPresent": true
+        }
+      },
+      "scope": "all 13 article pages generated; Section 1 table/SEP links verified throughout; Spanish and French Section 3 notation, arguments, citations, and URL parity verified."
     }
   ]
 }

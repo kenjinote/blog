@@ -110,27 +110,67 @@ $$\begin{aligned}
 **Estado del debate:** En las presentaciones habituales, la regla $\alpha$ suele considerarse plausible, aunque también ha recibido objeciones. La regla $\beta$ es el paso central en disputa. El contraejemplo de McKay y Johnson cuestiona la combinación original del operador $\mathcal{N}$ con la regla $\beta$; no refuta todas las versiones del Argumento de la Consecuencia. Van Inwagen propuso una reparación con $\mathcal{N}^*$, y Finch y Warfield plantearon una regla distinta, $\beta_2$. Véase el [artículo de la Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/incompatibilism-arguments/) para el debate y sus respuestas.
 ---
 
-## 3. ¿Salva el indeterminismo cuántico al libre albedrío? El Argumento de la Suerte y el Argumento Básico de Strawson
+## 3. ¿Puede el indeterminismo cuántico salvar el libre albedrío? El argumento de la suerte y el argumento básico de Strawson
 
-¿Puede el colapso probabilístico de la función de onda según la <strong>regla de Born</strong> ($|\psi\rangle = c_1 |A\rangle + c_2 |B\rangle$, con $|c_1|^2 + |c_2|^2 = 1$) rescatar el libre albedrío?
+Si el determinismo de la física clásica amenaza el libre albedrío, podría parecer que la mecánica cuántica del siglo XX ofrece una salida. Para evaluar esa idea hay que distinguir las ecuaciones de sus interpretaciones. La evolución unitaria de un estado según la ecuación de Schrödinger es determinista; en las formulaciones de colapso habituales, en cambio, se aplica la regla de Born para asignar probabilidades a los resultados de una medición. Que la teoría describa un mundo determinista depende de cómo se interprete el colapso y de qué interpretación de la teoría se adopte. La indeterminación de una teoría física, por sí sola, no demuestra ni refuta el libre albedrío.
 
-### El Argumento de la Suerte (The Luck / Mind Argument)
+El siguiente modelo es un experimento mental que supone que una indeterminación cuántica afecta a una acción; no es una explicación demostrada de cómo se producen las elecciones en el cerebro.
 
-Como experimento mental, supongamos que una fluctuación cuántica hipotética influyera en tu decisión moral entre denunciar un delito ($A$) y aceptar un soborno ($B$). Si una variación probabilística no explicada por tus razones ni por tu esfuerzo decidiera el resultado, cabría preguntar si controlas racionalmente la elección. Esto no afirma que tal proceso ocurra realmente en la corteza prefrontal. El <strong>Argumento del Rebobinado (Rollback Argument)</strong> de van Inwagen (2000) y el problema de la <strong>suerte entre mundos (Cross-world Luck)</strong> de Alfred Mele (2006) plantean si decisiones distintas bajo condiciones previas iguales pueden explicarse por el control del agente. Son objeciones debatidas; no demuestran que toda elección indeterminista carezca de control.
+$$|\psi\rangle = c_1 |\text{Se activa ($A$)}\rangle + c_2 |\text{No se activa ($B$)}\rangle \quad \bigl(|c_1|^2 + |c_2|^2 = 1\bigr)$$
 
-### Modelos libertarios y el Argumento Básico de Galen Strawson (1994)
+En este modelo, $P(A)=|c_1|^2$ y $P(B)=|c_2|^2$ son las probabilidades supuestas para los resultados de la medición; sus valores dependen del estado y no se han establecido para decisiones neuronales. El teorema de Bell restringe las teorías de variables ocultas locales que cumplen sus supuestos, y el teorema de Kochen–Specker restringe los modelos de variables ocultas no contextuales. Ninguno descarta todas las teorías de variables ocultas ni todas las interpretaciones deterministas ([teorema de Bell](https://plato.stanford.edu/entries/bell-theorem/), [teorema de Kochen–Specker](https://plato.stanford.edu/entries/kochen-specker/), [determinismo causal y teoría cuántica](https://plato.stanford.edu/entries/determinism-causal/)).
 
-Los libertarios responden, por ejemplo, con las <strong>acciones autoformadoras (SFA)</strong> de Robert Kane: en algunos conflictos, un esfuerzo de voluntad indeterminado contribuiría a la elección sin determinarla. Kane revisó en 2024 su antigua propuesta de esfuerzos simultáneos y pasó a describir esfuerzos sucesivos durante la deliberación; si esto responde a la objeción de la suerte sigue en discusión ([SEP](https://plato.stanford.edu/entries/incompatibilism-theories/)). Otros defienden la <strong>causalidad del agente</strong> de Chisholm y O’Connor ($S \xrightarrow{\text{agent-causes}} A$).
+¿Demuestra esto que tenemos libre albedrío? No. Que un resultado no esté determinado de antemano y que el agente controle ese resultado son afirmaciones distintas. Si las elecciones indeterministas aún pueden estar guiadas por razones y por la agencia es una cuestión debatida.
 
-No obstante, <strong>Galen Strawson</strong> presentó en 1994 el <strong>Argumento Básico (The Basic Argument)</strong> para defender que la responsabilidad moral última sería imposible tanto si el universo es determinista como si es indeterminista. La conclusión depende de premisas filosóficas discutidas y el argumento ha recibido críticas y respuestas:
-1. Cuando actúas ($A$), haces lo que haces debido a cómo eres mental y caracterológicamente ($M_1$).
-2. Para ser últimamente responsable de $A$, debes ser últimamente responsable de ser $M_1$.
-3. Para ser responsable de $M_1$, tendrías que haber elegido convertirte en $M_1$ a partir de principios previos $M_0$; para responder por $M_0$ necesitarías $M_{-1}$, y así sucesivamente, en un <strong>regreso infinito ($A \leftarrow M_1 \leftarrow M_0 \leftarrow M_{-1} \leftarrow \cdots$)</strong>. Strawson sostiene que la reflexión conduce a condiciones no elegidas, como la herencia y las experiencias tempranas. Hace falta argumentar más para concluir que no existe ninguna forma de responsabilidad. Nada puede ser <strong>*Causa Sui</strong>* (causa de sí mismo).
+### El argumento de la suerte (The Luck / Mind Argument): el azar no es libertad
+
+En la literatura filosófica hay objeciones relacionadas que reciben nombres como argumento de la suerte, argumento de la mente y argumento del rebobinado; el uso de estos términos varía según el autor. Supongamos, como hipótesis y no como resultado de una medición cerebral, que te enfrentas a una elección moral entre denunciar un fraude ($A$) y aceptar un soborno ($B$), con probabilidades del 50 % para cada opción. Si una variación probabilística que tus razones y esfuerzos no explican decidiera el resultado, ¿podrías decir que controlaste racionalmente la elección?
+
+Esta preocupación es importante, pero no demuestra que toda elección indeterminista carezca de razones o de control del agente. Hay respuestas libertarias que destacan la capacidad de responder a razones, el esfuerzo de la voluntad o la causalidad del agente; su éxito sigue en discusión ([SEP sobre teorías incompatibilistas](https://plato.stanford.edu/entries/incompatibilism-theories/)).
+
+Peter van Inwagen (2000), con el argumento del rebobinado (*Rollback Argument*), y Alfred Mele (2006), con el problema de la suerte entre mundos (*Cross-world Luck*), formularon experimentos mentales que agudizan la pregunta:
+
+* Supongamos que Alicia decide en el momento $t$ si mentir ($A$) o decir la verdad ($B$) de manera indeterminista y que, en el caso real, dice la verdad ($B$).
+* Un dios omnipotente rebobina el universo hasta $t-\Delta t$, un milisegundo antes de la decisión, y repite el escenario 1.000 veces desde las mismas condiciones iniciales.
+* Si la elección es realmente indeterminista, el experimento podría producir resultados diferentes; aun con probabilidades iguales, 1.000 repeticiones no tienen por qué dar exactamente 500 resultados de cada tipo.
+* El argumento pregunta si las diferencias entre mundos con condiciones previas idénticas o muy similares pueden explicarse por las razones y el control de Alicia. Esto plantea el problema de la suerte entre mundos, pero no afirma que las copias sean literalmente idénticas hasta el último detalle físico ni que no haya respuestas libertarias.
+
+### Respuestas libertarias: acciones autoformadoras y causalidad del agente
+
+Ante la disyuntiva «si hay determinismo, la elección es necesaria; si hay indeterminismo, es azar», los libertarios contemporáneos ofrecen dos modelos principales.
+
+#### 1. Libertarismo causal por eventos: las acciones autoformadoras de Robert Kane
+
+En *The Significance of Free Will* (1996), <strong>Robert Kane</strong> sostiene que cierta indeterminación puede intervenir en algunas elecciones que forman el carácter. Las llama <strong>acciones autoformadoras</strong> (*Self-Forming Actions*, SFA). Su ejemplo central es un conflicto entre motivos, como el deber moral y el interés personal: el esfuerzo de la voluntad contribuye causalmente a la elección sin determinarla. No se trata de una teoría neurocientífica demostrada según la cual procesos cuánticos o el «caos» neuronal produzcan esas elecciones.
+
+Una respuesta de Kane al argumento de la suerte es que el agente se esfuerza por realizar una de las opciones y que, si lo logra, ese esfuerzo puede sostener cierto control. En 2024 revisó su explicación anterior de dos esfuerzos simultáneos y propuso esfuerzos sucesivos a medida que avanza la deliberación. Sigue discutido si esto responde al argumento de la suerte o explica la libertad del propio esfuerzo ([SEP sobre Kane y el incompatibilismo](https://plato.stanford.edu/entries/incompatibilism-theories/)).
+
+#### 2. Libertarismo causal del agente: Chisholm, Taylor y O’Connor
+
+Roderick Chisholm, Richard Taylor y Timothy O’Connor sostienen que reducir toda causalidad a eventos —un evento $E_1$ causa otro evento $E_2$— no resuelve el problema de la suerte. La <strong>causalidad del agente</strong> propone, además de esa relación entre eventos, una relación irreducible en la que el agente racional como sustancia, $S$, inicia una acción $A$ sin que un evento previo la determine: $S \xrightarrow{\text{agent-causes}} A$. La idea tiene antecedentes en Aristóteles, Tomás de Aquino y Thomas Reid.
+
+Chisholm describió al agente que actúa libremente como un «primer motor inmóvil» que causa ciertos acontecimientos sin que algo o alguien cause que los cause. Esta postura afronta objeciones: si el agente inicia una descarga neuronal sin eventos físicos previos, ¿entra en conflicto con la conservación de la energía o con el cierre causal del ámbito físico? Y, si no la determina ningún evento previo, ¿qué explica que la acción ocurra en el instante $t_1$ y no en $t_2$?
+
+### El argumento básico de Galen Strawson (The Basic Argument): responsabilidad última y *causa sui*
+
+El filósofo británico <strong>Galen Strawson</strong> (hijo de P. F. Strawson) presentó en 1994 el argumento básico en *The Impossibility of Moral Responsibility*. Sostiene que la responsabilidad moral última sería imposible tanto si el determinismo es verdadero como si es falso. La conclusión depende de las premisas del argumento y ha recibido críticas y respuestas.
+
+1. Cuando realizas una acción intencional $A$, actúas como lo haces por tu constitución mental y caracterológica del momento, que llamaremos $M_1$: tus creencias, deseos, valores, temperamento y hábitos de deliberación.
+2. Para ser verdaderamente responsable en último término de $A$, tendrías que ser responsable en último término de la constitución $M_1$ de la que surgió la acción.
+3. Para ser responsable de ser $M_1$, tendrías que haberte creado intencionalmente así en el pasado.
+4. Pero para elegir racionalmente convertirte en $M_1$, ya tendrías que haber tenido una constitución anterior $M_0$ con principios y preferencias que orientaran esa elección.
+5. Ser responsable de $M_0$ exigiría otra elección basada en $M_{-1}$, y así sucesivamente, en un regreso infinito: $A \leftarrow M_1 \leftarrow M_0 \leftarrow M_{-1} \leftarrow M_{-2} \leftarrow \cdots$.
+6. Strawson sostiene que la reflexión sobre cómo llegamos a ser quienes somos remite a condiciones no elegidas, como la herencia y las experiencias tempranas. Las acciones autoformadoras posteriores pueden cambiar el carácter, pero sus esfuerzos y orientación también parten de condiciones previas. Hace falta un argumento adicional para concluir que no existe ninguna forma de responsabilidad.
+7. **Conclusión:** nada puede ser *causa sui*, la causa última de sí mismo desde la nada. Si se aceptan las premisas, el argumento apunta a la imposibilidad de la responsabilidad moral última; tanto las premisas como la conclusión son objeto de controversia. No descarta por sí solo toda forma de responsabilidad, por ejemplo la orientada al futuro ([SEP sobre el escepticismo acerca de la responsabilidad moral](https://plato.stanford.edu/entries/skepticism-moral-responsibility/)).
+
+En *Más allá del bien y del mal* (§ 21), Friedrich Nietzsche se burla de la idea de *causa sui* como una contradicción extrema: sería como el barón de Münchhausen intentando sacarse a sí mismo del pantano tirándose del pelo. Si se exige una autocreación última para fundamentar la responsabilidad, el argumento conduce a una forma de escepticismo sobre esa responsabilidad; esta conclusión también es discutida.
+
+Para una exposición más amplia de las teorías libertarias y el argumento de la suerte, véase la entrada de la [Stanford Encyclopedia of Philosophy sobre el libre albedrío](https://plato.stanford.edu/entries/freewill/).
+
+**Alcance de esta sección:** el ejemplo cuántico-neuronal es hipotético, no una explicación establecida de cómo se producen las decisiones en el cerebro. El argumento de la suerte plantea una dificultad importante para el control en elecciones indeterministas, pero su conclusión es discutida y existen respuestas libertarias. El argumento básico de Strawson se dirige a la responsabilidad moral «última» y no resuelve todos los sentidos de responsabilidad.
 
 ---
 
-
-**Alcance de esta sección:** El ejemplo cuántico-neuronal es hipotético; no es una explicación demostrada de cómo se producen las decisiones en el cerebro. El argumento de la suerte plantea un desafío importante sobre el control en las decisiones indeterministas, pero su conclusión es discutida y existen respuestas libertarias. El argumento básico de Strawson trata la responsabilidad moral «última» y no resuelve todos los sentidos de responsabilidad. Véanse el [análisis de la SEP sobre libre albedrío y suerte](https://plato.stanford.edu/entries/freewill/) y las [críticas y respuestas a Strawson](https://plato.stanford.edu/entries/skepticism-moral-responsibility/).
 ## 4. La revolución compatibilista: De Hume a los casos de Harry Frankfurt
 
 Hobbes y Hume distinguen la libertad de la coacción externa; para Hume, la necesidad causal no excluye actuar según la propia voluntad. Hume relaciona la atribución de una acción con sus conexiones regulares con los motivos y el carácter. La interpretación de cómo su doctrina de la necesidad fundamenta la responsabilidad sigue debatida; no es una tesis general aceptada de que el determinismo baste por sí solo. Véase <a href="https://plato.stanford.edu/entries/hume-freewill/">SEP: Hume on Free Will</a>.
