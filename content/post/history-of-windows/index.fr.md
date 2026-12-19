@@ -34,7 +34,7 @@ Sorti en 1990, Windows 3.0 prenait en charge les graphismes VGA et proposait une
 
 ### Windows 3.1 (1992)
 
-Au Japon, l’arrivée de DOS/V et la diffusion de Windows ont accompagné une évolution plus large vers des plateformes communes. Le marché national, où la série PC-9800 de NEC reposait sur des spécifications propriétaires et occupait une place importante, a lui aussi commencé à changer.
+Windows 3.1 a introduit la prise en charge des polices TrueType. Au Japon, l’arrivée de DOS/V et la diffusion de Windows ont accompagné une évolution plus large vers des plateformes communes. Le marché national, où la série PC-9800 de NEC reposait sur des spécifications propriétaires et occupait une place importante, a lui aussi commencé à changer.
 
 ## 2. Une révolution : Windows 95 et l’aube d’Internet
 

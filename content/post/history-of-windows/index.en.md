@@ -34,7 +34,7 @@ Windows 3.0, released in 1990, supported VGA graphics and offered a more polishe
 
 ### Windows 3.1 (1992)
 
-In Japan, the arrival of DOS/V and the spread of Windows were part of a broader move toward common platforms. The domestic market, where NEC’s proprietary PC-9800 series held a strong position, also began to change.
+Windows 3.1 introduced TrueType font support. In Japan, the arrival of DOS/V and the spread of Windows were part of a broader move toward common platforms. The domestic market, where NEC’s proprietary PC-9800 series held a strong position, also began to change.
 
 ## 2. A revolution: Windows 95 and the dawn of the internet era
 

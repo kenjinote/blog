@@ -34,7 +34,7 @@ Windows 3.0 yang dirilis pada 1990 mendukung grafis VGA dan memiliki antarmuka y
 
 ### Windows 3.1 (1992)
 
-Di Jepang, kemunculan DOS/V dan meluasnya Windows merupakan bagian dari pergeseran yang lebih luas menuju platform bersama. Pasar domestik, tempat seri PC-9800 NEC dengan spesifikasi proprieternya memiliki posisi kuat, juga mulai berubah.
+Windows 3.1 memperkenalkan dukungan font TrueType. Di Jepang, kemunculan DOS/V dan meluasnya Windows merupakan bagian dari pergeseran yang lebih luas menuju platform bersama. Pasar domestik, tempat seri PC-9800 NEC dengan spesifikasi proprieternya memiliki posisi kuat, juga mulai berubah.
 
 ## 2. Revolusi: Windows 95 dan awal era internet
 

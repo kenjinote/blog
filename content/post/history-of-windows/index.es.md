@@ -34,7 +34,7 @@ Windows 3.0, lanzado en 1990, admitía gráficos VGA y ofrecía una interfaz má
 
 ### Windows 3.1 (1992)
 
-En Japón, la llegada de DOS/V y la expansión de Windows formaron parte de un cambio más amplio hacia plataformas comunes. El mercado local, donde la serie PC-9800 de NEC, con especificaciones propias, mantenía una posición sólida, también empezó a cambiar.
+Windows 3.1 incorporó compatibilidad con fuentes TrueType. En Japón, la llegada de DOS/V y la expansión de Windows formaron parte de un cambio más amplio hacia plataformas comunes. El mercado local, donde la serie PC-9800 de NEC, con especificaciones propias, mantenía una posición sólida, también empezó a cambiar.
 
 ## 2. Una revolución: Windows 95 y el inicio de la era de Internet
 

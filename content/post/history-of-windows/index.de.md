@@ -34,7 +34,7 @@ Windows 3.0 unterstützte bei seiner Veröffentlichung 1990 VGA-Grafik und bot e
 
 ### Windows 3.1 (1992)
 
-In Japan waren das Aufkommen von DOS/V und die Verbreitung von Windows Teil eines umfassenderen Wechsels zu gemeinsamen Plattformen. Auch im heimischen Markt, in dem NECs PC-9800-Serie mit ihrer eigenen Spezifikation stark positioniert war, deuteten sich Veränderungen an.
+Windows 3.1 führte TrueType-Schriftarten ein. In Japan waren das Aufkommen von DOS/V und die Verbreitung von Windows Teil eines umfassenderen Wechsels zu gemeinsamen Plattformen. Auch im heimischen Markt, in dem NECs PC-9800-Serie mit ihrer eigenen Spezifikation stark positioniert war, deuteten sich Veränderungen an.
 
 ## 2. Eine Revolution: Windows 95 und der Beginn des Internetzeitalters
 
