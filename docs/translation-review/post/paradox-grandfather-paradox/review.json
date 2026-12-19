@@ -4,191 +4,445 @@
     "post/paradox-grandfather-paradox/index.ar.md": {
       "source": "post/paradox-grandfather-paradox/index.md",
       "sourceHash": "69864f86a4b4a88b6c416071e1108e793dce0a30d7c56dac2d1394685eebfdeb",
-      "translationHash": "72fa2e33b41a4049ef54067dc850b3ca9042738b34a9c48abf67490f667f9943",
+      "translationHash": "e078097d21a07a1e2c233ccfade6ac7384d9b532e8f61c5beac80246c39bb9d5",
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
-      "scopeIncomplete": false,
+      "scopeIncomplete": true,
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the complete translation with the current Japanese source, including all six main sections and five subsections. Corrected omitted detail in the CTC discussion (time dilation and the one-way future-travel distinction, Gödel, Tipler cylinder, wormholes, and the source conclusion) so the physical discussion is represented in full."
+          "note": "Compared the complete translation to the current Japanese source: all six main sections and five subsections, the definition and causal loop, CTC/future-travel distinction, three proposed solutions, free-will discussion, and conclusion. Corrected the locale-specific omissions recorded in this entry."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked consistent local terminology for the grandfather paradox, special and general relativity, closed timelike curves (CTC), Gödel solution, Tipler cylinder, wormholes, Many-Worlds interpretation, Novikov self-consistency, causality, and free will."
+          "note": "Checked consistent locale terminology for the grandfather paradox, special/general relativity, closed timelike curves (CTC), Gödel, Tipler cylinder, wormholes, Many-Worlds interpretation, Novikov self-consistency, bootstrap paradox, chronology protection, causality, and free will."
         },
         "mathematics": {
           "status": "not_applicable",
-          "note": "No equations, numerical derivations, or quantitative results appear in this article; checked that the named dates (1949 and 1974) and physical distinctions were retained where present."
+          "note": "The article has no equations or derivations. Checked the translated physical distinctions and the dates in the Gödel and Tipler examples against the Japanese source; independent scientific fact-checking of source claims was not part of this review."
         },
         "code": {
           "status": "checked",
-          "note": "The article contains no executable code. Compared both Mermaid diagrams with the source: node and edge relationships and the two timeline branches are preserved."
+          "note": "No executable program is included. Compared both Mermaid code blocks with the source; each rendered edition retains the same node/branch/edge structure and translates the labels."
         },
         "links": {
           "status": "checked",
-          "note": "Checked the single localized internal link to the Gödel article (/ar/p/godel/); the article-slice Hugo output contains the expected href and the localized destination page was generated."
+          "note": "Checked the one locale-specific internal Gödel article link (/ar/p/godel/); the localized link appears in the rendered page and its target page was generated in the article-slice Hugo build."
         }
       },
-      "summary": "Full AI translation comparison against the current Japanese source for this locale. Corrected omissions in the CTC section, restored the localized Gödel article link, and verified the rendered article and diagram structure.",
+      "summary": "Full AI comparison of the ar translation against the current Japanese source. Expanded omitted CTC examples, causality argument, timeline explanation, Novikov billiard-ball argument, self-healing caveat, and block-universe conclusion; restored /ar/p/godel/.",
       "limitations": [
         "Review was performed by Codex (AI); no native-language editor or physics subject-matter expert has signed off.",
-        "The review compares translations with the current Japanese source; scientific and historical claims in that source were not independently fact-checked.",
-        "An article-slice Hugo build was checked. Full production build, accessibility/browser review, deployment, and live post-deployment verification remain outstanding.",
-        "Seven other translations in this article bundle have not yet been reviewed and are not represented as complete here."
+        "The review compares the translations with the Japanese source; scientific and historical claims in the source were not independently fact-checked.",
+        "The article-slice Hugo build and local generated routes were checked, but a full production build, accessibility/browser review, deployment, and live post-deployment verification remain outstanding."
+      ]
+    },
+    "post/paradox-grandfather-paradox/index.de.md": {
+      "source": "post/paradox-grandfather-paradox/index.md",
+      "sourceHash": "69864f86a4b4a88b6c416071e1108e793dce0a30d7c56dac2d1394685eebfdeb",
+      "translationHash": "178b428dca73eebcb797787b0839caad1afe6c6eab89ebea109c60e30acbe9db",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translation to the current Japanese source: all six main sections and five subsections, the definition and causal loop, CTC/future-travel distinction, three proposed solutions, free-will discussion, and conclusion. Corrected the locale-specific omissions recorded in this entry."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked consistent locale terminology for the grandfather paradox, special/general relativity, closed timelike curves (CTC), Gödel, Tipler cylinder, wormholes, Many-Worlds interpretation, Novikov self-consistency, bootstrap paradox, chronology protection, causality, and free will."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article has no equations or derivations. Checked the translated physical distinctions and the dates in the Gödel and Tipler examples against the Japanese source; independent scientific fact-checking of source claims was not part of this review."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable program is included. Compared both Mermaid code blocks with the source; each rendered edition retains the same node/branch/edge structure and translates the labels."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the one locale-specific internal Gödel article link (/de/p/godel/); the localized link appears in the rendered page and its target page was generated in the article-slice Hugo build."
+        }
+      },
+      "summary": "Full AI comparison of the de translation against the current Japanese source. Restored omitted examples, chronology-protection discussion, full timeline and Deutsch explanation, Novikov billiard-ball argument, self-healing qualification, free-will discussion, and block-universe conclusion; expanded the wormhole time-shift detail.",
+      "limitations": [
+        "Review was performed by Codex (AI); no native-language editor or physics subject-matter expert has signed off.",
+        "The review compares the translations with the Japanese source; scientific and historical claims in the source were not independently fact-checked.",
+        "The article-slice Hugo build and local generated routes were checked, but a full production build, accessibility/browser review, deployment, and live post-deployment verification remain outstanding."
+      ]
+    },
+    "post/paradox-grandfather-paradox/index.en.md": {
+      "source": "post/paradox-grandfather-paradox/index.md",
+      "sourceHash": "69864f86a4b4a88b6c416071e1108e793dce0a30d7c56dac2d1394685eebfdeb",
+      "translationHash": "921743c7f629b5c2f98b817aa291289c556c34960cbf9c32d751ef604fa3750b",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translation to the current Japanese source: all six main sections and five subsections, the definition and causal loop, CTC/future-travel distinction, three proposed solutions, free-will discussion, and conclusion. Corrected the locale-specific omissions recorded in this entry."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked consistent locale terminology for the grandfather paradox, special/general relativity, closed timelike curves (CTC), Gödel, Tipler cylinder, wormholes, Many-Worlds interpretation, Novikov self-consistency, bootstrap paradox, chronology protection, causality, and free will."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article has no equations or derivations. Checked the translated physical distinctions and the dates in the Gödel and Tipler examples against the Japanese source; independent scientific fact-checking of source claims was not part of this review."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable program is included. Compared both Mermaid code blocks with the source; each rendered edition retains the same node/branch/edge structure and translates the labels."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the one locale-specific internal Gödel article link (/en/p/godel/); the localized link appears in the rendered page and its target page was generated in the article-slice Hugo build."
+        }
+      },
+      "summary": "Full AI comparison of the en translation against the current Japanese source. No translation-specific correction identified; checked the full edition against the Japanese source.",
+      "limitations": [
+        "Review was performed by Codex (AI); no native-language editor or physics subject-matter expert has signed off.",
+        "The review compares the translations with the Japanese source; scientific and historical claims in the source were not independently fact-checked.",
+        "The article-slice Hugo build and local generated routes were checked, but a full production build, accessibility/browser review, deployment, and live post-deployment verification remain outstanding."
+      ]
+    },
+    "post/paradox-grandfather-paradox/index.es.md": {
+      "source": "post/paradox-grandfather-paradox/index.md",
+      "sourceHash": "69864f86a4b4a88b6c416071e1108e793dce0a30d7c56dac2d1394685eebfdeb",
+      "translationHash": "e8a088403a2d8740e6565a2ab9abdd8b43af92009cab7086f779dcb3f94cfb34",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translation to the current Japanese source: all six main sections and five subsections, the definition and causal loop, CTC/future-travel distinction, three proposed solutions, free-will discussion, and conclusion. Corrected the locale-specific omissions recorded in this entry."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked consistent locale terminology for the grandfather paradox, special/general relativity, closed timelike curves (CTC), Gödel, Tipler cylinder, wormholes, Many-Worlds interpretation, Novikov self-consistency, bootstrap paradox, chronology protection, causality, and free will."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article has no equations or derivations. Checked the translated physical distinctions and the dates in the Gödel and Tipler examples against the Japanese source; independent scientific fact-checking of source claims was not part of this review."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable program is included. Compared both Mermaid code blocks with the source; each rendered edition retains the same node/branch/edge structure and translates the labels."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the one locale-specific internal Gödel article link (/es/p/godel/); the localized link appears in the rendered page and its target page was generated in the article-slice Hugo build."
+        }
+      },
+      "summary": "Full AI comparison of the es translation against the current Japanese source. Corrected the bootstrap paradox terminology and checked the full edition, including localized Gödel link.",
+      "limitations": [
+        "Review was performed by Codex (AI); no native-language editor or physics subject-matter expert has signed off.",
+        "The review compares the translations with the Japanese source; scientific and historical claims in the source were not independently fact-checked.",
+        "The article-slice Hugo build and local generated routes were checked, but a full production build, accessibility/browser review, deployment, and live post-deployment verification remain outstanding."
+      ]
+    },
+    "post/paradox-grandfather-paradox/index.fr.md": {
+      "source": "post/paradox-grandfather-paradox/index.md",
+      "sourceHash": "69864f86a4b4a88b6c416071e1108e793dce0a30d7c56dac2d1394685eebfdeb",
+      "translationHash": "25e21cdace0b43305148ae02efb90c8043cb7756f0304b0b231c63d1facdb3fa",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translation to the current Japanese source: all six main sections and five subsections, the definition and causal loop, CTC/future-travel distinction, three proposed solutions, free-will discussion, and conclusion. Corrected the locale-specific omissions recorded in this entry."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked consistent locale terminology for the grandfather paradox, special/general relativity, closed timelike curves (CTC), Gödel, Tipler cylinder, wormholes, Many-Worlds interpretation, Novikov self-consistency, bootstrap paradox, chronology protection, causality, and free will."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article has no equations or derivations. Checked the translated physical distinctions and the dates in the Gödel and Tipler examples against the Japanese source; independent scientific fact-checking of source claims was not part of this review."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable program is included. Compared both Mermaid code blocks with the source; each rendered edition retains the same node/branch/edge structure and translates the labels."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the one locale-specific internal Gödel article link (/fr/p/godel/); the localized link appears in the rendered page and its target page was generated in the article-slice Hugo build."
+        }
+      },
+      "summary": "Full AI comparison of the fr translation against the current Japanese source. Corrected bootstrap paradox terminology and restored the causal concept in the conclusion.",
+      "limitations": [
+        "Review was performed by Codex (AI); no native-language editor or physics subject-matter expert has signed off.",
+        "The review compares the translations with the Japanese source; scientific and historical claims in the source were not independently fact-checked.",
+        "The article-slice Hugo build and local generated routes were checked, but a full production build, accessibility/browser review, deployment, and live post-deployment verification remain outstanding."
       ]
     },
     "post/paradox-grandfather-paradox/index.hi.md": {
       "source": "post/paradox-grandfather-paradox/index.md",
       "sourceHash": "69864f86a4b4a88b6c416071e1108e793dce0a30d7c56dac2d1394685eebfdeb",
-      "translationHash": "0cc54e719add947b01ed8263811894f313a102812a47b981bcb7548bdbc348cd",
+      "translationHash": "2d8b36c7bba8564cbc0176f1753084f4406cd591db310a27861118147bfe1e33",
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
-      "scopeIncomplete": false,
+      "scopeIncomplete": true,
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the complete translation with the current Japanese source, including all six main sections and five subsections. Corrected omitted detail in the CTC discussion (time dilation and the one-way future-travel distinction, Gödel, Tipler cylinder, wormholes, and the source conclusion) so the physical discussion is represented in full."
+          "note": "Compared the complete translation to the current Japanese source: all six main sections and five subsections, the definition and causal loop, CTC/future-travel distinction, three proposed solutions, free-will discussion, and conclusion. Corrected the locale-specific omissions recorded in this entry."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked consistent local terminology for the grandfather paradox, special and general relativity, closed timelike curves (CTC), Gödel solution, Tipler cylinder, wormholes, Many-Worlds interpretation, Novikov self-consistency, causality, and free will."
+          "note": "Checked consistent locale terminology for the grandfather paradox, special/general relativity, closed timelike curves (CTC), Gödel, Tipler cylinder, wormholes, Many-Worlds interpretation, Novikov self-consistency, bootstrap paradox, chronology protection, causality, and free will."
         },
         "mathematics": {
           "status": "not_applicable",
-          "note": "No equations, numerical derivations, or quantitative results appear in this article; checked that the named dates (1949 and 1974) and physical distinctions were retained where present."
+          "note": "The article has no equations or derivations. Checked the translated physical distinctions and the dates in the Gödel and Tipler examples against the Japanese source; independent scientific fact-checking of source claims was not part of this review."
         },
         "code": {
           "status": "checked",
-          "note": "The article contains no executable code. Compared both Mermaid diagrams with the source: node and edge relationships and the two timeline branches are preserved."
+          "note": "No executable program is included. Compared both Mermaid code blocks with the source; each rendered edition retains the same node/branch/edge structure and translates the labels."
         },
         "links": {
           "status": "checked",
-          "note": "Checked the single localized internal link to the Gödel article (/hi/p/godel/); the article-slice Hugo output contains the expected href and the localized destination page was generated."
+          "note": "Checked the one locale-specific internal Gödel article link (/hi/p/godel/); the localized link appears in the rendered page and its target page was generated in the article-slice Hugo build."
         }
       },
-      "summary": "Full AI translation comparison against the current Japanese source for this locale. Corrected omissions in the CTC section, restored the localized Gödel article link, and verified the rendered article and diagram structure.",
+      "summary": "Full AI comparison of the hi translation against the current Japanese source. Restored omitted examples, chronology-protection discussion, full timeline and Deutsch explanation, bootstrap/billiard-ball discussion, science-fiction qualification, and block-universe conclusion; restored /hi/p/godel/.",
       "limitations": [
         "Review was performed by Codex (AI); no native-language editor or physics subject-matter expert has signed off.",
-        "The review compares translations with the current Japanese source; scientific and historical claims in that source were not independently fact-checked.",
-        "An article-slice Hugo build was checked. Full production build, accessibility/browser review, deployment, and live post-deployment verification remain outstanding.",
-        "Seven other translations in this article bundle have not yet been reviewed and are not represented as complete here."
+        "The review compares the translations with the Japanese source; scientific and historical claims in the source were not independently fact-checked.",
+        "The article-slice Hugo build and local generated routes were checked, but a full production build, accessibility/browser review, deployment, and live post-deployment verification remain outstanding."
       ]
     },
     "post/paradox-grandfather-paradox/index.id.md": {
       "source": "post/paradox-grandfather-paradox/index.md",
       "sourceHash": "69864f86a4b4a88b6c416071e1108e793dce0a30d7c56dac2d1394685eebfdeb",
-      "translationHash": "75e2fa338f857bd62e2e0dcd2a74a9f7224434c8c9cafbbe00be43493d0ea101",
+      "translationHash": "f97dacfcfeafb5703e882fa0ad6c7411721a94aeaff85b29bb28010d6b162a6e",
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
-      "scopeIncomplete": false,
+      "scopeIncomplete": true,
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the complete translation with the current Japanese source, including all six main sections and five subsections. Corrected omitted detail in the CTC discussion (time dilation and the one-way future-travel distinction, Gödel, Tipler cylinder, wormholes, and the source conclusion) so the physical discussion is represented in full."
+          "note": "Compared the complete translation to the current Japanese source: all six main sections and five subsections, the definition and causal loop, CTC/future-travel distinction, three proposed solutions, free-will discussion, and conclusion. Corrected the locale-specific omissions recorded in this entry."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked consistent local terminology for the grandfather paradox, special and general relativity, closed timelike curves (CTC), Gödel solution, Tipler cylinder, wormholes, Many-Worlds interpretation, Novikov self-consistency, causality, and free will."
+          "note": "Checked consistent locale terminology for the grandfather paradox, special/general relativity, closed timelike curves (CTC), Gödel, Tipler cylinder, wormholes, Many-Worlds interpretation, Novikov self-consistency, bootstrap paradox, chronology protection, causality, and free will."
         },
         "mathematics": {
           "status": "not_applicable",
-          "note": "No equations, numerical derivations, or quantitative results appear in this article; checked that the named dates (1949 and 1974) and physical distinctions were retained where present."
+          "note": "The article has no equations or derivations. Checked the translated physical distinctions and the dates in the Gödel and Tipler examples against the Japanese source; independent scientific fact-checking of source claims was not part of this review."
         },
         "code": {
           "status": "checked",
-          "note": "The article contains no executable code. Compared both Mermaid diagrams with the source: node and edge relationships and the two timeline branches are preserved."
+          "note": "No executable program is included. Compared both Mermaid code blocks with the source; each rendered edition retains the same node/branch/edge structure and translates the labels."
         },
         "links": {
           "status": "checked",
-          "note": "Checked the single localized internal link to the Gödel article (/id/p/godel/); the article-slice Hugo output contains the expected href and the localized destination page was generated."
+          "note": "Checked the one locale-specific internal Gödel article link (/id/p/godel/); the localized link appears in the rendered page and its target page was generated in the article-slice Hugo build."
         }
       },
-      "summary": "Full AI translation comparison against the current Japanese source for this locale. Corrected omissions in the CTC section, restored the localized Gödel article link, and verified the rendered article and diagram structure.",
+      "summary": "Full AI comparison of the id translation against the current Japanese source. Restored time dilation and CTC explanations, all three CTC examples, causality examples, full timeline and Deutsch explanation, bootstrap/billiard-ball argument, self-healing qualification, and block-universe conclusion; restored /id/p/godel/.",
       "limitations": [
         "Review was performed by Codex (AI); no native-language editor or physics subject-matter expert has signed off.",
-        "The review compares translations with the current Japanese source; scientific and historical claims in that source were not independently fact-checked.",
-        "An article-slice Hugo build was checked. Full production build, accessibility/browser review, deployment, and live post-deployment verification remain outstanding.",
-        "Seven other translations in this article bundle have not yet been reviewed and are not represented as complete here."
+        "The review compares the translations with the Japanese source; scientific and historical claims in the source were not independently fact-checked.",
+        "The article-slice Hugo build and local generated routes were checked, but a full production build, accessibility/browser review, deployment, and live post-deployment verification remain outstanding."
+      ]
+    },
+    "post/paradox-grandfather-paradox/index.ko.md": {
+      "source": "post/paradox-grandfather-paradox/index.md",
+      "sourceHash": "69864f86a4b4a88b6c416071e1108e793dce0a30d7c56dac2d1394685eebfdeb",
+      "translationHash": "7c9ba72dcfaf0458aa91a5abd8bf00e2aacb606107be2b0d7f6f3050f891fb1e",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translation to the current Japanese source: all six main sections and five subsections, the definition and causal loop, CTC/future-travel distinction, three proposed solutions, free-will discussion, and conclusion. Corrected the locale-specific omissions recorded in this entry."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked consistent locale terminology for the grandfather paradox, special/general relativity, closed timelike curves (CTC), Gödel, Tipler cylinder, wormholes, Many-Worlds interpretation, Novikov self-consistency, bootstrap paradox, chronology protection, causality, and free will."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article has no equations or derivations. Checked the translated physical distinctions and the dates in the Gödel and Tipler examples against the Japanese source; independent scientific fact-checking of source claims was not part of this review."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable program is included. Compared both Mermaid code blocks with the source; each rendered edition retains the same node/branch/edge structure and translates the labels."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the one locale-specific internal Gödel article link (/ko/p/godel/); the localized link appears in the rendered page and its target page was generated in the article-slice Hugo build."
+        }
+      },
+      "summary": "Full AI comparison of the ko translation against the current Japanese source. Restored omitted causality examples, chronology-protection discussion, timeline/Deutsch explanation, bootstrap and billiard-ball argument, self-healing example and science-fiction qualification, full free-will discussion, and block-universe conclusion.",
+      "limitations": [
+        "Review was performed by Codex (AI); no native-language editor or physics subject-matter expert has signed off.",
+        "The review compares the translations with the Japanese source; scientific and historical claims in the source were not independently fact-checked.",
+        "The article-slice Hugo build and local generated routes were checked, but a full production build, accessibility/browser review, deployment, and live post-deployment verification remain outstanding."
       ]
     },
     "post/paradox-grandfather-paradox/index.pt.md": {
       "source": "post/paradox-grandfather-paradox/index.md",
       "sourceHash": "69864f86a4b4a88b6c416071e1108e793dce0a30d7c56dac2d1394685eebfdeb",
-      "translationHash": "9e105e237d1ce5357f2e3670fc17f06119b83ef1e464e2f829ac956519c36162",
+      "translationHash": "a2420b9385c824c28db4aec67cddba3701345099e2d84a7e8d5f1f9dc2aee893",
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
-      "scopeIncomplete": false,
+      "scopeIncomplete": true,
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the complete translation with the current Japanese source, including all six main sections and five subsections. Corrected omitted detail in the CTC discussion (time dilation and the one-way future-travel distinction, Gödel, Tipler cylinder, wormholes, and the source conclusion) so the physical discussion is represented in full."
+          "note": "Compared the complete translation to the current Japanese source: all six main sections and five subsections, the definition and causal loop, CTC/future-travel distinction, three proposed solutions, free-will discussion, and conclusion. Corrected the locale-specific omissions recorded in this entry."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked consistent local terminology for the grandfather paradox, special and general relativity, closed timelike curves (CTC), Gödel solution, Tipler cylinder, wormholes, Many-Worlds interpretation, Novikov self-consistency, causality, and free will."
+          "note": "Checked consistent locale terminology for the grandfather paradox, special/general relativity, closed timelike curves (CTC), Gödel, Tipler cylinder, wormholes, Many-Worlds interpretation, Novikov self-consistency, bootstrap paradox, chronology protection, causality, and free will."
         },
         "mathematics": {
           "status": "not_applicable",
-          "note": "No equations, numerical derivations, or quantitative results appear in this article; checked that the named dates (1949 and 1974) and physical distinctions were retained where present."
+          "note": "The article has no equations or derivations. Checked the translated physical distinctions and the dates in the Gödel and Tipler examples against the Japanese source; independent scientific fact-checking of source claims was not part of this review."
         },
         "code": {
           "status": "checked",
-          "note": "The article contains no executable code. Compared both Mermaid diagrams with the source: node and edge relationships and the two timeline branches are preserved."
+          "note": "No executable program is included. Compared both Mermaid code blocks with the source; each rendered edition retains the same node/branch/edge structure and translates the labels."
         },
         "links": {
           "status": "checked",
-          "note": "Checked the single localized internal link to the Gödel article (/pt/p/godel/); the article-slice Hugo output contains the expected href and the localized destination page was generated."
+          "note": "Checked the one locale-specific internal Gödel article link (/pt/p/godel/); the localized link appears in the rendered page and its target page was generated in the article-slice Hugo build."
         }
       },
-      "summary": "Full AI translation comparison against the current Japanese source for this locale. Corrected omissions in the CTC section, restored the localized Gödel article link, and verified the rendered article and diagram structure.",
+      "summary": "Full AI comparison of the pt translation against the current Japanese source. Restored omitted time-dilation details, CTC definitions/examples, timeline/Deutsch explanation, bootstrap and billiard-ball discussion, self-healing qualification, free-will nuance, and block-universe conclusion; restored /pt/p/godel/.",
       "limitations": [
         "Review was performed by Codex (AI); no native-language editor or physics subject-matter expert has signed off.",
-        "The review compares translations with the current Japanese source; scientific and historical claims in that source were not independently fact-checked.",
-        "An article-slice Hugo build was checked. Full production build, accessibility/browser review, deployment, and live post-deployment verification remain outstanding.",
-        "Seven other translations in this article bundle have not yet been reviewed and are not represented as complete here."
+        "The review compares the translations with the Japanese source; scientific and historical claims in the source were not independently fact-checked.",
+        "The article-slice Hugo build and local generated routes were checked, but a full production build, accessibility/browser review, deployment, and live post-deployment verification remain outstanding."
       ]
     },
     "post/paradox-grandfather-paradox/index.ru.md": {
       "source": "post/paradox-grandfather-paradox/index.md",
       "sourceHash": "69864f86a4b4a88b6c416071e1108e793dce0a30d7c56dac2d1394685eebfdeb",
-      "translationHash": "8175d3af0737c35f094ee862a00bed14b4a8d763769c473d839f810ede4cabcd",
+      "translationHash": "b378d38daacfaac802eb4f321cfe4b02a9e4ce0cd365d27e1099511366117dbf",
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
-      "scopeIncomplete": false,
+      "scopeIncomplete": true,
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the complete translation with the current Japanese source, including all six main sections and five subsections. Corrected omitted detail in the CTC discussion (time dilation and the one-way future-travel distinction, Gödel, Tipler cylinder, wormholes, and the source conclusion) so the physical discussion is represented in full."
+          "note": "Compared the complete translation to the current Japanese source: all six main sections and five subsections, the definition and causal loop, CTC/future-travel distinction, three proposed solutions, free-will discussion, and conclusion. Corrected the locale-specific omissions recorded in this entry."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked consistent local terminology for the grandfather paradox, special and general relativity, closed timelike curves (CTC), Gödel solution, Tipler cylinder, wormholes, Many-Worlds interpretation, Novikov self-consistency, causality, and free will."
+          "note": "Checked consistent locale terminology for the grandfather paradox, special/general relativity, closed timelike curves (CTC), Gödel, Tipler cylinder, wormholes, Many-Worlds interpretation, Novikov self-consistency, bootstrap paradox, chronology protection, causality, and free will."
         },
         "mathematics": {
           "status": "not_applicable",
-          "note": "No equations, numerical derivations, or quantitative results appear in this article; checked that the named dates (1949 and 1974) and physical distinctions were retained where present."
+          "note": "The article has no equations or derivations. Checked the translated physical distinctions and the dates in the Gödel and Tipler examples against the Japanese source; independent scientific fact-checking of source claims was not part of this review."
         },
         "code": {
           "status": "checked",
-          "note": "The article contains no executable code. Compared both Mermaid diagrams with the source: node and edge relationships and the two timeline branches are preserved."
+          "note": "No executable program is included. Compared both Mermaid code blocks with the source; each rendered edition retains the same node/branch/edge structure and translates the labels."
         },
         "links": {
           "status": "checked",
-          "note": "Checked the single localized internal link to the Gödel article (/ru/p/godel/); the article-slice Hugo output contains the expected href and the localized destination page was generated."
+          "note": "Checked the one locale-specific internal Gödel article link (/ru/p/godel/); the localized link appears in the rendered page and its target page was generated in the article-slice Hugo build."
         }
       },
-      "summary": "Full AI translation comparison against the current Japanese source for this locale. Corrected omissions in the CTC section, restored the localized Gödel article link, and verified the rendered article and diagram structure.",
+      "summary": "Full AI comparison of the ru translation against the current Japanese source. Restored omitted causality examples, chronology-protection discussion, timeline/Deutsch explanation, bootstrap and billiard-ball discussion, self-healing qualification, and block-universe conclusion; restored /ru/p/godel/.",
       "limitations": [
         "Review was performed by Codex (AI); no native-language editor or physics subject-matter expert has signed off.",
-        "The review compares translations with the current Japanese source; scientific and historical claims in that source were not independently fact-checked.",
-        "An article-slice Hugo build was checked. Full production build, accessibility/browser review, deployment, and live post-deployment verification remain outstanding.",
-        "Seven other translations in this article bundle have not yet been reviewed and are not represented as complete here."
+        "The review compares the translations with the Japanese source; scientific and historical claims in the source were not independently fact-checked.",
+        "The article-slice Hugo build and local generated routes were checked, but a full production build, accessibility/browser review, deployment, and live post-deployment verification remain outstanding."
+      ]
+    },
+    "post/paradox-grandfather-paradox/index.zh-cn.md": {
+      "source": "post/paradox-grandfather-paradox/index.md",
+      "sourceHash": "69864f86a4b4a88b6c416071e1108e793dce0a30d7c56dac2d1394685eebfdeb",
+      "translationHash": "5a121fd083624b8443aff7f9e9b90046df635b6a1c5a46af6bdfa539894e9ac6",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translation to the current Japanese source: all six main sections and five subsections, the definition and causal loop, CTC/future-travel distinction, three proposed solutions, free-will discussion, and conclusion. Corrected the locale-specific omissions recorded in this entry."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked consistent locale terminology for the grandfather paradox, special/general relativity, closed timelike curves (CTC), Gödel, Tipler cylinder, wormholes, Many-Worlds interpretation, Novikov self-consistency, bootstrap paradox, chronology protection, causality, and free will."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article has no equations or derivations. Checked the translated physical distinctions and the dates in the Gödel and Tipler examples against the Japanese source; independent scientific fact-checking of source claims was not part of this review."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable program is included. Compared both Mermaid code blocks with the source; each rendered edition retains the same node/branch/edge structure and translates the labels."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the one locale-specific internal Gödel article link (/zh-cn/p/godel/); the localized link appears in the rendered page and its target page was generated in the article-slice Hugo build."
+        }
+      },
+      "summary": "Full AI comparison of the zh-cn translation against the current Japanese source. Standardized the bootstrap paradox term as 自举悖论 (bootstrap paradox).",
+      "limitations": [
+        "Review was performed by Codex (AI); no native-language editor or physics subject-matter expert has signed off.",
+        "The review compares the translations with the Japanese source; scientific and historical claims in the source were not independently fact-checked.",
+        "The article-slice Hugo build and local generated routes were checked, but a full production build, accessibility/browser review, deployment, and live post-deployment verification remain outstanding."
+      ]
+    },
+    "post/paradox-grandfather-paradox/index.zh-tw.md": {
+      "source": "post/paradox-grandfather-paradox/index.md",
+      "sourceHash": "69864f86a4b4a88b6c416071e1108e793dce0a30d7c56dac2d1394685eebfdeb",
+      "translationHash": "cbdc0b49f2b80310896f04beb509f3b9000ede66ee1f306f6548544f590644fa",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translation to the current Japanese source: all six main sections and five subsections, the definition and causal loop, CTC/future-travel distinction, three proposed solutions, free-will discussion, and conclusion. Corrected the locale-specific omissions recorded in this entry."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked consistent locale terminology for the grandfather paradox, special/general relativity, closed timelike curves (CTC), Gödel, Tipler cylinder, wormholes, Many-Worlds interpretation, Novikov self-consistency, bootstrap paradox, chronology protection, causality, and free will."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article has no equations or derivations. Checked the translated physical distinctions and the dates in the Gödel and Tipler examples against the Japanese source; independent scientific fact-checking of source claims was not part of this review."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable program is included. Compared both Mermaid code blocks with the source; each rendered edition retains the same node/branch/edge structure and translates the labels."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the one locale-specific internal Gödel article link (/zh-tw/p/godel/); the localized link appears in the rendered page and its target page was generated in the article-slice Hugo build."
+        }
+      },
+      "summary": "Full AI comparison of the zh-tw translation against the current Japanese source. Standardized the bootstrap paradox term as 自舉悖論 (bootstrap paradox).",
+      "limitations": [
+        "Review was performed by Codex (AI); no native-language editor or physics subject-matter expert has signed off.",
+        "The review compares the translations with the Japanese source; scientific and historical claims in the source were not independently fact-checked.",
+        "The article-slice Hugo build and local generated routes were checked, but a full production build, accessibility/browser review, deployment, and live post-deployment verification remain outstanding."
       ]
     }
   }

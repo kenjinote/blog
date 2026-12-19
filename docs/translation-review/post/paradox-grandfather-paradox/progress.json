@@ -3,7 +3,7 @@
   "article": "post/paradox-grandfather-paradox",
   "source": "post/paradox-grandfather-paradox/index.md",
   "sourceHash": "69864f86a4b4a88b6c416071e1108e793dce0a30d7c56dac2d1394685eebfdeb",
-  "status": "partial_ai_review_5_of_12_locales_pending_deployment_check",
+  "status": "ai_review_all_12_locales_pending_native_signoff_and_deployment_check",
   "updatedAt": "2026-12-19",
   "reviewer": "Codex (AI)",
   "translationsAvailable": [
@@ -22,36 +22,43 @@
   ],
   "translationsRead": [
     "content/post/paradox-grandfather-paradox/index.ar.md",
+    "content/post/paradox-grandfather-paradox/index.de.md",
+    "content/post/paradox-grandfather-paradox/index.en.md",
+    "content/post/paradox-grandfather-paradox/index.es.md",
+    "content/post/paradox-grandfather-paradox/index.fr.md",
     "content/post/paradox-grandfather-paradox/index.hi.md",
     "content/post/paradox-grandfather-paradox/index.id.md",
+    "content/post/paradox-grandfather-paradox/index.ko.md",
     "content/post/paradox-grandfather-paradox/index.pt.md",
-    "content/post/paradox-grandfather-paradox/index.ru.md"
+    "content/post/paradox-grandfather-paradox/index.ru.md",
+    "content/post/paradox-grandfather-paradox/index.zh-cn.md",
+    "content/post/paradox-grandfather-paradox/index.zh-tw.md"
   ],
   "translationsReviewed": [
     "content/post/paradox-grandfather-paradox/index.ar.md",
+    "content/post/paradox-grandfather-paradox/index.de.md",
+    "content/post/paradox-grandfather-paradox/index.en.md",
+    "content/post/paradox-grandfather-paradox/index.es.md",
+    "content/post/paradox-grandfather-paradox/index.fr.md",
     "content/post/paradox-grandfather-paradox/index.hi.md",
     "content/post/paradox-grandfather-paradox/index.id.md",
+    "content/post/paradox-grandfather-paradox/index.ko.md",
     "content/post/paradox-grandfather-paradox/index.pt.md",
-    "content/post/paradox-grandfather-paradox/index.ru.md"
+    "content/post/paradox-grandfather-paradox/index.ru.md",
+    "content/post/paradox-grandfather-paradox/index.zh-cn.md",
+    "content/post/paradox-grandfather-paradox/index.zh-tw.md"
   ],
-  "reviewedTranslationCount": 5,
+  "reviewedTranslationCount": 12,
   "remaining": [
-    "AI comparison pending: de",
-    "AI comparison pending: en",
-    "AI comparison pending: es",
-    "AI comparison pending: fr",
-    "AI comparison pending: ko",
-    "AI comparison pending: zh-cn",
-    "AI comparison pending: zh-tw",
-    "Native-language and physics-expert sign-off has not been obtained.",
-    "Full production build, accessibility/browser review, deployment, and live post-deployment checks remain outstanding."
+    "No native-language editor or physics subject-matter expert has signed off.",
+    "Full production build, accessibility/browser review, deployment, and live post-deployment verification remain outstanding."
   ],
   "reviewEvidence": "docs/translation-review/post/paradox-grandfather-paradox/review.json",
   "reviewedAt": "2026-12-19",
   "partialWork": {
-    "scopeNote": "Five of twelve available translations were read and compared with the Japanese source. Corrections and exact file hashes are recorded only for those five; the remaining seven are explicitly pending.",
-    "findings": "Restored omitted CTC explanation and the Gödel-solution reference/link in Arabic, Hindi, Indonesian, Portuguese, and Russian. All five editions preserve both source Mermaid diagrams and have the same six main sections and five subsections after correction.",
-    "renderCheck": "The article-slice Hugo build generated five target article pages and five localized Gödel destinations; each target article has five H2 headings, two Mermaid diagrams, and the expected locale-specific link."
+    "scopeNote": "All twelve available translation editions were read and compared with the Japanese source. Verified omissions and terminology issues were corrected and exact source/translation hashes recorded. There is no Thai translation for this bundle.",
+    "findings": "Restored omitted CTC/time-dilation material, causal examples and chronology-protection context, timeline/Novikov details, and qualified discussion of self-healing timelines across shortened editions. Corrected bootstrap-paradox terminology in Spanish, French, and Chinese. Localized Gödel links are present in all twelve translations.",
+    "renderCheck": "Hugo article-slice build generated the Japanese source and all twelve translations, plus localized Gödel target pages. Every article page contains six H1 headings, five H2 headings, two Mermaid diagrams, and the correct single localized Gödel link."
   },
   "buildEvidence": "docs/translation-review/post/paradox-grandfather-paradox/render-2026-12-19.json"
 }

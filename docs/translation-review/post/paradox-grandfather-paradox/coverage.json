@@ -1,0 +1,124 @@
+{
+  "note": "All twelve available translation editions were compared with the Japanese source. This is an AI translation review; deployment and native-language sign-off remain outstanding.",
+  "source": {
+    "h1": 6,
+    "h2": 5,
+    "mermaid": 2,
+    "internalLinks": 1,
+    "diagramEdges": [
+      6,
+      6
+    ]
+  },
+  "sourceHash": "69864f86a4b4a88b6c416071e1108e793dce0a30d7c56dac2d1394685eebfdeb",
+  "locales": {
+    "ar": {
+      "h1": 6,
+      "h2": 5,
+      "mermaid": 2,
+      "internalLinks": 1,
+      "reviewStatus": "ai_reviewed_scope_incomplete_pending_deployment",
+      "translationHash": "e078097d21a07a1e2c233ccfade6ac7384d9b532e8f61c5beac80246c39bb9d5",
+      "reviewEvidence": "docs/translation-review/post/paradox-grandfather-paradox/review.json"
+    },
+    "de": {
+      "h1": 6,
+      "h2": 5,
+      "mermaid": 2,
+      "internalLinks": 1,
+      "reviewStatus": "ai_reviewed_scope_incomplete_pending_deployment",
+      "translationHash": "178b428dca73eebcb797787b0839caad1afe6c6eab89ebea109c60e30acbe9db",
+      "reviewEvidence": "docs/translation-review/post/paradox-grandfather-paradox/review.json"
+    },
+    "en": {
+      "h1": 6,
+      "h2": 5,
+      "mermaid": 2,
+      "internalLinks": 1,
+      "reviewStatus": "ai_reviewed_scope_incomplete_pending_deployment",
+      "translationHash": "921743c7f629b5c2f98b817aa291289c556c34960cbf9c32d751ef604fa3750b",
+      "reviewEvidence": "docs/translation-review/post/paradox-grandfather-paradox/review.json"
+    },
+    "es": {
+      "h1": 6,
+      "h2": 5,
+      "mermaid": 2,
+      "internalLinks": 1,
+      "reviewStatus": "ai_reviewed_scope_incomplete_pending_deployment",
+      "translationHash": "e8a088403a2d8740e6565a2ab9abdd8b43af92009cab7086f779dcb3f94cfb34",
+      "reviewEvidence": "docs/translation-review/post/paradox-grandfather-paradox/review.json"
+    },
+    "fr": {
+      "h1": 6,
+      "h2": 5,
+      "mermaid": 2,
+      "internalLinks": 1,
+      "reviewStatus": "ai_reviewed_scope_incomplete_pending_deployment",
+      "translationHash": "25e21cdace0b43305148ae02efb90c8043cb7756f0304b0b231c63d1facdb3fa",
+      "reviewEvidence": "docs/translation-review/post/paradox-grandfather-paradox/review.json"
+    },
+    "hi": {
+      "h1": 6,
+      "h2": 5,
+      "mermaid": 2,
+      "internalLinks": 1,
+      "reviewStatus": "ai_reviewed_scope_incomplete_pending_deployment",
+      "translationHash": "2d8b36c7bba8564cbc0176f1753084f4406cd591db310a27861118147bfe1e33",
+      "reviewEvidence": "docs/translation-review/post/paradox-grandfather-paradox/review.json"
+    },
+    "id": {
+      "h1": 6,
+      "h2": 5,
+      "mermaid": 2,
+      "internalLinks": 1,
+      "reviewStatus": "ai_reviewed_scope_incomplete_pending_deployment",
+      "translationHash": "f97dacfcfeafb5703e882fa0ad6c7411721a94aeaff85b29bb28010d6b162a6e",
+      "reviewEvidence": "docs/translation-review/post/paradox-grandfather-paradox/review.json"
+    },
+    "ko": {
+      "h1": 6,
+      "h2": 5,
+      "mermaid": 2,
+      "internalLinks": 1,
+      "reviewStatus": "ai_reviewed_scope_incomplete_pending_deployment",
+      "translationHash": "7c9ba72dcfaf0458aa91a5abd8bf00e2aacb606107be2b0d7f6f3050f891fb1e",
+      "reviewEvidence": "docs/translation-review/post/paradox-grandfather-paradox/review.json"
+    },
+    "pt": {
+      "h1": 6,
+      "h2": 5,
+      "mermaid": 2,
+      "internalLinks": 1,
+      "reviewStatus": "ai_reviewed_scope_incomplete_pending_deployment",
+      "translationHash": "a2420b9385c824c28db4aec67cddba3701345099e2d84a7e8d5f1f9dc2aee893",
+      "reviewEvidence": "docs/translation-review/post/paradox-grandfather-paradox/review.json"
+    },
+    "ru": {
+      "h1": 6,
+      "h2": 5,
+      "mermaid": 2,
+      "internalLinks": 1,
+      "reviewStatus": "ai_reviewed_scope_incomplete_pending_deployment",
+      "translationHash": "b378d38daacfaac802eb4f321cfe4b02a9e4ce0cd365d27e1099511366117dbf",
+      "reviewEvidence": "docs/translation-review/post/paradox-grandfather-paradox/review.json"
+    },
+    "zh-cn": {
+      "h1": 6,
+      "h2": 5,
+      "mermaid": 2,
+      "internalLinks": 1,
+      "reviewStatus": "ai_reviewed_scope_incomplete_pending_deployment",
+      "translationHash": "5a121fd083624b8443aff7f9e9b90046df635b6a1c5a46af6bdfa539894e9ac6",
+      "reviewEvidence": "docs/translation-review/post/paradox-grandfather-paradox/review.json"
+    },
+    "zh-tw": {
+      "h1": 6,
+      "h2": 5,
+      "mermaid": 2,
+      "internalLinks": 1,
+      "reviewStatus": "ai_reviewed_scope_incomplete_pending_deployment",
+      "translationHash": "cbdc0b49f2b80310896f04beb509f3b9000ede66ee1f306f6548544f590644fa",
+      "reviewEvidence": "docs/translation-review/post/paradox-grandfather-paradox/review.json"
+    }
+  }
+}

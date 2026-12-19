@@ -48,6 +48,10 @@ Bentuk dasarnya adalah sebagai berikut:
 
 Logika ini jatuh ke dalam putaran tak berujung yang menghancurkan kausalitas (sebab-akibat).
 
+Paradoks ini tidak harus melibatkan seorang kakek. Paradoks yang sama muncul jika seseorang kembali ke masa lalu untuk menghancurkan mesin waktunya sendiri, membunuh dirinya di masa lalu, atau membunuh Hitler—setiap perubahan masa lalu yang menghapus prasyarat tindakan orang tersebut di masa kini.
+
+Runtuhnya kausalitas ini fatal bagi fisika, karena hukum fisika pada dasarnya bertumpu pada kausalitas: jika kondisi awal diketahui, keadaan berikutnya dapat ditentukan atau diprediksi secara probabilistik. Jika paradoks ini tidak dapat dipecahkan, perjalanan ke masa lalu harus dianggap mustahil secara logis. Inilah posisi yang diambil oleh "dugaan perlindungan kronologi" Stephen Hawking.
+
 ```mermaid
 graph TD
     A["Penjelajah waktu pergi ke masa lalu"] -- "Campur tangan dengan masa lalu" --> B["Membunuh kakek"]
@@ -78,13 +82,23 @@ graph TD
 
 Dalam model ini, pembunuhan terjadi di "Timeline B", sehingga tidak ada kontradiksi logis dengan asal penjelajah waktu ("Timeline A").
 
+Kakek di Timeline A tetap selamat. Karena itu, penjelajah waktu lahir di Timeline A dan kemudian pergi ke masa lalu Timeline B. Penjelajah itu sendiri tidak akan lahir pada masa depan Timeline B, tetapi tetap dapat hidup di sana sebagai pendatang dari Timeline A.
+
+Penyebab (kedatangan dari Timeline A) dan akibat (kematian sang kakek di Timeline B) terjadi di alam semesta yang berbeda, sehingga tidak terbentuk lingkaran sebab-akibat. David Deutsch dan fisikawan lain menggunakan model komputasi kuantum untuk menunjukkan secara matematis bahwa superposisi keadaan kuantum semacam ini (secara efektif, banyak dunia) dapat muncul secara niscaya dalam ruang-waktu yang memiliki CTC.
+
 ## Solusi 2: Prinsip Konsistensi Diri Novikov
 
 Fisikawan Igor Novikov mengusulkan bahwa "hukum fisika tidak mengizinkan kontradiksi terjadi di ruang-waktu". Sangat tidak mungkin secara fisik untuk mengubah masa lalu. Senjata akan macet, atau tembakan akan meleset.
 
+Misalnya, orang yang disangka kakek ternyata orang lain, atau perjalanan penjelajah waktu ke masa lalu justru merupakan bagian penting dari sejarah yang memungkinkan kelahirannya (lingkaran sebab-akibat tertutup, yaitu *bootstrap paradox*).
+
+Menurut prinsip Novikov, distribusi probabilitas seluruh alam semesta bekerja untuk membuat probabilitas tindakan yang menimbulkan paradoks menjadi nol. Jadi, penjelajah waktu tidak memiliki kehendak bebas untuk mengubah sejarah, atau tindakannya yang tampak bebas justru melengkapi sejarah. Kip Thorne dan rekan-rekannya menghitung "paradoks bola biliar": sebuah bola melewati lubang cacing ke masa lalu dan bertabrakan dengan dirinya yang lebih muda, mengubah lintasannya. Mereka menunjukkan bahwa apa pun kondisi awalnya, selalu ada lintasan yang konsisten dan bebas kontradiksi.
+
 ## Solusi 3: Kekuatan Penyembuhan Ruang-Waktu
 
 Gagasan bahwa alam semesta sendiri "menyembuhkan" perubahan kecil dalam sejarah sehingga kejadian-kejadian makro tidak banyak berubah di masa depan.
+
+Sebagai contoh, meski sang kakek dibunuh, pria lain dapat menikahi sang nenek; kebetulan genetik dan lingkungan kemudian menghasilkan seseorang yang sangat mirip dengan penjelajah waktu (atau mewarisi jiwa maupun perannya). Gagasan ini lebih bersifat fiksi ilmiah daripada fisika mapan, dan menerapkan konsep "atraktor" dari teori chaos dan sistem kompleks pada sejarah.
 
 ---
 
@@ -97,3 +111,5 @@ Paradoks kakek juga memunculkan pertanyaan filosofis yang mendalam: "Apakah manu
 # Kesimpulan
 
 Paradoks kakek menantang persepsi intuitif kita bahwa "waktu mengalir ke satu arah". Memikirkan paradoks ini mungkin merupakan bentuk perjalanan waktu kecil-kecilan yang membebaskan kecerdasan kita dari batasan waktu.
+
+Einstein pernah menyebut perbedaan antara masa lalu, masa kini, dan masa depan sebagai "ilusi yang keras kepala". Di garis depan fisika modern, termasuk dalam teori alam semesta blok, terdapat pandangan berpengaruh bahwa seluruh waktu sudah hadir bersamaan dalam kontinum ruang-waktu. Pembahasan paradoks ini menyingkap bukan hanya kemungkinan perjalanan waktu, tetapi juga keindahan struktur logis alam semesta serta rapuhnya kesadaran manusia dan konsep kausalitas.

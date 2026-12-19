@@ -75,22 +75,34 @@ graph TD
 ```
 Neste modelo, o viajante matou o avô na Timeline B, enquanto o da Timeline A está a salvo. Não há paradoxo.
 
+Assim, o viajante nasceu normalmente na Timeline A e viajou no tempo até o passado da Timeline B. Ele próprio não nascerá no futuro da Timeline B, mas continuará vivendo nela como alguém vindo da Timeline A. A causa (a chegada da Timeline A) e o efeito (a morte do avô na Timeline B) pertencem a universos diferentes, portanto não há um ciclo causal. David Deutsch e outros físicos usaram modelos de computação quântica para sugerir matematicamente que essa superposição de estados quânticos (na prática, muitos mundos) pode surgir inevitavelmente em espaços-tempos com CTCs.
+
 ## Solução 2: Princípio de Autoconsistência de Novikov
 
 Este princípio assume que "é fisicamente impossível mudar o passado". Qualquer tentativa de matar o avô falharia (a arma emperraria, etc.). O viajante não tem livre arbítrio para mudar a história.
+
+O homem que o viajante toma por seu avô também pode ser outra pessoa, ou a própria viagem ao passado pode ser parte necessária da história que levou ao nascimento do viajante (um ciclo causal fechado, chamado *bootstrap paradox*).
+
+Segundo o princípio de Novikov, a distribuição de probabilidade do universo inteiro age para tornar zero a probabilidade de ações que causariam paradoxos. Assim, o viajante não tem liberdade para alterar a história, ou suas ações aparentemente livres acabam completando-a. Kip Thorne e outros calcularam o "paradoxo da bola de bilhar": uma bola atravessa um buraco de minhoca, volta ao passado e colide com sua versão anterior, desviando sua trajetória. Eles demonstraram que, quaisquer que sejam as condições iniciais, sempre existe uma trajetória consistente e sem contradição.
 
 ## Solução 3: Poder de Cura do Espaço-Tempo
 
 A história "converge" de tal forma que mesmo pequenas alterações não mudam significativamente o macro-futuro.
 
+Por exemplo, mesmo que o avô seja morto, outro homem poderia se unir à avó e, por coincidências genéticas e fatores ambientais, nascer alguém extremamente parecido com o viajante original (ou que herdasse sua alma ou papel). Essa ideia se aproxima mais da ficção científica do que da física estabelecida: aplica à história o conceito de "atrator" da teoria do caos e dos sistemas complexos.
+
 ---
 
 # Filosofia e o Problema do Livre Arbítrio
 
-O paradoxo levanta a questão: "Os humanos têm livre arbítrio?" Se as leis do universo sempre impedem a mudança do passado, as ações humanas são determinísticas. A interpretação de muitos mundos resolve isso, mas traz angústia existencial sobre infinitas versões de nós mesmos.
+O paradoxo levanta a questão: "Os humanos têm livre arbítrio?" Se as leis do universo sempre impedem a mudança do passado, as ações humanas parecem determinadas. A interpretação de muitos mundos oferece uma resposta: todas as escolhas possíveis se realizariam em universos paralelos, libertando-nos das restrições deterministas de um único universo. Mas isso também traz uma angústia existencial: haveria inúmeras versões de nós vivendo as escolhas que não fizemos.
 
 ---
 
 # Conclusão
 
-O paradoxo do avô desafia nossa percepção intuitiva do tempo como um fluxo de mão única. Pensar sobre esse paradoxo é, por si só, uma forma modesta de libertar o nosso intelecto das amarras do tempo.
+O paradoxo do avô desafia nossa percepção intuitiva de que "o tempo flui em uma única direção, do passado para o futuro".
+
+Como Einstein teria dito, a distinção entre passado, presente e futuro é "apenas uma ilusão teimosamente persistente". Na linha de frente da física moderna, inclusive na teoria do universo-bloco, é influente a ideia de que todo o tempo já existe simultaneamente no contínuo do espaço-tempo.
+
+O debate sobre o paradoxo revela não só a possibilidade da viagem no tempo, mas também a beleza da estrutura lógica do universo e a fragilidade da consciência humana e do conceito de causalidade. Não sabemos se uma máquina do tempo será inventada. Ainda assim, pensar sobre o paradoxo pode ser uma pequena viagem no tempo, libertando nosso intelecto dos limites do tempo.

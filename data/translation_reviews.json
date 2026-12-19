@@ -33281,50 +33281,132 @@
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "sourceHash": "69864f86a4b4a88b6c416071e1108e793dce0a30d7c56dac2d1394685eebfdeb",
-      "translationHash": "72fa2e33b41a4049ef54067dc850b3ca9042738b34a9c48abf67490f667f9943",
+      "translationHash": "e078097d21a07a1e2c233ccfade6ac7384d9b532e8f61c5beac80246c39bb9d5",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/paradox-grandfather-paradox/review.json",
-      "evidenceHash": "9cb461d7ff0f57c22772e4f00b04198b300656ef5a1ecd05d7076caeef6477af"
+      "evidenceHash": "e70e56621086ff6d33ce59fccb6563eaf31be5213db1e5c7ac6608bb7857e03e",
+      "scopeIncomplete": true
     },
     "post/paradox-grandfather-paradox/index.hi.md": {
       "source": "post/paradox-grandfather-paradox/index.md",
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "sourceHash": "69864f86a4b4a88b6c416071e1108e793dce0a30d7c56dac2d1394685eebfdeb",
-      "translationHash": "0cc54e719add947b01ed8263811894f313a102812a47b981bcb7548bdbc348cd",
+      "translationHash": "2d8b36c7bba8564cbc0176f1753084f4406cd591db310a27861118147bfe1e33",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/paradox-grandfather-paradox/review.json",
-      "evidenceHash": "29ef188c64e74b7172a73a5b502bdfaf1aeeccde88e7d8610befc1e4fc45e64b"
+      "evidenceHash": "2b14847f88c4ee95355bf8ae31b93fdb023934c6fc56364ea1a38cff5617aec6",
+      "scopeIncomplete": true
     },
     "post/paradox-grandfather-paradox/index.id.md": {
       "source": "post/paradox-grandfather-paradox/index.md",
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "sourceHash": "69864f86a4b4a88b6c416071e1108e793dce0a30d7c56dac2d1394685eebfdeb",
-      "translationHash": "75e2fa338f857bd62e2e0dcd2a74a9f7224434c8c9cafbbe00be43493d0ea101",
+      "translationHash": "f97dacfcfeafb5703e882fa0ad6c7411721a94aeaff85b29bb28010d6b162a6e",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/paradox-grandfather-paradox/review.json",
-      "evidenceHash": "c14da984fabec77f91b6e4359acae097a77186bf81d233f52222213bc520f0c2"
+      "evidenceHash": "c114ffd7774cfe0a7868546549f0ae922d2f1e90b4b0696e06dca61c5a4a4c38",
+      "scopeIncomplete": true
     },
     "post/paradox-grandfather-paradox/index.pt.md": {
       "source": "post/paradox-grandfather-paradox/index.md",
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "sourceHash": "69864f86a4b4a88b6c416071e1108e793dce0a30d7c56dac2d1394685eebfdeb",
-      "translationHash": "9e105e237d1ce5357f2e3670fc17f06119b83ef1e464e2f829ac956519c36162",
+      "translationHash": "a2420b9385c824c28db4aec67cddba3701345099e2d84a7e8d5f1f9dc2aee893",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/paradox-grandfather-paradox/review.json",
-      "evidenceHash": "c6e1f68dfd6818d8a8c3d7a9b16f548f286d9aa5eb1ee5fb0dfdc94aace7a9c1"
+      "evidenceHash": "21176cfe32f4232fd70349e4b7e8c681e0dc031e2406fce556471bd38805bdba",
+      "scopeIncomplete": true
     },
     "post/paradox-grandfather-paradox/index.ru.md": {
       "source": "post/paradox-grandfather-paradox/index.md",
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "sourceHash": "69864f86a4b4a88b6c416071e1108e793dce0a30d7c56dac2d1394685eebfdeb",
-      "translationHash": "8175d3af0737c35f094ee862a00bed14b4a8d763769c473d839f810ede4cabcd",
+      "translationHash": "b378d38daacfaac802eb4f321cfe4b02a9e4ce0cd365d27e1099511366117dbf",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/paradox-grandfather-paradox/review.json",
-      "evidenceHash": "e2512b665de51d11b8d3fe6cdb2ac62edd2775028ff3f3527694a3ab4c77e062"
+      "evidenceHash": "213549e28d19952f4bd01e07e0618dc912c128d78c1bae039cd982b5faf74bd3",
+      "scopeIncomplete": true
+    },
+    "post/paradox-grandfather-paradox/index.de.md": {
+      "source": "post/paradox-grandfather-paradox/index.md",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "69864f86a4b4a88b6c416071e1108e793dce0a30d7c56dac2d1394685eebfdeb",
+      "translationHash": "178b428dca73eebcb797787b0839caad1afe6c6eab89ebea109c60e30acbe9db",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/paradox-grandfather-paradox/review.json",
+      "evidenceHash": "18f807516d3d1d4c81b603a58509465b8612defcb435af5495a769eb6ba635ca",
+      "scopeIncomplete": true
+    },
+    "post/paradox-grandfather-paradox/index.en.md": {
+      "source": "post/paradox-grandfather-paradox/index.md",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "69864f86a4b4a88b6c416071e1108e793dce0a30d7c56dac2d1394685eebfdeb",
+      "translationHash": "921743c7f629b5c2f98b817aa291289c556c34960cbf9c32d751ef604fa3750b",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/paradox-grandfather-paradox/review.json",
+      "evidenceHash": "7a11041719eab6293a466c25ea98c06b970d819a6f059f1b3a6e6c383b149041",
+      "scopeIncomplete": true
+    },
+    "post/paradox-grandfather-paradox/index.es.md": {
+      "source": "post/paradox-grandfather-paradox/index.md",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "69864f86a4b4a88b6c416071e1108e793dce0a30d7c56dac2d1394685eebfdeb",
+      "translationHash": "e8a088403a2d8740e6565a2ab9abdd8b43af92009cab7086f779dcb3f94cfb34",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/paradox-grandfather-paradox/review.json",
+      "evidenceHash": "ab6b6b7ac59a3f6640f5d932e8d57a64cfbcb1966fd7af111d1064e6dc8f5652",
+      "scopeIncomplete": true
+    },
+    "post/paradox-grandfather-paradox/index.fr.md": {
+      "source": "post/paradox-grandfather-paradox/index.md",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "69864f86a4b4a88b6c416071e1108e793dce0a30d7c56dac2d1394685eebfdeb",
+      "translationHash": "25e21cdace0b43305148ae02efb90c8043cb7756f0304b0b231c63d1facdb3fa",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/paradox-grandfather-paradox/review.json",
+      "evidenceHash": "f0c71aea6d4c78254fa90014d4edadd84061720a179276d4c33f4464500383cc",
+      "scopeIncomplete": true
+    },
+    "post/paradox-grandfather-paradox/index.ko.md": {
+      "source": "post/paradox-grandfather-paradox/index.md",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "69864f86a4b4a88b6c416071e1108e793dce0a30d7c56dac2d1394685eebfdeb",
+      "translationHash": "7c9ba72dcfaf0458aa91a5abd8bf00e2aacb606107be2b0d7f6f3050f891fb1e",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/paradox-grandfather-paradox/review.json",
+      "evidenceHash": "12dc944b1f135ed167a2f6a614584f9283f6857b92aa5680c0031c9a4ac8bf85",
+      "scopeIncomplete": true
+    },
+    "post/paradox-grandfather-paradox/index.zh-cn.md": {
+      "source": "post/paradox-grandfather-paradox/index.md",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "69864f86a4b4a88b6c416071e1108e793dce0a30d7c56dac2d1394685eebfdeb",
+      "translationHash": "5a121fd083624b8443aff7f9e9b90046df635b6a1c5a46af6bdfa539894e9ac6",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/paradox-grandfather-paradox/review.json",
+      "evidenceHash": "6b30324068792d911e80316e889dfae9e09722ef7611cb62947f0acc5ab96f16",
+      "scopeIncomplete": true
+    },
+    "post/paradox-grandfather-paradox/index.zh-tw.md": {
+      "source": "post/paradox-grandfather-paradox/index.md",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "69864f86a4b4a88b6c416071e1108e793dce0a30d7c56dac2d1394685eebfdeb",
+      "translationHash": "cbdc0b49f2b80310896f04beb509f3b9000ede66ee1f306f6548544f590644fa",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/paradox-grandfather-paradox/review.json",
+      "evidenceHash": "99a4d74e8077649a53e4d99a4f7ebba86eef28e7f5da2c9c2f226a834ac34172",
+      "scopeIncomplete": true
     }
   }
 }
