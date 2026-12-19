@@ -22,7 +22,7 @@ image: eyecatch.jpg
 
 ## Git 对象模型全貌
 
-Git 的核心（Core）只是一个简单的键值存储（Key-Value Store）。所有数据都以 SHA-1 哈希值（40 个字符的十六进制字符串）作为键，保存在 `.git/objects` 目录下。
+Git 在对象数据库中管理对象，并以对象 ID 作为索引。默认对象格式是 SHA-1（40 位十六进制数）；也支持 SHA-256（64 位），但目前两种格式的仓库不能互操作（[Git 哈希函数迁移说明](https://git-scm.com/docs/hash-function-transition)）。对象可以压缩后单独存放在 `.git/objects`，也可以合并到 packfile 中（[仓库布局](https://git-scm.com/docs/gitrepository-layout)）。下文的 40 位 ID 和路径示例均按默认 SHA-1 格式说明。
 
 Git 主要处理的数据对象有以下三种主要类型：
 
@@ -50,7 +50,7 @@ graph TD
 
 Blob 是“Binary Large Object”的缩写，在 Git 中是保存文件内容本身的单位。这里的重点是，**Blob 不包含文件名**。文件名和目录结构由后文将提到的 Tree 对象来管理。
 
-Blob 对象的键（SHA-1 哈希值）是根据文件内容本身以及大小等头部信息计算出来的。也就是说，即使是位于完全不同目录下的两个文件，只要内容完全相同，在 Git 内部就会被保存为一个 Blob 对象，从而节省磁盘空间。
+Blob 对象 ID 根据 `blob <大小>\0` 头部及其后的文件内容字节，使用仓库选定的哈希格式计算。在相同对象格式的仓库中，内容相同的文件即使路径不同，也可以共用一个 Blob。
 
 实际上，我们可以使用 Git 的底层命令（Plumbing 命令）来计算文件的 Blob 哈希值。
 
@@ -70,7 +70,7 @@ Tree 对象扮演着类似 UNIX 目录的角色。一个 Tree 包含多个条目
 
 - 文件模式（如可执行文件、普通文件、符号链接等）
 - 对象类型（blob 或 tree）
-- 对象的哈希值（SHA-1）
+- 对象 ID（使用仓库的哈希格式）
 - 文件名或目录名
 
 例如，某个项目根目录的 Tree 的内容可能如下所示：
@@ -106,22 +106,22 @@ committer John Doe <john@example.com> 1695628790 +0900
 Add hello.txt to the project
 ```
 
-如上所示，Commit 对象其实只是纯文本数据。这个文本数据本身的 SHA-1 哈希值被计算出来，就成了我们所熟悉的“提交哈希（commit hash）”。
+Commit 对象 ID 根据完整的序列化对象（包括头部和消息），使用仓库选定的哈希格式计算。下方 SHA-1 输出示例按默认格式说明。
 
-因为提交哈希不仅仅由修改内容计算得出，还包含了父哈希、创建时间、提交信息等所有信息，所以一旦尝试在事后篡改提交内容，哈希值就会改变。这是保证 Git 强大的数据完整性（Integrity）的机制。
+修改序列化后的 commit 内容通常会改变其对象 ID，父 commit 引用也会把这一变化传递到历史记录中。这有助于检测内容变化，但 Author 字段不能证明其中所写的人确实创建了该 commit。签名验证是另一套机制。
 
 ## 分支与 HEAD：仅仅是指针
 
 一旦理解了 Git 的内部架构，就能立刻明白 Git 最强大的功能——“分支（Branch）”为何如此轻量级。
 
-在 Git 中，分支只不过是**一个指向特定 Commit 对象的指针（文本文件）**而已。查看 `.git/refs/heads/main` 这个文件的内容，你会发现里面仅仅写着最新提交的哈希值（40 个字符的字符串）。
+Git 分支是一种指向 commit 的引用（ref）。如果以 loose ref 形式保存，`.git/refs/heads/main` 是写有 commit ID 的小型文本文件；引用也可以合并存入 `packed-refs`。SHA-1 仓库的 ID 为 40 位，SHA-256 仓库为 64 位（[仓库布局](https://git-scm.com/docs/gitrepository-layout)）。
 
 ```bash
 $ cat .git/refs/heads/main
 a3c2f1e809b4d5a92c30b2c14078970e28f307f9
 ```
 
-创建新分支（`git branch feature`）的操作，仅仅是在 `.git/refs/heads/feature` 创建一个包含这 40 个字符字符串的新文件而已。根本不需要复制整个文件系统，因此一瞬间就能完成。
+创建分支（`git branch feature`）会建立一个指向当前 commit 的小型引用。它不会复制整个工作树；引用可单独保存，也可放入 `packed-refs`。
 
 而记录当前正在工作的分支的，就是 `HEAD`。`.git/HEAD` 文件中记录了指向当前检出（checkout）分支的引用。
 

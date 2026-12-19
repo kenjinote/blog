@@ -22,7 +22,7 @@ Unterstützt wird dieses "Snapshot"-Konzept durch das Git-Objektmodell, das wir 
 
 ## Ein Überblick über das Git-Objektmodell
 
-Im Kern ist Git lediglich ein Key-Value-Store. Alle Daten werden unter dem Verzeichnis `.git/objects` gespeichert, mit einem SHA-1-Hash (einem 40-stelligen hexadezimalen String) als Schlüssel.
+Git verwaltet Objekte in einer Objektdatenbank, deren Schlüssel Objekt-IDs sind. Das Standardformat ist SHA-1 (40 Hexadezimalstellen); SHA-256 (64 Stellen) ist ebenfalls verfügbar, aber SHA-1- und SHA-256-Repositories sind derzeit nicht interoperabel ([Übergang der Hash-Funktion](https://git-scm.com/docs/hash-function-transition)). Objekte liegen einzeln komprimiert unter `.git/objects` oder gebündelt in Packdateien ([Repository-Layout](https://git-scm.com/docs/gitrepository-layout)). Die folgenden 40-stelligen IDs und Pfade setzen das Standardformat SHA-1 voraus.
 
 Es gibt drei Haupttypen von Datenobjekten, die Git hauptsächlich verarbeitet:
 
@@ -50,7 +50,7 @@ Das obige Diagramm zeigt die Beziehung zwischen zwei Commits. `Commit2` hat `Com
 
 Blob steht für "Binary Large Object" und ist in Git die Einheit zur Speicherung des eigentlichen Dateiinhalts. Der entscheidende Punkt hierbei ist, dass **Blobs keine Dateinamen haben**. Dateinamen und Verzeichnisstrukturen werden durch Tree-Objekte verwaltet, die wir später besprechen werden.
 
-Der Schlüssel eines Blob-Objekts (SHA-1-Hash) wird aus dem Dateiinhalt selbst und Header-Informationen wie der Größe berechnet. Das bedeutet, dass selbst wenn sich zwei Dateien in völlig unterschiedlichen Verzeichnissen befinden, sie in Git intern als ein einziges Blob-Objekt gespeichert werden, solange ihr Inhalt exakt gleich ist, was Speicherplatz spart.
+Die Blob-Objekt-ID wird aus dem Header `blob <Größe>\0` und den Bytes des Datei-Inhalts mit dem Hashformat des Repositorys berechnet. Im selben Objektformat können Dateien mit identischem Inhalt unabhängig vom Pfad dasselbe Blob-Objekt verwenden.
 
 Tatsächlich können Sie mit den Low-Level-Befehlen von Git (Plumbing-Befehle) den Blob-Hash aus einer Datei berechnen.
 
@@ -70,7 +70,7 @@ Ein Tree-Objekt spielt eine ähnliche Rolle wie ein UNIX-Verzeichnis. Ein einzel
 
 - Dateimodus (ob es sich um eine ausführbare Datei, eine reguläre Datei, einen symbolischen Link usw. handelt)
 - Objekttyp (blob oder tree)
-- Objekt-Hash-Wert (SHA-1)
+- Objekt-ID (im Hashformat des Repositorys)
 - Dateiname oder Verzeichnisname
 
 Zum Beispiel könnte der Inhalt des Stamm-Trees eines Projekts so aussehen:
@@ -106,22 +106,22 @@ committer John Doe <john@example.com> 1695628790 +0900
 Add hello.txt to the project
 ```
 
-Wie Sie sehen können, ist ein Commit-Objekt nur Textdaten. Der SHA-1-Hash dieser Textdaten selbst wird berechnet und dieser wird zum bekannten "Commit-Hash".
+Die ID eines Commit-Objekts wird aus dem vollständig serialisierten Objekt einschließlich Headern und Nachricht mit dem gewählten Hashformat des Repositorys berechnet. Das folgende SHA-1-Beispiel setzt das Standardformat voraus.
 
-Da der Commit-Hash aus allen Informationen berechnet wird – nicht nur aus den Änderungen, sondern auch aus dem Hash des Elternteils, der Erstellungszeit, der Nachricht usw. –, ändert sich der Hash-Wert, wenn Sie später versuchen, den Inhalt des Commits zu ändern. Dies ist der Mechanismus, der die starke Datenintegrität von Git garantiert.
+Eine Änderung am serialisierten Commit-Inhalt ändert normalerweise auch seine Objekt-ID; Elternverweise tragen diese Änderung durch die Historie weiter. Das hilft, Inhaltsänderungen zu erkennen, beweist aber nicht, dass die im Author-Feld genannte Person den Commit erstellt hat. Signaturprüfungen sind ein eigener Mechanismus.
 
 ## Branches und HEAD: Nur Zeiger
 
 Wenn man die interne Architektur von Git verstanden hat, wird sofort klar, warum "Branches", Gits mächtigstes Feature, so leichtgewichtig sind.
 
-Ein Branch in Git ist nichts anderes als ein **Zeiger (eine Textdatei), der auf ein bestimmtes Commit-Objekt zeigt**. Wenn Sie in die Datei `.git/refs/heads/main` schauen, sehen Sie, dass sie lediglich den neuesten Commit-Hash (einen 40-stelligen String) enthält.
+Ein Git-Branch ist eine Referenz (Ref), die auf einen Commit zeigt. Als lose Referenz gespeichert ist `.git/refs/heads/main` eine kleine Textdatei mit der Commit-ID; Referenzen können auch in `packed-refs` gebündelt werden. IDs haben in SHA-1-Repositories 40 und in SHA-256-Repositories 64 Stellen ([Repository-Layout](https://git-scm.com/docs/gitrepository-layout)).
 
 ```bash
 $ cat .git/refs/heads/main
 a3c2f1e809b4d5a92c30b2c14078970e28f307f9
 ```
 
-Der Vorgang des Erstellens eines neuen Branches (`git branch feature`) besteht einfach darin, eine neue Datei unter `.git/refs/heads/feature` zu erstellen, die diesen 40-stelligen String enthält. Da es absolut nicht nötig ist, das gesamte Dateisystem zu kopieren, ist dies sofort abgeschlossen.
+Beim Erstellen eines Branches (`git branch feature`) wird eine kleine Referenz angelegt, die auf den aktuellen Commit zeigt. Der Arbeitsbaum wird nicht kopiert; die Referenz kann lose oder in `packed-refs` gespeichert sein.
 
 Und der `HEAD` zeichnet auf, an welchem Branch Sie gerade arbeiten. Die Datei `.git/HEAD` enthält eine Referenz auf den aktuell ausgecheckten Branch.
 

@@ -35217,6 +35217,138 @@
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/agatha-christie-detective-fiction-misdirection-narrative-art/review.json",
       "evidenceHash": "d0a1f311175c562746cbf2f3bc6d0cbcc560a679a244a2acc460f924c425a61e"
+    },
+    "post/git-internal-architecture/index.ar.md": {
+      "source": "post/git-internal-architecture/index.md",
+      "sourceHash": "bc8136cf8cb5726544a91a761e27d6ee152089d5495a63abc1505aa817c577a0",
+      "translationHash": "cf196d957336ed4c9184d4d2e76a697d95503d96f00f09a78c440627baa62867",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/git-internal-architecture/review.json",
+      "evidenceHash": "6c02a7885c5e11c3fde363bc42eb05f02d37f9a410c7dd15dadc06d917432e62",
+      "scopeIncomplete": true
+    },
+    "post/git-internal-architecture/index.de.md": {
+      "source": "post/git-internal-architecture/index.md",
+      "sourceHash": "bc8136cf8cb5726544a91a761e27d6ee152089d5495a63abc1505aa817c577a0",
+      "translationHash": "928f9c6e3b4b3afbccdf56e2956c3cddc67eb5a1f7f4a886b9cca45d355c1355",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/git-internal-architecture/review.json",
+      "evidenceHash": "cfb3a24c6ceaffa392468c50b496da388a46ca08e6e39267714a6fdf7092fe5e",
+      "scopeIncomplete": true
+    },
+    "post/git-internal-architecture/index.en.md": {
+      "source": "post/git-internal-architecture/index.md",
+      "sourceHash": "bc8136cf8cb5726544a91a761e27d6ee152089d5495a63abc1505aa817c577a0",
+      "translationHash": "0e714624bbc5ea0b7b43314724bafcf6b2eb014c3301b7ec993d00206dd163f9",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/git-internal-architecture/review.json",
+      "evidenceHash": "444ee33eff5af0257e8a534eb5b9156d633f23323beecc97918be5341e7f3ffa",
+      "scopeIncomplete": true
+    },
+    "post/git-internal-architecture/index.es.md": {
+      "source": "post/git-internal-architecture/index.md",
+      "sourceHash": "bc8136cf8cb5726544a91a761e27d6ee152089d5495a63abc1505aa817c577a0",
+      "translationHash": "005d21ba03bbf337b47a212d0897c0d20560f6a38c9ecdfeb6f41b45b4b8e7cd",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/git-internal-architecture/review.json",
+      "evidenceHash": "6241351f03cb344337be247cc255735a82318a076d1bb66ef4caf64d4a842074",
+      "scopeIncomplete": true
+    },
+    "post/git-internal-architecture/index.fr.md": {
+      "source": "post/git-internal-architecture/index.md",
+      "sourceHash": "bc8136cf8cb5726544a91a761e27d6ee152089d5495a63abc1505aa817c577a0",
+      "translationHash": "8d6b8ee20fd039ab72f1f1d5e9bb417a96f3708feffe30c50666126fda86acbe",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/git-internal-architecture/review.json",
+      "evidenceHash": "f510a297e181f2dc3b5786587a99f806b22f43c6f4750c7e6da5f7adbc4f52dd",
+      "scopeIncomplete": true
+    },
+    "post/git-internal-architecture/index.hi.md": {
+      "source": "post/git-internal-architecture/index.md",
+      "sourceHash": "bc8136cf8cb5726544a91a761e27d6ee152089d5495a63abc1505aa817c577a0",
+      "translationHash": "bf966fd7701a24e7b42574649279b94b361604e1933bd8e3fe138f9df48df69f",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/git-internal-architecture/review.json",
+      "evidenceHash": "09a071a352832e6d071434f95bc9e45b4ad280c39be2281dc14de40134cc8e0f",
+      "scopeIncomplete": true
+    },
+    "post/git-internal-architecture/index.id.md": {
+      "source": "post/git-internal-architecture/index.md",
+      "sourceHash": "bc8136cf8cb5726544a91a761e27d6ee152089d5495a63abc1505aa817c577a0",
+      "translationHash": "95f7cc98429f63f80f57193dd7d8ddb80fde684187baa69f6515ff944ae97107",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/git-internal-architecture/review.json",
+      "evidenceHash": "6ac8810f1e57559f0bfffc6733ca99ff80b1b66da51b5f7f8beb5c1c12874567",
+      "scopeIncomplete": true
+    },
+    "post/git-internal-architecture/index.ko.md": {
+      "source": "post/git-internal-architecture/index.md",
+      "sourceHash": "bc8136cf8cb5726544a91a761e27d6ee152089d5495a63abc1505aa817c577a0",
+      "translationHash": "75d1b7855b0ebb3fa8e7e5080f6fe09377973bed2f9d6c060bc907b85e632cb2",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/git-internal-architecture/review.json",
+      "evidenceHash": "2a15115f81c6a5b088ff8a7ae8fdee5e05d79a1be365d6c82914ed251b587d96",
+      "scopeIncomplete": true
+    },
+    "post/git-internal-architecture/index.pt.md": {
+      "source": "post/git-internal-architecture/index.md",
+      "sourceHash": "bc8136cf8cb5726544a91a761e27d6ee152089d5495a63abc1505aa817c577a0",
+      "translationHash": "1229a3e69527bc561098abf9ed2846d131e797d72d4ab66a758d7e424e07b892",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/git-internal-architecture/review.json",
+      "evidenceHash": "163feb0641826a36c9e4cb2a119a94b254c17faf38200c045bfb3960280cecf8",
+      "scopeIncomplete": true
+    },
+    "post/git-internal-architecture/index.ru.md": {
+      "source": "post/git-internal-architecture/index.md",
+      "sourceHash": "bc8136cf8cb5726544a91a761e27d6ee152089d5495a63abc1505aa817c577a0",
+      "translationHash": "99a191a00c19ae5d4d40997e1b70d719b51728f36fbac50fdc700449f515e866",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/git-internal-architecture/review.json",
+      "evidenceHash": "916d03b968cad2211d5745a88b528d955385793844c246cb7867acbfe289b3c7",
+      "scopeIncomplete": true
+    },
+    "post/git-internal-architecture/index.zh-cn.md": {
+      "source": "post/git-internal-architecture/index.md",
+      "sourceHash": "bc8136cf8cb5726544a91a761e27d6ee152089d5495a63abc1505aa817c577a0",
+      "translationHash": "f91ddd05d996870a651c6e9391407a74f4f499e7c9bd8e9104ec3626188e855b",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/git-internal-architecture/review.json",
+      "evidenceHash": "52114b2e06c4ed34e559b87dff564f5c1ed23254edbee55f3bac555d8d9b32d0",
+      "scopeIncomplete": true
+    },
+    "post/git-internal-architecture/index.zh-tw.md": {
+      "source": "post/git-internal-architecture/index.md",
+      "sourceHash": "bc8136cf8cb5726544a91a761e27d6ee152089d5495a63abc1505aa817c577a0",
+      "translationHash": "5c91b1f9399c8df27bec33f55f2dd27e43f2a5d813624a158787f593237998d1",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/git-internal-architecture/review.json",
+      "evidenceHash": "06df3cd8ba9f589f889a3a7bc58477d5d0ca0c251d34179ff5fa50a510d138ea",
+      "scopeIncomplete": true
     }
   }
 }

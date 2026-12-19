@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "article": "post/git-internal-architecture",
+  "updatedAt": "2026-12-19",
+  "reviewer": "Codex (AI)",
+  "status": "partial_review_scope_incomplete",
+  "source": {
+    "file": "post/git-internal-architecture/index.md",
+    "hash": "bc8136cf8cb5726544a91a761e27d6ee152089d5495a63abc1505aa817c577a0",
+    "editions": 1
+  },
+  "reviewedScope": "Corrected and compared only the passages on object database formats and storage, Blob/Tree/Commit object IDs, integrity claims, and branch references in the Japanese source and all 12 existing translations.",
+  "translations": {
+    "ar": {
+      "file": "post/git-internal-architecture/index.ar.md",
+      "hash": "cf196d957336ed4c9184d4d2e76a697d95503d96f00f09a78c440627baa62867",
+      "status": "partial_scope_reviewed"
+    },
+    "de": {
+      "file": "post/git-internal-architecture/index.de.md",
+      "hash": "928f9c6e3b4b3afbccdf56e2956c3cddc67eb5a1f7f4a886b9cca45d355c1355",
+      "status": "partial_scope_reviewed"
+    },
+    "en": {
+      "file": "post/git-internal-architecture/index.en.md",
+      "hash": "0e714624bbc5ea0b7b43314724bafcf6b2eb014c3301b7ec993d00206dd163f9",
+      "status": "partial_scope_reviewed"
+    },
+    "es": {
+      "file": "post/git-internal-architecture/index.es.md",
+      "hash": "005d21ba03bbf337b47a212d0897c0d20560f6a38c9ecdfeb6f41b45b4b8e7cd",
+      "status": "partial_scope_reviewed"
+    },
+    "fr": {
+      "file": "post/git-internal-architecture/index.fr.md",
+      "hash": "8d6b8ee20fd039ab72f1f1d5e9bb417a96f3708feffe30c50666126fda86acbe",
+      "status": "partial_scope_reviewed"
+    },
+    "hi": {
+      "file": "post/git-internal-architecture/index.hi.md",
+      "hash": "bf966fd7701a24e7b42574649279b94b361604e1933bd8e3fe138f9df48df69f",
+      "status": "partial_scope_reviewed"
+    },
+    "id": {
+      "file": "post/git-internal-architecture/index.id.md",
+      "hash": "95f7cc98429f63f80f57193dd7d8ddb80fde684187baa69f6515ff944ae97107",
+      "status": "partial_scope_reviewed"
+    },
+    "ko": {
+      "file": "post/git-internal-architecture/index.ko.md",
+      "hash": "75d1b7855b0ebb3fa8e7e5080f6fe09377973bed2f9d6c060bc907b85e632cb2",
+      "status": "partial_scope_reviewed"
+    },
+    "pt": {
+      "file": "post/git-internal-architecture/index.pt.md",
+      "hash": "1229a3e69527bc561098abf9ed2846d131e797d72d4ab66a758d7e424e07b892",
+      "status": "partial_scope_reviewed"
+    },
+    "ru": {
+      "file": "post/git-internal-architecture/index.ru.md",
+      "hash": "99a191a00c19ae5d4d40997e1b70d719b51728f36fbac50fdc700449f515e866",
+      "status": "partial_scope_reviewed"
+    },
+    "zh-cn": {
+      "file": "post/git-internal-architecture/index.zh-cn.md",
+      "hash": "f91ddd05d996870a651c6e9391407a74f4f499e7c9bd8e9104ec3626188e855b",
+      "status": "partial_scope_reviewed"
+    },
+    "zh-tw": {
+      "file": "post/git-internal-architecture/index.zh-tw.md",
+      "hash": "5c91b1f9399c8df27bec33f55f2dd27e43f2a5d813624a158787f593237998d1",
+      "status": "partial_scope_reviewed"
+    }
+  },
+  "findings": [
+    "All reviewed editions now distinguish the default SHA-1 format from optional SHA-256, describe loose objects and packfiles, qualify object-ID and branch-ref examples, and avoid treating the Author field as identity proof.",
+    "Official Git hash-function transition and repository-layout references were added to each edition.",
+    "Full article proofreading, all unreviewed sections, comprehensive code review/execution, remaining link checks, rendered/public-page checks, and native-language sign-off remain outstanding."
+  ],
+  "reviewerLimitations": [
+    "AI-only review; no native-speaker sign-off.",
+    "The recorded scope is deliberately partial and does not establish article-wide translation quality.",
+    "Examples were not executed; no rendered or deployed-page inspection was performed."
+  ]
+}
