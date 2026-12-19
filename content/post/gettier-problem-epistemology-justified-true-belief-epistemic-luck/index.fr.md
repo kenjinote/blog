@@ -77,7 +77,17 @@ Selon cette analyse, la vérité de la croyance dépend d’une coïncidence et 
 
 ---
 
-### La proposition anti-chance de Duncan Pritchard
+### 3.4 Internalisme et externalisme
+
+L’<strong>internalisme</strong> et l’<strong>externalisme</strong> regroupent plusieurs conceptions de ce qui compte pour la justification et la connaissance ; ce ne sont pas deux doctrines uniques. Certaines versions internalistes exigent que les raisons ou les preuves pertinentes soient accessibles au sujet par la réflexion ou la raison. Certaines versions externalistes admettent que des facteurs tels que la fiabilité du processus de formation d’une croyance comptent, même si le sujet ne peut pas les reconnaître entièrement par réflexion.
+
+Cette distinction ne découle pas du seul problème de Gettier, et chaque famille comprend plusieurs variantes. [Présentation des distinctions entre internalisme et externalisme](https://academic.oup.com/edited-volume/28233/chapter-abstract/213291819)
+
+### 3.5 L’approche Knowledge First de Timothy Williamson
+
+Dans *Knowledge and Its Limits* (2000), Timothy Williamson propose un autre point de départ explicatif : la connaissance n’est pas analysée comme une combinaison de croyance, de vérité et de justification ; elle est elle-même fondamentale en épistémologie. La connaissance est aussi factive : si une personne sait une proposition, celle-ci doit être vraie. La croyance et la justification sont comprises à partir de ce point de départ. Knowledge First est une alternative influente, pas une solution universellement admise au problème de Gettier. [La présentation de Knowledge First par Williamson](https://academic.oup.com/book/12538/chapter-abstract/162294855)
+
+### 3.6 La proposition anti-chance de Duncan Pritchard
 
 Duncan Pritchard défend une approche anti-chance selon laquelle la connaissance exige la <strong>sûreté (safety)</strong>. En gros, dans des situations possibles proches où une personne forme la même croyance de manière similaire, celle-ci ne serait pas facilement fausse. Cela diffère de la condition de <strong>sensibilité</strong> de Nozick, qui demande si la personne aurait cessé de croire $P$ dans le cas où $P$ serait fausse.
 

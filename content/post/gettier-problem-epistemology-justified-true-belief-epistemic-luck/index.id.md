@@ -75,11 +75,15 @@ Menurut diagnosis ini, kebenaran keyakinan bergantung pada kebetulan dan terlepa
 
 ---
 
-### 3.4 Pendekatan Knowledge First dari Timothy Williamson
+### 3.4 Internalisme dan Eksternalisme
 
-Setelah perdebatan tanpa henti selama puluhan tahun, filsuf Oxford Timothy Williamson melalui bukunya *Knowledge and Its Limits* (2000) mengembangkan pendekatan Knowledge First: <strong>Knowledge First</strong>. Bagi Williamson, pengetahuan menjadi dasar penjelasan, bukan gabungan keyakinan, kebenaran, dan justifikasi. Mengetahui adalah keadaan mental faktif: yang diketahui hanya hal yang benar. Keyakinan dan justifikasi dijelaskan dengan bertolak dari pengetahuan, bukan sebaliknya.
+<strong>Internalisme</strong> dan <strong>eksternalisme</strong> adalah keluarga pandangan tentang faktor yang penting bagi justifikasi dan pengetahuan, bukan dua doktrin tunggal. Sebagian pandangan internalis mensyaratkan agar alasan atau bukti yang relevan bagi justifikasi dapat diakses oleh subjek melalui refleksi atau penalaran. Sebagian pandangan eksternalis mengizinkan faktor seperti keandalan proses pembentukan keyakinan ikut menentukan, meskipun subjek tidak sepenuhnya menyadarinya lewat refleksi. Perbedaan ini tidak muncul hanya karena masalah Gettier, dan masing-masing keluarga memiliki beragam versi. [Pengantar perbedaan internalisme dan eksternalisme](https://academic.oup.com/edited-volume/28233/chapter-abstract/213291819)
 
-### Usulan Anti-Keberuntungan Duncan Pritchard
+### 3.5 Pendekatan Knowledge First dari Timothy Williamson
+
+Setelah perdebatan tanpa henti selama puluhan tahun, filsuf Oxford Timothy Williamson melalui bukunya *Knowledge and Its Limits* (2000) mengembangkan pendekatan Knowledge First: <strong>Knowledge First</strong>. Bagi Williamson, pengetahuan menjadi dasar penjelasan, bukan gabungan keyakinan, kebenaran, dan justifikasi. Mengetahui adalah keadaan mental faktif: yang diketahui hanya hal yang benar. Keyakinan dan justifikasi dijelaskan dengan bertolak dari pengetahuan, bukan sebaliknya. [Uraian Williamson tentang Knowledge First](https://academic.oup.com/book/12538/chapter-abstract/162294855)
+
+### 3.6 Usulan Anti-Keberuntungan Duncan Pritchard
 
 Duncan Pritchard membela pendekatan anti-keberuntungan yang menyatakan bahwa pengetahuan mensyaratkan <strong>keamanan (safety)</strong>. Secara garis besar, dalam kemungkinan-kemungkinan terdekat ketika seseorang membentuk keyakinan yang sama dengan cara serupa, keyakinan itu tidak mudah menjadi keliru. Ini berbeda dari syarat <strong>sensitivitas</strong> Nozick, yang menanyakan apakah orang tersebut tidak akan mempercayai $P$ jika $P$ ternyata salah.
 

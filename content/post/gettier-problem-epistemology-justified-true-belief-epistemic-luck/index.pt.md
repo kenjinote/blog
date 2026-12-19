@@ -75,7 +75,15 @@ Segundo esse diagnóstico, a verdade da crença depende de uma coincidência e s
 
 ---
 
-### A proposta anti-sorte de Duncan Pritchard
+### 3.4 Internalismo e externalismo
+
+O <strong>internalismo</strong> e o <strong>externalismo</strong> são famílias de posições sobre o que importa para a justificação e o conhecimento, não duas doutrinas únicas. Algumas versões internalistas exigem que as razões ou evidências relevantes para a justificação sejam acessíveis ao sujeito por reflexão ou razão. Algumas versões externalistas permitem que fatores como a confiabilidade do processo de formação da crença sejam relevantes, mesmo que o sujeito não consiga reconhecê-los plenamente por reflexão. A distinção não surgiu apenas do problema de Gettier, e cada família inclui versões diferentes. [Panorama das distinções entre internalismo e externalismo](https://academic.oup.com/edited-volume/28233/chapter-abstract/213291819)
+
+### 3.5 A abordagem Knowledge First de Timothy Williamson
+
+Em *Knowledge and Its Limits* (2000), Timothy Williamson propõe um ponto de partida explicativo alternativo: o conhecimento não é analisado como uma combinação de crença, verdade e justificação; o próprio conhecimento é tratado como fundamental na epistemologia. O conhecimento também é factivo: se alguém sabe uma proposição, ela deve ser verdadeira. Crença e justificação são compreendidas a partir desse ponto de partida. Knowledge First é uma alternativa influente, não uma solução universalmente aceita para o problema de Gettier. [A apresentação de Knowledge First por Williamson](https://academic.oup.com/book/12538/chapter-abstract/162294855)
+
+### 3.6 A proposta anti-sorte de Duncan Pritchard
 
 Duncan Pritchard defende uma abordagem anti-sorte segundo a qual o conhecimento exige <strong>segurança epistêmica (safety)</strong>. Em termos aproximados, em situações possíveis próximas nas quais uma pessoa forma a mesma crença de modo semelhante, essa crença não seria facilmente falsa. Isso difere da condição de <strong>sensibilidade</strong> de Nozick, que pergunta se a pessoa deixaria de acreditar em $P$ caso $P$ fosse falsa.
 

@@ -280,7 +280,17 @@ Thus, on Nozick’s account, you can know that you have hands and know that havi
 
 ---
 
-### 3.4 Duncan Pritchard’s Anti-Luck Proposal
+### 3.4 Internalism and Externalism
+
+<strong>Internalism</strong> and <strong>externalism</strong> are families of views about what matters to justification and knowledge, not two single doctrines. Some internalist views require the reasons or evidence relevant to justification to be accessible to the subject through reflection or reason. Some externalist views allow factors such as the reliability of a belief-forming process to matter, even when the subject cannot fully recognize those factors by reflection.
+
+The distinction was not created by the Gettier problem, and each family contains different versions. [An overview of internalist and externalist distinctions](https://academic.oup.com/edited-volume/28233/chapter-abstract/213291819)
+
+### 3.5 Timothy Williamson’s Knowledge First Approach
+
+In *Knowledge and Its Limits* (2000), Timothy Williamson proposes an alternative explanatory starting point: knowledge is not analyzed as a combination of belief, truth, and justification; instead, knowledge itself is treated as fundamental in epistemology. Knowledge is also factive: if someone knows a proposition, it must be true. Belief and justification are understood from this starting point. Knowledge First is an influential alternative, not a universally accepted solution to the Gettier problem. [Williamson’s account of Knowledge First](https://academic.oup.com/book/12538/chapter-abstract/162294855)
+
+### 3.6 Duncan Pritchard’s Anti-Luck Proposal
 
 Duncan Pritchard defends an anti-luck view on which knowledge requires <strong>safety</strong>. Roughly, in nearby possible situations where a person forms the same belief in a similar way, that belief would not easily be false. This differs from Nozick’s <strong>sensitivity</strong> condition, which asks whether the person would refrain from believing $P$ if $P$ were false.
 

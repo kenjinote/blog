@@ -78,7 +78,17 @@ Según este diagnóstico, la verdad de la creencia depende de una coincidencia y
 
 ---
 
-### La propuesta anti-suerte de Duncan Pritchard
+### 3.4 Internalismo y externalismo
+
+El <strong>internalismo</strong> y el <strong>externalismo</strong> son familias de posturas sobre qué factores importan para la justificación y el conocimiento, no dos doctrinas únicas. Algunas versiones internalistas exigen que las razones o pruebas pertinentes sean accesibles al sujeto mediante la reflexión o la razón. Algunas versiones externalistas permiten que cuenten factores como la fiabilidad del proceso que forma una creencia, aunque el sujeto no pueda reconocerlos plenamente mediante la reflexión.
+
+La distinción no nació únicamente del problema de Gettier y cada familia incluye distintas versiones. [Panorama de las distinciones entre internalismo y externalismo](https://academic.oup.com/edited-volume/28233/chapter-abstract/213291819)
+
+### 3.5 El enfoque Knowledge First de Timothy Williamson
+
+En *Knowledge and Its Limits* (2000), Timothy Williamson propone un punto de partida explicativo alternativo: el conocimiento no se analiza como una combinación de creencia, verdad y justificación; el propio conocimiento se considera fundamental en epistemología. Además, el conocimiento es fáctico: si alguien sabe una proposición, esta debe ser verdadera. La creencia y la justificación se entienden desde ese punto de partida. Knowledge First es una alternativa influyente, no una solución universalmente aceptada al problema de Gettier. [La exposición de Williamson sobre Knowledge First](https://academic.oup.com/book/12538/chapter-abstract/162294855)
+
+### 3.6 La propuesta anti-suerte de Duncan Pritchard
 
 Duncan Pritchard defiende una perspectiva anti-suerte según la cual el conocimiento requiere <strong>seguridad epistémica (safety)</strong>. En términos aproximados, en situaciones posibles cercanas donde una persona forma la misma creencia de manera similar, esa creencia no resultaría fácilmente falsa. Esto difiere de la condición de <strong>sensibilidad</strong> de Nozick, que pregunta si la persona dejaría de creer $P$ en caso de que $P$ fuera falsa.
 

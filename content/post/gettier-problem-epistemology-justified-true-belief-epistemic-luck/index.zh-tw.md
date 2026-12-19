@@ -104,21 +104,21 @@ flowchart TD
 
 ---
 
-### 3.4 內在主義與外在主義的世紀大分裂
+### 3.4 內在主義與外在主義
 
 內在主義與外在主義是認識論中的兩類立場，兩者的分歧並非由蓋梯爾問題單獨造成：
 - <strong>內在主義（Internalism）</strong>：部分版本要求證成理由能從主體的反省或理性觀點取得；
-- <strong>外在主義（Externalism）</strong>：部分版本允許證成或知識取決於主體未必能完全察覺的因素，例如信念形成過程是否可靠。以上只是簡要例子，不能涵蓋各立場的所有版本。
+- <strong>外在主義（Externalism）</strong>：部分版本允許證成或知識取決於主體未必能完全察覺的因素，例如信念形成過程是否可靠。以上只是簡要例子，不能涵蓋各立場的所有版本。[內在主義與外在主義區別概述](https://academic.oup.com/edited-volume/28233/chapter-abstract/213291819)
+
+### 3.5 威廉姆森的 Knowledge First 進路
+
+提摩西·威廉姆森在《知識及其極限》（*Knowledge and Its Limits*, 2000）中提出一種不同的解釋起點：不把知識分析為信念、真理與證成的組合，而將知識本身視為認識論的基礎概念。知識也具有事實性：若一個人知道某命題，該命題就必須為真。信念與證成則從這個起點來理解。Knowledge First 是一種有影響力的替代進路，但不是普遍接受的蓋梯爾問題解答。[威廉姆森對 Knowledge First 的說明](https://academic.oup.com/book/12538/chapter-abstract/162294855)
 
 ### 3.6 鄧肯·普里查德的反運氣方案
 
 鄧肯·普里查德主張一種反運氣進路，認為知識必須滿足<strong>安全性（Safety）</strong>。粗略地說，在主體以相似方式形成同一信念的相近可能情況中，該信念不應輕易為假。這不同於諾齊克的<strong>敏感性（Sensitivity）</strong>條件；後者問的是：如果 $P$ 為假，主體是否就不會相信 $P$。
 
 普里查德將安全性視為知識的<strong>必要條件，而非充分條件</strong>，因此並未將其當作知識的完整定義。哪些可能情況算「相近」仍有爭論。這是他提出的一種理論方案，並非公認的知識定義。[普里查德對溫和反運氣認識論的辯護](https://www.cambridge.org/core/books/abs/sensitivity-principle-in-epistemology/in-defence-of-modest-antiluck-epistemology/4BADF2C07E0A6B97E41C6C64F4952466)
-### 3.6 鄧肯·普里查德的『反運氣認識論（Anti-Luck Epistemology）』
-
-鄧肯·普里查德（Duncan Pritchard）的反運氣進路區分介入性運氣（如標準蓋梯爾案例）與環境性運氣（如假谷倉案例），並主張知識須避免相關的認知運氣。他的理論把認知能力（Ability）與反運氣條件（常以安全性 Safety 表述）都納入分析；這是其理論方案，並非所有認識論者共同接受的知識定義。安全性大意是：在相關的相近可能情況中，主體不會輕易形成同樣但為假的信念。
-
 ## 4. 德性認識論與知識的功能主義
 
 - <strong>索薩的德性認識論（Virtue Epistemology）</strong>：將知識比作射箭的「AAA模型」（Accurate 命中、Adroit 技藝精湛、Apt 適格）。知識是<strong>歸因於主體智識德性與能力的認知成功</strong>，此模型將知識解釋為能力促成的認知成功，是回應蓋梯爾案例的一種德性認識論思路。

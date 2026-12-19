@@ -75,7 +75,17 @@ Nach dieser Deutung beruht die Wahrheit der Überzeugung auf einem Zufall und is
 
 ---
 
-### Duncan Pritchards Anti-Luck-Ansatz
+### 3.4 Internalismus und Externalismus
+
+<strong>Internalismus</strong> und <strong>Externalismus</strong> sind Familien unterschiedlicher Ansätze dazu, was für Rechtfertigung und Wissen maßgeblich ist, keine zwei einheitlichen Lehrsätze. Einige internalistische Ansätze verlangen, dass die für eine Rechtfertigung relevanten Gründe oder Belege der Person durch Nachdenken oder Vernunft zugänglich sind. Einige externalistische Ansätze lassen Faktoren wie die Zuverlässigkeit eines Überzeugungsbildungsprozesses zählen, auch wenn die Person diese Faktoren nicht vollständig durch Selbstreflexion erfassen kann.
+
+Der Gegensatz entstand nicht allein durch das Gettier-Problem; beide Familien umfassen verschiedene Varianten. [Überblick zu internalistischen und externalistischen Unterscheidungen](https://academic.oup.com/edited-volume/28233/chapter-abstract/213291819)
+
+### 3.5 Knowledge First bei Timothy Williamson
+
+Timothy Williamson schlägt in *Knowledge and Its Limits* (2000) einen alternativen Erklärungsansatz vor: Wissen soll nicht aus Überzeugung, Wahrheit und Rechtfertigung zusammengesetzt werden; vielmehr ist Wissen selbst ein grundlegender Begriff der Erkenntnistheorie. Wissen ist zudem faktiv: Wer etwas weiß, kann sich nicht irren. Überzeugung und Rechtfertigung werden von diesem Ausgangspunkt aus verstanden. Knowledge First ist eine einflussreiche Alternative, aber keine allgemein anerkannte Lösung des Gettier-Problems. [Williamsons Darstellung von Knowledge First](https://academic.oup.com/book/12538/chapter-abstract/162294855)
+
+### 3.6 Duncan Pritchards Anti-Luck-Ansatz
 
 Duncan Pritchard verteidigt einen Anti-Luck-Ansatz, dem zufolge Wissen <strong>Sicherheit (Safety)</strong> voraussetzt. Vereinfacht gesagt: In nahen möglichen Situationen, in denen eine Person auf ähnliche Weise dieselbe Überzeugung bildet, wäre diese Überzeugung nicht leicht falsch. Das unterscheidet sich von Nozicks Bedingung der <strong>Sensitivität</strong>, die fragt, ob die Person $P$ nicht geglaubt hätte, falls $P$ falsch wäre.
 
