@@ -15,11 +15,11 @@ tags:
     - "android"
 ---
 
-## Introdução: o Google torna-se indispensável na vida moderna
+## Introdução: a evolução do Google
 
-O verbo “googlar” aparece há muito tempo em dicionários de vários países. É difícil falar da internet sem mencionar o Google. A empresa começou como [mecanismo de busca](/pt/p/how-search-engines-work/), expandiu-se para o Android, o sistema operacional de smartphones, e, mais recentemente, para a inteligência artificial (IA). Em cerca de um quarto de século, tornou-se uma das maiores empresas de tecnologia do mundo.
+O Google começou como um [projeto de busca na Web](/pt/p/how-search-engines-work/). Depois, expandiu-se para publicidade e produtos como Android, Google Maps e YouTube; mais recentemente, também trabalha com aprendizado de máquina e pesquisa em IA.
 
-Este artigo acompanha a evolução do Google: de um pequeno projeto dos estudantes Larry Page e Sergey Brin a uma empresa que adota a estratégia “AI first”, destacando sua história e os avanços técnicos que marcaram essa transformação.
+Este artigo acompanha a história do Google desde o projeto de pesquisa de Larry Page e Sergey Brin em Stanford até seus principais produtos, mudanças organizacionais e desenvolvimentos técnicos.
 
 ## 1. Da pesquisa em Stanford ao PageRank (1995–1998)
 
@@ -87,10 +87,10 @@ A OpenAI apresentou o ChatGPT como uma prévia de pesquisa em novembro de 2022; 
 
 O Google começou a disponibilizar AI Overviews na Busca nos Estados Unidos em 2024. Em 2025, anunciou a expansão com Gemini 2.0 e o modo experimental AI Mode. Esses recursos foram liberados em etapas, e a disponibilidade e os requisitos variam conforme a região e o período. A integração da IA generativa à busca e a concorrência entre fornecedores continuam mudando.
 
-## Conclusão: o Google e a próxima era tecnológica
+## Conclusão: Google e a próxima era da tecnologia
 
-Um projeto de [mecanismo de busca](/pt/p/how-search-engines-work/) iniciado numa garagem perto de Stanford tornou-se, em cerca de um quarto de século, uma enorme plataforma de IA. O Google não apenas organiza o conhecimento humano: também desenvolve sistemas que geram novos conteúdos.
+A história do Google vai da [busca na Web](/pt/p/how-search-engines-work/) e da publicidade a produtos como Android e YouTube, e depois ao trabalho com aprendizado de máquina e IA generativa. Sua trajetória reflete mudanças em áreas como busca, computação móvel e IA.
 
-Da revolução de busca do PageRank à publicidade digital do AdWords, da expansão móvel do Android à IA generativa possibilitada pelos Transformers, a história do Google acompanha de perto a evolução da tecnologia moderna.
+PageRank, Android e o artigo sobre Transformer representam etapas diferentes dessa história. A arquitetura Transformer influenciou pesquisas posteriores sobre IA generativa, mas esses avanços também se apoiam no trabalho de muitos pesquisadores e organizações.
 
-Hoje, o Google enfrenta concorrentes fortes, como Microsoft e OpenAI, na disputa pelo futuro da IA generativa. Conseguirá aproveitar a tecnologia que ajudou a inventar e liderar a próxima onda de inovação? A transformação do Google em uma empresa “AI first” ainda está em curso.
+A pesquisa em IA e os produtos de IA generativa continuam evoluindo. O rumo futuro do Google dependerá do trabalho que desenvolver daqui em diante.

@@ -15,11 +15,11 @@ tags:
     - "android"
 ---
 
-## Pendahuluan: Google menjadi bagian penting kehidupan modern
+## Pendahuluan: Perkembangan Google
 
-Kata kerja “googling” sudah lama masuk ke kamus di berbagai negara. Sulit membicarakan internet tanpa menyebut Google. Berawal sebagai [mesin pencari](/id/p/how-search-engines-work/), perusahaan ini berkembang ke Android, sistem operasi ponsel cerdas, dan belakangan kecerdasan buatan (AI). Dalam kira-kira seperempat abad, Google tumbuh menjadi salah satu perusahaan teknologi terbesar di dunia.
+Google bermula sebagai proyek [pencarian web](/id/p/how-search-engines-work/). Perusahaan kemudian memperluas bisnis ke iklan serta produk seperti Android, Google Maps, dan YouTube; belakangan Google juga mengerjakan machine learning dan riset AI.
 
-Artikel ini menelusuri perjalanan Google dari proyek kecil dua mahasiswa, Larry Page dan Sergey Brin, hingga menjadi perusahaan yang mengutamakan AI, serta membahas sejarah dan terobosan teknis di balik perubahan tersebut.
+Artikel ini menelusuri sejarah Google dari proyek riset Larry Page dan Sergey Brin di Stanford hingga produk utama, perubahan organisasi, dan perkembangan teknisnya.
 
 ## 1. Dari riset di Stanford ke PageRank (1995–1998)
 
@@ -87,10 +87,10 @@ OpenAI memperkenalkan ChatGPT sebagai pratinjau riset pada November 2022; sistem
 
 Google mulai meluncurkan AI Overviews di Search di Amerika Serikat pada 2024. Pada 2025, Google mengumumkan perluasannya dengan Gemini 2.0 dan AI Mode yang masih eksperimental. Fitur-fitur ini diluncurkan bertahap; ketersediaan dan persyaratannya berbeda menurut wilayah dan waktu. Integrasi AI generatif ke penelusuran dan persaingan antarpenyedia terus berubah.
 
-## Kesimpulan: Google menghadapi era teknologi berikutnya
+## Penutup: Google dan era teknologi berikutnya
 
-Proyek [mesin pencari](/id/p/how-search-engines-work/) yang bermula di sebuah garasi dekat Stanford telah berkembang menjadi platform AI raksasa dalam kira-kira seperempat abad. Google bukan hanya menata pengetahuan manusia, tetapi juga mengembangkan sistem yang menghasilkan keluaran baru.
+Sejarah Google berawal dari [pencarian web](/id/p/how-search-engines-work/) dan iklan, berkembang ke produk seperti Android dan YouTube, lalu mencakup machine learning dan AI generatif. Perjalanan ini mencerminkan beberapa perubahan teknologi, termasuk pencarian, komputasi seluler, dan AI.
 
-Dari terobosan PageRank dan iklan digital AdWords, melalui perluasan seluler dengan Android, hingga AI generatif yang dimungkinkan Transformer, sejarah Google mencerminkan perkembangan teknologi modern.
+PageRank, Android, dan makalah Transformer mewakili tahap yang berbeda dalam sejarah tersebut. Arsitektur Transformer memengaruhi riset AI generatif berikutnya, tetapi kemajuan itu juga dibangun dari karya banyak peneliti dan organisasi.
 
-Saat ini Google bersaing dengan pemain kuat seperti Microsoft dan OpenAI dalam menentukan masa depan AI generatif. Mampukah Google memanfaatkan teknologi yang ikut diciptakannya dan memimpin gelombang inovasi berikutnya? Perjalanan Google menuju perusahaan yang mengutamakan AI masih berlangsung.
+Riset AI dan produk AI generatif terus berkembang. Arah Google selanjutnya bergantung pada riset dan produk yang dikerjakannya nanti.

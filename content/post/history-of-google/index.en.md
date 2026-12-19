@@ -15,11 +15,11 @@ tags:
     - "android"
 ---
 
-## Introduction: Google Becomes Indispensable to Modern Life
+## Introduction: Google’s development
 
-The verb “to Google” has long appeared in dictionaries around the world. It is difficult to discuss the internet people use every day without mentioning Google. Starting as a [search engine](/en/p/how-search-engines-work/), the company expanded into Android, the operating system for smartphones, and, more recently, artificial intelligence (AI). In roughly a quarter of a century, Google grew into one of the world’s largest technology companies.
+Google began as a [web search project](/en/p/how-search-engines-work/). It later expanded into advertising and products such as Android, Google Maps, and YouTube, and more recently has worked on machine learning and AI research.
 
-This article traces how Google evolved from a small project by two students, Larry Page and Sergey Brin, into an AI-first company, and looks at the history and technical breakthroughs behind that change.
+This article traces Google’s history from Larry Page and Sergey Brin’s Stanford research project through major products, organizational changes, and technical developments.
 
 ## 1. From Stanford research to PageRank (1995–1998)
 
@@ -87,10 +87,10 @@ OpenAI introduced ChatGPT as a research preview in November 2022; the conversati
 
 Google began rolling out AI Overviews in Search in the United States in 2024. In 2025, it announced an expansion using Gemini 2.0 and the experimental AI Mode. These features rolled out in stages, with availability and eligibility varying by region and time. The integration of generative AI into search and competition among providers continue to change.
 
-## Conclusion: Google and the Next Technology Era
+## Conclusion: Google and the next technology era
 
-A [search-engine](/en/p/how-search-engines-work/) project that began in a Stanford-area garage has, over roughly a quarter of a century, grown into a vast AI platform. Google no longer only organizes human knowledge; it is also building systems that generate new outputs.
+Google’s history runs from [web search](/en/p/how-search-engines-work/) and advertising to products such as Android and YouTube, followed by work on machine learning and generative AI. Its development reflects several shifts in technology, including web search, mobile computing, and AI.
 
-From PageRank’s search breakthrough to digital advertising through AdWords, mobile expansion through Android, and the generative-AI era enabled by Transformers, Google’s story closely follows the development of modern technology.
+PageRank, Android, and the Transformer paper represent different parts of that history. The Transformer architecture has influenced later generative-AI research, but that progress builds on work by many researchers and organizations.
 
-Today, Google faces strong competitors, including Microsoft and OpenAI, in a contest over the future of generative AI. Can it build on the technology it helped invent and lead the next wave of innovation? Google’s effort to become an AI-first company is still unfolding.
+AI research and generative-AI products continue to change. Google’s future direction will depend on the work it pursues next.

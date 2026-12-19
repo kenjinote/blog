@@ -32740,133 +32740,133 @@
       "source": "post/history-of-google/index.md",
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
-      "sourceHash": "6fd1d148e775382037d983963fda69da9cc9266dac3ac8f23eded5afe66e6635",
-      "translationHash": "b76dfba546624d6784d6688df2e7003cb4da0b6c67f29575a4713454c4f8794b",
+      "sourceHash": "9166ba33b8998556118fd48fc7b05e5617c1eee6004cfca72da6c99ba32d63ea",
+      "translationHash": "06920f0e7ff7fc80f2b6d7cfa8cb35260a84b8e9ad8379ad07eed3a98d96b673",
       "reviewKind": "ai",
       "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/history-of-google/review.json",
-      "evidenceHash": "a981d2aab0f135befdc1f36295314a86e2ef1d5e5f8483b01252cd2356edfc57"
+      "evidenceHash": "2545ea86655cda007ff78d6f8e5b8ee3523f2d56a8264a821e783ac601f3b6a4"
     },
     "post/history-of-google/index.es.md": {
       "source": "post/history-of-google/index.md",
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
-      "sourceHash": "6fd1d148e775382037d983963fda69da9cc9266dac3ac8f23eded5afe66e6635",
-      "translationHash": "4c1474e982d291d65ffac4b05e696cf3d6d4da0698210f1000cfd84c3f7424fc",
+      "sourceHash": "9166ba33b8998556118fd48fc7b05e5617c1eee6004cfca72da6c99ba32d63ea",
+      "translationHash": "39b40aa5bc8559f6dd9520c60faf769040ecadcc9cb46de81319968ed98f934f",
       "reviewKind": "ai",
       "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/history-of-google/review.json",
-      "evidenceHash": "14f7614931328e0eddfff070d59c01a5ee6ea08da97914c0a0f24bddb4f2ed13"
+      "evidenceHash": "0dced3a9ad1a16724bd64f213ef82b22e880f19994fc76ac04de43e09d664d0d"
     },
     "post/history-of-google/index.fr.md": {
       "source": "post/history-of-google/index.md",
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
-      "sourceHash": "6fd1d148e775382037d983963fda69da9cc9266dac3ac8f23eded5afe66e6635",
-      "translationHash": "2fd71a0c760899aec9b92b2ace2b679fb128c387cc7e6de5b1a7e5990205e38f",
+      "sourceHash": "9166ba33b8998556118fd48fc7b05e5617c1eee6004cfca72da6c99ba32d63ea",
+      "translationHash": "0a598f5013ef19f99acac37f526108a5ecd1a31abe62b965a0e385e5265d66cd",
       "reviewKind": "ai",
       "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/history-of-google/review.json",
-      "evidenceHash": "ca60b70c62775d585d70a8157c8d62ba5ce5f533e93e3bf98b70ea5747f8401e"
+      "evidenceHash": "5bdfba600e185d94335dd2f12ee1d856d9a9a02f07684c855a30c3a692740268"
     },
     "post/history-of-google/index.de.md": {
       "source": "post/history-of-google/index.md",
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
-      "sourceHash": "6fd1d148e775382037d983963fda69da9cc9266dac3ac8f23eded5afe66e6635",
-      "translationHash": "f37fb5985d49b2387577ded87d0fbe86cd31f5e1401f3d98ce0bc5f913d95780",
+      "sourceHash": "9166ba33b8998556118fd48fc7b05e5617c1eee6004cfca72da6c99ba32d63ea",
+      "translationHash": "e909f12372a7d8d8e509138cda5931dcaffa5b945b434b16732d379443e051e9",
       "reviewKind": "ai",
       "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/history-of-google/review.json",
-      "evidenceHash": "8b502f2da34340cdb37df32f978621439bd08e010b40479d9347f3c484d8f68a"
+      "evidenceHash": "4b876af04e1670730b7ebd693b528f35af9ecfb976d347af902ffb967e629ca6"
     },
     "post/history-of-google/index.pt.md": {
       "source": "post/history-of-google/index.md",
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
-      "sourceHash": "6fd1d148e775382037d983963fda69da9cc9266dac3ac8f23eded5afe66e6635",
-      "translationHash": "2542511d9de9e8c696541c88e6a54190ffdfd28c52990b42c36321937e546237",
+      "sourceHash": "9166ba33b8998556118fd48fc7b05e5617c1eee6004cfca72da6c99ba32d63ea",
+      "translationHash": "8d2ed64b7016ae1b8d83c3a3ba539c5115beb136b07985927b960f6edf2f16f3",
       "reviewKind": "ai",
       "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/history-of-google/review.json",
-      "evidenceHash": "127d93ba792153f3a84af80e38df7c937acd28e979d8b60bf0a1817646ff67b8"
+      "evidenceHash": "15e77ab994cc38395b78691d287def04107fda16c8b874b64811bd1aa9208d42"
     },
     "post/history-of-google/index.ru.md": {
       "source": "post/history-of-google/index.md",
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
-      "sourceHash": "6fd1d148e775382037d983963fda69da9cc9266dac3ac8f23eded5afe66e6635",
-      "translationHash": "960888de2b33a77d64a8f5576c056090bfc33a35903996b7bfb6e896320b43f8",
+      "sourceHash": "9166ba33b8998556118fd48fc7b05e5617c1eee6004cfca72da6c99ba32d63ea",
+      "translationHash": "d2d8a5e49b1312e634c0392d4a9e29936f6d56dced964034606660e628330fef",
       "reviewKind": "ai",
       "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/history-of-google/review.json",
-      "evidenceHash": "88714bcd23ec88af2ffe492a97b927078d4c3a46947ff005c73f32372086e496"
+      "evidenceHash": "fc7f0d680bc8e067c9bef1ec5667c33de3786b28707fbc159fd517bbe2e9d542"
     },
     "post/history-of-google/index.id.md": {
       "source": "post/history-of-google/index.md",
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
-      "sourceHash": "6fd1d148e775382037d983963fda69da9cc9266dac3ac8f23eded5afe66e6635",
-      "translationHash": "cb32e3a3d848cc92529a07b64bdb27a7c696263e5caa0d477ab70b2ffe495e90",
+      "sourceHash": "9166ba33b8998556118fd48fc7b05e5617c1eee6004cfca72da6c99ba32d63ea",
+      "translationHash": "f4060e196c69b9acd57e26dcf94f6f01f623a84e8aac2578fdf2aa9f91d60e1b",
       "reviewKind": "ai",
       "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/history-of-google/review.json",
-      "evidenceHash": "7ff73934661487d991a99bec046ba7ec48fb68f107f8c3d4121dd5ead0b8eb8c"
+      "evidenceHash": "cd52e73d4caf6e497596fc9192ac349a997819b9570bd4cc9d642bf004457c1e"
     },
     "post/history-of-google/index.hi.md": {
       "source": "post/history-of-google/index.md",
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
-      "sourceHash": "6fd1d148e775382037d983963fda69da9cc9266dac3ac8f23eded5afe66e6635",
-      "translationHash": "89e29b45b337132269daac62dcd6d84d01a0c643c989c42aea8407d532d09e2d",
+      "sourceHash": "9166ba33b8998556118fd48fc7b05e5617c1eee6004cfca72da6c99ba32d63ea",
+      "translationHash": "80cb2a0c1a32c5730d769c61f1714c40cdf1896f7d9eb58df5bbf6f679787346",
       "reviewKind": "ai",
       "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/history-of-google/review.json",
-      "evidenceHash": "08c19760188680b87f987359c27d00d2e11a9ba7e9f362deab21135c74527ea9"
+      "evidenceHash": "77d9fe58767026b05c6ea80a9d4d74c85f18d57cb924b970b9e7280a83cf43b0"
     },
     "post/history-of-google/index.ar.md": {
       "source": "post/history-of-google/index.md",
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
-      "sourceHash": "6fd1d148e775382037d983963fda69da9cc9266dac3ac8f23eded5afe66e6635",
-      "translationHash": "5ab23625804fd404f73f712a43bf3d3fea6dc19e884bf2197f0323d8cbf9b8b9",
+      "sourceHash": "9166ba33b8998556118fd48fc7b05e5617c1eee6004cfca72da6c99ba32d63ea",
+      "translationHash": "bfcf6b13f951115c27c42b7f4169c7116650ea428a6fb818387f370692b68dfb",
       "reviewKind": "ai",
       "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/history-of-google/review.json",
-      "evidenceHash": "99b2d7aacd02353ce28777f94aa6c41d4149d483a1c59ee03ba76b1566628cab"
+      "evidenceHash": "61d296af4b72f5882e5cd19530bdd5d808d6104609a66bbb3b9ab69945ae7f2f"
     },
     "post/history-of-google/index.ko.md": {
       "source": "post/history-of-google/index.md",
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
-      "sourceHash": "6fd1d148e775382037d983963fda69da9cc9266dac3ac8f23eded5afe66e6635",
-      "translationHash": "eb45829ce287feed8ddde7e0427a795d26c0ed2ba6b8ae5baa93e623359d4ad3",
+      "sourceHash": "9166ba33b8998556118fd48fc7b05e5617c1eee6004cfca72da6c99ba32d63ea",
+      "translationHash": "fa8484e8ea9f75eb05b3068e0ef7d8ca0bb093fc5dfc7170cf104c31050a993e",
       "reviewKind": "ai",
       "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/history-of-google/review.json",
-      "evidenceHash": "7246d74188b8b64e35092a14367773642a40b0ed26e37866b57831595c6422ae"
+      "evidenceHash": "14f66c9b71798f45549422995fd5a0a9e05e3ee65785fe49727c32911b9fb303"
     },
     "post/history-of-google/index.zh-cn.md": {
       "source": "post/history-of-google/index.md",
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
-      "sourceHash": "6fd1d148e775382037d983963fda69da9cc9266dac3ac8f23eded5afe66e6635",
-      "translationHash": "2569efe2b9fc3849b819897126633414fe8f1b8a43f66360ee195810dc2c054e",
+      "sourceHash": "9166ba33b8998556118fd48fc7b05e5617c1eee6004cfca72da6c99ba32d63ea",
+      "translationHash": "6d1820ef6f643ade3fdfc26db8986022bf189c54f5c54a362fcb0127f9c4ad75",
       "reviewKind": "ai",
       "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/history-of-google/review.json",
-      "evidenceHash": "fddc94563b051679d4607b4b799e55d59c9ad35c1ceaf56d626794a84d11ef56"
+      "evidenceHash": "b9db81bac295cf9ab7f88829661203cf2d00e5cf655c8b31178321f95eadb4a9"
     },
     "post/history-of-google/index.zh-tw.md": {
       "source": "post/history-of-google/index.md",
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
-      "sourceHash": "6fd1d148e775382037d983963fda69da9cc9266dac3ac8f23eded5afe66e6635",
-      "translationHash": "23ecbbd2a855910e2fb0872891ca0a14e9071bac2b2ba45df66c3719b5ccfb5e",
+      "sourceHash": "9166ba33b8998556118fd48fc7b05e5617c1eee6004cfca72da6c99ba32d63ea",
+      "translationHash": "b7e8367f2eedd46dbafeebfd0e33106fa410461600ba27e48d86d647fc433a09",
       "reviewKind": "ai",
       "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/history-of-google/review.json",
-      "evidenceHash": "757e823e18b97acb5f71bfb5b7020185a1e23033467ba09995847b0f06d6f9c9"
+      "evidenceHash": "7675a3b0124494435517a922f6f46656b04003f79ac69df4623c71f5ca284c65"
     },
     "post/history-of-windows/index.en.md": {
       "source": "post/history-of-windows/index.md",

@@ -15,11 +15,11 @@ tags:
     - "android"
 ---
 
-## 引言：Google成为现代生活中不可或缺的一部分
+## 引言：Google的发展历程
 
-“Google一下”早已成为世界各地日常用语。谈到人们每天使用的互联网，很难绕开Google。它从[搜索引擎](/zh-cn/p/how-search-engines-work/)起步，业务逐渐扩展到智能手机操作系统Android，近年又深入人工智能（AI）领域。短短约四分之一世纪，Google成长为全球最大的科技公司之一。
+Google最初是一个[网络搜索项目](/zh-cn/p/how-search-engines-work/)。此后，公司将业务扩展到广告以及Android、Google Maps和YouTube等产品；近年也开展机器学习和AI研究。
 
-本文将梳理Google如何从拉里·佩奇与谢尔盖·布林两名学生的小项目，发展为奉行“AI优先”战略的公司，并介绍这一历程中的历史与技术突破。
+本文将从拉里·佩奇和谢尔盖·布林在斯坦福的研究项目谈起，梳理Google的主要产品、组织变化和技术发展。
 
 ## 1. 从斯坦福研究到PageRank（1995—1998）
 
@@ -87,10 +87,10 @@ OpenAI于2022年11月将ChatGPT作为研究预览版推出；这一对话系统�
 
 Google于2024年开始在美国的搜索中推出AI Overviews。2025年，Google宣布使用Gemini 2.0扩展该功能，并推出实验性的AI Mode。这些功能分阶段推出，具体地区和使用条件会随时间变化。生成式AI与搜索的结合方式以及服务商之间的竞争仍在变化。
 
-## 结语：Google与下一代技术社会
+## 结语：Google与下一代技术
 
-一个始于斯坦福附近车库的[搜索引擎](/zh-cn/p/how-search-engines-work/)项目，在约四分之一世纪里成长为庞大的AI平台。Google如今不仅整理人类知识，也在开发能够生成新内容的系统。
+Google的发展从[网络搜索](/zh-cn/p/how-search-engines-work/)和广告延伸到Android、YouTube等产品，近年又涉及机器学习与生成式AI。它的历程也反映了搜索、移动计算和AI等技术领域的变化。
 
-从PageRank带来的搜索革命、AdWords确立的数字广告，到Android推动的移动扩张，再到Transformer开启生成式AI时代，Google的历史几乎映照出现代科技的发展历程。
+PageRank、Android和Transformer论文代表了这段历程中的不同阶段。Transformer架构影响了后续生成式AI研究，但相关进展也建立在众多研究者和机构的工作之上。
 
-如今，Google正与Microsoft、OpenAI等强劲对手角逐生成式AI的未来。它能否驾驭自己参与发明的技术浪潮，引领下一轮创新？Google迈向“AI优先”公司的挑战仍在继续。
+AI研究和生成式AI产品仍在发展。Google未来的方向取决于它接下来开展的研究与产品工作。

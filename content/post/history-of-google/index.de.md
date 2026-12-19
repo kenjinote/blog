@@ -15,11 +15,11 @@ tags:
     - "android"
 ---
 
-## Einleitung: Google wird unverzichtbar für den Alltag
+## Einleitung: Googles Entwicklung
 
-Das Verb „googeln“ steht seit Langem in Wörterbüchern auf der ganzen Welt. Über das Internet zu sprechen, ohne Google zu erwähnen, ist kaum möglich. Das Unternehmen begann als [Suchmaschine](/de/p/how-search-engines-work/), erweiterte sein Geschäft auf Android, das Betriebssystem für Smartphones, und widmet sich heute auch der künstlichen Intelligenz (KI). Innerhalb von rund einem Vierteljahrhundert entwickelte sich Google zu einem der größten Technologieunternehmen der Welt.
+Google begann als [Websuchmaschine](/de/p/how-search-engines-work/). Später kamen Werbung und Produkte wie Android, Google Maps und YouTube hinzu; in jüngerer Zeit arbeitet Google auch an maschinellem Lernen und KI-Forschung.
 
-Dieser Artikel zeichnet nach, wie aus einem kleinen Projekt der Studenten Larry Page und Sergey Brin ein „AI-first“-Unternehmen wurde, und beleuchtet die Geschichte sowie die technischen Durchbrüche hinter dieser Entwicklung.
+Dieser Artikel zeichnet Googles Geschichte vom Forschungsprojekt von Larry Page und Sergey Brin in Stanford bis zu wichtigen Produkten, organisatorischen Veränderungen und technischen Entwicklungen nach.
 
 ## 1. Von der Stanford-Forschung zu PageRank (1995–1998)
 
@@ -89,8 +89,8 @@ Google führte AI Overviews in der Suche 2024 in den USA ein. 2025 kündigte das
 
 ## Fazit: Google und die nächste Technologieära
 
-Ein [Suchmaschinen](/de/p/how-search-engines-work/)-Projekt aus einer Garage nahe Stanford ist in rund einem Vierteljahrhundert zu einer riesigen KI-Plattform geworden. Google organisiert nicht mehr nur menschliches Wissen, sondern entwickelt auch Systeme, die neue Inhalte erzeugen.
+Googles Geschichte reicht von [Websuche](/de/p/how-search-engines-work/) und Werbung über Produkte wie Android und YouTube bis zur Arbeit an maschinellem Lernen und generativer KI. Die Entwicklung spiegelt mehrere technologische Veränderungen wider, darunter Websuche, mobile Computertechnik und KI.
 
-Von PageRanks Suchrevolution über digitale Werbung mit AdWords und die mobile Verbreitung durch Android bis zum Zeitalter generativer KI mit Transformern: Googles Geschichte bildet die Entwicklung moderner Technologie nahezu im Kleinen ab.
+PageRank, Android und das Transformer-Paper stehen für unterschiedliche Abschnitte dieser Geschichte. Die Transformer-Architektur hat spätere Forschung zu generativer KI beeinflusst; diese Fortschritte bauen jedoch auf der Arbeit vieler Forschender und Organisationen auf.
 
-Heute steht Google mit starken Wettbewerbern wie Microsoft und OpenAI im Wettstreit um die Zukunft der generativen KI. Kann das Unternehmen die von ihm mitentwickelte Technologie nutzen und die nächste Innovationswelle anführen? Googles Weg zum „AI-first“-Unternehmen ist noch nicht abgeschlossen.
+KI-Forschung und Produkte mit generativer KI entwickeln sich weiter. Googles künftige Richtung hängt davon ab, woran das Unternehmen als Nächstes arbeitet.

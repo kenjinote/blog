@@ -15,11 +15,11 @@ tags:
     - "android"
 ---
 
-## 前言：Google 成為現代生活中不可或缺的一部分
+## 前言：Google 的發展歷程
 
-「Google 一下」早已成為世界各地的日常用語。談到人們每天使用的網際網路，很難不提 Google。它從[搜尋引擎](/zh-tw/p/how-search-engines-work/)起步，業務逐漸擴展至智慧型手機作業系統 Android，近年更深入人工智慧（AI）領域。短短約四分之一世紀，Google 成長為全球最大的科技公司之一。
+Google 最初是一項[網路搜尋計畫](/zh-tw/p/how-search-engines-work/)。之後，業務擴及廣告以及 Android、Google Maps、YouTube 等產品；近年也投入機器學習與 AI 研究。
 
-本文將梳理 Google 如何從賴瑞・佩吉與謝爾蓋・布林兩位學生的小型計畫，發展成奉行「AI 優先」策略的企業，並介紹這段歷程中的歷史與技術突破。
+本文將從賴瑞・佩吉與謝爾蓋・布林在史丹佛的研究計畫談起，整理 Google 的主要產品、組織變化與技術發展。
 
 ## 1. 從史丹佛研究到 PageRank（1995–1998）
 
@@ -87,10 +87,10 @@ OpenAI 於 2022 年 11 月將 ChatGPT 作為研究預覽版推出；這套對話
 
 Google 於 2024 年開始在美國的搜尋服務中推出 AI Overviews。2025 年，Google 宣布以 Gemini 2.0 擴展這項功能，並推出實驗性的 AI Mode。這些功能分階段推出，提供地區與條件會隨時間改變。生成式 AI 與搜尋的整合方式，以及服務供應商之間的競爭仍持續變化。
 
-## 結語：Google 與下一個科技時代
+## 結語：Google 與下一個技術時代
 
-一個起源於史丹佛附近車庫的[搜尋引擎](/zh-tw/p/how-search-engines-work/)計畫，在約四分之一世紀內成長為龐大的 AI 平台。Google 不再只整理人類知識，也開發能產生新內容的系統。
+Google 的發展從[網路搜尋](/zh-tw/p/how-search-engines-work/)與廣告延伸到 Android、YouTube 等產品，近年也投入機器學習與生成式 AI。這段歷程反映了搜尋、行動運算與 AI 等技術領域的變化。
 
-從 PageRank 帶來的搜尋革命、AdWords 建立的數位廣告，到 Android 推動的行動擴張，再到 Transformer 開啟的生成式 AI 時代，Google 的歷史幾乎映照出現代科技的演進。
+PageRank、Android 與 Transformer 論文代表這段歷程中的不同階段。Transformer 架構影響了後續的生成式 AI 研究，但相關進展也奠基於許多研究者與組織的工作。
 
-如今 Google 正與 Microsoft、OpenAI 等強大競爭者爭奪生成式 AI 的未來。它能否駕馭自己參與發明的技術，帶領下一波創新？Google 邁向「AI 優先」企業的挑戰仍在持續。
+AI 研究與生成式 AI 產品仍在發展。Google 未來的方向，取決於接下來投入的研究與產品工作。
