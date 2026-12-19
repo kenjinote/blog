@@ -21,10 +21,20 @@ Neste artigo, aprofundaremos no paradoxo do avô, desde a sua definição até a
 # A Viagem no Tempo é Fisicamente Possível?
 
 ## Relatividade Especial e Geral
-Segundo a teoria da relatividade especial, o tempo passa mais lentamente para quem viaja próximo à velocidade da luz. Isso indica que viajar para o futuro é possível. A relatividade geral mostrou que a gravidade distorce o espaço-tempo, retardando também o tempo perto de grandes massas (como buracos negros).
+Segundo a teoria da relatividade especial, o tempo passa mais lentamente dentro de uma nave que viaja próxima à velocidade da luz do que para um observador em repouso na Terra. Esse efeito, chamado dilatação do tempo, mostra que viajar para o futuro é teoricamente possível. Efeitos relativísticos também precisam ser corrigidos nos satélites GPS.
+
+A relatividade geral mostrou que a gravidade curva o espaço-tempo. Perto de uma massa muito grande, como um buraco negro, o tempo passa muito mais devagar. Esses efeitos, porém, permitem apenas uma viagem de ida para o futuro.
 
 ## Curvas Tipo Tempo Fechadas (CTC)
-Para descrever fisicamente a viagem ao passado, é necessária uma estrutura chamada "Curva Tipo Tempo Fechada" (CTC), como as propostas pela métrica de Gödel, Cilindro de Tipler e Buracos de Minhoca.
+Para descrever fisicamente a viagem ao passado, é necessária uma estrutura do espaço-tempo chamada "curva tipo tempo fechada" (CTC). Uma CTC é uma trajetória que avança localmente em direção ao futuro, mas acaba retornando ao seu ponto de partida no passado.
+
+Algumas soluções conhecidas das equações da relatividade geral que permitem CTCs são:
+
+1. **Métrica de Gödel**: Em 1949, o matemático [Kurt Gödel](/pt/p/godel/) mostrou que as equações da relatividade geral permitem CTCs se todo o universo estiver girando.
+2. **Cilindro de Tipler**: Em 1974, Frank Tipler mostrou que uma trajetória específica ao redor de um cilindro infinitamente longo, extremamente denso e em rotação rápida poderia levar ao passado.
+3. **Buracos de minhoca**: Kip Thorne e seus colaboradores mostraram que um buraco de minhoca estabilizado por energia negativa poderia funcionar como máquina do tempo se uma de suas bocas fosse acelerada a uma velocidade próxima à da luz e depois retornasse.
+
+Assim, a estrutura matemática da relatividade geral não exclui completamente a viagem ao passado. Por isso, os físicos discutem como evitar as contradições lógicas que ela poderia gerar.
 
 ---
 

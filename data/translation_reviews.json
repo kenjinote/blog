@@ -33275,6 +33275,56 @@
       "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/random-walk/review.json",
       "evidenceHash": "85b152048f076b05a81113a0745ddd30c51c5c4f189961778f4ba2a585c10698"
+    },
+    "post/paradox-grandfather-paradox/index.ar.md": {
+      "source": "post/paradox-grandfather-paradox/index.md",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "69864f86a4b4a88b6c416071e1108e793dce0a30d7c56dac2d1394685eebfdeb",
+      "translationHash": "72fa2e33b41a4049ef54067dc850b3ca9042738b34a9c48abf67490f667f9943",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/paradox-grandfather-paradox/review.json",
+      "evidenceHash": "9cb461d7ff0f57c22772e4f00b04198b300656ef5a1ecd05d7076caeef6477af"
+    },
+    "post/paradox-grandfather-paradox/index.hi.md": {
+      "source": "post/paradox-grandfather-paradox/index.md",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "69864f86a4b4a88b6c416071e1108e793dce0a30d7c56dac2d1394685eebfdeb",
+      "translationHash": "0cc54e719add947b01ed8263811894f313a102812a47b981bcb7548bdbc348cd",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/paradox-grandfather-paradox/review.json",
+      "evidenceHash": "29ef188c64e74b7172a73a5b502bdfaf1aeeccde88e7d8610befc1e4fc45e64b"
+    },
+    "post/paradox-grandfather-paradox/index.id.md": {
+      "source": "post/paradox-grandfather-paradox/index.md",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "69864f86a4b4a88b6c416071e1108e793dce0a30d7c56dac2d1394685eebfdeb",
+      "translationHash": "75e2fa338f857bd62e2e0dcd2a74a9f7224434c8c9cafbbe00be43493d0ea101",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/paradox-grandfather-paradox/review.json",
+      "evidenceHash": "c14da984fabec77f91b6e4359acae097a77186bf81d233f52222213bc520f0c2"
+    },
+    "post/paradox-grandfather-paradox/index.pt.md": {
+      "source": "post/paradox-grandfather-paradox/index.md",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "69864f86a4b4a88b6c416071e1108e793dce0a30d7c56dac2d1394685eebfdeb",
+      "translationHash": "9e105e237d1ce5357f2e3670fc17f06119b83ef1e464e2f829ac956519c36162",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/paradox-grandfather-paradox/review.json",
+      "evidenceHash": "c6e1f68dfd6818d8a8c3d7a9b16f548f286d9aa5eb1ee5fb0dfdc94aace7a9c1"
+    },
+    "post/paradox-grandfather-paradox/index.ru.md": {
+      "source": "post/paradox-grandfather-paradox/index.md",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "69864f86a4b4a88b6c416071e1108e793dce0a30d7c56dac2d1394685eebfdeb",
+      "translationHash": "8175d3af0737c35f094ee862a00bed14b4a8d763769c473d839f810ede4cabcd",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/paradox-grandfather-paradox/review.json",
+      "evidenceHash": "e2512b665de51d11b8d3fe6cdb2ac62edd2775028ff3f3527694a3ab4c77e062"
     }
   }
 }

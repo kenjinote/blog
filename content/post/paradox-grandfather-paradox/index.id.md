@@ -20,7 +20,23 @@ Dalam artikel ini, kita akan mempelajari paradoks kakek, dari definisi dan struk
 
 # Apakah Perjalanan Waktu Secara Fisik Mungkin?
 
-Menurut relativitas khusus dan umum Einstein, perjalanan ke masa depan secara teoretis mungkin terjadi karena dilatasi waktu pada kecepatan tinggi atau gravitasi masif. Namun, untuk pergi ke masa lalu, struktur ruang-waktu yang disebut *Closed Timelike Curve* (CTC) atau "Kurva Serupa Waktu Tertutup" diperlukan (seperti silinder Tipler atau lubang cacing).
+## Relativitas Khusus dan Umum
+
+Menurut relativitas khusus, waktu berlalu lebih lambat di dalam pesawat ruang angkasa yang bergerak mendekati kecepatan cahaya dibandingkan bagi pengamat yang diam di Bumi. Efek ini, yang juga disebut dilatasi waktu, menunjukkan bahwa perjalanan ke masa depan secara teoretis mungkin terjadi. Dalam praktiknya, efek relativistik pada satelit GPS juga perlu diperhitungkan.
+
+Relativitas umum menunjukkan bahwa gravitasi melengkungkan ruang-waktu. Di dekat massa yang sangat besar, seperti lubang hitam, waktu berlalu jauh lebih lambat. Namun, kedua efek tersebut hanya memungkinkan perjalanan satu arah ke masa depan.
+
+## Perjalanan ke Masa Lalu: Kurva Mirip Waktu Tertutup (CTC)
+
+Untuk menggambarkan perjalanan ke masa lalu secara fisik, diperlukan struktur ruang-waktu yang disebut *Closed Timelike Curve* (CTC), atau "kurva mirip waktu tertutup". CTC adalah lintasan yang selalu bergerak ke masa depan secara lokal, tetapi kembali ke titik awalnya pada masa lalu.
+
+Beberapa solusi persamaan relativitas umum yang terkenal mengizinkan CTC:
+
+1. **Solusi Gödel**: Pada 1949, matematikawan [Kurt Gödel](/id/p/godel/) menunjukkan bahwa persamaan relativitas umum mengizinkan CTC jika seluruh alam semesta diasumsikan berotasi.
+2. **Silinder Tipler**: Pada 1974, Frank Tipler menunjukkan bahwa lintasan tertentu di sekitar silinder yang berputar sangat cepat, sangat padat, dan tak berhingga panjangnya dapat mengarah ke masa lalu.
+3. **Lubang cacing**: Kip Thorne dan rekan-rekannya menunjukkan secara teoretis bahwa lubang cacing yang distabilkan dengan energi negatif dapat menjadi mesin waktu jika salah satu mulutnya dipercepat mendekati kecepatan cahaya lalu dikembalikan.
+
+Dengan demikian, perjalanan ke masa lalu tidak sepenuhnya dikesampingkan oleh kerangka matematis relativitas umum. Karena itu, cara menghindari paradoks logis menjadi bahan diskusi para fisikawan.
 
 ---
 

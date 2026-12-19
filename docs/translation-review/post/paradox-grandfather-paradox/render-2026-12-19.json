@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-19",
+  "build": "hugo article-slice build",
+  "scope": {
+    "articlePagesChecked": 5,
+    "localizedGodelTargetsChecked": 5,
+    "httpChecks": "local generated output only"
+  },
+  "locales": {
+    "ar": {
+      "articlePageGenerated": true,
+      "articleH2": 5,
+      "mermaidDiagrams": 2,
+      "localizedGodelHref": "/ar/p/godel/",
+      "localizedGodelTargetGenerated": true
+    },
+    "hi": {
+      "articlePageGenerated": true,
+      "articleH2": 5,
+      "mermaidDiagrams": 2,
+      "localizedGodelHref": "/hi/p/godel/",
+      "localizedGodelTargetGenerated": true
+    },
+    "id": {
+      "articlePageGenerated": true,
+      "articleH2": 5,
+      "mermaidDiagrams": 2,
+      "localizedGodelHref": "/id/p/godel/",
+      "localizedGodelTargetGenerated": true
+    },
+    "pt": {
+      "articlePageGenerated": true,
+      "articleH2": 5,
+      "mermaidDiagrams": 2,
+      "localizedGodelHref": "/pt/p/godel/",
+      "localizedGodelTargetGenerated": true
+    },
+    "ru": {
+      "articlePageGenerated": true,
+      "articleH2": 5,
+      "mermaidDiagrams": 2,
+      "localizedGodelHref": "/ru/p/godel/",
+      "localizedGodelTargetGenerated": true
+    }
+  },
+  "warnings": [
+    "Existing missing search, archives, and home JSON layouts.",
+    "Existing missing Portuguese theme translation strings."
+  ],
+  "limitations": [
+    "This isolated build included the target article and Gödel article only. It does not verify the full site or deployed pages."
+  ]
+}
