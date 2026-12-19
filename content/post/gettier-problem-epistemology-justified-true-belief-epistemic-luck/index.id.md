@@ -52,10 +52,10 @@ Pernyataan *(e)* bernilai benar, diyakini Smith, dan terjustifikasi penuh. Namun
 
 ## 2. Akar Masalah: Keberuntungan Epistemik (Epistemic Luck)
 
-Kasus Gettier memperlihatkan bekerjanya <strong>keberuntungan epistemik</strong>:
+Kasus klasik sepuluh koin sering dijelaskan sebagai perpaduan <strong>nasib buruk dan nasib baik</strong>:
 1. <strong>Nasib buruk</strong>: premis dasar justifikasi ternyata salah (Jones tidak diterima);
 2. <strong>Nasib baik penyeimbang</strong>: peristiwa kebetulan lain membuat kesimpulan menjadi benar (Smith punya sepuluh koin).
-Keberuntungan memutus hubungan intrinsik antara upaya rasional manusia dan kenyataan objektif.
+Menurut diagnosis ini, kebenaran keyakinan bergantung pada kebetulan dan terlepas dari dasar pembenarannya. Banyak epistemolog menilai keberuntungan semacam ini mengancam pengetahuan, tetapi jenis keberuntungan yang tidak cocok dengan pengetahuan masih diperdebatkan.
 
 ---
 

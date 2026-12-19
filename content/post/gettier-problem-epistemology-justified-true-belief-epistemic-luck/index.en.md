@@ -150,7 +150,7 @@ Yet, Smith obviously did not "know" that either Jones owns a Ford or Brown is in
 
 What is the fundamental mechanism that breaks the machinery of knowledge in Gettier cases? In contemporary epistemology, the culprit has been identified as <strong>Epistemic Luck</strong>.
 
-A Gettier-type counterexample invariably exhibits a <strong>two-stage cancellation structure</strong>:
+These two classic cases are often explained through a <strong>two-stage luck structure</strong>: a false or misleading basis is followed by an independent fact that makes the conclusion true. This is an influential diagnosis, though Gettier cases need not all share one structure.
 
 ```mermaid
 flowchart LR
@@ -166,9 +166,9 @@ flowchart LR
 1. <strong>The Component of Bad Luck</strong>: The agent's rational justification is, through no fault of their own, disconnected from the actual state of the world (e.g., Jones does not own the car; the clock stopped running yesterday).
 2. <strong>The Component of Good Luck</strong>: An independent, serendipitous fact enters the picture, rescuing the proposition and rendering it true anyway (e.g., Brown is in Barcelona; the current time miraculously matches the stopped clock).
 
-The good luck cancels out the bad luck, preserving the *truth* of the belief. But in doing so, it destroys the *epistemic integrity* of the belief. 
+In these cases, the independent fact makes the conclusion true despite the false basis. On this diagnosis, the belief’s truth is disconnected from the agent’s evidence.
 
-Genuine knowledge requires that a belief be true <strong>because of</strong> the agent's cognitive competence and proper contact with reality, rather than by a stroke of fortune. When truth and justification coincide merely by coincidence, the status of "knowledge" evaporates.
+Many epistemologists hold that this kind of epistemic luck undermines knowledge. Which kinds of luck are incompatible with knowledge, and how knowledge depends on cognitive ability, remain matters of debate.
 
 ---
 

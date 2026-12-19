@@ -52,10 +52,10 @@ A proposição *(e)* é verdadeira, acreditada por Smith e plenamente justificad
 
 ## 2. A raiz do problema: Sorte epistêmica (Epistemic Luck)
 
-Os casos de Gettier operam por um mecanismo de duplo acaso:
+O caso clássico das dez moedas costuma ser explicado pela combinação de <strong>má sorte e boa sorte</strong>:
 1. <strong>Má sorte inicial</strong>: a justificação apoia-se num fato falso (Jones não é contratado);
 2. <strong>Boa sorte corretiva</strong>: uma coincidência cósmica independente torna a proposição verdadeira (Smith tem dez moedas).
-A sorte epistêmica rompe a ligação essencial entre a competência intelectual do indivíduo e a realidade dos fatos.
+Segundo esse diagnóstico, a verdade da crença depende de uma coincidência e se desconecta de sua base justificativa. Muitos epistemólogos consideram que esse tipo de sorte ameaça o conhecimento, mas ainda se discute quais tipos de sorte são incompatíveis com ele.
 
 ---
 

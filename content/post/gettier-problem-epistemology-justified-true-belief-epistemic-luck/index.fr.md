@@ -54,10 +54,10 @@ La proposition *(e)* est vraie, crue par Smith, et pleinement justifiée par des
 
 ## 2. Le cœur du problème : La chance épistémique (Epistemic Luck)
 
-Les situations de Gettier révèlent la pathologie de la <strong>chance épistémique</strong> :
+Le cas classique des dix pièces s’interprète souvent comme une combinaison de <strong>malchance et de chance</strong> :
 1. <strong>Malchance initiale</strong> : la justification repose sur un fait erroné (Jones n'a pas le poste) ;
 2. <strong>Bonne chance corrective</strong> : un fait indépendant et imprévu rend la conclusion vraie malgré tout (Smith a dix pièces).
-La vérité n'étant qu'un coup de chance, le lien intime entre la compétence rationnelle du sujet et la réalité du monde est brisé.
+Selon cette analyse, la vérité de la croyance dépend d’une coïncidence et se détache de son fondement justificatif. Beaucoup d’épistémologues estiment que cette chance menace le savoir, mais les formes de chance incompatibles avec le savoir restent discutées.
 
 ---
 

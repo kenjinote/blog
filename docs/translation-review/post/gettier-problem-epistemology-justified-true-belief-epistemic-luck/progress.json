@@ -19,13 +19,14 @@
     "zh-cn",
     "zh-tw"
   ],
-  "completedScope": "Japanese opening and its 12 existing translations; detailed Sections 1.1–1.2 in Japanese and English; the shorter translated ten-coin example where present.",
-  "remainingScope": "All later sections in every language; any omitted details in condensed editions; complete reference/link audit; native-language editorial sign-off; rendered-site and post-publication review.",
+  "completedScope": "Japanese opening and Sections 1–2 with all 12 existing translations; detailed coin and Ford/Barcelona examples in Japanese and English, and the ten-coin example where included in condensed editions.",
+  "remainingScope": "Sections 3–5 and conclusion in every language; all omitted details in condensed editions; complete reference/link audit; native-language editorial sign-off; rendered-site and post-publication review.",
   "corrections": [
     "Removed the unsupported claim that modern JTB was a Platonic formula accepted for 2,300 years.",
     "Corrected the Japanese name for the entailment from (d) to (e) and the English inference label.",
     "Removed details absent from Gettier’s original cases, including a board reversal, a coffee-purchase origin for Smith’s coins, exact invented timing, and Jones selling his own car.",
-    "Qualified categorical or mathematical-sounding claims about the examples."
+    "Qualified categorical or mathematical-sounding claims about the examples.",
+    "Qualified the two-stage epistemic-luck account as one influential diagnosis of the classic cases, not a universal analysis of all Gettier cases."
   ],
   "evidence": "review.json"
 }

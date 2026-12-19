@@ -52,10 +52,10 @@ Smiths Überzeugung *(e)* ist wahr, fest geglaubt und durch Zeugnis und Wahrnehm
 
 ## 2. Der Kern des Problems: Epistemischer Zufall (Epistemic Luck)
 
-Gettier-Fälle beruhen auf einer doppelten Zufallsstruktur:
+Gettiers klassischer Münzfall lässt sich als Zusammenspiel von <strong>Pech und Glück</strong> erklären:
 1. <strong>Pech</strong>: Die Rechtfertigungsbasis schlägt heimlich fehl (Jones bekommt den Job nicht);
 2. <strong>Glück</strong>: Ein unabhängiger Umstand macht die Aussage dennoch wahr (Smith hat zehn Münzen).
-Der epistemische Zufall entkoppelt die rationale Anstrengung des Geistes von der tatsächlichen Welt.
+Nach dieser Deutung beruht die Wahrheit der Überzeugung auf einem Zufall und ist von ihrer Rechtfertigungsgrundlage entkoppelt. Viele Erkenntnistheoretiker sehen darin eine Bedrohung für Wissen; welche Arten von Zufall Wissen ausschließen, bleibt umstritten.
 
 ---
 
