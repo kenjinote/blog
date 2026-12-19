@@ -240,15 +240,15 @@ This allows a pause-time target to be set, but the target is not a guarantee. Ac
 
 ## 6. The Zenith of Modern GC: The Millisecond World Forged by ZGC and Shenandoah
 
-While the introduction of G1GC drastically improved the issue of massive heaps, the fundamental problem—"as the heap size grows, the STW time will eventually increase proportionally" (especially during pointer updates during object relocation/compaction)—was not completely solved.
+G1GC improved large-heap collection by selecting regions and offering a pause-time goal, but it does not eliminate pauses, and pause time does not simply grow in proportion to heap size. Actual pauses depend on the work being done, the root set, and the application workload. ZGC and Shenandoah are designed to perform more of this work concurrently and keep pauses short.
 
-ZGC and Shenandoah perform most of their collection work concurrently with the application and aim to keep pauses short even with large heaps. Oracle's JDK 24 guide says ZGC pauses do not exceed one millisecond. OpenJDK's Shenandoah documentation, by contrast, reports pauses of 0–10 ms in most cases and notes that results depend on the application, workload, and root set. These figures describe performance characteristics; neither collector provides a hard real-time deadline guarantee.
+ZGC and Shenandoah are low-latency collectors that perform much of their work concurrently with the application. The Oracle JDK 24 guide says ZGC does not stop application threads for more than one millisecond. The OpenJDK Shenandoah guide says pauses are largely dominated by scanning and updating the root set. These are performance characteristics, not hard real-time deadline guarantees.
 
-### The Magic of Concurrent Relocation
+### Concurrent Relocation
 
-The biggest cause of STW in traditional GCs was "object movement (compaction)." After copying an object to a new memory area, the application had to be stopped while all the millions of pointers referencing that object were rewritten. If the application wasn't stopped and accessed the old memory address, data would be corrupted.
+In a stop-the-world compacting collector, moving objects requires updating references so the application does not follow stale addresses. The application threads are paused during this work; otherwise, they could access an object at its old address.
 
-ZGC and Shenandoah accomplished the magical feat of performing even this **"object movement and pointer updating" concurrently, without stopping application threads.**
+ZGC and Shenandoah perform much of object relocation and reference updating concurrently with the application. This keeps pauses short, but does not eliminate them: brief pauses can still be needed for setup, root-set scanning and updating, and coordination between threads.
 
 ### ZGC's Core Technology: Colored Pointers and Load Barriers
 
@@ -271,7 +271,7 @@ When an object reference is loaded, JIT/compiler-generated code applies a load b
 4. It looks up the "Forwarding Table" managed by ZGC and retrieves the correct new address.
 5. It rewrites the pointer itself to the new address (Self-Healing) and returns the object at the new address to the application.
 
-Thanks to this self-healing mechanism, application threads can access the correct object while GC threads move objects in the background. ZGC performs expensive GC work concurrently, and Oracle's guide says its pause times are independent of heap size. This does not mean that a 10 MB heap and a 16 TB heap have identical pause durations: pauses still vary with stop-the-world work such as root scanning and with the workload. Shenandoah also aims for short pauses, but OpenJDK reports 0–10 ms in most cases and notes that factors such as the root set affect them.
+With this self-healing mechanism, application threads can reach the correct object while GC threads relocate objects. Oracle guidance says ZGC pause times are independent of heap size, but that does not mean identical pauses for every heap size; root processing and workload still affect them. The OpenJDK Shenandoah guide likewise says root-set scanning and updating largely determine its pauses.
 
 ### Shenandoah's Core Technology: Brooks Pointers
 
@@ -288,8 +288,7 @@ By always routing through this Brooks Pointer when the application reads or writ
 
 Beginning with the era of chaos with C's `malloc/free`, to Mark and Sweep born in LISP, Generational GC that supported the enterprise, G1GC taming massive heaps, and ZGC and Shenandoah achieving extreme low latency.
 
-The history of garbage collection is effectively the history of humanity's challenge of "how to battle the complexity of software."
-Today, through the fusion of hardware evolution (like CPU branch prediction and cache line optimization) and software algorithms, "fully concurrent GCs that never stop," which were once thought impossible, have become a reality.
+The history of garbage collection is also a history of attempts to manage software complexity. Modern collectors use hardware and algorithmic advances to perform much of their work concurrently and keep pauses short. Brief pauses can still be needed for root processing and coordination, so it is not accurate to say that fully concurrent, stop-free GC has become a reality.
 
 While other approaches like static memory management via "compile-time ownership models" like Rust are emerging, garbage collection will continue to be an indispensable infrastructure in large-scale applications dealing with dynamic and complex object graphs.
 Perhaps it is worth taking a moment occasionally to reflect on the algorithms of GC, quietly but with transcendent skill, continuing to manage memory in the background.

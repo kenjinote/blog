@@ -149,8 +149,7 @@ graph TD;
 
 Marcação e Varredura parecia ser o método perfeito para resolver referências circulares, mas veio com um grande preço.
 
-O primeiro preço foi o **Stop-The-World (STW)**.
-Durante o processamento da marcação, se as threads da aplicação (chamadas de mutators) alterassem as relações de referência dos objetos, haveria o risco de perder objetos vivos. Portanto, nos primeiros GCs, era necessário parar completamente todas as threads da aplicação durante as fases de marcação e varredura. Quanto maior o tamanho do heap, esse tempo de pausa poderia durar de segundos a dezenas de minutos, sendo fatal para sistemas que exigiam tempo real.
+O primeiro custo é o **Stop-The-World (STW)**. Se as threads da aplicação (mutators) alterarem as referências entre objetos durante a marcação, o coletor pode deixar de identificar objetos vivos. Por isso, implementações simples de Stop-The-World interrompem as threads da aplicação durante o GC para preservar a consistência. A duração da pausa depende do coletor, do heap e da aplicação; ela pode ser significativa em heaps grandes.
 
 O segundo preço era a **Fragmentação de Memória (Fragmentation)**.
 As ruínas deixadas após a coleta do lixo na fase de varredura se espalhavam por todo o heap como um queijo suíço. O espaço livre total podia ser suficiente, mas grandes blocos contíguos de memória não podiam ser alocados, resultando em erros OutOfMemoryError.
@@ -241,15 +240,15 @@ O G1GC permite definir um objetivo de pausa, mas não o garante. A duração rea
 
 ## 6. O Ápice dos GCs Modernos: O Mundo de Milissegundos Desbravado por ZGC e Shenandoah
 
-O advento do G1GC ajudou em muito o problema do tamanho massivo de heap. Porém, o problema básico, de que "conforme os tamanhos do heap aumentam, os tempos de STW acabarão aumentando proporcionalmente" (em particular devido às atualizações de ponteiros durante a re-alocação e compactação do objeto), permaneceu não completamente resolvido.
+O G1GC melhorou a coleta em heaps grandes ao selecionar regiões e oferecer uma meta de pausa, mas não elimina as pausas, e a duração não cresce simplesmente em proporção ao tamanho do heap. As pausas reais dependem do trabalho de coleta, do conjunto de raízes e da carga da aplicação. ZGC e Shenandoah foram projetados para executar mais trabalho em paralelo e manter as pausas curtas.
 
-ZGC e Shenandoah executam a maior parte do trabalho de GC em paralelo com a aplicação para reduzir pausas. O guia da Oracle para JDK 24 diz que as pausas do ZGC não excedem um milissegundo; o OpenJDK informa que as do Shenandoah ficam entre 0 e 10 ms na maioria dos casos e dependem da aplicação, da carga e do conjunto de raízes. São características de desempenho, não garantia de prazo rígido de tempo real.
+ZGC e Shenandoah são coletores de baixa latência que executam grande parte do trabalho em paralelo com a aplicação. O guia da Oracle para JDK 24 afirma que o ZGC não interrompe as threads da aplicação por mais de um milissegundo. O guia do Shenandoah no OpenJDK explica que as pausas são determinadas sobretudo pela varredura e atualização do conjunto de raízes. São características de desempenho, não garantias de prazos rígidos de tempo real.
 
-### A Mágica do Reposicionamento Concorrente (Concurrent Relocation)
+### Realocação concorrente (Concurrent Relocation)
 
-Em GCs passados, a maior razão pela qual os eventos STW ocorreriam era a "Movimentação de Objetos (Compactação)". Ao copiar um objeto para o novo espaço de memória, a aplicação tinha que ser pausada enquanto se reescreviam milhões de ponteiros que antes apontavam para aquele objeto. Fazer a aplicação continuar acessando as velhas posições de memória a sobreporia e a arruinaria.
+Em um GC compactador que interrompe a aplicação, mover objetos exige atualizar as referências para que a aplicação não use endereços antigos. As threads da aplicação ficam pausadas durante esse trabalho; caso contrário, poderiam acessar um objeto pelo endereço anterior.
 
-ZGC e Shenandoah superaram isso fazendo até mesmo a **"movimentação dos objetos e atualização dos ponteiros concorrentemente (em paralelo) sem precisar pausar as threads de aplicação"**. É um feito quase mágico.
+ZGC e Shenandoah executam grande parte da realocação de objetos e da atualização de referências em paralelo com a aplicação. Isso mantém as pausas curtas, mas não as elimina: pausas breves ainda podem ser necessárias para preparação, varredura e atualização das raízes e coordenação entre threads.
 
 ### A Tecnologia Central do ZGC: Ponteiros Coloridos (Colored Pointers) e Barreiras de Leitura (Load Barriers)
 
@@ -271,7 +270,7 @@ Ao carregar uma referência de objeto, o código gerado pelo JIT/compilador apli
 4. Ele adquire/checa o atual Endereço de repasse (Forwarding Table) gerenciado pelo ZGC para descobrir sua localidade definitiva correta.
 5. O ponteiro é diretamente atualizado em endereço com destino na nova localidade (Tratativa própria do método chamada: Auto-Cura / Self-Healing) entregando perfeitamente às aplicações, seus objetos nos novos endereços.
 
-A Oracle diz que as pausas do ZGC independem do tamanho do heap, mas isso não significa durações idênticas entre 10 MB e 16 TB: a varredura das raízes e a carga também influenciam. As pausas do Shenandoah dependem de fatores como o conjunto de raízes; o OpenJDK relata 0 a 10 ms na maioria dos casos.
+Esse mecanismo de autocorreção permite que as threads da aplicação acessem o objeto correto enquanto as threads de GC o realocam. O guia da Oracle diz que as pausas do ZGC independem do tamanho do heap, mas isso não significa pausas idênticas para qualquer tamanho; processamento das raízes e carga também influenciam. O guia do Shenandoah no OpenJDK igualmente destaca que a varredura e atualização das raízes determinam grande parte das pausas.
 
 ### A Tecnologia Central de Shenandoah: Ponteiros de Brooks (Brooks Pointers)
 
@@ -288,8 +287,7 @@ Por decorrência destas ações durante os processamentos de leitura ou gravaç�
 
 Com os tempos conturbados e o caótico histórico propiciado no surgimento pelas tratativas de C por meio dos comandos `malloc/free`, e vindo depois os métodos primórdios criados baseados aos Mark-and-Sweep do LISP; então percorremos e vimos a expansões das épocas gloriosas ao mercado pelas versões suportadas Geracionais. Mais tarde amadurecendo-nos às capacidades monumentais das demandas gerando respostas em Heaps enormes (G1GC), culminamos destarte sobre inovações estupendas em limitações aos atrasos baixos extremos da contemporaneidade do mundo: Shenandoah e ZGC.
 
-A história da coleta de lixo é, em si mesma, a história do desafio humano de "como lidar com a complexidade do software".
-Atualmente, através da fusão da evolução de hardware (otimização de linhas de cache e previsão de ramificação de CPU) e algoritmos de software, o antes impossível "GC totalmente concorrente e sem paradas" se tornou realidade.
+A história da coleta de lixo também reflete o esforço para lidar com a complexidade do software. Os coletores modernos aproveitam avanços de hardware e algoritmos para executar grande parte do trabalho em paralelo e manter as pausas curtas. Pausas breves ainda podem ocorrer para processar raízes e coordenar threads; portanto, não é correto dizer que já existe um GC totalmente concorrente e sem pausas.
 
 Outras abordagens, como o gerenciamento estático de memória baseado em um "modelo de propriedade em tempo de compilação (compile-time ownership)" como no Rust, também estão ganhando destaque. No entanto, em aplicações de larga escala que lidam com gráficos de objetos complexos e dinâmicos, a coleta de lixo continuará sendo uma infraestrutura essencial no futuro.
 Ocasionalmente, você pode querer reservar um momento para refletir sobre os algoritmos GC, trabalhando silenciosamente nos bastidores com extrema técnica e habilidade, continuando a gerenciar perfeitamente a memória.

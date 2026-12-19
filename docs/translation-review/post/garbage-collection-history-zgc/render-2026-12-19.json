@@ -35,5 +35,7 @@
     "Browser visual appearance",
     "Accessibility/screen-reader behavior",
     "Deployed production pages"
-  ]
+  ],
+  "staleAfterContentEdits": true,
+  "staleReason": "Content changed after the recorded render: section 3 STW paragraph in 11 translations and section 6/conclusion in all 13 editions. Rebuild and rerender before using this as current rendered evidence."
 }

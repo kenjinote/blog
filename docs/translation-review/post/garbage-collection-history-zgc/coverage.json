@@ -31,14 +31,16 @@
       "terminology in changed technical passages",
       "C code body equivalence",
       "external reference URL parity",
-      "GC performance claims cross-checked to primary documentation"
+      "GC performance claims cross-checked to primary documentation",
+      "section 6 pause claims and concurrent relocation compared with official Oracle/OpenJDK guidance",
+      "Section 3 STW paragraph: checked meaning against Japanese source and corrected unsupported exact duration claims and universal wording in all 12 translations."
     ]
   },
   "completeArticleReview": false,
   "remaining": [
     "Line-by-line meaning and terminology review for every paragraph of sections 1–6 in all editions",
-    "Full internal-link target validation",
     "Browser and accessibility review of all locale renderings",
-    "Native-speaker review and deployed-page post-publication checks"
+    "Native-speaker review and deployed-page post-publication checks",
+    "The recorded rendered-page build predates the latest section 6 edits; rerun the isolated build before rendered verification."
   ]
 }

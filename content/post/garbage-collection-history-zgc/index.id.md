@@ -147,8 +147,7 @@ graph TD;
 
 Mark and Sweep tampak seperti cara yang sempurna untuk memecahkan referensi melingkar, tetapi itu harus dibayar mahal.
 
-Harga pertama adalah **Stop-The-World (STW)**.
-Jika utas aplikasi (disebut mutator) mengubah hubungan referensi objek selama proses penandaan, ada risiko objek yang hidup akan terlewatkan. Oleh karena itu, pada GC awal, perlu menghentikan sementara semua utas aplikasi di antara proses mark dan sweep. Semakin besar ukuran heap, waktu henti ini berkisar dari hitungan detik hingga puluhan menit, yang berakibat fatal dalam sistem yang membutuhkan real-time.
+Biaya pertama adalah **Stop-The-World (STW)**. Jika thread aplikasi (mutator) mengubah referensi antarobjek selama proses penandaan, GC dapat melewatkan objek yang masih hidup. Karena itu, implementasi Stop-The-World yang sederhana menghentikan thread aplikasi selama GC untuk menjaga konsistensi. Lama jeda bergantung pada GC, heap, dan aplikasi; jeda dapat cukup panjang pada heap besar.
 
 Harga kedua adalah **Fragmentasi Memori**.
 Tempat di mana sampah dikumpulkan di fase sweep tersebar di seluruh heap seperti keju berlubang. Meskipun jumlah total ruang kosong cukup, sebuah blok memori besar yang berkelanjutan tidak dapat dialokasikan, yang mengakibatkan OutOfMemoryError.
@@ -241,15 +240,15 @@ G1GC memungkinkan penetapan target jeda, tetapi tidak menjaminnya. Durasi sebena
 
 ## 6. Puncak GC Modern: ZGC dan Shenandoah yang Membuka Dunia Skala Milidetik
 
-Meskipun kebangkitan G1GC sebagian besar memperbaiki masalah heap yang sangat besar, masalah fundamental dari "semakin besar ukuran heap, semakin lama waktu STW" (terutama untuk merelokasi objek dan memperbarui pointer selama kompaksi) tidak sepenuhnya terpecahkan.
+G1GC meningkatkan pengumpulan pada heap besar dengan memilih region dan menyediakan target jeda, tetapi tidak menghapus jeda, dan durasinya tidak bertambah secara sederhana sebanding dengan ukuran heap. Jeda aktual bergantung pada pekerjaan GC, kumpulan root, dan beban aplikasi. ZGC dan Shenandoah dirancang untuk menjalankan lebih banyak pekerjaan secara konkuren agar jeda tetap singkat.
 
-ZGC dan Shenandoah menjalankan sebagian besar pekerjaan GC secara paralel dengan aplikasi untuk mengurangi jeda. Panduan Oracle untuk JDK 24 menyatakan jeda ZGC tidak melebihi satu milidetik; OpenJDK melaporkan jeda Shenandoah 0–10 ms dalam banyak kasus, bergantung pada aplikasi, beban, dan root set. Ini adalah karakteristik kinerja, bukan jaminan tenggat real-time yang ketat.
+ZGC dan Shenandoah adalah GC berlatensi rendah yang menjalankan sebagian besar pekerjaannya secara konkuren dengan aplikasi. Panduan Oracle untuk JDK 24 menyatakan ZGC tidak menghentikan thread aplikasi lebih dari satu milidetik. Panduan Shenandoah dari OpenJDK menjelaskan bahwa jeda terutama dipengaruhi pemindaian dan pembaruan kumpulan root. Ini adalah karakteristik kinerja, bukan jaminan tenggat waktu real-time yang ketat.
 
-### Keajaiban Concurrent Relocation (Relokasi Konkuren)
+### Relokasi konkuren (Concurrent Relocation)
 
-Penyebab terbesar terjadinya STW pada GC tradisional adalah "memindahkan objek (kompaksi)". Setelah menyalin sebuah objek ke area memori baru, aplikasi harus dihentikan saat memperbarui jutaan pointer yang menunjuk pada objek tersebut. Jika aplikasi tidak dihentikan dan mengakses alamat memori yang lama, data tersebut akan hancur.
+Pada GC pemadat yang menghentikan aplikasi, pemindahan objek mengharuskan referensi diperbarui agar aplikasi tidak menggunakan alamat lama. Thread aplikasi dijeda selama pekerjaan ini; jika tidak, thread dapat mengakses objek melalui alamat sebelumnya.
 
-ZGC dan Shenandoah telah mencapai kehebatan luar biasa yang ajaib, yaitu **melakukan bahkan "pemindahan objek dan pembaruan pointer" secara konkuren tanpa menghentikan utas aplikasi**.
+ZGC dan Shenandoah menjalankan sebagian besar relokasi objek dan pembaruan referensi secara konkuren dengan aplikasi. Ini menjaga jeda tetap singkat, tetapi tidak menghilangkannya: jeda singkat masih dapat diperlukan untuk persiapan, pemindaian dan pembaruan root, serta koordinasi antarthread.
 
 ### Teknologi Inti ZGC: Colored Pointers dan Load Barrier
 
@@ -271,7 +270,7 @@ Saat referensi objek dimuat, kode JIT/kompiler menerapkan load barrier untuk mem
 4. Merujuk ke "Forwarding Table" (tabel penerusan) yang dikelola oleh ZGC dan mendapatkan alamat baru yang benar.
 5. Memperbarui pointer itu sendiri ke alamat baru (Self-Healing) dan mengembalikan objek dari alamat baru tersebut ke aplikasi.
 
-Oracle menyatakan jeda ZGC tidak bergantung pada ukuran heap, tetapi bukan berarti jedanya identik pada 10 MB dan 16 TB: pemindaian root dan beban kerja juga berpengaruh. Jeda Shenandoah turut dipengaruhi faktor seperti root set; OpenJDK melaporkan 0–10 ms dalam banyak kasus.
+Mekanisme pemulihan mandiri ini memungkinkan thread aplikasi mengakses objek yang benar saat thread GC memindahkan objek. Panduan Oracle menyatakan jeda ZGC tidak bergantung pada ukuran heap, tetapi itu tidak berarti jedanya sama untuk setiap ukuran; pemrosesan root dan beban kerja tetap berpengaruh. Panduan Shenandoah OpenJDK juga menyebut pemindaian dan pembaruan root sebagai penentu utama jeda.
 
 ### Teknologi Inti Shenandoah: Brooks Pointers
 
@@ -288,8 +287,7 @@ Setiap kali aplikasi membaca atau menulis pada sebuah objek, hal itu akan selalu
 
 Dimulai dengan era kekacauan dari `malloc/free` di bahasa C, Mark and Sweep yang lahir dari LISP, GC Generasional yang menopang dunia enterprise, G1GC yang mengendalikan heap berukuran besar, dan ZGC serta Shenandoah yang mencapai kelambatan (latensi) sangat rendah.
 
-Sejarah pengumpulan sampah (garbage collection) pada dasarnya adalah sejarah tantangan umat manusia mengenai "bagaimana mengatasi kompleksitas perangkat lunak".
-Saat ini, dengan penggabungan evolusi perangkat keras (seperti prediksi percabangan CPU dan optimalisasi cache line) dan algoritma perangkat lunak, "GC full concurrent (sepenuhnya konkuren) yang tidak menghentikan aplikasi", yang dulunya dianggap mustahil, kini telah menjadi kenyataan.
+Sejarah garbage collection juga mencerminkan upaya mengelola kompleksitas perangkat lunak. GC modern memanfaatkan kemajuan perangkat keras dan algoritma untuk menjalankan sebagian besar pekerjaan secara konkuren dan menjaga jeda tetap singkat. Jeda singkat masih dapat terjadi untuk pemrosesan root dan koordinasi, sehingga tidak tepat menyebut GC modern sepenuhnya konkuren dan tanpa jeda.
 
 Pendekatan lain seperti manajemen memori statis melalui "model kepemilikan waktu kompilasi (compile-time ownership model)" yang terlihat di bahasa Rust juga mendapatkan tempat, namun di dalam aplikasi berskala besar yang menangani grafik objek kompleks dan dinamis, pengumpulan sampah akan terus menjadi infrastruktur penting.
 Tidak ada salahnya sesekali merenungkan algoritma GC yang bekerja diam-diam namun dengan keterampilan tingkat tinggi di balik layar, mengelola memori secara konstan.

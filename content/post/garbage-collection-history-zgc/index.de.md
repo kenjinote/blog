@@ -147,8 +147,7 @@ graph TD;
 
 Mark & Sweep schien die perfekte Methode zur Lösung zirkulärer Referenzen zu sein, kam aber mit einem hohen Preis.
 
-Der erste Preis ist **Stop-The-World (STW)**.
-Wenn Anwendungsthreads (sogenannte Mutatoren) während des Markierungsprozesses die Referenzbeziehungen von Objekten ändern, besteht die Gefahr, dass lebende Objekte übersehen werden. Daher war es bei frühen GCs notwendig, alle Threads der Anwendung zwischen der Markierungs- und der Sweep-Phase vollständig anzuhalten. Je größer der Heap wurde, desto länger dauerte diese Pausenzeit – von Sekunden bis zu mehreren Minuten – was für Systeme, die Echtzeitreaktionen erfordern, fatal war.
+Der erste Nachteil ist **Stop-The-World (STW)**. Wenn Anwendungsthreads (Mutatoren) während des Markierens Objektverweise ändern, kann ein Garbage Collector lebende Objekte übersehen. Einfache Stop-The-World-Implementierungen halten deshalb während der GC die Anwendungsthreads an, um die Konsistenz zu wahren. Die Pausendauer hängt vom Collector, vom Heap und von der Anwendung ab; bei großen Heaps kann sie erheblich sein.
 
 Der zweite Preis ist **Speicherfragmentierung**.
 Die Orte, an denen Müll in der Sweep-Phase gesammelt wurde, verbleiben als Löcher im Heap, ähnlich wie bei Schweizer Käse. Obwohl insgesamt genügend freier Speicherplatz vorhanden ist, kann kein kontinuierlicher, großer Speicherblock zugewiesen werden, was zu einem OutOfMemoryError führt.
@@ -238,15 +237,15 @@ G1GC ermöglicht ein Pausenziel, garantiert es aber nicht. Die tatsächliche Dau
 
 ## 6. Der Gipfel der modernen GC: ZGC und Shenandoah ebnen den Weg in die Millisekunden-Welt
 
-Obwohl das Problem massiver Heaps durch G1GC stark verbessert wurde, war das grundlegende Problem, "dass die STW-Zeit mit wachsender Heap-Größe unweigerlich proportional zunimmt" (insbesondere bei Zeigeraktualisierungen während Objektverschiebungen/Kompaktierungen), nicht vollständig gelöst.
+G1GC verbesserte die Arbeit mit großen Heaps durch regionale Sammelbereiche und ein anpassbares Pausenziel. Es beseitigt Pausen jedoch nicht, und ihre Dauer wächst nicht einfach proportional zur Heap-Größe. Sie hängt von der Sammelarbeit, der Menge der Roots und der Anwendungslast ab. ZGC und Shenandoah führen mehr dieser Arbeiten nebenläufig aus, um Pausen kurz zu halten.
 
-ZGC und Shenandoah führen den Großteil der GC-Arbeit parallel zur Anwendung aus, um Pausen zu verkürzen. Laut Oracle-Leitfaden für JDK 24 überschreiten ZGC-Pausen eine Millisekunde nicht; OpenJDK nennt für Shenandoah in den meisten Fällen 0 bis 10 ms und weist auf Einflüsse von Anwendung, Last und Root-Set hin. Das sind Leistungsmerkmale, keine Garantie für harte Echtzeitfristen.
+ZGC und Shenandoah sind Low-Latency-GCs, die einen großen Teil ihrer Arbeit parallel zur Anwendung ausführen. Laut dem Oracle-Leitfaden für JDK 24 stoppt ZGC die Anwendungsthreads nicht länger als eine Millisekunde. Der OpenJDK-Leitfaden zu Shenandoah erklärt, dass Pausen vor allem von der Erfassung und Aktualisierung der Root-Menge abhängen. Das sind Leistungsmerkmale, keine Garantie für harte Echtzeitfristen.
 
-### Die Magie der Concurrent Relocation (Nebenläufige Verschiebung)
+### Nebenläufige Objektverschiebung (Concurrent Relocation)
 
-Die Hauptursache für STW in traditionellen GCs war das "Verschieben von Objekten (Kompaktierung)". Nach dem Kopieren eines Objekts in einen neuen Speicherbereich musste die Anwendung gestoppt werden, während Millionen von Zeigern, die auf dieses Objekt zeigten, aktualisiert wurden. Wenn die Anwendung ohne Pause auf eine alte Speicheradresse zugegriffen hätte, wären Daten beschädigt worden.
+Bei einem kompaktierenden GC, der die Anwendung anhält, müssen nach dem Verschieben von Objekten die Referenzen aktualisiert werden, damit die Anwendung nicht auf veraltete Adressen zugreift. Während dieser Arbeit sind die Anwendungsthreads angehalten; andernfalls könnten sie ein Objekt an seiner alten Adresse verwenden.
 
-ZGC und Shenandoah haben das magische Kunststück vollbracht, **selbst diese Objektverschiebungen und Zeigeraktualisierungen nebenläufig (concurrent) durchzuführen, ohne die Anwendungsthreads anzuhalten**.
+ZGC und Shenandoah führen einen großen Teil der Objektverschiebung und Referenzaktualisierung parallel zur Anwendung aus. Das hält Pausen kurz, beseitigt sie aber nicht: Für Vorbereitung, Erfassung und Aktualisierung der Roots sowie die Abstimmung zwischen Threads können weiterhin kurze Pausen nötig sein.
 
 ### Die Kerntechnologie von ZGC: Colored Pointers (Farbige Zeiger) und Load Barriers
 
@@ -268,7 +267,7 @@ Beim Laden einer Objektreferenz prüft eine vom JIT/Compiler erzeugte Load Barri
 4. Sie fragt die von ZGC verwaltete "Forwarding Table" ab, um die neue, korrekte Adresse zu erhalten.
 5. Der Zeiger selbst wird auf die neue Adresse aktualisiert (Self-Healing / Selbstreparatur), und dem Anwendungsthread wird das Objekt an der neuen Adresse zurückgegeben.
 
-Laut Oracle sind ZGC-Pausen unabhängig von der Heap-Größe. Das bedeutet nicht, dass sie bei 10 MB und 16 TB identisch sind: Root-Scanning und Arbeitslast wirken sich weiterhin aus. Auch Shenandoah-Pausen hängen unter anderem vom Root-Set ab; OpenJDK nennt in den meisten Fällen 0 bis 10 ms.
+Dank dieses Selbstheilungsmechanismus können Anwendungsthreads während der Objektverschiebung durch GC-Threads auf das richtige Objekt zugreifen. Laut Oracle-Leitfaden sind die Pausenzeiten von ZGC unabhängig von der Heap-Größe; das bedeutet jedoch nicht, dass sie bei jeder Heap-Größe gleich sind. Root-Verarbeitung und Arbeitslast beeinflussen sie weiterhin. Auch der OpenJDK-Leitfaden zu Shenandoah hebt hervor, dass Erfassung und Aktualisierung der Root-Menge die Pausen maßgeblich bestimmen.
 
 ### Die Kerntechnologie von Shenandoah: Brooks Pointers
 
@@ -285,8 +284,7 @@ Wenn die Anwendung das Objekt liest oder schreibt, wird der Zugriff stets über 
 
 Die Geschichte begann in der chaotischen Ära von `malloc/free` in C, führte über Mark & Sweep, das für LISP geboren wurde, zur Generationen-GC, die die Enterprise-Welt prägte, weiter zu G1GC zur Bändigung riesiger Heaps und gipfelt schließlich in ZGC und Shenandoah, die extrem niedrige Latenzzeiten erzielen.
 
-Die Geschichte der Garbage Collection ist praktisch ein Spiegelbild des menschlichen Kampfes: "Wie bewältigen wir die Komplexität von Software?".
-Heute ist durch die Verschmelzung von Hardware-Entwicklung (Branch Prediction in CPUs, Cache-Line-Optimierungen) und Software-Algorithmen das einst Unmögliche Realität geworden: Eine "vollständig nebenläufige, nie pausierende GC".
+Die Geschichte der Garbage Collection ist auch eine Geschichte des Umgangs mit der Komplexität von Software. Moderne GCs nutzen Fortschritte bei Hardware und Algorithmen, um einen großen Teil ihrer Arbeit parallel auszuführen und Pausen kurz zu halten. Für die Verarbeitung der Roots und die Abstimmung können weiterhin kurze Pausen nötig sein; eine vollständig nebenläufige, pausenfreie Garbage Collection ist daher keine zutreffende Beschreibung.
 
 Obwohl ein anderer Ansatz der statischen Speicherverwaltung basierend auf einem "Ownership-Modell zur Kompilierzeit", wie man es in Rust sieht, an Bedeutung gewinnt, wird die Garbage Collection für hochskalierte Anwendungen, die dynamische und komplexe Objektgraphen handhaben, weiterhin eine unverzichtbare Infrastruktur bleiben.
 Wie wäre es, ab und zu über die Algorithmen jener GC nachzudenken, die im Hintergrund stillschweigend, aber mit unübertroffener Meisterschaft unseren Speicher verwaltet?

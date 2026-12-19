@@ -10,13 +10,14 @@
     "Corrected high-risk technical overclaims across source and 12 translations",
     "Verified 2 C code bodies match source across all translations after comment removal",
     "Confirmed six primary-reference URLs appear across all 13 editions",
-    "Built and structurally audited all locale article outputs in this milestone"
+    "Confirmed no internal Markdown links occur in the 13 editions; the six listed external reference URLs were present in the prior generated pages.",
+    "Corrected section 3 in all 12 translations: removed unsupported quantified historical STW durations and the blanket claim that early collectors always stopped all application threads; retained the source’s collector/heap/application qualification."
   ],
   "pending": [
     "Complete full line-by-line prose and terminology review in every edition",
-    "Validate all internal links",
     "Review rendered diagrams and browser/accessibility output",
     "Obtain native-speaker review where available",
-    "Publish and check deployed pages"
+    "Publish and check deployed pages",
+    "Rerun the isolated article build and render checks after the 2026-12-19 section 6/conclusion edits; prior HTML evidence is stale."
   ]
 }
