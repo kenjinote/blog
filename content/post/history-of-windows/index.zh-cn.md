@@ -30,7 +30,7 @@ Microsoft于1985年发布Windows 1.0。它并非现代意义上的独立操作�
 
 Windows 2.0终于支持窗口重叠。随着Excel和Word等强大应用出现，Windows在商业领域的使用逐渐增加。
 
-1990年发布的Windows 3.0支持VGA图形，并提供了更成熟的界面。它是首个取得重大商业成功的Windows版本，推动PC图形界面的普及成为不可逆趋势。
+1990年发布的Windows 3.0支持VGA图形，并提供了更成熟的界面。Computer History Museum将其称为首个取得商业成功的Windows版本。它的普及推动了Windows图形环境在PC上的应用。
 
 ### Windows 3.1（1992年）
 

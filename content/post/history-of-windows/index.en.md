@@ -30,7 +30,7 @@ Microsoft released Windows 1.0 in 1985. It was not a standalone operating system
 
 Windows 2.0 added overlapping windows. Business use gradually grew as applications such as Excel and Word became available.
 
-Windows 3.0, released in 1990, supported VGA graphics and offered a more polished interface. It became the first Windows version to achieve major commercial success, making the transition to graphical PCs difficult to reverse.
+Windows 3.0, released in 1990, supported VGA graphics and offered a more polished interface. The Computer History Museum describes it as the first commercially successful version of Windows. Its adoption helped broaden the use of Windows as a graphical PC environment.
 
 ### Windows 3.1 (1992)
 

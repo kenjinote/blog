@@ -30,7 +30,7 @@ Microsoft merilis Windows 1.0 pada 1985. Ini bukan sistem operasi mandiri dalam 
 
 Windows 2.0 akhirnya mendukung jendela yang saling bertumpuk. Penggunaan untuk bisnis meningkat secara bertahap seiring hadirnya aplikasi andal seperti Excel dan Word.
 
-Windows 3.0 yang dirilis pada 1990 mendukung grafis VGA dan antarmuka yang lebih matang. Ini merupakan versi Windows pertama yang meraih keberhasilan komersial besar dan mengukuhkan peralihan PC ke GUI.
+Windows 3.0 yang dirilis pada 1990 mendukung grafis VGA dan memiliki antarmuka yang lebih matang. Computer History Museum menyebutnya sebagai versi Windows pertama yang berhasil secara komersial. Penyebarannya turut memperluas penggunaan Windows sebagai lingkungan grafis pada PC.
 
 ### Windows 3.1 (1992)
 

@@ -30,7 +30,7 @@ A Microsoft lançou o Windows 1.0 em 1985. Ele não era um sistema operacional i
 
 O Windows 2.0 finalmente permitiu sobrepor janelas. O uso profissional cresceu aos poucos com o surgimento de aplicativos fortes, como Excel e Word.
 
-Lançado em 1990, o Windows 3.0 passou a oferecer suporte a gráficos VGA e uma interface mais refinada. Foi a primeira versão com grande sucesso comercial, consolidando a transição dos PCs para interfaces gráficas.
+Lançado em 1990, o Windows 3.0 passou a oferecer suporte a gráficos VGA e uma interface mais refinada. O Computer History Museum o descreve como a primeira versão do Windows a obter sucesso comercial. Sua adoção ajudou a ampliar o uso do Windows como ambiente gráfico para PCs.
 
 ### Windows 3.1 (1992)
 

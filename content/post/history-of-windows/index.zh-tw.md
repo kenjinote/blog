@@ -30,7 +30,7 @@ Microsoft 於 1985 年推出 Windows 1.0。它不是現代意義下的獨立作�
 
 Windows 2.0 終於支援視窗重疊。隨著 Excel 和 Word 等強大應用程式問世，商業用途也逐漸增加。
 
-1990 年推出的 Windows 3.0 支援 VGA 繪圖，介面也更加成熟。這是第一個取得重大商業成功的 Windows 版本，讓 PC 轉向圖形介面的趨勢確立下來。
+1990 年推出的 Windows 3.0 支援 VGA 繪圖，並提供更成熟的介面。Computer History Museum 將其稱為第一個取得商業成功的 Windows 版本。它的普及有助於 Windows 圖形環境在 PC 上擴展。
 
 ### Windows 3.1（1992 年）
 
