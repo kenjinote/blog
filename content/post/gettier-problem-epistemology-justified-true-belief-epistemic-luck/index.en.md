@@ -280,6 +280,12 @@ Thus, on Nozick’s account, you can know that you have hands and know that havi
 
 ---
 
+### 3.4 Duncan Pritchard’s Anti-Luck Proposal
+
+Duncan Pritchard defends an anti-luck view on which knowledge requires <strong>safety</strong>. Roughly, in nearby possible situations where a person forms the same belief in a similar way, that belief would not easily be false. This differs from Nozick’s <strong>sensitivity</strong> condition, which asks whether the person would refrain from believing $P$ if $P$ were false.
+
+Pritchard argues that safety is a <strong>necessary, but not sufficient, condition</strong> for knowledge. Safety alone is therefore not presented as a complete definition, and questions such as which possible worlds count as nearby remain open. His defense of a modest anti-luck view is one theoretical proposal, not a consensus definition of knowledge. [Pritchard’s defense of safety](https://www.cambridge.org/core/books/abs/sensitivity-principle-in-epistemology/in-defence-of-modest-antiluck-epistemology/4BADF2C07E0A6B97E41C6C64F4952466)
+
 ## 4. Modern Epistemology: Virtues, Safety, and the Function of Knowledge
 
 The Gettier cases prompted several kinds of response. Some proposals add a condition to justified true belief; others revise or reject that analysis.

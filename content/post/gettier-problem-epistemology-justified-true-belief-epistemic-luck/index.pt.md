@@ -75,6 +75,12 @@ Segundo esse diagnóstico, a verdade da crença depende de uma coincidência e s
 
 ---
 
+### A proposta anti-sorte de Duncan Pritchard
+
+Duncan Pritchard defende uma abordagem anti-sorte segundo a qual o conhecimento exige <strong>segurança epistêmica (safety)</strong>. Em termos aproximados, em situações possíveis próximas nas quais uma pessoa forma a mesma crença de modo semelhante, essa crença não seria facilmente falsa. Isso difere da condição de <strong>sensibilidade</strong> de Nozick, que pergunta se a pessoa deixaria de acreditar em $P$ caso $P$ fosse falsa.
+
+Pritchard defende a segurança como condição <strong>necessária, mas não suficiente</strong> para o conhecimento. Portanto, ela não é apresentada como definição completa, e permanece em debate quais situações possíveis contam como próximas. Trata-se de uma proposta teórica, não de uma definição consensual. [Defesa de Pritchard de uma abordagem anti-sorte modesta](https://www.cambridge.org/core/books/abs/sensitivity-principle-in-epistemology/in-defence-of-modest-antiluck-epistemology/4BADF2C07E0A6B97E41C6C64F4952466)
+
 ## 4. Epistemologia das virtudes e IA
 
 - <strong>O modelo AAA de Ernest Sosa</strong>: O conhecimento assemelha-se ao tiro com arco: deve ser preciso (Accurate), hábil (Adroit) e, sobretudo, apropriado (Apt) — a vitória deve provir da virtude do agente, não do acaso.

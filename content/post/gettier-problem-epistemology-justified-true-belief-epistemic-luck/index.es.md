@@ -78,6 +78,12 @@ Según este diagnóstico, la verdad de la creencia depende de una coincidencia y
 
 ---
 
+### La propuesta anti-suerte de Duncan Pritchard
+
+Duncan Pritchard defiende una perspectiva anti-suerte según la cual el conocimiento requiere <strong>seguridad epistémica (safety)</strong>. En términos aproximados, en situaciones posibles cercanas donde una persona forma la misma creencia de manera similar, esa creencia no resultaría fácilmente falsa. Esto difiere de la condición de <strong>sensibilidad</strong> de Nozick, que pregunta si la persona dejaría de creer $P$ en caso de que $P$ fuera falsa.
+
+Pritchard defiende la seguridad como condición <strong>necesaria, pero no suficiente</strong> para el conocimiento. Por tanto, no la presenta como una definición completa; además, sigue en discusión qué situaciones posibles cuentan como cercanas. Es una propuesta teórica, no una definición consensuada. [Defensa de Pritchard de una postura anti-suerte modesta](https://www.cambridge.org/core/books/abs/sensitivity-principle-in-epistemology/in-defence-of-modest-antiluck-epistemology/4BADF2C07E0A6B97E41C6C64F4952466)
+
 ## 4. Epistemología de las virtudes y el dilema de la IA
 
 - <strong>El modelo AAA de Ernest Sosa</strong>: En el modelo de Sosa, el conocimiento se representa mediante un disparo de arco: certero (Accurate), diestro (Adroit) y oportuno (Apt), donde el éxito se atribuye a la competencia y virtud del agente, no a una ráfaga de viento favorable. Es una respuesta desde la epistemología de las virtudes, no una solución universalmente aceptada.

@@ -75,6 +75,12 @@ Nach dieser Deutung beruht die Wahrheit der Überzeugung auf einem Zufall und is
 
 ---
 
+### Duncan Pritchards Anti-Luck-Ansatz
+
+Duncan Pritchard verteidigt einen Anti-Luck-Ansatz, dem zufolge Wissen <strong>Sicherheit (Safety)</strong> voraussetzt. Vereinfacht gesagt: In nahen möglichen Situationen, in denen eine Person auf ähnliche Weise dieselbe Überzeugung bildet, wäre diese Überzeugung nicht leicht falsch. Das unterscheidet sich von Nozicks Bedingung der <strong>Sensitivität</strong>, die fragt, ob die Person $P$ nicht geglaubt hätte, falls $P$ falsch wäre.
+
+Pritchard verteidigt Sicherheit als <strong>notwendige, aber nicht hinreichende Bedingung</strong> für Wissen. Sicherheit allein ist also keine vollständige Definition; auch bleibt umstritten, welche möglichen Situationen als „nah“ gelten. Sein bescheidener Anti-Luck-Ansatz ist ein theoretischer Vorschlag, keine allgemein akzeptierte Definition. [Pritchards Verteidigung der Sicherheit](https://www.cambridge.org/core/books/abs/sensitivity-principle-in-epistemology/in-defence-of-modest-antiluck-epistemology/4BADF2C07E0A6B97E41C6C64F4952466)
+
 ## 4. Tugenderkenntnistheorie und KI-Erkenntnis
 
 - <strong>Ernest Sosas AAA-Modell</strong>: Wahres Wissen ist wie ein meisterhafter Bogenschuss: nicht nur *treffend* (Accurate) und *gekonnt* (Adroit), sondern *adäquat* (Apt) – der Treffer muss dem eigenen Können geschuldet sein, nicht einer Windböe oder einer plötzlichen Änderung der Windrichtung. Das ist eine Antwort innerhalb der Tugenderkenntnistheorie, kein allgemein akzeptierter Abschluss der Debatte.

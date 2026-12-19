@@ -79,6 +79,12 @@ Menurut diagnosis ini, kebenaran keyakinan bergantung pada kebetulan dan terlepa
 
 Setelah perdebatan tanpa henti selama puluhan tahun, filsuf Oxford Timothy Williamson melalui bukunya *Knowledge and Its Limits* (2000) mengembangkan pendekatan Knowledge First: <strong>Knowledge First</strong>. Bagi Williamson, pengetahuan menjadi dasar penjelasan, bukan gabungan keyakinan, kebenaran, dan justifikasi. Mengetahui adalah keadaan mental faktif: yang diketahui hanya hal yang benar. Keyakinan dan justifikasi dijelaskan dengan bertolak dari pengetahuan, bukan sebaliknya.
 
+### Usulan Anti-Keberuntungan Duncan Pritchard
+
+Duncan Pritchard membela pendekatan anti-keberuntungan yang menyatakan bahwa pengetahuan mensyaratkan <strong>keamanan (safety)</strong>. Secara garis besar, dalam kemungkinan-kemungkinan terdekat ketika seseorang membentuk keyakinan yang sama dengan cara serupa, keyakinan itu tidak mudah menjadi keliru. Ini berbeda dari syarat <strong>sensitivitas</strong> Nozick, yang menanyakan apakah orang tersebut tidak akan mempercayai $P$ jika $P$ ternyata salah.
+
+Pritchard membela keamanan sebagai syarat yang <strong>perlu, tetapi tidak cukup</strong> bagi pengetahuan. Jadi, keamanan saja bukan definisi lengkap; penentuan kemungkinan mana yang dianggap “terdekat” juga masih diperdebatkan. Ini adalah satu usulan teoretis, bukan definisi pengetahuan yang disepakati semua pihak. [Pembelaan Pritchard atas pendekatan anti-keberuntungan yang moderat](https://www.cambridge.org/core/books/abs/sensitivity-principle-in-epistemology/in-defence-of-modest-antiluck-epistemology/4BADF2C07E0A6B97E41C6C64F4952466)
+
 ## 4. Epistemologi Kebajikan dan AI
 
 - <strong>Model AAA Ernest Sosa</strong>: Pengetahuan ibarat memanah: harus tepat (Accurate), terampil (Adroit), dan pas (Apt) — keberhasilan harus berasal dari kebajikan intelektual sang agen, bukan dorongan angin kebetulan.

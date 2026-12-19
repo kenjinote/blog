@@ -77,6 +77,12 @@ Selon cette analyse, la vérité de la croyance dépend d’une coïncidence et 
 
 ---
 
+### La proposition anti-chance de Duncan Pritchard
+
+Duncan Pritchard défend une approche anti-chance selon laquelle la connaissance exige la <strong>sûreté (safety)</strong>. En gros, dans des situations possibles proches où une personne forme la même croyance de manière similaire, celle-ci ne serait pas facilement fausse. Cela diffère de la condition de <strong>sensibilité</strong> de Nozick, qui demande si la personne aurait cessé de croire $P$ dans le cas où $P$ serait fausse.
+
+Pritchard défend la sûreté comme une condition <strong>nécessaire, mais non suffisante</strong> de la connaissance. Il ne la présente donc pas comme une définition complète, et la question de savoir quels mondes possibles sont proches reste débattue. Il s’agit d’une proposition théorique, pas d’une définition consensuelle. [La défense par Pritchard d’une approche anti-chance modeste](https://www.cambridge.org/core/books/abs/sensitivity-principle-in-epistemology/in-defence-of-modest-antiluck-epistemology/4BADF2C07E0A6B97E41C6C64F4952466)
+
 ## 4. Épistémologie des vertus et modèles d'IA
 
 - <strong>Le modèle AAA d'Ernest Sosa</strong> : Dans le modèle de Sosa, le savoir est illustré par un tir à l’arc : *précis* (Accurate), *compétent* (Adroit), et surtout *approprié* (Apt) – le succès doit découler du talent du tireur et non d'une bourrasque de vent bienveillante. C’est une réponse de l’épistémologie des vertus, pas une solution universellement admise.

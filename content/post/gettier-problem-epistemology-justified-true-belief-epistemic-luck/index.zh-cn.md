@@ -116,10 +116,11 @@ flowchart TD
 
 面对半个世纪以来修补 JTB 的无休止争论，牛津大学哲学家蒂莫西·威廉姆森（Timothy Williamson）在2000年出版的《知识及其极限》中提出了“知识优先”进路。威廉姆森主张把知识置于解释的基础，而不是把知识分析为信念、真理与证成等因素的组合。知道是一种事实性心灵状态（factive mental state）：只有真命题才能被知道。信念与证成应从知识出发来理解，而非反过来。
 
-### 3.5 邓肯·普里查德的『反运气认识论（Anti-Luck Epistemology）』
+### 3.5 邓肯·普里查德的反运气方案
 
-邓肯·普里查德（Duncan Pritchard）的反运气进路区分介入性运气（如标准盖梯尔案例）与环境性运气（如假谷仓案例），并主张知识应避免相关的认知运气。他的理论把认知能力（Ability）与反运气条件（常以安全性 Safety 表述）都纳入分析；这是他的理论方案，并非所有认识论者共同接受的知识定义。安全性大意是：在相关的相近可能情形中，主体不容易形成同样但为假的信念。
+邓肯·普里查德主张一种反运气进路，认为知识必须满足<strong>安全性（Safety）</strong>。粗略地说，在主体以相似方式形成同一信念的相近可能情形中，该信念不应轻易为假。这不同于诺齐克的<strong>敏感性（Sensitivity）</strong>条件；后者问的是：如果 $P$ 为假，主体是否就不会相信 $P$。
 
+普里查德把安全性视为知识的<strong>必要条件，而非充分条件</strong>，因此并未将其当作知识的完整定义。哪些可能情形算“相近”仍有争论。这是他提出的一种理论方案，并非公认的知识定义。[普里查德对温和反运气认识论的辩护](https://www.cambridge.org/core/books/abs/sensitivity-principle-in-epistemology/in-defence-of-modest-antiluck-epistemology/4BADF2C07E0A6B97E41C6C64F4952466)
 ## 4. 德性认识论与知识的功能主义
 
 - <strong>索萨的德性认识论（Virtue Epistemology）</strong>：将知识比作射箭的“AAA模型”（Accurate 命中、Adroit 技艺精湛、Apt 适格）。知识是<strong>归因于主体智识德性与能力的认知成功</strong>，这一模型把知识解释为能力促成的认知成功，是应对盖梯尔案例的一种德性认识论思路。
