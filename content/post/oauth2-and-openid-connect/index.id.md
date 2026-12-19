@@ -24,7 +24,7 @@ Dalam dunia nyata, ini setara dengan tindakan membuktikan identitas Anda dengan 
 Pada sistem, ini berupa memasukkan ID pengguna dan kata sandi, autentikasi biometrik (sidik jari atau wajah), atau autentikasi multi-faktor (MFA) menggunakan smartphone.
 
 ### Otorisasi (Authorization / AuthZ)
-Ini adalah proses untuk mengontrol **"Apa yang dapat Anda lakukan? (What can you do?)"**.
+Paspor dapat membuktikan identitas, tetapi tidak dengan sendirinya menentukan apakah Anda boleh memasuki ruang VIP atau melihat berkas rahasia.
 Dalam dunia nyata, terlepas dari apakah Anda memiliki paspor atau tidak, ini adalah tindakan untuk menilai "apakah Anda memiliki wewenang untuk memasuki ruang VIP ini" atau "apakah Anda dapat melihat dokumen rahasia ini".
 Pada sistem, ini berupa kontrol akses seperti "pengguna umum hanya diizinkan untuk membaca, sedangkan administrator juga diizinkan untuk menulis/menghapus".
 
@@ -52,7 +52,7 @@ Untuk memahami OAuth 2.0, kita perlu memahami 4 peran (roles) ini.
 4. **Server Sumber Daya (Resource Server)**: Server yang menyimpan data pengguna, memverifikasi akses token, dan menyediakan data (misal: Google Photo API).
 
 ### Alur Kode Otorisasi (Authorization Code Flow)
-OAuth 2.0 memiliki beberapa alur (tipe grant), tetapi yang paling aman dan umum adalah "Alur Kode Otorisasi".
+Panduan keamanan OAuth 2.0 saat ini merekomendasikan Authorization Code grant dengan PKCE. PKCE wajib untuk public client dan juga direkomendasikan untuk confidential client ([RFC 9700](https://www.rfc-editor.org/rfc/rfc9700.html)).
 
 ```mermaid
 sequenceDiagram
@@ -62,17 +62,17 @@ sequenceDiagram
     participant Resource as Server Sumber Daya
 
     User->>Client: Mulai menggunakan layanan
-    Client->>User: Redirect ke Server Otorisasi
+    Client->>User: Mengalihkan ke server otorisasi (PKCE code_challenge)
     User->>AuthZ: Login dan persetujuan wewenang (layar persetujuan)
     AuthZ->>User: Memberikan kode otorisasi dan redirect
     User->>Client: Menyerahkan kode otorisasi
-    Client->>AuthZ: Mengirimkan kode otorisasi + rahasia klien (client secret)
+    Client->>AuthZ: Tukarkan kode bersama `code_verifier` (PKCE); autentikasi confidential client juga
     AuthZ->>Client: Menerbitkan akses token
     Client->>Resource: Menunjukkan akses token dan meminta data
     Resource->>Client: Mengembalikan data
 ```
 
-Poin terbesar dari alur ini adalah **akses token tidak melewati browser pengguna (frontend)**. Hanya tiket sementara berupa kode otorisasi yang melewati frontend, sedangkan akses token yang sebenarnya hanya dipertukarkan di backend (antara klien dan server otorisasi). Hal ini secara signifikan mengurangi risiko kebocoran token.
+Authorization Code grant mengirim kode otorisasi berumur singkat melalui browser, lalu menukarnya dengan token di endpoint token. Confidential client di sisi server melakukan pertukaran di backend sehingga access token tidak melewati browser. SPA berbasis browser dan aplikasi native adalah public client yang menerima token sendiri. Client secret yang disematkan di aplikasi seperti itu tidak benar-benar rahasia; gunakan PKCE dan lindungi token agar tidak terekspos.
 
 ## 3. Risiko Menggunakan OAuth untuk Autentikasi
 
@@ -85,7 +85,7 @@ Akses token hanya menunjukkan "wewenang untuk mengakses sumber daya tertentu", d
 Ada risiko seperti "Serangan Substitusi Token (Token Substitution Attack)" di mana klien berbahaya lain (Aplikasi B) yang telah memperoleh akses token mengirimkannya ke klien target (Aplikasi A) dan mencoba untuk login.
 
 ### 2. Kurangnya Informasi Peristiwa Autentikasi
-Akses token OAuth tidak berisi informasi tentang "kapan" atau "bagaimana" pengguna diautentikasi. Pihak klien tidak dapat membedakan apakah pengguna baru saja login, atau apakah hanya ada sesi yang tersisa dari login sebelumnya.
+OAuth 2.0 tidak menstandarkan klaim peristiwa autentikasi di dalam access token. Format dan atributnya bergantung pada implementasi; token tertentu dapat memuat data autentikasi khusus. Karena itu, jangan anggap access token sebagai bukti autentikasi pengguna. Jika aplikasi memerlukan waktu atau metode autentikasi, gunakan ID Token OIDC dan validasi klaim seperti `auth_time`, `acr`, atau `amr` jika tersedia.
 
 ## 4. Lahirnya OpenID Connect (OIDC)
 
@@ -96,16 +96,19 @@ OIDC dibuat sebagai ekstensi dari spesifikasi OAuth 2.0. Singkatnya, ini adalah 
 Jika OAuth 2.0 menerbitkan "akses token (kunci kamar hotel)", OIDC menerbitkan "ID Token (kartu identitas)" sebagai tambahannya.
 
 ### Peran ID Token
-ID Token adalah data dengan tanda tangan digital dari server otorisasi yang menjamin bahwa "pengguna ini benar-benar telah diautentikasi". Klien dapat memverifikasi ID token ini untuk secara aman mengidentifikasi "siapa yang telah login".
+OpenID Connect menetapkan ID Token sebagai JWT. RFC 7519 menjelaskan format umum JWT yang dapat ditandatangani, dilindungi dengan MAC, atau dienkripsi.
 
 ## 5. Cara Kerja dan Verifikasi JWT (JSON Web Token)
-
-Entitas dari ID Token yang diterbitkan di OIDC dalam banyak kasus direpresentasikan dalam format **JWT (JSON Web Token)**. JWT adalah standar terbuka (RFC 7519) untuk mengirimkan informasi secara aman dalam format JSON.
+Bagian ini menjelaskan struktur JWT dan pemeriksaan yang diperlukan saat memvalidasi ID Token OIDC.
 
 ### Struktur JWT
-JWT terdiri dari tiga string yang di-encode dengan Base64URL dan dipisahkan oleh `.` (titik).
+JWT merepresentasikan klaim dalam format ringkas yang aman untuk URL ([RFC 7519](https://www.rfc-editor.org/rfc/rfc7519.html)). JWS melindungi integritas dengan tanda tangan atau MAC; JWE mengenkripsi klaim.
+
+JWS ringkas yang ditandatangani memiliki tiga bagian berikut secara berurutan:
 
 `Header.Payload.Signature`
+
+Bentuk tiga bagian di bawah adalah contoh JWS ringkas; JWE ringkas biasanya memiliki lima bagian. Base64URL adalah pengodean, bukan enkripsi. Payload JWT bertanda tangan tetap dapat dibaca jika tidak dienkripsi secara terpisah; jangan menyimpan rahasia dalam JWT yang tidak dienkripsi. Dalam OIDC, `sub` mengidentifikasi pengguna dalam ruang nama issuer dan `aud` mencakup client ID.
 
 1. **Header (Header)**:
    Berisi informasi meta seperti jenis token (JWT) dan algoritma yang digunakan untuk tanda tangan (misal: RS256).
@@ -116,16 +119,20 @@ JWT terdiri dari tiga string yang di-encode dengan Base64URL dan dipisahkan oleh
    - `aud` (Audience): Penerima token (ID Klien).
    - `exp` (Expiration Time): Waktu kedaluwarsa token.
    - `iat` (Issued At): Waktu saat token diterbitkan.
-3. **Signature (Tanda Tangan)**:
-   Tanda tangan digital yang dibuat menggunakan kunci rahasia pada gabungan Header dan Payload. Ini menjamin bahwa data tidak diubah.
+
+3. **Tanda tangan / tag autentikasi**: Tanda tangan JWS atau MAC melindungi header dan payload dari perubahan tanpa terdeteksi, tetapi tidak menyembunyikan isinya. Tanda tangan asimetris memakai kunci privat untuk menandatangani dan kunci publik pasangannya untuk memverifikasi; MAC memakai rahasia bersama.
 
 ### Proses Verifikasi JWT
-Agar klien dapat mempercayai JWT (ID Token) yang diterimanya, proses verifikasi berikut ini sangat penting. Jika ini diabaikan, akan memungkinkan login tidak sah menggunakan token palsu.
+Sebelum mengandalkan ID Token, ikuti aturan validasi dalam [OpenID Connect Core](https://openid.net/specs/openid-connect-core-1_0.html). Dalam Authorization Code flow, spesifikasi juga mengizinkan validasi server TLS untuk token yang diterima langsung dari endpoint token sebagai pengganti validasi tanda tangan.
 
-1. **Verifikasi Tanda Tangan**: Memastikan apakah Signature benar (Header dan Payload tidak diubah) menggunakan kunci publik (diperoleh melalui JWKS dll.) yang dipublikasikan oleh server otorisasi.
+1. **Tanda tangan dan algoritme**: Terima hanya algoritme tanda tangan yang dikonfigurasi untuk issuer, lalu verifikasi dengan material kunci issuer yang sesuai (misalnya kunci publik JWKS untuk tanda tangan asimetris atau rahasia bersama yang dikonfigurasi untuk MAC).
 2. **Konfirmasi `iss` (Issuer)**: Memastikan apakah token diterbitkan oleh server otorisasi yang diharapkan.
 3. **Konfirmasi `aud` (Audience)**: Memastikan apakah token diterbitkan untuk aplikasi Anda sendiri. (Untuk mencegah token yang ditujukan untuk aplikasi lain disalahgunakan).
 4. **Konfirmasi `exp` (Expiration)**: Memastikan apakah masa berlaku token belum berakhir.
+
+5. **Periksa `nonce`**: Jika permintaan autentikasi mengirim `nonce`, pastikan ID Token berisi nilai yang sama.
+
+Dalam OIDC, `aud` harus mencakup `client_id` Anda; percayai audience tambahan hanya jika memang diharapkan, dan validasi `azp` jika ada beberapa audience. `iss` harus sama persis dengan issuer yang diharapkan. Terima hanya algoritme yang dikonfigurasi untuk issuer tersebut.
 
 ## Kesimpulan
 

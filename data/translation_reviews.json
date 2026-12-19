@@ -33671,6 +33671,138 @@
       "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/zero-trust-architecture-beyondcorp/review.json",
       "evidenceHash": "83fd10c9ac99bea28c1e83aebf8e360499cb49b1d45982359572ccc3b9ad4057"
+    },
+    "post/oauth2-and-openid-connect/index.en.md": {
+      "source": "post/oauth2-and-openid-connect/index.md",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "d9077c0dd360db4e1a9335a6a1f346ccb24bf39232d0ad27b6d21da1a81ad26d",
+      "translationHash": "e894d2965071f8fd9aef0bf2c14321f5b8bbdcb2bd41f7181ab1d96f04c603ec",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "evidence": "docs/translation-review/post/oauth2-and-openid-connect/review.json",
+      "evidenceHash": "dd4771def45e0b2536086b12c503d6b66aa96cd3b68f593038ba61083215e2b3"
+    },
+    "post/oauth2-and-openid-connect/index.zh-cn.md": {
+      "source": "post/oauth2-and-openid-connect/index.md",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "d9077c0dd360db4e1a9335a6a1f346ccb24bf39232d0ad27b6d21da1a81ad26d",
+      "translationHash": "5076fc9918781a3e161b80db5173c6c8aeb8917a0d3c953059a834f5dede1db2",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "evidence": "docs/translation-review/post/oauth2-and-openid-connect/review.json",
+      "evidenceHash": "5a2767c16b6e3c0fb69efa00d3c3d53740595f917446cf37302dee2cbb9bf365"
+    },
+    "post/oauth2-and-openid-connect/index.es.md": {
+      "source": "post/oauth2-and-openid-connect/index.md",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "d9077c0dd360db4e1a9335a6a1f346ccb24bf39232d0ad27b6d21da1a81ad26d",
+      "translationHash": "7836499ab229facf6f032087dfee0564786365447f65760a33ab6b51c24821bf",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "evidence": "docs/translation-review/post/oauth2-and-openid-connect/review.json",
+      "evidenceHash": "6f763d8437f9a1a7cfae576030c341531d824397cbfc8b981361fc4b4e7f3525"
+    },
+    "post/oauth2-and-openid-connect/index.ko.md": {
+      "source": "post/oauth2-and-openid-connect/index.md",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "d9077c0dd360db4e1a9335a6a1f346ccb24bf39232d0ad27b6d21da1a81ad26d",
+      "translationHash": "188919ba292534032ce9e751cc55fdd27f5c83fb722286ed379b519d47abb549",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "evidence": "docs/translation-review/post/oauth2-and-openid-connect/review.json",
+      "evidenceHash": "3d62fe56f2fa25d259fe4f07c8fe8f730342c5609b7c75e949ccff34d68466d3"
+    },
+    "post/oauth2-and-openid-connect/index.pt.md": {
+      "source": "post/oauth2-and-openid-connect/index.md",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "d9077c0dd360db4e1a9335a6a1f346ccb24bf39232d0ad27b6d21da1a81ad26d",
+      "translationHash": "efe0d7fff22ef7a2617b18e220ff0ef4ae9d6090c491f5336c77017f39824d3d",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "evidence": "docs/translation-review/post/oauth2-and-openid-connect/review.json",
+      "evidenceHash": "1440fc31320d4fc010a1a48d8412836e011c3b594b3c7faa6d0a85715e2fab4d"
+    },
+    "post/oauth2-and-openid-connect/index.zh-tw.md": {
+      "source": "post/oauth2-and-openid-connect/index.md",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "d9077c0dd360db4e1a9335a6a1f346ccb24bf39232d0ad27b6d21da1a81ad26d",
+      "translationHash": "05cfecd087abe9d1ecc86a17d7f856eaa28a657aa887c760f9c8a3318e4a6c64",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "evidence": "docs/translation-review/post/oauth2-and-openid-connect/review.json",
+      "evidenceHash": "c280ff3bdfa51c6baf938fd899baeb638bd531e13c4c07423cd480bb637b0944"
+    },
+    "post/oauth2-and-openid-connect/index.hi.md": {
+      "source": "post/oauth2-and-openid-connect/index.md",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "d9077c0dd360db4e1a9335a6a1f346ccb24bf39232d0ad27b6d21da1a81ad26d",
+      "translationHash": "8657a12887411add03db9723ebc0f4a8e4938b9979fb6c289398fc380cbb940f",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "evidence": "docs/translation-review/post/oauth2-and-openid-connect/review.json",
+      "evidenceHash": "01bd9072e0970c4a49517b1ccd58c334c1d64828b5c495c19e271004f8e3bfe2"
+    },
+    "post/oauth2-and-openid-connect/index.fr.md": {
+      "source": "post/oauth2-and-openid-connect/index.md",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "d9077c0dd360db4e1a9335a6a1f346ccb24bf39232d0ad27b6d21da1a81ad26d",
+      "translationHash": "e9894cfc48df609694bf5ee941140ec31530f652466d38d674737690fcaaa1a5",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "evidence": "docs/translation-review/post/oauth2-and-openid-connect/review.json",
+      "evidenceHash": "acd1d7b3e7e09900e29d0691372d88315b5723b3252ea9fba0c98e82098e0eda"
+    },
+    "post/oauth2-and-openid-connect/index.de.md": {
+      "source": "post/oauth2-and-openid-connect/index.md",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "d9077c0dd360db4e1a9335a6a1f346ccb24bf39232d0ad27b6d21da1a81ad26d",
+      "translationHash": "c530cc50bd4c988dd0dbb6d81f5857b4e456b049ae19af447a1cf96bf5830106",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "evidence": "docs/translation-review/post/oauth2-and-openid-connect/review.json",
+      "evidenceHash": "87404ba34d2a7493df007c7b00f86dd5f700315dbe09b89a81af519ea388ca71"
+    },
+    "post/oauth2-and-openid-connect/index.ar.md": {
+      "source": "post/oauth2-and-openid-connect/index.md",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "d9077c0dd360db4e1a9335a6a1f346ccb24bf39232d0ad27b6d21da1a81ad26d",
+      "translationHash": "6c853ead140c1e24dc06fd5998c32d306c85e82a2496adf98b4476538bf1fe13",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "evidence": "docs/translation-review/post/oauth2-and-openid-connect/review.json",
+      "evidenceHash": "366a8a413ca3c49c456d64344c51b8374eda42fd8008ce861a66815e90ab781a"
+    },
+    "post/oauth2-and-openid-connect/index.ru.md": {
+      "source": "post/oauth2-and-openid-connect/index.md",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "d9077c0dd360db4e1a9335a6a1f346ccb24bf39232d0ad27b6d21da1a81ad26d",
+      "translationHash": "5a559d72eee0e8290d558370ad6138e38eb3af67ca263d1d4168864da4859380",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "evidence": "docs/translation-review/post/oauth2-and-openid-connect/review.json",
+      "evidenceHash": "f86313f69b9246f3691987b213d86637506128e6ee5f8d4d019c30af58cfe5f1"
+    },
+    "post/oauth2-and-openid-connect/index.id.md": {
+      "source": "post/oauth2-and-openid-connect/index.md",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "d9077c0dd360db4e1a9335a6a1f346ccb24bf39232d0ad27b6d21da1a81ad26d",
+      "translationHash": "21d5a5ff85935619fabb648aa1b0833620bf536528b11dd0167abba845a4591c",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "evidence": "docs/translation-review/post/oauth2-and-openid-connect/review.json",
+      "evidenceHash": "3eb96b6a3ad173803a5d73a5a8b3d4bad324b7fd1889314d8f889b0f0be04623"
     }
   }
 }

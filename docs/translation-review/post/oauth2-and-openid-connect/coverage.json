@@ -1,0 +1,120 @@
+{
+  "version": 1,
+  "article": "post/oauth2-and-openid-connect",
+  "source": "post/oauth2-and-openid-connect/index.md",
+  "reviewedAt": "2026-12-19",
+  "reviewer": "Codex (AI)",
+  "scope": "Complete article-to-translation comparison for all existing language editions, including claims, terminology, code/diagram blocks, summaries, and links. This is an AI review, not native editorial sign-off.",
+  "languages": [
+    "en",
+    "zh-cn",
+    "es",
+    "ko",
+    "pt",
+    "zh-tw",
+    "hi",
+    "fr",
+    "de",
+    "ar",
+    "ru",
+    "id"
+  ],
+  "structure": {
+    "sourceHeadingLines": 17,
+    "sourceMermaidDiagrams": 1,
+    "translations": {
+      "en": {
+        "headingLines": 17,
+        "mermaidDiagrams": 1,
+        "fencedBlocks": 1,
+        "sourceHash": "d9077c0dd360db4e1a9335a6a1f346ccb24bf39232d0ad27b6d21da1a81ad26d",
+        "translationHash": "e894d2965071f8fd9aef0bf2c14321f5b8bbdcb2bd41f7181ab1d96f04c603ec"
+      },
+      "zh-cn": {
+        "headingLines": 17,
+        "mermaidDiagrams": 1,
+        "fencedBlocks": 1,
+        "sourceHash": "d9077c0dd360db4e1a9335a6a1f346ccb24bf39232d0ad27b6d21da1a81ad26d",
+        "translationHash": "5076fc9918781a3e161b80db5173c6c8aeb8917a0d3c953059a834f5dede1db2"
+      },
+      "es": {
+        "headingLines": 17,
+        "mermaidDiagrams": 1,
+        "fencedBlocks": 1,
+        "sourceHash": "d9077c0dd360db4e1a9335a6a1f346ccb24bf39232d0ad27b6d21da1a81ad26d",
+        "translationHash": "7836499ab229facf6f032087dfee0564786365447f65760a33ab6b51c24821bf"
+      },
+      "ko": {
+        "headingLines": 17,
+        "mermaidDiagrams": 1,
+        "fencedBlocks": 1,
+        "sourceHash": "d9077c0dd360db4e1a9335a6a1f346ccb24bf39232d0ad27b6d21da1a81ad26d",
+        "translationHash": "188919ba292534032ce9e751cc55fdd27f5c83fb722286ed379b519d47abb549"
+      },
+      "pt": {
+        "headingLines": 17,
+        "mermaidDiagrams": 1,
+        "fencedBlocks": 1,
+        "sourceHash": "d9077c0dd360db4e1a9335a6a1f346ccb24bf39232d0ad27b6d21da1a81ad26d",
+        "translationHash": "efe0d7fff22ef7a2617b18e220ff0ef4ae9d6090c491f5336c77017f39824d3d"
+      },
+      "zh-tw": {
+        "headingLines": 17,
+        "mermaidDiagrams": 1,
+        "fencedBlocks": 1,
+        "sourceHash": "d9077c0dd360db4e1a9335a6a1f346ccb24bf39232d0ad27b6d21da1a81ad26d",
+        "translationHash": "05cfecd087abe9d1ecc86a17d7f856eaa28a657aa887c760f9c8a3318e4a6c64"
+      },
+      "hi": {
+        "headingLines": 17,
+        "mermaidDiagrams": 1,
+        "fencedBlocks": 1,
+        "sourceHash": "d9077c0dd360db4e1a9335a6a1f346ccb24bf39232d0ad27b6d21da1a81ad26d",
+        "translationHash": "8657a12887411add03db9723ebc0f4a8e4938b9979fb6c289398fc380cbb940f"
+      },
+      "fr": {
+        "headingLines": 17,
+        "mermaidDiagrams": 1,
+        "fencedBlocks": 1,
+        "sourceHash": "d9077c0dd360db4e1a9335a6a1f346ccb24bf39232d0ad27b6d21da1a81ad26d",
+        "translationHash": "e9894cfc48df609694bf5ee941140ec31530f652466d38d674737690fcaaa1a5"
+      },
+      "de": {
+        "headingLines": 17,
+        "mermaidDiagrams": 1,
+        "fencedBlocks": 1,
+        "sourceHash": "d9077c0dd360db4e1a9335a6a1f346ccb24bf39232d0ad27b6d21da1a81ad26d",
+        "translationHash": "c530cc50bd4c988dd0dbb6d81f5857b4e456b049ae19af447a1cf96bf5830106"
+      },
+      "ar": {
+        "headingLines": 17,
+        "mermaidDiagrams": 1,
+        "fencedBlocks": 1,
+        "sourceHash": "d9077c0dd360db4e1a9335a6a1f346ccb24bf39232d0ad27b6d21da1a81ad26d",
+        "translationHash": "6c853ead140c1e24dc06fd5998c32d306c85e82a2496adf98b4476538bf1fe13"
+      },
+      "ru": {
+        "headingLines": 17,
+        "mermaidDiagrams": 1,
+        "fencedBlocks": 1,
+        "sourceHash": "d9077c0dd360db4e1a9335a6a1f346ccb24bf39232d0ad27b6d21da1a81ad26d",
+        "translationHash": "5a559d72eee0e8290d558370ad6138e38eb3af67ca263d1d4168864da4859380"
+      },
+      "id": {
+        "headingLines": 17,
+        "mermaidDiagrams": 1,
+        "fencedBlocks": 1,
+        "sourceHash": "d9077c0dd360db4e1a9335a6a1f346ccb24bf39232d0ad27b6d21da1a81ad26d",
+        "translationHash": "21d5a5ff85935619fabb648aa1b0833620bf536528b11dd0167abba845a4591c"
+      }
+    }
+  },
+  "findings": [
+    "Replaced “safest and most common” with current authorization-code-plus-PKCE guidance; PKCE required for public clients and recommended for confidential clients.",
+    "Limited the no-browser-token claim to server-side confidential clients; clarified public-client behavior and that embedded client secrets are not secret.",
+    "Clarified that OAuth does not standardize authentication-event claims in access tokens; use OIDC ID Token claims when the application needs them.",
+    "Clarified ID Tokens are JWTs, JWT may use signed/MAC-protected JWS or encrypted JWE, three-part JWS versus five-part compact JWE, and Base64URL encoding is not encryption.",
+    "Expanded OIDC validation to issuer/client audience/algorithm/nonce requirements and documented the code-flow TLS validation option.",
+    "Clarified the passport analogy and corrected the Traditional Chinese translation of “password anti-pattern.”"
+  ]
+}
