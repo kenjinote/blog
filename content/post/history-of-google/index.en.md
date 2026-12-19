@@ -1,4 +1,4 @@
----
+﻿---
 title: "The History of Google: From Search Engine to AI-First Company"
 description: "Google’s history from PageRank to the Transformer era"
 slug: "history-of-google"
@@ -21,15 +21,16 @@ The verb “to Google” has long appeared in dictionaries around the world. It 
 
 This article traces how Google evolved from a small project by two students, Larry Page and Sergey Brin, into an AI-first company, and looks at the history and technical breakthroughs behind that change.
 
-## 1. Stanford, BackRub, and the Birth of PageRank (Late 1990s)
+## 1. From Stanford research to PageRank (1995–1998)
 
-Google’s story began on the Stanford University campus in the summer of 1995. Larry Page, a University of Michigan graduate considering graduate study at Stanford, met Sergey Brin, who showed him around campus. The two had very different personalities, but connected over a shared interest: how to organize the enormous amount of information on the web.
+According to Google’s company history, Larry Page was considering graduate study at Stanford in 1995, and Stanford student Sergey Brin was assigned to show him around campus. The following year, they began working together on ways to organize information on the Web.
 
-In 1996, they began building BackRub, a [search engine](/en/p/how-search-engines-work/). At the time, many search engines ranked pages largely by how often a query’s keywords appeared on each page. This could place low-quality or irrelevant pages near the top.
+In 1996, they built a crawler to examine the Web’s link structure and called it BackRub. Their research into links between pages led to an early prototype of [Google Search](/en/p/how-search-engines-work/).
 
-Page and Brin developed PageRank, an algorithm inspired by the way citations can indicate the importance of an academic paper. Their hypothesis was that a page linked to by many high-quality pages was itself likely to be valuable. By mathematically analyzing the web’s link structure, they achieved a major improvement in search relevance.
+PageRank applied the idea of academic citations to web links. It considered the importance of linking pages and how many outgoing links they had, rather than simply counting incoming links. In their 1998 paper, Page and Brin described a Google prototype that used link structure together with page text to rank results and aimed to produce more satisfying results than existing systems.
 
-On September 4, 1998, they incorporated Google Inc. The name came from “googol,” the mathematical term for 10 to the power of 100, reflecting their ambition to organize the web’s seemingly boundless information. The company’s first office was a friend’s garage in Menlo Park, California; that friend was Susan Wojcicki, who later became YouTube’s CEO.
+Google Inc. was established in 1998. Its name is a play on “googol,” the number 1 followed by 100 zeros. The company’s first office was a garage in Menlo Park, California, owned by Susan Wojcicki.
+
 
 ## 2. Online advertising and IPO: from AdWords to a public listing (2000–2004)
 

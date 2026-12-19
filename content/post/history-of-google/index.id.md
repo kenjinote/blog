@@ -1,4 +1,4 @@
----
+﻿---
 title: "Sejarah Google: dari mesin pencari menuju perusahaan AI-first"
 description: "Perjalanan Google dari PageRank hingga era Transformer"
 slug: "history-of-google"
@@ -21,15 +21,16 @@ Kata kerja “googling” sudah lama masuk ke kamus di berbagai negara. Sulit me
 
 Artikel ini menelusuri perjalanan Google dari proyek kecil dua mahasiswa, Larry Page dan Sergey Brin, hingga menjadi perusahaan yang mengutamakan AI, serta membahas sejarah dan terobosan teknis di balik perubahan tersebut.
 
-## 1. Stanford, BackRub, dan lahirnya PageRank (akhir 1990-an)
+## 1. Dari riset di Stanford ke PageRank (1995–1998)
 
-Kisah Google bermula di kampus Stanford University pada musim panas 1995. Larry Page, lulusan University of Michigan yang sedang mempertimbangkan studi pascasarjana di Stanford, bertemu Sergey Brin yang mengantarnya berkeliling kampus. Kepribadian mereka berbeda, tetapi keduanya tertarik pada pertanyaan yang sama: bagaimana menata informasi web yang sangat besar?
+Menurut sejarah resmi Google, Larry Page sedang mempertimbangkan studi pascasarjana di Stanford pada 1995, lalu Sergey Brin, mahasiswa di sana, ditugaskan untuk mengajaknya berkeliling kampus. Pada tahun berikutnya, mereka mulai bekerja sama untuk mengatur informasi di web.
 
-Pada 1996, mereka mulai membuat BackRub, sebuah [mesin pencari](/id/p/how-search-engines-work/). Saat itu banyak mesin pencari mengurutkan halaman terutama berdasarkan seberapa sering kata kunci muncul. Akibatnya, halaman yang kurang relevan atau bermutu rendah dapat berada di posisi atas.
+Pada 1996, mereka membuat perayap untuk memeriksa struktur tautan web dan menamainya BackRub. Riset mereka tentang hubungan antarhalaman berkembang menjadi prototipe awal [Google Search](/id/p/how-search-engines-work/).
 
-Page dan Brin merancang PageRank, algoritma yang terinspirasi oleh gagasan bahwa kutipan menunjukkan pentingnya karya akademis. Menurut hipotesis mereka, halaman yang ditautkan oleh banyak halaman bermutu kemungkinan juga bernilai. Analisis matematis atas struktur tautan web meningkatkan relevansi hasil pencarian secara signifikan.
+PageRank menerapkan gagasan kutipan akademik pada tautan web. Algoritme ini memperhitungkan pentingnya halaman yang memberi tautan serta jumlah tautan keluar dari halaman tersebut, bukan sekadar menghitung tautan masuk. Dalam makalah 1998, Page dan Brin menjelaskan prototipe Google yang menggunakan struktur tautan bersama teks halaman untuk mengurutkan hasil dan bertujuan memberikan hasil yang lebih memuaskan daripada sistem yang ada.
 
-Pada 4 September 1998, mereka mendirikan Google Inc. Namanya berasal dari “googol”, istilah matematika untuk 10 pangkat 100, dan mencerminkan ambisi untuk menata informasi web yang seolah tak terbatas. Kantor pertamanya adalah garasi seorang teman di Menlo Park, California: Susan Wojcicki, yang kemudian menjadi CEO YouTube.
+Google Inc. didirikan pada 1998. Namanya merupakan permainan kata dari “googol”, angka 1 yang diikuti 100 nol. Kantor pertama perusahaan berada di sebuah garasi di Menlo Park, California, yang dimiliki Susan Wojcicki.
+
 
 ## 2. Iklan online dan IPO: dari AdWords ke pencatatan saham (2000–2004)
 
