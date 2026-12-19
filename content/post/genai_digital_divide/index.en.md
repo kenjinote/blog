@@ -38,44 +38,17 @@ flowchart TD
 
 Moving beyond the boundaries of prompt engineering, we have now entered a stage where systems are made to autonomously solve problems using multi-agent frameworks like LangChain, AutoGen, and CrewAI. Between the "class that draws the blueprints and lets AI execute them" and the "class that still performs routine work manually," a divergence in productivity is occurring at a speed that humanity has never experienced before.
 
-## 3. The Matthew Effect of Productivity: Visualizing the Divide through a Mathematical Approach
+## 3. Generative AI productivity effects: measured results and their limits
 
-The "Matthew Effect," derived from the New Testament saying "For to everyone who has, more will be given, and he will have abundance; but from him who does not have, even what he has will be taken away," refers in sociology and economics to a phenomenon where early advantages lead to cumulative benefits. With the introduction of Generative AI, this Matthew Effect is strongly manifesting in the labor market and knowledge production.
+Generative AI can affect task time and output quality, but its effects vary by task and worker. In a randomized experiment with 453 professionals doing writing tasks, the group using ChatGPT took 40% less time on average and received quality ratings 18% higher ([Noy & Zhang, 2023](https://pubmed.ncbi.nlm.nih.gov/37440646/)). A separate field study of 5,179 customer-support agents found that generative AI increased issues resolved per hour by 14% on average and by 34% for novice and lower-skilled workers, while the effect was small for experienced, highly skilled workers ([Brynjolfsson et al., 2023](https://www.nber.org/papers/w31161)). These findings come from different tasks and settings and are not directly comparable.
 
-The productivity of an individual who effectively uses AI grows exponentially, not linearly, with time. This is because the time saved by AI can be further invested in building more advanced AI systems, optimizing prompts, and self-learning. Let us express this with a mathematical model.
-
-The productivity of a non-AI user $P_{human}(t)$ and the productivity of an AI orchestrator $P_{AI}(t)$ at a given time $t$ can be represented by the following models, respectively.
+They do not establish that AI users’ productivity grows exponentially or that people who do not use AI can never catch up mathematically. As a simple illustration, let $s$ be the share of equally weighted tasks that AI can assist with, and let $g$ be the relative increase in output on those tasks while maintaining quality. The overall output ratio is:
 
 $$
-P_{human}(t) = P_0 (1 + r_{human})^t
-$$
-Here, $P_0$ is the initial productivity, and $r_{human}$ is the natural human learning rate (growth rate based on the experience curve). Generally, $r_{human}$ is very small, and growth tends to be arithmetic.
-
-On the other hand, the productivity of a user who fully utilizes AI combines the capability improvement rate of the AI model being used, $r_{model}$, and the compound interest effect of workflow automation by AI, $\alpha$.
-
-$$
-P_{AI}(t) = P_0 \cdot \exp\left( \int_0^t (r_{human} + \alpha \cdot r_{model}(\tau)) d\tau \right)
+\frac{Q_{AI}}{Q_0} = (1-s) + s(1+g) = 1 + sg
 $$
 
-Because the AI model itself is evolving exponentially (an increase in parameter count and computational complexity based on scaling laws), $r_{model}(t)$ itself increases over time. As a result, the difference in productivity between the two, $\Delta P(t)$, rapidly widens.
-
-$$
-\Delta P(t) = P_{AI}(t) - P_{human}(t)
-$$
-
-The graph below visually shows this divergence.
-
-```mermaid
-xychart-beta
-    title "Productivity Divergence Over Time (The Matthew Effect)"
-    x-axis ["Year 1", "Year 2", "Year 3", "Year 4", "Year 5", "Year 6"]
-    y-axis "Output Volume" 0 --> 200
-    line [10, 15, 30, 60, 110, 180]
-    line [10, 12, 14, 16, 18, 20]
-```
-*(Note: The blue line represents the productivity of the AI orchestrator, and the lower line represents the productivity of the non-AI user)*
-
-In the first year, the difference seems negligible, but each time the AI model evolves from GPT-3 to GPT-4, and further to its next generation, AI users enjoy a dramatic leap in productivity simply by plugging the new model into their existing automation pipelines. It becomes mathematically closer to impossible over time for non-AI users to close this gap.
+Here, $Q_0$ is output before AI use. This explanatory model excludes setup and review costs and changes in quality; it is not a forecast. To estimate actual effects, measure both quality and verification costs in the workflow at hand. Access to AI, skill in using it, and ability to verify its output may shape inequality, but whether the gap widens or narrows is an empirical question.
 
 ## 4. The Hardware Divide: The Wall of Local Inference and the Trap of Cloud APIs
 

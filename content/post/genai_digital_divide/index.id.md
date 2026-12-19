@@ -38,44 +38,17 @@ flowchart TD
 
 Melampaui batas rekayasa prompt (prompt engineering), kita kini telah memasuki tahap di mana sistem dapat memecahkan masalah secara otonom menggunakan kerangka kerja multi-agen (multi-agent frameworks) seperti LangChain, AutoGen, dan CrewAI. Antara "kelompok yang merancang cetak biru dan membiarkan AI mengeksekusinya" dan "kelompok yang masih melakukan pekerjaan rutin dengan tangan mereka sendiri", terjadi divergensi produktivitas dengan kecepatan yang belum pernah dialami umat manusia sebelumnya.
 
-## 3. Efek Matthew (Matthew Effect) dalam Produktivitas: Visualisasi Kesenjangan melalui Pendekatan Matematis
+## 3. Dampak produktivitas AI generatif: hasil terukur dan batasannya
 
-Berasal dari kata-kata di Perjanjian Baru bahwa "Karena setiap orang yang mempunyai, kepadanya akan diberi, sehingga ia berkelimpahan. Tetapi siapa yang tidak mempunyai, apa pun juga yang ada padanya akan diambil dari padanya", "Efek Matthew (Matthew Effect)" dalam sosiologi dan ekonomi merujuk pada fenomena di mana keuntungan awal membawa manfaat kumulatif. Dengan diperkenalkannya AI generatif, efek Matthew ini terwujud dengan kuat di pasar tenaga kerja dan produksi intelektual.
+AI generatif dapat memengaruhi waktu kerja dan kualitas hasil, tetapi dampaknya berbeda menurut tugas dan pengguna. Dalam eksperimen acak yang melibatkan 453 profesional dengan tugas menulis, kelompok yang menggunakan ChatGPT rata-rata membutuhkan waktu 40% lebih singkat dan mendapat penilaian kualitas 18% lebih tinggi ([Noy & Zhang, 2023](https://pubmed.ncbi.nlm.nih.gov/37440646/)). Studi lapangan terpisah terhadap 5.179 agen dukungan pelanggan menemukan bahwa AI generatif meningkatkan jumlah kasus yang diselesaikan per jam rata-rata 14% dan 34% bagi pekerja pemula atau berketerampilan lebih rendah, sedangkan dampaknya kecil bagi pekerja berpengalaman dan berketerampilan tinggi ([Brynjolfsson dkk., 2023](https://www.nber.org/papers/w31161)). Studi-studi ini meneliti tugas dan lingkungan berbeda sehingga tidak dapat dibandingkan langsung.
 
-Produktivitas individu yang menggunakan AI secara efektif tidak tumbuh secara linear terhadap waktu, melainkan secara eksponensial. Ini karena waktu yang dihemat oleh AI dapat diinvestasikan kembali untuk membangun sistem AI yang lebih canggih, mengoptimalkan prompt, dan untuk pembelajaran mandiri. Mari kita nyatakan ini dengan model matematis.
-
-Produktivitas pengguna non-AI $P_{human}(t)$ dan produktivitas orkestrator AI $P_{AI}(t)$ pada titik waktu tertentu $t$ masing-masing dapat dinyatakan dengan model berikut.
+Temuan tersebut tidak membuktikan bahwa produktivitas pengguna AI tumbuh secara eksponensial atau bahwa orang yang tidak menggunakan AI secara matematis tidak akan pernah bisa menyusul. Sebagai ilustrasi sederhana, misalkan $s$ adalah proporsi tugas berbobot sama yang dapat dibantu AI dan $g$ adalah kenaikan relatif output pada tugas tersebut dengan kualitas tetap. Rasio output keseluruhan menjadi:
 
 $$
-P_{human}(t) = P_0 (1 + r_{human})^t
-$$
-Di sini, $P_0$ adalah produktivitas awal, dan $r_{human}$ adalah tingkat pembelajaran alami manusia (tingkat pertumbuhan berdasarkan kurva pengalaman). Umumnya $r_{human}$ sangat kecil, dan pertumbuhannya cenderung bersifat aritmatika.
-
-Di sisi lain, produktivitas pengguna yang memanfaatkan AI sepenuhnya adalah kombinasi dari tingkat peningkatan kemampuan model AI yang digunakan $r_{model}$ dan efek majemuk $\alpha$ dari otomatisasi alur kerja AI.
-
-$$
-P_{AI}(t) = P_0 \cdot \exp\left( \int_0^t (r_{human} + \alpha \cdot r_{model}(\tau)) d\tau \right)
+\frac{Q_{AI}}{Q_0} = (1-s) + s(1+g) = 1 + sg
 $$
 
-Karena model AI itu sendiri berevolusi secara eksponensial (peningkatan jumlah parameter dan jumlah komputasi berdasarkan hukum penskalaan / scaling law), $r_{model}(t)$ itu sendiri meningkat seiring waktu. Akibatnya, selisih produktivitas di antara keduanya $\Delta P(t)$ melebar dengan cepat.
-
-$$
-\Delta P(t) = P_{AI}(t) - P_{human}(t)
-$$
-
-Grafik berikut ini menunjukkan perbedaan tersebut secara visual.
-
-```mermaid
-xychart-beta
-    title "Divergensi Produktivitas Seiring Waktu (Efek Matthew)"
-    x-axis ["Tahun 1", "Tahun 2", "Tahun 3", "Tahun 4", "Tahun 5", "Tahun 6"]
-    y-axis "Volume Output" 0 --> 200
-    line [10, 15, 30, 60, 110, 180]
-    line [10, 12, 14, 16, 18, 20]
-```
-*(Catatan: Garis biru mewakili produktivitas orkestrator AI, garis bawah mewakili produktivitas pengguna non-AI)*
-
-Meskipun perbedaannya terlihat sepele pada tahun pertama, setiap kali model AI berevolusi dari GPT-3 ke GPT-4, dan kemudian ke generasi berikutnya, pengguna AI menikmati peningkatan produktivitas yang eksponensial hanya dengan mencolokkan model baru ke dalam jalur pipa (pipeline) otomatisasi yang ada. Semakin berjalannya waktu, secara matematis semakin mustahil bagi pengguna non-AI untuk menjembatani kesenjangan ini.
+Di sini, $Q_0$ adalah output sebelum penggunaan AI. Model penjelas ini mengabaikan biaya persiapan dan peninjauan serta perubahan kualitas; ini bukan ramalan. Untuk memperkirakan dampak sebenarnya, ukur juga kualitas dan biaya verifikasi dalam alur kerja terkait. Akses AI, keterampilan menggunakannya, dan kemampuan memeriksa hasilnya dapat memengaruhi kesenjangan, tetapi apakah kesenjangan melebar atau menyempit harus diuji secara empiris.
 
 ## 4. Kesenjangan Perangkat Keras: Hambatan Inferensi Lokal dan Jebakan API Cloud
 

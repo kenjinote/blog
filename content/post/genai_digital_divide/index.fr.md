@@ -38,44 +38,17 @@ flowchart TD
 
 Au-delà de l'ingénierie des prompts, nous sommes désormais entrés dans une phase où les systèmes sont capables de résoudre des problèmes de manière autonome grâce à des frameworks multi-agents tels que LangChain, AutoGen et CrewAI. L'écart de productivité entre ceux qui « dessinent les plans et laissent l'IA exécuter » et ceux qui « continuent à accomplir les tâches de routine de leurs propres mains » se creuse à une vitesse que l'humanité n'a jamais connue.
 
-## 3. L'effet Matthieu de la productivité : Visualisation de l'écart par une approche mathématique
+## 3. Effets de l’IA générative sur la productivité : résultats mesurés et limites
 
-L'« effet Matthieu » (Matthew Effect), tiré d'un verset du Nouveau Testament déclarant « à celui qui a, on donnera encore ; mais à celui qui n'a pas, on ôtera même ce qu'il a », désigne en sociologie et en économie le phénomène par lequel un avantage initial génère un profit cumulatif. Avec l'adoption de l'IA générative, cet effet Matthieu se manifeste de manière flagrante sur le marché du travail et dans la production intellectuelle.
+L’IA générative peut modifier le temps de travail et la qualité des résultats, mais ses effets varient selon les tâches et les personnes. Dans une expérience randomisée menée auprès de 453 professionnels effectuant des tâches de rédaction, le groupe utilisant ChatGPT a mis en moyenne 40 % moins de temps et obtenu une évaluation de qualité supérieure de 18 % ([Noy et Zhang, 2023](https://pubmed.ncbi.nlm.nih.gov/37440646/)). Une autre étude de terrain portant sur 5 179 agents du service client a constaté une hausse moyenne de 14 % du nombre de problèmes résolus par heure et de 34 % chez les novices ou les moins qualifiés, tandis que l’effet était faible chez les personnes expérimentées et hautement qualifiées ([Brynjolfsson et al., 2023](https://www.nber.org/papers/w31161)). Ces résultats concernent des tâches et des contextes différents et ne sont pas directement comparables.
 
-La productivité d'un individu utilisant efficacement l'IA croît de manière non pas linéaire, mais exponentielle par rapport au temps. En effet, le temps économisé par l'IA peut être réinvesti dans la création de systèmes d'IA encore plus avancés, l'optimisation des prompts et l'auto-apprentissage. Représentons cela avec un modèle mathématique.
-
-La productivité d'un utilisateur sans IA $P_{human}(t)$ et celle d'un orchestrateur d'IA $P_{AI}(t)$ à un instant $t$ peuvent être modélisées respectivement comme suit :
+Ils ne démontrent pas que la productivité des utilisateurs de l’IA croît de manière exponentielle ni que les personnes qui ne l’utilisent pas ne peuvent mathématiquement jamais les rattraper. À titre d’illustration simplifiée, soit $s$ la part de tâches de poids égal que l’IA peut aider à réaliser, et $g$ l’augmentation relative de production pour ces tâches à qualité constante. Le rapport de production totale s’écrit :
 
 $$
-P_{human}(t) = P_0 (1 + r_{human})^t
-$$
-Ici, $P_0$ est la productivité initiale, et $r_{human}$ est le taux d'apprentissage naturel de l'être humain (taux de croissance basé sur la courbe d'expérience). En général, $r_{human}$ est très faible, et la croissance a tendance à être arithmétique.
-
-D'autre part, la productivité d'un utilisateur exploitant pleinement l'IA combine le taux d'amélioration des capacités du modèle d'IA utilisé $r_{model}$ et l'effet des intérêts composés de l'automatisation du flux de travail par l'IA $\alpha$.
-
-$$
-P_{AI}(t) = P_0 \cdot \exp\left( \int_0^t (r_{human} + \alpha \cdot r_{model}(\tau)) d\tau \right)
+\frac{Q_{AI}}{Q_0} = (1-s) + s(1+g) = 1 + sg
 $$
 
-Étant donné que le modèle d'IA lui-même évolue de manière exponentielle (augmentation du nombre de paramètres et de la quantité de calcul basée sur les lois d'échelle), $r_{model}(t)$ lui-même augmente avec le temps. En conséquence, la différence de productivité entre les deux $\Delta P(t)$ se creuse rapidement.
-
-$$
-\Delta P(t) = P_{AI}(t) - P_{human}(t)
-$$
-
-Le graphique suivant illustre visuellement cette divergence.
-
-```mermaid
-xychart-beta
-    title "Divergence de productivité au fil du temps (L'effet Matthieu)"
-    x-axis ["Année 1", "Année 2", "Année 3", "Année 4", "Année 5", "Année 6"]
-    y-axis "Volume de production" 0 --> 200
-    line [10, 15, 30, 60, 110, 180]
-    line [10, 12, 14, 16, 18, 20]
-```
-*(Note : la ligne bleue représente la productivité de l'orchestrateur d'IA, et la ligne du bas représente la productivité de l'utilisateur sans IA)*
-
-La différence semble minime au cours de la première année, mais à mesure que le modèle d'IA évolue de GPT-3 à GPT-4, puis à la génération suivante, l'utilisateur de l'IA bénéficie d'une amélioration spectaculaire de sa productivité en branchant simplement le nouveau modèle sur son pipeline d'automatisation existant. Il deviendra mathématiquement impossible pour les utilisateurs sans IA de combler cet écart au fil du temps.
+Ici, $Q_0$ désigne la production avant l’utilisation de l’IA. Ce modèle explicatif ignore les coûts de préparation et de vérification ainsi que les variations de qualité ; il ne constitue pas une prévision. Pour estimer les effets réels, il faut aussi mesurer la qualité et le coût de vérification dans le travail concerné. L’accès à l’IA, la capacité à l’utiliser et celle à vérifier ses résultats peuvent influer sur les inégalités, mais il faut des données pour savoir si l’écart se creuse ou se réduit.
 
 ## 4. La fracture matérielle : Le mur de l'inférence locale et le piège de l'API cloud
 

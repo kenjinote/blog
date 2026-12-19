@@ -38,44 +38,17 @@ flowchart TD
 
 Más allá de la ingeniería de prompts (prompt engineering), actualmente hemos entrado en una fase en la que los sistemas resuelven problemas de forma autónoma utilizando frameworks multi-agente como LangChain, AutoGen y CrewAI. Entre el "grupo que diseña los planos y deja que la IA los ejecute" y el "grupo que sigue realizando tareas rutinarias con sus propias manos", se está produciendo una divergencia de productividad a una velocidad que la humanidad nunca antes había experimentado.
 
-## 3. El efecto Mateo en la productividad (Matthew Effect): Visualización de la brecha mediante un enfoque matemático
+## 3. Efectos de la IA generativa en la productividad: resultados medidos y sus límites
 
-El "Efecto Mateo", derivado de la frase del Nuevo Testamento "al que tiene, se le dará más; y al que no tiene, aun lo que tiene se le quitará", se refiere en sociología y economía al fenómeno por el cual una ventaja inicial produce beneficios acumulativos. Con la introducción de la IA generativa, este efecto Mateo se está manifestando con fuerza en el mercado laboral y en la producción intelectual.
+La IA generativa puede influir en el tiempo de trabajo y en la calidad del resultado, pero sus efectos varían según la tarea y la persona. En un experimento aleatorizado con 453 profesionales que realizaron tareas de redacción, el grupo que usó ChatGPT tardó un 40 % menos de media y obtuvo una valoración de calidad un 18 % mayor ([Noy y Zhang, 2023](https://pubmed.ncbi.nlm.nih.gov/37440646/)). Otro estudio de campo con 5.179 agentes de atención al cliente observó que la IA generativa aumentó en promedio un 14 % los casos resueltos por hora y un 34 % entre trabajadores principiantes o con menor cualificación, mientras que el efecto fue pequeño entre los más experimentados y cualificados ([Brynjolfsson et al., 2023](https://www.nber.org/papers/w31161)). Son resultados de tareas y entornos distintos, por lo que no se pueden comparar directamente.
 
-La productividad de un individuo que utiliza la IA de manera efectiva no crece linealmente con el tiempo, sino exponencialmente. Esto se debe a que el tiempo ahorrado por la IA puede invertirse en la construcción de sistemas de IA aún más avanzados, en la optimización de prompts y en el autoaprendizaje. Expresemos esto con un modelo matemático.
-
-La productividad de un usuario sin IA $P_{human}(t)$ y la productividad de un orquestador de IA $P_{AI}(t)$ en un momento dado $t$ pueden representarse con los siguientes modelos:
+Estos estudios no demuestran que la productividad de quienes usan IA crezca exponencialmente ni que quienes no la usan no puedan alcanzarlos matemáticamente. Como ejemplo simplificado, sea $s$ la proporción de tareas de igual peso que la IA puede ayudar a realizar, y $g$ el aumento relativo de producción en esas tareas manteniendo la calidad. La proporción de producción total sería:
 
 $$
-P_{human}(t) = P_0 (1 + r_{human})^t
-$$
-Aquí, $P_0$ es la productividad inicial y $r_{human}$ es la tasa natural de aprendizaje humano (tasa de crecimiento basada en la curva de experiencia). Generalmente, $r_{human}$ es muy pequeña, y el crecimiento tiende a ser aritmético.
-
-Por otro lado, la productividad de un usuario que aprovecha plenamente la IA combina la tasa de mejora de la capacidad del modelo de IA utilizado $r_{model}$ y el efecto compuesto de la automatización del flujo de trabajo de la IA $\alpha$.
-
-$$
-P_{AI}(t) = P_0 \cdot \exp\left( \int_0^t (r_{human} + \alpha \cdot r_{model}(\tau)) d\tau \right)
+\frac{Q_{AI}}{Q_0} = (1-s) + s(1+g) = 1 + sg
 $$
 
-Debido a que el propio modelo de IA evoluciona exponencialmente (aumento en el número de parámetros y volumen de cálculo basado en las leyes de escalado), el mismo $r_{model}(t)$ aumenta con el tiempo. Como resultado de esto, la diferencia de productividad entre ambos $\Delta P(t)$ se amplía rápidamente.
-
-$$
-\Delta P(t) = P_{AI}(t) - P_{human}(t)
-$$
-
-El siguiente gráfico ilustra visualmente esta divergencia:
-
-```mermaid
-xychart-beta
-    title "Divergencia de productividad a lo largo del tiempo (El efecto Mateo)"
-    x-axis ["Año 1", "Año 2", "Año 3", "Año 4", "Año 5", "Año 6"]
-    y-axis "Volumen de producción" 0 --> 200
-    line [10, 15, 30, 60, 110, 180]
-    line [10, 12, 14, 16, 18, 20]
-```
-*(Nota: la línea azul representa la productividad del orquestador de IA, la línea inferior representa la de un usuario sin IA)*
-
-En el primer año la diferencia parece insignificante, pero a medida que el modelo de IA evoluciona de GPT-3 a GPT-4 y a las siguientes generaciones, el usuario de IA disfruta de un aumento exponencial de la productividad simplemente conectando (plugging in) el nuevo modelo a sus canales de automatización (pipelines) existentes. Matemáticamente, se vuelve casi imposible para los usuarios sin IA cerrar esta brecha a medida que pasa el tiempo.
+Aquí, $Q_0$ es la producción antes de usar IA. Este modelo explicativo excluye el tiempo de preparación y revisión y cualquier cambio de calidad; no es una predicción. Para estimar efectos reales, hay que medir también la calidad y el coste de verificar los resultados en el trabajo concreto. El acceso a la IA, la habilidad para usarla y la capacidad de verificar sus respuestas pueden influir en la desigualdad, pero determinar si la brecha aumenta o disminuye requiere datos.
 
 ## 4. La brecha del hardware: El muro de la inferencia local y la trampa de las API en la nube
 

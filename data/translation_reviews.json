@@ -34451,6 +34451,138 @@
       "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/review.json",
       "evidenceHash": "13f5a535728454498b9ac535ebf31fe0ecf69c38a2307edb49bea83badb4aed4"
+    },
+    "post/genai_digital_divide/index.ar.md": {
+      "source": "post/genai_digital_divide/index.md",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "361cc1c7e78ea1e5427919997fa35166ed4984b26f0642bf8510dbbdcf9260e7",
+      "translationHash": "49520e3569dbc7ce4ae781fcb4e19716f0eae01991744a6cfb4d5cafa3d38c16",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "evidence": "docs/translation-review/post/genai_digital_divide/review.json",
+      "evidenceHash": "5d50e2eb781e72f9e34f99f7d63a4a08af395e073d0afdb962eada30cbb11b68"
+    },
+    "post/genai_digital_divide/index.de.md": {
+      "source": "post/genai_digital_divide/index.md",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "361cc1c7e78ea1e5427919997fa35166ed4984b26f0642bf8510dbbdcf9260e7",
+      "translationHash": "15302f33abc3bfd61df4a5f45896eb18b2cb2e73da9d1a6009faf3c58ee3e979",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "evidence": "docs/translation-review/post/genai_digital_divide/review.json",
+      "evidenceHash": "abf216b79d0300e6df05aaa0e61d8e8c6f4bcb59eaed90eaa6d46410ec9cdf01"
+    },
+    "post/genai_digital_divide/index.en.md": {
+      "source": "post/genai_digital_divide/index.md",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "361cc1c7e78ea1e5427919997fa35166ed4984b26f0642bf8510dbbdcf9260e7",
+      "translationHash": "00d1167822842b75f600bef58a0dbf9b155efe82fa62837c5761f2ef828a7d32",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "evidence": "docs/translation-review/post/genai_digital_divide/review.json",
+      "evidenceHash": "992c2bb6b94026fe50c3c3d485e06a5d51650e9dbceea4086db2285c9db6e106"
+    },
+    "post/genai_digital_divide/index.es.md": {
+      "source": "post/genai_digital_divide/index.md",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "361cc1c7e78ea1e5427919997fa35166ed4984b26f0642bf8510dbbdcf9260e7",
+      "translationHash": "f0f5cd05c4c29d4a50753e89af9d5252219c8c7d772d2f5cb54a44afb053b636",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "evidence": "docs/translation-review/post/genai_digital_divide/review.json",
+      "evidenceHash": "9a159e8a98957280c9d1c5b7e9bb833b7cfa7f987807a85173abf4cc34d65a6e"
+    },
+    "post/genai_digital_divide/index.fr.md": {
+      "source": "post/genai_digital_divide/index.md",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "361cc1c7e78ea1e5427919997fa35166ed4984b26f0642bf8510dbbdcf9260e7",
+      "translationHash": "9020c483ffd20fd7e9f5f880307aaa7e2ad995681a9c6f1935fac4ac2c482998",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "evidence": "docs/translation-review/post/genai_digital_divide/review.json",
+      "evidenceHash": "f630126758ab1abe477b2176c195843f2a2d187fbf1f697bc1ebcd686a34ac52"
+    },
+    "post/genai_digital_divide/index.hi.md": {
+      "source": "post/genai_digital_divide/index.md",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "361cc1c7e78ea1e5427919997fa35166ed4984b26f0642bf8510dbbdcf9260e7",
+      "translationHash": "a18b06909fef61aa312f46c37eee0e7d1c69ee96bc0ca6b099ce7a7a171a3527",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "evidence": "docs/translation-review/post/genai_digital_divide/review.json",
+      "evidenceHash": "15c9aeca86040332f10cd60f3d5731b84f546e090a0845ac6222415f1ef47f92"
+    },
+    "post/genai_digital_divide/index.id.md": {
+      "source": "post/genai_digital_divide/index.md",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "361cc1c7e78ea1e5427919997fa35166ed4984b26f0642bf8510dbbdcf9260e7",
+      "translationHash": "6a1e74a1ec78bacca80313900e64dca1501daa34db71e22ffd2ad88fdac3e408",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "evidence": "docs/translation-review/post/genai_digital_divide/review.json",
+      "evidenceHash": "76612505927136bd88e5c01bfa5241bdae6e38a59c7f7053773b6dbe684d1d18"
+    },
+    "post/genai_digital_divide/index.ko.md": {
+      "source": "post/genai_digital_divide/index.md",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "361cc1c7e78ea1e5427919997fa35166ed4984b26f0642bf8510dbbdcf9260e7",
+      "translationHash": "c21595b3cfa58a82f3f1d3752fabae2f3ff9b11ef151d3b30093a418f6a5d7a8",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "evidence": "docs/translation-review/post/genai_digital_divide/review.json",
+      "evidenceHash": "3b9a9034acda18f7a997fcc4ada53e644b63c229927ea8ceb786a8bccc1dd0e3"
+    },
+    "post/genai_digital_divide/index.pt.md": {
+      "source": "post/genai_digital_divide/index.md",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "361cc1c7e78ea1e5427919997fa35166ed4984b26f0642bf8510dbbdcf9260e7",
+      "translationHash": "907aa301c9374a6f871c4185b54c050d772fe5bde060349be12a9ea645a257d2",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "evidence": "docs/translation-review/post/genai_digital_divide/review.json",
+      "evidenceHash": "9e87a59355ff4b12057b2c7084d2af9073813543a1b89e0d89c96bb551a81321"
+    },
+    "post/genai_digital_divide/index.ru.md": {
+      "source": "post/genai_digital_divide/index.md",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "361cc1c7e78ea1e5427919997fa35166ed4984b26f0642bf8510dbbdcf9260e7",
+      "translationHash": "8222332404db7967616a57118fe89580bb573087ef6e4eff2d8b4387c8ce6b83",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "evidence": "docs/translation-review/post/genai_digital_divide/review.json",
+      "evidenceHash": "0781aecf348636ac37f106c7268ae4ec1d4fcfd913691d5829eca7c2b99b5407"
+    },
+    "post/genai_digital_divide/index.zh-cn.md": {
+      "source": "post/genai_digital_divide/index.md",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "361cc1c7e78ea1e5427919997fa35166ed4984b26f0642bf8510dbbdcf9260e7",
+      "translationHash": "2cd716d3573b86deeb44057043f2e908ec5a9db681a75cdf5171136ff41ca6af",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "evidence": "docs/translation-review/post/genai_digital_divide/review.json",
+      "evidenceHash": "d7c4f58ddfb40b148569b29f3df5a4b776573b28c8fda71c4cb82a52b9459f55"
+    },
+    "post/genai_digital_divide/index.zh-tw.md": {
+      "source": "post/genai_digital_divide/index.md",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "361cc1c7e78ea1e5427919997fa35166ed4984b26f0642bf8510dbbdcf9260e7",
+      "translationHash": "1bd520266ab27fb900bef4c1ffdd74b528aa13946e1cd0be4c27358a5e1f176a",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "evidence": "docs/translation-review/post/genai_digital_divide/review.json",
+      "evidenceHash": "4a79abd9971d951a904b730c0780b8ecfd7cad84bdfeab38d255aba07240efcb"
     }
   }
 }
