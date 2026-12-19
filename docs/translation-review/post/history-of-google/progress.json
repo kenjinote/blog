@@ -6,7 +6,7 @@
   "status": "all_translations_compared_article_scope_incomplete",
   "source": {
     "file": "post/history-of-google/index.md",
-    "hash": "a0a60147b189404dcf66349f4d98da71d2b2ce7218e80c5011c979d735ecb998",
+    "hash": "6fd1d148e775382037d983963fda69da9cc9266dac3ac8f23eded5afe66e6635",
     "editions": 1
   },
   "structuralAudit": {
@@ -38,864 +38,864 @@
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "EN compared with Japanese: Introduction: Google’s role, product scope, and evolution toward AI.",
-      "sourceHash": "a0a60147b189404dcf66349f4d98da71d2b2ce7218e80c5011c979d735ecb998",
-      "translationHash": "656ba2f828962dc38fa057ff9ecb449e341a12e3169f291bfec57d19a0ea5077"
+      "sourceHash": "6fd1d148e775382037d983963fda69da9cc9266dac3ac8f23eded5afe66e6635",
+      "translationHash": "b76dfba546624d6784d6688df2e7003cb4da0b6c67f29575a4713454c4f8794b"
     },
     "section1_en": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "Section 1: 1995 Stanford visit, 1996 collaboration, BackRub crawler and link-structure research, PageRank citation/link weighting, the 1998 paper’s stated search goal, company naming/incorporation, and the first garage office.",
-      "sourceHash": "a0a60147b189404dcf66349f4d98da71d2b2ce7218e80c5011c979d735ecb998",
-      "translationHash": "656ba2f828962dc38fa057ff9ecb449e341a12e3169f291bfec57d19a0ea5077"
+      "sourceHash": "6fd1d148e775382037d983963fda69da9cc9266dac3ac8f23eded5afe66e6635",
+      "translationHash": "b76dfba546624d6784d6688df2e7003cb4da0b6c67f29575a4713454c4f8794b"
     },
     "section2_en": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "EN compared with Japanese: Section 2: early revenue gap, AdWords launch and search ads, impression billing, CPC and ad-quality auction, and the 2004 NASDAQ IPO.",
-      "sourceHash": "a0a60147b189404dcf66349f4d98da71d2b2ce7218e80c5011c979d735ecb998",
-      "translationHash": "656ba2f828962dc38fa057ff9ecb449e341a12e3169f291bfec57d19a0ea5077"
+      "sourceHash": "6fd1d148e775382037d983963fda69da9cc9266dac3ac8f23eded5afe66e6635",
+      "translationHash": "b76dfba546624d6784d6688df2e7003cb4da0b6c67f29575a4713454c4f8794b"
     },
     "section3_en": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "EN compared with Japanese: Section 3: Gmail’s 1 GB launch, Google Maps/Ajax and later geographic features, and YouTube acquisition price and significance.",
-      "sourceHash": "a0a60147b189404dcf66349f4d98da71d2b2ce7218e80c5011c979d735ecb998",
-      "translationHash": "656ba2f828962dc38fa057ff9ecb449e341a12e3169f291bfec57d19a0ea5077"
+      "sourceHash": "6fd1d148e775382037d983963fda69da9cc9266dac3ac8f23eded5afe66e6635",
+      "translationHash": "b76dfba546624d6784d6688df2e7003cb4da0b6c67f29575a4713454c4f8794b"
     },
     "section4_en": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "EN compared with Japanese: Section 4: PC-to-mobile transition, iPhone, Android acquisition/release and licensing strategy, adoption, Chrome, V8, and platform layers.",
-      "sourceHash": "a0a60147b189404dcf66349f4d98da71d2b2ce7218e80c5011c979d735ecb998",
-      "translationHash": "656ba2f828962dc38fa057ff9ecb449e341a12e3169f291bfec57d19a0ea5077"
+      "sourceHash": "6fd1d148e775382037d983963fda69da9cc9266dac3ac8f23eded5afe66e6635",
+      "translationHash": "b76dfba546624d6784d6688df2e7003cb4da0b6c67f29575a4713454c4f8794b"
     },
     "section5_en": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
-      "scope": "EN compared with Japanese: Section 5: moonshot portfolio, Alphabet holding-company structure, Google core scope, Pichai’s appointment, and 2019 leadership changes.",
-      "sourceHash": "a0a60147b189404dcf66349f4d98da71d2b2ce7218e80c5011c979d735ecb998",
-      "translationHash": "656ba2f828962dc38fa057ff9ecb449e341a12e3169f291bfec57d19a0ea5077"
+      "scope": "Section 5: Google projects at restructuring and later Waymo naming; the 2015 Alphabet structure; Pichai’s appointment as Google CEO; exact 2019 role and board transition.",
+      "sourceHash": "6fd1d148e775382037d983963fda69da9cc9266dac3ac8f23eded5afe66e6635",
+      "translationHash": "b76dfba546624d6784d6688df2e7003cb4da0b6c67f29575a4713454c4f8794b"
     },
     "section6_en": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
-      "scope": "EN compared with Japanese: Section 6: mobile-first to AI-first strategy, DeepMind acquisition, AlphaGo/Lee Sedol, GNMT, Google Assistant, and Google Home.",
-      "sourceHash": "a0a60147b189404dcf66349f4d98da71d2b2ce7218e80c5011c979d735ecb998",
-      "translationHash": "656ba2f828962dc38fa057ff9ecb449e341a12e3169f291bfec57d19a0ea5077"
+      "scope": "Section 6: Pichai’s October 2016 AI-first statement; DeepMind’s 2014 acquisition; AlphaGo’s March 2016 4–1 match with Lee Sedol; the eight-pair November 2016 GNMT rollout; Assistant and Google Home timing.",
+      "sourceHash": "6fd1d148e775382037d983963fda69da9cc9266dac3ac8f23eded5afe66e6635",
+      "translationHash": "b76dfba546624d6784d6688df2e7003cb4da0b6c67f29575a4713454c4f8794b"
     },
     "section7_en": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "EN compared with Japanese: Section 7: 2017 Transformer paper and attention, sequence processing and applications, ChatGPT/OpenAI, Bard-to-Gemini timeline, and product integration.",
-      "sourceHash": "a0a60147b189404dcf66349f4d98da71d2b2ce7218e80c5011c979d735ecb998",
-      "translationHash": "656ba2f828962dc38fa057ff9ecb449e341a12e3169f291bfec57d19a0ea5077"
+      "sourceHash": "6fd1d148e775382037d983963fda69da9cc9266dac3ac8f23eded5afe66e6635",
+      "translationHash": "b76dfba546624d6784d6688df2e7003cb4da0b6c67f29575a4713454c4f8794b"
     },
     "section8_en": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "EN compared with Japanese: Conclusion: Google’s shift from organizing web information to an AI platform, the company’s technology milestones, and the stated competitive outlook.",
-      "sourceHash": "a0a60147b189404dcf66349f4d98da71d2b2ce7218e80c5011c979d735ecb998",
-      "translationHash": "656ba2f828962dc38fa057ff9ecb449e341a12e3169f291bfec57d19a0ea5077"
+      "sourceHash": "6fd1d148e775382037d983963fda69da9cc9266dac3ac8f23eded5afe66e6635",
+      "translationHash": "b76dfba546624d6784d6688df2e7003cb4da0b6c67f29575a4713454c4f8794b"
     },
     "section0_es": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "ES compared with Japanese: Introduction: Google’s role, product scope, and evolution toward AI.",
-      "sourceHash": "a0a60147b189404dcf66349f4d98da71d2b2ce7218e80c5011c979d735ecb998",
-      "translationHash": "f2271c3f11866cc7567f15a662c5eeac9cdea20371d6c808a5dacef67b6910a9"
+      "sourceHash": "6fd1d148e775382037d983963fda69da9cc9266dac3ac8f23eded5afe66e6635",
+      "translationHash": "4c1474e982d291d65ffac4b05e696cf3d6d4da0698210f1000cfd84c3f7424fc"
     },
     "section1_es": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "Section 1: 1995 Stanford visit, 1996 collaboration, BackRub crawler and link-structure research, PageRank citation/link weighting, the 1998 paper’s stated search goal, company naming/incorporation, and the first garage office.",
-      "sourceHash": "a0a60147b189404dcf66349f4d98da71d2b2ce7218e80c5011c979d735ecb998",
-      "translationHash": "f2271c3f11866cc7567f15a662c5eeac9cdea20371d6c808a5dacef67b6910a9"
+      "sourceHash": "6fd1d148e775382037d983963fda69da9cc9266dac3ac8f23eded5afe66e6635",
+      "translationHash": "4c1474e982d291d65ffac4b05e696cf3d6d4da0698210f1000cfd84c3f7424fc"
     },
     "section2_es": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "ES compared with Japanese: Section 2: early revenue gap, AdWords launch and search ads, impression billing, CPC and ad-quality auction, and the 2004 NASDAQ IPO.",
-      "sourceHash": "a0a60147b189404dcf66349f4d98da71d2b2ce7218e80c5011c979d735ecb998",
-      "translationHash": "f2271c3f11866cc7567f15a662c5eeac9cdea20371d6c808a5dacef67b6910a9"
+      "sourceHash": "6fd1d148e775382037d983963fda69da9cc9266dac3ac8f23eded5afe66e6635",
+      "translationHash": "4c1474e982d291d65ffac4b05e696cf3d6d4da0698210f1000cfd84c3f7424fc"
     },
     "section3_es": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "ES compared with Japanese: Section 3: Gmail’s 1 GB launch, Google Maps/Ajax and later geographic features, and YouTube acquisition price and significance.",
-      "sourceHash": "a0a60147b189404dcf66349f4d98da71d2b2ce7218e80c5011c979d735ecb998",
-      "translationHash": "f2271c3f11866cc7567f15a662c5eeac9cdea20371d6c808a5dacef67b6910a9"
+      "sourceHash": "6fd1d148e775382037d983963fda69da9cc9266dac3ac8f23eded5afe66e6635",
+      "translationHash": "4c1474e982d291d65ffac4b05e696cf3d6d4da0698210f1000cfd84c3f7424fc"
     },
     "section4_es": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "ES compared with Japanese: Section 4: PC-to-mobile transition, iPhone, Android acquisition/release and licensing strategy, adoption, Chrome, V8, and platform layers.",
-      "sourceHash": "a0a60147b189404dcf66349f4d98da71d2b2ce7218e80c5011c979d735ecb998",
-      "translationHash": "f2271c3f11866cc7567f15a662c5eeac9cdea20371d6c808a5dacef67b6910a9"
+      "sourceHash": "6fd1d148e775382037d983963fda69da9cc9266dac3ac8f23eded5afe66e6635",
+      "translationHash": "4c1474e982d291d65ffac4b05e696cf3d6d4da0698210f1000cfd84c3f7424fc"
     },
     "section5_es": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
-      "scope": "ES compared with Japanese: Section 5: moonshot portfolio, Alphabet holding-company structure, Google core scope, Pichai’s appointment, and 2019 leadership changes.",
-      "sourceHash": "a0a60147b189404dcf66349f4d98da71d2b2ce7218e80c5011c979d735ecb998",
-      "translationHash": "f2271c3f11866cc7567f15a662c5eeac9cdea20371d6c808a5dacef67b6910a9"
+      "scope": "Section 5: Google projects at restructuring and later Waymo naming; the 2015 Alphabet structure; Pichai’s appointment as Google CEO; exact 2019 role and board transition.",
+      "sourceHash": "6fd1d148e775382037d983963fda69da9cc9266dac3ac8f23eded5afe66e6635",
+      "translationHash": "4c1474e982d291d65ffac4b05e696cf3d6d4da0698210f1000cfd84c3f7424fc"
     },
     "section6_es": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
-      "scope": "ES compared with Japanese: Section 6: mobile-first to AI-first strategy, DeepMind acquisition, AlphaGo/Lee Sedol, GNMT, Google Assistant, and Google Home.",
-      "sourceHash": "a0a60147b189404dcf66349f4d98da71d2b2ce7218e80c5011c979d735ecb998",
-      "translationHash": "f2271c3f11866cc7567f15a662c5eeac9cdea20371d6c808a5dacef67b6910a9"
+      "scope": "Section 6: Pichai’s October 2016 AI-first statement; DeepMind’s 2014 acquisition; AlphaGo’s March 2016 4–1 match with Lee Sedol; the eight-pair November 2016 GNMT rollout; Assistant and Google Home timing.",
+      "sourceHash": "6fd1d148e775382037d983963fda69da9cc9266dac3ac8f23eded5afe66e6635",
+      "translationHash": "4c1474e982d291d65ffac4b05e696cf3d6d4da0698210f1000cfd84c3f7424fc"
     },
     "section7_es": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "ES compared with Japanese: Section 7: 2017 Transformer paper and attention, sequence processing and applications, ChatGPT/OpenAI, Bard-to-Gemini timeline, and product integration.",
-      "sourceHash": "a0a60147b189404dcf66349f4d98da71d2b2ce7218e80c5011c979d735ecb998",
-      "translationHash": "f2271c3f11866cc7567f15a662c5eeac9cdea20371d6c808a5dacef67b6910a9"
+      "sourceHash": "6fd1d148e775382037d983963fda69da9cc9266dac3ac8f23eded5afe66e6635",
+      "translationHash": "4c1474e982d291d65ffac4b05e696cf3d6d4da0698210f1000cfd84c3f7424fc"
     },
     "section8_es": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "ES compared with Japanese: Conclusion: Google’s shift from organizing web information to an AI platform, the company’s technology milestones, and the stated competitive outlook.",
-      "sourceHash": "a0a60147b189404dcf66349f4d98da71d2b2ce7218e80c5011c979d735ecb998",
-      "translationHash": "f2271c3f11866cc7567f15a662c5eeac9cdea20371d6c808a5dacef67b6910a9"
+      "sourceHash": "6fd1d148e775382037d983963fda69da9cc9266dac3ac8f23eded5afe66e6635",
+      "translationHash": "4c1474e982d291d65ffac4b05e696cf3d6d4da0698210f1000cfd84c3f7424fc"
     },
     "section0_fr": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "FR compared with Japanese: Introduction: Google’s role, product scope, and evolution toward AI.",
-      "sourceHash": "a0a60147b189404dcf66349f4d98da71d2b2ce7218e80c5011c979d735ecb998",
-      "translationHash": "b9f3839279c91d1fd8c68ade012f51bb52b9f87e65154f7272ee8ce03fad2807"
+      "sourceHash": "6fd1d148e775382037d983963fda69da9cc9266dac3ac8f23eded5afe66e6635",
+      "translationHash": "2fd71a0c760899aec9b92b2ace2b679fb128c387cc7e6de5b1a7e5990205e38f"
     },
     "section1_fr": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "Section 1: 1995 Stanford visit, 1996 collaboration, BackRub crawler and link-structure research, PageRank citation/link weighting, the 1998 paper’s stated search goal, company naming/incorporation, and the first garage office.",
-      "sourceHash": "a0a60147b189404dcf66349f4d98da71d2b2ce7218e80c5011c979d735ecb998",
-      "translationHash": "b9f3839279c91d1fd8c68ade012f51bb52b9f87e65154f7272ee8ce03fad2807"
+      "sourceHash": "6fd1d148e775382037d983963fda69da9cc9266dac3ac8f23eded5afe66e6635",
+      "translationHash": "2fd71a0c760899aec9b92b2ace2b679fb128c387cc7e6de5b1a7e5990205e38f"
     },
     "section2_fr": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "FR compared with Japanese: Section 2: early revenue gap, AdWords launch and search ads, impression billing, CPC and ad-quality auction, and the 2004 NASDAQ IPO.",
-      "sourceHash": "a0a60147b189404dcf66349f4d98da71d2b2ce7218e80c5011c979d735ecb998",
-      "translationHash": "b9f3839279c91d1fd8c68ade012f51bb52b9f87e65154f7272ee8ce03fad2807"
+      "sourceHash": "6fd1d148e775382037d983963fda69da9cc9266dac3ac8f23eded5afe66e6635",
+      "translationHash": "2fd71a0c760899aec9b92b2ace2b679fb128c387cc7e6de5b1a7e5990205e38f"
     },
     "section3_fr": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "FR compared with Japanese: Section 3: Gmail’s 1 GB launch, Google Maps/Ajax and later geographic features, and YouTube acquisition price and significance.",
-      "sourceHash": "a0a60147b189404dcf66349f4d98da71d2b2ce7218e80c5011c979d735ecb998",
-      "translationHash": "b9f3839279c91d1fd8c68ade012f51bb52b9f87e65154f7272ee8ce03fad2807"
+      "sourceHash": "6fd1d148e775382037d983963fda69da9cc9266dac3ac8f23eded5afe66e6635",
+      "translationHash": "2fd71a0c760899aec9b92b2ace2b679fb128c387cc7e6de5b1a7e5990205e38f"
     },
     "section4_fr": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "FR compared with Japanese: Section 4: PC-to-mobile transition, iPhone, Android acquisition/release and licensing strategy, adoption, Chrome, V8, and platform layers.",
-      "sourceHash": "a0a60147b189404dcf66349f4d98da71d2b2ce7218e80c5011c979d735ecb998",
-      "translationHash": "b9f3839279c91d1fd8c68ade012f51bb52b9f87e65154f7272ee8ce03fad2807"
+      "sourceHash": "6fd1d148e775382037d983963fda69da9cc9266dac3ac8f23eded5afe66e6635",
+      "translationHash": "2fd71a0c760899aec9b92b2ace2b679fb128c387cc7e6de5b1a7e5990205e38f"
     },
     "section5_fr": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
-      "scope": "FR compared with Japanese: Section 5: moonshot portfolio, Alphabet holding-company structure, Google core scope, Pichai’s appointment, and 2019 leadership changes.",
-      "sourceHash": "a0a60147b189404dcf66349f4d98da71d2b2ce7218e80c5011c979d735ecb998",
-      "translationHash": "b9f3839279c91d1fd8c68ade012f51bb52b9f87e65154f7272ee8ce03fad2807"
+      "scope": "Section 5: Google projects at restructuring and later Waymo naming; the 2015 Alphabet structure; Pichai’s appointment as Google CEO; exact 2019 role and board transition.",
+      "sourceHash": "6fd1d148e775382037d983963fda69da9cc9266dac3ac8f23eded5afe66e6635",
+      "translationHash": "2fd71a0c760899aec9b92b2ace2b679fb128c387cc7e6de5b1a7e5990205e38f"
     },
     "section6_fr": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
-      "scope": "FR compared with Japanese: Section 6: mobile-first to AI-first strategy, DeepMind acquisition, AlphaGo/Lee Sedol, GNMT, Google Assistant, and Google Home.",
-      "sourceHash": "a0a60147b189404dcf66349f4d98da71d2b2ce7218e80c5011c979d735ecb998",
-      "translationHash": "b9f3839279c91d1fd8c68ade012f51bb52b9f87e65154f7272ee8ce03fad2807"
+      "scope": "Section 6: Pichai’s October 2016 AI-first statement; DeepMind’s 2014 acquisition; AlphaGo’s March 2016 4–1 match with Lee Sedol; the eight-pair November 2016 GNMT rollout; Assistant and Google Home timing.",
+      "sourceHash": "6fd1d148e775382037d983963fda69da9cc9266dac3ac8f23eded5afe66e6635",
+      "translationHash": "2fd71a0c760899aec9b92b2ace2b679fb128c387cc7e6de5b1a7e5990205e38f"
     },
     "section7_fr": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "FR compared with Japanese: Section 7: 2017 Transformer paper and attention, sequence processing and applications, ChatGPT/OpenAI, Bard-to-Gemini timeline, and product integration.",
-      "sourceHash": "a0a60147b189404dcf66349f4d98da71d2b2ce7218e80c5011c979d735ecb998",
-      "translationHash": "b9f3839279c91d1fd8c68ade012f51bb52b9f87e65154f7272ee8ce03fad2807"
+      "sourceHash": "6fd1d148e775382037d983963fda69da9cc9266dac3ac8f23eded5afe66e6635",
+      "translationHash": "2fd71a0c760899aec9b92b2ace2b679fb128c387cc7e6de5b1a7e5990205e38f"
     },
     "section8_fr": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "FR compared with Japanese: Conclusion: Google’s shift from organizing web information to an AI platform, the company’s technology milestones, and the stated competitive outlook.",
-      "sourceHash": "a0a60147b189404dcf66349f4d98da71d2b2ce7218e80c5011c979d735ecb998",
-      "translationHash": "b9f3839279c91d1fd8c68ade012f51bb52b9f87e65154f7272ee8ce03fad2807"
+      "sourceHash": "6fd1d148e775382037d983963fda69da9cc9266dac3ac8f23eded5afe66e6635",
+      "translationHash": "2fd71a0c760899aec9b92b2ace2b679fb128c387cc7e6de5b1a7e5990205e38f"
     },
     "section0_de": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "DE compared with Japanese: Introduction: Google’s role, product scope, and evolution toward AI.",
-      "sourceHash": "a0a60147b189404dcf66349f4d98da71d2b2ce7218e80c5011c979d735ecb998",
-      "translationHash": "126c7a0aef8d2ce937938f9e7e15a0eddf5c63cc01838e94ca4af71fd42d2a53"
+      "sourceHash": "6fd1d148e775382037d983963fda69da9cc9266dac3ac8f23eded5afe66e6635",
+      "translationHash": "f37fb5985d49b2387577ded87d0fbe86cd31f5e1401f3d98ce0bc5f913d95780"
     },
     "section1_de": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "Section 1: 1995 Stanford visit, 1996 collaboration, BackRub crawler and link-structure research, PageRank citation/link weighting, the 1998 paper’s stated search goal, company naming/incorporation, and the first garage office.",
-      "sourceHash": "a0a60147b189404dcf66349f4d98da71d2b2ce7218e80c5011c979d735ecb998",
-      "translationHash": "126c7a0aef8d2ce937938f9e7e15a0eddf5c63cc01838e94ca4af71fd42d2a53"
+      "sourceHash": "6fd1d148e775382037d983963fda69da9cc9266dac3ac8f23eded5afe66e6635",
+      "translationHash": "f37fb5985d49b2387577ded87d0fbe86cd31f5e1401f3d98ce0bc5f913d95780"
     },
     "section2_de": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "DE compared with Japanese: Section 2: early revenue gap, AdWords launch and search ads, impression billing, CPC and ad-quality auction, and the 2004 NASDAQ IPO.",
-      "sourceHash": "a0a60147b189404dcf66349f4d98da71d2b2ce7218e80c5011c979d735ecb998",
-      "translationHash": "126c7a0aef8d2ce937938f9e7e15a0eddf5c63cc01838e94ca4af71fd42d2a53"
+      "sourceHash": "6fd1d148e775382037d983963fda69da9cc9266dac3ac8f23eded5afe66e6635",
+      "translationHash": "f37fb5985d49b2387577ded87d0fbe86cd31f5e1401f3d98ce0bc5f913d95780"
     },
     "section3_de": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "DE compared with Japanese: Section 3: Gmail’s 1 GB launch, Google Maps/Ajax and later geographic features, and YouTube acquisition price and significance.",
-      "sourceHash": "a0a60147b189404dcf66349f4d98da71d2b2ce7218e80c5011c979d735ecb998",
-      "translationHash": "126c7a0aef8d2ce937938f9e7e15a0eddf5c63cc01838e94ca4af71fd42d2a53"
+      "sourceHash": "6fd1d148e775382037d983963fda69da9cc9266dac3ac8f23eded5afe66e6635",
+      "translationHash": "f37fb5985d49b2387577ded87d0fbe86cd31f5e1401f3d98ce0bc5f913d95780"
     },
     "section4_de": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "DE compared with Japanese: Section 4: PC-to-mobile transition, iPhone, Android acquisition/release and licensing strategy, adoption, Chrome, V8, and platform layers.",
-      "sourceHash": "a0a60147b189404dcf66349f4d98da71d2b2ce7218e80c5011c979d735ecb998",
-      "translationHash": "126c7a0aef8d2ce937938f9e7e15a0eddf5c63cc01838e94ca4af71fd42d2a53"
+      "sourceHash": "6fd1d148e775382037d983963fda69da9cc9266dac3ac8f23eded5afe66e6635",
+      "translationHash": "f37fb5985d49b2387577ded87d0fbe86cd31f5e1401f3d98ce0bc5f913d95780"
     },
     "section5_de": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
-      "scope": "DE compared with Japanese: Section 5: moonshot portfolio, Alphabet holding-company structure, Google core scope, Pichai’s appointment, and 2019 leadership changes.",
-      "sourceHash": "a0a60147b189404dcf66349f4d98da71d2b2ce7218e80c5011c979d735ecb998",
-      "translationHash": "126c7a0aef8d2ce937938f9e7e15a0eddf5c63cc01838e94ca4af71fd42d2a53"
+      "scope": "Section 5: Google projects at restructuring and later Waymo naming; the 2015 Alphabet structure; Pichai’s appointment as Google CEO; exact 2019 role and board transition.",
+      "sourceHash": "6fd1d148e775382037d983963fda69da9cc9266dac3ac8f23eded5afe66e6635",
+      "translationHash": "f37fb5985d49b2387577ded87d0fbe86cd31f5e1401f3d98ce0bc5f913d95780"
     },
     "section6_de": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
-      "scope": "DE compared with Japanese: Section 6: mobile-first to AI-first strategy, DeepMind acquisition, AlphaGo/Lee Sedol, GNMT, Google Assistant, and Google Home.",
-      "sourceHash": "a0a60147b189404dcf66349f4d98da71d2b2ce7218e80c5011c979d735ecb998",
-      "translationHash": "126c7a0aef8d2ce937938f9e7e15a0eddf5c63cc01838e94ca4af71fd42d2a53"
+      "scope": "Section 6: Pichai’s October 2016 AI-first statement; DeepMind’s 2014 acquisition; AlphaGo’s March 2016 4–1 match with Lee Sedol; the eight-pair November 2016 GNMT rollout; Assistant and Google Home timing.",
+      "sourceHash": "6fd1d148e775382037d983963fda69da9cc9266dac3ac8f23eded5afe66e6635",
+      "translationHash": "f37fb5985d49b2387577ded87d0fbe86cd31f5e1401f3d98ce0bc5f913d95780"
     },
     "section7_de": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "DE compared with Japanese: Section 7: 2017 Transformer paper and attention, sequence processing and applications, ChatGPT/OpenAI, Bard-to-Gemini timeline, and product integration.",
-      "sourceHash": "a0a60147b189404dcf66349f4d98da71d2b2ce7218e80c5011c979d735ecb998",
-      "translationHash": "126c7a0aef8d2ce937938f9e7e15a0eddf5c63cc01838e94ca4af71fd42d2a53"
+      "sourceHash": "6fd1d148e775382037d983963fda69da9cc9266dac3ac8f23eded5afe66e6635",
+      "translationHash": "f37fb5985d49b2387577ded87d0fbe86cd31f5e1401f3d98ce0bc5f913d95780"
     },
     "section8_de": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "DE compared with Japanese: Conclusion: Google’s shift from organizing web information to an AI platform, the company’s technology milestones, and the stated competitive outlook.",
-      "sourceHash": "a0a60147b189404dcf66349f4d98da71d2b2ce7218e80c5011c979d735ecb998",
-      "translationHash": "126c7a0aef8d2ce937938f9e7e15a0eddf5c63cc01838e94ca4af71fd42d2a53"
+      "sourceHash": "6fd1d148e775382037d983963fda69da9cc9266dac3ac8f23eded5afe66e6635",
+      "translationHash": "f37fb5985d49b2387577ded87d0fbe86cd31f5e1401f3d98ce0bc5f913d95780"
     },
     "section0_pt": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "PT compared with Japanese: Introduction: Google’s role, product scope, and evolution toward AI.",
-      "sourceHash": "a0a60147b189404dcf66349f4d98da71d2b2ce7218e80c5011c979d735ecb998",
-      "translationHash": "38b1c3d721617038bf9b34c22e4d326f4bccc95899575f9afaa2fe1871585b48"
+      "sourceHash": "6fd1d148e775382037d983963fda69da9cc9266dac3ac8f23eded5afe66e6635",
+      "translationHash": "2542511d9de9e8c696541c88e6a54190ffdfd28c52990b42c36321937e546237"
     },
     "section1_pt": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "Section 1: 1995 Stanford visit, 1996 collaboration, BackRub crawler and link-structure research, PageRank citation/link weighting, the 1998 paper’s stated search goal, company naming/incorporation, and the first garage office.",
-      "sourceHash": "a0a60147b189404dcf66349f4d98da71d2b2ce7218e80c5011c979d735ecb998",
-      "translationHash": "38b1c3d721617038bf9b34c22e4d326f4bccc95899575f9afaa2fe1871585b48"
+      "sourceHash": "6fd1d148e775382037d983963fda69da9cc9266dac3ac8f23eded5afe66e6635",
+      "translationHash": "2542511d9de9e8c696541c88e6a54190ffdfd28c52990b42c36321937e546237"
     },
     "section2_pt": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "PT compared with Japanese: Section 2: early revenue gap, AdWords launch and search ads, impression billing, CPC and ad-quality auction, and the 2004 NASDAQ IPO.",
-      "sourceHash": "a0a60147b189404dcf66349f4d98da71d2b2ce7218e80c5011c979d735ecb998",
-      "translationHash": "38b1c3d721617038bf9b34c22e4d326f4bccc95899575f9afaa2fe1871585b48"
+      "sourceHash": "6fd1d148e775382037d983963fda69da9cc9266dac3ac8f23eded5afe66e6635",
+      "translationHash": "2542511d9de9e8c696541c88e6a54190ffdfd28c52990b42c36321937e546237"
     },
     "section3_pt": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "PT compared with Japanese: Section 3: Gmail’s 1 GB launch, Google Maps/Ajax and later geographic features, and YouTube acquisition price and significance.",
-      "sourceHash": "a0a60147b189404dcf66349f4d98da71d2b2ce7218e80c5011c979d735ecb998",
-      "translationHash": "38b1c3d721617038bf9b34c22e4d326f4bccc95899575f9afaa2fe1871585b48"
+      "sourceHash": "6fd1d148e775382037d983963fda69da9cc9266dac3ac8f23eded5afe66e6635",
+      "translationHash": "2542511d9de9e8c696541c88e6a54190ffdfd28c52990b42c36321937e546237"
     },
     "section4_pt": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "PT compared with Japanese: Section 4: PC-to-mobile transition, iPhone, Android acquisition/release and licensing strategy, adoption, Chrome, V8, and platform layers.",
-      "sourceHash": "a0a60147b189404dcf66349f4d98da71d2b2ce7218e80c5011c979d735ecb998",
-      "translationHash": "38b1c3d721617038bf9b34c22e4d326f4bccc95899575f9afaa2fe1871585b48"
+      "sourceHash": "6fd1d148e775382037d983963fda69da9cc9266dac3ac8f23eded5afe66e6635",
+      "translationHash": "2542511d9de9e8c696541c88e6a54190ffdfd28c52990b42c36321937e546237"
     },
     "section5_pt": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
-      "scope": "PT compared with Japanese: Section 5: moonshot portfolio, Alphabet holding-company structure, Google core scope, Pichai’s appointment, and 2019 leadership changes.",
-      "sourceHash": "a0a60147b189404dcf66349f4d98da71d2b2ce7218e80c5011c979d735ecb998",
-      "translationHash": "38b1c3d721617038bf9b34c22e4d326f4bccc95899575f9afaa2fe1871585b48"
+      "scope": "Section 5: Google projects at restructuring and later Waymo naming; the 2015 Alphabet structure; Pichai’s appointment as Google CEO; exact 2019 role and board transition.",
+      "sourceHash": "6fd1d148e775382037d983963fda69da9cc9266dac3ac8f23eded5afe66e6635",
+      "translationHash": "2542511d9de9e8c696541c88e6a54190ffdfd28c52990b42c36321937e546237"
     },
     "section6_pt": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
-      "scope": "PT compared with Japanese: Section 6: mobile-first to AI-first strategy, DeepMind acquisition, AlphaGo/Lee Sedol, GNMT, Google Assistant, and Google Home.",
-      "sourceHash": "a0a60147b189404dcf66349f4d98da71d2b2ce7218e80c5011c979d735ecb998",
-      "translationHash": "38b1c3d721617038bf9b34c22e4d326f4bccc95899575f9afaa2fe1871585b48"
+      "scope": "Section 6: Pichai’s October 2016 AI-first statement; DeepMind’s 2014 acquisition; AlphaGo’s March 2016 4–1 match with Lee Sedol; the eight-pair November 2016 GNMT rollout; Assistant and Google Home timing.",
+      "sourceHash": "6fd1d148e775382037d983963fda69da9cc9266dac3ac8f23eded5afe66e6635",
+      "translationHash": "2542511d9de9e8c696541c88e6a54190ffdfd28c52990b42c36321937e546237"
     },
     "section7_pt": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "PT compared with Japanese: Section 7: 2017 Transformer paper and attention, sequence processing and applications, ChatGPT/OpenAI, Bard-to-Gemini timeline, and product integration.",
-      "sourceHash": "a0a60147b189404dcf66349f4d98da71d2b2ce7218e80c5011c979d735ecb998",
-      "translationHash": "38b1c3d721617038bf9b34c22e4d326f4bccc95899575f9afaa2fe1871585b48"
+      "sourceHash": "6fd1d148e775382037d983963fda69da9cc9266dac3ac8f23eded5afe66e6635",
+      "translationHash": "2542511d9de9e8c696541c88e6a54190ffdfd28c52990b42c36321937e546237"
     },
     "section8_pt": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "PT compared with Japanese: Conclusion: Google’s shift from organizing web information to an AI platform, the company’s technology milestones, and the stated competitive outlook.",
-      "sourceHash": "a0a60147b189404dcf66349f4d98da71d2b2ce7218e80c5011c979d735ecb998",
-      "translationHash": "38b1c3d721617038bf9b34c22e4d326f4bccc95899575f9afaa2fe1871585b48"
+      "sourceHash": "6fd1d148e775382037d983963fda69da9cc9266dac3ac8f23eded5afe66e6635",
+      "translationHash": "2542511d9de9e8c696541c88e6a54190ffdfd28c52990b42c36321937e546237"
     },
     "section0_ru": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "RU compared with Japanese: Introduction: Google’s role, product scope, and evolution toward AI.",
-      "sourceHash": "a0a60147b189404dcf66349f4d98da71d2b2ce7218e80c5011c979d735ecb998",
-      "translationHash": "6dd90e822b8d3019b202b085ef48bd8b30ce9590aca4a3f1241503a487b91a3a"
+      "sourceHash": "6fd1d148e775382037d983963fda69da9cc9266dac3ac8f23eded5afe66e6635",
+      "translationHash": "960888de2b33a77d64a8f5576c056090bfc33a35903996b7bfb6e896320b43f8"
     },
     "section1_ru": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "Section 1: 1995 Stanford visit, 1996 collaboration, BackRub crawler and link-structure research, PageRank citation/link weighting, the 1998 paper’s stated search goal, company naming/incorporation, and the first garage office.",
-      "sourceHash": "a0a60147b189404dcf66349f4d98da71d2b2ce7218e80c5011c979d735ecb998",
-      "translationHash": "6dd90e822b8d3019b202b085ef48bd8b30ce9590aca4a3f1241503a487b91a3a"
+      "sourceHash": "6fd1d148e775382037d983963fda69da9cc9266dac3ac8f23eded5afe66e6635",
+      "translationHash": "960888de2b33a77d64a8f5576c056090bfc33a35903996b7bfb6e896320b43f8"
     },
     "section2_ru": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "RU compared with Japanese: Section 2: early revenue gap, AdWords launch and search ads, impression billing, CPC and ad-quality auction, and the 2004 NASDAQ IPO.",
-      "sourceHash": "a0a60147b189404dcf66349f4d98da71d2b2ce7218e80c5011c979d735ecb998",
-      "translationHash": "6dd90e822b8d3019b202b085ef48bd8b30ce9590aca4a3f1241503a487b91a3a"
+      "sourceHash": "6fd1d148e775382037d983963fda69da9cc9266dac3ac8f23eded5afe66e6635",
+      "translationHash": "960888de2b33a77d64a8f5576c056090bfc33a35903996b7bfb6e896320b43f8"
     },
     "section3_ru": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "RU compared with Japanese: Section 3: Gmail’s 1 GB launch, Google Maps/Ajax and later geographic features, and YouTube acquisition price and significance.",
-      "sourceHash": "a0a60147b189404dcf66349f4d98da71d2b2ce7218e80c5011c979d735ecb998",
-      "translationHash": "6dd90e822b8d3019b202b085ef48bd8b30ce9590aca4a3f1241503a487b91a3a"
+      "sourceHash": "6fd1d148e775382037d983963fda69da9cc9266dac3ac8f23eded5afe66e6635",
+      "translationHash": "960888de2b33a77d64a8f5576c056090bfc33a35903996b7bfb6e896320b43f8"
     },
     "section4_ru": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "RU compared with Japanese: Section 4: PC-to-mobile transition, iPhone, Android acquisition/release and licensing strategy, adoption, Chrome, V8, and platform layers.",
-      "sourceHash": "a0a60147b189404dcf66349f4d98da71d2b2ce7218e80c5011c979d735ecb998",
-      "translationHash": "6dd90e822b8d3019b202b085ef48bd8b30ce9590aca4a3f1241503a487b91a3a"
+      "sourceHash": "6fd1d148e775382037d983963fda69da9cc9266dac3ac8f23eded5afe66e6635",
+      "translationHash": "960888de2b33a77d64a8f5576c056090bfc33a35903996b7bfb6e896320b43f8"
     },
     "section5_ru": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
-      "scope": "RU compared with Japanese: Section 5: moonshot portfolio, Alphabet holding-company structure, Google core scope, Pichai’s appointment, and 2019 leadership changes.",
-      "sourceHash": "a0a60147b189404dcf66349f4d98da71d2b2ce7218e80c5011c979d735ecb998",
-      "translationHash": "6dd90e822b8d3019b202b085ef48bd8b30ce9590aca4a3f1241503a487b91a3a"
+      "scope": "Section 5: Google projects at restructuring and later Waymo naming; the 2015 Alphabet structure; Pichai’s appointment as Google CEO; exact 2019 role and board transition.",
+      "sourceHash": "6fd1d148e775382037d983963fda69da9cc9266dac3ac8f23eded5afe66e6635",
+      "translationHash": "960888de2b33a77d64a8f5576c056090bfc33a35903996b7bfb6e896320b43f8"
     },
     "section6_ru": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
-      "scope": "RU compared with Japanese: Section 6: mobile-first to AI-first strategy, DeepMind acquisition, AlphaGo/Lee Sedol, GNMT, Google Assistant, and Google Home.",
-      "sourceHash": "a0a60147b189404dcf66349f4d98da71d2b2ce7218e80c5011c979d735ecb998",
-      "translationHash": "6dd90e822b8d3019b202b085ef48bd8b30ce9590aca4a3f1241503a487b91a3a"
+      "scope": "Section 6: Pichai’s October 2016 AI-first statement; DeepMind’s 2014 acquisition; AlphaGo’s March 2016 4–1 match with Lee Sedol; the eight-pair November 2016 GNMT rollout; Assistant and Google Home timing.",
+      "sourceHash": "6fd1d148e775382037d983963fda69da9cc9266dac3ac8f23eded5afe66e6635",
+      "translationHash": "960888de2b33a77d64a8f5576c056090bfc33a35903996b7bfb6e896320b43f8"
     },
     "section7_ru": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "RU compared with Japanese: Section 7: 2017 Transformer paper and attention, sequence processing and applications, ChatGPT/OpenAI, Bard-to-Gemini timeline, and product integration.",
-      "sourceHash": "a0a60147b189404dcf66349f4d98da71d2b2ce7218e80c5011c979d735ecb998",
-      "translationHash": "6dd90e822b8d3019b202b085ef48bd8b30ce9590aca4a3f1241503a487b91a3a"
+      "sourceHash": "6fd1d148e775382037d983963fda69da9cc9266dac3ac8f23eded5afe66e6635",
+      "translationHash": "960888de2b33a77d64a8f5576c056090bfc33a35903996b7bfb6e896320b43f8"
     },
     "section8_ru": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "RU compared with Japanese: Conclusion: Google’s shift from organizing web information to an AI platform, the company’s technology milestones, and the stated competitive outlook.",
-      "sourceHash": "a0a60147b189404dcf66349f4d98da71d2b2ce7218e80c5011c979d735ecb998",
-      "translationHash": "6dd90e822b8d3019b202b085ef48bd8b30ce9590aca4a3f1241503a487b91a3a"
+      "sourceHash": "6fd1d148e775382037d983963fda69da9cc9266dac3ac8f23eded5afe66e6635",
+      "translationHash": "960888de2b33a77d64a8f5576c056090bfc33a35903996b7bfb6e896320b43f8"
     },
     "section0_id": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "ID compared with Japanese: Introduction: Google’s role, product scope, and evolution toward AI.",
-      "sourceHash": "a0a60147b189404dcf66349f4d98da71d2b2ce7218e80c5011c979d735ecb998",
-      "translationHash": "99ba8bc896d094849872a7394feaf593daecf9b18f47971ef0dda79fb62cf136"
+      "sourceHash": "6fd1d148e775382037d983963fda69da9cc9266dac3ac8f23eded5afe66e6635",
+      "translationHash": "cb32e3a3d848cc92529a07b64bdb27a7c696263e5caa0d477ab70b2ffe495e90"
     },
     "section1_id": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "Section 1: 1995 Stanford visit, 1996 collaboration, BackRub crawler and link-structure research, PageRank citation/link weighting, the 1998 paper’s stated search goal, company naming/incorporation, and the first garage office.",
-      "sourceHash": "a0a60147b189404dcf66349f4d98da71d2b2ce7218e80c5011c979d735ecb998",
-      "translationHash": "99ba8bc896d094849872a7394feaf593daecf9b18f47971ef0dda79fb62cf136"
+      "sourceHash": "6fd1d148e775382037d983963fda69da9cc9266dac3ac8f23eded5afe66e6635",
+      "translationHash": "cb32e3a3d848cc92529a07b64bdb27a7c696263e5caa0d477ab70b2ffe495e90"
     },
     "section2_id": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "ID compared with Japanese: Section 2: early revenue gap, AdWords launch and search ads, impression billing, CPC and ad-quality auction, and the 2004 NASDAQ IPO.",
-      "sourceHash": "a0a60147b189404dcf66349f4d98da71d2b2ce7218e80c5011c979d735ecb998",
-      "translationHash": "99ba8bc896d094849872a7394feaf593daecf9b18f47971ef0dda79fb62cf136"
+      "sourceHash": "6fd1d148e775382037d983963fda69da9cc9266dac3ac8f23eded5afe66e6635",
+      "translationHash": "cb32e3a3d848cc92529a07b64bdb27a7c696263e5caa0d477ab70b2ffe495e90"
     },
     "section3_id": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "ID compared with Japanese: Section 3: Gmail’s 1 GB launch, Google Maps/Ajax and later geographic features, and YouTube acquisition price and significance.",
-      "sourceHash": "a0a60147b189404dcf66349f4d98da71d2b2ce7218e80c5011c979d735ecb998",
-      "translationHash": "99ba8bc896d094849872a7394feaf593daecf9b18f47971ef0dda79fb62cf136"
+      "sourceHash": "6fd1d148e775382037d983963fda69da9cc9266dac3ac8f23eded5afe66e6635",
+      "translationHash": "cb32e3a3d848cc92529a07b64bdb27a7c696263e5caa0d477ab70b2ffe495e90"
     },
     "section4_id": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "ID compared with Japanese: Section 4: PC-to-mobile transition, iPhone, Android acquisition/release and licensing strategy, adoption, Chrome, V8, and platform layers.",
-      "sourceHash": "a0a60147b189404dcf66349f4d98da71d2b2ce7218e80c5011c979d735ecb998",
-      "translationHash": "99ba8bc896d094849872a7394feaf593daecf9b18f47971ef0dda79fb62cf136"
+      "sourceHash": "6fd1d148e775382037d983963fda69da9cc9266dac3ac8f23eded5afe66e6635",
+      "translationHash": "cb32e3a3d848cc92529a07b64bdb27a7c696263e5caa0d477ab70b2ffe495e90"
     },
     "section5_id": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
-      "scope": "ID compared with Japanese: Section 5: moonshot portfolio, Alphabet holding-company structure, Google core scope, Pichai’s appointment, and 2019 leadership changes.",
-      "sourceHash": "a0a60147b189404dcf66349f4d98da71d2b2ce7218e80c5011c979d735ecb998",
-      "translationHash": "99ba8bc896d094849872a7394feaf593daecf9b18f47971ef0dda79fb62cf136"
+      "scope": "Section 5: Google projects at restructuring and later Waymo naming; the 2015 Alphabet structure; Pichai’s appointment as Google CEO; exact 2019 role and board transition.",
+      "sourceHash": "6fd1d148e775382037d983963fda69da9cc9266dac3ac8f23eded5afe66e6635",
+      "translationHash": "cb32e3a3d848cc92529a07b64bdb27a7c696263e5caa0d477ab70b2ffe495e90"
     },
     "section6_id": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
-      "scope": "ID compared with Japanese: Section 6: mobile-first to AI-first strategy, DeepMind acquisition, AlphaGo/Lee Sedol, GNMT, Google Assistant, and Google Home.",
-      "sourceHash": "a0a60147b189404dcf66349f4d98da71d2b2ce7218e80c5011c979d735ecb998",
-      "translationHash": "99ba8bc896d094849872a7394feaf593daecf9b18f47971ef0dda79fb62cf136"
+      "scope": "Section 6: Pichai’s October 2016 AI-first statement; DeepMind’s 2014 acquisition; AlphaGo’s March 2016 4–1 match with Lee Sedol; the eight-pair November 2016 GNMT rollout; Assistant and Google Home timing.",
+      "sourceHash": "6fd1d148e775382037d983963fda69da9cc9266dac3ac8f23eded5afe66e6635",
+      "translationHash": "cb32e3a3d848cc92529a07b64bdb27a7c696263e5caa0d477ab70b2ffe495e90"
     },
     "section7_id": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "ID compared with Japanese: Section 7: 2017 Transformer paper and attention, sequence processing and applications, ChatGPT/OpenAI, Bard-to-Gemini timeline, and product integration.",
-      "sourceHash": "a0a60147b189404dcf66349f4d98da71d2b2ce7218e80c5011c979d735ecb998",
-      "translationHash": "99ba8bc896d094849872a7394feaf593daecf9b18f47971ef0dda79fb62cf136"
+      "sourceHash": "6fd1d148e775382037d983963fda69da9cc9266dac3ac8f23eded5afe66e6635",
+      "translationHash": "cb32e3a3d848cc92529a07b64bdb27a7c696263e5caa0d477ab70b2ffe495e90"
     },
     "section8_id": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "ID compared with Japanese: Conclusion: Google’s shift from organizing web information to an AI platform, the company’s technology milestones, and the stated competitive outlook.",
-      "sourceHash": "a0a60147b189404dcf66349f4d98da71d2b2ce7218e80c5011c979d735ecb998",
-      "translationHash": "99ba8bc896d094849872a7394feaf593daecf9b18f47971ef0dda79fb62cf136"
+      "sourceHash": "6fd1d148e775382037d983963fda69da9cc9266dac3ac8f23eded5afe66e6635",
+      "translationHash": "cb32e3a3d848cc92529a07b64bdb27a7c696263e5caa0d477ab70b2ffe495e90"
     },
     "section0_hi": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "HI compared with Japanese: Introduction: Google’s role, product scope, and evolution toward AI.",
-      "sourceHash": "a0a60147b189404dcf66349f4d98da71d2b2ce7218e80c5011c979d735ecb998",
-      "translationHash": "8e31992c7bef7fb062f8956f8b6431ea8d8cd0a5566df63dc867964eca50122a"
+      "sourceHash": "6fd1d148e775382037d983963fda69da9cc9266dac3ac8f23eded5afe66e6635",
+      "translationHash": "89e29b45b337132269daac62dcd6d84d01a0c643c989c42aea8407d532d09e2d"
     },
     "section1_hi": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "Section 1: 1995 Stanford visit, 1996 collaboration, BackRub crawler and link-structure research, PageRank citation/link weighting, the 1998 paper’s stated search goal, company naming/incorporation, and the first garage office.",
-      "sourceHash": "a0a60147b189404dcf66349f4d98da71d2b2ce7218e80c5011c979d735ecb998",
-      "translationHash": "8e31992c7bef7fb062f8956f8b6431ea8d8cd0a5566df63dc867964eca50122a"
+      "sourceHash": "6fd1d148e775382037d983963fda69da9cc9266dac3ac8f23eded5afe66e6635",
+      "translationHash": "89e29b45b337132269daac62dcd6d84d01a0c643c989c42aea8407d532d09e2d"
     },
     "section2_hi": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "HI compared with Japanese: Section 2: early revenue gap, AdWords launch and search ads, impression billing, CPC and ad-quality auction, and the 2004 NASDAQ IPO.",
-      "sourceHash": "a0a60147b189404dcf66349f4d98da71d2b2ce7218e80c5011c979d735ecb998",
-      "translationHash": "8e31992c7bef7fb062f8956f8b6431ea8d8cd0a5566df63dc867964eca50122a"
+      "sourceHash": "6fd1d148e775382037d983963fda69da9cc9266dac3ac8f23eded5afe66e6635",
+      "translationHash": "89e29b45b337132269daac62dcd6d84d01a0c643c989c42aea8407d532d09e2d"
     },
     "section3_hi": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "HI compared with Japanese: Section 3: Gmail’s 1 GB launch, Google Maps/Ajax and later geographic features, and YouTube acquisition price and significance.",
-      "sourceHash": "a0a60147b189404dcf66349f4d98da71d2b2ce7218e80c5011c979d735ecb998",
-      "translationHash": "8e31992c7bef7fb062f8956f8b6431ea8d8cd0a5566df63dc867964eca50122a"
+      "sourceHash": "6fd1d148e775382037d983963fda69da9cc9266dac3ac8f23eded5afe66e6635",
+      "translationHash": "89e29b45b337132269daac62dcd6d84d01a0c643c989c42aea8407d532d09e2d"
     },
     "section4_hi": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "HI compared with Japanese: Section 4: PC-to-mobile transition, iPhone, Android acquisition/release and licensing strategy, adoption, Chrome, V8, and platform layers.",
-      "sourceHash": "a0a60147b189404dcf66349f4d98da71d2b2ce7218e80c5011c979d735ecb998",
-      "translationHash": "8e31992c7bef7fb062f8956f8b6431ea8d8cd0a5566df63dc867964eca50122a"
+      "sourceHash": "6fd1d148e775382037d983963fda69da9cc9266dac3ac8f23eded5afe66e6635",
+      "translationHash": "89e29b45b337132269daac62dcd6d84d01a0c643c989c42aea8407d532d09e2d"
     },
     "section5_hi": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
-      "scope": "HI compared with Japanese: Section 5: moonshot portfolio, Alphabet holding-company structure, Google core scope, Pichai’s appointment, and 2019 leadership changes.",
-      "sourceHash": "a0a60147b189404dcf66349f4d98da71d2b2ce7218e80c5011c979d735ecb998",
-      "translationHash": "8e31992c7bef7fb062f8956f8b6431ea8d8cd0a5566df63dc867964eca50122a"
+      "scope": "Section 5: Google projects at restructuring and later Waymo naming; the 2015 Alphabet structure; Pichai’s appointment as Google CEO; exact 2019 role and board transition.",
+      "sourceHash": "6fd1d148e775382037d983963fda69da9cc9266dac3ac8f23eded5afe66e6635",
+      "translationHash": "89e29b45b337132269daac62dcd6d84d01a0c643c989c42aea8407d532d09e2d"
     },
     "section6_hi": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
-      "scope": "HI compared with Japanese: Section 6: mobile-first to AI-first strategy, DeepMind acquisition, AlphaGo/Lee Sedol, GNMT, Google Assistant, and Google Home.",
-      "sourceHash": "a0a60147b189404dcf66349f4d98da71d2b2ce7218e80c5011c979d735ecb998",
-      "translationHash": "8e31992c7bef7fb062f8956f8b6431ea8d8cd0a5566df63dc867964eca50122a"
+      "scope": "Section 6: Pichai’s October 2016 AI-first statement; DeepMind’s 2014 acquisition; AlphaGo’s March 2016 4–1 match with Lee Sedol; the eight-pair November 2016 GNMT rollout; Assistant and Google Home timing.",
+      "sourceHash": "6fd1d148e775382037d983963fda69da9cc9266dac3ac8f23eded5afe66e6635",
+      "translationHash": "89e29b45b337132269daac62dcd6d84d01a0c643c989c42aea8407d532d09e2d"
     },
     "section7_hi": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "HI compared with Japanese: Section 7: 2017 Transformer paper and attention, sequence processing and applications, ChatGPT/OpenAI, Bard-to-Gemini timeline, and product integration.",
-      "sourceHash": "a0a60147b189404dcf66349f4d98da71d2b2ce7218e80c5011c979d735ecb998",
-      "translationHash": "8e31992c7bef7fb062f8956f8b6431ea8d8cd0a5566df63dc867964eca50122a"
+      "sourceHash": "6fd1d148e775382037d983963fda69da9cc9266dac3ac8f23eded5afe66e6635",
+      "translationHash": "89e29b45b337132269daac62dcd6d84d01a0c643c989c42aea8407d532d09e2d"
     },
     "section8_hi": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "HI compared with Japanese: Conclusion: Google’s shift from organizing web information to an AI platform, the company’s technology milestones, and the stated competitive outlook.",
-      "sourceHash": "a0a60147b189404dcf66349f4d98da71d2b2ce7218e80c5011c979d735ecb998",
-      "translationHash": "8e31992c7bef7fb062f8956f8b6431ea8d8cd0a5566df63dc867964eca50122a"
+      "sourceHash": "6fd1d148e775382037d983963fda69da9cc9266dac3ac8f23eded5afe66e6635",
+      "translationHash": "89e29b45b337132269daac62dcd6d84d01a0c643c989c42aea8407d532d09e2d"
     },
     "section0_ar": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "AR compared with Japanese: Introduction: Google’s role, product scope, and evolution toward AI.",
-      "sourceHash": "a0a60147b189404dcf66349f4d98da71d2b2ce7218e80c5011c979d735ecb998",
-      "translationHash": "cef0af9411fd6053b8fa0b4812f734e8c33815c07c10763e787bf42cf844a058"
+      "sourceHash": "6fd1d148e775382037d983963fda69da9cc9266dac3ac8f23eded5afe66e6635",
+      "translationHash": "5ab23625804fd404f73f712a43bf3d3fea6dc19e884bf2197f0323d8cbf9b8b9"
     },
     "section1_ar": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "Section 1: 1995 Stanford visit, 1996 collaboration, BackRub crawler and link-structure research, PageRank citation/link weighting, the 1998 paper’s stated search goal, company naming/incorporation, and the first garage office.",
-      "sourceHash": "a0a60147b189404dcf66349f4d98da71d2b2ce7218e80c5011c979d735ecb998",
-      "translationHash": "cef0af9411fd6053b8fa0b4812f734e8c33815c07c10763e787bf42cf844a058"
+      "sourceHash": "6fd1d148e775382037d983963fda69da9cc9266dac3ac8f23eded5afe66e6635",
+      "translationHash": "5ab23625804fd404f73f712a43bf3d3fea6dc19e884bf2197f0323d8cbf9b8b9"
     },
     "section2_ar": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "AR compared with Japanese: Section 2: early revenue gap, AdWords launch and search ads, impression billing, CPC and ad-quality auction, and the 2004 NASDAQ IPO.",
-      "sourceHash": "a0a60147b189404dcf66349f4d98da71d2b2ce7218e80c5011c979d735ecb998",
-      "translationHash": "cef0af9411fd6053b8fa0b4812f734e8c33815c07c10763e787bf42cf844a058"
+      "sourceHash": "6fd1d148e775382037d983963fda69da9cc9266dac3ac8f23eded5afe66e6635",
+      "translationHash": "5ab23625804fd404f73f712a43bf3d3fea6dc19e884bf2197f0323d8cbf9b8b9"
     },
     "section3_ar": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "AR compared with Japanese: Section 3: Gmail’s 1 GB launch, Google Maps/Ajax and later geographic features, and YouTube acquisition price and significance.",
-      "sourceHash": "a0a60147b189404dcf66349f4d98da71d2b2ce7218e80c5011c979d735ecb998",
-      "translationHash": "cef0af9411fd6053b8fa0b4812f734e8c33815c07c10763e787bf42cf844a058"
+      "sourceHash": "6fd1d148e775382037d983963fda69da9cc9266dac3ac8f23eded5afe66e6635",
+      "translationHash": "5ab23625804fd404f73f712a43bf3d3fea6dc19e884bf2197f0323d8cbf9b8b9"
     },
     "section4_ar": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "AR compared with Japanese: Section 4: PC-to-mobile transition, iPhone, Android acquisition/release and licensing strategy, adoption, Chrome, V8, and platform layers.",
-      "sourceHash": "a0a60147b189404dcf66349f4d98da71d2b2ce7218e80c5011c979d735ecb998",
-      "translationHash": "cef0af9411fd6053b8fa0b4812f734e8c33815c07c10763e787bf42cf844a058"
+      "sourceHash": "6fd1d148e775382037d983963fda69da9cc9266dac3ac8f23eded5afe66e6635",
+      "translationHash": "5ab23625804fd404f73f712a43bf3d3fea6dc19e884bf2197f0323d8cbf9b8b9"
     },
     "section5_ar": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
-      "scope": "AR compared with Japanese: Section 5: moonshot portfolio, Alphabet holding-company structure, Google core scope, Pichai’s appointment, and 2019 leadership changes.",
-      "sourceHash": "a0a60147b189404dcf66349f4d98da71d2b2ce7218e80c5011c979d735ecb998",
-      "translationHash": "cef0af9411fd6053b8fa0b4812f734e8c33815c07c10763e787bf42cf844a058"
+      "scope": "Section 5: Google projects at restructuring and later Waymo naming; the 2015 Alphabet structure; Pichai’s appointment as Google CEO; exact 2019 role and board transition.",
+      "sourceHash": "6fd1d148e775382037d983963fda69da9cc9266dac3ac8f23eded5afe66e6635",
+      "translationHash": "5ab23625804fd404f73f712a43bf3d3fea6dc19e884bf2197f0323d8cbf9b8b9"
     },
     "section6_ar": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
-      "scope": "AR compared with Japanese: Section 6: mobile-first to AI-first strategy, DeepMind acquisition, AlphaGo/Lee Sedol, GNMT, Google Assistant, and Google Home.",
-      "sourceHash": "a0a60147b189404dcf66349f4d98da71d2b2ce7218e80c5011c979d735ecb998",
-      "translationHash": "cef0af9411fd6053b8fa0b4812f734e8c33815c07c10763e787bf42cf844a058"
+      "scope": "Section 6: Pichai’s October 2016 AI-first statement; DeepMind’s 2014 acquisition; AlphaGo’s March 2016 4–1 match with Lee Sedol; the eight-pair November 2016 GNMT rollout; Assistant and Google Home timing.",
+      "sourceHash": "6fd1d148e775382037d983963fda69da9cc9266dac3ac8f23eded5afe66e6635",
+      "translationHash": "5ab23625804fd404f73f712a43bf3d3fea6dc19e884bf2197f0323d8cbf9b8b9"
     },
     "section7_ar": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "AR compared with Japanese: Section 7: 2017 Transformer paper and attention, sequence processing and applications, ChatGPT/OpenAI, Bard-to-Gemini timeline, and product integration.",
-      "sourceHash": "a0a60147b189404dcf66349f4d98da71d2b2ce7218e80c5011c979d735ecb998",
-      "translationHash": "cef0af9411fd6053b8fa0b4812f734e8c33815c07c10763e787bf42cf844a058"
+      "sourceHash": "6fd1d148e775382037d983963fda69da9cc9266dac3ac8f23eded5afe66e6635",
+      "translationHash": "5ab23625804fd404f73f712a43bf3d3fea6dc19e884bf2197f0323d8cbf9b8b9"
     },
     "section8_ar": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "AR compared with Japanese: Conclusion: Google’s shift from organizing web information to an AI platform, the company’s technology milestones, and the stated competitive outlook.",
-      "sourceHash": "a0a60147b189404dcf66349f4d98da71d2b2ce7218e80c5011c979d735ecb998",
-      "translationHash": "cef0af9411fd6053b8fa0b4812f734e8c33815c07c10763e787bf42cf844a058"
+      "sourceHash": "6fd1d148e775382037d983963fda69da9cc9266dac3ac8f23eded5afe66e6635",
+      "translationHash": "5ab23625804fd404f73f712a43bf3d3fea6dc19e884bf2197f0323d8cbf9b8b9"
     },
     "section0_ko": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "KO compared with Japanese: Introduction: Google’s role, product scope, and evolution toward AI.",
-      "sourceHash": "a0a60147b189404dcf66349f4d98da71d2b2ce7218e80c5011c979d735ecb998",
-      "translationHash": "2e931d7614353ab474fe70142a077f3fa0e078493f9534d4d016bd93d4946861"
+      "sourceHash": "6fd1d148e775382037d983963fda69da9cc9266dac3ac8f23eded5afe66e6635",
+      "translationHash": "eb45829ce287feed8ddde7e0427a795d26c0ed2ba6b8ae5baa93e623359d4ad3"
     },
     "section1_ko": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "Section 1: 1995 Stanford visit, 1996 collaboration, BackRub crawler and link-structure research, PageRank citation/link weighting, the 1998 paper’s stated search goal, company naming/incorporation, and the first garage office.",
-      "sourceHash": "a0a60147b189404dcf66349f4d98da71d2b2ce7218e80c5011c979d735ecb998",
-      "translationHash": "2e931d7614353ab474fe70142a077f3fa0e078493f9534d4d016bd93d4946861"
+      "sourceHash": "6fd1d148e775382037d983963fda69da9cc9266dac3ac8f23eded5afe66e6635",
+      "translationHash": "eb45829ce287feed8ddde7e0427a795d26c0ed2ba6b8ae5baa93e623359d4ad3"
     },
     "section2_ko": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "KO compared with Japanese: Section 2: early revenue gap, AdWords launch and search ads, impression billing, CPC and ad-quality auction, and the 2004 NASDAQ IPO.",
-      "sourceHash": "a0a60147b189404dcf66349f4d98da71d2b2ce7218e80c5011c979d735ecb998",
-      "translationHash": "2e931d7614353ab474fe70142a077f3fa0e078493f9534d4d016bd93d4946861"
+      "sourceHash": "6fd1d148e775382037d983963fda69da9cc9266dac3ac8f23eded5afe66e6635",
+      "translationHash": "eb45829ce287feed8ddde7e0427a795d26c0ed2ba6b8ae5baa93e623359d4ad3"
     },
     "section3_ko": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "KO compared with Japanese: Section 3: Gmail’s 1 GB launch, Google Maps/Ajax and later geographic features, and YouTube acquisition price and significance.",
-      "sourceHash": "a0a60147b189404dcf66349f4d98da71d2b2ce7218e80c5011c979d735ecb998",
-      "translationHash": "2e931d7614353ab474fe70142a077f3fa0e078493f9534d4d016bd93d4946861"
+      "sourceHash": "6fd1d148e775382037d983963fda69da9cc9266dac3ac8f23eded5afe66e6635",
+      "translationHash": "eb45829ce287feed8ddde7e0427a795d26c0ed2ba6b8ae5baa93e623359d4ad3"
     },
     "section4_ko": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "KO compared with Japanese: Section 4: PC-to-mobile transition, iPhone, Android acquisition/release and licensing strategy, adoption, Chrome, V8, and platform layers.",
-      "sourceHash": "a0a60147b189404dcf66349f4d98da71d2b2ce7218e80c5011c979d735ecb998",
-      "translationHash": "2e931d7614353ab474fe70142a077f3fa0e078493f9534d4d016bd93d4946861"
+      "sourceHash": "6fd1d148e775382037d983963fda69da9cc9266dac3ac8f23eded5afe66e6635",
+      "translationHash": "eb45829ce287feed8ddde7e0427a795d26c0ed2ba6b8ae5baa93e623359d4ad3"
     },
     "section5_ko": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
-      "scope": "KO compared with Japanese: Section 5: moonshot portfolio, Alphabet holding-company structure, Google core scope, Pichai’s appointment, and 2019 leadership changes.",
-      "sourceHash": "a0a60147b189404dcf66349f4d98da71d2b2ce7218e80c5011c979d735ecb998",
-      "translationHash": "2e931d7614353ab474fe70142a077f3fa0e078493f9534d4d016bd93d4946861"
+      "scope": "Section 5: Google projects at restructuring and later Waymo naming; the 2015 Alphabet structure; Pichai’s appointment as Google CEO; exact 2019 role and board transition.",
+      "sourceHash": "6fd1d148e775382037d983963fda69da9cc9266dac3ac8f23eded5afe66e6635",
+      "translationHash": "eb45829ce287feed8ddde7e0427a795d26c0ed2ba6b8ae5baa93e623359d4ad3"
     },
     "section6_ko": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
-      "scope": "KO compared with Japanese: Section 6: mobile-first to AI-first strategy, DeepMind acquisition, AlphaGo/Lee Sedol, GNMT, Google Assistant, and Google Home.",
-      "sourceHash": "a0a60147b189404dcf66349f4d98da71d2b2ce7218e80c5011c979d735ecb998",
-      "translationHash": "2e931d7614353ab474fe70142a077f3fa0e078493f9534d4d016bd93d4946861"
+      "scope": "Section 6: Pichai’s October 2016 AI-first statement; DeepMind’s 2014 acquisition; AlphaGo’s March 2016 4–1 match with Lee Sedol; the eight-pair November 2016 GNMT rollout; Assistant and Google Home timing.",
+      "sourceHash": "6fd1d148e775382037d983963fda69da9cc9266dac3ac8f23eded5afe66e6635",
+      "translationHash": "eb45829ce287feed8ddde7e0427a795d26c0ed2ba6b8ae5baa93e623359d4ad3"
     },
     "section7_ko": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "KO compared with Japanese: Section 7: 2017 Transformer paper and attention, sequence processing and applications, ChatGPT/OpenAI, Bard-to-Gemini timeline, and product integration.",
-      "sourceHash": "a0a60147b189404dcf66349f4d98da71d2b2ce7218e80c5011c979d735ecb998",
-      "translationHash": "2e931d7614353ab474fe70142a077f3fa0e078493f9534d4d016bd93d4946861"
+      "sourceHash": "6fd1d148e775382037d983963fda69da9cc9266dac3ac8f23eded5afe66e6635",
+      "translationHash": "eb45829ce287feed8ddde7e0427a795d26c0ed2ba6b8ae5baa93e623359d4ad3"
     },
     "section8_ko": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "KO compared with Japanese: Conclusion: Google’s shift from organizing web information to an AI platform, the company’s technology milestones, and the stated competitive outlook.",
-      "sourceHash": "a0a60147b189404dcf66349f4d98da71d2b2ce7218e80c5011c979d735ecb998",
-      "translationHash": "2e931d7614353ab474fe70142a077f3fa0e078493f9534d4d016bd93d4946861"
+      "sourceHash": "6fd1d148e775382037d983963fda69da9cc9266dac3ac8f23eded5afe66e6635",
+      "translationHash": "eb45829ce287feed8ddde7e0427a795d26c0ed2ba6b8ae5baa93e623359d4ad3"
     },
     "section0_zh-cn": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "ZH-CN compared with Japanese: Introduction: Google’s role, product scope, and evolution toward AI.",
-      "sourceHash": "a0a60147b189404dcf66349f4d98da71d2b2ce7218e80c5011c979d735ecb998",
-      "translationHash": "28fb30f2362a2a1f5d92467ea4c4ba3f3c0a81d0c495578503f02c598b99c878"
+      "sourceHash": "6fd1d148e775382037d983963fda69da9cc9266dac3ac8f23eded5afe66e6635",
+      "translationHash": "2569efe2b9fc3849b819897126633414fe8f1b8a43f66360ee195810dc2c054e"
     },
     "section1_zh-cn": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "Section 1: 1995 Stanford visit, 1996 collaboration, BackRub crawler and link-structure research, PageRank citation/link weighting, the 1998 paper’s stated search goal, company naming/incorporation, and the first garage office.",
-      "sourceHash": "a0a60147b189404dcf66349f4d98da71d2b2ce7218e80c5011c979d735ecb998",
-      "translationHash": "28fb30f2362a2a1f5d92467ea4c4ba3f3c0a81d0c495578503f02c598b99c878"
+      "sourceHash": "6fd1d148e775382037d983963fda69da9cc9266dac3ac8f23eded5afe66e6635",
+      "translationHash": "2569efe2b9fc3849b819897126633414fe8f1b8a43f66360ee195810dc2c054e"
     },
     "section2_zh-cn": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "ZH-CN compared with Japanese: Section 2: early revenue gap, AdWords launch and search ads, impression billing, CPC and ad-quality auction, and the 2004 NASDAQ IPO.",
-      "sourceHash": "a0a60147b189404dcf66349f4d98da71d2b2ce7218e80c5011c979d735ecb998",
-      "translationHash": "28fb30f2362a2a1f5d92467ea4c4ba3f3c0a81d0c495578503f02c598b99c878"
+      "sourceHash": "6fd1d148e775382037d983963fda69da9cc9266dac3ac8f23eded5afe66e6635",
+      "translationHash": "2569efe2b9fc3849b819897126633414fe8f1b8a43f66360ee195810dc2c054e"
     },
     "section3_zh-cn": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "ZH-CN compared with Japanese: Section 3: Gmail’s 1 GB launch, Google Maps/Ajax and later geographic features, and YouTube acquisition price and significance.",
-      "sourceHash": "a0a60147b189404dcf66349f4d98da71d2b2ce7218e80c5011c979d735ecb998",
-      "translationHash": "28fb30f2362a2a1f5d92467ea4c4ba3f3c0a81d0c495578503f02c598b99c878"
+      "sourceHash": "6fd1d148e775382037d983963fda69da9cc9266dac3ac8f23eded5afe66e6635",
+      "translationHash": "2569efe2b9fc3849b819897126633414fe8f1b8a43f66360ee195810dc2c054e"
     },
     "section4_zh-cn": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "ZH-CN compared with Japanese: Section 4: PC-to-mobile transition, iPhone, Android acquisition/release and licensing strategy, adoption, Chrome, V8, and platform layers.",
-      "sourceHash": "a0a60147b189404dcf66349f4d98da71d2b2ce7218e80c5011c979d735ecb998",
-      "translationHash": "28fb30f2362a2a1f5d92467ea4c4ba3f3c0a81d0c495578503f02c598b99c878"
+      "sourceHash": "6fd1d148e775382037d983963fda69da9cc9266dac3ac8f23eded5afe66e6635",
+      "translationHash": "2569efe2b9fc3849b819897126633414fe8f1b8a43f66360ee195810dc2c054e"
     },
     "section5_zh-cn": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
-      "scope": "ZH-CN compared with Japanese: Section 5: moonshot portfolio, Alphabet holding-company structure, Google core scope, Pichai’s appointment, and 2019 leadership changes.",
-      "sourceHash": "a0a60147b189404dcf66349f4d98da71d2b2ce7218e80c5011c979d735ecb998",
-      "translationHash": "28fb30f2362a2a1f5d92467ea4c4ba3f3c0a81d0c495578503f02c598b99c878"
+      "scope": "Section 5: Google projects at restructuring and later Waymo naming; the 2015 Alphabet structure; Pichai’s appointment as Google CEO; exact 2019 role and board transition.",
+      "sourceHash": "6fd1d148e775382037d983963fda69da9cc9266dac3ac8f23eded5afe66e6635",
+      "translationHash": "2569efe2b9fc3849b819897126633414fe8f1b8a43f66360ee195810dc2c054e"
     },
     "section6_zh-cn": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
-      "scope": "ZH-CN compared with Japanese: Section 6: mobile-first to AI-first strategy, DeepMind acquisition, AlphaGo/Lee Sedol, GNMT, Google Assistant, and Google Home.",
-      "sourceHash": "a0a60147b189404dcf66349f4d98da71d2b2ce7218e80c5011c979d735ecb998",
-      "translationHash": "28fb30f2362a2a1f5d92467ea4c4ba3f3c0a81d0c495578503f02c598b99c878"
+      "scope": "Section 6: Pichai’s October 2016 AI-first statement; DeepMind’s 2014 acquisition; AlphaGo’s March 2016 4–1 match with Lee Sedol; the eight-pair November 2016 GNMT rollout; Assistant and Google Home timing.",
+      "sourceHash": "6fd1d148e775382037d983963fda69da9cc9266dac3ac8f23eded5afe66e6635",
+      "translationHash": "2569efe2b9fc3849b819897126633414fe8f1b8a43f66360ee195810dc2c054e"
     },
     "section7_zh-cn": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "ZH-CN compared with Japanese: Section 7: 2017 Transformer paper and attention, sequence processing and applications, ChatGPT/OpenAI, Bard-to-Gemini timeline, and product integration.",
-      "sourceHash": "a0a60147b189404dcf66349f4d98da71d2b2ce7218e80c5011c979d735ecb998",
-      "translationHash": "28fb30f2362a2a1f5d92467ea4c4ba3f3c0a81d0c495578503f02c598b99c878"
+      "sourceHash": "6fd1d148e775382037d983963fda69da9cc9266dac3ac8f23eded5afe66e6635",
+      "translationHash": "2569efe2b9fc3849b819897126633414fe8f1b8a43f66360ee195810dc2c054e"
     },
     "section8_zh-cn": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "ZH-CN compared with Japanese: Conclusion: Google’s shift from organizing web information to an AI platform, the company’s technology milestones, and the stated competitive outlook.",
-      "sourceHash": "a0a60147b189404dcf66349f4d98da71d2b2ce7218e80c5011c979d735ecb998",
-      "translationHash": "28fb30f2362a2a1f5d92467ea4c4ba3f3c0a81d0c495578503f02c598b99c878"
+      "sourceHash": "6fd1d148e775382037d983963fda69da9cc9266dac3ac8f23eded5afe66e6635",
+      "translationHash": "2569efe2b9fc3849b819897126633414fe8f1b8a43f66360ee195810dc2c054e"
     },
     "section0_zh-tw": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "ZH-TW compared with Japanese: Introduction: Google’s role, product scope, and evolution toward AI.",
-      "sourceHash": "a0a60147b189404dcf66349f4d98da71d2b2ce7218e80c5011c979d735ecb998",
-      "translationHash": "f61a2d5db2e48d443982114bdeecdf45690da9b56d478eac8b0bc7ac44e65097"
+      "sourceHash": "6fd1d148e775382037d983963fda69da9cc9266dac3ac8f23eded5afe66e6635",
+      "translationHash": "23ecbbd2a855910e2fb0872891ca0a14e9071bac2b2ba45df66c3719b5ccfb5e"
     },
     "section1_zh-tw": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "Section 1: 1995 Stanford visit, 1996 collaboration, BackRub crawler and link-structure research, PageRank citation/link weighting, the 1998 paper’s stated search goal, company naming/incorporation, and the first garage office.",
-      "sourceHash": "a0a60147b189404dcf66349f4d98da71d2b2ce7218e80c5011c979d735ecb998",
-      "translationHash": "f61a2d5db2e48d443982114bdeecdf45690da9b56d478eac8b0bc7ac44e65097"
+      "sourceHash": "6fd1d148e775382037d983963fda69da9cc9266dac3ac8f23eded5afe66e6635",
+      "translationHash": "23ecbbd2a855910e2fb0872891ca0a14e9071bac2b2ba45df66c3719b5ccfb5e"
     },
     "section2_zh-tw": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "ZH-TW compared with Japanese: Section 2: early revenue gap, AdWords launch and search ads, impression billing, CPC and ad-quality auction, and the 2004 NASDAQ IPO.",
-      "sourceHash": "a0a60147b189404dcf66349f4d98da71d2b2ce7218e80c5011c979d735ecb998",
-      "translationHash": "f61a2d5db2e48d443982114bdeecdf45690da9b56d478eac8b0bc7ac44e65097"
+      "sourceHash": "6fd1d148e775382037d983963fda69da9cc9266dac3ac8f23eded5afe66e6635",
+      "translationHash": "23ecbbd2a855910e2fb0872891ca0a14e9071bac2b2ba45df66c3719b5ccfb5e"
     },
     "section3_zh-tw": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "ZH-TW compared with Japanese: Section 3: Gmail’s 1 GB launch, Google Maps/Ajax and later geographic features, and YouTube acquisition price and significance.",
-      "sourceHash": "a0a60147b189404dcf66349f4d98da71d2b2ce7218e80c5011c979d735ecb998",
-      "translationHash": "f61a2d5db2e48d443982114bdeecdf45690da9b56d478eac8b0bc7ac44e65097"
+      "sourceHash": "6fd1d148e775382037d983963fda69da9cc9266dac3ac8f23eded5afe66e6635",
+      "translationHash": "23ecbbd2a855910e2fb0872891ca0a14e9071bac2b2ba45df66c3719b5ccfb5e"
     },
     "section4_zh-tw": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "ZH-TW compared with Japanese: Section 4: PC-to-mobile transition, iPhone, Android acquisition/release and licensing strategy, adoption, Chrome, V8, and platform layers.",
-      "sourceHash": "a0a60147b189404dcf66349f4d98da71d2b2ce7218e80c5011c979d735ecb998",
-      "translationHash": "f61a2d5db2e48d443982114bdeecdf45690da9b56d478eac8b0bc7ac44e65097"
+      "sourceHash": "6fd1d148e775382037d983963fda69da9cc9266dac3ac8f23eded5afe66e6635",
+      "translationHash": "23ecbbd2a855910e2fb0872891ca0a14e9071bac2b2ba45df66c3719b5ccfb5e"
     },
     "section5_zh-tw": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
-      "scope": "ZH-TW compared with Japanese: Section 5: moonshot portfolio, Alphabet holding-company structure, Google core scope, Pichai’s appointment, and 2019 leadership changes.",
-      "sourceHash": "a0a60147b189404dcf66349f4d98da71d2b2ce7218e80c5011c979d735ecb998",
-      "translationHash": "f61a2d5db2e48d443982114bdeecdf45690da9b56d478eac8b0bc7ac44e65097"
+      "scope": "Section 5: Google projects at restructuring and later Waymo naming; the 2015 Alphabet structure; Pichai’s appointment as Google CEO; exact 2019 role and board transition.",
+      "sourceHash": "6fd1d148e775382037d983963fda69da9cc9266dac3ac8f23eded5afe66e6635",
+      "translationHash": "23ecbbd2a855910e2fb0872891ca0a14e9071bac2b2ba45df66c3719b5ccfb5e"
     },
     "section6_zh-tw": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
-      "scope": "ZH-TW compared with Japanese: Section 6: mobile-first to AI-first strategy, DeepMind acquisition, AlphaGo/Lee Sedol, GNMT, Google Assistant, and Google Home.",
-      "sourceHash": "a0a60147b189404dcf66349f4d98da71d2b2ce7218e80c5011c979d735ecb998",
-      "translationHash": "f61a2d5db2e48d443982114bdeecdf45690da9b56d478eac8b0bc7ac44e65097"
+      "scope": "Section 6: Pichai’s October 2016 AI-first statement; DeepMind’s 2014 acquisition; AlphaGo’s March 2016 4–1 match with Lee Sedol; the eight-pair November 2016 GNMT rollout; Assistant and Google Home timing.",
+      "sourceHash": "6fd1d148e775382037d983963fda69da9cc9266dac3ac8f23eded5afe66e6635",
+      "translationHash": "23ecbbd2a855910e2fb0872891ca0a14e9071bac2b2ba45df66c3719b5ccfb5e"
     },
     "section7_zh-tw": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "ZH-TW compared with Japanese: Section 7: 2017 Transformer paper and attention, sequence processing and applications, ChatGPT/OpenAI, Bard-to-Gemini timeline, and product integration.",
-      "sourceHash": "a0a60147b189404dcf66349f4d98da71d2b2ce7218e80c5011c979d735ecb998",
-      "translationHash": "f61a2d5db2e48d443982114bdeecdf45690da9b56d478eac8b0bc7ac44e65097"
+      "sourceHash": "6fd1d148e775382037d983963fda69da9cc9266dac3ac8f23eded5afe66e6635",
+      "translationHash": "23ecbbd2a855910e2fb0872891ca0a14e9071bac2b2ba45df66c3719b5ccfb5e"
     },
     "section8_zh-tw": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "ZH-TW compared with Japanese: Conclusion: Google’s shift from organizing web information to an AI platform, the company’s technology milestones, and the stated competitive outlook.",
-      "sourceHash": "a0a60147b189404dcf66349f4d98da71d2b2ce7218e80c5011c979d735ecb998",
-      "translationHash": "f61a2d5db2e48d443982114bdeecdf45690da9b56d478eac8b0bc7ac44e65097"
+      "sourceHash": "6fd1d148e775382037d983963fda69da9cc9266dac3ac8f23eded5afe66e6635",
+      "translationHash": "23ecbbd2a855910e2fb0872891ca0a14e9071bac2b2ba45df66c3719b5ccfb5e"
     }
   },
   "localizedInternalLinks": {
@@ -929,7 +929,8 @@
       "The existing article-only render predates the revised Transformer, ChatGPT, Bard/Gemini, and Search AI timeline; regenerate reviewed routes before publication verification.",
       "The existing article-only render predates the revised iPhone and Android platform/licensing chronology; regenerate reviewed routes before publication verification.",
       "The existing article-only render predates the verified advertising, IPO, Gmail, Maps, YouTube, mobile-platform, and Chrome revisions; regenerate reviewed routes before publication verification.",
-      "The previous article-only render predates the 2026-12-19 section 1 revision and restored localized search-engine links; regenerate before publication verification."
+      "The previous article-only render predates the 2026-12-19 section 1 revision and restored localized search-engine links; regenerate before publication verification.",
+      "The article-only render predates the 2026-12-19 section 5–6 edits to Waymo naming, leadership chronology, AI-first timing, AlphaGo match result, and GNMT rollout scope."
     ],
     "status": "stale_after_prose_updates"
   },
@@ -1044,6 +1045,53 @@
         "sources": [
           "https://research.google/pubs/the-anatomy-of-a-large-scale-hypertextual-web-search-engine/",
           "https://snap.stanford.edu/class/cs224w-readings/Brin98Anatomy.pdf"
+        ]
+      },
+      {
+        "claim": "Google announced Alphabet in August 2015; Google became its wholly owned subsidiary and the largest company in the Alphabet group, while Sundar Pichai became Google CEO.",
+        "source": "https://blog.google/alphabet/google-alphabet/"
+      },
+      {
+        "claim": "On 2019-12-03, Larry Page left Alphabet CEO and Sergey Brin left Alphabet president; Sundar Pichai became CEO of both Google and Alphabet, while Page and Brin remained board members, shareholders, and co-founders.",
+        "source": "https://abc.xyz/investor/news/news-details/2019/Alphabet-management-change-12-03-2019/default.aspx"
+      },
+      {
+        "claim": "The self-driving car project took the Waymo name in December 2016, so the 2015-era project is labeled as later named Waymo.",
+        "source": "https://waymo.com/blog/2016/12/say-hello-to-waymo-whats-next-for/"
+      },
+      {
+        "claim": "Sundar Pichai described the move from mobile first to AI first in an October 2016 Google blog post, not at Google I/O.",
+        "source": "https://blog.google/products-and-platforms/products/assistant/personal-google-just-you/"
+      },
+      {
+        "claim": "DeepMind joined forces with Google in 2014; the UK Government biography states that Google bought DeepMind in January 2014.",
+        "sources": [
+          "https://deepmind.google/blog/scaling-streams-with-google/",
+          "https://www.gov.uk/government/people/demis-hassabis"
+        ]
+      },
+      {
+        "claim": "In March 2016, AlphaGo defeated Lee Sedol by 4 games to 1 in their five-game match.",
+        "source": "https://deepmind.google/blog/deep-reinforcement-learning/"
+      },
+      {
+        "claim": "On 2016-11-15, Google announced Neural Machine Translation in Google Translate for eight language pairs between English and French, German, Spanish, Portuguese, Chinese, Japanese, Korean, and Turkish, and reported improved fluency.",
+        "source": "https://blog.google/products-and-platforms/products/translate/found-translation-more-accurate-fluent-sentences-google-translate/"
+      },
+      {
+        "claim": "Google introduced the Assistant at Google I/O in May 2016 and unveiled the Google Home smart speaker in October 2016.",
+        "sources": [
+          "https://blog.google/products-and-platforms/products/assistant/io-building-next-evolution-of-google/",
+          "https://blog.google/products-and-platforms/products/home/make-yourself-home-google-home/"
+        ]
+      },
+      {
+        "claim": "By 2015 Google was working on a self-driving-car project, Calico longevity research, Nest products, and Project Loon; Project Loon used stratospheric balloons to provide internet access. The Waymo name was adopted later in 2016.",
+        "sources": [
+          "https://abc.xyz/investor/founders-letters/2013/default.aspx",
+          "https://blog.google/alphabet/indonesia-loon-internet/",
+          "https://x.company/projects/loon/",
+          "https://waymo.com/blog/2016/12/say-hello-to-waymo-whats-next-for/"
         ]
       }
     ]

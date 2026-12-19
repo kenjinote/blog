@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Historia de Google: de motor de búsqueda a empresa «AI first»"
 description: "La trayectoria de Google desde PageRank hasta la era Transformer"
 slug: "history-of-google"
@@ -63,21 +63,21 @@ En septiembre de 2008, Google publicó Chrome como versión beta para Windows y 
 
 ## 5. Alphabet y el relevo de Sundar Pichai (2015)
 
-La actividad de Google se extendió más allá de las búsquedas y la publicidad, hacia numerosos proyectos «moonshot»: vehículos autónomos (Waymo), investigación sobre longevidad (Calico), hogar inteligente (Nest) e incluso acceso a Internet mediante globos. La empresa reorganizó su estructura para gestionar esta cartera cada vez más amplia.
+Además de las búsquedas y la publicidad, Google trabajaba en un proyecto de vehículos autónomos (más tarde llamado Waymo), la investigación sobre longevidad de Calico, los productos para el hogar inteligente de Nest y Project Loon, que exploraba el acceso a Internet mediante globos. La creación de Alphabet agrupó estas actividades bajo una nueva estructura de sociedad holding.
 
 En 2015, Larry Page y Sergey Brin anunciaron la creación de Alphabet, una sociedad holding. Google pasó a ser su mayor filial y se centró en sus actividades principales: Search, publicidad, YouTube y Android.
 
-Sundar Pichai, que llevaba años al frente del área de productos, fue nombrado CEO de Google como parte de la reorganización. Bajo su liderazgo sereno, Google siguió madurando como gran empresa. En 2019, Page y Brin dejaron sus cargos ejecutivos en Alphabet y Pichai asumió también la dirección ejecutiva de la matriz.
+Sundar Pichai, que llevaba años al frente del área de productos de Google, fue nombrado CEO de Google como parte de la reorganización de 2015. En diciembre de 2019, Larry Page dejó el cargo de CEO de Alphabet y Sergey Brin dejó el de presidente. Pichai pasó a ser CEO de Google y Alphabet; Page y Brin siguieron vinculados como miembros del consejo, accionistas y cofundadores.
 
 ## 6. El giro hacia «AI first» y la revolución del aprendizaje profundo
 
-Poco después de asumir el cargo, Pichai anunció en Google I/O de 2016 un gran cambio estratégico: pasar de «mobile first» a «AI first».
+En octubre de 2016, Pichai describió en una publicación del blog de Google el cambio «de mobile first a AI first» como una nueva dirección para la informática.
 
-El cambio respondía al rápido avance del aprendizaje profundo. Google llevaba tiempo explorando la IA y en 2014 había comprado DeepMind, una empresa británica de vanguardia en este campo.
+Este cambio siguió a los rápidos avances del aprendizaje profundo. Google amplió su trabajo en IA, en parte, al adquirir en 2014 DeepMind, una empresa con sede en el Reino Unido.
 
-En 2016, AlphaGo, el programa de Go desarrollado por DeepMind, derrotó a Lee Sedol, uno de los mejores jugadores profesionales del mundo. La partida mostró al público la capacidad y el impacto potencial de la IA. El Go se consideraba difícil para las computadoras porque requiere intuición y una visión global del tablero; la victoria de AlphaGo mostró que el aprendizaje profundo podía abordar problemas complejos.
+En marzo de 2016, AlphaGo, de DeepMind, derrotó al jugador profesional de Go Lee Sedol en una serie de cinco partidas, con un resultado de 4 a 1. La partida atrajo una amplia atención hacia la investigación en IA y sus capacidades.
 
-Google también integró IA en productos existentes. Google Translate adoptó un sistema de traducción automática neuronal (GNMT), lo que mejoró considerablemente la calidad. La empresa presentó Google Assistant y el altavoz inteligente Google Home como nuevas formas de interactuar con sus servicios, acelerando su objetivo de incorporar IA a la vida cotidiana.
+Google también incorporó IA a productos existentes. En noviembre de 2016 anunció su sistema de traducción automática neuronal (GNMT) en Google Translate para ocho pares de idiomas entre el inglés y el francés, alemán, español, portugués, chino, japonés, coreano y turco. Google informó de traducciones más fluidas para esos pares. En mayo presentó Google Assistant y en octubre dio a conocer el altavoz inteligente Google Home, ampliando la interacción por voz con sus servicios.
 
 ## 7. Transformers y la competencia en IA generativa (2017–2025)
 

@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Google发展史：从搜索引擎到AI优先型公司"
 description: "从PageRank到Transformer时代的Google发展历程"
 slug: "history-of-google"
@@ -63,21 +63,21 @@ Google于2005年收购了Android Inc.。2007年，Google与开放手机联盟（
 
 ## 5. Alphabet成立与桑达尔·皮查伊接任（2015年）
 
-Google的业务从搜索和广告扩展到许多“登月计划”：自动驾驶汽车（Waymo）、延寿研究（Calico）、智能家居（Nest），甚至通过气球提供互联网接入。为了管理不断扩大的业务组合，公司进行了组织重组。
+除搜索和广告外，Google还开展了自动驾驶汽车项目（后来称为Waymo）、Calico的延寿研究、Nest的智能家居产品，以及通过气球提供互联网接入的Project Loon。成立Alphabet后，这些不同业务被纳入新的控股公司架构。
 
 2015年，拉里·佩奇和谢尔盖·布林宣布成立控股公司Alphabet。Google成为Alphabet最大的子公司，并专注于搜索、广告、YouTube和Android等核心业务。
 
-长期负责Google产品部门的桑达尔·皮查伊在重组中出任Google CEO。在他稳健的领导下，公司继续发展壮大。2019年，佩奇和布林退出Alphabet管理层，皮查伊也兼任Alphabet CEO。
+长期负责Google产品部门的桑达尔·皮查伊在2015年重组中出任Google CEO。2019年12月，拉里·佩奇辞去Alphabet CEO职务，谢尔盖·布林辞去总裁职务。皮查伊随后兼任Google和Alphabet CEO；佩奇和布林继续以董事会成员、股东和联合创始人的身份参与公司事务。
 
 ## 6. 转向“AI优先”与深度学习革命
 
-上任不久后，皮查伊在2016年Google I/O大会上宣布战略转向：从“移动优先”转为“AI优先”。
+2016年10月，皮查伊在Google官方博客中将“从移动优先转向AI优先”描述为计算领域的新方向。
 
-这一转变源于深度学习的快速发展。Google很早便关注AI，并于2014年收购了英国前沿AI公司DeepMind。
+这一转变伴随着深度学习的快速进展。Google在2014年收购了总部位于英国的DeepMind，以扩展其AI工作。
 
-2016年，DeepMind开发的围棋程序AlphaGo击败了世界顶尖职业棋手之一李世石。这场对弈让全世界看到了AI的潜力与影响。围棋需要直觉和全局判断，长期被认为是计算机难以攻克的领域；AlphaGo的胜利表明，深度学习已经能处理如此复杂的问题。
+2016年3月，DeepMind开发的AlphaGo在五番棋比赛中以4比1击败职业棋手李世石。这场比赛让AI研究及其能力受到广泛关注。
 
-Google也迅速将AI融入现有产品。Google翻译采用神经机器翻译（GNMT），翻译质量显著提升。公司还推出Google Assistant和智能音箱Google Home，作为用户与服务交互的新入口，加快让AI融入日常生活。
+Google也将AI用于现有产品。2016年11月，公司宣布在Google翻译中为英语与法语、德语、西班牙语、葡萄牙语、中文、日语、韩语和土耳其语之间的八个语种对采用神经机器翻译系统（GNMT）。Google称这些语种对的译文更加流畅。Google于同年5月推出Google Assistant，并在10月发布智能音箱Google Home，扩展了用户通过语音使用其服务的方式。
 
 ## 7. Transformer与生成式AI竞争（2017—2025）
 

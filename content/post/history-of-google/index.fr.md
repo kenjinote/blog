@@ -1,4 +1,4 @@
-﻿---
+---
 title: "L’histoire de Google : du moteur de recherche à l’entreprise « AI first »"
 description: "L’évolution de Google, de PageRank à l’ère des Transformers"
 slug: "history-of-google"
@@ -63,21 +63,21 @@ En septembre 2008, Google a lancé Chrome en version bêta pour Windows et publi
 
 ## 5. Alphabet et le passage à Sundar Pichai (2015)
 
-Les activités de Google dépassent la recherche et la publicité pour englober de nombreux projets « moonshot » : voitures autonomes (Waymo), recherche sur la longévité (Calico), maison connectée (Nest) et même accès à Internet par ballon. L’entreprise réorganise sa structure pour gérer cet ensemble grandissant.
+En plus de la recherche et de la publicité, Google menait un projet de voitures autonomes (devenu plus tard Waymo), des recherches sur la longévité chez Calico, développait les produits de maison connectée de Nest et travaillait sur Project Loon, qui explorait l’accès à Internet par ballon. La création d’Alphabet a regroupé ces activités dans une nouvelle structure de société mère.
 
 En 2015, Larry Page et Sergey Brin annoncent la création d’Alphabet, une société holding. Google en devient la principale filiale et se concentre sur ses activités essentielles : Search, la publicité, YouTube et Android.
 
-Sundar Pichai, qui dirigeait depuis des années les produits de Google, devient PDG de Google dans le cadre de la réorganisation. Sous sa direction posée, le groupe poursuit sa maturation. En 2019, Page et Brin quittent leurs fonctions de direction chez Alphabet et Pichai prend également la tête de la société mère.
+Sundar Pichai, qui dirigeait depuis des années les produits de Google, est devenu PDG de Google dans le cadre de la réorganisation de 2015. En décembre 2019, Larry Page a quitté son poste de PDG d’Alphabet et Sergey Brin celui de président. Pichai est devenu PDG de Google et d’Alphabet ; Page et Brin sont restés associés à l’entreprise comme membres du conseil d’administration, actionnaires et cofondateurs.
 
 ## 6. Le virage « AI first » et la révolution de l’apprentissage profond
 
-Peu après sa nomination, Pichai annonce lors de Google I/O 2016 un grand changement stratégique : passer de « mobile first » à « AI first ».
+En octobre 2016, Pichai a décrit dans un billet du blog de Google le passage « du mobile first à l’AI first » comme une nouvelle orientation de l’informatique.
 
-Cette décision s’inscrit dans le contexte des progrès rapides de l’apprentissage profond. Google s’intéressait déjà à l’IA et avait racheté en 2014 DeepMind, une entreprise britannique de pointe dans ce domaine.
+Ce changement s’inscrivait dans le contexte des progrès rapides de l’apprentissage profond. Google a développé ses activités dans l’IA, notamment en acquérant en 2014 DeepMind, une entreprise basée au Royaume-Uni.
 
-En 2016, AlphaGo, le programme de jeu de go créé par DeepMind, bat Lee Sedol, l’un des meilleurs joueurs professionnels du monde. La rencontre fait prendre conscience au public de la portée et du potentiel de l’IA. Le go était réputé difficile pour les ordinateurs, car il exige intuition et vision globale du plateau ; la victoire d’AlphaGo montre que l’apprentissage profond peut s’attaquer à un domaine complexe.
+En mars 2016, AlphaGo, développé par DeepMind, a battu le joueur professionnel de go Lee Sedol lors d’un match en cinq parties, sur le score de 4 à 1. Cette rencontre a attiré l’attention sur la recherche en IA et ses capacités.
 
-Google intègre aussi l’IA à ses produits existants. Google Traduction adopte la traduction automatique neuronale (GNMT), ce qui améliore sensiblement sa qualité. L’entreprise lance Google Assistant et l’enceinte connectée Google Home comme nouvelles interfaces avec ses services, accélérant l’intégration de l’IA dans la vie quotidienne.
+Google a également intégré l’IA à des produits existants. En novembre 2016, l’entreprise a annoncé l’utilisation de son système de traduction automatique neuronale (GNMT) dans Google Traduction pour huit paires de langues entre l’anglais et le français, l’allemand, l’espagnol, le portugais, le chinois, le japonais, le coréen et le turc. Google a indiqué que les traductions de ces paires étaient plus fluides. Google Assistant a été présenté en mai et l’enceinte Google Home en octobre, étendant l’interaction vocale avec ses services.
 
 ## 7. Transformers et concurrence autour de l’IA générative (2017–2025)
 

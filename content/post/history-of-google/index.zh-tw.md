@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Google 發展史：從搜尋引擎到 AI 優先型企業"
 description: "從 PageRank 到 Transformer 時代的 Google 發展歷程"
 slug: "history-of-google"
@@ -63,21 +63,21 @@ Google 於 2005 年收購 Android Inc.。2007 年，Google 與開放手持裝置
 
 ## 5. Alphabet 成立與桑達爾・皮查伊接任（2015 年）
 
-Google 的業務從搜尋與廣告擴展到許多「登月計畫」：自動駕駛車（Waymo）、延長壽命研究（Calico）、智慧家庭（Nest），甚至以氣球提供網際網路。為了管理日益擴大的業務，Google 重整了組織架構。
+除了搜尋與廣告，Google 也投入自動駕駛車計畫（後來更名為 Waymo）、Calico 的延長壽命研究、Nest 的智慧家庭產品，以及以氣球測試網際網路連線的 Project Loon。Alphabet 成立後，這些不同業務納入新的控股公司架構。
 
 2015 年，賴瑞・佩吉與謝爾蓋・布林宣布成立控股公司 Alphabet。Google 成為 Alphabet 最大的子公司，專注於搜尋、廣告、YouTube 與 Android 等核心業務。
 
-長期負責 Google 產品部門的桑達爾・皮查伊在重整後出任 Google 執行長。在他沉穩務實的領導下，Google 繼續成長。2019 年，佩吉與布林退出 Alphabet 管理職位，皮查伊也兼任 Alphabet 執行長。
+長期負責 Google 產品部門的桑達爾・皮查伊在 2015 年重整中出任 Google 執行長。2019 年 12 月，賴瑞・佩吉卸下 Alphabet 執行長職務，謝爾蓋・布林卸下總裁職務。皮查伊成為 Google 與 Alphabet 的執行長；佩吉與布林則繼續以董事、股東及共同創辦人的身分參與。
 
 ## 6. 轉向「AI 優先」與深度學習革命
 
-上任不久後，皮查伊在 2016 年 Google I/O 大會宣布重大策略轉變：從「行動優先」轉向「AI 優先」。
+2016 年 10 月，皮查伊在 Google 官方部落格中將「從行動優先轉向 AI 優先」描述為運算發展的新方向。
 
-這項轉變與深度學習的快速進展有關。Google 很早就關注 AI，並於 2014 年收購英國前沿 AI 公司 DeepMind。
+這項轉變伴隨深度學習的快速進展。Google 在 2014 年收購了總部位於英國的 DeepMind，以擴展 AI 研究。
 
-2016 年，DeepMind 開發的圍棋程式 AlphaGo 擊敗世界頂尖職業棋手之一李世乭。這場對弈讓全球看見 AI 的能力與影響。圍棋需要直覺與全盤判斷，長期被認為是電腦難以掌握的領域；AlphaGo 的勝利顯示深度學習能夠處理高難度問題。
+2016 年 3 月，DeepMind 開發的 AlphaGo 在五番棋賽中以 4 比 1 擊敗職業棋手李世乭。這場對弈讓 AI 研究及其能力受到廣泛關注。
 
-Google 也將 AI 整合至既有產品。Google 翻譯採用神經機器翻譯（GNMT），翻譯品質大幅提升。公司也推出 Google 助理與智慧音箱 Google Home，作為使用者與服務互動的新介面，加快將 AI 融入日常生活。
+Google 也將 AI 帶入既有產品。2016 年 11 月，公司宣布在 Google 翻譯中，於英文與法文、德文、西班牙文、葡萄牙文、中文、日文、韓文及土耳其文之間的八個語言對採用神經機器翻譯系統（GNMT）。Google 表示這些語言對的譯文更流暢。Google 助理於同年 5 月推出，智慧音箱 Google Home 則於 10 月亮相，擴大使用者以語音與服務互動的方式。
 
 ## 7. Transformer 與生成式 AI 競爭（2017–2025）
 

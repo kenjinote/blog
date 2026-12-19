@@ -1,4 +1,4 @@
-﻿---
+---
 title: "The History of Google: From Search Engine to AI-First Company"
 description: "Google’s history from PageRank to the Transformer era"
 slug: "history-of-google"
@@ -63,21 +63,21 @@ In September 2008, Google released Chrome as a Windows beta and published the Ch
 
 ## 5. Alphabet and the Transition to Sundar Pichai (2015)
 
-Google’s work grew beyond search and advertising into a broad set of “moonshot” projects: self-driving cars (Waymo), longevity research (Calico), smart-home products (Nest), and even balloon-based internet access. The company reorganized to manage this expanding portfolio.
+Alongside search and advertising, Google pursued a self-driving car project (later named Waymo), longevity research at Calico, Nest smart-home products, and Project Loon’s balloon-based internet access. Alphabet’s creation placed these varied activities under a new holding-company structure.
 
 In 2015, Larry Page and Sergey Brin announced the creation of Alphabet, a holding company. Google became Alphabet’s largest subsidiary and focused on its core businesses, including Search, advertising, YouTube, and Android.
 
-Sundar Pichai, who had led Google’s product organization for years, became Google’s CEO as part of the restructuring. Under his steady leadership, Google continued to mature as a large company. In 2019, Page and Brin stepped back from their executive roles at Alphabet, and Pichai also became Alphabet’s CEO.
+Sundar Pichai, who had led Google’s product organization, became Google’s CEO as part of the 2015 reorganization. In December 2019, Larry Page left his role as Alphabet CEO and Sergey Brin left his role as Alphabet president. Pichai became CEO of both Google and Alphabet; Page and Brin remained involved as board members, shareholders, and co-founders.
 
 ## 6. The Shift to “AI First” and the Deep-Learning Revolution
 
-Soon after becoming CEO, Pichai announced a major strategic shift at Google I/O in 2016: moving from “mobile first” to “AI first.”
+In October 2016, Pichai described a shift “from mobile first to AI first” in a Google blog post about the changing direction of computing.
 
-The shift reflected rapid advances in deep learning. Google had been investing in AI and had acquired the British AI company DeepMind in 2014.
+This shift followed rapid advances in deep learning. Google expanded its AI work in part by acquiring the UK-based company DeepMind in 2014.
 
-In 2016, DeepMind’s Go-playing program AlphaGo defeated Lee Sedol, one of the world’s strongest professional Go players. The match brought AI’s potential and impact to global attention. Go had long been considered difficult for computers because it calls for intuition and a broad sense of the board; AlphaGo’s victory showed how deep learning could tackle a challenging domain.
+In March 2016, DeepMind’s AlphaGo defeated professional Go player Lee Sedol in a five-game match, winning 4–1. The match drew broad attention to AI research and its capabilities.
 
-Google also integrated AI into existing products. Google Translate moved to a neural machine translation system (GNMT), substantially improving translation quality. Google introduced Google Assistant and the Google Home smart speaker as new ways for people to interact with its services, advancing its effort to bring AI into everyday life.
+Google also brought AI into existing products. In November 2016, it announced the rollout of its Neural Machine Translation system (GNMT) in Google Translate for eight language pairs between English and French, German, Spanish, Portuguese, Chinese, Japanese, Korean, and Turkish. Google reported more fluent translations for those pairs. Google introduced the Assistant in May and unveiled the Google Home smart speaker in October, extending voice interaction with its services.
 
 ## 7. Transformers and the generative AI race (2017–2025)
 

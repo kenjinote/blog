@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Sejarah Google: dari mesin pencari menuju perusahaan AI-first"
 description: "Perjalanan Google dari PageRank hingga era Transformer"
 slug: "history-of-google"
@@ -63,21 +63,21 @@ Pada September 2008, Google merilis Chrome versi beta untuk Windows dan menerbit
 
 ## 5. Alphabet dan peralihan kepemimpinan ke Sundar Pichai (2015)
 
-Kegiatan Google berkembang melampaui pencarian dan iklan, mencakup berbagai proyek “moonshot”: mobil swakemudi (Waymo), riset umur panjang (Calico), rumah pintar (Nest), bahkan akses internet melalui balon. Perusahaan menata ulang organisasi untuk mengelola portofolio yang semakin luas.
+Selain penelusuran dan iklan, Google mengembangkan proyek mobil swakemudi (yang kemudian bernama Waymo), riset umur panjang di Calico, produk rumah pintar Nest, serta Project Loon yang menguji akses internet melalui balon. Pembentukan Alphabet menempatkan beragam kegiatan ini dalam struktur perusahaan induk yang baru.
 
 Pada 2015, Larry Page dan Sergey Brin mengumumkan pembentukan Alphabet, sebuah perusahaan induk. Google menjadi anak perusahaan terbesarnya dan berfokus pada bisnis inti: Penelusuran, iklan, YouTube, dan Android.
 
-Sundar Pichai, yang selama bertahun-tahun memimpin produk Google, diangkat menjadi CEO Google dalam reorganisasi itu. Di bawah kepemimpinannya yang tenang dan mantap, perusahaan terus berkembang. Pada 2019, Page dan Brin mundur dari jabatan pimpinan Alphabet, dan Pichai juga menjadi CEO perusahaan induk tersebut.
+Sundar Pichai, yang selama bertahun-tahun memimpin bagian produk Google, menjadi CEO Google dalam reorganisasi 2015. Pada Desember 2019, Larry Page meninggalkan jabatan CEO Alphabet dan Sergey Brin meninggalkan jabatan presidennya. Pichai menjadi CEO Google sekaligus Alphabet; Page dan Brin tetap terlibat sebagai anggota dewan, pemegang saham, dan salah satu pendiri.
 
 ## 6. Peralihan ke strategi “AI first” dan revolusi deep learning
 
-Tak lama setelah menjabat, Pichai mengumumkan perubahan strategi besar di Google I/O 2016: dari “mobile first” menjadi “AI first”.
+Pada Oktober 2016, Pichai menjelaskan dalam tulisan di blog Google bahwa arah baru komputasi bergerak “dari mobile first ke AI first”.
 
-Perubahan itu didorong kemajuan pesat deep learning. Google telah lama menaruh perhatian pada AI dan mengakuisisi DeepMind, perusahaan AI terkemuka dari Inggris, pada 2014.
+Perubahan ini mengikuti kemajuan pesat deep learning. Google memperluas kiprahnya di bidang AI, antara lain dengan mengakuisisi DeepMind yang berbasis di Inggris pada 2014.
 
-Pada 2016, AlphaGo, program permainan Go buatan DeepMind, mengalahkan Lee Sedol, salah satu pemain profesional terbaik dunia. Pertandingan itu memperlihatkan potensi dan dampak AI kepada masyarakat dunia. Go dianggap sulit bagi komputer karena memerlukan intuisi dan pandangan menyeluruh atas papan; kemenangan AlphaGo menunjukkan bahwa deep learning dapat menaklukkan ranah yang menantang.
+Pada Maret 2016, AlphaGo buatan DeepMind mengalahkan pemain Go profesional Lee Sedol dengan skor 4–1 dalam pertandingan lima ronde. Pertandingan itu menarik perhatian luas pada riset AI dan kemampuannya.
 
-Google juga mengintegrasikan AI ke produk yang sudah ada. Google Translate beralih ke sistem penerjemahan mesin neural (GNMT), sehingga mutu terjemahan meningkat tajam. Google Assistant dan speaker pintar Google Home diperkenalkan sebagai cara baru berinteraksi dengan layanan perusahaan, sekaligus mempercepat integrasi AI ke kehidupan sehari-hari.
+Google juga menerapkan AI pada produk yang sudah ada. Pada November 2016, Google mengumumkan penggunaan sistem penerjemahan mesin neural (GNMT) di Google Translate untuk delapan pasangan bahasa antara bahasa Inggris dan Prancis, Jerman, Spanyol, Portugis, Mandarin, Jepang, Korea, dan Turki. Google melaporkan terjemahan yang lebih lancar untuk pasangan tersebut. Google memperkenalkan Assistant pada Mei dan meluncurkan speaker pintar Google Home pada Oktober, memperluas interaksi suara dengan layanannya.
 
 ## 7. Transformer dan persaingan AI generatif (2017–2025)
 

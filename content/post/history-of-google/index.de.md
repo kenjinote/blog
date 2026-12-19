@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Die Geschichte von Google: von der Suchmaschine zum KI-Unternehmen"
 description: "Googles Entwicklung von PageRank bis zum Transformer-Zeitalter"
 slug: "history-of-google"
@@ -63,21 +63,21 @@ Google veröffentlichte Chrome im September 2008 als Beta für Windows und stell
 
 ## 5. Alphabet und der Wechsel zu Sundar Pichai (2015)
 
-Googles Aktivitäten reichten bald über Suche und Werbung hinaus und umfassten viele „Moonshot“-Projekte: selbstfahrende Autos (Waymo), Langlebigkeitsforschung (Calico), Smart-Home-Produkte (Nest) und sogar Internetzugang per Ballon. Um dieses breiter werdende Portfolio zu steuern, ordnete das Unternehmen seine Struktur neu.
+Neben Suche und Werbung verfolgte Google ein Projekt für selbstfahrende Autos (später Waymo genannt), Calicos Langlebigkeitsforschung, die Smart-Home-Produkte von Nest und Project Loon, das Internetzugang per Ballon erprobte. Mit Alphabet wurden diese unterschiedlichen Aktivitäten unter einer neuen Holdingstruktur gebündelt.
 
 2015 kündigten Larry Page und Sergey Brin die Gründung der Holdinggesellschaft Alphabet an. Google wurde deren größte Tochtergesellschaft und konzentrierte sich auf die Kerngeschäfte Suche, Werbung, YouTube und Android.
 
-Sundar Pichai, der jahrelang Googles Produktbereich geleitet hatte, wurde im Zuge der Neuordnung CEO von Google. Unter seiner ruhigen und verlässlichen Führung entwickelte sich das Unternehmen weiter. 2019 zogen sich Page und Brin aus ihren Führungsrollen bei Alphabet zurück; Pichai übernahm zusätzlich den CEO-Posten der Holding.
+Sundar Pichai, der jahrelang Googles Produktbereich geleitet hatte, wurde im Zuge der Neuordnung von 2015 CEO von Google. Im Dezember 2019 gab Larry Page den CEO-Posten bei Alphabet und Sergey Brin den Präsidentenposten auf. Pichai wurde CEO von Google und Alphabet; Page und Brin blieben dem Unternehmen als Verwaltungsratsmitglieder, Anteilseigner und Mitgründer verbunden.
 
 ## 6. Der Strategiewechsel zu „AI first“ und die Revolution des Deep Learning
 
-Kurz nach seinem Amtsantritt kündigte Pichai auf der Google I/O 2016 einen großen Strategiewechsel an: von „mobile first“ zu „AI first“.
+Im Oktober 2016 beschrieb Pichai in einem Google-Blogbeitrag den Wandel „von Mobile First zu AI First“ als neue Richtung der Datenverarbeitung.
 
-Hintergrund waren die rasanten Fortschritte beim Deep Learning. Google beschäftigte sich früh mit KI und hatte 2014 das britische Spitzenunternehmen DeepMind übernommen.
+Dieser Wandel folgte auf rasche Fortschritte beim Deep Learning. Google baute seine KI-Aktivitäten unter anderem durch die Übernahme des britischen Unternehmens DeepMind im Jahr 2014 aus.
 
-2016 besiegte AlphaGo, das von DeepMind entwickelte Go-Programm, Lee Sedol, einen der stärksten professionellen Go-Spieler der Welt. Das Match machte das Potenzial und die Auswirkungen von KI weltweit sichtbar. Go galt wegen des nötigen intuitiven Verständnisses und des Blicks auf das gesamte Brett als schwierig für Computer. Der Sieg zeigte, dass Deep Learning auch anspruchsvolle Bereiche erschließen kann.
+Im März 2016 besiegte DeepMinds AlphaGo den professionellen Go-Spieler Lee Sedol in einem Match über fünf Partien mit 4:1. Das Match lenkte breite Aufmerksamkeit auf die KI-Forschung und ihre Fähigkeiten.
 
-Google integrierte KI außerdem in bestehende Produkte. Google Translate wechselte zu einem neuronalen maschinellen Übersetzungssystem (GNMT), wodurch sich die Übersetzungsqualität deutlich verbesserte. Mit Google Assistant und dem intelligenten Lautsprecher Google Home führte das Unternehmen neue Schnittstellen zu seinen Diensten ein und trieb die Integration von KI in den Alltag voran.
+Google brachte KI auch in bestehende Produkte ein. Im November 2016 kündigte das Unternehmen das neuronale maschinelle Übersetzungssystem (GNMT) in Google Translate für acht Sprachpaare zwischen Englisch und Französisch, Deutsch, Spanisch, Portugiesisch, Chinesisch, Japanisch, Koreanisch und Türkisch an. Google berichtete, die Übersetzungen dieser Paare seien flüssiger. Google Assistant wurde im Mai vorgestellt, der intelligente Lautsprecher Google Home im Oktober; damit kam die Sprachinteraktion mit Google-Diensten in weitere Situationen.
 
 ## 7. Transformer und der Wettbewerb um generative KI (2017–2025)
 
