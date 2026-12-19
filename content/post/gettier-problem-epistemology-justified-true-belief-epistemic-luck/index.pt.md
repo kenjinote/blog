@@ -7,10 +7,10 @@ math: true
 draft: false
 tags: ["Filosofia", "Epistemologia", "Problema de Gettier", "Crença verdadeira justificada", "Sorte epistêmica", "Filosofia contemporânea", "Epistemologia da IA"]
 categories: ["Filosofia"]
-description: "Como uma crença pode ser racionalmente justificada e factualmente verdadeira sem constituir conhecimento genuíno? Em 1963, um artigo de três páginas de Edmund Gettier demoliu a definição platônica de conhecimento (teoria JTB). Da teoria causal aos celeiros falsos e aos desafios epistemológicos da inteligência artificial."
+description: "Como uma crença pode ser justificada e verdadeira sem constituir conhecimento? Em 1963, Edmund Gettier questionou, em um artigo de três páginas, a suficiência da análise da crença verdadeira justificada (JTB). Da teoria causal aos celeiros falsos e aos desafios da inteligência artificial."
 ---
 
-## Introdução: O artigo de três páginas que abalou 2300 anos de história
+## Introdução: O artigo de três páginas que questionou uma análise do conhecimento
 
 No dia a dia, empregamos a palavra «saber» com absoluta naturalidade:
 - «Eu sei que está chovendo» (porque vejo a chuva pela janela);
@@ -19,7 +19,7 @@ No dia a dia, empregamos a palavra «saber» com absoluta naturalidade:
 
 Porém, sob o olhar da epistemologia: <strong>o que significa rigorosamente para uma mente consciente 'saber' algo? Quais são os requisitos definitivos do conhecimento?</strong>
 
-Desde os diálogos platônicos *Teeteto* e *Mênon*, a tradição ocidental acolheu a clássica definição tripartite da <strong>Crença Verdadeira Justificada (JTB, Justified True Belief)</strong>:
+No *Teeteto*, Platão examina a proposta de que conhecimento seja juízo verdadeiro acompanhado de uma explicação (logos); o *Mênon* discute como opiniões verdadeiras podem se tornar conhecimento estável quando “amarradas” por uma explicação. São antecedentes importantes, mas não a fórmula moderna de JTB aceita por 2.300 anos. A análise JTB foi articulada em debates de meados do século XX sobre condições necessárias e suficientes do conhecimento; em 1963, Gettier questionou sua suficiência.
 Um sujeito $S$ sabe que $P$ se e somente se:
 1. <strong>Crença</strong>: $S$ crê genuinamente que $P$ ($B_S(P)$);
 2. <strong>Verdade</strong>: $P$ é um fato objetivo na realidade ($P = \text{Verdadeiro}$);
@@ -35,7 +35,7 @@ flowchart TD
     JTB ==>|Interseção das três condições| K["Conhecimento (K)<br/>S sabe que P"]
 ```
 
-Por mais de dois milênios, essa fórmula foi considerada indiscutível. Mas em <strong>junho de 1963</strong>, um jovem professor da Wayne State University, <strong>Edmund L. Gettier (1927–2021)</strong>, publicou um artigo de apenas <strong>três páginas</strong> na revista *Analysis*: *«Is Justified True Belief Knowledge?»*. Gettier apresentou contraexemplos irrefutáveis demonstrando que as três condições da JTB podem ser plenamente satisfeitas sem que haja qualquer conhecimento genuíno!
+A análise JTB tornou-se um tema central nos debates sobre a definição do conhecimento em meados do século XX. Em <strong>junho de 1963</strong>, um jovem professor da Wayne State University, <strong>Edmund L. Gettier (1927–2021)</strong>, publicou um artigo de apenas <strong>três páginas</strong> na revista *Analysis*: *«Is Justified True Belief Knowledge?»*. Gettier apresentou contraexemplos irrefutáveis demonstrando que as três condições da JTB podem ser plenamente satisfeitas sem que haja qualquer conhecimento genuíno!
 
 ---
 

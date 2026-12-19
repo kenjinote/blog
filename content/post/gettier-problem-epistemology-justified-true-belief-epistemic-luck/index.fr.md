@@ -7,10 +7,10 @@ math: true
 draft: false
 tags: ["Philosophie", "Épistémologie", "Problème de Gettier", "Croyance vraie justifiée", "Chance épistémique", "Philosophie contemporaine", "Épistémologie de l'IA"]
 categories: ["Philosophie"]
-description: "Comment une croyance peut-elle être rationnellement justifiée et rigoureusement vraie sans constituer une véritable connaissance ? En 1963, un article de trois pages d'Edmund Gettier anéantit la définition platonicienne de la connaissance (théorie JTB). Des granges factices de Goldman au suivi de la vérité de Nozick, jusqu'aux hallucinations des IA modernes."
+description: "Comment une croyance peut-elle être justifiée et vraie sans constituer un savoir ? En 1963, Edmund Gettier a contesté, dans un article de trois pages, la suffisance de l’analyse de la croyance vraie justifiée (JTB). Des granges factices de Goldman au suivi de la vérité de Nozick et aux hallucinations de l’IA."
 ---
 
-## Introduction : L'article de trois pages qui ébranla 2300 ans de philosophie
+## Introduction : Un article de trois pages remet en question une analyse de la connaissance
 
 Dans notre quotidien, nous employons le verbe « savoir » avec une assurance absolue :
 - « Je sais qu'il pleut dehors » (car je perçois les gouttes frapper les carreaux) ;
@@ -19,7 +19,7 @@ Dans notre quotidien, nous employons le verbe « savoir » avec une assurance ab
 
 Cependant, sur le plan philosophique : <strong>que signifie exactement pour un être conscient le fait de « savoir » quelque chose ? Quels sont les critères nécessaires et suffisants de la connaissance ?</strong>
 
-Depuis l'Antiquité grecque, Platon—notamment dans le *Théétète* et le *Ménon*—avait établi ce que l'histoire de la philosophie retiendra sous le nom de <strong>Croyance Vraie Justifiée (théorie JTB, pour Justified True Belief)</strong>.
+Dans le *Théétète*, Platon examine l’idée que le savoir soit un jugement vrai accompagné d’une explication (logos) ; le *Ménon* évoque la façon dont une explication peut stabiliser les opinions vraies en savoir. Ce sont des antécédents importants, mais pas la formule JTB moderne, adoptée comme doctrine pendant 2 300 ans. L’analyse JTB s’est précisée dans les débats du milieu du XXe siècle sur les conditions nécessaires et suffisantes du savoir ; en 1963, Gettier en a contesté la suffisance.
 Selon cette conception tripartite, un sujet $S$ sait que $P$ si et seulement si trois conditions sont simultanément satisfaites :
 1. <strong>La croyance</strong> : $S$ croit que $P$ ($B_S(P)$) ;
 2. <strong>La vérité</strong> : $P$ est objectivement vraie ($P = \text{Vrai}$) ;
@@ -44,7 +44,7 @@ Puis, en <strong>juin 1963</strong>, un article de <strong>trois pages seulement
 ## 1. Les contre-exemples originaux de Gettier
 
 ### Cas 1 : Smith, Jones et les dix pièces de monnaie
-Smith et Jones postulent pour le même poste. Le directeur de l'entreprise assure formellement à Smith que Jones sera embauché. Dix minutes plus tôt, Smith a vu Jones compter dix pièces de monnaie et les ranger dans sa poche. Smith déduit alors logiquement :
+Smith et Jones postulent pour le même poste. Le directeur de l'entreprise assure formellement à Smith que Jones sera embauché. Peu avant, Smith a vu Jones compter dix pièces de monnaie et les ranger dans sa poche. Smith déduit alors logiquement :
 > *(e) L'homme qui obtiendra le travail a dix pièces dans sa poche.*
 
 Coup de théâtre : la direction change d'avis et embauche <strong>Smith lui-même</strong> ! Or, sans s'en douter, Smith possède <strong>lui aussi exactement dix pièces</strong> dans sa propre poche.

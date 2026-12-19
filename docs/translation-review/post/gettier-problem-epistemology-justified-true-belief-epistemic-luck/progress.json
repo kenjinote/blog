@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "article": "post/gettier-problem-epistemology-justified-true-belief-epistemic-luck",
+  "status": "scope_incomplete",
+  "updatedAt": "2026-12-19",
+  "source": "index.ja.md",
+  "sourceHash": "2b537195ff69edbabd4a07299f17c84ea25b9dc41a90e5a3ce1ee0d2f21ba0e7",
+  "reviewedLocales": [
+    "ar",
+    "de",
+    "en",
+    "es",
+    "fr",
+    "hi",
+    "id",
+    "ko",
+    "pt",
+    "ru",
+    "zh-cn",
+    "zh-tw"
+  ],
+  "completedScope": "Japanese opening and its 12 existing translations; detailed Sections 1.1–1.2 in Japanese and English; the shorter translated ten-coin example where present.",
+  "remainingScope": "All later sections in every language; any omitted details in condensed editions; complete reference/link audit; native-language editorial sign-off; rendered-site and post-publication review.",
+  "corrections": [
+    "Removed the unsupported claim that modern JTB was a Platonic formula accepted for 2,300 years.",
+    "Corrected the Japanese name for the entailment from (d) to (e) and the English inference label.",
+    "Removed details absent from Gettier’s original cases, including a board reversal, a coffee-purchase origin for Smith’s coins, exact invented timing, and Jones selling his own car.",
+    "Qualified categorical or mathematical-sounding claims about the examples."
+  ],
+  "evidence": "review.json"
+}

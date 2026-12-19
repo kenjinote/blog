@@ -1,0 +1,509 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/gettier-problem-epistemology-justified-true-belief-epistemic-luck/index.ar.md": {
+      "source": "post/gettier-problem-epistemology-justified-true-belief-epistemic-luck/index.ja.md",
+      "sourceHash": "2b537195ff69edbabd4a07299f17c84ea25b9dc41a90e5a3ce1ee0d2f21ba0e7",
+      "translationHash": "247dadebb3408efee68893186816c0d6fb9420107b11b07b97b56427f8db1ac6",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the Japanese opening with this ar edition. Corrected the historical attribution of the modern JTB analysis to Plato and the claim that it was accepted unchanged for 2,300 years. Compared the ten-coin counterexample where present; this shorter edition has no separate Ford/Barcelona case. Review is partial; later sections are not included."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the distinction between Plato’s dialogues as antecedents and the later JTB analysis, and the local terms for justified true belief, knowledge, and epistemic luck. Scope: opening and the ten-coin example where present; this condensed edition does not include the Ford/Barcelona case as a separate example."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the three JTB conditions and the inference described in the ten-coin case where present. No numerical calculations occur in this scope."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable source code occurs in the reviewed scope. The English and Japanese Mermaid diagram labels for the corrected inference were checked as prose; diagram rendering was not tested."
+        },
+        "links": {
+          "status": "checked",
+          "note": "There are no inline hyperlinks in the reviewed opening and Section 1 passages. Bibliography URLs and links elsewhere in the article were not audited."
+        }
+      },
+      "summary": "Compared the Japanese opening with this ar edition. Corrected the historical attribution of the modern JTB analysis to Plato and the claim that it was accepted unchanged for 2,300 years. Compared the ten-coin counterexample where present; this shorter edition has no separate Ford/Barcelona case. Native-language editorial sign-off is still needed.",
+      "limitations": [
+        "Partial review only; the remainder of the article and its translation has not been checked.",
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "The cited primary texts and Gettier paper were consulted, but references elsewhere in the article were not audited.",
+        "Mermaid diagrams were inspected as text only; no rendered-page, accessibility, site-wide integration, deployment, or post-publication check was performed."
+      ],
+      "referencesChecked": [
+        "Edmund L. Gettier, “Is Justified True Belief Knowledge?” (1963), original paper; necessary/sufficient-condition formulations, two cases, and footnote on Plato: https://www.caphi-philo.fr/wp-content/uploads/2015/01/Gettier_1963_Is_Justified_True_Belief_Knowledge-d75.pdf",
+        "Plato, Theaetetus, 201c–210d, translation and discussion of the true-judgment-plus-account proposal and the dialogue’s inconclusive ending: https://adfonteslibrary.org/work-plato-theaetetus",
+        "Plato, Meno, 97b–98a, David Horan translation, true opinions “tied down” by an account: https://www.platonicfoundation.org/media/2025/06/platos-meno-english-translation-by-david-horan.pdf#page=24"
+      ]
+    },
+    "post/gettier-problem-epistemology-justified-true-belief-epistemic-luck/index.de.md": {
+      "source": "post/gettier-problem-epistemology-justified-true-belief-epistemic-luck/index.ja.md",
+      "sourceHash": "2b537195ff69edbabd4a07299f17c84ea25b9dc41a90e5a3ce1ee0d2f21ba0e7",
+      "translationHash": "579e66bf5dc6567052f5c2be6b820fcffb4297fb7dc6f5ccd571b3add135ce30",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the Japanese opening with this de edition. Corrected the historical attribution of the modern JTB analysis to Plato and the claim that it was accepted unchanged for 2,300 years. Compared the ten-coin counterexample where present; this shorter edition has no separate Ford/Barcelona case. Review is partial; later sections are not included."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the distinction between Plato’s dialogues as antecedents and the later JTB analysis, and the local terms for justified true belief, knowledge, and epistemic luck. Scope: opening and the ten-coin example where present; this condensed edition does not include the Ford/Barcelona case as a separate example."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the three JTB conditions and the inference described in the ten-coin case where present. No numerical calculations occur in this scope."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable source code occurs in the reviewed scope. The English and Japanese Mermaid diagram labels for the corrected inference were checked as prose; diagram rendering was not tested."
+        },
+        "links": {
+          "status": "checked",
+          "note": "There are no inline hyperlinks in the reviewed opening and Section 1 passages. Bibliography URLs and links elsewhere in the article were not audited."
+        }
+      },
+      "summary": "Compared the Japanese opening with this de edition. Corrected the historical attribution of the modern JTB analysis to Plato and the claim that it was accepted unchanged for 2,300 years. Compared the ten-coin counterexample where present; this shorter edition has no separate Ford/Barcelona case. Native-language editorial sign-off is still needed.",
+      "limitations": [
+        "Partial review only; the remainder of the article and its translation has not been checked.",
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "The cited primary texts and Gettier paper were consulted, but references elsewhere in the article were not audited.",
+        "Mermaid diagrams were inspected as text only; no rendered-page, accessibility, site-wide integration, deployment, or post-publication check was performed."
+      ],
+      "referencesChecked": [
+        "Edmund L. Gettier, “Is Justified True Belief Knowledge?” (1963), original paper; necessary/sufficient-condition formulations, two cases, and footnote on Plato: https://www.caphi-philo.fr/wp-content/uploads/2015/01/Gettier_1963_Is_Justified_True_Belief_Knowledge-d75.pdf",
+        "Plato, Theaetetus, 201c–210d, translation and discussion of the true-judgment-plus-account proposal and the dialogue’s inconclusive ending: https://adfonteslibrary.org/work-plato-theaetetus",
+        "Plato, Meno, 97b–98a, David Horan translation, true opinions “tied down” by an account: https://www.platonicfoundation.org/media/2025/06/platos-meno-english-translation-by-david-horan.pdf#page=24"
+      ]
+    },
+    "post/gettier-problem-epistemology-justified-true-belief-epistemic-luck/index.en.md": {
+      "source": "post/gettier-problem-epistemology-justified-true-belief-epistemic-luck/index.ja.md",
+      "sourceHash": "2b537195ff69edbabd4a07299f17c84ea25b9dc41a90e5a3ce1ee0d2f21ba0e7",
+      "translationHash": "4ce0902f1816642c4ba36ee34143a4976d80f1dd90e64e76b2509eea62b14205",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the Japanese opening with this en edition. Corrected the historical attribution of the modern JTB analysis to Plato and the claim that it was accepted unchanged for 2,300 years. Also compared the full coin and Ford/Barcelona cases in Sections 1.1–1.2, correcting the entailment rule and unsupported story details. Review is partial; later sections are not included."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the distinction between Plato’s dialogues as antecedents and the later JTB analysis, and the local terms for justified true belief, knowledge, and epistemic luck. Scope: opening and both examples in Sections 1.1–1.2."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked that the conjunctive premise entails the job-and-coins conclusion and that disjunction introduction is used for the Ford/Barcelona case; removed the incorrect “existential generalization” label."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable source code occurs in the reviewed scope. The English and Japanese Mermaid diagram labels for the corrected inference were checked as prose; diagram rendering was not tested."
+        },
+        "links": {
+          "status": "checked",
+          "note": "There are no inline hyperlinks in the reviewed opening and Section 1 passages. Bibliography URLs and links elsewhere in the article were not audited."
+        }
+      },
+      "summary": "Compared the Japanese opening with this en edition. Corrected the historical attribution of the modern JTB analysis to Plato and the claim that it was accepted unchanged for 2,300 years. Also compared the full coin and Ford/Barcelona cases in Sections 1.1–1.2, correcting the entailment rule and unsupported story details. Native-language editorial sign-off is still needed.",
+      "limitations": [
+        "Partial review only; the remainder of the article and its translation has not been checked.",
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "The cited primary texts and Gettier paper were consulted, but references elsewhere in the article were not audited.",
+        "Mermaid diagrams were inspected as text only; no rendered-page, accessibility, site-wide integration, deployment, or post-publication check was performed."
+      ],
+      "referencesChecked": [
+        "Edmund L. Gettier, “Is Justified True Belief Knowledge?” (1963), original paper; necessary/sufficient-condition formulations, two cases, and footnote on Plato: https://www.caphi-philo.fr/wp-content/uploads/2015/01/Gettier_1963_Is_Justified_True_Belief_Knowledge-d75.pdf",
+        "Plato, Theaetetus, 201c–210d, translation and discussion of the true-judgment-plus-account proposal and the dialogue’s inconclusive ending: https://adfonteslibrary.org/work-plato-theaetetus",
+        "Plato, Meno, 97b–98a, David Horan translation, true opinions “tied down” by an account: https://www.platonicfoundation.org/media/2025/06/platos-meno-english-translation-by-david-horan.pdf#page=24"
+      ]
+    },
+    "post/gettier-problem-epistemology-justified-true-belief-epistemic-luck/index.es.md": {
+      "source": "post/gettier-problem-epistemology-justified-true-belief-epistemic-luck/index.ja.md",
+      "sourceHash": "2b537195ff69edbabd4a07299f17c84ea25b9dc41a90e5a3ce1ee0d2f21ba0e7",
+      "translationHash": "86617737f3268f05e4bdbb952ee7f3f5c4dc22b64d01baa1cf0a189133c646e5",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the Japanese opening with this es edition. Corrected the historical attribution of the modern JTB analysis to Plato and the claim that it was accepted unchanged for 2,300 years. Compared the ten-coin counterexample where present; this shorter edition has no separate Ford/Barcelona case. Review is partial; later sections are not included."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the distinction between Plato’s dialogues as antecedents and the later JTB analysis, and the local terms for justified true belief, knowledge, and epistemic luck. Scope: opening and the ten-coin example where present; this condensed edition does not include the Ford/Barcelona case as a separate example."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the three JTB conditions and the inference described in the ten-coin case where present. No numerical calculations occur in this scope."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable source code occurs in the reviewed scope. The English and Japanese Mermaid diagram labels for the corrected inference were checked as prose; diagram rendering was not tested."
+        },
+        "links": {
+          "status": "checked",
+          "note": "There are no inline hyperlinks in the reviewed opening and Section 1 passages. Bibliography URLs and links elsewhere in the article were not audited."
+        }
+      },
+      "summary": "Compared the Japanese opening with this es edition. Corrected the historical attribution of the modern JTB analysis to Plato and the claim that it was accepted unchanged for 2,300 years. Compared the ten-coin counterexample where present; this shorter edition has no separate Ford/Barcelona case. Native-language editorial sign-off is still needed.",
+      "limitations": [
+        "Partial review only; the remainder of the article and its translation has not been checked.",
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "The cited primary texts and Gettier paper were consulted, but references elsewhere in the article were not audited.",
+        "Mermaid diagrams were inspected as text only; no rendered-page, accessibility, site-wide integration, deployment, or post-publication check was performed."
+      ],
+      "referencesChecked": [
+        "Edmund L. Gettier, “Is Justified True Belief Knowledge?” (1963), original paper; necessary/sufficient-condition formulations, two cases, and footnote on Plato: https://www.caphi-philo.fr/wp-content/uploads/2015/01/Gettier_1963_Is_Justified_True_Belief_Knowledge-d75.pdf",
+        "Plato, Theaetetus, 201c–210d, translation and discussion of the true-judgment-plus-account proposal and the dialogue’s inconclusive ending: https://adfonteslibrary.org/work-plato-theaetetus",
+        "Plato, Meno, 97b–98a, David Horan translation, true opinions “tied down” by an account: https://www.platonicfoundation.org/media/2025/06/platos-meno-english-translation-by-david-horan.pdf#page=24"
+      ]
+    },
+    "post/gettier-problem-epistemology-justified-true-belief-epistemic-luck/index.fr.md": {
+      "source": "post/gettier-problem-epistemology-justified-true-belief-epistemic-luck/index.ja.md",
+      "sourceHash": "2b537195ff69edbabd4a07299f17c84ea25b9dc41a90e5a3ce1ee0d2f21ba0e7",
+      "translationHash": "53ee4a8bfbfbb837b17ce135e24895ac2d77386d1a5b43d4a448d2e002a6d7e8",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the Japanese opening with this fr edition. Corrected the historical attribution of the modern JTB analysis to Plato and the claim that it was accepted unchanged for 2,300 years. Compared the ten-coin counterexample where present; this shorter edition has no separate Ford/Barcelona case. Review is partial; later sections are not included."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the distinction between Plato’s dialogues as antecedents and the later JTB analysis, and the local terms for justified true belief, knowledge, and epistemic luck. Scope: opening and the ten-coin example where present; this condensed edition does not include the Ford/Barcelona case as a separate example."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the three JTB conditions and the inference described in the ten-coin case where present. No numerical calculations occur in this scope."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable source code occurs in the reviewed scope. The English and Japanese Mermaid diagram labels for the corrected inference were checked as prose; diagram rendering was not tested."
+        },
+        "links": {
+          "status": "checked",
+          "note": "There are no inline hyperlinks in the reviewed opening and Section 1 passages. Bibliography URLs and links elsewhere in the article were not audited."
+        }
+      },
+      "summary": "Compared the Japanese opening with this fr edition. Corrected the historical attribution of the modern JTB analysis to Plato and the claim that it was accepted unchanged for 2,300 years. Compared the ten-coin counterexample where present; this shorter edition has no separate Ford/Barcelona case. Native-language editorial sign-off is still needed.",
+      "limitations": [
+        "Partial review only; the remainder of the article and its translation has not been checked.",
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "The cited primary texts and Gettier paper were consulted, but references elsewhere in the article were not audited.",
+        "Mermaid diagrams were inspected as text only; no rendered-page, accessibility, site-wide integration, deployment, or post-publication check was performed."
+      ],
+      "referencesChecked": [
+        "Edmund L. Gettier, “Is Justified True Belief Knowledge?” (1963), original paper; necessary/sufficient-condition formulations, two cases, and footnote on Plato: https://www.caphi-philo.fr/wp-content/uploads/2015/01/Gettier_1963_Is_Justified_True_Belief_Knowledge-d75.pdf",
+        "Plato, Theaetetus, 201c–210d, translation and discussion of the true-judgment-plus-account proposal and the dialogue’s inconclusive ending: https://adfonteslibrary.org/work-plato-theaetetus",
+        "Plato, Meno, 97b–98a, David Horan translation, true opinions “tied down” by an account: https://www.platonicfoundation.org/media/2025/06/platos-meno-english-translation-by-david-horan.pdf#page=24"
+      ]
+    },
+    "post/gettier-problem-epistemology-justified-true-belief-epistemic-luck/index.hi.md": {
+      "source": "post/gettier-problem-epistemology-justified-true-belief-epistemic-luck/index.ja.md",
+      "sourceHash": "2b537195ff69edbabd4a07299f17c84ea25b9dc41a90e5a3ce1ee0d2f21ba0e7",
+      "translationHash": "52cfd48481cf87a015b9e9667e89d97d28865be9f63ad7c72a2c694e02bd6a9e",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the Japanese opening with this hi edition. Corrected the historical attribution of the modern JTB analysis to Plato and the claim that it was accepted unchanged for 2,300 years. Compared the ten-coin counterexample where present; this shorter edition has no separate Ford/Barcelona case. Review is partial; later sections are not included."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the distinction between Plato’s dialogues as antecedents and the later JTB analysis, and the local terms for justified true belief, knowledge, and epistemic luck. Scope: opening and the ten-coin example where present; this condensed edition does not include the Ford/Barcelona case as a separate example."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the three JTB conditions and the inference described in the ten-coin case where present. No numerical calculations occur in this scope."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable source code occurs in the reviewed scope. The English and Japanese Mermaid diagram labels for the corrected inference were checked as prose; diagram rendering was not tested."
+        },
+        "links": {
+          "status": "checked",
+          "note": "There are no inline hyperlinks in the reviewed opening and Section 1 passages. Bibliography URLs and links elsewhere in the article were not audited."
+        }
+      },
+      "summary": "Compared the Japanese opening with this hi edition. Corrected the historical attribution of the modern JTB analysis to Plato and the claim that it was accepted unchanged for 2,300 years. Compared the ten-coin counterexample where present; this shorter edition has no separate Ford/Barcelona case. Native-language editorial sign-off is still needed.",
+      "limitations": [
+        "Partial review only; the remainder of the article and its translation has not been checked.",
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "The cited primary texts and Gettier paper were consulted, but references elsewhere in the article were not audited.",
+        "Mermaid diagrams were inspected as text only; no rendered-page, accessibility, site-wide integration, deployment, or post-publication check was performed."
+      ],
+      "referencesChecked": [
+        "Edmund L. Gettier, “Is Justified True Belief Knowledge?” (1963), original paper; necessary/sufficient-condition formulations, two cases, and footnote on Plato: https://www.caphi-philo.fr/wp-content/uploads/2015/01/Gettier_1963_Is_Justified_True_Belief_Knowledge-d75.pdf",
+        "Plato, Theaetetus, 201c–210d, translation and discussion of the true-judgment-plus-account proposal and the dialogue’s inconclusive ending: https://adfonteslibrary.org/work-plato-theaetetus",
+        "Plato, Meno, 97b–98a, David Horan translation, true opinions “tied down” by an account: https://www.platonicfoundation.org/media/2025/06/platos-meno-english-translation-by-david-horan.pdf#page=24"
+      ]
+    },
+    "post/gettier-problem-epistemology-justified-true-belief-epistemic-luck/index.id.md": {
+      "source": "post/gettier-problem-epistemology-justified-true-belief-epistemic-luck/index.ja.md",
+      "sourceHash": "2b537195ff69edbabd4a07299f17c84ea25b9dc41a90e5a3ce1ee0d2f21ba0e7",
+      "translationHash": "2f8c4c8e4a2d7ccd4c5a58e4218efbd844372e5bfe0a9c7cd9a28266b2f92a5d",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the Japanese opening with this id edition. Corrected the historical attribution of the modern JTB analysis to Plato and the claim that it was accepted unchanged for 2,300 years. Compared the ten-coin counterexample where present; this shorter edition has no separate Ford/Barcelona case. Review is partial; later sections are not included."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the distinction between Plato’s dialogues as antecedents and the later JTB analysis, and the local terms for justified true belief, knowledge, and epistemic luck. Scope: opening and the ten-coin example where present; this condensed edition does not include the Ford/Barcelona case as a separate example."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the three JTB conditions and the inference described in the ten-coin case where present. No numerical calculations occur in this scope."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable source code occurs in the reviewed scope. The English and Japanese Mermaid diagram labels for the corrected inference were checked as prose; diagram rendering was not tested."
+        },
+        "links": {
+          "status": "checked",
+          "note": "There are no inline hyperlinks in the reviewed opening and Section 1 passages. Bibliography URLs and links elsewhere in the article were not audited."
+        }
+      },
+      "summary": "Compared the Japanese opening with this id edition. Corrected the historical attribution of the modern JTB analysis to Plato and the claim that it was accepted unchanged for 2,300 years. Compared the ten-coin counterexample where present; this shorter edition has no separate Ford/Barcelona case. Native-language editorial sign-off is still needed.",
+      "limitations": [
+        "Partial review only; the remainder of the article and its translation has not been checked.",
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "The cited primary texts and Gettier paper were consulted, but references elsewhere in the article were not audited.",
+        "Mermaid diagrams were inspected as text only; no rendered-page, accessibility, site-wide integration, deployment, or post-publication check was performed."
+      ],
+      "referencesChecked": [
+        "Edmund L. Gettier, “Is Justified True Belief Knowledge?” (1963), original paper; necessary/sufficient-condition formulations, two cases, and footnote on Plato: https://www.caphi-philo.fr/wp-content/uploads/2015/01/Gettier_1963_Is_Justified_True_Belief_Knowledge-d75.pdf",
+        "Plato, Theaetetus, 201c–210d, translation and discussion of the true-judgment-plus-account proposal and the dialogue’s inconclusive ending: https://adfonteslibrary.org/work-plato-theaetetus",
+        "Plato, Meno, 97b–98a, David Horan translation, true opinions “tied down” by an account: https://www.platonicfoundation.org/media/2025/06/platos-meno-english-translation-by-david-horan.pdf#page=24"
+      ]
+    },
+    "post/gettier-problem-epistemology-justified-true-belief-epistemic-luck/index.ko.md": {
+      "source": "post/gettier-problem-epistemology-justified-true-belief-epistemic-luck/index.ja.md",
+      "sourceHash": "2b537195ff69edbabd4a07299f17c84ea25b9dc41a90e5a3ce1ee0d2f21ba0e7",
+      "translationHash": "95ccf10e460aa7014f9733bc0eca888ed8c32ba49b2565d126d561a7ada16534",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the Japanese opening with this ko edition. Corrected the historical attribution of the modern JTB analysis to Plato and the claim that it was accepted unchanged for 2,300 years. Compared the ten-coin counterexample where present; this shorter edition has no separate Ford/Barcelona case. Review is partial; later sections are not included."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the distinction between Plato’s dialogues as antecedents and the later JTB analysis, and the local terms for justified true belief, knowledge, and epistemic luck. Scope: opening and the ten-coin example where present; this condensed edition does not include the Ford/Barcelona case as a separate example."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the three JTB conditions and the inference described in the ten-coin case where present. No numerical calculations occur in this scope."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable source code occurs in the reviewed scope. The English and Japanese Mermaid diagram labels for the corrected inference were checked as prose; diagram rendering was not tested."
+        },
+        "links": {
+          "status": "checked",
+          "note": "There are no inline hyperlinks in the reviewed opening and Section 1 passages. Bibliography URLs and links elsewhere in the article were not audited."
+        }
+      },
+      "summary": "Compared the Japanese opening with this ko edition. Corrected the historical attribution of the modern JTB analysis to Plato and the claim that it was accepted unchanged for 2,300 years. Compared the ten-coin counterexample where present; this shorter edition has no separate Ford/Barcelona case. Native-language editorial sign-off is still needed.",
+      "limitations": [
+        "Partial review only; the remainder of the article and its translation has not been checked.",
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "The cited primary texts and Gettier paper were consulted, but references elsewhere in the article were not audited.",
+        "Mermaid diagrams were inspected as text only; no rendered-page, accessibility, site-wide integration, deployment, or post-publication check was performed."
+      ],
+      "referencesChecked": [
+        "Edmund L. Gettier, “Is Justified True Belief Knowledge?” (1963), original paper; necessary/sufficient-condition formulations, two cases, and footnote on Plato: https://www.caphi-philo.fr/wp-content/uploads/2015/01/Gettier_1963_Is_Justified_True_Belief_Knowledge-d75.pdf",
+        "Plato, Theaetetus, 201c–210d, translation and discussion of the true-judgment-plus-account proposal and the dialogue’s inconclusive ending: https://adfonteslibrary.org/work-plato-theaetetus",
+        "Plato, Meno, 97b–98a, David Horan translation, true opinions “tied down” by an account: https://www.platonicfoundation.org/media/2025/06/platos-meno-english-translation-by-david-horan.pdf#page=24"
+      ]
+    },
+    "post/gettier-problem-epistemology-justified-true-belief-epistemic-luck/index.pt.md": {
+      "source": "post/gettier-problem-epistemology-justified-true-belief-epistemic-luck/index.ja.md",
+      "sourceHash": "2b537195ff69edbabd4a07299f17c84ea25b9dc41a90e5a3ce1ee0d2f21ba0e7",
+      "translationHash": "63f945a9cc6c852cacbc0aa0ef3ed64bacbb87bb65500ba25a41d145bd04156e",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the Japanese opening with this pt edition. Corrected the historical attribution of the modern JTB analysis to Plato and the claim that it was accepted unchanged for 2,300 years. Compared the ten-coin counterexample where present; this shorter edition has no separate Ford/Barcelona case. Review is partial; later sections are not included."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the distinction between Plato’s dialogues as antecedents and the later JTB analysis, and the local terms for justified true belief, knowledge, and epistemic luck. Scope: opening and the ten-coin example where present; this condensed edition does not include the Ford/Barcelona case as a separate example."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the three JTB conditions and the inference described in the ten-coin case where present. No numerical calculations occur in this scope."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable source code occurs in the reviewed scope. The English and Japanese Mermaid diagram labels for the corrected inference were checked as prose; diagram rendering was not tested."
+        },
+        "links": {
+          "status": "checked",
+          "note": "There are no inline hyperlinks in the reviewed opening and Section 1 passages. Bibliography URLs and links elsewhere in the article were not audited."
+        }
+      },
+      "summary": "Compared the Japanese opening with this pt edition. Corrected the historical attribution of the modern JTB analysis to Plato and the claim that it was accepted unchanged for 2,300 years. Compared the ten-coin counterexample where present; this shorter edition has no separate Ford/Barcelona case. Native-language editorial sign-off is still needed.",
+      "limitations": [
+        "Partial review only; the remainder of the article and its translation has not been checked.",
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "The cited primary texts and Gettier paper were consulted, but references elsewhere in the article were not audited.",
+        "Mermaid diagrams were inspected as text only; no rendered-page, accessibility, site-wide integration, deployment, or post-publication check was performed."
+      ],
+      "referencesChecked": [
+        "Edmund L. Gettier, “Is Justified True Belief Knowledge?” (1963), original paper; necessary/sufficient-condition formulations, two cases, and footnote on Plato: https://www.caphi-philo.fr/wp-content/uploads/2015/01/Gettier_1963_Is_Justified_True_Belief_Knowledge-d75.pdf",
+        "Plato, Theaetetus, 201c–210d, translation and discussion of the true-judgment-plus-account proposal and the dialogue’s inconclusive ending: https://adfonteslibrary.org/work-plato-theaetetus",
+        "Plato, Meno, 97b–98a, David Horan translation, true opinions “tied down” by an account: https://www.platonicfoundation.org/media/2025/06/platos-meno-english-translation-by-david-horan.pdf#page=24"
+      ]
+    },
+    "post/gettier-problem-epistemology-justified-true-belief-epistemic-luck/index.ru.md": {
+      "source": "post/gettier-problem-epistemology-justified-true-belief-epistemic-luck/index.ja.md",
+      "sourceHash": "2b537195ff69edbabd4a07299f17c84ea25b9dc41a90e5a3ce1ee0d2f21ba0e7",
+      "translationHash": "5e52a150a22dd5a41e2f26cb465564516666bd8e719a8ef14e39c42b8ec3a46c",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the Japanese opening with this ru edition. Corrected the historical attribution of the modern JTB analysis to Plato and the claim that it was accepted unchanged for 2,300 years. Compared the ten-coin counterexample where present; this shorter edition has no separate Ford/Barcelona case. Review is partial; later sections are not included."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the distinction between Plato’s dialogues as antecedents and the later JTB analysis, and the local terms for justified true belief, knowledge, and epistemic luck. Scope: opening and the ten-coin example where present; this condensed edition does not include the Ford/Barcelona case as a separate example."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the three JTB conditions and the inference described in the ten-coin case where present. No numerical calculations occur in this scope."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable source code occurs in the reviewed scope. The English and Japanese Mermaid diagram labels for the corrected inference were checked as prose; diagram rendering was not tested."
+        },
+        "links": {
+          "status": "checked",
+          "note": "There are no inline hyperlinks in the reviewed opening and Section 1 passages. Bibliography URLs and links elsewhere in the article were not audited."
+        }
+      },
+      "summary": "Compared the Japanese opening with this ru edition. Corrected the historical attribution of the modern JTB analysis to Plato and the claim that it was accepted unchanged for 2,300 years. Compared the ten-coin counterexample where present; this shorter edition has no separate Ford/Barcelona case. Native-language editorial sign-off is still needed.",
+      "limitations": [
+        "Partial review only; the remainder of the article and its translation has not been checked.",
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "The cited primary texts and Gettier paper were consulted, but references elsewhere in the article were not audited.",
+        "Mermaid diagrams were inspected as text only; no rendered-page, accessibility, site-wide integration, deployment, or post-publication check was performed."
+      ],
+      "referencesChecked": [
+        "Edmund L. Gettier, “Is Justified True Belief Knowledge?” (1963), original paper; necessary/sufficient-condition formulations, two cases, and footnote on Plato: https://www.caphi-philo.fr/wp-content/uploads/2015/01/Gettier_1963_Is_Justified_True_Belief_Knowledge-d75.pdf",
+        "Plato, Theaetetus, 201c–210d, translation and discussion of the true-judgment-plus-account proposal and the dialogue’s inconclusive ending: https://adfonteslibrary.org/work-plato-theaetetus",
+        "Plato, Meno, 97b–98a, David Horan translation, true opinions “tied down” by an account: https://www.platonicfoundation.org/media/2025/06/platos-meno-english-translation-by-david-horan.pdf#page=24"
+      ]
+    },
+    "post/gettier-problem-epistemology-justified-true-belief-epistemic-luck/index.zh-cn.md": {
+      "source": "post/gettier-problem-epistemology-justified-true-belief-epistemic-luck/index.ja.md",
+      "sourceHash": "2b537195ff69edbabd4a07299f17c84ea25b9dc41a90e5a3ce1ee0d2f21ba0e7",
+      "translationHash": "78a8636399523df128ab7de6aa6aceefa8f2f63135ad3dcd6b72ff5255fa90b6",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the Japanese opening with this zh-cn edition. Corrected the historical attribution of the modern JTB analysis to Plato and the claim that it was accepted unchanged for 2,300 years. Compared the ten-coin counterexample where present; this shorter edition has no separate Ford/Barcelona case. Review is partial; later sections are not included."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the distinction between Plato’s dialogues as antecedents and the later JTB analysis, and the local terms for justified true belief, knowledge, and epistemic luck. Scope: opening and the ten-coin example where present; this condensed edition does not include the Ford/Barcelona case as a separate example."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the three JTB conditions and the inference described in the ten-coin case where present. No numerical calculations occur in this scope."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable source code occurs in the reviewed scope. The English and Japanese Mermaid diagram labels for the corrected inference were checked as prose; diagram rendering was not tested."
+        },
+        "links": {
+          "status": "checked",
+          "note": "There are no inline hyperlinks in the reviewed opening and Section 1 passages. Bibliography URLs and links elsewhere in the article were not audited."
+        }
+      },
+      "summary": "Compared the Japanese opening with this zh-cn edition. Corrected the historical attribution of the modern JTB analysis to Plato and the claim that it was accepted unchanged for 2,300 years. Compared the ten-coin counterexample where present; this shorter edition has no separate Ford/Barcelona case. Native-language editorial sign-off is still needed.",
+      "limitations": [
+        "Partial review only; the remainder of the article and its translation has not been checked.",
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "The cited primary texts and Gettier paper were consulted, but references elsewhere in the article were not audited.",
+        "Mermaid diagrams were inspected as text only; no rendered-page, accessibility, site-wide integration, deployment, or post-publication check was performed."
+      ],
+      "referencesChecked": [
+        "Edmund L. Gettier, “Is Justified True Belief Knowledge?” (1963), original paper; necessary/sufficient-condition formulations, two cases, and footnote on Plato: https://www.caphi-philo.fr/wp-content/uploads/2015/01/Gettier_1963_Is_Justified_True_Belief_Knowledge-d75.pdf",
+        "Plato, Theaetetus, 201c–210d, translation and discussion of the true-judgment-plus-account proposal and the dialogue’s inconclusive ending: https://adfonteslibrary.org/work-plato-theaetetus",
+        "Plato, Meno, 97b–98a, David Horan translation, true opinions “tied down” by an account: https://www.platonicfoundation.org/media/2025/06/platos-meno-english-translation-by-david-horan.pdf#page=24"
+      ]
+    },
+    "post/gettier-problem-epistemology-justified-true-belief-epistemic-luck/index.zh-tw.md": {
+      "source": "post/gettier-problem-epistemology-justified-true-belief-epistemic-luck/index.ja.md",
+      "sourceHash": "2b537195ff69edbabd4a07299f17c84ea25b9dc41a90e5a3ce1ee0d2f21ba0e7",
+      "translationHash": "eddb19b3c73b9308b4d995458ef7c6ffa003ba8f870cb2c5ad683ce5bffe52eb",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the Japanese opening with this zh-tw edition. Corrected the historical attribution of the modern JTB analysis to Plato and the claim that it was accepted unchanged for 2,300 years. Compared the ten-coin counterexample where present; this shorter edition has no separate Ford/Barcelona case. Review is partial; later sections are not included."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the distinction between Plato’s dialogues as antecedents and the later JTB analysis, and the local terms for justified true belief, knowledge, and epistemic luck. Scope: opening and the ten-coin example where present; this condensed edition does not include the Ford/Barcelona case as a separate example."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the three JTB conditions and the inference described in the ten-coin case where present. No numerical calculations occur in this scope."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable source code occurs in the reviewed scope. The English and Japanese Mermaid diagram labels for the corrected inference were checked as prose; diagram rendering was not tested."
+        },
+        "links": {
+          "status": "checked",
+          "note": "There are no inline hyperlinks in the reviewed opening and Section 1 passages. Bibliography URLs and links elsewhere in the article were not audited."
+        }
+      },
+      "summary": "Compared the Japanese opening with this zh-tw edition. Corrected the historical attribution of the modern JTB analysis to Plato and the claim that it was accepted unchanged for 2,300 years. Compared the ten-coin counterexample where present; this shorter edition has no separate Ford/Barcelona case. Native-language editorial sign-off is still needed.",
+      "limitations": [
+        "Partial review only; the remainder of the article and its translation has not been checked.",
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "The cited primary texts and Gettier paper were consulted, but references elsewhere in the article were not audited.",
+        "Mermaid diagrams were inspected as text only; no rendered-page, accessibility, site-wide integration, deployment, or post-publication check was performed."
+      ],
+      "referencesChecked": [
+        "Edmund L. Gettier, “Is Justified True Belief Knowledge?” (1963), original paper; necessary/sufficient-condition formulations, two cases, and footnote on Plato: https://www.caphi-philo.fr/wp-content/uploads/2015/01/Gettier_1963_Is_Justified_True_Belief_Knowledge-d75.pdf",
+        "Plato, Theaetetus, 201c–210d, translation and discussion of the true-judgment-plus-account proposal and the dialogue’s inconclusive ending: https://adfonteslibrary.org/work-plato-theaetetus",
+        "Plato, Meno, 97b–98a, David Horan translation, true opinions “tied down” by an account: https://www.platonicfoundation.org/media/2025/06/platos-meno-english-translation-by-david-horan.pdf#page=24"
+      ]
+    }
+  }
+}

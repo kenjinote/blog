@@ -7,10 +7,10 @@ math: true
 draft: false
 tags: ["Filsafat", "Epistemologi", "Masalah Gettier", "Keyakinan Benar Terjustifikasi", "Keberuntungan Epistemik", "Filsafat Kontemporer", "Epistemologi AI"]
 categories: ["Filsafat"]
-description: "Bagaimana mungkin suatu keyakinan memiliki alasan rasional dan terbukti benar secara faktual, namun tetap tidak diakui sebagai 'pengetahuan'? Pada tahun 1963, makalah tiga halaman Edmund Gettier meruntuhkan definisi pengetahuan Plato (JTB) yang telah bertahan 2.300 tahun. Eksplorasi mendalam dari teori kausal Goldman hingga halusinasi AI."
+description: "Bagaimana mungkin suatu keyakinan beralasan dan benar, tetapi tetap bukan pengetahuan? Pada 1963, Edmund Gettier mempertanyakan kecukupan analisis keyakinan benar yang terjustifikasi (JTB) dalam makalah tiga halaman. Dari teori kausal Goldman hingga halusinasi AI."
 ---
 
-## Pendahuluan: Makalah Tiga Halaman yang Meruntuhkan Katedral Filsafat
+## Pendahuluan: Makalah Tiga Halaman yang Menguji Analisis Pengetahuan
 
 Dalam keseharian, kita menggunakan kata "tahu" dengan keyakinan penuh:
 - "Saya tahu di luar sedang hujan" (karena melihat tetesan air di jendela);
@@ -19,7 +19,7 @@ Dalam keseharian, kita menggunakan kata "tahu" dengan keyakinan penuh:
 
 Namun, secara filosofis: <strong>apa arti sebenarnya ketika seseorang dikatakan 'mengetahui' sesuatu? Apa syarat mutlak dari pengetahuan?</strong>
 
-Sejak zaman Plato dalam dialog *Theaetetus* dan *Meno*, epistemologi Barat mengadopsi definisi <strong>Keyakinan Benar Terjustifikasi (Justified True Belief / JTB)</strong>:
+Dalam *Theaetetus*, Plato menguji gagasan bahwa pengetahuan adalah penilaian benar yang disertai penjelasan (logos); *Meno* membahas bagaimana pendapat benar dapat menjadi pengetahuan yang mantap ketika “diikat” oleh penjelasan. Ini pendahulu penting, tetapi bukan rumusan JTB modern yang diterima selama 2.300 tahun. Analisis JTB dirumuskan dalam perdebatan pertengahan abad ke-20 tentang syarat perlu dan cukup bagi pengetahuan; pada 1963, Gettier menggugat kecukupannya.
 Subjek $S$ tahu bahwa $P$ jika dan hanya jika:
 1. <strong>Keyakinan (Belief)</strong>: $S$ percaya bahwa $P$;
 2. <strong>Kebenaran (Truth)</strong>: $P$ benar secara objektif;
@@ -35,7 +35,7 @@ flowchart TD
     JTB ==>|Irisan ketiganya| K["Pengetahuan (K)<br/>S tahu bahwa P"]
 ```
 
-Definisi ini bertahan selama 2.300 tahun hingga <strong>Juni 1963</strong>, ketika seorang dosen muda bernama <strong>Edmund L. Gettier (1927–2021)</strong> menerbitkan makalah sepanjang <strong>hanya tiga halaman</strong> di jurnal *Analysis*: *«Is Justified True Belief Knowledge?»*. Gettier menyajikan contoh tandingan yang membuktikan bahwa ketiga syarat JTB dapat terpenuhi sempurna tanpa menghasilkan pengetahuan sejati!
+Analisis JTB menjadi pokok perdebatan pada pertengahan abad ke-20. Pada <strong>Juni 1963</strong>, seorang dosen muda bernama <strong>Edmund L. Gettier (1927–2021)</strong> menerbitkan makalah sepanjang <strong>hanya tiga halaman</strong> di jurnal *Analysis*: *«Is Justified True Belief Knowledge?»*. Gettier menyajikan contoh tandingan yang membuktikan bahwa ketiga syarat JTB dapat terpenuhi sempurna tanpa menghasilkan pengetahuan sejati!
 
 ---
 

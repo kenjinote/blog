@@ -7,10 +7,10 @@ math: true
 draft: false
 tags: ["Filosofía", "Epistemología", "Problema de Gettier", "Creencia verdadera justificada", "Suerte epistémica", "Filosofía contemporánea", "Epistemología de la IA"]
 categories: ["Filosofía"]
-description: "¿Cómo es posible que una creencia esté racionalmente justificada y sea objetivamente verdadera sin constituir auténtico conocimiento? En 1963, un artículo de tres páginas de Edmund Gettier demolió la definición platónica del conocimiento (teoría JTB). Del seguimiento de la verdad de Nozick a las alucinaciones de la IA actual."
+description: "¿Cómo puede una creencia estar justificada y ser verdadera sin constituir conocimiento? En 1963, Edmund Gettier cuestionó en un artículo de tres páginas la suficiencia del análisis de la creencia verdadera justificada (JTB). Del seguimiento de la verdad de Nozick a las alucinaciones de la IA actual."
 ---
 
-## Introducción: El artículo de tres páginas que derribó una catedral milenaria
+## Introducción: El artículo de tres páginas que cuestionó una definición del conocimiento
 
 En la vida cotidiana empleamos el verbo «saber» con absoluta ligereza y certeza:
 - «Sé que está lloviendo» (porque veo el agua caer en la calle);
@@ -19,7 +19,7 @@ En la vida cotidiana empleamos el verbo «saber» con absoluta ligereza y certez
 
 Sin embargo, desde el rigor filosófico: <strong>¿qué significa exactamente que un sujeto 'sepa' una proposición? ¿Cuáles son las condiciones necesarias y suficientes del conocimiento?</strong>
 
-Desde los diálogos platónicos *Teeteto* y *Menón*, la filosofía occidental abrazó la definición tripartita de la <strong>Creencia Verdadera Justificada (JTB, por sus siglas en inglés: Justified True Belief)</strong>:
+En el *Teeteto*, Platón examina la propuesta de que el conocimiento sea juicio verdadero acompañado de una explicación; el *Menón* trata de cómo las opiniones verdaderas pueden estabilizarse como conocimiento al quedar “atadas” por una explicación. Son antecedentes importantes, pero no equivalen a una fórmula JTB moderna aceptada durante 2.300 años. El análisis JTB se articuló en debates de mediados del siglo XX sobre las condiciones necesarias y suficientes del conocimiento; en 1963, Gettier cuestionó su suficiencia.
 Un sujeto $S$ sabe que $P$ si y solo si:
 1. <strong>Creencia</strong>: $S$ cree firmemente que $P$ ($B_S(P)$);
 2. <strong>Verdad</strong>: $P$ es objetivamente verdadera ($P = \text{Verdadero}$);
@@ -36,9 +36,9 @@ flowchart TD
 end
 ```
 
-Durante más de dos mil años, esta definición pareció incontrovertible: adivinar por azar carece de justificación; creer una falsedad carece de verdad.
+En los debates sobre la definición del conocimiento, el análisis JTB se convirtió en un tema destacado a mediados del siglo XX: una conjetura afortunada carece de justificación y una creencia falsa carece de verdad.
 
-Pero en <strong>junio de 1963</strong>, un artículo de <strong>apenas tres páginas</strong> publicado por el filósofo estadounidense <strong>Edmund L. Gettier (1927–2021)</strong> en la revista *Analysis* destruyó este dogma: *«Is Justified True Belief Knowledge?»*. Gettier construyó contraejemplos matemáticamente irrefutables donde las tres condiciones se cumplen a la perfección, pero donde nadie en su sano juicio aceptaría que existe auténtico conocimiento.
+Pero en <strong>junio de 1963</strong>, un artículo de <strong>apenas tres páginas</strong> publicado por el filósofo estadounidense <strong>Edmund L. Gettier (1927–2021)</strong> en la revista *Analysis* cuestionó la suficiencia de este análisis: *«Is Justified True Belief Knowledge?»*. Gettier presentó contraejemplos en los que se cumplen las tres condiciones, pero que ponen en duda que el sujeto tenga conocimiento.
 
 ---
 

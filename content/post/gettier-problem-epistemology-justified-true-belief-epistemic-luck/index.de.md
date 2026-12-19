@@ -7,10 +7,10 @@ math: true
 draft: false
 tags: ["Philosophie", "Erkenntnistheorie", "Gettier-Problem", "Wahre gerechtfertigte Meinung", "Epistemischer Zufall", "Moderne Philosophie", "KI-Erkenntnistheorie"]
 categories: ["Philosophie"]
-description: "Wie kann eine Überzeugung wohlbegründet und objektiv wahr sein, ohne dass wir von echtem Wissen sprechen können? 1963 zerstörte Edmund Gettier mit einem dreiseitigen Aufsatz Platons 2.300 Jahre alte Definition des Wissens (JTB-Theorie). Von Kausaltheorien über Nozicks Wahrheitstracking bis hin zur KI-Halluzination – eine umfassende Analyse."
+description: "Wie kann eine Überzeugung gut begründet und wahr sein, ohne Wissen zu sein? 1963 stellte Edmund Gettier in einem dreiseitigen Aufsatz die hinreichende Bedingung der Analyse des gerechtfertigten wahren Glaubens (JTB) infrage. Eine Analyse epistemischen Glücks, kausaler Theorien, Nozicks Wahrheitstracking und KI-Halluzinationen."
 ---
 
-## Einleitung: Die Erschütterung eines antiken Fundaments
+## Einleitung: Ein dreiseitiger Aufsatz stellt eine Wissensanalyse infrage
 
 Im Alltag verwenden wir das Wort „Wissen“ mit unerschütterlicher Selbstverständlichkeit:
 - „Ich weiß, dass es regnet“ (weil ich die Tropfen am Fenster sehe);
@@ -18,7 +18,7 @@ Im Alltag verwenden wir das Wort „Wissen“ mit unerschütterlicher Selbstvers
 - „Ich weiß, dass $2 + 2 = 4$ ist“ (weil es den Gesetzen der Arithmetik folgt).
 
 Doch was bedeutet es philosophisch, wenn ein Subjekt $S$ eine Proposition $P$ wirklich <strong>weiß</strong>?
-Seit Platons Dialogen *Theaitetos* und *Menon* galt in der Philosophie die scheinbar unantastbare <strong>JTB-Definition (Justified True Belief)</strong>: Wissen ist <strong>wahre, gerechtfertigte Meinung</strong>.
+Platons *Theaitetos* prüft den Vorschlag, Wissen sei wahre Meinung mit einer Erklärung (logos); der *Menon* behandelt, wie wahre Meinungen durch Erklärung zu stabilem Wissen werden können. Das sind wichtige Vorläufer, aber nicht dieselbe moderne JTB-Formel, die 2.300 Jahre lang als Lehrsatz galt. Die JTB-Analyse wurde Mitte des 20. Jahrhunderts in Debatten über notwendige und hinreichende Wissensbedingungen ausgearbeitet; 1963 stellte Gettier ihre Hinlänglichkeit infrage.
 
 Drei Bedingungen galten als notwendig und hinreichend:
 1. <strong>Meinungsbedingung (Belief)</strong>: $S$ glaubt, dass $P$;
@@ -35,7 +35,7 @@ flowchart TD
     JTB ==>|Schnittmenge aller drei| K["Wissen (Knowledge)<br/>S weiß, dass P"]
 ```
 
-Dieses Paradigma hielt über zwei Jahrtausende stand – bis im <strong>Juni 1963</strong> ein dreiseitiger Aufsatz des US-Philosophen <strong>Edmund L. Gettier (1927–2021)</strong> erschien: *„Is Justified True Belief Knowledge?“*. Mit bestechender formaler Logik bewies Gettier, dass eine Überzeugung gerechtfertigt und wahr sein kann, ohne dass Wissen vorliegt!
+Die JTB-Analyse wurde Mitte des 20. Jahrhunderts in Debatten über Wissensbedingungen erörtert. Im <strong>Juni 1963</strong> veröffentlichte der US-Philosoph <strong>Edmund L. Gettier (1927–2021)</strong> den Aufsatz *„Is Justified True Belief Knowledge?“*. Gettier zeigte anhand von Gegenbeispielen, dass eine Überzeugung gerechtfertigt und wahr sein kann, ohne Wissen zu sein.
 
 ---
 
