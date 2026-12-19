@@ -1,0 +1,538 @@
+{
+  "version": 1,
+  "article": "post/history-of-japan-comprehensive-guide",
+  "reviewedAt": "2026-12-19",
+  "reviewer": "Codex (AI)",
+  "sourceHash": "82b89cd5897b495a281fb61a853c99a1d01b2a1ff9a7fcd42f67a38c91f5c11c",
+  "scope": "Partial AI review of the Yayoi chronology paragraph in Section 1 only, across the Japanese source and 12 existing translations.",
+  "translations": [
+    "post/history-of-japan-comprehensive-guide/index.ar.md",
+    "post/history-of-japan-comprehensive-guide/index.de.md",
+    "post/history-of-japan-comprehensive-guide/index.en.md",
+    "post/history-of-japan-comprehensive-guide/index.es.md",
+    "post/history-of-japan-comprehensive-guide/index.fr.md",
+    "post/history-of-japan-comprehensive-guide/index.hi.md",
+    "post/history-of-japan-comprehensive-guide/index.id.md",
+    "post/history-of-japan-comprehensive-guide/index.ko.md",
+    "post/history-of-japan-comprehensive-guide/index.pt.md",
+    "post/history-of-japan-comprehensive-guide/index.ru.md",
+    "post/history-of-japan-comprehensive-guide/index.zh-cn.md",
+    "post/history-of-japan-comprehensive-guide/index.zh-tw.md"
+  ],
+  "reviews": {
+    "post/history-of-japan-comprehensive-guide/index.ar.md": {
+      "source": "post/history-of-japan-comprehensive-guide/index.md",
+      "sourceHash": "82b89cd5897b495a281fb61a853c99a1d01b2a1ff9a7fcd42f67a38c91f5c11c",
+      "translationHash": "29a51e1fb3814ea8226be1b18d859aacc2f041c8dadd09905748594010df6c07",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared only the Yayoi chronology paragraph against the Japanese source; article-wide meaning remains unchecked."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked chronology and period terminology in the Yayoi paragraph across this language edition."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical claims or formulas occur in the reviewed paragraph."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code occurs in the reviewed paragraph."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the three cited chronology references and confirmed all three render as links in the isolated Hugo page."
+        }
+      },
+      "summary": "Revised the Yayoi chronology paragraph to distinguish the debated beginning of rice cultivation from broad archaeological period boundaries and to avoid implying simultaneous, uniform introduction of metal tools.",
+      "limitations": [
+        "Only the Yayoi chronology paragraph in Section 1 was reviewed; all other article sections, diagrams, and internal links remain unchecked.",
+        "No human or native-speaker review was performed.",
+        "Only an isolated Hugo build was checked; the deployed site and browser/editor rendering were not checked."
+      ],
+      "buildVerification": {
+        "tool": "Hugo 0.139.0 extended",
+        "result": "passed",
+        "scope": "Isolated build of this article bundle; 13 localized article pages rendered and each included all three cited links."
+      }
+    },
+    "post/history-of-japan-comprehensive-guide/index.de.md": {
+      "source": "post/history-of-japan-comprehensive-guide/index.md",
+      "sourceHash": "82b89cd5897b495a281fb61a853c99a1d01b2a1ff9a7fcd42f67a38c91f5c11c",
+      "translationHash": "6d5cb29dc9c0bbd14f589f5ebf6390244f66cebea6e89d0b3ad2e39469beda9b",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared only the Yayoi chronology paragraph against the Japanese source; article-wide meaning remains unchecked."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked chronology and period terminology in the Yayoi paragraph across this language edition."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical claims or formulas occur in the reviewed paragraph."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code occurs in the reviewed paragraph."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the three cited chronology references and confirmed all three render as links in the isolated Hugo page."
+        }
+      },
+      "summary": "Revised the Yayoi chronology paragraph to distinguish the debated beginning of rice cultivation from broad archaeological period boundaries and to avoid implying simultaneous, uniform introduction of metal tools.",
+      "limitations": [
+        "Only the Yayoi chronology paragraph in Section 1 was reviewed; all other article sections, diagrams, and internal links remain unchecked.",
+        "No human or native-speaker review was performed.",
+        "Only an isolated Hugo build was checked; the deployed site and browser/editor rendering were not checked."
+      ],
+      "buildVerification": {
+        "tool": "Hugo 0.139.0 extended",
+        "result": "passed",
+        "scope": "Isolated build of this article bundle; 13 localized article pages rendered and each included all three cited links."
+      }
+    },
+    "post/history-of-japan-comprehensive-guide/index.en.md": {
+      "source": "post/history-of-japan-comprehensive-guide/index.md",
+      "sourceHash": "82b89cd5897b495a281fb61a853c99a1d01b2a1ff9a7fcd42f67a38c91f5c11c",
+      "translationHash": "5d5f1dc89eec0a6350f22f284c38ad08989a17f71d503aa71429c1d0d66cb290",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared only the Yayoi chronology paragraph against the Japanese source; article-wide meaning remains unchecked."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked chronology and period terminology in the Yayoi paragraph across this language edition."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical claims or formulas occur in the reviewed paragraph."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code occurs in the reviewed paragraph."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the three cited chronology references and confirmed all three render as links in the isolated Hugo page."
+        }
+      },
+      "summary": "Revised the Yayoi chronology paragraph to distinguish the debated beginning of rice cultivation from broad archaeological period boundaries and to avoid implying simultaneous, uniform introduction of metal tools.",
+      "limitations": [
+        "Only the Yayoi chronology paragraph in Section 1 was reviewed; all other article sections, diagrams, and internal links remain unchecked.",
+        "No human or native-speaker review was performed.",
+        "Only an isolated Hugo build was checked; the deployed site and browser/editor rendering were not checked."
+      ],
+      "buildVerification": {
+        "tool": "Hugo 0.139.0 extended",
+        "result": "passed",
+        "scope": "Isolated build of this article bundle; 13 localized article pages rendered and each included all three cited links."
+      }
+    },
+    "post/history-of-japan-comprehensive-guide/index.es.md": {
+      "source": "post/history-of-japan-comprehensive-guide/index.md",
+      "sourceHash": "82b89cd5897b495a281fb61a853c99a1d01b2a1ff9a7fcd42f67a38c91f5c11c",
+      "translationHash": "4545c0604fbe22a9cf99d527cdcccbe3af4e7a11436eac2e35db7a7b33dc1287",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared only the Yayoi chronology paragraph against the Japanese source; article-wide meaning remains unchecked."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked chronology and period terminology in the Yayoi paragraph across this language edition."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical claims or formulas occur in the reviewed paragraph."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code occurs in the reviewed paragraph."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the three cited chronology references and confirmed all three render as links in the isolated Hugo page."
+        }
+      },
+      "summary": "Revised the Yayoi chronology paragraph to distinguish the debated beginning of rice cultivation from broad archaeological period boundaries and to avoid implying simultaneous, uniform introduction of metal tools.",
+      "limitations": [
+        "Only the Yayoi chronology paragraph in Section 1 was reviewed; all other article sections, diagrams, and internal links remain unchecked.",
+        "No human or native-speaker review was performed.",
+        "Only an isolated Hugo build was checked; the deployed site and browser/editor rendering were not checked."
+      ],
+      "buildVerification": {
+        "tool": "Hugo 0.139.0 extended",
+        "result": "passed",
+        "scope": "Isolated build of this article bundle; 13 localized article pages rendered and each included all three cited links."
+      }
+    },
+    "post/history-of-japan-comprehensive-guide/index.fr.md": {
+      "source": "post/history-of-japan-comprehensive-guide/index.md",
+      "sourceHash": "82b89cd5897b495a281fb61a853c99a1d01b2a1ff9a7fcd42f67a38c91f5c11c",
+      "translationHash": "95775177b56bf3a4ad3e542490668bcba65f62d2a7379e87f67fac05c329aa30",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared only the Yayoi chronology paragraph against the Japanese source; article-wide meaning remains unchecked."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked chronology and period terminology in the Yayoi paragraph across this language edition."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical claims or formulas occur in the reviewed paragraph."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code occurs in the reviewed paragraph."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the three cited chronology references and confirmed all three render as links in the isolated Hugo page."
+        }
+      },
+      "summary": "Revised the Yayoi chronology paragraph to distinguish the debated beginning of rice cultivation from broad archaeological period boundaries and to avoid implying simultaneous, uniform introduction of metal tools.",
+      "limitations": [
+        "Only the Yayoi chronology paragraph in Section 1 was reviewed; all other article sections, diagrams, and internal links remain unchecked.",
+        "No human or native-speaker review was performed.",
+        "Only an isolated Hugo build was checked; the deployed site and browser/editor rendering were not checked."
+      ],
+      "buildVerification": {
+        "tool": "Hugo 0.139.0 extended",
+        "result": "passed",
+        "scope": "Isolated build of this article bundle; 13 localized article pages rendered and each included all three cited links."
+      }
+    },
+    "post/history-of-japan-comprehensive-guide/index.hi.md": {
+      "source": "post/history-of-japan-comprehensive-guide/index.md",
+      "sourceHash": "82b89cd5897b495a281fb61a853c99a1d01b2a1ff9a7fcd42f67a38c91f5c11c",
+      "translationHash": "00809998a76d08eaba0e8d5d3e046d7acf4355e229d1ca1166965729fc9515c8",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared only the Yayoi chronology paragraph against the Japanese source; article-wide meaning remains unchecked."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked chronology and period terminology in the Yayoi paragraph across this language edition."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical claims or formulas occur in the reviewed paragraph."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code occurs in the reviewed paragraph."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the three cited chronology references and confirmed all three render as links in the isolated Hugo page."
+        }
+      },
+      "summary": "Revised the Yayoi chronology paragraph to distinguish the debated beginning of rice cultivation from broad archaeological period boundaries and to avoid implying simultaneous, uniform introduction of metal tools.",
+      "limitations": [
+        "Only the Yayoi chronology paragraph in Section 1 was reviewed; all other article sections, diagrams, and internal links remain unchecked.",
+        "No human or native-speaker review was performed.",
+        "Only an isolated Hugo build was checked; the deployed site and browser/editor rendering were not checked."
+      ],
+      "buildVerification": {
+        "tool": "Hugo 0.139.0 extended",
+        "result": "passed",
+        "scope": "Isolated build of this article bundle; 13 localized article pages rendered and each included all three cited links."
+      }
+    },
+    "post/history-of-japan-comprehensive-guide/index.id.md": {
+      "source": "post/history-of-japan-comprehensive-guide/index.md",
+      "sourceHash": "82b89cd5897b495a281fb61a853c99a1d01b2a1ff9a7fcd42f67a38c91f5c11c",
+      "translationHash": "f0c91e2fc4bf160b1f8ae5158b7bdffd3775518eda79660f83fcc8afa27b4d7b",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared only the Yayoi chronology paragraph against the Japanese source; article-wide meaning remains unchecked."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked chronology and period terminology in the Yayoi paragraph across this language edition."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical claims or formulas occur in the reviewed paragraph."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code occurs in the reviewed paragraph."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the three cited chronology references and confirmed all three render as links in the isolated Hugo page."
+        }
+      },
+      "summary": "Revised the Yayoi chronology paragraph to distinguish the debated beginning of rice cultivation from broad archaeological period boundaries and to avoid implying simultaneous, uniform introduction of metal tools.",
+      "limitations": [
+        "Only the Yayoi chronology paragraph in Section 1 was reviewed; all other article sections, diagrams, and internal links remain unchecked.",
+        "No human or native-speaker review was performed.",
+        "Only an isolated Hugo build was checked; the deployed site and browser/editor rendering were not checked."
+      ],
+      "buildVerification": {
+        "tool": "Hugo 0.139.0 extended",
+        "result": "passed",
+        "scope": "Isolated build of this article bundle; 13 localized article pages rendered and each included all three cited links."
+      }
+    },
+    "post/history-of-japan-comprehensive-guide/index.ko.md": {
+      "source": "post/history-of-japan-comprehensive-guide/index.md",
+      "sourceHash": "82b89cd5897b495a281fb61a853c99a1d01b2a1ff9a7fcd42f67a38c91f5c11c",
+      "translationHash": "ae080d1c90dae587fe4924a46e9603b216cd41b12a14abc5154b36de551f75f1",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared only the Yayoi chronology paragraph against the Japanese source; article-wide meaning remains unchecked."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked chronology and period terminology in the Yayoi paragraph across this language edition."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical claims or formulas occur in the reviewed paragraph."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code occurs in the reviewed paragraph."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the three cited chronology references and confirmed all three render as links in the isolated Hugo page."
+        }
+      },
+      "summary": "Revised the Yayoi chronology paragraph to distinguish the debated beginning of rice cultivation from broad archaeological period boundaries and to avoid implying simultaneous, uniform introduction of metal tools.",
+      "limitations": [
+        "Only the Yayoi chronology paragraph in Section 1 was reviewed; all other article sections, diagrams, and internal links remain unchecked.",
+        "No human or native-speaker review was performed.",
+        "Only an isolated Hugo build was checked; the deployed site and browser/editor rendering were not checked."
+      ],
+      "buildVerification": {
+        "tool": "Hugo 0.139.0 extended",
+        "result": "passed",
+        "scope": "Isolated build of this article bundle; 13 localized article pages rendered and each included all three cited links."
+      }
+    },
+    "post/history-of-japan-comprehensive-guide/index.pt.md": {
+      "source": "post/history-of-japan-comprehensive-guide/index.md",
+      "sourceHash": "82b89cd5897b495a281fb61a853c99a1d01b2a1ff9a7fcd42f67a38c91f5c11c",
+      "translationHash": "ff2b9e2a22c908c63fefe7d6e1e5bc7310f455cf2b871659270feb2d8083566b",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared only the Yayoi chronology paragraph against the Japanese source; article-wide meaning remains unchecked."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked chronology and period terminology in the Yayoi paragraph across this language edition."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical claims or formulas occur in the reviewed paragraph."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code occurs in the reviewed paragraph."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the three cited chronology references and confirmed all three render as links in the isolated Hugo page."
+        }
+      },
+      "summary": "Revised the Yayoi chronology paragraph to distinguish the debated beginning of rice cultivation from broad archaeological period boundaries and to avoid implying simultaneous, uniform introduction of metal tools.",
+      "limitations": [
+        "Only the Yayoi chronology paragraph in Section 1 was reviewed; all other article sections, diagrams, and internal links remain unchecked.",
+        "No human or native-speaker review was performed.",
+        "Only an isolated Hugo build was checked; the deployed site and browser/editor rendering were not checked."
+      ],
+      "buildVerification": {
+        "tool": "Hugo 0.139.0 extended",
+        "result": "passed",
+        "scope": "Isolated build of this article bundle; 13 localized article pages rendered and each included all three cited links."
+      }
+    },
+    "post/history-of-japan-comprehensive-guide/index.ru.md": {
+      "source": "post/history-of-japan-comprehensive-guide/index.md",
+      "sourceHash": "82b89cd5897b495a281fb61a853c99a1d01b2a1ff9a7fcd42f67a38c91f5c11c",
+      "translationHash": "9ea7003d8cbe9a266899378fa2e5a5b5d0e051846cf66ebca31024eb4443b3d5",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared only the Yayoi chronology paragraph against the Japanese source; article-wide meaning remains unchecked."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked chronology and period terminology in the Yayoi paragraph across this language edition."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical claims or formulas occur in the reviewed paragraph."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code occurs in the reviewed paragraph."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the three cited chronology references and confirmed all three render as links in the isolated Hugo page."
+        }
+      },
+      "summary": "Revised the Yayoi chronology paragraph to distinguish the debated beginning of rice cultivation from broad archaeological period boundaries and to avoid implying simultaneous, uniform introduction of metal tools.",
+      "limitations": [
+        "Only the Yayoi chronology paragraph in Section 1 was reviewed; all other article sections, diagrams, and internal links remain unchecked.",
+        "No human or native-speaker review was performed.",
+        "Only an isolated Hugo build was checked; the deployed site and browser/editor rendering were not checked."
+      ],
+      "buildVerification": {
+        "tool": "Hugo 0.139.0 extended",
+        "result": "passed",
+        "scope": "Isolated build of this article bundle; 13 localized article pages rendered and each included all three cited links."
+      }
+    },
+    "post/history-of-japan-comprehensive-guide/index.zh-cn.md": {
+      "source": "post/history-of-japan-comprehensive-guide/index.md",
+      "sourceHash": "82b89cd5897b495a281fb61a853c99a1d01b2a1ff9a7fcd42f67a38c91f5c11c",
+      "translationHash": "b8daef4812cbdc9a4db47229f0e65e13f426b111631f9efaf53afdcf3b2db93f",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared only the Yayoi chronology paragraph against the Japanese source; article-wide meaning remains unchecked."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked chronology and period terminology in the Yayoi paragraph across this language edition."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical claims or formulas occur in the reviewed paragraph."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code occurs in the reviewed paragraph."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the three cited chronology references and confirmed all three render as links in the isolated Hugo page."
+        }
+      },
+      "summary": "Revised the Yayoi chronology paragraph to distinguish the debated beginning of rice cultivation from broad archaeological period boundaries and to avoid implying simultaneous, uniform introduction of metal tools.",
+      "limitations": [
+        "Only the Yayoi chronology paragraph in Section 1 was reviewed; all other article sections, diagrams, and internal links remain unchecked.",
+        "No human or native-speaker review was performed.",
+        "Only an isolated Hugo build was checked; the deployed site and browser/editor rendering were not checked."
+      ],
+      "buildVerification": {
+        "tool": "Hugo 0.139.0 extended",
+        "result": "passed",
+        "scope": "Isolated build of this article bundle; 13 localized article pages rendered and each included all three cited links."
+      }
+    },
+    "post/history-of-japan-comprehensive-guide/index.zh-tw.md": {
+      "source": "post/history-of-japan-comprehensive-guide/index.md",
+      "sourceHash": "82b89cd5897b495a281fb61a853c99a1d01b2a1ff9a7fcd42f67a38c91f5c11c",
+      "translationHash": "6ad7b9626528aedec0e4e834e49b63c4d8f1c05dc810a2340acd981dc3704176",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared only the Yayoi chronology paragraph against the Japanese source; article-wide meaning remains unchecked."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked chronology and period terminology in the Yayoi paragraph across this language edition."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical claims or formulas occur in the reviewed paragraph."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code occurs in the reviewed paragraph."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the three cited chronology references and confirmed all three render as links in the isolated Hugo page."
+        }
+      },
+      "summary": "Revised the Yayoi chronology paragraph to distinguish the debated beginning of rice cultivation from broad archaeological period boundaries and to avoid implying simultaneous, uniform introduction of metal tools.",
+      "limitations": [
+        "Only the Yayoi chronology paragraph in Section 1 was reviewed; all other article sections, diagrams, and internal links remain unchecked.",
+        "No human or native-speaker review was performed.",
+        "Only an isolated Hugo build was checked; the deployed site and browser/editor rendering were not checked."
+      ],
+      "buildVerification": {
+        "tool": "Hugo 0.139.0 extended",
+        "result": "passed",
+        "scope": "Isolated build of this article bundle; 13 localized article pages rendered and each included all three cited links."
+      }
+    }
+  },
+  "remaining": [
+    "Review all other sections, diagrams, and internal/external links against the source.",
+    "Arrange human/native-speaker checks.",
+    "Run full-site, live deployment, and browser/editor checks."
+  ],
+  "references": [
+    "https://archive.rekihaku.ac.jp/english/education_research/research/list/joint/2009/090_b.html",
+    "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=7869&lang=en",
+    "https://www.jstage.jst.go.jp/article/asj/113/2/113_2_95/_article/-char/en"
+  ]
+}
