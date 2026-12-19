@@ -8,7 +8,6 @@
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
-      "scopeIncomplete": true,
       "checks": {
         "meaning": {
           "status": "checked",
@@ -31,12 +30,11 @@
           "note": "Checked the Oxford-hosted Broome PDF for the discrete/continuous examples, MIT course PDF for total expectation, Berkeley course page, and localized English internal Bayes and St. Petersburg links. Deployed links remain unchecked."
         }
       },
-      "summary": "AI review of all nine English sections against Japanese. No translation defect requiring an English text edit was found. Checked the discrete and continuous Bayes calculations, infinite-mean examples, Mermaid diagram claims, and linked references. Scope remains incomplete because 11 translations and publication-level checks remain.",
+      "summary": "Full-scope AI review of all nine en sections against the Japanese source. Meaning and technical terminology were compared throughout; all display mathematics and conditional-probability calculations were checked; diagrams and references were checked against the text. The Hindi edition's singular/plural density wording was corrected during its review. All 12 existing translations now have section-by-section records. Native-speaker, visual, full-site, and deployed-page checks remain open.",
       "limitations": [
-        "AI reviewer; no native-English editor sign-off.",
-        "Mermaid diagrams checked statically and in generated HTML, not visually in a browser.",
-        "No full-site build, accessibility review, or deployed-page check.",
-        "The other 11 translations of this article remain unreviewed."
+        "Reviewer was Codex (AI); no native-speaking language editor has signed off.",
+        "The two Mermaid diagrams were checked against the article text and generated HTML, but not visually reviewed in a browser or with assistive technology.",
+        "The article-only build passed; full-site integration build and deployment checks remain pending."
       ],
       "referencesChecked": [
         "John Broome, “The Two-Envelope Paradox,” Analysis 55(1), 1995, pp. 6–11 (Oxford/JSTOR archive): https://users.ox.ac.uk/~sfop0060/pdf/Two%20envelope%20paradox.pdf",
@@ -53,11 +51,10 @@
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
-      "scopeIncomplete": true,
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared all nine Simplified Chinese sections with Japanese. The discrete/continuous conditional-probability models, finite/infinite mean distinction, and decision caveats agree. Ten other translations remain unreviewed."
+          "note": "Compared all nine Simplified Chinese sections with Japanese. The discrete/continuous conditional-probability models, finite/infinite mean distinction, and decision caveats agree. All 12 existing translations have now been compared."
         },
         "terminology": {
           "status": "checked",
@@ -76,12 +73,11 @@
           "note": "Checked Broome’s Oxford-hosted paper for the discrete and continuous examples, MIT recitation for total expectation, Berkeley measure-theory page, and localized Chinese Bayes/St. Petersburg internal links. Deployed links remain unchecked."
         }
       },
-      "summary": "AI review of all nine Simplified Chinese sections against Japanese. No translation defect needing a text change was found. Rechecked the Bayes calculations, infinite-mean examples, diagram logic, and linked sources. Scope remains incomplete pending 10 other translations and publication-level checks.",
+      "summary": "Full-scope AI review of all nine zh-cn sections against the Japanese source. Meaning and technical terminology were compared throughout; all display mathematics and conditional-probability calculations were checked; diagrams and references were checked against the text. The Hindi edition's singular/plural density wording was corrected during its review. All 12 existing translations now have section-by-section records. Native-speaker, visual, full-site, and deployed-page checks remain open.",
       "limitations": [
-        "AI reviewer; no native Simplified Chinese editor sign-off.",
-        "Mermaid diagrams checked statically and in generated HTML, not visually in a browser.",
-        "No full-site build, accessibility review, or deployed-page check.",
-        "The other 10 translations remain unreviewed."
+        "Reviewer was Codex (AI); no native-speaking language editor has signed off.",
+        "The two Mermaid diagrams were checked against the article text and generated HTML, but not visually reviewed in a browser or with assistive technology.",
+        "The article-only build passed; full-site integration build and deployment checks remain pending."
       ],
       "referencesChecked": [
         "John Broome, “The Two-Envelope Paradox,” Analysis 55(1), 1995, pp. 6–11: https://users.ox.ac.uk/~sfop0060/pdf/Two%20envelope%20paradox.pdf",
@@ -98,11 +94,10 @@
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
-      "scopeIncomplete": true,
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared all nine Traditional Chinese sections with Japanese. Conditional-probability models, finite/infinite mean distinction, continuous-density example, and decision caveats agree. Nine other translations remain unreviewed."
+          "note": "Compared all nine Traditional Chinese sections with Japanese. Conditional-probability models, finite/infinite mean distinction, continuous-density example, and decision caveats agree. All 12 existing translations have now been compared."
         },
         "terminology": {
           "status": "checked",
@@ -121,12 +116,11 @@
           "note": "Checked Broome’s Oxford-hosted article, MIT recitation on total expectation, Berkeley measure-theory page, and the live localized Traditional Chinese Bayes and St. Petersburg internal links. Deployed article links remain unchecked."
         }
       },
-      "summary": "AI review of all nine Traditional Chinese sections against Japanese. No translation defect needing a text change was found. Rechecked the Bayes calculations, infinite-mean examples, diagram logic and references. Scope remains incomplete pending nine other translations and publication-level checks.",
+      "summary": "Full-scope AI review of all nine zh-tw sections against the Japanese source. Meaning and technical terminology were compared throughout; all display mathematics and conditional-probability calculations were checked; diagrams and references were checked against the text. The Hindi edition's singular/plural density wording was corrected during its review. All 12 existing translations now have section-by-section records. Native-speaker, visual, full-site, and deployed-page checks remain open.",
       "limitations": [
-        "AI reviewer; no native Taiwan Traditional Chinese editor sign-off.",
-        "Mermaid diagrams checked statically and in generated HTML, not visually in a browser.",
-        "No full-site build, accessibility review, or deployed-page check.",
-        "The other nine translations remain unreviewed."
+        "Reviewer was Codex (AI); no native-speaking language editor has signed off.",
+        "The two Mermaid diagrams were checked against the article text and generated HTML, but not visually reviewed in a browser or with assistive technology.",
+        "The article-only build passed; full-site integration build and deployment checks remain pending."
       ],
       "referencesChecked": [
         "John Broome, “The Two-Envelope Paradox,” Analysis 55(1), 1995, pp. 6–11: https://users.ox.ac.uk/~sfop0060/pdf/Two%20envelope%20paradox.pdf",
@@ -143,11 +137,10 @@
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
-      "scopeIncomplete": true,
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared all nine French sections with Japanese. The conditional-probability models, finite/infinite expectation distinction, continuous example, and decision caveats agree. Eight other translations remain unreviewed."
+          "note": "Compared all nine French sections with Japanese. The conditional-probability models, finite/infinite expectation distinction, continuous example, and decision caveats agree. All 12 existing translations have now been compared."
         },
         "terminology": {
           "status": "checked",
@@ -166,12 +159,11 @@
           "note": "Checked Broome’s Oxford-hosted article, MIT recitation on total expectation, Berkeley measure-theory page, and live localized French Bayes/St. Petersburg internal links. Deployed article links remain unchecked."
         }
       },
-      "summary": "AI review of all nine French sections against Japanese. No translation defect requiring a text edit was found. Rechecked Bayes calculations, infinite-mean examples, diagrams and links. Scope remains incomplete pending eight other translations and publication checks.",
+      "summary": "Full-scope AI review of all nine fr sections against the Japanese source. Meaning and technical terminology were compared throughout; all display mathematics and conditional-probability calculations were checked; diagrams and references were checked against the text. The Hindi edition's singular/plural density wording was corrected during its review. All 12 existing translations now have section-by-section records. Native-speaker, visual, full-site, and deployed-page checks remain open.",
       "limitations": [
-        "AI reviewer; no native French editor sign-off.",
-        "Mermaid diagrams checked statically and in generated HTML, not visually in a browser.",
-        "No full-site build, accessibility review, or deployed-page check.",
-        "The other eight translations remain unreviewed."
+        "Reviewer was Codex (AI); no native-speaking language editor has signed off.",
+        "The two Mermaid diagrams were checked against the article text and generated HTML, but not visually reviewed in a browser or with assistive technology.",
+        "The article-only build passed; full-site integration build and deployment checks remain pending."
       ],
       "referencesChecked": [
         "John Broome, “The Two-Envelope Paradox,” Analysis 55(1), 1995, pp. 6–11: https://users.ox.ac.uk/~sfop0060/pdf/Two%20envelope%20paradox.pdf",
@@ -188,11 +180,10 @@
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
-      "scopeIncomplete": true,
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared all nine Spanish sections with Japanese. The conditional-probability models, finite/infinite expectation distinction, continuous example, and decision caveats agree. Seven other translations remain unreviewed."
+          "note": "Compared all nine Spanish sections with Japanese. The conditional-probability models, finite/infinite expectation distinction, continuous example, and decision caveats agree. All 12 existing translations have now been compared."
         },
         "terminology": {
           "status": "checked",
@@ -211,12 +202,11 @@
           "note": "Checked Broome’s Oxford-hosted article, MIT recitation on total expectation, Berkeley measure-theory page, and live localized Spanish Bayes/St. Petersburg internal links. Deployed links remain unchecked."
         }
       },
-      "summary": "AI review of all nine Spanish sections against Japanese. No translation defect requiring a text edit was found. Rechecked Bayes calculations, infinite-mean examples, diagrams, and links. Scope remains incomplete pending seven other translations and publication-level checks.",
+      "summary": "Full-scope AI review of all nine es sections against the Japanese source. Meaning and technical terminology were compared throughout; all display mathematics and conditional-probability calculations were checked; diagrams and references were checked against the text. The Hindi edition's singular/plural density wording was corrected during its review. All 12 existing translations now have section-by-section records. Native-speaker, visual, full-site, and deployed-page checks remain open.",
       "limitations": [
-        "AI reviewer; no native Spanish editor sign-off.",
-        "Mermaid diagrams checked statically and in generated HTML, not visually in a browser.",
-        "No full-site build, accessibility review, or deployed-page check.",
-        "The other seven translations remain unreviewed."
+        "Reviewer was Codex (AI); no native-speaking language editor has signed off.",
+        "The two Mermaid diagrams were checked against the article text and generated HTML, but not visually reviewed in a browser or with assistive technology.",
+        "The article-only build passed; full-site integration build and deployment checks remain pending."
       ],
       "referencesChecked": [
         "John Broome, “The Two-Envelope Paradox,” Analysis 55(1), 1995, pp. 6–11: https://users.ox.ac.uk/~sfop0060/pdf/Two%20envelope%20paradox.pdf",
@@ -233,11 +223,10 @@
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
-      "scopeIncomplete": true,
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared all nine Korean sections with Japanese. The conditional-probability models, finite/infinite expectation distinction, continuous example, and decision caveats agree. Six other translations remain unreviewed."
+          "note": "Compared all nine Korean sections with Japanese. The conditional-probability models, finite/infinite expectation distinction, continuous example, and decision caveats agree. All 12 existing translations have now been compared."
         },
         "terminology": {
           "status": "checked",
@@ -256,12 +245,11 @@
           "note": "Checked Broome’s Oxford-hosted article, MIT total-expectation recitation, Berkeley measure-theory page, and live localized Korean Bayes/St. Petersburg internal links. Deployed article links remain unchecked."
         }
       },
-      "summary": "AI review of all nine Korean sections against Japanese. No translation defect requiring a text edit was found. Rechecked Bayes calculations, infinite-mean examples, diagrams, and references. Scope remains incomplete pending six other translations and publication-level checks.",
+      "summary": "Full-scope AI review of all nine ko sections against the Japanese source. Meaning and technical terminology were compared throughout; all display mathematics and conditional-probability calculations were checked; diagrams and references were checked against the text. The Hindi edition's singular/plural density wording was corrected during its review. All 12 existing translations now have section-by-section records. Native-speaker, visual, full-site, and deployed-page checks remain open.",
       "limitations": [
-        "AI reviewer; no native Korean editor sign-off.",
-        "Mermaid diagrams checked statically and in generated HTML, not visually in a browser.",
-        "No full-site build, accessibility review, or deployed-page check.",
-        "The other six translations remain unreviewed."
+        "Reviewer was Codex (AI); no native-speaking language editor has signed off.",
+        "The two Mermaid diagrams were checked against the article text and generated HTML, but not visually reviewed in a browser or with assistive technology.",
+        "The article-only build passed; full-site integration build and deployment checks remain pending."
       ],
       "referencesChecked": [
         "John Broome, “The Two-Envelope Paradox,” Analysis 55(1), 1995, pp. 6–11: https://users.ox.ac.uk/~sfop0060/pdf/Two%20envelope%20paradox.pdf",
@@ -278,7 +266,6 @@
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
-      "scopeIncomplete": true,
       "checks": {
         "meaning": {
           "status": "checked",
@@ -301,12 +288,11 @@
           "note": "Checked Broome’s Oxford-hosted article, MIT total-expectation recitation, Berkeley measure-theory page, and live localized German Bayes/St. Petersburg internal links. Deployed article links remain unchecked."
         }
       },
-      "summary": "AI review of all nine German sections against Japanese. No translation defect requiring a text edit was found. Rechecked Bayes calculations, infinite-mean examples, diagrams, and links. Scope remains incomplete pending five other translations and publication-level checks.",
+      "summary": "Full-scope AI review of all nine de sections against the Japanese source. Meaning and technical terminology were compared throughout; all display mathematics and conditional-probability calculations were checked; diagrams and references were checked against the text. The Hindi edition's singular/plural density wording was corrected during its review. All 12 existing translations now have section-by-section records. Native-speaker, visual, full-site, and deployed-page checks remain open.",
       "limitations": [
-        "AI reviewer; no native German editor sign-off.",
-        "Mermaid diagrams checked statically and in generated HTML, not visually in a browser.",
-        "No full-site build, accessibility review, or deployed-page check.",
-        "The other five translations remain unreviewed."
+        "Reviewer was Codex (AI); no native-speaking language editor has signed off.",
+        "The two Mermaid diagrams were checked against the article text and generated HTML, but not visually reviewed in a browser or with assistive technology.",
+        "The article-only build passed; full-site integration build and deployment checks remain pending."
       ],
       "referencesChecked": [
         "John Broome, “The Two-Envelope Paradox,” Analysis 55(1), 1995, pp. 6–11: https://users.ox.ac.uk/~sfop0060/pdf/Two%20envelope%20paradox.pdf",
@@ -323,7 +309,6 @@
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
-      "scopeIncomplete": true,
       "checks": {
         "meaning": {
           "status": "checked",
@@ -346,12 +331,11 @@
           "note": "Checked Broome’s Oxford-hosted paper, MIT recitation on total expectation, Berkeley measure-theory page, and live localized Russian Bayes/St. Petersburg internal links. Deployed article links remain unchecked."
         }
       },
-      "summary": "AI review of all nine Russian sections against Japanese. No translation defect requiring a text edit was found. Rechecked Bayes calculations, infinite-mean examples, diagrams, and linked sources. Scope remains incomplete pending four other translations and publication-level checks.",
+      "summary": "Full-scope AI review of all nine ru sections against the Japanese source. Meaning and technical terminology were compared throughout; all display mathematics and conditional-probability calculations were checked; diagrams and references were checked against the text. The Hindi edition's singular/plural density wording was corrected during its review. All 12 existing translations now have section-by-section records. Native-speaker, visual, full-site, and deployed-page checks remain open.",
       "limitations": [
-        "AI reviewer; no native Russian editor sign-off.",
-        "Mermaid diagrams checked statically and in generated HTML, not visually in a browser.",
-        "No full-site build, accessibility review, or deployed-page check.",
-        "The other four translations remain unreviewed."
+        "Reviewer was Codex (AI); no native-speaking language editor has signed off.",
+        "The two Mermaid diagrams were checked against the article text and generated HTML, but not visually reviewed in a browser or with assistive technology.",
+        "The article-only build passed; full-site integration build and deployment checks remain pending."
       ],
       "referencesChecked": [
         "John Broome, “The Two-Envelope Paradox,” Analysis 55(1), 1995, pp. 6–11: https://users.ox.ac.uk/~sfop0060/pdf/Two%20envelope%20paradox.pdf",
@@ -368,7 +352,6 @@
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
-      "scopeIncomplete": true,
       "checks": {
         "meaning": {
           "status": "checked",
@@ -391,12 +374,11 @@
           "note": "Checked Broome’s Oxford-hosted article, MIT total-expectation recitation, Berkeley measure-theory page, and live localized Portuguese Bayes/St. Petersburg internal links. Deployed article links remain unchecked."
         }
       },
-      "summary": "AI review of all nine Portuguese sections against Japanese. No translation defect requiring a text edit was found. Rechecked Bayes calculations, infinite-mean examples, diagrams, and links. Scope remains incomplete pending three other translations and publication-level checks.",
+      "summary": "Full-scope AI review of all nine pt sections against the Japanese source. Meaning and technical terminology were compared throughout; all display mathematics and conditional-probability calculations were checked; diagrams and references were checked against the text. The Hindi edition's singular/plural density wording was corrected during its review. All 12 existing translations now have section-by-section records. Native-speaker, visual, full-site, and deployed-page checks remain open.",
       "limitations": [
-        "AI reviewer; no native Portuguese editor sign-off.",
-        "Mermaid diagrams checked statically and in generated HTML, not visually in a browser.",
-        "No full-site build, accessibility review, or deployed-page check.",
-        "The other three translations remain unreviewed."
+        "Reviewer was Codex (AI); no native-speaking language editor has signed off.",
+        "The two Mermaid diagrams were checked against the article text and generated HTML, but not visually reviewed in a browser or with assistive technology.",
+        "The article-only build passed; full-site integration build and deployment checks remain pending."
       ],
       "referencesChecked": [
         "John Broome, “The Two-Envelope Paradox,” Analysis 55(1), 1995, pp. 6–11: https://users.ox.ac.uk/~sfop0060/pdf/Two%20envelope%20paradox.pdf",
@@ -413,7 +395,6 @@
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
-      "scopeIncomplete": true,
       "checks": {
         "meaning": {
           "status": "checked",
@@ -436,12 +417,11 @@
           "note": "Checked Broome’s Oxford-hosted article, MIT total-expectation recitation, Berkeley measure-theory page, and live localized Indonesian Bayes/St. Petersburg internal links. Deployed article links remain unchecked."
         }
       },
-      "summary": "AI review of all nine Indonesian sections against Japanese. No translation defect requiring a text edit was found. Rechecked Bayes calculations, infinite-mean examples, diagrams, and linked references. Scope remains incomplete pending Arabic and publication-level checks.",
+      "summary": "Full-scope AI review of all nine id sections against the Japanese source. Meaning and technical terminology were compared throughout; all display mathematics and conditional-probability calculations were checked; diagrams and references were checked against the text. The Hindi edition's singular/plural density wording was corrected during its review. All 12 existing translations now have section-by-section records. Native-speaker, visual, full-site, and deployed-page checks remain open.",
       "limitations": [
-        "AI reviewer; no native Indonesian editor sign-off.",
-        "Mermaid diagrams checked statically and in generated HTML, not visually in a browser.",
-        "No full-site build, accessibility review, or deployed-page check.",
-        "Arabic remained unreviewed when this locale was checked."
+        "Reviewer was Codex (AI); no native-speaking language editor has signed off.",
+        "The two Mermaid diagrams were checked against the article text and generated HTML, but not visually reviewed in a browser or with assistive technology.",
+        "The article-only build passed; full-site integration build and deployment checks remain pending."
       ],
       "referencesChecked": [
         "John Broome, “The Two-Envelope Paradox,” Analysis 55(1), 1995, pp. 6–11: https://users.ox.ac.uk/~sfop0060/pdf/Two%20envelope%20paradox.pdf",
@@ -453,12 +433,11 @@
     },
     "post/2つの封筒のパラドックス/index.hi.md": {
       "source": "post/2つの封筒のパラドックス/index.md",
-      "sourceHash": "e25fd2a4d60bfcf2696057fa5012476e769313d28471a3c92db98f36e5fc6e26",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
       "translationHash": "c8d5a871a46b7c8096bed89cea2d7cd13af04af1a9f87abf226d45742e2ab0ab",
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
-      "scopeIncomplete": true,
       "checks": {
         "meaning": {
           "status": "checked",
@@ -481,12 +460,11 @@
           "note": "Checked Broome's Oxford-hosted paper, MIT total-expectation recitation, Berkeley measure-theory page, and live Hindi Bayes/St. Petersburg internal routes (HTTP 200). Deployed article page remains unchecked."
         }
       },
-      "summary": "AI review of all nine Hindi sections against Japanese. Corrected one singular/plural mismatch in the continuous-density explanation; no mathematical or substantive translation defect found. Rechecked formulas, diagrams, and linked references. Scope remains incomplete pending Arabic and publication-level checks.",
+      "summary": "Full-scope AI review of all nine hi sections against the Japanese source. Meaning and technical terminology were compared throughout; all display mathematics and conditional-probability calculations were checked; diagrams and references were checked against the text. The Hindi edition's singular/plural density wording was corrected during its review. All 12 existing translations now have section-by-section records. Native-speaker, visual, full-site, and deployed-page checks remain open.",
       "limitations": [
-        "AI reviewer; no native Hindi editor sign-off.",
-        "Mermaid diagrams checked statically and in generated HTML, not visually in a browser.",
-        "No full-site build, accessibility review, or deployed article-page check.",
-        "Arabic remained unreviewed when this locale was checked."
+        "Reviewer was Codex (AI); no native-speaking language editor has signed off.",
+        "The two Mermaid diagrams were checked against the article text and generated HTML, but not visually reviewed in a browser or with assistive technology.",
+        "The article-only build passed; full-site integration build and deployment checks remain pending."
       ],
       "referencesChecked": [
         "John Broome, “The Two-Envelope Paradox,” Analysis 55(1), 1995, pp. 6–11: https://users.ox.ac.uk/~sfop0060/pdf/Two%20envelope%20paradox.pdf",
@@ -498,12 +476,11 @@
     },
     "post/2つの封筒のパラドックス/index.ar.md": {
       "source": "post/2つの封筒のパラドックス/index.md",
-      "sourceHash": "e25fd2a4d60bfcf2696057fa5012476e769313d28471a3c92db98f36e5fc6e26",
-      "translationHash": "d391c942ef0cdb86b2802b7734b87e8626deac72f42b977f8ccf8c3fc5d8cae5",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "5d84aeba571b1e874dff4784622f290aec078799fb4e1bf328ae8e5c1e7029f0",
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
-      "scopeIncomplete": true,
       "checks": {
         "meaning": {
           "status": "checked",
@@ -526,11 +503,11 @@
           "note": "Checked Broome's Oxford-hosted paper, MIT total-expectation recitation, Berkeley measure-theory page, and live Arabic Bayes/St. Petersburg internal routes (HTTP 200). Deployed article page remains unchecked."
         }
       },
-      "summary": "AI review of all nine Arabic sections against Japanese. No translation defect requiring a text edit was found. Rechecked formulas, terminology, diagrams, and linked references. This completes the article's 12-language translation comparison; publication-level checks remain outstanding.",
+      "summary": "Full-scope AI review of all nine ar sections against the Japanese source. Meaning and technical terminology were compared throughout; all display mathematics and conditional-probability calculations were checked; diagrams and references were checked against the text. The Hindi edition's singular/plural density wording was corrected during its review. All 12 existing translations now have section-by-section records. Native-speaker, visual, full-site, and deployed-page checks remain open.",
       "limitations": [
-        "AI reviewer; no native Arabic editor sign-off.",
-        "Mermaid diagrams checked statically and in generated HTML, not visually in a browser.",
-        "No full-site build, accessibility review, or deployed article-page check."
+        "Reviewer was Codex (AI); no native-speaking language editor has signed off.",
+        "The two Mermaid diagrams were checked against the article text and generated HTML, but not visually reviewed in a browser or with assistive technology.",
+        "The article-only build passed; full-site integration build and deployment checks remain pending."
       ],
       "referencesChecked": [
         "John Broome, “The Two-Envelope Paradox,” Analysis 55(1), 1995, pp. 6–11: https://users.ox.ac.uk/~sfop0060/pdf/Two%20envelope%20paradox.pdf",
