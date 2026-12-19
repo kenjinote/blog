@@ -60,7 +60,9 @@ flowchart TD
 | <strong>不相容论式自由意志怀疑论</strong><br/>(Hard Incompatibilism) | 否（不相容） | 否 | 否（报应性惩罚不公正） | 认为非决定论本身不足以提供自由意志或终极责任所需的控制；自我起因只是支持该立场的一种论证，并非其定义。 | 斯宾诺莎、德克·佩雷布姆、盖伦·斯特劳森 |
 | <strong>自由意志主义</strong><br/>(Libertarianism) | 否（不相容） | 是 | 是 | 非决定论的“采取其他行动的可能性”及终极起源 | 罗德里克·奇泽姆、罗伯特·凯恩、蒂莫西·奥康纳 |
 | <strong>古典相容论（温和决定论）</strong><br/>(Classical Compatibilism) | 是（相容） | 是 | 是 | 不存在锁链或威胁等“外部强制”，按自身欲望行动 | 托马斯·霍布斯、约翰·洛克、大卫·休谟 |
-| <strong>当代相容论 / 半相容论</strong><br/>(Contemporary / Semicompatibilism) | 是（相容） | 是 | 是（取决于现实因果序列） | 一阶欲望与二阶志愿的契合（法兰克福）、适度理由响应性（费舍尔） | 哈里·法兰克福、P.F.斯特劳森、约翰·马丁·费舍尔、丹尼尔·丹尼特 |
+| <strong>当代相容论</strong> | 是（相容） | 是 | 是（取决于现实因果序列） | 一阶欲望与二阶志愿的契合（法兰克福）、适度理由响应性（费舍尔） | 哈里·法兰克福、P.F.斯特劳森、约翰·马丁·费舍尔、丹尼尔·丹尼特 |
+
+术语说明：费舍尔的<strong>半相容论（semicompatibilism）</strong>是一个范围较窄的主张：道德责任可以与决定论相容。它并不要求“采取其他行动的能力”——或该意义上的自由意志——也与决定论相容，因此半相容论本身不能直接回答表中“自由意志是否存在？”这一栏。参见 Stanford Encyclopedia of Philosophy 的<a href="https://plato.stanford.edu/entries/compatibilism/">相容论词条</a>。
 
 需要区分强决定论与强不相容论：强决定论者接受决定论为真，并认为它与自由意志不相容；强不相容论者则认为，无论决定论为真还是为假，相关的自由意志或终极责任都不成立。两者相关并有重叠，但并非同义词。（参见 Stanford Encyclopedia 关于[不相容论论证](https://plato.stanford.edu/entries/incompatibilism-arguments/)和[相容论](https://plato.stanford.edu/entries/compatibilism/)的条目。）
 

@@ -60,7 +60,9 @@ flowchart TD
 | <strong>비양립론적 자유의지 회의론</strong><br/>(Hard Incompatibilism) | 불가능 (양립불가능) | 없음 | 없음 (응보적 처벌은 부당함) | 비결정성만으로는 자유의지나 궁극적 책임에 필요한 통제가 확보되지 않는다고 본다. 자기원인성은 이 입장을 뒷받침하는 한 논증이지 정의 자체는 아니다. | 스피노자, 더크 페레붐, 갤런 스트로슨 |
 | <strong>자유의지론 (리버테리어니즘)</strong><br/>(Libertarianism) | 불가능 (양립불가능) | 있음 | 있음 | 비결정론적 '달리 행위할 가능성' 및 궁극적 기원 | 로더릭 치점, 로버트 케인, 티머시 오코너 |
 | <strong>고전적 양립가능론</strong><br/>(Classical Compatibilism) | 가능 (양립가능) | 있음 | 있음 | 물리적 구속이나 협박 같은 '외적 강제의 부재'와 욕구에 따른 행위 | 토머스 홉스, 존 로크, 데이비드 흄 |
-| <strong>현대적 양립가능론 / 반양립가능론</strong><br/>(Contemporary / Semicompatibilism) | 가능 (양립가능) | 있음 | 있음 (실제 인과 계열에 의존) | 1차 욕구와 2차 의지의 조화(프랑크푸르트), 적절한 이유 반응성(피셔) | 해리 프랑크푸르트, P.F. 스트로슨, 존 마틴 피셔, 대니얼 데닛 |
+| <strong>현대적 양립론</strong> | 가능 (양립가능) | 있음 | 있음 (실제 인과 계열에 의존) | 1차 욕구와 2차 의지의 조화(프랑크푸르트), 적절한 이유 반응성(피셔) | 해리 프랑크푸르트, P.F. 스트로슨, 존 마틴 피셔, 대니얼 데닛 |
+
+용어상 주의: 피셔의 <strong>준양립론(semicompatibilism)</strong>은 도덕적 책임이 결정론과 양립할 수 있다는 더 제한적인 주장이다. 이 주장은 다른 방식으로 행동할 능력, 또는 그런 의미의 자유의지까지 결정론과 양립한다고 전제하지 않는다. 따라서 준양립론만으로 표의 ‘자유의지가 존재하는가?’ 항목의 답이 정해지지는 않는다. Stanford Encyclopedia of Philosophy의 <a href="https://plato.stanford.edu/entries/compatibilism/">양립론 항목</a>을 참조한다.
 
 강한 결정론과 강한 비양립론은 구별해야 한다. 강한 결정론자는 결정론이 실제로 참이며 자유의지와 양립할 수 없다고 본다. 강한 비양립론자는 결정론이 참이든 거짓이든 관련된 자유의지나 궁극적 책임이 성립하지 않는다고 본다. 두 견해는 관련되고 겹칠 수 있지만 같은 말은 아니다. ([비양립론 논증](https://plato.stanford.edu/entries/incompatibilism-arguments/) 및 [양립론](https://plato.stanford.edu/entries/compatibilism/)에 관한 Stanford Encyclopedia 항목 참조.)
 

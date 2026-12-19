@@ -35,7 +35,8 @@
     "Section 4 ko follow-up completed: classical conditional analysis and coercion objections, Locke/Hume framing, PAP, Black/Jones questions, Dilemma Defense horns, blockage/buffer cases, Pereboom Tax Evasion, and Fischer semicompatibilism compared with Japanese.",
     "Section 4 pt follow-up completed: classical conditional analysis and coercion objections, Locke/Hume framing, PAP, Black/Jones questions, Dilemma Defense horns, blockage/buffer cases, Pereboom Tax Evasion, and Fischer semicompatibilism compared with Japanese.",
     "Section 4 ru follow-up completed: classical conditional analysis and coercion objections, Locke/Hume framing, PAP, Black/Jones questions, Dilemma Defense horns, blockage/buffer cases, Pereboom Tax Evasion, and Fischer semicompatibilism compared with Japanese.",
-    "Section 4 detailed comparison completed across all 12 translations and Japanese: classical compatibilism/conditional-analysis objections, PAP history, Black/Jones actual and counterfactual sequences and responsibility questions, Dilemma Defense horns, blockage/buffer responses, Pereboom Tax Evasion, and semicompatibilism. Sitewide/article-wide completion remains pending."
+    "Section 4 detailed comparison completed across all 12 translations and Japanese: classical compatibilism/conditional-analysis objections, PAP history, Black/Jones actual and counterfactual sequences and responsibility questions, Dilemma Defense horns, blockage/buffer responses, Pereboom Tax Evasion, and semicompatibilism. Sitewide/article-wide completion remains pending.",
+    "Section 1 classification-table follow-up across Japanese and all 12 translations: relabeled the conflated “contemporary / semi-compatibilism” row as contemporary compatibilism; added a language-specific note that Fischer semicompatibilism concerns moral-responsibility compatibility with determinism and does not itself entail free-will/alternative-possibilities compatibility. Checked against SEP Compatibilism and verified all 13 rendered article pages and links in a Hugo 0.139 isolated slice build."
   ],
   "pending": [
     "Complete line-by-line meaning and terminology review of the remaining portions of sections 1–3 and 5–6 across all editions; audit all remaining equations, diagrams, and links.",
@@ -49,62 +50,108 @@
     "The isolated Hugo builds cover article slices only. Full-site integration, browser visual/accessibility inspection, deployment, and post-publication verification remain pending.",
     "Some Section 4 arguments, examples, equations, links, and diagrams beyond the listed follow-up scope remain unaudited; no native-speaker or subject-matter-expert sign-off has been obtained."
   ],
-  "sourceHash": "3d2b547ae53d502cd64aa27e0098184a4cf4ab53ffb825b4f99a7f096656bdfc",
+  "sourceHash": "a02d9247133559474b5f5dae6ce73efd5022c4177dac6e86f8d2b32af0edbea5",
   "translationHashes": {
-    "index.ar.md": "62afcfe0f12362d0917ff69a70b45591c1b3b3306877170ef9f357a8896e6845",
-    "index.de.md": "9f08bd34c41a7b41dea36b8d4a2c293b9a6f9786d465f1baa56bac359638a368",
-    "index.en.md": "d47765a1bc8986fa6f46ac42c6264f9eb778355a489dfa6d31671e788542ab4a",
-    "index.es.md": "04313e0e3a500b09c9aed074edba55edfbdfbfb3364ae29ac2a53b36b97173fd",
-    "index.fr.md": "7a49eccce94fbb83a7f63f1d3465ca3d6995a27d2966f1b46f4f26123db3bdbd",
-    "index.hi.md": "9b8d4f4863ed66d5443093045b92f05d2554edde2092b1d30b3a9089c9ada133",
-    "index.id.md": "64ef141823c323d582a2b06627a70fb40e0299758a21b5261aaf8bda6fdae27d",
-    "index.ko.md": "b7a7b585ce4d4fdb5476d525710a4fba9532ddf6cf870e5d953cd2f9e10e2c83",
-    "index.pt.md": "580dee9cd9a27d6dacff4534096b3ff5483f1bbd9bb04098ae7a1e6e77055be6",
-    "index.ru.md": "b208f5a14e80d0a819f6447c8629247a8d584941b64d3cda16e0ebcf7504cde7",
-    "index.zh-cn.md": "414c5f318bd8f179f6357ef587645446703fa71596bf0db5e236df123bfc5050",
-    "index.zh-tw.md": "27b541f7e84f8fdd2b696fc72032e5893a0b2b954fb3da321a21dd8cc2c457f9"
+    "index.ar.md": "cbec95a21a4438d3d1c486d59eceff24f9f3380b0daac62f81961456a6d3fffa",
+    "index.de.md": "ec89f6fb25f48dafbb567ed6b02820cff235b0d3ec95fcde0922c9b8ca527d98",
+    "index.en.md": "72718422dbb14a2569ce6359371381a2d7ebaf7c8bd194c702f7c944bfa119a7",
+    "index.es.md": "04553fccb55f8926128540b9ec9040e2eb3e8c1f8314fc46f65acf0d805346df",
+    "index.fr.md": "43ff89c43b9386f99567e1ece9eb6918173c413a0cb01fcab31f64f5a6ca1ffd",
+    "index.hi.md": "d94bde03fda366d5a1a4b6574929e6c3b8b36499d17b58f91aeeb2a4277ae222",
+    "index.id.md": "852b1a52c6e859a9ba0e22aaae5deccfe41634b0689f733fc13f2e20e2e1ea70",
+    "index.ko.md": "cb4423dce6df4b2f820787c645cafe6719ebc8f173de2495e3c500d428ebf8d5",
+    "index.pt.md": "f98b9d69d8ad1bfb7f355ab1c7b82053bdc8685e1e864371eeb904ccbc14643b",
+    "index.ru.md": "41582b30cc5f400a8524f5170bfc087a7eb79e111cd2a2d37eeb4522c8ca3049",
+    "index.zh-cn.md": "7ee9ac6f78124695169b85a683c9a876384408a50e9263917a1d9c3c1edc9f3d",
+    "index.zh-tw.md": "8da028b5ee80b99bf907869a9c9662214d3f45d746283c815cc1515d099b2098"
   },
   "buildVerification": {
     "date": "2026-12-19",
-    "command": "hugo --contentDir .review-build-freewill-fourlanguages-section4-20261219/content --destination .review-build-freewill-fourlanguages-section4-20261219/public --cleanDestinationDir --minify",
+    "command": "hugo --contentDir .review-build-freewill-section1-table-20261219/content --destination .review-build-freewill-section1-table-20261219/public --cleanDestinationDir --minify",
     "exitCode": 0,
     "generatedLocalizedArticlePages": 13,
     "renderedLocaleChecks": {
-      "de": [
-        "conditional analysis and coercion objections",
-        "PAP and Black/Jones questions",
-        "Dilemma Defense and both horns",
-        "Pereboom Tax Evasion",
-        "regulative/guidance control",
-        "SEP Compatibilism URL"
-      ],
-      "ko": [
-        "conditional analysis and coercion objections",
-        "PAP and Black/Jones questions",
-        "Dilemma Defense and both horns",
-        "Pereboom Tax Evasion",
-        "regulative/guidance control",
-        "SEP Compatibilism URL"
-      ],
-      "pt": [
-        "conditional analysis and coercion objections",
-        "PAP and Black/Jones questions",
-        "Dilemma Defense and both horns",
-        "Pereboom Tax Evasion",
-        "regulative/guidance control",
-        "SEP Compatibilism URL"
-      ],
-      "ru": [
-        "conditional analysis and coercion objections",
-        "PAP and Black/Jones questions",
-        "Dilemma Defense and both horns",
-        "Pereboom Tax Evasion",
-        "regulative/guidance control",
-        "SEP Compatibilism URL"
-      ]
+      "ja": {
+        "noteMarker": "用語上の注意",
+        "tableLabel": "Contemporary Compatibilism",
+        "sepCompatibilismUrl": "https://plato.stanford.edu/entries/compatibilism/",
+        "passed": true
+      },
+      "en": {
+        "noteMarker": "Terminology note",
+        "tableLabel": "Contemporary Compatibilism",
+        "sepCompatibilismUrl": "https://plato.stanford.edu/entries/compatibilism/",
+        "passed": true
+      },
+      "ar": {
+        "noteMarker": "تنبيه اصطلاحي",
+        "tableLabel": "التوافقية المعاصرة",
+        "sepCompatibilismUrl": "https://plato.stanford.edu/entries/compatibilism/",
+        "passed": true
+      },
+      "de": {
+        "noteMarker": "Begrifflicher Hinweis",
+        "tableLabel": "Zeitgenössischer Kompatibilismus",
+        "sepCompatibilismUrl": "https://plato.stanford.edu/entries/compatibilism/",
+        "passed": true
+      },
+      "es": {
+        "noteMarker": "Nota terminológica",
+        "tableLabel": "Compatibilismo contemporáneo",
+        "sepCompatibilismUrl": "https://plato.stanford.edu/entries/compatibilism/",
+        "passed": true
+      },
+      "fr": {
+        "noteMarker": "Précision terminologique",
+        "tableLabel": "Compatibilisme contemporain",
+        "sepCompatibilismUrl": "https://plato.stanford.edu/entries/compatibilism/",
+        "passed": true
+      },
+      "hi": {
+        "noteMarker": "पारिभाषिक स्पष्टता",
+        "tableLabel": "समकालीन संगततावाद",
+        "sepCompatibilismUrl": "https://plato.stanford.edu/entries/compatibilism/",
+        "passed": true
+      },
+      "id": {
+        "noteMarker": "Catatan istilah",
+        "tableLabel": "Kompatibilisme Kontemporer",
+        "sepCompatibilismUrl": "https://plato.stanford.edu/entries/compatibilism/",
+        "passed": true
+      },
+      "ko": {
+        "noteMarker": "용어상 주의",
+        "tableLabel": "현대적 양립론",
+        "sepCompatibilismUrl": "https://plato.stanford.edu/entries/compatibilism/",
+        "passed": true
+      },
+      "pt": {
+        "noteMarker": "Nota terminológica",
+        "tableLabel": "Compatibilismo contemporâneo",
+        "sepCompatibilismUrl": "https://plato.stanford.edu/entries/compatibilism/",
+        "passed": true
+      },
+      "ru": {
+        "noteMarker": "Терминологическое уточнение",
+        "tableLabel": "Современный компатибилизм",
+        "sepCompatibilismUrl": "https://plato.stanford.edu/entries/compatibilism/",
+        "passed": true
+      },
+      "zh-cn": {
+        "noteMarker": "术语说明",
+        "tableLabel": "当代相容论",
+        "sepCompatibilismUrl": "https://plato.stanford.edu/entries/compatibilism/",
+        "passed": true
+      },
+      "zh-tw": {
+        "noteMarker": "術語說明",
+        "tableLabel": "當代相容論",
+        "sepCompatibilismUrl": "https://plato.stanford.edu/entries/compatibilism/",
+        "passed": true
+      }
     },
     "warnings": [
-      "Isolated content slice omits search/archive/JSON-home layouts; existing Portuguese theme translation warnings remain.",
+      "Isolated article-slice build omits search/archive/JSON-home layouts; existing Portuguese theme translation warnings remain.",
       "No browser visual/accessibility, full-site integration, publication, or post-publication checks."
     ]
   }

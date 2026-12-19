@@ -70,7 +70,9 @@ flowchart TD
 | <strong>非両立論的自由意志懐疑論</strong><br/>(Hard Incompatibilism) | いいえ（非両立） | いいえ | いいえ（応報的処罰は不当） | 不決定性だけでは自由意志や究極的責任に必要な統制が得られないとする。自己原因性はこの立場を支える議論の一つであり、定義そのものではない。 | スピノザ、ドルバック、ダーク・ペレブーム、ガレン・ストローソン |
 | <strong>リバタリアニズム（自由意志論）</strong><br/>(Libertarianism) | いいえ（非両立） | はい | はい | 非決定論的な「他行為可能性」および行為者による究極的起源 | ロデリック・チザム、ロバート・ケイン、ティモシー・オコナー |
 | <strong>古典的両立論（ソフト決定論）</strong><br/>(Classical Compatibilism) | はい（両立） | はい | はい | 物理的拘束や脅迫などの「外的強制の不在」と欲求に従う行為 | トマス・ホッブズ、ジョン・ロック、デイヴィッド・ヒューム |
-| <strong>現代的両立論 / 半両立論</strong><br/>(Contemporary / Semi-Compatibilism) | はい（両立） | はい | はい（現実の因果系列に依存） | 二階の意志との統合（フランクファート）、理由への適度な応答性（フィッシャー） | ハリー・フランクファート、P.F.ストローソン、ジョン・マーティン・フィッシャー、ダニエル・デネット |
+| <strong>現代的両立論</strong> | はい（両立） | はい | はい（現実の因果系列に依存） | 二階の意志との統合（フランクファート）、理由への適度な応答性（フィッシャー） | ハリー・フランクファート、P.F.ストローソン、ジョン・マーティン・フィッシャー、ダニエル・デネット |
+
+用語上の注意：フィッシャーの<strong>半両立論（Semicompatibilism）</strong>は、道徳的責任が決定論と両立しうるという限定的な主張であり、「他の行為をする能力」や、その意味での自由意志まで決定論と両立すると主張するものではない。したがって、表の「自由意志は存在するか」の欄を半両立論そのものの結論とみなすことはできない（[Stanford Encyclopedia of Philosophy「Compatibilism」](https://plato.stanford.edu/entries/compatibilism/)）。
 
 ハード決定論とハード非両立論は区別が必要である。ハード決定論は、決定論が現実に真であり自由意志と両立しないとする。ハード非両立論は、決定論が真でも偽でも、関連する自由意志や究極的責任を否定する。両者は重なりうるが同義ではない（[Stanford Encyclopedia of Philosophy「Arguments for Incompatibilism」](https://plato.stanford.edu/entries/incompatibilism-arguments/)、[「Compatibilism」](https://plato.stanford.edu/entries/compatibilism/)）。
 

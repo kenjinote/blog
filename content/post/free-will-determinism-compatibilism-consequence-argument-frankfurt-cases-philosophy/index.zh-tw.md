@@ -60,7 +60,9 @@ flowchart TD
 | <strong>不相容論式自由意志懷疑論</strong><br/>(Hard Incompatibilism) | 否（不相容） | 否 | 否（報應性懲罰不公正） | 認為非決定論本身不足以提供自由意志或終極責任所需的控制；自我起因只是支持該立場的一種論證，並非其定義。 | 史賓諾莎、德克·佩雷布姆、蓋倫·史特勞森 |
 | <strong>自由意志主義</strong><br/>(Libertarianism) | 否（不相容） | 是 | 是 | 非決定論的「採取其他行動的可能性」及終極起源 | 羅德里克·奇澤姆、羅伯特·凱恩、蒂莫西·奧康納 |
 | <strong>古典相容論（溫和決定論）</strong><br/>(Classical Compatibilism) | 是（相容） | 是 | 是 | 不存在鎖鏈或威脅等「外部強制」，按自身慾望行動 | 湯瑪斯·霍布斯、約翰·洛克、大衛·休謨 |
-| <strong>當代相容論 / 半相容論</strong><br/>(Contemporary / Semicompatibilism) | 是（相容） | 是 | 是（取決於現實因果序列） | 一階慾望與二階志願的契合（法蘭克福）、適度理由響應性（費雪） | 哈里·法蘭克福、P.F.史特勞森、約翰·馬丁·費雪、丹尼爾·丹尼特 |
+| <strong>當代相容論</strong> | 是（相容） | 是 | 是（取決於現實因果序列） | 一階慾望與二階志願的契合（法蘭克福）、適度理由響應性（費雪） | 哈里·法蘭克福、P.F.史特勞森、約翰·馬丁·費雪、丹尼爾·丹尼特 |
+
+術語說明：費雪的<strong>半相容論（semicompatibilism）</strong>是一個範圍較窄的主張：道德責任可以與決定論相容。它並不要求「採取其他行動的能力」——或該意義下的自由意志——也與決定論相容，因此半相容論本身不能直接回答表中「自由意志是否存在？」這一欄。參見 Stanford Encyclopedia of Philosophy 的<a href="https://plato.stanford.edu/entries/compatibilism/">相容論詞條</a>。
 
 需要區分強決定論與強不相容論：強決定論者接受決定論為真，並認為它與自由意志不相容；強不相容論者則認為，無論決定論為真或為假，相關的自由意志或終極責任都不成立。兩者相關且有所重疊，但並非同義詞。（參見 Stanford Encyclopedia 關於[不相容論論證](https://plato.stanford.edu/entries/incompatibilism-arguments/)與[相容論](https://plato.stanford.edu/entries/compatibilism/)的條目。）
 
