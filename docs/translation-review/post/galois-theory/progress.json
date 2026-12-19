@@ -1,20 +1,20 @@
 {
   "version": 1,
   "article": "post/galois-theory",
-  "updatedAt": "2026-12-18",
+  "updatedAt": "2026-12-19",
   "reviewer": "Codex (AI)",
   "status": "partial_review_incomplete_scope",
   "source": {
     "file": "post/galois-theory/index.md",
-    "hash": "c65fafd304ef5ff7d10df59e1a871d6aa059df5da5750526f3ce3b913d8a0bb9",
+    "hash": "87807b4f5d85b1ff59dc7b5616a863a69b0a9e6faca94aed55155571cfdb16a5",
     "editions": 1
   },
   "translations": {
     "post/galois-theory/index.ar.md": {
-      "reviewedAt": "2026-12-18",
+      "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
-      "sourceHash": "c65fafd304ef5ff7d10df59e1a871d6aa059df5da5750526f3ce3b913d8a0bb9",
-      "translationHash": "412c41d6a901e0751e228ca582767ed4dece61d2a27169ed2b22880b23f92b49",
+      "sourceHash": "87807b4f5d85b1ff59dc7b5616a863a69b0a9e6faca94aed55155571cfdb16a5",
+      "translationHash": "e5dc1c04cad4c293bfb0bf88d1ac4d3dc5eeeb03ca00dba23e9d2c0fad197aa0",
       "status": "scope_incomplete",
       "checks": {
         "meaning": "targeted_checked",
@@ -25,10 +25,10 @@
       }
     },
     "post/galois-theory/index.de.md": {
-      "reviewedAt": "2026-12-18",
+      "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
-      "sourceHash": "c65fafd304ef5ff7d10df59e1a871d6aa059df5da5750526f3ce3b913d8a0bb9",
-      "translationHash": "51775ccc9fe0c050ce24bca37898e0bcfb60a40bb460d583e4ed41c70fd47964",
+      "sourceHash": "87807b4f5d85b1ff59dc7b5616a863a69b0a9e6faca94aed55155571cfdb16a5",
+      "translationHash": "fd48700dd32bd39c7ef3ad08bd0e9b8f68913dcbb1edd111ca0edda6e182da63",
       "status": "scope_incomplete",
       "checks": {
         "meaning": "targeted_checked",
@@ -39,10 +39,10 @@
       }
     },
     "post/galois-theory/index.en.md": {
-      "reviewedAt": "2026-12-18",
+      "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
-      "sourceHash": "c65fafd304ef5ff7d10df59e1a871d6aa059df5da5750526f3ce3b913d8a0bb9",
-      "translationHash": "1cb6d45e92e89fc5e737e37357b04e9eae9da322f5a0543493faf43ca3ce7747",
+      "sourceHash": "87807b4f5d85b1ff59dc7b5616a863a69b0a9e6faca94aed55155571cfdb16a5",
+      "translationHash": "b41ff5f31f34da6bf440cd3eb356adfa483485b6be539ce5b99024b433b53dd6",
       "status": "scope_incomplete",
       "checks": {
         "meaning": "targeted_checked",
@@ -53,10 +53,10 @@
       }
     },
     "post/galois-theory/index.fr.md": {
-      "reviewedAt": "2026-12-18",
+      "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
-      "sourceHash": "c65fafd304ef5ff7d10df59e1a871d6aa059df5da5750526f3ce3b913d8a0bb9",
-      "translationHash": "54403fe2dca0464142777595e07065e7bb9286d4f15416f0ba6906bc8aff9c5b",
+      "sourceHash": "87807b4f5d85b1ff59dc7b5616a863a69b0a9e6faca94aed55155571cfdb16a5",
+      "translationHash": "e14f518a211aa4e3829573794f3640c52448b3e8e9b08c524bcd265cf412aa45",
       "status": "scope_incomplete",
       "checks": {
         "meaning": "targeted_checked",
@@ -67,10 +67,10 @@
       }
     },
     "post/galois-theory/index.hi.md": {
-      "reviewedAt": "2026-12-18",
+      "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
-      "sourceHash": "c65fafd304ef5ff7d10df59e1a871d6aa059df5da5750526f3ce3b913d8a0bb9",
-      "translationHash": "9db68608e58095f23a2f95552af7c0a6331a7c69ac48a5d3d55f40ee79e90af4",
+      "sourceHash": "87807b4f5d85b1ff59dc7b5616a863a69b0a9e6faca94aed55155571cfdb16a5",
+      "translationHash": "332e4e9cd2fbdecd7254204cb14c5abe1d4f5052f873fb8665a46873b77d9ee3",
       "status": "scope_incomplete",
       "checks": {
         "meaning": "targeted_checked",
@@ -81,10 +81,10 @@
       }
     },
     "post/galois-theory/index.id.md": {
-      "reviewedAt": "2026-12-18",
+      "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
-      "sourceHash": "c65fafd304ef5ff7d10df59e1a871d6aa059df5da5750526f3ce3b913d8a0bb9",
-      "translationHash": "8aa27d38f8a580c07c461ebcd4ef6e47a9bdb52b79ffd48ef4fb02b8476b1558",
+      "sourceHash": "87807b4f5d85b1ff59dc7b5616a863a69b0a9e6faca94aed55155571cfdb16a5",
+      "translationHash": "ce9222267d651b6586e7aab3e5a74d7877367700554a1e225e7894afc2cd4a4b",
       "status": "scope_incomplete",
       "checks": {
         "meaning": "targeted_checked",
@@ -95,10 +95,10 @@
       }
     },
     "post/galois-theory/index.ko.md": {
-      "reviewedAt": "2026-12-18",
+      "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
-      "sourceHash": "c65fafd304ef5ff7d10df59e1a871d6aa059df5da5750526f3ce3b913d8a0bb9",
-      "translationHash": "56aa0cbed031941c75e8bf27bc6965fc418b63796699ded043cb9b255635dece",
+      "sourceHash": "87807b4f5d85b1ff59dc7b5616a863a69b0a9e6faca94aed55155571cfdb16a5",
+      "translationHash": "3d1597d79d99ae9c5d9a5151599f5a47b65a2cc1335ab7c42fd51ecb2feca829",
       "status": "scope_incomplete",
       "checks": {
         "meaning": "targeted_checked",
@@ -109,10 +109,10 @@
       }
     },
     "post/galois-theory/index.pt.md": {
-      "reviewedAt": "2026-12-18",
+      "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
-      "sourceHash": "c65fafd304ef5ff7d10df59e1a871d6aa059df5da5750526f3ce3b913d8a0bb9",
-      "translationHash": "2f55706eb233b4f68d719e0781a4bebda6a0dbc3218f2ac8f757844df4e24724",
+      "sourceHash": "87807b4f5d85b1ff59dc7b5616a863a69b0a9e6faca94aed55155571cfdb16a5",
+      "translationHash": "9f9e300ad521e3c1e5740800b489cd0d60f326b16d1574936c3d36379116219f",
       "status": "scope_incomplete",
       "checks": {
         "meaning": "targeted_checked",
@@ -123,10 +123,10 @@
       }
     },
     "post/galois-theory/index.zh-cn.md": {
-      "reviewedAt": "2026-12-18",
+      "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
-      "sourceHash": "c65fafd304ef5ff7d10df59e1a871d6aa059df5da5750526f3ce3b913d8a0bb9",
-      "translationHash": "f5864847e8fc1c2395d7b94fbc534e3500047d320b73c8ec91b7fb0f54b070cb",
+      "sourceHash": "87807b4f5d85b1ff59dc7b5616a863a69b0a9e6faca94aed55155571cfdb16a5",
+      "translationHash": "bddc87e047e64daeb7710ea95eb4552a620768bbfca69d6cae21c084b1d9edc0",
       "status": "scope_incomplete",
       "checks": {
         "meaning": "targeted_checked",
@@ -137,10 +137,10 @@
       }
     },
     "post/galois-theory/index.zh-tw.md": {
-      "reviewedAt": "2026-12-18",
+      "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
-      "sourceHash": "c65fafd304ef5ff7d10df59e1a871d6aa059df5da5750526f3ce3b913d8a0bb9",
-      "translationHash": "a6735c0813db793d721cd4b51098970e896cd4e2063da4dd40d7a9c37b7f8b00",
+      "sourceHash": "87807b4f5d85b1ff59dc7b5616a863a69b0a9e6faca94aed55155571cfdb16a5",
+      "translationHash": "e1f071a15fe57d12f42b5db6c032c6294c69990947fd85a99eec527fc6e65376",
       "status": "scope_incomplete",
       "checks": {
         "meaning": "targeted_checked",
@@ -151,10 +151,10 @@
       }
     },
     "post/galois-theory/index.ru.md": {
-      "reviewedAt": "2026-12-18",
+      "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
-      "sourceHash": "c65fafd304ef5ff7d10df59e1a871d6aa059df5da5750526f3ce3b913d8a0bb9",
-      "translationHash": "8546169ec53db203e57984c8c7a90c26893261d8fcd6b5d2316bbcebd695189f",
+      "sourceHash": "87807b4f5d85b1ff59dc7b5616a863a69b0a9e6faca94aed55155571cfdb16a5",
+      "translationHash": "3e79ba62f6d86bdcbf65ac714da3055d48427c9e703afb0b52477716bed248a9",
       "status": "scope_incomplete",
       "checks": {
         "meaning": "targeted_checked",
@@ -165,10 +165,10 @@
       }
     },
     "post/galois-theory/index.es.md": {
-      "reviewedAt": "2026-12-18",
+      "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
-      "sourceHash": "c65fafd304ef5ff7d10df59e1a871d6aa059df5da5750526f3ce3b913d8a0bb9",
-      "translationHash": "09dc14d56d1c1de761fefe53a5ab16ff9f7f8372be3d0678e5eaed26b8374cfb",
+      "sourceHash": "87807b4f5d85b1ff59dc7b5616a863a69b0a9e6faca94aed55155571cfdb16a5",
+      "translationHash": "7ab03c36f24757175dcde615f5db8c46af524bab368442453d95214fab759b33",
       "status": "scope_incomplete",
       "checks": {
         "meaning": "targeted_checked",
@@ -197,11 +197,13 @@
     "Russian edition corrected the quadratic-formula condition, solvable-group definition, finite Galois correspondence, general-versus-specific polynomial distinction, and finite-field application wording; the retained Russian Galois route was checked.",
     "Spanish edition corrected the quadratic-formula condition, solvable-group definition, finite Galois correspondence, general-versus-specific polynomial distinction, and finite-field application wording; principal Spanish routes were checked.",
     "Corrected the Galois-correspondence diagram in the Japanese source and all 12 translations so the extension field is E, the base field is K, and each field corresponds to its intended subgroup; all 13 generated pages preserve the same graph structure.",
-    "English prose was compared paragraph by paragraph across all 6 sections and 5 subsections; all eight unique English article links resolve to source files and generated routes. Two site-wide navigation links were outside the targeted build."
+    "English prose was compared paragraph by paragraph across all 6 sections and 5 subsections; all eight unique English article links resolve to source files and generated routes. Two site-wide navigation links were outside the targeted build.",
+    "2026-12-19: Rechecked section 4 in the Japanese source and all 12 translations against the MacTutor biography and the primary text of Galois's 29 May 1832 letter. Corrected the chronology of Academy submissions and assessments, removed unsupported certainty about the entrance-exam failures and duel motive, corrected the letter quotation context and death/publication chronology, and added citations. This is section-level progress only; all editions remain scope-incomplete."
   ],
   "integration": {
-    "status": "article_bundle_build_passed_full_site_build_stopped_resource_limit",
-    "fullSiteBuild": "Stopped after the Hugo process reached approximately 6.8 GB working set; global integration and deployed-page checks remain pending."
+    "status": "previous_article_bundle_build_stale_after_2026-12-19_edits",
+    "fullSiteBuild": "Stopped after the Hugo process reached approximately 6.8 GB working set; global integration and deployed-page checks remain pending.",
+    "articleBundleBuildAfterLatestEdits": "pending; previous generated HTML checks do not cover the latest content hashes"
   },
   "publication": {
     "status": "not_published",
@@ -222,7 +224,8 @@
     "Complete sentence-by-sentence Traditional Chinese comparison, verify remaining historical claims and mathematics, and obtain native Traditional Chinese proofreading.",
     "Complete sentence-by-sentence Russian comparison, verify remaining historical claims and mathematics, and obtain native Russian proofreading.",
     "Complete sentence-by-sentence comparison for all 12 translations, verify remaining historical claims and mathematics, and obtain native-language proofreading for each edition.",
-    "Render Mermaid diagrams in a browser and check diagram accessibility; only graph structure and generated HTML were verified."
+    "Render Mermaid diagrams in a browser and check diagram accessibility; only graph structure and generated HTML were verified.",
+    "Rerun the article-bundle build and verify generated pages after the 2026-12-19 section 4 edits; the previous generated-page evidence predates these edits."
   ],
   "remainingLanguages": []
 }
