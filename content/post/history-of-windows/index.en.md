@@ -98,7 +98,7 @@ Windows Vista introduced security changes such as User Account Control (UAC) and
 
 ### Windows 7 (2009)
 
-Windows 7 refined the architecture introduced with Vista and substantially improved performance. It also polished the taskbar and interface. Many users saw it as a fast, stable, and approachable successor to Windows XP. It became a standard in many businesses and enjoyed a long period of use.
+Windows 7 revised the taskbar and aspects of the user experience. Microsoft highlighted faster startup, resuming, and shutdown, along with improved power management. Microsoft reported that Windows 7 license sales exceeded 175 million by July 2010 and cited growing enterprise adoption in 2011.
 
 ## 6. Exploring touch interfaces: Windows 8 to Windows 10
 

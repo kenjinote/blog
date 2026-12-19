@@ -98,7 +98,7 @@ Windows Vista introdujo cambios de seguridad, como el Control de cuentas de usua
 
 ### Windows 7 (2009)
 
-Windows 7 refinó la arquitectura estrenada con Vista y mejoró mucho el rendimiento. También pulió la barra de tareas y la interfaz. Muchos usuarios lo consideraron un sucesor rápido, estable y sencillo de Windows XP. Numerosas empresas lo adoptaron como sistema estándar y lo mantuvieron durante años.
+Windows 7 revisó la barra de tareas y algunos aspectos de la experiencia de uso. Microsoft destacó la mejora de los tiempos de inicio, reanudación y apagado, así como de la gestión de energía. Según Microsoft, las licencias de Windows 7 vendidas superaron los 175 millones en julio de 2010, y en 2011 la empresa señaló avances en su adopción empresarial.
 
 ## 6. Exploración de la interfaz táctil: de Windows 8 a Windows 10
 

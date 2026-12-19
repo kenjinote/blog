@@ -98,7 +98,7 @@ Windows Vista sollte die Systemsicherheit unter anderem mit der Benutzerkontenst
 
 ### Windows 7 (2009)
 
-Windows 7 verfeinerte die mit Vista eingeführte Architektur und verbesserte die Leistung deutlich. Auch Taskleiste und Benutzeroberfläche wurden überarbeitet. Viele Nutzer sahen darin einen schnellen, stabilen und leicht bedienbaren Nachfolger von Windows XP. Zahlreiche Unternehmen machten Windows 7 zum Standard und setzten es lange ein.
+Windows 7 überarbeitete die Taskleiste und die Bedienung. Microsoft nannte schnellere Start-, Reaktivierungs- und Herunterfahrzeiten sowie ein verbessertes Energiemanagement als Schwerpunkte. Laut Microsoft waren bis Juli 2010 mehr als 175 Millionen Windows-7-Lizenzen verkauft; 2011 berichtete das Unternehmen zudem über Fortschritte bei der Einführung in Firmen.
 
 ## 6. Experimente mit Touch: von Windows 8 zu Windows 10
 

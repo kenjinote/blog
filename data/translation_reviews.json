@@ -32872,133 +32872,133 @@
       "source": "post/history-of-windows/index.md",
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
-      "sourceHash": "7d36fa9a255fad3bcd1c23b7db65d7a8a0a6ae58f4ee7b4f331cd62854e57fbb",
-      "translationHash": "1ed18e39df845c68c1b12d8d3fa8032eef1dba10bf10ca4602b3b0076c00d8bd",
+      "sourceHash": "87b5fb9d66a09606faa15952506071889a594879011b721e531434308857220e",
+      "translationHash": "b5e97a878ad714e103e801bca80e38c05331f6b51ff25d559305c06f3f654a0d",
       "reviewKind": "ai",
       "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/history-of-windows/review.json",
-      "evidenceHash": "16e97d620263c11b30a42bfde9b71655b19c4a6a8f22769323beafd3c523fbe8"
+      "evidenceHash": "e4a9b55384c7ce564ec3299c22df2647e212a45ce433c8ebad0e211ac0284a58"
     },
     "post/history-of-windows/index.es.md": {
       "source": "post/history-of-windows/index.md",
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
-      "sourceHash": "7d36fa9a255fad3bcd1c23b7db65d7a8a0a6ae58f4ee7b4f331cd62854e57fbb",
-      "translationHash": "a8561a9020856528e9621a23738017ee4d44e65999664e893292659f3fd721f0",
+      "sourceHash": "87b5fb9d66a09606faa15952506071889a594879011b721e531434308857220e",
+      "translationHash": "985a0a10176aa684471fb84ce30d6af8b7efe59f7ada232ea3368317a8eab8df",
       "reviewKind": "ai",
       "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/history-of-windows/review.json",
-      "evidenceHash": "22b15c0f9cda1bd415bbce2fef344bf4f6155d330570aa08320b866fe721c34b"
+      "evidenceHash": "70b43b3edf84a2410d6a7eb38ad6044413a78e12499f890962add6a4705ddd27"
     },
     "post/history-of-windows/index.fr.md": {
       "source": "post/history-of-windows/index.md",
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
-      "sourceHash": "7d36fa9a255fad3bcd1c23b7db65d7a8a0a6ae58f4ee7b4f331cd62854e57fbb",
-      "translationHash": "dc7c3a8477ea4c98702c18189b6b8b6a67c0c46a62dcc5a67ab76a02f3203d6f",
+      "sourceHash": "87b5fb9d66a09606faa15952506071889a594879011b721e531434308857220e",
+      "translationHash": "39db1e19a8bda6561d66d524285c013c123d583c4826be399345e6d94ca9d871",
       "reviewKind": "ai",
       "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/history-of-windows/review.json",
-      "evidenceHash": "a862787fb1b6fd1486c7edd9a67b92ccc8dac18bdaa1125eaa3c2fd7bdbc9712"
+      "evidenceHash": "6942469fd3001e5812eb77a1153279746148a79467e74c10ba91d3aed528120e"
     },
     "post/history-of-windows/index.de.md": {
       "source": "post/history-of-windows/index.md",
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
-      "sourceHash": "7d36fa9a255fad3bcd1c23b7db65d7a8a0a6ae58f4ee7b4f331cd62854e57fbb",
-      "translationHash": "ae577d3667ed4966bc7cf0fe19797c9206960df61d4fbf94d52a2a077caff52e",
+      "sourceHash": "87b5fb9d66a09606faa15952506071889a594879011b721e531434308857220e",
+      "translationHash": "7ea7665ae90bec83d7fa86b5c67c4f6ad773b7620ebc6f7868cf618f507f88a7",
       "reviewKind": "ai",
       "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/history-of-windows/review.json",
-      "evidenceHash": "52e5576be1f21b45fe62e52e2f8b947a7fc2bcc83fcaa04fac22eb81ca5ce3b2"
+      "evidenceHash": "712c4573d6148c1335fa0ff307643c38eb16361756e437881e1f285962e7914a"
     },
     "post/history-of-windows/index.pt.md": {
       "source": "post/history-of-windows/index.md",
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
-      "sourceHash": "7d36fa9a255fad3bcd1c23b7db65d7a8a0a6ae58f4ee7b4f331cd62854e57fbb",
-      "translationHash": "3de8e94fd3f96cff206ac1e67f7ec73295c5b7455562ff90eefec0ab03ee945b",
+      "sourceHash": "87b5fb9d66a09606faa15952506071889a594879011b721e531434308857220e",
+      "translationHash": "2ffb6da9a7577cc3009169ec608c73f977a68e7a6d7cbd41da35cf1a452056b6",
       "reviewKind": "ai",
       "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/history-of-windows/review.json",
-      "evidenceHash": "6967c37e5d94640e007a995c6d8a472968c49de8db13442eea71b9aa07a7a931"
+      "evidenceHash": "b90eb48e7098b5b1115603ac8967a73ac2aea428cf0637b5c3bc60f736590b7f"
     },
     "post/history-of-windows/index.ru.md": {
       "source": "post/history-of-windows/index.md",
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
-      "sourceHash": "7d36fa9a255fad3bcd1c23b7db65d7a8a0a6ae58f4ee7b4f331cd62854e57fbb",
-      "translationHash": "3c43294e72f222cb2784bacdde0d7388ea2a59346f403f19a3498b926714a879",
+      "sourceHash": "87b5fb9d66a09606faa15952506071889a594879011b721e531434308857220e",
+      "translationHash": "4d6c38f1c4a311d7940dffcac0564ce9ff07d8afbdba1f736adda2fa3d4b02c7",
       "reviewKind": "ai",
       "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/history-of-windows/review.json",
-      "evidenceHash": "5581547ab4e54d77a4296a53e407fa35447071736ffdfd0c50c57b642c46f20f"
+      "evidenceHash": "15dd56b4a58f8666bfd0c680591119d6bf8406d63708e5a33a252b710ae929f2"
     },
     "post/history-of-windows/index.id.md": {
       "source": "post/history-of-windows/index.md",
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
-      "sourceHash": "7d36fa9a255fad3bcd1c23b7db65d7a8a0a6ae58f4ee7b4f331cd62854e57fbb",
-      "translationHash": "f27a4591aa9c27496779aac961b17faaa64a88909c52646777ca80ffd5b2abcf",
+      "sourceHash": "87b5fb9d66a09606faa15952506071889a594879011b721e531434308857220e",
+      "translationHash": "63dfdaa604b64e8f2e6ac81854c2ce557d407583c38992ed6dfa0c6ac20c3723",
       "reviewKind": "ai",
       "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/history-of-windows/review.json",
-      "evidenceHash": "af4744782ea6a7228f2a637e125a4161ad937b655292821dce6ecbfbe3d7f9ff"
+      "evidenceHash": "4567d4a7dad029cd0f6ceba099973b52c18bc1926c23f8fc1eeef76b2a7f8f80"
     },
     "post/history-of-windows/index.hi.md": {
       "source": "post/history-of-windows/index.md",
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
-      "sourceHash": "7d36fa9a255fad3bcd1c23b7db65d7a8a0a6ae58f4ee7b4f331cd62854e57fbb",
-      "translationHash": "caaabbccbb7111af1669311e9cf63716039c60b99a100fbad49f94b0d95f3be3",
+      "sourceHash": "87b5fb9d66a09606faa15952506071889a594879011b721e531434308857220e",
+      "translationHash": "da7b093f614c06867498f7d24930efc4985fb6290b11c7e70063d5c4bbc7f0f6",
       "reviewKind": "ai",
       "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/history-of-windows/review.json",
-      "evidenceHash": "bd65c9d7c48d96e80d32e581ed4b45680a4fc54f0bc900ba133925c6ead77d80"
+      "evidenceHash": "9dcdd1080fb543095b281df0a65c651cfc940c8459acbfb2240d9a4d9806158a"
     },
     "post/history-of-windows/index.ar.md": {
       "source": "post/history-of-windows/index.md",
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
-      "sourceHash": "7d36fa9a255fad3bcd1c23b7db65d7a8a0a6ae58f4ee7b4f331cd62854e57fbb",
-      "translationHash": "01dfdf7a7bfa1dee942398dcf3380efb524a0504d2c655fdedeead7d91c6bfd5",
+      "sourceHash": "87b5fb9d66a09606faa15952506071889a594879011b721e531434308857220e",
+      "translationHash": "38f85a993d507218077f444a5f93b3e5ba5d47da9e8db4258d11e4889d0a8949",
       "reviewKind": "ai",
       "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/history-of-windows/review.json",
-      "evidenceHash": "009ae4e809301b5e660cf0ee1c6eba2dc9fedfe069d59348376b16aa60b58c37"
+      "evidenceHash": "633cb918a4a6e71da40e8a29cf1d44c9f037a909e2b59ee9871a7999c19c4964"
     },
     "post/history-of-windows/index.ko.md": {
       "source": "post/history-of-windows/index.md",
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
-      "sourceHash": "7d36fa9a255fad3bcd1c23b7db65d7a8a0a6ae58f4ee7b4f331cd62854e57fbb",
-      "translationHash": "e794897ecd3ebe58b0ad308a06cfd5019f73951d3dcdb7988d1f7523a9f06eb3",
+      "sourceHash": "87b5fb9d66a09606faa15952506071889a594879011b721e531434308857220e",
+      "translationHash": "fca4ab40d01a64c315456a96fbe204a9dcaf424507af7b27fce4ac2a210da819",
       "reviewKind": "ai",
       "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/history-of-windows/review.json",
-      "evidenceHash": "f6008bf5e07f6d6e1ac4469667a8863ed56b8f9d22644b230bcb9cb99f73d1ad"
+      "evidenceHash": "4f1e0ec96b78a96e35f0b9147caa7b4159a55379de6c21078007646ef810e552"
     },
     "post/history-of-windows/index.zh-cn.md": {
       "source": "post/history-of-windows/index.md",
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
-      "sourceHash": "7d36fa9a255fad3bcd1c23b7db65d7a8a0a6ae58f4ee7b4f331cd62854e57fbb",
-      "translationHash": "79435e409c7839c622c491ff60f6f33ed27d0be650019efc5e191ae3da8fecee",
+      "sourceHash": "87b5fb9d66a09606faa15952506071889a594879011b721e531434308857220e",
+      "translationHash": "b4f1ff4720129e32e963e5d548450df8f075d2d9e678ce4f32ed934e231fb22e",
       "reviewKind": "ai",
       "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/history-of-windows/review.json",
-      "evidenceHash": "e68659915577af473cf25812cd2e15569b439123b9af9b71e14da5e1a4518bf5"
+      "evidenceHash": "0c59304bc8a45ee709d53017454bc2c5f1b638df02a12a26c45db1c0811d32dd"
     },
     "post/history-of-windows/index.zh-tw.md": {
       "source": "post/history-of-windows/index.md",
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
-      "sourceHash": "7d36fa9a255fad3bcd1c23b7db65d7a8a0a6ae58f4ee7b4f331cd62854e57fbb",
-      "translationHash": "9e81c5017e54e20bd08202c08adba751f38692edc0270a86c24b78ed5f3f66a9",
+      "sourceHash": "87b5fb9d66a09606faa15952506071889a594879011b721e531434308857220e",
+      "translationHash": "2c0816c6da447094b733a3c7535357652d11f4148a208e8ed9f6907b74d93202",
       "reviewKind": "ai",
       "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/history-of-windows/review.json",
-      "evidenceHash": "0d1d8127ee58252cd4085103ed15ee50ee0fd96d4b910a3e5dc6c02887a5bfe9"
+      "evidenceHash": "511cbbd88850130c336ca1d2701b7847bf1e493929fe54df5289bcdf7128e9ba"
     },
     "post/history-of-nvidia/index.en.md": {
       "source": "post/history-of-nvidia/index.md",

@@ -98,7 +98,7 @@ Windows Vista memperkenalkan perubahan keamanan seperti Kontrol Akun Pengguna (U
 
 ### Windows 7 (2009)
 
-Windows 7 menyempurnakan arsitektur Vista dan meningkatkan kinerja secara signifikan. Taskbar serta antarmukanya juga diperbaiki. Banyak pengguna menganggapnya penerus Windows XP yang cepat, stabil, dan mudah digunakan. Banyak perusahaan menjadikannya sistem standar dan menggunakannya dalam waktu lama.
+Windows 7 mengubah bilah tugas dan beberapa aspek pengalaman penggunaan. Microsoft menyoroti waktu mulai, melanjutkan, dan mematikan yang lebih cepat serta pengelolaan daya yang lebih baik. Menurut Microsoft, penjualan lisensi Windows 7 melampaui 175 juta pada Juli 2010; pada 2011 perusahaan juga melaporkan peningkatan adopsi di kalangan perusahaan.
 
 ## 6. Eksperimen antarmuka sentuh: dari Windows 8 ke Windows 10
 
