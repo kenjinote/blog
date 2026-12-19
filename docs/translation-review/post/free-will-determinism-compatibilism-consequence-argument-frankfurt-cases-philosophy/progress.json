@@ -36,7 +36,8 @@
     "Section 4 pt follow-up completed: classical conditional analysis and coercion objections, Locke/Hume framing, PAP, Black/Jones questions, Dilemma Defense horns, blockage/buffer cases, Pereboom Tax Evasion, and Fischer semicompatibilism compared with Japanese.",
     "Section 4 ru follow-up completed: classical conditional analysis and coercion objections, Locke/Hume framing, PAP, Black/Jones questions, Dilemma Defense horns, blockage/buffer cases, Pereboom Tax Evasion, and Fischer semicompatibilism compared with Japanese.",
     "Section 4 detailed comparison completed across all 12 translations and Japanese: classical compatibilism/conditional-analysis objections, PAP history, Black/Jones actual and counterfactual sequences and responsibility questions, Dilemma Defense horns, blockage/buffer responses, Pereboom Tax Evasion, and semicompatibilism. Sitewide/article-wide completion remains pending.",
-    "Section 1 classification-table follow-up across Japanese and all 12 translations: relabeled the conflated “contemporary / semi-compatibilism” row as contemporary compatibilism; added a language-specific note that Fischer semicompatibilism concerns moral-responsibility compatibility with determinism and does not itself entail free-will/alternative-possibilities compatibility. Checked against SEP Compatibilism and verified all 13 rendered article pages and links in a Hugo 0.139 isolated slice build."
+    "Section 1 classification-table follow-up across Japanese and all 12 translations: relabeled the conflated “contemporary / semi-compatibilism” row as contemporary compatibilism; added a language-specific note that Fischer semicompatibilism concerns moral-responsibility compatibility with determinism and does not itself entail free-will/alternative-possibilities compatibility. Checked against SEP Compatibilism and verified all 13 rendered article pages and links in a Hugo 0.139 isolated slice build.",
+    "Section 1 Korean follow-up: removed the stray Japanese “における” from the modal-definition sentence and checked the corrected P₀ description in the rendered page."
   ],
   "pending": [
     "Complete line-by-line meaning and terminology review of the remaining portions of sections 1–3 and 5–6 across all editions; audit all remaining equations, diagrams, and links.",
@@ -59,7 +60,7 @@
     "index.fr.md": "43ff89c43b9386f99567e1ece9eb6918173c413a0cb01fcab31f64f5a6ca1ffd",
     "index.hi.md": "d94bde03fda366d5a1a4b6574929e6c3b8b36499d17b58f91aeeb2a4277ae222",
     "index.id.md": "852b1a52c6e859a9ba0e22aaae5deccfe41634b0689f733fc13f2e20e2e1ea70",
-    "index.ko.md": "cb4423dce6df4b2f820787c645cafe6719ebc8f173de2495e3c500d428ebf8d5",
+    "index.ko.md": "6cfaa09099f8a806d6aacd317ce7f29e653f79b3699260726ec4f553208d1443",
     "index.pt.md": "f98b9d69d8ad1bfb7f355ab1c7b82053bdc8685e1e864371eeb904ccbc14643b",
     "index.ru.md": "41582b30cc5f400a8524f5170bfc087a7eb79e111cd2a2d37eeb4522c8ca3049",
     "index.zh-cn.md": "7ee9ac6f78124695169b85a683c9a876384408a50e9263917a1d9c3c1edc9f3d",
@@ -71,88 +72,108 @@
     "exitCode": 0,
     "generatedLocalizedArticlePages": 13,
     "renderedLocaleChecks": {
-      "ja": {
-        "noteMarker": "用語上の注意",
-        "tableLabel": "Contemporary Compatibilism",
-        "sepCompatibilismUrl": "https://plato.stanford.edu/entries/compatibilism/",
-        "passed": true
-      },
-      "en": {
-        "noteMarker": "Terminology note",
-        "tableLabel": "Contemporary Compatibilism",
-        "sepCompatibilismUrl": "https://plato.stanford.edu/entries/compatibilism/",
-        "passed": true
-      },
-      "ar": {
-        "noteMarker": "تنبيه اصطلاحي",
-        "tableLabel": "التوافقية المعاصرة",
-        "sepCompatibilismUrl": "https://plato.stanford.edu/entries/compatibilism/",
-        "passed": true
-      },
-      "de": {
-        "noteMarker": "Begrifflicher Hinweis",
-        "tableLabel": "Zeitgenössischer Kompatibilismus",
-        "sepCompatibilismUrl": "https://plato.stanford.edu/entries/compatibilism/",
-        "passed": true
-      },
-      "es": {
-        "noteMarker": "Nota terminológica",
-        "tableLabel": "Compatibilismo contemporáneo",
-        "sepCompatibilismUrl": "https://plato.stanford.edu/entries/compatibilism/",
-        "passed": true
-      },
-      "fr": {
-        "noteMarker": "Précision terminologique",
-        "tableLabel": "Compatibilisme contemporain",
-        "sepCompatibilismUrl": "https://plato.stanford.edu/entries/compatibilism/",
-        "passed": true
-      },
-      "hi": {
-        "noteMarker": "पारिभाषिक स्पष्टता",
-        "tableLabel": "समकालीन संगततावाद",
-        "sepCompatibilismUrl": "https://plato.stanford.edu/entries/compatibilism/",
-        "passed": true
-      },
-      "id": {
-        "noteMarker": "Catatan istilah",
-        "tableLabel": "Kompatibilisme Kontemporer",
-        "sepCompatibilismUrl": "https://plato.stanford.edu/entries/compatibilism/",
-        "passed": true
-      },
       "ko": {
-        "noteMarker": "용어상 주의",
-        "tableLabel": "현대적 양립론",
-        "sepCompatibilismUrl": "https://plato.stanford.edu/entries/compatibilism/",
-        "passed": true
-      },
-      "pt": {
-        "noteMarker": "Nota terminológica",
-        "tableLabel": "Compatibilismo contemporâneo",
-        "sepCompatibilismUrl": "https://plato.stanford.edu/entries/compatibilism/",
-        "passed": true
-      },
-      "ru": {
-        "noteMarker": "Терминологическое уточнение",
-        "tableLabel": "Современный компатибилизм",
-        "sepCompatibilismUrl": "https://plato.stanford.edu/entries/compatibilism/",
-        "passed": true
-      },
-      "zh-cn": {
-        "noteMarker": "术语说明",
-        "tableLabel": "当代相容论",
-        "sepCompatibilismUrl": "https://plato.stanford.edu/entries/compatibilism/",
-        "passed": true
-      },
-      "zh-tw": {
-        "noteMarker": "術語說明",
-        "tableLabel": "當代相容論",
-        "sepCompatibilismUrl": "https://plato.stanford.edu/entries/compatibilism/",
+        "completeP0Description": "10억 년 전)에 우주 전체가 가졌던 완전한 미시물리적 상태",
+        "strayJapaneseTextAbsent": true,
         "passed": true
       }
     },
+    "articleRoutesPresent": 13,
     "warnings": [
       "Isolated article-slice build omits search/archive/JSON-home layouts; existing Portuguese theme translation warnings remain.",
       "No browser visual/accessibility, full-site integration, publication, or post-publication checks."
     ]
-  }
+  },
+  "buildVerificationHistory": [
+    {
+      "date": "2026-12-19",
+      "command": "hugo --contentDir .review-build-freewill-section1-table-20261219/content --destination .review-build-freewill-section1-table-20261219/public --cleanDestinationDir --minify",
+      "exitCode": 0,
+      "generatedLocalizedArticlePages": 13,
+      "renderedLocaleChecks": {
+        "ja": {
+          "noteMarker": "用語上の注意",
+          "tableLabel": "Contemporary Compatibilism",
+          "sepCompatibilismUrl": "https://plato.stanford.edu/entries/compatibilism/",
+          "passed": true
+        },
+        "en": {
+          "noteMarker": "Terminology note",
+          "tableLabel": "Contemporary Compatibilism",
+          "sepCompatibilismUrl": "https://plato.stanford.edu/entries/compatibilism/",
+          "passed": true
+        },
+        "ar": {
+          "noteMarker": "تنبيه اصطلاحي",
+          "tableLabel": "التوافقية المعاصرة",
+          "sepCompatibilismUrl": "https://plato.stanford.edu/entries/compatibilism/",
+          "passed": true
+        },
+        "de": {
+          "noteMarker": "Begrifflicher Hinweis",
+          "tableLabel": "Zeitgenössischer Kompatibilismus",
+          "sepCompatibilismUrl": "https://plato.stanford.edu/entries/compatibilism/",
+          "passed": true
+        },
+        "es": {
+          "noteMarker": "Nota terminológica",
+          "tableLabel": "Compatibilismo contemporáneo",
+          "sepCompatibilismUrl": "https://plato.stanford.edu/entries/compatibilism/",
+          "passed": true
+        },
+        "fr": {
+          "noteMarker": "Précision terminologique",
+          "tableLabel": "Compatibilisme contemporain",
+          "sepCompatibilismUrl": "https://plato.stanford.edu/entries/compatibilism/",
+          "passed": true
+        },
+        "hi": {
+          "noteMarker": "पारिभाषिक स्पष्टता",
+          "tableLabel": "समकालीन संगततावाद",
+          "sepCompatibilismUrl": "https://plato.stanford.edu/entries/compatibilism/",
+          "passed": true
+        },
+        "id": {
+          "noteMarker": "Catatan istilah",
+          "tableLabel": "Kompatibilisme Kontemporer",
+          "sepCompatibilismUrl": "https://plato.stanford.edu/entries/compatibilism/",
+          "passed": true
+        },
+        "ko": {
+          "noteMarker": "용어상 주의",
+          "tableLabel": "현대적 양립론",
+          "sepCompatibilismUrl": "https://plato.stanford.edu/entries/compatibilism/",
+          "passed": true
+        },
+        "pt": {
+          "noteMarker": "Nota terminológica",
+          "tableLabel": "Compatibilismo contemporâneo",
+          "sepCompatibilismUrl": "https://plato.stanford.edu/entries/compatibilism/",
+          "passed": true
+        },
+        "ru": {
+          "noteMarker": "Терминологическое уточнение",
+          "tableLabel": "Современный компатибилизм",
+          "sepCompatibilismUrl": "https://plato.stanford.edu/entries/compatibilism/",
+          "passed": true
+        },
+        "zh-cn": {
+          "noteMarker": "术语说明",
+          "tableLabel": "当代相容论",
+          "sepCompatibilismUrl": "https://plato.stanford.edu/entries/compatibilism/",
+          "passed": true
+        },
+        "zh-tw": {
+          "noteMarker": "術語說明",
+          "tableLabel": "當代相容論",
+          "sepCompatibilismUrl": "https://plato.stanford.edu/entries/compatibilism/",
+          "passed": true
+        }
+      },
+      "warnings": [
+        "Isolated article-slice build omits search/archive/JSON-home layouts; existing Portuguese theme translation warnings remain.",
+        "No browser visual/accessibility, full-site integration, publication, or post-publication checks."
+      ]
+    }
+  ]
 }

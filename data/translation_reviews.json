@@ -31764,10 +31764,10 @@
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "sourceHash": "a02d9247133559474b5f5dae6ce73efd5022c4177dac6e86f8d2b32af0edbea5",
-      "translationHash": "cb4423dce6df4b2f820787c645cafe6719ebc8f173de2495e3c500d428ebf8d5",
+      "translationHash": "6cfaa09099f8a806d6aacd317ce7f29e653f79b3699260726ec4f553208d1443",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/review.json",
-      "evidenceHash": "356d7936eeb46d3421793a2c42f56d9dbd92e07cdce191272b949f539b528721",
+      "evidenceHash": "03dbdf31f897c6b3236996e2cdc489009211da0e1550e4dae24ff849fab00b85",
       "scopeIncomplete": true
     },
     "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.pt.md": {
