@@ -3,8 +3,8 @@
   "reviews": {
     "post/history-of-microsoft/index.en.md": {
       "source": "post/history-of-microsoft/index.md",
-      "sourceHash": "ab1a9bfa6cfc1972b79cf14a146be4d83ef95f3e74025e627bfc9d491ad1d6d2",
-      "translationHash": "8355da9ede48644450b8b5ce524d4773e00f40f77712d2e3185af867f59d5999",
+      "sourceHash": "47baadb9cbbb4de50b5ab91dbb2021923c123dd61f27d08360098c3745ab6e1f",
+      "translationHash": "999376b3001a3babae0d052ee491fa30e7dfe4e3afba2c29a7a75e8bf90a5e33",
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
@@ -12,7 +12,7 @@
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the EN edition with the Japanese introduction and all six numbered sections, including the four subsections under section 4. Replaced the former two-section summary with complete coverage of the source; no additional omission or meaning change was found."
+          "note": "Compared the EN edition with the Japanese introduction and all six numbered sections, including the four subsections under section 4. Replaced the former two-section summary with complete coverage of the source; no additional omission or meaning change was found. On 2026-12-19, revised section 5 in all 12 editions to distinguish the 2019 Azure-exclusive partnership terms from the April 2026 amendment. The current amendment keeps Microsoft as primary cloud partner, permits OpenAI products on other clouds, and makes Microsoft’s model/product IP license non-exclusive through 2032. Also replaced sweeping integration and market-dominance claims with dated product announcements: ChatGPT release, Bing/Edge preview, Bing Chat rename, Microsoft 365 Copilot availability, Security Copilot announcement, GitHub Copilot’s earlier technical preview, and Copilot+ PC/NPU launch details. Checked against Microsoft, OpenAI, and GitHub primary sources."
         },
         "terminology": {
           "status": "checked",
@@ -20,7 +20,7 @@
         },
         "mathematics": {
           "status": "not_applicable",
-          "note": "No mathematical derivations or formulas. Dates, valuations, and quantities were checked for faithful transfer from the Japanese source, but not every underlying historical claim was independently verified."
+          "note": "No mathematical derivations or formulas. Dates, valuations, and quantities were checked for faithful transfer from the Japanese source, but not every underlying historical claim was independently verified. Section 5 investment amount, dates, agreement term, and Copilot+ NPU figure were checked against first-party sources."
         },
         "code": {
           "status": "not_applicable",
@@ -28,14 +28,14 @@
         },
         "links": {
           "status": "checked",
-          "note": "Checked both localized internal article links for en: live destination routes returned HTTP 200, and the article-only Hugo render contains the correct language-specific hrefs. Also consulted primary Microsoft history, Facts About Microsoft, Nadella appointment, OpenAI partnership, Copilot+ PC, and U.S. DOJ antitrust pages."
+          "note": "The two localized internal hrefs are present in the en source and still target the localized routes; the recorded live-route check predates the latest prose edits, so regenerate the article-only render before publication verification."
         }
       },
-      "summary": "AI comparison of the en edition against the Japanese source. The translation now covers the introduction and all six sections, with all four section 4 subsections and both localized internal links.",
+      "summary": "AI comparison of the en edition against the Japanese source. The translation now covers the introduction and all six sections, with all four section 4 subsections and both localized internal links. On 2026-12-19, revised section 5 across all 12 existing translations to reflect the original 2019 Microsoft–OpenAI investment and Azure partnership, the current April 2026 amended cloud and IP terms, the dated 2021–24 Copilot product history, and Copilot+ PC NPU launch details. Removed unsourced market-rank, productivity, leadership, and hardware-standard claims. The Japanese source and translations now have matching four-paragraph coverage.",
       "limitations": [
         "AI reviewer; no native-language editor sign-off.",
-        "Source historical claims were not comprehensively fact-checked; examples include exact MS-DOS transaction terms, antitrust remedy history, Nokia impairment amount, Azure market ranking, and evolving product claims.",
-        "Review is article and translation-scope only; no full-site accessibility, visual, performance, or deployed-page review is recorded here."
+        "Review is article and translation-scope only; no full-site accessibility, visual, performance, or deployed-page review is recorded here.",
+        "This remains a targeted, incomplete historical fact-check. Section 5 partnership and product chronology was checked through April 2026; other claims still need verification, including exact MS-DOS transaction terms, antitrust remedy chronology, Nokia impairment amount, Azure market ranking, and remaining evolving product claims."
       ],
       "referencesChecked": [
         "Microsoft, The History of Microsoft - 1975: https://learn.microsoft.com/en-us/shows/history/history-of-microsoft-1975",
@@ -45,13 +45,21 @@
         "Microsoft, Introducing Copilot+ PCs (2024): https://blogs.microsoft.com/blog/2024/05/20/introducing-Copilot-pcs/",
         "U.S. Department of Justice, Microsoft antitrust settlement (2001): https://www.justice.gov/archive/opa/pr/2001/November/01_at_569.htm",
         "Internal EN iPhone history: https://kenji.blog/en/p/history-of-iphone/",
-        "Internal EN search-engine article: https://kenji.blog/en/p/how-search-engines-work/"
+        "Internal EN search-engine article: https://kenji.blog/en/p/how-search-engines-work/",
+        "Microsoft, OpenAI forms exclusive computing partnership (2019): https://news.microsoft.com/source/2019/07/22/openai-forms-exclusive-computing-partnership-with-microsoft-to-build-new-azure-ai-supercomputing-technologies/",
+        "Microsoft, The next phase of the Microsoft-OpenAI partnership (amended agreement, 2026): https://blogs.microsoft.com/blog/2026/04/27/the-next-phase-of-the-microsoft-openai-partnership/",
+        "OpenAI, Introducing ChatGPT (2022): https://openai.com/index/chatgpt/",
+        "Microsoft, Reinventing search with a new AI-powered Bing and Edge (2023): https://blogs.microsoft.com/blog/2023/02/07/reinventing-search-with-a-new-ai-powered-microsoft-bing-and-edge-your-copilot-for-the-web/",
+        "Microsoft, Announcing Microsoft Copilot and Microsoft 365 Copilot availability (2023): https://blogs.microsoft.com/blog/2023/09/21/announcing-microsoft-copilot-your-everyday-ai-companion/",
+        "Microsoft, Introducing Microsoft Security Copilot (2023): https://blogs.microsoft.com/blog/2023/03/28/introducing-microsoft-security-copilot-empowering-defenders-at-the-speed-of-ai/",
+        "GitHub, Introducing GitHub Copilot (2021 technical preview): https://github.blog/news-insights/product-news/introducing-github-copilot-ai-pair-programmer/",
+        "Microsoft, Introducing Copilot+ PCs (2024): https://blogs.microsoft.com/blog/2024/05/20/introducing-copilot-pcs/"
       ]
     },
     "post/history-of-microsoft/index.es.md": {
       "source": "post/history-of-microsoft/index.md",
-      "sourceHash": "ab1a9bfa6cfc1972b79cf14a146be4d83ef95f3e74025e627bfc9d491ad1d6d2",
-      "translationHash": "d01c84fa00a72c068853f64b486ea8da2e444451a0dc4f600cecdac22e9caa03",
+      "sourceHash": "47baadb9cbbb4de50b5ab91dbb2021923c123dd61f27d08360098c3745ab6e1f",
+      "translationHash": "b040b38334a7a8d1e10822169d418e25761452444128e1ed2d37cd10cb3d1cf0",
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
@@ -59,7 +67,7 @@
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the ES edition with the Japanese introduction and all six numbered sections, including the four subsections under section 4. Replaced the former two-section summary with complete coverage of the source; no additional omission or meaning change was found."
+          "note": "Compared the ES edition with the Japanese introduction and all six numbered sections, including the four subsections under section 4. Replaced the former two-section summary with complete coverage of the source; no additional omission or meaning change was found. On 2026-12-19, revised section 5 in all 12 editions to distinguish the 2019 Azure-exclusive partnership terms from the April 2026 amendment. The current amendment keeps Microsoft as primary cloud partner, permits OpenAI products on other clouds, and makes Microsoft’s model/product IP license non-exclusive through 2032. Also replaced sweeping integration and market-dominance claims with dated product announcements: ChatGPT release, Bing/Edge preview, Bing Chat rename, Microsoft 365 Copilot availability, Security Copilot announcement, GitHub Copilot’s earlier technical preview, and Copilot+ PC/NPU launch details. Checked against Microsoft, OpenAI, and GitHub primary sources."
         },
         "terminology": {
           "status": "checked",
@@ -67,7 +75,7 @@
         },
         "mathematics": {
           "status": "not_applicable",
-          "note": "No mathematical derivations or formulas. Dates, valuations, and quantities were checked for faithful transfer from the Japanese source, but not every underlying historical claim was independently verified."
+          "note": "No mathematical derivations or formulas. Dates, valuations, and quantities were checked for faithful transfer from the Japanese source, but not every underlying historical claim was independently verified. Section 5 investment amount, dates, agreement term, and Copilot+ NPU figure were checked against first-party sources."
         },
         "code": {
           "status": "not_applicable",
@@ -75,14 +83,14 @@
         },
         "links": {
           "status": "checked",
-          "note": "Checked both localized internal article links for es: live destination routes returned HTTP 200, and the article-only Hugo render contains the correct language-specific hrefs. Also consulted primary Microsoft history, Facts About Microsoft, Nadella appointment, OpenAI partnership, Copilot+ PC, and U.S. DOJ antitrust pages."
+          "note": "The two localized internal hrefs are present in the es source and still target the localized routes; the recorded live-route check predates the latest prose edits, so regenerate the article-only render before publication verification."
         }
       },
-      "summary": "AI comparison of the es edition against the Japanese source. The translation now covers the introduction and all six sections, with all four section 4 subsections and both localized internal links.",
+      "summary": "AI comparison of the es edition against the Japanese source. The translation now covers the introduction and all six sections, with all four section 4 subsections and both localized internal links. On 2026-12-19, revised section 5 across all 12 existing translations to reflect the original 2019 Microsoft–OpenAI investment and Azure partnership, the current April 2026 amended cloud and IP terms, the dated 2021–24 Copilot product history, and Copilot+ PC NPU launch details. Removed unsourced market-rank, productivity, leadership, and hardware-standard claims. The Japanese source and translations now have matching four-paragraph coverage.",
       "limitations": [
         "AI reviewer; no native-language editor sign-off.",
-        "Source historical claims were not comprehensively fact-checked; examples include exact MS-DOS transaction terms, antitrust remedy history, Nokia impairment amount, Azure market ranking, and evolving product claims.",
-        "Review is article and translation-scope only; no full-site accessibility, visual, performance, or deployed-page review is recorded here."
+        "Review is article and translation-scope only; no full-site accessibility, visual, performance, or deployed-page review is recorded here.",
+        "This remains a targeted, incomplete historical fact-check. Section 5 partnership and product chronology was checked through April 2026; other claims still need verification, including exact MS-DOS transaction terms, antitrust remedy chronology, Nokia impairment amount, Azure market ranking, and remaining evolving product claims."
       ],
       "referencesChecked": [
         "Microsoft, The History of Microsoft - 1975: https://learn.microsoft.com/en-us/shows/history/history-of-microsoft-1975",
@@ -92,13 +100,21 @@
         "Microsoft, Introducing Copilot+ PCs (2024): https://blogs.microsoft.com/blog/2024/05/20/introducing-Copilot-pcs/",
         "U.S. Department of Justice, Microsoft antitrust settlement (2001): https://www.justice.gov/archive/opa/pr/2001/November/01_at_569.htm",
         "Internal ES iPhone history: https://kenji.blog/es/p/history-of-iphone/",
-        "Internal ES search-engine article: https://kenji.blog/es/p/how-search-engines-work/"
+        "Internal ES search-engine article: https://kenji.blog/es/p/how-search-engines-work/",
+        "Microsoft, OpenAI forms exclusive computing partnership (2019): https://news.microsoft.com/source/2019/07/22/openai-forms-exclusive-computing-partnership-with-microsoft-to-build-new-azure-ai-supercomputing-technologies/",
+        "Microsoft, The next phase of the Microsoft-OpenAI partnership (amended agreement, 2026): https://blogs.microsoft.com/blog/2026/04/27/the-next-phase-of-the-microsoft-openai-partnership/",
+        "OpenAI, Introducing ChatGPT (2022): https://openai.com/index/chatgpt/",
+        "Microsoft, Reinventing search with a new AI-powered Bing and Edge (2023): https://blogs.microsoft.com/blog/2023/02/07/reinventing-search-with-a-new-ai-powered-microsoft-bing-and-edge-your-copilot-for-the-web/",
+        "Microsoft, Announcing Microsoft Copilot and Microsoft 365 Copilot availability (2023): https://blogs.microsoft.com/blog/2023/09/21/announcing-microsoft-copilot-your-everyday-ai-companion/",
+        "Microsoft, Introducing Microsoft Security Copilot (2023): https://blogs.microsoft.com/blog/2023/03/28/introducing-microsoft-security-copilot-empowering-defenders-at-the-speed-of-ai/",
+        "GitHub, Introducing GitHub Copilot (2021 technical preview): https://github.blog/news-insights/product-news/introducing-github-copilot-ai-pair-programmer/",
+        "Microsoft, Introducing Copilot+ PCs (2024): https://blogs.microsoft.com/blog/2024/05/20/introducing-copilot-pcs/"
       ]
     },
     "post/history-of-microsoft/index.fr.md": {
       "source": "post/history-of-microsoft/index.md",
-      "sourceHash": "ab1a9bfa6cfc1972b79cf14a146be4d83ef95f3e74025e627bfc9d491ad1d6d2",
-      "translationHash": "c280d44d9f6551a454c98fe39f23b2e1dfd02a1cf69882fe73a02f4c1afcf5fc",
+      "sourceHash": "47baadb9cbbb4de50b5ab91dbb2021923c123dd61f27d08360098c3745ab6e1f",
+      "translationHash": "baafca57045166c22261698edc19485fbf279ce33f1804d21a78bfb1f2b84c3e",
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
@@ -106,7 +122,7 @@
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the FR edition with the Japanese introduction and all six numbered sections, including the four subsections under section 4. Replaced the former two-section summary with complete coverage of the source; no additional omission or meaning change was found."
+          "note": "Compared the FR edition with the Japanese introduction and all six numbered sections, including the four subsections under section 4. Replaced the former two-section summary with complete coverage of the source; no additional omission or meaning change was found. On 2026-12-19, revised section 5 in all 12 editions to distinguish the 2019 Azure-exclusive partnership terms from the April 2026 amendment. The current amendment keeps Microsoft as primary cloud partner, permits OpenAI products on other clouds, and makes Microsoft’s model/product IP license non-exclusive through 2032. Also replaced sweeping integration and market-dominance claims with dated product announcements: ChatGPT release, Bing/Edge preview, Bing Chat rename, Microsoft 365 Copilot availability, Security Copilot announcement, GitHub Copilot’s earlier technical preview, and Copilot+ PC/NPU launch details. Checked against Microsoft, OpenAI, and GitHub primary sources."
         },
         "terminology": {
           "status": "checked",
@@ -114,7 +130,7 @@
         },
         "mathematics": {
           "status": "not_applicable",
-          "note": "No mathematical derivations or formulas. Dates, valuations, and quantities were checked for faithful transfer from the Japanese source, but not every underlying historical claim was independently verified."
+          "note": "No mathematical derivations or formulas. Dates, valuations, and quantities were checked for faithful transfer from the Japanese source, but not every underlying historical claim was independently verified. Section 5 investment amount, dates, agreement term, and Copilot+ NPU figure were checked against first-party sources."
         },
         "code": {
           "status": "not_applicable",
@@ -122,14 +138,14 @@
         },
         "links": {
           "status": "checked",
-          "note": "Checked both localized internal article links for fr: live destination routes returned HTTP 200, and the article-only Hugo render contains the correct language-specific hrefs. Also consulted primary Microsoft history, Facts About Microsoft, Nadella appointment, OpenAI partnership, Copilot+ PC, and U.S. DOJ antitrust pages."
+          "note": "The two localized internal hrefs are present in the fr source and still target the localized routes; the recorded live-route check predates the latest prose edits, so regenerate the article-only render before publication verification."
         }
       },
-      "summary": "AI comparison of the fr edition against the Japanese source. The translation now covers the introduction and all six sections, with all four section 4 subsections and both localized internal links.",
+      "summary": "AI comparison of the fr edition against the Japanese source. The translation now covers the introduction and all six sections, with all four section 4 subsections and both localized internal links. On 2026-12-19, revised section 5 across all 12 existing translations to reflect the original 2019 Microsoft–OpenAI investment and Azure partnership, the current April 2026 amended cloud and IP terms, the dated 2021–24 Copilot product history, and Copilot+ PC NPU launch details. Removed unsourced market-rank, productivity, leadership, and hardware-standard claims. The Japanese source and translations now have matching four-paragraph coverage.",
       "limitations": [
         "AI reviewer; no native-language editor sign-off.",
-        "Source historical claims were not comprehensively fact-checked; examples include exact MS-DOS transaction terms, antitrust remedy history, Nokia impairment amount, Azure market ranking, and evolving product claims.",
-        "Review is article and translation-scope only; no full-site accessibility, visual, performance, or deployed-page review is recorded here."
+        "Review is article and translation-scope only; no full-site accessibility, visual, performance, or deployed-page review is recorded here.",
+        "This remains a targeted, incomplete historical fact-check. Section 5 partnership and product chronology was checked through April 2026; other claims still need verification, including exact MS-DOS transaction terms, antitrust remedy chronology, Nokia impairment amount, Azure market ranking, and remaining evolving product claims."
       ],
       "referencesChecked": [
         "Microsoft, The History of Microsoft - 1975: https://learn.microsoft.com/en-us/shows/history/history-of-microsoft-1975",
@@ -139,13 +155,21 @@
         "Microsoft, Introducing Copilot+ PCs (2024): https://blogs.microsoft.com/blog/2024/05/20/introducing-Copilot-pcs/",
         "U.S. Department of Justice, Microsoft antitrust settlement (2001): https://www.justice.gov/archive/opa/pr/2001/November/01_at_569.htm",
         "Internal FR iPhone history: https://kenji.blog/fr/p/history-of-iphone/",
-        "Internal FR search-engine article: https://kenji.blog/fr/p/how-search-engines-work/"
+        "Internal FR search-engine article: https://kenji.blog/fr/p/how-search-engines-work/",
+        "Microsoft, OpenAI forms exclusive computing partnership (2019): https://news.microsoft.com/source/2019/07/22/openai-forms-exclusive-computing-partnership-with-microsoft-to-build-new-azure-ai-supercomputing-technologies/",
+        "Microsoft, The next phase of the Microsoft-OpenAI partnership (amended agreement, 2026): https://blogs.microsoft.com/blog/2026/04/27/the-next-phase-of-the-microsoft-openai-partnership/",
+        "OpenAI, Introducing ChatGPT (2022): https://openai.com/index/chatgpt/",
+        "Microsoft, Reinventing search with a new AI-powered Bing and Edge (2023): https://blogs.microsoft.com/blog/2023/02/07/reinventing-search-with-a-new-ai-powered-microsoft-bing-and-edge-your-copilot-for-the-web/",
+        "Microsoft, Announcing Microsoft Copilot and Microsoft 365 Copilot availability (2023): https://blogs.microsoft.com/blog/2023/09/21/announcing-microsoft-copilot-your-everyday-ai-companion/",
+        "Microsoft, Introducing Microsoft Security Copilot (2023): https://blogs.microsoft.com/blog/2023/03/28/introducing-microsoft-security-copilot-empowering-defenders-at-the-speed-of-ai/",
+        "GitHub, Introducing GitHub Copilot (2021 technical preview): https://github.blog/news-insights/product-news/introducing-github-copilot-ai-pair-programmer/",
+        "Microsoft, Introducing Copilot+ PCs (2024): https://blogs.microsoft.com/blog/2024/05/20/introducing-copilot-pcs/"
       ]
     },
     "post/history-of-microsoft/index.de.md": {
       "source": "post/history-of-microsoft/index.md",
-      "sourceHash": "ab1a9bfa6cfc1972b79cf14a146be4d83ef95f3e74025e627bfc9d491ad1d6d2",
-      "translationHash": "6b9d88b04eeb51bc47321bd2268ec2e539fc0037f61ee8c7d85dc59cab4daaad",
+      "sourceHash": "47baadb9cbbb4de50b5ab91dbb2021923c123dd61f27d08360098c3745ab6e1f",
+      "translationHash": "228d940c0de50c3a27a2078a3a8ccbdf19e80947fc6f510ae24543120a73805a",
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
@@ -153,7 +177,7 @@
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the DE edition with the Japanese introduction and all six numbered sections, including the four subsections under section 4. Replaced the former two-section summary with complete coverage of the source; no additional omission or meaning change was found."
+          "note": "Compared the DE edition with the Japanese introduction and all six numbered sections, including the four subsections under section 4. Replaced the former two-section summary with complete coverage of the source; no additional omission or meaning change was found. On 2026-12-19, revised section 5 in all 12 editions to distinguish the 2019 Azure-exclusive partnership terms from the April 2026 amendment. The current amendment keeps Microsoft as primary cloud partner, permits OpenAI products on other clouds, and makes Microsoft’s model/product IP license non-exclusive through 2032. Also replaced sweeping integration and market-dominance claims with dated product announcements: ChatGPT release, Bing/Edge preview, Bing Chat rename, Microsoft 365 Copilot availability, Security Copilot announcement, GitHub Copilot’s earlier technical preview, and Copilot+ PC/NPU launch details. Checked against Microsoft, OpenAI, and GitHub primary sources."
         },
         "terminology": {
           "status": "checked",
@@ -161,7 +185,7 @@
         },
         "mathematics": {
           "status": "not_applicable",
-          "note": "No mathematical derivations or formulas. Dates, valuations, and quantities were checked for faithful transfer from the Japanese source, but not every underlying historical claim was independently verified."
+          "note": "No mathematical derivations or formulas. Dates, valuations, and quantities were checked for faithful transfer from the Japanese source, but not every underlying historical claim was independently verified. Section 5 investment amount, dates, agreement term, and Copilot+ NPU figure were checked against first-party sources."
         },
         "code": {
           "status": "not_applicable",
@@ -169,14 +193,14 @@
         },
         "links": {
           "status": "checked",
-          "note": "Checked both localized internal article links for de: live destination routes returned HTTP 200, and the article-only Hugo render contains the correct language-specific hrefs. Also consulted primary Microsoft history, Facts About Microsoft, Nadella appointment, OpenAI partnership, Copilot+ PC, and U.S. DOJ antitrust pages."
+          "note": "The two localized internal hrefs are present in the de source and still target the localized routes; the recorded live-route check predates the latest prose edits, so regenerate the article-only render before publication verification."
         }
       },
-      "summary": "AI comparison of the de edition against the Japanese source. The translation now covers the introduction and all six sections, with all four section 4 subsections and both localized internal links.",
+      "summary": "AI comparison of the de edition against the Japanese source. The translation now covers the introduction and all six sections, with all four section 4 subsections and both localized internal links. On 2026-12-19, revised section 5 across all 12 existing translations to reflect the original 2019 Microsoft–OpenAI investment and Azure partnership, the current April 2026 amended cloud and IP terms, the dated 2021–24 Copilot product history, and Copilot+ PC NPU launch details. Removed unsourced market-rank, productivity, leadership, and hardware-standard claims. The Japanese source and translations now have matching four-paragraph coverage.",
       "limitations": [
         "AI reviewer; no native-language editor sign-off.",
-        "Source historical claims were not comprehensively fact-checked; examples include exact MS-DOS transaction terms, antitrust remedy history, Nokia impairment amount, Azure market ranking, and evolving product claims.",
-        "Review is article and translation-scope only; no full-site accessibility, visual, performance, or deployed-page review is recorded here."
+        "Review is article and translation-scope only; no full-site accessibility, visual, performance, or deployed-page review is recorded here.",
+        "This remains a targeted, incomplete historical fact-check. Section 5 partnership and product chronology was checked through April 2026; other claims still need verification, including exact MS-DOS transaction terms, antitrust remedy chronology, Nokia impairment amount, Azure market ranking, and remaining evolving product claims."
       ],
       "referencesChecked": [
         "Microsoft, The History of Microsoft - 1975: https://learn.microsoft.com/en-us/shows/history/history-of-microsoft-1975",
@@ -186,13 +210,21 @@
         "Microsoft, Introducing Copilot+ PCs (2024): https://blogs.microsoft.com/blog/2024/05/20/introducing-Copilot-pcs/",
         "U.S. Department of Justice, Microsoft antitrust settlement (2001): https://www.justice.gov/archive/opa/pr/2001/November/01_at_569.htm",
         "Internal DE iPhone history: https://kenji.blog/de/p/history-of-iphone/",
-        "Internal DE search-engine article: https://kenji.blog/de/p/how-search-engines-work/"
+        "Internal DE search-engine article: https://kenji.blog/de/p/how-search-engines-work/",
+        "Microsoft, OpenAI forms exclusive computing partnership (2019): https://news.microsoft.com/source/2019/07/22/openai-forms-exclusive-computing-partnership-with-microsoft-to-build-new-azure-ai-supercomputing-technologies/",
+        "Microsoft, The next phase of the Microsoft-OpenAI partnership (amended agreement, 2026): https://blogs.microsoft.com/blog/2026/04/27/the-next-phase-of-the-microsoft-openai-partnership/",
+        "OpenAI, Introducing ChatGPT (2022): https://openai.com/index/chatgpt/",
+        "Microsoft, Reinventing search with a new AI-powered Bing and Edge (2023): https://blogs.microsoft.com/blog/2023/02/07/reinventing-search-with-a-new-ai-powered-microsoft-bing-and-edge-your-copilot-for-the-web/",
+        "Microsoft, Announcing Microsoft Copilot and Microsoft 365 Copilot availability (2023): https://blogs.microsoft.com/blog/2023/09/21/announcing-microsoft-copilot-your-everyday-ai-companion/",
+        "Microsoft, Introducing Microsoft Security Copilot (2023): https://blogs.microsoft.com/blog/2023/03/28/introducing-microsoft-security-copilot-empowering-defenders-at-the-speed-of-ai/",
+        "GitHub, Introducing GitHub Copilot (2021 technical preview): https://github.blog/news-insights/product-news/introducing-github-copilot-ai-pair-programmer/",
+        "Microsoft, Introducing Copilot+ PCs (2024): https://blogs.microsoft.com/blog/2024/05/20/introducing-copilot-pcs/"
       ]
     },
     "post/history-of-microsoft/index.pt.md": {
       "source": "post/history-of-microsoft/index.md",
-      "sourceHash": "ab1a9bfa6cfc1972b79cf14a146be4d83ef95f3e74025e627bfc9d491ad1d6d2",
-      "translationHash": "b7c1c997c7fa4184aef5384c65267d416ca2a48762da563a31f44d1ff1d93985",
+      "sourceHash": "47baadb9cbbb4de50b5ab91dbb2021923c123dd61f27d08360098c3745ab6e1f",
+      "translationHash": "c2e6653e5278f6b07945c875b24bd8056d08f14fb190ca23561bc0d7a4e888c5",
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
@@ -200,7 +232,7 @@
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the PT edition with the Japanese introduction and all six numbered sections, including the four subsections under section 4. Replaced the former two-section summary with complete coverage of the source; no additional omission or meaning change was found."
+          "note": "Compared the PT edition with the Japanese introduction and all six numbered sections, including the four subsections under section 4. Replaced the former two-section summary with complete coverage of the source; no additional omission or meaning change was found. On 2026-12-19, revised section 5 in all 12 editions to distinguish the 2019 Azure-exclusive partnership terms from the April 2026 amendment. The current amendment keeps Microsoft as primary cloud partner, permits OpenAI products on other clouds, and makes Microsoft’s model/product IP license non-exclusive through 2032. Also replaced sweeping integration and market-dominance claims with dated product announcements: ChatGPT release, Bing/Edge preview, Bing Chat rename, Microsoft 365 Copilot availability, Security Copilot announcement, GitHub Copilot’s earlier technical preview, and Copilot+ PC/NPU launch details. Checked against Microsoft, OpenAI, and GitHub primary sources."
         },
         "terminology": {
           "status": "checked",
@@ -208,7 +240,7 @@
         },
         "mathematics": {
           "status": "not_applicable",
-          "note": "No mathematical derivations or formulas. Dates, valuations, and quantities were checked for faithful transfer from the Japanese source, but not every underlying historical claim was independently verified."
+          "note": "No mathematical derivations or formulas. Dates, valuations, and quantities were checked for faithful transfer from the Japanese source, but not every underlying historical claim was independently verified. Section 5 investment amount, dates, agreement term, and Copilot+ NPU figure were checked against first-party sources."
         },
         "code": {
           "status": "not_applicable",
@@ -216,14 +248,14 @@
         },
         "links": {
           "status": "checked",
-          "note": "Checked both localized internal article links for pt: live destination routes returned HTTP 200, and the article-only Hugo render contains the correct language-specific hrefs. Also consulted primary Microsoft history, Facts About Microsoft, Nadella appointment, OpenAI partnership, Copilot+ PC, and U.S. DOJ antitrust pages."
+          "note": "The two localized internal hrefs are present in the pt source and still target the localized routes; the recorded live-route check predates the latest prose edits, so regenerate the article-only render before publication verification."
         }
       },
-      "summary": "AI comparison of the pt edition against the Japanese source. The translation now covers the introduction and all six sections, with all four section 4 subsections and both localized internal links.",
+      "summary": "AI comparison of the pt edition against the Japanese source. The translation now covers the introduction and all six sections, with all four section 4 subsections and both localized internal links. On 2026-12-19, revised section 5 across all 12 existing translations to reflect the original 2019 Microsoft–OpenAI investment and Azure partnership, the current April 2026 amended cloud and IP terms, the dated 2021–24 Copilot product history, and Copilot+ PC NPU launch details. Removed unsourced market-rank, productivity, leadership, and hardware-standard claims. The Japanese source and translations now have matching four-paragraph coverage.",
       "limitations": [
         "AI reviewer; no native-language editor sign-off.",
-        "Source historical claims were not comprehensively fact-checked; examples include exact MS-DOS transaction terms, antitrust remedy history, Nokia impairment amount, Azure market ranking, and evolving product claims.",
-        "Review is article and translation-scope only; no full-site accessibility, visual, performance, or deployed-page review is recorded here."
+        "Review is article and translation-scope only; no full-site accessibility, visual, performance, or deployed-page review is recorded here.",
+        "This remains a targeted, incomplete historical fact-check. Section 5 partnership and product chronology was checked through April 2026; other claims still need verification, including exact MS-DOS transaction terms, antitrust remedy chronology, Nokia impairment amount, Azure market ranking, and remaining evolving product claims."
       ],
       "referencesChecked": [
         "Microsoft, The History of Microsoft - 1975: https://learn.microsoft.com/en-us/shows/history/history-of-microsoft-1975",
@@ -233,13 +265,21 @@
         "Microsoft, Introducing Copilot+ PCs (2024): https://blogs.microsoft.com/blog/2024/05/20/introducing-Copilot-pcs/",
         "U.S. Department of Justice, Microsoft antitrust settlement (2001): https://www.justice.gov/archive/opa/pr/2001/November/01_at_569.htm",
         "Internal PT iPhone history: https://kenji.blog/pt/p/history-of-iphone/",
-        "Internal PT search-engine article: https://kenji.blog/pt/p/how-search-engines-work/"
+        "Internal PT search-engine article: https://kenji.blog/pt/p/how-search-engines-work/",
+        "Microsoft, OpenAI forms exclusive computing partnership (2019): https://news.microsoft.com/source/2019/07/22/openai-forms-exclusive-computing-partnership-with-microsoft-to-build-new-azure-ai-supercomputing-technologies/",
+        "Microsoft, The next phase of the Microsoft-OpenAI partnership (amended agreement, 2026): https://blogs.microsoft.com/blog/2026/04/27/the-next-phase-of-the-microsoft-openai-partnership/",
+        "OpenAI, Introducing ChatGPT (2022): https://openai.com/index/chatgpt/",
+        "Microsoft, Reinventing search with a new AI-powered Bing and Edge (2023): https://blogs.microsoft.com/blog/2023/02/07/reinventing-search-with-a-new-ai-powered-microsoft-bing-and-edge-your-copilot-for-the-web/",
+        "Microsoft, Announcing Microsoft Copilot and Microsoft 365 Copilot availability (2023): https://blogs.microsoft.com/blog/2023/09/21/announcing-microsoft-copilot-your-everyday-ai-companion/",
+        "Microsoft, Introducing Microsoft Security Copilot (2023): https://blogs.microsoft.com/blog/2023/03/28/introducing-microsoft-security-copilot-empowering-defenders-at-the-speed-of-ai/",
+        "GitHub, Introducing GitHub Copilot (2021 technical preview): https://github.blog/news-insights/product-news/introducing-github-copilot-ai-pair-programmer/",
+        "Microsoft, Introducing Copilot+ PCs (2024): https://blogs.microsoft.com/blog/2024/05/20/introducing-copilot-pcs/"
       ]
     },
     "post/history-of-microsoft/index.ru.md": {
       "source": "post/history-of-microsoft/index.md",
-      "sourceHash": "ab1a9bfa6cfc1972b79cf14a146be4d83ef95f3e74025e627bfc9d491ad1d6d2",
-      "translationHash": "ee0617765f0edc9771372fc73c33891bf36fa574f5d1222084abbc9a719bafa7",
+      "sourceHash": "47baadb9cbbb4de50b5ab91dbb2021923c123dd61f27d08360098c3745ab6e1f",
+      "translationHash": "4faa24fe9fad8d6418d586094b085602d14630d54e32f446a943de91955e4d23",
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
@@ -247,7 +287,7 @@
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the RU edition with the Japanese introduction and all six numbered sections, including the four subsections under section 4. Replaced the former two-section summary with complete coverage of the source; no additional omission or meaning change was found."
+          "note": "Compared the RU edition with the Japanese introduction and all six numbered sections, including the four subsections under section 4. Replaced the former two-section summary with complete coverage of the source; no additional omission or meaning change was found. On 2026-12-19, revised section 5 in all 12 editions to distinguish the 2019 Azure-exclusive partnership terms from the April 2026 amendment. The current amendment keeps Microsoft as primary cloud partner, permits OpenAI products on other clouds, and makes Microsoft’s model/product IP license non-exclusive through 2032. Also replaced sweeping integration and market-dominance claims with dated product announcements: ChatGPT release, Bing/Edge preview, Bing Chat rename, Microsoft 365 Copilot availability, Security Copilot announcement, GitHub Copilot’s earlier technical preview, and Copilot+ PC/NPU launch details. Checked against Microsoft, OpenAI, and GitHub primary sources."
         },
         "terminology": {
           "status": "checked",
@@ -255,7 +295,7 @@
         },
         "mathematics": {
           "status": "not_applicable",
-          "note": "No mathematical derivations or formulas. Dates, valuations, and quantities were checked for faithful transfer from the Japanese source, but not every underlying historical claim was independently verified."
+          "note": "No mathematical derivations or formulas. Dates, valuations, and quantities were checked for faithful transfer from the Japanese source, but not every underlying historical claim was independently verified. Section 5 investment amount, dates, agreement term, and Copilot+ NPU figure were checked against first-party sources."
         },
         "code": {
           "status": "not_applicable",
@@ -263,14 +303,14 @@
         },
         "links": {
           "status": "checked",
-          "note": "Checked both localized internal article links for ru: live destination routes returned HTTP 200, and the article-only Hugo render contains the correct language-specific hrefs. Also consulted primary Microsoft history, Facts About Microsoft, Nadella appointment, OpenAI partnership, Copilot+ PC, and U.S. DOJ antitrust pages."
+          "note": "The two localized internal hrefs are present in the ru source and still target the localized routes; the recorded live-route check predates the latest prose edits, so regenerate the article-only render before publication verification."
         }
       },
-      "summary": "AI comparison of the ru edition against the Japanese source. The translation now covers the introduction and all six sections, with all four section 4 subsections and both localized internal links.",
+      "summary": "AI comparison of the ru edition against the Japanese source. The translation now covers the introduction and all six sections, with all four section 4 subsections and both localized internal links. On 2026-12-19, revised section 5 across all 12 existing translations to reflect the original 2019 Microsoft–OpenAI investment and Azure partnership, the current April 2026 amended cloud and IP terms, the dated 2021–24 Copilot product history, and Copilot+ PC NPU launch details. Removed unsourced market-rank, productivity, leadership, and hardware-standard claims. The Japanese source and translations now have matching four-paragraph coverage.",
       "limitations": [
         "AI reviewer; no native-language editor sign-off.",
-        "Source historical claims were not comprehensively fact-checked; examples include exact MS-DOS transaction terms, antitrust remedy history, Nokia impairment amount, Azure market ranking, and evolving product claims.",
-        "Review is article and translation-scope only; no full-site accessibility, visual, performance, or deployed-page review is recorded here."
+        "Review is article and translation-scope only; no full-site accessibility, visual, performance, or deployed-page review is recorded here.",
+        "This remains a targeted, incomplete historical fact-check. Section 5 partnership and product chronology was checked through April 2026; other claims still need verification, including exact MS-DOS transaction terms, antitrust remedy chronology, Nokia impairment amount, Azure market ranking, and remaining evolving product claims."
       ],
       "referencesChecked": [
         "Microsoft, The History of Microsoft - 1975: https://learn.microsoft.com/en-us/shows/history/history-of-microsoft-1975",
@@ -280,13 +320,21 @@
         "Microsoft, Introducing Copilot+ PCs (2024): https://blogs.microsoft.com/blog/2024/05/20/introducing-Copilot-pcs/",
         "U.S. Department of Justice, Microsoft antitrust settlement (2001): https://www.justice.gov/archive/opa/pr/2001/November/01_at_569.htm",
         "Internal RU iPhone history: https://kenji.blog/ru/p/history-of-iphone/",
-        "Internal RU search-engine article: https://kenji.blog/ru/p/how-search-engines-work/"
+        "Internal RU search-engine article: https://kenji.blog/ru/p/how-search-engines-work/",
+        "Microsoft, OpenAI forms exclusive computing partnership (2019): https://news.microsoft.com/source/2019/07/22/openai-forms-exclusive-computing-partnership-with-microsoft-to-build-new-azure-ai-supercomputing-technologies/",
+        "Microsoft, The next phase of the Microsoft-OpenAI partnership (amended agreement, 2026): https://blogs.microsoft.com/blog/2026/04/27/the-next-phase-of-the-microsoft-openai-partnership/",
+        "OpenAI, Introducing ChatGPT (2022): https://openai.com/index/chatgpt/",
+        "Microsoft, Reinventing search with a new AI-powered Bing and Edge (2023): https://blogs.microsoft.com/blog/2023/02/07/reinventing-search-with-a-new-ai-powered-microsoft-bing-and-edge-your-copilot-for-the-web/",
+        "Microsoft, Announcing Microsoft Copilot and Microsoft 365 Copilot availability (2023): https://blogs.microsoft.com/blog/2023/09/21/announcing-microsoft-copilot-your-everyday-ai-companion/",
+        "Microsoft, Introducing Microsoft Security Copilot (2023): https://blogs.microsoft.com/blog/2023/03/28/introducing-microsoft-security-copilot-empowering-defenders-at-the-speed-of-ai/",
+        "GitHub, Introducing GitHub Copilot (2021 technical preview): https://github.blog/news-insights/product-news/introducing-github-copilot-ai-pair-programmer/",
+        "Microsoft, Introducing Copilot+ PCs (2024): https://blogs.microsoft.com/blog/2024/05/20/introducing-copilot-pcs/"
       ]
     },
     "post/history-of-microsoft/index.id.md": {
       "source": "post/history-of-microsoft/index.md",
-      "sourceHash": "ab1a9bfa6cfc1972b79cf14a146be4d83ef95f3e74025e627bfc9d491ad1d6d2",
-      "translationHash": "6cb5bc570af89858134b8ff777e9fd9ee3e58b5a7601c752d7870d05c9b2fc11",
+      "sourceHash": "47baadb9cbbb4de50b5ab91dbb2021923c123dd61f27d08360098c3745ab6e1f",
+      "translationHash": "6385098e5c6956c7c80ef918d43d6508d6944f967a115986ca960b36bc692d7a",
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
@@ -294,7 +342,7 @@
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the ID edition with the Japanese introduction and all six numbered sections, including the four subsections under section 4. Replaced the former two-section summary with complete coverage of the source; no additional omission or meaning change was found."
+          "note": "Compared the ID edition with the Japanese introduction and all six numbered sections, including the four subsections under section 4. Replaced the former two-section summary with complete coverage of the source; no additional omission or meaning change was found. On 2026-12-19, revised section 5 in all 12 editions to distinguish the 2019 Azure-exclusive partnership terms from the April 2026 amendment. The current amendment keeps Microsoft as primary cloud partner, permits OpenAI products on other clouds, and makes Microsoft’s model/product IP license non-exclusive through 2032. Also replaced sweeping integration and market-dominance claims with dated product announcements: ChatGPT release, Bing/Edge preview, Bing Chat rename, Microsoft 365 Copilot availability, Security Copilot announcement, GitHub Copilot’s earlier technical preview, and Copilot+ PC/NPU launch details. Checked against Microsoft, OpenAI, and GitHub primary sources."
         },
         "terminology": {
           "status": "checked",
@@ -302,7 +350,7 @@
         },
         "mathematics": {
           "status": "not_applicable",
-          "note": "No mathematical derivations or formulas. Dates, valuations, and quantities were checked for faithful transfer from the Japanese source, but not every underlying historical claim was independently verified."
+          "note": "No mathematical derivations or formulas. Dates, valuations, and quantities were checked for faithful transfer from the Japanese source, but not every underlying historical claim was independently verified. Section 5 investment amount, dates, agreement term, and Copilot+ NPU figure were checked against first-party sources."
         },
         "code": {
           "status": "not_applicable",
@@ -310,14 +358,14 @@
         },
         "links": {
           "status": "checked",
-          "note": "Checked both localized internal article links for id: live destination routes returned HTTP 200, and the article-only Hugo render contains the correct language-specific hrefs. Also consulted primary Microsoft history, Facts About Microsoft, Nadella appointment, OpenAI partnership, Copilot+ PC, and U.S. DOJ antitrust pages."
+          "note": "The two localized internal hrefs are present in the id source and still target the localized routes; the recorded live-route check predates the latest prose edits, so regenerate the article-only render before publication verification."
         }
       },
-      "summary": "AI comparison of the id edition against the Japanese source. The translation now covers the introduction and all six sections, with all four section 4 subsections and both localized internal links.",
+      "summary": "AI comparison of the id edition against the Japanese source. The translation now covers the introduction and all six sections, with all four section 4 subsections and both localized internal links. On 2026-12-19, revised section 5 across all 12 existing translations to reflect the original 2019 Microsoft–OpenAI investment and Azure partnership, the current April 2026 amended cloud and IP terms, the dated 2021–24 Copilot product history, and Copilot+ PC NPU launch details. Removed unsourced market-rank, productivity, leadership, and hardware-standard claims. The Japanese source and translations now have matching four-paragraph coverage.",
       "limitations": [
         "AI reviewer; no native-language editor sign-off.",
-        "Source historical claims were not comprehensively fact-checked; examples include exact MS-DOS transaction terms, antitrust remedy history, Nokia impairment amount, Azure market ranking, and evolving product claims.",
-        "Review is article and translation-scope only; no full-site accessibility, visual, performance, or deployed-page review is recorded here."
+        "Review is article and translation-scope only; no full-site accessibility, visual, performance, or deployed-page review is recorded here.",
+        "This remains a targeted, incomplete historical fact-check. Section 5 partnership and product chronology was checked through April 2026; other claims still need verification, including exact MS-DOS transaction terms, antitrust remedy chronology, Nokia impairment amount, Azure market ranking, and remaining evolving product claims."
       ],
       "referencesChecked": [
         "Microsoft, The History of Microsoft - 1975: https://learn.microsoft.com/en-us/shows/history/history-of-microsoft-1975",
@@ -327,13 +375,21 @@
         "Microsoft, Introducing Copilot+ PCs (2024): https://blogs.microsoft.com/blog/2024/05/20/introducing-Copilot-pcs/",
         "U.S. Department of Justice, Microsoft antitrust settlement (2001): https://www.justice.gov/archive/opa/pr/2001/November/01_at_569.htm",
         "Internal ID iPhone history: https://kenji.blog/id/p/history-of-iphone/",
-        "Internal ID search-engine article: https://kenji.blog/id/p/how-search-engines-work/"
+        "Internal ID search-engine article: https://kenji.blog/id/p/how-search-engines-work/",
+        "Microsoft, OpenAI forms exclusive computing partnership (2019): https://news.microsoft.com/source/2019/07/22/openai-forms-exclusive-computing-partnership-with-microsoft-to-build-new-azure-ai-supercomputing-technologies/",
+        "Microsoft, The next phase of the Microsoft-OpenAI partnership (amended agreement, 2026): https://blogs.microsoft.com/blog/2026/04/27/the-next-phase-of-the-microsoft-openai-partnership/",
+        "OpenAI, Introducing ChatGPT (2022): https://openai.com/index/chatgpt/",
+        "Microsoft, Reinventing search with a new AI-powered Bing and Edge (2023): https://blogs.microsoft.com/blog/2023/02/07/reinventing-search-with-a-new-ai-powered-microsoft-bing-and-edge-your-copilot-for-the-web/",
+        "Microsoft, Announcing Microsoft Copilot and Microsoft 365 Copilot availability (2023): https://blogs.microsoft.com/blog/2023/09/21/announcing-microsoft-copilot-your-everyday-ai-companion/",
+        "Microsoft, Introducing Microsoft Security Copilot (2023): https://blogs.microsoft.com/blog/2023/03/28/introducing-microsoft-security-copilot-empowering-defenders-at-the-speed-of-ai/",
+        "GitHub, Introducing GitHub Copilot (2021 technical preview): https://github.blog/news-insights/product-news/introducing-github-copilot-ai-pair-programmer/",
+        "Microsoft, Introducing Copilot+ PCs (2024): https://blogs.microsoft.com/blog/2024/05/20/introducing-copilot-pcs/"
       ]
     },
     "post/history-of-microsoft/index.hi.md": {
       "source": "post/history-of-microsoft/index.md",
-      "sourceHash": "ab1a9bfa6cfc1972b79cf14a146be4d83ef95f3e74025e627bfc9d491ad1d6d2",
-      "translationHash": "09a2cf8350110cc7b1614abd841acfc720b22cd99a3b4112d260de83574be19c",
+      "sourceHash": "47baadb9cbbb4de50b5ab91dbb2021923c123dd61f27d08360098c3745ab6e1f",
+      "translationHash": "774532c3d83a96a4233d860a821bf83485571f640c7f82a8d3ad8f900e54bd6d",
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
@@ -341,7 +397,7 @@
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the HI edition with the Japanese introduction and all six numbered sections, including the four subsections under section 4. Replaced the former two-section summary with complete coverage of the source; no additional omission or meaning change was found."
+          "note": "Compared the HI edition with the Japanese introduction and all six numbered sections, including the four subsections under section 4. Replaced the former two-section summary with complete coverage of the source; no additional omission or meaning change was found. On 2026-12-19, revised section 5 in all 12 editions to distinguish the 2019 Azure-exclusive partnership terms from the April 2026 amendment. The current amendment keeps Microsoft as primary cloud partner, permits OpenAI products on other clouds, and makes Microsoft’s model/product IP license non-exclusive through 2032. Also replaced sweeping integration and market-dominance claims with dated product announcements: ChatGPT release, Bing/Edge preview, Bing Chat rename, Microsoft 365 Copilot availability, Security Copilot announcement, GitHub Copilot’s earlier technical preview, and Copilot+ PC/NPU launch details. Checked against Microsoft, OpenAI, and GitHub primary sources."
         },
         "terminology": {
           "status": "checked",
@@ -349,7 +405,7 @@
         },
         "mathematics": {
           "status": "not_applicable",
-          "note": "No mathematical derivations or formulas. Dates, valuations, and quantities were checked for faithful transfer from the Japanese source, but not every underlying historical claim was independently verified."
+          "note": "No mathematical derivations or formulas. Dates, valuations, and quantities were checked for faithful transfer from the Japanese source, but not every underlying historical claim was independently verified. Section 5 investment amount, dates, agreement term, and Copilot+ NPU figure were checked against first-party sources."
         },
         "code": {
           "status": "not_applicable",
@@ -357,14 +413,14 @@
         },
         "links": {
           "status": "checked",
-          "note": "Checked both localized internal article links for hi: live destination routes returned HTTP 200, and the article-only Hugo render contains the correct language-specific hrefs. Also consulted primary Microsoft history, Facts About Microsoft, Nadella appointment, OpenAI partnership, Copilot+ PC, and U.S. DOJ antitrust pages."
+          "note": "The two localized internal hrefs are present in the hi source and still target the localized routes; the recorded live-route check predates the latest prose edits, so regenerate the article-only render before publication verification."
         }
       },
-      "summary": "AI comparison of the hi edition against the Japanese source. The translation now covers the introduction and all six sections, with all four section 4 subsections and both localized internal links.",
+      "summary": "AI comparison of the hi edition against the Japanese source. The translation now covers the introduction and all six sections, with all four section 4 subsections and both localized internal links. On 2026-12-19, revised section 5 across all 12 existing translations to reflect the original 2019 Microsoft–OpenAI investment and Azure partnership, the current April 2026 amended cloud and IP terms, the dated 2021–24 Copilot product history, and Copilot+ PC NPU launch details. Removed unsourced market-rank, productivity, leadership, and hardware-standard claims. The Japanese source and translations now have matching four-paragraph coverage.",
       "limitations": [
         "AI reviewer; no native-language editor sign-off.",
-        "Source historical claims were not comprehensively fact-checked; examples include exact MS-DOS transaction terms, antitrust remedy history, Nokia impairment amount, Azure market ranking, and evolving product claims.",
-        "Review is article and translation-scope only; no full-site accessibility, visual, performance, or deployed-page review is recorded here."
+        "Review is article and translation-scope only; no full-site accessibility, visual, performance, or deployed-page review is recorded here.",
+        "This remains a targeted, incomplete historical fact-check. Section 5 partnership and product chronology was checked through April 2026; other claims still need verification, including exact MS-DOS transaction terms, antitrust remedy chronology, Nokia impairment amount, Azure market ranking, and remaining evolving product claims."
       ],
       "referencesChecked": [
         "Microsoft, The History of Microsoft - 1975: https://learn.microsoft.com/en-us/shows/history/history-of-microsoft-1975",
@@ -374,13 +430,21 @@
         "Microsoft, Introducing Copilot+ PCs (2024): https://blogs.microsoft.com/blog/2024/05/20/introducing-Copilot-pcs/",
         "U.S. Department of Justice, Microsoft antitrust settlement (2001): https://www.justice.gov/archive/opa/pr/2001/November/01_at_569.htm",
         "Internal HI iPhone history: https://kenji.blog/hi/p/history-of-iphone/",
-        "Internal HI search-engine article: https://kenji.blog/hi/p/how-search-engines-work/"
+        "Internal HI search-engine article: https://kenji.blog/hi/p/how-search-engines-work/",
+        "Microsoft, OpenAI forms exclusive computing partnership (2019): https://news.microsoft.com/source/2019/07/22/openai-forms-exclusive-computing-partnership-with-microsoft-to-build-new-azure-ai-supercomputing-technologies/",
+        "Microsoft, The next phase of the Microsoft-OpenAI partnership (amended agreement, 2026): https://blogs.microsoft.com/blog/2026/04/27/the-next-phase-of-the-microsoft-openai-partnership/",
+        "OpenAI, Introducing ChatGPT (2022): https://openai.com/index/chatgpt/",
+        "Microsoft, Reinventing search with a new AI-powered Bing and Edge (2023): https://blogs.microsoft.com/blog/2023/02/07/reinventing-search-with-a-new-ai-powered-microsoft-bing-and-edge-your-copilot-for-the-web/",
+        "Microsoft, Announcing Microsoft Copilot and Microsoft 365 Copilot availability (2023): https://blogs.microsoft.com/blog/2023/09/21/announcing-microsoft-copilot-your-everyday-ai-companion/",
+        "Microsoft, Introducing Microsoft Security Copilot (2023): https://blogs.microsoft.com/blog/2023/03/28/introducing-microsoft-security-copilot-empowering-defenders-at-the-speed-of-ai/",
+        "GitHub, Introducing GitHub Copilot (2021 technical preview): https://github.blog/news-insights/product-news/introducing-github-copilot-ai-pair-programmer/",
+        "Microsoft, Introducing Copilot+ PCs (2024): https://blogs.microsoft.com/blog/2024/05/20/introducing-copilot-pcs/"
       ]
     },
     "post/history-of-microsoft/index.ar.md": {
       "source": "post/history-of-microsoft/index.md",
-      "sourceHash": "ab1a9bfa6cfc1972b79cf14a146be4d83ef95f3e74025e627bfc9d491ad1d6d2",
-      "translationHash": "b303f86deafd49b02402a7410c39a78e8abef9eb3b72f42eb3ccb85ec9a4d0dd",
+      "sourceHash": "47baadb9cbbb4de50b5ab91dbb2021923c123dd61f27d08360098c3745ab6e1f",
+      "translationHash": "8e5f017a69d96f118b6249ea482c3b00295c224192e3dcf45d6a4e48725444d7",
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
@@ -388,7 +452,7 @@
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the ar edition with the Japanese introduction and all six numbered sections, including the four section 4 subsections. Expanded the former two-section summary to full source coverage; checked for omissions and material meaning changes."
+          "note": "Compared the ar edition with the Japanese introduction and all six numbered sections, including the four section 4 subsections. Expanded the former two-section summary to full source coverage; checked for omissions and material meaning changes. On 2026-12-19, revised section 5 in all 12 editions to distinguish the 2019 Azure-exclusive partnership terms from the April 2026 amendment. The current amendment keeps Microsoft as primary cloud partner, permits OpenAI products on other clouds, and makes Microsoft’s model/product IP license non-exclusive through 2032. Also replaced sweeping integration and market-dominance claims with dated product announcements: ChatGPT release, Bing/Edge preview, Bing Chat rename, Microsoft 365 Copilot availability, Security Copilot announcement, GitHub Copilot’s earlier technical preview, and Copilot+ PC/NPU launch details. Checked against Microsoft, OpenAI, and GitHub primary sources."
         },
         "terminology": {
           "status": "checked",
@@ -396,7 +460,7 @@
         },
         "mathematics": {
           "status": "not_applicable",
-          "note": "No mathematical derivations or formulas. Dates, amounts, and quantities were compared with the Japanese source; underlying historical assertions were not comprehensively fact-checked."
+          "note": "No mathematical derivations or formulas. Dates, amounts, and quantities were compared with the Japanese source; underlying historical assertions were not comprehensively fact-checked. Section 5 investment amount, dates, agreement term, and Copilot+ NPU figure were checked against first-party sources."
         },
         "code": {
           "status": "not_applicable",
@@ -404,14 +468,14 @@
         },
         "links": {
           "status": "checked",
-          "note": "Checked both localized internal article links for ar: live destination routes returned HTTP 200, and the article-only Hugo render contains the correct language-specific hrefs. Also consulted primary Microsoft history, Facts About Microsoft, Nadella appointment, OpenAI partnership, Copilot+ PC, and U.S. DOJ antitrust pages."
+          "note": "The two localized internal hrefs are present in the ar source and still target the localized routes; the recorded live-route check predates the latest prose edits, so regenerate the article-only render before publication verification."
         }
       },
-      "summary": "AI comparison of the ar edition against the Japanese source. Replaced the former two-section summary with a full translation of the introduction and all six sections, including the four section 4 subsections, and localized both internal links.",
+      "summary": "AI comparison of the ar edition against the Japanese source. Replaced the former two-section summary with a full translation of the introduction and all six sections, including the four section 4 subsections, and localized both internal links. On 2026-12-19, revised section 5 across all 12 existing translations to reflect the original 2019 Microsoft–OpenAI investment and Azure partnership, the current April 2026 amended cloud and IP terms, the dated 2021–24 Copilot product history, and Copilot+ PC NPU launch details. Removed unsourced market-rank, productivity, leadership, and hardware-standard claims. The Japanese source and translations now have matching four-paragraph coverage.",
       "limitations": [
         "AI reviewer; no native-language editor sign-off.",
-        "Source historical claims were not comprehensively fact-checked; examples include exact MS-DOS transaction terms, antitrust remedy history, Nokia impairment amount, Azure market ranking, and evolving product claims.",
-        "Review is article and translation-scope only; no full-site accessibility, visual, performance, or deployed-page review is recorded here."
+        "Review is article and translation-scope only; no full-site accessibility, visual, performance, or deployed-page review is recorded here.",
+        "This remains a targeted, incomplete historical fact-check. Section 5 partnership and product chronology was checked through April 2026; other claims still need verification, including exact MS-DOS transaction terms, antitrust remedy chronology, Nokia impairment amount, Azure market ranking, and remaining evolving product claims."
       ],
       "referencesChecked": [
         "Microsoft Learn, The History of Microsoft - 1975: https://learn.microsoft.com/en-us/shows/history/history-of-microsoft-1975",
@@ -421,13 +485,21 @@
         "Microsoft, Introducing Copilot+ PCs (2024): https://blogs.microsoft.com/blog/2024/05/20/introducing-Copilot-pcs/",
         "U.S. Department of Justice, Microsoft antitrust settlement (2001): https://www.justice.gov/archive/opa/pr/2001/November/01_at_569.htm",
         "Internal ar iPhone history: https://kenji.blog/ar/p/history-of-iphone/",
-        "Internal ar search-engine article: https://kenji.blog/ar/p/how-search-engines-work/"
+        "Internal ar search-engine article: https://kenji.blog/ar/p/how-search-engines-work/",
+        "Microsoft, OpenAI forms exclusive computing partnership (2019): https://news.microsoft.com/source/2019/07/22/openai-forms-exclusive-computing-partnership-with-microsoft-to-build-new-azure-ai-supercomputing-technologies/",
+        "Microsoft, The next phase of the Microsoft-OpenAI partnership (amended agreement, 2026): https://blogs.microsoft.com/blog/2026/04/27/the-next-phase-of-the-microsoft-openai-partnership/",
+        "OpenAI, Introducing ChatGPT (2022): https://openai.com/index/chatgpt/",
+        "Microsoft, Reinventing search with a new AI-powered Bing and Edge (2023): https://blogs.microsoft.com/blog/2023/02/07/reinventing-search-with-a-new-ai-powered-microsoft-bing-and-edge-your-copilot-for-the-web/",
+        "Microsoft, Announcing Microsoft Copilot and Microsoft 365 Copilot availability (2023): https://blogs.microsoft.com/blog/2023/09/21/announcing-microsoft-copilot-your-everyday-ai-companion/",
+        "Microsoft, Introducing Microsoft Security Copilot (2023): https://blogs.microsoft.com/blog/2023/03/28/introducing-microsoft-security-copilot-empowering-defenders-at-the-speed-of-ai/",
+        "GitHub, Introducing GitHub Copilot (2021 technical preview): https://github.blog/news-insights/product-news/introducing-github-copilot-ai-pair-programmer/",
+        "Microsoft, Introducing Copilot+ PCs (2024): https://blogs.microsoft.com/blog/2024/05/20/introducing-copilot-pcs/"
       ]
     },
     "post/history-of-microsoft/index.ko.md": {
       "source": "post/history-of-microsoft/index.md",
-      "sourceHash": "ab1a9bfa6cfc1972b79cf14a146be4d83ef95f3e74025e627bfc9d491ad1d6d2",
-      "translationHash": "126a22378513eb6432cbd35b70f24061872d7afbcd55f64ded3e8b707853a395",
+      "sourceHash": "47baadb9cbbb4de50b5ab91dbb2021923c123dd61f27d08360098c3745ab6e1f",
+      "translationHash": "64b99a73bd8291403f20d746501e2dda2940c4d09c91320cda0b58a8c9a06765",
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
@@ -435,7 +507,7 @@
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the ko edition with the Japanese introduction and all six numbered sections, including the four section 4 subsections. Expanded the former two-section summary to full source coverage; checked for omissions and material meaning changes."
+          "note": "Compared the ko edition with the Japanese introduction and all six numbered sections, including the four section 4 subsections. Expanded the former two-section summary to full source coverage; checked for omissions and material meaning changes. On 2026-12-19, revised section 5 in all 12 editions to distinguish the 2019 Azure-exclusive partnership terms from the April 2026 amendment. The current amendment keeps Microsoft as primary cloud partner, permits OpenAI products on other clouds, and makes Microsoft’s model/product IP license non-exclusive through 2032. Also replaced sweeping integration and market-dominance claims with dated product announcements: ChatGPT release, Bing/Edge preview, Bing Chat rename, Microsoft 365 Copilot availability, Security Copilot announcement, GitHub Copilot’s earlier technical preview, and Copilot+ PC/NPU launch details. Checked against Microsoft, OpenAI, and GitHub primary sources."
         },
         "terminology": {
           "status": "checked",
@@ -443,7 +515,7 @@
         },
         "mathematics": {
           "status": "not_applicable",
-          "note": "No mathematical derivations or formulas. Dates, amounts, and quantities were compared with the Japanese source; underlying historical assertions were not comprehensively fact-checked."
+          "note": "No mathematical derivations or formulas. Dates, amounts, and quantities were compared with the Japanese source; underlying historical assertions were not comprehensively fact-checked. Section 5 investment amount, dates, agreement term, and Copilot+ NPU figure were checked against first-party sources."
         },
         "code": {
           "status": "not_applicable",
@@ -451,14 +523,14 @@
         },
         "links": {
           "status": "checked",
-          "note": "Checked both localized internal article links for ko: live destination routes returned HTTP 200, and the article-only Hugo render contains the correct language-specific hrefs. Also consulted primary Microsoft history, Facts About Microsoft, Nadella appointment, OpenAI partnership, Copilot+ PC, and U.S. DOJ antitrust pages."
+          "note": "The two localized internal hrefs are present in the ko source and still target the localized routes; the recorded live-route check predates the latest prose edits, so regenerate the article-only render before publication verification."
         }
       },
-      "summary": "AI comparison of the ko edition against the Japanese source. Replaced the former two-section summary with a full translation of the introduction and all six sections, including the four section 4 subsections, and localized both internal links.",
+      "summary": "AI comparison of the ko edition against the Japanese source. Replaced the former two-section summary with a full translation of the introduction and all six sections, including the four section 4 subsections, and localized both internal links. On 2026-12-19, revised section 5 across all 12 existing translations to reflect the original 2019 Microsoft–OpenAI investment and Azure partnership, the current April 2026 amended cloud and IP terms, the dated 2021–24 Copilot product history, and Copilot+ PC NPU launch details. Removed unsourced market-rank, productivity, leadership, and hardware-standard claims. The Japanese source and translations now have matching four-paragraph coverage.",
       "limitations": [
         "AI reviewer; no native-language editor sign-off.",
-        "Source historical claims were not comprehensively fact-checked; examples include exact MS-DOS transaction terms, antitrust remedy history, Nokia impairment amount, Azure market ranking, and evolving product claims.",
-        "Review is article and translation-scope only; no full-site accessibility, visual, performance, or deployed-page review is recorded here."
+        "Review is article and translation-scope only; no full-site accessibility, visual, performance, or deployed-page review is recorded here.",
+        "This remains a targeted, incomplete historical fact-check. Section 5 partnership and product chronology was checked through April 2026; other claims still need verification, including exact MS-DOS transaction terms, antitrust remedy chronology, Nokia impairment amount, Azure market ranking, and remaining evolving product claims."
       ],
       "referencesChecked": [
         "Microsoft Learn, The History of Microsoft - 1975: https://learn.microsoft.com/en-us/shows/history/history-of-microsoft-1975",
@@ -468,13 +540,21 @@
         "Microsoft, Introducing Copilot+ PCs (2024): https://blogs.microsoft.com/blog/2024/05/20/introducing-Copilot-pcs/",
         "U.S. Department of Justice, Microsoft antitrust settlement (2001): https://www.justice.gov/archive/opa/pr/2001/November/01_at_569.htm",
         "Internal ko iPhone history: https://kenji.blog/ko/p/history-of-iphone/",
-        "Internal ko search-engine article: https://kenji.blog/ko/p/how-search-engines-work/"
+        "Internal ko search-engine article: https://kenji.blog/ko/p/how-search-engines-work/",
+        "Microsoft, OpenAI forms exclusive computing partnership (2019): https://news.microsoft.com/source/2019/07/22/openai-forms-exclusive-computing-partnership-with-microsoft-to-build-new-azure-ai-supercomputing-technologies/",
+        "Microsoft, The next phase of the Microsoft-OpenAI partnership (amended agreement, 2026): https://blogs.microsoft.com/blog/2026/04/27/the-next-phase-of-the-microsoft-openai-partnership/",
+        "OpenAI, Introducing ChatGPT (2022): https://openai.com/index/chatgpt/",
+        "Microsoft, Reinventing search with a new AI-powered Bing and Edge (2023): https://blogs.microsoft.com/blog/2023/02/07/reinventing-search-with-a-new-ai-powered-microsoft-bing-and-edge-your-copilot-for-the-web/",
+        "Microsoft, Announcing Microsoft Copilot and Microsoft 365 Copilot availability (2023): https://blogs.microsoft.com/blog/2023/09/21/announcing-microsoft-copilot-your-everyday-ai-companion/",
+        "Microsoft, Introducing Microsoft Security Copilot (2023): https://blogs.microsoft.com/blog/2023/03/28/introducing-microsoft-security-copilot-empowering-defenders-at-the-speed-of-ai/",
+        "GitHub, Introducing GitHub Copilot (2021 technical preview): https://github.blog/news-insights/product-news/introducing-github-copilot-ai-pair-programmer/",
+        "Microsoft, Introducing Copilot+ PCs (2024): https://blogs.microsoft.com/blog/2024/05/20/introducing-copilot-pcs/"
       ]
     },
     "post/history-of-microsoft/index.zh-cn.md": {
       "source": "post/history-of-microsoft/index.md",
-      "sourceHash": "ab1a9bfa6cfc1972b79cf14a146be4d83ef95f3e74025e627bfc9d491ad1d6d2",
-      "translationHash": "caa7f70c4a2c6cfd1a9be8c99f0b54a6e50c45167fb3f3d450a1416bf375bf9f",
+      "sourceHash": "47baadb9cbbb4de50b5ab91dbb2021923c123dd61f27d08360098c3745ab6e1f",
+      "translationHash": "1be9d15eb394c4d1456c0d0419295ae05c1e1364aa95754a0c833338feb62b7c",
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
@@ -482,7 +562,7 @@
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the zh-cn edition with the Japanese introduction and all six numbered sections, including the four section 4 subsections. Expanded the former two-section summary to full source coverage; checked for omissions and material meaning changes."
+          "note": "Compared the zh-cn edition with the Japanese introduction and all six numbered sections, including the four section 4 subsections. Expanded the former two-section summary to full source coverage; checked for omissions and material meaning changes. On 2026-12-19, revised section 5 in all 12 editions to distinguish the 2019 Azure-exclusive partnership terms from the April 2026 amendment. The current amendment keeps Microsoft as primary cloud partner, permits OpenAI products on other clouds, and makes Microsoft’s model/product IP license non-exclusive through 2032. Also replaced sweeping integration and market-dominance claims with dated product announcements: ChatGPT release, Bing/Edge preview, Bing Chat rename, Microsoft 365 Copilot availability, Security Copilot announcement, GitHub Copilot’s earlier technical preview, and Copilot+ PC/NPU launch details. Checked against Microsoft, OpenAI, and GitHub primary sources."
         },
         "terminology": {
           "status": "checked",
@@ -490,7 +570,7 @@
         },
         "mathematics": {
           "status": "not_applicable",
-          "note": "No mathematical derivations or formulas. Dates, amounts, and quantities were compared with the Japanese source; underlying historical assertions were not comprehensively fact-checked."
+          "note": "No mathematical derivations or formulas. Dates, amounts, and quantities were compared with the Japanese source; underlying historical assertions were not comprehensively fact-checked. Section 5 investment amount, dates, agreement term, and Copilot+ NPU figure were checked against first-party sources."
         },
         "code": {
           "status": "not_applicable",
@@ -498,14 +578,14 @@
         },
         "links": {
           "status": "checked",
-          "note": "Checked both localized internal article links for zh-cn: live destination routes returned HTTP 200, and the article-only Hugo render contains the correct language-specific hrefs. Also consulted primary Microsoft history, Facts About Microsoft, Nadella appointment, OpenAI partnership, Copilot+ PC, and U.S. DOJ antitrust pages."
+          "note": "The two localized internal hrefs are present in the zh-cn source and still target the localized routes; the recorded live-route check predates the latest prose edits, so regenerate the article-only render before publication verification."
         }
       },
-      "summary": "AI comparison of the zh-cn edition against the Japanese source. Replaced the former two-section summary with a full translation of the introduction and all six sections, including the four section 4 subsections, and localized both internal links.",
+      "summary": "AI comparison of the zh-cn edition against the Japanese source. Replaced the former two-section summary with a full translation of the introduction and all six sections, including the four section 4 subsections, and localized both internal links. On 2026-12-19, revised section 5 across all 12 existing translations to reflect the original 2019 Microsoft–OpenAI investment and Azure partnership, the current April 2026 amended cloud and IP terms, the dated 2021–24 Copilot product history, and Copilot+ PC NPU launch details. Removed unsourced market-rank, productivity, leadership, and hardware-standard claims. The Japanese source and translations now have matching four-paragraph coverage.",
       "limitations": [
         "AI reviewer; no native-language editor sign-off.",
-        "Source historical claims were not comprehensively fact-checked; examples include exact MS-DOS transaction terms, antitrust remedy history, Nokia impairment amount, Azure market ranking, and evolving product claims.",
-        "Review is article and translation-scope only; no full-site accessibility, visual, performance, or deployed-page review is recorded here."
+        "Review is article and translation-scope only; no full-site accessibility, visual, performance, or deployed-page review is recorded here.",
+        "This remains a targeted, incomplete historical fact-check. Section 5 partnership and product chronology was checked through April 2026; other claims still need verification, including exact MS-DOS transaction terms, antitrust remedy chronology, Nokia impairment amount, Azure market ranking, and remaining evolving product claims."
       ],
       "referencesChecked": [
         "Microsoft Learn, The History of Microsoft - 1975: https://learn.microsoft.com/en-us/shows/history/history-of-microsoft-1975",
@@ -515,13 +595,21 @@
         "Microsoft, Introducing Copilot+ PCs (2024): https://blogs.microsoft.com/blog/2024/05/20/introducing-Copilot-pcs/",
         "U.S. Department of Justice, Microsoft antitrust settlement (2001): https://www.justice.gov/archive/opa/pr/2001/November/01_at_569.htm",
         "Internal zh-cn iPhone history: https://kenji.blog/zh-cn/p/history-of-iphone/",
-        "Internal zh-cn search-engine article: https://kenji.blog/zh-cn/p/how-search-engines-work/"
+        "Internal zh-cn search-engine article: https://kenji.blog/zh-cn/p/how-search-engines-work/",
+        "Microsoft, OpenAI forms exclusive computing partnership (2019): https://news.microsoft.com/source/2019/07/22/openai-forms-exclusive-computing-partnership-with-microsoft-to-build-new-azure-ai-supercomputing-technologies/",
+        "Microsoft, The next phase of the Microsoft-OpenAI partnership (amended agreement, 2026): https://blogs.microsoft.com/blog/2026/04/27/the-next-phase-of-the-microsoft-openai-partnership/",
+        "OpenAI, Introducing ChatGPT (2022): https://openai.com/index/chatgpt/",
+        "Microsoft, Reinventing search with a new AI-powered Bing and Edge (2023): https://blogs.microsoft.com/blog/2023/02/07/reinventing-search-with-a-new-ai-powered-microsoft-bing-and-edge-your-copilot-for-the-web/",
+        "Microsoft, Announcing Microsoft Copilot and Microsoft 365 Copilot availability (2023): https://blogs.microsoft.com/blog/2023/09/21/announcing-microsoft-copilot-your-everyday-ai-companion/",
+        "Microsoft, Introducing Microsoft Security Copilot (2023): https://blogs.microsoft.com/blog/2023/03/28/introducing-microsoft-security-copilot-empowering-defenders-at-the-speed-of-ai/",
+        "GitHub, Introducing GitHub Copilot (2021 technical preview): https://github.blog/news-insights/product-news/introducing-github-copilot-ai-pair-programmer/",
+        "Microsoft, Introducing Copilot+ PCs (2024): https://blogs.microsoft.com/blog/2024/05/20/introducing-copilot-pcs/"
       ]
     },
     "post/history-of-microsoft/index.zh-tw.md": {
       "source": "post/history-of-microsoft/index.md",
-      "sourceHash": "ab1a9bfa6cfc1972b79cf14a146be4d83ef95f3e74025e627bfc9d491ad1d6d2",
-      "translationHash": "91f43bdcbf7bb75c98a8f28023424f2f48f34c322aaaa9709cec6ac067bf7cde",
+      "sourceHash": "47baadb9cbbb4de50b5ab91dbb2021923c123dd61f27d08360098c3745ab6e1f",
+      "translationHash": "356d50aaf32935b51cf12dbc6aee0131fd5808d0a0e6e93509cc2a27ba98f846",
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
@@ -529,7 +617,7 @@
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the zh-tw edition with the Japanese introduction and all six numbered sections, including the four section 4 subsections. Expanded the former two-section summary to full source coverage; checked for omissions and material meaning changes."
+          "note": "Compared the zh-tw edition with the Japanese introduction and all six numbered sections, including the four section 4 subsections. Expanded the former two-section summary to full source coverage; checked for omissions and material meaning changes. On 2026-12-19, revised section 5 in all 12 editions to distinguish the 2019 Azure-exclusive partnership terms from the April 2026 amendment. The current amendment keeps Microsoft as primary cloud partner, permits OpenAI products on other clouds, and makes Microsoft’s model/product IP license non-exclusive through 2032. Also replaced sweeping integration and market-dominance claims with dated product announcements: ChatGPT release, Bing/Edge preview, Bing Chat rename, Microsoft 365 Copilot availability, Security Copilot announcement, GitHub Copilot’s earlier technical preview, and Copilot+ PC/NPU launch details. Checked against Microsoft, OpenAI, and GitHub primary sources."
         },
         "terminology": {
           "status": "checked",
@@ -537,7 +625,7 @@
         },
         "mathematics": {
           "status": "not_applicable",
-          "note": "No mathematical derivations or formulas. Dates, amounts, and quantities were compared with the Japanese source; underlying historical assertions were not comprehensively fact-checked."
+          "note": "No mathematical derivations or formulas. Dates, amounts, and quantities were compared with the Japanese source; underlying historical assertions were not comprehensively fact-checked. Section 5 investment amount, dates, agreement term, and Copilot+ NPU figure were checked against first-party sources."
         },
         "code": {
           "status": "not_applicable",
@@ -545,14 +633,14 @@
         },
         "links": {
           "status": "checked",
-          "note": "Checked both localized internal article links for zh-tw: live destination routes returned HTTP 200, and the article-only Hugo render contains the correct language-specific hrefs. Also consulted primary Microsoft history, Facts About Microsoft, Nadella appointment, OpenAI partnership, Copilot+ PC, and U.S. DOJ antitrust pages."
+          "note": "The two localized internal hrefs are present in the zh-tw source and still target the localized routes; the recorded live-route check predates the latest prose edits, so regenerate the article-only render before publication verification."
         }
       },
-      "summary": "AI comparison of the zh-tw edition against the Japanese source. Replaced the former two-section summary with a full translation of the introduction and all six sections, including the four section 4 subsections, and localized both internal links.",
+      "summary": "AI comparison of the zh-tw edition against the Japanese source. Replaced the former two-section summary with a full translation of the introduction and all six sections, including the four section 4 subsections, and localized both internal links. On 2026-12-19, revised section 5 across all 12 existing translations to reflect the original 2019 Microsoft–OpenAI investment and Azure partnership, the current April 2026 amended cloud and IP terms, the dated 2021–24 Copilot product history, and Copilot+ PC NPU launch details. Removed unsourced market-rank, productivity, leadership, and hardware-standard claims. The Japanese source and translations now have matching four-paragraph coverage.",
       "limitations": [
         "AI reviewer; no native-language editor sign-off.",
-        "Source historical claims were not comprehensively fact-checked; examples include exact MS-DOS transaction terms, antitrust remedy history, Nokia impairment amount, Azure market ranking, and evolving product claims.",
-        "Review is article and translation-scope only; no full-site accessibility, visual, performance, or deployed-page review is recorded here."
+        "Review is article and translation-scope only; no full-site accessibility, visual, performance, or deployed-page review is recorded here.",
+        "This remains a targeted, incomplete historical fact-check. Section 5 partnership and product chronology was checked through April 2026; other claims still need verification, including exact MS-DOS transaction terms, antitrust remedy chronology, Nokia impairment amount, Azure market ranking, and remaining evolving product claims."
       ],
       "referencesChecked": [
         "Microsoft Learn, The History of Microsoft - 1975: https://learn.microsoft.com/en-us/shows/history/history-of-microsoft-1975",
@@ -562,7 +650,15 @@
         "Microsoft, Introducing Copilot+ PCs (2024): https://blogs.microsoft.com/blog/2024/05/20/introducing-Copilot-pcs/",
         "U.S. Department of Justice, Microsoft antitrust settlement (2001): https://www.justice.gov/archive/opa/pr/2001/November/01_at_569.htm",
         "Internal zh-tw iPhone history: https://kenji.blog/zh-tw/p/history-of-iphone/",
-        "Internal zh-tw search-engine article: https://kenji.blog/zh-tw/p/how-search-engines-work/"
+        "Internal zh-tw search-engine article: https://kenji.blog/zh-tw/p/how-search-engines-work/",
+        "Microsoft, OpenAI forms exclusive computing partnership (2019): https://news.microsoft.com/source/2019/07/22/openai-forms-exclusive-computing-partnership-with-microsoft-to-build-new-azure-ai-supercomputing-technologies/",
+        "Microsoft, The next phase of the Microsoft-OpenAI partnership (amended agreement, 2026): https://blogs.microsoft.com/blog/2026/04/27/the-next-phase-of-the-microsoft-openai-partnership/",
+        "OpenAI, Introducing ChatGPT (2022): https://openai.com/index/chatgpt/",
+        "Microsoft, Reinventing search with a new AI-powered Bing and Edge (2023): https://blogs.microsoft.com/blog/2023/02/07/reinventing-search-with-a-new-ai-powered-microsoft-bing-and-edge-your-copilot-for-the-web/",
+        "Microsoft, Announcing Microsoft Copilot and Microsoft 365 Copilot availability (2023): https://blogs.microsoft.com/blog/2023/09/21/announcing-microsoft-copilot-your-everyday-ai-companion/",
+        "Microsoft, Introducing Microsoft Security Copilot (2023): https://blogs.microsoft.com/blog/2023/03/28/introducing-microsoft-security-copilot-empowering-defenders-at-the-speed-of-ai/",
+        "GitHub, Introducing GitHub Copilot (2021 technical preview): https://github.blog/news-insights/product-news/introducing-github-copilot-ai-pair-programmer/",
+        "Microsoft, Introducing Copilot+ PCs (2024): https://blogs.microsoft.com/blog/2024/05/20/introducing-copilot-pcs/"
       ]
     }
   },

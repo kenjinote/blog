@@ -74,15 +74,12 @@ Microsoft boldly moved its main Office suite from packaged software sold with a 
 
 Nadella introduced the idea of a “growth mindset,” developed by Stanford professor Carol Dweck, across the company. He strongly encouraged a shift from an arrogant “know-it-all” culture to a humble “learn-it-all” culture. The company revised employee evaluations, worked to reduce conflict between divisions and promote collaboration, and built an organization based on empathy. These changes became a crucial foundation for Microsoft’s renewed innovation.
 
-## 5. A new leader in the AI era: The historic OpenAI partnership and the birth of Copilot
+## 5. Microsoft and OpenAI: partnership terms and Copilot products
 
-After its successful shift to cloud services helped it return to the top ranks of the world’s most valuable companies, Microsoft made an unusually bold and strategic move in the next major wave of industrial change: artificial intelligence (AI).
-
-At the center was a historic strategic partnership with OpenAI, a leading generative AI company. In 2019, before the AI boom had fully taken off, Microsoft made an initial investment of $1 billion in OpenAI and made Azure its exclusive cloud-computing provider. Over the following years, the companies strengthened their relationship with further investments worth billions of dollars and joint development of AI-focused supercomputers.
-
-In late 2022, OpenAI released ChatGPT, setting off an unprecedented AI boom around the world. Microsoft rapidly began integrating OpenAI’s advanced models, including GPT-4, throughout its product portfolio. The AI assistant named Microsoft Copilot—first introduced as Bing Chat—is more than a chatbot. It has been incorporated across digital environments to dramatically improve productivity: into Windows itself; Microsoft 365 applications such as Word, Excel, and PowerPoint; GitHub Copilot, which helps developers generate code; and even cybersecurity products.
-
-Microsoft also challenged Google directly in the [search engine](/en/p/how-search-engines-work/) market, long dominated by Google, with a new version of Bing that quickly integrated AI chat. This signaled Microsoft’s determination to lead in the new AI paradigm after losing platform dominance to Google and Apple during the mobile era. The company also announced the Copilot+ PC category, with neural processing units (NPUs) designed for AI tasks, and began building a new hardware standard for the AI era.
+A major step in Microsoft’s AI work was its partnership with OpenAI. In July 2019, Microsoft announced a multiyear partnership and a $1 billion investment to develop AI supercomputing technologies on Azure. Under the initial agreement, Azure was OpenAI’s exclusive cloud-computing provider.
+The companies later amended their agreement. Under the April 2026 amendment, Microsoft remains OpenAI’s primary cloud partner, with OpenAI products shipping first on Azure unless Microsoft cannot and chooses not to support the required capabilities; OpenAI can serve all its products on other cloud providers. Microsoft’s license to OpenAI intellectual property for models and products was extended through 2032 but became non-exclusive.
+After OpenAI released ChatGPT in November 2022, Microsoft introduced generative-AI features in several products over time. In February 2023 it previewed Edge and the [Bing search engine](/en/p/how-search-engines-work/) with AI chat; in November, Bing Chat was renamed Microsoft Copilot. Microsoft 365 Copilot became generally available to enterprise customers in November 2023, and Microsoft Security Copilot was announced in March 2023. GitHub Copilot is a separate coding product whose technical preview began in 2021.
+In May 2024, Microsoft announced Copilot+ PCs, a category of Windows PCs designed for AI tasks and equipped with a neural processing unit (NPU). The first announced devices had NPUs rated at 40 or more TOPS and became available in June 2024.
 
 ## 6. Conclusion: The future imagined by a technology giant that keeps changing
 

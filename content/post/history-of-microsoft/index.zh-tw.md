@@ -71,13 +71,12 @@ Microsoft 將 Office 從每隔幾年購買一次的永久授權軟體，轉型�
 
 納德拉在公司推廣史丹佛大學教授卡蘿・杜維克提出的「成長型思維」。他鼓勵員工從「什麼都懂」轉向「持續學習」，並重視跨部門合作與同理心。這種文化轉變成為 Microsoft 重啟創新的重要基礎。
 
-## 5. AI 時代的新競逐者：與 OpenAI 合作及 Copilot 誕生
+## 5. Microsoft 與 OpenAI：合作關係與 Copilot 產品
 
-藉由雲端事業重振旗鼓後，Microsoft 對人工智慧（AI）採取了積極且具策略性的布局。核心之一是與生成式 AI 領導者 OpenAI 建立合作關係。2019 年，Microsoft 投資 OpenAI 10 億美元，並讓 Azure 成為 OpenAI 的雲端運算平台。之後雙方持續進行數十億美元規模的投資與 AI 超級電腦開發合作。
-
-2022 年底，OpenAI 推出 ChatGPT，引發全球 AI 熱潮。Microsoft 隨即迅速把 GPT-4 等模型整合到自家產品中。這項 AI 助理最初以 Bing Chat 發表，後稱 Microsoft Copilot，並被整合至 Windows、Word、Excel、PowerPoint 等 Microsoft 365 應用程式、開發者工具 GitHub Copilot，以及資安產品，協助使用者完成工作。
-
-在 Google 長期占優勢的[搜尋引擎](/zh-tw/p/how-search-engines-work/)市場中，Microsoft 也透過整合 AI 對話功能的 Bing 展開競爭。這展現了公司希望在 AI 新典範中掌握主導權的企圖。Microsoft 另推出搭載 NPU（神經網路處理器）、專為 AI 運算設計的 Copilot+ PC，嘗試建立新的硬體類別。
+Microsoft AI 業務的重要里程碑之一，是與 OpenAI 建立合作關係。2019 年 7 月，Microsoft 宣布投資 OpenAI 10 億美元，並簽訂多年合作協議，在 Azure 上共同開發 AI 超級電腦技術。依照最初協議，Azure 是 OpenAI 獨家的雲端運算供應商。
+之後雙方修改了協議條款。根據 2026 年 4 月的修訂，Microsoft 仍是 OpenAI 的主要雲端合作夥伴，OpenAI 產品會優先在 Azure 推出，除非 Microsoft 無法且選擇不提供必要功能；但 OpenAI 也能透過其他雲端供應商提供所有產品。Microsoft 對 OpenAI 模型與產品智慧財產權的授權延長至 2032 年，但不再具有專屬性。
+OpenAI 於 2022 年 11 月推出 ChatGPT 後，Microsoft 陸續在多項產品加入生成式 AI 功能。2023 年 2 月，Microsoft 預覽整合 AI 對話功能的 Edge 與[Bing 搜尋引擎](/zh-tw/p/how-search-engines-work/)；同年 11 月，Bing Chat 更名為 Microsoft Copilot。Microsoft 365 Copilot 於 2023 年 11 月開始向企業客戶全面提供，Microsoft Security Copilot 則於同年 3 月發表。GitHub Copilot 是獨立的程式開發輔助產品，技術預覽於 2021 年開始。
+2024 年 5 月，Microsoft 宣布推出專為 AI 工作設計並配備神經網路處理器（NPU）的 Windows PC 類別 Copilot+ PC。首批公布的裝置 NPU 效能達 40 TOPS 以上，並於 2024 年 6 月上市。
 
 ## 6. 結語：持續轉型的科技巨擘與未來
 

@@ -71,13 +71,12 @@ Microsoft는 몇 년마다 구매하는 영구 라이선스 Office에서 클라�
 
 나델라는 스탠퍼드대 캐럴 드웩 교수가 제안한 ‘성장 마인드셋’을 조직에 도입했습니다. 모든 것을 안다고 여기는 태도에서 계속 배우려는 태도로 옮겨 가도록 독려하고, 부서 간 협업과 공감을 강조했습니다. 이러한 문화 변화는 혁신을 다시 추진하는 토대가 되었습니다.
 
-## 5. AI 시대의 새로운 주자: OpenAI 협력과 Copilot의 등장
+## 5. Microsoft와 OpenAI의 협력 및 Copilot 제품
 
-클라우드 사업으로 회복한 Microsoft는 인공지능(AI) 분야에 전략적으로 투자했습니다. 핵심은 생성형 AI 기업 OpenAI와의 파트너십입니다. 2019년 Microsoft는 OpenAI에 10억 달러를 투자하고 Azure를 주요 클라우드 컴퓨팅 플랫폼으로 제공했습니다. 이후에도 대규모 투자를 이어 가고 AI용 슈퍼컴퓨터 개발에 협력했습니다.
-
-2022년 말 ChatGPT가 공개되어 세계적인 관심을 모으자, Microsoft는 GPT-4 등의 모델을 제품에 빠르게 통합했습니다. 처음 Bing Chat이라는 이름으로 발표된 Microsoft Copilot은 Windows, Word·Excel·PowerPoint 등 Microsoft 365 앱, 개발자를 위한 GitHub Copilot, 보안 제품 등에 탑재되어 사용자의 작업을 돕는 AI 도우미로 자리 잡았습니다.
-
-Google이 강세를 보였던 [검색 엔진](/ko/p/how-search-engines-work/) 시장에서도 Microsoft는 AI 채팅을 통합한 Bing으로 경쟁에 나섰습니다. 모바일 시대의 주도권을 놓친 경험을 바탕으로 AI 시대에는 주도권을 확보하려는 전략으로 볼 수 있습니다. 또한 AI 처리용 NPU(신경망 처리 장치)를 탑재한 Copilot+ PC를 발표해 새 하드웨어 범주를 제시했습니다.
+Microsoft의 AI 사업에서 중요한 전환점 중 하나는 OpenAI와의 협력이었습니다. 2019년 7월 Microsoft는 OpenAI에 10억 달러를 투자하고 Azure에서 AI 슈퍼컴퓨팅 기술을 공동 개발하는 다년간의 파트너십을 발표했습니다. 초기 계약에서 Azure는 OpenAI의 독점 클라우드 컴퓨팅 제공업체였습니다.
+이후 양사는 계약 조건을 수정했습니다. 2026년 4월 수정 계약에 따라 Microsoft는 OpenAI의 주요 클라우드 파트너로 남고 OpenAI 제품은 Azure에서 먼저 출시됩니다. 단, Microsoft가 필요한 기능을 지원할 수 없고 지원하지 않기로 선택한 경우는 예외입니다. OpenAI는 다른 클라우드에서도 모든 제품을 제공할 수 있습니다. OpenAI 모델과 제품에 대한 Microsoft의 지식재산권 라이선스는 2032년까지 연장됐지만 독점권은 사라졌습니다.
+OpenAI가 2022년 11월 ChatGPT를 공개한 뒤 Microsoft는 여러 제품에 생성형 AI 기능을 순차적으로 도입했습니다. 2023년 2월 AI 채팅 기능을 갖춘 Edge와 [Bing 검색 엔진](/ko/p/how-search-engines-work/)을 프리뷰로 공개했고, 11월에는 Bing Chat의 이름을 Microsoft Copilot으로 바꿨습니다. Microsoft 365 Copilot은 2023년 11월 기업 고객에게 일반 제공되기 시작했으며 Microsoft Security Copilot은 같은 해 3월 발표됐습니다. GitHub Copilot은 별도의 코딩 지원 제품으로, 2021년에 기술 프리뷰가 시작됐습니다.
+2024년 5월 Microsoft는 AI 작업용 NPU(신경망 처리 장치)를 탑재한 Windows PC 범주 Copilot+ PC를 발표했습니다. 처음 발표된 기기에는 40 TOPS 이상의 NPU가 탑재됐으며 2024년 6월부터 판매됐습니다.
 
 ## 6. 맺음말: 변화를 이어 가는 기술 기업의 미래
 

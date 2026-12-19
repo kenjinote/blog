@@ -74,15 +74,12 @@ Microsoft大胆将核心Office套件从永久授权、每隔几年才更换一�
 
 纳德拉将斯坦福大学教授卡罗尔·德韦克提出的“成长型思维”（growth mindset）引入整个公司。他大力推动从傲慢的“无所不知”（know-it-all）文化转向谦逊的“持续学习”（learn-it-all）文化。公司调整了员工考核制度，减少部门冲突、促进协作，并建立以同理心为基础的组织。这些变革成为Microsoft重塑创新能力的重要根基。
 
-## 5. AI时代的新领导者：与OpenAI的历史性合作及Copilot的诞生
+## 5. Microsoft与OpenAI：合作关系与Copilot产品
 
-成功转型云业务后，Microsoft重新跻身全球市值最高的公司之列。面对下一波产业变革浪潮——人工智能（AI），公司采取了前所未有的积极且具有战略性的行动。
-
-其核心是与生成式AI领域领军企业OpenAI建立历史性的战略合作关系。2019年，在AI热潮全面兴起之前，Microsoft向OpenAI进行了10亿美元的初始投资，并让Azure成为OpenAI独家的云计算服务提供商。此后几年，双方又通过数十亿美元的追加投资以及共同开发AI超级计算机，进一步巩固了合作关系。
-
-2022年末，OpenAI发布ChatGPT，在全球掀起前所未有的AI热潮。Microsoft随即以惊人的速度开始将OpenAI的先进模型（包括GPT-4）整合到全线产品中。名为Microsoft Copilot的AI助手（最初以Bing Chat的名称推出）远不只是聊天机器人。它被嵌入多种数字环境，旨在大幅提高用户生产力：Windows操作系统本身；Word、Excel和PowerPoint等Microsoft 365应用；帮助开发者生成代码的GitHub Copilot；甚至网络安全产品。
-
-在长期由Google占据主导地位的[搜索引擎](/zh-cn/p/how-search-engines-work/)市场，Microsoft也通过迅速整合AI聊天功能的新Bing向Google发起正面挑战。这表明，Microsoft在移动时代将平台主导权拱手让给Google和Apple之后，决心在AI这一新范式中掌握主导权。此外，公司还推出了配备神经处理单元（NPU）、专为AI任务设计的Copilot+ PC类别，并着手建立AI时代的新硬件标准。
+Microsoft的AI业务发展中，一个重要节点是与OpenAI建立合作关系。2019年7月，Microsoft宣布向OpenAI投资10亿美元，并达成一项多年合作协议，在Azure上共同开发AI超级计算技术。根据最初的协议，Azure是OpenAI独家的云计算服务提供商。
+此后双方修订了协议条款。根据2026年4月的修订协议，Microsoft仍是OpenAI的主要云合作伙伴，OpenAI产品将优先在Azure上推出，除非Microsoft无法且选择不提供必要能力；与此同时，OpenAI可以通过其他云服务提供所有产品。Microsoft对OpenAI模型和产品相关知识产权的许可延长至2032年，但不再具有独占性。
+OpenAI于2022年11月发布ChatGPT后，Microsoft陆续在多款产品中加入生成式AI功能。2023年2月，公司预览了带有AI聊天功能的Edge和[Bing搜索引擎](/zh-cn/p/how-search-engines-work/)；同年11月，Bing Chat更名为Microsoft Copilot。Microsoft 365 Copilot于2023年11月面向企业客户正式推出，Microsoft Security Copilot则于同年3月发布。GitHub Copilot是独立的编程辅助产品，其技术预览始于2021年。
+2024年5月，Microsoft发布了面向AI任务、配备神经处理单元（NPU）的Windows PC类别Copilot+ PC。首批公布的设备所配NPU性能达到40 TOPS或更高，并于2024年6月上市。
 
 ## 6. 结语：不断变革的科技巨头所描绘的未来
 
