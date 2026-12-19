@@ -93,7 +93,7 @@ Pritchard verteidigt Sicherheit als <strong>notwendige, aber nicht hinreichende 
 
 ## 4. Tugenderkenntnistheorie und KI-Erkenntnis
 
-- <strong>Ernest Sosas AAA-Modell</strong>: Wahres Wissen ist wie ein meisterhafter Bogenschuss: nicht nur *treffend* (Accurate) und *gekonnt* (Adroit), sondern *adäquat* (Apt) – der Treffer muss dem eigenen Können geschuldet sein, nicht einer Windböe oder einer plötzlichen Änderung der Windrichtung. Das ist eine Antwort innerhalb der Tugenderkenntnistheorie, kein allgemein akzeptierter Abschluss der Debatte.
+- <strong>Ernest Sosas AAA-Modell</strong>: Wahres Wissen ist wie ein meisterhafter Bogenschuss: nicht nur *treffend* (Accurate) und *gekonnt* (Adroit), sondern *adäquat* (Apt) – der Treffer muss dem eigenen Können geschuldet sein, nicht einer Windböe oder einer plötzlichen Änderung der Windrichtung. Das ist eine Antwort innerhalb der Tugenderkenntnistheorie, kein allgemein akzeptierter Abschluss der Debatte. Auf Überzeugungen übertragen heißt das: Genauigkeit bedeutet Wahrheit, Geschicklichkeit das Wirken einer kognitiven Kompetenz und Aptheit, dass die Überzeugung gerade dank dieser Kompetenz wahr ist. Sosa unterscheidet tierisches Wissen als apten Glauben von reflektivem Wissen, bei dem die Person diese Aptheit auch angemessen erkennen und verteidigen kann. [Sosas Aufsatz](https://media.philosophy.ox.ac.uk/assets/pdf_file/0018/909/A_VIRTUE_EPISTEMOLOGY.pdf)
 - <strong>Große Sprachmodelle (LLMs)</strong>: Der Gettier-Vergleich ist eine Analogie, keine Diagnose aller Sprachmodelle: Eine richtige Antwort allein zeigt weder, ob das System Wissen besitzt, noch ob die Grundlage zuverlässig ist.
 
 ### Edward Craigs genealogischer Ansatz zum Wissensbegriff

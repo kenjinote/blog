@@ -95,7 +95,7 @@ Pritchard défend la sûreté comme une condition <strong>nécessaire, mais non 
 
 ## 4. Épistémologie des vertus et modèles d'IA
 
-- <strong>Le modèle AAA d'Ernest Sosa</strong> : Dans le modèle de Sosa, le savoir est illustré par un tir à l’arc : *précis* (Accurate), *compétent* (Adroit), et surtout *approprié* (Apt) – le succès doit découler du talent du tireur et non d'une bourrasque de vent bienveillante. C’est une réponse de l’épistémologie des vertus, pas une solution universellement admise.
+- <strong>Le modèle AAA d'Ernest Sosa</strong> : Dans le modèle de Sosa, le savoir est illustré par un tir à l’arc : *précis* (Accurate), *compétent* (Adroit), et surtout *approprié* (Apt) – le succès doit découler du talent du tireur et non d'une bourrasque de vent bienveillante. C’est une réponse de l’épistémologie des vertus, pas une solution universellement admise. Appliqué aux croyances, Accurate signifie que la croyance est vraie, Adroit qu’elle manifeste une compétence cognitive, et Apt qu’elle est vraie grâce à cette compétence. Sosa distingue la connaissance animale (croyance apte) de la connaissance réflexive, qui exige aussi de reconnaître et de défendre adéquatement cette aptitude. [Article de Sosa](https://media.philosophy.ox.ac.uk/assets/pdf_file/0018/909/A_VIRTUE_EPISTEMOLOGY.pdf)
 - <strong>Les grands modèles de langage (LLM)</strong> : La comparaison avec Gettier est une analogie, et non un diagnostic général des modèles de langage : une réponse correcte ne prouve à elle seule ni que le système possède un savoir ni que son fondement est fiable.
 
 ### L’explication généalogique d’Edward Craig

@@ -109,7 +109,7 @@ JTB 분석을 수정하려는 여러 시도와는 다른 설명으로, 옥스퍼
 프리처드는 안전성을 지식의 <strong>필요조건이지만 충분조건은 아닌 것</strong>으로 봅니다. 따라서 안전성만으로 지식을 완전히 정의하지 않으며, 어떤 가능 상황을 ‘가깝다’고 볼지도 논쟁 중입니다. 이는 합의된 지식 정의가 아니라 하나의 이론적 제안입니다. [프리처드의 온건한 반행운 인식론 옹호](https://www.cambridge.org/core/books/abs/sensitivity-principle-in-epistemology/in-defence-of-modest-antiluck-epistemology/4BADF2C07E0A6B97E41C6C64F4952466)
 ## 4. 덕 인식론과 인공지능 시대의 함의
 
-- <strong>에르네스트 소사의 덕 인식론</strong>: 지식을 양궁의 '적격한 명중(Apt Belief)'에 비유. 지식이란 요행이 아니라 주체의 지적 능력과 탁월성에 기인한 성공이어야 함.
+- <strong>에르네스트 소사의 덕 인식론</strong>: 지식을 양궁의 '적격한 명중(Apt Belief)'에 비유. 지식이란 요행이 아니라 주체의 지적 능력과 탁월성에 기인한 성공이어야 함. 믿음에 적용하면 Accurate는 믿음이 참이라는 뜻이고, Adroit는 인지적 능력이 발휘되었다는 뜻이며, Apt는 그 능력 덕분에 믿음이 참이라는 뜻입니다. 소사는 apt한 믿음에 해당하는 동물적 지식과, 그 apt함을 적절히 알아차리고 옹호할 수 있어야 하는 성찰적 지식을 구분합니다. [소사의 논문](https://media.philosophy.ox.ac.uk/assets/pdf_file/0018/909/A_VIRTUE_EPISTEMOLOGY.pdf)
 - <strong>LLM(거대언어모델)의 게티어 역설</strong>: 게티어와의 비교는 비유이지 모든 언어 모델에 대한 진단은 아닙니다. 정답을 냈다는 사실만으로 시스템이 지식을 갖는지, 답의 근거가 신뢰할 만한지는 입증되지 않습니다.
 
 ### 에드워드 크레이그의 지식 개념 계보학적 설명

@@ -127,7 +127,7 @@ flowchart TD
 普里查德把安全性视为知识的<strong>必要条件，而非充分条件</strong>，因此并未将其当作知识的完整定义。哪些可能情形算“相近”仍有争论。这是他提出的一种理论方案，并非公认的知识定义。[普里查德对温和反运气认识论的辩护](https://www.cambridge.org/core/books/abs/sensitivity-principle-in-epistemology/in-defence-of-modest-antiluck-epistemology/4BADF2C07E0A6B97E41C6C64F4952466)
 ## 4. 德性认识论与知识的功能主义
 
-- <strong>索萨的德性认识论（Virtue Epistemology）</strong>：将知识比作射箭的“AAA模型”（Accurate 命中、Adroit 技艺精湛、Apt 适格）。知识是<strong>归因于主体智识德性与能力的认知成功</strong>，这一模型把知识解释为能力促成的认知成功，是应对盖梯尔案例的一种德性认识论思路。
+- <strong>索萨的德性认识论（Virtue Epistemology）</strong>：将知识比作射箭的“AAA模型”（Accurate 命中、Adroit 技艺精湛、Apt 适格）。知识是<strong>归因于主体智识德性与能力的认知成功</strong>，这一模型把知识解释为能力促成的认知成功，是应对盖梯尔案例的一种德性认识论思路。用于信念时，Accurate表示信念为真，Adroit表示信念体现了认知能力，Apt表示信念之所以为真是因为这种能力。索萨还区分动物性知识（适切的信念）与反思性知识；后者还要求主体能够恰当地认识并为这种适切性辩护。 [索萨的论文](https://media.philosophy.ox.ac.uk/assets/pdf_file/0018/909/A_VIRTUE_EPISTEMOLOGY.pdf)
 - <strong>爱德华·克雷格对知识概念的系谱解释</strong>：他以“自然状态”式的假设考察知识概念可能满足的社会需求。按照克雷格的解释，这一概念有助于识别和推荐<strong>可靠的信息提供者（Good Informant）</strong>；盖梯尔式的偶然正确并不能提供同样的可靠性保证。 [克雷格著作的牛津大学出版社简介](https://academic.oup.com/book/2660)
 
 ---

@@ -91,7 +91,7 @@ Pritchard defende a segurança como condição <strong>necessária, mas não suf
 
 ## 4. Epistemologia das virtudes e IA
 
-- <strong>O modelo AAA de Ernest Sosa</strong>: O conhecimento assemelha-se ao tiro com arco: deve ser preciso (Accurate), hábil (Adroit) e, sobretudo, apropriado (Apt) — a vitória deve provir da virtude do agente, não do acaso.
+- <strong>O modelo AAA de Ernest Sosa</strong>: O conhecimento assemelha-se ao tiro com arco: deve ser preciso (Accurate), hábil (Adroit) e, sobretudo, apropriado (Apt) — a vitória deve provir da virtude do agente, não do acaso. Aplicado às crenças: Accurate significa que a crença é verdadeira; Adroit, que manifesta uma competência cognitiva; e Apt, que é verdadeira graças a essa competência. Sosa distingue o conhecimento animal (crença apta) do conhecimento reflexivo, que também requer reconhecer e defender adequadamente essa aptidão. [artigo de Sosa](https://media.philosophy.ox.ac.uk/assets/pdf_file/0018/909/A_VIRTUE_EPISTEMOLOGY.pdf)
 - <strong>Modelos de linguagem (LLM)</strong>: A comparação com Gettier é uma analogia, não um diagnóstico geral dos modelos de linguagem: uma resposta correta, por si só, não prova que o sistema tenha conhecimento nem que sua base seja confiável.
 
 ### A explicação genealógica de Edward Craig

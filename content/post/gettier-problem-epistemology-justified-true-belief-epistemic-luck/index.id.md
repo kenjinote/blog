@@ -91,7 +91,7 @@ Pritchard membela keamanan sebagai syarat yang <strong>perlu, tetapi tidak cukup
 
 ## 4. Epistemologi Kebajikan dan AI
 
-- <strong>Model AAA Ernest Sosa</strong>: Pengetahuan ibarat memanah: harus tepat (Accurate), terampil (Adroit), dan pas (Apt) — keberhasilan harus berasal dari kebajikan intelektual sang agen, bukan dorongan angin kebetulan.
+- <strong>Model AAA Ernest Sosa</strong>: Pengetahuan ibarat memanah: harus tepat (Accurate), terampil (Adroit), dan pas (Apt) — keberhasilan harus berasal dari kebajikan intelektual sang agen, bukan dorongan angin kebetulan. Jika diterapkan pada keyakinan: Accurate berarti keyakinannya benar, Adroit berarti keyakinan itu menunjukkan kompetensi kognitif, dan Apt berarti keyakinan itu benar karena kompetensi tersebut. Sosa menyebut keyakinan apt sebagai animal knowledge dan membedakannya dari pengetahuan reflektif, yang juga menuntut subjek mengenali dan membela keaptan itu secara tepat. [tulisan Sosa](https://media.philosophy.ox.ac.uk/assets/pdf_file/0018/909/A_VIRTUE_EPISTEMOLOGY.pdf)
 - <strong>Model Bahasa Besar (LLM)</strong>: Perbandingan dengan Gettier adalah analogi, bukan diagnosis umum atas semua model bahasa: jawaban yang benar saja tidak membuktikan bahwa sistem memiliki pengetahuan atau dasar jawabannya dapat diandalkan.
 
 ### Penjelasan Genealogis Edward Craig tentang Konsep Pengetahuan

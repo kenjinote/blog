@@ -96,7 +96,7 @@ Pritchard defiende la seguridad como condición <strong>necesaria, pero no sufic
 
 ## 4. Epistemología de las virtudes y el dilema de la IA
 
-- <strong>El modelo AAA de Ernest Sosa</strong>: En el modelo de Sosa, el conocimiento se representa mediante un disparo de arco: certero (Accurate), diestro (Adroit) y oportuno (Apt), donde el éxito se atribuye a la competencia y virtud del agente, no a una ráfaga de viento favorable. Es una respuesta desde la epistemología de las virtudes, no una solución universalmente aceptada.
+- <strong>El modelo AAA de Ernest Sosa</strong>: En el modelo de Sosa, el conocimiento se representa mediante un disparo de arco: certero (Accurate), diestro (Adroit) y oportuno (Apt), donde el éxito se atribuye a la competencia y virtud del agente, no a una ráfaga de viento favorable. Es una respuesta desde la epistemología de las virtudes, no una solución universalmente aceptada. Aplicado a las creencias: Accurate significa que la creencia es verdadera; Adroit, que manifiesta una competencia cognitiva; y Apt, que es verdadera gracias a esa competencia. Sosa distingue el conocimiento animal (creencia apta) del conocimiento reflexivo, que requiere reconocer y poder defender adecuadamente esa aptitud. [ensayo de Sosa](https://media.philosophy.ox.ac.uk/assets/pdf_file/0018/909/A_VIRTUE_EPISTEMOLOGY.pdf)
 - <strong>Modelos masivos de lenguaje (LLM)</strong>: La comparación con Gettier es una analogía, no un diagnóstico general de los modelos de lenguaje: una respuesta correcta por sí sola no demuestra que el sistema tenga conocimiento ni que su fundamento sea fiable.
 
 ### La explicación genealógica de Edward Craig

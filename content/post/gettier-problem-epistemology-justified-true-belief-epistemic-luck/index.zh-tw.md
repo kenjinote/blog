@@ -121,7 +121,7 @@ flowchart TD
 普里查德將安全性視為知識的<strong>必要條件，而非充分條件</strong>，因此並未將其當作知識的完整定義。哪些可能情況算「相近」仍有爭論。這是他提出的一種理論方案，並非公認的知識定義。[普里查德對溫和反運氣認識論的辯護](https://www.cambridge.org/core/books/abs/sensitivity-principle-in-epistemology/in-defence-of-modest-antiluck-epistemology/4BADF2C07E0A6B97E41C6C64F4952466)
 ## 4. 德性認識論與知識的功能主義
 
-- <strong>索薩的德性認識論（Virtue Epistemology）</strong>：將知識比作射箭的「AAA模型」（Accurate 命中、Adroit 技藝精湛、Apt 適格）。知識是<strong>歸因於主體智識德性與能力的認知成功</strong>，此模型將知識解釋為能力促成的認知成功，是回應蓋梯爾案例的一種德性認識論思路。
+- <strong>索薩的德性認識論（Virtue Epistemology）</strong>：將知識比作射箭的「AAA模型」（Accurate 命中、Adroit 技藝精湛、Apt 適格）。知識是<strong>歸因於主體智識德性與能力的認知成功</strong>，此模型將知識解釋為能力促成的認知成功，是回應蓋梯爾案例的一種德性認識論思路。套用到信念上，Accurate 表示信念為真，Adroit 表示信念展現了認知能力，Apt 表示信念之所以為真是因為這種能力。索薩也區分動物性知識（適切的信念）與反思性知識；後者還要求主體能適當地認識並為這種適切性辯護。 [索薩的論文](https://media.philosophy.ox.ac.uk/assets/pdf_file/0018/909/A_VIRTUE_EPISTEMOLOGY.pdf)
 - <strong>愛德華·克雷格對知識概念的系譜解釋</strong>：他以「自然狀態」式的假設考察知識概念可能滿足的社會需求。按照克雷格的解釋，這個概念有助於識別和推薦<strong>可靠的資訊提供者（Good Informant）</strong>；蓋梯爾式的偶然正確，並不能提供同樣的可靠性保證。 [克雷格著作的牛津大學出版社簡介](https://academic.oup.com/book/2660)
 
 ---

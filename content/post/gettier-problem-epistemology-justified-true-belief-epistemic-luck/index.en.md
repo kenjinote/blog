@@ -328,6 +328,8 @@ The shot was <strong>Accurate</strong> (it hit the mark) and <strong>Adroit</str
 
 On Sosa’s account, knowledge is <strong>apt belief</strong>: true belief whose success is attributable to the agent’s competence. This offers one response to Gettier cases; virtue epistemology includes multiple approaches, and the adequacy of such accounts remains debated.
 
+[Sosa’s essay](https://media.philosophy.ox.ac.uk/assets/pdf_file/0018/909/A_VIRTUE_EPISTEMOLOGY.pdf)
+
 ### 4.2 Edward Craig’s Genealogical Account of the Concept of Knowledge
 
 In 1990, British philosopher <strong>Edward Craig</strong> published *Knowledge and the State of Nature*. His project is genealogical: rather than begin with necessary and sufficient conditions, he asks what social needs the concept of knowledge might serve.
