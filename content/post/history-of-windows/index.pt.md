@@ -34,7 +34,7 @@ Lançado em 1990, o Windows 3.0 passou a oferecer suporte a gráficos VGA e uma 
 
 ### Windows 3.1 (1992)
 
-O Windows 3.1 aprimorou os recursos multimídia e adicionou suporte às fontes TrueType, ajudando a levar os PCs gráficos a mais residências. No Japão, a combinação de DOS/V e Windows 3.1 também contribuiu para uma mudança histórica: a série PC-9800 da NEC começou a perder sua posição dominante.
+No Japão, o surgimento do DOS/V e a expansão do Windows fizeram parte de uma mudança mais ampla em direção a plataformas comuns. O mercado doméstico, no qual a série PC-9800 da NEC, baseada em especificações próprias, ocupava uma posição forte, também começou a mudar.
 
 ## 2. Uma revolução: Windows 95 e o início da era da internet
 
@@ -90,7 +90,9 @@ O XP trouxe a interface colorida e acessível “Luna”, aprimorou recursos mul
 
 Enquanto o Windows XP continuava em uso, ameaças online como malware e spyware evoluíam rapidamente. A arquitetura de segurança inicial do XP tinha cada vez mais dificuldade para lidar com elas.
 
-### Windows Vista (2006)
+### Windows Vista (2006–2007)
+
+O Windows Vista ficou disponível para empresas por meio de licenciamento por volume em 30 de novembro de 2006; o lançamento para consumidores ocorreu em 30 de janeiro de 2007.
 
 O Windows Vista foi desenvolvido para reforçar a segurança do sistema, inclusive com o Controle de Conta de Usuário (UAC), e introduziu a interface translúcida Aero. Porém, os avisos de segurança frequentes incomodavam alguns usuários e os requisitos de hardware eram altos para muitos computadores da época. Criticado pela lentidão, teve dificuldades comerciais.
 

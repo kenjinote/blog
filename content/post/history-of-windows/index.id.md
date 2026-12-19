@@ -34,7 +34,7 @@ Windows 3.0 yang dirilis pada 1990 mendukung grafis VGA dan antarmuka yang lebih
 
 ### Windows 3.1 (1992)
 
-Windows 3.1 meningkatkan kemampuan multimedia dan mendukung font TrueType, sehingga PC dengan GUI semakin banyak digunakan di rumah. Di Jepang, kombinasi DOS/V dan Windows 3.1 turut memicu perubahan bersejarah: dominasi seri NEC PC-9800 mulai melemah.
+Di Jepang, kemunculan DOS/V dan meluasnya Windows merupakan bagian dari pergeseran yang lebih luas menuju platform bersama. Pasar domestik, tempat seri PC-9800 NEC dengan spesifikasi proprieternya memiliki posisi kuat, juga mulai berubah.
 
 ## 2. Revolusi: Windows 95 dan awal era internet
 
@@ -90,7 +90,9 @@ XP memperkenalkan antarmuka “Luna” yang penuh warna dan ramah, kemampuan mul
 
 Saat Windows XP masih banyak digunakan, ancaman internet seperti malware dan spyware berkembang pesat. Arsitektur keamanan awal XP semakin sulit mengimbanginya.
 
-### Windows Vista (2006)
+### Windows Vista (2006–2007)
+
+Windows Vista tersedia bagi pelanggan bisnis melalui lisensi volume mulai 30 November 2006; peluncuran untuk konsumen menyusul pada 30 Januari 2007.
 
 Windows Vista dirancang untuk memperkuat keamanan sistem, antara lain dengan Kontrol Akun Pengguna (UAC), dan memperkenalkan antarmuka transparan Aero. Namun, peringatan keamanan yang sering muncul mengganggu sebagian pengguna, sedangkan kebutuhan perangkat kerasnya tinggi untuk banyak PC pada masa itu. Vista dikritik karena terasa lambat dan kurang berhasil secara komersial.
 

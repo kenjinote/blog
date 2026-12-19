@@ -3,8 +3,8 @@
   "reviews": {
     "post/history-of-windows/index.en.md": {
       "source": "post/history-of-windows/index.md",
-      "sourceHash": "e09c7f548e82921ce719f9d8fed8f5c5cb4d0544f61d3dc29b3c92dcf988e35a",
-      "translationHash": "e8d4f088bdbc3bc2b1e988de460e571861195cd4322847c4848bf46bfb668a7d",
+      "sourceHash": "e7b685fe8b9973051552ba4fd9e3b6b998f3a9462228a1e9310a5617c699e2cc",
+      "translationHash": "6886aca84951d24fc08ca2dc4ca148ab7233532735b06be5258f243aaed187ff",
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
@@ -12,7 +12,7 @@
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the en translation with the current Japanese source across the introduction, all seven numbered sections, all twelve subsections, and the conclusion. Expanded the former short summary to full coverage and retained the historical sequence, distinctions between product lines, and explanatory qualifications. On 2026-12-19, rechecked the complete edition after correcting the conclusion: the opening now describes Windows as an MS-DOS-based graphical environment and a widely used global platform, without the unsupported claim that billions of people use it daily; the 9x-to-NT transition is described as improving stability rather than eliminating all instability. The localized wording now preserves those qualifications."
+          "note": "Compared the en translation with the current Japanese source across the introduction, all seven numbered sections, all twelve subsections, and the conclusion. Expanded the former short summary to full coverage and retained the historical sequence, distinctions between product lines, and explanatory qualifications. On 2026-12-19, rechecked the complete edition after correcting the conclusion: the opening now describes Windows as an MS-DOS-based graphical environment and a widely used global platform, without the unsupported claim that billions of people use it daily; the 9x-to-NT transition is described as improving stability rather than eliminating all instability. The localized wording now preserves those qualifications. Supplemental comparison on 2026-12-19: qualified the introduction to PC operating systems, added separate 2006 business and 2007 consumer release dates for Vista, and reframed Japan’s DOS/V/Windows transition as part of a broader move toward common platforms rather than a direct cause of NEC’s decline."
         },
         "terminology": {
           "status": "checked",
@@ -31,7 +31,7 @@
           "note": "The WSL internal link is localized to en; the live locale route returned HTTP 200, and the article-only rendered page contains the localized href."
         }
       },
-      "summary": "Completed an AI full-section comparison of the en edition against the Japanese source. Expanded the former abbreviated overview to all eight major sections and twelve subsections, checked the Mermaid lineage diagram and localized WSL link, and incorporated source corrections about Windows 95 multitasking, XP/NT lineage, Windows 10 support, and Windows 11 AI availability. Supplemental fact review corrected the opening and conclusion in Japanese and this edition to avoid an unsupported daily-user count and an absolute stability claim; checked wording against Microsoft’s historical, lifecycle, and annual-report sources.",
+      "summary": "Completed an AI full-section comparison of the en edition against the Japanese source. Expanded the former abbreviated overview to all eight major sections and twelve subsections, checked the Mermaid lineage diagram and localized WSL link, and incorporated source corrections about Windows 95 multitasking, XP/NT lineage, Windows 10 support, and Windows 11 AI availability. Supplemental fact review corrected the opening and conclusion in Japanese and this edition to avoid an unsupported daily-user count and an absolute stability claim; checked wording against Microsoft’s historical, lifecycle, and annual-report sources. Updated the current edition to align with these fact-checked qualifications.",
       "limitations": [
         "Reviewer was Codex (AI); no native-language editor has signed off.",
         "Only selected historical and current claims were checked against Microsoft sources; the full history, regional PC-market claims, and all product evaluations were not independently fact-checked.",
@@ -51,8 +51,8 @@
     },
     "post/history-of-windows/index.es.md": {
       "source": "post/history-of-windows/index.md",
-      "sourceHash": "e09c7f548e82921ce719f9d8fed8f5c5cb4d0544f61d3dc29b3c92dcf988e35a",
-      "translationHash": "63814e9166f64794a3b0883e3b9518c1c0e6c71cf517d961e207df77fce1a295",
+      "sourceHash": "e7b685fe8b9973051552ba4fd9e3b6b998f3a9462228a1e9310a5617c699e2cc",
+      "translationHash": "e5589fb399a722d5513f8f85fcc6a5cd8f5efbe84e0639056f37d537d8478034",
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
@@ -60,7 +60,7 @@
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the es translation with the current Japanese source across the introduction, all seven numbered sections, all twelve subsections, and the conclusion. Expanded the former short summary to full coverage and retained the historical sequence, distinctions between product lines, and explanatory qualifications. On 2026-12-19, rechecked the complete edition after correcting the conclusion: the opening now describes Windows as an MS-DOS-based graphical environment and a widely used global platform, without the unsupported claim that billions of people use it daily; the 9x-to-NT transition is described as improving stability rather than eliminating all instability. The localized wording now preserves those qualifications."
+          "note": "Compared the es translation with the current Japanese source across the introduction, all seven numbered sections, all twelve subsections, and the conclusion. Expanded the former short summary to full coverage and retained the historical sequence, distinctions between product lines, and explanatory qualifications. On 2026-12-19, rechecked the complete edition after correcting the conclusion: the opening now describes Windows as an MS-DOS-based graphical environment and a widely used global platform, without the unsupported claim that billions of people use it daily; the 9x-to-NT transition is described as improving stability rather than eliminating all instability. The localized wording now preserves those qualifications. Supplemental comparison on 2026-12-19: qualified the introduction to PC operating systems, added separate 2006 business and 2007 consumer release dates for Vista, and reframed Japan’s DOS/V/Windows transition as part of a broader move toward common platforms rather than a direct cause of NEC’s decline."
         },
         "terminology": {
           "status": "checked",
@@ -79,7 +79,7 @@
           "note": "The WSL internal link is localized to es; the live locale route returned HTTP 200, and the article-only rendered page contains the localized href."
         }
       },
-      "summary": "Completed an AI full-section comparison of the es edition against the Japanese source. Expanded the former abbreviated overview to all eight major sections and twelve subsections, checked the Mermaid lineage diagram and localized WSL link, and incorporated source corrections about Windows 95 multitasking, XP/NT lineage, Windows 10 support, and Windows 11 AI availability. Supplemental fact review corrected the opening and conclusion in Japanese and this edition to avoid an unsupported daily-user count and an absolute stability claim; checked wording against Microsoft’s historical, lifecycle, and annual-report sources.",
+      "summary": "Completed an AI full-section comparison of the es edition against the Japanese source. Expanded the former abbreviated overview to all eight major sections and twelve subsections, checked the Mermaid lineage diagram and localized WSL link, and incorporated source corrections about Windows 95 multitasking, XP/NT lineage, Windows 10 support, and Windows 11 AI availability. Supplemental fact review corrected the opening and conclusion in Japanese and this edition to avoid an unsupported daily-user count and an absolute stability claim; checked wording against Microsoft’s historical, lifecycle, and annual-report sources. Updated the current edition to align with these fact-checked qualifications.",
       "limitations": [
         "Reviewer was Codex (AI); no native-language editor has signed off.",
         "Only selected historical and current claims were checked against Microsoft sources; the full history, regional PC-market claims, and all product evaluations were not independently fact-checked.",
@@ -99,8 +99,8 @@
     },
     "post/history-of-windows/index.fr.md": {
       "source": "post/history-of-windows/index.md",
-      "sourceHash": "e09c7f548e82921ce719f9d8fed8f5c5cb4d0544f61d3dc29b3c92dcf988e35a",
-      "translationHash": "3c16f1e3e905bea109e5e7bbcae355819011c004b0cab1b12c2df1406297491c",
+      "sourceHash": "e7b685fe8b9973051552ba4fd9e3b6b998f3a9462228a1e9310a5617c699e2cc",
+      "translationHash": "adddefb8ecb57d32e4a530b406f096e5c4e0652e70239c8d0113255adb6cb934",
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
@@ -108,7 +108,7 @@
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the fr translation with the current Japanese source across the introduction, all seven numbered sections, all twelve subsections, and the conclusion. Expanded the former short summary to full coverage and retained the historical sequence, distinctions between product lines, and explanatory qualifications. On 2026-12-19, rechecked the complete edition after correcting the conclusion: the opening now describes Windows as an MS-DOS-based graphical environment and a widely used global platform, without the unsupported claim that billions of people use it daily; the 9x-to-NT transition is described as improving stability rather than eliminating all instability. The localized wording now preserves those qualifications."
+          "note": "Compared the fr translation with the current Japanese source across the introduction, all seven numbered sections, all twelve subsections, and the conclusion. Expanded the former short summary to full coverage and retained the historical sequence, distinctions between product lines, and explanatory qualifications. On 2026-12-19, rechecked the complete edition after correcting the conclusion: the opening now describes Windows as an MS-DOS-based graphical environment and a widely used global platform, without the unsupported claim that billions of people use it daily; the 9x-to-NT transition is described as improving stability rather than eliminating all instability. The localized wording now preserves those qualifications. Supplemental comparison on 2026-12-19: qualified the introduction to PC operating systems, added separate 2006 business and 2007 consumer release dates for Vista, and reframed Japan’s DOS/V/Windows transition as part of a broader move toward common platforms rather than a direct cause of NEC’s decline."
         },
         "terminology": {
           "status": "checked",
@@ -127,7 +127,7 @@
           "note": "The WSL internal link is localized to fr; the live locale route returned HTTP 200, and the article-only rendered page contains the localized href."
         }
       },
-      "summary": "Completed an AI full-section comparison of the fr edition against the Japanese source. Expanded the former abbreviated overview to all eight major sections and twelve subsections, checked the Mermaid lineage diagram and localized WSL link, and incorporated source corrections about Windows 95 multitasking, XP/NT lineage, Windows 10 support, and Windows 11 AI availability. Supplemental fact review corrected the opening and conclusion in Japanese and this edition to avoid an unsupported daily-user count and an absolute stability claim; checked wording against Microsoft’s historical, lifecycle, and annual-report sources.",
+      "summary": "Completed an AI full-section comparison of the fr edition against the Japanese source. Expanded the former abbreviated overview to all eight major sections and twelve subsections, checked the Mermaid lineage diagram and localized WSL link, and incorporated source corrections about Windows 95 multitasking, XP/NT lineage, Windows 10 support, and Windows 11 AI availability. Supplemental fact review corrected the opening and conclusion in Japanese and this edition to avoid an unsupported daily-user count and an absolute stability claim; checked wording against Microsoft’s historical, lifecycle, and annual-report sources. Updated the current edition to align with these fact-checked qualifications.",
       "limitations": [
         "Reviewer was Codex (AI); no native-language editor has signed off.",
         "Only selected historical and current claims were checked against Microsoft sources; the full history, regional PC-market claims, and all product evaluations were not independently fact-checked.",
@@ -147,8 +147,8 @@
     },
     "post/history-of-windows/index.de.md": {
       "source": "post/history-of-windows/index.md",
-      "sourceHash": "e09c7f548e82921ce719f9d8fed8f5c5cb4d0544f61d3dc29b3c92dcf988e35a",
-      "translationHash": "9016a993a94af5c5b897a5e814ee8414585d38204b5dc9885225bcecbf1c0a9d",
+      "sourceHash": "e7b685fe8b9973051552ba4fd9e3b6b998f3a9462228a1e9310a5617c699e2cc",
+      "translationHash": "c9d0afce1c1381b9cca813fc59703e4e5d21ca228aa68b5630e645672bf8d9a8",
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
@@ -156,7 +156,7 @@
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the de translation with the current Japanese source across the introduction, all seven numbered sections, all twelve subsections, and the conclusion. Expanded the former short summary to full coverage and retained the historical sequence, distinctions between product lines, and explanatory qualifications. On 2026-12-19, rechecked the complete edition after correcting the conclusion: the opening now describes Windows as an MS-DOS-based graphical environment and a widely used global platform, without the unsupported claim that billions of people use it daily; the 9x-to-NT transition is described as improving stability rather than eliminating all instability. The localized wording now preserves those qualifications."
+          "note": "Compared the de translation with the current Japanese source across the introduction, all seven numbered sections, all twelve subsections, and the conclusion. Expanded the former short summary to full coverage and retained the historical sequence, distinctions between product lines, and explanatory qualifications. On 2026-12-19, rechecked the complete edition after correcting the conclusion: the opening now describes Windows as an MS-DOS-based graphical environment and a widely used global platform, without the unsupported claim that billions of people use it daily; the 9x-to-NT transition is described as improving stability rather than eliminating all instability. The localized wording now preserves those qualifications. Supplemental comparison on 2026-12-19: qualified the introduction to PC operating systems, added separate 2006 business and 2007 consumer release dates for Vista, and reframed Japan’s DOS/V/Windows transition as part of a broader move toward common platforms rather than a direct cause of NEC’s decline."
         },
         "terminology": {
           "status": "checked",
@@ -175,7 +175,7 @@
           "note": "The WSL internal link is localized to de; the live locale route returned HTTP 200, and the article-only rendered page contains the localized href."
         }
       },
-      "summary": "Completed an AI full-section comparison of the de edition against the Japanese source. Expanded the former abbreviated overview to all eight major sections and twelve subsections, checked the Mermaid lineage diagram and localized WSL link, and incorporated source corrections about Windows 95 multitasking, XP/NT lineage, Windows 10 support, and Windows 11 AI availability. Supplemental fact review corrected the opening and conclusion in Japanese and this edition to avoid an unsupported daily-user count and an absolute stability claim; checked wording against Microsoft’s historical, lifecycle, and annual-report sources.",
+      "summary": "Completed an AI full-section comparison of the de edition against the Japanese source. Expanded the former abbreviated overview to all eight major sections and twelve subsections, checked the Mermaid lineage diagram and localized WSL link, and incorporated source corrections about Windows 95 multitasking, XP/NT lineage, Windows 10 support, and Windows 11 AI availability. Supplemental fact review corrected the opening and conclusion in Japanese and this edition to avoid an unsupported daily-user count and an absolute stability claim; checked wording against Microsoft’s historical, lifecycle, and annual-report sources. Updated the current edition to align with these fact-checked qualifications.",
       "limitations": [
         "Reviewer was Codex (AI); no native-language editor has signed off.",
         "Only selected historical and current claims were checked against Microsoft sources; the full history, regional PC-market claims, and all product evaluations were not independently fact-checked.",
@@ -195,8 +195,8 @@
     },
     "post/history-of-windows/index.pt.md": {
       "source": "post/history-of-windows/index.md",
-      "sourceHash": "e09c7f548e82921ce719f9d8fed8f5c5cb4d0544f61d3dc29b3c92dcf988e35a",
-      "translationHash": "df080514be3f838857535966a4bc5bddcb1a3d446854a4f3910ef34b0eb46728",
+      "sourceHash": "e7b685fe8b9973051552ba4fd9e3b6b998f3a9462228a1e9310a5617c699e2cc",
+      "translationHash": "259dc9e96d7ae1983874e15da23b0ab419da1ce0327d40d6f99bc5279245739a",
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
@@ -204,7 +204,7 @@
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the pt translation with the current Japanese source across the introduction, all seven numbered sections, all twelve subsections, and the conclusion. Expanded the former short summary to full coverage and retained the historical sequence, distinctions between product lines, and explanatory qualifications. On 2026-12-19, rechecked the complete edition after correcting the conclusion: the opening now describes Windows as an MS-DOS-based graphical environment and a widely used global platform, without the unsupported claim that billions of people use it daily; the 9x-to-NT transition is described as improving stability rather than eliminating all instability. The localized wording now preserves those qualifications."
+          "note": "Compared the pt translation with the current Japanese source across the introduction, all seven numbered sections, all twelve subsections, and the conclusion. Expanded the former short summary to full coverage and retained the historical sequence, distinctions between product lines, and explanatory qualifications. On 2026-12-19, rechecked the complete edition after correcting the conclusion: the opening now describes Windows as an MS-DOS-based graphical environment and a widely used global platform, without the unsupported claim that billions of people use it daily; the 9x-to-NT transition is described as improving stability rather than eliminating all instability. The localized wording now preserves those qualifications. Supplemental comparison on 2026-12-19: qualified the introduction to PC operating systems, added separate 2006 business and 2007 consumer release dates for Vista, and reframed Japan’s DOS/V/Windows transition as part of a broader move toward common platforms rather than a direct cause of NEC’s decline."
         },
         "terminology": {
           "status": "checked",
@@ -223,7 +223,7 @@
           "note": "The WSL internal link is localized to pt; the live locale route returned HTTP 200, and the article-only rendered page contains the localized href."
         }
       },
-      "summary": "Completed an AI full-section comparison of the pt edition against the Japanese source. Expanded the former abbreviated overview to all eight major sections and twelve subsections, checked the Mermaid lineage diagram and localized WSL link, and incorporated source corrections about Windows 95 multitasking, XP/NT lineage, Windows 10 support, and Windows 11 AI availability. Supplemental fact review corrected the opening and conclusion in Japanese and this edition to avoid an unsupported daily-user count and an absolute stability claim; checked wording against Microsoft’s historical, lifecycle, and annual-report sources.",
+      "summary": "Completed an AI full-section comparison of the pt edition against the Japanese source. Expanded the former abbreviated overview to all eight major sections and twelve subsections, checked the Mermaid lineage diagram and localized WSL link, and incorporated source corrections about Windows 95 multitasking, XP/NT lineage, Windows 10 support, and Windows 11 AI availability. Supplemental fact review corrected the opening and conclusion in Japanese and this edition to avoid an unsupported daily-user count and an absolute stability claim; checked wording against Microsoft’s historical, lifecycle, and annual-report sources. Updated the current edition to align with these fact-checked qualifications.",
       "limitations": [
         "Reviewer was Codex (AI); no native-language editor has signed off.",
         "Only selected historical and current claims were checked against Microsoft sources; the full history, regional PC-market claims, and all product evaluations were not independently fact-checked.",
@@ -243,8 +243,8 @@
     },
     "post/history-of-windows/index.ru.md": {
       "source": "post/history-of-windows/index.md",
-      "sourceHash": "e09c7f548e82921ce719f9d8fed8f5c5cb4d0544f61d3dc29b3c92dcf988e35a",
-      "translationHash": "48861f152cee69cd692092a33a9ba19c1eb38d31faee730a17bdc7e35937dbda",
+      "sourceHash": "e7b685fe8b9973051552ba4fd9e3b6b998f3a9462228a1e9310a5617c699e2cc",
+      "translationHash": "37ca16f8c87d13168f1c2269ca4d60b58d20f7eb06695960c19d06d1959f6cd2",
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
@@ -252,7 +252,7 @@
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the ru translation with the current Japanese source across the introduction, all seven numbered sections, all twelve subsections, and the conclusion. Expanded the former short summary to full coverage and retained the historical sequence, distinctions between product lines, and explanatory qualifications. On 2026-12-19, rechecked the complete edition after correcting the conclusion: the opening now describes Windows as an MS-DOS-based graphical environment and a widely used global platform, without the unsupported claim that billions of people use it daily; the 9x-to-NT transition is described as improving stability rather than eliminating all instability. The localized wording now preserves those qualifications."
+          "note": "Compared the ru translation with the current Japanese source across the introduction, all seven numbered sections, all twelve subsections, and the conclusion. Expanded the former short summary to full coverage and retained the historical sequence, distinctions between product lines, and explanatory qualifications. On 2026-12-19, rechecked the complete edition after correcting the conclusion: the opening now describes Windows as an MS-DOS-based graphical environment and a widely used global platform, without the unsupported claim that billions of people use it daily; the 9x-to-NT transition is described as improving stability rather than eliminating all instability. The localized wording now preserves those qualifications. Supplemental comparison on 2026-12-19: qualified the introduction to PC operating systems, added separate 2006 business and 2007 consumer release dates for Vista, and reframed Japan’s DOS/V/Windows transition as part of a broader move toward common platforms rather than a direct cause of NEC’s decline."
         },
         "terminology": {
           "status": "checked",
@@ -271,7 +271,7 @@
           "note": "The WSL internal link is localized to ru; the live locale route returned HTTP 200, and the article-only rendered page contains the localized href."
         }
       },
-      "summary": "Completed an AI full-section comparison of the ru edition against the Japanese source. Expanded the former abbreviated overview to all eight major sections and twelve subsections, checked the Mermaid lineage diagram and localized WSL link, and incorporated source corrections about Windows 95 multitasking, XP/NT lineage, Windows 10 support, and Windows 11 AI availability. Supplemental fact review corrected the opening and conclusion in Japanese and this edition to avoid an unsupported daily-user count and an absolute stability claim; checked wording against Microsoft’s historical, lifecycle, and annual-report sources.",
+      "summary": "Completed an AI full-section comparison of the ru edition against the Japanese source. Expanded the former abbreviated overview to all eight major sections and twelve subsections, checked the Mermaid lineage diagram and localized WSL link, and incorporated source corrections about Windows 95 multitasking, XP/NT lineage, Windows 10 support, and Windows 11 AI availability. Supplemental fact review corrected the opening and conclusion in Japanese and this edition to avoid an unsupported daily-user count and an absolute stability claim; checked wording against Microsoft’s historical, lifecycle, and annual-report sources. Updated the current edition to align with these fact-checked qualifications.",
       "limitations": [
         "Reviewer was Codex (AI); no native-language editor has signed off.",
         "Only selected historical and current claims were checked against Microsoft sources; the full history, regional PC-market claims, and all product evaluations were not independently fact-checked.",
@@ -291,8 +291,8 @@
     },
     "post/history-of-windows/index.id.md": {
       "source": "post/history-of-windows/index.md",
-      "sourceHash": "e09c7f548e82921ce719f9d8fed8f5c5cb4d0544f61d3dc29b3c92dcf988e35a",
-      "translationHash": "2caef954ecd2aaf5037ae6b4feb547bd30e0bc976cc9ba14cf7b3afe61f854e7",
+      "sourceHash": "e7b685fe8b9973051552ba4fd9e3b6b998f3a9462228a1e9310a5617c699e2cc",
+      "translationHash": "8a639fd75a3463f26675d7b556e546886f75068f416372ca449e8d17d6904708",
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
@@ -300,7 +300,7 @@
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the id translation with the current Japanese source across the introduction, all seven numbered sections, all twelve subsections, and the conclusion. Expanded the former short summary to full coverage and retained the historical sequence, distinctions between product lines, and explanatory qualifications. On 2026-12-19, rechecked the complete edition after correcting the conclusion: the opening now describes Windows as an MS-DOS-based graphical environment and a widely used global platform, without the unsupported claim that billions of people use it daily; the 9x-to-NT transition is described as improving stability rather than eliminating all instability. The localized wording now preserves those qualifications."
+          "note": "Compared the id translation with the current Japanese source across the introduction, all seven numbered sections, all twelve subsections, and the conclusion. Expanded the former short summary to full coverage and retained the historical sequence, distinctions between product lines, and explanatory qualifications. On 2026-12-19, rechecked the complete edition after correcting the conclusion: the opening now describes Windows as an MS-DOS-based graphical environment and a widely used global platform, without the unsupported claim that billions of people use it daily; the 9x-to-NT transition is described as improving stability rather than eliminating all instability. The localized wording now preserves those qualifications. Supplemental comparison on 2026-12-19: qualified the introduction to PC operating systems, added separate 2006 business and 2007 consumer release dates for Vista, and reframed Japan’s DOS/V/Windows transition as part of a broader move toward common platforms rather than a direct cause of NEC’s decline."
         },
         "terminology": {
           "status": "checked",
@@ -319,7 +319,7 @@
           "note": "The WSL internal link is localized to id; the live locale route returned HTTP 200, and the article-only rendered page contains the localized href."
         }
       },
-      "summary": "Completed an AI full-section comparison of the id edition against the Japanese source. Expanded the former abbreviated overview to all eight major sections and twelve subsections, checked the Mermaid lineage diagram and localized WSL link, and incorporated source corrections about Windows 95 multitasking, XP/NT lineage, Windows 10 support, and Windows 11 AI availability. Supplemental fact review corrected the opening and conclusion in Japanese and this edition to avoid an unsupported daily-user count and an absolute stability claim; checked wording against Microsoft’s historical, lifecycle, and annual-report sources.",
+      "summary": "Completed an AI full-section comparison of the id edition against the Japanese source. Expanded the former abbreviated overview to all eight major sections and twelve subsections, checked the Mermaid lineage diagram and localized WSL link, and incorporated source corrections about Windows 95 multitasking, XP/NT lineage, Windows 10 support, and Windows 11 AI availability. Supplemental fact review corrected the opening and conclusion in Japanese and this edition to avoid an unsupported daily-user count and an absolute stability claim; checked wording against Microsoft’s historical, lifecycle, and annual-report sources. Updated the current edition to align with these fact-checked qualifications.",
       "limitations": [
         "Reviewer was Codex (AI); no native-language editor has signed off.",
         "Only selected historical and current claims were checked against Microsoft sources; the full history, regional PC-market claims, and all product evaluations were not independently fact-checked.",
@@ -339,8 +339,8 @@
     },
     "post/history-of-windows/index.hi.md": {
       "source": "post/history-of-windows/index.md",
-      "sourceHash": "e09c7f548e82921ce719f9d8fed8f5c5cb4d0544f61d3dc29b3c92dcf988e35a",
-      "translationHash": "915288c26522b2f054d5c206a1bf9670e828a199c6a1dae1b52c424a2d4dbc57",
+      "sourceHash": "e7b685fe8b9973051552ba4fd9e3b6b998f3a9462228a1e9310a5617c699e2cc",
+      "translationHash": "e596dd2485fe3e84135af0e07347e5129b35d53b587dd76de4d38dc07aa41841",
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
@@ -348,7 +348,7 @@
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the hi translation with the current Japanese source across the introduction, all seven numbered sections, all twelve subsections, and the conclusion. Expanded the former short summary to full coverage and retained the historical sequence, distinctions between product lines, and explanatory qualifications. On 2026-12-19, rechecked the complete edition after correcting the conclusion: the opening now describes Windows as an MS-DOS-based graphical environment and a widely used global platform, without the unsupported claim that billions of people use it daily; the 9x-to-NT transition is described as improving stability rather than eliminating all instability. The localized wording now preserves those qualifications."
+          "note": "Compared the hi translation with the current Japanese source across the introduction, all seven numbered sections, all twelve subsections, and the conclusion. Expanded the former short summary to full coverage and retained the historical sequence, distinctions between product lines, and explanatory qualifications. On 2026-12-19, rechecked the complete edition after correcting the conclusion: the opening now describes Windows as an MS-DOS-based graphical environment and a widely used global platform, without the unsupported claim that billions of people use it daily; the 9x-to-NT transition is described as improving stability rather than eliminating all instability. The localized wording now preserves those qualifications. Supplemental comparison on 2026-12-19: qualified the introduction to PC operating systems, added separate 2006 business and 2007 consumer release dates for Vista, and reframed Japan’s DOS/V/Windows transition as part of a broader move toward common platforms rather than a direct cause of NEC’s decline."
         },
         "terminology": {
           "status": "checked",
@@ -367,7 +367,7 @@
           "note": "The WSL internal link is localized to hi; the live locale route returned HTTP 200, and the article-only rendered page contains the localized href."
         }
       },
-      "summary": "Completed an AI full-section comparison of the hi edition against the Japanese source. Expanded the former abbreviated overview to all eight major sections and twelve subsections, checked the Mermaid lineage diagram and localized WSL link, and incorporated source corrections about Windows 95 multitasking, XP/NT lineage, Windows 10 support, and Windows 11 AI availability. Supplemental fact review corrected the opening and conclusion in Japanese and this edition to avoid an unsupported daily-user count and an absolute stability claim; checked wording against Microsoft’s historical, lifecycle, and annual-report sources.",
+      "summary": "Completed an AI full-section comparison of the hi edition against the Japanese source. Expanded the former abbreviated overview to all eight major sections and twelve subsections, checked the Mermaid lineage diagram and localized WSL link, and incorporated source corrections about Windows 95 multitasking, XP/NT lineage, Windows 10 support, and Windows 11 AI availability. Supplemental fact review corrected the opening and conclusion in Japanese and this edition to avoid an unsupported daily-user count and an absolute stability claim; checked wording against Microsoft’s historical, lifecycle, and annual-report sources. Updated the current edition to align with these fact-checked qualifications.",
       "limitations": [
         "Reviewer was Codex (AI); no native-language editor has signed off.",
         "Only selected historical and current claims were checked against Microsoft sources; the full history, regional PC-market claims, and all product evaluations were not independently fact-checked.",
@@ -387,8 +387,8 @@
     },
     "post/history-of-windows/index.ar.md": {
       "source": "post/history-of-windows/index.md",
-      "sourceHash": "e09c7f548e82921ce719f9d8fed8f5c5cb4d0544f61d3dc29b3c92dcf988e35a",
-      "translationHash": "9b3c39cd798222fcad511618c684a6e192621845ea86652deeb05b700a21ff0e",
+      "sourceHash": "e7b685fe8b9973051552ba4fd9e3b6b998f3a9462228a1e9310a5617c699e2cc",
+      "translationHash": "ae33329244c41e391f96c0afc3605ca888df9c0cd15c8df541137d579d317050",
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
@@ -396,7 +396,7 @@
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the ar translation with the current Japanese source across the introduction, all seven numbered sections, all twelve subsections, and the conclusion. Expanded the former short summary to full coverage and retained the historical sequence, distinctions between product lines, and explanatory qualifications. On 2026-12-19, rechecked the complete edition after correcting the conclusion: the opening now describes Windows as an MS-DOS-based graphical environment and a widely used global platform, without the unsupported claim that billions of people use it daily; the 9x-to-NT transition is described as improving stability rather than eliminating all instability. The localized wording now preserves those qualifications."
+          "note": "Compared the ar translation with the current Japanese source across the introduction, all seven numbered sections, all twelve subsections, and the conclusion. Expanded the former short summary to full coverage and retained the historical sequence, distinctions between product lines, and explanatory qualifications. On 2026-12-19, rechecked the complete edition after correcting the conclusion: the opening now describes Windows as an MS-DOS-based graphical environment and a widely used global platform, without the unsupported claim that billions of people use it daily; the 9x-to-NT transition is described as improving stability rather than eliminating all instability. The localized wording now preserves those qualifications. Supplemental comparison on 2026-12-19: qualified the introduction to PC operating systems, added separate 2006 business and 2007 consumer release dates for Vista, and reframed Japan’s DOS/V/Windows transition as part of a broader move toward common platforms rather than a direct cause of NEC’s decline."
         },
         "terminology": {
           "status": "checked",
@@ -415,7 +415,7 @@
           "note": "The WSL internal link is localized to ar; the live locale route returned HTTP 200, and the article-only rendered page contains the localized href."
         }
       },
-      "summary": "Completed an AI full-section comparison of the ar edition against the Japanese source. Expanded the former abbreviated overview to all eight major sections and twelve subsections, checked the Mermaid lineage diagram and localized WSL link, and incorporated source corrections about Windows 95 multitasking, XP/NT lineage, Windows 10 support, and Windows 11 AI availability. Supplemental fact review corrected the opening and conclusion in Japanese and this edition to avoid an unsupported daily-user count and an absolute stability claim; checked wording against Microsoft’s historical, lifecycle, and annual-report sources.",
+      "summary": "Completed an AI full-section comparison of the ar edition against the Japanese source. Expanded the former abbreviated overview to all eight major sections and twelve subsections, checked the Mermaid lineage diagram and localized WSL link, and incorporated source corrections about Windows 95 multitasking, XP/NT lineage, Windows 10 support, and Windows 11 AI availability. Supplemental fact review corrected the opening and conclusion in Japanese and this edition to avoid an unsupported daily-user count and an absolute stability claim; checked wording against Microsoft’s historical, lifecycle, and annual-report sources. Updated the current edition to align with these fact-checked qualifications.",
       "limitations": [
         "Reviewer was Codex (AI); no native-language editor has signed off.",
         "Only selected historical and current claims were checked against Microsoft sources; the full history, regional PC-market claims, and all product evaluations were not independently fact-checked.",
@@ -435,8 +435,8 @@
     },
     "post/history-of-windows/index.ko.md": {
       "source": "post/history-of-windows/index.md",
-      "sourceHash": "e09c7f548e82921ce719f9d8fed8f5c5cb4d0544f61d3dc29b3c92dcf988e35a",
-      "translationHash": "6b9dece525402c065539dd60181f7922488cdfe536294829c4d75f24f34f43ce",
+      "sourceHash": "e7b685fe8b9973051552ba4fd9e3b6b998f3a9462228a1e9310a5617c699e2cc",
+      "translationHash": "865712d30fe2b357a63aac9e689037604e81a9ad2bddc006192322e831f85e42",
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
@@ -444,7 +444,7 @@
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the ko translation with the current Japanese source across the introduction, all seven numbered sections, all twelve subsections, and the conclusion. Expanded the former short summary to full coverage and retained the historical sequence, distinctions between product lines, and explanatory qualifications. On 2026-12-19, rechecked the complete edition after correcting the conclusion: the opening now describes Windows as an MS-DOS-based graphical environment and a widely used global platform, without the unsupported claim that billions of people use it daily; the 9x-to-NT transition is described as improving stability rather than eliminating all instability. The localized wording now preserves those qualifications."
+          "note": "Compared the ko translation with the current Japanese source across the introduction, all seven numbered sections, all twelve subsections, and the conclusion. Expanded the former short summary to full coverage and retained the historical sequence, distinctions between product lines, and explanatory qualifications. On 2026-12-19, rechecked the complete edition after correcting the conclusion: the opening now describes Windows as an MS-DOS-based graphical environment and a widely used global platform, without the unsupported claim that billions of people use it daily; the 9x-to-NT transition is described as improving stability rather than eliminating all instability. The localized wording now preserves those qualifications. Supplemental comparison on 2026-12-19: qualified the introduction to PC operating systems, added separate 2006 business and 2007 consumer release dates for Vista, and reframed Japan’s DOS/V/Windows transition as part of a broader move toward common platforms rather than a direct cause of NEC’s decline."
         },
         "terminology": {
           "status": "checked",
@@ -463,7 +463,7 @@
           "note": "The WSL internal link is localized to ko; the live locale route returned HTTP 200, and the article-only rendered page contains the localized href."
         }
       },
-      "summary": "Completed an AI full-section comparison of the ko edition against the Japanese source. Expanded the former abbreviated overview to all eight major sections and twelve subsections, checked the Mermaid lineage diagram and localized WSL link, and incorporated source corrections about Windows 95 multitasking, XP/NT lineage, Windows 10 support, and Windows 11 AI availability. Supplemental fact review corrected the opening and conclusion in Japanese and this edition to avoid an unsupported daily-user count and an absolute stability claim; checked wording against Microsoft’s historical, lifecycle, and annual-report sources.",
+      "summary": "Completed an AI full-section comparison of the ko edition against the Japanese source. Expanded the former abbreviated overview to all eight major sections and twelve subsections, checked the Mermaid lineage diagram and localized WSL link, and incorporated source corrections about Windows 95 multitasking, XP/NT lineage, Windows 10 support, and Windows 11 AI availability. Supplemental fact review corrected the opening and conclusion in Japanese and this edition to avoid an unsupported daily-user count and an absolute stability claim; checked wording against Microsoft’s historical, lifecycle, and annual-report sources. Updated the current edition to align with these fact-checked qualifications.",
       "limitations": [
         "Reviewer was Codex (AI); no native-language editor has signed off.",
         "Only selected historical and current claims were checked against Microsoft sources; the full history, regional PC-market claims, and all product evaluations were not independently fact-checked.",
@@ -483,8 +483,8 @@
     },
     "post/history-of-windows/index.zh-cn.md": {
       "source": "post/history-of-windows/index.md",
-      "sourceHash": "e09c7f548e82921ce719f9d8fed8f5c5cb4d0544f61d3dc29b3c92dcf988e35a",
-      "translationHash": "2ffcc1b4bc2ab60538581a373d0eed2121bc663cd4f1fce42226ec024ead325d",
+      "sourceHash": "e7b685fe8b9973051552ba4fd9e3b6b998f3a9462228a1e9310a5617c699e2cc",
+      "translationHash": "0a66def29445176d753842779231ba4ded01a4ec27ad78fdebceac7bda5b0737",
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
@@ -492,7 +492,7 @@
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the zh-cn translation with the current Japanese source across the introduction, all seven numbered sections, all twelve subsections, and the conclusion. Expanded the former short summary to full coverage and retained the historical sequence, distinctions between product lines, and explanatory qualifications. On 2026-12-19, rechecked the complete edition after correcting the conclusion: the opening now describes Windows as an MS-DOS-based graphical environment and a widely used global platform, without the unsupported claim that billions of people use it daily; the 9x-to-NT transition is described as improving stability rather than eliminating all instability. The localized wording now preserves those qualifications."
+          "note": "Compared the zh-cn translation with the current Japanese source across the introduction, all seven numbered sections, all twelve subsections, and the conclusion. Expanded the former short summary to full coverage and retained the historical sequence, distinctions between product lines, and explanatory qualifications. On 2026-12-19, rechecked the complete edition after correcting the conclusion: the opening now describes Windows as an MS-DOS-based graphical environment and a widely used global platform, without the unsupported claim that billions of people use it daily; the 9x-to-NT transition is described as improving stability rather than eliminating all instability. The localized wording now preserves those qualifications. Supplemental comparison on 2026-12-19: qualified the introduction to PC operating systems, added separate 2006 business and 2007 consumer release dates for Vista, and reframed Japan’s DOS/V/Windows transition as part of a broader move toward common platforms rather than a direct cause of NEC’s decline."
         },
         "terminology": {
           "status": "checked",
@@ -511,7 +511,7 @@
           "note": "The WSL internal link is localized to zh-cn; the live locale route returned HTTP 200, and the article-only rendered page contains the localized href."
         }
       },
-      "summary": "Completed an AI full-section comparison of the zh-cn edition against the Japanese source. Expanded the former abbreviated overview to all eight major sections and twelve subsections, checked the Mermaid lineage diagram and localized WSL link, and incorporated source corrections about Windows 95 multitasking, XP/NT lineage, Windows 10 support, and Windows 11 AI availability. Supplemental fact review corrected the opening and conclusion in Japanese and this edition to avoid an unsupported daily-user count and an absolute stability claim; checked wording against Microsoft’s historical, lifecycle, and annual-report sources.",
+      "summary": "Completed an AI full-section comparison of the zh-cn edition against the Japanese source. Expanded the former abbreviated overview to all eight major sections and twelve subsections, checked the Mermaid lineage diagram and localized WSL link, and incorporated source corrections about Windows 95 multitasking, XP/NT lineage, Windows 10 support, and Windows 11 AI availability. Supplemental fact review corrected the opening and conclusion in Japanese and this edition to avoid an unsupported daily-user count and an absolute stability claim; checked wording against Microsoft’s historical, lifecycle, and annual-report sources. Updated the current edition to align with these fact-checked qualifications.",
       "limitations": [
         "Reviewer was Codex (AI); no native-language editor has signed off.",
         "Only selected historical and current claims were checked against Microsoft sources; the full history, regional PC-market claims, and all product evaluations were not independently fact-checked.",
@@ -531,8 +531,8 @@
     },
     "post/history-of-windows/index.zh-tw.md": {
       "source": "post/history-of-windows/index.md",
-      "sourceHash": "e09c7f548e82921ce719f9d8fed8f5c5cb4d0544f61d3dc29b3c92dcf988e35a",
-      "translationHash": "f361b57b12948f800e978a806ae45b83a0186f331c368aabc2ffa0fe51bffba4",
+      "sourceHash": "e7b685fe8b9973051552ba4fd9e3b6b998f3a9462228a1e9310a5617c699e2cc",
+      "translationHash": "05a9793dcf38baeab04447ca048b9ddf3c24130bea6842e504a10d74b2015875",
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
@@ -540,7 +540,7 @@
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the zh-tw translation with the current Japanese source across the introduction, all seven numbered sections, all twelve subsections, and the conclusion. Expanded the former short summary to full coverage and retained the historical sequence, distinctions between product lines, and explanatory qualifications. On 2026-12-19, rechecked the complete edition after correcting the conclusion: the opening now describes Windows as an MS-DOS-based graphical environment and a widely used global platform, without the unsupported claim that billions of people use it daily; the 9x-to-NT transition is described as improving stability rather than eliminating all instability. The localized wording now preserves those qualifications."
+          "note": "Compared the zh-tw translation with the current Japanese source across the introduction, all seven numbered sections, all twelve subsections, and the conclusion. Expanded the former short summary to full coverage and retained the historical sequence, distinctions between product lines, and explanatory qualifications. On 2026-12-19, rechecked the complete edition after correcting the conclusion: the opening now describes Windows as an MS-DOS-based graphical environment and a widely used global platform, without the unsupported claim that billions of people use it daily; the 9x-to-NT transition is described as improving stability rather than eliminating all instability. The localized wording now preserves those qualifications. Supplemental comparison on 2026-12-19: qualified the introduction to PC operating systems, added separate 2006 business and 2007 consumer release dates for Vista, and reframed Japan’s DOS/V/Windows transition as part of a broader move toward common platforms rather than a direct cause of NEC’s decline."
         },
         "terminology": {
           "status": "checked",
@@ -559,7 +559,7 @@
           "note": "The WSL internal link is localized to zh-tw; the live locale route returned HTTP 200, and the article-only rendered page contains the localized href."
         }
       },
-      "summary": "Completed an AI full-section comparison of the zh-tw edition against the Japanese source. Expanded the former abbreviated overview to all eight major sections and twelve subsections, checked the Mermaid lineage diagram and localized WSL link, and incorporated source corrections about Windows 95 multitasking, XP/NT lineage, Windows 10 support, and Windows 11 AI availability. Supplemental fact review corrected the opening and conclusion in Japanese and this edition to avoid an unsupported daily-user count and an absolute stability claim; checked wording against Microsoft’s historical, lifecycle, and annual-report sources.",
+      "summary": "Completed an AI full-section comparison of the zh-tw edition against the Japanese source. Expanded the former abbreviated overview to all eight major sections and twelve subsections, checked the Mermaid lineage diagram and localized WSL link, and incorporated source corrections about Windows 95 multitasking, XP/NT lineage, Windows 10 support, and Windows 11 AI availability. Supplemental fact review corrected the opening and conclusion in Japanese and this edition to avoid an unsupported daily-user count and an absolute stability claim; checked wording against Microsoft’s historical, lifecycle, and annual-report sources. Updated the current edition to align with these fact-checked qualifications.",
       "limitations": [
         "Reviewer was Codex (AI); no native-language editor has signed off.",
         "Only selected historical and current claims were checked against Microsoft sources; the full history, regional PC-market claims, and all product evaluations were not independently fact-checked.",
