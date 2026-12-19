@@ -22,10 +22,11 @@
     "English edition: completed a full section 6 comparison and revised overconfident framing in sections 1, 2, and 5 about Laplace, compatibilism history, Strawson, and Libet. A Hugo 0.139 minified content-slice build generated all available locales. Whole-article and remaining-language audits, external-link verification, full-site integration, visual review, publication, and post-publication checks remain pending.",
     "Section 4 Black/Jones case framing in all 11 translations: added a localized caveat that the neural-chip/sign setup is a schematic thought-experiment variant, not a literal reconstruction of Frankfurt’s 1969 case. Compared T/¬T actual and counterfactual diagram branches; Hugo 0.139 slice build generated all localized article pages and confirmed each caveat in rendered HTML. The rest of each translation and full visual rendering remain unaudited.",
     "Second pass over section 4 Mermaid ACT nodes in all 11 translations found a false Mesh/first- and second-order desire attribution to the Black/Jones case. Replaced it with the source-aligned statement that Jones acts for his own reasons after deliberation; a Hugo slice build generated the localized articles and confirmed every corrected label in rendered HTML. Other section content and diagram visuals remain unaudited.",
-    "ZH-CN and ZH-TW section 4 openings were checked against the Japanese framing and revised to present compatibilism as a perspective/question rather than a settled claim that freedom and responsibility never conflict with physical causality. Both rendered locale pages were checked in a Hugo 0.139 content-slice build. Other section 4 content remains unaudited."
+    "ZH-CN and ZH-TW section 4 openings were checked against the Japanese framing and revised to present compatibilism as a perspective/question rather than a settled claim that freedom and responsibility never conflict with physical causality. Both rendered locale pages were checked in a Hugo 0.139 content-slice build. Other section 4 content remains unaudited.",
+    "Section 4 Arabic follow-up: compared the classical conditional analysis and coercion objections, PAP framing/history, Black/Jones actual and counterfactual branches and responsibility questions, Dilemma Defense horns, blockage/buffer replies, Pereboom Tax Evasion case, and Fischer semicompatibilism with the current Japanese source; added SEP Compatibilism link. Arabic-only follow-up; the other 11 locales and rest of article remain incomplete."
   ],
   "pending": [
-    "Continue section 4 review: audit the remaining classical arguments, Locke example, and other Black/Jones claims across every existing edition, plus remaining equations, diagrams, and links.",
+    "Continue detailed Section 4 alignment of the classical arguments, Locke example, and remaining Black/Jones/Dilemma Defense claims across the other 11 translations; audit remaining equations, diagrams, and links.",
     "Native-speaker and subject-matter expert review.",
     "Browser visual/accessibility review of math and Mermaid rendering.",
     "Full-site integration build, publication, and post-publication verification."
@@ -40,7 +41,7 @@
   ],
   "sourceHash": "3d2b547ae53d502cd64aa27e0098184a4cf4ab53ffb825b4f99a7f096656bdfc",
   "translationHashes": {
-    "index.ar.md": "8ba0a239854e5244550464c355c7897ac5af83d6528c88d61e144610db070284",
+    "index.ar.md": "62afcfe0f12362d0917ff69a70b45591c1b3b3306877170ef9f357a8896e6845",
     "index.de.md": "cd804e165ec098c494b165bbef341cf2cfbfa4f970bc3867b98bc7f743072d02",
     "index.en.md": "d47765a1bc8986fa6f46ac42c6264f9eb778355a489dfa6d31671e788542ab4a",
     "index.es.md": "0f265a06b5a2106f82ac2e56fbcc3f46ec14326954d11c282d5e0b3a1682ddc3",
@@ -52,5 +53,23 @@
     "index.ru.md": "b36bd90032f1a1188917770d95a45ad7f757406d1a9f8ada786e0d72e7c3fa4d",
     "index.zh-cn.md": "dae306fcd7b50d1e54b8eafdadff948d4d3d3b85cf3bebc9cd5dd45c7b6a987e",
     "index.zh-tw.md": "bc3c2837ce420db273dd576ba12c0dd6d6cffdae999e2ce293de3a7f3d7c74e2"
+  },
+  "buildVerification": {
+    "date": "2026-12-19",
+    "command": "hugo --contentDir .review-build-freewill-ar-section4-final-20261219/content --destination .review-build-freewill-ar-section4-final-20261219/public --cleanDestinationDir --minify",
+    "exitCode": 0,
+    "generatedLocalizedArticlePages": 13,
+    "renderedArabicChecks": [
+      "conditional analysis and coercion objection",
+      "PAP framing",
+      "Dilemma Defense and two horns",
+      "Pereboom Tax Evasion",
+      "regulative/guidance control",
+      "SEP Compatibilism URL"
+    ],
+    "warnings": [
+      "Isolated content slice omits search/archive/JSON-home layouts; existing Portuguese theme translation warnings remain.",
+      "No browser visual/accessibility, full-site integration, publication, or post-publication checks."
+    ]
   }
 }
