@@ -84,7 +84,7 @@ En 2001, Microsoft a lancé Windows XP, une étape majeure de l’histoire du PC
 
 Sa principale avancée a été d’abandonner le noyau 9x et d’unifier les éditions grand public et professionnelles autour du noyau NT. Windows XP a succédé à Windows Me comme produit grand public, mais sa base technique provenait de la famille NT, comme celle de Windows 2000 ; il n’a pas hérité du noyau de Me. Les PC domestiques ont ainsi bénéficié d’une plateforme fondée sur NT.
 
-XP a introduit l’interface colorée et conviviale « Luna », amélioré le multimédia et pris en charge les appareils photo numériques et les réseaux sans fil. Il a posé les bases de l’informatique personnelle moderne et est resté populaire longtemps après l’arrivée de versions ultérieures de Windows.
+Windows XP proposait l’interface « Luna », des fonctions multimédias enrichies et la prise en charge des appareils photo numériques et des réseaux sans fil. Le support étendu de Microsoft pour Windows XP a pris fin le 8 avril 2014.
 
 ## 5. Sécurité et modernisation : de Vista à Windows 7
 
@@ -128,4 +128,4 @@ Windows a commencé comme un environnement graphique fonctionnant sur MS-DOS et 
 
 Le passage à la base NT a largement amélioré les problèmes d’instabilité associés à la branche 9x et unifié les éditions grand public et professionnelles. Windows continue d’évoluer avec le cloud, l’IA et son intégration avec Linux.
 
-Peu de plateformes logicielles sont restées aussi longtemps au premier plan tout en s’adaptant aux changements technologiques et aux usages quotidiens. Derrière le bouton Démarrer que l’on clique machinalement se cachent des décennies de défis d’ingénierie et de transformations.
+L’histoire de Windows reflète l’évolution des usages du PC : le système a fait évoluer ses fonctions et sa conception tout en préservant la compatibilité. Des éléments du quotidien, comme le bouton Démarrer, témoignent aussi du travail des ingénieurs face aux besoins de leur époque.

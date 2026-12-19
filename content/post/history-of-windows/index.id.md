@@ -84,7 +84,7 @@ Pada 2001, Microsoft merilis Windows XP, tonggak penting dalam sejarah PC.
 
 Pencapaian utamanya adalah menghentikan kernel 9x dan menyatukan edisi konsumen serta bisnis di atas kernel NT. Sebagai produk konsumen, XP menggantikan Windows Me, tetapi basis teknisnya berasal dari keluarga NT, sama seperti Windows 2000; XP tidak mewarisi kernel Me. Dengan demikian, PC rumahan juga menggunakan platform berbasis NT.
 
-XP memperkenalkan antarmuka “Luna” yang penuh warna dan ramah, kemampuan multimedia yang lebih baik, serta dukungan untuk kamera digital dan jaringan nirkabel. Sistem ini menjadi dasar gaya hidup PC modern dan tetap populer selama bertahun-tahun setelah versi Windows berikutnya dirilis.
+Windows XP menghadirkan antarmuka “Luna”, kemampuan multimedia yang ditingkatkan, serta dukungan untuk kamera digital dan jaringan nirkabel. Dukungan lanjutan Microsoft untuk Windows XP berakhir pada 8 April 2014.
 
 ## 5. Keamanan dan modernisasi: dari Vista ke Windows 7
 
@@ -128,4 +128,4 @@ Windows bermula sebagai lingkungan grafis yang berjalan di atas MS-DOS dan selam
 
 Peralihan ke fondasi NT memperbaiki banyak masalah ketidakstabilan yang terkait dengan lini 9x sekaligus menyatukan lini produk konsumen dan bisnis. Windows terus berkembang bersama layanan cloud, AI, dan integrasinya dengan Linux.
 
-Hanya sedikit platform perangkat lunak yang bertahan begitu lama di garis depan sambil menyesuaikan diri dengan perubahan teknologi dan komputasi sehari-hari. Di balik tombol Start yang kita klik begitu saja terdapat sejarah panjang tantangan rekayasa dan pembaruan produk.
+Sejarah Windows mencerminkan perubahan cara orang menggunakan PC: sistem ini mengembangkan fitur dan desain sambil mempertahankan kompatibilitas. Elemen sehari-hari seperti tombol Start juga menunjukkan hasil kerja para insinyur dalam menjawab kebutuhan pada masanya.

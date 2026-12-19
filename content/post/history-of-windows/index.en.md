@@ -84,7 +84,7 @@ In 2001, Microsoft released Windows XP, a major milestone in PC history.
 
 Its key change was to retire the 9x kernel and bring consumer and business editions onto the NT kernel. Windows XP succeeded Windows Me as a consumer product, but its technical foundation came from the NT family, as did Windows 2000; it did not inherit the Me kernel. This brought an NT-based platform to home PCs as well as business computers.
 
-XP introduced the colorful, approachable “Luna” interface, stronger multimedia support, and features for digital cameras and wireless networking. It became a foundation for modern PC use and remained popular for years after later Windows versions arrived.
+Windows XP featured the “Luna” interface, enhanced multimedia capabilities, and support for digital cameras and wireless networking. Microsoft extended support for Windows XP ended on April 8, 2014.
 
 ## 5. Security and modernization: from Vista to Windows 7
 
@@ -128,4 +128,4 @@ Windows began as a graphical environment running on MS-DOS and, over more than t
 
 The move to an NT-based architecture substantially improved many of the instability issues associated with the 9x line and unified the consumer and business product lines. Windows continues to change alongside cloud services, AI, and its integration with Linux.
 
-Few software platforms have remained so prominent for so long while adapting to changes in technology and everyday computing. Behind the Start button people click without a second thought lies a long history of engineering challenges and product reinvention.
+Windows’ history reflects changes in how people use PCs, as the system evolved its features and design while maintaining compatibility. Everyday elements such as the Start button also reflect the work of engineers addressing the needs of their time.

@@ -84,7 +84,7 @@ NT wurde für anspruchsvolle Einsatzbereiche ausgelegt und bot eine 32-Bit-Archi
 
 Der entscheidende Schritt war, den 9x-Kernel abzulösen und die Verbraucher- und Business-Editionen auf dem NT-Kernel zusammenzuführen. Als Produkt für Privatanwender folgte XP auf Windows Me; technisch basierte es jedoch wie Windows 2000 auf der NT-Familie und übernahm nicht den Me-Kernel. Damit kam eine NT-basierte Plattform auch auf Heim-PCs.
 
-XP führte die farbenfrohe, zugängliche Oberfläche „Luna“, bessere Multimedia-Funktionen und Unterstützung für Digitalkameras und WLAN ein. Es prägte die moderne PC-Nutzung und blieb noch lange nach dem Erscheinen neuerer Windows-Versionen beliebt.
+Windows XP bot die Oberfläche „Luna“, erweiterte Multimedia-Funktionen und Unterstützung für Digitalkameras und WLAN. Der erweiterte Microsoft-Support für Windows XP endete am 8. April 2014.
 
 ## 5. Sicherheit und Modernisierung: von Vista zu Windows 7
 
@@ -128,4 +128,4 @@ Windows begann als grafische Umgebung auf MS-DOS und entwickelte sich in mehr al
 
 Der Wechsel zur NT-Basis verbesserte viele der mit der 9x-Reihe verbundenen Stabilitätsprobleme und führte die Verbraucher- und Business-Editionen zusammen. Windows entwickelt sich mit Cloud-Diensten, KI und der Integration von Linux weiter.
 
-Nur wenige Softwareplattformen sind so lange bedeutend geblieben und haben sich zugleich an technische Veränderungen und den Computeralltag angepasst. Hinter der Start-Schaltfläche, auf die wir beiläufig klicken, steht eine lange Geschichte technischer Herausforderungen und grundlegender Neuentwicklungen.
+Die Entwicklung von Windows spiegelt den Wandel der PC-Nutzung wider: Das System wurde angepasst und erweiterte seine Funktionen, während Kompatibilität erhalten blieb. Hinter alltäglichen Elementen wie der Start-Schaltfläche stehen die Entwürfe und die Arbeit vieler Entwickler, die sich mit den Herausforderungen ihrer Zeit befassten.

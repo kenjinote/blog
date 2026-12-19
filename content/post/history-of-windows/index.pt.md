@@ -84,7 +84,7 @@ Em 2001, a Microsoft lançou o Windows XP, um marco importante na história do P
 
 Sua principal mudança foi aposentar o kernel 9x e unificar as edições para consumidores e empresas sobre o kernel NT. Como produto para consumidores, o XP sucedeu o Windows Me; porém, sua base técnica vinha da família NT, assim como a do Windows 2000, e não herdou o kernel do Me. Com isso, PCs domésticos também passaram a usar uma plataforma baseada em NT.
 
-O XP trouxe a interface colorida e acessível “Luna”, aprimorou recursos multimídia e adicionou suporte a câmeras digitais e redes sem fio. Tornou-se uma base da experiência moderna de PC e continuou popular por muitos anos após o lançamento de versões posteriores.
+O Windows XP trouxe a interface “Luna”, recursos multimídia aprimorados e suporte a câmeras digitais e redes sem fio. O suporte estendido da Microsoft ao Windows XP terminou em 8 de abril de 2014.
 
 ## 5. Segurança e modernização: do Vista ao Windows 7
 
@@ -128,4 +128,4 @@ O Windows começou como um ambiente gráfico executado sobre o MS-DOS e, em mais
 
 A transição para a base NT melhorou muitos dos problemas de instabilidade associados à linha 9x e unificou as edições para consumidores e empresas. O Windows continua evoluindo junto com a nuvem, a IA e a integração com Linux.
 
-Poucas plataformas de software permaneceram relevantes por tanto tempo enquanto se adaptavam às mudanças tecnológicas e ao cotidiano da computação. Por trás do botão Iniciar que clicamos sem pensar há uma longa história de desafios de engenharia e reinvenção.
+A história do Windows reflete as mudanças no uso dos PCs: o sistema evoluiu em recursos e design, mantendo a compatibilidade. Elementos cotidianos, como o botão Iniciar, também mostram o trabalho de engenheiros que buscaram atender às necessidades de seu tempo.
